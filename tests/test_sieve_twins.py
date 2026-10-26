@@ -45,6 +45,8 @@ def tiny(monkeypatch):
         monkeypatch.setitem(sx._SHAPES, h, [[6, 7, 5, 6, 7, 6], [7, 6, 6, 5, 7, 6]])
     monkeypatch.setattr(sieve_pool.sg, "LANGUAGES", ("latin", "castilian", "enhg"))
     monkeypatch.setattr(sieve_pool.sx, "AXIS_F", (0.14, 0.41))
+    for measure in (2, 3):
+        monkeypatch.setitem(sieve_pool.sx.F_GRIDS, measure, (0.14, 0.41))
 
 
 PAIRS = [
@@ -59,7 +61,7 @@ def test_a_core_and_its_twin_write_the_same_text_and_get_the_same_record_from_th
     tiny(monkeypatch)
     bands = {h: {**sx.bands()[h], **{c: (None, None) for c in KEPT + ["M1"]}} for h in sx.HANDS}
     bands["1"]["M27x"] = (0.0, 0.5)
-    monkeypatch.setattr(sieve_pool.sx, "bands", lambda: bands)
+    monkeypatch.setattr(sieve_pool.sx, "bands", lambda readings=None: bands)
     reached = 0
     for dup, twin in PAIRS:
         moves = dup.graph != "none" and dup.control in ("output", "both")

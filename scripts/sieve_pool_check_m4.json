@@ -1,0 +1,67 @@
+{
+ "measure": 4,
+ "f_grid": [
+  0.14,
+  0.32,
+  0.5,
+  0.7,
+  0.82,
+  0.89
+ ],
+ "skip": [
+  [
+   "inside",
+   0.82
+  ],
+  [
+   "inside",
+   0.89
+  ]
+ ],
+ "reading": "remotefox",
+ "kept": [
+  "M1",
+  "M3y",
+  "M4",
+  "M6",
+  "M7",
+  "M8",
+  "M9e",
+  "M9a",
+  "M13",
+  "M14",
+  "M15",
+  "M16",
+  "M27h"
+ ],
+ "variants_passed": true,
+ "negatives_passed": false,
+ "passed": false,
+ "readback_ok": true,
+ "nulls_fail": true,
+ "floor1_ok": true,
+ "floors23_ok": true,
+ "controls_fail": true,
+ "variants": 76,
+ "left_out": [
+  3,
+  6,
+  12,
+  18,
+  24,
+  27
+ ],
+ "negatives": {
+  "plants": 23,
+  "own_pass": 22,
+  "drawn_pass": 10,
+  "negatives_pass": {
+   "garbled": 9,
+   "blind": 3,
+   "substitution": 8,
+   "noise": 0
+  },
+  "cross_pass": 220,
+  "cross": 506
+ }
+}

@@ -43,6 +43,14 @@ Measure   (24 Oct 2026, sieve_axes.MEASURE 2: readback on letters, neutral nulls
           and floors 2+3 as measure 2. The measure is the job's (--measure, default sieve_axes.MEASURE = 2): a job
           line of measure 2 names none and runs as before after the deploy; its check is sieve_pool_check.json,
           that of measure 3 sieve_pool_check_m3.json (CHECK_FILES); the jobs are sieve_pool_l2xd3<alphabet><des>_.
+          Measure 4 (26 Oct 2026, the review of 25 Oct): measure 3 with the F grid of sieve_grammar.F_GRID (F = share
+          of foreign pieces, up to the manuscript's 0.82 to 0.89, I140; measures 2 and 3 keep the grid they were
+          checked on, sieve_axes.f_grid) without SKIP_CELLS (inside nulls at F 0.82 and 0.89: no word of the
+          manuscript's length), the manuscript's bands from RemoteFox's reading of his pages (sieve_axes.band_readings)
+          and STRATIFIED scribes (one per unit C); jobs sieve_pool_l2xd4_, check sieve_pool_check_m4.json. A check
+          file carries its "f_grid", "skip" and "reading" (none: the old grid, nothing skipped, ZL) and check_record
+          refuses a run, a selfcheck or a negative part whose code scans otherwise (fail-loud); the parts of a check
+          carry "fg" and "rd" and a summary refuses a part of another grid or reading (the masks are laid out per F).
 Check     (check) planted machines over every value of every new axis (cell, graph, trigger, control, in and out ring,
           out mode arc, every driver incl. those of 23 Oct, every marker setting, null, state, q, unit C), each a
           readable machine; a plant of a new driver (sieve_axes.NEW_DRIVERS) also has its text read with the turns of
@@ -62,6 +70,18 @@ Check 3   (check --measure 3) check_variants: every plant under every value of t
           key, null_readback) fails; garbled and blind machines fail; floors 2+3 of the kept conditions of measure 2
           jointly >= 95 % over --draws draws; fold with the drawn key is measure 2's text: draw 1 compared bit for
           bit with the check of measure 2 (check-summary --measure 3 --m2-parts).
+Check 4   (check --measure 4) the variants of measure 3 whose plant fit_plant puts in the manuscript's shape (its
+          own text has the manuscript's word length, PLANT_SHAPE; 6 of 29 plants have no such text and are left out),
+          every variant with --draws draws on the grid of measure 4 (a skipped cell is a text that fails), the kept
+          set chosen from every candidate (no regress, nothing taken from measure 2; check_summary_m4).
+Negative  (negative --measure 4, negative-summary; blocker 4 of the review of 25 Oct 2026: every plant passed every
+          condition and a core passes when any of its 216 texts does, so nothing showed the sieve can fail) machines
+          that plainly do not write the manuscript (NEGATIVE_MACHINES: garbled, blind, substitution, noise) through
+          the run's own scan (scan: floors23_m1 with scan_fs, the bands, marks and scribes of the measure) must fail
+          against the manuscript's band of every hand; the manuscript's own text must pass it and its shuffles
+          (symbols in the line, words over the text) fail; in a plant's frame (its own text as the manuscript, as the
+          check) the plant must pass with its own scribe and the negatives fail; the other plants' machines with the
+          plant's scribe are reported (the mechanism alone). The summary decides the check file's "passed".
 Skip      (skip-pilot, 23 Oct 2026) whether the sieve sees the FULL periodic skip (every N letters, N 2..12): 240
           cores of l2 and each with a skip, cut mode, beside the twin with another seed as noise; if not, the axis
           belongs to the decryption, not to the sieve (skip-pilot-summary).
@@ -104,6 +124,11 @@ PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py check-
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py check-summary --measure 3 --span try/<part 1>.txt ... > sieve_pool_check_m3u_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py l2xd-jobs --space l2u --measure 3 --readback cut [--alphabet merge] [--key designed] > sieve_pool_l2u3_cut_jobs.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py summary --space l2u --measure 3 [--alphabet merge] [--key designed]
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py check-jobs --measure 4 --draws 20 --plants-per-part 4   (the parts of the check of measure 4)
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py check-summary --measure 4 try/<part 1>.txt ... > sieve_pool_check_m4_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py negative-jobs --measure 4 --plants-per-part 4   (after check-summary: the negative parts read its kept set)
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py negative-summary --measure 4 try/<part 1>.txt ... > sieve_pool_negative_m4_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py l2xd-jobs --measure 4 --readback cut > sieve_pool_l2xd4_cut_jobs.txt
 ~/voynich_venv/bin/python3 ../scripts/lamac_api.py try --timeout 3600 ../scripts/sieve_pool.py skip-pilot --pairs 0:40
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_pool.py skip-pilot-summary try/<part 1>.txt ... > sieve_pool_skip_pilot_run.txt
 """
@@ -126,6 +151,8 @@ import sieve_grammar as sg  # noqa: E402
 import sieve_targets as st  # noqa: E402
 import sieve_axes as sx  # noqa: E402
 import sieve_data  # noqa: E402
+import metrics  # noqa: E402
+import corpus  # noqa: E402
 
 SURVIVORS = Path("sieve_pool_survivors.txt")
 STATUS_DIR = Path("lamac_status")
@@ -242,7 +269,24 @@ def floor1_of(core: sx.Core) -> list[str]:
 
 
 # The check of each measure in its own file: a job of measure 2 keeps reading its check after measure 3 is deployed.
-CHECK_FILES = {2: "sieve_pool_check", 3: "sieve_pool_check_m3"}
+CHECK_FILES = {2: "sieve_pool_check", 3: "sieve_pool_check_m3", 4: "sieve_pool_check_m4"}
+# The cells of the scan a measure leaves out, (null mode, F) (26 Oct 2026, blocker 3 of the review of 25 Oct: inside
+# nulls at F >= 0.7 write words of 11 to 177 units). With inside nulls every letter's piece draws F/(1-F) null pieces,
+# so a word of pieces of >= 1 coarse symbol has M22 >= 1/(1-F): 5.6 at F 0.82 and 9.1 at 0.89, above every hand's band
+# (its top 3.86 to 3.97); over 120 floor-1 survivors 2 of 960 such texts lie in the band, at F 0.7 39 of 480 do and a
+# plant fits there (sieve_word_length_gate_run.txt), so 0.7 stays. M22 as a fixed gate was tried and dropped: a fresh
+# key moves the word length, plants hold it in 70 to 85 % of the draws (data/sieve_pool_check_m4_zl_run.txt).
+SKIP_CELLS = {4: (("inside", 0.82), ("inside", 0.89))}
+# The conditions a plant's own text must hold against the manuscript's band of its hand under the measure (fit_plant).
+PLANT_SHAPE = {4: ("M22",)}
+# Measures whose scan tries one scribe of every unit C (scribes_for).
+STRATIFIED = (4,)
+
+
+def scan_fs(measure: int, scribe: sx.Scribe) -> tuple[float, ...]:
+    """The F the scan of the measure writes the scribe's texts at: its grid without SKIP_CELLS."""
+    skip = SKIP_CELLS.get(measure, ())
+    return tuple(f for f in sx.f_grid(measure) if (scribe.null, f) not in skip)
 # The span spaces (measure 3 only) read the check of the span plants (check --measure 3 --span).
 CHECK_SPAN = "sieve_pool_check_m3u"
 
@@ -253,8 +297,7 @@ def kept_conditions(for_run: bool = False, measure: int | None = None, space: st
     run under that measure. A span space (SPAN_SPACES) reads CHECK_SPAN.
     """
     measure = sx.MEASURE if measure is None else measure
-    name = CHECK_SPAN if space in SPAN_SPACES else CHECK_FILES[measure]
-    data = sieve_data.load(name)
+    name, data = check_record(measure, space)
     if not data.get("passed"):
         raise SystemExit(f"scripts/{name}.json: the check did not pass, nothing runs")
     if for_run and data.get("measure", 1) != measure:
@@ -262,8 +305,38 @@ def kept_conditions(for_run: bool = False, measure: int | None = None, space: st
     return data["kept"]
 
 
-def scribes_for(seed: int, n: int = SCRIBES_PER_CORE) -> list[sx.Scribe]:
-    return random.Random(seed).sample(sx.SCRIBES, n)
+def check_record(measure: int, space: str = "l2xd") -> tuple[str, dict]:
+    """
+    The check file of the measure (CHECK_SPAN for a span space) and its content, refused (fail-loud) when it was made
+    on another F grid, other skipped cells or another reading of the manuscript than the code scans now: a check
+    without "f_grid" was made on sieve_axes.F_GRID_TO_25_OCT, one without "skip" with none, one without "reading" on ZL.
+    """
+    name = CHECK_SPAN if space in SPAN_SPACES else CHECK_FILES[measure]
+    data = sieve_data.load(name)
+    grid = tuple(data.get("f_grid", sx.F_GRID_TO_25_OCT))
+    if grid != sx.f_grid(measure):
+        raise SystemExit(f"scripts/{name}.json: its kept set was checked on the F grid {grid}, measure {measure} scans {sx.f_grid(measure)}: run its check again")
+    skip = tuple(tuple(x) for x in data.get("skip", ()))
+    if skip != SKIP_CELLS.get(measure, ()):
+        raise SystemExit(f"scripts/{name}.json: checked with the cells {skip} left out, measure {measure} leaves out {SKIP_CELLS.get(measure, ())}: run its check again")
+    reading = data.get("reading", "zl")
+    if reading != sx.reading_of(measure):
+        raise SystemExit(f"scripts/{name}.json: checked against the manuscript read as {reading!r}, measure {measure} reads {sx.reading_of(measure)!r}: run its check again")
+    return name, data
+
+
+def scribes_for(seed: int, n: int = SCRIBES_PER_CORE, measure: int | None = None) -> list[sx.Scribe]:
+    """
+    The scribe settings a core's floors 2+3 scan, drawn by the core's seed. Under a STRATIFIED measure one of every
+    unit C (in a drawn order, cycled for n > 4): the unit C sets the word length (sieve_word_length_gate_run.txt),
+    and 4 settings drawn from all 672 miss a given unit C with probability 0.32.
+    """
+    rng = random.Random(seed)
+    if measure not in STRATIFIED:
+        return rng.sample(sx.SCRIBES, n)
+    units = list(sx.UNITS_OF_C)
+    rng.shuffle(units)
+    return [rng.choice([s for s in sx.SCRIBES if s.unit == units[k % len(units)]]) for k in range(n)]
 
 
 READBACK_MODES = ("mark", "cut", "complement")
@@ -321,7 +394,7 @@ def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_
             memo[key] = sx.judge_readback(device, core, seed, measure=measure)
         rb = memo[key]
     out["rb"] = round(rb["amb2"], 3)
-    if measure == 3:
+    if measure in sx.LM_MEASURES:
         out["lm"] = round(rb["lmcer"], 4)
         out["lmk"] = [round(x, 4) for x in rb["lmk"]]
     out["lost"] = round(rb["lost"], 3)
@@ -334,19 +407,20 @@ def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_
         return out
     rng = random.Random(seed)
     mo = mark_only(kept)
+    ms_bands = sx.bands(sx.band_readings(measure))
     hands = {}
     for hand in sx.HANDS:
         marks = mo.get(hand, [])
         fails: set[str] | None = None
         rec = {"p": False, "t": 0}
         mk = {c: [None, False, 0, 0] for c in marks}
-        for scribe in scribes_for(seed, scribes):
+        for scribe in scribes_for(seed, scribes, measure):
             if memo is None:
-                r = floors23_m1(device, core, scribe, hand, kept, rng, marks)
+                r = floors23_m1(device, core, scribe, hand, kept, rng, marks, scan_fs(measure, scribe), ms_bands[hand])
             else:
                 key = ("f23", hand, str(scribe), sx.text_group(core, scribe))
                 if key not in memo:
-                    memo[key] = floors23_m1(device, core, scribe, hand, kept, random.Random(f"{seed}/{hand}/{scribe}"), marks)
+                    memo[key] = floors23_m1(device, core, scribe, hand, kept, random.Random(f"{seed}/{hand}/{scribe}"), marks, scan_fs(measure, scribe), ms_bands[hand])
                 r = memo[key]
             rec["t"] += r["texts"]
             if marks:
@@ -378,7 +452,7 @@ def evaluate(index: int, core: sx.Core, kept: list[str], scribes: int = SCRIBES_
     return out
 
 
-def floors23_m1(device: sx.Device, core: sx.Core, scribe: sx.Scribe, hand: str, kept: list[str], rng: random.Random, marks: list[str] = ()) -> dict:
+def floors23_m1(device: sx.Device, core: sx.Core, scribe: sx.Scribe, hand: str, kept: list[str], rng: random.Random, marks: list[str] = (), fs: tuple[float, ...] | None = None, band: dict | None = None) -> dict:
     """
     sieve_axes.floors23, and whether the seam M1 is inside the hand's band in SOME text of the scan (M1 on its own,
     not jointly: the check kept it at 95 % alone and dropped it from the joint set over one plant). Once the kept
@@ -394,8 +468,13 @@ def floors23_m1(device: sx.Device, core: sx.Core, scribe: sx.Scribe, hand: str, 
     the first failing condition (with marks, while the cut has not passed, at the first failing condition that is
     not a mark). Lazy leaves rng where a full measure leaves it, so the next text, scribe and hand draw the same
     numbers; the verdict, "fails" (failing in every text), "mk" and "texts" are those of measuring every condition.
+
+    fs: the F of the scan (scan_fs of the measure; None: sieve_axes.AXIS_F). band: the band of every condition
+    (default the manuscript's of the hand from the ZL text, sieve_axes.bands(); a measure reading otherwise passes its
+    own, band_readings; the negative control passes a plant's own text's).
     """
-    band = sx.bands()[hand]
+    band = sx.bands()[hand] if band is None else band
+    fs = sx.AXIS_F if fs is None else fs
     want = set(kept) | {"M1"}
     cut = [c for c in kept if c not in marks]
     order = list(sg.LANGUAGES)
@@ -420,7 +499,7 @@ def floors23_m1(device: sx.Device, core: sx.Core, scribe: sx.Scribe, hand: str, 
     by_rank = sorted(kept, key=lambda c: rank.get(c, len(rank)))
     for group in order:
         key_seed = rng.randrange(2**31)
-        for f in sx.AXIS_F:
+        for f in fs:
             pages, _ = sx.generate(device, core, scribe, group, f, random.Random(key_seed), hand)
             texts += 1
             if passed_at is not None:
@@ -848,7 +927,7 @@ def summary(args: argparse.Namespace) -> None:
     measure = getattr(args, "measure", sx.MEASURE)
     space = args.space if getattr(args, "space", "l2xd") in SPAN_SPACES else "l2xd"
     records = load_records(args.files, measure=measure, alphabet=getattr(args, "alphabet", "fold"), key=getattr(args, "key", "drawn"), space=space)
-    if measure == 3:
+    if measure in sx.LM_MEASURES:
         lm_rejudge(records, getattr(args, "lm_tau", None))
     print("SUMMARY of the sieve pool: survivors per hand and axis value (share of all cores of the value that survive")
     print("every floor for the hand; n = cores with the value). A lower bound: SCRIBES_PER_CORE scribe settings a core.")
@@ -890,10 +969,10 @@ def summary(args: argparse.Namespace) -> None:
 
 
 def survivors_file(measure: int, alphabet: str, key: str, space: str = "l2xd") -> Path:
-    """SURVIVORS for measure 2 (as before); measure 3 a file of its own per alphabet and key (and span space)."""
+    """SURVIVORS for measure 2 (as before); measures 3 and 4 a file of their own per alphabet and key (and span space)."""
     if measure < 3:
         return SURVIVORS
-    return Path(f"sieve_pool_survivors_m3{'' if space == 'l2xd' else '_' + space}{'' if alphabet == 'fold' else '_' + alphabet}{'' if key == 'drawn' else '_designed'}.txt")
+    return Path(f"sieve_pool_survivors_m{measure}{'' if space == 'l2xd' else '_' + space}{'' if alphabet == 'fold' else '_' + alphabet}{'' if key == 'drawn' else '_designed'}.txt")
 
 
 LM_THRESHOLDS = (0.02, 0.05, 0.10, 0.15, 0.20, 0.30)
@@ -1075,7 +1154,7 @@ def l2xd_jobs(readback: str, files: list[str], alphabet: str = "fold", measure: 
     tag = f"sieve_pool_{space_name}{measure if measure > 1 else ''}{'' if alphabet == 'fold' else alphabet}{'' if key == 'drawn' else 'des'}_{JOB_TAG[readback]}"
     taken = taken_shards(readback, files) if measure == 1 else set()
     left = [s for s in range(n) if s not in taken]
-    per = PER_JOB_M3[alphabet, key][0] if measure == 3 else SINGLES_PER_JOB[readback]
+    per = PER_JOB_M3[alphabet, key][0] if measure in sx.LM_MEASURES else SINGLES_PER_JOB[readback]
     singles = [left[j : j + per] for j in range(0, len(left), per)]
     single_lines = [f"{head} --shards {n} --l2x-shards {','.join(map(str, ss))} --job {tag}s{ss[0]}n{len(ss)}" for ss in singles]
     classes = blind_classes(space_name)
@@ -1083,7 +1162,7 @@ def l2xd_jobs(readback: str, files: list[str], alphabet: str = "fold", measure: 
     space = space_of(space_name)
     twins = {(p, a) for p, a, f1 in classes if f1 and twin_index(space, space.index_of(p, 0, a)) is not None}
     units = [(p, a, lo, hi) for p, a, f1 in classes if f1 and (p, a) not in twins and axes_apply(space.program(p), alphabet, key) for lo, hi in blocks]
-    per_block = PER_JOB_M3[alphabet, key][1] if measure == 3 else BLOCKS_PER_JOB[readback]
+    per_block = PER_JOB_M3[alphabet, key][1] if measure in sx.LM_MEASURES else BLOCKS_PER_JOB[readback]
     if per_block == 1:
         class_lines = [f"{head} --units {p}.{a}.{lo}.{hi} --job {tag}c{p}_{a}_{lo}" for p, a, lo, hi in units]
     else:
@@ -1249,9 +1328,59 @@ def span_plants() -> list[tuple[sx.Core, sx.Scribe, str]]:
     return out
 
 
-def plant_at(i: int) -> tuple[sx.Core, sx.Scribe, str]:
-    """Plant i of the check: plants() below SPAN_BASE, span_plants() from it."""
-    return plants()[i] if i < SPAN_BASE else span_plants()[i - SPAN_BASE]
+def plant_at(i: int, measure: int = 3) -> tuple[sx.Core, sx.Scribe, str]:
+    """
+    Plant i of the check: plants() below SPAN_BASE, span_plants() from it. Under a measure with a PLANT_SHAPE its
+    scribe's unit C is the one fit_plant found (the plant in the manuscript's shape).
+    """
+    core, scribe, name = plants()[i] if i < SPAN_BASE else span_plants()[i - SPAN_BASE]
+    if PLANT_SHAPE.get(measure):
+        fit = fit_plant(i, measure)
+        if fit is not None:
+            scribe = dataclasses.replace(scribe, unit=fit["unit"])
+    return core, scribe, name
+
+
+FIT_TRIES = 16
+_FIT: dict[tuple[int, int], dict | None] = {}
+
+
+def fit_plant(i: int, measure: int) -> dict | None:
+    """
+    A plant in the manuscript's shape (skill voynich-dev: the plant in the shape of the manuscript): its own
+    'manuscript' (draw 0) must hold every condition of PLANT_SHAPE (the word length) against the manuscript's band of
+    its hand, or the check tests a text the manuscript is not (until 26 Oct the plants' own texts had 4.7 to 73
+    symbols a word against the manuscript's 2.4 to 4.0, sieve_f_regime_check_run.txt). Tried in order: the
+    plant's own unit C, then the next ones of UNITS_OF_C, each with FIT_TRIES draws of language and F (uniform in the
+    hull of the measure's grid); the first that holds. None: no unit C of the plant's machine writes words of the
+    manuscript's length (the plant is left out of the check and reported).
+    """
+    if (i, measure) in _FIT:
+        return _FIT[i, measure]
+    core, scribe, _ = plants()[i] if i < SPAN_BASE else span_plants()[i - SPAN_BASE]
+    device = device_of(core.program)
+    hand = sx.HANDS[i % 3]
+    band = sx.bands(sx.band_readings(measure))[hand]
+    grid = sx.f_grid(measure)
+    units = list(sx.UNITS_OF_C)
+    start = units.index(scribe.unit)
+    out = None
+    tries = 0
+    for unit in units[start:] + units[:start]:
+        for t in range(FIT_TRIES):
+            tries += 1
+            seed = SEED * 7919 + i + 100_003 * (1 + t + FIT_TRIES * units.index(unit))
+            pick = random.Random(seed)
+            group, f = pick.choice(sg.LANGUAGES), pick.uniform(grid[0], grid[-1])
+            pages, _ = sx.generate(device, core, dataclasses.replace(scribe, unit=unit), group, f, random.Random(seed), hand)
+            values = st.measures(pages, random.Random(seed), set(PLANT_SHAPE[measure]))
+            if all(sg.inside(values[g], *band[g]) for g in PLANT_SHAPE[measure]):
+                out = {"unit": unit, "group": group, "f": round(f, 4), "seed": seed, "tries": tries}
+                break
+        if out:
+            break
+    _FIT[i, measure] = out
+    return out
 
 
 def spoke_twin(core: sx.Core) -> sx.Core:
@@ -1277,10 +1406,23 @@ def candidates() -> list[str]:
     return [c for c, v in sg.load_targets()["conditions"].items() if v["floor"] in (2, 3) and c not in NOT_CANDIDATES]
 
 
-def centre_of(i: int) -> tuple[str, float]:
-    """The language and F of plant i's own 'manuscript' (F anywhere in the range, not on the grid)."""
+def centre_of(i: int, measure: int = 3) -> tuple[str, float]:
+    """
+    The language and F of plant i's own 'manuscript' (F anywhere in the hull of the measure's grid, not on the grid);
+    under a measure with a PLANT_SHAPE the fit of fit_plant.
+    """
+    if PLANT_SHAPE.get(measure):
+        fit = fit_plant(i, measure)
+        if fit is None:
+            raise ValueError(f"plant {i} has no text of the manuscript's shape under measure {measure} (fit_plant)")
+        return fit["group"], fit["f"]
+    grid = sx.f_grid(measure)
     rng = random.Random(SEED * 7919 + i)
-    return rng.choice(sg.LANGUAGES), rng.uniform(*sg.F_RANGE)
+    return rng.choice(sg.LANGUAGES), rng.uniform(grid[0], grid[-1])
+
+
+def centre_seed(i: int, measure: int = 3) -> int:
+    return fit_plant(i, measure)["seed"] if PLANT_SHAPE.get(measure) else SEED * 7919 + i
 
 
 def draw_languages(i: int, d: int) -> list[str]:
@@ -1290,21 +1432,22 @@ def draw_languages(i: int, d: int) -> list[str]:
     return [own] + others
 
 
-def check_text(i: int, d: int, l: int, fi: int, device: sx.Device | None = None, core: sx.Core | None = None) -> dict[str, float]:
+def check_text(i: int, d: int, l: int, fi: int, device: sx.Device | None = None, core: sx.Core | None = None, measure: int = 3) -> dict[str, float]:
     """
-    Plant i, draw d (0 = its own 'manuscript'), language l of the draw, F index fi: the values of every candidate.
-    device: another Device of the plant's program (one built under sieve_grammar.bench_reading for the bench as e).
-    core: the plant's core under other axes (check_variants), the plant's scribe and seeds.
+    Plant i, draw d (0 = its own 'manuscript'), language l of the draw, F index fi of the measure's grid: the values
+    of every candidate. device: another Device of the plant's program (one built under
+    sieve_grammar.bench_reading for the bench as e). core: the plant's core under other axes (check_variants), the
+    plant's scribe and seeds.
     """
-    plant, scribe, _ = plant_at(i)
+    plant, scribe, _ = plant_at(i, measure)
     core = core or plant
     device = device or device_of(core.program)
     if d == 0:
-        rng = random.Random(SEED * 7919 + i)
-        group, f = centre_of(i)
+        rng = random.Random(centre_seed(i, measure))
+        group, f = centre_of(i, measure)
     else:
         rng = random.Random(SEED * 1_000_003 + i * 10007 + d * 101 + l)
-        group, f = draw_languages(i, d)[l], sx.AXIS_F[fi]
+        group, f = draw_languages(i, d)[l], sx.f_grid(measure)[fi]
     pages, _ = sx.generate(device, core, scribe, group, f, rng, sx.HANDS[i % 3])
     return st.measures(pages, rng, set(candidates()))
 
@@ -1319,11 +1462,11 @@ def status_name(args: argparse.Namespace) -> str | None:
     return stem if stem.startswith("try_") else None
 
 
-def bench_centre(i: int, core: sx.Core | None = None) -> dict[str, float]:
+def bench_centre(i: int, core: sx.Core | None = None, measure: int = 3) -> dict[str, float]:
     """Plant i's own 'manuscript' read with the bare bench as e: the wheel's pieces and the nulls (same seed, fresh Device)."""
     core = core or plant_at(i)[0]
     with sg.bench_reading("e"):
-        return check_text(i, 0, 0, 0, sx.Device(sg.wheel(), core.program), core)
+        return check_text(i, 0, 0, 0, sx.Device(sg.wheel(), core.program), core, measure)
 
 
 def hull(a: tuple[float | None, float | None], b: tuple[float | None, float | None]) -> tuple[float | None, float | None]:
@@ -1372,7 +1515,7 @@ def check_part(args: argparse.Namespace) -> None:
         raise ValueError(f"{len(codes)} candidates do not fit the 32-bit masks of pack_masks")
     name = status_name(args)
     print(f"CHECK PART plants {a}:{b} of {len(ps)}; candidates {' '.join(codes)}", flush=True)
-    per_plant = SEEDS + 1 + DRAWS * CHECK_LANGUAGES * len(sx.AXIS_F)
+    per_plant = SEEDS + 1 + DRAWS * CHECK_LANGUAGES * len(sx.f_grid(2))
     progress = Progress(name, (b - a) * per_plant, 0) if name else None
     if a == 0:
         garbled_core = sx.Core(sg.Program((2, "sign"), (), (2, "spoke")), "line", 1, "one")
@@ -1403,7 +1546,7 @@ def check_part(args: argparse.Namespace) -> None:
         masks, xee, xe = [], [], []
         for d in range(1, DRAWS + 1):
             for l in range(CHECK_LANGUAGES):
-                for fi in range(len(sx.AXIS_F)):
+                for fi in range(len(sx.f_grid(2))):
                     v = check_text(i, d, l, fi)
                     bits = sum(1 << k for k, c in enumerate(codes) if c in nan or sg.inside(v[c], *bands[c]))
                     out_ee = sum(1 << k for k, c in enumerate(codes) if c not in nan and not sg.inside(v[c], *band_ee[c]))
@@ -1416,7 +1559,7 @@ def check_part(args: argparse.Namespace) -> None:
                         progress.put(f"plant {i} texts")
         print(f"  plant {i}: {core} || {scribe} ({label})", flush=True)
         shift = {c: round(centre_e[c] - centre[c], 4) for c in codes if c not in nan}
-        print("RESULT " + json.dumps({"kind": "plant", "i": i, "core": str(core), "f1": f1, "rb": rb, "tw": tw, "nan": nan, "codes": codes, "packed": pack_masks(masks, xee, xe), "shift": shift}), flush=True)
+        print("RESULT " + json.dumps({"kind": "plant", "i": i, "core": str(core), "fg": list(sx.f_grid(2)), "f1": f1, "rb": rb, "tw": tw, "nan": nan, "codes": codes, "packed": pack_masks(masks, xee, xe), "shift": shift}), flush=True)
     if progress:
         progress.put("done", force=True)
 
@@ -1431,6 +1574,8 @@ def check_summary(args: argparse.Namespace) -> None:
             if not line.startswith("RESULT "):
                 continue
             r = json.loads(line[7:])
+            if r["kind"] == "plant" and tuple(r.get("fg", sx.F_GRID_TO_25_OCT)) != sx.f_grid(2):
+                raise SystemExit(f"{path}: a part on the F grid {r['fg']}, the check of measure 2 scans {sx.f_grid(2)}")
             if r["kind"] == "garbled":
                 garbled = r
             elif r["core"] == str(ps[r["i"]][0]):
@@ -1445,15 +1590,15 @@ def check_summary(args: argparse.Namespace) -> None:
     print(f"  {len(ps)} plants; plant i in the shape of hand {', '.join(sx.HANDS)}[i % 3]; scribe axes cycled; errors only local ({sx.ERRORS:.0%}:")
     print("  a wrong piece or a copy error inside a piece, never a slipped state). Parts run in the pool (check --plants a:b).")
     print(f"  floor 1 against the plant's own M19/M22; readback over {SEEDS} seeds (3 keys each); floors 2+3 against the")
-    print(f"  plant's own text +- tol over {DRAWS} draws x {CHECK_LANGUAGES} languages (its own + {CHECK_LANGUAGES - 1} drawn) x F {sx.AXIS_F}; candidates {', '.join(codes)}.")
+    print(f"  plant's own text +- tol over {DRAWS} draws x {CHECK_LANGUAGES} languages (its own + {CHECK_LANGUAGES - 1} drawn) x F {sx.f_grid(2)}; candidates {', '.join(codes)}.")
     print(PREDICTION)
     for i, (core, scribe, name) in enumerate(ps):
         print(f"  plant {i:2} hand {sx.HANDS[i % 3]}: {core} || {scribe}   ({name})")
     if missing or garbled is None:
         print(f"  INCOMPLETE: plants missing {missing}, garbled {'missing' if garbled is None else 'present'}")
         return
-    texts = DRAWS * CHECK_LANGUAGES * len(sx.AXIS_F)
-    per_draw = CHECK_LANGUAGES * len(sx.AXIS_F)
+    texts = DRAWS * CHECK_LANGUAGES * len(sx.f_grid(2))
+    per_draw = CHECK_LANGUAGES * len(sx.f_grid(2))
 
     def p_pass(i: int, cs: list[str], alone: str | None = None) -> float:
         """alone: None the hull (the verdict), "xee" / "xe" the band of the e e / e centre alone."""
@@ -1562,12 +1707,13 @@ NULL_SEEDS = 5
 DRAWS_M3 = 6
 
 
-def check_variants(span: bool = False) -> list[tuple[int, sx.Core]]:
+def check_variants(span: bool = False, measure: int = 3) -> list[tuple[int, sx.Core]]:
     """
     (plant, core) for every value of the axes of measure 3 a plant can take: fold with the drawn key always; with the
     designed key where the input has >= FOLD_LETTERS cells; merge and drop, each with both keys, where it has fewer.
     span: the span plants (SPAN_BASE + k), fold only where the input has >= FOLD_LETTERS cells (a plant must read
-    back, and 19 letters on 16 cells do not), else merge and drop with both keys.
+    back, and 19 letters on 16 cells do not), else merge and drop with both keys. A measure with a PLANT_SHAPE leaves out the
+    plants fit_plant finds no text of the manuscript's shape for.
     """
     if span:
         out = []
@@ -1579,6 +1725,8 @@ def check_variants(span: bool = False) -> list[tuple[int, sx.Core]]:
         return out
     out = []
     for i, (core, _, _) in enumerate(plants()):
+        if PLANT_SHAPE.get(measure) and fit_plant(i, measure) is None:
+            continue
         out.append((i, core))
         if len(device_of(core.program).cells) >= sg.FOLD_LETTERS:
             out.append((i, with_axes(core, "fold", "designed")))
@@ -1638,20 +1786,29 @@ def read_by(device: sx.Device, core: sx.Core, seed: int, reader_device: sx.Devic
     return {"lmcer": best, "passed": best <= sx.TAU}
 
 
-def variant_masks(i: int, core: sx.Core, draws: int, codes: list[str]) -> tuple[list[str], list[int]]:
-    """As check_part for one plant under the variant's core: the candidates without a value and the masks of draws 1..draws."""
+def variant_masks(i: int, core: sx.Core, draws: int, codes: list[str], measure: int = 3) -> tuple[list[str], list[int]]:
+    """
+    As check_part for one plant under the variant's core: the candidates without a value and the masks of draws
+    1..draws over the measure's grid; a cell of SKIP_CELLS for the plant's scribe is not written (mask 0, as the run
+    never writes it).
+    """
     tg = sg.load_targets()
     conditions, targets = tg["conditions"], tg["targets"]
     targets_e = sieve_data.load("sieve_targets")["variants"][st.BENCH_VARIANTS["plain"]]["targets"]
-    centre = check_text(i, 0, 0, 0, core=core)
-    centre_e = bench_centre(i, core)
+    centre = check_text(i, 0, 0, 0, core=core, measure=measure)
+    centre_e = bench_centre(i, core, measure)
     nan = [c for c in codes if centre[c] != centre[c] or centre_e[c] != centre_e[c]]
     bands = {c: hull(sg.band_around(centre, targets, conditions, c), sg.band_around(centre_e, targets_e, conditions, c)) for c in codes if c not in nan}
+    scribe = plant_at(i, measure)[1]
+    written = scan_fs(measure, scribe)
     masks = []
     for d in range(1, draws + 1):
         for l in range(CHECK_LANGUAGES):
-            for fi in range(len(sx.AXIS_F)):
-                v = check_text(i, d, l, fi, core=core)
+            for fi, f in enumerate(sx.f_grid(measure)):
+                if f not in written:
+                    masks.append(0)
+                    continue
+                v = check_text(i, d, l, fi, core=core, measure=measure)
                 masks.append(sum(1 << k for k, c in enumerate(codes) if c in nan or sg.inside(v[c], *bands[c])))
     return nan, masks
 
@@ -1666,35 +1823,41 @@ def check_part_m3(args: argparse.Namespace) -> None:
     NULL_SEEDS readbacks by the reader without the axis (twin_readback) [lm, passed].
     """
     span = getattr(args, "span", False)
-    variants = check_variants(span)
+    measure = getattr(args, "measure", 3)
+    if measure == 4 and span:
+        raise SystemExit("--span: the span plants are checked under measure 3 only")
+    variants = check_variants(span, measure)
     a, b = (int(x) for x in args.plants.split(":"))
     b = min(b, len(variants))
     codes = candidates()
+    if len(codes) > 32:
+        raise ValueError(f"{len(codes)} bits do not fit the 32-bit masks of pack_masks")
     name = status_name(args)
-    print(f"CHECK PART measure 3{' span' if span else ''}, variants {a}:{b} of {len(variants)}; draws {args.draws}; candidates {' '.join(codes)}", flush=True)
+    print(f"CHECK PART measure {measure}{' span' if span else ''}, variants {a}:{b} of {len(variants)}; draws {args.draws}; F grid {sx.f_grid(measure)}; candidates {' '.join(codes)}", flush=True)
     progress = Progress(name, b - a, 0) if name else None
     if a == 0:
         core = sx.Core(sg.Program((2, "sign"), (), (2, "spoke")), "line", 1, "one")
         for kind, device in (("garbled", Garbled(sg.wheel(), core.program)), ("blind", Blind(sg.wheel(), core.program))):
-            g = sx.judge_readback(device, core, 1, measure=3)
+            g = sx.judge_readback(device, core, 1, measure=measure)
             print("RESULT " + json.dumps({"kind": kind, "lm": round(g["lmcer"], 4), "amb2": round(g["amb2"], 3), "passed": g["passed"]}), flush=True)
     for j in range(a, b):
         i, core = variants[j]
         device = device_of(core.program)
         rb = []
         for s_ in range(SEEDS):
-            r = sx.judge_readback(device, core, 1000 * i + s_, measure=3)
+            r = sx.judge_readback(device, core, 1000 * i + s_, measure=measure)
             rb.append([round(r["lmcer"], 4), r["passed"], round(r["lost"], 3), round(r["amb2"], 3)])
         null = []
         for s_ in range(NULL_SEEDS):
             r = null_readback(device, core, 1000 * i + s_)
             null.append([round(r["lmcer"], 4), r["passed"]])
         twin = [[round(r["lmcer"], 4), r["passed"]] for r in (twin_readback(device, core, 1000 * i + s_) for s_ in range(NULL_SEEDS))] if span else None
-        draws = min(1, args.draws) if (core.alphabet, core.key) == ("fold", "drawn") and not span else args.draws
-        nan, masks = variant_masks(i, core, draws, codes) if draws else ([], [])
-        centre = check_text(i, 0, 0, 0, core=core)
+        draws = min(1, args.draws) if (core.alphabet, core.key) == ("fold", "drawn") and not span and measure == 3 else args.draws
+        nan, masks = variant_masks(i, core, draws, codes, measure) if draws else ([], [])
+        centre = check_text(i, 0, 0, 0, core=core, measure=measure)
         f1 = sg.floor1(sx.static(device, core), centre["M19"], centre["M22"])
-        print("RESULT " + json.dumps({"kind": "variant", "j": j, "i": i, "core": str(core), "f1": f1, "rb": rb, "null": null, **({"twin": twin} if span else {}), "draws": draws, "codes": codes, "nan": nan, "packed": pack_masks(masks) if masks else ""}), flush=True)
+        fit = {"fit": fit_plant(i, measure)} if PLANT_SHAPE.get(measure) else {}
+        print("RESULT " + json.dumps({"kind": "variant", "j": j, "i": i, "core": str(core), "mv": measure, "fg": list(sx.f_grid(measure)), "rd": sx.reading_of(measure), **fit, "f1": f1, "rb": rb, "null": null, **({"twin": twin} if span else {}), "draws": draws, "codes": codes, "nan": nan, "packed": pack_masks(masks) if masks else ""}), flush=True)
         if progress:
             progress.done += 1
             progress.put(f"variant {j}")
@@ -1710,7 +1873,8 @@ def check_summary_m3(args: argparse.Namespace) -> None:
     spaces run with.
     """
     span = getattr(args, "span", False)
-    variants = check_variants(span)
+    measure = getattr(args, "measure", 3)
+    variants = check_variants(span, measure)
     recs: dict[int, dict] = {}
     controls: dict[str, dict] = {}
     for path in args.files:
@@ -1718,11 +1882,20 @@ def check_summary_m3(args: argparse.Namespace) -> None:
             if not line.startswith("RESULT "):
                 continue
             r = json.loads(line[7:])
+            if r["kind"] == "variant":
+                grid = tuple(r.get("fg", sx.F_GRID_TO_25_OCT))
+                if r.get("mv", 3) != measure or grid != sx.f_grid(measure):
+                    raise SystemExit(f"{path}: a part of measure {r.get('mv', 3)} on the F grid {grid}; this summary is of measure {measure}, grid {sx.f_grid(measure)}")
+                if r.get("rd", "zl") != sx.reading_of(measure):
+                    raise SystemExit(f"{path}: a part made against the manuscript read as {r.get('rd', 'zl')!r} (its plants' fit), measure {measure} reads {sx.reading_of(measure)!r}: run it again")
             if r["kind"] in ("garbled", "blind"):
                 controls[r["kind"]] = r
             elif r["kind"] == "variant" and r["core"] == str(variants[r["j"]][1]):
                 r["masks"] = unpack_masks(r["packed"], 1)[0] if r["packed"] else []
                 recs[r["j"]] = r
+    if measure == 4:
+        check_summary_m4(variants, recs, controls)
+        return
     kept2 = kept_conditions(measure=3 if span else 2)
     if span:
         print("CHECK of the span plants under measure 3 (the output from the unit entered, sieve_grammar Span): the readback by")
@@ -1748,7 +1921,7 @@ def check_summary_m3(args: argparse.Namespace) -> None:
     need = sum(1 << codes.index(c) for c in kept)
 
     def joint(r: dict, cs: int) -> float | None:
-        per = CHECK_LANGUAGES * len(sx.AXIS_F)
+        per = CHECK_LANGUAGES * len(sx.f_grid(3))
         if not r["masks"]:
             return None
         nan = sum(1 << codes.index(c) for c in r["nan"])
@@ -1780,7 +1953,7 @@ def check_summary_m3(args: argparse.Namespace) -> None:
                     x = json.loads(line[7:])
                     if x.get("kind") == "plant":
                         m2[x["i"]] = unpack_masks(x["packed"])[0] if "packed" in x else [int(h, 16) for h in x["masks"]]
-        per = CHECK_LANGUAGES * len(sx.AXIS_F)
+        per = CHECK_LANGUAGES * len(sx.f_grid(3))
         same = [j for j, (i, core) in enumerate(variants) if (core.alphabet, core.key) == ("fold", "drawn") and i in m2 and recs[j]["masks"] == m2[i][:per]]
         base = [j for j, (i, core) in enumerate(variants) if (core.alphabet, core.key) == ("fold", "drawn") and recs[j]["masks"]]
         regress = len(same) == len(base) == len(plants())
@@ -1801,7 +1974,7 @@ def kept_m3(recs: dict[int, dict], drawn: list[int], kept2: list[str], codes: li
     variant passes it in >= KEEP of its draws, then while some variant's joint is under KEEP the condition whose
     removal raises the lowest joint most is dropped. Prints what it drops.
     """
-    per = CHECK_LANGUAGES * len(sx.AXIS_F)
+    per = CHECK_LANGUAGES * len(sx.f_grid(3))
 
     def p_pass(j: int, cs: list[str]) -> float:
         r = recs[j]
@@ -1822,6 +1995,310 @@ def kept_m3(recs: dict[int, dict], drawn: list[int], kept2: list[str], codes: li
         joint = [p_pass(j, keep) for j in drawn]
         print(f"  joint under {KEEP:.0%}: dropped {worst}; joint min now {min(joint):.0%}")
     return keep
+
+
+def check_summary_m4(variants: list[tuple[int, sx.Core]], recs: dict[int, dict], controls: dict[str, dict]) -> None:
+    """
+    The check of measure 4 (26 Oct 2026): the variants of measure 3 whose plant is in the manuscript's shape
+    (fit_plant), on the F grid of measure 4 without SKIP_CELLS, every variant with its draws (no regress: measure 2's
+    check is of the old grid), the kept set chosen from every candidate (not narrowed from measure 2's). Writes
+    sieve_pool_check_m4.json with "passed" false: the negative control (negative, negative-summary) decides it.
+    """
+    measure = 4
+    print(f"CHECK of the sieve pool under measure 4: measure 3 on the F grid {sx.f_grid(measure)} without the cells {SKIP_CELLS[measure]},")
+    print(f"  the manuscript's bands from the text read as {sx.reading_of(measure)!r}, the scribes of a core one per unit C, plants in the manuscript's")
+    print(f"  shape (fit_plant: the plant's own text holds {', '.join(PLANT_SHAPE[measure])} in the manuscript's band; {FIT_TRIES} draws of language and F a unit C,")
+    print(f"  own unit first). readback: {SEEDS} seeds (3 keys each), lmcer <= {sx.TAU}; null: a wrong key, {NULL_SEEDS} seeds, must fail; garbled and")
+    print("  blind must fail; floors 2+3: the kept set chosen from every candidate over the variants' draws (own text +- tol).")
+    print(PREDICTION_M4)
+    left = [i for i in range(len(plants())) if fit_plant(i, measure) is None]
+    print(f"\n  plants left out (no text of the manuscript's word length): {', '.join(map(str, left)) or 'none'}")
+    for i, (core, scribe, name) in enumerate(plants()):
+        fit = fit_plant(i, measure)
+        if fit:
+            print(f"   plant {i:2} hand {sx.HANDS[i % 3]}: unit {scribe.unit} -> {fit['unit']}, centre {fit['group']} F {fit['f']:.3f} after {fit['tries']} tries  ({name})")
+    missing = [j for j in range(len(variants)) if j not in recs]
+    if missing or len(controls) < 2:
+        print(f"  INCOMPLETE: variants missing {missing}, controls {sorted(controls)}")
+        return
+    bits = recs[0]["codes"]
+    codes = [c for c in bits if c in candidates()]
+    grid = sx.f_grid(measure)
+    per = CHECK_LANGUAGES * len(grid)
+    # The summary holds SKIP_CELLS itself: a text of a cell left out never passes, whether the part wrote it or not.
+    written = {j: [grid[k % len(grid)] in scan_fs(measure, plant_at(i, measure)[1]) for k in range(per)] for j, (i, _) in enumerate(variants)}
+
+    def p_pass(j: int, cs: list[str]) -> float:
+        r = recs[j]
+        need = sum(1 << bits.index(c) for c in cs)
+        nan = sum(1 << bits.index(c) for c in r["nan"])
+        return statistics.fmean(any(w and (m | nan) & need == need for m, w in zip(r["masks"][d * per : (d + 1) * per], written[j])) for d in range(r["draws"]))
+
+    js = list(range(len(variants)))
+    keep = []
+    for c in codes:
+        rates = [p_pass(j, [c]) for j in js]
+        low = min(rates)
+        print(f"  {c:5} P(pass) min over {len(js)} variants {low:4.0%}  {'KEEP' if low >= KEEP else 'DROP'}" + ("" if low >= KEEP else "  (under: " + ", ".join(f"{j}/p{variants[j][0]} {rates[j]:.0%}" for j in js if rates[j] < KEEP)[:160] + ")"))
+        if low >= KEEP:
+            keep.append(c)
+    joint = [p_pass(j, keep) for j in js]
+    while keep and min(joint) < KEEP:
+        worst = max(keep, key=lambda c: (min(p_pass(j, [k for k in keep if k != c]) for j in js), statistics.fmean(p_pass(j, [k for k in keep if k != c]) for j in js)))
+        keep.remove(worst)
+        joint = [p_pass(j, keep) for j in js]
+        print(f"  joint under {KEEP:.0%}: dropped {worst}; joint min now {min(joint):.0%}")
+    print(f"\n  kept under measure 4: {', '.join(keep)}")
+    print("\n  PER VARIANT: floor 1; readback (lmcer median); null fails; floors 2+3 joint of the kept over its draws")
+    rb_ok = null_ok = f1_ok = True
+    for j, (i, core) in enumerate(variants):
+        r = recs[j]
+        rate = statistics.fmean(x[1] for x in r["rb"])
+        null_fail = statistics.fmean(not x[1] for x in r["null"])
+        rb_ok &= rate >= KEEP
+        null_ok &= null_fail >= KEEP
+        f1_ok &= not r["f1"]
+        print(f"   {j:3} plant {i:2} {core.alphabet + '/' + core.key:15} floor 1 {'pass' if not r['f1'] else 'FAIL ' + ','.join(r['f1'])}; readback {rate:4.0%} (lm {statistics.median(x[0] for x in r['rb']):.4f});"
+              f" null fails {null_fail:4.0%}; joint {joint[j]:4.0%} of {r['draws']}")
+    print("\n  CONTROLS (must fail the readback): " + "; ".join(f"{k} lmcer {v['lm']:.3f} -> {'FAILS, OK' if not v['passed'] else 'PASSES, CHECK BROKEN'}" for k, v in sorted(controls.items())))
+    controls_ok = not any(v["passed"] for v in controls.values())
+    f23_ok = bool(keep) and min(joint) >= KEEP
+    passed = rb_ok and null_ok and f1_ok and controls_ok and f23_ok
+    print(f"  VARIANTS {'PASSED' if passed else 'FAILED'} (readback {rb_ok}, nulls fail {null_ok}, floor 1 {f1_ok}, floors 2+3 joint {f23_ok}, controls fail {controls_ok}); "
+          "the check passes only with the negative control (negative-summary)")
+    sieve_data.put(CHECK_FILES[measure], {"measure": measure, "f_grid": list(sx.f_grid(measure)), "skip": [list(x) for x in SKIP_CELLS[measure]], "reading": sx.reading_of(measure), "kept": keep,
+                                          "variants_passed": passed, "negatives_passed": None, "passed": False, "readback_ok": rb_ok, "nulls_fail": null_ok, "floor1_ok": f1_ok,
+                                          "floors23_ok": f23_ok, "controls_fail": controls_ok, "variants": len(variants), "left_out": left})
+
+
+PREDICTION_M4 = """PREDICTION (written before the numbers of this run, 26 Oct 2026, after the ZL preview with M22 as a gate,
+  sieve_pool_check_m4_zl_run.txt): readback and nulls as measure 3 (the readback writes no nulls, F does not enter
+  it); floor 1 passes. Kept: most of the 15 of measure 3; the plants in the manuscript's shape with word nulls (plant
+  1: the joint in 1 of 4 local draws) may push one or two conditions out (M27h, M27x, M21: they move with the key),
+  the drop loop then brings the joint to >= 95 %."""
+
+
+# The negative control (26 Oct 2026, blocker 4 of the review of 25 Oct): machines that plainly do not write the
+# manuscript must fail the sieve, through the run's own code (floors23_m1 with the measure's scan_fs, bands, marks and
+# scribes_for); the planted machine must pass it. Two frames: the manuscript's bands (what the pool cuts against) and
+# a plant's own text standing in for the manuscript (as the check: own value +- tol).
+
+
+class Substitution(sx.Device):
+    """Every cell writes one fixed unit at every turn: a monoalphabetic cipher of the plain text into the wheel's units."""
+
+    def compute(self, pos, turn, quarter=None):
+        cell = next(i for i, ps in enumerate(self.cells) if pos in ps)
+        pool = list(sx.unit_pool())
+        random.Random(1).shuffle(pool)
+        return (pool[cell % len(pool)],)
+
+
+class Noise(sx.Device):
+    """Every cell x turn writes a fixed random string of 1 to 3 of the wheel's units: a polyalphabetic table with no wheel."""
+
+    def compute(self, pos, turn, quarter=None):
+        cell = next(i for i, ps in enumerate(self.cells) if pos in ps)
+        r = random.Random(cell * 1009 + turn * 7 + 3)
+        pool = sx.unit_pool()
+        return tuple(r.choice(pool) for _ in range(r.choice((1, 2, 2, 3))))
+
+
+NEG_PROGRAM = sg.Program((1, "item"), (), (1, "spoke"))
+NEGATIVE_MACHINES = ("garbled", "blind", "substitution", "noise")
+
+
+def negative_machines() -> dict[str, tuple[sx.Device, sx.Core]]:
+    """The negative machines (NEGATIVE_MACHINES) on ring 1 by item, 43 cells: a key of 19 letters stays injective."""
+    kinds = {"garbled": (Garbled, "line", 1), "blind": (Blind, "none", 0), "substitution": (Substitution, "none", 0), "noise": (Noise, "line", 1)}
+    out = {}
+    for m in NEGATIVE_MACHINES:
+        cls, driver, step = kinds[m]
+        core = sx.Core(NEG_PROGRAM, driver, step, "one")
+        out[m] = (cls(sg.wheel(), core.program), core)
+    return out
+NEG_SEED = 26_10_2026
+
+
+def scan(device: sx.Device, core: sx.Core, kept: list[str], hand: str, seed: int, measure: int, band: dict | None = None, scribes: list[sx.Scribe] | None = None) -> dict:
+    """
+    Floors 2+3 of one hand as evaluate runs them (scribes_for of the seed, scan_fs and the bands of the measure, MARK_ONLY
+    with the verdict over the rest), against `band` (None: the manuscript's). {"p": passed, "t": texts, "at", "s"}.
+    """
+    marks = mark_only(kept).get(hand, [])
+    rng = random.Random(seed)
+    texts = 0
+    fails: set[str] | None = None
+    for scribe in scribes or scribes_for(seed, SCRIBES_PER_CORE, measure):
+        r = floors23_m1(device, core, scribe, hand, kept, rng, marks, scan_fs(measure, scribe), sx.bands(sx.band_readings(measure))[hand] if band is None else band)
+        texts += r["texts"]
+        v = r["cut"] if marks else r
+        if v["passed"]:
+            return {"p": True, "t": texts, "at": v["at"], "s": str(scribe)}
+        fails = set(v["fails"]) if fails is None else fails & set(v["fails"])
+    return {"p": False, "t": texts, "fails": sorted(fails or ())}
+
+
+def plant_band(i: int, measure: int, codes: list[str]) -> dict:
+    """Plant i's own text as the manuscript: the hull of its e e and e readings +- tol, as variant_masks (nan: no bound)."""
+    tg = sg.load_targets()
+    conditions, targets = tg["conditions"], tg["targets"]
+    targets_e = sieve_data.load("sieve_targets")["variants"][st.BENCH_VARIANTS["plain"]]["targets"]
+    centre = check_text(i, 0, 0, 0, measure=measure)
+    centre_e = bench_centre(i, None, measure)
+    return {c: (None, None) if centre[c] != centre[c] or centre_e[c] != centre_e[c] else hull(sg.band_around(centre, targets, conditions, c), sg.band_around(centre_e, targets_e, conditions, c)) for c in codes}
+
+
+def shuffled_text(pages: list, rng: random.Random, how: str) -> list:
+    """The manuscript's pages with the coarse symbols of every line shuffled and cut into words of the same lengths (units), or every word moved to a random place of the text (words)."""
+    if how == "units":
+        out = []
+        for page in pages:
+            new_page = []
+            for line in page:
+                symbols = [x for w in line for x in w]
+                rng.shuffle(symbols)
+                cut, k = [], 0
+                for w in line:
+                    cut.append(tuple(symbols[k : k + len(w)]))
+                    k += len(w)
+                new_page.append(cut)
+            out.append(new_page)
+        return out
+    words = [w for page in pages for line in page for w in line]
+    rng.shuffle(words)
+    it = iter(words)
+    return [[[next(it) for _ in line] for line in page] for page in pages]
+
+
+def negative_units(measure: int) -> list[str]:
+    """The units of work of the negative control: the manuscript's frame, then one per plant in the manuscript's shape."""
+    return ["ms"] + [f"p{i}" for i in range(len(plants())) if fit_plant(i, measure) is not None]
+
+
+def negative_part(args: argparse.Namespace) -> None:
+    """
+    The units a:b (--plants, of negative_units), one RESULT line each. "ms": every negative machine against the
+    manuscript's band of hands 1-3 (the measure's reading, band_readings; the manuscript's own text and its shuffles
+    are measured in negative-summary, which reads the corpus).
+    "p<i>": plant i's own text as the manuscript (plant_band): the plant with its own scribe (must pass) and with the
+    scribes of scribes_for (reported), every negative machine (must fail), every other plant's machine with plant i's
+    scribe (the mechanism alone; reported).
+    """
+    measure = args.measure
+    name, check = check_record(measure)
+    kept = check["kept"]
+    units = negative_units(measure)
+    a, b = (int(x) for x in args.plants.split(":"))
+    b = min(b, len(units))
+    head = {"kind": "negative", "mv": measure, "fg": list(sx.f_grid(measure)), "rd": sx.reading_of(measure), "kept": kept, "skip": [list(x) for x in SKIP_CELLS.get(measure, ())]}
+    progress = Progress(status_name(args), b - a, 0) if status_name(args) else None
+    print(f"NEGATIVE PART measure {measure}, units {a}:{b} of {len(units)}; kept {', '.join(kept)}; cells left out {SKIP_CELLS.get(measure, ())}; F grid {sx.f_grid(measure)}", flush=True)
+    devices = negative_machines()
+    for u in units[a:b]:
+        t0 = time.time()
+        out = {**head, "unit": u}
+        if u == "ms":
+            out["machines"] = {m: {h: scan(dev, core, kept, h, NEG_SEED + 31 * k + j, measure) for j, h in enumerate(sx.HANDS)} for k, (m, (dev, core)) in enumerate(devices.items())}
+        else:
+            i = int(u[1:])
+            core, scribe, _ = plant_at(i, measure)
+            hand = sx.HANDS[i % 3]
+            band = plant_band(i, measure, sorted(set(kept) | {"M1"}))
+            device = device_of(core.program)
+            seed = NEG_SEED + 1009 * i
+            out["own"] = scan(device, core, kept, hand, seed, measure, band, [scribe])
+            out["drawn"] = scan(device, core, kept, hand, seed + 1, measure, band)
+            out["neg"] = {m: scan(dev, c, kept, hand, seed + 2 + k, measure, band) for k, (m, (dev, c)) in enumerate(devices.items())}
+            cross = {}
+            for j in (int(x[1:]) for x in units[1:]):
+                if j != i:
+                    other = plant_at(j, measure)[0]
+                    cross[j] = scan(device_of(other.program), other, kept, hand, seed + 100 + j, measure, band, [scribe])["p"]
+            out["cross"] = cross
+        out["sec"] = round(time.time() - t0, 1)
+        print("RESULT " + json.dumps(out, separators=(",", ":")), flush=True)
+        if progress:
+            progress.done += 1
+            progress.put(f"negative {u}", force=progress.done == b - a)
+
+
+def negative_summary(args: argparse.Namespace) -> None:
+    """The verdict of the negative control; with the variants' verdict it decides the check's "passed"."""
+    measure = args.measure
+    name, check = check_record(measure)
+    units = negative_units(measure)
+    got: dict[str, dict] = {}
+    for path in args.files:
+        for line in Path(path).read_text().splitlines():
+            if line.startswith("RESULT "):
+                r = json.loads(line[7:])
+                if r.get("kind") != "negative":
+                    continue
+                if r["mv"] != measure or tuple(r["fg"]) != sx.f_grid(measure) or r["kept"] != check["kept"] or tuple(tuple(x) for x in r["skip"]) != SKIP_CELLS.get(measure, ()) or r.get("rd", "zl") != sx.reading_of(measure):
+                    raise SystemExit(f"{path}: a part of measure {r['mv']}, grid {r['fg']}, kept {r['kept']}, cells left out {r.get('skip')}, reading {r.get('rd', 'zl')}; {name}.json says measure {measure}, grid {sx.f_grid(measure)}, kept {check['kept']}")
+                got[r["unit"]] = r
+    print(f"NEGATIVE CONTROL of the sieve, measure {measure}: kept {', '.join(check['kept'])}; cells left out {SKIP_CELLS.get(measure, ())}; F grid {sx.f_grid(measure)};")
+    print(f"  a machine passes a hand when ONE of its texts ({SCRIBES_PER_CORE} scribes, one per unit C x {len(sg.LANGUAGES)} languages x {len(sx.f_grid(measure))} F) holds every kept condition, as in the run; cells left out not written).")
+    print(PREDICTION_NEG)
+    missing = [u for u in units if u not in got]
+    if missing:
+        print(f"  INCOMPLETE: units missing {missing}")
+        return
+    ok = True
+    ms = got["ms"]
+    print("\n  MANUSCRIPT FRAME (the pool's bands, canon reading): machines that plainly do not write the manuscript must fail every hand")
+    for m, hands in ms["machines"].items():
+        passed = [h for h, v in hands.items() if v["p"]]
+        ok &= not passed
+        print(f"   {m:13} " + "; ".join(f"hand {h} {'PASSES at ' + v['at'] if v['p'] else 'fails'} ({v['t']} texts" + ("" if v['p'] else f", failing in every text: {', '.join(v['fails']) or '-'}") + ")" for h, v in hands.items()) + ("  -> NEGATIVE PASSES, CHECK BROKEN" if passed else ""))
+    print(f"   texts (here, the manuscript read as {sx.reading_of(measure)!r} through the canon, the shape of the hand's even pages): its own must pass, shuffled must fail; conditions outside the band:")
+    corpus.use_reading(sx.reading_of(measure))
+    st._WORDS.clear()
+    for h in sx.HANDS:
+        pages = st.manuscript(metrics.STACKS["bucket"], h, False)[0::2]
+        band = sx.bands(sx.band_readings(measure))[h]
+        need = [c for c in check["kept"] if c not in mark_only(check["kept"]).get(h, [])]
+        for how in ("own", "units", "words"):
+            text = pages if how == "own" else shuffled_text(pages, random.Random(NEG_SEED + len(how)), how)
+            values = st.measures(text, random.Random(NEG_SEED), set(need) | {"M1"})
+            outside = sorted(c for c in need if not sg.inside(values[c], *band[c]))
+            good = not outside if how == "own" else bool(outside)
+            ok &= good
+            print(f"     hand {h} {how:6} {'inside every band' if not outside else 'outside: ' + ', '.join(outside)}  {'OK' if good else 'CHECK BROKEN'}")
+    print("\n  PLANT FRAME (the plant's own text as the manuscript): the plant passes, the negative machines fail; the other plants' machines with this plant's scribe")
+    own_ok = drawn = cross_pass = cross_n = 0
+    neg_pass = Counter()
+    plants_n = 0
+    for u in units[1:]:
+        r = got[u]
+        plants_n += 1
+        own_ok += r["own"]["p"]
+        drawn += r["drawn"]["p"]
+        for m, v in r["neg"].items():
+            neg_pass[m] += v["p"]
+        cross_pass += sum(r["cross"].values())
+        cross_n += len(r["cross"])
+        crossed = [j for j, p in r["cross"].items() if p]
+        print(f"   plant {u[1:]:>2}: own scribe {'passes' if r['own']['p'] else 'FAILS (' + ', '.join(r['own']['fails']) + ')'}; drawn scribes {'pass' if r['drawn']['p'] else 'fail'}; negatives passing: "
+              + (", ".join(m for m, v in r["neg"].items() if v["p"]) or "none") + f"; other plants passing {len(crossed)} of {len(r['cross'])}" + (f" ({', '.join(map(str, crossed))})" if crossed else "") + f"  [{r['sec']} s]")
+    ok &= own_ok == plants_n and not sum(neg_pass.values())
+    print(f"\n   plants passing with their own scribe {own_ok} of {plants_n}; with the drawn scribes {drawn} of {plants_n}; negatives passing "
+          + ", ".join(f"{m} {neg_pass[m]} of {plants_n}" for m in NEGATIVE_MACHINES) + f"; other plants' machines passing {cross_pass} of {cross_n} = {cross_pass / max(1, cross_n):.1%}")
+    passed = ok and bool(check.get("variants_passed"))
+    print(f"  NEGATIVE CONTROL {'PASSED' if ok else 'FAILED'}; variants {'passed' if check.get('variants_passed') else 'FAILED'} -> CHECK {'PASSED' if passed else 'FAILED'}")
+    sieve_data.put(name, {**check, "negatives_passed": ok, "passed": passed, "negatives": {"plants": plants_n, "own_pass": own_ok, "drawn_pass": drawn, "negatives_pass": dict(neg_pass), "cross_pass": cross_pass, "cross": cross_n}})
+
+
+PREDICTION_NEG = """PREDICTION (written before the numbers, 26 Oct 2026): manuscript frame: blind, garbled and noise fail every hand
+  (one symbol, three symbols, random strings: the word entropy M27h, the hapax share M27x and the endings M21 are far
+  off), the substitution fails too (a monoalphabetic cipher keeps the language's word structure: endings, entropy and
+  repetition of a European language, not the manuscript's); the manuscript's own text is inside every band, both
+  shuffles fail (units: endings M21 and the a-family places M7; words: the seam M1, M4, M13, M28). Plant frame: every
+  plant passes with its own scribe; with the drawn scribes most pass (the q, marker and null settings move M1, M6 and
+  M28 out of the plant's tight band for some); no negative passes; the other plants' machines with the plant's
+  scribe pass for a minority (similar programs, ring 1 item with ring 1 item) -- if most pass, the kept set sees the
+  scribe and not the mechanism."""
 
 
 PREDICTION_SPAN = """PREDICTION (written before the numbers of this run, 24 Oct 2026): every span variant reads back by lmcer in >= 95 %
@@ -1943,9 +2420,9 @@ def skip_pilot_summary(args: argparse.Namespace) -> None:
         print(f"\n  VERDICT: twin/skip minus twin/noise: readback {rb_gap:+.1%}, floors 2+3 {h_gap:+.1%} (of {len(both)} pairs with all three); the sieve {'SEES' if sees else 'DOES NOT SEE'} the periodic skip (threshold {POWER:.0%})")
 
 
-def check_jobs_m3(per: int, draws: int, span: bool = False) -> list[str]:
-    n = len(check_variants(span))
-    return [f"sieve_pool.py check --measure 3{' --span' if span else ''} --draws {draws} --plants {a}:{min(n, a + per)}" for a in range(0, n, per)]
+def check_jobs_m3(per: int, draws: int, span: bool = False, measure: int = 3) -> list[str]:
+    n = len(check_variants(span, measure))
+    return [f"sieve_pool.py check --measure {measure}{' --span' if span else ''} --draws {draws} --plants {a}:{min(n, a + per)}" for a in range(0, n, per)]
 
 
 def check_jobs(per: int) -> list[str]:
@@ -1955,7 +2432,7 @@ def check_jobs(per: int) -> list[str]:
 
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("what", choices=("check", "check-summary", "check-jobs", "jobs", "run", "summary", "skip-pilot", "skip-pilot-summary", "redo-jobs", "l2xd-jobs"))
+    p.add_argument("what", choices=("check", "check-summary", "check-jobs", "jobs", "run", "summary", "skip-pilot", "skip-pilot-summary", "redo-jobs", "l2xd-jobs", "negative", "negative-summary", "negative-jobs"))
     p.add_argument("--plants", default="0:999")
     p.add_argument("--pairs", default="0:999")
     p.add_argument("--readback", default="mark", choices=READBACK_MODES, help="run, jobs: mark (floors 2+3 for every floor-1 survivor), cut (only cores that read back), complement (only cores that do not)")
@@ -1979,17 +2456,25 @@ def main() -> None:
     p.add_argument("--span", action="store_true", help="check, check-summary, check-jobs --measure 3: the span plants (output from the unit entered)")
     p.add_argument("files", nargs="*")
     a = p.parse_args()
-    if a.what == "check" and a.measure == 3:
+    if a.what == "check" and a.measure in sx.LM_MEASURES:
         check_part_m3(a)
     elif a.what == "check":
         check_part(a)
-    elif a.what == "check-summary" and a.measure == 3:
+    elif a.what == "check-summary" and a.measure in sx.LM_MEASURES:
         check_summary_m3(a)
     elif a.what == "check-summary":
         check_summary(a)
-    elif a.what == "check-jobs" and a.measure == 3:
-        for line in check_jobs_m3(a.plants_per_part, a.draws, a.span):
+    elif a.what == "check-jobs" and a.measure in sx.LM_MEASURES:
+        for line in check_jobs_m3(a.plants_per_part, a.draws, a.span, a.measure):
             print(line)
+    elif a.what == "negative":
+        negative_part(a)
+    elif a.what == "negative-summary":
+        negative_summary(a)
+    elif a.what == "negative-jobs":
+        n = len(negative_units(a.measure))
+        for k in range(0, n, a.plants_per_part):
+            print(f"sieve_pool.py negative --measure {a.measure} --plants {k}:{min(n, k + a.plants_per_part)}")
     elif a.what == "check-jobs":
         for line in check_jobs(3):
             print(line)

@@ -1,0 +1,55 @@
+NEGATIVE CONTROL of the sieve, measure 4: kept M1, M3y, M4, M6, M7, M8, M9e, M9a, M13, M14, M15, M16, M27h; cells left out (('inside', 0.82), ('inside', 0.89)); F grid (0.14, 0.32, 0.5, 0.7, 0.82, 0.89);
+  a machine passes a hand when ONE of its texts (4 scribes, one per unit C x 9 languages x 6 F) holds every kept condition, as in the run; cells left out not written).
+PREDICTION (written before the numbers, 26 Oct 2026): manuscript frame: blind, garbled and noise fail every hand
+  (one symbol, three symbols, random strings: the word entropy M27h, the hapax share M27x and the endings M21 are far
+  off), the substitution fails too (a monoalphabetic cipher keeps the language's word structure: endings, entropy and
+  repetition of a European language, not the manuscript's); the manuscript's own text is inside every band, both
+  shuffles fail (units: endings M21 and the a-family places M7; words: the seam M1, M4, M13, M28). Plant frame: every
+  plant passes with its own scribe; with the drawn scribes most pass (the q, marker and null settings move M1, M6 and
+  M28 out of the plant's tight band for some); no negative passes; the other plants' machines with the plant's
+  scribe pass for a minority (similar programs, ring 1 item with ring 1 item) -- if most pass, the kept set sees the
+  scribe and not the mechanism.
+
+  MANUSCRIPT FRAME (the pool's bands, canon reading): machines that plainly do not write the manuscript must fail every hand
+   garbled       hand 1 fails (180 texts, failing in every text: M1, M9e); hand 2 fails (198 texts, failing in every text: M1); hand 3 fails (198 texts, failing in every text: M1)
+   blind         hand 1 fails (198 texts, failing in every text: M1, M27h); hand 2 fails (198 texts, failing in every text: M1, M27h); hand 3 fails (198 texts, failing in every text: M1, M27h)
+   substitution  hand 1 fails (180 texts, failing in every text: -); hand 2 fails (180 texts, failing in every text: M1); hand 3 fails (198 texts, failing in every text: -)
+   noise         hand 1 fails (180 texts, failing in every text: M15, M9e); hand 2 fails (180 texts, failing in every text: M1); hand 3 fails (198 texts, failing in every text: M1)
+   texts (here, the manuscript read as 'remotefox' through the canon, the shape of the hand's even pages): its own must pass, shuffled must fail; conditions outside the band:
+     hand 1 own    inside every band  OK
+     hand 1 units  outside: M1, M27h  OK
+     hand 1 words  outside: M1, M9e  OK
+     hand 2 own    inside every band  OK
+     hand 2 units  outside: M1, M27h  OK
+     hand 2 words  outside: M1  OK
+     hand 3 own    inside every band  OK
+     hand 3 units  outside: M1, M27h  OK
+     hand 3 words  outside: M1, M9a  OK
+
+  PLANT FRAME (the plant's own text as the manuscript): the plant passes, the negative machines fail; the other plants' machines with this plant's scribe
+   plant  0: own scribe passes; drawn scribes pass; negatives passing: blind; other plants passing 6 of 22 (1, 2, 14, 16, 20, 21)  [36.6 s]
+   plant  1: own scribe passes; drawn scribes pass; negatives passing: garbled, substitution; other plants passing 15 of 22 (0, 2, 4, 5, 7, 8, 9, 11, 13, 14, 15, 16, 20, 21, 22)  [20.4 s]
+   plant  2: own scribe passes; drawn scribes fail; negatives passing: none; other plants passing 10 of 22 (0, 1, 4, 8, 9, 15, 16, 20, 21, 22)  [46.6 s]
+   plant  4: own scribe passes; drawn scribes fail; negatives passing: garbled, substitution; other plants passing 20 of 22 (0, 1, 2, 5, 7, 8, 9, 11, 13, 14, 15, 16, 17, 20, 21, 22, 23, 25, 26, 28)  [52.0 s]
+   plant  5: own scribe passes; drawn scribes fail; negatives passing: garbled, substitution; other plants passing 14 of 22 (1, 2, 4, 7, 8, 9, 11, 13, 14, 15, 16, 20, 21, 22)  [47.8 s]
+   plant  7: own scribe passes; drawn scribes pass; negatives passing: garbled, substitution; other plants passing 16 of 22 (0, 1, 2, 4, 5, 8, 9, 11, 13, 14, 15, 16, 19, 20, 21, 22)  [67.4 s]
+   plant  8: own scribe passes; drawn scribes fail; negatives passing: none; other plants passing 3 of 22 (2, 14, 22)  [105.7 s]
+   plant  9: own scribe passes; drawn scribes pass; negatives passing: none; other plants passing 15 of 22 (0, 1, 2, 4, 5, 7, 8, 11, 13, 14, 15, 16, 20, 21, 22)  [37.8 s]
+   plant 10: own scribe passes; drawn scribes fail; negatives passing: none; other plants passing 1 of 22 (17)  [41.7 s]
+   plant 11: own scribe passes; drawn scribes pass; negatives passing: blind; other plants passing 20 of 22 (0, 1, 2, 4, 5, 7, 8, 9, 10, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23, 26)  [24.4 s]
+   plant 13: own scribe FAILS (); drawn scribes pass; negatives passing: none; other plants passing 13 of 22 (0, 1, 2, 4, 5, 8, 9, 14, 15, 16, 20, 21, 22)  [47.4 s]
+   plant 14: own scribe passes; drawn scribes pass; negatives passing: garbled, substitution; other plants passing 15 of 22 (0, 1, 2, 4, 5, 7, 8, 9, 11, 13, 15, 16, 20, 21, 22)  [47.8 s]
+   plant 15: own scribe passes; drawn scribes pass; negatives passing: garbled, substitution; other plants passing 18 of 22 (0, 1, 2, 4, 5, 7, 8, 9, 11, 13, 14, 16, 19, 20, 21, 22, 25, 26)  [37.4 s]
+   plant 16: own scribe passes; drawn scribes fail; negatives passing: garbled, blind, substitution; other plants passing 15 of 22 (0, 1, 2, 4, 5, 7, 8, 9, 11, 13, 14, 15, 20, 21, 22)  [41.2 s]
+   plant 17: own scribe passes; drawn scribes fail; negatives passing: none; other plants passing 1 of 22 (10)  [56.3 s]
+   plant 19: own scribe passes; drawn scribes pass; negatives passing: none; other plants passing 3 of 22 (23, 25, 26)  [74.9 s]
+   plant 20: own scribe passes; drawn scribes fail; negatives passing: garbled, substitution; other plants passing 15 of 22 (0, 1, 2, 4, 5, 7, 8, 9, 11, 13, 14, 15, 16, 21, 22)  [23.8 s]
+   plant 21: own scribe passes; drawn scribes pass; negatives passing: none; other plants passing 5 of 22 (0, 1, 2, 16, 20)  [32.7 s]
+   plant 22: own scribe passes; drawn scribes fail; negatives passing: none; other plants passing 3 of 22 (2, 8, 14)  [68.8 s]
+   plant 23: own scribe passes; drawn scribes fail; negatives passing: garbled; other plants passing 3 of 22 (25, 26, 28)  [43.9 s]
+   plant 25: own scribe passes; drawn scribes fail; negatives passing: none; other plants passing 6 of 22 (10, 17, 19, 23, 26, 28)  [36.5 s]
+   plant 26: own scribe passes; drawn scribes fail; negatives passing: none; other plants passing 2 of 22 (19, 25)  [47.8 s]
+   plant 28: own scribe passes; drawn scribes fail; negatives passing: none; other plants passing 1 of 22 (23)  [56.5 s]
+
+   plants passing with their own scribe 22 of 23; with the drawn scribes 10 of 23; negatives passing garbled 9 of 23, blind 3 of 23, substitution 8 of 23, noise 0 of 23; other plants' machines passing 220 of 506 = 43.5%
+  NEGATIVE CONTROL FAILED; variants passed -> CHECK FAILED

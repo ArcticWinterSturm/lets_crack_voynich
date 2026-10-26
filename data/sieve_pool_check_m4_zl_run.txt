@@ -1,0 +1,149 @@
+ZL PREVIEW (superseded): the check of measure 4 with the manuscript's bands from the ZL text; the check that counts runs under RemoteFox's reading (m4rf-check parts).
+CHECK of the sieve pool under measure 4: measure 3 on the F grid (0.14, 0.32, 0.5, 0.7, 0.82, 0.89), the gates M22 against the
+  manuscript's band of the plant's hand in every passing text, the scribes of a core one per unit C, plants in the
+  manuscript's shape (fit_plant: the plant's own text holds the gates; 16 draws of language and F a unit C, own unit first).
+  readback: 20 seeds (3 keys each), lmcer <= 0.1; null: a wrong key, 5 seeds, must fail; garbled and blind must fail;
+  floors 2+3: the kept set chosen from every candidate over the variants' draws (own text +- tol), jointly with the gates.
+PREDICTION (written before the numbers of this run, 26 Oct 2026): readback and nulls as measure 3 (the readback
+  writes no nulls, F does not enter it); floor 1 passes. The gate M22 alone >= 95 % for every variant: the plants are
+  fitted to hold it in their own text, and a draw scans the plant's own unit C at 6 F x 9 languages; the word and
+  seamword nulls keep the word length flat in F, inside nulls cross the band within the grid's steps. Kept: the 15
+  conditions of measure 3, perhaps M2 back (it fell on one draw) and M22cv or M20 newly in (the plants now have the
+  manuscript's word length); the joint with the gate >= 95 %.
+
+  plants left out (no text of the manuscript's word length): 3, 6, 12, 18, 24, 27
+   plant  0 hand 1: unit letter -> letter, centre me F 0.274 after 4 tries  (ring 1 writes its own item, no turn)
+   plant  1 hand 2: unit group -> group, centre frm F 0.312 after 8 tries  (ring 1 item, beak, page)
+   plant  2 hand 3: unit syllable -> letter, centre oldczech F 0.296 after 33 tries  (ring 1 item from quarter 1)
+   plant  4 hand 2: unit letter -> group, centre enhg F 0.199 after 25 tries  (the row, inscriptions after a word on the output)
+   plant  5 hand 3: unit group -> group, centre me F 0.481 after 2 tries  (the row's arc, inscriptions after a line on both)
+   plant  7 hand 2: unit word -> word, centre occitan F 0.836 after 7 tries  (the row's arc, hands after a word on the output)
+   plant  8 hand 3: unit letter -> syllable, centre occitan F 0.482 after 33 tries  (the row's arc, hands after a line on both)
+   plant  9 hand 1: unit group -> group, centre italianmed F 0.359 after 1 tries  (the row cut at aiin, views after a word)
+   plant 10 hand 2: unit syllable -> letter, centre mhg F 0.340 after 33 tries  (ring 3 item -> ring 1 arc, views after a letter)
+   plant 11 hand 3: unit word -> group, centre enhg F 0.311 after 36 tries  (the row by unit, views after a line)
+   plant 13 hand 2: unit group -> group, centre italianmed F 0.163 after 1 tries  (the row, free after a word on the output)
+   plant 14 hand 3: unit syllable -> syllable, centre italianmed F 0.809 after 1 tries  (the row's arc, free after a line on both)
+   plant 15 hand 1: unit word -> letter, centre oldczech F 0.711 after 19 tries  (the row, inscriptions after a letter on both)
+   plant 16 hand 2: unit letter -> letter, centre occitan F 0.435 after 1 tries  (ring 1 item, quarter 1)
+   plant 17 hand 3: unit group -> letter, centre enhg F 0.791 after 49 tries  (ring 3 item -> ring 1 arc, beak, page)
+   plant 19 hand 2: unit word -> letter, centre enhg F 0.841 after 17 tries  (ring 3 item -> ring 1 arc, word)
+   plant 20 hand 3: unit letter -> letter, centre italianmed F 0.510 after 1 tries  (ring 1 item, its arc)
+   plant 21 hand 1: unit group -> letter, centre latin F 0.187 after 55 tries  (ring 1 item, inscriptions after a word on the input)
+   plant 22 hand 2: unit syllable -> syllable, centre enhg F 0.175 after 1 tries  (ring 4 arc, hands after a line on the input)
+   plant 23 hand 3: unit word -> letter, centre frm F 0.386 after 17 tries  (new axis autokey on ring 3 item -> ring 1 arc (sees the turn))
+   plant 25 hand 2: unit group -> letter, centre latin F 0.873 after 50 tries  (new axis letter/w1+1 on ring 3 item -> ring 1 arc (sees the turn))
+   plant 26 hand 3: unit syllable -> letter, centre italianmed F 0.291 after 33 tries  (new axis letter/w1-1 on ring 3 item -> ring 1 arc (sees the turn))
+   plant 28 hand 2: unit letter -> letter, centre occitan F 0.352 after 1 tries  (new axis letter/w1-k on ring 3 item -> ring 1 arc (sees the turn))
+
+  GATES alone (M22 in the manuscript's band of the hand), P(pass) over the draws: min 0%; under 95%: variant 2 (plant 1) 70%, variant 3 (plant 1) 0%, variant 16 (plant 7) 85%, variant 62 (plant 21) 0%
+  M1    P(pass with the gates) min over 76 variants   0%  DROP
+  M2    P(pass with the gates) min over 76 variants   0%  DROP
+  M3a   P(pass with the gates) min over 76 variants   0%  DROP
+  M3y   P(pass with the gates) min over 76 variants   0%  DROP
+  M4    P(pass with the gates) min over 76 variants   0%  DROP
+  M6    P(pass with the gates) min over 76 variants   0%  DROP
+  M7    P(pass with the gates) min over 76 variants   0%  DROP
+  M8    P(pass with the gates) min over 76 variants   0%  DROP
+  M9e   P(pass with the gates) min over 76 variants   0%  DROP
+  M9a   P(pass with the gates) min over 76 variants   0%  DROP
+  M11   P(pass with the gates) min over 76 variants   0%  DROP
+  M13   P(pass with the gates) min over 76 variants   0%  DROP
+  M14   P(pass with the gates) min over 76 variants   0%  DROP
+  M14b  P(pass with the gates) min over 76 variants   0%  DROP
+  M15   P(pass with the gates) min over 76 variants   0%  DROP
+  M16   P(pass with the gates) min over 76 variants   0%  DROP
+  M19   P(pass with the gates) min over 76 variants   0%  DROP
+  M20q  P(pass with the gates) min over 76 variants   0%  DROP
+  M20y  P(pass with the gates) min over 76 variants   0%  DROP
+  M20e  P(pass with the gates) min over 76 variants   0%  DROP
+  M21   P(pass with the gates) min over 76 variants   0%  DROP
+  M22cv P(pass with the gates) min over 76 variants   0%  DROP
+  M27h  P(pass with the gates) min over 76 variants   0%  DROP
+  M27x  P(pass with the gates) min over 76 variants   0%  DROP
+  M27t  P(pass with the gates) min over 76 variants   0%  DROP
+  M28   P(pass with the gates) min over 76 variants   0%  DROP
+
+  kept under measure 4: ; gates M22
+
+  PER VARIANT: floor 1; readback (lmcer median); null fails; floors 2+3 joint of the kept and the gates over its draws
+     0 plant  0 fold/drawn      floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+     1 plant  0 fold/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+     2 plant  1 fold/drawn      floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates  70%; joint  70% of 20
+     3 plant  1 fold/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates   0%; joint   0% of 20
+     4 plant  2 fold/drawn      floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+     5 plant  2 fold/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+     6 plant  4 fold/drawn      floor 1 pass; readback 100% (lm 0.0084); null fails 100%; gates 100%; joint 100% of 20
+     7 plant  4 merge/drawn     floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+     8 plant  4 merge/designed  floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+     9 plant  4 drop/drawn      floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    10 plant  4 drop/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    11 plant  5 fold/drawn      floor 1 pass; readback 100% (lm 0.0090); null fails 100%; gates 100%; joint 100% of 20
+    12 plant  5 merge/drawn     floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    13 plant  5 merge/designed  floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    14 plant  5 drop/drawn      floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    15 plant  5 drop/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    16 plant  7 fold/drawn      floor 1 pass; readback 100% (lm 0.0181); null fails 100%; gates  85%; joint  85% of 20
+    17 plant  7 merge/drawn     floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    18 plant  7 merge/designed  floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    19 plant  7 drop/drawn      floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    20 plant  7 drop/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    21 plant  8 fold/drawn      floor 1 pass; readback 100% (lm 0.0144); null fails 100%; gates 100%; joint 100% of 20
+    22 plant  8 merge/drawn     floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    23 plant  8 merge/designed  floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    24 plant  8 drop/drawn      floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    25 plant  8 drop/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    26 plant  9 fold/drawn      floor 1 pass; readback 100% (lm 0.0080); null fails 100%; gates 100%; joint 100% of 20
+    27 plant  9 merge/drawn     floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    28 plant  9 merge/designed  floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    29 plant  9 drop/drawn      floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    30 plant  9 drop/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    31 plant 10 fold/drawn      floor 1 pass; readback 100% (lm 0.0011); null fails 100%; gates 100%; joint 100% of 20
+    32 plant 10 fold/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    33 plant 11 fold/drawn      floor 1 pass; readback 100% (lm 0.0090); null fails 100%; gates 100%; joint 100% of 20
+    34 plant 11 merge/drawn     floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    35 plant 11 merge/designed  floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    36 plant 11 drop/drawn      floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    37 plant 11 drop/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    38 plant 13 fold/drawn      floor 1 pass; readback 100% (lm 0.0168); null fails 100%; gates 100%; joint 100% of 20
+    39 plant 13 merge/drawn     floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    40 plant 13 merge/designed  floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    41 plant 13 drop/drawn      floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    42 plant 13 drop/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    43 plant 14 fold/drawn      floor 1 pass; readback 100% (lm 0.0091); null fails 100%; gates 100%; joint 100% of 20
+    44 plant 14 merge/drawn     floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    45 plant 14 merge/designed  floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    46 plant 14 drop/drawn      floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    47 plant 14 drop/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    48 plant 15 fold/drawn      floor 1 pass; readback 100% (lm 0.0158); null fails 100%; gates 100%; joint 100% of 20
+    49 plant 15 merge/drawn     floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    50 plant 15 merge/designed  floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    51 plant 15 drop/drawn      floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    52 plant 15 drop/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    53 plant 16 fold/drawn      floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    54 plant 16 fold/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    55 plant 17 fold/drawn      floor 1 pass; readback 100% (lm 0.0005); null fails 100%; gates 100%; joint 100% of 20
+    56 plant 17 fold/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    57 plant 19 fold/drawn      floor 1 pass; readback 100% (lm 0.0011); null fails 100%; gates 100%; joint 100% of 20
+    58 plant 19 fold/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    59 plant 20 fold/drawn      floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    60 plant 20 fold/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    61 plant 21 fold/drawn      floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    62 plant 21 fold/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates   0%; joint   0% of 20
+    63 plant 22 fold/drawn      floor 1 pass; readback 100% (lm 0.0042); null fails 100%; gates 100%; joint 100% of 20
+    64 plant 22 merge/drawn     floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    65 plant 22 merge/designed  floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    66 plant 22 drop/drawn      floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    67 plant 22 drop/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    68 plant 23 fold/drawn      floor 1 pass; readback 100% (lm 0.0011); null fails 100%; gates 100%; joint 100% of 20
+    69 plant 23 fold/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    70 plant 25 fold/drawn      floor 1 pass; readback 100% (lm 0.0011); null fails 100%; gates 100%; joint 100% of 20
+    71 plant 25 fold/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    72 plant 26 fold/drawn      floor 1 pass; readback 100% (lm 0.0014); null fails 100%; gates 100%; joint 100% of 20
+    73 plant 26 fold/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+    74 plant 28 fold/drawn      floor 1 pass; readback 100% (lm 0.0012); null fails 100%; gates 100%; joint 100% of 20
+    75 plant 28 fold/designed   floor 1 pass; readback 100% (lm 0.0000); null fails 100%; gates 100%; joint 100% of 20
+
+  CONTROLS (must fail the readback): blind lmcer 0.932 -> FAILS, OK; garbled lmcer 0.389 -> FAILS, OK
+  VARIANTS FAILED (readback True, nulls fail True, floor 1 True, gates False, floors 2+3 joint False, controls fail True); the check passes only with the negative control (negative-summary)
+(ZL preview: sieve_pool_check_m4.json NOT written)

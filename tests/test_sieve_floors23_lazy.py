@@ -106,7 +106,7 @@ def test_floors23_stopping_at_the_first_failure_is_the_full_scan_bit_for_bit(mon
 
     bands = {h: {c: band(c, 0.08 * (int(h) - 1) / 2, 1.0) for c in KEPT + ["M1"]} for h in sx.HANDS}
     bands["2"]["M11"] = band("M11", 0.0, 0.3)
-    monkeypatch.setattr(sieve_pool.sx, "bands", lambda: bands)
+    monkeypatch.setattr(sieve_pool.sx, "bands", lambda readings=None: bands)
     outcomes = set()
     for j, program in enumerate(PROGRAMS * 2):
         core = sx.Core(program, ("word", "letter", "prevword")[j % 3], 1 + j % 7, ("any", "one")[j % 2])

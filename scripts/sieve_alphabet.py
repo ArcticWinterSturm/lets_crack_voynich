@@ -84,7 +84,7 @@ def plant_text(core: sx.Core, scribe: sx.Scribe, i: int, d: int, l: int, fi: int
         group, f = sp.centre_of(i)
     else:
         rng = random.Random(sp.SEED * 1_000_003 + i * 10007 + d * 101 + l)
-        group, f = sp.draw_languages(i, d)[l], sx.AXIS_F[fi]
+        group, f = sp.draw_languages(i, d)[l], sx.f_grid(2)[fi]
     if bench:
         with sg.bench_reading(bench):
             device = sx.Device(sg.wheel(), core.program)
@@ -107,7 +107,7 @@ def floors23(core: sx.Core, scribe: sx.Scribe, i: int, kept: list[str], draws: i
     for d in range(1, draws + 1):
         for l in range(sp.CHECK_LANGUAGES):
             hit = False
-            for fi in range(len(sx.AXIS_F)):
+            for fi in range(len(sx.f_grid(2))):
                 v = plant_text(core, scribe, i, d, l, fi)
                 if all(c in nan or sg.inside(v[c], *bands[c]) for c in kept):
                     hit = True
@@ -159,7 +159,7 @@ def regress(args: argparse.Namespace) -> None:
                 r = json.loads(line[7:])
                 recs[r["i"]] = r
     print(f"REGRESS: the plants of sieve_pool.plants() under fold against {len(recs)} RESULT lines of the check of measure 2")
-    print(f"  ({len(args.files)} parts): floor 1, the {sp.SEEDS} readback seeds, the masks of draw 1 x {sp.CHECK_LANGUAGES} languages x {len(sx.AXIS_F)} F, bit for bit.")
+    print(f"  ({len(args.files)} parts): floor 1, the {sp.SEEDS} readback seeds, the masks of draw 1 x {sp.CHECK_LANGUAGES} languages x {len(sx.f_grid(2))} F, bit for bit.")
     tg = sg.load_targets()
     conditions, targets = tg["conditions"], tg["targets"]
     targets_e = sieve_data.load("sieve_targets")["variants"][st.BENCH_VARIANTS["plain"]]["targets"]
@@ -182,10 +182,10 @@ def regress(args: argparse.Namespace) -> None:
         masks = unpack(r["packed"])
         same_masks = nan == r["nan"]
         for l in range(sp.CHECK_LANGUAGES):
-            for fi in range(len(sx.AXIS_F)):
+            for fi in range(len(sx.f_grid(2))):
                 v = sp.check_text(i, 1, l, fi)
                 bits = sum(1 << k for k, c in enumerate(codes) if c in nan or sg.inside(v[c], *bands[c]))
-                same_masks &= bits == masks[l * len(sx.AXIS_F) + fi]
+                same_masks &= bits == masks[l * len(sx.f_grid(2)) + fi]
         same = str(core) == r["core"] and f1 == r["f1"] and rb == r["rb"] and same_masks
         differ += not same
         print(f"  plant {i:2}: core {'same' if str(core) == r['core'] else 'DIFF'}, floor 1 {'same' if f1 == r['f1'] else 'DIFF'}, readback {'same' if rb == r['rb'] else 'DIFF'}, masks {'same' if same_masks else 'DIFF'}", flush=True)

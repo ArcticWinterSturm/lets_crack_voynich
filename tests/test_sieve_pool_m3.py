@@ -148,7 +148,7 @@ def test_the_check_of_measure_3_covers_every_axis_value_of_every_plant(monkeypat
 
 def test_the_check_of_measure_3_drops_a_condition_as_the_check_of_measure_2_does(capsys):
     codes = ["M1", "M2", "M4"]
-    per = sieve_pool.CHECK_LANGUAGES * len(sx.AXIS_F)
+    per = sieve_pool.CHECK_LANGUAGES * len(sx.f_grid(3))
     every = 0b111
     each_alone_never_jointly = ([0b011, 0b101] + [0] * (per - 2)) * 2 + [every] * per * 18
     recs = {0: {"masks": [every] * per * 20, "draws": 20, "nan": []}, 1: {"masks": each_alone_never_jointly, "draws": 20, "nan": []}}

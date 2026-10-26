@@ -136,8 +136,35 @@ READ_PAGES = 20
 # 3 (24 Oct 2026, RemoteFox "asi to udělej"): the readback by a reader with the language, lmcer <= TAU (sieve_lmreader),
 # the value in the record; the text and floors 2+3 as measure 2. MEASURE stays the measure of a job that names none
 # (the jobs of measure 2 in the queue do not), a job of measure 3 says --measure 3.
+# 4 (26 Oct 2026, the review of 25 Oct): measure 3 with the F grid of 25 Oct (sieve_grammar.F_GRID, up to the
+# manuscript's foreign share 0.82 to 0.89, I140), the word length M22 as a fixed gate against the manuscript's band
+# (sieve_pool.GATES) and the scribes of a core one per unit C (sieve_pool.scribes_for). Measures 2 and 3 scan the grid
+# they were checked on (F_GRID_TO_25_OCT), so their jobs and records stay what they were.
 MEASURE = 2
-MEASURES = (2, 3)
+MEASURES = (2, 3, 4)
+LM_MEASURES = (3, 4)
+F_GRID_TO_25_OCT = (0.14, 0.23, 0.32, 0.41, 0.5)
+F_GRIDS = {1: F_GRID_TO_25_OCT, 2: F_GRID_TO_25_OCT, 3: F_GRID_TO_25_OCT, 4: sg.F_GRID}
+
+
+def f_grid(measure: int) -> tuple[float, ...]:
+    """The F a scan of floors 2+3 of the measure runs over; its hull is the range of a plant's own F."""
+    return F_GRIDS[measure]
+
+
+# The text the manuscript's bands of a measure are made from (corpus.use_reading): RemoteFox's own reading where he
+# has read a page from the scan (skill voynich: his reading is measured there), ZL elsewhere; measures 2 and 3 keep ZL.
+READING_OF = {4: "remotefox"}
+
+
+def reading_of(measure: int) -> str:
+    return READING_OF.get(measure, "zl")
+
+
+def band_readings(measure: int) -> tuple[str, ...]:
+    """The variants of sieve_targets.json whose hull is the manuscript's band under the measure (bands)."""
+    r = reading_of(measure)
+    return BENCH_READINGS if r == "zl" else tuple(f"{v}@{r}" for v in BENCH_READINGS)
 # The key of the machine, an axis of measure 3: drawn (sieve_grammar.key_of) or designed (sieve_lmreader.designed_key,
 # only where the input has at least as many cells as the alphabet has letters).
 KEY_MODES = ("drawn", "designed")
@@ -988,11 +1015,11 @@ def judge_readback(device: Device, core: Core, seed: int, keys: int = KEYS, page
     a twin the text of `core` is read with the twin's turns and judged by the share of letters not read exactly
     (wrong): the reader without the axis must fail.
 
-    Measure 3 (no twin): pass when some text has lmcer <= TAU; every key is read (no stop at the first that
+    Measure 3 and 4 (no twin): pass when some text has lmcer <= TAU; every key is read (no stop at the first that
     passes), so that the record's lmcer (the least) and lmk (per key) hold under any later threshold; amb2 the
     least of the keys, lost and letters those of the key with the least lmcer.
     """
-    if measure == 3 and twin is None:
+    if measure in LM_MEASURES and twin is None:
         return judge_readback_lm(device, core, seed, keys, pages)
     rng = random.Random(seed)
     measure = "wrong" if twin is not None else "amb2"

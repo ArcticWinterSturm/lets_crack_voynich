@@ -54,6 +54,7 @@ Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_targets.py > sieve_targets_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_targets.py --add M28 M28c M28w > sieve_targets_m28_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_targets.py --bench-e > sieve_targets_bench_e_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/sieve_targets.py --reading remotefox > sieve_targets_remotefox_run.txt
 (writes scripts/sieve_targets.json, shipped in the code bundle: sieve_data.py)
 """
 
@@ -152,6 +153,9 @@ def main() -> None:
     if sys.argv[1:2] == ["--bench-e"]:
         add_bench_e()
         return
+    if sys.argv[1:2] == ["--reading"]:
+        add_reading(sys.argv[2])
+        return
     rng = random.Random(SEED)
     print("Sieve targets in the coarse alphabet of the wheel (canon_alphabet.unit_readings, canonical reading, coarse())")
     print("PREDICTION (written before the numbers): seam M1 0.15 to 0.25 bits for hands 2 and 3, under 0.1 for hand 1;")
@@ -219,6 +223,51 @@ def add(codes: list[str]) -> None:
         report(values, new, out["variants"][variant]["extra"])
     for c in CONDITIONS:
         out["conditions"][c.code] = {"name": c.name, "floor": c.floor, "direction": c.direction, "note": c.note}
+    sieve_data.put("sieve_targets", out)
+    print("\nwritten scripts/sieve_targets.json")
+
+
+def add_reading(reading: str) -> None:
+    """
+    The variants plain and plain_bench_e with the text of corpus.use_reading(reading) (RemoteFox's own reading of the
+    pages he has read from the scan, ZL elsewhere; skill voynich: where he has read a page his reading is measured)
+    as "<variant>@<reading>" beside the old ones, which stay bit by bit; every condition. sieve_axes.band_readings
+    names them for the measures that read so (measure 4).
+    """
+    import sieve_data
+
+    out = sieve_data.load("sieve_targets")
+    corpus.use_reading(reading)
+    _WORDS.clear()
+    print(f"Sieve targets with the text of the reading {reading!r} (corpus.use_reading): variants plain and plain_bench_e")
+    print("PREDICTION (written before the numbers): hands 2 and 3 as ZL (their pages are not among his five, or read alike);")
+    print("  hand 1 moves by under a fifth of a tolerance (one stack of hand 1 moved M14 by 0.15 tol, M16 0.14, M6 0.05).")
+    for variant, bench in (("plain", "ee"), ("plain_bench_e", "e")):
+        rng = random.Random(SEED)
+        values: dict = {}
+        for stack, layers in metrics.STACKS.items():
+            for hands in HANDS:
+                pages = manuscript(layers, hands, False, bench)
+                values.setdefault(stack, {})[hands] = {
+                    "all": measures(pages, rng),
+                    "even": measures(pages[0::2], rng),
+                    "odd": measures(pages[1::2], rng),
+                    "words": sum(len(line) for page in pages for line in page),
+                    "pages": len(pages),
+                }
+            print(f"  stack {stack:9}: " + ", ".join(f"hands {h} {values[stack][h]['words']} words" for h in HANDS), flush=True)
+        new = targets(values)
+        name = f"{variant}@{reading}"
+        out["variants"][name] = {"values": values, "targets": new, "extra": out["variants"][variant]["extra"], "reading": reading, **({"bench": "e"} if bench == "e" else {})}
+        old = out["variants"][variant]
+        print(f"\n######## variant {name}: per hand the conditions whose value (all pages, any stack) moved against {variant}, |change| / tol")
+        for h in ("1", "2", "3"):
+            moved = []
+            for c in new:
+                d = max((abs(values[st_][h]["all"][c] - old["values"][st_][h]["all"][c]) for st_ in values if values[st_][h]["all"][c] == values[st_][h]["all"][c] and old["values"][st_][h]["all"][c] == old["values"][st_][h]["all"][c]), default=0.0)
+                if d > 0:
+                    moved.append((d / old["targets"][c]["tol"], c))
+            print(f"   hand {h}: " + (", ".join(f"{c} {x:.3f}" for x, c in sorted(moved, reverse=True)[:8]) or "nothing moved"))
     sieve_data.put("sieve_targets", out)
     print("\nwritten scripts/sieve_targets.json")
 

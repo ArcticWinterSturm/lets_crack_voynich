@@ -1412,6 +1412,17 @@ remotefox = "Čtenář s klíčem smí číst podle jazyka: řez čtením zpět 
 agent = "Práh 0,10 (jako amb2), trigram písmen s add-one, paprsek 12 přes řádek, nejvýš 400 řezů / řetězců na slovo (víc = slovo nepřečtené), editační vzdálenost po slovech, čtou se vždy všechny 3 klíče (ne první, který projde), výsledek = nejmenší lmcer; nula kontroly = týž text čtený se špatným klíčem (agent 24. 10., audit 9f1e2b8c)."
 
 [[family]]
+id = "sieve_pool_l2xd4_cut"
+pattern = '^sieve_pool_l2xd4_cut_'
+title = "sieve pool · l2xd4 · F to 0.89"
+description = "l2xd under measure 4: measure 3 (the language reader's readback as a cut) with the F grid of 25 Oct 2026 (0.14, 0.32, 0.5, 0.7, 0.82, 0.89; F = share of foreign pieces, the manuscript's 0.82 to 0.89 by I140), the cells inside nulls x F 0.82 / 0.89 left out (no word of the manuscript's length there), the manuscript's bands from RemoteFox's reading of his pages (ZL elsewhere), and the 4 scribe settings of a core one per unit C; records carry mv 4 and never merge with measure 3 (scripts/sieve_pool.py l2xd-jobs --measure 4 --readback cut)"
+writeup = "sito_stroju"
+status = "reads"
+note = "Every job line says --measure 4; check scripts/sieve_pool_check_m4.json (check --measure 4 + negative --measure 4: the planted machine passes, machines that plainly do not write the manuscript fail; data/sieve_pool_check_m4_run.txt, data/sieve_pool_negative_m4_run.txt); the json carries f_grid, skip and reading and a run refuses a mismatch with the code. Jobs as sieve_pool_l2xd3_cut (...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>, ...f<p>_<a>n<k>); summary --measure 4."
+remotefox = "Částečná šifra F jako osa (z I140: kolo píše 0,11 až 0,18 kusů, tedy cizích 0,82 až 0,89; audit 25. 10. a jeho schválení); čtenář s jazykem (24. 10.)."
+agent = "Mřížka F (controller 25. 10., 743fdb6b); vyřazené buňky inside × F 0,82 a 0,89 (agent 26. 10.: M22 >= 1/(1-F) nad pásmem každé ruky, ve vzorku 2 z 960 v pásmu; F 0,7 zůstává, 39 z 480; brána M22 zkoušena a zahozena, planty ji drží jen v 70 až 85 % losů klíče); planty ve tvaru rukopisu (fit_plant: vlastní text má délku slova rukopisu, jinak plant vypadne); pásma z jeho čtení (controller 26. 10.); písaři jádra po jednom z každé jednotky C; negativní stroje garbled / blind / substitution / noise (agent 26. 10.)."
+
+[[family]]
 id = "sieve_pool_l2xd3des_cut"
 pattern = '^sieve_pool_l2xd3des_cut_'
 title = "sieve pool · l2xd3 · designed key"

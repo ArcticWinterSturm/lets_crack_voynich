@@ -159,7 +159,7 @@ def test_cut_and_complement_run_floors_2_3_on_disjoint_cores_and_merge_into_mark
         reads_back.setdefault(seed, seed % 2 == 0)
         return {"amb2": 0.0 if reads_back[seed] else 0.5, "passed": reads_back[seed], "lost": 0.0}
 
-    def fake_floors(device, core, scribe, hand, kept, rng, marks=()):
+    def fake_floors(device, core, scribe, hand, kept, rng, marks=(), fs=None, gates=(), band=None, ms_band=None):
         return {"passed": True, "texts": 1, "at": "latin F 0.14", "m1": True}
 
     monkeypatch.setattr(sieve_pool.sx, "judge_readback", fake_readback)
@@ -220,7 +220,7 @@ def fake_machine(monkeypatch, bands):
     monkeypatch.setattr(sieve_pool.sx, "generate", lambda device, core, scribe, group, f, rng, hand: ((group, f), None))
     monkeypatch.setattr(sieve_pool.st, "measures", lambda pages, rng, only: {c: rng.random() for c in sorted(only)})
     monkeypatch.setattr(sieve_pool.st, "Lazy", EagerLazy)
-    monkeypatch.setattr(sieve_pool.sx, "bands", lambda: bands)
+    monkeypatch.setattr(sieve_pool.sx, "bands", lambda readings=None: bands)
     monkeypatch.setattr(sieve_pool.sx, "floor1", lambda stat: [])
     monkeypatch.setattr(sieve_pool.sx, "static", lambda device, core: {})
     monkeypatch.setattr(sieve_pool.sx, "judge_readback", lambda device, core, seed, measure=2: {"amb2": 0.0, "passed": True, "lost": 0.0})
@@ -360,11 +360,12 @@ def test_class_mode_is_each_members_own_evaluation_bit_for_bit_and_one_group_one
 
     monkeypatch.setattr(sieve_pool.st, "measures", measures)
     monkeypatch.setattr(sieve_pool.st, "Lazy", EagerLazy)
-    monkeypatch.setattr(sieve_pool.sx, "bands", lambda: {h: {c: (0.0, 0.3) for c in KEPT + ["M1"]} for h in sx.HANDS})
+    monkeypatch.setattr(sieve_pool.sx, "bands", lambda readings=None: {h: {c: (0.0, 0.3) for c in KEPT + ["M1"]} for h in sx.HANDS})
     monkeypatch.setattr(sieve_pool, "floor1_of", lambda core: [])
     monkeypatch.setattr(sieve_pool.sg, "LANGUAGES", ("latin", "castilian", "enhg"))
     monkeypatch.setattr(sieve_pool.sx, "AXIS_F", (0.14, 0.41))
-    monkeypatch.setattr(sieve_pool, "scribes_for", lambda seed, n=4: [STATE_WORD, sx.Scribe(), STATE_LINE])
+    monkeypatch.setitem(sieve_pool.sx.F_GRIDS, 2, (0.14, 0.41))
+    monkeypatch.setattr(sieve_pool, "scribes_for", lambda seed, n=4, measure=None: [STATE_WORD, sx.Scribe(), STATE_LINE])
     space = sieve_pool.Space("l2xd")
     auto = space.autos.index(("any", "none", "word", "input"))
     prog = next(p for p in range(space.programs) if sx.program_at(p, (2,)) == BLIND_PROGRAM)

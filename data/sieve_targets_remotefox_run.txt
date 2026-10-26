@@ -1,0 +1,27 @@
+Sieve targets with the text of the reading 'remotefox' (corpus.use_reading): variants plain and plain_bench_e
+PREDICTION (written before the numbers): hands 2 and 3 as ZL (their pages are not among his five, or read alike);
+  hand 1 moves by under a fifth of a tolerance (one stack of hand 1 moved M14 by 0.15 tol, M16 0.14, M6 0.05).
+  stack written  : hands 1 10471 words, hands 2 10806 words, hands 3 11703 words, hands 23 22509 words, hands 123 32980 words
+  stack clean    : hands 1 10240 words, hands 2 10711 words, hands 3 11591 words, hands 23 22302 words, hands 123 32542 words
+  stack careful  : hands 1 11629 words, hands 2 12693 words, hands 3 14160 words, hands 23 26853 words, hands 123 38482 words
+  stack loose    : hands 1 12155 words, hands 2 13126 words, hands 3 14774 words, hands 23 27900 words, hands 123 40055 words
+  stack standing : hands 1 11501 words, hands 2 11849 words, hands 3 13236 words, hands 23 25085 words, hands 123 36586 words
+  stack bucket   : hands 1 10333 words, hands 2 10633 words, hands 3 11856 words, hands 23 22489 words, hands 123 32822 words
+
+######## variant plain@remotefox: per hand the conditions whose value (all pages, any stack) moved against plain, |change| / tol
+   hand 1: M14b 0.225, M14 0.162, M16 0.115, M3a 0.098, M13 0.097, M3y 0.083, M28c 0.055, M9a 0.047
+   hand 2: M14b 0.376, M13 0.131, M3a 0.127, M14 0.124, M16 0.105, M4 0.060, M3y 0.056, M6 0.052
+   hand 3: M14b 0.249, M14 0.221, M3a 0.115, M16 0.079, M13 0.077, M6 0.076, M4 0.031, M3y 0.028
+  stack written  : hands 1 10471 words, hands 2 10806 words, hands 3 11703 words, hands 23 22509 words, hands 123 32980 words
+  stack clean    : hands 1 10240 words, hands 2 10711 words, hands 3 11591 words, hands 23 22302 words, hands 123 32542 words
+  stack careful  : hands 1 11629 words, hands 2 12693 words, hands 3 14160 words, hands 23 26853 words, hands 123 38482 words
+  stack loose    : hands 1 12155 words, hands 2 13126 words, hands 3 14774 words, hands 23 27900 words, hands 123 40055 words
+  stack standing : hands 1 11501 words, hands 2 11849 words, hands 3 13236 words, hands 23 25085 words, hands 123 36586 words
+  stack bucket   : hands 1 10333 words, hands 2 10633 words, hands 3 11856 words, hands 23 22489 words, hands 123 32822 words
+
+######## variant plain_bench_e@remotefox: per hand the conditions whose value (all pages, any stack) moved against plain_bench_e, |change| / tol
+   hand 1: M14b 0.213, M13 0.163, M14 0.155, M16 0.122, M3a 0.098, M3y 0.083, M21 0.071, M2 0.064
+   hand 2: M14b 0.356, M13 0.147, M3a 0.127, M14 0.112, M16 0.110, M6 0.084, M4 0.079, M3y 0.056
+   hand 3: M14b 0.282, M14 0.151, M3a 0.115, M16 0.085, M6 0.075, M13 0.065, M4 0.056, M2 0.044
+
+written scripts/sieve_targets.json

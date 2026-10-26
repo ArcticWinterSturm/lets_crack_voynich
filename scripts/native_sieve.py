@@ -22,6 +22,7 @@ Run from data/ (the identity check on this machine: native against Python on rea
 record of floors 2+3 compared; in the pool by try on each architecture):
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/native_sieve.py selfcheck --cores 6
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/native_sieve.py selfcheck --cores 6 --space l2u   (and l2uo: the span spaces)
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/native_sieve.py selfcheck --cores 6 --measure 4   (its grid, cells left out and scribes; --kept before its check)
 ~/voynich_venv/bin/python3 ../scripts/lamac_api.py try --hosts rpi5-16-compute-1 --timeout 3600 ../scripts/native_sieve.py selfcheck --cores 6 --force
 """
 
@@ -904,7 +905,9 @@ def selfcheck(args: argparse.Namespace) -> None:
         raise SystemExit("no native library here: nothing to compare")
     space = sp.Space(args.space)
     pick = random.Random(args.seed)
-    kept = sp.kept_conditions()
+    measure = args.measure
+    grid = sx.f_grid(measure)
+    kept = sp.kept_conditions(measure=measure) if args.kept is None else args.kept.split(",")
     want = set(kept) | {"M1"}
     texts = records = readbacks3 = 0
     t_py = t_nat = t_py3 = t_nat3 = 0.0
@@ -917,7 +920,7 @@ def selfcheck(args: argparse.Namespace) -> None:
         for s in range(args.scribes):
             scribe = sx.SCRIBES[pick.randrange(len(sx.SCRIBES))]
             group = sx.sg.LANGUAGES[pick.randrange(len(sx.sg.LANGUAGES))]
-            f = sx.AXIS_F[pick.randrange(len(sx.AXIS_F))]
+            f = grid[pick.randrange(len(grid))]
             hand = sx.HANDS[pick.randrange(3)]
             seed = pick.randrange(2**31)
             got = {}
@@ -956,7 +959,7 @@ def selfcheck(args: argparse.Namespace) -> None:
                 module.ACTIVE = mode
                 r = random.Random(index)
                 t0 = time.perf_counter()
-                text = sx.generate(device, variant, sx.SCRIBES[index % len(sx.SCRIBES)], sx.sg.LANGUAGES[index % 9], sx.AXIS_F[index % 5], r, sx.HANDS[index % 3])
+                text = sx.generate(device, variant, sx.SCRIBES[index % len(sx.SCRIBES)], sx.sg.LANGUAGES[index % 9], grid[index % len(grid)], r, sx.HANDS[index % 3])
                 rb3 = sx.judge_readback(device, variant, index, measure=3)
                 dt = time.perf_counter() - t0
                 if mode:
@@ -968,11 +971,11 @@ def selfcheck(args: argparse.Namespace) -> None:
             if not same(got3[False][0], got3[True][0]) or got3[False][1] != got3[True][1] or not same(got3[False][2], got3[True][2]):
                 raise SystemExit(f"DIFFER measure 3: core {index} {variant}: {got3[False][2]} vs {got3[True][2]}")
         hand = sx.HANDS[c % 3]
-        scribe = sp.scribes_for(index)[0]
+        scribe = sp.scribes_for(index, measure=measure)[0]
         recs = {}
         for mode in (False, True):
             module.ACTIVE = mode
-            recs[mode] = sp.floors23_m1(device, core, scribe, hand, kept, random.Random(f"{index}/{hand}/{scribe}"))
+            recs[mode] = sp.floors23_m1(device, core, scribe, hand, kept, random.Random(f"{index}/{hand}/{scribe}"), (), sp.scan_fs(measure, scribe))
         records += 1
         if not same(recs[False], recs[True]):
             raise SystemExit(f"DIFFER floors 2+3: core {index} {core} / {scribe} hand {hand}: {recs[False]} vs {recs[True]}")
@@ -1005,6 +1008,8 @@ def main() -> None:
     c.add_argument("--seed", type=int, default=24)
     c.add_argument("--space", default="l2x", help="the sieve_pool space whose cores to compare (l2x; l2u, l2uo: the span spaces)")
     c.add_argument("--force", action="store_true", help="load a build of an architecture not in VERIFIED (to verify it)")
+    c.add_argument("--measure", type=int, default=2, help="the measure whose F grid, cells left out, scribes and kept set to compare (sieve_axes.MEASURES)")
+    c.add_argument("--kept", default=None, help="comma-separated kept conditions instead of the measure's check file (before its check has passed)")
     args = p.parse_args()
     selfcheck(args)
 

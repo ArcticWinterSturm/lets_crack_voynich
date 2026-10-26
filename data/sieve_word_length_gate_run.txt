@@ -1,0 +1,36 @@
+Word length M22 of the sieve's texts by unit C x null mode x F of (0.14, 0.32, 0.5, 0.7, 0.82, 0.89), against the manuscript's band of the hand.
+  band per hand (lo, hi): hand 1 2.51 to 3.86; hand 2 2.52 to 3.95; hand 3 2.40 to 3.97
+PREDICTION (written before the numbers): inside x F 0.82 and 0.89: no text in the band (n L / (1-F) >= 5.6 for
+  pieces of >= 1 symbol, every hand's band ends under 4.0); inside x F 0.7: only unit letter with one-symbol pieces
+  reaches the band, a few % of the texts; word and seamword nulls flat in F. Unit word: no text in the band at any F
+  (a plain word of ~5 letters is >= 5 pieces); syllable almost none; group a minority; letter most. So the cells of
+  blocker 3 are a corner of a wider fact: M22 cuts by unit C and piece length at every F, not only inside x high F.
+
+  120 floor-1 survivors of l2xd (138 cores visited); static mean piece length median 1.67, min 1.00, share <= 1.2: 17%
+
+  share of texts inside the band / min M22 over the cores / median M22, per cell:
+  unit      nulls                      0.14                  0.32                   0.5                   0.7                  0.82                  0.89
+  letter    inside      31.7%   1.16   1.90   35.8%   1.32   2.33   31.7%   1.56   3.06   25.8%   2.17   4.94    1.7%   3.18   8.11    0.0%   4.75  13.15
+  letter    word        15.8%   1.00   1.70   16.7%   1.00   1.68   15.8%   1.00   1.70   15.8%   1.00   1.70   15.8%   1.00   1.66   15.0%   1.00   1.66
+  letter    seamword    16.7%   1.00   1.69   15.8%   1.00   1.69   16.7%   1.00   1.70   17.5%   1.00   1.69   16.7%   1.00   1.66   16.7%   1.00   1.66
+  group     inside      35.0%   1.54   2.84   39.2%   1.78   3.45   28.3%   2.16   4.57    4.2%   3.16   7.47    0.0%   4.79  12.32    0.0%   7.35  20.18
+  group     word        30.8%   1.37   2.54   31.7%   1.39   2.52   30.0%   1.43   2.57   30.8%   1.44   2.56   28.3%   1.46   2.46   30.0%   1.46   2.46
+  group     seamword    34.2%   1.36   2.56   32.5%   1.39   2.59   30.8%   1.43   2.61   32.5%   1.44   2.59   32.5%   1.46   2.55   29.2%   1.45   2.50
+  syllable  inside      35.0%   1.75   4.46   12.5%   1.95   5.48    4.2%   2.28   7.24    2.5%   3.12  11.84    0.0%   4.55  19.56    0.0%   6.80  31.73
+  syllable  word        42.5%   1.69   3.96   44.2%   1.65   3.92   43.3%   1.63   3.87   44.2%   1.61   3.85   45.8%   1.57   3.74   44.2%   1.58   3.61
+  syllable  seamword    40.8%   1.63   3.91   42.5%   1.61   3.91   42.5%   1.59   3.88   43.3%   1.56   3.83   43.3%   1.56   3.78   43.3%   1.56   3.65
+  word      inside       4.2%   2.82   7.68    2.5%   3.25   9.49    0.8%   3.91  12.66    0.0%   5.69  20.60    0.0%   8.58  33.98    0.0%  12.88  55.17
+  word      word         4.2%   2.43   6.76    5.0%   2.38   7.04    6.7%   2.28   7.05    6.7%   2.18   6.68    5.0%   2.04   6.44    5.0%   1.97   6.28
+  word      seamword     5.0%   2.00   7.14    4.2%   1.93   7.19    4.2%   1.86   7.04    3.3%   1.80   6.64    4.2%   1.68   6.31    4.2%   1.67   6.15
+
+  share inside the band by F, all units and nulls / inside nulls only / word and seamword nulls:
+    F 0.14:  24.7% /  26.5% /  23.8%
+    F 0.32:  23.5% /  22.5% /  24.1%
+    F  0.5:  21.2% /  16.2% /  23.8%
+    F  0.7:  18.9% /   8.1% /  24.3%
+    F 0.82:  16.1% /   0.4% /  24.0%
+    F 0.89:  15.6% /   0.0% /  23.4%
+
+  texts inside the band overall: 20.0%; the cells inside x F >= 0.7: F 0.7 39 of 480, F 0.82 2 of 480, F 0.89 0 of 480
+
+115 s
