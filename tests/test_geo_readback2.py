@@ -155,5 +155,21 @@ def test_the_floor_reads_the_jobs_under_their_registration(tmp_path):
 
     with pytest.raises(ValueError, match="2 registrations"):
         floor.index_files([str(write_record(tmp_path / "a.json", "x")), str(write_record(tmp_path / "b.json", "y"))])
-    assert "Timm at the null" not in floor.RULE.prediction and "After a look" in floor.RULE.changes
-    assert {c.name for c in floor.RULE.checks} >= {"plants above the floor + 50", "plants read back"}
+    assert "Timm at the null (margin share" not in floor.RULE.prediction and "five seeds" in floor.RULE.changes
+    assert {c.name for c in floor.RULE.checks} >= {"plants above their floor + 50", "plants read back"}
+    assert "the floor is per machine" in floor.RULE.changes
+
+
+def test_the_floor_is_taken_off_each_machine_in_the_wheel_family_only():
+    rng = np.random.default_rng(0)
+    n = g2.space_layout("2b")[1][0] + g2.space_layout("2b")[1][1]
+    real = np.zeros(n)
+    real[3] = 500.0
+    found = {"real": real, "read": np.zeros(n), "wheel": rng.normal(0, 1, (5, n)), "signs": rng.normal(0, 1, (5, n))}
+    floor = np.zeros(n)
+    floor[3] = 480.0
+    plain = g2.measure((found, None, np.zeros(n), "2b", None), None)
+    floored = g2.measure((found, None, floor, "2b", None), None)
+    assert plain["G wheel"] > 490 and floored["G wheel"] < 30
+    assert floored["G signs"] == plain["G signs"] and floored["G raw"] == plain["G raw"]
+    assert floored["above floor"] == floored["excess"] - g2.MARGIN

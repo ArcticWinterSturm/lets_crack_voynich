@@ -5,7 +5,7 @@ its key read off the signs before the lines of his reading of f66r, read the pag
 nulls, Timm's floor and 50 bits, and where the answer is nothing, could the test have seen it?
 
 What it means (registered before anything is measured, printed on top of the merge):
-  (a) a machine above Timm's floor + 50 bits and above the maximum of every null family = a candidate reading: it
+  (a) a machine above its own Timm floor + 50 bits and above the maximum of every null family = a candidate reading: it
       goes to the labels (the second witness), f66r is printed decoded line by line for the eyes;
   (b) nothing above the floor where the power is >= 0.8 = "no" for those combinations (listed per class);
   (c) nothing above the floor where the power is < 0.8 = below resolution for those combinations.
@@ -46,29 +46,31 @@ Space 2b (wave 1's geometries T34 and T2, output ring 3, origin o; new against w
 Measure   wave 1's (gr.with_foreign, the span tables, the forward pass): log2 P(page | machine) / P(page | book
           units) under a bigram model of Latin over the 17 classes, F 0.1 foreign units, 4 % slips; per null
           family the excess of every machine over its draws' mean (bits), G = the largest, the null G of every draw
-          against the others; excess = the smallest margin over the families; above floor = excess - Timm's floor
-          - 50 (MARGIN). The verdict, the floor and the + 50 are geo_readback_floor's (Fable), here merged in
-          `merge`; no glyph machine anywhere.
+          against the others; in the wheel family every machine's excess less its own floor F(m) = its largest
+          excess on Timm's five seeds (the real wheel's vocabulary alone: the +601 probe, CHANGES); excess = the
+          smallest margin over the families; above floor = excess - 50 (MARGIN). Merged in geo_readback2_floor.py
+          (its own registration over these checkpoints); no glyph machine anywhere.
 Nulls     wave 1's (gr.null_draw): signs dealt among blocks, wheel items dealt within rings, lines dealt; f66r 3 x 20,
-          plants and Timm the wheel x 10. Timm (self_citation on f66r's lines) with two seeds; the floor is the
-          larger margin (Fable 16:37: one text was one point).
+          plants and Timm the wheel x 10. Timm (self_citation on f66r's lines) with five seeds (Fable 16:37: one
+          text was one point); the floor of a machine is its largest excess over them.
 Control   box.control, registered before any measurement (two job files: the controls first). Full plants, each
           searched over the whole space with its 10 dealt wheels, in the manuscript's shape (Latin across the
           words, cut at f66r's word lengths, F 0.1, 4 % local slips, their own column of signs): PLANTS, every new
           axis value of a space in at least one of them, and every new value again in the power plants. Checks:
           above the dealt wheels, the best machine the plant's batch but for the unit (the unit is a nested
-          model), read back >= 0.15; Timm at the null (margin share <= 0.05).
+          model), read back >= 0.15, above their machines' floors + 50.
 Power     per class (geometry x output x place 16 x trigger x i count x step x unit; shape, piece and key drawn per
           plant) POWER_REPLICATES power plants: a plant as above written by a machine of the class, only that
-          machine read on the real wheel and the full plants' 10 dealt wheels; power = the share whose excess
-          clears T + floor + 50, T = the largest null G of f66r's three families and of the space's full plants
-          (a lower bound on detection: G is a maximum over machines). The class's word follows (a) / (b) / (c).
+          machine read on the real wheel and the full plants' 10 dealt wheels; power = the share whose excess less
+          the machine's Timm floor clears T + 50, T = the largest null G of f66r's three families, the space's full
+          plants and Timm's seeds (a lower bound on detection: G is a maximum over machines). 'no' (power >= 0.8)
+          is for a nearly complete cipher (F 0.1, 4 % slips); a partial cipher (F 0.3-0.8) is below resolution.
 Sieve     never a cut, a listing for every writer (batch x direction, key line place next, origin 0): sigma_e and
           sigma_i given the skeleton / the word (wheel_e_inverse, the measure of I219 / I220) over the 68 beak
           settings, a page of SIEVE_WORDS words each, against hands 2 and 3 (band 0.5-2 x); the edge of I214
           (I(last unit; first unit of the next word), >= 0.15 bit); how many writers hit both bands, the edge, all.
           f76r.3 written exactly (`beside`, start free, against dealt wheels).
-Eyes      merge prints f66r line by line for the 20 machines furthest above the dealt wheels and the best machine of
+Eyes      merge prints f66r line by line for the 20 machines furthest above the dealt wheels less their floor, and the best machine of
           every null family's best draw, in its best language of the 75 (sign | word = classes; ? a slip).
 Not built the glyph piece (unreadable); the beak shape where the output ring and the reading beak turn together
           (one piece for every letter); the rule ring4 where ring 4 does not turn (T3, T234); the arrow on the
@@ -118,8 +120,8 @@ ORIGINS = tuple(range(NPLACE))
 FAMILIES = gr.FAMILIES
 MARGIN = 50.0
 POWER_LINE = 0.8
-TIMM_SEEDS = (101, 202)
-POWER_REPLICATES = 5
+TIMM_SEEDS = (101, 202, 303, 404, 505)
+POWER_REPLICATES = 10
 READ_TOP = 20
 SIEVE_WORDS = 400
 EDGE_PAIRS = 10_000
@@ -1010,7 +1012,7 @@ PLANTS = {
         "plantB4": Machine(Batch("verbose", "thread", "before", "letter", "T34", "r3", "e", "pass", "state"), Member("line", "order", "reset", 1, 0)),
     },
 }
-TIMMS = {"timm": TIMM_SEEDS[0], "timm2": TIMM_SEEDS[1]}
+TIMMS = {("timm" if k == 0 else f"timm{k + 1}"): seed for k, seed in enumerate(TIMM_SEEDS)}
 
 
 def texts_of(space: str) -> tuple[str, ...]:
@@ -1050,7 +1052,7 @@ def plant(page: gr.Page, world: gr.World, machine: Machine, rng: random.Random, 
 
 def make_text(name: str, space: str, page: gr.Page, world: gr.World) -> tuple[gr.Page, Truth | None]:
     """
-    f66r, Timm's self-citation on its lines (two seeds: the floor is the larger), or a full plant.
+    f66r, Timm's self-citation on its lines (five seeds: the floor is the largest), or a full plant.
 
     Raises:
         ValueError: An unknown text.
@@ -1348,18 +1350,35 @@ def beside(args: argparse.Namespace) -> None:
         gr.save(path, record, push=args.job is not None)
 
 
+CHANGES = """\
+before any pool run, after the local smoke look (the first 9 batches of each space, 3 dealt wheels; Fable's review):
+  Timm seed 101 came out +601 bits over the dealt wheels (letter thread whole step letter, T34, out r3, read 0.35),
+  seed 202 -54: the check 'Timm at the null (margin share <= 0.05)' would fail by construction where the real wheel
+  reads Timm's vocabulary (f66r's own words) better than dealt wheels, while Timm is the floor; replaced by 'the
+  plants above the floor + 50'. Timm with five seeds (the floor the largest); 10 power plants a class ('no' at 8 of
+  10: with 5 a class of true power 0.5 says a false 'no' with p 0.19); the word 'no' is for a nearly complete
+  cipher only. The probe of the +601 machine (registered here, before the pool): on plants written by OTHER
+  machines it explains 0.19-0.67 of the words with +512 to +1542 bits over the dealt wheels while it reads 0.01
+  to 0.05 of their letters back (their own machines 0.09-0.52): it reads the wheel's vocabulary, not the text;
+  every machine with pieces does so in some measure. So the floor is per machine: F(m) = the largest excess of m
+  over its dealt wheels on Timm's five seeds (f66r's own vocabulary without content), taken off m's excess in the
+  wheel family (the signs and lines families keep the real wheel on both sides and need none), for f66r, the
+  plants and the power plants alike; no global floor; G raw beside."""
+
 MEANING = """\
-(a) a machine above Timm's floor + 50 bits AND above the maximum of every null family (signs, wheel, lines) = a
+(a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines) = a
     candidate reading: it goes to the labels (the second witness) and f66r is printed decoded, line by line, for
     the eyes;
-(b) nothing above the floor where the power is >= 0.8 = "no" for those combinations (the classes listed as 'no');
+(b) nothing above the floor where the power is >= 0.8 = "no" for those combinations (the classes listed as 'no'):
+    "no for a nearly complete cipher" (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3
+    to 0.8) the power is not measured and every class is below resolution there;
 (c) nothing above the floor where the power is < 0.8 = below resolution for those combinations (not 'no')."""
 
 PREDICTION = """\
 the full plants (F 0.1, 4 % slips, their own column, the manuscript's shape) far above their 10 dealt wheels, the
   best machine of each its batch but for the unit (the unit is a nested model), read back 0.2-0.5 of the letters;
   plantA2 (both output rings fixed against the row: the state only picks the quarter) the weakest;
-Timm (two seeds) at the null: margin share <= 0.05 (its margin is the floor, the larger of the two);
+Timm (five seeds): the floor per machine, its largest excess over the five (the machines Timm feeds most beside);
 power per class (everything but shape and piece, which are drawn): high for step none / quarter and the word
   steps, lower for the steps per letter, lowest for the fixed frames (T4, and ring 3 under T23 / T234 / T3's ring 1)
   and the alternations under them; verbose under resolution where it was in wave 1;
@@ -1376,20 +1395,23 @@ RULE = control.Rule(
         control.Check("plants above the dealt wheels", ("plantA1", "plantA2", "plantA3", "plantB1", "plantB2", "plantB3", "plantB4"), "excess > 0", "every"),
         control.Check("best machine is the plant's batch but for the unit", ("plantA1", "plantA2", "plantA3", "plantB1", "plantB2", "plantB3", "plantB4"), "same but unit >= 1", "every"),
         control.Check("plants read back", ("plantA1", "plantA2", "plantA3", "plantB1", "plantB2", "plantB3", "plantB4"), "read back >= 0.15", "every"),
-        control.Check("timm at the null", ("timm 2a", "timm2 2a", "timm 2b", "timm2 2b"), "margin share <= 0.05", "every"),
+        control.Check("plants above their floor + 50", ("plantA1", "plantA2", "plantA3", "plantB1", "plantB2", "plantB3", "plantB4"), "above floor > 0", "every"),
     ),
     power=None,
     show=("G", "excess", "above floor", "rank", "true rank", "true gap", "same but unit", "read back", "read", "margin share"),
-    prediction=MEANING + "\n" + PREDICTION + f"\nPer class (registered here): power = the share of its {POWER_REPLICATES} power plants whose own machine's excess\n  over 10 dealt wheels clears T + floor + {MARGIN:.0f} bits, T = the largest null G of the manuscript's three families and\n  of the space's full plants; a class is 'no' when f66r is not (a) and its power >= {POWER_LINE}, else 'below resolution'.",
-    changes="none (first registration of wave 2)",
+    prediction=MEANING + "\n" + PREDICTION + f"\nPer class (registered here): power = the share of its {POWER_REPLICATES} power plants whose own machine's excess over\n  10 dealt wheels less that machine's Timm floor clears T + {MARGIN:.0f} bits, T = the largest null G of the manuscript's\n  three families, the space's full plants and Timm's seeds; a class is 'no' when f66r is not (a) and its power >=\n  {POWER_LINE}, else 'below resolution'.",
+    changes=CHANGES,
 )
 
 
-def statistic(real: np.ndarray, nulls: np.ndarray) -> dict[str, float]:
-    """gr.statistic with sums instead of copies: excess over the draws' mean, G, the leave-one-out null G of every draw."""
+def statistic(real: np.ndarray, nulls: np.ndarray, floor: np.ndarray | float = 0.0) -> dict[str, float]:
+    """
+    gr.statistic with sums instead of copies: every machine's excess over the draws' mean less its floor, G = the
+    largest; the leave-one-out null G of every draw (a dealt draw carries no floor of the real wheel).
+    """
     n = len(nulls)
     total = nulls.sum(0, dtype=np.float64)
-    excess = real - total / n
+    excess = real - total / n - floor
     out = {"G": float(excess.max()), "best": int(excess.argmax())}
     if n < 3:
         return out | {"null G max": math.nan, "margin": math.nan, "rank": math.nan, "null G": []}
@@ -1399,23 +1421,28 @@ def statistic(real: np.ndarray, nulls: np.ndarray) -> dict[str, float]:
 
 def measure(data, rng: random.Random) -> dict[str, object]:
     """
-    Per null family the statistic; excess = the smallest margin; above floor = excess - floor - MARGIN; for a plant
-    whether the best machine is its batch but for the unit, its machine's rank and gap, and how much reads back.
+    Per null family the statistic; in the wheel family every machine's excess less its own floor F (the largest
+    excess of that machine on Timm's five seeds over their dealt wheels: what the real wheel's vocabulary alone
+    gives it; 0 for Timm itself); the signs and lines families keep the real wheel on both sides and take no floor.
+    excess = the smallest margin; above floor = excess - MARGIN; G raw = the wheel family's largest excess before
+    the floor, beside. For a plant whether the best machine is its batch but for the unit, its machine's rank and
+    gap after the floor, and how much reads back.
     """
     found, truth, floor, space, read_back = data
     real = found["real"]
     out: dict[str, object] = {}
     margins, ranks = [], []
     for family in [f for f in FAMILIES if f in found]:
-        stats = statistic(real, found[family])
+        stats = statistic(real, found[family], floor if family == "wheel" else 0.0)
         out[f"G {family}"] = stats["G"]
         out[f"null G max {family}"] = stats["null G max"]
         margins.append(stats["margin"])
         ranks.append(stats["rank"])
-    wheel = real - found["wheel"].mean(0)
+    raw = real - found["wheel"].mean(0)
+    wheel = raw - floor
     best = int(wheel.argmax())
     excess = float(min(margins))
-    out |= {"G": float(wheel.max()), "excess": excess, "above floor": excess - floor - MARGIN, "rank": max(ranks), "best": machine_at(space, best).describe(), "read": float(found["read"][best]), "margin share": excess / float(wheel.max()) if wheel.max() else math.nan}
+    out |= {"G": float(wheel.max()), "G raw": float(raw.max()), "excess": excess, "above floor": excess - MARGIN, "rank": max(ranks), "best": machine_at(space, best).describe(), "read": float(found["read"][best]), "margin share": excess / float(wheel.max()) if wheel.max() else math.nan}
     if truth is not None and machine_index(space, truth) < len(wheel):
         k = machine_index(space, truth)
         best_machine = machine_at(space, best)
@@ -1436,7 +1463,7 @@ def used_size(space: str, limit: int) -> int:
 
 
 SHARDS = {"2a": 6, "2b": 2}
-POWER_SHARDS = {"2a": 20, "2b": 24}
+POWER_SHARDS = {"2a": 40, "2b": 48}
 SIEVE_SHARDS = {"2a": 10, "2b": 14}
 
 

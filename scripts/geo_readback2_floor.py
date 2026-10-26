@@ -4,18 +4,15 @@ it reads under their registration and does not change (as geo_readback_floor ove
 report does not invalidate the pool's checkpoints.
 
 Rule      geo_readback2's measure (imported): per null family the excess of every machine over its draws' mean, G,
-          the leave-one-out null G; excess = the smallest margin; floor = the larger margin of Timm's two seeds;
-          above floor = excess - floor - 50 bits. (a) / (b) / (c) as geo_readback2.MEANING, the class power as
-          registered there (power plants against T + floor + 50).
-Checks    the full plants above their dealt wheels, their best machine their batch but for the unit, read back
-          >= 0.15, and above the floor + 50 (the floor is Timm).
-Changes   After a look (the local smoke run: the first 9 batches of each space, 3 dealt wheels): Timm seed 101 came
-          out +601 bits over the dealt wheels (letter thread whole step letter, T34, out r3, read 0.35), seed 202
-          -54. geo_readback2's check "Timm at the null (margin share <= 0.05)" fails by construction wherever the
-          real wheel reads Timm's vocabulary (f66r's own words) better than dealt wheels do, while Timm is already
-          the floor the page must clear by 50 bits; replaced by "the plants above the floor + 50"; Timm's margin
-          share is printed beside. Nothing else; the searches are geo_readback2's checkpoints.
-Prediction as registered in geo_readback2 (its RULE.prediction, before any measurement), the Timm line excepted.
+          the leave-one-out null G; in the wheel family every machine's excess less its own floor F(m) = its largest
+          excess over the dealt wheels on Timm's five seeds; excess = the smallest margin; above floor = excess - 50
+          bits. (a) / (b) / (c) as geo_readback2.MEANING, the class power as registered there (power plants: their
+          machine's excess less its floor against T + 50).
+Checks    geo_readback2's registration (RULE.checks): the full plants above their dealt wheels, their best machine
+          their batch but for the unit, read back >= 0.15, above their machines' floors + 50.
+Changes   as registered in geo_readback2 before any pool run (its CHANGES): the floor per machine from Timm's five
+          seeds, the plants above it + 50 instead of 'Timm at the null', 10 power plants a class, 'no' for a nearly
+          complete cipher only.
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2_*.json > geo_readback2_run.txt
@@ -77,17 +74,12 @@ def measure(data, rng) -> dict[str, object]:
             out.setdefault(key, math.nan)
     return out
 RULE = control.Rule(
-    holds="above floor > 0",
-    checks=(
-        control.Check("plants above the dealt wheels", PLANT_NAMES, "excess > 0", "every"),
-        control.Check("best machine is the plant's batch but for the unit", PLANT_NAMES, "same but unit >= 1", "every"),
-        control.Check("plants read back", PLANT_NAMES, "read back >= 0.15", "every"),
-        control.Check("plants above the floor + 50", PLANT_NAMES, "above floor > 0", "every"),
-    ),
+    holds=g2.RULE.holds,
+    checks=g2.RULE.checks,
     power=None,
     show=g2.RULE.show,
-    prediction=g2.RULE.prediction.replace("Timm (two seeds) at the null: margin share <= 0.05 (its margin is the floor, the larger of the two);", "Timm (two seeds): its margin is the floor, the larger of the two;"),
-    changes=__doc__.split("Changes   ")[1].split("\nPrediction")[0],
+    prediction=g2.RULE.prediction,
+    changes=g2.RULE.changes,
 )
 
 
@@ -174,16 +166,26 @@ def merge(args: argparse.Namespace) -> None:
     for space in SPACES:
         print(f"\n{'=' * 30} SPACE {space}: {len(space_batches(space))} batches, {space_size(space)} machines {'=' * 30}")
         print(describe_space(space))
-        floor, null_max = math.nan, []
+        floor, null_max, timm = None, [], {}
         for name in TIMMS:
             found = assemble(space, name, searches.get((space, name), {}), args.limit)
             if found is None:
                 continue
             row = box.candidate(f"{name} {space}", name, (found, None, 0.0, space, None))
-            floor = row.values["excess"] if math.isnan(floor) else max(floor, row.values["excess"])
+            timm[name] = row.values
+            null_max.append(row.values["null G max wheel"])
+            own = found["real"] - found["wheel"].mean(0)
+            floor = own if floor is None else np.maximum(floor, own)
             print(f"{space} {name}: " + ", ".join(f"{k} {gr.fmt(v)}" for k, v in row.values.items()))
-        print(f"{space} floor = the larger Timm margin over the dealt wheels: {floor:+.1f} bits")
-        floor_used = 0.0 if math.isnan(floor) else floor
+        if floor is None:
+            print(f"{space}: no Timm checkpoints, the floor is 0 for every machine")
+            floor_used = 0.0
+        else:
+            floor_used = floor
+            order = np.argsort(-floor)[:5]
+            print(f"{space} floor per machine = its largest excess over {len(timm)} Timm seeds: median {np.median(floor):+.1f}, 90 % {np.quantile(floor, 0.9):+.1f}, max {floor.max():+.1f} bits; Timm feeds most:")
+            for k in order:
+                print(f"    {floor[k]:+8.1f}  {machine_at(space, int(k)).describe()}")
         for name, machine in PLANTS[space].items():
             found = assemble(space, name, searches.get((space, name), {}), args.limit)
             if found is None:
@@ -193,7 +195,7 @@ def merge(args: argparse.Namespace) -> None:
             row = box.candidate(name, name, (found, machine, floor_used, space, back))
             null_max.append(row.values["null G max wheel"])
             print(f"\n{space} {name} (true machine: {machine.describe()}): " + ", ".join(f"{k} {gr.fmt(v)}" for k, v in row.values.items()))
-            print(top_table(found, space, machine))
+            print(top_table(found, space, machine, floor_used))
         found = assemble(space, "manuscript", searches.get((space, "manuscript"), {}), args.limit)
         manuscript_holds = None
         if found is not None:
@@ -202,16 +204,16 @@ def merge(args: argparse.Namespace) -> None:
             null_max += [row.values[f"null G max {f}"] for f in FAMILIES if f"null G max {f}" in row.values]
             manuscript_holds = row.values["above floor"] > 0
             print(f"\n{space} f66r: " + ", ".join(f"{k} {gr.fmt(v)}" for k, v in row.values.items()))
-            print(top_table(found, space, None))
+            print(top_table(found, space, None, floor_used))
             print(languages_report(found, space))
-        threshold = (max(null_max) if null_max else math.nan) + floor_used + MARGIN
-        print(power_report(space, power_records[space], threshold, manuscript_holds))
+        threshold = (max(null_max) if null_max else math.nan) + MARGIN
+        print(power_report(space, power_records[space], threshold, manuscript_holds, floor_used))
         sieve_table = sieve_report(space, sieve_records[space], found)
         print(sieve_table)
         if found is not None:
             if manuscript_holds:
                 print(f"\n!! {space}: (a) a candidate reading: f66r decoded below; next the labels (the second witness)")
-            print(reading_report(found, space, page, reader, real, {r["writer"]: r for r in sieve_records[space]}))
+            print(reading_report(found, space, page, reader, real, {r["writer"]: r for r in sieve_records[space]}, floor_used))
     if beside_record is not None:
         for space, got in beside_record["spaces"].items():
             print(f"\nf76r.3 {space}: written exactly by {got['real']} batches x directions on the real wheel; dealt wheels {sorted(got['dealt'])}")
@@ -226,16 +228,17 @@ def describe_space(space: str) -> str:
     return f"geometries ({geometries})\nmerged as identical: {', '.join(sorted(set(merged))) or 'none'}"
 
 
-def top_table(found: dict, space: str, truth: Machine | None, n: int = 10) -> str:
+def top_table(found: dict, space: str, truth: Machine | None, floor, n: int = 10) -> str:
     families = [f for f in FAMILIES if f in found and len(found[f]) >= 2]
-    excess = {f: found["real"] - found[f].mean(0) for f in families}
+    excess = {f: found["real"] - found[f].mean(0) - (floor if f == "wheel" else 0.0) for f in families}
+    floor = np.broadcast_to(floor, found["real"].shape)
     order = list(np.argsort(-excess["wheel"])[:n])
     if truth is not None and machine_index(space, truth) < len(found["real"]) and machine_index(space, truth) not in order:
         order.append(machine_index(space, truth))
-    lines = ["  excess over the mean of the draws, bits:", "  " + " ".join(f"{f:>8}" for f in families) + f" {'read':>5} {'log2 LR':>9}  machine"]
+    lines = ["  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):", "  " + " ".join(f"{f:>8}" for f in families) + f" {'floor':>7} {'read':>5} {'log2 LR':>9}  machine"]
     for k in order:
         mark = "  <- true" if truth is not None and machine_at(space, k) == truth else ""
-        lines.append("  " + " ".join(f"{excess[f][k]:8.1f}" for f in families) + f" {found['read'][k]:5.2f} {found['real'][k]:9.1f}  {machine_at(space, k).describe()}{mark}")
+        lines.append("  " + " ".join(f"{excess[f][k]:8.1f}" for f in families) + f" {floor[k]:7.1f} {found['read'][k]:5.2f} {found['real'][k]:9.1f}  {machine_at(space, k).describe()}{mark}")
     return "\n".join(lines)
 
 
@@ -254,7 +257,14 @@ def languages_report(found: dict, space: str) -> str:
     return "\n".join(lines)
 
 
-def power_report(space: str, plants: list[dict], threshold: float, holds: bool | None) -> str:
+def floor_at(floor, k: int) -> float:
+    """A machine's Timm floor; NaN for a machine outside a --limit run (its plant then counts as not seen)."""
+    if np.ndim(floor) == 0:
+        return float(floor)
+    return float(floor[k]) if k < len(floor) else math.nan
+
+
+def power_report(space: str, plants: list[dict], threshold: float, holds: bool | None, floor) -> str:
     """
     Power per class = the share of its power plants above the threshold; the class's word: 'no' (f66r not (a), power
     >= POWER_LINE), 'below resolution', or 'candidate' (f66r is (a)). Rows: geometry x output x mechanism; columns:
@@ -265,11 +275,11 @@ def power_report(space: str, plants: list[dict], threshold: float, holds: bool |
         return f"\npower {space}: no power checkpoints"
     by_class: dict[int, list[float]] = {}
     for p in plants:
-        by_class.setdefault(p["class"], []).append(p["excess"])
+        by_class.setdefault(p["class"], []).append(p["excess"] - floor_at(floor, p["machine"]))
     power_of = {c: float(np.mean(np.array(v) > threshold)) for c, v in by_class.items()}
     rows = list(dict.fromkeys(c[:5] for c in classes))
     columns = [(unit, step) for unit in gr.UNITS_IN for step in gr.STEPS]
-    lines = [f"\nPOWER {space}: {len(plants)} power plants over {len(by_class)} of {len(classes)} classes; threshold = T + floor + {MARGIN:.0f} = {threshold:.1f} bits (power = share of a class's plants whose machine clears it)"]
+    lines = [f"\nPOWER {space}: {len(plants)} power plants over {len(by_class)} of {len(classes)} classes; threshold = T + {MARGIN:.0f} = {threshold:.1f} bits (power = share of a class's plants whose machine's excess less its Timm floor clears it)"]
     lines.append("  " + f"{'geometry out mechanism':34}" + " ".join(f"{(u[0] + ':' + s)[:7]:>7}" for u, s in columns))
     word_counts = Counter()
     no_list = []
@@ -290,12 +300,13 @@ def power_report(space: str, plants: list[dict], threshold: float, holds: bool |
         label = f"{geometry} {output}" + ("" if e16 == "none" and ivalue == "drawn" else f" {e16}@{trigger} i:{ivalue}")
         lines.append("  " + f"{label:34}" + " ".join(cells))
     lines.append(f"  * = 'no' (f66r not (a), power >= {POWER_LINE}); classes: " + ", ".join(f"{w} {n}" for w, n in word_counts.items()))
+    lines.append("  'no' = no for a nearly complete cipher (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3-0.8) the power is not measured: below resolution there")
     shapes = Counter()
     hits = Counter()
     for p in plants:
         batch = machine_at(space, p["machine"]).batch
         shapes[(batch.shape, batch.piece)] += 1
-        hits[(batch.shape, batch.piece)] += p["excess"] > threshold
+        hits[(batch.shape, batch.piece)] += p["excess"] - floor_at(floor, p["machine"]) > threshold
     lines.append("  by shape x piece (drawn per plant): " + ", ".join(f"{s} {pc} {hits[(s, pc)] / n:.2f} of {n}" for (s, pc), n in sorted(shapes.items())))
     lines.append(f"  read back of the power plants: median {np.median([p['read back'] for p in plants]):.2f}; seconds a plant median {np.median([p['seconds'] for p in plants]):.0f}")
     if holds is not None:
@@ -332,12 +343,12 @@ def sieve_report(space: str, writers: list[dict], found: dict | None) -> str:
     return "\n".join(lines)
 
 
-def reading_report(found: dict, space: str, page: gr.Page, reader: Reader, real: Wheel, sieve_by_writer: dict) -> str:
+def reading_report(found: dict, space: str, page: gr.Page, reader: Reader, real: Wheel, sieve_by_writer: dict, floor) -> str:
     """
     For the eyes: the READ_TOP machines furthest above the dealt wheels, and the best machine of every null family's
     best draw, f66r decoded line by line in their best language of the 75: sign | word = classes; the sieve beside.
     """
-    wheel = found["real"] - found["wheel"].mean(0)
+    wheel = found["real"] - found["wheel"].mean(0) - floor
     writer_of = {(b, d): k for k, (b, d) in enumerate(sieve_writers(space))}
     blocks = []
     for rank, k in enumerate(np.argsort(-wheel)[:READ_TOP], 1):
