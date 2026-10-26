@@ -1260,7 +1260,8 @@ note = "Output is the table of motion; the real wheel against 19 shuffled wheels
 
 [[family]]
 id = "ramstav_check"
-pattern = '^ramstav_(check|ctl)_'
+# verify_plant50: ruční běh shift --check --check-part plant50 z noci 25./26. 10. (data/lamac_ramstav_shift_parts/ctl_plant50.txt)
+pattern = '^(ramstav_(check|ctl)_|verify_plant50$)'
 title = "ramstav · controls"
 description = "frame = state, core = content: the real lines and frames, the cores a fixed key of the language (shift: one key turned per frame class), F 0.3 / 0.5 filler (shift: 0.5 / 0.85), and the manuscript's cores shuffled (scripts/lamac_ramstav.py --check)"
 writeup = "ram_stav"
@@ -1269,7 +1270,8 @@ note = "Each part must PASS (plant: gain > max(0.05, 3 x null spread) and 12 of 
 
 [[family]]
 id = "ramstav"
-pattern = '^ramstav_(cap1|cap2|unit|frame|shift|ms)_'
+# ramstav_<stránka>_…: ruční běh shift na jedné stránce, např. ramstav_f85r1_d20 (f85r1, --draws 20; data/lamac_ramstav_shift_run.txt)
+pattern = '^ramstav_(cap1|cap2|unit|frame|shift|ms|f\d+[rv]\d*)_'
 title = "ramstav · frame state, core content"
 description = "the cores of the words (a high sign with its runs of e) read by one key, the front frame the state; gain over the cores shuffled within hand x front frame x place in the line (scripts/lamac_ramstav.py)"
 writeup = "ram_stav"

@@ -311,8 +311,8 @@ FAMILY_SAMPLES = {
     "try": ["try_kostra-gate_20261019T115921_ec60c8", "try"],
     "solverkolo": ["solverkolo_B_standing_h2_0of6"],
     "solvermotion": ["solvermotion_M2_clean_h2_0", "solvermotion_M3_written_h3_2"],
-    "ramstav_check": ["ramstav_check_cap1_latin_plant30", "ramstav_check_shift_row_latin_plant85", "ramstav_ctl_plant60_row_latin"],
-    "ramstav": ["ramstav_cap1_latin", "ramstav_frame_oldczech", "ramstav_shift_ring3_pf49v-f66r_latin", "ramstav_ms_h23_row_latin"],
+    "ramstav_check": ["ramstav_check_cap1_latin_plant30", "ramstav_check_shift_row_latin_plant85", "ramstav_ctl_plant60_row_latin", "verify_plant50"],
+    "ramstav": ["ramstav_cap1_latin", "ramstav_frame_oldczech", "ramstav_shift_ring3_pf49v-f66r_latin", "ramstav_ms_h23_row_latin", "ramstav_f85r1_d20"],
     "verdictg_check": ["verdictg_B_prevword_km1_latin_plantA", "verdictg_B_prevword_k0_rev_frm_plantk3"],
     "verdictg": ["verdictg_A_page_latin_03", "verdictg_B_prevword_k1_mhg_p0"],
     "verdict_check": ["verdict_A_page_latin_plantA", "verdict_B_prevword_k0_rev_oldczech_plantk3"],
@@ -471,6 +471,60 @@ def test_the_page_warns_on_top_of_every_unregistered_family_with_its_job_count()
     warning = lamac_dashboard.unregistered_html(rows)
     assert "unregistered family: kostra_p9: 6 jobs" in warning and "hruba" not in warning
     assert lamac_dashboard.unregistered_html({"hruba_cap1": FamilyRow("hruba_cap1")}) == ""
+
+
+DIGITS_AS_ZERO = bytes.maketrans(b"123456789", b"000000000")
+RESULTS_LOG_TAIL = 1_000_000
+
+
+def line_shape(raw: bytes) -> bytes:
+    """Every run of digits as one 0: the lines of one job file that differ only in shard, seed or count share a shape."""
+    shaped = raw.translate(DIGITS_AS_ZERO)
+    while b"00" in shaped:
+        shaped = shaped.replace(b"00", b"0")
+    return shaped
+
+
+def job_file_names() -> list[tuple[str, str]]:
+    """
+    (file, job name) of the first and the last line of each line shape in data/*jobs*.txt, named as the queue names
+    them (lamac_api.name_of): all 1.3 million lines (26 Oct 2026) through shlex take minutes, the shapes a few seconds.
+    A variant told apart by one digit only (cap1 / cap2) in the middle of a shape is not looked at.
+    """
+    from lamac_api import name_of
+
+    names = []
+    for path in sorted(lamac_view.DATA.glob("*jobs*.txt")):
+        raw = path.read_bytes()
+        lines, shapes = raw.split(b"\n"), line_shape(raw).split(b"\n")
+        last = dict(zip(shapes, range(len(shapes))))
+        first = dict(zip(reversed(shapes), reversed(range(len(shapes)))))
+        for i in sorted(set(first.values()) | set(last.values())):
+            line = lines[i].decode().strip()
+            if line and not line.startswith("#"):
+                names.append((path.name, name_of(line)))
+    return names
+
+
+def test_every_job_name_of_the_job_files_has_a_family():
+    names = job_file_names()
+    assert names
+    unregistered = sorted({(file, name) for file, name in names if lamac_dashboard.family_of_name(name).startswith(lamac_dashboard.UNREGISTERED)})
+    assert not unregistered, f"add a pattern to docs/rodiny/rodiny.toml: {unregistered[:20]}"
+
+
+def test_every_job_name_of_the_latest_results_has_a_family():
+    log = lamac_view.DATA / "results_log.jsonl"
+    if not log.exists():
+        pytest.skip("data/results_log.jsonl lives only where collect-results runs, not in git")
+    start = max(0, log.stat().st_size - RESULTS_LOG_TAIL)
+    with log.open("rb") as f:
+        f.seek(start)
+        records = f.read().split(b"\n")[1 if start else 0 :]
+    names = {json.loads(raw)["name"] for raw in records if raw.strip()}
+    assert names
+    unregistered = sorted(name for name in names if lamac_dashboard.family_of_name(name).startswith(lamac_dashboard.UNREGISTERED))
+    assert not unregistered, f"add a pattern to docs/rodiny/rodiny.toml: {unregistered[:20]}"
 
 
 def test_writeup_links_follow_the_registry():
