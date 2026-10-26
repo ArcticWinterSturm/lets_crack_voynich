@@ -786,6 +786,16 @@ RemoteFox 26. 10.: „mi přijde že ten šev dostaneš i když neotočíš ne? 
 
 **Soubory:** `scripts/seam_without_state.py`, `data/seam_without_state_run.txt`.
 
+### Lavice a její sousedé (I215)
+
+RemoteFox 26. 10.: „co na kole by tě donutilo napsat znak do lavice?“; jeho čtení: „první písmeno, co opisuju najednou z kruhu 2/4, dám do lavice, abych to zdůraznil … protože to není opsané slovo, je to opsané písmeno“. Testy T3 a T4 (Fable): co stojí za vysokým znakem v lavici proti holému (jen znaky řady, nebo kus), jestli první znak za ním leží na krajích řady u čáry nuly (`y e o`, místa 15, 16, 1), jestli za lavicí jde krok o 4 místa řady (jeho mřížka `d k t y` 3/7/11/15), a jestli lavice s chocholem (`sh`, `s`/`r`/`d`) je táž lavice. Registrace přes `box.control` před během; nula = lavice rozdané znovu mezi výskyty téhož znaku v ruce (20 losů; přeházení slov stránky by hodnoty nechalo, žijí uvnitř slova); plant = lavice přidané podle pokračování v síle 0,2 a 0,4, negativ náhodně.
+
+**Výsledek: platí ve všech třech rukách, kontrola prošla.** Za lavicí jen znaky řady o 0,41 / 0,48 / 0,53 častěji než za holým vysokým znakem (z 22,2 / 22,1 / 18,3); první znak za lavicí z krajů řady o 0,38 / 0,37 / 0,43 častěji (z 17,4 / 20,2 / 16,0); `y` je první v 33 / 59 / 53 %, `e` v 23 / 26 / 30 %. Lavice s chocholem stejně: 0,58 / 0,30 / 0,32 nad holými `s r d`. Krok +4 jen slabě: 0,074 / 0,015 / 0,050 (z 4,2 / 1,0 / 3,2), nese ho hlavně `cth` → `y`. Vysoký znak v lavici tedy stojí tam, kde za ním následují už jen jednotlivé znaky řady (holý vysoký znak má za sebou kus), a `sh` je táž lavice.
+
+**Meze:** od jeho přechodu „kus → písmena“ to neodliší čtení „lavice vstřebá `e`“ (`ckhy` ↔ `key`, za holým `k` je `e` 3 161× proti 674 `y`); rozhodne T1b. U chocholu číst hodnotu proti negativu (≤ 0,025), ne z (nulové sd malé). Mřížka žije jen slabě.
+
+**Soubory:** `scripts/bench_neighbours.py`, `data/bench_neighbours_run.txt` (Fable).
+
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
 **Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11
