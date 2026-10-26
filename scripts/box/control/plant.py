@@ -215,14 +215,10 @@ def plants(spec: PlantSpec, book: Book, hands: dict[str, Written], rng: random.R
 
 
 def plain_words(name: str, language: str, limit: int) -> list[str]:
-    """
-    The first `limit` words of one period text (box.sources.corpora, tokenizer model: lower case, no diacritics),
-    lower case again after the diacritics went: a compatibility sign decomposes to capitals (one TRADE MARK SIGN in
-    latin_bernard_gordon_de_crisi gives TM), as cipher_units_slots.read_words lowers them too.
-    """
+    """The first `limit` words of one period text (box.sources.corpora, tokenizer model: no diacritics, lower case)."""
     out: list[str] = []
     for line in sources.corpora.words(language, tokenizer="model", only=name):
-        out += [w.lower() for w in line]
+        out += line
         if len(out) >= limit:
             return out[:limit]
     return out

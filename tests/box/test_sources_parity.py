@@ -75,6 +75,14 @@ def test_corpora_tokenize_as_metrics_and_language_model(tokenizer):
             assert found == list(reader._written_words_by_line(only=name))
 
 
+def test_corpora_model_lowers_after_the_compatibility_decomposition():
+    """The one place model parts from language_model: its TRADE MARK SIGN decomposes to TM, lowered here to tm."""
+    letters = set()
+    for line in sources.corpora.words("latin", tokenizer="model", only="latin_bernard_gordon_de_crisi"):
+        letters.update(*line)
+    assert letters == set("abcdefghijklmnopqrstuvxyz")
+
+
 def test_f66r_blocks_are_the_groups_of_f66r_wheel_match():
     with paths.in_data():
         rows = leaf.read_rows()

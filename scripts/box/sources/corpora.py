@@ -3,10 +3,11 @@ The period corpora of data/period/*.txt: a language is the prefix of the file na
 
 Tokenizer "metrics" (the default until the canonical tokenization is decided, controller 26 Oct 2026): as
 metrics.language_words, the first LANGUAGE_BYTES bytes of a text, lower case, diacritics off (NFD), the first
-LANGUAGE_WORDS words; one list per text. "model": as language_model.Language reads its training text (lower case,
-diacritics off, language_model.WORD, no fold), one list per line of a text, streamed. The tokenization of
-period_battery (letters by language, the whole folder sampled at once) is not offered: it holds every text in
-memory.
+LANGUAGE_WORDS words; one list per text. "model": as language_model.Language reads its training text (diacritics off
+by NFKD, language_model.WORD, no fold), one list per line of a text, streamed; lower case after NFKD, not before as
+language_model does, since a compatibility sign decomposes to capitals (the TRADE MARK SIGN in six texts gives TM).
+The tokenization of period_battery (letters by language, the whole folder sampled at once) is not offered: it holds
+every text in memory.
 """
 
 from __future__ import annotations
@@ -62,7 +63,7 @@ def words(language: str, *, tokenizer: Tokenizer = "metrics", only: str | None =
 
         with text.path.open(encoding="utf-8", errors="replace") as lines:
             for line in lines:
-                found = language_model.WORD.findall(language_model.strip_diacritics(line.lower()))
+                found = language_model.WORD.findall(language_model.strip_diacritics(line).lower())
                 if found:
                     yield found
 
