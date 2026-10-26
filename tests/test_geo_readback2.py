@@ -4,6 +4,7 @@ keys reads as each key alone, the mechanisms of 2b (place 16, the i count), the 
 plant is found and read back, and every job line runs geo_readback2 under its own name.
 """
 
+import json
 import shlex
 import random
 import pytest
@@ -142,3 +143,17 @@ def test_the_exact_reading_of_beside_finds_a_machine_that_wrote_the_words(world)
     assert np.isfinite(found[0])
     other, _ = exact.run(free, wheel, batch, [member], uniform, slips=False, free=True)
     assert other.shape == (1,)
+
+
+def write_record(path, registration):
+    path.write_text(json.dumps({"mode": "sieve", "space": "2a", "registration": registration, "finished": True, "writers": []}))
+    return path
+
+
+def test_the_floor_reads_the_jobs_under_their_registration(tmp_path):
+    import geo_readback2_floor as floor
+
+    with pytest.raises(ValueError, match="2 registrations"):
+        floor.index_files([str(write_record(tmp_path / "a.json", "x")), str(write_record(tmp_path / "b.json", "y"))])
+    assert "Timm at the null" not in floor.RULE.prediction and "After a look" in floor.RULE.changes
+    assert {c.name for c in floor.RULE.checks} >= {"plants above the floor + 50", "plants read back"}

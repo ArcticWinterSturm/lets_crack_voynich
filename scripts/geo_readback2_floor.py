@@ -1,0 +1,396 @@
+"""
+The verdict of wave 2 (geo_readback2): a registration of its own over the checkpoints of geo_readback2's jobs, which
+it reads under their registration and does not change (as geo_readback_floor over wave 1), so that a fix of this
+report does not invalidate the pool's checkpoints.
+
+Rule      geo_readback2's measure (imported): per null family the excess of every machine over its draws' mean, G,
+          the leave-one-out null G; excess = the smallest margin; floor = the larger margin of Timm's two seeds;
+          above floor = excess - floor - 50 bits. (a) / (b) / (c) as geo_readback2.MEANING, the class power as
+          registered there (power plants against T + floor + 50).
+Checks    the full plants above their dealt wheels, their best machine their batch but for the unit, read back
+          >= 0.15, and above the floor + 50 (the floor is Timm).
+Changes   After a look (the local smoke run: the first 9 batches of each space, 3 dealt wheels): Timm seed 101 came
+          out +601 bits over the dealt wheels (letter thread whole step letter, T34, out r3, read 0.35), seed 202
+          -54. geo_readback2's check "Timm at the null (margin share <= 0.05)" fails by construction wherever the
+          real wheel reads Timm's vocabulary (f66r's own words) better than dealt wheels do, while Timm is already
+          the floor the page must clear by 50 bits; replaced by "the plants above the floor + 50"; Timm's margin
+          share is printed beside. Nothing else; the searches are geo_readback2's checkpoints.
+Prediction as registered in geo_readback2 (its RULE.prediction, before any measurement), the Timm line excepted.
+
+Run from data/:
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2_*.json > geo_readback2_run.txt
+  (controls first: the checkpoints of geo_readback2_controls_jobs.txt alone; f66r is reported once its checkpoints are in)
+"""
+
+from __future__ import annotations
+
+import sys
+import json
+import math
+import argparse
+import numpy as np
+import geo_readback as gr
+import geo_readback2 as g2
+from pathlib import Path
+from collections import Counter
+
+from box import control
+from box import sources
+from geo_readback2 import EDGE_FLOOR
+from geo_readback2 import FAMILIES
+from geo_readback2 import GEOMETRIES
+from geo_readback2 import MARGIN
+from geo_readback2 import MEANING
+from geo_readback2 import Machine
+from geo_readback2 import PLANTS
+from geo_readback2 import POWER_LINE
+from geo_readback2 import READ_TOP
+from geo_readback2 import Reader
+from geo_readback2 import SPACES
+from geo_readback2 import SPACE_GEOMETRIES
+from geo_readback2 import TIMMS
+from geo_readback2 import Wheel
+from geo_readback2 import decode
+from geo_readback2 import decode_array
+from geo_readback2 import equivalents
+from geo_readback2 import machine_at
+from geo_readback2 import machine_index
+from geo_readback2 import make_text
+from geo_readback2 import null_wheel
+from geo_readback2 import power_classes
+from geo_readback2 import shard_range
+from geo_readback2 import sieve_writers
+from geo_readback2 import space_batches
+from geo_readback2 import space_layout
+from geo_readback2 import space_size
+from geo_readback2 import used_size
+
+PLANT_NAMES = tuple(name for space in SPACES for name in PLANTS[space])
+TRUTH_KEYS = ("same but unit", "true rank", "true gap", "read back")
+
+
+def measure(data, rng) -> dict[str, object]:
+    """geo_readback2.measure; a plant whose machine lies outside a --limit run gets NaN where its truth would stand."""
+    out = g2.measure(data, rng)
+    if data[1] is not None:
+        for key in TRUTH_KEYS:
+            out.setdefault(key, math.nan)
+    return out
+RULE = control.Rule(
+    holds="above floor > 0",
+    checks=(
+        control.Check("plants above the dealt wheels", PLANT_NAMES, "excess > 0", "every"),
+        control.Check("best machine is the plant's batch but for the unit", PLANT_NAMES, "same but unit >= 1", "every"),
+        control.Check("plants read back", PLANT_NAMES, "read back >= 0.15", "every"),
+        control.Check("plants above the floor + 50", PLANT_NAMES, "above floor > 0", "every"),
+    ),
+    power=None,
+    show=g2.RULE.show,
+    prediction=g2.RULE.prediction.replace("Timm (two seeds) at the null: margin share <= 0.05 (its margin is the floor, the larger of the two);", "Timm (two seeds): its margin is the floor, the larger of the two;"),
+    changes=__doc__.split("Changes   ")[1].split("\nPrediction")[0],
+)
+
+
+def index_files(paths: list[str]) -> tuple[dict, dict, dict, dict | None]:
+    """The checkpoints by kind: searches {(space, text): {search: {shard: path}}}, power and sieve records, beside."""
+    searches: dict = {}
+    power_records: dict = {space: [] for space in SPACES}
+    sieve_records: dict = {space: [] for space in SPACES}
+    beside_record = None
+    registrations: dict[str, str] = {}
+    for path in paths:
+        record = json.loads(Path(path).read_text())
+        registrations.setdefault(str(record.get("registration")), path)
+        if len(registrations) > 1:
+            raise ValueError(f"checkpoints of {len(registrations)} registrations: {', '.join(f'{sha[:12]} ({p})' for sha, p in registrations.items())}")
+        if not record.get("finished"):
+            raise ValueError(f"{path}: not finished")
+        mode = record.get("mode", "run")
+        if mode == "power":
+            power_records[record["space"]] += record["plants"]
+        elif mode == "sieve":
+            sieve_records[record["space"]] += record["writers"]
+        elif mode == "beside":
+            beside_record = record
+        else:
+            for search in record["searches"]:
+                searches.setdefault((record["space"], record["text"]), {}).setdefault(search, {})[(record["shard"], record["shards"], record.get("limit", 0))] = path
+    print(f"geo_readback2 registration of all {len(paths)} checkpoints: {next(iter(registrations))}")
+    return searches, power_records, sieve_records, beside_record
+
+
+def assemble(space: str, text: str, by_search: dict, limit: int) -> dict | None:
+    """One text's searches as whole vectors (real, every family's draws), from its shards; None when one is missing."""
+    size = used_size(space, limit)
+    layout = space_layout(space)
+    found: dict = {}
+    draws: dict[str, list] = {}
+    languages: dict[str, list] = {}
+    files: dict[str, dict] = {}
+    for search, shards in by_search.items():
+        vector = np.full(size, np.nan, dtype=np.float32)
+        read = np.zeros(size, dtype=np.float32) if search == "real" else None
+        top: list = []
+        for (shard, shards_n, lim), path in shards.items():
+            if lim != limit:
+                continue
+            got = files.setdefault(path, json.loads(Path(path).read_text()))["searches"][search]
+            lo, hi = shard_range(space, shard, shards_n, limit)
+            start = layout[lo][0]
+            values = decode_array(got["scores"])
+            vector[start : start + len(values)] = values
+            if read is not None:
+                read[start : start + len(values)] = decode_array(got["read"], np.uint8) / 255
+            top += got.get("languages") or []
+        files.clear()
+        if np.isnan(vector).any():
+            print(f"  {space} {text} {search}: {int(np.isnan(vector).sum())} machines missing (shards absent)")
+            return None
+        family, _, draw = search.partition(":")
+        if family == "real":
+            found["real"], found["read"] = vector.astype(np.float64), read
+        else:
+            draws.setdefault(family, []).append((int(draw), vector))
+        languages[search] = sorted(top, key=lambda row: -row[3])[: gr.LANG_TOP]
+    if "real" not in found:
+        return None
+    for family, got in draws.items():
+        found[family] = np.array([v for _, v in sorted(got, key=lambda x: x[0])])
+    found["languages"] = languages
+    return found
+
+
+def merge(args: argparse.Namespace) -> None:
+    """The verdict from the checkpoints: controls (Timm, plants, power, sieve) and, when present, f66r."""
+    page = gr.Page.of_f66r()
+    box = control.Control("geo_readback2_floor", RULE, measure, seed=g2.SEED, script=__file__)
+    searches, power_records, sieve_records, beside_record = index_files(args.files)
+    print(box.header(sources.banner(*page.provenance) + f"\nwave 2 checkpoints: {len(args.files)} files under one geo_readback2 registration; machines 2a {space_size('2a')}, 2b {space_size('2b')}; floor margin {MARGIN} bits; limit {args.limit or 'none'}"))
+    print(MEANING + "\n")
+    world = gr.World.build()
+    reader = Reader(world, args.tol)
+    real = Wheel(world.real)
+    verdict_rows = {}
+    for space in SPACES:
+        print(f"\n{'=' * 30} SPACE {space}: {len(space_batches(space))} batches, {space_size(space)} machines {'=' * 30}")
+        print(describe_space(space))
+        floor, null_max = math.nan, []
+        for name in TIMMS:
+            found = assemble(space, name, searches.get((space, name), {}), args.limit)
+            if found is None:
+                continue
+            row = box.candidate(f"{name} {space}", name, (found, None, 0.0, space, None))
+            floor = row.values["excess"] if math.isnan(floor) else max(floor, row.values["excess"])
+            print(f"{space} {name}: " + ", ".join(f"{k} {gr.fmt(v)}" for k, v in row.values.items()))
+        print(f"{space} floor = the larger Timm margin over the dealt wheels: {floor:+.1f} bits")
+        floor_used = 0.0 if math.isnan(floor) else floor
+        for name, machine in PLANTS[space].items():
+            found = assemble(space, name, searches.get((space, name), {}), args.limit)
+            if found is None:
+                continue
+            text, truth = make_text(name, space, page, world)
+            back = gr.letters_back(decode(text, reader, real, machine), truth.plain)
+            row = box.candidate(name, name, (found, machine, floor_used, space, back))
+            null_max.append(row.values["null G max wheel"])
+            print(f"\n{space} {name} (true machine: {machine.describe()}): " + ", ".join(f"{k} {gr.fmt(v)}" for k, v in row.values.items()))
+            print(top_table(found, space, machine))
+        found = assemble(space, "manuscript", searches.get((space, "manuscript"), {}), args.limit)
+        manuscript_holds = None
+        if found is not None:
+            row = box.manuscript(f"f66r {space}", (found, None, floor_used, space, None))
+            verdict_rows[space] = row
+            null_max += [row.values[f"null G max {f}"] for f in FAMILIES if f"null G max {f}" in row.values]
+            manuscript_holds = row.values["above floor"] > 0
+            print(f"\n{space} f66r: " + ", ".join(f"{k} {gr.fmt(v)}" for k, v in row.values.items()))
+            print(top_table(found, space, None))
+            print(languages_report(found, space))
+        threshold = (max(null_max) if null_max else math.nan) + floor_used + MARGIN
+        print(power_report(space, power_records[space], threshold, manuscript_holds))
+        sieve_table = sieve_report(space, sieve_records[space], found)
+        print(sieve_table)
+        if found is not None:
+            if manuscript_holds:
+                print(f"\n!! {space}: (a) a candidate reading: f66r decoded below; next the labels (the second witness)")
+            print(reading_report(found, space, page, reader, real, {r["writer"]: r for r in sieve_records[space]}))
+    if beside_record is not None:
+        for space, got in beside_record["spaces"].items():
+            print(f"\nf76r.3 {space}: written exactly by {got['real']} batches x directions on the real wheel; dealt wheels {sorted(got['dealt'])}")
+            for line in got["machines"][:10]:
+                print(f"  {line}")
+    print(box.report())
+
+
+def describe_space(space: str) -> str:
+    merged = [f"{b.geometry} out {b.output} also {'/'.join(v[1:])}" for b, v in equivalents(space).items() if len(v) > 1]
+    geometries = "; ".join(f"{g}: {GEOMETRIES[g].layouts}" for g in SPACE_GEOMETRIES[space])
+    return f"geometries ({geometries})\nmerged as identical: {', '.join(sorted(set(merged))) or 'none'}"
+
+
+def top_table(found: dict, space: str, truth: Machine | None, n: int = 10) -> str:
+    families = [f for f in FAMILIES if f in found and len(found[f]) >= 2]
+    excess = {f: found["real"] - found[f].mean(0) for f in families}
+    order = list(np.argsort(-excess["wheel"])[:n])
+    if truth is not None and machine_index(space, truth) < len(found["real"]) and machine_index(space, truth) not in order:
+        order.append(machine_index(space, truth))
+    lines = ["  excess over the mean of the draws, bits:", "  " + " ".join(f"{f:>8}" for f in families) + f" {'read':>5} {'log2 LR':>9}  machine"]
+    for k in order:
+        mark = "  <- true" if truth is not None and machine_at(space, k) == truth else ""
+        lines.append("  " + " ".join(f"{excess[f][k]:8.1f}" for f in families) + f" {found['read'][k]:5.2f} {found['real'][k]:9.1f}  {machine_at(space, k).describe()}{mark}")
+    return "\n".join(lines)
+
+
+def languages_report(found: dict, space: str) -> str:
+    """The largest gain of a language over Latin among the LANG_TOP machines with the best Latin score: real against every draw."""
+    def best(rows: list) -> list:
+        return max(rows, key=lambda r: r[2] - r[3]) if rows else [0, "-", math.nan, math.nan]
+
+    got = found["languages"]
+    real = best(got["real"])
+    lines = [f"  languages (gain of the best language over Latin, best of {gr.LANG_TOP} machines): real {real[1]} {real[2] - real[3]:+.1f} bits on {machine_at(space, real[0]).describe()}"]
+    for family in [f for f in FAMILIES if f in found]:
+        values = [best(rows)[2] - best(rows)[3] for search, rows in got.items() if search.startswith(family + ":")]
+        if values:
+            lines.append(f"    {family}: real above {sum(v < real[2] - real[3] for v in values)} of {len(values)} draws; their largest gain {max(values):+.1f}")
+    return "\n".join(lines)
+
+
+def power_report(space: str, plants: list[dict], threshold: float, holds: bool | None) -> str:
+    """
+    Power per class = the share of its power plants above the threshold; the class's word: 'no' (f66r not (a), power
+    >= POWER_LINE), 'below resolution', or 'candidate' (f66r is (a)). Rows: geometry x output x mechanism; columns:
+    unit x step.
+    """
+    classes = power_classes(space)
+    if not plants:
+        return f"\npower {space}: no power checkpoints"
+    by_class: dict[int, list[float]] = {}
+    for p in plants:
+        by_class.setdefault(p["class"], []).append(p["excess"])
+    power_of = {c: float(np.mean(np.array(v) > threshold)) for c, v in by_class.items()}
+    rows = list(dict.fromkeys(c[:5] for c in classes))
+    columns = [(unit, step) for unit in gr.UNITS_IN for step in gr.STEPS]
+    lines = [f"\nPOWER {space}: {len(plants)} power plants over {len(by_class)} of {len(classes)} classes; threshold = T + floor + {MARGIN:.0f} = {threshold:.1f} bits (power = share of a class's plants whose machine clears it)"]
+    lines.append("  " + f"{'geometry out mechanism':34}" + " ".join(f"{(u[0] + ':' + s)[:7]:>7}" for u, s in columns))
+    word_counts = Counter()
+    no_list = []
+    for key in rows:
+        cells = []
+        for unit, step in columns:
+            c = classes.index(key + (step, unit)) if key + (step, unit) in classes else None
+            if c is None or c not in power_of:
+                cells.append(f"{'-':>7}")
+                continue
+            value = power_of[c]
+            word = "candidate" if holds else "no" if holds is not None and value >= POWER_LINE else "below" if holds is not None else "?"
+            word_counts[word] += 1
+            if word == "no":
+                no_list.append(key + (step, unit))
+            cells.append(f"{value:6.1f}{'*' if word == 'no' else ' '}")
+        geometry, output, e16, trigger, ivalue = key
+        label = f"{geometry} {output}" + ("" if e16 == "none" and ivalue == "drawn" else f" {e16}@{trigger} i:{ivalue}")
+        lines.append("  " + f"{label:34}" + " ".join(cells))
+    lines.append(f"  * = 'no' (f66r not (a), power >= {POWER_LINE}); classes: " + ", ".join(f"{w} {n}" for w, n in word_counts.items()))
+    shapes = Counter()
+    hits = Counter()
+    for p in plants:
+        batch = machine_at(space, p["machine"]).batch
+        shapes[(batch.shape, batch.piece)] += 1
+        hits[(batch.shape, batch.piece)] += p["excess"] > threshold
+    lines.append("  by shape x piece (drawn per plant): " + ", ".join(f"{s} {pc} {hits[(s, pc)] / n:.2f} of {n}" for (s, pc), n in sorted(shapes.items())))
+    lines.append(f"  read back of the power plants: median {np.median([p['read back'] for p in plants]):.2f}; seconds a plant median {np.median([p['seconds'] for p in plants]):.0f}")
+    if holds is not None:
+        lines.append(f"  'no' holds for {len(no_list)} of {len(classes)} classes (geometry output mechanism step unit, shape and piece any); every other class is below resolution")
+    return "\n".join(lines)
+
+
+def sieve_report(space: str, writers: list[dict], found: dict | None) -> str:
+    """sigma_e, sigma_i (given skeleton / word) and the edge of every writer against hands 2 and 3 (bands 0.5-2 x)."""
+    if not writers:
+        return f"\nsieve {space}: no sieve checkpoints"
+    import wheel_e_inverse as wei
+
+    hands = {h: wei.manuscript_sigmas(wei.manuscript_tokens(h)) for h in wei.HANDS}
+    table = sieve_writers(space)
+
+    def band(value: float, key: str) -> bool:
+        return all(wei.in_band(value, hands[h][key]) == "in" for h in wei.HANDS)
+
+    e = [band(w["e"], "e") for w in writers]
+    i = [band(w["i"], "i") for w in writers]
+    edge = [w["edge"] >= EDGE_FLOOR for w in writers]
+    lines = [f"\nSIEVE {space} (a listing, never a cut): {len(writers)} of {len(table)} writers (batch x direction, key line place next, origin 0)",
+             f"  hands 2 / 3: sigma_e {hands['2']['e']:.3f} / {hands['3']['e']:.3f}, sigma_i {hands['2']['i']:.3f} / {hands['3']['i']:.3f}; band 0.5-2 x both hands; edge >= {EDGE_FLOOR} bit (I214)",
+             f"  in the band for e: {sum(e)}; for i: {sum(i)}; for e AND i: {sum(a and b for a, b in zip(e, i))}; edge >= {EDGE_FLOOR}: {sum(edge)}; all three: {sum(a and b and c for a, b, c in zip(e, i, edge))}"]
+    groups: dict[tuple, list] = {}
+    for w, ok_e, ok_i, ok_edge in zip(writers, e, i, edge):
+        batch = table[w["writer"]][0]
+        groups.setdefault((batch.geometry, batch.output, batch.e16, batch.trigger, batch.ivalue), []).append((ok_e, ok_i, ok_edge, w))
+    lines.append(f"  {'geometry out mechanism':34} {'n':>5} {'e':>5} {'i':>5} {'e+i':>5} {'edge':>5} {'all':>5} {'sigma_e med':>11} {'sigma_i med':>11} {'edge med':>8}")
+    for (geometry, output, e16, trigger, ivalue), got in sorted(groups.items()):
+        label = f"{geometry} {output}" + ("" if e16 == "none" and ivalue == "drawn" else f" {e16}@{trigger} i:{ivalue}")
+        lines.append(f"  {label:34} {len(got):5d} {sum(g[0] for g in got):5d} {sum(g[1] for g in got):5d} {sum(g[0] and g[1] for g in got):5d} {sum(g[2] for g in got):5d} {sum(g[0] and g[1] and g[2] for g in got):5d} {np.nanmedian([g[3]['e'] for g in got]):11.3f} {np.nanmedian([g[3]['i'] for g in got]):11.3f} {np.nanmedian([g[3]['edge'] for g in got]):8.3f}")
+    return "\n".join(lines)
+
+
+def reading_report(found: dict, space: str, page: gr.Page, reader: Reader, real: Wheel, sieve_by_writer: dict) -> str:
+    """
+    For the eyes: the READ_TOP machines furthest above the dealt wheels, and the best machine of every null family's
+    best draw, f66r decoded line by line in their best language of the 75: sign | word = classes; the sieve beside.
+    """
+    wheel = found["real"] - found["wheel"].mean(0)
+    writer_of = {(b, d): k for k, (b, d) in enumerate(sieve_writers(space))}
+    blocks = []
+    for rank, k in enumerate(np.argsort(-wheel)[:READ_TOP], 1):
+        machine = machine_at(space, int(k))
+        sieve = sieve_by_writer.get(writer_of.get((machine.batch, machine.member.direction)))
+        note = "" if sieve is None else f"; sigma_e {sieve['e']:.3f} sigma_i {sieve['i']:.3f} edge {sieve['edge']:.3f}"
+        blocks.append(read_out(page, real, machine, reader, f"#{rank} excess {wheel[k]:.1f} bits{note}"))
+    for family in [f for f in FAMILIES if f in found and len(found[f]) >= 3]:
+        draws = found[family]
+        total = draws.sum(0, dtype=np.float64)
+        n = len(draws)
+        g_values = [float((draws[i] - (total - draws[i]) / (n - 1)).max()) for i in range(n)]
+        i = int(np.argmax(g_values))
+        k = int(np.argmax(draws[i] - (total - draws[i]) / (n - 1)))
+        null_page, null_wheel_ = null_wheel(family, page, real, i + 1)
+        blocks.append(read_out(null_page, null_wheel_, machine_at(space, k), reader, f"null {family} draw {i + 1} (its G {g_values[i]:.1f})"))
+    return f"\nreading of f66r {space} for the eyes (sign | word = classes read; ? a slip):\n" + "\n".join(blocks)
+
+
+def read_out(page, wheel: Wheel, machine: Machine, reader: Reader, label: str) -> str:
+    model, names = reader.languages()
+    values, _ = reader.run(page, wheel, machine.batch, [machine.member] * len(names), model)
+    best = int(values.argmax())
+    lm = gr.SimpleModel(np.log2(model.unigram[best]), np.log2(model.bigram[best]))
+    decoded = decode(page, reader, wheel, machine, lm)
+    out = [f"  {label}: {machine.describe()}; best language {names[best]} ({values.max():.1f}, Latin {values[names.index('latin')]:.1f})"]
+    at = 0
+    for line, row in zip(page.lines, page.line_row):
+        words = []
+        for word in line:
+            read = decoded[at]
+            shown = "?" if read is None else "".join(gr.LETTERS17[x] for x in ((read,) if isinstance(read, int) else read))
+            words.append(f"{''.join(gr.Page.canonical(word))}={shown}")
+            at += 1
+        out.append(f"    {page.row_sign[row]:>5} | " + " ".join(words))
+    return "\n".join(out)
+
+
+def parse_args() -> argparse.Namespace:
+    p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    p.add_argument("files", nargs="+", help="the checkpoints of geo_readback2's jobs")
+    p.add_argument("--limit", type=int, default=0, help="the first LIMIT batches of a space only, as the jobs ran (0: all)")
+    p.add_argument("--tol", type=float, default=gr.TOL)
+    return p.parse_args()
+
+
+def main() -> None:
+    merge(parse_args())
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except ValueError as error:
+        print(f"error: {error}", file=sys.stderr)
+        sys.exit(1)
