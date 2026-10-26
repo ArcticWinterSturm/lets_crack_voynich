@@ -196,28 +196,54 @@ def rules_of(kept: list[wa.Path_], index: wa.PieceIndex, relations: Relations) -
             found.setdefault(f"all pieces from ring {places[0][0].item.ring}", witness_text(path, [o[0] for o in places]))
         if all(all(p.kind == "whole" for p in options) for options in places):
             found.setdefault("all pieces whole items or marks", witness_text(path, [o[0] for o in places]))
-        layers = [{p.item.id: p for p in options} for options in places]
-        history: list[dict[str, int]] = [{key: ALL_RULES for key in layers[0]}]
-        for layer, previous in zip(layers[1:], layers):
-            reach: dict[str, int] = {}
-            for a, mask in history[-1].items():
-                item_a = previous[a].item
-                for b, place_b in layer.items():
-                    bits = mask & relations.mask(item_a, place_b.item)
-                    if bits:
-                        reach[b] = reach.get(b, 0) | bits
-            history.append(reach)
-            if not reach:
-                break
-        if len(history) < len(layers):
+        reached = reach(places, relations)
+        if reached is None:
             continue
-        final = 0
-        for bits in history[-1].values():
-            final |= bits
+        final, history, layers = reached
         for k, rule in enumerate(RULES):
             if final & (1 << k) and rule not in found:
                 found[rule] = witness_text(path, backtrack(history, layers, k, relations))
     return list(found.items())
+
+
+def reach(places: list[list[wa.Place]], relations: Relations) -> tuple[int, list[dict[str, int]], list[dict[str, wa.Place]]] | None:
+    """
+    Layered reachability over the items that give each piece: every item of a layer carries the mask of rules a
+    chain of places up to it can still satisfy. Returns the mask reachable at the last layer, the history and the
+    layers, or None when no chain reaches the end.
+    """
+    layers = [{p.item.id: p for p in options} for options in places]
+    history: list[dict[str, int]] = [{key: ALL_RULES for key in layers[0]}]
+    for layer, previous in zip(layers[1:], layers):
+        current: dict[str, int] = {}
+        for a, mask in history[-1].items():
+            item_a = previous[a].item
+            for b, place_b in layer.items():
+                bits = mask & relations.mask(item_a, place_b.item)
+                if bits:
+                    current[b] = current.get(b, 0) | bits
+        history.append(current)
+        if not current:
+            return None
+    final = 0
+    for bits in history[-1].values():
+        final |= bits
+    return final, history, layers
+
+
+def delta_mask(kept: list[wa.Path_], index: wa.PieceIndex, relations: Relations) -> frozenset[int]:
+    """The row deltas k some kept decomposition of two pieces or more can satisfy for every consecutive pair."""
+    out = 0
+    for path in kept[:PATHS_USED]:
+        if len(path.pieces) < 2:
+            continue
+        places = [index.places(piece, False) for piece in path.pieces]
+        if any(not p for p in places):
+            continue
+        reached = reach(places, relations)
+        if reached is not None:
+            out |= reached[0]
+    return frozenset(k for i, k in enumerate(ROW_DELTAS) if out & (1 << (4 + i)))
 
 
 def backtrack(history: list[dict[str, int]], layers: list[dict[str, wa.Place]], bit: int, relations: Relations) -> list[wa.Place]:
