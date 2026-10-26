@@ -1,0 +1,33 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py), data/period/occitan_cathar_ritual.txt e01689347626 (period) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+prediction (written before the run):
+  C: if the shared final run is the cause, `markrun whole` finds the start 5 without a scribe and reads there about
+  as at the drawn settings (0.44), and under (d) at least as the program without its marker (start 2 of 3, 0.32);
+  mine: the score at the drawn settings rises against the wrong start but the start stays wrong without a scribe
+  (the margin was 126 bits, the run of e decides only words ending in e). A: the fix reads at the drawn settings
+  clearly more than the program as run (0.29), the start found right in both.
+
+phase C as wheel_vm_known_run.txt wrote it: discs 12|34, input ring4, quarters none, direction 1, counter glyph, output ring1, piece before, shape thread, step align word, place16 bench, count e turn, unit letter
+  start 5, B per line 53 39 9 0 58 22 34 12 38 55 23 3 62 6 14 26 63 1 32 55 38 57 48 47 32 28 64 45 25 37 1 19
+
+phase A as wheel_vm_known_run.txt wrote it: discs 1|2|34, input ring4, quarters none, direction 1, counter glyph, output ring3, piece before, shape beak, step none, place16 bench, count i ring, unit letter
+  start 15, B per line 48 14 53 12 65 47 7 21 8 18 12 30 19 0 27 18 63 56 44 2 21 5 29 16 52 37 14 52 23 8 25 12
+
+scribe               draw    back  before   after  runs changed  start found  back found  drawn - found
+  back = letters back at the drawn settings (before / after the first changed run of e in its line); found = the search's start and its reading; drawn - found = raw score, bits
+C shared, a             0   0.442   0.442     nan         0.000           13       0.077         -125.8
+C shared, d             0   0.301   0.348   0.259         0.143           13       0.059         -256.7
+C whole, a              0   0.379   0.379     nan         0.000           13       0.074         -151.9
+C whole, d              0   0.225   0.339   0.142         0.178           13       0.046         -297.6
+A as run, a             0   0.369   0.369     nan         0.000           15       0.312          -76.9
+A as run, d             0   0.315   0.315     nan         0.000           15       0.240         -156.2
+A fixed, a              0   0.698   0.698     nan         0.000           15       0.682           -6.7
+A fixed, d              0   0.552   0.552     nan         0.000           15       0.458          -49.4
+
+C shared, a          mean of 1: back 0.442 (before 0.442, after nan), runs changed 0.000, start found 0 of 1, back found 0.077
+C shared, d          mean of 1: back 0.301 (before 0.348, after 0.259), runs changed 0.143, start found 0 of 1, back found 0.059
+C whole, a           mean of 1: back 0.379 (before 0.379, after nan), runs changed 0.000, start found 0 of 1, back found 0.074
+C whole, d           mean of 1: back 0.225 (before 0.339, after 0.142), runs changed 0.178, start found 0 of 1, back found 0.046
+A as run, a          mean of 1: back 0.369 (before 0.369, after nan), runs changed 0.000, start found 1 of 1, back found 0.312
+A as run, d          mean of 1: back 0.315 (before 0.315, after nan), runs changed 0.000, start found 1 of 1, back found 0.240
+A fixed, a           mean of 1: back 0.698 (before 0.698, after nan), runs changed 0.000, start found 1 of 1, back found 0.682
+A fixed, d           mean of 1: back 0.552 (before 0.552, after nan), runs changed 0.000, start found 1 of 1, back found 0.458
