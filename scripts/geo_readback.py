@@ -54,8 +54,10 @@ Languages beside, not the verdict (RemoteFox: "langdetect and look"; a general l
 Nulls     NULL_PLAN, each draw the whole search (maximum over machines): signs = the signs dealt among blocks of
           the same size; wheel = the items of rings 1, 3, 4 dealt among the slots of their ring (geometry, row and
           beaks stay); lines = the lines dealt among the line slots. f66r: all three x 20; the plants and Timm:
-          the wheel x 10 (Fable). Per family z per machine = (real - mean of draws) / sd (sd at least SD_FLOOR
-          bits), G = max z, the null G of every draw against the others (leave one out, needs 3 draws). The page
+          the wheel x 10 (Fable). Per family the excess of every machine over the mean of its draws (bits; not z,
+          see statistic()), G = max excess, the null G of every draw against the others (leave one out, needs 3
+          draws); a plant passes when the best machine has its key (true rank beside: a twin with a freer unit
+          may stand before it). The page
           holds when G is above the largest null G in all three families (excess = the smallest margin); below
           half of its words read it is below resolution ('undecided'). The plants' rank must be in before the
           manuscript is read (two job files).
@@ -113,7 +115,6 @@ TOL = 1.0
 ERR = 0.04
 FOREIGN = 0.1
 FOREIGN_SECOND = 0.5
-SD_FLOOR = 0.25
 SEED = 2610
 MAX_LETTERS = 10
 SLIP_LETTERS = 6
@@ -152,15 +153,15 @@ RULE = control.Rule(
     holds="excess > 0",
     checks=(
         control.Check("plants above the dealt wheels", ("plant", "plant2"), "excess > 0", "every"),
-        control.Check("plant's machine first", ("plant", "plant2"), "true rank <= 1", "every"),
+        control.Check("plant's key first", ("plant", "plant2"), "key first >= 1", "every"),
         control.Check("plants read back above chance", ("plant", "plant2"), "read back >= 0.15", "every"),
         control.Check("timm not found", "timm", "excess <= 0", "every"),
     ),
     power=None,
-    show=("G", "excess", "rank", "true rank", "read back", "read"),
+    show=("G", "excess", "rank", "key first", "true rank", "read back", "read"),
     prediction=(
         "plant (letter unit, no step, the manuscript's shape) and plant2 (verbose, autokey), F 0.1, 4 % slips: their\n"
-        "  machine first by z on 10 dealt wheels, G above them, read back 0.2-0.5 of the letters (the machines are\n"
+        "  key first by the excess over 10 dealt wheels, G above them, read back 0.2-0.5 of the letters (the machines are\n"
         "  lossy: one output stands for 1.1-2.6 letters at one beak position, more within the tolerance);\n"
         "plantF5 (as plant, F 0.5, read with F 0.1; no check, where resolution ends): its machine not first;\n"
         "timm: G inside the nulls of at least one family;\n"
@@ -1390,23 +1391,28 @@ def timm_lines(page: Page, rng: random.Random) -> list[list[frozenset]]:
 
 
 def statistic(real: np.ndarray, nulls: np.ndarray) -> dict[str, float]:
-    """z per machine against the draws, G = max z, the null G of every draw against the others (leave one out)."""
-    z = zscores(real, nulls)
-    out = {"G": float(z.max()), "best": int(z.argmax())}
+    """
+    Excess per machine over the mean of the draws (bits), G = max excess, the null G of every draw against the
+    others (leave one out). Not z: a machine whose dealt wheels hardly move (sd ~ 0) would win any z, and the
+    true machine of a plant, whose nulls move most, would lose it (smoke test, plant2: excess rank 3, z rank 1898).
+    """
+    excess = excesses(real, nulls)
+    out = {"G": float(excess.max()), "best": int(excess.argmax())}
     if len(nulls) < 3:
         return out | {"null G max": math.nan, "margin": math.nan, "rank": math.nan}
-    null_g = np.array([zscores(nulls[i], np.delete(nulls, i, 0)).max() for i in range(len(nulls))])
+    null_g = np.array([excesses(nulls[i], np.delete(nulls, i, 0)).max() for i in range(len(nulls))])
     return out | {"null G max": float(null_g.max()), "margin": float(out["G"] - null_g.max()), "rank": int((null_g >= out["G"]).sum()) + 1}
 
 
-def zscores(real: np.ndarray, nulls: np.ndarray) -> np.ndarray:
-    return (real - nulls.mean(0)) / np.maximum(nulls.std(0, ddof=1), SD_FLOOR)
+def excesses(real: np.ndarray, nulls: np.ndarray) -> np.ndarray:
+    return real - nulls.mean(0)
 
 
 def measure(data, rng: random.Random) -> dict[str, object]:
     """
     Per null family the statistic; excess = the smallest margin over the families, rank the worst; the best
-    machine (by its wheel z) and its read share; for a plant the rank of its machine and how much reads back.
+    machine (by its excess over the dealt wheels) and its read share; for a plant whether the best machine has
+    its key, the rank of its machine and how much reads back.
     """
     found, page, truth, reader = data
     real = found["real"]
@@ -1418,11 +1424,12 @@ def measure(data, rng: random.Random) -> dict[str, object]:
         out[f"null G max {family}"] = stats["null G max"]
         margins.append(stats["margin"])
         ranks.append(stats["rank"])
-    wheel = zscores(real.scores, np.array([r.scores for r in found["wheel"]]))
+    wheel = excesses(real.scores, np.array([r.scores for r in found["wheel"]]))
     best = int(wheel.argmax())
     out |= {"G": float(wheel.max()), "excess": float(min(margins)), "rank": max(ranks), "best": MACHINES[best].describe(), "read": float(real.read[best])}
     if truth is not None:
         k = MACHINES.index(truth.machine)
+        out["key first"] = int(MACHINES[best].member == truth.machine.member)
         out["true rank"] = int((wheel > wheel[k]).sum()) + 1
         out["true raw rank"] = int((real.scores > real.scores[k]).sum()) + 1
         out["true read"] = float(real.read[k])
@@ -1561,15 +1568,15 @@ def reading_report(found: dict, page: Page, reader: Reader, name: str) -> str:
     For the eyes: the READ_TOP machines furthest above the dealt wheels, and the best machine of every null
     family's best draw, decoded line by line in their best language: sign | word in the wheel's letters = classes.
     """
-    wheel = zscores(found["real"].scores, np.array([r.scores for r in found["wheel"]]))
+    wheel = excesses(found["real"].scores, np.array([r.scores for r in found["wheel"]]))
     blocks = []
     for rank, k in enumerate(np.argsort(-wheel)[:READ_TOP], 1):
-        blocks.append(read_out(page, reader.world.real, MACHINES[int(k)], reader, f"#{rank} z {wheel[k]:.2f}"))
+        blocks.append(read_out(page, reader.world.real, MACHINES[int(k)], reader, f"#{rank} excess {wheel[k]:.1f} bits"))
     for family in [f for f in FAMILIES if found.get(f)]:
         draws = np.array([r.scores for r in found[family]])
-        g_values = [zscores(draws[i], np.delete(draws, i, 0)).max() if len(draws) > 2 else draws[i].max() for i in range(len(draws))]
+        g_values = [excesses(draws[i], np.delete(draws, i, 0)).max() if len(draws) > 1 else draws[i].max() for i in range(len(draws))]
         i = int(np.argmax(g_values))
-        k = int(np.argmax(zscores(draws[i], np.delete(draws, i, 0)) if len(draws) > 2 else draws[i]))
+        k = int(np.argmax(excesses(draws[i], np.delete(draws, i, 0)) if len(draws) > 1 else draws[i]))
         null_page, null_table = null_draw(family, page, reader.world.real, i + 1)
         blocks.append(read_out(null_page, null_table, MACHINES[k], reader, f"null {family} draw {i + 1} (its G {g_values[i]:.2f})"))
     return f"reading of {name} for the eyes (sign | word = classes read; ? a slip):\n" + "\n".join(blocks)
@@ -1596,14 +1603,14 @@ def top_table(found: dict, page: Page, truth: Truth | None, reader: Reader) -> s
     """The ten machines furthest above the dealt wheels, their z in every family, read share; the best one's reading."""
     real = found["real"]
     families = [f for f in FAMILIES if len(found.get(f, ())) >= 2]
-    z = {family: zscores(real.scores, np.array([r.scores for r in found[family]])) for family in families}
-    lines = ["  " + " ".join(f"{'z ' + family:>8}" for family in families) + f" {'read':>5} {'log2 LR':>9}  machine"]
+    z = {family: excesses(real.scores, np.array([r.scores for r in found[family]])) for family in families}
+    lines = ["  excess over the mean of the draws, bits:", "  " + " ".join(f"{family:>8}" for family in families) + f" {'read':>5} {'log2 LR':>9}  machine"]
     order = list(np.argsort(-z["wheel"])[:10])
     if truth is not None and MACHINES.index(truth.machine) not in order:
         order.append(MACHINES.index(truth.machine))
     for k in order:
         mark = "  <- true" if truth is not None and MACHINES[k] == truth.machine else ""
-        lines.append("  " + " ".join(f"{z[family][k]:8.2f}" for family in families) + f" {real.read[k]:5.2f} {real.scores[k]:9.1f}  {MACHINES[k].describe()}{mark}")
+        lines.append("  " + " ".join(f"{z[family][k]:8.1f}" for family in families) + f" {real.read[k]:5.2f} {real.scores[k]:9.1f}  {MACHINES[k].describe()}{mark}")
     best = MACHINES[int(z["wheel"].argmax())]
     decoded = decode(page, reader, best)
     shown = " ".join("?" if d is None else (LETTERS17[d] if isinstance(d, int) else "".join(LETTERS17[x] for x in d)) for d in decoded[:40])
@@ -1617,7 +1624,7 @@ def sieve_report(found: dict, page: Page, world: World, top: int = 10) -> str:
     above the dealt wheels on f66r: what each writes from Latin under f66r's signs (PROFILE_PAGES copies of the
     page) against f66r and the hands.
     """
-    wheel = zscores(found["real"].scores, np.array([r.scores for r in found["wheel"]]))
+    wheel = excesses(found["real"].scores, np.array([r.scores for r in found["wheel"]]))
     hands = Hands.of()
     own = f66r_profile(page, hands)
     lines = ["sieve, beside (never the verdict): near = neighbours in a line at unit edit distance 1-2; s-e = I(first; last unit) of a word;",
