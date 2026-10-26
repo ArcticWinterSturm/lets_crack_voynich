@@ -6,7 +6,8 @@
 - **Alternativy po výskytu, všechny:** slovo nese každou variantu `{a|b}`, kterou RemoteFox zapsal, ne jen první, a každé čtení jednotek podle kanonu (lavice, `sh` v devíti čteních). `word.readings()` je dá všechny, kanonické první.
 - **Každý výstup nese zdroj** (`Source`: soubor, sha256, čtení, poznámka). První řádek každého výpisu je `sources.banner(...)`.
 - **Cesty se berou od `__file__`** (`paths.py`), ne od pracovního adresáře: totéž z kořene repa, z `data/` i z jiné složky.
-- **Zatím jen lokálně.** Balík kódu pro pool dnes nese jen ploché `scripts/*.py` a `scripts/*.json`, podsložku `scripts/box/` nepřenese. Úloha pro pool na `box.sources` stát nesmí, dokud runner podsložku neumí (krok 1 návrhu architektury dat, dvoufázový deploy).
+- **Zatím jen lokálně.** Runner už umí balík kódu s `scripts/box/**` (`.py`, `.json`, `.md`, `.tsv`), ale úloha pro pool na `box.sources` stát smí až po deployi balíku s `box/` (dvoufázový deploy, krok 1 návrhu architektury dat); ověří to sonda `scripts/box_bundle_probe.py`.
+- **Malá data, která datový balík poolu nenese, jedou v balíku kódu** ve `scripts/box/sources/data/` (`paths.BUNDLED`): tabulka úhlů glyfů f57v leží jen tam; `papir_prepis.json` je přesná kopie `papir_prepis.txt` (text a sha256 týchž bajtů). Originál v kořeni repa je pravda a zůstává, kde je; test `tests/box/test_sources_bundled_data.py` spadne, když se kopie rozejde, obnoví ji `python -m box.sources f66r copy`. Jiné přípony než `.py`, `.json`, `.md`, `.tsv` runner nerozbalí (test to hlídá).
 
 ## Jak to zavolat
 
@@ -37,11 +38,11 @@ for word in text.words():
 | řada sedmnácti (68 položek) | `sources.wheel.row()` | totéž | totéž |
 | geometrie, střed | `sources.wheel.geometry()`, `sources.wheel.centre()` | totéž, slova středu z `f57v_drawing` | totéž |
 | stroj pro programy | `sources.wheel.device()` | `wheel_programs.Wheel` nad `rings()` | totéž |
-| úhel každého glyfu a jednotky v položce (prstence 1–4, střed = 0, `dairal` = 5) | `sources.wheel.glyphs(1)`, `glyph_rings()` | `data/f57v_glyph_angles.tsv` (změřeno na skenu, `scripts/f57v_glyph_angles.py`) | jeho čtení kola |
+| úhel každého glyfu a jednotky v položce (prstence 1–4, střed = 0, `dairal` = 5) | `sources.wheel.glyphs(1)`, `glyph_rings()` | `scripts/box/sources/data/f57v_glyph_angles.tsv` (změřeno na skenu, `scripts/f57v_glyph_angles.py`) | jeho čtení kola |
 | pravítko, nit, otáčení disků | `box.wheel` (`scripts/box/wheel/README.md`) | nad `glyphs()` | disky `12\|34` |
 | f66r řádky | `sources.f66r.lines()`; `"paper"`, `"zl"` | `remotefox/cteni/f66r.txt`; `papir_prepis.txt`; ZL | `cteni` |
 | f66r sloupce s výškami | `sources.f66r.column()` | `data/f66r_sloupce.tsv` + jeho texty z `cteni` | – |
-| f66r bloky (slovo sloupce + znaky + řádky) | `sources.f66r.blocks()`; `by="height"` | dělení podle `papir_prepis.txt`; podle výšky na skenu | podle papíru |
+| f66r bloky (slovo sloupce + znaky + řádky) | `sources.f66r.blocks()`; `by="height"` | dělení podle `papir_prepis.txt` (kde není, jeho kopie `scripts/box/sources/data/papir_prepis.json`); podle výšky na skenu | podle papíru |
 | tři podoby jeho f66r | `sources.f66r.forms()` | `cteni`, `papir_prepis.txt`, `remotefox/remotefox_f66r_alt_prepis.md` | – |
 | dobové korpusy | `sources.corpora.languages()`, `texts("latin")`, `words("latin")` | `data/period/*.txt` | tokenizace `metrics` |
 
@@ -55,7 +56,7 @@ for word in text.words():
 
 ## f66r: tři podoby jeho čtení
 
-`remotefox/cteni/f66r.txt` je pravda. `papir_prepis.txt` (11. 10.) je jeho čtení z papíru ve vlastním zápisu (`(ch)`, `(sh)`, `{a/b}`, `|p|`) a dostaneš ho jako `f66r.lines("paper")`. Stránka `remotefox/remotefox_f66r_alt_prepis.md` ho nese doslova. `sources.f66r.forms()` je porovná slovo po slovu i s oddělovači (stav 26. 10.: 32 řádků textu shodných; liší se znak 22 sloupce, papír `c`, `cteni` `e`, a v popisku pod kresbou papír `cheg`, `cteni` `chem` podle kanonu `g` = `m`; stránce `.md` chybí komentovaný konec souboru s popiskem).
+`remotefox/cteni/f66r.txt` je pravda. `papir_prepis.txt` (11. 10.) je jeho čtení z papíru ve vlastním zápisu (`(ch)`, `(sh)`, `{a/b}`, `|p|`) a dostaneš ho jako `f66r.lines("paper")`; kde kořen repa není (pool), čte se z přesné kopie v balíku a `Source` to říká jménem souboru (sha256 je táž, `f66r.paper_text()`). Stránka `remotefox/remotefox_f66r_alt_prepis.md` ho nese doslova. `sources.f66r.forms()` je porovná slovo po slovu i s oddělovači (stav 26. 10.: 32 řádků textu shodných; liší se znak 22 sloupce, papír `c`, `cteni` `e`, a v popisku pod kresbou papír `cheg`, `cteni` `chem` podle kanonu `g` = `m`; stránce `.md` chybí komentovaný konec souboru s popiskem).
 
 ## Z příkazové řádky
 
@@ -73,6 +74,7 @@ PYTHONPATH=../scripts ~/voynich_venv/bin/python3 -m box.sources words f66r      
 | `wheel glyphs [--ring 5]` | úhel každé jednotky v položce |
 | `wheel ruler 202.3`, `wheel thread 202.3` `[--discs 1\|2\|34] [--stacked] [--turn 1=5.3]` | co pravítko (θ a θ+180) nebo nit protne na každém prstenci (`box.wheel`) |
 | `f66r blocks [--by height]`, `f66r column`, `f66r forms` | list f66r |
+| `f66r copy` | obnoví kopii `papir_prepis.txt` v balíku kódu |
 | `corpora list`, `corpora words latin [--limit 50] [--tokenizer model]` | korpusy |
 | `where` | každý surový zdroj: soubor, sha256, čtení, dveře do něj |
 
@@ -106,5 +108,6 @@ Seznam programů (`wheel_programs_list`) rohatka zatím nehlídá, protože ho b
 | `f66r.py` | `lines`, `column`, `blocks`, `forms` |
 | `corpora.py` | `languages`, `texts`, `words` nad `metrics` a `language_model` |
 | `__main__.py` | příkazová řádka |
+| `data/` | data, která datový balík poolu nenese: `f57v_glyph_angles.tsv` (jediná kopie), `papir_prepis.json` (kopie originálu z kořene repa) |
 
-Testy: `tests/box/test_sources_*.py` (výchozí čtení, alternativy, shoda se starými moduly, zdroje a příkazová řádka, rohatka).
+Testy: `tests/box/test_sources_*.py` (výchozí čtení, alternativy, shoda se starými moduly, zdroje a příkazová řádka, rohatka, data v balíku kódu).
