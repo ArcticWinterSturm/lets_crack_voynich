@@ -1,0 +1,175 @@
+Which operation of a cipher wipes out the link word -> word (the manuscript has none: F1, F16, I171; Latin about
+0.25 bits) and keeps what the manuscript has: a fixed spelling of the words, the seam (I145), the colour of the
+page (I112), the build of the word (slots start-end and core-end, entropy inside the word, I119) and a vocabulary
+of 1 650 to 2 200 types on 10 000 tokens after the start merge (core_vocabulary, M1)?
+
+reading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3, first 10000 tokens each
+
+Prediction (written before the run; the hands' values of I171, I145, I112, step 4 and M1 were known from earlier runs):
+  0 base          F1 0.12 to 0.25 and g1 0.10 to 0.25 (voynich-24: 0.15 to 0.2 survives), g2..g4 falling but above 0;
+                  colour small (Latin pages drift little in letters, 0.00 to 0.05); seam 0.05 to 0.15 (rule 0.5);
+                  s-e and c-e the Latin's (c-e about 0.3); types M0 2 500 to 4 000, M1 a little less; H inside about 3.2.
+  a line          F1 and g1 fall to 0.01 to 0.05 (what remains is words of one line together); a paragraph lower;
+  a page          g1..g4 = 0 by construction (F16's null is the page shuffle), F1 0.00 to 0.02; colour as the base;
+                  the build of the word, types and H inside unchanged from the base: the order goes, the word stays Latin.
+  b first         the link stays near the base (the word keeps all but one letter), types up a little.
+  b word          F1 and g1 down to 0.01 to 0.06 (the spellings of a word split by the state), types up 2 to 4 times:
+                  it kills the link and breaks the vocabulary.
+  e book words    link about 0 (voynich-24: 0.004); s-e, c-e, H inside, types near the hands by construction (the words
+                  are the book's), seam kept; colour about 0 (the filler does not know the page): fails the colour.
+  e units         link 0; s-e, c-e about 0, H inside about 4, types far above: fails the build of the word.
+  d dictionary    link 0, colour 0, types M0 near the number of tokens or the text's types; d names link 0, types ~600.
+  null text       link 0, colour 0, the rest as the base.
+  hands           F1 0.00 to 0.01, g1 0.01 to 0.05, colour 0.03 to 0.15, seam 0.15 to 0.20, s-e 0.20 to 0.23,
+                  c-e 0.23, types M1 1 650 to 2 200, H inside 2.0 to 2.3; the hands shuffled: link and colour 0.
+  fit             no candidate in every measure at once; a page fits the link and the colour, not the word;
+                  e book words fits the word and the link, not the colour.
+Checks (pass rules, fixed before the run):
+  C1 the base shows the link: median F1 >= 0.05 and median g1 >= 0.05 over the Latin texts, and every Latin text
+     above the highest hand in F1.
+  C2 no link where there is none: d dictionary, d names and null text with median F1 and median g1 in -0.01 to 0.01.
+  C3 the page shuffle keeps the page: median colour of a page >= 0.5 x the base's and the null text's <= 0.5 x the
+     base's (void when the base's median colour is below 0.01).
+Changes of the tool after a test run (every 9th text) that had shown the manuscript:
+  1. one cipher (substitution, start rule, state tables of b) per period text, shared by all its candidates (the names
+     their own); before, every candidate drew its own, so the colour of the base and of the page shuffle counted different
+     letters and C3 compared unlike things (it passed at a ratio of 0.52). Nothing of the manuscript's side changed.
+  2. (a crash before any output was read) the names restricted to those written in a to z (names in other scripts gave
+     50 letters for 26 units).
+  3. (a crash of the full run, no output read) the text's cipher built from every word read (the dictionary takes the
+     types of up to READ_LIMIT words, letters the first SIZE words may lack), and the words lower-cased once more after
+     cipher_units_slots.read_words (it lowers before NFKD; latin_bernard_gordon_de_crisi kept an M and a T: 27 letters).
+
+shape of the plants: hand 2, 1148 lines, 158 paragraphs, 44 pages; substitution targets: e o y d k l t q aiin r ar al s ain p am i air a f n m aiiin an aiir aiiir
+
+==============================================================================================================
+MANUSCRIPT (same code)
+  text                                             F1         g1         g2         g3         g4  link word link inner
+  hand 1                                        0.002      0.018      0.003     -0.001     -0.002     -0.156     -0.022
+  hand 1, shuffled across the hand              0.000      0.000     -0.000      0.001     -0.000     -0.020     -0.023
+  hand 2                                        0.000      0.031      0.001      0.002      0.001     -0.120      0.070
+  hand 2, shuffled across the hand              0.000     -0.001      0.001     -0.000     -0.004      0.016     -0.001
+  hand 3                                        0.000      0.014      0.003      0.000      0.001     -0.222      0.061
+  hand 3, shuffled across the hand              0.000      0.000      0.000      0.001      0.000      0.003      0.002
+
+  text                                         colour       seam        s-e        c-e   types M0   types M1   H tokens   H inside
+  hand 1                                        0.191      0.115      0.196      0.224       2470       2278      9.270      2.214
+  hand 1, shuffled across the hand             -0.006     -0.000      0.196      0.223       2470       2470      9.270      2.214
+  hand 2                                        0.129      0.231      0.225      0.232       2026       1678      8.836      2.060
+  hand 2, shuffled across the hand              0.001      0.001      0.225      0.232       2026       2026      8.836      2.060
+  hand 3                                        0.147      0.242      0.180      0.216       2658       2304      9.590      2.219
+  hand 3, shuffled across the hand             -0.008     -0.003      0.180      0.216       2658       2658      9.590      2.219
+
+  [17 s]
+
+==============================================================================================================
+LATIN: 25 texts
+
+  latin: median [min max] over the texts
+  candidate                           F1                    g1                    g2                    g3                    g4             link word            link inner
+  0 base             0.070 [0.007 0.241]   0.051 [0.007 0.167]   0.014 [0.001 0.098]  0.007 [-0.000 0.074]  0.003 [-0.001 0.065]  0.102 [-0.027 0.344]  0.022 [-0.176 0.266]
+  a line             0.000 [0.000 0.004]   0.005 [0.000 0.014]  0.001 [-0.001 0.006]  0.001 [-0.001 0.006]  0.001 [-0.002 0.008]  0.012 [-0.089 0.090]  0.026 [-0.146 0.087]
+  a paragraph        0.000 [0.000 0.000]   0.003 [0.000 0.010] -0.000 [-0.002 0.002]  0.000 [-0.002 0.003] -0.000 [-0.003 0.004]  0.016 [-0.095 0.080]  0.022 [-0.154 0.102]
+  a page             0.000 [0.000 0.000]   0.003 [0.000 0.009]  0.000 [-0.002 0.002]  0.000 [-0.003 0.002] -0.000 [-0.002 0.002] -0.007 [-0.085 0.065]  0.006 [-0.122 0.106]
+  b first            0.023 [0.001 0.162]   0.026 [0.004 0.118]  0.005 [-0.000 0.068]  0.003 [-0.000 0.048]  0.001 [-0.001 0.040] -0.009 [-0.076 0.195]  0.018 [-0.144 0.264]
+  b word             0.015 [0.000 0.063]   0.015 [0.002 0.052]   0.002 [0.000 0.018]  0.001 [-0.000 0.012]  0.000 [-0.001 0.008]  0.005 [-0.041 0.172] -0.065 [-0.154 0.150]
+  e book words       0.000 [0.000 0.003]   0.012 [0.006 0.019]  0.001 [-0.003 0.004]  0.001 [-0.004 0.004]  0.000 [-0.002 0.003]-0.055 [-0.095 -0.013]  0.002 [-0.026 0.032]
+  e units            0.000 [0.000 0.000]  0.001 [-0.001 0.002]  0.000 [-0.001 0.001]  0.000 [-0.001 0.002]  0.000 [-0.001 0.001] -0.005 [-0.041 0.050] -0.015 [-0.071 0.072]
+  d dictionary       0.000 [0.000 0.000]  0.000 [-0.000 0.000]  0.000 [-0.000 0.001] -0.000 [-0.001 0.000] -0.000 [-0.000 0.000] -0.009 [-0.068 0.062] -0.002 [-0.099 0.074]
+  d names            0.000 [0.000 0.000]  0.002 [-0.001 0.005]  0.000 [-0.003 0.003] -0.000 [-0.003 0.001] -0.000 [-0.002 0.002] -0.089 [-0.134 0.095] -0.008 [-0.148 0.082]
+  null text          0.000 [0.000 0.000]  0.003 [-0.000 0.010] -0.000 [-0.003 0.001]  0.000 [-0.001 0.003]  0.000 [-0.002 0.002]  0.008 [-0.086 0.105]  0.013 [-0.102 0.134]
+  hands 1/2/3      0.002 / 0.000 / 0.000 0.018 / 0.031 / 0.014 0.003 / 0.001 / 0.003-0.001 / 0.002 / 0.000-0.002 / 0.001 / 0.001-0.156 / -0.120 / -0.222-0.022 / 0.070 / 0.061
+
+  latin: median [min max] over the texts
+  candidate                       colour                  seam                   s-e                   c-e              types M0              types M1              H tokens              H inside
+  0 base            0.017 [-0.001 0.032]   0.518 [0.188 0.619]   0.278 [0.157 0.314]   0.203 [0.126 0.261]      4464 [3692 6360]      3664 [2838 5949]10.639 [10.230 11.988]   3.337 [3.289 3.405]
+  a line            0.018 [-0.004 0.042]   0.473 [0.183 0.595]   0.266 [0.154 0.311]   0.205 [0.122 0.255]      4496 [3762 6421]      3520 [2852 5581]10.659 [10.236 12.008]   3.338 [3.293 3.405]
+  a paragraph       0.013 [-0.002 0.044]   0.478 [0.178 0.609]   0.270 [0.153 0.312]   0.203 [0.124 0.254]      4526 [3740 6427]      3532 [2848 5598]10.681 [10.255 11.993]   3.337 [3.289 3.408]
+  a page            0.016 [-0.002 0.037]   0.479 [0.184 0.630]   0.267 [0.155 0.312]   0.203 [0.120 0.256]      4518 [3747 6433]      3515 [2842 5946]10.678 [10.244 12.000]   3.338 [3.291 3.409]
+  b first           0.017 [-0.004 0.039]   2.514 [1.896 3.048]   0.127 [0.062 0.185]   0.205 [0.118 0.254]      5842 [5372 7600]      5832 [5322 7600]11.675 [11.364 12.534]   3.308 [3.192 3.402]
+  b word            0.001 [-0.006 0.015]   0.867 [0.626 1.038]   0.141 [0.088 0.188]   0.126 [0.077 0.164]      6908 [6278 8420]      6908 [6278 8420]12.214 [11.777 12.834]   4.319 [4.185 4.394]
+  e book words     -0.002 [-0.010 0.007]   0.134 [0.114 0.159]   0.214 [0.198 0.233]   0.231 [0.217 0.245]      2276 [2221 2336]      1935 [1808 1993]   9.153 [9.082 9.215]   2.212 [2.172 2.258]
+  e units           0.000 [-0.010 0.014]   0.200 [0.090 0.333]   0.095 [0.081 0.105]   0.161 [0.143 0.183]      5986 [5670 6272]      5460 [5120 6031]11.370 [11.197 11.525]   3.217 [3.162 3.267]
+  d dictionary      0.001 [-0.010 0.017]   0.456 [0.172 0.599]   0.053 [0.013 0.143]   0.098 [0.010 0.230]      7916 [4550 9943]      7234 [3774 9943]12.871 [12.037 13.276]   3.360 [3.329 3.411]
+  d names           0.001 [-0.006 0.010]   0.509 [0.333 0.739]   0.357 [0.313 0.412]   0.475 [0.451 0.510]      2199 [1707 2611]       1169 [789 1352] 10.291 [9.860 10.664]   3.508 [3.482 3.551]
+  null text        -0.001 [-0.010 0.008]   0.473 [0.182 0.605]   0.267 [0.156 0.308]   0.205 [0.121 0.256]      4524 [3780 6399]      3534 [2852 5943]10.659 [10.271 12.001]   3.338 [3.294 3.408]
+  hands 1/2/3      0.191 / 0.129 / 0.147 0.115 / 0.231 / 0.242 0.196 / 0.225 / 0.180 0.224 / 0.232 / 0.216    2470 / 2026 / 2658    2278 / 1678 / 2304 9.270 / 8.836 / 9.590 2.214 / 2.060 / 2.219
+  [496 s]
+
+==============================================================================================================
+REFERENCE ITALIANMED: 18 texts
+
+  reference italianmed: median [min max] over the texts
+  candidate                           F1                    g1                    g2                    g3                    g4             link word            link inner
+  0 base             0.131 [0.031 0.639]   0.127 [0.053 0.663]   0.038 [0.015 0.342]   0.015 [0.003 0.204]   0.008 [0.002 0.132]   0.205 [0.122 0.997] -0.043 [-0.221 0.471]
+  a line             0.001 [0.000 0.015]   0.012 [0.006 0.068]  0.004 [-0.002 0.029]  0.002 [-0.010 0.025]  0.001 [-0.004 0.012]  0.012 [-0.107 0.105]  0.014 [-0.111 0.082]
+  a paragraph        0.000 [0.000 0.000]   0.007 [0.001 0.022]  0.000 [-0.005 0.004] -0.001 [-0.005 0.001]  0.000 [-0.004 0.009]  0.034 [-0.105 0.142]  0.004 [-0.119 0.104]
+  a page             0.000 [0.000 0.000]  0.007 [-0.001 0.020]  0.000 [-0.004 0.006] -0.001 [-0.004 0.004] -0.000 [-0.007 0.005]  0.017 [-0.125 0.125] -0.006 [-0.117 0.083]
+  b first            0.036 [0.007 0.381]   0.089 [0.043 0.366]   0.018 [0.010 0.143]   0.007 [0.002 0.087]  0.004 [-0.001 0.055]  0.075 [-0.038 0.614] -0.069 [-0.232 0.446]
+  b word             0.031 [0.007 0.227]   0.053 [0.014 0.188]   0.011 [0.002 0.068]   0.003 [0.000 0.030]  0.001 [-0.001 0.014]   0.067 [0.001 0.335] -0.278 [-0.358 0.006]
+  e book words       0.001 [0.000 0.003]   0.012 [0.008 0.018] -0.000 [-0.002 0.004]  0.001 [-0.001 0.003] -0.000 [-0.002 0.004]-0.054 [-0.085 -0.031] -0.003 [-0.029 0.016]
+  e units            0.000 [0.000 0.000]  0.001 [-0.000 0.003]  0.001 [-0.001 0.002]  0.000 [-0.001 0.001]  0.000 [-0.001 0.001]  0.006 [-0.052 0.061] -0.000 [-0.080 0.063]
+  d dictionary       0.000 [0.000 0.000]  0.000 [-0.001 0.003] -0.000 [-0.001 0.001]  0.000 [-0.001 0.001] -0.000 [-0.001 0.002] -0.012 [-0.107 0.063]  0.001 [-0.113 0.086]
+  d names            0.000 [0.000 0.000]  0.001 [-0.000 0.004]  0.001 [-0.002 0.002]  0.000 [-0.002 0.002]  0.001 [-0.001 0.003] -0.070 [-0.147 0.068] -0.037 [-0.096 0.052]
+  null text          0.000 [0.000 0.000]   0.009 [0.003 0.020] -0.000 [-0.006 0.004]  0.000 [-0.007 0.006]  0.000 [-0.008 0.006]  0.025 [-0.126 0.140]  0.025 [-0.126 0.100]
+  hands 1/2/3      0.002 / 0.000 / 0.000 0.018 / 0.031 / 0.014 0.003 / 0.001 / 0.003-0.001 / 0.002 / 0.000-0.002 / 0.001 / 0.001-0.156 / -0.120 / -0.222-0.022 / 0.070 / 0.061
+
+  reference italianmed: median [min max] over the texts
+  candidate                       colour                  seam                   s-e                   c-e              types M0              types M1              H tokens              H inside
+  0 base            0.014 [-0.009 0.052]   0.503 [0.211 0.764]   0.344 [0.238 0.518]   0.292 [0.224 0.434]      2642 [2501 3176]      2210 [2001 2778]   9.261 [9.037 9.732]   3.127 [3.118 3.198]
+  a line            0.019 [-0.003 0.039]   0.424 [0.118 0.751]   0.337 [0.238 0.502]   0.289 [0.223 0.420]      2740 [2559 3272]      2156 [1990 2800]   9.335 [9.111 9.782]   3.134 [3.117 3.201]
+  a paragraph       0.021 [-0.004 0.046]   0.415 [0.130 0.757]   0.337 [0.234 0.500]   0.287 [0.228 0.419]      2738 [2535 3273]      2162 [2022 2795]   9.339 [9.115 9.780]   3.134 [3.119 3.197]
+  a page            0.018 [-0.010 0.034]   0.422 [0.137 0.728]   0.337 [0.243 0.495]   0.288 [0.224 0.414]      2754 [2564 3277]      2160 [2011 2805]   9.352 [9.124 9.794]   3.133 [3.121 3.197]
+  b first           0.015 [-0.002 0.044]   2.383 [2.064 2.534]   0.171 [0.117 0.306]   0.289 [0.232 0.424]      3633 [3530 4254]      3602 [3497 4077]10.207 [10.045 10.447]   3.120 [3.052 3.171]
+  b word            0.004 [-0.009 0.026]   0.906 [0.779 1.011]   0.178 [0.095 0.288]   0.255 [0.184 0.333]      5114 [4598 5547]      5102 [4598 5506]11.391 [10.953 11.536]   4.195 [4.169 4.230]
+  e book words     -0.000 [-0.009 0.011]   0.133 [0.115 0.150]   0.223 [0.204 0.233]   0.237 [0.212 0.251]      2265 [2228 2318]      1936 [1871 2084]   9.143 [9.076 9.180]   2.222 [2.187 2.260]
+  e units           0.000 [-0.009 0.008]   0.222 [0.081 0.455]   0.097 [0.083 0.111]   0.159 [0.150 0.187]      5970 [5570 6362]      5505 [5190 5851]11.360 [11.179 11.524]   3.229 [3.185 3.261]
+  d dictionary     -0.003 [-0.021 0.004]   0.371 [0.162 0.794]   0.157 [0.097 0.311]   0.211 [0.137 0.356]      5028 [3629 6422]      3187 [2679 5357]12.109 [11.553 12.534]   3.368 [3.241 3.418]
+  d names          -0.003 [-0.012 0.007]   0.434 [0.272 0.617]   0.375 [0.330 0.430]   0.485 [0.460 0.512]      2118 [1659 2505]       1189 [779 1336] 10.173 [9.790 10.532]   3.512 [3.480 3.538]
+  null text        -0.001 [-0.058 0.011]   0.408 [0.135 0.728]   0.329 [0.245 0.498]   0.288 [0.229 0.419]      2742 [2581 3262]      2156 [2014 2816]   9.345 [9.110 9.770]   3.135 [3.117 3.197]
+  hands 1/2/3      0.191 / 0.129 / 0.147 0.115 / 0.231 / 0.242 0.196 / 0.225 / 0.180 0.224 / 0.232 / 0.216    2470 / 2026 / 2658    2278 / 1678 / 2304 9.270 / 8.836 / 9.590 2.214 / 2.060 / 2.219
+  [740 s]
+
+==============================================================================================================
+CHECKS (Latin)
+  C1 base shows the link: median F1 0.070, g1 0.051; lowest Latin F1 0.007 against the highest hand 0.002  -> pass
+  C2 d dictionary  no link: median F1 +0.0000, g1 +0.0000  -> pass
+  C2 d names       no link: median F1 +0.0000, g1 +0.0017  -> pass
+  C2 null text     no link: median F1 +0.0000, g1 +0.0030  -> pass
+  C3 page colour: base 0.0168, a page 0.0161, null text -0.0009  -> pass
+  hand 1 shuffled across the hand: F1 +0.0000, g1 +0.0004, colour -0.0057, seam -0.0005
+  hand 2 shuffled across the hand: F1 +0.0000, g1 -0.0006, colour +0.0009, seam +0.0005
+  hand 3 shuffled across the hand: F1 +0.0000, g1 +0.0003, colour -0.0081, seam -0.0027
+
+==============================================================================================================
+FIT: the range of the texts (min - max) overlaps the range of hands 1 to 3
+
+  latin   (Y = overlaps the hands, lo / hi = the texts lie below / above)
+  candidate               F1        g1        g2        g3        g4 link wordlink inner    colour      seam       s-e       c-e  types M0  types M1  H tokens  H inside   fits
+  0 base                  hi         Y         Y         Y         Y        hi         Y        lo         Y         Y         Y        hi        hi        hi        hi   8/15
+  a line                   Y         Y         Y         Y         Y        hi         Y        lo         Y         Y         Y        hi        hi        hi        hi   9/15
+  a paragraph             lo        lo         Y         Y         Y        hi         Y        lo         Y         Y         Y        hi        hi        hi        hi   7/15
+  a page                  lo        lo         Y         Y         Y        hi         Y        lo         Y         Y         Y        hi        hi        hi        hi   7/15
+  b first                  Y         Y         Y         Y         Y        hi         Y        lo        hi         Y         Y        hi        hi        hi        hi   8/15
+  b word                   Y         Y         Y         Y         Y        hi         Y        lo        hi         Y        lo        hi        hi        hi        hi   7/15
+  e book words             Y         Y         Y         Y         Y        hi         Y        lo         Y         Y         Y         Y         Y         Y         Y   13/15
+  e units                 lo        lo         Y         Y         Y        hi         Y        lo         Y        lo        lo        hi        hi        hi        hi   5/15
+  d dictionary            lo        lo        lo         Y         Y        hi         Y        lo         Y        lo         Y        hi        hi        hi        hi   5/15
+  d names                 lo        lo         Y         Y         Y         Y         Y        lo        hi        hi        hi         Y        lo        hi        hi   6/15
+  null text               lo        lo         Y         Y         Y        hi         Y        lo         Y         Y         Y        hi        hi        hi        hi   7/15
+
+  reference italianmed   (Y = overlaps the hands, lo / hi = the texts lie below / above)
+  candidate               F1        g1        g2        g3        g4 link wordlink inner    colour      seam       s-e       c-e  types M0  types M1  H tokens  H inside   fits
+  0 base                  hi        hi        hi        hi        hi        hi         Y        lo         Y        hi         Y         Y         Y         Y        hi   6/15
+  a line                   Y         Y         Y         Y         Y        hi         Y        lo         Y        hi         Y         Y         Y         Y        hi   11/15
+  a paragraph             lo         Y         Y         Y         Y        hi         Y        lo         Y        hi         Y         Y         Y         Y        hi   10/15
+  a page                   Y         Y         Y         Y         Y         Y         Y        lo         Y        hi         Y         Y         Y         Y        hi   12/15
+  b first                 hi        hi        hi         Y         Y        hi         Y        lo        hi         Y         Y        hi        hi        hi        hi   5/15
+  b word                  hi         Y         Y         Y         Y        hi         Y        lo        hi         Y         Y        hi        hi        hi        hi   7/15
+  e book words             Y         Y         Y         Y         Y        hi         Y        lo         Y         Y         Y         Y         Y         Y         Y   13/15
+  e units                 lo        lo         Y         Y         Y        hi         Y        lo         Y        lo        lo        hi        hi        hi        hi   5/15
+  d dictionary            lo        lo         Y         Y         Y        hi         Y        lo         Y         Y         Y        hi        hi        hi        hi   7/15
+  d names                 lo        lo         Y         Y         Y         Y         Y        lo        hi        hi        hi         Y        lo        hi        hi   6/15
+  null text               lo         Y         Y         Y         Y         Y         Y        lo         Y        hi         Y         Y         Y         Y        hi   11/15
+
+[done in 740 s]
