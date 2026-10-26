@@ -880,6 +880,16 @@ RemoteFox 26. 10.: „máme nějakou možnost nějak odloupnout kus šifry, nebo
 
 **Soubory:** `scripts/peel_page_layer.py`, `data/peel_page_layer_run.txt`.
 
+### Popisky jako druhé svědectví vlny 1 (I227)
+
+RemoteFox 26. 10.: „první písmeno popisku diktuje nastavení kola, nebo část nastavení; popisek stojí standalone … u popisku musíš nastavit podle prvního písmena, jako kdyby to byl samostatný řádek“. Stroje vlny 1 (10 368, glyph stroje mimo maximum) s klíčem z prvního glyfu každého popisku čtou zbytek popisku zpět; nuly: první glyfy rozdané mezi popisky a přeházené kolo; plant latiny ve tvaru popisků; Timm. Vyhodnocení podlahovým merge (`geo_readback_floor --one-word-lines`, jedna registrace 371decbf).
+
+**Výsledek: ruka 1 uvnitř nul (slabé); planty rukou 1 a 4 prošly.** Ruka 1 (270 popisků): G kola 474 proti maximu nul 555 (excess −81), znaky 107 / 181; nad podlahou −131. Plant ruky 1 +1 241 (pravý stroj první ve své třídě, zpět 0,44), ruky 4 +2 870. Ruka 4 (669 popisků) se počítá. Pokud vyjde taky uvnitř nul, je prostor vlny 1 na popiscích vyloučený v rozsahu, který plant vidí, jako na f66r.
+
+**Meze:** síla nedeklarovaná (slabé, ne ne); jedna oprava kontrol po pohledu (na jednoslovných řádcích krok po slově a osa `lone o` nepůsobí, dvojčata pravého stroje jsou jedna třída); Timm na popiscích −204, podlaha tedy 0. Ruka 2 vynechaná (pod rozlišením).
+
+**Soubory:** `scripts/label_readback.py`, `scripts/geo_readback_floor.py`, `data/label_readback_floor_run.txt`.
+
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
 **Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11
