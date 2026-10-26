@@ -13,6 +13,7 @@ Stav k 26. 10. 2026, 08:44.
 
 ## 26. 10. 2026
 
+- 15:53 · **Lavici volí místo lavicového tahu v předponě, ne předpona jako stav (I218 doplněno).** Předpona z +3,5 / +20,4 / +24,5 (kontrola prošla); lavic po tahu na konci 0,88–0,96, po tahu dřív 0,49–0,81, bez tahu 0,05–0,32; ve skupině bez tahu předpona nevolí nic. Lavice na začátku slova (0,28–0,91) tahem pera nevysvětlená. → `scripts/bench_written_out.py --prefix --rerun`, FAKTA I218
 - 15:52 · **I215 přepočtené podle kanonu (`ch` = `ee`).** Lavice proti holému vysokému znaku 0,10 / 0,34 / 0,37 (z 5,8 / 15,1 / 10,8), popisně 87 % proti 63 % (v EVA čtení bylo 86 / 42); `ckh` ≈ `k` + `e` (91 / 92 %), holé `k` 32 %. Závěr beze změny: lavice je tvar běhu `e`. → `scripts/bench_neighbours.py` (b0c6a1cb), FAKTA I215
 - 15:29 · **Lavice proti rozepsanému `e` u téhož slova: slabě po stránkách, podle pokračování ne (I218).** Korelace stránky z +4,9 / +2,5 / +3,9; pokračování ne / slabé / ne. Bez kontroly: podobu volí předpona (lavice po `ee`/`sh`/na začátku, rozepsané po `qo`/`o`/`y`/`l`), test s kontrolou běží. → `scripts/bench_written_out.py`, FAKTA I218
 - 15:18 · **I215 přečtené znovu: lavice se chová jako vysoký znak s `e` za sebou, ne jako značka přechodu.** Za `ckh` jen znaky řady 90 %, za `k`+`e` 83 %, za `k`+`ee` 92 %, za holým `k` 22 % (Fable). RemoteFoxovo čtení „první písmeno opsané zvlášť dám do lavice“ ztrácí podpis v datech. Otevřené: lavice proti rozepsanému `e` po stránkách, nebo podle pokračování. → FAKTA I215
