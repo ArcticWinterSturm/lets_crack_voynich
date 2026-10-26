@@ -1,0 +1,196 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+CONTROL box.control 0.1: rosette_path_reverse
+registered 2026-10-26T17:40:38Z before any measurement; rule sha256 15d372d02e6fbea859b85b1a99fd5c5227e57ebbbe54880b32c5f24f661165b8
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "7a56421be75b1e79873f2cde91cd4ae41be3d934b0b4bc3b1e004f30e36fb5bd",
+ "name": "rosette_path_reverse",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "excess > 0",
+  "power": null,
+  "prediction": "the path inside the nulls in both modes; single words too (six letters\n          against 68 x 34 x 6 settings give any six-letter word a Latin-looking reading); if anything is above, it\n          is the path under one setting in mode \"same\", not a word in mode \"free\".",
+  "show": [
+   "value",
+   "null max",
+   "excess",
+   "z",
+   "plain",
+   "setting"
+  ]
+ },
+ "script": "rosette_path_reverse.py",
+ "script sha256": "f2cd4a2213287672654e0e9d5bd40064781aa7d4f96e3e43b701b484164c58aa",
+ "seed": 2611
+}
+END REGISTRATION
+prediction (written before the run):
+  the path inside the nulls in both modes; single words too (six letters
+            against 68 x 34 x 6 settings give any six-letter word a Latin-looking reading); if anything is above, it
+            is the path under one setting in mode "same", not a word in mode "free".
+changes of the tool after an earlier look (known before this run):
+  none
+wheel elements 185 (marks and items of rings 1, 3, 4; row signs), settings sigma 68 x alphabet 34 x steps 6, modes ['free']; rosette labels 136; nulls 20 labels + 20 deals; words all + path
+
+ytedar [free]: best -10.5 bits, null max -3.1, excess -7.4, z +0.8 (null mean -13.1, sd 3.4)
+     bits  plain                    setting
+    -10.5  icum                     sigma 0 origin o dir cw step none | y+t+e+dar
+    -10.5  icum                     sigma 0 origin r dir cw step none | y+t+e+dar
+    -10.5  icum                     sigma 0 origin o dir cw step -quarter | y+t+e+dar
+    -10.5  icum                     sigma 0 origin r dir cw step -quarter | y+t+e+dar
+    -10.5  icum                     sigma 1 origin n dir cw step none | y+t+e+dar
+    -10.5  icum                     sigma 1 origin o dir cw step none | y+t+e+dar
+    -10.5  icum                     sigma 1 origin n dir cw step -quarter | y+t+e+dar
+    -10.5  icum                     sigma 1 origin o dir cw step -quarter | y+t+e+dar
+    -10.5  icum                     sigma 2 origin t dir ccw step none | y+t+e+dar
+    -10.5  icum                     sigma 2 origin m dir cw step -quarter | y+t+e+dar
+    -10.5  icum                     sigma 2 origin n dir cw step -quarter | y+t+e+dar
+    -10.5  icum                     sigma 3 origin s dir ccw step none | y+t+e+dar
+    -10.5  icum                     sigma 3 origin s dir ccw step +quarter | y+t+e+dar
+    -10.5  icum                     sigma 3 origin l dir cw step -quarter | y+t+e+dar
+    -10.5  icum                     sigma 3 origin m dir cw step -quarter | y+t+e+dar
+    -10.5  icum                     sigma 3 origin s dir ccw step -quarter | y+t+e+dar
+    -10.5  icum                     sigma 4 origin s dir ccw step -1 | y+t+e+dar
+    -10.5  icum                     sigma 4 origin t dir ccw step -1 | y+t+e+dar
+    -10.5  icum                     sigma 4 origin s dir ccw step +quarter | y+t+e+dar
+    -10.5  icum                     sigma 4 origin i dir cw step -quarter | y+t+e+dar
+  where every sign was taken, best five (sign<-ring angle place/quarter=plain letter):
+    icum: y<-ring 4 153° place 4/q3=i; t<-ring 4 122° place 15/q2=c; e<-ring 4 10° place 12/q1=u; dar<-ring 4 166° place 6/q3=m
+      x under this setting would stand for m (ring 2 336°), m (ring 2 71°), m (ring 2 160°), m (ring 2 239°), g (ring 3 149°), h (ring 3 149°), i (ring 3 149°), f (ring 4 55°), g (ring 4 55°), h (ring 4 55°), t (ring 4 275°), u (ring 4 275°), a (ring 4 275°)
+    icum: y<-ring 4 153° place 5/q3=i; t<-ring 4 122° place 16/q2=c; e<-ring 4 10° place 13/q1=u; dar<-ring 4 166° place 7/q3=m
+      x under this setting would stand for l (ring 2 336°), l (ring 2 71°), l (ring 2 160°), l (ring 2 239°), f (ring 3 149°), g (ring 3 149°), h (ring 3 149°), e (ring 4 55°), f (ring 4 55°), g (ring 4 55°), s (ring 4 275°), t (ring 4 275°), u (ring 4 275°)
+    icum: y<-ring 4 153° place 4/q3=i; t<-ring 4 122° place 15/q3=c; e<-ring 4 10° place 12/q3=u; dar<-ring 4 166° place 6/q2=m
+      x under this setting would stand for m (ring 2 336°), m (ring 2 71°), m (ring 2 160°), m (ring 2 239°), g (ring 3 149°), h (ring 3 149°), i (ring 3 149°), f (ring 4 55°), g (ring 4 55°), h (ring 4 55°), t (ring 4 275°), u (ring 4 275°), a (ring 4 275°)
+    icum: y<-ring 4 153° place 5/q3=i; t<-ring 4 122° place 16/q3=c; e<-ring 4 10° place 13/q3=u; dar<-ring 4 166° place 7/q2=m
+      x under this setting would stand for l (ring 2 336°), l (ring 2 71°), l (ring 2 160°), l (ring 2 239°), f (ring 3 149°), g (ring 3 149°), h (ring 3 149°), e (ring 4 55°), f (ring 4 55°), g (ring 4 55°), s (ring 4 275°), t (ring 4 275°), u (ring 4 275°)
+    icum: y<-ring 4 153° place 3/q3=i; t<-ring 4 122° place 14/q2=c; e<-ring 4 10° place 11/q1=u; dar<-ring 4 166° place 5/q3=m
+      x under this setting would stand for n (ring 2 336°), n (ring 2 71°), n (ring 2 160°), n (ring 2 239°), g (ring 3 149°), h (ring 3 149°), i (ring 3 149°), f (ring 4 55°), g (ring 4 55°), h (ring 4 55°), t (ring 4 275°), u (ring 4 275°), a (ring 4 275°)
+
+ddss{sh}x [free]: best -15.3 bits, null max -3.1, excess -12.2, z -0.4 (null mean -14.1, sd 2.8)
+     bits  plain                    setting
+    -15.3  ererer                   sigma 0 origin s dir cw step none | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 0 origin f dir ccw step -1 | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 0 origin f dir ccw step align | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 1 origin f dir ccw step align | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 2 origin f dir ccw step align | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 4 origin e dir cw step +quarter | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 4 origin o dir ccw step +quarter | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 4 origin e dir cw step -quarter | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 4 origin o dir ccw step -quarter | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 5 origin n dir ccw step none | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 5 origin d dir cw step +quarter | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 5 origin e dir cw step +quarter | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 5 origin n dir ccw step +quarter | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 5 origin o dir ccw step +quarter | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 5 origin d dir cw step -quarter | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 5 origin e dir cw step -quarter | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 5 origin n dir ccw step -quarter | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 5 origin o dir ccw step -quarter | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 6 origin c dir cw step +quarter | d+d+s+s+sh+x
+    -15.3  ererer                   sigma 6 origin d dir cw step +quarter | d+d+s+s+sh+x
+  where every sign was taken, best five (sign<-ring angle place/quarter=plain letter):
+    ererer: d<-ring 4 146° place 2/q3=e; d<-ring 3 3° place 11/q1=r; s<-ring 4 137° place 2/q3=e; s<-ring 3 92° place 11/q2=r; sh<-ring 1 57° place 2/q2=e; x<-ring 4 275° place 11/q4=r
+      x under this setting would stand for i (ring 2 336°), i (ring 2 71°), i (ring 2 160°), i (ring 2 239°), e (ring 3 149°), f (ring 3 149°), g (ring 3 149°), d (ring 4 55°), e (ring 4 55°), f (ring 4 55°), r (ring 4 275°), s (ring 4 275°), t (ring 4 275°); doubles = plain er, er (step none)
+    ererer: d<-ring 4 146° place 2/q3=e; d<-ring 3 3° place 10/q1=r; s<-ring 4 137° place 2/q3=e; s<-ring 1 98° place 10/q2=r; sh<-ring 3 201° place 2/q4=e; x<-ring 3 149° place 10/q3=r
+      x under this setting would stand for a (ring 2 336°), a (ring 2 71°), a (ring 2 160°), a (ring 2 239°), e (ring 3 149°), d (ring 3 149°), c (ring 3 149°), f (ring 4 55°), e (ring 4 55°), d (ring 4 55°), o (ring 4 275°), n (ring 4 275°), m (ring 4 275°); doubles = plain er, er (step -1)
+    ererer: d<-ring 4 146° place 2/q3=e; d<-ring 3 3° place 10/q3=r; s<-ring 4 282° place 2/q2=e; s<-ring 1 98° place 10/q2=r; sh<-ring 1 57° place 2/q2=e; x<-ring 4 275° place 10/q3=r
+      x under this setting would stand for a (ring 2 336°), a (ring 2 71°), a (ring 2 160°), a (ring 2 239°), e (ring 3 149°), d (ring 3 149°), c (ring 3 149°), f (ring 4 55°), e (ring 4 55°), d (ring 4 55°), o (ring 4 275°), n (ring 4 275°), m (ring 4 275°); doubles = plain er, er (step align)
+    ererer: d<-ring 4 146° place 2/q3=e; d<-ring 3 3° place 10/q3=r; s<-ring 4 282° place 2/q2=e; s<-ring 1 98° place 10/q2=r; sh<-ring 1 57° place 2/q2=e; x<-ring 4 275° place 10/q3=r
+      x under this setting would stand for a (ring 2 336°), a (ring 2 71°), a (ring 2 160°), a (ring 2 239°), f (ring 3 149°), e (ring 3 149°), d (ring 3 149°), g (ring 4 55°), f (ring 4 55°), e (ring 4 55°), r (ring 4 275°), o (ring 4 275°), n (ring 4 275°); doubles = plain er, er (step align)
+    ererer: d<-ring 4 146° place 2/q3=e; d<-ring 3 3° place 10/q3=r; s<-ring 4 282° place 2/q2=e; s<-ring 1 98° place 10/q2=r; sh<-ring 1 57° place 2/q2=e; x<-ring 4 275° place 10/q3=r
+      x under this setting would stand for a (ring 2 336°), a (ring 2 71°), a (ring 2 160°), a (ring 2 239°), g (ring 3 149°), f (ring 3 149°), e (ring 3 149°), h (ring 4 55°), g (ring 4 55°), f (ring 4 55°), s (ring 4 275°), r (ring 4 275°), o (ring 4 275°); doubles = plain er, er (step align)
+
+daldas [free]: best -10.5 bits, null max -3.1, excess -7.4, z +0.9 (null mean -13.3, sd 3.3)
+     bits  plain                    setting
+    -10.5  icum                     sigma 2 origin h dir cw step +quarter | dal+d+a+s
+    -10.5  icum                     sigma 3 origin g dir cw step +1 | dal+d+a+s
+    -10.5  icum                     sigma 3 origin g dir cw step -1 | dal+d+a+s
+    -10.5  icum                     sigma 3 origin g dir cw step +quarter | dal+d+a+s
+    -10.5  icum                     sigma 3 origin h dir cw step +quarter | dal+d+a+s
+    -10.5  icum                     sigma 3 origin g dir cw step -quarter | dal+d+a+s
+    -10.5  icum                     sigma 3 origin f dir ccw step -quarter | dal+d+a+s
+    -10.5  icum                     sigma 4 origin e dir ccw step none | dal+d+a+s
+    -10.5  icum                     sigma 4 origin f dir cw step +1 | dal+d+a+s
+    -10.5  icum                     sigma 4 origin g dir cw step +1 | dal+d+a+s
+    -10.5  icum                     sigma 4 origin e dir ccw step +1 | dal+d+a+s
+    -10.5  icum                     sigma 4 origin f dir cw step -1 | dal+d+a+s
+    -10.5  icum                     sigma 4 origin g dir cw step -1 | dal+d+a+s
+    -10.5  icum                     sigma 4 origin e dir ccw step -1 | dal+d+a+s
+    -10.5  icum                     sigma 4 origin f dir cw step +quarter | dal+d+a+s
+    -10.5  icum                     sigma 4 origin g dir cw step +quarter | dal+d+a+s
+    -10.5  icum                     sigma 4 origin e dir ccw step +quarter | dal+d+a+s
+    -10.5  icum                     sigma 4 origin f dir cw step -quarter | dal+d+a+s
+    -10.5  icum                     sigma 4 origin g dir cw step -quarter | dal+d+a+s
+    -10.5  icum                     sigma 4 origin e dir ccw step -quarter | dal+d+a+s
+  where every sign was taken, best five (sign<-ring angle place/quarter=plain letter):
+    icum: dal<-ring 3 227° place 16/q3=i; d<-ring 4 355° place 10/q4=c; a<-ring 1 159° place 7/q3=u; s<-ring 4 282° place 1/q1=m
+      x under this setting would stand for t (ring 2 336°), t (ring 2 71°), t (ring 2 160°), t (ring 2 239°), l (ring 3 149°), m (ring 3 149°), n (ring 3 149°), i (ring 4 55°), l (ring 4 55°), m (ring 4 55°), b (ring 4 275°), c (ring 4 275°), d (ring 4 275°)
+    icum: dal<-ring 3 227° place 15/q3=i; d<-ring 1 249° place 9/q4=c; a<-ring 1 159° place 6/q3=u; s<-ring 4 24° place 17/q4=m
+      x under this setting would stand for u (ring 2 336°), u (ring 2 71°), u (ring 2 160°), u (ring 2 239°), l (ring 3 149°), m (ring 3 149°), n (ring 3 149°), i (ring 4 55°), l (ring 4 55°), m (ring 4 55°), c (ring 4 275°), d (ring 4 275°), e (ring 4 275°)
+    icum: dal<-ring 3 227° place 15/q3=i; d<-ring 1 249° place 9/q4=c; a<-ring 1 159° place 6/q3=u; s<-ring 4 137° place 17/q2=m
+      x under this setting would stand for u (ring 2 336°), u (ring 2 71°), u (ring 2 160°), u (ring 2 239°), l (ring 3 149°), m (ring 3 149°), n (ring 3 149°), i (ring 4 55°), l (ring 4 55°), m (ring 4 55°), c (ring 4 275°), d (ring 4 275°), e (ring 4 275°)
+    icum: dal<-ring 3 227° place 15/q3=i; d<-ring 4 355° place 9/q4=c; a<-ring 1 159° place 6/q3=u; s<-ring 4 282° place 17/q4=m
+      x under this setting would stand for u (ring 2 336°), u (ring 2 71°), u (ring 2 160°), u (ring 2 239°), l (ring 3 149°), m (ring 3 149°), n (ring 3 149°), i (ring 4 55°), l (ring 4 55°), m (ring 4 55°), c (ring 4 275°), d (ring 4 275°), e (ring 4 275°)
+    icum: dal<-ring 3 227° place 16/q3=i; d<-ring 3 3° place 10/q4=c; a<-ring 1 159° place 7/q3=u; s<-ring 4 282° place 1/q1=m
+      x under this setting would stand for t (ring 2 336°), t (ring 2 71°), t (ring 2 160°), t (ring 2 239°), i (ring 3 149°), l (ring 3 149°), m (ring 3 149°), h (ring 4 55°), i (ring 4 55°), l (ring 4 55°), b (ring 4 275°), c (ring 4 275°), d (ring 4 275°)
+
+path ytedar > ddss{sh}x > daldas [free]: best -36.6 bits, null max -24.0, excess -12.6, z +0.6 (null mean -40.6, sd 7.1)
+     bits  plain                    setting
+    -36.6  icum interi icum         sigma 58 origin f dir cw step none | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -36.7  inte ereret icum         sigma 5 origin d dir ccw step -quarter | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -36.7  inte ereret icum         sigma 6 origin d dir ccw step -quarter | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -36.7  icum ererer eris         sigma 15 origin t dir cw step none | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -36.8  icum icumcu erer         sigma 12 origin a dir cw step none | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -36.8  icum icumcu erer         sigma 13 origin a dir cw step none | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -36.9  inte ererer ecum         sigma 36 origin e dir ccw step +1 | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -36.9  inte ererer ecum         sigma 37 origin e dir ccw step +1 | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -36.9  inte tereri icum         sigma 23 origin e dir ccw step none | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -36.9  inte erescu icum         sigma 58 origin e dir ccw step +quarter | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -36.9  inte erescu icum         sigma 58 origin d dir ccw step -quarter | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -36.9  icum ereret eris         sigma 14 origin t dir cw step none | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -36.9  icum ereret eris         sigma 14 origin t dir cw step +quarter | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -37.0  inte ereres inte         sigma 7 origin c dir ccw step -quarter | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -37.0  icum icumcu eret         sigma 12 origin a dir cw step -quarter | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -37.0  icum cumere eris         sigma 4 origin s dir ccw step -1 | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -37.0  cumi terere icum         sigma 59 origin g dir cw step +1 | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -37.0  iscu ererer cume         sigma 45 origin r dir cw step none | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -37.0  escu ererer cume         sigma 47 origin r dir cw step none | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+    -37.0  escu ererer cume         sigma 48 origin r dir cw step none | y+t+e+dar | d+d+s+s+sh+x | dal+d+a+s
+  where every sign was taken, best five (sign<-ring angle place/quarter=plain letter):
+    icum interi icum: y<-ring 4 153° place 14/q3=i; t<-ring 4 122° place 8/q3=c; e<-ring 4 10° place 5/q2=u; dar<-ring 4 166° place 16/q3=m; d<-ring 4 146° place 14/q3=i; d<-ring 4 355° place 17/q1=n; s<-ring 3 92° place 4/q3=t; s<-ring 1 98° place 10/q2=e; sh<-ring 1 57° place 2/q2=r; x<-ring 4 55° place 14/q2=i; dal<-ring 3 227° place 14/q4=i; d<-ring 1 249° place 8/q4=c; a<-ring 1 159° place 5/q3=u; s<-ring 4 282° place 16/q4=m
+      x under this setting would stand for a (ring 2 336°), a (ring 2 71°), a (ring 2 160°), a (ring 2 239°), h (ring 3 149°), i (ring 3 149°), l (ring 3 149°), g (ring 4 55°), h (ring 4 55°), i (ring 4 55°), m (ring 4 275°), n (ring 4 275°), o (ring 4 275°); doubles = plain in, te (step none)
+    inte ereret icum: y<-ring 1 101° place 13/q2=i; t<-ring 4 122° place 10/q3=n; e<-ring 4 10° place 6/q3=t; dar<-ring 4 166° place 17/q1=e; d<-ring 4 146° place 17/q4=e; d<-ring 3 3° place 8/q4=r; s<-ring 4 24° place 17/q4=e; s<-ring 4 24° place 8/q2=r; sh<-ring 3 201° place 17/q4=e; x<-ring 4 275° place 6/q3=t; dal<-ring 3 227° place 13/q3=i; d<-ring 4 355° place 2/q2=c; a<-ring 1 159° place 5/q3=u; s<-ring 4 24° place 11/q4=m
+      x under this setting would stand for t (ring 2 336°), t (ring 2 71°), t (ring 2 160°), t (ring 2 239°), h (ring 3 149°), g (ring 3 149°), f (ring 3 149°), i (ring 4 55°), h (ring 4 55°), g (ring 4 55°), s (ring 4 275°), r (ring 4 275°), o (ring 4 275°); doubles = plain er, er (step -quarter)
+    inte ereret icum: y<-ring 1 101° place 13/q2=i; t<-ring 4 122° place 10/q3=n; e<-ring 4 10° place 6/q3=t; dar<-ring 4 166° place 17/q1=e; d<-ring 4 146° place 17/q4=e; d<-ring 1 249° place 8/q4=r; s<-ring 4 24° place 17/q4=e; s<-ring 4 24° place 8/q2=r; sh<-ring 3 201° place 17/q4=e; x<-row 239° place 6=t; dal<-ring 3 227° place 13/q3=i; d<-ring 4 355° place 2/q2=c; a<-ring 1 159° place 5/q3=u; s<-ring 4 137° place 11/q1=m
+      x under this setting would stand for t (ring 2 336°), t (ring 2 71°), t (ring 2 160°), t (ring 2 239°), i (ring 3 149°), h (ring 3 149°), g (ring 3 149°), i (ring 4 55°), h (ring 4 55°), g (ring 4 55°), t (ring 4 275°), s (ring 4 275°), r (ring 4 275°); doubles = plain er, er (step -quarter)
+    icum ererer eris: y<-ring 4 153° place 7/q2=i; t<-ring 4 122° place 1/q2=c; e<-ring 4 10° place 15/q4=u; dar<-ring 4 166° place 9/q2=m; d<-row 227° place 3=e; d<-ring 4 355° place 12/q4=r; s<-ring 4 137° place 3/q2=e; s<-ring 3 92° place 12/q1=r; sh<-ring 1 57° place 3/q2=e; x<-ring 4 275° place 12/q3=r; dal<-ring 3 227° place 3/q3=e; d<-ring 4 355° place 12/q4=r; a<-ring 1 159° place 7/q3=i; s<-ring 4 282° place 13/q3=s
+      x under this setting would stand for h (ring 2 336°), h (ring 2 71°), h (ring 2 160°), h (ring 2 239°), f (ring 3 149°), g (ring 3 149°), h (ring 3 149°), a (ring 4 55°), b (ring 4 55°), c (ring 4 55°), r (ring 4 275°), s (ring 4 275°), t (ring 4 275°); doubles = plain er, er (step none)
+    icum icumcu erer: y<-ring 4 153° place 9/q2=i; t<-ring 4 122° place 3/q2=c; e<-ring 4 10° place 17/q4=u; dar<-ring 4 166° place 11/q2=m; d<-ring 4 146° place 9/q2=i; d<-row 227° place 3=c; s<-ring 4 282° place 17/q3=u; s<-ring 1 98° place 11/q2=m; sh<-ring 1 57° place 3/q2=c; x<-ring 4 275° place 17/q3=u; dal<-ring 3 227° place 5/q3=e; d<-ring 4 355° place 14/q4=r; a<-ring 1 159° place 5/q3=e; s<-ring 3 92° place 14/q1=r
+      x under this setting would stand for f (ring 2 336°), f (ring 2 71°), f (ring 2 160°), f (ring 2 239°), h (ring 3 149°), i (ring 3 149°), l (ring 3 149°), t (ring 4 55°), u (ring 4 55°), a (ring 4 55°), s (ring 4 275°), t (ring 4 275°), u (ring 4 275°); doubles = plain ic, um (step none)
+
+Roman-numeral reading (his idea; a note, no claim): d x l m as D X L M, other signs are not numerals:
+  ytedar     -> ? ? ? 500 ? ? = 500 with the unknown signs dropped
+  ddss{sh}x  -> 500 500 ? ? ? 10 = 1010 with the unknown signs dropped
+  daldas     -> 500 ? 50 500 ? ? = 1050 with the unknown signs dropped
+
+==============================================================================================================
+CONTROL TABLE (rosette_path_reverse): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                   null max                     excess                          z                      plain                    setting
+  ytedar [free]                    1                    -10.497                     -3.104                     -7.393                     0.7713                          -                          -
+  ddss{sh}x [free]                 1                    -15.317                     -3.104                    -12.213                    -0.4359                          -                          -
+  daldas [free]                    1                    -10.497                     -3.104                     -7.393                     0.8581                          -                          -
+  path [free]                      1                    -36.643                    -24.045                    -12.598                     0.5595                          -                          -
+
+CHECKS (fixed in the registration)
+
+VERDICT (rule: excess > 0 per unit)
+  ytedar [free]        value -7.393  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  ddss{sh}x [free]     value -12.21  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  daldas [free]        value -7.393  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  path [free]          value -12.6  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  VERDICT: weak
+  rule sha256 15d372d02e6fbea859b85b1a99fd5c5227e57ebbbe54880b32c5f24f661165b8, registered 2026-10-26T17:40:38Z; 4 rows, 3520 s

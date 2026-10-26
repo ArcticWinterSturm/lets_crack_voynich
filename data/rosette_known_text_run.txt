@@ -1,0 +1,1024 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+wheel: 185 elements, 73 texts; settings 11560
+CONTROL box.control 0.1: rosette_known_text
+registered 2026-10-26T19:25:55Z before any measurement; rule sha256 4ed736511e6559321c6db211902912a75667b9e6cbfa27204767a777bbe0572b
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "e9f9ae3c8a96e1a996bccb95f6eb47f88341ed4baf76486bdf8b6f13c51abab7",
+ "name": "rosette_known_text",
+ "plant": null,
+ "rule": {
+  "changes": "After the first run (registered machine: the best setting writes 67 labels, the nulls 67 and 81; every\n          setting writes 4+; ddss{sh}x feasible at all 340 (sigma, step) from 66 000 plaintexts each): the test\n          has no power under that machine. Two tighter machines added as post hoc rows, not in the verdict:\n          tolerance 0; tolerance 0 with the row element alone for a sign the row carries (marks only for what\n          the row lacks: s, sh, a-family, items). The fix of the projection (it read the feasible set from the\n          short labels, 0 instead of 340), the clock lines and the count (a label with a short and a long\n          segmentation had its exhaustive 1-2 letter \"candidates\" counted as hits on both sides) are code fixes.",
+  "checks": [],
+  "holds": "excess > 0",
+  "power": null,
+  "prediction": "the maximum over 11 560 settings is a few labels (3 to 6) for the map and\n          the same for both nulls: excess around 0; ddss{sh}x feasible at a few dozen (sigma, step) like any\n          doubled label. If the map stands 3+ labels above both nulls under one setting, that setting is the\n          lead and the left column of f85v is read under it next.",
+  "show": [
+   "labels hit",
+   "null a max",
+   "null b max",
+   "excess",
+   "group max",
+   "feasible",
+   "feasible null"
+  ]
+ },
+ "script": "rosette_known_text.py",
+ "script sha256": "be1e52b0991c6b30416feedcd0736205380454e6ee26e5025faded5d8821951a",
+ "seed": 2612
+}
+END REGISTRATION
+prediction (written before the run):
+  the maximum over 11 560 settings is a few labels (3 to 6) for the map and
+            the same for both nulls: excess around 0; ddss{sh}x feasible at a few dozen (sigma, step) like any
+            doubled label. If the map stands 3+ labels above both nulls under one setting, that setting is the
+            lead and the left column of f85v is read under it next.
+changes of the tool after an earlier look (known before this run):
+  After the first run (registered machine: the best setting writes 67 labels, the nulls 67 and 81; every
+            setting writes 4+; ddss{sh}x feasible at all 340 (sigma, step) from 66 000 plaintexts each): the test
+            has no power under that machine. Two tighter machines added as post hoc rows, not in the verdict:
+            tolerance 0; tolerance 0 with the row element alone for a sign the row carries (marks only for what
+            the row lacks: s, sh, a-family, items). The fix of the projection (it read the feasible set from the
+            short labels, 0 instead of 340), the clock lines and the count (a label with a short and a long
+            segmentation had its exhaustive 1-2 letter "candidates" counted as hits on both sides) are code fixes.
+map labels 160, the wheel cuts 142 (out: ?ais adairy adashgasain ain cfair chdain dairdy docfhhy ofain olz opain opairar opchdain opokchosody otedain qokal sairojam soiindy)
+candidates 67 (66 distinct folded); Latin null words 57795; other pages' labels 1042, cut 925
+
+
+######## machine: registered: tolerance 1, every element
+
+== step 0: feasibility of ddssshx (fRos.14, RemoteFox's reading ddss{sh}x; units d d s s sh x; segmentations 1)
+  ddssshx: feasible at 340 of 340 (sigma, step); plaintexts per feasible setting median 66135, max 118800
+  other pages' labels of the shape AABBCD: none
+  other pages' labels of 6 units (206, 12 measured): feasible settings median 340, min 340, max 340: opysam=340 skeeal=340 okeody=340 ykecho=340 araydy=340 otoeeo=340 cholar=340 dalkar=340 oteoly=340 okeeol=340 okolar=340 okaiin=340
+  feasible (sigma, step) of ddssshx: 0/none, 0/+1, 0/-1, 0/+quarter, 0/-quarter, 1/none, 1/+1, 1/-1, 1/+quarter, 1/-quarter, 2/none, 2/+1, 2/-1, 2/+quarter, 2/-quarter, 3/none, 3/+1, 3/-1, 3/+quarter, 3/-quarter, 4/none, 4/+1, 4/-1, 4/+quarter, 4/-quarter, 5/none, 5/+1, 5/-1, 5/+quarter, 5/-quarter, 6/none, 6/+1, 6/-1, 6/+quarter, 6/-quarter, 7/none, 7/+1, 7/-1, 7/+quarter, 7/-quarter, 8/none, 8/+1, 8/-1, 8/+quarter, 8/-quarter, 9/none, 9/+1, 9/-1, 9/+quarter, 9/-quarter, 10/none, 10/+1, 10/-1, 10/+quarter, 10/-quarter, 11/none, 11/+1, 11/-1, 11/+quarter, 11/-quarter ...
+  e.g. sigma 0 step none, alphabet origin a cw: 200+ plaintexts, first aaaaba aaaabb aaaabc aaaabd aaaabf aaaabm aaaabn aaaabo aaaaca aaaacb aaaacc aaaacd
+
+==== registered: tolerance 1, every element, mode same: one setting for the whole map
+
+fRos same (registered: tolerance 1, every element): labels hit 61, null a max 62, null b max 68, excess -7, group max 16, group 5, null group max 19, near 606769, feasible 61, feasible null 68
+
+== map x candidates: best setting sigma 59 step -1 origin l dir cw writes 61 labels; settings writing 2+: 11560, 3+: 11560, 4+: 11559
+  group 2:
+    ofardy (fRos.16) <- ignis: o<-row 309° place 1=i; f<-ring 1 39° place 16=g; ar<-ring 4 90° place 4=n; d<-ring 1 355° place 1=i; y<-ring 3 98° place 7=s
+    ofardy (fRos.16) <- domus: o<-ring 1 282° place 13=d; f<-ring 4 17° place 5=o; ar<-ring 4 90° place 3=m; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    ofardy (fRos.16) <- turris: o<-ring 1 252° place 8=t; f<-row 350° place 9=u; a<-ring 1 159° place 6=r; r<-ring 1 163° place 6=r; d<-ring 1 355° place 1=i; y<-ring 3 98° place 7=s
+    otedal (fRos.48) <- luna: o<-ring 4 99° place 2=l; t<-ring 4 122° place 9=u; e<-ring 4 10° place 4=n; dal<-ring 1 179° place 10=a
+    otedal (fRos.48) <- mare: o<-ring 4 99° place 3=m; t<-ring 4 122° place 10=a; e<-ring 4 10° place 6=r; dal<-ring 3 227° place 14=e
+    otchdy (fRos.50) <- turris: o<-ring 1 252° place 8=t; t<-ring 4 122° place 9=u; e<-ring 4 10° place 6=r; e<-ring 4 10° place 6=r; d<-ring 1 355° place 1=i; y<-ring 3 98° place 7=s
+    okchy (fRos.51) <- terra: o<-ring 1 252° place 8=t; k<-ring 1 286° place 14=e; e<-ring 4 10° place 6=r; e<-ring 4 10° place 6=r; y<-ring 4 113° place 10=a
+    odee?y (fRos.54) <- terra: o<-ring 1 252° place 8=t; d<-ring 4 146° place 14=e; e<-ring 4 10° place 6=r; e<-ring 4 10° place 6=r; y<-ring 4 113° place 10=a
+    okody (fRos.55) <- murus: o<-ring 4 99° place 3=m; k<-ring 3 126° place 9=u; o<-ring 4 99° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+  group 3:
+    otch (fRos.57) <- mars: o<-ring 4 99° place 3=m; t<-ring 4 122° place 10=a; e<-ring 4 10° place 6=r; e<-ring 4 10° place 7=s
+    osy (fRos.58) <- via: o<-ring 1 252° place 9=u; s<-ring 4 282° place 1=i; y<-ring 4 32° place 10=a
+    odl (fRos.59) <- via: o<-ring 1 252° place 9=u; d<-ring 1 355° place 1=i; l<-ring 1 256° place 10=a
+    opchdy (fRos.96) <- turris: o<-ring 1 252° place 8=t; p<-row 175° place 9=u; e<-ring 4 10° place 6=r; e<-ring 4 10° place 6=r; d<-ring 1 355° place 1=i; y<-ring 3 98° place 7=s
+    oda (fRos.98) <- aer: o<-ring 1 252° place 10=a; d<-ring 4 146° place 14=e; a<-ring 1 159° place 6=r
+    oda (fRos.98) <- ver: o<-ring 1 252° place 9=u; d<-ring 4 146° place 14=e; a<-ring 1 159° place 6=r
+    ofchdar (fRos.99) <- turris: o<-ring 1 252° place 8=t; f<-row 350° place 9=u; e<-ring 4 10° place 6=r; e<-ring 4 10° place 6=r; d<-ring 1 355° place 1=i; ar<-ring 4 90° place 7=s
+    okedy (fRos.104) <- eurus: o<-ring 1 282° place 14=e; k<-ring 3 126° place 9=u; e<-ring 4 10° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    okedy (fRos.104) <- terra: o<-ring 1 252° place 8=t; k<-ring 1 286° place 14=e; e<-ring 4 10° place 6=r; d<-ring 3 3° place 6=r; y<-ring 4 113° place 10=a
+    okedy (fRos.104) <- venus: o<-ring 1 252° place 9=u; k<-ring 1 286° place 14=e; e<-ring 4 10° place 4=n; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    okedy (fRos.104) <- murus: o<-ring 4 99° place 3=m; k<-ring 3 126° place 9=u; e<-ring 4 10° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    otedy (fRos.107) <- eurus: o<-ring 1 282° place 14=e; t<-ring 4 122° place 9=u; e<-ring 4 10° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    otedy (fRos.107) <- murus: o<-ring 4 99° place 3=m; t<-ring 4 122° place 9=u; e<-ring 4 10° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    otchdy (fRos.108) <- turris: o<-ring 1 252° place 8=t; t<-ring 4 122° place 9=u; e<-ring 4 10° place 6=r; e<-ring 4 10° place 6=r; d<-ring 1 355° place 1=i; y<-ring 3 98° place 7=s
+  group 4:
+    daldal (fRos.18) <- sole: d<-ring 1 249° place 7=s; a<-ring 1 159° place 5=o; l<-row 314° place 2=l; dal<-ring 3 227° place 14=e
+    daiiny (fRos.22) <- via: d<-ring 1 249° place 9=u; aiin<-ring 3 260° place 1=i; y<-ring 4 32° place 10=a
+    okedy (fRos.24) <- eurus: o<-ring 1 282° place 14=e; k<-ring 3 126° place 9=u; e<-ring 4 10° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    okedy (fRos.24) <- terra: o<-ring 1 252° place 8=t; k<-ring 1 286° place 14=e; e<-ring 4 10° place 6=r; d<-ring 3 3° place 6=r; y<-ring 4 113° place 10=a
+    okedy (fRos.24) <- venus: o<-ring 1 252° place 9=u; k<-ring 1 286° place 14=e; e<-ring 4 10° place 4=n; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    okedy (fRos.24) <- murus: o<-ring 4 99° place 3=m; k<-ring 3 126° place 9=u; e<-ring 4 10° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    okary (fRos.25) <- luna: o<-ring 4 99° place 2=l; k<-ring 3 126° place 9=u; ar<-ring 4 90° place 4=n; y<-ring 4 32° place 10=a
+    okary (fRos.25) <- eurus: o<-ring 1 282° place 14=e; k<-ring 3 126° place 9=u; a<-ring 1 159° place 6=r; r<-ring 4 106° place 9=u; y<-ring 3 98° place 7=s
+    okary (fRos.25) <- terra: o<-ring 1 252° place 8=t; k<-ring 1 286° place 14=e; a<-ring 1 159° place 6=r; r<-ring 1 163° place 6=r; y<-ring 4 113° place 10=a
+    okary (fRos.25) <- murus: o<-ring 4 99° place 3=m; k<-ring 3 126° place 9=u; a<-ring 1 159° place 6=r; r<-ring 4 106° place 9=u; y<-ring 3 98° place 7=s
+    okory (fRos.30) <- murus: o<-ring 4 99° place 3=m; k<-ring 3 126° place 9=u; o<-ring 4 99° place 6=r; r<-ring 4 106° place 9=u; y<-ring 3 98° place 7=s
+  group 5:
+    oteedy (fRos.63) <- turris: o<-ring 1 252° place 8=t; t<-ring 4 122° place 9=u; e<-ring 4 10° place 6=r; e<-ring 4 10° place 6=r; d<-ring 1 355° place 1=i; y<-ring 3 98° place 7=s
+    shdy (fRos.66) <- ver: sh<-ring 3 201° place 9=u; d<-ring 4 146° place 14=e; y<-ring 3 98° place 6=r
+    shdy (fRos.66) <- via: sh<-ring 3 201° place 9=u; d<-ring 1 355° place 1=i; y<-ring 4 32° place 10=a
+    daral (fRos.69) <- torre: d<-ring 1 249° place 8=t; a<-ring 1 159° place 5=o; r<-ring 1 163° place 6=r; a<-ring 1 159° place 6=r; l<-ring 4 315° place 14=e
+    oedy (fRos.70) <- mons: o<-ring 4 99° place 3=m; e<-ring 4 10° place 5=o; d<-ring 3 3° place 4=n; y<-ring 3 98° place 7=s
+    oedy (fRos.70) <- pons: o<-ring 1 282° place 15=f; e<-ring 4 10° place 5=o; d<-ring 3 3° place 4=n; y<-ring 3 98° place 7=s
+    oedy (fRos.70) <- fons: o<-ring 1 282° place 15=f; e<-ring 4 10° place 5=o; d<-ring 3 3° place 4=n; y<-ring 3 98° place 7=s
+    soshxor (fRos.71) <- caurus: s<-ring 1 98° place 12=c; o<-ring 1 252° place 10=a; sh<-ring 3 201° place 9=u; x<-row 336° place 6=r; o<-ring 1 252° place 9=u; r<-ring 1 163° place 7=s
+    arar (fRos.71) <- sol: a<-ring 1 159° place 7=s; r<-ring 1 163° place 5=o; ar<-ring 4 90° place 2=l
+    otedy (fRos.72) <- eurus: o<-ring 1 282° place 14=e; t<-ring 4 122° place 9=u; e<-ring 4 10° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    otedy (fRos.72) <- murus: o<-ring 4 99° place 3=m; t<-ring 4 122° place 9=u; e<-ring 4 10° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    ols (fRos.75) <- via: o<-ring 1 252° place 9=u; l<-ring 4 286° place 1=i; s<-ring 1 98° place 10=a
+    ddary (fRos.83) <- via: d<-ring 1 249° place 9=u; dar<-ring 4 166° place 1=i; y<-ring 4 32° place 10=a
+    otody (fRos.84) <- murus: o<-ring 4 99° place 3=m; t<-ring 4 122° place 9=u; o<-ring 4 99° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    rody (fRos.86) <- pons: r<-ring 1 199° place 15=f; o<-ring 4 99° place 5=o; d<-ring 3 3° place 4=n; y<-ring 3 98° place 7=s
+    rody (fRos.86) <- fons: r<-ring 1 199° place 15=f; o<-ring 4 99° place 5=o; d<-ring 3 3° place 4=n; y<-ring 3 98° place 7=s
+  group 6:
+    shed (fRos.121) <- sol: sh<-ring 3 201° place 7=s; e<-ring 4 10° place 5=o; d<-ring 4 355° place 2=l
+    okchdy (fRos.125) <- turris: o<-ring 1 252° place 8=t; k<-ring 3 126° place 9=u; e<-ring 4 10° place 6=r; e<-ring 4 10° place 6=r; d<-ring 1 355° place 1=i; y<-ring 3 98° place 7=s
+    ykedy (fRos.126) <- murus: y<-ring 3 98° place 3=m; k<-ring 3 126° place 9=u; e<-ring 4 10° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    oteedy (fRos.127) <- turris: o<-ring 1 252° place 8=t; t<-ring 4 122° place 9=u; e<-ring 4 10° place 6=r; e<-ring 4 10° place 6=r; d<-ring 1 355° place 1=i; y<-ring 3 98° place 7=s
+    otedy (fRos.130) <- eurus: o<-ring 1 282° place 14=e; t<-ring 4 122° place 9=u; e<-ring 4 10° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    otedy (fRos.130) <- murus: o<-ring 4 99° place 3=m; t<-ring 4 122° place 9=u; e<-ring 4 10° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    okar (fRos.131) <- mars: o<-ring 4 99° place 3=m; k<-ring 3 126° place 10=a; a<-ring 1 159° place 6=r; r<-ring 1 163° place 7=s
+    okar (fRos.131) <- mare: o<-ring 4 99° place 3=m; k<-ring 3 126° place 10=a; a<-ring 1 159° place 6=r; r<-ring 1 199° place 14=e
+  group 7:
+    okody (fRos.34) <- murus: o<-ring 4 99° place 3=m; k<-ring 3 126° place 9=u; o<-ring 4 99° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    daly (fRos.37) <- urbs: d<-ring 1 249° place 9=u; a<-ring 1 159° place 6=r; l<-ring 1 10° place 11=b; y<-ring 3 98° place 7=s
+    okas (fRos.38) <- mare: o<-ring 4 99° place 3=m; k<-ring 3 126° place 10=a; a<-ring 1 159° place 6=r; s<-ring 4 137° place 14=e
+    osal (fRos.41) <- mare: o<-ring 4 99° place 3=m; s<-ring 1 98° place 10=a; a<-ring 1 159° place 6=r; l<-ring 4 315° place 14=e
+    okor (fRos.43) <- mars: o<-ring 4 99° place 3=m; k<-ring 3 126° place 10=a; o<-ring 4 99° place 6=r; r<-ring 1 163° place 7=s
+    okor (fRos.43) <- mare: o<-ring 4 99° place 3=m; k<-ring 3 126° place 10=a; o<-ring 4 99° place 6=r; r<-ring 1 199° place 14=e
+    otchdy (fRos.45) <- turris: o<-ring 1 252° place 8=t; t<-ring 4 122° place 9=u; e<-ring 4 10° place 6=r; e<-ring 4 10° place 6=r; d<-ring 1 355° place 1=i; y<-ring 3 98° place 7=s
+  group 8:
+    ofary (fRos.88) <- luna: o<-ring 4 99° place 2=l; f<-row 350° place 9=u; ar<-ring 4 90° place 4=n; y<-ring 4 32° place 10=a
+    ofary (fRos.88) <- mons: o<-ring 4 99° place 3=m; f<-ring 4 17° place 5=o; ar<-ring 4 90° place 4=n; y<-ring 3 98° place 7=s
+    ofary (fRos.88) <- pons: o<-ring 1 282° place 15=f; f<-ring 4 17° place 5=o; ar<-ring 4 90° place 4=n; y<-ring 3 98° place 7=s
+    ofary (fRos.88) <- fons: o<-ring 1 282° place 15=f; f<-ring 4 17° place 5=o; ar<-ring 4 90° place 4=n; y<-ring 3 98° place 7=s
+    ofary (fRos.88) <- eurus: o<-ring 1 282° place 14=e; f<-row 350° place 9=u; a<-ring 1 159° place 6=r; r<-ring 4 106° place 9=u; y<-ring 3 98° place 7=s
+    ofary (fRos.88) <- porta: o<-ring 1 282° place 15=f; f<-ring 4 17° place 5=o; a<-ring 1 159° place 6=r; r<-ring 4 106° place 8=t; y<-ring 4 113° place 10=a
+    ofary (fRos.88) <- murus: o<-ring 4 99° place 3=m; f<-row 350° place 9=u; a<-ring 1 159° place 6=r; r<-ring 4 106° place 9=u; y<-ring 3 98° place 7=s
+    okady (fRos.89) <- eurus: o<-ring 1 282° place 14=e; k<-ring 3 126° place 9=u; a<-ring 1 159° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    okady (fRos.89) <- terra: o<-ring 1 252° place 8=t; k<-ring 1 286° place 14=e; a<-ring 1 159° place 6=r; d<-ring 3 3° place 6=r; y<-ring 4 113° place 10=a
+    okady (fRos.89) <- murus: o<-ring 4 99° place 3=m; k<-ring 3 126° place 9=u; a<-ring 1 159° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    okchdy (fRos.90) <- turris: o<-ring 1 252° place 8=t; k<-ring 3 126° place 9=u; e<-ring 4 10° place 6=r; e<-ring 4 10° place 6=r; d<-ring 1 355° place 1=i; y<-ring 3 98° place 7=s
+    kary (fRos.90) <- via: k<-ring 3 126° place 9=u; ar<-ring 1 340° place 1=i; y<-ring 4 32° place 10=a
+    kary (fRos.90) <- pons: k<-ring 1 286° place 15=f; a<-ring 1 159° place 5=o; r<-row 325° place 4=n; y<-ring 3 98° place 7=s
+    kary (fRos.90) <- fons: k<-ring 1 286° place 15=f; a<-ring 1 159° place 5=o; r<-row 325° place 4=n; y<-ring 3 98° place 7=s
+  group 9:
+    darchdy (fRos.93) <- porta: dar<-ring 4 166° place 15=f; e<-ring 4 10° place 5=o; e<-ring 4 10° place 6=r; d<-ring 1 249° place 8=t; y<-ring 4 113° place 10=a
+    o?alda (fRos.134) <- notus: o<-ring 4 99° place 4=n; a<-ring 1 159° place 5=o; l<-ring 1 256° place 8=t; d<-ring 1 249° place 9=u; a<-ring 1 159° place 7=s
+  group ?:
+    olal (fRos.8) <- mare: ?
+    dchor (fRos.9) <- corus: d<-ring 4 146° place 12=c; e<-ring 4 10° place 5=o; e<-ring 4 10° place 6=r; o<-ring 1 252° place 9=u; r<-ring 1 163° place 7=s
+    dchor (fRos.9) <- torre: d<-ring 1 249° place 8=t; e<-ring 4 10° place 5=o; e<-ring 4 10° place 6=r; o<-ring 4 99° place 6=r; r<-ring 1 199° place 14=e
+    orary (fRos.9) <- mons: o<-ring 4 99° place 3=m; r<-ring 1 163° place 5=o; ar<-ring 4 90° place 4=n; y<-ring 3 98° place 7=s
+    orary (fRos.9) <- pons: o<-ring 1 282° place 15=f; r<-ring 1 163° place 5=o; ar<-ring 4 90° place 4=n; y<-ring 3 98° place 7=s
+    orary (fRos.9) <- fons: o<-ring 1 282° place 15=f; r<-ring 1 163° place 5=o; ar<-ring 4 90° place 4=n; y<-ring 3 98° place 7=s
+    orary (fRos.9) <- porta: ?
+    otody (fRos.109) <- murus: o<-ring 4 99° place 3=m; t<-ring 4 122° place 9=u; o<-ring 4 99° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    otedy (fRos.111) <- eurus: o<-ring 1 282° place 14=e; t<-ring 4 122° place 9=u; e<-ring 4 10° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    otedy (fRos.111) <- murus: o<-ring 4 99° place 3=m; t<-ring 4 122° place 9=u; e<-ring 4 10° place 6=r; d<-ring 1 249° place 9=u; y<-ring 3 98° place 7=s
+    oky (fRos.147) <- aer: o<-ring 1 252° place 10=a; k<-ring 1 286° place 14=e; y<-ring 3 98° place 6=r
+    oky (fRos.147) <- ver: o<-ring 1 252° place 9=u; k<-ring 1 286° place 14=e; y<-ring 3 98° place 6=r
+    ardas (fRos.150) <- ostro: a<-ring 1 159° place 5=o; r<-ring 1 163° place 7=s; d<-ring 1 249° place 8=t; a<-ring 1 159° place 6=r; s<-ring 3 92° place 5=o
+    chdy (fRos.151) <- mons: e<-ring 4 10° place 3=m; e<-ring 4 10° place 5=o; d<-ring 3 3° place 4=n; y<-ring 3 98° place 7=s
+    opchdy (fRos.156) <- turris: o<-ring 1 252° place 8=t; p<-row 175° place 9=u; e<-ring 4 10° place 6=r; e<-ring 4 10° place 6=r; d<-ring 1 355° place 1=i; y<-ring 3 98° place 7=s
+    opchsy (fRos.159) <- turris: o<-ring 1 252° place 8=t; p<-row 175° place 9=u; e<-ring 4 10° place 6=r; e<-ring 4 10° place 6=r; s<-ring 4 282° place 1=i; y<-ring 3 98° place 7=s
+  group I:
+    dor (fRos.146) <- ver: d<-ring 1 249° place 9=u; o<-ring 1 282° place 14=e; r<-ring 1 163° place 6=r
+  group II:
+    otol (fRos.149) <- luna: o<-ring 4 99° place 2=l; t<-ring 4 122° place 9=u; o<-ring 4 99° place 4=n; l<-ring 1 256° place 10=a
+    otol (fRos.149) <- mare: o<-ring 4 99° place 3=m; t<-ring 4 122° place 10=a; o<-ring 4 99° place 6=r; l<-ring 4 315° place 14=e
+  bodies of 1 or 2 pieces (every letter and pair) under this setting, by group:
+    group 2: daldar=ag,ah,ai,bg,bh,bi,cg,ch,ci,dg,dh,di,ug,uh,ui  opaiin=s,t,u  o=a,d,e,f,g,h,i,l,m,n,r,s,t,u  okchy=d,e,f
+    group 3: d=b,c,d,g,h,i,l,m,s,t,u  dy=ba,bb,bc,bd,be,bf,bm,bn,bo,br,bs,bt,bu,ca,cb,cc,cd,ce,cf,cm,cn,co,cr,cs,ct,cu,da,db,dc,dd,de,df,dm,dn,do,dr,ds,dt,du,ga,gb,gc,gd,ge,gf,gm,gn,go,gr,gs,gt,gu,ha,hb,hc,hd,he,hf,hm,hn,ho,hr,hs,ht,hu,ia,ib,ic,id,ie,if,im,in,io,ir,is,it,iu,la,lb,lc,ld,le,lf,lm,ln,lo,lr,ls,lt,lu,ma,mb,mc,md,me,mf,mm,mn,mo,mr,ms,mt,mu,sa,sb,sc,sd,se,sf,sm,sn,so,sr,ss,st,su,ta,tb,tc,td,te,tf,tm,tn,to,tr,ts,tt,tu,ua,ub,uc,ud,ue,uf,um,un,uo,ur,us,ut,uu
+    group 4: daldal=aa,ab,au,ba,bb,bc,bd,be,bu,cc,cd,ce,dc,dd,de,ua,ub,uu  daiiny=fa,fb,fc,fd,fe,ff,fm,fn,fo,fr,fs,ft,fu,ga,gb,gc,gd,ge,gf,gm,gn,go,gr,gs,gt,gu,ha,hb,hc,hd,he,hf,hm,hn,ho,hr,hs,ht,hu,ia,ib,ic,id,ie,if,im,in,io,ir,is,it,iu
+    group 5: odal=aa,ab,ac,ad,ae,au,da,db,dc,dd,de,du,ea,eb,ec,ed,ee,eu,fa,fb,fc,fd,fe,fu,ga,gb,gc,gd,ge,gu,ha,hb,hc,hd,he,hu,ia,ib,ic,id,ie,iu,la,lb,lc,ld,le,lu,ma,mb,mc,md,me,mu,na,nb,nc,nd,ne,nu,ra,rb,rc,rd,re,ru,sa,sb,sc,sd,se,su,ta,tb,tc,td,te,tu,ua,ub,uc,ud,ue,uu  arar=gg,gh,gi,hg,hh,hi,hl,hm,ig,ih,ii,il,im,li,ll,lm  ary=ga,gb,gc,gd,ge,gf,gm,gn,go,gr,gs,gt,gu,ha,hb,hc,hd,he,hf,hm,hn,ho,hr,hs,ht,hu,ia,ib,ic,id,ie,if,im,in,io,ir,is,it,iu,la,lb,lc,ld,le,lf,lm,ln,lo,lr,ls,lt,lu
+    group 7: daly=aa,ab,ac,ad,ae,af,am,an,ao,ar,as,at,au,ba,bb,bc,bd,be,bf,bm,bn,bo,br,bs,bt,bu,ca,cb,cc,cd,ce,cf,cm,cn,co,cr,cs,ct,cu,da,db,dc,dd,de,df,dm,dn,do,dr,ds,dt,du,ua,ub,uc,ud,ue,uf,um,un,uo,ur,us,ut,uu
+    group ?: sy=aa,ab,ac,ad,ae,af,am,an,ao,ar,as,at,au,ba,bb,bc,bd,be,bf,bm,bn,bo,br,bs,bt,bu,ca,cb,cc,cd,ce,cf,cm,cn,co,cr,cs,ct,cu,ga,gb,gc,gd,ge,gf,gm,gn,go,gr,gs,gt,gu,ha,hb,hc,hd,he,hf,hm,hn,ho,hr,hs,ht,hu,ia,ib,ic,id,ie,if,im,in,io,ir,is,it,iu,la,lb,lc,ld,le,lf,lm,ln,lo,lr,ls,lt,lu,ma,mb,mc,md,me,mf,mm,mn,mo,mr,ms,mt,mu,oa,ob,oc,od,oe,of,om,on,oo,or,os,ot,ou,ra,rb,rc,rd,re,rf,rm,rn,ro,rr,rs,rt,ru,sa,sb,sc,sd,se,sf,sm,sn,so,sr,ss,st,su  l=a,b,c,d,e,g,h,i,l,o,r,s,t,u  o=a,d,e,f,g,h,i,l,m,n,r,s,t,u  dar=f,g,h,bg,bh,bi,bl,bm,cg,ch,ci,cl,cm,dg,dh,di,dl,dm,gg,gh,gi,gl,gm,hg,hh,hi,hl,hm,ig,ih,ii,il,im,lg,lh,li,ll,lm,mg,mh,mi,ml,mm,sg,sh,si,sl,sm,tg,th,ti,tl,tm,ug,uh,ui,ul,um  aiind=ed,ee,ef,eg,eh,ei,el,em,es,et,eu,fd,fe,ff,fg,fh,fi,fl,fm,fs,ft,fu,gd,ge,gf,gg,gh,gi,gl,gm,gs,gt,gu,hd,he,hf,hg,hh,hi,hl,hm,hs,ht,hu,id,ie,if,ig,ih,ii,il,im,is,it,iu
+
+  projection through ddss{sh}x (fRos.14): 340 feasible (sigma, step) of 340; best setting among them writes 61 labels (all settings 61)
+
+  beside (post hoc): the clock in the corner as the setting
+    hands as directions 9 and 99 degrees: sigma [1, 2, 3, 18, 19, 20]: best 56 labels (nulls max 63); quarter steps only 56 (nulls 54)
+    hands as positions 336 and 147 degrees: sigma [27, 28, 29, 63, 64, 65]: best 55 labels (nulls max 63); quarter steps only 55 (nulls 63)
+    any sigma, quarter steps only: best 57 labels (nulls max 68)
+
+== null a (best draw): map x random Latin words: best setting sigma 48 step +quarter origin r dir cw writes 62 labels; settings writing 2+: 11560, 3+: 11560, 4+: 11560
+  group 1:
+    orarol (fRos.17) <- uadas: o<-ring 1 282° place 13=u; r<-ring 1 199° place 14=a; ar<-ring 1 340° place 17=d; o<-ring 1 282° place 14=a; l<-ring 1 10° place 11=s
+    orarol (fRos.17) <- actum: o<-ring 1 282° place 14=a; r<-ring 4 323° place 16=c; ar<-ring 4 90° place 12=t; o<-ring 1 282° place 13=u; l<-ring 4 62° place 7=m
+    orarol (fRos.17) <- disce: o<-ring 1 352° place 17=d; r<-ring 1 163° place 5=i; ar<-ring 4 90° place 11=s; o<-ring 1 352° place 16=c; l<-ring 4 38° place 1=e
+  group 2:
+    daldar (fRos.15) <- zas: dal<-ring 1 179° place 11=s; d<-ring 3 3° place 14=a; ar<-ring 4 90° place 11=s
+    daldar (fRos.15) <- celi: dal<-ring 3 227° place 16=c; d<-ring 1 355° place 1=e; a<-ring 1 159° place 6=l; r<-ring 1 163° place 5=i
+    daldar (fRos.15) <- disce: d<-ring 1 355° place 17=d; a<-ring 1 159° place 5=i; l<-ring 1 10° place 11=s; d<-ring 1 355° place 16=c; ar<-ring 1 340° place 1=e
+    ofardy (fRos.16) <- uadas: o<-ring 1 282° place 13=u; f<-ring 4 17° place 14=a; ar<-ring 1 340° place 17=d; d<-ring 3 3° place 14=a; y<-ring 1 101° place 11=s
+    okchy (fRos.51) <- uadas: o<-ring 1 282° place 13=u; k<-ring 1 286° place 14=a; e<-ring 4 10° place 17=d; e<-ring 4 10° place 14=a; y<-ring 1 101° place 11=s
+    okchy (fRos.51) <- decus: ?
+    odee?y (fRos.54) <- uadas: o<-ring 1 282° place 13=u; d<-ring 3 3° place 14=a; e<-ring 4 10° place 17=d; e<-ring 4 10° place 14=a; y<-ring 1 101° place 11=s
+    odee?y (fRos.54) <- decus: ?
+    okody (fRos.55) <- decus: o<-ring 1 352° place 17=d; k<-ring 3 126° place 1=e; o<-ring 1 352° place 16=c; d<-ring 3 3° place 13=u; y<-ring 1 101° place 11=s
+  group 3:
+    osy (fRos.58) <- aud: o<-ring 1 282° place 14=a; s<-ring 3 92° place 13=u; y<-ring 4 32° place 17=d
+    osy (fRos.58) <- zas: o<-ring 3 357° place 11=s; s<-ring 3 92° place 14=a; y<-ring 1 101° place 11=s
+    odl (fRos.59) <- aud: o<-ring 1 282° place 14=a; d<-ring 3 3° place 13=u; l<-ring 3 24° place 17=d
+    odl (fRos.59) <- zas: o<-ring 3 357° place 11=s; d<-ring 3 3° place 14=a; l<-ring 1 10° place 11=s
+    odl (fRos.59) <- cui: o<-ring 1 352° place 16=c; d<-ring 3 3° place 13=u; l<-ring 4 315° place 5=i
+    oteey (fRos.61) <- decus: ?
+    oda (fRos.98) <- cui: o<-ring 1 352° place 16=c; d<-ring 3 3° place 13=u; a<-ring 1 159° place 5=i
+    ofchdar (fRos.99) <- uadas: o<-ring 1 282° place 13=u; f<-ring 4 17° place 14=a; e<-ring 4 10° place 17=d; e<-ring 4 10° place 14=a; dar<-ring 4 166° place 11=s
+    otedaiin (fRos.103) <- decus: o<-ring 1 352° place 17=d; t<-ring 4 122° place 1=e; e<-row 35° place 16=c; d<-ring 3 3° place 13=u; aiin<-ring 3 260° place 11=s
+    okedy (fRos.104) <- uadas: o<-ring 1 282° place 13=u; k<-ring 1 286° place 14=a; e<-ring 4 10° place 17=d; d<-ring 3 3° place 14=a; y<-ring 1 101° place 11=s
+    okedy (fRos.104) <- decus: o<-ring 1 352° place 17=d; k<-ring 3 126° place 1=e; e<-row 35° place 16=c; d<-ring 3 3° place 13=u; y<-ring 1 101° place 11=s
+    otedy (fRos.107) <- decus: o<-ring 1 352° place 17=d; t<-ring 4 122° place 1=e; e<-row 35° place 16=c; d<-ring 3 3° place 13=u; y<-ring 1 101° place 11=s
+  group 4:
+    daldal (fRos.18) <- viuo: d<-ring 3 3° place 13=u; a<-ring 1 159° place 5=i; l<-ring 1 10° place 13=u; dal<-ring 1 179° place 9=o
+    daldal (fRos.18) <- celi: dal<-ring 3 227° place 16=c; d<-ring 1 355° place 1=e; a<-ring 1 159° place 6=l; l<-ring 4 315° place 5=i
+    daraldy (fRos.19) <- uiles: dar<-ring 4 166° place 13=u; a<-ring 1 159° place 5=i; l<-ring 4 315° place 6=l; d<-ring 1 355° place 1=e; y<-ring 1 101° place 11=s
+    oko (fRos.21) <- spa: o<-ring 3 357° place 11=s; k<-ring 3 126° place 2=f; o<-ring 3 357° place 14=a
+    daiiny (fRos.22) <- aud: d<-ring 3 3° place 14=a; aiin<-ring 3 260° place 13=u; y<-ring 4 32° place 17=d
+    okedy (fRos.24) <- uadas: o<-ring 1 282° place 13=u; k<-ring 1 286° place 14=a; e<-ring 4 10° place 17=d; d<-ring 3 3° place 14=a; y<-ring 1 101° place 11=s
+    okedy (fRos.24) <- decus: o<-ring 1 352° place 17=d; k<-ring 3 126° place 1=e; e<-row 35° place 16=c; d<-ring 3 3° place 13=u; y<-ring 1 101° place 11=s
+    okary (fRos.25) <- cece: o<-ring 1 352° place 16=c; k<-ring 3 126° place 1=e; ar<-ring 1 340° place 16=c; y<-ring 4 113° place 1=e
+    okary (fRos.25) <- eaet: o<-row 309° place 1=e; k<-ring 1 286° place 14=a; ar<-ring 1 340° place 1=e; y<-ring 1 101° place 12=t
+    okary (fRos.25) <- uiles: o<-ring 1 282° place 13=u; k<-ring 4 47° place 5=i; a<-ring 1 159° place 6=l; r<-ring 4 106° place 1=e; y<-ring 1 101° place 11=s
+    dxar (fRos.29) <- zas: d<-ring 4 355° place 11=s; x<-ring 4 275° place 14=a; ar<-ring 4 90° place 11=s
+    okory (fRos.30) <- decus: o<-ring 1 352° place 17=d; k<-ring 3 126° place 1=e; o<-ring 1 352° place 16=c; r<-ring 1 199° place 13=u; y<-ring 1 101° place 11=s
+  group 5:
+    odal (fRos.65) <- celi: o<-ring 1 352° place 16=c; d<-ring 1 355° place 1=e; a<-ring 1 159° place 6=l; l<-ring 4 315° place 5=i
+    daral (fRos.69) <- celi: d<-ring 1 355° place 16=c; ar<-ring 1 340° place 1=e; a<-ring 1 159° place 6=l; l<-ring 4 315° place 5=i
+    daral (fRos.69) <- ollis: d<-ring 1 249° place 9=o; a<-ring 1 159° place 6=l; r<-ring 1 163° place 6=l; a<-ring 1 159° place 5=i; l<-ring 1 10° place 11=s
+    oedy (fRos.70) <- eaet: o<-row 309° place 1=e; e<-ring 4 10° place 14=a; d<-ring 1 355° place 1=e; y<-ring 1 101° place 12=t
+    otedy (fRos.72) <- decus: o<-ring 1 352° place 17=d; t<-ring 4 122° place 1=e; e<-row 35° place 16=c; d<-ring 3 3° place 13=u; y<-ring 1 101° place 11=s
+    ols (fRos.75) <- spa: o<-ring 3 357° place 11=s; l<-row 314° place 2=f; s<-ring 3 92° place 14=a
+    ols (fRos.75) <- aud: o<-ring 1 282° place 14=a; l<-ring 1 10° place 13=u; s<-ring 4 24° place 17=d
+    ols (fRos.75) <- cui: o<-ring 1 352° place 16=c; l<-ring 1 10° place 13=u; s<-ring 4 137° place 5=i
+    ofdaj (fRos.82) <- aquis: ?
+    ddary (fRos.83) <- cece: d<-ring 1 355° place 16=c; d<-ring 1 355° place 1=e; ar<-ring 1 340° place 16=c; y<-ring 4 113° place 1=e
+    ddary (fRos.83) <- ollis: ?
+    otody (fRos.84) <- decus: o<-ring 1 352° place 17=d; t<-ring 4 122° place 1=e; o<-ring 1 352° place 16=c; d<-ring 3 3° place 13=u; y<-ring 1 101° place 11=s
+    rody (fRos.86) <- lane: r<-ring 1 163° place 6=l; o<-ring 1 282° place 14=a; d<-ring 1 249° place 8=n; y<-ring 4 113° place 1=e
+    rody (fRos.86) <- cece: r<-ring 4 106° place 16=c; o<-row 309° place 1=e; d<-ring 1 355° place 16=c; y<-ring 4 113° place 1=e
+    rody (fRos.86) <- ibis: r<-ring 1 163° place 5=i; o<-ring 1 282° place 15=b; d<-ring 4 146° place 5=i; y<-ring 1 101° place 11=s
+  group 6:
+    otdar (fRos.121) <- cece: o<-ring 1 352° place 16=c; t<-ring 4 122° place 1=e; d<-ring 1 355° place 16=c; ar<-ring 1 340° place 1=e
+    shed (fRos.121) <- cui: sh<-ring 3 201° place 16=c; e<-ring 4 10° place 13=u; d<-ring 4 146° place 5=i
+    ofaraiin (fRos.123) <- eaet: o<-row 309° place 1=e; f<-ring 4 17° place 14=a; ar<-ring 1 340° place 1=e; aiin<-ring 3 260° place 12=t
+    okchdy (fRos.125) <- siccos: o<-ring 3 357° place 11=s; k<-ring 4 47° place 5=i; e<-row 35° place 16=c; e<-row 35° place 16=c; d<-ring 1 249° place 9=o; y<-ring 1 101° place 11=s
+    ykedy (fRos.126) <- uadas: y<-ring 1 101° place 13=u; k<-ring 1 286° place 14=a; e<-ring 4 10° place 17=d; d<-ring 3 3° place 14=a; y<-ring 1 101° place 11=s
+    otosaiin (fRos.128) <- cece: o<-ring 1 352° place 16=c; t<-ring 4 122° place 1=e; o<-ring 1 352° place 16=c; saiin<-ring 1 302° place 1=e
+    otosaiin (fRos.128) <- decus: o<-ring 1 352° place 17=d; t<-ring 4 122° place 1=e; o<-ring 1 352° place 16=c; s<-ring 3 92° place 13=u; aiin<-ring 3 260° place 11=s
+    otedy (fRos.130) <- decus: o<-ring 1 352° place 17=d; t<-ring 4 122° place 1=e; e<-row 35° place 16=c; d<-ring 3 3° place 13=u; y<-ring 1 101° place 11=s
+    okar (fRos.131) <- aud: o<-ring 1 282° place 14=a; k<-ring 1 286° place 13=u; ar<-ring 1 340° place 17=d
+    okar (fRos.131) <- zas: o<-ring 3 357° place 11=s; k<-ring 1 286° place 14=a; ar<-ring 4 90° place 11=s
+    okar (fRos.131) <- celi: o<-ring 1 352° place 16=c; k<-ring 3 126° place 1=e; a<-ring 1 159° place 6=l; r<-ring 1 163° place 5=i
+  group 7:
+    o?olc?hy (fRos.33) <- turbat: o<-ring 3 357° place 12=t; o<-ring 3 357° place 13=u; l<-ring 1 256° place 10=r; e<-ring 4 10° place 15=b; e<-ring 4 10° place 14=a; y<-ring 1 101° place 12=t
+    okody (fRos.34) <- decus: o<-ring 1 352° place 17=d; k<-ring 3 126° place 1=e; o<-ring 1 352° place 16=c; d<-ring 3 3° place 13=u; y<-ring 1 101° place 11=s
+    osal (fRos.41) <- celi: o<-ring 1 352° place 16=c; s<-ring 4 282° place 1=e; a<-ring 1 159° place 6=l; l<-ring 4 315° place 5=i
+    okor (fRos.43) <- cece: o<-ring 1 352° place 16=c; k<-ring 3 126° place 1=e; o<-ring 1 352° place 16=c; r<-ring 4 106° place 1=e
+    okor (fRos.43) <- eaet: o<-row 309° place 1=e; k<-ring 1 286° place 14=a; o<-row 309° place 1=e; r<-row 10° place 12=t
+  group 8:
+    ofary (fRos.88) <- eaet: o<-row 309° place 1=e; f<-ring 4 17° place 14=a; ar<-ring 1 340° place 1=e; y<-ring 1 101° place 12=t
+    okady (fRos.89) <- uiles: o<-ring 1 282° place 13=u; k<-ring 4 47° place 5=i; a<-ring 1 159° place 6=l; d<-ring 1 355° place 1=e; y<-ring 1 101° place 11=s
+    okchdy (fRos.90) <- siccos: o<-ring 3 357° place 11=s; k<-ring 4 47° place 5=i; e<-row 35° place 16=c; e<-row 35° place 16=c; d<-ring 1 249° place 9=o; y<-ring 1 101° place 11=s
+    kary (fRos.90) <- aud: k<-ring 1 286° place 14=a; ar<-ring 4 90° place 13=u; y<-ring 4 32° place 17=d
+    oraiin (fRos.91) <- zas: o<-ring 3 357° place 11=s; r<-ring 1 199° place 14=a; aiin<-ring 3 260° place 11=s
+    eey (fRos.91) <- aud: e<-ring 4 10° place 14=a; e<-ring 4 10° place 13=u; y<-ring 4 32° place 17=d
+  group 9:
+    darchdy (fRos.93) <- uadas: dar<-ring 4 166° place 13=u; e<-ring 4 10° place 14=a; e<-ring 4 10° place 17=d; d<-ring 3 3° place 14=a; y<-ring 1 101° place 11=s
+    osaram (fRos.135) <- aquis: o<-ring 1 282° place 14=a; s<-ring 4 24° place 16=c; ar<-ring 4 90° place 13=u; a<-ring 1 159° place 5=i; m<-ring 1 13° place 11=s
+    oparodam (fRos.136) <- collesis: o<-ring 1 352° place 16=c; p<-row 175° place 9=o; a<-ring 1 159° place 6=l; r<-ring 1 163° place 6=l; o<-ring 1 352° place 1=e; d<-ring 4 355° place 11=s; a<-ring 1 159° place 5=i; m<-ring 1 13° place 11=s
+  group ?:
+    ych (fRos.4) <- aud: y<-ring 3 98° place 14=a; e<-ring 4 10° place 13=u; e<-ring 4 10° place 17=d
+    olal (fRos.8) <- celi: o<-ring 1 352° place 16=c; l<-ring 4 315° place 1=e; a<-ring 1 159° place 6=l; l<-ring 4 315° place 5=i
+    orary (fRos.9) <- cece: o<-ring 1 352° place 16=c; r<-ring 4 323° place 1=e; ar<-ring 1 340° place 16=c; y<-ring 4 113° place 1=e
+    orary (fRos.9) <- eaet: o<-row 309° place 1=e; r<-ring 1 199° place 14=a; ar<-ring 1 340° place 1=e; y<-ring 1 101° place 12=t
+    orary (fRos.9) <- ollis: o<-ring 1 252° place 9=o; r<-ring 1 163° place 6=l; a<-ring 1 159° place 6=l; r<-ring 1 163° place 5=i; y<-ring 1 101° place 11=s
+    otody (fRos.109) <- decus: o<-ring 1 352° place 17=d; t<-ring 4 122° place 1=e; o<-ring 1 352° place 16=c; d<-ring 3 3° place 13=u; y<-ring 1 101° place 11=s
+    otedy (fRos.111) <- decus: o<-ring 1 352° place 17=d; t<-ring 4 122° place 1=e; e<-row 35° place 16=c; d<-ring 3 3° place 13=u; y<-ring 1 101° place 11=s
+    oky (fRos.147) <- spa: o<-ring 3 357° place 11=s; k<-ring 3 126° place 2=f; y<-ring 3 98° place 14=a
+    oky (fRos.147) <- aud: o<-ring 1 282° place 14=a; k<-ring 1 286° place 13=u; y<-ring 4 32° place 17=d
+    oky (fRos.147) <- zas: o<-ring 3 357° place 11=s; k<-ring 1 286° place 14=a; y<-ring 1 101° place 11=s
+    ardas (fRos.150) <- mella: a<-ring 1 159° place 7=m; r<-ring 4 323° place 1=e; d<-ring 4 146° place 6=l; a<-ring 1 159° place 6=l; s<-ring 3 92° place 14=a
+    che?ky (fRos.160) <- uadas: e<-ring 4 10° place 13=u; e<-ring 4 10° place 14=a; e<-ring 4 10° place 17=d; k<-ring 1 286° place 14=a; y<-ring 1 101° place 11=s
+  group I:
+    dor (fRos.146) <- aud: d<-ring 3 3° place 14=a; o<-ring 1 282° place 13=u; r<-ring 4 70° place 17=d
+    dor (fRos.146) <- cui: d<-ring 1 355° place 16=c; o<-ring 1 282° place 13=u; r<-ring 1 163° place 5=i
+  group II:
+    otol (fRos.149) <- cece: o<-ring 1 352° place 16=c; t<-ring 4 122° place 1=e; o<-ring 1 352° place 16=c; l<-ring 3 24° place 1=e
+
+== null b (best draw): other pages' labels x candidates: best setting sigma 14 step -1 origin c dir cw writes 68 labels; settings writing 2+: 11560, 3+: 11560, 4+: 11558
+  group 1:
+    oteodar (f72v2.11) <- turris: ?
+    kal (f77v.1) <- aer: k<-ring 3 126° place 3=a; a<-ring 1 159° place 7=e; l<-ring 3 24° place 16=r
+    kal (f77v.1) <- ver: k<-ring 3 126° place 2=u; a<-ring 1 159° place 7=e; l<-ring 3 24° place 16=r
+  group 2:
+    soaiin (f67v2.19) <- sol: s<-ring 4 24° place 17=s; o<-ring 1 282° place 15=o; aiin<-ring 3 260° place 12=l
+    okeear (f82r.45) <- ostro: o<-ring 1 282° place 15=o; k<-ring 4 47° place 17=s; e<-ring 4 10° place 1=t; e<-ring 4 10° place 16=r; ar<-ring 4 90° place 15=o
+    okedal (f73r.16) <- mare: o<-ring 1 282° place 13=m; k<-ring 3 126° place 3=a; e<-row 35° place 16=r; dal<-ring 3 227° place 7=e
+    okedal (f73r.16) <- auster: o<-ring 4 301° place 3=a; k<-ring 3 126° place 2=u; e<-ring 4 10° place 17=s; d<-ring 1 355° place 1=t; a<-ring 1 159° place 7=e; l<-ring 3 24° place 16=r
+    cheary (f71r.9) <- ostro: e<-ring 4 10° place 15=o; e<-ring 4 10° place 17=s; e<-ring 4 10° place 1=t; ar<-ring 1 340° place 16=r; y<-row 30° place 15=o
+    ok?ody (f72v1.15) <- terra: ?
+    otolsar (f99v.19) <- turris: ?
+  group 3:
+    otol (f68r1.25) <- mars: ?
+    otol (f68r1.25) <- mare: ?
+    otear (f70v1.17) <- mars: o<-ring 1 282° place 13=m; t<-ring 4 122° place 3=a; e<-row 35° place 16=r; ar<-ring 1 340° place 17=s
+    doaro (f68r3.11) <- mons: ?
+    doaro (f68r3.11) <- mare: d<-ring 3 3° place 13=m; o<-ring 4 301° place 3=a; ar<-ring 1 340° place 16=r; o<-ring 4 301° place 7=e
+    doaro (f68r3.11) <- pons: ?
+    doaro (f68r3.11) <- fons: ?
+    okeedy (f73r.11) <- auster: o<-ring 4 301° place 3=a; k<-ring 3 126° place 2=u; e<-ring 4 10° place 17=s; e<-ring 4 10° place 1=t; d<-ring 1 249° place 7=e; y<-ring 4 32° place 16=r
+    okeedy (f73r.11) <- aestas: o<-ring 4 301° place 3=a; k<-row 341° place 7=e; e<-ring 4 10° place 17=s; e<-ring 4 10° place 1=t; d<-row 319° place 3=a; y<-ring 3 98° place 17=s
+    okeedy (f73r.11) <- turris: o<-row 309° place 1=t; k<-ring 3 126° place 2=u; e<-row 35° place 16=r; e<-row 35° place 16=r; d<-ring 4 146° place 11=i; y<-ring 3 98° place 17=s
+    okoldy (f82v.45) <- turris: ?
+  group 4:
+    otshshdy (f70v1.10) <- auster: o<-ring 4 301° place 3=a; t<-ring 4 122° place 2=u; sh<-ring 3 201° place 17=s; sh<-ring 3 201° place 1=t; d<-ring 1 249° place 7=e; y<-ring 4 32° place 16=r
+    okealar (f72r2.5) <- boreas: o<-ring 4 301° place 4=b; k<-ring 1 286° place 15=o; e<-row 35° place 16=r; a<-ring 1 159° place 7=e; l<-ring 4 286° place 3=a; ar<-ring 1 340° place 17=s
+    oekey (f99r.34) <- ostro: o<-ring 1 282° place 15=o; e<-ring 4 10° place 17=s; k<-ring 4 47° place 1=t; e<-ring 4 10° place 16=r; y<-row 30° place 15=o
+    okol (f89r2.10) <- mars: ?
+    okol (f89r2.10) <- urbs: o<-ring 4 301° place 2=u; k<-ring 4 47° place 16=r; o<-ring 4 301° place 4=b; l<-ring 3 24° place 17=s
+    okol (f89r2.10) <- mons: o<-ring 1 282° place 13=m; k<-ring 1 286° place 15=o; o<-ring 1 282° place 14=n; l<-ring 3 24° place 17=s
+    okol (f89r2.10) <- mare: ?
+  group 5:
+    shar (f71v.16) <- aer: sh<-ring 1 57° place 3=a; a<-ring 1 159° place 7=e; r<-ring 4 106° place 16=r
+    shar (f71v.16) <- ver: sh<-ring 1 57° place 2=u; a<-ring 1 159° place 7=e; r<-ring 4 106° place 16=r
+    ody (f70v2.6) <- sol: o<-ring 1 352° place 17=s; d<-ring 3 3° place 15=o; y<-ring 1 101° place 12=l
+    ody (f70v2.6) <- aer: o<-ring 4 301° place 3=a; d<-ring 1 249° place 7=e; y<-ring 3 98° place 16=r
+    ody (f70v2.6) <- ver: o<-ring 4 301° place 2=u; d<-ring 1 249° place 7=e; y<-ring 3 98° place 16=r
+    olol (f75v.52) <- urbs: o<-ring 4 301° place 2=u; l<-ring 3 24° place 16=r; o<-ring 4 301° place 4=b; l<-ring 3 24° place 17=s
+    olol (f75v.52) <- mare: ?
+    okeol (f72v1.32) <- terra: ?
+    okeol (f72v1.32) <- torre: ?
+    loly (f84r.5) <- urbs: ?
+    sheol (f73v.7) <- urbs: sh<-ring 1 57° place 2=u; e<-row 35° place 16=r; o<-ring 4 301° place 4=b; l<-ring 3 24° place 17=s
+    okolo (f80r.4) <- murus: ?
+    ykeedy (f73r.9) <- turris: y<-ring 4 32° place 1=t; k<-ring 3 126° place 2=u; e<-row 35° place 16=r; e<-row 35° place 16=r; d<-ring 4 146° place 11=i; y<-ring 4 32° place 17=s
+    sal (f70v1.3) <- aer: s<-ring 4 137° place 3=a; a<-ring 1 159° place 7=e; l<-ring 3 24° place 16=r
+    ody (f70v2.6) <- sol: o<-ring 1 352° place 17=s; d<-ring 3 3° place 15=o; y<-ring 1 101° place 12=l
+    ody (f70v2.6) <- aer: o<-ring 4 301° place 3=a; d<-ring 1 249° place 7=e; y<-ring 3 98° place 16=r
+    ody (f70v2.6) <- ver: o<-ring 4 301° place 2=u; d<-ring 1 249° place 7=e; y<-ring 3 98° place 16=r
+    ytaly (f72v1.17) <- sidus: y<-ring 4 32° place 17=s; t<-row 4° place 11=i; a<-ring 1 159° place 6=d; l<-row 314° place 2=u; y<-ring 4 32° place 17=s
+    dar (f99r.35) <- aer: d<-row 319° place 3=a; a<-ring 1 159° place 7=e; r<-ring 4 106° place 16=r
+    kchey (f67r2.7) <- ostro: k<-ring 1 286° place 15=o; e<-ring 4 10° place 17=s; e<-ring 4 10° place 1=t; e<-ring 4 10° place 16=r; y<-row 30° place 15=o
+    otory (f102v2.8) <- murus: ?
+    sheol (f89v2.5) <- urbs: sh<-ring 1 57° place 2=u; e<-row 35° place 16=r; o<-ring 4 301° place 4=b; l<-ring 3 24° place 17=s
+  group 6:
+    oeedy (f72v3.25) <- ostro: o<-ring 1 282° place 15=o; e<-ring 4 10° place 17=s; e<-ring 4 10° place 1=t; d<-ring 1 355° place 16=r; y<-row 30° place 15=o
+    dal (f75v.31) <- aer: d<-row 319° place 3=a; a<-ring 1 159° place 7=e; l<-ring 3 24° place 16=r
+    okeody (f73r.7) <- boreas: o<-ring 4 301° place 4=b; k<-ring 1 286° place 15=o; e<-row 35° place 16=r; o<-ring 4 301° place 7=e; d<-row 319° place 3=a; y<-ring 3 98° place 17=s
+    okeody (f73r.7) <- turris: ?
+    ykees (f67r2.12) <- terra: y<-ring 4 32° place 1=t; k<-row 341° place 7=e; e<-row 35° place 16=r; e<-row 35° place 16=r; s<-ring 4 282° place 3=a
+    ykees (f67r2.12) <- porta: ?
+    ykees (f67r2.12) <- ostro: y<-row 30° place 15=o; k<-ring 4 47° place 17=s; e<-ring 4 10° place 1=t; e<-ring 4 10° place 16=r; s<-ring 3 92° place 15=o
+    sheol (f89v2.5) <- urbs: sh<-ring 1 57° place 2=u; e<-row 35° place 16=r; o<-ring 4 301° place 4=b; l<-ring 3 24° place 17=s
+    yteody (f72v2.14) <- turris: y<-ring 4 32° place 1=t; t<-ring 4 122° place 2=u; e<-row 35° place 16=r; o<-ring 1 352° place 16=r; d<-ring 4 146° place 11=i; y<-ring 4 32° place 17=s
+  group 7:
+    otoly (f75v.37) <- murus: ?
+    oteedy (f82v.48) <- auster: o<-ring 4 301° place 3=a; t<-ring 4 122° place 2=u; e<-ring 4 10° place 17=s; e<-ring 4 10° place 1=t; d<-ring 1 249° place 7=e; y<-ring 4 32° place 16=r
+    oteedy (f82v.48) <- turris: o<-row 309° place 1=t; t<-ring 4 122° place 2=u; e<-row 35° place 16=r; e<-row 35° place 16=r; d<-ring 4 146° place 11=i; y<-ring 3 98° place 17=s
+    okar (f80r.9) <- aer: o<-ring 4 301° place 3=a; k<-row 341° place 7=e; ar<-ring 1 340° place 16=r
+    okar (f80r.9) <- ver: o<-ring 4 301° place 2=u; k<-row 341° place 7=e; ar<-ring 1 340° place 16=r
+    otydy (f68r1.15) <- aer: oty<-ring 1 146° place 3=a; d<-ring 1 249° place 7=e; y<-ring 3 98° place 16=r
+    otydy (f68r1.15) <- ver: oty<-ring 1 146° place 2=u; d<-ring 1 249° place 7=e; y<-ring 3 98° place 16=r
+    okor (f99r.8) <- mars: ?
+    okor (f99r.8) <- urbs: o<-ring 4 301° place 2=u; k<-ring 4 47° place 16=r; o<-ring 4 301° place 4=b; r<-ring 4 106° place 17=s
+    okor (f99r.8) <- mons: o<-ring 1 282° place 13=m; k<-ring 1 286° place 15=o; o<-ring 1 282° place 14=n; r<-ring 4 106° place 17=s
+    okor (f99r.8) <- mare: ?
+    darary (f82r.38) <- terra: d<-ring 1 355° place 1=t; a<-ring 1 159° place 7=e; r<-ring 4 106° place 16=r; ar<-ring 1 340° place 16=r; y<-ring 4 113° place 3=a
+    darary (f82r.38) <- greco: d<-ring 1 249° place 9=g; ar<-ring 1 340° place 16=r; a<-ring 1 159° place 7=e; r<-ring 1 163° place 5=c; y<-row 30° place 15=o
+  group 8:
+    oeedy (f72v2.23) <- ostro: o<-ring 1 282° place 15=o; e<-ring 4 10° place 17=s; e<-ring 4 10° place 1=t; d<-ring 1 355° place 16=r; y<-row 30° place 15=o
+    ytaly (f72v1.17) <- sidus: y<-ring 4 32° place 17=s; t<-row 4° place 11=i; a<-ring 1 159° place 6=d; l<-row 314° place 2=u; y<-ring 4 32° place 17=s
+    oteeol (f71r.15) <- auster: o<-ring 4 301° place 3=a; t<-ring 4 122° place 2=u; e<-ring 4 10° place 17=s; e<-ring 4 10° place 1=t; o<-ring 4 301° place 7=e; l<-ring 3 24° place 16=r
+    okalyd (f88v.1) <- stella: o<-ring 1 352° place 17=s; k<-ring 4 47° place 1=t; a<-ring 1 159° place 7=e; l<-ring 1 10° place 12=l; y<-ring 1 101° place 12=l; d<-row 319° place 3=a
+    ory (f75v.27) <- sol: o<-ring 1 352° place 17=s; r<-ring 1 199° place 15=o; y<-ring 1 101° place 12=l
+    ory (f75v.27) <- aer: o<-ring 4 301° place 3=a; r<-ring 1 163° place 7=e; y<-ring 3 98° place 16=r
+    ory (f75v.27) <- ver: o<-ring 4 301° place 2=u; r<-ring 1 163° place 7=e; y<-ring 3 98° place 16=r
+  group 9:
+    okaiin (f89r1.14) <- sol: o<-ring 1 352° place 17=s; k<-ring 1 286° place 15=o; aiin<-ring 3 260° place 12=l
+  group ?:
+    dar (f99r.35) <- aer: d<-row 319° place 3=a; a<-ring 1 159° place 7=e; r<-ring 4 106° place 16=r
+    okol (f67v1.5) <- mars: ?
+    okol (f67v1.5) <- urbs: o<-ring 4 301° place 2=u; k<-ring 4 47° place 16=r; o<-ring 4 301° place 4=b; l<-ring 3 24° place 17=s
+    okol (f67v1.5) <- mons: o<-ring 1 282° place 13=m; k<-ring 1 286° place 15=o; o<-ring 1 282° place 14=n; l<-ring 3 24° place 17=s
+    okol (f67v1.5) <- mare: ?
+    sachy (f102v2.5) <- terra: s<-ring 4 24° place 1=t; a<-ring 1 159° place 7=e; e<-row 35° place 16=r; e<-row 35° place 16=r; y<-ring 4 113° place 3=a
+    okees (f70v2.20) <- terra: o<-row 309° place 1=t; k<-row 341° place 7=e; e<-row 35° place 16=r; e<-row 35° place 16=r; s<-ring 4 282° place 3=a
+    okees (f70v2.20) <- porta: ?
+    okees (f70v2.20) <- ostro: o<-ring 1 282° place 15=o; k<-ring 4 47° place 17=s; e<-ring 4 10° place 1=t; e<-ring 4 10° place 16=r; s<-ring 3 92° place 15=o
+    darchdar (f77r.1) <- ostro: d<-ring 3 3° place 15=o; ar<-ring 1 340° place 17=s; e<-ring 4 10° place 1=t; e<-ring 4 10° place 16=r; dar<-ring 4 166° place 15=o
+    okolar (f71v.4) <- murus: ?
+    oky (f73v.25) <- sol: o<-ring 1 352° place 17=s; k<-ring 1 286° place 15=o; y<-ring 1 101° place 12=l
+    oky (f73v.25) <- aer: o<-ring 4 301° place 3=a; k<-row 341° place 7=e; y<-ring 3 98° place 16=r
+    oky (f73v.25) <- ver: o<-ring 4 301° place 2=u; k<-row 341° place 7=e; y<-ring 3 98° place 16=r
+    otaly (f72v3.31) <- sidus: o<-ring 1 352° place 17=s; t<-row 4° place 11=i; a<-ring 1 159° place 6=d; l<-row 314° place 2=u; y<-ring 3 98° place 17=s
+    otaly (f72v3.31) <- hiems: o<-ring 1 252° place 10=h; t<-row 4° place 11=i; a<-ring 1 159° place 7=e; l<-ring 1 10° place 13=m; y<-ring 3 98° place 17=s
+    otey (f73r.21) <- mars: o<-ring 1 282° place 13=m; t<-ring 4 122° place 3=a; e<-row 35° place 16=r; y<-ring 3 98° place 17=s
+    ykchdy (f68r1.29) <- turris: y<-ring 4 32° place 1=t; k<-ring 3 126° place 2=u; e<-row 35° place 16=r; e<-row 35° place 16=r; d<-ring 4 146° place 11=i; y<-ring 4 32° place 17=s
+    sheol (f89v2.5) <- urbs: sh<-ring 1 57° place 2=u; e<-row 35° place 16=r; o<-ring 4 301° place 4=b; l<-ring 3 24° place 17=s
+    okaiin (f72r3.12) <- sol: o<-ring 1 352° place 17=s; k<-ring 1 286° place 15=o; aiin<-ring 3 260° place 12=l
+    otaly (f72v3.31) <- sidus: o<-ring 1 352° place 17=s; t<-row 4° place 11=i; a<-ring 1 159° place 6=d; l<-row 314° place 2=u; y<-ring 3 98° place 17=s
+    otaly (f72v3.31) <- hiems: o<-ring 1 252° place 10=h; t<-row 4° place 11=i; a<-ring 1 159° place 7=e; l<-ring 1 10° place 13=m; y<-ring 3 98° place 17=s
+    okolar (f71v.4) <- murus: ?
+    ory (f75v.27) <- sol: o<-ring 1 352° place 17=s; r<-ring 1 199° place 15=o; y<-ring 1 101° place 12=l
+    ory (f75v.27) <- aer: o<-ring 4 301° place 3=a; r<-ring 1 163° place 7=e; y<-ring 3 98° place 16=r
+    ory (f75v.27) <- ver: o<-ring 4 301° place 2=u; r<-ring 1 163° place 7=e; y<-ring 3 98° place 16=r
+    otaly (f99v.6) <- sidus: o<-ring 1 352° place 17=s; t<-row 4° place 11=i; a<-ring 1 159° place 6=d; l<-row 314° place 2=u; y<-ring 3 98° place 17=s
+    otaly (f99v.6) <- hiems: o<-ring 1 252° place 10=h; t<-row 4° place 11=i; a<-ring 1 159° place 7=e; l<-ring 1 10° place 13=m; y<-ring 3 98° place 17=s
+  group I:
+    oky (f73r.26) <- sol: o<-ring 1 352° place 17=s; k<-ring 1 286° place 15=o; y<-ring 1 101° place 12=l
+    oky (f73r.26) <- aer: o<-ring 4 301° place 3=a; k<-row 341° place 7=e; y<-ring 3 98° place 16=r
+    oky (f73r.26) <- ver: o<-ring 4 301° place 2=u; k<-row 341° place 7=e; y<-ring 3 98° place 16=r
+  group V:
+    oky (f68r3.15) <- sol: o<-ring 1 352° place 17=s; k<-ring 1 286° place 15=o; y<-ring 1 101° place 12=l
+    oky (f68r3.15) <- aer: o<-ring 4 301° place 3=a; k<-row 341° place 7=e; y<-ring 3 98° place 16=r
+    oky (f68r3.15) <- ver: o<-ring 4 301° place 2=u; k<-row 341° place 7=e; y<-ring 3 98° place 16=r
+
+==== registered: tolerance 1, every element, mode first: the first sign sets the turn, the rest is the body
+
+fRos first (registered: tolerance 1, every element): labels hit 48, null a max 56, null b max 59, excess -11, group max 10, group 5, null group max 15, near 318617, feasible 48, feasible null 59
+
+== map x candidates: best setting sigma 48 step +quarter origin o dir ccw writes 48 labels; settings writing 2+: 11557, 3+: 11546, 4+: 11521
+  group 1:
+    orarol (fRos.17) <- luna: [o sets the turn] r<-row 325° place 4=l; ar<-ring 4 90° place 14=u; o<-ring 4 301° place 2=n; l<-ring 1 10° place 13=a
+    orarol (fRos.17) <- pons: [o sets the turn] r<-ring 4 70° place 8=f; ar<-ring 1 340° place 1=o; o<-ring 4 301° place 2=n; l<-ring 3 24° place 16=s
+    orarol (fRos.17) <- fons: [o sets the turn] r<-ring 4 70° place 8=f; ar<-ring 1 340° place 1=o; o<-ring 4 301° place 2=n; l<-ring 3 24° place 16=s
+    orarol (fRos.17) <- sole: [o sets the turn] r<-ring 4 106° place 16=s; ar<-ring 1 340° place 1=o; o<-ring 4 301° place 4=l; l<-ring 1 256° place 9=e
+    orarol (fRos.17) <- hiems: ?
+  group 2:
+    ofardy (fRos.16) <- urbs: [o sets the turn] f<-ring 4 17° place 14=u; ar<-ring 1 340° place 17=r; d<-ring 4 355° place 12=b; y<-ring 3 98° place 16=s
+    otchdy (fRos.50) <- murus: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+    okchy (fRos.51) <- mars: [o sets the turn] k<-ring 3 126° place 3=m; e<-ring 4 10° place 13=a; e<-ring 4 10° place 17=r; y<-ring 3 98° place 16=s
+    odee?y (fRos.54) <- mars: [o sets the turn] d<-row 319° place 3=m; e<-ring 4 10° place 13=a; e<-ring 4 10° place 17=r; y<-ring 3 98° place 16=s
+    okody (fRos.55) <- aqua: [o sets the turn] k<-ring 1 286° place 13=a; o<-ring 3 357° place 11=c; d<-ring 3 3° place 14=u; y<-ring 1 101° place 13=a
+    okody (fRos.55) <- mars: [o sets the turn] k<-ring 3 126° place 3=m; o<-ring 1 282° place 13=a; d<-ring 1 355° place 17=r; y<-ring 3 98° place 16=s
+    okody (fRos.55) <- urbs: [o sets the turn] k<-ring 1 286° place 14=u; o<-ring 1 352° place 17=r; d<-ring 4 355° place 12=b; y<-ring 3 98° place 16=s
+  group 3:
+    oteey (fRos.61) <- mars: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 13=a; e<-ring 4 10° place 17=r; y<-ring 3 98° place 16=s
+    opchdy (fRos.96) <- eurus: [o sets the turn] p<-row 175° place 9=e; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+    ofdoram (fRos.97) <- turris: [o sets the turn] f<-ring 1 39° place 15=t; d<-ring 3 3° place 14=u; o<-ring 1 352° place 17=r; r<-ring 4 106° place 17=r; a<-ring 1 159° place 5=i; m<-ring 4 330° place 16=s
+    ofchdar (fRos.99) <- eurus: [o sets the turn] f<-row 350° place 9=e; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; d<-ring 3 3° place 14=u; ar<-ring 1 340° place 16=s
+    ofchdar (fRos.99) <- turris: [o sets the turn] f<-ring 1 39° place 15=t; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; d<-ring 1 355° place 17=r; a<-ring 1 159° place 5=i; r<-ring 4 323° place 16=s
+    otodar (fRos.102) <- mars: [o sets the turn] t<-ring 4 122° place 3=m; o<-ring 1 282° place 13=a; d<-ring 1 355° place 17=r; ar<-ring 1 340° place 16=s
+    otedaiin (fRos.103) <- mare: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 13=a; d<-ring 1 355° place 17=r; aiin<-ring 4 343° place 9=e
+    okedy (fRos.104) <- mars: [o sets the turn] k<-ring 3 126° place 3=m; e<-ring 4 10° place 13=a; d<-ring 1 355° place 17=r; y<-ring 3 98° place 16=s
+    otedy (fRos.107) <- mars: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 13=a; d<-ring 1 355° place 17=r; y<-ring 3 98° place 16=s
+    otchdy (fRos.108) <- murus: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+    otodey (fRos.118) <- notus: [o sets the turn] t<-ring 4 122° place 2=n; o<-row 309° place 1=o; d<-ring 3 3° place 15=t; e<-ring 4 10° place 14=u; y<-ring 4 113° place 16=s
+    otodey (fRos.118) <- corus: [o sets the turn] t<-row 4° place 11=c; o<-row 309° place 1=o; d<-ring 1 355° place 17=r; e<-ring 4 10° place 14=u; y<-ring 4 113° place 16=s
+    otodey (fRos.118) <- murus: [o sets the turn] t<-ring 4 122° place 3=m; o<-ring 1 282° place 14=u; d<-ring 1 355° place 17=r; e<-ring 4 10° place 14=u; y<-ring 4 113° place 16=s
+  group 4:
+    okedy (fRos.24) <- mars: [o sets the turn] k<-ring 3 126° place 3=m; e<-ring 4 10° place 13=a; d<-ring 1 355° place 17=r; y<-ring 3 98° place 16=s
+    okory (fRos.30) <- aqua: [o sets the turn] k<-ring 1 286° place 13=a; o<-ring 3 357° place 11=c; r<-ring 1 199° place 14=u; y<-ring 1 101° place 13=a
+    okory (fRos.30) <- mars: [o sets the turn] k<-ring 3 126° place 3=m; o<-ring 1 282° place 13=a; r<-ring 4 70° place 17=r; y<-ring 3 98° place 16=s
+    okory (fRos.30) <- urbs: [o sets the turn] k<-ring 1 286° place 14=u; o<-ring 1 352° place 17=r; r<-row 10° place 12=b; y<-ring 3 98° place 16=s
+  group 5:
+    oteedy (fRos.63) <- murus: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+    odal (fRos.65) <- via: [o sets the turn] d<-ring 3 3° place 14=u; a<-ring 1 159° place 5=i; l<-ring 1 10° place 13=a
+    otdodar (fRos.70) <- murus: [o sets the turn] t<-ring 4 122° place 3=m; d<-ring 3 3° place 14=u; o<-ring 1 352° place 17=r; d<-ring 3 3° place 14=u; ar<-ring 1 340° place 16=s
+    oedy (fRos.70) <- aer: [o sets the turn] e<-ring 4 10° place 13=a; d<-ring 1 249° place 9=e; y<-ring 4 32° place 17=r
+    oedy (fRos.70) <- ver: [o sets the turn] e<-ring 4 10° place 14=u; d<-ring 1 249° place 9=e; y<-ring 4 32° place 17=r
+    oedy (fRos.70) <- via: [o sets the turn] e<-ring 4 10° place 14=u; d<-ring 4 146° place 5=i; y<-ring 1 101° place 13=a
+    otedy (fRos.72) <- mars: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 13=a; d<-ring 1 355° place 17=r; y<-ring 3 98° place 16=s
+    opchedaiin (fRos.74) <- eurus: [o sets the turn] p<-row 175° place 9=e; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; e<-ring 4 10° place 14=u; daiin<-ring 3 248° place 16=s
+    ddary (fRos.83) <- sol: [d sets the turn] d<-ring 1 355° place 16=s; ar<-ring 1 340° place 1=o; y<-ring 4 153° place 4=l
+    otody (fRos.84) <- mars: [o sets the turn] t<-ring 4 122° place 3=m; o<-ring 1 282° place 13=a; d<-ring 1 355° place 17=r; y<-ring 3 98° place 16=s
+    rody (fRos.86) <- sol: [r sets the turn] o<-ring 1 352° place 16=s; d<-ring 1 355° place 1=o; y<-ring 4 153° place 4=l
+    rody (fRos.86) <- aer: [r sets the turn] o<-ring 1 282° place 13=a; d<-ring 1 249° place 9=e; y<-ring 4 32° place 17=r
+    rody (fRos.86) <- ver: [r sets the turn] o<-ring 1 282° place 14=u; d<-ring 1 249° place 9=e; y<-ring 4 32° place 17=r
+  group 6:
+    okolar (fRos.124) <- luna: [o sets the turn] k<-ring 3 126° place 4=l; o<-ring 1 282° place 14=u; l<-row 314° place 2=n; ar<-ring 4 90° place 13=a
+    okolar (fRos.124) <- mars: [o sets the turn] k<-ring 3 126° place 3=m; o<-ring 1 282° place 13=a; l<-ring 3 24° place 17=r; ar<-ring 1 340° place 16=s
+    okolar (fRos.124) <- urbs: [o sets the turn] k<-ring 1 286° place 14=u; o<-ring 1 352° place 17=r; l<-ring 1 10° place 12=b; ar<-ring 1 340° place 16=s
+    okolar (fRos.124) <- mons: [o sets the turn] k<-ring 3 126° place 3=m; o<-row 309° place 1=o; l<-row 314° place 2=n; ar<-ring 1 340° place 16=s
+    okchdy (fRos.125) <- murus: [o sets the turn] k<-ring 3 126° place 3=m; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+    oteedy (fRos.127) <- murus: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+    otosaiin (fRos.128) <- mare: [o sets the turn] t<-ring 4 122° place 3=m; o<-ring 1 282° place 13=a; s<-ring 4 24° place 17=r; aiin<-ring 4 343° place 9=e
+    otedy (fRos.130) <- mars: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 13=a; d<-ring 1 355° place 17=r; y<-ring 3 98° place 16=s
+    okar (fRos.131) <- via: [o sets the turn] k<-ring 1 286° place 14=u; a<-ring 1 159° place 5=i; r<-ring 1 199° place 13=a
+  group 7:
+    o?olc?hy (fRos.33) <- notus: [o sets the turn] o<-ring 4 301° place 2=n; l<-ring 4 315° place 1=o; e<-ring 4 10° place 15=t; e<-ring 4 10° place 14=u; y<-ring 4 113° place 16=s
+    o?olc?hy (fRos.33) <- corus: [o sets the turn] o<-ring 3 357° place 11=c; l<-ring 4 315° place 1=o; e<-ring 4 10° place 17=r; e<-ring 4 10° place 14=u; y<-ring 4 113° place 16=s
+    o?olc?hy (fRos.33) <- porta: [o sets the turn] o<-ring 1 252° place 8=f; l<-ring 4 315° place 1=o; e<-ring 4 10° place 17=r; e<-ring 4 10° place 15=t; y<-ring 1 101° place 13=a
+    okody (fRos.34) <- aqua: [o sets the turn] k<-ring 1 286° place 13=a; o<-ring 3 357° place 11=c; d<-ring 3 3° place 14=u; y<-ring 1 101° place 13=a
+    okody (fRos.34) <- mars: [o sets the turn] k<-ring 3 126° place 3=m; o<-ring 1 282° place 13=a; d<-ring 1 355° place 17=r; y<-ring 3 98° place 16=s
+    okody (fRos.34) <- urbs: [o sets the turn] k<-ring 1 286° place 14=u; o<-ring 1 352° place 17=r; d<-ring 4 355° place 12=b; y<-ring 3 98° place 16=s
+    okas (fRos.38) <- via: [o sets the turn] k<-ring 1 286° place 14=u; a<-ring 1 159° place 5=i; s<-ring 3 92° place 13=a
+    osal (fRos.41) <- via: [o sets the turn] s<-ring 3 92° place 14=u; a<-ring 1 159° place 5=i; l<-ring 1 10° place 13=a
+    okor (fRos.43) <- aer: [o sets the turn] k<-ring 1 286° place 13=a; o<-ring 1 252° place 9=e; r<-ring 4 70° place 17=r
+    okor (fRos.43) <- ver: [o sets the turn] k<-ring 1 286° place 14=u; o<-ring 1 252° place 9=e; r<-ring 4 70° place 17=r
+    otchdy (fRos.45) <- murus: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+    otoldy (fRos.45) <- notus: [o sets the turn] t<-ring 4 122° place 2=n; o<-row 309° place 1=o; l<-ring 4 286° place 15=t; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+    otoldy (fRos.45) <- corus: [o sets the turn] t<-row 4° place 11=c; o<-row 309° place 1=o; l<-ring 3 24° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+    otoldy (fRos.45) <- murus: [o sets the turn] t<-ring 4 122° place 3=m; o<-ring 1 282° place 14=u; l<-ring 3 24° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+    ofchedaiin (fRos.46) <- eurus: [o sets the turn] f<-row 350° place 9=e; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; e<-ring 4 10° place 14=u; daiin<-ring 3 248° place 16=s
+  group 8:
+    okchdy (fRos.90) <- murus: [o sets the turn] k<-ring 3 126° place 3=m; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+  group ?:
+    dchor (fRos.9) <- aqua: [d sets the turn] e<-ring 4 10° place 13=a; e<-ring 4 10° place 11=c; o<-ring 1 282° place 14=u; r<-ring 1 199° place 13=a
+    otody (fRos.109) <- mars: [o sets the turn] t<-ring 4 122° place 3=m; o<-ring 1 282° place 13=a; d<-ring 1 355° place 17=r; y<-ring 3 98° place 16=s
+    otedy (fRos.111) <- mars: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 13=a; d<-ring 1 355° place 17=r; y<-ring 3 98° place 16=s
+    oteoly (fRos.115) <- murus: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 14=u; o<-ring 1 352° place 17=r; l<-ring 4 286° place 14=u; y<-ring 4 113° place 16=s
+    opchdy (fRos.156) <- eurus: [o sets the turn] p<-row 175° place 9=e; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+    opchsy (fRos.159) <- eurus: [o sets the turn] p<-row 175° place 9=e; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; s<-ring 3 92° place 14=u; y<-ring 4 113° place 16=s
+  bodies of 1 or 2 pieces (every letter and pair) under this setting, by group:
+    group 2: opaiin=ea,eb,ec,eo,er,es
+    group 3: osy=aa,ab,ac,ae,af,ag,an,ao,ar,as,at,au,ba,bb,bc,be,bf,bg,bn,bo,br,bs,bt,bu,ca,cb,cc,ce,cf,cg,cn,co,cr,cs,ct,cu,da,db,dc,de,df,dg,dn,do,dr,ds,dt,du,fa,fb,fc,fe,ff,fg,fn,fo,fr,fs,ft,fu,ga,gb,gc,ge,gf,gg,gn,go,gr,gs,gt,gu,ha,hb,hc,he,hf,hg,hn,ho,hr,hs,ht,hu,oa,ob,oc,oe,of,og,on,oo,or,os,ot,ou,ra,rb,rc,re,rf,rg,rn,ro,rr,rs,rt,ru,sa,sb,sc,se,sf,sg,sn,so,sr,ss,st,su,ta,tb,tc,te,tf,tg,tn,to,tr,ts,tt,tu,ua,ub,uc,ue,uf,ug,un,uo,ur,us,ut,uu  odl=aa,ab,ac,ad,ae,af,ag,am,an,ao,ar,as,at,ba,bb,bc,bd,be,bf,bg,bm,bn,bo,br,bs,bt,ca,cb,cc,cd,ce,cf,cg,cm,cn,co,cr,cs,ct,da,db,dc,dd,de,df,dg,dm,dn,do,dr,ds,dt,ea,eb,ec,ed,ee,ef,eg,em,en,eo,er,es,et,fa,fb,fc,fd,fe,ff,fg,fm,fn,fo,fr,fs,ft,ga,gb,gc,gd,ge,gf,gg,gm,gn,go,gr,gs,gt,ma,mb,mc,md,me,mf,mg,mm,mn,mo,mr,ms,mt,oa,ob,oc,od,oe,of,og,om,on,oo,or,os,ot,ra,rb,rc,rd,re,rf,rg,rm,rn,ro,rr,rs,rt,sa,sb,sc,sd,se,sf,sg,sm,sn,so,sr,ss,st,ua,ub,uc,ud,ue,uf,ug,um,un,uo,ur,us,ut  dy=a,b,c,e,f,g,r,s,t,u  oda=ag,ah,ai,bg,bh,bi,cg,ch,ci,dg,dh,di,eg,eh,ei,fg,fh,fi,gg,gh,gi,mg,mh,mi,og,oh,oi,rg,rh,ri,sg,sh,si,ug,uh,ui
+    group 4: oko=aa,ab,ac,ad,ae,af,ao,ar,as,at,au,ga,gb,gc,gd,ge,gf,go,gr,gs,gt,gu,ia,ib,ic,id,ie,if,io,ir,is,it,iu,la,lb,lc,ld,le,lf,lo,lr,ls,lt,lu,ma,mb,mc,md,me,mf,mo,mr,ms,mt,mu,ta,tb,tc,td,te,tf,to,tr,ts,tt,tu,ua,ub,uc,ud,ue,uf,uo,ur,us,ut,uu  daiiny=ea,eb,ec,eh,ei,el,er,es,et,eu,fa,fb,fc,fh,fi,fl,fr,fs,ft,fu,ga,gb,gc,gh,gi,gl,gr,gs,gt,gu,oa,ob,oc,oh,oi,ol,or,os,ot,ou,ra,rb,rc,rh,ri,rl,rr,rs,rt,ru,sa,sb,sc,sh,si,sl,sr,ss,st,su  opar=ea,eb,eo,er,es,eu  dxar=ab,ac,ad,ao,ar,as,bb,bc,bd,bo,br,bs,cb,cc,cd,co,cr,cs,fb,fc,fd,fo,fr,fs,gb,gc,gd,go,gr,gs,hb,hc,hd,ho,hr,hs,ib,ic,id,io,ir,is,lb,lc,ld,lo,lr,ls,mb,mc,md,mo,mr,ms
+    group 5: opy=ea,eb,ec,ee,ef,eg,en,eo,er,es,et,eu  odal=c,d,e,o,r,s  opar=ea,eb,eo,er,es,eu  ols=aa,ab,ac,ad,ai,al,am,ao,ar,as,at,au,ba,bb,bc,bd,bi,bl,bm,bo,br,bs,bt,bu,ca,cb,cc,cd,ci,cl,cm,co,cr,cs,ct,cu,da,db,dc,dd,di,dl,dm,do,dr,ds,dt,du,ea,eb,ec,ed,ei,el,em,eo,er,es,et,eu,fa,fb,fc,fd,fi,fl,fm,fo,fr,fs,ft,fu,ga,gb,gc,gd,gi,gl,gm,go,gr,gs,gt,gu,ia,ib,ic,id,ii,il,im,io,ir,is,it,iu,la,lb,lc,ld,li,ll,lm,lo,lr,ls,lt,lu,ma,mb,mc,md,mi,ml,mm,mo,mr,ms,mt,mu,na,nb,nc,nd,ni,nl,nm,no,nr,ns,nt,nu,oa,ob,oc,od,oi,ol,om,oo,or,os,ot,ou,ra,rb,rc,rd,ri,rl,rm,ro,rr,rs,rt,ru,sa,sb,sc,sd,si,sl,sm,so,sr,ss,st,su,ta,tb,tc,td,ti,tl,tm,to,tr,ts,tt,tu,ua,ub,uc,ud,ui,ul,um,uo,ur,us,ut,uu  rshy=la,lb,lc,ld,li,ll,lm,ls,lt,lu,ma,mb,mc,md,mi,ml,mm,ms,mt,mu,na,nb,nc,nd,ni,nl,nm,ns,nt,nu,sa,sb,sc,sd,si,sl,sm,ss,st,su,ta,tb,tc,td,ti,tl,tm,ts,tt,tu,ua,ub,uc,ud,ui,ul,um,us,ut,uu  opy=ea,eb,ec,ee,ef,eg,en,eo,er,es,et,eu  ddary=ca,cb,cc,ch,ci,cl,cr,cs,ct,cu,da,db,dc,dh,di,dl,dr,ds,dt,du,ea,eb,ec,eh,ei,el,er,es,et,eu
+    group 6: otdar=cc,cd,ce,lc,ld,le,mc,md,me,nc,nd,ne  okar=aa,ab,ao,ar,as,au,ga,gb,go,gr,gs,gu,ia,ib,io,ir,is,iu,la,lb,lo,lr,ls,lu,ma,mb,mo,mr,ms,mu,ta,tb,to,tr,ts,tu,ua,ub,uo,ur,us,uu
+    group 8: kary=ga,gb,gc,gd,ge,gf,gg,gn,go,gr,gt,gu,ha,hb,hc,hd,he,hf,hg,hn,ho,hr,ht,hu,ia,ib,ic,id,ie,if,ig,in,io,ir,it,iu,oa,ob,oc,od,oe,of,og,on,oo,or,ot,ou,ra,rb,rc,rd,re,rf,rg,rn,ro,rr,rt,ru,sa,sb,sc,sd,se,sf,sg,sn,so,sr,st,su  oraiin=aa,ab,ac,ao,ar,as,ba,bb,bc,bo,br,bs,da,db,dc,do,dr,ds,ea,eb,ec,eo,er,es,fa,fb,fc,fo,fr,fs,ga,gb,gc,go,gr,gs,ha,hb,hc,ho,hr,hs,ia,ib,ic,io,ir,is,la,lb,lc,lo,lr,ls,ra,rb,rc,ro,rr,rs,sa,sb,sc,so,sr,ss,ta,tb,tc,to,tr,ts,ua,ub,uc,uo,ur,us  eey=ra,rb,rc,rd,re,rn,ro,rr,rs,rt,sa,sb,sc,sd,se,sn,so,sr,ss,st,ta,tb,tc,td,te,tn,to,tr,ts,tt
+    group ?: ych=oo,or,os,ro,rr,rs,so,sr,ss  oky=aa,ab,ac,ae,af,ag,an,ao,ar,as,at,au,ga,gb,gc,ge,gf,gg,gn,go,gr,gs,gt,gu,ia,ib,ic,ie,if,ig,in,io,ir,is,it,iu,la,lb,lc,le,lf,lg,ln,lo,lr,ls,lt,lu,ma,mb,mc,me,mf,mg,mn,mo,mr,ms,mt,mu,ta,tb,tc,te,tf,tg,tn,to,tr,ts,tt,tu,ua,ub,uc,ue,uf,ug,un,uo,ur,us,ut,uu  roo=aa,at,au,ba,bb,bc,ca,cb,cc,da,db,dc,dd,de,df,do,dr,ds,ed,ee,ef,eo,er,es,fd,fe,ff,fo,fr,fs,oo,or,os,ro,rr,rs,so,sr,ss,ta,to,tr,ts,tt,tu,ua,uo,ur,us,ut,uu  dar=b,c,d,o,r,s,ga,gb,gf,gg,gh,gi,gl,go,gr,gs,gt,gu,ha,hb,hf,hg,hh,hi,hl,ho,hr,hs,ht,hu,ia,ib,if,ig,ih,ii,il,io,ir,is,it,iu
+    group I: dor=aa,ab,af,ag,ah,ai,al,ao,ar,as,at,au,ba,bb,bf,bg,bh,bi,bl,bo,br,bs,bt,bu,ca,cb,cf,cg,ch,ci,cl,co,cr,cs,ct,cu,da,db,df,dg,dh,di,dl,do,dr,ds,dt,du,ea,eb,ef,eg,eh,ei,el,eo,er,es,et,eu,fa,fb,ff,fg,fh,fi,fl,fo,fr,fs,ft,fu,oa,ob,of,og,oh,oi,ol,oo,or,os,ot,ou,ra,rb,rf,rg,rh,ri,rl,ro,rr,rs,rt,ru,sa,sb,sf,sg,sh,si,sl,so,sr,ss,st,su,ta,tb,tf,tg,th,ti,tl,to,tr,ts,tt,tu,ua,ub,uf,ug,uh,ui,ul,uo,ur,us,ut,uu
+
+  projection through ddss{sh}x (fRos.14): 340 feasible (sigma, step) of 340; best setting among them writes 48 labels (all settings 48)
+
+  beside (post hoc): the clock in the corner as the setting
+    hands as directions 9 and 99 degrees: sigma [1, 2, 3, 18, 19, 20]: best 42 labels (nulls max 50); quarter steps only 41 (nulls 50)
+    hands as positions 336 and 147 degrees: sigma [27, 28, 29, 63, 64, 65]: best 43 labels (nulls max 51); quarter steps only 43 (nulls 51)
+    any sigma, quarter steps only: best 48 labels (nulls max 59)
+
+== null a (best draw): map x random Latin words: best setting sigma 13 step +quarter origin a dir cw writes 56 labels; settings writing 2+: 11558, 3+: 11548, 4+: 11533
+  group 1:
+    orarol (fRos.17) <- pant: [o sets the turn] r<-ring 1 163° place 6=f; ar<-ring 1 340° place 1=a; o<-ring 3 357° place 12=n; l<-ring 3 24° place 16=t
+  group 2:
+    ytedar (fRos.13) <- musa: [y sets the turn] t<-row 4° place 11=m; e<-ring 4 10° place 17=u; d<-ring 3 3° place 15=s; ar<-ring 1 340° place 1=a
+    daldar (fRos.15) <- pant: [d sets the turn] a<-ring 1 159° place 6=f; l<-ring 4 128° place 1=a; d<-ring 3 3° place 12=n; ar<-ring 1 340° place 16=t
+    otchdy (fRos.50) <- atris: ?
+    otchdy (fRos.50) <- aussi: [o sets the turn] t<-ring 4 122° place 1=a; e<-ring 4 10° place 17=u; e<-ring 4 10° place 15=s; d<-ring 3 3° place 15=s; y<-ring 4 153° place 9=i
+    okody (fRos.55) <- bixa: [o sets the turn] k<-ring 3 126° place 2=b; o<-ring 1 252° place 9=i; d<-ring 3 3° place 15=s; y<-ring 4 32° place 1=a
+  group 3:
+    oteey (fRos.61) <- musa: [o sets the turn] t<-row 4° place 11=m; e<-ring 4 10° place 17=u; e<-ring 4 10° place 15=s; y<-ring 4 32° place 1=a
+    opchdy (fRos.96) <- istis: [o sets the turn] p<-row 175° place 9=i; e<-ring 4 10° place 15=s; e<-ring 4 10° place 16=t; d<-ring 1 249° place 9=i; y<-row 30° place 15=s
+    lokedshs (fRos.101) <- tetrum: [l sets the turn] o<-ring 1 352° place 16=t; k<-ring 4 47° place 5=e; e<-row 35° place 16=t; d<-ring 3 3° place 14=r; sh<-ring 3 201° place 17=u; s<-ring 1 98° place 11=m
+    otodar (fRos.102) <- bixa: [o sets the turn] t<-ring 4 122° place 2=b; o<-ring 1 252° place 9=i; d<-ring 3 3° place 15=s; ar<-ring 1 340° place 1=a
+    otodar (fRos.102) <- musa: [o sets the turn] t<-row 4° place 11=m; o<-ring 1 352° place 17=u; d<-ring 3 3° place 15=s; ar<-ring 1 340° place 1=a
+    otedy (fRos.107) <- musa: [o sets the turn] t<-row 4° place 11=m; e<-ring 4 10° place 17=u; d<-ring 3 3° place 15=s; y<-ring 4 32° place 1=a
+    otchdy (fRos.108) <- atris: ?
+    otchdy (fRos.108) <- aussi: [o sets the turn] t<-ring 4 122° place 1=a; e<-ring 4 10° place 17=u; e<-ring 4 10° place 15=s; d<-ring 3 3° place 15=s; y<-ring 4 153° place 9=i
+    otodey (fRos.118) <- aussi: [o sets the turn] t<-ring 4 122° place 1=a; o<-ring 1 352° place 17=u; d<-ring 3 3° place 15=s; e<-ring 4 10° place 15=s; y<-ring 4 153° place 9=i
+    otodedy (fRos.119) <- chorus: [o sets the turn] t<-ring 4 122° place 3=c; o<-ring 1 252° place 8=h; d<-ring 3 3° place 13=o; e<-ring 4 10° place 14=r; d<-ring 3 3° place 17=u; y<-row 30° place 15=s
+  group 4:
+    daraldy (fRos.19) <- fiebat: [d sets the turn] a<-ring 1 159° place 6=f; r<-ring 4 70° place 9=i; a<-ring 1 159° place 5=e; l<-row 314° place 2=b; d<-ring 1 355° place 1=a; y<-ring 4 113° place 16=t
+    okary (fRos.25) <- ara: [o sets the turn] k<-ring 4 47° place 1=a; ar<-ring 4 90° place 14=r; y<-ring 4 32° place 1=a
+    okary (fRos.25) <- agir: [o sets the turn] k<-ring 4 47° place 1=a; a<-ring 1 159° place 7=g; r<-ring 4 70° place 9=i; y<-ring 3 98° place 14=r
+    okary (fRos.25) <- degr: [o sets the turn] k<-ring 3 126° place 4=d; a<-ring 1 159° place 5=e; r<-ring 1 163° place 7=g; y<-ring 3 98° place 14=r
+    dxar (fRos.29) <- tes: [d sets the turn] x<-ring 4 55° place 16=t; a<-ring 1 159° place 5=e; r<-ring 1 199° place 15=s
+    okory (fRos.30) <- typi: [o sets the turn] k<-ring 4 47° place 16=t; o<-ring 1 252° place 9=i; r<-ring 1 163° place 6=f; y<-ring 4 153° place 9=i
+    okory (fRos.30) <- bixa: [o sets the turn] k<-ring 3 126° place 2=b; o<-ring 1 252° place 9=i; r<-ring 1 199° place 15=s; y<-ring 4 32° place 1=a
+  group 5:
+    oteedy (fRos.63) <- atris: ?
+    oteedy (fRos.63) <- aussi: [o sets the turn] t<-ring 4 122° place 1=a; e<-ring 4 10° place 17=u; e<-ring 4 10° place 15=s; d<-ring 3 3° place 15=s; y<-ring 4 153° place 9=i
+    odal (fRos.65) <- tes: [o sets the turn] d<-ring 1 355° place 16=t; a<-ring 1 159° place 5=e; l<-ring 4 286° place 15=s
+    daral (fRos.69) <- tes: [d sets the turn] ar<-ring 1 340° place 16=t; a<-ring 1 159° place 5=e; l<-ring 3 24° place 15=s
+    otdodar (fRos.70) <- matur: [o sets the turn] t<-row 4° place 11=m; d<-ring 1 355° place 1=a; o<-ring 1 352° place 16=t; d<-ring 1 355° place 17=u; ar<-ring 4 90° place 14=r
+    otdodar (fRos.70) <- culpes: ?
+    oedy (fRos.70) <- vix: [o sets the turn] e<-ring 4 10° place 17=u; d<-ring 1 249° place 9=i; y<-row 30° place 15=s
+    oedy (fRos.70) <- ara: [o sets the turn] e<-ring 4 10° place 1=a; d<-ring 3 3° place 14=r; y<-ring 4 32° place 1=a
+    otedy (fRos.72) <- musa: [o sets the turn] t<-row 4° place 11=m; e<-ring 4 10° place 17=u; d<-ring 3 3° place 15=s; y<-ring 4 32° place 1=a
+    ytedar (fRos.73) <- musa: [y sets the turn] t<-row 4° place 11=m; e<-ring 4 10° place 17=u; d<-ring 3 3° place 15=s; ar<-ring 1 340° place 1=a
+    ofdaj (fRos.82) <- typi: [o sets the turn] f<-ring 1 39° place 16=t; d<-ring 1 249° place 9=i; a<-ring 1 159° place 6=f; d<-ring 1 249° place 9=i
+    ddary (fRos.83) <- ara: [d sets the turn] d<-ring 1 355° place 1=a; ar<-ring 4 90° place 14=r; y<-ring 4 32° place 1=a
+    ddary (fRos.83) <- agir: [d sets the turn] d<-ring 1 355° place 1=a; a<-ring 1 159° place 7=g; r<-ring 4 70° place 9=i; y<-ring 3 98° place 14=r
+    ddary (fRos.83) <- degr: [d sets the turn] d<-ring 4 146° place 4=d; a<-ring 1 159° place 5=e; r<-ring 1 163° place 7=g; y<-ring 3 98° place 14=r
+    otody (fRos.84) <- bixa: [o sets the turn] t<-ring 4 122° place 2=b; o<-ring 1 252° place 9=i; d<-ring 3 3° place 15=s; y<-ring 4 32° place 1=a
+    otody (fRos.84) <- musa: [o sets the turn] t<-row 4° place 11=m; o<-ring 1 352° place 17=u; d<-ring 3 3° place 15=s; y<-ring 4 32° place 1=a
+    rody (fRos.86) <- vix: [r sets the turn] o<-ring 1 352° place 17=u; d<-ring 1 249° place 9=i; y<-row 30° place 15=s
+    rody (fRos.86) <- lux: [r sets the turn] o<-ring 1 252° place 10=l; d<-ring 1 355° place 17=u; y<-row 30° place 15=s
+  group 6:
+    otdar (fRos.121) <- ara: [o sets the turn] t<-ring 4 122° place 1=a; d<-ring 3 3° place 14=r; ar<-ring 1 340° place 1=a
+    ofaraiin (fRos.123) <- agir: [o sets the turn] f<-ring 4 17° place 1=a; a<-ring 1 159° place 7=g; r<-ring 4 70° place 9=i; aiin<-ring 3 260° place 14=r
+    okolar (fRos.124) <- bixa: [o sets the turn] k<-ring 3 126° place 2=b; o<-ring 1 252° place 9=i; l<-ring 4 286° place 15=s; ar<-ring 1 340° place 1=a
+    okchdy (fRos.125) <- atris: ?
+    okchdy (fRos.125) <- aussi: [o sets the turn] k<-ring 4 47° place 1=a; e<-ring 4 10° place 17=u; e<-ring 4 10° place 15=s; d<-ring 3 3° place 15=s; y<-ring 4 153° place 9=i
+    ykedy (fRos.126) <- musa: [y sets the turn] k<-ring 4 47° place 11=m; e<-ring 4 10° place 17=u; d<-ring 3 3° place 15=s; y<-ring 3 98° place 1=a
+    oteedy (fRos.127) <- atris: ?
+    oteedy (fRos.127) <- aussi: [o sets the turn] t<-ring 4 122° place 1=a; e<-ring 4 10° place 17=u; e<-ring 4 10° place 15=s; d<-ring 3 3° place 15=s; y<-ring 4 153° place 9=i
+    otosaiin (fRos.128) <- ara: [o sets the turn] t<-ring 4 122° place 1=a; o<-ring 1 282° place 14=r; saiin<-ring 1 302° place 1=a
+    otedy (fRos.130) <- musa: [o sets the turn] t<-row 4° place 11=m; e<-ring 4 10° place 17=u; d<-ring 3 3° place 15=s; y<-ring 4 32° place 1=a
+    okar (fRos.131) <- tes: [o sets the turn] k<-ring 4 47° place 16=t; a<-ring 1 159° place 5=e; r<-ring 1 199° place 15=s
+  group 7:
+    o?olc?hy (fRos.33) <- aussi: [o sets the turn] o<-row 309° place 1=a; l<-ring 4 128° place 17=u; e<-ring 4 10° place 15=s; e<-ring 4 10° place 15=s; y<-ring 4 153° place 9=i
+    okody (fRos.34) <- bixa: [o sets the turn] k<-ring 3 126° place 2=b; o<-ring 1 252° place 9=i; d<-ring 3 3° place 15=s; y<-ring 4 32° place 1=a
+    okas (fRos.38) <- tes: [o sets the turn] k<-ring 4 47° place 16=t; a<-ring 1 159° place 5=e; s<-ring 3 92° place 15=s
+    osal (fRos.41) <- tes: [o sets the turn] s<-ring 4 24° place 16=t; a<-ring 1 159° place 5=e; l<-ring 4 286° place 15=s
+    okor (fRos.43) <- vix: [o sets the turn] k<-ring 4 47° place 17=u; o<-ring 1 252° place 9=i; r<-ring 1 199° place 15=s
+    okor (fRos.43) <- ara: [o sets the turn] k<-ring 4 47° place 1=a; o<-ring 1 282° place 14=r; r<-ring 4 106° place 1=a
+    otchdy (fRos.45) <- atris: ?
+    otchdy (fRos.45) <- aussi: [o sets the turn] t<-ring 4 122° place 1=a; e<-ring 4 10° place 17=u; e<-ring 4 10° place 15=s; d<-ring 3 3° place 15=s; y<-ring 4 153° place 9=i
+    otoldy (fRos.45) <- breui: [o sets the turn] t<-ring 4 122° place 2=b; o<-ring 1 282° place 14=r; l<-ring 4 315° place 5=e; d<-ring 1 355° place 17=u; y<-ring 4 153° place 9=i
+    otoldy (fRos.45) <- aiunt: [o sets the turn] t<-ring 4 122° place 1=a; o<-ring 1 252° place 9=i; l<-ring 3 24° place 17=u; d<-ring 4 355° place 12=n; y<-ring 3 98° place 16=t
+    otoldy (fRos.45) <- aussi: [o sets the turn] t<-ring 4 122° place 1=a; o<-ring 1 352° place 17=u; l<-ring 4 286° place 15=s; d<-ring 3 3° place 15=s; y<-ring 4 153° place 9=i
+    otoldy (fRos.45) <- matur: [o sets the turn] t<-row 4° place 11=m; o<-row 309° place 1=a; l<-ring 3 24° place 16=t; d<-ring 1 355° place 17=u; y<-ring 3 98° place 14=r
+    otoldy (fRos.45) <- minii: [o sets the turn] t<-row 4° place 11=m; o<-ring 1 252° place 9=i; l<-ring 1 10° place 12=n; d<-ring 1 249° place 9=i; y<-ring 4 153° place 9=i
+    otoldy (fRos.45) <- abeas: [o sets the turn] t<-ring 4 122° place 1=a; o<-ring 3 28° place 2=b; l<-ring 4 315° place 5=e; d<-ring 1 355° place 1=a; y<-row 30° place 15=s
+    ofchedaiin (fRos.46) <- aussi: [o sets the turn] f<-ring 4 17° place 1=a; e<-ring 4 10° place 17=u; e<-ring 4 10° place 15=s; e<-ring 4 10° place 15=s; daiin<-ring 3 248° place 9=i
+  group 8:
+    ofary (fRos.88) <- ara: [o sets the turn] f<-ring 4 17° place 1=a; ar<-ring 4 90° place 14=r; y<-ring 4 32° place 1=a
+    ofary (fRos.88) <- agir: [o sets the turn] f<-ring 4 17° place 1=a; a<-ring 1 159° place 7=g; r<-ring 4 70° place 9=i; y<-ring 3 98° place 14=r
+    okady (fRos.89) <- agir: [o sets the turn] k<-ring 4 47° place 1=a; a<-ring 1 159° place 7=g; d<-ring 1 249° place 9=i; y<-ring 3 98° place 14=r
+    okady (fRos.89) <- degr: [o sets the turn] k<-ring 3 126° place 4=d; a<-ring 1 159° place 5=e; d<-ring 1 249° place 7=g; y<-ring 3 98° place 14=r
+    okchdy (fRos.90) <- atris: ?
+    okchdy (fRos.90) <- aussi: [o sets the turn] k<-ring 4 47° place 1=a; e<-ring 4 10° place 17=u; e<-ring 4 10° place 15=s; d<-ring 3 3° place 15=s; y<-ring 4 153° place 9=i
+  group ?:
+    olal (fRos.8) <- tes: ?
+    orary (fRos.9) <- ara: [o sets the turn] r<-ring 4 70° place 1=a; ar<-ring 4 90° place 14=r; y<-ring 4 32° place 1=a
+    orary (fRos.9) <- lux: [o sets the turn] r<-ring 4 323° place 10=l; ar<-ring 1 340° place 17=u; y<-row 30° place 15=s
+    orary (fRos.9) <- agir: [o sets the turn] r<-ring 4 70° place 1=a; a<-ring 1 159° place 7=g; r<-ring 4 70° place 9=i; y<-ring 3 98° place 14=r
+    otody (fRos.109) <- bixa: [o sets the turn] t<-ring 4 122° place 2=b; o<-ring 1 252° place 9=i; d<-ring 3 3° place 15=s; y<-ring 4 32° place 1=a
+    otody (fRos.109) <- musa: [o sets the turn] t<-row 4° place 11=m; o<-ring 1 352° place 17=u; d<-ring 3 3° place 15=s; y<-ring 4 32° place 1=a
+    otedy (fRos.111) <- musa: [o sets the turn] t<-row 4° place 11=m; e<-ring 4 10° place 17=u; d<-ring 3 3° place 15=s; y<-ring 4 32° place 1=a
+    oteoly (fRos.115) <- atris: [o sets the turn] t<-ring 4 122° place 1=a; e<-row 35° place 16=t; o<-ring 1 282° place 14=r; l<-ring 1 256° place 9=i; y<-row 30° place 15=s
+    chdy (fRos.151) <- vix: [e sets the turn] e<-ring 4 10° place 17=u; d<-ring 1 249° place 9=i; y<-row 30° place 15=s
+    chdy (fRos.151) <- ara: [e sets the turn] e<-ring 4 10° place 1=a; d<-ring 3 3° place 14=r; y<-ring 4 113° place 1=a
+    opchdy (fRos.156) <- istis: [o sets the turn] p<-row 175° place 9=i; e<-ring 4 10° place 15=s; e<-ring 4 10° place 16=t; d<-ring 1 249° place 9=i; y<-row 30° place 15=s
+  group II:
+    otol (fRos.149) <- ara: [o sets the turn] t<-ring 4 122° place 1=a; o<-ring 1 282° place 14=r; l<-ring 3 24° place 1=a
+
+== null b (best draw): other pages' labels x candidates: best setting sigma 48 step +quarter origin o dir ccw writes 59 labels; settings writing 2+: 11559, 3+: 11557, 4+: 11548
+  group 1:
+    chokaro (f89v2.4) <- sidus: [e sets the turn] e<-row 35° place 16=s; o<-ring 4 301° place 5=i; k<-ring 4 47° place 10=d; ar<-ring 4 90° place 14=u; o<-ring 4 301° place 16=s
+    otoly (f75v.37) <- luna: [o sets the turn] t<-ring 4 122° place 4=l; o<-ring 1 282° place 14=u; l<-row 314° place 2=n; y<-ring 1 101° place 13=a
+    otoly (f75v.37) <- mars: [o sets the turn] t<-ring 4 122° place 3=m; o<-ring 1 282° place 13=a; l<-ring 3 24° place 17=r; y<-ring 3 98° place 16=s
+    otoly (f75v.37) <- mons: [o sets the turn] t<-ring 4 122° place 3=m; o<-row 309° place 1=o; l<-row 314° place 2=n; y<-ring 3 98° place 16=s
+    ykeody (f67r2.5) <- porta: [y sets the turn] k<-ring 4 47° place 8=f; e<-ring 4 10° place 1=o; o<-ring 1 352° place 17=r; d<-ring 3 3° place 15=t; y<-ring 1 101° place 13=a
+    ykeody (f67r2.5) <- greco: [y sets the turn] k<-row 341° place 7=g; e<-ring 4 10° place 17=r; o<-ring 1 252° place 9=e; d<-ring 4 146° place 11=c; y<-ring 4 113° place 1=o
+  group 2:
+    eesydy (f67r2.2) <- torre: ?
+    otchdy (f68r1.23) <- murus: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+    otchar (f89v1.3) <- mars: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 13=a; e<-ring 4 10° place 17=r; ar<-ring 1 340° place 16=s
+    okchy (f67r2.5) <- mars: [o sets the turn] k<-ring 3 126° place 3=m; e<-ring 4 10° place 13=a; e<-ring 4 10° place 17=r; y<-ring 3 98° place 16=s
+    otory (f89v2.11) <- mars: [o sets the turn] t<-ring 4 122° place 3=m; o<-ring 1 282° place 13=a; r<-ring 4 70° place 17=r; y<-ring 3 98° place 16=s
+  group 3:
+    okal (f72v1.16) <- via: [o sets the turn] k<-ring 1 286° place 14=u; a<-ring 1 159° place 5=i; l<-ring 1 10° place 13=a
+    oteody (f73v.13) <- murus: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 14=u; o<-ring 1 352° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+    okodaly (f68r1.8) <- aquilo: [o sets the turn] k<-ring 1 286° place 13=a; o<-ring 3 357° place 11=c; d<-ring 3 3° place 14=u; a<-ring 1 159° place 5=i; l<-ring 4 315° place 4=l; y<-ring 4 32° place 1=o
+    ykchdy (f68r1.29) <- porta: [y sets the turn] k<-ring 4 47° place 8=f; e<-ring 4 10° place 1=o; e<-ring 4 10° place 17=r; d<-ring 3 3° place 15=t; y<-ring 1 101° place 13=a
+    otoshol (f68r2.27) <- murus: [o sets the turn] t<-ring 4 122° place 3=m; o<-ring 1 282° place 14=u; sh<-ring 3 201° place 17=r; o<-ring 1 282° place 14=u; l<-ring 3 24° place 16=s
+    chofary (f100r.4) <- terra: [e sets the turn] e<-ring 4 10° place 15=t; o<-ring 1 252° place 9=e; f<-ring 1 39° place 17=r; ar<-ring 1 340° place 17=r; y<-ring 1 101° place 13=a
+    chofary (f100r.4) <- torre: [e sets the turn] e<-ring 4 10° place 15=t; o<-row 309° place 1=o; f<-ring 1 39° place 17=r; ar<-ring 1 340° place 17=r; y<-ring 4 153° place 9=e
+    otcheo (f66r.82) <- murus: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; e<-ring 4 10° place 14=u; o<-ring 1 352° place 16=s
+    daiindy (f100r.5) <- sol: [d sets the turn] aiin<-ring 3 260° place 16=s; d<-ring 1 355° place 1=o; y<-ring 4 153° place 4=l
+  group 4:
+    otoldy (f99v.2) <- notus: [o sets the turn] t<-ring 4 122° place 2=n; o<-row 309° place 1=o; l<-ring 4 286° place 15=t; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+    otoldy (f99v.2) <- corus: [o sets the turn] t<-row 4° place 11=c; o<-row 309° place 1=o; l<-ring 3 24° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+    otoldy (f99v.2) <- murus: [o sets the turn] t<-ring 4 122° place 3=m; o<-ring 1 282° place 14=u; l<-ring 3 24° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+    okeolyd (f72v3.19) <- auster: [o sets the turn] k<-ring 1 286° place 13=a; e<-ring 4 10° place 14=u; o<-ring 1 352° place 16=s; l<-ring 4 286° place 15=t; y<-ring 4 153° place 9=e; d<-ring 1 355° place 17=r
+    cheor (f102v2.11) <- sole: ?
+    ches (f89r1.12) <- sol: ?
+    lkol (f84r.9) <- aer: [l sets the turn] k<-ring 1 286° place 13=a; o<-ring 1 252° place 9=e; l<-ring 3 24° place 17=r
+    lkol (f84r.9) <- ver: [l sets the turn] k<-ring 1 286° place 14=u; o<-ring 1 252° place 9=e; l<-ring 3 24° place 17=r
+    okols (f100r.21) <- luna: [o sets the turn] k<-ring 3 126° place 4=l; o<-ring 1 282° place 14=u; l<-row 314° place 2=n; s<-ring 3 92° place 13=a
+    okols (f100r.21) <- mars: [o sets the turn] k<-ring 3 126° place 3=m; o<-ring 1 282° place 13=a; l<-ring 3 24° place 17=r; s<-ring 4 137° place 16=s
+    okols (f100r.21) <- urbs: [o sets the turn] k<-ring 1 286° place 14=u; o<-ring 1 352° place 17=r; l<-ring 1 10° place 12=b; s<-ring 4 137° place 16=s
+    okols (f100r.21) <- mons: [o sets the turn] k<-ring 3 126° place 3=m; o<-row 309° place 1=o; l<-row 314° place 2=n; s<-ring 4 137° place 16=s
+  group 5:
+    ykchdy (f68r1.29) <- porta: [y sets the turn] k<-ring 4 47° place 8=f; e<-ring 4 10° place 1=o; e<-ring 4 10° place 17=r; d<-ring 3 3° place 15=t; y<-ring 1 101° place 13=a
+    loly (f84r.5) <- aer: [l sets the turn] o<-ring 1 282° place 13=a; l<-ring 1 256° place 9=e; y<-ring 4 32° place 17=r
+    loly (f84r.5) <- ver: [l sets the turn] o<-ring 1 282° place 14=u; l<-ring 1 256° place 9=e; y<-ring 4 32° place 17=r
+    loly (f84r.5) <- via: [l sets the turn] o<-ring 1 282° place 14=u; l<-ring 4 62° place 5=i; y<-ring 1 101° place 13=a
+    okeor (f73v.10) <- luna: [o sets the turn] k<-ring 3 126° place 4=l; e<-ring 4 10° place 14=u; o<-ring 4 301° place 2=n; r<-ring 1 199° place 13=a
+    okeor (f73v.10) <- mars: [o sets the turn] k<-ring 3 126° place 3=m; e<-ring 4 10° place 13=a; o<-ring 1 352° place 17=r; r<-ring 4 106° place 16=s
+    odor (f101v.17) <- sol: [o sets the turn] d<-ring 1 355° place 16=s; o<-row 309° place 1=o; r<-row 325° place 4=l
+    odor (f101v.17) <- aer: [o sets the turn] d<-ring 3 3° place 13=a; o<-ring 1 252° place 9=e; r<-ring 4 70° place 17=r
+    odor (f101v.17) <- ver: [o sets the turn] d<-ring 3 3° place 14=u; o<-ring 1 252° place 9=e; r<-ring 4 70° place 17=r
+    olsy (f99v.7) <- via: [o sets the turn] l<-ring 4 286° place 14=u; s<-ring 4 137° place 5=i; y<-ring 1 101° place 13=a
+    okeey (f72r2.12) <- mars: [o sets the turn] k<-ring 3 126° place 3=m; e<-ring 4 10° place 13=a; e<-ring 4 10° place 17=r; y<-ring 3 98° place 16=s
+    ykees (f67r2.12) <- pons: [y sets the turn] k<-ring 4 47° place 8=f; e<-ring 4 10° place 1=o; e<-ring 4 10° place 2=n; s<-ring 3 92° place 16=s
+    ykees (f67r2.12) <- fons: [y sets the turn] k<-ring 4 47° place 8=f; e<-ring 4 10° place 1=o; e<-ring 4 10° place 2=n; s<-ring 3 92° place 16=s
+    okalar (f72r2.8) <- ignis: [o sets the turn] k<-ring 3 126° place 5=i; a<-ring 1 159° place 7=g; l<-row 314° place 2=n; a<-ring 1 159° place 5=i; r<-ring 4 106° place 16=s
+    okal (f67v1.3) <- via: [o sets the turn] k<-ring 1 286° place 14=u; a<-ring 1 159° place 5=i; l<-ring 1 10° place 13=a
+  group 6:
+    dchdy (f100v.8) <- aqua: [d sets the turn] e<-ring 4 10° place 13=a; e<-ring 4 10° place 11=c; d<-ring 3 3° place 14=u; y<-ring 1 101° place 13=a
+    okchor (f68r2.15) <- murus: [o sets the turn] k<-ring 3 126° place 3=m; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; o<-ring 1 282° place 14=u; r<-ring 4 106° place 16=s
+    dchol (f68r3.10) <- aqua: [d sets the turn] e<-ring 4 10° place 13=a; e<-ring 4 10° place 11=c; o<-ring 1 282° place 14=u; l<-ring 1 10° place 13=a
+    otodol (f68v3.15) <- murus: [o sets the turn] t<-ring 4 122° place 3=m; o<-ring 1 282° place 14=u; d<-ring 1 355° place 17=r; o<-ring 1 282° place 14=u; l<-ring 3 24° place 16=s
+    olkar (f72v2.26) <- via: [o sets the turn] l<-ring 4 286° place 14=u; k<-ring 4 47° place 5=i; ar<-ring 4 90° place 13=a
+  group 7:
+    otory (f89v2.11) <- mars: [o sets the turn] t<-ring 4 122° place 3=m; o<-ring 1 282° place 13=a; r<-ring 4 70° place 17=r; y<-ring 3 98° place 16=s
+    dokor (f101v.5) <- urbs: ?
+    okor (f99r.8) <- aer: [o sets the turn] k<-ring 1 286° place 13=a; o<-ring 1 252° place 9=e; r<-ring 4 70° place 17=r
+    okor (f99r.8) <- ver: [o sets the turn] k<-ring 1 286° place 14=u; o<-ring 1 252° place 9=e; r<-ring 4 70° place 17=r
+    okol (f102v2.7) <- aer: [o sets the turn] k<-ring 1 286° place 13=a; o<-ring 1 252° place 9=e; l<-ring 3 24° place 17=r
+    okol (f102v2.7) <- ver: [o sets the turn] k<-ring 1 286° place 14=u; o<-ring 1 252° place 9=e; l<-ring 3 24° place 17=r
+    okol (f82v.44) <- aer: [o sets the turn] k<-ring 1 286° place 13=a; o<-ring 1 252° place 9=e; l<-ring 3 24° place 17=r
+    okol (f82v.44) <- ver: [o sets the turn] k<-ring 1 286° place 14=u; o<-ring 1 252° place 9=e; l<-ring 3 24° place 17=r
+    okal (f82r.36) <- via: [o sets the turn] k<-ring 1 286° place 14=u; a<-ring 1 159° place 5=i; l<-ring 1 10° place 13=a
+    okeeoraiin (f102v2.27) <- auster: [o sets the turn] k<-ring 1 286° place 13=a; e<-ring 4 10° place 14=u; e<-ring 4 10° place 16=s; o<-ring 1 282° place 15=t; r<-ring 4 70° place 9=e; aiin<-ring 4 343° place 17=r
+    okeeoraiin (f102v2.27) <- turris: [o sets the turn] k<-ring 1 286° place 15=t; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; o<-ring 1 352° place 17=r; r<-ring 1 163° place 5=i; aiin<-ring 4 343° place 16=s
+    otedol (f82v.47) <- murus: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 14=u; d<-ring 1 355° place 17=r; o<-ring 1 282° place 14=u; l<-ring 3 24° place 16=s
+  group 8:
+    okols (f100r.21) <- luna: [o sets the turn] k<-ring 3 126° place 4=l; o<-ring 1 282° place 14=u; l<-row 314° place 2=n; s<-ring 3 92° place 13=a
+    okols (f100r.21) <- mars: [o sets the turn] k<-ring 3 126° place 3=m; o<-ring 1 282° place 13=a; l<-ring 3 24° place 17=r; s<-ring 4 137° place 16=s
+    okols (f100r.21) <- urbs: [o sets the turn] k<-ring 1 286° place 14=u; o<-ring 1 352° place 17=r; l<-ring 1 10° place 12=b; s<-ring 4 137° place 16=s
+    okols (f100r.21) <- mons: [o sets the turn] k<-ring 3 126° place 3=m; o<-row 309° place 1=o; l<-row 314° place 2=n; s<-ring 4 137° place 16=s
+    okyd (f72r2.20) <- aer: [o sets the turn] k<-ring 1 286° place 13=a; y<-ring 4 153° place 9=e; d<-ring 1 355° place 17=r
+    okyd (f72r2.20) <- ver: [o sets the turn] k<-ring 1 286° place 14=u; y<-ring 4 153° place 9=e; d<-ring 1 355° place 17=r
+    okchdy (f78r.2) <- murus: [o sets the turn] k<-ring 3 126° place 3=m; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+  group 9:
+    okarchy (f83v.10) <- murus: [o sets the turn] k<-ring 3 126° place 3=m; ar<-ring 4 90° place 14=u; e<-ring 4 10° place 17=r; e<-ring 4 10° place 14=u; y<-ring 4 113° place 16=s
+    okeody (f102v1.3) <- murus: [o sets the turn] k<-ring 3 126° place 3=m; e<-ring 4 10° place 14=u; o<-ring 1 352° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+  group ?:
+    otoeeo (f68r2.22) <- notus: ?
+    otoeeo (f68r2.22) <- corus: ?
+    ololary (f83v.9) <- eurus: ?
+    ololary (f83v.9) <- terra: [o sets the turn] l<-ring 3 24° place 15=t; o<-ring 1 252° place 9=e; l<-ring 3 24° place 17=r; ar<-ring 1 340° place 17=r; y<-ring 1 101° place 13=a
+    ololary (f83v.9) <- porta: ?
+    ololary (f83v.9) <- murus: ?
+    ololary (f83v.9) <- torre: [o sets the turn] l<-ring 3 24° place 15=t; o<-row 309° place 1=o; l<-ring 3 24° place 17=r; ar<-ring 1 340° place 17=r; y<-ring 4 153° place 9=e
+    okar (f99r.2) <- via: [o sets the turn] k<-ring 1 286° place 14=u; a<-ring 1 159° place 5=i; r<-ring 1 199° place 13=a
+    dchdy (f100v.8) <- aqua: [d sets the turn] e<-ring 4 10° place 13=a; e<-ring 4 10° place 11=c; d<-ring 3 3° place 14=u; y<-ring 1 101° place 13=a
+    oteos (f69r.5) <- luna: [o sets the turn] t<-ring 4 122° place 4=l; e<-ring 4 10° place 14=u; o<-ring 4 301° place 2=n; s<-ring 3 92° place 13=a
+    oteos (f69r.5) <- mars: [o sets the turn] t<-ring 4 122° place 3=m; e<-ring 4 10° place 13=a; o<-ring 1 352° place 17=r; s<-ring 4 137° place 16=s
+    okchy (f67r2.5) <- mars: [o sets the turn] k<-ring 3 126° place 3=m; e<-ring 4 10° place 13=a; e<-ring 4 10° place 17=r; y<-ring 3 98° place 16=s
+    chol (f68r2.25) <- sol: [e sets the turn] e<-row 35° place 16=s; o<-row 309° place 1=o; l<-ring 3 24° place 4=l
+    okol (f73v.1) <- aer: [o sets the turn] k<-ring 1 286° place 13=a; o<-ring 1 252° place 9=e; l<-ring 3 24° place 17=r
+    okol (f73v.1) <- ver: [o sets the turn] k<-ring 1 286° place 14=u; o<-ring 1 252° place 9=e; l<-ring 3 24° place 17=r
+    okeody (f102v1.3) <- murus: [o sets the turn] k<-ring 3 126° place 3=m; e<-ring 4 10° place 14=u; o<-ring 1 352° place 17=r; d<-ring 3 3° place 14=u; y<-ring 4 113° place 16=s
+  group left of clock:
+    okeeoraiin (f102v2.27) <- auster: [o sets the turn] k<-ring 1 286° place 13=a; e<-ring 4 10° place 14=u; e<-ring 4 10° place 16=s; o<-ring 1 282° place 15=t; r<-ring 4 70° place 9=e; aiin<-ring 4 343° place 17=r
+    okeeoraiin (f102v2.27) <- turris: [o sets the turn] k<-ring 1 286° place 15=t; e<-ring 4 10° place 14=u; e<-ring 4 10° place 17=r; o<-ring 1 352° place 17=r; r<-ring 1 163° place 5=i; aiin<-ring 4 343° place 16=s
+
+
+######## machine: tolerance 0, every element
+
+== step 0: feasibility of ddssshx (fRos.14, RemoteFox's reading ddss{sh}x; units d d s s sh x; segmentations 1)
+  ddssshx: feasible at 340 of 340 (sigma, step); plaintexts per feasible setting median 192, max 240
+  other pages' labels of the shape AABBCD: none
+  other pages' labels of 6 units (206, 12 measured): feasible settings median 340, min 340, max 340: otchdy=340 cholar=340 ololal=340 otaldy=340 ytodal=340 ypaiin=340 ykecho=340 otalef=340 oeeeos=340 okoldy=340 odaiin=340 chtaly=340
+  feasible (sigma, step) of ddssshx: 0/none, 0/+1, 0/-1, 0/+quarter, 0/-quarter, 1/none, 1/+1, 1/-1, 1/+quarter, 1/-quarter, 2/none, 2/+1, 2/-1, 2/+quarter, 2/-quarter, 3/none, 3/+1, 3/-1, 3/+quarter, 3/-quarter, 4/none, 4/+1, 4/-1, 4/+quarter, 4/-quarter, 5/none, 5/+1, 5/-1, 5/+quarter, 5/-quarter, 6/none, 6/+1, 6/-1, 6/+quarter, 6/-quarter, 7/none, 7/+1, 7/-1, 7/+quarter, 7/-quarter, 8/none, 8/+1, 8/-1, 8/+quarter, 8/-quarter, 9/none, 9/+1, 9/-1, 9/+quarter, 9/-quarter, 10/none, 10/+1, 10/-1, 10/+quarter, 10/-quarter, 11/none, 11/+1, 11/-1, 11/+quarter, 11/-quarter ...
+  e.g. sigma 0 step none, alphabet origin a cw: 128 plaintexts, first ccaacb ccaacc ccaacf ccaacn ccaarb ccaarc ccaarf ccaarn ccllcb ccllcc ccllcf ccllcn
+
+==== tolerance 0, every element, mode same: one setting for the whole map
+
+fRos same (tolerance 0, every element): labels hit 15, null a max 17, null b max 20, excess -5, group max 6, group 5, null group max 7, near 84198, feasible 15, feasible null 20
+
+== map x candidates: best setting sigma 44 step +quarter origin o dir ccw writes 15 labels; settings writing 2+: 5263, 3+: 2990, 4+: 1747
+  group 2:
+    ofardy (fRos.16) <- terra: o<-ring 3 357° place 15=t; f<-row 350° place 9=e; ar<-ring 1 340° place 17=r; d<-ring 1 355° place 17=r; y<-ring 4 153° place 13=a
+    okody (fRos.55) <- terra: o<-ring 3 357° place 15=t; k<-ring 4 47° place 9=e; o<-ring 3 357° place 17=r; d<-ring 1 355° place 17=r; y<-ring 4 153° place 13=a
+  group 3:
+    osy (fRos.58) <- ver: o<-ring 1 282° place 14=u; s<-ring 4 137° place 9=e; y<-ring 3 98° place 17=r
+    okedy (fRos.104) <- terra: o<-ring 3 357° place 15=t; k<-ring 4 47° place 9=e; e<-ring 4 10° place 17=r; d<-ring 1 355° place 17=r; y<-ring 4 153° place 13=a
+  group 4:
+    okedy (fRos.24) <- terra: o<-ring 3 357° place 15=t; k<-ring 4 47° place 9=e; e<-ring 4 10° place 17=r; d<-ring 1 355° place 17=r; y<-ring 4 153° place 13=a
+    opar (fRos.27) <- ver: o<-ring 1 282° place 14=u; p<-row 175° place 9=e; ar<-ring 1 340° place 17=r
+    okory (fRos.30) <- terra: o<-ring 3 357° place 15=t; k<-ring 4 47° place 9=e; o<-ring 3 357° place 17=r; r<-ring 4 106° place 17=r; y<-ring 4 153° place 13=a
+  group 5:
+    opy (fRos.64) <- ver: o<-ring 1 282° place 14=u; p<-row 175° place 9=e; y<-ring 3 98° place 17=r
+    opar (fRos.68) <- ver: o<-ring 1 282° place 14=u; p<-row 175° place 9=e; ar<-ring 1 340° place 17=r
+    ols (fRos.75) <- ver: o<-ring 1 282° place 14=u; l<-ring 1 256° place 9=e; s<-ring 4 24° place 17=r
+    opy (fRos.81) <- ver: o<-ring 1 282° place 14=u; p<-row 175° place 9=e; y<-ring 3 98° place 17=r
+  group 6:
+    okar (fRos.131) <- ver: o<-ring 1 282° place 14=u; k<-ring 4 47° place 9=e; ar<-ring 1 340° place 17=r
+  group 7:
+    okody (fRos.34) <- terra: o<-ring 3 357° place 15=t; k<-ring 4 47° place 9=e; o<-ring 3 357° place 17=r; d<-ring 1 355° place 17=r; y<-ring 4 153° place 13=a
+  group ?:
+    oky (fRos.147) <- ver: o<-ring 1 282° place 14=u; k<-ring 4 47° place 9=e; y<-ring 3 98° place 17=r
+  group I:
+    dor (fRos.146) <- sol: d<-ring 3 3° place 16=s; o<-row 309° place 1=o; r<-row 325° place 4=l
+
+  projection through ddss{sh}x (fRos.14): 340 feasible (sigma, step) of 340; best setting among them writes 15 labels (all settings 15)
+
+  beside (post hoc): the clock in the corner as the setting
+    hands as directions 9 and 99 degrees: sigma [1, 2, 3, 18, 19, 20]: best 9 labels (nulls max 15); quarter steps only 9 (nulls 14)
+    hands as positions 336 and 147 degrees: sigma [27, 28, 29, 63, 64, 65]: best 10 labels (nulls max 16); quarter steps only 10 (nulls 16)
+    any sigma, quarter steps only: best 15 labels (nulls max 19)
+
+== null a (best draw): map x random Latin words: best setting sigma 40 step +quarter origin t dir ccw writes 17 labels; settings writing 2+: 6223, 3+: 3423, 4+: 1730
+  group 2:
+    okody (fRos.55) <- spume: o<-ring 3 357° place 2=s; k<-ring 3 126° place 11=f; o<-ring 3 357° place 17=u; d<-ring 3 3° place 6=m; y<-ring 1 101° place 12=e
+  group 3:
+    osy (fRos.58) <- cun: o<-ring 1 282° place 14=c; s<-ring 4 282° place 17=u; y<-ring 3 98° place 5=n
+    odl (fRos.59) <- gre: o<-ring 4 301° place 10=g; d<-row 319° place 3=r; l<-ring 1 10° place 12=e
+    okedy (fRos.104) <- spume: o<-ring 3 357° place 2=s; k<-ring 3 126° place 11=f; e<-ring 4 10° place 17=u; d<-ring 3 3° place 6=m; y<-ring 1 101° place 12=e
+    otedy (fRos.107) <- spume: o<-ring 3 357° place 2=s; t<-row 4° place 11=f; e<-ring 4 10° place 17=u; d<-ring 3 3° place 6=m; y<-ring 1 101° place 12=e
+  group 4:
+    okedy (fRos.24) <- spume: o<-ring 3 357° place 2=s; k<-ring 3 126° place 11=f; e<-ring 4 10° place 17=u; d<-ring 3 3° place 6=m; y<-ring 1 101° place 12=e
+    okory (fRos.30) <- spume: o<-ring 3 357° place 2=s; k<-ring 3 126° place 11=f; o<-ring 3 357° place 17=u; r<-ring 1 163° place 6=m; y<-ring 1 101° place 12=e
+  group 5:
+    otedy (fRos.72) <- spume: o<-ring 3 357° place 2=s; t<-row 4° place 11=f; e<-ring 4 10° place 17=u; d<-ring 3 3° place 6=m; y<-ring 1 101° place 12=e
+    otody (fRos.84) <- spume: o<-ring 3 357° place 2=s; t<-row 4° place 11=f; o<-ring 3 357° place 17=u; d<-ring 3 3° place 6=m; y<-ring 1 101° place 12=e
+  group 6:
+    otdar (fRos.121) <- spume: o<-ring 3 357° place 2=s; t<-row 4° place 11=f; d<-ring 1 355° place 17=u; a<-ring 1 159° place 6=m; r<-row 10° place 12=e
+    otedy (fRos.130) <- spume: o<-ring 3 357° place 2=s; t<-row 4° place 11=f; e<-ring 4 10° place 17=u; d<-ring 3 3° place 6=m; y<-ring 1 101° place 12=e
+  group 7:
+    okody (fRos.34) <- spume: o<-ring 3 357° place 2=s; k<-ring 3 126° place 11=f; o<-ring 3 357° place 17=u; d<-ring 3 3° place 6=m; y<-ring 1 101° place 12=e
+  group 8:
+    kary (fRos.90) <- cun: k<-ring 1 286° place 14=c; ar<-ring 1 340° place 17=u; y<-ring 3 98° place 5=n
+  group 9:
+    osaram (fRos.135) <- spume: o<-ring 3 357° place 2=s; s<-ring 1 98° place 11=f; ar<-ring 1 340° place 17=u; a<-ring 1 159° place 6=m; m<-ring 1 13° place 12=e
+  group ?:
+    orary (fRos.9) <- gerp: o<-ring 4 301° place 10=g; r<-row 10° place 12=e; ar<-ring 4 90° place 3=r; y<-ring 4 32° place 11=f
+    otody (fRos.109) <- spume: o<-ring 3 357° place 2=s; t<-row 4° place 11=f; o<-ring 3 357° place 17=u; d<-ring 3 3° place 6=m; y<-ring 1 101° place 12=e
+    otedy (fRos.111) <- spume: o<-ring 3 357° place 2=s; t<-row 4° place 11=f; e<-ring 4 10° place 17=u; d<-ring 3 3° place 6=m; y<-ring 1 101° place 12=e
+
+== null b (best draw): other pages' labels x candidates: best setting sigma 31 step none origin s dir cw writes 20 labels; settings writing 2+: 6213, 3+: 4567, 4+: 3410
+  group 1:
+    oky (f73v.25) <- via: o<-ring 1 282° place 14=u; k<-ring 4 47° place 6=i; y<-row 30° place 15=a
+  group 2:
+    dolary (f101v.16) <- venus: d<-ring 3 3° place 14=u; o<-ring 3 28° place 2=e; l<-ring 1 256° place 9=n; ar<-ring 4 90° place 14=u; y<-ring 1 101° place 12=s
+    olaiin (f82r.44) <- ver: o<-ring 1 282° place 14=u; l<-row 314° place 2=e; aiin<-ring 3 260° place 11=r
+  group 3:
+    oky (f99r.4) <- via: o<-ring 1 282° place 14=u; k<-ring 4 47° place 6=i; y<-row 30° place 15=a
+    ols (f67v1.12) <- ver: o<-ring 1 282° place 14=u; l<-row 314° place 2=e; s<-ring 1 98° place 11=r
+    darolsy (f83r.51) <- aqua: daro<-ring 3 285° place 15=a; l<-ring 3 24° place 17=c; s<-ring 3 92° place 14=u; y<-row 30° place 15=a
+    olaiin (f89v1.23) <- ver: o<-ring 1 282° place 14=u; l<-row 314° place 2=e; aiin<-ring 3 260° place 11=r
+  group 5:
+    ory (f75v.27) <- via: o<-ring 1 282° place 14=u; r<-ring 1 163° place 6=i; y<-row 30° place 15=a
+    oky (f99r.4) <- via: o<-ring 1 282° place 14=u; k<-ring 4 47° place 6=i; y<-row 30° place 15=a
+    sal (f70v1.3) <- via: s<-ring 3 92° place 14=u; a<-ring 1 159° place 6=i; l<-ring 4 286° place 15=a
+    oky (f68r3.15) <- via: o<-ring 1 282° place 14=u; k<-ring 4 47° place 6=i; y<-row 30° place 15=a
+  group 6:
+    ols (f67r2.2) <- ver: o<-ring 1 282° place 14=u; l<-row 314° place 2=e; s<-ring 1 98° place 11=r
+  group 8:
+    olaiin (f89v1.23) <- ver: o<-ring 1 282° place 14=u; l<-row 314° place 2=e; aiin<-ring 3 260° place 11=r
+  group 9:
+    olaiin (f82r.44) <- ver: o<-ring 1 282° place 14=u; l<-row 314° place 2=e; aiin<-ring 3 260° place 11=r
+  group ?:
+    dal (f69r.19) <- via: d<-ring 3 3° place 14=u; a<-ring 1 159° place 6=i; l<-ring 4 286° place 15=a
+    oky (f68r3.15) <- via: o<-ring 1 282° place 14=u; k<-ring 4 47° place 6=i; y<-row 30° place 15=a
+    sodar (f89r2.17) <- ver: s<-ring 3 92° place 14=u; o<-ring 3 28° place 2=e; dar<-ring 4 166° place 11=r
+    day (f68r3.10) <- via: d<-ring 3 3° place 14=u; a<-ring 1 159° place 6=i; y<-row 30° place 15=a
+  group II:
+    lkol (f84r.9) <- aqua: l<-ring 4 286° place 15=a; k<-ring 3 126° place 17=c; o<-ring 1 282° place 14=u; l<-ring 4 286° place 15=a
+  group V:
+    ory (f75v.27) <- via: o<-ring 1 282° place 14=u; r<-ring 1 163° place 6=i; y<-row 30° place 15=a
+
+==== tolerance 0, every element, mode first: the first sign sets the turn, the rest is the body
+
+fRos first (tolerance 0, every element): labels hit 17, null a max 18, null b max 16, excess -1, group max 4, group 5, null group max 6, near 39488, feasible 17, feasible null 18
+
+== map x candidates: best setting sigma 59 step -1 origin d dir ccw writes 17 labels; settings writing 2+: 3867, 3+: 1925, 4+: 900
+  group 2:
+    okody (fRos.55) <- mare: [o sets the turn] k<-ring 4 47° place 11=m; o<-ring 4 99° place 4=a; d<-ring 1 249° place 8=r; y<-ring 4 153° place 17=e
+  group 3:
+    otodar (fRos.102) <- mare: [o sets the turn] t<-row 4° place 11=m; o<-ring 4 99° place 4=a; d<-ring 1 249° place 8=r; ar<-ring 1 340° place 17=e
+    otedaiin (fRos.103) <- mare: [o sets the turn] t<-row 4° place 11=m; e<-ring 4 10° place 4=a; d<-ring 1 249° place 8=r; aiin<-ring 3 260° place 17=e
+    okedy (fRos.104) <- mare: [o sets the turn] k<-ring 4 47° place 11=m; e<-ring 4 10° place 4=a; d<-ring 1 249° place 8=r; y<-ring 4 153° place 17=e
+    otedy (fRos.107) <- mare: [o sets the turn] t<-row 4° place 11=m; e<-ring 4 10° place 4=a; d<-ring 1 249° place 8=r; y<-ring 4 153° place 17=e
+  group 4:
+    okedy (fRos.24) <- mare: [o sets the turn] k<-ring 4 47° place 11=m; e<-ring 4 10° place 4=a; d<-ring 1 249° place 8=r; y<-ring 4 153° place 17=e
+    okory (fRos.30) <- sole: [o sets the turn] k<-row 341° place 7=s; o<-ring 1 252° place 9=o; r<-row 10° place 12=l; y<-ring 4 153° place 17=e
+  group 5:
+    otedy (fRos.72) <- mare: [o sets the turn] t<-row 4° place 11=m; e<-ring 4 10° place 4=a; d<-ring 1 249° place 8=r; y<-ring 4 153° place 17=e
+    otody (fRos.84) <- mare: [o sets the turn] t<-row 4° place 11=m; o<-ring 4 99° place 4=a; d<-ring 1 249° place 8=r; y<-ring 4 153° place 17=e
+  group 6:
+    okolar (fRos.124) <- mare: [o sets the turn] k<-ring 4 47° place 11=m; o<-ring 4 99° place 4=a; l<-ring 3 24° place 8=r; ar<-ring 1 340° place 17=e
+    okolar (fRos.124) <- sole: [o sets the turn] k<-row 341° place 7=s; o<-ring 1 252° place 9=o; l<-ring 1 10° place 12=l; ar<-ring 1 340° place 17=e
+    otedy (fRos.130) <- mare: [o sets the turn] t<-row 4° place 11=m; e<-ring 4 10° place 4=a; d<-ring 1 249° place 8=r; y<-ring 4 153° place 17=e
+  group 7:
+    okody (fRos.34) <- mare: [o sets the turn] k<-ring 4 47° place 11=m; o<-ring 4 99° place 4=a; d<-ring 1 249° place 8=r; y<-ring 4 153° place 17=e
+    okor (fRos.43) <- sol: [o sets the turn] k<-row 341° place 7=s; o<-ring 1 252° place 9=o; r<-row 10° place 12=l
+  group 8:
+    ofary (fRos.88) <- ver: [o sets the turn] f<-ring 4 17° place 5=u; ar<-ring 1 340° place 17=e; y<-ring 4 113° place 8=r
+  group ?:
+    orary (fRos.9) <- aer: [o sets the turn] r<-row 325° place 4=a; ar<-ring 1 340° place 17=e; y<-ring 4 113° place 8=r
+    orary (fRos.9) <- ver: [o sets the turn] r<-ring 4 106° place 5=u; ar<-ring 1 340° place 17=e; y<-ring 4 113° place 8=r
+    otody (fRos.109) <- mare: [o sets the turn] t<-row 4° place 11=m; o<-ring 4 99° place 4=a; d<-ring 1 249° place 8=r; y<-ring 4 153° place 17=e
+    otedy (fRos.111) <- mare: [o sets the turn] t<-row 4° place 11=m; e<-ring 4 10° place 4=a; d<-ring 1 249° place 8=r; y<-ring 4 153° place 17=e
+
+  projection through ddss{sh}x (fRos.14): 340 feasible (sigma, step) of 340; best setting among them writes 17 labels (all settings 17)
+
+  beside (post hoc): the clock in the corner as the setting
+    hands as directions 9 and 99 degrees: sigma [1, 2, 3, 18, 19, 20]: best 11 labels (nulls max 15); quarter steps only 11 (nulls 15)
+    hands as positions 336 and 147 degrees: sigma [27, 28, 29, 63, 64, 65]: best 10 labels (nulls max 15); quarter steps only 9 (nulls 15)
+    any sigma, quarter steps only: best 15 labels (nulls max 18)
+
+== null a (best draw): map x random Latin words: best setting sigma 21 step +quarter origin i dir cw writes 18 labels; settings writing 2+: 4274, 3+: 2615, 4+: 1539
+  group 1:
+    orarol (fRos.17) <- pila: [o sets the turn] r<-ring 1 199° place 14=f; ar<-ring 1 340° place 17=i; o<-row 309° place 1=l; l<-ring 1 256° place 9=a
+    orarol (fRos.17) <- dice: [o sets the turn] r<-row 10° place 12=d; ar<-ring 1 340° place 17=i; o<-ring 3 28° place 11=c; l<-ring 4 38° place 13=e
+  group 2:
+    okody (fRos.55) <- dixt: [o sets the turn] k<-ring 3 126° place 12=d; o<-ring 1 352° place 17=i; d<-ring 3 3° place 6=s; y<-ring 3 98° place 7=t
+  group 3:
+    otedaiin (fRos.103) <- duxi: [o sets the turn] t<-ring 4 122° place 12=d; e<-ring 4 10° place 8=u; d<-ring 3 3° place 6=s; aiin<-ring 4 343° place 17=i
+    okedy (fRos.104) <- duxi: [o sets the turn] k<-ring 3 126° place 12=d; e<-ring 4 10° place 8=u; d<-ring 3 3° place 6=s; y<-ring 4 153° place 17=i
+    xoltedy (fRos.105) <- ursino: [x sets the turn] o<-ring 3 28° place 8=u; l<-ring 3 24° place 5=r; t<-ring 4 122° place 6=s; e<-ring 4 10° place 17=i; d<-row 319° place 3=n; y<-ring 3 98° place 4=o
+    otedy (fRos.107) <- duxi: [o sets the turn] t<-ring 4 122° place 12=d; e<-ring 4 10° place 8=u; d<-ring 3 3° place 6=s; y<-ring 4 153° place 17=i
+  group 4:
+    okedy (fRos.24) <- duxi: [o sets the turn] k<-ring 3 126° place 12=d; e<-ring 4 10° place 8=u; d<-ring 3 3° place 6=s; y<-ring 4 153° place 17=i
+    okory (fRos.30) <- dixt: [o sets the turn] k<-ring 3 126° place 12=d; o<-ring 1 352° place 17=i; r<-ring 1 163° place 6=s; y<-ring 3 98° place 7=t
+  group 5:
+    otedy (fRos.72) <- duxi: [o sets the turn] t<-ring 4 122° place 12=d; e<-ring 4 10° place 8=u; d<-ring 3 3° place 6=s; y<-ring 4 153° place 17=i
+    otody (fRos.84) <- dixt: [o sets the turn] t<-ring 4 122° place 12=d; o<-ring 1 352° place 17=i; d<-ring 3 3° place 6=s; y<-ring 3 98° place 7=t
+    rody (fRos.86) <- aut: [r sets the turn] o<-ring 1 252° place 9=a; d<-ring 1 249° place 8=u; y<-ring 4 113° place 7=t
+  group 6:
+    otdar (fRos.121) <- duxi: [o sets the turn] t<-ring 4 122° place 12=d; d<-ring 1 249° place 8=u; a<-ring 1 159° place 6=s; r<-ring 4 323° place 17=i
+    otedy (fRos.130) <- duxi: [o sets the turn] t<-ring 4 122° place 12=d; e<-ring 4 10° place 8=u; d<-ring 3 3° place 6=s; y<-ring 4 153° place 17=i
+  group 7:
+    okody (fRos.34) <- dixt: [o sets the turn] k<-ring 3 126° place 12=d; o<-ring 1 352° place 17=i; d<-ring 3 3° place 6=s; y<-ring 3 98° place 7=t
+  group 8:
+    ofary (fRos.88) <- aut: [o sets the turn] f<-row 350° place 9=a; ar<-ring 4 90° place 8=u; y<-ring 3 98° place 7=t
+  group 9:
+    osaram (fRos.135) <- duxi: [o sets the turn] s<-ring 4 24° place 12=d; ar<-ring 4 90° place 8=u; a<-ring 1 159° place 6=s; m<-ring 4 330° place 17=i
+  group ?:
+    otody (fRos.109) <- dixt: [o sets the turn] t<-ring 4 122° place 12=d; o<-ring 1 352° place 17=i; d<-ring 3 3° place 6=s; y<-ring 3 98° place 7=t
+    otedy (fRos.111) <- duxi: [o sets the turn] t<-ring 4 122° place 12=d; e<-ring 4 10° place 8=u; d<-ring 3 3° place 6=s; y<-ring 4 153° place 17=i
+
+== null b (best draw): other pages' labels x candidates: best setting sigma 38 step -1 origin o dir ccw writes 16 labels; settings writing 2+: 4926, 3+: 2989, 4+: 1814
+  group 1:
+    otear (f70v1.17) <- aer: [o sets the turn] t<-ring 4 122° place 13=a; e<-ring 4 10° place 9=e; ar<-ring 1 340° place 17=r
+  group 2:
+    okear (f68r1.16) <- ver: [o sets the turn] k<-ring 1 286° place 14=u; e<-ring 4 10° place 9=e; ar<-ring 1 340° place 17=r
+  group 4:
+    okodar (f67r2.67) <- ver: [o sets the turn] k<-ring 1 286° place 14=u; o<-ring 1 252° place 9=e; dar<-ring 4 166° place 17=r
+  group 5:
+    okos (f68r3.13) <- ver: [o sets the turn] k<-ring 1 286° place 14=u; o<-ring 1 252° place 9=e; s<-ring 4 137° place 17=r
+    okary (f80r.5) <- ver: [o sets the turn] k<-ring 1 286° place 14=u; ar<-ring 4 90° place 9=e; y<-ring 4 153° place 17=r
+    okary (f72v3.27) <- ver: [o sets the turn] k<-ring 1 286° place 14=u; ar<-ring 4 90° place 9=e; y<-ring 4 153° place 17=r
+    okos (f99r.33) <- ver: [o sets the turn] k<-ring 1 286° place 14=u; o<-ring 1 252° place 9=e; s<-ring 4 137° place 17=r
+  group 6:
+    orol (f100r.18) <- ver: [o sets the turn] r<-ring 1 199° place 14=u; o<-ring 1 252° place 9=e; l<-ring 4 128° place 17=r
+  group 7:
+    okodar (f67r2.63) <- ver: [o sets the turn] k<-ring 1 286° place 14=u; o<-ring 1 252° place 9=e; dar<-ring 4 166° place 17=r
+    oteo (f70v1.15) <- aer: [o sets the turn] t<-ring 4 122° place 13=a; e<-ring 4 10° place 9=e; o<-ring 1 352° place 17=r
+  group 8:
+    loly (f84r.5) <- ver: [l sets the turn] o<-ring 1 282° place 14=u; l<-ring 1 256° place 9=e; y<-ring 4 153° place 17=r
+  group ?:
+    okey (f72v3.5) <- ver: [o sets the turn] k<-ring 1 286° place 14=u; e<-ring 4 10° place 9=e; y<-ring 4 153° place 17=r
+    okary (f99r.11) <- ver: [o sets the turn] k<-ring 1 286° place 14=u; ar<-ring 4 90° place 9=e; y<-ring 4 153° place 17=r
+    okary (f73r.23) <- ver: [o sets the turn] k<-ring 1 286° place 14=u; ar<-ring 4 90° place 9=e; y<-ring 4 153° place 17=r
+    otor (f99v.3) <- aer: [o sets the turn] t<-ring 4 122° place 13=a; o<-ring 1 252° place 9=e; r<-ring 4 323° place 17=r
+  group II:
+    otol (f101v.3) <- aer: [o sets the turn] t<-ring 4 122° place 13=a; o<-ring 1 252° place 9=e; l<-ring 4 128° place 17=r
+
+
+######## machine: tolerance 0, the row element where the row has the sign
+
+== step 0: feasibility of ddssshx (fRos.14, RemoteFox's reading ddss{sh}x; units d d s s sh x; segmentations 1)
+  ddssshx: feasible at 340 of 340 (sigma, step); plaintexts per feasible setting median 10, max 10
+  other pages' labels of the shape AABBCD: none
+  other pages' labels of 6 units (206, 12 measured): feasible settings median 340, min 340, max 340: oeeeos=340 olaiin=340 okaldy=340 chytos=340 otshshdy=340 ykeody=340 okaiin=340 otedal=340 soaiin=340 otedol=340 otalam=340 otarar=340
+  feasible (sigma, step) of ddssshx: 0/none, 0/+1, 0/-1, 0/+quarter, 0/-quarter, 1/none, 1/+1, 1/-1, 1/+quarter, 1/-quarter, 2/none, 2/+1, 2/-1, 2/+quarter, 2/-quarter, 3/none, 3/+1, 3/-1, 3/+quarter, 3/-quarter, 4/none, 4/+1, 4/-1, 4/+quarter, 4/-quarter, 5/none, 5/+1, 5/-1, 5/+quarter, 5/-quarter, 6/none, 6/+1, 6/-1, 6/+quarter, 6/-quarter, 7/none, 7/+1, 7/-1, 7/+quarter, 7/-quarter, 8/none, 8/+1, 8/-1, 8/+quarter, 8/-quarter, 9/none, 9/+1, 9/-1, 9/+quarter, 9/-quarter, 10/none, 10/+1, 10/-1, 10/+quarter, 10/-quarter, 11/none, 11/+1, 11/-1, 11/+quarter, 11/-quarter ...
+  e.g. sigma 0 step none, alphabet origin a cw: 8 plaintexts, first ccaacf ccaarf ccllcf ccllrf ccmmcf ccmmrf ccrrcf ccrrrf
+
+==== tolerance 0, the row element where the row has the sign, mode same: one setting for the whole map
+
+fRos same (tolerance 0, the row element where the row has the sign): labels hit 3, null a max 6, null b max 3, excess -3, group max 1, group ?, null group max 3, near 1664, feasible 3, feasible null 6
+
+== map x candidates: best setting sigma 0 step none origin u dir ccw writes 3 labels; settings writing 2+: 391, 3+: 140, 4+: 0
+  group 2:
+    opaiin (fRos.49) <- via: o<-row 309° place 1=u; p<-row 175° place 9=i; aiin<-ring 4 343° place 17=a
+  group 4:
+    opar (fRos.27) <- via: o<-row 309° place 1=u; p<-row 175° place 9=i; ar<-ring 1 340° place 17=a
+  group 5:
+    opar (fRos.68) <- via: o<-row 309° place 1=u; p<-row 175° place 9=i; ar<-ring 1 340° place 17=a
+
+  projection through ddss{sh}x (fRos.14): 340 feasible (sigma, step) of 340; best setting among them writes 3 labels (all settings 3)
+
+  beside (post hoc): the clock in the corner as the setting
+    hands as directions 9 and 99 degrees: sigma [1, 2, 3, 18, 19, 20]: best 3 labels (nulls max 3); quarter steps only 3 (nulls 3)
+    hands as positions 336 and 147 degrees: sigma [27, 28, 29, 63, 64, 65]: best 3 labels (nulls max 5); quarter steps only 3 (nulls 5)
+    any sigma, quarter steps only: best 3 labels (nulls max 5)
+
+== null a (best draw): map x random Latin words: best setting sigma 60 step +1 origin e dir cw writes 6 labels; settings writing 2+: 345, 3+: 99, 4+: 19
+  group 2:
+    opaiin (fRos.49) <- rem: o<-row 309° place 1=r; p<-row 175° place 9=e; aiin<-ring 3 260° place 15=m
+  group 3:
+    osy (fRos.58) <- rem: o<-row 309° place 1=r; s<-ring 4 137° place 9=e; y<-row 30° place 15=m
+  group 4:
+    opar (fRos.27) <- rem: o<-row 309° place 1=r; p<-row 175° place 9=e; ar<-ring 4 90° place 15=m
+  group 5:
+    opy (fRos.64) <- rem: o<-row 309° place 1=r; p<-row 175° place 9=e; y<-row 30° place 15=m
+    opar (fRos.68) <- rem: o<-row 309° place 1=r; p<-row 175° place 9=e; ar<-ring 4 90° place 15=m
+    opy (fRos.81) <- rem: o<-row 309° place 1=r; p<-row 175° place 9=e; y<-row 30° place 15=m
+
+== null b (best draw): other pages' labels x candidates: best setting sigma 5 step none origin i dir cw writes 3 labels; settings writing 2+: 354, 3+: 5, 4+: 0
+  group 3:
+    aro (f99r.6) <- sol: a<-ring 1 159° place 6=s; r<-row 325° place 4=o; o<-row 309° place 1=l
+    dararda? (f88v.30) <- mons: dar<-ring 4 166° place 2=m; ar<-ring 4 90° place 4=o; d<-row 319° place 3=n; a<-ring 1 159° place 6=s
+  group ?:
+    aro (f99r.6) <- sol: a<-ring 1 159° place 6=s; r<-row 325° place 4=o; o<-row 309° place 1=l
+
+==== tolerance 0, the row element where the row has the sign, mode first: the first sign sets the turn, the rest is the body
+
+fRos first (tolerance 0, the row element where the row has the sign): labels hit 2, null a max 3, null b max 2, excess -1, group max 1, group ?, null group max 2, near 2244, feasible 2, feasible null 3
+
+== map x candidates: best setting sigma 0 step +1 origin n dir cw writes 2 labels; settings writing 2+: 36, 3+: 0, 4+: 0
+  group 2:
+    ytedar (fRos.13) <- ver: [y sets the turn] t<-row 4° place 11=u; e<-row 35° place 16=e; dar<-ring 4 166° place 8=r
+  group 5:
+    ytedar (fRos.73) <- ver: [y sets the turn] t<-row 4° place 11=u; e<-row 35° place 16=e; dar<-ring 4 166° place 8=r
+
+  projection through ddss{sh}x (fRos.14): 340 feasible (sigma, step) of 340; best setting among them writes 2 labels (all settings 2)
+
+  beside (post hoc): the clock in the corner as the setting
+    hands as directions 9 and 99 degrees: sigma [1, 2, 3, 18, 19, 20]: best 2 labels (nulls max 3); quarter steps only 2 (nulls 3)
+    hands as positions 336 and 147 degrees: sigma [27, 28, 29, 63, 64, 65]: best 2 labels (nulls max 2); quarter steps only 2 (nulls 2)
+    any sigma, quarter steps only: best 2 labels (nulls max 3)
+
+== null a (best draw): map x random Latin words: best setting sigma 20 step -quarter origin g dir cw writes 3 labels; settings writing 2+: 94, 3+: 8, 4+: 0
+  group 5:
+    ypal (fRos.76) <- quo: [y sets the turn] p<-row 175° place 9=c; a<-ring 1 159° place 6=u; l<-row 314° place 2=o
+  group 7:
+    osal (fRos.41) <- quo: [o sets the turn] s<-ring 4 282° place 9=c; a<-ring 1 159° place 6=u; l<-row 314° place 2=o
+  group 8:
+    ofary (fRos.88) <- qui: [o sets the turn] f<-row 350° place 9=c; ar<-ring 4 90° place 6=u; y<-row 30° place 15=i
+
+== null b (best draw): other pages' labels x candidates: best setting sigma 0 step +1 origin h dir cw writes 2 labels; settings writing 2+: 15, 3+: 0, 4+: 0
+  group 5:
+    okear (f68r1.16) <- via: [o sets the turn] k<-row 341° place 7=u; e<-row 35° place 16=i; ar<-ring 4 90° place 8=a
+    okear (f68r1.16) <- via: [o sets the turn] k<-row 341° place 7=u; e<-row 35° place 16=i; ar<-ring 4 90° place 8=a
+
+==============================================================================================================
+CONTROL TABLE (rosette_known_text): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                 labels hit                 null a max                 null b max                     excess                  group max                   feasible              feasible null
+  fRos same                        1                     61.000                     62.000                     68.000                     -7.000                     16.000                     61.000                     68.000
+  fRos first                       1                     48.000                     56.000                     59.000                    -11.000                     10.000                     48.000                     59.000
+  tolerance 0, every element machine (post hoc)     2     16.000 [15.000 17.000]     17.500 [17.000 18.000]     18.000 [16.000 20.000]     -3.000 [-5.000 -1.000]        5.000 [4.000 6.000]     16.000 [15.000 17.000]     19.000 [18.000 20.000]
+  tolerance 0, the row element where the row has the sign machine (post hoc)     2        2.500 [2.000 3.000]        4.500 [3.000 6.000]        2.500 [2.000 3.000]     -2.000 [-3.000 -1.000]        1.000 [1.000 1.000]        2.500 [2.000 3.000]        4.500 [3.000 6.000]
+
+CHECKS (fixed in the registration)
+
+VERDICT (rule: excess > 0 per unit)
+  fRos same            value -7  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  fRos first           value -11  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  VERDICT: weak
+  rule sha256 4ed736511e6559321c6db211902912a75667b9e6cbfa27204767a777bbe0572b, registered 2026-10-26T19:25:55Z; 6 rows, 749 s
