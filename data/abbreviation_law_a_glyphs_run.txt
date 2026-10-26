@@ -1,0 +1,172 @@
+Does frequency buy shortness in the manuscript (the law of abbreviation)? A code book with code words of a fixed
+shape gives the common words no shorter spelling; a language and every letter or syllable substitution of it does.
+codeword_grammar (7d74e12f): code words assigned by Zipf to the shortest come out short (2.8 to 3.4 units) with an
+independent frame; the hands write 4.3 to 4.5 units and choose the front and the back frame together.
+
+reading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3, first 10000 tokens each
+
+Prediction of voynich-24 (written before the run, as given by the controller): Latin clearly negative (rho -0.3 to
+  -0.5); the hands near 0 or weakly negative; the sd of the length narrower; the full frame alike in every decile ->
+  "frequency buys no shortness in the manuscript" (the signature of a code with a fixed shape). The opposite result
+  speaks against the code model.
+Prediction of the agent (written before the run; known beforehand: the hands' commonest words in units are short -
+  daiin = d aiin 2 units, aiin 1, ol 2, or 2, ar 1, s 1, y 1 - beside longer ones eeedy 5, qokeey 6, qokeedy 7):
+  Latin letters rho -0.25 to -0.45 (all types; hapaxes tie), syllables -0.2 to -0.4; italianmed alike.
+  hands rho -0.15 to -0.35, clearly below the null (z < -10): the manuscript does show a law of abbreviation,
+  weaker than Latin or as strong; against voynich-24.
+  sd / mean of the length: hands 0.35 to 0.45, Latin letters 0.5 to 0.6 (narrower in the hands).
+  full frame: rises from the commonest decile (0.2 to 0.4) to the rarest (0.5 to 0.7); not alike.
+Checks (pass rules, fixed before the run): POS and NEG in the docstring.
+Changes of the tool after a look at the manuscript: none.
+
+==============================================================================================================
+MANUSCRIPT
+  text                                rho          z  null mean       rho2      types       mean         sd         cv
+  hand 1                           -0.335    -17.355      0.001     -0.230   2470.000      4.874      1.828      0.375
+  hand 2                           -0.294    -13.107     -0.000     -0.231   2026.000      5.059      1.834      0.363
+  hand 3                           -0.334    -16.545     -0.001     -0.217   2658.000      5.292      1.845      0.349
+  hand 1, rs_hook                  -0.336    -15.189      0.001     -0.233   2408.000      4.874      1.828      0.375
+  hand 2, rs_hook                  -0.298    -12.508     -0.003     -0.224   1980.000      5.059      1.834      0.363
+  hand 3, rs_hook                  -0.341    -16.480     -0.000     -0.217   2596.000      5.292      1.845      0.349
+
+  hand 1: token deciles by the count of the type (1 = commonest)
+    decile  types  median count  length     sd   front   back   full
+         1      4           263    3.93   1.46   0.669  0.331  0.000
+         2     10           109    3.44   1.08   0.431  0.595  0.026
+         3     14            75    3.91   1.44   0.614  0.590  0.204
+         4     24            42    4.19   1.28   0.565  0.798  0.363
+         5     37            28    4.96   1.69   0.571  0.809  0.380
+         6     75            13    4.83   1.65   0.589  0.744  0.357
+         7    153             7    5.14   1.44   0.605  0.793  0.409
+         8    346             3    5.45   1.62   0.618  0.807  0.429
+         9    814             1    6.13   1.70   0.622  0.818  0.457
+        10   1000             1    6.75   1.84   0.632  0.847  0.487
+
+  hand 2: token deciles by the count of the type (1 = commonest)
+    decile  types  median count  length     sd   front   back   full
+         1      4           281    4.61   1.68   0.448  0.719  0.167
+         2      8           154    4.77   1.72   1.000  0.448  0.448
+         3     11           109    4.20   1.59   0.699  0.623  0.322
+         4     17            62    4.79   1.76   0.869  0.803  0.672
+         5     28            37    4.27   1.63   0.661  0.667  0.328
+         6     44            25    5.12   1.46   0.641  0.849  0.490
+         7     86            12    4.86   1.65   0.641  0.720  0.361
+         8    204             5    5.38   1.59   0.670  0.772  0.462
+         9    631             2    5.97   1.85   0.645  0.786  0.449
+        10   1000             1    6.64   1.90   0.718  0.836  0.558
+
+  hand 3: token deciles by the count of the type (1 = commonest)
+    decile  types  median count  length     sd   front   back   full
+         1      7           171    4.45   1.74   0.828  0.482  0.310
+         2     11           111    4.50   1.93   0.784  0.661  0.445
+         3     18            60    4.67   1.22   0.708  0.932  0.640
+         4     29            34    4.48   1.68   0.781  0.640  0.421
+         5     50            20    5.25   1.38   0.569  0.853  0.422
+         6     90            12    5.15   1.40   0.610  0.837  0.447
+         7    185             6    5.29   1.67   0.663  0.754  0.421
+         8    395             3    5.74   1.66   0.686  0.796  0.502
+         9    879             1    6.52   1.78   0.676  0.850  0.533
+        10   1000             1    6.88   1.94   0.635  0.884  0.525
+  [16 s]
+
+==============================================================================================================
+LATIN: 25 texts
+  latin_aegidius_corboliensis_medicaminum                    letters rho -0.219 (z -16.0)  syllables rho -0.192 (z -13.6)
+
+  latin_aegidius_corboliensis_medicaminum, letters: token deciles by the count of the type (1 = commonest)
+    decile  types  median count  length     sd
+         1     10           106    2.57   1.14
+         2     41            27    4.04   1.79
+         3    103            10    5.53   1.89
+         4    200             5    6.12   1.82
+         5    309             3    6.58   1.82
+         6    467             2    6.84   1.95
+         7    706             2    7.25   2.11
+         8   1000             1    7.37   1.93
+         9   1000             1    7.45   2.02
+        10   1000             1    7.38   1.87
+  latin_alphita                                              letters rho -0.186 (z -11.4)  syllables rho -0.185 (z -12.5)
+  latin_bacon_secretum_secretorum                            letters rho -0.246 (z -13.7)  syllables rho -0.219 (z -13.1)
+  latin_baldo_novus_esopus: 9058 words, left out (under 10000)
+  latin_bernard_gordon_de_crisi                              letters rho -0.221 (z -10.8)  syllables rho -0.203 (z -10.9)
+  latin_carpini_historia_mongalorum                          letters rho -0.285 (z -16.5)  syllables rho -0.267 (z -14.8)
+  latin_de_bury_philobiblon                                  letters rho -0.265 (z -18.8)  syllables rho -0.251 (z -18.1)
+  latin_de_mirabilibus_mundi: 9277 words, left out (under 10000)
+  latin_gesta_romanorum                                      letters rho -0.366 (z -20.7)  syllables rho -0.332 (z -18.6)
+  latin_herbarium_egerton747                                 letters rho -0.243 (z -12.8)  syllables rho -0.218 (z -11.3)
+  latin_kalila_et_dimna                                      letters rho -0.335 (z -18.5)  syllables rho -0.300 (z -17.4)
+  latin_kempis_imitatio_christi                              letters rho -0.345 (z -19.8)  syllables rho -0.301 (z -17.0)
+  latin_legenda_aurea                                        letters rho -0.323 (z -20.5)  syllables rho -0.309 (z -20.4)
+  latin_libellus_de_ingenio_bonae_nativitatis                letters rho -0.273 (z -12.8)  syllables rho -0.237 (z -12.9)
+  latin_macer_floridus                                       letters rho -0.201 (z -10.7)  syllables rho -0.178 (z -10.2)
+  latin_michael_scot_liber_introductorius                    letters rho -0.313 (z -17.0)  syllables rho -0.294 (z -18.2)
+  latin_oresme_de_monetis: 9768 words, left out (under 10000)
+  latin_petrarch_contra_medicum                              letters rho -0.360 (z -24.5)  syllables rho -0.335 (z -22.2)
+  latin_platearius_practica                                  letters rho -0.175 (z -9.5)  syllables rho -0.140 (z -7.4)
+  latin_poggio_facetiae                                      letters rho -0.356 (z -22.8)  syllables rho -0.337 (z -20.0)
+  latin_septem_sapientum: 7976 words, left out (under 10000)
+  latin_torrella_imaginibus_astrologicis                     letters rho -0.233 (z -13.6)  syllables rho -0.226 (z -14.4)
+  latin_trotula                                              letters rho -0.281 (z -15.9)  syllables rho -0.261 (z -14.4)
+  latin_vita_caroli_iv                                       letters rho -0.305 (z -18.0)  syllables rho -0.281 (z -16.3)
+  latin_viterbo_de_balneis: 4815 words, left out (under 10000)
+
+  latin, letters: median [min max] over 20 texts
+                         rho                       z               null mean                    rho2                   types                    mean                      sd                      cv
+      -0.277 [-0.366 -0.175]-16.234 [-24.544 -9.461]  -0.000 [-0.002 +0.001]  -0.345 [-0.418 -0.234]+3243.500 [+2580.000 +5413.000]  +5.690 [+5.271 +6.621]  +2.775 [+2.221 +3.103]  +0.492 [+0.383 +0.545]
+
+  latin, syllables: median [min max] over 20 texts
+                         rho                       z               null mean                    rho2                   types                    mean                      sd                      cv
+      -0.256 [-0.337 -0.140]-14.627 [-22.238 -7.424]  +0.000 [-0.002 +0.004]  -0.319 [-0.398 -0.200]+3243.500 [+2580.000 +5413.000]  +2.407 [+2.228 +2.729]  +1.227 [+0.950 +1.408]  +0.509 [+0.405 +0.569]
+
+==============================================================================================================
+ITALIANMED: 18 texts
+  italianmed_aldobrandino_libro_cura_malattie                letters rho -0.239 (z -10.2)  syllables rho -0.235 (z -9.4)
+  italianmed_aldobrandino_libro_segrete_cose_donne: 4403 words, left out (under 10000)
+  italianmed_bagni_di_pozzuoli_trattato_napoletano_sec15: 4859 words, left out (under 10000)
+  italianmed_benvenuto_grasso_oftalmica_volgarizzamento: 9470 words, left out (under 10000)
+  italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento letters rho -0.218 (z -10.6)  syllables rho -0.210 (z -10.4)
+  italianmed_fisiognomia_versione_trecento: 1112 words, left out (under 10000)
+  italianmed_frammento_libro_cucina_sec14_guerrini: 6500 words, left out (under 10000)
+  italianmed_ippolito_lunense_lapidario_estratti: 7990 words, left out (under 10000)
+  italianmed_libro_dei_colori_sec15                          letters rho -0.276 (z -12.3)  syllables rho -0.253 (z -11.0)
+  italianmed_libro_di_cucina_sec14_frati_casanatense         letters rho -0.188 (z -7.8)  syllables rho -0.134 (z -5.9)
+  italianmed_libro_nature_uccelli_re_danchi: 5310 words, left out (under 10000)
+  italianmed_lvii_ricette_libro_cucina_riccardiano: 9380 words, left out (under 10000)
+  italianmed_manuzzi_libro_cura_febbri: 4827 words, left out (under 10000)
+  italianmed_pronostichi_ippocrate_volgarizzati: 6190 words, left out (under 10000)
+  italianmed_regimento_viaggio_rasis_bencivenni: 4208 words, left out (under 10000)
+  italianmed_ricettario_galante_sec16                        letters rho -0.286 (z -12.9)  syllables rho -0.292 (z -12.0)
+  italianmed_spezi_due_trattati_uccelli                      letters rho -0.284 (z -13.5)  syllables rho -0.259 (z -11.8)
+  italianmed_taddeo_alderotti_libello_conservare_sanita: 2540 words, left out (under 10000)
+
+  italianmed, letters: median [min max] over 6 texts
+                         rho                       z               null mean                    rho2                   types                    mean                      sd                      cv
+      -0.257 [-0.286 -0.188]-11.486 [-13.491 -7.847]  +0.000 [-0.002 +0.001]  -0.289 [-0.341 -0.257]+1904.000 [+1769.000 +2389.000]  +4.407 [+3.935 +4.550]  +2.515 [+2.284 +2.752]  +0.584 [+0.541 +0.611]
+
+  italianmed, syllables: median [min max] over 6 texts
+                         rho                       z               null mean                    rho2                   types                    mean                      sd                      cv
+      -0.244 [-0.292 -0.134]-10.710 [-12.027 -5.908]  +0.001 [-0.001 +0.003]  -0.282 [-0.327 -0.222]+1904.000 [+1769.000 +2389.000]  +2.015 [+1.869 +2.160]  +1.064 [+0.910 +1.173]  +0.522 [+0.487 +0.563]
+
+==============================================================================================================
+CHECKS
+  POS  highest z of the Latin texts in letters -9.5 (needs < -3 on every text)  -> pass
+  NEG  largest |mean rho of the null| over every text 0.0037 (needs <= 0.01)  -> pass
+
+==============================================================================================================
+SUMMARY: rho (all types) and sd / mean of the token length
+  hand 1                       rho -0.335 (z -17.4)  rho2 -0.230  sd/mean 0.375
+  hand 2                       rho -0.294 (z -13.1)  rho2 -0.231  sd/mean 0.363
+  hand 3                       rho -0.334 (z -16.5)  rho2 -0.217  sd/mean 0.349
+  latin, letters               rho -0.277 [-0.366 -0.175]  rho2 -0.345 [-0.418 -0.234]  sd/mean +0.492 [+0.383 +0.545]
+  latin, syllables             rho -0.256 [-0.337 -0.140]  rho2 -0.319 [-0.398 -0.200]  sd/mean +0.509 [+0.405 +0.569]
+  italianmed, letters          rho -0.257 [-0.286 -0.188]  rho2 -0.289 [-0.341 -0.257]  sd/mean +0.584 [+0.541 +0.611]
+  italianmed, syllables        rho -0.244 [-0.292 -0.134]  rho2 -0.282 [-0.327 -0.222]  sd/mean +0.522 [+0.487 +0.563]
+
+==============================================================================================================
+EXAMPLES: the 10 commonest words with their length
+  hands 1-3 (units; frame front+back, '+' = not empty):
+    daiin 754x 5g [+-]  ol 489x 2g [+-]  eeedy 442x 5g [-+]  deeedy 410x 6g [-+]  aiin 387x 4g [+-]  qokeey 362x 6g [++]  eeol 355x 4g [-+]  qokeedy 337x 7g [++]  or 324x 2g [+-]  eeey 307x 4g [-+]
+  latin_aegidius_corboliensis_medicaminum (letters / syllables):
+    et 286x 2l 1s  cum 136x 3l 1s  in 106x 2l 1s  contra 88x 6l 2s  de 86x 2l 1s  si 81x 2l 1s  ex 66x 2l 1s  ad 65x 2l 1s  que 58x 3l 1s  non 52x 3l 1s
+
+[done in 29 s]

@@ -32,8 +32,15 @@ What is merged  nothing.
 Checks   POS  every Latin text in letters has rho below its null (z < -3): the measure sees a law of abbreviation.
          NEG  the null's mean rho is within 0.01 of 0 on every text: a length independent of the count gives 0.
 
+Option   --a-glyphs (a check of robustness asked by the review of voynich-24 after the first run): the length of a
+         manuscript word counts a unit of the a family by its glyphs, as EVA writes it (aiin = a i i n, daiin 5,
+         ar 2); every other unit counts one. In the canon the a family is one unit, and 5 of the 10 commonest words
+         are short by it: rho staying near -0.25 says the law is the text's, falling towards 0 says half of it is
+         the canon's. Latin and italianmed are the same either way.
+
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/abbreviation_law.py > abbreviation_law_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/abbreviation_law.py --a-glyphs > abbreviation_law_a_glyphs_run.txt
 """
 
 from __future__ import annotations
@@ -43,6 +50,7 @@ import math
 import time
 import corpus
 import random
+import argparse
 import numpy as np
 import cipher_units as cu
 import core_vocabulary as cv
@@ -79,7 +87,9 @@ Token = tuple[object, int]
 
 def main() -> None:
     started = time.time()
+    args = parse_args()
     rng = random.Random(SEED)
+    size = glyph_length if args.a_glyphs else len
     corpus.use_reading("remotefox")
     print(__doc__.split("\n\n")[0].strip())
     print("\nreading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3, first", SIZE, "tokens each\n")
@@ -88,12 +98,12 @@ def main() -> None:
 
     print("\n" + "=" * 110 + "\nMANUSCRIPT")
     hands = manuscript(rs_hook=False)
-    rows = {name: measure([(units, len(units)) for units, _ in tokens], rng) for name, tokens in hands.items()}
+    rows = {name: measure([(units, size(units)) for units, _ in tokens], rng) for name, tokens in hands.items()}
     for name, tokens in manuscript(rs_hook=True).items():
-        rows[f"{name}, rs_hook"] = measure([(units, len(units)) for units, _ in tokens], rng)
+        rows[f"{name}, rs_hook"] = measure([(units, size(units)) for units, _ in tokens], rng)
     print_rows(rows)
     for name, tokens in hands.items():
-        print_deciles(name, [(units, len(units)) for units, _ in tokens], frames=[frame for _, frame in tokens])
+        print_deciles(name, [(units, size(units)) for units, _ in tokens], frames=[frame for _, frame in tokens])
     print(f"  [{time.time() - started:.0f} s]")
 
     results: dict[str, dict[str, list[dict[str, float]]]] = {}
@@ -142,11 +152,22 @@ def main() -> None:
     pooled = Counter(units for tokens in hands.values() for units, _ in tokens)
     frame_of = {units: frame for tokens in hands.values() for units, frame in tokens}
     print("  hands 1-3 (units; frame front+back, '+' = not empty):")
-    print("    " + "  ".join(f"{cu.show(w)} {c}x {len(w)}u [{'+' if frame_of[w][0] else '-'}{'+' if frame_of[w][1] else '-'}]" for w, c in pooled.most_common(SHOWN)))
+    print("    " + "  ".join(f"{cu.show(w)} {c}x {size(w)}{'g' if args.a_glyphs else 'u'} [{'+' if frame_of[w][0] else '-'}{'+' if frame_of[w][1] else '-'}]" for w, c in pooled.most_common(SHOWN)))
     for stem, words in commonest.items():
         print(f"  {stem} (letters / syllables):")
         print("    " + "  ".join(f"{w} {c}x {n}l {s}s" for w, c, n, s in words))
     print(f"\n[done in {time.time() - started:.0f} s]")
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--a-glyphs", action="store_true", help="count a unit of the a family by its glyphs (aiin = 4)")
+    return parser.parse_args()
+
+
+def glyph_length(units: tuple[str, ...]) -> int:
+    """The length with every unit of the a family (ar, aiin, ...) counted by its glyphs, the other units one each."""
+    return sum(len(u) if u.startswith("a") else 1 for u in units)
 
 
 def manuscript(rs_hook: bool) -> dict[str, list[tuple[tuple[str, ...], tuple[bool, bool]]]]:
