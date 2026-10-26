@@ -1,0 +1,2 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+f76r.3 qokeey qokey qokeed okedy (ZL): batches x start x direction x sense writing all four exactly: real wheel 0, dealt wheels []
