@@ -1,0 +1,106 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL))
+CONTROL box.control 0.1: word_start_likelihood
+registered 2026-10-26T22:17:23Z before any measurement; rule sha256 ade5c2f73d0b6adc0570d35c6e74c61b022435d4110b563c32b08163bae05b14
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "b79ff1a8794a993e467058dfb6bbdf0b8193a355c7644444d49c03fe626a4aa2",
+ "name": "word_start_likelihood",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "plant above the dealt rings",
+    "summary": "every"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "null sd",
+   "share": 0.25
+  },
+  "prediction": "the plant as the control says. value near 0 in every hand (|z| < 2): ring 1\n          offers `ok` five times, but ring 3 offers `daiin`, `ke`, `che` and ring 4 `ot`, `dar`, `she` with five\n          items, so per item ring 4 is as dense in the book's starts as ring 1; the inside-items null will sit at\n          the same place. The stretches: U3 under ring 1 (it has `ok` twice but loses `ot`, `so`, `sa`, `d`\n          starts), U2 near ring 1.",
+  "show": [
+   "bits 1",
+   "bits 3",
+   "bits 4",
+   "bits U3",
+   "bits U2",
+   "value",
+   "null mean",
+   "null sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "word_start_likelihood.py",
+ "script sha256": "10287cfe0f595f380e96b50cfb8e4a569d6f373d6594f21ae96eb9b640f45e5d",
+ "seed": 2610
+}
+END REGISTRATION
+prediction (written before the run):
+  the plant as the control says. value near 0 in every hand (|z| < 2): ring 1
+            offers `ok` five times, but ring 3 offers `daiin`, `ke`, `che` and ring 4 `ot`, `dar`, `she` with five
+            items, so per item ring 4 is as dense in the book's starts as ring 1; the inside-items null will sit at
+            the same place. The stretches: U3 under ring 1 (it has `ok` twice but loses `ot`, `so`, `sa`, `d`
+            starts), U2 near ring 1.
+changes of the tool after an earlier look (known before this run):
+  none
+start = the first 2 units; smoothing alpha 0.5 per start type of the hand; items of >= 2 units: ring 1 31, ring 3 19, ring 4 5
+  U3 (195.5 to 308.25 degrees): 9 items of ring 1: okeey daram qokar okal okal shkeal dydas sher saiin
+  U2 (332.35 to 195.5 degrees): 20 items of ring 1: vs okees soefchees sos okey defo rkedam ofol sar ddal yty daiir otey dshdy dkals oty pchchy opaiin dal karody
+  hand 1: 10573 words
+  hand 2: 10847 words
+  hand 3: 11765 words
+plant: hand 2 with 30% of its words given the start of a random item of ring 1; seed 2610
+
+==============================================================================================================
+CONTROL TABLE (word_start_likelihood): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     bits 1                     bits 3                     bits 4                    bits U3                    bits U2                      value                  null mean                    null sd                     excess                          z
+  plant                            1                     -7.019                     -7.477                     -7.907                     -7.555                     -7.368                     0.3628                     0.1018                     0.1912                     0.2610                      1.365
+  q as a sign | hand 1             1                     -7.743                     -7.672                     -7.995                     -7.895                     -7.865                    -0.1742                    -0.0075                     0.1337                    -0.1667                     -1.247
+  q as a piece | hand 1            1                     -7.814                     -7.811                     -8.060                     -7.866                     -8.039                    -0.1124                    -0.0428                     0.1748                    -0.0696                    -0.3981
+  q as a sign | hand 2             1                     -7.281                     -7.407                     -7.873                     -7.560                     -7.591                     0.0290                     0.0700                     0.2332                    -0.0409                    -0.1756
+  q as a piece | hand 2            1                     -7.507                     -7.699                     -7.955                     -7.607                     -7.989                     0.0789                    -0.0226                     0.3461                     0.1014                     0.2931
+  q as a sign | hand 3             1                     -7.433                     -7.462                     -7.989                     -7.775                     -7.669                    -0.0577                     0.1009                     0.2197                    -0.1585                    -0.7216
+  q as a piece | hand 3            1                     -7.631                     -7.723                     -8.076                     -7.801                     -8.023                    -0.0075                     0.0700                     0.2964                    -0.0775                    -0.2615
+  q as a sign, starts from inside the items | hand 1 (beside)     1                     -7.743                     -7.672                     -7.995                     -7.895                     -7.865                    -0.1742                    -0.2565                     0.1168                     0.0822                     0.7038
+  q as a sign, U3 over ring 1 | hand 1 (beside)     1                     -7.743                     -7.672                     -7.995                     -7.895                     -7.865                    -0.1742                    -0.2790                     0.0691                     0.1273                      1.841
+  q as a sign, U2 over ring 1 | hand 1 (beside)     1                     -7.743                     -7.672                     -7.995                     -7.895                     -7.865                    -0.1742                    -0.2518                     0.0683                     0.1301                      1.904
+  q as a piece, starts from inside the items | hand 1 (beside)     1                     -7.814                     -7.811                     -8.060                     -7.866                     -8.039                    -0.1124                    -0.2810                     0.1067                     0.1686                      1.580
+  q as a piece, U3 over ring 1 | hand 1 (beside)     1                     -7.814                     -7.811                     -8.060                     -7.866                     -8.039                    -0.1124                    -0.1308                     0.0957                     0.0788                     0.8230
+  q as a piece, U2 over ring 1 | hand 1 (beside)     1                     -7.814                     -7.811                     -8.060                     -7.866                     -8.039                    -0.1124                    -0.2962                     0.0897                     0.0707                     0.7882
+  q as a sign, starts from inside the items | hand 2 (beside)     1                     -7.281                     -7.407                     -7.873                     -7.560                     -7.591                     0.0290                    -0.0659                     0.1925                     0.0949                     0.4932
+  q as a sign, U3 over ring 1 | hand 2 (beside)     1                     -7.281                     -7.407                     -7.873                     -7.560                     -7.591                     0.0290                    -0.3757                     0.1111                     0.0976                     0.8782
+  q as a sign, U2 over ring 1 | hand 2 (beside)     1                     -7.281                     -7.407                     -7.873                     -7.560                     -7.591                     0.0290                    -0.4005                     0.1219                     0.0907                     0.7443
+  q as a piece, starts from inside the items | hand 2 (beside)     1                     -7.507                     -7.699                     -7.955                     -7.607                     -7.989                     0.0789                    -0.1844                     0.1138                     0.2633                      2.313
+  q as a piece, U3 over ring 1 | hand 2 (beside)     1                     -7.507                     -7.699                     -7.955                     -7.607                     -7.989                     0.0789                    -0.1117                     0.1769                     0.0116                     0.0656
+  q as a piece, U2 over ring 1 | hand 2 (beside)     1                     -7.507                     -7.699                     -7.955                     -7.607                     -7.989                     0.0789                    -0.5102                     0.1700                     0.0285                     0.1674
+  q as a sign, starts from inside the items | hand 3 (beside)     1                     -7.433                     -7.462                     -7.989                     -7.775                     -7.669                    -0.0577                    -0.0612                     0.1679                     0.0036                     0.0212
+  q as a sign, U3 over ring 1 | hand 3 (beside)     1                     -7.433                     -7.462                     -7.989                     -7.775                     -7.669                    -0.0577                    -0.5014                     0.1185                     0.1594                      1.345
+  q as a sign, U2 over ring 1 | hand 3 (beside)     1                     -7.433                     -7.462                     -7.989                     -7.775                     -7.669                    -0.0577                    -0.3973                     0.1257                     0.1607                      1.279
+  q as a piece, starts from inside the items | hand 3 (beside)     1                     -7.631                     -7.723                     -8.076                     -7.801                     -8.023                    -0.0075                    -0.1779                     0.1165                     0.1704                      1.463
+  q as a piece, U3 over ring 1 | hand 3 (beside)     1                     -7.631                     -7.723                     -8.076                     -7.801                     -8.023                    -0.0075                    -0.2393                     0.1583                     0.0696                     0.4398
+  q as a piece, U2 over ring 1 | hand 3 (beside)     1                     -7.631                     -7.723                     -8.076                     -7.801                     -8.023                    -0.0075                    -0.4671                     0.1612                     0.0756                     0.4691
+
+CHECKS (fixed in the registration)
+  plant above the dealt rings z >= 3 over plant (every): worst +1.365 of 1  -> FAIL
+
+POWER: the effect to see = 0.25 x the median excess of 'plant', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  q as a sign | hand 1 value -1.247  power 0.01, effect seen at power 0.5136 = 1.97 of the reference  -> weak (power 0.01 under 0.8)
+  q as a piece | hand 1 value -0.3981  power 0.00, effect seen at power 0.6715 = 2.57 of the reference  -> weak (power 0.00 under 0.8)
+  q as a sign | hand 2 value -0.1756  power 0.00, effect seen at power 0.8958 = 3.43 of the reference  -> weak (power 0.00 under 0.8)
+  q as a piece | hand 2 value +0.2931  power 0.00, effect seen at power 1.33 = 5.09 of the reference  -> weak (power 0.00 under 0.8)
+  q as a sign | hand 3 value -0.7216  power 0.00, effect seen at power 0.844 = 3.23 of the reference  -> weak (power 0.00 under 0.8)
+  q as a piece | hand 3 value -0.2615  power 0.00, effect seen at power 1.139 = 4.36 of the reference  -> weak (power 0.00 under 0.8)
+  VERDICT: control failed (checks failed: plant above the dealt rings; the units' words are not a verdict)
+  rule sha256 ade5c2f73d0b6adc0570d35c6e74c61b022435d4110b563c32b08163bae05b14, registered 2026-10-26T22:17:23Z; 25 rows, 780 s
