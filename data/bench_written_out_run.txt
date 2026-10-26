@@ -952,3 +952,797 @@ READING (the rule of the header)
   (W other): control failed (checks failed: K1, K1 0.4); hands weak / weak / weak
   THE FORM IS BOUND TO THE PREFIX: undecided
   PEN OR CIPHER: undecided
+
+##############################################################################################################
+PREFIX RERUN (--prefix --rerun): plants 0.6 / 0.8, (W) without the page, the stroke-anywhere reading
+##############################################################################################################
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+CONTROL box.control 0.1: bench_written_out --prefix --rerun (P) bench against the prefix class | cell
+registered 2026-10-26T14:47:24Z before any measurement; rule sha256 1afd04e6798d6945033f7413333d89fd8df3951fc4426c994ebc3ed81152b80b
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "c5a5ba62340dc9cc2b3f1fda24a62e6811c8757ea7dcb5c6718a8a7973d544c3",
+ "name": "bench_written_out --prefix --rerun (P) bench against the prefix class | cell",
+ "plant": null,
+ "rule": {
+  "changes": "change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered 2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)",
+  "checks": [
+   {
+    "candidates": "prefix 0.6",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "prefix 0.8",
+    "condition": "z >= 3",
+    "name": "K1 0.8",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "page 0.6",
+     "page 0.8"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "prefix 0.6",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "Seen before the run: the first --prefix run (P z 4.92 / 20.73 / 27.40; B z -0.56 / 44.3 / 49.1; W bench -1.0 / 0.02 /\n  3.04; W other 1.77 / 0.57 / 2.50 with the page in the key; K1 failed everywhere at 0.2, K2 clean). Descriptive\n  (>= 2 e, benches): word start 0.91 / 0.50 / 0.28 of 717 / 131 / 202; bench stroke at the end of the prefix 0.88 /\n  0.96 / 0.95 of 139 / 403 / 261; a bench stroke earlier in the prefix (cho, sho, cheo ...) 0.81 / 0.50 / 0.49 of\n  123 / 26 / 83; no bench stroke 0.32 / 0.08 / 0.05 of 378 / 757 / 1211.\nMine (the agent's, before the run):\n  (P) holds in all three hands, K1 now passes.\n  (B) last stroke: holds in hands 2 and 3, hand 1 weak (94 tokens kept). (B any) holds in all three.\n  (E) end against earlier: hand 1 no (0.88 against 0.81), hands 2 and 3 holds or near (0.96 against 0.50).\n  (W bench) weak (nothing varies). (W other) holds in hands 1 and 3 without the page (cho / sho against o / qo).\n  (W any) holds in hand 3 (ch against cho). (W none) under z 3.\n  Reading by the rule: undecided (neither pen reading clean: the earlier stroke sits between the two), the binding\n  itself holds.\nRules (fixed before the run; box.control per measure, per hand by \"holds\"; K1 / K1 0.8 median z >= 3, K2 z >= 3 in\n  at most 0.1 of its texts, power 0.5 x the median excess of the K1 plant at 0.6):\n  (P) prefix class | cell with the page; K1 \"prefix\", K2 \"0 dealt\", \"page\".\n  (B) last-stroke group (end against other stroke) | cell; K1 \"pen\", K2 \"0 dealt\", \"page\".\n  (B any) a bench stroke anywhere in the prefix against none | cell; K1 \"any\", K2 \"0 dealt\", \"page\".\n  (E) end against earlier (the prefixes with a bench stroke) | cell; K1 \"pen\", K2 \"0 dealt\", \"page\", \"any\".\n  (W bench), (W other) the prefix inside each last-stroke group | (sign, number of e, continuation), no page;\n      K1 \"prefix\", K2 \"0 dealt\", \"page\", \"pen\".\n  (W any), (W none) the prefix inside the stroke-anywhere groups | (sign, number of e, continuation), no page;\n      K1 \"prefix\", K2 \"0 dealt\", \"page\", \"any\".\n  The binding: (P) as in the first run. Pen, last stroke: (B) and (E) hold in >= 2 hands, (W bench) and (W other)\n  each say \"no\" in >= 2 hands. Pen, stroke anywhere: (B any) holds in >= 2 hands, (E), (W any) and (W none) each say\n  \"no\" in >= 2 hands. Cipher: (W bench) or (W other) holds in >= 2 hands, and (W any) or (W none) holds in >= 2 hands.\n  Every measure named in a reading must have passed its checks; otherwise undecided.",
+  "show": [
+   "tokens",
+   "kept",
+   "excess",
+   "z",
+   "normed"
+  ]
+ },
+ "script": "bench_written_out.py",
+ "script sha256": "b1647e340a260edf152a1730c35c77a211fcbfe383ff08574bdbe341a739a77a",
+ "seed": 26102631
+}
+END REGISTRATION
+prediction (written before the run):
+  Seen before the run: the first --prefix run (P z 4.92 / 20.73 / 27.40; B z -0.56 / 44.3 / 49.1; W bench -1.0 / 0.02 /
+    3.04; W other 1.77 / 0.57 / 2.50 with the page in the key; K1 failed everywhere at 0.2, K2 clean). Descriptive
+    (>= 2 e, benches): word start 0.91 / 0.50 / 0.28 of 717 / 131 / 202; bench stroke at the end of the prefix 0.88 /
+    0.96 / 0.95 of 139 / 403 / 261; a bench stroke earlier in the prefix (cho, sho, cheo ...) 0.81 / 0.50 / 0.49 of
+    123 / 26 / 83; no bench stroke 0.32 / 0.08 / 0.05 of 378 / 757 / 1211.
+  Mine (the agent's, before the run):
+    (P) holds in all three hands, K1 now passes.
+    (B) last stroke: holds in hands 2 and 3, hand 1 weak (94 tokens kept). (B any) holds in all three.
+    (E) end against earlier: hand 1 no (0.88 against 0.81), hands 2 and 3 holds or near (0.96 against 0.50).
+    (W bench) weak (nothing varies). (W other) holds in hands 1 and 3 without the page (cho / sho against o / qo).
+    (W any) holds in hand 3 (ch against cho). (W none) under z 3.
+    Reading by the rule: undecided (neither pen reading clean: the earlier stroke sits between the two), the binding
+    itself holds.
+  Rules (fixed before the run; box.control per measure, per hand by "holds"; K1 / K1 0.8 median z >= 3, K2 z >= 3 in
+    at most 0.1 of its texts, power 0.5 x the median excess of the K1 plant at 0.6):
+    (P) prefix class | cell with the page; K1 "prefix", K2 "0 dealt", "page".
+    (B) last-stroke group (end against other stroke) | cell; K1 "pen", K2 "0 dealt", "page".
+    (B any) a bench stroke anywhere in the prefix against none | cell; K1 "any", K2 "0 dealt", "page".
+    (E) end against earlier (the prefixes with a bench stroke) | cell; K1 "pen", K2 "0 dealt", "page", "any".
+    (W bench), (W other) the prefix inside each last-stroke group | (sign, number of e, continuation), no page;
+        K1 "prefix", K2 "0 dealt", "page", "pen".
+    (W any), (W none) the prefix inside the stroke-anywhere groups | (sign, number of e, continuation), no page;
+        K1 "prefix", K2 "0 dealt", "page", "any".
+    The binding: (P) as in the first run. Pen, last stroke: (B) and (E) hold in >= 2 hands, (W bench) and (W other)
+    each say "no" in >= 2 hands. Pen, stroke anywhere: (B any) holds in >= 2 hands, (E), (W any) and (W none) each say
+    "no" in >= 2 hands. Cipher: (W bench) or (W other) holds in >= 2 hands, and (W any) or (W none) holds in >= 2 hands.
+    Every measure named in a reading must have passed its checks; otherwise undecided.
+changes of the tool after an earlier look (known before this run):
+  change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered 2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)
+CONTROL box.control 0.1: bench_written_out --prefix --rerun (B) bench against the last-stroke group | cell
+registered 2026-10-26T14:47:24Z before any measurement; rule sha256 f15cba790c48dfa7fa005aa9fda5a8ef5b4126466f9064b329d238ac67477a2c
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "c5a5ba62340dc9cc2b3f1fda24a62e6811c8757ea7dcb5c6718a8a7973d544c3",
+ "name": "bench_written_out --prefix --rerun (B) bench against the last-stroke group | cell",
+ "plant": null,
+ "rule": {
+  "changes": "change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered 2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)",
+  "checks": [
+   {
+    "candidates": "pen 0.6",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "pen 0.8",
+    "condition": "z >= 3",
+    "name": "K1 0.8",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "page 0.6",
+     "page 0.8"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "pen 0.6",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "see (P)",
+  "show": [
+   "tokens",
+   "kept",
+   "excess",
+   "z",
+   "normed"
+  ]
+ },
+ "script": "bench_written_out.py",
+ "script sha256": "b1647e340a260edf152a1730c35c77a211fcbfe383ff08574bdbe341a739a77a",
+ "seed": 26102632
+}
+END REGISTRATION
+prediction (written before the run):
+  see (P)
+changes of the tool after an earlier look (known before this run):
+  change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered 2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)
+CONTROL box.control 0.1: bench_written_out --prefix --rerun (B any) bench against a bench stroke anywhere in the prefix | cell
+registered 2026-10-26T14:47:24Z before any measurement; rule sha256 4ae168e213abcc8bf1cb9ed5631f80231f8561ef206c237c086935b14344ac78
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "c5a5ba62340dc9cc2b3f1fda24a62e6811c8757ea7dcb5c6718a8a7973d544c3",
+ "name": "bench_written_out --prefix --rerun (B any) bench against a bench stroke anywhere in the prefix | cell",
+ "plant": null,
+ "rule": {
+  "changes": "change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered 2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)",
+  "checks": [
+   {
+    "candidates": "any 0.6",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "any 0.8",
+    "condition": "z >= 3",
+    "name": "K1 0.8",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "page 0.6",
+     "page 0.8"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "any 0.6",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "see (P)",
+  "show": [
+   "tokens",
+   "kept",
+   "excess",
+   "z",
+   "normed"
+  ]
+ },
+ "script": "bench_written_out.py",
+ "script sha256": "b1647e340a260edf152a1730c35c77a211fcbfe383ff08574bdbe341a739a77a",
+ "seed": 26102633
+}
+END REGISTRATION
+prediction (written before the run):
+  see (P)
+changes of the tool after an earlier look (known before this run):
+  change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered 2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)
+CONTROL box.control 0.1: bench_written_out --prefix --rerun (E) bench stroke at the end against earlier in the prefix | cell
+registered 2026-10-26T14:47:24Z before any measurement; rule sha256 ec721677a42b3bf9646f8f9493970350dd0db7f5caf8689e41cb9ae9404dcc2a
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "c5a5ba62340dc9cc2b3f1fda24a62e6811c8757ea7dcb5c6718a8a7973d544c3",
+ "name": "bench_written_out --prefix --rerun (E) bench stroke at the end against earlier in the prefix | cell",
+ "plant": null,
+ "rule": {
+  "changes": "change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered 2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)",
+  "checks": [
+   {
+    "candidates": "pen 0.6",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "pen 0.8",
+    "condition": "z >= 3",
+    "name": "K1 0.8",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "page 0.6",
+     "page 0.8",
+     "any 0.6",
+     "any 0.8"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "pen 0.6",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "see (P)",
+  "show": [
+   "tokens",
+   "kept",
+   "excess",
+   "z",
+   "normed"
+  ]
+ },
+ "script": "bench_written_out.py",
+ "script sha256": "b1647e340a260edf152a1730c35c77a211fcbfe383ff08574bdbe341a739a77a",
+ "seed": 26102634
+}
+END REGISTRATION
+prediction (written before the run):
+  see (P)
+changes of the tool after an earlier look (known before this run):
+  change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered 2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)
+CONTROL box.control 0.1: bench_written_out --prefix --rerun (W bench) the prefix inside the bench-stroke-at-the-end group | sign, number of e, continuation
+registered 2026-10-26T14:47:24Z before any measurement; rule sha256 b18823b24f79e73b543c8adafbbc3b864078c171d1fc38a08d1846ac77bc8bfb
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "c5a5ba62340dc9cc2b3f1fda24a62e6811c8757ea7dcb5c6718a8a7973d544c3",
+ "name": "bench_written_out --prefix --rerun (W bench) the prefix inside the bench-stroke-at-the-end group | sign, number of e, continuation",
+ "plant": null,
+ "rule": {
+  "changes": "change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered 2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)",
+  "checks": [
+   {
+    "candidates": "prefix 0.6",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "prefix 0.8",
+    "condition": "z >= 3",
+    "name": "K1 0.8",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "page 0.6",
+     "page 0.8",
+     "pen 0.6",
+     "pen 0.8"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "prefix 0.6",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "see (P)",
+  "show": [
+   "tokens",
+   "kept",
+   "excess",
+   "z",
+   "normed"
+  ]
+ },
+ "script": "bench_written_out.py",
+ "script sha256": "b1647e340a260edf152a1730c35c77a211fcbfe383ff08574bdbe341a739a77a",
+ "seed": 26102635
+}
+END REGISTRATION
+prediction (written before the run):
+  see (P)
+changes of the tool after an earlier look (known before this run):
+  change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered 2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)
+CONTROL box.control 0.1: bench_written_out --prefix --rerun (W other) the prefix inside the other-last-stroke group | sign, number of e, continuation
+registered 2026-10-26T14:47:24Z before any measurement; rule sha256 1658069b2f26dd473fb3a25c84c4278c66f8bbdd087a595d30f71300e852bb79
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "c5a5ba62340dc9cc2b3f1fda24a62e6811c8757ea7dcb5c6718a8a7973d544c3",
+ "name": "bench_written_out --prefix --rerun (W other) the prefix inside the other-last-stroke group | sign, number of e, continuation",
+ "plant": null,
+ "rule": {
+  "changes": "change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered 2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)",
+  "checks": [
+   {
+    "candidates": "prefix 0.6",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "prefix 0.8",
+    "condition": "z >= 3",
+    "name": "K1 0.8",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "page 0.6",
+     "page 0.8",
+     "pen 0.6",
+     "pen 0.8"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "prefix 0.6",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "see (P)",
+  "show": [
+   "tokens",
+   "kept",
+   "excess",
+   "z",
+   "normed"
+  ]
+ },
+ "script": "bench_written_out.py",
+ "script sha256": "b1647e340a260edf152a1730c35c77a211fcbfe383ff08574bdbe341a739a77a",
+ "seed": 26102636
+}
+END REGISTRATION
+prediction (written before the run):
+  see (P)
+changes of the tool after an earlier look (known before this run):
+  change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered 2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)
+CONTROL box.control 0.1: bench_written_out --prefix --rerun (W any) the prefix inside the bench-stroke-anywhere group | sign, number of e, continuation
+registered 2026-10-26T14:47:24Z before any measurement; rule sha256 d8aa9ea541853eec226790385c9637779ad7217d1fe6a9ad688cd9729a4d62bc
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "c5a5ba62340dc9cc2b3f1fda24a62e6811c8757ea7dcb5c6718a8a7973d544c3",
+ "name": "bench_written_out --prefix --rerun (W any) the prefix inside the bench-stroke-anywhere group | sign, number of e, continuation",
+ "plant": null,
+ "rule": {
+  "changes": "change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered 2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)",
+  "checks": [
+   {
+    "candidates": "prefix 0.6",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "prefix 0.8",
+    "condition": "z >= 3",
+    "name": "K1 0.8",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "page 0.6",
+     "page 0.8",
+     "any 0.6",
+     "any 0.8"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "prefix 0.6",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "see (P)",
+  "show": [
+   "tokens",
+   "kept",
+   "excess",
+   "z",
+   "normed"
+  ]
+ },
+ "script": "bench_written_out.py",
+ "script sha256": "b1647e340a260edf152a1730c35c77a211fcbfe383ff08574bdbe341a739a77a",
+ "seed": 26102637
+}
+END REGISTRATION
+prediction (written before the run):
+  see (P)
+changes of the tool after an earlier look (known before this run):
+  change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered 2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)
+CONTROL box.control 0.1: bench_written_out --prefix --rerun (W none) the prefix inside the no-bench-stroke group | sign, number of e, continuation
+registered 2026-10-26T14:47:24Z before any measurement; rule sha256 f76b2cf67a83534d6584d6f0dc3ff1a872bdc9e835328c6c6dfde6a8a2a64966
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "c5a5ba62340dc9cc2b3f1fda24a62e6811c8757ea7dcb5c6718a8a7973d544c3",
+ "name": "bench_written_out --prefix --rerun (W none) the prefix inside the no-bench-stroke group | sign, number of e, continuation",
+ "plant": null,
+ "rule": {
+  "changes": "change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered 2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)",
+  "checks": [
+   {
+    "candidates": "prefix 0.6",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "prefix 0.8",
+    "condition": "z >= 3",
+    "name": "K1 0.8",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "page 0.6",
+     "page 0.8",
+     "any 0.6",
+     "any 0.8"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "prefix 0.6",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "see (P)",
+  "show": [
+   "tokens",
+   "kept",
+   "excess",
+   "z",
+   "normed"
+  ]
+ },
+ "script": "bench_written_out.py",
+ "script sha256": "b1647e340a260edf152a1730c35c77a211fcbfe383ff08574bdbe341a739a77a",
+ "seed": 26102638
+}
+END REGISTRATION
+prediction (written before the run):
+  see (P)
+changes of the tool after an earlier look (known before this run):
+  change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered 2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)
+
+==============================================================================================================
+WHERE THE BENCH STROKE STANDS IN THE PREFIX (forms with >= 2 e: count, share of benches)
+
+  hand 1: start 717 0.91; end 139 0.88; earlier 123 0.81; none 378 0.32
+    earlier: cho 55 0.76; rare (other stroke) 35 0.89; sho 24 0.83; cheo 9 0.78
+
+  hand 2: start 131 0.50; end 403 0.96; earlier 26 0.50; none 757 0.08
+    earlier: rare (other stroke) 26 0.50
+
+  hand 3: start 202 0.28; end 261 0.95; earlier 83 0.49; none 1211 0.05
+    earlier: rare (other stroke) 40 0.33; cho 26 0.69; cheo 10 0.50; sho 7 0.71
+
+==============================================================================================================
+CONTROL TABLE (bench_written_out --prefix --rerun (P) bench against the prefix class | cell): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                     excess                          z                     normed
+  0 dealt                         12           2237 [1801 2565]              738 [283 977]   -0.0093 [-0.0378 0.0250]     -0.5113 [-2.576 1.138]   -0.0122 [-0.0477 0.0297]
+  page 0.6                        12           2237 [1801 2565]             726 [256 1057]   -0.0048 [-0.0383 0.0273]     -0.3593 [-1.815 1.814]   -0.0058 [-0.0420 0.0366]
+  prefix 0.6                      12           2237 [1801 2565]             928 [269 1228]     0.0912 [0.0343 0.1559]       5.615 [1.401 12.137]     0.0987 [0.0378 0.1881]
+  pen 0.6                         12           2237 [1801 2565]              720 [321 981]     0.1238 [0.0541 0.2000]       8.609 [2.319 12.406]     0.1647 [0.0641 0.2577]
+  any 0.6                         12           2237 [1801 2565]             717 [262 1024]     0.1209 [0.0726 0.1481]       7.990 [2.661 11.295]     0.1563 [0.0824 0.1942]
+  page 0.8                        12           2237 [1801 2565]              632 [185 900]   -0.0047 [-0.0282 0.0231]     -0.1707 [-1.912 1.602]   -0.0060 [-0.0477 0.0375]
+  prefix 0.8                      12           2237 [1801 2565]             928 [249 1240]     0.1536 [0.0672 0.2530]      10.934 [2.927 19.633]     0.1678 [0.0757 0.2811]
+  pen 0.8                         12           2237 [1801 2565]              747 [296 953]     0.2308 [0.0872 0.2604]      15.246 [3.631 20.772]     0.3073 [0.1016 0.3418]
+  any 0.8                         12           2237 [1801 2565]             758 [291 1035]     0.2175 [0.0868 0.2612]      14.484 [3.761 21.732]     0.2862 [0.1006 0.3575]
+  hand 1                           1                       1801                        278                     0.0903                      3.532                     0.1038
+  hand 2                           1                       2237                        672                     0.3672                     20.439                     0.4748
+  hand 3                           1                       2565                        872                     0.3521                     24.461                     0.4549
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over prefix 0.6 (median): median +5.615 of 12  -> pass
+  K1 0.8     z >= 3 over prefix 0.8 (median): median +10.93 of 12  -> pass
+  K2         z >= 3 over 0 dealt, page 0.6, page 0.8 (at most 0.1): 0 of 36 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'prefix 0.6', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +3.532  power 0.11, effect seen at power 0.09818 = 1.08 of the reference  -> holds (z >= 3)
+  hand 2               value +20.44  power 0.32, effect seen at power 0.06901 = 0.76 of the reference  -> holds (z >= 3)
+  hand 3               value +24.46  power 0.57, effect seen at power 0.0553 = 0.61 of the reference  -> holds (z >= 3)
+  VERDICT: holds
+  rule sha256 1afd04e6798d6945033f7413333d89fd8df3951fc4426c994ebc3ed81152b80b, registered 2026-10-26T14:47:24Z; 111 rows, 217 s
+
+==============================================================================================================
+CONTROL TABLE (bench_written_out --prefix --rerun (B) bench against the last-stroke group | cell): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                     excess                          z                     normed
+  0 dealt                         12           1998 [1018 2269]           595 [98.000 737]    0.0009 [-0.0337 0.0601]      0.0506 [-1.692 1.797]    0.0011 [-0.0398 0.0739]
+  page 0.6                        12           1998 [1018 2269]           546 [82.000 696]   -0.0007 [-0.0233 0.0371]     -0.0796 [-1.907 1.589]   -0.0009 [-0.0314 0.0450]
+  prefix 0.6                      12           1998 [1018 2269]           664 [95.000 760]    0.0036 [-0.0226 0.0394]      0.2495 [-1.573 1.677]    0.0042 [-0.0275 0.0435]
+  pen 0.6                         12           1998 [1018 2269]              634 [119 772]     0.2140 [0.1139 0.3171]      16.202 [2.743 19.898]     0.2808 [0.1391 0.4046]
+  any 0.6                         12           1998 [1018 2269]           618 [93.000 760]     0.1632 [0.0042 0.2134]     14.220 [0.1118 18.424]     0.2066 [0.0051 0.2774]
+  page 0.8                        12           1998 [1018 2269]           462 [46.000 642]    0.0008 [-0.0512 0.0528]      0.0841 [-1.227 1.715]    0.0015 [-0.0742 0.0681]
+  prefix 0.8                      12           1998 [1018 2269]           654 [97.000 756]    0.0194 [-0.0235 0.0524]     0.9796 [-0.4919 4.536]    0.0222 [-0.0258 0.0609]
+  pen 0.8                         12           1998 [1018 2269]              665 [115 753]     0.3647 [0.2296 0.4121]      26.800 [5.691 37.096]     0.4649 [0.2886 0.5329]
+  any 0.8                         12           1998 [1018 2269]           654 [90.000 761]     0.3119 [0.1048 0.3772]      23.205 [2.863 31.175]     0.3961 [0.1243 0.5039]
+  hand 1                           1                       1018                     94.000                    -0.0210                    -0.5555                    -0.0250
+  hand 2                           1                       1998                        600                     0.5395                     33.046                     0.6955
+  hand 3                           1                       2269                        708                     0.4874                     38.883                     0.6092
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over pen 0.6 (median): median +16.2 of 12  -> pass
+  K1 0.8     z >= 3 over pen 0.8 (median): median +26.8 of 12  -> pass
+  K2         z >= 3 over 0 dealt, page 0.6, page 0.8 (at most 0.1): 0 of 36 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'pen 0.6', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value -0.5555  power 0.43, effect seen at power 0.1452 = 0.68 of the reference  -> weak (power 0.43 under 0.8)
+  hand 2               value +33.05  power 1.00, effect seen at power 0.06272 = 0.29 of the reference  -> holds (z >= 3)
+  hand 3               value +38.88  power 1.00, effect seen at power 0.04816 = 0.23 of the reference  -> holds (z >= 3)
+  VERDICT: undecided
+  rule sha256 f15cba790c48dfa7fa005aa9fda5a8ef5b4126466f9064b329d238ac67477a2c, registered 2026-10-26T14:47:24Z; 111 rows, 217 s
+
+==============================================================================================================
+CONTROL TABLE (bench_written_out --prefix --rerun (B any) bench against a bench stroke anywhere in the prefix | cell): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                     excess                          z                     normed
+  0 dealt                         12           1998 [1018 2269]              600 [143 829]   -0.0007 [-0.0149 0.0420]     -0.0480 [-1.142 1.344]   -0.0009 [-0.0187 0.0483]
+  page 0.6                        12           1998 [1018 2269]           553 [91.000 812]   -0.0036 [-0.0250 0.0346]     -0.3497 [-1.546 1.649]   -0.0044 [-0.0283 0.0418]
+  prefix 0.6                      12           1998 [1018 2269]              679 [121 901]    0.0059 [-0.0204 0.0358]      0.2625 [-1.569 1.485]    0.0068 [-0.0265 0.0404]
+  pen 0.6                         12           1998 [1018 2269]              639 [129 852]     0.1689 [0.0519 0.3092]      14.571 [1.424 18.084]     0.2201 [0.0624 0.3947]
+  any 0.6                         12           1998 [1018 2269]              633 [132 899]     0.2072 [0.1231 0.2413]      15.148 [3.728 21.844]     0.2776 [0.1418 0.3130]
+  page 0.8                        12           1998 [1018 2269]           476 [65.000 730]    0.0015 [-0.0475 0.0382]     0.1271 [-1.849 0.7603]    0.0023 [-0.0627 0.0502]
+  prefix 0.8                      12           1998 [1018 2269]              672 [108 899]    0.0143 [-0.0013 0.0299]     0.7169 [-0.1187 3.150]    0.0158 [-0.0015 0.0339]
+  pen 0.8                         12           1998 [1018 2269]              661 [103 819]     0.2941 [0.1073 0.3595]      21.913 [2.711 27.172]     0.3930 [0.1349 0.4685]
+  any 0.8                         12           1998 [1018 2269]              660 [143 897]     0.3547 [0.2645 0.4226]      26.565 [8.542 37.242]     0.4588 [0.2862 0.5642]
+  hand 1                           1                       1018                        140                     0.1062                      3.727                     0.1210
+  hand 2                           1                       1998                        605                     0.5101                     32.941                     0.6612
+  hand 3                           1                       2269                        757                     0.4618                     35.275                     0.5810
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over any 0.6 (median): median +15.15 of 12  -> pass
+  K1 0.8     z >= 3 over any 0.8 (median): median +26.56 of 12  -> pass
+  K2         z >= 3 over 0 dealt, page 0.6, page 0.8 (at most 0.1): 0 of 36 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'any 0.6', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +3.727  power 0.74, effect seen at power 0.1095 = 0.53 of the reference  -> holds (z >= 3)
+  hand 2               value +32.94  power 1.00, effect seen at power 0.05949 = 0.29 of the reference  -> holds (z >= 3)
+  hand 3               value +35.28  power 1.00, effect seen at power 0.05029 = 0.24 of the reference  -> holds (z >= 3)
+  VERDICT: holds
+  rule sha256 4ae168e213abcc8bf1cb9ed5631f80231f8561ef206c237c086935b14344ac78, registered 2026-10-26T14:47:24Z; 111 rows, 217 s
+
+==============================================================================================================
+CONTROL TABLE (bench_written_out --prefix --rerun (E) bench stroke at the end against earlier in the prefix | cell): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                     excess                          z                     normed
+  0 dealt                         12              398 [310 469]        48.000 [17.000 105]    0.0071 [-0.0826 0.2988]     0.1427 [-0.9205 2.660]    0.0082 [-0.0863 0.3137]
+  page 0.6                        12              398 [310 469]     34.500 [23.000 96.000]   -0.0139 [-0.0753 0.0445]     -0.3641 [-1.145 1.204]   -0.0167 [-0.1025 0.0542]
+  prefix 0.6                      12              398 [310 469]        49.500 [21.000 113]   -0.0124 [-0.0758 0.0554]    -0.2888 [-1.233 0.9868]   -0.0137 [-0.0889 0.0574]
+  pen 0.6                         12              398 [310 469]        45.500 [33.000 115]     0.1533 [0.0283 0.3329]       2.871 [0.3950 4.022]     0.1609 [0.0304 0.3572]
+  any 0.6                         12              398 [310 469]        34.500 [13.000 112]   -0.0134 [-0.0908 0.1855]     -0.3061 [-1.140 2.023]   -0.0172 [-0.1111 0.1939]
+  page 0.8                        12              398 [310 469]     24.500 [11.000 83.000]    0.0211 [-0.0803 0.2117]     0.2720 [-0.9714 1.873]    0.0281 [-0.1246 0.2363]
+  prefix 0.8                      12              398 [310 469]        44.500 [26.000 114]    0.0443 [-0.0557 0.0961]      1.073 [-0.6042 2.822]    0.0536 [-0.0577 0.1038]
+  pen 0.8                         12              398 [310 469]        54.000 [39.000 123]     0.2389 [0.1613 0.3819]        5.085 [1.946 7.591]     0.2849 [0.1800 0.5685]
+  any 0.8                         12              398 [310 469]      14.000 [2.000 95.000]   -0.0089 [-0.1870 0.2694]    -0.2992 [-0.8192 2.389]   -0.0129 [-0.2181 0.3590]
+  hand 1                           1                        310                      8.000                     0.0000                     0.9950                     0.0000
+  hand 2                           1                        469                     46.000                     0.3183                      4.719                     0.5075
+  hand 3                           1                        398                     89.000                     0.2859                      5.926                     0.3940
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over pen 0.6 (median): median +2.871 of 12  -> FAIL
+  K1 0.8     z >= 3 over pen 0.8 (median): median +5.085 of 12  -> pass
+  K2         z >= 3 over 0 dealt, page 0.6, page 0.8, any 0.6, any 0.8 (at most 0.1): 0 of 60 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'pen 0.6', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +0.995  power 1.00, effect seen at power 4.287e-16 = 0.00 of the reference  -> no (not z >= 3, power 1.00)
+  hand 2               value +4.719  power 0.03, effect seen at power 0.2591 = 1.69 of the reference  -> holds (z >= 3)
+  hand 3               value +5.926  power 0.08, effect seen at power 0.1853 = 1.21 of the reference  -> holds (z >= 3)
+  VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
+  rule sha256 ec721677a42b3bf9646f8f9493970350dd0db7f5caf8689e41cb9ae9404dcc2a, registered 2026-10-26T14:47:24Z; 111 rows, 217 s
+
+==============================================================================================================
+CONTROL TABLE (bench_written_out --prefix --rerun (W bench) the prefix inside the bench-stroke-at-the-end group | sign, number of e, continuation): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                     excess                          z                     normed
+  0 dealt                         12              271 [153 429]           202 [82.000 355]    0.0023 [-0.0367 0.0297]      0.1120 [-1.103 2.315]    0.0025 [-0.0525 0.0348]
+  page 0.6                        12              271 [153 429]           203 [81.000 362]   -0.0106 [-0.0593 0.0279]     -0.5051 [-1.535 1.877]   -0.0112 [-0.0626 0.0293]
+  prefix 0.6                      12              271 [153 429]           212 [82.000 362]     0.1714 [0.0748 0.3306]       9.028 [2.153 23.922]     0.2116 [0.0895 0.3388]
+  pen 0.6                         12              271 [153 429]           192 [73.000 351]    0.0061 [-0.0206 0.0398]     0.4653 [-0.5944 1.937]    0.0104 [-0.0354 0.0493]
+  any 0.6                         12              271 [153 429]           191 [53.000 341]   -0.0077 [-0.0352 0.0285]     -0.4879 [-1.582 1.392]   -0.0116 [-0.0694 0.0328]
+  page 0.8                        12              271 [153 429]           208 [92.000 362]    0.0018 [-0.0310 0.0348]     0.0316 [-0.7495 1.874]    0.0019 [-0.0331 0.0355]
+  prefix 0.8                      12              271 [153 429]           213 [83.000 362]     0.3510 [0.1086 0.5171]      18.404 [6.453 30.411]     0.4014 [0.1719 0.5269]
+  pen 0.8                         12              271 [153 429]           194 [47.000 331]    0.0119 [-0.0457 0.0339]      0.5503 [-1.038 1.780]    0.0282 [-0.0637 0.0647]
+  any 0.8                         12              271 [153 429]           196 [42.000 344]   -0.0003 [-0.0236 0.0211]    -0.0066 [-0.9535 1.803]   -0.0004 [-0.1111 0.0567]
+  hand 1                           1                        153                     44.000                     0.0203                     0.4134                     0.0233
+  hand 2                           1                        429                        320                     0.0218                      2.254                     0.0785
+  hand 3                           1                        271                        160                     0.0756                      3.796                     0.1948
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over prefix 0.6 (median): median +9.028 of 12  -> pass
+  K1 0.8     z >= 3 over prefix 0.8 (median): median +18.4 of 12  -> pass
+  K2         z >= 3 over 0 dealt, page 0.6, page 0.8, pen 0.6, pen 0.8 (at most 0.1): 0 of 60 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'prefix 0.6', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +0.4134  power 0.11, effect seen at power 0.1883 = 1.10 of the reference  -> weak (power 0.11 under 0.8)
+  hand 2               value +2.254  power 1.00, effect seen at power 0.03715 = 0.22 of the reference  -> no (not z >= 3, power 1.00)
+  hand 3               value +3.796  power 0.90, effect seen at power 0.0765 = 0.45 of the reference  -> holds (z >= 3)
+  VERDICT: undecided
+  rule sha256 b18823b24f79e73b543c8adafbbc3b864078c171d1fc38a08d1846ac77bc8bfb, registered 2026-10-26T14:47:24Z; 111 rows, 217 s
+
+==============================================================================================================
+CONTROL TABLE (bench_written_out --prefix --rerun (W other) the prefix inside the other-last-stroke group | sign, number of e, continuation): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                     excess                          z                     normed
+  0 dealt                         12            1569 [865 1998]             688 [393 1057]    0.0075 [-0.0053 0.0418]      1.038 [-0.5712 2.471]    0.0124 [-0.0080 0.0455]
+  page 0.6                        12            1569 [865 1998]             700 [395 1077]    0.0073 [-0.0117 0.0439]      0.5980 [-1.367 2.666]    0.0075 [-0.0119 0.0445]
+  prefix 0.6                      12            1569 [865 1998]             704 [386 1075]     0.2026 [0.0205 0.2498]      20.924 [1.174 30.850]     0.2084 [0.0244 0.2743]
+  pen 0.6                         12            1569 [865 1998]             683 [364 1029]    0.0058 [-0.0017 0.0484]     0.8127 [-0.1698 2.850]    0.0162 [-0.0027 0.0684]
+  any 0.6                         12            1569 [865 1998]             687 [381 1046]     0.0712 [0.0108 0.2278]      10.145 [1.167 15.029]     0.1382 [0.0232 0.2671]
+  page 0.8                        12            1569 [865 1998]             698 [390 1075]    0.0036 [-0.0167 0.0340]     0.2188 [-0.9461 3.519]    0.0037 [-0.0171 0.0355]
+  prefix 0.8                      12            1569 [865 1998]             706 [387 1077]     0.3501 [0.0672 0.4524]      35.318 [3.841 65.847]     0.3829 [0.0929 0.4880]
+  pen 0.8                         12            1569 [865 1998]             670 [348 1026]    0.0001 [-0.0058 0.0150]     0.0457 [-1.010 0.8777]    0.0009 [-0.0187 0.0289]
+  any 0.8                         12            1569 [865 1998]             670 [385 1035]     0.1158 [0.0253 0.3327]      16.666 [3.164 26.304]     0.2526 [0.0603 0.4025]
+  hand 1                           1                        865                        398                     0.1504                     11.074                     0.1672
+  hand 2                           1                       1569                        685                     0.0234                      2.790                     0.0925
+  hand 3                           1                       1998                        757                     0.0966                     12.843                     0.2289
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over prefix 0.6 (median): median +20.92 of 12  -> pass
+  K1 0.8     z >= 3 over prefix 0.8 (median): median +35.32 of 12  -> pass
+  K2         z >= 3 over 0 dealt, page 0.6, page 0.8, pen 0.6, pen 0.8 (at most 0.1): 1 of 60 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'prefix 0.6', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +11.07  power 1.00, effect seen at power 0.05217 = 0.26 of the reference  -> holds (z >= 3)
+  hand 2               value +2.79  power 1.00, effect seen at power 0.03227 = 0.16 of the reference  -> no (not z >= 3, power 1.00)
+  hand 3               value +12.84  power 1.00, effect seen at power 0.0289 = 0.14 of the reference  -> holds (z >= 3)
+  VERDICT: undecided
+  rule sha256 1658069b2f26dd473fb3a25c84c4278c66f8bbdd087a595d30f71300e852bb79, registered 2026-10-26T14:47:24Z; 111 rows, 217 s
+
+==============================================================================================================
+CONTROL TABLE (bench_written_out --prefix --rerun (W any) the prefix inside the bench-stroke-anywhere group | sign, number of e, continuation): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                     excess                          z                     normed
+  0 dealt                         12              398 [310 469]              275 [181 371]    0.0055 [-0.0272 0.0224]     0.2023 [-0.9509 1.671]    0.0060 [-0.0366 0.0255]
+  page 0.6                        12              398 [310 469]              272 [188 379]   -0.0019 [-0.0191 0.0239]     -0.0642 [-1.250 1.629]   -0.0021 [-0.0203 0.0245]
+  prefix 0.6                      12              398 [310 469]              285 [175 379]     0.1663 [0.0797 0.2754]       8.437 [2.709 19.802]     0.1708 [0.1122 0.2867]
+  pen 0.6                         12              398 [310 469]              275 [190 368]     0.1684 [0.0606 0.2763]       7.429 [4.537 10.544]     0.1874 [0.0929 0.2937]
+  any 0.6                         12              398 [310 469]              262 [147 360]   -0.0042 [-0.0183 0.0242]     -0.2273 [-1.078 1.202]   -0.0065 [-0.0301 0.0383]
+  page 0.8                        12              398 [310 469]              278 [187 379]   -0.0032 [-0.0240 0.0200]   -0.1831 [-0.9200 0.9125]   -0.0034 [-0.0251 0.0211]
+  prefix 0.8                      12              398 [310 469]              285 [176 379]     0.3279 [0.1901 0.4394]      15.499 [7.832 30.554]     0.3409 [0.2269 0.4628]
+  pen 0.8                         12              398 [310 469]              280 [190 368]     0.3058 [0.0846 0.4776]      11.652 [5.581 18.057]     0.3269 [0.1526 0.4866]
+  any 0.8                         12              398 [310 469]              260 [107 360]    0.0008 [-0.0150 0.0160]     0.1398 [-0.7533 1.335]    0.0028 [-0.0317 0.0434]
+  hand 1                           1                        310                        182                    -0.0132                    -0.6063                    -0.0242
+  hand 2                           1                        469                        343                     0.0857                      7.727                     0.2242
+  hand 3                           1                        398                        255                     0.1808                     10.477                     0.3067
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over prefix 0.6 (median): median +8.437 of 12  -> pass
+  K1 0.8     z >= 3 over prefix 0.8 (median): median +15.5 of 12  -> pass
+  K2         z >= 3 over 0 dealt, page 0.6, page 0.8, any 0.6, any 0.8 (at most 0.1): 0 of 60 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'prefix 0.6', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value -0.6063  power 0.80, effect seen at power 0.08338 = 0.50 of the reference  -> weak (power 0.80 under 0.8)
+  hand 2               value +7.727  power 1.00, effect seen at power 0.04258 = 0.26 of the reference  -> holds (z >= 3)
+  hand 3               value +10.48  power 0.97, effect seen at power 0.06631 = 0.40 of the reference  -> holds (z >= 3)
+  VERDICT: undecided
+  rule sha256 d8aa9ea541853eec226790385c9637779ad7217d1fe6a9ad688cd9729a4d62bc, registered 2026-10-26T14:47:24Z; 111 rows, 217 s
+
+==============================================================================================================
+CONTROL TABLE (bench_written_out --prefix --rerun (W none) the prefix inside the no-bench-stroke group | sign, number of e, continuation): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                     excess                          z                     normed
+  0 dealt                         12            1529 [708 1871]              671 [287 966]    0.0021 [-0.0063 0.0303]     0.1620 [-0.7552 1.665]    0.0028 [-0.0095 0.0321]
+  page 0.6                        12            1529 [708 1871]              682 [294 997]    0.0059 [-0.0165 0.0332]      0.3778 [-2.087 2.417]    0.0062 [-0.0168 0.0341]
+  prefix 0.6                      12            1529 [708 1871]             688 [292 1003]     0.1921 [0.0317 0.2495]      20.751 [1.831 36.793]     0.1998 [0.0366 0.2772]
+  pen 0.6                         12            1529 [708 1871]              667 [272 950]    0.0051 [-0.0009 0.0261]     0.6806 [-0.1632 1.429]    0.0132 [-0.0022 0.0395]
+  any 0.6                         12            1529 [708 1871]              670 [258 957]    0.0003 [-0.0116 0.0283]     0.0308 [-0.9753 2.048]    0.0006 [-0.0176 0.0449]
+  page 0.8                        12            1529 [708 1871]              682 [292 997]    0.0010 [-0.0190 0.0314]     0.1950 [-0.9747 3.250]    0.0010 [-0.0196 0.0329]
+  prefix 0.8                      12            1529 [708 1871]             689 [286 1003]     0.3434 [0.1023 0.4533]      33.209 [5.470 56.923]     0.3921 [0.1309 0.4988]
+  pen 0.8                         12            1529 [708 1871]              654 [240 955]   -0.0008 [-0.0197 0.0063]    -0.1438 [-1.447 0.7174]   -0.0027 [-0.0409 0.0149]
+  any 0.8                         12            1529 [708 1871]              638 [241 947]    0.0024 [-0.0071 0.0127]      0.1897 [-1.365 2.574]    0.0067 [-0.0260 0.0466]
+  hand 1                           1                        708                        292                     0.0495                      2.834                     0.0603
+  hand 2                           1                       1529                        669                     0.0158                      2.294                     0.0706
+  hand 3                           1                       1871                        673                     0.0281                      3.969                     0.0949
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over prefix 0.6 (median): median +20.75 of 12  -> pass
+  K1 0.8     z >= 3 over prefix 0.8 (median): median +33.21 of 12  -> pass
+  K2         z >= 3 over 0 dealt, page 0.6, page 0.8, any 0.6, any 0.8 (at most 0.1): 1 of 60 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'prefix 0.6', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +2.834  power 0.99, effect seen at power 0.06713 = 0.35 of the reference  -> no (not z >= 3, power 0.99)
+  hand 2               value +2.294  power 1.00, effect seen at power 0.02648 = 0.14 of the reference  -> no (not z >= 3, power 1.00)
+  hand 3               value +3.969  power 1.00, effect seen at power 0.02717 = 0.14 of the reference  -> holds (z >= 3)
+  VERDICT: undecided
+  rule sha256 f76b2cf67a83534d6584d6f0dc3ff1a872bdc9e835328c6c6dfde6a8a2a64966, registered 2026-10-26T14:47:24Z; 111 rows, 217 s
+
+==============================================================================================================
+READING (the rule of the header)
+  (P): holds; hands holds / holds / holds
+  (B): undecided; hands weak / holds / holds
+  (B any): holds; hands holds / holds / holds
+  (E): control failed (checks failed: K1); hands no / holds / holds
+  (W bench): undecided; hands weak / no / holds
+  (W other): undecided; hands holds / no / holds
+  (W any): undecided; hands weak / holds / holds
+  (W none): undecided; hands no / no / holds
+  THE FORM IS BOUND TO THE PREFIX: holds
+  PEN OR CIPHER: cipher

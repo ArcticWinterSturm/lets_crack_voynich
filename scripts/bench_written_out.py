@@ -63,9 +63,16 @@ Control  box.control, free flow. The base text: in each hand the bench flags dea
          plant is flat inside a group). (B): K1 "pen", K2 "0 dealt" and "page".
 Beside   (W other) without the prefixes holding h (cho, sho ... out): is anything left inside the other-stroke group
          beyond an earlier bench stroke.
+Rerun (--prefix --rerun; the one rerun the controller allowed after the first --prefix run failed K1): plants at 0.6
+         and 0.8; (W) keyed by (sign, number of e, continuation) without the page, the page plant kept as K2; a third
+         reading, the bench carried by a bench stroke ANYWHERE in the prefix: the prefix split into {word start, bench
+         stroke at the end, a bench stroke earlier (h or ee in the prefix: cho, sho, cheo ...), no bench stroke}, its
+         plant "any s", (B any) stroke anywhere against none, (E) end against earlier, (W any) / (W none) the prefix
+         inside each of its groups. The rule and the reading are in RERUN_PREDICTION.
 
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bench_written_out.py > bench_written_out_run.txt
           then: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bench_written_out.py --prefix >> bench_written_out_run.txt
+          then: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bench_written_out.py --prefix --rerun >> bench_written_out_run.txt
 """
 
 from __future__ import annotations
@@ -137,6 +144,42 @@ Rules (fixed before the run; box.control per measure, per hand by "holds"):
   says no in >= 2 hands with passed checks; "weak" if passed otherwise; "undecided" if its checks failed.
   Cipher: (W bench) or (W other) with its checks passed holds in >= 2 hands. Pen: (B) with passed checks holds in
   >= 2 hands, both (W) pass their checks and each says "no" (with power) in >= 2 hands. Otherwise undecided."""
+RERUN_STRENGTHS = (0.6, 0.8)
+PLACES = ("start", "end", "earlier", "none")
+ANY = {"stroke": 1, "no stroke": 0}
+RERUN_CHANGES = (
+    "change after a look: the plants weak against the effect in the manuscript (the first --prefix run, registered "
+    "2026-10-26T14:35:52Z: K1 failed at 0.2 / 0.4, manuscript z far above every plant); strengths 0.6 / 0.8; (W) "
+    "without the page in the key, the page plant kept as K2; the stroke-anywhere reading added (the controller, 26 Oct)"
+)
+RERUN_PREDICTION = """\
+Seen before the run: the first --prefix run (P z 4.92 / 20.73 / 27.40; B z -0.56 / 44.3 / 49.1; W bench -1.0 / 0.02 /
+  3.04; W other 1.77 / 0.57 / 2.50 with the page in the key; K1 failed everywhere at 0.2, K2 clean). Descriptive
+  (>= 2 e, benches): word start 0.91 / 0.50 / 0.28 of 717 / 131 / 202; bench stroke at the end of the prefix 0.88 /
+  0.96 / 0.95 of 139 / 403 / 261; a bench stroke earlier in the prefix (cho, sho, cheo ...) 0.81 / 0.50 / 0.49 of
+  123 / 26 / 83; no bench stroke 0.32 / 0.08 / 0.05 of 378 / 757 / 1211.
+Mine (the agent's, before the run):
+  (P) holds in all three hands, K1 now passes.
+  (B) last stroke: holds in hands 2 and 3, hand 1 weak (94 tokens kept). (B any) holds in all three.
+  (E) end against earlier: hand 1 no (0.88 against 0.81), hands 2 and 3 holds or near (0.96 against 0.50).
+  (W bench) weak (nothing varies). (W other) holds in hands 1 and 3 without the page (cho / sho against o / qo).
+  (W any) holds in hand 3 (ch against cho). (W none) under z 3.
+  Reading by the rule: undecided (neither pen reading clean: the earlier stroke sits between the two), the binding
+  itself holds.
+Rules (fixed before the run; box.control per measure, per hand by "holds"; K1 / K1 0.8 median z >= 3, K2 z >= 3 in
+  at most 0.1 of its texts, power 0.5 x the median excess of the K1 plant at 0.6):
+  (P) prefix class | cell with the page; K1 "prefix", K2 "0 dealt", "page".
+  (B) last-stroke group (end against other stroke) | cell; K1 "pen", K2 "0 dealt", "page".
+  (B any) a bench stroke anywhere in the prefix against none | cell; K1 "any", K2 "0 dealt", "page".
+  (E) end against earlier (the prefixes with a bench stroke) | cell; K1 "pen", K2 "0 dealt", "page", "any".
+  (W bench), (W other) the prefix inside each last-stroke group | (sign, number of e, continuation), no page;
+      K1 "prefix", K2 "0 dealt", "page", "pen".
+  (W any), (W none) the prefix inside the stroke-anywhere groups | (sign, number of e, continuation), no page;
+      K1 "prefix", K2 "0 dealt", "page", "any".
+  The binding: (P) as in the first run. Pen, last stroke: (B) and (E) hold in >= 2 hands, (W bench) and (W other)
+  each say "no" in >= 2 hands. Pen, stroke anywhere: (B any) holds in >= 2 hands, (E), (W any) and (W none) each say
+  "no" in >= 2 hands. Cipher: (W bench) or (W other) holds in >= 2 hands, and (W any) or (W none) holds in >= 2 hands.
+  Every measure named in a reading must have passed its checks; otherwise undecided."""
 
 
 @dataclass(frozen=True)
@@ -450,18 +493,148 @@ def prefix_main() -> None:
 
 
 
-def prefix_rule(plant: str, k2: tuple[str, ...], prediction: str) -> control.Rule:
+def rerun_main() -> None:
+    texts = {f"hand {h}": sources.pages(hands=h) for h in HANDS}
+    cell_k2 = ("0 dealt", *(f"page {s}" for s in RERUN_STRENGTHS))
+    pen_k2 = (*cell_k2, *(f"pen {s}" for s in RERUN_STRENGTHS))
+    any_k2 = (*cell_k2, *(f"any {s}" for s in RERUN_STRENGTHS))
+    measures = {
+        "P": ("bench against the prefix class | cell", "prefix", cell_k2),
+        "B": ("bench against the last-stroke group | cell", "pen", cell_k2),
+        "B any": ("bench against a bench stroke anywhere in the prefix | cell", "any", cell_k2),
+        "E": ("bench stroke at the end against earlier in the prefix | cell", "pen", any_k2),
+        "W bench": ("the prefix inside the bench-stroke-at-the-end group | sign, number of e, continuation", "prefix", pen_k2),
+        "W other": ("the prefix inside the other-last-stroke group | sign, number of e, continuation", "prefix", pen_k2),
+        "W any": ("the prefix inside the bench-stroke-anywhere group | sign, number of e, continuation", "prefix", any_k2),
+        "W none": ("the prefix inside the no-bench-stroke group | sign, number of e, continuation", "prefix", any_k2),
+    }
+    runs = {
+        key: control.Control(
+            f"bench_written_out --prefix --rerun ({key}) {title}",
+            prefix_rule(plant, k2, RERUN_PREDICTION if key == "P" else "see (P)", RERUN_STRENGTHS, RERUN_CHANGES),
+            measure,
+            SEED + 20 + k,
+            None,
+            __file__,
+        )
+        for k, (key, (title, plant, k2)) in enumerate(measures.items())
+    }
+    print("\n" + "#" * 110 + "\nPREFIX RERUN (--prefix --rerun): plants 0.6 / 0.8, (W) without the page, the stroke-anywhere reading\n" + "#" * 110)
+    print(runs["P"].header(sources.banner(*texts.values())))
+    for key in list(runs)[1:]:
+        print(runs[key].header())
+
+    hands = {name: hand_forms(text)[0] for name, text in texts.items()}
+    fine = {name: fine_classes(forms) for name, forms in hands.items()}
+    print("\n" + "=" * 110 + "\nWHERE THE BENCH STROKE STANDS IN THE PREFIX (forms with >= 2 e: count, share of benches)")
+    for name, forms in hands.items():
+        describe_places(name, forms, fine[name])
+
+    for name, forms in hands.items():
+        for key, run in runs.items():
+            run.manuscript(name, rerun_tokens(key, forms, fine[name]))
+        print(f"  manuscript {name} [{time.time() - runs['P'].started:.0f} s]", file=sys.stderr, flush=True)
+
+    rng = runs["P"].rng
+    for name, forms in hands.items():
+        for k in range(REPLICATES):
+            text = f"{name} #{k}"
+            base = dealt_in_cells(forms, rng)
+            pages = {p: rng.randrange(2) for p in sorted({f.page for f in forms})}
+            prefixes = prefix_preferences(forms, rng, (stroke_group, any_group))
+            candidates = {"0 dealt": slips_in_hand(base, rng)}
+            for s in RERUN_STRENGTHS:
+                candidates[f"page {s}"] = slips_in_hand(preference_plant(base, lambda f: f.page, pages, s, rng), rng)
+                candidates[f"prefix {s}"] = slips_in_hand(preference_plant(base, lambda f: f.prefix, prefixes, s, rng), rng)
+                candidates[f"pen {s}"] = slips_in_hand(preference_plant(base, lambda f: stroke_group(f.prefix), PEN, s, rng), rng)
+                candidates[f"any {s}"] = slips_in_hand(preference_plant(base, lambda f: any_group(f.prefix), ANY, s, rng), rng)
+            for label, planted in candidates.items():
+                for key, run in runs.items():
+                    run.candidate(label, text, rerun_tokens(key, planted, fine[name]))
+            print(f"  controls {text} [{time.time() - runs['P'].started:.0f} s]", file=sys.stderr, flush=True)
+
+    verdicts = {}
+    for key, run in runs.items():
+        verdicts[key] = run.verdict()
+        print(run.report(verdicts[key]))
+    print("\n" + "=" * 110 + "\nREADING (the rule of the header)")
+    for line in rerun_reading(verdicts):
+        print("  " + line)
+
+
+def stroke_place(prefix: str) -> str:
+    """Where the prefix has a bench stroke: start (no prefix), end (its last stroke), earlier, or none."""
+    if not prefix:
+        return "start"
+    if stroke_group(prefix) == "bench stroke":
+        return "end"
+    if "h" in prefix or "ee" in prefix:
+        return "earlier"
+    return "none"
+
+
+def any_group(prefix: str) -> str | None:
+    """The stroke-anywhere split: a bench stroke anywhere in the prefix, or none; None at the word start."""
+    place = stroke_place(prefix)
+    if place == "start":
+        return None
+    return "stroke" if place in ("end", "earlier") else "no stroke"
+
+
+def word_of(f: Form) -> tuple[str, int, str]:
+    return f.sign, f.n_e, f.rest
+
+
+def rerun_tokens(key: str, forms: list[Form], classes: dict[str, str]) -> list[bsp.Token]:
+    if key == "P":
+        return tokens_prefix_class(forms)
+    if key == "B":
+        return tokens_between(forms)
+    if key == "B any":
+        return [bsp.Token(any_group(f.prefix), cell(f), f.bench, False) for f in forms if f.prefix]
+    if key == "E":
+        return [bsp.Token(stroke_place(f.prefix), cell(f), f.bench, False) for f in forms if stroke_place(f.prefix) in ("end", "earlier")]
+    group_of, group = {"W bench": (stroke_group, "bench stroke"), "W other": (stroke_group, "other stroke"), "W any": (any_group, "stroke"), "W none": (any_group, "no stroke")}[key]
+    return [bsp.Token(classes[f.prefix], word_of(f), f.bench, False) for f in forms if group_of(f.prefix) == group]
+
+
+def describe_places(name: str, forms: list[Form], classes: dict[str, str]) -> None:
+    two = [f for f in forms if f.n_e >= 2]
+
+    def share(fs: list[Form]) -> str:
+        return f"{len(fs)} {sum(f.bench for f in fs) / len(fs):.2f}" if fs else "0"
+
+    print(f"\n  {name}: " + "; ".join(f"{place} {share([f for f in two if stroke_place(f.prefix) == place])}" for place in PLACES))
+    earlier = [f for f in two if stroke_place(f.prefix) == "earlier"]
+    counts = Counter(classes[f.prefix] for f in earlier)
+    print("    earlier: " + "; ".join(f"{c} {share([f for f in earlier if classes[f.prefix] == c])}" for c, _ in counts.most_common(8)))
+
+
+def rerun_reading(verdicts: dict) -> list[str]:
+    def at_least_two(key: str, word: str) -> bool:
+        return not verdicts[key].failed and sum(u.word == word for u in verdicts[key].units) >= 2
+
+    last = at_least_two("B", "holds") and at_least_two("E", "holds") and at_least_two("W bench", "no") and at_least_two("W other", "no")
+    anywhere = at_least_two("B any", "holds") and all(at_least_two(k, "no") for k in ("E", "W any", "W none"))
+    cipher = (at_least_two("W bench", "holds") or at_least_two("W other", "holds")) and (at_least_two("W any", "holds") or at_least_two("W none", "holds"))
+    winner = "cipher" if cipher else "pen, last stroke" if last else "pen, stroke anywhere" if anywhere else "undecided"
+    return verdict_lines(verdicts) + [f"THE FORM IS BOUND TO THE PREFIX: {binding_word(verdicts)}", f"PEN OR CIPHER: {winner}"]
+
+
+def prefix_rule(plant: str, k2: tuple[str, ...], prediction: str, strengths: tuple[float, float] = STRENGTHS, changes: str = "none") -> control.Rule:
     holds = "z >= 3"
+    weak, strong = strengths
     return control.Rule(
         holds=holds,
         checks=(
-            control.Check("K1", f"{plant} 0.2", holds),
-            control.Check("K1 0.4", f"{plant} 0.4", holds),
+            control.Check("K1", f"{plant} {weak}", holds),
+            control.Check(f"K1 {strong}", f"{plant} {strong}", holds),
             control.Check("K2", k2, holds, "at most 0.1"),
         ),
-        power=control.Power(effect="excess", sd="sd", reference=f"{plant} 0.2", share=0.5),
+        power=control.Power(effect="excess", sd="sd", reference=f"{plant} {weak}", share=0.5),
         show=("tokens", "kept", "excess", "z", "normed"),
         prediction=prediction,
+        changes=changes,
     )
 
 
@@ -532,13 +705,13 @@ def preference_plant(forms: list[Form], label, prefer: dict, share: float, rng: 
     return out
 
 
-def prefix_preferences(forms: list[Form], rng: random.Random) -> dict[str, int]:
-    """A preferred form for every prefix, redrawn until both forms are preferred inside each group among its common prefixes."""
+def prefix_preferences(forms: list[Form], rng: random.Random, groupings: tuple = (stroke_group,)) -> dict[str, int]:
+    """A preferred form for every prefix, redrawn until both forms are preferred inside each group (of every grouping) among its common prefixes."""
     counts = Counter(f.prefix for f in forms)
-    common = {g: [p for p in sorted(counts) if counts[p] >= RARE and stroke_group(p) == g] for g in GROUPS}
+    common = [[p for p in sorted(counts) if counts[p] >= RARE and group(p) == g] for group in groupings for g in {group(p) for p in counts} - {None}]
     while True:
         prefer = {p: rng.randrange(2) for p in sorted(counts)}
-        if all(len({prefer[p] for p in ps}) == 2 for ps in common.values() if len(ps) >= 2):
+        if all(len({prefer[p] for p in ps}) == 2 for ps in common if len(ps) >= 2):
             return prefer
 
 
@@ -566,15 +739,8 @@ def prefix_reading(verdicts: dict) -> list[str]:
         return sum(u.word == word for u in verdicts[key].units)
 
     passed = {key: not v.failed for key, v in verdicts.items()}
-    out = [f"({k}): {v.word}" + (f" (checks failed: {', '.join(v.failed)})" if v.failed else "") + "; hands " + " / ".join(u.word for u in v.units) for k, v in verdicts.items()]
-    if not passed["P"]:
-        binding = "undecided"
-    elif count("P", "holds") >= 2:
-        binding = "holds"
-    elif count("P", "no") >= 2:
-        binding = "no"
-    else:
-        binding = "weak"
+    out = verdict_lines(verdicts)
+    binding = binding_word(verdicts)
     within = ("W bench", "W other")
     cipher = any(passed[k] and count(k, "holds") >= 2 for k in within)
     pen = passed["B"] and count("B", "holds") >= 2 and all(passed[k] and count(k, "no") >= 2 for k in within)
@@ -582,15 +748,36 @@ def prefix_reading(verdicts: dict) -> list[str]:
     return out + [f"THE FORM IS BOUND TO THE PREFIX: {binding}", f"PEN OR CIPHER: {winner}"]
 
 
+def verdict_lines(verdicts: dict) -> list[str]:
+    return [f"({k}): {v.word}" + (f" (checks failed: {', '.join(v.failed)})" if v.failed else "") + "; hands " + " / ".join(u.word for u in v.units) for k, v in verdicts.items()]
+
+
+def binding_word(verdicts: dict) -> str:
+    words = [u.word for u in verdicts["P"].units]
+    if verdicts["P"].failed:
+        return "undecided"
+    if words.count("holds") >= 2:
+        return "holds"
+    if words.count("no") >= 2:
+        return "no"
+    return "weak"
+
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--prefix", action="store_true", help="the binding of the form to the prefix, pen against cipher (registered after I218)")
+    parser.add_argument("--rerun", action="store_true", help="with --prefix: the one rerun the controller allowed (plants 0.6 / 0.8, (W) without the page, the stroke-anywhere reading)")
     return parser.parse_args()
 
 
 if __name__ == "__main__":
     try:
-        if parse_args().prefix:
+        args = parse_args()
+        if args.rerun and not args.prefix:
+            raise ValueError("--rerun goes with --prefix")
+        if args.prefix and args.rerun:
+            rerun_main()
+        elif args.prefix:
             prefix_main()
         else:
             main()

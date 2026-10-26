@@ -117,3 +117,21 @@ def test_dealt_in_cells_keeps_the_benches_of_every_cell():
     out = bwo.dealt_in_cells(forms, random.Random(10))
     for c in {bwo.cell(f) for f in forms}:
         assert sum(f.bench for f in out if bwo.cell(f) == c) == sum(f.bench for f in forms if bwo.cell(f) == c)
+
+
+@pytest.mark.parametrize(
+    "prefix, place, group",
+    [("", "start", None), ("ch", "end", "stroke"), ("che", "end", "stroke"), ("cho", "earlier", "stroke"), ("sheo", "earlier", "stroke"), ("qo", "none", "no stroke"), ("ol", "none", "no stroke")],
+)
+def test_where_the_bench_stroke_stands(prefix, place, group):
+    assert (bwo.stroke_place(prefix), bwo.any_group(prefix)) == (place, group)
+
+
+def test_end_against_earlier_sees_the_last_stroke_and_not_the_anywhere_stroke():
+    rng = random.Random(11)
+    last = by_prefix({"ch": 0.9, "cho": 0.1, "qo": 0.1}, rng)
+    anywhere = by_prefix({"ch": 0.9, "cho": 0.9, "qo": 0.1}, rng)
+    classes = bwo.fine_classes(last)
+    assert bwo.measure(bwo.rerun_tokens("E", last, classes), rng)["z"] >= 3
+    assert bwo.measure(bwo.rerun_tokens("E", anywhere, classes), rng)["z"] < 3
+    assert bwo.measure(bwo.rerun_tokens("B any", anywhere, classes), rng)["z"] >= 3
