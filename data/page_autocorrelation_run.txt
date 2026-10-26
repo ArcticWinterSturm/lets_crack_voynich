@@ -1,0 +1,62 @@
+Does the page's number of e at the gallows follow the order of the pages (a drift or sections) or is it free per page?
+
+reading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3 whole
+
+Prediction (written before the run; page_turn_jump's numbers known, nothing of this measure):
+  voynich-24   falls in every hand.
+  mine         e falls in hand 1 (r(1) 0.2 to 0.4); hands 2 and 3 r(1) 0.2 to 0.5 but the rule decides at most one of
+               them (few pages); bare as e; k/t weaker. No hand flat.
+Power (fixed before the run): the null sd of r(1) is about 1 / sqrt(n - 1): with about 110 / 45 / 31 pages the rule
+  sees r(1) above about 0.29 / 0.45 / 0.55 (3 sd); at L = 16 there are about 94 / 29 / 15 pairs. The exact null sd is
+  printed per hand and feature; the smallest r(1) the rule sees is 3 times it.
+Checks (pass rules, fixed before the run; medians over the Latin texts, variable e, per shape):
+  K1 (ii) free per page: |z(1)| < 2 (flat).   K2 drift: z(1) >= 3 and z(1 - 16) >= 2 (falls).
+  K3 (iii) per word: |z(1)| < 2.   Done wrong when K1 falls or K2 is flat.
+Verdict rules (fixed before the run, only on passed checks of the hand's shape), per hand and feature:
+  falls: z(1) >= 3 and z(1 - 16) >= 2 (a drift or sections: an incremented setting or a habit);
+  correlated, not falling: z(1) >= 3, z(1 - 16) < 2 (sections longer than 16 pages, or a level of the whole hand);
+  flat: |z(1)| < 2 and |z(2)| < 2 (free per page);  else undecided.
+Changes of the tool after looking at the manuscript: none.
+
+==============================================================================================================
+MANUSCRIPT: autocorrelation of the pages' means over the distance in the order (pages with >= 20 values), null 20 draws
+  text                   pages    r(1)     z    r(2)     z    r(4)     z    r(8)     z   r(16)     z  z(1-16) pairs at 16
+  hand 1, e                110  +0.309  +3.7  +0.073  +0.7  -0.107  -0.9  +0.014  +0.6  -0.073  -0.5     +2.9          94
+  hand 1, bare             110  +0.331  +3.4  +0.168  +1.5  -0.018  -0.1  +0.129  +1.4  +0.055  +0.7     +2.0          94
+  hand 1, k/t              107  +0.375  +4.4  +0.330  +4.1  +0.029  +1.0  +0.188  +1.8  +0.215  +1.7     +1.6          91
+  hand 2, e                 45  +0.381  +2.7  +0.059  +0.4  -0.048  +0.3  -0.053  -0.3  -0.145  -0.6     +2.4          29
+  hand 2, bare              45  +0.449  +3.5  +0.053  +0.4  -0.246  -1.4  -0.261  -1.6  -0.228  -1.5     +3.2          29
+  hand 2, k/t               45  +0.435  +2.4  +0.152  +1.0  -0.142  -0.4  +0.164  +1.2  +0.139  +1.3     +0.5          29
+  hand 3, e                 31  +0.397  +3.1  +0.133  +0.5  +0.113  +0.5  +0.232  +0.6  +0.202  +0.5     +1.7          15
+  hand 3, bare              31  +0.327  +2.1  +0.122  +0.7  +0.124  +1.2  +0.167  +0.9  -0.112  -0.1     +1.3          15
+  hand 3, k/t               31  +0.028  +0.4  +0.278  +1.5  +0.279  +1.2  -0.190  -1.1  +0.167  +1.0     -0.7          15
+
+==============================================================================================================
+CHECKS: Latin, 25 texts per shape, share 0.5, variable e; median over the texts
+  text                   pages    r(1)     z    r(2)     z    r(4)     z    r(8)     z   r(16)     z  z(1-16) pairs at 16
+  hand 1, (ii) page        110  +0.003  +0.3  -0.013  -0.2  +0.016  +0.0  -0.014  +0.1  -0.007  -0.0     +0.4          94
+  hand 1, drift            110  +0.839  +9.0  +0.811  +8.0  +0.720  +6.9  +0.544  +4.9  +0.288  +2.0     +4.0          94
+  hand 1, (iii) word       110  +0.018  +0.4  -0.010  +0.1  -0.041  -0.2  +0.032  +0.3  -0.007  +0.1     +0.1          94
+  hand 2, (ii) page         44  -0.067  -0.1  -0.066  -0.3  +0.011  +0.2  -0.062  -0.3  +0.020  +0.0     -0.2          28
+  hand 2, drift             44  +0.831  +5.0  +0.677  +4.9  +0.321  +1.9  +0.009  -0.3  -0.250  -1.2     +4.4          28
+  hand 2, (iii) word        44  -0.026  -0.0  -0.024  -0.0  -0.023  -0.0  -0.036  -0.2  +0.026  +0.1     +0.0          28
+  hand 3, (ii) page         28  -0.094  -0.3  -0.020  +0.4  -0.153  -0.6  -0.082  -0.0  -0.228  -0.3     +0.2          12
+  hand 3, drift             28  +0.784  +4.3  +0.516  +3.1  +0.200  +1.2  -0.137  -0.4  -0.388  -1.1     +3.5          12
+  hand 3, (iii) word        28  -0.160  -0.6  -0.010  -0.0  -0.115  -0.4  -0.000  +0.2  -0.098  -0.2     -0.2          12
+
+==============================================================================================================
+CHECKS AND VERDICT
+  shape of hand 1: K1 (ii) z(1) +0.3 -> pass;  K2 drift z(1) +9.0, z(1 - 16) +4.0 -> pass;  K3 (iii) z(1) +0.4 -> pass
+  shape of hand 2: K1 (ii) z(1) -0.1 -> pass;  K2 drift z(1) +5.0, z(1 - 16) +4.4 -> pass;  K3 (iii) z(1) -0.0 -> pass
+  shape of hand 3: K1 (ii) z(1) -0.3 -> pass;  K2 drift z(1) +4.3, z(1 - 16) +3.5 -> pass;  K3 (iii) z(1) -0.6 -> pass
+  hand 1, e: 110 pages, r(1) +0.309 (z +3.7, the rule sees r(1) >= 0.28), r(16) -0.073, z(1 - 16) +2.9  -> falls (a drift or sections)
+  hand 1, bare: 110 pages, r(1) +0.331 (z +3.4, the rule sees r(1) >= 0.32), r(16) +0.055, z(1 - 16) +2.0  -> falls (a drift or sections)
+  hand 1, k/t: 107 pages, r(1) +0.375 (z +4.4, the rule sees r(1) >= 0.26), r(16) +0.215, z(1 - 16) +1.6  -> correlated, not falling within 16 pages
+  hand 2, e: 45 pages, r(1) +0.381 (z +2.7, the rule sees r(1) >= 0.45), r(16) -0.145, z(1 - 16) +2.4  -> undecided
+  hand 2, bare: 45 pages, r(1) +0.449 (z +3.5, the rule sees r(1) >= 0.40), r(16) -0.228, z(1 - 16) +3.2  -> falls (a drift or sections)
+  hand 2, k/t: 45 pages, r(1) +0.435 (z +2.4, the rule sees r(1) >= 0.46), r(16) +0.139, z(1 - 16) +0.5  -> undecided
+  hand 3, e: 31 pages, r(1) +0.397 (z +3.1, the rule sees r(1) >= 0.51), r(16) +0.202, z(1 - 16) +1.7  -> correlated, not falling within 16 pages
+  hand 3, bare: 31 pages, r(1) +0.327 (z +2.1, the rule sees r(1) >= 0.54), r(16) -0.112, z(1 - 16) +1.3  -> undecided
+  hand 3, k/t: 31 pages, r(1) +0.028 (z +0.4, the rule sees r(1) >= 0.42), r(16) +0.167, z(1 - 16) -0.7  -> flat (free per page)
+
+[done in 36 s]
