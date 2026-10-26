@@ -222,3 +222,38 @@ def test_the_whole_run_marker_reads_no_more_than_the_shared_one(world, page):
         truth.append(tuple(plain[at : at + k]))
         at += k
     assert geo.letters_back(read, truth) > 2 * geo.letters_back(read, truth[7:] + truth[:7])
+
+
+RING4 = {"discs": "12|34", "input": "ring4", "quarters": "none", "direction": 1, "counter": "glyph", "output": "ring1", "piece": "before", "shape": "thread", "step": "align word", "place16": "bench", "count": "e turn", "unit": "letter"}
+
+
+def test_ring_4_has_two_holes_and_its_find_is_dead(world):
+    assert np.flatnonzero(vm.find4_table(world.real) < 0).tolist() == [9, 16]
+    assert "ring 4" in vm.dead(RING4)
+    assert vm.dead(dict(RING4, input="row")) is None
+    assert not any(a["input"] == "ring4" and not vm.dead(a) for a in vm.human_space("C"))
+
+
+def test_the_writer_refuses_a_letter_on_a_hole_of_ring_4_and_writes_the_others(world, page):
+    writer = vm.Machine(world, page, world.real, "letter", vm.human_views("before", "thread"))
+    program = writer.assemble(vm.human_program(RING4))
+    lengths = [len(geo.Page.canonical(w)) for w in page.words]
+    drawn = np.array([[b % 68, 0, 0, 0] for b in range(0, 7 * len(page.lines), 7)])
+    marks = [1 + k % 3 for k in range(page.size)]
+    letters = [0, 1, 2, 3, 5, 6] * page.size
+    keys = writer.keys(page_in=[5, 0, 0, 0])
+    words, taken = writer.forward(program, keys, letters, lengths=lengths, setting=drawn, per_line=True, marks=marks)
+    assert len(words) == page.size and min(taken) >= 1
+    hole = letters[:40] + [4] + letters[40:]
+    with pytest.raises(vm.Unwritable, match="cannot write word") as refused:
+        writer.forward(program, keys, hole, lengths=lengths, setting=drawn, per_line=True, marks=marks)
+    assert refused.value.code == -6 and refused.value.letter == 40 and refused.value.plain == 4
+
+
+def test_the_writer_refuses_a_free_marker_without_a_count(world, page):
+    writer = vm.Machine(world, page, world.real, "letter", vm.human_views("before", "thread"))
+    program = writer.assemble(vm.human_program(dict(RING4, input="row")))
+    lengths = [len(geo.Page.canonical(w)) for w in page.words]
+    with pytest.raises(vm.Unwritable, match="its marker") as refused:
+        writer.forward(program, writer.keys(page_in=[5, 0, 0, 0]), list(range(17)) * page.size, lengths=lengths, setting=np.zeros((len(page.lines), 4)), per_line=True)
+    assert refused.value.code == -7 and refused.value.word == 0

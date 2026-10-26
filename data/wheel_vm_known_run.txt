@@ -1,6 +1,6 @@
 box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py), data/period/occitan_cathar_ritual.txt e01689347626 (period) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
 CONTROL box.control 0.1: wheel_vm_known
-registered 2026-10-26T18:51:01Z before any measurement; rule sha256 8ca9b6543a10a07f15df430de1a6e093ce964e68036a640e551a423b0dee24ff
+registered 2026-10-26T21:06:54Z before any measurement; rule sha256 47b3990a7a639449ba8f7da82c7e6b2131d1dd4b50813bbbd337a0beeec1a3c8
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -9,7 +9,7 @@ BEGIN REGISTRATION
  "name": "wheel_vm_known",
  "plant": null,
  "rule": {
-  "changes": "smoke test before this run (seed 7, 30 programs a phase; its texts and programs are not this run's): raw rank of\n  the true program 3 / 5 / 5 (A / B / C), the winners its twins one axis away with a freer reading (shape\n  thread -> ruler, piece whole -> before, count i state -> i turn) 640 / 440 / 910 bits above it, the C winner\n  reading at chance (0.06 letters back); the true program's start right in all three, letters back 0.41 /\n  0.40 / 0.33 against chance 0.07 / 0.06 / 0.04; nulls: true rank 3-11 (shuffled wheel), 19-24 (random\n  words) of 30. Hence the units' rule became the rank by excess over the random words (raw rank beside),\n  checked on the shuffled wheel too; programs a phase 120 / 80 / 80 to stay near 30 min on two cores.",
+  "changes": "smoke test before this run (seed 7, 30 programs a phase; its texts and programs are not this run's): raw rank of\n  the true program 3 / 5 / 5 (A / B / C), the winners its twins one axis away with a freer reading (shape\n  thread -> ruler, piece whole -> before, count i state -> i turn) 640 / 440 / 910 bits above it, the C winner\n  reading at chance (0.06 letters back); the true program's start right in all three, letters back 0.41 /\n  0.40 / 0.33 against chance 0.07 / 0.06 / 0.04; nulls: true rank 3-11 (shuffled wheel), 19-24 (random\n  words) of 30. Hence the units' rule became the rank by excess over the random words (raw rank beside),\n  checked on the shuffled wheel too; programs a phase 120 / 80 / 80 to stay near 30 min on two cores.\n26 Oct evening (this run): the run of the afternoon wrote its plants for A and C with `input ring4`; ring 4 has no\n  glyph for row places 9 and 16, and vm_forward wrote such a letter (A at start 15: n b; C at start 5: e n, 20 %\n  of C's letters) silently as the piece at the previous letter's ray while the reading back forbids it; C read\n  0.44 at its drawn settings and lost its start to 13 (holes d r). Now vm_forward refuses such a letter\n  (wheel_vm.Unwritable) and `input ring4` is dead (RemoteFox: the family is out); same seed, so new draws.",
   "checks": [
    {
     "candidates": "shuffled wheel",
@@ -32,7 +32,7 @@ BEGIN REGISTRATION
   ],
   "holds": "excess rank <= 1",
   "power": null,
-  "prediction": "the controller's brief, from the interpreter's agent: phases B and C find the true program (6/6 of her\n  probes), phase A perhaps not (1/6); the shuffled wheel and the random words: the true program not first.\nmine: B and C first with most lines on the same letters and well over half the letters read back; A: a twin\n  one axis away (place 16, counter) within a few bits, rank 1 to 5.\nafter the smoke test: by the raw score the true program not first in any phase (freer twins above it), by the\n  excess first in B and C, A open; the start of the alphabet right in all three, letters back 0.3-0.4.",
+  "prediction": "26 Oct evening, before this run (input ring4 dead, vm_forward refuses what the reading cannot read): the true\n  programs are row programs now; B first by excess as before; C (align) first by excess or a twin one axis away\n  within a few bits, the start right, letters back 0.3-0.45 under the scribe against chance ~0.07; A rank by\n  excess 1-5, start right; the nulls: the true program not first.\nearlier, for the run of 26 Oct afternoon: the controller's brief, from the interpreter's agent: phases B and C find the true program (6/6 of her\n  probes), phase A perhaps not (1/6); the shuffled wheel and the random words: the true program not first.\nmine: B and C first with most lines on the same letters and well over half the letters read back; A: a twin\n  one axis away (place 16, counter) within a few bits, rank 1 to 5.\nafter the smoke test: by the raw score the true program not first in any phase (freer twins above it), by the\n  excess first in B and C, A open; the start of the alphabet right in all three, letters back 0.3-0.4.",
   "show": [
    "true rank",
    "excess rank",
@@ -49,12 +49,16 @@ BEGIN REGISTRATION
   ]
  },
  "script": "wheel_vm_known.py",
- "script sha256": "e65abdb8c2e661b40eae8947726591a44725ff69963d052653799ee641490e12",
+ "script sha256": "86ff9c9fc418c1eae97bc21cb8f7200fb3ebf6b5e77fa357524e8c8c19f82442",
  "seed": 2610
 }
 END REGISTRATION
 prediction (written before the run):
-  the controller's brief, from the interpreter's agent: phases B and C find the true program (6/6 of her
+  26 Oct evening, before this run (input ring4 dead, vm_forward refuses what the reading cannot read): the true
+    programs are row programs now; B first by excess as before; C (align) first by excess or a twin one axis away
+    within a few bits, the start right, letters back 0.3-0.45 under the scribe against chance ~0.07; A rank by
+    excess 1-5, start right; the nulls: the true program not first.
+  earlier, for the run of 26 Oct afternoon: the controller's brief, from the interpreter's agent: phases B and C find the true program (6/6 of her
     probes), phase A perhaps not (1/6); the shuffled wheel and the random words: the true program not first.
   mine: B and C first with most lines on the same letters and well over half the letters read back; A: a twin
     one axis away (place 16, counter) within a few bits, rank 1 to 5.
@@ -68,44 +72,24 @@ changes of the tool after an earlier look (known before this run):
     0.40 / 0.33 against chance 0.07 / 0.06 / 0.04; nulls: true rank 3-11 (shuffled wheel), 19-24 (random
     words) of 30. Hence the units' rule became the rank by excess over the random words (raw rank beside),
     checked on the shuffled wheel too; programs a phase 120 / 80 / 80 to stay near 30 min on two cores.
+  26 Oct evening (this run): the run of the afternoon wrote its plants for A and C with `input ring4`; ring 4 has no
+    glyph for row places 9 and 16, and vm_forward wrote such a letter (A at start 15: n b; C at start 5: e n, 20 %
+    of C's letters) silently as the piece at the previous letter's ray while the reading back forbids it; C read
+    0.44 at its drawn settings and lost its start to 13 (holes d r). Now vm_forward refuses such a letter
+    (wheel_vm.Unwritable) and `input ring4` is dead (RemoteFox: the family is out); same seed, so new draws.
 
 plain text: occitan_cathar_ritual, passages starting pater noster / quoniam tuum / in principio erat verbum: 1322 letters in the 17 classes abcdefghilmnorstu
   faternostercuiesincelissanctificeturnomentuumadueniatregnumtuumfiatuolumtastuasicutinceloetinterrafanemnostrumsufersubstancialemdanobishodieetdimittenobisdebitanostrasicutetnosdimittimusdebitoribusnostrisenenosinducasimtemtationemsedliberan ...
 page: f66r's lines and word lengths (his reading), 287 words in 32 lines; scribe 4% local slips, F 0.1
 search: a program x 17 starts, B x 68 per line; floor 1 = the first 8 lines, floor 2 = the best 60 machines on the whole page; 2 processes
 
-phase A: true program discs 1|2|34, input ring4, quarters none, direction 1, counter glyph, output ring3, piece before, shape beak, step none, place16 bench, count i ring, unit letter
+phase A: true program discs 1|2|34, input row, quarters per letter, direction 1, counter opposite, output ring3, piece whole, shape ruler, step none, place16 bench, count none, unit letter
     unit letter
     slip exact
     sense -1
-    ringview 0=r1.before.beak 1=r3.before.beak.d68 2=r4.before.beak.d68
-    markring 1=0 2=1 3=2
-    dynamic R=3
-    op 15 view r3.before.beak.d68.bench
-    page:
-      set DIR 1
-      set ORIGIN page 0
-    line:
-      set B search 0
-      reset cursor
-      set R 1
-    letter:
-      find ring4
-      emit R glyph
-    word:
-      mark free ring
-  drawn: start of the alphabet 15; B per line 48 14 53 12 65 47 7 21 8 18 12 30 19 0 27 18 63 56 44 2 21 5 29 16 52 37 14 52 23 8 25 12
-  marker count per word (where the scribe chooses it): 13231222223233231131312111211223122212132313113331132312311121313312312213322232223222323113123111232221223132233321213313121311112311323121322212321321321313221311132233232121123311312322331122311333112313131231313122213221113133333112113213221231231122212313232312322112233232123123311
-  wrote 287 words, 2067 units from 609 plain letters
-  space: 120 programs = the true one + 18 one axis away + 101 drawn from the 15552 of the phase
-
-phase B: true program discs 12|34, input row, quarters per letter, direction 1, counter same, output ring1, piece whole, shape thread, step -17 letter, place16 bench, count none, unit letter
-    unit letter
-    slip exact
-    sense +1
     graph next=1,2,3,0 quarter=0,1,2,3
     dynamic G=4
-    op 15 view r3.whole.thread.d68.bench
+    op 15 view r3.whole.ruler.d68.bench
     page:
       set DIR 1
       set ORIGIN page 0
@@ -114,19 +98,20 @@ phase B: true program discs 12|34, input row, quarters per letter, direction 1, 
       reset cursor
     letter:
       find
-      emit r1.whole.thread
-      step -17
+      emit r3.whole.ruler.d68 +34
       graph_step
-  drawn: start of the alphabet 2; B per line 4 23 11 40 63 66 17 45 5 31 2 38 17 65 1 60 25 66 37 8 34 28 10 65 28 41 60 64 17 63 55 46
-  marker count per word (where the scribe chooses it): 22332313213321122231112113131331332312113231211111313132223333321311332232132122333121132322232212131322112121231212221223223313112311132312311213121113312113232332221323223221332333312112232212121321312333311322222333231121333333123121113331213123213232131321132322321113213112323313233
-  wrote 287 words, 1815 units from 455 plain letters
-  space: 80 programs = the true one + 24 one axis away + 55 drawn from the 124416 of the phase
+  drawn: start of the alphabet 12; B per line 14 53 12 65 47 7 21 8 18 12 30 19 0 27 18 63 56 44 2 21 5 29 16 52 37 14 52 23 8 25 12 18
+  marker count per word (where the scribe chooses it): 32312222232332311313121112112231222121323131133311323123111213133123122133222322232223231131231112322212231322333212133131213111123113231213222123213213213132213111322332321211233113123223311223113331123131312313131222132211131333331121132132212312311222123132323123221122332321231233113
+  wrote 287 words, 1829 units from 468 plain letters
+  space: 120 programs = the true one + 17 one axis away + 102 drawn from the 9720 of the phase
 
-phase C: true program discs 12|34, input ring4, quarters none, direction 1, counter glyph, output ring1, piece before, shape thread, step align word, place16 bench, count e turn, unit letter
+phase B: true program discs 1|2|34, input row, quarters per letter, direction 1, counter same, output ring3, piece whole, shape ruler, step -1 letter, place16 beak, count i state, unit letter
     unit letter
     slip exact
-    sense +1
-    op 15 view r3.before.thread.d68.bench
+    sense -1
+    graph next=1,2,3,0 quarter=0,1,2,3
+    dynamic G=4
+    op 15 beak
     page:
       set DIR 1
       set ORIGIN page 0
@@ -134,294 +119,321 @@ phase C: true program discs 12|34, input ring4, quarters none, direction 1, coun
       set B search 0
       reset cursor
     letter:
-      find ring4
-      emit r1.before.thread glyph
+      find
+      emit r3.whole.ruler.d68
+      step -1
+      graph_step
     word:
+      mark p3 none
+  drawn: start of the alphabet 14; B per line 22 11 63 53 65 29 30 61 29 51 20 50 9 59 6 67 39 21 39 58 47 30 34 13 44 61 30 11 29 41 53 27
+  marker count per word (where the scribe chooses it): 11232323221121121111323131233123223211111321131223233113332131333221233223311211132122312332312231333331221222313211232332133221231222222121323231213231131211233321133223222333131223213213211112223112232222332121133333222322312123231123232213111233132213111111213313323213112322322122221
+  wrote 287 words, 2138 units from 499 plain letters
+  space: 80 programs = the true one + 24 one axis away + 55 drawn from the 77760 of the phase
+
+phase C: true program discs 12|34, input row, quarters none, direction 1, counter same, output graph, piece after, shape ruler, step align letter, place16 beak, count none, unit letter
+    unit letter
+    slip exact
+    sense +1
+    ringview 0=r1.after.ruler 1=r3.after.ruler.d68 2=r4.after.ruler.d68
+    graph next=1,3,3,2 ring=0,1,2,1
+    dynamic G=4 R=3
+    op 15 beak
+    page:
+      set DIR 1
+      set ORIGIN page 0
+    line:
+      set B search 0
+      reset cursor
+      set R 1
+    letter:
+      find
+      emit R
       align last
-      mark free turn e
-  drawn: start of the alphabet 5; B per line 53 39 9 0 58 22 34 12 38 55 23 3 62 6 14 26 63 1 32 55 38 57 48 47 32 28 64 45 25 37 1 19
-  marker count per word (where the scribe chooses it): 32332132233113331333132123112133322322312222232213123232321211233323123211233321333322131221121113333111322322212211323332231131133321131123232312213111123122331332232122132233121212233313133211231331232131312113332223112211312212131232222321221131332111212121323323233211321123213222121
-  wrote 287 words, 2446 units from 581 plain letters
-  space: 80 programs = the true one + 19 one axis away + 60 drawn from the 31104 of the phase
+    word:
+      graph_step
+  drawn: start of the alphabet 13; B per line 38 8 53 54 51 31 60 1 64 47 36 3 11 31 47 32 21 9 33 59 32 34 5 6 51 15 17 16 11 37 16 37
+  marker count per word (where the scribe chooses it): 33321333212113223123211131321331213132233213231123313232313333231123331111133212232133311233133131311212123121212331311113112121221221121111133111111133121131232131121222123223212213233212312232111113323232233322311212211111133121122231121332212212232131232122122322113233331321131212133
+  wrote 287 words, 1763 units from 910 plain letters
+  space: 80 programs = the true one + 18 one axis away + 61 drawn from the 19440 of the phase
 
-phase A, the true program read back at the settings the search found: start 15 (drawn 15); per line B found / drawn, = same letters, x not
+phase A, the true program read back at the settings the search found: start 12 (drawn 12); per line B found / drawn, = same letters, x not
   ~ = a word read as a slip, letters in the classes abcdefghilmnorstu
-  line  1  B 48 / 48 =
-    cipher leelain edelkemaiiin ldefoaiin llaiiin okealain esoqefeeeesyaiin llellalaiin oteeooddaiinraiin eeeeoeerraiin
-    plain  f       ate          r         n       o        s                ter         cui               esin         
-    read   r       ~            r         ~       ~        stesor           ~           cui               ssasii       
-  line  2  B 22 / 14 x
-    cipher ardvoaiin oststdeodaraiiin dalevoeopaiin oqssaiiin okeeyaiiin sddddalyaiin daiirtotaiiin lofolain oopaiindaldalain
-    plain  ce        lis              san           cti        f          icet         urn           o        men             
-    read   hr        ~                ~             ~          ~          ellllo       ~             cuous    orfr            
-  line  3  B 53 / 53 =
-    cipher laiinddaiinoteyaiiin meoeyain sossaiinaiiin okeesain okkeesaiin omeeoedoteeain fsosokeeeesain defoain dameefoesdaiinaiin
-    plain  tuum                 a        du            e        n          iat            re             g       nu                
-    read   ~                    ~        ~             re       e          umfat          ret            g       gi                
-  line  4  B 13 / 12 x
-    cipher veeedeain aadaldearamain pevoeaiin ydarrraiin otodyaraiiin daldaiirevoeeain kdaiiraaiin evoeyaiin teodaraiin daryain
-    plain  mt        uumf           ia        tuo        lu           mta              stu         a         sic        ut     
-    read   stu       uumf           ua        umt        ~            ima              stu         au        m          icu    
+  line  1  B 14 / 14 =
+    cipher dkedar teeor dearodkedar sdeeodal aiinoekeeod eeedaiin kedarotal lalkeeol eoededaiinx
+    plain  f      a     te          rn       os          t        er        c        ui         
+    read   i      s     te          ro       nt          u        er        e        ti         
+  line  2  B 54 / 53 x
+    cipher eev ofeeey ldkeeol tdedeodal kdaro okeeod qdkedar eeetyy aiinofeeeey
+    plain  e   s      i       n         c     e      l       i      ss         
+    read   e   r      i       s         e     c      o       ic     st         
+  line  3  B 47 / 12 x
+    cipher kvoyoteyl aroosxaiin dkeedar aiinxteeor vokyeeod yvoaiindkedar ytekeorv oskeeddar eoteye
+    plain  anct      ifi        c       et         ur       nome          ntu      uma       d     
+    read   aret      mfi        c       er         us       oric          ntu      ume       d     
+  line  4  B 30 / 65 x
+    cipher kedardeeaiin oaroskedar dareo eodkeeod xdeeeodal aiineoarossee daroo aros ddeeyodal daiin
+    plain  ue           nia        t     r        eg        numt          uu    m    f         i    
+    read   um           uma        u     s        em        oris          tu    m    i         e    
+  line  5  B 46 / 47 x
+    cipher daiinoekeeod eeedaiin tyedeoraiin okeeod aroqssee daiinpoekeeod eeedaiin kmedardaiin
+    plain  at           u        ol          u      mt       as            t        ua         
+    read   us           t        mi          s      is       cu            s        tu         
+  line  6  B 6 / 7 x
+    cipher eetety teeoorseees kdkeedeearx tekeordaiin oarsosaiinvo seedaiin sxteeeor daiin
+    plain  s      ic          ut          in          ce           lo       eti      n    
+    read   m      ic          or          in          ac           in       eri      n    
+  line  7  B 55 / 21 =
+    cipher yfvooteey aros eepeyedaiinaiin
+    plain  terr       a    fa             
+    read   tari       s    it             
+  line  8  B 8 / 8 =
+    cipher ekkaiinvlkeeol kkedar otyey lekeeolx teeordaiin dkedar saiin daiin lkepeol xldaiindaiin
+    plain  nemn           os     t     ru       ms         u      fe    r     s       ubs         
+    read   reno           nt     u     ma       is         t      fe    r     o       tora        
+  line  9  B 18 / 18 =
+    cipher arosvo okeiod lkyeeol vodeal odkedar eteeore otal ofeeey yfvo kedoar
+    plain  tan     c      i       al     em      d       a    n      ob   i     
+    read   tum     ~      i       um     en      d       u    m      ra   i     
+  line 10  B 30 / 12 x
+    cipher edeeedaiin deeodal otal edkedare arosdal ofeeey leleeetye deleoedalaiin seees
+    plain  s          h       o    d        ie      e      td        im            i    
+    read   ra         m       s    d        oc      e      td        in            i    
+  first by excess: another program (shape ruler -> thread), 1146.7 bits; the true program 1058.4
+
+phase A: the raw score's winner is another program (piece whole -> before), start 12; its reading:
+  line  1  B 14 / 14 =
+    cipher dkedar teeor dearodkedar sdeeodal aiinoekeeod eeedaiin kedarotal lalkeeol eoededaiinx
+    plain  f      a     te          rn       os          t        er        c        ui         
+    read   i      s     te          ro       nt          u        er        e        ramf       
+  line  2  B 44 / 53 x
+    cipher eev ofeeey ldkeeol tdedeodal kdaro okeeod qdkedar eeetyy aiinofeeeey
+    plain  e   s      i       n         c     e      l       i      ss         
+    read   um  e      u       e         tr    n      e       ue     ff         
+  line  3  B 47 / 12 x
+    cipher kvoyoteyl aroosxaiin dkeedar aiinxteeor vokyeeod yvoaiindkedar ytekeorv oskeeddar eoteye
+    plain  anct      ifi        c       et         ur       nome          ntu      uma       d     
+    read   aret      mfi        c       er         us       inic          itu      umater    d     
+  line  4  B 0 / 65 x
+    cipher kedardeeaiin oaroskedar dareo eodkeeod xdeeeodal aiineoarossee daroo aros ddeeyodal daiin
+    plain  ue           nia        t     r        eg        numt          uu    m    f         i    
+    read   etan         tue        u     u        imfue     rura          um    t    stui      f    
+  line  5  B 14 / 47 x
+    cipher daiinoekeeod eeedaiin tyedeoraiin okeeod aroqssee daiinpoekeeod eeedaiin kmedardaiin
+    plain  at           u        ol          u      mt       as            t        ua         
+    read   et           u        um          t      ma       cu            t        am         
+  line  6  B 41 / 7 =
+    cipher eetety teeoorseees kdkeedeearx tekeordaiin oarsosaiinvo seedaiin sxteeeor daiin
+    plain  s      ic          ut          in          ce           lo       eti      n    
+    read   s      ic          radet       is          ifegee       se       eti      s    
+  line  7  B 20 / 21 x
+    cipher yfvooteey aros eepeyedaiinaiin
+    plain  terr       a    fa             
+    read   tero       t    odit           
+  line  8  B 62 / 8 x
+    cipher ekkaiinvlkeeol kkedar otyey lekeeolx teeordaiin dkedar saiin daiin lkepeol xldaiindaiin
+    plain  nemn           os     t     ru       ms         u      fe    r     s       ubs         
+    read   stera          tu     u     te       nt         u      me    t     u       este        
+  line  9  B 18 / 18 =
+    cipher arosvo okeiod lkyeeol vodeal odkedar eteeore otal ofeeey yfvo kedoar
+    plain  tan     c      i       al     em      d       a    n      ob   i     
+    read   tum     cum    i       ti     er      d       u    m      ra   icu   
+  line 10  B 30 / 12 x
+    cipher edeeedaiin deeodal otal edkedare arosdal ofeeey leleeetye deleoedalaiin seees
+    plain  s          h       o    d        ie      e      td        im            i    
+    read   ra         m       s    d        oc      e      td        in            i    
+  winner's letters back 0.318
+
+phase B, the true program read back at the settings the search found: start 14 (drawn 14); per line B found / drawn, = same letters, x not
+  ~ = a word read as a slip, letters in the classes abcdefghilmnorstu
+  line  1  B 37 / 22 x
+    cipher teeoraiiin seeeainsqain dokeedararosaiiin kedarain voeeedaiinain kedaraiiin dokeeodain eeedaiinteeoraiiin ddaiinyfkain
+    plain  f          a            te                r        nos           te          r          cu                 iesi         
+    read   u          ~            ro                ~        acu           ci          c          ca                 orar         
+  line  2  B 17 / 11 x
+    cipher darotain dkedaraiin dkedoarsoaiiin dareeodalain daiindsain teeoordaiinaiiin okeeodain ardoesaiin eeedaiinaiiin
+    plain  n        c          e              l            iss        an               c         t          i            
+    read   ~        m          amfe           a            ~          b                o         i          b            
+  line  3  B 20 / 63 x
+    cipher seeetssaiiiraiin leeedaiinaiin vodaiinain oeeeyaiin dkedaraiiin eeeeedaiinkedaraiin ofeeeyyfain xteeoraiiin oteyain
+    plain  fice              tu            rn         o         m           en                  tu          um          a      
+    read   ~                 ~             r          ~         ~           ~                   ~           ~           ~      
+  line  4  B 53 / 53 =
+    cipher otedeoraiin kedarleeokteeyain lkyeeolaiin vodaiindaiinaiin seroeeesesain seedaiindain eeedaiinaiin kedarain sdaroeaiin qoofeeeeyaiiin
+    plain  du          en                i           atr              eg            num          t            u        u          m             
+    read   du          em                i           uss              ic            lum          t            u        ~          ~             
   line  5  B 65 / 65 =
-    cipher ddvqootaldaiinaiin dxeteodain qokqokaiiin qokarodaiin xvtveaiineaiiin soaiineaiineseekkeain dydeeaiiin seekkealain
-    plain  incel              oet        in          t           erra            fan                   e          m          
-    read   ricer              ost        ~           it          ~               erau                  ~          m          
-  line  6  B 25 / 47 x
-    cipher aiinodseoaiinkvain lfokeesaiiin soeemaiiin okeeslfaiiin fesoslfain empain okeesaiiin okokeesaiin
-    plain  nost               ru           ms         uf           er         s      u          b          
-    read   oruog              ~            ~          ~            tot        or     ~          cco        
-  line  7  B 8 / 7 x
-    cipher kseeeaiiin eseyeeain eokodalaiin
-    plain  st         a         nci        
-    read   ~          a         lli        
-  line  8  B 20 / 21 x
-    cipher leeeetyeaiiin opain dkalstdain dpalleeeletyeain ldseeodyaiin yyossyain yaiiin defeoain dalyaiiin dkalsaiiin
-    plain  a             l     em         da               n            obis      h      o        di        e         
-    read   ~             ~     chrc       ra               m            oisse     ~      o        ~         ~         
-  line  9  B 8 / 8 =
-    cipher kleeetydaiinain opvopaiin llllootedaiiin okeeyain yyopokaiin oototaiin darain ldseedyaiiin eseleeaiiin ryokaiin
-    plain  etd             imi       tte            n        obis       deb       i      t            a           nos     
-    read   str             imi       ~              ec       ois        ese       i      ~            ~           mor     
-  line 10  B 19 / 18 x
-    cipher areteeoeeaiin yyllttaiin daryaiiin ddlfaiin yteodaraiin ydyqyaiin dtteairyaiiin veaadoddlfaiin teodaiin
-    plain  tra           sicut       et         no       sd          imitti      mus           debito         r       
-    read   tdi           siocut      ~          ~        id          esette      ~             ~              r       
-  first by excess: another program (input ring4 -> row, quarters none -> per letter, counter glyph -> opposite, output ring3 -> ring1, shape beak -> ruler, place16 bench -> beak, count i ring -> i turn), 968.8 bits; the true program 643.1
+    cipher ofeeeeyyarotsaiin kedarostalaiin okeedodlaiiin aroesxeaiin aiinoteyyfaiin deeoodaldalain oteyaiin dkedaraiiin
+    plain  fi                at             u             ol          umt            as             t        u          
+    read   di                cu             acce          ue          ~              i              r        c          
+  line  6  B 29 / 29 =
+    cipher dalvseeeeeesaiiin eeeedaiinseeaiin otaloteyain edkedarllseeaiiin seedaiinaiin lkeeyoleaiiin sdaroaiiin okeealodain
+    plain  asi               cu               ti          nc                el           o             eti         n          
+    read   usi               cu               si          nc                em           ~             ~           deda       
+  line  7  B 30 / 30 =
+    cipher kedaraiiin eokeeodain arosseedalain
+    plain  te          r          raf          
+    read   te          s          sue          
+  line  8  B 48 / 61 x
+    cipher yfeeedaiinain deeodalaiin otaloaiiin okeeodain eeedoaiinseeyain otaloaiiin eeeodyaiinain xdaiinaiiin olaiin eeedaiinaiiin
+    plain  an            e           m          n         os               tr         u             ms          uf     e            
+    read   ism           o           d          u         ~                r          t             ~           re     e            
+  line  9  B 23 / 29 x
+    cipher seevoodaiinain teleoraiin otalaiiin okeeodain dkedaraiin seedealain seeeesaiin lskeeaiiinaraiin aiindkedarain eeedaiinaiin
+    plain  rsub           s          t         a         n          ci         a          lem              da            n           
+    read   icis           i          l         o         e          te         n          ~                ~             ~           
+  line 10  B 51 / 51 =
+    cipher arosdaiindaiinain seeesaiin lkeleolaiiin deeodalain seevaiiin okeeodain oydaiindeaiin ekeedaiinvoain vlain
+    plain  obi               s         h            o          di        e         etdi           mi             tt   
+    read   ren               t         i            s          di        e         ~              m              ~    
+  first by excess: another program (count i state -> i turn), 1065.3 bits; the true program 1022.6
 
-phase A: the raw score's winner is another program (input ring4 -> row, quarters none -> per letter, counter glyph -> opposite, output ring3 -> ring1, shape beak -> ruler, place16 bench -> beak, count i ring -> i turn), start 16; its reading:
-  line  1  B 45 / 48 x
-    cipher leelain edelkemaiiin ldefoaiin llaiiin okealain esoqefeeeesyaiin llellalaiin oteeooddaiinraiin eeeeoeerraiin
-    plain  f       ate          r         n       o        s                ter         cui               esin         
-    read   ru      moro         lt        in      e        on               ~           usini             cue          
-  line  2  B 4 / 14 x
-    cipher ardvoaiin oststdeodaraiiin dalevoeopaiin oqssaiiin okeeyaiiin sddddalyaiin daiirtotaiiin lofolain oopaiindaldalain
-    plain  ce        lis              san           cti        f          icet         urn           o        men             
-    read   umfe      eretic           tui           tate       t          iumu         se            e        ali             
-  line  3  B 65 / 53 x
-    cipher laiinddaiinoteyaiiin meoeyain sossaiinaiiin okeesain okkeesaiin omeeoedoteeain fsosokeeeesain defoain dameefoesdaiinaiin
-    plain  tuum                 a        du            e        n          iat            re             g       nu                
-    read   atu                  or       st            i        for        cocus          rate           t       uat               
-  line  4  B 40 / 12 x
-    cipher veeedeain aadaldearamain pevoeaiin ydarrraiin otodyaraiiin daldaiirevoeeain kdaiiraaiin evoeyaiin teodaraiin daryain
-    plain  mt        uumf           ia        tuo        lu           mta              stu         a         sic        ut     
-    read   et        iumc           u         madi       teri         tu               usi         acu       at         afr    
+phase B: the raw score's winner is another program (piece whole -> before), start 13; its reading:
+  line  1  B 37 / 22 x
+    cipher teeoraiiin seeeainsqain dokeedararosaiiin kedarain voeeedaiinain kedaraiiin dokeeodain eeedaiinteeoraiiin ddaiinyfkain
+    plain  f          a            te                r        nos           te          r          cu                 iesi         
+    read   a          ~            escum             a        atu           dm          tere       li                 stac         
+  line  2  B 49 / 11 x
+    cipher darotain dkedaraiin dkedoarsoaiiin dareeodalain daiindsain teeoordaiinaiiin okeeodain ardoesaiin eeedaiinaiiin
+    plain  n        c          e              l            iss        an               c         t          i            
+    read   us       i          tetu           u            tui        ne               r         i          e            
+  line  3  B 20 / 63 x
+    cipher seeetssaiiiraiin leeedaiinaiin vodaiinain oeeeyaiin dkedaraiiin eeeeedaiinkedaraiin ofeeeyyfain xteeoraiiin oteyain
+    plain  fice              tu            rn         o         m           en                  tu          um          a      
+    read   ~                 uc            ac         u         mecu        en                  tu          ti          a      
+  line  4  B 39 / 53 x
+    cipher otedeoraiin kedarleeokteeyain lkyeeolaiin vodaiindaiinaiin seroeeesesain seedaiindain eeedaiinaiin kedarain sdaroeaiin qoofeeeeyaiiin
+    plain  du          en                i           atr              eg            num          t            u        u          m             
+    read   d           inind             a           oni              umcad         ere          m            ni       e          d             
   line  5  B 33 / 65 x
-    cipher ddvqootaldaiinaiin dxeteodain qokqokaiiin qokarodaiin xvtveaiineaiiin soaiineaiineseekkeain dydeeaiiin seekkealain
-    plain  incel              oet        in          t           erra            fan                   e          m          
-    read   ~                  tum        ca          cum         ~               en                    mu         m          
-  line  6  B 15 / 47 x
-    cipher aiinodseoaiinkvain lfokeesaiiin soeemaiiin okeeslfaiiin fesoslfain empain okeesaiiin okokeesaiin
-    plain  nost               ru           ms         uf           er         s      u          b          
-    read   cusa               bi           nu         sta          ceta       ou     i          gi         
-  line  7  B 34 / 7 x
-    cipher kseeeaiiin eseyeeain eokodalaiin
-    plain  st         a         nci        
-    read   nt         u         suin       
-  line  8  B 66 / 21 x
-    cipher leeeetyeaiiin opain dkalstdain dpalleeeletyeain ldseeodyaiin yyossyain yaiiin defeoain dalyaiiin dkalsaiiin
-    plain  a             l     em         da               n            obis      h      o        di        e         
-    read   ~             i     intu       mf               icuin        useru     m      a        mo        c         
-  line  9  B 45 / 8 x
-    cipher kleeetydaiinain opvopaiin llllootedaiiin okeeyain yyopokaiin oototaiin darain ldseedyaiiin eseleeaiiin ryokaiin
-    plain  etd             imi       tte            n        obis       deb       i      t            a           nos     
-    read   ~               reui      logaat         t        sfe        ste       c      u            s           si      
-  line 10  B 49 / 18 x
-    cipher areteeoeeaiin yyllttaiin daryaiiin ddlfaiin yteodaraiin ydyqyaiin dtteairyaiiin veaadoddlfaiin teodaiin
-    plain  tra           sicut       et         no       sd          imitti      mus           debito         r       
-    read   ~             ~           ~          ia       ra          lisam       an            cufisia        at      
-  winner's letters back 0.059
+    cipher ofeeeeyyarotsaiin kedarostalaiin okeedodlaiiin aroesxeaiin aiinoteyyfaiin deeoodaldalain oteyaiin dkedaraiiin
+    plain  fi                at             u             ol          umt            as             t        u          
+    read   isib              ide            nocorer       in          men            si             i        n          
+  line  6  B 24 / 29 x
+    cipher dalvseeeeeesaiiin eeeedaiinseeaiin otaloteyain edkedarllseeaiiin seedaiinaiin lkeeyoleaiiin sdaroaiiin okeealodain
+    plain  asi               cu               ti          nc                el           o             eti         n          
+    read   sinor             nt               si          adede             tu           i             tis         t          
+  line  7  B 30 / 30 x
+    cipher kedaraiiin eokeeodain arosseedalain
+    plain  te          r          raf          
+    read   ue          t          ssi          
+  line  8  B 48 / 61 x
+    cipher yfeeedaiinain deeodalaiin otaloaiiin okeeodain eeedoaiinseeyain otaloaiiin eeeodyaiinain xdaiinaiiin olaiin eeedaiinaiiin
+    plain  an            e           m          n         os               tr         u             ms          uf     e            
+    read   lin           o           t          u         bus              de         i             in          te     e            
+  line  9  B 46 / 29 x
+    cipher seevoodaiinain teleoraiin otalaiiin okeeodain dkedaraiin seedealain seeeesaiin lskeeaiiinaraiin aiindkedarain eeedaiinaiin
+    plain  rsub           s          t         a         n          ci         a          lem              da            n           
+    read   amori          s          u         a         m          ti         a          mad              et            r           
+  line 10  B 51 / 51 x
+    cipher arosdaiindaiinain seeesaiin lkeleolaiiin deeodalain seevaiiin okeeodain oydaiindeaiin ekeedaiinvoain vlain
+    plain  obi               s         h            o          di        e         etdi           mi             tt   
+    read   ren               u         i            s          fi        i         fate           ri             at   
+  winner's letters back 0.174
 
-phase B, the true program read back at the settings the search found: start 2 (drawn 2); per line B found / drawn, = same letters, x not
+phase C, the true program read back at the settings the search found: start 5 (drawn 13); per line B found / drawn, = same letters, x not
   ~ = a word read as a slip, letters in the classes abcdefghilmnorstu
-  line  1  B 5 / 4 x
-    cipher okees oseeddydkkals oekaleokeeeode oey okeeyseaiin vsarede oqkalsaly ytyopaiinsaiin soefeoedtees
-    plain  f     at            er             n   os          ter     cu        ies            i           
-    read   e     ba            er             i   os          ter     et        ies            i           
-  line  2  B 0 / 23 x
-    cipher okey sofolopaiin edydas seoefeeees dsteedy ardaramqokar amkey ofol dkealsseekeal
-    plain  n    ce          l      i          s       sa           n     c    ti           
-    read   n    de          n      i          s       st           ~     a    ui           
-  line  3  B 12 / 11 x
-    cipher okeesyty peeeey okalv rkedam eooteye kdefodaiir oopaiinkv rkedam dkals
-    plain  fi       c      et    u      r       nom        ent       u      u    
-    read   gi       c      cu    u      r       non        ent       u      t    
-  line  4  B 34 / 40 x
-    cipher sooyssee aqokarar otey karody qookarv eloeopaiinl okey rkedam vdaram saly
-    plain  ma       due      n    i      at      reg         n    u      mt     u   
-    read   ma       cue      n    i      cu      reg         n    t      nt     u   
-  line  5  B 0 / 63 x
-    cipher saleydaiiropaiin yseyekeeal salyrkedam dkals seeerl rkedamvdaram saly dsleedy
-    plain  umf              i          at         u     ol     umt          a    s      
-    read   ume              i          tu         t     ol     ant          u    s      
-  line  6  B 0 / 66 x
-    cipher vrkedam otysaiin soefeeees ofoldkeals kdaram soefeeees oty peeeeeeey
-    plain  tu      as       i         cu         t      i         n   c        
-    read   tu      us       i         cu         u      i         l   a        
-  line  7  B 0 / 17 =
-    cipher aryokeey okal vytyrdfaroam
-    plain  elo      e    tint        
-    read   din      e    tint        
-  line  8  B 44 / 45 x
-    cipher aredofeeedye oexe qoekar okeamedyssede rokyalsoos otey okeey saiinv areofeeeye dkals
-    plain  er           r    a      fa            nem        n    o     st     r          u    
-    read   er           r    a      fa            men        o    n     st     r          a    
-  line  9  B 6 / 5 x
-    cipher sosdseedy dkals dar eteeore daramqokalar soteos dseedy dkals qokar qoodkey
-    plain  ms        u     fe  r       su           b      s      t     a     n      
-    read   no        t     ef  r       oc           a      s      t     u     m      
-  line 10  B 0 / 31 x
-    cipher psoeosyty otydydas ardaiir aqokar okey otey peeoeyey eseekealo yty
-    plain  ci        al       em      da     n    o    b        is        h  
-    read   di        um       en      cu     m    o    c        is        i  
-  first by excess: the true program, 1325.3 bits; the true program 1325.3
+  line  1  B 29 / 38 x
+    cipher od okairkeeod lkeeol aiinaiinsl teydlaiinely aiinvydfdd oteeyaiiney mlaiinvmoeve doeyaiin
+    plain  f  a          t      erno       ste          rcuies     ince        lissanct      ific    
+    read   e  u          s      enon       uilin        sterin     tue         destememf     itu     
+  line  2  B 15 / 8 x
+    cipher dd daiinleoddaiin lkeeol faiinm daiinaiin eaiinryyyeeaiinaiins oldo ldmaiinem daiinaiinokeeod
+    plain  et urno           m      ent    uu        madueni              atre gnumt     uum            
+    read   d  ecum           i      dis    tu        iscueteli            cui  uisin     ori            
+  line  3  B 4 / 53 x
+    cipher keeolydl daiinod keeeod oaiineeaiinyrfl dkaiindaiin fdvyyr aiinoteyotdkedy rer ofeeey
+    plain  fiat     uo      l      umtast          ua          sicutin cel             oetin t     
+    read   scus     ar      e      marecetu        stum        ntuera  msoris          alera i     
+  line  4  B 40 / 54 x
+    cipher loaiineeey eeey keeod dmvl teydaiino memslaiinseaiinl teeytey fl teydaiin modaiin
+    plain  erra       f    a     nemno str       umsufers         ub      st anc      ial    
+    read   uste       l    e     titum ore       cumaritu         ac      um or       amb    
+  line  5  B 36 / 51 x
+    cipher aiinfoeeeyd lkteeold daiinseees aiinaiindm seylaiind aiinemlfoaiinvaiinaiin odaiines aiinaiinaiinlf
+    plain  emd         an       ob         isho       dieet     dimitten               ob       isdeb         
+    read   scu         si       ma         ente       raco      esacumdent             ore      ndili         
+  line  6  B 31 / 31 x
+    cipher ofeeeey ofeeeyootey yodaiintey lymfekvfl seeesd fllaiin eotkeyotey yaiinv
+    plain  i       ta          nos        trasicut  et     nosd    im         itti   
+    read   r       era         sta        minilin   ri     ima     ta         teme   
+  line  7  B 56 / 60 x
+    cipher oseeesl soeees daiindeeey
+    plain  mus     d      ebi       
+    read   rec     us     ant       
+  line  8  B 62 / 1 x
+    cipher dldaiineearod oed lkeeol slllsaiin sofeeey eaiinll okedeod rdke aiin lfeel
+    plain  tori          bu  s      nostris    en      enos    i       ndu  c    asim 
+    read   cumf          et  r      umoris     re      tem     i       ntsi u    ride 
+  line  9  B 52 / 64 x
+    cipher lkekeeool sreees eeey mrsod eooteyeeol eaiinmaiins ofeeey lderaiinm ddaiinetey raiinaiind
+    plain  t         e      m    tati  on         emsed       l      ibera     nos        amal      
+    read   mi        di     s    cume  rat        ndin        e      erindi    dem        tent      
+  line 10  B 18 / 47 x
+    cipher yaiindaiinooed llkeeol yeeod daiinlve okeeod dlfdelm yoykeeod eleyaiinmrl lkeekol
+    plain  ocuo           n       i     amtuum    e      stregn  um       etuirtu      s      
+    read   tumeri         n       an    erume     t      amisint tet      idetentu     s      
+  first by excess: another program (shape ruler -> thread), 875.5 bits; the true program 792.5
 
-phase B: the raw score's winner is another program (counter same -> opposite, piece whole -> after, shape thread -> ruler, step -17 letter -> -1 letter), start 2; its reading:
-  line  1  B 10 / 4 x
-    cipher okees oseeddydkkals oekaleokeeeode oey okeeyseaiin vsarede oqkalsaly ytyopaiinsaiin soefeoedtees
-    plain  f     at            er             n   os          ter     cu        ies            i           
-    read   e     test          er             en  ton         tiec    ocu       mfo            l           
-  line  2  B 25 / 23 x
-    cipher okey sofolopaiin edydas seoefeeees dsteedy ardaramqokar amkey ofol dkealsseekeal
-    plain  n    ce          l      i          s       sa           n     c    ti           
-    read   n    moce        n      i          s       cus          to    e    te           
-  line  3  B 54 / 11 x
-    cipher okeesyty peeeey okalv rkedam eooteye kdefodaiir oopaiinkv rkedam dkals
-    plain  fi       c      et    u      r       nom        ent       u      u    
-    read   di       c      um    a      r       mon        odent     u      t    
-  line  4  B 47 / 40 x
-    cipher sooyssee aqokarar otey karody qookarv eloeopaiinl okey rkedam vdaram saly
-    plain  ma       due      n    i      at      reg         n    u      mt     u   
-    read   umcu     cus      s    i      cu      ref         o    t      nt     u   
-  line  5  B 22 / 63 x
-    cipher saleydaiiropaiin yseyekeeal salyrkedam dkals seeerl rkedamvdaram saly dsleedy
-    plain  umf              i          at         u     ol     umt          a    s      
-    read   mfone            scori      tu         t     ol     ant          u    s      
-  line  6  B 20 / 66 x
-    cipher vrkedam otysaiin soefeeees ofoldkeals kdaram soefeeees oty peeeeeeey
-    plain  tu      as       i         cu         t      i         n   c        
-    read   nt      an       i         et         mo     li        ma  c        
-  line  7  B 0 / 17 =
-    cipher aryokeey okal vytyrdfaroam
-    plain  elo      e    tint        
-    read   eno      c    uinesest    
-  line  8  B 14 / 45 x
-    cipher aredofeeedye oexe qoekar okeamedyssede rokyalsoos otey okeey saiinv areofeeeye dkals
-    plain  er           r    a      fa            nem        n    o     st     r          u    
-    read   ecr          er   a      stamcu        mcuma      o    n     on     r          a    
-  line  9  B 62 / 5 x
-    cipher sosdseedy dkals dar eteeore daramqokalar soteos dseedy dkals qokar qoodkey
-    plain  ms        u     fe  r       su           b      s      t     a     n      
-    read   ns        t     de  r       st           u      s      t     u     sen    
-  line 10  B 27 / 31 x
-    cipher psoeosyty otydydas ardaiir aqokar okey otey peeoeyey eseekealo yty
-    plain  ci        al       em      da     n    o    b        is        h  
-    read   um        ci       en      et     o    s    e        es        i  
-  winner's letters back 0.338
-
-phase C, the true program read back at the settings the search found: start 13 (drawn 5); per line B found / drawn, = same letters, x not
-  ~ = a word read as a slip, letters in the classes abcdefghilmnorstu
-  line  1  B 57 / 53 x
-    cipher krkeeee oldefoosete soodseedlyeee rdsareee soarddalydtyee ydardaree doaiintdarameee daramppokeee arlllslsee
-    plain  f       at          erno          st       erc            uie       si              ncel         issan     
-    read   e       noe         ntob          ati      itf            taa       nm              mffo         esssasa   
-  line  2  B 26 / 39 x
-    cipher damaleee ereyevkokeeseee rsddaramdarame lke meseoeoeee doseoefeeeeseee dsoeyfeeeeseee lkedyee rrqokdardeee
-    plain  c        tif             ice            t   u          r               n              om      entu        
-    read   m        atis            aunt           au  umec       uo              ni             u       maset       
-  line  3  B 60 / 9 x
-    cipher dsairkoefeeeeseee eeokeeodeleele qokarrde daledaldaleee dsooeefeeeesee krklsvve sokksokee rkedameee eyyyeeokeeodee
-    plain  u                 m              ad       uen           i              atre     gn        u         m             
-    read   m                 cuu            su       mmm           s              sall     uma       l         mmmc          
-  line  4  B 1 / 0 x
-    cipher rdsvve eokeprdee sdke ysardarameee qepedleeeeye okrksseekealeee lokaloee dksdeee oyokeeseee soefee
-    plain  tuu    mfi       a    tuo          lum          tas             tua      s       ic         u     
-    read   etin   cam       l    tie          bi           eseg            nis      sum     ali        i     
-  line  5  B 59 / 58 x
-    cipher seekealdefoee defosalsaleee ytsyopeaiine opeaiinee toteyqee eoqdkaldokalee rrltkee rsee
-    plain  ti            nce           lo           e         ti       nte            rra     f   
-    read   ta            mnt           oe           a         tl       ibiol          iia     a   
-  line  6  B 10 / 22 x
-    cipher opopopeee eokeeodeeee oopaiindyodalee opopaiinpeeeeee kedeokeoeee yokale pepodefkoee ofoeee
-    plain  ane       m           nos             tru             ms          u      fers        u     
-    read   sste      c           tamuma          gun             icoc        t      sstu        u     
-  line  7  B 26 / 34 x
-    cipher daramdalepeke dddaleee vdydaslee
-    plain  bst           anc      ial      
-    read   amum          umf      ont      
-  line  8  B 3 / 12 =
-    cipher loeokeeodeeee yoteyee qovvokekare seedardaramee okeesseee oooe lkede krkekee dkaleeee eekdeoeee
-    plain  em            d       anob        ish           od        iee  t     d       i        m        
-    read   oc            o       allem       agu           em        ili  u     ns      s        c        
-  line  9  B 38 / 38 x
-    cipher rdyopopopede ooepvoseee rssoefe aree ooofodoyeee seeedkalee dkyaiinale deydlalpe opaiinyokee darseeeee
-    plain  itte         no         bi      s    debi        ta         n          ost       ra          si       
-    read   fatintu      lisis      ma      u    nomua       fl         u          nimu      om          ua       
-  line 10  B 64 / 55 x
-    cipher lokdodddeeee yoyteyeleee eykrkee sdkke edeeee opaiineofoeee yreeokeeodeeee dkalkarrreee dydaseee
-    plain  cutetn       os          d       i     m      it            tim            usde         b       
-    read   lillet       eg          o       na    n      at            ioc            iuon         m       
-  first by excess: another program (shape thread -> ruler), 1038.7 bits; the true program 962.5
-
-phase C: the raw score's winner is another program (shape thread -> ruler), start 3; its reading:
-  line  1  B 51 / 53 =
-    cipher krkeeee oldefoosete soodseedlyeee rdsareee soarddalydtyee ydardaree doaiintdarameee daramppokeee arlllslsee
-    plain  f       at          erno          st       erc            uie       si              ncel         issan     
-    read   t       esf         liu           mc       enti           cuc       ume             essi         nccuu     
-  line  2  B 6 / 39 x
-    cipher damaleee ereyevkokeeseee rsddaramdarame lke meseoeoeee doseoefeeeeseee dsoeyfeeeeseee lkedyee rrqokdardeee
-    plain  c        tif             ice            t   u          r               n              om      entu        
-    read   i        nctcin          usti           b   mino       tu              i              fe      etete       
-  line  3  B 41 / 9 =
-    cipher dsairkoefeeeeseee eeokeeodeleele qokarrde daledaldaleee dsooeefeeeesee krklsvve sokksokee rkedameee eyyyeeokeeodee
-    plain  u                 m              ad       uen           i              atre     gn        u         m             
-    read   te                ocui           cum      iti           s              alises   titet     t         tito          
-  line  4  B 20 / 0 x
-    cipher rdsvve eokeprdee sdke ysardarameee qepedleeeeye okrksseekealeee lokaloee dksdeee oyokeeseee soefee
-    plain  tuu    mfi       a    tuo          lum          tas             tua      s       ic         u     
-    read   cuicc  oli       e    nfe          cu           ecis            ste      ul      se         i     
-  line  5  B 46 / 58 x
-    cipher seekealdefoee defosalsaleee ytsyopeaiine opeaiinee toteyqee eoqdkaldokalee rrltkee rsee
-    plain  ti            nce           lo           e         ti       nte            rra     f   
-    read   nt            sind          itin         u         di       sess           ins     su  
-  line  6  B 36 / 22 x
-    cipher opopopeee eokeeodeeee oopaiindyodalee opopaiinpeeeeee kedeokeoeee yokale pepodefkoee ofoeee
-    plain  ane       m           nos             tru             ms          u      fers        u     
-    read   stent     o           cumscu          iat             uisi        mc     itenum      e     
-  line  7  B 10 / 34 x
-    cipher daramdalepeke dddaleee vdydaslee
-    plain  bst           anc      ial      
-    read   en            cu       met      
-  line  8  B 20 / 12 x
-    cipher loeokeeodeeee yoteyee qovvokekare seedardaramee okeesseee oooe lkede krkekee dkaleeee eekdeoeee
-    plain  em            d       anob        ish           od        iee  t     d       i        m        
-    read   uo            sh      litet       uss           es        ete  bi    si      m        fo       
-  line  9  B 62 / 38 x
-    cipher rdyopopopede ooepvoseee rssoefe aree ooofodoyeee seeedkalee dkyaiinale deydlalpe opaiinyokee darseeeee
-    plain  itte         no         bi      s    debi        ta         n          ost       ra          si       
-    read   teliunt      tetin      tu      i    tinem       sh         i          meb       il          ic       
-  line 10  B 55 / 55 x
-    cipher lokdodddeeee yoyteyeleee eykrkee sdkke edeeee opaiineofoeee yreeokeeodeeee dkalkarrreee dydaseee
-    plain  cutetn       os          d       i     m      it            tim            usde         b       
-    read   umicusf      iac         cu      inu   s      me            tente          sten         i       
-  winner's letters back 0.057
+phase C: the raw score's winner is another program (step align letter -> align word), start 4; its reading:
+  line  1  B 49 / 38 x
+    cipher od okairkeeod lkeeol aiinaiinsl teydlaiinely aiinvydfdd oteeyaiiney mlaiinvmoeve doeyaiin
+    plain  f  a          t      erno       ste          rcuies     ince        lissanct      ific    
+    read   i  c          u      ifon       amare        lafre      ont         cueranisi     icu     
+  line  2  B 62 / 8 x
+    cipher dd daiinleoddaiin lkeeol faiinm daiinaiin eaiinryyyeeaiinaiins oldo ldmaiinem daiinaiinokeeod
+    plain  et urno           m      ent    uu        madueni              atre gnumt     uum            
+    read   cu nate           u      umi    ni        etrisetum            uet  eriti     lli            
+  line  3  B 10 / 53 =
+    cipher keeolydl daiinod keeeod oaiineeaiinyrfl dkaiindaiin fdvyyr aiinoteyotdkedy rer ofeeey
+    plain  fiat     uo      l      umtast          ua          sicutin cel             oetin t     
+    read   fite     na      um     ndiecuis        intu        rintume nitetf          itusi s     
+  line  4  B 66 / 54 x
+    cipher loaiineeey eeey keeod dmvl teydaiino memslaiinseaiinl teeytey fl teydaiin modaiin
+    plain  erra       f    a     nemno str       umsufers         ub      st anc      ial    
+    read   ient       e    r     idetu ati       cuscumcu         tu      ta at       int    
+  line  5  B 65 / 51 x
+    cipher aiinfoeeeyd lkteeold daiinseees aiinaiindm seylaiind aiinemlfoaiinvaiinaiin odaiines aiinaiinaiinlf
+    plain  emd         an       ob         isho       dieet     dimitten               ob       isdeb         
+    read   nte         cu       re         stum       cuine     ruinderero             fre      ilicu         
+  line  6  B 59 / 31 x
+    cipher ofeeeey ofeeeyootey yodaiintey lymfekvfl seeesd fllaiin eotkeyotey yaiinv
+    plain  i       ta          nos        trasicut  et     nosd    im         itti   
+    read   m       sum         ino        ocuioris  di     tem     tu         sium   
+  line  7  B 28 / 60 x
+    cipher oseeesl soeees daiindeeey
+    plain  mus     d      ebi       
+    read   ere     r      ume       
+  line  8  B 40 / 1 x
+    cipher dldaiineearod oed lkeeol slllsaiin sofeeey eaiinll okedeod rdke aiin lfeel
+    plain  tori          bu  s      nostris    en      enos    i       ndu  c    asim 
+    read   ret           im  i      llimcu     ic      ome     u       der  n    umis 
+  line  9  B 22 / 64 x
+    cipher lkekeeool sreees eeey mrsod eooteyeeol eaiinmaiins ofeeey lderaiinm ddaiinetey raiinaiind
+    plain  t         e      m    tati  on         emsed       l      ibera     nos        amal      
+    read   na        li     s    cusc  mcu        mfer        e      nisili    cin        tacu      
+  line 10  B 57 / 47 x
+    cipher yaiindaiinooed llkeeol yeeod daiinlve okeeod dlfdelm yoykeeod eleyaiinmrl lkeekol
+    plain  ocuo           n       i     amtuum    e      stregn  um       etuirtu      s      
+    read   inetur         o       ri    atine     u      inone   emer     isidecu      s      
+  winner's letters back 0.087
 
 ==============================================================================================================
 CONTROL TABLE (wheel_vm_known): candidates as median [min max] over their texts; manuscript rows as measured
   row                          texts                  true rank                excess rank                   programs                       ties                     margin              excess margin            true on floor 2                start right                lines exact         lines same letters               letters back                     chance
-  shuffled wheel                   3      15.000 [7.000 15.000]      14.000 [8.000 16.000]        80.000 [80.000 120]        1.000 [1.000 3.000]                          -           -332 [-409 -129]     0.0000 [0.0000 0.0000]                          -                          -                          -                          -                          -
-  random words                     3        32.000 [15.000 107]                          -        80.000 [80.000 120]        1.000 [1.000 3.000]                          -                          -     0.0000 [0.0000 0.0000]                          -                          -                          -                          -                          -
-  phase A                          1                     14.000                     14.000                        120                      3.000                          -                       -326                     0.0000                      1.000                     17.000                     17.000                     0.2332                     0.0378
-  phase B                          1                      5.000                      1.000                     80.000                      1.000                       -287                     0.0000                      1.000                      1.000                      5.000                      6.000                     0.5956                     0.0484
-  phase C                          1                      5.000                      4.000                     80.000                      1.000                       -817                    -76.189                      1.000                     0.0000                      6.000                      1.000                     0.0654                     0.0516
+  shuffled wheel                   3        6.000 [5.000 7.000]       5.000 [5.000 10.000]        80.000 [80.000 120]       1.000 [0.0000 1.000]           -771 [-830 -711]        -128 [-183 -57.601]       1.000 [0.0000 1.000]                          -                          -                          -                          -                          -
+  random words                     3      19.000 [9.000 35.000]                          -        80.000 [80.000 120]        1.000 [1.000 1.000]                          -                          -     0.0000 [0.0000 0.0000]                          -                          -                          -                          -                          -
+  phase A                          1                      4.000                      3.000                        120                      1.000                       -253                    -88.340                      1.000                      1.000                      8.000                     10.000                     0.4402                     0.0705
+  phase B                          1                      5.000                      7.000                     80.000                      1.000                       -463                    -42.653                      1.000                      1.000                     19.000                     20.000                     0.2966                     0.0541
+  phase C                          1                      3.000                      4.000                     80.000                      1.000                    -58.444                    -83.060                      1.000                     0.0000                      1.000                      1.000                     0.1066                     0.1011
 
 CHECKS (fixed in the registration)
-  shuffled wheel: true program not first true rank >= 2 over shuffled wheel (every): worst +7 of 3  -> pass
-  random words: true program not first true rank >= 2 over random words (every): worst +15 of 3  -> pass
-  shuffled wheel: true program not first by excess excess rank >= 2 over shuffled wheel (every): worst +8 of 3  -> pass
+  shuffled wheel: true program not first true rank >= 2 over shuffled wheel (every): worst +5 of 3  -> pass
+  random words: true program not first true rank >= 2 over random words (every): worst +9 of 3  -> pass
+  shuffled wheel: true program not first by excess excess rank >= 2 over shuffled wheel (every): worst +5 of 3  -> pass
 
 VERDICT (rule: excess rank <= 1 per unit)
-  phase A              value +14  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
-  phase B              value +1  power nan, effect seen at power nan = nan of the reference  -> holds (excess rank <= 1)
+  phase A              value +3  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase B              value +7  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
   phase C              value +4  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
-  VERDICT: undecided
-  rule sha256 8ca9b6543a10a07f15df430de1a6e093ce964e68036a640e551a423b0dee24ff, registered 2026-10-26T18:51:01Z; 9 rows, 2059 s
+  VERDICT: weak
+  rule sha256 47b3990a7a639449ba8f7da82c7e6b2131d1dd4b50813bbbd337a0beeec1a3c8, registered 2026-10-26T21:06:54Z; 9 rows, 2253 s
