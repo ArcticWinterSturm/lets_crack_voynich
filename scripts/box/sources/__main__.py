@@ -10,6 +10,10 @@ working directory). scripts/ must be on sys.path, as for any script of the proje
     diff PAGE                                                   his reading against ZL
     wheel rings [--ring 2] [--reading transliteration]          the items of the wheel with their arcs
     wheel geometry | wheel centre
+    wheel glyphs [--ring 1]                                     the measured arc of every glyph and unit
+    wheel ruler 202.3 | wheel thread 202.3 [--discs 12|34] [--stacked] [--turn 1=5.3]
+                                                                what a ruler (theta and theta + 180) or a thread
+                                                                crosses on every ring (box.wheel)
     f66r blocks [--by height] | f66r column | f66r forms       the leaf f66r; forms: the three forms of his reading
     corpora list | corpora words LANGUAGE [--limit 50] [--tokenizer model]
     where                                                       every raw source: file, sha256, the door to it
@@ -60,9 +64,13 @@ def parse_args() -> argparse.Namespace:
     diff.set_defaults(run=show_diff)
 
     wheel = commands.add_parser("wheel", help="the wheel of f57v")
-    wheel.add_argument("what", choices=("rings", "geometry", "centre"))
+    wheel.add_argument("what", choices=("rings", "geometry", "centre", "glyphs", "ruler", "thread"))
+    wheel.add_argument("theta", type=float, nargs="?", help="ruler and thread: the angle, degrees clockwise from the top")
     wheel.add_argument("--ring", type=int)
     wheel.add_argument("--reading", choices=("remotefox", "transliteration"), default="remotefox")
+    wheel.add_argument("--discs", default="12|34", help="ruler and thread: the layout of the discs (box.wheel.LAYOUTS)")
+    wheel.add_argument("--stacked", action="store_true", help="ruler and thread: turning a disc turns the discs inside it")
+    wheel.add_argument("--turn", action="append", default=[], metavar="D=DEG", help="ruler and thread: the own turn of disc D")
     wheel.set_defaults(run=show_wheel)
 
     leaf = commands.add_parser("f66r", help="the leaf f66r")
@@ -124,6 +132,14 @@ def show_wheel(args: argparse.Namespace) -> None:
         print(f"click {geometry.click:.4f} degrees, row of {geometry.row_places} places, quarters start at " + ", ".join(f"{angle:.2f}" for angle in geometry.quarters) + "; items per ring " + ", ".join(f"{ring}: {n}" for ring, n in geometry.items.items()))
         return
 
+    if args.what in ("ruler", "thread"):
+        show_line(args)
+        return
+
+    if args.what == "glyphs":
+        show_glyphs(args)
+        return
+
     if args.what == "centre":
         found = sources.wheel.centre()
         print(sources.banner(found))
@@ -138,6 +154,31 @@ def show_wheel(args: argparse.Namespace) -> None:
         for item in rings[ring]:
             flags = "".join(flag for flag, on in (("doubted ", item.doubted), ("red ", item.red)) if on)
             print(f"  {item.place:>3}  {item.text:<12}{item.start:>8.2f}{item.end:>8.2f}  {item.kind:<5} {flags}")
+
+
+def show_line(args: argparse.Namespace) -> None:
+    from box import wheel
+
+    if args.theta is None:
+        raise ValueError(f"wheel {args.what} needs an angle: wheel {args.what} 202.3")
+    state = wheel.Wheel(args.discs, args.stacked)
+    for turn in args.turn:
+        disc, degrees = turn.split("=")
+        state = state.rotate(int(disc), float(degrees))
+    print(sources.banner([item for found in sources.wheel.glyph_rings().values() for item in found]))
+    print(state.describe())
+    print((state.ruler if args.what == "ruler" else state.thread)(args.theta).describe())
+
+
+def show_glyphs(args: argparse.Namespace) -> None:
+    rings = sources.wheel.glyph_rings()
+    chosen = [args.ring] if args.ring is not None else list(rings)
+    print(sources.banner([item for ring in chosen for item in rings[ring]]))
+    for ring in chosen:
+        print(f"ring {sources.wheel.RING_LABELS[ring]}: {len(rings[ring])} items")
+        for item in rings[ring]:
+            units = "  ".join(f"{unit.eva} {unit.start:.2f}" for unit in item.units)
+            print(f"  {item.place:>3}  {item.text:<12}{item.start:>8.2f}{item.end:>8.2f}  {item.layout:<6}{units}")
 
 
 def show_f66r(args: argparse.Namespace) -> None:
@@ -187,6 +228,8 @@ def show_where(args: argparse.Namespace) -> None:
         (paths.PAPER_PAGE, "remotefox-paper", "box.sources.f66r.forms() (a copy of the paper file)"),
         (paths.RINGS, "remotefox", "box.sources.wheel.rings, row, geometry, device"),
         (paths.F66R_COLUMNS, "scan", "box.sources.f66r.column, blocks"),
+        (paths.GLYPH_ANGLES, "remotefox", "box.sources.wheel.glyphs, glyph_rings; box.wheel"),
+        (paths.F57V_SCAN, "scan", "scripts/f57v_glyph_angles.py (measures glyph angles on it)"),
     ]
     rows += [(path, "remotefox", "box.sources.pages (default reading)") for path in sorted(paths.READINGS.glob("*.txt"))]
     print(f"{'source':<44}{'sha256':<14}{'reading':<17}door")

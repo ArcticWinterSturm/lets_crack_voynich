@@ -25,6 +25,8 @@ READINGS_BUNDLE = SCRIPTS / "page_readings.json"
 PAPER = ROOT / "papir_prepis.txt"
 PAPER_PAGE = ROOT / "remotefox" / "remotefox_f66r_alt_prepis.md"
 RINGS = DATA / "f57v_prstence.tsv"
+GLYPH_ANGLES = DATA / "f57v_glyph_angles.tsv"
+F57V_SCAN = DATA / "scans" / "f57v.jpg"
 F66R_COLUMNS = DATA / "f66r_sloupce.tsv"
 PERIOD = DATA / "period"
 

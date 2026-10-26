@@ -37,6 +37,8 @@ for word in text.words():
 | řada sedmnácti (68 položek) | `sources.wheel.row()` | totéž | totéž |
 | geometrie, střed | `sources.wheel.geometry()`, `sources.wheel.centre()` | totéž, slova středu z `f57v_drawing` | totéž |
 | stroj pro programy | `sources.wheel.device()` | `wheel_programs.Wheel` nad `rings()` | totéž |
+| úhel každého glyfu a jednotky v položce (prstence 1–4, střed = 0, `dairal` = 5) | `sources.wheel.glyphs(1)`, `glyph_rings()` | `data/f57v_glyph_angles.tsv` (změřeno na skenu, `scripts/f57v_glyph_angles.py`) | jeho čtení kola |
+| pravítko, nit, otáčení disků | `box.wheel` (`scripts/box/wheel/README.md`) | nad `glyphs()` | disky `12\|34` |
 | f66r řádky | `sources.f66r.lines()`; `"paper"`, `"zl"` | `remotefox/cteni/f66r.txt`; `papir_prepis.txt`; ZL | `cteni` |
 | f66r sloupce s výškami | `sources.f66r.column()` | `data/f66r_sloupce.tsv` + jeho texty z `cteni` | – |
 | f66r bloky (slovo sloupce + znaky + řádky) | `sources.f66r.blocks()`; `by="height"` | dělení podle `papir_prepis.txt`; podle výšky na skenu | podle papíru |
@@ -68,6 +70,8 @@ PYTHONPATH=../scripts ~/voynich_venv/bin/python3 -m box.sources words f66r      
 | `pages [--hand 1] [--language B] [--reading zl]` | stránky: ruka, jazyk, řádky, slova, zdroj |
 | `diff f66r` | jeho čtení proti ZL |
 | `wheel rings [--ring 2] [--reading transliteration]`, `wheel geometry`, `wheel centre` | kolo |
+| `wheel glyphs [--ring 5]` | úhel každé jednotky v položce |
+| `wheel ruler 202.3`, `wheel thread 202.3` `[--discs 1\|2\|34] [--stacked] [--turn 1=5.3]` | co pravítko (θ a θ+180) nebo nit protne na každém prstenci (`box.wheel`) |
 | `f66r blocks [--by height]`, `f66r column`, `f66r forms` | list f66r |
 | `corpora list`, `corpora words latin [--limit 50] [--tokenizer model]` | korpusy |
 | `where` | každý surový zdroj: soubor, sha256, čtení, dveře do něj |
@@ -98,7 +102,7 @@ Seznam programů (`wheel_programs_list`) rohatka zatím nehlídá, protože ho b
 | `provenance.py` | `Source`, `banner()` |
 | `alphabet.py` | `Alphabet`, `CANON`, `RS_HOOK` nad `canon_alphabet.unit_readings` |
 | `manuscript.py` | `pages`, `page`, `lines`, `words`, `read_pages`, `diff`; `Word`, `Page`, `Text` nad `corpus` a `page_readings` |
-| `wheel.py` | `rings`, `items`, `row`, `geometry`, `centre`, `device` nad `f57v_prstence.tsv` a `f57v_reading` (ten se nemění) |
+| `wheel.py` | `rings`, `items`, `row`, `geometry`, `centre`, `device` nad `f57v_prstence.tsv` a `f57v_reading` (ten se nemění); `glyphs`, `glyph_rings`, `pieces`, `unit_spans` nad `f57v_glyph_angles.tsv` |
 | `f66r.py` | `lines`, `column`, `blocks`, `forms` |
 | `corpora.py` | `languages`, `texts`, `words` nad `metrics` a `language_model` |
 | `__main__.py` | příkazová řádka |

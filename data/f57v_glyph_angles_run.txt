@@ -1,0 +1,67 @@
+box.sources: data/f57v_prstence.tsv 088b918df8a0 (remotefox; read by f57v_reading.joined)
+
+Centre of the angles (1728, 1459) against the centres of the circles fitted to the scan:
+  circle  points  centre x  centre y   off  deg at r
+     514     109    1728.1    1461.2   2.2      0.25
+     600     130    1727.9    1459.6   0.6      0.06
+     678     101    1728.0    1461.2   2.2      0.18
+     784      74    1727.7    1457.9   1.1      0.08
+     870      75    1726.5    1458.9   1.5      0.10
+     970      53    1727.6    1456.8   2.3      0.13
+    1072      69    1726.8    1455.1   4.0      0.22
+    1182      87    1728.8    1455.4   3.7      0.18
+
+Widths of the glyphs in units of e: the prior guess, and fitted to the lengths of the words of rings 1 to 4:
+glyph    prior  fitted  items
+'e'       1.00    1.00     23
+'c'       1.00    1.43      6
+'h'       1.10    1.05     11
+'i'       0.55    0.67      8
+'n'       1.00    2.43      7
+'r'       1.00    2.22     15
+'s'       1.10    1.73     15
+'a'       1.15    1.59     32
+'o'       1.15    1.12     27
+'l'       1.00    1.95     13
+'d'       1.40    1.39     23
+'y'       1.20    1.58     15
+'q'       1.10    2.24      1
+'m'       1.50    0.82      2
+'g'       1.50     nan      0
+'k'       1.60    1.34     15
+'t'       1.80    1.88     10
+'p'       2.00    1.16      2
+'f'       1.90    0.82      4
+'x'       1.50     nan      0
+'v'       1.00     nan      0
+'sign'    2.00     nan      0
+' '       1.20     nan      0
+points of the scan per e, by ring: 1: 21.0, 3: 20.8, 4: 21.8
+the cuts use the fitted width of a letter that stands in at least 7 words, the prior of the rest (the fit is ill-conditioned for rare letters: m 0.82, f 0.82 from two to four words)
+
+Ends of the items: the table against the ink in the profile of the small letters (degrees):
+ring   items  median |start|  median |end|    90%    max
+1         51            0.05          0.05   0.20   1.50
+2         68            0.05          0.05   0.60   1.55
+3         31            0.10          0.10   0.30   1.15
+4         35            0.10          0.10   1.15   3.65
+
+Cuts inside items (precision = half width of the valley of ink, degrees):
+ring      items  cuts   gap  joined  median ±   90% ±   max ±
+1            51   113    42      71      0.10    0.25    0.50
+2            68     4     0       4      0.08    0.10    0.25
+3            31    76    35      41      0.10    0.35    0.55
+4            35    26     9      17      0.15    0.35    0.80
+centre        9    57    19      38      0.44    1.64    2.04
+outside       1     5     1       4      0.14    0.14    0.14
+
+dairal (outside ring 1): 309.51 to 316.63 degrees, radius 1207 to 1267
+  d   309.51  310.75  cut after: joined ±0.09
+  a   310.75  311.94  cut after: joined ±0.14
+  i   311.94  312.13  cut after: joined ±0.09
+  r   312.13  313.74  cut after: joined ±0.14
+  a   313.74  315.53  cut after: gap ±0.14
+  l   315.53  316.63  cut after: edge ±0.05
+  under it on ring 1: v 308.25-310.05, saly 311.60-321.00, soeos 323.50-330.75
+
+wrote data/f57v_glyph_angles.tsv: 476 glyphs in 195 items
