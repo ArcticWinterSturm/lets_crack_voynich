@@ -1,0 +1,65 @@
+import random
+from collections import Counter
+
+import numpy as np
+
+import column_char_line_info as cc
+from box.sources.alphabet import CANON
+
+
+def line(glyph: str, page: str, first: str, *rest: str) -> cc.Line:
+    return cc.Line(glyph, page, "1", CANON.units(first), tuple(CANON.units(w) for w in rest))
+
+
+def test_cmi_is_near_zero_for_independent_and_high_for_copied_variables():
+    gen = np.random.default_rng(1)
+    m = gen.integers(0, 4, 4000)
+    x = gen.integers(0, 4, 4000)
+    zero = np.zeros(4000, dtype=np.int64)
+    assert abs(cc.cmi(m, x, zero, 4, 4, 1)) < 0.01
+    assert cc.cmi(m, m, zero, 4, 4, 1) > 1.9
+
+
+def test_a_unit_is_one_value_whatever_reading_of_it():
+    assert cc.key_of(CANON.units("sh")[0]) == "dee|eer|ees"
+    assert cc.key_of(CANON.units("ch")[0]) == "ee"
+    assert cc.key_of(CANON.units("cth")[0]) == "eet"
+
+
+def test_core_and_frames_of_a_word():
+    assert cc.features_of(CANON.units("qokeedy")) == {"front": "q o", "back": "d y", "core": "k2"}
+    assert cc.features_of(CANON.units("daiin"))["core"] == "none"
+    assert cc.features_of(CANON.units("cthy"))["core"] == "tb2"
+
+
+def test_null_draws_permute_glyphs_only_inside_their_page():
+    lines = [line(g, page, "daiin", "qokeedy", "chol") for page in ("a", "b") for g in ("y", "d", "s")]
+    data = cc.coded(lines)
+    groups = cc.strata(lines, data, "page")
+    base = np.argsort(groups, kind="stable")
+    gen = np.random.default_rng(3)
+    for _ in range(20):
+        shuffled = np.lexsort((gen.random(len(groups)), groups))
+        glyph = np.empty_like(data.glyph)
+        glyph[base] = data.glyph[shuffled]
+        for page in (0, 1):
+            assert sorted(glyph[groups == page]) == sorted(data.glyph[groups == page])
+
+
+def test_a_planted_setting_raises_the_measure_above_the_page_null():
+    rng = random.Random(7)
+    words = ["qokeedy", "chedy", "okal", "daiin", "shol", "otedy", "qokain", "chol", "sheey", "ykeedy"]
+    lines = [line(rng.choice("yds"), f"p{k % 10}", "daiin", *rng.sample(words, 6)) for k in range(300)]
+    plant = cc.planted(lines, "front", 0.6, rng)
+    data = cc.coded(plant)
+    real = cc.measures(data, data.glyph)["S3"]
+    drawn = [d["S3"] for d in cc.null_draws(data, cc.strata(plant, data, "page"), 200, rng)]
+    assert real > max(drawn)
+
+
+def test_label_null_never_draws_the_label_itself_when_it_is_alone():
+    word = type("W", (), {"units": CANON.units("okal"), "page": "f1", "hand": "4"})()
+    pool = {("f1", 3): ["k"], ("f1", -1): ["k", "t"], ("hand:4", -1): ["k", "t", "l"]}
+    drawn, fallback = cc.label_null([word], pool, 50, random.Random(1))
+    assert fallback == Counter({"page": 1})
+    assert all(d == Counter({"t": 1}) for d in drawn)
