@@ -1,0 +1,214 @@
+Cipher setting against the scribe's habit or sitting: does the number of e at the gallows jump at the turn of a page?
+
+reading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3 whole
+
+Prediction (written before the run; page_e_given_skeleton's numbers known, nothing of this measure):
+  voynich-24   hands 2 and 3 nearer continuity, hand 1 a jump.
+  mine         hand 1 J 0.6 to 1 (a jump, 50 pairs); hands 2 and 3 J 0.3 to 0.8 and no rule decides (20 and 12
+               pairs: too few); k/t and bare the same direction as e, noisier. Pages' mean e a band, not clusters.
+Checks (pass rules, fixed before the run; medians over the Latin texts, variable e):
+  K0 base: z page < 2 (no structure of e).
+  K1 (ii) per page: J >= 0.7 and z jump >= 3.
+  K2 drift: J <= 0.3 and z continuity >= 3.
+  K3 (iii) per word (negative): z page < 2.
+  Done wrong when K3 gives a page structure or K1 / K2 swap.
+Leaf (rules fixed after the test run of the blocks, before any number of the leaf measure was seen):
+  K4 (ii) per page: z leaf < 2.   K5 drift: z leaf >= 3.   K3 as above.
+  mine: hand 1 z leaf >= 3, hands 2 and 3 between 1 and 3.
+  Verdict per hand and variable: z leaf >= 3: the leaf goes on across the turn (a habit, a sitting, a drift, or a
+  setting per folio, not per page); z leaf < 2 with z page' >= 3 (gamma' over the hand null of the page means): the
+  two sides of a leaf are two random pages (a setting per page); else undecided.
+Verdict rules (fixed before the run, only on passed checks), per hand and variable:
+  z page < 3: no page structure in blocks, undecided. Else: jump when z jump >= 3 and z continuity < 3; continuity
+  when z continuity >= 3 and z jump < 3; both >= 3: partly (J); neither: undecided (J).
+Changes of the tool after looking at the manuscript (one test run, every 12th Latin text):
+  1. The blocks of 3 lines carry about 10 values each; with 20 folios (the pairs of hand 2's shape) the planted
+     page setting reaches only z jump 2.4 and the drift z continuity 1.4: K1 and K2 failed. The block test is kept
+     unchanged as fixed before the run; added the leaf measure on the page means (see Leaf), with its rules fixed
+     before any of its numbers was seen.
+  2. The leaf measure's drift check at 20 folios reached z leaf 2.3 on the test texts (before any leaf number of the
+     manuscript was seen). The power is set by the number of folios, so the checks run in two shapes: hand 1 (50
+     folios; its checks decide for hand 1) and hand 2 (20 folios; for hands 2 and 3, hand 3 has 12); a drift of
+     twice the step beside it as a sensitivity, without a rule. K5 stays on the step fixed before.
+
+==============================================================================================================
+MANUSCRIPT: blocks of 3 lines; D = squared difference of block means
+  text           n alpha n beta   alpha    beta   gamma      J  z cont  z jump  z page
+  hand 1, e          224     50  0.3727  0.4104  0.5194   0.26    +0.9    +0.6    +2.5
+  hand 1, k/t        224     50  0.0651  0.1327  0.1358   0.96    +0.1    +2.9    +8.6
+  hand 1, bare       224     50  0.0531  0.0588  0.0749   0.26    +1.3    +0.6    +2.8
+  hand 2, e           89     19  0.3611  0.4653  0.5883   0.46    +0.5    +0.7    +2.9
+  hand 2, k/t         89     19  0.0667  0.0550  0.1233  -0.21    +2.2    -0.7    +3.0
+  hand 2, bare        89     19  0.0501  0.0833  0.1106   0.55    +1.2    +1.1    +4.0
+  hand 3, e           62     12  0.1523  0.3122  0.4457   0.54    +0.8    +1.5    +3.2
+  hand 3, k/t         62     12  0.0482  0.0558  0.0835   0.21    +0.9    +0.6    +2.6
+  hand 3, bare        62     12  0.0284  0.0424  0.0874   0.24    +1.2    +0.6    +5.2
+  [9 s]
+
+==============================================================================================================
+MANUSCRIPT, LEAF: page means (pages with >= 20 values)
+  text           n leaf    beta'   gamma'   delta' n delta  z leaf z page'
+  hand 1, e          49   0.1388   0.2099   0.1648      47    +1.4   +11.9
+  hand 1, k/t        47   0.0253   0.0586   0.0501      45    +2.9   +22.9
+  hand 1, bare       49   0.0202   0.0311   0.0217      47    +1.3   +12.1
+  hand 2, e          20   0.0925   0.1890   0.0867      19    +1.7   +20.6
+  hand 2, k/t        20   0.0134   0.0342   0.0196      19    +1.6   +21.1
+  hand 2, bare       20   0.0141   0.0475   0.0301      19    +2.3   +20.9
+  hand 3, e          12   0.1374   0.2076   0.0921      11    +1.0   +21.4
+  hand 3, k/t        12   0.0207   0.0198   0.0052      11    -0.1   +10.2
+  hand 3, bare       12   0.0303   0.0473   0.0314      11    +1.0   +23.0
+
+==============================================================================================================
+EXAMPLES in the wheel alphabet: the last line of a recto and the first line of its verso, e (block means)
+
+  hand 1: 50 folios
+    breaks:
+      f32r last block 0.50 -> f32v first block 1.78  (pages 1.50 / 1.87)
+        f32r last line   dol deeol dan
+        f32v first line  [keee]odaiin eeol [keee]y qo[t]aiin daioam o eeo[fee]ody
+      f49r last block 1.20 -> f49v first block 2.40  (pages 1.50 / 1.94)
+        f49r last line   odeeo eeor [et]y deeol
+        f49v first line  [kee]sor deeol [peeokee]ol [eeefee]y
+      f47r last block 1.27 -> f47v first block 2.43  (pages 1.64 / 1.86)
+        f47r last line   ddeeo [pee]y daiin daiiny
+        f47v first line  [pedeeot] eeeor eeoldeeo eeo[pee]y sal sary
+    goes on:
+      f35r last block 1.11 -> f35v first block 1.12  (pages 1.47 / 1.89)
+        f35r last line   oeeor s eein daiin y[t]ain
+        f35v first line  [p]areeor eeo[tee]y roaiin ar
+      f44r last block 1.33 -> f44v first block 1.29  (pages 1.57 / 1.44)
+        f44r last line   y[tee]so qo[kee]y o[kee]ody
+        f44v first line  [tee]so qo[tee]dy [tee]ol d eeor o[t]ol deeol [t]ol qo[tee]dol o[t]oldy
+      f38r last block 1.11 -> f38v first block 1.18  (pages 0.79 / 1.14)
+        f38r last line   ydeeo deeo [k]os daiin o[k]oy eeoeeor daiin
+        f38v first line  o[keeop] eeol deeo[t]ol o[te]ol o[kee]a s eeor d aiin d
+
+  hand 2: 19 folios
+    breaks:
+      f80r last block 0.00 -> f80v first block 1.60  (pages 1.08 / 0.73)
+        f80r last line   lol eey leeey qo[k]al eeeol leeor o[t]lol
+        f80v first line  [peee]dy dol[feee]dy qo[kee]dy qo[te]dy qo[tolfeee]dy roly
+      f55r last block 0.50 -> f55v first block 2.00  (pages 1.03 / 0.98)
+        f55r last line   leedal o[kee]y daiin o[t]ol o[t]ar eedar ain
+        f55v first line  [keeee]deedy oedain [eekee]y o[t]oldaiin dodyd
+      f40r last block 0.11 -> f40v first block 1.00  (pages 0.69 / 1.22)
+        f40r last line   [t]oar y[k]aiin ory dal
+        f40v first line  [peee]dain [eeef]aiin oldy
+    goes on:
+      f33r last block 1.06 -> f33v first block 1.00  (pages 1.31 / 1.07)
+        f33r last line   dar eeos aiin or aiin [eeeek]aiin o[k]ain ar o[keee]y
+        f33v first line  [t]ar ar daiin ydain [teee]y dols r[eeek]y ar aiin
+      f77r last block 1.00 -> f77v first block 1.07  (pages 1.34 / 0.99)
+        f77r last line   sodar olo[k]y
+        f77v first line  q[ete]dy deeedy qo[t]ol odal eeal dar qo[p]deeedy qo[te]dy qo[te]dy qo[ke]dy dal
+      f50r last block 1.12 -> f50v first block 1.05  (pages 1.18 / 1.11)
+        f50r last line   sol[k]aiin o[palke] [eekee]y darin [eek]y
+        f50v first line  [tee]y do ldar eedo[tee]dy qo[kee]dy o[peee]dy qo[k]ol eedor o[f]ar [f]ardam
+
+  hand 3: 12 folios
+    breaks:
+      f94r last block 0.50 -> f94v first block 1.62  (pages 0.65 / 1.29)
+        f94r last line   o[t]ar eedy dy[tee]dy
+        f94v first line  [te]deedy eeedar eear qo[keee]dy o[k]al dar o[peeakee]y o[tee]dan
+      f104r last block 0.95 -> f104v first block 1.69  (pages 1.28 / 1.66)
+        f104r last line   daiin oleeeeo l s aiin o[t]ain ar eeedy qo[k]aiin o[t]aiin o[t]aiin
+        f104v first line  [pee]doin o[peeee]dy orar ol[teeee]y o[peee]dy ol ear aiir aly eeeodaiin [eeeek]ain dam
+      f114r last block 0.70 -> f114v first block 1.40  (pages 1.24 / 1.38)
+        f114r last line   dain eeed eeodaiin o[t]ain eedar eeedy eeo[tee]y
+        f114v first line  [pee]dol dar eeedain eeodalr [feeee]y deeedy qo[pee]dy o[t]dady qo[te]dar daiin
+    goes on:
+      f111r last block 1.40 -> f111v first block 1.54  (pages 1.88 / 1.16)
+        f111r last line   [t]air [eeeek]aiin dair qo[k]al o[t]ain o[k]al
+        f111v first line  [k]oreeey qo[k]al [eekeee]al o[peee]odair al[k]ain deeeo[k]ain eeeo[k] o[ke]al deeedy raleey
+      f107r last block 0.70 -> f107v first block 0.52  (pages 0.88 / 0.89)
+        f107r last line   sar ain eeol ol eeeey o[t]al o[t]al ol o[tee]y qo[k]y o[t]aily
+        f107v first line  [k]aisar ol[keee]y o[talkee]y l[k]aiin o[t]ody qo[k]air l[k]al eeey eeody o[t]al eeeey
+      f103r last block 1.50 -> f103v first block 1.30  (pages 1.39 / 1.38)
+        f103r last line   deedeey qo[teee]y dareeedy qo[ke]y qo[t]y
+        f103v first line  [p]ol dar ol[feee]y qo[k]y dy qo[kee]y qo[kee]y daiin o[keedak]y qo[te]ir deeedy dal
+
+==============================================================================================================
+SIDE (descriptive): the pages' mean e (pages with >= 20 words with a high sign), bins of 0.25
+
+  hand 1: 110 pages, sd of the page means 0.324 (words dealt across the hand: sd 0.207)
+    0.75-1.00   5 #####                          dealt   0.8
+    1.00-1.25  25 #########################      dealt  14.2
+    1.25-1.50  30 ############################## dealt  49.0
+    1.50-1.75  27 ###########################    dealt  37.7
+    1.75-2.00  16 ################               dealt   7.7
+    2.00-2.25   6 ######                         dealt   0.4
+    2.25-2.50   1 #                              dealt   0.0
+
+  hand 2: 45 pages, sd of the page means 0.306 (words dealt across the hand: sd 0.138)
+    0.50-0.75   3 ###                            dealt   0.1
+    0.75-1.00   4 ####                           dealt   2.9
+    1.00-1.25  14 ##############                 dealt  23.4
+    1.25-1.50  12 ############                   dealt  17.4
+    1.50-1.75   9 #########                      dealt   1.9
+    1.75-2.00   3 ###                            dealt   0.2
+
+  hand 3: 31 pages, sd of the page means 0.321 (words dealt across the hand: sd 0.128)
+    0.50-0.75   4 ####                           dealt   0.0
+    0.75-1.00   3 ###                            dealt   0.3
+    1.00-1.25   9 #########                      dealt  11.6
+    1.25-1.50   9 #########                      dealt  17.7
+    1.50-1.75   5 #####                          dealt   1.0
+    1.75-2.00   1 #                              dealt   0.1
+
+==============================================================================================================
+CHECKS: Latin, 25 texts, shape of hand 1, share 0.5; variable e
+  median [min max] over the texts
+  candidate                    n alpha                  n beta                   alpha                    beta                   gamma                       J                  z cont                  z jump                  z page                  n leaf                   beta'                  gamma'                  z leaf                 z page'
+  0 base                 220 [118 220]  50.000 [29.000 50.000]     0.014 [0.000 0.110]     0.018 [0.000 0.113]     0.019 [0.000 0.142]     0.829 [-517 14.981]    0.345 [-1.299 1.776]   -0.258 [-3.865 1.210]    0.121 [-3.399 2.647]   47.000 [1.000 50.000]     0.003 [0.000 0.023]     0.004 [0.000 0.043]    0.489 [-0.773 1.786]   1.765 [-1.025 10.232]
+  (ii) page              220 [118 220]  50.000 [29.000 50.000]     0.189 [0.084 0.688]     0.976 [0.605 1.542]     0.993 [0.672 1.890]     0.888 [0.461 1.317]    0.507 [-1.378 2.065]     3.748 [1.556 5.016]    8.274 [4.556 12.898]   47.000 [1.000 50.000]     0.790 [0.437 1.067]     0.853 [0.631 1.286]    0.283 [-1.279 1.974]     89.780 [20.920 180]
+  drift                  220 [118 220]  50.000 [29.000 50.000]     0.287 [0.064 1.184]     0.310 [0.043 1.105]     0.750 [0.107 1.478]   -0.012 [-0.368 1.227]    2.884 [-0.231 7.258]   -0.057 [-5.545 2.568]    6.211 [1.898 10.160]   47.000 [1.000 50.000]     0.071 [0.000 0.263]     0.399 [0.052 0.960]     4.097 [0.593 7.965]   34.803 [5.721 92.641]
+  drift x2               220 [118 220]  50.000 [29.000 50.000]     0.332 [0.177 1.364]     0.318 [0.110 1.518]     0.916 [0.489 1.853]    0.001 [-0.575 0.316]     2.848 [0.726 4.893]    0.013 [-5.321 1.284]    6.148 [2.332 13.854]   47.000 [1.000 50.000]     0.147 [0.069 0.298]     0.607 [0.242 0.813]     3.800 [0.636 5.751]   39.758 [9.736 78.396]
+  (iii) word             220 [118 220]  50.000 [29.000 50.000]     0.315 [0.143 0.804]     0.266 [0.121 1.353]     0.291 [0.151 0.956]  1.161 [-14.120 54.771]    0.263 [-1.679 1.610]   -0.346 [-2.408 1.645]    0.083 [-3.634 2.896]   47.000 [1.000 50.000]     0.058 [0.025 0.242]     0.067 [0.035 0.178]    0.063 [-1.167 1.515]   -0.158 [-2.173 2.321]
+
+==============================================================================================================
+CHECKS: Latin, 25 texts, shape of hand 2, share 0.5; variable e
+  median [min max] over the texts
+  candidate                    n alpha                  n beta                   alpha                    beta                   gamma                       J                  z cont                  z jump                  z page                  n leaf                   beta'                  gamma'                  z leaf                 z page'
+  0 base        86.000 [54.000 86.000]  20.000 [13.000 20.000]     0.016 [0.000 0.119]     0.014 [0.000 0.118]     0.017 [0.000 0.108]   0.688 [-6.325 12.801]    0.111 [-1.378 1.698]    0.307 [-4.374 1.913]    0.795 [-2.242 2.723]  20.000 [13.000 20.000]     0.002 [0.000 0.021]     0.003 [0.000 0.019]   -0.101 [-0.779 1.911]   1.653 [-1.102 17.422]
+  (ii) page     86.000 [54.000 86.000]  20.000 [13.000 20.000]     0.155 [0.055 0.427]     1.098 [0.384 1.687]     1.051 [0.593 1.443]     1.072 [0.387 1.474]   -0.219 [-1.679 1.709]     2.850 [1.647 3.845]    5.647 [3.720 10.142]  20.000 [13.000 20.000]     0.906 [0.299 1.412]     0.853 [0.604 1.195]   -0.054 [-1.447 1.506]        124 [47.870 225]
+  drift         86.000 [54.000 86.000]  20.000 [13.000 20.000]     0.226 [0.066 0.565]     0.257 [0.039 0.602]     0.562 [0.207 1.010]   -0.032 [-0.552 1.649]    1.858 [-0.490 3.909]   -0.198 [-4.609 1.029]     3.923 [1.431 6.821]  20.000 [13.000 20.000]     0.057 [0.029 0.161]     0.333 [0.064 0.689]     2.743 [0.942 4.071]   39.634 [7.638 73.010]
+  drift x2      86.000 [54.000 86.000]  20.000 [13.000 20.000]     0.240 [0.075 0.578]     0.232 [0.068 0.936]     0.744 [0.154 1.063]    0.092 [-0.598 1.146]    1.588 [-0.163 3.743]    0.513 [-8.122 1.931]     3.885 [1.598 6.991]  20.000 [13.000 20.000]     0.129 [0.060 0.223]     0.463 [0.054 0.679]    2.453 [-0.821 4.461]   48.118 [6.810 82.283]
+  (iii) word    86.000 [54.000 86.000]  20.000 [13.000 20.000]     0.244 [0.132 0.394]     0.261 [0.086 0.560]     0.240 [0.105 0.419]   0.435 [-3.069 16.842]   -0.405 [-1.772 1.195]   -0.027 [-4.055 1.702]    0.192 [-2.501 1.448]  20.000 [13.000 20.000]     0.029 [0.012 0.062]     0.026 [0.013 0.048]   -0.174 [-2.568 1.615]   -0.209 [-2.104 2.864]
+  [292 s]
+
+==============================================================================================================
+CHECKS AND VERDICT (hand 1 by the checks in its shape, hands 2 and 3 by the checks in the shape of hand 2)
+  shape of hand 1:
+    K0 base: z page +0.1  -> pass
+    K1 (ii) per page: J 0.89, z jump +3.7  -> pass
+    K2 drift: J -0.01, z continuity +2.9  -> FAIL   (drift x2, no rule: J 0.00, z continuity +2.8)
+    K3 (iii) per word: z page +0.1  -> pass
+    K4 (ii) per page, leaf: z leaf +0.3  -> pass
+    K5 drift, leaf: z leaf +4.1  -> pass   (drift x2, no rule: z leaf +3.8)
+  shape of hand 2:
+    K0 base: z page +0.8  -> pass
+    K1 (ii) per page: J 1.07, z jump +2.8  -> FAIL
+    K2 drift: J -0.03, z continuity +1.9  -> FAIL   (drift x2, no rule: J 0.09, z continuity +1.6)
+    K3 (iii) per word: z page +0.2  -> pass
+    K4 (ii) per page, leaf: z leaf -0.1  -> pass
+    K5 drift, leaf: z leaf +2.7  -> FAIL   (drift x2, no rule: z leaf +2.5)
+  leaf hand 1, e: 49 folios, beta' 0.1388, gamma' 0.2099, delta' 0.1648 (47), z leaf +1.4, z page' +11.9  -> the two sides of a leaf are two random pages (a setting per page)
+  leaf hand 1, k/t: 47 folios, beta' 0.0253, gamma' 0.0586, delta' 0.0501 (45), z leaf +2.9, z page' +22.9  -> undecided
+  leaf hand 1, bare: 49 folios, beta' 0.0202, gamma' 0.0311, delta' 0.0217 (47), z leaf +1.3, z page' +12.1  -> the two sides of a leaf are two random pages (a setting per page)
+  leaf hand 2, e: 20 folios, beta' 0.0925, gamma' 0.1890, delta' 0.0867 (19), z leaf +1.7, z page' +20.6  -> the two sides of a leaf are two random pages (a setting per page)  (checks failed: no verdict)
+  leaf hand 2, k/t: 20 folios, beta' 0.0134, gamma' 0.0342, delta' 0.0196 (19), z leaf +1.6, z page' +21.1  -> the two sides of a leaf are two random pages (a setting per page)  (checks failed: no verdict)
+  leaf hand 2, bare: 20 folios, beta' 0.0141, gamma' 0.0475, delta' 0.0301 (19), z leaf +2.3, z page' +20.9  -> undecided  (checks failed: no verdict)
+  leaf hand 3, e: 12 folios, beta' 0.1374, gamma' 0.2076, delta' 0.0921 (11), z leaf +1.0, z page' +21.4  -> the two sides of a leaf are two random pages (a setting per page)  (checks failed: no verdict)
+  leaf hand 3, k/t: 12 folios, beta' 0.0207, gamma' 0.0198, delta' 0.0052 (11), z leaf -0.1, z page' +10.2  -> the two sides of a leaf are two random pages (a setting per page)  (checks failed: no verdict)
+  leaf hand 3, bare: 12 folios, beta' 0.0303, gamma' 0.0473, delta' 0.0314 (11), z leaf +1.0, z page' +23.0  -> the two sides of a leaf are two random pages (a setting per page)  (checks failed: no verdict)
+  blocks hand 1, e: 50 folios, J 0.26, z continuity +0.9, z jump +0.6, z page +2.5  -> no page structure in blocks, undecided  (checks failed: no verdict)
+  blocks hand 1, k/t: 50 folios, J 0.96, z continuity +0.1, z jump +2.9, z page +8.6  -> undecided (J 0.96)  (checks failed: no verdict)
+  blocks hand 1, bare: 50 folios, J 0.26, z continuity +1.3, z jump +0.6, z page +2.8  -> no page structure in blocks, undecided  (checks failed: no verdict)
+  blocks hand 2, e: 19 folios, J 0.46, z continuity +0.5, z jump +0.7, z page +2.9  -> no page structure in blocks, undecided  (checks failed: no verdict)
+  blocks hand 2, k/t: 19 folios, J -0.21, z continuity +2.2, z jump -0.7, z page +3.0  -> undecided (J -0.21)  (checks failed: no verdict)
+  blocks hand 2, bare: 19 folios, J 0.55, z continuity +1.2, z jump +1.1, z page +4.0  -> undecided (J 0.55)  (checks failed: no verdict)
+  blocks hand 3, e: 12 folios, J 0.54, z continuity +0.8, z jump +1.5, z page +3.2  -> undecided (J 0.54)  (checks failed: no verdict)
+  blocks hand 3, k/t: 12 folios, J 0.21, z continuity +0.9, z jump +0.6, z page +2.6  -> no page structure in blocks, undecided  (checks failed: no verdict)
+  blocks hand 3, bare: 12 folios, J 0.24, z continuity +1.2, z jump +0.6, z page +5.2  -> undecided (J 0.24)  (checks failed: no verdict)
+
+[done in 292 s]
