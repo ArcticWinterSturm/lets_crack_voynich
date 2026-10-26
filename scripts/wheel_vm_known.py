@@ -165,7 +165,7 @@ def draw_known(phase: str, page: geo.Page, plain: list[int], spec: control.Plant
     programs = subspace(axes, pool, n, rng)
     texts = {
         "known": page.with_lines(geo.laid_out(written, page)),
-        "random words": page.with_lines(geo.laid_out(scrambled(written, rng), page)),
+        "random words": page.with_lines(geo.laid_out(vm.random_words(written, rng), page)),
     }
     texts["shuffled wheel"] = texts["known"]
     return Known(phase, axes, setting, written, taken, programs, texts, rng.randrange(1 << 30))
@@ -215,17 +215,6 @@ def subspace(axes: dict, pool: list[dict], n: int, rng: random.Random) -> list[d
 
 def distance(a: dict, b: dict) -> int:
     return sum(a[k] != b[k] for k in a)
-
-
-def scrambled(words: list[tuple[str, ...]], rng: random.Random) -> list[tuple[str, ...]]:
-    """Random words of the same lengths: every unit of the text dealt to another place in the text."""
-    units = [u for w in words for u in w]
-    rng.shuffle(units)
-    out, at = [], 0
-    for w in words:
-        out.append(tuple(units[at : at + len(w)]))
-        at += len(w)
-    return out
 
 
 def run_searches(tasks: list[Task], workers: int, floor1_lines: int) -> dict[tuple[str, str], Found]:

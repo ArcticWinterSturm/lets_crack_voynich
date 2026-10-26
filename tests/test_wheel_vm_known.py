@@ -7,7 +7,6 @@ cipher reads back at its drawn settings well above chance (scribe off, a cheap l
 import sys
 import random
 from pathlib import Path
-from collections import Counter
 
 import numpy as np
 import pytest
@@ -58,13 +57,6 @@ def test_the_space_holds_the_true_program_and_every_neighbour(pool):
         known.subspace(axes, pool, len(near), random.Random(1))
 
 
-def test_random_words_keep_the_lengths_and_the_units():
-    words = [("o", "k", "e"), ("d", "aiin"), ("e", "e", "d", "y", "o")]
-    dealt = known.scrambled(words, random.Random(3))
-    assert [len(w) for w in dealt] == [len(w) for w in words]
-    assert Counter(u for w in dealt for u in w) == Counter(u for w in words for u in w)
-
-
 def test_a_cipher_reads_back_at_its_drawn_settings(world, pool):
     page = geo.Page.of_f66r()
     axes = pool[777]
@@ -77,3 +69,12 @@ def test_a_cipher_reads_back_at_its_drawn_settings(world, pool):
     cipher = page.with_lines(geo.laid_out(written, page))
     read = known.MachineShelf(world, world.real).read(cipher, axes, setting.origin, setting.beaks)
     assert geo.letters_back(read, taken) > 2 * geo.letters_back(read, taken[7:] + taken[:7])
+
+
+def test_the_scribe_check_finds_a_changed_run_of_e_and_splits_its_line():
+    import wheel_vm_known_scribe as scribe
+
+    assert scribe.final_e_run(("o", "k", "e", "e")) == 2 and scribe.final_e_run(("e", "d")) == 0
+    page = geo.Page([[frozenset({("o",)})] * 3, [frozenset({("o",)})] * 2], [0, 1], ["o", "o"], [[0], [1]])
+    before, after = scribe.split_at_first_change(page, [False, True, False, False, False])
+    assert before == [0, 3, 4] and after == [2]
