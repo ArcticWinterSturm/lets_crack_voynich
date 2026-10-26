@@ -832,6 +832,8 @@ RemoteFox 26. 10.: „ch je divné. je tam relativně často, ale na kole skoro 
 
 **Přeběh `i` (K1 na 0,4 po pohledu):** platí u rukou 2 a 3 (z 11,8 / 12,8), ruka 1 slabé (1,84). **Přepis čárek:** ZL proti jeho čtení f49v a f66r 2 rozdíly z 415 kusů (0,5 %), v rodině `a` 0 z 41; obě stránky ale jsou ruka 1 a 5. **Jedno nastavení, nebo dva knoflíky (I222):** korelace posunu `e` (mimo rodinu `a`) a posunu `i` po stránkách ruce 2+3 r +0,16 (z 1,38, síla 0,61); plant jednoho stavu 0,4 dává r 0,64 až 0,86. Plně sdílený stav tam není, částečné sdílení test nevyloučí. `scripts/e_i_one_knob.py`, `scripts/minim_agreement.py`.
 
+**Sloupec f66r proti počtu `e` / `i` v řádku:** pod rozlišením (`e` z −0,41, `i` neměřitelné, na f66r je jen `aiin`); plant v síle stránkového efektu (σ = 0,16 `e` na slovo) měřidlo na 24 řádcích v 8 znacích nenajde, najde až od 6×σ. Na f66r to rozhodnout nejde; leda spojit s f49v nebo hledat přes stroj s nastavením ze sloupce. `scripts/f66r_column_e.py`, `data/f66r_column_e_run.txt`.
+
 **Meze:** kolo nastavené pro stránku od posunu v pořadí psaní neodliší (otevřené od I202); u `i` může stránkový efekt dělat i počítání minim při přepisu ZL nebo kvalita skenu. Agentka viděla čísla ruky 3 při časové sondě před registrací (předpověď byla zapsaná dřív), plant řádku kalibrovaný na rozdaném textu; v hlavičce.
 
 **Soubory:** `scripts/e_state_mark.py`, `scripts/i_state_mark.py`, `data/e_state_mark_run.txt`, `data/i_state_mark_run.txt`.
