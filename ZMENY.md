@@ -13,6 +13,7 @@ Stav k 26. 10. 2026, 08:44.
 
 ## 26. 10. 2026
 
+- 16:47 · **I219 zúžené (RemoteFox): počet `e` se mění se stránkou, „značka mimo kolo“ z toho neplyne.** `e` může jít z řady / prstence 4 přes algoritmus a slovo otevřeného textu při kole nastaveném po stránce; obě čtení dávají totéž, rozhodne čtení zpět (vlna 2: osa „odkud `e`“). → FAKTA I219
 - 16:46 · **Tři podoby pera `ckhy` / `kchy` / `keey`: po stránkách se liší, test ale neodliší jiné slovo od jiné podoby téhož slova (I221, zčásti).** Korelace stránky z 25,5 / 18,2 / 25,6, nese to `ch` proti `ee`; reference (různý počet `e`) stejně silná; sousedé nic. Formálně sedí předpověď RemoteFoxe. → `scripts/bench_three_forms.py`, FAKTA I221
 - 16:43 · **`e` je značka stavu podle stránky (I219), počet `i` taky po stránkách (I220).** Počet `e` při dané kostře slova jde po stránkách ve všech slovech (z 9,9 / 11,0 / 10,3; bez vysokého znaku i na začátku slova), na sousedy ne; kolo `e` skoro nemá, „materiál kola“ nesedí. Počet `i` v rodině `a`: korelace stránky z 31,8 / 49,1 (ruce 2, 3), relativně silněji než `e`; hlavní míra pod rozlišením. → `scripts/e_state_mark.py`, `scripts/i_state_mark.py`, FAKTA I219, I220
 - 15:53 · **Lavici volí místo lavicového tahu v předponě, ne předpona jako stav (I218 doplněno).** Předpona z +3,5 / +20,4 / +24,5 (kontrola prošla); lavic po tahu na konci 0,88–0,96, po tahu dřív 0,49–0,81, bez tahu 0,05–0,32; ve skupině bez tahu předpona nevolí nic. Lavice na začátku slova (0,28–0,91) tahem pera nevysvětlená. → `scripts/bench_written_out.py --prefix --rerun`, FAKTA I218
