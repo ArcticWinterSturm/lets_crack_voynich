@@ -812,13 +812,13 @@ RemoteFox 26. 10.: lavice znamená „v tuhle chvíli jsem otočil kolo“, nebo
 
 ### Lavice, nebo rozepsané `e` u téhož slova (I218)
 
-Po I215 (lavice = tvar běhu `e` za vysokým znakem): proč se tytéž `e` jednou kreslí jako lavice (`ckhy`) a jindy rozepíšou (`keey`)? Po stránkách (písař nebo nastavení), nebo podle pokračování (`y` / `dy`)? Slovo = (předpona, vysoký znak, počet `e`, pokračování), výskyty přes `bench_neighbours.occurrences()`; slov s oběma podobami na ≥ 2 stránkách 51 / 31 / 37 (616 / 629 / 708 výskytů). Registrace přes `box.control` před během, stroj T1(b) (I202, I216).
+Po I215 (lavice = tvar běhu `e` za vysokým znakem): proč se tytéž `e` jednou kreslí jako lavice (`ckhy`) a jindy rozepíšou (`keey`)? Po stránkách (konfigurace kola), nebo podle pokračování (`y` / `dy`)? Slovo = (předpona, vysoký znak, počet `e`, pokračování), výskyty přes `bench_neighbours.occurrences()`; slov s oběma podobami na ≥ 2 stránkách 51 / 31 / 37 (616 / 629 / 708 výskytů). Registrace přes `box.control` před během, stroj T1(b) (I202, I216).
 
 **Výsledek: po stránkách slabě platí, pokračování podobu nevolí.** Mezislovní korelace stránky (podoba téhož slova se na stránce posouvá spolu s jinými slovy): z +4,86 / +2,46 / +3,86, kontrola prošla (plant 0,2 z 4,2; 0,4 z 15,2), síla na polovině plantu 0,2 jen 0,19. Vzájemná informace podoby se stránkou při daném slově z +2,5 / +2,3 / +2,7, kontrola neprošla. Pokračování (bez stránky v klíči): z −0,01 / +2,37 / +1,61, kontrola prošla, ne / slabé / ne.
 
-**Předpona (druhý registrovaný běh, planty 0,6 a 0,8):** podobu nejsilněji volí předpona, z +3,5 / +20,4 / +24,5 při drženém znaku, počtu `e`, pokračování a stránce (kontrola prošla). Nese ji místo lavicového tahu (`ee`, `sh`) v předponě, odstupňovaně: podíl lavic po tahu na konci předpony 0,88 / 0,96 / 0,95, po tahu dřív (`cho`, `sho`) 0,81 / 0,50 / 0,49, bez tahu 0,32 / 0,08 / 0,05, na začátku slova 0,91 / 0,50 / 0,28. Pravidlo „pero proti šifře“ bylo registrované binárně (šifra = rozdíly uvnitř skupin) a formálně vrátilo „šifru“; rozdíly ale nese táž osa (kde stojí tah), a ve skupině bez tahu (`qo`, `o`, `y`, `l`), kde by stav šifry byl nejvidět, předpona v rukách 1 a 2 nevolí nic (síla 0,99 / 1,00). Čteno zčásti: vazba na předponu platí, „předpona = stav šifry“ se nepotvrdilo. Lavice na začátku slova tah pera nevysvětlí.
+**Předpona (druhý registrovaný běh, planty 0,6 a 0,8):** podobu nejsilněji volí předpona, z +3,5 / +20,4 / +24,5 při drženém znaku, počtu `e`, pokračování a stránce (kontrola prošla). Nese ji místo lavicového tahu (`ee`, `sh`) v předponě, odstupňovaně: podíl lavic po tahu na konci předpony 0,88 / 0,96 / 0,95, po tahu dřív (`cho`, `sho`) 0,81 / 0,50 / 0,49, bez tahu 0,32 / 0,08 / 0,05, na začátku slova 0,91 / 0,50 / 0,28. Pravidlo „pero proti šifře“ bylo registrované binárně (šifra = rozdíly uvnitř skupin) a formálně vrátilo „šifru“; rozdíly ale nese táž osa (kde stojí tah), a ve skupině bez tahu (`qo`, `o`, `y`, `l`), kde by stav šifry byl nejvidět, předpona v rukách 1 a 2 nevolí nic (síla 0,99 / 1,00). Čteno zčásti: vazba na předponu platí, „předpona = stav šifry“ se nepotvrdilo. Lavici na začátku slova spojení tahu nevysvětlí.
 
-**Meze:** pravidlo pro stránku mělo dva pokusy (MI nebo korelace), stránku nese jen korelace; písaře od nastavení test nerozliší.
+**Meze:** pravidlo pro stránku mělo dva pokusy (MI nebo korelace), stránku nese jen korelace; grafickou podobu od konfigurace kola test nerozliší.
 
 **Soubory:** `scripts/bench_written_out.py`, `data/bench_written_out_run.txt`.
 
@@ -834,13 +834,13 @@ RemoteFox 26. 10.: „ch je divné. je tam relativně často, ale na kole skoro 
 
 **Soubory:** `scripts/e_state_mark.py`, `scripts/i_state_mark.py`, `data/e_state_mark_run.txt`, `data/i_state_mark_run.txt`.
 
-### Tři podoby pera: `ckhy`, `kchy`, `keey` (I221)
+### Tři grafické podoby: `ckhy`, `kchy`, `keey` (I221)
 
 RemoteFox 26. 10.: „ta lavice tam imho skoro určitě není jen pro ozdobu … napsat dvě e za sebou je jednodušší než napsat e spojené … kdybych to dělal já, tak tím něco značím.“ Předpověď (jeho, zapsaná v registraci): tři podoby NEJSOU jedno slovo; Fable: spíš jedno slovo. Tvar ∈ {lavice, znak + `ch`, znak + rozepsané `ee`/`eee`, holý} při drženém jádru a pokračování; (a) stránka, (b) sousedé; planty podle stránky a podle pokračování; totéž pro `sh`. Slov s ≥ 2 podobami 149 / 78 / 128 (1 721 / 1 214 / 1 698 výskytů).
 
 **Výsledek: zčásti. Podle registrovaného pravidla „nejsou jedno slovo“, věcně slabší.** Rozdělení podob po stránkách se liší nad nulou (korelace stránky z 25,5 / 18,2 / 25,6, kontrola prošla), nese to ale hlavně spojené `ch` proti rozepsanému `ee` (z 24,5 / 17,8 / 25,3), lavice proti `ee` jen 5,0 / 2,3 / 4,8. Stejně silně jdou po stránkách i podle kanonu opravdu různá slova (počet `e`: 17,0 / 14,8 / 28,0), takže stránka „jiné slovo“ od „téhož slova jinou podobou pera nebo nastavení“ neodliší. Sousedé se v rukách 2 a 3 neliší (síla 1,0), v ruce 1 ano (z 3,4); měřidlo sousedů ale neodliší ani známě různá slova. `sh` nerozhodnuto (kontroly neprošly, 36 / 22 / 14 slov).
 
-**Meze:** otázka měřená přes stránku je slabá (stránkou se liší pero, nastavení i různá slova); šifra smazala vazbu mezi slovy, sousedé o totožnosti slova skoro nic neřeknou. Plant sousedů laděný před registrací jen na rozdaném textu (`changes`).
+**Meze:** otázka měřená přes stránku je slabá (se stránkou se mění grafická podoba, konfigurace kola i různá slova); šifra smazala vazbu mezi slovy, sousedé o totožnosti slova skoro nic neřeknou. Plant sousedů laděný před registrací jen na rozdaném textu (`changes`).
 
 **Soubory:** `scripts/bench_three_forms.py`, `data/bench_three_forms_run.txt`.
 
