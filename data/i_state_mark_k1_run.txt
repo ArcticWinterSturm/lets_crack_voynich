@@ -1,6 +1,6 @@
 box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
 CONTROL box.control 0.1: i_state_mark A (K1 0.4)
-registered 2026-10-26T15:52:46Z before any measurement; rule sha256 75b005af576172667bca9b2b0fe5fcc4467a94320fbcbac2f49b8f1cbbb267e0
+registered 2026-10-26T16:02:30Z before any measurement; rule sha256 0d5e790299e15f7cb7c07fa30867eb8aef136dbd2efd338c275b704d955d9527
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -48,7 +48,7 @@ BEGIN REGISTRATION
   ]
  },
  "script": "i_state_mark.py",
- "script sha256": "df3a5870649ae3f903abb6875cd5ef1908cab7c5f63ac8b7b8e0618bdd9e8a46",
+ "script sha256": "710cbfa85103b8d0d2a9f4a99bf75712144e0f0537618cc7e94259a5ade17ac8",
  "seed": 2628
 }
 END REGISTRATION
@@ -77,7 +77,7 @@ changes of the tool after an earlier look (known before this run):
   7.97, pass). The row "page 0.2" stays in the table and stays the reference of the power, as the limit of strength.
 
 CONTROL box.control 0.1: i_state_mark B
-registered 2026-10-26T15:52:46Z before any measurement; rule sha256 bec49adb399de2a3c01f5ab76f035573d0f615514ae1973429bf9f803a3606e0
+registered 2026-10-26T16:02:30Z before any measurement; rule sha256 1074f775336707ed77d0a94252f94f9c70507ca58767b760148dece79d8061b6
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -129,7 +129,7 @@ BEGIN REGISTRATION
   ]
  },
  "script": "i_state_mark.py",
- "script sha256": "df3a5870649ae3f903abb6875cd5ef1908cab7c5f63ac8b7b8e0618bdd9e8a46",
+ "script sha256": "710cbfa85103b8d0d2a9f4a99bf75712144e0f0537618cc7e94259a5ade17ac8",
  "seed": 2629
 }
 END REGISTRATION
@@ -155,7 +155,7 @@ changes of the tool after an earlier look (known before this run):
   none
 
 CONTROL box.control 0.1: i_state_mark D
-registered 2026-10-26T15:52:46Z before any measurement; rule sha256 73b4fabd1527696b541a8e78c084186aa6707a960abdd55e2aed01b7e424ebe6
+registered 2026-10-26T16:02:30Z before any measurement; rule sha256 7a5b1b01a30c24962193e4acd20efac7deb088408d5e491a4c5ecd83c4831ca0
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -202,7 +202,7 @@ BEGIN REGISTRATION
   ]
  },
  "script": "i_state_mark.py",
- "script sha256": "df3a5870649ae3f903abb6875cd5ef1908cab7c5f63ac8b7b8e0618bdd9e8a46",
+ "script sha256": "710cbfa85103b8d0d2a9f4a99bf75712144e0f0537618cc7e94259a5ade17ac8",
  "seed": 2630
 }
 END REGISTRATION
@@ -282,7 +282,7 @@ VERDICT (rule: z >= 3 per unit)
   hand 2               value +11.8  power 0.03, effect seen at power 0.04523 = 1.71 of the reference  -> holds (z >= 3)
   hand 3               value +12.78  power 0.06, effect seen at power 0.03577 = 1.36 of the reference  -> holds (z >= 3)
   VERDICT: undecided
-  rule sha256 75b005af576172667bca9b2b0fe5fcc4467a94320fbcbac2f49b8f1cbbb267e0, registered 2026-10-26T15:52:46Z; 51 rows, 86 s
+  rule sha256 0d5e790299e15f7cb7c07fa30867eb8aef136dbd2efd338c275b704d955d9527, registered 2026-10-26T16:02:30Z; 51 rows, 88 s
 
 ==============================================================================================================
 CONTROL TABLE (i_state_mark B): candidates as median [min max] over their texts; manuscript rows as measured
@@ -307,7 +307,7 @@ VERDICT (rule: cross_z >= 3 per unit)
   hand 2               value +31.79  power 0.68, effect seen at power 0.02268 = 0.55 of the reference  -> holds (cross_z >= 3)
   hand 3               value +49.09  power 0.99, effect seen at power 0.0143 = 0.35 of the reference  -> holds (cross_z >= 3)
   VERDICT: holds
-  rule sha256 bec49adb399de2a3c01f5ab76f035573d0f615514ae1973429bf9f803a3606e0, registered 2026-10-26T15:52:46Z; 51 rows, 86 s
+  rule sha256 1074f775336707ed77d0a94252f94f9c70507ca58767b760148dece79d8061b6, registered 2026-10-26T16:02:30Z; 51 rows, 88 s
 
 ==============================================================================================================
 CONTROL TABLE (i_state_mark D): candidates as median [min max] over their texts; manuscript rows as measured
@@ -332,7 +332,7 @@ VERDICT (rule: z >= 3 per unit)
   hand 2               value +0.4252  power 0.90, effect seen at power 0.1403 = 0.45 of the reference  -> no (not z >= 3, power 0.90)
   hand 3               value +2.261  power 0.99, effect seen at power 0.11 = 0.35 of the reference  -> no (not z >= 3, power 0.99)
   VERDICT: undecided
-  rule sha256 73b4fabd1527696b541a8e78c084186aa6707a960abdd55e2aed01b7e424ebe6, registered 2026-10-26T15:52:46Z; 63 rows, 86 s
+  rule sha256 7a5b1b01a30c24962193e4acd20efac7deb088408d5e491a4c5ecd83c4831ca0, registered 2026-10-26T16:02:30Z; 63 rows, 88 s
 
 ==============================================================================================================
 DECISION (the rule of the header)

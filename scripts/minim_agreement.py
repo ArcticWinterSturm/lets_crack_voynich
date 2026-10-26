@@ -6,7 +6,7 @@ a page effect in the number of i could be the transcriber's, not the scribe's. A
 words with a different number of i = ZL counts the strokes reliably and the page effect is not the transcription; over
 10 % = to be checked on the scan.
 
-Text     box.sources.page(p, "zl") against box.sources.page(p) (his reading, remotefox/cteni), paragraph text, the main
+Text     box.sources.page(p, "zl") against box.sources.page(p) (his own reading of the page), paragraph text, the main
          written form; his {a|b} alternatives beyond the first are listed when one of them would agree with ZL.
 Align    line by line (the same locus on both sides); inside a line difflib over the written words; a replaced block
          of equal length pairs word by word, of unequal length (a word joined or split) is one unit; a word on one

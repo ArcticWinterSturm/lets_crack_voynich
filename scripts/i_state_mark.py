@@ -43,17 +43,14 @@ import re
 import sys
 import time
 import argparse
-import lamac
 import e_state_mark as esm
 
 from box import control
 from box import sources
 from collections import Counter
-from pathlib import Path
 from dataclasses import replace
 
 SEED = 2628
-STATUS_DIR = Path("lamac_status")
 K1_04_CHANGES = """\
 A registration after a look. The numbers of hand 3 were seen before the registration of the first run (the prediction
 already stood). The plant of the row is calibrated on the dealt text, so K1 at 0.2 need not be the limit of the
@@ -132,7 +129,6 @@ def main() -> None:
     texts = {f"hand {h}": sources.pages(hands=h) for h in HANDS}
     measures = {"A": esm.measure, "B": esm.measure, "D": esm.neighbours}
     tag = " (K1 0.4)" if args.k1_04 else ""
-    job = "i_state_mark_k1" if args.k1_04 else "i_state_mark"
     runs = {key: control.Control(f"i_state_mark {key}{tag if key == 'A' else ''}", rule, measures[key], SEED + k, None, __file__) for k, (key, rule) in enumerate(rules(args.k1_04).items())}
     print(runs["A"].header(sources.banner(*texts.values())))
     for key in ("B", "D"):
@@ -148,15 +144,13 @@ def main() -> None:
     for name, tokens in hands.items():
         for run in runs.values():
             run.manuscript(name, tokens)
-    steps = len(hands) * esm.REPLICATES
-    for h, (name, tokens) in enumerate(hands.items()):
+    for name, tokens in hands.items():
         for k in range(esm.REPLICATES):
             text = f"{name} #{k}"
             esm.controls(runs["A"], tokens, text)
             esm.controls(runs["B"], tokens, text)
             esm.controls(runs["D"], tokens, text, line=True)
             print(f"  controls {text} [{time.time() - started:.0f} s]", file=sys.stderr, flush=True)
-            status(job, h * esm.REPLICATES + k + 1, steps, f"controls {text}", started)
 
     verdicts = {}
     for key, run in runs.items():
@@ -165,13 +159,6 @@ def main() -> None:
     print("\n" + "=" * 110 + "\nDECISION (the rule of the header)")
     for line in decide(verdicts):
         print("  " + line)
-
-
-def status(job: str, step: int, steps: int, what: str, started: float) -> None:
-    elapsed = time.time() - started
-    left = (steps - step) * elapsed / step / 60
-    head = f"{job} @{lamac.machine_name()}  controls {step}/{steps} {what}  {100 * step / steps:.0f}%  … left {left:.0f} min  running {elapsed / 60:.0f} min  {time.strftime('%H:%M:%S')}"
-    lamac.put_status(job, head + "\n", STATUS_DIR, force=step == steps)
 
 
 def decide(verdicts: dict) -> list[str]:
