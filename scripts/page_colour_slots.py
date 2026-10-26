@@ -127,7 +127,7 @@ def main() -> None:
             manuscript[name] = colour_parts(text, rng)
             manuscript[f"{name}, shuffled across the hand"] = colour_parts(wo.shuffled_across(text, rng), rng)
         for name, text in hands_rs_hook().items():
-            manuscript[f"{name}, rs_hook"] = colour_parts(text, rng)
+            manuscript[name] = colour_parts(text, rng)
         print_parts(manuscript)
         print_units(hands)
         print(f"  [{time.time() - started:.0f} s]")
@@ -239,7 +239,7 @@ def random_split(text: wo.Written, split: dict, rng: random.Random) -> tuple[wo.
 def planted(base: wo.Written, mode: str, cipher: wo.Cipher, frequencies: Counter, share: float, rng: random.Random) -> wo.Written:
     """A page setting: one plain letter per page (by frequency), its unit in front of (frame) or inside the core of share of the words of 4+ units."""
     letters, weights = list(frequencies), list(frequencies.values())
-    unit_of = {page: cipher.substitution[rng.choices(letters, weights)[0]] for page in set(base.pages)}
+    unit_of = {page: cipher.substitution[rng.choices(letters, weights)[0]] for page in sorted(set(base.pages))}
     lines = []
     for line, page in zip(base.lines, base.pages):
         out = []

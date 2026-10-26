@@ -38,9 +38,9 @@ MANUSCRIPT: page colour of each part of the word
   hand 2, shuffled across the hand             0.001    -0.000    -0.004    -0.002    -0.004    -0.004    -0.003      0.001    -0.001
   hand 3                                       0.147     0.080     0.174     0.116     0.118     0.132     0.056     -0.015     0.062
   hand 3, shuffled across the hand            -0.001    -0.001    -0.004     0.001     0.001     0.001     0.003      0.000    -0.002
-  hand 1, rs_hook, rs_hook                     0.177     0.183     0.093     0.198     0.131     0.144     0.087      0.054     0.044
-  hand 2, rs_hook, rs_hook                     0.128     0.141     0.099     0.107     0.076     0.110     0.056     -0.003     0.020
-  hand 3, rs_hook, rs_hook                     0.147     0.079     0.175     0.117     0.119     0.131     0.056     -0.014     0.062
+  hand 1, rs_hook                              0.177     0.183     0.093     0.198     0.131     0.144     0.087      0.054     0.044
+  hand 2, rs_hook                              0.128     0.141     0.099     0.107     0.076     0.110     0.056     -0.003     0.020
+  hand 3, rs_hook                              0.147     0.079     0.175     0.117     0.119     0.131     0.056     -0.014     0.062
 
   split units1
   text                                         whole     start       end     frame      core rnd frame  rnd core  frame exc  core exc
@@ -50,15 +50,15 @@ MANUSCRIPT: page colour of each part of the word
   hand 2, shuffled across the hand             0.001     0.004    -0.011     0.000     0.004    -0.004    -0.002      0.004     0.006
   hand 3                                       0.147     0.078     0.123     0.108     0.144     0.081     0.095      0.027     0.048
   hand 3, shuffled across the hand            -0.001     0.005    -0.004     0.004     0.002     0.000    -0.002      0.003     0.004
-  hand 1, rs_hook, rs_hook                     0.178     0.138     0.083     0.129     0.157     0.090     0.120      0.039     0.037
-  hand 2, rs_hook, rs_hook                     0.128     0.146     0.095     0.153     0.118     0.078     0.090      0.075     0.027
-  hand 3, rs_hook, rs_hook                     0.146     0.078     0.122     0.106     0.144     0.088     0.099      0.019     0.044
+  hand 1, rs_hook                              0.178     0.138     0.083     0.129     0.157     0.090     0.120      0.039     0.037
+  hand 2, rs_hook                              0.128     0.146     0.095     0.153     0.118     0.078     0.090      0.075     0.027
+  hand 3, rs_hook                              0.146     0.078     0.122     0.106     0.144     0.088     0.099      0.019     0.044
 
   the three commonest units the measure takes (units2), and the mean units per word
   hand 1   whole e o y (4.32 units)   frame e o y (3.40 units)   core e o k (0.92 units)   words with an empty core 0.53
   hand 2   whole e o d (4.49 units)   frame e o y (3.41 units)   core e k d (1.08 units)   words with an empty core 0.50
   hand 3   whole e o y (4.49 units)   frame e o y (3.40 units)   core e k o (1.09 units)   words with an empty core 0.49
-  [27 s]
+  [29 s]
 
 ==============================================================================================================
 EXAMPLES: the pieces (units2) whose share in a line the page explains best (R2 page - null)
@@ -86,7 +86,7 @@ ADJACENT SAME WORD in a line, against the words shuffled inside their lines (200
   hand 1, rs_hook    pairs  8550  same word 0.0116 (99)  null 0.0113 [0.0096 0.0130]  ratio 1.03  z +0.3  share of shuffles <= observed 0.640
   hand 2, rs_hook    pairs  8852  same word 0.0110 (97)  null 0.0124 [0.0105 0.0141]  ratio 0.88  z -1.5  share of shuffles <= observed 0.100
   hand 3, rs_hook    pairs  8976  same word 0.0091 (82)  null 0.0080 [0.0066 0.0095]  ratio 1.15  z +1.5  share of shuffles <= observed 0.950
-  [47 s]
+  [49 s]
 
 ==============================================================================================================
 LATIN: 25 texts, plant share 0.5
@@ -94,16 +94,16 @@ LATIN: 25 texts, plant share 0.5
   split units2: median [min max] over the texts
   candidate                      whole                 start                   end                 frame                  core             rnd frame              rnd core             frame exc              core exc
   0 base          0.018 [-0.007 0.054]  0.012 [-0.008 0.038]  0.015 [-0.002 0.034]  0.013 [-0.006 0.040]   0.019 [0.001 0.053]  0.009 [-0.011 0.028]  0.017 [-0.001 0.038]  0.005 [-0.005 0.027]  0.006 [-0.016 0.018]
-  frame plant      0.157 [0.100 0.210]   0.294 [0.187 0.460]  0.016 [-0.002 0.035]   0.232 [0.159 0.301]  0.019 [-0.006 0.041]   0.088 [0.056 0.127]   0.077 [0.040 0.108]   0.147 [0.068 0.205]-0.053 [-0.101 -0.024]
-  core plant       0.150 [0.075 0.204]  0.012 [-0.008 0.039]  0.015 [-0.002 0.035]  0.013 [-0.007 0.041]   0.245 [0.138 0.323]   0.087 [0.039 0.110]   0.074 [0.044 0.102]-0.071 [-0.109 -0.034]   0.167 [0.064 0.239]
+  frame plant      0.147 [0.087 0.209]   0.321 [0.119 0.446]  0.016 [-0.002 0.035]   0.214 [0.151 0.284]  0.019 [-0.006 0.041]   0.082 [0.053 0.126]   0.073 [0.038 0.093]   0.134 [0.082 0.204]-0.048 [-0.093 -0.024]
+  core plant       0.146 [0.053 0.203]  0.012 [-0.008 0.039]  0.015 [-0.002 0.035]  0.013 [-0.007 0.041]   0.251 [0.112 0.347]   0.083 [0.032 0.120]   0.072 [0.036 0.100]-0.068 [-0.112 -0.027]   0.177 [0.076 0.257]
   e book words    0.001 [-0.008 0.011]  0.003 [-0.008 0.010] -0.002 [-0.008 0.010] -0.001 [-0.010 0.013] -0.002 [-0.010 0.011]  0.001 [-0.008 0.007] -0.001 [-0.004 0.010] -0.000 [-0.008 0.013] -0.001 [-0.006 0.010]
   e page words     0.132 [0.108 0.163]   0.128 [0.073 0.160]   0.114 [0.089 0.139]   0.105 [0.079 0.135]   0.083 [0.060 0.092]   0.103 [0.087 0.138]   0.058 [0.036 0.073]  0.005 [-0.021 0.019]   0.025 [0.011 0.035]
 
   split units1: median [min max] over the texts
   candidate                      whole                 start                   end                 frame                  core             rnd frame              rnd core             frame exc              core exc
   0 base          0.018 [-0.008 0.054]  0.008 [-0.006 0.032]  0.018 [-0.004 0.047]  0.017 [-0.001 0.043]   0.017 [0.003 0.055]  0.006 [-0.007 0.021]  0.015 [-0.003 0.031]  0.010 [-0.005 0.031]  0.002 [-0.009 0.034]
-  frame plant      0.157 [0.099 0.209]   0.435 [0.255 0.615]  0.018 [-0.005 0.047]   0.290 [0.183 0.375]   0.016 [0.001 0.053]   0.042 [0.029 0.058]   0.109 [0.074 0.158]   0.244 [0.126 0.340]-0.092 [-0.149 -0.064]
-  core plant       0.150 [0.077 0.205]  0.008 [-0.005 0.032]  0.017 [-0.004 0.048]  0.017 [-0.001 0.044]   0.177 [0.096 0.210]   0.038 [0.012 0.054]   0.110 [0.076 0.152] -0.018 [-0.053 0.005]  0.062 [-0.014 0.088]
+  frame plant      0.148 [0.086 0.209]   0.438 [0.203 0.563]  0.018 [-0.005 0.047]   0.279 [0.172 0.374]   0.016 [0.001 0.053]   0.041 [0.022 0.073]   0.109 [0.064 0.138]   0.236 [0.138 0.328]-0.086 [-0.129 -0.046]
+  core plant       0.146 [0.055 0.203]  0.008 [-0.005 0.032]  0.017 [-0.004 0.048]  0.017 [-0.001 0.044]   0.157 [0.104 0.237]   0.040 [0.014 0.055]   0.108 [0.072 0.151] -0.019 [-0.056 0.002]  0.052 [-0.017 0.129]
   e book words    0.001 [-0.007 0.010]  0.000 [-0.009 0.007] -0.004 [-0.011 0.008] -0.001 [-0.010 0.012]  0.001 [-0.009 0.008]  0.001 [-0.008 0.003]  0.000 [-0.005 0.011] -0.001 [-0.009 0.012]  0.000 [-0.008 0.007]
   e page words     0.131 [0.108 0.162]   0.130 [0.092 0.158]   0.090 [0.056 0.113]   0.136 [0.089 0.159]   0.127 [0.106 0.152]   0.072 [0.058 0.087]   0.084 [0.066 0.098]   0.065 [0.021 0.077]   0.040 [0.028 0.061]
 
@@ -125,15 +125,15 @@ LATIN: 25 texts, plant share 0.5
   candidate               F1        g1        g2        g3        g4 link wordlink inner    colour      seam       s-e       c-e  types M0  types M1  H tokens  H inside   fits
   e book words             Y         Y         Y         Y         Y        hi         Y        lo         Y         Y         Y         Y         Y         Y         Y   13/15
   e page words            hi         Y         Y         Y         Y        hi         Y         Y         Y        hi        hi        lo        lo        lo         Y   8/15
-  [320 s]
+  [346 s]
 
 ==============================================================================================================
 CHECKS AND VERDICT
-  K1 frame plant: frame excess +0.1473, core excess -0.0531  -> pass
-  K2 core plant: core excess +0.1672, frame excess -0.0712  -> pass
+  K1 frame plant: frame excess +0.1338, core excess -0.0477  -> pass
+  K2 core plant: core excess +0.1775, frame excess -0.0682  -> pass
   K3 Latin base: whole +0.0178, frame +0.0131, core +0.0190  -> pass
   K4 page null: the largest |colour| of any part of a shuffled hand 0.0142  -> FAIL
   units2: hand 1 frame +0.0595 core +0.0436  hand 2 frame -0.0067 core +0.0181  hand 3 frame -0.0154 core +0.0621  -> both  (checks failed: no verdict)
   units1: hand 1 frame +0.0375 core +0.0404  hand 2 frame +0.0726 core +0.0231  hand 3 frame +0.0274 core +0.0485  -> both  (checks failed: no verdict)
 
-[done in 320 s]
+[done in 346 s]
