@@ -884,11 +884,73 @@ RemoteFox 26. 10.: „máme nějakou možnost nějak odloupnout kus šifry, nebo
 
 RemoteFox 26. 10.: „první písmeno popisku diktuje nastavení kola, nebo část nastavení; popisek stojí standalone … u popisku musíš nastavit podle prvního písmena, jako kdyby to byl samostatný řádek“. Stroje vlny 1 (10 368, glyph stroje mimo maximum) s klíčem z prvního glyfu každého popisku čtou zbytek popisku zpět; nuly: první glyfy rozdané mezi popisky a přeházené kolo; plant latiny ve tvaru popisků; Timm. Vyhodnocení podlahovým merge (`geo_readback_floor --one-word-lines`, jedna registrace 371decbf).
 
-**Výsledek: ruka 1 uvnitř nul (slabé); planty rukou 1 a 4 prošly.** Ruka 1 (270 popisků): G kola 474 proti maximu nul 555 (excess −81), znaky 107 / 181; nad podlahou −131. Plant ruky 1 +1 241 (pravý stroj první ve své třídě, zpět 0,44), ruky 4 +2 870. Ruka 4 (669 popisků) se počítá. Pokud vyjde taky uvnitř nul, je prostor vlny 1 na popiscích vyloučený v rozsahu, který plant vidí, jako na f66r.
+**Výsledek: ruce 1 a 4 i mapa růžic uvnitř nul (slabé); planty rukou 1 a 4 prošly, na mapě kontrola neprošla.** Ruka 1 (270 popisků): G kola 474 proti maximu nul 555 (excess −81), znaky 107 / 181; nad podlahou −131. Ruka 4 (669 popisků): 1 195 proti 1 608 (−413), nad podlahou −463. Plant ruky 1 +1 241 (pravý stroj první ve své třídě, zpět 0,44), ruky 4 +2 870. Mapa růžic (fRos, 137 popisků, jeho čtení ze skenu `data/fRos_remotefox_readings.tsv`, jinde ZL): 238 proti 341 (−104), nad podlahou −154, přes všechny stroje −306; plant +711, ale jeho stroj o 1,3 bitu za dvojčetem `step one | block place`: kontrola padá na identitě vnořených strojů, 137 popisků stroj nerozliší. Popisky rukou 1 a 4 vlna 1 nepřečetla stejně jako f66r (I223); mapa je slabší svědectví.
 
-**Meze:** síla nedeklarovaná (slabé, ne ne); jedna oprava kontrol po pohledu (na jednoslovných řádcích krok po slově a osa `lone o` nepůsobí, dvojčata pravého stroje jsou jedna třída); Timm na popiscích −204, podlaha tedy 0. Ruka 2 vynechaná (pod rozlišením).
+**Meze:** síla nedeklarovaná (slabé, ne ne); jedna oprava kontrol po pohledu (na jednoslovných řádcích krok po slově a osa `lone o` nepůsobí, dvojčata pravého stroje jsou jedna třída); druhý pohled (mapa): řádek a blok se nesloučí, blok nese místo zobáčku přes popisky bloku, je to osa. Timm na popiscích −204 / −332 / −28, podlaha tedy 0. Ruka 2 vynechaná (pod rozlišením).
 
-**Soubory:** `scripts/label_readback.py`, `scripts/geo_readback_floor.py`, `data/label_readback_floor_run.txt`.
+**Soubory:** `scripts/label_readback.py`, `scripts/geo_readback_floor.py`, `data/label_readback_floor_run.txt`, `data/label_readback_fRos_floor_run.txt`, `data/label_readback_fRos_run.txt`.
+
+### Útok se známým textem na mapu růžic (I229)
+
+Mapa růžic jako kotva nastavení (RemoteFox 26. 10.), jeho čtení popisků ze skenu. Tři útoky: (1) jedno nastavení kola pro celou mapu (σ × krok × počátek abecedy × směr, 11 560 nastavení): kolik popisků napíše jako latinská slova, proti nulám mapa × náhodná latinská slova a popisky jiných stránek; tři stroje (tolerance 1, tolerance 0, přísný: znak, který řada má, jen jako svůj prvek řady); `ddss{sh}x` (fRos.14) jako projekce, ručičky ciferníku jako nastavení (post hoc); (2) obrácené hledání cesty `ytedar` → `ddss{sh}x` → `daldas` s volnými prvky a latinským bigramem; (3) `ddss{sh}x` jako římské číslo pod přísným strojem a mapa přečtená pod těmi nastaveními pro oči.
+
+**Výsledek: uvnitř nul; teorii netestuje.** Mapa 61 popisků proti maximu nul 62 / 68 (excess −7), s prvním znakem jako klíčem 48 proti 56 / 59 (−11); tolerance 0 −5 / −1, přísný stroj −3 / 0. `ddss{sh}x` jde napsat při 340 z 340 (σ, krok) jako každý šestijednotkový popisek; ručičky ciferníku nic nezvednou (nejlépe 56 proti nulám 63). Obrácené hledání excess −7,4 / −12,2 / −7,4, celá cesta −12,6 (z 0,77 / −0,44 / 0,86 / 0,56). Římské číslo při 2 z 340 nastavení (`ccsssu`, `ccccsu`), u šestijednotkových popisků jiných stránek 0 až 330; mapa pod nimi je kaše. Všechny tři stroje jsou záměna jednoho znaku přiloženým kolem (najdi znak, přiřaď písmeno, opiš) bez kroku přes jiný prstenec: podmínka `program_jiny_prstenec` (RemoteFox 26. 10. večer) je vyškrtává, takže „nic“ postup nezkouší.
+
+**Zastaveno:** substituce tříd řady po kroku kola (`rosette_subst_after_wheel`, větev bez sloučení) po kouřovém běhu: 597 ze 713 kusů dlouhých popisků (84 %) je znak řady a přísný stroj čte vlastní místo znaku, tedy opět záměna bez kroku přes jiný prstenec.
+
+**Meze:** síla nedeklarovaná; po prvním běhu přidané přísnější stroje (registrovaný napíše 4+ popisky při každém nastavení, pod ním test sílu nemá); kolo rozseká 142 ze 160 popisků.
+
+**Soubory:** `scripts/rosette_known_text.py`, `scripts/rosette_path_reverse.py`, `scripts/rosette_roman_read.py`, `data/rosette_known_text_run.txt`, `data/rosette_path_reverse_free_run.txt`, `data/rosette_roman_read_run.txt`.
+
+### Interpret `wheel_vm` se známou odpovědí (I230)
+
+Kolo jako bytecode pro interpret v C (`wheel_vm`, prostor os podle RemoteFoxe: fáze A bez kroku, B krok o písmeno nebo slovo, C zarovnání). Test: Pater noster a Jan 1 zašifrované vylosovaným programem každé fáze ve tvaru f66r, hledání zpět přes omezený prostor (120 / 80 / 80 programů × 17 počátků abecedy); pořadí podle přebytku nad náhodnými slovy stránky; nuly přeházené kolo a náhodná slova.
+
+**Výsledek: dvě vady opravené, přeměření slabé.** (1) Přetečení hlavičky: blok stránky přepisoval registry prstenců 2 a 3; po opravě čte fáze A při vylosovaném nastavení zpět 0,70 písmen místo 0,37. (2) Díry prstence 4: prstenec 4 nemá znak pro místa 10 a 17 řady (`169v`, `172`); šifrování tam tiše psalo kus předchozího písmene, čtení to zakazovalo, takže plant fáze C byl z 20 % vadný a jeho „selhání“ byla vada plantu. Interpret takové písmeno teď odmítne a `find` na prstenci je ven (žádný prstenec nemá všech 17 znaků řady, I236): 132 192 z 347 004 živých programů patra 1 (38,1 %). Přeměření s platnými planty na jednom losu: pravý program podle přebytku A 3., B 7., C 4.; čte zpět 0,44 / 0,30 / 0,11 (náhoda 0,07 / 0,05 / 0,10); počátek abecedy A a B správně, C ne. Nuly prošly (přeházené kolo: pravý program 5. až 7., náhodná slova 9. až 35.).
+
+**Meze:** jeden los na fázi, síla nedeklarovaná; nahoře jsou dvojčata o osu vedle s volnějším čtením. Písařské chyby (`wheel_vm_known_scribe`) změřené jen na staré fázi C se vstupem z prstence 4, bez verdiktu. Přeměření na víc losech běží.
+
+**Soubory:** `scripts/wheel_vm.py`, `scripts/wheel_vm_known.py`, `scripts/wheel_vm_known_scribe.py`, `data/wheel_vm_known_run.txt`, `data/wheel_vm_known_scribe_run.txt`, `data/wheel_vm_known_overlap_run.txt`.
+
+### Zobáčky prstence 1 jako výstupní sekce knihy (I231)
+
+RemoteFox 26. 10.: zobáčky možná oddělují výstupní sekce, proto v lázních leze tak nezvykle moc `qo`. Tři `v` prstence 1 na 308,25°, 332,35° a 195,5° dělí kolo na úseky U1 (`v saly soeos`), U2 (`vs ar okees … karody`) a U3 (`v r okeey daram qokar okal okal d o l shkeal dydas o k sher saiin`). Pro sekci knihy a úsek: podíl slov složených z 1 až 2 kusů úseku minus podíl ostatních sekcí na tomtéž oblouku; nuly oblouk téže šířky posunutý po kole a slova rozdaná mezi sekce; plant herbář B s 15 % slov z kusů U3. Dvě podoby: kusy (běh aspoň 3 jednotek položky) a celé položky.
+
+**Výsledek: nerozhodnuto, kontrola neprošla v žádné podobě.** Kusy: plant z 1,95 (rank 2), lázně U3 z 1,41, recepty U3 z 1,51. Celé položky: plant z 2,63, první ze 73 posunů (práh z 3); recepty U3 z 2,24 (rank 1), lázně U3 z 0,94. Vedle: slova `qo-` lázní (bez `q`) z celých položek U3 0,21 proti 0,12 ± 0,04 posunů, první ze 73 (z +2,06); ostatní slova lázní z +0,85. Sedí na RemoteFoxovo „`qo` z U3“, pod neprošlou kontrolou to ale nic neváží.
+
+**Meze:** tři pohledy a změna míry po každém (`changes` ve výpisu); test nemá sílu pod ~25 % slov sekce; oblouky stejné šířky nabízejí různě moc (sd podílu 0,09 až 0,11).
+
+**Soubory:** `scripts/beak_window_words.py` (`--pieces whole`), `data/beak_window_words_run.txt`, `data/beak_window_items_run.txt`, pohledy `data/beak_window_words_look1_run.txt`, `data/beak_window_words_look2_run.txt`.
+
+### `q` jako přechod do další čtvrtiny řady (I232)
+
+Hypotéza controllera 26. 10.: jediné `q` kola (`qokar`, prstenec 1) stojí na začátku čtvrté čtvrtiny řady, hned za `172`; píše se `q`, když zobáček přejde do další čtvrtiny? Tři ruční odečty: (a) po `qo` jdou jednotky po řadě dopředu (1 až 8 míst) víc než po `o`; (b) vzdálenosti mezi začátky `q`-slov v řádku leží na jedné fázi mod 17 (Rayleighovo R); (c) `qo-` po konci čtvrtiny: po `-y` (místo 15) a `-e` (místo 16). Nuly: jednotky rozdané uvnitř slova, slova rozdaná uvnitř řádku; plant pro (b): `q` před slovem, kde počet písmen překročí násobek 17.
+
+**Výsledek: nepodpořeno.** (a) po `qo` jdou jednotky dopředu méně než po `o`: z −1,6 / −6,5 / −7,7 (síla 1,00, „ne“). (b) v písmenech perioda 17 není: z 1,4 / 0,6 / 0,5 (ruce 2 a 3 „ne“ při síle 0,98 a 0,99); plant R 0,64, z 32,4. (c) `qo-` po `-y` 1,59 / 1,68 / 1,78× (z 11,6 / 28,8 / 24,8), po `-e` 0,72 / 0,50 / 0,46× na 32 / 21 / 25 párech: vazba je hláska `y` (D4), ne konec čtvrtiny.
+
+**Meze:** v jednotkách místo písmen je R u rukou 2 a 3 nad nulou (z 4,7 / 4,2), nevyložené; `-e` na konci slova je vzácné, síla (c) pro `-e` 0.
+
+**Soubory:** `scripts/q_quarter_sign.py`, `data/q_quarter_sign_run.txt`.
+
+### Začátky slov z prstence 1 a zobáčky jako teleporty (I233)
+
+RemoteFox 26. 10. (přes controllera): začátek slova (první půlka) jde vždy z prstence 1, zbytek odjinud; vysvětlilo by to `qo`, hustotu `ok` a tři `qo-` za sebou na f76r.3. Dál: zobáčky jako teleporty (vlezeš do zobáčku, vylezeš u zobáčku u `qo`, nebo vezmeš `ok` z `okeey`, `da` z `daram`). Tři míry: (1) podíl slov, jejichž první dvě jednotky jsou začátkem položky prstence 1, minus prstence 3 a 4 (nula: začátky položek rozdané mezi prstence); (2) bity na slovo, když ukazatel dopadá rovnoměrně na položku prstence 1 / 3 / 4 / úseku; (3) okna za třemi zobáčky (3 položky, 30° přes prstence 1, 3, 4) proti náhodným oknům. `q` jako značka i jako kus.
+
+**Výsledek: slabé, spíš proti.** (1) prstenec 1 proti 3+4 −0,06 / −0,05 / −0,10 (z −1,8 / −1,3 / −2,0, `q` jako značka). (2) prstenec 3 je stejně dobrý jako 1: ruka 1 −7,67 proti −7,74 bitu na slovo, ruka 2 −7,41 / −7,28, ruka 3 −7,46 / −7,43. (3) okna za zobáčky z −0,24 až +1,51 proti náhodným oknům. Kontrola neprošla: plant (30 % slov se začátkem položky prstence 1) z 1,21 a 1,37, práh 3.
+
+**Meze:** statistika přes ruku, ne čtení zpět; bez prošlé kontroly „ne“ není „ne“. Neruší podmínku `q_jen_z_qokar` (ta se týká jen `q`-slov).
+
+**Soubory:** `scripts/word_start_ring.py`, `scripts/word_start_likelihood.py`, `scripts/word_start_beaks.py`, `data/word_start_ring_run.txt`, `data/word_start_likelihood_run.txt`, `data/word_start_beaks_run.txt`.
+
+### Vazba konce `y` a začátku `qo` po stránkách (I234)
+
+RemoteFox 26. 10.: vazba `-y` → `qo-` říká něco o konfiguraci; v nakreslené poloze kola stojí pod `qokar` (prstenec 1) na tomtéž paprsku `sheky` prstence 4, takže `-y` → `qo` je krok z prstence 4 na prstenec 1. Je-li vazba stopa natočení prstence 4 proti 1, mění se se stránkou (konfigurace kola). Míra: vážený rozptyl poměru P(`qo-` | `-y`) / P(`qo-`) po stránkách ruky; nula binomické vzorkování při stejné vazbě všude; plant ruka 2 se slovy každé druhé stránky rozdanými (vazba tam zmizí).
+
+**Výsledek: slabé; vazba je po stránkách stejná v mezích vzorkování, kontrola ale neprošla.** Poměr ruky 1,58 / 1,68 / 1,78×; rozptyl stránek z −2,2 / −0,46 / −0,28 (105 / 46 / 31 stránek, 2 666 / 4 732 / 4 293 párů na `-y`); po rozdání slov uvnitř stránek poměr 1,06 / 1,00 / 1,01. Plant z 0,98 (práh 3): test nevidí ani vazbu vypnutou na polovině stránek.
+
+**Meze:** síla 0 až 0,01; f66r má na slovo málo párů.
+
+**Soubory:** `scripts/qo_after_y_pages.py`, `data/qo_after_y_pages_run.txt`.
 
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
