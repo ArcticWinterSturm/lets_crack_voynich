@@ -154,20 +154,21 @@ RULE = control.Rule(
     checks=(
         control.Check("plants above the dealt wheels", ("plant", "plant2"), "excess > 0", "every"),
         control.Check("plant's key first", ("plant", "plant2"), "key first >= 1", "every"),
+        control.Check("plant's machine within 1 bit of the best", ("plant", "plant2"), "true gap <= 1", "every"),
         control.Check("plants read back above chance", ("plant", "plant2"), "read back >= 0.15", "every"),
         control.Check("timm not found", "timm", "excess <= 0", "every"),
     ),
     power=None,
-    show=("G", "excess", "rank", "key first", "true rank", "read back", "read"),
+    show=("G", "excess", "rank", "key first", "true gap", "true rank", "read back", "read"),
     prediction=(
         "plant (letter unit, no step, the manuscript's shape) and plant2 (verbose, autokey), F 0.1, 4 % slips: their\n"
         "  key first by the excess over 10 dealt wheels, G above them, read back 0.2-0.5 of the letters (the machines are\n"
         "  lossy: one output stands for 1.1-2.6 letters at one beak position, more within the tolerance);\n"
         "plantF5 (as plant, F 0.5, read with F 0.1; no check, where resolution ends): its machine not first;\n"
         "timm: G inside the nulls of at least one family;\n"
-        "the letter unit with a step per letter is just resolvable on f66r at F 0.1 (probe: own key first, margins\n"
-        "  0.6-3.7 bits; a quarter third) and below resolution at F 0.5 (17th / 36th for one place / running key): at\n"
-        "  high F nothing above the nulls says nothing about those machines, they stay open ('undecided');\n"
+        "the letter unit with a step per letter at F 0.1: one place and the running key resolvable; the autokey by\n"
+        "  the letter on the edge (margin 0.6 bits among 48 keys): 'undecided', not 'no'; a quarter third; at F 0.5\n"
+        "  below resolution (17th / 36th for one place / running key): nothing above the nulls says nothing there;\n"
         "f66r: A23 (26 Oct): in the book the sign before a line pulls only the 2nd word (weakly the 3rd), so a\n"
         "  setting for the whole line has no support in the book; on f66r it is open (below the measure). Fable\n"
         "  13:02: the signs null will not tell f66r apart (few values, the column repeats): a limit of the page.\n"
@@ -183,7 +184,11 @@ RULE = control.Rule(
         "  (one place: margin 3.7 bits; running key: 1.5; autokey by the letter: 0.6) and with no step (5.1),\n"
         "  third with one quarter; F 0.5: first with no step, 2nd / 3rd with quarter / autokey, 17th and 36th\n"
         "  with one place / running key. Glyph pieces read back at chance even clean (2.5 letters an output at one\n"
-        "  position, ~3x more within the tolerance). Plants were 36.6 units a word before the manuscript's shape."
+        "  position, ~3x more within the tolerance). Plants were 36.6 units a word before the manuscript's shape.\n"
+        "change after a look (smoke test, plant2, real wheel + 2 dealt wheels): the statistic is the excess in bits\n"
+        "  over the mean of the draws, not z (the plant's machine was 1898th by z, 3rd by excess); the plant check\n"
+        "  is: the best machine has the plant's key AND the plant's machine is within 1 bit of the best (machines\n"
+        "  that read one-letter words alike score alike); true gap = best excess - the plant machine's excess."
     ),
 )
 
@@ -220,6 +225,8 @@ def check(args: argparse.Namespace) -> None:
             found[family] = [reader.search(*null_draw(family, text, world.real, k), f"{name} {family} {k}") for k in range(1, draws + 1)]
         data = (found, text, truth, reader)
         row = run_box.manuscript(name, data) if name == "manuscript" else run_box.candidate(name, name, data)
+        if truth is not None:
+            row.values["true gap"] = true_gap(found, truth)
         print(f"\n{name}" + (f" (true machine: {truth.machine.describe()})" if truth else "") + ": " + ", ".join(f"{k} {fmt(v)}" for k, v in row.values.items()))
         print(top_table(found, text, truth, reader), flush=True)
         print(languages_report(found), flush=True)
@@ -277,6 +284,8 @@ def merge(args: argparse.Namespace) -> None:
         found = {"real": searches["real"]} | {family: [searches[key] for key in sorted(searches, key=lambda k: int(k.partition(":")[2] or 0)) if key.startswith(family + ":")] for family, _ in NULL_PLAN[name]}
         data = (found, text, truth, reader)
         row = run_box.manuscript(name, data) if name == "manuscript" else run_box.candidate(name, name, data)
+        if truth is not None:
+            row.values["true gap"] = true_gap(found, truth)
         print(f"\n{name}: " + ", ".join(f"{k} {fmt(v)}" for k, v in row.values.items()))
         print(top_table(found, text, truth, reader), flush=True)
         print(languages_report(found), flush=True)
@@ -284,6 +293,12 @@ def merge(args: argparse.Namespace) -> None:
             print(sieve_report(found, text, world), flush=True)
             print(reading_report(found, text, reader, name), flush=True)
     print(run_box.report())
+
+
+def true_gap(found: dict, truth: Truth) -> float:
+    """The plant check beside measure() (whose source label_readback registers): best excess - the plant machine's, bits."""
+    wheel = excesses(found["real"].scores, np.array([r.scores for r in found["wheel"]]))
+    return float(wheel.max() - wheel[MACHINES.index(truth.machine)])
 
 
 def save(path: Path, record: dict, push: bool) -> None:
