@@ -60,6 +60,7 @@ from dataclasses import dataclass
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
+from box import report  # noqa: E402
 import lamac_sito  # noqa: E402
 import lamac_kolo as kolo  # noqa: E402
 import wheel_programs as wp  # noqa: E402
@@ -295,13 +296,6 @@ def decision_of(records: dict[str, dict]) -> dict:
     }
 
 
-def minutes_left(steps_done: int, steps_total: int, seconds: float) -> str:
-    """Minutes left at the annealing rate of this run, `?` before the first steps."""
-    if not steps_done:
-        return "?"
-    return f"{(steps_total - steps_done) * seconds / steps_done / 60:.0f}"
-
-
 def lanes_of(x: int, lanes: int) -> np.ndarray:
     return np.frombuffer(x.to_bytes(lanes * 8, "little"), dtype=np.uint64)
 
@@ -358,8 +352,6 @@ class Shard:
         self.label = f"c{args.cuts.replace('+', '-')} {args.bench} {self.list} s{args.seed}"
         self.started_at = time.strftime("%Y-%m-%dT%H:%M:%S")
         self.run_started = time.time()
-        self.anneal_seconds = 0.0
-        self.anneal_steps = 0
         self.prepare_seconds = None
         self.records: list[dict] = []
         if args.checkpoint:
@@ -367,7 +359,7 @@ class Shard:
             lamac.yield_to_holder(args.checkpoint, self.started_at)
             if args.checkpoint.exists():
                 self.records = [r for r in json.loads(args.checkpoint.read_text()).get("records", []) if r.get("v") == RECORD_VERSION]
-        self.step_started = time.time()
+        self.progress = report.Progress(report.job_name(args.checkpoint), total=self.steps * len(TEXTS), part="solver", unit="moves", done=self.steps * len(self.records), status_dir=args.status_dir)
 
     def has(self, name: str) -> bool:
         return any(r["text"] == name for r in self.records)
@@ -403,29 +395,19 @@ class Shard:
 
     def add(self, record: dict) -> None:
         self.records.append(record)
-        self.anneal_seconds += record["seconds"]
-        self.anneal_steps += self.steps
         self.save(False)
 
     def tick(self, k: int, name: str, step: int) -> None:
         """Every TICK_EVERY annealing steps: a stop request ends the shard, the status goes out (throttled)."""
         check_stop()
-        if step == 0:
-            self.step_started = time.time()
-        done = self.anneal_steps + step
-        seconds = self.anneal_seconds + time.time() - self.step_started
-        total = self.steps * len(TEXTS)
-        self.status(k + 1, name, 100 * done / total, minutes_left(done, total, seconds), done / max(1e-9, seconds))
+        self.progress.put(name, done=self.steps * len(self.records) + step, step=(k + 1, len(TEXTS)), detail=self.detail())
 
-    def status(self, k: int, phase: str, pct: float = 0.0, left: str = "?", speed: float = 0.0, force: bool = False) -> None:
-        """The head line the overview parses (lamac_view.PROGRESS), the shard in words, what it means so far."""
-        if not self.args.checkpoint:
-            return
-        now = time.time()
-        stem = self.args.checkpoint.stem
-        head = f"{stem} @{lamac.machine_name()}  solver {k}/{len(TEXTS)} {phase}  {pct:.0f}%  {speed:,.2f} tahů/s  zbývá {left}{'' if left == '?' else ' min'}  běží {(now - self.run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
-        words = f"solver {self.args.rung} · {self.label} · {pct:.0f} % · zbývá {left if left == '?' else left + 'm'}"
-        lamac.put_status(stem, f"{head}\n{words}\nco to znamená: {self.meaning()}\n", self.args.status_dir, force=force)
+    def status(self, k: int, phase: str) -> None:
+        self.progress.put(phase, step=(k, len(TEXTS)), detail=self.detail())
+
+    def detail(self) -> str:
+        """Under the head of the status (box.report): the shard in words, what it means so far."""
+        return f"solver {self.args.rung} · {self.label}\nco to znamená: {self.meaning()}"
 
     def meaning(self) -> str:
         done = {r["text"]: r for r in self.records}
@@ -444,7 +426,7 @@ class Shard:
         print("\nDecision rule (fixed before the run): the manuscript's annealed table is SEPARATED when it differs from BOTH nulls in the same direction, by >= 2x in the share of lines with >= 1 reading (the larger share covering >= 20 lines) or by >= 2x in the median (both > 0).", flush=True)
         print(f"DECISION {self.args.rung} {self.label}: {decision['text']}; plant control {'HOLDS' if done['plant'].get('plant_holds') else 'FAILS'}", flush=True)
         self.save(True, decision)
-        self.status(len(TEXTS), "done", 100.0, "0", force=True)
+        self.progress.finish(detail=self.detail())
         print(f"runtime {time.time() - self.run_started:.0f} s, peak memory {peak_mb()} MB", flush=True)
 
     def save(self, finished: bool, decision: dict | None = None) -> None:

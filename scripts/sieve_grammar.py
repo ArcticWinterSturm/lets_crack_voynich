@@ -153,6 +153,7 @@ from multiprocessing import Pool
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import corpus  # noqa: E402
 import metrics  # noqa: E402
+from box import report  # noqa: E402
 import lamac_kolo as kolo  # noqa: E402
 import wheel_programs as wp  # noqa: E402
 import sieve_targets as st  # noqa: E402
@@ -1551,25 +1552,15 @@ def marker_pilot(workers: int, part: tuple[int, int] = (0, 1)) -> None:
     print(f"  left out: {len(skipped)} constant-marker combinations (state word markers under none / page / line; check3marker); part {part[0]}/{part[1]}: {len(jobs)} jobs")
     t0 = time.time()
     results = []
-    name = f"pilotmarker_p{part[0]}of{part[1]}"
+    progress = report.Progress(f"pilotmarker_p{part[0]}of{part[1]}", total=len(jobs), part="machines", unit="machines")
     with Pool(workers) as pool:
-        for i, r in enumerate(pool.imap_unordered(marker_pilot_job, jobs, chunksize=2)):
+        for r in pool.imap_unordered(marker_pilot_job, jobs, chunksize=2):
             results.append(r)
-            put_progress(name, i + 1, len(jobs), t0)
-    put_progress(name, len(jobs), len(jobs), t0, force=True)
+            progress.advance(1, "marker pilot")
+    progress.finish()
     print("MARKER_RESULTS " + compact_marker_results(results, base))
     if part[1] == 1:
         report_marker_pilot(results, len(base), time.time() - t0, workers)
-
-
-def put_progress(name: str, done: int, total: int, t0: float, force: bool = False) -> None:
-    """The job's status in the form lamac_view.PROGRESS reads."""
-    import lamac
-
-    elapsed = time.time() - t0
-    left = f"{(total - done) * elapsed / done / 60:.0f} min" if done else "?"
-    head = f"{name} @{lamac.machine_name()}  machines {done}/{total} marker pilot  {100 * done / max(1, total):.0f}%  left {left}  running {elapsed / 60:.0f} min  {time.strftime('%H:%M:%S')}"
-    lamac.put_status(name, head + "\n", Path("lamac_status"), force=force)
 
 
 MARKER_LINE_LIMIT = 30_000

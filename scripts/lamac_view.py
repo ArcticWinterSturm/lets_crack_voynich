@@ -36,7 +36,8 @@ if TYPE_CHECKING:
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-PROGRESS = re.compile(r"@\S+  (\S+) (\d+)/(\d+) (.+?)  (\d+)%  ([\d,.]+) (?:tahů|conf|programs)/s  (?:zbývá|left) (\?|\d+)(?: min)?  (?:běží|running) (\d+) min  (\d\d:\d\d):\d\d")
+# The rate is optional: geo_readback.Progress (locked, wave 1) writes `NN%  … left`, sieve_survivor_read none at all.
+PROGRESS = re.compile(r"@\S+  (\S+) (\d+)/(\d+) (.+?)  (\d+)%  (?:([\d,.]+) \S+/s  |… )?(?:zbývá|left) (\?|\d+)(?: min)?  (?:běží|running) (\d+) min  (\d\d:\d\d):\d\d")
 GAUGE = re.compile(r"dno ([\d.]+) ├.*?┤ ([\d.]+) náhodný klíč\s+teď ([\d.]+)\s+nejlepší ([\d.]+)")
 GOAL = re.compile(r"cíl ≤ ([\d.]+)")
 BAR = 28
@@ -450,7 +451,7 @@ def read_progress(row: Row, status_text: str) -> None:
         row.phase_k, row.phase_n = int(k), int(n)
         row.phase_text = f"{part} {k}/{n} · {label}"
         row.pct = float(pct_)
-        row.speed = float(speed.replace(",", ""))
+        row.speed = None if speed is None else float(speed.replace(",", ""))
         row.left = None if left == "?" else float(left)
         row.elapsed = float(elapsed)
         row.stamp = stamp

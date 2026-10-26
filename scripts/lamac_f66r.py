@@ -34,6 +34,7 @@ from collections import Counter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
+from box import report  # noqa: E402
 import lamac_sito  # noqa: E402
 import lamac_kolo as kolo  # noqa: E402
 import wheel_programs as wp  # noqa: E402
@@ -208,30 +209,22 @@ class Shard:
         self.all = units(args)
         self.todo = [u for u in self.all if (u[0], u[1]) not in done]
         self.finished = not self.todo
-        self.unit_started = time.time()
+        self.progress = report.Progress(report.job_name(args.checkpoint), total=len(self.all), part="f66r", unit="texts", done=len(self.records), status_dir=args.status_dir)
 
     def add(self, rec: dict) -> None:
         self.records.append(rec)
         print(f"   {rec['mode']:<7} {rec['label']:<32} {rec['configs']:>6} configs {rec['programs']:>5} programs {rec['rules']:>4} rules  ({rec['seconds']:.0f} s)", flush=True)
-        self.unit_started = time.time()
         self.save(False)
 
     def tick(self, label: str, mode: str, fraction: float) -> None:
-        done = len(self.records) + min(fraction, 1.0)
-        elapsed = sum(r["seconds"] for r in self.records) + time.time() - self.unit_started
-        pct = 100 * done / len(self.all)
-        left = f"{elapsed / done * (len(self.all) - done) / 60:.0f}" if done > 0.05 else "?"
-        self.status(f"{mode} {label}", pct, left, done * 1000 / max(elapsed, 1e-9))
+        self.progress.put(f"{mode} {label}", done=len(self.records) + min(fraction, 1.0), step=(len(self.records), len(self.all)), detail=self.detail())
 
-    def status(self, phase: str, pct: float = 0.0, left: str = "?", speed: float = 0.0, force: bool = False) -> None:
-        """The head line the overview parses (lamac_view.PROGRESS), the shard in words, what it means so far."""
-        if not self.args.checkpoint:
-            return
-        stem = self.args.checkpoint.stem
-        k = len(self.records)
-        head = f"{stem} @{lamac.machine_name()}  f66r {k}/{len(self.all)} {phase}  {pct:.0f}%  {speed:,.2f} tahů/s  zbývá {left}{'' if left == '?' else ' min'}  běží {(time.time() - self.run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
-        words = f"f66r rosetta · {self.label} · {pct:.0f} % · zbývá {left if left == '?' else left + 'm'}"
-        lamac.put_status(stem, f"{head}\n{words}\nco to znamená: {self.meaning()}\n", self.args.status_dir, force=force)
+    def status(self, phase: str) -> None:
+        self.progress.put(phase, step=(len(self.records), len(self.all)), detail=self.detail())
+
+    def detail(self) -> str:
+        """Under the head of the status (box.report): the shard in words, what it means so far."""
+        return f"f66r rosetta · {self.label}\nco to znamená: {self.meaning()}"
 
     def meaning(self) -> str:
         book = sum(r["configs"] for r in self.records if r["label"].startswith("manuscript"))
@@ -254,7 +247,7 @@ class Shard:
         nulls = [r for r in self.records if not r["label"].startswith("manuscript")]
         print(f"SUMMARY {self.label}: manuscript {sum(r['configs'] for r in book)} configs over {len(book)} texts; nulls {sum(r['configs'] for r in nulls)} over {len(nulls)} texts", flush=True)
         self.save(True)
-        self.status("done", 100.0, "0", force=True)
+        self.progress.finish(detail=self.detail())
         print(f"runtime {time.time() - self.run_started:.0f} s", flush=True)
 
     def save(self, finished: bool) -> None:

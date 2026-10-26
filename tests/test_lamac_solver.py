@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 os.environ.setdefault("VOYNICH_OFFLINE", "1")
 
+import lamac_view  # noqa: E402
 import lamac_queue as queue  # noqa: E402
 
 LINE = "solver: --cuts 23 --bench ete --programs wheel_programs_list.jsonl --rung 3a --seed 0"
@@ -125,7 +126,8 @@ def test_tiny_run_writes_a_finished_checkpoint_and_the_plant_holds(programs_file
         assert r["list"] == "tiny" and r["steps"] == 20
     assert "DECISION 3a" in done.stdout
     status = (tmp_path / f"{checkpoint.stem}.txt").read_text()
-    assert status.splitlines()[1].startswith("solver 3a · c23 ete tiny s0 · 100 %")
+    assert lamac_view.PROGRESS.search(status.splitlines()[0]).group(5) == "100"
+    assert status.splitlines()[1] == "solver 3a · c23 ete tiny s0"
 
 
 @pytest.mark.integration

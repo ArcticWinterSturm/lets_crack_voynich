@@ -98,6 +98,7 @@ from dataclasses import dataclass
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
+from box import report  # noqa: E402
 import metrics  # noqa: E402
 import lamac_kolo as kolo  # noqa: E402
 import wheel_programs as wp  # noqa: E402
@@ -148,7 +149,7 @@ def main() -> None:
         programs.append(parse_program(args.plant))
     print(f"programů v střípku {len(programs)}, řezy {args.cuts}, jazyk {args.lang}, slov {len(plain)}", flush=True)
     lamac.install_stop()
-    run_started, run_done = time.time(), 0
+    progress = report.Progress(report.job_name(args.checkpoint), total=len(programs), part="sito", unit="programs", done=len(done), status_dir=args.status_dir)
     for k, prog in enumerate(programs):
         if lamac.stop_requested():
             print("   zastaveno na požádání mezi programy, checkpoint uložen", flush=True)
@@ -156,8 +157,7 @@ def main() -> None:
         name = str(prog)
         if name in done:
             continue
-        if args.checkpoint:
-            write_status(args, k, len(programs), name, run_started, run_done, records)
+        progress.put(name, done=k, step=(k + 1, len(programs)), detail=status_detail(args, records))
         t = time.time()
         line = sieve(wheel, prog, cuts, plain, book, bounds, known, args, rng)
         line["program"] = name
@@ -168,16 +168,14 @@ def main() -> None:
         line["sh"] = args.sh
         line["seconds"] = round(time.time() - t, 1)
         records.append(line)
-        run_done += 1
         print(f"   {name:<60} koncovky ×{line['endings_ratio']:.2f} rámy ×{line['frames_ratio']:.2f} | " + describe(line) + f" | {line['seconds']} s", flush=True)
         if args.checkpoint:
             save(args.checkpoint, records, False, started_at)
     if args.plant:
         print(plant_verdict(records, args.plant), flush=True)
-        if args.checkpoint:
-            write_status(args, len(programs), len(programs), "hotovo", run_started, run_done, records)
     if args.checkpoint:
         save(args.checkpoint, records, True, started_at)
+    progress.finish(detail=status_detail(args, records))
 
 
 def parse_program(code: str) -> wp.Program:
@@ -609,13 +607,8 @@ def calibrate(ref: Reference, args, rng: random.Random) -> None:
         print(f"known program k2 below proj_below, cuts {cuts_name}: endings x{line['endings_ratio']:.2f}, frames x{line['frames_ratio']:.2f}, cover {line['cover']:.0%}, " + (f"measures in range {line['inside']}/{line['measures']} (null {line['null_inside']}), book words {line['known_share']:.1%} (null {line['null_known_share']:.1%})" if "inside" in line else "PUT OUT by the counts: the sieve is wrong"))
 
 
-def write_status(args, k: int, n: int, program: str, run_started: float, run_done: int, records: list[dict]) -> None:
-    """data/lamac_status/<job>.txt in the head form the overview reads: the program as the phase, programs per
-    second as the speed, minutes left from the programs done in this run; below, how the sieve goes so far."""
-    now = time.time()
-    speed = run_done / max(1e-9, now - run_started)
-    left = f"{(n - k) / speed / 60:.0f} min" if run_done else "?"
-    head = f"{args.checkpoint.stem} @{lamac.machine_name()}  sito {k + 1}/{n} {program}  {100 * k / max(1, n):.0f}%  {speed:,.2f} tahů/s  zbývá {left}  běží {(now - run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
+def status_detail(args, records: list[dict]) -> str:
+    """Under the head of the status (box.report): how the sieve goes so far."""
     measured = [r for r in records if "inside" in r]
     judged = [r for r in measured if r.get("gain") is not None]
     best = max(judged, key=ranking_key, default=None)
@@ -623,7 +616,7 @@ def write_status(args, k: int, n: int, program: str, run_started: float, run_don
     verdict = f"co to znamená: nejlepší zatím {best['program']}: zisk {best['gain']:+d} měr nad nulou, slov knihy {best['known_share']:.1%} proti nule {best['null_known_share']:.1%}" if best else "co to znamená: zatím nic k posouzení"
     if args.plant:
         verdict = "co to znamená: " + plant_verdict(records, args.plant)
-    lamac.put_status(args.checkpoint.stem, f"{head}\n{summary}\n{verdict}\n", args.status_dir, force=k + 1 >= n)
+    return f"{summary}\n{verdict}"
 
 
 def save(path: Path, records: list[dict], finished: bool, started_at: str) -> None:

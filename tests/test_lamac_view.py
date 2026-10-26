@@ -37,6 +37,28 @@ def test_read_progress_takes_the_english_status_of_the_brute_force():
     assert row.sieve_meaning == "nothing to judge yet"
 
 
+def test_read_progress_takes_the_head_of_geo_readback_without_a_rate():
+    """Verbatim from the store, 26 Oct 2026: geo_readback.Progress (and label_readback through it) writes `… left`."""
+    row = Row("geo_readback_f66r_manuscript_00")
+    lamac_view.read_progress(row, "geo_readback_f66r_manuscript_00 @rfoxstaging  part 257/432 manuscript signs:1  59%  … left 4 min  running 6 min  16:44:03\n")
+    assert (row.phase_k, row.phase_n, row.phase_text, row.pct, row.speed, row.left, row.elapsed, row.stamp) == (257, 432, "part 257/432 · manuscript signs:1", 59.0, None, 4.0, 6.0, "16:44")
+    row = Row("label_readback_1_plant_03")
+    lamac_view.read_progress(row, "label_readback_1_plant_03 @forpsi  part 432/432 done  100%  … left 0 min  running 13 min  16:44:08\n")
+    assert (row.phase_k, row.pct, row.left, row.elapsed) == (432, 100.0, 0.0, 13.0)
+
+
+def test_read_progress_takes_a_head_with_no_rate_at_all():
+    row = Row("survread_h1_0of4")
+    lamac_view.read_progress(row, "survread_h1_0of4 @vps  survivors 3/40 k2 below whole  8%  left 31 min  running 2 min  09:10:11\n")
+    assert (row.phase_k, row.phase_n, row.speed, row.left) == (3, 40, None, 31.0)
+
+
+def test_read_progress_takes_any_one_word_unit_of_the_rate():
+    row = Row("x")
+    lamac_view.read_progress(row, "x @vps  pages 2/9 f1r  22%  1,204.50 pages/s  left ?  running 0 min  09:10:11\n")
+    assert (row.speed, row.left) == (1204.5, None)
+
+
 def test_bar():
     assert lamac_view.bar(0, 4) == "░░░░"
     assert lamac_view.bar(50, 4) == "██░░"

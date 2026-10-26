@@ -17,25 +17,20 @@ Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/box_
 from __future__ import annotations
 
 import sys
-import time
-import lamac
 from pathlib import Path
 from collections.abc import Callable
 
-STATUS_DIR = Path("lamac_status")
-NAME = Path(__file__).stem
 RULER_AT = 202.3
-STARTED = time.time()
 
 
 def main() -> None:
     try:
+        from box import report
         from box import sources
         from box.sources import paths
         import box.wheel
         import box.control
     except ImportError as error:
-        put_progress(1, 1, "import failed", force=True)
         print(f"import box: FAILED {type(error).__name__}: {error} (the bundle on this machine has no scripts/box/?)")
         sys.exit(1)
 
@@ -52,15 +47,16 @@ def main() -> None:
         ("box.control", lambda: f"loaded from {Path(box.control.__file__).parent.name}/"),
     ]
 
+    progress = report.Progress(report.job_name(), total=len(checks), part="probe")
     failed = 0
     for step, (what, check) in enumerate(checks, 1):
-        put_progress(step - 1, len(checks), what)
+        progress.put(what, done=step - 1)
         try:
             print(f"{what}: ok, {check()}", flush=True)
         except Exception as error:  # noqa: BLE001 (every step reports, the probe goes on)
             failed += 1
             print(f"{what}: FAILED {type(error).__name__}: {str(error)[:300]}", flush=True)
-    put_progress(len(checks), len(checks), "done", force=True)
+    progress.finish()
 
     print(f"{len(checks) - failed} of {len(checks)} steps ok")
     if failed:
@@ -82,12 +78,6 @@ def describe_glyphs(sources) -> str:
     found = sources.wheel.glyph_rings()
     items = [item for ring in found.values() for item in ring]
     return f"{len(items)} items with angles from {items[0].source.describe()}"
-
-
-def put_progress(step: int, steps: int, what: str, force: bool = False) -> None:
-    elapsed = time.time() - STARTED
-    head = f"{NAME} @{lamac.machine_name()}  probe {step}/{steps} {what}  {100 * step // steps}%  {step / max(elapsed, 1e-9):,.2f} conf/s  left ?  running {elapsed / 60:.0f} min  {time.strftime('%H:%M:%S')}"
-    lamac.put_status(NAME, head + "\n", STATUS_DIR, force=force)
 
 
 if __name__ == "__main__":

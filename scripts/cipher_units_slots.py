@@ -88,13 +88,13 @@ import re
 import sys
 import json
 import math
-import time
 import random
 import argparse
 import unicodedata
 import corpus
 import numpy as np
 import cipher_units as cu
+from box import report
 from pathlib import Path
 from collections import Counter
 from dataclasses import field
@@ -121,7 +121,6 @@ LINE_WORDS = 8
 PAGE_LINES = 25
 PERIOD = Path("period")
 LATIN_POINT = "latin_platearius_practica"
-STATUS_DIR = Path("lamac_status")
 SIZES = ("hand", "five", "page")
 DEFINITIONS = ("pieces", "units1", "units2")
 PAIRS = (("start", "end"), ("start", "core"), ("core", "end"))
@@ -593,8 +592,7 @@ def run_band_part(part: int, parts: int, cut: str, status: bool) -> None:
     first, last = (int(x) if x else None for x in cut.split(":"))
     files = sorted(PERIOD.glob("*.txt"))[part::parts][first:last]
     rng = random.Random(SEED + part)
-    name = Path(__file__).stem
-    started = time.time()
+    progress = report.Progress(Path(__file__).stem if status else None, total=len(files), unit="texts")
     print(f"band part {part} of {parts}, slice {cut}: {len(files)} texts; fields: {json.dumps(band_fields())}")
     for n, path in enumerate(files):
         words = read_words(path, HAND_WORDS)
@@ -604,10 +602,8 @@ def run_band_part(part: int, parts: int, cut: str, status: bool) -> None:
 
         row = {size: [round(1000 * v) if not math.isnan(v) else None for v in values] for size, values in band_text(words, rng).items()}
         print(f"BAND\t{path.stem}\t{len(words)}\t{json.dumps(row, separators=(',', ':'))}", flush=True)
-        if status:
-            put_status(name, n + 1, len(files), path.stem, started)
-    if status:
-        put_status(name, len(files), len(files), "done", started, force=True)
+        progress.put(path.stem, done=n + 1)
+    progress.finish()
 
 
 def read_words(path: Path, limit: int) -> list[str]:
@@ -656,15 +652,6 @@ def band_fields() -> list[str]:
 
 def flatten(result: dict[str, Stat]) -> list[float]:
     return [result[key].value for key in band_fields()]
-
-
-def put_status(name: str, done: int, total: int, what: str, started: float, force: bool = False) -> None:
-    import lamac
-
-    elapsed = time.time() - started
-    left = f"{(total - done) * elapsed / done / 60:.0f} min" if done else "?"
-    head = f"{name} @{lamac.machine_name()}  part {done}/{total} {what}  {100 * done / max(total, 1):.0f}%  left {left}  running {elapsed / 60:.0f} min  {time.strftime('%H:%M:%S')}"
-    lamac.put_status(name, head + "\n", STATUS_DIR, force=force)
 
 
 def read_band(paths: list[str]) -> dict[str, dict[str, list[float | None]]]:

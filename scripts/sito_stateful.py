@@ -94,6 +94,7 @@ from multiprocessing import get_context
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
+from box import report  # noqa: E402
 import metrics  # noqa: E402
 import lamac_kolo as kolo  # noqa: E402
 import lamac_sito as sito  # noqa: E402
@@ -280,13 +281,12 @@ def run_shard(args: argparse.Namespace) -> None:
     todo = [c for c in mine if c[3] not in done]
     print(f"shard {args.shard}/{args.shards}: {len(mine)} of {len(configs)} configurations, {len(todo)} to do", flush=True)
 
-    run_started, run_done = time.time(), 0
+    progress = report.Progress(report.job_name(args.checkpoint), total=len(mine), part="sitostav", done=len(records), status_dir=args.status_dir)
     for record in imap(fingerprint_config if fingerprints else sieve_config, todo, args.workers):
         records.append(record)
-        run_done += 1
         print("   " + (describe_fingerprints(record) if fingerprints else describe(record)), flush=True)
+        progress.advance(1, record["config"], detail=status_detail(records))
         if args.checkpoint:
-            write_status(args, len(records), len(mine), record["config"], run_started, run_done, records)
             save(args.checkpoint, records, False, started_at)
         if lamac.stop_requested():
             if args.checkpoint:
@@ -294,8 +294,8 @@ def run_shard(args: argparse.Namespace) -> None:
             print("   stopped on request, checkpoint saved", flush=True)
             sys.exit(lamac.STOPPED)
     if args.checkpoint:
-        write_status(args, len(records), len(mine), "done", run_started, run_done, records)
         save(args.checkpoint, records, True, started_at, force=True)
+    progress.finish(detail=status_detail(records))
     if fingerprints:
         print_fingerprint_report(records)
         return
@@ -804,19 +804,15 @@ def save(path: Path, records: list[dict], finished: bool, started_at: str, force
     lamac.push_checkpoint_bytes(path.stem, data, force=True)
 
 
-def write_status(args: argparse.Namespace, k: int, n: int, current: str, run_started: float, run_done: int, records: list[dict]) -> None:
-    """lamac_status/<job>.txt in the head form the overview reads, and the best gain so far."""
-    now = time.time()
-    speed = run_done / max(1e-9, now - run_started)
-    left = f"{(n - k) / speed / 60:.0f} min" if run_done else "?"
-    head = f"{args.checkpoint.stem} @{lamac.machine_name()}  sitostav {k}/{n} {current}  {100 * k / max(1, n):.0f}%  {speed:,.3f} conf/s  left {left}  running {(now - run_started) / 60:.0f} min  {time.strftime('%H:%M:%S')}"
+def status_detail(records: list[dict]) -> str:
+    """Under the head of the status (box.report): the best gain so far."""
     gains = [(v["gain"], r["config"], name) for r in records for name, v in r.get("variants", {}).items() if v.get("gain") is not None]
     best = max(gains, default=None)
     verdict = "nothing judged yet"
     if best:
         gain = f"{best[0]:+d} measures" if isinstance(best[0], int) else f"{best[0]:+.2f} in distance"
         verdict = f"best so far: {best[1]} / {best[2]}, gain {gain} over the null"
-    lamac.put_status(args.checkpoint.stem, f"{head}\n{verdict}\n", args.status_dir, force=k >= n)
+    return verdict
 
 
 def write_sample() -> None:

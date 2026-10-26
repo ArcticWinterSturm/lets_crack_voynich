@@ -81,7 +81,7 @@ Volnější tok (pořadí podle starého skriptu, vlastní kandidáti): `run.can
 
 - nevybírá míru ani předpověď a nehlídá, že negativní stroje dávají smysl pro tvoji míru: u zákona zkratky mají zákon i texty bez obsahu (ukázka níž), takže tam jediný negativní je nula. Vyber, co má padnout, a napiš to do pravidla;
 - nehlídá pořadí výpočtu (rukopis smí být změřen dřív než planty, jako v nočních skriptech); hlídá, že pravidlo je v hlavičce před prvním měřením a že verdikt bere právě to pravidlo;
-- nepočítá průběh pro dashboard ani checkpoint (krabičky 2 a 3 ještě nejsou); dlouhé běhy hlásí jen řádek na stderr;
+- nepočítá průběh pro dashboard ani checkpoint; průběh dlouhého běhu hlásí skript sám přes `box.report` (`scripts/box/report/README.md`);
 - jeho alternativy `{a|b}` za hlavní podobou slova zatím nečte (stejně jako noční skripty): MDL bere jednu podobu na výskyt.
 
 ## Ukázky (regrese nočních výpisů)
