@@ -870,6 +870,16 @@ RemoteFox 26. 10.: „jak by muselo být kolo nastaveno či používáno, aby se
 
 **Soubory:** `scripts/wheel_e_inverse.py`, `data/wheel_e_inverse_run.txt`.
 
+### Loupání stránkové vrstvy a vazba slov (I226)
+
+RemoteFox 26. 10.: „máme nějakou možnost nějak odloupnout kus šifry, nebo slupky … jsem čekal, že po měsíci … nám z toho leze něco, co má aspoň vazby slov mezi sebou (v cleartextu)“. Vrstvy loupané v pevném pořadí (čárky `i`, běhy `e`, podoby lavice, `k`/`t`, `p`/`f`, rámy pryč = jádro, barva stránky); po každé vazba slovo → slovo (`wl in`, I208) proti náhodnému sloučení typů do bloků stejné velikosti (past kolizí) a bez dvojic se stejnou kostrou. Kontrola: latina s vazbou, oblečená vrstvami v síle I219 / I220, loupání ji musí vrátit; negativy (přeházená písmena, `e` jako obsah, Timm, přeházená slova). Registrace přes `box.control`, 8 vrstev.
+
+**Výsledek: zčásti. Sloupnutí běhů `e` vazbu vrátí (ruce 2, 3), ale vazba otevřeného textu to není.** Po L2 `jump` z 1,4 / 3,8 / 5,0 (do L5 až 2,5 / 5,7 / 8,5), kontrola prošla od L2. Nejsilnější dvojice jsou šev (`-dy` → `qok-`, I145) a slova rozdělená mezerou před `ain` (`or` → `ain`, `s` → `ain`, `r` → `ain`). Jádro → jádro (L6, L7) „ne“ ve všech rukách při síle 1,00: co se váže, sedí v rámech a ve švu, ne v jádru. Délka běhu `e` a počet `i` se k sousedovi chovají jako šum navíc (sedí na „vrstva nese nastavení, ne obsah“). Ruka 1 „ne“.
+
+**Meze:** kontrola dokazuje, že míra uvidí vrstvu tohoto typu, ne že vrstva rukopisu je tahle; vrstva `i` (L1) pod rozlišením. Post hoc bez slov ≤ 2 symboly drží ruka 2, ruka 3 ne. Číslo ruky 2 na L3 agentka viděla před registrací (v `changes`). Další krok: týž test bez slov před `ain`, registrovaný předem; `or ain` jako jeden celek (RemoteFoxovo samostatné `or`).
+
+**Soubory:** `scripts/peel_page_layer.py`, `data/peel_page_layer_run.txt`.
+
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
 **Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11
