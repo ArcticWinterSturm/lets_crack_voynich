@@ -34,11 +34,11 @@ text = "Počet `i` v rodině `a` (`ain`, `aiin`, `aiiin`) značí stav: skok neb
 kdo = "RemoteFox"
 stav = "zkouseno"
 verdikt = "platí u rukou 2 a 3 (z 11,8 / 12,8, test vidí od síly 0,4), ruka 1 nerozhodnuto; ZL čárky spolehlivě; s počtem e jeden plný knoflík není (r +0,16, I222)"
-fakta = "I220, I222"
+fakta = "I220, I222, I224"
 osa = "D, E, G"
 remotefox = "26. 10.: „u iin pozor, máme lehké podezření, že tohle je něco divného; ain se hrozně často píše dohromady, počet i může značit něco, skoky nebo něco takového; vezme se to z aiin, ze kterého utrhneš půlku.“ Předpověď: po stránkách."
 agent = "Fable: druhá osa k e_znacka_stavu; stroj I202 pro i (I(počet i; stránka | slovo bez počtu i), nula permutace uvnitř slova, plant 0,2 / 0,4, sousedé). Předpověď Fable: nevím, pro i nikdo neměřil."
-poznamka = "Test za e_state_mark, týmž strojem. Axiom 26. 10.: písař nic nepřidává; počet i jde z kola (rodina a na prstenci 4 jen s i) přes algoritmus, kolo nastavené po stránce."
+poznamka = "Test za e_state_mark, týmž strojem. Axiom 26. 10.: písař nic nepřidává; počet i jde z kola (rodina a na prstenci 4 jen s i) přes algoritmus, kolo nastavené po stránce. I224: opis kusů kola počet i nezmění (kolo zná jen aiin) → počet i musí psát krok podle stavu; osa vlny 2."
 
 [[teorie]]
 id = "lavice_prechod"

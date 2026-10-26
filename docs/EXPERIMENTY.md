@@ -858,6 +858,18 @@ RemoteFoxova teorie (`remotefox/remotefox_teorie.md`, „Jak se to má vyzkouše
 
 **Soubory:** `scripts/geo_readback.py` (5e41c79a), `scripts/geo_readback_floor.py`, `data/geo_readback_controls_run.txt`, `data/geo_readback_floor_run.txt`.
 
+### Které použití kola vyrobí stránkový počet `e` a `i` (I224)
+
+RemoteFox 26. 10.: „jak by muselo být kolo nastaveno či používáno, aby se tohle objevovalo“ (k I219, I220). Pro 544 různě píšících strojů vlny 1 a každé nastavení na stránku: kolik `e` a `i` vzhledem ke kostře slova vydají, a jestli se to mezi nastaveními mění tolik, jako se v rukopisu mění mezi stránkami (σ_e 0,143 / 0,164, σ_i 0,155 / 0,149, ruce 2 / 3). Pak obrácení: nastavení stránky z jejího přebytku `e`.
+
+**Výsledek: žádný stroj vlny 1 to nezopakuje (0 z 544 pro `e` i `i`); opis kusů kola počet `i` měnit nemůže.** Kolo zná rodinu `a` s `n` jen jako `aiin` (`opaiin`, `saiin`, `aiin`, `chedaiin`, `daiin`), takže opis nikdy nedá `ain` ani `aiiin`: σ_i = 0 u všech strojů ze stavby kola. Počet `e` vzhledem ke kostře opis celé položky taky nemění (σ_e = 0 přesně); nenulové jen při useknuté půlce, jednom znaku nebo `e` z prstence 4 (v pásmu rukopisu 36 strojů, hlavně krok „žádný“). Obrácení na nastavení po stránkách je pod rozlišením (kontrola neprošla: jedno číslo na stránku nastavení neurčí).
+
+**Co z toho plyne (hypotéza):** počet `i` (a nejspíš `e`) písař nepíše opisem z kola, ale krokem podle stavu (třeba počet čárek), což sedí na RemoteFoxovo „počet i může značit … skoky“. Osa pro vlnu 2 a hrubou sílu.
+
+**Meze:** nastavení drženo celou stránku; psaní bez cizích kusů (s podílem F by efekt zeslábl na 1 − F).
+
+**Soubory:** `scripts/wheel_e_inverse.py`, `data/wheel_e_inverse_run.txt`.
+
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
 **Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11

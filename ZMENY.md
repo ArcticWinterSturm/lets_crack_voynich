@@ -13,6 +13,7 @@ Stav k 26. 10. 2026, 08:44.
 
 ## 26. 10. 2026
 
+- 17:39 · **Opis kusů kola nemůže měnit počet `i` (kolo zná jen `aiin`) a počet `e` jen useknutím položky (I224).** Žádný z 544 strojů vlny 1 nezopakuje stránkové kolísání `e` a `i`; počet `i` (a nejspíš `e`) musí psát krok podle stavu, ne opis. Osa pro vlnu 2. → `scripts/wheel_e_inverse.py`, FAKTA I224
 - 17:22 · **Vlna 1 geometrického hledání f66r nepřečetla (I223, slabé).** Pravé kolo pod maximem všech tří rodin nul (excess −94), plant téhož tvaru se najde a přečte (+1 855 / +1 395). Vylučuje jen kombinace os vlny 1; zbytek os pro vlnu 2. → `scripts/geo_readback_floor.py`, FAKTA I223
 - 17:05 · **Počet `i` po stránkách platí u rukou 2 a 3 (I220), ZL čárky počítá spolehlivě; `e` a `i` nejsou jeden knoflík v plné síle (I222, slabé).** Korelace posunů po stránkách r +0,16 (plant jednoho stavu 0,64 až 0,86). → `scripts/e_i_one_knob.py`, `scripts/minim_agreement.py`, FAKTA I220, I222
 - 16:47 · **I219 zúžené (RemoteFox): počet `e` se mění se stránkou, „značka mimo kolo“ z toho neplyne.** `e` může jít z řady / prstence 4 přes algoritmus a slovo otevřeného textu při kole nastaveném po stránce; obě čtení dávají totéž, rozhodne čtení zpět (vlna 2: osa „odkud `e`“). → FAKTA I219
