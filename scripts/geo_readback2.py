@@ -26,8 +26,9 @@ Space 2a (new axes against wave 1):
            turns (the agent's: disc 0 with ring 1 stands, as box.wheel). What a machine can see of that is which
            of rings 1, 3, 4 turn against the row: seven geometries (GEOMETRIES: T34 = wave 1's 12|34, T2 = wave
            1's 1|2|34, T3, T4, T23, T234; NONE = 1234, no state, is out: a static code book shows in statistics,
-           RemoteFox 27 Oct); the pointer is ring 4's beak when ring 4
-           turns, else ring 3's, else ring 1's; batches that cannot tell two geometries apart are merged
+           RemoteFox 27 Oct); the pointer is ring 4's beak when ring 4 turns, else ring 3's, else ring 1's: T234,
+           where ring 1's three beaks (308, the v of vs at 332, 195: r1beak) are each the pointer and the start
+           (RemoteFox 27 Oct: other starting points); batches that cannot tell two geometries apart are merged
            (equivalents, listed in the output).
   output   ring 3 (wave 1), ring 1, alternation 1-3 or 3-1 (his: "the whole item of ring 1 or 3"; the graph of the
            centre "before I was on 2, now I go to 4"): the letter's order in its word (letter unit), the word's
@@ -75,7 +76,7 @@ Structure the winning machine's (e - F) on the full plants it did not write (Fab
           structure, (a) falls to a candidate needing the labels and a reading for the eyes.
 Parts     the batches grouped into blocks (shared tables) and dealt to parts by measured work (batch_cost: rows x
           the seconds a row costs by unit, shape, output and step, one thread, x86; longest first to the lightest
-          part), so a part is ~30-45 min of one core; job names geo_readback2b_* (phase A Timm x 5 + power +
+          part), so a part is ~20-30 min of one core; job names geo_readback2b_* (phase A Timm x 5 + power +
           sieve, phase B full plants, phase C f66r + beside).
 Eyes      merge prints f66r line by line for the 20 machines furthest above the dealt wheels less their floor, and the best machine of
           every null family's best draw, in its best language of the 75 (sign | word = classes; ? a slip).
@@ -124,6 +125,7 @@ TRIGGERS = ("none", "letter", "ring4", "pass")
 IVALUES = ("drawn", "state")
 PASS_STEPS = ("one", "quarter", "running", "letter")
 ORIGINS = tuple(range(NPLACE))
+R1BEAKS = (308, 332, 195)
 FAMILIES = gr.FAMILIES
 MARGIN = 50.0
 READ_LINE = 0.15
@@ -183,6 +185,7 @@ class Batch:
     e16: str = "none"
     trigger: str = "none"
     ivalue: str = "drawn"
+    r1beak: int = 308
 
     @property
     def geo(self) -> Geometry:
@@ -209,7 +212,8 @@ class Batch:
 
     def describe(self) -> str:
         step = f"{self.step} (agent)" if self.step in gr.AGENT_STEPS else self.step
-        return f"{self.unit} {self.shape} {self.piece} step {step} {self.geometry} out {self.output}{self.mechanism}"
+        beak = "" if self.r1beak == 308 else f" r1beak {self.r1beak}"
+        return f"{self.unit} {self.shape} {self.piece} step {step} {self.geometry}{beak} out {self.output}{self.mechanism}"
 
 
 @dataclass(frozen=True)
@@ -274,7 +278,7 @@ def signature(batch: Batch) -> tuple:
     seen = tuple((ring, geo.moves(ring)) for ring in sorted({*rings, 4}))
     pointer = geo.pointer if any(moves for _, moves in seen) else None
     beak = tuple(geo.moves(other_beak(ring)) for ring in rings) if batch.shape == "beak" else ()
-    return (batch.unit, batch.shape, batch.piece, batch.step, batch.output, batch.e16, batch.trigger, batch.ivalue, geo.sense, geo.name == "NONE", seen, pointer, beak)
+    return (batch.unit, batch.shape, batch.piece, batch.step, batch.output, batch.e16, batch.trigger, batch.ivalue, batch.r1beak, geo.sense, geo.name == "NONE", seen, pointer, beak)
 
 
 @functools.cache
@@ -310,9 +314,10 @@ def all_batches(space: str) -> tuple[Batch, ...]:
                 for step in steps:
                     if (e16, trigger, ivalue) not in mechanisms(space, step):
                         continue
-                    batch = Batch(unit, shape, piece, step, geometry, output, e16, trigger, ivalue)
-                    if not degenerate(batch):
-                        out.append(batch)
+                    for r1beak in R1BEAKS if GEOMETRIES[geometry].pointer == 1 else (308,):
+                        batch = Batch(unit, shape, piece, step, geometry, output, e16, trigger, ivalue, r1beak)
+                        if not degenerate(batch):
+                            out.append(batch)
     return tuple(out)
 
 
@@ -387,11 +392,19 @@ class Wheel:
         k = (sigma + np.arange(NPLACE)[None, :]) % NPOS
         return sigma, k
 
-    def frames(self, geo: Geometry, shape: str) -> tuple[list[np.ndarray], np.ndarray]:
+    def beak(self, ring: int, r1beak: int = 308) -> float:
+        """A ring's beak; ring 1 has three (R1BEAKS: the v at 308, the v of vs at 332, the v at 195), as drawn."""
+        return self.r1beaks[r1beak] if ring == 1 else self.beaks[ring]
+
+    @functools.cached_property
+    def r1beaks(self) -> dict[int, float]:
+        return r1beak_angles()
+
+    def frames(self, geo: Geometry, shape: str, r1beak: int = 308) -> tuple[list[np.ndarray], np.ndarray]:
         """The outer angles theta of the line(s) and delta, the turn of the moving rings, both (68, 17)."""
         sigma, k = self.grid
         rowmid = self.table.rowmid
-        pointer = self.beaks[geo.pointer]
+        pointer = self.beak(geo.pointer, r1beak)
         if geo.name == "NONE":
             delta = np.zeros(sigma.shape)
         elif shape == "beak":
@@ -404,18 +417,18 @@ class Wheel:
             return [rowmid[k] % 360, (rowmid[k] + 180) % 360], delta
         return [], delta
 
-    def angles(self, geo: Geometry, shape: str, ring: int) -> tuple[list[np.ndarray], list[np.ndarray]]:
+    def angles(self, geo: Geometry, shape: str, ring: int, r1beak: int = 308) -> tuple[list[np.ndarray], list[np.ndarray]]:
         """For every line: where it meets `ring` and ring 4, as drawn on them (68, 17)."""
-        key = (geo.name, shape, ring)
+        key = (geo.name, shape, ring, r1beak)
         if key not in self._angles:
-            self._angles[key] = self.line_angles(geo, shape, ring)
+            self._angles[key] = self.line_angles(geo, shape, ring, r1beak)
         return self._angles[key]
 
-    def line_angles(self, geo: Geometry, shape: str, ring: int) -> tuple[list[np.ndarray], list[np.ndarray]]:
-        thetas, delta = self.frames(geo, shape)
+    def line_angles(self, geo: Geometry, shape: str, ring: int, r1beak: int) -> tuple[list[np.ndarray], list[np.ndarray]]:
+        thetas, delta = self.frames(geo, shape, r1beak)
         if shape == "beak":
             q = other_beak(ring)
-            thetas = [(self.beaks[q] + (delta if geo.moves(q) else 0 * delta)) % 360]
+            thetas = [(self.beak(q, r1beak) + (delta if geo.moves(q) else 0 * delta)) % 360]
         on = lambda r, theta: (theta - (delta if geo.moves(r) else 0 * delta)) % 360
         return [on(ring, theta) for theta in thetas], [on(4, theta) for theta in thetas]
 
@@ -425,7 +438,7 @@ class Wheel:
         return self._pieces[(ring, piece)]
 
     def cells(self, batch: Batch, ring: int, tol: float) -> Cells:
-        key = (batch.geometry, batch.shape, batch.piece, ring, batch.e16, batch.trigger, batch.ivalue, tol)
+        key = (batch.geometry, batch.shape, batch.piece, ring, batch.e16, batch.trigger, batch.ivalue, batch.r1beak, tol)
         if key not in self._cells:
             self._cells[key] = Cells.of(self, batch, ring, tol)
         return self._cells[key]
@@ -436,13 +449,13 @@ class Wheel:
         and whether the arrow turns the beak back one place: the piece, the ring 4 glyph in front in verbose (wave
         1), the reading of place 16 and the i count of the a family as the batch says.
         """
-        key = (batch.unit, batch.shape, batch.piece, batch.geometry, batch.e16, batch.trigger, batch.ivalue, ring, sigma, offset)
+        key = (batch.unit, batch.shape, batch.piece, batch.geometry, batch.e16, batch.trigger, batch.ivalue, batch.r1beak, ring, sigma, offset)
         if key not in self._written:
             self._written[key] = self.write_cell(batch, ring, sigma, offset)
         return self._written[key]
 
     def write_cell(self, batch: Batch, ring: int, sigma: int, offset: int) -> tuple[tuple[str, ...], bool]:
-        psis, psi4s = self.angles(batch.geo, batch.shape, ring)
+        psis, psi4s = self.angles(batch.geo, batch.shape, ring, batch.r1beak)
         psi, psi4 = float(psis[0][sigma, offset]), float(psi4s[0][sigma, offset])
         core = self.pieces(ring, batch.piece).pick(psi)
         glyph = self.table.ring4_glyph(psi4)
@@ -498,7 +511,7 @@ class Cells:
         tolerance = tol * gr.CLICK
         found: list[set[tuple[str, ...]]] = [set() for _ in range(NPOS * NPLACE)]
         arrow = np.zeros(NPOS * NPLACE, dtype=bool)
-        psis, psi4s = wheel.angles(batch.geo, batch.shape, ring)
+        psis, psi4s = wheel.angles(batch.geo, batch.shape, ring, batch.r1beak)
         for psi, psi4 in zip(psis, psi4s):
             near = (((psi[..., None] - pieces.lo + tolerance) % 360) < ((pieces.hi - pieces.lo) % 360 + 2 * tolerance)).reshape(NPOS * NPLACE, -1)
             for cell, (angle, angle4) in enumerate(zip(psi.reshape(-1), psi4.reshape(-1))):
@@ -554,7 +567,37 @@ def events(page, table: gr.WheelTable, batch: Batch, member: Member) -> tuple[np
         reset = np.full(len(reset), -1)
         reset[0] = 0
         turn = np.zeros(len(turn), dtype=np.int64)
+    start = start_of(batch)
+    if start:
+        reset = np.where(reset >= 0, (reset + start) % NPOS, reset)
     return reset, turn, origin
+
+
+@functools.cache
+def r1beak_angles() -> dict[int, float]:
+    """The three beaks of ring 1 (its v units, from box.sources.wheel), keyed by where they start (R1BEAKS)."""
+    table = gr.WheelTable.real()
+    found = {}
+    for item in table.rings[1]:
+        for unit in item.units:
+            if ("v",) in unit.readings:
+                found[unit.start] = (unit.start + (unit.end - unit.start) % 360 / 2) % 360
+    out = {label: found[min(found, key=lambda a: float(gr.circular(np.array(a - label))))] for label in R1BEAKS}
+    if len(set(out.values())) != len(R1BEAKS):
+        raise ValueError(f"ring 1's beaks {sorted(found)} do not give {R1BEAKS}")
+    return out
+
+
+@functools.cache
+def start_of(batch: Batch) -> int:
+    """
+    The row item a page starts from and the place rule counts from: 0 (the drawn zero line, the beak at 308) or
+    the row item under ring 1's other beak (332: 5, 195: 46) when ring 1's beak is the pointer (T234).
+    """
+    if batch.r1beak == 308:
+        return 0
+    table = gr.WheelTable.real()
+    return int(np.argmin(gr.circular(table.rowmid - r1beak_angles()[batch.r1beak])))
 
 
 class Keys:
@@ -752,7 +795,7 @@ class Reader:
         if free:
             alpha[:] = np.broadcast_to(model.unigram, (rows, NPLACE))[:, None, :] / NPOS
         else:
-            alpha[:, 0, :] = model.unigram
+            alpha[:, start_of(batch), :] = model.unigram
         total = np.zeros(rows)
         explained = np.zeros((rows, page.size), dtype=bool)
         for t in range(page.size):
@@ -851,7 +894,7 @@ def write(page, wheel: Wheel, machine: Machine, plain: list[tuple[int, ...]], sc
     reset, turn, origin = events(page, wheel.table, b, m)
     stream = [letter for word in plain for letter in word] if lengths is not None else []
     passes = wheel.passes(b.step, b.sense) if b.trigger == "pass" else None
-    at, sigma, out = 0, 0, []
+    at, sigma, out = 0, start_of(b), []
     for t in range(len(lengths) if lengths is not None else len(plain)):
         if reset[t] >= 0:
             sigma = int(reset[t])
@@ -923,7 +966,7 @@ def decode(page, reader: Reader, wheel: Wheel, machine: Machine, lm: gr.SimpleMo
     letters_axis = np.arange(NPLACE)[None, :]
     plain_target = np.array([[after_letter(s, l, b.step, b.sense, wheel) for l in range(NPLACE)] for s in range(NPOS)])
     score = np.full((NPOS, NPLACE), -np.inf)
-    score[0] = lm.unigram
+    score[start_of(b)] = lm.unigram
     out = []
     for t in range(page.size):
         if keys.reset[0, t] >= 0:
@@ -1009,7 +1052,7 @@ def single_word_move(score: np.ndarray, step: str, keys: Keys, t: int, written: 
 
 PLANTS = {
     "2a": {
-        "plantA1": Machine(Batch("letter", "thread", "after", "none", "T234", "r1"), Member("line", "place", "next", 1, 7)),
+        "plantA1": Machine(Batch("letter", "thread", "after", "none", "T234", "r1", r1beak=195), Member("line", "place", "next", 1, 7)),
         "plantA2": Machine(Batch("letter", "ruler", "before", "one", "T4", "alt31"), Member("block", "ring4", "reset", -1, 0)),
         "plantA3": Machine(Batch("verbose", "thread", "whole", "letter", "T3", "alt13"), Member("line", "order", "next", 1, 12)),
     },
@@ -1076,7 +1119,7 @@ def make_text(name: str, space: str, page: gr.Page, world: gr.World) -> tuple[gr
 
 def block_key(batch: Batch) -> tuple:
     """What a block of batches shares: the reading tables (everything but the step)."""
-    return (batch.unit, batch.shape, batch.piece, batch.geometry, batch.output, batch.e16, batch.trigger, batch.ivalue)
+    return (batch.unit, batch.shape, batch.piece, batch.geometry, batch.output, batch.e16, batch.trigger, batch.ivalue, batch.r1beak)
 
 
 @functools.cache
@@ -1098,7 +1141,7 @@ COST_MECHANISM = {"letter": 1.4, "verbose": 1.0}
 COST_BUILD = {"letter": 1.0, "verbose": 0.3}
 COST_ROWS = 216
 TEXT_COST = {"manuscript": 1.0, "plant": 1.5, "timm": 1.5}
-PART_SECONDS = 2100.0
+PART_SECONDS = 1800.0
 PART_OVERHEAD = 90.0
 
 
@@ -1265,7 +1308,7 @@ def run(args: argparse.Namespace) -> None:
     checkpoint()
 
 
-POWER_CLASS_KEYS = ("geometry", "output", "e16", "trigger", "ivalue", "step", "unit")
+POWER_CLASS_KEYS = ("geometry", "r1beak", "output", "e16", "trigger", "ivalue", "step", "unit")
 
 
 def power_class(batch: Batch) -> tuple:
@@ -1459,7 +1502,12 @@ after phase A was dropped (27 BLAS threads a job, unequal parts), still before a
   statistics; the program must go through another ring depending on the turn). For a winning machine of (a) the
   floor-corrected excess (e - F) on the space's full plants it did not write: above T + 50 on any of them = a
   reader of structure, (a) falls to 'candidate, the labels' second witness and a reading for the eyes needed'
-  (Fable). Parts balanced by measured work and named geo_readback2b_* (the dropped phase A's names stay unused)."""
+  (Fable). Parts balanced by measured work and named geo_readback2b_* (the dropped phase A's names stay unused).
+  RemoteFox (27 Oct): ring 1 has three beaks (v at 308, the v of vs at 332, v at 195), possibly other starting
+  points: an axis r1beak where ring 1's beak is the pointer (T234): the pointer, the start (the row item under that
+  beak: 0, 5, 46; the place rule counts from it, a reset goes back to it) and the reading beak of the shape beak;
+  plantA1 at 195. Not taken (cost): the start for every geometry (all keys x 3, ~x 2.9) and the shape beak read
+  under the other beaks of ring 1 in the other geometries (~x 1.5 of 2a)."""
 
 MEANING = """\
 (a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
