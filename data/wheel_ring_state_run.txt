@@ -1,0 +1,1821 @@
+wheel: 195 places (rings 1-4 185, centre and outside 10); quarters of the ring places {(1, 1): 16, (1, 2): 11, (1, 3): 12, (1, 4): 12, (2, 1): 17, (2, 2): 17, (2, 3): 17, (2, 4): 17, (3, 1): 10, (3, 2): 7, (3, 3): 7, (3, 4): 7, (4, 1): 12, (4, 2): 11, (4, 3): 6, (4, 4): 6}
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+CONTROL box.control 0.1: wheel_ring_state EMISSION
+registered 2026-10-26T11:03:32Z before any measurement; rule sha256 84f8a43ebd37168f7ac2c0ed16191705bef90fc74609523f5f4e175cc15bcdcf
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_emission",
+ "measure sha256": "b30712680384693fd4b776ed2780d7bfaad5094ab333bd8afaa663b9f5f7690f",
+ "name": "wheel_ring_state EMISSION",
+ "plant": {
+  "error_kind": "local",
+  "errors": 0.04,
+  "foreign": 0.0,
+  "foreign_draw": "any",
+  "language": "latin",
+  "min_words": 0,
+  "phi": 0.5,
+  "read_limit": 30000,
+  "shape": "hand 2",
+  "size": 6000,
+  "stride": 6
+ },
+ "rule": {
+  "changes": "After one dry run of this script (2 nulls, plants of 600 words; numbers not kept): EMISSION lost the check that\nrandom-ring negatives have z_wheel >= 3 (a wrong prediction: with the state drawn at random every word the\nmixture over the rings barely changes when the items are dealt anew); acc is measured on the component that\nwalks the graph (D's input ring is not identifiable: whole-state accuracy 0.26 on a plant of 6000); graph_pct\nadded beside z_graph (the shuffled null also rewards any sequence, not only the graph's).",
+  "checks": [
+   {
+    "candidates": [
+     "plant A",
+     "plant B",
+     "plant C",
+     "plant D"
+    ],
+    "condition": "z_wheel >= 3",
+    "name": "POS",
+    "summary": "every"
+   },
+   {
+    "candidates": "plant W",
+    "condition": "z_wheel < 3",
+    "name": "NEG_W",
+    "summary": "every"
+   }
+  ],
+  "holds": "z_wheel >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant A",
+   "sd": "null sd",
+   "share": 0.25
+  },
+  "prediction": "Plants A-D: z_wheel far above 3 (their words are items of the wheel and the rings hold different items);\nplant W (no wheel) under 3; the random-ring negatives near 0 (a mixture over the rings with the state\ndrawn at random is nearly the same on the dealt wheel), reported, not a check.\nManuscript: z_wheel of the hands between -2 and 5; I expect no clear gain: the letters stand on every ring,\nand few words are whole items (the atlas: most need letters). f66r: too short, weak.\nAxis A-D (rule for the whole axis, fixed now): a variant wins on a text when its held-out log-likelihood\nper word is the best of the four (lead > 0). The win counts on the manuscript only if (1) the variant's own\nplant leads on it (lead_V > 0 on plant V) and (2) the lead on the manuscript exceeds 0.005 nats per word.\nExpected: A and B tell apart; C and D are supersets of A and may not.",
+  "show": [
+   "z_wheel",
+   "excess",
+   "null sd",
+   "ll_A",
+   "ll_B",
+   "ll_C",
+   "ll_D"
+  ]
+ },
+ "script": "wheel_ring_state.py",
+ "script sha256": "c1fd8f0607d8b91e7c24a5c6e51c153e908bc2e4903981ea53f0a84327cc09fe",
+ "seed": 26102026
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants A-D: z_wheel far above 3 (their words are items of the wheel and the rings hold different items);
+  plant W (no wheel) under 3; the random-ring negatives near 0 (a mixture over the rings with the state
+  drawn at random is nearly the same on the dealt wheel), reported, not a check.
+  Manuscript: z_wheel of the hands between -2 and 5; I expect no clear gain: the letters stand on every ring,
+  and few words are whole items (the atlas: most need letters). f66r: too short, weak.
+  Axis A-D (rule for the whole axis, fixed now): a variant wins on a text when its held-out log-likelihood
+  per word is the best of the four (lead > 0). The win counts on the manuscript only if (1) the variant's own
+  plant leads on it (lead_V > 0 on plant V) and (2) the lead on the manuscript exceeds 0.005 nats per word.
+  Expected: A and B tell apart; C and D are supersets of A and may not.
+changes of the tool after an earlier look (known before this run):
+  After one dry run of this script (2 nulls, plants of 600 words; numbers not kept): EMISSION lost the check that
+  random-ring negatives have z_wheel >= 3 (a wrong prediction: with the state drawn at random every word the
+  mixture over the rings barely changes when the items are dealt anew); acc is measured on the component that
+  walks the graph (D's input ring is not identifiable: whole-state accuracy 0.26 on a plant of 6000); graph_pct
+  added beside z_graph (the shuffled null also rewards any sequence, not only the graph's).
+CONTROL box.control 0.1: wheel_ring_state GRAPH
+registered 2026-10-26T11:03:32Z before any measurement; rule sha256 be297b491b3c3e9efee7f15b9166ac2eaef5a2a073113d289d48a060a554b7fd
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_graph",
+ "measure sha256": "af582b32eebcb71309a97ba0a06a3eff074ceb15aaa2cd223b91e2c79becd4cb",
+ "name": "wheel_ring_state GRAPH",
+ "plant": {
+  "error_kind": "local",
+  "errors": 0.04,
+  "foreign": 0.0,
+  "foreign_draw": "any",
+  "language": "latin",
+  "min_words": 0,
+  "phi": 0.5,
+  "read_limit": 30000,
+  "shape": "hand 2",
+  "size": 6000,
+  "stride": 6
+ },
+ "rule": {
+  "changes": "After one dry run of this script (2 nulls, plants of 600 words; numbers not kept): EMISSION lost the check that\nrandom-ring negatives have z_wheel >= 3 (a wrong prediction: with the state drawn at random every word the\nmixture over the rings barely changes when the items are dealt anew); acc is measured on the component that\nwalks the graph (D's input ring is not identifiable: whole-state accuracy 0.26 on a plant of 6000); graph_pct\nadded beside z_graph (the shuffled null also rewards any sequence, not only the graph's).",
+  "checks": [
+   {
+    "candidates": [
+     "plant A",
+     "plant B",
+     "plant C",
+     "plant D"
+    ],
+    "condition": "z_graph >= 3",
+    "name": "POS",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plant A",
+     "plant B",
+     "plant C",
+     "plant D"
+    ],
+    "condition": "acc >= 0.5",
+    "name": "SEQ",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "random A",
+     "random B",
+     "random C",
+     "random D"
+    ],
+    "condition": "z_graph < 3",
+    "name": "RANDOM",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "shuffled A",
+     "shuffled B",
+     "shuffled C",
+     "shuffled D"
+    ],
+    "condition": "z_graph < 3",
+    "name": "SHUFFLED",
+    "summary": "every"
+   }
+  ],
+  "holds": "z_graph >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant A",
+   "sd": "null sd",
+   "share": 0.25
+  },
+  "prediction": "Plants: the free transition matrix puts its mass on the hands' graph (z_graph >= 3 against the words\nshuffled in the line) and Viterbi returns the state of at least half of the words (acc >= 0.5);\n(acc: of the component that walks the graph, the ring in A and D, the quarter in B and C);\nrandom-ring and shuffled negatives: z_graph under 3.\nManuscript: z_graph under 3 in every hand (I101: the centre's graph is not a step along the line;\nI166: the quarters as an automaton no); runs of the same ring near the shuffled null.\nRule fixed now: z_graph >= 3 counts as the figures' graph only with graph_pct >= 0.95 (the graph's mass\nabove 95 % of 200 random loopless graphs with the same out-degrees, best map each, on the same fitted\nmatrix); without it it is a sequence of another shape (z_seq says whether there is any).",
+  "show": [
+   "z_graph",
+   "excess",
+   "null sd",
+   "mass",
+   "graph_pct",
+   "acc",
+   "z_seq",
+   "run",
+   "run_null"
+  ]
+ },
+ "script": "wheel_ring_state.py",
+ "script sha256": "c1fd8f0607d8b91e7c24a5c6e51c153e908bc2e4903981ea53f0a84327cc09fe",
+ "seed": 26102027
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants: the free transition matrix puts its mass on the hands' graph (z_graph >= 3 against the words
+  shuffled in the line) and Viterbi returns the state of at least half of the words (acc >= 0.5);
+  (acc: of the component that walks the graph, the ring in A and D, the quarter in B and C);
+  random-ring and shuffled negatives: z_graph under 3.
+  Manuscript: z_graph under 3 in every hand (I101: the centre's graph is not a step along the line;
+  I166: the quarters as an automaton no); runs of the same ring near the shuffled null.
+  Rule fixed now: z_graph >= 3 counts as the figures' graph only with graph_pct >= 0.95 (the graph's mass
+  above 95 % of 200 random loopless graphs with the same out-degrees, best map each, on the same fitted
+  matrix); without it it is a sequence of another shape (z_seq says whether there is any).
+changes of the tool after an earlier look (known before this run):
+  After one dry run of this script (2 nulls, plants of 600 words; numbers not kept): EMISSION lost the check that
+  random-ring negatives have z_wheel >= 3 (a wrong prediction: with the state drawn at random every word the
+  mixture over the rings barely changes when the items are dealt anew); acc is measured on the component that
+  walks the graph (D's input ring is not identifiable: whole-state accuracy 0.26 on a plant of 6000); graph_pct
+  added beside z_graph (the shuffled null also rewards any sequence, not only the graph's).
+
+==============================================================================================================
+DETAILS (held-out log-likelihood per word in nats; z against the wheel null; moves with BIC)
+
+--- plant A: 6000 words, 349 types, 673 lines, 31 pages; best variant A
+  A   ll -5.5788  setting strong, c 0.25, eps 0.1  z_wheel +32.33  lead +0.0496
+  B   ll -5.8155  setting strong, c 0.25, eps 0.1  z_wheel +1.17  lead -0.2367
+  C   ll -5.6680  setting medium, c 0.25, eps 0.1  z_wheel +7.65  lead -0.0892
+  D   ll -5.6284  setting strong, c 0.25, eps 0.1  z_wheel +7.87  lead -0.0496
+  A5  ll -5.5789  setting strong, c 0.25, eps 0.1  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.158, one piece without letters 0.279, a composition without letters 0.308, composable at all 0.990
+  wheel null: best-of-four mean -5.8246 sd 0.0139 (10 draws); z_wheel +17.69
+  A: best graph hands mass 0.993, above 1.00 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.152, half 0.042, no letter 0.197, escape 0.106; mean run 1.000
+     mass on hands of ring     0.993 map figure->ring 1->1 2->2 3->3 4->4
+     mass on gaze  of ring     0.804 map figure->ring 1->1 2->2 3->4 4->3
+     mass on stay  of ring     0.003
+     moves hands on ring                ll -5.5773 (+0.0016 vs free)  BIC 66970.5  k 5
+     moves hands+loop on ring           ll -5.5775 (+0.0013 vs free)  BIC 67007.8  k 9
+     moves free                         ll -5.5788 (+0.0000 vs free)  BIC 67076.2  k 15
+     moves gaze+loop on ring            ll -5.6916 (-0.1128 vs free)  BIC 68360.5  k 7
+     moves stay on ring                 ll -5.7496 (-0.1708 vs free)  BIC 69029.6  k 4
+     moves gaze on ring                 ll -6.0596 (-0.4808 vs free)  BIC 72740.8  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.00 0.47 0.02 0.51   (0.03)
+       2: 0.00 0.00 0.00 1.00   (0.20)
+       3: 0.01 0.47 0.00 0.53   (0.37)
+       4: 0.00 0.00 0.99 0.01   (0.40)
+  B: best graph hands mass 0.436, above 0.84 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.153, half 0.054, no letter 0.214, escape 0.073; mean run 1.085
+     mass on hands of quarter  0.436 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.215 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.195
+     moves free                         ll -5.8155 (+0.0000 vs free)  BIC 69916.9  k 15
+     moves stay on quarter              ll -5.8313 (-0.0158 vs free)  BIC 70010.8  k 4
+     moves hands+loop on quarter        ll -5.9998 (-0.1843 vs free)  BIC 72075.9  k 9
+     moves gaze+loop on quarter         ll -6.1262 (-0.3107 vs free)  BIC 73575.1  k 7
+     moves hands on quarter             ll -6.3101 (-0.4946 vs free)  BIC 75765.0  k 5
+     moves gaze on quarter              ll -6.6240 (-0.8085 vs free)  BIC 79514.5  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.13 0.40 0.12 0.35   (0.25)
+       2: 0.33 0.21 0.08 0.38   (0.31)
+       3: 0.20 0.34 0.16 0.29   (0.12)
+       4: 0.26 0.33 0.16 0.25   (0.32)
+  C: best graph hands mass 0.391, above 0.39 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.152, half 0.049, no letter 0.207, escape 0.079; mean run 1.000
+     mass on hands of quarter  0.391 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.231 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.198
+     moves free                         ll -5.6680 (+0.0000 vs free)  BIC 68354.9  k 39
+     moves stay on quarter              ll -5.6757 (-0.0077 vs free)  BIC 68351.7  k 28
+     moves hands+loop on quarter        ll -5.9371 (-0.2692 vs free)  BIC 71532.9  k 33
+     moves gaze+loop on quarter         ll -6.0707 (-0.4027 vs free)  BIC 73117.7  k 31
+     moves hands on quarter             ll -6.2719 (-0.6039 vs free)  BIC 75514.7  k 29
+     moves gaze on quarter              ll -6.5829 (-0.9149 vs free)  BIC 79229.5  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.21 0.36 0.20 0.23   (0.32)
+       2: 0.31 0.24 0.17 0.28   (0.29)
+       3: 0.33 0.33 0.15 0.19   (0.17)
+       4: 0.42 0.25 0.17 0.15   (0.22)
+  D: best graph hands mass 0.987, above 0.94 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.151, half 0.049, no letter 0.204, escape 0.112; mean run 1.000
+     mass on hands of output   0.987 map figure->ring 1->1 2->2 3->3 4->4
+     mass on gaze  of output   0.802 map figure->ring 1->1 2->2 3->4 4->3
+     mass on stay  of output   0.012
+     mass on hands of input    0.447 map figure->ring 1->1 2->2 3->3 4->4
+     mass on gaze  of input    0.354 map figure->ring 1->1 2->3 3->4 4->2
+     mass on stay  of input    0.322
+     moves hands on input               ll -5.6234 (+0.0049 vs free)  BIC 67733.5  k 29
+     moves gaze+loop on input           ll -5.6268 (+0.0016 vs free)  BIC 67791.1  k 31
+     moves hands on output              ll -5.6272 (+0.0012 vs free)  BIC 67778.4  k 29
+     moves hands+loop on output         ll -5.6276 (+0.0008 vs free)  BIC 67817.8  k 33
+     moves hands+loop on input          ll -5.6276 (+0.0008 vs free)  BIC 67818.2  k 33
+     moves free                         ll -5.6284 (+0.0000 vs free)  BIC 67879.7  k 39
+     moves gaze on input                ll -5.6421 (-0.0138 vs free)  BIC 67940.6  k 27
+     moves stay on input                ll -5.6476 (-0.0192 vs free)  BIC 68014.7  k 28
+     moves gaze+loop on output          ll -5.7388 (-0.1104 vs free)  BIC 69135.3  k 31
+     moves stay on output               ll -5.8067 (-0.1783 vs free)  BIC 69923.8  k 28
+     moves gaze on output               ll -6.1005 (-0.4721 vs free)  BIC 73440.7  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.00 0.55 0.00 0.45   (0.03)
+       2: 0.00 0.00 0.00 0.99   (0.20)
+       3: 0.00 0.47 0.00 0.53   (0.37)
+       4: 0.00 0.00 0.97 0.03   (0.40)
+  shuffled words in line (6 draws, variant A): mass mean 0.527 sd 0.008; ll mean -5.7002; run mean 1.449; z_graph +56.14, z_seq +161.90
+  true variant A: Viterbi accuracy of the graph's component 0.836, of the whole state 0.836
+
+--- shuffled A: 6000 words, 349 types, 673 lines, 31 pages; best variant A
+  A   ll -5.6997  setting strong, c 0.25, eps 0.1  z_wheel +5.14  lead +0.0432
+  B   ll -5.8179  setting strong, c 0.25, eps 0.1  z_wheel +0.69  lead -0.1182
+  C   ll -5.7651  setting medium, c 0.25, eps 0.1  z_wheel +3.78  lead -0.0654
+  D   ll -5.7429  setting strong, c 0.25, eps 0.1  z_wheel +3.36  lead -0.0432
+  A5  ll -5.6997  setting strong, c 0.25, eps 0.1  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.158, one piece without letters 0.279, a composition without letters 0.308, composable at all 0.990
+  wheel null: best-of-four mean -5.8157 sd 0.0231 (10 draws); z_wheel +5.03
+  A: best graph hands mass 0.532, above 0.28 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.154, half 0.049, no letter 0.209, escape 0.097; mean run 1.416
+     mass on hands of ring     0.532 map figure->ring 1->1 2->2 3->4 4->3
+     mass on gaze  of ring     0.464 map figure->ring 1->1 2->2 3->4 4->3
+     mass on stay  of ring     0.306
+     moves free                         ll -5.6997 (+0.0000 vs free)  BIC 68526.8  k 15
+     moves hands+loop on ring           ll -5.7482 (-0.0485 vs free)  BIC 69056.5  k 9
+     moves stay on ring                 ll -5.7733 (-0.0736 vs free)  BIC 69314.6  k 4
+     moves gaze+loop on ring            ll -5.7876 (-0.0879 vs free)  BIC 69512.4  k 7
+     moves hands on ring                ll -5.9582 (-0.2585 vs free)  BIC 71542.2  k 5
+     moves gaze on ring                 ll -6.2192 (-0.5195 vs free)  BIC 74656.7  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.00 0.23 0.49 0.28   (0.04)
+       2: 0.08 0.05 0.40 0.47   (0.12)
+       3: 0.04 0.14 0.31 0.51   (0.39)
+       4: 0.04 0.13 0.44 0.40   (0.45)
+  B: best graph hands mass 0.366, above 0.64 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.154, half 0.055, no letter 0.215, escape 0.071; mean run 1.353
+     mass on hands of quarter  0.366 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.185 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.272
+     moves free                         ll -5.8179 (+0.0000 vs free)  BIC 69944.9  k 15
+     moves stay on quarter              ll -5.8315 (-0.0136 vs free)  BIC 70012.3  k 4
+     moves hands+loop on quarter        ll -6.0039 (-0.1860 vs free)  BIC 72124.8  k 9
+     moves gaze+loop on quarter         ll -6.1330 (-0.3152 vs free)  BIC 73657.5  k 7
+     moves hands on quarter             ll -6.3487 (-0.5308 vs free)  BIC 76227.6  k 5
+     moves gaze on quarter              ll -6.6668 (-0.8489 vs free)  BIC 80027.3  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.25 0.29 0.13 0.33   (0.25)
+       2: 0.21 0.33 0.14 0.32   (0.31)
+       3: 0.28 0.35 0.11 0.26   (0.12)
+       4: 0.28 0.31 0.12 0.30   (0.32)
+  C: best graph hands mass 0.347, above 0.30 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.154, half 0.060, no letter 0.219, escape 0.057; mean run 1.411
+     mass on hands of quarter  0.347 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.199 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.250
+     moves free                         ll -5.7651 (+0.0000 vs free)  BIC 69520.5  k 39
+     moves stay on quarter              ll -5.7783 (-0.0132 vs free)  BIC 69583.1  k 28
+     moves hands+loop on quarter        ll -5.9910 (-0.2259 vs free)  BIC 72179.2  k 33
+     moves gaze+loop on quarter         ll -6.1232 (-0.3581 vs free)  BIC 73748.5  k 31
+     moves hands on quarter             ll -6.3298 (-0.5647 vs free)  BIC 76209.9  k 29
+     moves gaze on quarter              ll -6.6501 (-0.8850 vs free)  BIC 80035.6  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.31 0.30 0.14 0.25   (0.32)
+       2: 0.31 0.31 0.16 0.22   (0.30)
+       3: 0.37 0.33 0.12 0.17   (0.15)
+       4: 0.37 0.33 0.12 0.18   (0.23)
+  D: best graph hands mass 0.534, above 0.60 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.154, half 0.059, no letter 0.218, escape 0.099; mean run 1.443
+     mass on hands of output   0.534 map figure->ring 1->1 2->2 3->4 4->3
+     mass on gaze  of output   0.460 map figure->ring 1->1 2->2 3->4 4->3
+     mass on stay  of output   0.309
+     mass on hands of input    0.425 map figure->ring 1->1 2->2 3->3 4->4
+     mass on gaze  of input    0.317 map figure->ring 1->1 2->3 3->4 4->2
+     mass on stay  of input    0.315
+     moves hands+loop on input          ll -5.7416 (+0.0013 vs free)  BIC 69185.9  k 33
+     moves free                         ll -5.7429 (+0.0000 vs free)  BIC 69254.1  k 39
+     moves gaze+loop on input           ll -5.7448 (-0.0019 vs free)  BIC 69207.4  k 31
+     moves hands on input               ll -5.7466 (-0.0037 vs free)  BIC 69211.9  k 29
+     moves gaze on input                ll -5.7501 (-0.0072 vs free)  BIC 69236.2  k 27
+     moves stay on input                ll -5.7510 (-0.0081 vs free)  BIC 69255.8  k 28
+     moves hands+loop on output         ll -5.7950 (-0.0521 vs free)  BIC 69826.6  k 33
+     moves stay on output               ll -5.8221 (-0.0792 vs free)  BIC 70109.3  k 28
+     moves gaze+loop on output          ll -5.8344 (-0.0915 vs free)  BIC 70282.5  k 31
+     moves hands on output              ll -5.9992 (-0.2563 vs free)  BIC 72243.2  k 29
+     moves gaze on output               ll -6.2582 (-0.5153 vs free)  BIC 75332.8  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.00 0.31 0.45 0.24   (0.03)
+       2: 0.06 0.04 0.42 0.49   (0.13)
+       3: 0.03 0.14 0.30 0.53   (0.37)
+       4: 0.03 0.15 0.41 0.42   (0.46)
+  shuffled words in line (6 draws, variant A): mass mean 0.528 sd 0.022; ll mean -5.7013; run mean 1.458; z_graph +0.21, z_seq +1.05
+
+--- random A: 6000 words, 459 types, 673 lines, 31 pages; best variant A
+  A   ll -5.8118  setting strong, c 0.25, eps 0.1  z_wheel +5.92  lead +0.0256
+  B   ll -5.8374  setting strong, c 0.25, eps 0.1  z_wheel +0.06  lead -0.0256
+  C   ll -5.8763  setting medium, c 0.25, eps 0.1  z_wheel +2.48  lead -0.0644
+  D   ll -5.8752  setting strong, c 0.25, eps 0.1  z_wheel -0.75  lead -0.0633
+  A5  ll -5.8122  setting strong, c 0.25, eps 0.1  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.183, one piece without letters 0.312, a composition without letters 0.350, composable at all 0.994
+  wheel null: best-of-four mean -5.8322 sd 0.0057 (10 draws); z_wheel +3.60
+  A: best graph hands mass 0.447, above 0.34 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.171, half 0.062, no letter 0.242, escape 0.070; mean run 1.129
+     mass on hands of ring     0.447 map figure->ring 1->4 2->3 3->2 4->1
+     mass on gaze  of ring     0.335 map figure->ring 1->4 2->3 3->1 4->2
+     mass on stay  of ring     0.223
+     moves free                         ll -5.8118 (+0.0000 vs free)  BIC 69872.5  k 15
+     moves stay on ring                 ll -5.8176 (-0.0057 vs free)  BIC 69845.4  k 4
+     moves hands+loop on ring           ll -5.9669 (-0.1551 vs free)  BIC 71681.1  k 9
+     moves gaze+loop on ring            ll -6.1222 (-0.3104 vs free)  BIC 73527.4  k 7
+     moves hands on ring                ll -6.3511 (-0.5392 vs free)  BIC 76256.5  k 5
+     moves gaze on ring                 ll -6.9049 (-1.0930 vs free)  BIC 82884.4  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.29 0.29 0.25 0.17   (0.32)
+       2: 0.32 0.17 0.25 0.26   (0.23)
+       3: 0.39 0.22 0.21 0.17   (0.26)
+       4: 0.28 0.17 0.36 0.19   (0.19)
+  B: best graph hands mass 0.364, above 0.62 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.175, half 0.055, no letter 0.238, escape 0.065; mean run 1.517
+     mass on hands of quarter  0.364 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.229 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.282
+     moves stay on quarter              ll -5.8359 (+0.0016 vs free)  BIC 70065.3  k 4
+     moves free                         ll -5.8374 (+0.0000 vs free)  BIC 70179.8  k 15
+     moves hands+loop on quarter        ll -6.0154 (-0.1780 vs free)  BIC 72263.7  k 9
+     moves gaze+loop on quarter         ll -6.1047 (-0.2673 vs free)  BIC 73317.5  k 7
+     moves hands on quarter             ll -6.3041 (-0.4667 vs free)  BIC 75692.8  k 5
+     moves gaze on quarter              ll -6.6450 (-0.8075 vs free)  BIC 79765.7  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.29 0.27 0.21 0.23   (0.29)
+       2: 0.26 0.27 0.22 0.26   (0.25)
+       3: 0.25 0.28 0.23 0.23   (0.21)
+       4: 0.33 0.15 0.19 0.33   (0.25)
+  C: best graph hands mass 0.364, above 0.41 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.169, half 0.073, no letter 0.254, escape 0.040; mean run 1.201
+     mass on hands of quarter  0.364 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.238 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.271
+     moves stay on quarter              ll -5.8750 (+0.0013 vs free)  BIC 70743.9  k 28
+     moves free                         ll -5.8763 (+0.0000 vs free)  BIC 70854.7  k 39
+     moves hands+loop on quarter        ll -6.0607 (-0.1844 vs free)  BIC 73015.5  k 33
+     moves gaze+loop on quarter         ll -6.1468 (-0.2706 vs free)  BIC 74031.8  k 31
+     moves hands on quarter             ll -6.3411 (-0.4649 vs free)  BIC 76346.0  k 29
+     moves gaze on quarter              ll -6.6782 (-0.8019 vs free)  BIC 80373.4  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.32 0.27 0.22 0.19   (0.31)
+       2: 0.27 0.25 0.24 0.24   (0.24)
+       3: 0.26 0.30 0.24 0.20   (0.24)
+       4: 0.39 0.13 0.23 0.25   (0.22)
+  D: best graph hands mass 0.442, above 0.42 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.169, half 0.065, no letter 0.246, escape 0.067; mean run 1.223
+     mass on hands of output   0.442 map figure->ring 1->4 2->3 3->2 4->1
+     mass on gaze  of output   0.329 map figure->ring 1->4 2->3 3->1 4->2
+     mass on stay  of output   0.230
+     mass on hands of input    0.469 map figure->ring 1->3 2->2 3->4 4->1
+     mass on gaze  of input    0.398 map figure->ring 1->3 2->2 3->1 4->4
+     mass on stay  of input    0.350
+     moves gaze+loop on input           ll -5.8717 (+0.0035 vs free)  BIC 70729.5  k 31
+     moves hands+loop on input          ll -5.8730 (+0.0022 vs free)  BIC 70762.7  k 33
+     moves free                         ll -5.8752 (+0.0000 vs free)  BIC 70841.2  k 39
+     moves hands on input               ll -5.8764 (-0.0012 vs free)  BIC 70769.0  k 29
+     moves stay on output               ll -5.8788 (-0.0036 vs free)  BIC 70789.2  k 28
+     moves gaze on input                ll -5.8872 (-0.0121 vs free)  BIC 70881.6  k 27
+     moves stay on input                ll -5.8909 (-0.0157 vs free)  BIC 70934.1  k 28
+     moves hands+loop on output         ll -6.0351 (-0.1599 vs free)  BIC 72707.8  k 33
+     moves gaze+loop on output          ll -6.1874 (-0.3122 vs free)  BIC 74517.9  k 31
+     moves hands on output              ll -6.4206 (-0.5454 vs free)  BIC 77299.3  k 29
+     moves gaze on output               ll -6.9063 (-1.0312 vs free)  BIC 83111.0  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.29 0.32 0.23 0.17   (0.31)
+       2: 0.31 0.21 0.22 0.26   (0.25)
+       3: 0.38 0.26 0.18 0.17   (0.24)
+       4: 0.28 0.18 0.31 0.23   (0.20)
+  shuffled words in line (6 draws, variant A): mass mean 0.417 sd 0.012; ll mean -5.8144; run mean 1.254; z_graph +2.56, z_seq +1.76
+  true variant A: Viterbi accuracy of the graph's component 0.578, of the whole state 0.578
+
+--- plant B: 6000 words, 345 types, 673 lines, 31 pages; best variant B
+  A   ll -5.3985  setting strong, c 0.25, eps 0.1  z_wheel +0.19  lead -0.1881
+  B   ll -5.2103  setting strong, c 0.25, eps 0.1  z_wheel +19.34  lead +0.0525
+  C   ll -5.2628  setting strong, c 0.25, eps 0.1  z_wheel +16.78  lead -0.0525
+  D   ll -5.4268  setting strong, c 0.25, eps 0.1  z_wheel -0.28  lead -0.2164
+  A5  ll -5.3987  setting strong, c 0.25, eps 0.1  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.213, one piece without letters 0.304, a composition without letters 0.331, composable at all 0.990
+  wheel null: best-of-four mean -5.3887 sd 0.0159 (10 draws); z_wheel +11.23
+  A: best graph hands mass 0.411, above 0.23 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.203, half 0.047, no letter 0.260, escape 0.063; mean run 1.350
+     mass on hands of ring     0.411 map figure->ring 1->4 2->3 3->2 4->1
+     mass on gaze  of ring     0.283 map figure->ring 1->4 2->3 3->1 4->2
+     mass on stay  of ring     0.250
+     moves stay on ring                 ll -5.3979 (+0.0005 vs free)  BIC 64810.2  k 4
+     moves free                         ll -5.3985 (+0.0000 vs free)  BIC 64912.2  k 15
+     moves hands+loop on ring           ll -5.5873 (-0.1888 vs free)  BIC 67126.2  k 9
+     moves gaze+loop on ring            ll -5.7093 (-0.3109 vs free)  BIC 68572.9  k 7
+     moves hands on ring                ll -5.9903 (-0.5919 vs free)  BIC 71927.5  k 5
+     moves gaze on ring                 ll -6.4587 (-1.0602 vs free)  BIC 77530.2  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.24 0.29 0.24 0.23   (0.29)
+       2: 0.26 0.30 0.22 0.22   (0.25)
+       3: 0.35 0.26 0.20 0.19   (0.23)
+       4: 0.33 0.18 0.24 0.25   (0.22)
+  B: best graph hands mass 0.996, above 0.99 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.202, half 0.043, no letter 0.253, escape 0.074; mean run 1.000
+     mass on hands of quarter  0.996 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.585 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.002
+     moves hands on quarter             ll -5.2094 (+0.0009 vs free)  BIC 62556.9  k 5
+     moves hands+loop on quarter        ll -5.2102 (+0.0001 vs free)  BIC 62600.8  k 9
+     moves free                         ll -5.2103 (+0.0000 vs free)  BIC 62654.7  k 15
+     moves stay on quarter              ll -5.3648 (-0.1545 vs free)  BIC 64413.0  k 4
+     moves gaze+loop on quarter         ll -5.4527 (-0.2424 vs free)  BIC 65493.7  k 7
+     moves gaze on quarter              ll -5.7166 (-0.5062 vs free)  BIC 68625.1  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.00 0.37 0.05 0.58   (0.03)
+       2: 0.00 0.00 0.00 1.00   (0.20)
+       3: 0.00 0.50 0.00 0.50   (0.38)
+       4: 0.00 0.00 0.99 0.00   (0.39)
+  C: best graph hands mass 0.991, above 0.99 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.206, half 0.043, no letter 0.255, escape 0.058; mean run 1.331
+     mass on hands of quarter  0.991 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.582 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.002
+     moves hands on quarter             ll -5.2615 (+0.0013 vs free)  BIC 63390.8  k 29
+     moves hands+loop on quarter        ll -5.2621 (+0.0008 vs free)  BIC 63432.1  k 33
+     moves free                         ll -5.2628 (+0.0000 vs free)  BIC 63493.5  k 39
+     moves stay on quarter              ll -5.4021 (-0.1393 vs free)  BIC 65069.0  k 28
+     moves gaze+loop on quarter         ll -5.5037 (-0.2408 vs free)  BIC 66313.9  k 31
+     moves gaze on quarter              ll -5.7809 (-0.5181 vs free)  BIC 69605.9  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.00 0.35 0.13 0.52   (0.03)
+       2: 0.00 0.00 0.01 0.99   (0.21)
+       3: 0.00 0.50 0.00 0.50   (0.37)
+       4: 0.00 0.00 1.00 0.00   (0.38)
+  D: best graph hands mass 0.398, above 0.24 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.201, half 0.050, no letter 0.266, escape 0.069; mean run 1.592
+     mass on hands of output   0.398 map figure->ring 1->4 2->1 3->3 4->2
+     mass on gaze  of output   0.291 map figure->ring 1->4 2->1 3->2 4->3
+     mass on stay  of output   0.283
+     mass on hands of input    0.419 map figure->ring 1->3 2->1 3->4 4->2
+     mass on gaze  of input    0.323 map figure->ring 1->3 2->1 3->2 4->4
+     mass on stay  of input    0.381
+     moves gaze+loop on input           ll -5.4233 (+0.0035 vs free)  BIC 65349.4  k 31
+     moves hands+loop on input          ll -5.4235 (+0.0033 vs free)  BIC 65369.1  k 33
+     moves free                         ll -5.4268 (+0.0000 vs free)  BIC 65460.8  k 39
+     moves stay on output               ll -5.4317 (-0.0049 vs free)  BIC 65424.3  k 28
+     moves hands on input               ll -5.4375 (-0.0107 vs free)  BIC 65502.0  k 29
+     moves stay on input                ll -5.4413 (-0.0145 vs free)  BIC 65539.2  k 28
+     moves gaze on input                ll -5.4435 (-0.0167 vs free)  BIC 65556.6  k 27
+     moves hands+loop on output         ll -5.6400 (-0.2132 vs free)  BIC 67967.2  k 33
+     moves gaze+loop on output          ll -5.8131 (-0.3863 vs free)  BIC 70026.8  k 31
+     moves hands on output              ll -6.0833 (-0.6565 vs free)  BIC 73251.6  k 29
+     moves gaze on output               ll -6.6391 (-1.2124 vs free)  BIC 79904.6  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.21 0.36 0.21 0.22   (0.25)
+       2: 0.21 0.40 0.20 0.19   (0.32)
+       3: 0.29 0.34 0.19 0.18   (0.21)
+       4: 0.29 0.20 0.21 0.30   (0.22)
+  shuffled words in line (6 draws, variant B): mass mean 0.521 sd 0.019; ll mean -5.3335; run mean 1.185; z_graph +24.97, z_seq +61.99
+  true variant B: Viterbi accuracy of the graph's component 0.840, of the whole state 0.840
+
+--- shuffled B: 6000 words, 345 types, 673 lines, 31 pages; best variant B
+  A   ll -5.4009  setting strong, c 0.25, eps 0.1  z_wheel +2.85  lead -0.0692
+  B   ll -5.3316  setting strong, c 0.25, eps 0.1  z_wheel +7.03  lead +0.0548
+  C   ll -5.3865  setting strong, c 0.25, eps 0.1  z_wheel +5.35  lead -0.0548
+  D   ll -5.4341  setting strong, c 0.25, eps 0.1  z_wheel -0.41  lead -0.1025
+  A5  ll -5.4011  setting strong, c 0.25, eps 0.1  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.213, one piece without letters 0.304, a composition without letters 0.331, composable at all 0.990
+  wheel null: best-of-four mean -5.4076 sd 0.0081 (10 draws); z_wheel +9.38
+  A: best graph hands mass 0.401, above 0.48 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.204, half 0.047, no letter 0.261, escape 0.062; mean run 1.368
+     mass on hands of ring     0.401 map figure->ring 1->4 2->2 3->3 4->1
+     mass on gaze  of ring     0.281 map figure->ring 1->2 2->4 3->1 4->3
+     mass on stay  of ring     0.257
+     moves stay on ring                 ll -5.3983 (+0.0025 vs free)  BIC 64814.6  k 4
+     moves free                         ll -5.4009 (+0.0000 vs free)  BIC 64940.8  k 15
+     moves hands+loop on ring           ll -5.5889 (-0.1880 vs free)  BIC 67144.9  k 9
+     moves gaze+loop on ring            ll -5.7127 (-0.3118 vs free)  BIC 68613.3  k 7
+     moves hands on ring                ll -5.9284 (-0.5275 vs free)  BIC 71183.9  k 5
+     moves gaze on ring                 ll -6.2345 (-0.8337 vs free)  BIC 74840.6  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.29 0.22 0.27 0.22   (0.29)
+       2: 0.25 0.29 0.23 0.23   (0.25)
+       3: 0.31 0.26 0.21 0.23   (0.23)
+       4: 0.33 0.24 0.20 0.23   (0.22)
+  B: best graph hands mass 0.512, above 0.94 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.205, half 0.043, no letter 0.258, escape 0.065; mean run 1.169
+     mass on hands of quarter  0.512 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.426 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.261
+     moves free                         ll -5.3316 (+0.0000 vs free)  BIC 64110.3  k 15
+     moves stay on quarter              ll -5.3797 (-0.0481 vs free)  BIC 64591.6  k 4
+     moves hands+loop on quarter        ll -5.3980 (-0.0664 vs free)  BIC 64854.6  k 9
+     moves gaze+loop on quarter         ll -5.5111 (-0.1795 vs free)  BIC 66194.3  k 7
+     moves hands on quarter             ll -5.5179 (-0.1863 vs free)  BIC 66258.7  k 5
+     moves gaze on quarter              ll -5.8386 (-0.5070 vs free)  BIC 70089.8  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.01 0.14 0.58 0.28   (0.03)
+       2: 0.03 0.15 0.44 0.38   (0.21)
+       3: 0.04 0.23 0.30 0.43   (0.39)
+       4: 0.03 0.23 0.44 0.30   (0.37)
+  C: best graph hands mass 0.505, above 0.94 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.211, half 0.044, no letter 0.261, escape 0.052; mean run 1.332
+     mass on hands of quarter  0.505 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.415 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.257
+     moves free                         ll -5.3865 (+0.0000 vs free)  BIC 64977.2  k 39
+     moves stay on quarter              ll -5.4272 (-0.0407 vs free)  BIC 65369.8  k 28
+     moves hands+loop on quarter        ll -5.4547 (-0.0682 vs free)  BIC 65743.4  k 33
+     moves gaze+loop on quarter         ll -5.5691 (-0.1826 vs free)  BIC 67098.3  k 31
+     moves hands on quarter             ll -5.5857 (-0.1992 vs free)  BIC 67280.3  k 29
+     moves gaze on quarter              ll -5.9085 (-0.5220 vs free)  BIC 71137.3  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.01 0.18 0.53 0.28   (0.05)
+       2: 0.04 0.16 0.45 0.36   (0.21)
+       3: 0.05 0.23 0.34 0.38   (0.41)
+       4: 0.04 0.23 0.47 0.26   (0.33)
+  D: best graph hands mass 0.395, above 0.47 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.200, half 0.051, no letter 0.266, escape 0.068; mean run 1.518
+     mass on hands of output   0.395 map figure->ring 1->3 2->1 3->4 4->2
+     mass on gaze  of output   0.268 map figure->ring 1->4 2->1 3->2 4->3
+     mass on stay  of output   0.272
+     mass on hands of input    0.434 map figure->ring 1->3 2->1 3->4 4->2
+     mass on gaze  of input    0.338 map figure->ring 1->3 2->1 3->2 4->4
+     mass on stay  of input    0.335
+     moves hands+loop on input          ll -5.4320 (+0.0022 vs free)  BIC 65470.6  k 33
+     moves gaze+loop on input           ll -5.4324 (+0.0017 vs free)  BIC 65458.5  k 31
+     moves free                         ll -5.4341 (+0.0000 vs free)  BIC 65549.0  k 39
+     moves stay on output               ll -5.4345 (-0.0003 vs free)  BIC 65457.2  k 28
+     moves hands on input               ll -5.4362 (-0.0021 vs free)  BIC 65487.2  k 29
+     moves stay on input                ll -5.4433 (-0.0091 vs free)  BIC 65562.9  k 28
+     moves gaze on input                ll -5.4443 (-0.0102 vs free)  BIC 65566.4  k 27
+     moves hands+loop on output         ll -5.7010 (-0.2668 vs free)  BIC 68698.7  k 33
+     moves gaze+loop on output          ll -5.8280 (-0.3938 vs free)  BIC 70205.3  k 31
+     moves hands on output              ll -6.1169 (-0.6828 vs free)  BIC 73655.5  k 29
+     moves gaze on output               ll -6.6555 (-1.2214 vs free)  BIC 80101.1  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.25 0.29 0.24 0.22   (0.25)
+       2: 0.22 0.36 0.20 0.22   (0.31)
+       3: 0.28 0.33 0.19 0.20   (0.22)
+       4: 0.28 0.29 0.19 0.24   (0.22)
+  shuffled words in line (6 draws, variant B): mass mean 0.506 sd 0.024; ll mean -5.3338; run mean 1.206; z_graph +0.25, z_seq +0.77
+
+--- random B: 6000 words, 358 types, 673 lines, 31 pages; best variant A
+  A   ll -5.3701  setting medium, c 0.25, eps 0.1  z_wheel +0.75  lead +0.0143
+  B   ll -5.3845  setting strong, c 0.25, eps 0.1  z_wheel +0.12  lead -0.0143
+  C   ll -5.4031  setting medium, c 0.25, eps 0.1  z_wheel +1.07  lead -0.0329
+  D   ll -5.3941  setting medium, c 0.25, eps 0.1  z_wheel -0.24  lead -0.0240
+  A5  ll -5.3707  setting strong, c 0.25, eps 0.1  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.184, one piece without letters 0.288, a composition without letters 0.315, composable at all 0.992
+  wheel null: best-of-four mean -5.3750 sd 0.0134 (10 draws); z_wheel +0.36
+  A: best graph hands mass 0.468, above 0.40 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.157, half 0.053, no letter 0.222, escape 0.062; mean run 1.378
+     mass on hands of ring     0.468 map figure->ring 1->4 2->3 3->2 4->1
+     mass on gaze  of ring     0.336 map figure->ring 1->4 2->3 3->1 4->2
+     mass on stay  of ring     0.254
+     moves free                         ll -5.3701 (+0.0000 vs free)  BIC 64571.8  k 15
+     moves stay on ring                 ll -5.3858 (-0.0157 vs free)  BIC 64664.5  k 4
+     moves hands+loop on ring           ll -5.4547 (-0.0846 vs free)  BIC 65535.2  k 9
+     moves gaze+loop on ring            ll -5.5595 (-0.1894 vs free)  BIC 66775.1  k 7
+     moves hands on ring                ll -5.6980 (-0.3279 vs free)  BIC 68419.2  k 5
+     moves gaze on ring                 ll -6.1156 (-0.7455 vs free)  BIC 73413.7  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.29 0.37 0.22 0.13   (0.35)
+       2: 0.37 0.31 0.23 0.09   (0.34)
+       3: 0.35 0.32 0.20 0.13   (0.20)
+       4: 0.50 0.32 0.12 0.07   (0.11)
+  B: best graph hands mass 0.371, above 0.41 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.167, half 0.045, no letter 0.220, escape 0.069; mean run 1.373
+     mass on hands of quarter  0.371 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.240 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.253
+     moves free                         ll -5.3845 (+0.0000 vs free)  BIC 64743.9  k 15
+     moves stay on quarter              ll -5.3887 (-0.0043 vs free)  BIC 64699.4  k 4
+     moves hands+loop on quarter        ll -5.5221 (-0.1376 vs free)  BIC 66343.2  k 9
+     moves gaze+loop on quarter         ll -5.5915 (-0.2071 vs free)  BIC 67159.0  k 7
+     moves hands on quarter             ll -5.8140 (-0.4295 vs free)  BIC 69811.2  k 5
+     moves gaze on quarter              ll -6.0627 (-0.6782 vs free)  BIC 72778.0  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.36 0.22 0.30 0.13   (0.32)
+       2: 0.22 0.29 0.13 0.35   (0.22)
+       3: 0.26 0.20 0.14 0.40   (0.22)
+       4: 0.40 0.20 0.22 0.19   (0.25)
+  C: best graph hands mass 0.345, above 0.21 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.163, half 0.054, no letter 0.225, escape 0.052; mean run 1.160
+     mass on hands of quarter  0.345 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.236 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.253
+     moves free                         ll -5.4031 (+0.0000 vs free)  BIC 65175.9  k 39
+     moves stay on quarter              ll -5.4060 (-0.0029 vs free)  BIC 65115.1  k 28
+     moves hands+loop on quarter        ll -5.5307 (-0.1277 vs free)  BIC 66656.0  k 33
+     moves gaze+loop on quarter         ll -5.6002 (-0.1971 vs free)  BIC 67471.5  k 31
+     moves hands on quarter             ll -5.8091 (-0.4060 vs free)  BIC 69961.5  k 29
+     moves gaze on quarter              ll -6.0574 (-0.6543 vs free)  BIC 72923.6  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.36 0.19 0.34 0.12   (0.31)
+       2: 0.25 0.30 0.16 0.29   (0.22)
+       3: 0.28 0.19 0.15 0.38   (0.24)
+       4: 0.37 0.22 0.22 0.18   (0.24)
+  D: best graph hands mass 0.459, above 0.40 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.157, half 0.054, no letter 0.227, escape 0.055; mean run 1.499
+     mass on hands of output   0.459 map figure->ring 1->4 2->3 3->2 4->1
+     mass on gaze  of output   0.336 map figure->ring 1->4 2->3 3->2 4->1
+     mass on stay  of output   0.260
+     mass on hands of input    0.460 map figure->ring 1->3 2->4 3->1 4->2
+     mass on gaze  of input    0.354 map figure->ring 1->3 2->4 3->1 4->2
+     mass on stay  of input    0.315
+     moves hands+loop on input          ll -5.3927 (+0.0014 vs free)  BIC 64999.5  k 33
+     moves gaze+loop on input           ll -5.3935 (+0.0007 vs free)  BIC 64991.2  k 31
+     moves free                         ll -5.3941 (+0.0000 vs free)  BIC 65068.7  k 39
+     moves hands on input               ll -5.3946 (-0.0005 vs free)  BIC 64988.0  k 29
+     moves gaze on input                ll -5.3975 (-0.0034 vs free)  BIC 65005.4  k 27
+     moves stay on input                ll -5.4041 (-0.0100 vs free)  BIC 65092.9  k 28
+     moves stay on output               ll -5.4144 (-0.0203 vs free)  BIC 65216.4  k 28
+     moves hands+loop on output         ll -5.4859 (-0.0918 vs free)  BIC 66118.1  k 33
+     moves gaze+loop on output          ll -5.5959 (-0.2018 vs free)  BIC 67421.0  k 31
+     moves hands on output              ll -5.7413 (-0.3472 vs free)  BIC 69148.4  k 29
+     moves gaze on output               ll -6.1929 (-0.7988 vs free)  BIC 74550.0  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.26 0.41 0.20 0.13   (0.32)
+       2: 0.32 0.37 0.21 0.11   (0.38)
+       3: 0.32 0.38 0.18 0.12   (0.19)
+       4: 0.48 0.36 0.11 0.05   (0.11)
+  shuffled words in line (6 draws, variant A): mass mean 0.450 sd 0.008; ll mean -5.3703; run mean 1.454; z_graph +2.35, z_seq +0.13
+  true variant B: Viterbi accuracy of the graph's component 0.445, of the whole state 0.445
+
+--- plant C: 6000 words, 346 types, 673 lines, 31 pages; best variant B
+  A   ll -5.4812  setting strong, c 0.25, eps 0.01  z_wheel +7.29  lead -0.1877
+  B   ll -5.2936  setting strong, c 0.25, eps 0.01  z_wheel +18.23  lead +0.0246
+  C   ll -5.3181  setting medium, c 0.25, eps 0.01  z_wheel +15.24  lead -0.0246
+  D   ll -5.5181  setting strong, c 0.25, eps 0.01  z_wheel +0.25  lead -0.2245
+  A5  ll -5.4815  setting strong, c 0.25, eps 0.01  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.233, one piece without letters 0.354, a composition without letters 0.378, composable at all 0.995
+  wheel null: best-of-four mean -5.5081 sd 0.0119 (10 draws); z_wheel +18.01
+  A: best graph hands mass 0.436, above 0.71 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.227, half 0.063, no letter 0.295, escape 0.010; mean run 1.316
+     mass on hands of ring     0.436 map figure->ring 1->2 2->3 3->1 4->4
+     mass on gaze  of ring     0.314 map figure->ring 1->2 2->3 3->4 4->1
+     mass on stay  of ring     0.250
+     moves free                         ll -5.4812 (+0.0000 vs free)  BIC 65905.5  k 15
+     moves stay on ring                 ll -5.4879 (-0.0066 vs free)  BIC 65889.0  k 4
+     moves hands+loop on ring           ll -5.6784 (-0.1971 vs free)  BIC 68218.6  k 9
+     moves gaze+loop on ring            ll -5.8930 (-0.4117 vs free)  BIC 70776.7  k 7
+     moves hands on ring                ll -6.0848 (-0.6036 vs free)  BIC 73061.5  k 5
+     moves gaze on ring                 ll -6.7062 (-1.2250 vs free)  BIC 80500.8  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.29 0.12 0.28 0.32   (0.29)
+       2: 0.26 0.13 0.33 0.28   (0.15)
+       3: 0.27 0.18 0.22 0.33   (0.26)
+       4: 0.29 0.16 0.25 0.30   (0.30)
+  B: best graph hands mass 0.987, above 0.99 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.222, half 0.055, no letter 0.281, escape 0.012; mean run 1.001
+     mass on hands of quarter  0.987 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.576 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.004
+     moves free                         ll -5.2936 (+0.0000 vs free)  BIC 63653.4  k 15
+     moves hands+loop on quarter        ll -5.2942 (-0.0007 vs free)  BIC 63609.2  k 9
+     moves hands on quarter             ll -5.2947 (-0.0011 vs free)  BIC 63579.6  k 5
+     moves stay on quarter              ll -5.4745 (-0.1809 vs free)  BIC 65728.6  k 4
+     moves gaze+loop on quarter         ll -5.6679 (-0.3744 vs free)  BIC 68076.1  k 7
+     moves gaze on quarter              ll -6.1220 (-0.8285 vs free)  BIC 73490.7  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.00 0.46 0.00 0.54   (0.03)
+       2: 0.00 0.01 0.01 0.98   (0.22)
+       3: 0.00 0.50 0.00 0.50   (0.36)
+       4: 0.00 0.02 0.98 0.00   (0.39)
+  C: best graph hands mass 0.984, above 0.99 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.223, half 0.059, no letter 0.285, escape 0.011; mean run 1.281
+     mass on hands of quarter  0.984 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.575 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.005
+     moves free                         ll -5.3181 (+0.0000 vs free)  BIC 64157.0  k 39
+     moves hands+loop on quarter        ll -5.3186 (-0.0005 vs free)  BIC 64110.7  k 33
+     moves hands on quarter             ll -5.3192 (-0.0010 vs free)  BIC 64082.5  k 29
+     moves stay on quarter              ll -5.4915 (-0.1734 vs free)  BIC 66142.0  k 28
+     moves gaze+loop on quarter         ll -5.6884 (-0.3703 vs free)  BIC 68531.0  k 31
+     moves gaze on quarter              ll -6.1812 (-0.8630 vs free)  BIC 74409.0  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.00 0.49 0.00 0.51   (0.03)
+       2: 0.00 0.01 0.02 0.97   (0.22)
+       3: 0.00 0.50 0.01 0.48   (0.37)
+       4: 0.00 0.02 0.98 0.00   (0.38)
+  D: best graph hands mass 0.432, above 0.61 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.228, half 0.077, no letter 0.314, escape 0.010; mean run 1.240
+     mass on hands of output   0.432 map figure->ring 1->2 2->3 3->1 4->4
+     mass on gaze  of output   0.308 map figure->ring 1->2 2->3 3->4 4->1
+     mass on stay  of output   0.232
+     mass on hands of input    0.427 map figure->ring 1->3 2->1 3->4 4->2
+     mass on gaze  of input    0.314 map figure->ring 1->1 2->3 3->2 4->4
+     mass on stay  of input    0.332
+     moves hands+loop on input          ll -5.5155 (+0.0026 vs free)  BIC 66472.9  k 33
+     moves gaze+loop on input           ll -5.5156 (+0.0025 vs free)  BIC 66457.3  k 31
+     moves stay on output               ll -5.5179 (+0.0002 vs free)  BIC 66458.7  k 28
+     moves free                         ll -5.5181 (+0.0000 vs free)  BIC 66556.4  k 39
+     moves stay on input                ll -5.5239 (-0.0058 vs free)  BIC 66529.9  k 28
+     moves hands on input               ll -5.5250 (-0.0069 vs free)  BIC 66552.1  k 29
+     moves gaze on input                ll -5.5290 (-0.0109 vs free)  BIC 66582.7  k 27
+     moves hands+loop on output         ll -5.7319 (-0.2138 vs free)  BIC 69069.4  k 33
+     moves gaze+loop on output          ll -5.9375 (-0.4195 vs free)  BIC 71520.2  k 31
+     moves hands on output              ll -6.1346 (-0.6165 vs free)  BIC 73867.9  k 29
+     moves gaze on output               ll -6.7315 (-1.2134 vs free)  BIC 81012.6  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.26 0.15 0.24 0.35   (0.26)
+       2: 0.23 0.15 0.30 0.32   (0.19)
+       3: 0.25 0.22 0.20 0.33   (0.24)
+       4: 0.26 0.23 0.22 0.28   (0.31)
+  shuffled words in line (6 draws, variant B): mass mean 0.504 sd 0.014; ll mean -5.4360; run mean 1.208; z_graph +33.74, z_seq +110.21
+  true variant C: Viterbi accuracy of the graph's component 0.849, of the whole state 0.673
+
+--- shuffled C: 6000 words, 346 types, 673 lines, 31 pages; best variant B
+  A   ll -5.4812  setting strong, c 0.25, eps 0.01  z_wheel +1.98  lead -0.0468
+  B   ll -5.4344  setting strong, c 0.25, eps 0.01  z_wheel +6.85  lead +0.0265
+  C   ll -5.4609  setting medium, c 0.25, eps 0.01  z_wheel +3.58  lead -0.0265
+  D   ll -5.5209  setting strong, c 0.25, eps 0.01  z_wheel +0.52  lead -0.0865
+  A5  ll -5.4815  setting strong, c 0.25, eps 0.01  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.233, one piece without letters 0.354, a composition without letters 0.378, composable at all 0.995
+  wheel null: best-of-four mean -5.5047 sd 0.0127 (10 draws); z_wheel +5.55
+  A: best graph hands mass 0.436, above 0.66 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.226, half 0.063, no letter 0.295, escape 0.010; mean run 1.241
+     mass on hands of ring     0.436 map figure->ring 1->2 2->3 3->1 4->4
+     mass on gaze  of ring     0.307 map figure->ring 1->2 2->4 3->1 4->3
+     mass on stay  of ring     0.248
+     moves free                         ll -5.4812 (+0.0000 vs free)  BIC 65904.4  k 15
+     moves stay on ring                 ll -5.4882 (-0.0071 vs free)  BIC 65893.4  k 4
+     moves hands+loop on ring           ll -5.6483 (-0.1672 vs free)  BIC 67858.1  k 9
+     moves gaze+loop on ring            ll -5.8940 (-0.4128 vs free)  BIC 70788.8  k 7
+     moves hands on ring                ll -6.0420 (-0.5608 vs free)  BIC 72547.2  k 5
+     moves gaze on ring                 ll -6.7558 (-1.2747 vs free)  BIC 81096.1  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.27 0.14 0.28 0.31   (0.29)
+       2: 0.25 0.14 0.26 0.35   (0.15)
+       3: 0.30 0.15 0.26 0.30   (0.26)
+       4: 0.32 0.17 0.24 0.27   (0.30)
+  B: best graph hands mass 0.512, above 0.96 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.226, half 0.063, no letter 0.293, escape 0.010; mean run 1.157
+     mass on hands of quarter  0.512 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.410 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.264
+     moves free                         ll -5.4344 (+0.0000 vs free)  BIC 65343.1  k 15
+     moves stay on quarter              ll -5.4918 (-0.0575 vs free)  BIC 65937.0  k 4
+     moves hands+loop on quarter        ll -5.5397 (-0.1054 vs free)  BIC 66555.1  k 9
+     moves gaze+loop on quarter         ll -5.7189 (-0.2845 vs free)  BIC 68688.0  k 7
+     moves hands on quarter             ll -5.8054 (-0.3710 vs free)  BIC 69708.6  k 5
+     moves gaze on quarter              ll -6.2445 (-0.8101 vs free)  BIC 74959.9  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.01 0.17 0.45 0.36   (0.02)
+       2: 0.04 0.18 0.39 0.39   (0.24)
+       3: 0.02 0.25 0.29 0.43   (0.36)
+       4: 0.02 0.26 0.42 0.30   (0.37)
+  C: best graph hands mass 0.502, above 0.94 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.227, half 0.065, no letter 0.296, escape 0.009; mean run 1.260
+     mass on hands of quarter  0.502 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.408 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.268
+     moves free                         ll -5.4609 (+0.0000 vs free)  BIC 65869.9  k 39
+     moves stay on quarter              ll -5.5123 (-0.0515 vs free)  BIC 66391.7  k 28
+     moves hands+loop on quarter        ll -5.5677 (-0.1069 vs free)  BIC 67099.9  k 33
+     moves gaze+loop on quarter         ll -5.7476 (-0.2867 vs free)  BIC 69240.9  k 31
+     moves hands on quarter             ll -5.8573 (-0.3964 vs free)  BIC 70539.7  k 29
+     moves gaze on quarter              ll -6.3063 (-0.8454 vs free)  BIC 75910.1  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.06 0.20 0.40 0.33   (0.03)
+       2: 0.04 0.19 0.40 0.36   (0.23)
+       3: 0.03 0.24 0.33 0.40   (0.38)
+       4: 0.03 0.26 0.44 0.28   (0.35)
+  D: best graph hands mass 0.436, above 0.48 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.228, half 0.076, no letter 0.311, escape 0.010; mean run 1.168
+     mass on hands of output   0.436 map figure->ring 1->2 2->3 3->1 4->4
+     mass on gaze  of output   0.298 map figure->ring 1->2 2->4 3->1 4->3
+     mass on stay  of output   0.227
+     mass on hands of input    0.429 map figure->ring 1->3 2->1 3->4 4->2
+     mass on gaze  of input    0.316 map figure->ring 1->3 2->1 3->2 4->4
+     mass on stay  of input    0.283
+     moves free                         ll -5.5209 (+0.0000 vs free)  BIC 66590.4  k 39
+     moves stay on output               ll -5.5214 (-0.0005 vs free)  BIC 66500.1  k 28
+     moves hands+loop on input          ll -5.5217 (-0.0008 vs free)  BIC 66547.4  k 33
+     moves gaze+loop on input           ll -5.5220 (-0.0011 vs free)  BIC 66534.1  k 31
+     moves stay on input                ll -5.5248 (-0.0039 vs free)  BIC 66541.6  k 28
+     moves hands on input               ll -5.5250 (-0.0041 vs free)  BIC 66552.5  k 29
+     moves gaze on input                ll -5.5335 (-0.0125 vs free)  BIC 66636.4  k 27
+     moves hands+loop on output         ll -5.7009 (-0.1800 vs free)  BIC 68698.4  k 33
+     moves gaze+loop on output          ll -5.9529 (-0.4320 vs free)  BIC 71704.8  k 31
+     moves hands on output              ll -6.0900 (-0.5690 vs free)  BIC 73331.7  k 29
+     moves gaze on output               ll -6.8068 (-1.2859 vs free)  BIC 81916.3  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.25 0.17 0.26 0.32   (0.26)
+       2: 0.22 0.16 0.23 0.39   (0.19)
+       3: 0.27 0.19 0.23 0.31   (0.24)
+       4: 0.29 0.24 0.23 0.25   (0.31)
+  shuffled words in line (6 draws, variant B): mass mean 0.511 sd 0.018; ll mean -5.4341; run mean 1.187; z_graph +0.05, z_seq -0.26
+
+--- random C: 6000 words, 361 types, 673 lines, 31 pages; best variant A
+  A   ll -5.4331  setting strong, c 0.25, eps 0.1  z_wheel +1.11  lead +0.0126
+  B   ll -5.4458  setting strong, c 0.25, eps 0.01  z_wheel +0.17  lead -0.0126
+  C   ll -5.4630  setting medium, c 0.25, eps 0.01  z_wheel +1.68  lead -0.0299
+  D   ll -5.4737  setting medium, c 0.25, eps 0.01  z_wheel -0.86  lead -0.0406
+  A5  ll -5.4329  setting strong, c 0.25, eps 0.01  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.181, one piece without letters 0.295, a composition without letters 0.320, composable at all 0.993
+  wheel null: best-of-four mean -5.4397 sd 0.0082 (10 draws); z_wheel +0.80
+  A: best graph hands mass 0.423, above 0.13 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.177, half 0.062, no letter 0.244, escape 0.059; mean run 1.132
+     mass on hands of ring     0.423 map figure->ring 1->2 2->4 3->3 4->1
+     mass on gaze  of ring     0.289 map figure->ring 1->1 2->2 3->4 4->3
+     mass on stay  of ring     0.217
+     moves free                         ll -5.4331 (+0.0000 vs free)  BIC 65328.2  k 15
+     moves stay on ring                 ll -5.4336 (-0.0004 vs free)  BIC 65237.6  k 4
+     moves hands+loop on ring           ll -5.5503 (-0.1172 vs free)  BIC 66681.9  k 9
+     moves gaze+loop on ring            ll -5.7827 (-0.3495 vs free)  BIC 69453.1  k 7
+     moves hands on ring                ll -5.8376 (-0.4044 vs free)  BIC 70094.1  k 5
+     moves gaze on ring                 ll -6.4475 (-1.0143 vs free)  BIC 77395.7  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.28 0.25 0.27 0.20   (0.28)
+       2: 0.26 0.14 0.28 0.31   (0.21)
+       3: 0.26 0.22 0.22 0.31   (0.26)
+       4: 0.32 0.17 0.29 0.21   (0.25)
+  B: best graph hands mass 0.372, above 0.14 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.177, half 0.060, no letter 0.242, escape 0.011; mean run 1.242
+     mass on hands of quarter  0.372 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.251 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.244
+     moves stay on quarter              ll -5.4456 (+0.0002 vs free)  BIC 65381.5  k 4
+     moves free                         ll -5.4458 (+0.0000 vs free)  BIC 65479.7  k 15
+     moves hands+loop on quarter        ll -5.6882 (-0.2424 vs free)  BIC 68336.4  k 9
+     moves gaze+loop on quarter         ll -5.8447 (-0.3989 vs free)  BIC 70197.2  k 7
+     moves hands on quarter             ll -6.0590 (-0.6132 vs free)  BIC 72751.5  k 5
+     moves gaze on quarter              ll -6.5219 (-1.0762 vs free)  BIC 78289.1  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.22 0.28 0.30 0.20   (0.27)
+       2: 0.29 0.26 0.22 0.23   (0.24)
+       3: 0.29 0.25 0.21 0.25   (0.25)
+       4: 0.24 0.21 0.25 0.29   (0.24)
+  C: best graph hands mass 0.357, above 0.12 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.175, half 0.066, no letter 0.251, escape 0.011; mean run 1.183
+     mass on hands of quarter  0.357 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.238 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.256
+     moves stay on quarter              ll -5.4626 (+0.0004 vs free)  BIC 65794.9  k 28
+     moves free                         ll -5.4630 (+0.0000 vs free)  BIC 65895.6  k 39
+     moves hands+loop on quarter        ll -5.7006 (-0.2376 vs free)  BIC 68694.3  k 33
+     moves gaze+loop on quarter         ll -5.8596 (-0.3966 vs free)  BIC 70585.3  k 31
+     moves hands on quarter             ll -6.0717 (-0.6087 vs free)  BIC 73112.5  k 29
+     moves gaze on quarter              ll -6.5540 (-1.0909 vs free)  BIC 78882.5  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.26 0.25 0.30 0.19   (0.29)
+       2: 0.30 0.25 0.22 0.23   (0.25)
+       3: 0.30 0.25 0.24 0.21   (0.25)
+       4: 0.25 0.20 0.27 0.28   (0.21)
+  D: best graph hands mass 0.423, above 0.12 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.173, half 0.069, no letter 0.254, escape 0.011; mean run 1.155
+     mass on hands of output   0.423 map figure->ring 1->2 2->4 3->3 4->1
+     mass on gaze  of output   0.294 map figure->ring 1->2 2->4 3->1 4->3
+     mass on stay  of output   0.222
+     mass on hands of input    0.411 map figure->ring 1->3 2->4 3->2 4->1
+     mass on gaze  of input    0.288 map figure->ring 1->4 2->3 3->1 4->2
+     mass on stay  of input    0.277
+     moves free                         ll -5.4737 (+0.0000 vs free)  BIC 66024.0  k 39
+     moves hands+loop on input          ll -5.4743 (-0.0006 vs free)  BIC 65978.5  k 33
+     moves gaze+loop on input           ll -5.4751 (-0.0013 vs free)  BIC 65970.4  k 31
+     moves stay on output               ll -5.4757 (-0.0020 vs free)  BIC 65951.7  k 28
+     moves stay on input                ll -5.4758 (-0.0021 vs free)  BIC 65953.4  k 28
+     moves hands on input               ll -5.4766 (-0.0029 vs free)  BIC 65971.9  k 29
+     moves gaze on input                ll -5.4799 (-0.0062 vs free)  BIC 65993.9  k 27
+     moves hands+loop on output         ll -5.6373 (-0.1635 vs free)  BIC 67934.1  k 33
+     moves gaze+loop on output          ll -5.8341 (-0.3604 vs free)  BIC 70279.4  k 31
+     moves hands on output              ll -5.9835 (-0.5098 vs free)  BIC 72054.9  k 29
+     moves gaze on output               ll -6.4209 (-0.9472 vs free)  BIC 77285.7  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.28 0.26 0.26 0.20   (0.29)
+       2: 0.26 0.12 0.28 0.33   (0.20)
+       3: 0.27 0.22 0.21 0.30   (0.26)
+       4: 0.33 0.14 0.28 0.25   (0.26)
+  shuffled words in line (6 draws, variant A): mass mean 0.397 sd 0.009; ll mean -5.4333; run mean 1.314; z_graph +2.82, z_seq +0.21
+  true variant C: Viterbi accuracy of the graph's component 0.528, of the whole state 0.406
+
+--- plant D: 6000 words, 304 types, 673 lines, 31 pages; best variant D
+  A   ll -5.2653  setting strong, c 0.25, eps 0.1  z_wheel +18.91  lead -0.0602
+  B   ll -5.6040  setting strong, c 0.25, eps 0.01  z_wheel +0.23  lead -0.3988
+  C   ll -5.2994  setting strong, c 0.25, eps 0.1  z_wheel +14.98  lead -0.0942
+  D   ll -5.2052  setting strong, c 0.25, eps 0.1  z_wheel +11.34  lead +0.0602
+  A5  ll -5.2652  setting strong, c 0.25, eps 0.1  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.269, one piece without letters 0.362, a composition without letters 0.392, composable at all 0.994
+  wheel null: best-of-four mean -5.5950 sd 0.0276 (10 draws); z_wheel +14.14
+  A: best graph hands mass 0.998, above 0.95 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.257, half 0.038, no letter 0.298, escape 0.074; mean run 1.000
+     mass on hands of ring     0.998 map figure->ring 1->1 2->2 3->3 4->4
+     mass on gaze  of ring     0.797 map figure->ring 1->1 2->2 3->4 4->3
+     mass on stay  of ring     0.000
+     moves hands on ring                ll -5.2650 (+0.0004 vs free)  BIC 63223.0  k 5
+     moves hands+loop on ring           ll -5.2651 (+0.0002 vs free)  BIC 63259.6  k 9
+     moves free                         ll -5.2653 (+0.0000 vs free)  BIC 63314.4  k 15
+     moves gaze+loop on ring            ll -5.4599 (-0.1946 vs free)  BIC 65580.3  k 7
+     moves stay on ring                 ll -5.5177 (-0.2524 vs free)  BIC 66247.2  k 4
+     moves gaze on ring                 ll -5.9745 (-0.7092 vs free)  BIC 71720.5  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.00 0.47 0.02 0.51   (0.04)
+       2: 0.00 0.00 0.00 1.00   (0.20)
+       3: 0.00 0.49 0.00 0.51   (0.37)
+       4: 0.00 0.00 1.00 0.00   (0.39)
+  B: best graph hands mass 0.402, above 0.69 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.255, half 0.050, no letter 0.313, escape 0.010; mean run 1.226
+     mass on hands of quarter  0.402 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.209 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.240
+     moves free                         ll -5.6040 (+0.0000 vs free)  BIC 67378.5  k 15
+     moves stay on quarter              ll -5.6140 (-0.0100 vs free)  BIC 67402.5  k 4
+     moves hands+loop on quarter        ll -5.9496 (-0.3456 vs free)  BIC 71474.1  k 9
+     moves gaze+loop on quarter         ll -6.0880 (-0.4840 vs free)  BIC 73116.5  k 7
+     moves hands on quarter             ll -6.4061 (-0.8021 vs free)  BIC 76917.1  k 5
+     moves gaze on quarter              ll -6.8516 (-1.2475 vs free)  BIC 82244.7  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.30 0.13 0.26 0.31   (0.29)
+       2: 0.24 0.14 0.11 0.51   (0.17)
+       3: 0.28 0.14 0.25 0.32   (0.23)
+       4: 0.31 0.21 0.25 0.23   (0.31)
+  C: best graph hands mass 0.370, above 0.28 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.262, half 0.041, no letter 0.306, escape 0.057; mean run 1.000
+     mass on hands of quarter  0.370 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.229 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.245
+     moves free                         ll -5.2994 (+0.0000 vs free)  BIC 63932.0  k 39
+     moves stay on quarter              ll -5.3038 (-0.0044 vs free)  BIC 63888.7  k 28
+     moves hands+loop on quarter        ll -5.7133 (-0.4139 vs free)  BIC 68846.9  k 33
+     moves gaze+loop on quarter         ll -5.8492 (-0.5498 vs free)  BIC 70459.8  k 31
+     moves hands on quarter             ll -6.1898 (-0.8904 vs free)  BIC 74529.6  k 29
+     moves gaze on quarter              ll -6.6131 (-1.3137 vs free)  BIC 79591.7  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.26 0.18 0.24 0.32   (0.29)
+       2: 0.33 0.21 0.21 0.24   (0.20)
+       3: 0.29 0.16 0.28 0.27   (0.25)
+       4: 0.30 0.22 0.26 0.22   (0.26)
+  D: best graph hands mass 0.999, above 0.94 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.257, half 0.040, no letter 0.301, escape 0.068; mean run 1.000
+     mass on hands of output   0.999 map figure->ring 1->1 2->2 3->3 4->4
+     mass on gaze  of output   0.798 map figure->ring 1->1 2->2 3->4 4->3
+     mass on stay  of output   0.000
+     mass on hands of input    0.440 map figure->ring 1->4 2->1 3->2 4->3
+     mass on gaze  of input    0.311 map figure->ring 1->4 2->1 3->3 4->2
+     mass on stay  of input    0.266
+     moves hands+loop on output         ll -5.2049 (+0.0003 vs free)  BIC 62745.4  k 33
+     moves hands on output              ll -5.2049 (+0.0003 vs free)  BIC 62710.6  k 29
+     moves free                         ll -5.2052 (+0.0000 vs free)  BIC 62801.2  k 39
+     moves hands+loop on input          ll -5.2062 (-0.0011 vs free)  BIC 62762.0  k 33
+     moves hands on input               ll -5.2082 (-0.0031 vs free)  BIC 62751.1  k 29
+     moves gaze+loop on input           ll -5.2092 (-0.0040 vs free)  BIC 62780.0  k 31
+     moves stay on input                ll -5.2098 (-0.0047 vs free)  BIC 62761.7  k 28
+     moves gaze on input                ll -5.2221 (-0.0170 vs free)  BIC 62900.2  k 27
+     moves gaze+loop on output          ll -5.4039 (-0.1987 vs free)  BIC 65116.5  k 31
+     moves stay on output               ll -5.4600 (-0.2549 vs free)  BIC 65763.7  k 28
+     moves gaze on output               ll -5.9238 (-0.7187 vs free)  BIC 71320.9  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.00 0.48 0.01 0.50   (0.04)
+       2: 0.00 0.00 0.00 1.00   (0.20)
+       3: 0.00 0.49 0.00 0.51   (0.37)
+       4: 0.00 0.00 1.00 0.00   (0.39)
+  shuffled words in line (6 draws, variant D): mass mean 0.533 sd 0.007; ll mean -5.4088; run mean 1.218; z_graph +66.26, z_seq +208.83
+  true variant D: Viterbi accuracy of the graph's component 0.911, of the whole state 0.271
+
+--- shuffled D: 6000 words, 304 types, 673 lines, 31 pages; best variant D
+  A   ll -5.4668  setting strong, c 0.25, eps 0.1  z_wheel +8.77  lead -0.0581
+  B   ll -5.6043  setting strong, c 0.25, eps 0.01  z_wheel +0.57  lead -0.1956
+  C   ll -5.4920  setting strong, c 0.25, eps 0.1  z_wheel +6.36  lead -0.0834
+  D   ll -5.4087  setting strong, c 0.25, eps 0.1  z_wheel +9.35  lead +0.0581
+  A5  ll -5.4674  setting strong, c 0.25, eps 0.1  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.269, one piece without letters 0.362, a composition without letters 0.392, composable at all 0.994
+  wheel null: best-of-four mean -5.6075 sd 0.0173 (10 draws); z_wheel +11.46
+  A: best graph hands mass 0.510, above 0.43 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.258, half 0.045, no letter 0.306, escape 0.067; mean run 1.346
+     mass on hands of ring     0.510 map figure->ring 1->1 2->2 3->4 4->3
+     mass on gaze  of ring     0.416 map figure->ring 1->1 2->2 3->3 4->4
+     mass on stay  of ring     0.304
+     moves free                         ll -5.4668 (+0.0000 vs free)  BIC 65731.9  k 15
+     moves stay on ring                 ll -5.5542 (-0.0874 vs free)  BIC 66684.7  k 4
+     moves hands+loop on ring           ll -5.5608 (-0.0940 vs free)  BIC 66807.7  k 9
+     moves gaze+loop on ring            ll -5.6144 (-0.1476 vs free)  BIC 67433.1  k 7
+     moves hands on ring                ll -5.8974 (-0.4306 vs free)  BIC 70811.9  k 5
+     moves gaze on ring                 ll -6.2487 (-0.7819 vs free)  BIC 75010.8  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.01 0.07 0.43 0.50   (0.05)
+       2: 0.04 0.13 0.49 0.34   (0.17)
+       3: 0.04 0.15 0.41 0.40   (0.43)
+       4: 0.05 0.21 0.44 0.30   (0.35)
+  B: best graph hands mass 0.361, above 0.40 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.252, half 0.051, no letter 0.311, escape 0.010; mean run 1.331
+     mass on hands of quarter  0.361 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.220 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.266
+     moves free                         ll -5.6043 (+0.0000 vs free)  BIC 67382.2  k 15
+     moves stay on quarter              ll -5.6093 (-0.0050 vs free)  BIC 67346.1  k 4
+     moves hands+loop on quarter        ll -5.9478 (-0.3435 vs free)  BIC 71451.8  k 9
+     moves gaze+loop on quarter         ll -6.0901 (-0.4858 vs free)  BIC 73142.2  k 7
+     moves hands on quarter             ll -6.4819 (-0.8776 vs free)  BIC 77825.9  k 5
+     moves gaze on quarter              ll -6.8738 (-1.2695 vs free)  BIC 82512.1  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.27 0.15 0.25 0.33   (0.29)
+       2: 0.28 0.19 0.23 0.29   (0.17)
+       3: 0.28 0.15 0.27 0.30   (0.23)
+       4: 0.28 0.20 0.21 0.30   (0.31)
+  C: best graph hands mass 0.328, above 0.01 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.264, half 0.053, no letter 0.318, escape 0.040; mean run 1.423
+     mass on hands of quarter  0.328 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.205 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.278
+     moves free                         ll -5.4920 (+0.0000 vs free)  BIC 66243.5  k 39
+     moves stay on quarter              ll -5.4926 (-0.0006 vs free)  BIC 66154.5  k 28
+     moves hands+loop on quarter        ll -5.8144 (-0.3224 vs free)  BIC 70060.2  k 33
+     moves gaze+loop on quarter         ll -5.9355 (-0.4434 vs free)  BIC 71495.2  k 31
+     moves hands on quarter             ll -6.3156 (-0.8236 vs free)  BIC 76040.0  k 29
+     moves gaze on quarter              ll -6.6646 (-1.1726 vs free)  BIC 80210.3  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.30 0.17 0.29 0.24   (0.30)
+       2: 0.28 0.21 0.24 0.27   (0.20)
+       3: 0.29 0.18 0.30 0.23   (0.25)
+       4: 0.29 0.23 0.19 0.28   (0.26)
+  D: best graph hands mass 0.521, above 0.50 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.259, half 0.047, no letter 0.310, escape 0.062; mean run 1.286
+     mass on hands of output   0.521 map figure->ring 1->1 2->2 3->4 4->3
+     mass on gaze  of output   0.423 map figure->ring 1->1 2->2 3->3 4->4
+     mass on stay  of output   0.298
+     mass on hands of input    0.434 map figure->ring 1->4 2->2 3->1 4->3
+     mass on gaze  of input    0.338 map figure->ring 1->4 2->2 3->3 4->1
+     mass on stay  of input    0.341
+     moves gaze+loop on input           ll -5.4066 (+0.0020 vs free)  BIC 65149.1  k 31
+     moves hands+loop on input          ll -5.4067 (+0.0020 vs free)  BIC 65167.5  k 33
+     moves free                         ll -5.4087 (+0.0000 vs free)  BIC 65243.2  k 39
+     moves gaze on input                ll -5.4101 (-0.0015 vs free)  BIC 65156.6  k 27
+     moves hands on input               ll -5.4106 (-0.0019 vs free)  BIC 65179.5  k 29
+     moves stay on input                ll -5.4161 (-0.0074 vs free)  BIC 65236.4  k 28
+     moves stay on output               ll -5.5002 (-0.0916 vs free)  BIC 66246.2  k 28
+     moves hands+loop on output         ll -5.5057 (-0.0971 vs free)  BIC 66356.1  k 33
+     moves gaze+loop on output          ll -5.5582 (-0.1496 vs free)  BIC 66968.6  k 31
+     moves hands on output              ll -5.8534 (-0.4448 vs free)  BIC 70493.3  k 29
+     moves gaze on output               ll -6.2074 (-0.7987 vs free)  BIC 74723.1  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.00 0.06 0.42 0.52   (0.04)
+       2: 0.04 0.14 0.48 0.35   (0.18)
+       3: 0.03 0.15 0.39 0.42   (0.42)
+       4: 0.04 0.23 0.44 0.30   (0.36)
+  shuffled words in line (6 draws, variant D): mass mean 0.527 sd 0.010; ll mean -5.4098; run mean 1.250; z_graph -0.61, z_seq +1.09
+
+--- random D: 6000 words, 409 types, 673 lines, 31 pages; best variant D
+  A   ll -5.7600  setting strong, c 0.25, eps 0.1  z_wheel +4.76  lead -0.0329
+  B   ll -5.8144  setting strong, c 0.25, eps 0.1  z_wheel +0.77  lead -0.0874
+  C   ll -5.8226  setting strong, c 0.25, eps 0.1  z_wheel +4.09  lead -0.0955
+  D   ll -5.7270  setting strong, c 0.25, eps 0.1  z_wheel +5.14  lead +0.0329
+  A5  ll -5.7600  setting strong, c 0.25, eps 0.1  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.260, one piece without letters 0.365, a composition without letters 0.407, composable at all 0.992
+  wheel null: best-of-four mean -5.8139 sd 0.0094 (10 draws); z_wheel +9.27
+  A: best graph hands mass 0.455, above 0.20 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.254, half 0.057, no letter 0.321, escape 0.059; mean run 1.259
+     mass on hands of ring     0.455 map figure->ring 1->2 2->1 3->3 4->4
+     mass on gaze  of ring     0.351 map figure->ring 1->2 2->1 3->4 4->3
+     mass on stay  of ring     0.239
+     moves free                         ll -5.7600 (+0.0000 vs free)  BIC 69250.2  k 15
+     moves stay on ring                 ll -5.7721 (-0.0121 vs free)  BIC 69300.0  k 4
+     moves hands+loop on ring           ll -5.9636 (-0.2036 vs free)  BIC 71641.1  k 9
+     moves gaze+loop on ring            ll -6.2569 (-0.4969 vs free)  BIC 75143.1  k 7
+     moves hands on ring                ll -6.3465 (-0.5866 vs free)  BIC 76202.0  k 5
+     moves gaze on ring                 ll -7.0202 (-1.2603 vs free)  BIC 84268.9  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.22 0.12 0.31 0.35   (0.29)
+       2: 0.58 0.07 0.16 0.19   (0.13)
+       3: 0.30 0.11 0.27 0.33   (0.27)
+       4: 0.24 0.18 0.27 0.30   (0.31)
+  B: best graph hands mass 0.369, above 0.04 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.248, half 0.056, no letter 0.311, escape 0.058; mean run 1.216
+     mass on hands of quarter  0.369 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.235 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.222
+     moves free                         ll -5.8144 (+0.0000 vs free)  BIC 69903.3  k 15
+     moves stay on quarter              ll -5.8179 (-0.0035 vs free)  BIC 69850.2  k 4
+     moves hands+loop on quarter        ll -6.1847 (-0.3703 vs free)  BIC 74294.4  k 9
+     moves gaze+loop on quarter         ll -6.3152 (-0.5008 vs free)  BIC 75843.1  k 7
+     moves hands on quarter             ll -6.6157 (-0.8013 vs free)  BIC 79432.2  k 5
+     moves gaze on quarter              ll -7.0577 (-1.2433 vs free)  BIC 84718.3  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.31 0.20 0.22 0.27   (0.33)
+       2: 0.32 0.18 0.27 0.24   (0.21)
+       3: 0.31 0.23 0.18 0.27   (0.23)
+       4: 0.36 0.24 0.23 0.18   (0.24)
+  C: best graph hands mass 0.362, above 0.03 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.252, half 0.063, no letter 0.320, escape 0.043; mean run 1.278
+     mass on hands of quarter  0.362 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.239 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.213
+     moves free                         ll -5.8226 (+0.0000 vs free)  BIC 70210.4  k 39
+     moves stay on quarter              ll -5.8271 (-0.0045 vs free)  BIC 70168.9  k 28
+     moves hands+loop on quarter        ll -6.2025 (-0.3799 vs free)  BIC 74716.8  k 33
+     moves gaze+loop on quarter         ll -6.3439 (-0.5213 vs free)  BIC 76396.0  k 31
+     moves hands on quarter             ll -6.6559 (-0.8333 vs free)  BIC 80122.6  k 29
+     moves gaze on quarter              ll -7.1189 (-1.2963 vs free)  BIC 85661.2  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.31 0.23 0.23 0.23   (0.34)
+       2: 0.33 0.18 0.27 0.22   (0.23)
+       3: 0.34 0.24 0.20 0.22   (0.23)
+       4: 0.38 0.27 0.24 0.11   (0.20)
+  D: best graph hands mass 0.448, above 0.26 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.254, half 0.066, no letter 0.333, escape 0.050; mean run 1.189
+     mass on hands of output   0.448 map figure->ring 1->2 2->1 3->3 4->4
+     mass on gaze  of output   0.340 map figure->ring 1->2 2->1 3->4 4->3
+     mass on stay  of output   0.229
+     mass on hands of input    0.453 map figure->ring 1->2 2->1 3->4 4->3
+     mass on gaze  of input    0.338 map figure->ring 1->2 2->1 3->3 4->4
+     mass on stay  of input    0.262
+     moves hands+loop on input          ll -5.7266 (+0.0005 vs free)  BIC 69005.9  k 33
+     moves free                         ll -5.7270 (+0.0000 vs free)  BIC 69063.8  k 39
+     moves gaze+loop on input           ll -5.7293 (-0.0022 vs free)  BIC 69021.0  k 31
+     moves stay on input                ll -5.7305 (-0.0035 vs free)  BIC 69009.6  k 28
+     moves hands on input               ll -5.7307 (-0.0036 vs free)  BIC 69020.2  k 29
+     moves stay on output               ll -5.7327 (-0.0057 vs free)  BIC 69035.9  k 28
+     moves gaze on input                ll -5.7517 (-0.0246 vs free)  BIC 69254.9  k 27
+     moves hands+loop on output         ll -5.9476 (-0.2206 vs free)  BIC 71658.2  k 33
+     moves gaze+loop on output          ll -6.2523 (-0.5253 vs free)  BIC 75297.7  k 31
+     moves hands on output              ll -6.3387 (-0.6116 vs free)  BIC 76316.4  k 29
+     moves gaze on output               ll -7.0180 (-1.2910 vs free)  BIC 84450.9  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.21 0.15 0.31 0.33   (0.27)
+       2: 0.48 0.13 0.19 0.20   (0.17)
+       3: 0.27 0.14 0.26 0.33   (0.27)
+       4: 0.22 0.23 0.28 0.28   (0.29)
+  shuffled words in line (6 draws, variant D): mass mean 0.420 sd 0.011; ll mean -5.7294; run mean 1.284; z_graph +2.45, z_seq +2.72
+  true variant D: Viterbi accuracy of the graph's component 0.599, of the whole state 0.171
+
+--- plant W: 6000 words, 3777 types, 673 lines, 31 pages; best variant A
+  A   ll -22.4056  setting flat, c 0.5, eps 0.1  z_wheel +3.50  lead +0.0132
+  B   ll -22.4435  setting flat, c 0.5, eps 0.1  z_wheel -0.42  lead -0.0379
+  C   ll -22.4188  setting flat, c 0.5, eps 0.1  z_wheel +2.11  lead -0.0132
+  D   ll -22.4199  setting flat, c 0.5, eps 0.1  z_wheel +0.69  lead -0.0143
+  A5  ll -22.4049  setting flat, c 0.5, eps 0.1  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.001, one piece without letters 0.001, a composition without letters 0.004, composable at all 0.319
+  wheel null: best-of-four mean -22.4175 sd 0.0180 (10 draws); z_wheel +0.66
+  A: best graph hands mass 0.090, above 0.13 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.000, half 0.000, no letter 0.001, escape 0.910; mean run 8.889
+     mass on hands of ring     0.090 map figure->ring 1->2 2->3 3->4 4->1
+     mass on gaze  of ring     0.077 map figure->ring 1->2 2->3 3->1 4->4
+     mass on stay  of ring     0.874
+     moves hands+loop on ring           ll -22.4033 (+0.0022 vs free)  BIC 268918.5  k 9
+     moves stay on ring                 ll -22.4034 (+0.0022 vs free)  BIC 268875.6  k 4
+     moves gaze+loop on ring            ll -22.4037 (+0.0018 vs free)  BIC 268905.9  k 7
+     moves free                         ll -22.4056 (+0.0000 vs free)  BIC 268997.6  k 15
+     moves gaze on ring                 ll -22.4469 (-0.0413 vs free)  BIC 269389.3  k 3
+     moves hands on ring                ll -22.4474 (-0.0418 vs free)  BIC 269412.5  k 5
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.93 0.01 0.02 0.03   (0.93)
+       2: 0.94 0.01 0.02 0.03   (0.01)
+       3: 0.94 0.01 0.02 0.03   (0.02)
+       4: 0.94 0.01 0.02 0.03   (0.03)
+  B: best graph hands mass 0.296, above 0.80 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.000, half 0.000, no letter 0.001, escape 0.926; mean run 8.000
+     mass on hands of quarter  0.296 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.277 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.540
+     moves hands+loop on quarter        ll -22.4429 (+0.0005 vs free)  BIC 269393.5  k 9
+     moves gaze+loop on quarter         ll -22.4430 (+0.0004 vs free)  BIC 269377.1  k 7
+     moves free                         ll -22.4435 (+0.0000 vs free)  BIC 269452.0  k 15
+     moves hands on quarter             ll -22.4534 (-0.0100 vs free)  BIC 269484.4  k 5
+     moves gaze on quarter              ll -22.4542 (-0.0108 vs free)  BIC 269476.8  k 3
+     moves stay on quarter              ll -22.4599 (-0.0165 vs free)  BIC 269554.1  k 4
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.04 0.10 0.73 0.13   (0.04)
+       2: 0.04 0.11 0.72 0.13   (0.11)
+       3: 0.04 0.11 0.71 0.14   (0.72)
+       4: 0.04 0.10 0.72 0.14   (0.13)
+  C: best graph hands mass 0.340, above 0.79 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.000, half 0.000, no letter 0.001, escape 0.924; mean run 8.463
+     mass on hands of quarter  0.340 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.318 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.494
+     moves gaze+loop on quarter         ll -22.4168 (+0.0020 vs free)  BIC 269271.0  k 31
+     moves hands+loop on quarter        ll -22.4181 (+0.0007 vs free)  BIC 269304.2  k 33
+     moves free                         ll -22.4188 (+0.0000 vs free)  BIC 269364.6  k 39
+     moves gaze on quarter              ll -22.4269 (-0.0081 vs free)  BIC 269357.4  k 27
+     moves hands on quarter             ll -22.4294 (-0.0106 vs free)  BIC 269404.9  k 29
+     moves stay on quarter              ll -22.4370 (-0.0182 vs free)  BIC 269487.2  k 28
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.06 0.08 0.69 0.18   (0.06)
+       2: 0.06 0.08 0.69 0.18   (0.08)
+       3: 0.06 0.08 0.66 0.20   (0.67)
+       4: 0.06 0.07 0.67 0.20   (0.19)
+  D: best graph hands mass 0.119, above 0.13 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.000, half 0.000, no letter 0.001, escape 0.910; mean run 8.889
+     mass on hands of output   0.119 map figure->ring 1->2 2->3 3->4 4->1
+     mass on gaze  of output   0.100 map figure->ring 1->2 2->3 3->1 4->4
+     mass on stay  of output   0.829
+     mass on hands of input    0.317 map figure->ring 1->4 2->2 3->3 4->1
+     mass on gaze  of input    0.269 map figure->ring 1->4 2->2 3->1 4->3
+     mass on stay  of input    0.548
+     moves hands+loop on input          ll -22.4120 (+0.0079 vs free)  BIC 269230.7  k 33
+     moves gaze+loop on input           ll -22.4120 (+0.0078 vs free)  BIC 269214.2  k 31
+     moves hands+loop on output         ll -22.4144 (+0.0055 vs free)  BIC 269260.0  k 33
+     moves gaze+loop on output          ll -22.4150 (+0.0049 vs free)  BIC 269249.2  k 31
+     moves free                         ll -22.4199 (+0.0000 vs free)  BIC 269377.6  k 39
+     moves gaze on input                ll -22.4283 (-0.0084 vs free)  BIC 269374.1  k 27
+     moves hands on input               ll -22.4317 (-0.0118 vs free)  BIC 269432.6  k 29
+     moves stay on output               ll -22.4334 (-0.0135 vs free)  BIC 269443.8  k 28
+     moves stay on input                ll -22.4429 (-0.0230 vs free)  BIC 269558.2  k 28
+     moves gaze on output               ll -22.4616 (-0.0417 vs free)  BIC 269773.8  k 27
+     moves hands on output              ll -22.4628 (-0.0430 vs free)  BIC 269806.5  k 29
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.91 0.02 0.03 0.04   (0.91)
+       2: 0.91 0.02 0.03 0.04   (0.02)
+       3: 0.92 0.02 0.03 0.04   (0.03)
+       4: 0.91 0.02 0.03 0.04   (0.04)
+  shuffled words in line (6 draws, variant A): mass mean 0.087 sd 0.001; ll mean -22.4056; run mean 8.889; z_graph +3.23, z_seq +0.01
+
+--- hand 1: 10240 words, 2673 types, 1476 lines, 112 pages; best variant D
+  A   ll -11.3014  setting flat, c 0.5, eps 0.1  z_wheel +4.44  lead -0.1558
+  B   ll -11.6662  setting flat, c 0.5, eps 0.1  z_wheel -0.37  lead -0.5206
+  C   ll -11.4188  setting flat, c 0.5, eps 0.1  z_wheel +2.87  lead -0.2732
+  D   ll -11.1456  setting flat, c 0.5, eps 0.1  z_wheel +4.08  lead +0.1558
+  A5  ll -11.2827  setting flat, c 0.5, eps 0.1  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.104, one piece without letters 0.292, a composition without letters 0.681, composable at all 0.939
+  wheel null: best-of-four mean -11.5733 sd 0.1032 (20 draws); z_wheel +4.14
+  A: best graph hands mass 0.427, above 0.33 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.084, half 0.128, no letter 0.326, escape 0.175; mean run 2.343
+     mass on hands of ring     0.427 map figure->ring 1->2 2->4 3->3 4->1
+     mass on gaze  of ring     0.414 map figure->ring 1->2 2->4 3->3 4->1
+     mass on stay  of ring     0.529
+     moves free                         ll -11.3014 (+0.0000 vs free)  BIC 231591.3  k 15
+     moves hands+loop on ring           ll -11.3065 (-0.0051 vs free)  BIC 231639.7  k 9
+     moves gaze+loop on ring            ll -11.3147 (-0.0133 vs free)  BIC 231789.0  k 7
+     moves stay on ring                 ll -11.4121 (-0.1107 vs free)  BIC 233757.3  k 4
+     moves hands on ring                ll -11.4880 (-0.1866 vs free)  BIC 235320.6  k 5
+     moves gaze on ring                 ll -11.5771 (-0.2757 vs free)  BIC 237126.8  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.42 0.00 0.54 0.04   (0.35)
+       2: 0.29 0.07 0.37 0.26   (0.00)
+       3: 0.32 0.00 0.63 0.05   (0.60)
+       4: 0.29 0.00 0.67 0.05   (0.05)
+  B: best graph hands mass 0.329, above 0.56 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.089, half 0.114, no letter 0.284, escape 0.186; mean run 1.858
+     mass on hands of quarter  0.329 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.255 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.410
+     moves free                         ll -11.6662 (+0.0000 vs free)  BIC 239063.2  k 15
+     moves hands+loop on quarter        ll -11.7153 (-0.0490 vs free)  BIC 240012.3  k 9
+     moves stay on quarter              ll -11.7263 (-0.0601 vs free)  BIC 240192.4  k 4
+     moves gaze+loop on quarter         ll -11.7294 (-0.0632 vs free)  BIC 240283.5  k 7
+     moves hands on quarter             ll -11.9021 (-0.2359 vs free)  BIC 243802.0  k 5
+     moves gaze on quarter              ll -11.9654 (-0.2992 vs free)  BIC 245079.1  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.40 0.01 0.33 0.26   (0.27)
+       2: 0.14 0.00 0.45 0.41   (0.01)
+       3: 0.21 0.01 0.48 0.30   (0.41)
+       4: 0.24 0.02 0.40 0.34   (0.31)
+  C: best graph hands mass 0.224, above 0.09 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.090, half 0.131, no letter 0.329, escape 0.202; mean run 2.632
+     mass on hands of quarter  0.224 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.158 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.447
+     moves free                         ll -11.4188 (+0.0000 vs free)  BIC 234218.1  k 39
+     moves stay on quarter              ll -11.4547 (-0.0358 vs free)  BIC 234850.2  k 28
+     moves hands+loop on quarter        ll -11.5298 (-0.1110 vs free)  BIC 236435.9  k 33
+     moves gaze+loop on quarter         ll -11.5497 (-0.1309 vs free)  BIC 236824.5  k 31
+     moves hands on quarter             ll -11.8199 (-0.4011 vs free)  BIC 242339.6  k 29
+     moves gaze on quarter              ll -11.9581 (-0.5392 vs free)  BIC 245150.4  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.58 0.03 0.28 0.11   (0.42)
+       2: 0.12 0.11 0.50 0.27   (0.06)
+       3: 0.33 0.10 0.42 0.15   (0.35)
+       4: 0.24 0.10 0.35 0.32   (0.17)
+  D: best graph hands mass 0.434, above 0.51 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.084, half 0.148, no letter 0.382, escape 0.151; mean run 2.052
+     mass on hands of output   0.434 map figure->ring 1->2 2->4 3->3 4->1
+     mass on gaze  of output   0.406 map figure->ring 1->2 2->4 3->3 4->1
+     mass on stay  of output   0.489
+     mass on hands of input    0.473 map figure->ring 1->3 2->4 3->1 4->2
+     mass on gaze  of input    0.472 map figure->ring 1->3 2->4 3->2 4->1
+     mass on stay  of input    0.523
+     moves stay on input                ll -11.1452 (+0.0004 vs free)  BIC 228511.6  k 28
+     moves gaze+loop on input           ll -11.1452 (+0.0004 vs free)  BIC 228540.1  k 31
+     moves hands+loop on input          ll -11.1454 (+0.0002 vs free)  BIC 228562.7  k 33
+     moves free                         ll -11.1456 (+0.0000 vs free)  BIC 228621.9  k 39
+     moves gaze on input                ll -11.1486 (-0.0030 vs free)  BIC 228573.2  k 27
+     moves hands on input               ll -11.1493 (-0.0037 vs free)  BIC 228605.7  k 29
+     moves hands+loop on output         ll -11.1574 (-0.0118 vs free)  BIC 228808.6  k 33
+     moves gaze+loop on output          ll -11.1771 (-0.0315 vs free)  BIC 229194.1  k 31
+     moves stay on output               ll -11.2667 (-0.1211 vs free)  BIC 231000.0  k 28
+     moves hands on output              ll -11.3484 (-0.2028 vs free)  BIC 232682.8  k 29
+     moves gaze on output               ll -11.4741 (-0.3285 vs free)  BIC 235239.6  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.42 0.00 0.51 0.07   (0.34)
+       2: 0.29 0.06 0.40 0.25   (0.00)
+       3: 0.31 0.00 0.59 0.10   (0.57)
+       4: 0.28 0.00 0.62 0.10   (0.09)
+  shuffled words in line (10 draws, variant D): mass mean 0.430 sd 0.012; ll mean -11.1444; run mean 2.087; z_graph +0.28, z_seq -1.24
+
+--- hand 2: 10711 words, 2255 types, 1228 lines, 46 pages; best variant D
+  A   ll -12.0948  setting flat, c 0.5, eps 0.1  z_wheel +3.85  lead -0.2567
+  B   ll -12.5154  setting flat, c 0.5, eps 0.1  z_wheel -0.09  lead -0.6772
+  C   ll -12.1829  setting flat, c 0.5, eps 0.1  z_wheel +3.23  lead -0.3447
+  D   ll -11.8381  setting flat, c 0.5, eps 0.1  z_wheel +4.82  lead +0.2567
+  A5  ll -12.0655  setting flat, c 0.5, eps 0.1  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.098, one piece without letters 0.222, a composition without letters 0.675, composable at all 0.921
+  wheel null: best-of-four mean -12.3961 sd 0.1062 (20 draws); z_wheel +5.25
+  A: best graph hands mass 0.417, above 0.60 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.066, half 0.082, no letter 0.303, escape 0.201; mean run 2.614
+     mass on hands of ring     0.417 map figure->ring 1->2 2->4 3->1 4->3
+     mass on gaze  of ring     0.393 map figure->ring 1->2 2->4 3->1 4->3
+     mass on stay  of ring     0.550
+     moves free                         ll -12.0948 (+0.0000 vs free)  BIC 259234.2  k 15
+     moves hands+loop on ring           ll -12.0971 (-0.0023 vs free)  BIC 259228.2  k 9
+     moves gaze+loop on ring            ll -12.1051 (-0.0103 vs free)  BIC 259380.9  k 7
+     moves stay on ring                 ll -12.1891 (-0.0942 vs free)  BIC 261151.1  k 4
+     moves hands on ring                ll -12.2506 (-0.1558 vs free)  BIC 262478.5  k 5
+     moves gaze on ring                 ll -12.3286 (-0.2338 vs free)  BIC 264131.5  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.70 0.00 0.26 0.04   (0.69)
+       2: 0.30 0.07 0.32 0.32   (0.00)
+       3: 0.71 0.00 0.24 0.05   (0.27)
+       4: 0.48 0.00 0.45 0.07   (0.04)
+  B: best graph hands mass 0.446, above 0.94 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.082, half 0.066, no letter 0.224, escape 0.233; mean run 1.330
+     mass on hands of quarter  0.446 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.255 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.302
+     moves free                         ll -12.5154 (+0.0000 vs free)  BIC 268243.3  k 15
+     moves hands+loop on quarter        ll -12.5527 (-0.0373 vs free)  BIC 268986.9  k 9
+     moves stay on quarter              ll -12.5539 (-0.0385 vs free)  BIC 268966.8  k 4
+     moves gaze+loop on quarter         ll -12.5979 (-0.0825 vs free)  BIC 269936.3  k 7
+     moves hands on quarter             ll -12.6519 (-0.1365 vs free)  BIC 271075.6  k 5
+     moves gaze on quarter              ll -12.7856 (-0.2703 vs free)  BIC 273921.5  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.29 0.06 0.20 0.45   (0.08)
+       2: 0.01 0.24 0.14 0.60   (0.25)
+       3: 0.10 0.19 0.22 0.49   (0.21)
+       4: 0.07 0.32 0.24 0.38   (0.46)
+  C: best graph hands mass 0.424, above 0.89 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.075, half 0.075, no letter 0.262, escape 0.201; mean run 2.271
+     mass on hands of quarter  0.424 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.227 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.295
+     moves free                         ll -12.1829 (+0.0000 vs free)  BIC 261343.0  k 39
+     moves stay on quarter              ll -12.2306 (-0.0478 vs free)  BIC 262263.8  k 28
+     moves hands+loop on quarter        ll -12.2618 (-0.0790 vs free)  BIC 262979.3  k 33
+     moves gaze+loop on quarter         ll -12.3449 (-0.1620 vs free)  BIC 264739.0  k 31
+     moves hands on quarter             ll -12.4354 (-0.2526 vs free)  BIC 266660.4  k 29
+     moves gaze on quarter              ll -12.6950 (-0.5121 vs free)  BIC 272202.6  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.09 0.23 0.28 0.40   (0.07)
+       2: 0.02 0.33 0.17 0.48   (0.34)
+       3: 0.10 0.28 0.28 0.34   (0.21)
+       4: 0.06 0.41 0.22 0.31   (0.37)
+  D: best graph hands mass 0.378, above 0.60 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.066, half 0.112, no letter 0.383, escape 0.174; mean run 2.703
+     mass on hands of output   0.378 map figure->ring 1->2 2->4 3->1 4->3
+     mass on gaze  of output   0.339 map figure->ring 1->2 2->4 3->1 4->3
+     mass on stay  of output   0.550
+     mass on hands of input    0.054 map figure->ring 1->3 2->4 3->1 4->2
+     mass on gaze  of input    0.051 map figure->ring 1->3 2->4 3->2 4->1
+     mass on stay  of input    0.945
+     moves hands+loop on input          ll -11.8380 (+0.0001 vs free)  BIC 253900.0  k 33
+     moves gaze+loop on input           ll -11.8381 (+0.0000 vs free)  BIC 253883.4  k 31
+     moves free                         ll -11.8381 (+0.0000 vs free)  BIC 253958.3  k 39
+     moves stay on input                ll -11.8394 (-0.0012 vs free)  BIC 253882.9  k 28
+     moves hands+loop on output         ll -11.8483 (-0.0102 vs free)  BIC 254121.5  k 33
+     moves gaze+loop on output          ll -11.8691 (-0.0310 vs free)  BIC 254547.3  k 31
+     moves gaze on input                ll -11.9192 (-0.0811 vs free)  BIC 255583.9  k 27
+     moves hands on input               ll -11.9194 (-0.0813 vs free)  BIC 255607.4  k 29
+     moves stay on output               ll -11.9472 (-0.1091 vs free)  BIC 256192.5  k 28
+     moves hands on output              ll -12.0576 (-0.2195 vs free)  BIC 258567.9  k 29
+     moves gaze on output               ll -12.1784 (-0.3403 vs free)  BIC 261136.0  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.71 0.00 0.22 0.07   (0.68)
+       2: 0.28 0.06 0.33 0.33   (0.00)
+       3: 0.63 0.00 0.24 0.13   (0.24)
+       4: 0.48 0.00 0.37 0.15   (0.09)
+  shuffled words in line (10 draws, variant D): mass mean 0.372 sd 0.012; ll mean -11.8407; run mean 2.753; z_graph +0.56, z_seq +4.15
+
+--- hand 3: 11591 words, 3036 types, 1186 lines, 31 pages; best variant D
+  A   ll -12.3267  setting flat, c 0.5, eps 0.1  z_wheel +4.16  lead -0.2444
+  B   ll -12.8011  setting flat, c 0.5, eps 0.1  z_wheel -0.79  lead -0.7187
+  C   ll -12.5331  setting flat, c 0.5, eps 0.1  z_wheel +2.43  lead -0.4507
+  D   ll -12.0824  setting flat, c 0.5, eps 0.1  z_wheel +5.46  lead +0.2444
+  A5  ll -12.2750  setting flat, c 0.5, eps 0.1  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.093, one piece without letters 0.186, a composition without letters 0.625, composable at all 0.889
+  wheel null: best-of-four mean -12.6600 sd 0.0834 (20 draws); z_wheel +6.93
+  A: best graph hands mass 0.405, above 0.45 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.065, half 0.063, no letter 0.279, escape 0.215; mean run 2.692
+     mass on hands of ring     0.405 map figure->ring 1->2 2->4 3->3 4->1
+     mass on gaze  of ring     0.391 map figure->ring 1->2 2->4 3->1 4->3
+     mass on stay  of ring     0.569
+     moves free                         ll -12.3267 (+0.0000 vs free)  BIC 285899.0  k 15
+     moves hands+loop on ring           ll -12.3279 (-0.0012 vs free)  BIC 285870.7  k 9
+     moves gaze+loop on ring            ll -12.3342 (-0.0074 vs free)  BIC 285996.5  k 7
+     moves stay on ring                 ll -12.4425 (-0.1158 vs free)  BIC 288480.0  k 4
+     moves hands on ring                ll -12.5062 (-0.1795 vs free)  BIC 289966.4  k 5
+     moves gaze on ring                 ll -12.5841 (-0.2573 vs free)  BIC 291751.8  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.69 0.00 0.29 0.02   (0.61)
+       2: 0.26 0.07 0.36 0.31   (0.00)
+       3: 0.54 0.00 0.42 0.04   (0.36)
+       4: 0.57 0.00 0.41 0.02   (0.03)
+  B: best graph hands mass 0.450, above 0.94 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.077, half 0.060, no letter 0.230, escape 0.254; mean run 1.454
+     mass on hands of quarter  0.450 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.326 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.306
+     moves free                         ll -12.8011 (+0.0000 vs free)  BIC 296895.3  k 15
+     moves stay on quarter              ll -12.8351 (-0.0341 vs free)  BIC 297581.8  k 4
+     moves hands+loop on quarter        ll -12.8364 (-0.0353 vs free)  BIC 297658.1  k 9
+     moves gaze+loop on quarter         ll -12.8713 (-0.0702 vs free)  BIC 298447.4  k 7
+     moves hands on quarter             ll -12.9453 (-0.1442 vs free)  BIC 300144.3  k 5
+     moves gaze on quarter              ll -13.0653 (-0.2642 vs free)  BIC 302908.4  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.23 0.11 0.29 0.36   (0.13)
+       2: 0.04 0.16 0.24 0.56   (0.14)
+       3: 0.17 0.10 0.25 0.47   (0.29)
+       4: 0.08 0.18 0.32 0.41   (0.44)
+  C: best graph hands mass 0.410, above 0.96 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.069, half 0.069, no letter 0.265, escape 0.236; mean run 2.713
+     mass on hands of quarter  0.410 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.294 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.324
+     moves free                         ll -12.5331 (+0.0000 vs free)  BIC 290906.4  k 39
+     moves stay on quarter              ll -12.5512 (-0.0181 vs free)  BIC 291223.3  k 28
+     moves hands+loop on quarter        ll -12.6011 (-0.0681 vs free)  BIC 292428.5  k 33
+     moves gaze+loop on quarter         ll -12.6612 (-0.1282 vs free)  BIC 293803.0  k 31
+     moves hands on quarter             ll -12.7835 (-0.2505 vs free)  BIC 296619.4  k 29
+     moves gaze on quarter              ll -12.9966 (-0.4635 vs free)  BIC 301539.1  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.43 0.13 0.21 0.23   (0.18)
+       2: 0.05 0.22 0.30 0.43   (0.21)
+       3: 0.14 0.18 0.30 0.38   (0.28)
+       4: 0.07 0.27 0.31 0.35   (0.34)
+  D: best graph hands mass 0.389, above 0.60 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.065, half 0.079, no letter 0.337, escape 0.192; mean run 2.577
+     mass on hands of output   0.389 map figure->ring 1->2 2->4 3->1 4->3
+     mass on gaze  of output   0.358 map figure->ring 1->2 2->4 3->1 4->3
+     mass on stay  of output   0.546
+     mass on hands of input    0.091 map figure->ring 1->3 2->4 3->1 4->2
+     mass on gaze  of input    0.090 map figure->ring 1->3 2->4 3->2 4->1
+     mass on stay  of input    0.909
+     moves hands+loop on input          ll -12.0823 (+0.0001 vs free)  BIC 280400.4  k 33
+     moves gaze+loop on input           ll -12.0823 (+0.0001 vs free)  BIC 280382.6  k 31
+     moves free                         ll -12.0824 (+0.0000 vs free)  BIC 280458.9  k 39
+     moves stay on input                ll -12.0848 (-0.0024 vs free)  BIC 280411.6  k 28
+     moves hands+loop on output         ll -12.0919 (-0.0095 vs free)  BIC 280622.6  k 33
+     moves gaze+loop on output          ll -12.1061 (-0.0237 vs free)  BIC 280933.9  k 31
+     moves gaze on input                ll -12.1486 (-0.0662 vs free)  BIC 281881.0  k 27
+     moves hands on input               ll -12.1490 (-0.0666 vs free)  BIC 281908.5  k 29
+     moves stay on output               ll -12.2066 (-0.1242 vs free)  BIC 283236.3  k 28
+     moves hands on output              ll -12.3101 (-0.2277 vs free)  BIC 285643.8  k 29
+     moves gaze on output               ll -12.4253 (-0.3429 vs free)  BIC 288295.6  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.68 0.00 0.25 0.07   (0.60)
+       2: 0.22 0.06 0.42 0.30   (0.00)
+       3: 0.53 0.00 0.38 0.08   (0.32)
+       4: 0.51 0.00 0.35 0.14   (0.08)
+  shuffled words in line (10 draws, variant D): mass mean 0.425 sd 0.011; ll mean -12.0879; run mean 2.290; z_graph -3.10, z_seq +5.92
+
+--- f66r: 287 words, 221 types, 32 lines, 1 pages; best variant D
+  A   ll -12.8852  setting flat, c 0.5, eps 0.1  z_wheel +6.09  lead -0.3171
+  B   ll -13.1940  setting flat, c 0.5, eps 0.1  z_wheel +0.73  lead -0.6258
+  C   ll -13.1689  setting flat, c 0.5, eps 0.1  z_wheel +3.97  lead -0.6008
+  D   ll -12.5682  setting flat, c 0.5, eps 0.1  z_wheel +8.17  lead +0.3171
+  A5  ll -12.8608  setting flat, c 0.5, eps 0.1  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.091, one piece without letters 0.171, a composition without letters 0.683, composable at all 0.965
+  wheel null: best-of-four mean -13.2358 sd 0.0842 (20 draws); z_wheel +7.93
+  A: best graph hands mass 0.313, above 0.56 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.067, half 0.067, no letter 0.297, escape 0.183; mean run 3.299
+     mass on hands of ring     0.313 map figure->ring 1->2 2->4 3->1 4->3
+     mass on gaze  of ring     0.276 map figure->ring 1->2 2->4 3->1 4->3
+     mass on stay  of ring     0.610
+     moves hands+loop on ring           ll -12.8765 (+0.0088 vs free)  BIC 7442.0  k 9
+     moves free                         ll -12.8852 (+0.0000 vs free)  BIC 7481.0  k 15
+     moves gaze+loop on ring            ll -12.9009 (-0.0157 vs free)  BIC 7444.8  k 7
+     moves stay on ring                 ll -12.9884 (-0.1032 vs free)  BIC 7478.0  k 4
+     moves hands on ring                ll -13.0515 (-0.1663 vs free)  BIC 7519.9  k 5
+     moves gaze on ring                 ll -13.2142 (-0.3290 vs free)  BIC 7602.0  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.70 0.00 0.17 0.13   (0.55)
+       2: 0.32 0.06 0.34 0.29   (0.00)
+       3: 0.34 0.00 0.60 0.06   (0.38)
+       4: 0.70 0.00 0.30 0.00   (0.08)
+  B: best graph hands mass 0.334, above 0.84 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.078, half 0.051, no letter 0.239, escape 0.256; mean run 2.142
+     mass on hands of quarter  0.334 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.303 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.467
+     moves free                         ll -13.1940 (+0.0000 vs free)  BIC 7658.2  k 15
+     moves stay on quarter              ll -13.2315 (-0.0375 vs free)  BIC 7617.5  k 4
+     moves hands+loop on quarter        ll -13.2387 (-0.0447 vs free)  BIC 7649.9  k 9
+     moves gaze+loop on quarter         ll -13.3021 (-0.1081 vs free)  BIC 7675.0  k 7
+     moves hands on quarter             ll -13.4313 (-0.2373 vs free)  BIC 7737.8  k 5
+     moves gaze on quarter              ll -13.5492 (-0.3552 vs free)  BIC 7794.2  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.00 0.65 0.01 0.34   (0.09)
+       2: 0.08 0.08 0.50 0.34   (0.12)
+       3: 0.32 0.08 0.32 0.29   (0.25)
+       4: 0.02 0.07 0.20 0.71   (0.53)
+  C: best graph hands mass 0.409, above 0.94 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.079, half 0.055, no letter 0.266, escape 0.201; mean run 1.511
+     mass on hands of quarter  0.409 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.243 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.355
+     moves stay on quarter              ll -13.0919 (+0.0771 vs free)  BIC 7673.2  k 28
+     moves hands+loop on quarter        ll -13.1400 (+0.0289 vs free)  BIC 7729.1  k 33
+     moves free                         ll -13.1689 (+0.0000 vs free)  BIC 7779.7  k 39
+     moves gaze+loop on quarter         ll -13.2299 (-0.0610 vs free)  BIC 7769.4  k 31
+     moves hands on quarter             ll -13.4551 (-0.2861 vs free)  BIC 7887.3  k 29
+     moves gaze on quarter              ll -13.6279 (-0.4590 vs free)  BIC 7975.2  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.00 0.25 0.12 0.63   (0.16)
+       2: 0.20 0.30 0.29 0.21   (0.23)
+       3: 0.18 0.32 0.36 0.14   (0.27)
+       4: 0.04 0.12 0.28 0.55   (0.34)
+  D: best graph hands mass 0.291, above 0.39 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.070, half 0.073, no letter 0.363, escape 0.143; mean run 2.657
+     mass on hands of output   0.291 map figure->ring 1->2 2->4 3->1 4->3
+     mass on gaze  of output   0.246 map figure->ring 1->2 2->3 3->1 4->4
+     mass on stay  of output   0.593
+     mass on hands of input    0.099 map figure->ring 1->4 2->1 3->3 4->2
+     mass on gaze  of input    0.090 map figure->ring 1->3 2->4 3->2 4->1
+     mass on stay  of input    0.899
+     moves gaze+loop on input           ll -12.5658 (+0.0024 vs free)  BIC 7388.2  k 31
+     moves hands+loop on input          ll -12.5678 (+0.0004 vs free)  BIC 7400.7  k 33
+     moves free                         ll -12.5682 (+0.0000 vs free)  BIC 7434.8  k 39
+     moves hands+loop on output         ll -12.5717 (-0.0035 vs free)  BIC 7402.9  k 33
+     moves stay on input                ll -12.5767 (-0.0085 vs free)  BIC 7377.5  k 28
+     moves gaze+loop on output          ll -12.6404 (-0.0723 vs free)  BIC 7431.0  k 31
+     moves gaze on input                ll -12.6482 (-0.0800 vs free)  BIC 7412.9  k 27
+     moves hands on input               ll -12.6700 (-0.1019 vs free)  BIC 7436.7  k 29
+     moves stay on output               ll -12.6783 (-0.1101 vs free)  BIC 7435.8  k 28
+     moves hands on output              ll -12.8764 (-0.3082 vs free)  BIC 7555.2  k 29
+     moves gaze on output               ll -13.1812 (-0.6130 vs free)  BIC 7718.8  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.73 0.00 0.12 0.15   (0.55)
+       2: 0.26 0.04 0.38 0.32   (0.00)
+       3: 0.29 0.00 0.56 0.15   (0.34)
+       4: 0.60 0.00 0.40 0.00   (0.11)
+  shuffled words in line (10 draws, variant D): mass mean 0.443 sd 0.064; ll mean -12.6048; run mean 1.979; z_graph -2.35, z_seq +1.27
+
+--- f66r rs_hook: 287 words, 221 types, 32 lines, 1 pages; best variant D
+  A   ll -12.7898  setting flat, c 0.5, eps 0.1  z_wheel +2.88  lead -0.3153
+  B   ll -13.1346  setting flat, c 0.5, eps 0.1  z_wheel +0.59  lead -0.6600
+  C   ll -13.0684  setting flat, c 0.5, eps 0.1  z_wheel +2.34  lead -0.5938
+  D   ll -12.4746  setting flat, c 0.5, eps 0.1  z_wheel +4.50  lead +0.3153
+  A5  ll -12.7589  setting flat, c 0.5, eps 0.1  (centre and dairal as a fifth state; free moves; no null)
+  tokens (real wheel, rings 1-4, any reading): one whole item 0.094, one piece without letters 0.174, a composition without letters 0.693, composable at all 0.965
+  wheel null: best-of-four mean -13.1302 sd 0.1464 (20 draws); z_wheel +4.48
+  A: best graph hands mass 0.313, above 0.47 of random graphs of its out-degrees
+  A: shares at the Viterbi state: whole 0.071, half 0.066, no letter 0.304, escape 0.180; mean run 3.120
+     mass on hands of ring     0.313 map figure->ring 1->2 2->4 3->1 4->3
+     mass on gaze  of ring     0.276 map figure->ring 1->2 2->4 3->1 4->3
+     mass on stay  of ring     0.625
+     moves hands+loop on ring           ll -12.7796 (+0.0102 vs free)  BIC 7386.4  k 9
+     moves free                         ll -12.7898 (+0.0000 vs free)  BIC 7426.3  k 15
+     moves gaze+loop on ring            ll -12.8010 (-0.0112 vs free)  BIC 7387.4  k 7
+     moves stay on ring                 ll -12.8972 (-0.1074 vs free)  BIC 7425.7  k 4
+     moves hands on ring                ll -12.9481 (-0.1582 vs free)  BIC 7460.5  k 5
+     moves gaze on ring                 ll -13.0883 (-0.2984 vs free)  BIC 7529.7  k 3
+     free matrix of the ring (row = from, share of transitions; occupancy):
+       1: 0.71 0.00 0.17 0.12   (0.56)
+       2: 0.36 0.05 0.30 0.29   (0.00)
+       3: 0.36 0.00 0.61 0.03   (0.37)
+       4: 0.73 0.00 0.27 0.00   (0.07)
+  B: best graph hands mass 0.316, above 0.81 of random graphs of its out-degrees
+  B: shares at the Viterbi state: whole 0.081, half 0.048, no letter 0.238, escape 0.249; mean run 2.225
+     mass on hands of quarter  0.316 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.289 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.483
+     moves free                         ll -13.1346 (+0.0000 vs free)  BIC 7624.2  k 15
+     moves hands+loop on quarter        ll -13.1482 (-0.0136 vs free)  BIC 7598.0  k 9
+     moves stay on quarter              ll -13.1505 (-0.0159 vs free)  BIC 7571.0  k 4
+     moves gaze+loop on quarter         ll -13.2066 (-0.0720 vs free)  BIC 7620.2  k 7
+     moves hands on quarter             ll -13.3480 (-0.2134 vs free)  BIC 7690.1  k 5
+     moves gaze on quarter              ll -13.4588 (-0.3242 vs free)  BIC 7742.3  k 3
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.00 0.65 0.00 0.35   (0.08)
+       2: 0.03 0.08 0.54 0.35   (0.13)
+       3: 0.32 0.09 0.31 0.27   (0.24)
+       4: 0.00 0.08 0.18 0.73   (0.54)
+  C: best graph hands mass 0.389, above 0.94 of random graphs of its out-degrees
+  C: shares at the Viterbi state: whole 0.086, half 0.055, no letter 0.269, escape 0.203; mean run 1.543
+     mass on hands of quarter  0.389 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on gaze  of quarter  0.215 map figure->quarter 1->1 2->2 3->3 4->4
+     mass on stay  of quarter  0.381
+     moves stay on quarter              ll -13.0051 (+0.0632 vs free)  BIC 7623.4  k 28
+     moves hands+loop on quarter        ll -13.0506 (+0.0178 vs free)  BIC 7677.8  k 33
+     moves free                         ll -13.0684 (+0.0000 vs free)  BIC 7722.0  k 39
+     moves gaze+loop on quarter         ll -13.1033 (-0.0349 vs free)  BIC 7696.7  k 31
+     moves hands on quarter             ll -13.3252 (-0.2568 vs free)  BIC 7812.8  k 29
+     moves gaze on quarter              ll -13.4687 (-0.4003 vs free)  BIC 7883.8  k 27
+     free matrix of the quarter (row = from, share of transitions; occupancy):
+       1: 0.00 0.24 0.09 0.67   (0.15)
+       2: 0.18 0.27 0.30 0.25   (0.24)
+       3: 0.17 0.35 0.40 0.09   (0.24)
+       4: 0.03 0.14 0.23 0.60   (0.36)
+  D: best graph hands mass 0.305, above 0.60 of random graphs of its out-degrees
+  D: shares at the Viterbi state: whole 0.070, half 0.076, no letter 0.376, escape 0.136; mean run 2.842
+     mass on hands of output   0.305 map figure->ring 1->2 2->4 3->1 4->3
+     mass on gaze  of output   0.256 map figure->ring 1->2 2->3 3->1 4->4
+     mass on stay  of output   0.602
+     mass on hands of input    0.102 map figure->ring 1->4 2->1 3->3 4->2
+     mass on gaze  of input    0.091 map figure->ring 1->3 2->4 3->2 4->1
+     mass on stay  of input    0.897
+     moves hands+loop on output         ll -12.4625 (+0.0121 vs free)  BIC 7340.2  k 33
+     moves gaze+loop on input           ll -12.4724 (+0.0021 vs free)  BIC 7334.6  k 31
+     moves free                         ll -12.4746 (+0.0000 vs free)  BIC 7381.1  k 39
+     moves hands+loop on input          ll -12.4748 (-0.0002 vs free)  BIC 7347.3  k 33
+     moves stay on input                ll -12.4838 (-0.0092 vs free)  BIC 7324.1  k 28
+     moves gaze+loop on output          ll -12.5306 (-0.0560 vs free)  BIC 7368.0  k 31
+     moves gaze on input                ll -12.5571 (-0.0825 vs free)  BIC 7360.6  k 27
+     moves hands on input               ll -12.5695 (-0.0950 vs free)  BIC 7379.0  k 29
+     moves stay on output               ll -12.5892 (-0.1146 vs free)  BIC 7384.7  k 28
+     moves hands on output              ll -12.7330 (-0.2584 vs free)  BIC 7472.9  k 29
+     moves gaze on output               ll -13.0434 (-0.5688 vs free)  BIC 7639.7  k 27
+     free matrix of the output (row = from, share of transitions; occupancy):
+       1: 0.73 0.00 0.13 0.14   (0.58)
+       2: 0.29 0.04 0.34 0.33   (0.00)
+       3: 0.35 0.00 0.55 0.10   (0.32)
+       4: 0.62 0.00 0.38 0.00   (0.10)
+  shuffled words in line (10 draws, variant D): mass mean 0.403 sd 0.056; ll mean -12.4838; run mean 2.293; z_graph -1.74, z_seq +0.64
+
+==============================================================================================================
+CONTROL TABLE (wheel_ring_state EMISSION): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                    z_wheel                     excess                    null sd                       ll_A                       ll_B                       ll_C                       ll_D
+  plant A                          1                     17.694                     0.2458                     0.0139                     -5.579                     -5.816                     -5.668                     -5.628
+  random A                         1                      3.602                     0.0204                     0.0057                     -5.812                     -5.837                     -5.876                     -5.875
+  plant B                          1                     11.229                     0.1783                     0.0159                     -5.398                     -5.210                     -5.263                     -5.427
+  random B                         1                     0.3630                     0.0049                     0.0134                     -5.370                     -5.384                     -5.403                     -5.394
+  plant C                          1                     18.007                     0.2145                     0.0119                     -5.481                     -5.294                     -5.318                     -5.518
+  random C                         1                     0.7958                     0.0065                     0.0082                     -5.433                     -5.446                     -5.463                     -5.474
+  plant D                          1                     14.142                     0.3899                     0.0276                     -5.265                     -5.604                     -5.299                     -5.205
+  random D                         1                      9.274                     0.0869                     0.0094                     -5.760                     -5.814                     -5.823                     -5.727
+  plant W                          1                     0.6624                     0.0119                     0.0180                    -22.406                    -22.443                    -22.419                    -22.420
+  hand 1                           1                      4.143                     0.4277                     0.1032                    -11.301                    -11.666                    -11.419                    -11.146
+  hand 2                           1                      5.252                     0.5580                     0.1062                    -12.095                    -12.515                    -12.183                    -11.838
+  hand 3                           1                      6.929                     0.5777                     0.0834                    -12.327                    -12.801                    -12.533                    -12.082
+  f66r                             1                      7.926                     0.6676                     0.0842                    -12.885                    -13.194                    -13.169                    -12.568
+  f66r rs_hook (beside)            1                      4.477                     0.6556                     0.1464                    -12.790                    -13.135                    -13.068                    -12.475
+
+CHECKS (fixed in the registration)
+  POS        z_wheel >= 3 over plant A, plant B, plant C, plant D (every): worst +11.23 of 4  -> pass
+  NEG_W      z_wheel < 3 over plant W (every): worst +0.6624 of 1  -> pass
+
+POWER: the effect to see = 0.25 x the median excess of 'plant A', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z_wheel >= 3 per unit)
+  hand 1               value +4.143  power 0.01, effect seen at power 0.3966 = 1.61 of the reference  -> holds (z_wheel >= 3)
+  hand 2               value +5.252  power 0.01, effect seen at power 0.4081 = 1.66 of the reference  -> holds (z_wheel >= 3)
+  hand 3               value +6.929  power 0.01, effect seen at power 0.3202 = 1.30 of the reference  -> holds (z_wheel >= 3)
+  f66r                 value +7.926  power 0.01, effect seen at power 0.3236 = 1.32 of the reference  -> holds (z_wheel >= 3)
+  VERDICT: holds
+  rule sha256 84f8a43ebd37168f7ac2c0ed16191705bef90fc74609523f5f4e175cc15bcdcf, registered 2026-10-26T11:03:32Z; 14 rows, 1043 s
+
+==============================================================================================================
+CONTROL TABLE (wheel_ring_state GRAPH): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                    z_graph                     excess                    null sd                       mass                  graph_pct                        acc                      z_seq                        run                   run_null
+  plant A                          1                     56.138                     0.4660                     0.0083                     0.9933                      1.000                     0.8362                        162                      1.000                      1.449
+  shuffled A                       1                     0.2055                     0.0046                     0.0225                     0.5324                     0.2850                          -                      1.050                      1.416                      1.458
+  random A                         1                      2.560                     0.0297                     0.0116                     0.4469                     0.3400                     0.5780                      1.758                      1.129                      1.254
+  plant B                          1                     24.970                     0.4750                     0.0190                     0.9957                     0.9950                     0.8397                     61.990                      1.000                      1.185
+  shuffled B                       1                     0.2538                     0.0062                     0.0244                     0.5123                     0.9450                          -                     0.7673                      1.169                      1.206
+  random B                         1                      2.348                     0.0177                     0.0076                     0.4676                     0.3950                     0.4452                     0.1284                      1.378                      1.454
+  plant C                          1                     33.741                     0.4824                     0.0143                     0.9865                     0.9950                     0.8487                        110                      1.001                      1.208
+  shuffled C                       1                     0.0548                     0.0010                     0.0175                     0.5119                     0.9600                          -                    -0.2644                      1.157                      1.187
+  random C                         1                      2.819                     0.0259                     0.0092                     0.4227                     0.1300                     0.5282                     0.2063                      1.132                      1.314
+  plant D                          1                     66.258                     0.4662                     0.0070                     0.9989                     0.9400                     0.9110                        209                      1.000                      1.218
+  shuffled D                       1                    -0.6117                    -0.0060                     0.0098                     0.5211                     0.5000                          -                      1.089                      1.286                      1.250
+  random D                         1                      2.453                     0.0274                     0.0112                     0.4475                     0.2550                     0.5988                      2.723                      1.189                      1.284
+  hand 1                           1                     0.2798                     0.0034                     0.0121                     0.4337                     0.5050                          -                     -1.236                      2.052                      2.087
+  hand 2                           1                     0.5620                     0.0065                     0.0116                     0.3780                     0.6000                          -                      4.148                      2.703                      2.753
+  hand 3                           1                     -3.099                    -0.0353                     0.0114                     0.3895                     0.6000                          -                      5.920                      2.577                      2.290
+  f66r                             1                     -2.349                    -0.1515                     0.0645                     0.2913                     0.3900                          -                      1.268                      2.657                      1.979
+  f66r rs_hook (beside)            1                     -1.737                    -0.0981                     0.0565                     0.3048                     0.6000                          -                     0.6390                      2.842                      2.293
+
+CHECKS (fixed in the registration)
+  POS        z_graph >= 3 over plant A, plant B, plant C, plant D (every): worst +24.97 of 4  -> pass
+  SEQ        acc >= 0.5 over plant A, plant B, plant C, plant D (every): worst +0.8362 of 4  -> pass
+  RANDOM     z_graph < 3 over random A, random B, random C, random D (every): worst +2.819 of 4  -> pass
+  SHUFFLED   z_graph < 3 over shuffled A, shuffled B, shuffled C, shuffled D (every): worst +0.2538 of 4  -> pass
+
+POWER: the effect to see = 0.25 x the median excess of 'plant A', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z_graph >= 3 per unit)
+  hand 1               value +0.2798  power 1.00, effect seen at power 0.04648 = 0.10 of the reference  -> no (not z_graph >= 3, power 1.00)
+  hand 2               value +0.562  power 1.00, effect seen at power 0.04444 = 0.10 of the reference  -> no (not z_graph >= 3, power 1.00)
+  hand 3               value -3.099  power 1.00, effect seen at power 0.04377 = 0.09 of the reference  -> no (not z_graph >= 3, power 1.00)
+  f66r                 value -2.349  power 0.12, effect seen at power 0.2477 = 0.53 of the reference  -> weak (power 0.12 under 0.8)
+  VERDICT: undecided
+  rule sha256 be297b491b3c3e9efee7f15b9166ac2eaef5a2a073113d289d48a060a554b7fd, registered 2026-10-26T11:03:32Z; 17 rows, 1043 s
+
+==============================================================================================================
+f66r word by word, variant A (Viterbi of the free fit; word -> state -> pieces <- item)
+  pdaiin -> ring 1 -> `p` letter of `opaiin` (ring 1, q3) + `d` letter of `d` (ring 1, q1) + `aiin` letter of `saiin` (ring 1, q4) | oteedy -> ring 1 -> `ot` half of `oty` (ring 1, q3) + `eedy` half of `dshdy` (ring 1, q2) | opeeedy -> ring 1 -> `o` letter of `o` (ring 1, q1) + `peee` half of `pchchy` (ring 1, q3) + `dy` half of `karody` (ring 1, q3) | eeap -> ring 1 -> `ee` inside of `pchchy` (ring 1, q3) + `a` letter of `a` (ring 1, q3) + `p` letter of `opaiin` (ring 1, q3) | eeefeey -> ring 1 -> `eee` inside of `pchchy` (ring 1, q3) + `f` letter of `f` (ring 1, q1) + `eey` half of `okeey` (ring 1, q3) | seeddy -> ring 1 -> `deeddy` whole of `dshdy` (ring 1, q2) | ypeees -> ring 1 -> `y` letter of `y` (ring 1, q2) + `peee` half of `pchchy` (ring 1, q3) + `s` letter of `s` (ring 1, q2) | eeolpeed -> ring 1 -> `ee` inside of `pchchy` (ring 1, q3) + `ol` half of `ofol` (ring 1, q2) + `pee` half of `pchchy` (ring 1, q3) + `d` letter of `d` (ring 1, q1) | okedals -> ring 1 -> `oke` half of `okey` (ring 1, q1) + `dal` whole of `dal` (ring 1, q3) + `s` letter of `s` (ring 1, q2)
+  sair -> ring 1 -> escape (not composable here) | seeekey -> ring 1 -> `seee` half of `sher` (ring 1, q4) + `key` half of `okey` (ring 1, q1) | qokeedar -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `ee` inside of `pchchy` (ring 1, q3) + `dar` half of `daram` (ring 1, q3) | okal -> ring 1 -> `okal` whole of `okal` (ring 1, q4) | okedy -> ring 1 -> `ok` inside of `qokar` (ring 1, q4) + `edy` half of `dshdy` (ring 1, q2) | qokeedy -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `eedy` half of `dshdy` (ring 1, q2) | qokal -> ring 1 -> `q` letter of `qokar` (ring 1, q4) + `okal` whole of `okal` (ring 1, q4) | okedy -> ring 1 -> `ok` inside of `qokar` (ring 1, q4) + `edy` half of `dshdy` (ring 1, q2) | qokseed -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `deed` inside of `dshdy` (ring 1, q2)
+  ykseeedy -> ring 1 -> `y` letter of `y` (ring 1, q2) + `ke` inside of `okey` (ring 1, q1) + `seedy` half of `dshdy` (ring 1, q2) | eeady -> ring 1 -> `ee` inside of `pchchy` (ring 1, q3) + `a` letter of `a` (ring 1, q3) + `dy` half of `karody` (ring 1, q3) | teedy -> ring 1 -> `te` inside of `otey` (ring 1, q2) + `edy` half of `dshdy` (ring 1, q2) | qokees -> ring 1 -> `q` letter of `qokar` (ring 1, q4) + `okees` whole of `okees` (ring 1, q1) | eeeeo -> ring 3 -> `ee` inside of `chedaiin` (ring 3, q2) + `eeo` inside of `tchor` (ring 3, q3) | okeeody -> ring 3 -> `okeeod` whole of `okeeod` (ring 3, q1) + `y` letter of `y` (ring 3, q2) | eeekeey -> ring 1 -> `eee` inside of `pchchy` (ring 1, q3) + `keey` half of `okeey` (ring 1, q3) | eeedy -> ring 1 -> `e` letter of `sh` (ring 1, q2) + `eedy` half of `dshdy` (ring 1, q2) | eekeey -> ring 1 -> `ee` inside of `pchchy` (ring 1, q3) + `keey` half of `okeey` (ring 1, q3)
+  seedy -> ring 1 -> `seedy` half of `dshdy` (ring 1, q2) | qotedy -> ring 1 -> `qo` half of `qokar` (ring 1, q4) + `te` inside of `otey` (ring 1, q2) + `dy` half of `karody` (ring 1, q3) | eedy -> ring 1 -> `eedy` half of `dshdy` (ring 1, q2) | eeedy -> ring 1 -> `e` letter of `sh` (ring 1, q2) + `eedy` half of `dshdy` (ring 1, q2) | qotedal -> ring 1 -> `qo` half of `qokar` (ring 1, q4) + `te` inside of `otey` (ring 1, q2) + `dal` whole of `dal` (ring 1, q3) | eepeeeor -> ring 1 -> `ee` inside of `pchchy` (ring 1, q3) + `peee` half of `pchchy` (ring 1, q3) + `o` letter of `o` (ring 1, q1) + `r` letter of `r` (ring 1, q3) | ykady -> ring 1 -> `y` letter of `y` (ring 1, q2) + `k` letter of `k` (ring 1, q4) + `a` letter of `a` (ring 1, q3) + `dy` half of `karody` (ring 1, q3) | dar -> ring 1 -> `dar` half of `daram` (ring 1, q3) | qotey -> ring 1 -> `q` letter of `qokar` (ring 1, q4) + `otey` whole of `otey` (ring 1, q2) | kolar -> ring 1 -> `kal` inside of `dkals` (ring 1, q3) + `ar` letter of `ar` (ring 1, q1)
+  qokeeody -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `ee` inside of `pchchy` (ring 1, q3) + `ody` half of `karody` (ring 1, q3) | qokeody -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `e` letter of `sh` (ring 1, q2) + `ody` half of `karody` (ring 1, q3) | qokeody -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `e` letter of `sh` (ring 1, q2) + `ody` half of `karody` (ring 1, q3) | qokar -> ring 1 -> `qokar` whole of `qokar` (ring 1, q4) | seeeky -> ring 4 -> `seeeky` whole of `sheky` (ring 4, q4) | qokeeody -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `ee` inside of `pchchy` (ring 1, q3) + `ody` half of `karody` (ring 1, q3) | okedy -> ring 1 -> `ok` inside of `qokar` (ring 1, q4) + `edy` half of `dshdy` (ring 1, q2) | kodary -> ring 4 -> `k` letter of `k` (ring 4, q2) + `odar` half of `teodar` (ring 4, q3) + `y` letter of `y` (ring 4, q1)
+  ykeeody -> ring 3 -> `y` letter of `y` (ring 3, q2) + `keeod` half of `okeeod` (ring 3, q1) + `y` letter of `y` (ring 3, q2) | eeoekeey -> ring 1 -> `ee` inside of `pchchy` (ring 1, q3) + `oe` inside of `soeos` (ring 1, q1) + `keey` half of `okeey` (ring 1, q3) | okeody -> ring 1 -> `oke` half of `okey` (ring 1, q1) + `ody` half of `karody` (ring 1, q3) | eeekeody -> ring 4 -> `eeek` inside of `sheky` (ring 4, q4) + `eody` half of `oteeody` (ring 4, q4) | qokeey -> ring 1 -> `q` letter of `qokar` (ring 1, q4) + `okeey` whole of `okeey` (ring 1, q3) | dyky -> ring 1 -> `dy` half of `karody` (ring 1, q3) + `k` letter of `k` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | eeteeo -> ring 3 -> `eet` inside of `chety` (ring 3, q3) + `eeo` inside of `tchor` (ring 3, q3) | rotaiin -> ring 3 -> `r` letter of `sh` (ring 3, q3) + `ot` half of `otal` (ring 3, q4) + `aiin` whole of `aiin` (ring 3, q4)
+  dseeeol -> ring 3 -> `des` half of `shes` (ring 3, q1) + `eeol` half of `lkeeol` (ring 3, q1) | okaiin -> ring 3 -> `ok` half of `okeeod` (ring 3, q1) + `aiin` whole of `aiin` (ring 3, q4) | seeeodaiin -> ring 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeo` inside of `tchor` (ring 3, q3) + `daiin` whole of `daiin` (ring 3, q1)
+  topeeeey -> ring 1 -> `t` letter of `yty` (ring 1, q2) + `o` letter of `o` (ring 1, q1) + `peeeey` whole of `pchchy` (ring 1, q3) | dol -> ring 1 -> `d` letter of `d` (ring 1, q1) + `ol` half of `ofol` (ring 1, q2) | kaody -> ring 3 -> `keeod` half of `okeeod` (ring 3, q1) + `y` letter of `y` (ring 3, q2) | qokeody -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `e` letter of `sh` (ring 1, q2) + `ody` half of `karody` (ring 1, q3) | qokseey -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `eedy` half of `dshdy` (ring 1, q2) | qopaiin -> ring 1 -> `q` letter of `qokar` (ring 1, q4) + `opaiin` whole of `opaiin` (ring 1, q3) | dair -> ring 1 -> escape (not composable here) | yko -> ring 1 -> `y` letter of `y` (ring 1, q2) + `k` letter of `k` (ring 1, q4) + `o` letter of `o` (ring 1, q1) | das -> ring 1 -> `das` half of `dydas` (ring 1, q4) | okyd -> ring 1 -> `ok` inside of `qokar` (ring 1, q4) + `yd` inside of `dydas` (ring 1, q4)
+  dseeoldaiir -> ring 3 -> `d` letter of `d` (ring 3, q1) + `s` letter of `s` (ring 3, q2) + `eeol` half of `lkeeol` (ring 3, q1) + `daiin` whole of `daiin` (ring 3, q1) | dalky -> ring 3 -> `dal` whole of `dal` (ring 3, q4) + `k` letter of `k` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | seeky -> ring 4 -> `seeky` half of `sheky` (ring 4, q4) | qoky -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | seeekair -> ring 1 -> escape (not composable here) | eeoty -> ring 1 -> `ee` inside of `pchchy` (ring 1, q3) + `oty` whole of `oty` (ring 1, q3) | dar -> ring 1 -> `dar` half of `daram` (ring 1, q3) | okeey -> ring 1 -> `okeey` whole of `okeey` (ring 1, q3) | seedy -> ring 1 -> `seedy` half of `dshdy` (ring 1, q2) | ykol -> ring 1 -> `y` letter of `y` (ring 1, q2) + `k` letter of `k` (ring 1, q4) + `ol` half of `ofol` (ring 1, q2)
+  qoeeeky -> ring 3 -> escape (not composable here) | seeteey -> ring 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeety` whole of `chety` (ring 3, q3) | dalal -> ring 3 -> `dal` whole of `dal` (ring 3, q4) + `al` letter of `dal` (ring 3, q4) | seeedy -> ring 3 -> `s` letter of `s` (ring 3, q2) + `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | eeetar -> ring 3 -> `eeet` half of `chety` (ring 3, q3) + `ar` letter of `aros` (ring 3, q2) | seeeod -> ring 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeod` inside of `deeodal` (ring 3, q3) | seeokaiir -> ring 1 -> `ees` half of `okees` (ring 1, q1) + `ok` inside of `qokar` (ring 1, q4) + `aiir` letter of `daiir` (ring 1, q2) | eekeeey -> ring 1 -> `eee` inside of `pchchy` (ring 1, q3) + `keey` half of `okeey` (ring 1, q3) | dard -> ring 1 -> `dar` half of `daram` (ring 1, q3) + `d` letter of `d` (ring 1, q1)
+  seeor -> ring 3 -> `s` letter of `s` (ring 3, q2) + `eeor` half of `tchor` (ring 3, q3) | seeeodal -> ring 3 -> `e` letter of `sh` (ring 3, q3) + `deeodal` whole of `deeodal` (ring 3, q3) | seeoldy -> ring 3 -> `s` letter of `s` (ring 3, q2) + `eeol` half of `lkeeol` (ring 3, q1) + `d` letter of `d` (ring 3, q1) + `y` letter of `y` (ring 3, q2) | qokeeedy -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `e` letter of `sh` (ring 1, q2) + `eedy` half of `dshdy` (ring 1, q2) | qopeey -> ring 1 -> `qo` half of `qokar` (ring 1, q4) + `f` letter of `f` (ring 1, q1) + `eey` half of `okeey` (ring 1, q3) | qoty -> ring 1 -> `q` letter of `qokar` (ring 1, q4) + `oty` whole of `oty` (ring 1, q3) | eeedaiir -> ring 1 -> `eee` inside of `pchchy` (ring 1, q3) + `daiir` whole of `daiir` (ring 1, q2) | eeees -> ring 1 -> `eeees` half of `soefchees` (ring 1, q1) | kardy -> ring 1 -> `kar` half of `qokar` (ring 1, q4) + `dy` half of `karody` (ring 1, q3)
+  qokeeey -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `eeey` half of `pchchy` (ring 1, q3) | qokaiir -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `aiir` letter of `daiir` (ring 1, q2) | eeeky -> ring 4 -> `eeeky` half of `sheky` (ring 4, q4) | daly -> ring 3 -> `dal` whole of `dal` (ring 3, q4) + `y` letter of `y` (ring 3, q2) | daiin -> ring 3 -> `daiin` whole of `daiin` (ring 3, q1) | dalseeedy -> ring 3 -> `dal` whole of `dal` (ring 3, q4) + `s` letter of `s` (ring 3, q2) + `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | eeedy -> ring 3 -> `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | lkarol -> ring 1 -> `l` letter of `l` (ring 1, q1) + `karo` half of `karody` (ring 1, q3) + `l` letter of `l` (ring 1, q1) | okedy -> ring 1 -> `ok` inside of `qokar` (ring 1, q4) + `edy` half of `dshdy` (ring 1, q2)
+  ol -> ring 1 -> `ol` half of `ofol` (ring 1, q2) | eeeeky -> ring 1 -> `eeee` inside of `pchchy` (ring 1, q3) + `k` letter of `k` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | daiir -> ring 1 -> `daiir` whole of `daiir` (ring 1, q2) | eeky -> ring 4 -> `eeky` half of `sheky` (ring 4, q4) | axor -> ring 1 -> escape (not composable here) | akar -> ring 1 -> `a` letter of `a` (ring 1, q3) + `kar` half of `qokar` (ring 1, q4) | see -> ring 3 -> `eed` inside of `chedaiin` (ring 3, q2) | y -> ring 3 -> `y` letter of `y` (ring 3, q2) | daiin -> ring 3 -> `daiin` whole of `daiin` (ring 3, q1)
+  peeof -> ring 1 -> `pee` half of `pchchy` (ring 1, q3) + `of` half of `ofol` (ring 1, q2) | seeolfosdaiin -> ring 3 -> `s` letter of `s` (ring 3, q2) + `eeol` half of `lkeeol` (ring 3, q1) + `f` letter of `yf` (ring 3, q2) + `os` half of `aros` (ring 3, q2) + `daiin` whole of `daiin` (ring 3, q1) | qotar -> ring 3 -> escape (not composable here) | otalor -> ring 3 -> `otal` whole of `otal` (ring 3, q4) + `or` half of `tchor` (ring 3, q3) | feeedys -> ring 3 -> `feee` inside of `ofchey` (ring 3, q1) + `d` letter of `d` (ring 3, q1) + `y` letter of `y` (ring 3, q2) + `s` letter of `s` (ring 3, q2) | eeedy -> ring 3 -> `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | dar -> ring 3 -> `dar` half of `daro` (ring 3, q4) | odair -> ring 1 -> escape (not composable here) | ofaram -> ring 1 -> `of` half of `ofol` (ring 1, q2) + `aram` half of `daram` (ring 1, q3)
+  daleeeeeky -> ring 3 -> `dal` whole of `dal` (ring 3, q4) + `ee` inside of `chedaiin` (ring 3, q2) + `eee` inside of `ofchey` (ring 3, q1) + `k` letter of `k` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | seeeol -> ring 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeol` half of `lkeeol` (ring 3, q1) | dairody -> ring 3 -> escape (not composable here) | eeekeey -> ring 3 -> `eee` inside of `ofchey` (ring 3, q1) + `kee` inside of `okeeod` (ring 3, q1) + `y` letter of `y` (ring 3, q2) | seeed -> ring 3 -> `s` letter of `s` (ring 3, q2) + `eeed` half of `chedaiin` (ring 3, q2) | ykeseeo -> ring 3 -> `y` letter of `y` (ring 3, q2) + `ked` inside of `dkedar` (ring 3, q2) + `eeo` inside of `tchor` (ring 3, q3) | l -> ring 3 -> `l` letter of `l` (ring 3, q1) | lor -> ring 3 -> `l` letter of `l` (ring 3, q1) + `or` half of `tchor` (ring 3, q3) | seeeor -> ring 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeor` half of `tchor` (ring 3, q3) | eeeal -> ring 3 -> `eeey` half of `ofchey` (ring 3, q1) + `l` letter of `l` (ring 3, q1)
+  dorseeedy -> ring 1 -> `d` letter of `d` (ring 1, q1) + `o` letter of `o` (ring 1, q1) + `re` letter of `sh` (ring 1, q2) + `seedy` half of `dshdy` (ring 1, q2) | okar -> ring 1 -> `okar` half of `qokar` (ring 1, q4) | seeedy -> ring 1 -> `e` letter of `sh` (ring 1, q2) + `seedy` half of `dshdy` (ring 1, q2) | keeeody -> ring 3 -> `ke` inside of `dkedar` (ring 3, q2) + `eeod` inside of `deeodal` (ring 3, q3) + `y` letter of `y` (ring 3, q2) | eexar -> ring 3 -> `ee` inside of `chedaiin` (ring 3, q2) + `x` letter of `x` (ring 3, q3) + `ar` letter of `aros` (ring 3, q2) | daly -> ring 3 -> `dal` whole of `dal` (ring 3, q4) + `y` letter of `y` (ring 3, q2) | feedar -> ring 3 -> `fee` inside of `ofchey` (ring 3, q1) + `dar` half of `daro` (ring 3, q4) | eeeor -> ring 3 -> `e` letter of `sh` (ring 3, q3) + `eeor` half of `tchor` (ring 3, q3) | aly -> ring 1 -> `aly` half of `saly` (ring 1, q1) | ry -> ring 1 -> `r` letter of `r` (ring 1, q3) + `y` letter of `y` (ring 1, q2)
+  seeor -> ring 3 -> `s` letter of `s` (ring 3, q2) + `eeor` half of `tchor` (ring 3, q3) | seekeeeody -> ring 4 -> `seeek` half of `sheky` (ring 4, q4) + `eeody` half of `oteeody` (ring 4, q4) | dal -> ring 1 -> `dal` whole of `dal` (ring 1, q3) | seeedy -> ring 1 -> `e` letter of `sh` (ring 1, q2) + `seedy` half of `dshdy` (ring 1, q2) | qokor -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `o` letter of `o` (ring 1, q1) + `r` letter of `r` (ring 1, q3) | al -> ring 1 -> `al` letter of `dal` (ring 1, q3) | seees -> ring 3 -> `seees` whole of `shes` (ring 3, q1)
+  pseeeody -> ring 1 -> `pee` half of `pchchy` (ring 1, q3) + `de` half of `defo` (ring 1, q1) + `ody` half of `karody` (ring 1, q3) | feeol -> ring 1 -> `ee` inside of `pchchy` (ring 1, q3) + `fol` half of `ofol` (ring 1, q2) | seeofol -> ring 1 -> `ees` half of `okees` (ring 1, q1) + `ofol` whole of `ofol` (ring 1, q2) | okeody -> ring 1 -> `oke` half of `okey` (ring 1, q1) + `ody` half of `karody` (ring 1, q3) | qokaldy -> ring 1 -> `q` letter of `qokar` (ring 1, q4) + `okal` whole of `okal` (ring 1, q4) + `dy` half of `karody` (ring 1, q3) | ytarody -> ring 1 -> `yt` half of `yty` (ring 1, q2) + `arody` half of `karody` (ring 1, q3) | seeedy -> ring 1 -> `e` letter of `sh` (ring 1, q2) + `seedy` half of `dshdy` (ring 1, q2) | seeedy -> ring 1 -> `e` letter of `sh` (ring 1, q2) + `seedy` half of `dshdy` (ring 1, q2) | dair -> ring 1 -> escape (not composable here)
+  sair -> ring 3 -> escape (not composable here) | ol -> ring 3 -> `ol` half of `lkeeol` (ring 3, q1) | daiin -> ring 3 -> `daiin` whole of `daiin` (ring 3, q1) | daiin -> ring 3 -> `daiin` whole of `daiin` (ring 3, q1) | dal -> ring 3 -> `dal` whole of `dal` (ring 3, q4) | dol -> ring 3 -> `d` letter of `d` (ring 3, q1) + `ol` half of `lkeeol` (ring 3, q1) | eeeody -> ring 3 -> `e` letter of `sh` (ring 3, q3) + `eeod` inside of `deeodal` (ring 3, q3) + `y` letter of `y` (ring 3, q2) | dairaly -> ring 3 -> escape (not composable here) | dairal -> ring 3 -> escape (not composable here) | dolarseeydor -> ring 3 -> `d` letter of `d` (ring 3, q1) + `ol` half of `lkeeol` (ring 3, q1) + `ar` letter of `aros` (ring 3, q2) + `eed` inside of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) + `d` letter of `d` (ring 3, q1) + `or` half of `tchor` (ring 3, q3)
+  toseeeo -> ring 1 -> `t` letter of `yty` (ring 1, q2) + `os` half of `sos` (ring 1, q1) + `eee` inside of `pchchy` (ring 1, q3) + `o` letter of `o` (ring 1, q1) | qokaldy -> ring 1 -> `q` letter of `qokar` (ring 1, q4) + `okal` whole of `okal` (ring 1, q4) + `dy` half of `karody` (ring 1, q3) | oky -> ring 1 -> `ok` inside of `qokar` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | ol -> ring 1 -> `ol` half of `ofol` (ring 1, q2) | keeeeky -> ring 1 -> `kee` inside of `okees` (ring 1, q1) + `eek` inside of `shkeal` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | qoky -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | dary -> ring 4 -> `dar` whole of `dar` (ring 4, q3) + `y` letter of `y` (ring 4, q1) | okees -> ring 1 -> `okees` whole of `okees` (ring 1, q1) | oly -> ring 1 -> `ol` half of `ofol` (ring 1, q2) + `y` letter of `y` (ring 1, q2)
+  todeeey -> ring 1 -> `t` letter of `yty` (ring 1, q2) + `od` inside of `karody` (ring 1, q3) + `eeey` half of `pchchy` (ring 1, q3) | keody -> ring 1 -> `ke` inside of `okey` (ring 1, q1) + `ody` half of `karody` (ring 1, q3) | eedy -> ring 1 -> `eedy` half of `dshdy` (ring 1, q2) | keody -> ring 1 -> `ke` inside of `okey` (ring 1, q1) + `ody` half of `karody` (ring 1, q3) | seeedy -> ring 1 -> `e` letter of `sh` (ring 1, q2) + `seedy` half of `dshdy` (ring 1, q2) | seeekeefy -> ring 1 -> `seee` half of `sher` (ring 1, q4) + `kee` inside of `okees` (ring 1, q1) + `f` letter of `f` (ring 1, q1) + `y` letter of `y` (ring 1, q2) | eedy -> ring 1 -> `eedy` half of `dshdy` (ring 1, q2) | seeeol -> ring 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeol` half of `lkeeol` (ring 3, q1) | seeol -> ring 3 -> `s` letter of `s` (ring 3, q2) + `eeol` half of `lkeeol` (ring 3, q1) | kedy -> ring 3 -> `ked` inside of `dkedar` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | daly -> ring 3 -> `dal` whole of `dal` (ring 3, q4) + `y` letter of `y` (ring 3, q2)
+  raiir -> ring 1 -> `r` letter of `r` (ring 1, q3) + `aiir` letter of `daiir` (ring 1, q2) | eeeol -> ring 1 -> `eee` inside of `pchchy` (ring 1, q3) + `ol` half of `ofol` (ring 1, q2) | kal -> ring 1 -> `kal` inside of `dkals` (ring 1, q3) | seeeody -> ring 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeod` inside of `deeodal` (ring 3, q3) + `y` letter of `y` (ring 3, q2) | eeteeedy -> ring 3 -> `eet` inside of `chety` (ring 3, q3) + `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | dal -> ring 3 -> `dal` whole of `dal` (ring 3, q4) | seeol -> ring 3 -> `s` letter of `s` (ring 3, q2) + `eeol` half of `lkeeol` (ring 3, q1) | qokeody -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `e` letter of `sh` (ring 1, q2) + `ody` half of `karody` (ring 1, q3) | eeody -> ring 4 -> `eeody` half of `oteeody` (ring 4, q4) | keeeody -> ring 3 -> `ke` inside of `dkedar` (ring 3, q2) + `eeod` inside of `deeodal` (ring 3, q3) + `y` letter of `y` (ring 3, q2)
+  sseeedy -> ring 3 -> `sees` half of `shes` (ring 3, q1) + `ed` inside of `kedar` (ring 3, q3) + `y` letter of `y` (ring 3, q2) | oteedy -> ring 3 -> `ote` half of `otey` (ring 3, q1) + `ed` inside of `kedar` (ring 3, q3) + `y` letter of `y` (ring 3, q2) | ykeeody -> ring 3 -> `y` letter of `y` (ring 3, q2) + `keeod` half of `okeeod` (ring 3, q1) + `y` letter of `y` (ring 3, q2) | seeeoteey -> ring 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeo` inside of `tchor` (ring 3, q3) + `eety` half of `chety` (ring 3, q3) | ol -> ring 1 -> `ol` half of `ofol` (ring 1, q2) | ld -> ring 1 -> `l` letter of `l` (ring 1, q1) + `d` letter of `d` (ring 1, q1) | lseeedy -> ring 1 -> `l` letter of `l` (ring 1, q1) + `e` letter of `sh` (ring 1, q2) + `seedy` half of `dshdy` (ring 1, q2) | eeokeey -> ring 1 -> `ee` inside of `pchchy` (ring 1, q3) + `okeey` whole of `okeey` (ring 1, q3) | eeekey -> ring 1 -> `eee` inside of `pchchy` (ring 1, q3) + `key` half of `okey` (ring 1, q1) | eeey -> ring 1 -> `eeey` half of `pchchy` (ring 1, q3)
+  yseeeeod -> ring 3 -> `y` letter of `y` (ring 3, q2) + `ee` inside of `chedaiin` (ring 3, q2) + `deeod` half of `deeodal` (ring 3, q3) | qoteeod -> ring 1 -> `qo` half of `qokar` (ring 1, q4) + `te` inside of `otey` (ring 1, q2) + `eo` inside of `soeos` (ring 1, q1) + `d` letter of `d` (ring 1, q1) | qotol -> ring 1 -> `q` letter of `qokar` (ring 1, q4) + `ot` half of `oty` (ring 1, q3) + `ol` half of `ofol` (ring 1, q2) | qoky -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | eekeeedy -> ring 1 -> `eeke` inside of `shkeal` (ring 1, q4) + `eedy` half of `dshdy` (ring 1, q2) | seeey -> ring 3 -> `s` letter of `s` (ring 3, q2) + `eeey` half of `ofchey` (ring 3, q1) | deeeol -> ring 3 -> `de` letter of `sh` (ring 3, q3) + `eeol` half of `lkeeol` (ring 3, q1) | eeeky -> ring 4 -> `eeeky` half of `sheky` (ring 4, q4) | eeeo -> ring 1 -> `eee` inside of `pchchy` (ring 1, q3) + `o` letter of `o` (ring 1, q1) | dor -> ring 1 -> `d` letter of `d` (ring 1, q1) + `o` letter of `o` (ring 1, q1) + `r` letter of `r` (ring 1, q3)
+  ydaiin -> ring 3 -> `y` letter of `y` (ring 3, q2) + `daiin` whole of `daiin` (ring 3, q1) | seeedy -> ring 3 -> `s` letter of `s` (ring 3, q2) + `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | oteeedy -> ring 3 -> `ot` half of `otal` (ring 3, q4) + `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | oteoeeey -> ring 3 -> `ote` half of `otey` (ring 3, q1) + `o` letter of `o` (ring 3, q1) + `eeey` half of `ofchey` (ring 3, q1) | toleeedy -> ring 3 -> `t` letter of `otal` (ring 3, q4) + `ol` half of `lkeeol` (ring 3, q1) + `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | lseeeody -> ring 4 -> `l` letter of `l` (ring 4, q1) + `s` letter of `s` (ring 4, q1) + `e` letter of `e` (ring 4, q1) + `eeody` half of `oteeody` (ring 4, q4) | qoky -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | daiin -> ring 3 -> `daiin` whole of `daiin` (ring 3, q1) | otam -> ring 1 -> `ot` half of `oty` (ring 1, q3) + `am` letter of `daram` (ring 1, q3)
+  teeeo -> ring 3 -> `te` inside of `otey` (ring 3, q1) + `eeo` inside of `tchor` (ring 3, q3) | seeeor -> ring 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeor` half of `tchor` (ring 3, q3) | oteody -> ring 1 -> `ote` half of `otey` (ring 1, q2) + `ody` half of `karody` (ring 1, q3) | lpeeees -> ring 1 -> `l` letter of `l` (ring 1, q1) + `peeee` half of `pchchy` (ring 1, q3) + `s` letter of `s` (ring 1, q2) | ol -> ring 1 -> `ol` half of `ofol` (ring 1, q2) | ar -> ring 1 -> `ar` letter of `ar` (ring 1, q1) | alkey -> ring 1 -> `al` letter of `dal` (ring 1, q3) + `key` half of `okey` (ring 1, q1) | otey -> ring 3 -> `otey` whole of `otey` (ring 3, q1) | ltseeoly -> ring 3 -> `l` letter of `l` (ring 3, q1) + `te` inside of `otey` (ring 3, q1) + `s` letter of `s` (ring 3, q2) + `eol` half of `lkeeol` (ring 3, q1) + `y` letter of `y` (ring 3, q2) | seeeteey -> ring 3 -> `eed` inside of `chedaiin` (ring 3, q2) + `eeety` whole of `chety` (ring 3, q3) | rol -> ring 1 -> `r` letter of `r` (ring 1, q3) + `ol` half of `ofol` (ring 1, q2)
+  daiin -> ring 3 -> `daiin` whole of `daiin` (ring 3, q1) | seeeol -> ring 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeol` half of `lkeeol` (ring 3, q1) | qoteeedy -> ring 1 -> `qo` half of `qokar` (ring 1, q4) + `te` inside of `otey` (ring 1, q2) + `eedy` half of `dshdy` (ring 1, q2) | qokedy -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `edy` half of `dshdy` (ring 1, q2) | leeey -> ring 1 -> `l` letter of `l` (ring 1, q1) + `eeey` half of `pchchy` (ring 1, q3) | qokaly -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `aly` half of `saly` (ring 1, q1) | seeteey -> ring 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeety` whole of `chety` (ring 3, q3) | qotal -> ring 1 -> `q` letter of `qokar` (ring 1, q4) + `ot` half of `oty` (ring 1, q3) + `al` letter of `dal` (ring 1, q3) | oteedy -> ring 1 -> `ot` half of `oty` (ring 1, q3) + `eedy` half of `dshdy` (ring 1, q2)
+  qokey -> ring 1 -> `q` letter of `qokar` (ring 1, q4) + `okey` whole of `okey` (ring 1, q1) | ar -> ring 1 -> `ar` letter of `ar` (ring 1, q1) | olkeol -> ring 1 -> `ol` half of `ofol` (ring 1, q2) + `ke` inside of `okey` (ring 1, q1) + `ol` half of `ofol` (ring 1, q2) | qokal -> ring 1 -> `q` letter of `qokar` (ring 1, q4) + `okal` whole of `okal` (ring 1, q4) | eeeoky -> ring 1 -> `eee` inside of `pchchy` (ring 1, q3) + `ok` inside of `qokar` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | ykeedy -> ring 1 -> `y` letter of `y` (ring 1, q2) + `k` letter of `k` (ring 1, q4) + `eedy` half of `dshdy` (ring 1, q2) | eeody -> ring 4 -> `eeody` half of `oteeody` (ring 4, q4) | seeeody -> ring 1 -> `seee` half of `sher` (ring 1, q4) + `ody` half of `karody` (ring 1, q3) | qoky -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | ldy -> ring 1 -> `l` letter of `l` (ring 1, q1) + `dy` half of `karody` (ring 1, q3)
+  dor -> ring 3 -> `d` letter of `d` (ring 3, q1) + `or` half of `tchor` (ring 3, q3) | aiin -> ring 3 -> `aiin` whole of `aiin` (ring 3, q4) | seeeeol -> ring 3 -> `eed` inside of `chedaiin` (ring 3, q2) + `eeol` half of `lkeeol` (ring 3, q1) | lseeedy -> ring 3 -> `l` letter of `l` (ring 3, q1) + `s` letter of `s` (ring 3, q2) + `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | leeedy -> ring 3 -> `l` letter of `l` (ring 3, q1) + `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | eeeedy -> ring 3 -> `e` letter of `sh` (ring 3, q3) + `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | seeekol -> ring 3 -> `seee` half of `shes` (ring 3, q1) + `k` letter of `k` (ring 3, q2) + `ol` half of `lkeeol` (ring 3, q1) | dalol -> ring 3 -> `dal` whole of `dal` (ring 3, q4) + `ol` half of `lkeeol` (ring 3, q1) | lodaiin -> ring 3 -> `l` letter of `l` (ring 3, q1) + `o` letter of `o` (ring 3, q1) + `daiin` whole of `daiin` (ring 3, q1)
+  seeeol -> ring 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeol` half of `lkeeol` (ring 3, q1) | oteey -> ring 3 -> `ot` half of `otal` (ring 3, q4) + `eey` half of `ofchey` (ring 3, q1) | ldaiin -> ring 3 -> `l` letter of `l` (ring 3, q1) + `daiin` whole of `daiin` (ring 3, q1) | okaleeedy -> ring 1 -> `okal` whole of `okal` (ring 1, q4) + `e` letter of `sh` (ring 1, q2) + `eedy` half of `dshdy` (ring 1, q2) | peeedy -> ring 1 -> `peee` half of `pchchy` (ring 1, q3) + `dy` half of `karody` (ring 1, q3) | kody -> ring 1 -> `k` letter of `k` (ring 1, q4) + `ody` half of `karody` (ring 1, q3) | qoteeedy -> ring 1 -> `qo` half of `qokar` (ring 1, q4) + `te` inside of `otey` (ring 1, q2) + `eedy` half of `dshdy` (ring 1, q2) | peeedy -> ring 1 -> `peee` half of `pchchy` (ring 1, q3) + `dy` half of `karody` (ring 1, q3)
+  daiin -> ring 3 -> `daiin` whole of `daiin` (ring 3, q1) | seeey -> ring 3 -> `s` letter of `s` (ring 3, q2) + `eeey` half of `ofchey` (ring 3, q1) | qoteoly -> ring 3 -> escape (not composable here) | raiin -> ring 3 -> `r` letter of `sh` (ring 3, q3) + `aiin` whole of `aiin` (ring 3, q4) | seeeedy -> ring 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | seeteey -> ring 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeety` whole of `chety` (ring 3, q3) | lkeol -> ring 3 -> `lk` half of `lkeeol` (ring 3, q1) + `eol` half of `lkeeol` (ring 3, q1) | qokol -> ring 1 -> `qok` half of `qokar` (ring 1, q4) + `ol` half of `ofol` (ring 1, q2) | dkar -> ring 1 -> `d` letter of `d` (ring 1, q1) + `kar` half of `qokar` (ring 1, q4)
+  leeey -> ring 3 -> `l` letter of `l` (ring 3, q1) + `eeey` half of `ofchey` (ring 3, q1) | lkeedy -> ring 3 -> `lkee` half of `lkeeol` (ring 3, q1) + `d` letter of `d` (ring 3, q1) + `y` letter of `y` (ring 3, q2) | eeety -> ring 3 -> `eeety` whole of `chety` (ring 3, q3) | seeekaly -> ring 1 -> `seee` half of `sher` (ring 1, q4) + `kal` inside of `dkals` (ring 1, q3) + `y` letter of `y` (ring 1, q2) | seekeear -> ring 1 -> `ees` half of `okees` (ring 1, q1) + `kee` inside of `okees` (ring 1, q1) + `ar` letter of `ar` (ring 1, q1)
+
+==============================================================================================================
+f66r word by word, variant D (Viterbi of the free fit; word -> state -> pieces <- item)
+  pdaiin -> in 2 out 1 -> `p` letter of `opaiin` (ring 1, q3) + `d` letter of `d` (ring 1, q4) + `aiin` letter of `opaiin` (ring 1, q3) | oteedy -> in 2 out 1 -> `ote` half of `otey` (ring 1, q2) + `edy` half of `dshdy` (ring 1, q2) | opeeedy -> in 2 out 1 -> `op` half of `opaiin` (ring 1, q3) + `eee` inside of `pchchy` (ring 1, q3) + `dy` half of `karody` (ring 1, q3) | eeap -> in 2 out 1 -> `ee` inside of `pchchy` (ring 1, q3) + `a` letter of `a` (ring 1, q3) + `p` letter of `opaiin` (ring 1, q3) | eeefeey -> in 2 out 1 -> `ee` inside of `pchchy` (ring 1, q3) + `ef` inside of `defo` (ring 1, q1) + `eey` half of `okeey` (ring 1, q3) | seeddy -> in 2 out 1 -> `deeddy` whole of `dshdy` (ring 1, q2) | ypeees -> in 2 out 1 -> `y` letter of `y` (ring 1, q2) + `peee` half of `pchchy` (ring 1, q3) + `s` letter of `sar` (ring 1, q2) | eeolpeed -> in 2 out 1 -> `ee` inside of `pchchy` (ring 1, q3) + `ol` half of `ofol` (ring 1, q2) + `pee` half of `pchchy` (ring 1, q3) + `d` letter of `d` (ring 1, q4) | okedals -> in 2 out 1 -> `o` letter of `o` (ring 1, q1) + `ked` inside of `rkedam` (ring 1, q2) + `als` half of `dkals` (ring 1, q3)
+  sair -> in 2 out 1 -> escape (not composable here) | seeekey -> in 2 out 1 -> `seee` half of `sher` (ring 1, q4) + `key` half of `okey` (ring 1, q1) | qokeedar -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `ee` inside of `pchchy` (ring 1, q3) + `dar` half of `daram` (ring 1, q3) | okal -> in 2 out 1 -> `okal` whole of `okal` (ring 1, q4) | okedy -> in 2 out 1 -> `ok` inside of `qokar` (ring 1, q4) + `edy` half of `dshdy` (ring 1, q2) | qokeedy -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `eedy` half of `dshdy` (ring 1, q2) | qokal -> in 2 out 1 -> `q` letter of `qokar` (ring 1, q4) + `okal` whole of `okal` (ring 1, q4) | okedy -> in 2 out 1 -> `ok` inside of `qokar` (ring 1, q4) + `edy` half of `dshdy` (ring 1, q2) | qokseed -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `deed` inside of `dshdy` (ring 1, q2)
+  ykseeedy -> in 2 out 1 -> `y` letter of `y` (ring 1, q2) + `ked` inside of `rkedam` (ring 1, q2) + `eedy` half of `dshdy` (ring 1, q2) | eeady -> in 2 out 1 -> `ee` inside of `pchchy` (ring 1, q3) + `a` letter of `a` (ring 1, q3) + `dy` half of `karody` (ring 1, q3) | teedy -> in 2 out 1 -> `te` inside of `otey` (ring 1, q2) + `edy` half of `dshdy` (ring 1, q2) | qokees -> in 2 out 1 -> `q` letter of `qokar` (ring 1, q4) + `okees` whole of `okees` (ring 1, q1) | eeeeo -> in 2 out 3 -> `ee` inside of `chedaiin` (ring 3, q2) + `eeo` inside of `tchor` (ring 3, q3) | okeeody -> in 2 out 3 -> `okeeod` whole of `okeeod` (ring 3, q1) + `y` letter of `y` (ring 3, q2) | eeekeey -> in 2 out 1 -> `eee` inside of `pchchy` (ring 1, q3) + `keey` half of `okeey` (ring 1, q3) | eeedy -> in 2 out 1 -> `eee` inside of `pchchy` (ring 1, q3) + `dy` half of `karody` (ring 1, q3) | eekeey -> in 2 out 1 -> `ee` inside of `pchchy` (ring 1, q3) + `keey` half of `okeey` (ring 1, q3)
+  seedy -> in 4 out 1 -> `seedy` half of `dshdy` (ring 1, q2) | qotedy -> in 2 out 1 -> `qo` half of `qokar` (ring 1, q4) + `te` inside of `otey` (ring 1, q2) + `dy` half of `karody` (ring 1, q3) | eedy -> in 2 out 1 -> `eedy` half of `dshdy` (ring 1, q2) | eeedy -> in 2 out 1 -> `eee` inside of `pchchy` (ring 1, q3) + `dy` half of `karody` (ring 1, q3) | qotedal -> in 2 out 1 -> `qo` half of `qokar` (ring 1, q4) + `te` inside of `otey` (ring 1, q2) + `dal` whole of `dal` (ring 1, q3) | eepeeeor -> in 2 out 1 -> `ee` inside of `pchchy` (ring 1, q3) + `peee` half of `pchchy` (ring 1, q3) + `o` letter of `o` (ring 1, q1) + `r` letter of `sher` (ring 1, q4) | ykady -> in 2 out 1 -> `y` letter of `y` (ring 1, q2) + `k` letter of `k` (ring 1, q4) + `a` letter of `a` (ring 1, q3) + `dy` half of `karody` (ring 1, q3) | dar -> in 2 out 1 -> `dar` half of `daram` (ring 1, q3) | qotey -> in 2 out 1 -> `q` letter of `qokar` (ring 1, q4) + `otey` whole of `otey` (ring 1, q2) | kolar -> in 2 out 1 -> `kal` inside of `dkals` (ring 1, q3) + `ar` letter of `ar` (ring 1, q1)
+  qokeeody -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `ee` inside of `pchchy` (ring 1, q3) + `ody` half of `karody` (ring 1, q3) | qokeody -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `e` letter of `pchchy` (ring 1, q3) + `ody` half of `karody` (ring 1, q3) | qokeody -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `e` letter of `pchchy` (ring 1, q3) + `ody` half of `karody` (ring 1, q3) | qokar -> in 2 out 1 -> `qokar` whole of `qokar` (ring 1, q4) | seeeky -> in 2 out 4 -> `seeeky` whole of `sheky` (ring 4, q4) | qokeeody -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `ee` inside of `pchchy` (ring 1, q3) + `ody` half of `karody` (ring 1, q3) | okedy -> in 2 out 1 -> `ok` inside of `qokar` (ring 1, q4) + `edy` half of `dshdy` (ring 1, q2) | kodary -> in 2 out 4 -> `k` letter of `k` (ring 4, q2) + `odar` half of `teodar` (ring 4, q3) + `y` letter of `y` (ring 4, q3)
+  ykeeody -> in 1 out 3 -> `y` letter of `y` (ring 3, q2) + `keeod` half of `okeeod` (ring 3, q1) + `y` letter of `y` (ring 3, q2) | eeoekeey -> in 2 out 1 -> `ee` inside of `pchchy` (ring 1, q3) + `oe` inside of `soeos` (ring 1, q1) + `keey` half of `okeey` (ring 1, q3) | okeody -> in 2 out 1 -> `oke` half of `okees` (ring 1, q1) + `ody` half of `karody` (ring 1, q3) | eeekeody -> in 2 out 4 -> `eeek` inside of `sheky` (ring 4, q4) + `eody` half of `oteeody` (ring 4, q4) | qokeey -> in 2 out 1 -> `q` letter of `qokar` (ring 1, q4) + `okeey` whole of `okeey` (ring 1, q3) | dyky -> in 2 out 4 -> `dy` half of `oteeody` (ring 4, q4) + `ky` half of `sheky` (ring 4, q4) | eeteeo -> in 2 out 3 -> `eet` inside of `chety` (ring 3, q3) + `eeo` inside of `tchor` (ring 3, q3) | rotaiin -> in 2 out 4 -> `r` letter of `r` (ring 4, q1) + `ot` half of `otodal` (ring 4, q3) + `aiin` whole of `aiin` (ring 4, q1)
+  dseeeol -> in 1 out 3 -> `des` half of `shes` (ring 3, q1) + `eeol` half of `lkeeol` (ring 3, q1) | okaiin -> in 2 out 3 -> `ok` half of `okeeod` (ring 3, q1) + `aiin` whole of `aiin` (ring 3, q4) | seeeodaiin -> in 2 out 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeod` inside of `deeodal` (ring 3, q3) + `aiin` whole of `aiin` (ring 3, q4)
+  topeeeey -> in 2 out 1 -> `t` letter of `yty` (ring 1, q2) + `o` letter of `o` (ring 1, q1) + `peeeey` whole of `pchchy` (ring 1, q3) | dol -> in 2 out 1 -> `d` letter of `d` (ring 1, q4) + `ol` half of `ofol` (ring 1, q2) | kaody -> in 2 out 1 -> `kee` inside of `okees` (ring 1, q1) + `ody` half of `karody` (ring 1, q3) | qokeody -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `e` letter of `pchchy` (ring 1, q3) + `ody` half of `karody` (ring 1, q3) | qokseey -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `eedy` half of `dshdy` (ring 1, q2) | qopaiin -> in 2 out 1 -> `q` letter of `qokar` (ring 1, q4) + `opaiin` whole of `opaiin` (ring 1, q3) | dair -> in 2 out 1 -> escape (not composable here) | yko -> in 2 out 1 -> `y` letter of `y` (ring 1, q2) + `k` letter of `k` (ring 1, q4) + `o` letter of `o` (ring 1, q1) | das -> in 2 out 1 -> `das` half of `dydas` (ring 1, q4) | okyd -> in 2 out 1 -> `ok` inside of `qokar` (ring 1, q4) + `yd` inside of `dydas` (ring 1, q4)
+  dseeoldaiir -> in 1 out 3 -> `d` letter of `d` (ring 3, q1) + `s` letter of `s` (ring 3, q2) + `eeol` half of `lkeeol` (ring 3, q1) + `daiin` whole of `daiin` (ring 3, q4) | dalky -> in 2 out 3 -> `dal` whole of `dal` (ring 3, q4) + `k` letter of `k` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | seeky -> in 2 out 4 -> `seeky` half of `sheky` (ring 4, q4) | qoky -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | seeekair -> in 2 out 1 -> escape (not composable here) | eeoty -> in 2 out 1 -> `ee` inside of `pchchy` (ring 1, q3) + `oty` whole of `oty` (ring 1, q3) | dar -> in 2 out 1 -> `dar` half of `daram` (ring 1, q3) | okeey -> in 2 out 1 -> `okeey` whole of `okeey` (ring 1, q3) | seedy -> in 2 out 1 -> `seedy` half of `dshdy` (ring 1, q2) | ykol -> in 2 out 1 -> `y` letter of `y` (ring 1, q2) + `k` letter of `k` (ring 1, q4) + `ol` half of `ofol` (ring 1, q2)
+  qoeeeky -> in 1 out 3 -> escape (not composable here) | seeteey -> in 2 out 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeety` whole of `chety` (ring 3, q3) | dalal -> in 2 out 3 -> `dal` whole of `dal` (ring 3, q4) + `al` letter of `dal` (ring 3, q4) | seeedy -> in 2 out 3 -> `ed` inside of `kedar` (ring 3, q3) + `eed` inside of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | eeetar -> in 2 out 3 -> `eeet` half of `chety` (ring 3, q3) + `ar` letter of `kedar` (ring 3, q3) | seeeod -> in 2 out 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeod` inside of `deeodal` (ring 3, q3) | seeokaiir -> in 2 out 1 -> `ees` half of `okees` (ring 1, q1) + `ok` inside of `qokar` (ring 1, q4) + `aiir` letter of `daiir` (ring 1, q2) | eekeeey -> in 2 out 1 -> `eee` inside of `pchchy` (ring 1, q3) + `keey` half of `okeey` (ring 1, q3) | dard -> in 2 out 1 -> `dar` half of `daram` (ring 1, q3) + `d` letter of `d` (ring 1, q4)
+  seeor -> in 1 out 3 -> `s` letter of `s` (ring 3, q2) + `eeor` half of `tchor` (ring 3, q3) | seeeodal -> in 2 out 3 -> `e` letter of `chedaiin` (ring 3, q2) + `deeodal` whole of `deeodal` (ring 3, q3) | seeoldy -> in 2 out 3 -> `deeo` half of `deeodal` (ring 3, q3) + `l` letter of `l` (ring 3, q1) + `d` letter of `d` (ring 3, q1) + `y` letter of `y` (ring 3, q2) | qokeeedy -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `eee` inside of `pchchy` (ring 1, q3) + `dy` half of `karody` (ring 1, q3) | qopeey -> in 2 out 1 -> `qo` half of `qokar` (ring 1, q4) + `pee` half of `pchchy` (ring 1, q3) + `y` letter of `y` (ring 1, q2) | qoty -> in 2 out 1 -> `q` letter of `qokar` (ring 1, q4) + `oty` whole of `oty` (ring 1, q3) | eeedaiir -> in 2 out 1 -> `eee` inside of `pchchy` (ring 1, q3) + `daiir` whole of `daiir` (ring 1, q2) | eeees -> in 2 out 1 -> `eeees` half of `soefchees` (ring 1, q1) | kardy -> in 2 out 1 -> `kar` half of `qokar` (ring 1, q4) + `dy` half of `karody` (ring 1, q3)
+  qokeeey -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `eeey` half of `pchchy` (ring 1, q3) | qokaiir -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `aiir` letter of `daiir` (ring 1, q2) | eeeky -> in 2 out 4 -> `eeeky` half of `sheky` (ring 4, q4) | daly -> in 2 out 3 -> `dal` whole of `dal` (ring 3, q4) + `y` letter of `y` (ring 3, q2) | daiin -> in 2 out 3 -> `daiin` whole of `daiin` (ring 3, q1) | dalseeedy -> in 2 out 3 -> `dal` whole of `dal` (ring 3, q4) + `ed` inside of `kedar` (ring 3, q3) + `eed` inside of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | eeedy -> in 2 out 3 -> `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | lkarol -> in 2 out 1 -> `l` letter of `l` (ring 1, q1) + `karo` half of `karody` (ring 1, q3) + `l` letter of `l` (ring 1, q1) | okedy -> in 2 out 1 -> `ok` inside of `qokar` (ring 1, q4) + `edy` half of `dshdy` (ring 1, q2)
+  ol -> in 1 out 3 -> `ol` half of `lkeeol` (ring 3, q1) | eeeeky -> in 2 out 4 -> `e` letter of `e` (ring 4, q1) + `eeeky` half of `sheky` (ring 4, q4) | daiir -> in 2 out 1 -> `daiir` whole of `daiir` (ring 1, q2) | eeky -> in 2 out 4 -> `eeky` half of `sheky` (ring 4, q4) | axor -> in 2 out 1 -> escape (not composable here) | akar -> in 2 out 1 -> `a` letter of `a` (ring 1, q3) + `kar` half of `qokar` (ring 1, q4) | see -> in 2 out 1 -> `ees` half of `okees` (ring 1, q1) | y -> in 2 out 4 -> `y` letter of `y` (ring 4, q3) | daiin -> in 2 out 3 -> `daiin` whole of `daiin` (ring 3, q1)
+  peeof -> in 2 out 1 -> `pee` half of `pchchy` (ring 1, q3) + `of` half of `ofol` (ring 1, q2) | seeolfosdaiin -> in 2 out 3 -> `deeo` half of `deeodal` (ring 3, q3) + `l` letter of `l` (ring 3, q1) + `f` letter of `yf` (ring 3, q2) + `os` half of `aros` (ring 3, q2) + `daiin` whole of `daiin` (ring 3, q1) | qotar -> in 2 out 3 -> escape (not composable here) | otalor -> in 2 out 3 -> `otal` whole of `otal` (ring 3, q4) + `or` half of `tchor` (ring 3, q3) | feeedys -> in 2 out 3 -> `f` letter of `yf` (ring 3, q2) + `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) + `s` letter of `s` (ring 3, q2) | eeedy -> in 2 out 3 -> `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | dar -> in 2 out 4 -> `dar` whole of `dar` (ring 4, q3) | odair -> in 2 out 1 -> escape (not composable here) | ofaram -> in 2 out 1 -> `of` half of `ofol` (ring 1, q2) + `aram` half of `daram` (ring 1, q3)
+  daleeeeeky -> in 1 out 3 -> `dal` whole of `dal` (ring 3, q4) + `ee` inside of `chedaiin` (ring 3, q2) + `eee` inside of `ofchey` (ring 3, q1) + `k` letter of `k` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | seeeol -> in 2 out 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeol` half of `lkeeol` (ring 3, q1) | dairody -> in 2 out 3 -> escape (not composable here) | eeekeey -> in 2 out 3 -> `eee` inside of `ofchey` (ring 3, q1) + `kee` inside of `lkeeol` (ring 3, q1) + `y` letter of `y` (ring 3, q2) | seeed -> in 2 out 3 -> `ed` inside of `kedar` (ring 3, q3) + `eed` inside of `chedaiin` (ring 3, q2) | ykeseeo -> in 2 out 3 -> `y` letter of `y` (ring 3, q2) + `ked` half of `kedar` (ring 3, q3) + `eeo` inside of `tchor` (ring 3, q3) | l -> in 2 out 4 -> `l` letter of `l` (ring 4, q1) | lor -> in 2 out 3 -> `l` letter of `l` (ring 3, q1) + `or` half of `tchor` (ring 3, q3) | seeeor -> in 2 out 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeor` half of `tchor` (ring 3, q3) | eeeal -> in 2 out 3 -> `eee` inside of `ofchey` (ring 3, q1) + `al` letter of `dal` (ring 3, q4)
+  dorseeedy -> in 2 out 1 -> `d` letter of `d` (ring 1, q4) + `o` letter of `o` (ring 1, q1) + `reer` half of `sher` (ring 1, q4) + `edy` half of `dshdy` (ring 1, q2) | okar -> in 2 out 1 -> `okar` half of `qokar` (ring 1, q4) | seeedy -> in 2 out 1 -> `ees` half of `okees` (ring 1, q1) + `edy` half of `dshdy` (ring 1, q2) | keeeody -> in 2 out 3 -> `ke` half of `kedar` (ring 3, q3) + `eeod` inside of `deeodal` (ring 3, q3) + `y` letter of `y` (ring 3, q2) | eexar -> in 2 out 3 -> `ee` inside of `chedaiin` (ring 3, q2) + `x` letter of `x` (ring 3, q3) + `ar` letter of `kedar` (ring 3, q3) | daly -> in 2 out 3 -> `dal` whole of `dal` (ring 3, q4) + `y` letter of `y` (ring 3, q2) | feedar -> in 2 out 3 -> `fe` inside of `ofchey` (ring 3, q1) + `edar` half of `kedar` (ring 3, q3) | eeeor -> in 2 out 3 -> `e` letter of `chedaiin` (ring 3, q2) + `eeor` half of `tchor` (ring 3, q3) | aly -> in 2 out 1 -> `aly` half of `saly` (ring 1, q1) | ry -> in 2 out 4 -> `r` letter of `r` (ring 4, q1) + `y` letter of `y` (ring 4, q3)
+  seeor -> in 1 out 3 -> `s` letter of `s` (ring 3, q2) + `eeor` half of `tchor` (ring 3, q3) | seekeeeody -> in 2 out 4 -> `seeek` half of `sheky` (ring 4, q4) + `eeody` half of `oteeody` (ring 4, q4) | dal -> in 2 out 1 -> `dal` whole of `dal` (ring 1, q3) | seeedy -> in 2 out 1 -> `ees` half of `okees` (ring 1, q1) + `edy` half of `dshdy` (ring 1, q2) | qokor -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `o` letter of `o` (ring 1, q1) + `r` letter of `sher` (ring 1, q4) | al -> in 2 out 1 -> `al` letter of `dal` (ring 1, q3) | seees -> in 2 out 3 -> `seees` whole of `shes` (ring 3, q1)
+  pseeeody -> in 2 out 1 -> `pee` half of `pchchy` (ring 1, q3) + `de` half of `defo` (ring 1, q1) + `ody` half of `karody` (ring 1, q3) | feeol -> in 2 out 1 -> `ee` inside of `pchchy` (ring 1, q3) + `fol` half of `ofol` (ring 1, q2) | seeofol -> in 2 out 1 -> `ees` half of `okees` (ring 1, q1) + `ofol` whole of `ofol` (ring 1, q2) | okeody -> in 2 out 1 -> `oke` half of `okees` (ring 1, q1) + `ody` half of `karody` (ring 1, q3) | qokaldy -> in 2 out 1 -> `q` letter of `qokar` (ring 1, q4) + `okal` whole of `okal` (ring 1, q4) + `dy` half of `karody` (ring 1, q3) | ytarody -> in 2 out 1 -> `yt` half of `yty` (ring 1, q2) + `arody` half of `karody` (ring 1, q3) | seeedy -> in 2 out 1 -> `ees` half of `okees` (ring 1, q1) + `edy` half of `dshdy` (ring 1, q2) | seeedy -> in 2 out 1 -> `ees` half of `okees` (ring 1, q1) + `edy` half of `dshdy` (ring 1, q2) | dair -> in 2 out 1 -> escape (not composable here)
+  sair -> in 1 out 3 -> escape (not composable here) | ol -> in 2 out 3 -> `ol` half of `lkeeol` (ring 3, q1) | daiin -> in 2 out 3 -> `daiin` whole of `daiin` (ring 3, q1) | daiin -> in 2 out 3 -> `daiin` whole of `daiin` (ring 3, q1) | dal -> in 2 out 3 -> `dal` whole of `dal` (ring 3, q4) | dol -> in 2 out 3 -> `d` letter of `d` (ring 3, q1) + `ol` half of `lkeeol` (ring 3, q1) | eeeody -> in 2 out 4 -> `e` letter of `e` (ring 4, q1) + `eeody` half of `oteeody` (ring 4, q4) | dairaly -> in 2 out 1 -> escape (not composable here) | dairal -> in 2 out 1 -> escape (not composable here) | dolarseeydor -> in 2 out 1 -> `d` letter of `d` (ring 1, q4) + `ol` half of `ofol` (ring 1, q2) + `ar` letter of `ar` (ring 1, q1) + `eedy` half of `dshdy` (ring 1, q2) + `d` letter of `d` (ring 1, q4) + `o` letter of `o` (ring 1, q1) + `r` letter of `sher` (ring 1, q4)
+  toseeeo -> in 1 out 3 -> `t` letter of `otey` (ring 3, q1) + `o` letter of `o` (ring 3, q1) + `ed` inside of `kedar` (ring 3, q3) + `eeo` inside of `tchor` (ring 3, q3) | qokaldy -> in 2 out 1 -> `q` letter of `qokar` (ring 1, q4) + `okal` whole of `okal` (ring 1, q4) + `dy` half of `karody` (ring 1, q3) | oky -> in 2 out 1 -> `ok` inside of `qokar` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | ol -> in 2 out 1 -> `ol` half of `ofol` (ring 1, q2) | keeeeky -> in 2 out 1 -> `kee` inside of `okees` (ring 1, q1) + `eek` inside of `shkeal` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | qoky -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | dary -> in 2 out 1 -> `dar` half of `daram` (ring 1, q3) + `y` letter of `y` (ring 1, q2) | okees -> in 2 out 1 -> `okees` whole of `okees` (ring 1, q1) | oly -> in 2 out 1 -> `ol` half of `ofol` (ring 1, q2) + `y` letter of `y` (ring 1, q2)
+  todeeey -> in 1 out 3 -> `t` letter of `otey` (ring 3, q1) + `od` inside of `deeodal` (ring 3, q3) + `eeey` half of `ofchey` (ring 3, q1) | keody -> in 2 out 1 -> `ke` inside of `okey` (ring 1, q1) + `ody` half of `karody` (ring 1, q3) | eedy -> in 2 out 1 -> `eedy` half of `dshdy` (ring 1, q2) | keody -> in 2 out 1 -> `ke` inside of `okey` (ring 1, q1) + `ody` half of `karody` (ring 1, q3) | seeedy -> in 2 out 1 -> `ees` half of `okees` (ring 1, q1) + `edy` half of `dshdy` (ring 1, q2) | seeekeefy -> in 2 out 1 -> `ees` half of `okees` (ring 1, q1) + `eke` inside of `shkeal` (ring 1, q4) + `ef` inside of `defo` (ring 1, q1) + `y` letter of `y` (ring 1, q2) | eedy -> in 2 out 1 -> `eedy` half of `dshdy` (ring 1, q2) | seeeol -> in 2 out 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeol` half of `lkeeol` (ring 3, q1) | seeol -> in 2 out 3 -> `deeo` half of `deeodal` (ring 3, q3) + `l` letter of `l` (ring 3, q1) | kedy -> in 2 out 3 -> `ked` half of `kedar` (ring 3, q3) + `y` letter of `y` (ring 3, q2) | daly -> in 2 out 3 -> `dal` whole of `dal` (ring 3, q4) + `y` letter of `y` (ring 3, q2)
+  raiir -> in 4 out 1 -> `s` letter of `s` (ring 1, q2) + `aiir` letter of `daiir` (ring 1, q2) | eeeol -> in 2 out 1 -> `eee` inside of `pchchy` (ring 1, q3) + `ol` half of `ofol` (ring 1, q2) | kal -> in 2 out 1 -> `kal` inside of `dkals` (ring 1, q3) | seeeody -> in 2 out 4 -> `se` inside of `sheky` (ring 4, q4) + `eeody` half of `oteeody` (ring 4, q4) | eeteeedy -> in 2 out 3 -> `eet` inside of `chety` (ring 3, q3) + `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | dal -> in 2 out 3 -> `dal` whole of `dal` (ring 3, q4) | seeol -> in 2 out 3 -> `deeo` half of `deeodal` (ring 3, q3) + `l` letter of `l` (ring 3, q1) | qokeody -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `e` letter of `pchchy` (ring 1, q3) + `ody` half of `karody` (ring 1, q3) | eeody -> in 2 out 4 -> `eeody` half of `oteeody` (ring 4, q4) | keeeody -> in 2 out 3 -> `ke` half of `kedar` (ring 3, q3) + `eeod` inside of `deeodal` (ring 3, q3) + `y` letter of `y` (ring 3, q2)
+  sseeedy -> in 4 out 1 -> `seed` inside of `dshdy` (ring 1, q2) + `edy` half of `dshdy` (ring 1, q2) | oteedy -> in 2 out 4 -> `otee` half of `oteeody` (ring 4, q4) + `dy` half of `oteeody` (ring 4, q4) | ykeeody -> in 2 out 3 -> `y` letter of `y` (ring 3, q2) + `keeod` half of `okeeod` (ring 3, q1) + `y` letter of `y` (ring 3, q2) | seeeoteey -> in 2 out 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeo` inside of `tchor` (ring 3, q3) + `eety` half of `chety` (ring 3, q3) | ol -> in 2 out 3 -> `ol` half of `lkeeol` (ring 3, q1) | ld -> in 2 out 4 -> `l` letter of `l` (ring 4, q1) + `d` letter of `d` (ring 4, q1) | lseeedy -> in 2 out 1 -> `l` letter of `l` (ring 1, q1) + `ed` inside of `rkedam` (ring 1, q2) + `eedy` half of `dshdy` (ring 1, q2) | eeokeey -> in 2 out 1 -> `ee` inside of `pchchy` (ring 1, q3) + `okeey` whole of `okeey` (ring 1, q3) | eeekey -> in 2 out 1 -> `eee` inside of `pchchy` (ring 1, q3) + `key` half of `okey` (ring 1, q1) | eeey -> in 2 out 1 -> `eeey` half of `pchchy` (ring 1, q3)
+  yseeeeod -> in 1 out 3 -> `y` letter of `y` (ring 3, q2) + `ee` inside of `chedaiin` (ring 3, q2) + `deeod` half of `deeodal` (ring 3, q3) | qoteeod -> in 2 out 1 -> `qo` half of `qokar` (ring 1, q4) + `te` inside of `otey` (ring 1, q2) + `eo` inside of `soeos` (ring 1, q1) + `d` letter of `d` (ring 1, q4) | qotol -> in 2 out 1 -> `qo` half of `qokar` (ring 1, q4) + `t` letter of `yty` (ring 1, q2) + `ol` half of `ofol` (ring 1, q2) | qoky -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | eekeeedy -> in 2 out 1 -> `eeke` inside of `shkeal` (ring 1, q4) + `eedy` half of `dshdy` (ring 1, q2) | seeey -> in 2 out 1 -> `d` letter of `d` (ring 1, q4) + `eeey` half of `pchchy` (ring 1, q3) | deeeol -> in 2 out 3 -> `de` half of `deeodal` (ring 3, q3) + `eeol` half of `lkeeol` (ring 3, q1) | eeeky -> in 2 out 4 -> `eeeky` half of `sheky` (ring 4, q4) | eeeo -> in 2 out 3 -> `e` letter of `chedaiin` (ring 3, q2) + `eeo` inside of `tchor` (ring 3, q3) | dor -> in 2 out 3 -> `d` letter of `d` (ring 3, q1) + `or` half of `tchor` (ring 3, q3)
+  ydaiin -> in 1 out 3 -> `y` letter of `y` (ring 3, q2) + `daiin` whole of `daiin` (ring 3, q4) | seeedy -> in 2 out 3 -> `ed` inside of `kedar` (ring 3, q3) + `eed` inside of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | oteeedy -> in 2 out 3 -> `ot` half of `otal` (ring 3, q4) + `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | oteoeeey -> in 2 out 3 -> `ot` half of `otal` (ring 3, q4) + `eo` inside of `tchor` (ring 3, q3) + `eeey` half of `ofchey` (ring 3, q1) | toleeedy -> in 2 out 3 -> `t` letter of `otal` (ring 3, q4) + `ol` half of `lkeeol` (ring 3, q1) + `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | lseeeody -> in 2 out 4 -> `l` letter of `l` (ring 4, q1) + `se` inside of `sheky` (ring 4, q4) + `eeody` half of `oteeody` (ring 4, q4) | qoky -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | daiin -> in 2 out 3 -> `daiin` whole of `daiin` (ring 3, q1) | otam -> in 2 out 1 -> `ot` half of `oty` (ring 1, q3) + `am` letter of `daram` (ring 1, q3)
+  teeeo -> in 1 out 3 -> `te` inside of `otey` (ring 3, q1) + `eeo` inside of `tchor` (ring 3, q3) | seeeor -> in 2 out 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeor` half of `tchor` (ring 3, q3) | oteody -> in 2 out 4 -> `ot` half of `otodal` (ring 4, q3) + `eody` half of `oteeody` (ring 4, q4) | lpeeees -> in 2 out 1 -> `l` letter of `l` (ring 1, q1) + `peeee` half of `pchchy` (ring 1, q3) + `s` letter of `sar` (ring 1, q2) | ol -> in 2 out 1 -> `ol` half of `ofol` (ring 1, q2) | ar -> in 2 out 1 -> `ar` letter of `ar` (ring 1, q1) | alkey -> in 2 out 1 -> `al` letter of `dal` (ring 1, q3) + `key` half of `okey` (ring 1, q1) | otey -> in 2 out 1 -> `otey` whole of `otey` (ring 1, q2) | ltseeoly -> in 2 out 4 -> `l` letter of `l` (ring 4, q1) + `tee` inside of `oteeody` (ring 4, q4) + `s` letter of `s` (ring 4, q3) + `o` letter of `o` (ring 4, q4) + `l` letter of `l` (ring 4, q1) + `y` letter of `y` (ring 4, q3) | seeeteey -> in 2 out 3 -> `eed` inside of `chedaiin` (ring 3, q2) + `eeety` whole of `chety` (ring 3, q3) | rol -> in 2 out 4 -> `r` letter of `r` (ring 4, q1) + `o` letter of `o` (ring 4, q4) + `l` letter of `l` (ring 4, q1)
+  daiin -> in 1 out 3 -> `daiin` whole of `daiin` (ring 3, q4) | seeeol -> in 2 out 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeol` half of `lkeeol` (ring 3, q1) | qoteeedy -> in 2 out 1 -> `qo` half of `qokar` (ring 1, q4) + `te` inside of `otey` (ring 1, q2) + `eedy` half of `dshdy` (ring 1, q2) | qokedy -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `edy` half of `dshdy` (ring 1, q2) | leeey -> in 2 out 1 -> `l` letter of `l` (ring 1, q1) + `eeey` half of `pchchy` (ring 1, q3) | qokaly -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `aly` half of `saly` (ring 1, q1) | seeteey -> in 2 out 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeety` whole of `chety` (ring 3, q3) | qotal -> in 2 out 1 -> `qo` half of `qokar` (ring 1, q4) + `t` letter of `yty` (ring 1, q2) + `al` letter of `dal` (ring 1, q3) | oteedy -> in 2 out 1 -> `ote` half of `otey` (ring 1, q2) + `edy` half of `dshdy` (ring 1, q2)
+  qokey -> in 2 out 1 -> `q` letter of `qokar` (ring 1, q4) + `okey` whole of `okey` (ring 1, q1) | ar -> in 2 out 1 -> `ar` letter of `ar` (ring 1, q1) | olkeol -> in 2 out 1 -> `ol` half of `ofol` (ring 1, q2) + `ke` inside of `okey` (ring 1, q1) + `ol` half of `ofol` (ring 1, q2) | qokal -> in 2 out 1 -> `q` letter of `qokar` (ring 1, q4) + `okal` whole of `okal` (ring 1, q4) | eeeoky -> in 2 out 1 -> `eee` inside of `pchchy` (ring 1, q3) + `ok` inside of `qokar` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | ykeedy -> in 2 out 1 -> `y` letter of `y` (ring 1, q2) + `k` letter of `k` (ring 1, q4) + `eedy` half of `dshdy` (ring 1, q2) | eeody -> in 2 out 4 -> `eeody` half of `oteeody` (ring 4, q4) | seeeody -> in 2 out 1 -> `seee` half of `sher` (ring 1, q4) + `ody` half of `karody` (ring 1, q3) | qoky -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `y` letter of `y` (ring 1, q2) | ldy -> in 2 out 1 -> `l` letter of `l` (ring 1, q1) + `dy` half of `karody` (ring 1, q3)
+  dor -> in 1 out 3 -> `d` letter of `d` (ring 3, q1) + `or` half of `tchor` (ring 3, q3) | aiin -> in 2 out 3 -> `aiin` whole of `aiin` (ring 3, q4) | seeeeol -> in 2 out 3 -> `eed` inside of `chedaiin` (ring 3, q2) + `eeol` half of `lkeeol` (ring 3, q1) | lseeedy -> in 2 out 1 -> `l` letter of `l` (ring 1, q1) + `ed` inside of `rkedam` (ring 1, q2) + `eedy` half of `dshdy` (ring 1, q2) | leeedy -> in 2 out 1 -> `l` letter of `l` (ring 1, q1) + `eee` inside of `pchchy` (ring 1, q3) + `dy` half of `karody` (ring 1, q3) | eeeedy -> in 2 out 1 -> `eee` inside of `pchchy` (ring 1, q3) + `edy` half of `dshdy` (ring 1, q2) | seeekol -> in 2 out 4 -> `seeek` half of `sheky` (ring 4, q4) + `o` letter of `o` (ring 4, q4) + `l` letter of `l` (ring 4, q1) | dalol -> in 2 out 3 -> `dal` whole of `dal` (ring 3, q4) + `ol` half of `lkeeol` (ring 3, q1) | lodaiin -> in 2 out 3 -> `l` letter of `l` (ring 3, q1) + `o` letter of `o` (ring 3, q1) + `daiin` whole of `daiin` (ring 3, q1)
+  seeeol -> in 1 out 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeol` half of `lkeeol` (ring 3, q1) | oteey -> in 2 out 3 -> `ot` half of `otal` (ring 3, q4) + `eey` half of `ofchey` (ring 3, q1) | ldaiin -> in 2 out 3 -> `l` letter of `l` (ring 3, q1) + `daiin` whole of `daiin` (ring 3, q1) | okaleeedy -> in 2 out 1 -> `okal` whole of `okal` (ring 1, q4) + `eee` inside of `pchchy` (ring 1, q3) + `dy` half of `karody` (ring 1, q3) | peeedy -> in 2 out 1 -> `peee` half of `pchchy` (ring 1, q3) + `dy` half of `karody` (ring 1, q3) | kody -> in 2 out 1 -> `k` letter of `k` (ring 1, q4) + `ody` half of `karody` (ring 1, q3) | qoteeedy -> in 2 out 1 -> `qo` half of `qokar` (ring 1, q4) + `te` inside of `otey` (ring 1, q2) + `eedy` half of `dshdy` (ring 1, q2) | peeedy -> in 2 out 1 -> `peee` half of `pchchy` (ring 1, q3) + `dy` half of `karody` (ring 1, q3)
+  daiin -> in 1 out 3 -> `daiin` whole of `daiin` (ring 3, q4) | seeey -> in 2 out 1 -> `d` letter of `d` (ring 1, q4) + `eeey` half of `pchchy` (ring 1, q3) | qoteoly -> in 2 out 1 -> `qo` half of `qokar` (ring 1, q4) + `te` inside of `otey` (ring 1, q2) + `ol` half of `ofol` (ring 1, q2) + `y` letter of `y` (ring 1, q2) | raiin -> in 2 out 4 -> `r` letter of `r` (ring 4, q1) + `aiin` whole of `aiin` (ring 4, q1) | seeeedy -> in 2 out 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeed` half of `chedaiin` (ring 3, q2) + `y` letter of `y` (ring 3, q2) | seeteey -> in 2 out 3 -> `ed` inside of `kedar` (ring 3, q3) + `eeety` whole of `chety` (ring 3, q3) | lkeol -> in 2 out 3 -> `lk` half of `lkeeol` (ring 3, q1) + `eol` half of `lkeeol` (ring 3, q1) | qokol -> in 2 out 1 -> `qok` half of `qokar` (ring 1, q4) + `ol` half of `ofol` (ring 1, q2) | dkar -> in 2 out 1 -> `d` letter of `d` (ring 1, q4) + `kar` half of `qokar` (ring 1, q4)
+  leeey -> in 1 out 3 -> `l` letter of `l` (ring 3, q1) + `eeey` half of `ofchey` (ring 3, q1) | lkeedy -> in 2 out 3 -> `lke` half of `lkeeol` (ring 3, q1) + `ed` inside of `kedar` (ring 3, q3) + `y` letter of `y` (ring 3, q2) | eeety -> in 2 out 3 -> `eeety` whole of `chety` (ring 3, q3) | seeekaly -> in 2 out 1 -> `seee` half of `sher` (ring 1, q4) + `kal` inside of `dkals` (ring 1, q3) + `y` letter of `y` (ring 1, q2) | seekeear -> in 2 out 1 -> `d` letter of `d` (ring 1, q4) + `eeee` inside of `pchchy` (ring 1, q3) + `kar` half of `qokar` (ring 1, q4)
