@@ -17,6 +17,18 @@ agent = "Hodnoty os v závorkách stránky (8 rozdělení disků, 17 začátků 
 poznamka = "Stránka chce stav „zkoušeno zčásti“; rejstřík tu hodnotu nemá, `nezkouseno` je nejbližší, která strop stránky nepřekročí. Vyloučená až po všech hodnotách všech os vlnou 1 s prošlou kontrolou, když nic nepřečte nad maximum tří nul. ‚Ne‘ u kterékoli osy jen z testu, který postup vidí: čtení zpět, nula přeházené kolo se svázaným klíčem. Osy: `postup_disky`, `rada_abeceda_zobacek`, `nastav_znakem`, `postup_protiznak`, `postup_vystupni_prstenec`, `postup_kus`, `postup_tvar_cteni`, `postup_krok`, `popisek_jako_radek`, `postup_napisy_stredu`. Starší znění: `stroj_podle_teorie` (13. 10.), `kolo_navod` (6. 10.). Předtesty a vlna 1 v TODO."
 
 [[teorie]]
+id = "e_znacka_stavu"
+text = "`e`-materiál (`e`, `ee` = `ch`, lavice) není materiál kola, je to značka stavu psaná rukou podle nastavení stránky; rám z kola + jádro „znak plus značky stavu“."
+kdo = "oba"
+stav = "bezi"
+verdikt = ""
+fakta = "I202, I215, I218"
+osa = "D, E, G"
+remotefox = "26. 10.: „ch je divné. je tam relativně často, ale na kole skoro není … chtělo by to vysvětlit, kde se v ciphertextu bere ch, když na kole je ho málo.“ Jeho I202: stránka nastavuje počet e u vysokého znaku."
+agent = "Fable 26. 10.: tvar hypotézy (e jako značka stavu, ne materiál kola). Kolo: ch v 6 položkách, ee v 8, sh samostatně 2× (prstenec 1 55° nad řadovým d, prstenec 3 199° nad 171); text: ch ve 29 % slov. Test e_state_mark: počet e proti stránce pro všechna slova, ne jen u vysokého znaku."
+poznamka = "Předpověď hypotézy: po stránkách všude, bez vazby na sousedy; předpověď „materiál“: jen u vysokého znaku (kde to I202 našla)."
+
+[[teorie]]
 id = "lavice_prechod"
 text = "Vysoký znak v lavici značí přechod v opisu: od kusu (položky) k jednotlivým znakům řady; první písmeno opsané zvlášť se dá do lavice. Varianta: přechod z prstence 4 na 2, nebo samostatný znak z prstence 4 rámovaný `e…e`."
 kdo = "RemoteFox"
