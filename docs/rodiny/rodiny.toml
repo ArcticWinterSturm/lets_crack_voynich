@@ -1590,6 +1590,17 @@ remotefox = "Kolo 12|34 / 1|2|34, zobáček 4 na řadu, vstup latinkou na řadě
 agent = "Pravidlo znak → nastavení (místo / položka prstence 4 / pořadí), znak mimo pravidlo nechá stav, osamělé o {nic / reset}, tři nuly a F 0,5 v plantu (Fable 26. 10.); kroky řízené textem jako podmnožina (po písmenu o pořadí písmene; po slově o délku napsaného slova, o místo posledního otevřeného písmene, o místo poslední šifrové jednotky, o 1 při o l r k t); kopie místa ve 17 místech po směru od zobáčku, abeceda od místa 1, mez přesnosti ±1 místo, kus řezaný na nejbližší hranici glyfu, prstenec 3 pro výstup, čtení s F 0,1 a 4 % chyb, bigram latiny po 17 třídách, slovo rukopisu v prvním kanonickém čtení; vedle 75 dobových jazyků s latinkou pro 10 nejlepších strojů každého hledání (agent 26. 10.)."
 
 [[family]]
+id = "geo_readback2"
+pattern = '^geo_readback2_'
+title = "geo readback · f66r · wave 2"
+description = "wave 2 of the geometric search on f66r (imports geo_readback, does not change it): 2a = which rings turn against the row (the 8 disc layouts x independent / stacked x the turned disc as 7 geometries), output ring 3 / 1 / alternating, 17 origins of the alphabet; 2b = place 16 of the row as e / bench (ch) / arrow, written when the letter falls on it, the line crosses ring 4's c or the beak lands on it, and the i count of the a family from the state; f66r against three nulls x 20, Timm (two seeds) as the floor + 50 bits; power per class from plants in the manuscript's shape; sieve sigma_e / sigma_i / edge as a listing"
+writeup = ""
+status = "reads"
+note = "scripts/geo_readback2.py; jobs: data/geo_readback2_controls_jobs.txt (Timm x 2, full plants, power plants, sieve) first, merged, then data/geo_readback2_manuscript_jobs.txt (f66r 3 x 20, beside). Merge: geo_readback2 merge checkpoints/geo_readback2_*.json > data/geo_readback2_run.txt. Verdict per class: 'no' where power >= 0.8, below resolution elsewhere."
+remotefox = "Možná jsou disky tři, nevíme, která rotují spolu a která ne; pootočení spodního disku otočí i disky nad ním (6. 10.); celá položka prstence 1 nebo 3, graf středu „předtím jsem byl na 2, teď jdu na 4“; e je možná 16. znak, nebo šipka, nebo začátek ch; počet i může značit něco, skoky; písař nic nepřidává, ani i, ani e (26. 10.)."
+agent = "Geometrie = které prstence se točí proti řadě (disk 0 s prstencem 1 stojí, točí se jeden disk), ukazatel = zobáček prstence 4, jinak 3, jinak 1; střídání výstupu po písmenu ve slově (verbose po slově v řádku); kdy se místo 16 píše (písmeno na něm, čára přes c prstence 4, zobáček na něm při pohybu); šipka = zobáček o místo zpět; počet i = 1 + poloha zobáčku mod 3 (controller po wheel_e_inverse); třídy síly bez tvaru a kusu, 5 plantů na třídu, práh z nul rukopisu a plných plantů (agent 26. 10.)."
+
+[[family]]
 id = "label_readback"
 pattern = '^label_readback_'
 title = "label readback · labels · wave 1"

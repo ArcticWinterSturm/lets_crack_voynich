@@ -1,0 +1,144 @@
+"""
+geo_readback2: the writer and the reader agree (every piece the machine writes is a core of its cell), a batch of
+keys reads as each key alone, the mechanisms of 2b (place 16, the i count), the merged geometries read alike, a
+plant is found and read back, and every job line runs geo_readback2 under its own name.
+"""
+
+import shlex
+import random
+import pytest
+import numpy as np
+import lamac_queue
+import geo_readback as gr
+import geo_readback2 as g2
+from pathlib import Path
+
+
+@pytest.fixture(scope="module")
+def world():
+    return gr.World.build()
+
+
+@pytest.fixture(scope="module")
+def page():
+    return gr.Page.of_f66r()
+
+
+def test_i_count_from_the_state():
+    assert g2.i_count(("d", "aiin"), "state", 0) == ("d", "ain")
+    assert g2.i_count(("d", "aiin"), "state", 4) == ("d", "aiin")
+    assert g2.i_count(("aiir", "o"), "state", 2) == ("aiiir", "o")
+    assert g2.i_count(("d", "aiin"), "drawn", 0) == ("d", "aiin")
+    assert g2.i_count(("ar",), "state", 0) == ("ar",)
+
+
+def test_the_beak_passes_place_16_once_a_quarter(world):
+    wheel = g2.Wheel(world.real)
+    assert (wheel.passes("quarter", 1) == 1).all()
+    one = wheel.passes("one", 1)
+    assert one[g2.PLACE16 - 1].sum() == g2.NPLACE and one[g2.PLACE16].sum() == 0
+
+
+def test_the_beak_shape_is_not_built_where_both_beaks_turn_together():
+    assert g2.degenerate(g2.Batch("letter", "beak", "whole", "none", "T2", "r3"))
+    assert not g2.degenerate(g2.Batch("letter", "beak", "whole", "none", "T34", "r3"))
+    assert not any(b.shape == "beak" and g2.degenerate(b) for b in g2.space_batches("2a"))
+
+
+@pytest.mark.parametrize("batch", [
+    g2.Batch("letter", "thread", "after", "none", "T234", "r1"),
+    g2.Batch("verbose", "ruler", "before", "one", "T4", "alt31"),
+    g2.Batch("letter", "beak", "whole", "none", "T3", "r3"),
+    g2.Batch("letter", "thread", "after", "none", "T34", "r3", "e", "letter", "drawn"),
+    g2.Batch("letter", "thread", "whole", "one", "T2", "r3", "bench", "ring4", "state"),
+    g2.Batch("letter", "thread", "after", "none", "T34", "r3", "arrow", "ring4", "drawn"),
+])
+def test_every_piece_written_is_a_core_of_its_cell(world, batch):
+    wheel = g2.Wheel(world.real)
+    rng = random.Random(1)
+    for ring in sorted({batch.ring(0), batch.ring(1)}):
+        cells = wheel.cells(batch, ring, gr.TOL)
+        for _ in range(200):
+            sigma, offset = rng.randrange(g2.NPOS), rng.randrange(g2.NPLACE)
+            piece, arrow = wheel.written(batch, ring, sigma, offset)
+            cell = sigma * g2.NPLACE + offset
+            cores = {cells.cores[k] for k in cells.index[cell] if k < len(cells.cores)}
+            assert piece in cores
+            assert arrow == bool(cells.arrow[cell])
+
+
+def test_place_16_writes_e_before_the_piece(world):
+    wheel = g2.Wheel(world.real)
+    plain = g2.Batch("letter", "thread", "after", "none", "T34", "r3")
+    marked = g2.Batch("letter", "thread", "after", "none", "T34", "r3", "bench", "letter", "drawn")
+    for sigma in range(g2.NPOS):
+        offset = (g2.PLACE16 - sigma) % g2.NPLACE
+        assert wheel.written(marked, 3, sigma, offset)[0] == ("e", "e") + wheel.written(plain, 3, sigma, offset)[0]
+        assert wheel.written(marked, 3, sigma, (offset + 1) % g2.NPLACE)[0] == wheel.written(plain, 3, sigma, (offset + 1) % g2.NPLACE)[0]
+
+
+def test_a_batch_reads_as_each_key_alone(world, page):
+    reader = g2.Reader(world)
+    wheel = g2.Wheel(world.real)
+    batch = g2.Batch("letter", "thread", "after", "one", "T2", "alt13")
+    members = [m for m in g2.space_members("2a", "T2") if m.origin in (0, 5)][:8] + [m for m in g2.space_members("2a", "T2") if m.setting == "block"][:2]
+    together, read = reader.run(page, wheel, batch, members)
+    alone = np.array([reader.run(page, wheel, batch, [m])[0][0] for m in members])
+    assert np.allclose(together, alone, rtol=1e-4, atol=0.05)
+
+
+@pytest.mark.parametrize("geometry", ["T4", "T2"])
+def test_merged_geometries_read_alike(world, geometry):
+    wheel = g2.Wheel(world.real)
+    kept = next(b for b, also in g2.equivalents("2a").items() if geometry in also[1:] or (b.geometry == geometry and len(also) > 1))
+    merged = g2.Batch(kept.unit, kept.shape, kept.piece, kept.step, next(g for g in g2.equivalents("2a")[kept] if g != kept.geometry), kept.output)
+    for ring in sorted({kept.ring(0), kept.ring(1)}):
+        a, b = wheel.cells(kept, ring, gr.TOL), wheel.cells(merged, ring, gr.TOL)
+        assert a.cores == b.cores and np.array_equal(a.index, b.index)
+    assert kept.sense == merged.sense
+
+
+@pytest.mark.parametrize("name", ["plantA1", "plantB2"])
+def test_a_plant_is_found_among_its_keys_and_read_back(world, page, name):
+    space = "2a" if name.startswith("plantA") else "2b"
+    machine = g2.PLANTS[space][name]
+    text, truth = g2.make_text(name, space, page, world)
+    reader = g2.Reader(world)
+    wheel = g2.Wheel(world.real)
+    members = list(g2.space_members(space, machine.batch.geometry))
+    total, read = reader.run(text, wheel, machine.batch, members)
+    k = members.index(machine.member)
+    assert total[k] >= total.max() - 20
+    assert read[k].mean() > 0.9
+    assert gr.letters_back(g2.decode(text, reader, wheel, machine), truth.plain) > 0.2
+
+
+def test_every_job_line_runs_geo_readback2_under_its_own_name():
+    data = Path(__file__).resolve().parent.parent / "data"
+    lines = (data / "geo_readback2_controls_jobs.txt").read_text().splitlines() + (data / "geo_readback2_manuscript_jobs.txt").read_text().splitlines()
+    names = []
+    for line in lines:
+        job = shlex.split(line)
+        assert lamac_queue.SCRIPTS[job[0]] == "geo_readback2.py"
+        assert job[1] in ("run", "power", "sieve", "beside")
+        names.append(lamac_queue.job_name(job))
+        assert names[-1] == job[job.index("--job") + 1]
+    assert len(names) == len(set(names))
+    runs = sum(1 for line in lines if " run " in line)
+    assert runs == sum(g2.SHARDS[space] * sum(1 + sum(n for _, n in g2.draws_of(text)) for text in g2.texts_of(space)) for space in g2.SPACES)
+
+
+def test_the_exact_reading_of_beside_finds_a_machine_that_wrote_the_words(world):
+    wheel = g2.Wheel(world.real)
+    batch = g2.Batch("letter", "thread", "after", "one", "T34", "r3", "e", "letter", "drawn")
+    member = g2.Member("line", "place", "next", 1, 0)
+    base = gr.f76r3_page()
+    free = g2.FreeStart(base.lines, base.line_row, base.row_sign, base.blocks)
+    words = g2.write(g2.FixedPage(9, 0, 4), wheel, g2.Machine(batch, member), [(3, 7), (0, 14, 2), (11,), (5, 5)])
+    page = g2.FreeStart([[frozenset({w}) for w in words]], [0], ["o"], [[0]])
+    exact = g2.Reader(world, foreign=0.0)
+    uniform = g2.Model(np.full(g2.NPLACE, 1 / g2.NPLACE, dtype=np.float32), np.full((g2.NPLACE, g2.NPLACE), 1 / g2.NPLACE, dtype=np.float32), ((1, 1.0),))
+    found, _ = exact.run(page, wheel, batch, [member], uniform, slips=False, free=True)
+    assert np.isfinite(found[0])
+    other, _ = exact.run(free, wheel, batch, [member], uniform, slips=False, free=True)
+    assert other.shape == (1,)

@@ -338,6 +338,7 @@ FAMILY_SAMPLES = {
     "sieve_pool_l2xd2drop_cut": ["sieve_pool_l2xd2drop_cut_s0n22", "sieve_pool_l2xd2drop_cut_c52_46_0n17"],
     "survread": ["survread_h2_0of47", "survread_h1_26of27"],
     "geo_readback": ["geo_readback_f66r_manuscript", "geo_readback_f66r_beside"],
+    "geo_readback2": ["geo_readback2_2a_plantA1_real_00", "geo_readback2_2b_manuscript_signs7_01", "geo_readback2_2a_power_07", "geo_readback2_beside"],
     "label_readback": ["label_readback_1_plant_00", "label_readback_4_manuscript_13"],
     "survread_null": ["survread_null_h2_0of9", "survread_null_h3_0of1"],
     "survdl": ["survdl_h2_0of150", "survdl_h1_44of45"],
