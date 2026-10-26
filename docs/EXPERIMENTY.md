@@ -798,6 +798,16 @@ RemoteFox 26. 10.: „co na kole by tě donutilo napsat znak do lavice?“; jeho
 
 **T1b, přechod proti poloze (I216):** I(lavice ano/ne; stránka | jádro, počet `e`, třída pokračování) z 1,0 / 1,5 / 2,6, s prvním znakem za 1,3 / 1,3 / 2,9; kontrola neprošla ani na síle 0,4 (třída hned za znakem z velké části opakuje tvar: `kchy` → kus, `ckhy` → znaky řady; ponechaných slov 318 až 703), takže nerozlišitelné. Tvar vysokého znaku nad počet `e` po stránkách z 5,8 / 8,7 / 6,3 (kontrola 0,4 prošla, 0,2 ne), nese ho spojené `ch` proti rozepsanému `ee`. `scripts/bench_shape_page.py`, `data/bench_shape_page_run.txt`.
 
+### Lavice jako událost na kole (I217)
+
+RemoteFox 26. 10.: lavice znamená „v tuhle chvíli jsem otočil kolo“, nebo „přešel jsem do dalšího kvadrantu, nebo skočil jsem na druhou půlku přes střed“. Test T2: trojice (slovo před, slovo s lavicí, slovo za) proti trojicím kolem slova se stejným jádrem bez lavice na téže stránce, ruce 1–3 spojené (376 lavicových a 484 holých trojic ve 220 vrstvách stránka × jádro), kusy z atlasu kola a jejich úhly (`box.sources.wheel`); lavice přes `bench_neighbours.occurrences()`. Registrace přes `box.control` před během; planty: text, ve kterém lavice opravdu otočí kolo o 5° / 90° / 180° / kamkoli.
+
+**Výsledek: slabé, žádná událost.** Skok o 90° (okno 75–105°) by se ukázal (plant z 6,2), rukopis +0,24; o 180° (plant 7,3) rukopis −0,21; otočení vůbec (plant −5,5) rukopis +1,56. Síla 0,38 až 0,54, proto „slabé“, ne „ne“: plný skok po každé lavici kniha nemá, skok jen u části lavic test nevidí. Otočení o 5°, změna prstence a podobnost sousedů jsou pod rozlišením (plant nenalezen). Mimo pravidlo: sousedé kolem lavice jsou si podobnější (skoro stejné dvojice 0,242 proti 0,184, z +2,66, hlavně ruka 2), opak předpovědi výkladů 3 a 4; měřidlo kontrolou neprošlo, není to nález.
+
+**Meze:** párování „stejné jádro na téže stránce“ nechá jen ~380 lavicových trojic; kus kola je široký až ~15°, otočení o 5° tím nerozliší; okna laděná na plantech před měřením rukopisu (`changes` v registraci).
+
+**Soubory:** `scripts/bench_event.py`, `data/bench_event_run.txt`.
+
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
 **Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11
