@@ -1,0 +1,292 @@
+"""
+The manuscript by pages, hands and lines, every word in the alphabet of the wheel with its alternatives per
+occurrence (canon point 2) and with its source.
+
+Reading   "remotefox" (the default): the pages RemoteFox has read himself from the scan (remotefox/cteni/*.txt,
+          page_readings.READ_BY_REMOTEFOX, today f49v and f66r) as he reads them, with every alternative {a|b} he
+          wrote, not only the first; every other page as ZL. "zl": ZL everywhere (data/corpus/tokens.tsv, the
+          table corpus.py builds from data/ZL3b-n.txt). A ZL alternative [a:b] enters as its first, as in corpus.
+Layers    The layers of corpus.py (noise, letters, careful ... merged) apply to ZL words exactly as corpus.words_of
+          gives them. On his pages only the layers that leave a word out (unreadable, noise) apply for now: the
+          others are learned on the whole text, and corpus learns them on the first variant of his words, which
+          drops his alternatives. Asking for them on a page he has read is an error until box.sources learns
+          them itself (step 4 of the design).
+Shape     A Text is pages, a page paragraphs (the text of paragraphs as corpus.paragraph_tokens cuts it; with any
+          other kind every locus is a paragraph of its own), a paragraph lines, a line Words. The paragraphs and
+          the hand, language and kind of a locus come from ZL for his pages too: his loci are the loci of ZL
+          (page_readings checks it).
+Wraps     corpus (the table, the paragraphs, the layers), page_readings (his readings; on the pool the bundle
+          scripts/page_readings.json), canon_alphabet (through box.sources.alphabet). Nothing in them changes.
+"""
+
+from __future__ import annotations
+
+import corpus
+import itertools
+import contextlib
+import page_readings
+from typing import Literal
+from dataclasses import field
+from dataclasses import dataclass
+from collections.abc import Iterator
+
+from box.sources import paths
+from box.sources.alphabet import CANON
+from box.sources.alphabet import Units
+from box.sources.alphabet import Alphabet
+from box.sources.provenance import Source
+from box.sources.provenance import file_source
+from box.sources.provenance import text_source
+
+Reading = Literal["remotefox", "zl"]
+READINGS = ("remotefox", "zl")
+DROPPING = frozenset({"unreadable", "noise"})
+MOST_READINGS = 81
+ZL_NOTE = "built from data/ZL3b-n.txt by corpus.py"
+
+
+def pages(reading: Reading = "remotefox", *, hands: str | None = None, language: str | None = None, kind: str = "P", alphabet: Alphabet = CANON, layers: tuple[str, ...] = (), only: frozenset[str] | None = None, broken: bool | None = None, pictures: str | None = None) -> Text:
+    """
+    The manuscript as pages of paragraphs of lines of words.
+
+    Args:
+        reading: "remotefox" (his reading where he has read the page, ZL elsewhere) or "zl" (ZL everywhere).
+        hands: the hands to keep ("23" keeps hands 2 and 3), as corpus filters them.
+        language: "A" or "B".
+        kind: the kind of locus, "P" the text of paragraphs, "L" labels, "C" "R" circles and radii.
+        alphabet: the alphabet the words are read in.
+        layers: the layers of corpus.py (see the module).
+        only: the pages to keep.
+        broken: only the lines broken by a drawing (True) or only the others (False); text of paragraphs only.
+        pictures: only the pages of these kinds of picture ($I of the page, "STB"); text of paragraphs only.
+
+    Raises:
+        ValueError: An unknown reading, or a layer that is learned on the text asked for on a page he has read.
+    """
+    if reading not in READINGS:
+        raise ValueError(f"unknown reading {reading!r}: one of {', '.join(READINGS)}")
+
+    out: dict[str, Page] = {}
+    with paths.in_data(), zl_corpus():
+        found = token_paragraphs(kind, hands, language, only, broken, pictures)
+        present = {paragraph[0][0].page for paragraph in found}
+        his = {page: {line.locus: line for line in page_readings.load(page, "remotefox")} for page in read_pages() if reading == "remotefox" and page in present}
+        learned = set(layers) - DROPPING
+        if his and learned:
+            raise ValueError(f"layers {sorted(learned)} are learned on the text and would drop his alternatives on {', '.join(sorted(his))}: take reading='zl' or only {sorted(DROPPING)}")
+
+        sources = {page: page_source(page, page in his, reading) for page in present}
+        for paragraph in found:
+            lines = []
+            for tokens in paragraph:
+                first = tokens[0]
+                if first.page in his:
+                    words = his_words(his[first.page][f"{first.page}.{first.locus}"], first, sources[first.page], alphabet, layers)
+                else:
+                    words = zl_words(tokens, sources[first.page], alphabet, layers)
+                if words:
+                    lines.append(words)
+            if not lines:
+                continue
+
+            first = paragraph[0][0]
+            if first.page not in out:
+                out[first.page] = Page(first.page, first.hand, first.language, sources[first.page], [])
+            out[first.page].paragraphs.append(lines)
+    return Text(out.values(), reading, alphabet, tuple(layers))
+
+
+def page(name: str, reading: Reading = "remotefox", *, kind: str = "P", alphabet: Alphabet = CANON, layers: tuple[str, ...] = ()) -> Text:
+    """
+    One page (see pages).
+
+    Raises:
+        ValueError: When the page has no locus of the kind.
+    """
+    text = pages(reading, kind=kind, alphabet=alphabet, layers=layers, only=frozenset({name}))
+    if not text:
+        raise ValueError(f"page {name} has no locus of kind {kind}")
+    return text
+
+
+def lines(reading: Reading = "remotefox", **filters) -> list[list[Word]]:
+    """The lines of pages(reading, **filters), page after page."""
+    return pages(reading, **filters).lines()
+
+
+def words(reading: Reading = "remotefox", *, page: str | None = None, hand: str | None = None, **filters) -> list[Word]:
+    """The words of pages(reading, ...) in order; page and hand narrow it to one page or to hands."""
+    only = frozenset({page}) if page else filters.pop("only", None)
+    return pages(reading, hands=hand or filters.pop("hands", None), only=only, **filters).words()
+
+
+def read_pages() -> tuple[str, ...]:
+    """The pages RemoteFox has read himself (page_readings.READ_BY_REMOTEFOX)."""
+    return tuple(page_readings.READ_BY_REMOTEFOX)
+
+
+def diff(page: str) -> list[Change]:
+    """His reading of a page against ZL, line by line of the text of paragraphs (page_readings.line_changes)."""
+    with paths.in_data():
+        zl, his = page_readings.load(page, "zl"), page_readings.load(page, "remotefox")
+        return [Change(a.locus, *change) for a, b in zip(zl, his) if a.kind == "P" for change in page_readings.line_changes(a, b)]
+
+
+@contextlib.contextmanager
+def zl_corpus() -> Iterator[None]:
+    """
+    corpus.tokens() as the table of ZL whatever reading a script switched corpus to (corpus.use_reading); the
+    switch is put back after.
+    """
+    before = corpus.READING
+    if before != "zl":
+        corpus.use_reading("zl")
+    try:
+        yield
+    finally:
+        if before != "zl":
+            corpus.use_reading(before)
+
+
+def token_paragraphs(kind: str, hands: str | None, language: str | None, only: frozenset[str] | None, broken: bool | None, pictures: str | None) -> list[list[list[corpus.Token]]]:
+    if kind == "P":
+        return corpus.paragraph_tokens(language, hands, only, broken, pictures)
+
+    if broken is not None or pictures:
+        raise ValueError("broken and pictures cut the text of paragraphs only (kind P)")
+
+    out: dict[tuple[str, str], list[corpus.Token]] = {}
+    for token in corpus.tokens():
+        if token.kind not in kind or (hands and token.hand not in hands) or (language and token.language != language) or (only is not None and token.page not in only):
+            continue
+        out.setdefault((token.page, token.locus), []).append(token)
+    return [[tokens] for tokens in out.values()]
+
+
+def page_source(page: str, by_him: bool, reading: str) -> Source:
+    if by_him:
+        local = paths.READINGS / f"{page}.txt"
+        note = "" if local.exists() else f"from the bundle {paths.relative(paths.READINGS_BUNDLE)}"
+        return text_source(paths.relative(local), page_readings.read_text(page), "remotefox", note)
+
+    if reading == "remotefox" and page in page_readings.FIVE_PAGES:
+        return file_source(paths.TOKENS, "zl", f"{ZL_NOTE}; remotefox/cteni/{page}.txt not filled yet (= ZL)")
+    return file_source(paths.TOKENS, "zl", ZL_NOTE)
+
+
+def zl_words(tokens: list[corpus.Token], source: Source, alphabet: Alphabet, layers: tuple[str, ...]) -> list[Word]:
+    out: list[Word] = []
+    for token in tokens:
+        for glyphs in corpus.words_of(token, layers):
+            written = "".join(glyphs)
+            out.append(Word(written, (written,), token.page, f"{token.page}.{token.locus}", token.kind, token.hand, token.language, len(out), False, source, alphabet))
+    return out
+
+
+def his_words(line: page_readings.ReadLine, first: corpus.Token, source: Source, alphabet: Alphabet, layers: tuple[str, ...]) -> list[Word]:
+    out: list[Word] = []
+    for word in line.words:
+        noise = corpus.noise_of(word.eva)
+        if ("noise" in layers and noise != "-") or ("unreadable" in layers and noise == "unreadable"):
+            continue
+        out.append(Word(word.eva, word.variants, first.page, line.locus, line.kind, first.hand, first.language, len(out), word.uncertain, source, alphabet))
+    return out
+
+
+@dataclass(frozen=True, slots=True)
+class Word:
+    """
+    One word of the manuscript where it stands. written is its main EVA (his reading translated back to EVA as
+    page_readings does it), variants every EVA spelling of it, the main first (his {a|b}; one for ZL). units are
+    the units of the main spelling with all their readings (the alphabet), alternatives the units of every
+    spelling. index is the place in the line from 0; uncertain is his ? after the word.
+    """
+
+    written: str
+    variants: tuple[str, ...]
+    page: str
+    locus: str
+    kind: str
+    hand: str
+    language: str
+    index: int
+    uncertain: bool
+    source: Source
+    alphabet: Alphabet
+    alternatives: tuple[Units, ...] = field(init=False, repr=False)
+
+    def __post_init__(self) -> None:
+        object.__setattr__(self, "alternatives", tuple(self.alphabet.units(variant) for variant in self.variants))
+
+    @property
+    def units(self) -> Units:
+        return self.alternatives[0]
+
+    @property
+    def line(self) -> int:
+        return int(self.locus.split(".", 1)[1])
+
+    def readings(self, limit: int = MOST_READINGS) -> tuple[tuple[str, ...], ...]:
+        """
+        Every reading of the word in the letters of the wheel, the canonical first: the product of the readings
+        of its units for every spelling in turn, each cut at `limit` in the order of the product as
+        fingerprints.readings cuts it.
+        """
+        out: dict[tuple[str, ...], None] = {}
+        for units in self.alternatives:
+            for combo in itertools.islice(itertools.product(*units), limit):
+                out[tuple(letter for unit in combo for letter in unit)] = None
+        return tuple(out)
+
+    def canonical(self) -> str:
+        return "".join(self.readings(1)[0])
+
+
+@dataclass(slots=True)
+class Page:
+    name: str
+    hand: str
+    language: str
+    source: Source
+    paragraphs: list[list[list[Word]]]
+
+    def lines(self) -> list[list[Word]]:
+        return [line for paragraph in self.paragraphs for line in paragraph]
+
+    def words(self) -> list[Word]:
+        return [word for line in self.lines() for word in line]
+
+
+class Text(list):
+    """Pages (a list of Page) with the reading, the alphabet and the layers they were made with, and their sources."""
+
+    def __init__(self, found, reading: str, alphabet: Alphabet, layers: tuple[str, ...]) -> None:
+        super().__init__(found)
+        self.reading = reading
+        self.alphabet = alphabet
+        self.layers = layers
+
+    @property
+    def provenance(self) -> tuple[Source, ...]:
+        return tuple(dict.fromkeys(page.source for page in self))
+
+    def lines(self) -> list[list[Word]]:
+        return [line for page in self for line in page.lines()]
+
+    def words(self) -> list[Word]:
+        return [word for page in self for word in page.words()]
+
+    def describe(self) -> str:
+        by_him = [page.name for page in self if page.source.reading == "remotefox"]
+        layers = " ".join(self.layers) or "none"
+        return f"{len(self)} pages, {len(self.lines())} lines, {len(self.words())} words; reading {self.reading} (his pages: {', '.join(by_him) or 'none'}); layers {layers}"
+
+
+@dataclass(frozen=True, slots=True)
+class Change:
+    """One difference of his reading against ZL on a line: its kind (glyphs, joined, split ...) and the words of both."""
+
+    locus: str
+    change: str
+    zl: str
+    his: str

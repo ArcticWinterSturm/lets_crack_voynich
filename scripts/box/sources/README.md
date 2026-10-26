@@ -1,0 +1,106 @@
+# Odkud brát data: krabička 1, `box.sources`
+
+**Každý nový skript bere rukopis, kolo f57v, list f66r a dobové korpusy odsud, ne ze souborů.** Surový zdroj (`data/ZL3b-n.txt`, `remotefox/cteni/`, `papir_prepis.txt`, `data/f57v_prstence.tsv`, `data/period/` …) otevírá jen tenhle balík; skript, který ho otevře sám, shodí test `tests/box/test_sources_only_door.py`.
+
+- **Výchozí čtení je RemoteFoxovo** tam, kde stránku přečetl sám (`remotefox/cteni/*.txt`, dnes f49v a f66r), jinde ZL. ZL dostane jen ten, kdo napíše `reading="zl"`.
+- **Alternativy po výskytu, všechny:** slovo nese každou variantu `{a|b}`, kterou RemoteFox zapsal, ne jen první, a každé čtení jednotek podle kanonu (lavice, `sh` v devíti čteních). `word.readings()` je dá všechny, kanonické první.
+- **Každý výstup nese zdroj** (`Source`: soubor, sha256, čtení, poznámka). První řádek každého výpisu je `sources.banner(...)`.
+- **Cesty se berou od `__file__`** (`paths.py`), ne od pracovního adresáře: totéž z kořene repa, z `data/` i z jiné složky.
+- **Zatím jen lokálně.** Balík kódu pro pool dnes nese jen ploché `scripts/*.py` a `scripts/*.json`, podsložku `scripts/box/` nepřenese. Úloha pro pool na `box.sources` stát nesmí, dokud runner podsložku neumí (krok 1 návrhu architektury dat, dvoufázový deploy).
+
+## Jak to zavolat
+
+`box` leží ve `scripts/` a importy jsou ploché, takže `scripts/` musí být na `sys.path` jako u každého skriptu projektu: z kořene repa `PYTHONPATH=scripts`, z `data/` `PYTHONPATH=../scripts`.
+
+```python
+from box import sources
+
+text = sources.pages()                       # celý rukopis: stránky → odstavce → řádky → slova
+print(sources.banner(text))                  # první řádek výpisu: zdroje se sha256 a abeceda
+for word in text.words():
+    word.readings()                          # všechna čtení slova v písmenech kola, kanonické první
+```
+
+## Co chci → co zavolat
+
+| co chci | volání | zdroj | výchozí |
+|---|---|---|---|
+| rukopis po stránkách, rukou, jazycích | `sources.pages(hands="23", language="B", kind="P")` | jeho čtení + `data/corpus/tokens.tsv` (ZL) | jeho čtení, kde je |
+| jednu stránku | `sources.page("f66r")` | totéž | jeho čtení, kde je |
+| řádky / slova | `sources.lines(...)`, `sources.words(page="f66r", hand="1")` | totéž | totéž |
+| jen ZL | `sources.pages(reading="zl")` | `data/corpus/tokens.tsv` (staví `corpus.py build` z `data/ZL3b-n.txt`) | – |
+| vrstvy `corpus.py` | `sources.pages(reading="zl", layers=metrics.LAYERS["careful"])` | totéž | bez vrstev |
+| které stránky přečetl | `sources.read_pages()` | `page_readings.READ_BY_REMOTEFOX` | – |
+| jeho čtení proti ZL | `sources.diff("f66r")` | `page_readings.line_changes` | – |
+| jiná abeceda | `alphabet=sources.RS_HOOK`, `sources.Alphabet(merge_pf=True)` | `canon_alphabet.unit_readings` | `sources.CANON` |
+| kolo f57v, prstence 1 až 4 | `sources.wheel.rings()`, `items(2)` | `data/f57v_prstence.tsv` + `f57v_reading.joined` | jeho čtení kola |
+| řada sedmnácti (68 položek) | `sources.wheel.row()` | totéž | totéž |
+| geometrie, střed | `sources.wheel.geometry()`, `sources.wheel.centre()` | totéž, slova středu z `f57v_drawing` | totéž |
+| stroj pro programy | `sources.wheel.device()` | `wheel_programs.Wheel` nad `rings()` | totéž |
+| f66r řádky | `sources.f66r.lines()`; `"paper"`, `"zl"` | `remotefox/cteni/f66r.txt`; `papir_prepis.txt`; ZL | `cteni` |
+| f66r sloupce s výškami | `sources.f66r.column()` | `data/f66r_sloupce.tsv` + jeho texty z `cteni` | – |
+| f66r bloky (slovo sloupce + znaky + řádky) | `sources.f66r.blocks()`; `by="height"` | dělení podle `papir_prepis.txt`; podle výšky na skenu | podle papíru |
+| tři podoby jeho f66r | `sources.f66r.forms()` | `cteni`, `papir_prepis.txt`, `remotefox/remotefox_f66r_alt_prepis.md` | – |
+| dobové korpusy | `sources.corpora.languages()`, `texts("latin")`, `words("latin")` | `data/period/*.txt` | tokenizace `metrics` |
+
+## Čtení a jeho meze
+
+- **Jeho stránky.** Pravda je `remotefox/cteni/<stránka>.txt`, jediný soubor listu, který RemoteFox edituje sám. Načítá ho `page_readings` (na poolu ze `scripts/page_readings.json`; starý svazek proti souboru = chyba). Stránka, jejíž šablonu ještě nevyplnil (f58r, f85r1, f85r2), je ZL a zdroj to říká poznámkou „not filled yet (= ZL)“.
+- **Slovo** (`sources.Word`): `written` = hlavní EVA, `variants` = všechny EVA podoby (u ZL jedna), `units` = jednotky hlavní podoby se všemi čteními, `alternatives` = jednotky každé podoby, `page`, `locus` (`f66r.50`), `line`, `index` (od 0), `hand`, `language`, `kind`, `uncertain` (jeho `?`), `source`. Varianty, které řežou slovo jinak (`dai{r|s}` = `d air` / `d a i s`), drží obojí.
+- **Alternativa ZL** `[a:b]` vstupuje jako první, stejně jako v `corpus`.
+- **Vrstvy `corpus.py`** (noise, letters, careful … merged) platí na slova ZL přesně jako `corpus.words_of`. Na jeho stránkách zatím jen vrstvy, které slovo vynechají (`unreadable`, `noise`). Ostatní se učí na celém textu a `corpus` je dnes učí jen na první variantě jeho slov, tedy by jeho alternativy zahodil; proto je to na jeho stránce chyba, ne tichá ztráta. Přijde v kroku 4 návrhu.
+- **Starý `corpus.py` se nemění:** jeho výchozí čtení zůstává ZL pro všechny stávající skripty. Živé rodiny přejdou na `box.sources` později, s novým tagem `_rf` v jménu úlohy, aby se staré a nové výsledky nemíchaly.
+
+## f66r: tři podoby jeho čtení
+
+`remotefox/cteni/f66r.txt` je pravda. `papir_prepis.txt` (11. 10.) je jeho čtení z papíru ve vlastním zápisu (`(ch)`, `(sh)`, `{a/b}`, `|p|`) a dostaneš ho jako `f66r.lines("paper")`. Stránka `remotefox/remotefox_f66r_alt_prepis.md` ho nese doslova. `sources.f66r.forms()` je porovná slovo po slovu i s oddělovači (stav 26. 10.: 32 řádků textu shodných; liší se znak 22 sloupce, papír `c`, `cteni` `e`, a v popisku pod kresbou papír `cheg`, `cteni` `chem` podle kanonu `g` = `m`; stránce `.md` chybí komentovaný konec souboru s popiskem).
+
+## Z příkazové řádky
+
+```
+PYTHONPATH=scripts ~/voynich_venv/bin/python3 -m box.sources words f66r          # z kořene repa
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 -m box.sources words f66r       # z data/
+```
+
+| příkaz | co vypíše |
+|---|---|
+| `words f66r [--reading zl] [--alts] [--rs-hook] [--kind L]` | slova stránky v písmenech kola; `--alts` všechna čtení `[a\|b]` |
+| `pages [--hand 1] [--language B] [--reading zl]` | stránky: ruka, jazyk, řádky, slova, zdroj |
+| `diff f66r` | jeho čtení proti ZL |
+| `wheel rings [--ring 2] [--reading transliteration]`, `wheel geometry`, `wheel centre` | kolo |
+| `f66r blocks [--by height]`, `f66r column`, `f66r forms` | list f66r |
+| `corpora list`, `corpora words latin [--limit 50] [--tokenizer model]` | korpusy |
+| `where` | každý surový zdroj: soubor, sha256, čtení, dveře do něj |
+
+První řádek každého výpisu je banner se zdroji a jejich sha256.
+
+## Rohatka
+
+`tests/box/test_sources_only_door.py` projde všechny `scripts/*.py` (bez `scripts/box/`) a hledá jména surových zdrojů. Dnešní porušení stojí v `tests/box/door_allowlist.txt` (dvojice skript, zdroj) a seznam smí jen ubývat:
+- nový skript, který zdroj otevře sám, test shodí; seznam se o něj nerozšiřuje, skript se přepíše na `box.sources`;
+- položka, jejíž skript už zdroj neotevírá, test shodí taky; smaže se. Příkaz v docstringu testu seznam přepíše bez ní (nikdy nic nepřidá).
+
+Seznam programů (`wheel_programs_list`) rohatka zatím nehlídá, protože ho balík ještě nenabízí.
+
+## Co tu zatím není (krok 4 a dál)
+
+- seznam programů (`programs()`) a odvozené tabulky (šev I145, `seam_table()`);
+- sloupec f49v (`f49v.column()`);
+- tokenizace `period_battery` (bere celou složku naráz) a rozhodnutí o kanonické tokenizaci korpusů (do té doby `metrics`);
+- vrstvy `corpus.py` nad jeho stránkami se všemi alternativami;
+- alternativy ZL `[a:b]` jako varianty slova.
+
+## Soubory balíku
+
+| soubor | co dělá |
+|---|---|
+| `paths.py` | jediné místo s cestami k surovým souborům |
+| `provenance.py` | `Source`, `banner()` |
+| `alphabet.py` | `Alphabet`, `CANON`, `RS_HOOK` nad `canon_alphabet.unit_readings` |
+| `manuscript.py` | `pages`, `page`, `lines`, `words`, `read_pages`, `diff`; `Word`, `Page`, `Text` nad `corpus` a `page_readings` |
+| `wheel.py` | `rings`, `items`, `row`, `geometry`, `centre`, `device` nad `f57v_prstence.tsv` a `f57v_reading` (ten se nemění) |
+| `f66r.py` | `lines`, `column`, `blocks`, `forms` |
+| `corpora.py` | `languages`, `texts`, `words` nad `metrics` a `language_model` |
+| `__main__.py` | příkazová řádka |
+
+Testy: `tests/box/test_sources_*.py` (výchozí čtení, alternativy, shoda se starými moduly, zdroje a příkazová řádka, rohatka).
