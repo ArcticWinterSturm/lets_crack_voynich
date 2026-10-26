@@ -1,6 +1,6 @@
-geo_readback-style checkpoints, registration 61662ef1e19645dea33d8c554fc657292af9346ae0b44c29f698d6a1c83bc30e, 26 files; units ['hand 1', 'hand 4']; machines 10368, readable 7776; floor margin 50.0 bits
+geo_readback-style checkpoints, registration 61662ef1e19645dea33d8c554fc657292af9346ae0b44c29f698d6a1c83bc30e, 44 files; units ['hand 1', 'hand 4']; machines 10368, readable 7776; floor margin 50.0 bits
 CONTROL box.control 0.1: geo_readback_floor
-registered 2026-10-26T17:47:04Z before any measurement; rule sha256 1b830b3837ae76327b405fbb0b2c2c9f9001b15ac97e2322e52c70b01de3be1b
+registered 2026-10-26T19:46:06Z before any measurement; rule sha256 1b830b3837ae76327b405fbb0b2c2c9f9001b15ac97e2322e52c70b01de3be1b
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -100,7 +100,9 @@ hand 1 manuscript: G signs 106.816, null G max signs 180.769, G wheel 474.183, n
      472.2  letter ruler after step none | line place lone reset 1|2|34 cw
      472.2  letter ruler after step none | line place lone next 1|2|34 cw
 
-hand 4 plant: G wheel 5875.564, null G max wheel 3005.822, G 5875.564, excess 2869.741, above floor nan, rank 1, best letter thread after step cipherclass (agent) | line place lone next 12|34 cw, margin share 0.488, true rank 3, first in unit 1, same but unit 1
+hand 4: floor = Timm's excess over the dealt wheels: -332.1 bits (one text, one point: weak)
+
+hand 4 plant: G wheel 5875.564, null G max wheel 3005.822, G 5875.564, excess 2869.741, above floor 2819.741, rank 1, best letter thread after step cipherclass (agent) | line place lone next 12|34 cw, margin share 0.488, true rank 3, first in unit 1, same but unit 1
   excess over the mean of the dealt wheels, readable machines:
       bits  machine
     5875.6  letter thread after step cipherclass (agent) | line place lone next 12|34 cw
@@ -112,22 +114,36 @@ hand 4 plant: G wheel 5875.564, null G max wheel 3005.822, G 5875.564, excess 28
     5863.7  letter thread after step cipherclass (agent) | line place lone reset 1|2|34 cw
     5863.7  letter thread after step cipherclass (agent) | line place lone next 1|2|34 cw
 
+hand 4 manuscript: G signs 94.877, null G max signs 230.405, G wheel 1194.996, null G max wheel 1607.737, G 1194.996, excess -412.741, above floor -462.741, rank 3, best letter ruler after step one | block place lone next 12|34 ccw, margin share -0.345
+  excess over the mean of the dealt wheels, readable machines:
+      bits  machine
+    1195.0  letter ruler after step one | block place lone reset 12|34 ccw
+    1195.0  letter ruler after step one | block place lone next 12|34 ccw
+    1165.9  letter ruler after step one | line place lone reset 12|34 ccw
+    1165.9  letter ruler after step one | line place lone next 12|34 ccw
+    1140.7  letter ruler after step running | block place lone next 12|34 ccw
+    1140.7  letter ruler after step running | block place lone reset 12|34 ccw
+    1116.5  letter ruler after step running | line place lone next 12|34 ccw
+    1116.5  letter ruler after step running | line place lone reset 12|34 ccw
+
 ==============================================================================================================
 CONTROL TABLE (geo_readback_floor): candidates as median [min max] over their texts; manuscript rows as measured
   row                          texts                          G                     excess                above floor                       rank                       best                  true rank              first in unit              same but unit               margin share
-  timm                             1                        228                       -204                       -254                      2.000                          -                          -                          -                          -                    -0.8951
-  plant                            2           4133 [2391 5876]           2055 [1241 2870]           1191 [1191 1191]        1.000 [1.000 1.000]                          -        3.000 [3.000 3.000]        1.000 [1.000 1.000]        1.000 [1.000 1.000]     0.5037 [0.4884 0.5190]
+  timm                             2              592 [228 957]           -268 [-332 -204]           -318 [-382 -254]        2.000 [2.000 2.000]                          -                          -                          -                          -  -0.6211 [-0.8951 -0.3472]
+  plant                            2           4133 [2391 5876]           2055 [1241 2870]           2005 [1191 2820]        1.000 [1.000 1.000]                          -        3.000 [3.000 3.000]        1.000 [1.000 1.000]        1.000 [1.000 1.000]     0.5037 [0.4884 0.5190]
   hand 1                           1                        474                    -81.005                       -131                      3.000                          -                          -                          -                          -                    -0.1708
+  hand 4                           1                       1195                       -413                       -463                      3.000                          -                          -                          -                          -                    -0.3454
   plant, unreadable machines (post hoc)     2           2732 [1604 3861]              625 [362 888]                          -                          -                          -                          -                          -                          -                          -
-  manuscript, unreadable machines (post hoc)     1                        429                       -500                          -                          -                          -                          -                          -                          -                          -
+  manuscript, unreadable machines (post hoc)     2              698 [429 967]         -1093 [-1686 -500]                          -                          -                          -                          -                          -                          -                          -
 
 CHECKS (fixed in the registration)
   plants above the dealt wheels excess > 0 over plant, plant2 (every): worst +1241 of 2  -> pass
   plant's machine first in its unit first in unit >= 1 over plant, plant2 (every): worst +1 of 2  -> pass
   best machine is the plant's but for the unit same but unit >= 1 over plant, plant2 (every): worst +1 of 2  -> pass
-  timm at the null margin share <= 0.01 over timm (every): worst -0.8951 of 1  -> pass
+  timm at the null margin share <= 0.01 over timm (every): worst -0.3472 of 2  -> pass
 
 VERDICT (rule: above floor > 0 per unit)
   hand 1               value -131  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  hand 4               value -462.7  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
   VERDICT: weak
-  rule sha256 1b830b3837ae76327b405fbb0b2c2c9f9001b15ac97e2322e52c70b01de3be1b, registered 2026-10-26T17:47:04Z; 7 rows, 0 s
+  rule sha256 1b830b3837ae76327b405fbb0b2c2c9f9001b15ac97e2322e52c70b01de3be1b, registered 2026-10-26T19:46:06Z; 10 rows, 0 s

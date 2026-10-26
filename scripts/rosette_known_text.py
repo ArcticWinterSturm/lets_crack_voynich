@@ -40,6 +40,8 @@ Changes   After the first run (registered machine: the best setting writes 67 la
           the row lacks: s, sh, a-family, items). The fix of the projection (it read the feasible set from the
           short labels, 0 instead of 340), the clock lines and the count (a label with a short and a long
           segmentation had its exhaustive 1-2 letter "candidates" counted as hits on both sides) are code fixes.
+          After the merge (controller, RemoteFox's older idea): ddss{sh}x as a Roman numeral under the strict
+          machine, post hoc, against random six-unit labels (roman()).
 Prediction (written before the run) the maximum over 11 560 settings is a few labels (3 to 6) for the map and
           the same for both nulls: excess around 0; ddss{sh}x feasible at a few dozen (sigma, step) like any
           doubled label. If the map stands 3+ labels above both nulls under one setting, that setting is the
@@ -58,6 +60,7 @@ import numpy as np
 import geo_readback as gr
 import rosette_path_reverse as rp
 from pathlib import Path
+from collections import Counter
 from collections import defaultdict
 from dataclasses import dataclass
 
@@ -124,6 +127,8 @@ def main() -> None:
             row = run.manuscript(f"fRos {mode}", data) if name == MACHINES[0][0] else run.post_hoc(f"{name} machine", f"fRos {mode}", data)
             print(f"\nfRos {mode} ({name}): " + ", ".join(f"{k} {v}" for k, v in row.values.items()))
             print(real.eyes("map x candidates", used, short=name != MACHINES[0][0]))
+            if mode == MODES[0] and row_first:
+                print(roman(used, bits, labels, others, rng))
             print(f"\n  projection through ddss{{sh}}x ({SUSPECT}): {len(feasible)} feasible (sigma, step) of 340; best setting among them writes {real.best(feasible)[0] if feasible else 0} labels (all settings {real.best()[0]})")
             print(clock(real, nulls_a + nulls_b))
             best_a = max(nulls_a, key=lambda r: r.best()[0])
@@ -449,6 +454,50 @@ def clock(real: Found, nulls: list[Found]) -> str:
         lines.append(f"    {name}: sigma {near}: best {real.best(every)[0]} labels (nulls max {max(r.best(every)[0] for r in nulls)}); quarter steps only {real.best(only)[0]} (nulls {max(r.best(only)[0] for r in nulls)})")
     only = [(s, t) for s in range(68) for t in quarter]
     lines.append(f"    any sigma, quarter steps only: best {real.best(only)[0]} labels (nulls max {max(r.best(only)[0] for r in nulls)})")
+    return "\n".join(lines)
+
+
+ROMAN = re.compile(r"^m{0,4}(cm|cd|d?c{0,4})(sc|sl|l?s{0,4})(is|iu|u?i{0,4})$")
+
+
+def roman(wheel: rp.Wheel, bits: np.ndarray, labels: list[Label], others: list[Label], rng: random.Random) -> str:
+    """
+    Post hoc (RemoteFox: ddss{sh}x as a Roman numeral; the controller 26 Oct 2026): under this machine, does any
+    (sigma, step) and alphabet write the label from a valid Roman numeral in the folded letters (u = v, s = x,
+    additive forms up to four)? The
+    number of such settings and the numerals, against 12 random labels of six units from other pages.
+    """
+    def numerals(label: Label) -> tuple[int, Counter]:
+        settings, found = 0, Counter()
+        where.clear()
+        for sigma in range(68):
+            for step in range(len(STEP_LIST)):
+                base = plaintexts(wheel, bits, label.segs[0], (sigma, step), cap=1000) if label.segs else []
+                got = set()
+                for word in base:
+                    places = [gr.LETTERS17.index(x) for x in word]
+                    for origin, direction in ALPHABETS:
+                        text = "".join(gr.LETTERS17[(direction * (q - origin)) % 17] for q in places)
+                        if ROMAN.match(text):
+                            got.add(text)
+                settings += bool(got)
+                found.update(got)
+                if got:
+                    where.append(f"sigma {sigma} step {STEP_LIST[step]}: {' '.join(sorted(got))}")
+        return settings, found
+
+    where: list[str] = []
+
+    suspect = next((l for l in labels if l.locus == SUSPECT), None)
+    if suspect is None or not suspect.segs:
+        return "\n  roman (post hoc): the suspect label is not cut"
+    settings, found = numerals(suspect)
+    lines = [f"\n  beside (post hoc): {suspect.written} as a Roman numeral under this machine: {settings} of 340 (sigma, step) write it from a valid numeral; numerals {len(found)}: {' '.join(f'{n}x{k}' for n, k in found.most_common(12))}"]
+    lines += [f"    {w}" for w in where[:12]]
+    six = [l for l in others if l.segs and len(l.units) == 6]
+    picked = rng.sample(six, min(12, len(six)))
+    counts = [numerals(l) for l in picked]
+    lines.append(f"    null, other pages' labels of 6 units: settings with a numeral median {np.median([c for c, _ in counts]):.0f}, min {min(c for c, _ in counts)}, max {max(c for c, _ in counts)}; numerals per label median {np.median([len(f) for _, f in counts]):.0f}: {' '.join(f'{l.written}={c}/{len(f)}' for l, (c, f) in zip(picked, counts))}")
     return "\n".join(lines)
 
 

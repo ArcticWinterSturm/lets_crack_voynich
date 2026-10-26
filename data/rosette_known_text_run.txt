@@ -1,7 +1,7 @@
 box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
 wheel: 185 elements, 73 texts; settings 11560
 CONTROL box.control 0.1: rosette_known_text
-registered 2026-10-26T19:25:55Z before any measurement; rule sha256 4ed736511e6559321c6db211902912a75667b9e6cbfa27204767a777bbe0572b
+registered 2026-10-26T19:42:49Z before any measurement; rule sha256 7b561025226bc8d11653545f556f85ef93f1aa3dfc13a3b481e2a6c3af53e120
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -10,7 +10,7 @@ BEGIN REGISTRATION
  "name": "rosette_known_text",
  "plant": null,
  "rule": {
-  "changes": "After the first run (registered machine: the best setting writes 67 labels, the nulls 67 and 81; every\n          setting writes 4+; ddss{sh}x feasible at all 340 (sigma, step) from 66 000 plaintexts each): the test\n          has no power under that machine. Two tighter machines added as post hoc rows, not in the verdict:\n          tolerance 0; tolerance 0 with the row element alone for a sign the row carries (marks only for what\n          the row lacks: s, sh, a-family, items). The fix of the projection (it read the feasible set from the\n          short labels, 0 instead of 340), the clock lines and the count (a label with a short and a long\n          segmentation had its exhaustive 1-2 letter \"candidates\" counted as hits on both sides) are code fixes.",
+  "changes": "After the first run (registered machine: the best setting writes 67 labels, the nulls 67 and 81; every\n          setting writes 4+; ddss{sh}x feasible at all 340 (sigma, step) from 66 000 plaintexts each): the test\n          has no power under that machine. Two tighter machines added as post hoc rows, not in the verdict:\n          tolerance 0; tolerance 0 with the row element alone for a sign the row carries (marks only for what\n          the row lacks: s, sh, a-family, items). The fix of the projection (it read the feasible set from the\n          short labels, 0 instead of 340), the clock lines and the count (a label with a short and a long\n          segmentation had its exhaustive 1-2 letter \"candidates\" counted as hits on both sides) are code fixes.\n          After the merge (controller, RemoteFox's older idea): ddss{sh}x as a Roman numeral under the strict\n          machine, post hoc, against random six-unit labels (roman()).",
   "checks": [],
   "holds": "excess > 0",
   "power": null,
@@ -26,7 +26,7 @@ BEGIN REGISTRATION
   ]
  },
  "script": "rosette_known_text.py",
- "script sha256": "be1e52b0991c6b30416feedcd0736205380454e6ee26e5025faded5d8821951a",
+ "script sha256": "1e8a11d2b082b3a45ee68b4c52a70b891d6ffd70978ab387757f3205d87b4bd5",
  "seed": 2612
 }
 END REGISTRATION
@@ -43,6 +43,8 @@ changes of the tool after an earlier look (known before this run):
             the row lacks: s, sh, a-family, items). The fix of the projection (it read the feasible set from the
             short labels, 0 instead of 340), the clock lines and the count (a label with a short and a long
             segmentation had its exhaustive 1-2 letter "candidates" counted as hits on both sides) are code fixes.
+            After the merge (controller, RemoteFox's older idea): ddss{sh}x as a Roman numeral under the strict
+            machine, post hoc, against random six-unit labels (roman()).
 map labels 160, the wheel cuts 142 (out: ?ais adairy adashgasain ain cfair chdain dairdy docfhhy ofain olz opain opairar opchdain opokchosody otedain qokal sairojam soiindy)
 candidates 67 (66 distinct folded); Latin null words 57795; other pages' labels 1042, cut 925
 
@@ -951,6 +953,11 @@ fRos same (tolerance 0, the row element where the row has the sign): labels hit 
   group 5:
     opar (fRos.68) <- via: o<-row 309° place 1=u; p<-row 175° place 9=i; ar<-ring 1 340° place 17=a
 
+  beside (post hoc): ddssshx as a Roman numeral under this machine: 2 of 340 (sigma, step) write it from a valid numeral; numerals 2: ccsssux1 ccccsux1
+    sigma 6 step none: ccsssu
+    sigma 59 step +quarter: ccccsu
+    null, other pages' labels of 6 units: settings with a numeral median 0, min 0, max 330; numerals per label median 0: skeeal=0/0 otcheo=0/0 eeeody=0/0 saiiny=330/93 oletal=0/0 opalal=0/0 sokoly=0/0 otoldy=0/0 otaiin=260/9 ykeeor=0/0 ypaiin=290/15 okeoly=0/0
+
   projection through ddss{sh}x (fRos.14): 340 feasible (sigma, step) of 340; best setting among them writes 3 labels (all settings 3)
 
   beside (post hoc): the clock in the corner as the setting
@@ -979,7 +986,7 @@ fRos same (tolerance 0, the row element where the row has the sign): labels hit 
 
 ==== tolerance 0, the row element where the row has the sign, mode first: the first sign sets the turn, the rest is the body
 
-fRos first (tolerance 0, the row element where the row has the sign): labels hit 2, null a max 3, null b max 2, excess -1, group max 1, group ?, null group max 2, near 2244, feasible 2, feasible null 3
+fRos first (tolerance 0, the row element where the row has the sign): labels hit 2, null a max 2, null b max 2, excess 0, group max 1, group ?, null group max 2, near 2244, feasible 2, feasible null 2
 
 == map x candidates: best setting sigma 0 step +1 origin n dir cw writes 2 labels; settings writing 2+: 36, 3+: 0, 4+: 0
   group 2:
@@ -990,22 +997,21 @@ fRos first (tolerance 0, the row element where the row has the sign): labels hit
   projection through ddss{sh}x (fRos.14): 340 feasible (sigma, step) of 340; best setting among them writes 2 labels (all settings 2)
 
   beside (post hoc): the clock in the corner as the setting
-    hands as directions 9 and 99 degrees: sigma [1, 2, 3, 18, 19, 20]: best 2 labels (nulls max 3); quarter steps only 2 (nulls 3)
+    hands as directions 9 and 99 degrees: sigma [1, 2, 3, 18, 19, 20]: best 2 labels (nulls max 2); quarter steps only 2 (nulls 2)
     hands as positions 336 and 147 degrees: sigma [27, 28, 29, 63, 64, 65]: best 2 labels (nulls max 2); quarter steps only 2 (nulls 2)
-    any sigma, quarter steps only: best 2 labels (nulls max 3)
+    any sigma, quarter steps only: best 2 labels (nulls max 2)
 
-== null a (best draw): map x random Latin words: best setting sigma 20 step -quarter origin g dir cw writes 3 labels; settings writing 2+: 94, 3+: 8, 4+: 0
+== null a (best draw): map x random Latin words: best setting sigma 6 step +1 origin b dir cw writes 2 labels; settings writing 2+: 10, 3+: 0, 4+: 0
+  group 2:
+    ytedar (fRos.13) <- lxv: [y sets the turn] t<-row 4° place 11=l; e<-row 35° place 16=s; dar<-ring 4 166° place 1=u
   group 5:
-    ypal (fRos.76) <- quo: [y sets the turn] p<-row 175° place 9=c; a<-ring 1 159° place 6=u; l<-row 314° place 2=o
-  group 7:
-    osal (fRos.41) <- quo: [o sets the turn] s<-ring 4 282° place 9=c; a<-ring 1 159° place 6=u; l<-row 314° place 2=o
-  group 8:
-    ofary (fRos.88) <- qui: [o sets the turn] f<-row 350° place 9=c; ar<-ring 4 90° place 6=u; y<-row 30° place 15=i
+    ytedar (fRos.73) <- lxv: [y sets the turn] t<-row 4° place 11=l; e<-row 35° place 16=s; dar<-ring 4 166° place 1=u
 
-== null b (best draw): other pages' labels x candidates: best setting sigma 0 step +1 origin h dir cw writes 2 labels; settings writing 2+: 15, 3+: 0, 4+: 0
-  group 5:
-    okear (f68r1.16) <- via: [o sets the turn] k<-row 341° place 7=u; e<-row 35° place 16=i; ar<-ring 4 90° place 8=a
-    okear (f68r1.16) <- via: [o sets the turn] k<-row 341° place 7=u; e<-row 35° place 16=i; ar<-ring 4 90° place 8=a
+== null b (best draw): other pages' labels x candidates: best setting sigma 40 step -quarter origin f dir cw writes 2 labels; settings writing 2+: 1, 3+: 0, 4+: 0
+  group 3:
+    otolsar (f99v.19) <- porta: [o sets the turn] t<-row 4° place 11=f; o<-row 309° place 1=o; l<-row 314° place 2=r; s<-ring 3 92° place 4=t; ar<-ring 4 90° place 6=a
+  group 4:
+    otolsar (f99v.19) <- porta: [o sets the turn] t<-row 4° place 11=f; o<-row 309° place 1=o; l<-row 314° place 2=r; s<-ring 3 92° place 4=t; ar<-ring 4 90° place 6=a
 
 ==============================================================================================================
 CONTROL TABLE (rosette_known_text): candidates as median [min max] over their texts; manuscript rows as measured
@@ -1013,7 +1019,7 @@ CONTROL TABLE (rosette_known_text): candidates as median [min max] over their te
   fRos same                        1                     61.000                     62.000                     68.000                     -7.000                     16.000                     61.000                     68.000
   fRos first                       1                     48.000                     56.000                     59.000                    -11.000                     10.000                     48.000                     59.000
   tolerance 0, every element machine (post hoc)     2     16.000 [15.000 17.000]     17.500 [17.000 18.000]     18.000 [16.000 20.000]     -3.000 [-5.000 -1.000]        5.000 [4.000 6.000]     16.000 [15.000 17.000]     19.000 [18.000 20.000]
-  tolerance 0, the row element where the row has the sign machine (post hoc)     2        2.500 [2.000 3.000]        4.500 [3.000 6.000]        2.500 [2.000 3.000]     -2.000 [-3.000 -1.000]        1.000 [1.000 1.000]        2.500 [2.000 3.000]        4.500 [3.000 6.000]
+  tolerance 0, the row element where the row has the sign machine (post hoc)     2        2.500 [2.000 3.000]        4.000 [2.000 6.000]        2.500 [2.000 3.000]     -1.500 [-3.000 0.0000]        1.000 [1.000 1.000]        2.500 [2.000 3.000]        4.000 [2.000 6.000]
 
 CHECKS (fixed in the registration)
 
@@ -1021,4 +1027,4 @@ VERDICT (rule: excess > 0 per unit)
   fRos same            value -7  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
   fRos first           value -11  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
   VERDICT: weak
-  rule sha256 4ed736511e6559321c6db211902912a75667b9e6cbfa27204767a777bbe0572b, registered 2026-10-26T19:25:55Z; 6 rows, 749 s
+  rule sha256 7b561025226bc8d11653545f556f85ef93f1aa3dfc13a3b481e2a6c3af53e120, registered 2026-10-26T19:42:49Z; 6 rows, 727 s
