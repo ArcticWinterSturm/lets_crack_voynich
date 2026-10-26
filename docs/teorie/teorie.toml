@@ -5,6 +5,102 @@
 # --- otevřené: nezkoušeno, zkoušeno blbě, běží ---
 
 [[teorie]]
+id = "postup_kolo_2026_10_26"
+text = "Postup šifrování podle RemoteFoxe 26. 10. (`remotefox/remotefox_teorie.md`, oddíl „Postup psaní“): kolo f57v rozřezané na otočné disky; latinské písmeno leží na řadě sedmnácti (vstup, nikdy výstup); vnitřní disk se nastaví zobáčkem na znak řady podle znaků před řádky (f66r), na každé stránce jinak; k písmenu protiznak na druhé abecedě a opis celé položky, půlky (nit, pravítko) nebo jednoho znaku z prstence 1 nebo 3, který volí pravidlo (graf postav, nápisy středu); kusy ze sousedních míst dělají šev; jednou za čas pootočení o znak nebo čtvrtinu, během řádku nejvýš o čtvrt kruhu; popisek je samostatný řádek; chyby jen místní."
+kdo = "oba"
+stav = "nezkouseno"
+verdikt = "otevřené: žádné měření k 26. 10. tomuhle postupu neříká ‚ne‘; všechna dosavadní ‚ne‘ zkoušela jiný tvar, nebo byla k postupu slepá (stránka, oddíl „Co data opravdu vylučují, a co ne“). Předtest 1 zčásti: znak před řádkem kladný u 2. slova nad šev, od 3. slova nerozlišitelné; předtest 2 popisky od čáry začátku nepodporuje, slabé (I210). První test, který postup vidí, je vlna 1."
+fakta = "I210"
+osa = "A, B, C, D, E, F, H, I, J, L"
+remotefox = "26. 10.: postup body 1 až 8 (nástroj z disků, abeceda na řadě, nastavení ze znaků na stránce, protiznak a opis kusu podle pravidla, šev z poloh na kole, občasné pootočení, popisek jako samostatný řádek, chyby jen místní); sázky: dva disky 1+2 a 3+4, abeceda na řadě; „je to celé ve stylu ‚kdybych to dělal já‘“; teorie se neodkládá, dokud neprojde vlnou 1."
+agent = "Hodnoty os v závorkách stránky (8 rozdělení disků, 17 začátků × 2 směry, znak = místo / položka / pořadí, V1 až V3, nit / pravítko / bez čáry, krok po písmenu / slově / řádku / stránce, tolerance ±1 místo, vstupní jednotka písmeno / slabika / slovo); vlna 1 (knoflíky, tři nuly, plant) doplnili agenti 26. 10.; „převod po slovech, ne po písmenech“ z noci 25./26. 10. byl model agenta, ne jeho."
+poznamka = "Stránka chce stav „zkoušeno zčásti“; rejstřík tu hodnotu nemá, `nezkouseno` je nejbližší, která strop stránky nepřekročí. Vyloučená až po všech hodnotách všech os vlnou 1 s prošlou kontrolou, když nic nepřečte nad maximum tří nul. ‚Ne‘ u kterékoli osy jen z testu, který postup vidí: čtení zpět, nula přeházené kolo se svázaným klíčem. Osy: `postup_disky`, `rada_abeceda_zobacek`, `nastav_znakem`, `postup_protiznak`, `postup_vystupni_prstenec`, `postup_kus`, `postup_tvar_cteni`, `postup_krok`, `popisek_jako_radek`, `postup_napisy_stredu`. Starší znění: `stroj_podle_teorie` (13. 10.), `kolo_navod` (6. 10.). Předtesty a vlna 1 v TODO."
+
+[[teorie]]
+id = "postup_disky"
+text = "Kolo je rozřezané na disky, které se točí proti sobě; sázka dva disky, prstence 1+2 a 3+4; obrázek dole na f66r (špalek a dva kruhy) může znamenat tři: disk na špalku a dva otočné."
+kdo = "oba"
+stav = "nezkouseno"
+verdikt = ""
+fakta = "I129, I164"
+osa = "E"
+remotefox = "26. 10.: dva disky 1+2 a 3+4, možná tři podle obrázku na f66r; 14. 10.: řez 2/3 jistý, druhý 1/2 nebo 3/4 (papírový model)."
+agent = "Všech osm souvislých rozdělení prstenců; otočení nezávislé, nebo sčítané, když disky leží na sobě; vlna 1 bere `12|34` a `1|2|34`."
+poznamka = "Osa disků postupu 26. 10. Stará ‚ne‘ I129 a I164 (Rosetta f66r, řez 2/3, klíč písmeno → položka) = zkoušeno jiný tvar: kolo jako tabulka výstupů, bez nastavení ze sloupce a bez kusů. Řezy 23+12 / 23+34: `rosetta_dva_rezy` (tamtéž jiný tvar). Vnitřní disk (prstence 3, 4, střed) jedním kusem: `box.sources.wheel`."
+
+[[teorie]]
+id = "postup_protiznak"
+text = "K písmenu na řadě se najde protiznak na druhé abecedě (stejný znak, naproti, na stejném paprsku) a opíše se, co kolo v tom směru nabízí."
+kdo = "oba"
+stav = "nezkouseno"
+verdikt = ""
+fakta = "I123"
+osa = "A, I"
+remotefox = "26. 10.: protiznak na druhé abecedě, stejný znak, naproti, stejný paprsek; 13. 10.: písmeno → místo řady → položka čtvrtého prstence po natočení."
+agent = "V1 znak řady + položka nad ním (`o` + `daiin` = `odaiin`); V2 totéž písmeno na prstenci 4 a co je nad ním; V3 na co míří zobáček; zobáček možná jako značka „skoč o prstenec výš“; tolerance ±1 místo (5,3°)."
+poznamka = "Osa protiznaku postupu 26. 10. Znění 13. 10.: `stroj_podle_teorie` (I123 nad EVA, hrubá síla s volným klíčem = slepé). Každý znak řady stojí na kole ≥ 5×, homofony: `homofony`. Úhly ze skenu: `box.sources.wheel`."
+
+[[teorie]]
+id = "postup_vystupni_prstenec"
+text = "Z kterého prstence se opisuje, volí pravidlo, nejspíš graf čtyř postav uprostřed („předtím jsem byl v grafu na 2, teď jdu na 4, opíšu ze 4“); volba nikdy není náhodná, čtenář musí jít stejnou cestou."
+kdo = "oba"
+stav = "nezkouseno"
+verdikt = ""
+fakta = "I166"
+osa = "B, D"
+remotefox = "26. 10.: výstupní prstenec volí pravidlo, nejspíš graf postav; volba nikdy není náhodná."
+agent = "Graf jako stav s otáčením disku, nebo bez; přechody grafu; výstup na jiném prstenci než vstup (`l2uo`)."
+poznamka = "Osa výstupu postupu 26. 10. Stará ‚ne‘: graf postav jako jediný stav bez otáčení disku (`wheel_ring_state`, z 0,3 / 0,6 / −3,1) a automat čtvrtin (I166, `automat_ctvrtin`) = zkoušeno jiný tvar (bez otáčení a bez nastavení ze stránky). Výstup od vstupní jednotky v sítu (`vystup_od_vstupu`) = slepé (substituce slepá k pravidlu)."
+
+[[teorie]]
+id = "postup_kus"
+text = "Z výstupního prstence se opíše celá položka prstence 1 nebo 3, půlka položky (rozříznutá nití nebo pravítkem), nebo jeden znak; kusy se berou z míst, která na kole sousedí, a šev uvnitř slova i mezi slovy vzniká mechanicky z poloh."
+kdo = "oba"
+stav = "nezkouseno"
+verdikt = ""
+fakta = "I90, I145, I182, I188, I197, I198, I206, I167, I189"
+osa = "B, F"
+remotefox = "26. 10.: celá položka, půlka, nebo jeden znak; „co to sváže, jsou vztahy na kole; jak postupně opisuješ další písmena, mechanická pozice na kole ti udělá šev“; 20. 10.: šev šifra vytváří."
+agent = "Kde řez půlky leží (jednotka, úhel), první / poslední 1 až 3 jednotky (`first1_last1`), délka kusu, volba položky buňky (`any` / `one`)."
+poznamka = "Osa kusu postupu 26. 10. Stará ‚ne‘ I182, I188, I197, I206 (kusy jednoho slova v pevném geometrickém vztahu, stejném pro všechna slova, bez klíče), I198 (jeden posun řady na stránku), I167 (šev jen z geometrie bez klíče, `fyzicky_sev`), I189 (písmeno → jedna jednotka za řezem) = zkoušeno jiný tvar; v postupu je vztah kusů rozdíl písmen plus krok. Skládání slov z kusů samo = slepé (každý znak je na kole aspoň pětkrát; rozhodne jen čtení zpět). Hodnoty osy: `stavebni_kameny`, `vystup_od_vstupu`, `first1_last1`."
+
+[[teorie]]
+id = "postup_tvar_cteni"
+text = "Půlka položky se odřízne čárou přes kolo: nit od středu ven (jedna strana), pravítko přes střed (obě strany), nebo bez čáry; opisuje se, co na čáře leží."
+kdo = "oba"
+stav = "nezkouseno"
+verdikt = ""
+fakta = ""
+osa = "B"
+remotefox = "26. 10.: „dát si nit do středu kola, nebo pravítko, a opisovat, co je na druhé straně, a půlku z toho slova“; půlka rozříznutá nití nebo pravítkem."
+agent = "Nit θ, pravítko θ / θ+180, bez čáry, rovnocenně; úhly ze skenu, otočení po stupních, ne po položkách (`box.sources.wheel`)."
+poznamka = "Osa tvaru čtení postupu 26. 10. Nikdy nezkoušeno: dosavadní rodiny braly kolo jako tabulku položek, ne úhly. Slepé zařízení: `copy4proj_above` (posuvné okno přes prstenec 3 skládá cokoli)."
+
+[[teorie]]
+id = "postup_krok"
+text = "Jednou za čas se kolo pootočí o znak nebo o čtvrtinu; kdy (po písmenu, slově, řádku, stránce) neřekl; během řádku nejvýš o čtvrt kruhu, jinak by to nešlo číst zpět; další písmeno jde z další polohy, možná z další čtvrtiny řady."
+kdo = "oba"
+stav = "nezkouseno"
+verdikt = ""
+fakta = "I143, I146, I147, I148, I156, I189, I198, I199, I208"
+osa = "D"
+remotefox = "26. 10.: pootočení o znak nebo o čtvrtinu, jednou za čas, během řádku ne víc než o čtvrt kruhu; 6. 10.: „po stránkách nebo něčem takovém“, „otáčeli stránkovým kolem o moc malý počet“."
+agent = "Krok žádný / o místo / o čtvrtinu / běžící klíč; po písmenu / slově / řádku / stránce; pevné k; vynechání podle pravidla (`periodicky_skip`)."
+poznamka = "Osa kroku postupu 26. 10. Hodnoty mají vlastní řádky: `otoceni_po_pismenu`, `otoceni_na_stranku`, `krok_k_po_slove`, `krok_plus1_rada`, `krok_rada_k13`, `prevword`, `prevring`, `indikator_krok`, `periodicky_skip`, `pohyb_se_uci`. Stará ‚ne‘ I146 (krok +1 po řadě), I147 (krok k po slově), I198 (jeden posun na stránku), I189 (otočení po písmenu s výstupem jedné jednotky) = zkoušeno jiný tvar (pevný vztah bez klíče, nebo jiný výstup); I143, I148 (hrubá síla s volným klíčem, I199) a vazba slov přes knihu (F1, F16, I171; I208: F1 vrátí z pravdy ~0,5 %) = slepé. Kdy se točí, rozhodne jen čtení zpět."
+
+[[teorie]]
+id = "postup_napisy_stredu"
+text = "Osm nápisů ve středu kola jsou buď podmínky, kdy se po šipce grafu postav jde („sudé, liché, tvrdé“), nebo jména tahů („naproti, směrem, čtvrtý“)."
+kdo = "oba"
+stav = "nezkouseno"
+verdikt = ""
+fakta = "I166"
+osa = "D, F"
+remotefox = "26. 10.: nápisy jsou podmínky („sudé, liché, tvrdé“), nebo jména tahů („naproti, směrem, čtvrtý“); 6. 10.: střed = transpozice ve slově, nápisy jako řetězce."
+agent = "Přiřazení nápisů šipkám grafu; do druhé vlny, ne do vlny 1 (8 šipek × přiřazení sedne nad 300 tokeny f66r na cokoli)."
+poznamka = "Osa nápisů postupu 26. 10.; bez čtení nejde rozhodnout. Staré ‚ne‘ I166 (`automat_ctvrtin`: nápisy jako podmínky Mealy nad čtvrtinami, bez otáčení disku) = zkoušeno jiný tvar. Střed jako transpozice: `kolo_navod`."
+
+[[teorie]]
 id = "kolo_navod"
 text = "Kolo je návod, ne generátor kusů textu: abeceda nastavení (znaky, které se nastavují), malá sada pravidel přepisu (dvojice značek, osm nápisů středu jako řetězce), střed = transpozice ve slově; slovo vzniká několika tahy na kole (celá položka, část, znak, rám z dvojice značek, počet `e`, co stojí pod čím po otočení)."
 kdo = "oba"
@@ -12,7 +108,7 @@ stav = "bezi"
 verdikt = "skládání slov z kusů podle geometrie kola ne (I182, I188; sdílené pravidlo nad atlasem pro celou položku, část, znak a střed ne, I197); jeden posun řady na stránku ne (I198); stránka nastavuje jádro (vysoký znak a počet `e`) s pamětí na sousední stránku, nastavení proti zvyku písaře nerozlišeno (I201, I202); slovo rukopisu je typ hláskovaný skoro beze zbytku poziční gramatikou (I204); kódový plant z rámů kola hotovo: ✖, kódová slova z rámů kola dají totéž co náhodná poziční gramatika, geometrie kola nic nenese nad poziční gramatiku = čtvrté ‚ne‘ pro kolo jako materiál (I206; po I182, I188, I197); zákon zkratky jako latina i generátory bez obsahu: vylučuje jen kód s pevným tvarem slova, pro jazyk nesvědčí; s jazykem sdílí rukopis tvar rozdělení délek (I207)"
 fakta = "I44, I90, I182, I188, I192, I193, I197, I198, I201, I202, I204, I206, I207"
 osa = "B, C, D, F, G"
-poznamka = "RemoteFox 6. 10. (`remotefox/remotefox_analyza_kola.md` ř. 249, 1713–1717, 1745, 1885–1913) a 26. 10. („říkám to 3 týdny“): kolo = abeceda nastavení, střed = transpozice ve slově (úprava slova, ne pořadí slov), malá sada pravidel přepisu, asi 5 kroků na slovo; rámy z řady ř. 305–345. Tahy a atlas doplnil agent: osa, ne pevná volba. Atlas nemá rám z dvojice značek s jádrem odjinud, počet `e` jako parametr s místem, „pod čím po otočení“ (dva disky) ani směr zobáčků; tyhle tahy jsou otevřené. Do 26. 10. z toho nevznikla žádná rodina, všechny rodiny braly kolo jako generátor kusů. Kódový plant profil rukou netrefil (I206); otevřené zůstává kolo jako abeceda nastavení a pravidla přepisu, ne jako materiál kódových slov."
+poznamka = "RemoteFox 6. 10. (`remotefox/remotefox_analyza_kola.md` ř. 249, 1713–1717, 1745, 1885–1913) a 26. 10. („říkám to 3 týdny“): kolo = abeceda nastavení, střed = transpozice ve slově (úprava slova, ne pořadí slov), malá sada pravidel přepisu, asi 5 kroků na slovo; rámy z řady ř. 305–345. Tahy a atlas doplnil agent: osa, ne pevná volba. Atlas nemá rám z dvojice značek s jádrem odjinud, počet `e` jako parametr s místem, „pod čím po otočení“ (dva disky) ani směr zobáčků; tyhle tahy jsou otevřené. Do 26. 10. z toho nevznikla žádná rodina, všechny rodiny braly kolo jako generátor kusů. Kódový plant profil rukou netrefil (I206); otevřené zůstává kolo jako abeceda nastavení a pravidla přepisu, ne jako materiál kódových slov. Pro postup 26. 10.: ‚ne‘ I182, I188, I197, I198, I206 = zkoušeno jiný tvar (pevný vztah kusů bez klíče)."
 
 [[teorie]]
 id = "indikator_krok"
@@ -72,7 +168,7 @@ stav = "zkouseno_blbe"
 verdikt = "lavice čtené jako znaky, bez prohození dvou písmen"
 fakta = "I36, I113, I115, I117"
 osa = "H, G"
-poznamka = "Čte rovnou; část pokrývá prevword."
+poznamka = "Čte rovnou; část pokrývá prevword. Pro postup 26. 10.: I36 = slepé (statistika přes knihu, před kanonem)."
 
 [[teorie]]
 id = "pary_znacek_prepis"
@@ -96,33 +192,39 @@ poznamka = "RemoteFox 11. 10. Díra v knize určí stranu páru = zúží klíč
 
 [[teorie]]
 id = "rada_abeceda_zobacek"
-text = "Řada je abeceda s otáčením; zobáček `v` prstence 4 jako nastavení; čtení od 4. prstence."
+text = "Latinská písmena leží na řadě sedmnácti (prstenec 2, čtyřikrát dokola, slovo může jít do další čtvrtiny), nebo na prstenci 4 se stejnými znaky; znaky řady jsou vstup, ne výstup (`v`, 169 až 172 jsou místa písmen, která se čtou, ale nikdy neopisují); zobáček `v` je ukazatel nastavení."
 kdo = "oba"
 stav = "zkouseno_blbe"
-verdikt = "čtení nad EVA"
-fakta = "I93, I109"
-osa = "A, L"
-poznamka = "Čtení od 4. prstence a zobáček jako poloha: RemoteFox 11. 10. 7 040 hypotéz, levné."
+verdikt = "čtení nad EVA; pro postup 26. 10. neměřeno"
+fakta = "I93, I109, E19"
+osa = "A, H, L"
+remotefox = "11. 10.: čtení od 4. prstence, zobáček jako poloha; 13. 10.: latinka na řadě; 26. 10.: sázka řada (čtyřikrát dokola, slovo jde možná do další čtvrtiny), jinak prstenec 4; znaky řady jsou vstup, zpět je dostaneš jen při dešifrování, proto je kniha nepíše (E19: 0×)."
+agent = "Abeceda v pořadí, 17 začátků × 2 směry; `f`/`p` jedno místo; i/j, u/v, k/q/c sloučené; přiřazení písmen místům."
+poznamka = "Osa vstupní abecedy postupu 26. 10. (`postup_kolo_2026_10_26`). Čtení od 4. prstence a zobáček jako poloha: RemoteFox 11. 10. 7 040 hypotéz, levné. Stará ‚ne‘: I146 (krok +1 mezi začátky sousedních slov, pevný vztah bez klíče) = zkoušeno jiný tvar; I123 (stroj podle teorie 13. 10., nad EVA, volný klíč) = slepé. Abeceda menší než 19 písmen: `abeceda_na_bunky`."
 
 [[teorie]]
 id = "nastav_znakem"
-text = "Kolo se nastaví podle znaku (před řádkem, ve sloupci f49v nebo f66r) a čte se slovo vedle."
-kdo = "agent"
+text = "Vnitřní disk se pootočí tak, aby zobáček mířil na znak řady; nastavení se čte z toho, co je na stránce napsané: na f66r znaky před řádky (jeden u každého řádku, bloky po dvou až třech řádcích pod slovem sloupce, trojznakové bloky končí `o`), jinde znak před řádkem nebo sloupec f49v; každá stránka má nastavení jiné."
+kdo = "oba"
 stav = "zkouseno_blbe"
-verdikt = "čtení nad EVA"
-fakta = "I100"
-osa = "D, E"
-poznamka = "825 teorií, levné."
+verdikt = "I100: tvar „nastav kolo a čti slovo vedle znaku“ nad EVA nic (825 teorií), jiný tvar a čtení před kanonem. Předtest 1 (I210), zčásti: znak před řádkem je kladný u 2. slova nad šev (+5,1 sd, přední rám +3,5 sd; nula ruka × třída prvního slova drží cestu švu), od 3. slova nerozlišitelné (+1,2 sd, pod rozlišením pro nastavení tvaru „znak táhne rám 5 % slov“); f66r a f49v samy pod rozlišením. Klíč ze sloupce ukáže jen vlna 1."
+fakta = "I100, I210, A23, I72, I99, I159"
+osa = "A, E"
+remotefox = "6. 10.: znak navíc na začátku řádku = nastavení; 23. 10.: sloupec f49v může být napsané nastavení; 26. 10.: nastavení ze znaků před řádky na f66r (bloky po dvou až třech řádcích pod slovem sloupce, trojznakové bloky končí `o`), jiné na každé stránce."
+agent = "Znak = místo řady / položka prstence 4 / pořadí v řadě; nastavení na řádek, nebo dvojice na blok; `o` jako první místo = nula; vlna 1 čte klíč ze sloupce jedním globálním pravidlem (3 hodnoty); „čte se slovo vedle“ (I100) bylo agentovo."
+poznamka = "Osa nastavení postupu 26. 10. Profil I210 (k = 2 +3,5 sd, k = 3 +1,2, k ≥ 4 −0,3) je cíl pro vlnu 1: stroj se znakem jako nastavením ho musí zopakovat; plochý kladný profil po celém řádku = znak není jeho nastavení, nebo krok řídí text. Stará ‚ne‘ I36 (tabulka otáčená švem), I42 (vrstvy teorie jako tabulka), I57, I59 (první znak řádku a začátky slov), I72 (147 měr bez klíče na f66r a f49v), A24 = statistika přes knihu nebo bez klíče, k nastavení po stránkách slepé; I100 = zkoušeno jiný tvar. I99, I159, I165 nic nevylučují. Indikátor + krok: `indikator_krok`; značka: `znacka_nastaveni`. f66r měřit z `papir_prepis.txt` (`box.sources.f66r.blocks(by=\"paper\")`), f49v jako druhé svědectví."
 
 [[teorie]]
 id = "popisek_jako_radek"
 text = "Popisek stojí samostatně a jeho začátek (skoro vždy `ok-`) říká, jak se z kola opisuje. Dva tvary: (a) první písmeno popisku je nastavení kola (nebo jeho část) jako znak před řádkem, zbytek se čte z té polohy; (b) `o` + další znak je artefakt opisu: opis začíná vždy na čáře začátku (308°, místo 0 řady = `o`) a skočí na blízké místo řady (`ol od or ok ot` = `o` + místa 1, 2, 3, 6, 10; `ov`/`ox` kniha nepíše)."
-kdo = "RemoteFox"
+kdo = "oba"
 stav = "nezkouseno"
-verdikt = ""
-fakta = "D9, I3, D16, D17, I34, A23"
+verdikt = "Předtest 2 (I210), tvar (b): nepodporuje, slabé; za `o` pokračují popisky jako slova v `o` uprostřed řádku (podíl `l d r k t` 0,765 proti 0,767; nula slov v `o` stejné délky z téže stránky 0,838 leží nad obojím), bez zasazené kontroly. Test postup nevidí (není čtení zpět), osa popisků zůstává otevřená; tvar (a) nezkoušen."
+fakta = "D9, I3, D16, D17, I34, A23, I210"
 osa = "D, E"
-poznamka = "RemoteFox 26. 10.: „první písmeno popisku diktuje nastavení kola, nebo část nastavení; popisek stojí standalone … u popisku musíš nastavit podle prvního písmena, jako kdyby to byl samostatný řádek; tohle nám může zjednodušit dešifrování.“ Pak: „možná první písmeno není nastavení; možná je to artefakt toho, jak opisuješ z kola; správné je ptát se, co by vyrobilo pokaždé ok-“. Test tvaru (b): druhá jednotka popisků proti druhé jednotce slov uprostřed řádku a první jednotce začátků řádků, po rukách; předpověď: popisky preferují místa 6 a 10 (`k`, `t`) a 1 až 3; nula = tokeny popisků rozdané mezi slova stejné délky téže stránky. Agent (Fable): popisky začínají skoro všechny `o` (D9, I3) = pod pravidlem znak = místo řady nulová poloha; pauzální konec bez švu (D16, D17); obliba stránky v popiscích 3× slabší (0,13 proti 0,34); proti slabě I34. Test: tabulka první → druhá jednotka popisku vedle tabulky A23 (znak před řádkem → první znak slova), nula = druhá jednotka slov uprostřed řádku téže ruky; pak popisky (1 199) jako druhé svědectví vlny 1 bez volných knoflíků."
+remotefox = "26. 10.: popisek je samostatný řádek; buď se nastaví podle svého prvního písmene jako samostatný řádek, nebo se prostě opisuje od čáry začátku, a proto skoro vždy začíná `o`; správná otázka je, co by vyrobilo pokaždé `ok-`."
+agent = "Fable: `o` = nulová poloha pod pravidlem znak = místo řady; test tvaru (b) druhou jednotkou proti textu a začátkům řádků s nulou stránky; popisky (1 199) jako druhé svědectví vlny 1 s nastavením z prvního písmene, bez volných knoflíků."
+poznamka = "Osa popisků postupu 26. 10. (oba tvary). Slepé: popisky jako důkaz nastavení (I28, I29, `popisky_klic`, I161 / `popisky_stav`): totéž slovo stojí u dvou různých věcí i na jedné stránce, sdílená popisková slova jsou běžná slova textu a sdílí se jich méně než náhodou. Meze I210: popisky bez plantu, srovnání se začátky řádků jablka s hruškami; ruka 2 má po `o` víc `k` (41 % proti 21 %), jen popisně. RemoteFox 26. 10.: „první písmeno popisku diktuje nastavení kola, nebo část nastavení; popisek stojí standalone … u popisku musíš nastavit podle prvního písmena, jako kdyby to byl samostatný řádek; tohle nám může zjednodušit dešifrování.“ Pak: „možná první písmeno není nastavení; možná je to artefakt toho, jak opisuješ z kola; správné je ptát se, co by vyrobilo pokaždé ok-“. Test tvaru (b): druhá jednotka popisků proti druhé jednotce slov uprostřed řádku a první jednotce začátků řádků, po rukách; předpověď: popisky preferují místa 6 a 10 (`k`, `t`) a 1 až 3; nula = tokeny popisků rozdané mezi slova stejné délky téže stránky. Agent (Fable): popisky začínají skoro všechny `o` (D9, I3) = pod pravidlem znak = místo řady nulová poloha; pauzální konec bez švu (D16, D17); obliba stránky v popiscích 3× slabší (0,13 proti 0,34); proti slabě I34. Test: tabulka první → druhá jednotka popisku vedle tabulky A23 (znak před řádkem → první znak slova), nula = druhá jednotka slov uprostřed řádku téže ruky; pak popisky (1 199) jako druhé svědectví vlny 1 bez volných knoflíků."
 
 [[teorie]]
 id = "jadro_slabika"
@@ -394,7 +496,7 @@ stav = "zkouseno"
 verdikt = "ne: rukopis se rozloží na kusy (ruka 2 `y`, `ol`, `qok`, `dy`, `eedy`), ale souvislá chůze po kole z −0,6 až +0,7 proti přeházeným kolům, celá slova kola pod slovy textu (z −4,1 až −6,4), pořadí řady se z přechodů nevrátí; kontroly prošly; krok 4 (rám nebo obsah) zčásti: začátek nese šev u 25 až 50 % slov, není nezávislý na zbytku slova, konec zčásti z jádra, úplné přemapování po slovech vyloučeno, pravidlo proti přenosu nerozhodnuto (I190); slovník jader po odečtení pravidel okrajů 1 646 až 2 217 typů na 10 000, latina slovo za slovo ne, slabiky ne, slabé (I196)"
 fakta = "I182, I188, I190, I196"
 osa = "A, B"
-poznamka = "RemoteFox 24. 10.: z jakých kusů se šifrový text skládá, sedí na kole a jaké kolo by je skládalo? MDL řez a nuly doplnil agent. Jen stroje se souvislým úsekem, celou položkou nebo chůzí po řadě, ne Albertiho krok po písmenu; prstence 1, 3, 4 seriací ne."
+poznamka = "RemoteFox 24. 10.: z jakých kusů se šifrový text skládá, sedí na kole a jaké kolo by je skládalo? MDL řez a nuly doplnil agent. Jen stroje se souvislým úsekem, celou položkou nebo chůzí po řadě, ne Albertiho krok po písmenu; prstence 1, 3, 4 seriací ne. Pro postup 26. 10.: zkoušeno jiný tvar (souvislý úsek, celá položka, chůze po řadě, bez klíče); skládání z kusů samo slepé."
 
 [[teorie]]
 id = "napis_f66r_substituce"
@@ -404,7 +506,7 @@ stav = "zkouseno"
 verdikt = "ne / slepé: v kanonu 4 005 ze 4 005 dílů, 5 900 544 konfigurací, s lokální chybou písaře nic; 9 252 zásahů jen na `copy4proj_above` řezu 34 a všechny na uklouznutém otočení; klíče 104 zásahů čtou pět stránek jako kaši a rodina zasazenou latinu zpět nepřečte; 980 dílů bez kontroly jen slabé; ve čtení před kanonem 0 z 5 879 328 (slabé)"
 fakta = "I150, I155, I164"
 osa = "F, I"
-poznamka = "Latinské čtení nápisu a prstence 1 a 3 jako přepisovací pravidla jsou jeho hypotézy; přesný CSP a tabulku 12 dvojic doplnil kód. Uklouznutý stav není písařská chyba (RemoteFox 22. 10.: chyby jen lokální). Rosetta = rovnou klíč; jiné tvary nápisu (dva řezy, bez samohlásek) jsou samostatné teorie."
+poznamka = "Latinské čtení nápisu a prstence 1 a 3 jako přepisovací pravidla jsou jeho hypotézy; přesný CSP a tabulku 12 dvojic doplnil kód. Uklouznutý stav není písařská chyba (RemoteFox 22. 10.: chyby jen lokální). Rosetta = rovnou klíč; jiné tvary nápisu (dva řezy, bez samohlásek) jsou samostatné teorie. Pro postup 26. 10.: zkoušeno jiný tvar (kolo jako tabulka výstupů, klíč písmeno → položka, bez nastavení ze sloupce)."
 
 [[teorie]]
 id = "fyzicky_sev"
@@ -414,7 +516,7 @@ stav = "zkouseno"
 verdikt = "ne: žádné ze 102 pravidel (paprsek, čtvrtina, sousední položka; prstenec × vstup) nad rozdanými prstenci ani zamíchanými koly, kniha 0, pět stránek 1 + 1 jako náhoda; pravidlo čtvrtiny jen slabé (kontrola ho nenašla); úzké pravidlo „místo poslední jednotky“ v kanonu nic"
 fakta = "I75, I81, I154, I167"
 osa = "A, D"
-poznamka = "RemoteFox 22. 10.: „šev bude určitě nějaká fyzická vlastnost toho, jak se to používá“. I75/I81 (EVA, před kanonem) zkoušeno blbě; seam_ring_place.py (úzké pravidlo) a seam_physics.py (102 pravidel) v kanonu, obojí bez klíče. Šev s klíčem nese hrubá síla a síto (M1). Osa gramatiky síta: značka word_first, mode state."
+poznamka = "RemoteFox 22. 10.: „šev bude určitě nějaká fyzická vlastnost toho, jak se to používá“. I75/I81 (EVA, před kanonem) zkoušeno blbě; seam_ring_place.py (úzké pravidlo) a seam_physics.py (102 pravidel) v kanonu, obojí bez klíče. Šev s klíčem nese hrubá síla a síto (M1). Osa gramatiky síta: značka word_first, mode state. Pro postup 26. 10.: zkoušeno jiný tvar (šev z geometrie bez klíče; v postupu dělá šev poloha s klíčem)."
 
 [[teorie]]
 id = "znacka_nastaveni"
@@ -434,7 +536,7 @@ stav = "zkouseno"
 verdikt = "na pěti stránkách ne nebo nerozlišitelné: f/p (81 výskytů) a podmínky Mealy nerozlišitelné, HMM 4 čtvrtin pravé kolo 7. až 11. z 20 (se čteními RemoteFoxe na f66r 18., 7., 7., na f49v 5., 9., 3.), Mealy p 0,092 / 0,089, přítok do čtvrtiny 1 kontrolou neprošel; vysoký znak nese buňku (z +12,5 / +13,0)"
 fakta = "I166, I174"
 osa = "A, D, I"
-poznamka = "RemoteFox 22. 10. (jen pět stránek). Test vidí čtvrtinu jen přes to, co kolo píše; čtvrtina, která volí jen vstup, je mu neviditelná, proto zůstává osou síta."
+poznamka = "RemoteFox 22. 10. (jen pět stránek). Test vidí čtvrtinu jen přes to, co kolo píše; čtvrtina, která volí jen vstup, je mu neviditelná, proto zůstává osou síta. Pro postup 26. 10.: zkoušeno jiný tvar (bez otáčení disku a bez nastavení ze stránky)."
 
 [[teorie]]
 id = "vazba_slovo_slovo"
@@ -454,7 +556,7 @@ stav = "zkouseno"
 verdikt = "solver M3a (jeden krok po znaku) slabé: ruka 3 nad nulami ve 3 ze 6 podob s mezerou 0,007 až 0,020 bitu, ruce 1 a 2 nic; nahoře posun 6 = dvojice `o`→`k`; tabulka po znaku (M3b) kontrolou neprošla; generátory po písmenu (I189): bez rámu ne, jádro s řezem `lamac_ramstav` ne pro tenhle řez, `oneafter` slabé, počítadlo (šibenice podle písmene, běh `e` podle otočení) ne pro abecedu jader šibenice × `e` (9 až 25 typů jader na 1 000 proti 58,5 až 86,0); rám ze švu nebo z místa bloky drží"
 fakta = "I128, I129, I156, I157, I188, I189"
 osa = "D"
-poznamka = "I188: inventář jednotek kola pokrývá text, programy s pevným výstupem a otočením na stránku/slovo jen 0,11 až 0,18; jediný tvar, při kterém kolo text píše, je po jednotkách = tahle rodina; v hrubé síle nikdy neběžela, priorita nahoru. Po I189: generátory po písmenu tvar slova rukopisu nedají; zbývají homofony a jiné jazyky."
+poznamka = "I188: inventář jednotek kola pokrývá text, programy s pevným výstupem a otočením na stránku/slovo jen 0,11 až 0,18; jediný tvar, při kterém kolo text píše, je po jednotkách = tahle rodina; v hrubé síle nikdy neběžela, priorita nahoru. Po I189: generátory po písmenu tvar slova rukopisu nedají; zbývají homofony a jiné jazyky. Pro postup 26. 10.: I189 zkoušeno jiný tvar (výstup jedna jednotka, ne kus); kus na písmeno s otáčením data nevylučují."
 
 [[teorie]]
 id = "pohyb_se_uci"
@@ -484,7 +586,7 @@ stav = "zkouseno"
 verdikt = "ne: rukopis nejblíž stroji bez stavu (6,1 proti 12,3 až 34,5); stav po stránce a volba po výskytu vyvráceny; stav nulovaný na začátku řádku popisky vyvrátit nemohou"
 fakta = "I28, I29, I161"
 osa = "E, H"
-poznamka = "RemoteFox 22. 10. Stroje (bez stavu, stránka, oddíl, výskyt) a jejich nastavení doplnil kód."
+poznamka = "RemoteFox 22. 10. Stroje (bez stavu, stránka, oddíl, výskyt) a jejich nastavení doplnil kód. Pro postup 26. 10.: slepé (popisky o nastavení nic neříkají)."
 
 [[teorie]]
 id = "otoceni_na_stranku"
@@ -514,7 +616,7 @@ stav = "zkouseno"
 verdikt = "ne; stopa v ruce 2 (náskok 0,003 až 0,010 bitu na slovo) se s hlavou ze švu nezopakovala"
 fakta = "I147"
 osa = "D, G"
-poznamka = "Constraint solver je jeho nápad (21. 10.), krok k po slově předepsalo zadání, ne RemoteFox; kontrola projde při F 0,5, při F 0,3 ne."
+poznamka = "Constraint solver je jeho nápad (21. 10.), krok k po slově předepsalo zadání, ne RemoteFox; kontrola projde při F 0,5, při F 0,3 ne. Pro postup 26. 10.: zkoušeno jiný tvar (pevné k bez nastavení ze stránky)."
 
 [[teorie]]
 id = "ram_stav_cap1"
@@ -524,7 +626,7 @@ stav = "zkouseno"
 verdikt = "ne v 9 jazycích; klíč otočený po třídě předního rámu (shift) ne do 60 % slov výplně, nad tím slepé (I191)"
 fakta = "I149, I191"
 osa = "G, H"
-poznamka = "Rámy kolem jednoho jádra (`o…od`, `l…ol`) jsou hypotéza z analýzy kola; rodinu navrhl agent, RemoteFox schválil („pusť ten svůj nápad“)."
+poznamka = "Rámy kolem jednoho jádra (`o…od`, `l…ol`) jsou hypotéza z analýzy kola; rodinu navrhl agent, RemoteFox schválil („pusť ten svůj nápad“). Pro postup 26. 10.: zkoušeno jiný tvar (jádro pevnou záměnou)."
 
 [[teorie]]
 id = "krok_plus1_rada"
@@ -534,7 +636,7 @@ stav = "zkouseno"
 verdikt = "ne"
 fakta = "I146"
 osa = "D"
-poznamka = "Skrytá poloha k = 13 nerozhodnuto (řádek krok_rada_k13)."
+poznamka = "Skrytá poloha k = 13 nerozhodnuto (řádek krok_rada_k13). Pro postup 26. 10.: zkoušeno jiný tvar (pevný vztah začátků bez klíče)."
 
 [[teorie]]
 id = "sev_tabulka_prechodu"
@@ -574,7 +676,7 @@ stav = "zkouseno"
 verdikt = "ne: 0 zásahů, řez 2/3, klíč písmeno → položka"
 fakta = "I129"
 osa = "D, E"
-poznamka = "Podmíněno tím, že `u en mue clef` je otevřený text nápisu."
+poznamka = "Podmíněno tím, že `u en mue clef` je otevřený text nápisu. Pro postup 26. 10.: zkoušeno jiný tvar (kolo jako tabulka výstupů, klíč písmeno → položka, bez nastavení ze sloupce)."
 
 [[teorie]]
 id = "hole_c_lavice"

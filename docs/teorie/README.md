@@ -13,6 +13,8 @@
 | `verdikt` | slovem a s čísly, prázdné, dokud není |
 | `fakta` | kódy řádků [FAKTA](../FAKTA.md), oddělené čárkou |
 | `osa` | osy gramatiky strojů, kterých se teorie týká: A vstup stavu, B výstup, C jednotka otevřeného textu, D kdy se kolo točí, E počet nezávislých nastavení, F přepis po výstupu, G rám a jádro, H klíč, I čtení kola, J písař (cizí kusy, chyby), K jazyk, L směr obcházení a start |
+| `remotefox` | volitelné: co k teorii řekl RemoteFox, s datem |
+| `agent` | volitelné: co doplnil agent, vynutil kód nebo předepsal controller; osa hledání, ne pevná volba |
 | `poznamka` | odkud teorie je (s datem), co ji drží zpátky, jestli rovnou čte nebo zúží prostor hrubé síly |
 
 Pořadí v souboru: nahoře otevřené (co rovnou čte nebo zúží prostor první), pak zkoušené, nakonec parametry čtení. Po každém zápisu výsledku se řádek aktualizuje.

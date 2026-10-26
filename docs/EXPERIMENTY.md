@@ -746,6 +746,16 @@ I202 měřila paměť na sousední stránku v dnešní foliaci; listy byly voln�
 **Meze:** složení dvojlistů z ZL, ze skenů neověřené.
 
 **Soubory:** `scripts/bifolio_page_memory.py`, `data/bifolio_page_memory_run.txt`.
+
+### Znak před řádkem jako nastavení a popisky od čáry začátku (I210)
+
+Předtesty 1 a 2 vlny 1 z [RemoteFoxovy teorie](remotefox/remotefox_teorie.md#jak-se-to-ma-vyzkouset). (1) Nese znak navíc před řádkem (A23, 508 řádků ve 174 odstavcích, glyfy oddělené pravidlem `corpus`) informaci o slovech řádku od druhého dál, když první slovo známe? I(znak; rys slova k) pro první jednotku, přední rám, zadní rám a jádro, S přes slova 2..n, S3 přes 3..n; nuly znaky permutované mezi řádky téže stránky, téže ruky a téže ruky × třídy prvního slova (první a poslední jednotka), 1 000 permutací; kontrola zasazené nastavení „znak táhne přední rám / jádro slov 2..n“ síly 0,05 až 0,20. (2) Pokračují popisky za `o` místy řady 1 až 3, 6 a 10 (`l d r k t`) víc než text? Nula: slova v `o` stejné délky z téže stránky. Text přes `box.sources` (čtení RemoteFoxe na f49v a f66r, jinde ZL).
+
+**Výsledek: zčásti.** Znak je kladný u 2. slova nad šev (S +0,095 bitu, +5,1 sd proti nule stránky, +3,9 sd proti ruce × třídě prvního slova, která drží cestu švu; přední rám 2. slova +3,5 sd), od 3. slova nerozlišitelný (S3 +1,2 sd, k ≥ 4 −0,3 sd); kontrola síly 0,10 prošla (S +6,6 / +6,8, S3 +5,0 / +4,8), S3 rukopisu leží pod plantem síly 0,05, tedy pod rozlišením pro nastavení tvaru „znak táhne rám 5 % slov“, ne „ne“. Profil k = 2 +3,5, k = 3 +1,2, k ≥ 4 −0,3 je cíl pro vlnu 1: stroj se znakem jako nastavením ho musí zopakovat. f66r (32 řádků, plant 0,20 nenalezen) a f49v (26 řádků) samy pod rozlišením. Popisky: nepodporuje, slabé; podíl `l d r k t` za `o` popisky 0,765, slova v `o` uprostřed řádku 0,767, nula 0,838 ± 0,014 (leží nad obojím).
+
+**Meze:** znaky A23 jsou glyfy oddělené pravidlem `corpus`, ne vizuální sloupec; podmíněná míra I(znak; X | C) nahrazená nulou ruka × třída prvního slova (plug-in nad 43 × 5 řídkými buňkami vyšel 9 sd pod nulou a ztratil i plant 0,20); nula ruka × třída jde napříč stránkami, nula stránky nedrží první slovo; nula stránka × poslední jednotka prvního slova: počítá se. Plant není kalibrovaný na mechanismus. Popisky bez plantu; srovnání se začátky řádků (0,327) je jiná veličina; ruka 2 má po `o` víc `k` (41 % proti 21 %), jen popisně. Oponentura Fable: kladné u 2. slova není šev (nula drží první i poslední jednotku prvního slova), popisky „nepodporuje, slabé“.
+
+**Soubory:** `scripts/column_char_line_info.py`, `tests/test_column_char_line_info.py`, `data/column_char_line_info_run.txt`, FAKTA I210.
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
 **Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11
