@@ -145,6 +145,15 @@ Stav: výklad „přechod“ ztratil jedinou oporu, „událost“ nic nenašla,
 
 Rezervy RemoteFoxe, doslova: „obojí je možné čtení, nejsem si tím jistý, je to zase intuice; možná je to příznak něčeho“; „ta lavice tam skoro určitě není jen pro ozdobu, nebo jako zkratka, nebo jako čitelnost.“
 
+### Místo 16 řady: `e`, nebo znak lavice? (26. 10. večer)
+
+RemoteFox: „`e` na kole není, aspoň ne úplně čisté `e`; co jsem normalizoval jako `e`, je znak `c`, který je jinak v knize párkrát a vždycky jako ujeté `e`.“ ZL má na místě 16 řady `I` (1. čtvrtina) a `c` (2. až 4.), na prstenci 4 `c`; `I` podle něj „na 100 % neexistuje, je to opatrnost přepisovatele“. Výřezy ze skenu (prstenec 2 na 34°, 126°, 210°, 293°; prstenec 4 na 8°) vedle `ee` ve slovech kola (`okeeod`, `okees`, `sheky`):
+
+- na místě 16 je pokaždé týž znak: `c`-háček, jehož horní tah pokračuje doprava jako dlouhá vodorovná příčka, bez druhého háčku;
+- `e` uvnitř slov kola jsou holé háčky bez příčky, u `sh` spojené nahoře.
+
+Dvě čtení, obě zapsaná, k rozhodnutí jeho okem: **(Fable)** místo 16 není `e`, je to znak lavice, `c` s příčkou, kterou kniha nikdy nenechá volnou: zavře ji druhým háčkem (`ch`, 29 % slov), nasadí chochol (`sh`, 12 %), nebo vepíše vysoký znak (`cth`, `ckh`, 6 %); holé `c` v knize (41×) jsou ujeté tahy; `e` ve slovech je jiný znak, který na řadě jako samostatné místo není. Vysvětlilo by to naráz, proč „kolo nemá `ch`“ (má ho jako jeden znak na čtyřech místech řady) a proč `ch` u znaku drží stránku nejsilněji (T1, I219). **(RemoteFox)** tvar `c` je šipka doleva, jako `v` (spíš `^`) je šipka nahoru, tedy ukazatel; proti tomu: ukazatel kniha nepíše (`v` 0×), potomky místa 16 píše v polovině slov. Je-li to znak lavice, je to oprava kanonu (`remotefox_abeceda`, `f57v_reading`), a ta je jeho.
+
 ## Co se nedá rozhodnout
 
 - **Nastavení, nebo jiný postup po sekcích:** bez klíče nerozlišitelné; rozhodne až stroj, který přečte f66r, na stránce druhé ruky.
