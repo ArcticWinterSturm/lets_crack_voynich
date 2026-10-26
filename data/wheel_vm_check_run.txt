@@ -1,0 +1,7 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+native build: x86_64_fma; f66r 287 words, 221 types; 10368 machines in 216 batches
+score (log2 likelihood ratio): 10368 of 10368 machines the same bit for bit
+words explained: 10368 of 10368 machines the same
+reading back (decode): 432 of 432 machines the same word for word
+forward (Latin -> cipher, the manuscript's shape and plain words): 432 of 432 machines the same
+time on this machine: python 221 s, interpreter 147 s (one core each, the interpreter one machine at a time)
