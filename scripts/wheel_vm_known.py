@@ -8,7 +8,10 @@ Text      the Latin of the Cathar ritual of Lyon (box.sources.corpora, occitan_c
           Pater noster of its own); folded into the 17 classes of the row (geo_readback.fold: p = f, q k c = c,
           j y = i, v w = u, x z = s); held out of the Latin model by construction (trained on latin_* texts only).
 Programs  one live program of wheel_vm.HUMAN_AXES of every phase (A no step, B a step, C align), letter unit (his
-          model: a piece a letter; verbose writes a whole cipher word a letter), not 1|2|3|4 (the brief), drawn
+          model: a piece a letter; verbose writes a whole cipher word a letter), not 1|2|3|4 (the brief), not
+          `input ring4` (wheel_vm.dead since 26 Oct: ring 4 has no counter-sign for row places 9 and 16, so `find
+          ring4` cannot write the letter there at any start; this text uses all 17 classes; the input is the ray
+          under the row place, `find` on the row, in every program here), drawn
           with the seed; its settings drawn and printed: the alphabet's start ORIGIN (page), the beak B of every
           line, the marker count of every word (used where the program's marker is the scribe's choice).
 Writing   the manuscript's mode: f66r's lines and word lengths (the plain letters run across the words, a cipher
@@ -83,7 +86,11 @@ RULE = control.Rule(
     power=None,
     show=("true rank", "excess rank", "programs", "ties", "margin", "excess margin", "true on floor 2", "start right", "lines exact", "lines same letters", "letters back", "chance"),
     prediction=(
-        "the controller's brief, from the interpreter's agent: phases B and C find the true program (6/6 of her\n"
+        "26 Oct evening, before this run (input ring4 dead, vm_forward refuses what the reading cannot read): the true\n"
+        "  programs are row programs now; B first by excess as before; C (align) first by excess or a twin one axis away\n"
+        "  within a few bits, the start right, letters back 0.3-0.45 under the scribe against chance ~0.07; A rank by\n"
+        "  excess 1-5, start right; the nulls: the true program not first.\n"
+        "earlier, for the run of 26 Oct afternoon: the controller's brief, from the interpreter's agent: phases B and C find the true program (6/6 of her\n"
         "  probes), phase A perhaps not (1/6); the shuffled wheel and the random words: the true program not first.\n"
         "mine: B and C first with most lines on the same letters and well over half the letters read back; A: a twin\n"
         "  one axis away (place 16, counter) within a few bits, rank 1 to 5.\n"
@@ -97,7 +104,12 @@ RULE = control.Rule(
         "  reading at chance (0.06 letters back); the true program's start right in all three, letters back 0.41 /\n"
         "  0.40 / 0.33 against chance 0.07 / 0.06 / 0.04; nulls: true rank 3-11 (shuffled wheel), 19-24 (random\n"
         "  words) of 30. Hence the units' rule became the rank by excess over the random words (raw rank beside),\n"
-        "  checked on the shuffled wheel too; programs a phase 120 / 80 / 80 to stay near 30 min on two cores."
+        "  checked on the shuffled wheel too; programs a phase 120 / 80 / 80 to stay near 30 min on two cores.\n"
+        "26 Oct evening (this run): the run of the afternoon wrote its plants for A and C with `input ring4`; ring 4 has no\n"
+        "  glyph for row places 9 and 16, and vm_forward wrote such a letter (A at start 15: n b; C at start 5: e n, 20 %\n"
+        "  of C's letters) silently as the piece at the previous letter's ray while the reading back forbids it; C read\n"
+        "  0.44 at its drawn settings and lost its start to 13 (holes d r). Now vm_forward refuses such a letter\n"
+        "  (wheel_vm.Unwritable) and `input ring4` is dead (RemoteFox: the family is out); same seed, so new draws."
     ),
 )
 

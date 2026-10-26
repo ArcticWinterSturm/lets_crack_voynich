@@ -122,6 +122,18 @@ class VmError(ValueError):
     pass
 
 
+class Unwritable(VmError):
+    """
+    The program cannot write the plain text at these settings: a letter or a word end the reading back holds
+    impossible (vm_forward -6 / -7). word: the cipher word; letter: the index of the plain letter (-6), else None.
+    """
+
+    def __init__(self, code: int, word: int, letter: int | None, plain: int | None) -> None:
+        self.code, self.word, self.letter, self.plain = code, word, letter, plain
+        what = f"plain letter {letter} (class {plain})" if letter is not None else "its marker"
+        super().__init__(f"vm_forward: {code}: the program cannot write word {word}, {what}")
+
+
 # ---- the program ----
 
 
@@ -721,6 +733,10 @@ class Machine:
                                 ptr(np.array(lengths, dtype=np.int32)) if lengths is not None else None, n_words, ptr(line_w), len(line_w), ptr(np.array(marks, dtype=np.int32)) if marks is not None else None,
                                 int(per_line), ptr(out), cap, ptr(ends), ptr(taken))
         self.last_native = time.perf_counter() - started
+        if code in (-6, -7):
+            word = int(np.flatnonzero(taken < 0)[0])
+            letter = int(ends[word]) if code == -6 else None
+            raise Unwritable(code, word, letter, plain[letter] if letter is not None else None)
         if code < 0:
             raise VmError(f"vm_forward: {code}")
         words, at = [], 0
@@ -743,6 +759,7 @@ def find4_table(table: geo.WheelTable) -> np.ndarray:
             target = (table.rowmid[0] + (copies[0].middle - table.beak4)) % 360
             out[place] = int(np.argmin(geo.circular(table.rowmid - target)))
     return out
+
 
 
 class KeyArrays:
@@ -901,8 +918,8 @@ def phase_of(step: str) -> str:
 
 def dead(a: dict) -> str | None:
     """Why a combination of the axes cannot be a machine (None: it can)."""
-    if a["input"] == "ring4" and a["quarters"] != "none":
-        return "ring 4 holds each glyph once: no quarter to move through"
+    if a["input"] == "ring4":
+        return "find on ring 4: ring 4 has no counter-sign for row places 9 and 16 (no ring has all 17), the letter there cannot be written (RemoteFox 26 Oct: the family is out)"
     if a["quarters"] != "none" and a["output"] == "graph":
         return "one graph register: quarters per letter and the ring by the graph do not go together"
     if a["discs"] == "1|2|3|4" and a["output"] == "ring1":

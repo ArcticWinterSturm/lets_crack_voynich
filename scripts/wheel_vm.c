@@ -1431,6 +1431,10 @@ EXPORT int32_t vm_decode(const Ctx *c, const int32_t *prog, const Keys *k, const
  * cipher word ends. marks[t]: the marker the scribe chooses for word t under the free driver. per_line: search
  * holds one setting per line (n_lines x NSLOT) for the search registers of LINE. Out: the units,
  * out_end[t] the end of word t in them, taken[t] the letters it took. Returns the number of units or < 0.
+ * Whatever the reading back holds impossible is refused, never written: a letter whose LETTER block goes bad
+ * (`find ring4` on a place ring 4 has no glyph for, EMIT outside its view, MARK without a count) returns -6, a
+ * WORD block gone bad (MARK) -7, a LETTER block without exactly one EMIT -12 (as vm_score); taken[t] = -1 and out_end[t] = the plain letter's index (-6) or -1 (-7) mark
+ * where.
  */
 EXPORT int32_t vm_forward(const Ctx *c, const int32_t *prog, const Keys *k, const int32_t *search,
                           const int32_t *plain, int32_t n_plain, const int32_t *word_end, const int32_t *lengths,
@@ -1461,6 +1465,8 @@ EXPORT int32_t vm_forward(const Ctx *c, const int32_t *prog, const Keys *k, cons
             int32_t piece[64], np = 0;
             run_block(&u, tr, B_LETTER, piece, &np, 64, t);
             if (lengths && n > start && (n - start) + np - lengths[t] > lengths[t] - (n - start)) break;
+            if (tr[R_EMITS] != 1) return -12;
+            if (tr[R_BAD]) { taken[t] = -1; out_end[t] = at; return -6; }
             for (int32_t q = 0; q < np && n < cap; q++) out[n++] = piece[q];
             for (int i = 0; i < NREG; i++) r[i] = tr[i];
             last = plain[at];
@@ -1473,7 +1479,9 @@ EXPORT int32_t vm_forward(const Ctx *c, const int32_t *prog, const Keys *k, cons
         r[R_CL] = n > start && c->unit_place[out[n - 1]] >= 0 ? c->unit_place[out[n - 1]] : 0;
         r[R_CC] = n > start ? c->unit_class[out[n - 1]] : 0;
         r[R_MK] = marks ? marks[t] : 0;
+        r[R_BAD] = 0;
         run_block(&u, r, B_WORD, out, &n, cap, t);
+        if (r[R_BAD]) { taken[t] = -1; out_end[t] = -1; return -7; }
         out_end[t] = n;
         taken[t] = got;
         if (n >= cap) return -5;
