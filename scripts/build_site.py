@@ -205,7 +205,7 @@ CODED_SOURCES = (
     "docs/pozorovani/opravy.md",
     "docs/pozorovani/okraje_skenu.md",
 )
-CODE = re.compile(r"(?<![\w/.-])(M\d{1,2}b?|[A-PSTW]\d{1,2})(?![\w-])")
+CODE = re.compile(r"(?<![\w/.-])(M\d{1,2}b?|[A-PSTW]\d{1,3})(?![\w-])")
 FOLIO = re.compile(r"(?<![\w/.-])(f\d{1,3}[rv]\d?)(?!\w)")
 SCAN_DIRECTORY = "data/scans"
 TRANSLITERATION = "data/ZL3b-n.txt"
@@ -281,7 +281,7 @@ IMAGE_ORIGINS = [
     ("images/glyphs/split_*", "", ["scripts/glyphs/hidden_run.py"]),
     ("images/glyphs/segview_m1.png", "", ["scripts/glyphs/segview.py"]),
 ]
-FACT_ROW = re.compile(r"^\| ([A-P]\d{1,2})\b[^|]*\|([^|]*)\|")
+FACT_ROW = re.compile(r"^\| ([A-P]\d{1,3})\b[^|]*\|([^|]*)\|")
 MACHINE_CODE = re.compile(r"\b(M\d{1,2}b?|[FOPWGST]\d{1,2})\b")
 MACHINE_RANGE = re.compile(r"\b([FOPWGSTM])(\d{1,2}) až \1(\d{1,2})\b")
 SHEET_BEFORE = re.compile(r"(arch|archu|archy|archem|archů|sheet|složk[ay])\s*$")
@@ -791,7 +791,7 @@ class Site:
 
             elif token.type == "tr_open" and document.source == FACTS_SOURCE:
                 cell = tokens[position + 2] if position + 2 < len(tokens) else None
-                row = re.match(r"([A-P]\d{1,2})\b", cell.content) if cell is not None and cell.type == "inline" else None
+                row = re.match(r"([A-P]\d{1,3})\b", cell.content) if cell is not None and cell.type == "inline" else None
                 if row and row.group(1) in self.facts:
                     token.attrSet("id", row.group(1))
                     first_cells.add(id(cell))
