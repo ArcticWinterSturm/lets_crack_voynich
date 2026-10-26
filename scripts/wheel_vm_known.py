@@ -176,16 +176,17 @@ def live_programs(phase: str) -> list[dict]:
     return [a for a in vm.human_space(phase) if not vm.dead(a) and a["unit"] == "letter" and a["discs"] != "1|2|3|4"]
 
 
-def encrypt(world: geo.World, page: geo.Page, axes: dict, setting: Setting, plain: list[int], book: control.Book | None, spec: control.PlantSpec, rng: random.Random) -> tuple[list[tuple[str, ...]], list[tuple[int, ...]]]:
+def encrypt(world: geo.World, page: geo.Page, axes: dict, setting: Setting, plain: list[int], book: control.Book | None, spec: control.PlantSpec, rng: random.Random, text: str | None = None) -> tuple[list[tuple[str, ...]], list[tuple[int, ...]]]:
     """
     The program writing the plain letters in the manuscript's shape (f66r's word lengths), then the scribe on
-    every word; the cipher words and the letters every word took.
+    every word; the cipher words and the letters every word took. text: the program's text form when it is not
+    vm.human_program(axes) (axes still name its views).
 
     Raises:
         ValueError: The plain text ran out before the page was written.
     """
     writer = vm.Machine(world, page, world.real, "letter", vm.human_views(axes["piece"], axes["shape"]))
-    program = writer.assemble(vm.human_program(axes))
+    program = writer.assemble(text or vm.human_program(axes))
     lengths = [len(geo.Page.canonical(w)) for w in page.words]
     words, taken = writer.forward(program, writer.keys(page_in=[setting.origin, 0, 0, 0]), plain, lengths=lengths, setting=setting.lines(), per_line=True, marks=setting.marks)
     if sum(taken) > len(plain):
@@ -413,10 +414,10 @@ class MachineShelf:
             self.machines[key] = vm.Machine(self.world, page, self.table, "letter", vm.human_views(axes["piece"], axes["shape"]))
         return self.machines[key]
 
-    def read(self, page: geo.Page, axes: dict, origin: int, beaks) -> list:
+    def read(self, page: geo.Page, axes: dict, origin: int, beaks, text: str | None = None) -> list:
         machine = self.machine(page, axes)
         setting = np.array([[int(b), 0, 0, 0] for b in beaks], dtype=np.int32)
-        read, _ = machine.decode(machine.assemble(vm.human_program(axes)), machine.keys(page_in=[origin, 0, 0, 0]), setting, per_line=True)
+        read, _ = machine.decode(machine.assemble(text or vm.human_program(axes)), machine.keys(page_in=[origin, 0, 0, 0]), setting, per_line=True)
         return read
 
 

@@ -50,7 +50,8 @@ exactly one emit on every path), word (after every word). Instructions (text for
 Header lines: `unit letter|verbose`, `slip exact|wave1 [none|one|quarter|running|letter|word]`, `sense +1|-1`,
 `dynamic R=n G=n C=n`, `ringview 0=VIEW 1=VIEW ...`, `graph next=a,b,c,d ring=r|-,... quarter=q|-,...`,
 `op PLACE jmpq K|view VIEW|beak|shift K|graph` (RemoteFox: "some signs mean special operations ... like a jmp"),
-`markring 1=r 2=r 3=r`.
+`markring 1=r 2=r 3=r`, `markrun shared|whole` (the e marker: shared = the reading may split the final
+run of e between the last piece and the marker, as wave 1's machines; whole = the marker is the whole final run).
 
 Views (the geometry): `r{ring}.{piece}.{shape}[.d68][.bench]` = ring 1, 3 or 4; piece whole / before / after /
 glyph; shape thread / ruler / beak (no line); d68 = the ray anywhere on the row (else within 17 places clockwise
@@ -83,14 +84,14 @@ import numpy as np
 
 import geo_readback as geo
 
-ABI = 3
+ABI = 4
 BUCKETS = 1 << 20
 KB = 16
 NPOS = 68
 NPLACE = 17
 NC = 17
 NSLOT = 4
-HDR = 64
+HDR = 72
 BLOCKLEN = 16
 MAGIC = 0x564D3033
 SOURCE = Path(__file__).resolve().with_name("wheel_vm.c")
@@ -106,7 +107,7 @@ EFFECTS = ("none", "turn", "back", "ring")
 SLIPS = ("exact", "wave1")
 W1STEPS = ("none", "one", "quarter", "running", "letter", "word")
 REGS = ("D1", "D2", "D3", "ORIGIN", "DIR", "RING", "E", "I", "KT", "B", "D2L", "ORIGINL", "P", "R", "G", "C")
-H = {"magic": 0, "unit": 1, "slip": 2, "w1step": 3, "sense": 4, "nR": 5, "nG": 6, "nC": 7, "hasmark": 8, "markkind": 9, "ringview": 12, "gnext": 16, "gring": 20, "gquart": 24, "opt": 28, "mring": 62}
+H = {"magic": 0, "unit": 1, "slip": 2, "w1step": 3, "sense": 4, "nR": 5, "nG": 6, "nC": 7, "hasmark": 8, "markkind": 9, "markrun": 10, "ringview": 12, "gnext": 16, "gring": 20, "gquart": 24, "opt": 28, "mring": 64}
 A_FAMILY_N = {1: "ain", 2: "aiin", 3: "aiiin"}
 
 i32p = ctypes.POINTER(ctypes.c_int32)
@@ -184,6 +185,8 @@ def assemble(text: str, views: dict[str, int]) -> np.ndarray:
             place, kind = int(args[0]), args[1]
             image[H["opt"] + 2 * place] = XOPS.index(kind)
             image[H["opt"] + 2 * place + 1] = view(args[2]) if kind == "view" else int(args[2]) if len(args) > 2 else 0
+        elif head == "markrun":
+            image[H["markrun"]] = ("shared", "whole").index(args[0])
         elif head == "markring":
             for a in args:
                 k, v = a.split("=")
@@ -245,6 +248,8 @@ def disassemble(image: np.ndarray, names: list[str]) -> str:
     if graph["next"] != [1, 2, 3, 0] or any(x >= 0 for x in graph["ring"] + graph["quarter"]):
         out.append("graph " + " ".join(f"{k}=" + ",".join("-" if x < 0 else str(x) for x in v) for k, v in graph.items()))
     rings = [int(x) for x in image[H["mring"] + 1 : H["mring"] + 4]]
+    if image[H["markrun"]]:
+        out.append("markrun whole")
     if any(rings):
         out.append("markring " + " ".join(f"{c}={r}" for c, r in enumerate(rings, 1)))
     for p in range(NPLACE):

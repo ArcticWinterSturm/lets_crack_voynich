@@ -19,14 +19,26 @@ Prediction written before the run (printed first): (a) and (b) read about as the
           program without its marker reads under (d) about as (a); the start found right in (a), (b) and the
           twin, wrong in (c), (d).
 
+Mode overlap (the controller, 26 Oct, after the scribe run): is it the reading's freedom to split the final run of e
+between the last piece and the marker? The true programs of phases C and A as wheel_vm_known_run.txt wrote them
+(program, start, B per line, marker counts; read from that file: a redraw from the seed no longer gives them, since
+phase A's cipher, drawn before C, changed with the fix below), without a scribe and under (d), at the drawn settings
+and searched (scribe (d) one draw, OVERLAP_DRAWS). C: the marker as today (shared) and as the whole final run (`markrun whole`, wheel_vm.c). A (its
+marker is a + c x i + n, the overlap does not touch it): the program as wheel_vm_known ran it, where `markring`'s
+rings 2 and 3 were overwritten by the first instruction of the page block (wheel_vm's header was 64 ints and the
+marker rings sat at 63-65: count 2 read ring 2, count 3 the "ring" 4, a state the reading drops), and fixed (header
+72, the rings at 65-67). Same measure as above.
+
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_vm_known_scribe.py > wheel_vm_known_scribe_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/wheel_vm_known_scribe.py overlap > wheel_vm_known_overlap_run.txt
 """
 
 from __future__ import annotations
 
 import sys
 import random
+import argparse
 import numpy as np
 import wheel_vm as vm
 import geo_readback as geo
@@ -34,10 +46,12 @@ import wheel_vm_known as known
 from box import report
 from box import control
 from box import sources
+from pathlib import Path
 from dataclasses import dataclass
 
 PHASE = "C"
 DRAWS = 3
+OVERLAP_DRAWS = 1
 SPECS = {
     "a no scribe": control.PlantSpec(phi=0.0, errors=0.0, foreign=0.0),
     "b slips 4 %": control.PlantSpec(phi=0.0, errors=geo.ERR, foreign=0.0),
@@ -50,7 +64,24 @@ PREDICTION = """prediction (written before the run):
   under (d) about as (a); the start found right in (a), (b) and without the marker, wrong in (c) and (d)."""
 
 
+KNOWN_RUN = Path("wheel_vm_known_run.txt")
+BUGGY_RINGS = "markring 1=0 2=2 3=4"
+OVERLAP_PREDICTION = """prediction (written before the run):
+  C: if the shared final run is the cause, `markrun whole` finds the start 5 without a scribe and reads there about
+  as at the drawn settings (0.44), and under (d) at least as the program without its marker (start 2 of 3, 0.32);
+  mine: the score at the drawn settings rises against the wrong start but the start stays wrong without a scribe
+  (the margin was 126 bits, the run of e decides only words ending in e). A: the fix reads at the drawn settings
+  clearly more than the program as run (0.29), the start found right in both."""
+
+
 def main() -> None:
+    p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
+    p.add_argument("mode", nargs="?", default="scribe", choices=("scribe", "overlap"))
+    args = p.parse_args()
+    if args.mode == "overlap":
+        overlap()
+        return
+
     page = geo.Page.of_f66r()
     text = next(t for t in sources.corpora.texts("occitan") if t.name == known.TEXT)
     print(sources.banner(*page.provenance, text.source))
@@ -83,18 +114,76 @@ def main() -> None:
     print(table(rows))
 
 
-def read_case(name: str, draw: int, axes: dict, page: geo.Page, written: list, clean: list, taken: list, setting: known.Setting) -> Case:
+def overlap() -> None:
+    """The true programs of C and A from wheel_vm_known_run.txt, C shared / whole, A as run / fixed, scribes (a) and (d)."""
+    page = geo.Page.of_f66r()
+    text = next(t for t in sources.corpora.texts("occitan") if t.name == known.TEXT)
+    print(sources.banner(*page.provenance, text.source))
+    print(OVERLAP_PREDICTION, flush=True)
+
+    known.WORLD = geo.World.build()
+    world = known.WORLD
+    plain = known.known_plain()
+    cases = []
+    for phase, variants in (("C", (("shared", ""), ("whole", "markrun whole\n"))), ("A", (("as run", None), ("fixed", "")))):
+        axes, setting = written_truth(phase)
+        print(f"\nphase {phase} as {KNOWN_RUN} wrote it: " + ", ".join(f"{k} {v}" for k, v in axes.items()))
+        print(f"  start {setting.origin}, B per line {' '.join(map(str, setting.beaks))}")
+        for variant, head in variants:
+            program = vm.human_program(axes) + BUGGY_RINGS + "\n" if head is None else head + vm.human_program(axes)
+            for scribe in ("a no scribe", "d both"):
+                cases.append((f"{phase} {variant}, {scribe[0]}", axes, setting, program, SPECS[scribe], 1 if scribe.startswith("a") else OVERLAP_DRAWS))
+    progress = report.Progress(report.job_name(), total=sum(c[-1] for c in cases), part="overlap", unit="draw")
+    rows = []
+    for k, (name, axes, setting, program, spec, n) in enumerate(cases):
+        clean, taken = known.encrypt(world, page, axes, setting, plain, None, SPECS["a no scribe"], random.Random(0), program)
+        for d in range(n):
+            written, _ = known.encrypt(world, page, axes, setting, plain, world.book, spec, random.Random(known.SEED + 100 * k + d), program)
+            rows.append(read_case(name, d, axes, page, written, clean, taken, setting, program))
+            progress.advance(1, name)
+            print(f"  done: {rows[-1]}", file=sys.stderr, flush=True)
+    progress.finish()
+    print(table(rows))
+
+
+def written_truth(phase: str) -> tuple[dict, known.Setting]:
+    """
+    The true program of a phase, its start, B per line and marker counts as wheel_vm_known_run.txt printed them.
+
+    Raises:
+        ValueError: The file or the phase's lines missing.
+    """
+    if not KNOWN_RUN.exists():
+        raise ValueError(f"{KNOWN_RUN} missing: run from data/")
+
+    lines = KNOWN_RUN.read_text().splitlines()
+    head = f"phase {phase}: true program "
+    at = next((k for k, line in enumerate(lines) if line.startswith(head)), None)
+    if at is None:
+        raise ValueError(f"{KNOWN_RUN}: no line '{head}...'")
+
+    axes = {}
+    for pair in lines[at][len(head) :].split(", "):
+        key, _, value = pair.partition(" ")
+        axes[key] = int(value) if key == "direction" else value
+    drawn = next(line for line in lines[at:] if line.startswith("  drawn: start of the alphabet "))
+    marks = next(line for line in lines[at:] if line.startswith("  marker count per word"))
+    origin, beaks = drawn.removeprefix("  drawn: start of the alphabet ").split("; B per line ")
+    return axes, known.Setting(int(origin), [int(b) for b in beaks.split()], [int(c) for c in marks.rpartition(": ")[2]])
+
+
+def read_case(name: str, draw: int, axes: dict, page: geo.Page, written: list, clean: list, taken: list, setting: known.Setting, text: str | None = None) -> Case:
     """One written text read back at the drawn settings and searched over its starts and B per line."""
     world = known.WORLD
     cipher = page.with_lines(geo.laid_out(written, page))
     shelf = known.MachineShelf(world, world.real)
     machine = shelf.machine(cipher, axes)
-    program = machine.assemble(vm.human_program(axes))
+    program = machine.assemble(text or vm.human_program(axes))
     tables = [known.line_table(machine, program, origin) for origin in range(known.ORIGINS)]
     found = max(range(known.ORIGINS), key=lambda o: tables[o].max(1).sum())
     at_drawn = float(sum(tables[setting.origin][n, b] for n, b in enumerate(setting.beaks)))
-    read = shelf.read(cipher, axes, setting.origin, setting.beaks)
-    read_found = shelf.read(cipher, axes, found, tables[found].argmax(1))
+    read = shelf.read(cipher, axes, setting.origin, setting.beaks, text)
+    read_found = shelf.read(cipher, axes, found, tables[found].argmax(1), text)
     changed = [final_e_run(w) != final_e_run(c) for w, c in zip(written, clean)]
     before, after = split_at_first_change(page, changed)
     return Case(

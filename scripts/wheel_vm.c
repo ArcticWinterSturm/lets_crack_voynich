@@ -28,7 +28,7 @@
 #include <stdint.h>
 #include <stddef.h>
 
-#define VM_ABI 3
+#define VM_ABI 4
 #define NPOS 68
 #define NPLACE 17
 #define NC 17
@@ -36,7 +36,7 @@
 #define MAXS 1088
 #define NBLOCK 5
 #define BLOCKLEN 16
-#define HDR 64
+#define HDR 72
 #define NSLOT 4
 #define WCACHE 48
 #define FEAT 16
@@ -63,8 +63,8 @@ enum {
 
 /* program header */
 enum {
-    H_MAGIC, H_UNIT, H_SLIP, H_W1STEP, H_SENSE, H_NR, H_NG, H_NCNT, H_HASMARK, H_MARKKIND,
-    H_RINGVIEW = 12, H_GNEXT = 16, H_GRING = 20, H_GQUART = 24, H_OPT = 28, H_MRING = 62
+    H_MAGIC, H_UNIT, H_SLIP, H_W1STEP, H_SENSE, H_NR, H_NG, H_NCNT, H_HASMARK, H_MARKKIND, H_MARKRUN,
+    H_RINGVIEW = 12, H_GNEXT = 16, H_GRING = 20, H_GQUART = 24, H_OPT = 28, H_MRING = 64
 };
 #define MAGIC 0x564d3033
 
@@ -380,7 +380,8 @@ static void run_block(Run *u, int32_t *r, int32_t block, int32_t *out, int32_t *
 
 /*
  * The ways word t can end in the program's marker: c (the count), the units its letters cover, the word's length and
- * last unit (place, class) without the marker. a + c x i + n: the last unit; e marker: c = 1..3 trailing e.
+ * last unit (place, class) without the marker. a + c x i + n: the last unit; e marker: c = 1..3 trailing e, or with
+ * H_MARKRUN the whole final run of e (up to 3) and nothing else (the piece before the marker never ends in e).
  */
 static int32_t marker_ways(const int32_t *prog, const int32_t *ft, int32_t n, int32_t way[3][5]) {
     int32_t k = 0;
@@ -388,7 +389,8 @@ static int32_t marker_ways(const int32_t *prog, const int32_t *ft, int32_t n, in
         if (ft[3] > 0 && n >= 2) { way[0][0] = ft[3]; way[0][1] = n - 1; way[0][2] = ft[4]; way[0][3] = ft[5]; way[0][4] = ft[6]; k = 1; }
         return k;
     }
-    for (int32_t c = 1; c <= ft[8] && c <= 3; c++)
+    int32_t first = prog[H_MARKRUN] && ft[8] > 1 ? (ft[8] < 3 ? ft[8] : 3) : 1;
+    for (int32_t c = first; c <= ft[8] && c <= 3; c++)
         if (n - c >= 1) { way[k][0] = c; way[k][1] = n - c; way[k][2] = n - c; way[k][3] = ft[9 + 2 * (c - 1)]; way[k][4] = ft[10 + 2 * (c - 1)]; k++; }
     return k;
 }

@@ -187,3 +187,38 @@ def test_floor_1_orders_by_the_excess_over_random_words(world, page):
         assert floor.raw(p).raw == r.raw and len(r.beaks) == len(page.lines) and r.start in [tuple(s) for s in vm.STARTS[:3]]
     order = vm.by_excess(ranked)
     assert [ranked[k].excess for k in order] == sorted((r.excess for r in ranked), reverse=True)
+
+
+def test_the_marker_rings_stay_in_the_header():
+    names = ["r1.after.thread", "r3.after.thread.d68", "r4.after.thread.d68"]
+    axes = {"discs": "12|34", "input": "row", "quarters": "none", "direction": 1, "counter": "same", "output": "ring3", "piece": "after", "shape": "thread", "step": "none", "place16": "copy", "count": "i ring", "unit": "letter"}
+    image = vm.assemble(vm.human_program(axes), {n: k for k, n in enumerate(names)})
+    assert image[vm.H["mring"] + 1 : vm.H["mring"] + 4].tolist() == [0, 1, 2]
+    assert vm.H["mring"] + 4 <= vm.HDR
+    assert "markring 1=0 2=1 3=2" in vm.disassemble(image, names)
+
+
+def test_the_whole_run_marker_reads_no_more_than_the_shared_one(world, page):
+    views = vm.human_views("before", "thread")
+    axes = {"discs": "12|34", "input": "row", "quarters": "none", "direction": 1, "counter": "same", "output": "ring3", "piece": "before", "shape": "thread", "step": "none", "place16": "copy", "count": "e turn", "unit": "letter"}
+    writer = vm.Machine(world, page, world.real, "letter", views)
+    shared = writer.assemble(vm.human_program(axes))
+    rng = random.Random(3)
+    plain = [rng.randrange(17) for _ in range(6 * page.size)]
+    drawn = np.array([[rng.randrange(68), 0, 0, 0] for _ in page.lines])
+    marks = [rng.randrange(1, 4) for _ in page.words]
+    lengths = [len(geo.Page.canonical(w)) for w in page.words]
+    words, taken = writer.forward(shared, writer.keys(page_in=[2, 0, 0, 0]), plain, lengths=lengths, setting=drawn, per_line=True, marks=marks)
+    reader = vm.Machine(world, page.with_lines(geo.laid_out(words, page)), world.real, "letter", views)
+    whole = reader.assemble("markrun whole\n" + vm.human_program(axes))
+    assert "markrun whole" in vm.disassemble(whole, reader.names)
+    settings = np.array([[b, 0, 0, 0] for b in range(0, 68, 4)])
+    a = reader.score(reader.assemble(vm.human_program(axes)), reader.keys(page_in=[2, 0, 0, 0]), settings, mode=1)
+    b = reader.score(whole, reader.keys(page_in=[2, 0, 0, 0]), settings, mode=1)
+    assert (b <= a + 1e-3).all() and (b < a - 1e-3).any()
+    read, _ = reader.decode(whole, reader.keys(page_in=[2, 0, 0, 0]), drawn, per_line=True)
+    truth, at = [], 0
+    for k in taken:
+        truth.append(tuple(plain[at : at + k]))
+        at += k
+    assert geo.letters_back(read, truth) > 2 * geo.letters_back(read, truth[7:] + truth[:7])

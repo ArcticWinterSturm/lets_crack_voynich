@@ -78,3 +78,16 @@ def test_the_scribe_check_finds_a_changed_run_of_e_and_splits_its_line():
     page = geo.Page([[frozenset({("o",)})] * 3, [frozenset({("o",)})] * 2], [0, 1], ["o", "o"], [[0], [1]])
     before, after = scribe.split_at_first_change(page, [False, True, False, False, False])
     assert before == [0, 3, 4] and after == [2]
+
+
+def test_the_overlap_check_reads_the_written_truth(tmp_path, monkeypatch):
+    import wheel_vm_known_scribe as scribe
+
+    run = tmp_path / "run.txt"
+    run.write_text("x\nphase C: true program discs 12|34, step align word, count e turn, direction -1\n    unit letter\n  drawn: start of the alphabet 5; B per line 53 39 9\n  marker count per word (where the scribe chooses it): 3231\n")
+    monkeypatch.setattr(scribe, "KNOWN_RUN", run)
+    axes, setting = scribe.written_truth("C")
+    assert axes == {"discs": "12|34", "step": "align word", "count": "e turn", "direction": -1}
+    assert setting == known.Setting(5, [53, 39, 9], [3, 2, 3, 1])
+    with pytest.raises(ValueError, match="no line"):
+        scribe.written_truth("B")
