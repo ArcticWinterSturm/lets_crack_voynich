@@ -457,3 +457,8 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - I210, předtest 1: znak před řádkem pod nulou stránka × poslední jednotka prvního slova S +3,5 sd (p 0,002), S3 +1,4 sd (p 0,089); nadbytek nese jen první jednotka 2. slova (+0,042 bitu, +3,2 sd), přední rám 2. slova +1,2 (pod nulou stránky +3,5); kontrola proti té nule prošla; f66r a f49v pod rozlišením
 - I210, předtest 2: popisky za `o` pokračují jako slova v `o` uprostřed řádku (podíl `l d r k t` 0,765 proti 0,767, nula 0,838), bez plantu
 - → znak před řádkem: nerozlišitelné za švem, s náznakem u první jednotky 2. slova (+3,2 sd); náznak nejlevněji vysvětlí cesta znak → začátek 1. slova (A23) → začátek 2. slova (žvatlání), kterou nula nedrží; pro vlnu 1 horní mez (stroj s nastavením ze znaku nesmí obarvit celý řádek); popisky od čáry začátku nepodporuje, slabé; žádné měření postupu neříká „ne“
+
+### 26. 10. 14:29 · Šev bez stavu (seam_without_state.py; controller zapsal)
+
+- ruce 0,106 / 0,221 / 0,240 bitu; strop šifer bez stavu po písmenech 0,15 (registrovaný předem); poloha přenesená přes slovo 0,282, reset 0,011
+- → ruce 2 a 3: konec slova nese stav (I214 ✔); ruka 1 nerozhodnuto; slabičná nebo kódová jednotka bez stavu otevřená

@@ -776,6 +776,16 @@ RemoteFox 26. 10.: „`qokeey qokey qokeed okedy` … hodně umělá slova“. J
 **Meze:** kontroly obou pojmenovaných hypotéz neprošly (34 a 35 ze 40). Zápis pro RemoteFoxe: [pokusy v2](../remotefox/remotefox_analyza_kola_pokusy_v2.md).
 
 **Soubory:** `scripts/neighbour_wheel_steps.py`, `data/neighbour_wheel_steps_run.txt`, FAKTA I213.
+### Šev bez stavu (I214)
+
+RemoteFox 26. 10.: „mi přijde že ten šev dostaneš i když neotočíš ne? a jen postupuješ podle stejných pravidel dál“. Je šev rukopisu (vazba poslední jednotka slova → první jednotka dalšího, měřidlo `edge` z I208, řádky bez okrajových slov, minus nula s přeházenými slovy v řádku, 10 000 tokenů) silnější, než projde z latiny šifrou bez stavu po písmenech? Strop registrovaný předem: každá šifra bez stavu pod 0,15 bitu ve všech 20 latinských textech (≥ 10 000 slov).
+
+**Výsledek: platí pro ruce 2 a 3, ruka 1 nerozhodnuto.** Šev rukou 0,106 / 0,221 / 0,240 bitu. Latina 17 písmen 0,031 [0,008 0,110], záměna na místo řady 0,024, s nastavením po stránce 0,008, homofony z kola 0,024, celé položky 0,002; nejvyšší latina syrová 0,145. Ruce 2 a 3 jsou nad vším včetně veršů a glosáře (1,5× až 1,7× nejvyšší latina, 7× až 10× medián): žádná šifra bez stavu po písmenech šev nevyrobí. Ruka 1 je pod veršovaným Macerem floridem (0,111), těsně nad glosářem Alphita (0,099, z ~2), nad ostatní prózou. Kontrola prošla: stroj s polohou přenesenou přes slovo 0,282 [0,224 0,392], tentýž s resetem na slově 0,011; jeho axiom „šev = stav kola z konce předchozího slova“ v číslech. Celé položky bez stavu šev smažou (0,002): „celá slova“ žijí jen se stavem přeneseným přes hranici slova.
+
+**Meze:** šifra bez stavu se slabičnou nebo kódovou jednotkou šev unese (konce 3 písmen latiny 0,231), model slabika / kód → znak bez stavu zůstává otevřený. Strop jen z latiny. Strop z prózy bez glosářů je spočítaný po pohledu (RemoteFox: veršovaný herbář „typicky fakt ne, speciálně ne u popisků“), proto jen vedlejší řádek, ne pravidlo. Proč je ruka 1 nižší (jiné zařízení, nebo menší vzorek), je otázka na vlnu 2. Síto pro vlnu 1: stroj s okrajovou vazbou vlastního výstupu pod 0,15 nepíše ruce 2 a 3.
+
+**Soubory:** `scripts/seam_without_state.py`, `data/seam_without_state_run.txt`.
+
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
 **Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11
