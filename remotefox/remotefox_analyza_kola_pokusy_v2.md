@@ -66,3 +66,11 @@ RemoteFox: je na kole slovo, které se nepoužívá, ani jeho části? Slova prs
 
 **Soubory:** výpočet Fable v rozhovoru 26. 10.; zápis `~/.claude` předávky (mimo repo).
 
+## Co kolo složit nemůže (26. 10., popis)
+
+RemoteFox: co je v knize, co kolem složit nemůžeš, když takhle nadělíš znaky? Kusy = začátky a konce (≥ 2 znaky) všech slov prstenců 1, 3, 4, slova textu skládaná z nich za sebou (EVA, bez f57v).
+
+**Výsledek:** ze samotných půlek nejde složit 64 % typů slov (38 % výskytů). S přidanými samostatnými značkami prstenců 1, 3, 4 už jen 19 % typů (9 % výskytů) a zbytek je skoro jen vysoký znak v lavici: `chckhy`, `cthy`, `chcthy`, `shckhy`, `cthol` … Dvojice, které v žádném kusu kola nejsou: `ct`, `ck`, `cp`, `cf`, `kh`, `th`, `ph`, `fh`, `an`, `po`. Kolo tedy složí knihu až na lavici s vysokým znakem; lavice není materiál kola (totéž co I215 a I218 z druhé strany).
+
+**Meze:** popis bez nuly; v EVA zápise (v kanonu je lavice `e`+znak+`e` a zvláštní případ by zmizel, to je hypotéza `e_znacka_stavu`, test běží). Směr „kniha z kola“ je RemoteFoxův prior („sepsat kolo, co skládá text, je easy“), ne nález.
+
