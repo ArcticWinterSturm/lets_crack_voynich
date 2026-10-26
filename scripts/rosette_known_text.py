@@ -59,7 +59,6 @@ import itertools
 import numpy as np
 import geo_readback as gr
 import rosette_path_reverse as rp
-from pathlib import Path
 from collections import Counter
 from collections import defaultdict
 from dataclasses import dataclass
@@ -78,7 +77,6 @@ MODES = ("same", "first")
 SUSPECT = "fRos.14"
 MACHINES = (("registered: tolerance 1, every element", 1, False, NULL_DRAWS), ("tolerance 0, every element", 0, False, 5), ("tolerance 0, the row element where the row has the sign", 0, True, 5))
 HIS_READINGS = {"fRos.14": (("ddssshx",),), "fRos.112": (("opashefchdy",),), "fRos.114": (("o",), ("dar",), ("aiind", "aiird", "aiisd"))}
-ZL = Path("ZL3b-n.txt")
 UNIT = re.compile(r"@\d+;|sh|[a-z]")
 BENCHES = {"ckh": "eke", "cth": "ete", "cph": "epe", "cfh": "efe", "ch": "ee", "c": "e", "j": "d", "g": "m"}
 CANDIDATES = (
@@ -233,13 +231,8 @@ class Label:
 
 
 def zl_groups() -> dict[str, str]:
-    """ZL's <!group:position> of every label of the map, keyed by locus (fRos.14)."""
-    out: dict[str, str] = {}
-    for line in ZL.read_text().splitlines():
-        m = re.match(r"<(fRos\.\d+),@L\d+>\s+(?:<!\$[^>]*>)?\s*<!([^>]*)>", line)
-        if m:
-            out[m.group(1)] = m.group(2).split(":")[0]
-    return out
+    """ZL's <!group:position> of every label of the map (box.sources.locus_notes), keyed by locus (fRos.14)."""
+    return {locus: note.split(":")[0] for locus, note in sources.locus_notes("fRos").items()}
 
 
 def place_bits(wheel: rp.Wheel) -> np.ndarray:
