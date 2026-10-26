@@ -64,35 +64,39 @@ RULE = control.Rule(
 
 def main() -> None:
     args = parse_args()
-    records = [json.loads(Path(p).read_text()) for p in args.checkpoints]
+    records = [r for r in (json.loads(Path(p).read_text()) for p in args.checkpoints) if r.get("finished", True)]
     registrations = {r.get("registration") for r in records}
     if len(registrations) != 1:
         raise ValueError(f"checkpoints of {len(registrations)} registrations: {registrations}")
     found = gather(records)
+    units = sorted({unit for unit, _ in found})
     run = control.Control("geo_readback_floor", RULE, measure, seed=gr.SEED, script=__file__)
-    print(run.header(f"geo_readback checkpoints, registration {registrations.pop()}, {len(records)} files; machines {len(gr.MACHINES)}, readable {int(readable().sum())}; floor margin {args.margin} bits"))
-    floor = float("nan")
-    if "timm" in found:
-        row = run.candidate("timm", "timm", (found["timm"], None, 0.0, args.margin))
-        floor = float(row.values["excess"])
-        print(f"floor = Timm's excess over the dealt wheels: {floor:+.1f} bits (one text, one point: weak)")
-    for name in ("plant", "plant2", "plantF5", "manuscript"):
-        if name not in found:
-            continue
-        data = (found[name], TRUE_MACHINES.get(name), floor, args.margin)
-        row = run.manuscript("f66r", data) if name == "manuscript" else run.candidate(name, name, data)
-        print(f"\n{name}: " + ", ".join(f"{k} {gr.fmt(v) if isinstance(v, float) else v}" for k, v in row.values.items()))
-        print(top_table(found[name], TRUE_MACHINES.get(name)))
-    for name, got in found.items():
-        run.post_hoc(f"{name}, unreadable machines", name, (got, None, 0.0, 0.0), measure=measure_unreadable)
+    print(run.header(f"geo_readback-style checkpoints, registration {registrations.pop()}, {len(records)} files; units {units}; machines {len(gr.MACHINES)}, readable {int(readable().sum())}; floor margin {args.margin} bits"))
+    for unit in units:
+        floor = float("nan")
+        if (unit, "timm") in found:
+            row = run.candidate("timm", unit, (found[(unit, "timm")], None, 0.0, args.margin))
+            floor = float(row.values["excess"])
+            print(f"\n{unit}: floor = Timm's excess over the dealt wheels: {floor:+.1f} bits (one text, one point: weak)")
+        for name in ("plant", "plant2", "plantF5", "manuscript"):
+            if (unit, name) not in found:
+                continue
+            data = (found[(unit, name)], TRUE_MACHINES.get(name), floor, args.margin)
+            row = run.manuscript(unit, data) if name == "manuscript" else run.candidate(name, unit, data)
+            print(f"\n{unit} {name}: " + ", ".join(f"{k} {gr.fmt(v) if isinstance(v, float) else v}" for k, v in row.values.items()))
+            print(top_table(found[(unit, name)], TRUE_MACHINES.get(name)))
+        for name in ("plant", "manuscript"):
+            if (unit, name) in found:
+                run.post_hoc(f"{name}, unreadable machines", unit, (found[(unit, name)], None, 0.0, 0.0), measure=measure_unreadable)
     print(run.report())
 
 
-def gather(records: list[dict]) -> dict[str, dict]:
-    """Per text: real scores and the draws of every family, from the pieces' checkpoints."""
-    found: dict[str, dict] = {}
+def gather(records: list[dict]) -> dict[tuple[str, str], dict]:
+    """Per (unit, text): real scores and the draws of every family; the unit is the record's hand (labels) or f66r."""
+    found: dict[tuple[str, str], dict] = {}
     for record in records:
-        slot = found.setdefault(record["text"], {})
+        unit = f"hand {record['hand']}" if "hand" in record else "f66r"
+        slot = found.setdefault((unit, record["text"]), {})
         for search, got in record["searches"].items():
             family, _, _ = search.partition(":")
             scores = gr.decode_array(got["scores"])
@@ -127,14 +131,25 @@ def measure(data, rng) -> dict[str, object]:
         margins.append(stats["margin"])
     wheel = real - found["wheel"][:, mask].mean(0)
     best = int(wheel.argmax())
-    out |= {"G": float(wheel.max()), "excess": float(min(margins)), "above floor": float(min(margins) - floor - margin) if not np.isnan(floor) else float("nan"), "rank": int(sum(1 for m in margins if m <= 0)) + 1, "best": machines[best].describe(), "margin share": float(min(margins) / wheel.max()) if wheel.max() else float("nan")}
+    excess = float(min(margins))
+    out |= {"G": float(wheel.max()), "excess": excess, "above floor": excess - max(floor, 0.0) - margin if not np.isnan(floor) else float("nan"), "rank": int(sum(1 for m in margins if m <= 0)) + 1, "best": machines[best].describe(), "margin share": float(excess / wheel.max()) if wheel.max() else float("nan")}
     if truth is not None:
         k = machines.index(truth)
-        unit = [i for i, m in enumerate(machines) if m.batch.unit == truth.batch.unit]
+        unit = [i for i, m in enumerate(machines) if m.batch.unit == truth.batch.unit and not equivalent_step(machines[i], truth)]
         out["true rank"] = int((wheel > wheel[k]).sum()) + 1
         out["first in unit"] = int(all(wheel[i] <= wheel[k] for i in unit))
         out["same but unit"] = int(same_but_unit(machines[best], truth))
     return out
+
+
+ONE_WORD_LINES = False
+WORD_CLASS = frozenset(("none", *gr.WORD_STEPS))
+
+
+def equivalent_step(a: gr.Machine, b: gr.Machine) -> bool:
+    """On texts of one word per line (labels) a step taken after every word cannot act: those steps are one class."""
+    same_rest = (a.batch.unit, a.batch.shape, a.batch.piece, a.member.discs, a.member.setting, a.member.rule, a.member.direction) == (b.batch.unit, b.batch.shape, b.batch.piece, b.member.discs, b.member.setting, b.member.rule, b.member.direction)
+    return ONE_WORD_LINES and a != b and a.batch.step in WORD_CLASS and b.batch.step in WORD_CLASS and same_rest
 
 
 def measure_unreadable(data, rng) -> dict[str, object]:
@@ -147,7 +162,8 @@ def measure_unreadable(data, rng) -> dict[str, object]:
 
 
 def same_but_unit(a: gr.Machine, b: gr.Machine) -> bool:
-    return (a.batch.shape, a.batch.piece, a.batch.step, a.member) == (b.batch.shape, b.batch.piece, b.batch.step, b.member)
+    steps_agree = a.batch.step == b.batch.step or (ONE_WORD_LINES and a.batch.step in WORD_CLASS and b.batch.step in WORD_CLASS)
+    return steps_agree and (a.batch.shape, a.batch.piece, a.member) == (b.batch.shape, b.batch.piece, b.member)
 
 
 def top_table(found: dict, truth: gr.Machine | None, n: int = 8) -> str:
@@ -165,7 +181,11 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("checkpoints", nargs="+")
     parser.add_argument("--margin", type=float, default=MARGIN, help="bits the page must clear above Timm's floor")
-    return parser.parse_args()
+    parser.add_argument("--one-word-lines", action="store_true", help="labels: a step taken after every word cannot act, such machines are one class in the plant's checks")
+    args = parser.parse_args()
+    global ONE_WORD_LINES
+    ONE_WORD_LINES = args.one_word_lines
+    return args
 
 
 if __name__ == "__main__":
