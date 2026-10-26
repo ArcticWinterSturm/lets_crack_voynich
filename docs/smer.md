@@ -37,9 +37,9 @@ Do rozhodnutí kroku 1 nepřidáváme do hrubé síly ani do síta nic nového (
 ## Co čeká na tebe
 
 - Staré úlohy síta s chybným čtením a mřížkou čekají na smazání; potřebuju tvoje ano.
-- Přečíst f58r, f85r1 a f85r2. Šablony čekají ([f58r](../remotefox/cteni/f58r.txt) a [sken](../data/scans/f58r.jpg); [f85r1](../remotefox/cteni/f85r1.txt) a [sken](../data/scans/c_85r_part_part_of_85_86_foldout.jpg); [f85r2](../remotefox/cteni/f85r2.txt) a [sken](../data/scans/c_85r_part_86v_part_part_of_85_86_foldout.jpg)). Tvoje čtení je zlatý standard; dokud ho nemáme, měří se tam strojový převod přepisu ZL.
+- Přečíst f58r, f85r1 a f85r2. Šablony čekají ([f58r](../remotefox/cteni/f58r.txt) a [sken](../site/g/i/data/scans/f58r.jpg.html); [f85r1](../remotefox/cteni/f85r1.txt) a [sken](../site/g/i/data/scans/c_85r_part_part_of_85_86_foldout.jpg.html); [f85r2](../remotefox/cteni/f85r2.txt) a [sken](../site/g/i/data/scans/c_85r_part_86v_part_part_of_85_86_foldout.jpg.html)). Tvoje čtení je zlatý standard; dokud ho nemáme, měří se tam strojový převod přepisu ZL.
 - Paleograf na číslice 1 až 5 u sloupce f49v: psal je písař, nebo pozdější foliátor? Tvoje oko říká foliátor, rozhodnuté to není ([čísla](pozorovani/cisla.md)). Jde o to, jestli někoho shánět.
 
 ## Co se v noci změnilo v pořádku
 
-[TODO](../TODO.md) má nahoře blok s prioritami: P0 vede k přečtení, P1 zúží hledání, P2 je kód a pořádek. Controller má „stůl“, pár malých souborů se sliby tobě a s tím, kdo na čem dělá, místo velkých dokumentů. Architektura po krabičkách (zdroje dat, výpisy, kontrola se zasazeným textem, rejstříky jako data; každá krabička s rozhraním, README a testy) je v návrhu.
+[TODO](../TODO.md) má nahoře blok s prioritami: P0 vede k přečtení, P1 zúží hledání, P2 je kód a pořádek. Controller má „stůl“, pár malých souborů se sliby tobě a s tím, kdo na čem dělá, místo velkých dokumentů. Architektura po krabičkách (zdroje dat, výpisy, kontrola se zasazeným textem, rejstříky jako data; každá krabička s rozhraním, README a testy) má hotový návrh; první krabička (zdroje dat s tvým čtením jako výchozím) se staví.
