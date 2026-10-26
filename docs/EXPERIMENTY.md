@@ -834,6 +834,16 @@ RemoteFox 26. 10.: „ch je divné. je tam relativně často, ale na kole skoro 
 
 **Soubory:** `scripts/e_state_mark.py`, `scripts/i_state_mark.py`, `data/e_state_mark_run.txt`, `data/i_state_mark_run.txt`.
 
+### Tři podoby pera: `ckhy`, `kchy`, `keey` (I221)
+
+RemoteFox 26. 10.: „ta lavice tam imho skoro určitě není jen pro ozdobu … napsat dvě e za sebou je jednodušší než napsat e spojené … kdybych to dělal já, tak tím něco značím.“ Předpověď (jeho, zapsaná v registraci): tři podoby NEJSOU jedno slovo; Fable: spíš jedno slovo. Tvar ∈ {lavice, znak + `ch`, znak + rozepsané `ee`/`eee`, holý} při drženém jádru a pokračování; (a) stránka, (b) sousedé; planty podle stránky a podle pokračování; totéž pro `sh`. Slov s ≥ 2 podobami 149 / 78 / 128 (1 721 / 1 214 / 1 698 výskytů).
+
+**Výsledek: zčásti. Podle registrovaného pravidla „nejsou jedno slovo“, věcně slabší.** Rozdělení podob po stránkách se liší nad nulou (korelace stránky z 25,5 / 18,2 / 25,6, kontrola prošla), nese to ale hlavně spojené `ch` proti rozepsanému `ee` (z 24,5 / 17,8 / 25,3), lavice proti `ee` jen 5,0 / 2,3 / 4,8. Stejně silně jdou po stránkách i podle kanonu opravdu různá slova (počet `e`: 17,0 / 14,8 / 28,0), takže stránka „jiné slovo“ od „téhož slova jinou podobou pera nebo nastavení“ neodliší. Sousedé se v rukách 2 a 3 neliší (síla 1,0), v ruce 1 ano (z 3,4); měřidlo sousedů ale neodliší ani známě různá slova. `sh` nerozhodnuto (kontroly neprošly, 36 / 22 / 14 slov).
+
+**Meze:** otázka měřená přes stránku je slabá (stránkou se liší pero, nastavení i různá slova); šifra smazala vazbu mezi slovy, sousedé o totožnosti slova skoro nic neřeknou. Plant sousedů laděný před registrací jen na rozdaném textu (`changes`).
+
+**Soubory:** `scripts/bench_three_forms.py`, `data/bench_three_forms_run.txt`.
+
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
 **Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11
