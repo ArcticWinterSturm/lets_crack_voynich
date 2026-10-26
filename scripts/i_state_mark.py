@@ -29,8 +29,12 @@ Control  box.control, free flow, e_state_mark.controls on the manuscript itself:
 What is merged   nothing beyond the key: the rest of the word as written (e material, benches, sh as they stand); i runs
          of 4 (one in hand 2) kept as 4.
 
+--k1-04 (the rerun after the look, asked by the controller): A's K1 on "page 0.4" only; the row "page 0.2" stays in
+         the table and stays the reference of the power (the limit of strength); B and D as registered.
+
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/i_state_mark.py > i_state_mark_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/i_state_mark.py --k1-04 > i_state_mark_k1_run.txt
 """
 
 from __future__ import annotations
@@ -39,14 +43,23 @@ import re
 import sys
 import time
 import argparse
+import lamac
 import e_state_mark as esm
 
 from box import control
 from box import sources
 from collections import Counter
+from pathlib import Path
 from dataclasses import replace
 
 SEED = 2628
+STATUS_DIR = Path("lamac_status")
+K1_04_CHANGES = """\
+A registration after a look. The numbers of hand 3 were seen before the registration of the first run (the prediction
+already stood). The plant of the row is calibrated on the dealt text, so K1 at 0.2 need not be the limit of the
+measure but of the plant. K1 moved to 0.4 after the look (first run: K1 "page 0.2" median z 2.3, FAIL; "page 0.4"
+7.97, pass). The row "page 0.2" stays in the table and stays the reference of the power, as the limit of strength."""
+
 HANDS = esm.HANDS
 FAMILY = re.compile(r"ai+n")
 PREDICTION = """\
@@ -86,9 +99,12 @@ def tokens_of(text) -> list[esm.Token]:
     return out
 
 
-def rules() -> dict[str, control.Rule]:
+def rules(k1_04: bool = False) -> dict[str, control.Rule]:
+    a = replace(esm.page_rule("z >= 3", "excess", esm.SHOW, ""), prediction=f"(a) number of i | word without it\n{PREDICTION}")
+    if k1_04:
+        a = replace(a, checks=tuple(c for c in a.checks if c.name != "K1"), changes=K1_04_CHANGES)
     return {
-        "A": replace(esm.page_rule("z >= 3", "excess", esm.SHOW, ""), prediction=f"(a) number of i | word without it\n{PREDICTION}"),
+        "A": a,
         "B": replace(esm.page_rule("cross_z >= 3", "cross_excess", esm.SHOW_CROSS, ""), prediction=f"(b) cross-word correlation of the page\n{PREDICTION}"),
         "D": replace(
             esm.neighbour_rule(),
@@ -112,10 +128,12 @@ def describe(name: str, tokens: list[esm.Token]) -> None:
 
 
 def main() -> None:
-    parse_args()
+    args = parse_args()
     texts = {f"hand {h}": sources.pages(hands=h) for h in HANDS}
     measures = {"A": esm.measure, "B": esm.measure, "D": esm.neighbours}
-    runs = {key: control.Control(f"i_state_mark {key}", rule, measures[key], SEED + k, None, __file__) for k, (key, rule) in enumerate(rules().items())}
+    tag = " (K1 0.4)" if args.k1_04 else ""
+    job = "i_state_mark_k1" if args.k1_04 else "i_state_mark"
+    runs = {key: control.Control(f"i_state_mark {key}{tag if key == 'A' else ''}", rule, measures[key], SEED + k, None, __file__) for k, (key, rule) in enumerate(rules(args.k1_04).items())}
     print(runs["A"].header(sources.banner(*texts.values())))
     for key in ("B", "D"):
         print("\n" + runs[key].header())
@@ -130,13 +148,15 @@ def main() -> None:
     for name, tokens in hands.items():
         for run in runs.values():
             run.manuscript(name, tokens)
-    for name, tokens in hands.items():
+    steps = len(hands) * esm.REPLICATES
+    for h, (name, tokens) in enumerate(hands.items()):
         for k in range(esm.REPLICATES):
             text = f"{name} #{k}"
             esm.controls(runs["A"], tokens, text)
             esm.controls(runs["B"], tokens, text)
             esm.controls(runs["D"], tokens, text, line=True)
             print(f"  controls {text} [{time.time() - started:.0f} s]", file=sys.stderr, flush=True)
+            status(job, h * esm.REPLICATES + k + 1, steps, f"controls {text}", started)
 
     verdicts = {}
     for key, run in runs.items():
@@ -145,6 +165,13 @@ def main() -> None:
     print("\n" + "=" * 110 + "\nDECISION (the rule of the header)")
     for line in decide(verdicts):
         print("  " + line)
+
+
+def status(job: str, step: int, steps: int, what: str, started: float) -> None:
+    elapsed = time.time() - started
+    left = (steps - step) * elapsed / step / 60
+    head = f"{job} @{lamac.machine_name()}  controls {step}/{steps} {what}  {100 * step / steps:.0f}%  … left {left:.0f} min  running {elapsed / 60:.0f} min  {time.strftime('%H:%M:%S')}"
+    lamac.put_status(job, head + "\n", STATUS_DIR, force=step == steps)
 
 
 def decide(verdicts: dict) -> list[str]:
@@ -162,6 +189,7 @@ def decide(verdicts: dict) -> list[str]:
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--k1-04", action="store_true", help="the rerun after the look: A's K1 on page 0.4 only (i_state_mark_k1_run.txt)")
     return parser.parse_args()
 
 

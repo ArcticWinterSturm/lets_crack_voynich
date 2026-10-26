@@ -24,3 +24,12 @@ def test_d_rule_checks_line_08_only():
     d = ism.rules()["D"]
     assert {c.name for c in d.checks} == {"K1 0.8", "K2"}
     assert d.power.reference == "line 0.8"
+
+
+def test_k1_04_moves_a_only_and_keeps_the_power_on_02():
+    plain, moved = ism.rules(), ism.rules(k1_04=True)
+    assert {c.name for c in moved["A"].checks} == {"K1 0.4", "K2"}
+    assert moved["A"].power.reference == "page 0.2"
+    assert moved["A"].changes.startswith("A registration after a look")
+    assert moved["B"] == plain["B"] and moved["D"] == plain["D"]
+    assert plain["A"].changes == "none"

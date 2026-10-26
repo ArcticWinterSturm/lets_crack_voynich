@@ -1,0 +1,110 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+CONTROL box.control 0.1: e_i_one_knob
+registered 2026-10-26T15:50:46Z before any measurement; rule sha256 e45306f17df0297e5a05ba1cdbe5a996ee816b2af383064078640f913396a293
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "295a6bb2e1e389fed55a5848037e59302fe1df99543ddf052fda013800d6e382",
+ "name": "e_i_one_knob",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "one state 0.4",
+    "condition": "|z| >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "two states 0.4"
+    ],
+    "condition": "|z| >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "|z| >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "one state 0.4",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "Controller (26 Oct): one state of the page predicts a positive correlation, two knobs ~0.\nMine (the agent's, before the run; none of these correlations seen): two knobs, |z| under 3 in hands 2+3; e is the\n  pen's material at the high sign and in the frame, i is the length of a stroke run inside one unit of the wheel, and I\n  see no reason for one setting to move both. Weakly held.\nCalibration before the run (plants on the dealt hands, no manuscript number): median z of 4 texts, hands 2+3 / hand 2 / hand 3 /\n  hand 1: one state 0.2 4.3 / 3.2 / 2.9 / 4.2, one state 0.4 6.5 / 4.8 / 4.0 / 6.8, two states 0.4 -0.6 / 0.5 / -0.1 /\n  0.8, 0 dealt 0.0 / 0.3 / -0.5 / 0.8 (e_i_one_knob.py --calibrate, seed 2740).\nRules (fixed before the run): holds |z| >= 3; K1 \"one state 0.4\" median |z| >= 3; K2 \"0 dealt\" and \"two states 0.4\"\n  |z| >= 3 in at most 0.1 of their texts; power 0.5 x the median excess of \"one state 0.4\" at 0.8. \"one state 0.2\" is\n  printed, not a check. A failed check: under resolution, no word.\nDecision (fixed before the run): \"one setting\" when hands 2+3 holds (the sign of r says whether the knobs turn the same\n  way); \"two knobs\" when hands 2+3 is \"no\"; otherwise undecided. Hands 2 and 3 alone and hand 1 are reported, they do\n  not decide.",
+  "show": [
+   "pages",
+   "r",
+   "null mean",
+   "sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "e_i_one_knob.py",
+ "script sha256": "d043c9c1ab6bf643c9401ec986e334df8d66db499966eae8791d6ce1502e2624",
+ "seed": 2640
+}
+END REGISTRATION
+prediction (written before the run):
+  Controller (26 Oct): one state of the page predicts a positive correlation, two knobs ~0.
+  Mine (the agent's, before the run; none of these correlations seen): two knobs, |z| under 3 in hands 2+3; e is the
+    pen's material at the high sign and in the frame, i is the length of a stroke run inside one unit of the wheel, and I
+    see no reason for one setting to move both. Weakly held.
+  Calibration before the run (plants on the dealt hands, no manuscript number): median z of 4 texts, hands 2+3 / hand 2 / hand 3 /
+    hand 1: one state 0.2 4.3 / 3.2 / 2.9 / 4.2, one state 0.4 6.5 / 4.8 / 4.0 / 6.8, two states 0.4 -0.6 / 0.5 / -0.1 /
+    0.8, 0 dealt 0.0 / 0.3 / -0.5 / 0.8 (e_i_one_knob.py --calibrate, seed 2740).
+  Rules (fixed before the run): holds |z| >= 3; K1 "one state 0.4" median |z| >= 3; K2 "0 dealt" and "two states 0.4"
+    |z| >= 3 in at most 0.1 of their texts; power 0.5 x the median excess of "one state 0.4" at 0.8. "one state 0.2" is
+    printed, not a check. A failed check: under resolution, no word.
+  Decision (fixed before the run): "one setting" when hands 2+3 holds (the sign of r says whether the knobs turn the same
+    way); "two knobs" when hands 2+3 is "no"; otherwise undecided. Hands 2 and 3 alone and hand 1 are reported, they do
+    not decide.
+changes of the tool after an earlier look (known before this run):
+  none
+
+==============================================================================================================
+THE TOKENS (descriptive, no null)
+  hand 1: e tokens (words outside the a family) 8983, i tokens 1488, pages with both shifts 96
+  hand 2: e tokens (words outside the a family) 9252, i tokens 1554, pages with both shifts 46
+  hand 3: e tokens (words outside the a family) 9504, i tokens 2199, pages with both shifts 30
+
+==============================================================================================================
+CONTROL TABLE (e_i_one_knob): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      pages                          r                  null mean                         sd                     excess                          z
+  0 dealt                         16     61.000 [30.000 96.000]   -0.0109 [-0.1028 0.4297]   -0.0013 [-0.0072 0.0025]     0.1363 [0.1007 0.1893]   -0.0094 [-0.1012 0.4356]    -0.0503 [-0.7689 3.436]
+  one state 0.2                   16     61.000 [30.000 96.000]     0.4354 [0.2169 0.6924]   -0.0000 [-0.0065 0.0044]     0.1332 [0.1000 0.1884]     0.4364 [0.2171 0.6898]        3.532 [1.431 5.016]
+  one state 0.4                   16     61.000 [30.000 96.000]     0.7463 [0.6427 0.8574]    0.0005 [-0.0067 0.0074]     0.1331 [0.1007 0.1899]     0.7493 [0.6411 0.8566]        5.356 [4.104 7.394]
+  two states 0.2                  16     61.000 [30.000 96.000]    0.0103 [-0.1671 0.2429]   -0.0005 [-0.0062 0.0027]     0.1338 [0.0990 0.1894]    0.0121 [-0.1649 0.2429]      0.0827 [-1.343 1.665]
+  two states 0.4                  16     61.000 [30.000 96.000]   -0.0314 [-0.1956 0.3843]    0.0010 [-0.0023 0.0071]     0.1317 [0.1015 0.1888]   -0.0324 [-0.2027 0.3801]     -0.2267 [-1.368 2.031]
+  hands 2+3                        1                     76.000                     0.1597                     0.0020                     0.1141                     0.1577                      1.382
+  hand 2                           1                     46.000                     0.2643                    -0.0000                     0.1485                     0.2643                      1.780
+  hand 3                           1                     30.000                     0.0111                    -0.0006                     0.1801                     0.0117                     0.0649
+  hand 1                           1                     96.000                    -0.0154                     0.0013                     0.1019                    -0.0167                    -0.1642
+  hands 2+3 e every word (beside)     1                     76.000                     0.2182                    -0.0001                     0.1177                     0.2183                      1.855
+  hand 2 e every word (beside)     1                     46.000                     0.3080                    -0.0031                     0.1507                     0.3112                      2.064
+  hand 3 e every word (beside)     1                     30.000                     0.0696                    -0.0029                     0.1846                     0.0726                     0.3931
+  hand 1 e every word (beside)     1                     96.000                    -0.0287                     0.0001                     0.1033                    -0.0287                    -0.2780
+
+CHECKS (fixed in the registration)
+  K1         |z| >= 3 over one state 0.4 (median): median +5.356 of 16  -> pass
+  K2         |z| >= 3 over 0 dealt, two states 0.4 (at most 0.1): 1 of 32 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'one state 0.4', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: |z| >= 3 per unit)
+  hands 2+3            value +1.382  power 0.61, effect seen at power 0.4384 = 0.59 of the reference  -> weak (power 0.61 under 0.8)
+  hand 2               value +1.78  power 0.32, effect seen at power 0.5705 = 0.76 of the reference  -> weak (power 0.32 under 0.8)
+  hand 3               value +0.0649  power 0.18, effect seen at power 0.6918 = 0.92 of the reference  -> weak (power 0.18 under 0.8)
+  hand 1               value +0.1642  power 0.75, effect seen at power 0.3916 = 0.52 of the reference  -> weak (power 0.75 under 0.8)
+  VERDICT: weak
+  rule sha256 e45306f17df0297e5a05ba1cdbe5a996ee816b2af383064078640f913396a293, registered 2026-10-26T15:50:46Z; 88 rows, 37 s
+
+==============================================================================================================
+DECISION (the rule of the header)
+  weak  hands 2+3: weak (r +0.160)  hand 2: weak (r +0.264)  hand 3: weak (r +0.011)  hand 1: weak (r -0.015)
+  -> undecided
