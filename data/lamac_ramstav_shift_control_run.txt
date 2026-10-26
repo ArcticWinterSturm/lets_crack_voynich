@@ -116,6 +116,8 @@ before the verdict score was fixed (the Scorer's bits as the gain; same anneals)
 
 ######## further checks (25 and 26 Oct 2026, same frame, one part a run): the share of filler words, the order, the axes, the languages
 the reader of shift (order row, latin) reads up to 60 % filler words: 0.5 and 0.6 pass, 0.7 fails (planted key +0.045 under 0.05, 1 of 16), 0.85 fails; not I140's share of foreign pieces: ~85 % foreign pieces ~ 70 % filler words
+order ring3 and lattice at plant50: at the edge (11 of 16, found +0.057 / +0.058, planted +0.155 / +0.149); the manuscript under them stays within the null all the same
+threshold 0.05 bit a core; the null has no spread under the mixture (the pieces' share is the unigram of the text scored, the same for every shuffle), so the gate of 3 x spread is dead and the 0.05 decides
 caveat: the keys of the nulls come from the breaker (Scorer's bits), not from the mixture; at plant50 the planted key and shifts read the shuffled cores at 4.285 (probe, latin), the nulls' own keys at 4.341, so the found key's gain (+0.081) is in part the nulls' weaker keys; the planted key's gain over its own shuffled cores is +0.097
 the same mismatch fails cap1 in this frame (data/lamac_ramstav_fixed_control_run.txt); the manuscript's gains are about 0 either way
 

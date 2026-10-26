@@ -1,6 +1,9 @@
 lamac_ramstav.py --reading remotefox --variant shift on the manuscript, local x86_64, 25 and 26 Oct 2026; every run its own process, the full outputs below the table
 verdict = MixtureScore (a word a letter of the language or a foreign piece of the book), gain = nulls - text in bits per core; above the null = gain > max(0.05, 3 x spread) and the read stream not degenerate
 bound: the control of shift (latin, hands 2+3, order row) reads up to 60 % filler words (0.5 and 0.6 pass, 0.7 and 0.85 fail); plant50 passes in 8 of 9 languages (oldczech fails); order ring3, lattice and 2 homophones fail plant50: their manuscript rows say nothing
+the manuscript sits at F 0.85 to 0.95 like the nulls and like plant85: the signature of nothing readable under this reader; it says nothing about the regime of I140
+the spread of the page rows comes from 4 draws, which understate it 2.4 times (voynich-24 reran f85r1 with --draws 20: gain +0.133, spread 0.135, plainly within the null); read the spreads of the pages with that in mind
+threshold 0.05 bit a core; for the large texts the null has almost no spread under the mixture (the pieces' share is the unigram of the text scored), so the gate of 3 x spread is nearly dead and the 0.05 decides
 prediction of the review (voynich-24): no (the start of the word and its core are nearly bound across the book, a key turned per frame class would mix it); for the 18 runs of hands 2+3 and of the five pages together in nine languages and for f66r alone it was written after the run, before the numbers were read; the other runs printed it beforehand
 the runs started from 00:36 on (hands 1, 2, 3 alone and the plant50 checks in eight languages) ran on the code with the branch `fixed` added (cap1 in this frame), which changes nothing for shift
 
