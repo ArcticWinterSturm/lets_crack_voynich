@@ -672,7 +672,7 @@ Otázka RemoteFoxe: nastavuje se kolo na první písmeno řádku a je počet `e`
 
 **Výsledek: počet `e` je vlastnost stránky, ne řádku; nastavení, nebo slovník, nerozlišeno.** Platí i pro totéž slovo bez `e`, posouvá různá slova stránky spolu a má paměť jen na sousední stránku; volba `k`/`t` jde s ním, stránka tedy nastavuje jádro jako celek. Obrátka listu není skok ani spojitost nad rozlišením.
 
-**Meze:** posun přes řádky, korelace dvojic slov a autokorelace jsou míry dodatečné (bez pravidla předem); bloky po 3 řádcích kontroly neprošly; ruce 2 a 3 mají na obrátku málo folií. Šifra proti zvyku písaře je bez klíče nerozlišitelná.
+**Meze:** posun přes řádky, korelace dvojic slov a autokorelace jsou míry dodatečné (bez pravidla předem); bloky po 3 řádcích kontroly neprošly; ruce 2 a 3 mají na obrátku málo folií. Pod pracovní hypotézou (text je výstup šifry, písaři patří jen lokální chyby opisu) je to otisk nastavení šifry na stránku s malým krokem mezi stránkami (RemoteFox 6. 10.: „otáčeli stránkovým kolem o moc malý počet, jakože sudá, lichá, o jednu, o dvě doprava“; 26. 10.: „něco nám to říká o šifře, minimálně to, že pro tu konkrétní stránku produkuje nějaké artefakty“).
 
 **Soubory:** `scripts/gallows_e_setting.py`, `scripts/page_e_given_skeleton.py`, `scripts/page_turn_jump.py`, `scripts/page_autocorrelation.py`, `data/gallows_e_setting_run.txt`, `data/page_e_given_skeleton_run.txt`, `data/page_turn_jump_run.txt`, `data/page_autocorrelation_run.txt`, FAKTA I202.
 
