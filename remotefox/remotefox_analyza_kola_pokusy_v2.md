@@ -55,3 +55,14 @@ Předtesty 1 a 2 vlny 1. Nese znak navíc před řádkem informaci o slovech od 
 ### Geometrické hledání, vlna 1
 
 Běží; zadání = oddíl [Jak se to má vyzkoušet](remotefox_teorie.md#jak-se-to-ma-vyzkouset) na stránce teorie.
+
+## Slova kola, která text nepíše (26. 10., popis)
+
+RemoteFox: je na kole slovo, které se nepoužívá, ani jeho části? Slova prstenců 1, 3, 4 proti textu (jeho čtení kde je, EVA, bez f57v).
+
+**Výsledek:** 11 z 55 slov text nepíše ani celé, ani jako část: `soeos`, `soefchees`, `defo`, `rkedam`, `dkals`, `pchchy`, `shkeal`, `dydas`, `sher` (prstenec 1), `dkedar`, `deeodal` (prstenec 3); prstenec 4 text píše celý. Každé z nich se dá rozříznout na začátek a konec, které text zná (`rke|dam`, `dke|dar`, `pch|chy`, `dee|odal` …): pravé půlky jsou běžné konce slov (`dar` 731, `chy` 942, `al` 2 097), levé vzácné začátky (`rke` 1, `dk` 19). U dlouhých slov to přeházená písmena skoro nedají (`soefchees` 1 %, `rkedam` 13 %).
+
+**Meze:** popis bez registrace a bez nuly slov; směr (kniha skládá z kola, nebo kolo z knihy) to nerozhodne, to umí jen čtení zpět ve vlně 1. Podporuje kus „půlka za nití“.
+
+**Soubory:** výpočet Fable v rozhovoru 26. 10.; zápis `~/.claude` předávky (mimo repo).
+
