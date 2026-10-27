@@ -1648,7 +1648,7 @@ def power(args: argparse.Namespace) -> None:
     reader = Reader(world, args.tol, anchor=anchor)
     real = Wheel(world.real)
     draws = PLANT_DRAWS[0][1]
-    dealt = DealtWheels(real, keep=4 * draws)
+    dealt = DealtWheels(real, keep=2 * draws)
     fixed = None if anchor else [Wheel(gr.null_draw("wheel", page, world.real, k)[1]) for k in range(1, draws + 1)]
     for c, r in todo[len(record["plants"]) :]:
         rng = random.Random(f"{SEED} power {args.space} {c} {r}")
@@ -1665,6 +1665,8 @@ def power(args: argparse.Namespace) -> None:
         record["plants"].append({"class": c, "replicate": r, "machine": machine_index(args.space, machine), "excess": float(own[0] - np.mean(null)), "score": float(own[0]), "null sd": float(np.std(null, ddof=1)), "read": float(explained[0].mean()), "read back": back, "seconds": round(time.time() - started, 1)})
         if anchor:
             record["plants"][-1]["draws"] = dealt.draws(batch, draws)
+            real.spans.clear()
+            reader.ratio.clear()
         for wheel in nulls:
             wheel.spans.clear()
         progress.advance(1, f"class {c + 1}/{len(classes)}")
@@ -1983,7 +1985,7 @@ def used_size(space: str, limit: int) -> int:
 
 
 POWER_PLANT_SECONDS = 15.0
-POWER_ANCHOR_SECONDS = 20.0
+POWER_ANCHOR_SECONDS = 30.0
 POWER_ANCHOR_JOBS = "geo_readback2_power_anchor_jobs.txt"
 SIEVE_WRITER_SECONDS = 1.2
 
