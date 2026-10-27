@@ -19,7 +19,8 @@ RemoteFox 26. 10.: kolo jako bytecode pro interpret v C („nakrmíme program, k
 ## Co vyšlo
 
 - **Dvě vady opravené, přeměření slabé** ([I230](../EXPERIMENTY.md#interpret-wheel-vm-se-znamou-odpovedi-i230)): přetečení hlavičky přepisovalo registry prstenců 2 a 3 (fáze A pak čte zpět 0,70 místo 0,37); díry prstence 4 tiše psaly předchozí kus, proto `find` ven (132 192 z 347 004 živých programů patra 1, 38,1 %). Na jednom losu pravý program A 3., B 7., C 4.
-- **Síla, los 0** ([výpis](../../data/wheel_vm_power_try_run.txt)): čte 1 ze 3 losů. A: vítězí dvojče o osu vedle, čte zpět 0,069 při náhodě 0,061 (pravý program 0,208, strop 0,356). B: vítězí dvojče, 0,209 při náhodě 0,067 (pravý 0,383, strop 0,535). C: vítězí pravý program, 0,520 při náhodě 0,060. Losy 1 až 10 běží.
+- **Síla, los 0** ([výpis](../../data/wheel_vm_power_try_run.txt)): čte 1 ze 3 losů. A: vítězí dvojče o osu vedle, čte zpět 0,069 při náhodě 0,061 (pravý program 0,208, strop 0,356). B: vítězí dvojče, 0,209 při náhodě 0,067 (pravý 0,383, strop 0,535). C: vítězí pravý program, 0,520 při náhodě 0,060.
+- **Síla, losy 1 až 10** ([výpis](../../data/wheel_vm_power_run.txt)): vítěz čte v A 6 z 10, v B 3 z 10, v C 6 z 10; slučovač: nerozhodnuto (síla nedeklarovaná). Zatím nezapsané.
 - **Přeřazení patra 1 čtením zpět na jedné stránce nenese** (sonda c089d1f4, [výpis](../../data/wheel_vm_power_rerank_probe_run.txt), [mez](../../data/wheel_vm_power_rerank_probe_bound_run.txt)): Viterbi dekód pod bigramem je „latinský“ z konstrukce na každé stránce, i na náhodných slovech. Trigram, zisk trigramu nad bigramem a plochý dekód nevidí ani strop; latinský slovník strop vidí (z 3,99), ale dvojče dá nad pravý program (nejhorší −3,30). Na f66r (525 až 746 písmen) nevidí žádné skóre čtení s polovinou písmen špatně (z nejvýš 2,1). Dvojčata odliší jen jiný text téhož nastavení: ≥ 4 stránky na los.
 - **Kotvy `q`** ([výpis](../../data/q_anchor_sieve_run.txt)): `q` nenapíše 134 028 z 214 812 programů lidského prostoru (62,4 %), s prstencem 1 točeným pod 1|2|34 170 748 (79,5 %). Interpret po zavedení P-C hlásí 61 812 živých programů (commit eb984d00).
 
@@ -34,4 +35,4 @@ RemoteFox 26. 10.: kolo jako bytecode pro interpret v C („nakrmíme program, k
 - Scripty: `scripts/wheel_vm.py`, `scripts/wheel_vm.c`, `scripts/wheel_vm_lib.py`, `scripts/wheel_vm_known.py`, `scripts/wheel_vm_known_scribe.py`, `scripts/wheel_vm_power.py`, `scripts/wheel_vm_power_merge.py`, `scripts/wheel_vm_power_rerank_probe.py`, `scripts/q_anchor_sieve.py`.
 - FAKTA I230, I236; rodina úloh `wheel_vm_power` v `rodiny.toml`.
 
-Stav: **běží** (síla patra 1 přes losy 1 až 10); hrubá síla s interpretem čeká na sílu a na rozlišení dvojčat.
+Stav: **čeká na zápis** (síla patra 1 přes losy 1 až 10 doběhla; losy 11 až 20 se nepouštějí); hrubá síla s interpretem čeká na verdikt vlny 2 a na rozlišení dvojčat.
