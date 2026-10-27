@@ -1,0 +1,293 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+CONTROL box.control 0.1: wheel_vm_power_rerank_probe
+registered 2026-10-27T02:23:53Z before any measurement; rule sha256 4727fba9193ad453c63ef2a5019a383539eeef05a308dd1154191750768c639e
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "e899e36112ef328efa8ec79ccff38684caf887f57f2c9c172cea41e5a1fa301d",
+ "name": "wheel_vm_power_rerank_probe",
+ "plant": null,
+ "rule": {
+  "changes": "27 Oct, after the first run (every score of the four failed: ceiling z <= 0.8, the true program under its twin)\n  and the bound run (--bound: the true plain text against this null; tri and gain z 1.7-3.0 even on the perfect\n  text, lex z 17-31, at p 0.25 z 4.3-8.4, at p 0.5 0.9-1.7 with letters replaced one by one): lex (the bigram\n  decode, the share of letters covered by Latin words of 5-14 letters) added as a fifth score. Prediction for it:\n  the decode errs by words, not letters, so it keeps longer right runs than the bound's p 0.5: ceiling z >= 3 in B\n  and C (0.53, 0.50), A 1-3 (0.36); the true program over the twin in A (0.21 against 0.07) and B (0.38 against\n  0.21); random words z < 3. Nothing else changed.",
+  "checks": [
+   {
+    "candidates": "ceiling reads | tri",
+    "condition": "z >= 3",
+    "name": "tri: sees the ceiling",
+    "summary": "every"
+   },
+   {
+    "candidates": "true over twin | tri",
+    "condition": "value > 0",
+    "name": "tri: true over twin",
+    "summary": "every"
+   },
+   {
+    "candidates": "random words | tri",
+    "condition": "z < 3",
+    "name": "tri: quiet on random words",
+    "summary": "every"
+   },
+   {
+    "candidates": "ceiling reads | gain",
+    "condition": "z >= 3",
+    "name": "gain: sees the ceiling",
+    "summary": "every"
+   },
+   {
+    "candidates": "true over twin | gain",
+    "condition": "value > 0",
+    "name": "gain: true over twin",
+    "summary": "every"
+   },
+   {
+    "candidates": "random words | gain",
+    "condition": "z < 3",
+    "name": "gain: quiet on random words",
+    "summary": "every"
+   },
+   {
+    "candidates": "ceiling reads | flat tri",
+    "condition": "z >= 3",
+    "name": "flat tri: sees the ceiling",
+    "summary": "every"
+   },
+   {
+    "candidates": "true over twin | flat tri",
+    "condition": "value > 0",
+    "name": "flat tri: true over twin",
+    "summary": "every"
+   },
+   {
+    "candidates": "random words | flat tri",
+    "condition": "z < 3",
+    "name": "flat tri: quiet on random words",
+    "summary": "every"
+   },
+   {
+    "candidates": "ceiling reads | flat gain",
+    "condition": "z >= 3",
+    "name": "flat gain: sees the ceiling",
+    "summary": "every"
+   },
+   {
+    "candidates": "true over twin | flat gain",
+    "condition": "value > 0",
+    "name": "flat gain: true over twin",
+    "summary": "every"
+   },
+   {
+    "candidates": "random words | flat gain",
+    "condition": "z < 3",
+    "name": "flat gain: quiet on random words",
+    "summary": "every"
+   },
+   {
+    "candidates": "ceiling reads | lex",
+    "condition": "z >= 3",
+    "name": "lex: sees the ceiling",
+    "summary": "every"
+   },
+   {
+    "candidates": "true over twin | lex",
+    "condition": "value > 0",
+    "name": "lex: true over twin",
+    "summary": "every"
+   },
+   {
+    "candidates": "random words | lex",
+    "condition": "z < 3",
+    "name": "lex: quiet on random words",
+    "summary": "every"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "27 Oct: letters: segments() loses nothing; the decoded words hold fewer letters\n          than the plain text because a word decodes to the letters it took (the column is right, letters back is\n          per taken word). tri: ceiling z ~0 as in the first look (fails). gain: ceiling z >= 3 in B and C (0.5\n          read), A 2-4; true over twin in B, A open (the true program reads 0.21 at its found start, the twin 0.07);\n          random words z < 3. flat tri and flat gain: the flat decode reads less (letters back of the ceiling 0.1-0.3,\n          the bigram resolved the homophones); ceiling z >= 3 where it keeps >= 0.2; random words z < 3 unless the\n          settings searched on the random page favour it. If no score passes all three, the rerank has no measure.",
+  "show": [
+   "value",
+   "letters",
+   "null mean",
+   "null sd",
+   "z"
+  ]
+ },
+ "script": "wheel_vm_power_rerank_probe.py",
+ "script sha256": "8e92e318533ce44349ec75a5aebcd19b6e356de1dd09a43925216fd98b0d854f",
+ "seed": 0
+}
+END REGISTRATION
+prediction (written before the run):
+  27 Oct: letters: segments() loses nothing; the decoded words hold fewer letters
+            than the plain text because a word decodes to the letters it took (the column is right, letters back is
+            per taken word). tri: ceiling z ~0 as in the first look (fails). gain: ceiling z >= 3 in B and C (0.5
+            read), A 2-4; true over twin in B, A open (the true program reads 0.21 at its found start, the twin 0.07);
+            random words z < 3. flat tri and flat gain: the flat decode reads less (letters back of the ceiling 0.1-0.3,
+            the bigram resolved the homophones); ceiling z >= 3 where it keeps >= 0.2; random words z < 3 unless the
+            settings searched on the random page favour it. If no score passes all three, the rerank has no measure.
+changes of the tool after an earlier look (known before this run):
+  27 Oct, after the first run (every score of the four failed: ceiling z <= 0.8, the true program under its twin)
+    and the bound run (--bound: the true plain text against this null; tri and gain z 1.7-3.0 even on the perfect
+    text, lex z 17-31, at p 0.25 z 4.3-8.4, at p 0.5 0.9-1.7 with letters replaced one by one): lex (the bigram
+    decode, the share of letters covered by Latin words of 5-14 letters) added as a fifth score. Prediction for it:
+    the decode errs by words, not letters, so it keeps longer right runs than the bound's p 0.5: ceiling z >= 3 in B
+    and C (0.53, 0.50), A 1-3 (0.36); the true program over the twin in A (0.21 against 0.07) and B (0.38 against
+    0.21); random words z < 3. Nothing else changed.
+
+phase A seed 0: text latin_legenda_aurea; drawn start 1; twin = program 2 (direction -1 -> 1)
+  row                                rank   back flatbk start        z tri      z gain  z flat tri z flat gain       z lex
+  program 0                             2  0.208  0.103     0         0.17        0.15       -2.16       -0.02        4.50
+  program 2 (twin)                      1  0.069  0.069     5         0.38        0.50       -1.29        0.10        6.67
+  program 3                             3  0.107  0.086     1         0.34        0.32       -1.47        0.19        6.57
+  program 6                             5  0.206  0.152     2         0.12        0.38       -0.16        0.32        6.30
+  program 17                            4  0.107  0.086     1         0.34        0.32       -1.47        0.19        6.57
+  ceiling (ceiling reads)               -  0.356  0.229     1         0.07        0.77       -0.79        0.63        3.99
+  letters probe (ceiling): segments 562, decoded words 562 in 276 of 287 words; plain letters of the taken words 525; letters back 0.356 x plain = 187
+  random words page, program 0, its own search: start 2; z tri 1.87, z gain -0.16, z flat tri 1.62, z flat gain 0.80, z lex -0.66
+  random words page, program 2, its own search: start 7; z tri 2.24, z gain -0.44, z flat tri 3.00, z flat gain 0.27, z lex -0.42
+
+phase B seed 0: text latin_bernard_gordon_de_crisi; drawn start 8; twin = program 18 (shape thread -> ruler)
+  row                                rank   back flatbk start        z tri      z gain  z flat tri z flat gain       z lex
+  program 18 (twin)                     1  0.209  0.188     8         0.02        0.22       -1.57       -0.35        7.62
+  program 0                             2  0.383  0.286     8        -0.13       -0.04       -1.42       -0.66        4.31
+  program 1                             3  0.383  0.286     8        -0.13       -0.04       -1.42       -0.66        4.31
+  program 7                             4  0.385  0.255     8         0.18        0.32       -0.87       -0.25        3.98
+  program 13                            5  0.401  0.283     8        -0.35       -0.06       -1.07       -0.78        3.95
+  ceiling (ceiling reads)               -  0.535  0.393     8        -0.08       -0.00       -0.49       -0.16        5.21
+  letters probe (ceiling): segments 792, decoded words 792 in 275 of 287 words; plain letters of the taken words 746; letters back 0.535 x plain = 399
+  random words page, program 0, its own search: start 8; z tri 0.54, z gain -0.12, z flat tri 1.78, z flat gain 0.22, z lex 1.62
+  random words page, program 18, its own search: start 8; z tri -0.88, z gain -2.47, z flat tri 1.81, z flat gain -0.04, z lex -0.55
+
+phase C seed 0: text latin_aegidius_corboliensis_medicaminum; drawn start 11; twin = program 1 (counter glyph -> same)
+  row                                rank   back flatbk start        z tri      z gain  z flat tri z flat gain       z lex
+  program 0                             1  0.519  0.321    11         0.63        0.90       -1.32        0.22       10.55
+  program 1 (twin)                      2  0.519  0.321    11         0.63        0.90       -1.32        0.22       10.55
+  program 2                             3  0.519  0.317    11         0.63        0.89       -1.89        0.19       10.55
+  program 11                            4  0.526  0.333    11         0.62        0.92       -0.71        0.31       10.25
+  program 17                            5  0.034  0.044     6        -0.97       -0.06       -2.62        0.42        4.23
+  ceiling (ceiling reads)               -  0.497  0.321    11         0.25        0.68       -1.27        0.31       10.42
+  letters probe (ceiling): segments 657, decoded words 657 in 275 of 287 words; plain letters of the taken words 616; letters back 0.497 x plain = 306
+  random words page, program 0, its own search: start 10; z tri 0.65, z gain 0.29, z flat tri -1.38, z flat gain -1.23, z lex -0.54
+  random words page, program 1, its own search: start 10; z tri 0.65, z gain 0.29, z flat tri -1.38, z flat gain -1.23, z lex -0.54
+
+==============================================================================================================
+CONTROL TABLE (wheel_vm_power_rerank_probe): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                    letters                  null mean                    null sd                          z
+  ceiling reads | tri              3     -3.550 [-3.724 -3.515]              657 [562 792]     -3.532 [-3.810 -3.522]     0.2257 [0.1033 0.3423]    0.0682 [-0.0801 0.2533]
+  ceiling reads | gain             3  -0.3403 [-0.3887 -0.3265]              657 [562 792]  -0.5558 [-0.7952 -0.3252]     0.3288 [0.2787 0.5959]    0.6822 [-0.0041 0.7733]
+  ceiling reads | lex              3     0.2652 [0.1690 0.2770]              657 [562 792]     0.0167 [0.0154 0.0352]     0.0385 [0.0250 0.0442]       5.208 [3.990 10.423]
+  ceiling reads | flat tri         3     -5.540 [-6.077 -5.370]              651 [551 761]     -5.330 [-5.601 -5.188]     0.3738 [0.2655 0.3741]   -0.7887 [-1.274 -0.4859]
+  ceiling reads | flat gain        3  -0.5685 [-0.7769 -0.5195]              651 [551 761]   -0.9315 [-1.036 -0.4595]     0.6606 [0.6560 0.8395]    0.3090 [-0.1650 0.6280]
+  true over twin | tri             2  -0.1814 [-0.2085 -0.1544]                          -                          -                          -                          -
+  true over twin | gain            2  -0.3009 [-0.3451 -0.2567]                          -                          -                          -                          -
+  true over twin | flat tri        2   -0.3619 [-0.8752 0.1513]                          -                          -                          -                          -
+  true over twin | flat gain       2  -0.2153 [-0.3082 -0.1224]                          -                          -                          -                          -
+  true over twin | lex             2     -2.739 [-3.304 -2.173]                          -                          -                          -                          -
+  random words | tri               6     -3.475 [-3.546 -3.094]        93.500 [71.000 111]     -3.492 [-3.673 -3.374]     0.1522 [0.1109 0.1965]     0.6477 [-0.8782 2.240]
+  random words | gain              6  -0.3634 [-0.7426 -0.3172]        93.500 [71.000 111]  -0.3572 [-0.4658 -0.2606]     0.3310 [0.1951 0.4484]    -0.1380 [-2.470 0.2941]
+  random words | lex               6     0.0000 [0.0000 0.0704]        93.500 [71.000 111]     0.0141 [0.0099 0.0237]     0.0270 [0.0235 0.0359]    -0.5411 [-0.6598 1.616]
+  random words | flat tri          6     -4.664 [-5.860 -4.572]        85.000 [67.000 106]     -5.255 [-5.393 -5.234]     0.4324 [0.2100 0.4564]       1.698 [-1.379 3.005]
+  random words | flat gain         6   -0.5823 [-1.968 -0.0769]        85.000 [67.000 106]   -0.6525 [-1.072 -0.2470]     0.6240 [0.2877 0.7652]     0.0930 [-1.231 0.8034]
+  true over twin (not checked) | tri     1                     0.0000                          -                          -                          -                          -
+  true over twin (not checked) | gain     1                     0.0000                          -                          -                          -                          -
+  true over twin (not checked) | flat tri     1                     0.0000                          -                          -                          -                          -
+  true over twin (not checked) | flat gain     1                     0.0000                          -                          -                          -                          -
+  true over twin (not checked) | lex     1                     0.0000                          -                          -                          -                          -
+  phase A seed 00 | program 0 (the true program) | tri (beside)     1                     -3.440                        570                     -3.471                     0.1767                     0.1718
+  phase A seed 00 | program 0 (the true program) | gain (beside)     1                    -0.3339                        570                    -0.3725                     0.2572                     0.1504
+  phase A seed 00 | program 0 (the true program) | lex (beside)     1                     0.2474                        570                     0.0297                     0.0484                      4.500
+  phase A seed 00 | program 0 (the true program) | flat tri (beside)     1                     -5.958                        553                     -5.311                     0.2991                     -2.164
+  phase A seed 00 | program 0 (the true program) | flat gain (beside)     1                    -0.7488                        553                    -0.7320                     0.7119                    -0.0237
+  phase A seed 00 | program 2 (direction -1 -> 1) | tri (beside)     1                     -3.377                        567                     -3.417                     0.1042                     0.3803
+  phase A seed 00 | program 2 (direction -1 -> 1) | gain (beside)     1                    -0.2433                        567                    -0.3994                     0.3151                     0.4955
+  phase A seed 00 | program 2 (direction -1 -> 1) | lex (beside)     1                     0.3016                        567                     0.0252                     0.0414                      6.673
+  phase A seed 00 | program 2 (direction -1 -> 1) | flat tri (beside)     1                     -5.704                        553                     -5.349                     0.2762                     -1.288
+  phase A seed 00 | program 2 (direction -1 -> 1) | flat gain (beside)     1                    -0.8317                        553                    -0.9195                     0.8885                     0.0987
+  phase A seed 00 | program 3 (counter opposite -> same) | tri (beside)     1                     -3.373                        584                     -3.478                     0.3086                     0.3387
+  phase A seed 00 | program 3 (counter opposite -> same) | gain (beside)     1                    -0.2725                        584                    -0.5540                     0.8720                     0.3228
+  phase A seed 00 | program 3 (counter opposite -> same) | lex (beside)     1                     0.2414                        584                     0.0182                     0.0340                      6.565
+  phase A seed 00 | program 3 (counter opposite -> same) | flat tri (beside)     1                     -5.692                        568                     -5.254                     0.2975                     -1.470
+  phase A seed 00 | program 3 (counter opposite -> same) | flat gain (beside)     1                    -0.8718                        568                    -0.9998                     0.6834                     0.1872
+  phase A seed 00 | program 6 (place16 beak -> copy) | tri (beside)     1                     -3.482                        568                     -3.501                     0.1593                     0.1192
+  phase A seed 00 | program 6 (place16 beak -> copy) | gain (beside)     1                    -0.3382                        568                    -0.4532                     0.3049                     0.3773
+  phase A seed 00 | program 6 (place16 beak -> copy) | lex (beside)     1                     0.2060                        568                     0.0165                     0.0301                      6.295
+  phase A seed 00 | program 6 (place16 beak -> copy) | flat tri (beside)     1                     -5.504                        551                     -5.466                     0.2420                    -0.1593
+  phase A seed 00 | program 6 (place16 beak -> copy) | flat gain (beside)     1                    -0.5434                        551                    -0.6617                     0.3662                     0.3231
+  phase A seed 00 | program 17 (counter opposite -> glyph) | tri (beside)     1                     -3.373                        584                     -3.478                     0.3086                     0.3387
+  phase A seed 00 | program 17 (counter opposite -> glyph) | gain (beside)     1                    -0.2725                        584                    -0.5540                     0.8720                     0.3228
+  phase A seed 00 | program 17 (counter opposite -> glyph) | lex (beside)     1                     0.2414                        584                     0.0182                     0.0340                      6.565
+  phase A seed 00 | program 17 (counter opposite -> glyph) | flat tri (beside)     1                     -5.692                        568                     -5.254                     0.2975                     -1.470
+  phase A seed 00 | program 17 (counter opposite -> glyph) | flat gain (beside)     1                    -0.8718                        568                    -0.9998                     0.6834                     0.1872
+  phase B seed 00 | program 18 (shape thread -> ruler) | tri (beside)     1                     -3.457                        832                     -3.462                     0.1905                     0.0230
+  phase B seed 00 | program 18 (shape thread -> ruler) | gain (beside)     1                    -0.2898                        832                    -0.3500                     0.2718                     0.2217
+  phase B seed 00 | program 18 (shape thread -> ruler) | lex (beside)     1                     0.2608                        832                     0.0212                     0.0315                      7.615
+  phase B seed 00 | program 18 (shape thread -> ruler) | flat tri (beside)     1                     -5.488                        773                     -5.143                     0.2197                     -1.573
+  phase B seed 00 | program 18 (shape thread -> ruler) | flat gain (beside)     1                    -0.6851                        773                    -0.5323                     0.4361                    -0.3503
+  phase B seed 00 | program 0 (the true program) | tri (beside)     1                     -3.512                        798                     -3.493                     0.1386                    -0.1314
+  phase B seed 00 | program 0 (the true program) | gain (beside)     1                    -0.3011                        798                    -0.2939                     0.2042                    -0.0350
+  phase B seed 00 | program 0 (the true program) | lex (beside)     1                     0.2506                        798                     0.0336                     0.0503                      4.311
+  phase B seed 00 | program 0 (the true program) | flat tri (beside)     1                     -5.293                        754                     -5.039                     0.1788                     -1.421
+  phase B seed 00 | program 0 (the true program) | flat gain (beside)     1                    -0.6661                        754                    -0.3511                     0.4784                    -0.6584
+  phase B seed 00 | program 1 (counter glyph -> same) | tri (beside)     1                     -3.512                        798                     -3.493                     0.1386                    -0.1314
+  phase B seed 00 | program 1 (counter glyph -> same) | gain (beside)     1                    -0.3011                        798                    -0.2939                     0.2042                    -0.0350
+  phase B seed 00 | program 1 (counter glyph -> same) | lex (beside)     1                     0.2506                        798                     0.0336                     0.0503                      4.311
+  phase B seed 00 | program 1 (counter glyph -> same) | flat tri (beside)     1                     -5.293                        754                     -5.039                     0.1788                     -1.421
+  phase B seed 00 | program 1 (counter glyph -> same) | flat gain (beside)     1                    -0.6661                        754                    -0.3511                     0.4784                    -0.6584
+  phase B seed 00 | program 7 (place16 bench -> copy) | tri (beside)     1                     -3.478                        804                     -3.509                     0.1759                     0.1803
+  phase B seed 00 | program 7 (place16 bench -> copy) | gain (beside)     1                    -0.2820                        804                    -0.3646                     0.2622                     0.3153
+  phase B seed 00 | program 7 (place16 bench -> copy) | lex (beside)     1                     0.2425                        804                     0.0402                     0.0508                      3.983
+  phase B seed 00 | program 7 (place16 bench -> copy) | flat tri (beside)     1                     -5.450                        763                     -5.220                     0.2631                    -0.8749
+  phase B seed 00 | program 7 (place16 bench -> copy) | flat gain (beside)     1                    -0.5766                        763                    -0.4401                     0.5379                    -0.2536
+  phase B seed 00 | program 13 (place16 bench -> beak) | tri (beside)     1                     -3.502                        806                     -3.457                     0.1303                    -0.3465
+  phase B seed 00 | program 13 (place16 bench -> beak) | gain (beside)     1                    -0.2952                        806                    -0.2840                     0.1794                    -0.0624
+  phase B seed 00 | program 13 (place16 bench -> beak) | lex (beside)     1                     0.2357                        806                     0.0341                     0.0510                      3.953
+  phase B seed 00 | program 13 (place16 bench -> beak) | flat tri (beside)     1                     -5.488                        769                     -5.155                     0.3111                     -1.070
+  phase B seed 00 | program 13 (place16 bench -> beak) | flat gain (beside)     1                    -0.6106                        769                    -0.2841                     0.4167                    -0.7836
+  phase C seed 00 | program 0 (the true program) | tri (beside)     1                     -3.656                        659                     -3.855                     0.3148                     0.6336
+  phase C seed 00 | program 0 (the true program) | gain (beside)     1                    -0.3292                        659                    -0.8528                     0.5842                     0.8962
+  phase C seed 00 | program 0 (the true program) | lex (beside)     1                     0.2807                        659                     0.0167                     0.0250                     10.554
+  phase C seed 00 | program 0 (the true program) | flat tri (beside)     1                     -6.121                        658                     -5.648                     0.3587                     -1.320
+  phase C seed 00 | program 0 (the true program) | flat gain (beside)     1                    -0.8972                        658                     -1.065                     0.7715                     0.2177
+  phase C seed 00 | program 1 (counter glyph -> same) | tri (beside)     1                     -3.656                        659                     -3.855                     0.3148                     0.6336
+  phase C seed 00 | program 1 (counter glyph -> same) | gain (beside)     1                    -0.3292                        659                    -0.8528                     0.5842                     0.8962
+  phase C seed 00 | program 1 (counter glyph -> same) | lex (beside)     1                     0.2807                        659                     0.0167                     0.0250                     10.554
+  phase C seed 00 | program 1 (counter glyph -> same) | flat tri (beside)     1                     -6.121                        658                     -5.648                     0.3587                     -1.320
+  phase C seed 00 | program 1 (counter glyph -> same) | flat gain (beside)     1                    -0.8972                        658                     -1.065                     0.7715                     0.2177
+  phase C seed 00 | program 2 (counter glyph -> opposite) | tri (beside)     1                     -3.656                        659                     -3.855                     0.3154                     0.6334
+  phase C seed 00 | program 2 (counter glyph -> opposite) | gain (beside)     1                    -0.3292                        659                    -0.8593                     0.5930                     0.8940
+  phase C seed 00 | program 2 (counter glyph -> opposite) | lex (beside)     1                     0.2807                        659                     0.0167                     0.0250                     10.554
+  phase C seed 00 | program 2 (counter glyph -> opposite) | flat tri (beside)     1                     -6.161                        658                     -5.526                     0.3366                     -1.888
+  phase C seed 00 | program 2 (counter glyph -> opposite) | flat gain (beside)     1                    -0.8827                        658                     -1.033                     0.7821                     0.1921
+  phase C seed 00 | program 11 (count i ring -> i turn) | tri (beside)     1                     -3.653                        647                     -3.837                     0.2976                     0.6177
+  phase C seed 00 | program 11 (count i ring -> i turn) | gain (beside)     1                    -0.3417                        647                    -0.8338                     0.5321                     0.9247
+  phase C seed 00 | program 11 (count i ring -> i turn) | lex (beside)     1                     0.2689                        647                     0.0165                     0.0246                     10.248
+  phase C seed 00 | program 11 (count i ring -> i turn) | flat tri (beside)     1                     -5.996                        644                     -5.697                     0.4187                    -0.7128
+  phase C seed 00 | program 11 (count i ring -> i turn) | flat gain (beside)     1                    -0.8197                        644                     -1.092                     0.8695                     0.3132
+  phase C seed 00 | program 17 (direction 1 -> -1) | tri (beside)     1                     -4.001                        663                     -3.760                     0.2480                    -0.9715
+  phase C seed 00 | program 17 (direction 1 -> -1) | gain (beside)     1                    -0.4743                        663                    -0.4551                     0.3470                    -0.0555
+  phase C seed 00 | program 17 (direction 1 -> -1) | lex (beside)     1                     0.1403                        663                     0.0256                     0.0271                      4.227
+  phase C seed 00 | program 17 (direction 1 -> -1) | flat tri (beside)     1                     -6.411                        656                     -5.613                     0.3043                     -2.622
+  phase C seed 00 | program 17 (direction 1 -> -1) | flat gain (beside)     1                    -0.9434                        656                     -1.198                     0.6029                     0.4216
+
+CHECKS (fixed in the registration)
+  tri: sees the ceiling z >= 3 over ceiling reads | tri (every): worst -0.08008 of 3  -> FAIL
+  tri: true over twin value > 0 over true over twin | tri (every): worst -0.2085 of 2  -> FAIL
+  tri: quiet on random words z < 3 over random words | tri (every): worst +2.24 of 6  -> pass
+  gain: sees the ceiling z >= 3 over ceiling reads | gain (every): worst -0.004087 of 3  -> FAIL
+  gain: true over twin value > 0 over true over twin | gain (every): worst -0.3451 of 2  -> FAIL
+  gain: quiet on random words z < 3 over random words | gain (every): worst +0.2941 of 6  -> pass
+  flat tri: sees the ceiling z >= 3 over ceiling reads | flat tri (every): worst -1.274 of 3  -> FAIL
+  flat tri: true over twin value > 0 over true over twin | flat tri (every): worst -0.8752 of 2  -> FAIL
+  flat tri: quiet on random words z < 3 over random words | flat tri (every): worst +3.005 of 6  -> FAIL
+  flat gain: sees the ceiling z >= 3 over ceiling reads | flat gain (every): worst -0.165 of 3  -> FAIL
+  flat gain: true over twin value > 0 over true over twin | flat gain (every): worst -0.3082 of 2  -> FAIL
+  flat gain: quiet on random words z < 3 over random words | flat gain (every): worst +0.8034 of 6  -> pass
+  lex: sees the ceiling z >= 3 over ceiling reads | lex (every): worst +3.99 of 3  -> pass
+  lex: true over twin value > 0 over true over twin | lex (every): worst -3.304 of 2  -> FAIL
+  lex: quiet on random words z < 3 over random words | lex (every): worst +1.616 of 6  -> pass
+
+VERDICT (rule: z >= 3 per unit)
+  VERDICT: control failed (checks failed: tri: sees the ceiling, tri: true over twin, gain: sees the ceiling, gain: true over twin, flat tri: sees the ceiling, flat tri: true over twin, flat tri: quiet on random words, flat gain: sees the ceiling, flat gain: true over twin, lex: true over twin; the units' words are not a verdict)
+  rule sha256 4727fba9193ad453c63ef2a5019a383539eeef05a308dd1154191750768c639e, registered 2026-10-27T02:23:53Z; 135 rows, 972 s
+972 s

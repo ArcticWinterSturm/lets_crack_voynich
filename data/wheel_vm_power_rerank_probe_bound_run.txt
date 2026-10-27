@@ -1,0 +1,113 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+CONTROL box.control 0.1: wheel_vm_power_rerank_probe_bound
+registered 2026-10-27T02:23:53Z before any measurement; rule sha256 0ed54a85c58a176ef81ab06bb037597fb65498ba37900df142c0556d7a5b0104
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "e899e36112ef328efa8ec79ccff38684caf887f57f2c9c172cea41e5a1fa301d",
+ "name": "wheel_vm_power_rerank_probe_bound",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "plain p 0.50 | decoder | tri",
+    "condition": "z >= 3",
+    "name": "decoder, tri: sees a 0.5 reading",
+    "summary": "every"
+   },
+   {
+    "candidates": "plain p 0.50 | decoder | gain",
+    "condition": "z >= 3",
+    "name": "decoder, gain: sees a 0.5 reading",
+    "summary": "every"
+   },
+   {
+    "candidates": "plain p 0.50 | decoder | lex",
+    "condition": "z >= 3",
+    "name": "decoder, lex: sees a 0.5 reading",
+    "summary": "every"
+   },
+   {
+    "candidates": "plain p 0.50 | flat decoder | tri",
+    "condition": "z >= 3",
+    "name": "flat decoder, tri: sees a 0.5 reading",
+    "summary": "every"
+   },
+   {
+    "candidates": "plain p 0.50 | flat decoder | gain",
+    "condition": "z >= 3",
+    "name": "flat decoder, gain: sees a 0.5 reading",
+    "summary": "every"
+   },
+   {
+    "candidates": "plain p 0.50 | flat decoder | lex",
+    "condition": "z >= 3",
+    "name": "flat decoder, lex: sees a 0.5 reading",
+    "summary": "every"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "27 Oct: the perfect reading z >= 3 for tri and gain against the\n          bigram decoder's null (the null sd 0.2-0.3 bits a letter is wide, the true text is -3.2 against -3.5),\n          p 0.5 under 3 for both (it is about the ceilings, which gave 0.1 and 0.7); lex above both at p 0.5 if any\n          score carries, z 3-6. If p 0.5 is under 3 for every score, no score of one page's stream sees a 0.5\n          reading: the measure needs more text than a page, not another score.",
+  "show": [
+   "value",
+   "letters",
+   "null mean",
+   "null sd",
+   "z"
+  ]
+ },
+ "script": "wheel_vm_power_rerank_probe.py",
+ "script sha256": "8e92e318533ce44349ec75a5aebcd19b6e356de1dd09a43925216fd98b0d854f",
+ "seed": 0
+}
+END REGISTRATION
+prediction (written before the run):
+  27 Oct: the perfect reading z >= 3 for tri and gain against the
+            bigram decoder's null (the null sd 0.2-0.3 bits a letter is wide, the true text is -3.2 against -3.5),
+            p 0.5 under 3 for both (it is about the ceilings, which gave 0.1 and 0.7); lex above both at p 0.5 if any
+            score carries, z 3-6. If p 0.5 is under 3 for every score, no score of one page's stream sees a 0.5
+            reading: the measure needs more text than a page, not another score.
+changes of the tool after an earlier look (known before this run):
+  none
+lexicon: 53460 folded Latin words of 5-14 letters
+  phase A seed 0 (525 plain letters): tri p 0.00 z 3.0; gain p 0.00 z 2.9; lex p 0.00 z 19.4; tri p 0.25 z -8.6; gain p 0.25 z 1.1; lex p 0.25 z 6.3; tri p 0.50 z -18.0; gain p 0.50 z -0.5; lex p 0.50 z 1.6; flat tri p 0.00 z 8.0; flat gain p 0.00 z 1.8; flat lex p 0.00 z nan; flat tri p 0.25 z 3.9; flat gain p 0.25 z 1.0; flat lex p 0.25 z nan; flat tri p 0.50 z 0.8; flat gain p 0.50 z 0.4; flat lex p 0.50 z nan
+  phase B seed 0 (746 plain letters): tri p 0.00 z 2.1; gain p 0.00 z 2.0; lex p 0.00 z 16.7; tri p 0.25 z -4.3; gain p 0.25 z 0.1; lex p 0.25 z 4.3; tri p 0.50 z -7.9; gain p 0.50 z -1.1; lex p 0.50 z 0.9; flat tri p 0.00 z 5.7; flat gain p 0.00 z 1.2; flat lex p 0.00 z nan; flat tri p 0.25 z 1.5; flat gain p 0.25 z 0.2; flat lex p 0.25 z nan; flat tri p 0.50 z -1.5; flat gain p 0.50 z -0.5; flat lex p 0.50 z nan
+  phase C seed 0 (616 plain letters): tri p 0.00 z 1.7; gain p 0.00 z 1.7; lex p 0.00 z 31.2; tri p 0.25 z -2.2; gain p 0.25 z 0.6; lex p 0.25 z 8.4; tri p 0.50 z -5.1; gain p 0.50 z 0.1; lex p 0.50 z 1.7; flat tri p 0.00 z 6.4; flat gain p 0.00 z 1.5; flat lex p 0.00 z 53.2; flat tri p 0.25 z 2.9; flat gain p 0.25 z 0.7; flat lex p 0.25 z 16.6; flat tri p 0.50 z 0.1; flat gain p 0.50 z 0.2; flat lex p 0.50 z 2.1
+
+==============================================================================================================
+CONTROL TABLE (wheel_vm_power_rerank_probe_bound): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                    letters                  null mean                    null sd                          z
+  plain p 0.00 | decoder | tri     3     -3.213 [-3.226 -3.051]              616 [525 746]     -3.532 [-3.810 -3.522]     0.2257 [0.1033 0.3423]        2.133 [1.707 2.986]
+  plain p 0.00 | decoder | gain     3     0.2507 [0.1991 0.3430]              616 [525 746]  -0.5558 [-0.7952 -0.3252]     0.3288 [0.2787 0.5959]        2.032 [1.669 2.894]
+  plain p 0.00 | decoder | lex     3     0.7708 [0.7638 0.7955]              616 [525 746]     0.0167 [0.0154 0.0352]     0.0385 [0.0250 0.0442]     19.431 [16.657 31.180]
+  plain p 0.25 | decoder | tri     3     -4.493 [-4.548 -4.413]              616 [525 746]     -3.532 [-3.810 -3.522]     0.2257 [0.1033 0.3423]     -4.256 [-8.619 -2.156]
+  plain p 0.25 | decoder | gain     3  -0.2897 [-0.4654 -0.2576]              616 [525 746]  -0.5558 [-0.7952 -0.3252]     0.3288 [0.2787 0.5959]      0.5535 [0.1077 1.070]
+  plain p 0.25 | decoder | lex     3     0.2273 [0.2239 0.2571]              616 [525 746]     0.0167 [0.0154 0.0352]     0.0385 [0.0250 0.0442]        6.277 [4.273 8.432]
+  plain p 0.50 | decoder | tri     3     -5.379 [-5.550 -5.318]              616 [525 746]     -3.532 [-3.810 -3.522]     0.2257 [0.1033 0.3423]    -7.912 [-17.975 -5.082]
+  plain p 0.50 | decoder | gain     3  -0.6987 [-0.7531 -0.6856]              616 [525 746]  -0.5558 [-0.7952 -0.3252]     0.3288 [0.2787 0.5959]    -0.4656 [-1.136 0.0707]
+  plain p 0.50 | decoder | lex     3     0.0764 [0.0584 0.0781]              616 [525 746]     0.0167 [0.0154 0.0352]     0.0385 [0.0250 0.0442]       1.629 [0.9338 1.672]
+  plain p 0.00 | flat decoder | tri     3     -3.213 [-3.226 -3.051]              616 [525 746]     -5.330 [-5.601 -5.188]     0.3738 [0.2655 0.3741]        6.352 [5.714 7.974]
+  plain p 0.00 | flat decoder | gain     3     0.2507 [0.1991 0.3430]              616 [525 746]   -0.9315 [-1.036 -0.4595]     0.6606 [0.6560 0.8395]        1.471 [1.215 1.802]
+  plain p 0.00 | flat decoder | lex     3     0.7708 [0.7638 0.7955]              616 [525 746]     0.0000 [0.0000 0.0043]     0.0000 [0.0000 0.0149]     53.169 [53.169 53.169]
+  plain p 0.25 | flat decoder | tri     3     -4.512 [-4.644 -4.286]              616 [525 746]     -5.330 [-5.601 -5.188]     0.3738 [0.2655 0.3741]        2.912 [1.455 3.933]
+  plain p 0.25 | flat decoder | gain     3  -0.3542 [-0.4208 -0.2845]              616 [525 746]   -0.9315 [-1.036 -0.4595]     0.6606 [0.6560 0.8395]     0.7331 [0.1594 0.9863]
+  plain p 0.25 | flat decoder | lex     3     0.2516 [0.1609 0.2533]              616 [525 746]     0.0000 [0.0000 0.0043]     0.0000 [0.0000 0.0149]     16.621 [16.621 16.621]
+  plain p 0.50 | flat decoder | tri     3     -5.567 [-5.733 -5.129]              616 [525 746]     -5.330 [-5.601 -5.188]     0.3738 [0.2655 0.3741]     0.0902 [-1.455 0.7584]
+  plain p 0.50 | flat decoder | gain     3  -0.7939 [-0.8616 -0.6786]              616 [525 746]   -0.9315 [-1.036 -0.4595]     0.6606 [0.6560 0.8395]    0.2080 [-0.5061 0.3855]
+  plain p 0.50 | flat decoder | lex     3     0.0751 [0.0357 0.0895]              616 [525 746]     0.0000 [0.0000 0.0043]     0.0000 [0.0000 0.0149]        2.111 [2.111 2.111]
+
+CHECKS (fixed in the registration)
+  decoder, tri: sees a 0.5 reading z >= 3 over plain p 0.50 | decoder | tri (every): worst -17.97 of 3  -> FAIL
+  decoder, gain: sees a 0.5 reading z >= 3 over plain p 0.50 | decoder | gain (every): worst -1.136 of 3  -> FAIL
+  decoder, lex: sees a 0.5 reading z >= 3 over plain p 0.50 | decoder | lex (every): worst +0.9338 of 3  -> FAIL
+  flat decoder, tri: sees a 0.5 reading z >= 3 over plain p 0.50 | flat decoder | tri (every): worst -1.455 of 3  -> FAIL
+  flat decoder, gain: sees a 0.5 reading z >= 3 over plain p 0.50 | flat decoder | gain (every): worst -0.5061 of 3  -> FAIL
+  flat decoder, lex: sees a 0.5 reading z >= 3 over plain p 0.50 | flat decoder | lex (every): worst +nan of 3  -> FAIL
+
+VERDICT (rule: z >= 3 per unit)
+  VERDICT: control failed (checks failed: decoder, tri: sees a 0.5 reading, decoder, gain: sees a 0.5 reading, decoder, lex: sees a 0.5 reading, flat decoder, tri: sees a 0.5 reading, flat decoder, gain: sees a 0.5 reading, flat decoder, lex: sees a 0.5 reading; the units' words are not a verdict)
+  rule sha256 0ed54a85c58a176ef81ab06bb037597fb65498ba37900df142c0556d7a5b0104, registered 2026-10-27T02:23:53Z; 54 rows, 361 s
+362 s

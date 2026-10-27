@@ -1,0 +1,246 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+CONTROL box.control 0.1: wheel_vm_power_rerank
+registered 2026-10-27T01:36:01Z before any measurement; rule sha256 015ce33fdf9f199ed7a1c5a1e16c2963caf8d5e99427b77666a75b0bac2b578d
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_draw",
+ "measure sha256": "b13b651ff06c5f07771dfce7c07ee5762d664c2401a03a53183d087f2afce4d7",
+ "name": "wheel_vm_power_rerank",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "calibration p 0.3",
+    "condition": "z >= 3",
+    "name": "the scorer sees a 0.3 reading",
+    "summary": "every"
+   },
+   {
+    "candidates": "ceiling reads",
+    "condition": "z >= 3",
+    "name": "the scorer sees the ceiling",
+    "summary": "every"
+   }
+  ],
+  "holds": "reads new >= 1",
+  "power": null,
+  "prediction": "27 Oct, from the try of seed 0 and the proposal: calibration z at p 0.3 between\n          3 and 6 (a rough estimate: about 1 bit per letter of trigram gain over 17 classes, 2500 letters, about p^3\n          of the trigrams whole), at p 0.2 about 2, at p 0.5 and over under 1; the ceiling rows z >= 3 in all three\n          draws (ceilings 0.36, 0.53, 0.50). A: the true program above the direction twin by z, but at its found\n          start it reads 0.21: reads new 0. B: the true program (thread) above the ruler twin by z and reads 0.38:\n          reads new 1. C: unchanged, reads 1. So reads 2/3 under the new order against 1/3 under the excess; the\n          start remains the open half (A).",
+  "show": [
+   "value",
+   "letters",
+   "slips",
+   "null mean",
+   "null sd",
+   "z",
+   "true rank",
+   "true rank new",
+   "winner is true",
+   "winner is true new",
+   "twin",
+   "twin new",
+   "winner back",
+   "winner back new",
+   "chance new",
+   "reads",
+   "reads new",
+   "winner z",
+   "true z",
+   "ceiling",
+   "ceiling z",
+   "start right",
+   "programs scored"
+  ]
+ },
+ "script": "wheel_vm_power_rerank.py",
+ "script sha256": "afc5ae5a745123b42c09a7acbdd89035777dc9e176829b348fbfe8d8a884b81c",
+ "seed": 0
+}
+END REGISTRATION
+prediction (written before the run):
+  27 Oct, from the try of seed 0 and the proposal: calibration z at p 0.3 between
+            3 and 6 (a rough estimate: about 1 bit per letter of trigram gain over 17 classes, 2500 letters, about p^3
+            of the trigrams whole), at p 0.2 about 2, at p 0.5 and over under 1; the ceiling rows z >= 3 in all three
+            draws (ceilings 0.36, 0.53, 0.50). A: the true program above the direction twin by z, but at its found
+            start it reads 0.21: reads new 0. B: the true program (thread) above the ruler twin by z and reads 0.38:
+            reads new 1. C: unchanged, reads 1. So reads 2/3 under the new order against 1/3 under the excess; the
+            start remains the open half (A).
+changes of the tool after an earlier look (known before this run):
+  none
+
+inputs: 3 complete draws from 8 inputs; the shards ran wheel_vm_power.py 7f3ff771d2ec, this one is dd7948fb4852: every draw is redrawn and checked by its fingerprint
+top 10 by excess scored a draw; 12 pages of random words a program; 100 shuffles a calibration row; trigram over 2221753 letters of 24 Latin texts
+
+CALIBRATION: the plain text of every draw with a share p of its letters replaced by a random class; value = mean log2 P per letter under the trigram, z against the letters shuffled
+  phase A seed 0 (2500 letters): p 0.0: -3.219 z  35.1; p 0.1: -3.764 z  29.1; p 0.2: -4.325 z  23.6; p 0.3: -4.676 z  18.1; p 0.4: -5.027 z  12.8; p 0.5: -5.485 z   6.4; p 0.7: -6.142 z   1.8; p 1.0: -6.468 z  -0.8
+  phase B seed 0 (2500 letters): p 0.0: -3.076 z  39.4; p 0.1: -3.695 z  31.7; p 0.2: -4.180 z  23.7; p 0.3: -4.556 z  18.1; p 0.4: -5.086 z  10.1; p 0.5: -5.385 z   8.8; p 0.7: -6.005 z   3.5; p 1.0: -6.521 z  -0.4
+  phase C seed 0 (2500 letters): p 0.0: -3.187 z  40.3; p 0.1: -3.734 z  29.1; p 0.2: -4.367 z  23.2; p 0.3: -4.700 z  18.1; p 0.4: -5.179 z  13.0; p 0.5: -5.349 z   9.9; p 0.7: -6.090 z   2.0; p 1.0: -6.455 z   0.8
+
+DRAWS: programs by excess (rank, excess) and by the trigram (z against the program on random-words pages), letters back of each at its found settings
+
+seed 0
+phase A: text latin_legenda_aurea; drawn start 1; ceiling 0.356 (chance 0.076) z 0.1
+  prog rank   excess      z   back chance reads start  program
+     2    1   4948.6    0.4  0.069  0.061     0     5  direction -1 -> 1
+     0    2   4947.6    0.2  0.208  0.072     0     0  the true program
+     3    3   4943.6    0.3  0.107  0.061     0     1  counter opposite -> same
+    17    4   4943.6    0.3  0.107  0.061     0     1  counter opposite -> glyph
+     6    5   4943.5    0.1  0.206  0.070     0     2  place16 beak -> copy
+     1    6   4924.5    0.4  0.076  0.050     0    15  discs 1|2|34 -> 12|34
+     7    7   4924.4    0.3  0.154  0.051     0     4  place16 beak -> bench
+    48    8   4923.8   -0.4  0.072  0.055     0    15  discs 1|2|34 -> 12|34, counter opposite -> same
+    18    9   4665.3   -1.9  0.122  0.067     0    14  quarters none -> per letter
+     5   10   4621.5    1.1  0.238  0.055     0     1  shape ruler -> thread
+  new order by z: 5 1 2 3 17 7 0 6 48 18; old winner 2, new winner 5
+  winner by the trigram another program (shape ruler -> thread); start 1 (drawn 1)
+    line  1  B 26 / 33
+      plain n ec lu fan ar iai nf am ant
+      read  m ri ~  let cu ~   ti er ere
+    line  2  B 12 / 65
+      plain ca stit at e m se  d c a
+      read  cu stis us e n tue d e d
+    line  3  B 61 / 62
+      plain sti  t as  et i am loc ia  b
+      read  tine t ati et i co ine nic ~
+    line  4  B 51 / 51
+      plain ol et  i nfa mi am i ng en sf
+      read  ri tet i net ri um i nf en ~ 
+    line  5  B 35 / 38
+      plain et ul  an ti u mco n cu
+      read  e  cor et s  e sfu s fe
+    line  6  B 61 / 61
+      plain rs usf it  adfo rn ic em d
+      read  ra nte isi usco ri c  am a
+
+seed 0
+phase B: text latin_bernard_gordon_de_crisi; drawn start 8; ceiling 0.535 (chance 0.087) z -0.1
+  prog rank   excess      z   back chance reads start  program
+    18    1   6370.2    0.0  0.209  0.067     0     8  shape thread -> ruler
+     0    2   5998.7   -0.1  0.383  0.079     1     8  the true program
+     1    3   5998.7   -0.1  0.383  0.079     1     8  counter glyph -> same
+     7    4   5994.4    0.2  0.385  0.075     1     8  place16 bench -> copy
+    13    5   5993.4   -0.3  0.401  0.078     1     8  place16 bench -> beak
+    23    6   5927.0   -1.8  0.056  0.063     0     4  direction 1 -> -1
+     6    7   5712.3    0.3  0.137  0.074     0     9  step -17 letter -> +17 letter
+    25    8   5712.3    0.3  0.137  0.074     0     9  discs 12|34 -> 1|2|34
+     4    9   5590.8    0.0  0.087  0.056     0     9  step -17 letter -> +1 letter
+     5   10   5589.5   -0.2  0.070  0.062     0     9  step -17 letter -> -1 letter
+  new order by z: 6 25 7 4 18 0 1 5 13 23; old winner 18, new winner 6
+  winner by the trigram another program (step -17 letter -> +17 letter); start 9 (drawn 8)
+    line  1  B 66 / 15
+      plain c afitul  um m cuo ddo c etnat  uram
+      read  a cudenti si ~ um  cum e eroscu sium
+    line  2  B 30 / 63
+      plain et nume   rumd  ie rum cr eti   c orumn 
+      read  et nescec urumd ie cum o  rebei c oraton
+    line  3  B 8 / 57
+      plain ume ruse tsu ffici enci ad   ie r    umcr
+      read  ame sume ati ~     etdi tatu me sfer umes
+    line  4  B 60 / 60
+      plain e tico  rum h  abe tur f e rh unc
+      read  d oriun in  ag ad  eto e d mi ina
+    line  5  B 38 / 48
+      plain mo dumd ie rum  cued amestcr etic ac 
+      read  ta tec  in tetu mali tiadic  leri ori
+    line  6  B 10 / 26
+      plain ued amn oncr   etica     cue da  mindic at
+      read  ter ter timcur eretorida cud scu llaman at
+
+seed 0
+phase C: text latin_aegidius_corboliensis_medicaminum; drawn start 11; ceiling 0.497 (chance 0.058) z 0.3
+  prog rank   excess      z   back chance reads start  program
+     0    1   4538.6    0.6  0.519  0.060     1    11  the true program
+     1    2   4538.6    0.6  0.519  0.060     1    11  counter glyph -> same
+     2    3   4538.6    0.6  0.519  0.060     1    11  counter glyph -> opposite
+    11    4   4479.3    0.6  0.526  0.063     1    11  count i ring -> i turn
+    17    5   4402.5   -1.0  0.034  0.060     0     6  direction 1 -> -1
+     8    6   3930.0   -0.3  0.435  0.050     1    11  place16 bench -> copy
+    14    7   3884.4   -2.9  0.399  0.062     1    11  place16 bench -> beak
+    42    8   3596.9   -1.6  0.045  0.062     0     1  quarters none -> per letter, output graph -> ring1, shape beak -> ruler, step align letter -> align word
+     7    9   3463.3   -0.6  0.036  0.070     0    16  shape beak -> ruler
+    10   10   3415.8   -1.2  0.373  0.063     1    11  count i ring -> i state
+  new order by z: 0 1 2 11 8 7 17 10 42 14; old winner 0, new winner 0
+  winner by the trigram the true program; start 11 (drawn 11)
+    line  1  B 11 / 21
+      plain s unt fil ul en om e nas tif
+      read  r uma fll um e  rm e nus tif
+    line  2  B 41 / 39
+      plain t icita t   e t rahe  nt e sad
+      read  a sciss cia e t oraue nt e rad
+    line  3  B 29 / 32
+      plain m e  n struu m claudu nt matr ic
+      read  i fe n strui m cuaudi nt matr ic
+    line  4  B 24 / 27
+      plain is m a na nt e ssa n  gui n
+      read  is r a nd nt e stu mo nui n
+    line  5  B 15 / 4
+      plain eu e nasc  on st ringe nd umr
+      read  et e ntusc on os singe nd umo
+    line  6  B 26 / 20
+      plain e um a ti      co sfr oh i
+      read  e um ~ cumicon d  i   tc h
+
+SUMMARY: reads under the old order (excess) and the new (trigram z), Wilson 95 %
+  phase A: 1 draws; reads old 0/1, new 0/1 [0.00, 0.79]; winner the true program old 0, new 0; true rank new median 7; ceiling z median 0.1
+  phase B: 1 draws; reads old 0/1, new 0/1 [0.00, 0.79]; winner the true program old 0, new 0; true rank new median 6; ceiling z median -0.1
+  phase C: 1 draws; reads old 1/1, new 1/1 [0.21, 1.00]; winner the true program old 1, new 1; true rank new median 1; ceiling z median 0.3
+  phase all: 3 draws; reads old 1/3, new 1/3 [0.06, 0.79]; winner the true program old 1, new 1; true rank new median 6; ceiling z median 0.1
+
+==============================================================================================================
+CONTROL TABLE (wheel_vm_power_rerank): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                    letters                      slips                  null mean                    null sd                          z                  true rank              true rank new             winner is true         winner is true new                       twin                   twin new                winner back            winner back new                 chance new                      reads                  reads new                   winner z                     true z                    ceiling                  ceiling z                start right            programs scored
+  calibration p 0.0                3     -3.187 [-3.219 -3.076]           2500 [2500 2500]     0.0000 [0.0000 0.0000]     -5.272 [-5.363 -5.225]     0.0545 [0.0540 0.0585]     39.437 [35.096 40.285]                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  calibration p 0.1                3     -3.734 [-3.764 -3.695]           2500 [2500 2500]     0.0000 [0.0000 0.0000]     -5.383 [-5.444 -5.357]     0.0548 [0.0532 0.0588]     29.092 [29.051 31.750]                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  calibration p 0.2                3     -4.325 [-4.367 -4.180]           2500 [2500 2500]     0.0000 [0.0000 0.0000]     -5.537 [-5.612 -5.526]     0.0536 [0.0513 0.0568]     23.623 [23.239 23.685]                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  calibration p 0.3                3     -4.676 [-4.700 -4.556]           2500 [2500 2500]     0.0000 [0.0000 0.0000]     -5.616 [-5.630 -5.574]     0.0526 [0.0507 0.0564]     18.051 [18.051 18.109]                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  calibration p 0.4                3     -5.086 [-5.179 -5.027]           2500 [2500 2500]     0.0000 [0.0000 0.0000]     -5.793 [-5.830 -5.744]     0.0597 [0.0501 0.0650]     12.833 [10.130 12.982]                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  calibration p 0.5                3     -5.385 [-5.485 -5.349]           2500 [2500 2500]     0.0000 [0.0000 0.0000]     -5.892 [-5.959 -5.857]     0.0584 [0.0579 0.0614]        8.761 [6.375 9.927]                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  calibration p 0.7                3     -6.090 [-6.142 -6.005]           2500 [2500 2500]     0.0000 [0.0000 0.0000]     -6.206 [-6.238 -6.202]     0.0560 [0.0541 0.0588]        1.968 [1.764 3.509]                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  calibration p 1.0                3     -6.468 [-6.521 -6.455]           2500 [2500 2500]     0.0000 [0.0000 0.0000]     -6.497 [-6.499 -6.431]     0.0542 [0.0485 0.0563]   -0.4496 [-0.7706 0.7963]                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  ceiling reads                    3     -3.550 [-3.724 -3.515]              657 [562 792]     12.000 [11.000 12.000]     -3.532 [-3.810 -3.522]     0.2257 [0.1033 0.3423]    0.0682 [-0.0801 0.2533]                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase A seed 00                  1                          -                          -                          -                          -                          -                          -                      2.000                      7.000                     0.0000                     0.0000                      1.000                      1.000                     0.0686                     0.2381                     0.0552                     0.0000                     0.0000                      1.140                     0.1718                     0.3562                     0.0682                     0.0000                     10.000
+  phase B seed 00                  1                          -                          -                          -                          -                          -                          -                      2.000                      6.000                     0.0000                     0.0000                      1.000                      1.000                     0.2091                     0.1367                     0.0737                     0.0000                     0.0000                     0.3342                    -0.1314                     0.5349                    -0.0801                      1.000                     10.000
+  phase C seed 00                  1                          -                          -                          -                          -                          -                          -                      1.000                      1.000                      1.000                      1.000                     0.0000                     0.0000                     0.5195                     0.5195                     0.0601                      1.000                      1.000                     0.6336                     0.6336                     0.4968                     0.2533                      1.000                     10.000
+  phase A seed 00 | program 0 (the true program) (beside)     1                     -3.440                        570                     11.000                     -3.471                     0.1767                     0.1718                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase A seed 00 | program 1 (discs 1|2|34 -> 12|34) (beside)     1                     -3.458                        574                     11.000                     -3.535                     0.1781                     0.4305                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase A seed 00 | program 2 (direction -1 -> 1) (beside)     1                     -3.377                        567                     11.000                     -3.417                     0.1042                     0.3803                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase A seed 00 | program 3 (counter opposite -> same) (beside)     1                     -3.373                        584                     11.000                     -3.478                     0.3086                     0.3387                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase A seed 00 | program 6 (place16 beak -> copy) (beside)     1                     -3.482                        568                     11.000                     -3.501                     0.1593                     0.1192                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase A seed 00 | program 7 (place16 beak -> bench) (beside)     1                     -3.435                        573                     11.000                     -3.498                     0.1942                     0.3253                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase A seed 00 | program 17 (counter opposite -> glyph) (beside)     1                     -3.373                        584                     11.000                     -3.478                     0.3086                     0.3387                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase A seed 00 | program 18 (quarters none -> per letter) (beside)     1                     -3.541                        649                      6.000                     -3.334                     0.1119                     -1.859                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase A seed 00 | program 48 (discs 1|2|34 -> 12|34, counter opposite -> same) (beside)     1                     -3.484                        585                     11.000                     -3.411                     0.1768                    -0.4108                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase A seed 00 | program 5 (shape ruler -> thread) (beside)     1                     -3.411                        513                     17.000                     -3.734                     0.2840                      1.140                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase B seed 00 | program 18 (shape thread -> ruler) (beside)     1                     -3.457                        832                      9.000                     -3.462                     0.1905                     0.0230                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase B seed 00 | program 0 (the true program) (beside)     1                     -3.512                        798                     12.000                     -3.493                     0.1386                    -0.1314                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase B seed 00 | program 1 (counter glyph -> same) (beside)     1                     -3.512                        798                     12.000                     -3.493                     0.1386                    -0.1314                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase B seed 00 | program 4 (step -17 letter -> +1 letter) (beside)     1                     -3.572                        847                     14.000                     -3.580                     0.2077                     0.0389                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase B seed 00 | program 5 (step -17 letter -> -1 letter) (beside)     1                     -3.561                        807                     16.000                     -3.535                     0.1211                    -0.2107                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase B seed 00 | program 6 (step -17 letter -> +17 letter) (beside)     1                     -3.475                        814                     12.000                     -3.533                     0.1756                     0.3342                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase B seed 00 | program 7 (place16 bench -> copy) (beside)     1                     -3.478                        804                     12.000                     -3.509                     0.1759                     0.1803                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase B seed 00 | program 13 (place16 bench -> beak) (beside)     1                     -3.502                        806                     12.000                     -3.457                     0.1303                    -0.3465                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase B seed 00 | program 23 (direction 1 -> -1) (beside)     1                     -3.768                        796                     12.000                     -3.496                     0.1504                     -1.808                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase B seed 00 | program 25 (discs 12|34 -> 1|2|34) (beside)     1                     -3.475                        814                     12.000                     -3.533                     0.1756                     0.3342                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase C seed 00 | program 0 (the true program) (beside)     1                     -3.656                        659                      9.000                     -3.855                     0.3148                     0.6336                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase C seed 00 | program 1 (counter glyph -> same) (beside)     1                     -3.656                        659                      9.000                     -3.855                     0.3148                     0.6336                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase C seed 00 | program 2 (counter glyph -> opposite) (beside)     1                     -3.656                        659                      9.000                     -3.855                     0.3154                     0.6334                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase C seed 00 | program 8 (place16 bench -> copy) (beside)     1                     -3.758                        686                     14.000                     -3.691                     0.2381                    -0.2814                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase C seed 00 | program 10 (count i ring -> i state) (beside)     1                     -4.368                        681                     17.000                     -4.024                     0.2908                     -1.183                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase C seed 00 | program 11 (count i ring -> i turn) (beside)     1                     -3.653                        647                      9.000                     -3.837                     0.2976                     0.6177                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase C seed 00 | program 14 (place16 bench -> beak) (beside)     1                     -3.806                        703                     13.000                     -3.432                     0.1269                     -2.949                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase C seed 00 | program 17 (direction 1 -> -1) (beside)     1                     -4.001                        663                      9.000                     -3.760                     0.2480                    -0.9715                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase C seed 00 | program 7 (shape beak -> ruler) (beside)     1                     -3.441                        623                     42.000                     -3.328                     0.1806                    -0.6248                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+  phase C seed 00 | program 42 (quarters none -> per letter, output graph -> ring1, shape beak -> ruler, step align letter -> align word) (beside)     1                     -3.551                        790                     20.000                     -3.372                     0.1124                     -1.589                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -                          -
+
+CHECKS (fixed in the registration)
+  the scorer sees a 0.3 reading z >= 3 over calibration p 0.3 (every): worst +18.05 of 3  -> pass
+  the scorer sees the ceiling z >= 3 over ceiling reads (every): worst -0.08008 of 3  -> FAIL
+
+VERDICT (rule: reads new >= 1 per unit)
+  phase A seed 00      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase B seed 00      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase C seed 00      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads new >= 1)
+  VERDICT: control failed (checks failed: the scorer sees the ceiling; the units' words are not a verdict)
+  rule sha256 015ce33fdf9f199ed7a1c5a1e16c2963caf8d5e99427b77666a75b0bac2b578d, registered 2026-10-27T01:36:01Z; 60 rows, 682 s
+682 s
