@@ -9,6 +9,7 @@ import dataclasses
 import pytest
 
 from box import control
+from box import sources
 from box.control.run import normal_cdf
 from box.control.rule import verify_header
 
@@ -83,6 +84,15 @@ def test_header_carries_the_hash_and_an_edit_is_caught():
     assert run.sha != control.Control("test", dataclasses.replace(RULE, holds="z >= 2"), echo, seed=1).sha
     with pytest.raises(ValueError, match="does not match its hash"):
         verify_header(header.replace('"holds": "z >= 3"', '"holds": "z >= 2"'))
+
+
+def test_the_registration_carries_the_sources_and_a_new_alphabet_is_a_new_registration():
+    run = control.Control("test", RULE, echo, seed=1)
+    assert run.registration["sources"] == sources.fingerprint() and run.registration["sources"]["alphabet"] == sources.CANON.describe()
+    before = sources.Alphabet(sh_letters=sources.alphabet.SH_BEFORE_26OCT)
+    old = control.Control("test", RULE, echo, seed=1, alphabet=before)
+    assert old.registration["sources"]["alphabet"].endswith("sh bench s|r|d") and old.sha != run.sha
+    assert control.Control("test", RULE, echo, seed=1, alphabet=sources.RS_HOOK).sha != run.sha
 
 
 def test_post_hoc_rows_never_enter_a_check():

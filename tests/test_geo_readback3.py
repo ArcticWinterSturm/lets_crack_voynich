@@ -179,15 +179,53 @@ def test_the_registration_holds_his_words_and_the_controllers_reading_apart():
     assert {c.name for c in g3.RULE.checks} >= {"plants read back", "plants above their floor + 50", "Timm held out below the other seeds' floor + 50"}
 
 
-def test_every_job_line_runs_geo_readback3_under_its_own_name():
+@pytest.mark.parametrize("files, prefix", [("geo_readback3", "geo_readback3_3aq_"), ("geo_readback3b", "geo_readback3b_3aq_")])
+def test_every_job_line_runs_geo_readback3_under_its_own_name(files, prefix):
     data = Path(__file__).resolve().parent.parent / "data"
-    lines = (data / "geo_readback3_controls_jobs.txt").read_text().splitlines() + (data / "geo_readback3_manuscript_jobs.txt").read_text().splitlines()
+    lines = (data / f"{files}_controls_jobs.txt").read_text().splitlines() + (data / f"{files}_manuscript_jobs.txt").read_text().splitlines()
     names = []
     for line in lines:
         job = shlex.split(line)
         assert lamac_queue.SCRIPTS[job[0]] == "geo_readback3.py" and job[1] in ("run", "power")
         names.append(lamac_queue.job_name(job))
-        assert names[-1] == job[job.index("--job") + 1] and names[-1].startswith("geo_readback3_3aq_")
+        assert names[-1] == job[job.index("--job") + 1] and names[-1].startswith(prefix)
     assert len(names) == len(set(names))
     runs = sum(1 for line in lines if " run " in line)
     assert runs == sum(g3.parts_for(text) * (1 + sum(n for _, n in g2.draws_of(text))) for text in g3.texts())
+
+
+def test_f66r_without_its_sh_words_reads_bit_for_bit_as_under_the_nine_readings(world, page, monkeypatch):
+    from box import sources
+
+    lines = gr.f66r.lines
+    before = sources.Alphabet(sh_letters=sources.alphabet.SH_BEFORE_26OCT)
+    monkeypatch.setattr(gr.f66r, "lines", lambda reading="remotefox", alphabet=None: lines(reading, before))
+    nine = gr.Page.of_f66r()
+    monkeypatch.undo()
+    sh = [["sh" in "".join(w.variants) for w in line] for line in gr.f66r.lines()]
+    pairs = [(a, b, s) for la, lb, ls in zip(nine.lines, page.lines, sh) for a, b, s in zip(la, lb, ls)]
+    assert len(pairs) == sum(map(len, page.lines)) and all(a == b for a, b, s in pairs if not s)
+    assert sum(1 for a, b, s in pairs if s and a != b) > 0
+    drop = [[w for w, s in zip(line, ls) if not s] for line, ls in zip(page.lines, sh)]
+    drop_nine = [[w for w, s in zip(line, ls) if not s] for line, ls in zip(nine.lines, sh)]
+    wheel = g3.Wheel3(world.real)
+    for machine in list(g2.PLANTS["2a"].values())[:2]:
+        members = list(g2.space_members("2aq", machine.batch.geometry))[:12]
+        a, ra = g3.Reader3(world, anchor=True).run(page.with_lines(drop), wheel, machine.batch, members)
+        b, rb = g3.Reader3(world, anchor=True).run(nine.with_lines(drop_nine), wheel, machine.batch, members)
+        assert a.tobytes() == b.tobytes() and ra.tobytes() == rb.tobytes()
+
+
+def test_the_floor_refuses_checkpoints_read_under_other_sources(tmp_path):
+    import json
+    import geo_readback3_floor as floor
+    from box import sources
+
+    def written(name, found):
+        record = {"mode": "power", "registration": "x", "finished": True, "plants": []}
+        (tmp_path / name).write_text(json.dumps(record | ({} if found is None else {"sources": found})))
+        return str(tmp_path / name)
+
+    floor.index_files([written("a.json", sources.fingerprint())])
+    with pytest.raises(ValueError, match="none recorded"):
+        floor.index_files([written("a.json", sources.fingerprint()), written("old.json", None)])

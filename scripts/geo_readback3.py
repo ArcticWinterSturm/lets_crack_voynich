@@ -67,7 +67,7 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3.py jobs
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3.py show > geo_readback3_show_run.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3.py run --text plantC1 --searches real --shard 0 --shards 4 --checkpoint x.json
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3_floor.py checkpoints/geo_readback3_*.json > geo_readback3_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3_floor.py checkpoints/geo_readback3b_*.json > geo_readback3b_run.txt
 """
 
 from __future__ import annotations
@@ -669,7 +669,7 @@ def run(args: argparse.Namespace) -> None:
     batches = assignment(args.shards, args.limit)[args.shard]
     machines = shard_machines(batches)
     path = Path(args.checkpoint) if args.checkpoint else None
-    record = g2.load(path, box.sha, args.job) or {"space": SPACE, "text": args.text, "shard": args.shard, "shards": args.shards, "limit": args.limit, "batches": list(batches), "registration": box.sha, "searches": {}}
+    record = g2.load(path, box.sha, args.job) or {"space": SPACE, "text": args.text, "shard": args.shard, "shards": args.shards, "limit": args.limit, "batches": list(batches), "registration": box.sha, "sources": box.registration["sources"], "searches": {}}
     state: dict[str, dict] = {}
     for name, got in record["searches"].items():
         state[name] = {"scores": g2.decode_array(got["scores"]), "read": g2.decode_array(got["read"], np.uint8) / 255, "done": got["done"], "seconds": got["seconds"], "languages": got.get("languages")}
@@ -740,7 +740,7 @@ def power(args: argparse.Namespace) -> None:
     classes = power_classes()
     lo, hi = len(classes) * args.shard // args.shards, len(classes) * (args.shard + 1) // args.shards
     path = Path(args.checkpoint) if args.checkpoint else None
-    record = g2.load(path, box.sha, args.job) or {"space": SPACE, "mode": "power", "shard": args.shard, "shards": args.shards, "registration": box.sha, "plants": []}
+    record = g2.load(path, box.sha, args.job) or {"space": SPACE, "mode": "power", "shard": args.shard, "shards": args.shards, "registration": box.sha, "sources": box.registration["sources"], "plants": []}
 
     def checkpoint() -> None:
         if path is not None:
@@ -906,17 +906,21 @@ def show(args: argparse.Namespace) -> None:
 
 
 def jobs(args: argparse.Namespace) -> None:
-    """The job files (not queued): the controls (Timm x 5, the full plants against 10 dealt wheels, the power plants) and f66r against its three nulls x 20."""
+    """
+    The job files (not queued): the controls (Timm x 5, the full plants against 10 dealt wheels, the power plants)
+    and f66r against its three nulls x 20. Names geo_readback3b_* since the canon of 26 Oct (sh with y, a new
+    registration); the first run was geo_readback3_3aq_* (geo_readback3_controls / manuscript_jobs.txt).
+    """
     controls, manuscript = [], []
     for text in texts():
         searches = ["real"] + [f"{family}:{k}" for family, draws in g2.draws_of(text) for k in range(1, draws + 1)]
         parts = parts_for(text)
         for search_name in searches:
             for shard in range(parts):
-                line = f"geo_readback3: run --text {text} --searches {search_name} --shard {shard} --shards {parts} --job geo_readback3_{SPACE}_{text}_{search_name.replace(':', '')}_{shard:02d}"
+                line = f"geo_readback3: run --text {text} --searches {search_name} --shard {shard} --shards {parts} --job geo_readback3b_{SPACE}_{text}_{search_name.replace(':', '')}_{shard:02d}"
                 (manuscript if text == "manuscript" else controls).append(line)
     shards = power_parts()
-    controls += [f"geo_readback3: power --shard {shard} --shards {shards} --job geo_readback3_{SPACE}_power_{shard:02d}" for shard in range(shards)]
+    controls += [f"geo_readback3: power --shard {shard} --shards {shards} --job geo_readback3b_{SPACE}_power_{shard:02d}" for shard in range(shards)]
     for path, lines in ((args.out, controls), (args.out_manuscript, manuscript)):
         Path(path).write_text("\n".join(lines) + "\n")
         print(f"{len(lines)} jobs -> {path}")
@@ -941,8 +945,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--tol", type=float, default=gr.TOL)
     p.add_argument("--checkpoint", default=None)
     p.add_argument("--job", default=None)
-    p.add_argument("--out", default="geo_readback3_controls_jobs.txt")
-    p.add_argument("--out-manuscript", default="geo_readback3_manuscript_jobs.txt")
+    p.add_argument("--out", default="geo_readback3b_controls_jobs.txt")
+    p.add_argument("--out-manuscript", default="geo_readback3b_manuscript_jobs.txt")
     args = p.parse_args()
     if args.mode == "run" and args.text not in texts():
         p.error(f"--text {args.text} is not a text of {SPACE}: {', '.join(texts())}")

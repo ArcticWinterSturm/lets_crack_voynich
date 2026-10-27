@@ -20,6 +20,9 @@ Changes   as registered in geo_readback2 before any pool run (its CHANGES): the 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2b_2a_power_* checkpoints/geo_readback2b_2b_power_* checkpoints/geo_readback2b_*_sieve_* checkpoints/geo_readback2b2_2aq_plant* checkpoints/geo_readback2b2_2aq_timm* > geo_readback2b2_floor2_run.txt
   (the controls alone; with phase C2's checkpoints of 2aq, manuscript and beside, f66r is reported)
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2b_2a_power_* checkpoints/geo_readback2b_2b_power_* checkpoints/geo_readback2b_*_sieve_* checkpoints/geo_readback2c_* > geo_readback2c_run.txt
+  (phases B2 / C2 again under the canon of 26 Oct, sh a bench with s, r, d or y: jobs geo_readback2c_*; the
+  checkpoints of geo_readback2b2_* were read under the nine readings of sh and are refused, require_sources)
 """
 
 from __future__ import annotations
@@ -136,23 +139,44 @@ RULE = control.Rule(
 )
 
 
+def require_sources(path: str, found: dict | None) -> None:
+    """
+    Fail loud on a checkpoint read under other sources than the ones read now (box.sources.fingerprint: the
+    alphabet and the reading layer): its scores belong to another reading of the page and of the plants' truth.
+
+    Raises:
+        ValueError: A checkpoint without sources (before they entered the registration) or with other ones.
+    """
+    current = sources.fingerprint()
+    if found != current:
+        raise ValueError(f"{path}: a checkpoint read under other sources ({described(found)}), not the current ones ({described(current)}): run its job again")
+
+
+def described(found: dict | None) -> str:
+    return "none recorded" if found is None else f"{found['alphabet']}, reading layer {found['sha256'][:12]}"
+
+
 def index_files(paths: list[str]) -> tuple[dict, dict, dict, dict | None]:
     """
     The checkpoints by kind: searches {(space, text): {search: {shard: path}}}, power and sieve records, beside.
     Phase A = the registration of the power and sieve checkpoints (and its Timm of 2a / 2b); every other checkpoint
-    (phases B2 / C2 under the anchor, Timm of 2aq among them) under one other registration.
+    (phases B2 / C2 under the anchor, Timm of 2aq among them) under one other registration, read under the
+    current sources (require_sources). Phase A's sources are printed, not required: it ran before they were
+    recorded, under the alphabet of its own day.
     """
     searches: dict = {}
     power_records: dict = {space: [] for space in g2.ALL_SPACES}
     sieve_records: dict = {space: [] for space in g2.ALL_SPACES}
     beside_record = None
     registration_of: dict[str, str] = {}
+    sources_of: dict[str, dict | None] = {}
     registration_a: set[str] = set()
     for path in paths:
         record = json.loads(Path(path).read_text())
         if not record.get("finished"):
             raise ValueError(f"{path}: not finished")
         registration_of[path] = str(record.get("registration"))
+        sources_of[path] = record.get("sources")
         mode = record.get("mode", "run")
         if mode == "power":
             registration_a.add(registration_of[path])
@@ -171,8 +195,12 @@ def index_files(paths: list[str]) -> tuple[dict, dict, dict, dict | None]:
     for phase, found in registrations.items():
         if len(found) > 1:
             raise ValueError(f"phase {phase} checkpoints of {len(found)} registrations: {', '.join(f'{sha[:12]} ({p})' for sha, p in found.items())}")
+    for path, sha in registration_of.items():
+        if sha not in registration_a:
+            require_sources(path, sources_of[path])
     for phase, found in registrations.items():
-        print(f"geo_readback2 registration of phase {phase}: {next(iter(found), 'none')}")
+        first = next(iter(found.values()), None)
+        print(f"geo_readback2 registration of phase {phase}: {next(iter(found), 'none')}; sources {described(sources_of[first]) if first else 'none'}")
     return searches, power_records, sieve_records, beside_record
 
 

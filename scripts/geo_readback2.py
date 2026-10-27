@@ -1535,7 +1535,10 @@ def load(path: Path | None, registration: str, job: str | None = None) -> dict |
     if path is None or not path.exists():
         return None
     record = json.loads(path.read_text())
-    return record if record.get("registration") == registration else None
+    if record.get("registration") != registration:
+        print(f"{path}: a checkpoint of registration {str(record.get('registration'))[:12]}, not {registration[:12]}: not resumed, the job starts afresh", file=sys.stderr, flush=True)
+        return None
+    return record
 
 
 def run(args: argparse.Namespace) -> None:
@@ -1552,7 +1555,7 @@ def run(args: argparse.Namespace) -> None:
     machines = shard_machines(args.space, batches)
     size = len(machines)
     path = Path(args.checkpoint) if args.checkpoint else None
-    record = load(path, box.sha, args.job) or {"space": args.space, "text": args.text, "shard": args.shard, "shards": args.shards, "limit": args.limit, "batches": list(batches), "registration": box.sha, "searches": {}}
+    record = load(path, box.sha, args.job) or {"space": args.space, "text": args.text, "shard": args.shard, "shards": args.shards, "limit": args.limit, "batches": list(batches), "registration": box.sha, "sources": box.registration["sources"], "searches": {}}
     state: dict[str, dict] = {}
     for name, got in record["searches"].items():
         state[name] = {"scores": decode_array(got["scores"]), "read": decode_array(got["read"], np.uint8) / 255, "done": got["done"], "seconds": got["seconds"], "languages": got.get("languages")}
@@ -1616,7 +1619,7 @@ def power(args: argparse.Namespace) -> None:
     classes = power_classes(args.space)
     lo, hi = len(classes) * args.shard // args.shards, len(classes) * (args.shard + 1) // args.shards
     path = Path(args.checkpoint) if args.checkpoint else None
-    record = load(path, box.sha, args.job) or {"space": args.space, "mode": "power", "shard": args.shard, "shards": args.shards, "registration": box.sha, "plants": []}
+    record = load(path, box.sha, args.job) or {"space": args.space, "mode": "power", "shard": args.shard, "shards": args.shards, "registration": box.sha, "sources": box.registration["sources"], "plants": []}
 
     def checkpoint() -> None:
         if path is not None:
@@ -1681,7 +1684,7 @@ def sieve(args: argparse.Namespace) -> None:
     writers = sieve_writers(args.space)
     lo, hi = len(writers) * args.shard // args.shards, len(writers) * (args.shard + 1) // args.shards
     path = Path(args.checkpoint) if args.checkpoint else None
-    record = load(path, box.sha, args.job) or {"space": args.space, "mode": "sieve", "shard": args.shard, "shards": args.shards, "registration": box.sha, "writers": []}
+    record = load(path, box.sha, args.job) or {"space": args.space, "mode": "sieve", "shard": args.shard, "shards": args.shards, "registration": box.sha, "sources": box.registration["sources"], "writers": []}
 
     def checkpoint() -> None:
         if path is not None:
@@ -1737,7 +1740,7 @@ def beside(args: argparse.Namespace) -> None:
     uniform = Model(np.full(NPLACE, 1 / NPLACE, dtype=np.float32), np.full((NPLACE, NPLACE), 1 / NPLACE, dtype=np.float32), ((1, 1.0),))
     wheels = [Wheel(world.real)] + [Wheel(world.real.shuffled(random.Random(SEED + 7000 + k), f"null{k}")) for k in range(1, args.nulls + 1)]
     path = Path(args.checkpoint) if args.checkpoint else None
-    record = {"mode": "beside", "registration": box.sha, "spaces": {}}
+    record = {"mode": "beside", "registration": box.sha, "sources": box.registration["sources"], "spaces": {}}
     total = sum(batch_limit(space, args.limit) for space in VERDICT_SPACES) * len(wheels)
     progress = report.Progress(report.job_name(path), total=total, part="beside", unit="batch")
     for space in VERDICT_SPACES:
@@ -1983,9 +1986,10 @@ def jobs(args: argparse.Namespace) -> None:
 
 def jobs2(args: argparse.Namespace) -> None:
     """
-    The job files of phases B2 and C2 under the anchor (not queued; new names geo_readback2b2_*, the old files
-    stay): B2 = the plants and Timm's five seeds of 2aq, each against its 10 conditioned dealt wheels; C2 = f66r
-    with its three null families x 20 and `beside`.
+    The job files of phases B2 and C2 under the anchor (not queued): B2 = the plants and Timm's five seeds of 2aq,
+    each against its 10 conditioned dealt wheels; C2 = f66r with its three null families x 20 and `beside`. Names
+    geo_readback2c_* and files geo_readback2_rerun_*_jobs.txt since the canon of 26 Oct (sh with y, a new
+    registration); the first run of B2 / C2 was geo_readback2b2_* (geo_readback2_phaseB2 / C2_jobs.txt).
     """
     phase_b2, phase_c2 = [], []
     for space in VERDICT_SPACES:
@@ -1994,10 +1998,10 @@ def jobs2(args: argparse.Namespace) -> None:
             parts = parts_for(space, text)
             for search in searches:
                 for shard in range(parts):
-                    line = f"geo_readback2: run --space {space} --text {text} --searches {search} --shard {shard} --shards {parts} --job geo_readback2b2_{space}_{text}_{search.replace(':', '')}_{shard:02d}"
+                    line = f"geo_readback2: run --space {space} --text {text} --searches {search} --shard {shard} --shards {parts} --job geo_readback2c_{space}_{text}_{search.replace(':', '')}_{shard:02d}"
                     (phase_c2 if text == "manuscript" else phase_b2).append(line)
-    phase_c2.append("geo_readback2: beside --job geo_readback2b2_beside_q")
-    for path, lines in (("geo_readback2_phaseB2_jobs.txt", phase_b2), ("geo_readback2_phaseC2_jobs.txt", phase_c2)):
+    phase_c2.append("geo_readback2: beside --job geo_readback2c_beside_q")
+    for path, lines in (("geo_readback2_rerun_controls_jobs.txt", phase_b2), ("geo_readback2_rerun_manuscript_jobs.txt", phase_c2)):
         Path(path).write_text("\n".join(lines) + "\n")
         print(f"{len(lines)} jobs -> {path}")
 

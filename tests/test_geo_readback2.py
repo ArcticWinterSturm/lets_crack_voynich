@@ -148,6 +148,16 @@ def test_the_job_files_of_phases_b2_and_c2_run_every_text_of_2aq_under_new_names
     assert len(c2) == expected["manuscript"] + 1 and c2[-1].endswith("--job geo_readback2b2_beside_q")
 
 
+def test_the_rerun_of_b2_and_c2_is_the_first_run_under_names_of_its_own():
+    data = Path(__file__).resolve().parent.parent / "data"
+    for first, rerun in (("phaseB2", "rerun_controls"), ("phaseC2", "rerun_manuscript")):
+        old = (data / f"geo_readback2_{first}_jobs.txt").read_text()
+        new = (data / f"geo_readback2_{rerun}_jobs.txt").read_text()
+        assert new == old.replace("--job geo_readback2b2_", "--job geo_readback2c_")
+        names = [lamac_queue.job_name(shlex.split(line)) for line in new.splitlines()]
+        assert len(names) == len(set(names)) and all(name.startswith("geo_readback2c_") for name in names)
+
+
 def test_the_exact_reading_of_beside_finds_a_machine_that_wrote_the_words(world):
     wheel = g2.Wheel(world.real)
     batch = g2.Batch("letter", "thread", "after", "one", "T34", "r3", "e", "letter", "drawn")
@@ -177,6 +187,25 @@ def test_the_floor_reads_the_jobs_under_their_registration(tmp_path):
     assert "Timm at the null (margin share" not in floor.RULE.prediction and "five seeds" in floor.RULE.changes
     assert {c.name for c in floor.RULE.checks} >= {"plants above their floor + 50", "plants read back"}
     assert "the floor is per machine" in floor.RULE.changes
+
+
+def write_run(path, registration, found):
+    record = {"mode": "run", "space": "2aq", "text": "plantA1", "shard": 0, "shards": 4, "registration": registration, "finished": True, "searches": {}}
+    path.write_text(json.dumps(record | ({} if found is None else {"sources": found})))
+    return str(path)
+
+
+def test_the_floor_refuses_checkpoints_of_phases_b_c_read_under_other_sources(tmp_path):
+    import geo_readback2_floor as floor
+    from box import sources
+
+    phase_a = str(write_record(tmp_path / "a.json", "x"))
+    floor.index_files([phase_a, write_run(tmp_path / "b.json", "y", sources.fingerprint())])
+    with pytest.raises(ValueError, match="other sources \\(none recorded\\)"):
+        floor.index_files([phase_a, write_run(tmp_path / "c.json", "y", None)])
+    nine = sources.fingerprint(sources.Alphabet(sh_letters=sources.alphabet.SH_BEFORE_26OCT))
+    with pytest.raises(ValueError, match="sh bench s\\|r\\|d, "):
+        floor.index_files([phase_a, write_run(tmp_path / "d.json", "y", nine)])
 
 
 def floor_measure_with_winner(floor, truth, winner):

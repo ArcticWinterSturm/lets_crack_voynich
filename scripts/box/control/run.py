@@ -32,6 +32,7 @@ from collections.abc import Mapping
 from collections.abc import Callable
 from collections.abc import Iterable
 
+from box import sources
 from box.control.rule import END
 from box.control.rule import Rule
 from box.control.plant import Book
@@ -86,11 +87,13 @@ class Control:
     A control run. name: the family or script; rule: the Rule; measure: the family's measure, called as
     measure(data, rng) on every row (data is whatever the family hands to it: a Written, tokens ...); seed: the
     seed of `rng`, the stream the family and the box draw from in the order they are called; spec: the PlantSpec
-    of the plants (None: no plant); script: the file of the family (its sha256 goes into the registration).
+    of the plants (None: no plant); script: the file of the family (its sha256 goes into the registration);
+    alphabet: the alphabet the family reads in (box.sources.fingerprint of it goes into the registration, so a
+    new canon or reading is a new registration and a checkpoint of the old one is not resumed).
     side_rng is a second stream for post hoc rows, so that they never move the numbers of the registered ones.
     """
 
-    def __init__(self, name: str, rule: Rule, measure: Measure, seed: int, spec: PlantSpec | None = None, script: str | Path | None = None) -> None:
+    def __init__(self, name: str, rule: Rule, measure: Measure, seed: int, spec: PlantSpec | None = None, script: str | Path | None = None, alphabet: sources.Alphabet = sources.CANON) -> None:
         self.name = name
         self._rule = rule
         self.measure = measure
@@ -108,6 +111,7 @@ class Control:
             "script sha256": file_sha(Path(script)) if script else None,
             "seed": seed,
             "plant": spec.as_dict() if spec else None,
+            "sources": sources.fingerprint(alphabet),
         }
         self.sha = rules.registration_sha(self.registration)
         self.registered_at: str | None = None

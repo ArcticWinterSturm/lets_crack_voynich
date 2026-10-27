@@ -13,7 +13,7 @@ Proč: dvakrát kontrola prošla jen svou konstrukcí. Hrubá síla s3c losovala
 |---|---|
 | `measure(data, rng) -> dict` (nebo dataclass): čísla jedné položky; buď s vlastní nulou a `z`, nebo jen hodnotu a nulu udělá krabička (`value=`, `null_draws=`) | každý řádek změřený stejným kódem: plant, negativní stroje, nuly, rukopis, řádky vedle (rs_hook), dodatečné řádky |
 | `generate(plant, rng) -> Written`: co mechanismus rodiny udělá s otevřeným textem (z `plant.plain`, `plant.layout` přes `control.write(...)` s vlastním kodérem, nebo úpravou `plant.base`) | plant ve tvaru rukopisu: latina (a další jazyky) z `box.sources.corpora` na řádcích, odstavcích a stránkách ruky, start švu v podílu φ, ~4 % lokálních chyb písaře, volitelně cizí kusy `F` |
-| `Rule`: podmínka verdiktu (`"z >= 3"`), kontroly (`Check`), síla (`Power`), předpověď slovy | hlavička výpisu PŘED měřením: registrace (pravidlo, míra a její sha256, skript a jeho sha256, seed, plant) s sha256 a časem UTC; verdikt jiné pravidlo odmítne |
+| `Rule`: podmínka verdiktu (`"z >= 3"`), kontroly (`Check`), síla (`Power`), předpověď slovy | hlavička výpisu PŘED měřením: registrace (pravidlo, míra a její sha256, skript a jeho sha256, seed, plant, otisk zdrojů `sources.fingerprint()`: abeceda a sha256 čtecí vrstvy) s sha256 a časem UTC; verdikt jiné pravidlo odmítne; nový kanon nebo čtení = nová registrace, checkpoint staré se neobnoví |
 | | tabulka (kandidáti jako medián [min max] přes texty), kontroly pass / FAIL, síla na každé jednotce, **verdikt slovem** |
 
 Verdikty (ve výpisu anglicky): `holds` = platí, `no` = ne, `weak` = slabé, `undecided` = nerozhodnuto, `control failed` = kontrola neprošla.

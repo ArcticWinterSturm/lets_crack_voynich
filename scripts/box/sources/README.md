@@ -101,7 +101,7 @@ Seznam programů (`wheel_programs_list`) rohatka zatím nehlídá, protože ho b
 | soubor | co dělá |
 |---|---|
 | `paths.py` | jediné místo s cestami k surovým souborům |
-| `provenance.py` | `Source`, `banner()` |
+| `provenance.py` | `Source`, `banner()`, `fingerprint()` (abeceda + jedna sha256 přes čtecí vrstvu: moduly `box.sources`, jejich data, `canon_alphabet`, `corpus`, `page_readings` i s balíkem, `f57v_reading`, `f57v_drawing`; jde do registrace `box.control`) |
 | `alphabet.py` | `Alphabet`, `CANON`, `RS_HOOK` nad `canon_alphabet.unit_readings` |
 | `manuscript.py` | `pages`, `page`, `lines`, `words`, `read_pages`, `diff`; `Word`, `Page`, `Text` nad `corpus` a `page_readings` |
 | `wheel.py` | `rings`, `items`, `row`, `geometry`, `centre`, `device` nad `f57v_prstence.tsv` a `f57v_reading` (ten se nemění); `glyphs`, `glyph_rings`, `pieces`, `unit_spans` nad `f57v_glyph_angles.tsv` |

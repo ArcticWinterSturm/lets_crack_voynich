@@ -14,7 +14,9 @@ Beside    the distinction (never a check): for every full plant its machine agai
           power plants whose gap is > 50 bits ("told apart"), next to the power.
 
 Run from data/:
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3_floor.py checkpoints/geo_readback3_3aq_*.json > geo_readback3_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3_floor.py checkpoints/geo_readback3b_3aq_*.json > geo_readback3b_run.txt
+  (jobs geo_readback3b_* under the canon of 26 Oct; the checkpoints of geo_readback3_3aq_* were read under the
+  nine readings of sh and are refused, require_sources)
 """
 
 from __future__ import annotations
@@ -33,18 +35,20 @@ from collections import Counter
 from box import control
 from box import sources
 from geo_readback2_floor import floor_at
+from geo_readback2_floor import described
 from geo_readback2_floor import require_finite
+from geo_readback2_floor import require_sources
 
 RULE = g3.RULE
 
 
 def index_files(paths: list[str]) -> tuple[dict, list]:
     """
-    The checkpoints by kind, all under one geo_readback3 registration: searches {text: {search: {(shard, shards,
-    limit): path}}} and the power plants.
+    The checkpoints by kind, all under one geo_readback3 registration and the current sources: searches {text:
+    {search: {(shard, shards, limit): path}}} and the power plants.
 
     Raises:
-        ValueError: A checkpoint not finished, or checkpoints of more than one registration.
+        ValueError: A checkpoint not finished, read under other sources, or checkpoints of more than one registration.
     """
     searches: dict = {}
     plants: list = []
@@ -53,6 +57,7 @@ def index_files(paths: list[str]) -> tuple[dict, list]:
         record = json.loads(Path(path).read_text())
         if not record.get("finished"):
             raise ValueError(f"{path}: not finished")
+        require_sources(path, record.get("sources"))
         registrations.setdefault(str(record.get("registration")), path)
         if record.get("mode") == "power":
             plants += record["plants"]
@@ -61,7 +66,7 @@ def index_files(paths: list[str]) -> tuple[dict, list]:
             searches.setdefault(record["text"], {}).setdefault(search, {})[(record["shard"], record["shards"], record.get("limit", 0))] = path
     if len(registrations) > 1:
         raise ValueError(f"checkpoints of {len(registrations)} registrations: {', '.join(f'{sha[:12]} ({p})' for sha, p in registrations.items())}")
-    print(f"geo_readback3 registration of the checkpoints: {next(iter(registrations), 'none')}")
+    print(f"geo_readback3 registration of the checkpoints: {next(iter(registrations), 'none')}; sources {described(sources.fingerprint())}")
     return searches, plants
 
 
