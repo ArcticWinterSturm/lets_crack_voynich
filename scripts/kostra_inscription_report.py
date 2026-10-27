@@ -27,6 +27,7 @@ from __future__ import annotations
 import re
 import sys
 import json
+import pool_outputs
 from pathlib import Path
 from collections import Counter
 
@@ -54,7 +55,7 @@ def seam_floor() -> None:
     """Floor 0 (seam_constraints.py, outputs lamac_seamc_*_run.txt): per unit, in how many of the 5 cuts a family is CUT."""
     cut = {"letter": Counter(), "word": Counter()}
     control = {"letter": Counter(), "word": Counter()}
-    files = sorted(Path(".").glob("lamac_seamc_*_run.txt"))
+    files = pool_outputs.glob("lamac_seamc_*_run.txt")
     for path in files:
         for line in path.read_text().splitlines():
             m = re.match(r"\s+(text|page|line|page_place)\s+(letter|word)\s+\S+\s+(\d)/5$", line)

@@ -193,6 +193,7 @@ from dataclasses import dataclass
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lamac  # noqa: E402
+import pool_outputs  # noqa: E402
 from lamac_api import Api  # noqa: E402
 from lamac_api import TRY_TOPIC  # noqa: E402
 from lamac_api import SLOT_CAPS  # noqa: E402
@@ -1049,7 +1050,7 @@ class Runner:
             elif r.proc.returncode == NOT_YET:
                 self.defer(name, r)
             elif r.proc.returncode > 0:
-                err = Path(f"lamac_{name}.err")
+                err = pool_outputs.find(f"lamac_{name}.err")
                 receipt = self.api.dead_letter(name, shlex.join(r.job.args), r.proc.returncode, err.read_text(errors="replace") if err.exists() else "")
                 self.api.ack(r.receipt)
                 self.api.clear_inflight(name)
@@ -1131,7 +1132,7 @@ class Runner:
         line = shlex.join(r.job.args)
         key = f"voynich/deferred/{name}"
         count = (self.api.kv_get(key) or {}).get("count", 0) + 1
-        err = Path(f"lamac_{name}.err")
+        err = pool_outputs.find(f"lamac_{name}.err")
         why = err.read_text(errors="replace").strip().splitlines()[-1:] if err.exists() else []
         if count > DEFER_LIMIT:
             text = f"not ready after {DEFER_LIMIT} deferrals of {DEFER_SECONDS // 60} min: the lower floor never came\n" + "\n".join(why)
@@ -1810,8 +1811,9 @@ def status_text(api: Api, name: str) -> str:
 
 
 def launch(job: Job, python: str) -> subprocess.Popen:
-    out = open(f"lamac_{job.name}_run.txt", "a")
-    err = open(f"lamac_{job.name}.err", "w")
+    pool_outputs.POOL.mkdir(exist_ok=True)
+    out = open(pool_outputs.run_file(job.name), "a")
+    err = open(pool_outputs.err_file(job.name), "w")
     env = job_env("../scripts")
     script = "../scripts/" + SCRIPTS.get(job.args[0], "lamac.py")
     args = job.args[1:] if job.args[0] in SCRIPTS else job.args

@@ -9,7 +9,8 @@ shards (sieve_pool.Space.shard; l2u over 11 263 shards has 107 or 108 cores a sh
 hold 323 or 324 records, merge jobs of 4 shards 431 or 432, the last job of a single shard 108). The n<k> at the end
 of the name must be the count of shards or units of its line. Names that are not sieve_pool jobs are skipped.
 
-Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/verify_collect.py collect_1026_0927.txt
+Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/verify_collect.py pool/collect_1026_0927.txt
+(a bare collect_1026_0927.txt is looked up in pool/ too)
 """
 
 from __future__ import annotations
@@ -26,6 +27,7 @@ from dataclasses import dataclass
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import pool_outputs
 import sieve_axes as sx
 import sieve_pool as sp
 
@@ -37,12 +39,12 @@ CHECKPOINT_DEFAULTS = {"measure": 1, "alphabet": "fold", "key": "drawn", "space"
 
 def main() -> bool:
     p = argparse.ArgumentParser(description="Verify the sieve checkpoints fetched by collect-results against their job lines.")
-    p.add_argument("collect", type=Path, help="collect-results output (collect_*.txt)")
+    p.add_argument("collect", type=Path, help="collect-results output (pool/collect_*.txt)")
     p.add_argument("--jobs", nargs="+", type=Path, default=None, help="job files (default: sieve_pool_*_jobs.txt here)")
     p.add_argument("--checkpoints", type=Path, default=Path("checkpoints"))
     args = p.parse_args()
 
-    saved, skipped = read_collect(args.collect)
+    saved, skipped = read_collect(args.collect if args.collect.exists() else pool_outputs.find(args.collect.name))
     jobs = find_job_lines(args.jobs or sorted(Path().glob("sieve_pool_*_jobs.txt")), set(saved))
     verdicts = [verify(name, n, jobs.get(name), args.checkpoints) for name, n in saved.items()]
     print_report(verdicts, skipped)

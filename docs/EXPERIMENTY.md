@@ -254,7 +254,7 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Meze:** jen varianta `cap1`; `cap2`, `unit` a `frame` kontrolou neprošly (skóre preferuje klíč zhroucený na častá písmena). Jedna ruka (2+3).
 
-**Soubory:** `scripts/lamac_ramstav.py`, `data/lamac_ramstav_check_run.txt`, `data/lamac_ramstav_cap1_*_run.txt`, `data/ramstav_check_0627.txt`, [rodina](rodiny/ram_stav.md), FAKTA I149.
+**Soubory:** `scripts/lamac_ramstav.py`, `data/lamac_ramstav_check_run.txt`, `data/lamac_ramstav_cap1_latin_run.txt`, `data/lamac_ramstav_cap1_castilian_run.txt`, `data/pool/lamac_ramstav_cap1_*_run.txt`, `data/ramstav_check_0627.txt`, [rodina](rodiny/ram_stav.md), FAKTA I149.
 
 ### Rosetta f66r se substituční tabulkou, staré čtení (I150)
 
@@ -1958,7 +1958,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 **Meze:** homofony kontrolu nevrací (8 až 23 % písmen); místo ve slově a klíč jiný v každém stavu mají zatím jen volnou nulu; kontrola vrací 20 až 49 % písmen, přesný klíč z tří až osmi výskytů na políčko nejde.
 
-**Soubory:** `scripts/lamac.py`, `scripts/lamac_queue.py`, `scripts/lamac_prehled.py`, `data/lamac_*_run.txt`, FAKTA I115, [stránka lamače](../remotefox/remotefox_bruteforcer.md)
+**Soubory:** `scripts/lamac.py`, `scripts/lamac_queue.py`, `scripts/lamac_prehled.py`, `data/pool/lamac_*_run.txt`, FAKTA I115, [stránka lamače](../remotefox/remotefox_bruteforcer.md)
 
 ### Kolo jako tabulka pravidel po úhlu, osm hypotéz
 **Výsledek:** **ne.** Položka prstence proti místům řady nad ní jako přepisovací pravidlo oběma směry (prstenec 3, 1, 4, dohromady, střídavě po slovech / třídě / čtvrtině řádku) nedělá text pod jedním klíčem jazyku bližší než zpřeházená tabulka: −0,07 až +0,09 bitu, v rozpětí nul.
@@ -1972,7 +1972,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 **Meze:** kontrola slovo = písmeno u latiny vrátila jen 1 % písmen (bity v pořádku); u místa ve slově vrací 17 až 18 % písmen.
 
-**Soubory:** `scripts/lamac.py`, `scripts/lamac_slovo.py`, `data/lamac_position_*_nullclasspart_*_run.txt`, `data/lamac_slovo_*_run.txt`, `data/lamac_page_*_run.txt`, FAKTA I117
+**Soubory:** `scripts/lamac.py`, `scripts/lamac_slovo.py`, `data/pool/lamac_position_*_nullclasspart_*_run.txt`, `data/pool/lamac_slovo_*_run.txt`, `data/pool/lamac_page_*_run.txt`, FAKTA I117
 
 ### Rám a jádro slova: je rám nezávislá značka nastavení a obchází se po slovech?
 **Výsledek:** **ne** obojí. I(rám; jádro) = 2,29 bitu proti 0,97 se zpřeházenými jádry (`k` bere `qo·`, `t` bere `o·`, `ch`/`sh` holý rám). Stejný rám ve vzdálenosti 4 slov jako náhodou (z +0,7), ve vzdálenosti 2 častěji (z +5), v 7 a 8 řidčeji (drift po řádku). Rám × pořadí řádku na stránce z +3, hlavně první řádek odstavce.
@@ -2095,7 +2095,7 @@ Pravidlo: varianta vyhrává, když nejlepší zisk měr nebo slov knihy převý
 
 **Meze:** jen řez 2/3, jen ofr, jen programy v1 nad nulou; homofony jen pro písmena s opakovaným textem na startovním kruhu. Zasazená šifra s homofony dala 28 až 31/36, ale `--plant` měří proti vlastní referenci, ne proti rukopisu (poznámka u FAKTA I122), takže kontrola říká jen, že síto homofonní šifru pozná, ne že by mohla padnout do rozsahu rukopisu. Nula neprojde branou u 5 773 až 6 324 programů na variantu, ty jsou bez verdiktu.
 
-**Soubory:** `scripts/lamac_sito.py` (`--homophones`, `--choose`, `--tag`), `data/wheel_programs_list_v1_nad_nulou.jsonl`, `data/lamac_sito_*of30_ofr_c23_h*_run.txt`, `data/checkpoints/zpracovano/sito_*of30_ofr_c23_h*.json`, `scripts/lamac_prehled.py` (žebříček), FAKTA I124.
+**Soubory:** `scripts/lamac_sito.py` (`--homophones`, `--choose`, `--tag`), `data/wheel_programs_list_v1_nad_nulou.jsonl`, `data/pool/lamac_sito_*of30_ofr_c23_h*_run.txt`, `data/checkpoints/zpracovano/sito_*of30_ofr_c23_h*.json`, `scripts/lamac_prehled.py` (žebříček), FAKTA I124.
 
 ### Reverzní solver: slova rozsekaná na položky kola, otočení sdílené na řádku (I125, brána)
 
@@ -2168,7 +2168,7 @@ Otázka: složí některá konfigurace kostry kola (`scripts/kostra.py`: 384 za�
 
 **Meze:** čtení latinky nejisté; homofony, dvě cesty po kole a jiné jednotky mimo test; nápis nemusí být přepis; kombinace pokrytá Rosettou (I129: `uen mue clef`, kruh 2, řez 2/3, bez švu) tu vynechaná, Rosetta 715 ze 715 kusů, 0 zásahů.
 
-**Soubory:** `scripts/kostra_inscription.py`, `scripts/kostra_inscription_report.py`, `data/kostra_inscription_run.txt`, `data/kostra_inscription_report_run.txt`, `scripts/seam_constraints.py`, `data/lamac_seamc_*_run.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I130.
+**Soubory:** `scripts/kostra_inscription.py`, `scripts/kostra_inscription_report.py`, `data/kostra_inscription_run.txt`, `data/kostra_inscription_report_run.txt`, `scripts/seam_constraints.py`, `data/pool/lamac_seamc_*_run.txt`, [rodina kostra](rodiny/kostra.md), FAKTA I130.
 
 ### Nápis latinkou na f66r kostrou kola, čtení písmeno po písmenu (I131)
 
