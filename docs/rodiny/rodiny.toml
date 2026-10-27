@@ -1610,3 +1610,14 @@ status = "reads"
 note = "scripts/label_readback.py (imports geo_readback, does not change it); ~30 core-hours: 66 jobs of 3 searches, hand 4 ~55 min a job. Order: the plant and Timm of every hand before its manuscript. Merge: label_readback merge lamac_results/label_readback_*.json > data/label_readback_run.txt"
 remotefox = "První písmeno popisku diktuje nastavení kola, nebo část nastavení; popisek stojí standalone … u popisku musíš nastavit podle prvního písmena, jako kdyby to byl samostatný řádek; tohle nám může zjednodušit dešifrování (26. 10. 2026)."
 agent = "Tělo bez prvního glyfu jako hlavní, celý popisek jako osa; blok [k, k]; pravidlo block u popisků nastaví i počátek abecedy (osa navíc); ruce s ≥ 100 popisky (1, 2, 4); nuly signs a wheel (Fable 26. 10.)."
+
+[[family]]
+id = "wheel_vm_power"
+pattern = '^wheel_vm_power_'
+title = "wheel_vm power · floor 1 over many draws"
+description = "the power of wheel_vm's floor 1 (ReadBack, programs by excess over random words of the same page): one job = one draw of one phase (A / B / C): a fresh Latin passage the Latin model never saw, a true program of the phase's live human space (letter unit, not 1|2|3|4), drawn start and B per line, f66r's shape, scribe 4 % + F 0.1; the space = the true program + every program one axis away + a random draw of the phase; per draw (a) the true program's rank by excess, (b) the winner's letters back against chance, (c) winner = true / twin, (d) the ceiling at the drawn settings"
+writeup = ""
+status = "control"
+note = "scripts/wheel_vm_power.py; jobs: data/wheel_vm_power_jobs.txt (20 seeds x 3 phases, a draw in shards of its space: A 4, B 4, C 8; 320 jobs, 10 to 25 min on x86, under the hour on aarch64; try of seed 0: data/wheel_vm_power_try_run.txt). Merge (local, redraws every draw from its seed and reads back, ~20 s a draw): wheel_vm_power_merge.py checkpoints/wheel_vm_power_*.json > data/wheel_vm_power_run.txt. Power = share of draws whose winner reads (b) >= 0.3 and >= 2x chance; what the manuscript's 'nothing' on floor 1 is worth."
+remotefox = "Program z jeho omezeného prostoru (fáze A bez kroku, B krok, C zarovnání; osy HUMAN_AXES), `input ring4` mrtvý: rodina je ven (26. 10.); písař jen lokální chyby, nic nepřidává (22. a 26. 10.)."
+agent = "Úspěch = vítěz přečte ≥ 0,3 písmen a ≥ 2× náhoda (náhoda = čtení proti textu posunutému o 7 slov), ne pravý program první (controller 27. 10.); prostor hledání = pravý + všichni sousedé o osu + náhodný výběr fáze (A 120, B 60, C 60 programů), ne celá fáze; jednotka písmeno a bez 1|2|3|4 (počátek D2 by hledání znásobil 17×); písař přes box.control.scribe 4 % + F 0,1 (controller); text = latina, kterou latinský model neviděl (agent 27. 10.)."
