@@ -15,13 +15,15 @@ Changes   as registered in geo_readback2 before any pool run (its CHANGES): the 
           seeds, the plants above it + 50 instead of 'Timm at the null', 10 power plants a class, 'no' for a nearly
           complete cipher only; after phase B2's controls (SHAPE_CHANGES): the plants' check takes a thread winner of
           a ruler plant (and back), a ruler-written plant being a thread-written one (Wheel.write_cell writes the
-          first line of a ruler); every other shape must be equal.
+          first line of a ruler); every other shape must be equal. Before phase A2 (POWER_CHANGES): the power of
+          2aq is read under the anchor when its checkpoints are given, phase A's beside without a word.
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2b_2a_power_* checkpoints/geo_readback2b_2b_power_* checkpoints/geo_readback2b_*_sieve_* checkpoints/geo_readback2b2_2aq_plant* checkpoints/geo_readback2b2_2aq_timm* > geo_readback2b2_floor2_run.txt
-  (the controls alone; with phase C2's checkpoints of 2aq, manuscript and beside, f66r is reported)
+  (the controls alone; with phase C2's checkpoints of 2aq, manuscript and beside, f66r is reported; with phase A2's
+  checkpoints/geo_readback2c_2aq_power_* the power of 2aq is the anchored one, POWER_CHANGES)
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2b_2a_power_* checkpoints/geo_readback2b_2b_power_* checkpoints/geo_readback2b_*_sieve_* checkpoints/geo_readback2c_* > geo_readback2c_run.txt
-  (phases B2 / C2 again under the canon of 26 Oct, sh a bench with s, r, d or y: jobs geo_readback2c_*; the
+  (phases A2, B2 and C2 under the canon of 26 Oct, sh a bench with s, r, d or y: jobs geo_readback2c_*; the
   checkpoints of geo_readback2b2_* were read under the nine readings of sh and are refused, require_sources)
 """
 
@@ -88,6 +90,21 @@ after phase B2's control table, before any look at f66r (B2 controls seen 27 Oct
   thread or ruler. Only this pair: a ruler writes its first line, the thread's (psis[0]); the shape beak is another
   scribe (the other ring's beak), a beak winner of a thread plant is a miss. 'same but unit' stays beside.
   geo_readback2 (its RULE, registration and checkpoints) is unchanged."""
+POWER_CHANGES = """\
+before phase A2 ran (the power of 2aq under the anchor, geo_readback2 power --space 2aq, jobs
+  geo_readback2c_2aq_power_*: none of its plants seen), after phase C2's report under 5ad18b1c (I238: f66r 2aq not
+  (a); the verdict 'weak': the power was phase A's, read without the anchor) and before wave 2 runs again under the
+  canon of sh of 26 Oct (main 32c3bd06, jobs geo_readback2c_*): RemoteFox (27 Oct) "hoď tam tu sílu pod kotvou".
+  The checkpoints are told apart by kind, no longer by registration alone: phase A = the power and sieve of 2a / 2b
+  and the runs under their registration (Timm of 2a / 2b), phase A2 = the power of 2aq, phases B / C = every other
+  run (2aq's plants, Timm and f66r; they may share phase A2's registration), each phase under one registration.
+  When phase A2's checkpoints are given, the power of 2aq is theirs: a class's share of power plants whose excess
+  over its conditioned dealt wheels less the machine's floor under the anchor (Timm of 2aq) clears the same T + 50;
+  the classes are 2aq's; phase A's q-writer table stays beside without a word. Nothing else changes: the checks, the
+  rows of the plants, of Timm and of f66r, T, the sieve, the structure column and the eyes are 5ad18b1c's (on C2's
+  checkpoints the report is line for line the same but for the power). The power of a class drawing ruler plants
+  is a lower bound (a ruler writes the thread's line; geo_readback2's CHANGES). The box's verdict word stays the
+  rule's (it declares no control.Power); 'no' is said per class in the power table."""
 
 
 def measure(data, rng) -> dict[str, object]:
@@ -135,7 +152,7 @@ RULE = control.Rule(
     power=None,
     show=tuple(key for shown in g2.RULE.show for key in ((shown, "same but unit, ruler as thread") if shown == "same but unit" else (shown,))),
     prediction=g2.RULE.prediction,
-    changes=g2.RULE.changes + "\n" + SHAPE_CHANGES,
+    changes=g2.RULE.changes + "\n" + SHAPE_CHANGES + "\n" + POWER_CHANGES,
 )
 
 
@@ -159,10 +176,11 @@ def described(found: dict | None) -> str:
 def index_files(paths: list[str]) -> tuple[dict, dict, dict, dict | None]:
     """
     The checkpoints by kind: searches {(space, text): {search: {shard: path}}}, power and sieve records, beside.
-    Phase A = the registration of the power and sieve checkpoints (and its Timm of 2a / 2b); every other checkpoint
-    (phases B2 / C2 under the anchor, Timm of 2aq among them) under one other registration, read under the
-    current sources (require_sources). Phase A's sources are printed, not required: it ran before they were
-    recorded, under the alphabet of its own day.
+    By kind: phase A = the power and sieve of 2a / 2b and the runs under their registration (Timm of 2a / 2b);
+    phase A2 = the power of 2aq under the anchor; phases B / C = every other run (under the anchor, Timm of 2aq
+    among them; they may share phase A2's registration). Each phase under one registration; phases A2 and B / C
+    read under the current sources (require_sources). Phase A's sources are printed, not required: it ran before
+    they were recorded, under the alphabet of its own day.
     """
     searches: dict = {}
     power_records: dict = {space: [] for space in g2.ALL_SPACES}
@@ -170,7 +188,7 @@ def index_files(paths: list[str]) -> tuple[dict, dict, dict, dict | None]:
     beside_record = None
     registration_of: dict[str, str] = {}
     sources_of: dict[str, dict | None] = {}
-    registration_a: set[str] = set()
+    phase_of: dict[str, str] = {}
     for path in paths:
         record = json.loads(Path(path).read_text())
         if not record.get("finished"):
@@ -179,24 +197,26 @@ def index_files(paths: list[str]) -> tuple[dict, dict, dict, dict | None]:
         sources_of[path] = record.get("sources")
         mode = record.get("mode", "run")
         if mode == "power":
-            registration_a.add(registration_of[path])
+            phase_of[path] = "A2" if record["space"] in g2.SUBSPACES else "A"
             power_records[record["space"]] += record["plants"]
         elif mode == "sieve":
-            registration_a.add(registration_of[path])
+            phase_of[path] = "A"
             sieve_records[record["space"]] += record["writers"]
         elif mode == "beside":
             beside_record = record
         else:
             for search in record["searches"]:
                 searches.setdefault((record["space"], record["text"]), {}).setdefault(search, {})[(record["shard"], record["shards"], record.get("limit", 0))] = path
-    registrations: dict[str, dict[str, str]] = {"A": {}, "B/C": {}}
+    registration_a = {registration_of[path] for path, phase in phase_of.items() if phase == "A"}
+    registrations: dict[str, dict[str, str]] = {"A": {}, "A2": {}, "B/C": {}}
     for path, sha in registration_of.items():
-        registrations["A" if sha in registration_a else "B/C"].setdefault(sha, path)
+        phase_of.setdefault(path, "A" if sha in registration_a else "B/C")
+        registrations[phase_of[path]].setdefault(sha, path)
     for phase, found in registrations.items():
         if len(found) > 1:
             raise ValueError(f"phase {phase} checkpoints of {len(found)} registrations: {', '.join(f'{sha[:12]} ({p})' for sha, p in found.items())}")
-    for path, sha in registration_of.items():
-        if sha not in registration_a:
+    for path, phase in phase_of.items():
+        if phase != "A":
             require_sources(path, sources_of[path])
     for phase, found in registrations.items():
         first = next(iter(found.values()), None)
@@ -316,8 +336,15 @@ def merge(args: argparse.Namespace) -> None:
             print(languages_report(found, space))
         threshold = (max(null_max) if null_max else math.nan) + MARGIN
         q_plants = [p for p in power_records[base] if g2.writes_q(machine_at(base, p["machine"]).batch)]
-        print(f"{space} power: the {len(q_plants)} of {len(power_records[base])} power plants of {base} whose machine writes q")
-        print(power_report(base, q_plants, threshold, manuscript_holds, floors[base]))
+        anchored = power_records[space]
+        if anchored:
+            print(f"{space} power beside (phase A, read without the anchor; no word): the {len(q_plants)} of {len(power_records[base])} power plants of {base} whose machine writes q")
+            print(power_report(base, q_plants, threshold, None, floors[base]))
+            print(f"\n{space} power under the anchor (phase A2): {len(anchored)} power plants of {space}, each read as f66r is, less its machine's floor under the anchor (Timm of {space}); a lower bound where ruler plants are drawn")
+            print(power_report(space, anchored, threshold, manuscript_holds, floor_used))
+        else:
+            print(f"{space} power: the {len(q_plants)} of {len(power_records[base])} power plants of {base} whose machine writes q")
+            print(power_report(base, q_plants, threshold, manuscript_holds, floors[base]))
         q_writers = [w for w in sieve_records[base] if g2.writes_q(sieve_writers(base)[w["writer"]][0])]
         print(f"{space} sieve: the q writers of {base}")
         print(sieve_report(base, q_writers, found))

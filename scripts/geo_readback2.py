@@ -69,6 +69,9 @@ Power     per class (geometry x output x place 16 x trigger x i count x step x u
           the machine's Timm floor clears T + 50, T = the largest null G of f66r's three families, the space's full
           plants and Timm's seeds (a lower bound on detection: G is a maximum over machines). 'no' (power >= 0.8)
           is for a nearly complete cipher (F 0.1, 4 % slips); a partial cipher (F 0.3-0.8) is below resolution.
+          2aq (phase A2): the power plants written and read under the anchor against the batch's conditioned dealt
+          wheels (DealtWheels), the floor Timm's under the anchor: C2's measure (a lower bound where ruler plants
+          are drawn: a ruler writes the thread's line).
 Sieve     never a cut, a listing for every writer (batch x direction, key line place next, origin 0): sigma_e and
           sigma_i given the skeleton / the word (wheel_e_inverse, the measure of I219 / I220) over the 68 beak
           settings, a page of SIEVE_WORDS words each, against hands 2 and 3 (band 0.5-2 x); the edge of I214
@@ -89,7 +92,9 @@ Not built the glyph piece (unreadable); the beak shape where the output ring and
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py jobs   (phase A, merge, phase B, merge, phase C)
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py jobs3   (phase A2: the power of 2aq under the anchor)
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py run --space 2a --text plantA1 --searches real --shard 0 --shards 12 --checkpoint x.json
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py power --space 2aq --shard 0 --shards 54 --limit 10 --checkpoint x.json
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2_*.json > geo_readback2_run.txt   (the verdict: geo_readback2_floor.py)
 """
 
@@ -1476,8 +1481,9 @@ class DealtWheels:
     mean over the draws stays, and the real wheel has no head start from the cut.
     """
 
-    def __init__(self, real: Wheel) -> None:
+    def __init__(self, real: Wheel, keep: int = DEALT_KEEP) -> None:
         self.real = real
+        self.keep = keep
         self.wheels: dict[int, Wheel] = {}
         self.feasible: dict[tuple, list[int]] = {}
         self.tested: dict[tuple, int] = {}
@@ -1486,7 +1492,7 @@ class DealtWheels:
         if j in self.wheels:
             self.wheels[j] = self.wheels.pop(j)
         else:
-            if len(self.wheels) >= DEALT_KEEP:
+            if len(self.wheels) >= self.keep:
                 del self.wheels[next(iter(self.wheels))]
             self.wheels[j] = Wheel(gr.null_draw("wheel", None, self.real.table, j)[1])
         return self.wheels[j]
@@ -1606,18 +1612,33 @@ def power_classes(space: str) -> tuple[tuple, ...]:
     return tuple(dict.fromkeys(power_class(b) for b in space_batches(space)))
 
 
+def power_slice(space: str, shard: int, shards: int) -> range:
+    """
+    The classes of a power part: phase A's (2a, 2b) a run of them, as it ran; 2aq's (phase A2) every shards-th from
+    shard, so that every part mixes the units (a letter plant costs ~5 x a verbose one under the anchor).
+    """
+    n = len(power_classes(space))
+    if space in SUBSPACES:
+        return range(shard, n, shards)
+    return range(n * shard // shards, n * (shard + 1) // shards)
+
+
 def power(args: argparse.Namespace) -> None:
     """
     The cheap power plants of a slice of classes: per class POWER_REPLICATES plants, each written by a machine of the
     class (shape, piece and key drawn) in the manuscript's shape, its own Latin and column; only that machine read
     on the real wheel and the 10 dealt wheels of the full plants; its excess over their mean, its read back.
+    2aq (phase A2, the anchored power): the plant written with the anchor (a jump to qokar wherever f66r has a word
+    with q, as B2's plants) and read under it, against the batch's first 10 dealt wheels on which it picks qokar
+    (DealtWheels, as B2's plants and Timm): the measure of C2 on f66r. --limit: the first LIMIT plants of the part.
     """
     page = gr.Page.of_f66r()
     box = control_box()
     print(box.header(sources.banner(*page.provenance)))
     world = gr.World.build()
+    anchor = args.space in SUBSPACES
     classes = power_classes(args.space)
-    lo, hi = len(classes) * args.shard // args.shards, len(classes) * (args.shard + 1) // args.shards
+    mine = power_slice(args.space, args.shard, args.shards)
     path = Path(args.checkpoint) if args.checkpoint else None
     record = load(path, box.sha, args.job) or {"space": args.space, "mode": "power", "shard": args.shard, "shards": args.shards, "registration": box.sha, "sources": box.registration["sources"], "plants": []}
 
@@ -1625,30 +1646,37 @@ def power(args: argparse.Namespace) -> None:
         if path is not None:
             gr.save(path, record, push=args.job is not None)
 
-    todo = [(c, r) for c in range(lo, hi) for r in range(POWER_REPLICATES)]
+    todo = [(c, r) for c in mine for r in range(POWER_REPLICATES)][: args.limit or None]
     progress = report.Progress(report.job_name(path), total=len(todo), part="power", unit="plant", done=len(record["plants"]), checkpoint=checkpoint)
-    reader = Reader(world, args.tol)
+    reader = Reader(world, args.tol, anchor=anchor)
     real = Wheel(world.real)
-    nulls = [Wheel(gr.null_draw("wheel", page, world.real, k)[1]) for k in range(1, PLANT_DRAWS[0][1] + 1)]
+    draws = PLANT_DRAWS[0][1]
+    dealt = DealtWheels(real, keep=2 * draws)
+    fixed = None if anchor else [Wheel(gr.null_draw("wheel", page, world.real, k)[1]) for k in range(1, draws + 1)]
     for c, r in todo[len(record["plants"]) :]:
         rng = random.Random(f"{SEED} power {args.space} {c} {r}")
         members = [b for b in space_batches(args.space) if power_class(b) == classes[c]]
         batch = rng.choice(members)
         member = rng.choice(space_members(args.space, batch.geometry))
         machine = Machine(batch, member)
-        text, truth = plant(page, world, machine, rng, skip=2000 + 9000 * (r + 1) + 37 * c)
+        text, truth = plant(page, world, machine, rng, skip=2000 + 9000 * (r + 1) + 37 * c, anchor=anchor)
         started = time.time()
+        nulls = [dealt.draw(batch, k) for k in range(1, draws + 1)] if anchor else fixed
         own, explained = reader.run(text, real, batch, [member])
         null = [reader.run(text, wheel, batch, [member])[0][0] for wheel in nulls]
         back = gr.letters_back(decode(text, reader, real, machine), truth.plain)
         record["plants"].append({"class": c, "replicate": r, "machine": machine_index(args.space, machine), "excess": float(own[0] - np.mean(null)), "score": float(own[0]), "null sd": float(np.std(null, ddof=1)), "read": float(explained[0].mean()), "read back": back, "seconds": round(time.time() - started, 1)})
+        if anchor:
+            record["plants"][-1]["draws"] = dealt.draws(batch, draws)
+            real.spans.clear()
+            reader.ratio.clear()
         for wheel in nulls:
             wheel.spans.clear()
         progress.advance(1, f"class {c + 1}/{len(classes)}")
     record["finished"] = True
     progress.finish()
     checkpoint()
-    print(f"{len(record['plants'])} power plants, classes {lo}..{hi - 1} of {len(classes)}; median excess {np.median([p['excess'] for p in record['plants']]):.1f} bits")
+    print(f"{len(record['plants'])} power plants{' under the anchor' if anchor else ''}, {len(mine)} classes of {len(classes)}; median excess {np.median([p['excess'] for p in record['plants']]):.1f} bits, {np.mean([p['seconds'] for p in record['plants']]):.0f} s a plant")
 
 
 class FixedPage:
@@ -1837,7 +1865,29 @@ before phase B2, after phase B's control table (the plants only; f66r never ran 
   pieces: another measure); a new check: every Timm seed held out stays below the floor of the other four + 50.
   The power table stays phase A's (read without the anchor: told as such). (6) A job takes the store's checkpoint
   before it resumes (lamac.pull_checkpoint: a job moved to another machine started afresh). Job names
-  geo_readback2b2_* (phase B2: the plants and Timm of 2aq; phase C2: f66r and beside)."""
+  geo_readback2b2_* (phase B2: the plants and Timm of 2aq; phase C2: f66r and beside).
+before the anchored power (phase A2), after phase C2's verdict (I238: f66r 2aq not (a), the word 'weak': the power
+  of 2aq was phase A's, read without the anchor, so the rule could not say 'no'), and before wave 2 is run again
+  under the canon of sh of 26 Oct (box.sources, main 32c3bd06: sh a bench with s, r, d or y; f66r and the wheel
+  read anew; jobs geo_readback2c_*): RemoteFox (27 Oct): "hoď tam tu sílu pod kotvou". Built: power --space 2aq,
+  POWER_REPLICATES power plants for every class of 2aq (its q writers; the class as phase A's, shape, piece and key
+  drawn among the class's 2aq machines), each written with the anchor (a jump to qokar wherever f66r has a word
+  with q, the scribe as the full plants of 2aq) and read by its own machine under the anchor on the real wheel and
+  on the batch's first 10 dealt wheels on which it picks qokar (DealtWheels): the measure of f66r. The floor that
+  takes it off is Timm's under the anchor and T stays as registered (f66r's three families, the full plants and
+  Timm's seeds of 2aq), all from the run the floor reads, so a class's power is the share of its plants whose
+  (e - F) clears T + 50; 'no' where f66r is not (a) and power >= 0.8, 'no for a nearly complete cipher' only
+  (F 0.1, 4 % slips). Unchanged: run, the reader, the scribe, the plants and every machine of 2aq (a test reads
+  them against d4cbfa0d bit for bit: the code of B2 / C2; 32c3bd06 changes the readings, not the code), phase A's
+  power of 2a / 2b (a run of classes a part, as it ran); 2aq's classes are dealt to the parts in turn (every part
+  mixes the units). Bound: a ruler writes psis[0], the thread's line (SHAPE_CHANGES of geo_readback2_floor; both
+  lines of a ruler are wave 3's TODO), so a ruler-drawn power plant is a thread-written text read by the ruler's
+  reader, a superset that reads more on the dealt wheels as well: the power of every class, all of which draw
+  ruler plants, is a lower bound (phase A's q writers in I238: ruler after 0.00, ruler before 0.03, ruler whole
+  0.45 above T + 50, thread 0.79-0.98). Predicted before the run: near phase A's q-writer table (I238: 105 'no' of
+  the 302 classes with q-writer plants), the T234 rows strongest, the verbose letter / wordlast steps lowest;
+  under the anchor the jumps fix the state at the words with q, which helps the reader and its dealt wheels alike.
+  Job names geo_readback2c_2aq_power_* (data/geo_readback2_power_anchor_jobs.txt)."""
 
 MEANING = """\
 (a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
@@ -1940,11 +1990,14 @@ def used_size(space: str, limit: int) -> int:
 
 
 POWER_PLANT_SECONDS = 15.0
+POWER_ANCHOR_SECONDS = 30.0
+POWER_ANCHOR_JOBS = "geo_readback2_power_anchor_jobs.txt"
 SIEVE_WRITER_SECONDS = 1.2
 
 
 def power_parts(space: str) -> int:
-    return max(1, math.ceil(len(power_classes(space)) * POWER_REPLICATES * POWER_PLANT_SECONDS / (PART_SECONDS - PART_OVERHEAD)))
+    seconds = POWER_ANCHOR_SECONDS if space in SUBSPACES else POWER_PLANT_SECONDS
+    return max(1, math.ceil(len(power_classes(space)) * POWER_REPLICATES * seconds / (PART_SECONDS - PART_OVERHEAD)))
 
 
 def sieve_parts(space: str) -> int:
@@ -2006,15 +2059,28 @@ def jobs2(args: argparse.Namespace) -> None:
         print(f"{len(lines)} jobs -> {path}")
 
 
+def jobs3(args: argparse.Namespace) -> None:
+    """
+    The job file of phase A2, the power of 2aq under the anchor (not queued; names geo_readback2c_2aq_power_*, new,
+    with wave 2's run under the canon of sh of 26 Oct): every class's power plants read as f66r is read.
+    """
+    lines = []
+    for space in VERDICT_SPACES:
+        parts = power_parts(space)
+        lines += [f"geo_readback2: power --space {space} --shard {shard} --shards {parts} --job geo_readback2c_{space}_power_{shard:02d}" for shard in range(parts)]
+    Path(POWER_ANCHOR_JOBS).write_text("\n".join(lines) + "\n")
+    print(f"{len(lines)} jobs -> {POWER_ANCHOR_JOBS}")
+
+
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("mode", choices=("run", "power", "sieve", "beside", "jobs", "jobs2"))
+    p.add_argument("mode", choices=("run", "power", "sieve", "beside", "jobs", "jobs2", "jobs3"))
     p.add_argument("--space", choices=ALL_SPACES, default="2a")
     p.add_argument("--text", default="manuscript")
     p.add_argument("--searches", nargs="+", default=["real"], help="run: real, signs:K, wheel:K, lines:K")
     p.add_argument("--shard", type=int, default=0)
     p.add_argument("--shards", type=int, default=1)
-    p.add_argument("--limit", type=int, default=0, help="run, beside: the first LIMIT batches of a space only (0: all; a small run end to end)")
+    p.add_argument("--limit", type=int, default=0, help="run, beside: the first LIMIT batches of a space only; power: the first LIMIT plants of the part (0: all; a small run end to end)")
     p.add_argument("--nulls", type=int, default=10, help="beside: dealt wheels")
     p.add_argument("--tol", type=float, default=gr.TOL)
     p.add_argument("--checkpoint", default=None)
@@ -2029,7 +2095,7 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
-    {"run": run, "power": power, "sieve": sieve, "beside": beside, "jobs": jobs, "jobs2": jobs2}[args.mode](args)
+    {"run": run, "power": power, "sieve": sieve, "beside": beside, "jobs": jobs, "jobs2": jobs2, "jobs3": jobs3}[args.mode](args)
 
 
 if __name__ == "__main__":
