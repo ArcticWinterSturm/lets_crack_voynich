@@ -962,6 +962,16 @@ RemoteFox 26. 10.: vazba `-y` → `qo-` říká něco o konfiguraci; v nakreslen
 
 **Soubory:** `scripts/qo_after_y_pages.py`, `data/qo_after_y_pages_run.txt`.
 
+### Počet `i` a koncovka `n` / `r` jako instrukce kola (I239, I240)
+
+RemoteFox 26. 10.: počet `i` = „počet kroků kola, kdy točíš doprava/doleva, nebo z jakého kola čteš“; „co následuje za i? … musí se měřit per stránku“. Navazuje na I225 (`a` + 1 až 3 `i` + `n`/`r`, dva údaje) a I220. Část 1 po stránkách: E = jde koncovka po stránkách při drženém kmeni a počtu `i` (stroj I220); K = posouvají se počet `i` a koncovka po stránkách spolu (vážené r, nula přehazuje stránky mezi tokeny uvnitř kmene). Část 2 na kole (`box.wheel`, disky 12|34, nit, nejmenší krok mezi umístěním slova a dalšího slova): počet `i` proti prstenci dalšího slova a proti úhlovému posunu mod 17; nula drží stránku, koncovku a šev. Planty vlnou 2 ve tvaru rukopisu (krok, prstenec, negativ), 4 % chyb, F 0,1; registrace `box.control` před měřením. Text přes `box.sources`, ruce 1 až 3: jeho čtení f49v, jinde ZL přes kanon; f66r (ruka 5) v testu není.
+
+**Výsledek: zčásti.** Koncovka po stránkách z 1,8 / 4,2 / 10,9 (`rs_hook` 1,7 / 5,3 / 9,6), kontrola na plantu 0,2 neprošla (0,4 ano): slabé, jako I220. Spolu, nebo zvlášť: ruce 2+3 spíš jedním nastavením (r 0,72 proti nule 0,27, z 4,3; plant jednoho knoflíku 0,4 r 0,58, dvou 0,23; kontrola prošla), ruce zvlášť z 2,8 / 3,0 slabé, ruka 1 −1,4: nerozhodnuto (I239). Na kole počet `i` prstenec dalšího slova v rukou 1 a 2 neurčuje (z −1,2 / −0,7, síla 0,93 / 0,95, kontrola prošla); ruka 3 z 3,7, přebytek 0,013 bitu proti 0,058 u plantu (čtvrtina), slabé. Posun mod 17: plant kroku neprošel (z 0,43), rukopis −1,7 / −1,3 / 0,3, slabé (I240). Předpověď agentky („dva knoflíky“, K pod 3) nesedí, vyšel spíš jeden.
+
+**Meze:** krok o počet `i` žije ve švu (první jednotka dalšího slova), nula šev drží, takže krok tenhle test principiálně nevidí; rozliší ho jen stroj (osa „krok kola o počet `i` posledního kusu“ do vlny 3 / interpretu). Směr `n`/`r` (doprava / doleva) bez plantu, z 0,4 až 0,7, bez verdiktu. Nula ze zadání (počet `i` přeházený uvnitř stránky) na „spolu, nebo zvlášť“ neodpoví (drží rozdělení obou na stránce; z 14,9 / 17,5 / 43,6 říká jen, že `i` a koncovka jsou svázané uvnitř jednotky), rozhoduje nula, která přehazuje stránky uvnitř kmene. Síla K pro ruce 2+3 0,29.
+
+**Soubory:** `scripts/icount_instruction.py`, `data/icount_instruction_run.txt`.
+
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
 **Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11

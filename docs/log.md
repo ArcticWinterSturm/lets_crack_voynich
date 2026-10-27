@@ -484,3 +484,14 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - C2 f66r (`data/geo_readback2c2_run.txt`): G wheel 331,7 / max nul 996,8, signs 314,4 / 316,5, lines 209,1 / 289,3; excess −665,1, nad podlahou −715,1, pravé kolo 21. z 21; nejlepší `letter beak after step cipherclass T34 out alt31`, read 0,71; verdikt weak (síla nan)
 - síla z fáze A (bez kotvy): 2 299 plantů 2a, jejichž stroj píše `q`, nad 302 z 540 tříd, práh 2 062,3 bitu; „ne“ 105, pod rozlišením 197
 - → f66r ani pod kotvou `q` nepřečtena, slabé (I238); zbývá síla pod kotvou, pravítko jako samostatný písař (vlna 3), 2b bez verdiktu
+
+### 27. 10. 18:58 · Počet `i` a koncovka `n` / `r` jako instrukce kola (icount_instruction; zápis Claude)
+
+- tokeny `a` + 1–3 `i` + `n`/`r`: ruka 1 1 600 na 111 stránkách, ruka 2 1 676 na 46, ruka 3 2 528 na 31; text `box.sources` (jeho čtení f49v, jinde ZL), f66r v testu není
+- E (koncovka po stránkách | kmen, počet `i`): z 1,807 / 4,184 / 10,888, `rs_hook` 1,729 / 5,313 / 9,597; plant 0,2 medián z 1,739 (K1 FAIL), 0,4 z 6,03 → pod rozlišením, věcně jako I220
+- K (spolu / zvlášť, vážené r): ruce 2+3 r 0,7152 proti nule 0,2671, z 4,265 (síla 0,29); ruka 1 / 2 / 3 z −1,426 / 2,78 / 2,974; plant jednoho knoflíku 0,4 r 0,575 (z 3,331), dvou 0,230; K1, K2 prošly → nerozhodnuto, ruce 2+3 spíš jedno nastavení
+- J (nula ze zadání, popis): N1 z +14,9 / +17,5 / +43,6, N2 −2,1 / +9,2 / +17,9 → `i` a koncovka svázané uvnitř jednotky; na „spolu / zvlášť“ neodpoví
+- prstenec dalšího slova: z −1,195 / −0,660 / +3,742, síla 0,93 / 0,95 / 1,00; plant prstence z 4,249 (prošel); ruka 3 přebytek 0,0133 proti 0,0577 u plantu
+- posun mod 17: z −1,69 / −1,29 / +0,31; plant kroku z 0,43 (FAIL; krok vlny 2 žije ve švu, nula ho drží); směr `n`/`r` z 0,40 / 0,61 / 0,73 bez plantu
+- předpověď agentky (dva knoflíky, K pod 3 v rukou 2+3; prstenec pod 3 všude) nesedí v K a v ruce 3
+- → zčásti: I239 (koncovka po stránkách slabé, jedno nastavení nerozhodnuto), I240 (prstenec v rukou 1 a 2 ne); krok o počet `i` jen strojem (osa do vlny 3 / interpretu)

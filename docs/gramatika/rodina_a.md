@@ -51,6 +51,7 @@ Ve čtvrtém prstenci kola na f57v stojí `aiin` a `ar` mezi jednotlivými znaky
 - **Jsou `ain` a `aiin` dva znaky, nebo jeden psaný dvěma způsoby?** Poměr se liší podle ruky: `ain` je z obou tvarů 16 % u ruky 1, 39 % u ruky 2, 36 % u ruky 3, 14 % u ruky 4 a 18 % u ruky 5. Rozdíl mezi nimi může být z velké části zvyk písaře.
 - **Je to znak, nebo pevná koncovka?** Počty říkají, jak pevně `a` s čárkami a koncem drží pohromadě. Jestli to písař bral jako jeden znak, z nich neplyne; k tomu mluví jen kolo.
 - **`o` je vázané skoro stejně.** Čtyři nejčastější pokračování drží u `a` 83,5 % a u `o` 72,2 %. Liší se druhem: za `a` stojí jen konce, za `o` hlavně `k`, `l`, `t`, `r` a `d`, a `o` slovo končí 1 342krát (5,3 %).
+- **Vnitřek nastavený po stránkách (konfigurace kola).** Počet `i` (I220) i koncovka `n`/`r` (I239, slabé) se mění se stránkou; v rukou 2+3 spíš jedním nastavením (nerozhodnuto).
 - **Obdoba za `e`.** Koncové tahy `n`, `r`, `m` mají druhou podobu `b`, `s`, `g` za během `e` ([zápis](../../remotefox_abeceda.md#znak-b-je-nejspis-n-za-behem-e), P51). Jestli běh `e` s koncem tvoří stejnou rodinu, spočítané není.
 - **Rozklad slova, kterým projekt měří,** bere `ain`, `aiin` a `ar` jako celou koncovku, ale `air` a `aiir` dělí na čárky a `r`. Podle téhle teorie by se dělit neměly.
 
