@@ -1088,8 +1088,9 @@ class Api:
         value = self.kv_get(f"voynich/inflight/{job}")
         return value if isinstance(value, dict) else None
 
-    def mark_inflight(self, job: str, receipt: str, pid: int, started: str, line: str, topic: str) -> None:
-        self.kv_put(f"voynich/inflight/{job}", {"receipt": receipt, "host": self.host, "pid": pid, "started": started, "line": line, "topic": topic})
+    def mark_inflight(self, job: str, receipt: str, pid: int, started: str, line: str, topic: str, expected_mb: int | None = None) -> None:
+        """The job's lease; `expected_mb` is the memory it was admitted with, so a re-executed runner knows what the job outgrew."""
+        self.kv_put(f"voynich/inflight/{job}", {"receipt": receipt, "host": self.host, "pid": pid, "started": started, "line": line, "topic": topic, "expected_mb": expected_mb})
         self.beat(job)
 
     def priority(self) -> dict:
