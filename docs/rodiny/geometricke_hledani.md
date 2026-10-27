@@ -24,19 +24,20 @@ Co výsledek znamená, je zapsané předem: (a) stroj nad svou podlahou + 50 bit
 - **Vlna 1 f66r nepřečetla** ([I223](../EXPERIMENTY.md#geometricke-hledani-se-ctenim-zpet-vlna-1-na-f66r-i223), slabé): G pravého kola 830 proti maximu nul 925, znaky sloupce 170 / 215, řádky 138 / 201; excess −94, nad podlahou Timma −147. Jeho sázka (12|34, vstup řada, celá položka nebo půlka, krok o místo) byla uvnitř prostoru.
 - **Popisky vlna 1 nepřečetla** ([I227](../EXPERIMENTY.md#popisky-jako-druhe-svedectvi-vlny-1-i227), slabé): ruka 1 excess −81, ruka 4 −413, mapa −104 (přes všechny stroje −306).
 - **Vlna 2, fáze A** (27. 10.): všech pět semínek Timma pod nulami (2a −107 až −607 bitů; 2b −506 až +1,4, nad podlahou −48,6). Podlaha po strojích 2a medián +7,0, 90 % +175,3, nejvýš +1 207,1 bitu; 2b +120,5 / +895,6 / +1 327,3. Síto (výpis): kolísání `e` po stránkách v pásmu rukopisu zopakuje 471 z 8 424 pisatelů 2a a 603 z 8 520 pisatelů 2b, kolísání `i` jen 2b (805; `e`, `i` a šev naráz 12). Žádný stroj 2b nenapíše `q`, takže podle P-C je 2b bez verdiktu; mezi q-pisateli 2a (3 564 pisatelů) je `e` v pásmu 92, `i` 0. Fáze B jde jen nad 2aq (307 152 strojů, síla z 2 299 plantů nad 302 třídami).
-- **Vlna 2, fáze B** (27. 10., 132 úloh): kontrola **neprošla kvůli chybě v nule**, o rukopisu nic. Na přeházeném kole q-pisatel slovo s `q` nenapíše, exces proti nule vyjde nekonečný u všech strojů, takže tři ze čtyř kontrol (nad nulou, nejlepší stroj = plant až na jednotku, nad podlahou + 50) nejdou spočítat; čtení zpět prošlo (planty 0,37 až 0,52). Příčina: podmínka P-C dává slovu s `q`, které stroj z `qokar` nenapíše, pravděpodobnost nula, a to se nesnese s průměrem přes přeházená kola; čeká se na rozhodnutí, jak P-C použít (jako síto místo ve skóre).
+- **Vlna 2, fáze B** (27. 10., 132 úloh): P-C jako pravděpodobnost nula ve skóre, kontrola nan, nevyhodnotitelné: slova s `q`, která stroj nenapíše, nechala 68 % strojů 2aq na −inf na pravém kole a až 92 % na rozdaném, průměr přes tahy inf − inf.
+- **Vlna 2, fáze B2 a C2** (27. 10., kotva: `q` = skok na `qokar`, RemoteFox „beru q jako úkon teď“): f66r nepřečetla ([I238](../EXPERIMENTY.md#geometricke-hledani-se-ctenim-zpet-vlna-2-na-f66r-faze-b-b2-c2-i238), slabé): pravé kolo 332 proti maximu přeházených kol 997, excess −665, nad podlahou −715. Kontrola 5 z 5 pod registrací 5ad18b1c (planty nad podlahou +1 993 / +1 826 / +1 091); pod d0e4b037 padla u plantA2 na chybě zapisovače pravítka (píše čáru niti).
 
 ## Meze
 
 - Síla vlny 1 a popisků nedeklarovaná, proto „slabé“, ne „ne“; podlaha vlny 1 z jednoho Timmova textu.
-- „Ne“ z vlny 2 bude jen pro skoro úplnou šifru (F 0,1); pro F 0,3 až 0,8 se síla neměří a všechno je tam pod rozlišením.
+- Síla vlny 2 pod kotvou nedeklarovaná; tabulka síly z fáze A (bez kotvy) dává „ne“ 105 z 540 tříd, jen jako „ne pod sílou fáze A“ a jen pro skoro úplnou šifru (F 0,1). Kotva táhne citlivost dolů; pravítko jako samostatný písař ve vlně 2 neexistuje (vlna 3).
 - Popisky: na jednoslovném řádku krok po slově a osa `lone o` nepůsobí; mapa je slabší svědectví než ruce.
 - Varianta „jeden znak z kola“ se tímhle testem neposoudí.
 
 ## Soubory a kódy
 
 - Scripty: `scripts/geo_readback.py`, `scripts/geo_readback_floor.py`, `scripts/label_readback.py`, `scripts/geo_readback2.py`, `scripts/geo_readback2_floor.py`, `scripts/q_anchor_sieve.py`.
-- Výpisy: [vlna 1](../../data/geo_readback_floor_run.txt), [kontroly vlny 1](../../data/geo_readback_controls_run.txt), [popisky](../../data/label_readback_floor_run.txt), [mapa](../../data/label_readback_fRos_floor_run.txt), [síto `q`](../../data/q_anchor_sieve_run.txt); vlna 2 `data/geo_readback2_run.txt`.
-- FAKTA I223, I227; rodiny úloh `geo_readback`, `geo_readback2`, `label_readback` v `rodiny.toml`.
+- Výpisy: [vlna 1](../../data/geo_readback_floor_run.txt), [kontroly vlny 1](../../data/geo_readback_controls_run.txt), [popisky](../../data/label_readback_floor_run.txt), [mapa](../../data/label_readback_fRos_floor_run.txt), [síto `q`](../../data/q_anchor_sieve_run.txt); vlna 2 [fáze B](../../data/geo_readback2_run.txt), [B2](../../data/geo_readback2b2_run.txt), [B2 pod 5ad18b1c](../../data/geo_readback2b2_floor2_run.txt), [C2](../../data/geo_readback2c2_run.txt).
+- FAKTA I223, I227, I238; rodiny úloh `geo_readback`, `geo_readback2`, `label_readback` v `rodiny.toml`.
 
-Stav: vlna 1 a popisky **hotovo, slabé** (26. 10.); vlna 2 **čeká** (fáze A hotová, fáze B doběhla s kontrolou neprošlou kvůli chybě v nule; po opravě B znovu, C a verdikt po třídách).
+Stav: vlna 1 a popisky **hotovo, slabé** (26. 10.); vlna 2 **hotovo, slabé** (27. 10., fáze A až C2); zbývá síla pod kotvou, pravítko jako písař (vlna 3), 2b bez verdiktu.

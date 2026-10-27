@@ -474,3 +474,13 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - vazba `-y` → `qo-` po stránkách (`data/qo_after_y_pages_run.txt`): z −2,2 / −0,46 / −0,28, plant z 0,98 → I234 uniformní v mezích vzorkování, slabé
 - pozorování: `q` na kole jen v `qokar` (prstenec 1, 222,3°), v knize 5 434 z 39 008 slov (13,9 %); f76r.3 `qo-` po `-y` třikrát, přetržené po `-d` → I235; žádný prstenec nemá všech 17 znaků řady → I236; ciferník mapy 8 nápisů po 45° (jeho čtení) → I237
 - → večer zúžil hlavně stroje: záměna přiloženým kolem a `find` na prstenci jsou ven podmínkou, ne měřením; statistiky kolem `q` a zobáčků bez prošlé kontroly nic nerozhodly, `q` z `qokar` zůstává kotvou pro síto
+
+### 27. 10. 18:49 · Vlna 2 geometrického hledání, fáze B, B2, C2 (geo_readback2_floor; zápis Claude)
+
+- fáze B (`data/geo_readback2_run.txt`): P-C jako pravděpodobnost nula ve skóre; 68 % strojů 2aq na −inf na pravém kole, až 92 % na rozdaném; tři ze čtyř kontrol nan → FAIL, čtení zpět 0,37 → nevyhodnotitelné
+- kotva (RemoteFox 27. 10.: „beru q jako úkon teď, 66 jako tabulku zatím ne“): 2aq 307 152 z 734 832, `q` = skok na `qokar`, rozdaná kola jen ta, kde dávka `qokar` vybere (10, f66r 20); podlaha z pěti Timmů pod kotvou medián +9,5, 90 % +124,5, nejvýš +722,9 bitu
+- B2 pod d0e4b037 (`data/geo_readback2b2_run.txt`): 4 z 5; u plantA2 vyhrál týž stroj s nití (zpět 0,992), pravý 213., mezera 1 647,6 bitu; příčina: `Wheel.write_cell` píše `psis[0]` (čára niti); pod 5ad18b1c (`data/geo_readback2b2_floor2_run.txt`) 5 z 5
+- planty: excess +2 043 / +1 876 / +1 141, nad podlahou +1 993 / +1 826 / +1 091, zpět 0,42 / 0,35 / 0,47; Timm vynechaný −859 až −255,5
+- C2 f66r (`data/geo_readback2c2_run.txt`): G wheel 331,7 / max nul 996,8, signs 314,4 / 316,5, lines 209,1 / 289,3; excess −665,1, nad podlahou −715,1, pravé kolo 21. z 21; nejlepší `letter beak after step cipherclass T34 out alt31`, read 0,71; verdikt weak (síla nan)
+- síla z fáze A (bez kotvy): 2 299 plantů 2a, jejichž stroj píše `q`, nad 302 z 540 tříd, práh 2 062,3 bitu; „ne“ 105, pod rozlišením 197
+- → f66r ani pod kotvou `q` nepřečtena, slabé (I238); zbývá síla pod kotvou, pravítko jako samostatný písař (vlna 3), 2b bez verdiktu

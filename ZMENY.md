@@ -11,6 +11,10 @@ Stav k 26. 10. 2026, 08:44.
 - Síto měření 3 (čtenář s jazykem, I187), osa výstupu od vstupní jednotky (`l2u3`; RemoteFox: „napiš od `aiin` dál“): řez běží od 25. 10. kolem půlnoci; k ránu 1 496 z 4 666 úloh, 397 358 jader, přežije pro aspoň jednu ruku 2 499 = 0,63 % (ruka 1 997, ruka 2 1 610, ruka 3 62). Stav běhu, ne verdikt; bez souhrnu a ověření nic neplyne. **Souhrn bez verdiktu o kole** (audit 25. 10.: ve `fw` módech je to substituce slepá k pravidlu, 0 z 4 930 kusů nezačíná vlastní jednotkou buňky; výsledek vypoví o jednotce C a výplních, ne o kole). Za ním abeceda merge (`l2u3merge`, nezačala), pak měření 3 nad `l2xd` (`l2xd3*`). Zbytek `l2u` (navržený klíč, drop) a `l2uo` čeká na rozhodnutí o ceně.
 - Zaparkováno: pravidlo prevring, dokud skóre na rukopisu neměří (I153).
 
+## 27. 10. 2026
+
+- 18:47 · **Vlna 2 geometrického hledání s kotvou `q` f66r nepřečetla (I238, slabé).** 2aq (307 152 strojů, `q` = skok na `qokar`): excess −665, nad podlahou −715, planty nad podlahou +1 091 až +1 993; kontrola 5 z 5 až pod registrací 5ad18b1c (zapisovač pravítka psal čáru niti); P-C jako nula ve skóre dala nan; síla pod kotvou nedeklarovaná, 2b bez verdiktu. → `scripts/geo_readback2_floor.py`, `data/geo_readback2c2_run.txt`, FAKTA I238
+
 ## 26. 10. 2026
 
 - 23:49 · **Vazba `-y` → `qo-` je po stránkách stejná v mezích vzorkování (I234, slabé: kontrola neprošla).** Rozptyl stránek z −2,2 / −0,46 / −0,28, plant s polovinou stránek bez vazby z 0,98. → `scripts/qo_after_y_pages.py`, FAKTA I234
