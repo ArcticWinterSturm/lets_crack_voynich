@@ -146,6 +146,7 @@ import argparse
 import threading
 import subprocess
 import http.client
+import pool_outputs
 import urllib.error
 import urllib.parse
 from pathlib import Path
@@ -248,10 +249,14 @@ def main() -> None:
         api.result_done(args.receipt)
         print("acked")
     elif args.command == "collect-results":
-        for name, verdict in collect_results(api, Path("checkpoints")).items():
-            print(f"{name}: {verdict}")
+        lines = [f"{name}: {verdict}" for name, verdict in collect_results(api, Path("checkpoints")).items()]
+        for line in lines:
+            print(line)
+        if lines:
+            print(f"saved to {save_collect_output(lines)}")
     elif args.command == "refetch":
-        for name, verdict in refetch_results(api, Path("checkpoints"), Path(args.collect_output)):
+        given = Path(args.collect_output)
+        for name, verdict in refetch_results(api, Path("checkpoints"), given if given.exists() else pool_outputs.find(given.name)):
             print(f"{name}: {verdict}", flush=True)
     elif args.command == "priority":
         if args.topics or args.slow is not None or args.skip is not None:
@@ -682,6 +687,18 @@ def collect_results(api: Api, folder: Path) -> dict[str, str]:
     for key, _ in collected:
         verdicts[key] += ", acked"
     return verdicts
+
+
+def save_collect_output(lines: list[str]) -> Path:
+    """
+    The printout of a collect-results run into pool/collect_<MMDD>_<HHMM>.txt (appended when one of the same minute
+    is there), where verify_collect.py and refetch read it.
+    """
+    pool_outputs.POOL.mkdir(exist_ok=True)
+    path = pool_outputs.POOL / time.strftime("collect_%m%d_%H%M.txt")
+    with path.open("a") as f:
+        f.write("\n".join(lines) + "\n")
+    return path
 
 
 def refetch_results(api: Api, folder: Path, collect_output: Path, pause: float = 1.0) -> Iterator[tuple[str, str]]:
@@ -1433,8 +1450,8 @@ def parse_args() -> argparse.Namespace:
     pg.add_argument("--yes", action="store_true", help="really delete")
     sub.add_parser("results", help="finished jobs waiting to be collected and written up")
     rf = sub.add_parser("refetch", help="run from data/: for the jobs a saved collect-results output reports `already here, acked`, the store's finished checkpoint into checkpoints/ when it holds more than the copy there; reads the store one job at a time, never touches the queue")
-    rf.add_argument("collect_output", help="the saved output of collect-results, e.g. collect_2328.txt")
-    sub.add_parser("collect-results", help="run from data/: every finished job's checkpoint from the store into checkpoints/ here, its result message logged into results_log.jsonl and acked only once the copy is on disk (RemoteFox 15 Oct: the jobs send their data through the API, it is collected here)")
+    rf.add_argument("collect_output", help="the saved output of collect-results, e.g. pool/collect_1027_2328.txt (a bare name is looked up in pool/ too)")
+    sub.add_parser("collect-results", help="run from data/: every finished job's checkpoint from the store into checkpoints/ here, its result message logged into results_log.jsonl and acked only once the copy is on disk; the printout is saved to pool/collect_<MMDD>_<HHMM>.txt (RemoteFox 15 Oct: the jobs send their data through the API, it is collected here)")
     done = sub.add_parser("result-done", help="ack one result message by hand")
     done.add_argument("receipt")
     retry = sub.add_parser("dlq-retry")

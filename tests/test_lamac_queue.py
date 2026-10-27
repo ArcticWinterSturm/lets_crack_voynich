@@ -299,7 +299,8 @@ def test_traceback_goes_to_the_dead_letter_queue(data_dir):
     api.add("jadro: --unit letter --lang ofr")
     r, procs = runner(api)
     r.round()
-    (data_dir / "lamac_jadro_letter_ofr.err").write_text("Traceback (most recent call last):\n  File x\nValueError: boom\n")
+    (data_dir / "pool").mkdir()
+    (data_dir / "pool" / "lamac_jadro_letter_ofr.err").write_text("Traceback (most recent call last):\n  File x\nValueError: boom\n")
     procs[0][1].returncode = 1
     r.round()
     assert api.visible == [] and api.acked == ["r0"] and api.inflight() == {}
@@ -1056,7 +1057,7 @@ def test_a_job_runs_with_one_thread_per_math_library(tmp_path, monkeypatch):
     monkeypatch.setenv("OMP_NUM_THREADS", "8")
     proc = queue.launch(queue.Job(["geo_readback2:", "--job", "envprobe"]), sys.executable)
     assert proc.wait(timeout=30) == 0
-    seen = dict(line.split("=", 1) for line in Path("lamac_envprobe_run.txt").read_text().splitlines())
+    seen = dict(line.split("=", 1) for line in Path("pool/lamac_envprobe_run.txt").read_text().splitlines())
     assert {name: seen.get(name) for name in queue.JOB_THREAD_CAPS} == queue.JOB_THREAD_CAPS
     assert seen["PYTHONPATH"] == "../scripts"
 

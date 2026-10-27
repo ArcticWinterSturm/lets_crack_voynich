@@ -869,7 +869,7 @@ class Job:
         sample = self.state["done"].get(f"{part}:states", {}).get("sample")
         if sample:
             verdict += f"\nrozluštěno (první řádek): {sample}"
-        text = f"{self.name} @{machine_name()}  {part} HOTOVO  {time.strftime('%H:%M:%S')}  (celý výpis: data/lamac_{self.name}_run.txt)\nhotové fáze: {summary}{verdict}\n"
+        text = f"{self.name} @{machine_name()}  {part} HOTOVO  {time.strftime('%H:%M:%S')}  (celý výpis: data/pool/lamac_{self.name}_run.txt)\nhotové fáze: {summary}{verdict}\n"
         put_status(self.name, text, self.args.status_dir, force=True)
 
     @staticmethod

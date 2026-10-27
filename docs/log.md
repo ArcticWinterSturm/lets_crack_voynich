@@ -349,7 +349,7 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - verdikt s3b ráno (`data/hruba_family_verdict_run.txt`): čtení A 13 z 540 nad prahem (27 buněk × top 20), čtou běhy jednotlivých písmen; plant A projde práh jen v menšině buněk; π-nula planty 36 z 36, rukopis 22 ze 180, zisky 0,0005 až 0,014
 - verdikt s3b podle zisku (`data/hruba_family_verdict_gain_run.txt`): nových v top 20 čtení A 0 z 93, π-nula 27 z 244
 - → I148 ne (A pro řídkou šifru slabé)
-- rám = stav `cap1` (`data/lamac_ramstav_check_run.txt`, `data/lamac_ramstav_cap1_*_run.txt`, `data/ramstav_check_0627.txt`): kontrola plant30 8 z 8, plant50 5 z 8, zamíchaný 0; rukopis zisk −0,019 až +0,011, rozpětí nul 0,003 až 0,011
+- rám = stav `cap1` (`data/lamac_ramstav_check_run.txt`, `data/lamac_ramstav_cap1_latin_run.txt`, `data/lamac_ramstav_cap1_castilian_run.txt`, `data/pool/lamac_ramstav_cap1_*_run.txt`, `data/ramstav_check_0627.txt`): kontrola plant30 8 z 8, plant50 5 z 8, zamíchaný 0; rukopis zisk −0,019 až +0,011, rozpětí nul 0,003 až 0,011
 - → I149 ne; `cap2`, `unit`, `frame` kontrolou neprošly
 - Rosetta f66r `kostra_p4s` (staré čtení): 768 z 769 dílů, 5 879 328 konfigurací, rukopis 0, nulové tabulky 11 785, kontroly 27 961 / 0 minuto; znaky cíle umí 105 z 384 zařízení (kanon 87)
 - → I150 slabé; přepočet `kostra_p4c` běží

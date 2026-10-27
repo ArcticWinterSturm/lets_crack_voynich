@@ -1,7 +1,8 @@
 """
 Pulls the breaker's run outputs (lamac_*_run.txt, lamac_*.err, runner logs) from the machines that run outside
-this repository (rfoxstaging and rfoxplayground through shoggden, shoggden, bherzet) into data/ here, every
-quarter hour; full outputs are read here by the reports (kostra_inscription_report.py reads lamac_seamc_*_run.txt).
+this repository (rfoxstaging and rfoxplayground through shoggden, shoggden, bherzet) into data/pool/ here, every
+quarter hour (from the machine's data/pool/ and, for a runner on code from before it, its data/); full outputs are
+read here by the reports (kostra_inscription_report.py reads lamac_seamc_*_run.txt).
 Only files newer there than here move (rsync --update). Checkpoints and results come through `lamac_api.py
 collect-results`, logs also through `lamac_api.py logs`. A machine that does not answer is skipped this round.
 
@@ -23,8 +24,9 @@ from pathlib import Path
 from dataclasses import dataclass
 
 import sh
+import pool_outputs
 
-PULL_PATTERNS = ("lamac_*_run.txt", "lamac_*.err", "lamac_queue_*.log", "wheel_table_rules_*")
+OTHER_PATTERNS = ("wheel_table_rules_*",)
 
 
 @dataclass(frozen=True)
@@ -58,9 +60,12 @@ def sync(machine: Machine) -> None:
     ssh = "ssh -o BatchMode=yes -o ConnectTimeout=20" + (f" -J {machine.jump}" if machine.jump else "")
     rsync = sh.rsync.bake("-az", "--update", "--timeout=120", "-e", ssh, _env=env, _tty_out=False)
     try:
-        includes = [arg for pattern in PULL_PATTERNS for arg in ("--include", pattern)]
         excludes = [arg for name in put_aside_names() for suffix in (".json", ".lock*", ".txt") for arg in ("--exclude", f"{name}{suffix}")]
-        rsync(*excludes, *includes, "--include", "*/", "--exclude", "*", f"{machine.host}:{machine.data}", "./")
+        pooled = [arg for pattern in pool_outputs.PATTERNS for arg in ("--include", f"/{pool_outputs.POOL}/{pattern}")]
+        others = [arg for pattern in OTHER_PATTERNS for arg in ("--include", pattern)]
+        rsync(*excludes, *pooled, *others, "--include", "*/", "--exclude", "*", f"{machine.host}:{machine.data}", "./")
+        flat = [arg for pattern in pool_outputs.PATTERNS for arg in ("--include", pattern)]
+        rsync(*excludes, *flat, "--exclude", "*", f"{machine.host}:{machine.data}", f"./{pool_outputs.POOL}/")
         removed = forget_put_aside()
         print(f"{time.strftime('%H:%M:%S')} {machine.name}: výpisy sem" + (f", smazáno odložených {removed}" if removed else ""), flush=True)
     except sh.ErrorReturnCode as error:

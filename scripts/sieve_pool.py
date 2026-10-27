@@ -153,6 +153,7 @@ import sieve_axes as sx  # noqa: E402
 import sieve_data  # noqa: E402
 import metrics  # noqa: E402
 import corpus  # noqa: E402
+import pool_outputs  # noqa: E402
 
 SURVIVORS = Path("sieve_pool_survivors.txt")
 STATUS_DIR = Path("lamac_status")
@@ -1014,7 +1015,7 @@ def load_records(files: list[str], measure: int | None = None, alphabet: str = "
     measure = sx.MEASURE if measure is None else measure
     best: dict[int, dict] = {}
     twins: dict[int, int] = {}
-    paths = [Path(f) for f in files] if files else sorted(Path("checkpoints").glob("sieve_pool_*.json")) + sorted(Path(".").glob("lamac_sieve_pool_*_run.txt"))
+    paths = [Path(f) for f in files] if files else sorted(Path("checkpoints").glob("sieve_pool_*.json")) + pool_outputs.glob("lamac_sieve_pool_*_run.txt")
     for path in paths:
         if path.suffix == ".json":
             recs = json.loads(path.read_text()).get("records", [])

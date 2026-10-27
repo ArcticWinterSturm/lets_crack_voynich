@@ -46,7 +46,7 @@ Homofony na startovním kruhu ani nejmenší stav (volba podle předchozího pí
 ## Soubory a kódy
 
 - Script: `scripts/lamac_sito.py` (`--homophones`, `--choose`, `--tag`), seznam programů `data/wheel_programs_list_v1_nad_nulou.jsonl`.
-- Výpisy: `data/lamac_sito_*of30_ofr_c23_h*_run.txt`.
+- Výpisy: `data/pool/lamac_sito_*of30_ofr_c23_h*_run.txt`.
 - FAKTA: I124 v [tabulkách měření](../FAKTA.md).
 - Zápis: [homofonní síto](../EXPERIMENTY.md#homofonni-sito-i124).
 

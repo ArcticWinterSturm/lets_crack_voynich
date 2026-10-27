@@ -70,6 +70,7 @@ from multiprocessing import Pool
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import corpus  # noqa: E402
 import metrics  # noqa: E402
+import pool_outputs  # noqa: E402
 import word_link as wl  # noqa: E402
 import sieve_grammar as sg  # noqa: E402
 import sieve_targets as st  # noqa: E402
@@ -413,7 +414,7 @@ def sieve_random_job(job: tuple[int, sg.Machine]) -> dict | None:
 
 
 def retro() -> None:
-    files = sorted(set(glob.glob("try/try_*hruba-read*.txt") + glob.glob("try/try_s3-read-try_*.txt") + glob.glob("*hruba_read*_run.txt") + glob.glob("word_link_retro_read*_run.txt")))
+    files = sorted(set(glob.glob("try/try_*hruba-read*.txt") + glob.glob("try/try_s3-read-try_*.txt") + [str(p) for p in pool_outputs.glob("*hruba_read*_run.txt")] + glob.glob("word_link_retro_read*_run.txt")))
     print("RETRO: word_link on the printed readings of lamac_hruba_read (`   -> ` lines; `_` an empty word, `?` splits the line)")
     print("PREDICTION (before the numbers): every reading degenerate (few distinct words, `_` the commonest), none language.")
     rows = []
