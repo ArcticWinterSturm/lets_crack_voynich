@@ -46,6 +46,7 @@ class FakeApi:
     metric_error: Exception | None = None
     current_error: Exception | None = None
     current_asked: int = 0
+    prefix_reads: list[str] = field(default_factory=list)
 
     def increment_metric(self, name, value=1, tags=None):
         if self.metric_error is not None:
@@ -88,8 +89,8 @@ class FakeApi:
         self.visible.append((receipt, line, t))
         return True
 
-    def mark_inflight(self, job, receipt, pid, started, line="", topic=""):
-        self.kv[f"voynich/inflight/{job}"] = {"receipt": receipt, "host": self.host, "pid": pid, "started": started, "line": line, "topic": topic}
+    def mark_inflight(self, job, receipt, pid, started, line="", topic="", expected_mb=None):
+        self.kv[f"voynich/inflight/{job}"] = {"receipt": receipt, "host": self.host, "pid": pid, "started": started, "line": line, "topic": topic, "expected_mb": expected_mb}
         self.beat(job)
 
     def beat(self, job):
@@ -166,6 +167,10 @@ class FakeApi:
 
     def kv_delete(self, key):
         self.kv.pop(key, None)
+
+    def kv_values_by_name(self, prefix):
+        self.prefix_reads.append(prefix)
+        return {k[len(prefix):]: v for k, v in self.kv.items() if k.startswith(prefix)}
 
     def call(self, method, path, body=None, content_type="application/json"):
         assert method == "POST" and path.endswith("/messages"), (method, path)
@@ -2375,3 +2380,233 @@ def test_a_message_with_no_job_goes_to_the_dead_letter_queue_and_the_round_goes_
     assert [d["code"] for d in api.dlq] == [queue.UNRUNNABLE, queue.UNRUNNABLE]
     assert {"e0", "e1"} <= set(api.acked)
     assert [j.name for j, _ in procs] == ["jadro_letter_ofr"]
+
+
+def pressure_runner(api: FakeApi, lines: list[str], free: int, rss: dict[int, tuple[int, int]], slots: int = 2) -> tuple[Runner, list, list, dict]:
+    """The jobs launched with 8000 MB free (floor 1200), then the free memory set to `free`; every job's (RSS, HWM) from `rss`, the signals into a list."""
+    memory = {"free": 8000}
+    r, procs = runner(api, slots=slots, free_mb=lambda: memory["free"], rss=lambda pid: rss.get(pid))
+    kills = []
+    r.kill = lambda pid, sig: kills.append((pid, sig))
+    for line in lines:
+        api.add(line)
+    r.round()
+    memory["free"] = free
+    return r, procs, kills, memory
+
+
+LETTER = "jadro: --unit letter --lang ofr"
+SYLLABLE = "jadro: --unit syllable --lang ofr"
+
+
+def test_below_the_floor_the_job_most_over_its_estimate_gets_sigterm_not_the_biggest(data_dir, capsys):
+    """
+    Free memory fell below the 1200 MB floor. The letter job (trusted at 2000 MB) holds 2400 MB, 400 over its
+    estimate; the syllable job (untrusted, MEM_DEFAULT_MB) holds 1300 MB, 700 over: the syllable job gets SIGTERM
+    and is flagged with its high-water mark, the bigger letter job runs on. One log line.
+    """
+    api = FakeApi()
+    api.kv["voynich/mem/jadro_letter_ofr"] = {"peak_mb": 2000, "samples": 100}
+    r, procs, kills, _ = pressure_runner(api, [LETTER, SYLLABLE], 1000, {1000: (2400, 2400), 1001: (1300, 1350)})
+    assert [j.name for j, _ in procs] == ["jadro_letter_ofr", "jadro_syllable_ofr"]
+    r.immediately_relieve_memory_pressure()
+    assert kills == [(1001, queue.signal.SIGTERM)]
+    assert r.running["jadro_syllable_ofr"].stopping and not r.running["jadro_letter_ofr"].stopping
+    assert r.pressure_stops["jadro_syllable_ofr"].mb == 1350
+    lines = [line for line in capsys.readouterr().out.splitlines() if "memory pressure" in line]
+    assert len(lines) == 1 and "jadro_syllable_ofr: memory pressure, free 1000 MB below the floor 1200 MB, the job holds 1300 MB against its estimate 600 MB: SIGTERM" in lines[0]
+
+
+def test_above_the_floor_no_job_is_stopped_however_far_it_outgrew_its_estimate(data_dir):
+    """A machine with memory to spare: a job at five times its estimate runs on, at 1300 MB free as at 30 GB."""
+    api = FakeApi()
+    r, _, kills, memory = pressure_runner(api, [SYLLABLE], 1300, {1000: (3000, 3000)})
+    for _ in range(5):
+        r.immediately_relieve_memory_pressure()
+    memory["free"] = 30000
+    r.immediately_relieve_memory_pressure()
+    assert kills == [] and r.pressure_stops == {} and not r.running["jadro_syllable_ofr"].stopping
+
+
+def test_pressure_from_outside_the_jobs_stops_none_and_says_so_once(data_dir, capsys):
+    """
+    400 MB free, far below the floor, but both jobs stay within their estimates: the API or another service took
+    the memory. However long it lasts, no job is stopped (the kernel decides, as before), and the log says it once.
+    """
+    api = FakeApi()
+    r, _, kills, _ = pressure_runner(api, [LETTER, SYLLABLE], 400, {1000: (500, 500), 1001: (590, 600)})
+    for _ in range(10):
+        r.immediately_relieve_memory_pressure()
+    assert kills == [] and r.pressure_stops == {}
+    said = [line for line in capsys.readouterr().out.splitlines() if "memory pressure" in line]
+    assert len(said) == 1 and "no job above its estimate: none stopped" in said[0]
+
+
+def test_one_stop_at_a_time_and_sigkill_after_the_grace_or_below_half_the_floor(data_dir, clock):
+    api = FakeApi()
+    r, _, kills, memory = pressure_runner(api, [LETTER, SYLLABLE], 1000, {1000: (1500, 1500), 1001: (1400, 1400)})
+    r.immediately_relieve_memory_pressure()
+    assert kills == [(1000, queue.signal.SIGTERM)]
+    clock[0] += queue.PRESSURE_GRACE_SECONDS - 1
+    r.immediately_relieve_memory_pressure()
+    assert kills == [(1000, queue.signal.SIGTERM)]
+    clock[0] += 1
+    r.immediately_relieve_memory_pressure()
+    assert kills == [(1000, queue.signal.SIGTERM), (1000, queue.signal.SIGKILL)]
+    clock[0] += queue.PRESSURE_SETTLE_SECONDS - 1
+    r.immediately_relieve_memory_pressure()
+    assert len(kills) == 2
+    clock[0] += 1
+    r.immediately_relieve_memory_pressure()
+    assert kills[-1] == (1001, queue.signal.SIGTERM)
+    memory["free"] = 599
+    r.immediately_relieve_memory_pressure()
+    assert kills[-1] == (1001, queue.signal.SIGKILL) and len(kills) == 4
+
+
+@pytest.mark.parametrize("returncode", [queue.STOPPED, -queue.signal.SIGKILL, -queue.signal.SIGTERM])
+def test_a_pressure_stop_flags_the_job_defers_it_and_is_no_kill_unasked(data_dir, clock, returncode):
+    """
+    Saved and exited STOPPED, or killed after the grace: the flag {mb, host, time, stops, family}, the family's peak
+    raised in the store, the line out of sight until every runner has read the flag, an hour away from this
+    machine; no DLQ, no count of kills unasked.
+    """
+    api = FakeApi()
+    r, procs, _, memory = pressure_runner(api, [SYLLABLE], 1000, {1000: (1500, 1700)}, slots=1)
+    r.immediately_relieve_memory_pressure()
+    procs[0][1].returncode = returncode
+    memory["free"] = 8000
+    r.round()
+    flag = api.kv["voynich/memneed/jadro_syllable_ofr"]
+    assert (flag["mb"], flag["stops"], flag["host"], flag["family"]) == (1700, 1, "here", "jadro_syllable_ofr")
+    assert api.kv["voynich/mem/jadro_syllable_ofr"]["peak_mb"] == 1700
+    assert "voynich/killed/jadro_syllable_ofr" not in api.kv and api.dlq == [] and api.inflight() == {}
+    assert "jadro_syllable_ofr" in r.failed_at and r.pressure_stops == {}
+    assert [line for _, line, topic in api.visible if topic == "cpu"] == [] and len(procs) == 1
+    clock[0] += queue.MEMNEED_READ_EVERY + 1
+    api.expire(lamac_api.LATER_TOPIC)
+    assert api.take_due() == [SYLLABLE]
+
+
+def test_the_pressure_stop_limit_th_stop_sends_the_job_to_the_dlq(data_dir):
+    api = FakeApi()
+    api.kv["voynich/memneed/jadro_syllable_ofr"] = {"mb": 900, "host": "vps", "time": "t", "stops": queue.PRESSURE_STOP_LIMIT - 1, "family": "jadro_syllable_ofr"}
+    r, procs, kills, _ = pressure_runner(api, [SYLLABLE], 1000, {1000: (1500, 1500)}, slots=1)
+    assert r.running["jadro_syllable_ofr"].expected_mb == 1350
+    r.immediately_relieve_memory_pressure()
+    assert kills == [(1000, queue.signal.SIGTERM)]
+    procs[0][1].returncode = queue.STOPPED
+    r.round()
+    assert [d["name"] for d in api.dlq] == ["jadro_syllable_ofr"] and "stopped 3 times by the memory pressure watch" in api.dlq[0]["traceback"]
+    assert "voynich/memneed/jadro_syllable_ofr" not in api.kv and api.visible == [] and api.inflight() == {}
+
+
+def test_a_small_machine_leaves_a_flagged_job_to_a_big_one(data_dir, capsys):
+    """
+    The letter job held 2000 MB where it was stopped, so it needs 3000 MB: a 4 GB machine (3500 free less the 1200
+    floor) puts it back and takes the sieve shard below it; a 30 GB machine takes it.
+    """
+    api = FakeApi()
+    api.prio = {"topics": ["cpu", "sito"], "pomalu": []}
+    api.kv["voynich/memneed/jadro_letter_ofr"] = {"mb": 2000, "host": "vps", "time": "t", "stops": 1, "family": "jadro_letter_ofr"}
+    api.add(LETTER)
+    api.add("sito: --shard 0 --shards 120 --lang ofr --cuts 23")
+    small, small_procs = runner(api, slots=2, tables=["sito"], free_mb=lambda: 3500)
+    small.round()
+    assert [j.name for j, _ in small_procs] == ["sito_0of120_ofr_c23_m3"]
+    assert [line for _, line, _ in api.visible] == [LETTER]
+    assert "jadro_letter_ofr (memory flag) ~3000 MB" in capsys.readouterr().out
+    big, big_procs = runner(api, slots=2, free_mb=lambda: 30000)
+    big.round()
+    assert [j.name for j, _ in big_procs] == ["jadro_letter_ofr"]
+    assert big.running["jadro_letter_ofr"].expected_mb == 3000
+    assert api.kv["voynich/inflight/jadro_letter_ofr"]["expected_mb"] == 3000
+
+
+def test_flags_are_read_in_one_request_per_interval_and_raise_their_family(data_dir, clock):
+    """Six jobs over four rounds: one read of the flags, not one per job or round; the flagged job's siblings count its memory at once."""
+    api = FakeApi()
+    api.kv["voynich/memneed/sito_3of120_ofr_c23_m3"] = {"mb": 1000, "host": "vps", "time": "t", "stops": 1, "family": "sito_Nof120_ofr_c23_m3"}
+    for shard in range(6):
+        api.add(f"sito: --shard {shard} --shards 120 --lang ofr --cuts 23")
+    r, procs = runner(api, slots=3, tables=["sito"], free_mb=lambda: 30000)
+    for _ in range(4):
+        r.round()
+        clock[0] += queue.POLL_SECONDS
+    assert len(procs) == 3 and api.prefix_reads == [queue.MEMNEED_PREFIX]
+    assert r.need_mb("sito_3of120_ofr_c23_m3") == 1500
+    assert r.need_mb("sito_7of120_ofr_c23_m3") == 1000
+    clock[0] += queue.MEMNEED_READ_EVERY
+    r.need_mb("sito_7of120_ofr_c23_m3")
+    assert api.prefix_reads == [queue.MEMNEED_PREFIX] * 2
+
+
+def test_the_estimate_a_job_was_admitted_with_outlives_a_re_exec(data_dir, monkeypatch):
+    """
+    After a deploy the job is adopted with the estimate of its launch, not with its family's peak, which by then
+    holds its own growth; a record of an older runner without the estimate falls back to that peak.
+    """
+    api = FakeApi()
+    api.kv["voynich/mem/jadro_letter_ofr"] = {"peak_mb": 900, "samples": 100}
+    api.add(LETTER)
+    r, _ = runner(api, slots=1)
+    r.round()
+    assert api.kv["voynich/inflight/jadro_letter_ofr"]["expected_mb"] == 900
+    api.kv["voynich/mem/jadro_letter_ofr"]["peak_mb"] = 2500
+    api.kv["voynich/inflight/jadro_letter_ofr"]["pid"] = os.getpid()
+
+    def not_a_child(pid, flags):
+        raise ChildProcessError
+
+    monkeypatch.setattr(queue.os, "waitpid", not_a_child)
+    monkeypatch.setattr(queue, "breaker_processes", dict)
+    after, _ = runner(api, slots=1)
+    after.adopt_running()
+    assert after.running["jadro_letter_ofr"].expected_mb == 900
+    del api.kv["voynich/inflight/jadro_letter_ofr"]["expected_mb"]
+    older, _ = runner(api, slots=1)
+    older.adopt_running()
+    assert older.running["jadro_letter_ofr"].expected_mb == 2500
+
+
+def test_a_job_the_kernel_killed_is_flagged_with_its_measured_peak(data_dir):
+    api = FakeApi()
+    api.add(LETTER)
+    r, procs = runner(api, slots=1, rss=lambda pid: (700, 800))
+    r.round()
+    r.round()
+    procs[0][1].returncode = -queue.signal.SIGKILL
+    r.round()
+    flag = api.kv["voynich/memneed/jadro_letter_ofr"]
+    assert (flag["mb"], flag["stops"]) == (800, 0)
+    assert api.kv["voynich/killed/jadro_letter_ofr"]["count"] == 1
+    assert r.need_mb("jadro_letter_ofr") == 1200
+
+
+def test_a_try_is_never_stopped_for_memory(data_dir):
+    api = FakeApi()
+    r, _ = runner(api, slots=1, free_mb=lambda: 400, rss=lambda pid: (3000, 3000))
+    kills = []
+    r.kill = lambda pid, sig: kills.append((pid, sig))
+    r.running["try_probe_20261027T100000"] = queue.Running(queue.Job(["try:", "sha", "try_probe_20261027T100000", "60", "any"]), FakeProc(77), "rt", lamac_api.TRY_TOPIC, expected_mb=600)
+    r.immediately_relieve_memory_pressure()
+    assert kills == []
+
+
+def test_the_pressure_watch_thread_looks_again_after_a_failure(data_dir, monkeypatch, capsys):
+    monkeypatch.setattr(queue, "PRESSURE_CHECK_EVERY", 0.001)
+    r, _ = runner(FakeApi())
+    looks = []
+    done = queue.threading.Event()
+
+    def look():
+        looks.append(1)
+        if len(looks) == 1:
+            raise OSError("no /proc/meminfo")
+        if len(looks) == 3:
+            done.set()
+
+    r.immediately_relieve_memory_pressure = look
+    r.start_pressure_watch()
+    assert done.wait(5)
+    assert capsys.readouterr().out.count("memory pressure watch: failed, going on") == 1

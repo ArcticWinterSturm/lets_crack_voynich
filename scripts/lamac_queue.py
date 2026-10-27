@@ -19,7 +19,7 @@ Round      every POLL_SECONDS: (1) children that ended: a finished checkpoint in
            (a theory job takes about 1 GB; the VPS died of OOM on 12 Oct) and only a job whose family's memory
            fits above it (Memory below); a launched job gets a few seconds to
            settle before the memory is read again. A job this runner stopped itself (make_room, the order
-           `stop`) or that died unasked (SIGKILL: the OOM killer) is left to the other machines for an hour
+           `stop`, the memory pressure watch) or that died unasked (SIGKILL: the OOM killer) is left to the other machines for an hour
            (FAIL_COOLDOWN), so it does not loop every round; one stopped by SIGTERM from outside (drain, pause)
            or found gone at adoption is taken again at once (15 Oct 2026: every deploy cost the brute force
            an hour on the machines with the tables).
@@ -93,15 +93,46 @@ Memory     every round the memory of every running job is read from /proc/<pid>/
            latin to 1150 MB castilian, and the one peak of the program made every unseen family count castilian's).
            The room for a job is MemAvailable minus --mem-floor, a small reserve for the system; what the running
            jobs may still grow is not reserved (RemoteFox 20 Oct 2026: "když to chcípne, tak to chcípne, ne že tam
-           rezervuješ 708 MB pro úlohy, co tu paměť nikdy nežerou"). Every job runs with oom_score_adj 1000, so the
-           OOM killer takes a job, never the runner or the API beside it; a job SIGKILLed unasked is put back and
-           goes to the DLQ at its KILL_LIMIT-th kill (`voynich/killed/<job>`). A job that does not fit is held to the end of the round and put back
+           rezervuješ 708 MB pro úlohy, co tu paměť nikdy nežerou"); a job that outgrows its room is stopped by
+           the pressure watch (Pressure below). Every job runs with oom_score_adj 1000, so the
+           OOM killer takes a job, never the runner or the API beside it; a job SIGKILLed unasked is put back (flagged
+           as under Pressure, not deferred) and goes to the DLQ at its KILL_LIMIT-th kill (`voynich/killed/<job>`).
+           A job that does not fit (a flagged one included) is held to the end of the round and put back
            (no cooldown) and its topic is left alone for the round, so the next look goes to a lower topic (one heavy
            family on top must not use up the round's MEM_SKIPS_PER_ROUND looks on its own pieces), and
            a round that found nothing to fit waits MEM_RETRY_SECONDS before it asks again unless the room grew
            enough for the smallest of them (each look is a take and a put back on the API). make_room stops a lower
            job only for a waiting one that fits once it is gone. The skips are logged once a round (the same
            families again only after MEM_LOG_EVERY) and the beat carries their count (`mem_skipped`).
+Pressure   the runner stops a job that outgrows its room before the kernel's OOM killer does, so a machine does not
+           mail about OOM (RemoteFox 27 Oct 2026, after a night of such mails from the vps: "nějaký pozadový thread,
+           co si všimne a nějak tomu nastaví příznak, že chce víc paměti"; the controller's design, "souhlasím s
+           návrhem"). A thread of its own reads MemAvailable every PRESSURE_CHECK_EVERY seconds, /proc only and
+           never the store: wheel_vm_power_C_08_7of8 on the vps (launched 07:24:42, OOM-killed 07:26:07, its family
+           peaks at ~880 MB) grew ~10 MB/s, so the 300 MB floor is half a minute of growth, more than ten looks, while
+           a round (20 s, plus 8 s for each launch) saw it only once the kernel had acted. Below --mem-floor the job
+           holding the most RSS above the estimate it was admitted with (need_mb at launch, kept in its in-flight
+           record across a re-exec) gets SIGTERM (it saves its checkpoint and exits STOPPED) and SIGKILL after
+           PRESSURE_GRACE_SECONDS, or at once when the free memory falls below half the floor (its checkpoint is then
+           the last save, at most lamac.PUSH_EVERY old). The most over its estimate, not the biggest: the biggest may be
+           a heavy job admitted with its room counted, while the one over its estimate is what broke the count, its
+           family's peak is the one that was wrong, and stopping it frees at least its excess. Nothing is reserved
+           for growth still (20 Oct stands); only who stops the job changed. One job at a time: the next only once
+           the last has been SIGKILLed or has ended and PRESSURE_SETTLE_SECONDS have passed. No job above its
+           estimate (the API or another service beside the pool takes the memory, or every job stays within its
+           estimate): none is stopped, said once, and the kernel decides as before. A job adopted from a runner
+           before its in-flight record carried the estimate counts its family's need_mb at adoption, which already
+           holds its own growth, so it is in practice never stopped. A try is never stopped (no checkpoint, its own
+           timeout). The stopped job's flag `voynich/memneed/<job>` = {mb: its high-water mark, at least; host, time,
+           stops, family} (MEMNEED_TTL) raises its family's peak to mb too, its line goes under `later` for
+           MEMNEED_READ_EVERY so that every runner has read the flag before any can take it, and this machine leaves
+           it for an hour. Every runner reads all flags in one request at most once in MEMNEED_READ_EVERY, and raises
+           the flagged families' peaks locally ahead of the store's MEM_READ_EVERY; a flagged job needs
+           MEMNEED_GROWTH times its mb (it was still growing when stopped). Room never exceeds MemTotal minus the
+           floor, so a job that can never fit a machine needs no case of its own: it is held as any job too big for
+           the room, and a 4 GB machine passes it on to rfoxstaging (30 GB), forpsi (32 GB) or t14. A pressure stop
+           is not a kill unasked (`voynich/killed` stays); the PRESSURE_STOP_LIMIT-th stop of a job, counted in its
+           flag on any machine, sends it to the DLQ: it outgrew every machine that took it.
 Skip       a job whose name starts with a prefix of the priority's `skip` list is parked under the topic
            `skipped`, which no runner asks ("tohle neprocesuj"); `lamac_api.py priority --skip …` moves the
            parked messages that no longer match back.
@@ -232,6 +263,14 @@ MEM_TTL = 30 * 86400
 MEM_SKIPS_PER_ROUND = 4
 MEM_RETRY_SECONDS = 120
 MEM_LOG_EVERY = 600
+PRESSURE_CHECK_EVERY = 2
+PRESSURE_GRACE_SECONDS = 10
+PRESSURE_SETTLE_SECONDS = 10
+PRESSURE_STOP_LIMIT = 3
+MEMNEED_PREFIX = "voynich/memneed/"
+MEMNEED_READ_EVERY = 300
+MEMNEED_GROWTH = 1.5
+MEMNEED_TTL = 3 * 86400
 PIECE_TAIL = re.compile(r"_(?:kontrola|rukopis)-[a-z0-9]+(?:_s\d+)?$")
 # A slot is one core: numpy's BLAS and friends otherwise open a thread per core (26 Oct 2026, staging: 27 threads and
 # 1.2 to 1.5 cores per geo_readback2 job, load 40 on 14 cores). The native kernels are freestanding C, no threads of their own.
@@ -289,6 +328,7 @@ def serve(runner: Runner, args: argparse.Namespace) -> None:
     runner.adopt_running()
     runner.restore_settings()
     runner.start_heartbeats(Api.from_config())
+    runner.start_pressure_watch()
     while True:
         if draining:
             log(f"{signal.Signals(draining[0]).name}: draining")
@@ -383,6 +423,16 @@ class Running:
     stopping: bool = False
     peak_mb: int = 0
     samples: int = 0
+    expected_mb: int = 0
+
+
+@dataclass
+class PressureStop:
+    """A job the memory pressure watch stopped: the memory it is flagged with, when SIGKILL follows, whether it did."""
+
+    mb: int
+    deadline: float
+    killed: bool = False
 
 
 @dataclass
@@ -463,6 +513,10 @@ class Runner:
     mem_blocked: tuple[float, int] | None = None
     mem_logged: str = ""
     mem_logged_at: float = 0.0
+    pressure_stops: dict[str, PressureStop] = field(default_factory=dict)
+    pressure_quiet_until: float = 0.0
+    memneed: dict[str, dict] = field(default_factory=dict)
+    memneed_read_at: float = 0.0
     code_checked_at: float = field(default_factory=lambda: time.time())  # looked up per call, so a test's clock reaches it
 
     def adopt_running(self) -> None:
@@ -482,7 +536,8 @@ class Runner:
             proc = Adopted(int(info["pid"]), name, self.is_finished)
             ended = proc.poll()
             job = parsed_job(info.get("line", "")) or Job([])
-            self.running[name] = Running(job, proc, info["receipt"], info.get("topic") or topic_of_name(name, slow))
+            expected = info.get("expected_mb")
+            self.running[name] = Running(job, proc, info["receipt"], info.get("topic") or topic_of_name(name, slow), expected_mb=expected if isinstance(expected, int) else self.need_mb(name))
             log(f"{name}: running here from before (PID {info['pid']}), watching it" if ended is None else f"{name}: ended here meanwhile (PID {info['pid']}, code {ended}), settling it")
         stop_orphans({r.proc.pid for r in self.running.values()}, "runner start", self.kill or os.kill, self.processes or breaker_processes)
 
@@ -794,13 +849,53 @@ class Runner:
     def need_mb(self, name: str) -> int:
         """
         The memory a job is expected to take at its peak: its family's once that is trusted, else its
-        MEM_UNTRUSTED_FAMILY_MB entry or MEM_DEFAULT_MB, never below what the family has shown so far.
+        MEM_UNTRUSTED_FAMILY_MB entry or MEM_DEFAULT_MB, never below what the family has shown so far; and for a job
+        flagged in `voynich/memneed/` MEMNEED_GROWTH times what it held when it was stopped (it was still growing).
         """
+        self.read_memneed()
         peak = self.peak(memory_family(name))
         if trusted(peak):
-            return peak.peak_mb
-        expected = next((mb for prefix, mb in MEM_UNTRUSTED_FAMILY_MB.items() if name.startswith(prefix)), MEM_DEFAULT_MB)
-        return max(peak.peak_mb, expected)
+            expected = peak.peak_mb
+        else:
+            expected = max(peak.peak_mb, next((mb for prefix, mb in MEM_UNTRUSTED_FAMILY_MB.items() if name.startswith(prefix)), MEM_DEFAULT_MB))
+        return max(expected, round(int(self.memneed.get(name, {}).get("mb", 0)) * MEMNEED_GROWTH))
+
+    def read_memneed(self) -> None:
+        """
+        Every flag `voynich/memneed/<job>` in one request, at most once in MEMNEED_READ_EVERY: never a request per
+        job. A flag raises its family's peak here as well, so the family's other jobs need not wait for the store's
+        peak (read once in MEM_READ_EVERY) before a small machine leaves them alone.
+        """
+        if time.time() - self.memneed_read_at < MEMNEED_READ_EVERY:
+            return
+        flags = self.api.kv_values_by_name(MEMNEED_PREFIX)
+        self.memneed = {job: flag for job, flag in flags.items() if isinstance(flag, dict)}
+        self.memneed_read_at = time.time()
+        for job, flag in self.memneed.items():
+            peak = self.peaks.setdefault(memory_family(job), Peak())
+            peak.peak_mb = max(peak.peak_mb, int(flag.get("mb", 0)))
+
+    def raise_memneed(self, name: str, mb: int, counts_stop: bool) -> dict:
+        """
+        The job's flag `voynich/memneed/<job>` raised to at least `mb`, and its family's peak with it (pushed in this
+        round's push_peaks). The stored flag is read first: its count of pressure stops is the pool's, not this
+        machine's. Called only when a job ends stopped for memory, so a write per such end and never per round.
+
+        Returns:
+            The flag as written: {mb, host, time, stops, family}.
+        """
+        key = MEMNEED_PREFIX + name
+        stored = self.api.kv_get(key)
+        stored = stored if isinstance(stored, dict) else {}
+        family = memory_family(name)
+        flag = {"mb": max(mb, int(stored.get("mb", 0))), "host": self.api.host, "time": time.strftime("%Y-%m-%dT%H:%M:%S"), "stops": int(stored.get("stops", 0)) + int(counts_stop), "family": family}
+        self.api.kv_put(key, flag, MEMNEED_TTL)
+        self.memneed[name] = flag
+        peak = self.peak(family)
+        if flag["mb"] > peak.peak_mb:
+            peak.peak_mb, peak.grew, peak.urgent = flag["mb"], True, True
+            peak.new_samples += 1
+        return flag
 
     def room_mb(self, skip: str | None = None) -> tuple[int, int]:
         """(room, free): MemAvailable minus the floor; with `skip`, as if that job had stopped."""
@@ -850,11 +945,80 @@ class Runner:
         self.beating = True
         threading.Thread(target=loop, name="heartbeats", daemon=True).start()
 
+    def start_pressure_watch(self) -> None:
+        """
+        A daemon thread looks at the memory every PRESSURE_CHECK_EVERY seconds (immediately_relieve_memory_pressure):
+        the round, 20 s plus 8 s for every launch, sees a job growing ~10 MB/s only after the kernel has killed it.
+        A failure is said once and the watch goes on.
+        """
+        def loop() -> None:
+            while True:
+                time.sleep(PRESSURE_CHECK_EVERY)
+                try:
+                    self.immediately_relieve_memory_pressure()
+                except Exception:
+                    self.note("memory pressure watch", f"failed, going on:\n{traceback.format_exc().rstrip()}")
+
+        threading.Thread(target=loop, name="memory-pressure", daemon=True).start()
+
+    def immediately_relieve_memory_pressure(self) -> None:
+        """
+        One look of the pressure watch, local /proc reads only (never the store; the settling round writes the flag).
+        A stopped job still alive after PRESSURE_GRACE_SECONDS, or at once when the free memory falls below half the
+        floor, gets SIGKILL. Below the floor, with no stop pending and PRESSURE_SETTLE_SECONDS after the last, the job
+        holding the most above the estimate it was admitted with gets SIGTERM; no job above its estimate, none.
+        """
+        free = (self.free_mb or available_mb)()
+        now = time.time()
+        kill = self.kill or os.kill
+        for name, stop in list(self.pressure_stops.items()):
+            r = self.running.get(name)
+            if stop.killed or r is None or r.proc.returncode is not None:
+                continue
+            if now < stop.deadline and free >= self.mem_floor_mb // 2:
+                continue
+            try:
+                kill(r.proc.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                continue
+            stop.killed = True
+            self.pressure_quiet_until = now + PRESSURE_SETTLE_SECONDS
+            log(f"{name}: memory pressure, free {free} MB, not stopped " + ("in time" if now >= stop.deadline else f"before the free memory fell below half the floor ({self.mem_floor_mb // 2} MB)") + ": SIGKILL")
+
+        if free >= self.mem_floor_mb:
+            self.noted.discard("memory pressure")
+            return
+        if now < self.pressure_quiet_until or any(not stop.killed for stop in list(self.pressure_stops.values())):
+            return
+
+        over = []
+        for name, r in list(self.running.items()):
+            if r.stopping or r.job.is_try or name in self.pressure_stops:
+                continue
+            memory = (self.rss or tree_memory_mb)(r.proc.pid)
+            if memory is not None and memory[0] > r.expected_mb:
+                over.append((memory[0] - r.expected_mb, name, r, *memory))
+        if not over:
+            self.note("memory pressure", f"free {free} MB below the floor {self.mem_floor_mb} MB and no job above its estimate: none stopped, the pressure is not the jobs' growth")
+            return
+
+        _, name, r, rss, hwm = max(over, key=lambda item: item[:2])
+        try:
+            kill(r.proc.pid, signal.SIGTERM)
+        except ProcessLookupError:
+            return
+        r.stopping = True
+        stop = PressureStop(max(hwm, r.peak_mb), now + PRESSURE_GRACE_SECONDS)
+        self.pressure_stops[name] = stop
+        self.pressure_quiet_until = now + PRESSURE_SETTLE_SECONDS
+        log(f"{name}: memory pressure, free {free} MB below the floor {self.mem_floor_mb} MB, the job holds {rss} MB against its estimate {r.expected_mb} MB: SIGTERM (SIGKILL in {PRESSURE_GRACE_SECONDS} s), flagged to want {stop.mb} MB")
+
     def settle_ended(self) -> None:
         for name, r in list(self.running.items()):
             if r.proc.poll() is None:
                 continue
             del self.running[name]
+            stop = self.pressure_stops.pop(name, None)
             if r.proc.returncode == 0:
                 self.count_finished(name, r)
             if not self.still_holds(name, self.api.host, r.proc.pid):
@@ -863,6 +1027,8 @@ class Runner:
                 continue
             if name.startswith(TRY_PREFIX):
                 self.settle_try(name, r)
+            elif stop is not None and r.proc.returncode in (STOPPED, VANISHED, -signal.SIGTERM, -signal.SIGKILL):
+                self.settle_pressure_stop(name, r, stop)
             elif r.proc.returncode == 0 and self.is_finished(name):
                 self.api.post_result(name, shlex.join(r.job.args), status_text(self.api, name))
                 self.api.ack(r.receipt)
@@ -902,11 +1068,36 @@ class Runner:
                     self.failed_at[name] = time.time()
                 log(f"{name} killed (signal {-r.proc.returncode}), put back into the queue" + ("" if asked else "; not taken here for an hour"))
 
+    def settle_pressure_stop(self, name: str, r: Running, stop: PressureStop) -> None:
+        """
+        A job the memory pressure watch stopped (whether it saved and exited STOPPED or took the SIGKILL): flagged to
+        want the memory it held, its line out of sight under `later` for MEMNEED_READ_EVERY so that every runner has
+        read the flag before any can take it, and left by this machine for an hour as make_room's. Not a kill unasked
+        (`voynich/killed` stays as it is); its PRESSURE_STOP_LIMIT-th stop on any machine sends it to the DLQ.
+        """
+        line = shlex.join(r.job.args)
+        flag = self.raise_memneed(name, stop.mb, counts_stop=True)
+        if flag["stops"] >= PRESSURE_STOP_LIMIT:
+            receipt = self.api.dead_letter(name, line, r.proc.returncode, f"stopped {flag['stops']} times by the memory pressure watch, the last on {self.api.host} holding {flag['mb']} MB: it outgrew every machine that took it")
+            self.api.ack(r.receipt)
+            self.api.clear_inflight(name)
+            self.api.kv_delete(MEMNEED_PREFIX + name)
+            self.memneed.pop(name, None)
+            log(f"{name} stopped by the memory pressure watch {flag['stops']} times, stored in the DLQ as {receipt}")
+            return
+
+        topic = r.topic or topic_of(line)
+        self.api.defer(line, topic, MEMNEED_READ_EVERY)
+        self.api.ack(r.receipt)
+        self.api.clear_inflight(name)
+        self.failed_at[name] = time.time()
+        log(f"{name} stopped by the memory pressure watch ({flag['stops']} of {PRESSURE_STOP_LIMIT}), wants {flag['mb']} MB: back into {topic} in {MEMNEED_READ_EVERY // 60} min, once every runner has read its flag; not taken here for an hour")
+
     def settle_killed(self, name: str, r: Running) -> None:
         """
         A job SIGKILLed unasked (the OOM killer: its oom_score_adj puts it first) goes back into the queue and is
-        left to the other machines for an hour; at its KILL_LIMIT-th kill (`voynich/killed/<job>`, any machine) it
-        goes to the DLQ instead of looping through the pool.
+        left to the other machines for an hour, flagged to want at least the peak measured here; at its
+        KILL_LIMIT-th kill (`voynich/killed/<job>`, any machine) it goes to the DLQ instead of looping through the pool.
         """
         key = f"voynich/killed/{name}"
         count = (self.api.kv_get(key) or {}).get("count", 0) + 1
@@ -919,6 +1110,8 @@ class Runner:
             return
 
         self.api.kv_put(key, {"count": count, "time": time.strftime("%Y-%m-%dT%H:%M:%S")}, KILL_TTL)
+        if r.peak_mb:
+            self.raise_memneed(name, r.peak_mb, counts_stop=False)
         self.api.put_back(r.receipt)
         self.api.clear_inflight(name)
         self.failed_at[name] = time.time()
@@ -1157,7 +1350,7 @@ class Runner:
                 if need > room:
                     too_big.append(receipt)
                     left_alone.add(taken_topic)
-                    unfit[memory_family(job.name)] = need
+                    unfit[f"{job.name} (memory flag)" if job.name in self.memneed else memory_family(job.name)] = need
                     continue
                 if job.is_try:
                     try:
@@ -1169,8 +1362,8 @@ class Runner:
                         continue
                 else:
                     proc = (self.launch or launch)(job, self.python)
-                self.running[job.name] = Running(job, proc, receipt, taken_topic)
-                self.api.mark_inflight(job.name, receipt, proc.pid, time.strftime("%Y-%m-%dT%H:%M:%S"), line, taken_topic)
+                self.running[job.name] = Running(job, proc, receipt, taken_topic, expected_mb=need)
+                self.api.mark_inflight(job.name, receipt, proc.pid, time.strftime("%Y-%m-%dT%H:%M:%S"), line, taken_topic, need)
                 unsettled = None
                 busy += 1
                 self.noted.discard("memory")
