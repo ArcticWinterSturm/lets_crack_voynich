@@ -128,7 +128,9 @@ def test_every_job_line_runs_geo_readback2_under_its_own_name():
         assert names[-1] == job[job.index("--job") + 1]
     assert len(names) == len(set(names))
     runs = sum(1 for line in lines if " run " in line)
-    assert runs == sum(g2.parts_for(space, text) * (1 + sum(n for _, n in g2.draws_of(text))) for space in g2.SPACES for text in g2.texts_of(space))
+    timm = sum(g2.parts_for(space, text) * (1 + sum(n for _, n in g2.draws_of(text))) for space in g2.SPACES for text in g2.TIMMS)
+    verdict = sum(g2.parts_for(space, text) * (1 + sum(n for _, n in g2.draws_of(text))) for space in g2.VERDICT_SPACES for text in g2.texts_of(space))
+    assert runs == timm + verdict
     assert all(name.startswith("geo_readback2b_") for name in names)
 
 
@@ -219,3 +221,36 @@ def test_another_beak_of_ring_1_moves_the_start_of_the_key(world, page):
     assert (b[0][shown] == (a[0][shown] + 46) % g2.NPOS).all() and (b[0][~shown] == -1).all()
     wheel = g2.Wheel(world.real)
     assert wheel.written(plain, 1, 0, 3) != wheel.written(other, 1, 0, 3) or wheel.written(plain, 1, 7, 3) != wheel.written(other, 1, 7, 3)
+
+
+def test_the_q_subspace_holds_the_machines_that_write_q():
+    assert g2.space_size("2aq") == 307152
+    assert all(g2.writes_q(b) for b in g2.space_batches("2aq")[:: 97])
+    assert not any(g2.writes_q(b) for b in g2.space_batches("2b")[:: 211])
+    assert (g2.base_index("2aq") < g2.space_size("2a")).all() and len(set(g2.base_index("2aq").tolist())) == g2.space_size("2aq")
+    k = 1234
+    assert g2.machine_at("2aq", k) == g2.machine_at("2a", int(g2.base_index("2aq")[k]))
+
+
+def test_the_scribe_of_a_plant_never_makes_a_q(world):
+    import random as _random
+
+    from box import control
+
+    spec = control.PlantSpec(phi=0.0, errors=0.5, foreign=0.5)
+    rng = _random.Random(3)
+    for word in [("o", "k", "e", "y"), ("q", "o", "k", "ar"), ("d", "aiin")] * 40:
+        assert g2.scribe_without_q(word, world.book, spec, rng).count("q") <= word.count("q")
+
+
+def test_a_plant_of_a_q_writer_reads_back_under_p_c(world, page):
+    machine = g2.PLANTS["2a"]["plantA3"]
+    text, truth = g2.make_text("plantA3", "2aq", page, world)
+    reader = g2.Reader(world, pc=True)
+    wheel = g2.Wheel(world.real)
+    members = list(g2.space_members("2aq", machine.batch.geometry))
+    total, read = reader.run(text, wheel, machine.batch, members)
+    k = members.index(machine.member)
+    assert np.isfinite(total[k]) and total[k] >= total.max() - 20
+    assert gr.letters_back(g2.decode(text, reader, wheel, machine), truth.plain) > 0.2
+    assert 0 < reader.q_window(wheel, machine.batch).sum() < g2.NPOS
