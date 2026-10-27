@@ -1,0 +1,181 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+CONTROL box.control 0.1: geo_readback3
+registered 2026-10-27T19:21:24Z before any measurement; rule sha256 422328366f1f14f56e977e70da9f9e137630633f0ba3f59d6a3c6bf26f70209b
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "49bbc07b9885d0b4d18fbdf68eb22d6474d9627f273ff512de08776f9e1f2690",
+ "name": "geo_readback3",
+ "plant": null,
+ "rule": {
+  "changes": "registered 27 Oct 2026 before any measurement of wave 3 (no pool run, no f66r number of this space seen).\nHis words: 26 Oct (TODO P0, I225) „počet kroků kola, kdy točíš doprava/doleva, nebo z jakého kola čteš“; „co\n  následuje za i? … musí se měřit per stránku“. 27 Oct: „souhlasím s agentkou a otočením o počet i, právě tohle mě\n  mate [ain proti aiin], tak by to chtělo prověřit. nevím jestli vztáhnout to samý i na počet e“.\nThe controller's reading (not his words): ain / aiin are one sign of the wheel, the number of i the trace of a turn.\nThe agent's (axes, not his): the turn after the word by the last a unit's i (icount), its sense by the ending\n  (icount_nr, both assignments), by every e of the word (ecount; ch = 2, a bench's two e count: the run is not\n  readable under the canon's open bench order); the count made by the scribe from the wheel's piece (a + k i + n /\n  r, runs of free e as k e, benches as drawn), k = 1 + beak mod 3 (state) or 1 + the plain letter's row place mod 3\n  (place); click 1 row item or 17 (a quarter); iecount not built (one source makes i and e one number, I222).\nBefore the pool, known from wave 2 and taken over: the floor per machine from Timm's five seeds under the anchor,\n  the plants above it + 50, 10 power plants a class, (a) needs read >= 0.15; the check 'best machine is the plant's\n  batch but for the unit, a thread for a ruler' (geo_readback2_floor SHAPE_CHANGES: a ruler writes its first line,\n  the thread's); power plants under the anchor (wave 2's phase A read them without it); no sieve, no beside.\nThe distinction (beside, never a check): the plant's machine against its key without the count step (step none and\n  the word steps with the count as drawn; the count made but no turn) on the real wheel and 3 dealt wheels; a gap\n  <= 50 bits = the step not told apart there, reported per class as power.",
+  "checks": [
+   {
+    "candidates": [
+     "plantC1",
+     "plantC2",
+     "plantC3",
+     "plantC4"
+    ],
+    "condition": "excess > 0",
+    "name": "plants above the dealt wheels",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plantC1",
+     "plantC2",
+     "plantC3",
+     "plantC4"
+    ],
+    "condition": "same but unit, ruler as thread >= 1",
+    "name": "best machine is the plant's batch but for the unit, a thread for a ruler",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plantC1",
+     "plantC2",
+     "plantC3",
+     "plantC4"
+    ],
+    "condition": "read back >= 0.15",
+    "name": "plants read back",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plantC1",
+     "plantC2",
+     "plantC3",
+     "plantC4"
+    ],
+    "condition": "above floor > 0",
+    "name": "plants above their floor + 50",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "timm held out",
+     "timm2 held out",
+     "timm3 held out",
+     "timm4 held out",
+     "timm5 held out"
+    ],
+    "condition": "above floor <= 0",
+    "name": "Timm held out below the other seeds' floor + 50",
+    "summary": "every"
+   }
+  ],
+  "holds": "candidate >= 1",
+  "power": null,
+  "prediction": "(a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),\n    the best of them explaining >= 0.15 of f66r's words (read; Fable: an excess without reading is no reading) = a\n    candidate reading: it goes to the labels (the second witness) and f66r is printed decoded, line by line, for\n    the eyes;\n(b) nothing above the floor where the power is >= 0.8 = \"no\" for those combinations (the classes listed as 'no'):\n    \"no for a nearly complete cipher\" (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3\n    to 0.8) the power is not measured and every class is below resolution there;\n(c) nothing above the floor where the power is < 0.8 = below resolution for those combinations (not 'no').\nthe full plants far above their dealt wheels, the best machine of each its batch but for the unit, read back\n  0.2-0.5; plantC4 (ecount: the e of every piece set by the letter's place) the strongest distinction, the i steps\n  weaker: the a family is a few pieces of the wheel (aiin x 7, aiir x 1), most words turn by nothing;\nTimm under the anchor: the floor as in 2aq (the same texts);\npower per class: as 2aq's step none where the count rarely turns (icount, output ring 1 only), the distinction\n  small there; higher with ecount; click 17 moves more of the wheel than click 1;\nf66r: inside the nulls (excess < 0) in most classes.\nPer class: power = the share of its 10 power plants whose machine's excess over its 10 dealt wheels less\n  its Timm floor clears T + 50 bits, T = the largest null G of f66r's three families, the full plants and Timm's\n  seeds; 'no' where f66r is not (a) and power >= 0.8, else 'below resolution'; told apart = the share whose gap\n  to no step > 50 bits.",
+  "show": [
+   "G",
+   "excess",
+   "above floor",
+   "candidate",
+   "rank",
+   "true rank",
+   "true gap",
+   "same but unit, ruler as thread",
+   "read back",
+   "read",
+   "gap to no step"
+  ]
+ },
+ "script": "geo_readback3.py",
+ "script sha256": "81c07692dd58839f71dc4c3e989b554410401d4c3928918c85777df665ebcf76",
+ "seed": 2710
+}
+END REGISTRATION
+prediction (written before the run):
+  (a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
+      the best of them explaining >= 0.15 of f66r's words (read; Fable: an excess without reading is no reading) = a
+      candidate reading: it goes to the labels (the second witness) and f66r is printed decoded, line by line, for
+      the eyes;
+  (b) nothing above the floor where the power is >= 0.8 = "no" for those combinations (the classes listed as 'no'):
+      "no for a nearly complete cipher" (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3
+      to 0.8) the power is not measured and every class is below resolution there;
+  (c) nothing above the floor where the power is < 0.8 = below resolution for those combinations (not 'no').
+  the full plants far above their dealt wheels, the best machine of each its batch but for the unit, read back
+    0.2-0.5; plantC4 (ecount: the e of every piece set by the letter's place) the strongest distinction, the i steps
+    weaker: the a family is a few pieces of the wheel (aiin x 7, aiir x 1), most words turn by nothing;
+  Timm under the anchor: the floor as in 2aq (the same texts);
+  power per class: as 2aq's step none where the count rarely turns (icount, output ring 1 only), the distinction
+    small there; higher with ecount; click 17 moves more of the wheel than click 1;
+  f66r: inside the nulls (excess < 0) in most classes.
+  Per class: power = the share of its 10 power plants whose machine's excess over its 10 dealt wheels less
+    its Timm floor clears T + 50 bits, T = the largest null G of f66r's three families, the full plants and Timm's
+    seeds; 'no' where f66r is not (a) and power >= 0.8, else 'below resolution'; told apart = the share whose gap
+    to no step > 50 bits.
+changes of the tool after an earlier look (known before this run):
+  registered 27 Oct 2026 before any measurement of wave 3 (no pool run, no f66r number of this space seen).
+  His words: 26 Oct (TODO P0, I225) „počet kroků kola, kdy točíš doprava/doleva, nebo z jakého kola čteš“; „co
+    následuje za i? … musí se měřit per stránku“. 27 Oct: „souhlasím s agentkou a otočením o počet i, právě tohle mě
+    mate [ain proti aiin], tak by to chtělo prověřit. nevím jestli vztáhnout to samý i na počet e“.
+  The controller's reading (not his words): ain / aiin are one sign of the wheel, the number of i the trace of a turn.
+  The agent's (axes, not his): the turn after the word by the last a unit's i (icount), its sense by the ending
+    (icount_nr, both assignments), by every e of the word (ecount; ch = 2, a bench's two e count: the run is not
+    readable under the canon's open bench order); the count made by the scribe from the wheel's piece (a + k i + n /
+    r, runs of free e as k e, benches as drawn), k = 1 + beak mod 3 (state) or 1 + the plain letter's row place mod 3
+    (place); click 1 row item or 17 (a quarter); iecount not built (one source makes i and e one number, I222).
+  Before the pool, known from wave 2 and taken over: the floor per machine from Timm's five seeds under the anchor,
+    the plants above it + 50, 10 power plants a class, (a) needs read >= 0.15; the check 'best machine is the plant's
+    batch but for the unit, a thread for a ruler' (geo_readback2_floor SHAPE_CHANGES: a ruler writes its first line,
+    the thread's); power plants under the anchor (wave 2's phase A read them without it); no sieve, no beside.
+  The distinction (beside, never a check): the plant's machine against its key without the count step (step none and
+    the word steps with the count as drawn; the count made but no turn) on the real wheel and 3 dealt wheels; a gap
+    <= 50 bits = the step not told apart there, reported per class as power.
+1. The wheel's a family with i, written under the count (thread, whole piece, T34; the cell (beak, offset) where the line cuts it):
+  ring 1 beak 13 offset 16: drawn d.aiir       -> state: d.aiir         turn -2 (icount_nr n+; icount +2) | place: d.air          turn -1 (icount_nr n+; icount +1)
+  ring 1 beak 14 offset 15: drawn d.aiir       -> state: d.aiiir        turn -3 (icount_nr n+; icount +3) | place: d.air          turn -1 (icount_nr n+; icount +1)
+  ring 1 beak 15 offset 14: drawn d.aiir       -> state: d.air          turn -1 (icount_nr n+; icount +1) | place: d.air          turn -1 (icount_nr n+; icount +1)
+  ring 1 beak 24 offset 16: drawn o.p.aiin     -> state: o.p.ain        turn +1 (icount_nr n+; icount +1) | place: o.p.ain        turn +1 (icount_nr n+; icount +1)
+  ring 1 beak 25 offset 15: drawn o.p.aiin     -> state: o.p.aiin       turn +2 (icount_nr n+; icount +2) | place: o.p.ain        turn +1 (icount_nr n+; icount +1)
+  ring 1 beak 26 offset 14: drawn o.p.aiin     -> state: o.p.aiiin      turn +3 (icount_nr n+; icount +3) | place: o.p.ain        turn +1 (icount_nr n+; icount +1)
+  ring 1 beak 51 offset 16: drawn s.aiin       -> state: s.ain          turn +1 (icount_nr n+; icount +1) | place: s.aiin         turn +2 (icount_nr n+; icount +2)
+  ring 1 beak 52 offset 15: drawn s.aiin       -> state: s.aiin         turn +2 (icount_nr n+; icount +2) | place: s.aiin         turn +2 (icount_nr n+; icount +2)
+  ring 1 beak 53 offset 14: drawn s.aiin       -> state: s.aiiin        turn +3 (icount_nr n+; icount +3) | place: s.aiin         turn +2 (icount_nr n+; icount +2)
+  ring 3 beak  0 offset  0: drawn d.aiin       -> state: d.ain          turn +1 (icount_nr n+; icount +1) | place: d.ain          turn +1 (icount_nr n+; icount +1)
+  ring 3 beak  1 offset  0: drawn d.aiin       -> state: d.aiin         turn +2 (icount_nr n+; icount +2) | place: d.aiin         turn +2 (icount_nr n+; icount +2)
+  ring 3 beak  2 offset  0: drawn d.aiin       -> state: d.aiiin        turn +3 (icount_nr n+; icount +3) | place: d.aiiin        turn +3 (icount_nr n+; icount +3)
+
+   e (ecount): pieces with runs of free e, under the count k (benches as drawn):
+  soeos        drawn s.o.e.o.s        k=1: s.o.e.o.s k=2: s.o.e.e.o.s k=3: s.o.e.e.e.o.s; ecount turns 1 e as drawn
+  okees        drawn o.k.e.e.s        k=1: o.k.e.s k=2: o.k.e.e.s k=3: o.k.e.e.e.s; ecount turns 2 e as drawn
+  soefchees    drawn s.o.e.f.e.e.e.e.s k=1: s.o.e.f.e.s k=2: s.o.e.e.f.e.e.s k=3: s.o.e.e.e.f.e.e.e.s; ecount turns 5 e as drawn
+  okey         drawn o.k.e.y          k=1: o.k.e.y k=2: o.k.e.e.y k=3: o.k.e.e.e.y; ecount turns 1 e as drawn
+  defo         drawn d.e.f.o          k=1: d.e.f.o k=2: d.e.e.f.o k=3: d.e.e.e.f.o; ecount turns 1 e as drawn
+  rkedam       drawn r.k.e.d.am       k=1: r.k.e.d.am k=2: r.k.e.e.d.am k=3: r.k.e.e.e.d.am; ecount turns 1 e as drawn
+  otey         drawn o.t.e.y          k=1: o.t.e.y k=2: o.t.e.e.y k=3: o.t.e.e.e.y; ecount turns 1 e as drawn
+  pchchy       drawn p.e.e.e.e.y      k=1: p.e.y k=2: p.e.e.y k=3: p.e.e.e.y; ecount turns 4 e as drawn
+
+2. plantC1: letter thread whole step icount [i from state x1] T3 out alt13 | line place lone next cw origin 7
+   counted units in the text 66, made by the machine's pieces 58 (the rest: the scribe's foreign units and slips, F 0.1, 4 %); words that turn 62 of 287, turns {0: 225, 1: 31, 2: 20, 3: 11}
+   read back 0.48 of the letters by its own machine on the real wheel
+   u->ar@0=u it->d.e.f.o.o.t.e.y@0=is tra->v.s.d.ain.o.k.e.e.s@0+1=usu ns->l.s.al.y.y.d.aiin@1+2=nt tuli->v.s.s.d.ain.o.d@3+1=uali ss->s.o.e.o.s.v@4=st em->l.o.k.e.e.o.d@4=er ultaet->ar.d.v.aiin.s.d.e.aiin.l.v@4+2=tituet a->o.k.e.e.s@6=u
+   f->s.o.s@6=f er->l.o.k.e.e.o.d@6=er ciu->q.d.al.o.o.p.ain@36+1=cia s->p.e.e.e.e.y@37=t na->o.k.e.ar.d.aiin@37+2=? mma->q.d.ar.am.o.o.p.ain@39+1=ina n->q.o.k.ar@40=? ci->d.al.o.e.f.e.e.e.y@40=ci an->q.l.o.e.p.aiin.s.e.o.e.e.s@40+2=um
+   onest->s.s.al.y.o.l.d.aiiin.v.s@2+3=onetu ue->ar.o.f.e.o.e.e.y@5=ue rb->o.f.d.o.l.d.aiiin@5+3=ra u->q.o.p.ain@36+1=u m->d.ar.am@37=m fh->d.l.v.s.e.e.e.s@37=fi ilo->d.ar.am.d.o.k.ar@37=? s->p.e.e.e.e.y@37=t of->o.k.ar.o.f.e.e.e.aiin.y@37+2=i
+
+2. plantC2: letter beak whole step icount_nr [i from place n+ r- x17] T234 out alt13 | block place lone reset ccw
+   counted units in the text 31, made by the machine's pieces 26 (the rest: the scribe's foreign units and slips, F 0.1, 4 %); words that turn 29 of 287, turns {-3: 2, -1: 3, 0: 258, 1: 12, 2: 5, 3: 7}
+   read back 0.52 of the letters by its own machine on the real wheel
+   u->o.k.e.e.y@8=u i->s.e.e.k.e.s.al@8=i tt->r.d.k.e.d.t.ar@8=tu r->k.ar.o.d.e.y@8=s an->o.k.e.e.e.y.y.f@8=um st->v.d.k.e.d.ar@8=tu u->o.k.e.e.y@8=t lis->s.e.e.k.e.d.al.o.v@8=lis sem->v.l.d.al@8=ten
+   u->o.k.e.e.y@8=t l->s.e.e.k.e.al@8=i ta->q.r.l.k.e.e.o.l@8=ta e->o.ar.k.al@8=e ta->r.l.k.e.o.e.o.l@8=ta fe->q.o.k.al.l@8=fe r->q.k.ar.ar.o.d.y@8=r ci->d.am.o@8=gi u->q.o.o.k.e.e.e.y@8=t
+   sna->o.k.al.o.s.e.e.e.al@8=? m->d.ar.am@8=m m->d.ar.k@8=? a->q.s.e.e.k.o.e.al@8=u nc->o.k.s.ar.y.f@8=te i->o.k.e.e.e.y@8=i an->s.e.e.k.e.al.o@8=an on->o.k.y.al.o@8=on e->k.e.ar.o.d.y@8=e
+
+2. plantC3: verbose thread whole step icount_nr [i from state n- r+ x17] T3 out alt13 | line order lone next cw origin 12
+   counted units in the text 50, made by the machine's pieces 47 (the rest: the scribe's foreign units and slips, F 0.1, 4 %); words that turn 50 of 287, turns {-3: 4, -2: 12, -1: 31, 0: 237, 1: 1, 2: 2}
+   read back 0.60 of the letters by its own machine on the real wheel
+   u->e.l@1=u i->r.d.aiin@1-2=i t->k.ar.o.d.y@35=s t->o.f.e.e.e.y@35=u r->o.p.aiiin@35-3=r a->s.e.e.e.e.e.s@52=a n->o.k.al@52=m s->o.f.e.e.e.y@52=t t->s.e.e.k.e.al@52=u
+   u->e.d.d.y.e.d.a.aiin.s@56-2=a l->o.k.e.e.o.d@22=i i->q.p.e.e.e.e.y@36=i s->o.f.e.e.e.y.y@36=s s->d.al@36=s e->q.e.d@36=e m->q.a@36=m u->o.f.e.e.e.o.y@36=a l->q.p.e.e.e.e.y@36=m
+   t->s.e.e.k.t.e.al@51=s a->s.e.e.e.s@51=u e->s.ain@51-1=e t->q.o.f.e.e.e.y@36=t a->v@36=u f->o.k.e.e.o.l.d@36=e e->d.ar.y.am@36=e r->o.t.e.y@36=r c->o.k.e.e.e.y@36=c
+
+2. plantC4: letter thread whole step ecount [e from place x1] T34 out alt13 | line place lone reset ccw origin 3
+   counted units in the text 351, made by the machine's pieces 305 (the rest: the scribe's foreign units and slips, F 0.1, 4 %); words that turn 155 of 287, turns {0: 132, 1: 48, 2: 44, 3: 43, 4: 14, 5: 6}
+   read back 0.55 of the letters by its own machine on the real wheel
+   u->s.o.e.e.o.s@0+2=u it->s.o.s.o.t.e.e.e.y@2+3=it tr->v.e.s.o.t.e.e.y@5+3=tr a->o.f.o.o.l@8=a n->s.o.e.f.e.e.s@8+3=n st->s.o.ar.o.k.e.e.e.o.d@11+3=to u->o.f.o.l@14=u liss->k.y.l.s.ar.s.y.e.e.e.s@14+3=miss e->d.s.e.e.d.y@17+2=e
+   m->s.o.o.e.e.f.e.e.s@0+4=m u->s.o.e.e.o.s@4+2=u l->q.k.ar.o.t.d.y@36=m ta->a.d.aiin@36=tu e->d.ar.am@36=e taf->q.a.d.aiin.d.ar.am@36=tue e->q.d.ar.am@36=e rci->e.o.p.aiin.l.v@36+1=sci us->q.p.e.e.y.e.o.t.e.y@37+4=us
+   na->s.o.e.f.e.s.o.t.e.o.y@1+3=na m->s.o.e.e.f.e.e.s@4+4=m m->al.t.s.o.aiin.e.o.e.f.e.e.s@8+4=m an->q.p.e.y.o.f.e.y@36+2=an c->o.k.ar@38=? iano->v.l.d.a.al.o.t.e.e.e.y@38+3=iant ne->d.al.s.e.e.e.e.s@41+4=ne st->o.k.d.al.o@45=tu ue->o.k.al.o.f.e.e.y@45+2=se
