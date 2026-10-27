@@ -14,6 +14,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 import geo_readback as geo  # noqa: E402
+import geo_readback2 as g2  # noqa: E402
 import wheel_vm as vm  # noqa: E402
 
 
@@ -257,3 +258,79 @@ def test_the_writer_refuses_a_free_marker_without_a_count(world, page):
     with pytest.raises(vm.Unwritable, match="its marker") as refused:
         writer.forward(program, writer.keys(page_in=[5, 0, 0, 0]), list(range(17)) * page.size, lengths=lengths, setting=np.zeros((len(page.lines), 4)), per_line=True)
     assert refused.value.code == -7 and refused.value.word == 0
+
+
+QWRITER = {"discs": "12|34", "input": "row", "quarters": "none", "direction": 1, "counter": "same", "output": "ring1", "piece": "before", "shape": "thread", "step": "none", "place16": "copy", "count": "none", "unit": "letter"}
+
+
+def q_plant(world, page, axes, seed):
+    writer = vm.Machine(world, page, world.real, "letter", vm.human_views(axes["piece"], axes["shape"]))
+    program = writer.assemble(vm.human_program(axes))
+    rng = random.Random(seed)
+    plain = [rng.randrange(17) for _ in range(6 * page.size)]
+    drawn = np.array([[rng.randrange(68), 0, 0, 0] for _ in page.lines])
+    lengths = [len(geo.Page.canonical(w)) for w in page.words]
+    words, taken = writer.forward(program, writer.keys(page_in=[4, 0, 0, 0]), plain, lengths=lengths, setting=drawn, per_line=True)
+    truth, at = [], 0
+    for k in taken:
+        truth.append(tuple(plain[at : at + k]))
+        at += k
+    return words, truth, drawn
+
+
+def test_ring_1_turns_with_the_pointer_only_under_1_2_34(world):
+    assert vm.ViewSpec.parse("r1.before.thread.turn").disc == 0 and vm.ViewSpec.parse("r1.before.thread").disc == 3
+    assert "r1.before.thread.turn" in vm.human_program(dict(QWRITER, discs="1|2|34"))
+    assert "r1.before.thread.turn" not in vm.human_program(QWRITER)
+    stand, turn = vm.View(vm.ViewSpec.parse("r1.before.thread"), world.real, geo.TOL), vm.View(vm.ViewSpec.parse("r1.before.thread.turn"), world.real, geo.TOL)
+    assert stand.pick[: vm.NPOS] != turn.pick[: vm.NPOS] or stand.pick[5 * vm.NPOS : 6 * vm.NPOS] != turn.pick[5 * vm.NPOS : 6 * vm.NPOS]
+    with pytest.raises(vm.VmError, match="only ring 1"):
+        vm.ViewSpec.parse("r3.before.thread.turn")
+
+
+@pytest.mark.parametrize("axes, writes", [(QWRITER, True), (dict(QWRITER, discs="1|2|34"), False), (dict(QWRITER, discs="1|2|34", counter="opposite"), True), (dict(QWRITER, output="ring3"), False)])
+def test_writes_q_is_what_the_writer_writes(world, page, axes, writes):
+    assert vm.writes_q(axes) is writes
+    assert (vm.dead(axes) is None) is writes
+    seen = 0
+    for seed in range(4):
+        words, _, _ = q_plant(world, page, axes, seed)
+        seen += sum("q" in w for w in words)
+    assert (seen > 0) is writes
+
+
+def test_the_q_mask_keeps_the_true_program_and_cuts_one_that_cannot_write_q(world, page):
+    words, taken, drawn = q_plant(world, page, QWRITER, 0)
+    assert sum("q" in w for w in words) >= 3
+    cipher = page.with_lines(geo.laid_out(words, page))
+    views = vm.human_views("before", "thread")
+    plain_reader = vm.Machine(world, cipher, world.real, "letter", views)
+    anchored = vm.Machine(world, cipher, world.real, "letter", views, q_anchor=True)
+    keys = anchored.keys(page_in=[4, 0, 0, 0])
+    true = anchored.assemble(vm.human_program(QWRITER))
+    settings = np.array([[b, 0, 0, 0] for b in range(68)])
+    lines = anchored.score(true, keys, settings, mode=2)
+    at_drawn = np.array([lines[n, b] for n, (b, *_) in enumerate(drawn)])
+    assert np.isfinite(at_drawn).all()
+    assert np.allclose(anchored.score(true, keys, settings, mode=3), lines, atol=1e-6, equal_nan=True)
+    assert (at_drawn <= np.array([plain_reader.score(true, keys, settings, mode=2)[n, b] for n, (b, *_) in enumerate(drawn)]) + 1e-6).all()
+    read, _ = anchored.decode(true, keys, drawn, per_line=True)
+    assert geo.letters_back(read, taken) > 2 * geo.letters_back(read, taken[7:] + taken[:7])
+    blind = anchored.assemble(vm.human_program(dict(QWRITER, output="ring3")))
+    cut = anchored.score(blind, keys, settings, mode=2).max(1)
+    q_lines = [n for n, line in enumerate(cipher.lines) if any("q" in geo.Page.canonical(cipher.words[t]) for t in range(cipher.line_start[n], cipher.line_start[n] + len(line)))]
+    assert q_lines and np.isneginf(cut[q_lines]).all()
+    assert np.isfinite(np.delete(cut, q_lines)).all()
+
+
+def test_the_turning_ring_1_meets_the_lines_where_wave_2_t2_does(world):
+    table = world.real
+    wheel = g2.Wheel(table)
+    sigma = np.arange(vm.NPOS)[:, None]
+    k = (sigma + np.arange(vm.NPLACE)[None, :]) % vm.NPOS
+    ours = (table.rowmid[k] - table.rowmid[sigma] + table.beak4) % 360
+    for shape in ("thread", "ruler"):
+        lines, _ = wheel.angles(g2.GEOMETRIES["T2"], shape, 1)
+        assert np.abs((lines[0] - ours + 180) % 360 - 180).max() < 1e-9
+    lines, _ = wheel.angles(g2.GEOMETRIES["T2"], "beak", 1)
+    assert np.abs((lines[0] - table.beak4 + 180) % 360 - 180).max() < 1e-9

@@ -86,7 +86,7 @@ typedef struct {
     const int32_t *line_start;   /* n_lines + 1 (word index) */
     const int32_t *type_len;     /* units of the canonical reading */
     const int32_t *type_feat;    /* FEAT per type: len, clast, cclass, icount, len-1, clast-1, cclass-1, lost, e at the end (0-3),
-                                    clast and cclass without the last 1, 2, 3 units */
+                                    clast and cclass without the last 1, 2, 3 units, [15] no slip (the q anchor) */
     const int32_t *span_off;     /* n_types + 1 into span_a, span_b, span_row */
     const int32_t *span_a;
     const int32_t *span_b;
@@ -807,6 +807,7 @@ static double forward_words(Run *u, Work *w, float *alpha, uint8_t *aa, int32_t 
         for (int32_t s = 0; s < S; s++)
             if (sa[s])
                 for (int l = 0; l < NC; l++) w->slip[s * NC + l] = c->err * w->slip[s * NC + l];
+        if (ft[15]) bclear(w->slip, sa, S);
         float *found = L + n * SZ;
         uint8_t *fa = ACT_LAYER(w, S, n);
         if (!exists[n]) bclear(found, fa, S);
@@ -845,11 +846,12 @@ static double forward_words(Run *u, Work *w, float *alpha, uint8_t *aa, int32_t 
         scale = parity ? pw64(w->mass, SZ) : bsum(w->mass, ma, S);
         if (expl_out) expl_out[t] = fsum > pw32(w->slip, SZ);
         bclear(alpha, aa, S);
-        for (int32_t s = 0; s < S; s++)
-            if (ma[s]) {
-                for (int l = 0; l < NC; l++) alpha[s * NC + l] = (float)((double)w->mass[s * NC + l] / scale);
-                aa[s] = 1;
-            }
+        if (scale > 0)
+            for (int32_t s = 0; s < S; s++)
+                if (ma[s]) {
+                    for (int l = 0; l < NC; l++) alpha[s * NC + l] = (float)((double)w->mass[s * NC + l] / scale);
+                    aa[s] = 1;
+                }
         if (!hasmark) {
             const int32_t *wm = word_map(u, w, B_WORD, t, ft[0], ft[1], ft[2], 0);
             if (wm) {
@@ -858,7 +860,7 @@ static double forward_words(Run *u, Work *w, float *alpha, uint8_t *aa, int32_t 
             }
         }
         if (scale_out) scale_out[t] = scale;
-        total += log2d(scale);
+        total += scale > 0 ? log2d(scale) : -__builtin_inf();
         if (u->err) return total;
     }
     return total;
@@ -1037,6 +1039,7 @@ static void forward_batched(Run *u, Work *w, int32_t lo, int32_t hi, int32_t nk,
         for (int32_t s = 0; s < S; s++)
             if (sa[s])
                 for (int q = 0; q < KROW; q++) w->kslip[(long)s * KROW + q] *= c->err;
+        if (ft[15]) kclear(w->kslip, sa, S);
         float *found = L + n * SZK;
         uint8_t *fa = KACT_LAYER(w, S, n);
         if (!exists[n]) kclear(found, fa, S);
@@ -1078,7 +1081,7 @@ static void forward_batched(Run *u, Work *w, int32_t lo, int32_t hi, int32_t nk,
                 kcopy(alpha, aa, w->ktmp, ta, S);
             }
         }
-        for (int32_t k = 0; k < nk; k++) tot[k] += log2d(scale[k]);
+        for (int32_t k = 0; k < nk; k++) tot[k] += scale[k] > 0 ? log2d(scale[k]) : -__builtin_inf();
         if (u->err) return;
     }
 }
@@ -1341,6 +1344,8 @@ EXPORT int32_t vm_decode(const Ctx *c, const int32_t *prog, const Keys *k, const
             dmove(tmpd, w->nx, score, NULL, S);
             for (long q = 0; q < SZ; q++) tmpd[q] = score[q] + c->log2_err;
         }
+        if (ft[15])
+            for (long q = 0; q < SZ; q++) tmpd[q] = -__builtin_inf();
         double *Bn = B + (long)n * SZ, top = -__builtin_inf(), stop = -__builtin_inf();
         long arg = 0;
         for (long q = 0; q < SZ; q++) {
