@@ -15,8 +15,12 @@ import f66r_figure as leaf
 import f66r_wheel_match as match
 from box import sources
 from box.sources import paths
+from canon_alphabet import SH_CANON
+from canon_alphabet import SH_LETTERS
+from canon_alphabet import bench_with
 from canon_alphabet import unit_readings
 
+SH_NINE = tuple(r for x in SH_LETTERS for r in bench_with(x))
 STACKS = [(), metrics.LAYERS["written"], metrics.LAYERS["careful"], metrics.LAYERS["bucket"], metrics.LAYERS["clean"] + ("merged",)]
 
 
@@ -43,10 +47,31 @@ def test_zl_labels_are_corpus_lines():
     assert [[w.written for w in line] for line in sources.lines("zl", kind="L")] == old
 
 
-def test_units_and_readings_are_the_canon_and_fingerprints():
-    for word in sources.pages("zl", hands="1").words()[:3000]:
+def test_units_and_readings_before_26oct_are_the_old_canon_and_fingerprints():
+    before = sources.Alphabet(sh_letters=sources.alphabet.SH_BEFORE_26OCT)
+    for word in sources.pages("zl", hands="1", alphabet=before).words()[:3000]:
         assert word.units == tuple(unit_readings(word.written))
         assert word.readings() == fp.readings(tuple(corpus.glyphs_of(word.written, False)), alphabet="units")
+
+
+def test_the_canon_units_are_canon_alphabet_with_sh_canon():
+    for word in sources.pages("zl", hands="1").words()[:3000]:
+        assert word.units == tuple(unit_readings(word.written, sh_letters=SH_CANON))
+
+
+def test_the_canon_adds_the_bench_with_y_to_sh_and_changes_nothing_else():
+    """The canon of 26 Oct against the reading before it, on the whole book: a word without sh reads the same, sh gains the three benches with y after its nine."""
+    before = sources.Alphabet(sh_letters=sources.alphabet.SH_BEFORE_26OCT)
+    old, new = sources.pages("zl", alphabet=before).words(), sources.pages("zl").words()
+    assert [w.written for w in old] == [w.written for w in new]
+    for o, n in zip(old, new):
+        for old_units, new_units in zip(o.alternatives, n.alternatives, strict=True):
+            for old_unit, new_unit in zip(old_units, new_units, strict=True):
+                assert new_unit == (old_unit + bench_with("y") if old_unit == SH_NINE else old_unit)
+        if "sh" not in n.written:
+            assert n.readings() == o.readings()
+        else:
+            assert set(o.readings()) <= set(n.readings())
 
 
 def test_the_rings_are_lamac_kolo_and_the_transliteration_the_table():

@@ -42,7 +42,6 @@ from box.sources.provenance import text_source
 Reading = Literal["remotefox", "zl"]
 READINGS = ("remotefox", "zl")
 DROPPING = frozenset({"unreadable", "noise"})
-MOST_READINGS = 81
 ZL_NOTE = "built from data/ZL3b-n.txt by corpus.py"
 
 
@@ -241,12 +240,13 @@ class Word:
     def line(self) -> int:
         return int(self.locus.split(".", 1)[1])
 
-    def readings(self, limit: int = MOST_READINGS) -> tuple[tuple[str, ...], ...]:
+    def readings(self, limit: int | None = None) -> tuple[tuple[str, ...], ...]:
         """
         Every reading of the word in the letters of the wheel, the canonical first: the product of the readings
-        of its units for every spelling in turn, each cut at `limit` in the order of the product as
-        fingerprints.readings cuts it.
+        of its units for every spelling in turn, each cut at `limit` (None: the alphabet's most_readings) in the
+        order of the product as fingerprints.readings cuts it.
         """
+        limit = self.alphabet.most_readings if limit is None else limit
         out: dict[tuple[str, ...], None] = {}
         for units in self.alternatives:
             for combo in itertools.islice(itertools.product(*units), limit):

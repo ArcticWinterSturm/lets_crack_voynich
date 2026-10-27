@@ -12,8 +12,8 @@ Words    box.sources.pages(hands=h), hands 1, 2, 3: his reading where he read th
          f66r (hand 5): the text lines of box.sources.f66r.blocks(by="paper") (his paper reading's blocks), a row
          beside. rs_hook: the same with sources.RS_HOOK, rows beside.
 Readings of a bench (two, each its own registered measure):
-  canon  e X e in the orders X e e / e X e / e e X (X: the gallows k t p f, for `sh` s r d y: the canon of 26 Oct; the
-         box alphabet reads `sh` as s|r|d only, y is added here).
+  canon  e X e in the orders X e e / e X e / e e X (X: the gallows k t p f, for `sh` s r d y: the canon of 26 Oct, the
+         letters of box.sources.CANON.sh_letters).
   mark   his sentence word for word: the bench is the letter X stressed, its e's are the mark (X alone; `sh` s|r|d|y).
          It goes against the axiom "the scribe adds nothing" (26 Oct); it is his variant, tested apart.
 On the wheel (box.wheel as scripts/icount_instruction.py places words: discs 12|34, a thread, 1-2 pieces of one
@@ -50,7 +50,7 @@ Control  box.control, registered before anything is measured. Plants in the hand
   dealt         the manuscript with its benches dealt among the sites of the same page and class (any position).
 Checks per measure: its plant median z >= 3; plant neg and dealt z >= 3 in at most 0.1 of their texts.
 
-What is merged: nothing beyond the canon (all alternatives) and `sh` + y; `p` / `f` apart; the a family one unit.
+What is merged: nothing beyond the canon (all alternatives, `sh` with y); `p` / `f` apart; the a family one unit.
 
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bench_switch.py > bench_switch_run.txt
 """
@@ -82,7 +82,7 @@ HANDS = ("1", "2", "3")
 READINGS = ("mark", "canon")
 RULES = ("any", "24")
 GALLOWS = ("k", "t", "p", "f")
-SH = ("s", "r", "d", "y")
+SH = sources.CANON.sh_letters
 CLASS_OF = {**{g: g for g in GALLOWS}, **{x: "sh" for x in SH}}
 LETTERS = {**{g: (g,) for g in GALLOWS}, "sh": SH}
 NULL_DRAWS = 500
