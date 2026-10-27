@@ -51,7 +51,9 @@ Measure   wave 1's (gr.with_foreign, the span tables, the forward pass): log2 P(
           against the others; in the wheel family every machine's excess less its own floor F(m) = its largest
           excess on Timm's five seeds (the real wheel's vocabulary alone: the +601 probe, CHANGES); excess = the
           smallest margin over the families; above floor = excess - 50 (MARGIN). Merged in geo_readback2_floor.py
-          (its own registration over these checkpoints); no glyph machine anywhere.
+          (its own registration over these checkpoints); no glyph machine anywhere. 2aq (phases B2, C2): q is an
+          act (RemoteFox 27 Oct), a word with q anchors the state where the line picks qokar (jump_target), its
+          dealt wheels are those on which the batch picks qokar (DealtWheels; CHANGES).
 Nulls     wave 1's (gr.null_draw): signs dealt among blocks, wheel items dealt within rings, lines dealt; f66r 3 x 20,
           plants and Timm the wheel x 10. Timm (self_citation on f66r's lines) with five seeds (Fable 16:37: one
           text was one point); the floor of a machine is its largest excess over them.
@@ -312,10 +314,8 @@ def space_batches(space: str) -> tuple[Batch, ...]:
 
 @functools.cache
 def writes_q(batch: Batch) -> bool:
-    """Whether the scribe's piece holds q in some cell (q_anchor_sieve.wave2_q_cells on the real wheel)."""
-    import q_anchor_sieve as qa
-
-    return qa.wave2_q_cells(real_wheel(), batch) > 0
+    """Whether the batch's line picks qokar on the real wheel (q_states, the rule of q_anchor_sieve.wave2_q_cells)."""
+    return bool(q_states(real_wheel(), batch).any())
 
 
 @functools.cache
@@ -417,6 +417,7 @@ class Wheel:
         self._passes: dict = {}
         self._angles: dict = {}
         self._written: dict = {}
+        self._q_states: dict = {}
         self.spans: dict = {}
 
     @functools.cached_property
@@ -754,6 +755,95 @@ def word_move(mass: np.ndarray, step: str, keys: Keys, t: int, written: tuple[st
     return np.take_along_axis(mass, source, 1)
 
 
+def q_key(batch: Batch) -> tuple:
+    """What decides where a batch's line can pick qokar: everything of the piece's geometry, not the unit or the step."""
+    return (batch.geometry, batch.shape, batch.piece, batch.output, batch.e16, batch.trigger, batch.ivalue, batch.r1beak)
+
+
+def q_states(wheel: Wheel, batch: Batch) -> np.ndarray:
+    """
+    The beak states (68) from which the batch's line picks qokar: some place of the 17 gives a piece of ring 1 (an
+    output ring of the batch) that holds the q (q_anchor_sieve.wave2_q_cells, the rule 2aq was cut by, on any wheel).
+    """
+    key = q_key(batch)
+    if key not in wheel._q_states:
+        states = np.zeros(NPOS, dtype=bool)
+        if 1 in {batch.ring(0), batch.ring(1)}:
+            for s in range(NPOS):
+                states[s] = any("q" in wheel.written(batch, 1, s, o)[0] for o in range(NPLACE))
+        wheel._q_states[key] = states
+    return wheel._q_states[key]
+
+
+def jump_target(wheel: Wheel, batch: Batch) -> np.ndarray | None:
+    """
+    The anchor (RemoteFox 27 Oct: q is an act, not a copy): at a word with q the scribe turns the disc on in the
+    batch's sense until the line picks qokar; the beak state after the jump from every state (68), None when the
+    batch cannot pick qokar on this wheel.
+    """
+    states = q_states(wheel, batch)
+    if not states.any():
+        return None
+    if batch.sense == 0:
+        raise ValueError(f"{batch.describe()}: no sense to turn in, no jump")
+    target = np.zeros(NPOS, dtype=np.int64)
+    for s in range(NPOS):
+        target[s] = next((s + batch.sense * k) % NPOS for k in range(NPOS) if states[(s + batch.sense * k) % NPOS])
+    return target
+
+
+def jump(alpha: np.ndarray, target: np.ndarray) -> np.ndarray:
+    """The mass (row, beak, letter) after the jump: every beak's mass moved to its target."""
+    out = np.zeros_like(alpha)
+    np.add.at(out, (slice(None), target), alpha)
+    return out
+
+
+def jump_best(score: np.ndarray, target: np.ndarray) -> np.ndarray:
+    """The best score (beak, letter) after the jump: the largest of the beaks that land on every target."""
+    out = np.full_like(score, -np.inf)
+    np.maximum.at(out, target, score)
+    return out
+
+
+def without_q(units: tuple[str, ...]) -> tuple[str, ...]:
+    """A written word without its jumps (the word steps count the units the scribe copied)."""
+    return tuple(unit for unit in units if unit != "q")
+
+
+def jump_best_source(score: np.ndarray, target: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+    """jump_best and, for every (target beak, letter), the beak it came from."""
+    out = np.full_like(score, -np.inf)
+    source = np.zeros(score.shape, dtype=np.int64)
+    order = np.argsort(score, axis=None)
+    sigma, letter = np.unravel_index(order, score.shape)
+    out[target[sigma], letter] = score[sigma, letter]
+    source[target[sigma], letter] = sigma
+    return out, source
+
+
+def anchored(page) -> tuple[object, np.ndarray]:
+    """
+    The page as the anchor reads it in verbose (a word is one piece, so its q can only be a jump before the piece):
+    every word with q loses its q and is marked (a word that is nothing but q: the jump alone, no piece). The letter
+    unit reads q inside the word instead (Reader.word).
+    """
+    if ("anchored",) not in page.cache:
+        lines, jumps = [], []
+        for line in page.lines:
+            out = []
+            for word in line:
+                if not any("q" in reading for reading in word):
+                    out.append(word)
+                    jumps.append(False)
+                    continue
+                out.append(frozenset(tuple(unit for unit in reading if unit != "q") for reading in word))
+                jumps.append(True)
+            lines.append(out)
+        page.cache[("anchored",)] = (dataclasses.replace(page, lines=lines, cache={}), np.array(jumps, dtype=bool))
+    return page.cache[("anchored",)]
+
+
 @dataclass
 class WordSpans:
     length: int
@@ -764,11 +854,11 @@ class WordSpans:
 class Reader:
     """Reads a page back with the machines of a batch (rows = keys) or one machine (rows = languages)."""
 
-    def __init__(self, world: gr.World, tol: float = gr.TOL, foreign: float = gr.FOREIGN, pc: bool = False) -> None:
+    def __init__(self, world: gr.World, tol: float = gr.TOL, foreign: float = gr.FOREIGN, anchor: bool = False) -> None:
         self.world = world
         self.tol = tol
         self.foreign = foreign
-        self.pc = pc
+        self.anchor = anchor
         self.ratio: dict[tuple, float] = {}
         self.latin = Model.latin(world.lm)
         self._languages: Model | None = None
@@ -783,32 +873,16 @@ class Reader:
     def span_ratio(self, span: tuple[str, ...], core: tuple[str, ...]) -> float:
         key = (span, core)
         if key not in self.ratio:
-            forbidden = self.pc and "q" in span and "q" not in core
-            self.ratio[key] = 0.0 if forbidden else gr.with_foreign(span, core, self.foreign, self.world.units)
+            self.ratio[key] = gr.with_foreign(span, core, self.foreign, self.world.units)
         return self.ratio[key]
-
-    def q_window(self, wheel: Wheel, batch: Batch) -> np.ndarray:
-        """
-        P-C at a word with q: the states (beak, 68) where a line over qokar gives the scribe a piece with q in some
-        cell of an output ring of the batch (q_anchor_sieve step 3: 17-19 of 68); a slipped q word starts there.
-        """
-        key = ("q window", batch.geometry, batch.shape, batch.piece, batch.output, batch.e16, batch.trigger, batch.ivalue, batch.r1beak, self.tol)
-        if key not in wheel.spans:
-            window = np.zeros(NPOS, dtype=bool)
-            for ring in {batch.ring(0), batch.ring(1)}:
-                cells = wheel.cells(batch, ring, self.tol)
-                has_q = np.array([("q" in core) for core in cells.cores] + [False])
-                window |= has_q[cells.index].any(1).reshape(NPOS, NPLACE).any(1)
-            wheel.spans[key] = window.astype(np.float32)
-        return wheel.spans[key]
 
     def spans(self, page, wheel: Wheel, batch: Batch, ring: int) -> list[WordSpans]:
         """For every word type of the page: its spans with the weight of every cell (beak, offset), cached per wheel."""
         cells = wheel.cells(batch, ring, self.tol)
-        key = (id(cells), batch.unit, self.foreign, self.pc)
+        key = (id(cells), batch.unit, self.foreign, self.anchor)
         known = wheel.spans.setdefault(key, {})
         if len(wheel.spans) > 8:
-            for old in [k for k in wheel.spans if k[0] != "q window"][:-4]:
+            for old in list(wheel.spans)[:-4]:
                 del wheel.spans[old]
         for readings in page.types:
             if readings not in known:
@@ -817,24 +891,40 @@ class Reader:
 
     def word_spans(self, readings: frozenset, cells: Cells, unit: str) -> WordSpans:
         units = gr.Page.canonical(readings)
+        if not units:
+            return WordSpans(0, units, {})
         if unit == "verbose":
             vector = np.max([cells.weights(reading, self.span_ratio) for reading in readings], 0)
             return WordSpans(len(units), units, {0: [(len(units), vector)]} if vector.any() else {})
         starts: dict[int, list] = {}
         for a in range(len(units)):
             for b in range(a + 1, min(len(units), a + cells.longest_span) + 1):
+                if self.anchor and "q" in units[a:b]:
+                    break
                 vector = cells.weights(units[a:b], self.span_ratio)
                 if vector.any():
                     starts.setdefault(a, []).append((b, vector))
         return WordSpans(len(units), units, starts)
 
-    def run(self, page, wheel: Wheel, batch: Batch, members: list[Member], model: Model | None = None, slips: bool = True, free: bool = False) -> tuple[np.ndarray, np.ndarray]:
+    def run(self, page, wheel: Wheel, batch: Batch, members: list[Member], model: Model | None = None, slips: bool = True, free: bool = False, trace: list | None = None) -> tuple[np.ndarray, np.ndarray]:
         """
         log2 P(page | machine) / P(page | book units) of every row, and the words each row explains better than a
         slip: the forward pass over (row, beak, letter before), word by word, inside a word over (unit, parity).
-        Without slips a row that cannot write a word gets -inf; free: the beak starts anywhere.
+        Without slips a row that cannot write a word gets -inf; free: the beak starts anywhere; trace gets every
+        word's share of the rows' totals.
         """
         model = model or self.latin
+        jumps = np.zeros(page.size, dtype=bool)
+        has_q = np.zeros(page.size, dtype=bool)
+        target = None
+        if self.anchor:
+            if batch.unit == "verbose":
+                page, jumps = anchored(page)
+            else:
+                has_q = np.array(["q" in gr.Page.canonical(word) for word in page.words], dtype=bool)
+            target = jump_target(wheel, batch) if jumps.any() or has_q.any() else None
+            if (jumps.any() or has_q.any()) and target is None:
+                return np.full(len(members), -np.inf), np.zeros((len(members), page.size), dtype=bool)
         keys = Keys(page, wheel.table, batch, members)
         rings = sorted({batch.ring(0), batch.ring(1)})
         tables = {ring: self.spans(page, wheel, batch, ring) for ring in rings}
@@ -850,23 +940,29 @@ class Reader:
         explained = np.zeros((rows, page.size), dtype=bool)
         for t in range(page.size):
             alpha = keys.apply(alpha, t)
+            if jumps[t]:
+                alpha = jump(alpha, target)
             groups = keys.groups(t)
             places = keys.places(t)
-            found = self.word(page, t, alpha, groups, places, keys, batch, tables, arrows, passes, model, wheel)
-            q_word = self.pc and "q" in tables[rings[0]][page.type_of[t]].units
-            start = alpha * self.q_window(wheel, batch)[None, :, None] if q_word else alpha
+            found = self.word(page, t, alpha, groups, places, keys, batch, tables, arrows, passes, model, wheel, target)
+            start = jump(alpha, target) if has_q[t] else alpha
             slip = gr.ERR * self.slip(start, batch, model, tables[rings[0]][page.type_of[t]].length, wheel) if slips else np.zeros_like(found)
             mass = found + slip
             scale = mass.sum((1, 2), dtype=np.float64)
             dead = scale <= 0
             scale[dead] = 1.0
             total += np.where(dead, -np.inf, np.log2(scale))
+            if trace is not None:
+                trace.append(np.where(dead, -np.inf, np.log2(scale)))
             explained[:, t] = found.sum((1, 2)) > slip.sum((1, 2))
-            alpha = word_move((mass / scale[:, None, None]).astype(np.float32), batch.step, keys, t, gr.Page.canonical(page.words[t]), wheel)
+            alpha = word_move((mass / scale[:, None, None]).astype(np.float32), batch.step, keys, t, without_q(gr.Page.canonical(page.words[t])) if self.anchor else gr.Page.canonical(page.words[t]), wheel)
         return total, explained
 
-    def word(self, page, t, alpha, groups, places, keys, batch, tables, arrows, passes, model, wheel) -> np.ndarray:
-        """The mass after word t written by the machine (no slip): over (units read, parity) inside the word."""
+    def word(self, page, t, alpha, groups, places, keys, batch, tables, arrows, passes, model, wheel, target=None) -> np.ndarray:
+        """
+        The mass after word t written by the machine (no slip): over (units read, parity) inside the word; under the
+        anchor a q is the jump (no letter, the parity kept), the letters before it from the state, after it from qokar.
+        """
         parity_of_word = (t - max(s for s in page.line_start if s <= t)) % 2 if batch.unit == "verbose" else 0
         n = tables[batch.ring(0)][page.type_of[t]].length
         units = tables[batch.ring(0)][page.type_of[t]].units
@@ -877,6 +973,10 @@ class Reader:
             for parity in (0, 1):
                 here = layers.get((a, parity))
                 if here is None:
+                    continue
+                if self.anchor and units[a] == "q":
+                    moved = jump(here, target)
+                    layers[(a + 1, parity)] = moved if (a + 1, parity) not in layers else layers[(a + 1, parity)] + moved
                     continue
                 ring = batch.ring(parity_of_word if batch.unit == "verbose" else parity)
                 word = tables[ring][page.type_of[t]]
@@ -936,23 +1036,37 @@ def parity_of(page, t: int, letters_before: int, unit: str) -> int:
     return t - max(s for s in page.line_start if s <= t)
 
 
-def write(page, wheel: Wheel, machine: Machine, plain: list[tuple[int, ...]], scribe=lambda word: word, lengths: list[int] | None = None, grouped: list | None = None, pieces_log: list | None = None) -> list[tuple[str, ...]]:
+def write(page, wheel: Wheel, machine: Machine, plain: list[tuple[int, ...]], scribe=lambda word: word, lengths: list[int] | None = None, grouped: list | None = None, pieces_log: list | None = None, anchor: bool = False) -> list[tuple[str, ...]]:
     """
     The machine writing plain words (tuples of letters), as gr.forward: one cipher word per plain word, a piece per
     letter (verbose: the plain words are single letters); with `lengths` the plain text is one stream and a cipher
     word takes letters while the next piece brings it nearer to lengths[t] units (the manuscript's shape).
+    anchor: where `page` has a word with q the scribe jumps (jump_target: turns on until the line picks qokar),
+    writes q and the word's letters from there; q is an act, never copied, so a piece loses its q; the scribe's
+    slips never touch the q (a lost jump would throw the state for the rest of the line).
+
+    Raises:
+        ValueError: anchor, and the machine cannot pick qokar on this wheel.
     """
     b, m = machine.batch, machine.member
     reset, turn, origin = events(page, wheel.table, b, m)
     stream = [letter for word in plain for letter in word] if lengths is not None else []
     passes = wheel.passes(b.step, b.sense) if b.trigger == "pass" else None
+    jumps = anchored(page)[1] if anchor else np.zeros(page.size, dtype=bool)
+    target = jump_target(wheel, b) if jumps.any() else None
+    if jumps.any() and target is None:
+        raise ValueError(f"{machine.describe()} cannot pick qokar on wheel {wheel.name}")
     at, sigma, out = 0, start_of(b), []
     for t in range(len(lengths) if lengths is not None else len(plain)):
         if reset[t] >= 0:
             sigma = int(reset[t])
         sigma = (sigma + int(turn[t])) % NPOS
+        head: tuple[str, ...] = ()
+        if jumps[t]:
+            sigma = int(target[sigma])
+            head = ("q",)
         word: tuple[int, ...] = ()
-        written: tuple[str, ...] = ()
+        written: tuple[str, ...] = head
         cut: list[tuple[str, ...]] = []
         letters = iter(plain[t]) if lengths is None else None
         while True:
@@ -965,7 +1079,9 @@ def write(page, wheel: Wheel, machine: Machine, plain: list[tuple[int, ...]], sc
             place = (int(origin[t]) + m.direction * letter) % NPLACE
             ring = b.ring(parity_of(page, t, len(word), b.unit))
             piece, arrow = wheel.written(b, ring, sigma, (place - sigma) % NPLACE)
-            if lengths is not None and written and len(written) + len(piece) - lengths[t] > lengths[t] - len(written):
+            if anchor:
+                piece = tuple(unit for unit in piece if unit != "q")
+            if lengths is not None and len(written) > len(head) and len(written) + len(piece) - lengths[t] > lengths[t] - len(written):
                 break
             if lengths is not None:
                 at += 1
@@ -979,13 +1095,14 @@ def write(page, wheel: Wheel, machine: Machine, plain: list[tuple[int, ...]], sc
             sigma = after_letter(sigma, letter, b.step, b.sense, wheel)
             if lengths is not None and len(written) >= lengths[t]:
                 break
-        out.append(scribe(written))
+        letters_written = scribe(written[len(head):])
+        out.append(head + letters_written)
         if pieces_log is not None:
             pieces_log.append(cut)
         if grouped is not None:
             grouped.append(word)
         if word:
-            sigma = (sigma + b.sense * gr.word_move(b.step, out[-1], (int(origin[t]) + m.direction * word[-1]) % NPLACE, wheel.table)) % NPOS
+            sigma = (sigma + b.sense * gr.word_move(b.step, letters_written, (int(origin[t]) + m.direction * word[-1]) % NPLACE, wheel.table)) % NPOS
     return out
 
 
@@ -1008,6 +1125,17 @@ def decode(page, reader: Reader, wheel: Wheel, machine: Machine, lm: gr.SimpleMo
     """
     lm = lm or gr.SimpleModel(reader.world.lm.unigram, reader.world.lm.bigram)
     b, m = machine.batch, machine.member
+    jumps = np.zeros(page.size, dtype=bool)
+    has_q = np.zeros(page.size, dtype=bool)
+    q_target = None
+    if reader.anchor:
+        if b.unit == "verbose":
+            page, jumps = anchored(page)
+        else:
+            has_q = np.array(["q" in gr.Page.canonical(word) for word in page.words], dtype=bool)
+        q_target = jump_target(wheel, b) if jumps.any() or has_q.any() else None
+        if (jumps.any() or has_q.any()) and q_target is None:
+            return [None] * page.size
     keys = Keys(page, wheel.table, b, [m])
     rings = sorted({b.ring(0), b.ring(1)})
     tables = {ring: reader.spans(page, wheel, b, ring) for ring in rings}
@@ -1025,6 +1153,8 @@ def decode(page, reader: Reader, wheel: Wheel, machine: Machine, lm: gr.SimpleMo
             score = np.where(beaks == keys.reset[0, t], score.max(0)[None, :], -np.inf)
         if keys.turn[0, t]:
             score = np.roll(score, int(keys.turn[0, t]), 0)
+        if jumps[t]:
+            score = jump_best(score, q_target)
         places = keys.places(t)[0]
         offsets = (places[None, :] - beaks) % NPLACE
         n = tables[rings[0]][page.type_of[t]].length
@@ -1035,6 +1165,16 @@ def decode(page, reader: Reader, wheel: Wheel, machine: Machine, lm: gr.SimpleMo
         for a in range(n):
             for parity in (0, 1):
                 if (a, parity) not in best or not np.isfinite(best[(a, parity)]).any():
+                    continue
+                if reader.anchor and units[a] == "q":
+                    moved, source = jump_best_source(best[(a, parity)], q_target)
+                    slot = (a + 1, parity)
+                    if slot not in best:
+                        best[slot] = np.full((NPOS, NPLACE), -np.inf)
+                        trail[slot] = np.zeros((4, NPOS, NPLACE), dtype=np.int64)
+                    better = moved > best[slot]
+                    best[slot] = np.where(better, moved, best[slot])
+                    trail[slot] = np.where(better[None], np.stack([np.full_like(source, a), np.full_like(source, parity), source, np.broadcast_to(letters_axis, source.shape)]), trail[slot])
                     continue
                 ring = b.ring(verbose_parity if b.unit == "verbose" else parity)
                 word = tables[ring][page.type_of[t]]
@@ -1073,15 +1213,14 @@ def decode(page, reader: Reader, wheel: Wheel, machine: Machine, lm: gr.SimpleMo
                         trail[slot] = np.where(better[None], np.stack([np.full_like(source, a), np.full_like(source, parity), source, previous]), trail[slot])
         final_slots = [(n, p) for p in (0, 1) if (n, p) in best]
         final = np.max([best[s] for s in final_slots], 0) if final_slots else np.full((NPOS, NPLACE), -np.inf)
-        source = np.where(reader.q_window(wheel, b)[:, None] > 0, score, -np.inf) if reader.pc and "q" in units else score
-        gain = (source[:, :, None] + lm.bigram[None]).max(1)
+        gain = ((jump_best(score, q_target) if has_q[t] else score)[:, :, None] + lm.bigram[None]).max(1)
         letters_lost = 1 if b.unit == "verbose" else max(1, round(n * (1 - gr.FOREIGN)))
         if b.step == "letter" and b.unit == "verbose":
             slip = np.take_along_axis(gain, (beaks - b.sense * (letters_axis + 1)) % NPOS, 0)
         else:
             slip = np.roll(gain, b.sense * {"one": letters_lost, "quarter": NPLACE * letters_lost}.get(b.step, 0), 0)
         slip = slip + np.log2(gr.ERR)
-        written = gr.Page.canonical(page.words[t])
+        written = without_q(gr.Page.canonical(page.words[t])) if reader.anchor else gr.Page.canonical(page.words[t])
         if not np.isfinite(final).any() and not np.isfinite(slip).any():
             out.append(None)
             continue
@@ -1094,10 +1233,11 @@ def decode(page, reader: Reader, wheel: Wheel, machine: Machine, lm: gr.SimpleMo
         letters = []
         position, parity = slot
         while position > 0:
-            letters.append(int(letter))
+            if not (reader.anchor and units[position - 1] == "q"):
+                letters.append(int(letter))
             a, p, src, prev = trail[(position, parity)][:, sigma, letter]
             position, parity, sigma, letter = int(a), int(p), int(src), int(prev)
-        out.append(letters[0] if b.unit == "verbose" else tuple(reversed(letters)))
+        out.append((letters[0] if letters else ()) if b.unit == "verbose" else tuple(reversed(letters)))
         score = single_word_move(final, b.step, keys, t, written, wheel)
     return out
 
@@ -1123,9 +1263,9 @@ TIMMS = {("timm" if k == 0 else f"timm{k + 1}"): seed for k, seed in enumerate(T
 
 
 def texts_of(space: str) -> tuple[str, ...]:
-    """2a / 2b: phase A's Timm (the floors) and their plants; 2aq: the plants of 2a and f66r (phases B and C)."""
+    """2a / 2b: phase A's Timm (the floors) and their plants; 2aq: the plants of 2a, Timm under the anchor (its floor) and f66r (phases B2 and C2)."""
     if space in SUBSPACES:
-        return (*PLANTS[SUBSPACES[space]], "manuscript")
+        return (*PLANTS[SUBSPACES[space]], *TIMMS, "manuscript")
     return (*PLANTS[space], *TIMMS, "manuscript")
 
 
@@ -1155,11 +1295,12 @@ class Truth:
     plain: list
 
 
-def plant(page: gr.Page, world: gr.World, machine: Machine, rng: random.Random, skip: int = 2000) -> tuple[gr.Page, Truth]:
+def plant(page: gr.Page, world: gr.World, machine: Machine, rng: random.Random, skip: int = 2000, anchor: bool = False) -> tuple[gr.Page, Truth]:
     """
     A plant in the manuscript's shape (gr.make_text): Latin held out of the model across the words, every cipher
     word cut where it reaches the length of f66r's word in its place (letter unit; verbose writes a word a
-    letter), f66r's lines under the plant's own column of signs, F 0.1 foreign units and 4 % local slips.
+    letter), f66r's lines under the plant's own column of signs, F 0.1 foreign units and 4 % local slips;
+    anchor: q by the jump wherever f66r has a word with q (write).
     """
     wheel = Wheel(world.real)
     column = page.with_signs([rng.choice(page.row_sign) for _ in page.row_sign])
@@ -1168,11 +1309,11 @@ def plant(page: gr.Page, world: gr.World, machine: Machine, rng: random.Random, 
     scribe = lambda word: scribe_without_q(word, world.book, spec, rng)
     if machine.batch.unit == "verbose":
         plain = [(letter,) for letter in world.lm.letters_of(gr.PLANT_TEXT, page.size, skip=skip)]
-        written = write(column, wheel, machine, plain, scribe, grouped=grouped)
+        written = write(column, wheel, machine, plain, scribe, grouped=grouped, anchor=anchor)
     else:
         plain = [(letter,) for letter in world.lm.letters_of(gr.PLANT_TEXT, 8 * page.size, skip=skip)]
         lengths = [len(gr.Page.canonical(word)) for word in page.words]
-        written = write(column, wheel, machine, plain, scribe, lengths=lengths, grouped=grouped)
+        written = write(column, wheel, machine, plain, scribe, lengths=lengths, grouped=grouped, anchor=anchor)
     return column.with_lines(gr.laid_out(written, column)), Truth(machine, grouped)
 
 
@@ -1190,7 +1331,7 @@ def make_text(name: str, space: str, page: gr.Page, world: gr.World) -> tuple[gr
     plants = PLANTS[SUBSPACES.get(space, space)]
     if name not in plants:
         raise ValueError(f"unknown text {name!r} in space {space}")
-    return plant(page, world, plants[name], random.Random(SEED + sum(map(ord, name))))
+    return plant(page, world, plants[name], random.Random(SEED + sum(map(ord, name))), anchor=space in SUBSPACES)
 
 
 def block_key(batch: Batch) -> tuple:
@@ -1283,13 +1424,22 @@ def shard_machines(space: str, batches: tuple[int, ...]) -> np.ndarray:
     return np.concatenate([np.arange(layout[k][0], layout[k][0] + layout[k][1]) for k in batches]) if batches else np.zeros(0, dtype=np.int64)
 
 
-def search(reader: Reader, page, wheel: Wheel, space: str, batches: tuple[int, ...], progress, label: str, scores: np.ndarray, read: np.ndarray, start: int = 0, stop: int | None = None) -> None:
-    """The part's batches[start:stop] read on one page and wheel, into scores / read (the part's machines in order)."""
+def search(reader: Reader, page, wheel_of, space: str, batches: tuple[int, ...], progress, label: str, scores: np.ndarray, read: np.ndarray, start: int = 0, stop: int | None = None) -> None:
+    """
+    The part's batches[start:stop] read on one page, every batch on its wheel (wheel_of), into scores / read (the
+    part's machines in order).
+
+    Raises:
+        ValueError: Under the anchor, a batch that cannot pick qokar on its wheel (it would score -inf).
+    """
     layout = space_layout(space)
     at = sum(layout[k][1] for k in batches[:start])
     for i in range(start, len(batches) if stop is None else stop):
         batch = space_batches(space)[batches[i]]
         members = list(space_members(space, batch.geometry))
+        wheel = wheel_of(batch)
+        if reader.anchor and not q_states(wheel, batch).any():
+            raise ValueError(f"{label}: {batch.describe()} cannot pick qokar on wheel {wheel.name}")
         total, explained = reader.run(page, wheel, batch, members)
         scores[at : at + len(members)] = total
         read[at : at + len(members)] = explained.mean(1)
@@ -1297,13 +1447,13 @@ def search(reader: Reader, page, wheel: Wheel, space: str, batches: tuple[int, .
         progress.advance(1, f"{label} {i + 1}/{len(batches)}")
 
 
-def language_top(reader: Reader, page, wheel: Wheel, space: str, machines: np.ndarray, scores: np.ndarray, top: int = gr.LANG_TOP) -> list[list]:
+def language_top(reader: Reader, page, wheel_of, space: str, machines: np.ndarray, scores: np.ndarray, top: int = gr.LANG_TOP) -> list[list]:
     """For the part's machines with the best Latin score: [machine index, best language, its score, Latin score]."""
     model, names = reader.languages()
     out = []
     for at in np.argsort(-scores)[:top]:
         machine = machine_at(space, int(machines[at]))
-        values, _ = reader.run(page, wheel, machine.batch, [machine.member] * len(names), model)
+        values, _ = reader.run(page, wheel_of(machine.batch), machine.batch, [machine.member] * len(names), model)
         best = int(values.argmax())
         out.append([int(machines[at]), names[best], round(float(values[best]), 2), round(float(scores[at]), 2)])
     return out
@@ -1312,6 +1462,56 @@ def language_top(reader: Reader, page, wheel: Wheel, space: str, machines: np.nd
 def null_wheel(family: str, page, real: Wheel, k: int) -> tuple[object, Wheel]:
     null_page, table = gr.null_draw(family, page, real.table, k)
     return null_page, real if table is real.table else Wheel(table)
+
+
+DEALT_MAX = 5000
+DEALT_KEEP = 8
+
+
+class DealtWheels:
+    """
+    The wheel null under the anchor: the k-th dealt wheel of a batch is the k-th of gr.null_draw's wheel draws
+    (1, 2, ...) on which the batch's line can pick qokar (q_states). 2aq was cut on the real wheel by that rule, so
+    the null deals wheels under the same condition: every machine gets its 10 (20) finite draws, the registered
+    mean over the draws stays, and the real wheel has no head start from the cut.
+    """
+
+    def __init__(self, real: Wheel) -> None:
+        self.real = real
+        self.wheels: dict[int, Wheel] = {}
+        self.feasible: dict[tuple, list[int]] = {}
+        self.tested: dict[tuple, int] = {}
+
+    def wheel(self, j: int) -> Wheel:
+        if j in self.wheels:
+            self.wheels[j] = self.wheels.pop(j)
+        else:
+            if len(self.wheels) >= DEALT_KEEP:
+                del self.wheels[next(iter(self.wheels))]
+            self.wheels[j] = Wheel(gr.null_draw("wheel", None, self.real.table, j)[1])
+        return self.wheels[j]
+
+    def draws(self, batch: Batch, k: int) -> list[int]:
+        """
+        The first k draws on which the batch picks qokar.
+
+        Raises:
+            ValueError: Fewer than k among the first DEALT_MAX draws.
+        """
+        key = q_key(batch)
+        found = self.feasible.setdefault(key, [])
+        j = self.tested.get(key, 0)
+        while len(found) < k:
+            j += 1
+            if j > DEALT_MAX:
+                raise ValueError(f"{batch.describe()}: picks qokar on {len(found)} of the first {DEALT_MAX} dealt wheels, {k} needed")
+            if q_states(self.wheel(j), batch).any():
+                found.append(j)
+        self.tested[key] = max(j, self.tested.get(key, 0))
+        return found[:k]
+
+    def draw(self, batch: Batch, k: int) -> Wheel:
+        return self.wheel(self.draws(batch, k)[k - 1])
 
 
 def control_box() -> control.Control:
@@ -1326,8 +1526,12 @@ def decode_array(text: str, dtype=np.float32) -> np.ndarray:
     return np.frombuffer(gr.base64.b64decode(text), dtype=dtype).astype(np.float64)
 
 
-def load(path: Path | None, registration: str) -> dict | None:
-    """A checkpoint this job already wrote (a resumed job): only under the same registration."""
+def load(path: Path | None, registration: str, job: str | None = None) -> dict | None:
+    """A checkpoint this job already wrote (a resumed job, the store's copy when it got further): only under the same registration."""
+    if path is not None and job is not None:
+        import lamac
+
+        lamac.pull_checkpoint(path)
     if path is None or not path.exists():
         return None
     record = json.loads(path.read_text())
@@ -1348,7 +1552,7 @@ def run(args: argparse.Namespace) -> None:
     machines = shard_machines(args.space, batches)
     size = len(machines)
     path = Path(args.checkpoint) if args.checkpoint else None
-    record = load(path, box.sha) or {"space": args.space, "text": args.text, "shard": args.shard, "shards": args.shards, "limit": args.limit, "batches": list(batches), "registration": box.sha, "searches": {}}
+    record = load(path, box.sha, args.job) or {"space": args.space, "text": args.text, "shard": args.shard, "shards": args.shards, "limit": args.limit, "batches": list(batches), "registration": box.sha, "searches": {}}
     state: dict[str, dict] = {}
     for name, got in record["searches"].items():
         state[name] = {"scores": decode_array(got["scores"]), "read": decode_array(got["read"], np.uint8) / 255, "done": got["done"], "seconds": got["seconds"], "languages": got.get("languages")}
@@ -1360,21 +1564,23 @@ def run(args: argparse.Namespace) -> None:
 
     done = sum(s["done"] for s in state.values())
     progress = report.Progress(report.job_name(path), total=len(args.searches) * len(batches), part=args.space, unit="batch", done=done, checkpoint=checkpoint)
-    reader = Reader(world, args.tol, pc=args.space in SUBSPACES)
+    reader = Reader(world, args.tol, anchor=args.space in SUBSPACES)
     real = Wheel(world.real)
+    dealt = DealtWheels(real)
     for search_name in args.searches:
         s = state.setdefault(search_name, {"scores": np.full(size, np.nan), "read": np.zeros(size), "done": 0, "seconds": 0.0, "languages": None})
         if s["languages"] is not None:
             continue
         family, _, draw = search_name.partition(":")
         unit, wheel = (text, real) if family == "real" else null_wheel(family, text, real, int(draw))
+        wheel_of = (lambda batch, k=int(draw): dealt.draw(batch, k)) if reader.anchor and family == "wheel" else (lambda batch, w=wheel: w)
         started = time.time()
         while s["done"] < len(batches):
-            search(reader, unit, wheel, args.space, batches, progress, f"{args.text} {search_name}", s["scores"], s["read"], start=s["done"], stop=s["done"] + 1)
+            search(reader, unit, wheel_of, args.space, batches, progress, f"{args.text} {search_name}", s["scores"], s["read"], start=s["done"], stop=s["done"] + 1)
             s["done"] += 1
             s["seconds"] += time.time() - started
             started = time.time()
-        s["languages"] = language_top(reader, unit, wheel, args.space, machines, s["scores"])
+        s["languages"] = language_top(reader, unit, wheel_of, args.space, machines, s["scores"])
         s["seconds"] += time.time() - started
         best = int(np.nanargmax(s["scores"]))
         print(f"{search_name}: best {s['scores'][best]:.1f} ({machine_at(args.space, int(machines[best])).describe()}), {s['seconds']:.0f} s", flush=True)
@@ -1410,7 +1616,7 @@ def power(args: argparse.Namespace) -> None:
     classes = power_classes(args.space)
     lo, hi = len(classes) * args.shard // args.shards, len(classes) * (args.shard + 1) // args.shards
     path = Path(args.checkpoint) if args.checkpoint else None
-    record = load(path, box.sha) or {"space": args.space, "mode": "power", "shard": args.shard, "shards": args.shards, "registration": box.sha, "plants": []}
+    record = load(path, box.sha, args.job) or {"space": args.space, "mode": "power", "shard": args.shard, "shards": args.shards, "registration": box.sha, "plants": []}
 
     def checkpoint() -> None:
         if path is not None:
@@ -1475,7 +1681,7 @@ def sieve(args: argparse.Namespace) -> None:
     writers = sieve_writers(args.space)
     lo, hi = len(writers) * args.shard // args.shards, len(writers) * (args.shard + 1) // args.shards
     path = Path(args.checkpoint) if args.checkpoint else None
-    record = load(path, box.sha) or {"space": args.space, "mode": "sieve", "shard": args.shard, "shards": args.shards, "registration": box.sha, "writers": []}
+    record = load(path, box.sha, args.job) or {"space": args.space, "mode": "sieve", "shard": args.shard, "shards": args.shards, "registration": box.sha, "writers": []}
 
     def checkpoint() -> None:
         if path is not None:
@@ -1527,7 +1733,7 @@ def beside(args: argparse.Namespace) -> None:
     world = gr.World.build()
     base = gr.f76r3_page()
     page = FreeStart(base.lines, base.line_row, base.row_sign, base.blocks)
-    exact = Reader(world, foreign=0.0)
+    exact = Reader(world, foreign=0.0, anchor=True)
     uniform = Model(np.full(NPLACE, 1 / NPLACE, dtype=np.float32), np.full((NPLACE, NPLACE), 1 / NPLACE, dtype=np.float32), ((1, 1.0),))
     wheels = [Wheel(world.real)] + [Wheel(world.real.shuffled(random.Random(SEED + 7000 + k), f"null{k}")) for k in range(1, args.nulls + 1)]
     path = Path(args.checkpoint) if args.checkpoint else None
@@ -1594,7 +1800,41 @@ before phases B and C (phase A, Timm's floors, the power plants and the sieve, s
   foreign unit and a word with q is never a slip, so at a q word the state can only stand where a line over
   qokar gives a piece with q that fits (q_anchor_sieve step 3: 17-19 of 68 states; elsewhere probability 0).
   (3) The plants' scribe never makes a q the machine did not write (box.control's slips and foreign units would
-  put false q on 5-14 % of the q lines): drawn again while it does."""
+  put false q on 5-14 % of the q lines): drawn again while it does.
+before phase B2, after phase B's control table (the plants only; f66r never ran in the pool, phase C was not queued):
+  phase B (geo_readback2b_2aq_*, registration 9d61f7df) gave nan for every plant: P-C as a probability 0 (a word
+  with q only from a piece with q, on every wheel) left 68 % of the 2aq machines at -inf on the real wheel and up
+  to 92 % on a dealt one; the mean over the draws went +inf / NaN, G and the null G inf, the verdict inf - inf (the
+  floor fails loud since 21411578). Its checkpoints stay under their registration and are not read again.
+  RemoteFox (27 Oct, to the controller's two offers, q from the column word of f66r or q as an act): "beru q jako
+  úkon teď, 66 jako tabulku zatím ne"; and on the space: "podstatný je, že to chce vyřadit ty rodiny, co neumí
+  napsat slova na q výběrem qokaru".
+  The controller's inference (an axis, not his words): a word with q anchors the state, the pointer at qokar of
+  that wheel; q is a jump, not a piece; the rest of the word is read by the machine's rule from there.
+  Built (the agent's, axes): (1) the space stays 2aq: a batch that cannot pick qokar (no place of the 17 gives a
+  piece of ring 1, an output ring, that holds the q: q_anchor_sieve.wave2_q_cells as before) is out. (2) The
+  anchor: at a q the scribe turns the disc on in the batch's sense until its line picks qokar (jump_target: one
+  state from every state, the one it has when it already picks qokar); q is no unit. Letter unit: the jump
+  stands where the q stands in the word (the letters before it from the state, after it from qokar, by the
+  machine's normal rule; several q, several jumps; a bare q, the jump alone); a slipped word with q starts from
+  the jumped state. Verbose (a word is one piece): every q of the word jumps before the piece. f66r and the plants
+  have q only first (44 of 287 words); Timm's self-citation also inside words (1-33 a seed) and bare. Reader,
+  decoder and the plants' scribe alike. A piece of the wheel with q is never written (q is an act): the reader keeps the
+  wheel's pieces as they are (a piece with q explains no word, so a text without q reads bit for bit as before),
+  the scribe drops the q of such a piece; its slips never touch the jump's q (a lost jump would throw the state for
+  the rest of the line, not a local error). The plants jump where f66r has a word with q (44 of 287 words).
+  (3) The trigger of the jump: none, a q in the text is a jump; 'after -y' (D4) is not built. (4) The wheel null:
+  whether a batch picks qokar depends on the wheel, so the dealt wheels of a batch are the first 10 (f66r: 20) of
+  the wheel family's draws on which that batch picks qokar (DealtWheels); 2aq was cut on the real wheel by the
+  same rule, the null asks the same question. Every machine keeps 10 finite draws; the registered mean over the
+  draws and the leave-one-out null G stay; no nan-aware mean, no sieve inside the statistic. Rejected: the mean
+  over the draws where a machine is feasible (on phase B's checkpoints the true machine of plantA2 ranks 198: a
+  machine with 1-4 feasible draws has a noisy null), feasibility as a probability 0 (inf - inf). (5) The floor:
+  Timm's five seeds read under the anchor in 2aq against the same conditioned draws (phase A read q words as
+  pieces: another measure); a new check: every Timm seed held out stays below the floor of the other four + 50.
+  The power table stays phase A's (read without the anchor: told as such). (6) A job takes the store's checkpoint
+  before it resumes (lamac.pull_checkpoint: a job moved to another machine started afresh). Job names
+  geo_readback2b2_* (phase B2: the plants and Timm of 2aq; phase C2: f66r and beside)."""
 
 MEANING = """\
 (a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
@@ -1628,6 +1868,7 @@ RULE = control.Rule(
         control.Check("best machine is the plant's batch but for the unit", ("plantA1", "plantA2", "plantA3"), "same but unit >= 1", "every"),
         control.Check("plants read back", ("plantA1", "plantA2", "plantA3"), "read back >= 0.15", "every"),
         control.Check("plants above their floor + 50", ("plantA1", "plantA2", "plantA3"), "above floor > 0", "every"),
+        control.Check("Timm held out below the other seeds' floor + 50", tuple(f"{name} held out" for name in TIMMS), "above floor <= 0", "every"),
     ),
     power=None,
     show=("G", "excess", "above floor", "candidate", "rank", "true rank", "true gap", "same but unit", "read back", "read", "margin share"),
@@ -1740,9 +1981,30 @@ def jobs(args: argparse.Namespace) -> None:
         print(f"{len(lines)} jobs -> {path}")
 
 
+def jobs2(args: argparse.Namespace) -> None:
+    """
+    The job files of phases B2 and C2 under the anchor (not queued; new names geo_readback2b2_*, the old files
+    stay): B2 = the plants and Timm's five seeds of 2aq, each against its 10 conditioned dealt wheels; C2 = f66r
+    with its three null families x 20 and `beside`.
+    """
+    phase_b2, phase_c2 = [], []
+    for space in VERDICT_SPACES:
+        for text in texts_of(space):
+            searches = ["real"] + [f"{family}:{k}" for family, draws in draws_of(text) for k in range(1, draws + 1)]
+            parts = parts_for(space, text)
+            for search in searches:
+                for shard in range(parts):
+                    line = f"geo_readback2: run --space {space} --text {text} --searches {search} --shard {shard} --shards {parts} --job geo_readback2b2_{space}_{text}_{search.replace(':', '')}_{shard:02d}"
+                    (phase_c2 if text == "manuscript" else phase_b2).append(line)
+    phase_c2.append("geo_readback2: beside --job geo_readback2b2_beside_q")
+    for path, lines in (("geo_readback2_phaseB2_jobs.txt", phase_b2), ("geo_readback2_phaseC2_jobs.txt", phase_c2)):
+        Path(path).write_text("\n".join(lines) + "\n")
+        print(f"{len(lines)} jobs -> {path}")
+
+
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("mode", choices=("run", "power", "sieve", "beside", "jobs"))
+    p.add_argument("mode", choices=("run", "power", "sieve", "beside", "jobs", "jobs2"))
     p.add_argument("--space", choices=ALL_SPACES, default="2a")
     p.add_argument("--text", default="manuscript")
     p.add_argument("--searches", nargs="+", default=["real"], help="run: real, signs:K, wheel:K, lines:K")
@@ -1763,7 +2025,7 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
-    {"run": run, "power": power, "sieve": sieve, "beside": beside, "jobs": jobs}[args.mode](args)
+    {"run": run, "power": power, "sieve": sieve, "beside": beside, "jobs": jobs, "jobs2": jobs2}[args.mode](args)
 
 
 if __name__ == "__main__":

@@ -129,9 +129,23 @@ def test_every_job_line_runs_geo_readback2_under_its_own_name():
     assert len(names) == len(set(names))
     runs = sum(1 for line in lines if " run " in line)
     timm = sum(g2.parts_for(space, text) * (1 + sum(n for _, n in g2.draws_of(text))) for space in g2.SPACES for text in g2.TIMMS)
-    verdict = sum(g2.parts_for(space, text) * (1 + sum(n for _, n in g2.draws_of(text))) for space in g2.VERDICT_SPACES for text in g2.texts_of(space))
+    verdict = sum(g2.parts_for(space, text) * (1 + sum(n for _, n in g2.draws_of(text))) for space in g2.VERDICT_SPACES for text in (*g2.PLANTS["2a"], "manuscript"))
     assert runs == timm + verdict
     assert all(name.startswith("geo_readback2b_") for name in names)
+
+
+def test_the_job_files_of_phases_b2_and_c2_run_every_text_of_2aq_under_new_names():
+    import shlex
+    import lamac_queue
+
+    data = Path(__file__).resolve().parent.parent / "data"
+    b2 = (data / "geo_readback2_phaseB2_jobs.txt").read_text().splitlines()
+    c2 = (data / "geo_readback2_phaseC2_jobs.txt").read_text().splitlines()
+    names = [lamac_queue.job_name(shlex.split(line)) for line in b2 + c2]
+    assert len(names) == len(set(names)) and all(name.startswith("geo_readback2b2_") for name in names)
+    expected = {text: g2.parts_for("2aq", text) * (1 + sum(n for _, n in g2.draws_of(text))) for text in g2.texts_of("2aq")}
+    assert len(b2) == sum(n for text, n in expected.items() if text != "manuscript")
+    assert len(c2) == expected["manuscript"] + 1 and c2[-1].endswith("--job geo_readback2b2_beside_q")
 
 
 def test_the_exact_reading_of_beside_finds_a_machine_that_wrote_the_words(world):
@@ -243,14 +257,65 @@ def test_the_scribe_of_a_plant_never_makes_a_q(world):
         assert g2.scribe_without_q(word, world.book, spec, rng).count("q") <= word.count("q")
 
 
-def test_a_plant_of_a_q_writer_reads_back_under_p_c(world, page):
+def test_a_plant_of_a_q_writer_reads_back_under_the_anchor(world, page):
     machine = g2.PLANTS["2a"]["plantA3"]
     text, truth = g2.make_text("plantA3", "2aq", page, world)
-    reader = g2.Reader(world, pc=True)
+    assert [gr.Page.canonical(w)[0] == "q" for w in text.words] == ["q" in gr.Page.canonical(w) for w in page.words]
+    reader = g2.Reader(world, anchor=True)
     wheel = g2.Wheel(world.real)
     members = list(g2.space_members("2aq", machine.batch.geometry))
     total, read = reader.run(text, wheel, machine.batch, members)
     k = members.index(machine.member)
-    assert np.isfinite(total[k]) and total[k] >= total.max() - 20
+    assert np.isfinite(total).all() and total[k] >= total.max() - 20
     assert gr.letters_back(g2.decode(text, reader, wheel, machine), truth.plain) > 0.2
-    assert 0 < reader.q_window(wheel, machine.batch).sum() < g2.NPOS
+    assert 0 < g2.q_states(wheel, machine.batch).sum() < g2.NPOS
+
+
+def test_the_jump_lands_where_the_line_picks_qokar_and_stays_there(world):
+    wheel = g2.Wheel(world.real)
+    batch = g2.PLANTS["2a"]["plantA2"].batch
+    states = g2.q_states(wheel, batch)
+    target = g2.jump_target(wheel, batch)
+    assert states[target].all() and (target[states] == np.flatnonzero(states)).all()
+    assert g2.jump_target(wheel, g2.space_batches("2a")[0]) is None or g2.writes_q(g2.space_batches("2a")[0])
+
+
+def test_the_anchor_leaves_a_text_without_q_bit_for_bit(world, page):
+    no_q = page.with_lines([[w for w in line if not any("q" in r for r in w)] for line in page.lines])
+    wheel = g2.Wheel(world.real)
+    for machine in g2.PLANTS["2a"].values():
+        members = list(g2.space_members("2aq", machine.batch.geometry))[:24]
+        a, _ = g2.Reader(world, anchor=True).run(no_q, wheel, machine.batch, members)
+        b, _ = g2.Reader(world).run(no_q, wheel, machine.batch, members)
+        assert a.tobytes() == b.tobytes()
+
+
+def test_a_q_inside_a_word_is_a_jump_there_not_a_unit(world, page):
+    machine = g2.PLANTS["2a"]["plantA2"]
+    lines = [list(line) for line in page.lines]
+    lines[0][1] = frozenset({("o", "o", "q", "e", "d")})
+    lines[1][0] = frozenset({("q",)})
+    odd = page.with_lines(lines)
+    wheel = g2.Wheel(world.real)
+    reader = g2.Reader(world, anchor=True)
+    total, _ = reader.run(odd, wheel, machine.batch, [machine.member])
+    assert np.isfinite(total).all()
+    decoded = g2.decode(odd, reader, wheel, machine)
+    assert decoded[len(page.lines[0])] in (None, ())
+    stripped, jumps = g2.anchored(odd)
+    assert jumps[1] and jumps[len(page.lines[0])] and stripped.words[len(page.lines[0])] == frozenset({()})
+    verbose = g2.PLANTS["2a"]["plantA3"]
+    assert np.isfinite(reader.run(odd, wheel, verbose.batch, [verbose.member])[0]).all()
+    assert g2.decode(odd, reader, wheel, verbose)[len(page.lines[0])] in (None, ())
+
+
+def test_dealt_wheels_are_the_draws_on_which_the_batch_picks_qokar(world):
+    real = g2.Wheel(world.real)
+    dealt = g2.DealtWheels(real)
+    batch = g2.PLANTS["2a"]["plantA1"].batch
+    draws = dealt.draws(batch, 4)
+    assert draws == sorted(draws) and len(set(draws)) == 4
+    assert all(g2.q_states(dealt.wheel(j), batch).any() for j in draws)
+    skipped = [j for j in range(1, draws[-1]) if j not in draws]
+    assert not any(g2.q_states(g2.Wheel(gr.null_draw("wheel", None, real.table, j)[1]), batch).any() for j in skipped)
+    assert g2.DealtWheels(real).draws(batch, 2) == draws[:2]
