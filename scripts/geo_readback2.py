@@ -118,6 +118,9 @@ NPLACE = gr.NPLACE
 PLACE16 = 15
 SEED = 2627
 SPACES = ("2a", "2b")
+SUBSPACES = {"2aq": "2a"}
+ALL_SPACES = (*SPACES, *SUBSPACES)
+VERDICT_SPACES = ("2aq",)
 OUTPUTS = ("r3", "r1", "alt13", "alt31")
 PIECES = ("whole", "before", "after")
 E16 = ("none", "e", "bench", "arrow")
@@ -298,8 +301,37 @@ def equivalents(space: str) -> dict[Batch, tuple[str, ...]]:
 
 @functools.cache
 def space_batches(space: str) -> tuple[Batch, ...]:
-    """The batches of a space with the geometrically identical ones merged (equivalents)."""
+    """
+    The batches of a space with the geometrically identical ones merged (equivalents); 2aq = those of 2a that can
+    write q at all (P-C: every q from qokar on ring 1; q_anchor_sieve.wave2_q_cells, step 1), in 2a's order.
+    """
+    if space in SUBSPACES:
+        return tuple(b for b in space_batches(SUBSPACES[space]) if writes_q(b))
     return tuple(equivalents(space))
+
+
+@functools.cache
+def writes_q(batch: Batch) -> bool:
+    """Whether the scribe's piece holds q in some cell (q_anchor_sieve.wave2_q_cells on the real wheel)."""
+    import q_anchor_sieve as qa
+
+    return qa.wave2_q_cells(real_wheel(), batch) > 0
+
+
+@functools.cache
+def real_wheel() -> Wheel:
+    return Wheel(gr.WheelTable.real())
+
+
+@functools.cache
+def base_index(space: str) -> np.ndarray:
+    """For a subspace (2aq): the machine index in its base space (2a) of every machine; for a space: itself."""
+    if space not in SUBSPACES:
+        return np.arange(space_size(space))
+    base = SUBSPACES[space]
+    position = {batch: k for k, batch in enumerate(space_batches(base))}
+    layout = space_layout(base)
+    return np.concatenate([np.arange(layout[position[b]][0], layout[position[b]][0] + layout[position[b]][1]) for b in space_batches(space)])
 
 
 @functools.cache
@@ -328,6 +360,7 @@ def space_members(space: str, geometry: str) -> tuple[Member, ...]:
     line setting (the block setting takes it from the block's second sign). The rule ring4 turns ring 4 against the
     row: not built where ring 4 does not move (T3, T234); NONE has no state, its signs set nothing but the origin.
     """
+    space = SUBSPACES.get(space, space)
     origins = ORIGINS if space == "2a" else (0,)
     rules = ("none",) if geometry == "NONE" else tuple(r for r in gr.RULES if not (r == "ring4" and not GEOMETRIES[geometry].moves(4)))
     lones = ("next",) if geometry == "NONE" else gr.LONE
@@ -731,10 +764,11 @@ class WordSpans:
 class Reader:
     """Reads a page back with the machines of a batch (rows = keys) or one machine (rows = languages)."""
 
-    def __init__(self, world: gr.World, tol: float = gr.TOL, foreign: float = gr.FOREIGN) -> None:
+    def __init__(self, world: gr.World, tol: float = gr.TOL, foreign: float = gr.FOREIGN, pc: bool = False) -> None:
         self.world = world
         self.tol = tol
         self.foreign = foreign
+        self.pc = pc
         self.ratio: dict[tuple, float] = {}
         self.latin = Model.latin(world.lm)
         self._languages: Model | None = None
@@ -749,16 +783,32 @@ class Reader:
     def span_ratio(self, span: tuple[str, ...], core: tuple[str, ...]) -> float:
         key = (span, core)
         if key not in self.ratio:
-            self.ratio[key] = gr.with_foreign(span, core, self.foreign, self.world.units)
+            forbidden = self.pc and "q" in span and "q" not in core
+            self.ratio[key] = 0.0 if forbidden else gr.with_foreign(span, core, self.foreign, self.world.units)
         return self.ratio[key]
+
+    def q_window(self, wheel: Wheel, batch: Batch) -> np.ndarray:
+        """
+        P-C at a word with q: the states (beak, 68) where a line over qokar gives the scribe a piece with q in some
+        cell of an output ring of the batch (q_anchor_sieve step 3: 17-19 of 68); a slipped q word starts there.
+        """
+        key = ("q window", batch.geometry, batch.shape, batch.piece, batch.output, batch.e16, batch.trigger, batch.ivalue, batch.r1beak, self.tol)
+        if key not in wheel.spans:
+            window = np.zeros(NPOS, dtype=bool)
+            for ring in {batch.ring(0), batch.ring(1)}:
+                cells = wheel.cells(batch, ring, self.tol)
+                has_q = np.array([("q" in core) for core in cells.cores] + [False])
+                window |= has_q[cells.index].any(1).reshape(NPOS, NPLACE).any(1)
+            wheel.spans[key] = window.astype(np.float32)
+        return wheel.spans[key]
 
     def spans(self, page, wheel: Wheel, batch: Batch, ring: int) -> list[WordSpans]:
         """For every word type of the page: its spans with the weight of every cell (beak, offset), cached per wheel."""
         cells = wheel.cells(batch, ring, self.tol)
-        key = (id(cells), batch.unit, self.foreign)
+        key = (id(cells), batch.unit, self.foreign, self.pc)
         known = wheel.spans.setdefault(key, {})
-        if len(wheel.spans) > 4:
-            for old in list(wheel.spans)[:-4]:
+        if len(wheel.spans) > 8:
+            for old in [k for k in wheel.spans if k[0] != "q window"][:-4]:
                 del wheel.spans[old]
         for readings in page.types:
             if readings not in known:
@@ -803,7 +853,9 @@ class Reader:
             groups = keys.groups(t)
             places = keys.places(t)
             found = self.word(page, t, alpha, groups, places, keys, batch, tables, arrows, passes, model, wheel)
-            slip = gr.ERR * self.slip(alpha, batch, model, tables[rings[0]][page.type_of[t]].length, wheel) if slips else np.zeros_like(found)
+            q_word = self.pc and "q" in tables[rings[0]][page.type_of[t]].units
+            start = alpha * self.q_window(wheel, batch)[None, :, None] if q_word else alpha
+            slip = gr.ERR * self.slip(start, batch, model, tables[rings[0]][page.type_of[t]].length, wheel) if slips else np.zeros_like(found)
             mass = found + slip
             scale = mass.sum((1, 2), dtype=np.float64)
             dead = scale <= 0
@@ -1021,7 +1073,8 @@ def decode(page, reader: Reader, wheel: Wheel, machine: Machine, lm: gr.SimpleMo
                         trail[slot] = np.where(better[None], np.stack([np.full_like(source, a), np.full_like(source, parity), source, previous]), trail[slot])
         final_slots = [(n, p) for p in (0, 1) if (n, p) in best]
         final = np.max([best[s] for s in final_slots], 0) if final_slots else np.full((NPOS, NPLACE), -np.inf)
-        gain = (score[:, :, None] + lm.bigram[None]).max(1)
+        source = np.where(reader.q_window(wheel, b)[:, None] > 0, score, -np.inf) if reader.pc and "q" in units else score
+        gain = (source[:, :, None] + lm.bigram[None]).max(1)
         letters_lost = 1 if b.unit == "verbose" else max(1, round(n * (1 - gr.FOREIGN)))
         if b.step == "letter" and b.unit == "verbose":
             slip = np.take_along_axis(gain, (beaks - b.sense * (letters_axis + 1)) % NPOS, 0)
@@ -1029,6 +1082,9 @@ def decode(page, reader: Reader, wheel: Wheel, machine: Machine, lm: gr.SimpleMo
             slip = np.roll(gain, b.sense * {"one": letters_lost, "quarter": NPLACE * letters_lost}.get(b.step, 0), 0)
         slip = slip + np.log2(gr.ERR)
         written = gr.Page.canonical(page.words[t])
+        if not np.isfinite(final).any() and not np.isfinite(slip).any():
+            out.append(None)
+            continue
         if final.max() < slip.max():
             out.append(None)
             score = single_word_move(slip, b.step, keys, t, written, wheel)
@@ -1067,7 +1123,26 @@ TIMMS = {("timm" if k == 0 else f"timm{k + 1}"): seed for k, seed in enumerate(T
 
 
 def texts_of(space: str) -> tuple[str, ...]:
+    """2a / 2b: phase A's Timm (the floors) and their plants; 2aq: the plants of 2a and f66r (phases B and C)."""
+    if space in SUBSPACES:
+        return (*PLANTS[SUBSPACES[space]], "manuscript")
     return (*PLANTS[space], *TIMMS, "manuscript")
+
+
+SCRIBE_TRIES = 50
+
+
+def scribe_without_q(word: tuple[str, ...], book: control.Book, spec: control.PlantSpec, rng: random.Random) -> tuple[str, ...]:
+    """
+    box.control's scribe (4 % local slips, F foreign book units) that never makes a q the machine did not write
+    (P-C: every q from qokar; the scribe adds nothing, a slip or a foreign unit with q would break it): drawn
+    again while it does, the clean word after SCRIBE_TRIES.
+    """
+    for _ in range(SCRIBE_TRIES):
+        out = control.plant.scribe((), word, book, spec, rng)
+        if out.count("q") <= word.count("q"):
+            return out
+    return word
 
 
 def draws_of(text: str) -> tuple[tuple[str, int], ...]:
@@ -1090,7 +1165,7 @@ def plant(page: gr.Page, world: gr.World, machine: Machine, rng: random.Random, 
     column = page.with_signs([rng.choice(page.row_sign) for _ in page.row_sign])
     spec = control.PlantSpec(phi=0.0, errors=gr.ERR, foreign=gr.FOREIGN)
     grouped: list = []
-    scribe = lambda word: control.plant.scribe((), word, world.book, spec, rng)
+    scribe = lambda word: scribe_without_q(word, world.book, spec, rng)
     if machine.batch.unit == "verbose":
         plain = [(letter,) for letter in world.lm.letters_of(gr.PLANT_TEXT, page.size, skip=skip)]
         written = write(column, wheel, machine, plain, scribe, grouped=grouped)
@@ -1112,9 +1187,10 @@ def make_text(name: str, space: str, page: gr.Page, world: gr.World) -> tuple[gr
         return page, None
     if name in TIMMS:
         return page.with_lines(gr.timm_lines(page, random.Random(SEED + TIMMS[name]))), None
-    if name not in PLANTS[space]:
+    plants = PLANTS[SUBSPACES.get(space, space)]
+    if name not in plants:
         raise ValueError(f"unknown text {name!r} in space {space}")
-    return plant(page, world, PLANTS[space][name], random.Random(SEED + sum(map(ord, name))))
+    return plant(page, world, plants[name], random.Random(SEED + sum(map(ord, name))))
 
 
 def block_key(batch: Batch) -> tuple:
@@ -1284,7 +1360,7 @@ def run(args: argparse.Namespace) -> None:
 
     done = sum(s["done"] for s in state.values())
     progress = report.Progress(report.job_name(path), total=len(args.searches) * len(batches), part=args.space, unit="batch", done=done, checkpoint=checkpoint)
-    reader = Reader(world, args.tol)
+    reader = Reader(world, args.tol, pc=args.space in SUBSPACES)
     real = Wheel(world.real)
     for search_name in args.searches:
         s = state.setdefault(search_name, {"scores": np.full(size, np.nan), "read": np.zeros(size), "done": 0, "seconds": 0.0, "languages": None})
@@ -1456,9 +1532,9 @@ def beside(args: argparse.Namespace) -> None:
     wheels = [Wheel(world.real)] + [Wheel(world.real.shuffled(random.Random(SEED + 7000 + k), f"null{k}")) for k in range(1, args.nulls + 1)]
     path = Path(args.checkpoint) if args.checkpoint else None
     record = {"mode": "beside", "registration": box.sha, "spaces": {}}
-    total = sum(batch_limit(space, args.limit) for space in SPACES) * len(wheels)
+    total = sum(batch_limit(space, args.limit) for space in VERDICT_SPACES) * len(wheels)
     progress = report.Progress(report.job_name(path), total=total, part="beside", unit="batch")
-    for space in SPACES:
+    for space in VERDICT_SPACES:
         counts, real_hits = [], []
         for k, wheel in enumerate(wheels):
             hits = []
@@ -1507,7 +1583,18 @@ after phase A was dropped (27 BLAS threads a job, unequal parts), still before a
   points: an axis r1beak where ring 1's beak is the pointer (T234): the pointer, the start (the row item under that
   beak: 0, 5, 46; the place rule counts from it, a reset goes back to it) and the reading beak of the shape beak;
   plantA1 at 195. Not taken (cost): the start for every geometry (all keys x 3, ~x 2.9) and the shape beak read
-  under the other beaks of ring 1 in the other geometries (~x 1.5 of 2a)."""
+  under the other beaks of ring 1 in the other geometries (~x 1.5 of 2a).
+before phases B and C (phase A, Timm's floors, the power plants and the sieve, stays as it ran, under its own
+  registration), still before any look at f66r: RemoteFox's hard condition P-C (every q only from qokar, ring 1,
+  the glyph at 222.30-224.15 deg). (1) B and C read only the machines that can write q at all: 2aq = 2a's batches
+  with a q piece in some cell (q_anchor_sieve.wave2_q_cells, its step 1: 529 920 of 837 072 machines never write
+  q, all of 2b, in 2a the output r3 and the geometries T2 / T23 for ring 1); 2b has no verdict (P-C excludes it).
+  The floor of a 2aq machine is its 2a floor (phase A, read without P-C: a higher floor, so conservative); the
+  power of 2aq is told from phase A's power plants whose machine writes q. (2) P-C in the reading: q is never a
+  foreign unit and a word with q is never a slip, so at a q word the state can only stand where a line over
+  qokar gives a piece with q that fits (q_anchor_sieve step 3: 17-19 of 68 states; elsewhere probability 0).
+  (3) The plants' scribe never makes a q the machine did not write (box.control's slips and foreign units would
+  put false q on 5-14 % of the q lines): drawn again while it does."""
 
 MEANING = """\
 (a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
@@ -1537,10 +1624,10 @@ f66r: mine, as in wave 1, inside the nulls in both spaces (excess < 0): "no" for
 RULE = control.Rule(
     holds="candidate >= 1",
     checks=(
-        control.Check("plants above the dealt wheels", ("plantA1", "plantA2", "plantA3", "plantB1", "plantB2", "plantB3", "plantB4"), "excess > 0", "every"),
-        control.Check("best machine is the plant's batch but for the unit", ("plantA1", "plantA2", "plantA3", "plantB1", "plantB2", "plantB3", "plantB4"), "same but unit >= 1", "every"),
-        control.Check("plants read back", ("plantA1", "plantA2", "plantA3", "plantB1", "plantB2", "plantB3", "plantB4"), "read back >= 0.15", "every"),
-        control.Check("plants above their floor + 50", ("plantA1", "plantA2", "plantA3", "plantB1", "plantB2", "plantB3", "plantB4"), "above floor > 0", "every"),
+        control.Check("plants above the dealt wheels", ("plantA1", "plantA2", "plantA3"), "excess > 0", "every"),
+        control.Check("best machine is the plant's batch but for the unit", ("plantA1", "plantA2", "plantA3"), "same but unit >= 1", "every"),
+        control.Check("plants read back", ("plantA1", "plantA2", "plantA3"), "read back >= 0.15", "every"),
+        control.Check("plants above their floor + 50", ("plantA1", "plantA2", "plantA3"), "above floor > 0", "every"),
     ),
     power=None,
     show=("G", "excess", "above floor", "candidate", "rank", "true rank", "true gap", "same but unit", "read back", "read", "margin share"),
@@ -1626,23 +1713,28 @@ def jobs(args: argparse.Namespace) -> None:
     the power plants; the sieve), split into phase A (Timm, power, sieve: the power table before anything else) and
     phase B (the full plants); then f66r with its three null families x 20 and `beside` (phase C).
     """
-    controls, manuscript = [], []
+    phase_a, phase_b, manuscript = [], [], []
+
+    def searches_of(space: str, text: str, target: list[str]) -> None:
+        searches = ["real"] + [f"{family}:{k}" for family, draws in draws_of(text) for k in range(1, draws + 1)]
+        parts = parts_for(space, text)
+        for search in searches:
+            for shard in range(parts):
+                tag = search.replace(":", "")
+                target.append(f"geo_readback2: run --space {space} --text {text} --searches {search} --shard {shard} --shards {parts} --job geo_readback2b_{space}_{text}_{tag}_{shard:02d}")
+
     for space in SPACES:
-        for text in texts_of(space):
-            target = manuscript if text == "manuscript" else controls
-            searches = ["real"] + [f"{family}:{k}" for family, draws in draws_of(text) for k in range(1, draws + 1)]
-            parts = parts_for(space, text)
-            for search in searches:
-                for shard in range(parts):
-                    tag = search.replace(":", "")
-                    target.append(f"geo_readback2: run --space {space} --text {text} --searches {search} --shard {shard} --shards {parts} --job geo_readback2b_{space}_{text}_{tag}_{shard:02d}")
+        for text in TIMMS:
+            searches_of(space, text, phase_a)
         for shard in range(power_parts(space)):
-            controls.append(f"geo_readback2: power --space {space} --shard {shard} --shards {power_parts(space)} --job geo_readback2b_{space}_power_{shard:02d}")
+            phase_a.append(f"geo_readback2: power --space {space} --shard {shard} --shards {power_parts(space)} --job geo_readback2b_{space}_power_{shard:02d}")
         for shard in range(sieve_parts(space)):
-            controls.append(f"geo_readback2: sieve --space {space} --shard {shard} --shards {sieve_parts(space)} --job geo_readback2b_{space}_sieve_{shard:02d}")
-    manuscript.append("geo_readback2: beside --job geo_readback2b_beside")
-    phase_a = [line for line in controls if re.search(r"_timm|_power_|_sieve_", line)]
-    phase_b = [line for line in controls if line not in phase_a]
+            phase_a.append(f"geo_readback2: sieve --space {space} --shard {shard} --shards {sieve_parts(space)} --job geo_readback2b_{space}_sieve_{shard:02d}")
+    for space in VERDICT_SPACES:
+        for text in texts_of(space):
+            searches_of(space, text, manuscript if text == "manuscript" else phase_b)
+    manuscript.append("geo_readback2: beside --job geo_readback2b_beside_q")
+    controls = phase_a + phase_b
     for path, lines in ((args.out, controls), (args.out_manuscript, manuscript), ("geo_readback2_phaseA_jobs.txt", phase_a), ("geo_readback2_phaseB_jobs.txt", phase_b), ("geo_readback2_phaseC_jobs.txt", manuscript)):
         Path(path).write_text("\n".join(lines) + "\n")
         print(f"{len(lines)} jobs -> {path}")
@@ -1651,7 +1743,7 @@ def jobs(args: argparse.Namespace) -> None:
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("mode", choices=("run", "power", "sieve", "beside", "jobs"))
-    p.add_argument("--space", choices=SPACES, default="2a")
+    p.add_argument("--space", choices=ALL_SPACES, default="2a")
     p.add_argument("--text", default="manuscript")
     p.add_argument("--searches", nargs="+", default=["real"], help="run: real, signs:K, wheel:K, lines:K")
     p.add_argument("--shard", type=int, default=0)
