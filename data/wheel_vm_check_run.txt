@@ -4,4 +4,4 @@ score (log2 likelihood ratio): 10368 of 10368 machines the same bit for bit
 words explained: 10368 of 10368 machines the same
 reading back (decode): 432 of 432 machines the same word for word
 forward (Latin -> cipher, the manuscript's shape and plain words): 432 of 432 machines the same
-time on this machine: python 203 s, interpreter 137 s (one core each, the interpreter one machine at a time)
+time on this machine: python 203 s, interpreter 139 s (one core each, the interpreter one machine at a time)

@@ -53,9 +53,11 @@ Header lines: `unit letter|verbose`, `slip exact|wave1 [none|one|quarter|running
 `markring 1=r 2=r 3=r`, `markrun shared|whole` (the e marker: shared = the reading may split the final
 run of e between the last piece and the marker, as wave 1's machines; whole = the marker is the whole final run).
 
-Views (the geometry): `r{ring}.{piece}.{shape}[.d68][.bench]` = ring 1, 3 or 4; piece whole / before / after /
-glyph; shape thread / ruler / beak (no line); d68 = the ray anywhere on the row (else within 17 places clockwise
-of the beak, wave 1); bench = the piece written inside a bench (e + piece + e). Built from box.sources.wheel through
+Views (the geometry): `r{ring}.{piece}.{shape}[.d68][.bench][.turn]` = ring 1, 3 or 4; piece whole / before /
+after / glyph; shape thread / ruler / beak (no line); d68 = the ray anywhere on the row (else within 17 places
+clockwise of the beak, wave 1); bench = the piece written inside a bench (e + piece + e); turn = ring 1 turning with
+the pointer's disc against the row (1|2|34: the scribe turns the row, rings 1, 3, 4 move alike, wave 2's T2; without
+it ring 1 stands with the row, rho = 0). Built from box.sources.wheel through
 geo_readback's WheelTable (its arcs, pieces and the angle formula of its lines): the cell (rotation rho of the
 ring's disc, distance d) is the ray at row position rho + d, the angle on the ring rowmid[rho + d] - rowmid[rho] +
 the beak; its pieces are those within TOL places plus the one the line cuts (geo_readback.Cells exactly).
@@ -308,15 +310,19 @@ class ViewSpec:
     wide: bool = False
     bench: bool = False
     own: bool = False
+    turn: bool = False
 
     @property
     def name(self) -> str:
-        return f"r{self.ring}.{self.piece}.{self.shape}" + (".d68" if self.wide else "") + (".bench" if self.bench else "") + (".s2" if self.own else "")
+        return f"r{self.ring}.{self.piece}.{self.shape}" + (".d68" if self.wide else "") + (".bench" if self.bench else "") + (".s2" if self.own else "") + (".turn" if self.turn else "")
 
     @classmethod
     def parse(cls, name: str) -> ViewSpec:
         parts = name.split(".")
-        return cls(int(parts[0][1:]), parts[1], parts[2], "d68" in parts[3:], "bench" in parts[3:], "s2" in parts[3:])
+        spec = cls(int(parts[0][1:]), parts[1], parts[2], "d68" in parts[3:], "bench" in parts[3:], "s2" in parts[3:], "turn" in parts[3:])
+        if spec.turn and spec.ring != 1:
+            raise VmError(f"{name}: only ring 1 has a turning variant (rings 3 and 4 turn with the pointer anyway)")
+        return spec
 
     @property
     def ndelta(self) -> int:
@@ -325,18 +331,20 @@ class ViewSpec:
     @property
     def disc(self) -> int:
         """
-        0: the pointer's disc (rings 3, 4 with the beak, 12|34); 1: a disc of its own turned by D2 + D2L (ring 3 in
-        1|2|3|4); 3: fixed with the row (ring 1 in 12|34).
+        0: the pointer's disc (rings 3, 4 with the beak; ring 1 turning, 1|2|34); 1: a disc of its own turned by D2 +
+        D2L (ring 3 in 1|2|3|4); 3: fixed with the row (ring 1 standing: 12|34, 1|2|3|4 turning ring 4).
         """
         if self.own:
             return 1
-        return 3 if self.ring == 1 else 0
+        return 3 if self.ring == 1 and not self.turn else 0
 
 
 class View:
     """
     One view: for every cell (rho, d) the set of cores near the line (a column of W) and the core it cuts (forward).
-    Rings 3 and 4 turn with the beak (12|34), ring 1 stands with the row. Same formulas as geo_readback.WheelTable.
+    Rings 3 and 4 turn with the beak, ring 1 stands with the row (12|34) or, `.turn`, turns with them (1|2|34, wave 2's
+    T2: the angle on ring 1 is the row's angle minus the turn that brings ring 4's beak onto the pointer). Same
+    formulas as geo_readback.WheelTable for the standing ring, as geo_readback2.Wheel for the turning one.
     """
 
     def __init__(self, spec: ViewSpec, table: geo.WheelTable, tol: float) -> None:
@@ -344,7 +352,7 @@ class View:
         sigma = np.arange(NPOS)[:, None]
         delta = np.arange(spec.ndelta)[None, :]
         place = (sigma + delta) % NPOS
-        if spec.ring == 1:
+        if spec.ring == 1 and not spec.turn:
             ref = table.rowmid[0]
             ray = (table.rowmid[place] - table.rowmid[sigma] + ref) % 360
         else:
@@ -353,6 +361,8 @@ class View:
             lines = [ray]
         elif spec.shape == "ruler":
             lines = [ray, (ray + 180) % 360]
+        elif spec.turn:
+            lines = [(table.beak4 + 0 * place) % 360.0]  # wave 2 T2: ring 4's beak turns with ring 1, it meets ring 1 at one angle
         else:
             lines = [(table.beak1 - (table.rowmid[place] - table.beak4) + 0 * sigma) % 360]
         items = table.rings[spec.ring]
@@ -384,8 +394,11 @@ class View:
     def dress(self, core: tuple) -> tuple:
         return ("e", *core, "e") if self.spec.bench else tuple(core)
 
-    def weights(self, rows: list[tuple[tuple, ...]], ratio) -> np.ndarray:
-        """W[row, column]: the best P(span | a core of the column) / P(span | book units) over the row's readings, float32."""
+    def weights(self, rows: list[tuple[tuple, ...]], ratio, q_anchor: bool = False) -> np.ndarray:
+        """
+        W[row, column]: the best P(span | a core of the column) / P(span | book units) over the row's readings,
+        float32. q_anchor: a span with q only from a core with q (q is never a foreign unit: only qokar has it).
+        """
         by_last: dict[str, list[int]] = {}
         for k, core in enumerate(self.cores):
             by_last.setdefault(core[-1], []).append(k)
@@ -399,7 +412,10 @@ class View:
             best = None
             for span in readings:
                 values[:] = 0.0
+                anchored = q_anchor and "q" in span
                 for k in by_last.get(span[-1], ()):
+                    if anchored and "q" not in self.cores[k]:
+                        continue
                     if len(self.cores[k]) <= len(span) <= geo.FOREIGN_SPAN * len(self.cores[k]) + 2:
                         values[k] = ratio(span, self.cores[k])
                 row = values[index].max(1).astype(np.float32)
@@ -511,10 +527,14 @@ class Machine:
     """
     One page (geo_readback.Page), one wheel (geo_readback.WheelTable), one unit (letter / verbose), the views named,
     the language (geo_readback.LatinModel): every table the C side reads, kept alive here, and the calls.
+    q_anchor (RemoteFox, P-C: every q is copied from qokar): a word with q is read only where a line crosses qokar
+    and writes a piece with q that fits the word (its spans with q from cores with q, no slip); the other states
+    of the word are cut (a line with no such state scores -inf). Off by default (wave 1's numbers).
     """
 
-    def __init__(self, world: geo.World, page: geo.Page, table: geo.WheelTable, unit: str, views: list[str], tol: float = geo.TOL, reader: geo.Reader | None = None) -> None:
+    def __init__(self, world: geo.World, page: geo.Page, table: geo.WheelTable, unit: str, views: list[str], tol: float = geo.TOL, reader: geo.Reader | None = None, q_anchor: bool = False) -> None:
         self.world, self.page, self.table, self.unit, self.tol = world, page, table, unit, tol
+        self.q_anchor = q_anchor
         self.reader = reader or geo.Reader(world, tol, geo.Progress(None, 0))
         if len(views) > 64:
             raise VmError(f"{len(views)} views: at most 64 (a row's views are one 64-bit mask)")
@@ -600,7 +620,8 @@ class Machine:
     def features(self, units: tuple[str, ...]) -> list[int]:
         """
         len, cipherlast, cipherclass, i-count of a final a+i+n, the same three without the last unit, letters lost to
-        a slip, trailing e (up to 3), cipherlast and cipherclass without the last 1, 2, 3 units, 0.
+        a slip, trailing e (up to 3), cipherlast and cipherclass without the last 1, 2, 3 units, 1 where the word must
+        be read without a slip (q anchor), else 0.
         """
         def last(us):
             return (self.table.place_of(us[-1]) or 0, int(us[-1] in geo.STEP_CLASS)) if us else (0, 0)
@@ -611,7 +632,7 @@ class Machine:
         while trail < 3 and trail < len(units) and units[-1 - trail] == "e":
             trail += 1
         cut = [x for c in (1, 2, 3) for x in last(units[:-c])]
-        return [len(units), *last(units), icount, len(units) - 1, *last(units[:-1]), lost, trail, *cut, 0]
+        return [len(units), *last(units), icount, len(units) - 1, *last(units[:-1]), lost, trail, *cut, int(self.q_anchor and "q" in units)]
 
     def _views(self) -> None:
         ratio = self.reader.span_ratio
@@ -620,7 +641,7 @@ class Machine:
         offs, cols, picks, glyphs, w_off, Ws = [0], [], [], [], [0], []
         row_views = np.zeros(len(self.rows), dtype=np.uint64)
         for v, view in enumerate(self.views):
-            W = view.weights(spans, ratio) if spans else np.zeros((0, len(view.coresets)), dtype=np.float32)
+            W = view.weights(spans, ratio, self.q_anchor) if spans else np.zeros((0, len(view.coresets)), dtype=np.float32)
             row_views |= (W.max(1) > 0).astype(np.uint64) << np.uint64(v) if len(W) else 0
             Ws.append(W.reshape(-1))
             w_off.append(w_off[-1] + W.size)
@@ -923,10 +944,50 @@ def dead(a: dict) -> str | None:
     if a["quarters"] != "none" and a["output"] == "graph":
         return "one graph register: quarters per letter and the ring by the graph do not go together"
     if a["discs"] == "1|2|3|4" and a["output"] == "ring1":
-        return "ring 1 output: 1|2|3|4 reads as 1|2|34 (ring 3's own disc unused)"
+        return "ring 1 output: 1|2|3|4 reads as 12|34 (ring 1 stands, ring 3's own disc unused)"
     if a["unit"] == "verbose" and a["step"].endswith("word"):
         return "verbose: a word is one letter, a step per word is the step per letter"
+    if not writes_q(a):
+        return "never writes q: no line of the program crosses qokar's q on ring 1 (RemoteFox, P-C: every q of the book is copied from qokar)"
     return None
+
+
+_Q_CELLS: dict[tuple, np.ndarray] = {}
+
+
+def q_cells(piece: str, shape: str, turn: bool) -> np.ndarray:
+    """Ring 1's cells (rho x d, 68 x 68) whose written piece (the line's cut, as vm_forward writes) holds q; real wheel."""
+    key = (piece, shape, turn)
+    if key not in _Q_CELLS:
+        view = View(ViewSpec(1, piece, shape, turn=turn), geo.WheelTable.real(), geo.TOL)
+        _Q_CELLS[key] = np.array(["q" in c for c in view.pick]).reshape(NPOS, NPOS)
+    return _Q_CELLS[key]
+
+
+def writes_q(a: dict) -> bool:
+    """
+    Can the program of `a` write a piece with q at all, under any start, B and letter? Only ring 1 has q (qokar), so
+    ring 1 must be an output (output ring1, or `i ring` with marker 1) and some cell its find and emit reach must cut
+    q (wheel_vm.c: Q = P + (place - P) mod 17, or 17 x quarter + place under quarters per letter; place 16 (index 15)
+    under `beak` Q = P, under `bench` written from ring 3; +34 the counter; rho = P when ring 1 turns, else 0).
+    """
+    if a["output"] != "ring1" and a["count"] != "i ring":
+        return False
+    turn = a["discs"] == "1|2|34"
+    cells = q_cells(a["piece"], a["shape"], turn)
+    shift = 34 if a["counter"] == "opposite" else 0
+    for p in range(NPOS):
+        rho = p if turn else 0
+        targets = range(NPOS) if a["quarters"] == "per letter" else (p + (place - p) % NPLACE for place in range(NPLACE))
+        for q in targets:
+            if q % NPLACE == 15:
+                if a["place16"] == "bench":
+                    continue
+                if a["place16"] == "beak":
+                    q = p
+            if cells[rho, (q + shift - rho) % NPOS]:
+                return True
+    return False
 
 
 def human_space(phase: str | None = None):
@@ -939,7 +1000,7 @@ def human_space(phase: str | None = None):
 
 
 def human_views(piece: str, shape: str) -> list[str]:
-    return [f"r3.{piece}.{shape}.d68", f"r1.{piece}.{shape}", f"r4.{piece}.{shape}.d68", f"r3.{piece}.{shape}.d68.s2", f"r3.{piece}.{shape}.d68.bench"]
+    return [f"r3.{piece}.{shape}.d68", f"r1.{piece}.{shape}", f"r4.{piece}.{shape}.d68", f"r3.{piece}.{shape}.d68.s2", f"r3.{piece}.{shape}.d68.bench", f"r1.{piece}.{shape}.turn"]
 
 
 def human_program(a: dict) -> str:
@@ -950,7 +1011,7 @@ def human_program(a: dict) -> str:
     piece, shape = a["piece"], a["shape"]
     own = a["discs"] == "1|2|3|4"
     r3 = f"r3.{piece}.{shape}.d68" + (".s2" if own else "")
-    views = {"ring3": r3, "ring1": f"r1.{piece}.{shape}"}
+    views = {"ring3": r3, "ring1": f"r1.{piece}.{shape}" + (".turn" if a["discs"] == "1|2|34" else "")}
     head = [f"unit {a['unit']}", "slip exact", f"sense {-1 if a['discs'] == '1|2|34' else 1:+d}"]
     dynamic = []
     letter = ["  find ring4" if a["input"] == "ring4" else "  find"]
@@ -1043,9 +1104,9 @@ class ReadBack:
     14.0 -> 29.9 s a program), + 2.2 s once for the null's Machine.
     """
 
-    def __init__(self, world: geo.World, page: geo.Page, table: geo.WheelTable, unit: str, views: list[str], starts=STARTS, seed: int = NULL_SEED, tol: float = geo.TOL) -> None:
-        self.text = Machine(world, page, table, unit, views, tol)
-        self.null = Machine(world, random_words_page(page, seed), table, unit, views, tol, self.text.reader)
+    def __init__(self, world: geo.World, page: geo.Page, table: geo.WheelTable, unit: str, views: list[str], starts=STARTS, seed: int = NULL_SEED, tol: float = geo.TOL, q_anchor: bool = False) -> None:
+        self.text = Machine(world, page, table, unit, views, tol, q_anchor=q_anchor)
+        self.null = Machine(world, random_words_page(page, seed), table, unit, views, tol, self.text.reader, q_anchor=q_anchor)
         self.starts = [list(s) for s in starts]
 
     def rank(self, program: str) -> Ranked:
