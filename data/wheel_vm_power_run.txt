@@ -1,0 +1,826 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+CONTROL box.control 0.1: wheel_vm_power
+registered 2026-10-27T07:42:41Z before any measurement; rule sha256 8befb5dee3861d6a52b938350da665803cd16b0eecbee5dd34d2a4ba0d2d643f
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "wheel_vm_power.measure",
+ "measure sha256": "a795a673b9672c6449a2d4bad73e9953fcc2cc3675dbfebdb14dd9885ae61cf3",
+ "name": "wheel_vm_power",
+ "plant": null,
+ "rule": {
+  "changes": "27 Oct, before any job of the file: a job ranks one shard of the space and the merge reads back (a draw of C\n  took ~70 min on one x86 core, over the hour a job may take); the ties with the true program and the winner's\n  z over the far programs added to the measure. The draw, the space and the success rule are as registered.\n27 Oct, after the try of seed 0 (one draw a phase, not a seed of the job file; data/wheel_vm_power_try_run.txt):\n  winner back A 0.069 (twin direction -1 -> 1, 1 bit above the true program), B 0.209 (twin shape thread -> ruler,\n  371 bits above), C 0.519 (the true program); ceiling 0.36 / 0.54 / 0.50. A shard took 828-4928 s, aarch64 ~5x\n  x86, so the shards went from A 2, B 2, C 4 to A 4, B 4, C 8 (a job under the hour on aarch64). Nothing else changed.",
+  "checks": [],
+  "holds": "reads >= 1",
+  "power": null,
+  "prediction": "27 Oct, before any draw of this family (from wheel_vm_known_run.txt, one draw a phase, and its scribe probes):\n  the winner by excess is mostly a twin one axis away with a freer reading (shape ruler <-> thread, count i state\n  <-> i turn, piece), rarely the true program; the true program's rank by excess 1-10.\n  ceiling (true program, drawn settings, scribe 4 % + F 0.1): 0.25-0.55, below 0.3 in about a third of the\n  draws (markers with e runs lose state under foreign units: wheel_vm_known_scribe, C 0.28 against 0.44 clean).\n  (b) the winner's letters back: A median ~0.3, B ~0.2, C ~0.1; chance 0.05-0.10.\n  power (share of draws with (b) >= 0.3 and >= 2x chance): A 0.4-0.6, B 0.2-0.4, C <= 0.2; over the three ~0.3.\n  so the manuscript's 'nothing' on floor 1 would mean little for B and C (a miss rate >= 0.6).",
+  "show": [
+   "true rank",
+   "raw rank",
+   "ties",
+   "programs",
+   "winner is true",
+   "twin",
+   "distance",
+   "winner back",
+   "chance",
+   "reads",
+   "true back",
+   "start right",
+   "ceiling",
+   "ceiling chance",
+   "winner z far",
+   "redraws"
+  ]
+ },
+ "script": "wheel_vm_power.py",
+ "script sha256": "dd7948fb48523c8b35044f18670be82fccbf203825ea5a37c08abb8cad47f0f6",
+ "seed": 0
+}
+END REGISTRATION
+prediction (written before the run):
+  27 Oct, before any draw of this family (from wheel_vm_known_run.txt, one draw a phase, and its scribe probes):
+    the winner by excess is mostly a twin one axis away with a freer reading (shape ruler <-> thread, count i state
+    <-> i turn, piece), rarely the true program; the true program's rank by excess 1-10.
+    ceiling (true program, drawn settings, scribe 4 % + F 0.1): 0.25-0.55, below 0.3 in about a third of the
+    draws (markers with e runs lose state under foreign units: wheel_vm_known_scribe, C 0.28 against 0.44 clean).
+    (b) the winner's letters back: A median ~0.3, B ~0.2, C ~0.1; chance 0.05-0.10.
+    power (share of draws with (b) >= 0.3 and >= 2x chance): A 0.4-0.6, B 0.2-0.4, C <= 0.2; over the three ~0.3.
+    so the manuscript's 'nothing' on floor 1 would mean little for B and C (a miss rate >= 0.6).
+changes of the tool after an earlier look (known before this run):
+  27 Oct, before any job of the file: a job ranks one shard of the space and the merge reads back (a draw of C
+    took ~70 min on one x86 core, over the hour a job may take); the ties with the true program and the winner's
+    z over the far programs added to the measure. The draw, the space and the success rule are as registered.
+  27 Oct, after the try of seed 0 (one draw a phase, not a seed of the job file; data/wheel_vm_power_try_run.txt):
+    winner back A 0.069 (twin direction -1 -> 1, 1 bit above the true program), B 0.209 (twin shape thread -> ruler,
+    371 bits above), C 0.519 (the true program); ceiling 0.36 / 0.54 / 0.50. A shard took 828-4928 s, aarch64 ~5x
+    x86, so the shards went from A 2, B 2, C 4 to A 4, B 4, C 8 (a job under the hour on aarch64). Nothing else changed.
+
+merge: 30 complete draws from 160 inputs; the shards' rule, script and measure sha256 equal this registration's
+
+DRAWS: (a) true rank by excess (raw beside, ties with the true program); (b) winner's letters back and chance;
+  (c) winner = true program / twin one axis away / d = axes away; (d) ceiling = the true program at the drawn settings;
+  reads = (b) >= 0.3 and >= 2x chance; z far = the winner's excess over the sampled far programs
+  phase seed  text                                   rank  raw ties    (b) chance reads  winner   ceil chance start  z far  winner changed
+  A        1  latin_legenda_aurea                       3    5    1  0.581  0.072     1  twin    0.588  0.072   yes    6.8  shape ruler -> thread
+  A        2  latin_michael_scot_liber_introductoriu    3    3    1  0.270  0.062     0  twin    0.599  0.069   yes    2.4  shape thread -> ruler
+  A        3  latin_bernard_gordon_de_crisi             2    7    2  0.482  0.072     1  twin    0.467  0.075   yes    3.4  place16 beak -> copy
+  A        4  latin_legenda_aurea                       4    5    0  0.094  0.047     0  d=4     0.432  0.067   yes    2.5  counter opposite -> same, piece whole -> after, shape beak -> ruler, place16 beak -> copy
+  A        5  latin_herbarium_egerton747                1    7    1  0.590  0.074     1  true    0.590  0.074   yes    3.5  -
+  A        6  latin_bernard_gordon_de_crisi             2    3    2  0.040  0.081     0  twin    0.424  0.062   yes    5.9  direction -1 -> 1
+  A        7  latin_kempis_imitatio_christi             2    8    0  0.430  0.052     1  twin    0.415  0.054   yes    2.7  count e state -> e turn
+  A        8  latin_torrella_imaginibus_astrologicis    9   12    2  0.381  0.063     1  twin    0.429  0.062   yes    2.0  piece whole -> before
+  A        9  latin_kempis_imitatio_christi             3    4    1  0.119  0.069     0  twin    0.452  0.076    no    2.9  shape thread -> ruler
+  A       10  latin_torrella_imaginibus_astrologicis    3    6    1  0.503  0.083     1  twin    0.522  0.077   yes    2.2  piece whole -> before
+  B        1  latin_aegidius_corboliensis_medicaminu    3    7    1  0.119  0.057     0  twin    0.413  0.082   yes    2.3  shape thread -> ruler
+  B        2  latin_torrella_imaginibus_astrologicis    1    1    0  0.427  0.073     1  true    0.446  0.073   yes    2.4  -
+  B        3  latin_kalila_et_dimna                    10    7    1  0.089  0.065     0  twin    0.351  0.075    no    2.6  step -1 word -> +17 word
+  B        4  latin_legenda_aurea                       2    2    1  0.199  0.072     0  twin    0.521  0.054   yes    3.0  shape thread -> ruler
+  B        5  latin_torrella_imaginibus_astrologicis    1    1    1  0.175  0.054     0  true    0.282  0.069   yes    2.3  -
+  B        6  latin_kempis_imitatio_christi             9    9    1  0.126  0.057     0  d=4     0.469  0.062   yes    1.7  counter same -> opposite, piece whole -> after, shape thread -> ruler, place16 beak -> bench
+  B        7  latin_bacon_secretum_secretorum           1    1    0  0.074  0.074     0  true    0.411  0.061    no    3.4  -
+  B        8  latin_torrella_imaginibus_astrologicis    4    4    0  0.066  0.033     0  d=6     0.431  0.066   yes    2.5  direction -1 -> 1, counter opposite -> same, shape thread -> ruler, step -17 word -> +17 word, place16 beak -> copy, count i state -> i turn
+  B        9  latin_aegidius_corboliensis_medicaminu    1    2    2  0.638  0.065     1  true    0.651  0.063   yes    4.8  -
+  B       10  latin_kempis_imitatio_christi             1    2    1  0.352  0.057     1  true    0.410  0.050   yes    3.0  -
+  C        1  latin_platearius_practica                 1    2    1  0.513  0.065     1  true    0.513  0.065   yes    4.6  -
+  C        2  latin_aegidius_corboliensis_medicaminu    3    4    0  0.275  0.056     0  twin    0.388  0.053   yes    1.9  piece whole -> before
+  C        3  latin_herbarium_egerton747                1    1    1  0.274  0.060     0  true    0.321  0.056   yes    2.2  -
+  C        4  latin_legenda_aurea                       1    1    0  0.168  0.059     0  true    0.397  0.075    no    3.2  -
+  C        5  latin_kalila_et_dimna                     1    3    1  0.394  0.069     1  true    0.399  0.070   yes    1.7  -
+  C        6  latin_bernard_gordon_de_crisi             2    5    1  0.509  0.058     1  twin    0.605  0.062   yes    3.3  count e state -> e turn
+  C        7  latin_platearius_practica                 2    2    1  0.307  0.049     1  twin    0.387  0.058   yes    3.0  count e state -> e turn
+  C        8  latin_platearius_practica                 2    4    1  0.586  0.050     1  twin    0.626  0.050   yes    2.9  count e state -> e turn
+  C        9  latin_kalila_et_dimna                     2    2    0  0.284  0.067     0  twin    0.284  0.067   yes    2.6  step align letter -> align word
+  C       10  latin_legenda_aurea                       2    3    1  0.679  0.057     1  twin    0.618  0.057   yes    6.0  shape ruler -> thread
+
+SUMMARY per phase: (b) = the winner's letters back; POWER = share of draws that read, Wilson 95 % interval
+  phase A: 10 draws
+    (b) min 0.040  q25 0.157  median 0.406  q75 0.498  max 0.590;  chance median 0.070
+    (b) histogram [0.0,0.1) 2  [0.1,0.2) 1  [0.2,0.3) 1  [0.3,0.4) 1  [0.4,0.5) 2  [0.5,1.0) 3
+    POWER 6/10 = 0.60  [0.31, 0.83]
+    ceiling reads in 10/10; power among those 6/10 = 0.60
+    winner: the true program 1/10 (tied with others in 8), a twin 8/10; true rank by excess median 3 (raw 6); true program's start found 9/10
+    guard: the winner's z over the far programs >= sqrt(2 ln N) of the whole phase in 2/10 draws (below it a far program of the phase may outrank it)
+  phase B: 10 draws
+    (b) min 0.066  q25 0.096  median 0.151  q75 0.314  max 0.638;  chance median 0.061
+    (b) histogram [0.0,0.1) 3  [0.1,0.2) 4  [0.2,0.3) 0  [0.3,0.4) 1  [0.4,0.5) 1  [0.5,1.0) 1
+    POWER 3/10 = 0.30  [0.11, 0.60]
+    ceiling reads in 9/10; power among those 3/9 = 0.33
+    winner: the true program 5/10 (tied with others in 7), a twin 3/10; true rank by excess median 2 (raw 2); true program's start found 8/10
+    guard: the winner's z over the far programs >= sqrt(2 ln N) of the whole phase in 1/10 draws (below it a far program of the phase may outrank it)
+  phase C: 10 draws
+    (b) min 0.168  q25 0.277  median 0.350  q75 0.512  max 0.679;  chance median 0.059
+    (b) histogram [0.0,0.1) 0  [0.1,0.2) 1  [0.2,0.3) 3  [0.3,0.4) 2  [0.4,0.5) 0  [0.5,1.0) 4
+    POWER 6/10 = 0.60  [0.31, 0.83]
+    ceiling reads in 9/10; power among those 6/9 = 0.67
+    winner: the true program 4/10 (tied with others in 7), a twin 6/10; true rank by excess median 2 (raw 2); true program's start found 9/10
+    guard: the winner's z over the far programs >= sqrt(2 ln N) of the whole phase in 2/10 draws (below it a far program of the phase may outrank it)
+  phase all: 30 draws
+    (b) min 0.040  q25 0.137  median 0.296  q75 0.498  max 0.679;  chance median 0.063
+    (b) histogram [0.0,0.1) 5  [0.1,0.2) 6  [0.2,0.3) 4  [0.3,0.4) 4  [0.4,0.5) 3  [0.5,1.0) 8
+    POWER 15/30 = 0.50  [0.33, 0.67]
+    ceiling reads in 28/30; power among those 15/28 = 0.54
+    winner: the true program 10/30 (tied with others in 22), a twin 17/30; true rank by excess median 2 (raw 4); true program's start found 26/30
+    guard: the winner's z over the far programs >= sqrt(2 ln N) of the whole phase in 5/30 draws (below it a far program of the phase may outrank it)
+
+READINGS: the winner's reading beside the plain text, the first lines of every draw
+
+seed 1
+phase A: winner by excess another program (shape ruler -> thread), excess 5420.3 bits (the true program 4404.0); start 3 (drawn 3)
+  line  1  B 50 / 50
+    plain a es t i ma t e utr um
+    read  u er t i nt t e tus um
+  line  2  B 45 / 45
+    plain a du lt er a ref ot ue r
+    read  a cu is er a ref os ue r
+  line  3  B 8 / 8
+    plain itc or fo r e c ua e n
+    read  itc or en o e c ua e n
+  line  4  B 60 / 59
+    plain ec uo c e a du l t er a
+    read  ea ur d e t us i s uo u
+  line  5  B 21 / 21
+    plain ui tia mdu d um uer ec un
+    read  si tia mdu c um uer ec un
+  line  6  B 0 / 55
+    plain da bat u  ro ra t i o
+    read  ie ee  mc ut ac u s u
+
+seed 2
+phase A: winner by excess another program (shape thread -> ruler), excess 5644.6 bits (the true program 5089.2); start 15 (drawn 15)
+  line  1  B 53 / 32
+    plain ce lig enerat u res    r ad ioso lis
+    read  te ece cieram u riccod r ac icum cin
+  line  2  B 23 / 23
+    plain n onob te c ticu   icum ca ditm ater
+    read  o oric te c icuate icum on dist erer
+  line  3  B 5 / 17
+    plain ial    i t ersu  fer    nub  ems ib i  
+    read  estint f r clont ecustu itet eri du sue
+  line  4  B 30 / 51
+    plain o  ff  os   it amill    era  diu     s refl ect
+    read  um int umic ue acumerer abua indumer t i    ide
+  line  5  B 24 / 24
+    plain itu rad  uaf ore miam con   tra  ct
+    read  enu urac umi ont niar emusi obus co
+  line  6  B 18 / 18
+    plain ume toff o sit um sib ii   ni
+    read  ume rone r tit um tic ioli is
+
+seed 3
+phase A: winner by excess another program (place16 beak -> copy), excess 4595.9 bits (the true program 4575.9); start 8 (drawn 8)
+  line  1  B 39 / 39
+    plain f   ar scu in tai nc i   fi tcu
+    read  fli us scu en tui na tis fi scu
+  line  2  B 17 / 18
+    plain in tafarti cu  la c   ue  d o ce  
+    read  in tfacui  cue ma cue tci d r cura
+  line  3  B 56 / 56
+    plain tfre  di cer ecu i dest cri si set
+    read  tfefe ri cer ecu i fra  ~   ri set
+  line  4  B 37 / 38
+    plain c uo tsu nt  sfec ieseius etn u  meru  mc
+    read  c us ust cos sfaf ieteiat ero um decui ca
+  line  5  B 29 / 28
+    plain reti co rum  et m ens e m
+    read  teti co cuma et i ent e n
+  line  6  B 25 / 23
+    plain me dic ina leme tc o ntine  ts
+    read  le ~   int rene sc o ntiner us
+
+seed 4
+phase A: winner by excess another program (counter opposite -> same, piece whole -> after, shape beak -> ruler, place16 beak -> copy), excess 5726.9 bits (the true program 5452.0); start 8 (drawn 7)
+  line  1  B 16 / 64
+    plain u  en  iteni mc or o nae diesma sim
+    read  ue rec isndi gn de e era mferin did
+  line  2  B 31 / 58
+    plain a     om  ni u me ssfe ctat iofro du
+    read  usumu sfi gi s is scus iate scume re
+  line  3  B 12 / 40
+    plain cit   urf ue l  la  du fle sfr o
+    read  rente dis tu st ate te tet um  e
+  line  4  B 67 / 49
+    plain fe  ss acer t a men c a sti   t
+    read  aro re cume e u esf r a ateri c
+  line  5  B 35 / 14
+    plain atis  etr el igio ni ssedub iu id 
+    read  acuic usu si enin di tumest er fri
+  line  6  B 42 / 46
+    plain er  un tc ons  ta   n  ti   amfr
+    read  ara ti co dica ater cu ecus stum
+
+seed 5
+phase A: winner by excess the true program, excess 4670.3 bits (the true program 4670.3); start 14 (drawn 14)
+  line  1  B 0 / 14
+    plain fo maci tr in aes c uat uo r 
+    read  er mani ss in ues c uat un ra
+  line  2  B 0 / 64
+    plain r eb  ussu  nt c   omfos i   t af
+    read  ~ ace tussi nt esm ont   iui t ar
+  line  3  B 0 / 51
+    plain rim ae stc o rt  ess ecun da est
+    read  rin ae ssc o ref nga cum  da est
+  line  4  B 0 / 5
+    plain ca ro t e rt iae st m ed u
+    read  ca ro t e ru iad st m fe u
+  line  5  B 0 / 64
+    plain llacu  ar ta sem en cor tes cu
+    read  miabus ar ta sen en cor tet cu
+  line  6  B 0 / 43
+    plain ide mca li dus in f ri m
+    read  ide nca li dus in e ri n
+
+seed 6
+phase A: winner by excess another program (direction -1 -> 1), excess 3605.9 bits (the true program 3584.5); start 9 (drawn 5)
+  line  1  B 41 / 41
+    plain s ic utsu f eri usd ic  tum est 
+    read  u en stus i mae sti nen usc itit
+  line  2  B 15 / 17
+    plain cu muir tuse st deb ilis et   motu smor
+    read  nt cust usti tu min tetu test ccus accu
+  line  3  B 4 / 6
+    plain bit ar du se  tno naf fa r ue  
+    read  net ra nt ume ter ori mo t tate
+  line  4  B 48 / 48
+    plain run  t s ig n ad ig e s t
+    read  atic u e fi c un fi i u s
+  line  5  B 46 / 46
+    plain io  ni  s t   un   cf i t
+    read  ene cue u ter scis ci e t
+  line  6  B 35 / 34
+    plain ter mi nac ios in ecr is i
+    read  uma de con ecu ec ina um e
+
+seed 7
+phase A: winner by excess another program (count e state -> e turn), excess 5003.4 bits (the true program 4758.6); start 7 (drawn 7)
+  line  1  B 0 / 52
+    plain f utasc uod s em f e rh a
+    read  e atusc ure r en e e rg a
+  line  2  B 0 / 67
+    plain b e b i sfr otua uo l u
+    read  c e c i ter ntat us l a
+  line  3  B 0 / 7
+    plain nt a    t eco n sol ati on es
+    read  m  deet ~ lum o rol ati no er
+  line  4  B 0 / 16
+    plain sfi ri t u ale ssa n c t i
+    read  sfi si s u ale stu m a u i
+  line  5  B 47 / 35
+    plain me i no n ha buer un tt
+    read  ne i no n ga cuer am tu
+  line  6  B 0 / 59
+    plain al es se dmu lta sg ra u
+    read  al er te snt let sf ra t
+
+seed 8
+phase A: winner by excess another program (piece whole -> before), excess 5660.2 bits (the true program 5484.0); start 10 (drawn 10)
+  line  1  B 9 / 9
+    plain a dilest fau s de direcu  e danslabs o
+    read  u dies   abu s ce erisecu e cuomar   s
+  line  2  B 44 / 44
+    plain l ule sfo r me sn a tu r
+    read  i tue ram t me ro a tu m
+  line  3  B 55 / 54
+    plain el les   dec o u len td es f
+    read  em leris tet o a ler te er o
+  line  4  B 12 / 14
+    plain o r me s s ubstanti e ll e s
+    read  n n c  o r tasanti  e i  d r
+  line  5  B 28 / 28
+    plain ce rtai  nesforc e sna t u re
+    read  fe tuoti nescoc  e ros e ~ ~ 
+  line  6  B 21 / 21
+    plain lle s n esontfas fro d ui t
+    read  mme r o erosoco  ndi e ~  r
+
+seed 9
+phase A: winner by excess another program (shape thread -> ruler), excess 4857.6 bits (the true program 4563.5); start 14 (drawn 1)
+  line  1  B 42 / 18
+    plain i   ube sut fidu   ci  alite ra dtea c
+    read  tho lis tui ntamum nte ricus eu usi  s
+  line  2  B 61 / 55
+    plain c  ed ams i te  cu mu el im    
+    read  te me ise r fra ff ri ~  anissi
+  line  3  B 2 / 59
+    plain hab  er ef ar   te met  imm o rt
+    read  mata er ci cier te reta mum r te
+  line  4  B 5 / 22
+    plain al i t a ti sac  ci f i a
+    read  ri i i s cu mont al e u s
+  line  5  B 56 / 58
+    plain ma li mo  ni am site r  na
+    read  is ic uin in di nosc on ta
+  line  6  B 2 / 46
+    plain m c u  fiam  ob  ti  n ere 
+    read  a i gi ntere are rer a ndat
+
+seed 10
+phase A: winner by excess another program (piece whole -> before), excess 5076.2 bits (the true program 4942.8); start 1 (drawn 1)
+  line  1  B 0 / 15
+    plain f igu ra cafr ico rniu al et  co
+    read  e met or cuer ico rora ri cua fr
+  line  2  B 0 / 3
+    plain n t r   a t ris  t itia m
+    read  n t ume a r risu a etu  m
+  line  3  B 0 / 0
+    plain ad r ed u ce nd um  ga udi
+    read  ac r fe a de ne umi er uem
+  line  4  B 0 / 33
+    plain um s edof or t etcu odm e rcuri u
+    read  um s edi  ro r cur  rer a l     a
+  line  5  B 0 / 64
+    plain s nons itretr o gradu se tm e
+    read  s ions intetr o fracu se ra c
+  line  6  B 0 / 41
+    plain rcu ri u s a t cu eu
+    read  ocu ri a s u r cu cu
+
+seed 1
+phase B: winner by excess another program (shape thread -> ruler), excess 5158.9 bits (the true program 5020.3); start 9 (drawn 6)
+  line  1  B 36 / 11
+    plain i  n  s f ec   ie so lid an   
+    read  na re l a usto na om net timod
+  line  2  B 17 / 48
+    plain o n dan d a est h    ec  med  
+    read  r n eco e u bor dico rec minme
+  line  3  B 20 / 20
+    plain icin a c uo d no nda nd as   
+    read  nent e f at i st sin te cural
+  line  4  B 20 / 52
+    plain it in n e ui se ll e b   o
+    read  nt im r i an se mm m fic o
+  line  5  B 8 / 47
+    plain riso mf n  ic omm ota  c al
+    read  enge to am os iac tade i it
+  line  6  B 19 / 51
+    plain ore dis te mf er  a nt ia
+    read  ore dis ue ri ete ~ mr ~ 
+
+seed 2
+phase B: winner by excess the true program, excess 5469.0 bits (the true program 5469.0); start 1 (drawn 1)
+  line  1  B 24 / 11
+    plain me dic in a eeti amo  cu lo  ru  
+    read  re eri in a dec  ontr cu moc trar
+  line  2  B 25 / 5
+    plain m con se  r uat i ua en onde
+    read  e us  ste r ant i um en onde
+  line  3  B 18 / 21
+    plain ben   t fr aef ar ar is ub in
+    read  ntico t is aci ur ar is um in
+  line  4  B 7 / 7
+    plain f   l uent i      am ar t i sc u
+    read  gng i ncur cusere ti ur t i ss u
+  line  5  B 62 / 32
+    plain on i   am  l es ionem in o 
+    read  on ili eti i es inocu fo re
+  line  6  B 26 / 59
+    plain cu li  se ffic   er  efo ss e
+    read  cu lli se emfitm ere eco ss e
+
+seed 3
+phase B: winner by excess another program (step -1 word -> +17 word), excess 5333.5 bits (the true program 5307.8); start 6 (drawn 4)
+  line  1  B 63 / 45
+    plain im fe  ra t or di sitc og  no
+    read  mi fri tu ~ ra ~  ete  ide st
+  line  2  B 47 / 31
+    plain u ih oce    se mf lumc   uo   dd isis
+    read  a li litoni ll if omfend utim fe nd  
+  line  3  B 53 / 36
+    plain tia n n unci aerg omih icu o mod
+    read  ume r r ic   uecu rini lic o ite
+  line  4  B 44 / 45
+    plain o acci d itut fau fe  rin  f o r
+    read  r acum e macu isc lin umoc f i ~
+  line  5  B 58 / 42
+    plain tunatu sfiat  diue sfo rtu  natus fhi los
+    read  uiscui timali he   e   cura tescu her nte
+  line  6  B 14 / 60
+    plain o fh us resfo nd  it de r
+    read  r im ~  isfac ore cu ~  i
+
+seed 4
+phase B: winner by excess another program (shape thread -> ruler), excess 5898.7 bits (the true program 5632.0); start 12 (drawn 13)
+  line  1  B 36 / 24
+    plain a es ti ma teu truma du  lterar ef    
+    read  r en re is ~   ell   uni n      ricusi
+  line  2  B 61 / 62
+    plain o tue r it cor   fore  c uae nec
+    read  o tue r is cuete foric d dae ner
+  line  3  B 62 / 63
+    plain uo c e adult    er auit ia  mdud umue
+    read  in d e recumate fe tuit iab mnte um  
+  line  4  B 60 / 60
+    plain re cun da batu r        oratiom ea   et c   ua
+    read  sf ~   cu sti  ntunente caco    fuab ~  ace tu
+  line  5  B 37 / 31
+    plain si  adir ege stor ums  eriem  c   rimi
+    read  ler inte oro secu rate tertam nte cuat
+  line  6  B 4 / 42
+    plain n    osa  mat  cu       ee sfl  ana  refo
+    read  ente tins eser temeneri au mibe rofr etci
+
+seed 5
+phase B: winner by excess the true program, excess 5391.7 bits (the true program 5391.7); start 13 (drawn 13)
+  line  1  B 24 / 15
+    plain l ega tur  e tiams  a  nc tust  hom
+    read  u tac ibic t idinet ue na icuse ste
+  line  2  B 6 / 6
+    plain a sin fri  m   af  ar te  cu  aes
+    read  a tin eric uri tid um ali ntu atu
+  line  3  B 13 / 16
+    plain tio ne l    sss ui art iculo    ii ii
+    read  rel du madi tin re o   cocencos ef et
+  line  4  B 9 / 27
+    plain duma itu  nd ecu  u mui resse ns it   iu
+    read  ~    cusu di bicu s ite scume tu tiad is
+  line  5  B 49 / 48
+    plain esinta   ctu sco   r for ali umo rga
+    read  etitusid cua staer r cor ali ter tia
+  line  6  B 56 / 59
+    plain nor umco n sec u ens es   tcu
+    read  ium acci ~ ndi s cet atum us 
+
+seed 6
+phase B: winner by excess another program (counter same -> opposite, piece whole -> after, shape thread -> ruler, place16 beak -> bench), excess 5773.4 bits (the true program 5285.5); start 14 (drawn 16)
+  line  1  B 24 / 57
+    plain f ilis f e ig    n is ard e
+    read  i nona i i tumer o na cue i
+  line  2  B 56 / 23
+    plain t se  ds i n e f um   o
+    read  a uis fa m o i i tant r
+  line  3  B 46 / 43
+    plain flam  m a n o n asc     e   n 
+    read  ligam o a m n n iletisb isi nt
+  line  4  B 7 / 43
+    plain di ts   ic e  t alic u o r u
+    read  en omat me ne a cone ~ ~ ~ e
+  line  5  B 27 / 27
+    plain mde si   de ri  a ad  c l
+    read  ofi cuon fi nen e esf e n
+  line  6  B 55 / 55
+    plain es tia  fl agr an  t  e t
+    read  et tiat em uis man um e a
+
+seed 7
+phase B: winner by excess the true program, excess 5450.3 bits (the true program 5450.3); start 0 (drawn 11)
+  line  1  B 49 / 17
+    plain cu mf uer it in m   e rc  urios
+    read  ri tu mon te ce ume r cul niate
+  line  2  B 46 / 47
+    plain it ita  cuef ri nc ifiu mt     ui ofer
+    read  ci uali nist et er atam curiti li fesf
+  line  3  B 16 / 15
+    plain iss ec un   du m bon   am   co ns
+    read  eni tu sint an e custi nine ti ni
+  line  4  B 30 / 45
+    plain te  ll    aci o neml   une et ei us ab
+    read  itu madet ne  i sterin det un e  ro nt
+  line  5  B 58 / 24
+    plain sen ciam   anoc iu is stel l is
+    read  ide reteri umet cu ad onte e ce
+  line  6  B 8 / 62
+    plain etsec  undu mei us fro s fer    it
+    read  cusero cume mfa li ste e uroram cu
+
+seed 8
+phase B: winner by excess another program (direction -1 -> 1, counter opposite -> same, shape thread -> ruler, step -17 word -> +17 word, place16 beak -> copy, count i state -> i turn), excess 5166.0 bits (the true program 4613.6); start 0 (drawn 9)
+  line  1  B 57 / 25
+    plain et cuu mult er ius  a rg uit  ur
+    read  te ili bun  te titu s ui fata ic
+  line  2  B 22 / 54
+    plain c uod  hoc f it    fe  rs  ola mmot
+    read  n trac ama e tecor tum cit er  enda
+  line  3  B 63 / 57
+    plain ione    m   c   orf   oru mc ae l estiu 
+    read  nderero fit lic cumac ron te cu i sibere
+  line  4  B 17 / 27
+    plain mdi  catu  r c uod non so lu m f   
+    read  rium erono a ~ ite tis im ue r alis
+  line  5  B 42 / 37
+    plain itis   t omo  d     os edf ermo tumc
+    read  istuet u rama usede on ere atum ecia
+  line  6  B 21 / 0
+    plain ert  ume tce  rtuml um  e nat cue
+    read  umcu atu micu ntita bum t gin er 
+
+seed 9
+phase B: winner by excess the true program, excess 5413.6 bits (the true program 5413.6); start 2 (drawn 2)
+  line  1  B 32 / 32
+    plain c umr ar e fa c taf e ru
+    read  c umo co ~ fa c taf e ru
+  line  2  B 65 / 65
+    plain o ri sac um i n e ue na
+    read  s ri tac um i n e te ma
+  line  3  B 5 / 6
+    plain co n tr  af lus um sa  ng ui
+    read  co n sss tf lat um cua mf ui
+  line  4  B 35 / 34
+    plain ni s e s tra re sf i ra  n
+    read  ni s e s ust se sf i scu m
+  line  5  B 43 / 45
+    plain ss ang  uis  d e uas e  r
+    read  ss atof itis c e uat ie r
+  line  6  B 38 / 37
+    plain e su dat e sdi ab r o
+    read  e st cut e sci ac o m
+
+seed 10
+phase B: winner by excess the true program, excess 5608.0 bits (the true program 5608.0); start 13 (drawn 13)
+  line  1  B 52 / 52
+    plain di s iti bi sf i  s s  im 
+    read  um s nti si sf ai s or rin
+  line  2  B 9 / 9
+    plain e eti  ter   u  mnu ncd i c  ore  
+    read  e deti cteno ut icu mu  i cu intue
+  line  3  B 31 / 34
+    plain lin  cu et er es ign  ate      et frue 
+    read  ling bu cu co er amen erinodin cu eradi
+  line  4  B 17 / 17
+    plain ri sm a   gn  a int ern a f  a 
+    read  ri si sta igi a int ere a te ta
+  line  5  B 8 / 8
+    plain ce   dat otu m fr oto to  ni
+    read  tice rac ntu m en ntr cum ti
+  line  6  B 35 / 35
+    plain ih ile scu ir eni lr  efe t 
+    read  li lic ret io con ino dec us
+
+seed 1
+phase C: winner by excess the true program, excess 5697.8 bits (the true program 5697.8); start 7 (drawn 7)
+  line  1  B 23 / 18
+    plain a fro si m er o ne stf a
+    read  u ero di n er o ne ~   ~
+  line  2  B 54 / 16
+    plain r ci u m g eni t al iu
+    read  r di t m f eni s um is
+  line  3  B 16 / 35
+    plain mi nof er a ci oe sta u t
+    read  mi nof er a di se stu t u
+  line  4  B 4 / 61
+    plain e mf a ssioc ua ndo coi t u s
+    read  e ne t ssios tu ner col a t s
+  line  5  B 12 / 16
+    plain no nf ote s t fer fi cif
+    read  or of nte r a ter fi cif
+  line  6  B 28 / 11
+    plain it au t emf ri n ci fa
+    read  is tu u ene ri n di tu
+
+seed 2
+phase C: winner by excess another program (piece whole -> before), excess 5180.2 bits (the true program 4970.4); start 3 (drawn 3)
+  line  1  B 10 / 32
+    plain s  fa  rgite   t em ol li tcl a
+    read  me net tendein t in on li tem s
+  line  2  B 13 / 37
+    plain u so sm a t r i cet  umo
+    read  u co sc e t r i scet umo
+  line  3  B 26 / 0
+    plain res  th  e od o rico n   ana ca 
+    read  dumi nte t of o rico stu gri lic
+  line  4  B 7 / 14
+    plain r din u mcu   o sm ou e tin g
+    read  e iri s icume o sm ot e tin i
+  line  5  B 1 / 34
+    plain ir   um raf   id eu er ti gi
+    read  cume at etint cu nt er ra tu
+  line  6  B 20 / 65
+    plain nis  err orc o n tras cot o
+    read  etac frm ora o n cuss fos o
+
+seed 3
+phase C: winner by excess the true program, excess 5306.2 bits (the true program 5306.2); start 1 (drawn 1)
+  line  1  B 13 / 49
+    plain de rab iosad  er  af is t roderis o
+    read  ra ntu enduma erm af os t remfres m
+  line  2  B 24 / 58
+    plain de ra fade  r os aro s afr igi 
+    read  te ra cumfe r es con s ta  cumo
+  line  3  B 7 / 6
+    plain d    ae s t inf rim  ograd us i 
+    read  fore u  i t ini rium atra  us ie
+  line  4  B 67 / 0
+    plain cca in s e cun do  r o s as
+    read  abu ui s e cui com o n s s 
+  line  5  B 33 / 20
+    plain iccae tu iridis comf etu ntu s uimed 
+    read  etic  ut ericis alen ete on  s allere
+  line  6  B 32 / 41
+    plain ic inec uidamc ol  l  igun  tfos tm
+    read  um curi umcumc rer ns umacu ems  ur
+
+seed 4
+phase C: winner by excess the true program, excess 4290.9 bits (the true program 4290.9); start 16 (drawn 0)
+  line  1  B 62 / 30
+    plain h aec fu   ell anonc  uo dd ere   l
+    read  i ere icum amm fanona in de ressd o
+  line  2  B 2 / 5
+    plain i   gionea  m b   i gere t se dcuo 
+    read  isi erondet o nte l iete u se deder
+  line  3  B 48 / 8
+    plain dd efu  d ore tr efid are ti  fs
+    read  ac eant e ste us illi cte uma cu
+  line  4  B 40 / 36
+    plain as ec u mi ncuit cuid agi m ush o
+    read  at e  t ol taliu iame cig n iti s
+  line  5  B 11 / 61
+    plain di eau t  m ar ti ra ut
+    read  fu mac uu n at um ta cu
+  line  6  B 40 / 5
+    plain uirg oalt eran obi   si nu id et
+    read  tisi ralu iram demol al ac me cu
+
+seed 5
+phase C: winner by excess the true program, excess 5115.5 bits (the true program 5115.5); start 12 (drawn 12)
+  line  1  B 55 / 57
+    plain c af  itulu   mu i   i mfer ator d
+    read  e laf itetuma ma mer r leis tumu d
+  line  2  B 27 / 34
+    plain i sit fh i l os ofh oc ogno
+    read  i sis fe t n on tff oc mado
+  line  3  B 8 / 13
+    plain uih oce semfl uma  nn  unc iae rgo mihic  
+    read  ali non regi  uste min ton rue rer nigicum
+  line  4  B 22 / 24
+    plain uia ssimil a turcu ial ic ui d  f a 
+    read  tia gorisi t tuscu iat ic ui do ~ ic
+  line  5  B 36 / 39
+    plain ce  rei ncifits   i ne freu ision ef
+    read  mue ri  nenifolat i ne fret isino fe
+  line  6  B 15 / 19
+    plain hi los  of   hus au t em d
+    read  ci ment oren itu at t en d
+
+seed 6
+phase C: winner by excess another program (count e state -> e turn), excess 4277.1 bits (the true program 4076.8); start 0 (drawn 0)
+  line  1  B 50 / 43
+    plain c a fi  tu lumm d ef rono sti
+    read  c u fit tu mumo d ef ofe  sti
+  line  2  B 43 / 39
+    plain c a c io ne sum f   ta  es 
+    read  c u c io ne sin for bit esi
+  line  3  B 5 / 0
+    plain sig ni se ts   ig ni fic a c   
+    read  sf  e  fr ntus if ni gic ~ icon
+  line  4  B 42 / 43
+    plain i onib us in tel   li ge n    du  m
+    read  i ntib us in terec li fe detu ant m
+  line  5  B 53 / 45
+    plain est cuo ds   i g na  c   ue
+    read  ecu co  nese m f ont cue st
+  line  6  B 5 / 9
+    plain da msu nt cue su nt si gn
+    read  et ist nt cue su mi si fo
+
+seed 7
+phase C: winner by excess another program (count e state -> e turn), excess 5036.2 bits (the true program 4778.6); start 2 (drawn 2)
+  line  1  B 44 / 38
+    plain l  am in af lumb  eam  in ut i
+    read  in ti in nt madit etum in at i
+  line  2  B 31 / 57
+    plain sf or  amin i bu sf er fo ra 
+    read  is sse eric i cu se er or ocu
+  line  3  B 6 / 10
+    plain tau tfu mo  sit asr  eso luta fo  ssit
+    read  set uis nos cis recu ero matu ius emar
+  line  4  B 5 / 1
+    plain esa lare ren   ibu ssufe rfon  at u r ar 
+    read  ere non  tenen icu stide tefon at a r aus
+  line  5  B 48 / 35
+    plain ti fic io  s       ume   stdi  eta red 
+    read  ti mic ine riterem acumi tredi eta recu
+  line  6  B 10 / 7
+    plain ia bet ico sca lid aen ime  s
+    read  re det ico scu mic uen imfr o
+
+seed 8
+phase C: winner by excess another program (count e state -> e turn), excess 4019.2 bits (the true program 3881.8); start 15 (drawn 15)
+  line  1  B 67 / 16
+    plain r u ft o a f o st ema
+    read  a u et o a e r st ema
+  line  2  B 19 / 29
+    plain t ecu o d c   og no  s citur
+    read  t ecu o c ent ec ont t citur
+  line  3  B 15 / 44
+    plain fe rem is si on    ems a    ni ei 
+    read  fe rem is ti semum dis alle ne tim
+  line  4  B 48 / 46
+    plain f eru o mi tu mma te ri a  e
+    read  f etu o ni tu mma te n  ta d
+  line  5  B 48 / 57
+    plain sist entein fr a co ncau  it a
+    read  sist umicin er b do ndaum t  a
+  line  6  B 2 / 16
+    plain te ms to mac iue  l  in   s 
+    read  te mo to ma  tite me deni or
+
+seed 9
+phase C: winner by excess another program (step align letter -> align word), excess 5044.6 bits (the true program 5044.6); start 4 (drawn 4)
+  line  1  B 49 / 48
+    plain c a f  it ul um siii mf era
+    read  e u gi t  um um ticu mf era
+  line  2  B 0 / 43
+    plain t  ordisi tco g no ui hoc e se
+    read  co escusi sci f no ti ind e re
+  line  3  B 3 / 31
+    plain mfl u mc uo  dm ihid is isti  a
+    read  cum a cu int al lisi is neste u
+  line  4  B 0 / 8
+    plain nn un  c i ae rg om ih ic u
+    read  mo tum e i ue re um li la t
+  line  5  B 39 / 61
+    plain ire  sd ebet b e ne  fa  ce
+    read  iset ra facu u e tua cum de
+  line  6  B 59 / 4
+    plain ree   tcu ico nsil i a su ad 
+    read  sfoli ner ico usi  e t ua tum
+
+seed 10
+phase C: winner by excess another program (shape ruler -> thread), excess 5874.9 bits (the true program 5112.6); start 1 (drawn 1)
+  line  1  B 43 / 40
+    plain u i r g o c u aed a
+    read  u i t f o c u ade u
+  line  2  B 3 / 1
+    plain m fu it a nti ochi a ec ui
+    read  m fu it u nti nchi c ec um
+  line  3  B 62 / 64
+    plain us  h i s to ri am a m
+    read  ius f i s to ri ci a m
+  line  4  B 31 / 34
+    plain b ro s i us i  n s e c
+    read  b re s i us mi n s e c
+  line  5  B 33 / 31
+    plain un dol i b r ode ui r
+    read  um eni i c r ede ri o
+  line  6  B 46 / 45
+    plain gi ni bu s r ec it a
+    read  fi ni cu s r ec it u
+
+==============================================================================================================
+CONTROL TABLE (wheel_vm_power): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                  true rank                   raw rank                       ties                   programs             winner is true                       twin                   distance                winner back                     chance                      reads                  true back                start right                    ceiling             ceiling chance               winner z far                    redraws
+  phase A seed 01                  1                      3.000                      5.000                      1.000                        120                     0.0000                      1.000                      1.000                     0.5814                     0.0724                      1.000                     0.5294                      1.000                     0.5882                     0.0724                      6.788                     0.0000
+  phase A seed 02                  1                      3.000                      3.000                      1.000                        120                     0.0000                      1.000                      1.000                     0.2700                     0.0618                     0.0000                     0.5173                      1.000                     0.5988                     0.0694                      2.385                     0.0000
+  phase A seed 03                  1                      2.000                      7.000                      2.000                        120                     0.0000                      1.000                      1.000                     0.4824                     0.0720                      1.000                     0.4824                      1.000                     0.4671                     0.0750                      3.433                     0.0000
+  phase A seed 04                  1                      4.000                      5.000                     0.0000                        120                     0.0000                     0.0000                      4.000                     0.0938                     0.0469                     0.0000                     0.4104                      1.000                     0.4322                     0.0670                      2.476                     0.0000
+  phase A seed 05                  1                      1.000                      7.000                      1.000                        120                      1.000                     0.0000                     0.0000                     0.5902                     0.0736                      1.000                     0.5902                      1.000                     0.5902                     0.0736                      3.481                     0.0000
+  phase A seed 06                  1                      2.000                      3.000                      2.000                        120                     0.0000                      1.000                      1.000                     0.0397                     0.0810                     0.0000                     0.4069                      1.000                     0.4241                     0.0621                      5.924                     0.0000
+  phase A seed 07                  1                      2.000                      8.000                     0.0000                        120                     0.0000                      1.000                      1.000                     0.4298                     0.0518                      1.000                     0.4147                      1.000                     0.4147                     0.0540                      2.715                     0.0000
+  phase A seed 08                  1                      9.000                     12.000                      2.000                        120                     0.0000                      1.000                      1.000                     0.3813                     0.0633                      1.000                     0.4029                      1.000                     0.4288                     0.0619                      2.034                     0.0000
+  phase A seed 09                  1                      3.000                      4.000                      1.000                        120                     0.0000                      1.000                      1.000                     0.1193                     0.0689                     0.0000                     0.1580                     0.0000                     0.4521                     0.0756                      2.898                     0.0000
+  phase A seed 10                  1                      3.000                      6.000                      1.000                        120                     0.0000                      1.000                      1.000                     0.5028                     0.0826                      1.000                     0.5216                      1.000                     0.5216                     0.0769                      2.194                     0.0000
+  phase B seed 01                  1                      3.000                      7.000                      1.000                     60.000                     0.0000                      1.000                      1.000                     0.1191                     0.0575                     0.0000                     0.3552                      1.000                     0.4127                     0.0821                      2.295                     0.0000
+  phase B seed 02                  1                      1.000                      1.000                     0.0000                     60.000                      1.000                     0.0000                     0.0000                     0.4271                     0.0729                      1.000                     0.4271                      1.000                     0.4458                     0.0729                      2.410                     0.0000
+  phase B seed 03                  1                     10.000                      7.000                      1.000                     60.000                     0.0000                      1.000                      1.000                     0.0889                     0.0648                     0.0000                     0.0256                     0.0000                     0.3509                     0.0753                      2.630                     0.0000
+  phase B seed 04                  1                      2.000                      2.000                      1.000                     60.000                     0.0000                      1.000                      1.000                     0.1992                     0.0719                     0.0000                     0.3541                      1.000                     0.5214                     0.0539                      3.037                     0.0000
+  phase B seed 05                  1                      1.000                      1.000                      1.000                     60.000                      1.000                     0.0000                     0.0000                     0.1750                     0.0544                     0.0000                     0.1750                      1.000                     0.2824                     0.0691                      2.306                     0.0000
+  phase B seed 06                  1                      9.000                      9.000                      1.000                     60.000                     0.0000                     0.0000                      4.000                     0.1264                     0.0575                     0.0000                     0.4782                      1.000                     0.4690                     0.0621                      1.653                     0.0000
+  phase B seed 07                  1                      1.000                      1.000                     0.0000                     60.000                      1.000                     0.0000                     0.0000                     0.0739                     0.0739                     0.0000                     0.0739                     0.0000                     0.4106                     0.0606                      3.401                     0.0000
+  phase B seed 08                  1                      4.000                      4.000                     0.0000                     60.000                     0.0000                     0.0000                      6.000                     0.0664                     0.0332                     0.0000                     0.3791                      1.000                     0.4313                     0.0664                      2.463                     0.0000
+  phase B seed 09                  1                      1.000                      2.000                      2.000                     60.000                      1.000                     0.0000                     0.0000                     0.6376                     0.0649                      1.000                     0.6376                      1.000                     0.6510                     0.0626                      4.812                     0.0000
+  phase B seed 10                  1                      1.000                      2.000                      1.000                     60.000                      1.000                     0.0000                     0.0000                     0.3524                     0.0572                      1.000                     0.3524                      1.000                     0.4097                     0.0501                      2.997                     0.0000
+  phase C seed 01                  1                      1.000                      2.000                      1.000                     60.000                      1.000                     0.0000                     0.0000                     0.5131                     0.0646                      1.000                     0.5131                      1.000                     0.5131                     0.0646                      4.604                     0.0000
+  phase C seed 02                  1                      3.000                      4.000                     0.0000                     60.000                     0.0000                      1.000                      1.000                     0.2750                     0.0565                     0.0000                     0.3446                      1.000                     0.3879                     0.0527                      1.866                     0.0000
+  phase C seed 03                  1                      1.000                      1.000                      1.000                     60.000                      1.000                     0.0000                     0.0000                     0.2745                     0.0598                     0.0000                     0.2745                      1.000                     0.3207                     0.0557                      2.208                     0.0000
+  phase C seed 04                  1                      1.000                      1.000                     0.0000                     60.000                      1.000                     0.0000                     0.0000                     0.1683                     0.0593                     0.0000                     0.1683                     0.0000                     0.3974                     0.0753                      3.182                     0.0000
+  phase C seed 05                  1                      1.000                      3.000                      1.000                     60.000                      1.000                     0.0000                     0.0000                     0.3937                     0.0687                      1.000                     0.3937                      1.000                     0.3989                     0.0700                      1.676                     0.0000
+  phase C seed 06                  1                      2.000                      5.000                      1.000                     60.000                     0.0000                      1.000                      1.000                     0.5087                     0.0578                      1.000                     0.5819                      1.000                     0.6050                     0.0617                      3.299                     0.0000
+  phase C seed 07                  1                      2.000                      2.000                      1.000                     60.000                     0.0000                      1.000                      1.000                     0.3071                     0.0488                      1.000                     0.3921                      1.000                     0.3874                     0.0583                      3.030                     0.0000
+  phase C seed 08                  1                      2.000                      4.000                      1.000                     60.000                     0.0000                      1.000                      1.000                     0.5863                     0.0504                      1.000                     0.6187                      1.000                     0.6259                     0.0504                      2.861                     0.0000
+  phase C seed 09                  1                      2.000                      2.000                     0.0000                     60.000                     0.0000                      1.000                      1.000                     0.2841                     0.0673                     0.0000                     0.2841                      1.000                     0.2841                     0.0673                      2.608                     0.0000
+  phase C seed 10                  1                      2.000                      3.000                      1.000                     60.000                     0.0000                      1.000                      1.000                     0.6787                     0.0566                      1.000                     0.6109                      1.000                     0.6176                     0.0566                      6.007                     0.0000
+
+CHECKS (fixed in the registration)
+
+VERDICT (rule: reads >= 1 per unit)
+  phase A seed 01      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads >= 1)
+  phase A seed 02      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase A seed 03      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads >= 1)
+  phase A seed 04      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase A seed 05      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads >= 1)
+  phase A seed 06      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase A seed 07      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads >= 1)
+  phase A seed 08      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads >= 1)
+  phase A seed 09      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase A seed 10      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads >= 1)
+  phase B seed 01      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase B seed 02      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads >= 1)
+  phase B seed 03      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase B seed 04      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase B seed 05      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase B seed 06      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase B seed 07      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase B seed 08      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase B seed 09      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads >= 1)
+  phase B seed 10      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads >= 1)
+  phase C seed 01      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads >= 1)
+  phase C seed 02      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase C seed 03      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase C seed 04      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase C seed 05      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads >= 1)
+  phase C seed 06      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads >= 1)
+  phase C seed 07      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads >= 1)
+  phase C seed 08      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads >= 1)
+  phase C seed 09      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase C seed 10      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads >= 1)
+  VERDICT: undecided
+  rule sha256 8befb5dee3861d6a52b938350da665803cd16b0eecbee5dd34d2a4ba0d2d643f, registered 2026-10-27T07:42:41Z; 30 rows, 389 s
