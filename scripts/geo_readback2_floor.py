@@ -71,6 +71,28 @@ def measure(data, rng) -> dict[str, object]:
         for key in TRUTH_KEYS:
             out.setdefault(key, math.nan)
     return out
+
+
+def require_finite(space: str, text: str, found: dict, floor) -> None:
+    """
+    Fail loud before a verdict row: every family's G and leave-one-out null G must be finite. Under P-C a machine
+    that cannot write a q word on a wheel scores -inf there; a mean over such draws gives +inf or NaN excesses and
+    the verdict turns into inf - inf. Reported with the jobs' name so the broken checkpoints are found.
+    """
+    for family in [f for f in FAMILIES if f in found]:
+        with np.errstate(invalid="ignore"):
+            stats = g2.statistic(found["real"], found[family], floor if family == "wheel" else 0.0)
+        bad = {k: stats[k] for k in ("G", "null G max") if not math.isfinite(stats[k]) and not (k == "null G max" and len(found[family]) < 3)}
+        if bad:
+            with np.errstate(invalid="ignore"):
+                excess = found["real"] - found[family].mean(0)
+            raise ValueError(
+                f"geo_readback2b_{space}_{text}_{family}*: family {family} of {text} {space} is not finite ({', '.join(f'{k} {v}' for k, v in bad.items())}); "
+                f"machines: excess +inf {int(np.isposinf(excess).sum())}, NaN {int(np.isnan(excess).sum())}, real -inf {int(np.isneginf(found['real']).sum())}, "
+                f"some draw -inf {int(np.isneginf(found[family]).any(0).sum())} of {len(excess)}"
+            )
+
+
 RULE = control.Rule(
     holds=g2.RULE.holds,
     checks=g2.RULE.checks,
@@ -175,6 +197,7 @@ def merge(args: argparse.Namespace) -> None:
             found = assemble(space, name, searches.get((space, name), {}), args.limit)
             if found is None:
                 continue
+            require_finite(space, name, found, 0.0)
             row = box.candidate(f"{name} {space}", name, (found, None, 0.0, space, None))
             timm_null[space].append(row.values["null G max wheel"])
             own = found["real"] - found["wheel"].mean(0)
@@ -201,6 +224,7 @@ def merge(args: argparse.Namespace) -> None:
             found = assemble(space, name, searches.get((space, name), {}), args.limit)
             if found is None:
                 continue
+            require_finite(space, name, found, floor_used)
             text, truth = make_text(name, space, page, world)
             back = gr.letters_back(decode(text, reader, real, machine), truth.plain)
             row = box.candidate(name, name, (found, machine, floor_used, space, back))
@@ -211,6 +235,7 @@ def merge(args: argparse.Namespace) -> None:
         found = assemble(space, "manuscript", searches.get((space, "manuscript"), {}), args.limit)
         manuscript_holds, winner = None, None
         if found is not None:
+            require_finite(space, "manuscript", found, floor_used)
             row = box.manuscript(f"f66r {space}", (found, None, floor_used, space, None))
             null_max += [row.values[f"null G max {f}"] for f in FAMILIES if f"null G max {f}" in row.values]
             manuscript_holds = row.values["candidate"] >= 1
