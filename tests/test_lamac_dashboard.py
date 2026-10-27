@@ -338,7 +338,7 @@ FAMILY_SAMPLES = {
     "sieve_pool_l2xd2drop_cut": ["sieve_pool_l2xd2drop_cut_s0n22", "sieve_pool_l2xd2drop_cut_c52_46_0n17"],
     "survread": ["survread_h2_0of47", "survread_h1_26of27"],
     "geo_readback": ["geo_readback_f66r_manuscript", "geo_readback_f66r_beside"],
-    "geo_readback2": ["geo_readback2b_2a_plantA1_real_00", "geo_readback2b_2b_manuscript_signs7_01", "geo_readback2b_2a_power_07", "geo_readback2b_beside", "geo_readback2_2a_timm_wheel3_05", "geo_readback2b2_2aq_plantA1_wheel4_02", "geo_readback2b2_beside_q", "geo_readback2b2_2aq_power_07"],
+    "geo_readback2": ["geo_readback2b_2a_plantA1_real_00", "geo_readback2b_2b_manuscript_signs7_01", "geo_readback2b_2a_power_07", "geo_readback2b_beside", "geo_readback2_2a_timm_wheel3_05", "geo_readback2b2_2aq_plantA1_wheel4_02", "geo_readback2b2_beside_q", "geo_readback2c_2aq_power_07"],
     "geo_readback3": ["geo_readback3_3aq_plantC1_real_00", "geo_readback3_3aq_manuscript_lines17_02", "geo_readback3_3aq_power_41", "geo_readback3_3aq_timm3_wheel10_03"],
     "label_readback": ["label_readback_1_plant_00", "label_readback_4_manuscript_13"],
     "wheel_vm_power": ["wheel_vm_power_A_01_0of4", "wheel_vm_power_C_20_7of8"],

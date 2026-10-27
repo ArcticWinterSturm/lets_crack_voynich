@@ -94,7 +94,7 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py jobs   (phase A, merge, phase B, merge, phase C)
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py jobs3   (phase A2: the power of 2aq under the anchor)
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py run --space 2a --text plantA1 --searches real --shard 0 --shards 12 --checkpoint x.json
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py power --space 2aq --shard 0 --shards 36 --limit 10 --checkpoint x.json
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py power --space 2aq --shard 0 --shards 54 --limit 10 --checkpoint x.json
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2_*.json > geo_readback2_run.txt   (the verdict: geo_readback2_floor.py)
 """
 
@@ -1863,26 +1863,28 @@ before phase B2, after phase B's control table (the plants only; f66r never ran 
   The power table stays phase A's (read without the anchor: told as such). (6) A job takes the store's checkpoint
   before it resumes (lamac.pull_checkpoint: a job moved to another machine started afresh). Job names
   geo_readback2b2_* (phase B2: the plants and Timm of 2aq; phase C2: f66r and beside).
-before the anchored power (phase A2), after phase C2's verdict (f66r 2aq not (a), the word 'weak': the power of 2aq
-  was phase A's, read without the anchor, so the rule could not say 'no'): RemoteFox (27 Oct): "hoď tam tu sílu pod
-  kotvou". Built: power --space 2aq, POWER_REPLICATES power plants for every class of 2aq (its q writers; the class
-  as phase A's, shape, piece and key drawn among the class's 2aq machines), each written with the anchor (a jump
-  to qokar wherever f66r has a word with q, the scribe as B2's plants) and read by its own machine under the
-  anchor on the real wheel and on the batch's first 10 dealt wheels on which it picks qokar (DealtWheels): the
-  measure of C2 on f66r. The floor that takes it off is Timm's under the anchor (B2's checkpoints) and T stays as
-  registered (f66r's three families, the full plants and Timm's seeds of 2aq: C2's checkpoints), so a class's
-  power is the share of its plants whose (e - F) clears T + 50; 'no' where f66r is not (a) and power >= 0.8, 'no
-  for a nearly complete cipher' only (F 0.1, 4 % slips). Unchanged: run, the reader, the scribe, the plants and
-  every machine of B2 / C2 (a test reads them against d4cbfa0d bit for bit), phase A's power of 2a / 2b (a run of
-  classes a part, as it ran); 2aq's classes are dealt to the parts in turn (every part mixes the units). Bound: a
-  ruler writes psis[0], the thread's line (SHAPE_CHANGES of geo_readback2_floor; both lines of a ruler are wave 3's
-  TODO), so a ruler-drawn power plant is a thread-written text read by the ruler's reader, a superset that reads
-  more on the dealt wheels as well: the power of every class, all of which draw ruler plants, is a lower bound
-  (phase A's q writers: ruler after 0.00, ruler before 0.03, ruler whole 0.45 above T + 50, thread 0.79-0.98).
-  Predicted before the run: near phase A's q-writer table (105 'no' of the 302 classes with q-writer plants), the
-  T234 rows strongest, the verbose letter / wordlast steps lowest; under the anchor the jumps fix the state at 44
-  of 287 words, which helps the reader and its dealt wheels alike. Job names geo_readback2b2_2aq_power_*
-  (data/geo_readback2_power_anchor_jobs.txt)."""
+before the anchored power (phase A2), after phase C2's verdict (I238: f66r 2aq not (a), the word 'weak': the power
+  of 2aq was phase A's, read without the anchor, so the rule could not say 'no'), and before wave 2 is run again
+  under the canon of sh of 26 Oct (box.sources, main 32c3bd06: sh a bench with s, r, d or y; f66r and the wheel
+  read anew; jobs geo_readback2c_*): RemoteFox (27 Oct): "hoď tam tu sílu pod kotvou". Built: power --space 2aq,
+  POWER_REPLICATES power plants for every class of 2aq (its q writers; the class as phase A's, shape, piece and key
+  drawn among the class's 2aq machines), each written with the anchor (a jump to qokar wherever f66r has a word
+  with q, the scribe as the full plants of 2aq) and read by its own machine under the anchor on the real wheel and
+  on the batch's first 10 dealt wheels on which it picks qokar (DealtWheels): the measure of f66r. The floor that
+  takes it off is Timm's under the anchor and T stays as registered (f66r's three families, the full plants and
+  Timm's seeds of 2aq), all from the run the floor reads, so a class's power is the share of its plants whose
+  (e - F) clears T + 50; 'no' where f66r is not (a) and power >= 0.8, 'no for a nearly complete cipher' only
+  (F 0.1, 4 % slips). Unchanged: run, the reader, the scribe, the plants and every machine of 2aq (a test reads
+  them against d4cbfa0d bit for bit: the code of B2 / C2; 32c3bd06 changes the readings, not the code), phase A's
+  power of 2a / 2b (a run of classes a part, as it ran); 2aq's classes are dealt to the parts in turn (every part
+  mixes the units). Bound: a ruler writes psis[0], the thread's line (SHAPE_CHANGES of geo_readback2_floor; both
+  lines of a ruler are wave 3's TODO), so a ruler-drawn power plant is a thread-written text read by the ruler's
+  reader, a superset that reads more on the dealt wheels as well: the power of every class, all of which draw
+  ruler plants, is a lower bound (phase A's q writers in I238: ruler after 0.00, ruler before 0.03, ruler whole
+  0.45 above T + 50, thread 0.79-0.98). Predicted before the run: near phase A's q-writer table (I238: 105 'no' of
+  the 302 classes with q-writer plants), the T234 rows strongest, the verbose letter / wordlast steps lowest;
+  under the anchor the jumps fix the state at the words with q, which helps the reader and its dealt wheels alike.
+  Job names geo_readback2c_2aq_power_* (data/geo_readback2_power_anchor_jobs.txt)."""
 
 MEANING = """\
 (a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
@@ -2055,13 +2057,13 @@ def jobs2(args: argparse.Namespace) -> None:
 
 def jobs3(args: argparse.Namespace) -> None:
     """
-    The job file of phase A2, the power of 2aq under the anchor (not queued; names geo_readback2b2_2aq_power_*, new):
-    every class's power plants read as C2 reads f66r, for the floor beside C2's checkpoints.
+    The job file of phase A2, the power of 2aq under the anchor (not queued; names geo_readback2c_2aq_power_*, new,
+    with wave 2's run under the canon of sh of 26 Oct): every class's power plants read as f66r is read.
     """
     lines = []
     for space in VERDICT_SPACES:
         parts = power_parts(space)
-        lines += [f"geo_readback2: power --space {space} --shard {shard} --shards {parts} --job geo_readback2b2_{space}_power_{shard:02d}" for shard in range(parts)]
+        lines += [f"geo_readback2: power --space {space} --shard {shard} --shards {parts} --job geo_readback2c_{space}_power_{shard:02d}" for shard in range(parts)]
     Path(POWER_ANCHOR_JOBS).write_text("\n".join(lines) + "\n")
     print(f"{len(lines)} jobs -> {POWER_ANCHOR_JOBS}")
 

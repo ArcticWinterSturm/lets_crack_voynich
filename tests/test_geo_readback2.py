@@ -424,6 +424,10 @@ def test_the_floor_reads_the_anchored_power_as_a_phase_of_its_own(tmp_path):
 
     _, power_records, _, _ = floor.index_files([power_record("a.json", "2a", "x"), power_record("b.json", "2aq", "y"), str(write_record(tmp_path / "s.json", "x"))])
     assert len(power_records["2a"]) == 1 and len(power_records["2aq"]) == 1
+    shared = tmp_path / "run.json"
+    shared.write_text(json.dumps({"space": "2aq", "text": "manuscript", "shard": 0, "shards": 1, "registration": "y", "finished": True, "searches": {"real": {}}}))
+    searches, _, _, _ = floor.index_files([power_record("e.json", "2aq", "y"), str(shared)])
+    assert ("2aq", "manuscript") in searches
     with pytest.raises(ValueError, match="phase A2 checkpoints of 2 registrations"):
         floor.index_files([power_record("c.json", "2aq", "y"), power_record("d.json", "2aq", "z")])
     assert "hoď tam tu sílu pod" in floor.RULE.changes and floor.POWER_CHANGES in floor.RULE.changes
@@ -434,7 +438,7 @@ def test_the_job_file_of_the_anchored_power_runs_every_class_of_2aq_under_new_na
     lines = (data / g2.POWER_ANCHOR_JOBS).read_text().splitlines()
     names = [lamac_queue.job_name(shlex.split(line)) for line in lines]
     assert len(lines) == g2.power_parts("2aq") and len(set(names)) == len(names)
-    assert all(name == f"geo_readback2b2_2aq_power_{k:02d}" for k, name in enumerate(names))
+    assert all(name == f"geo_readback2c_2aq_power_{k:02d}" for k, name in enumerate(names))
     assert all(f"--shards {len(lines)}" in line and " power --space 2aq " in line for line in lines)
     monkeypatch.chdir(tmp_path)
     g2.jobs3(None)
