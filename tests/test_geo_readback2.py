@@ -349,3 +349,106 @@ def test_dealt_wheels_are_the_draws_on_which_the_batch_picks_qokar(world):
     skipped = [j for j in range(1, draws[-1]) if j not in draws]
     assert not any(g2.q_states(g2.Wheel(gr.null_draw("wheel", None, real.table, j)[1]), batch).any() for j in skipped)
     assert g2.DealtWheels(real).draws(batch, 2) == draws[:2]
+
+
+B2C2_COMMIT = "d4cbfa0d"
+
+
+@pytest.fixture(scope="module")
+def b2c2(tmp_path_factory):
+    """geo_readback2 as phases B2 and C2 ran it (d4cbfa0d), imported beside the current one."""
+    import sys
+    import subprocess
+    import importlib.util
+
+    repo = Path(__file__).resolve().parent.parent
+    source = subprocess.run(["git", "show", f"{B2C2_COMMIT}:scripts/geo_readback2.py"], cwd=repo, capture_output=True, text=True, check=True).stdout
+    path = tmp_path_factory.mktemp("b2c2") / "geo_readback2_b2c2.py"
+    path.write_text(source)
+    spec = importlib.util.spec_from_file_location("geo_readback2_b2c2", path)
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = module
+    spec.loader.exec_module(module)
+    yield module
+    del sys.modules[spec.name]
+
+
+def test_the_machines_of_b2_and_c2_read_as_at_d4cbfa0d(world, page, b2c2):
+    assert b2c2.CHANGES in g2.CHANGES and len(g2.CHANGES) > len(b2c2.CHANGES)
+    old_text, _ = b2c2.make_text("plantA3", "2aq", page, world)
+    new_text, _ = g2.make_text("plantA3", "2aq", page, world)
+    assert old_text.words == new_text.words
+    old_machine, new_machine = b2c2.PLANTS["2a"]["plantA3"], g2.PLANTS["2a"]["plantA3"]
+    old_members = list(b2c2.space_members("2aq", old_machine.batch.geometry))[:4]
+    new_members = list(g2.space_members("2aq", new_machine.batch.geometry))[:4]
+    a = b2c2.Reader(world, anchor=True).run(new_text, b2c2.Wheel(world.real), old_machine.batch, old_members)
+    b = g2.Reader(world, anchor=True).run(new_text, g2.Wheel(world.real), new_machine.batch, new_members)
+    assert a[0].tobytes() == b[0].tobytes() and a[1].tobytes() == b[1].tobytes()
+
+
+@pytest.mark.integration
+def test_a_run_of_b2_and_c2_writes_the_checkpoint_of_d4cbfa0d_but_for_the_registration(b2c2, tmp_path, monkeypatch):
+    import argparse
+
+    records = []
+    for module, name in ((b2c2, "old.json"), (g2, "new.json")):
+        monkeypatch.setattr(module, "language_top", lambda *args, **kwargs: [])
+        args = argparse.Namespace(space="2aq", text="plantA1", searches=["wheel:1"], shard=0, shards=1, limit=1, tol=gr.TOL, checkpoint=str(tmp_path / name), job=None)
+        module.run(args)
+        records.append(json.loads((tmp_path / name).read_text()))
+    old, new = records
+    assert old["registration"] != new["registration"]
+    for record in records:
+        del record["registration"]
+        for search in record["searches"].values():
+            del search["seconds"]
+    assert old == new
+
+
+def test_the_classes_of_2aq_are_dealt_to_the_power_parts_in_turn_and_phase_a_as_it_ran():
+    n = len(g2.power_classes("2aq"))
+    parts = [list(g2.power_slice("2aq", shard, 7)) for shard in range(7)]
+    assert sorted(c for part in parts for c in part) == list(range(n))
+    assert max(map(len, parts)) - min(map(len, parts)) <= 1
+    m = len(g2.power_classes("2a"))
+    assert list(g2.power_slice("2a", 3, 10)) == list(range(m * 3 // 10, m * 4 // 10))
+
+
+def test_the_floor_reads_the_anchored_power_as_a_phase_of_its_own(tmp_path):
+    import geo_readback2_floor as floor
+
+    def power_record(name, space, registration):
+        path = tmp_path / name
+        path.write_text(json.dumps({"mode": "power", "space": space, "registration": registration, "finished": True, "plants": [{"class": 0, "machine": 0}]}))
+        return str(path)
+
+    _, power_records, _, _ = floor.index_files([power_record("a.json", "2a", "x"), power_record("b.json", "2aq", "y"), str(write_record(tmp_path / "s.json", "x"))])
+    assert len(power_records["2a"]) == 1 and len(power_records["2aq"]) == 1
+    with pytest.raises(ValueError, match="phase A2 checkpoints of 2 registrations"):
+        floor.index_files([power_record("c.json", "2aq", "y"), power_record("d.json", "2aq", "z")])
+    assert "hoď tam tu sílu pod" in floor.RULE.changes and floor.POWER_CHANGES in floor.RULE.changes
+
+
+def test_the_job_file_of_the_anchored_power_runs_every_class_of_2aq_under_new_names(tmp_path, monkeypatch):
+    data = Path(__file__).resolve().parent.parent / "data"
+    lines = (data / g2.POWER_ANCHOR_JOBS).read_text().splitlines()
+    names = [lamac_queue.job_name(shlex.split(line)) for line in lines]
+    assert len(lines) == g2.power_parts("2aq") and len(set(names)) == len(names)
+    assert all(name == f"geo_readback2b2_2aq_power_{k:02d}" for k, name in enumerate(names))
+    assert all(f"--shards {len(lines)}" in line and " power --space 2aq " in line for line in lines)
+    monkeypatch.chdir(tmp_path)
+    g2.jobs3(None)
+    assert (tmp_path / g2.POWER_ANCHOR_JOBS).read_text().splitlines() == lines
+
+
+@pytest.mark.integration
+def test_a_power_plant_of_2aq_is_written_and_read_under_the_anchor(tmp_path):
+    import argparse
+
+    args = argparse.Namespace(space="2aq", shard=1, shards=g2.power_parts("2aq"), limit=1, tol=gr.TOL, checkpoint=str(tmp_path / "p.json"), job=None)
+    g2.power(args)
+    record = json.loads((tmp_path / "p.json").read_text())
+    plant = record["plants"][0]
+    assert record["finished"] and plant["class"] == 1 and len(plant["draws"]) == 10
+    batch = g2.machine_at("2aq", plant["machine"]).batch
+    assert g2.power_class(batch) == g2.power_classes("2aq")[1] and plant["excess"] > 0 and plant["read back"] > 0.1
