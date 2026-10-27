@@ -1813,10 +1813,13 @@ before phase B2, after phase B's control table (the plants only; f66r never ran 
   that wheel; q is a jump, not a piece; the rest of the word is read by the machine's rule from there.
   Built (the agent's, axes): (1) the space stays 2aq: a batch that cannot pick qokar (no place of the 17 gives a
   piece of ring 1, an output ring, that holds the q: q_anchor_sieve.wave2_q_cells as before) is out. (2) The
-  anchor: at a word with q (q only as its first unit, else fail loud) the scribe turns the disc on in the batch's
-  sense until its line picks qokar (jump_target: one state from every state, the one it has when it already
-  picks qokar); q is no unit, the word is read without it, the rest by the machine's normal rule; reader, decoder
-  and the plants' scribe alike. A piece of the wheel with q is never written (q is an act): the reader keeps the
+  anchor: at a q the scribe turns the disc on in the batch's sense until its line picks qokar (jump_target: one
+  state from every state, the one it has when it already picks qokar); q is no unit. Letter unit: the jump
+  stands where the q stands in the word (the letters before it from the state, after it from qokar, by the
+  machine's normal rule; several q, several jumps; a bare q, the jump alone); a slipped word with q starts from
+  the jumped state. Verbose (a word is one piece): every q of the word jumps before the piece. f66r and the plants
+  have q only first (44 of 287 words); Timm's self-citation also inside words (1-33 a seed) and bare. Reader,
+  decoder and the plants' scribe alike. A piece of the wheel with q is never written (q is an act): the reader keeps the
   wheel's pieces as they are (a piece with q explains no word, so a text without q reads bit for bit as before),
   the scribe drops the q of such a piece; its slips never touch the jump's q (a lost jump would throw the state for
   the rest of the line, not a local error). The plants jump where f66r has a word with q (44 of 287 words).
