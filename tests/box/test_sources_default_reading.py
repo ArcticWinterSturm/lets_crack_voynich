@@ -59,3 +59,17 @@ def test_zl_stays_zl_when_a_script_has_switched_corpus_to_his_reading():
     finally:
         corpus.use_reading("zl")
     assert found.words() == sources.page("f66r", reading="zl").words()
+
+
+def test_sh_is_the_bench_with_s_r_d_or_y_by_default_and_the_nine_only_by_name():
+    assert sources.CANON.sh_letters == ("s", "r", "d", "y") and sources.CANON.most_readings == 144
+    assert "sh bench s|r|d|y" in sources.CANON.describe()
+    before = sources.Alphabet(sh_letters=sources.alphabet.SH_BEFORE_26OCT)
+    assert before.most_readings == 81 and before.describe() == "units, bench orders tee/ete/eet, sh bench s|r|d"
+    assert len(sources.alphabet.units("sh")[0]) == 12 and len(before.units("sh")[0]) == 9
+
+
+@pytest.mark.parametrize("letters", [("s", "r", "d", "e"), ("s", "r"), ("d", "s", "r", "y"), ()])
+def test_any_other_sh_bench_fails(letters):
+    with pytest.raises(ValueError, match="sh_letters"):
+        sources.Alphabet(sh_letters=letters)

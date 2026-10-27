@@ -15,7 +15,7 @@ What changes, glyph by glyph (a word is a tuple of glyphs as lines.GLYPHS cuts i
     sh                 the canon (RemoteFox 19 Oct 2026) reads it as a bench with s, r or d written into it, e + X + e
                                   in any order, all nine readings as alternatives; bench_with gives them,
                                   fingerprints.readings uses them. to_wheel takes one of them for a whole text:
-                                  sh="s" (or "r", "d") -> the bench with that sign in `order`, as the bench gallows
+                                  sh="s" (or "r", "d", "y") -> the bench with that sign in `order`, as the bench gallows
                                   (sh="s", "ete" -> e s e); sh=None keeps sh as one glyph, the reading of the runs
                                   before 19 Oct
     g -> m, bare c, bare h, I -> e, j -> d, b -> i n, u -> a n   readings of the canon (the careful stack of the
@@ -30,8 +30,10 @@ reading an alternative per word, as fingerprints.readings(alphabet="units") hand
     a word is cut into units (UNIT, as wheel_part_gate): the a family (ain, aiin, air, ar, al, am ...) is one
                        unit kept as written; any other run of i -> i
     ch -> e e (with bench_e also e: the two readings of the bare bench, 23 Oct 2026); ckh cth cph cfh -> the bench
-                       with k, t, p, f in every order of `orders`; sh -> the bench with s, r or d (or one glyph when not
-                       sh_bench)
+                       with k, t, p, f in every order of `orders`; sh -> the bench with one of `sh_letters` (or one
+                       glyph when not sh_bench): SH_CANON s, r, d, y (RemoteFox 26 Oct 2026, the canon, box.sources
+                       reads it so) or SH_LETTERS s, r, d (the reading before 26 Oct, still this module's default so
+                       that the scripts calling it directly keep their results)
     bare c             e, and before a bare gallows also the begun bench with it: c t -> e t | t e e | e t e | e e t
                        (I111: a bare c is a bench begun, its profile nearest cth)
     t k p f            apart, k and t always; f -> p only with merge_pf (RemoteFox: disputable, ring 2 alternates them)
@@ -52,6 +54,7 @@ A_FAMILY = re.compile(r"ai*[nr]|a[lm]")
 NUMBERED = re.compile(r"@(\d+);")
 ORDERS = ("tee", "ete", "eet")
 SH_LETTERS = ("s", "r", "d")
+SH_CANON = ("s", "r", "d", "y")
 DEFAULT_ORDER = "tee"
 PRIVATE_USE = 0xE000
 BENCH_GALLOWS = {"ckh": "k", "cth": "k", "cph": "p", "cfh": "p"}
@@ -65,8 +68,8 @@ Text = list[list[list[Word]]]
 
 def to_wheel(glyphs: Iterable[str], order: str = DEFAULT_ORDER, sh: str | None = None) -> Word:
     """The glyphs of one word in the alphabet of the wheel (see the module), the bench gallows in `order`, sh as the bench with `sh` in `order` (None: one glyph)."""
-    if sh is not None and sh not in SH_LETTERS:
-        raise ValueError(f"sh reads as a bench with one of {SH_LETTERS}, not {sh!r}")
+    if sh is not None and sh not in SH_CANON:
+        raise ValueError(f"sh reads as a bench with one of {SH_CANON}, not {sh!r}")
     out: list[str] = []
     for glyph in glyphs:
         if glyph == "sh" and sh is not None:
@@ -102,7 +105,7 @@ def text_to_wheel(text: Text, order: str = DEFAULT_ORDER, sh: str | None = None)
     return [[[to_wheel(w, order, sh) for w in line] for line in paragraph] for paragraph in text]
 
 
-def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool = True, merge_pf: bool = False, rs_hook: bool = False, bench_e: bool = False) -> list[tuple[Word, ...]]:
+def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool = True, merge_pf: bool = False, rs_hook: bool = False, bench_e: bool = False, sh_letters: tuple[str, ...] = SH_LETTERS) -> list[tuple[Word, ...]]:
     """
     A word as written (EVA) in the units alphabet (see the module): for every unit in order, or a bare c with the
     gallows after it, its readings, the canonical first (the bench with the letter in front).
@@ -114,7 +117,15 @@ def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool =
     bench_e: a bare ch is read as e e or as one e, e e first (RemoteFox 23 Oct 2026; bench_reading_axis.py: the wheel
     does not tell ch as e e from ch as e, so both are alternatives of the same word; the bench as its own unit is
     weakly against and not offered). Default off: the canon for the rest of the code is unchanged.
+
+    sh_letters: the signs a bench read for sh holds, in this order (SH_CANON adds y after s, r, d, so the readings
+    of SH_LETTERS stay first and in their order).
+
+    Raises:
+        ValueError: When sh_letters holds a sign that is not one of SH_CANON.
     """
+    if not sh_letters or not set(sh_letters) <= set(SH_CANON):
+        raise ValueError(f"sh reads as a bench with some of {SH_CANON}, not {sh_letters!r}")
     orders = tuple(orders)
     letter = (lambda g: "p" if g == "f" else g) if merge_pf else (lambda g: g)
     units = UNIT.findall(written)
@@ -132,7 +143,7 @@ def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool =
         elif unit in BENCH_GALLOWS:
             out.append(bench_with(letter(unit[1]), orders))
         elif unit == "sh":
-            out.append(tuple(r for x in SH_LETTERS for r in bench_with(x, orders)) if sh_bench else (("sh",),))
+            out.append(tuple(r for x in sh_letters for r in bench_with(x, orders)) if sh_bench else (("sh",),))
         elif A_FAMILY.fullmatch(unit):
             out.append(((unit,),))
         elif unit.startswith("i") and unit.strip("i") == "":

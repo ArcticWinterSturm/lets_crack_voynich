@@ -3,7 +3,7 @@
 **Každý nový skript bere rukopis, kolo f57v, list f66r a dobové korpusy odsud, ne ze souborů.** Surový zdroj (`data/ZL3b-n.txt`, `remotefox/cteni/`, `papir_prepis.txt`, `data/f57v_prstence.tsv`, `data/period/` …) otevírá jen tenhle balík; skript, který ho otevře sám, shodí test `tests/box/test_sources_only_door.py`.
 
 - **Výchozí čtení je RemoteFoxovo** tam, kde stránku přečetl sám (`remotefox/cteni/*.txt`, dnes f49v a f66r), jinde ZL. ZL dostane jen ten, kdo napíše `reading="zl"`.
-- **Alternativy po výskytu, všechny:** slovo nese každou variantu `{a|b}`, kterou RemoteFox zapsal, ne jen první, a každé čtení jednotek podle kanonu (lavice, `sh` v devíti čteních). `word.readings()` je dá všechny, kanonické první.
+- **Alternativy po výskytu, všechny:** slovo nese každou variantu `{a|b}`, kterou RemoteFox zapsal, ne jen první, a každé čtení jednotek podle kanonu (lavice, `sh` ve dvanácti čteních: lavice s `s`, `r`, `d` nebo `y`, RemoteFox 26. 10.; devět bez `y` jen jako `Alphabet(sh_letters=SH_BEFORE_26OCT)` pro reprodukci starých běhů). `word.readings()` je dá všechny, kanonické první.
 - **Každý výstup nese zdroj** (`Source`: soubor, sha256, čtení, poznámka). První řádek každého výpisu je `sources.banner(...)`.
 - **Cesty se berou od `__file__`** (`paths.py`), ne od pracovního adresáře: totéž z kořene repa, z `data/` i z jiné složky.
 - **Zatím jen lokálně.** Runner už umí balík kódu s `scripts/box/**` (`.py`, `.json`, `.md`, `.tsv`), ale úloha pro pool na `box.sources` stát smí až po deployi balíku s `box/` (dvoufázový deploy, krok 1 návrhu architektury dat); ověří to sonda `scripts/box_bundle_probe.py`.
