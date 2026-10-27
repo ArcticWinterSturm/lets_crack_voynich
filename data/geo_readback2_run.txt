@@ -1,9 +1,9 @@
 geo_readback2 registration of phase A: 751f78c0bbfe6ea9b3976bff07cdee83b75cc96c404d64ee3585c90798679081
-geo_readback2 registration of phase B/C: none
+geo_readback2 registration of phase B/C: 9d61f7dfc12e1d61c22366693623d3ffc7cd069dacf6d5a152b0efb50041d619
 box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
-wave 2 checkpoints: 660 files, phase A and phases B / C each under one geo_readback2 registration; machines 2a 734832, 2b 102240, 2aq 307152; floor margin 50.0 bits; limit none
+wave 2 checkpoints: 792 files, phase A and phases B / C each under one geo_readback2 registration; machines 2a 734832, 2b 102240, 2aq 307152; floor margin 50.0 bits; limit none
 CONTROL box.control 0.1: geo_readback2_floor
-registered 2026-10-27T05:43:28Z before any measurement; rule sha256 2ebf16ea280abffe4a6f669673f5c371c7e85108da798f8a89af311017a5ec60
+registered 2026-10-27T09:06:37Z before any measurement; rule sha256 2ebf16ea280abffe4a6f669673f5c371c7e85108da798f8a89af311017a5ec60
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -340,6 +340,51 @@ SIEVE 2b (a listing, never a cut): 8520 of 8520 writers (batch x direction, key 
   T34 r3 none@none i:state             324    29    68     4   105     0       0.008       0.026    0.019
 
 ============================== VERDICT 2aq: the q writers of 2a, 1782 batches, 307152 machines ==============================
+
+2aq plantA1 (true machine: letter thread after step none T234 r1beak 195 out r1 | line place lone next cw origin 7): G wheel nan, null G max wheel nan, G nan, G raw nan, excess nan, above floor nan, candidate 0, rank 1, best letter thread whole step none T34 out r1 | line place lone next cw origin 0, read 0.000, margin share nan, same but unit 0, true rank 1, true gap nan, read back 0.475
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+       inf    -9.0  0.25    -527.5  verbose thread before step quarter T234 r1beak 195 out alt31 | line order lone reset ccw origin 14
+       inf   -10.9  0.27    -516.2  verbose thread before step quarter T234 r1beak 195 out alt31 | line order lone reset ccw origin 4
+       inf    -9.4  0.27    -520.9  verbose thread before step quarter T234 r1beak 195 out alt31 | line order lone reset ccw origin 5
+       inf    -7.1  0.26    -519.1  verbose thread before step quarter T234 r1beak 195 out alt31 | line order lone reset ccw origin 6
+       inf    -9.0  0.26    -523.0  verbose thread before step quarter T234 r1beak 195 out alt31 | line order lone reset ccw origin 7
+       inf   -12.6  0.26    -512.5  verbose thread before step quarter T234 r1beak 195 out alt31 | line order lone reset ccw origin 8
+       inf    -9.6  0.27    -528.0  verbose thread before step quarter T234 r1beak 195 out alt31 | line order lone reset ccw origin 9
+       inf    -5.4  0.25    -523.1  verbose thread before step quarter T234 r1beak 195 out alt31 | line order lone reset ccw origin 10
+       inf    -6.6  0.26    -516.3  verbose thread before step quarter T234 r1beak 195 out alt31 | line order lone reset ccw origin 11
+       inf   -20.2  0.26    -520.7  verbose thread before step quarter T234 r1beak 195 out alt31 | line order lone reset ccw origin 12
+       inf   166.6  0.99    4903.2  letter thread after step none T234 r1beak 195 out r1 | line place lone next cw origin 7  <- true
+
+2aq plantA2 (true machine: letter ruler before step one T4 out alt31 | block ring4 lone reset ccw): G wheel nan, null G max wheel nan, G nan, G raw nan, excess nan, above floor nan, candidate 0, rank 1, best letter thread whole step none T34 out r1 | line place lone next cw origin 0, read 0.114, margin share nan, same but unit 0, true rank 1, true gap nan, read back 0.375
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+       inf    16.3  0.11    -960.0  verbose thread whole step quarter T234 r1beak 195 out alt13 | line place lone next cw origin 0
+       inf    13.1  0.11    -963.2  verbose thread whole step quarter T234 r1beak 195 out alt13 | line place lone next cw origin 8
+       inf     9.1  0.11    -966.6  verbose thread whole step quarter T234 r1beak 195 out alt13 | line place lone next cw origin 7
+       inf    20.3  0.11    -965.7  verbose thread whole step quarter T234 r1beak 195 out alt13 | line place lone next cw origin 6
+       inf    21.4  0.11    -955.2  verbose thread whole step quarter T234 r1beak 195 out alt13 | line place lone next cw origin 5
+       inf    18.8  0.11    -957.6  verbose thread whole step quarter T234 r1beak 195 out alt13 | line place lone next cw origin 4
+       inf    13.5  0.12    -959.6  verbose thread whole step quarter T234 r1beak 195 out alt13 | line place lone next cw origin 3
+       inf    20.5  0.11    -963.5  verbose thread whole step quarter T234 r1beak 195 out alt13 | line place lone next cw origin 2
+       inf    18.4  0.12    -957.5  verbose thread whole step quarter T234 r1beak 195 out alt13 | line place lone next cw origin 1
+       inf    18.7  0.12    -952.6  verbose thread whole step quarter T234 r1beak 195 out alt13 | line place lone next cw origin 9
+       inf    -7.6  0.99    4081.6  letter ruler before step one T4 out alt31 | block ring4 lone reset ccw  <- true
+
+2aq plantA3 (true machine: verbose thread whole step letter (agent) T3 out alt13 | line order lone next cw origin 12): G wheel nan, null G max wheel nan, G nan, G raw nan, excess nan, above floor nan, candidate 0, rank 1, best letter thread whole step none T34 out r1 | line place lone next cw origin 0, read 0.129, margin share nan, same but unit 0, true rank 79969, true gap nan, read back 0.523
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+       inf   -18.2  0.37    -224.3  verbose thread before step one T234 r1beak 195 out r1 | line order lone reset ccw origin 7
+       inf   -10.8  0.37    -214.5  verbose thread before step one T234 r1beak 195 out r1 | line order lone reset ccw origin 15
+       inf    -7.8  0.37    -227.4  verbose thread before step one T234 r1beak 195 out r1 | line order lone reset ccw origin 14
+       inf    -7.1  0.37    -217.7  verbose thread before step one T234 r1beak 195 out r1 | line order lone reset ccw origin 13
+       inf   -16.3  0.37    -210.9  verbose thread before step one T234 r1beak 195 out r1 | line order lone reset ccw origin 12
+       inf   -16.7  0.37    -206.9  verbose thread before step one T234 r1beak 195 out r1 | line order lone reset ccw origin 11
+       inf   -14.9  0.37    -214.2  verbose thread before step one T234 r1beak 195 out r1 | line order lone reset ccw origin 10
+       inf   -10.4  0.37    -223.1  verbose thread before step one T234 r1beak 195 out r1 | line order lone reset ccw origin 9
+       inf   -14.7  0.37    -219.7  verbose thread before step one T234 r1beak 195 out r1 | line order lone reset ccw origin 8
+       inf   -17.5  0.37    -218.1  verbose thread before step one T234 r1beak 195 out r1 | line order lone reset ccw origin 16
+    2001.7    12.1  0.98    2690.9  verbose thread whole step letter (agent) T3 out alt13 | line order lone next cw origin 12  <- true
 2aq power: the 2299 of 5400 power plants of 2a whose machine writes q
 
 POWER 2a: 2299 power plants over 302 of 540 classes; threshold = T + 50 = 1671.4 bits (power = share of a class's plants whose machine's excess less its Timm floor clears it)
@@ -415,13 +460,16 @@ CONTROL TABLE (geo_readback2_floor): candidates as median [min max] over their t
   timm3 2b                         1                        478                    -47.160                    -97.160                     0.0000                      3.000                          -                          -                          -                          -                     0.5451                    -0.0987
   timm4 2b                         1                        437                       -134                       -184                     0.0000                      4.000                          -                          -                          -                          -                     0.4863                    -0.3056
   timm5 2b                         1                        412                      1.440                    -48.560                     0.0000                      1.000                          -                          -                          -                          -                     0.5294                     0.0035
+  plantA1                          1                          -                          -                          -                     0.0000                      1.000                      1.000                          -                     0.0000                     0.4748                     0.0000                          -
+  plantA2                          1                          -                          -                          -                     0.0000                      1.000                      1.000                          -                     0.0000                     0.3746                     0.1137                          -
+  plantA3                          1                          -                          -                          -                     0.0000                      1.000                      79969                          -                     0.0000                     0.5226                     0.1294                          -
 
 CHECKS (fixed in the registration)
-  plants above the dealt wheels excess > 0 over plantA1, plantA2, plantA3 (every): no rows  -> FAIL
-  best machine is the plant's batch but for the unit same but unit >= 1 over plantA1, plantA2, plantA3 (every): no rows  -> FAIL
-  plants read back read back >= 0.15 over plantA1, plantA2, plantA3 (every): no rows  -> FAIL
-  plants above their floor + 50 above floor > 0 over plantA1, plantA2, plantA3 (every): no rows  -> FAIL
+  plants above the dealt wheels excess > 0 over plantA1, plantA2, plantA3 (every): worst +nan of 3  -> FAIL
+  best machine is the plant's batch but for the unit same but unit >= 1 over plantA1, plantA2, plantA3 (every): worst +0 of 3  -> FAIL
+  plants read back read back >= 0.15 over plantA1, plantA2, plantA3 (every): worst +0.3746 of 3  -> pass
+  plants above their floor + 50 above floor > 0 over plantA1, plantA2, plantA3 (every): worst +nan of 3  -> FAIL
 
 VERDICT (rule: candidate >= 1 per unit)
-  VERDICT: control failed (checks failed: plants above the dealt wheels, best machine is the plant's batch but for the unit, plants read back, plants above their floor + 50; the units' words are not a verdict)
-  rule sha256 2ebf16ea280abffe4a6f669673f5c371c7e85108da798f8a89af311017a5ec60, registered 2026-10-27T05:43:28Z; 10 rows, 30 s
+  VERDICT: control failed (checks failed: plants above the dealt wheels, best machine is the plant's batch but for the unit, plants above their floor + 50; the units' words are not a verdict)
+  rule sha256 2ebf16ea280abffe4a6f669673f5c371c7e85108da798f8a89af311017a5ec60, registered 2026-10-27T09:06:37Z; 13 rows, 45 s
