@@ -110,6 +110,14 @@ RULE = control.Rule(
     prediction=__doc__.split("Prediction (written before the run) ")[1].split(
         "\nInputs"
     )[0],
+    changes=(
+        "27 Oct, after the first look (data/wheel_vm_power_rerank_run.txt, control failed): the trigram over the bigram\n"
+        "  Viterbi decode does not carry, nor does any score of one page's decoded stream that wheel_vm_power_rerank_probe.py\n"
+        "  tried (trigram, trigram gain over the bigram, both after a flat decode, a Latin lexicon): f66r carries 525-746\n"
+        "  plain letters, the perfect reading gives z 1.7-3.0 for the letter scores against the decode null, and the lexicon\n"
+        "  sees the ceiling (z 4.0-10.4) but puts the twins above the true program (Latin words the decoder makes wherever a\n"
+        "  program explains the pieces; A's twin 32 words, none in the plain). Do not run this on the 160 jobs as it is."
+    ),
 )
 
 
