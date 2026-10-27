@@ -1,0 +1,572 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+q_anchor_sieve writers: which machines can write a piece with q at all (step 1)
+
+qokar on ring 1: 222.30-231.45 deg (q 222.30-224.15 o 224.15-224.60 k 224.60-226.25 ar 226.25-231.45); the only q of rings 0-5
+row items (ring 2) whose middle stands on qokar: 52 (223.23), 53 (226.65), 54 (231.25)
+beaks: ring 4 307.12, ring 3 293.98, ring 1 309.15, 333.40, 196.32
+words of paragraphs with q: 5357 of 35057 (15.3%); first q at unit 0 / 1 / 2 / 3+: 5326 / 18 / 1 / 12
+per hand (q words / words): - 114/461 (24.7%), 1 1026/10573 (9.7%), 2 2132/10847 (19.7%), 3 1948/11765 (16.6%), 4 36/544 (6.6%), 5 101/867 (11.6%)
+
+Wave 1 (geo_readback): the piece is always ring 3's, the glyph in front ring 4's (o l d r k m f p t y e s)
+wave 1: 10368 of 10368 machines never write q (100.0%); 0 can (0.0%)
+
+Wave 2 (geo_readback2): output ring per letter (letter unit: its order in the word; verbose: the word's order in the line)
+wave 2, both spaces: 529920 of 837072 machines never write q (63.3%); 307152 can (36.7%)
+wave 2 space 2a: 427680 of 734832 machines never write q (58.2%); 307152 can (41.8%)
+wave 2 space 2b: 102240 of 102240 machines never write q (100.0%); 0 can (0.0%)
+  space | output | geometry | machines | of them can write q
+  2a | alt13 | T2 | 23328 | 0
+  2a | alt13 | T23 | 23328 | 0
+  2a | alt13 | T234 r1beak 195 | 23328 | 23328
+  2a | alt13 | T234 r1beak 308 | 23328 | 5184
+  2a | alt13 | T234 r1beak 332 | 23328 | 7776
+  2a | alt13 | T3 | 15552 | 15552
+  2a | alt13 | T34 | 34992 | 34992
+  2a | alt13 | T4 | 23328 | 23328
+  2a | alt31 | T2 | 23328 | 0
+  2a | alt31 | T23 | 23328 | 0
+  2a | alt31 | T234 r1beak 195 | 23328 | 23328
+  2a | alt31 | T234 r1beak 308 | 23328 | 5184
+  2a | alt31 | T234 r1beak 332 | 23328 | 7776
+  2a | alt31 | T3 | 15552 | 15552
+  2a | alt31 | T34 | 34992 | 34992
+  2a | alt31 | T4 | 23328 | 23328
+  2a | r1 | T2 | 23328 | 0
+  2a | r1 | T234 r1beak 195 | 23328 | 23328
+  2a | r1 | T234 r1beak 308 | 23328 | 5184
+  2a | r1 | T234 r1beak 332 | 23328 | 7776
+  2a | r1 | T3 | 15552 | 15552
+  2a | r1 | T34 | 34992 | 34992
+  2a | r3 | T2 | 23328 | 0
+  2a | r3 | T23 | 34992 | 0
+  2a | r3 | T234 r1beak 195 | 23328 | 0
+  2a | r3 | T234 r1beak 308 | 23328 | 0
+  2a | r3 | T234 r1beak 332 | 23328 | 0
+  2a | r3 | T3 | 23328 | 0
+  2a | r3 | T34 | 34992 | 0
+  2a | r3 | T4 | 23328 | 0
+  2b | r3 | T2 | 40896 | 0
+  2b | r3 | T34 | 61344 | 0
+  classes writing q (space | output | geometry | shape | piece):
+  space | output | geometry | shape | piece | machines | q cells of 1156 | writes q
+  2a | alt13 | T234 r1beak 195 | beak | after | 2592 | 17 | yes
+  2a | alt13 | T234 r1beak 195 | beak | before | 2592 | 34 | yes
+  2a | alt13 | T234 r1beak 195 | beak | whole | 2592 | 34 | yes
+  2a | alt13 | T234 r1beak 195 | ruler | after | 2592 | 78 | yes
+  2a | alt13 | T234 r1beak 195 | ruler | before | 2592 | 149 | yes
+  2a | alt13 | T234 r1beak 195 | ruler | whole | 2592 | 149 | yes
+  2a | alt13 | T234 r1beak 195 | thread | after | 2592 | 78 | yes
+  2a | alt13 | T234 r1beak 195 | thread | before | 2592 | 149 | yes
+  2a | alt13 | T234 r1beak 195 | thread | whole | 2592 | 149 | yes
+  2a | alt13 | T234 r1beak 308 | beak | before | 2592 | 17 | yes
+  2a | alt13 | T234 r1beak 308 | beak | whole | 2592 | 17 | yes
+  2a | alt13 | T234 r1beak 332 | beak | after | 2592 | 17 | yes
+  2a | alt13 | T234 r1beak 332 | beak | before | 2592 | 34 | yes
+  2a | alt13 | T234 r1beak 332 | beak | whole | 2592 | 34 | yes
+  2a | alt13 | T3 | ruler | after | 2592 | 17 | yes
+  2a | alt13 | T3 | ruler | before | 2592 | 51 | yes
+  2a | alt13 | T3 | ruler | whole | 2592 | 51 | yes
+  2a | alt13 | T3 | thread | after | 2592 | 17 | yes
+  2a | alt13 | T3 | thread | before | 2592 | 51 | yes
+  2a | alt13 | T3 | thread | whole | 2592 | 51 | yes
+  2a | alt13 | T34 | beak | after | 3888 | 17 | yes
+  2a | alt13 | T34 | beak | before | 3888 | 51 | yes
+  2a | alt13 | T34 | beak | whole | 3888 | 51 | yes
+  2a | alt13 | T34 | ruler | after | 3888 | 17 | yes
+  2a | alt13 | T34 | ruler | before | 3888 | 51 | yes
+  2a | alt13 | T34 | ruler | whole | 3888 | 51 | yes
+  2a | alt13 | T34 | thread | after | 3888 | 17 | yes
+  2a | alt13 | T34 | thread | before | 3888 | 51 | yes
+  2a | alt13 | T34 | thread | whole | 3888 | 51 | yes
+  2a | alt13 | T4 | ruler | after | 3888 | 17 | yes
+  2a | alt13 | T4 | ruler | before | 3888 | 51 | yes
+  2a | alt13 | T4 | ruler | whole | 3888 | 51 | yes
+  2a | alt13 | T4 | thread | after | 3888 | 17 | yes
+  2a | alt13 | T4 | thread | before | 3888 | 51 | yes
+  2a | alt13 | T4 | thread | whole | 3888 | 51 | yes
+  2a | alt31 | T234 r1beak 195 | beak | after | 2592 | 17 | yes
+  2a | alt31 | T234 r1beak 195 | beak | before | 2592 | 34 | yes
+  2a | alt31 | T234 r1beak 195 | beak | whole | 2592 | 34 | yes
+  2a | alt31 | T234 r1beak 195 | ruler | after | 2592 | 78 | yes
+  2a | alt31 | T234 r1beak 195 | ruler | before | 2592 | 149 | yes
+  2a | alt31 | T234 r1beak 195 | ruler | whole | 2592 | 149 | yes
+  2a | alt31 | T234 r1beak 195 | thread | after | 2592 | 78 | yes
+  2a | alt31 | T234 r1beak 195 | thread | before | 2592 | 149 | yes
+  2a | alt31 | T234 r1beak 195 | thread | whole | 2592 | 149 | yes
+  2a | alt31 | T234 r1beak 308 | beak | before | 2592 | 17 | yes
+  2a | alt31 | T234 r1beak 308 | beak | whole | 2592 | 17 | yes
+  2a | alt31 | T234 r1beak 332 | beak | after | 2592 | 17 | yes
+  2a | alt31 | T234 r1beak 332 | beak | before | 2592 | 34 | yes
+  2a | alt31 | T234 r1beak 332 | beak | whole | 2592 | 34 | yes
+  2a | alt31 | T3 | ruler | after | 2592 | 17 | yes
+  2a | alt31 | T3 | ruler | before | 2592 | 51 | yes
+  2a | alt31 | T3 | ruler | whole | 2592 | 51 | yes
+  2a | alt31 | T3 | thread | after | 2592 | 17 | yes
+  2a | alt31 | T3 | thread | before | 2592 | 51 | yes
+  2a | alt31 | T3 | thread | whole | 2592 | 51 | yes
+  2a | alt31 | T34 | beak | after | 3888 | 17 | yes
+  2a | alt31 | T34 | beak | before | 3888 | 51 | yes
+  2a | alt31 | T34 | beak | whole | 3888 | 51 | yes
+  2a | alt31 | T34 | ruler | after | 3888 | 17 | yes
+  2a | alt31 | T34 | ruler | before | 3888 | 51 | yes
+  2a | alt31 | T34 | ruler | whole | 3888 | 51 | yes
+  2a | alt31 | T34 | thread | after | 3888 | 17 | yes
+  2a | alt31 | T34 | thread | before | 3888 | 51 | yes
+  2a | alt31 | T34 | thread | whole | 3888 | 51 | yes
+  2a | alt31 | T4 | ruler | after | 3888 | 17 | yes
+  2a | alt31 | T4 | ruler | before | 3888 | 51 | yes
+  2a | alt31 | T4 | ruler | whole | 3888 | 51 | yes
+  2a | alt31 | T4 | thread | after | 3888 | 17 | yes
+  2a | alt31 | T4 | thread | before | 3888 | 51 | yes
+  2a | alt31 | T4 | thread | whole | 3888 | 51 | yes
+  2a | r1 | T234 r1beak 195 | beak | after | 2592 | 17 | yes
+  2a | r1 | T234 r1beak 195 | beak | before | 2592 | 34 | yes
+  2a | r1 | T234 r1beak 195 | beak | whole | 2592 | 34 | yes
+  2a | r1 | T234 r1beak 195 | ruler | after | 2592 | 78 | yes
+  2a | r1 | T234 r1beak 195 | ruler | before | 2592 | 149 | yes
+  2a | r1 | T234 r1beak 195 | ruler | whole | 2592 | 149 | yes
+  2a | r1 | T234 r1beak 195 | thread | after | 2592 | 78 | yes
+  2a | r1 | T234 r1beak 195 | thread | before | 2592 | 149 | yes
+  2a | r1 | T234 r1beak 195 | thread | whole | 2592 | 149 | yes
+  2a | r1 | T234 r1beak 308 | beak | before | 2592 | 17 | yes
+  2a | r1 | T234 r1beak 308 | beak | whole | 2592 | 17 | yes
+  2a | r1 | T234 r1beak 332 | beak | after | 2592 | 17 | yes
+  2a | r1 | T234 r1beak 332 | beak | before | 2592 | 34 | yes
+  2a | r1 | T234 r1beak 332 | beak | whole | 2592 | 34 | yes
+  2a | r1 | T3 | ruler | after | 2592 | 17 | yes
+  2a | r1 | T3 | ruler | before | 2592 | 51 | yes
+  2a | r1 | T3 | ruler | whole | 2592 | 51 | yes
+  2a | r1 | T3 | thread | after | 2592 | 17 | yes
+  2a | r1 | T3 | thread | before | 2592 | 51 | yes
+  2a | r1 | T3 | thread | whole | 2592 | 51 | yes
+  2a | r1 | T34 | beak | after | 3888 | 17 | yes
+  2a | r1 | T34 | beak | before | 3888 | 51 | yes
+  2a | r1 | T34 | beak | whole | 3888 | 51 | yes
+  2a | r1 | T34 | ruler | after | 3888 | 17 | yes
+  2a | r1 | T34 | ruler | before | 3888 | 51 | yes
+  2a | r1 | T34 | ruler | whole | 3888 | 51 | yes
+  2a | r1 | T34 | thread | after | 3888 | 17 | yes
+  2a | r1 | T34 | thread | before | 3888 | 51 | yes
+  2a | r1 | T34 | thread | whole | 3888 | 51 | yes
+
+Human space (wheel_vm.HUMAN_AXES, live combinations; route = output and whether `i ring` moves R)
+human: 134028 of 214812 machines never write q (62.4%); 80784 can (37.6%)
+  route | discs | programs | of them can write q
+  graph | 12|34 | 13770 | 0
+  graph | 1|2|34 | 13770 | 0
+  graph | 1|2|3|4 | 13770 | 0
+  graph + i ring | 12|34 | 2754 | 2448
+  graph + i ring | 1|2|34 | 2754 | 2448
+  graph + i ring | 1|2|3|4 | 2754 | 2448
+  ring1 | 12|34 | 27540 | 24480
+  ring1 | 1|2|34 | 27540 | 24480
+  ring1 + i ring | 12|34 | 5508 | 4896
+  ring1 + i ring | 1|2|34 | 5508 | 4896
+  ring3 | 12|34 | 27540 | 0
+  ring3 | 1|2|34 | 27540 | 0
+  ring3 | 1|2|3|4 | 27540 | 0
+  ring3 + i ring | 12|34 | 5508 | 4896
+  ring3 + i ring | 1|2|34 | 5508 | 4896
+  ring3 + i ring | 1|2|3|4 | 5508 | 4896
+  classes writing q (route | discs | shape | piece | counter):
+  route | discs | shape | piece | counter | machines | q cells of 1156 | writes q
+  graph + i ring | 12|34 | beak | before | glyph | 102 | 18 | yes
+  graph + i ring | 12|34 | beak | before | opposite | 102 | 18 | yes
+  graph + i ring | 12|34 | beak | before | same | 102 | 18 | yes
+  graph + i ring | 12|34 | beak | whole | glyph | 102 | 18 | yes
+  graph + i ring | 12|34 | beak | whole | opposite | 102 | 18 | yes
+  graph + i ring | 12|34 | beak | whole | same | 102 | 18 | yes
+  graph + i ring | 12|34 | ruler | after | glyph | 102 | 18 | yes
+  graph + i ring | 12|34 | ruler | after | opposite | 102 | 18 | yes
+  graph + i ring | 12|34 | ruler | after | same | 102 | 18 | yes
+  graph + i ring | 12|34 | ruler | before | glyph | 102 | 54 | yes
+  graph + i ring | 12|34 | ruler | before | opposite | 102 | 54 | yes
+  graph + i ring | 12|34 | ruler | before | same | 102 | 54 | yes
+  graph + i ring | 12|34 | ruler | whole | glyph | 102 | 54 | yes
+  graph + i ring | 12|34 | ruler | whole | opposite | 102 | 54 | yes
+  graph + i ring | 12|34 | ruler | whole | same | 102 | 54 | yes
+  graph + i ring | 12|34 | thread | after | glyph | 102 | 18 | yes
+  graph + i ring | 12|34 | thread | after | opposite | 102 | 18 | yes
+  graph + i ring | 12|34 | thread | after | same | 102 | 18 | yes
+  graph + i ring | 12|34 | thread | before | glyph | 102 | 54 | yes
+  graph + i ring | 12|34 | thread | before | opposite | 102 | 54 | yes
+  graph + i ring | 12|34 | thread | before | same | 102 | 54 | yes
+  graph + i ring | 12|34 | thread | whole | glyph | 102 | 54 | yes
+  graph + i ring | 12|34 | thread | whole | opposite | 102 | 54 | yes
+  graph + i ring | 12|34 | thread | whole | same | 102 | 54 | yes
+  graph + i ring | 1|2|34 | beak | before | glyph | 102 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | beak | before | opposite | 102 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | beak | before | same | 102 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | beak | whole | glyph | 102 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | beak | whole | opposite | 102 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | beak | whole | same | 102 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | ruler | after | glyph | 102 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | ruler | after | opposite | 102 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | ruler | after | same | 102 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | ruler | before | glyph | 102 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | ruler | before | opposite | 102 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | ruler | before | same | 102 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | ruler | whole | glyph | 102 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | ruler | whole | opposite | 102 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | ruler | whole | same | 102 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | thread | after | glyph | 102 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | thread | after | opposite | 102 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | thread | after | same | 102 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | thread | before | glyph | 102 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | thread | before | opposite | 102 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | thread | before | same | 102 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | thread | whole | glyph | 102 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | thread | whole | opposite | 102 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|34 | thread | whole | same | 102 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  graph + i ring | 1|2|3|4 | beak | before | glyph | 102 | 18 | yes
+  graph + i ring | 1|2|3|4 | beak | before | opposite | 102 | 18 | yes
+  graph + i ring | 1|2|3|4 | beak | before | same | 102 | 18 | yes
+  graph + i ring | 1|2|3|4 | beak | whole | glyph | 102 | 18 | yes
+  graph + i ring | 1|2|3|4 | beak | whole | opposite | 102 | 18 | yes
+  graph + i ring | 1|2|3|4 | beak | whole | same | 102 | 18 | yes
+  graph + i ring | 1|2|3|4 | ruler | after | glyph | 102 | 18 | yes
+  graph + i ring | 1|2|3|4 | ruler | after | opposite | 102 | 18 | yes
+  graph + i ring | 1|2|3|4 | ruler | after | same | 102 | 18 | yes
+  graph + i ring | 1|2|3|4 | ruler | before | glyph | 102 | 54 | yes
+  graph + i ring | 1|2|3|4 | ruler | before | opposite | 102 | 54 | yes
+  graph + i ring | 1|2|3|4 | ruler | before | same | 102 | 54 | yes
+  graph + i ring | 1|2|3|4 | ruler | whole | glyph | 102 | 54 | yes
+  graph + i ring | 1|2|3|4 | ruler | whole | opposite | 102 | 54 | yes
+  graph + i ring | 1|2|3|4 | ruler | whole | same | 102 | 54 | yes
+  graph + i ring | 1|2|3|4 | thread | after | glyph | 102 | 18 | yes
+  graph + i ring | 1|2|3|4 | thread | after | opposite | 102 | 18 | yes
+  graph + i ring | 1|2|3|4 | thread | after | same | 102 | 18 | yes
+  graph + i ring | 1|2|3|4 | thread | before | glyph | 102 | 54 | yes
+  graph + i ring | 1|2|3|4 | thread | before | opposite | 102 | 54 | yes
+  graph + i ring | 1|2|3|4 | thread | before | same | 102 | 54 | yes
+  graph + i ring | 1|2|3|4 | thread | whole | glyph | 102 | 54 | yes
+  graph + i ring | 1|2|3|4 | thread | whole | opposite | 102 | 54 | yes
+  graph + i ring | 1|2|3|4 | thread | whole | same | 102 | 54 | yes
+  ring1 | 12|34 | beak | before | glyph | 1020 | 18 | yes
+  ring1 | 12|34 | beak | before | opposite | 1020 | 18 | yes
+  ring1 | 12|34 | beak | before | same | 1020 | 18 | yes
+  ring1 | 12|34 | beak | whole | glyph | 1020 | 18 | yes
+  ring1 | 12|34 | beak | whole | opposite | 1020 | 18 | yes
+  ring1 | 12|34 | beak | whole | same | 1020 | 18 | yes
+  ring1 | 12|34 | ruler | after | glyph | 1020 | 18 | yes
+  ring1 | 12|34 | ruler | after | opposite | 1020 | 18 | yes
+  ring1 | 12|34 | ruler | after | same | 1020 | 18 | yes
+  ring1 | 12|34 | ruler | before | glyph | 1020 | 54 | yes
+  ring1 | 12|34 | ruler | before | opposite | 1020 | 54 | yes
+  ring1 | 12|34 | ruler | before | same | 1020 | 54 | yes
+  ring1 | 12|34 | ruler | whole | glyph | 1020 | 54 | yes
+  ring1 | 12|34 | ruler | whole | opposite | 1020 | 54 | yes
+  ring1 | 12|34 | ruler | whole | same | 1020 | 54 | yes
+  ring1 | 12|34 | thread | after | glyph | 1020 | 18 | yes
+  ring1 | 12|34 | thread | after | opposite | 1020 | 18 | yes
+  ring1 | 12|34 | thread | after | same | 1020 | 18 | yes
+  ring1 | 12|34 | thread | before | glyph | 1020 | 54 | yes
+  ring1 | 12|34 | thread | before | opposite | 1020 | 54 | yes
+  ring1 | 12|34 | thread | before | same | 1020 | 54 | yes
+  ring1 | 12|34 | thread | whole | glyph | 1020 | 54 | yes
+  ring1 | 12|34 | thread | whole | opposite | 1020 | 54 | yes
+  ring1 | 12|34 | thread | whole | same | 1020 | 54 | yes
+  ring1 | 1|2|34 | beak | before | glyph | 1020 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | beak | before | opposite | 1020 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | beak | before | same | 1020 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | beak | whole | glyph | 1020 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | beak | whole | opposite | 1020 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | beak | whole | same | 1020 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | ruler | after | glyph | 1020 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | ruler | after | opposite | 1020 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | ruler | after | same | 1020 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | ruler | before | glyph | 1020 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | ruler | before | opposite | 1020 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | ruler | before | same | 1020 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | ruler | whole | glyph | 1020 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | ruler | whole | opposite | 1020 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | ruler | whole | same | 1020 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | thread | after | glyph | 1020 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | thread | after | opposite | 1020 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | thread | after | same | 1020 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | thread | before | glyph | 1020 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | thread | before | opposite | 1020 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | thread | before | same | 1020 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | thread | whole | glyph | 1020 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | thread | whole | opposite | 1020 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 | 1|2|34 | thread | whole | same | 1020 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 12|34 | beak | before | glyph | 204 | 18 | yes
+  ring1 + i ring | 12|34 | beak | before | opposite | 204 | 18 | yes
+  ring1 + i ring | 12|34 | beak | before | same | 204 | 18 | yes
+  ring1 + i ring | 12|34 | beak | whole | glyph | 204 | 18 | yes
+  ring1 + i ring | 12|34 | beak | whole | opposite | 204 | 18 | yes
+  ring1 + i ring | 12|34 | beak | whole | same | 204 | 18 | yes
+  ring1 + i ring | 12|34 | ruler | after | glyph | 204 | 18 | yes
+  ring1 + i ring | 12|34 | ruler | after | opposite | 204 | 18 | yes
+  ring1 + i ring | 12|34 | ruler | after | same | 204 | 18 | yes
+  ring1 + i ring | 12|34 | ruler | before | glyph | 204 | 54 | yes
+  ring1 + i ring | 12|34 | ruler | before | opposite | 204 | 54 | yes
+  ring1 + i ring | 12|34 | ruler | before | same | 204 | 54 | yes
+  ring1 + i ring | 12|34 | ruler | whole | glyph | 204 | 54 | yes
+  ring1 + i ring | 12|34 | ruler | whole | opposite | 204 | 54 | yes
+  ring1 + i ring | 12|34 | ruler | whole | same | 204 | 54 | yes
+  ring1 + i ring | 12|34 | thread | after | glyph | 204 | 18 | yes
+  ring1 + i ring | 12|34 | thread | after | opposite | 204 | 18 | yes
+  ring1 + i ring | 12|34 | thread | after | same | 204 | 18 | yes
+  ring1 + i ring | 12|34 | thread | before | glyph | 204 | 54 | yes
+  ring1 + i ring | 12|34 | thread | before | opposite | 204 | 54 | yes
+  ring1 + i ring | 12|34 | thread | before | same | 204 | 54 | yes
+  ring1 + i ring | 12|34 | thread | whole | glyph | 204 | 54 | yes
+  ring1 + i ring | 12|34 | thread | whole | opposite | 204 | 54 | yes
+  ring1 + i ring | 12|34 | thread | whole | same | 204 | 54 | yes
+  ring1 + i ring | 1|2|34 | beak | before | glyph | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | beak | before | opposite | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | beak | before | same | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | beak | whole | glyph | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | beak | whole | opposite | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | beak | whole | same | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | ruler | after | glyph | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | ruler | after | opposite | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | ruler | after | same | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | ruler | before | glyph | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | ruler | before | opposite | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | ruler | before | same | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | ruler | whole | glyph | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | ruler | whole | opposite | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | ruler | whole | same | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | thread | after | glyph | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | thread | after | opposite | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | thread | after | same | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | thread | before | glyph | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | thread | before | opposite | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | thread | before | same | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | thread | whole | glyph | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | thread | whole | opposite | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring1 + i ring | 1|2|34 | thread | whole | same | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 12|34 | beak | before | glyph | 204 | 18 | yes
+  ring3 + i ring | 12|34 | beak | before | opposite | 204 | 18 | yes
+  ring3 + i ring | 12|34 | beak | before | same | 204 | 18 | yes
+  ring3 + i ring | 12|34 | beak | whole | glyph | 204 | 18 | yes
+  ring3 + i ring | 12|34 | beak | whole | opposite | 204 | 18 | yes
+  ring3 + i ring | 12|34 | beak | whole | same | 204 | 18 | yes
+  ring3 + i ring | 12|34 | ruler | after | glyph | 204 | 18 | yes
+  ring3 + i ring | 12|34 | ruler | after | opposite | 204 | 18 | yes
+  ring3 + i ring | 12|34 | ruler | after | same | 204 | 18 | yes
+  ring3 + i ring | 12|34 | ruler | before | glyph | 204 | 54 | yes
+  ring3 + i ring | 12|34 | ruler | before | opposite | 204 | 54 | yes
+  ring3 + i ring | 12|34 | ruler | before | same | 204 | 54 | yes
+  ring3 + i ring | 12|34 | ruler | whole | glyph | 204 | 54 | yes
+  ring3 + i ring | 12|34 | ruler | whole | opposite | 204 | 54 | yes
+  ring3 + i ring | 12|34 | ruler | whole | same | 204 | 54 | yes
+  ring3 + i ring | 12|34 | thread | after | glyph | 204 | 18 | yes
+  ring3 + i ring | 12|34 | thread | after | opposite | 204 | 18 | yes
+  ring3 + i ring | 12|34 | thread | after | same | 204 | 18 | yes
+  ring3 + i ring | 12|34 | thread | before | glyph | 204 | 54 | yes
+  ring3 + i ring | 12|34 | thread | before | opposite | 204 | 54 | yes
+  ring3 + i ring | 12|34 | thread | before | same | 204 | 54 | yes
+  ring3 + i ring | 12|34 | thread | whole | glyph | 204 | 54 | yes
+  ring3 + i ring | 12|34 | thread | whole | opposite | 204 | 54 | yes
+  ring3 + i ring | 12|34 | thread | whole | same | 204 | 54 | yes
+  ring3 + i ring | 1|2|34 | beak | before | glyph | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | beak | before | opposite | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | beak | before | same | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | beak | whole | glyph | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | beak | whole | opposite | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | beak | whole | same | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | ruler | after | glyph | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | ruler | after | opposite | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | ruler | after | same | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | ruler | before | glyph | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | ruler | before | opposite | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | ruler | before | same | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | ruler | whole | glyph | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | ruler | whole | opposite | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | ruler | whole | same | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | thread | after | glyph | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | thread | after | opposite | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | thread | after | same | 204 | 18 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | thread | before | glyph | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | thread | before | opposite | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | thread | before | same | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | thread | whole | glyph | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | thread | whole | opposite | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|34 | thread | whole | same | 204 | 54 | yes  (as coded; ring 1 turning with rings 3-4 against the row (wave 2 T2) writes no q)
+  ring3 + i ring | 1|2|3|4 | beak | before | glyph | 204 | 18 | yes
+  ring3 + i ring | 1|2|3|4 | beak | before | opposite | 204 | 18 | yes
+  ring3 + i ring | 1|2|3|4 | beak | before | same | 204 | 18 | yes
+  ring3 + i ring | 1|2|3|4 | beak | whole | glyph | 204 | 18 | yes
+  ring3 + i ring | 1|2|3|4 | beak | whole | opposite | 204 | 18 | yes
+  ring3 + i ring | 1|2|3|4 | beak | whole | same | 204 | 18 | yes
+  ring3 + i ring | 1|2|3|4 | ruler | after | glyph | 204 | 18 | yes
+  ring3 + i ring | 1|2|3|4 | ruler | after | opposite | 204 | 18 | yes
+  ring3 + i ring | 1|2|3|4 | ruler | after | same | 204 | 18 | yes
+  ring3 + i ring | 1|2|3|4 | ruler | before | glyph | 204 | 54 | yes
+  ring3 + i ring | 1|2|3|4 | ruler | before | opposite | 204 | 54 | yes
+  ring3 + i ring | 1|2|3|4 | ruler | before | same | 204 | 54 | yes
+  ring3 + i ring | 1|2|3|4 | ruler | whole | glyph | 204 | 54 | yes
+  ring3 + i ring | 1|2|3|4 | ruler | whole | opposite | 204 | 54 | yes
+  ring3 + i ring | 1|2|3|4 | ruler | whole | same | 204 | 54 | yes
+  ring3 + i ring | 1|2|3|4 | thread | after | glyph | 204 | 18 | yes
+  ring3 + i ring | 1|2|3|4 | thread | after | opposite | 204 | 18 | yes
+  ring3 + i ring | 1|2|3|4 | thread | after | same | 204 | 18 | yes
+  ring3 + i ring | 1|2|3|4 | thread | before | glyph | 204 | 54 | yes
+  ring3 + i ring | 1|2|3|4 | thread | before | opposite | 204 | 54 | yes
+  ring3 + i ring | 1|2|3|4 | thread | before | same | 204 | 54 | yes
+  ring3 + i ring | 1|2|3|4 | thread | whole | glyph | 204 | 54 | yes
+  ring3 + i ring | 1|2|3|4 | thread | whole | opposite | 204 | 54 | yes
+  ring3 + i ring | 1|2|3|4 | thread | whole | same | 204 | 54 | yes
+human with ring 1 under 1|2|34 turning with rings 3-4 (wave 2's T2 geometry): 170748 of 214812 machines never write q (79.5%); 44064 can (20.5%)
+
+Known answer (the writers on held-out Latin, f66r's word lengths, random members / beaks per line / markers):
+  sample | machines run | machines that wrote q | q words | words
+  human never | 160 | 0 | 0 | 137760
+  human q | 160 | 144 | 4672 | 137760
+  wave 2 2a never | 40 | 0 | 0 | 11480
+  wave 2 2a q | 40 | 38 | 743 | 11480
+  wave 2 2b never | 40 | 0 | 0 | 11480
+check: every machine the table says never writes q wrote none: pass
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+q_anchor_sieve kinematic: q words as anchors of the pointer, machines whose pointer per word is free of the plain text (step 2)
+kinematic classes: wave 2 1089 batches -> 525 distinct, human 8640 programs -> 100 distinct
+coverage of the q writers (machines / programs): human kinematic 8640, human plain-text-dependent step 6048, human: quarters per letter 14688, human: the marker moves P or R (read from the cipher word's end) 51408, wave 2 kinematic 187704, wave 2 plain-text-dependent step 119448
+
+Prediction (before the manuscript): plants written by wheel_vm's forward with the human program 'letter thread before
+  12|34 counter same', step +1 word (plant1) or +17 word (plant17), on hand 2's first 400 lines, B drawn per line, 4 %
+  local slips, no foreign units. Each true class keeps its B on >= 95 % of the q lines whose q it wrote at L1 and dies on
+  <= 5 % of all q lines (box.control's slips add a seam start or a book unit, q among them: those lines apart).
+  plant17: the null (words shuffled inside the line) kills the true class on more lines, z >= 3 (the quarter per word
+  lets q words stand only every fourth word). plant1: no such power expected (the 17-place window is wider than a line):
+  printed, not a check. Classes with step none: null = real by construction. plant17F (F 0.1 foreign book units, q among
+  them, which P-C forbids): a stress line, not a check. plantW2: geo_readback2.write, 'letter thread before step cipherlast (agent) T34 out r1', the
+  pointer driven by the cipher word's last unit; its true class keeps its line start on >= 95 % of q lines at L1.
+
+plant1 L0: q lines 128; true class dead 0 (null 0.0 [0 0], z 0.0); true B kept 121/121 (+ 4/7 on lines with a q a slip made); classes surviving strictly 225 / within 5% 225 of 625; true class rank by dead lines 1
+plant1 L1: q lines 128; true class dead 0 (null 0.0 [0 0], z 0.0); true B kept 121/121 (+ 1/7 on lines with a q a slip made); classes surviving strictly 31 / within 5% 38 of 625; true class rank by dead lines 1
+plant17 L0: q lines 210; true class dead 1 (null 16.6 [11 22], z 5.1); true B kept 203/203 (+ 0/7 on lines with a q a slip made); classes surviving strictly 225 / within 5% 279 of 625; true class rank by dead lines 226
+plant17 L1: q lines 210; true class dead 3 (null 27.7 [19 35], z 6.1); true B kept 203/203 (+ 0/7 on lines with a q a slip made); classes surviving strictly 35 / within 5% 55 of 625; true class rank by dead lines 45
+plant17F L0: q lines 225; true class dead 16 (null 31.6 [24 40], z 3.5); true B kept 146/146 (+ 14/79 on lines with a q a slip made); classes surviving strictly 225 / within 5% 225 of 625; true class rank by dead lines 226
+plant17F L1: q lines 225; true class dead 32 (null 56.8 [49 63], z 5.8); true B kept 142/146 (+ 13/79 on lines with a q a slip made); classes surviving strictly 32 / within 5% 41 of 625; true class rank by dead lines 48
+plantW2 L0: q lines 142; true class dead 5 (null 24.3 [16 29], z 5.3); true B kept 122/122 (+ 2/20 on lines with a q a slip made); classes surviving strictly 225 / within 5% 274 of 625; true class rank by dead lines 226
+plantW2 L1: q lines 142; true class dead 5 (null 28.5 [21 35], z 6.2); true B kept 122/122 (+ 2/20 on lines with a q a slip made); classes surviving strictly 35 / within 5% 48 of 625; true class rank by dead lines 36
+check (plant1, plant17, plantW2 at L1): pass
+
+Manuscript (box.sources; his readings where he read the page, ZL elsewhere; every reading of a word):
+  per text and level: q lines; classes surviving every q line strictly / within 5 %; machines (programs) so; among the
+  strict survivors the line starts kept per q line (of 68) and the bits per q line (log2 68 / kept); the largest z
+  over classes, z = (null dead - real dead) / null sd, null = the words of every line shuffled, NULL_DRAWS draws
+  f49v L0: q lines 10; classes 357 / 357 of 625; machines 107424 / 107424 of 196344; survivors keep 25.1 of 68, 1.69 bits per q line; largest z 2.7
+  f49v L1: q lines 10; classes 70 / 70 of 625; machines 23832 / 23832 of 196344; survivors keep 19.7 of 68, 1.98 bits per q line; largest z 2.7
+  f58r L0: q lines 19; classes 225 / 225 of 625; machines 62424 / 62424 of 196344; survivors keep 29.5 of 68, 1.49 bits per q line; largest z 1.7
+  f58r L1: q lines 19; classes 51 / 51 of 625; machines 15048 / 15048 of 196344; survivors keep 22.0 of 68, 1.82 bits per q line; largest z 2.7
+  f66r L0: q lines 21; classes 225 / 225 of 625; machines 62424 / 62424 of 196344; survivors keep 29.1 of 68, 1.52 bits per q line; largest z 1.9
+  f66r L1: q lines 21; classes 50 / 50 of 625; machines 14760 / 14760 of 196344; survivors keep 22.0 of 68, 1.88 bits per q line; largest z 2.2
+  f85r1 L0: q lines 25; classes 225 / 227 of 625; machines 62424 / 62712 of 196344; survivors keep 29.3 of 68, 1.51 bits per q line; largest z 2.6
+  f85r1 L1: q lines 25; classes 43 / 50 of 625; machines 13752 / 14760 of 196344; survivors keep 19.2 of 68, 2.01 bits per q line; largest z 3.6
+  f85r2 L0: q lines 11; classes 239 / 239 of 625; machines 66384 / 66384 of 196344; survivors keep 28.4 of 68, 1.56 bits per q line; largest z 1.9
+  f85r2 L1: q lines 11; classes 50 / 50 of 625; machines 14832 / 14832 of 196344; survivors keep 18.0 of 68, 2.08 bits per q line; largest z 1.3
+  hand - L0: q lines 40; classes 225 / 225 of 625; machines 62424 / 62424 of 196344; survivors keep 28.3 of 68, 1.59 bits per q line; largest z 3.2
+  hand - L1: q lines 40; classes 35 / 48 of 625; machines 11448 / 14184 of 196344; survivors keep 16.0 of 68, 2.20 bits per q line; largest z 3.8
+  hand 1 L0: q lines 691; classes 225 / 232 of 625; machines 62424 / 64728 of 196344; survivors keep 29.5 of 68, 1.50 bits per q line; largest z 3.9
+  hand 1 L1: q lines 691; classes 35 / 52 of 625; machines 11304 / 15552 of 196344; survivors keep 19.5 of 68, 1.94 bits per q line; largest z 3.7
+  hand 2 L0: q lines 960; classes 225 / 225 of 625; machines 62424 / 62424 of 196344; survivors keep 28.9 of 68, 1.54 bits per q line; largest z 3.4
+  hand 2 L1: q lines 960; classes 34 / 50 of 625; machines 11016 / 14760 of 196344; survivors keep 19.4 of 68, 1.96 bits per q line; largest z 2.4
+  hand 3 L0: q lines 923; classes 225 / 225 of 625; machines 62424 / 62424 of 196344; survivors keep 29.0 of 68, 1.54 bits per q line; largest z 8.0
+  hand 3 L1: q lines 923; classes 34 / 50 of 625; machines 11016 / 14760 of 196344; survivors keep 19.5 of 68, 1.96 bits per q line; largest z 6.0
+  hand 4 L0: q lines 26; classes 225 / 225 of 625; machines 62424 / 62424 of 196344; survivors keep 29.6 of 68, 1.49 bits per q line; largest z 1.3
+  hand 4 L1: q lines 26; classes 44 / 44 of 625; machines 14040 / 14040 of 196344; survivors keep 22.7 of 68, 1.84 bits per q line; largest z 1.9
+  hand 5 L0: q lines 55; classes 225 / 225 of 625; machines 62424 / 62424 of 196344; survivors keep 29.2 of 68, 1.51 bits per q line; largest z 1.9
+  hand 5 L1: q lines 55; classes 43 / 43 of 625; machines 13752 / 13752 of 196344; survivors keep 22.6 of 68, 1.85 bits per q line; largest z 2.8
+
+Where the q words stand in their line (data for the z column: a null that shuffles words also moves q words off
+the positions the manuscript prefers, so z > 0 for a step that sees order does not by itself say the step is right):
+  hand 1: first 13.9% of words have q, inside 9.8% of words have q, last 5.0% of words have q (all 9.7%)
+  hand 2: first 19.1% of words have q, inside 20.9% of words have q, last 11.7% of words have q (all 19.7%)
+  hand 3: first 6.7% of words have q, inside 18.6% of words have q, last 10.0% of words have q (all 16.6%)
+
+hand 2 at L1, the strict survivors (dead q lines real | null mean | z), then the 10 largest z:
+  survives | wave 2 | letter thread before step none T34 out r1 (+4 alike) | machines 936 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | letter thread before step cipherclass T34 out r1 (+4 alike) | machines 936 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | letter thread before step none T34 out alt13 (+6 alike) | machines 1368 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | letter thread before step cipherclass T34 out alt13 (+6 alike) | machines 1368 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | verbose thread before step none T34 out r1 (+1 alike) | machines 432 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | verbose thread before step cipherclass T34 out r1 (+1 alike) | machines 432 | dead 0/960 | null 0.1 | z 0.3
+  survives | wave 2 | verbose beak before step none T34 out r1 (+2 alike) | machines 504 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | verbose beak before step one T34 out r1 (+2 alike) | machines 504 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | verbose beak before step cipherclass T34 out r1 (+2 alike) | machines 504 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | letter thread before step none T234 r1beak 195 out r1 (+1 alike) | machines 288 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | letter thread before step cipherclass T234 r1beak 195 out r1 (+1 alike) | machines 288 | dead 0/960 | null 1.1 | z 1.2
+  survives | wave 2 | letter thread before step none T234 r1beak 195 out alt13 (+1 alike) | machines 288 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | letter thread before step cipherclass T234 r1beak 195 out alt13 (+1 alike) | machines 288 | dead 0/960 | null 1.1 | z 1.2
+  survives | wave 2 | letter beak before step none T234 r1beak 332 out r1 | machines 144 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | letter beak before step cipherclass T234 r1beak 332 out r1 | machines 144 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | letter beak before step none T234 r1beak 332 out alt13 | machines 144 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | letter beak before step cipherclass T234 r1beak 332 out alt13 | machines 144 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | verbose thread before step none T234 r1beak 195 out r1 (+1 alike) | machines 288 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | verbose thread before step cipherclass T234 r1beak 195 out r1 (+1 alike) | machines 288 | dead 0/960 | null 1.1 | z 1.2
+  survives | wave 2 | verbose beak before step none T234 r1beak 332 out r1 | machines 144 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | verbose beak before step one T234 r1beak 332 out r1 | machines 144 | dead 0/960 | null 0.0 | z 0.0
+  survives | wave 2 | verbose beak before step cipherclass T234 r1beak 332 out r1 | machines 144 | dead 0/960 | null 0.0 | z 0.0
+  survives | human | letter thread before step none 12|34 counter same p16 copy (+143 alike) | machines 144 | dead 0/960 | null 0.0 | z 0.0
+  survives | human | verbose thread before step none 12|34 counter same p16 copy (+143 alike) | machines 144 | dead 0/960 | null 0.0 | z 0.0
+  survives | human | verbose thread before step +1 letter 12|34 counter same p16 copy (+143 alike) | machines 144 | dead 0/960 | null 0.0 | z 0.0
+  survives | human | verbose thread before step -1 letter 12|34 counter same p16 copy (+143 alike) | machines 144 | dead 0/960 | null 0.0 | z 0.0
+  survives | human | letter thread before step +1 word 12|34 counter same p16 copy (+143 alike) | machines 144 | dead 0/960 | null 0.0 | z 0.0
+  survives | human | letter thread before step -1 word 12|34 counter same p16 copy (+143 alike) | machines 144 | dead 0/960 | null 0.0 | z 0.0
+  survives | human | letter thread before step none 12|34 counter opposite p16 copy (+71 alike) | machines 72 | dead 0/960 | null 0.0 | z 0.0
+  survives | human | verbose thread before step none 12|34 counter opposite p16 copy (+71 alike) | machines 72 | dead 0/960 | null 0.0 | z 0.0
+  survives | human | verbose thread before step +1 letter 12|34 counter opposite p16 copy (+71 alike) | machines 72 | dead 0/960 | null 0.0 | z 0.0
+  survives | human | verbose thread before step -1 letter 12|34 counter opposite p16 copy (+71 alike) | machines 72 | dead 0/960 | null 0.0 | z 0.0
+  survives | human | letter thread before step +1 word 12|34 counter opposite p16 copy (+71 alike) | machines 72 | dead 0/960 | null 0.0 | z 0.0
+  survives | human | letter thread before step -1 word 12|34 counter opposite p16 copy (+71 alike) | machines 72 | dead 0/960 | null 0.0 | z 0.0
+  top z   | wave 2 | verbose beak before step quarter T234 r1beak 332 out r1 | machines 144 | dead 547/960 | null 561.4 | z 2.4
+  top z   | wave 2 | verbose thread before step quarter T34 out r1 (+1 alike) | machines 432 | dead 554/960 | null 571.0 | z 2.3
+  top z   | wave 2 | verbose thread whole step running T34 out alt13 (+3 alike) | machines 864 | dead 947/960 | null 950.0 | z 2.0
+  top z   | wave 2 | verbose beak after step running T34 out alt13 (+2 alike) | machines 504 | dead 947/960 | null 950.0 | z 2.0
+  top z   | wave 2 | verbose beak whole step running T234 r1beak 308 out alt13 | machines 144 | dead 947/960 | null 950.0 | z 2.0
+  top z   | wave 2 | verbose beak whole step running T234 r1beak 332 out alt13 | machines 144 | dead 947/960 | null 950.0 | z 2.0
+  top z   | wave 2 | verbose beak after step running T234 r1beak 332 out alt13 | machines 144 | dead 947/960 | null 950.0 | z 2.0
+  top z   | wave 2 | verbose thread before step cipherlast T234 r1beak 195 out alt13 (+1 alike) | machines 288 | dead 671/960 | null 689.9 | z 2.0
+  top z   | wave 2 | verbose thread whole step quarter T34 out alt13 (+3 alike) | machines 864 | dead 947/960 | null 949.9 | z 1.9
+  top z   | wave 2 | verbose thread after step quarter T34 out alt13 (+3 alike) | machines 864 | dead 947/960 | null 949.9 | z 1.9
+  q pieces the strict survivors can write (class x pointer settings): q o k ar 808, q o k 609, q 518, q o 66, r q o k ar 12, r q o k 8, l q o k ar 8, l q o k 8, e q o k ar 6, d q o k 6, m q o k 6, m q o k ar 6, s q 4, s q o k 4, f q 4, s q o k ar 4, f q o k 4, f q o k ar 4, e q o k 4, d q 4, t q o k ar 4, e q 2, m q 2, r q 2, k q o k 2, o q o k ar 2, o q o k 2, y q o k ar 2, y q o k 2, t q o k 2, d q o k ar 2
+hand 3 at L1, the strict survivors (dead q lines real | null mean | z), then the 10 largest z:
+  survives | wave 2 | letter thread before step none T34 out r1 (+4 alike) | machines 936 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | letter thread before step cipherclass T34 out r1 (+4 alike) | machines 936 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | letter thread before step none T34 out alt13 (+6 alike) | machines 1368 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | letter thread before step cipherclass T34 out alt13 (+6 alike) | machines 1368 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | verbose thread before step none T34 out r1 (+1 alike) | machines 432 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | verbose thread before step cipherclass T34 out r1 (+1 alike) | machines 432 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | verbose beak before step none T34 out r1 (+2 alike) | machines 504 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | verbose beak before step one T34 out r1 (+2 alike) | machines 504 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | verbose beak before step cipherclass T34 out r1 (+2 alike) | machines 504 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | letter thread before step none T234 r1beak 195 out r1 (+1 alike) | machines 288 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | letter thread before step cipherclass T234 r1beak 195 out r1 (+1 alike) | machines 288 | dead 0/923 | null 0.3 | z 0.6
+  survives | wave 2 | letter thread before step none T234 r1beak 195 out alt13 (+1 alike) | machines 288 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | letter thread before step cipherclass T234 r1beak 195 out alt13 (+1 alike) | machines 288 | dead 0/923 | null 0.3 | z 0.6
+  survives | wave 2 | letter beak before step none T234 r1beak 332 out r1 | machines 144 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | letter beak before step cipherclass T234 r1beak 332 out r1 | machines 144 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | letter beak before step none T234 r1beak 332 out alt13 | machines 144 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | letter beak before step cipherclass T234 r1beak 332 out alt13 | machines 144 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | verbose thread before step none T234 r1beak 195 out r1 (+1 alike) | machines 288 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | verbose thread before step cipherclass T234 r1beak 195 out r1 (+1 alike) | machines 288 | dead 0/923 | null 0.3 | z 0.6
+  survives | wave 2 | verbose beak before step none T234 r1beak 332 out r1 | machines 144 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | verbose beak before step one T234 r1beak 332 out r1 | machines 144 | dead 0/923 | null 0.0 | z 0.0
+  survives | wave 2 | verbose beak before step cipherclass T234 r1beak 332 out r1 | machines 144 | dead 0/923 | null 0.0 | z 0.0
+  survives | human | letter thread before step none 12|34 counter same p16 copy (+143 alike) | machines 144 | dead 0/923 | null 0.0 | z 0.0
+  survives | human | verbose thread before step none 12|34 counter same p16 copy (+143 alike) | machines 144 | dead 0/923 | null 0.0 | z 0.0
+  survives | human | verbose thread before step +1 letter 12|34 counter same p16 copy (+143 alike) | machines 144 | dead 0/923 | null 0.0 | z 0.0
+  survives | human | verbose thread before step -1 letter 12|34 counter same p16 copy (+143 alike) | machines 144 | dead 0/923 | null 0.0 | z 0.0
+  survives | human | letter thread before step +1 word 12|34 counter same p16 copy (+143 alike) | machines 144 | dead 0/923 | null 0.0 | z 0.0
+  survives | human | letter thread before step -1 word 12|34 counter same p16 copy (+143 alike) | machines 144 | dead 0/923 | null 0.0 | z 0.0
+  survives | human | letter thread before step none 12|34 counter opposite p16 copy (+71 alike) | machines 72 | dead 0/923 | null 0.0 | z 0.0
+  survives | human | verbose thread before step none 12|34 counter opposite p16 copy (+71 alike) | machines 72 | dead 0/923 | null 0.0 | z 0.0
+  survives | human | verbose thread before step +1 letter 12|34 counter opposite p16 copy (+71 alike) | machines 72 | dead 0/923 | null 0.0 | z 0.0
+  survives | human | verbose thread before step -1 letter 12|34 counter opposite p16 copy (+71 alike) | machines 72 | dead 0/923 | null 0.0 | z 0.0
+  survives | human | letter thread before step +1 word 12|34 counter opposite p16 copy (+71 alike) | machines 72 | dead 0/923 | null 0.0 | z 0.0
+  survives | human | letter thread before step -1 word 12|34 counter opposite p16 copy (+71 alike) | machines 72 | dead 0/923 | null 0.0 | z 0.0
+  top z   | wave 2 | verbose thread before step running T34 out r1 (+1 alike) | machines 432 | dead 211/923 | null 279.1 | z 6.0
+  top z   | wave 2 | verbose beak before step running T234 r1beak 195 out r1 | machines 144 | dead 207/923 | null 272.4 | z 5.5
+  top z   | wave 2 | verbose beak before step running T34 out r1 (+2 alike) | machines 504 | dead 159/923 | null 219.7 | z 5.2
+  top z   | wave 2 | verbose beak before step running T234 r1beak 332 out r1 | machines 144 | dead 241/923 | null 305.6 | z 5.1
+  top z   | wave 2 | verbose beak before step running T234 r1beak 308 out r1 | machines 144 | dead 583/923 | null 614.4 | z 4.0
+  top z   | wave 2 | letter thread before step length T34 out r1 (+4 alike) | machines 936 | dead 343/923 | null 380.0 | z 4.0
+  top z   | wave 2 | letter thread before step length T34 out alt13 (+6 alike) | machines 1368 | dead 343/923 | null 380.0 | z 4.0
+  top z   | wave 2 | verbose beak before step length T34 out r1 (+2 alike) | machines 504 | dead 343/923 | null 380.0 | z 4.0
+  top z   | wave 2 | letter beak before step length T234 r1beak 195 out r1 | machines 144 | dead 367/923 | null 403.1 | z 3.7
+  top z   | wave 2 | letter beak before step length T234 r1beak 195 out alt13 | machines 144 | dead 367/923 | null 403.1 | z 3.7
+  q pieces the strict survivors can write (class x pointer settings): q o k ar 808, q o k 609, q 518, q o 66, r q o k ar 12, r q o k 8, l q o k ar 8, l q o k 8, e q o k ar 6, d q o k 6, m q o k 6, m q o k ar 6, s q 4, s q o k 4, f q 4, s q o k ar 4, f q o k 4, f q o k ar 4, e q o k 4, d q 4, t q o k ar 4, e q 2, m q 2, r q 2, k q o k 2, o q o k ar 2, o q o k 2, y q o k ar 2, y q o k 2, t q o k 2, d q o k ar 2
