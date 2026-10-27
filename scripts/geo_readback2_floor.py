@@ -104,30 +104,40 @@ RULE = control.Rule(
 
 
 def index_files(paths: list[str]) -> tuple[dict, dict, dict, dict | None]:
-    """The checkpoints by kind: searches {(space, text): {search: {shard: path}}}, power and sieve records, beside."""
+    """
+    The checkpoints by kind: searches {(space, text): {search: {shard: path}}}, power and sieve records, beside.
+    Phase A = the registration of the power and sieve checkpoints (and its Timm of 2a / 2b); every other checkpoint
+    (phases B2 / C2 under the anchor, Timm of 2aq among them) under one other registration.
+    """
     searches: dict = {}
     power_records: dict = {space: [] for space in g2.ALL_SPACES}
     sieve_records: dict = {space: [] for space in g2.ALL_SPACES}
     beside_record = None
-    registrations: dict[str, dict[str, str]] = {"A": {}, "B/C": {}}
+    registration_of: dict[str, str] = {}
+    registration_a: set[str] = set()
     for path in paths:
         record = json.loads(Path(path).read_text())
-        phase = "A" if record.get("mode") in ("power", "sieve") or record.get("text") in TIMMS else "B/C"
-        registrations[phase].setdefault(str(record.get("registration")), path)
-        if len(registrations[phase]) > 1:
-            raise ValueError(f"phase {phase} checkpoints of {len(registrations[phase])} registrations: {', '.join(f'{sha[:12]} ({p})' for sha, p in registrations[phase].items())}")
         if not record.get("finished"):
             raise ValueError(f"{path}: not finished")
+        registration_of[path] = str(record.get("registration"))
         mode = record.get("mode", "run")
         if mode == "power":
+            registration_a.add(registration_of[path])
             power_records[record["space"]] += record["plants"]
         elif mode == "sieve":
+            registration_a.add(registration_of[path])
             sieve_records[record["space"]] += record["writers"]
         elif mode == "beside":
             beside_record = record
         else:
             for search in record["searches"]:
                 searches.setdefault((record["space"], record["text"]), {}).setdefault(search, {})[(record["shard"], record["shards"], record.get("limit", 0))] = path
+    registrations: dict[str, dict[str, str]] = {"A": {}, "B/C": {}}
+    for path, sha in registration_of.items():
+        registrations["A" if sha in registration_a else "B/C"].setdefault(sha, path)
+    for phase, found in registrations.items():
+        if len(found) > 1:
+            raise ValueError(f"phase {phase} checkpoints of {len(found)} registrations: {', '.join(f'{sha[:12]} ({p})' for sha, p in found.items())}")
     for phase, found in registrations.items():
         print(f"geo_readback2 registration of phase {phase}: {next(iter(found), 'none')}")
     return searches, power_records, sieve_records, beside_record
@@ -186,8 +196,9 @@ def merge(args: argparse.Namespace) -> None:
     print(box.header(sources.banner(*page.provenance) + f"\nwave 2 checkpoints: {len(args.files)} files, phase A and phases B / C each under one geo_readback2 registration; machines 2a {space_size('2a')}, 2b {space_size('2b')}, 2aq {space_size('2aq')}; floor margin {MARGIN} bits; limit {args.limit or 'none'}"))
     print(MEANING + "\n")
     world = gr.World.build()
-    reader = Reader(world, args.tol, pc=True)
+    reader = Reader(world, args.tol, anchor=True)
     real = Wheel(world.real)
+    dealt = g2.DealtWheels(real)
     floors, timm_null = {}, {}
     for space in SPACES:
         print(f"\n{'=' * 30} PHASE A {space}: {len(space_batches(space))} batches, {space_size(space)} machines {'=' * 30}")
@@ -216,10 +227,9 @@ def merge(args: argparse.Namespace) -> None:
         print(sieve_report(space, sieve_records[space], None))
     for space in g2.VERDICT_SPACES:
         base = g2.SUBSPACES[space]
-        to_base = g2.base_index(space)[: used_size(space, args.limit)]
-        floor_used = floors[base] if np.ndim(floors[base]) == 0 else np.array([floor_at(floors[base], int(k)) for k in to_base]) if args.limit else floors[base][to_base]
         print(f"\n{'=' * 30} VERDICT {space}: the q writers of {base}, {len(space_batches(space))} batches, {space_size(space)} machines {'=' * 30}")
-        null_max, plant_excess = list(timm_null.get(base, [])), {}
+        floor_used, null_max = anchor_floor(box, space, searches, args.limit)
+        plant_excess = {}
         for name, machine in PLANTS[base].items():
             found = assemble(space, name, searches.get((space, name), {}), args.limit)
             if found is None:
@@ -253,13 +263,43 @@ def merge(args: argparse.Namespace) -> None:
         if winner is not None:
             print(structure_report(space, winner, plant_excess, threshold, manuscript_holds))
         if found is not None:
-            print(reading_report(found, space, page, reader, real, {r["writer"]: r for r in sieve_records[base]}, floor_used, sieve_space=base))
+            print(reading_report(found, space, page, reader, real, {r["writer"]: r for r in sieve_records[base]}, floor_used, dealt, sieve_space=base))
     if beside_record is not None:
         for space, got in beside_record["spaces"].items():
             print(f"\nf76r.3 {space}: written exactly by {got['real']} batches x directions on the real wheel; dealt wheels {sorted(got['dealt'])}")
             for line in got["machines"][:10]:
                 print(f"  {line}")
     print(box.report())
+
+
+def anchor_floor(box: control.Control, space: str, searches: dict, limit: int) -> tuple[np.ndarray, list[float]]:
+    """
+    The floor of the verdict space: every machine's largest excess over its dealt wheels on Timm's five seeds read
+    under the anchor (the same measure as the plants and f66r), the Timm null G for T; and the negative check:
+    every seed held out against the floor of the other four (it must not clear it + 50).
+
+    Raises:
+        ValueError: A Timm seed of the space missing (the floor is the largest of the five, registered).
+    """
+    own, null_max = {}, []
+    for name in TIMMS:
+        found = assemble(space, name, searches.get((space, name), {}), limit)
+        if found is None:
+            raise ValueError(f"Timm {name} of {space} under the anchor missing: the floor needs all of {', '.join(TIMMS)}")
+        require_finite(space, name, found, 0.0)
+        row = box.candidate(f"{name} {space}", name, (found, None, 0.0, space, None))
+        null_max.append(row.values["null G max wheel"])
+        own[name] = (found, found["real"] - found["wheel"].mean(0))
+        print(f"{space} {name} (anchor): " + ", ".join(f"{k} {gr.fmt(v)}" for k, v in row.values.items()))
+    floor = np.max([excess for _, excess in own.values()], 0)
+    for name, (found, _) in own.items():
+        others = np.max([excess for other, (_, excess) in own.items() if other != name], 0)
+        row = box.candidate(f"{name} held out", name, (found, None, others, space, None))
+        print(f"{space} {name} held out against the other four seeds' floor: " + ", ".join(f"{k} {gr.fmt(row.values[k])}" for k in ("G", "excess", "above floor")))
+    print(f"{space} floor per machine (Timm under the anchor) = its largest excess over the five seeds: median {np.median(floor):+.1f}, 90 % {np.quantile(floor, 0.9):+.1f}, max {floor.max():+.1f} bits; Timm feeds most:")
+    for k in np.argsort(-floor)[:5]:
+        print(f"    {floor[k]:+8.1f}  {machine_at(space, int(k)).describe()}")
+    return floor, null_max
 
 
 def structure_report(space: str, winner: int, plant_excess: dict, threshold: float, holds: bool) -> str:
@@ -401,7 +441,7 @@ def sieve_report(space: str, writers: list[dict], found: dict | None) -> str:
     return "\n".join(lines)
 
 
-def reading_report(found: dict, space: str, page: gr.Page, reader: Reader, real: Wheel, sieve_by_writer: dict, floor, sieve_space: str | None = None) -> str:
+def reading_report(found: dict, space: str, page: gr.Page, reader: Reader, real: Wheel, sieve_by_writer: dict, floor, dealt: g2.DealtWheels, sieve_space: str | None = None) -> str:
     """
     For the eyes: the READ_TOP machines furthest above the dealt wheels, and the best machine of every null family's
     best draw, f66r decoded line by line in their best language of the 75: sign | word = classes; the sieve beside.
@@ -422,6 +462,8 @@ def reading_report(found: dict, space: str, page: gr.Page, reader: Reader, real:
         i = int(np.argmax(g_values))
         k = int(np.argmax(draws[i] - (total - draws[i]) / (n - 1)))
         null_page, null_wheel_ = null_wheel(family, page, real, i + 1)
+        if reader.anchor and family == "wheel":
+            null_wheel_ = dealt.draw(machine_at(space, k).batch, i + 1)
         blocks.append(read_out(null_page, null_wheel_, machine_at(space, k), reader, f"null {family} draw {i + 1} (its G {g_values[i]:.1f})"))
     return f"\nreading of f66r {space} for the eyes (sign | word = classes read; ? a slip):\n" + "\n".join(blocks)
 
