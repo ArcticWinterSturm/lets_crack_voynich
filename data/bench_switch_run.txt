@@ -1,0 +1,486 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+CONTROL box.control 0.1: bench_switch mark any
+registered 2026-10-27T18:43:23Z before any measurement; rule sha256 d5a8d2ad90493086de1686f3ea236fee63dc2f6dc057ffe3ac2f83ae41c4b941
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_for.<locals>.measure",
+ "measure sha256": "44bd5074fe561e1b16fdcae48e371ca3c6c728aa9d66f1262cc68dd82e0d8ab1",
+ "name": "bench_switch mark any",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "plant neg",
+     "dealt"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "(mark any) benches at a switch of the ring, bench read as its letter (the e as a mark)\nRemoteFox (26 Oct): the first letter copied at once from ring 2/4 goes into a bench, to stress it.\nMine (the agent's, before any number of this script; seen only I215-I218, the wave 2 writer and how often it puts a\n  ring 4 glyph in front, 932 of 2312 cells): the mark plants pass (any and 24); the draw plants (canon, nothing added)\n  are rare and may fail, then canon is under resolution (the probe on hand 2: draw 24 has no place at all: wave 2's\n  thread never puts e e after a ring 4 glyph, so canon 24 cannot pass); plant neg and dealt under 3. Manuscript: under 3 in hands 2\n  and 3 for every measure (I215: the bench is the shape of the e run after a tall sign; I217: no jump around it);\n  hand 1 maybe above (I218: hand 1's benches stand at the word's start, which the null holds, so I expect under 3\n  there too, weakly).\nRules (fixed before the run): z >= 3 holds; checks: plant median z >= 3, plant neg and dealt z >= 3 in at most 0.1;\n  power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. rs_hook and f66r\n  are rows beside, no verdict.",
+  "show": [
+   "sites",
+   "benches",
+   "movable",
+   "rate",
+   "null mean",
+   "sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "bench_switch.py",
+ "script sha256": "0b68bcff1883eee3491107dcbf2728118e8ad42ada6bce4770ee19a8e502f383",
+ "seed": 2741
+}
+END REGISTRATION
+prediction (written before the run):
+  (mark any) benches at a switch of the ring, bench read as its letter (the e as a mark)
+  RemoteFox (26 Oct): the first letter copied at once from ring 2/4 goes into a bench, to stress it.
+  Mine (the agent's, before any number of this script; seen only I215-I218, the wave 2 writer and how often it puts a
+    ring 4 glyph in front, 932 of 2312 cells): the mark plants pass (any and 24); the draw plants (canon, nothing added)
+    are rare and may fail, then canon is under resolution (the probe on hand 2: draw 24 has no place at all: wave 2's
+    thread never puts e e after a ring 4 glyph, so canon 24 cannot pass); plant neg and dealt under 3. Manuscript: under 3 in hands 2
+    and 3 for every measure (I215: the bench is the shape of the e run after a tall sign; I217: no jump around it);
+    hand 1 maybe above (I218: hand 1's benches stand at the word's start, which the null holds, so I expect under 3
+    there too, weakly).
+  Rules (fixed before the run): z >= 3 holds; checks: plant median z >= 3, plant neg and dealt z >= 3 in at most 0.1;
+    power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. rs_hook and f66r
+    are rows beside, no verdict.
+changes of the tool after an earlier look (known before this run):
+  none
+
+CONTROL box.control 0.1: bench_switch mark 24
+registered 2026-10-27T18:43:23Z before any measurement; rule sha256 9e5e0878db3e79c8bce59bc48265c9ce5d7d2c65568e67b6a705ab153bc6455e
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_for.<locals>.measure",
+ "measure sha256": "44bd5074fe561e1b16fdcae48e371ca3c6c728aa9d66f1262cc68dd82e0d8ab1",
+ "name": "bench_switch mark 24",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "plant neg",
+     "dealt"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "(mark 24) benches at a switch into ring 2 / 4 (his precise variant), bench read as its letter (the e as a mark)\nRemoteFox (26 Oct): the first letter copied at once from ring 2/4 goes into a bench, to stress it.\nMine (the agent's, before any number of this script; seen only I215-I218, the wave 2 writer and how often it puts a\n  ring 4 glyph in front, 932 of 2312 cells): the mark plants pass (any and 24); the draw plants (canon, nothing added)\n  are rare and may fail, then canon is under resolution (the probe on hand 2: draw 24 has no place at all: wave 2's\n  thread never puts e e after a ring 4 glyph, so canon 24 cannot pass); plant neg and dealt under 3. Manuscript: under 3 in hands 2\n  and 3 for every measure (I215: the bench is the shape of the e run after a tall sign; I217: no jump around it);\n  hand 1 maybe above (I218: hand 1's benches stand at the word's start, which the null holds, so I expect under 3\n  there too, weakly).\nRules (fixed before the run): z >= 3 holds; checks: plant median z >= 3, plant neg and dealt z >= 3 in at most 0.1;\n  power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. rs_hook and f66r\n  are rows beside, no verdict.",
+  "show": [
+   "sites",
+   "benches",
+   "movable",
+   "rate",
+   "null mean",
+   "sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "bench_switch.py",
+ "script sha256": "0b68bcff1883eee3491107dcbf2728118e8ad42ada6bce4770ee19a8e502f383",
+ "seed": 2742
+}
+END REGISTRATION
+prediction (written before the run):
+  (mark 24) benches at a switch into ring 2 / 4 (his precise variant), bench read as its letter (the e as a mark)
+  RemoteFox (26 Oct): the first letter copied at once from ring 2/4 goes into a bench, to stress it.
+  Mine (the agent's, before any number of this script; seen only I215-I218, the wave 2 writer and how often it puts a
+    ring 4 glyph in front, 932 of 2312 cells): the mark plants pass (any and 24); the draw plants (canon, nothing added)
+    are rare and may fail, then canon is under resolution (the probe on hand 2: draw 24 has no place at all: wave 2's
+    thread never puts e e after a ring 4 glyph, so canon 24 cannot pass); plant neg and dealt under 3. Manuscript: under 3 in hands 2
+    and 3 for every measure (I215: the bench is the shape of the e run after a tall sign; I217: no jump around it);
+    hand 1 maybe above (I218: hand 1's benches stand at the word's start, which the null holds, so I expect under 3
+    there too, weakly).
+  Rules (fixed before the run): z >= 3 holds; checks: plant median z >= 3, plant neg and dealt z >= 3 in at most 0.1;
+    power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. rs_hook and f66r
+    are rows beside, no verdict.
+changes of the tool after an earlier look (known before this run):
+  none
+
+CONTROL box.control 0.1: bench_switch canon any
+registered 2026-10-27T18:43:23Z before any measurement; rule sha256 f917682e5eba06edcd260305e91a004055d16477cecbad3d2e4e8e9120670a91
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_for.<locals>.measure",
+ "measure sha256": "44bd5074fe561e1b16fdcae48e371ca3c6c728aa9d66f1262cc68dd82e0d8ab1",
+ "name": "bench_switch canon any",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "plant neg",
+     "dealt"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "(canon any) benches at a switch of the ring, bench read as e X e (canon)\nRemoteFox (26 Oct): the first letter copied at once from ring 2/4 goes into a bench, to stress it.\nMine (the agent's, before any number of this script; seen only I215-I218, the wave 2 writer and how often it puts a\n  ring 4 glyph in front, 932 of 2312 cells): the mark plants pass (any and 24); the draw plants (canon, nothing added)\n  are rare and may fail, then canon is under resolution (the probe on hand 2: draw 24 has no place at all: wave 2's\n  thread never puts e e after a ring 4 glyph, so canon 24 cannot pass); plant neg and dealt under 3. Manuscript: under 3 in hands 2\n  and 3 for every measure (I215: the bench is the shape of the e run after a tall sign; I217: no jump around it);\n  hand 1 maybe above (I218: hand 1's benches stand at the word's start, which the null holds, so I expect under 3\n  there too, weakly).\nRules (fixed before the run): z >= 3 holds; checks: plant median z >= 3, plant neg and dealt z >= 3 in at most 0.1;\n  power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. rs_hook and f66r\n  are rows beside, no verdict.",
+  "show": [
+   "sites",
+   "benches",
+   "movable",
+   "rate",
+   "null mean",
+   "sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "bench_switch.py",
+ "script sha256": "0b68bcff1883eee3491107dcbf2728118e8ad42ada6bce4770ee19a8e502f383",
+ "seed": 2751
+}
+END REGISTRATION
+prediction (written before the run):
+  (canon any) benches at a switch of the ring, bench read as e X e (canon)
+  RemoteFox (26 Oct): the first letter copied at once from ring 2/4 goes into a bench, to stress it.
+  Mine (the agent's, before any number of this script; seen only I215-I218, the wave 2 writer and how often it puts a
+    ring 4 glyph in front, 932 of 2312 cells): the mark plants pass (any and 24); the draw plants (canon, nothing added)
+    are rare and may fail, then canon is under resolution (the probe on hand 2: draw 24 has no place at all: wave 2's
+    thread never puts e e after a ring 4 glyph, so canon 24 cannot pass); plant neg and dealt under 3. Manuscript: under 3 in hands 2
+    and 3 for every measure (I215: the bench is the shape of the e run after a tall sign; I217: no jump around it);
+    hand 1 maybe above (I218: hand 1's benches stand at the word's start, which the null holds, so I expect under 3
+    there too, weakly).
+  Rules (fixed before the run): z >= 3 holds; checks: plant median z >= 3, plant neg and dealt z >= 3 in at most 0.1;
+    power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. rs_hook and f66r
+    are rows beside, no verdict.
+changes of the tool after an earlier look (known before this run):
+  none
+
+CONTROL box.control 0.1: bench_switch canon 24
+registered 2026-10-27T18:43:23Z before any measurement; rule sha256 1692613a75d134988c9de0831a7fc0b9e2d5b594f46ce073b64c7cd4209859ec
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_for.<locals>.measure",
+ "measure sha256": "44bd5074fe561e1b16fdcae48e371ca3c6c728aa9d66f1262cc68dd82e0d8ab1",
+ "name": "bench_switch canon 24",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "plant neg",
+     "dealt"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "(canon 24) benches at a switch into ring 2 / 4 (his precise variant), bench read as e X e (canon)\nRemoteFox (26 Oct): the first letter copied at once from ring 2/4 goes into a bench, to stress it.\nMine (the agent's, before any number of this script; seen only I215-I218, the wave 2 writer and how often it puts a\n  ring 4 glyph in front, 932 of 2312 cells): the mark plants pass (any and 24); the draw plants (canon, nothing added)\n  are rare and may fail, then canon is under resolution (the probe on hand 2: draw 24 has no place at all: wave 2's\n  thread never puts e e after a ring 4 glyph, so canon 24 cannot pass); plant neg and dealt under 3. Manuscript: under 3 in hands 2\n  and 3 for every measure (I215: the bench is the shape of the e run after a tall sign; I217: no jump around it);\n  hand 1 maybe above (I218: hand 1's benches stand at the word's start, which the null holds, so I expect under 3\n  there too, weakly).\nRules (fixed before the run): z >= 3 holds; checks: plant median z >= 3, plant neg and dealt z >= 3 in at most 0.1;\n  power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. rs_hook and f66r\n  are rows beside, no verdict.",
+  "show": [
+   "sites",
+   "benches",
+   "movable",
+   "rate",
+   "null mean",
+   "sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "bench_switch.py",
+ "script sha256": "0b68bcff1883eee3491107dcbf2728118e8ad42ada6bce4770ee19a8e502f383",
+ "seed": 2752
+}
+END REGISTRATION
+prediction (written before the run):
+  (canon 24) benches at a switch into ring 2 / 4 (his precise variant), bench read as e X e (canon)
+  RemoteFox (26 Oct): the first letter copied at once from ring 2/4 goes into a bench, to stress it.
+  Mine (the agent's, before any number of this script; seen only I215-I218, the wave 2 writer and how often it puts a
+    ring 4 glyph in front, 932 of 2312 cells): the mark plants pass (any and 24); the draw plants (canon, nothing added)
+    are rare and may fail, then canon is under resolution (the probe on hand 2: draw 24 has no place at all: wave 2's
+    thread never puts e e after a ring 4 glyph, so canon 24 cannot pass); plant neg and dealt under 3. Manuscript: under 3 in hands 2
+    and 3 for every measure (I215: the bench is the shape of the e run after a tall sign; I217: no jump around it);
+    hand 1 maybe above (I218: hand 1's benches stand at the word's start, which the null holds, so I expect under 3
+    there too, weakly).
+  Rules (fixed before the run): z >= 3 holds; checks: plant median z >= 3, plant neg and dealt z >= 3 in at most 0.1;
+    power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. rs_hook and f66r
+    are rows beside, no verdict.
+changes of the tool after an earlier look (known before this run):
+  none
+
+==============================================================================================================
+THE TEXT (descriptive)
+  hand 1: 10471 words, benches 2266 (0.216 a word): f 35  k 305  p 110  sh 1271  t 545
+  hand 2: 10806 words, benches 2048 (0.190 a word): f 14  k 296  p 38  sh 1525  t 175
+  hand 3: 11703 words, benches 1626 (0.139 a word): f 12  k 225  p 41  sh 1224  t 124
+
+==============================================================================================================
+THE MANUSCRIPT
+  hand 1 mark: words 10471, placed 7732, benches 2266, sites kept 8931 (benches 1325)  [111 s]
+  hand 1 canon: words 10471, placed 7619, benches 2266, sites kept 2032 (benches 1199)  [193 s]
+  hand 2 mark: words 10806, placed 7313, benches 2048, sites kept 9707 (benches 1118)  [285 s]
+  hand 2 canon: words 10806, placed 7301, benches 2048, sites kept 1568 (benches 1106)  [360 s]
+  hand 3 mark: words 11703, placed 7556, benches 1626, sites kept 9160 (benches 812)  [433 s]
+  hand 3 canon: words 11703, placed 7511, benches 1626, sites kept 1721 (benches 771)  [534 s]
+
+==============================================================================================================
+CONTROL TABLE (bench_switch mark any): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      sites                    benches                    movable                       rate                  null mean                         sd                     excess                          z
+  plant                            6        12356 [12064 13430]            1204 [912 1304]            1046 [860 1108]     0.7633 [0.7445 0.7803]     0.7146 [0.7019 0.7234]     0.0089 [0.0076 0.0113]     0.0461 [0.0274 0.0687]        5.258 [3.611 6.483]
+  plant neg                        6        12303 [12010 13391]            1307 [997 1446]            1248 [967 1293]     0.2823 [0.2559 0.2985]     0.2787 [0.2677 0.2903]     0.0067 [0.0056 0.0077]    0.0020 [-0.0144 0.0112]      0.2728 [-2.482 1.456]
+  dealt                            6           9265 [9060 9857]            1128 [870 1363]            1024 [829 1072]     0.3217 [0.2689 0.3711]     0.3291 [0.2706 0.3650]     0.0096 [0.0059 0.0103]   -0.0028 [-0.0180 0.0066]    -0.2756 [-1.871 0.9485]
+  hand 1                           1                       8931                       1325                        585                     0.6536                     0.6527                     0.0047                     0.0009                     0.1868
+  hand 2                           1                       9707                       1118                        669                     0.5590                     0.5529                     0.0048                     0.0062                      1.276
+  hand 3                           1                       9160                        812                        403                     0.5727                     0.5789                     0.0056                    -0.0062                     -1.107
+  hand 1 rs_hook (beside)          1                       9075                       1358                        606                     0.6524                     0.6485                     0.0048                     0.0039                     0.8250
+  hand 2 rs_hook (beside)          1                       9774                       1121                        672                     0.5531                     0.5475                     0.0044                     0.0055                      1.245
+  hand 3 rs_hook (beside)          1                       9251                        824                        417                     0.5752                     0.5813                     0.0056                    -0.0061                     -1.087
+  f66r (hand 5, paper blocks) (beside)     1                        316                     39.000                     34.000                     0.6410                     0.6572                     0.0313                    -0.0162                    -0.5164
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over plant (median): median +5.258 of 6  -> pass
+  K2         z >= 3 over plant neg, dealt (at most 0.1): 0 of 12 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +0.1868  power 0.97, effect seen at power 0.01816 = 0.39 of the reference  -> no (not z >= 3, power 0.97)
+  hand 2               value +1.276  power 0.96, effect seen at power 0.0186 = 0.40 of the reference  -> no (not z >= 3, power 0.96)
+  hand 3               value -1.107  power 0.87, effect seen at power 0.02152 = 0.47 of the reference  -> no (not z >= 3, power 0.87)
+  VERDICT: no
+  rule sha256 d5a8d2ad90493086de1686f3ea236fee63dc2f6dc057ffe3ac2f83ae41c4b941, registered 2026-10-27T18:43:23Z; 25 rows, 2010 s
+
+==============================================================================================================
+CONTROL TABLE (bench_switch mark 24): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      sites                    benches                    movable                       rate                  null mean                         sd                     excess                          z
+  plant                            6        12346 [12267 13446]             932 [777 1086]              711 [583 733]     0.3827 [0.3705 0.4103]     0.3289 [0.3115 0.3443]     0.0072 [0.0053 0.0103]     0.0624 [0.0399 0.0797]        7.707 [6.552 8.833]
+  plant neg                        6        12200 [12029 13314]           1264 [1028 1427]           1200 [1004 1265]     0.0414 [0.0331 0.0456]     0.0411 [0.0367 0.0475]     0.0038 [0.0033 0.0045]   -0.0007 [-0.0079 0.0043]     -0.2116 [-1.760 1.323]
+  dealt                            6           9265 [9060 9857]            1128 [870 1363]            1024 [829 1072]     0.0952 [0.0633 0.1020]     0.0894 [0.0639 0.1009]     0.0066 [0.0040 0.0072]    0.0015 [-0.0048 0.0081]      0.3354 [-1.205 1.224]
+  hand 1                           1                       8931                       1325                        585                     0.2302                     0.2297                     0.0036                     0.0005                     0.1306
+  hand 2                           1                       9707                       1118                        669                     0.1100                     0.1040                     0.0039                     0.0060                      1.551
+  hand 3                           1                       9160                        812                        403                     0.1379                     0.1359                     0.0043                     0.0020                     0.4639
+  hand 1 rs_hook (beside)          1                       9075                       1358                        606                     0.2253                     0.2230                     0.0035                     0.0023                     0.6571
+  hand 2 rs_hook (beside)          1                       9774                       1121                        672                     0.1133                     0.1079                     0.0036                     0.0054                      1.509
+  hand 3 rs_hook (beside)          1                       9251                        824                        417                     0.1323                     0.1307                     0.0045                     0.0016                     0.3603
+  f66r (hand 5, paper blocks) (beside)     1                        316                     39.000                     34.000                     0.1795                     0.1864                     0.0247                    -0.0069                    -0.2779
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over plant (median): median +7.707 of 6  -> pass
+  K2         z >= 3 over plant neg, dealt (at most 0.1): 0 of 12 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +0.1306  power 1.00, effect seen at power 0.01394 = 0.22 of the reference  -> no (not z >= 3, power 1.00)
+  hand 2               value +1.551  power 1.00, effect seen at power 0.01496 = 0.24 of the reference  -> no (not z >= 3, power 1.00)
+  hand 3               value +0.4639  power 1.00, effect seen at power 0.0166 = 0.27 of the reference  -> no (not z >= 3, power 1.00)
+  VERDICT: no
+  rule sha256 9e5e0878db3e79c8bce59bc48265c9ce5d7d2c65568e67b6a705ab153bc6455e, registered 2026-10-27T18:43:23Z; 25 rows, 2010 s
+
+==============================================================================================================
+CONTROL TABLE (bench_switch canon any): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      sites                    benches                    movable                       rate                  null mean                         sd                     excess                          z
+  plant                            6           2351 [2273 2577]              822 [778 886]     31.500 [15.000 40.000]     0.9142 [0.8950 0.9282]     0.9013 [0.8728 0.9103]     0.0025 [0.0021 0.0028]     0.0163 [0.0080 0.0222]        6.550 [3.740 8.632]
+  plant neg                        6           2352 [2246 2622]              845 [760 917]              702 [554 849]     0.3190 [0.3080 0.3482]     0.3178 [0.3002 0.3429]     0.0056 [0.0047 0.0058]    0.0045 [-0.0041 0.0086]     0.9029 [-0.6996 1.499]
+  dealt                            6           1674 [1510 2032]             980 [697 1132]              398 [328 464]     0.7572 [0.7173 0.8100]     0.7602 [0.7166 0.8137]     0.0038 [0.0032 0.0058]   -0.0018 [-0.0051 0.0051]     -0.4893 [-1.174 1.401]
+  hand 1                           1                       2032                       1199                        191                     0.7373                     0.7331                     0.0025                     0.0042                      1.649
+  hand 2                           1                       1568                       1106                        299                     0.8409                     0.8386                     0.0019                     0.0022                      1.209
+  hand 3                           1                       1721                        771                        158                     0.8158                     0.8156                     0.0030                     0.0002                     0.0760
+  hand 1 rs_hook (beside)          1                       2062                       1220                        196                     0.7402                     0.7342                     0.0028                     0.0059                      2.127
+  hand 2 rs_hook (beside)          1                       1578                       1109                        300                     0.8395                     0.8389                     0.0017                     0.0005                     0.3312
+  hand 3 rs_hook (beside)          1                       1733                        779                        160                     0.8100                     0.8103                     0.0028                    -0.0003                    -0.0998
+  f66r (hand 5, paper blocks) (beside)     1                     55.000                     38.000                     21.000                     0.8421                     0.8432                     0.0052                    -0.0011                    -0.2039
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over plant (median): median +6.55 of 6  -> pass
+  K2         z >= 3 over plant neg, dealt (at most 0.1): 0 of 12 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +1.649  power 0.58, effect seen at power 0.009767 = 0.60 of the reference  -> weak (power 0.58 under 0.8)
+  hand 2               value +1.209  power 0.92, effect seen at power 0.007134 = 0.44 of the reference  -> no (not z >= 3, power 0.92)
+  hand 3               value +0.076  power 0.38, effect seen at power 0.01167 = 0.72 of the reference  -> weak (power 0.38 under 0.8)
+  VERDICT: undecided
+  rule sha256 f917682e5eba06edcd260305e91a004055d16477cecbad3d2e4e8e9120670a91, registered 2026-10-27T18:43:23Z; 25 rows, 2010 s
+
+==============================================================================================================
+CONTROL TABLE (bench_switch canon 24): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      sites                    benches                    movable                       rate                  null mean                         sd                     excess                          z
+  plant                            6     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]                          -                          -                          -                          -                          -
+  plant neg                        6     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]                          -                          -                          -                          -                          -
+  dealt                            6           1674 [1510 2032]             980 [697 1132]              398 [328 464]     0.2170 [0.1617 0.2469]     0.2161 [0.1613 0.2436]     0.0035 [0.0034 0.0048]    0.0026 [-0.0016 0.0052]     0.6480 [-0.3303 1.503]
+  hand 1                           1                       2032                       1199                        191                     0.1768                     0.1733                     0.0023                     0.0035                      1.513
+  hand 2                           1                       1568                       1106                        299                     0.2387                     0.2343                     0.0022                     0.0044                      2.024
+  hand 3                           1                       1721                        771                        158                     0.2231                     0.2190                     0.0028                     0.0041                      1.479
+  hand 1 rs_hook (beside)          1                       2062                       1220                        196                     0.1803                     0.1768                     0.0025                     0.0035                      1.409
+  hand 2 rs_hook (beside)          1                       1578                       1109                        300                     0.2362                     0.2320                     0.0022                     0.0043                      1.973
+  hand 3 rs_hook (beside)          1                       1733                        779                        160                     0.2221                     0.2184                     0.0025                     0.0037                      1.454
+  f66r (hand 5, paper blocks) (beside)     1                     55.000                     38.000                     21.000                     0.2368                     0.2268                     0.0128                     0.0100                     0.7821
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over plant (median): median +nan of 0  -> FAIL
+  K2         z >= 3 over plant neg, dealt (at most 0.1): 0 of 12 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +1.513  power nan, effect seen at power nan = nan of the reference  -> weak (power nan under 0.8)
+  hand 2               value +2.024  power nan, effect seen at power nan = nan of the reference  -> weak (power nan under 0.8)
+  hand 3               value +1.479  power nan, effect seen at power nan = nan of the reference  -> weak (power nan under 0.8)
+  VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
+  rule sha256 1692613a75d134988c9de0831a7fc0b9e2d5b594f46ce073b64c7cd4209859ec, registered 2026-10-27T18:43:23Z; 25 rows, 2010 s
+
+==============================================================================================================
+EXAMPLES: words on the wheel in the wheel's letters (ch = e.e, a bench with its letter, [s|r|d|y] = sh)
+  hand 1 (mark): bench in <> as read on the wheel; pieces in order with their ring; ring before = previous word's last piece
+    [t].ar                     ring before 4; ring 2: <t> (2 front t) | ring 0: ar (centre front arkaldy on the line 'ar'); switch yes, into 2/4 yes
+    [t].ar                     ring before 0; ring 2: <t> (2 front t) | ring 0: ar (centre front arkaldy on the line 'ar'); switch yes, into 2/4 yes
+    [t].aiin                   ring before 1; ring 4: <t> (4 front t) | ring 3: aiin (3 front chedaiin after 'aiin'); switch yes, into 2/4 yes
+    [p].ar                     ring before 3; ring 1: <p> (1 front pchchy before 'p') | ring 4: ar (4 front ar); switch yes, into 2/4 no
+    [f].aiin                   ring before 4; ring 3: <f> (3 front yf after 'f') | ring 1: aiin (1 front opaiin after 'aiin'); switch yes, into 2/4 no
+    [f].o.aiin                 ring before 3; ring 1: <f>.o (1 front defo after 'fo') | ring 3: aiin (3 front chedaiin after 'aiin'); switch yes, into 2/4 no
+    [s|r|d|y].o.s              ring before 3; ring 1: <s>.o.s (1 front sos); switch yes, into 2/4 no
+    [s|r|d|y].o.d.y            ring before 1; ring 2: <r> (2 front r) | ring 4: o.d.y (4 front oteeody after 'ody'); switch yes, into 2/4 yes
+    [p].e.y                    ring before 1; ring 2: <p> (2 front p) | ring 3: e.y (3 front ofchey after 'ey'); switch yes, into 2/4 yes
+    [p].o.d.al                 ring before 1; ring 2: <p> (2 front p) | ring 3: o.d.al (3 front deeodal after 'odal'); switch yes, into 2/4 yes
+  hand 1 (canon): bench in <> as read on the wheel; pieces in order with their ring; ring before = previous word's last piece
+    [t].ar                     ring before 4; ring 3: <t>.<e>.<e> (3 front tchor before 'tch') | ring 1: ar (1 front ar); switch yes, into 2/4 no
+    [t].ar                     ring before 1; ring 3: <t>.<e>.<e> (3 front tchor before 'tch') | ring 1: ar (1 front ar); switch yes, into 2/4 no
+    [t].aiin                   ring before 1; ring 3: <t>.<e>.<e> (3 front tchor before 'tch') | ring 1: aiin (1 front saiin after 'aiin'); switch yes, into 2/4 no
+    [p].ar                     ring before 1; ring 1: <p>.<e>.<e> (1 front pchchy before 'pch') | ring 0: ar (centre front aralarar on the line 'ar'); switch no, into 2/4 no
+    [s|r|d|y].o.l              ring before 1; ring 3: <d>.<e>.<e> (3 front sh) | ring 0: o.l (centre front olkeedal before 'ol'); switch yes, into 2/4 no
+    [s|r|d|y].o.s              ring before 3; ring 3: <e>.<e> (3 front chedaiin before 'ch') | ring 1: <s>.o.s (1 front sos); switch yes, into 2/4 no
+    [f].o.l                    ring before 1; ring 3: <e>.<e> (3 front chety before 'ch') | ring 1: <f>.o.l (1 front ofol after 'fol'); switch yes, into 2/4 no
+    [s|r|d|y].o.d.y            ring before 1; ring 3: <d>.<e>.<e>.o.d (3 front deeodal before 'deeod') | ring 1: y (1 front yty before 'y'); switch yes, into 2/4 no
+    [p].e.y                    ring before 1; ring 2: <p> (2 front p) | ring 3: <e>.<e>.e.y (3 front ofchey after 'chey'); switch yes, into 2/4 yes
+    [s|r|d|y].o.[s|r|d|y].y    ring before -; ring 3: d.e.e.o.<d> (3 front deeodal before 'deeod') | ring 1: <e>.<e>.y (1 front pchchy after 'chy'); switch yes, into 2/4 no
+  hand 2 (mark): bench in <> as read on the wheel; pieces in order with their ring; ring before = previous word's last piece
+    [s|r|d|y].[t].y            ring before 3; ring 1: <y>.t.y (1 front yty); switch yes, into 2/4 no
+    [s|r|d|y].[t].y            ring before 3; ring 1: y.<t>.y (1 front yty); switch no, into 2/4 no
+    [t].e.d.y                  ring before 1; ring 4: <t>.e (4 front teodar before 'te') | ring 1: d.y (1 front dshdy after 'dy'); switch yes, into 2/4 yes
+    [s|r|d|y].e.e.y            ring before 3; ring 1: <d>.e.e (1 front sh) | ring 3: y (3 front chety after 'y'); switch yes, into 2/4 no
+    [s|r|d|y].e.d.y            ring before 1; ring 3: <d>.e (3 front deeodal before 'de') | ring 1: d.y (1 front dydas before 'dy'); switch yes, into 2/4 no
+    [t].e.d.y                  ring before 3; ring 4: <t>.e (4 front teodar before 'te') | ring 1: d.y (1 front dshdy after 'dy'); switch yes, into 2/4 yes
+    [s|r|d|y].e.o              ring before 1; ring 3: <d>.e (3 front deeodal before 'de') | ring 2: o (2 front o); switch yes, into 2/4 no
+    [s|r|d|y].a                ring before 3; ring 4: <y> (4 front oteeody after 'y') | ring 1: a (1 front a); switch yes, into 2/4 yes
+    [s|r|d|y].e.d.y            ring before 3; ring 1: <d>.e (1 front defo before 'de') | ring 4: d.y (4 front oteeody after 'dy'); switch yes, into 2/4 no
+    [s|r|d|y].e.o.s            ring before 3; ring 4: <y> (4 front oteeody after 'y') | ring 1: e.o.s (1 front soeos after 'eos'); switch yes, into 2/4 yes
+  hand 2 (canon): bench in <> as read on the wheel; pieces in order with their ring; ring before = previous word's last piece
+    o.f.[s|r|d|y].o.d          ring before 3; ring 1: o.f (1 front ofol before 'of') | ring 3: <d>.<e>.<e>.o.d (3 front deeodal before 'deeod'); switch yes, into 2/4 no
+    [s|r|d|y].[t].y            ring before 4; ring 3: <d>.<e>.<e>.e (3 front shes before 'she') | ring 1: t.e.y (1 front otey after 'tey'); switch yes, into 2/4 no
+    [s|r|d|y].[t].y            ring before 4; ring 3: d.e.e.<e> (3 front shes before 'she') | ring 1: <t>.<e>.y (1 front otey after 'tey'); switch yes, into 2/4 no
+    [s|r|d|y].e.e.y            ring before 3; ring 2: <r> (2 front r) | ring 1: <e>.<e>.e.e.y (1 front pchchy after 'chchy'); switch yes, into 2/4 yes
+    [s|r|d|y].e.d.y            ring before 1; ring 1: <d>.<e>.<e>.e (1 front sher before 'she') | ring 4: d.y (4 front oteeody after 'dy'); switch no, into 2/4 no
+    [s|r|d|y].e.o              ring before 1; ring 3: <d>.<e>.<e>.e (3 front shes before 'she') | ring 2: o (2 front o); switch yes, into 2/4 no
+    [s|r|d|y].a                ring before 3; ring 4: <d>.<e>.<e> (4 front sheky before 'sh') | ring 1: a (1 front a); switch yes, into 2/4 yes
+    [s|r|d|y].e.d.y            ring before 3; ring 2: <e> (2 front e) | ring 1: <d>.<e>.e.d.y (1 front dshdy after 'shdy'); switch yes, into 2/4 yes
+    e.e.[k].y                  ring before 1; ring 3: e.e (3 front chedaiin before 'ch') | ring 1: <k>.<e>.<e>.y (1 front okeey after 'keey'); switch yes, into 2/4 no
+    [s|r|d|y].e.o.s            ring before 4; ring 3: <d>.<e>.<e> (3 front shes before 'sh') | ring 1: e.o.s (1 front soeos after 'eos'); switch yes, into 2/4 no
+  hand 3 (mark): bench in <> as read on the wheel; pieces in order with their ring; ring before = previous word's last piece
+    d.[s|r|d|y].o.d.al         ring before -; ring 1: d.<d> (1 front ddal before 'dd') | ring 4: o.d.al (4 front otodal after 'odal'); switch no, into 2/4 no
+    [k].y                      ring before 0; ring 4: <k>.y (4 front sheky after 'ky'); switch yes, into 2/4 yes
+    [s|r|d|y].o.t.y            ring before 0; ring 3: <d> (3 front daiin before 'd') | ring 1: o.t.y (1 front oty); switch yes, into 2/4 no
+    d.[s|r|d|y].o.r            ring before -; ring 1: d.<d> (1 front ddal before 'dd') | ring 3: o.r (3 front tchor after 'or'); switch no, into 2/4 no
+    [s|r|d|y].o.m              ring before 1; ring 1: <s>.o (1 front soeos before 'so') | ring 4: m (4 front m); switch no, into 2/4 no
+    [s|r|d|y].e.e.y            ring before 1; ring 2: <r> (2 front r) | ring 1: e.e.y (1 front pchchy after 'chy'); switch yes, into 2/4 yes
+    [s|r|d|y].ar               ring before 0; ring 1: <d>.ar (1 front daram before 'dar'); switch yes, into 2/4 no
+    [s|r|d|y].ar               ring before 4; ring 3: <d>.ar (3 front daro before 'dar'); switch yes, into 2/4 no
+    [s|r|d|y].e.e.ar           ring before 4; ring 3: <d>.e.e (3 front deeodal before 'dee') | ring 4: ar (4 front dar after 'ar'); switch yes, into 2/4 no
+    [s|r|d|y].al               ring before 1; ring 3: <d>.al (3 front dal); switch yes, into 2/4 no
+  hand 3 (canon): bench in <> as read on the wheel; pieces in order with their ring; ring before = previous word's last piece
+    d.[s|r|d|y].o.d.al         ring before -; ring 1: d.<d>.<e>.<e> (1 front dshdy before 'dsh') | ring 4: o.d.al (4 front otodal after 'odal'); switch no, into 2/4 no
+    [k].y                      ring before 0; ring 1: <k>.<e>.<e>.y (1 front okeey after 'keey'); switch yes, into 2/4 no
+    [s|r|d|y].o.t.y            ring before 0; ring 3: <d>.<e>.<e> (3 front shes before 'sh') | ring 1: o.t.y (1 front oty); switch yes, into 2/4 no
+    d.[s|r|d|y].o.r            ring before -; ring 1: d.<d> (1 front ddal before 'dd') | ring 3: <e>.<e>.o.r (3 front tchor after 'chor'); switch yes, into 2/4 no
+    [s|r|d|y].o.m              ring before 1; ring 3: <d>.<e>.<e>.o (3 front deeodal before 'deeo') | ring 2: m (2 front m); switch yes, into 2/4 no
+    [s|r|d|y].e.e.y            ring before 1; ring 4: <r> (4 front r) | ring 1: <e>.<e>.e.e.y (1 front pchchy after 'chchy'); switch yes, into 2/4 yes
+    [s|r|d|y].ar               ring before 0; ring 1: <d>.<e>.<e> (1 front sh) | ring 3: ar (3 front dkedar after 'ar'); switch yes, into 2/4 no
+    [s|r|d|y].ar               ring before 0; ring 3: <d>.<e>.<e> (3 front shes before 'sh') | ring 0: ar (centre front arkaldy on the line 'ar'); switch yes, into 2/4 no
+    [s|r|d|y].e.e.ar           ring before 0; ring 1: <d>.<e>.<e>.e (1 front sher before 'she') | ring 0: e.ar (centre front okear after 'ear'); switch yes, into 2/4 no
+    [s|r|d|y].al               ring before 1; ring 0: <e>.<e>.<d>.al (centre front olkeedal after 'eedal'); switch yes, into 2/4 no
+  f66r (mark): bench in <> as read on the wheel; pieces in order with their ring; ring before = previous word's last piece
+    e.e.[k].y                  ring before 1; ring 2: e (2 front e) | ring 4: e.<k>.y (4 front sheky after 'eky'); switch no, into 2/4 no
+    [s|r|d|y].e.k.y            ring before 1; ring 2: <d> (2 front d) | ring 4: e.k.y (4 front sheky after 'eky'); switch yes, into 2/4 yes
+    q.o.k.[s|r|d|y].y          ring before 4; ring 1: q.o.k (1 front qokar before 'qok') | ring 4: <d>.y (4 front oteeody after 'dy'); switch yes, into 2/4 yes
+    [s|r|d|y].k.y              ring before 4; ring 1: <d> (1 front dal before 'd') | ring 4: k.y (4 front sheky after 'ky'); switch yes, into 2/4 no
+  f66r (canon): bench in <> as read on the wheel; pieces in order with their ring; ring before = previous word's last piece
+    e.e.[k].y                  ring before 1; ring 3: e.e (3 front chety before 'ch') | ring 1: <k>.<e>.<e>.y (1 front okeey after 'keey'); switch yes, into 2/4 no
+    [s|r|d|y].e.k.y            ring before 1; ring 4: <d>.<e>.<e>.e.k.y (4 front sheky); switch yes, into 2/4 yes
+    [s|r|d|y].k.y              ring before 4; ring 1: <d>.<e>.<e> (1 front sh) | ring 4: k.y (4 front sheky after 'ky'); switch yes, into 2/4 no
+    [s|r|d|y].[t].y            ring before -; ring 4: d.e.e.<e> (4 front sheky before 'she') | ring 1: <t>.<e>.y (1 front otey after 'tey'); switch yes, into 2/4 no
+
+==============================================================================================================
+DECISION (the rules of the headers)
+  mark any: no  hand 1: no  hand 2: no  hand 3: no
+  mark 24: no  hand 1: no  hand 2: no  hand 3: no
+  canon any: undecided  hand 1: weak  hand 2: no  hand 3: weak
+  canon 24: under resolution (checks failed: K1)  hand 1: weak  hand 2: weak  hand 3: weak
+  [2012 s]
