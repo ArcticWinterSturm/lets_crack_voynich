@@ -1,6 +1,6 @@
-box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
 CONTROL box.control 0.1: icount_instruction E
-registered 2026-10-27T17:48:44Z before any measurement; rule sha256 8253c90f41f34da9ddc011fce1e4e896a3860dbc5197d651c3948a57eb698d8d
+registered 2026-10-27T23:23:33Z before any measurement; rule sha256 04a770306dec9dddd86bbbde3d05f7db477ef38408742f13209c075a239b90e0
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -55,7 +55,12 @@ BEGIN REGISTRATION
  },
  "script": "icount_instruction.py",
  "script sha256": "9dc48cda9393ae21c3f134044e10eba818b70f3d715a87b59e063074a2313504",
- "seed": 2651
+ "seed": 2651,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
 }
 END REGISTRATION
 prediction (written before the run):
@@ -73,7 +78,7 @@ changes of the tool after an earlier look (known before this run):
   none
 
 CONTROL box.control 0.1: icount_instruction K
-registered 2026-10-27T17:48:44Z before any measurement; rule sha256 f8ea34667f19874a5f9ca5fbd334d6874bc46063bca9b6ffe56bc4718f57e875
+registered 2026-10-27T23:23:33Z before any measurement; rule sha256 7d46a990f39d48b185b7c74d9cdf1959bd8f8f214e6afb2aabfa0059dcd252eb
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -120,7 +125,12 @@ BEGIN REGISTRATION
  },
  "script": "icount_instruction.py",
  "script sha256": "9dc48cda9393ae21c3f134044e10eba818b70f3d715a87b59e063074a2313504",
- "seed": 2652
+ "seed": 2652,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
 }
 END REGISTRATION
 prediction (written before the run):
@@ -138,7 +148,7 @@ changes of the tool after an earlier look (known before this run):
   none
 
 CONTROL box.control 0.1: icount_instruction step
-registered 2026-10-27T17:48:44Z before any measurement; rule sha256 062014c8c6652f3ded893e54d14f2e5d8c0e12e184b566a205045023c63651da
+registered 2026-10-27T23:23:33Z before any measurement; rule sha256 1f57524381d767fb0f5beddf27489f7cf75865780987b84520f16c83ce977ccc
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -187,7 +197,12 @@ BEGIN REGISTRATION
  },
  "script": "icount_instruction.py",
  "script sha256": "9dc48cda9393ae21c3f134044e10eba818b70f3d715a87b59e063074a2313504",
- "seed": 2653
+ "seed": 2653,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
 }
 END REGISTRATION
 prediction (written before the run):
@@ -205,7 +220,7 @@ changes of the tool after an earlier look (known before this run):
   none
 
 CONTROL box.control 0.1: icount_instruction ring
-registered 2026-10-27T17:48:44Z before any measurement; rule sha256 a37677b7bbfac452f295e34148517966de01eed1cdc3571196c1d29bd7ca9190
+registered 2026-10-27T23:23:33Z before any measurement; rule sha256 2c18923db7c34411c06b7cff2cf27074a39fac48743a1e806331c8caf3a6a045
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -254,7 +269,12 @@ BEGIN REGISTRATION
  },
  "script": "icount_instruction.py",
  "script sha256": "9dc48cda9393ae21c3f134044e10eba818b70f3d715a87b59e063074a2313504",
- "seed": 2654
+ "seed": 2654,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
 }
 END REGISTRATION
 prediction (written before the run):
@@ -286,7 +306,7 @@ J (descriptive, no verdict): within-page tie of i and the ending; N1 = i permute
 
 ==============================================================================================================
 PART 2, 3: the wheel (box.wheel, discs 12|34, thread, <= 2 pieces of one line, fewest pieces)
-  rings of the next word (inner pairs, all hands): 1+3 728  3 369  1 369  1+4 306  0+1 164  0 136  2+3 93  3+4 90  4 71  1+2 59  [137 s]
+  rings of the next word (inner pairs, all hands): 1+3 738  1 380  3 374  1+4 319  0+1 170  0 135  3+4 90  2+3 88  4 71  1+2 60  [146 s]
 
 ==============================================================================================================
 CONTROL TABLE (icount_instruction E): candidates as median [min max] over their texts; manuscript rows as measured
@@ -314,7 +334,7 @@ VERDICT (rule: z >= 3 per unit)
   hand 2               value +4.184  power 0.03, effect seen at power 0.03956 = 1.72 of the reference  -> holds (z >= 3)
   hand 3               value +10.89  power 0.06, effect seen at power 0.03047 = 1.32 of the reference  -> holds (z >= 3)
   VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
-  rule sha256 8253c90f41f34da9ddc011fce1e4e896a3860dbc5197d651c3948a57eb698d8d, registered 2026-10-27T17:48:44Z; 54 rows, 251 s
+  rule sha256 04a770306dec9dddd86bbbde3d05f7db477ef38408742f13209c075a239b90e0, registered 2026-10-27T23:23:33Z; 54 rows, 264 s
 
 ==============================================================================================================
 CONTROL TABLE (icount_instruction K): candidates as median [min max] over their texts; manuscript rows as measured
@@ -345,115 +365,115 @@ VERDICT (rule: |z| >= 3 per unit)
   hand 2               value +2.78  power 0.13, effect seen at power 0.5294 = 1.03 of the reference  -> weak (power 0.13 under 0.8)
   hand 3               value +2.974  power 0.07, effect seen at power 0.6313 = 1.23 of the reference  -> weak (power 0.07 under 0.8)
   VERDICT: undecided
-  rule sha256 f8ea34667f19874a5f9ca5fbd334d6874bc46063bca9b6ffe56bc4718f57e875, registered 2026-10-27T17:48:44Z; 88 rows, 251 s
+  rule sha256 7d46a990f39d48b185b7c74d9cdf1959bd8f8f214e6afb2aabfa0059dcd252eb, registered 2026-10-27T23:23:33Z; 88 rows, 264 s
 
 ==============================================================================================================
 CONTROL TABLE (icount_instruction step): candidates as median [min max] over their texts; manuscript rows as measured
   row                          texts                     tokens                     placed                    movable                       real                  null mean                         sd                     excess                          z
-  plant step                      12              789 [694 999]              496 [430 627]              222 [106 326]     0.0531 [0.0366 0.0679]     0.0508 [0.0365 0.0649]     0.0044 [0.0037 0.0059]    0.0020 [-0.0025 0.0109]     0.4296 [-0.4653 2.561]
-  plant ring                      12              702 [568 851]              419 [337 521]     50.500 [10.000 84.000]     0.0840 [0.0630 0.1361]     0.0824 [0.0552 0.1288]     0.0038 [0.0005 0.0071]    0.0028 [-0.0005 0.0111]     0.8507 [-0.9777 2.064]
-  plant neg                       12             832 [671 1000]              513 [415 621]           114 [33.000 188]     0.0455 [0.0292 0.0756]     0.0449 [0.0346 0.0782]     0.0033 [0.0009 0.0052]   -0.0013 [-0.0080 0.0089]     -0.7010 [-1.730 1.707]
-  shuffled                        12            1096 [907 1794]             729 [625 1092]           174 [93.000 250]     0.0288 [0.0206 0.0390]     0.0309 [0.0229 0.0365]     0.0025 [0.0015 0.0052]   -0.0005 [-0.0041 0.0025]    -0.1750 [-1.491 0.8496]
-  hand 1                           1                        770                        544                     97.000                     0.0449                     0.0522                     0.0043                    -0.0073                     -1.690
-  hand 2                           1                       1060                        794                        323                     0.0406                     0.0467                     0.0048                    -0.0062                     -1.288
-  hand 3                           1                       1698                       1171                        483                     0.0290                     0.0282                     0.0025                     0.0008                     0.3142
-  hand 1 all pairs (beside)        1                       1263                        869                        186                     0.0386                     0.0413                     0.0032                    -0.0028                    -0.8805
-  hand 1 rs_hook (beside)          1                        773                        544                     97.000                     0.0449                     0.0519                     0.0039                    -0.0070                     -1.766
-  hand 2 all pairs (beside)        1                       1525                       1151                        505                     0.0309                     0.0340                     0.0031                    -0.0031                     -1.018
-  hand 2 rs_hook (beside)          1                       1062                        794                        325                     0.0406                     0.0462                     0.0047                    -0.0056                     -1.191
-  hand 3 all pairs (beside)        1                       2340                       1606                        647                     0.0217                     0.0197                     0.0021                     0.0019                     0.9300
-  hand 3 rs_hook (beside)          1                       1703                       1171                        483                     0.0290                     0.0279                     0.0025                     0.0012                     0.4659
+  plant step                      12              789 [694 999]              498 [431 634]              222 [106 329]     0.0525 [0.0361 0.0672]     0.0514 [0.0362 0.0637]     0.0044 [0.0031 0.0055]    0.0011 [-0.0026 0.0122]     0.2738 [-0.6078 3.439]
+  plant ring                      12              702 [568 851]              421 [338 522]     50.500 [10.000 84.000]     0.0862 [0.0606 0.1411]     0.0815 [0.0551 0.1327]     0.0039 [0.0005 0.0072]    0.0031 [-0.0009 0.0110]     0.9895 [-0.9777 1.804]
+  plant neg                       12             832 [671 1000]              516 [418 623]           115 [33.000 190]     0.0468 [0.0281 0.0828]     0.0461 [0.0334 0.0853]     0.0032 [0.0009 0.0051]   -0.0009 [-0.0084 0.0079]     -0.4859 [-1.806 1.537]
+  shuffled                        12            1096 [907 1794]             748 [638 1130]           182 [96.000 266]     0.0285 [0.0208 0.0420]     0.0287 [0.0237 0.0392]     0.0024 [0.0008 0.0043]    0.0000 [-0.0066 0.0028]     0.0217 [-1.829 0.9745]
+  hand 1                           1                        770                        561                        103                     0.0386                     0.0459                     0.0041                    -0.0072                     -1.760
+  hand 2                           1                       1060                        809                        328                     0.0436                     0.0480                     0.0041                    -0.0044                     -1.070
+  hand 3                           1                       1698                       1185                        485                     0.0347                     0.0304                     0.0027                     0.0044                      1.647
+  hand 1 all pairs (beside)        1                       1263                        889                        193                     0.0325                     0.0357                     0.0028                    -0.0032                     -1.115
+  hand 1 rs_hook (beside)          1                        773                        561                        103                     0.0386                     0.0458                     0.0045                    -0.0071                     -1.586
+  hand 2 all pairs (beside)        1                       1525                       1168                        510                     0.0306                     0.0330                     0.0031                    -0.0024                    -0.7783
+  hand 2 rs_hook (beside)          1                       1062                        809                        330                     0.0436                     0.0477                     0.0042                    -0.0041                    -0.9724
+  hand 3 all pairs (beside)        1                       2340                       1629                        649                     0.0264                     0.0222                     0.0025                     0.0042                      1.675
+  hand 3 rs_hook (beside)          1                       1703                       1185                        485                     0.0347                     0.0309                     0.0027                     0.0039                      1.413
 
 CHECKS (fixed in the registration)
-  K1         z >= 3 over plant step (median): median +0.4296 of 12  -> FAIL
+  K1         z >= 3 over plant step (median): median +0.2738 of 12  -> FAIL
   K2         z >= 3 over plant neg, shuffled (at most 0.1): 0 of 24 satisfy it  -> pass
 
 POWER: the effect to see = 0.5 x the median excess of 'plant step', at power 0.8, against each unit's null sd (sd)
 
 VERDICT (rule: z >= 3 per unit)
-  hand 1               value -1.69  power 0.00, effect seen at power 0.01656 = 8.26 of the reference  -> weak (power 0.00 under 0.8)
-  hand 2               value -1.288  power 0.00, effect seen at power 0.01836 = 9.16 of the reference  -> weak (power 0.00 under 0.8)
-  hand 3               value +0.3142  power 0.00, effect seen at power 0.009789 = 4.88 of the reference  -> weak (power 0.00 under 0.8)
+  hand 1               value -1.76  power 0.00, effect seen at power 0.01575 = 14.04 of the reference  -> weak (power 0.00 under 0.8)
+  hand 2               value -1.07  power 0.00, effect seen at power 0.01576 = 14.05 of the reference  -> weak (power 0.00 under 0.8)
+  hand 3               value +1.647  power 0.00, effect seen at power 0.01021 = 9.10 of the reference  -> weak (power 0.00 under 0.8)
   VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
-  rule sha256 062014c8c6652f3ded893e54d14f2e5d8c0e12e184b566a205045023c63651da, registered 2026-10-27T17:48:44Z; 57 rows, 251 s
+  rule sha256 1f57524381d767fb0f5beddf27489f7cf75865780987b84520f16c83ce977ccc, registered 2026-10-27T23:23:33Z; 57 rows, 264 s
 
 ==============================================================================================================
 CONTROL TABLE (icount_instruction ring): candidates as median [min max] over their texts; manuscript rows as measured
   row                          texts                     tokens                     placed                    movable                       real                  null mean                         sd                     excess                          z
-  plant step                      12              789 [694 999]              496 [430 627]              368 [206 536]     0.0390 [0.0262 0.0564]     0.0360 [0.0256 0.0540]     0.0067 [0.0037 0.0093]    0.0033 [-0.0034 0.0113]     0.5026 [-0.9045 1.691]
-  plant ring                      12              702 [568 851]              419 [337 521]           236 [95.000 358]     0.1829 [0.1427 0.2196]     0.1101 [0.0804 0.1744]     0.0141 [0.0096 0.0194]     0.0577 [0.0125 0.1004]        4.249 [1.302 7.389]
-  plant neg                       12             832 [671 1000]              513 [415 621]              326 [130 481]     0.0477 [0.0382 0.0615]     0.0447 [0.0340 0.0683]     0.0064 [0.0042 0.0080]    0.0047 [-0.0068 0.0110]     0.7194 [-0.9467 1.907]
-  shuffled                        12            1096 [907 1794]             729 [625 1092]              548 [348 938]     0.0309 [0.0211 0.0529]     0.0305 [0.0205 0.0450]     0.0052 [0.0034 0.0066]    0.0033 [-0.0022 0.0079]     0.5227 [-0.4358 1.854]
-  hand 1                           1                        770                        544                        309                     0.0359                     0.0435                     0.0064                    -0.0077                     -1.195
-  hand 2                           1                       1060                        794                        673                     0.0310                     0.0351                     0.0062                    -0.0041                    -0.6595
-  hand 3                           1                       1698                       1171                       1035                     0.0347                     0.0214                     0.0036                     0.0133                      3.742
-  hand 1 all pairs (beside)        1                       1263                        869                        563                     0.0318                     0.0348                     0.0065                    -0.0030                    -0.4586
-  hand 1 rs_hook (beside)          1                        773                        544                        309                     0.0359                     0.0436                     0.0065                    -0.0077                     -1.189
-  hand 1 S_dir (ending; sign) (beside)     1                        770                        544                     80.000                     0.0042                     0.0037                     0.0011                     0.0004                     0.4006
-  hand 1 S_dir rs_hook (beside)     1                        773                        544                     80.000                     0.0042                     0.0037                     0.0011                     0.0005                     0.4707
-  hand 2 all pairs (beside)        1                       1525                       1151                        999                     0.0189                     0.0226                     0.0042                    -0.0037                    -0.8779
-  hand 2 rs_hook (beside)          1                       1062                        794                        675                     0.0310                     0.0353                     0.0059                    -0.0043                    -0.7304
-  hand 2 S_dir (ending; sign) (beside)     1                       1060                        794                        253                     0.0055                     0.0047                     0.0013                     0.0008                     0.6062
-  hand 2 S_dir rs_hook (beside)     1                       1062                        794                        253                     0.0055                     0.0049                     0.0012                     0.0006                     0.4643
-  hand 3 all pairs (beside)        1                       2340                       1606                       1452                     0.0254                     0.0169                     0.0030                     0.0085                      2.805
-  hand 3 rs_hook (beside)          1                       1703                       1171                       1035                     0.0347                     0.0216                     0.0039                     0.0131                      3.372
-  hand 3 S_dir (ending; sign) (beside)     1                       1698                       1171                        388                     0.0027                     0.0023                     0.0005                     0.0003                     0.7280
-  hand 3 S_dir rs_hook (beside)     1                       1703                       1171                        388                     0.0027                     0.0023                     0.0005                     0.0003                     0.7490
+  plant step                      12              789 [694 999]              498 [431 634]              371 [206 543]     0.0401 [0.0258 0.0575]     0.0372 [0.0286 0.0543]     0.0070 [0.0037 0.0106]    0.0044 [-0.0029 0.0097]     0.5619 [-0.7653 1.496]
+  plant ring                      12              702 [568 851]              421 [338 522]           237 [95.000 358]     0.1846 [0.1446 0.2172]     0.1103 [0.0804 0.1725]     0.0137 [0.0098 0.0176]     0.0578 [0.0084 0.1001]       4.116 [0.8545 7.521]
+  plant neg                       12             832 [671 1000]              516 [418 623]              328 [131 484]     0.0502 [0.0372 0.0710]     0.0453 [0.0347 0.0772]     0.0067 [0.0044 0.0080]    0.0044 [-0.0067 0.0129]      0.6371 [-1.117 2.120]
+  shuffled                        12            1096 [907 1794]             748 [638 1130]              563 [352 975]     0.0307 [0.0195 0.0469]     0.0291 [0.0194 0.0401]     0.0051 [0.0037 0.0066]    0.0029 [-0.0053 0.0067]      0.5013 [-1.023 1.556]
+  hand 1                           1                        770                        561                        318                     0.0339                     0.0409                     0.0067                    -0.0071                     -1.051
+  hand 2                           1                       1060                        809                        684                     0.0317                     0.0350                     0.0065                    -0.0032                    -0.5033
+  hand 3                           1                       1698                       1185                       1050                     0.0349                     0.0215                     0.0036                     0.0134                      3.679
+  hand 1 all pairs (beside)        1                       1263                        889                        580                     0.0308                     0.0349                     0.0063                    -0.0040                    -0.6395
+  hand 1 rs_hook (beside)          1                        773                        561                        318                     0.0339                     0.0416                     0.0069                    -0.0077                     -1.108
+  hand 1 S_dir (ending; sign) (beside)     1                        770                        561                     84.000                     0.0055                     0.0048                     0.0012                     0.0007                     0.6285
+  hand 1 S_dir rs_hook (beside)     1                        773                        561                     84.000                     0.0055                     0.0049                     0.0011                     0.0006                     0.5478
+  hand 2 all pairs (beside)        1                       1525                       1168                       1015                     0.0170                     0.0214                     0.0043                    -0.0044                     -1.025
+  hand 2 rs_hook (beside)          1                       1062                        809                        686                     0.0317                     0.0350                     0.0062                    -0.0032                    -0.5204
+  hand 2 S_dir (ending; sign) (beside)     1                       1060                        809                        260                     0.0037                     0.0028                     0.0011                     0.0009                     0.8110
+  hand 2 S_dir rs_hook (beside)     1                       1062                        809                        260                     0.0037                     0.0029                     0.0011                     0.0007                     0.6663
+  hand 3 all pairs (beside)        1                       2340                       1629                       1476                     0.0248                     0.0172                     0.0030                     0.0076                      2.479
+  hand 3 rs_hook (beside)          1                       1703                       1185                       1050                     0.0349                     0.0214                     0.0039                     0.0135                      3.500
+  hand 3 S_dir (ending; sign) (beside)     1                       1698                       1185                        390                     0.0016                     0.0016                     0.0004                    -0.0001                    -0.1830
+  hand 3 S_dir rs_hook (beside)     1                       1703                       1185                        390                     0.0016                     0.0016                     0.0004                    -0.0001                    -0.1258
 
 CHECKS (fixed in the registration)
-  K1         z >= 3 over plant ring (median): median +4.249 of 12  -> pass
+  K1         z >= 3 over plant ring (median): median +4.116 of 12  -> pass
   K2         z >= 3 over plant neg, shuffled (at most 0.1): 0 of 24 satisfy it  -> pass
 
 POWER: the effect to see = 0.5 x the median excess of 'plant ring', at power 0.8, against each unit's null sd (sd)
 
 VERDICT (rule: z >= 3 per unit)
-  hand 1               value -1.195  power 0.93, effect seen at power 0.0246 = 0.43 of the reference  -> no (not z >= 3, power 0.93)
-  hand 2               value -0.6595  power 0.95, effect seen at power 0.0239 = 0.41 of the reference  -> no (not z >= 3, power 0.95)
-  hand 3               value +3.742  power 1.00, effect seen at power 0.01364 = 0.24 of the reference  -> holds (z >= 3)
+  hand 1               value -1.051  power 0.90, effect seen at power 0.02587 = 0.45 of the reference  -> no (not z >= 3, power 0.90)
+  hand 2               value -0.5033  power 0.93, effect seen at power 0.02479 = 0.43 of the reference  -> no (not z >= 3, power 0.93)
+  hand 3               value +3.679  power 1.00, effect seen at power 0.01397 = 0.24 of the reference  -> holds (z >= 3)
   VERDICT: undecided
-  rule sha256 a37677b7bbfac452f295e34148517966de01eed1cdc3571196c1d29bd7ca9190, registered 2026-10-27T17:48:44Z; 63 rows, 251 s
+  rule sha256 2c18923db7c34411c06b7cff2cf27074a39fac48743a1e806331c8caf3a6a045, registered 2026-10-27T23:23:33Z; 63 rows, 264 s
 
 ==============================================================================================================
 PART 4: tokens on the wheel, in the wheel's letters (the a family one sign)
   hand 1: number of i x rings of the next word (placed tokens)
     i       r1+3        r3        r1      r1+4      r0+1      r2+3
-    1         26        34        15        10         4         2
-    2        134        79        66        53        33        27
+    1         28        34        15        12         4         2
+    2        131        80        73        63        34        25
     3          4         1         2         0         1         0
     a.t.aiin                 -> s.e.e.o.l          delta  +3 clicks, next rings 0+3; anchor 1 front a + 3 front tchor before 't'  [theta 158.55..160.35; theta - turn1 181.95..190.40]; next 3 front sh + centre front olkeedal before 'ol'  [theta - turn1 199.93..203.45]
     o.d.aiin                 -> s.e.e.o.t.e.e.o    delta  +2 clicks, next rings 1+4; anchor 4 front oteeody before 'o' + 3 front daiin  [theta - turn1 248.85..253.35]; next 1 front sh + 4 front oteeody before 'oteeo'  [theta 55.40..58.45; theta - turn1 259.80..266.85]
     d.aiin                   -> d.y                delta  +0 clicks, next rings 1; anchor 3 front chedaiin after 'daiin'  [theta - turn1 106.75..108.90]; next 1 front dshdy after 'dy'  [theta 124.90..128.20]
-    y.t.e.ain                -> o.d.al             delta  -4 clicks, next rings 3; anchor 1 front dshdy after 'y' + 4 front teodar before 'te'  [theta 127.40..130.30; theta - turn1 179.50..185.75]; next 3 front deeodal after 'odal'  [theta - turn1 157.95..162.20]
+    o.k.aiin                 -> e.e.k.e.e.y        delta  -2 clicks, next rings 1+3; anchor 1 front okeey before 'ok' + 3 front chedaiin after 'aiin'  [theta 203.90..206.75; theta - turn1 107.05..119.95]; next 3 front chedaiin before 'ch' + 1 front okeey after 'keey'  [theta 202.30..204.85; theta - turn1 102.40..107.05]
     aiin                     -> e.e.aiin           delta  +0 clicks, next rings 1+3; anchor 1 front opaiin after 'aiin'  [theta 167.35..174.70]; next 3 front chedaiin before 'ch' + 1 front opaiin after 'aiin'  [theta 167.35..174.70; theta - turn1 102.40..107.05]
-    e.e.aiin                 -> y.k.e.e.y          delta  +4 clicks, next rings 0+1; anchor 3 front chety before 'ch' + 1 front opaiin after 'aiin'  [theta 167.35..174.70; theta - turn1 130.95..135.65]; next centre front oparairdly after 'y' + 1 front okeey after 'keey'  [theta 202.30..204.85; theta - turn1 150.18..157.69]
-    q.o.d.aiin               -> e.e.o.l            delta -13 clicks, next rings 3; anchor 1 front qokar before 'qo' + 3 front chedaiin after 'daiin'  [theta 224.15..226.25; theta - turn1 106.75..108.90]; next 3 front lkeeol after 'eeol'  [theta - turn1 35.25..39.05]
-    d.aiin                   -> o.t.al             delta  +5 clicks, next rings 3; anchor 3 front daiin  [theta - turn1 242.25..253.35]; next 3 front otal  [theta - turn1 267.70..278.00]
+    q.o.aiin                 -> t.e.e.y            delta  -4 clicks, next rings 2+3; anchor 1 front qokar before 'qo' + 4 front aiin  [theta 224.15..226.25; theta - turn1 337.15..348.35]; next 2 front e + 3 front otey after 'tey'  [theta 209.60..212.40; theta - turn1 316.60..322.25]
+    d.aiin                   -> t.e.e.e.o.d.y      delta  +1 clicks, next rings 2+4; anchor 3 front daiin  [theta - turn1 242.25..253.35]; next 2 front e + 4 front oteeody after 'teeody'  [theta 125.10..127.70; theta - turn1 248.85..256.05]
+    e.e.e.o.d.aiin           -> o.t.y              delta  +0 clicks, next rings 1; anchor 4 front e + 3 front okeeod after 'eeod'  [theta - turn1 10.20..12.35]; next 1 front oty  [theta 143.80..147.70]
   hand 2: number of i x rings of the next word (placed tokens)
     i       r1+3        r1      r1+4        r3      r0+1        r0
-    1         99        48        50        30        19        27
-    2        110        59        47        64        37        30
-    3          4         3         1         3         2         1
+    1         99        50        49        30        20        27
+    2        114        61        47        64        40        30
+    3          6         3         1         3         1         1
     o.d.aiir                 -> q.o.y              delta +17 clicks, next rings 1+3; anchor 3 front o + 1 front daiir  [theta 104.55..111.60; theta - turn1 26.45..28.95]; next 1 front qokar before 'qo' + 3 front chety after 'y'  [theta 224.15..226.25; theta - turn1 135.65..141.60]
-    k.aiin                   -> e.e.k.y            delta  -3 clicks, next rings 2+4; anchor 1 front k + 3 front daiin after 'aiin'  [theta 284.60..287.40; theta - turn1 242.25..253.35]; next 2 front e + 4 front sheky after 'eky'  [theta 293.00..296.00; theta - turn1 228.85..237.45]
+    aiir                     -> o.k.al.d.y         delta  +0 clicks, next rings 0+3; anchor 1 front daiir after 'aiir'  [theta 104.55..111.60]; next 3 front o + centre front arkaldy after 'kaldy'  [theta - turn1 355.60..355.93]
     q.o.k.ain                -> t.y                delta  +4 clicks, next rings 3; anchor 1 front qokar before 'qok' + 3 front chedaiin after 'aiin'  [theta 224.60..231.45; theta - turn1 107.05..119.95]; next 3 front chety after 'ty'  [theta - turn1 133.60..139.75]
-    q.o.k.aiin               -> e.e.e.k.e.e.y      delta  -1 clicks, next rings 1+3; anchor 1 front qokar before 'qok' + 3 front chedaiin after 'aiin'  [theta 224.60..231.45; theta - turn1 107.05..119.95]; next 3 front chedaiin before 'che' + 1 front okeey after 'keey'  [theta 202.30..204.85; theta - turn1 106.75..108.90]
-    e.e.e.o.k.ain            -> d.y                delta  -3 clicks, next rings 1; anchor 3 front chedaiin before 'che' + 1 front okeey before 'ok'  [theta 203.90..206.75; theta - turn1 106.75..108.90]; next 1 front karody after 'dy'  [theta 187.10..190.80]
-    k.ain                    -> o.l.k.ar           delta  +0 clicks, next rings 0+3; anchor 2 front k + 1 front opaiin after 'aiin'  [theta 167.35..167.45]; next centre front olkeedal before 'olk' + 3 front kedar after 'ar'  [theta - turn1 210.35..210.80]
-    q.o.t.ain                -> e.e.e.d.y          delta  -2 clicks, next rings 3+4; anchor 1 front qokar before 'qo' + 4 front t  [theta 224.15..226.25; theta - turn1 117.65..125.65]; next 3 front chedaiin before 'ched' + 4 front y  [theta - turn1 111.40..114.55]
-    q.o.k.aiin               -> y.k.e.e.y          delta  -4 clicks, next rings 1+4; anchor 1 front qokar before 'qok' + 3 front aiin  [theta 224.60..231.45; theta - turn1 256.10..264.70]; next 4 front sheky after 'y' + 1 front okeey after 'keey'  [theta 202.30..204.85; theta - turn1 237.45..243.85]
+    q.o.k.ain                -> s.e.e.e.e.d.y      delta -17 clicks, next rings 1+3; anchor 1 front qokar before 'qok' + 3 front daiin after 'aiin'  [theta 224.60..231.45; theta - turn1 242.25..253.35]; next 3 front chety before 'ch' + 1 front dshdy after 'shdy'  [theta 123.00..127.40; theta - turn1 130.95..135.65]
+    d.ain                    -> t.e.e.e.r          delta -11 clicks, next rings 1+3; anchor 3 front daiin  [theta - turn1 242.25..253.35]; next 3 front tchor before 'tch' + 1 front sher after 'er'  [theta 289.00..293.40; theta - turn1 184.35..191.10]
+    q.o.k.ain                -> o.r                delta  -2 clicks, next rings 0; anchor 1 front qokar before 'qok' + 3 front daiin after 'aiin'  [theta 224.60..231.45; theta - turn1 242.25..253.35]; next centre front ocfhor after 'or'  [theta - turn1 235.30..241.32]
+    q.o.k.aiin               -> o.k.aiin           delta  +0 clicks, next rings 0+3; anchor 1 front qokar before 'qok' + 3 front chedaiin after 'aiin'  [theta 224.60..231.45; theta - turn1 107.05..119.95]; next centre front okeely on the line 'ok' + 3 front chedaiin after 'aiin'  [theta - turn1 114.89..116.86]
+    o.l.ain                  -> ar                 delta  +2 clicks, next rings 0; anchor 1 front ofol after 'ol' + 4 front aiin  [theta 62.60..65.75; theta - turn1 337.15..348.35]; next centre front arkaldy on the line 'ar'  [theta - turn1 347.10..355.93]
   hand 3: number of i x rings of the next word (placed tokens)
-    i       r1+3        r1        r3      r1+4        r0      r0+1
-    1        141        74        73        50        42        19
-    2        201        99        82        89        26        48
-    3          9         3         3         6         0         1
+    i       r1+3        r1        r3      r1+4      r0+1        r0
+    1        146        75        74        49        20        42
+    2        203        98        85        91        49        26
+    3          7         3         3         7         1         0
     d.e.e.air                -> am                 delta -11 clicks, next rings 1; anchor 3 front deeodal before 'dee' + 1 front daiir after 'aiir'  [theta 104.55..111.60; theta - turn1 157.95..162.20]; next 1 front rkedam after 'am'  [theta 47.65..52.45]
-    q.o.k.aiin               -> o.l                delta  -8 clicks, next rings 0; anchor 1 front qokar before 'qok' + 3 front daiin after 'aiin'  [theta 224.60..231.45; theta - turn1 242.25..253.35]; next centre front olkeedal before 'ol'  [theta - turn1 199.93..207.87]
-    l.aiiin                  -> o.d.aiin           delta  +1 clicks, next rings 3+4; anchor 1 front l + 3 front daiin after 'aiin'  [theta 254.55..256.45; theta - turn1 242.25..253.35]; next 4 front oteeody before 'o' + 3 front daiin  [theta - turn1 248.85..253.35]
-    aiin                     -> o.k.e.e.d.y        delta  +1 clicks, next rings 1+4; anchor 3 front aiin  [theta - turn1 256.10..264.70]; next 1 front okees before 'okee' + 4 front oteeody after 'dy'  [theta 347.40..350.15; theta - turn1 259.80..266.85]
-    d.aiin                   -> y                  delta  +0 clicks, next rings 1; anchor 3 front chedaiin after 'daiin'  [theta - turn1 106.75..108.90]; next 1 front dshdy after 'y'  [theta 127.40..130.30]
+    o.k.aiin                 -> s.e.e.e.d.y        delta  +0 clicks, next rings 1+2; anchor centre front okeely on the line 'ok' + 3 front chedaiin after 'aiin'  [theta - turn1 114.89..116.86]; next 2 front e + 1 front dshdy after 'shdy'  [theta 125.10..127.40]
+    ain                      -> k.e.e.e.e.y        delta  -2 clicks, next rings 1+3; anchor 3 front chedaiin after 'aiin'  [theta - turn1 107.05..119.95]; next 3 front chedaiin before 'ch' + 1 front okeey after 'keey'  [theta 202.30..204.85; theta - turn1 102.40..107.05]
+    o.s.aiin                 -> o.k.al             delta -11 clicks, next rings 1; anchor 3 front aros after 'os' + 1 front saiin after 'aiin'  [theta 297.55..306.10; theta - turn1 77.50..85.05]; next 1 front okal  [theta 240.45..247.10]
+    q.o.l.aiin               -> al                 delta  +3 clicks, next rings 4; anchor 1 front qokar before 'q' + centre front olkeedal before 'ol'  [theta 222.30..224.60; theta - turn1 199.93..207.87]; next 4 front otodal after 'al'  [theta - turn1 213.25..224.05]
     k.ain                    -> e.e.e.d.y          delta  +0 clicks, next rings 3+4; anchor 1 front k + 3 front chedaiin after 'aiin'  [theta 284.60..287.40; theta - turn1 107.05..119.95]; next 3 front chedaiin before 'ched' + 4 front y  [theta - turn1 111.40..114.55]
-    r.l.aiin                 -> e.e.k.e.e.e.y      delta  +2 clicks, next rings 1+3; anchor 1 front r + 4 front l  [theta 198.45..200.15; theta - turn1 126.95..129.95]; next 3 front chety before 'che' + 1 front okeey after 'keey'  [theta 202.30..204.85; theta - turn1 133.60..139.75]
-    e.e.e.e.d.ain            -> o.k.aiin           delta  +1 clicks, next rings 0+3; anchor 2 front e + 3 front chedaiin  [theta 125.10..127.70; theta - turn1 102.40..119.95]; next centre front okeely on the line 'ok' + 3 front chedaiin after 'aiin'  [theta - turn1 114.89..116.86]
+    s.e.e.e.d.air            -> o.t.e.e.d.y        delta  +4 clicks, next rings 1+4; anchor 4 front sheky before 'she' + 1 front daiir  [theta 104.55..111.60; theta - turn1 234.90..240.85]; next 4 front oteeody before 'otee' + 1 front dshdy after 'dy'  [theta 124.90..128.20; theta - turn1 257.25..263.45]
+    e.e.aiin                 -> q.o.k.aiin         delta  +2 clicks, next rings 1+3; anchor 3 front chedaiin before 'ch' + 1 front opaiin after 'aiin'  [theta 167.35..174.70; theta - turn1 102.40..107.05]; next 1 front qokar before 'qok' + 3 front chedaiin after 'aiin'  [theta 224.60..231.45; theta - turn1 107.05..119.95]
   plant ring (hand 2's layout): number of i x rings of the next word (placed tokens)
     i         r1      r1+3        r3      r1+4      r2+3      r3+4
     1         74        27        12        19         4         2
@@ -474,4 +494,4 @@ DECISION (the rules of the headers)
   K: undecided  hands 2+3: holds  hand 1: weak  hand 2: weak  hand 3: weak
   step: under resolution (checks failed: K1)  hand 1: weak  hand 2: weak  hand 3: weak
   ring: undecided  hand 1: no  hand 2: no  hand 3: holds
-  [253 s]
+  [267 s]

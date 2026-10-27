@@ -1,6 +1,6 @@
-box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
 CONTROL box.control 0.1: bench_switch mark any
-registered 2026-10-27T18:43:23Z before any measurement; rule sha256 d5a8d2ad90493086de1686f3ea236fee63dc2f6dc057ffe3ac2f83ae41c4b941
+registered 2026-10-27T22:43:34Z before any measurement; rule sha256 d890682968c8100db525bcdc93c8bc02f64a9744cbd48a7f94622a9c10fa99e4
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -48,8 +48,13 @@ BEGIN REGISTRATION
   ]
  },
  "script": "bench_switch.py",
- "script sha256": "0b68bcff1883eee3491107dcbf2728118e8ad42ada6bce4770ee19a8e502f383",
- "seed": 2741
+ "script sha256": "05502ed2aebf4f6144c749aa006e784ff71dcc4a779864e6284f2cb3bf7a3e79",
+ "seed": 2741,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
 }
 END REGISTRATION
 prediction (written before the run):
@@ -69,7 +74,7 @@ changes of the tool after an earlier look (known before this run):
   none
 
 CONTROL box.control 0.1: bench_switch mark 24
-registered 2026-10-27T18:43:23Z before any measurement; rule sha256 9e5e0878db3e79c8bce59bc48265c9ce5d7d2c65568e67b6a705ab153bc6455e
+registered 2026-10-27T22:43:34Z before any measurement; rule sha256 c9b4268a175b0af543709c5a290bf6c3372d75d614a263f5714bd50d5a5a87f9
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -117,8 +122,13 @@ BEGIN REGISTRATION
   ]
  },
  "script": "bench_switch.py",
- "script sha256": "0b68bcff1883eee3491107dcbf2728118e8ad42ada6bce4770ee19a8e502f383",
- "seed": 2742
+ "script sha256": "05502ed2aebf4f6144c749aa006e784ff71dcc4a779864e6284f2cb3bf7a3e79",
+ "seed": 2742,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
 }
 END REGISTRATION
 prediction (written before the run):
@@ -138,7 +148,7 @@ changes of the tool after an earlier look (known before this run):
   none
 
 CONTROL box.control 0.1: bench_switch canon any
-registered 2026-10-27T18:43:23Z before any measurement; rule sha256 f917682e5eba06edcd260305e91a004055d16477cecbad3d2e4e8e9120670a91
+registered 2026-10-27T22:43:34Z before any measurement; rule sha256 3e0ca4689db029c5b69716343c38aefccbbce403a0dc60d8a80bc43eea7703b7
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -186,8 +196,13 @@ BEGIN REGISTRATION
   ]
  },
  "script": "bench_switch.py",
- "script sha256": "0b68bcff1883eee3491107dcbf2728118e8ad42ada6bce4770ee19a8e502f383",
- "seed": 2751
+ "script sha256": "05502ed2aebf4f6144c749aa006e784ff71dcc4a779864e6284f2cb3bf7a3e79",
+ "seed": 2751,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
 }
 END REGISTRATION
 prediction (written before the run):
@@ -207,7 +222,7 @@ changes of the tool after an earlier look (known before this run):
   none
 
 CONTROL box.control 0.1: bench_switch canon 24
-registered 2026-10-27T18:43:23Z before any measurement; rule sha256 1692613a75d134988c9de0831a7fc0b9e2d5b594f46ce073b64c7cd4209859ec
+registered 2026-10-27T22:43:34Z before any measurement; rule sha256 45f15ba9efbb207c473af7c6173223e551b3e250996fb057b76c10fed90a513b
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -255,8 +270,13 @@ BEGIN REGISTRATION
   ]
  },
  "script": "bench_switch.py",
- "script sha256": "0b68bcff1883eee3491107dcbf2728118e8ad42ada6bce4770ee19a8e502f383",
- "seed": 2752
+ "script sha256": "05502ed2aebf4f6144c749aa006e784ff71dcc4a779864e6284f2cb3bf7a3e79",
+ "seed": 2752,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
 }
 END REGISTRATION
 prediction (written before the run):
@@ -283,107 +303,107 @@ THE TEXT (descriptive)
 
 ==============================================================================================================
 THE MANUSCRIPT
-  hand 1 mark: words 10471, placed 7732, benches 2266, sites kept 8931 (benches 1325)  [111 s]
-  hand 1 canon: words 10471, placed 7619, benches 2266, sites kept 2032 (benches 1199)  [193 s]
-  hand 2 mark: words 10806, placed 7313, benches 2048, sites kept 9707 (benches 1118)  [285 s]
-  hand 2 canon: words 10806, placed 7301, benches 2048, sites kept 1568 (benches 1106)  [360 s]
-  hand 3 mark: words 11703, placed 7556, benches 1626, sites kept 9160 (benches 812)  [433 s]
-  hand 3 canon: words 11703, placed 7511, benches 1626, sites kept 1721 (benches 771)  [534 s]
+  hand 1 mark: words 10471, placed 7880, benches 2266, sites kept 9257 (benches 1350)  [112 s]
+  hand 1 canon: words 10471, placed 7790, benches 2266, sites kept 2197 (benches 1249)  [249 s]
+  hand 2 mark: words 10806, placed 7471, benches 2048, sites kept 10071 (benches 1136)  [362 s]
+  hand 2 canon: words 10806, placed 7464, benches 2048, sites kept 1725 (benches 1128)  [474 s]
+  hand 3 mark: words 11703, placed 7803, benches 1626, sites kept 9650 (benches 837)  [548 s]
+  hand 3 canon: words 11703, placed 7768, benches 1626, sites kept 1948 (benches 804)  [655 s]
 
 ==============================================================================================================
 CONTROL TABLE (bench_switch mark any): candidates as median [min max] over their texts; manuscript rows as measured
   row                          texts                      sites                    benches                    movable                       rate                  null mean                         sd                     excess                          z
-  plant                            6        12356 [12064 13430]            1204 [912 1304]            1046 [860 1108]     0.7633 [0.7445 0.7803]     0.7146 [0.7019 0.7234]     0.0089 [0.0076 0.0113]     0.0461 [0.0274 0.0687]        5.258 [3.611 6.483]
-  plant neg                        6        12303 [12010 13391]            1307 [997 1446]            1248 [967 1293]     0.2823 [0.2559 0.2985]     0.2787 [0.2677 0.2903]     0.0067 [0.0056 0.0077]    0.0020 [-0.0144 0.0112]      0.2728 [-2.482 1.456]
-  dealt                            6           9265 [9060 9857]            1128 [870 1363]            1024 [829 1072]     0.3217 [0.2689 0.3711]     0.3291 [0.2706 0.3650]     0.0096 [0.0059 0.0103]   -0.0028 [-0.0180 0.0066]    -0.2756 [-1.871 0.9485]
-  hand 1                           1                       8931                       1325                        585                     0.6536                     0.6527                     0.0047                     0.0009                     0.1868
-  hand 2                           1                       9707                       1118                        669                     0.5590                     0.5529                     0.0048                     0.0062                      1.276
-  hand 3                           1                       9160                        812                        403                     0.5727                     0.5789                     0.0056                    -0.0062                     -1.107
-  hand 1 rs_hook (beside)          1                       9075                       1358                        606                     0.6524                     0.6485                     0.0048                     0.0039                     0.8250
-  hand 2 rs_hook (beside)          1                       9774                       1121                        672                     0.5531                     0.5475                     0.0044                     0.0055                      1.245
-  hand 3 rs_hook (beside)          1                       9251                        824                        417                     0.5752                     0.5813                     0.0056                    -0.0061                     -1.087
-  f66r (hand 5, paper blocks) (beside)     1                        316                     39.000                     34.000                     0.6410                     0.6572                     0.0313                    -0.0162                    -0.5164
+  plant                            6        12436 [12129 13493]            1210 [916 1316]            1054 [865 1113]     0.7634 [0.7445 0.7811]     0.7143 [0.7048 0.7242]     0.0088 [0.0076 0.0110]     0.0458 [0.0268 0.0682]        5.235 [3.504 6.950]
+  plant neg                        6        12386 [12082 13475]           1312 [1005 1453]            1252 [976 1300]     0.2810 [0.2567 0.2982]     0.2787 [0.2675 0.2893]     0.0066 [0.0057 0.0076]    0.0015 [-0.0131 0.0089]      0.2037 [-2.288 1.533]
+  dealt                            6          9710 [9340 10168]            1151 [890 1390]            1049 [849 1092]     0.3209 [0.2673 0.3699]     0.3255 [0.2651 0.3630]     0.0094 [0.0061 0.0101]   -0.0005 [-0.0151 0.0069]     -0.0449 [-1.609 1.041]
+  hand 1                           1                       9257                       1350                        603                     0.6519                     0.6508                     0.0046                     0.0011                     0.2325
+  hand 2                           1                      10071                       1136                        683                     0.5599                     0.5538                     0.0048                     0.0061                      1.255
+  hand 3                           1                       9650                        837                        443                     0.5627                     0.5703                     0.0056                    -0.0076                     -1.359
+  hand 1 rs_hook (beside)          1                       9397                       1383                        625                     0.6529                     0.6493                     0.0047                     0.0036                     0.7706
+  hand 2 rs_hook (beside)          1                      10138                       1139                        686                     0.5549                     0.5484                     0.0048                     0.0065                      1.366
+  hand 3 rs_hook (beside)          1                       9743                        849                        455                     0.5665                     0.5724                     0.0055                    -0.0058                     -1.055
+  f66r (hand 5, paper blocks) (beside)     1                        319                     39.000                     34.000                     0.6410                     0.6584                     0.0335                    -0.0174                    -0.5191
 
 CHECKS (fixed in the registration)
-  K1         z >= 3 over plant (median): median +5.258 of 6  -> pass
+  K1         z >= 3 over plant (median): median +5.235 of 6  -> pass
   K2         z >= 3 over plant neg, dealt (at most 0.1): 0 of 12 satisfy it  -> pass
 
 POWER: the effect to see = 0.5 x the median excess of 'plant', at power 0.8, against each unit's null sd (sd)
 
 VERDICT (rule: z >= 3 per unit)
-  hand 1               value +0.1868  power 0.97, effect seen at power 0.01816 = 0.39 of the reference  -> no (not z >= 3, power 0.97)
-  hand 2               value +1.276  power 0.96, effect seen at power 0.0186 = 0.40 of the reference  -> no (not z >= 3, power 0.96)
-  hand 3               value -1.107  power 0.87, effect seen at power 0.02152 = 0.47 of the reference  -> no (not z >= 3, power 0.87)
+  hand 1               value +0.2325  power 0.98, effect seen at power 0.01751 = 0.38 of the reference  -> no (not z >= 3, power 0.98)
+  hand 2               value +1.255  power 0.96, effect seen at power 0.01855 = 0.41 of the reference  -> no (not z >= 3, power 0.96)
+  hand 3               value -1.359  power 0.87, effect seen at power 0.0214 = 0.47 of the reference  -> no (not z >= 3, power 0.87)
   VERDICT: no
-  rule sha256 d5a8d2ad90493086de1686f3ea236fee63dc2f6dc057ffe3ac2f83ae41c4b941, registered 2026-10-27T18:43:23Z; 25 rows, 2010 s
+  rule sha256 d890682968c8100db525bcdc93c8bc02f64a9744cbd48a7f94622a9c10fa99e4, registered 2026-10-27T22:43:34Z; 25 rows, 2377 s
 
 ==============================================================================================================
 CONTROL TABLE (bench_switch mark 24): candidates as median [min max] over their texts; manuscript rows as measured
   row                          texts                      sites                    benches                    movable                       rate                  null mean                         sd                     excess                          z
-  plant                            6        12346 [12267 13446]             932 [777 1086]              711 [583 733]     0.3827 [0.3705 0.4103]     0.3289 [0.3115 0.3443]     0.0072 [0.0053 0.0103]     0.0624 [0.0399 0.0797]        7.707 [6.552 8.833]
-  plant neg                        6        12200 [12029 13314]           1264 [1028 1427]           1200 [1004 1265]     0.0414 [0.0331 0.0456]     0.0411 [0.0367 0.0475]     0.0038 [0.0033 0.0045]   -0.0007 [-0.0079 0.0043]     -0.2116 [-1.760 1.323]
-  dealt                            6           9265 [9060 9857]            1128 [870 1363]            1024 [829 1072]     0.0952 [0.0633 0.1020]     0.0894 [0.0639 0.1009]     0.0066 [0.0040 0.0072]    0.0015 [-0.0048 0.0081]      0.3354 [-1.205 1.224]
-  hand 1                           1                       8931                       1325                        585                     0.2302                     0.2297                     0.0036                     0.0005                     0.1306
-  hand 2                           1                       9707                       1118                        669                     0.1100                     0.1040                     0.0039                     0.0060                      1.551
-  hand 3                           1                       9160                        812                        403                     0.1379                     0.1359                     0.0043                     0.0020                     0.4639
-  hand 1 rs_hook (beside)          1                       9075                       1358                        606                     0.2253                     0.2230                     0.0035                     0.0023                     0.6571
-  hand 2 rs_hook (beside)          1                       9774                       1121                        672                     0.1133                     0.1079                     0.0036                     0.0054                      1.509
-  hand 3 rs_hook (beside)          1                       9251                        824                        417                     0.1323                     0.1307                     0.0045                     0.0016                     0.3603
-  f66r (hand 5, paper blocks) (beside)     1                        316                     39.000                     34.000                     0.1795                     0.1864                     0.0247                    -0.0069                    -0.2779
+  plant                            6        12416 [12323 13499]             935 [778 1089]              712 [585 735]     0.3812 [0.3720 0.4064]     0.3286 [0.3098 0.3432]     0.0072 [0.0054 0.0102]     0.0616 [0.0395 0.0775]        7.501 [6.725 8.915]
+  plant neg                        6        12272 [12084 13370]           1269 [1030 1431]           1205 [1007 1268]     0.0417 [0.0340 0.0468]     0.0418 [0.0370 0.0476]     0.0039 [0.0032 0.0046]   -0.0004 [-0.0071 0.0043]     -0.1115 [-1.607 1.319]
+  dealt                            6          9710 [9340 10168]            1151 [890 1390]            1049 [849 1092]     0.0922 [0.0624 0.1030]     0.0861 [0.0628 0.1015]     0.0068 [0.0037 0.0069]    0.0006 [-0.0037 0.0093]      0.1507 [-1.001 1.370]
+  hand 1                           1                       9257                       1350                        603                     0.2296                     0.2275                     0.0038                     0.0021                     0.5714
+  hand 2                           1                      10071                       1136                        683                     0.1004                     0.0966                     0.0036                     0.0038                      1.045
+  hand 3                           1                       9650                        837                        443                     0.1231                     0.1224                     0.0043                     0.0007                     0.1615
+  hand 1 rs_hook (beside)          1                       9397                       1383                        625                     0.2249                     0.2220                     0.0035                     0.0029                     0.8241
+  hand 2 rs_hook (beside)          1                      10138                       1139                        686                     0.1027                     0.0989                     0.0037                     0.0038                      1.012
+  hand 3 rs_hook (beside)          1                       9743                        849                        455                     0.1201                     0.1196                     0.0044                     0.0006                     0.1347
+  f66r (hand 5, paper blocks) (beside)     1                        319                     39.000                     34.000                     0.1795                     0.1850                     0.0237                    -0.0055                    -0.2316
 
 CHECKS (fixed in the registration)
-  K1         z >= 3 over plant (median): median +7.707 of 6  -> pass
+  K1         z >= 3 over plant (median): median +7.501 of 6  -> pass
   K2         z >= 3 over plant neg, dealt (at most 0.1): 0 of 12 satisfy it  -> pass
 
 POWER: the effect to see = 0.5 x the median excess of 'plant', at power 0.8, against each unit's null sd (sd)
 
 VERDICT (rule: z >= 3 per unit)
-  hand 1               value +0.1306  power 1.00, effect seen at power 0.01394 = 0.22 of the reference  -> no (not z >= 3, power 1.00)
-  hand 2               value +1.551  power 1.00, effect seen at power 0.01496 = 0.24 of the reference  -> no (not z >= 3, power 1.00)
-  hand 3               value +0.4639  power 1.00, effect seen at power 0.0166 = 0.27 of the reference  -> no (not z >= 3, power 1.00)
+  hand 1               value +0.5714  power 1.00, effect seen at power 0.01443 = 0.23 of the reference  -> no (not z >= 3, power 1.00)
+  hand 2               value +1.045  power 1.00, effect seen at power 0.0139 = 0.23 of the reference  -> no (not z >= 3, power 1.00)
+  hand 3               value +0.1615  power 1.00, effect seen at power 0.0166 = 0.27 of the reference  -> no (not z >= 3, power 1.00)
   VERDICT: no
-  rule sha256 9e5e0878db3e79c8bce59bc48265c9ce5d7d2c65568e67b6a705ab153bc6455e, registered 2026-10-27T18:43:23Z; 25 rows, 2010 s
+  rule sha256 c9b4268a175b0af543709c5a290bf6c3372d75d614a263f5714bd50d5a5a87f9, registered 2026-10-27T22:43:34Z; 25 rows, 2377 s
 
 ==============================================================================================================
 CONTROL TABLE (bench_switch canon any): candidates as median [min max] over their texts; manuscript rows as measured
   row                          texts                      sites                    benches                    movable                       rate                  null mean                         sd                     excess                          z
-  plant                            6           2351 [2273 2577]              822 [778 886]     31.500 [15.000 40.000]     0.9142 [0.8950 0.9282]     0.9013 [0.8728 0.9103]     0.0025 [0.0021 0.0028]     0.0163 [0.0080 0.0222]        6.550 [3.740 8.632]
-  plant neg                        6           2352 [2246 2622]              845 [760 917]              702 [554 849]     0.3190 [0.3080 0.3482]     0.3178 [0.3002 0.3429]     0.0056 [0.0047 0.0058]    0.0045 [-0.0041 0.0086]     0.9029 [-0.6996 1.499]
-  dealt                            6           1674 [1510 2032]             980 [697 1132]              398 [328 464]     0.7572 [0.7173 0.8100]     0.7602 [0.7166 0.8137]     0.0038 [0.0032 0.0058]   -0.0018 [-0.0051 0.0051]     -0.4893 [-1.174 1.401]
-  hand 1                           1                       2032                       1199                        191                     0.7373                     0.7331                     0.0025                     0.0042                      1.649
-  hand 2                           1                       1568                       1106                        299                     0.8409                     0.8386                     0.0019                     0.0022                      1.209
-  hand 3                           1                       1721                        771                        158                     0.8158                     0.8156                     0.0030                     0.0002                     0.0760
-  hand 1 rs_hook (beside)          1                       2062                       1220                        196                     0.7402                     0.7342                     0.0028                     0.0059                      2.127
-  hand 2 rs_hook (beside)          1                       1578                       1109                        300                     0.8395                     0.8389                     0.0017                     0.0005                     0.3312
-  hand 3 rs_hook (beside)          1                       1733                        779                        160                     0.8100                     0.8103                     0.0028                    -0.0003                    -0.0998
-  f66r (hand 5, paper blocks) (beside)     1                     55.000                     38.000                     21.000                     0.8421                     0.8432                     0.0052                    -0.0011                    -0.2039
+  plant                            6           2362 [2284 2590]              826 [787 896]     34.000 [15.000 40.000]     0.9177 [0.8951 0.9285]     0.9048 [0.8730 0.9132]     0.0023 [0.0019 0.0026]     0.0161 [0.0083 0.0220]        6.779 [4.439 9.343]
+  plant neg                        6           2374 [2260 2633]              848 [763 918]              704 [556 849]     0.3229 [0.3080 0.3482]     0.3202 [0.2994 0.3432]     0.0057 [0.0048 0.0060]    0.0046 [-0.0041 0.0105]     0.8872 [-0.7189 1.750]
+  dealt                            6           1902 [1670 2192]            1040 [755 1209]              433 [348 497]     0.7707 [0.7176 0.8012]     0.7753 [0.7153 0.8033]     0.0041 [0.0036 0.0065]   -0.0009 [-0.0107 0.0024]    -0.2286 [-1.638 0.5998]
+  hand 1                           1                       2197                       1249                        222                     0.7342                     0.7323                     0.0028                     0.0019                     0.6573
+  hand 2                           1                       1725                       1128                        352                     0.8324                     0.8302                     0.0021                     0.0023                      1.071
+  hand 3                           1                       1948                        804                        186                     0.8221                     0.8284                     0.0038                    -0.0062                     -1.638
+  hand 1 rs_hook (beside)          1                       2229                       1273                        227                     0.7329                     0.7305                     0.0031                     0.0025                     0.7791
+  hand 2 rs_hook (beside)          1                       1735                       1131                        354                     0.8276                     0.8261                     0.0020                     0.0015                     0.7632
+  hand 3 rs_hook (beside)          1                       1962                        814                        189                     0.8182                     0.8248                     0.0035                    -0.0066                     -1.876
+  f66r (hand 5, paper blocks) (beside)     1                     57.000                     39.000                     21.000                     0.8462                     0.8474                     0.0056                    -0.0013                    -0.2292
 
 CHECKS (fixed in the registration)
-  K1         z >= 3 over plant (median): median +6.55 of 6  -> pass
+  K1         z >= 3 over plant (median): median +6.779 of 6  -> pass
   K2         z >= 3 over plant neg, dealt (at most 0.1): 0 of 12 satisfy it  -> pass
 
 POWER: the effect to see = 0.5 x the median excess of 'plant', at power 0.8, against each unit's null sd (sd)
 
 VERDICT (rule: z >= 3 per unit)
-  hand 1               value +1.649  power 0.58, effect seen at power 0.009767 = 0.60 of the reference  -> weak (power 0.58 under 0.8)
-  hand 2               value +1.209  power 0.92, effect seen at power 0.007134 = 0.44 of the reference  -> no (not z >= 3, power 0.92)
-  hand 3               value +0.076  power 0.38, effect seen at power 0.01167 = 0.72 of the reference  -> weak (power 0.38 under 0.8)
-  VERDICT: undecided
-  rule sha256 f917682e5eba06edcd260305e91a004055d16477cecbad3d2e4e8e9120670a91, registered 2026-10-27T18:43:23Z; 25 rows, 2010 s
+  hand 1               value +0.6573  power 0.44, effect seen at power 0.0109 = 0.68 of the reference  -> weak (power 0.44 under 0.8)
+  hand 2               value +1.071  power 0.78, effect seen at power 0.008215 = 0.51 of the reference  -> weak (power 0.78 under 0.8)
+  hand 3               value -1.638  power 0.19, effect seen at power 0.01457 = 0.90 of the reference  -> weak (power 0.19 under 0.8)
+  VERDICT: weak
+  rule sha256 3e0ca4689db029c5b69716343c38aefccbbce403a0dc60d8a80bc43eea7703b7, registered 2026-10-27T22:43:34Z; 25 rows, 2377 s
 
 ==============================================================================================================
 CONTROL TABLE (bench_switch canon 24): candidates as median [min max] over their texts; manuscript rows as measured
   row                          texts                      sites                    benches                    movable                       rate                  null mean                         sd                     excess                          z
   plant                            6     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]                          -                          -                          -                          -                          -
   plant neg                        6     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]     0.0000 [0.0000 0.0000]                          -                          -                          -                          -                          -
-  dealt                            6           1674 [1510 2032]             980 [697 1132]              398 [328 464]     0.2170 [0.1617 0.2469]     0.2161 [0.1613 0.2436]     0.0035 [0.0034 0.0048]    0.0026 [-0.0016 0.0052]     0.6480 [-0.3303 1.503]
-  hand 1                           1                       2032                       1199                        191                     0.1768                     0.1733                     0.0023                     0.0035                      1.513
-  hand 2                           1                       1568                       1106                        299                     0.2387                     0.2343                     0.0022                     0.0044                      2.024
-  hand 3                           1                       1721                        771                        158                     0.2231                     0.2190                     0.0028                     0.0041                      1.479
-  hand 1 rs_hook (beside)          1                       2062                       1220                        196                     0.1803                     0.1768                     0.0025                     0.0035                      1.409
-  hand 2 rs_hook (beside)          1                       1578                       1109                        300                     0.2362                     0.2320                     0.0022                     0.0043                      1.973
-  hand 3 rs_hook (beside)          1                       1733                        779                        160                     0.2221                     0.2184                     0.0025                     0.0037                      1.454
-  f66r (hand 5, paper blocks) (beside)     1                     55.000                     38.000                     21.000                     0.2368                     0.2268                     0.0128                     0.0100                     0.7821
+  dealt                            6           1902 [1670 2192]            1040 [755 1209]              433 [348 497]     0.2246 [0.1807 0.2543]     0.2233 [0.1760 0.2488]     0.0035 [0.0034 0.0053]    0.0046 [-0.0019 0.0056]      1.141 [-0.4764 1.596]
+  hand 1                           1                       2197                       1249                        222                     0.1954                     0.1920                     0.0027                     0.0033                      1.242
+  hand 2                           1                       1725                       1128                        352                     0.2447                     0.2425                     0.0025                     0.0022                     0.8743
+  hand 3                           1                       1948                        804                        186                     0.2276                     0.2234                     0.0031                     0.0042                      1.356
+  hand 1 rs_hook (beside)          1                       2229                       1273                        227                     0.1980                     0.1943                     0.0025                     0.0037                      1.455
+  hand 2 rs_hook (beside)          1                       1735                       1131                        354                     0.2423                     0.2394                     0.0025                     0.0029                      1.134
+  hand 3 rs_hook (beside)          1                       1962                        814                        189                     0.2285                     0.2245                     0.0034                     0.0040                      1.183
+  f66r (hand 5, paper blocks) (beside)     1                     57.000                     39.000                     21.000                     0.2564                     0.2451                     0.0127                     0.0113                     0.8891
 
 CHECKS (fixed in the registration)
   K1         z >= 3 over plant (median): median +nan of 0  -> FAIL
@@ -392,11 +412,11 @@ CHECKS (fixed in the registration)
 POWER: the effect to see = 0.5 x the median excess of 'plant', at power 0.8, against each unit's null sd (sd)
 
 VERDICT (rule: z >= 3 per unit)
-  hand 1               value +1.513  power nan, effect seen at power nan = nan of the reference  -> weak (power nan under 0.8)
-  hand 2               value +2.024  power nan, effect seen at power nan = nan of the reference  -> weak (power nan under 0.8)
-  hand 3               value +1.479  power nan, effect seen at power nan = nan of the reference  -> weak (power nan under 0.8)
+  hand 1               value +1.242  power nan, effect seen at power nan = nan of the reference  -> weak (power nan under 0.8)
+  hand 2               value +0.8743  power nan, effect seen at power nan = nan of the reference  -> weak (power nan under 0.8)
+  hand 3               value +1.356  power nan, effect seen at power nan = nan of the reference  -> weak (power nan under 0.8)
   VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
-  rule sha256 1692613a75d134988c9de0831a7fc0b9e2d5b594f46ce073b64c7cd4209859ec, registered 2026-10-27T18:43:23Z; 25 rows, 2010 s
+  rule sha256 45f15ba9efbb207c473af7c6173223e551b3e250996fb057b76c10fed90a513b, registered 2026-10-27T22:43:34Z; 25 rows, 2377 s
 
 ==============================================================================================================
 EXAMPLES: words on the wheel in the wheel's letters (ch = e.e, a bench with its letter, [s|r|d|y] = sh)
@@ -426,7 +446,7 @@ EXAMPLES: words on the wheel in the wheel's letters (ch = e.e, a bench with its 
     [s|r|d|y].[t].y            ring before 3; ring 1: <y>.t.y (1 front yty); switch yes, into 2/4 no
     [s|r|d|y].[t].y            ring before 3; ring 1: y.<t>.y (1 front yty); switch no, into 2/4 no
     [t].e.d.y                  ring before 1; ring 4: <t>.e (4 front teodar before 'te') | ring 1: d.y (1 front dshdy after 'dy'); switch yes, into 2/4 yes
-    [s|r|d|y].e.e.y            ring before 3; ring 1: <d>.e.e (1 front sh) | ring 3: y (3 front chety after 'y'); switch yes, into 2/4 no
+    [s|r|d|y].e.e.y            ring before 3; ring 1: <d>.e.e.y (1 front dshdy before 'dsh'); switch yes, into 2/4 no
     [s|r|d|y].e.d.y            ring before 1; ring 3: <d>.e (3 front deeodal before 'de') | ring 1: d.y (1 front dydas before 'dy'); switch yes, into 2/4 no
     [t].e.d.y                  ring before 3; ring 4: <t>.e (4 front teodar before 'te') | ring 1: d.y (1 front dshdy after 'dy'); switch yes, into 2/4 yes
     [s|r|d|y].e.o              ring before 1; ring 3: <d>.e (3 front deeodal before 'de') | ring 2: o (2 front o); switch yes, into 2/4 no
@@ -437,7 +457,7 @@ EXAMPLES: words on the wheel in the wheel's letters (ch = e.e, a bench with its 
     o.f.[s|r|d|y].o.d          ring before 3; ring 1: o.f (1 front ofol before 'of') | ring 3: <d>.<e>.<e>.o.d (3 front deeodal before 'deeod'); switch yes, into 2/4 no
     [s|r|d|y].[t].y            ring before 4; ring 3: <d>.<e>.<e>.e (3 front shes before 'she') | ring 1: t.e.y (1 front otey after 'tey'); switch yes, into 2/4 no
     [s|r|d|y].[t].y            ring before 4; ring 3: d.e.e.<e> (3 front shes before 'she') | ring 1: <t>.<e>.y (1 front otey after 'tey'); switch yes, into 2/4 no
-    [s|r|d|y].e.e.y            ring before 3; ring 2: <r> (2 front r) | ring 1: <e>.<e>.e.e.y (1 front pchchy after 'chchy'); switch yes, into 2/4 yes
+    [s|r|d|y].e.e.y            ring before 3; ring 3: <e>.<e> (3 front chety before 'ch') | ring 1: <d>.e.e.y (1 front dshdy before 'dsh'); switch yes, into 2/4 no
     [s|r|d|y].e.d.y            ring before 1; ring 1: <d>.<e>.<e>.e (1 front sher before 'she') | ring 4: d.y (4 front oteeody after 'dy'); switch no, into 2/4 no
     [s|r|d|y].e.o              ring before 1; ring 3: <d>.<e>.<e>.e (3 front shes before 'she') | ring 2: o (2 front o); switch yes, into 2/4 no
     [s|r|d|y].a                ring before 3; ring 4: <d>.<e>.<e> (4 front sheky before 'sh') | ring 1: a (1 front a); switch yes, into 2/4 yes
@@ -450,11 +470,11 @@ EXAMPLES: words on the wheel in the wheel's letters (ch = e.e, a bench with its 
     [s|r|d|y].o.t.y            ring before 0; ring 3: <d> (3 front daiin before 'd') | ring 1: o.t.y (1 front oty); switch yes, into 2/4 no
     d.[s|r|d|y].o.r            ring before -; ring 1: d.<d> (1 front ddal before 'dd') | ring 3: o.r (3 front tchor after 'or'); switch no, into 2/4 no
     [s|r|d|y].o.m              ring before 1; ring 1: <s>.o (1 front soeos before 'so') | ring 4: m (4 front m); switch no, into 2/4 no
-    [s|r|d|y].e.e.y            ring before 1; ring 2: <r> (2 front r) | ring 1: e.e.y (1 front pchchy after 'chy'); switch yes, into 2/4 yes
     [s|r|d|y].ar               ring before 0; ring 1: <d>.ar (1 front daram before 'dar'); switch yes, into 2/4 no
     [s|r|d|y].ar               ring before 4; ring 3: <d>.ar (3 front daro before 'dar'); switch yes, into 2/4 no
     [s|r|d|y].e.e.ar           ring before 4; ring 3: <d>.e.e (3 front deeodal before 'dee') | ring 4: ar (4 front dar after 'ar'); switch yes, into 2/4 no
     [s|r|d|y].al               ring before 1; ring 3: <d>.al (3 front dal); switch yes, into 2/4 no
+    [s|r|d|y].e.d.y            ring before 1; ring 3: <d>.e (3 front deeodal before 'de') | ring 1: d.y (1 front dydas before 'dy'); switch yes, into 2/4 no
   hand 3 (canon): bench in <> as read on the wheel; pieces in order with their ring; ring before = previous word's last piece
     d.[s|r|d|y].o.d.al         ring before -; ring 1: d.<d>.<e>.<e> (1 front dshdy before 'dsh') | ring 4: o.d.al (4 front otodal after 'odal'); switch no, into 2/4 no
     [k].y                      ring before 0; ring 1: <k>.<e>.<e>.y (1 front okeey after 'keey'); switch yes, into 2/4 no
@@ -481,6 +501,6 @@ EXAMPLES: words on the wheel in the wheel's letters (ch = e.e, a bench with its 
 DECISION (the rules of the headers)
   mark any: no  hand 1: no  hand 2: no  hand 3: no
   mark 24: no  hand 1: no  hand 2: no  hand 3: no
-  canon any: undecided  hand 1: weak  hand 2: no  hand 3: weak
+  canon any: weak  hand 1: weak  hand 2: weak  hand 3: weak
   canon 24: under resolution (checks failed: K1)  hand 1: weak  hand 2: weak  hand 3: weak
-  [2012 s]
+  [2379 s]
