@@ -8,15 +8,17 @@ Rule      geo_readback2's measure (imported): per null family the excess of ever
           excess over the dealt wheels on Timm's five seeds; excess = the smallest margin; above floor = excess - 50
           bits; (a) also needs the best machine's read >= 0.15. (a) / (b) / (c) as geo_readback2.MEANING, the class power as registered there (power plants: their
           machine's excess less its floor against T + 50).
-Checks    geo_readback2's registration (RULE.checks): the full plants above their dealt wheels, their best machine
-          their batch but for the unit, read back >= 0.15, above their machines' floors + 50.
+Checks    geo_readback2's registration (RULE.checks) but one: the full plants above their dealt wheels, their best
+          machine their batch but for the unit and the shape (geo_readback2: but for the unit), read back >= 0.15,
+          above their machines' floors + 50; every Timm seed held out below the other four's floor + 50.
 Changes   as registered in geo_readback2 before any pool run (its CHANGES): the floor per machine from Timm's five
           seeds, the plants above it + 50 instead of 'Timm at the null', 10 power plants a class, 'no' for a nearly
-          complete cipher only.
+          complete cipher only; after phase B2's controls (SHAPE_CHANGES): the plants' check takes the shape too, a
+          ruler-written plant being a thread-written one (Wheel.write_cell writes the first line of a ruler).
 
 Run from data/:
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2_*.json > geo_readback2_run.txt
-  (controls first: the checkpoints of geo_readback2_controls_jobs.txt alone; f66r is reported once its checkpoints are in)
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2b_2a_power_* checkpoints/geo_readback2b_2b_power_* checkpoints/geo_readback2b_*_sieve_* checkpoints/geo_readback2b2_2aq_plant* checkpoints/geo_readback2b2_2aq_timm* > geo_readback2b2_floor2_run.txt
+  (the controls alone; with phase C2's checkpoints of 2aq, manuscript and beside, f66r is reported)
 """
 
 from __future__ import annotations
@@ -25,6 +27,7 @@ import sys
 import json
 import math
 import argparse
+import dataclasses
 import numpy as np
 import geo_readback as gr
 import geo_readback2 as g2
@@ -61,15 +64,40 @@ from geo_readback2 import space_size
 from geo_readback2 import used_size
 
 PLANT_NAMES = tuple(name for space in SPACES for name in PLANTS[space])
-TRUTH_KEYS = ("same but unit", "true rank", "true gap", "read back")
+TRUTH_KEYS = ("same but unit", "same but unit and shape", "true rank", "true gap", "read back")
+UNIT_CHECK = "best machine is the plant's batch but for the unit"
+SHAPE_CHECK = control.Check("best machine is the plant's batch but for the unit and the shape", ("plantA1", "plantA2", "plantA3"), "same but unit and shape >= 1", "every")
+SHAPE_CHANGES = """\
+after phase B2's control table, before any look at f66r (B2 controls seen 27 Oct 2026; the f66r rows of phase C2 not
+  seen at this registration): 4 of the 5 checks passed; plantA2 failed 'best machine is the plant's batch but for the
+  unit' on the shape alone: its machine letter ruler before step one T4 out alt31 | block ring4 lone reset ccw, the
+  winner the same machine with the shape thread (read 0.992), the true machine ranked 213. The cause, from the code:
+  Wheel.write_cell writes psis[0], the first line of a ruler, which is the thread's line, so a ruler-written plant is
+  letter for letter a thread-written plant (plantA2's batch: equal in all 2312 cells of rings 1 and 3, sigma 0-67 x
+  offset 0-16, on the real wheel and its 10 dealt wheels); Cells.of reads every line of the shape, so the ruler
+  reader is a superset of the thread reader (every cell's cores contain the thread's) and explains more on the dealt
+  wheels too, which lowers its excess (plantA2's checkpoints: ruler above thread by +284 bits on the real wheel and
+  +1558 to +2195 on the 10 dealt wheels; raw excess ruler +1304, thread +2926). The check was unwinnable for ruler
+  plants by construction. Replaced in this registration by 'best machine is the plant's batch but for the unit and the
+  shape' (the batches equal once unit and shape are the winner's); 'same but unit' stays beside. geo_readback2 (its
+  RULE, registration and checkpoints) is unchanged."""
 
 
 def measure(data, rng) -> dict[str, object]:
-    """geo_readback2.measure; a plant whose machine lies outside a --limit run gets NaN where its truth would stand."""
+    """
+    geo_readback2.measure and, for a plant, whether the best machine is its batch but for the unit and the shape (a
+    ruler-written plant is a thread-written one); a plant whose machine lies outside a --limit run gets NaN where its
+    truth would stand.
+    """
     out = g2.measure(data, rng)
-    if data[1] is not None:
-        for key in TRUTH_KEYS:
-            out.setdefault(key, math.nan)
+    found, truth, floor, space, _ = data
+    if truth is None:
+        return out
+    if "same but unit" in out:
+        best = machine_at(space, int((found["real"] - found["wheel"].mean(0) - floor).argmax())).batch
+        out["same but unit and shape"] = int(best == dataclasses.replace(truth.batch, unit=best.unit, shape=best.shape))
+    for key in TRUTH_KEYS:
+        out.setdefault(key, math.nan)
     return out
 
 
@@ -95,11 +123,11 @@ def require_finite(space: str, text: str, found: dict, floor) -> None:
 
 RULE = control.Rule(
     holds=g2.RULE.holds,
-    checks=g2.RULE.checks,
+    checks=tuple(SHAPE_CHECK if check.name == UNIT_CHECK else check for check in g2.RULE.checks),
     power=None,
-    show=g2.RULE.show,
+    show=tuple(key for shown in g2.RULE.show for key in ((shown, "same but unit and shape") if shown == "same but unit" else (shown,))),
     prediction=g2.RULE.prediction,
-    changes=g2.RULE.changes,
+    changes=g2.RULE.changes + "\n" + SHAPE_CHANGES,
 )
 
 

@@ -179,6 +179,25 @@ def test_the_floor_reads_the_jobs_under_their_registration(tmp_path):
     assert "the floor is per machine" in floor.RULE.changes
 
 
+def test_the_floor_takes_a_thread_winner_of_a_ruler_plant_as_its_batch():
+    import dataclasses
+    import geo_readback2_floor as floor
+
+    names = [c.name for c in floor.RULE.checks]
+    assert floor.UNIT_CHECK not in names and floor.SHAPE_CHECK.name in names and len(names) == len(g2.RULE.checks)
+    assert g2.RULE.changes in floor.RULE.changes and "was unwinnable for ruler" in floor.RULE.changes
+    truth = g2.PLANTS["2a"]["plantA2"]
+    thread = dataclasses.replace(truth, batch=dataclasses.replace(truth.batch, shape="thread"))
+    other = dataclasses.replace(truth, batch=dataclasses.replace(truth.batch, shape="thread", geometry="T34"))
+    n = g2.space_size("2aq")
+    for winner, expected in ((thread, 1), (other, 0)):
+        real = np.zeros(n)
+        real[g2.machine_index("2aq", winner)] = 500.0
+        found = {"real": real, "read": np.zeros(n), "wheel": np.random.default_rng(2).normal(0, 1, (3, n))}
+        out = floor.measure((found, truth, 0.0, "2aq", 0.3), None)
+        assert out["same but unit"] == 0 and out["same but unit and shape"] == expected
+
+
 def test_the_floor_is_taken_off_each_machine_in_the_wheel_family_only():
     rng = np.random.default_rng(0)
     n = g2.space_layout("2b")[1][0] + g2.space_layout("2b")[1][1]
