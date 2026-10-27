@@ -3464,6 +3464,15 @@ cisla = "prstenec z −1,2 / −0,7 / 3,7, síla 0,93 / 0,95 / 1,00; ruka 3 pře
 kontrola = "`box.wheel`, disky 12|34, nit; kontrola prstence prošla, kroku ne; `scripts/icount_instruction.py`, `data/icount_instruction_run.txt`"
 odkaz = "EXPERIMENTY.md#pocet-i-a-koncovka-n-r-jako-instrukce-kola-i239-i240"
 
+[[fakt]]
+kod = "I241"
+stav = "✔"
+sekce = "I"
+fakt = "Lavice nestojí na přepnutí prstence častěji než nula (ne), ani v RemoteFoxově variantě 2/4; podíl na přepnutí vysoký, nula stejný (začátek slova, předpona). Kanon `e X e` nerozhodnuto; lavice není kotva stavu."
+cisla = "mark 24 z 0,13 / 1,55 / 0,46, síla 1,00 všude; mark any z 0,19 / 1,28 / −1,11, síla 0,97 / 0,96 / 0,87; podíl na přepnutí 0,65 / 0,56 / 0,57, nula 0,65 / 0,55 / 0,58; canon any z 1,65 / 1,21 / 0,08"
+kontrola = "`box.wheel` přes `icount_instruction.Fit`, disky 12|34, nit; K1, K2 prošly u mark any, mark 24, canon any; canon 24 K1 neprošla; `scripts/bench_switch.py`, `data/bench_switch_run.txt`"
+odkaz = "EXPERIMENTY.md#lavice-jako-znacka-prechodu-mezi-prstenci-i241"
+
 # Oddíl O: tabulka „naše fakta × stav × kdo“. První sloupec je výčet odkazů na kódy A–I, ne vlastní kód;
 # proto je kod zde s předponou „O/“ (jinak by se tloukl s řádky oddílů D, E, G, H, I).
 

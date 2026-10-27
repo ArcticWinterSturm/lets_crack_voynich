@@ -495,3 +495,14 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - posun mod 17: z −1,69 / −1,29 / +0,31; plant kroku z 0,43 (FAIL; krok vlny 2 žije ve švu, nula ho drží); směr `n`/`r` z 0,40 / 0,61 / 0,73 bez plantu
 - předpověď agentky (dva knoflíky, K pod 3 v rukou 2+3; prstenec pod 3 všude) nesedí v K a v ruce 3
 - → zčásti: I239 (koncovka po stránkách slabé, jedno nastavení nerozhodnuto), I240 (prstenec v rukou 1 a 2 ne); krok o počet `i` jen strojem (osa do vlny 3 / interpretu)
+
+### 27. 10. 20:36 · Lavice jako značka přechodu mezi prstenci (bench_switch; zápis Claude)
+
+- text `box.sources`, ruce 1–3 (jeho čtení f49v, jinde ZL přes kanon): lavic 2 266 / 2 048 / 1 626 (0,216 / 0,190 / 0,139 na slovo); na kole umístěno (mark) 7 732 / 7 313 / 7 556 slov; f66r z papírových bloků vedle (39 lavic)
+- mark 24 (jeho přesná varianta): podíl 0,2302 / 0,1100 / 0,1379 proti nule 0,2297 / 0,1040 / 0,1359, z 0,131 / 1,551 / 0,464, síla 1,00 všude; plant medián z 7,707, K1, K2 prošly → ne
+- mark any: podíl 0,6536 / 0,5590 / 0,5727 proti nule 0,6527 / 0,5529 / 0,5789, z 0,187 / 1,276 / −1,107, síla 0,97 / 0,96 / 0,87; plant z 5,258, K1, K2 prošly → ne
+- canon any: z 1,649 / 1,209 / 0,076, síla 0,58 / 0,92 / 0,38 → slabé / ne / slabé, nerozhodnuto; plant z 6,55 prošel
+- canon 24: plant 0 míst (zapisovač vlny 2 tu variantu nevyrobí), K1 FAIL; rukopis z 1,51 / 2,02 / 1,48 bez verdiktu
+- `rs_hook` vedle verdikt nemění; f66r mark any z −0,516, mark 24 −0,278, bez verdiktu
+- `sh` = s|r|d|y: `y` ručně, `box.sources.CANON` ho nečte (TODO P1 kanon `sh` 4 × 3)
+- → ne (I241): lavice stojí na místech (začátek slova, předpona, I218), kde se prstenec mění tak jako tak; pro hrubou sílu lavice není kotva stavu (na rozdíl od `q`)

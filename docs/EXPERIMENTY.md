@@ -972,6 +972,16 @@ RemoteFox 26. 10.: počet `i` = „počet kroků kola, kdy točíš doprava/dole
 
 **Soubory:** `scripts/icount_instruction.py`, `data/icount_instruction_run.txt`.
 
+### Lavice jako značka přechodu mezi prstenci (I241)
+
+RemoteFox 26. 10. (TODO): „první písmeno, co opisuju najednou z kruhu 2/4, dám do lavice, abych to zdůraznil“; „tohle prostě potřebujeme ověřit“. Navazuje na I215 až I218. Slova na kole `box.wheel` (napasování `icount_instruction.Fit`: disky 12|34, nit, 1–2 kusy jedné čáry, nejméně kusů), řetěz řádku nejmenším krokem; přepnutí = kus z jiného prstence než kus před ním. Míra: podíl lavic na přepnutí, pravidlo any (jakékoli přepnutí) a 24 (přepnutí do prstence 2 nebo 4, jeho přesná varianta). Lavice čtená dvakrát: canon (`e X e`, tři pořadí) a mark (jeho věta doslova: lavice = znak X, `e` jsou značka). Nula: štítek lavice přeházený mezi místy téže stránky, třídy znaku a znaku před a za. Planty zapisovačem vlny 2 (verbose, nit, T34, out alt13 / alt31) s lavicí na přepnutí, negativ a rozdaný rukopis; registrace `box.control` před měřením. Text přes `box.sources`, ruce 1 až 3 (jeho čtení f49v, jinde ZL přes kanon); f66r z jeho papírových bloků vedle.
+
+**Výsledek: ne.** Přesná varianta (mark 24) z 0,13 / 1,55 / 0,46, síla 1,00 všude; obecná (mark any) z 0,19 / 1,28 / −1,11, síla 0,97 / 0,96 / 0,87; kontroly prošly (plant medián z 7,7 a 5,3). Surový podíl lavic na přepnutí je vysoký (0,65 / 0,56 / 0,57), nula ale stejný (0,65 / 0,55 / 0,58): lavice stojí na místech (začátek slova, za předponou, I218), kde se prstenec mění tak jako tak. Kanonické čtení: any z 1,65 / 1,21 / 0,08 = slabé / ne / slabé → nerozhodnuto; canon 24 kontrola neprošla (zapisovač vlny 2 tu variantu nevyrobí, plant 0 míst). Pro hrubou sílu: lavice není kotva stavu (na rozdíl od `q`, I235).
+
+**Meze:** napasování `box.wheel` přes `icount_instruction.Fit` (disky 12|34, nit); při přehození se další slovo nehýbe (přiblížení). Nula je konzervativní (vrstvy stránka, třída znaku, znak před a za): efekt nesený jen těmi vrstvami nevidí. Čtení mark bere jeho větu doslova (písař lavici přidá = proti axiomu „písař nic nepřidává“), proto dvě čtení. `box.sources.CANON` čte `sh` jen s|r|d (kanon 26. 10. má i `y`), ve skriptu přidáno ručně (TODO P1 „Kanon: `sh` … 4 × 3“). `rs_hook` vedle verdikt nemění. f66r (jeho bloky, ruka 5, 39 lavic) vedle bez verdiktu: mark any z −0,52, mark 24 −0,28.
+
+**Soubory:** `scripts/bench_switch.py`, `data/bench_switch_run.txt`, `tests/test_bench_switch.py`.
+
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
 **Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11

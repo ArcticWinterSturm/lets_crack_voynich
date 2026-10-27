@@ -32,10 +32,10 @@ priorita = "P0"
 oddil = "Od RemoteFoxe"
 nazev = "Lavice: co v postupu vyrobí vysoký znak v lavici"
 remotefox = true
-stav = "nikdo na tom nedělá (test přechodu čeká na stroje vlny 2, kterým plant prochází)"
+stav = "přechod mezi kruhy hotovo (ne, I241); zbývá lavice na začátku slova"
 pohled = "27. 10."
-co = "Zjistit, co v postupu vyrobí vysoký znak v lavici: proč lavice stojí na začátku slova a zda stojí na místech přepnutí mezi kruhy na strojích vlny 2."
-fakta = ["I216", "I217", "I215", "I218"]
+co = "Zjistit, co v postupu vyrobí vysoký znak v lavici: proč lavice stojí na začátku slova."
+fakta = ["I216", "I217", "I215", "I218", "I241"]
 
 [[ukol]]
 id = "T004"
@@ -75,10 +75,10 @@ priorita = "P1"
 oddil = "Od RemoteFoxe"
 nazev = "Kanon: `sh` = lavice s `d`, `s`, `r` nebo `y`, všechny čtyři × tři pořadí jako alternativy"
 remotefox = true
-stav = "odblokované, nikdo na tom nedělá; mění čtení strojů, takže ne uprostřed běžící vlny 2"
+stav = "odblokované, nikdo na tom nedělá; mění čtení strojů, takže ne uprostřed běžící vlny 2; krabička `box.sources.CANON` čte `sh` jen s|r|d, `y` chybí (bench_switch ho přidal ručně)"
 pohled = "27. 10."
-co = "Rozšířit `canon_alphabet.unit_readings` pro `sh` z 9 na 12 čtení (přidat `y`), nasadit a zapsat do kanonu ve skillu `voynich`, ne uprostřed běžící vlny 2."
-fakta = ["I223", "I227"]
+co = "Rozšířit `canon_alphabet.unit_readings` a `box.sources.CANON` pro `sh` z 9 na 12 čtení (přidat `y`), nasadit a zapsat do kanonu ve skillu `voynich`, ne uprostřed běžící vlny 2."
+fakta = ["I223", "I227", "I241"]
 
 [[ukol]]
 id = "T008"
