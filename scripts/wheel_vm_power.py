@@ -61,7 +61,7 @@ from dataclasses import dataclass
 
 PHASE_LIST = tuple(vm.PHASES)
 PROGRAMS = {"A": 120, "B": 60, "C": 60}
-SHARDS = {"A": 2, "B": 2, "C": 4}
+SHARDS = {"A": 4, "B": 4, "C": 8}
 PLAIN_LETTERS = 2500
 MOVE = 7
 READ_SHARE = 0.3
@@ -90,7 +90,11 @@ RULE = control.Rule(
     changes=(
         "27 Oct, before any job of the file: a job ranks one shard of the space and the merge reads back (a draw of C\n"
         "  took ~70 min on one x86 core, over the hour a job may take); the ties with the true program and the winner's\n"
-        "  z over the far programs added to the measure. The draw, the space and the success rule are as registered."
+        "  z over the far programs added to the measure. The draw, the space and the success rule are as registered.\n"
+        "27 Oct, after the try of seed 0 (one draw a phase, not a seed of the job file; data/wheel_vm_power_try_run.txt):\n"
+        "  winner back A 0.069 (twin direction -1 -> 1, 1 bit above the true program), B 0.209 (twin shape thread -> ruler,\n"
+        "  371 bits above), C 0.519 (the true program); ceiling 0.36 / 0.54 / 0.50. A shard took 828-4928 s, aarch64 ~5x\n"
+        "  x86, so the shards went from A 2, B 2, C 4 to A 4, B 4, C 8 (a job under the hour on aarch64). Nothing else changed."
     ),
 )
 

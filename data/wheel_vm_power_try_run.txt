@@ -1,0 +1,174 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d
+CONTROL box.control 0.1: wheel_vm_power
+registered 2026-10-27T01:11:27Z before any measurement; rule sha256 499220d874ab98ea461558b0de1360eeaa22a42c1c16fd8f3a451d474233dc26
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "wheel_vm_power.measure",
+ "measure sha256": "a795a673b9672c6449a2d4bad73e9953fcc2cc3675dbfebdb14dd9885ae61cf3",
+ "name": "wheel_vm_power",
+ "plant": null,
+ "rule": {
+  "changes": "27 Oct, before any job of the file: a job ranks one shard of the space and the merge reads back (a draw of C\n  took ~70 min on one x86 core, over the hour a job may take); the ties with the true program and the winner's\n  z over the far programs added to the measure. The draw, the space and the success rule are as registered.",
+  "checks": [],
+  "holds": "reads >= 1",
+  "power": null,
+  "prediction": "27 Oct, before any draw of this family (from wheel_vm_known_run.txt, one draw a phase, and its scribe probes):\n  the winner by excess is mostly a twin one axis away with a freer reading (shape ruler <-> thread, count i state\n  <-> i turn, piece), rarely the true program; the true program's rank by excess 1-10.\n  ceiling (true program, drawn settings, scribe 4 % + F 0.1): 0.25-0.55, below 0.3 in about a third of the\n  draws (markers with e runs lose state under foreign units: wheel_vm_known_scribe, C 0.28 against 0.44 clean).\n  (b) the winner's letters back: A median ~0.3, B ~0.2, C ~0.1; chance 0.05-0.10.\n  power (share of draws with (b) >= 0.3 and >= 2x chance): A 0.4-0.6, B 0.2-0.4, C <= 0.2; over the three ~0.3.\n  so the manuscript's 'nothing' on floor 1 would mean little for B and C (a miss rate >= 0.6).",
+  "show": [
+   "true rank",
+   "raw rank",
+   "ties",
+   "programs",
+   "winner is true",
+   "twin",
+   "distance",
+   "winner back",
+   "chance",
+   "reads",
+   "true back",
+   "start right",
+   "ceiling",
+   "ceiling chance",
+   "winner z far",
+   "redraws"
+  ]
+ },
+ "script": "wheel_vm_power.py",
+ "script sha256": "7f3ff771d2ec9c297a1a115ee6b32e5405de51201f5b9d7b0bef8d6c647a99d1",
+ "seed": 0
+}
+END REGISTRATION
+prediction (written before the run):
+  27 Oct, before any draw of this family (from wheel_vm_known_run.txt, one draw a phase, and its scribe probes):
+    the winner by excess is mostly a twin one axis away with a freer reading (shape ruler <-> thread, count i state
+    <-> i turn, piece), rarely the true program; the true program's rank by excess 1-10.
+    ceiling (true program, drawn settings, scribe 4 % + F 0.1): 0.25-0.55, below 0.3 in about a third of the
+    draws (markers with e runs lose state under foreign units: wheel_vm_known_scribe, C 0.28 against 0.44 clean).
+    (b) the winner's letters back: A median ~0.3, B ~0.2, C ~0.1; chance 0.05-0.10.
+    power (share of draws with (b) >= 0.3 and >= 2x chance): A 0.4-0.6, B 0.2-0.4, C <= 0.2; over the three ~0.3.
+    so the manuscript's 'nothing' on floor 1 would mean little for B and C (a miss rate >= 0.6).
+changes of the tool after an earlier look (known before this run):
+  27 Oct, before any job of the file: a job ranks one shard of the space and the merge reads back (a draw of C
+    took ~70 min on one x86 core, over the hour a job may take); the ties with the true program and the winner's
+    z over the far programs added to the measure. The draw, the space and the success rule are as registered.
+
+merge: 3 complete draws from 8 inputs; the shards' rule, script and measure sha256 equal this registration's
+
+DRAWS: (a) true rank by excess (raw beside, ties with the true program); (b) winner's letters back and chance;
+  (c) winner = true program / twin one axis away / d = axes away; (d) ceiling = the true program at the drawn settings;
+  reads = (b) >= 0.3 and >= 2x chance; z far = the winner's excess over the sampled far programs
+  phase seed  text                                   rank  raw ties    (b) chance reads  winner   ceil chance start  z far  winner changed
+  A        0  latin_legenda_aurea                       2    1    0  0.069  0.061     0  twin    0.356  0.076    no    2.7  direction -1 -> 1
+  B        0  latin_bernard_gordon_de_crisi             2    2    1  0.209  0.067     0  twin    0.535  0.087   yes    2.9  shape thread -> ruler
+  C        0  latin_aegidius_corboliensis_medicaminu    1    1    1  0.519  0.060     1  true    0.497  0.058   yes    3.1  -
+
+SUMMARY per phase: (b) = the winner's letters back; POWER = share of draws that read, Wilson 95 % interval
+  phase A: 1 draws
+    (b) min 0.069  q25 0.069  median 0.069  q75 0.069  max 0.069;  chance median 0.061
+    (b) histogram [0.0,0.1) 1  [0.1,0.2) 0  [0.2,0.3) 0  [0.3,0.4) 0  [0.4,0.5) 0  [0.5,1.0) 0
+    POWER 0/1 = 0.00  [0.00, 0.79]
+    ceiling reads in 1/1; power among those 0/1 = 0.00
+    winner: the true program 0/1 (tied with others in 0), a twin 1/1; true rank by excess median 2 (raw 1); true program's start found 0/1
+    guard: the winner's z over the far programs >= sqrt(2 ln N) of the whole phase in 0/1 draws (below it a far program of the phase may outrank it)
+  phase B: 1 draws
+    (b) min 0.209  q25 0.209  median 0.209  q75 0.209  max 0.209;  chance median 0.067
+    (b) histogram [0.0,0.1) 0  [0.1,0.2) 0  [0.2,0.3) 1  [0.3,0.4) 0  [0.4,0.5) 0  [0.5,1.0) 0
+    POWER 0/1 = 0.00  [0.00, 0.79]
+    ceiling reads in 1/1; power among those 0/1 = 0.00
+    winner: the true program 0/1 (tied with others in 1), a twin 1/1; true rank by excess median 2 (raw 2); true program's start found 1/1
+    guard: the winner's z over the far programs >= sqrt(2 ln N) of the whole phase in 0/1 draws (below it a far program of the phase may outrank it)
+  phase C: 1 draws
+    (b) min 0.519  q25 0.519  median 0.519  q75 0.519  max 0.519;  chance median 0.060
+    (b) histogram [0.0,0.1) 0  [0.1,0.2) 0  [0.2,0.3) 0  [0.3,0.4) 0  [0.4,0.5) 0  [0.5,1.0) 1
+    POWER 1/1 = 1.00  [0.21, 1.00]
+    ceiling reads in 1/1; power among those 1/1 = 1.00
+    winner: the true program 1/1 (tied with others in 1), a twin 0/1; true rank by excess median 1 (raw 1); true program's start found 1/1
+    guard: the winner's z over the far programs >= sqrt(2 ln N) of the whole phase in 0/1 draws (below it a far program of the phase may outrank it)
+  phase all: 3 draws
+    (b) min 0.069  q25 0.139  median 0.209  q75 0.364  max 0.519;  chance median 0.061
+    (b) histogram [0.0,0.1) 1  [0.1,0.2) 0  [0.2,0.3) 1  [0.3,0.4) 0  [0.4,0.5) 0  [0.5,1.0) 1
+    POWER 1/3 = 0.33  [0.06, 0.79]
+    ceiling reads in 3/3; power among those 1/3 = 0.33
+    winner: the true program 1/3 (tied with others in 2), a twin 2/3; true rank by excess median 2 (raw 1); true program's start found 2/3
+    guard: the winner's z over the far programs >= sqrt(2 ln N) of the whole phase in 0/3 draws (below it a far program of the phase may outrank it)
+
+READINGS: the winner's reading beside the plain text, the first lines of every draw
+
+seed 0
+phase A: winner by excess another program (direction -1 -> 1), excess 4948.6 bits (the true program 4947.6); start 5 (drawn 1)
+  line  1  B 3 / 33
+    plain n ec lu  fan ar  iai nf am ant
+    read  r no tui ite rem ~   mi te tec
+  line  2  B 51 / 65
+    plain ca stit at e m se  d c a
+    read  um edic ec u i fer e r a
+  line  3  B 63 / 62
+    plain sti  t  as  et i am loc ia  b
+    read  umet tu man nt e re fer efr ~
+  line  4  B 64 / 51
+    plain ol    et   i nfa mi am  i ng en sf
+    read  buscu iscu u ndi nt int i ne er ~ 
+  line  5  B 40 / 38
+    plain et   ul  an ti u mco n cu
+    read  rate mfe te re t ere m or
+  line  6  B 65 / 61
+    plain rs usf it  adfo  rn ic em d
+    read  te rer ici umete di s  me m
+
+seed 0
+phase B: winner by excess another program (shape thread -> ruler), excess 6370.2 bits (the true program 5998.7); start 8 (drawn 8)
+  line  1  B 32 / 15
+    plain c afitul  um m cuo ddo c etnat  uram
+    read  e cuemori ti ~ am  on  e rumoca onon
+  line  2  B 67 / 63
+    plain et  nume   rumd ie rum cr eti   c orumn
+    read  rer titete rete si sis ar uides f abera
+  line  3  B 58 / 57
+    plain ume ruse tsu ffici enci ad ie r    umcr
+    read  ume sate ete ~     fodi ac od sfer uide
+  line  4  B 60 / 60
+    plain e tico rum h  abe tur f e rh unc
+    read  e tico no  sh ade cus f e nt umc
+  line  5  B 64 / 48
+    plain mo dumd  ie rum  cued amestcr etic ac 
+    read  in tcume sd isli doda uientus esfa and
+  line  6  B 59 / 26
+    plain ued amn oncr   etica cue   da mindic at
+    read  iet ter ndusum chiau cuere cu emafat um
+
+seed 0
+phase C: winner by excess the true program, excess 4538.6 bits (the true program 4538.6); start 11 (drawn 11)
+  line  1  B 11 / 21
+    plain s unt fil ul en om e nas tif
+    read  r uma fll um e  rm e nus tif
+  line  2  B 41 / 39
+    plain t icita t   e t rahe  nt e sad
+    read  a sciss cia e t oraue nt e rad
+  line  3  B 29 / 32
+    plain m e  n struu m claudu nt matr ic
+    read  i fe n strui m cuaudi nt matr ic
+  line  4  B 24 / 27
+    plain is m a na nt e ssa n  gui n
+    read  is r a nd nt e stu mo nui n
+  line  5  B 15 / 4
+    plain eu e nasc  on st ringe nd umr
+    read  et e ntusc on os singe nd umo
+  line  6  B 26 / 20
+    plain e um a ti      co sfr oh i
+    read  e um ~ cumicon d  i   tc h
+
+==============================================================================================================
+CONTROL TABLE (wheel_vm_power): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                  true rank                   raw rank                       ties                   programs             winner is true                       twin                   distance                winner back                     chance                      reads                  true back                start right                    ceiling             ceiling chance               winner z far                    redraws
+  phase A seed 00                  1                      2.000                      1.000                     0.0000                        120                     0.0000                      1.000                      1.000                     0.0686                     0.0610                     0.0000                     0.2076                     0.0000                     0.3562                     0.0762                      2.684                     0.0000
+  phase B seed 00                  1                      2.000                      2.000                      1.000                     60.000                     0.0000                      1.000                      1.000                     0.2091                     0.0670                     0.0000                     0.3834                      1.000                     0.5349                     0.0871                      2.852                     0.0000
+  phase C seed 00                  1                      1.000                      1.000                      1.000                     60.000                      1.000                     0.0000                     0.0000                     0.5195                     0.0601                      1.000                     0.5195                      1.000                     0.4968                     0.0584                      3.133                     0.0000
+
+CHECKS (fixed in the registration)
+
+VERDICT (rule: reads >= 1 per unit)
+  phase A seed 00      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase B seed 00      value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  phase C seed 00      value +1  power nan, effect seen at power nan = nan of the reference  -> holds (reads >= 1)
+  VERDICT: undecided
+  rule sha256 499220d874ab98ea461558b0de1360eeaa22a42c1c16fd8f3a451d474233dc26, registered 2026-10-27T01:11:27Z; 3 rows, 42 s
