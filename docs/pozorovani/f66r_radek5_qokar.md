@@ -46,3 +46,7 @@ Celý řádek žije v jedné výseči kola, zhruba 183–269°, na prstencích 1
 > RemoteFox 28. 10.: „u jiných řádků to možná nevychází, protože jiný písmeno před řádkem otočí kolo jinak.“
 
 Obě měření braly kolo tak, jak je nakreslené, bez otočení disků. Řádek 5 má znak `y` a sedí na kolo v nakresleném postavení. Pokud znak u řádku nastavuje otočení disků (vnitřní 3+4 proti vnějším), u jiných řádků leží `qokar` proti jiným položkám prstence 4 a „napříč“ dává jiné kusy. Test: pro každý řádek otočení disku podle znaku u řádku (osa: kolik míst a kterým směrem znak znamená) a týž rozpis „kde vezme“; předpověď je, že řádky s jiným znakem sednou až po svém otočení.
+
+## Zobáček před úsekem
+
+RemoteFox 28. 10.: „velmi podezřelé je, že před tím je zobáček r okeey daram qokar“. Prstenec 1: 35 `v` (zobáček, 195,5°), 36 `r` (198,5°), 37 `okeey` (202,3°), 38 `daram` (211,6°), hranice čtvrtin 3/4 (219,85°), 39 `qokar` (222,3°). Řádek 5 bere z úseku hned za třetím zobáčkem prvního prstence. Vlna 2 má osu `r1beak 195` (zobáček jako ukazatel a začátek; plant A1), zvlášť nevyhodnocená. Otázka: začínají i ostatní q-řádky od zobáčku (a od které značky za ním)?
