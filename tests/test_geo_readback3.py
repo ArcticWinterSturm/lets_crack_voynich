@@ -222,7 +222,7 @@ def test_the_floor_refuses_checkpoints_read_under_other_sources(tmp_path):
     from box import sources
 
     def written(name, found):
-        record = {"mode": "power", "registration": "x", "finished": True, "plants": []}
+        record = {"space": "3aq", "mode": "power", "registration": "x", "finished": True, "plants": []}
         (tmp_path / name).write_text(json.dumps(record | ({} if found is None else {"sources": found})))
         return str(tmp_path / name)
 

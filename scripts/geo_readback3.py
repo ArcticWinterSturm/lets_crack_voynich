@@ -69,6 +69,7 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3.py show > geo_readback3_show_run.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3.py run --text plantC1 --searches real --shard 0 --shards 4 --checkpoint x.json
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3_floor.py checkpoints/geo_readback3b_*.json > geo_readback3b_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3.py jobs3   (3aq4: 2aq4's blocks, the letter on ring 4; --space 3aq4 on run / power)
 """
 
 from __future__ import annotations
@@ -96,6 +97,7 @@ NPLACE = g2.NPLACE
 SEED = 2710
 SPACE = "3aq"
 BASE = "2aq"
+SPACES3 = {"3aq": "2aq", "3aq4": "2aq4"}
 SOURCES = ("state", "place")
 CLICKS = (1, NPLACE)
 COUNTS = (1, 2, 3)
@@ -133,12 +135,13 @@ class Batch3(g2.Batch):
         beak = "" if self.r1beak == 308 else f" r1beak {self.r1beak}"
         nr = {1: " n+ r-", -1: " n- r+", 0: ""}[self.nr]
         turn = f" x{self.click}" if self.step != "none" else ", no turn"
-        return f"{self.unit} {self.shape} {self.piece} step {self.step} [{self.count} from {self.source}{nr}{turn}] {self.geometry}{beak} out {self.output}"
+        entry = "" if self.input == 2 else f" in {self.input}"
+        return f"{self.unit} {self.shape} {self.piece} step {self.step} [{self.count} from {self.source}{nr}{turn}] {self.geometry}{beak}{entry} out {self.output}"
 
 
 def drawn(batch: g2.Batch) -> g2.Batch:
     """The wave 2 batch with the same lines and pieces (step none, the count as drawn)."""
-    return g2.Batch(batch.unit, batch.shape, batch.piece, "none", batch.geometry, batch.output, batch.e16, batch.trigger, batch.ivalue, batch.r1beak)
+    return g2.Batch(batch.unit, batch.shape, batch.piece, "none", batch.geometry, batch.output, batch.e16, batch.trigger, batch.ivalue, batch.r1beak, batch.input)
 
 
 def count_at(source: str, sigma: int, offset: int) -> int:
@@ -438,7 +441,7 @@ def endings(base: g2.Batch) -> frozenset[str]:
     out = set()
     for ring in {base.ring(0), base.ring(1)}:
         pieces = wheel.pieces(ring, base.piece)
-        for angle in np.unique(wheel.angles(base.geo, base.shape, ring, base.r1beak)[0][0]):
+        for angle in np.unique(wheel.angles(base.geo, base.shape, ring, base.r1beak, base.input)[0][0]):
             out |= {found.group(2) for unit in pieces.pick(float(angle)) if (found := A_FAMILY.match(unit))}
     return frozenset(out)
 
@@ -587,12 +590,37 @@ def power_classes() -> tuple[tuple, ...]:
     return tuple(dict.fromkeys(power_class(b) for b in space_batches()))
 
 
-PLANTS = {
-    "plantC1": g2.Machine(with_step(g2.Batch("letter", "thread", "whole", "none", "T3", "alt13"), "icount", "i", "state", 1, 0), g2.Member("line", "place", "next", 1, 7)),
-    "plantC2": g2.Machine(with_step(g2.Batch("letter", "beak", "whole", "none", "T234", "alt13"), "icount_nr", "i", "place", NPLACE, 1), g2.Member("block", "place", "reset", -1, 0)),
-    "plantC3": g2.Machine(with_step(g2.Batch("verbose", "thread", "whole", "none", "T3", "alt13"), "icount_nr", "i", "state", NPLACE, -1), g2.Member("line", "order", "next", 1, 12)),
-    "plantC4": g2.Machine(with_step(g2.Batch("letter", "thread", "whole", "none", "T34", "alt13"), "ecount", "e", "place", 1, 0), g2.Member("line", "place", "reset", -1, 3)),
+PLANTS_OF = {
+    "3aq": {
+        "plantC1": g2.Machine(with_step(g2.Batch("letter", "thread", "whole", "none", "T3", "alt13"), "icount", "i", "state", 1, 0), g2.Member("line", "place", "next", 1, 7)),
+        "plantC2": g2.Machine(with_step(g2.Batch("letter", "beak", "whole", "none", "T234", "alt13"), "icount_nr", "i", "place", NPLACE, 1), g2.Member("block", "place", "reset", -1, 0)),
+        "plantC3": g2.Machine(with_step(g2.Batch("verbose", "thread", "whole", "none", "T3", "alt13"), "icount_nr", "i", "state", NPLACE, -1), g2.Member("line", "order", "next", 1, 12)),
+        "plantC4": g2.Machine(with_step(g2.Batch("letter", "thread", "whole", "none", "T34", "alt13"), "ecount", "e", "place", 1, 0), g2.Member("line", "place", "reset", -1, 3)),
+    },
+    "3aq4": {
+        "plantC1": g2.Machine(with_step(g2.Batch("letter", "thread", "whole", "none", "T4", "alt13", input=4), "icount", "i", "state", 1, 0), g2.Member("line", "place", "next", 1, 7)),
+        "plantC2": g2.Machine(with_step(g2.Batch("letter", "beak", "whole", "none", "T34", "alt13", input=4), "icount_nr", "i", "place", NPLACE, 1), g2.Member("block", "place", "reset", -1, 0)),
+        "plantC3": g2.Machine(with_step(g2.Batch("verbose", "thread", "whole", "none", "T234", "alt13", input=4), "icount_nr", "i", "state", NPLACE, -1), g2.Member("line", "order", "next", 1, 12)),
+        "plantC4": g2.Machine(with_step(g2.Batch("letter", "thread", "whole", "none", "T34", "alt13", input=4), "ecount", "e", "place", 1, 0), g2.Member("line", "place", "reset", -1, 3)),
+    },
 }
+PLANTS = PLANTS_OF[SPACE]
+
+
+def enter(space: str) -> None:
+    """
+    The space this process reads, set once before anything is computed: 3aq (wave 2's 2aq, the letter on the row)
+    or 3aq4 (2aq4, the letter on ring 4's alphabet). The space's tables are cached per process, so they are dropped.
+
+    Raises:
+        ValueError: An unknown space.
+    """
+    global SPACE, BASE, PLANTS
+    if space not in SPACES3:
+        raise ValueError(f"space {space!r}: one of {', '.join(SPACES3)}")
+    SPACE, BASE, PLANTS = space, SPACES3[space], PLANTS_OF[space]
+    for cached in (base_batches, space_batches, space_layout, batch_position, blocks, assignment, power_classes):
+        cached.cache_clear()
 
 
 def texts() -> tuple[str, ...]:
@@ -766,7 +794,7 @@ def power(args: argparse.Namespace) -> None:
     real = Wheel3(world.real)
     dealt = DealtWheels(real)
     for c, r in todo[len(record["plants"]) :]:
-        rng = random.Random(f"{SEED} power {c} {r}")
+        rng = random.Random(f"{SEED} power {c} {r}" if SPACE == "3aq" else f"{SEED} power {SPACE} {c} {r}")
         batch = rng.choice([b for b in space_batches() if power_class(b) == classes[c]])
         machine = g2.Machine(batch, rng.choice(space_members(batch.geometry)))
         text, truth = plant(page, world, machine, rng, skip=2000 + 9000 * (r + 1) + 37 * c, wheel=real, qonly=qonly)
@@ -775,7 +803,8 @@ def power(args: argparse.Namespace) -> None:
         own, explained = reader.run(text, real, batch, [machine.member])
         null = [reader.run(text, dealt.draw(batch, k), batch, [machine.member])[0][0] for k in range(1, g2.PLANT_DRAWS[0][1] + 1)]
         back = gr.letters_back(decode(text, reader, real, machine), truth.plain)
-        record["plants"].append({"class": c, "replicate": r, "machine": machine_index(machine), "excess": float(own[0] - np.mean(null)), "score": float(own[0]), "null sd": float(np.std(null, ddof=1)), "read": float(explained[0].mean()), "read back": back, "distinction": apart, "seconds": round(time.time() - started, 1)})
+        entered = {} if batch.input == 2 else {"input 2": g2.input2_distinction(reader, text, real, dealt, machine, float(own[0]), null)}
+        record["plants"].append({"class": c, "replicate": r, "machine": machine_index(machine), "excess": float(own[0] - np.mean(null)), "score": float(own[0]), "null sd": float(np.std(null, ddof=1)), "read": float(explained[0].mean()), "read back": back, "distinction": apart, "seconds": round(time.time() - started, 1)} | entered)
         for wheel in [real, *dealt.wheels.values()]:
             wheel.spans.clear()
         progress.advance(1, f"class {c + 1}/{len(classes)}")
@@ -783,7 +812,9 @@ def power(args: argparse.Namespace) -> None:
     progress.finish()
     checkpoint()
     plants = record["plants"]
-    print(f"{len(plants)} power plants{f' (qonly {qonly})' if qonly else ''}, classes {lo}..{hi - 1} of {len(classes)}; median excess {np.median([p['excess'] for p in plants]):.1f} bits, median gap to no step {np.median([p['distinction']['gap'] for p in plants]):.1f} bits, {np.mean([p['seconds'] for p in plants]):.0f} s a plant")
+    entered = [p["input 2"] for p in plants if "input 2" in p]
+    apart = f", told apart from input 2 {sum(map(g2.told_apart, entered))} of {len(entered)}" if entered else ""
+    print(f"{len(plants)} power plants{f' (qonly {qonly})' if qonly else ''}, classes {lo}..{hi - 1} of {len(classes)}; median excess {np.median([p['excess'] for p in plants]):.1f} bits, median gap to no step {np.median([p['distinction']['gap'] for p in plants]):.1f} bits{apart}, {np.mean([p['seconds'] for p in plants]):.0f} s a plant")
 
 
 CHANGES = """\
@@ -816,7 +847,23 @@ before the power under qonly (jobs geo_readback3c_3aq_power_qq_* / _qp_*: none o
   in verbose under "q"); f66r 3aq lies far below its T + 50 (excess -552 bits, above floor -602, T + 50 = 1611;
   geo_readback3b_run.txt), so the power is told against those runs (geo_readback3_floor QONLY_CHANGES). Predicted:
   both tables near geo_readback3b's power. Job names
-  geo_readback3c_3aq_power_qq_* and _qp_* (data/geo_readback3_power_qonly_jobs.txt), 2 x 64 parts as before."""
+  geo_readback3c_3aq_power_qq_* and _qp_* (data/geo_readback3_power_qonly_jobs.txt), 2 x 64 parts as before.
+before wave 3 with the letter entered on ring 4 (space 3aq4, jobs geo_readback3d_3aq_*: no text of input 4 read in the
+  pool, no f66r number of input 4 seen; the local pass read the plants and Timm only). RemoteFox (TODO T120): 26 Oct,
+  the row of ring 2 „4× se opakuje a možná, jak přepisuješ slovo, jdeš do dalších kvadrantů“, ring 4
+  „taky má abecedu“; 28 Oct „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“. The axis input of geo_readback2 (its
+  CHANGES of the same day, the agent's: ring 4's alphabet of 17 signs on 30 items, the key of wave 2's kind, the item
+  under ring 2's pointer or the first after it, the row's glyph in front, static batches out). 3aq4 = 2aq4's blocks
+  (the batches of 2a entered on 4 that pick qokar) x the 16 count steps, kept() as 3aq (its endings read on the
+  lines of input 4): 2968 batches, 516 672 machines, 224 power classes. 3aq stays bit for bit (enter("3aq"), the
+  default). The count source place is the letter's place in ring 4's alphabet. Plants: plantC4 as in 3aq entered on
+  4; plantC1 (T3), plantC2 (beak T234), plantC3 (T3) cannot pick qokar on 4 or are static there: the same steps,
+  keys and units on T4 (C1), the shape beak on T34 (C2), T234 (C3). The checks as registered. Beside the count step's
+  distinction, the one from input 2 (geo_readback2.input2_distinction: the plant read by its batch and key with the
+  letter on the row, 3 conditioned dealt wheels each; gap > 50 bits or input 2 cannot pick qokar = told apart), a
+  share per class. Runs as geo_readback3b (qonly None), the power under qonly q and piece as geo_readback3c; the
+  verdict by geo_readback3_floor.py --space 3aq4 under a registration of its own. Predicted: as 3aq's controls, the
+  input 2 twins far below; f66r inside the nulls. Job names geo_readback3d_3aq_* (data/geo_readback3d_*_jobs.txt)."""
 
 PREDICTION = """\
 the full plants far above their dealt wheels, the best machine of each its batch but for the unit, read back
@@ -938,6 +985,8 @@ def jobs(args: argparse.Namespace) -> None:
     and f66r against its three nulls x 20. Names geo_readback3b_* since the canon of 26 Oct (sh with y, a new
     registration); the first run was geo_readback3_3aq_* (geo_readback3_controls / manuscript_jobs.txt).
     """
+    if SPACE != "3aq":
+        raise ValueError(f"jobs writes the job files of 3aq (geo_readback3b_*), not {SPACE}: jobs3 writes 3aq4's")
     controls, manuscript = [], []
     for text in texts():
         searches = ["real"] + [f"{family}:{k}" for family, draws in g2.draws_of(text) for k in range(1, draws + 1)]
@@ -964,10 +1013,40 @@ def jobs2(args: argparse.Namespace) -> None:
     _qp_*): the parts, machines and texts of geo_readback3b's power, a piece that is q alone written and read as q or
     as the next piece.
     """
+    if SPACE != "3aq":
+        raise ValueError(f"jobs2 writes the power of 3aq (geo_readback3c_*), not {SPACE}: jobs3 writes 3aq4's")
     shards = power_parts()
     lines = [f"geo_readback3: power --qonly {qonly} --shard {shard} --shards {shards} --job geo_readback3c_{SPACE}_power_{g2.QONLY_TAGS[qonly]}_{shard:02d}" for qonly in g2.QONLY for shard in range(shards)]
     Path(POWER_QONLY_JOBS).write_text("\n".join(lines) + "\n")
     print(f"{len(lines)} jobs -> {POWER_QONLY_JOBS}")
+
+
+INPUT4_PREFIX = "geo_readback3d_3aq"
+INPUT4_JOBS = {"controls": "geo_readback3d_controls_jobs.txt", "manuscript": "geo_readback3d_manuscript_jobs.txt", "power": "geo_readback3d_power_jobs.txt"}
+
+
+def jobs3(args: argparse.Namespace) -> None:
+    """
+    The job files of wave 3 with the letter entered on ring 4 (3aq4 = 2aq4's blocks x the count steps, not queued;
+    names geo_readback3d_3aq_*, the registration of INPUT_CHANGES): the controls (Timm's five seeds and plantC1-C4
+    of input 4 against 10 conditioned dealt wheels), f66r against its three nulls x 20, and the power for both
+    values of qonly with both distinctions (no count step; input 2).
+    """
+    enter("3aq4")
+    files: dict[str, list[str]] = {kind: [] for kind in INPUT4_JOBS}
+    for text in texts():
+        searches = ["real"] + [f"{family}:{k}" for family, draws in g2.draws_of(text) for k in range(1, draws + 1)]
+        parts = parts_for(text)
+        for search_name in searches:
+            for shard in range(parts):
+                line = f"geo_readback3: run --space {SPACE} --text {text} --searches {search_name} --shard {shard} --shards {parts} --job {INPUT4_PREFIX}_{text}_{search_name.replace(':', '')}_{shard:02d}"
+                files["manuscript" if text == "manuscript" else "controls"].append(line)
+    shards = power_parts()
+    files["power"] = [f"geo_readback3: power --space {SPACE} --qonly {qonly} --shard {shard} --shards {shards} --job {INPUT4_PREFIX}_power_{g2.QONLY_TAGS[qonly]}_{shard:02d}" for qonly in g2.QONLY for shard in range(shards)]
+    for kind, lines in files.items():
+        Path(INPUT4_JOBS[kind]).write_text("\n".join(lines) + "\n")
+        print(f"{len(lines)} jobs -> {INPUT4_JOBS[kind]}")
+    print(f"{SPACE}: {len(space_batches())} batches, {space_size()} machines, {len(power_classes())} power classes; search cost {search_cost() / 3600:.2f} core-hours a text (f66r; plants and Timm x {g2.TEXT_COST['plant']})")
 
 
 def power_parts() -> int:
@@ -976,7 +1055,8 @@ def power_parts() -> int:
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("mode", choices=("run", "power", "jobs", "jobs2", "show"))
+    p.add_argument("mode", choices=("run", "power", "jobs", "jobs2", "jobs3", "show"))
+    p.add_argument("--space", choices=tuple(SPACES3), default=SPACE, help="3aq: the letter on the row (wave 2's 2aq); 3aq4: on ring 4's alphabet (2aq4)")
     p.add_argument("--text", default="manuscript")
     p.add_argument("--searches", nargs="+", default=["real"], help="run: real, signs:K, wheel:K, lines:K")
     p.add_argument("--shard", type=int, default=0)
@@ -989,6 +1069,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--out", default="geo_readback3b_controls_jobs.txt")
     p.add_argument("--out-manuscript", default="geo_readback3b_manuscript_jobs.txt")
     args = p.parse_args()
+    enter(args.space)
     if args.mode == "run" and args.text not in texts():
         p.error(f"--text {args.text} is not a text of {SPACE}: {', '.join(texts())}")
     return args
@@ -996,7 +1077,7 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
-    {"run": run, "power": power, "jobs": jobs, "jobs2": jobs2, "show": show}[args.mode](args)
+    {"run": run, "power": power, "jobs": jobs, "jobs2": jobs2, "jobs3": jobs3, "show": show}[args.mode](args)
 
 
 if __name__ == "__main__":

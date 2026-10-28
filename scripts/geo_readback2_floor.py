@@ -17,7 +17,9 @@ Changes   as registered in geo_readback2 before any pool run (its CHANGES): the 
           a ruler plant (and back), a ruler-written plant being a thread-written one (Wheel.write_cell writes the
           first line of a ruler); every other shape must be equal. Before phase A2 (POWER_CHANGES): the power of
           2aq is read under the anchor when its checkpoints are given, phase A's beside without a word. Before phase
-          A3 (QONLY_CHANGES): the power of 2aq under qonly (q / piece), a table per value, A2's beside.
+          A3 (QONLY_CHANGES): the power of 2aq under qonly (q / piece), a table per value, A2's beside. Before
+          input 4 (INPUT_CHANGES): --space 2aq4, the letter on ring 4, its verdict on its own under its own
+          registration, the input 2 twin of every plant beside.
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2b_2a_power_* checkpoints/geo_readback2b_2b_power_* checkpoints/geo_readback2b_*_sieve_* checkpoints/geo_readback2b2_2aq_plant* checkpoints/geo_readback2b2_2aq_timm* > geo_readback2b2_floor2_run.txt
@@ -28,6 +30,8 @@ Run from data/:
   checkpoints of geo_readback2b2_* were read under the nine readings of sh and are refused, require_sources)
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2b_2a_power_* checkpoints/geo_readback2b_2b_power_* checkpoints/geo_readback2b_*_sieve_* checkpoints/geo_readback2c_* checkpoints/geo_readback2d_2aq_power_* > geo_readback2d_run.txt
   (phase A3, the power of 2aq under both values of qonly, beside C2: QONLY_CHANGES)
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py --space 2aq4 checkpoints/geo_readback2e_2aq_*.json > geo_readback2e_run.txt
+  (the letter entered on ring 4, its verdict on its own: INPUT_CHANGES)
 """
 
 from __future__ import annotations
@@ -121,6 +125,16 @@ before phase A3 ran (the power of 2aq under qonly, geo_readback2 power --space 2
   batches with the piece before (and under "q" Timm in verbose; geo_readback_qonly_probe section 4: a machine's f66r
   excess by up to 37 bits, its Timm floor by up to 65), far inside f66r's distance to T + 50 (excess -665 bits, above
   floor -715 under C2); a power plant within ~65 bits of T + 50 may fall the other way under its value's own floor."""
+INPUT_CHANGES = """\
+before wave 2 with the letter entered on ring 4 ran (geo_readback2 --space 2aq4, jobs geo_readback2e_2aq_*: no text of
+  input 4 read in the pool, no f66r number of input 4 seen; geo_readback2's CHANGES of 28 Oct, his words of TODO T120).
+  --space 2aq4: the verdict of input 4 on its own, under a registration of its own (the box named geo_readback2_floor
+  2aq4), over 2aq4's checkpoints only (any other space refused; and 2aq's verdict refuses input 4's): no phase A (the
+  floor is Timm's under the anchor, as 2aq's), the runs one phase under one registration, the power under qonly q and
+  piece one table each, as phase A3. Beside, never a check (his „spíš na 2“): every full plant read by its batch and
+  key with the letter on the row (input 2), its excess over that batch's first 3 conditioned dealt wheels against
+  its own machine's over its first 3, and per power class the share told apart (gap > 50 bits, or input 2 cannot
+  pick qokar; geo_readback2.told_apart). Nothing else changes: measure, checks, T, floors and words as for 2aq."""
 
 
 def measure(data, rng) -> dict[str, object]:
@@ -168,7 +182,7 @@ RULE = control.Rule(
     power=None,
     show=tuple(key for shown in g2.RULE.show for key in ((shown, "same but unit, ruler as thread") if shown == "same but unit" else (shown,))),
     prediction=g2.RULE.prediction,
-    changes=g2.RULE.changes + "\n" + SHAPE_CHANGES + "\n" + POWER_CHANGES + "\n" + QONLY_CHANGES,
+    changes=g2.RULE.changes + "\n" + SHAPE_CHANGES + "\n" + POWER_CHANGES + "\n" + QONLY_CHANGES + "\n" + INPUT_CHANGES,
 )
 
 
@@ -189,7 +203,7 @@ def described(found: dict | None) -> str:
     return "none recorded" if found is None else f"{found['alphabet']}, reading layer {found['sha256'][:12]}"
 
 
-def index_files(paths: list[str]) -> tuple[dict, dict, dict, dict | None]:
+def index_files(paths: list[str], verdict: str = "2aq") -> tuple[dict, dict, dict, dict | None]:
     """
     The checkpoints by kind: searches {(space, text): {search: {shard: path}}}, power and sieve records, beside.
     By kind: phase A = the power and sieve of 2a / 2b and the runs under their registration (Timm of 2a / 2b);
@@ -197,7 +211,10 @@ def index_files(paths: list[str]) -> tuple[dict, dict, dict, dict | None]:
     qonly)], both values); phases B / C = every other run (under the anchor, Timm of 2aq among them; they may share
     phase A2's registration). Each phase under one registration; phases A2, A3 and B / C read under the current
     sources (require_sources). Phase A's sources are printed, not required: it ran before they were recorded, under
-    the alphabet of its own day.
+    the alphabet of its own day. The input 4 verdict (2aq4) takes its own checkpoints only, 2aq's none of them.
+
+    Raises:
+        ValueError: A checkpoint not finished, of another verdict's space, or phases under several registrations.
     """
     searches: dict = {}
     power_records: dict = {space: [] for space in g2.ALL_SPACES}
@@ -210,6 +227,9 @@ def index_files(paths: list[str]) -> tuple[dict, dict, dict, dict | None]:
         record = json.loads(Path(path).read_text())
         if not record.get("finished"):
             raise ValueError(f"{path}: not finished")
+        space = record.get("space")
+        if (space in g2.SPACE_INPUT) != (verdict in g2.SPACE_INPUT) or (verdict in g2.SPACE_INPUT and space != verdict):
+            raise ValueError(f"{path}: a checkpoint of space {space}, not of the verdict {verdict}'s (input {g2.SPACE_INPUT.get(verdict, 2)})")
         registration_of[path] = str(record.get("registration"))
         sources_of[path] = record.get("sources")
         mode = record.get("mode", "run")
@@ -290,16 +310,18 @@ def merge(args: argparse.Namespace) -> None:
     the sieve of the q writers, the winner's structure column, the eyes.
     """
     page = gr.Page.of_f66r()
-    box = control.Control("geo_readback2_floor", RULE, measure, seed=g2.SEED, script=__file__)
-    searches, power_records, sieve_records, beside_record = index_files(args.files)
-    print(box.header(sources.banner(*page.provenance) + f"\nwave 2 checkpoints: {len(args.files)} files, phase A and phases B / C each under one geo_readback2 registration; machines 2a {space_size('2a')}, 2b {space_size('2b')}, 2aq {space_size('2aq')}; floor margin {MARGIN} bits; limit {args.limit or 'none'}"))
+    entered = args.space in g2.SPACE_INPUT
+    box = control.Control("geo_readback2_floor" + (f" {args.space}" if entered else ""), RULE, measure, seed=g2.SEED, script=__file__)
+    searches, power_records, sieve_records, beside_record = index_files(args.files, args.space)
+    sizes = f"{args.space} {space_size(args.space)} (the letter on ring 4)" if entered else f"2a {space_size('2a')}, 2b {space_size('2b')}, 2aq {space_size('2aq')}"
+    print(box.header(sources.banner(*page.provenance) + f"\nwave 2 checkpoints: {len(args.files)} files, phase A and phases B / C each under one geo_readback2 registration; machines {sizes}; floor margin {MARGIN} bits; limit {args.limit or 'none'}"))
     print(MEANING + "\n")
     world = gr.World.build()
     reader = Reader(world, args.tol, anchor=True)
     real = Wheel(world.real)
     dealt = g2.DealtWheels(real)
     floors, timm_null = {}, {}
-    for space in SPACES:
+    for space in () if entered else SPACES:
         print(f"\n{'=' * 30} PHASE A {space}: {len(space_batches(space))} batches, {space_size(space)} machines {'=' * 30}")
         print(describe_space(space))
         floor, timm_null[space] = None, []
@@ -324,7 +346,7 @@ def merge(args: argparse.Namespace) -> None:
         print(f"{space} power before phases B and C (T from Timm's null G only: optimistic):")
         print(power_report(space, power_records[space], threshold, None, floors[space]))
         print(sieve_report(space, sieve_records[space], None))
-    for space in g2.VERDICT_SPACES:
+    for space in (args.space,):
         base = g2.SUBSPACES[space]
         print(f"\n{'=' * 30} VERDICT {space}: the q writers of {base}, {len(space_batches(space))} batches, {space_size(space)} machines {'=' * 30}")
         floor_used, null_max = anchor_floor(box, space, searches, args.limit)
@@ -341,6 +363,8 @@ def merge(args: argparse.Namespace) -> None:
             plant_excess[name] = (machine_index(space, machine), found["real"] - found["wheel"].mean(0) - floor_used)
             print(f"\n{space} {name} (true machine: {machine.describe()}): " + ", ".join(f"{k} {gr.fmt(v)}" for k, v in row.values.items()))
             print(top_table(found, space, machine, floor_used))
+            if entered:
+                print(twin_report(reader, text, real, dealt, machine))
         found = assemble(space, "manuscript", searches.get((space, "manuscript"), {}), args.limit)
         manuscript_holds, winner = None, None
         if found is not None:
@@ -363,6 +387,8 @@ def merge(args: argparse.Namespace) -> None:
             for qonly, plants in qonly_tables.items():
                 print(f"\n{space} power under the anchor, qonly {qonly} (phase A3, QONLY_CHANGES): {len(plants)} power plants of {space}, a piece that is q alone written {'as q' if qonly == 'q' else 'as the piece one glyph further on'}, each read as f66r is under that value, less its machine's floor under the anchor (Timm of {space}); a lower bound where ruler plants are drawn")
                 print(power_report(space, plants, threshold, manuscript_holds, floor_used))
+                if entered:
+                    print(distinction_report(space, plants))
         elif anchored:
             print(f"{space} power beside (phase A, read without the anchor; no word): the {len(q_plants)} of {len(power_records[base])} power plants of {base} whose machine writes q")
             print(power_report(base, q_plants, threshold, None, floors[base]))
@@ -384,6 +410,36 @@ def merge(args: argparse.Namespace) -> None:
             for line in got["machines"][:10]:
                 print(f"  {line}")
     print(box.report())
+
+
+def twin_report(reader: Reader, text, real: Wheel, dealt: g2.DealtWheels, machine: Machine) -> str:
+    """Input 4, beside: the full plant read by its machine and by its twin with the letter on the row (input 2)."""
+    own = float(reader.run(text, real, machine.batch, [machine.member])[0][0])
+    null = [float(reader.run(text, dealt.draw(machine.batch, k), machine.batch, [machine.member])[0][0]) for k in range(1, g2.COUNTERPART_DRAWS + 1)]
+    apart = g2.input2_distinction(reader, text, real, dealt, machine, own, null)
+    twin = "cannot pick qokar on the real wheel" if not apart["input 2 writes q"] else f"{apart['input 2']:+.1f}, gap {apart['gap']:+.1f}"
+    return f"  input 2 twin (beside; {g2.COUNTERPART_DRAWS} dealt wheels each): own {apart['own']:+.1f} bits, input 2 {twin}; told apart: {'yes' if g2.told_apart(apart) else 'NO'}"
+
+
+def distinction_report(space: str, plants: list[dict]) -> str:
+    """Input 4, beside the power: per class the share of power plants told apart from their input 2 twin (rows and columns as the power)."""
+    classes = power_classes(space)
+    by_class: dict[int, list[bool]] = {}
+    for p in plants:
+        by_class.setdefault(p["class"], []).append(g2.told_apart(p["distinction"]))
+    share = {c: float(np.mean(v)) for c, v in by_class.items()}
+    rows = list(dict.fromkeys(c[:6] for c in classes))
+    columns = [(unit, step) for unit in gr.UNITS_IN for step in gr.STEPS]
+    lines = [f"  told apart from input 2 (gap > {MARGIN:.0f} bits or input 2 cannot pick qokar; a share of the class's plants): {sum(v >= POWER_LINE for v in share.values())} of {len(share)} classes >= {POWER_LINE}; plants {sum(sum(v) for v in by_class.values())} of {len(plants)}"]
+    lines.append("  " + f"{'geometry out':34}" + " ".join(f"{(u[0] + ':' + s)[:7]:>7}" for u, s in columns))
+    for key in rows:
+        cells = []
+        for unit, step in columns:
+            c = classes.index(key + (step, unit)) if key + (step, unit) in classes else None
+            cells.append(f"{'-':>7}" if c is None or c not in share else f"{share[c]:7.1f}")
+        geometry, r1beak, output = key[:3]
+        lines.append("  " + f"{geometry + ('' if r1beak == 308 else f'/{r1beak}') + ' ' + output:34}" + " ".join(cells))
+    return "\n".join(lines)
 
 
 def anchor_floor(box: control.Control, space: str, searches: dict, limit: int) -> tuple[np.ndarray, list[float]]:
@@ -604,6 +660,7 @@ def read_out(page, wheel: Wheel, machine: Machine, reader: Reader, label: str) -
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     p.add_argument("files", nargs="+", help="the checkpoints of geo_readback2's jobs")
+    p.add_argument("--space", choices=(*g2.VERDICT_SPACES, *g2.INPUT_VERDICT_SPACES), default="2aq", help="the verdict: 2aq (the letter on the row, with phase A) or 2aq4 (on ring 4, its own registration)")
     p.add_argument("--limit", type=int, default=0, help="the first LIMIT batches of a space only, as the jobs ran (0: all)")
     p.add_argument("--tol", type=float, default=gr.TOL)
     return p.parse_args()

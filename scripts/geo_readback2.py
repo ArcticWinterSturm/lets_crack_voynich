@@ -45,6 +45,11 @@ Space 2b (wave 1's geometries T34 and T2, output ring 3, origin o; new against w
            machine moves sigma_i: the wheel's a family with i is aiin / aiir only): drawn (as on the wheel) or
            state = 1 + sigma mod 3 i in every a-family unit with i (ain / aiin / aiiin), sigma the beak when the
            letter is written.
+Input     (2aq4, 28 Oct; RemoteFox, TODO T120: the plain letter on the row of ring 2 or on ring 4, „spíš na 2“) the
+          letter's sign in ring 4's alphabet (its 17 one-unit signs on 30 items in the order from the row's zero
+          item, homophones every item of a sign), the item under ring 2's pointer or the first after it, the row's
+          glyph in front; input 2 (every space before) bit for bit; static batches out; the distinction from input 2
+          beside the power (CHANGES).
 Measure   wave 1's (gr.with_foreign, the span tables, the forward pass): log2 P(page | machine) / P(page | book
           units) under a bigram model of Latin over the 17 classes, F 0.1 foreign units, 4 % slips; per null
           family the excess of every machine over its draws' mean (bits), G = the largest, the null G of every draw
@@ -98,6 +103,8 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py jobs4   (phase A3: the power of 2aq under both values of qonly)
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py power --space 2aq --qonly piece --shard 0 --shards 54 --limit 10 --checkpoint x.json
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2_*.json > geo_readback2_run.txt   (the verdict: geo_readback2_floor.py)
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py jobs5   (2aq4, the letter on ring 4: controls, f66r, power under qonly)
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py run --space 2aq4 --text plantA1 --searches real --shard 0 --shards 12 --checkpoint x.json
 """
 
 from __future__ import annotations
@@ -127,9 +134,12 @@ NPLACE = gr.NPLACE
 PLACE16 = 15
 SEED = 2627
 SPACES = ("2a", "2b")
-SUBSPACES = {"2aq": "2a"}
-ALL_SPACES = (*SPACES, *SUBSPACES)
+INPUT_SPACES = {"2a4": "2a"}
+SUBSPACES = {"2aq": "2a", "2aq4": "2a4"}
+SPACE_INPUT = {"2a4": 4, "2aq4": 4}
+ALL_SPACES = (*SPACES, *INPUT_SPACES, *SUBSPACES)
 VERDICT_SPACES = ("2aq",)
+INPUT_VERDICT_SPACES = ("2aq4",)
 OUTPUTS = ("r3", "r1", "alt13", "alt31")
 PIECES = ("whole", "before", "after")
 E16 = ("none", "e", "bench", "arrow")
@@ -200,6 +210,7 @@ class Batch:
     trigger: str = "none"
     ivalue: str = "drawn"
     r1beak: int = 308
+    input: int = 2
 
     @property
     def geo(self) -> Geometry:
@@ -227,7 +238,8 @@ class Batch:
     def describe(self) -> str:
         step = f"{self.step} (agent)" if self.step in gr.AGENT_STEPS else self.step
         beak = "" if self.r1beak == 308 else f" r1beak {self.r1beak}"
-        return f"{self.unit} {self.shape} {self.piece} step {step} {self.geometry}{beak} out {self.output}{self.mechanism}"
+        entry = "" if self.input == 2 else f" in {self.input}"
+        return f"{self.unit} {self.shape} {self.piece} step {step} {self.geometry}{beak}{entry} out {self.output}{self.mechanism}"
 
 
 @dataclass(frozen=True)
@@ -267,6 +279,18 @@ def other_beak(ring: int) -> int:
     return 1 if ring == 3 else 4
 
 
+def static(batch: Batch) -> bool:
+    """
+    Input 4: a letter's item of ring 4 and its cut on an output ring both stand against the row when ring 4 does not
+    turn and the output ring does not either (the shape beak: the line is set by the letter's item alone), so every
+    letter writes one piece whatever the state. A batch where every output ring is so is a code book without state
+    (out, as NONE: RemoteFox 27 Oct, the statistics would show it at once). Input 2 is never static here.
+    """
+    if batch.input == 2:
+        return False
+    return all(not batch.geo.moves(4) and (batch.shape == "beak" or not batch.geo.moves(ring)) for ring in {batch.ring(0), batch.ring(1)})
+
+
 def mechanisms(space: str, step: str) -> list[tuple[str, str, str]]:
     """(e16, trigger, ivalue) of a space: 2a none; 2b every reading of place 16 x trigger, x the i count."""
     if space == "2a":
@@ -292,7 +316,8 @@ def signature(batch: Batch) -> tuple:
     seen = tuple((ring, geo.moves(ring)) for ring in sorted({*rings, 4}))
     pointer = geo.pointer if any(moves for _, moves in seen) else None
     beak = tuple(geo.moves(other_beak(ring)) for ring in rings) if batch.shape == "beak" else ()
-    return (batch.unit, batch.shape, batch.piece, batch.step, batch.output, batch.e16, batch.trigger, batch.ivalue, batch.r1beak, geo.sense, geo.name == "NONE", seen, pointer, beak)
+    entry = () if batch.input == 2 else (batch.input,)
+    return (batch.unit, batch.shape, batch.piece, batch.step, batch.output, batch.e16, batch.trigger, batch.ivalue, batch.r1beak, geo.sense, geo.name == "NONE", seen, pointer, beak, *entry)
 
 
 @functools.cache
@@ -321,6 +346,13 @@ def space_batches(space: str) -> tuple[Batch, ...]:
     return tuple(equivalents(space))
 
 
+def root(space: str) -> str:
+    """The space (2a, 2b) a subspace or an input space is made of."""
+    while space not in SPACES:
+        space = SUBSPACES[space] if space in SUBSPACES else INPUT_SPACES[space]
+    return space
+
+
 @functools.cache
 def writes_q(batch: Batch) -> bool:
     """Whether the batch's line picks qokar on the real wheel (q_states, the rule of q_anchor_sieve.wave2_q_cells)."""
@@ -345,7 +377,13 @@ def base_index(space: str) -> np.ndarray:
 
 @functools.cache
 def all_batches(space: str) -> tuple[Batch, ...]:
-    """Every batch of a space, the step innermost (the reading tables are shared by the steps of a block)."""
+    """
+    Every batch of a space, the step innermost (the reading tables are shared by the steps of a block); an input
+    space (2a4) is its base space's batches with the letter entered on ring 4, the static ones out.
+    """
+    if space in INPUT_SPACES:
+        entered = (dataclasses.replace(b, input=SPACE_INPUT[space]) for b in all_batches(INPUT_SPACES[space]))
+        return tuple(b for b in entered if not static(b))
     out = []
     outputs = OUTPUTS if space == "2a" else ("r3",)
     for geometry in SPACE_GEOMETRIES[space]:
@@ -369,8 +407,7 @@ def space_members(space: str, geometry: str) -> tuple[Member, ...]:
     line setting (the block setting takes it from the block's second sign). The rule ring4 turns ring 4 against the
     row: not built where ring 4 does not move (T3, T234); NONE has no state, its signs set nothing but the origin.
     """
-    space = SUBSPACES.get(space, space)
-    origins = ORIGINS if space == "2a" else (0,)
+    origins = ORIGINS if root(space) == "2a" else (0,)
     rules = ("none",) if geometry == "NONE" else tuple(r for r in gr.RULES if not (r == "ring4" and not GEOMETRIES[geometry].moves(4)))
     lones = ("next",) if geometry == "NONE" else gr.LONE
     out = []
@@ -460,20 +497,73 @@ class Wheel:
             return [rowmid[k] % 360, (rowmid[k] + 180) % 360], delta
         return [], delta
 
-    def angles(self, geo: Geometry, shape: str, ring: int, r1beak: int = 308) -> tuple[list[np.ndarray], list[np.ndarray]]:
-        """For every line: where it meets `ring` and ring 4, as drawn on them (68, 17)."""
-        key = (geo.name, shape, ring, r1beak)
+    def angles(self, geo: Geometry, shape: str, ring: int, r1beak: int = 308, entry: int = 2) -> tuple[list[np.ndarray], list[np.ndarray]]:
+        """
+        For every line: where it meets `ring` and the ring of the glyph in front (input 2: ring 4; input 4: the row,
+        ring 2), as drawn on them (68, 17).
+        """
+        key = (geo.name, shape, ring, r1beak) if entry == 2 else (geo.name, shape, ring, r1beak, entry)
         if key not in self._angles:
-            self._angles[key] = self.line_angles(geo, shape, ring, r1beak)
+            self._angles[key] = self.line_angles(geo, shape, ring, r1beak, entry)
         return self._angles[key]
 
-    def line_angles(self, geo: Geometry, shape: str, ring: int, r1beak: int) -> tuple[list[np.ndarray], list[np.ndarray]]:
-        thetas, delta = self.frames(geo, shape, r1beak)
+    def line_angles(self, geo: Geometry, shape: str, ring: int, r1beak: int, entry: int = 2) -> tuple[list[np.ndarray], list[np.ndarray]]:
+        thetas, delta = self.frames(geo, shape, r1beak) if entry == 2 else self.frames4(geo, shape, r1beak)
         if shape == "beak":
             q = other_beak(ring)
             thetas = [(self.beak(q, r1beak) + (delta if geo.moves(q) else 0 * delta)) % 360]
         on = lambda r, theta: (theta - (delta if geo.moves(r) else 0 * delta)) % 360
-        return [on(ring, theta) for theta in thetas], [on(4, theta) for theta in thetas]
+        front = 4 if entry == 2 else ROW_RING
+        return [on(ring, theta) for theta in thetas], [on(front, theta) for theta in thetas]
+
+    @functools.cached_property
+    def alphabet4(self) -> tuple[tuple[str, np.ndarray, np.ndarray], ...]:
+        """ring4_alphabet of this wheel's ring 4: every sign with the middles and ends of its items (homophones)."""
+        return tuple((sign, np.array([item.middle for item in items]), np.array([item.end for item in items])) for sign, items in ring4_alphabet(self.table))
+
+    def entered4(self, geo: Geometry, r1beak: int = 308) -> tuple[np.ndarray, np.ndarray]:
+        """
+        Input 4, for every cell (beak sigma, offset): the middle of the letter's item of ring 4 as drawn (ring 4's own
+        angle) and the state's turn of the moving rings, both (68, 17). The letter's sign is place (sigma + offset)
+        mod 17 of ring 4's alphabet; of its items the one under ring 2's pointer (the row's zero item) or the first
+        after it clockwise, ring 4 turned by the state when it moves (as today's letter takes the first of its row
+        items clockwise from the beak).
+        """
+        sigma, _ = self.grid
+        place = (sigma + np.arange(NPLACE)[None, :]) % NPLACE
+        turn = self.table.rowmid[sigma] - self.beak(geo.pointer, r1beak)
+        turn4 = turn if geo.moves(4) else 0 * turn
+        pointer = self.table.rowmid[0]
+        middle = np.zeros(sigma.shape)
+        for j, (_, middles, ends) in enumerate(self.alphabet4):
+            at = place == j
+            first = np.argmin((ends[None, :] + turn4[at][:, None] - pointer) % 360, axis=1)
+            middle[at] = middles[first]
+        return middle, turn
+
+    def frames4(self, geo: Geometry, shape: str, r1beak: int = 308) -> tuple[list[np.ndarray], np.ndarray]:
+        """
+        Input 4, mirrored: the line through the letter's item of ring 4 (thread; ruler both sides), the moving rings
+        turned by the state; shape beak: the disc turned until the letter's item stands under ring 2's pointer (ring
+        4 turns), or the pointer's beak (ring 3 or 1) on the letter's item (ring 4 stands with the row).
+        """
+        middle, turn = self.entered4(geo, r1beak)
+        if shape == "beak":
+            delta = (self.table.rowmid[0] - middle) if geo.moves(4) else (middle - self.beak(geo.pointer, r1beak))
+            return [], delta
+        theta = (middle + (turn if geo.moves(4) else 0 * turn)) % 360
+        if shape == "thread":
+            return [theta], turn
+        return [theta, (theta + 180) % 360], turn
+
+    def front_glyph(self, entry: int, angle: float) -> str | None:
+        """The writable glyph under the line on the ring in front: ring 4's (input 2, wave 1) or the row's (input 4)."""
+        if entry == 2:
+            return self.table.ring4_glyph(angle)
+        for item in self.table.row:
+            if item.key in gr.WRITABLE and gr.within(np.array(angle), item.start, item.end):
+                return item.key
+        return None
 
     def pieces(self, ring: int, piece: str) -> gr.PieceTable:
         if (ring, piece) not in self._pieces:
@@ -481,7 +571,7 @@ class Wheel:
         return self._pieces[(ring, piece)]
 
     def cells(self, batch: Batch, ring: int, tol: float, qonly: str | None = None) -> Cells:
-        key = (batch.geometry, batch.shape, batch.piece, ring, batch.e16, batch.trigger, batch.ivalue, batch.r1beak, tol, qonly)
+        key = (batch.geometry, batch.shape, batch.piece, ring, batch.e16, batch.trigger, batch.ivalue, batch.r1beak, tol, qonly, batch.input)
         if key not in self._cells:
             self._cells[key] = Cells.of(self, batch, ring, tol, qonly)
         return self._cells[key]
@@ -493,14 +583,14 @@ class Wheel:
         1), the reading of place 16 and the i count of the a family as the batch says; qonly "piece": a piece
         that is q alone is replaced by the next one (beyond_q).
         """
-        key = (batch.unit, batch.shape, batch.piece, batch.geometry, batch.e16, batch.trigger, batch.ivalue, batch.r1beak, ring, sigma, offset, qonly)
+        key = (batch.unit, batch.shape, batch.piece, batch.geometry, batch.e16, batch.trigger, batch.ivalue, batch.r1beak, ring, sigma, offset, qonly, batch.input)
         if key not in self._written:
             self._written[key] = self.write_cell(batch, ring, sigma, offset, qonly)
         return self._written[key]
 
     def cut_piece(self, batch: Batch, ring: int, sigma: int, offset: int) -> tuple[str, ...]:
         """The piece the exact line cuts out of `ring` at (sigma, offset), as the wheel has it (its first reading)."""
-        psis, _ = self.angles(batch.geo, batch.shape, ring, batch.r1beak)
+        psis, _ = self.angles(batch.geo, batch.shape, ring, batch.r1beak, batch.input)
         return self.pieces(ring, batch.piece).pick(float(psis[0][sigma, offset]))
 
     def beyond_q(self, ring: int, piece: str, entry: int) -> tuple[tuple[str, ...], ...]:
@@ -526,13 +616,13 @@ class Wheel:
         return readings
 
     def write_cell(self, batch: Batch, ring: int, sigma: int, offset: int, qonly: str | None = None) -> tuple[tuple[str, ...], bool]:
-        psis, psi4s = self.angles(batch.geo, batch.shape, ring, batch.r1beak)
+        psis, psi4s = self.angles(batch.geo, batch.shape, ring, batch.r1beak, batch.input)
         psi, psi4 = float(psis[0][sigma, offset]), float(psi4s[0][sigma, offset])
         pieces = self.pieces(ring, batch.piece)
         core = pieces.pick(psi)
         if qonly == "piece" and q_only(core):
             core = self.beyond_q(ring, batch.piece, pieces.pick_index(psi))[0]
-        glyph = self.table.ring4_glyph(psi4)
+        glyph = self.front_glyph(batch.input, psi4)
         prefix: tuple[str, ...] = ()
         arrow = False
         mark = batch.e16 != "none" and ((batch.trigger == "letter" and (sigma + offset) % NPLACE == PLACE16) or (batch.trigger == "ring4" and glyph == "e"))
@@ -557,6 +647,31 @@ class Wheel:
 
 
 SIXTEEN = {"e": ("e",), "bench": ("e", "e"), "arrow": ()}
+ROW_RING = 2
+
+
+def sign_of(item: gr.RingItem) -> str:
+    """The sign of a one-unit item: its glyph key, or the unit itself (the a family, aiin / ar: one sign by the canon)."""
+    return item.key or "".join(item.units[0].readings[0])
+
+
+def ring4_alphabet(table: gr.WheelTable) -> list[tuple[str, list[gr.RingItem]]]:
+    """
+    Ring 4's alphabet (input 4): the signs of its one-unit items (the words dar, teodar, otodal, sheky, oteeody are
+    no signs) in the order they first come clockwise from ring 2's pointer (the row's zero item, under ring 4's beak
+    at the start), each with all its items (homophones: canon 5, one sign one letter). On the real wheel 30 items,
+    17 signs.
+
+    Raises:
+        ValueError: Not NPLACE signs (the key gives the 17 classes one sign each).
+    """
+    pointer = table.rowmid[0]
+    out: dict[str, list[gr.RingItem]] = {}
+    for item in sorted((it for it in table.rings[4] if len(it.units) == 1), key=lambda it: (it.middle - pointer) % 360):
+        out.setdefault(sign_of(item), []).append(item)
+    if len(out) != NPLACE:
+        raise ValueError(f"ring 4 of wheel {table.name}: {len(out)} signs, not {NPLACE}: {', '.join(out)}")
+    return list(out.items())
 
 
 def i_count(core: tuple[str, ...], ivalue: str, sigma: int) -> tuple[str, ...]:
@@ -585,12 +700,12 @@ class Cells:
         tolerance = tol * gr.CLICK
         found: list[set[tuple[str, ...]]] = [set() for _ in range(NPOS * NPLACE)]
         arrow = np.zeros(NPOS * NPLACE, dtype=bool)
-        psis, psi4s = wheel.angles(batch.geo, batch.shape, ring, batch.r1beak)
+        psis, psi4s = wheel.angles(batch.geo, batch.shape, ring, batch.r1beak, batch.input)
         for psi, psi4 in zip(psis, psi4s):
             near = (((psi[..., None] - pieces.lo + tolerance) % 360) < ((pieces.hi - pieces.lo) % 360 + 2 * tolerance)).reshape(NPOS * NPLACE, -1)
             for cell, (angle, angle4) in enumerate(zip(psi.reshape(-1), psi4.reshape(-1))):
                 sigma, offset = divmod(cell, NPLACE)
-                glyph = wheel.table.ring4_glyph(float(angle4))
+                glyph = wheel.front_glyph(batch.input, float(angle4))
                 sixteen = batch.e16 != "none" and ((batch.trigger == "letter" and (sigma + offset) % NPLACE == PLACE16) or (batch.trigger == "ring4" and glyph == "e"))
                 if batch.trigger == "ring4" and glyph == "e":
                     glyph = None
@@ -631,12 +746,15 @@ DISCS_OF_SENSE = {1: "12|34", -1: "1|2|34", 0: "12|34"}
 def events(page, table: gr.WheelTable, batch: Batch, member: Member) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
     """
     (reset, turn, origin) per word as gr.Page.events (the sign rules of wave 1, the sense of the batch's
-    geometry); the line setting takes the member's origin; NONE has no state (the beak stays at 0).
+    geometry); the line setting takes the member's origin; NONE has no state (the beak stays at 0). Input 4: the
+    block setting's origin is the block's second sign in ring 4's alphabet (block_origin4), the sign rules stay.
     """
     rule = "place" if member.rule == "none" else member.rule
     reset, turn, origin = page.events(table, gr.Member(DISCS_OF_SENSE[batch.sense], member.setting, rule, member.lone, member.direction))
     if member.setting == "line":
         origin = np.full(len(origin), member.origin, dtype=np.int64)
+    elif batch.input == 4:
+        origin = block_origin4(page, table)
     if batch.geometry == "NONE":
         reset = np.full(len(reset), -1)
         reset[0] = 0
@@ -645,6 +763,25 @@ def events(page, table: gr.WheelTable, batch: Batch, member: Member) -> tuple[np
     if start:
         reset = np.where(reset >= 0, (reset + start) % NPOS, reset)
     return reset, turn, origin
+
+
+def block_origin4(page, table: gr.WheelTable) -> np.ndarray:
+    """
+    The block setting's origin per word under input 4, as gr.Page.events sets it from the block's second sign but
+    in ring 4's alphabet (the alphabet starts at that sign); a sign ring 4 does not have (@169, @172) leaves it, as
+    a sign off the row does on the row.
+    """
+    key = ("block origin 4", table.name)
+    if key not in page.cache:
+        signs = [sign for sign, _ in ring4_alphabet(table)]
+        origin = np.zeros(page.size, dtype=np.int64)
+        for rows in page.blocks:
+            texted = [r for r in rows if r in page.line_row]
+            sign = page.row_sign[rows[1]]
+            if sign in signs:
+                origin[page.line_start[page.line_row.index(texted[0])] :] = signs.index(sign)
+        page.cache[key] = origin
+    return page.cache[key]
 
 
 @functools.cache
@@ -797,7 +934,7 @@ def word_move(mass: np.ndarray, step: str, keys: Keys, t: int, written: tuple[st
 
 def q_key(batch: Batch) -> tuple:
     """What decides where a batch's line can pick qokar: everything of the piece's geometry, not the unit or the step."""
-    return (batch.geometry, batch.shape, batch.piece, batch.output, batch.e16, batch.trigger, batch.ivalue, batch.r1beak)
+    return (batch.geometry, batch.shape, batch.piece, batch.output, batch.e16, batch.trigger, batch.ivalue, batch.r1beak) + (() if batch.input == 2 else (batch.input,))
 
 
 def q_states(wheel: Wheel, batch: Batch) -> np.ndarray:
@@ -1339,6 +1476,11 @@ PLANTS = {
         "plantB3": Machine(Batch("letter", "ruler", "whole", "none", "T34", "r3", "arrow", "ring4", "drawn"), Member("block", "place", "next", 1, 0)),
         "plantB4": Machine(Batch("verbose", "thread", "before", "letter", "T34", "r3", "e", "pass", "state"), Member("line", "order", "reset", 1, 0)),
     },
+    "2a4": {
+        "plantA1": Machine(Batch("letter", "thread", "after", "none", "T234", "r1", r1beak=195, input=4), Member("line", "place", "next", 1, 7)),
+        "plantA2": Machine(Batch("letter", "ruler", "before", "one", "T4", "alt31", input=4), Member("block", "ring4", "reset", -1, 0)),
+        "plantA3": Machine(Batch("verbose", "thread", "whole", "letter", "T34", "alt13", input=4), Member("line", "order", "next", 1, 12)),
+    },
 }
 TIMMS = {("timm" if k == 0 else f"timm{k + 1}"): seed for k, seed in enumerate(TIMM_SEEDS)}
 
@@ -1422,7 +1564,7 @@ def make_text(name: str, space: str, page: gr.Page, world: gr.World) -> tuple[gr
 
 def block_key(batch: Batch) -> tuple:
     """What a block of batches shares: the reading tables (everything but the step)."""
-    return (batch.unit, batch.shape, batch.piece, batch.geometry, batch.output, batch.e16, batch.trigger, batch.ivalue, batch.r1beak)
+    return (batch.unit, batch.shape, batch.piece, batch.geometry, batch.output, batch.e16, batch.trigger, batch.ivalue, batch.r1beak) + (() if batch.input == 2 else (batch.input,))
 
 
 @functools.cache
@@ -1756,18 +1898,48 @@ def power(args: argparse.Namespace) -> None:
         own, explained = reader.run(text, real, batch, [member])
         null = [reader.run(text, wheel, batch, [member])[0][0] for wheel in nulls]
         back = gr.letters_back(decode(text, reader, real, machine), truth.plain)
-        record["plants"].append({"class": c, "replicate": r, "machine": machine_index(args.space, machine), "excess": float(own[0] - np.mean(null)), "score": float(own[0]), "null sd": float(np.std(null, ddof=1)), "read": float(explained[0].mean()), "read back": back, "seconds": round(time.time() - started, 1)})
+        apart = input2_distinction(reader, text, real, dealt, machine, float(own[0]), null) if batch.input == 4 else None
+        record["plants"].append({"class": c, "replicate": r, "machine": machine_index(args.space, machine), "excess": float(own[0] - np.mean(null)), "score": float(own[0]), "null sd": float(np.std(null, ddof=1)), "read": float(explained[0].mean()), "read back": back, "seconds": round(time.time() - started, 1)} | ({} if apart is None else {"distinction": apart}))
         if anchor:
             record["plants"][-1]["draws"] = dealt.draws(batch, draws)
             real.spans.clear()
             reader.ratio.clear()
-        for wheel in nulls:
+        for wheel in [*nulls, *dealt.wheels.values()] if apart is not None else nulls:
             wheel.spans.clear()
         progress.advance(1, f"class {c + 1}/{len(classes)}")
     record["finished"] = True
     progress.finish()
     checkpoint()
-    print(f"{len(record['plants'])} power plants{' under the anchor' if anchor else ''}{f' (qonly {qonly})' if qonly else ''}, {len(mine)} classes of {len(classes)}; median excess {np.median([p['excess'] for p in record['plants']]):.1f} bits, {np.mean([p['seconds'] for p in record['plants']]):.0f} s a plant")
+    gaps = [p["distinction"]["gap"] for p in record["plants"] if "distinction" in p]
+    apart = f", told apart from input 2 (gap > {MARGIN:.0f} bits or input 2 cannot write q) {sum(told_apart(p['distinction']) for p in record['plants'] if 'distinction' in p)} of {len(gaps)}" if gaps else ""
+    print(f"{len(record['plants'])} power plants{' under the anchor' if anchor else ''}{f' (qonly {qonly})' if qonly else ''}, {len(mine)} classes of {len(classes)}; median excess {np.median([p['excess'] for p in record['plants']]):.1f} bits{apart}, {np.mean([p['seconds'] for p in record['plants']]):.0f} s a plant")
+
+
+COUNTERPART_DRAWS = 3
+
+
+def input2_distinction(reader: Reader, text, real: Wheel, dealt: DealtWheels, machine: Machine, own: float, null: list[float]) -> dict:
+    """
+    Input 4's distinction (beside, never a check): the plant read by its own batch and key with the letter on the
+    row (input 2), its excess over its own first COUNTERPART_DRAWS dealt wheels on which it picks qokar, against
+    the plant's machine's excess over its first COUNTERPART_DRAWS; gap = own less input 2's (> MARGIN: the axis is
+    told apart there). An input 2 batch that cannot pick qokar on the real wheel cannot write the page's q words
+    (P-C): told apart without a number.
+    """
+    entered2 = dataclasses.replace(machine.batch, input=2)
+    out = {"own": own - float(np.mean(null[:COUNTERPART_DRAWS])), "input 2 writes q": bool(q_states(real, entered2).any())}
+    if not out["input 2 writes q"]:
+        return out | {"input 2": None, "gap": None}
+    score = float(reader.run(text, real, entered2, [machine.member])[0][0])
+    nulls = [float(reader.run(text, dealt.draw(entered2, k), entered2, [machine.member])[0][0]) for k in range(1, COUNTERPART_DRAWS + 1)]
+    out["input 2"] = score - float(np.mean(nulls))
+    out["gap"] = out["own"] - out["input 2"]
+    return out
+
+
+def told_apart(distinction: dict) -> bool:
+    """The plant's machine (input 4) clears its input 2 twin by MARGIN, or the twin cannot write q at all."""
+    return not distinction["input 2 writes q"] or (distinction["gap"] is not None and distinction["gap"] > MARGIN)
 
 
 class FixedPage:
@@ -2011,7 +2183,50 @@ before phase A3, the power of 2aq under qonly (jobs geo_readback2d_2aq_power_qq_
   stream at f66r's word lengths). Predicted: both tables near A2's (a piece q alone is under 1 % of the
   pieces written), the verbose before classes up a little (an empty word read as no letter threw the beak's move),
   "piece" and "q" within a few plants of each other. Job names geo_readback2d_2aq_power_qq_* and _qp_*
-  (data/geo_readback2_power_qonly_jobs.txt), 2 x 54 parts as A2."""
+  (data/geo_readback2_power_qonly_jobs.txt), 2 x 54 parts as A2.
+before wave 2 with the letter entered on ring 4 (space 2aq4, jobs geo_readback2e_2aq_*: no text of input 4 read in the
+  pool, no f66r number of input 4 seen; the local pass read the plants and Timm only), after phases A2, A3, B2 and C2 of
+  2aq (I238). RemoteFox (TODO T120): 26 Oct, the design of the axes, the row of ring 2
+  „4× se opakuje a možná, jak přepisuješ slovo, jdeš do dalších kvadrantů“, ring 4 „taky má abecedu“; 28 Oct
+  „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“. The design had the input ring 2 / 4; the code never:
+  every batch so far entered the letter on the row. Input 2 stays bit for bit (its batches, keys, tables, writer, reader, plants and job files; a test
+  against 43eefa1e). Built (the agent's, an axis `input` of the batch, 2 or 4):
+  ring 4's alphabet: its one-unit items, 30 of its 35 (the words dar, teodar, otodal, sheky, oteeody are no signs),
+    are 17 signs (aiin and ar one sign each by the canon; ring 4 has neither @169 nor @172 of the row, and has s,
+    aiin, ar, which the row has not), in the order they first come clockwise from the row's zero item: l r m aiin d
+    @170 e f s y k x @171 ar o t v (from ring 4's beak v the same circle); homophones: every item of a sign carries
+    the sign's letter (canon 5: l x5, r s y x3, d x o x2, the other ten once). On a dealt wheel its own ring 4.
+  the key is wave 2's kind: the 17 classes in the alphabet's order from an origin (17 under the line setting; under
+    the block setting the block's second sign, now in ring 4's alphabet, a sign ring 4 lacks leaving it) clockwise or
+    not. The sign rules that set the state (place / ring4 / order) and the steps stay: the state is the turn in row
+    items (68), as wave 2 counts it.
+  the mirror of input 2: of the letter's sign the item under ring 2's pointer (the row's zero item, which ring 4's
+    beak points at in state 0) or the first after it clockwise, ring 4 turned by the state where it moves (input 2:
+    of the place's four row items the first clockwise from the pointer's beak). The line runs through that item
+    (thread; ruler both sides) and cuts the output ring as before; the shape beak turns the disc until the letter's
+    item stands under ring 2's pointer (ring 4 turns) or the pointer's beak (ring 3 / 1) on it (ring 4 stands with
+    the row). The glyph in front (verbose, and as a reading alternative) is the row's glyph under the line, the
+    counter-sign on ring 2 (input 2: ring 4's).
+  out, a code book without state (as NONE): a batch whose every output ring stands with ring 4 against the row, or
+    whose line is set by the letter alone (the shape beak, ring 4 standing): 1134 of 2a's 4482 batches. The q sieve
+    and the anchor of 2aq the same (P-C: every q from qokar): 2aq4 = 2a's batches entered on ring 4 whose line picks
+    qokar on the real wheel, 1674 batches, 291 600 machines; of 2aq's 1782 batches entered on 4, 1026 are in it, 756
+    are not (T3, the shape beak of T234: static, or no line over qokar), and 648 batches of T234 (thread, ruler) pick
+    qokar on 4 only.
+  plants: plantA1 and plantA2 as in 2a, entered on 4; plantA3's batch (T3 alt13) cannot pick qokar on 4: verbose
+    thread whole step letter T34 alt13 with its key. The checks as registered for 2aq.
+  the distinction from input 2 (beside, never a check; his „spíš na 2“): every power plant of 2aq4 also read by its
+    batch and key with the letter on the row, its excess over that batch's own first 3 conditioned dealt wheels
+    against the plant's machine's over its first 3; gap > 50 bits, or input 2 cannot pick qokar at all, = the axis
+    told apart there, a share per class beside the power.
+  the runs (Timm x 5, the plants, f66r) as phases B2 / C2 ran (qonly None), the power under qonly q and piece as phase
+    A3 (RemoteFox 28 Oct): the same measure, floor, T and words; the verdict of input 4 by geo_readback2_floor.py
+    --space 2aq4 under a registration of its own.
+  Predicted: the plants of input 4 far above their dealt wheels (probe over 3 dealt wheels, their machine alone:
+    plantA1 +2048 bits, read back 0.72; plantA2 +255, 0.36; plantA3 +1499, 0.79), their input 2 twins below them by
+    380-2460 bits; power per class near 2aq's where ring 4 turns, lower where a sign of one item (ten of the 17)
+    gives one piece (ring 4 and the output ring turning together); f66r inside the nulls, as 2aq. Job names
+    geo_readback2e_2aq_* (data/geo_readback2e_controls_jobs.txt, _manuscript_jobs.txt, _power_jobs.txt)."""
 
 MEANING = """\
 (a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
@@ -2120,8 +2335,12 @@ POWER_QONLY_JOBS = "geo_readback2_power_qonly_jobs.txt"
 SIEVE_WRITER_SECONDS = 1.2
 
 
+POWER_INPUT4_SECONDS = 40.0
+
+
 def power_parts(space: str) -> int:
-    seconds = POWER_ANCHOR_SECONDS if space in SUBSPACES else POWER_PLANT_SECONDS
+    """Parts of ~PART_SECONDS: a plant under the anchor ~23 s (phase A3, x86), with input 4's distinction ~1.5 x (local probe 28 Oct)."""
+    seconds = POWER_INPUT4_SECONDS if space in SPACE_INPUT else POWER_ANCHOR_SECONDS if space in SUBSPACES else POWER_PLANT_SECONDS
     return max(1, math.ceil(len(power_classes(space)) * POWER_REPLICATES * seconds / (PART_SECONDS - PART_OVERHEAD)))
 
 
@@ -2212,9 +2431,39 @@ def jobs4(args: argparse.Namespace) -> None:
     print(f"{len(lines)} jobs -> {POWER_QONLY_JOBS}")
 
 
+INPUT4_PREFIX = "geo_readback2e_2aq"
+INPUT4_JOBS = {"controls": "geo_readback2e_controls_jobs.txt", "manuscript": "geo_readback2e_manuscript_jobs.txt", "power": "geo_readback2e_power_jobs.txt"}
+
+
+def jobs5(args: argparse.Namespace) -> None:
+    """
+    The job files of wave 2 with the letter entered on ring 4 (2aq4, not queued; names geo_readback2e_2aq_*, the
+    registration of INPUT_CHANGES): the controls (Timm's five seeds and plantA1-A3 of input 4, each against its 10
+    conditioned dealt wheels), f66r against its three null families x 20, and the power for both values of qonly
+    (as phase A3) with the distinction against input 2.
+    """
+    files: dict[str, list[str]] = {kind: [] for kind in INPUT4_JOBS}
+    for space in INPUT_VERDICT_SPACES:
+        for text in texts_of(space):
+            searches = ["real"] + [f"{family}:{k}" for family, draws in draws_of(text) for k in range(1, draws + 1)]
+            parts = parts_for(space, text)
+            for search in searches:
+                for shard in range(parts):
+                    line = f"geo_readback2: run --space {space} --text {text} --searches {search} --shard {shard} --shards {parts} --job {INPUT4_PREFIX}_{text}_{search.replace(':', '')}_{shard:02d}"
+                    files["manuscript" if text == "manuscript" else "controls"].append(line)
+        parts = power_parts(space)
+        for qonly in QONLY:
+            files["power"] += [f"geo_readback2: power --space {space} --qonly {qonly} --shard {shard} --shards {parts} --job {INPUT4_PREFIX}_power_{QONLY_TAGS[qonly]}_{shard:02d}" for shard in range(parts)]
+    for kind, lines in files.items():
+        Path(INPUT4_JOBS[kind]).write_text("\n".join(lines) + "\n")
+        print(f"{len(lines)} jobs -> {INPUT4_JOBS[kind]}")
+    for space in INPUT_VERDICT_SPACES:
+        print(f"{space}: {len(space_batches(space))} batches, {space_size(space)} machines, {len(power_classes(space))} power classes; search cost {search_cost(space) / 3600:.2f} core-hours a text (f66r; plants and Timm x {TEXT_COST['plant']})")
+
+
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("mode", choices=("run", "power", "sieve", "beside", "jobs", "jobs2", "jobs3", "jobs4"))
+    p.add_argument("mode", choices=("run", "power", "sieve", "beside", "jobs", "jobs2", "jobs3", "jobs4", "jobs5"))
     p.add_argument("--space", choices=ALL_SPACES, default="2a")
     p.add_argument("--text", default="manuscript")
     p.add_argument("--searches", nargs="+", default=["real"], help="run: real, signs:K, wheel:K, lines:K")
@@ -2236,7 +2485,7 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
-    {"run": run, "power": power, "sieve": sieve, "beside": beside, "jobs": jobs, "jobs2": jobs2, "jobs3": jobs3, "jobs4": jobs4}[args.mode](args)
+    {"run": run, "power": power, "sieve": sieve, "beside": beside, "jobs": jobs, "jobs2": jobs2, "jobs3": jobs3, "jobs4": jobs4, "jobs5": jobs5}[args.mode](args)
 
 
 if __name__ == "__main__":
