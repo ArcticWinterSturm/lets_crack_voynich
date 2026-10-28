@@ -65,6 +65,7 @@ Verdict  geo_readback3_floor.py (its own registration over these checkpoints, as
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3.py jobs
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3.py jobs2   (the power for both values of qonly)
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3.py show > geo_readback3_show_run.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3.py run --text plantC1 --searches real --shard 0 --shards 4 --checkpoint x.json
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3_floor.py checkpoints/geo_readback3b_*.json > geo_readback3b_run.txt
@@ -226,17 +227,17 @@ class Wheel3(g2.Wheel):
             self._produced[(count, k)] = Produced(self, count, k)
         return self._produced[(count, k)]
 
-    def cells(self, batch: g2.Batch, ring: int, tol: float) -> g2.Cells:
+    def cells(self, batch: g2.Batch, ring: int, tol: float, qonly: str | None = None) -> g2.Cells:
         if not isinstance(batch, Batch3):
-            return super().cells(batch, ring, tol)
-        key = (batch.count, batch.source, *g2.block_key(batch), ring, tol)
+            return super().cells(batch, ring, tol, qonly)
+        key = (batch.count, batch.source, *g2.block_key(batch), ring, tol, qonly)
         if key not in self._counted:
-            self._counted[key] = self.counted_cells(batch, ring, tol)
+            self._counted[key] = self.counted_cells(batch, ring, tol, qonly)
         return self._counted[key]
 
-    def counted_cells(self, batch: Batch3, ring: int, tol: float) -> g2.Cells:
+    def counted_cells(self, batch: Batch3, ring: int, tol: float, qonly: str | None = None) -> g2.Cells:
         proxy = drawn(batch)
-        per_k = {k: self.produced(batch.count, k).cells(proxy, ring, tol) for k in COUNTS}
+        per_k = {k: self.produced(batch.count, k).cells(proxy, ring, tol, qonly) for k in COUNTS}
         found: list[set] = []
         arrow = np.zeros(NPOS * NPLACE, dtype=bool)
         for cell in range(NPOS * NPLACE):
@@ -253,10 +254,10 @@ class Wheel3(g2.Wheel):
             by_last.setdefault(core[-1], []).append(k)
         return g2.Cells(cores, index, by_last, arrow)
 
-    def written(self, batch: g2.Batch, ring: int, sigma: int, offset: int) -> tuple[tuple[str, ...], bool]:
+    def written(self, batch: g2.Batch, ring: int, sigma: int, offset: int, qonly: str | None = None) -> tuple[tuple[str, ...], bool]:
         if not isinstance(batch, Batch3):
-            return super().written(batch, ring, sigma, offset)
-        return self.produced(batch.count, count_at(batch.source, sigma, offset)).written(drawn(batch), ring, sigma, offset)
+            return super().written(batch, ring, sigma, offset, qonly)
+        return self.produced(batch.count, count_at(batch.source, sigma, offset)).written(drawn(batch), ring, sigma, offset, qonly)
 
 
 def turn_of(batch: g2.Batch, units: tuple[str, ...]) -> int:
@@ -316,11 +317,12 @@ def decode(page, reader: g2.Reader, wheel: g2.Wheel, machine: g2.Machine, lm=Non
     return g2.decode(moved(page, machine.batch), reader, wheel, machine, lm)
 
 
-def write(page, wheel: g2.Wheel, machine: g2.Machine, plain, scribe=lambda word: word, lengths=None, grouped=None, pieces_log=None, beaks=None, anchor: bool = False) -> list[tuple[str, ...]]:
+def write(page, wheel: g2.Wheel, machine: g2.Machine, plain, scribe=lambda word: word, lengths=None, grouped=None, pieces_log=None, beaks=None, anchor: bool = False, qonly: str | None = None) -> list[tuple[str, ...]]:
     """
-    geo_readback2.write (locked, no hook for a turn read off the word just written) with the count step: after the
-    word the beak turns by what the scribe wrote (move_of, his slips and foreign units included, as the reader sees
-    the text). A wave 2 batch writes bit for bit as there. beaks: the beak at the start of every word.
+    geo_readback2.write (no hook for a turn read off the word just written) with the count step: after the word the
+    beak turns by what the scribe wrote (move_of, his slips and foreign units included, as the reader sees the
+    text). A wave 2 batch writes bit for bit as there, a piece that is q alone as qonly says (geo_readback2.write).
+    beaks: the beak at the start of every word.
 
     Raises:
         ValueError: anchor, and the machine cannot pick qokar on this wheel.
@@ -354,9 +356,10 @@ def write(page, wheel: g2.Wheel, machine: g2.Machine, plain, scribe=lambda word:
                 break
             place = (int(origin[t]) + m.direction * letter) % NPLACE
             ring = b.ring(g2.parity_of(page, t, len(word), b.unit))
-            piece, arrow = wheel.written(b, ring, sigma, (place - sigma) % NPLACE)
-            if anchor:
-                piece = tuple(unit for unit in piece if unit != "q")
+            offset = (place - sigma) % NPLACE
+            piece, arrow = wheel.written(b, ring, sigma, offset, qonly if anchor else None)
+            if anchor and not (qonly == "q" and g2.q_only(wheel.cut_piece(b, ring, sigma, offset))):
+                piece = g2.without_q(piece)
             if lengths is not None and len(written) > len(head) and len(written) + len(piece) - lengths[t] > lengths[t] - len(written):
                 break
             if lengths is not None:
@@ -383,11 +386,15 @@ def write(page, wheel: g2.Wheel, machine: g2.Machine, plain, scribe=lambda word:
     return out
 
 
-def plant(page: gr.Page, world: gr.World, machine: g2.Machine, rng: random.Random, skip: int = 2000, wheel: g2.Wheel | None = None, log: dict | None = None) -> tuple[gr.Page, g2.Truth]:
+def plant(page: gr.Page, world: gr.World, machine: g2.Machine, rng: random.Random, skip: int = 2000, wheel: g2.Wheel | None = None, log: dict | None = None, qonly: str | None = None) -> tuple[gr.Page, g2.Truth]:
     """
     geo_readback2.plant under the anchor with the count step's writer: Latin across the words cut at f66r's word
     lengths (verbose: a word a letter), the plant's own column of signs, F 0.1 foreign units, 4 % local slips that
-    never make a q; q a jump where f66r has a word with q. log gets the pieces and the beaks.
+    never make a q; q a jump where f66r has a word with q, a piece that is q alone as qonly says. log gets the
+    pieces and the beaks.
+
+    Raises:
+        ValueError: Under qonly, an empty word (the manuscript has none; the scribe never writes nothing).
     """
     wheel = wheel or Wheel3(world.real)
     column = page.with_signs([rng.choice(page.row_sign) for _ in page.row_sign])
@@ -398,11 +405,13 @@ def plant(page: gr.Page, world: gr.World, machine: g2.Machine, rng: random.Rando
     scribe = lambda word: g2.scribe_without_q(word, world.book, spec, rng)
     if machine.batch.unit == "verbose":
         plain = [(letter,) for letter in world.lm.letters_of(gr.PLANT_TEXT, page.size, skip=skip)]
-        written = write(column, wheel, machine, plain, scribe, grouped=grouped, pieces_log=pieces, beaks=beaks, anchor=True)
+        written = write(column, wheel, machine, plain, scribe, grouped=grouped, pieces_log=pieces, beaks=beaks, anchor=True, qonly=qonly)
     else:
         plain = [(letter,) for letter in world.lm.letters_of(gr.PLANT_TEXT, 8 * page.size, skip=skip)]
         lengths = [len(gr.Page.canonical(word)) for word in page.words]
-        written = write(column, wheel, machine, plain, scribe, lengths=lengths, grouped=grouped, pieces_log=pieces, beaks=beaks, anchor=True)
+        written = write(column, wheel, machine, plain, scribe, lengths=lengths, grouped=grouped, pieces_log=pieces, beaks=beaks, anchor=True, qonly=qonly)
+    if qonly is not None and not all(written):
+        raise ValueError(f"{machine.describe()}: {sum(1 for word in written if not word)} empty words under qonly {qonly}")
     if log is not None:
         log |= {"pieces": pieces, "beaks": beaks, "written": written}
     return column.with_lines(gr.laid_out(written, column)), g2.Truth(machine, grouped)
@@ -732,15 +741,20 @@ def power(args: argparse.Namespace) -> None:
     The power plants of a slice of classes (geometry x output x unit x step x count x source x nr): per class
     POWER_REPLICATES plants, each written by a machine of the class (shape, piece, click and key drawn) as the full
     plants, under the anchor; its excess over the 10 dealt wheels of its batch, its read back, and the distinction.
+    --qonly: a piece that is q alone written and read as q or as the piece one glyph further on (the same machines
+    and texts for both).
     """
     page = gr.Page.of_f66r()
     box = control_box()
     print(box.header(sources.banner(*page.provenance)))
     world = gr.World.build()
+    qonly = getattr(args, "qonly", None)
     classes = power_classes()
     lo, hi = len(classes) * args.shard // args.shards, len(classes) * (args.shard + 1) // args.shards
     path = Path(args.checkpoint) if args.checkpoint else None
-    record = g2.load(path, box.sha, args.job) or {"space": SPACE, "mode": "power", "shard": args.shard, "shards": args.shards, "registration": box.sha, "sources": box.registration["sources"], "plants": []}
+    record = g2.load(path, box.sha, args.job) or {"space": SPACE, "mode": "power", "shard": args.shard, "shards": args.shards, "registration": box.sha, "sources": box.registration["sources"], "plants": []} | ({} if qonly is None else {"qonly": qonly})
+    if record.get("qonly") != qonly:
+        raise ValueError(f"{path}: a checkpoint of qonly {record.get('qonly')}, not {qonly}")
 
     def checkpoint() -> None:
         if path is not None:
@@ -748,14 +762,14 @@ def power(args: argparse.Namespace) -> None:
 
     todo = [(c, r) for c in range(lo, hi) for r in range(POWER_REPLICATES)][: args.limit or None]
     progress = report.Progress(report.job_name(path), total=len(todo), part="power", unit="plant", done=len(record["plants"]), checkpoint=checkpoint)
-    reader = Reader3(world, args.tol, anchor=True)
+    reader = Reader3(world, args.tol, anchor=True, qonly=qonly)
     real = Wheel3(world.real)
     dealt = DealtWheels(real)
     for c, r in todo[len(record["plants"]) :]:
         rng = random.Random(f"{SEED} power {c} {r}")
         batch = rng.choice([b for b in space_batches() if power_class(b) == classes[c]])
         machine = g2.Machine(batch, rng.choice(space_members(batch.geometry)))
-        text, truth = plant(page, world, machine, rng, skip=2000 + 9000 * (r + 1) + 37 * c, wheel=real)
+        text, truth = plant(page, world, machine, rng, skip=2000 + 9000 * (r + 1) + 37 * c, wheel=real, qonly=qonly)
         started = time.time()
         apart = distinction(reader, text, real, dealt, machine)
         own, explained = reader.run(text, real, batch, [machine.member])
@@ -769,7 +783,7 @@ def power(args: argparse.Namespace) -> None:
     progress.finish()
     checkpoint()
     plants = record["plants"]
-    print(f"{len(plants)} power plants, classes {lo}..{hi - 1} of {len(classes)}; median excess {np.median([p['excess'] for p in plants]):.1f} bits, median gap to no step {np.median([p['distinction']['gap'] for p in plants]):.1f} bits, {np.mean([p['seconds'] for p in plants]):.0f} s a plant")
+    print(f"{len(plants)} power plants{f' (qonly {qonly})' if qonly else ''}, classes {lo}..{hi - 1} of {len(classes)}; median excess {np.median([p['excess'] for p in plants]):.1f} bits, median gap to no step {np.median([p['distinction']['gap'] for p in plants]):.1f} bits, {np.mean([p['seconds'] for p in plants]):.0f} s a plant")
 
 
 CHANGES = """\
@@ -789,7 +803,20 @@ Before the pool, known from wave 2 and taken over: the floor per machine from Ti
   the thread's); power plants under the anchor (wave 2's phase A read them without it); no sieve, no beside.
 The distinction (beside, never a check): the plant's machine against its key without the count step (step none and
   the word steps with the count as drawn; the count made but no turn) on the real wheel and 3 dealt wheels; a gap
-  <= 50 bits = the step not told apart there, reported per class as power."""
+  <= 50 bits = the step not told apart there, reported per class as power.
+before the power under qonly (jobs geo_readback3c_3aq_power_qq_* / _qp_*: none of its plants seen), after
+  geo_readback3b's power ran with a piece that is q alone written as nothing (empty verbose words, letters that wrote
+  nothing; geo_readback_qonly_probe section 3). RemoteFox (28 Oct), asked what the scribe writes when the piece is q
+  alone, (a) nothing or (b) another piece: „mno, nevím. buď opíše q, nebo opíše kus“. The controller: an axis of two
+  values, nothing out. Taken over from geo_readback2 (its CHANGES of the same day, the agent's): qonly "q" writes the
+  piece as q, "piece" writes the piece one glyph further on (qokar's before pieces q -> qo: o), the reader inverts
+  each; the count step is untouched (q and o are no a unit and no e). This script's writer takes the value as
+  geo_readback2.write; qonly None = as geo_readback3b ran (run, plants and Timm unchanged bit for bit). The readers of
+  qonly read f66r and Timm otherwise than geo_readback3b's runs only where geo_readback2's do (the piece before; Timm
+  in verbose under "q"); f66r 3aq lies far below its T + 50 (excess -552 bits, above floor -602, T + 50 = 1611;
+  geo_readback3b_run.txt), so the power is told against those runs (geo_readback3_floor QONLY_CHANGES). Predicted:
+  both tables near geo_readback3b's power. Job names
+  geo_readback3c_3aq_power_qq_* and _qp_* (data/geo_readback3_power_qonly_jobs.txt), 2 x 64 parts as before."""
 
 PREDICTION = """\
 the full plants far above their dealt wheels, the best machine of each its batch but for the unit, read back
@@ -928,6 +955,19 @@ def jobs(args: argparse.Namespace) -> None:
 
 
 POWER_PLANT_SECONDS = 40.0
+POWER_QONLY_JOBS = "geo_readback3_power_qonly_jobs.txt"
+
+
+def jobs2(args: argparse.Namespace) -> None:
+    """
+    The job file of the power of 3aq for both values of qonly (not queued; names geo_readback3c_3aq_power_qq_* and
+    _qp_*): the parts, machines and texts of geo_readback3b's power, a piece that is q alone written and read as q or
+    as the next piece.
+    """
+    shards = power_parts()
+    lines = [f"geo_readback3: power --qonly {qonly} --shard {shard} --shards {shards} --job geo_readback3c_{SPACE}_power_{g2.QONLY_TAGS[qonly]}_{shard:02d}" for qonly in g2.QONLY for shard in range(shards)]
+    Path(POWER_QONLY_JOBS).write_text("\n".join(lines) + "\n")
+    print(f"{len(lines)} jobs -> {POWER_QONLY_JOBS}")
 
 
 def power_parts() -> int:
@@ -936,13 +976,14 @@ def power_parts() -> int:
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("mode", choices=("run", "power", "jobs", "show"))
+    p.add_argument("mode", choices=("run", "power", "jobs", "jobs2", "show"))
     p.add_argument("--text", default="manuscript")
     p.add_argument("--searches", nargs="+", default=["real"], help="run: real, signs:K, wheel:K, lines:K")
     p.add_argument("--shard", type=int, default=0)
     p.add_argument("--shards", type=int, default=1)
     p.add_argument("--limit", type=int, default=0, help="run: the first LIMIT batches only; power: the first LIMIT plants of the part (0: all)")
     p.add_argument("--tol", type=float, default=gr.TOL)
+    p.add_argument("--qonly", choices=g2.QONLY, default=None, help="power: a piece that is q alone written as q or as the next piece (none: as geo_readback3b ran, nothing)")
     p.add_argument("--checkpoint", default=None)
     p.add_argument("--job", default=None)
     p.add_argument("--out", default="geo_readback3b_controls_jobs.txt")
@@ -955,7 +996,7 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
-    {"run": run, "power": power, "jobs": jobs, "show": show}[args.mode](args)
+    {"run": run, "power": power, "jobs": jobs, "jobs2": jobs2, "show": show}[args.mode](args)
 
 
 if __name__ == "__main__":

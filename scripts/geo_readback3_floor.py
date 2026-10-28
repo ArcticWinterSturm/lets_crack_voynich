@@ -17,6 +17,8 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3_floor.py checkpoints/geo_readback3b_3aq_*.json > geo_readback3b_run.txt
   (jobs geo_readback3b_* under the canon of 26 Oct; the checkpoints of geo_readback3_3aq_* were read under the
   nine readings of sh and are refused, require_sources)
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3_floor.py checkpoints/geo_readback3b_3aq_*.json checkpoints/geo_readback3c_3aq_power_*.json > geo_readback3c_run.txt
+  (the power under both values of qonly beside the runs of geo_readback3b: QONLY_CHANGES; geo_readback3b's power beside)
 """
 
 from __future__ import annotations
@@ -25,6 +27,7 @@ import sys
 import json
 import math
 import argparse
+import dataclasses
 import numpy as np
 import geo_readback as gr
 import geo_readback2 as g2
@@ -39,34 +42,50 @@ from geo_readback2_floor import described
 from geo_readback2_floor import require_finite
 from geo_readback2_floor import require_sources
 
-RULE = g3.RULE
+QONLY_CHANGES = """\
+before the power of 3aq under qonly ran (geo_readback3 power --qonly q / piece, jobs geo_readback3c_3aq_power_qq_*
+  and _qp_*: none of its plants seen), after geo_readback3b's power (a piece that is q alone written as nothing: empty
+  verbose words) and RemoteFox's answer of 28 Oct ("mno, nevím. buď opíše q, nebo opíše kus"; geo_readback3's
+  CHANGES). The checkpoints are told apart by kind: the runs (Timm, the full plants, f66r), the power as
+  geo_readback3b ran it and the power under qonly (both values), each under one registration (they need not be one),
+  the power records split by qonly. Each value of qonly gets a power table of its own with its words, told against the same T + 50
+  and floors from the runs; the power without qonly stays beside without a word when a value is given. Nothing else
+  changes. Bound, registered with the axis: the readers of qonly read f66r and Timm otherwise than the runs' legacy
+  reader only where geo_readback2's do (the piece before, and under "q" Timm in verbose; geo_readback_qonly_probe
+  section 4 on 2aq: f66r excess up to 37 bits, Timm floor up to 65), far inside f66r 3aq's distance to T + 50 (excess
+  -552 bits, above floor -602)."""
+
+RULE = dataclasses.replace(g3.RULE, changes=g3.RULE.changes + "\n" + QONLY_CHANGES)
 
 
-def index_files(paths: list[str]) -> tuple[dict, list]:
+def index_files(paths: list[str]) -> tuple[dict, dict]:
     """
-    The checkpoints by kind, all under one geo_readback3 registration and the current sources: searches {text:
-    {search: {(shard, shards, limit): path}}} and the power plants.
+    The checkpoints by kind, under the current sources: searches {text: {search: {(shard, shards, limit): path}}}
+    (the runs) and the power plants by qonly (None: as geo_readback3b ran); the runs, the power and the power under
+    qonly each under one geo_readback3 registration (they may differ).
 
     Raises:
-        ValueError: A checkpoint not finished, read under other sources, or checkpoints of more than one registration.
+        ValueError: A checkpoint not finished or read under other sources; runs or power of more than one registration.
     """
     searches: dict = {}
-    plants: list = []
-    registrations: dict[str, str] = {}
+    plants: dict = {}
+    registrations: dict[str, dict[str, str]] = {"runs": {}, "power": {}, "power under qonly": {}}
     for path in paths:
         record = json.loads(Path(path).read_text())
         if not record.get("finished"):
             raise ValueError(f"{path}: not finished")
         require_sources(path, record.get("sources"))
-        registrations.setdefault(str(record.get("registration")), path)
-        if record.get("mode") == "power":
-            plants += record["plants"]
+        kind = "runs" if record.get("mode") != "power" else "power" if record.get("qonly") is None else "power under qonly"
+        registrations[kind].setdefault(str(record.get("registration")), path)
+        if kind != "runs":
+            plants.setdefault(record.get("qonly"), []).extend(record["plants"])
             continue
         for search in record["searches"]:
             searches.setdefault(record["text"], {}).setdefault(search, {})[(record["shard"], record["shards"], record.get("limit", 0))] = path
-    if len(registrations) > 1:
-        raise ValueError(f"checkpoints of {len(registrations)} registrations: {', '.join(f'{sha[:12]} ({p})' for sha, p in registrations.items())}")
-    print(f"geo_readback3 registration of the checkpoints: {next(iter(registrations), 'none')}; sources {described(sources.fingerprint())}")
+    for kind, found in registrations.items():
+        if len(found) > 1:
+            raise ValueError(f"{kind} checkpoints of {len(found)} registrations: {', '.join(f'{sha[:12]} ({p})' for sha, p in found.items())}")
+        print(f"geo_readback3 registration of the {kind}: {next(iter(found), 'none')}; sources {described(sources.fingerprint())}")
     return searches, plants
 
 
@@ -115,7 +134,7 @@ def merge(args: argparse.Namespace) -> None:
     page = gr.Page.of_f66r()
     box = control.Control("geo_readback3_floor", RULE, g3.measure, seed=g3.SEED, script=__file__)
     searches, power_plants = index_files(args.files)
-    print(box.header(sources.banner(*page.provenance) + f"\nwave 3 checkpoints: {len(args.files)} files under one geo_readback3 registration; {len(g3.space_batches())} batches, {g3.space_size()} machines; floor margin {g3.MARGIN} bits; limit {args.limit or 'none'}"))
+    print(box.header(sources.banner(*page.provenance) + f"\nwave 3 checkpoints: {len(args.files)} files, the runs and the power each under one geo_readback3 registration; {len(g3.space_batches())} batches, {g3.space_size()} machines; floor margin {g3.MARGIN} bits; limit {args.limit or 'none'}"))
     print(g2.MEANING + "\n")
     world = gr.World.build()
     reader = g3.Reader3(world, args.tol, anchor=True)
@@ -149,7 +168,14 @@ def merge(args: argparse.Namespace) -> None:
         print(top_table(found, None, floor))
         print(languages_report(found))
     threshold = (max(null_max) if null_max else math.nan) + g3.MARGIN
-    print(power_report(power_plants, threshold, holds, floor))
+    values = [qonly for qonly in g2.QONLY if qonly in power_plants]
+    if values and power_plants.get(None):
+        print("\npower beside (a piece that is q alone written as nothing, as geo_readback3b ran; no word):")
+        print(power_report(power_plants[None], threshold, None, floor))
+    for qonly in values or [None]:
+        if values:
+            print(f"\npower under qonly {qonly} (QONLY_CHANGES): a piece that is q alone written {'as q' if qonly == 'q' else 'as the piece one glyph further on'}, read under that value")
+        print(power_report(power_plants.get(qonly, []), threshold, holds, floor))
     if winner is not None:
         print(structure_report(winner, plant_excess, threshold, holds))
         winner_machine = g3.machine_at(winner)

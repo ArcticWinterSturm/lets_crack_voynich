@@ -1,0 +1,54 @@
+
+The axis qonly of geo_readback2 / geo_readback3, checked before its power runs. Under the q anchor the scribe drops
+the q of every piece (q is an act); a piece that is q alone (the line on the q glyph of qokar) left nothing: an
+empty verbose word, a letter that wrote nothing. RemoteFox (28 Oct): "mno, nevím. buď opíše q, nebo opíše kus" ->
+qonly "q" (written as q) or "piece" (the piece one glyph further on, its q dropped); nothing is out.
+
+1. Pieces that are q alone on the real wheel (rings 1 and 3, every kind of piece) and what 'piece' writes instead:
+   ring 1 before 223.23-224.38 deg: (('q',),) -> (('o',),) (the next piece (('q', 'o'),) at 224.38-225.43, q dropped)
+
+2. Which way the line runs over ring 1 when the disc turns on by one row item (sigma + sense, the letter's place kept; thread, every cell), and where the line cuts a piece that is q alone (before; cells of 68 x 17 with an output ring 1):
+   T34       ring 1 stands with the row, sense +1: the line over ring 1 moves to larger angles in 68 cells, smaller in 0, not at all in 1088 (median +0.00 deg); cells cutting q alone: thread 17, ruler 17, beak 17
+   T2        ring 1 turns, sense -1: the line over ring 1 moves to larger angles in 1088 cells, smaller in 68, not at all in 0 (median +5.18 deg); cells cutting q alone: thread 0, ruler 0, beak 0
+   T3        ring 1 stands with the row, sense +1: the line over ring 1 moves to larger angles in 68 cells, smaller in 0, not at all in 1088 (median +0.00 deg); cells cutting q alone: thread 17, ruler 17, beak 0
+   T4        ring 1 stands with the row, sense +1: the line over ring 1 moves to larger angles in 68 cells, smaller in 0, not at all in 1088 (median +0.00 deg); cells cutting q alone: thread 17, ruler 17, beak 17
+   T23       ring 1 turns, sense -1: the line over ring 1 moves to larger angles in 1088 cells, smaller in 68, not at all in 0 (median +5.18 deg); cells cutting q alone: thread 0, ruler 0, beak 0
+   T234      ring 1 turns, sense -1: the line over ring 1 moves to larger angles in 1088 cells, smaller in 68, not at all in 0 (median +5.18 deg); cells cutting q alone: thread 0, ruler 0, beak 0
+   T234/332  ring 1 turns, sense -1: the line over ring 1 moves to larger angles in 1088 cells, smaller in 68, not at all in 0 (median +5.18 deg); cells cutting q alone: thread 0, ruler 0, beak 17
+   T234/195  ring 1 turns, sense -1: the line over ring 1 moves to larger angles in 1088 cells, smaller in 68, not at all in 0 (median +5.18 deg); cells cutting q alone: thread 10, ruler 10, beak 0
+
+3. Every power plant of both waves (geo_readback2c_2aq_power / geo_readback3b_3aq_power, their machines, keys and Latin):
+   wave 2:
+     letter   plants 1530, pieces 890059, legacy: empty words 0, legacy: plants with an empty word 0, legacy: letters that wrote nothing 4270, q: plants unlike legacy 388, q: words unlike legacy 46596, q: empty words 0, q: words with q q 533, piece: plants unlike legacy 388, piece: words unlike legacy 46724, piece: empty words 0, piece: words with q q 0, q: pieces q alone written 4213, q: full plants (slips) with an empty word 0, piece: full plants (slips) with an empty word 0
+     verbose  plants 1530, pieces 439110, legacy: empty words 1120, legacy: plants with an empty word 257, legacy: letters that wrote nothing 1507, q: plants unlike legacy 318, q: words unlike legacy 2553, q: empty words 0, q: words with q q 385, piece: plants unlike legacy 318, piece: words unlike legacy 3608, piece: empty words 0, piece: words with q q 0, q: pieces q alone written 1977, q: full plants (slips) with an empty word 0, piece: full plants (slips) with an empty word 0
+   wave 3:
+     letter   plants 1360, pieces 774333, legacy: empty words 0, legacy: plants with an empty word 0, legacy: letters that wrote nothing 3432, q: plants unlike legacy 243, q: words unlike legacy 32072, q: empty words 0, q: words with q q 364, piece: plants unlike legacy 243, piece: words unlike legacy 32065, piece: empty words 0, piece: words with q q 0, q: pieces q alone written 3359, q: full plants (slips) with an empty word 0, piece: full plants (slips) with an empty word 0
+     verbose  plants 1360, pieces 390320, legacy: empty words 1075, legacy: plants with an empty word 184, legacy: letters that wrote nothing 1354, q: words unlike legacy 1702, q: empty words 0, q: words with q q 279, piece: words unlike legacy 1702, piece: empty words 0, piece: words with q q 0, q: pieces q alone written 1702, q: full plants (slips) with an empty word 0, piece: full plants (slips) with an empty word 0, q: plants unlike legacy 242, piece: plants unlike legacy 242
+
+4. The reading of f66r and of Timm's five seeds (timm4 has a bare q, every seed q inside words) under each value against the legacy reader, every key, the real wheel and the batch's first 3 dealt wheels: excess = real - mean of the dealt; the floor F = the largest excess over the seeds. 8 batches of 2aq with the piece before (the only kind that cuts q alone, on some wheel) and 4 with whole / after, evenly over the space:
+   before        qonly q    : f66r bit for bit in 6 of 8 batches, Timm (all five) in 0; the largest change of a machine's f66r excess 36.99 bits, of its Timm floor 65.05 bits
+   before        qonly piece: f66r bit for bit in 0 of 8 batches, Timm (all five) in 0; the largest change of a machine's f66r excess 29.71 bits, of its Timm floor 50.97 bits
+   whole / after qonly q    : f66r bit for bit in 4 of 4 batches, Timm (all five) in 2; the largest change of a machine's f66r excess 0.00 bits, of its Timm floor 38.05 bits
+   whole / after qonly piece: f66r bit for bit in 4 of 4 batches, Timm (all five) in 4; the largest change of a machine's f66r excess 0.00 bits, of its Timm floor 0.00 bits
+geo_readback2 registration of phase A: none; sources none
+geo_readback2 registration of phase A2: none; sources none
+geo_readback2 registration of phase A3: none; sources none
+geo_readback2 registration of phase B/C: 9c493e1cfc2c9caae13632e878b2dc661fe896a06b9bdc76a6f4b03062ab8e44; sources units, bench orders tee/ete/eet, sh bench s|r|d|y, reading layer 9a070172ec6e
+
+5. Power plants of 2aq (geo_readback2c's legacy power: the plants with a piece that is q alone that cleared T + 50 by the most, per unit) written and read by their own machine under each value, and each read by the machine of a plant of the other unit (negative); excess over the 10 dealt wheels less the machine's Timm floor against T + 50 = 2122.0 (geo_readback2c_run.txt):
+   qonly q     plant class 0 replicate 9 read by its own     machine (letter beak before step none T34 out r1 | line place lone next ccw origin 9): excess - floor +4434.0 bits, above T + 50
+   qonly q     plant class 0 replicate 9 read by its foreign machine (verbose thread before step cipherclass (agent) T34 out alt13 | line place lone reset ccw origin 13): excess - floor +866.5 bits, below T + 50
+   qonly q     plant class 54 replicate 6 read by its own     machine (letter thread before step none T3 out r1 | line place lone next cw origin 2): excess - floor +4179.7 bits, above T + 50
+   qonly q     plant class 54 replicate 6 read by its foreign machine (verbose thread before step cipherclass (agent) T34 out r1 | line place lone reset ccw origin 10): excess - floor +1195.3 bits, below T + 50
+   qonly q     plant class 44 replicate 7 read by its own     machine (verbose thread before step cipherclass (agent) T34 out alt13 | line place lone reset ccw origin 13): excess - floor +2845.4 bits, above T + 50
+   qonly q     plant class 44 replicate 7 read by its foreign machine (letter beak before step none T34 out r1 | line place lone next ccw origin 9): excess - floor +1266.5 bits, below T + 50
+   qonly q     plant class 35 replicate 2 read by its own     machine (verbose thread before step cipherclass (agent) T34 out r1 | line place lone reset ccw origin 10): excess - floor +2815.9 bits, above T + 50
+   qonly q     plant class 35 replicate 2 read by its foreign machine (letter thread before step none T3 out r1 | line place lone next cw origin 2): excess - floor +1778.3 bits, below T + 50
+   qonly piece plant class 0 replicate 9 read by its own     machine (letter beak before step none T34 out r1 | line place lone next ccw origin 9): excess - floor +4303.9 bits, above T + 50
+   qonly piece plant class 0 replicate 9 read by its foreign machine (verbose thread before step cipherclass (agent) T34 out alt13 | line place lone reset ccw origin 13): excess - floor +828.5 bits, below T + 50
+   qonly piece plant class 54 replicate 6 read by its own     machine (letter thread before step none T3 out r1 | line place lone next cw origin 2): excess - floor +4109.2 bits, above T + 50
+   qonly piece plant class 54 replicate 6 read by its foreign machine (verbose thread before step cipherclass (agent) T34 out r1 | line place lone reset ccw origin 10): excess - floor +1139.0 bits, below T + 50
+   qonly piece plant class 44 replicate 7 read by its own     machine (verbose thread before step cipherclass (agent) T34 out alt13 | line place lone reset ccw origin 13): excess - floor +2841.3 bits, above T + 50
+   qonly piece plant class 44 replicate 7 read by its foreign machine (letter beak before step none T34 out r1 | line place lone next ccw origin 9): excess - floor +1248.6 bits, below T + 50
+   qonly piece plant class 35 replicate 2 read by its own     machine (verbose thread before step cipherclass (agent) T34 out r1 | line place lone reset ccw origin 10): excess - floor +2814.2 bits, above T + 50
+   qonly piece plant class 35 replicate 2 read by its foreign machine (letter thread before step none T3 out r1 | line place lone next cw origin 2): excess - floor +1741.1 bits, below T + 50
