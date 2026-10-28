@@ -1,0 +1,310 @@
+box.sources: papir_prepis.txt 1fe8abc64aaf (remotefox-paper; 11 Oct 2026, read into the notation of remotefox/cteni), data/f57v_prstence.tsv 088b918df8a0 (remotefox; read by f57v_reading.joined), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: line_sign_turn
+registered 2026-10-28T19:42:50Z before any measurement; rule sha256 7d59ac5a7369e119007f532015782e3b3b25a7b574d9ad29ca5578e49a257453
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "7118e0453115d4f576d223f4b5965e3c13ea90a68a9844b74e98a7619f0bb382",
+ "name": "line_sign_turn",
+ "plant": {
+  "error_kind": "local",
+  "errors": 0.04,
+  "foreign": 0.0,
+  "foreign_draw": "any",
+  "language": "latin",
+  "min_words": 0,
+  "phi": 0.0,
+  "read_limit": 30000,
+  "shape": "hand 2",
+  "size": 10000,
+  "stride": 1
+ },
+ "rule": {
+  "changes": "probe of 2 plants and 2 negative plants (layout T34), before any look at the manuscript:\n1. the registered verdict was the consistency C (one free turn per sign group): plants z 1.25 and 3.29, the\n   plant check failed; variants on the same matrices (groups of >= 2 lines only; the loss of a common turn\n   against each line's own best; g smoothed over +-1 and +-2 deltas) gave plant 1 z 1.3 to 1.8 every time: the\n   groups of 2-4 lines on 287 words carry too little; the position model, pooled over every row sign, gave\n   z 5.5 and 5.7 with negatives at 0.07 and 0.66;\n2. so the verdict became the position model (z), C stays beside (z cons); 10 plants and 10 negatives (the probe\n   took 62 s for 4 texts)\n",
+  "checks": [
+   {
+    "candidates": [
+     "plant"
+    ],
+    "condition": "z >= 3",
+    "name": "plant",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "negative plant"
+    ],
+    "condition": "z >= 3",
+    "name": "negative",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "null sd",
+   "share": 0.25
+  },
+  "prediction": "plants (10; map by the place, k 0, s +; 4 % local errors): z >= 3 in >= 9 of 10 (probe 2 of 2, z 5.5 and 5.7);\nthe y lines' best common delta 0 or next to it in most plants (probe 67 and 0); z cons 1 to 3.5 (no power).\nnegative plants (10, delta anew per line): z >= 3 in at most 1 of 10 (probe 0.07 and 0.66).\nf66r, layout T34 (verdict): z between -1 and 2, no relation sign -> turn; z cons likewise. Line f66r.54 (y) has\ndelta 0 among its best (its pieces lie on the drawn ray of qokar: sheky, oteeody, otodal); the other three y lines\nnot; the per-line best deltas scattered with many ties. Layouts T234 and T4 and the dealt wheels likewise.\n",
+  "show": [
+   "value",
+   "null mean",
+   "null sd",
+   "z",
+   "p",
+   "z cons",
+   "delta y",
+   "delta 0 rank y"
+  ]
+ },
+ "script": "line_sign_turn.py",
+ "script sha256": "2b885088f0873fedabbbf7e3ff68aba562aed6a3a86679b7cf81c2205e77c7e2",
+ "seed": 2828,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  plants (10; map by the place, k 0, s +; 4 % local errors): z >= 3 in >= 9 of 10 (probe 2 of 2, z 5.5 and 5.7);
+  the y lines' best common delta 0 or next to it in most plants (probe 67 and 0); z cons 1 to 3.5 (no power).
+  negative plants (10, delta anew per line): z >= 3 in at most 1 of 10 (probe 0.07 and 0.66).
+  f66r, layout T34 (verdict): z between -1 and 2, no relation sign -> turn; z cons likewise. Line f66r.54 (y) has
+  delta 0 among its best (its pieces lie on the drawn ray of qokar: sheky, oteeody, otodal); the other three y lines
+  not; the per-line best deltas scattered with many ties. Layouts T234 and T4 and the dealt wheels likewise.
+changes of the tool after an earlier look (known before this run):
+  probe of 2 plants and 2 negative plants (layout T34), before any look at the manuscript:
+  1. the registered verdict was the consistency C (one free turn per sign group): plants z 1.25 and 3.29, the
+     plant check failed; variants on the same matrices (groups of >= 2 lines only; the loss of a common turn
+     against each line's own best; g smoothed over +-1 and +-2 deltas) gave plant 1 z 1.3 to 1.8 every time: the
+     groups of 2-4 lines on 287 words carry too little; the position model, pooled over every row sign, gave
+     z 5.5 and 5.7 with negatives at 0.07 and 0.66;
+  2. so the verdict became the position model (z), C stays beside (z cons); 10 plants and 10 negatives (the probe
+     took 62 s for 4 texts)
+f66r by paper: 32 lines, 287 words; signs {'y': 4, 'o': 3, 's': 2, 'sh': 2, 'd': 4, 'f': 4, '@169;': 1, 'x': 3, 'air': 1, 'e': 1, '@172;': 1, 't': 2, '@195;': 1, 'l': 1, 'r': 1, 'p': 1}
+turn: delta in 0..67, 5.294 degrees each, clockwise; grammar thread, skip (2,); layouts {'T34': (3, 4), 'T234': (2, 3, 4), 'T4': (4,)} (main T34)
+place of each sign on the row (1-based, first quarter): @169; [10], @172; [17], @195; -, air -, d [3], e [16], f [9], l [2], o [1], p [9], r [4, 12], s -, sh -, t [11], x [6], y [15]
+
+==============================================================================================================
+PLANTS (main layout): per text the best common delta of the y lines (truth 0 for plants) and how the per-line best delta meets the truth
+  plant           0: y lines best delta 67; lines whose best set holds delta 0: 10/32
+  plant           1: y lines best delta 0,1; lines whose best set holds delta 0: 5/32
+  plant           2: y lines best delta 54; lines whose best set holds delta 0: 9/32
+  plant           3: y lines best delta 66; lines whose best set holds delta 0: 7/32
+  plant           4: y lines best delta 0; lines whose best set holds delta 0: 5/32
+  plant           5: y lines best delta 5; lines whose best set holds delta 0: 7/32
+  plant           6: y lines best delta 0,1; lines whose best set holds delta 0: 6/32
+  plant           7: y lines best delta 0,66; lines whose best set holds delta 0: 4/32
+  plant           8: y lines best delta 0; lines whose best set holds delta 0: 8/32
+  plant           9: y lines best delta 3,4; lines whose best set holds delta 0: 5/32
+  negative plant  0: y lines best delta 56; lines whose best set holds delta 0: 5/32
+  negative plant  1: y lines best delta 62; lines whose best set holds delta 0: 6/32
+  negative plant  2: y lines best delta 65,66; lines whose best set holds delta 0: 6/32
+  negative plant  3: y lines best delta 20,21; lines whose best set holds delta 0: 7/32
+  negative plant  4: y lines best delta 0; lines whose best set holds delta 0: 8/32
+  negative plant  5: y lines best delta 10; lines whose best set holds delta 0: 2/32
+  negative plant  6: y lines best delta 37,38; lines whose best set holds delta 0: 8/32
+  negative plant  7: y lines best delta 32,33,58; lines whose best set holds delta 0: 6/32
+  negative plant  8: y lines best delta 58; lines whose best set holds delta 0: 8/32
+  negative plant  9: y lines best delta 0,1,2,3,4,5 (+24); lines whose best set holds delta 0: 15/32
+
+==============================================================================================================
+(a) PER LINE, layout T34: best delta (all ties), score at 0 / best / mean over delta, rank of 0 (deltas strictly better), delta predicted by the place (s +, k 0)
+  line         locus    sign    q best delta                at 0  best   mean rank0  pred
+  rary l.1     f66r.50  y       0 49,50                       25    40   27.8    48  [0]
+  rary l.2     f66r.51  o       4 0,64,65,66,67               76    76   60.6     0  [54]
+  sals l.1     f66r.52  s       1 1                           84    89   69.3     5  -
+  sals l.2     f66r.53  sh      3 62,63,64                    69    82   55.8    10  -
+  qor l.1      f66r.54  y       5 64                          58    76   34.8     6  [0]
+  qor l.2      f66r.55  d       1 0,67                        61    61   41.8     0  [56]
+  qor l.3      f66r.56  o       0 48,49                       14    19   12.4    12  [54]
+  dary l.1     f66r.57  f       3 60,61                       48    54   45.3    11  [62]
+  dary l.2     f66r.58  @169;   1 63,64                       74    82   70.2    10  [63]
+  ykeol l.1    f66r.59  x       1 0,64,65,66,67               69    69   53.0     0  [59]
+  ykeol l.2    f66r.60  air     3 17,18                       51    55   44.4     4  -
+  saly l.1     f66r.61  d       2 0,64,65,66,67               51    51   43.1     0  [56]
+  saly l.2     f66r.62  sh      0 42,43,44,45                 72    84   74.7    35  -
+  salf l.1     f66r.63  y       1 58,59                       29    35   23.9    10  [0]
+  salf l.2     f66r.64  f       0 34                          73    87   76.8    39  [62]
+  fary l.1     f66r.65  f       0 0,67                        72    72   63.1     0  [62]
+  fary l.2     f66r.66  y       1 0,1,2,3,18,19 (+4)          72    72   65.3     0  [0]
+  qotesy l.1   f66r.67  d       1 58                          42    48   35.8    11  [56]
+  qotesy l.2   f66r.68  s       0 32,33,34                    57    68   57.6    35  -
+  ykaly l.1    f66r.69  f       2 53                          59    61   52.3     6  [62]
+  ykaly l.2    f66r.70  e       0 35                          86    87   79.9     1  [1]
+  ykaly l.3    f66r.71  @172;   1 63                          68    84   60.2    11  [2]
+  doly l.1     f66r.72  x       0 0,1,67                      85    85   75.2     0  [59]
+  doly l.2     f66r.73  t       3 64                          88    91   74.6     1  [64]
+  saiin l.1    f66r.74  @195;   1 59                          52    60   47.4    13  -
+  saiin l.2    f66r.75  l       0 63,64                       69    78   68.8    29  [55]
+  qokal l.1    f66r.76  r       4 60                          55    64   44.5     8  [57, 65]
+  qokal l.2    f66r.77  t       3 61,63                       77    81   64.5     2  [64]
+  qolsa l.1    f66r.78  o       0 34,35                       46    59   43.0    16  [54]
+  qolsa l.2    f66r.79  x       1 38,39                       23    31   25.2    48  [59]
+  raral l.1    f66r.80  p       2 22,23                       60    68   55.7     8  [62]
+  raral l.2    f66r.81  d       0 13,14,15,16,22,23 (+3)      25    29   26.0    27  [56]
+  total: at 0 1890, sum of per-line best 2098 (gain 208, the free choice of 68 per line; not a verdict)
+
+==============================================================================================================
+(a) PER LINE, layout T234: best delta (all ties), score at 0 / best / mean over delta, rank of 0 (deltas strictly better), delta predicted by the place (s +, k 0)
+  line         locus    sign    q best delta                at 0  best   mean rank0  pred
+  rary l.1     f66r.50  y       0 49,50                       25    40   28.0    51  [0]
+  rary l.2     f66r.51  o       4 0,64,65,66,67               76    76   60.6     0  [54]
+  sals l.1     f66r.52  s       1 1                           84    89   69.3     5  -
+  sals l.2     f66r.53  sh      3 62,63,64                    69    82   55.6    10  -
+  qor l.1      f66r.54  y       5 64                          58    76   34.8     6  [0]
+  qor l.2      f66r.55  d       1 0,67                        61    61   41.5     0  [56]
+  qor l.3      f66r.56  o       0 48,49                       14    19   12.4    12  [54]
+  dary l.1     f66r.57  f       3 2,3,4                       48    52   44.4     9  [62]
+  dary l.2     f66r.58  @169;   1 63,64                       74    82   70.3    10  [63]
+  ykeol l.1    f66r.59  x       1 0,64,65,66,67               69    69   52.9     0  [59]
+  ykeol l.2    f66r.60  air     3 17,18                       51    55   44.9     5  -
+  saly l.1     f66r.61  d       2 0,64,65,66,67               51    51   43.1     0  [56]
+  saly l.2     f66r.62  sh      0 42,43,44,45                 72    84   74.4    31  -
+  salf l.1     f66r.63  y       1 6,7,8,9,10,12 (+5)          29    30   23.8    11  [0]
+  salf l.2     f66r.64  f       0 34                          73    87   74.3    25  [62]
+  fary l.1     f66r.65  f       0 0,67                        72    72   63.1     0  [62]
+  fary l.2     f66r.66  y       1 0,1,2,3,18,19 (+4)          72    72   65.3     0  [0]
+  qotesy l.1   f66r.67  d       1 58                          42    48   36.1    11  [56]
+  qotesy l.2   f66r.68  s       0 32,33,34                    57    68   56.7    29  -
+  ykaly l.1    f66r.69  f       2 61,62                       59    63   52.1     6  [62]
+  ykaly l.2    f66r.70  e       0 35                          86    87   79.6     1  [1]
+  ykaly l.3    f66r.71  @172;   1 63                          68    76   59.6    13  [2]
+  doly l.1     f66r.72  x       0 0,1,67                      85    85   73.8     0  [59]
+  doly l.2     f66r.73  t       3 64                          88    91   74.7     1  [64]
+  saiin l.1    f66r.74  @195;   1 59                          52    60   47.4    13  -
+  saiin l.2    f66r.75  l       0 34,35,36,37,62,63           69    74   66.9    22  [55]
+  qokal l.1    f66r.76  r       4 60                          55    63   44.4     7  [57, 65]
+  qokal l.2    f66r.77  t       3 0,3,63,67                   77    77   64.0     0  [64]
+  qolsa l.1    f66r.78  o       0 34,35                       46    59   42.4    13  [54]
+  qolsa l.2    f66r.79  x       1 38,39                       23    31   25.1    51  [59]
+  raral l.1    f66r.80  p       2 23,26,27                    60    64   52.5     3  [62]
+  raral l.2    f66r.81  d       0 3,4,5,6,7,11 (+9)           25    29   26.0    25  [56]
+  total: at 0 1890, sum of per-line best 2072 (gain 182, the free choice of 68 per line; not a verdict)
+
+==============================================================================================================
+(a) PER LINE, layout T4: best delta (all ties), score at 0 / best / mean over delta, rank of 0 (deltas strictly better), delta predicted by the place (s +, k 0)
+  line         locus    sign    q best delta                at 0  best   mean rank0  pred
+  rary l.1     f66r.50  y       0 49,50                       25    35   26.2    13  [0]
+  rary l.2     f66r.51  o       4 0,64,65,66,67               76    76   57.8     0  [54]
+  sals l.1     f66r.52  s       1 2,3                         84    86   67.4     3  -
+  sals l.2     f66r.53  sh      3 62,63,64                    69    82   55.9     8  -
+  qor l.1      f66r.54  y       5 64                          58    76   33.3     6  [0]
+  qor l.2      f66r.55  d       1 60                          61    63   42.5     1  [56]
+  qor l.3      f66r.56  o       0 9,10,11,12                  14    18   14.6    32  [54]
+  dary l.1     f66r.57  f       3 60,61                       48    54   45.5     7  [62]
+  dary l.2     f66r.58  @169;   1 64                          74    81   67.8     8  [63]
+  ykeol l.1    f66r.59  x       1 0,65,66,67                  69    69   49.9     0  [59]
+  ykeol l.2    f66r.60  air     3 0                           51    51   40.7     0  -
+  saly l.1     f66r.61  d       2 0                           51    51   42.9     0  [56]
+  saly l.2     f66r.62  sh      0 42,43,44,45                 72    84   72.1    27  -
+  salf l.1     f66r.63  y       1 5,6,7,8,9,14                29    34   20.2    12  [0]
+  salf l.2     f66r.64  f       0 31,32,33                    73    82   70.6    12  [62]
+  fary l.1     f66r.65  f       0 0                           72    72   61.3     0  [62]
+  fary l.2     f66r.66  y       1 0,1,2,3,67                  72    72   63.8     0  [0]
+  qotesy l.1   f66r.67  d       1 57,61                       42    47   36.9    11  [56]
+  qotesy l.2   f66r.68  s       0 18,19,20,60,61,62           57    62   56.5    23  -
+  ykaly l.1    f66r.69  f       2 53,60,63,64,65,66 (+1)      59    61   55.1    15  [62]
+  ykaly l.2    f66r.70  e       0 24                          86    89   79.4     3  [1]
+  ykaly l.3    f66r.71  @172;   1 5,7,58,59,60,61 (+1)        68    72   56.5     9  [2]
+  doly l.1     f66r.72  x       0 0,1,67                      85    85   76.0     0  [59]
+  doly l.2     f66r.73  t       3 64                          88    90   73.7     1  [64]
+  saiin l.1    f66r.74  @195;   1 13,14,17                    52    54   46.5     4  -
+  saiin l.2    f66r.75  l       0 57,58                       69    76   69.0    26  [55]
+  qokal l.1    f66r.76  r       4 3,65                        55    56   44.1     2  [57, 65]
+  qokal l.2    f66r.77  t       3 61,63                       77    81   62.5     3  [64]
+  qolsa l.1    f66r.78  o       0 33                          46    50   40.8     7  [54]
+  qolsa l.2    f66r.79  x       1 46,47,48,55,56              23    27   24.3    43  [59]
+  raral l.1    f66r.80  p       2 0,3,67                      60    60   50.9     0  [62]
+  raral l.2    f66r.81  d       0 48,49,50,51                 25    34   26.9    30  [56]
+  total: at 0 1890, sum of per-line best 2030 (gain 140, the free choice of 68 per line; not a verdict)
+
+==============================================================================================================
+(b) SIGN GROUPS, layout T34: best common delta of the group, its summed gain over the lines' means, the members' own best deltas, the predicted delta
+  d      n 4  common 67                 gain  +35.3  at 0  +32.3  pred [56]  own: 0,67; 0,64,65,66,67; 58; 13,14,15,16,22,23 (+3)
+  f      n 4  common 60                 gain  +23.6  at 0  +14.6  pred [62]  own: 60,61; 34; 0,67; 53
+  y      n 4  common 60                 gain  +44.2  at 0  +32.2  pred [0]  own: 49,50; 64; 58,59; 0,1,2,3,18,19 (+4)
+  o      n 3  common 34                 gain  +22.0  at 0  +20.0  pred [54]  own: 0,64,65,66,67; 48,49; 34,35
+  x      n 3  common 0,67               gain  +23.7  at 0  +23.7  pred [59]  own: 0,64,65,66,67; 0,1,67; 38,39
+  s      n 2  common 1                  gain  +23.1  at 0  +14.1  pred -  own: 1; 32,33,34
+  sh     n 2  common 64                 gain  +27.6  at 0  +10.6  pred -  own: 62,63,64; 42,43,44,45
+  t      n 2  common 61,63              gain  +29.8  at 0  +25.8  pred [64]  own: 64; 61,63
+  @169;  n 1  common 63,64              gain  +11.8  at 0   +3.8  pred [63]  own: 63,64
+  @172;  n 1  common 63                 gain  +23.8  at 0   +7.8  pred [2]  own: 63
+  @195;  n 1  common 59                 gain  +12.6  at 0   +4.6  pred -  own: 59
+  air    n 1  common 17,18              gain  +10.6  at 0   +6.6  pred -  own: 17,18
+  e      n 1  common 35                 gain   +7.1  at 0   +6.1  pred [1]  own: 35
+  l      n 1  common 63,64              gain   +9.2  at 0   +0.2  pred [55]  own: 63,64
+  p      n 1  common 22,23              gain  +12.3  at 0   +4.3  pred [62]  own: 22,23
+  r      n 1  common 60                 gain  +19.5  at 0  +10.5  pred [57, 65]  own: 60
+  position models (direction s, quarter k): sum of g at the predicted delta over the lines with a row sign
+    s +1  k 0: +105.4   k 1:  +21.4   k 2:  -81.6   k 3:  -43.6
+    s -1  k 0:  +91.4   k 1:  -41.6   k 2: -101.6   k 3:  +44.4
+
+==============================================================================================================
+WHERE IT TAKES: qor l.1 (f66r.54, sign y), layout T34 turned delta 64 = 338.8 deg; score 76 (at 0 58)
+  item = ring.place text, arc as drawn and [on the page] after the turn; pieces in wheel letters
+  qokeeody     [1 moves, 2 pieces] from r1.39 qokar 222.3-231.4: 'qok' of r1.39 qokar 222.3-231.4 | thread r4 -> r4.31 oteeody 248.8-269.0 [227.7-247.8] | 'eeody' of r4.31 oteeody 248.8-269.0 [227.7-247.8]
+  qokeody      [1 moves, 2 pieces] from r1.39 qokar 222.3-231.4: 'qok' of r1.39 qokar 222.3-231.4 | thread r4 -> r4.31 oteeody 248.8-269.0 [227.7-247.8] | 'eody' of r4.31 oteeody 248.8-269.0 [227.7-247.8]
+  qokeody      [1 moves, 2 pieces] from r1.39 qokar 222.3-231.4: 'qok' of r1.39 qokar 222.3-231.4 | thread r4 -> r4.31 oteeody 248.8-269.0 [227.7-247.8] | 'eody' of r4.31 oteeody 248.8-269.0 [227.7-247.8]
+  qokar        [0 moves, 1 pieces] from r1.39 qokar 222.3-231.4: 'qokar' of r1.39 qokar 222.3-231.4
+  sheky        [1 moves, 1 pieces] from r1.39 qokar 222.3-231.4: thread r4 -> r4.30 sheky 228.8-243.8 [207.7-222.7] | 'seeeky' of r4.30 sheky 228.8-243.8 [207.7-222.7]
+  qokeeody     [1 moves, 2 pieces] from r1.39 qokar 222.3-231.4: 'qok' of r1.39 qokar 222.3-231.4 | thread r4 -> r4.31 oteeody 248.8-269.0 [227.7-247.8] | 'eeody' of r4.31 oteeody 248.8-269.0 [227.7-247.8]
+  okedy        [2 moves, 3 pieces] from r4.31 oteeody 248.8-269.0 [227.7-247.8]: thread r1 -> r1.39 qokar 222.3-231.4 | 'ok' of r1.39 qokar 222.3-231.4 | thread r4 -> r4.30 sheky 228.8-243.8 [207.7-222.7] | 'ed' of r4.30 sheky 228.8-243.8 [207.7-222.7] | 'y' of r4.30 sheky 228.8-243.8 [207.7-222.7]
+  kodary       [2 moves, 3 pieces] from r4.30 sheky 228.8-243.8 [207.7-222.7]: 'k' of r4.30 sheky 228.8-243.8 [207.7-222.7] | skip -2 -> r4.28 teodar 175.2-197.8 [154.0-176.6] | 'odar' of r4.28 teodar 175.2-197.8 [154.0-176.6] | thread r1 -> r1.29 pchchy 148.3-156.2 | 'y' of r1.29 pchchy 148.3-156.2
+
+==============================================================================================================
+WHERE IT TAKES: ykaly l.3 (f66r.71, sign @172;), layout T34 turned delta 63 = 333.5 deg; score 84 (at 0 68)
+  item = ring.place text, arc as drawn and [on the page] after the turn; pieces in wheel letters
+  raiir        [1 moves, 2 pieces] from r1.22 s 96.2-98.8: 's' of r1.22 s 96.2-98.8 | skip +2 -> r1.24 daiir 104.5-111.6 | 'aiir' of r1.24 daiir 104.5-111.6
+  cheol        [3 moves, 3 pieces] from r1.24 daiir 104.5-111.6: skip +2 -> r1.26 dshdy 123.0-130.3 | 'e' of r1.26 dshdy 123.0-130.3 | thread r3 -> r3.19 deeodal 154.3-169.1 [127.9-142.6] | 'eeo' of r3.19 deeodal 154.3-169.1 [127.9-142.6] | thread r2 -> r2.35 l 139.2-141.9 | 'l' of r2.35 l 139.2-141.9
+  kal          [1 moves, 1 pieces] from r2.35 l 139.2-141.9: thread r1 -> r1.27 dkals 133.3-141.9 | 'kal' of r1.27 dkals 133.3-141.9
+  sheody       [2 moves, 3 pieces] from r1.27 dkals 133.3-141.9: thread r3 -> r3.19 deeodal 154.3-169.1 [127.9-142.6] | 'de' of r3.19 deeodal 154.3-169.1 [127.9-142.6] | 'eeod' of r3.19 deeodal 154.3-169.1 [127.9-142.6] | skip -2 -> r3.17 chety 130.9-141.6 [104.5-115.1] | 'y' of r3.17 chety 130.9-141.6 [104.5-115.1]
+  chcthedy     [2 moves, 2 pieces] from r3.17 chety 130.9-141.6 [104.5-115.1]: 'eeet' of r3.17 chety 130.9-141.6 [104.5-115.1] | skip +2 -> r3.19 deeodal 154.3-169.1 [127.9-142.6] | thread r1 -> r1.26 dshdy 123.0-130.3 | 'eedy' of r1.26 dshdy 123.0-130.3
+  dal          [1 moves, 1 pieces] from r1.26 dshdy 123.0-130.3: thread r3 -> r3.19 deeodal 154.3-169.1 [127.9-142.6] | 'dal' of r3.19 deeodal 154.3-169.1 [127.9-142.6]
+  shol         [1 moves, 2 pieces] from r3.19 deeodal 154.3-169.1 [127.9-142.6]: 'deeo' of r3.19 deeodal 154.3-169.1 [127.9-142.6] | thread r2 -> r2.35 l 139.2-141.9 | 'l' of r2.35 l 139.2-141.9
+  qokeody      [1 moves, 2 pieces] from r1.39 qokar 222.3-231.4: 'qok' of r1.39 qokar 222.3-231.4 | thread r4 -> r4.31 oteeody 248.8-269.0 [222.4-242.5] | 'eody' of r4.31 oteeody 248.8-269.0 [222.4-242.5]
+  chody        [0 moves, 1 pieces] from r4.31 oteeody 248.8-269.0 [222.4-242.5]: 'eeody' of r4.31 oteeody 248.8-269.0 [222.4-242.5]
+  kechody      [2 moves, 3 pieces] from r4.31 oteeody 248.8-269.0 [222.4-242.5]: thread r1 -> r1.39 qokar 222.3-231.4 | 'k' of r1.39 qokar 222.3-231.4 | thread r4 -> r4.31 oteeody 248.8-269.0 [222.4-242.5] | 'e' of r4.31 oteeody 248.8-269.0 [222.4-242.5] | 'eeody' of r4.31 oteeody 248.8-269.0 [222.4-242.5]
+
+==============================================================================================================
+WHERE IT TAKES: rary l.1 (f66r.50, sign y), layout T34 turned delta 50 = 264.7 deg; score 40 (at 0 25)
+  item = ring.place text, arc as drawn and [on the page] after the turn; pieces in wheel letters
+  pdaiin       [1 moves, 2 pieces] from r1.29 pchchy 148.3-156.2: 'p' of r1.29 pchchy 148.3-156.2 | thread r3 -> r3.26 daiin 242.2-253.3 [147.0-158.1] | 'daiin' of r3.26 daiin 242.2-253.3 [147.0-158.1]
+  oteedy       [1 moves, 2 pieces] from r3.26 daiin 242.2-253.3 [147.0-158.1]: thread r4 -> r4.31 oteeody 248.8-269.0 [153.6-173.7] | 'otee' of r4.31 oteeody 248.8-269.0 [153.6-173.7] | 'dy' of r4.31 oteeody 248.8-269.0 [153.6-173.7]
+  opchedy      [2 moves, 3 pieces] from r4.31 oteeody 248.8-269.0 [153.6-173.7]: 'o' of r4.31 oteeody 248.8-269.0 [153.6-173.7] | thread r1 -> r1.29 pchchy 148.3-156.2 | 'peee' of r1.29 pchchy 148.3-156.2 | thread r4 -> r4.31 oteeody 248.8-269.0 [153.6-173.7] | 'dy' of r4.31 oteeody 248.8-269.0 [153.6-173.7]
+  chap         [3 moves, 3 pieces] from r4.31 oteeody 248.8-269.0 [153.6-173.7]: 'ee' of r4.31 oteeody 248.8-269.0 [153.6-173.7] | thread r1 -> r1.30 a 158.6-160.3 | 'a' of r1.30 a 158.6-160.3 | thread r4 -> r4.31 oteeody 248.8-269.0 [153.6-173.7] | thread r1 -> r1.29 pchchy 148.3-156.2 | 'p' of r1.29 pchchy 148.3-156.2
+  chefchy      -- not explained
+  shddy        [1 moves, 3 pieces] from r1.29 pchchy 148.3-156.2: 'eey' of r1.29 pchchy 148.3-156.2 | thread r4 -> r4.31 oteeody 248.8-269.0 [153.6-173.7] | 'd' of r4.31 oteeody 248.8-269.0 [153.6-173.7] | 'dy' of r4.31 oteeody 248.8-269.0 [153.6-173.7]
+  ypches       [2 moves, 3 pieces] from r4.31 oteeody 248.8-269.0 [153.6-173.7]: thread r1 -> r1.29 pchchy 148.3-156.2 | 'y' of r1.29 pchchy 148.3-156.2 | 'peee' of r1.29 pchchy 148.3-156.2 | skip -2 -> r1.27 dkals 133.3-141.9 | 's' of r1.27 dkals 133.3-141.9
+  cholpchd     -- not explained
+  okedals      -- not explained
+
+==============================================================================================================
+CONTROL TABLE (line_sign_turn): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                  null mean                    null sd                          z                          p                     z cons                    delta y             delta 0 rank y
+  plant                           10              256 [166 305]           131 [87.606 180]     21.208 [18.153 27.171]        5.581 [3.453 6.724]     0.0005 [0.0005 0.0015]      2.159 [-0.2663 3.324]      1.500 [0.0000 67.000]      0.5000 [0.0000 3.000]
+  negative plant                  10        53.169 [27.471 133]     61.952 [39.799 97.760]     16.655 [10.184 23.696]      0.0925 [-1.916 1.500]     0.4390 [0.0755 0.9845]     -0.0528 [-1.045 2.375]     34.500 [0.0000 65.000]      8.500 [0.0000 59.000]
+  f66r T34                         1                        105                        111                     22.222                    -0.2334                     0.5692                    -0.2769                     60.000                      3.000
+  f66r T234 (beside)               1                        106                        104                     21.080                     0.0902                     0.4393                     -1.148                     60.000                      2.000
+  f66r T4 (beside)                 1                        154                        123                     21.817                      1.441                     0.0915                     -1.940                     64.000                      4.000
+  qokar at r1.1 (beside)           1                        136                        140                     21.964                    -0.2175                     0.5797                     -1.297                     13.000                     44.000
+  qokar at r1.20 (beside)          1                        191                        196                     22.043                    -0.2038                     0.5862                     -1.679                     37.000                     59.000
+  qokar at r1.26 (beside)          1                        151                        165                     24.601                    -0.5462                     0.6897                     -1.243                     49.000                     48.000
+  qokar at r1.32 (beside)          1                        171                        143                     21.471                      1.298                     0.0945                     0.9746                     49.000                     24.000
+
+CHECKS (fixed in the registration)
+  plant      z >= 3 over plant (at least 0.9): 10 of 10 satisfy it  -> pass
+  negative   z >= 3 over negative plant (at most 0.1): 0 of 10 satisfy it  -> pass
+
+POWER: the effect to see = 0.25 x the median excess of 'plant', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  f66r T34             value -0.2334  power 0.05, effect seen at power 85.37 = 0.69 of the reference  -> weak (power 0.05 under 0.8)
+  VERDICT: weak
+  rule sha256 7d59ac5a7369e119007f532015782e3b3b25a7b574d9ad29ca5578e49a257453, registered 2026-10-28T19:42:50Z; 27 rows, 865 s
