@@ -21,22 +21,22 @@ fakta = ["I242"]
 id = "T001"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "Vlna 2 geometrického hledání na f66r"
+nazev = "Vlny 2 a 3 geometrického hledání na f66r"
 remotefox = true
-stav = "přepočet pod kanonem `sh`+`y` dobíhá (kontroly prošly 5/5, `data/geo_readback2c_controls_run.txt`; f66r se počítá); síla pod kotvou se počítá; 2b bez verdiktu (P-C)"
+stav = "hotovo pod kanonem `sh`+`y` (I238: vlna 2 „ne“ v 86 z 306 tříd, jinde slabé; I244: vlna 3 „ne“ v 231 z 272); zbývá vstup na 4 (T120), pravítko (T002), i-krok na rukou 2–3 (T015), otočení disku podle znaku u řádku (T122); 2b bez verdiktu (P-C)"
 pohled = "28. 10."
-co = "Doplnit sílu geometrického hledání pod kotvou `q` (dnes jen fáze A bez kotvy) a rozhodnout o prostoru 2b, který P-C vylučuje."
-fakta = ["I238"]
+co = "Hotovo; zbytek nesou T120 (vstup na prstenci 4), T002 (pravítko jako samostatný písař), T015 (i-krok na rukou 2–3, f66r je jedna stránka a `ain` má 1×) a T122 (otočení disku podle znaku u řádku)."
+fakta = ["I238", "I244"]
 
 [[ukol]]
 id = "T002"
 oddil = "Od RemoteFoxe"
 nazev = "Vlna 3 · Pravítko jako samostatný písař"
 remotefox = true
-stav = "nikdo na tom nedělá (vlna 3 přidala krok o počet, zapisovač pravítka dál píše čáru niti)"
+stav = "nikdo na tom nedělá; vlny 2 a 3 hotové se zapisovačem, který píše čáru niti (síla tříd s pravítkem dolní mez, I238, I244)"
 pohled = "28. 10."
 co = "Ve vlně 3 nechat písaře pravítka losovat stranu čáry po písmenu, protože zapisovač píše jen první čáru a síla pravítka z fáze A je spodní odhad."
-fakta = []
+fakta = ["I238", "I244"]
 
 [[ukol]]
 id = "T003"
@@ -55,10 +55,10 @@ priorita = "P0"
 oddil = "Od RemoteFoxe"
 nazev = "Síto s kotvami `q`"
 remotefox = true
-stav = "přepojení síta nikdo nedělá; P-C kotva (skok na `qokar`) je ve vlnách 2 a 3, přepočet dobíhá"
+stav = "přepojení síta nikdo nedělá; P-C kotva (skok na `qokar`) je ve vlnách 2 a 3, obě zapsané (I238, I244)"
 pohled = "28. 10."
 co = "Přepojit síto s kotvami `q` na `wheel_vm.writes_q` (dnes stará kopie geometrie) a pustit znovu."
-fakta = ["I238"]
+fakta = ["I238", "I244"]
 
 [[ukol]]
 id = "T005"
@@ -81,17 +81,6 @@ stav = "I240 přepočteno pod kanonem `sh`+`y` (verdikt stejný); směr `n`/`r` 
 pohled = "28. 10."
 co = "Zjistit u koncovky `n` / `r` směr (doprava / doleva) s plantem a krok kola o počet `i`, který statistika nerozliší a rozliší ho jen stroj."
 fakta = ["I239", "I240"]
-
-[[ukol]]
-id = "T007"
-priorita = "P1"
-oddil = "Od RemoteFoxe"
-nazev = "Kanon: `sh` = lavice s `d`, `s`, `r` nebo `y`, všechny čtyři × tři pořadí jako alternativy"
-remotefox = true
-stav = "hotovo v `box.sources` (12 čtení, 32c3bd06; registrace s otiskem zdrojů 2ad16b87, přepočet 344b63a8), I240 a I241 přepočtené; přímá volání `canon_alphabet.unit_readings` drží výchozí s/r/d; smazat po doběhnutí přepočtu vln 2 a 3"
-pohled = "28. 10."
-co = "Rozšířit `canon_alphabet.unit_readings` a `box.sources.CANON` pro `sh` z 9 na 12 čtení (přidat `y`), nasadit a zapsat do kanonu ve skillu `voynich`, ne uprostřed běžící vlny 2."
-fakta = ["I223", "I227", "I241", "I240"]
 
 [[ukol]]
 id = "T008"
@@ -176,10 +165,10 @@ priorita = "P1"
 oddil = "Od RemoteFoxe"
 nazev = "Osa strojů: vstupní prstenec 2 / 4"
 remotefox = true
-stav = "nikdo na tom nedělá; vlny 2 a 3 (přepočet běží) mají vstup jen na 2"
+stav = "nikdo na tom nedělá; vlny 2 a 3 jsou hotové jen se vstupem na 2 (I238, I244)"
 pohled = "28. 10."
 co = "Přidat vstup latinkou na řadě prstence 4 jako osu (dnes vlny 2 a 3 jen vstup na 2); verdikty vln 2 a 3 platí jen pro vstup na 2."
-fakta = ["I238"]
+fakta = ["I238", "I244"]
 
 [[ukol]]
 id = "T121"
@@ -198,20 +187,20 @@ priorita = "P1"
 oddil = "Od RemoteFoxe"
 nazev = "Hrubá síla s interpretem"
 remotefox = true
-stav = "čeká na verdikt vlny 2 pod kanonem `sh`+`y` (dobíhá) a na rozlišení dvojčat (T017, to nikdo nedělá)"
+stav = "verdikt vlny 2 pod kanonem `sh`+`y` je (I238); čeká na rozlišení dvojčat (T017, to nikdo nedělá)"
 pohled = "28. 10."
 co = "Nezařazovat hrubou sílu s interpretem, dokud losy `wheel_vm_power` neukážou sílu patra 1 a dvojčata nepůjdou rozlišit."
-fakta = []
+fakta = ["I238"]
 
 [[ukol]]
 id = "T015"
 priorita = "P1"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Osa strojů: krok kola o počet `i` posledního kusu"
-stav = "ve vlně 3 je (krok o počet `i` nebo `e`), dobíhá pod kanonem `sh`+`y`; v interpretu nikdo nedělá"
+stav = "ve vlně 3 hotovo (I244: f66r nepřečtena, „ne“ v 231 z 272 tříd); na f66r slabý test (`ain` 1×), zbývá na rukou 2–3 a v interpretu, nikdo na tom nedělá"
 pohled = "28. 10."
-co = "Přidat do vlny 3 / interpretu `wheel_vm` osu strojů „krok kola o počet `i` posledního kusu“."
-fakta = ["I240"]
+co = "Pustit krok kola o počet `i` posledního kusu na stránkách rukou 2–3, kde se `ain` / `aiin` po stránkách mění (f66r má `ain` 1×), a přidat ho do interpretu `wheel_vm`."
+fakta = ["I240", "I244"]
 
 [[ukol]]
 id = "T016"
@@ -278,7 +267,7 @@ id = "T023"
 priorita = "P1"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Druhé svědectví:"
-stav = "čeká na kandidáta vlny 2 (přepočet dobíhá; bod (a) jde na popisky)"
+stav = "vlny 2 a 3 kandidáta nedaly (I238, I244); čeká na kandidáta (bod (a) jde na popisky)"
 pohled = "28. 10."
 co = "Vzít jako druhé svědectví stránku téže ruky a sekce (f49v pro pravidlo znak → nastavení); jiná sekce znamená novou vlnu, ne vyvrácení."
 fakta = ["I227"]
@@ -1187,10 +1176,10 @@ priorita = "P1"
 oddil = "Geometrické hledání, interpret a stavba slova (P0, P1)"
 nazev = "Co se kdy opisuje a proč"
 remotefox = true
-stav = "osa qonly (q / piece) se staví"
+stav = "osa qonly hotová ve vlnách 2 a 3 uvnitř modelu „úkon“ (obě hodnoty dávají stejné „ne“, I238, I244); kotva `q` dál pracovní volba"
 pohled = "28. 10."
 co = "Zjistit, co řídí, zda písař opíše celou položku, kus, znak nebo q; porovnat mechanismy q (opis z qokar / úkon / značka písaře / qokar jen ukázka) proti sobě."
-fakta = []
+fakta = ["I238", "I244"]
 
 [[ukol]]
 id = "T124"

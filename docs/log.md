@@ -515,3 +515,14 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - bench_switch pod kanonem `sh` = s|r|d|y z `box.sources`: mark 24 z 0,571 / 1,045 / 0,162 (síla 1,00), mark any 0,233 / 1,255 / −1,359 (0,98 / 0,96 / 0,87) → ne; canon any 0,657 / 1,071 / −1,638 (0,44 / 0,78 / 0,19) → slabé (dřív nerozhodnuto); canon 24 K1 FAIL
 - icount_instruction pod týmž kanonem: E a K beze změny (I239); prstenec z −1,051 / −0,503 / 3,679, síla 0,90 / 0,93 / 1,00; posun −1,76 / −1,07 / 1,647, plant kroku 0,27 FAIL → I240 verdikt stejný
 - → I242 slabé, I243 slabé (sh ≠ q), I241 opraveno (canon slabé), I240 nová čísla; I238 se přepočítává (kontroly vlny 2 5/5, `data/geo_readback2c_controls_run.txt`)
+
+### 28. 10. 19:37 · Vlny 2 a 3 geometrického hledání na f66r pod kanonem `sh`+`y`, síla pod kotvou a osa qonly (geo_readback2_floor, geo_readback3_floor; zápis Claude)
+
+- vlna 2 kontroly (4c5f5ad4): 5/5; planty nad rozdanými koly nejhůř +1 142, nad podlahou + 50 nejhůř +1 092, zpět nejhůř 0,35; Timm vynechaný nejvýš −266,4; podlaha po strojích medián +12,2, 90 % +181,7, nejvýš +1 388,3
+- vlna 2 f66r 2aq: G wheel 336,2 proti max 1 043,2, signs 306,7 / 298,1, lines 215,9 / 288,1; excess −707,0, nad podlahou −757,0, rank 21, kandidát 0; nejlepší `letter beak after step cipherclass T34 out alt31`, read 0,706
+- vlna 2 síla 2aq pod kotvou (3 060 plantů, T + 50 = 2 122,0): A2 (kus jen `q` = prázdné slovo) „ne“ 86 / pod rozlišením 220; qonly `q` 86 / 220, qonly `piece` 86 / 220 (89fb33bb); tvar × kus: pravítko po / před / celé 0,00 / 0,01 / 0,26, nit celé 0,99
+- vlna 3 kontroly (a2ab5bf4): 5/5; planty C1–C4 nad podlahou +2 253,5 / +2 839,1 / +2 082,4 / +2 529,1, zpět nejhůř 0,483; Timm vynechaný nejvýš −197,3
+- vlna 3 f66r 3aq (478 656 strojů): G wheel 365,8 proti max 917,6, signs 267,6 / 319,9, lines 290,2 / 394,5; excess −551,8, nad podlahou −601,8, rank 21; nejlepší `letter beak after step icount [i from state x1] T34 out alt31`, read 0,671; na cizích plantech nejvýš +997,4 (T + 50 = 1 610,9), čtečka struktury ne
+- vlna 3 síla (2 720 plantů): bez qonly „ne“ 233 / 39, qonly `q` 231 / 41, qonly `piece` 232 / 40 (332c25ec); krok rozlišen (told apart ≥ 0,8) v 271 z 272 tříd; `ecount` „ne“ 57 z 68 tříd (`q`)
+- `ain` v jeho čtení f66r 1× (rodina `a` s `n` jinak `aiin`)
+- → I238 (vlna 2: ne v 86 z 306 tříd, jinak slabé), I244 (vlna 3: ne v 231 z 272, jinak slabé); meze vstup na 2, pravítko = nit, kotva `q` pracovní volba, i-krok na f66r slabý

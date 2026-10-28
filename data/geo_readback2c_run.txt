@@ -1,0 +1,1398 @@
+geo_readback2 registration of phase A: 751f78c0bbfe6ea9b3976bff07cdee83b75cc96c404d64ee3585c90798679081; sources none recorded
+geo_readback2 registration of phase A2: 9c493e1cfc2c9caae13632e878b2dc661fe896a06b9bdc76a6f4b03062ab8e44; sources units, bench orders tee/ete/eet, sh bench s|r|d|y, reading layer 9a070172ec6e
+geo_readback2 registration of phase B/C: 9c493e1cfc2c9caae13632e878b2dc661fe896a06b9bdc76a6f4b03062ab8e44; sources units, bench orders tee/ete/eet, sh bench s|r|d|y, reading layer 9a070172ec6e
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+wave 2 checkpoints: 700 files, phase A and phases B / C each under one geo_readback2 registration; machines 2a 734832, 2b 102240, 2aq 307152; floor margin 50.0 bits; limit none
+CONTROL box.control 0.1: geo_readback2_floor
+registered 2026-10-28T14:03:45Z before any measurement; rule sha256 4c5f5ad4e4cf6a4008c000eea68a06d45950a1ecf05c04f0a7288bec2063b839
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "f81f43baa93e3d5e83321ccf81a50d6daf787a26b96d217650f403cedb879f98",
+ "name": "geo_readback2_floor",
+ "plant": null,
+ "rule": {
+  "changes": "before any pool run, after the local smoke look (the first 9 batches of each space, 3 dealt wheels; Fable's review):\n  Timm seed 101 came out +601 bits over the dealt wheels (letter thread whole step letter, T34, out r3, read 0.35),\n  seed 202 -54: the check 'Timm at the null (margin share <= 0.05)' would fail by construction where the real wheel\n  reads Timm's vocabulary (f66r's own words) better than dealt wheels, while Timm is the floor; replaced by 'the\n  plants above the floor + 50'. Timm with five seeds (the floor the largest); 10 power plants a class ('no' at 8 of\n  10: with 5 a class of true power 0.5 says a false 'no' with p 0.19); the word 'no' is for a nearly complete\n  cipher only. The probe of the +601 machine (registered here, before the pool): on plants written by OTHER\n  machines it explains 0.19-0.67 of the words with +512 to +1542 bits over the dealt wheels while it reads 0.01\n  to 0.05 of their letters back (their own machines 0.09-0.52): it reads the wheel's vocabulary, not the text;\n  every machine with pieces does so in some measure. So the floor is per machine: F(m) = the largest excess of m\n  over its dealt wheels on Timm's five seeds (f66r's own vocabulary without content), taken off m's excess in the\n  wheel family (the signs and lines families keep the real wheel on both sides and need none), for f66r, the\n  plants and the power plants alike; no global floor; G raw beside. The floor is the largest of the five\n  seeds, not the median (decided now). (a) also needs the best machine to explain >= 0.15 of f66r's words\n  (read): an excess without reading is no reading.\nafter phase A was dropped (27 BLAS threads a job, unequal parts), still before any look at f66r in the pool:\n  NONE (1234, no state) out of the search and the verdict (RemoteFox: a static code book without state is seen by\n  statistics; the program must go through another ring depending on the turn). For a winning machine of (a) the\n  floor-corrected excess (e - F) on the space's full plants it did not write: above T + 50 on any of them = a\n  reader of structure, (a) falls to 'candidate, the labels' second witness and a reading for the eyes needed'\n  (Fable). Parts balanced by measured work and named geo_readback2b_* (the dropped phase A's names stay unused).\n  RemoteFox (27 Oct): ring 1 has three beaks (v at 308, the v of vs at 332, v at 195), possibly other starting\n  points: an axis r1beak where ring 1's beak is the pointer (T234): the pointer, the start (the row item under that\n  beak: 0, 5, 46; the place rule counts from it, a reset goes back to it) and the reading beak of the shape beak;\n  plantA1 at 195. Not taken (cost): the start for every geometry (all keys x 3, ~x 2.9) and the shape beak read\n  under the other beaks of ring 1 in the other geometries (~x 1.5 of 2a).\nbefore phases B and C (phase A, Timm's floors, the power plants and the sieve, stays as it ran, under its own\n  registration), still before any look at f66r: RemoteFox's hard condition P-C (every q only from qokar, ring 1,\n  the glyph at 222.30-224.15 deg). (1) B and C read only the machines that can write q at all: 2aq = 2a's batches\n  with a q piece in some cell (q_anchor_sieve.wave2_q_cells, its step 1: 529 920 of 837 072 machines never write\n  q, all of 2b, in 2a the output r3 and the geometries T2 / T23 for ring 1); 2b has no verdict (P-C excludes it).\n  The floor of a 2aq machine is its 2a floor (phase A, read without P-C: a higher floor, so conservative); the\n  power of 2aq is told from phase A's power plants whose machine writes q. (2) P-C in the reading: q is never a\n  foreign unit and a word with q is never a slip, so at a q word the state can only stand where a line over\n  qokar gives a piece with q that fits (q_anchor_sieve step 3: 17-19 of 68 states; elsewhere probability 0).\n  (3) The plants' scribe never makes a q the machine did not write (box.control's slips and foreign units would\n  put false q on 5-14 % of the q lines): drawn again while it does.\nbefore phase B2, after phase B's control table (the plants only; f66r never ran in the pool, phase C was not queued):\n  phase B (geo_readback2b_2aq_*, registration 9d61f7df) gave nan for every plant: P-C as a probability 0 (a word\n  with q only from a piece with q, on every wheel) left 68 % of the 2aq machines at -inf on the real wheel and up\n  to 92 % on a dealt one; the mean over the draws went +inf / NaN, G and the null G inf, the verdict inf - inf (the\n  floor fails loud since 21411578). Its checkpoints stay under their registration and are not read again.\n  RemoteFox (27 Oct, to the controller's two offers, q from the column word of f66r or q as an act): \"beru q jako\n  úkon teď, 66 jako tabulku zatím ne\"; and on the space: \"podstatný je, že to chce vyřadit ty rodiny, co neumí\n  napsat slova na q výběrem qokaru\".\n  The controller's inference (an axis, not his words): a word with q anchors the state, the pointer at qokar of\n  that wheel; q is a jump, not a piece; the rest of the word is read by the machine's rule from there.\n  Built (the agent's, axes): (1) the space stays 2aq: a batch that cannot pick qokar (no place of the 17 gives a\n  piece of ring 1, an output ring, that holds the q: q_anchor_sieve.wave2_q_cells as before) is out. (2) The\n  anchor: at a q the scribe turns the disc on in the batch's sense until its line picks qokar (jump_target: one\n  state from every state, the one it has when it already picks qokar); q is no unit. Letter unit: the jump\n  stands where the q stands in the word (the letters before it from the state, after it from qokar, by the\n  machine's normal rule; several q, several jumps; a bare q, the jump alone); a slipped word with q starts from\n  the jumped state. Verbose (a word is one piece): every q of the word jumps before the piece. f66r and the plants\n  have q only first (44 of 287 words); Timm's self-citation also inside words (1-33 a seed) and bare. Reader,\n  decoder and the plants' scribe alike. A piece of the wheel with q is never written (q is an act): the reader keeps the\n  wheel's pieces as they are (a piece with q explains no word, so a text without q reads bit for bit as before),\n  the scribe drops the q of such a piece; its slips never touch the jump's q (a lost jump would throw the state for\n  the rest of the line, not a local error). The plants jump where f66r has a word with q (44 of 287 words).\n  (3) The trigger of the jump: none, a q in the text is a jump; 'after -y' (D4) is not built. (4) The wheel null:\n  whether a batch picks qokar depends on the wheel, so the dealt wheels of a batch are the first 10 (f66r: 20) of\n  the wheel family's draws on which that batch picks qokar (DealtWheels); 2aq was cut on the real wheel by the\n  same rule, the null asks the same question. Every machine keeps 10 finite draws; the registered mean over the\n  draws and the leave-one-out null G stay; no nan-aware mean, no sieve inside the statistic. Rejected: the mean\n  over the draws where a machine is feasible (on phase B's checkpoints the true machine of plantA2 ranks 198: a\n  machine with 1-4 feasible draws has a noisy null), feasibility as a probability 0 (inf - inf). (5) The floor:\n  Timm's five seeds read under the anchor in 2aq against the same conditioned draws (phase A read q words as\n  pieces: another measure); a new check: every Timm seed held out stays below the floor of the other four + 50.\n  The power table stays phase A's (read without the anchor: told as such). (6) A job takes the store's checkpoint\n  before it resumes (lamac.pull_checkpoint: a job moved to another machine started afresh). Job names\n  geo_readback2b2_* (phase B2: the plants and Timm of 2aq; phase C2: f66r and beside).\nbefore the anchored power (phase A2), after phase C2's verdict (I238: f66r 2aq not (a), the word 'weak': the power\n  of 2aq was phase A's, read without the anchor, so the rule could not say 'no'), and before wave 2 is run again\n  under the canon of sh of 26 Oct (box.sources, main 32c3bd06: sh a bench with s, r, d or y; f66r and the wheel\n  read anew; jobs geo_readback2c_*): RemoteFox (27 Oct): \"hoď tam tu sílu pod kotvou\". Built: power --space 2aq,\n  POWER_REPLICATES power plants for every class of 2aq (its q writers; the class as phase A's, shape, piece and key\n  drawn among the class's 2aq machines), each written with the anchor (a jump to qokar wherever f66r has a word\n  with q, the scribe as the full plants of 2aq) and read by its own machine under the anchor on the real wheel and\n  on the batch's first 10 dealt wheels on which it picks qokar (DealtWheels): the measure of f66r. The floor that\n  takes it off is Timm's under the anchor and T stays as registered (f66r's three families, the full plants and\n  Timm's seeds of 2aq), all from the run the floor reads, so a class's power is the share of its plants whose\n  (e - F) clears T + 50; 'no' where f66r is not (a) and power >= 0.8, 'no for a nearly complete cipher' only\n  (F 0.1, 4 % slips). Unchanged: run, the reader, the scribe, the plants and every machine of 2aq (a test reads\n  them against d4cbfa0d bit for bit: the code of B2 / C2; 32c3bd06 changes the readings, not the code), phase A's\n  power of 2a / 2b (a run of classes a part, as it ran); 2aq's classes are dealt to the parts in turn (every part\n  mixes the units). Bound: a ruler writes psis[0], the thread's line (SHAPE_CHANGES of geo_readback2_floor; both\n  lines of a ruler are wave 3's TODO), so a ruler-drawn power plant is a thread-written text read by the ruler's\n  reader, a superset that reads more on the dealt wheels as well: the power of every class, all of which draw\n  ruler plants, is a lower bound (phase A's q writers in I238: ruler after 0.00, ruler before 0.03, ruler whole\n  0.45 above T + 50, thread 0.79-0.98). Predicted before the run: near phase A's q-writer table (I238: 105 'no' of\n  the 302 classes with q-writer plants), the T234 rows strongest, the verbose letter / wordlast steps lowest;\n  under the anchor the jumps fix the state at the words with q, which helps the reader and its dealt wheels alike.\n  Job names geo_readback2c_2aq_power_* (data/geo_readback2_power_anchor_jobs.txt).\nafter phase B2's control table, before any look at f66r (B2 controls seen 27 Oct 2026; the f66r rows of phase C2 not\n  seen at this registration): 4 of the 5 checks passed; plantA2 failed 'best machine is the plant's batch but for the\n  unit' on the shape alone: its machine letter ruler before step one T4 out alt31 | block ring4 lone reset ccw, the\n  winner the same machine with the shape thread (read 0.992), the true machine ranked 213. The cause, from the code:\n  Wheel.write_cell writes psis[0], the first line of a ruler, which is the thread's line, so a ruler-written plant is\n  letter for letter a thread-written plant (plantA2's batch: equal in all 2312 cells of rings 1 and 3, sigma 0-67 x\n  offset 0-16, on the real wheel and its 10 dealt wheels); Cells.of reads every line of the shape, so the ruler\n  reader is a superset of the thread reader (every cell's cores contain the thread's) and explains more on the dealt\n  wheels too, which lowers its excess (plantA2's checkpoints: ruler above thread by +284 bits on the real wheel and\n  +1558 to +2195 on the 10 dealt wheels; raw excess ruler +1304, thread +2926). The check was unwinnable for ruler\n  plants by construction. Replaced in this registration by 'best machine is the plant's batch but for the unit, a\n  thread for a ruler': the batches equal once the unit is the winner's, and the shape too unless both shapes are\n  thread or ruler. Only this pair: a ruler writes its first line, the thread's (psis[0]); the shape beak is another\n  scribe (the other ring's beak), a beak winner of a thread plant is a miss. 'same but unit' stays beside.\n  geo_readback2 (its RULE, registration and checkpoints) is unchanged.\nbefore phase A2 ran (the power of 2aq under the anchor, geo_readback2 power --space 2aq, jobs\n  geo_readback2c_2aq_power_*: none of its plants seen), after phase C2's report under 5ad18b1c (I238: f66r 2aq not\n  (a); the verdict 'weak': the power was phase A's, read without the anchor) and before wave 2 runs again under the\n  canon of sh of 26 Oct (main 32c3bd06, jobs geo_readback2c_*): RemoteFox (27 Oct) \"hoď tam tu sílu pod kotvou\".\n  The checkpoints are told apart by kind, no longer by registration alone: phase A = the power and sieve of 2a / 2b\n  and the runs under their registration (Timm of 2a / 2b), phase A2 = the power of 2aq, phases B / C = every other\n  run (2aq's plants, Timm and f66r; they may share phase A2's registration), each phase under one registration.\n  When phase A2's checkpoints are given, the power of 2aq is theirs: a class's share of power plants whose excess\n  over its conditioned dealt wheels less the machine's floor under the anchor (Timm of 2aq) clears the same T + 50;\n  the classes are 2aq's; phase A's q-writer table stays beside without a word. Nothing else changes: the checks, the\n  rows of the plants, of Timm and of f66r, T, the sieve, the structure column and the eyes are 5ad18b1c's (on C2's\n  checkpoints the report is line for line the same but for the power). The power of a class drawing ruler plants\n  is a lower bound (a ruler writes the thread's line; geo_readback2's CHANGES). The box's verdict word stays the\n  rule's (it declares no control.Power); 'no' is said per class in the power table.",
+  "checks": [
+   {
+    "candidates": [
+     "plantA1",
+     "plantA2",
+     "plantA3"
+    ],
+    "condition": "excess > 0",
+    "name": "plants above the dealt wheels",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plantA1",
+     "plantA2",
+     "plantA3"
+    ],
+    "condition": "same but unit, ruler as thread >= 1",
+    "name": "best machine is the plant's batch but for the unit, a thread for a ruler",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plantA1",
+     "plantA2",
+     "plantA3"
+    ],
+    "condition": "read back >= 0.15",
+    "name": "plants read back",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plantA1",
+     "plantA2",
+     "plantA3"
+    ],
+    "condition": "above floor > 0",
+    "name": "plants above their floor + 50",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "timm held out",
+     "timm2 held out",
+     "timm3 held out",
+     "timm4 held out",
+     "timm5 held out"
+    ],
+    "condition": "above floor <= 0",
+    "name": "Timm held out below the other seeds' floor + 50",
+    "summary": "every"
+   }
+  ],
+  "holds": "candidate >= 1",
+  "power": null,
+  "prediction": "(a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),\n    the best of them explaining >= 0.15 of f66r's words (read; Fable: an excess without reading is no reading) = a\n    candidate reading: it goes to the labels (the second witness) and f66r is printed decoded, line by line, for\n    the eyes;\n(b) nothing above the floor where the power is >= 0.8 = \"no\" for those combinations (the classes listed as 'no'):\n    \"no for a nearly complete cipher\" (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3\n    to 0.8) the power is not measured and every class is below resolution there;\n(c) nothing above the floor where the power is < 0.8 = below resolution for those combinations (not 'no').\nthe full plants (F 0.1, 4 % slips, their own column, the manuscript's shape) far above their 10 dealt wheels, the\n  best machine of each its batch but for the unit (the unit is a nested model), read back 0.2-0.5 of the letters;\n  plantA2 (both output rings fixed against the row: the state only picks the quarter) the weakest;\nTimm (five seeds): the floor per machine, its largest excess over the five (the machines Timm feeds most beside);\npower per class (everything but shape and piece, which are drawn): high for step none / quarter and the word\n  steps, lower for the steps per letter, lowest for the fixed frames (T4, and ring 3 under T23 / T234 / T3's ring 1)\n  and the alternations under them; verbose under resolution where it was in wave 1;\n2b: e / bench from place 16 adds e the plant needs and the manuscript has; the reading of e as an arrow leaves the\n  text as wave 1 wrote it but shifts the beak, so its power is wave 1's;\nf66r: mine, as in wave 1, inside the nulls in both spaces (excess < 0): \"no\" for the classes with power >= 0.8,\n  below resolution elsewhere; the sieve: some machines in the band of sigma_e (step none / quarter, pieces cut\n  in half), sigma_i in the band only with the i count from the state (2b, i:state), the edge >= 0.15 only with\n  steps that carry the beak across the word.\nPer class (registered here): power = the share of its 10 power plants whose own machine's excess over\n  10 dealt wheels less that machine's Timm floor clears T + 50 bits, T = the largest null G of the manuscript's\n  three families, the space's full plants and Timm's seeds; a class is 'no' when f66r is not (a) and its power >=\n  0.8, else 'below resolution'.",
+  "show": [
+   "G",
+   "excess",
+   "above floor",
+   "candidate",
+   "rank",
+   "true rank",
+   "true gap",
+   "same but unit",
+   "same but unit, ruler as thread",
+   "read back",
+   "read",
+   "margin share"
+  ]
+ },
+ "script": "geo_readback2_floor.py",
+ "script sha256": "1cf434b1f27eeb0f1745d85308bd97ce0bacd2a276c47201253e637e1f5fe40a",
+ "seed": 2627,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  (a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
+      the best of them explaining >= 0.15 of f66r's words (read; Fable: an excess without reading is no reading) = a
+      candidate reading: it goes to the labels (the second witness) and f66r is printed decoded, line by line, for
+      the eyes;
+  (b) nothing above the floor where the power is >= 0.8 = "no" for those combinations (the classes listed as 'no'):
+      "no for a nearly complete cipher" (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3
+      to 0.8) the power is not measured and every class is below resolution there;
+  (c) nothing above the floor where the power is < 0.8 = below resolution for those combinations (not 'no').
+  the full plants (F 0.1, 4 % slips, their own column, the manuscript's shape) far above their 10 dealt wheels, the
+    best machine of each its batch but for the unit (the unit is a nested model), read back 0.2-0.5 of the letters;
+    plantA2 (both output rings fixed against the row: the state only picks the quarter) the weakest;
+  Timm (five seeds): the floor per machine, its largest excess over the five (the machines Timm feeds most beside);
+  power per class (everything but shape and piece, which are drawn): high for step none / quarter and the word
+    steps, lower for the steps per letter, lowest for the fixed frames (T4, and ring 3 under T23 / T234 / T3's ring 1)
+    and the alternations under them; verbose under resolution where it was in wave 1;
+  2b: e / bench from place 16 adds e the plant needs and the manuscript has; the reading of e as an arrow leaves the
+    text as wave 1 wrote it but shifts the beak, so its power is wave 1's;
+  f66r: mine, as in wave 1, inside the nulls in both spaces (excess < 0): "no" for the classes with power >= 0.8,
+    below resolution elsewhere; the sieve: some machines in the band of sigma_e (step none / quarter, pieces cut
+    in half), sigma_i in the band only with the i count from the state (2b, i:state), the edge >= 0.15 only with
+    steps that carry the beak across the word.
+  Per class (registered here): power = the share of its 10 power plants whose own machine's excess over
+    10 dealt wheels less that machine's Timm floor clears T + 50 bits, T = the largest null G of the manuscript's
+    three families, the space's full plants and Timm's seeds; a class is 'no' when f66r is not (a) and its power >=
+    0.8, else 'below resolution'.
+changes of the tool after an earlier look (known before this run):
+  before any pool run, after the local smoke look (the first 9 batches of each space, 3 dealt wheels; Fable's review):
+    Timm seed 101 came out +601 bits over the dealt wheels (letter thread whole step letter, T34, out r3, read 0.35),
+    seed 202 -54: the check 'Timm at the null (margin share <= 0.05)' would fail by construction where the real wheel
+    reads Timm's vocabulary (f66r's own words) better than dealt wheels, while Timm is the floor; replaced by 'the
+    plants above the floor + 50'. Timm with five seeds (the floor the largest); 10 power plants a class ('no' at 8 of
+    10: with 5 a class of true power 0.5 says a false 'no' with p 0.19); the word 'no' is for a nearly complete
+    cipher only. The probe of the +601 machine (registered here, before the pool): on plants written by OTHER
+    machines it explains 0.19-0.67 of the words with +512 to +1542 bits over the dealt wheels while it reads 0.01
+    to 0.05 of their letters back (their own machines 0.09-0.52): it reads the wheel's vocabulary, not the text;
+    every machine with pieces does so in some measure. So the floor is per machine: F(m) = the largest excess of m
+    over its dealt wheels on Timm's five seeds (f66r's own vocabulary without content), taken off m's excess in the
+    wheel family (the signs and lines families keep the real wheel on both sides and need none), for f66r, the
+    plants and the power plants alike; no global floor; G raw beside. The floor is the largest of the five
+    seeds, not the median (decided now). (a) also needs the best machine to explain >= 0.15 of f66r's words
+    (read): an excess without reading is no reading.
+  after phase A was dropped (27 BLAS threads a job, unequal parts), still before any look at f66r in the pool:
+    NONE (1234, no state) out of the search and the verdict (RemoteFox: a static code book without state is seen by
+    statistics; the program must go through another ring depending on the turn). For a winning machine of (a) the
+    floor-corrected excess (e - F) on the space's full plants it did not write: above T + 50 on any of them = a
+    reader of structure, (a) falls to 'candidate, the labels' second witness and a reading for the eyes needed'
+    (Fable). Parts balanced by measured work and named geo_readback2b_* (the dropped phase A's names stay unused).
+    RemoteFox (27 Oct): ring 1 has three beaks (v at 308, the v of vs at 332, v at 195), possibly other starting
+    points: an axis r1beak where ring 1's beak is the pointer (T234): the pointer, the start (the row item under that
+    beak: 0, 5, 46; the place rule counts from it, a reset goes back to it) and the reading beak of the shape beak;
+    plantA1 at 195. Not taken (cost): the start for every geometry (all keys x 3, ~x 2.9) and the shape beak read
+    under the other beaks of ring 1 in the other geometries (~x 1.5 of 2a).
+  before phases B and C (phase A, Timm's floors, the power plants and the sieve, stays as it ran, under its own
+    registration), still before any look at f66r: RemoteFox's hard condition P-C (every q only from qokar, ring 1,
+    the glyph at 222.30-224.15 deg). (1) B and C read only the machines that can write q at all: 2aq = 2a's batches
+    with a q piece in some cell (q_anchor_sieve.wave2_q_cells, its step 1: 529 920 of 837 072 machines never write
+    q, all of 2b, in 2a the output r3 and the geometries T2 / T23 for ring 1); 2b has no verdict (P-C excludes it).
+    The floor of a 2aq machine is its 2a floor (phase A, read without P-C: a higher floor, so conservative); the
+    power of 2aq is told from phase A's power plants whose machine writes q. (2) P-C in the reading: q is never a
+    foreign unit and a word with q is never a slip, so at a q word the state can only stand where a line over
+    qokar gives a piece with q that fits (q_anchor_sieve step 3: 17-19 of 68 states; elsewhere probability 0).
+    (3) The plants' scribe never makes a q the machine did not write (box.control's slips and foreign units would
+    put false q on 5-14 % of the q lines): drawn again while it does.
+  before phase B2, after phase B's control table (the plants only; f66r never ran in the pool, phase C was not queued):
+    phase B (geo_readback2b_2aq_*, registration 9d61f7df) gave nan for every plant: P-C as a probability 0 (a word
+    with q only from a piece with q, on every wheel) left 68 % of the 2aq machines at -inf on the real wheel and up
+    to 92 % on a dealt one; the mean over the draws went +inf / NaN, G and the null G inf, the verdict inf - inf (the
+    floor fails loud since 21411578). Its checkpoints stay under their registration and are not read again.
+    RemoteFox (27 Oct, to the controller's two offers, q from the column word of f66r or q as an act): "beru q jako
+    úkon teď, 66 jako tabulku zatím ne"; and on the space: "podstatný je, že to chce vyřadit ty rodiny, co neumí
+    napsat slova na q výběrem qokaru".
+    The controller's inference (an axis, not his words): a word with q anchors the state, the pointer at qokar of
+    that wheel; q is a jump, not a piece; the rest of the word is read by the machine's rule from there.
+    Built (the agent's, axes): (1) the space stays 2aq: a batch that cannot pick qokar (no place of the 17 gives a
+    piece of ring 1, an output ring, that holds the q: q_anchor_sieve.wave2_q_cells as before) is out. (2) The
+    anchor: at a q the scribe turns the disc on in the batch's sense until its line picks qokar (jump_target: one
+    state from every state, the one it has when it already picks qokar); q is no unit. Letter unit: the jump
+    stands where the q stands in the word (the letters before it from the state, after it from qokar, by the
+    machine's normal rule; several q, several jumps; a bare q, the jump alone); a slipped word with q starts from
+    the jumped state. Verbose (a word is one piece): every q of the word jumps before the piece. f66r and the plants
+    have q only first (44 of 287 words); Timm's self-citation also inside words (1-33 a seed) and bare. Reader,
+    decoder and the plants' scribe alike. A piece of the wheel with q is never written (q is an act): the reader keeps the
+    wheel's pieces as they are (a piece with q explains no word, so a text without q reads bit for bit as before),
+    the scribe drops the q of such a piece; its slips never touch the jump's q (a lost jump would throw the state for
+    the rest of the line, not a local error). The plants jump where f66r has a word with q (44 of 287 words).
+    (3) The trigger of the jump: none, a q in the text is a jump; 'after -y' (D4) is not built. (4) The wheel null:
+    whether a batch picks qokar depends on the wheel, so the dealt wheels of a batch are the first 10 (f66r: 20) of
+    the wheel family's draws on which that batch picks qokar (DealtWheels); 2aq was cut on the real wheel by the
+    same rule, the null asks the same question. Every machine keeps 10 finite draws; the registered mean over the
+    draws and the leave-one-out null G stay; no nan-aware mean, no sieve inside the statistic. Rejected: the mean
+    over the draws where a machine is feasible (on phase B's checkpoints the true machine of plantA2 ranks 198: a
+    machine with 1-4 feasible draws has a noisy null), feasibility as a probability 0 (inf - inf). (5) The floor:
+    Timm's five seeds read under the anchor in 2aq against the same conditioned draws (phase A read q words as
+    pieces: another measure); a new check: every Timm seed held out stays below the floor of the other four + 50.
+    The power table stays phase A's (read without the anchor: told as such). (6) A job takes the store's checkpoint
+    before it resumes (lamac.pull_checkpoint: a job moved to another machine started afresh). Job names
+    geo_readback2b2_* (phase B2: the plants and Timm of 2aq; phase C2: f66r and beside).
+  before the anchored power (phase A2), after phase C2's verdict (I238: f66r 2aq not (a), the word 'weak': the power
+    of 2aq was phase A's, read without the anchor, so the rule could not say 'no'), and before wave 2 is run again
+    under the canon of sh of 26 Oct (box.sources, main 32c3bd06: sh a bench with s, r, d or y; f66r and the wheel
+    read anew; jobs geo_readback2c_*): RemoteFox (27 Oct): "hoď tam tu sílu pod kotvou". Built: power --space 2aq,
+    POWER_REPLICATES power plants for every class of 2aq (its q writers; the class as phase A's, shape, piece and key
+    drawn among the class's 2aq machines), each written with the anchor (a jump to qokar wherever f66r has a word
+    with q, the scribe as the full plants of 2aq) and read by its own machine under the anchor on the real wheel and
+    on the batch's first 10 dealt wheels on which it picks qokar (DealtWheels): the measure of f66r. The floor that
+    takes it off is Timm's under the anchor and T stays as registered (f66r's three families, the full plants and
+    Timm's seeds of 2aq), all from the run the floor reads, so a class's power is the share of its plants whose
+    (e - F) clears T + 50; 'no' where f66r is not (a) and power >= 0.8, 'no for a nearly complete cipher' only
+    (F 0.1, 4 % slips). Unchanged: run, the reader, the scribe, the plants and every machine of 2aq (a test reads
+    them against d4cbfa0d bit for bit: the code of B2 / C2; 32c3bd06 changes the readings, not the code), phase A's
+    power of 2a / 2b (a run of classes a part, as it ran); 2aq's classes are dealt to the parts in turn (every part
+    mixes the units). Bound: a ruler writes psis[0], the thread's line (SHAPE_CHANGES of geo_readback2_floor; both
+    lines of a ruler are wave 3's TODO), so a ruler-drawn power plant is a thread-written text read by the ruler's
+    reader, a superset that reads more on the dealt wheels as well: the power of every class, all of which draw
+    ruler plants, is a lower bound (phase A's q writers in I238: ruler after 0.00, ruler before 0.03, ruler whole
+    0.45 above T + 50, thread 0.79-0.98). Predicted before the run: near phase A's q-writer table (I238: 105 'no' of
+    the 302 classes with q-writer plants), the T234 rows strongest, the verbose letter / wordlast steps lowest;
+    under the anchor the jumps fix the state at the words with q, which helps the reader and its dealt wheels alike.
+    Job names geo_readback2c_2aq_power_* (data/geo_readback2_power_anchor_jobs.txt).
+  after phase B2's control table, before any look at f66r (B2 controls seen 27 Oct 2026; the f66r rows of phase C2 not
+    seen at this registration): 4 of the 5 checks passed; plantA2 failed 'best machine is the plant's batch but for the
+    unit' on the shape alone: its machine letter ruler before step one T4 out alt31 | block ring4 lone reset ccw, the
+    winner the same machine with the shape thread (read 0.992), the true machine ranked 213. The cause, from the code:
+    Wheel.write_cell writes psis[0], the first line of a ruler, which is the thread's line, so a ruler-written plant is
+    letter for letter a thread-written plant (plantA2's batch: equal in all 2312 cells of rings 1 and 3, sigma 0-67 x
+    offset 0-16, on the real wheel and its 10 dealt wheels); Cells.of reads every line of the shape, so the ruler
+    reader is a superset of the thread reader (every cell's cores contain the thread's) and explains more on the dealt
+    wheels too, which lowers its excess (plantA2's checkpoints: ruler above thread by +284 bits on the real wheel and
+    +1558 to +2195 on the 10 dealt wheels; raw excess ruler +1304, thread +2926). The check was unwinnable for ruler
+    plants by construction. Replaced in this registration by 'best machine is the plant's batch but for the unit, a
+    thread for a ruler': the batches equal once the unit is the winner's, and the shape too unless both shapes are
+    thread or ruler. Only this pair: a ruler writes its first line, the thread's (psis[0]); the shape beak is another
+    scribe (the other ring's beak), a beak winner of a thread plant is a miss. 'same but unit' stays beside.
+    geo_readback2 (its RULE, registration and checkpoints) is unchanged.
+  before phase A2 ran (the power of 2aq under the anchor, geo_readback2 power --space 2aq, jobs
+    geo_readback2c_2aq_power_*: none of its plants seen), after phase C2's report under 5ad18b1c (I238: f66r 2aq not
+    (a); the verdict 'weak': the power was phase A's, read without the anchor) and before wave 2 runs again under the
+    canon of sh of 26 Oct (main 32c3bd06, jobs geo_readback2c_*): RemoteFox (27 Oct) "hoď tam tu sílu pod kotvou".
+    The checkpoints are told apart by kind, no longer by registration alone: phase A = the power and sieve of 2a / 2b
+    and the runs under their registration (Timm of 2a / 2b), phase A2 = the power of 2aq, phases B / C = every other
+    run (2aq's plants, Timm and f66r; they may share phase A2's registration), each phase under one registration.
+    When phase A2's checkpoints are given, the power of 2aq is theirs: a class's share of power plants whose excess
+    over its conditioned dealt wheels less the machine's floor under the anchor (Timm of 2aq) clears the same T + 50;
+    the classes are 2aq's; phase A's q-writer table stays beside without a word. Nothing else changes: the checks, the
+    rows of the plants, of Timm and of f66r, T, the sieve, the structure column and the eyes are 5ad18b1c's (on C2's
+    checkpoints the report is line for line the same but for the power). The power of a class drawing ruler plants
+    is a lower bound (a ruler writes the thread's line; geo_readback2's CHANGES). The box's verdict word stays the
+    rule's (it declares no control.Power); 'no' is said per class in the power table.
+(a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
+    the best of them explaining >= 0.15 of f66r's words (read; Fable: an excess without reading is no reading) = a
+    candidate reading: it goes to the labels (the second witness) and f66r is printed decoded, line by line, for
+    the eyes;
+(b) nothing above the floor where the power is >= 0.8 = "no" for those combinations (the classes listed as 'no'):
+    "no for a nearly complete cipher" (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3
+    to 0.8) the power is not measured and every class is below resolution there;
+(c) nothing above the floor where the power is < 0.8 = below resolution for those combinations (not 'no').
+
+
+============================== PHASE A 2a: 4212 batches, 734832 machines ==============================
+geometries (T34: 12|34; 1|2|34 and 12|3|4 turning rings 3-4 (stacked: 12|3|4, 1|2|3|4 turning ring 3) - wave 1's 12|34; T2: 1|2|34, 1|2|3|4 turning ring 2 alone (independent) - wave 1's 1|2|34; T3: 12|3|4, 1|2|3|4 turning ring 3 alone (independent); T4: 123|4, 1|23|4, 12|3|4, 1|2|3|4 turning ring 4; T23: 1|23|4 turning rings 2-3 (independent); T234: 1|234; stacked: 1|2|34, 1|23|4, 1|2|3|4 turning the disc of ring 2)
+merged as identical: T2 out r1 also T23, T34 out r1 also T4
+2a: no Timm checkpoints, the floor is 0 for every machine
+2a power before phases B and C (T from Timm's null G only: optimistic):
+
+POWER 2a: 5400 power plants over 540 of 540 classes; threshold = T + 50 = nan bits (power = share of a class's plants whose machine's excess less its Timm floor clears it)
+  geometry out mechanism             l:none   l:one l:quart l:runni l:lette l:lengt l:wordl l:ciphe l:ciphe  v:none   v:one v:quart v:runni v:lette v:lengt v:wordl v:ciphe v:ciphe
+  T34 r3                               0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 r1                               0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 alt13                            0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 alt31                            0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 r3                                0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 r1                                0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 alt13                             0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 alt31                             0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T3 r3                                0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T3 r1                                0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T3 alt13                             0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T3 alt31                             0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T4 r3                                0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T4 alt13                             0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T4 alt31                             0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T23 r3                               0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T23 alt13                            0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T23 alt31                            0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T234 r3                              0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T234/332 r3                          0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T234/195 r3                          0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T234 r1                              0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T234/332 r1                          0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T234/195 r1                          0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T234 alt13                           0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T234/332 alt13                       0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T234/195 alt13                       0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T234 alt31                           0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T234/332 alt31                       0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T234/195 alt31                       0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  * = 'no' (f66r not (a), power >= 0.8); classes: ? 540
+  'no' = no for a nearly complete cipher (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3-0.8) the power is not measured: below resolution there
+  by shape x piece (drawn per plant): beak after 0.00 of 362, beak before 0.00 of 362, beak whole 0.00 of 350, ruler after 0.00 of 714, ruler before 0.00 of 705, ruler whole 0.00 of 729, thread after 0.00 of 710, thread before 0.00 of 783, thread whole 0.00 of 685
+  read back of the power plants: median 0.51; seconds a plant median 7
+
+SIEVE 2a (a listing, never a cut): 8424 of 8424 writers (batch x direction, key line place next, origin 0)
+  hands 2 / 3: sigma_e 0.143 / 0.164, sigma_i 0.155 / 0.149; band 0.5-2 x both hands; edge >= 0.15 bit (I214)
+  in the band for e: 471; for i: 0; for e AND i: 0; edge >= 0.15: 3635; all three: 0
+  geometry out mechanism                 n     e     i   e+i  edge   all sigma_e med sigma_i med edge med
+  T2 alt13                             216    14     0     0     0     0       0.009       0.000    0.038
+  T2 alt31                             216    12     0     0     0     0       0.007       0.000    0.038
+  T2 r1                                216    20     0     0     0     0       0.010       0.000    0.020
+  T2 r3                                216    20     0     0     0     0       0.007       0.000    0.009
+  T23 alt13                            216    18     0     0     4     0       0.018       0.000    0.051
+  T23 alt31                            216    24     0     0    64     0       0.018       0.000    0.127
+  T23 r3                               324    29     0     0   298     0       0.014       0.000    0.260
+  T234 alt13                           324    15     0     0    82     0       0.012       0.000    0.110
+  T234 alt31                           324    17     0     0   195     0       0.013       0.000    0.164
+  T234 r1                              324    29     0     0   101     0       0.005       0.000    0.027
+  T234 r3                              324    15     0     0   318     0       0.011       0.000    0.277
+  T234/195 alt13                       324     8     0     0    74     0       0.010       0.000    0.095
+  T234/195 alt31                       324    12     0     0   142     0       0.013       0.000    0.139
+  T234/195 r1                          324     5     0     0    84     0       0.004       0.000    0.032
+  T234/195 r3                          324    21     0     0   321     0       0.012       0.000    0.269
+  T234/332 alt13                       324    18     0     0   120     0       0.012       0.000    0.123
+  T234/332 alt31                       324    20     0     0   188     0       0.014       0.000    0.161
+  T234/332 r1                          324    32     0     0   107     0       0.006       0.000    0.030
+  T234/332 r3                          324    18     0     0   321     0       0.009       0.000    0.284
+  T3 alt13                             216     0     0     0     0     0       0.008       0.000    0.096
+  T3 alt31                             216     2     0     0     0     0       0.008       0.000    0.056
+  T3 r1                                216     0     0     0   192     0       0.007       0.000    0.211
+  T3 r3                                324    24     0     0   105     0       0.009       0.000    0.019
+  T34 alt13                            324     7     0     0    66     0       0.011       0.000    0.103
+  T34 alt31                            324    15     0     0   105     0       0.010       0.000    0.055
+  T34 r1                               324     8     0     0   202     0       0.012       0.000    0.181
+  T34 r3                               324    30     0     0   102     0       0.008       0.000    0.013
+  T4 alt13                             216     8     0     0   104     0       0.012       0.000    0.146
+  T4 alt31                             216    12     0     0   144     0       0.012       0.000    0.167
+  T4 r3                                216    18     0     0   196     0       0.017       0.000    0.223
+
+============================== PHASE A 2b: 4260 batches, 102240 machines ==============================
+geometries (T34: 12|34; 1|2|34 and 12|3|4 turning rings 3-4 (stacked: 12|3|4, 1|2|3|4 turning ring 3) - wave 1's 12|34; T2: 1|2|34, 1|2|3|4 turning ring 2 alone (independent) - wave 1's 1|2|34)
+merged as identical: none
+2b: no Timm checkpoints, the floor is 0 for every machine
+2b power before phases B and C (T from Timm's null G only: optimistic):
+
+POWER 2b: 5680 power plants over 568 of 568 classes; threshold = T + 50 = nan bits (power = share of a class's plants whose machine's excess less its Timm floor clears it)
+  geometry out mechanism             l:none   l:one l:quart l:runni l:lette l:lengt l:wordl l:ciphe l:ciphe  v:none   v:one v:quart v:runni v:lette v:lengt v:wordl v:ciphe v:ciphe
+  T34 r3                               0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 r3 e@letter i:drawn              0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 r3 e@ring4 i:drawn               0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 r3 bench@letter i:drawn          0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 r3 bench@ring4 i:drawn           0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 r3 arrow@letter i:drawn          0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 r3 arrow@ring4 i:drawn           0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 r3 none@none i:state             0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 r3 e@letter i:state              0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 r3 e@ring4 i:state               0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 r3 bench@letter i:state          0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 r3 bench@ring4 i:state           0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 r3 arrow@letter i:state          0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 r3 arrow@ring4 i:state           0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T34 r3 e@pass i:drawn                   -    0.0     0.0     0.0     0.0        -       -       -       -       -    0.0     0.0     0.0     0.0        -       -       -       -
+  T34 r3 bench@pass i:drawn               -    0.0     0.0     0.0     0.0        -       -       -       -       -    0.0     0.0     0.0     0.0        -       -       -       -
+  T34 r3 e@pass i:state                   -    0.0     0.0     0.0     0.0        -       -       -       -       -    0.0     0.0     0.0     0.0        -       -       -       -
+  T34 r3 bench@pass i:state               -    0.0     0.0     0.0     0.0        -       -       -       -       -    0.0     0.0     0.0     0.0        -       -       -       -
+  T2 r3                                0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 r3 e@letter i:drawn               0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 r3 e@ring4 i:drawn                0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 r3 bench@letter i:drawn           0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 r3 bench@ring4 i:drawn            0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 r3 arrow@letter i:drawn           0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 r3 arrow@ring4 i:drawn            0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 r3 none@none i:state              0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 r3 e@letter i:state               0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 r3 e@ring4 i:state                0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 r3 bench@letter i:state           0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 r3 bench@ring4 i:state            0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 r3 arrow@letter i:state           0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 r3 arrow@ring4 i:state            0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0     0.0 
+  T2 r3 e@pass i:drawn                    -    0.0     0.0     0.0     0.0        -       -       -       -       -    0.0     0.0     0.0     0.0        -       -       -       -
+  T2 r3 bench@pass i:drawn                -    0.0     0.0     0.0     0.0        -       -       -       -       -    0.0     0.0     0.0     0.0        -       -       -       -
+  T2 r3 e@pass i:state                    -    0.0     0.0     0.0     0.0        -       -       -       -       -    0.0     0.0     0.0     0.0        -       -       -       -
+  T2 r3 bench@pass i:state                -    0.0     0.0     0.0     0.0        -       -       -       -       -    0.0     0.0     0.0     0.0        -       -       -       -
+  * = 'no' (f66r not (a), power >= 0.8); classes: ? 568
+  'no' = no for a nearly complete cipher (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3-0.8) the power is not measured: below resolution there
+  by shape x piece (drawn per plant): beak after 0.00 of 337, beak before 0.00 of 322, beak whole 0.00 of 306, ruler after 0.00 of 801, ruler before 0.00 of 818, ruler whole 0.00 of 777, thread after 0.00 of 771, thread before 0.00 of 762, thread whole 0.00 of 786
+  read back of the power plants: median 0.47; seconds a plant median 5
+
+SIEVE 2b (a listing, never a cut): 8520 of 8520 writers (batch x direction, key line place next, origin 0)
+  hands 2 / 3: sigma_e 0.143 / 0.164, sigma_i 0.155 / 0.149; band 0.5-2 x both hands; edge >= 0.15 bit (I214)
+  in the band for e: 603; for i: 805; for e AND i: 65; edge >= 0.15: 1565; all three: 12
+  geometry out mechanism                 n     e     i   e+i  edge   all sigma_e med sigma_i med edge med
+  T2 r3 arrow@letter i:drawn           216     0     0     0     0     0       0.003       0.000    0.009
+  T2 r3 arrow@letter i:state           216     0    28     0     0     0       0.003       0.026    0.013
+  T2 r3 arrow@ring4 i:drawn            216     4     0     0     0     0       0.003       0.000    0.010
+  T2 r3 arrow@ring4 i:state            216     4    24     2     0     0       0.003       0.032    0.013
+  T2 r3 bench@letter i:drawn           216    20     0     0     0     0       0.015       0.000    0.010
+  T2 r3 bench@letter i:state           216    20    40     4     0     0       0.014       0.037    0.014
+  T2 r3 bench@pass i:drawn              96     2     0     0     0     0       0.000       0.000    0.012
+  T2 r3 bench@pass i:state              96     2    28     2     0     0       0.000       0.015    0.014
+  T2 r3 bench@ring4 i:drawn            216    26     0     0     0     0       0.012       0.000    0.010
+  T2 r3 bench@ring4 i:state            216    26    42     4     0     0       0.013       0.033    0.014
+  T2 r3 e@letter i:drawn               216    20     0     0     0     0       0.009       0.000    0.010
+  T2 r3 e@letter i:state               216    18    44     2     0     0       0.009       0.035    0.014
+  T2 r3 e@pass i:drawn                  96     4     0     0     0     0       0.000       0.000    0.012
+  T2 r3 e@pass i:state                  96     2    28     2     0     0       0.000       0.012    0.014
+  T2 r3 e@ring4 i:drawn                216    20     0     0     0     0       0.009       0.000    0.010
+  T2 r3 e@ring4 i:state                216    20    46     4     0     0       0.008       0.036    0.014
+  T2 r3                                216    20     0     0     0     0       0.007       0.000    0.009
+  T2 r3 none@none i:state              216    20    44     4     0     0       0.007       0.031    0.013
+  T34 r3 arrow@letter i:drawn          324    14     0     0   103     0       0.006       0.000    0.012
+  T34 r3 arrow@letter i:state          324    14    68    12   106    11       0.006       0.018    0.019
+  T34 r3 arrow@ring4 i:drawn           324    13     0     0   102     0       0.005       0.000    0.013
+  T34 r3 arrow@ring4 i:state           324    13    51     3   105     1       0.005       0.018    0.021
+  T34 r3 bench@letter i:drawn          324    30     0     0    99     0       0.015       0.000    0.013
+  T34 r3 bench@letter i:state          324    30    62     4   103     0       0.015       0.024    0.019
+  T34 r3 bench@pass i:drawn            144     2     0     0    31     0       0.000       0.000    0.016
+  T34 r3 bench@pass i:state            144     2    20     2    31     0       0.000       0.000    0.019
+  T34 r3 bench@ring4 i:drawn           324    38     0     0   102     0       0.011       0.000    0.013
+  T34 r3 bench@ring4 i:state           324    35    62     4   105     0       0.011       0.019    0.019
+  T34 r3 e@letter i:drawn              324    30     0     0    99     0       0.011       0.000    0.013
+  T34 r3 e@letter i:state              324    29    66     4   103     0       0.010       0.023    0.019
+  T34 r3 e@pass i:drawn                144     4     0     0    31     0       0.000       0.000    0.015
+  T34 r3 e@pass i:state                144     4    20     4    31     0       0.000       0.000    0.018
+  T34 r3 e@ring4 i:drawn               324    29     0     0   102     0       0.008       0.000    0.013
+  T34 r3 e@ring4 i:state               324    29    64     4   105     0       0.008       0.026    0.019
+  T34 r3                               324    30     0     0   102     0       0.008       0.000    0.013
+  T34 r3 none@none i:state             324    29    68     4   105     0       0.008       0.026    0.019
+
+============================== VERDICT 2aq: the q writers of 2a, 1782 batches, 307152 machines ==============================
+2aq timm (anchor): G wheel 1105.033, null G max wheel 1558.521, G 1105.033, G raw 1105.033, excess -453.488, above floor -503.488, candidate 0, rank 7, best letter thread before step none T234 r1beak 195 out r1 | line order lone next ccw origin 1, read 0.694, margin share -0.410
+2aq timm2 (anchor): G wheel 1388.331, null G max wheel 1252.107, G 1388.331, G raw 1388.331, excess 136.223, above floor 86.223, candidate 1, rank 1, best letter thread before step wordlast (agent) T234 r1beak 195 out r1 | line order lone next cw origin 1, read 0.769, margin share 0.098
+2aq timm3 (anchor): G wheel 314.801, null G max wheel 623.740, G 314.801, G raw 314.801, excess -308.939, above floor -358.939, candidate 0, rank 10, best letter thread after step letter (agent) T34 out alt31 | line ring4 lone reset ccw origin 1, read 0.431, margin share -0.981
+2aq timm4 (anchor): G wheel 322.070, null G max wheel 523.223, G 322.070, G raw 322.070, excess -201.154, above floor -251.154, candidate 0, rank 10, best letter ruler whole step none T234 r1beak 195 out r1 | line order lone next ccw origin 5, read 0.486, margin share -0.625
+2aq timm5 (anchor): G wheel 259.198, null G max wheel 484.167, G 259.198, G raw 259.198, excess -224.969, above floor -274.969, candidate 0, rank 10, best letter thread after step quarter T34 out alt31 | line order lone reset cw origin 10, read 0.435, margin share -0.868
+2aq timm held out against the other four seeds' floor: G 568.899, excess -989.622, above floor -1039.622
+2aq timm2 held out against the other four seeds' floor: G 755.840, excess -496.267, above floor -546.267
+2aq timm3 held out against the other four seeds' floor: G 266.220, excess -357.520, above floor -407.520
+2aq timm4 held out against the other four seeds' floor: G 156.943, excess -366.280, above floor -416.280
+2aq timm5 held out against the other four seeds' floor: G 267.768, excess -216.399, above floor -266.399
+2aq floor per machine (Timm under the anchor) = its largest excess over the five seeds: median +12.2, 90 % +181.7, max +1388.3 bits; Timm feeds most:
+     +1388.3  letter thread before step wordlast (agent) T234 r1beak 195 out r1 | line order lone next cw origin 1
+     +1388.2  letter thread before step wordlast (agent) T234 r1beak 195 out r1 | line order lone next ccw origin 8
+     +1382.5  letter thread before step wordlast (agent) T234 r1beak 195 out r1 | line order lone next cw origin 0
+     +1379.2  letter thread before step letter (agent) T234 r1beak 195 out r1 | line order lone next cw origin 3
+     +1378.1  letter thread before step wordlast (agent) T234 r1beak 195 out r1 | line order lone next ccw origin 13
+
+2aq plantA1 (true machine: letter thread after step none T234 r1beak 195 out r1 | line place lone next cw origin 7): G wheel 4069.140, null G max wheel 2072.010, G 4069.140, G raw 4142.894, excess 1997.130, above floor 1947.130, candidate 1, rank 1, best letter thread after step none T234 r1beak 195 out r1 | line place lone reset cw origin 7, read 0.992, margin share 0.491, same but unit 1, true rank 2, true gap 18.379, read back 0.419, same but unit, ruler as thread 1
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+    4069.1    73.8  0.99    4848.6  letter thread after step none T234 r1beak 195 out r1 | line place lone reset cw origin 7
+    4050.8    92.1  0.99    4848.6  letter thread after step none T234 r1beak 195 out r1 | line place lone next cw origin 7  <- true
+    4040.8    79.9  0.99    4797.0  letter thread after step cipherclass (agent) T234 r1beak 195 out r1 | line place lone next cw origin 6
+    4030.2    90.5  0.99    4797.0  letter thread after step cipherclass (agent) T234 r1beak 195 out r1 | line place lone reset cw origin 6
+    4029.4    83.9  0.99    4815.7  letter thread after step cipherclass (agent) T234 r1beak 195 out r1 | line place lone next ccw origin 2
+    4028.3    70.6  0.99    4756.1  letter thread after step cipherclass (agent) T234 r1beak 195 out r1 | line place lone next ccw origin 14
+    4026.1    72.8  0.99    4756.1  letter thread after step cipherclass (agent) T234 r1beak 195 out r1 | line place lone reset ccw origin 14
+    4023.1   110.5  0.99    4825.0  letter thread after step cipherclass (agent) T234 r1beak 195 out r1 | line place lone next cw origin 7
+    4022.4    91.0  0.99    4815.7  letter thread after step cipherclass (agent) T234 r1beak 195 out r1 | line place lone reset ccw origin 2
+    4017.3   116.3  0.99    4825.0  letter thread after step cipherclass (agent) T234 r1beak 195 out r1 | line place lone reset cw origin 7
+
+2aq plantA2 (true machine: letter ruler before step one T4 out alt31 | block ring4 lone reset ccw): G wheel 2967.298, null G max wheel 1174.719, G 2967.298, G raw 2911.883, excess 1792.580, above floor 1742.580, candidate 1, rank 1, best letter thread before step one T4 out alt31 | block ring4 lone reset ccw, read 0.992, margin share 0.604, same but unit 0, true rank 227, true gap 1666.950, read back 0.348, same but unit, ruler as thread 1
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+    2967.3   -55.4  0.99    4262.3  letter thread before step one T4 out alt31 | block ring4 lone reset ccw
+    2885.4   -58.7  0.98    4180.7  letter thread before step one T4 out alt31 | block ring4 lone next ccw
+    2842.0   -54.5  0.99    4140.7  letter thread before step one T4 out alt31 | block ring4 lone reset cw
+    2765.7   -63.2  0.98    4060.8  letter thread before step one T4 out alt31 | block ring4 lone next cw
+    2242.6   -43.4  0.95    3630.1  letter thread before step one T4 out alt31 | block order lone reset ccw
+    2223.6   -67.2  0.92    3382.5  letter thread before step one T4 out alt31 | line ring4 lone reset cw origin 7
+    2222.5   -74.1  0.92    3367.5  letter thread before step one T4 out alt31 | line ring4 lone reset ccw origin 15
+    2207.7   -39.7  0.92    3394.9  letter thread before step one T4 out alt31 | line ring4 lone reset cw origin 3
+    2205.8   -64.2  0.94    3574.7  letter thread before step one T4 out alt31 | block order lone next ccw
+    2203.3  -118.4  0.91    3346.7  letter thread before step one T4 out alt31 | line ring4 lone reset ccw origin 0
+    1300.3   -10.8  1.00    4546.6  letter ruler before step one T4 out alt31 | block ring4 lone reset ccw  <- true
+
+2aq plantA3 (true machine: verbose thread whole step letter (agent) T3 out alt13 | line order lone next cw origin 12): G wheel 2189.734, null G max wheel 1047.334, G 2189.734, G raw 2174.006, excess 1142.399, above floor 1092.399, candidate 1, rank 1, best verbose thread whole step letter (agent) T3 out alt13 | line order lone next cw origin 12, read 0.957, margin share 0.522, same but unit 1, true rank 1, true gap 0.000, read back 0.467, same but unit, ruler as thread 1
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+    2189.7   -15.7  0.96    2724.4  verbose thread whole step letter (agent) T3 out alt13 | line order lone next cw origin 12  <- true
+    2133.6   -15.7  0.95    2658.4  verbose thread whole step letter (agent) T3 out alt13 | line order lone reset cw origin 12
+    1994.4   -17.8  0.96    2527.6  verbose thread whole step letter (agent) T3 out alt13 | line order lone next cw origin 11
+    1985.5    41.4  0.98    2789.9  verbose thread before step letter (agent) T3 out alt13 | line order lone next cw origin 12
+    1984.2   -15.3  0.90    2367.7  verbose thread whole step letter (agent) T3 out alt13 | line place lone next cw origin 12
+    1981.5   -21.8  0.95    2507.9  verbose thread whole step letter (agent) T3 out alt13 | line order lone next cw origin 13
+    1948.8   -17.8  0.95    2473.5  verbose thread whole step letter (agent) T3 out alt13 | line order lone reset cw origin 11
+    1946.3   -21.8  0.94    2463.6  verbose thread whole step letter (agent) T3 out alt13 | line order lone reset cw origin 13
+    1940.5    38.5  0.98    2734.0  verbose thread before step letter (agent) T3 out alt13 | line order lone reset cw origin 12
+    1939.6   -15.3  0.89    2319.5  verbose thread whole step letter (agent) T3 out alt13 | line place lone reset cw origin 12
+
+2aq f66r: G signs 306.741, null G max signs 298.138, G wheel 336.164, null G max wheel 1043.169, G lines 215.860, null G max lines 288.054, G 336.164, G raw 609.628, excess -707.005, above floor -757.005, candidate 0, rank 21, best letter beak after step cipherclass (agent) T34 out alt31 | line order lone next cw origin 2, read 0.706, margin share -2.103
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     signs    wheel    lines   floor  read   log2 LR  machine
+      79.7    336.2    123.3   -59.9  0.71      75.0  letter beak after step cipherclass (agent) T34 out alt31 | line order lone next cw origin 2
+      93.1    302.1    138.0     3.8  0.72     133.1  letter beak after step cipherclass (agent) T34 out alt31 | line order lone next cw origin 15
+      76.7    286.6    116.4   -26.0  0.72      83.2  letter beak after step cipherclass (agent) T34 out alt31 | line order lone next ccw origin 9
+      82.5    282.2    119.9   -31.8  0.70      69.6  letter beak after step cipherclass (agent) T34 out alt31 | line order lone next ccw origin 10
+      73.1    274.7    107.5    -6.7  0.69      77.0  letter beak after step cipherclass (agent) T34 out alt31 | line order lone next cw origin 6
+      82.7    272.5    119.7   -12.8  0.70      75.9  letter beak after step cipherclass (agent) T34 out alt31 | line order lone next ccw origin 14
+      80.1    268.5    123.1    14.0  0.69      83.3  letter beak after step cipherclass (agent) T34 out alt31 | line order lone next ccw origin 15
+      69.0    267.5    104.3   -19.2  0.73      75.5  letter beak after step cipherclass (agent) T34 out alt31 | line order lone next cw origin 1
+      73.7    265.7    115.9    34.3  0.72     111.9  letter beak after step cipherclass (agent) T34 out alt31 | line order lone next ccw origin 1
+      15.1    253.8     26.2   -49.1  0.68     -29.8  letter beak after step none T34 out alt31 | line order lone next cw origin 2
+  languages (gain of the best language over Latin, best of 10 machines): real polish +37.8 bits on letter ruler before step letter (agent) T4 out alt31 | line order lone reset cw origin 15
+    signs: real above 17 of 20 draws; their largest gain +40.4
+    wheel: real above 15 of 20 draws; their largest gain +84.3
+    lines: real above 16 of 20 draws; their largest gain +42.0
+2aq power beside (phase A, read without the anchor; no word): the 2299 of 5400 power plants of 2a whose machine writes q
+
+POWER 2a: 2299 power plants over 302 of 540 classes; threshold = T + 50 = 2122.0 bits (power = share of a class's plants whose machine's excess less its Timm floor clears it)
+  geometry out mechanism             l:none   l:one l:quart l:runni l:lette l:lengt l:wordl l:ciphe l:ciphe  v:none   v:one v:quart v:runni v:lette v:lengt v:wordl v:ciphe v:ciphe
+  T34 r3                                  -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -
+  T34 r1                               0.7     0.9     0.1     0.4     0.1     0.7     0.2     1.0     0.8     0.2     0.5     0.5     0.7     0.1     0.3     0.2     0.6     0.7 
+  T34 alt13                            0.6     0.8     0.6     0.7     0.1     0.7     0.6     0.7     0.5     0.7     0.5     0.5     1.0     0.2     0.6     0.3     0.5     0.4 
+  T34 alt31                            0.9     0.6     0.5     0.7     0.5     0.7     0.5     0.8     0.5     0.7     0.7     0.7     0.7     0.2     0.8     0.0     0.5     0.5 
+  T2 r3                                   -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -
+  T2 r1                                   -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -
+  T2 alt13                                -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -
+  T2 alt31                                -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -
+  T3 r3                                   -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -
+  T3 r1                                0.6     0.6     0.1     0.5     0.2     0.8     0.3     0.1     0.4     0.7     0.6     0.8     0.8     0.1     0.6     0.1     0.6     0.8 
+  T3 alt13                             0.4     0.3     0.5     0.6     0.3     0.5     0.5     0.8     0.6     0.7     0.7     0.3     0.6     0.1     0.3     0.1     0.2     0.4 
+  T3 alt31                             0.8     0.5     0.4     0.5     0.3     0.7     0.6     0.6     0.6     0.2     0.5     0.7     0.4     0.2     0.2     0.0     0.6     0.6 
+  T4 r3                                   -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -
+  T4 alt13                             0.6     0.4     0.8     0.3     0.2     0.7     0.5     0.7     0.5     0.6     0.7     0.8     0.7     0.1     0.7     0.1     0.8     0.9 
+  T4 alt31                             0.4     0.3     0.6     0.5     0.2     0.3     0.5     0.8     0.6     0.6     0.4     0.6     0.7     0.2     0.6     0.1     0.4     0.7 
+  T23 r3                                  -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -
+  T23 alt13                               -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -
+  T23 alt31                               -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -
+  T234 r3                                 -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -
+  T234/332 r3                             -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -
+  T234/195 r3                             -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -       -
+  T234 r1                              1.0     1.0     0.5     1.0     0.8     1.0        -       -    1.0     1.0     0.3     1.0     0.3     0.0     0.5     0.0     0.0     0.5 
+  T234/332 r1                          1.0     1.0     1.0     1.0     0.5     1.0     1.0     1.0     1.0     0.5     0.7     0.5     0.4     0.0     0.3     0.0     0.6     0.5 
+  T234/195 r1                          0.7     0.7     0.6     0.9     0.6     0.6     0.7     1.0     0.9     0.2     0.4     0.3     0.7     0.1     0.5     0.2     0.5     0.4 
+  T234 alt13                           1.0     1.0        -    1.0     0.3     1.0     0.5     1.0     1.0     0.0     0.7     0.3     0.0     0.0     0.8     0.0     1.0     1.0 
+  T234/332 alt13                       1.0     1.0     1.0     1.0     0.2     1.0     1.0     1.0     1.0     0.7     1.0     0.7     0.2     0.0     0.8     0.0     0.5     1.0 
+  T234/195 alt13                       0.9     0.9     0.9     0.4     0.4     0.8     0.8     0.7     0.8     0.7     0.3     0.2     0.6     0.2     0.2     0.1     0.5     0.1 
+  T234 alt31                           1.0     1.0     1.0     1.0     0.7     1.0     1.0     1.0     1.0     1.0        -    1.0     0.5     0.0     0.0     0.0     0.3     1.0 
+  T234/332 alt31                       1.0     1.0     1.0     1.0     0.2     1.0     1.0     1.0     1.0     0.5     1.0     0.0     1.0     0.0     1.0     0.0     0.8     0.8 
+  T234/195 alt31                       0.9     0.8     0.8     0.6     0.6     0.8     0.6     0.8     0.8     0.4     0.6     0.1     0.3     0.1     0.2     0.1     0.3     0.3 
+  * = 'no' (f66r not (a), power >= 0.8); classes: ? 302
+  'no' = no for a nearly complete cipher (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3-0.8) the power is not measured: below resolution there
+  by shape x piece (drawn per plant): beak after 0.52 of 180, beak before 0.51 of 247, beak whole 0.85 of 238, ruler after 0.00 of 273, ruler before 0.01 of 279, ruler whole 0.42 of 255, thread after 0.80 of 264, thread before 0.74 of 298, thread whole 0.97 of 265
+  read back of the power plants: median 0.52; seconds a plant median 7
+
+2aq power under the anchor (phase A2): 3060 power plants of 2aq, each read as f66r is, less its machine's floor under the anchor (Timm of 2aq); a lower bound where ruler plants are drawn
+
+POWER 2aq: 3060 power plants over 306 of 306 classes; threshold = T + 50 = 2122.0 bits (power = share of a class's plants whose machine's excess less its Timm floor clears it)
+  geometry out mechanism             l:none   l:one l:quart l:runni l:lette l:lengt l:wordl l:ciphe l:ciphe  v:none   v:one v:quart v:runni v:lette v:lengt v:wordl v:ciphe v:ciphe
+  T34 r1                               0.6     0.9*    0.3     0.6     0.2     0.9*    0.8*    0.7     0.7     0.5     0.4     0.1     0.7     0.0     0.8*    0.1     0.6     0.4 
+  T34 alt13                            0.7     0.4     0.6     0.6     0.1     0.9*    0.7     0.8*    0.7     0.7     0.7     0.7     0.6     0.2     0.8*    0.1     0.8*    0.8*
+  T34 alt31                            0.5     0.7     0.5     0.6     0.4     0.7     0.6     0.8*    0.8*    0.8*    0.6     0.7     0.7     0.1     0.8*    0.0     0.8*    0.5 
+  T3 r1                                0.7     0.5     0.0     0.2     0.3     0.6     0.3     0.7     0.4     0.3     0.1     0.2     0.4     0.1     0.4     0.3     0.4     0.4 
+  T3 alt13                             0.6     0.4     0.4     0.3     0.0     0.7     0.6     0.4     0.6     0.3     0.0     0.4     0.3     0.2     0.3     0.2     0.2     0.4 
+  T3 alt31                             0.3     0.5     0.2     0.6     0.0     0.5     0.3     0.9*    0.5     0.3     0.0     0.3     0.4     0.3     0.1     0.3     0.3     0.2 
+  T4 alt13                             0.4     0.7     0.5     0.4     0.1     0.6     0.4     1.0*    0.4     0.8*    0.6     0.8*    0.9*    0.1     0.5     0.1     0.8*    0.9*
+  T4 alt31                             0.5     0.4     0.2     0.4     0.1     0.9*    0.4     0.5     1.0*    0.8*    0.9*    0.9*    0.7     0.1     0.6     0.2     0.8*    0.5 
+  T234/195 r1                          0.8*    0.3     0.3     0.4     0.4     0.3     0.3     0.7     0.9*    0.6     0.1     0.4     0.3     0.0     0.3     0.1     0.2     0.5 
+  T234/195 alt13                       0.9*    0.7     0.6     0.7     0.1     0.9*    0.5     0.7     0.5     0.2     0.2     0.6     0.2     0.2     0.0     0.2     0.1     0.3 
+  T234/195 alt31                       0.8*    0.7     0.5     0.5     0.4     0.8*    0.4     0.7     0.7     0.2     0.3     0.7     0.2     0.1     0.5     0.1     0.4     0.1 
+  T234 r1                              1.0*    1.0*    0.6     1.0*    0.5     1.0*    1.0*    1.0*    1.0*    0.5     0.6     0.6     0.8*    0.0     0.6     0.0     0.4     0.7 
+  T234/332 r1                          1.0*    1.0*    0.3     1.0*    0.2     1.0*    0.9*    1.0*    1.0*    0.3     0.5     0.4     0.4     0.0     0.5     0.0     0.4     0.4 
+  T234 alt13                           1.0*    1.0*    1.0*    1.0*    0.3     1.0*    1.0*    1.0*    1.0*    0.9*    0.6     0.3     0.6     0.1     0.8*    0.1     0.5     0.7 
+  T234/332 alt13                       1.0*    1.0*    0.8*    1.0*    0.7     1.0*    0.9*    1.0*    1.0*    0.7     0.4     0.4     0.5     0.0     0.5     0.1     0.5     0.6 
+  T234 alt31                           1.0*    1.0*    1.0*    1.0*    0.8*    1.0*    1.0*    1.0*    1.0*    0.6     0.9*    0.6     0.4     0.2     0.7     0.2     0.8*    0.8*
+  T234/332 alt31                       1.0*    1.0*    1.0*    1.0*    0.3     1.0*    0.9*    1.0*    1.0*    0.6     0.7     0.5     0.6     0.0     0.7     0.1     0.7     0.7 
+  * = 'no' (f66r not (a), power >= 0.8); classes: below 220, no 86
+  'no' = no for a nearly complete cipher (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3-0.8) the power is not measured: below resolution there
+  by shape x piece (drawn per plant): beak after 0.53 of 313, beak before 0.55 of 564, beak whole 0.91 of 555, ruler after 0.00 of 264, ruler before 0.01 of 267, ruler whole 0.26 of 268, thread after 0.65 of 267, thread before 0.59 of 300, thread whole 0.99 of 262
+  read back of the power plants: median 0.50; seconds a plant median 14
+  'no' holds for 86 of 306 classes (geometry output mechanism step unit, shape and piece any); every other class is below resolution
+2aq sieve: the q writers of 2a
+
+SIEVE 2a (a listing, never a cut): 3564 of 8424 writers (batch x direction, key line place next, origin 0)
+  hands 2 / 3: sigma_e 0.143 / 0.164, sigma_i 0.155 / 0.149; band 0.5-2 x both hands; edge >= 0.15 bit (I214)
+  in the band for e: 92; for i: 0; for e AND i: 0; edge >= 0.15: 1605; all three: 0
+  geometry out mechanism                 n     e     i   e+i  edge   all sigma_e med sigma_i med edge med
+  T234 alt13                            72     1     0     0    40     0       0.008       0.000    0.174
+  T234 alt31                            72     3     0     0    72     0       0.011       0.000    0.210
+  T234 r1                               72     1     0     0    67     0       0.004       0.000    0.183
+  T234/195 alt13                       324     8     0     0    74     0       0.010       0.000    0.095
+  T234/195 alt31                       324    12     0     0   142     0       0.013       0.000    0.139
+  T234/195 r1                          324     5     0     0    84     0       0.004       0.000    0.032
+  T234/332 alt13                       108     2     0     0    98     0       0.009       0.000    0.198
+  T234/332 alt31                       108     4     0     0   108     0       0.011       0.000    0.232
+  T234/332 r1                          108     4     0     0   107     0       0.003       0.000    0.217
+  T3 alt13                             216     0     0     0     0     0       0.008       0.000    0.096
+  T3 alt31                             216     2     0     0     0     0       0.008       0.000    0.056
+  T3 r1                                216     0     0     0   192     0       0.007       0.000    0.211
+  T34 alt13                            324     7     0     0    66     0       0.011       0.000    0.103
+  T34 alt31                            324    15     0     0   105     0       0.010       0.000    0.055
+  T34 r1                               324     8     0     0   202     0       0.012       0.000    0.181
+  T4 alt13                             216     8     0     0   104     0       0.012       0.000    0.146
+  T4 alt31                             216    12     0     0   144     0       0.012       0.000    0.167
+
+winner on f66r 2aq: letter beak after step cipherclass (agent) T34 out alt31 | line order lone next cw origin 2
+  (e - F) on the full plants it did not write: plantA1 +1077.4, plantA2 -96.9, plantA3 +428.8; T + 50 = 2122.0
+  2aq: not (a); a reader of structure: no
+
+reading of f66r 2aq for the eyes (sign | word = classes read; ? a slip):
+  #1 excess 336.2 bits; sigma_e 0.021 sigma_i 0.000 edge 0.167: letter beak after step cipherclass (agent) T34 out alt31 | line order lone next cw origin 2; best language breton (127.2, Latin 77.7)
+        y | pdaiin=? oteedy=en opeeedy=eun eeap=? eeefeey=u deeddy=ao ypeees=ui eeolpeed=eda okedals=ll
+        o | sair=? deeekey=ua qokeedar=r okal=ab okedy=al qokeedy=an qokal=ab okedy=al qokdeed=?
+        s | ykdeeedy=do eeady=? eetdy=? qokees=g eeeeo=? okeeody=br eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=co qotedy=ui eedy=? eeedy=? qotedal=ag eeeepeor=? ykady=? dar=o qotey=ur kalar=n
+        y | qokeeody=br qokeody=ui qokeody=al qokar=au deeeky=? qokeeody=br okedy=ui kodary=om
+        d | ykeeody=er eeoekeey=an okeody=ui eeekeody=er qokeey=an dyky=er eeeeto=? rotaiin=ag
+        o | ddeeeol=egu okaiin=? deeeodaiin=?
+        f | toeepeey=? dol=ena kaody=eu qokeody=goda qokdeey=bes qopaiin=br dair=? yko=onh das=el okyd=home
+    @169; | ddeeoldaiin=? dalky=nor deeky=? qoky=ur deeekair=? eeoty=? dar=n okeey=un deedy=? ykol=r
+        x | qoeeeky=ar deeeety=en dalal=de deeedy=en eeetar=? deeeod=e deeokaiir=? eeeekey=? dard=ne
+      air | deeor=? deeeodal=fe deeoldy=uel qokeeedy=an qofeey=ho qoty=ur eeedaiir=? eeees=i kardy=nel
+        d | qokeeey=ann qokaiir=? eeeky=n daly=dho daiin=? daldeeedy=eder eeedy=n lkarol=dar okedy=ann
+       sh | ol=t eeeeky=m daiir=? eeky=r axor=ar akar=? dee=? y=r daiin=s
+        y | peeof=cr deeolfosdaiin=brbeu qotar=au otalor=agan feeedys=hod eeedy=? dar=n odair=? ofaram=ho
+        f | daleeeeeky=cen deeeol=t dairody=hel eeekeey=n deeed=e ykedeeo=onen l=a lor=ar deeeor=er eeeal=?
+        f | dordeeedy=don okar=de deeedy=n keeeody=n eexar=? daly=eu feedar=? eeeor=? aly=eu ry=r
+        y | deeor=e deeeekeody=an dal=h deeedy=an qokor=an al=? deees=?
+        d | pdeeeody=er eefol=u deeofol=s okeody=al qokaldy=ader ytarody=ni deeedy=en deeedy=en dair=?
+        s | sair=? ol=r daiin=? daiin=? dal=de dol=s eeeody=er dairaly=fel dairal=ed dolardeeydor=egouenen
+        f | todeeeo=? qokaldy=abc oky=ar ol=s keeeeky=? qoky=ur dary=nd okees=f oly=ro
+        e | todeeey=ben keody=eu eedy=eu keody=eu deeedy=n deeekeefy=? eedy=eu deeeol=? deeol=end kedy=eu daly=eu
+    @172; | raiir=? eeeol=? kal=o deeeody=un eeeetedy=an dal=n deeol=ab qokeody=al eeody=al keeeody=?
+        x | sdeeedy=ho oteedy=ur ykeeody=er deeeoeety=? ol=r ld=be ldeeedy=sfer eeokeey=an eeekey=? eeey=?
+        t | ydeeeeod=rfe qoteeod=? qotol=t qoky=ar eeeekedy=? deeey=co deeeol=u eeeky=? eeeo=? dor=en
+    @195; | ydaiin=eg deeedy=en oteeedy=ar oteoeeey=? toleeedy=so ldeeeody=sfer qoky=ar daiin=eg otam=ar
+        l | teeeo=? deeeor=? oteody=er lpeeees=? ol=r ar=n alkey=? otey=ar ltdeeoly=deso deeeeety=en rol=t
+        r | daiin=es deeeol=u qoeetedy=r qokedy=aneu leeey=n qokaly=her deeeety=n qotal=he oteedy=s
+        t | qokey=ar ar=n olkeol=t qokal=ab eeeoky=? ykeedy=do eeody=ui deeeody=ch qoky=ar ldy=al
+        o | dor=an aiin=? deeeeol=u ldeeedy=rfer leeedy=ar eeeedy=er deeekol=u dalol=des lodaiin=?
+        x | deeeol=u oteey=r ldaiin=s okaleeedy=hen peeedy=n kody=her qoteeedy=o eepedy=n
+        f | daiin=t deeey=m qoteoly=tr raiin=? deeeedy=? deeeety=? lkeol=t qokol=r dkar=da
+        d | leeey=ro lkeedy=an eeety=? deeekaly=en deeeekar=eu
+  #2 excess 302.1 bits; sigma_e 0.021 sigma_i 0.000 edge 0.167: letter beak after step cipherclass (agent) T34 out alt31 | line order lone next cw origin 15; best language maltese (140.0, Latin 133.6)
+        y | pdaiin=? oteedy=iet opeeedy=iet eeap=? eeefeey=? deeddy=fu ypeees=er eeolpeed=ife okedals=or
+        o | sair=? deeekey=de qokeedar=a okal=ff okedy=er qokeedy=et qokal=ff okedy=er qokdeed=?
+        s | ykdeeedy=gu eeady=? eetdy=? qokees=l eeeeo=? okeeody=ga eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=ga qotedy=ga eedy=ga eeedy=? qotedal=en eeeepeor=? ykady=? dar=s qotey=et kalar=t
+        y | qokeeody=fa qokeody=en qokeody=en qokar=de deeeky=? qokeeody=fa okedy=er kodary=ua
+        d | ykeeody=is eeoekeey=et okeody=is eeekeody=is qokeey=et dyky=is eeeeto=? rotaiin=em
+        o | ddeeeol=ilc okaiin=? deeeodaiin=?
+        f | toeepeey=? dol=nn kaody=ie qokeody=ntie qokdeey=nta qopaiin=na dair=? yko=aun das=is okyd=ntal
+    @169; | ddeeoldaiin=? dalky=tua deeky=? qoky=fa deeekair=? eeoty=? dar=s okeey=et deedy=? ykol=a
+        x | qoeeeky=na deeeety=la dalal=li deeedy=la eeetar=? deeeod=i deeokaiir=? eeeekey=? dard=si
+      air | deeor=nt deeeodal=il deeoldy=dir qokeeedy=et qofeey=et qoty=na eeedaiir=? eeees=o kardy=sir
+        d | qokeeey=ett qokaiir=? eeeky=t daly=iis daiin=? daldeeedy=ilia eeedy=s lkarol=aca okedy=nta
+       sh | ol=c eeeeky=t daiir=? eeky=a axor=na akar=? dee=? y=s daiin=c
+        y | peeof=ha deeolfosdaiin=gafis qotar=ed otalor=endi feeedys=nal eeedy=? dar=s odair=? ofaram=ra
+        f | daleeeeeky=lis deeeol=c dairody=ilia eeekeey=t deeed=i ykedeeo=stil l=e lor=ga deeeor=la eeeal=?
+        f | dordeeedy=gat okar=fi deeedy=s keeeody=s eexar=? daly=ie feedar=? eeeor=? aly=lf ry=a
+        y | deeor=daf deeeekeody=et dal=a deeedy=du qokor=fi al=? deees=?
+        d | pdeeeody=is eefol=c deeofol=iloma okeody=er qokaldy=niis ytarody=so deeedy=ma deeedy=la dair=?
+        s | sair=? ol=a daiin=? daiin=? dal=li dol=nn eeeody=is dairaly=ior dairal=il dolardeeydor=ilfegant
+        f | todeeeo=? qokaldy=ffh oky=er ol=a keeeeky=? qoky=fa dary=ta okees=l oly=ca
+        e | todeeey=nis keody=ie eedy=ie keody=ie deeedy=t deeekeefy=? eedy=lf deeeol=nn deeol=nn kedy=ie daly=ie
+    @172; | raiir=? eeeol=? kal=l deeeody=et eeeetedy=? dal=a deeol=ff qokeody=en eeody=er keeeody=?
+        x | sdeeedy=niis oteedy=na ykeeody=is deeeoeety=? ol=a ld=fi ldeeedy=alis eeokeey=et eeekey=? eeey=?
+        t | ydeeeeod=ali qoteeod=? qotol=a qoky=da eeeekedy=? deeey=ga deeeol=c eeeky=? eeeo=? dor=is
+    @195; | ydaiin=im deeedy=ia oteeedy=da oteoeeey=? toleeedy=at ldeeeody=alis qoky=er daiin=im otam=fa
+        l | teeeo=? deeeor=nt oteody=is lpeeees=? ol=a ar=t alkey=? otey=na ltdeeoly=alca deeeeety=s rol=a
+        r | daiin=c deeeol=d qoeetedy=a qokedy=ntid leeey=t qokaly=ega deeeety=s qotal=en oteedy=a
+        t | qokey=da ar=t olkeol=c qokal=eg eeeoky=? ykeedy=hu eeody=ga deeeody=ga qoky=da ldy=ar
+        o | dor=et aiin=? deeeeol=c ldeeedy=alis leeedy=at eeeedy=is deeekol=c dalol=ina lodaiin=?
+        x | deeeol=c oteey=a ldaiin=b okaleeedy=nis peeedy=s kody=ema qoteeedy=a eepedy=t
+        f | daiin=c deeey=t qoteoly=ca raiin=? deeeedy=? deeeety=? lkeol=c qokol=a dkar=ge
+        d | leeey=ga lkeedy=at eeety=? deeekaly=la deeeekar=?
+  #3 excess 286.6 bits; sigma_e 0.031 sigma_i 0.000 edge 0.087: letter beak after step cipherclass (agent) T34 out alt31 | line order lone next ccw origin 9; best language tibetan (110.1, Latin 80.1)
+        y | pdaiin=? oteedy=cho opeeedy=cho eeap=? eeefeey=g deeddy=io ypeees=rg eeolpeed=? okedals=tu
+        o | sair=? deeekey=gi qokeedar=n okal=gg okedy=iu qokeedy=gr qokal=gg okedy=iu qokdeed=?
+        s | ykdeeedy=fo eeady=? eetdy=? qokees=a eeeeo=? okeeody=gs eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=fo qotedy=gt eedy=? eeedy=? qotedal=fa eeeepeor=? ykady=? dar=s qotey=ho kalar=s
+        y | qokeeody=gs qokeody=ha qokeody=ga qokar=hi deeeky=? qokeeody=gs okedy=hu kodary=on
+        d | ykeeody=du eeoekeey=ho okeody=du eeekeody=du qokeey=ho dyky=du eeeeto=? rotaiin=gb
+        o | ddeeeol=dci okaiin=? deeeodaiin=?
+        f | toeepeey=s dol=ab kaody=di qokeody=ardi qokdeey=arn qopaiin=gn dair=? yko=sra das=bs okyd=arod
+    @169; | ddeeoldaiin=? dalky=ron deeky=? qoky=is deeekair=? eeoty=? dar=s okeey=ho deedy=? ykol=n
+        x | qoeeeky=gn deeeety=fo dalal=da deeedy=co eeetar=? deeeod=c deeokaiir=? eeeekey=? dard=rb
+      air | deeor=as deeeodal=da deeoldy=lbt qokeeedy=ho qofeey=an qoty=gs eeedaiir=? eeees=u kardy=rbt
+        d | qokeeey=hos qokaiir=? eeeky=s daly=fas daiin=? daldeeedy=eden eeedy=s lkarol=hin okedy=gon
+       sh | ol=gb eeeeky=s daiir=? eeky=o axor=gn akar=? dee=? y=n daiin=l
+        y | peeof=gn deeolfosdaiin=gngci qotar=hi otalor=iags feeedys=arb eeedy=? dar=s odair=? ofaram=an
+        f | daleeeeeky=fas deeeol=i dairody=abs eeekeey=s deeed=c ykedeeo=? l=e lor=an deeeor=an eeeal=?
+        f | dordeeedy=fas okar=gc deeedy=s keeeody=s eexar=? daly=ci feedar=? eeeor=? aly=ci ry=n
+        y | deeor=gng deeeekeody=ii dal=a deeedy=gr qokor=gs al=? deees=?
+        d | pdeeeody=du eefol=l deeofol=dbach okeody=es qokaldy=hedu ytarody=rt deeedy=en deeedy=fo dair=?
+        s | sair=? ol=n daiin=? daiin=? dal=fa dol=ab eeeody=co dairaly=det dairal=ed dolardeeydor=echienas
+        f | todeeeo=? qokaldy=igf oky=ho ol=n keeeeky=? qoky=is dary=ss okees=a oly=ms
+        e | todeeey=gbs keody=dg eedy=ci keody=eg deeedy=s deeekeefy=? eedy=ci deeeol=ab deeol=ab kedy=ci daly=ci
+    @172; | raiir=? eeeol=? kal=n deeeody=gr eeeetedy=? dal=n deeol=gg qokeody=ha eeody=gt keeeody=?
+        x | sdeeedy=acdu oteedy=gn ykeeody=du deeeoeety=? ol=n ld=gb ldeeedy=edco eeokeey=ho eeekey=? eeey=?
+        t | ydeeeeod=scd qoteeod=? qotol=n qoky=gs eeeekedy=? deeey=fo deeeol=m eeeky=? eeeo=? dor=gs
+    @195; | ydaiin=cb deeedy=co oteeedy=gn oteoeeey=? toleeedy=lo ldeeeody=gcdu qoky=gs daiin=cb otam=ii
+        l | teeeo=? deeeor=as oteody=es lpeeees=? ol=n ar=r alkey=t otey=an ltdeeoly=gcin deeeeety=? rol=n
+        r | daiin=m deeeol=i qoeetedy=n qokedy=grci leeey=s qokaly=hes deeeety=s qotal=ha oteedy=n
+        t | qokey=gn ar=s olkeol=l qokal=ig eeeoky=? ykeedy=er eeody=iu deeeody=fa qoky=gs ldy=hu
+        o | dor=es aiin=? deeeeol=i ldeeedy=ecdu leeedy=gn eeeedy=? deeekol=i dalol=dan lodaiin=?
+        x | deeeol=i oteey=n ldaiin=gn okaleeedy=ggs peeedy=s kody=abs qoteeedy=n eepedy=s
+        f | daiin=l deeey=s qoteoly=ms raiin=? deeeedy=? deeeety=? lkeol=m qokol=n dkar=fh
+        d | leeey=on lkeedy=gr eeety=? deeekaly=en deeeekar=?
+  #4 excess 282.2 bits; sigma_e 0.031 sigma_i 0.000 edge 0.087: letter beak after step cipherclass (agent) T34 out alt31 | line order lone next ccw origin 10; best language cornish (109.1, Latin 71.2)
+        y | pdaiin=? oteedy=cr opeeedy=eis eeap=? eeefeey=h deeddy=ir ypeees=iu eeolpeed=efi okedals=au
+        o | sair=? deeekey=ll qokeedar=s okal=ih okedy=is qokeedy=is qokal=ih okedy=is qokdeed=?
+        s | ykdeeedy=fr eeady=? eetdy=? qokees=c eeeeo=? okeeody=ha eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=go qotedy=la eedy=ga eeedy=? qotedal=gh eeeepeor=? ykady=? dar=s qotey=is kalar=t
+        y | qokeeody=ha qokeody=la qokeody=ha qokar=ll deeeky=? qokeeody=ha okedy=la kodary=ra
+        d | ykeeody=eu eeoekeey=is okeody=ha eeekeody=eu qokeey=is dyky=eu eeeeto=? rotaiin=?
+        o | ddeeeol=gen okaiin=? deeeodaiin=?
+        f | toeepeey=s dol=eth kaody=el qokeody=crel qokdeey=hen qopaiin=ho dair=? yko=osc das=eu okyd=crte
+    @169; | ddeeoldaiin=? dalky=sro deeky=? qoky=ha deeekair=? eeoty=? dar=s okeey=is deedy=? ykol=o
+        x | qoeeeky=is deeeety=cr dalal=ef deeedy=es eeetar=? deeeod=e deeokaiir=? eeeekey=? dard=se
+      air | deeor=bt deeeodal=ef deeoldy=leu qokeeedy=is qofeey=is qoty=cr eeedaiir=? eeees=a kardy=seu
+        d | qokeeey=ist qokaiir=? eeeky=s daly=ceu daiin=? daldeeedy=gago eeedy=t lkarol=hin okedy=ist
+       sh | ol=n eeeeky=s daiir=? eeky=s axor=in akar=? dee=? y=t daiin=n
+        y | peeof=go deeolfosdaiin=gofan qotar=hi otalor=ihis feeedys=are eeedy=? dar=s odair=? ofaram=an
+        f | daleeeeeky=gas deeeol=m dairody=beu eeekeey=s deeed=e ykedeeo=ures l=h lor=in deeeor=dr eeeal=?
+        f | dordeeedy=gos okar=he deeedy=s keeeody=t eexar=? daly=el feedar=? eeeor=? aly=el ry=o
+        y | deeor=ing deeeekeody=is dal=a deeedy=is qokor=is al=? deees=?
+        d | pdeeeody=eu eefol=n deeofol=l okeody=la qokaldy=hefa ytarody=sa deeedy=go deeedy=cr dair=?
+        s | sair=? ol=n daiin=? daiin=? dal=ce dol=n eeeody=dr dairaly=eeu dairal=ef dolardeeydor=oleris
+        f | todeeeo=? qokaldy=hhf oky=ha ol=n keeeeky=? qoky=ha dary=ra okees=? oly=ou
+        e | todeeey=hes keody=el eedy=el keody=el deeedy=s deeekeefy=? eedy=el deeeol=? deeol=esf kedy=el daly=el
+    @172; | raiir=? eeeol=? kal=s deeeody=is eeeetedy=is dal=o deeol=ih qokeody=ha eeody=la keeeody=?
+        x | sdeeedy=bdeu oteedy=is ykeeody=eu deeeoeety=? ol=n ld=re ldeeedy=ndeu eeokeey=is eeekey=? eeey=?
+        t | ydeeeeod=tee qoteeod=? qotol=n qoky=iu eeeekedy=? deeey=go deeeol=n eeeky=? eeeo=? dor=is
+    @195; | ydaiin=ec deeedy=es oteeedy=is oteoeeey=is toleeedy=or ldeeeody=ideu qoky=ha daiin=gc otam=in
+        l | teeeo=? deeeor=? oteody=er lpeeees=? ol=n ar=s alkey=t otey=is ltdeeoly=reno deeeeety=? rol=o
+        r | daiin=n deeeol=l qoeetedy=o qokedy=isel leeey=s qokaly=heu deeeety=s qotal=ha oteedy=n
+        t | qokey=is ar=t olkeol=m qokal=ih eeeoky=? ykeedy=fr eeody=iu deeeody=ga qoky=ha ldy=ha
+        o | dor=ge aiin=? deeeeol=n ldeeedy=ndeu leeedy=is eeeedy=eu deeekol=n dalol=den lodaiin=?
+        x | deeeol=n oteey=n ldaiin=n okaleeedy=ies peeedy=t kody=heu qoteeedy=o eepedy=s
+        f | daiin=m deeey=s qoteoly=ma raiin=? deeeedy=? deeeety=? lkeol=n qokol=o dkar=fi
+        d | leeey=ns lkeedy=is eeety=? deeekaly=es deeeekar=el
+  #5 excess 274.7 bits; sigma_e 0.021 sigma_i 0.000 edge 0.167: letter beak after step cipherclass (agent) T34 out alt31 | line order lone next cw origin 6; best language irish (127.4, Latin 81.7)
+        y | pdaiin=? oteedy=ai opeeedy=ari eeap=? eeefeey=? deeddy=ri ypeees=re eeolpeed=aso okedals=de
+        o | sair=? deeekey=so qokeedar=i okal=rs okedy=oi qokeedy=oi qokal=rs okedy=oi qokdeed=?
+        s | ykdeeedy=ui eeady=? eetdy=? qokees=c eeeeo=? okeeody=te eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=ti qotedy=te eedy=te eeedy=? qotedal=sc eeeepeor=? ykady=? dar=i qotey=si kalar=g
+        y | qokeeody=si qokeody=re qokeody=od qokar=on deeeky=? qokeeody=si okedy=re kodary=ig
+        d | ykeeody=ai eeoekeey=si okeody=re eeekeody=ai qokeey=si dyky=te eeeeto=? rotaiin=sc
+        o | ddeeeol=aco okaiin=? deeeodaiin=?
+        f | toeepeey=? dol=acu kaody=ar qokeody=char qokdeey=dai qopaiin=sm dair=? yko=lis das=ug okyd=siga
+    @169; | ddeeoldaiin=? dalky=hil deeky=? qoky=ri deeekair=? eeoty=? dar=i okeey=si deedy=? ykol=l
+        x | qoeeeky=oi deeeety=ai dalal=ta deeedy=ai eeetar=? deeeod=a deeokaiir=? eeeekey=? dard=ha
+      air | deeor=dh deeeodal=ad deeoldy=oi qokeeedy=oi qofeey=si qoty=si eeedaiir=? eeees=e kardy=gaf
+        d | qokeeey=oig qokaiir=? eeeky=g daly=asi daiin=? daldeeedy=adh eeedy=h lkarol=ton okedy=dhi
+       sh | ol=n eeeeky=g daiir=? eeky=i axor=si akar=? dee=? y=i daiin=n
+        y | peeof=? deeolfosdaiin=sluan qotar=on otalor=scra feeedys=dha eeedy=? dar=h odair=? ofaram=ei
+        f | daleeeeeky=adh deeeol=n dairody=dai eeekeey=g deeed=a ykedeeo=ghac l=u lor=ri deeeor=ai eeeal=?
+        f | dordeeedy=uig okar=ta deeedy=h keeeody=h eexar=? daly=co feedar=? eeeor=? aly=ar ry=l
+        y | deeor=a deeeekeody=? dal=h deeedy=oi qokor=ra al=? deees=?
+        d | pdeeeody=ai eefol=n deeofol=acu okeody=re qokaldy=rtai ytarody=ge deeedy=ai deeedy=ai dair=?
+        s | sair=? ol=n daiin=? daiin=? dal=ad dol=acu eeeody=ai dairaly=taf dairal=ua dolardeeydor=acuraidh
+        f | todeeeo=? qokaldy=rst oky=ri ol=n keeeeky=? qoky=ri dary=gi okees=d oly=le
+        e | todeeey=sch keody=ar eedy=ar keody=ar deeedy=g deeekeefy=? eedy=ar deeeol=? deeol=acu kedy=ar daly=an
+    @172; | raiir=? eeeol=? kal=i deeeody=oi eeeetedy=si dal=l deeol=rt qokeody=re eeody=re keeeody=?
+        x | sdeeedy=dabe oteedy=si ykeeody=ai deeeoeety=dh ol=n ld=ta ldeeedy=ibai eeokeey=si eeekey=? eeey=?
+        t | ydeeeeod=iba qoteeod=? qotol=n qoky=oi eeeekedy=? deeey=ti deeeol=n eeeky=? eeeo=? dor=th
+    @195; | ydaiin=ac deeedy=ui oteeedy=si oteoeeey=? toleeedy=ni ldeeeody=rbai qoky=si daiin=ac otam=on
+        l | teeeo=? deeeor=dh oteody=ai lpeeees=? ol=n ar=h alkey=? otey=ch ltdeeoly=scoi deeeeety=g rol=n
+        r | daiin=n deeeol=o qoeetedy=i qokedy=dhao leeey=h qokaly=cui deeeety=g qotal=ra oteedy=i
+        t | qokey=si ar=g olkeol=n qokal=os eeeoky=? ykeedy=ui eeody=te deeeody=te qoky=ri ldy=le
+        o | dor=ta aiin=? deeeeol=n ldeeedy=ibai leeedy=si eeeedy=ai deeekol=n dalol=tan lodaiin=?
+        x | deeeol=n oteey=i ldaiin=m okaleeedy=oth peeedy=h kody=dai qoteeedy=l eepedy=g
+        f | daiin=n deeey=g qoteoly=ne raiin=? deeeedy=? deeeety=? lkeol=n qokol=l dkar=ur
+        d | leeey=ui lkeedy=ui eeety=? deeekaly=ai deeeekar=?
+  #6 excess 272.5 bits; sigma_e 0.031 sigma_i 0.000 edge 0.087: letter beak after step cipherclass (agent) T34 out alt31 | line order lone next ccw origin 14; best language irish (146.0, Latin 77.8)
+        y | pdaiin=? oteedy=ina opeeedy=ina eeap=? eeefeey=n deeddy=na ypeees=ne eeolpeed=inn okedals=de
+        o | sair=? deeekey=nn qokeedar=a okal=nn okedy=na qokeedy=na qokal=nn okedy=na qokdeed=?
+        s | ykdeeedy=la eeady=? eetdy=? qokees=h eeeeo=? okeeody=na eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=ma qotedy=na eedy=ma eeedy=? qotedal=nf eeeepeor=? ykady=? dar=a qotey=na kalar=c
+        y | qokeeody=na qokeody=ne qokeody=od qokar=or deeeky=? qokeeody=na okedy=na kodary=ac
+        d | ykeeody=id eeoekeey=na okeody=ne eeekeody=id qokeey=na dyky=id eeeeto=? rotaiin=ng
+        o | ddeeeol=his okaiin=? deeeodaiin=?
+        f | toeepeey=? dol=ico kaody=ir qokeody=nair qokdeey=nac qopaiin=nt dair=? yko=dan das=id okyd=nach
+    @169; | ddeeoldaiin=? dalky=baa deeky=? qoky=na deeekair=? eeoty=? dar=a okeey=na deedy=? ykol=u
+        x | qoeeeky=ra deeeety=ma dalal=in deeedy=ga eeetar=? deeeod=h deeokaiir=? eeeekey=? dard=ai
+      air | deeor=? deeeodal=in deeoldy=sid qokeeedy=na qofeey=na qoty=na eeedaiir=? eeees=d kardy=chd
+        d | qokeeey=nac qokaiir=? eeeky=c daly=hea daiin=? daldeeedy=hilu eeedy=b lkarol=uru okedy=rac
+       sh | ol=s eeeeky=c daiir=? eeky=a axor=na akar=? dee=? y=a daiin=s
+        y | peeof=lu deeolfosdaiin=mumis qotar=on otalor=nfoi feeedys=dai eeedy=? dar=a odair=? ofaram=da
+        f | daleeeeeky=inc deeeol=r dairody=fid eeekeey=c deeed=h ykedeeo=daig l=o lor=na deeeor=ma eeeal=?
+        f | dordeeedy=nac okar=li deeedy=b keeeody=? eexar=? daly=in feedar=? eeeor=na aly=in ry=u
+        y | deeor=ran deeeekeody=rb dal=a deeedy=na qokor=ri al=? deees=?
+        d | pdeeeody=id eefol=r deeofol=ghdha okeody=ne qokaldy=oiga ytarody=ce deeedy=ma deeedy=ha dair=?
+        s | sair=? ol=s daiin=? daiin=? dal=in dol=gha eeeody=ha dairaly=ind dairal=hi dolardeeydor=ghangaib
+        f | todeeeo=? qokaldy=nnl oky=na ol=u keeeeky=? qoky=na dary=cu okees=h oly=ta
+        e | todeeey=nib keody=in eedy=in keody=in deeedy=c deeekeefy=? eedy=in deeeol=? deeol=? kedy=in daly=is
+    @172; | raiir=? eeeol=? kal=a deeeody=na eeeetedy=na dal=b deeol=nn qokeody=ne eeody=od keeeody=?
+        x | sdeeedy=fu oteedy=ra ykeeody=id deeeoeety=? ol=t ld=ai ldeeedy=ngha eeokeey=na eeekey=? eeey=?
+        t | ydeeeeod=chi qoteeod=? qotol=t qoky=ra eeeekedy=? deeey=ma deeeol=r eeeky=? eeeo=? dor=ib
+    @195; | ydaiin=ig deeedy=ha oteeedy=na oteoeeey=na toleeedy=ta ldeeeody=thid qoky=na daiin=ig otam=nt
+        l | teeeo=? deeeor=? oteody=la lpeeees=? ol=s ar=b alkey=? otey=na ltdeeoly=nira deeeeety=c rol=u
+        r | daiin=s deeeol=r qoeetedy=a qokedy=nair leeey=b qokaly=ona deeeety=c qotal=oi oteedy=a
+        t | qokey=na ar=c olkeol=t qokal=on eeeoky=? ykeedy=la eeody=ne deeeody=ma qoky=na ldy=ne
+        o | dor=oi aiin=? deeeeol=t ldeeedy=aiid leeedy=na eeeedy=id deeekol=r dalol=int lodaiin=?
+        x | deeeol=s oteey=a ldaiin=t okaleeedy=oib peeedy=c kody=oid qoteeedy=a eepedy=c
+        f | daiin=r deeey=b qoteoly=ra raiin=? deeeedy=? deeeety=? lkeol=s qokol=u dkar=mo
+        d | leeey=na lkeedy=na eeety=? deeekaly=ha deeeekar=is
+  #7 excess 268.5 bits; sigma_e 0.031 sigma_i 0.000 edge 0.087: letter beak after step cipherclass (agent) T34 out alt31 | line order lone next ccw origin 15; best language tibetan (142.3, Latin 91.9)
+        y | pdaiin=? oteedy=isc opeeedy=isc eeap=? eeefeey=? deeddy=rb ypeees=sf eeolpeed=? okedals=gf
+        o | sair=? deeekey=ss qokeedar=c okal=so okedy=sf qokeedy=ob qokal=so okedy=sf qokdeed=?
+        s | ykdeeedy=nc eeady=? eetdy=? qokees=g eeeeo=? okeeody=na eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=na qotedy=na eedy=na eeedy=? qotedal=ng eeeepeor=? ykady=? dar=c qotey=sc kalar=d
+        y | qokeeody=on qokeody=sf qokeody=sf qokar=os deeeky=? qokeeody=on okedy=sf kodary=ba
+        d | ykeeody=la eeoekeey=rb okeody=sf eeekeody=la qokeey=rb dyky=? eeeeto=? rotaiin=sh
+        o | ddeeeol=iis okaiin=? deeeodaiin=?
+        f | toeepeey=? dol=gg kaody=ms qokeody=obms qokdeey=hia qopaiin=ha dair=? yko=ach das=ie okyd=gbal
+    @169; | ddeeoldaiin=? dalky=cba deeky=? qoky=sf deeekair=? eeoty=? dar=b okeey=sc deedy=? ykol=a
+        x | qoeeeky=ra deeeety=na dalal=ng deeedy=ia eeetar=? deeeod=i deeokaiir=? eeeekey=? dard=ci
+      air | deeor=gc deeeodal=ii deeoldy=she qokeeedy=sc qofeey=ha qoty=ra eeedaiir=? eeees=f kardy=che
+        d | qokeeey=scd qokaiir=? eeeky=d daly=hod daiin=? daldeeedy=ngia eeedy=c lkarol=ara okedy=rba
+       sh | ol=u eeeeky=c daiir=? eeky=a axor=ha akar=? dee=? y=a daiin=u
+        y | peeof=na deeolfosdaiin=nanis qotar=ss otalor=shod feeedys=eci eeedy=? dar=d odair=? ofaram=fa
+        f | daleeeeeky=ngc deeeol=u dairody=gie eeekeey=d deeed=i ykedeeo=ecii l=n lor=na deeeor=na eeeal=?
+        f | dordeeedy=nac okar=om deeedy=d keeeody=d eexar=? daly=is feedar=? eeeor=? aly=is ry=a
+        y | deeor=ran deeeekeody=sc dal=a deeedy=rb qokor=sc al=? deees=?
+        d | pdeeeody=ia eefol=s deeofol=higia okeody=sf qokaldy=hona ytarody=de deeedy=na deeedy=na dair=?
+        s | sair=? ol=a daiin=? daiin=? dal=ng dol=gg eeeody=ia dairaly=nge dairal=ng dolardeeydor=iiashagc
+        f | todeeeo=? qokaldy=son oky=sf ol=a keeeeky=? qoky=sf dary=da okees=g oly=ad
+        e | todeeey=gic keody=ms eedy=lo keody=ms deeedy=c deeekeefy=? eedy=is deeeol=? deeol=gg kedy=is daly=hia
+    @172; | raiir=? eeeol=? kal=a deeeody=rb eeeetedy=? dal=a deeol=on qokeody=sf eeody=sf keeeody=?
+        x | sdeeedy=giia oteedy=ra ykeeody=ia deeeoeety=? ol=a ld=ni ldeeedy=niia eeokeey=rb eeekey=? eeey=?
+        t | ydeeeeod=bii qoteeod=? qotol=a qoky=ra eeeekedy=? deeey=na deeeol=s eeeky=? eeeo=? dor=sc
+    @195; | ydaiin=lh deeedy=ia oteeedy=ra oteoeeey=? toleeedy=ac ldeeeody=niia qoky=ra daiin=lh otam=os
+        l | teeeo=? deeeor=gc oteody=la lpeeees=? ol=a ar=c alkey=d otey=gb ltdeeoly=alta deeeeety=na rol=a
+        r | daiin=na deeeol=s qoeetedy=b qokedy=rbis leeey=c qokaly=hod deeeety=c qotal=hi oteedy=a
+        t | qokey=ra ar=d olkeol=u qokal=rn eeeoky=? ykeedy=mc eeody=sf deeeody=ng qoky=sf ldy=nf
+        o | dor=od aiin=? deeeeol=s ldeeedy=biia leeedy=na eeeedy=la deeekol=s dalol=hia lodaiin=?
+        x | deeeol=s oteey=b ldaiin=na okaleeedy=sod peeedy=c kody=hia qoteeedy=a eepedy=c
+        f | daiin=u deeey=c qoteoly=un raiin=? deeeedy=? deeeety=? lkeol=u qokol=a dkar=ms
+        d | leeey=ba lkeedy=rb eeety=? deeekaly=na deeeekar=ms
+  #8 excess 267.5 bits; sigma_e 0.021 sigma_i 0.000 edge 0.167: letter beak after step cipherclass (agent) T34 out alt31 | line order lone next cw origin 1; best language breton (128.1, Latin 81.8)
+        y | pdaiin=? oteedy=har opeeedy=gar eeap=? eeefeey=? deeddy=ar ypeees=al eeolpeed=? okedals=ll
+        o | sair=? deeekey=ab qokeedar=r okal=ac okedy=al qokeedy=ar qokal=ac okedy=al qokdeed=?
+        s | ykdeeedy=er eeady=? eetdy=? qokees=i eeeeo=? okeeody=de eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=do qotedy=de eedy=de eeedy=? qotedal=di eeeepeor=? ykady=? dar=r qotey=ar kalar=o
+        y | qokeeody=ce qokeody=al qokeody=al qokar=au deeeky=? qokeeody=ce okedy=al kodary=re
+        d | ykeeody=fr eeoekeey=ar okeody=es eeekeody=fr qokeey=ar dyky=es eeeeto=? rotaiin=?
+        o | ddeeeol=ega okaiin=? deeeodaiin=?
+        f | toeepeey=n dol=ene kaody=da qokeody=crfa qokdeey=cho qopaiin=is dair=? yko=soc das=en okyd=homf
+    @169; | ddeeoldaiin=ema dalky=ors deeky=? qoky=ar deeekair=? eeoty=? dar=r okeey=ar deedy=? ykol=s
+        x | qoeeeky=ar deeeety=es dalal=he deeedy=es eeetar=? deeeod=g deeokaiir=? eeeekey=? dard=nh
+      air | deeor=io deeeodal=fe deeoldy=ur qokeeedy=ar qofeey=ar qoty=ar eeedaiir=? eeees=l kardy=os
+        d | qokeeey=aro qokaiir=? eeeky=n daly=hen daiin=? daldeeedy=hen eeedy=o lkarol=eus okedy=aro
+       sh | ol=u eeeeky=n daiir=? eeky=s axor=ar akar=? dee=? y=r daiin=t
+        y | peeof=es deeolfosdaiin=esent qotar=au otalor=acan feeedys=ise eeedy=? dar=o odair=? ofaram=is
+        f | daleeeeeky=hen deeeol=t dairody=enes eeekeey=o deeed=? ykedeeo=? l=e lor=es deeeor=es eeeal=?
+        f | dordeeedy=eso okar=de deeedy=n keeeody=n eexar=? daly=ha feedar=? eeeor=es aly=ha ry=s
+        y | deeor=e deeeekeody=ao dal=s deeedy=ar qokor=an al=? deees=?
+        d | pdeeeody=gr eefol=a deeofol=dhe okeody=es qokaldy=ades ytarody=om deeedy=es deeedy=es dair=?
+        s | sair=? ol=u daiin=? daiin=? dal=he dol=ii eeeody=gr dairaly=hem dairal=fe dolardeeydor=scesio
+        f | todeeeo=? qokaldy=ace oky=be ol=u keeeeky=? qoky=ar dary=ne okees=h oly=se
+        e | todeeey=cho keody=fa eedy=ga keody=fa deeedy=n deeekeefy=? eedy=ga deeeol=? deeol=ene kedy=ga daly=ga
+    @172; | raiir=? eeeol=? kal=r deeeody=ar eeeetedy=ar dal=o deeol=ad qokeody=al eeody=al keeeody=?
+        x | sdeeedy=is oteedy=ar ykeeody=gr deeeoeety=? ol=u ld=sh ldeeedy=es eeokeey=ar eeekey=? eeey=?
+        t | ydeeeeod=nhe qoteeod=? qotol=u qoky=ar eeeekedy=? deeey=do deeeol=u eeeky=? eeeo=? dor=en
+    @195; | ydaiin=dh deeedy=es oteeedy=ar oteoeeey=? toleeedy=so ldeeeody=sfes qoky=ar daiin=dh otam=as
+        l | teeeo=? deeeor=? oteody=es lpeeees=? ol=u ar=o alkey=n otey=ar ltdeeoly=shar deeeeety=es rol=u
+        r | daiin=es deeeol=a qoeetedy=r qokedy=brga leeey=n qokaly=hes deeeety=o qotal=he oteedy=s
+        t | qokey=ar ar=o olkeol=u qokal=ad eeeoky=? ykeedy=er eeody=al deeeody=di qoky=ar ldy=tm
+        o | dor=en aiin=? deeeeol=u ldeeedy=es leeedy=es eeeedy=? deeekol=u dalol=deu lodaiin=?
+        x | deeeol=u oteey=r ldaiin=t okaleeedy=hen peeedy=n kody=agr qoteeedy=s eepedy=o
+        f | daiin=u deeey=n qoteoly=te raiin=? deeeedy=? deeeety=? lkeol=u qokol=s dkar=eu
+        d | leeey=es lkeedy=er eeety=? deeekaly=es deeeekar=eu
+  #9 excess 265.7 bits; sigma_e 0.031 sigma_i 0.000 edge 0.087: letter beak after step cipherclass (agent) T34 out alt31 | line order lone next ccw origin 1; best language hungarian (138.8, Latin 105.7)
+        y | pdaiin=? oteedy=ne opeeedy=nte eeap=? eeefeey=? deeddy=te ypeees=ti eeolpeed=osa okedals=li
+        o | sair=? deeekey=ta qokeedar=e okal=tt okedy=te qokeedy=te qokal=tt okedy=te qokdeed=?
+        s | ykdeeedy=se eeady=? eetdy=? qokees=n eeeeo=? okeeody=se eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=se qotedy=se eedy=se eeedy=? qotedal=al eeeepeor=? ykady=? dar=e qotey=te kalar=g
+        y | qokeeody=te qokeody=al qokeody=al qokar=ta deeeky=? qokeeody=te okedy=te kodary=es
+        d | ykeeody=og eeoekeey=te okeody=al eeekeody=og qokeey=te dyky=se eeeeto=? rotaiin=am
+        o | ddeeeol=ona okaiin=? deeeodaiin=?
+        f | toeepeey=? dol=lm kaody=? qokeody=tera qokdeey=tec qopaiin=lc dair=? yko=get das=og okyd=mego
+    @169; | ddeeoldaiin=? dalky=fed deeky=e qoky=te deeekair=? eeoty=? dar=e okeey=te deedy=? ykol=d
+        x | qoeeeky=me deeeety=ne dalal=st deeedy=ne eeetar=? deeeod=o deeokaiir=? eeeekey=? dard=en
+      air | deeor=lg deeeodal=ol deeoldy=anh qokeeedy=te qofeey=te qoty=te eeedaiir=? eeees=i kardy=ge
+        d | qokeeey=teg qokaiir=? eeeky=g daly=ole daiin=? daldeeedy=olod eeedy=g lkarol=uac okedy=meg
+       sh | ol=c eeeeky=f daiir=? eeky=c axor=me akar=? dee=? y=e daiin=c
+        y | peeof=? deeolfosdaiin=sec qotar=at otalor=alag feeedys=len eeedy=? dar=g odair=? ofaram=le
+        f | daleeeeeky=sog deeeol=a dairody=lme eeekeey=g deeed=? ykedeeo=genn l=c lor=te deeeor=ne eeeal=?
+        f | dordeeedy=teg okar=so deeedy=g keeeody=? eexar=? daly=na feedar=? eeeor=se aly=na ry=d
+        y | deeor=o deeeekeody=af dal=e deeedy=te qokor=to al=? deees=?
+        d | pdeeeody=ne eefol=c deeofol=onime okeody=mi qokaldy=asme ytarody=gi deeedy=se deeedy=ne dair=?
+        s | sair=? ol=c daiin=? daiin=? dal=ol dol=lm eeeody=ne dairaly=sth dairal=ol dolardeeydor=onetmelg
+        f | todeeeo=? qokaldy=tts oky=te ol=c keeeeky=? qoky=te dary=ge okees=n oly=ce
+        e | todeeey=tog keody=ot eedy=ot keody=ot deeedy=g deeekeefy=? eedy=na deeeol=lm deeol=lm kedy=ot daly=na
+    @172; | raiir=? eeeol=? kal=n deeeody=te eeeetedy=te dal=d deeol=at qokeody=al eeody=ai keeeody=?
+        x | sdeeedy=lone oteedy=te ykeeody=ne deeeoeety=le ol=c ld=en ldeeedy=enne eeokeey=te eeekey=? eeey=?
+        t | ydeeeeod=gon qoteeod=? qotol=c qoky=te eeeekedy=? deeey=se deeeol=c eeeky=? eeeo=? dor=ag
+    @195; | ydaiin=om deeedy=ne oteeedy=te oteoeeey=te toleeedy=ce ldeeeody=sone qoky=te daiin=sm otam=ac
+        l | teeeo=? deeeor=? oteody=re lpeeees=? ol=c ar=f alkey=? otey=te ltdeeoly=soce deeeeety=ne rol=c
+        r | daiin=c deeeol=a qoeetedy=c qokedy=mena leeey=g qokaly=tte deeeety=g qotal=mi oteedy=e
+        t | qokey=te ar=g olkeol=b qokal=at eeeoky=? ykeedy=re eeody=se deeeody=se qoky=te ldy=ci
+        o | dor=so aiin=? deeeeol=a ldeeedy=tone leeedy=se eeeedy=ne deeekol=c dalol=onc lodaiin=?
+        x | deeeol=c oteey=e ldaiin=c okaleeedy=tog peeedy=g kody=ane qoteeedy=c eepedy=g
+        f | daiin=a deeey=g qoteoly=as raiin=? deeeedy=? deeeety=? lkeol=c qokol=d dkar=sa
+        d | leeey=te lkeedy=se eeety=? deeekaly=me deeeekar=na
+  #10 excess 253.8 bits; sigma_e 0.046 sigma_i 0.000 edge 0.181: letter beak after step none T34 out alt31 | line order lone next cw origin 2; best language breton (23.2, Latin -33.7)
+        y | pdaiin=? oteedy=en opeeedy=eun eeap=? eeefeey=u deeddy=ao ypeees=ui eeolpeed=eda okedals=ll
+        o | sair=? deeekey=ua qokeedar=r okal=ab okedy=al qokeedy=an qokal=ab okedy=al qokdeed=?
+        s | ykdeeedy=do eeady=? eetdy=? qokees=g eeeeo=? okeeody=br eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=? qotedy=ui eedy=? eeedy=? qotedal=ag eeeepeor=? ykady=di dar=o qotey=ur kalar=n
+        y | qokeeody=eu qokeody=aneu qokeody=aneu qokar=ga deeeky=n qokeeody=eu okedy=aneu kodary=dar
+        d | ykeeody=eu eeoekeey=n okeody=hoda eeekeody=eu qokeey=an dyky=di eeeeto=? rotaiin=ue
+        o | ddeeeol=u okaiin=ag deeeodaiin=?
+        f | toeepeey=n dol=ena kaody=er qokeody=aner qokdeey=aner qopaiin=? dair=? yko=u das=el okyd=anme
+    @169; | ddeeoldaiin=fffr dalky=ga deeky=r qoky=ar deeekair=? eeoty=? dar=o okeey=un deedy=? ykol=r
+        x | qoeeeky=ar deeeety=en dalal=de deeedy=en eeetar=? deeeod=e deeokaiir=? eeeekey=? dard=ne
+      air | deeor=? deeeodal=fe deeoldy=ui qokeeedy=an qofeey=io qoty=ur eeedaiir=? eeees=? kardy=ni
+        d | qokeeey=an qokaiir=? eeeky=m daly=fel daiin=? daldeeedy=eden eeedy=m lkarol=our okedy=er
+       sh | ol=s eeeeky=m daiir=? eeky=l axor=an akar=n dee=? y=l daiin=?
+        y | peeof=? deeolfosdaiin=ceu qotar=au otalor=agan feeedys=hod eeedy=? dar=n odair=? ofaram=ho
+        f | daleeeeeky=cem deeeol=s dairody=hel eeekeey=m deeed=e ykedeeo=? l=s lor=an deeeor=? eeeal=?
+        f | dordeeedy=hon okar=? deeedy=n keeeody=eu eexar=? daly=eu feedar=? eeeor=? aly=r ry=r
+        y | deeor=a deeeekeody=an dal=n deeedy=an qokor=an al=? deees=?
+        d | pdeeeody=er eefol=u deeofol=s okeody=al qokaldy=ader ytarody=nh deeedy=en deeedy=en dair=?
+        s | sair=? ol=r daiin=eg daiin=eg dal=ed dol=r eeeody=er dairaly=er dairal=ed dolardeeydor=stenen
+        f | todeeeo=? qokaldy=uer oky=ano ol=s keeeeky=m qoky=ano dary=eur okees=ani oly=ago
+        e | todeeey=? keody=? eedy=r keody=? deeedy=? deeekeefy=? eedy=r deeeol=? deeol=? kedy=r daly=ou
+    @172; | raiir=cm eeeol=? kal=r deeeody=ao eeeetedy=n dal=h deeol=ab qokeody=al eeody=al keeeody=?
+        x | sdeeedy=ho oteedy=ur ykeeody=er deeeoeety=? ol=r ld=be ldeeedy=sfer eeokeey=an eeekey=? eeey=?
+        t | ydeeeeod=rfe qoteeod=? qotol=t qoky=ar eeeekedy=? deeey=? deeeol=t eeeky=? eeeo=? dor=ue
+    @195; | ydaiin=de deeedy=? oteeedy=ar oteoeeey=ac toleeedy=ro ldeeeody=? qoky=ar daiin=? otam=ur
+        l | teeeo=? deeeor=? oteody=ui lpeeees=? ol=r ar=n alkey=? otey=ar ltdeeoly=tr deeeeety=? rol=r
+        r | daiin=? deeeol=u qoeetedy=ar qokedy=er leeey=ar qokaly=ar deeeety=en qotal=he oteedy=ur
+        t | qokey=ar ar=n olkeol=t qokal=ab eeeoky=? ykeedy=do eeody=ui deeeody=? qoky=ar ldy=al
+        o | dor=an aiin=? deeeeol=u ldeeedy=ar leeedy=ar eeeedy=? deeekol=u dalol=ccr lodaiin=ce
+        x | deeeol=u oteey=ar ldaiin=? okaleeedy=ader peeedy=er kody=er qoteeedy=ar eepedy=er
+        f | daiin=u deeey=n qoteoly=o raiin=u deeeedy=n deeeety=n lkeol=dod qokol=hod dkar=eb
+        d | leeey=m lkeedy=eu eeety=n deeekaly=fer deeeekar=?
+  #11 excess 248.3 bits; sigma_e 0.046 sigma_i 0.000 edge 0.181: letter beak after step none T34 out alt31 | line order lone next cw origin 15; best language cornish (35.2, Latin 25.1)
+        y | pdaiin=? oteedy=iu opeeedy=ieu eeap=? eeefeey=? deeddy=eu ypeees=er eeolpeed=ihe okedals=ro
+        o | sair=? deeekey=de qokeedar=a okal=ef okedy=er qokeedy=eu qokal=ef okedy=er qokdeed=?
+        s | ykdeeedy=gu eeady=? eetdy=? qokees=n eeeeo=? okeeody=fa eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=? qotedy=er eedy=? eeedy=? qotedal=en eeeepeor=? ykady=go dar=u qotey=eu kalar=s
+        y | qokeeody=id qokeody=ethd qokeody=ethd qokar=ee deeeky=s qokeeody=hd okedy=euid kodary=heu
+        d | ykeeody=sthe eeoekeey=s okeody=gthe eeekeody=le qokeey=eu dyky=ha eeeeto=? rotaiin=el
+        o | ddeeeol=d okaiin=el deeeodaiin=?
+        f | toeepeey=s dol=nn kaody=ga qokeody=etha qokdeey=ntha qopaiin=? dair=? yko=ste das=is okyd=etri
+    @169; | ddeeoldaiin=llla dalky=le deeky=lus qoky=eu deeekair=? eeoty=? dar=s okeey=eu deedy=? ykol=a
+        x | qoeeeky=na deeeety=ha dalal=in deeedy=la eeetar=? deeeod=i deeokaiir=? eeeekey=? dard=si
+      air | deeor=ns deeeodal=in deeoldy=dr qokeeedy=eu qofeey=ou qoty=eu eeedaiir=? eeees=? kardy=tr
+        d | qokeeey=eu qokaiir=? eeeky=s daly=ins daiin=? daldeeedy=his eeedy=s lkarol=uea okedy=ga
+       sh | ol=a eeeeky=s daiir=? eeky=s axor=et akar=? dee=? y=s daiin=?
+        y | peeof=? deeolfosdaiin=? qotar=de otalor=fffi feeedys=nth eeedy=? dar=s odair=? ofaram=na
+        f | daleeeeeky=gis deeeol=c dairody=isha eeekeey=s deeed=i ykedeeo=? l=a lor=et deeeor=? eeeal=?
+        f | dordeeedy=nas okar=? deeedy=s keeeody=ie eexar=? daly=he feedar=? eeeor=? aly=a ry=a
+        y | deeor=d deeeekeody=et dal=a deeedy=eu qokor=es al=? deees=?
+        d | pdeeeody=is eefol=c deeofol=c okeody=en qokaldy=efis ytarody=tr deeedy=iu deeedy=ha dair=?
+        s | sair=? ol=a daiin=il daiin=il dal=in dol=a eeeody=is dairaly=is dairal=in dolardeeydor=adiuis
+        f | todeeeo=? qokaldy=nis oky=eus ol=c keeeeky=s qoky=eus dary=geu okees=euo oly=ena
+        e | todeeey=a keody=? eedy=a keody=? deeedy=? deeekeefy=? eedy=a deeeol=? deeol=? kedy=a daly=ue
+    @172; | raiir=gt eeeol=? kal=a deeeody=du eeeetedy=t dal=r deeol=ef qokeody=en eeody=er keeeody=?
+        x | sdeeedy=nila oteedy=na ykeeody=is deeeoeety=? ol=a ld=gi ldeeedy=elis eeokeey=eu eeekey=? eeey=?
+        t | ydeeeeod=ril qoteeod=? qotol=a qoky=eu eeeekedy=? deeey=? deeeol=c eeeky=? eeeo=? dor=es
+    @195; | ydaiin=hi deeedy=? oteeedy=eu oteoeeey=eg toleeedy=ag ldeeeody=an qoky=eu daiin=? otam=fa
+        l | teeeo=? deeeor=? oteody=ha lpeeees=? ol=a ar=s alkey=? otey=eu ltdeeoly=cr deeeeety=? rol=a
+        r | daiin=? deeeol=c qoeetedy=eu qokedy=ha leeey=ga qokaly=na deeeety=ga qotal=ni oteedy=na
+        t | qokey=eu ar=s olkeol=c qokal=ef eeeoky=? ykeedy=gu eeody=er deeeody=? qoky=fa ldy=er
+        o | dor=es aiin=? deeeeol=c ldeeedy=eu leeedy=eu eeeedy=? deeekol=c dalol=gma lodaiin=gi
+        x | deeeol=d oteey=eu ldaiin=? okaleeedy=efis peeedy=is kody=is qoteeedy=eu eepedy=is
+        f | daiin=c deeey=s qoteoly=a raiin=d deeeedy=? deeeety=s lkeol=hunn qokol=nth dkar=if
+        d | leeey=t lkeedy=? eeety=s deeekaly=ina deeeekar=?
+  #12 excess 246.4 bits; sigma_e 0.021 sigma_i 0.000 edge 0.167: letter beak after step cipherclass (agent) T34 out alt31 | line order lone next cw origin 7; best language welsh (127.1, Latin 77.3)
+        y | pdaiin=? oteedy=ag opeeedy=unh eeap=? eeefeey=n deeddy=nh ypeees=oe eeolpeed=? okedals=dd
+        o | sair=? deeekey=nn qokeedar=i okal=nr okedy=oe qokeedy=rh qokal=or okedy=oe qokdeed=?
+        s | ykdeeedy=th eeady=? eetdy=? qokees=a eeeeo=? okeeody=ri eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=si qotedy=ne eedy=? eeedy=? qotedal=ss eeeepeor=? ykady=? dar=h qotey=ri kalar=g
+        y | qokeeody=ri qokeody=ne qokeody=re qokar=nn deeeky=? qokeeody=ri okedy=ne kodary=hi
+        d | ykeeody=ui eeoekeey=nh okeody=oe eeekeody=ui qokeey=nh dyky=ui eeeeto=? rotaiin=?
+        o | ddeeeol=uan okaiin=? deeeodaiin=?
+        f | toeepeey=? dol=uar kaody=un qokeody=chun qokdeey=chi qopaiin=ri dair=? yko=igr das=ue okyd=rhiu
+    @169; | ddeeoldaiin=red dalky=ghi deeky=? qoky=ni deeekair=? eeoty=? dar=h okeey=og deedy=? ykol=i
+        x | qoeeeky=ni deeeety=th dalal=au deeedy=ui eeetar=? deeeod=a deeokaiir=? eeeekey=? dard=ha
+      air | deeor=cf deeeodal=au deeoldy=nae qokeeedy=rh qofeey=ri qoty=ni eeedaiir=? eeees=d kardy=fae
+        d | qokeeey=rhf qokaiir=? eeeky=f daly=ach daiin=? daldeeedy=uaui eeedy=g lkarol=ini okedy=chi
+       sh | ol=m eeeeky=g daiir=? eeky=i axor=ni akar=? dee=? y=h daiin=m
+        y | peeof=ri deeolfosdaiin=rired qotar=on otalor=obru feeedys=cha eeedy=? dar=h odair=? ofaram=di
+        f | daleeeeeky=aug deeeol=l dairody=uaui eeekeey=g deeed=u ykedeeo=egua l=r lor=th deeeor=ui eeeal=?
+        f | dordeeedy=tig okar=ra deeedy=f keeeody=f eexar=? daly=un feedar=? eeeor=? aly=ar ry=i
+        y | deeor=nir deeeekeody=og dal=i deeedy=nh qokor=ou al=? deees=?
+        d | pdeeeody=ui eefol=n deeofol=tacar okeody=ui qokaldy=orui ytarody=fe deeedy=th deeedy=ui dair=?
+        s | sair=? ol=i daiin=? daiin=? dal=au dol=i eeeody=ui dairaly=are dairal=ta dolardeeydor=inthaf
+        f | todeeeo=? qokaldy=ort oky=ri ol=i keeeeky=? qoky=ni dary=hi okees=a oly=id
+        e | todeeey=raf keody=un eedy=ar keody=un deeedy=g deeekeefy=? eedy=ar deeeol=? deeol=? kedy=ar daly=an
+    @172; | raiir=? eeeol=? kal=i deeeody=nh eeeetedy=? dal=i deeol=nr qokeody=oe eeody=re keeeody=?
+        x | sdeeedy=caui oteedy=ni ykeeody=ui deeeoeety=? ol=i ld=la ldeeedy=raui eeokeey=ch eeekey=? eeey=?
+        t | ydeeeeod=hau qoteeod=? qotol=i qoky=ni eeeekedy=? deeey=si deeeol=n eeeky=? eeeo=? dor=ug
+    @195; | ydaiin=ab deeedy=ui oteeedy=ni oteoeeey=ni toleeedy=mi ldeeeody=raui qoky=ni daiin=ab otam=ri
+        l | teeeo=? deeeor=? oteody=ui lpeeees=? ol=i ar=g alkey=e otey=ri ltdeeoly=rani deeeeety=th rol=i
+        r | daiin=m deeeol=n qoeetedy=i qokedy=chan leeey=g qokaly=ori deeeety=g qotal=od oteedy=i
+        t | qokey=ni ar=g olkeol=l qokal=or eeeoky=? ykeedy=th eeody=oe deeeody=se qoky=ni ldy=he
+        o | dor=ru aiin=? deeeeol=n ldeeedy=taui leeedy=th eeeedy=ui deeekol=n dalol=aui lodaiin=?
+        x | deeeol=n oteey=l ldaiin=l okaleeedy=org peeedy=f kody=rui qoteeedy=i eepedy=g
+        f | daiin=l deeey=g qoteoly=li raiin=? deeeedy=? deeeety=? lkeol=l qokol=i dkar=so
+        d | leeey=ri lkeedy=th eeety=? deeekaly=ui deeeekar=an
+  #13 excess 242.9 bits; sigma_e 0.046 sigma_i 0.000 edge 0.181: letter beak after step none T34 out alt31 | line order lone next cw origin 6; best language oldnorse (29.3, Latin -14.2)
+        y | pdaiin=? oteedy=ari opeeedy=ari eeap=? eeefeey=? deeddy=ri ypeees=ir eeolpeed=cur okedals=ee
+        o | sair=? deeekey=rs qokeedar=i okal=rs okedy=oe qokeedy=ri qokal=rs okedy=oe qokdeed=?
+        s | ykdeeedy=th eeady=? eetdy=? qokees=d eeeeo=? okeeody=st eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=? qotedy=oe eedy=? eeedy=? qotedal=rd eeeepeor=? ykady=uuu dar=h qotey=ri kalar=g
+        y | qokeeody=uo qokeody=dhuo qokeody=dhuo qokar=rr deeeky=h qokeeody=uo okedy=dhao kodary=ari
+        d | ykeeody=iiar eeoekeey=h okeody=thar eeekeody=ar qokeey=si dyky=? eeeeto=? rotaiin=ra
+        o | ddeeeol=n okaiin=ra deeeodaiin=?
+        f | toeepeey=h dol=thu kaody=ui qokeody=dhal qokdeey=dhal qopaiin=? dair=? yko=o das=af okyd=dha
+    @169; | ddeeoldaiin=cccco dalky=co deeky=g qoky=st deeekair=? eeoty=? dar=h okeey=ri deedy=? ykol=l
+        x | qoeeeky=dh deeeety=al dalal=aa deeedy=th eeetar=? deeeod=a deeokaiir=? eeeekey=? dard=ha
+      air | deeor=dh deeeodal=aa deeoldy=me qokeeedy=dh qofeey=ei qoty=ri eeedaiir=? eeees=? kardy=he
+        d | qokeeey=dh qokaiir=? eeeky=g daly=ueg daiin=? daldeeedy=uuth eeedy=g lkarol=inn okedy=dh
+       sh | ol=l eeeeky=g daiir=? eeky=g axor=dh akar=h dee=? y=g daiin=?
+        y | peeof=? deeolfosdaiin=tan qotar=oo otalor=scog feeedys=dha eeedy=? dar=h odair=? ofaram=ei
+        f | daleeeeeky=aeg deeeol=m dairody=al eeekeey=g deeed=? ykedeeo=? l=u lor=th deeeor=? eeeal=?
+        f | dordeeedy=dig okar=? deeedy=h keeeody=ar eexar=? daly=ar feedar=? eeeor=? aly=i ry=l
+        y | deeor=o deeeekeody=rh dal=i deeedy=ri qokor=ra al=? deees=?
+        d | pdeeeody=ae eefol=n deeofol=n okeody=oe qokaldy=rsti ytarody=ge deeedy=th deeedy=al dair=?
+        s | sair=? ol=n daiin=ac daiin=ac dal=aa dol=n eeeody=ae dairaly=ti dairal=aa dolardeeydor=nnalth
+        f | todeeeo=? qokaldy=rti oky=dhi ol=n keeeeky=h qoky=dhi dary=ari okees=dhe oly=sci
+        e | todeeey=l keody=? eedy=l keody=? deeedy=? deeekeefy=? eedy=l deeeol=? deeol=? kedy=? daly=ir
+    @172; | raiir=th eeeol=? kal=d deeeody=ri eeeetedy=i dal=d deeol=rt qokeody=oe eeody=re keeeody=?
+        x | sdeeedy=dh oteedy=dh ykeeody=ae deeeoeety=dh ol=l ld=la ldeeedy=raae eeokeey=dh eeekey=? eeey=?
+        t | ydeeeeod=gaa qoteeod=? qotol=n qoky=st eeeekedy=? deeey=? deeeol=n eeeky=? eeeo=? dor=og
+    @195; | ydaiin=ua deeedy=? oteeedy=? oteoeeey=st toleeedy=ll ldeeeody=? qoky=og daiin=? otam=oo
+        l | teeeo=? deeeor=? oteody=oe lpeeees=? ol=n ar=g alkey=? otey=ri ltdeeoly=ni deeeeety=th rol=n
+        r | daiin=? deeeol=n qoeetedy=dh qokedy=ae leeey=th qokaly=? deeeety=th qotal=ra oteedy=dh
+        t | qokey=si ar=g olkeol=m qokal=ss eeeoky=? ykeedy=th eeody=oe deeeody=? qoky=st ldy=me
+        o | dor=ra aiin=? deeeeol=n ldeeedy=th leeedy=th eeeedy=? deeekol=n dalol=ttl lodaiin=ta
+        x | deeeol=n oteey=dh ldaiin=? okaleeedy=raal peeedy=? kody=ti qoteeedy=dh eepedy=al
+        f | daiin=o deeey=g qoteoly=i raiin=n deeeedy=g deeeety=g lkeol=thsc qokol=cisc dkar=as
+        d | leeey=h lkeedy=ar eeety=h deeekaly=aal deeeekar=?
+  #14 excess 242.3 bits; sigma_e 0.021 sigma_i 0.000 edge 0.167: letter beak after step cipherclass (agent) T34 out alt31 | line order lone next cw origin 14; best language cornish (127.2, Latin 75.0)
+        y | pdaiin=? oteedy=na opeeedy=neu eeap=? eeefeey=e deeddy=fa ypeees=ue eeolpeed=nie okedals=or
+        o | sair=? deeekey=ge qokeedar=a okal=eg okedy=es qokeedy=eu qokal=eg okedy=es qokdeed=?
+        s | ykdeeedy=ha eeady=? eetdy=? qokees=n eeeeo=? okeeody=ha eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=ha qotedy=ga eedy=? eeedy=? qotedal=en eeeepeor=? ykady=? dar=a qotey=ga kalar=u
+        y | qokeeody=ga qokeody=go qokeody=es qokar=ef deeeky=? qokeeody=ga okedy=es kodary=as
+        d | ykeeody=la eeoekeey=ga okeody=go eeekeody=la qokeey=ga dyky=is eeeeto=? rotaiin=en
+        o | ddeeeol=ine okaiin=? deeeodaiin=?
+        f | toeepeey=? dol=on kaody=ie qokeody=nale qokdeey=nas qopaiin=nc dair=? yko=san das=is okyd=ouan
+    @169; | ddeeoldaiin=ise dalky=uab deeky=? qoky=fa deeekair=? eeoty=? dar=a okeey=ga deedy=? ykol=b
+        x | qoeeeky=eu deeeety=ha dalal=ni deeedy=na eeetar=? deeeod=m deeokaiir=? eeeekey=? dard=an
+      air | deeor=ou deeeodal=ll deeoldy=ens qokeeedy=eu qofeey=eu qoty=na eeedaiir=? eeees=s kardy=uns
+        d | qokeeey=fau qokaiir=? eeeky=u daly=his daiin=? daldeeedy=hou eeedy=t lkarol=heb okedy=eus
+       sh | ol=c eeeeky=u daiir=? eeky=s axor=na akar=? dee=? y=s daiin=c
+        y | peeof=? deeolfosdaiin=ibise qotar=fe otalor=eneu feeedys=oui eeedy=? dar=a odair=? ofaram=sc
+        f | daleeeeeky=nou deeeol=e dairody=ona eeekeey=t deeed=? ykedeeo=auo l=i lor=ha deeeor=na eeeal=?
+        f | dordeeedy=hau okar=hi deeedy=u keeeody=? eexar=? daly=ne feedar=? eeeor=ha aly=ne ry=b
+        y | deeor=i deeeekeody=eu dal=o deeedy=eu qokor=eu al=? deees=?
+        d | pdeeeody=ma eefol=d deeofol=ini okeody=ns qokaldy=elis ytarody=tr deeedy=ha deeedy=na dair=?
+        s | sair=? ol=c daiin=? daiin=? dal=ni dol=on eeeody=ma dairaly=nis dairal=il dolardeeydor=inagiuou
+        f | todeeeo=? qokaldy=egi oky=es ol=c keeeeky=? qoky=es dary=as okees=n oly=dr
+        e | todeeey=onu keody=ie eedy=le keody=le deeedy=u deeekeefy=? eedy=le deeeol=? deeol=on kedy=me daly=le
+    @172; | raiir=? eeeol=? kal=a deeeody=ga eeeetedy=ga dal=u deeol=gh qokeody=es eeody=es keeeody=?
+        x | sdeeedy=olla oteedy=na ykeeody=ma deeeoeety=? ol=c ld=in ldeeedy=inma eeokeey=na eeekey=? eeey=?
+        t | ydeeeeod=anm qoteeod=? qotol=d qoky=es eeeekedy=? deeey=ha deeeol=d eeeky=? eeeo=? dor=eu
+    @195; | ydaiin=in deeedy=ma oteeedy=ga oteoeeey=? toleeedy=ca ldeeeody=illa qoky=ga daiin=in otam=fe
+        l | teeeo=? deeeor=ou oteody=ia lpeeees=? ol=c ar=u alkey=s otey=eu ltdeeoly=inda deeeeety=na rol=d
+        r | daiin=d deeeol=e qoeetedy=a qokedy=oule leeey=u qokaly=ola deeeety=t qotal=or oteedy=a
+        t | qokey=ga ar=u olkeol=c qokal=eg eeeoky=? ykeedy=iu eeody=es deeeody=ha qoky=ga ldy=as
+        o | dor=eu aiin=? deeeeol=e ldeeedy=illa leeedy=ga eeeedy=ma deeekol=d dalol=ilen lodaiin=?
+        x | deeeol=e oteey=a ldaiin=c okaleeedy=olu peeedy=t kody=ena qoteeedy=c eepedy=u
+        f | daiin=e deeey=u qoteoly=es raiin=? deeeedy=? deeeety=? lkeol=c qokol=b dkar=ie
+        d | leeey=fa lkeedy=ga eeety=? deeekaly=ha deeeekar=ne
+  #15 excess 241.0 bits; sigma_e 0.056 sigma_i 0.000 edge 0.157: letter beak before step none T234 r1beak 332 out alt13 | line place lone next cw origin 8; best language mnd (309.3, Latin 290.2)
+        y | pdaiin=? oteedy=ider opeeedy=emer eeap=? eeefeey=? deeddy=derd ypeees=ic eeolpeed=ede okedals=micc
+        o | sair=? deeekey=er qokeedar=? okal=h okedy=? qokeedy=ha qokal=l okedy=? qokdeed=ine
+        s | ykdeeedy=bac eeady=er eetdy=er qokees=iu eeeeo=? okeeody=ldd eeekeey=e eeedy=er eeeeky=e
+       sh | deedy=er qotedy=d eedy=er eeedy=er qotedal=? eeeepeor=? ykady=d dar=o qotey=? kalar=?
+        y | qokeeody=td qokeody=td qokeody=ud qokar=ua deeeky=dedd qokeeody=td okedy=td kodary=cc
+        d | ykeeody=eed eeoekeey=t okeody=ted eeekeody=er qokeey=t dyky=orat eeeeto=? rotaiin=?
+        o | ddeeeol=dach okaiin=? deeeodaiin=?
+        f | toeepeey=? dol=eff kaody=dd qokeody=tger qokdeey=u qopaiin=e dair=? yko=? das=ec okyd=hte
+    @169; | ddeeoldaiin=? dalky=er deeky=dedd qoky=ht deeekair=? eeoty=? dar=r okeey=u deedy=eder ykol=ch
+        x | qoeeeky=e deeeety=er dalal=? deeedy=er eeetar=? deeeod=edo deeokaiir=? eeeekey=e dard=sc
+      air | deeor=eda deeeodal=? deeoldy=eic qokeeedy=u qofeey=e qoty=st eeedaiir=? eeees=e kardy=bac
+        d | qokeeey=ha qokaiir=? eeeky=e daly=d daiin=? daldeeedy=rac eeedy=er lkarol=athe okedy=st
+       sh | ol=he eeeeky=e daiir=? eeky=e axor=? akar=at dee=e y=? daiin=?
+        y | peeof=? deeolfosdaiin=? qotar=it otalor=? feeedys=? eeedy=? dar=r odair=? ofaram=?
+        f | daleeeeeky=def deeeol=fff dairody=eger eeekeey=? deeed=de ykedeeo=deu l=f lor=fft deeeor=deu eeeal=?
+        f | dordeeedy=derd okar=ht deeedy=derd keeeody=derd eexar=? daly=er feedar=ft eeeor=f aly=? ry=at
+        y | deeor=deu deeeekeody=dedd dal=e deeedy=derd qokor=tht al=? deees=?
+        d | pdeeeody=ued eefol=? deeofol=ueg okeody=sed qokaldy=ht ytarody=? deeedy=at deeedy=at dair=?
+        s | sair=? ol=he daiin=? daiin=? dal=? dol=deg eeeody=er dairaly=d dairal=? dolardeeydor=sffterdet
+        f | todeeeo=deu qokaldy=ic oky=ht ol=gh keeeeky=dedd qoky=ht dary=od okees=sc oly=ht
+        e | todeeey=? keody=dd eedy=er keody=dd deeedy=eend deeekeefy=? eedy=nd deeeol=? deeol=? kedy=er daly=er
+    @172; | raiir=? eeeol=? kal=? deeeody=dend eeeetedy=? dal=d deeol=? qokeody=td eeody=? keeeody=derd
+        x | sdeeedy=er oteedy=er ykeeody=eed deeeoeety=ede ol=ue ld=r ldeeedy=fmer eeokeey=u eeekey=e eeey=e
+        t | ydeeeeod=de qoteeod=ueun qotol=? qoky=ht eeeekedy=? deeey=? deeeol=demi eeeky=? eeeo=? dor=t
+    @195; | ydaiin=? deeedy=derd oteeedy=herd oteoeeey=? toleeedy=uerd ldeeeody=herd qoky=ht daiin=? otam=?
+        l | teeeo=? deeeor=a oteody=ldd lpeeees=e ol=me ar=? alkey=? otey=? ltdeeoly=fffr deeeeety=ua rol=ch
+        r | daiin=? deeeol=aff qoeetedy=fr qokedy=st leeey=ga qokaly=ls deeeety=ea qotal=? oteedy=er
+        t | qokey=st ar=? olkeol=misi qokal=l eeeoky=ic ykeedy=derd eeody=? deeeody=derd qoky=ht ldy=er
+        o | dor=? aiin=? deeeeol=ueg ldeeedy=fac leeedy=er eeeedy=er deeekol=esf dalol=heg lodaiin=?
+        x | deeeol=fff oteey=e ldaiin=? okaleeedy=u peeedy=er kody=bed qoteeedy=er eepedy=er
+        f | daiin=? deeey=fr qoteoly=sffr raiin=? deeeedy=defr deeeety=hef lkeol=fff qokol=sff dkar=r
+        d | leeey=ga lkeedy=er eeety=e deeekaly=er deeeekar=et
+  #16 excess 239.6 bits; sigma_e 0.072 sigma_i 0.000 edge 0.140: letter beak after step none T34 out alt31 | line order lone next ccw origin 9; best language manx (22.4, Latin -26.7)
+        y | pdaiin=? oteedy=cho opeeedy=dir eeap=? eeefeey=i deeddy=ho ypeees=oi eeolpeed=? okedals=au
+        o | sair=? deeekey=gh qokeedar=o okal=ig okedy=ht qokeedy=ir qokal=ig okedy=ht qokdeed=?
+        s | ykdeeedy=er eeady=? eetdy=? qokees=a eeeeo=? okeeody=ge eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=? qotedy=in eedy=? eeedy=? qotedal=ha eeeepeor=? ykady=eee dar=r qotey=in kalar=s
+        y | qokeeody=ei qokeody=arei qokeody=arei qokar=gh deeeky=r qokeeody=ei okedy=ardi kodary=eho
+        d | ykeeody=oodi eeoekeey=s okeody=arei eeekeody=ch qokeey=ir dyky=ee eeeeto=? rotaiin=ic
+        o | ddeeeol=i okaiin=ic deeeodaiin=?
+        f | toeepeey=in dol=aa kaody=do qokeody=iren qokdeey=iren qopaiin=? dair=? yko=i das=es okyd=hrtd
+    @169; | ddeeoldaiin=aai dalky=ch deeky=? qoky=in deeekair=? eeoty=? dar=s okeey=ho deedy=? ykol=n
+        x | qoeeeky=in deeeety=er dalal=ee deeedy=er eeetar=? deeeod=d deeokaiir=? eeeekey=? dard=sd
+      air | deeor=as deeeodal=da deeoldy=iu qokeeedy=ar qofeey=tr qoty=in eeedaiir=? eeees=? kardy=st
+        d | qokeeey=ar qokaiir=? eeeky=s daly=das daiin=? daldeeedy=eeer eeedy=s lkarol=hin okedy=in
+       sh | ol=n eeeeky=s daiir=? eeky=t axor=ar akar=r dee=? y=s daiin=?
+        y | peeof=? deeolfosdaiin=fei qotar=gh otalor=ighe feeedys=are eeedy=? dar=r odair=? ofaram=an
+        f | daleeeeeky=eas deeeol=i dairody=adt eeekeey=s deeed=? ykedeeo=? l=n lor=er deeeor=ar eeeal=?
+        f | dordeeedy=ans okar=? deeedy=r keeeody=di eexar=? daly=ei feedar=? eeeor=? aly=n ry=n
+        y | deeor=i deeeekeody=ir dal=r deeedy=ir qokor=ie al=? deees=?
+        d | pdeeeody=do eefol=i deeofol=l okeody=ia qokaldy=heen ytarody=st deeedy=er deeedy=er dair=?
+        s | sair=? ol=n daiin=ec daiin=ec dal=ee dol=n eeeody=do dairaly=? dairal=ee dolardeeydor=llerer
+        f | todeeeo=? qokaldy=ado oky=hoo ol=l keeeeky=s qoky=hoo dary=ein okees=irt oly=aas
+        e | todeeey=? keody=? eedy=n keody=? deeedy=? deeekeefy=? eedy=n deeeol=? deeol=? kedy=n daly=oo
+    @172; | raiir=gr eeeol=? kal=n deeeody=go eeeetedy=o dal=a deeol=gg qokeody=ha eeody=iu keeeody=?
+        x | sdeeedy=addo oteedy=in ykeeody=do deeeoeety=? ol=n ld=ed ldeeedy=hddo eeokeey=ir eeekey=? eeey=?
+        t | ydeeeeod=ncc qoteeod=? qotol=n qoky=in eeeekedy=? deeey=? deeeol=i eeeky=? eeeo=? dor=he
+    @195; | ydaiin=ed deeedy=? oteeedy=in oteoeeey=if toleeedy=nn ldeeeody=oo qoky=in daiin=? otam=in
+        l | teeeo=? deeeor=? oteody=ha lpeeees=? ol=n ar=s alkey=? otey=in ltdeeoly=mo deeeeety=? rol=n
+        r | daiin=? deeeol=i qoeetedy=in qokedy=in leeey=er qokaly=in deeeety=er qotal=ag oteedy=ho
+        t | qokey=in ar=s olkeol=m qokal=ig eeeoky=? ykeedy=er eeody=iu deeeody=? qoky=in ldy=ht
+        o | dor=ie aiin=? deeeeol=i ldeeedy=nn leeedy=oo eeeedy=? deeekol=i dalol=fan lodaiin=nc
+        x | deeeol=i oteey=in ldaiin=? okaleeedy=hedo peeedy=? kody=en qoteeedy=in eepedy=?
+        f | daiin=i deeey=s qoteoly=o raiin=i deeeedy=s deeeety=r lkeol=eraa qokol=graa dkar=eg
+        d | leeey=r lkeedy=? eeety=s deeekaly=das deeeekar=?
+  #17 excess 235.6 bits; sigma_e 0.021 sigma_i 0.000 edge 0.167: letter beak after step cipherclass (agent) T34 out alt31 | line order lone next cw origin 3; best language northitalian (135.0, Latin 105.2)
+        y | pdaiin=? oteedy=en opeeedy=dan eeap=? eeefeey=a deeddy=an ypeees=ti eeolpeed=ecu okedals=ii
+        o | sair=? deeekey=ta qokeedar=o okal=ta okedy=ti qokeedy=an qokal=ta okedy=ti qokdeed=?
+        s | ykdeeedy=? eeady=? eetdy=? qokees=e eeeeo=? okeeody=al eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=bo qotedy=ui eedy=? eeedy=? qotedal=af eeeepeor=? ykady=? dar=l qotey=an kalar=l
+        y | qokeeody=al qokeody=ti qokeody=ti qokar=tt deeeky=? qokeeody=al okedy=ti kodary=no
+        d | ykeeody=di eeoekeey=an okeody=ti eeekeody=di qokeey=an dyky=di eeeeto=? rotaiin=af
+        o | ddeeeol=efr okaiin=? deeeodaiin=?
+        f | toeepeey=? dol=dec kaody=cu qokeody=ancu qokdeey=adi qopaiin=fo dair=? yko=ina das=di okyd=gnod
+    @169; | ddeeoldaiin=? dalky=ma deeky=? qoky=to deeekair=? eeoty=? dar=l okeey=an deedy=? ykol=o
+        x | qoeeeky=fo deeeety=do dalal=de deeedy=fo eeetar=? deeeod=e deeokaiir=? eeeekey=? dard=le
+      air | deeor=gl deeeodal=de deeoldy=rdi qokeeedy=gn qofeey=to qoty=to eeedaiir=? eeees=i kardy=mfi
+        d | qokeeey=gnl qokaiir=? eeeky=l daly=edi daiin=? daldeeedy=defo eeedy=l lkarol=ass okedy=ano
+       sh | ol=r eeeeky=l daiir=? eeky=l axor=to akar=? dee=? y=l daiin=s
+        y | peeof=co deeolfosdaiin=cochi qotar=ta otalor=afad feeedys=ine eeedy=? dar=l odair=? ofaram=gn
+        f | daleeeeeky=del deeeol=t dairody=elco eeekeey=l deeed=e ykedeeo=inde l=r lor=an deeeor=do eeeal=?
+        f | dordeeedy=col okar=ad deeedy=l keeeody=l eexar=? daly=da feedar=? eeeor=? aly=fa ry=o
+        y | deeor=d deeeekeody=am dal=o deeedy=an qokor=ad al=? deees=?
+        d | pdeeeody=el eefol=t deeofol=efier okeody=ti qokaldy=adel ytarody=li deeedy=do deeedy=do dair=?
+        s | sair=? ol=s daiin=? daiin=? dal=de dol=efo eeeody=el dairaly=edi dairal=de dolardeeydor=deradogl
+        f | todeeeo=? qokaldy=tac oky=un ol=o keeeeky=? qoky=to dary=no okees=f oly=on
+        e | todeeey=fel keody=cu eedy=da keody=da deeedy=l deeekeefy=? eedy=da deeeol=? deeol=elc kedy=o daly=es
+    @172; | raiir=? eeeol=? kal=e deeeody=an eeeetedy=an dal=o deeol=ua qokeody=ti eeody=ti keeeody=?
+        x | sdeeedy=gedi oteedy=to ykeeody=di deeeoeety=gn ol=o ld=re ldeeedy=redi eeokeey=gn eeekey=? eeey=?
+        t | ydeeeeod=ode qoteeod=? qotol=o qoky=to eeeekedy=? deeey=bo deeeol=r eeeky=? eeeo=? dor=al
+    @195; | ydaiin=ef deeedy=en oteeedy=to oteoeeey=? toleeedy=on ldeeeody=adel qoky=al daiin=ef otam=as
+        l | teeeo=? deeeor=gl oteody=co lpeeees=? ol=o ar=m alkey=i otey=to ltdeeoly=reso deeeeety=l rol=o
+        r | daiin=r deeeol=t qoeetedy=o qokedy=gnet leeey=l qokaly=adi deeeety=l qotal=ad oteedy=o
+        t | qokey=to ar=l olkeol=s qokal=ta eeeoky=? ykeedy=cn eeody=ti deeeody=bo qoky=to ldy=ri
+        o | dor=ad aiin=? deeeeol=s ldeeedy=adel leeedy=an eeeedy=di deeekol=t dalol=edo lodaiin=?
+        x | deeeol=t oteey=o ldaiin=r okaleeedy=tal peeedy=l kody=adi qoteeedy=n eepedy=l
+        f | daiin=t deeey=l qoteoly=to raiin=? deeeedy=? deeeety=? lkeol=s qokol=o dkar=cu
+        d | leeey=no lkeedy=on eeety=? deeekaly=do deeeekar=es
+  #18 excess 231.5 bits; sigma_e 0.021 sigma_i 0.000 edge 0.167: letter beak after step cipherclass (agent) T34 out alt31 | line order lone next cw origin 11; best language oldczech (125.6, Latin 91.4)
+        y | pdaiin=? oteedy=od opeeedy=ric eeap=? eeefeey=? deeddy=id ypeees=ia eeolpeed=oni okedals=au
+        o | sair=? deeekey=li qokeedar=e okal=hl okedy=ia qokeedy=ic qokal=hl okedy=ia qokdeed=?
+        s | ykdeeedy=mc eeady=? eetdy=? qokees=s eeeeo=? okeeody=me eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=me qotedy=me eedy=me eeedy=? qotedal=is eeeepeor=? ykady=? dar=c qotey=ie kalar=c
+        y | qokeeody=le qokeody=la qokeody=la qokar=li deeeky=? qokeeody=le okedy=la kodary=de
+        d | ykeeody=ou eeoekeey=ic okeody=ha eeekeody=ou qokeey=ic dyky=ou eeeeto=? rotaiin=is
+        o | ddeeeol=osf okaiin=? deeeodaiin=?
+        f | toeepeey=c dol=osi kaody=ni qokeody=scni qokdeey=sce qopaiin=se dair=? yko=ect das=ob okyd=sces
+    @169; | ddeeoldaiin=? dalky=cde deeky=? qoky=ie deeekair=? eeoty=? dar=c okeey=ic deedy=? ykol=e
+        x | qoeeeky=se deeeety=ne dalal=st deeedy=od eeetar=? deeeod=o deeokaiir=? eeeekey=? dard=co
+      air | deeor=tc deeeodal=ou deeoldy=fra qokeeedy=sc qofeey=ie qoty=se eeedaiir=? eeees=a kardy=cra
+        d | qokeeey=scc qokaiir=? eeeky=c daly=oua daiin=? daldeeedy=rose eeedy=c lkarol=nie okedy=sce
+       sh | ol=f eeeeky=c daiir=? eeky=a axor=se akar=? dee=? y=e daiin=f
+        y | peeof=ne deeolfosdaiin=nenau qotar=li otalor=isic feeedys=ues eeedy=? dar=c odair=? ofaram=ue
+        f | daleeeeeky=rob deeeol=h dairody=osne eeekeey=c deeed=o ykedeeo=acos l=i lor=ne deeeor=ne eeeal=?
+        f | dordeeedy=nec okar=lo deeedy=b keeeody=? eexar=? daly=si feedar=? eeeor=ne aly=si ry=e
+        y | deeor=n deeeekeody=ic dal=e deeedy=ic qokor=ho al=? deees=?
+        d | pdeeeody=ou eefol=f deeofol=ostri okeody=ne qokaldy=hose ytarody=ca deeedy=ne deeedy=ne dair=?
+        s | sair=? ol=e daiin=? daiin=? dal=st dol=ose eeeody=re dairaly=sta dairal=st dolardeeydor=oslisetc
+        f | todeeeo=? qokaldy=iln oky=ie ol=e keeeeky=? qoky=ie dary=ce okees=s oly=en
+        e | todeeey=lob keody=ni eedy=oi keody=ni deeedy=c deeekeefy=? eedy=oi deeeol=? deeol=ts kedy=ri daly=oi
+    @172; | raiir=? eeeol=? kal=e deeeody=ic eeeetedy=ic dal=e deeol=im qokeody=ia eeody=la keeeody=?
+        x | sdeeedy=trou oteedy=ie ykeeody=ou deeeoeety=? ol=e ld=fr ldeeedy=frod eeokeey=ic eeekey=? eeey=?
+        t | ydeeeeod=bro qoteeod=? qotol=e qoky=le eeeekedy=? deeey=me deeeol=h eeeky=? eeeo=? dor=ic
+    @195; | ydaiin=os deeedy=ne oteeedy=le oteoeeey=? toleeedy=ec ldeeeody=frou qoky=ie daiin=os otam=ie
+        l | teeeo=? deeeor=tc oteody=ne lpeeees=? ol=e ar=c alkey=a otey=se ltdeeoly=fofe deeeeety=ne rol=e
+        r | daiin=f deeeol=h qoeetedy=e qokedy=icoh leeey=c qokaly=ine deeeety=c qotal=to oteedy=e
+        t | qokey=le ar=c olkeol=f qokal=im eeeoky=? ykeedy=nc eeody=ha deeeody=mu qoky=ie ldy=mu
+        o | dor=ic aiin=? deeeeol=h ldeeedy=frou leeedy=ie eeeedy=ou deeekol=f dalol=one lodaiin=?
+        x | deeeol=h oteey=e ldaiin=ne okaleeedy=hob peeedy=c kody=hod qoteeedy=e eepedy=c
+        f | daiin=h deeey=c qoteoly=ha raiin=? deeeedy=? deeeety=? lkeol=f qokol=e dkar=ni
+        d | leeey=ne lkeedy=ic eeety=? deeekaly=od deeeekar=ni
+  #19 excess 229.9 bits; sigma_e 0.006 sigma_i 0.000 edge 0.208: letter thread after step letter (agent) T4 out alt31 | line order lone reset ccw origin 6; best language oldenglish (666.2, Latin 657.1)
+        y | pdaiin=n oteedy=um opeeedy=lfo eeap=? eeefeey=n deeddy=numi ypeees=u eeolpeed=id okedals=be
+        o | sair=? deeekey=nme qokeedar=h okal=e okedy=ume qokeedy=ne qokal=sc okedy=mm qokdeed=umse
+        s | ykdeeedy=hi eeady=mi eetdy=ne qokees=la eeeeo=? okeeody=ne eeekeey=ic eeedy=ni eeeeky=a
+       sh | deedy=ndo qotedy=? eedy=mi eeedy=c qotedal=a eeeepeor=s ykady=emsi dar=e qotey=? kalar=ge
+        y | qokeeody=umor qokeody=umor qokeody=umor qokar=se deeeky=a qokeeody=umor okedy=li kodary=is
+        d | ykeeody=ol eeoekeey=um okeody=ume eeekeody=or qokeey=sla dyky=shin eeeeto=? rotaiin=si
+        o | ddeeeol=neh okaiin=it deeeodaiin=nue
+        f | toeepeey=se dol=nd kaody=icute qokeody=umor qokdeey=uma qopaiin=si dair=? yko=all das=scr okyd=umes
+    @169; | ddeeoldaiin=use dalky=sthi deeky=lle qoky=ume deeekair=? eeoty=st dar=i okeey=se deedy=ndo ykol=ami
+        x | qoeeeky=sle deeeety=me dalal=as deeedy=nue eeetar=? deeeod=n deeokaiir=in eeeekey=l dard=la
+      air | deeor=me deeeodal=a deeoldy=? qokeeedy=uma qofeey=n qoty=me eeedaiir=sn eeees=? kardy=ir
+        d | qokeeey=lla qokaiir=? eeeky=n daly=ge daiin=g daldeeedy=sumo eeedy=c lkarol=nah okedy=ic
+       sh | ol=us eeeeky=a daiir=nn eeky=n axor=ea akar=l dee=l y=e daiin=e
+        y | peeof=? deeolfosdaiin=ien qotar=ua otalor=ni feeedys=cu eeedy=ni dar=f odair=? ofaram=licg
+        f | daleeeeeky=ac deeeol=nt dairody=on eeekeey=n deeed=la ykedeeo=? l=n lor=ga deeeor=? eeeal=?
+        f | dordeeedy=rua okar=te deeedy=ndo keeeody=ni eexar=ce daly=el feedar=le eeeor=r aly=ne ry=u
+        y | deeor=n deeeekeody=llon dal=a deeedy=no qokor=n al=e deees=a
+        d | pdeeeody=on eefol=us deeofol=se okeody=on qokaldy=sce ytarody=fo deeedy=nte deeedy=a dair=?
+        s | sair=? ol=i daiin=n daiin=e dal=e dol=st eeeody=on dairaly=an dairal=e dolardeeydor=muser
+        f | todeeeo=? qokaldy=sce oky=lle ol=h keeeeky=he qoky=ume dary=es okees=umu oly=hi
+        e | todeeey=sta keody=ni eedy=ni keody=me deeedy=ndo deeekeefy=nm eedy=e deeeol=? deeol=rd kedy=hi daly=an
+    @172; | raiir=? eeeol=h kal=it deeeody=lme eeeetedy=e dal=a deeol=nt qokeody=umor eeody=on keeeody=ne
+        x | sdeeedy=tane oteedy=f ykeeody=ol deeeoeety=e ol=st ld=n ldeeedy=hi eeokeey=um eeekey=b eeey=a
+        t | ydeeeeod=cen qoteeod=n qotol=? qoky=lle eeeekedy=a deeey=ne deeeol=h eeeky=in eeeo=? dor=r
+    @195; | ydaiin=e deeedy=ndo oteeedy=d oteoeeey=e toleeedy=geo ldeeeody=hi qoky=ume daiin=e otam=lf
+        l | teeeo=? deeeor=li oteody=c lpeeees=ge ol=h ar=e alkey=im otey=h ltdeeoly=d deeeeety=h rol=run
+        r | daiin=e deeeol=h qoeetedy=? qokedy=uma leeey=nd qokaly=sce deeeety=sf qotal=us oteedy=e
+        t | qokey=ume ar=f olkeol=ic qokal=ua eeeoky=c ykeedy=um eeody=on deeeody=no qoky=ume ldy=hi
+        o | dor=r aiin=a deeeeol=num ldeeedy=hi leeedy=ni eeeedy=c deeekol=sd dalol=sust lodaiin=hin
+        x | deeeol=num oteey=e ldaiin=e okaleeedy=sumi peeedy=c kody=ll qoteeedy=li eepedy=c
+        f | daiin=e deeey=se qoteoly=sumo raiin=n deeeedy=mi deeeety=h lkeol=? qokol=slld dkar=e
+        d | leeey=ge lkeedy=hi eeety=n deeekaly=nde deeeekar=?
+  #20 excess 229.4 bits; sigma_e 0.072 sigma_i 0.000 edge 0.140: letter beak after step none T34 out alt31 | line order lone next ccw origin 1; best language hungarian (36.4, Latin 10.6)
+        y | pdaiin=? oteedy=ne opeeedy=nte eeap=? eeefeey=? deeddy=te ypeees=ti eeolpeed=osa okedals=li
+        o | sair=? deeekey=ta qokeedar=e okal=tt okedy=te qokeedy=te qokal=tt okedy=te qokdeed=?
+        s | ykdeeedy=se eeady=? eetdy=? qokees=n eeeeo=? okeeody=te eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=? qotedy=te eedy=? eeedy=? qotedal=al eeeepeor=? ykady=sss dar=e qotey=te kalar=g
+        y | qokeeody=na qokeody=tera qokeody=tera qokar=tu deeeky=g qokeeody=na okedy=tena kodary=ste
+        d | ykeeody=gena eeoekeey=g okeody=mera eeekeody=na qokeey=te dyky=se eeeeto=? rotaiin=an
+        o | ddeeeol=a okaiin=to deeeodaiin=?
+        f | toeepeey=me dol=lm kaody=se qokeody=lfod qokdeey=te qopaiin=? dair=? yko=a das=ng okyd=afho
+    @169; | ddeeoldaiin=nnnc dalky=na deeky=neg qoky=as deeekair=? eeoty=? dar=e okeey=te deedy=? ykol=d
+        x | qoeeeky=me deeeety=ne dalal=st deeedy=ne eeetar=? deeeod=o deeokaiir=? eeeekey=? dard=en
+      air | deeor=lg deeeodal=ol deeoldy=ci qokeeedy=te qofeey=ie qoty=te eeedaiir=? eeees=? kardy=gi
+        d | qokeeey=te qokaiir=? eeeky=g daly=oth daiin=? daldeeedy=sone eeedy=g lkarol=uac okedy=se
+       sh | ol=c eeeeky=g daiir=? eeky=g axor=af akar=f dee=? y=g daiin=?
+        y | peeof=? deeolfosdaiin=soc qotar=ta otalor=alag feeedys=len eeedy=? dar=g odair=? ofaram=le
+        f | daleeeeeky=sog deeeol=a dairody=log eeekeey=g deeed=? ykedeeo=? l=e lor=cf deeeor=? eeeal=?
+        f | dordeeedy=leg okar=? deeedy=g keeeody=ot eexar=? daly=na feedar=? eeeor=? aly=e ry=d
+        y | deeor=a deeeekeody=af dal=e deeedy=ue qokor=to al=? deees=?
+        d | pdeeeody=og eefol=a deeofol=c okeody=al qokaldy=asse ytarody=gi deeedy=se deeedy=se dair=?
+        s | sair=? ol=c daiin=on daiin=on dal=ol dol=c eeeody=og dairaly=? dairal=st dolardeeydor=casesf
+        f | todeeeo=? qokaldy=tte oky=teg ol=c keeeeky=f qoky=afe dary=ste okees=tei oly=ale
+        e | todeeey=c keody=? eedy=c keody=? deeedy=? deeekeefy=? eedy=c deeeol=? deeol=? kedy=c daly=et
+    @172; | raiir=tf eeeol=? kal=l deeeody=te eeeetedy=e dal=l deeol=at qokeody=al eeody=ai keeeody=?
+        x | sdeeedy=lone oteedy=te ykeeody=ne deeeoeety=le ol=c ld=en ldeeedy=enne eeokeey=te eeekey=? eeey=?
+        t | ydeeeeod=gon qoteeod=? qotol=c qoky=te eeeekedy=? deeey=? deeeol=a eeeky=? eeeo=? dor=to
+    @195; | ydaiin=so deeedy=? oteeedy=te oteoeeey=as toleeedy=ce ldeeeody=te qoky=te daiin=? otam=ac
+        l | teeeo=? deeeor=? oteody=al lpeeees=? ol=c ar=f alkey=? otey=te ltdeeoly=ce deeeeety=se rol=c
+        r | daiin=? deeeol=c qoeetedy=te qokedy=se leeey=se qokaly=te deeeety=ne qotal=to oteedy=le
+        t | qokey=te ar=g olkeol=b qokal=at eeeoky=? ykeedy=se eeody=ti deeeody=? qoky=te ldy=ci
+        o | dor=so aiin=? deeeeol=a ldeeedy=te leeedy=se eeeedy=? deeekol=a dalol=stc lodaiin=so
+        x | deeeol=c oteey=me ldaiin=? okaleeedy=tone peeedy=ne kody=se qoteeedy=te eepedy=ne
+        f | daiin=c deeey=f qoteoly=e raiin=b deeeedy=g deeeety=g lkeol=telm qokol=melm dkar=ot
+        d | leeey=f lkeedy=? eeety=g deeekaly=ole deeeekar=?
+  null signs draw 9 (its G 298.1): letter beak before step none T234 r1beak 195 out r1 | block order lone next ccw; best language welsh (96.4, Latin 84.7)
+    @195; | pdaiin=? oteedy=in opeeedy=in eeap=? eeefeey=n deeddy=uru ypeees=ef eeolpeed=inn okedals=ig
+        l | sair=? deeekey=dd qokeedar=? okal=i okedy=lu qokeedy=in qokal=i okedy=nau qokdeed=inn
+        d | ykdeeedy=ddu eeady=e eetdy=d qokees=? eeeeo=? okeeody=d eeekeey=? eeedy=? eeeeky=?
+       sh | deedy=? qotedy=i eedy=? eeedy=? qotedal=lu eeeepeor=? ykady=? dar=e qotey=i kalar=a
+        f | qokeeody=uen qokeody=aun qokeody=aun qokar=er deeeky=ui qokeeody=aun okedy=an kodary=oen
+        y | ykeeody=iun eeoekeey=a okeody=uen eeekeody=? qokeey=u dyky=n eeeeto=? rotaiin=?
+        o | ddeeeol=hidi okaiin=? deeeodaiin=?
+        s | toeepeey=hi dol=nth kaody=run qokeody=tho qokdeey=thi qopaiin=? dair=? yko=re das=? okyd=th
+       sh | ddeeoldaiin=? dalky=n deeky=ni qoky=? deeekair=? eeoty=l dar=a okeey=u deedy=in ykol=rui
+        f | qoeeeky=? deeeety=? dalal=h deeedy=? eeetar=? deeeod=? deeokaiir=? eeeekey=? dard=on
+    @169; | deeor=hac deeeodal=haf deeoldy=? qokeeedy=n qofeey=? qoty=u eeedaiir=? eeees=? kardy=?
+        f | qokeeey=d qokaiir=? eeeky=r daly=u daiin=? daldeeedy=aru eeedy=r lkarol=rar okedy=eu
+        d | ol=ir eeeeky=o daiir=? eeky=r axor=ed akar=a dee=r y=? daiin=?
+        o | peeof=? deeolfosdaiin=? qotar=? otalor=nng feeedys=u eeedy=a dar=i odair=? ofaram=?
+        x | daleeeeeky=ua deeeol=uru dairody=hod eeekeey=? deeed=da ykedeeo=eth l=u lor=thf deeeor=ung eeeal=?
+        y | dordeeedy=uafa okar=ss deeedy=eu keeeody=ed eexar=? daly=a feedar=er eeeor=e aly=? ry=?
+        d | deeor=ae deeeekeody=edda dal=? deeedy=fa qokor=edd al=? deees=?
+        r | pdeeeody=? eefol=? deeofol=? okeody=? qokaldy=? ytarody=? deeedy=? deeedy=? dair=?
+        t | sair=? ol=? daiin=? daiin=? dal=i dol=? eeeody=? dairaly=? dairal=i dolardeeydor=?
+        f | todeeeo=aui qokaldy=ho oky=? ol=hi keeeeky=ui qoky=? dary=n okees=au oly=?
+        e | todeeey=thi keody=uin eedy=i keody=uin deeedy=in deeekeefy=ni eedy=i deeeol=lui deeol=lui kedy=un daly=n
+    @172; | raiir=? eeeol=? kal=? deeeody=ra eeeetedy=? dal=? deeol=aru qokeody=? eeody=? keeeody=?
+        x | sdeeedy=id oteedy=dd ykeeody=id deeeoeety=ddd ol=dd ld=di ldeeedy=did eeokeey=o eeekey=e eeey=d
+        t | ydeeeeod=dd qoteeod=dd qotol=ddd qoky=? eeeekedy=? deeey=id deeeol=ddd eeeky=d eeeo=? dor=inn
+        y | ydaiin=? deeedy=ne oteeedy=in oteoeeey=lll toleeedy=? ldeeeody=cnig qoky=? daiin=? otam=?
+        f | teeeo=? deeeor=odi oteody=u lpeeees=? ol=? ar=? alkey=? otey=u ltdeeoly=? deeeeety=? rol=?
+        y | daiin=? deeeol=din qoeetedy=in qokedy=ir leeey=nn qokaly=? deeeety=dd qotal=? oteedy=in
+        o | qokey=? ar=? olkeol=inuin qokal=i eeeoky=n ykeedy=nt eeody=ar deeeody=car qoky=? ldy=nt
+        d | dor=? aiin=? deeeeol=din ldeeedy=ndr leeedy=nn eeeedy=n deeekol=duin dalol=tin lodaiin=?
+        s | deeeol=din oteey=in ldaiin=? okaleeedy=in peeedy=d kody=aur qoteeedy=i eepedy=?
+        x | daiin=? deeey=en qoteoly=? raiin=? deeeedy=nn deeeety=nn lkeol=nuin qokol=hin dkar=eu
+      air | leeey=nn lkeedy=nun eeety=n deeekaly=en deeeekar=nt
+  null wheel draw 12 (its G 1043.2): letter thread whole step letter (agent) T234 r1beak 195 out r1 | line order lone reset ccw origin 9; best language occitan (91.1, Latin 82.4)
+        y | pdaiin=? oteedy=eie opeeedy=isa eeap=? eeefeey=r deeddy=esa ypeees=n eeolpeed=la okedals=?
+        o | sair=? deeekey=ua qokeedar=lse okal=? okedy=o qokeedy=n qokal=? okedy=e qokdeed=use
+        s | ykdeeedy=oste eeady=es eetdy=ie qokees=is eeeeo=? okeeody=n eeekeey=e eeedy=ai eeeeky=o
+       sh | deedy=ue qotedy=s eedy=fa eeedy=ue qotedal=? eeeepeor=? ykady=ose dar=s qotey=o kalar=s
+        y | qokeeody=a qokeody=r qokeody=n qokar=os deeeky=co qokeeody=a okedy=n kodary=seis
+        d | ykeeody=rtu eeoekeey=s okeody=e eeekeody=sa qokeey=u dyky=ui eeeeto=? rotaiin=?
+        o | ddeeeol=uesc okaiin=? deeeodaiin=?
+        f | toeepeey=? dol=sda kaody=sfe qokeody=o qokdeey=s qopaiin=? dair=? yko=ts das=? okyd=sa
+    @169; | ddeeoldaiin=? dalky=u deeky=es qoky=on deeekair=? eeoty=s dar=au okeey=i deedy=ue ykol=tsc
+        x | qoeeeky=la deeeety=be dalal=? deeedy=co eeetar=s deeeod=cu deeokaiir=? eeeekey=? dard=aua
+      air | deeor=co deeeodal=? deeoldy=ercu qokeeedy=a qofeey=ir qoty=a eeedaiir=? eeees=m kardy=fre
+        d | qokeeey=l qokaiir=? eeeky=s daly=c daiin=? daldeeedy=lesa eeedy=ra lkarol=ara okedy=a
+       sh | ol=ue eeeeky=s daiir=? eeky=r axor=? akar=c dee=o y=s daiin=?
+        y | peeof=? deeolfosdaiin=? qotar=no otalor=? feeedys=non eeedy=os dar=au odair=? ofaram=?
+        f | daleeeeeky=tr deeeol=osa dairody=cu eeekeey=a deeed=cu ykedeeo=asa l=a lor=? deeeor=es eeeal=?
+        f | dordeeedy=uille okar=on deeedy=cuo keeeody=sa eexar=b daly=ma feedar=ra eeeor=o aly=s ry=n
+        y | deeor=ie deeeekeody=iai dal=? deeedy=eu qokor=? al=? deees=u
+        d | pdeeeody=esec eefol=ra deeofol=iuet okeody=esas qokaldy=se ytarody=onac deeedy=osa deeedy=nas dair=?
+        s | sair=? ol=fe daiin=? daiin=? dal=? dol=ui eeeody=sa dairaly=re dairal=? dolardeeydor=raners
+        f | todeeeo=ses qokaldy=nse oky=es ol=il keeeeky=s qoky=ta dary=ca okees=us oly=t
+        e | todeeey=rai keody=scu eedy=ue keody=scu deeedy=ue deeekeefy=en eedy=os deeeol=ese deeol=sai kedy=as daly=fe
+    @172; | raiir=? eeeol=u kal=? deeeody=nose eeeetedy=ue dal=? deeol=era qokeody=f eeody=ra keeeody=te
+        x | sdeeedy=gai oteedy=ara ykeeody=mic deeeoeety=nt ol=sa ld=a ldeeedy=besa eeokeey=a eeekey=u eeey=a
+        t | ydeeeeod=ro qoteeod=re qotol=ssa qoky=es eeeekedy=fa deeey=ra deeeol=cu eeeky=s eeeo=a dor=?
+    @195; | ydaiin=? deeedy=co oteeedy=isa oteoeeey=ade toleeedy=mai ldeeeody=rstc qoky=es daiin=? otam=?
+        l | teeeo=? deeeor=ai oteody=a lpeeees=c ol=or ar=i alkey=s otey=s ltdeeoly=core deeeeety=ua rol=li
+        r | daiin=? deeeol=ete qoeetedy=uos qokedy=s leeey=t qokaly=es deeeety=fo qotal=? oteedy=des
+        t | qokey=n ar=e olkeol=alsa qokal=? eeeoky=u ykeedy=lsa eeody=no deeeody=cuo qoky=es ldy=ti
+        o | dor=? aiin=? deeeeol=ora ldeeedy=eue leeedy=co eeeedy=ue deeekol=esa dalol=be lodaiin=?
+        x | deeeol=esc oteey=uo ldaiin=? okaleeedy=n peeedy=se kody=se qoteeedy=lai eepedy=no
+        f | daiin=? deeey=sa qoteoly=asa raiin=? deeeedy=omi deeeety=ua lkeol=nse qokol=use dkar=la
+        d | leeey=es lkeedy=sa eeety=r deeekaly=? deeeekar=lo
+  null lines draw 5 (its G 288.1): letter thread before step cipherlast (agent) T234 r1beak 195 out alt31 | block order lone next ccw; best language friulian (233.0, Latin 209.3)
+        y | leeey=e lkeedy=ad eeety=l deeekaly=ua deeeekar=?
+        o | todeeeo=ises qokaldy=cl oky=? ol=c keeeeky=? qoky=? dary=? okees=cr oly=?
+        s | peeof=? deeolfosdaiin=? qotar=n otalor=? feeedys=fei eeedy=fe dar=? odair=? ofaram=?
+       sh | sair=? deeekey=la qokeedar=ste okal=? okedy=hu qokeedy=do qokal=? okedy=dl qokdeed=al
+        y | ykdeeedy=ol eeady=? eetdy=ic qokees=ed eeeeo=he okeeody=ia eeekeey=n eeedy=o eeeeky=f
+        d | sdeeedy=fe oteedy=ic ykeeody=stia deeeoeety=non ol=in ld=s ldeeedy=gn eeokeey=df eeekey=hi eeey=n
+        o | ddeeoldaiin=odifa dalky=? deeky=ua qoky=i deeekair=? eeoty=isi dar=? okeey=if deedy=re ykol=ed
+        f | ydeeeeod=e qoteeod=tie qotol=? qoky=t eeeekedy=? deeey=st deeeol=? eeeky=o eeeo=la dor=el
+    @169; | toeepeey=uala dol=lt kaody=ote qokeody=sm qokdeey=ifel qopaiin=? dair=? yko=on das=? okyd=nt
+        x | raiir=? eeeol=is kal=? deeeody=en eeeetedy=im dal=? deeol=cho qokeody=si eeody=if keeeody=nc
+      air | pdeeeody=es eefol=st deeofol=st okeody=oros qokaldy=tr ytarody=ii deeedy=se deeedy=fet dair=?
+        d | sair=? ol=ri daiin=? daiin=? dal=? dol=al eeeody=tf dairaly=? dairal=l dolardeeydor=ichuer
+       sh | ykeeody=ra eeoekeey=lo okeody=nte eeekeody=? qokeey=if dyky=? eeeeto=la rotaiin=?
+        y | deeeol=ral oteey=ra ldaiin=h okaleeedy=ss peeedy=? kody=nf qoteeedy=re eepedy=?
+        f | deedy=at qotedy=rm eedy=o eeedy=rf qotedal=? eeeepeor=? ykady=ei dar=n qotey=e kalar=?
+        f | deeor=in deeeodal=n deeoldy=ia qokeeedy=tal qofeey=im qoty=? eeedaiir=? eeees=a kardy=ue
+        y | teeeo=d deeeor=ia oteody=? lpeeees=te ol=af ar=i alkey=? otey=n ltdeeoly=ra deeeeety=ls rol=?
+        d | dordeeedy=nichi okar=dii deeedy=fo keeeody=? eexar=? daly=? feedar=so eeeor=st aly=? ry=l
+        s | ydaiin=o deeedy=fu oteeedy=nt oteoeeey=di toleeedy=fesf ldeeeody=adac qoky=? daiin=i otam=?
+        f | ol=fi eeeeky=d daiir=? eeky=d axor=? akar=i dee=e y=? daiin=i
+        e | daleeeeeky=sa deeeol=la dairody=ns eeekeey=tr deeed=gl ykedeeo=nte l=d lor=al deeeor=in eeeal=?
+    @172; | qoeeeky=ec deeeety=cu dalal=? deeedy=nte eeetar=? deeeod=gis deeokaiir=? eeeekey=h dard=co
+        x | todeeey=ho keody=rg eedy=ne keody=uc deeedy=cu deeekeefy=? eedy=t deeeol=fl deeol=gn kedy=ol daly=?
+        t | qokeeody=iche qokeody=rt qokeody=or qokar=e deeeky=lla qokeeody=si okedy=if kodary=ra
+    @195; | deeor=re deeeekeody=rl dal=? deeedy=ali qokor=scha al=? deees=o
+        l | daiin=a deeey=al qoteoly=? raiin=? deeeedy=ed deeeety=u lkeol=die qokol=hed dkar=aro
+        r | qokeeey=ui qokaiir=? eeeky=? daly=? daiin=? daldeeedy=hala eeedy=ts lkarol=ont okedy=tr
+        t | pdaiin=i oteedy=im opeeedy=? eeap=? eeefeey=nf deeddy=ide ypeees=d eeolpeed=ucc okedals=?
+        o | daiin=e deeeol=ra qoeetedy=br qokedy=im leeey=i qokaly=n deeeety=ta qotal=n oteedy=da
+        x | ddeeeol=esor okaiin=o deeeodaiin=las
+        f | dor=ta aiin=? deeeeol=ri ldeeedy=sf leeedy=de eeeedy=n deeekol=? dalol=id lodaiin=bal
+        d | qokey=? ar=? olkeol=es qokal=? eeeoky=h ykeedy=imin eeody=ii deeeody=ni qoky=? ldy=?
+
+f76r.3 2aq: written exactly by 247 batches x directions on the real wheel; dealt wheels [12, 12, 121, 175, 247, 305, 308, 323, 330, 375]
+  letter ruler before step none T34 out r1 cw
+  letter ruler before step none T34 out r1 ccw
+  letter ruler before step one T34 out r1 cw
+  letter ruler before step one T34 out r1 ccw
+  letter ruler before step quarter T34 out r1 cw
+  letter ruler before step quarter T34 out r1 ccw
+  letter ruler before step running T34 out r1 cw
+  letter ruler before step running T34 out r1 ccw
+  letter ruler before step letter (agent) T34 out r1 cw
+  letter ruler before step letter (agent) T34 out r1 ccw
+
+==============================================================================================================
+CONTROL TABLE (geo_readback2_floor): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                          G                     excess                above floor                  candidate                       rank                  true rank                   true gap              same but unitsame but unit, ruler as thread                  read back                       read               margin share
+  timm 2aq                         1                       1105                       -453                       -503                     0.0000                      7.000                          -                          -                          -                          -                          -                     0.6941                    -0.4104
+  timm2 2aq                        1                       1388                        136                     86.223                      1.000                      1.000                          -                          -                          -                          -                          -                     0.7686                     0.0981
+  timm3 2aq                        1                        315                       -309                       -359                     0.0000                     10.000                          -                          -                          -                          -                          -                     0.4314                    -0.9814
+  timm4 2aq                        1                        322                       -201                       -251                     0.0000                     10.000                          -                          -                          -                          -                          -                     0.4863                    -0.6246
+  timm5 2aq                        1                        259                       -225                       -275                     0.0000                     10.000                          -                          -                          -                          -                          -                     0.4353                    -0.8679
+  timm held out                    1                        569                       -990                      -1040                     0.0000                     11.000                          -                          -                          -                          -                          -                     0.7569                     -1.740
+  timm2 held out                   1                        756                       -496                       -546                     0.0000                     11.000                          -                          -                          -                          -                          -                     0.6627                    -0.6566
+  timm3 held out                   1                        266                       -358                       -408                     0.0000                     11.000                          -                          -                          -                          -                          -                     0.5765                     -1.343
+  timm4 held out                   1                        157                       -366                       -416                     0.0000                     11.000                          -                          -                          -                          -                          -                     0.3176                     -2.334
+  timm5 held out                   1                        268                       -216                       -266                     0.0000                     10.000                          -                          -                          -                          -                          -                     0.4745                    -0.8082
+  plantA1                          1                       4069                       1997                       1947                      1.000                      1.000                      2.000                     18.379                      1.000                      1.000                     0.4192                     0.9922                     0.4908
+  plantA2                          1                       2967                       1793                       1743                      1.000                      1.000                        227                       1667                     0.0000                      1.000                     0.3483                     0.9922                     0.6041
+  plantA3                          1                       2190                       1142                       1092                      1.000                      1.000                      1.000                     0.0000                      1.000                      1.000                     0.4669                     0.9569                     0.5217
+  f66r 2aq                         1                        336                       -707                       -757                     0.0000                     21.000                          -                          -                          -                          -                          -                     0.7059                     -2.103
+
+CHECKS (fixed in the registration)
+  plants above the dealt wheels excess > 0 over plantA1, plantA2, plantA3 (every): worst +1142 of 3  -> pass
+  best machine is the plant's batch but for the unit, a thread for a ruler same but unit, ruler as thread >= 1 over plantA1, plantA2, plantA3 (every): worst +1 of 3  -> pass
+  plants read back read back >= 0.15 over plantA1, plantA2, plantA3 (every): worst +0.3483 of 3  -> pass
+  plants above their floor + 50 above floor > 0 over plantA1, plantA2, plantA3 (every): worst +1092 of 3  -> pass
+  Timm held out below the other seeds' floor + 50 above floor <= 0 over timm held out, timm2 held out, timm3 held out, timm4 held out, timm5 held out (every): worst -266.4 of 5  -> pass
+
+VERDICT (rule: candidate >= 1 per unit)
+  f66r 2aq             value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  VERDICT: weak
+  rule sha256 4c5f5ad4e4cf6a4008c000eea68a06d45950a1ecf05c04f0a7288bec2063b839, registered 2026-10-28T14:03:45Z; 14 rows, 148 s
