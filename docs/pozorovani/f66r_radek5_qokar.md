@@ -50,3 +50,5 @@ Obě měření braly kolo tak, jak je nakreslené, bez otočení disků. Řádek
 ## Zobáček před úsekem
 
 RemoteFox 28. 10.: „velmi podezřelé je, že před tím je zobáček r okeey daram qokar“. Prstenec 1: 35 `v` (zobáček, 195,5°), 36 `r` (198,5°), 37 `okeey` (202,3°), 38 `daram` (211,6°), hranice čtvrtin 3/4 (219,85°), 39 `qokar` (222,3°). Řádek 5 bere z úseku hned za třetím zobáčkem prvního prstence. Vlna 2 má osu `r1beak 195` (zobáček jako ukazatel a začátek; plant A1), zvlášť nevyhodnocená. Otázka: začínají i ostatní q-řádky od zobáčku (a od které značky za ním)?
+
+RemoteFox dál: „možná nějak ten zobáček r tě dostane sem, a pak nějak vybereš začátek třetího slova?“ — za `v r` jsou slova `okeey` (1.), `daram` (2.), `qokar` (3.); začátek třetího slova je `q`. Hypotéza: `q` nevzniká opisem odkudkoli, ale instrukcí „zobáček + značka `r` → začátek třetího slova za nimi“; ověřit, jestli u ostatních zobáčků prvního prstence (`v` 308°, `vs` 332°) dává totéž pravidlo začátek, který se v knize chová podobně.
