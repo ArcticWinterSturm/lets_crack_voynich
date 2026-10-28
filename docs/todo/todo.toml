@@ -1180,3 +1180,14 @@ stav = "stojí, nikdo na tom nedělá"
 pohled = "28. 10."
 co = "Zkoušet otočení řádku podle značky f66r + krok: první jednotka řádku (indikátor) a poslední znak předchozího slova."
 fakta = []
+
+[[ukol]]
+id = "T123"
+priorita = "P1"
+oddil = "Geometrické hledání, interpret a stavba slova (P0, P1)"
+nazev = "Co se kdy opisuje a proč"
+remotefox = true
+stav = "osa qonly (q / piece) se staví"
+pohled = "28. 10."
+co = "Zjistit, co řídí, zda písař opíše celou položku, kus, znak nebo q; dnes jen osy strojů."
+fakta = []
