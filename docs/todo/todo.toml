@@ -1143,3 +1143,14 @@ stav = "stojí, nikdo na tom nedělá"
 pohled = "27. 10."
 co = "Zkoušet otočení řádku podle značky f66r + krok: první jednotka řádku (indikátor) a poslední znak předchozího slova."
 fakta = []
+
+[[ukol]]
+id = "T120"
+priorita = "P1"
+oddil = "Geometrické hledání, interpret a stavba slova (P0, P1)"
+nazev = "Osa strojů: vstupní prstenec 2 / 4"
+remotefox = true
+stav = "nikdo na tom nedělá"
+pohled = "28. 10."
+co = "Přidat vstup latinkou na řadě prstence 4 jako osu (dnes vlny 2 a 3 jen vstup na 2); verdikty vln 2 a 3 platí jen pro vstup na 2."
+fakta = ["I238"]
