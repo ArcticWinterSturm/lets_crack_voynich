@@ -1,10 +1,21 @@
 # todo.toml: zkrácený přepis TODO.md pro rychlé čtení (agenti, grep, tomllib).
 # Zdroj pravdy je zatím TODO.md; tenhle soubor je jen zkratka (jeden záznam na položku, v pořadí souboru),
-# při zápisu do TODO psát i sem. Vygenerováno 27. 10. 2026 z TODO.md.
+# při zápisu do TODO psát i sem. Vygenerováno 27. 10. 2026 z TODO.md; denní průchod 28. 10.
 # Pole: id (pořadové, stabilní), priorita (P0/P1/P2; chybí-li v textu, vynecháno), oddil (nadpis oddílu),
 # nazev (tučný název doslova, bez předpony priority), remotefox = true (oddíl „Od RemoteFoxe“ nebo jeho slova s datem
 # v položce; jinak pole chybí), stav a pohled (z části „· 27. 10.: …“; u položek bez ní z řádku „Pohled …“ oddílu,
 # chybí-li i tam, vynecháno), co (jedna věta: co je třeba udělat), fakta (kódy FAKTA zmíněné v položce).
+
+[[ukol]]
+id = "T122"
+priorita = "P0"
+oddil = "Od RemoteFoxe"
+nazev = "f66r ř. 5 a paprsek qokar"
+remotefox = true
+stav = "stránka a gramatika tahů hotové (I242, slabé; „napříč = nit“ kandidát, `y` jako skok na `qokar` nesedí); další krok (otočení disku podle znaku u řádku) nikdo nedělá"
+pohled = "28. 10."
+co = "Celé pozorování v docs/pozorovani/f66r_radek5_qokar.md; ověřit, zda řádky s jiným znakem sednou po otočení disku podle znaku."
+fakta = ["I242"]
 
 [[ukol]]
 id = "T001"
@@ -12,8 +23,8 @@ priorita = "P0"
 oddil = "Od RemoteFoxe"
 nazev = "Vlna 2 geometrického hledání na f66r"
 remotefox = true
-stav = "C2 hotová, zbytek nikdo nedělá"
-pohled = "27. 10."
+stav = "přepočet pod kanonem `sh`+`y` dobíhá (kontroly prošly 5/5, `data/geo_readback2c_controls_run.txt`; f66r se počítá); síla pod kotvou se počítá; 2b bez verdiktu (P-C)"
+pohled = "28. 10."
 co = "Doplnit sílu geometrického hledání pod kotvou `q` (dnes jen fáze A bez kotvy) a rozhodnout o prostoru 2b, který P-C vylučuje."
 fakta = ["I238"]
 
@@ -22,7 +33,8 @@ id = "T002"
 oddil = "Od RemoteFoxe"
 nazev = "Vlna 3 · Pravítko jako samostatný písař"
 remotefox = true
-pohled = "27. 10."
+stav = "nikdo na tom nedělá (vlna 3 přidala krok o počet, zapisovač pravítka dál píše čáru niti)"
+pohled = "28. 10."
 co = "Ve vlně 3 nechat písaře pravítka losovat stranu čáry po písmenu, protože zapisovač píše jen první čáru a síla pravítka z fáze A je spodní odhad."
 fakta = []
 
@@ -32,8 +44,8 @@ priorita = "P0"
 oddil = "Od RemoteFoxe"
 nazev = "Lavice: co v postupu vyrobí vysoký znak v lavici"
 remotefox = true
-stav = "přechod mezi kruhy hotovo (ne, I241); zbývá lavice na začátku slova"
-pohled = "27. 10."
+stav = "I241 přepočteno pod kanonem `sh`+`y` (dál ne, `e X e` z nerozhodnuto na slabé); lavice na začátku slova nikdo nedělá"
+pohled = "28. 10."
 co = "Zjistit, co v postupu vyrobí vysoký znak v lavici: proč lavice stojí na začátku slova."
 fakta = ["I216", "I217", "I215", "I218", "I241"]
 
@@ -43,8 +55,8 @@ priorita = "P0"
 oddil = "Od RemoteFoxe"
 nazev = "Síto s kotvami `q`"
 remotefox = true
-stav = "nikdo na tom nedělá; ve vlně 2 je P-C kotva (skok na `qokar`, I238)"
-pohled = "27. 10."
+stav = "přepojení síta nikdo nedělá; P-C kotva (skok na `qokar`) je ve vlnách 2 a 3, přepočet dobíhá"
+pohled = "28. 10."
 co = "Přepojit síto s kotvami `q` na `wheel_vm.writes_q` (dnes stará kopie geometrie) a pustit znovu."
 fakta = ["I238"]
 
@@ -55,7 +67,7 @@ oddil = "Od RemoteFoxe"
 nazev = "Obrácený test: nastavení kola z počtu `e` a `i` na stránce"
 remotefox = true
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zjistit, jak by muselo být kolo nastaveno nebo používáno, aby vycházel počet `e` a `i` po stránkách; strojům vlny 2, které smějí psát `q`, počet `i` ze stavu chybí."
 fakta = ["I224"]
 
@@ -65,7 +77,8 @@ priorita = "P0"
 oddil = "Od RemoteFoxe"
 nazev = "Počet `i` a koncovka `n` / `r` jako instrukce"
 remotefox = true
-pohled = "27. 10."
+stav = "I240 přepočteno pod kanonem `sh`+`y` (verdikt stejný); směr `n`/`r` s plantem nikdo nedělá"
+pohled = "28. 10."
 co = "Zjistit u koncovky `n` / `r` směr (doprava / doleva) s plantem a krok kola o počet `i`, který statistika nerozliší a rozliší ho jen stroj."
 fakta = ["I239", "I240"]
 
@@ -75,10 +88,10 @@ priorita = "P1"
 oddil = "Od RemoteFoxe"
 nazev = "Kanon: `sh` = lavice s `d`, `s`, `r` nebo `y`, všechny čtyři × tři pořadí jako alternativy"
 remotefox = true
-stav = "odblokované, nikdo na tom nedělá; mění čtení strojů, takže ne uprostřed běžící vlny 2; krabička `box.sources.CANON` čte `sh` jen s|r|d, `y` chybí (bench_switch ho přidal ručně)"
-pohled = "27. 10."
+stav = "hotovo v `box.sources` (12 čtení, 32c3bd06; registrace s otiskem zdrojů 2ad16b87, přepočet 344b63a8), I240 a I241 přepočtené; přímá volání `canon_alphabet.unit_readings` drží výchozí s/r/d; smazat po doběhnutí přepočtu vln 2 a 3"
+pohled = "28. 10."
 co = "Rozšířit `canon_alphabet.unit_readings` a `box.sources.CANON` pro `sh` z 9 na 12 čtení (přidat `y`), nasadit a zapsat do kanonu ve skillu `voynich`, ne uprostřed běžící vlny 2."
-fakta = ["I223", "I227", "I241"]
+fakta = ["I223", "I227", "I241", "I240"]
 
 [[ukol]]
 id = "T008"
@@ -87,7 +100,7 @@ oddil = "Od RemoteFoxe"
 nazev = "Kanon: `chckhy` / `chcthy` na skenu"
 remotefox = true
 stav = "nikdo na tom nedělá (výřezy nevznikly)"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Připravit výřezy pár desítek slov `chckhy` / `chcthy` ze skenu pro oči RemoteFoxe: dvě lavice za sebou, nebo jedna lavice s vysokým znakem?"
 fakta = ["I218", "I202"]
 
@@ -97,8 +110,8 @@ priorita = "P1"
 oddil = "Od RemoteFoxe"
 nazev = "Počet `e` / `i` po stránkách jako stopa nastavení"
 remotefox = true
-stav = "(a) hotovo jako výpis, (b) čeká na obrácený test"
-pohled = "27. 10."
+stav = "(a) hotovo jako výpis, (b) čeká na obrácený test (ten nikdo nedělá)"
+pohled = "28. 10."
 co = "Zjistit, které stroje zopakují kolísání počtu `e` / `i` po stránkách, a pro f66r otestovat počet `e` / `i` v řádku proti znaku sloupce přes stroj s nastavením ze sloupce."
 fakta = []
 
@@ -109,7 +122,7 @@ oddil = "Od RemoteFoxe"
 nazev = "Růžice jako kotva nastavení"
 remotefox = true
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Změřit entropii a blízkost slov růžic k položkám kola proti zbytku knihy a přeházenému kolu a najít natočení řady, při kterém se růžice kolu nejvíc blíží."
 fakta = ["I229", "I227"]
 
@@ -120,7 +133,7 @@ oddil = "Od RemoteFoxe"
 nazev = "Ruka 5 jako druhé svědectví f66r"
 remotefox = true
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Ověřit, že stroj, který přečte f66r, přečte i ostatní stránky ruky 5 (929 slov na sedmi stránkách) a stránky s `x`."
 fakta = ["I228"]
 
@@ -131,7 +144,7 @@ oddil = "Od RemoteFoxe"
 nazev = "Pořadí v lavici: `kee`, nebo `eke`?"
 remotefox = true
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Rozhodnout pořadí vysokého znaku v lavici (`kee` / `eke` / `eek`) a zkusit `sh` proti `s`+`ee` / `ee`+`s`."
 fakta = ["I221", "I215"]
 
@@ -142,7 +155,7 @@ oddil = "Od RemoteFoxe"
 nazev = "Režim F a prostor programů po auditu 25. 10. (I188):"
 remotefox = true
 stav = "čeká na RemoteFoxe"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Rozhodnout s RemoteFoxem prostor programů: jednotka = znak s otočením po písmenu nebo volbou výskytu, nebo F 0,8 až 0,9."
 fakta = ["I188", "I140"]
 
@@ -152,9 +165,42 @@ priorita = "P2"
 oddil = "Od RemoteFoxe"
 nazev = "`q` ze slova sloupce f66r"
 remotefox = true
-stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+stav = "nikdo na tom nedělá; ř. 5 rozebrán zvlášť (T122, I242)"
+pohled = "28. 10."
 co = "Prověřit hypotézu, že `q` v textu jde ze slova sloupce f66r (`qor`, `qotesy`, `qokal`, `qolsa`), nebo že slovo sloupce nastaví start kola pro svůj blok; začít f66r ř. 5."
+fakta = ["I242"]
+
+[[ukol]]
+id = "T120"
+priorita = "P1"
+oddil = "Od RemoteFoxe"
+nazev = "Osa strojů: vstupní prstenec 2 / 4"
+remotefox = true
+stav = "nikdo na tom nedělá; vlny 2 a 3 (přepočet běží) mají vstup jen na 2"
+pohled = "28. 10."
+co = "Přidat vstup latinkou na řadě prstence 4 jako osu (dnes vlny 2 a 3 jen vstup na 2); verdikty vln 2 a 3 platí jen pro vstup na 2."
+fakta = ["I238"]
+
+[[ukol]]
+id = "T121"
+priorita = "P1"
+oddil = "Od RemoteFoxe"
+nazev = "Střed jako mapa skoků"
+remotefox = true
+stav = "změřeno a zapsáno (I243): `sh` se jako `q` nechová (spouštěč opačný), skok slabé, `so`/`dk`/`ot`/`pch` pod rozlišením; čeká na RemoteFoxe, jestli dál (jinak smazat)"
+pohled = "28. 10."
+co = "Ověřit, zda paprsky nápisů středu míří na cíle skoků (ocfhor okear → qokar, aralarar → sh, arkaldy → soeos, okeely → dkals) a slova na sh se chovají jako slova na q."
+fakta = ["I243"]
+
+[[ukol]]
+id = "T019"
+priorita = "P1"
+oddil = "Od RemoteFoxe"
+nazev = "Hrubá síla s interpretem"
+remotefox = true
+stav = "čeká na verdikt vlny 2 pod kanonem `sh`+`y` (dobíhá) a na rozlišení dvojčat (T017, to nikdo nedělá)"
+pohled = "28. 10."
+co = "Nezařazovat hrubou sílu s interpretem, dokud losy `wheel_vm_power` neukážou sílu patra 1 a dvojčata nepůjdou rozlišit."
 fakta = []
 
 [[ukol]]
@@ -162,6 +208,8 @@ id = "T015"
 priorita = "P1"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Osa strojů: krok kola o počet `i` posledního kusu"
+stav = "ve vlně 3 je (krok o počet `i` nebo `e`), dobíhá pod kanonem `sh`+`y`; v interpretu nikdo nedělá"
+pohled = "28. 10."
 co = "Přidat do vlny 3 / interpretu `wheel_vm` osu strojů „krok kola o počet `i` posledního kusu“."
 fakta = ["I240"]
 
@@ -170,8 +218,8 @@ id = "T016"
 priorita = "P1"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Interpret `wheel_vm` na víc losech"
-stav = "čeká na zápis výsledku; losy 11 až 20 se nepouštějí"
-pohled = "27. 10."
+stav = "zápis losů 1 až 10 nikdo nedělá; losy 11 až 20 se nepouštějí"
+pohled = "28. 10."
 co = "Zapsat výsledek `wheel_vm_power` z losů 1 až 10 (úspěch = vítěz přečte ≥ 0,3 písmen a ≥ 2× náhoda)."
 fakta = ["I230"]
 
@@ -181,7 +229,7 @@ priorita = "P1"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Rozlišit dvojčata patra 1 čtením jiného textu."
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Rozlišit dvojčata patra 1 čtením jiného textu téhož nastavení (druhá stránka téže ruky, popisky, ≥ 4 stránky na los)."
 fakta = []
 
@@ -191,20 +239,9 @@ priorita = "P1"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Osa zobáčků v interpretu"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Přidat do interpretu osu „zobáček prstence 1 jako ukazatel“ (tři zobáčky 308 / 332 / 195°) a tvar „zobáček“ jinak než vzorcem vlny 1."
 fakta = ["I231", "I233"]
-
-[[ukol]]
-id = "T019"
-priorita = "P1"
-oddil = "Geometrické hledání, interpret a stavba slova"
-nazev = "Hrubá síla s interpretem"
-remotefox = true
-stav = "čeká na verdikt vlny 2 (ta čeká na opravu nuly P-C) a na rozlišení dvojčat"
-pohled = "27. 10."
-co = "Nezařazovat hrubou sílu s interpretem, dokud losy `wheel_vm_power` neukážou sílu patra 1 a dvojčata nepůjdou rozlišit."
-fakta = []
 
 [[ukol]]
 id = "T020"
@@ -212,7 +249,7 @@ priorita = "P1"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Znak řady bez protějšku jako operace"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Přidat do interpretu osu „znak řady bez protějšku = pokyn“ pro znaky `169v 170 171`, které stojí jen v řadě."
 fakta = []
 
@@ -222,7 +259,7 @@ priorita = "P0"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Čtyři rychlé testy z modelu stavu"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Lokálně pustit čtyři rychlé testy z modelu stavu: znaky před řádky proti jednoznakovým slovům, `k`/`t` proti posunu `e` a `i`, šev podle `e` a `i` předchozího slova, reset po `o`."
 fakta = ["I222", "I145", "I219"]
 
@@ -232,7 +269,7 @@ priorita = "P1"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Varianta „jeden znak z kola“ potřebuje jiný test:"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Vymyslet jiný test pro variantu „jeden znak z kola“, protože glyph stroje vlny 1 přečtou cokoli ze slovníku stránky a f66r o nich nic neřekne."
 fakta = []
 
@@ -241,8 +278,8 @@ id = "T023"
 priorita = "P1"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Druhé svědectví:"
-stav = "čeká na kandidáta vlny 2 (bod (a) jde na popisky)"
-pohled = "27. 10."
+stav = "čeká na kandidáta vlny 2 (přepočet dobíhá; bod (a) jde na popisky)"
+pohled = "28. 10."
 co = "Vzít jako druhé svědectví stránku téže ruky a sekce (f49v pro pravidlo znak → nastavení); jiná sekce znamená novou vlnu, ne vyvrácení."
 fakta = ["I227"]
 
@@ -251,7 +288,7 @@ id = "T024"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Předtest 3 · spoj uvnitř slova = šev mezi slovy"
 stav = "neověřeno, že vznikl; nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Udělat předtest 3: tabulku přechodů na řezech kusů uvnitř slova proti švu I145 (měla vzniknout jako výpis ve vlně 1)."
 fakta = ["I145"]
 
@@ -261,7 +298,7 @@ priorita = "P1"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Spojené `ch` proti rozepsanému `ee` po stránkách: konfigurace kola, nebo přepisovač ZL?"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zjistit, zda spojené `ch` proti rozepsanému `ee` po stránkách je konfigurace kola, nebo přepisovač ZL: porovnat ZL s jiným přepisem a s RemoteFoxovým čtením."
 fakta = []
 
@@ -271,7 +308,7 @@ priorita = "P1"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Proč má ruka 1 slabší šev"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zjistit, proč má ruka 1 slabší šev (0,106 proti 0,22 / 0,24): jiné zařízení, nebo menší vzorek; změřit šev ruky 1 po sekcích na stejném počtu tokenů."
 fakta = ["I214"]
 
@@ -281,7 +318,7 @@ priorita = "P2"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Lavice na začátku slova v ruce 1"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zjistit, zda lavice na začátku slova v ruce 1 (0,91 proti 0,28–0,50) je konfigurace kola, nebo nese něco jiného."
 fakta = ["I218"]
 
@@ -291,7 +328,7 @@ priorita = "P1"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Loupání dál (I226):"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zopakovat loupání bez slov před `ain` (registrovaně předem) a zkusit `or ain` / `s ain` / `r ain` jako jeden celek rozdělený mezerou."
 fakta = ["I226"]
 
@@ -301,7 +338,7 @@ priorita = "P2"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Substituce po kroku kola"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Přepojit obecný řešič substituce po kroku kola (větev `subst_wheel`) na čtení zpět strojů vlny 1 a 2."
 fakta = []
 
@@ -311,7 +348,7 @@ priorita = "P0"
 oddil = "Z noci 25./26. 10."
 nazev = "Kódová slova s přiřazením jinak než podle délky"
 stav = "nikdo na tom nedělá (od 26. 10. jde hlavní práce přes geometrické hledání)"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zkusit kódová slova s přiřazením jinak než podle délky (plný rám, rám podle jádra, rám volený jako dvojice) jako novou osu s pravidlem úspěchu předem."
 fakta = ["I206", "I207"]
 
@@ -321,7 +358,7 @@ priorita = "P0"
 oddil = "Z noci 25./26. 10."
 nazev = "Atlas: tahy, které nemá"
 stav = "nikdo na tom nedělá (dva disky a zobáčky zkouší vlna 2 jinou cestou)"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Doplnit do `scripts/wheel_atlas.py` tahy, které atlas nemá: rám z dvojice značek s jádrem odjinud, počet `e` jako parametr s místem, „pod čím po otočení“, směr zobáčků."
 fakta = []
 
@@ -330,10 +367,10 @@ id = "T032"
 priorita = "P0"
 oddil = "Z noci 25./26. 10."
 nazev = "Reverse constraint nad atlasem"
-stav = "čeká na tahy výš (šablony ✖, I197)"
-pohled = "27. 10."
+stav = "čeká na tahy výš (šablony ✖, I197); malá gramatika tahů na q-řádcích f66r slabé (I242)"
+pohled = "28. 10."
 co = "Postavit reverse constraint nad atlasem: neznámá = pravidlo z malé gramatiky tahů, stav = místo na kole po slově, slova řádku za sebou jedním pravidlem."
-fakta = ["I197"]
+fakta = ["I197", "I242"]
 
 [[ukol]]
 id = "T033"
@@ -341,7 +378,7 @@ priorita = "P1"
 oddil = "Z noci 25./26. 10."
 nazev = "Přepočítat vazbu slov bez okrajových slov řádku"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Přepočítat vazbu slov (I162 a závěry ze starého `word_link` / `word_link_check`) na řádcích bez prvního a posledního slova."
 fakta = ["I208", "I162"]
 
@@ -351,7 +388,7 @@ priorita = "P1"
 oddil = "Z noci 25./26. 10."
 nazev = "Síto s podílem cizích kusů do režimu rukopisu"
 stav = "nikdo na tom nedělá; síto se od 26. 10. nepouští"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Převést síto s podílem cizích kusů do režimu rukopisu a opravit `lamac_sito`, který čte mimo kanon, než se pustí znovu."
 fakta = ["I205"]
 
@@ -361,7 +398,7 @@ priorita = "P1"
 oddil = "Z noci 25./26. 10."
 nazev = "Vnější kotvy"
 stav = "čeká (lidé zvenku)"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Získat vnější kotvy: roh f66r ve vyšším rozlišení, `u en mue clef` čtené naslepo, paleograf na číslice f49v."
 fakta = []
 
@@ -371,7 +408,7 @@ priorita = "P1"
 oddil = "Z noci 25./26. 10."
 nazev = "Testovací sada bez dockeru"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zprovoznit testovací sadu bez dockeru: skip v `conftest.py`, rychlá a pomalá část (marker), opravit nestabilní `test_dealt_keeps_page_sizes_and_the_multiset_of_tokens`."
 fakta = []
 
@@ -381,7 +418,7 @@ priorita = "P1"
 oddil = "Z noci 25./26. 10."
 nazev = "Runner: `make_room` nekontroluje `failed_at` čekající úlohy"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Opravit runner, aby `make_room` (`lamac_queue.py:1203`) přeskočil čekající úlohu ve `failed_at`, a přidat test."
 fakta = []
 
@@ -391,7 +428,7 @@ priorita = "P2"
 oddil = "Z noci 25./26. 10."
 nazev = "Lavice: jedna definice"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Sjednotit definici lavice: `bench_shape_page` ať volá `bench_neighbours.occurrences()`, pak přepočítat I215 u `sh`."
 fakta = ["I215"]
 
@@ -401,7 +438,7 @@ priorita = "P2"
 oddil = "Z noci 25./26. 10."
 nazev = "Složení dvojlistů do `box.sources`"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Složit dvojlisty do `box.sources` (`$Q $B $F`), aby je viděla rohatka."
 fakta = []
 
@@ -411,7 +448,7 @@ priorita = "P2"
 oddil = "Z noci 25./26. 10."
 nazev = "`geo_readback` a `label_readback` na `box.report`"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Převést `geo_readback` a `label_readback` na `box.report`, aby dashboard neukazoval „no status yet“."
 fakta = []
 
@@ -421,7 +458,7 @@ priorita = "P2"
 oddil = "Z noci 25./26. 10."
 nazev = "Třídová vazba slov"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zavést třídovou vazbu slov (typy do k = 17 a 9 tříd Brown, kalibrace na plantu s pevným stavem), volitelně a předregistrovaně."
 fakta = ["A23"]
 
@@ -431,7 +468,7 @@ priorita = "P2"
 oddil = "Z noci 25./26. 10."
 nazev = "Přepočítat staré výsledky nad f66r s jeho čtením"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Přepočítat staré výsledky nad f66r s RemoteFoxovým čtením jen tam, kde na nich stojí platný závěr, ostatní označit „nad ZL“."
 fakta = []
 
@@ -441,7 +478,7 @@ priorita = "P2"
 oddil = "Z noci 25./26. 10."
 nazev = "Čtení RemoteFoxe jako výchozí zdroj"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Dokončit RemoteFoxovo čtení jako výchozí zdroj: vrstvy `corpus` na jeho stránkách se všemi alternativami a `lamac_sito` na novou abecedu."
 fakta = []
 
@@ -451,7 +488,7 @@ priorita = "P2"
 oddil = "Z noci 25./26. 10."
 nazev = "Architektura po krabičkách"
 stav = "nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Dokončit architekturu po krabičkách: řetězení pater, checkpoint, úloha, rejstříky jako data (TODO, FAKTA, VLASTNOSTI z toml) a `try`, který si vyzvedne výsledek sám."
 fakta = []
 
@@ -461,7 +498,7 @@ priorita = "P2"
 oddil = "Z noci 25./26. 10."
 nazev = "Archiv starých skriptů a testů, struktura repa"
 stav = "návrh hotov, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Archivovat staré skripty a testy a uspořádat repo (vstupy / odvozené / výsledky po pokusech / archiv, README v každém adresáři)."
 fakta = []
 
@@ -471,7 +508,7 @@ priorita = "P2"
 oddil = "Z noci 25./26. 10."
 nazev = "TODO jako data"
 stav = "v návrhu, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Převést TODO na data (`docs/todo/todo.toml`: priorita, stav, kdo, naposledy viděno) s generovaným `TODO.md`."
 fakta = []
 
@@ -480,7 +517,7 @@ id = "T047"
 oddil = "Starší"
 nazev = "Přeměřit po změně čtení kola"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Přeměřit výsledky dotčené změnou čtení kola (I61 až I91, osm skriptů mimo `f57v_reading.joined()`, `scribe_transitions.py`, `images/spojeni/` a šestnáct řádků tabulek korpusu)."
 fakta = ["I61", "I91", "I37", "I74", "I76", "I85", "I87", "I88", "I89"]
 
@@ -490,7 +527,7 @@ oddil = "Starší"
 nazev = "Projít přepis znovu"
 remotefox = true
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Projít přepis znovu: 16 míst kola, kde soubor čte jinak než sken, vlastní čtení ze skenu a ZL proti Takahashi; čeká na čtení f58r, f85r1, f85r2."
 fakta = []
 
@@ -500,7 +537,7 @@ oddil = "Starší"
 nazev = "Složené znaky"
 remotefox = true
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zapsat složené znaky `ckh`, `cth`, `cph`, `cfh` jako `e` + vysoký znak + `e` s otevřeným pořadím a `sh` jako lavici s `d`, `s`, `r` nebo `y`, všechna čtení jako alternativy."
 fakta = []
 
@@ -509,7 +546,7 @@ id = "T050"
 oddil = "Starší"
 nazev = "Rodina `a`"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Rozhodnout u rodiny `a`, zda jsou `ain` / `aiin` dva znaky, nebo stav, a zda sem patří běh `e` s koncem `s`, `g`, `b`."
 fakta = ["P52", "I220", "I225"]
 
@@ -518,7 +555,7 @@ id = "T051"
 oddil = "Starší"
 nazev = "Patka za `o`:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zjistit, zda patka za `o` nese `r` (2 185krát) proti `s` (409krát) informaci (slovo před, za, ruka, místo), a ověřit `-or` / `-os` na skenu."
 fakta = []
 
@@ -527,7 +564,7 @@ id = "T052"
 oddil = "Starší"
 nazev = "Skripty f66r:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Opravit `f66r_ring_stretch_of_line.his_lines()` (bere znak bez řádku jako další řádek) a skripty `f66r_setting_by_sign.py`, `f66r_ring_stretch_of_line.py` před novým během."
 fakta = []
 
@@ -537,7 +574,7 @@ oddil = "Starší"
 nazev = "Čtení od 4. prstence"
 remotefox = true
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Číst od 4. prstence RemoteFoxovo `o` a zobáček `v` jako polohu."
 fakta = []
 
@@ -546,7 +583,7 @@ id = "T054"
 oddil = "Starší"
 nazev = "Oko RemoteFox na skenu:"
 stav = "čeká na RemoteFoxe"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Nechat RemoteFoxe přečíst sporná místa na skenu (f66r, f49v.38, kolo `ar` za 171, `saii` f67v1.27, f86v6.36/40/42 a další)."
 fakta = ["I79"]
 
@@ -555,7 +592,7 @@ id = "T055"
 oddil = "Starší"
 nazev = "Menší pohledy z pokusů 26, 27:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Projít menší pohledy z pokusů 26 a 27 (`qo` v kruhu a odstavci téže ruky, smyčky vysokého znaku, vnitřní kolo 157° a další) a dopsat pokus 27 do spisu a FAKTA."
 fakta = []
 
@@ -565,7 +602,7 @@ oddil = "Starší"
 nazev = "Kolo po hře 8./9. 10.:"
 remotefox = true
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Přeměřit kolo po hře 8./9. 10.: roztřídit samostatné znaky podle tvaru, hlouček pod 171, druhou polohu 3. prstence, přepínač `k`/`t`, `p`/`f` a `v` na vnějším prstenci."
 fakta = []
 
@@ -574,7 +611,7 @@ id = "T057"
 oddil = "Starší"
 nazev = "Kolo psané jako ruka 4"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Brát kolo pro testy jako ruku 5 (od I228), porovnat jeho písmo s rukami 1 a 4 na skenu a překreslit `kolo_druh.png`."
 fakta = ["I88", "I89", "I228"]
 
@@ -583,7 +620,7 @@ id = "T058"
 oddil = "Starší"
 nazev = "Nálezy o kole 7./8. 10. (I61 až I70, I76, I79, I81, I84, I85, I87) bez kontroly a recenze:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Doplnit kontrolu a recenzi nálezům o kole ze 7./8. 10. (I61 až I70 a další) a pěti skriptům `f57v_*` (quarters, words, ring_order, rewrite_rule, reading_direction)."
 fakta = ["I61", "I70", "I76", "I79", "I81", "I84", "I85", "I87"]
 
@@ -592,7 +629,7 @@ id = "T059"
 oddil = "Starší"
 nazev = "Bucket korpus:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zavést bucket korpus: čtení (značka, bucket) v `scripts/corpus.py` a testy stavu nad ním, `machines_rerank.py`, `extreme_corpora.py machines`, `table_solver.py --form`, A11 v `mechanismus.md`."
 fakta = ["A11"]
 
@@ -601,7 +638,7 @@ id = "T060"
 oddil = "Starší"
 nazev = "Šev a vazba:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Doplnit recenzi lamače bez začátků slov (F29), vazbu ruky 1 nad šev (F25), nulu se švem držící místo v řádku (F23, F24, I35) a lamač tabulkové šifry se stavem z celé koncovky (I36)."
 fakta = ["F29", "F25", "F23", "F24", "I35", "I36", "F27", "F30"]
 
@@ -610,7 +647,7 @@ id = "T061"
 oddil = "Starší"
 nazev = "Znak navíc na začátku řádku"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zjistit původ znaku navíc na začátku řádku: delší kus textu, totéž za kresbou, sloupec značek podél kresby, `y` a `d` před `ch`, `sh` proti slovům na `to-`, `so-`, `ta-`, f49v po řádcích."
 fakta = ["I34", "I48", "A35", "A23"]
 
@@ -619,7 +656,7 @@ id = "T062"
 oddil = "Starší"
 nazev = "Popisky, klíč nad celým slovem"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Najít klíč měnící celé slovo u popisků (20+ lidských párů) a udělat recenzi `scripts/label_key.py`."
 fakta = ["I28", "I29"]
 
@@ -628,7 +665,7 @@ id = "T063"
 oddil = "Starší"
 nazev = "Tři dluhy:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Splatit tři dluhy: „koncovka → další jádro“ s nulou držící okraje a oprava `docs/FAKTA.md` a `mechanismus.md`; perioda po arších jinak než počítáním slov; vnitřky strojů O, P, W a T1 až T7."
 fakta = ["E24", "E25"]
 
@@ -637,7 +674,7 @@ id = "T064"
 oddil = "Starší"
 nazev = "Konec řádku `-am`"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Rozhodnout, zda konec řádku `-am` je záměna, nebo jiná slova: sousedé, paralely (`docs/gramatika/PARALELY.md`), sken."
 fakta = ["A30", "A33"]
 
@@ -646,7 +683,7 @@ id = "T065"
 oddil = "Starší"
 nazev = "Koncovky měnící strany obliby:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Udělat recenzi `ending_swap.py` a vysvětlit koncovky měnící strany obliby (`aiin`/`ain`; arch H2 ruky 3; ruka 2: 6 % v lázních, 22 % jinde)."
 fakta = []
 
@@ -655,7 +692,7 @@ id = "T066"
 oddil = "Starší"
 nazev = "Slova psaná jednou"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Rozhodnout, zda jsou slova psaná jednou „slitá“, nebo „dlouhá“ (šířka mezer ze skenů, paralely), a projít A40, A41 a výklad C."
 fakta = ["A36", "A44", "P48", "A40", "A41"]
 
@@ -664,7 +701,7 @@ id = "T067"
 oddil = "Starší"
 nazev = "Po přepočtu"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zpracovat položky po přepočtu (`docs/pozorovani/krajni_korpusy.md`): text beze slov bez řetězu řádu 2, P46, pravítko A/B, jazyky (~590), šifra se samosrovnáním, hesla ve zkratce, šev u šesti jazyků."
 fakta = ["P46"]
 
@@ -673,7 +710,7 @@ id = "T068"
 oddil = "Starší"
 nazev = "Kola podle f57v"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zjistit, zda je kolo f57v schéma s obsahem z textu, nebo čtení dávající kolu víc místa, a vyřešit `f`/`p` na 9. místě řady, kam končí ruce a stopu u f49v nezávisle."
 fakta = ["I32", "I33"]
 
@@ -683,7 +720,7 @@ oddil = "Starší"
 nazev = "List f66r proti kolu"
 remotefox = true
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Porovnat list f66r s kolem: plné rozlišení, sloupec znak po znaku, `dairal`, `saly`, `okees` v knize, uložení f57 a f66 v archu, ruce ze skenu."
 fakta = []
 
@@ -692,7 +729,7 @@ id = "T070"
 oddil = "1. Korpusy a systém měření"
 nazev = "Řez se učí i z f57v:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Rozhodnout, zda se řez učí i z f57v (kus `d` jen z 5 míst kola: 9,2 % proti 4,3 %, práh 5 %; I88, I89)."
 fakta = ["I88", "I89"]
 
@@ -701,7 +738,7 @@ id = "T071"
 oddil = "1. Korpusy a systém měření"
 nazev = "Další vrstvy korpusu:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Přidat další vrstvy korpusu: počet čárek, pravopis ruky, začátek podle předchozího konce, desetinu slov mimo vzorec po řezu (A18), zadní a opakovaný řez."
 fakta = ["A18"]
 
@@ -710,7 +747,7 @@ id = "T072"
 oddil = "1. Korpusy a systém měření"
 nazev = "Do sady měr:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Přidat do sady měr „co text žádá po zařízení“, dosah švu na vysoký znak (D18), rozsahy z víc kusů a rozsah pro „slov známých z B“."
 fakta = ["D18"]
 
@@ -719,7 +756,7 @@ id = "T073"
 oddil = "1. Korpusy a systém měření"
 nazev = "Míra návaznosti"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zavést míru návaznosti pro písma se třemi a více tvary (`scripts/todo_scripts.py order`)."
 fakta = []
 
@@ -728,7 +765,7 @@ id = "T074"
 oddil = "2. Řádek a jeho začátek"
 nazev = "Písmeno na začátku řádku:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Změřit písmeno na začátku řádku: posun koncovek ruky 3, základ proti popiskům, směr střídání po rukách a oddílech (`scripts/setting_marks.py`) a kalibraci „vyhýbá se řádku nad sebou“."
 fakta = []
 
@@ -737,7 +774,7 @@ id = "T075"
 oddil = "3. Stroje a šifry"
 nazev = "[Šev](VLASTNOSTI.md#sev-mezi-slovy) za prvním znakem"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Změřit šev za prvním znakem (D18): srovnávací texty, poslední znak nebo koncovka, zbytek nad nulou a slovo psané s mezerou."
 fakta = ["D18"]
 
@@ -746,7 +783,7 @@ id = "T076"
 oddil = "3. Stroje a šifry"
 nazev = "Písmeno na slovo s homofony:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Dělat písmeno na slovo s homofony: symbol ze tří rysů s výběrem podle slova před, lamač slévání i štěpení písmen (`homophone_solver.py`), lamač přísné záměny na víc textech."
 fakta = []
 
@@ -755,7 +792,7 @@ id = "T077"
 oddil = "3. Stroje a šifry"
 nazev = "Mřížka mimo test periody"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zkusit mřížku mimo test periody (`scripts/grille_test.py`): přední proti přednímu kusu, nad znaky, políčko = kus, velikost po arších."
 fakta = []
 
@@ -765,7 +802,7 @@ oddil = "4. Záchytné body zvenku"
 nazev = "Sloupec f49v a kruh 17 znaků na f57v:"
 remotefox = true
 stav = "stojí; paleograf a páry od lidí čekají na lidi zvenku"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zjistit, proč jsou ve sloupci f49v a kruhu 17 znaků na f57v místa 1, 4, 9, 12, 15 a kde řada začíná vůči postavám; číslice 1 až 5 u sloupce f49v nechat posoudit paleografem."
 fakta = []
 
@@ -774,7 +811,7 @@ id = "T079"
 oddil = "4. Záchytné body zvenku"
 nazev = "Herbář v plném rozlišení"
 stav = "stojí; paleograf a páry od lidí čekají na lidi zvenku"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Získat herbář v plném rozlišení (dnes 1 500 bodů), páry „táž rostlina dvakrát“ od lidí (20+ předem) a dobové popsané obrázky pro popisky."
 fakta = []
 
@@ -783,7 +820,7 @@ id = "T080"
 oddil = "4. Záchytné body zvenku"
 nazev = "„Stav archu“ v literatuře dřív"
 stav = "stojí; paleograf a páry od lidí čekají na lidi zvenku"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Ověřit, zda je „stav archu“ v literatuře dřív (Sterneck, Polish a Bowern 2021), a sestavit tabulku `LINE` ve `scripts/glossary_f66r.py` podle `data/f66r_sloupce.tsv`."
 fakta = []
 
@@ -792,7 +829,7 @@ id = "T081"
 oddil = "5. Popisky a názvy"
 nazev = "Popisky na skenech:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Doplnit popisky na skenech (878 z 1 037, druhý čtenář u nejistých), paralelu f76r.17 ↔ f83r.24 a svislou vzdálenost popisku a řádku (f82v) se souřadnicemi řádků."
 fakta = []
 
@@ -801,7 +838,7 @@ id = "T082"
 oddil = "5. Popisky a názvy"
 nazev = "Názvy hrubou silou"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zkusit názvy hrubou silou s volnějším zápisem, rozetami, farmacií a zodiakem proti jménům rostlin."
 fakta = []
 
@@ -810,7 +847,7 @@ id = "T083"
 oddil = "6. Obrázky očima"
 nazev = "Herbář stránku po stránce, vztah kresby a textu, jaká kniha to je"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Projít herbář stránku po stránce (vztah kresby a textu, jaká kniha to je, co je divné, herbář ruky 2 proti jejím lázním) jako pozorování, ne závěry."
 fakta = []
 
@@ -820,7 +857,7 @@ oddil = "6. Obrázky očima"
 nazev = "Vyprávěcí hypotézy z obrázků"
 remotefox = true
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Postavit vyprávěcí hypotézy z obrázků: další kolo s oříznutými snímky, rolemi a měřitelnou předpovědí (růžice, kosmologické kruhy, farmacie)."
 fakta = ["I30"]
 
@@ -829,7 +866,7 @@ id = "T085"
 oddil = "7. Čísla"
 nazev = "[Číslovky psané slovy](EXPERIMENTY.md#daji-se-najit-cislovky-psane-slovy):"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Najít lepší metodu pro číslovky psané slovy (síla 6 až 13 %), nebo to vzdát."
 fakta = []
 
@@ -838,7 +875,7 @@ id = "T086"
 oddil = "8. Prezentace"
 nazev = "Vzhled v prohlížeči"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zkontrolovat vzhled prezentace v prohlížeči a kliknutí na obrázek (vede na `data/`) a doplnit původ obrázků do `IMAGE_ORIGINS` v `scripts/build_site.py` včetně skenu pro 5 obrázků listů 85, 86."
 fakta = []
 
@@ -847,7 +884,7 @@ id = "T087"
 oddil = "8. Prezentace"
 nazev = "Přepis nad skenem:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Dokončit přepis nad skenem: řádky chybí u f75r, 6 listů se sloupci, 4 v kruhu, 20 bez odstavců; opravit hledač krátkých slov (`SHORTEST`, `without_margin`) a zkoušku konců; ověřit na telefonu."
 fakta = []
 
@@ -856,7 +893,7 @@ id = "T088"
 oddil = "8. Prezentace"
 nazev = "Odkaz stroj ↔ výsledky"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Propojit `mechanismus.md` a `docs/system/vysledky_stroju.md` a vysvětlit, proč je znak navíc u prvního slova 24,1 % (A21) proti 18,4 % (A35)."
 fakta = ["A21", "A35"]
 
@@ -865,7 +902,7 @@ id = "T089"
 oddil = "9. Údržba"
 nazev = "`ruff`/`black`"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zavést `ruff` / `black`."
 fakta = []
 
@@ -874,7 +911,7 @@ id = "T090"
 oddil = "9. Údržba"
 nazev = "Mimo axiom, nedělá se, dokud RemoteFox neřekne"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Nedělat úkoly o tom, zda je to šifra či generátor a zda slova navazují (N1, N10, T11, N9 (c) a část oddílu 3), dokud RemoteFox neřekne."
 fakta = ["F25", "F28"]
 
@@ -883,7 +920,7 @@ id = "T091"
 oddil = "9. Údržba"
 nazev = "Otisky mechanismu jako soudce"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Použít otisky mechanismu jako soudce místo 36 měr (I128): běh nad vzorkem chybí, kontrola prošla jen s pevným startem řádku (síto se stavem)."
 fakta = ["I128"]
 
@@ -892,7 +929,7 @@ id = "T092"
 oddil = "9. Údržba"
 nazev = "Page Key (I129): jazykový soudce s prošlou kontrolou"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Postavit jazykového soudce Page Key s prošlou kontrolou (zasazený klíč dnes nenajde: 5,95 bitu proti 3,06 otevřeného textu)."
 fakta = ["I129"]
 
@@ -901,7 +938,7 @@ id = "T093"
 oddil = "9. Údržba"
 nazev = "Zbylé 4 testy z auditu"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Dodělat zbylé 4 testy z auditu (studie e); test 2 je hotový jako I127."
 fakta = ["I127"]
 
@@ -910,7 +947,7 @@ id = "T094"
 oddil = "9. Údržba"
 nazev = "Otočení per řádek na f66r, v2 a dva zbylé řezy"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Udělat otočení per řádek na f66r, v2 a dva zbylé řezy (studie c; v1 řez 2/3 záporný)."
 fakta = []
 
@@ -919,7 +956,7 @@ id = "T095"
 oddil = "9. Údržba"
 nazev = "Rosetta (I129) na řezech 23+12 / 23+34"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Pustit Rosettu (I129) na řezech 23+12 / 23+34 (druhý řez × 68 nastavení), napřed změřit cenu jednoho kusu."
 fakta = ["I129"]
 
@@ -928,7 +965,7 @@ id = "T096"
 oddil = "9. Údržba"
 nazev = "Pevná tichá písmena"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Dokončit pevná tichá písmena: nápis f66r bez samohlásek (`uen mue clef` → `n m clf`) a sady `top<N>`."
 fakta = ["I132"]
 
@@ -937,7 +974,7 @@ id = "T097"
 oddil = "9. Údržba"
 nazev = "Hrubá síla s3b, po prevword:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Pustit hrubou sílu s3b po prevword: indikátor + krok skórem s3b, kandidát = rank ≥ +0,15 po vyřazení tabulek, pak π-nula, čtení `cap1` i `cap2` a opakování na druhé půlce rukopisu."
 fakta = ["I141"]
 
@@ -946,7 +983,7 @@ id = "T098"
 oddil = "9. Údržba"
 nazev = "Práh pro homofony:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Ověřit práh pro homofony na víc programech (plant s homofony při F 0,8 dává +0,145, těsně pod +0,15), než se použije pro rodiny s homofony."
 fakta = ["I143"]
 
@@ -955,7 +992,7 @@ id = "T099"
 oddil = "9. Údržba"
 nazev = "Hrubá síla s3b, pokrytí 0,2 až 0,4:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Pustit doplněk hrubé síly s3b s pokrytím 0,2 až 0,4 (`--min-cover 0.2 --max-cover 0.4`), protože řídká šifra pod 0,4 je slepá skvrna."
 fakta = []
 
@@ -964,7 +1001,7 @@ id = "T100"
 oddil = "9. Údržba"
 nazev = "Hrubá síla s3b, nula z jednoho losu je hlučná"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Rozhodnout kolem nuly hrubé síly s3b: indikátor a komplement za s3c, pro prevword jiná nula, nejlepší los z K nebo delší žíhání nuly."
 fakta = []
 
@@ -973,7 +1010,7 @@ id = "T101"
 oddil = "9. Údržba"
 nazev = "Krok po řadě, k = 13"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Změřit krok po řadě k = 13 jen pod nulou, která drží šev i řádek (`scripts/seam_row_step.py`)."
 fakta = ["I146"]
 
@@ -982,7 +1019,7 @@ id = "T102"
 oddil = "9. Údržba"
 nazev = "Síto strojů, model písaře"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Přidat do gramatiky síta strojů `q-` jako začátek slova (od 26. 10. `q` jen z `qokar`, P-C) a uzavřenější slovník, pak test dosažitelnosti."
 fakta = ["I152"]
 
@@ -991,7 +1028,7 @@ id = "T103"
 oddil = "9. Údržba"
 nazev = "Prevring"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Najít skóre, které rukopis u prevring změří (kontrola prošla 3 ze 4, rukopis má 4 z 1 119 programů)."
 fakta = ["I153"]
 
@@ -1000,7 +1037,7 @@ id = "T104"
 oddil = "9. Údržba"
 nazev = "Síto měření 3"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Dokončit síto měření 3: souhrn `l2u3` po rukách bez verdiktu o kole (`sieve_pool.py summary --measure 3`) a každého přeživšího ověřit luštěním (`sieve_survivor_read.py`, verze 2)."
 fakta = ["I185", "I187"]
 
@@ -1009,7 +1046,7 @@ id = "T105"
 oddil = "9. Údržba"
 nazev = "Zbytek osy `l2u` a `l2uo`:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Pustit zbytek osy `l2u` a `l2uo` z hotových job souborů."
 fakta = []
 
@@ -1018,7 +1055,7 @@ id = "T106"
 oddil = "9. Údržba"
 nazev = "Obrácené síto bez klíče"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Vyzkoušet záchrany obráceného síta bez klíče: srovnání při stejném pokrytí a token odolný proti jedné chybné buňce; využít pokrytí a `cover_x` jako levné předsíto."
 fakta = ["I178"]
 
@@ -1027,7 +1064,7 @@ id = "T107"
 oddil = "9. Údržba"
 nazev = "Doplněk síta l2x: nejdřív vzorek"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Udělat vzorek doplňku síta l2x po řezu (~3 %) a podle přeživších rozhodnout, zda pouštět celý (odhad ~21 dní poolu)."
 fakta = ["I180"]
 
@@ -1037,7 +1074,7 @@ oddil = "9. Údržba"
 nazev = "Sloupec f49v jako nastavení stroje"
 remotefox = true
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Dešifrovat každý řádek f49v se znakem sloupce jako nastavením proti řádkům s přeházenými znaky sloupce."
 fakta = ["I72", "I99", "I100"]
 
@@ -1046,7 +1083,7 @@ id = "T109"
 oddil = "9. Údržba"
 nazev = "Periodický skip jako osa síta"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Udělat větší pilot periodického skipu jako osy síta, než se osa přidá (pilot +11,8 % nad šumem jen ze 17 párů)."
 fakta = ["I172"]
 
@@ -1055,7 +1092,7 @@ id = "T110"
 oddil = "9. Údržba"
 nazev = "Čtení zpět jako tvrdá podmínka síta"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Ověřit, že čtení zpět jako tvrdá podmínka síta nevyřezává správné stroje s homofony (ze 23 zasazených strojů projde 1)."
 fakta = ["I158"]
 
@@ -1065,7 +1102,7 @@ oddil = "9. Údržba"
 nazev = "Vazba slovo → slovo jako standard?"
 remotefox = true
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Rozhodnout, zda se vazba slovo → slovo smí brát jako standard, když je slepá ke klíči a okrajová slova řádku překlápí exces do záporu (I208)."
 fakta = ["I162", "I163", "I208"]
 
@@ -1074,7 +1111,7 @@ id = "T112"
 oddil = "9. Údržba"
 nazev = "Adaptér hrubé síly na programy gramatiky síta"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Přeložit přeživší síta na programy lamače hrubé síly (adaptér)."
 fakta = []
 
@@ -1084,7 +1121,7 @@ oddil = "9. Údržba"
 nazev = "Přeměřit závěry na vadném hodnocení nebo čtení"
 remotefox = true
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Přeměřit závěry na vadném hodnocení nebo čtení podle seznamu `data/remeasure_audit_2026-10-21.md`, napřed priorita 1."
 fakta = []
 
@@ -1093,7 +1130,7 @@ id = "T114"
 oddil = "9. Údržba"
 nazev = "Programy `first1` / `last1` v hrubé síle"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Přidat do hrubé síly programy `first1` / `last1` (písař vezme z položky jen první nebo poslední znak), kontrola napřed."
 fakta = []
 
@@ -1102,7 +1139,7 @@ id = "T115"
 oddil = "9. Údržba"
 nazev = "Otočení po každém písmenu"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zkoušet otočení po každém písmenu jako pravidlo otáčení kola."
 fakta = ["I189"]
 
@@ -1111,7 +1148,7 @@ id = "T116"
 oddil = "9. Údržba"
 nazev = "Kostra, patro 2, míra v3:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Udělat souhrn kostry (patro 2, míra v3) přes zařízení a vynechat krok 0 se švem z verdiktu."
 fakta = ["I144", "I224"]
 
@@ -1121,7 +1158,7 @@ oddil = "9. Údržba"
 nazev = "Kostra, druhá vlna"
 remotefox = true
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Pustit druhou vlnu kostry (podoba A a skupiny 1 až 4, švy 0,8 a 0,6, `--folds sent`, `q` strip jako parametr, 19 nul místo 5, patro 5 po opravě skóre)."
 fakta = ["I224"]
 
@@ -1130,7 +1167,7 @@ id = "T118"
 oddil = "9. Údržba"
 nazev = "Kostra, skupina `word`:"
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zjistit, proč vnitřní kontrola kostry ve skupině `word` na zasazeném textu nic nepřečte, než se skupina znovu pustí."
 fakta = []
 
@@ -1140,39 +1177,6 @@ oddil = "9. Údržba"
 nazev = "Otočení řádku podle značky f66r + krok"
 remotefox = true
 stav = "stojí, nikdo na tom nedělá"
-pohled = "27. 10."
+pohled = "28. 10."
 co = "Zkoušet otočení řádku podle značky f66r + krok: první jednotka řádku (indikátor) a poslední znak předchozího slova."
-fakta = []
-
-[[ukol]]
-id = "T120"
-priorita = "P1"
-oddil = "Geometrické hledání, interpret a stavba slova (P0, P1)"
-nazev = "Osa strojů: vstupní prstenec 2 / 4"
-remotefox = true
-stav = "nikdo na tom nedělá"
-pohled = "28. 10."
-co = "Přidat vstup latinkou na řadě prstence 4 jako osu (dnes vlny 2 a 3 jen vstup na 2); verdikty vln 2 a 3 platí jen pro vstup na 2."
-fakta = ["I238"]
-
-[[ukol]]
-id = "T121"
-priorita = "P1"
-oddil = "Geometrické hledání, interpret a stavba slova (P0, P1)"
-nazev = "Střed jako mapa skoků"
-remotefox = true
-stav = "změřeno: sh se jako q nechová (jump_map.py); q kotva výběru kusu"
-pohled = "28. 10."
-co = "Ověřit, zda paprsky nápisů středu míří na cíle skoků (ocfhor okear → qokar, aralarar → sh, arkaldy → soeos, okeely → dkals) a slova na sh se chovají jako slova na q."
-fakta = []
-
-[[ukol]]
-id = "T122"
-priorita = "P0"
-oddil = "Geometrické hledání, interpret a stavba slova (P0, P1)"
-nazev = "f66r ř. 5 a paprsek qokar"
-remotefox = true
-stav = "čeká (další krok: otočení disku podle znaku u řádku)"
-pohled = "28. 10."
-co = "Celé pozorování v docs/pozorovani/f66r_radek5_qokar.md; ověřit, zda řádky s jiným znakem sednou po otočení disku podle znaku."
 fakta = []

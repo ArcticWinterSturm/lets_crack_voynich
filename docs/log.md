@@ -506,3 +506,12 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - `rs_hook` vedle verdikt nemění; f66r mark any z −0,516, mark 24 −0,278, bez verdiktu
 - `sh` = s|r|d|y: `y` ručně, `box.sources.CANON` ho nečte (TODO P1 kanon `sh` 4 × 3)
 - → ne (I241): lavice stojí na místech (začátek slova, předpona, I218), kde se prstenec mění tak jako tak; pro hrubou sílu lavice není kotva stavu (na rozdíl od `q`)
+
+### 28. 10. 10:33 · Gramatika tahů na q-řádcích f66r, střed jako mapa skoků, přepočet I240 a I241 pod kanonem `sh`+`y` (qline_moves, jump_map, bench_switch, icount_instruction; zápis Claude)
+
+- qline_moves: 8 q-řádků f66r (jeho papírové bloky), gramatika „obojí, skok 2“: skóre 562, vysvětleno 66/75, z a +1,585; zisk +60,316 proti negativům +38,234 ± 11,590, z +1,905, síla 0,17; plant z ≥ 3 v 10 z 10, negativ 1 z 10 → slabé (I242)
+- qline_moves vedle: nit skok 2 z +3,233, nit skok 1|2 +3,129, pravítko +0,508 / +0,377 (6 gramatik bez korekce); start z `qokar` u znaku `y` deficit 8 / 10 / 8 (jiné znaky průměr 6,44); nula b z +3,95 (s restartem na `q` +1,31)
+- jump_map: spouštěč lifty `sh` proti `q` r −0,52 / −0,48 / −0,30; `q` za sebou proti nule švu 0,35 / 1,16 / 1,19×; skok `q` z 0,637 / 0,315 / −0,051 (síla 0,04 / 0,13 / 0,09), `sh` −0,398 / −1,464 / −3,055; K1 q 4,24, `sh` 4,405; `so` `dk` `ot` `pch` K1 FAIL → text skok nepotvrzuje (I243)
+- bench_switch pod kanonem `sh` = s|r|d|y z `box.sources`: mark 24 z 0,571 / 1,045 / 0,162 (síla 1,00), mark any 0,233 / 1,255 / −1,359 (0,98 / 0,96 / 0,87) → ne; canon any 0,657 / 1,071 / −1,638 (0,44 / 0,78 / 0,19) → slabé (dřív nerozhodnuto); canon 24 K1 FAIL
+- icount_instruction pod týmž kanonem: E a K beze změny (I239); prstenec z −1,051 / −0,503 / 3,679, síla 0,90 / 0,93 / 1,00; posun −1,76 / −1,07 / 1,647, plant kroku 0,27 FAIL → I240 verdikt stejný
+- → I242 slabé, I243 slabé (sh ≠ q), I241 opraveno (canon slabé), I240 nová čísla; I238 se přepočítává (kontroly vlny 2 5/5, `data/geo_readback2c_controls_run.txt`)
