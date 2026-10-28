@@ -1161,7 +1161,18 @@ priorita = "P1"
 oddil = "Geometrické hledání, interpret a stavba slova (P0, P1)"
 nazev = "Střed jako mapa skoků"
 remotefox = true
-stav = "nikdo na tom nedělá"
+stav = "změřeno: sh se jako q nechová (jump_map.py); q kotva výběru kusu"
 pohled = "28. 10."
 co = "Ověřit, zda paprsky nápisů středu míří na cíle skoků (ocfhor okear → qokar, aralarar → sh, arkaldy → soeos, okeely → dkals) a slova na sh se chovají jako slova na q."
+fakta = []
+
+[[ukol]]
+id = "T122"
+priorita = "P0"
+oddil = "Geometrické hledání, interpret a stavba slova (P0, P1)"
+nazev = "f66r ř. 5 a paprsek qokar"
+remotefox = true
+stav = "čeká (další krok: otočení disku podle znaku u řádku)"
+pohled = "28. 10."
+co = "Celé pozorování v docs/pozorovani/f66r_radek5_qokar.md; ověřit, zda řádky s jiným znakem sednou po otočení disku podle znaku."
 fakta = []
