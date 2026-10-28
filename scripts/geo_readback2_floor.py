@@ -16,7 +16,8 @@ Changes   as registered in geo_readback2 before any pool run (its CHANGES): the 
           complete cipher only; after phase B2's controls (SHAPE_CHANGES): the plants' check takes a thread winner of
           a ruler plant (and back), a ruler-written plant being a thread-written one (Wheel.write_cell writes the
           first line of a ruler); every other shape must be equal. Before phase A2 (POWER_CHANGES): the power of
-          2aq is read under the anchor when its checkpoints are given, phase A's beside without a word.
+          2aq is read under the anchor when its checkpoints are given, phase A's beside without a word. Before phase
+          A3 (QONLY_CHANGES): the power of 2aq under qonly (q / piece), a table per value, A2's beside.
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2b_2a_power_* checkpoints/geo_readback2b_2b_power_* checkpoints/geo_readback2b_*_sieve_* checkpoints/geo_readback2b2_2aq_plant* checkpoints/geo_readback2b2_2aq_timm* > geo_readback2b2_floor2_run.txt
@@ -25,6 +26,8 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2b_2a_power_* checkpoints/geo_readback2b_2b_power_* checkpoints/geo_readback2b_*_sieve_* checkpoints/geo_readback2c_* > geo_readback2c_run.txt
   (phases A2, B2 and C2 under the canon of 26 Oct, sh a bench with s, r, d or y: jobs geo_readback2c_*; the
   checkpoints of geo_readback2b2_* were read under the nine readings of sh and are refused, require_sources)
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2b_2a_power_* checkpoints/geo_readback2b_2b_power_* checkpoints/geo_readback2b_*_sieve_* checkpoints/geo_readback2c_* checkpoints/geo_readback2d_2aq_power_* > geo_readback2d_run.txt
+  (phase A3, the power of 2aq under both values of qonly, beside C2: QONLY_CHANGES)
 """
 
 from __future__ import annotations
@@ -105,6 +108,19 @@ before phase A2 ran (the power of 2aq under the anchor, geo_readback2 power --sp
   checkpoints the report is line for line the same but for the power). The power of a class drawing ruler plants
   is a lower bound (a ruler writes the thread's line; geo_readback2's CHANGES). The box's verdict word stays the
   rule's (it declares no control.Power); 'no' is said per class in the power table."""
+QONLY_CHANGES = """\
+before phase A3 ran (the power of 2aq under qonly, geo_readback2 power --space 2aq --qonly q / piece, jobs
+  geo_readback2d_2aq_power_qq_* and _qp_*: none of its plants seen), after phase A2's power (geo_readback2c_2aq_power_*,
+  a piece that is q alone written as nothing: empty verbose words) and RemoteFox's answer of 28 Oct ("mno, nevím. buď
+  opíše q, nebo opíše kus"; geo_readback2's CHANGES). Phase A3 is a kind of its own: the power records of 2aq that carry
+  qonly, under one registration (geo_readback2's, after the change; it need not be B / C's). Each value of qonly gets
+  a power table of its own with its words ('no' where f66r is not (a) and the power >= 0.8), told against the same T +
+  50 and the same floors as A2 (C2's f66r and B2's plants and Timm, under their registration). When A3 is given, A2's
+  table stays beside without a word. Nothing else changes (checks, rows, T, sieve, structure, eyes: as before). Bound,
+  registered with the axis: the readers of qonly read f66r and Timm otherwise than C2's legacy reader only in the
+  batches with the piece before (and under "q" Timm in verbose; geo_readback_qonly_probe section 4: a machine's f66r
+  excess by up to 37 bits, its Timm floor by up to 65), far inside f66r's distance to T + 50 (excess -665 bits, above
+  floor -715 under C2); a power plant within ~65 bits of T + 50 may fall the other way under its value's own floor."""
 
 
 def measure(data, rng) -> dict[str, object]:
@@ -152,7 +168,7 @@ RULE = control.Rule(
     power=None,
     show=tuple(key for shown in g2.RULE.show for key in ((shown, "same but unit, ruler as thread") if shown == "same but unit" else (shown,))),
     prediction=g2.RULE.prediction,
-    changes=g2.RULE.changes + "\n" + SHAPE_CHANGES + "\n" + POWER_CHANGES,
+    changes=g2.RULE.changes + "\n" + SHAPE_CHANGES + "\n" + POWER_CHANGES + "\n" + QONLY_CHANGES,
 )
 
 
@@ -177,10 +193,11 @@ def index_files(paths: list[str]) -> tuple[dict, dict, dict, dict | None]:
     """
     The checkpoints by kind: searches {(space, text): {search: {shard: path}}}, power and sieve records, beside.
     By kind: phase A = the power and sieve of 2a / 2b and the runs under their registration (Timm of 2a / 2b);
-    phase A2 = the power of 2aq under the anchor; phases B / C = every other run (under the anchor, Timm of 2aq
-    among them; they may share phase A2's registration). Each phase under one registration; phases A2 and B / C
-    read under the current sources (require_sources). Phase A's sources are printed, not required: it ran before
-    they were recorded, under the alphabet of its own day.
+    phase A2 = the power of 2aq under the anchor; phase A3 = the power of 2aq under qonly (power_records[(space,
+    qonly)], both values); phases B / C = every other run (under the anchor, Timm of 2aq among them; they may share
+    phase A2's registration). Each phase under one registration; phases A2, A3 and B / C read under the current
+    sources (require_sources). Phase A's sources are printed, not required: it ran before they were recorded, under
+    the alphabet of its own day.
     """
     searches: dict = {}
     power_records: dict = {space: [] for space in g2.ALL_SPACES}
@@ -197,8 +214,9 @@ def index_files(paths: list[str]) -> tuple[dict, dict, dict, dict | None]:
         sources_of[path] = record.get("sources")
         mode = record.get("mode", "run")
         if mode == "power":
-            phase_of[path] = "A2" if record["space"] in g2.SUBSPACES else "A"
-            power_records[record["space"]] += record["plants"]
+            qonly = record.get("qonly")
+            phase_of[path] = "A" if record["space"] not in g2.SUBSPACES else "A2" if qonly is None else "A3"
+            power_records.setdefault(record["space"] if qonly is None else (record["space"], qonly), []).extend(record["plants"])
         elif mode == "sieve":
             phase_of[path] = "A"
             sieve_records[record["space"]] += record["writers"]
@@ -208,7 +226,7 @@ def index_files(paths: list[str]) -> tuple[dict, dict, dict, dict | None]:
             for search in record["searches"]:
                 searches.setdefault((record["space"], record["text"]), {}).setdefault(search, {})[(record["shard"], record["shards"], record.get("limit", 0))] = path
     registration_a = {registration_of[path] for path, phase in phase_of.items() if phase == "A"}
-    registrations: dict[str, dict[str, str]] = {"A": {}, "A2": {}, "B/C": {}}
+    registrations: dict[str, dict[str, str]] = {"A": {}, "A2": {}, "A3": {}, "B/C": {}}
     for path, sha in registration_of.items():
         phase_of.setdefault(path, "A" if sha in registration_a else "B/C")
         registrations[phase_of[path]].setdefault(sha, path)
@@ -337,7 +355,15 @@ def merge(args: argparse.Namespace) -> None:
         threshold = (max(null_max) if null_max else math.nan) + MARGIN
         q_plants = [p for p in power_records[base] if g2.writes_q(machine_at(base, p["machine"]).batch)]
         anchored = power_records[space]
-        if anchored:
+        qonly_tables = {qonly: power_records[(space, qonly)] for qonly in g2.QONLY if power_records.get((space, qonly))}
+        if qonly_tables:
+            if anchored:
+                print(f"{space} power beside (phase A2, a piece that is q alone written as nothing; no word): {len(anchored)} power plants of {space}")
+                print(power_report(space, anchored, threshold, None, floor_used))
+            for qonly, plants in qonly_tables.items():
+                print(f"\n{space} power under the anchor, qonly {qonly} (phase A3, QONLY_CHANGES): {len(plants)} power plants of {space}, a piece that is q alone written {'as q' if qonly == 'q' else 'as the piece one glyph further on'}, each read as f66r is under that value, less its machine's floor under the anchor (Timm of {space}); a lower bound where ruler plants are drawn")
+                print(power_report(space, plants, threshold, manuscript_holds, floor_used))
+        elif anchored:
             print(f"{space} power beside (phase A, read without the anchor; no word): the {len(q_plants)} of {len(power_records[base])} power plants of {base} whose machine writes q")
             print(power_report(base, q_plants, threshold, None, floors[base]))
             print(f"\n{space} power under the anchor (phase A2): {len(anchored)} power plants of {space}, each read as f66r is, less its machine's floor under the anchor (Timm of {space}); a lower bound where ruler plants are drawn")
