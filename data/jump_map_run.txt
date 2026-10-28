@@ -1,0 +1,782 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: jump_map q
+registered 2026-10-28T01:30:34Z before any measurement; rule sha256 e725a049592f892cca5da81e755c4317dceb374bf1b621bd0ad6e3195a6f08f1
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_jump",
+ "measure sha256": "9107e8086912b623931cf6827f7bef2d20949005eaa08f6f0021051f6ef91310",
+ "name": "jump_map q",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "plant neg",
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "(jump q) words beginning q: the next word within 45 degrees of qokar (ring 1 place 39, 222.30-231.45, middle 226.9)\nThe hypothesis (the controller's reading of his rays, 28 Oct): an inscription = a named jump, the ray points at the\n  target; q-words = jump to qokar; words beginning with another target behave like q-words.\nMine (the agent's, before any number of this script; seen: I235, I238, I241, the controller's rough numbers (q-q\n  identical 7.9 % vs 2.1 %, q after -y 26.5 % / -d 20 %), the counts of the groups (soe 7 words, dkal 0 in hands\n  1-3) and wave 2's ring 1 cells; no probe number of the manuscript):\n  1 repeats: q identical above the page null (ratio > 2), most of it left under the seam null; sh same-group above\n    page, weaker than q.\n  2 jump: q's next word nearer qokar than the null in hands 2 and 3 only weakly (z 1-3), sh under 3 everywhere;\n    so, dk, ot, pch under 3 or under resolution (dk too rare for a plant). The plant passes for q and sh, fails\n    for dk.\n  3 trigger: q strongly by the seam class (after y), sh weaker and with another profile (r of the lifts with q < 0.5).\nRules (fixed before the run): 2 jump holds z >= 3; checks: plant median z >= 3, plant neg z >= 3 in at most 0.1;\n  power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. The row without\n  next words of G and f66r are beside, no verdict. Parts 1 and 3 are descriptive (nulls, no plant, no verdict).",
+  "show": [
+   "pairs",
+   "real",
+   "null mean",
+   "sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "jump_map.py",
+ "script sha256": "fce9e6fc88d06461fa8d23d991ddeb0a07be97fe16625b33b6ab6273b9dcbca7",
+ "seed": 2851,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  (jump q) words beginning q: the next word within 45 degrees of qokar (ring 1 place 39, 222.30-231.45, middle 226.9)
+  The hypothesis (the controller's reading of his rays, 28 Oct): an inscription = a named jump, the ray points at the
+    target; q-words = jump to qokar; words beginning with another target behave like q-words.
+  Mine (the agent's, before any number of this script; seen: I235, I238, I241, the controller's rough numbers (q-q
+    identical 7.9 % vs 2.1 %, q after -y 26.5 % / -d 20 %), the counts of the groups (soe 7 words, dkal 0 in hands
+    1-3) and wave 2's ring 1 cells; no probe number of the manuscript):
+    1 repeats: q identical above the page null (ratio > 2), most of it left under the seam null; sh same-group above
+      page, weaker than q.
+    2 jump: q's next word nearer qokar than the null in hands 2 and 3 only weakly (z 1-3), sh under 3 everywhere;
+      so, dk, ot, pch under 3 or under resolution (dk too rare for a plant). The plant passes for q and sh, fails
+      for dk.
+    3 trigger: q strongly by the seam class (after y), sh weaker and with another profile (r of the lifts with q < 0.5).
+  Rules (fixed before the run): 2 jump holds z >= 3; checks: plant median z >= 3, plant neg z >= 3 in at most 0.1;
+    power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. The row without
+    next words of G and f66r are beside, no verdict. Parts 1 and 3 are descriptive (nulls, no plant, no verdict).
+changes of the tool after an earlier look (known before this run):
+  none
+
+CONTROL box.control 0.1: jump_map sh
+registered 2026-10-28T01:30:34Z before any measurement; rule sha256 99227fbeb7c4f0ced52da827ca4becb5ccfbec555def2bb2d613427db653072f
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_jump",
+ "measure sha256": "9107e8086912b623931cf6827f7bef2d20949005eaa08f6f0021051f6ef91310",
+ "name": "jump_map sh",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "plant neg",
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "(jump sh) words beginning s.e.e: the next word within 45 degrees of sh (ring 1 place 17, 55.40-58.45, middle 56.9)\nThe hypothesis (the controller's reading of his rays, 28 Oct): an inscription = a named jump, the ray points at the\n  target; q-words = jump to qokar; words beginning with another target behave like q-words.\nMine (the agent's, before any number of this script; seen: I235, I238, I241, the controller's rough numbers (q-q\n  identical 7.9 % vs 2.1 %, q after -y 26.5 % / -d 20 %), the counts of the groups (soe 7 words, dkal 0 in hands\n  1-3) and wave 2's ring 1 cells; no probe number of the manuscript):\n  1 repeats: q identical above the page null (ratio > 2), most of it left under the seam null; sh same-group above\n    page, weaker than q.\n  2 jump: q's next word nearer qokar than the null in hands 2 and 3 only weakly (z 1-3), sh under 3 everywhere;\n    so, dk, ot, pch under 3 or under resolution (dk too rare for a plant). The plant passes for q and sh, fails\n    for dk.\n  3 trigger: q strongly by the seam class (after y), sh weaker and with another profile (r of the lifts with q < 0.5).\nRules (fixed before the run): 2 jump holds z >= 3; checks: plant median z >= 3, plant neg z >= 3 in at most 0.1;\n  power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. The row without\n  next words of G and f66r are beside, no verdict. Parts 1 and 3 are descriptive (nulls, no plant, no verdict).",
+  "show": [
+   "pairs",
+   "real",
+   "null mean",
+   "sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "jump_map.py",
+ "script sha256": "fce9e6fc88d06461fa8d23d991ddeb0a07be97fe16625b33b6ab6273b9dcbca7",
+ "seed": 2861,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  (jump sh) words beginning s.e.e: the next word within 45 degrees of sh (ring 1 place 17, 55.40-58.45, middle 56.9)
+  The hypothesis (the controller's reading of his rays, 28 Oct): an inscription = a named jump, the ray points at the
+    target; q-words = jump to qokar; words beginning with another target behave like q-words.
+  Mine (the agent's, before any number of this script; seen: I235, I238, I241, the controller's rough numbers (q-q
+    identical 7.9 % vs 2.1 %, q after -y 26.5 % / -d 20 %), the counts of the groups (soe 7 words, dkal 0 in hands
+    1-3) and wave 2's ring 1 cells; no probe number of the manuscript):
+    1 repeats: q identical above the page null (ratio > 2), most of it left under the seam null; sh same-group above
+      page, weaker than q.
+    2 jump: q's next word nearer qokar than the null in hands 2 and 3 only weakly (z 1-3), sh under 3 everywhere;
+      so, dk, ot, pch under 3 or under resolution (dk too rare for a plant). The plant passes for q and sh, fails
+      for dk.
+    3 trigger: q strongly by the seam class (after y), sh weaker and with another profile (r of the lifts with q < 0.5).
+  Rules (fixed before the run): 2 jump holds z >= 3; checks: plant median z >= 3, plant neg z >= 3 in at most 0.1;
+    power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. The row without
+    next words of G and f66r are beside, no verdict. Parts 1 and 3 are descriptive (nulls, no plant, no verdict).
+changes of the tool after an earlier look (known before this run):
+  none
+
+CONTROL box.control 0.1: jump_map so
+registered 2026-10-28T01:30:34Z before any measurement; rule sha256 f92aca3847e1970eb193c3b3e1e736ccc94eaebc58eec66a99b27c001e549a88
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_jump",
+ "measure sha256": "9107e8086912b623931cf6827f7bef2d20949005eaa08f6f0021051f6ef91310",
+ "name": "jump_map so",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "plant neg",
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "(jump so) words beginning s.o: the next word within 45 degrees of soeos (ring 1 place 2, 323.50-330.75, middle 327.1)\nThe hypothesis (the controller's reading of his rays, 28 Oct): an inscription = a named jump, the ray points at the\n  target; q-words = jump to qokar; words beginning with another target behave like q-words.\nMine (the agent's, before any number of this script; seen: I235, I238, I241, the controller's rough numbers (q-q\n  identical 7.9 % vs 2.1 %, q after -y 26.5 % / -d 20 %), the counts of the groups (soe 7 words, dkal 0 in hands\n  1-3) and wave 2's ring 1 cells; no probe number of the manuscript):\n  1 repeats: q identical above the page null (ratio > 2), most of it left under the seam null; sh same-group above\n    page, weaker than q.\n  2 jump: q's next word nearer qokar than the null in hands 2 and 3 only weakly (z 1-3), sh under 3 everywhere;\n    so, dk, ot, pch under 3 or under resolution (dk too rare for a plant). The plant passes for q and sh, fails\n    for dk.\n  3 trigger: q strongly by the seam class (after y), sh weaker and with another profile (r of the lifts with q < 0.5).\nRules (fixed before the run): 2 jump holds z >= 3; checks: plant median z >= 3, plant neg z >= 3 in at most 0.1;\n  power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. The row without\n  next words of G and f66r are beside, no verdict. Parts 1 and 3 are descriptive (nulls, no plant, no verdict).",
+  "show": [
+   "pairs",
+   "real",
+   "null mean",
+   "sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "jump_map.py",
+ "script sha256": "fce9e6fc88d06461fa8d23d991ddeb0a07be97fe16625b33b6ab6273b9dcbca7",
+ "seed": 2871,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  (jump so) words beginning s.o: the next word within 45 degrees of soeos (ring 1 place 2, 323.50-330.75, middle 327.1)
+  The hypothesis (the controller's reading of his rays, 28 Oct): an inscription = a named jump, the ray points at the
+    target; q-words = jump to qokar; words beginning with another target behave like q-words.
+  Mine (the agent's, before any number of this script; seen: I235, I238, I241, the controller's rough numbers (q-q
+    identical 7.9 % vs 2.1 %, q after -y 26.5 % / -d 20 %), the counts of the groups (soe 7 words, dkal 0 in hands
+    1-3) and wave 2's ring 1 cells; no probe number of the manuscript):
+    1 repeats: q identical above the page null (ratio > 2), most of it left under the seam null; sh same-group above
+      page, weaker than q.
+    2 jump: q's next word nearer qokar than the null in hands 2 and 3 only weakly (z 1-3), sh under 3 everywhere;
+      so, dk, ot, pch under 3 or under resolution (dk too rare for a plant). The plant passes for q and sh, fails
+      for dk.
+    3 trigger: q strongly by the seam class (after y), sh weaker and with another profile (r of the lifts with q < 0.5).
+  Rules (fixed before the run): 2 jump holds z >= 3; checks: plant median z >= 3, plant neg z >= 3 in at most 0.1;
+    power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. The row without
+    next words of G and f66r are beside, no verdict. Parts 1 and 3 are descriptive (nulls, no plant, no verdict).
+changes of the tool after an earlier look (known before this run):
+  none
+
+CONTROL box.control 0.1: jump_map dk
+registered 2026-10-28T01:30:34Z before any measurement; rule sha256 a092e101e86f1609f3ca7d08580591d2d71b56e72765a16bd57e1c7243e5a2e8
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_jump",
+ "measure sha256": "9107e8086912b623931cf6827f7bef2d20949005eaa08f6f0021051f6ef91310",
+ "name": "jump_map dk",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "plant neg",
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "(jump dk) words beginning d.k: the next word within 45 degrees of dkals (ring 1 place 27, 133.35-141.90, middle 137.6)\nThe hypothesis (the controller's reading of his rays, 28 Oct): an inscription = a named jump, the ray points at the\n  target; q-words = jump to qokar; words beginning with another target behave like q-words.\nMine (the agent's, before any number of this script; seen: I235, I238, I241, the controller's rough numbers (q-q\n  identical 7.9 % vs 2.1 %, q after -y 26.5 % / -d 20 %), the counts of the groups (soe 7 words, dkal 0 in hands\n  1-3) and wave 2's ring 1 cells; no probe number of the manuscript):\n  1 repeats: q identical above the page null (ratio > 2), most of it left under the seam null; sh same-group above\n    page, weaker than q.\n  2 jump: q's next word nearer qokar than the null in hands 2 and 3 only weakly (z 1-3), sh under 3 everywhere;\n    so, dk, ot, pch under 3 or under resolution (dk too rare for a plant). The plant passes for q and sh, fails\n    for dk.\n  3 trigger: q strongly by the seam class (after y), sh weaker and with another profile (r of the lifts with q < 0.5).\nRules (fixed before the run): 2 jump holds z >= 3; checks: plant median z >= 3, plant neg z >= 3 in at most 0.1;\n  power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. The row without\n  next words of G and f66r are beside, no verdict. Parts 1 and 3 are descriptive (nulls, no plant, no verdict).",
+  "show": [
+   "pairs",
+   "real",
+   "null mean",
+   "sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "jump_map.py",
+ "script sha256": "fce9e6fc88d06461fa8d23d991ddeb0a07be97fe16625b33b6ab6273b9dcbca7",
+ "seed": 2881,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  (jump dk) words beginning d.k: the next word within 45 degrees of dkals (ring 1 place 27, 133.35-141.90, middle 137.6)
+  The hypothesis (the controller's reading of his rays, 28 Oct): an inscription = a named jump, the ray points at the
+    target; q-words = jump to qokar; words beginning with another target behave like q-words.
+  Mine (the agent's, before any number of this script; seen: I235, I238, I241, the controller's rough numbers (q-q
+    identical 7.9 % vs 2.1 %, q after -y 26.5 % / -d 20 %), the counts of the groups (soe 7 words, dkal 0 in hands
+    1-3) and wave 2's ring 1 cells; no probe number of the manuscript):
+    1 repeats: q identical above the page null (ratio > 2), most of it left under the seam null; sh same-group above
+      page, weaker than q.
+    2 jump: q's next word nearer qokar than the null in hands 2 and 3 only weakly (z 1-3), sh under 3 everywhere;
+      so, dk, ot, pch under 3 or under resolution (dk too rare for a plant). The plant passes for q and sh, fails
+      for dk.
+    3 trigger: q strongly by the seam class (after y), sh weaker and with another profile (r of the lifts with q < 0.5).
+  Rules (fixed before the run): 2 jump holds z >= 3; checks: plant median z >= 3, plant neg z >= 3 in at most 0.1;
+    power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. The row without
+    next words of G and f66r are beside, no verdict. Parts 1 and 3 are descriptive (nulls, no plant, no verdict).
+changes of the tool after an earlier look (known before this run):
+  none
+
+CONTROL box.control 0.1: jump_map ot
+registered 2026-10-28T01:30:34Z before any measurement; rule sha256 995041d59bdcc0ee8ecf9e0a5e423b3035d839b6ed0d9d6fba8dc348c7e807d7
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_jump",
+ "measure sha256": "9107e8086912b623931cf6827f7bef2d20949005eaa08f6f0021051f6ef91310",
+ "name": "jump_map ot",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "plant neg",
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "(jump ot) words beginning o.t: the next word within 45 degrees of oty (ring 1 place 28, 143.80-147.70, middle 145.8)\nThe hypothesis (the controller's reading of his rays, 28 Oct): an inscription = a named jump, the ray points at the\n  target; q-words = jump to qokar; words beginning with another target behave like q-words.\nMine (the agent's, before any number of this script; seen: I235, I238, I241, the controller's rough numbers (q-q\n  identical 7.9 % vs 2.1 %, q after -y 26.5 % / -d 20 %), the counts of the groups (soe 7 words, dkal 0 in hands\n  1-3) and wave 2's ring 1 cells; no probe number of the manuscript):\n  1 repeats: q identical above the page null (ratio > 2), most of it left under the seam null; sh same-group above\n    page, weaker than q.\n  2 jump: q's next word nearer qokar than the null in hands 2 and 3 only weakly (z 1-3), sh under 3 everywhere;\n    so, dk, ot, pch under 3 or under resolution (dk too rare for a plant). The plant passes for q and sh, fails\n    for dk.\n  3 trigger: q strongly by the seam class (after y), sh weaker and with another profile (r of the lifts with q < 0.5).\nRules (fixed before the run): 2 jump holds z >= 3; checks: plant median z >= 3, plant neg z >= 3 in at most 0.1;\n  power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. The row without\n  next words of G and f66r are beside, no verdict. Parts 1 and 3 are descriptive (nulls, no plant, no verdict).",
+  "show": [
+   "pairs",
+   "real",
+   "null mean",
+   "sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "jump_map.py",
+ "script sha256": "fce9e6fc88d06461fa8d23d991ddeb0a07be97fe16625b33b6ab6273b9dcbca7",
+ "seed": 2891,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  (jump ot) words beginning o.t: the next word within 45 degrees of oty (ring 1 place 28, 143.80-147.70, middle 145.8)
+  The hypothesis (the controller's reading of his rays, 28 Oct): an inscription = a named jump, the ray points at the
+    target; q-words = jump to qokar; words beginning with another target behave like q-words.
+  Mine (the agent's, before any number of this script; seen: I235, I238, I241, the controller's rough numbers (q-q
+    identical 7.9 % vs 2.1 %, q after -y 26.5 % / -d 20 %), the counts of the groups (soe 7 words, dkal 0 in hands
+    1-3) and wave 2's ring 1 cells; no probe number of the manuscript):
+    1 repeats: q identical above the page null (ratio > 2), most of it left under the seam null; sh same-group above
+      page, weaker than q.
+    2 jump: q's next word nearer qokar than the null in hands 2 and 3 only weakly (z 1-3), sh under 3 everywhere;
+      so, dk, ot, pch under 3 or under resolution (dk too rare for a plant). The plant passes for q and sh, fails
+      for dk.
+    3 trigger: q strongly by the seam class (after y), sh weaker and with another profile (r of the lifts with q < 0.5).
+  Rules (fixed before the run): 2 jump holds z >= 3; checks: plant median z >= 3, plant neg z >= 3 in at most 0.1;
+    power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. The row without
+    next words of G and f66r are beside, no verdict. Parts 1 and 3 are descriptive (nulls, no plant, no verdict).
+changes of the tool after an earlier look (known before this run):
+  none
+
+CONTROL box.control 0.1: jump_map pch
+registered 2026-10-28T01:30:34Z before any measurement; rule sha256 edbe48f3bcf7e4b4812c48760facbef1b290f443c396456724858bacc327cc20
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_jump",
+ "measure sha256": "9107e8086912b623931cf6827f7bef2d20949005eaa08f6f0021051f6ef91310",
+ "name": "jump_map pch",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "plant neg",
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "(jump pch) words beginning p.e.e: the next word within 45 degrees of pchchy (ring 1 place 29, 148.35-156.25, middle 152.3)\nThe hypothesis (the controller's reading of his rays, 28 Oct): an inscription = a named jump, the ray points at the\n  target; q-words = jump to qokar; words beginning with another target behave like q-words.\nMine (the agent's, before any number of this script; seen: I235, I238, I241, the controller's rough numbers (q-q\n  identical 7.9 % vs 2.1 %, q after -y 26.5 % / -d 20 %), the counts of the groups (soe 7 words, dkal 0 in hands\n  1-3) and wave 2's ring 1 cells; no probe number of the manuscript):\n  1 repeats: q identical above the page null (ratio > 2), most of it left under the seam null; sh same-group above\n    page, weaker than q.\n  2 jump: q's next word nearer qokar than the null in hands 2 and 3 only weakly (z 1-3), sh under 3 everywhere;\n    so, dk, ot, pch under 3 or under resolution (dk too rare for a plant). The plant passes for q and sh, fails\n    for dk.\n  3 trigger: q strongly by the seam class (after y), sh weaker and with another profile (r of the lifts with q < 0.5).\nRules (fixed before the run): 2 jump holds z >= 3; checks: plant median z >= 3, plant neg z >= 3 in at most 0.1;\n  power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. The row without\n  next words of G and f66r are beside, no verdict. Parts 1 and 3 are descriptive (nulls, no plant, no verdict).",
+  "show": [
+   "pairs",
+   "real",
+   "null mean",
+   "sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "jump_map.py",
+ "script sha256": "fce9e6fc88d06461fa8d23d991ddeb0a07be97fe16625b33b6ab6273b9dcbca7",
+ "seed": 2901,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  (jump pch) words beginning p.e.e: the next word within 45 degrees of pchchy (ring 1 place 29, 148.35-156.25, middle 152.3)
+  The hypothesis (the controller's reading of his rays, 28 Oct): an inscription = a named jump, the ray points at the
+    target; q-words = jump to qokar; words beginning with another target behave like q-words.
+  Mine (the agent's, before any number of this script; seen: I235, I238, I241, the controller's rough numbers (q-q
+    identical 7.9 % vs 2.1 %, q after -y 26.5 % / -d 20 %), the counts of the groups (soe 7 words, dkal 0 in hands
+    1-3) and wave 2's ring 1 cells; no probe number of the manuscript):
+    1 repeats: q identical above the page null (ratio > 2), most of it left under the seam null; sh same-group above
+      page, weaker than q.
+    2 jump: q's next word nearer qokar than the null in hands 2 and 3 only weakly (z 1-3), sh under 3 everywhere;
+      so, dk, ot, pch under 3 or under resolution (dk too rare for a plant). The plant passes for q and sh, fails
+      for dk.
+    3 trigger: q strongly by the seam class (after y), sh weaker and with another profile (r of the lifts with q < 0.5).
+  Rules (fixed before the run): 2 jump holds z >= 3; checks: plant median z >= 3, plant neg z >= 3 in at most 0.1;
+    power 0.5 x the median excess of the plant, at 0.8. A failed check: under resolution, no word. The row without
+    next words of G and f66r are beside, no verdict. Parts 1 and 3 are descriptive (nulls, no plant, no verdict).
+changes of the tool after an earlier look (known before this run):
+  none
+
+==============================================================================================================
+THE TEXT (descriptive): words per group (canonical start; EVA prefix beside)
+  hand 1: 10471 words, pairs 8940; q 1015 (EVA 1015)  sh 973 (EVA 938)  so 116 (EVA 116)  dk 5 (EVA 5)  ot 408 (EVA 393)  pch 132 (EVA 51)  other 7822
+          EVA soe 5, dkal 0
+  hand 2: 10806 words, pairs 9556; q 2112 (EVA 2112)  sh 1085 (EVA 1069)  so 123 (EVA 123)  dk 6 (EVA 6)  ot 510 (EVA 501)  pch 89 (EVA 74)  other 6881
+          EVA soe 1, dkal 0
+  hand 3: 11703 words, pairs 10483; q 1931 (EVA 1931)  sh 883 (EVA 880)  so 49 (EVA 49)  dk 6 (EVA 5)  ot 881 (EVA 874)  pch 121 (EVA 104)  other 7832
+          EVA soe 1, dkal 0
+  targets on ring 1: q -> qokar #39 222.30-231.45; sh -> sh #17 55.40-58.45; so -> soeos #2 323.50-330.75; dk -> dkals #27 133.35-141.90; ot -> oty #28 143.80-147.70; pch -> pchchy #29 148.35-156.25
+
+==============================================================================================================
+1 REPEATS (descriptive): same = next word in G, ident = next word written the same; null mean / ratio / z
+  hand 1
+    q     pairs   940  same 12.98% | free  9.00% x1.44 z  +4.6 | page 12.03% x1.08 z  +1.0 | seam 12.92% x1.00 z  +0.1
+                       ident  0.53% | free  0.13% x4.25 z  +3.6 | page  1.34% x0.40 z  -2.1 | seam  1.51% x0.35 z  -2.5
+    sh    pairs   897  same 12.71% | free  9.57% x1.33 z  +3.4 | page 11.92% x1.07 z  +0.8 | seam 11.67% x1.09 z  +1.2
+                       ident  1.23% | free  0.42% x2.91 z  +3.8 | page  1.81% x0.68 z  -1.3 | seam  2.15% x0.57 z  -2.2
+    so    pairs    96  same  0.00% | free  0.70% x0.00 z  -0.8 | page  1.61% x0.00 z  -1.3 | seam  1.68% x0.00 z  -1.3
+                       ident  0.00% | free  0.06% x0.00 z  -0.2 | page  0.65% x0.00 z  -0.8 | seam  0.54% x0.00 z  -0.7
+    dk    pairs     4  same  0.00% | free  0.07% x0.00 z  -0.1 | page  1.52% x0.00 z  -0.2 | seam  1.80% x0.00 z  -0.3
+                       ident  0.00% | free  0.05% x0.00 z  -0.0 | page  1.52% x0.00 z  -0.2 | seam  1.80% x0.00 z  -0.3
+    ot    pairs   343  same  6.12% | free  3.90% x1.57 z  +2.2 | page  5.65% x1.08 z  +0.4 | seam  5.63% x1.09 z  +0.4
+                       ident  1.17% | free  0.15% x8.02 z  +5.1 | page  1.37% x0.85 z  -0.3 | seam  1.75% x0.67 z  -0.9
+    pch   pairs   118  same  5.93% | free  1.09% x5.43 z  +5.3 | page  2.20% x2.70 z  +2.8 | seam  2.82% x2.10 z  +2.2
+                       ident  0.00% | free  0.03% x0.00 z  -0.2 | page  0.93% x0.00 z  -1.0 | seam  1.28% x0.00 z  -1.3
+    other pairs  6542  same 77.74% | free 75.67% x1.03 z  +7.3 | page 76.27% x1.02 z  +5.6 | seam 76.51% x1.02 z  +5.0
+                       ident  1.10% | free  0.73% x1.51 z  +3.7 | page  2.09% x0.53 z  -5.7 | seam  1.98% x0.56 z  -5.9
+  hand 2
+    q     pairs  1965  same 21.07% | free 19.67% x1.07 z  +1.7 | page 22.96% x0.92 z  -2.4 | seam 22.74% x0.93 z  -2.3
+                       ident  2.09% | free  0.78% x2.67 z  +6.6 | page  1.75% x1.19 z  +1.1 | seam  1.80% x1.16 z  +1.0
+    sh    pairs  1032  same  8.14% | free 10.87% x0.75 z  -2.9 | page 12.28% x0.66 z  -4.4 | seam  8.48% x0.96 z  -0.4
+                       ident  0.87% | free  1.02% x0.86 z  -0.5 | page  1.80% x0.49 z  -2.3 | seam  0.92% x0.95 z  -0.2
+    so    pairs   115  same  0.00% | free  0.43% x0.00 z  -0.7 | page  0.66% x0.00 z  -0.9 | seam  0.34% x0.00 z  -0.6
+                       ident  0.00% | free  0.07% x0.00 z  -0.3 | page  0.19% x0.00 z  -0.5 | seam  0.06% x0.00 z  -0.3
+    dk    pairs     6  same  0.00% | free  0.05% x0.00 z  -0.1 | page  0.40% x0.00 z  -0.2 | seam  0.88% x0.00 z  -0.2
+                       ident  0.00% | free  0.02% x0.00 z  -0.0 | page  0.40% x0.00 z  -0.2 | seam  0.88% x0.00 z  -0.2
+    ot    pairs   454  same  9.69% | free  5.14% x1.89 z  +4.5 | page  6.70% x1.45 z  +2.7 | seam  7.26% x1.33 z  +2.0
+                       ident  0.88% | free  0.32% x2.78 z  +2.1 | page  0.87% x1.01 z  +0.0 | seam  1.19% x0.74 z  -0.6
+    pch   pairs    83  same  2.41% | free  0.49% x4.93 z  +2.4 | page  0.67% x3.60 z  +2.0 | seam  0.78% x3.09 z  +1.7
+                       ident  0.00% | free  0.04% x0.00 z  -0.2 | page  0.25% x0.00 z  -0.4 | seam  0.34% x0.00 z  -0.5
+    other pairs  5901  same 67.87% | free 63.43% x1.07 z +11.5 | page 65.10% x1.04 z  +7.4 | seam 65.88% x1.03 z  +5.7
+                       ident  0.76% | free  0.60% x1.28 z  +1.7 | page  1.31% x0.58 z  -3.9 | seam  1.24% x0.61 z  -3.7
+  hand 3
+    q     pairs  1806  same 21.10% | free 17.69% x1.19 z  +4.1 | page 18.63% x1.13 z  +2.9 | seam 20.98% x1.01 z  +0.1
+                       ident  1.66% | free  0.48% x3.43 z  +7.3 | page  1.10% x1.51 z  +2.3 | seam  1.40% x1.19 z  +1.0
+    sh    pairs   839  same  9.18% | free  7.91% x1.16 z  +1.4 | page 10.28% x0.89 z  -1.1 | seam  8.68% x1.06 z  +0.6
+                       ident  0.48% | free  0.32% x1.49 z  +0.8 | page  0.84% x0.57 z  -1.2 | seam  0.57% x0.84 z  -0.4
+    so    pairs    47  same  2.13% | free  0.10% x21.74 z  +4.5 | page  0.16% x12.99 z  +3.4 | seam  0.12% x18.18 z  +4.0
+                       ident  0.00% | free  0.01% x0.00 z  -0.1 | page  0.06% x0.00 z  -0.2 | seam  0.06% x0.00 z  -0.2
+    dk    pairs     4  same  0.00% | free  0.03% x0.00 z  -0.0 | page  0.43% x0.00 z  -0.1 | seam  0.55% x0.00 z  -0.1
+                       ident  0.00% | free  0.00% x nan z  +nan | page  0.38% x0.00 z  -0.1 | seam  0.55% x0.00 z  -0.1
+    ot    pairs   782  same 14.96% | free  8.15% x1.84 z  +6.9 | page  9.13% x1.64 z  +6.0 | seam  9.40% x1.59 z  +5.7
+                       ident  1.28% | free  0.36% x3.53 z  +4.4 | page  0.82% x1.56 z  +1.4 | seam  1.03% x1.25 z  +0.7
+    pch   pairs   117  same  1.71% | free  0.51% x3.32 z  +1.9 | page  0.64% x2.68 z  +1.5 | seam  0.66% x2.60 z  +1.4
+                       ident  0.00% | free  0.02% x0.00 z  -0.1 | page  0.13% x0.00 z  -0.4 | seam  0.12% x0.00 z  -0.4
+    other pairs  6888  same 69.53% | free 65.53% x1.06 z +12.3 | page 66.03% x1.05 z +10.8 | seam 66.92% x1.04 z  +8.2
+                       ident  0.57% | free  0.39% x1.46 z  +2.4 | page  0.76% x0.75 z  -1.8 | seam  0.69% x0.82 z  -1.4
+
+==============================================================================================================
+3 TRIGGER (descriptive): P(G | seam class of the word before) and the lift over P(G)
+  hand 1
+    group  P(G)               -y             -n             -r             -l             -s             -d             -m             -o         -other   I(G;class) bit  null      z
+           n before          2828           1327           1550           1760            436            142            135            572            190
+    q       9.0%   14.3% x1.58    9.3% x1.03    5.0% x0.56    6.6% x0.74    2.3% x0.25    8.5% x0.94    8.1% x0.90    7.5% x0.83    4.2% x0.47   0.0139       0.0008   +31.2  (n 806 of 8940)
+    sh      9.6%    6.7% x0.70   10.2% x1.06   13.4% x1.39   10.6% x1.10   12.4% x1.29   12.0% x1.25   11.1% x1.16    6.5% x0.68    8.4% x0.88   0.0055       0.0007   +14.1  (n 856 of 8940)
+    so      0.7%    0.9% x1.25    0.3% x0.43    0.6% x0.82    0.7% x0.97    0.9% x1.30    0.0% x0.00    1.5% x2.10    1.0% x1.49    0.5% x0.75   0.0008       0.0007    +0.3  (n 63 of 8940)
+    dk      0.1%    0.1% x1.90    0.0% x0.00    0.1% x1.15    0.0% x0.00    0.0% x0.00    0.7% x12.59    0.0% x0.00    0.0% x0.00    0.0% x0.00   0.0007       0.0005    +1.0  (n 5 of 8940)
+    ot      3.9%    4.2% x1.08    4.7% x1.23    4.3% x1.10    3.2% x0.82    2.3% x0.59    4.9% x1.27    6.7% x1.72    1.7% x0.45    3.7% x0.95   0.0017       0.0007    +3.1  (n 346 of 8940)
+    pch     1.1%    1.3% x1.17    1.5% x1.35    0.8% x0.75    0.9% x0.76    0.9% x0.82    0.0% x0.00    0.7% x0.66    1.6% x1.41    0.5% x0.47   0.0008       0.0007    +0.4  (n 100 of 8940)
+    other  75.7%   72.6% x0.96   74.0% x0.98   75.9% x1.00   78.1% x1.03   81.2% x1.07   73.9% x0.98   71.9% x0.95   81.6% x1.08   82.6% x1.09   0.0039       0.0007    +8.5  (n 6764 of 8940)
+    lifts of sh against q over 9 classes: r -0.52
+    lifts of so against q over 9 classes: r +0.01
+    lifts of dk against q over 9 classes: r +0.22
+    lifts of ot against q over 9 classes: r +0.37
+    lifts of pch against q over 9 classes: r +0.31
+    lifts of other against q over 9 classes: r -0.70
+  hand 2
+    group  P(G)               -y             -n             -r             -l             -s             -d             -o         -other   I(G;class) bit  null      z
+           n before          4706           1464           1353           1441            223            124            108             92
+    q      19.7%   33.1% x1.68    5.3% x0.27    4.7% x0.24    8.3% x0.42    3.1% x0.16   26.6% x1.35    9.3% x0.47    8.7% x0.44   0.0910       0.0017  +151.5  (n 1878 of 9556)
+    sh     10.9%    5.9% x0.54   17.2% x1.58   16.5% x1.52   17.5% x1.61    7.6% x0.70    4.8% x0.45    0.9% x0.09    8.7% x0.80   0.0239       0.0008   +64.9  (n 1039 of 9556)
+    so      0.4%    0.7% x1.63    0.3% x0.64    0.0% x0.00    0.2% x0.49    0.0% x0.00    0.8% x1.88    0.0% x0.00    0.0% x0.00   0.0019       0.0006    +6.3  (n 41 of 9556)
+    dk      0.1%    0.1% x1.69    0.1% x1.09    0.0% x0.00    0.0% x0.00    0.0% x0.00    0.0% x0.00    0.0% x0.00    0.0% x0.00   0.0004       0.0004    -0.1  (n 6 of 9556)
+    ot      5.1%    5.2% x1.03    7.0% x1.38    4.3% x0.84    3.7% x0.73    3.1% x0.61    7.3% x1.42    0.9% x0.18    2.2% x0.43   0.0027       0.0007    +6.3  (n 488 of 9556)
+    pch     0.4%    0.6% x1.42    0.3% x0.61    0.1% x0.33    0.3% x0.77    0.4% x1.00    0.8% x1.79    0.0% x0.00    0.0% x0.00   0.0008       0.0006    +0.9  (n 43 of 9556)
+    other  63.4%   54.4% x0.86   69.9% x1.10   74.4% x1.17   70.0% x1.10   85.7% x1.35   59.7% x0.94   88.9% x1.40   80.4% x1.27   0.0299       0.0018   +42.9  (n 6061 of 9556)
+    lifts of sh against q over 8 classes: r -0.48
+    lifts of so against q over 8 classes: r +0.90
+    lifts of dk against q over 8 classes: r +0.53
+    lifts of ot against q over 8 classes: r +0.43
+    lifts of pch against q over 8 classes: r +0.71
+    lifts of other against q over 8 classes: r -0.80
+  hand 3
+    group  P(G)               -y             -n             -r             -l             -s             -d             -m             -o         -other   I(G;class) bit  null      z
+           n before          4263           2106           1654           1524            248            163             78            335            112
+    q      17.7%   31.3% x1.77    8.3% x0.47    5.7% x0.32   10.0% x0.57    5.6% x0.32   24.5% x1.39   11.5% x0.65    7.8% x0.44    6.2% x0.35   0.0673       0.0007  +194.6  (n 1851 of 10483)
+    sh      8.0%    5.2% x0.65   11.7% x1.47    9.5% x1.19   10.2% x1.28    6.0% x0.76    6.1% x0.77   14.1% x1.77    2.7% x0.34    8.9% x1.12   0.0084       0.0008   +22.2  (n 834 of 10483)
+    so      0.1%    0.2% x1.84    0.0% x0.41    0.1% x0.53    0.0% x0.00    0.0% x0.00    0.0% x0.00    1.3% x11.20    0.0% x0.00    0.0% x0.00   0.0009       0.0005    +1.7  (n 12 of 10483)
+    dk      0.1%    0.1% x1.23    0.0% x0.83    0.0% x0.00    0.1% x1.15    0.0% x0.00    0.0% x0.00    0.0% x0.00    0.3% x5.22    0.0% x0.00   0.0003       0.0004    -0.5  (n 6 of 10483)
+    ot      8.2%    8.1% x1.00   11.7% x1.44    8.3% x1.01    5.4% x0.66    4.8% x0.59    8.0% x0.98    9.0% x1.10    2.1% x0.26    3.6% x0.44   0.0056       0.0005   +18.6  (n 856 of 10483)
+    pch     0.5%    0.8% x1.45    0.2% x0.44    0.3% x0.57    0.5% x0.86    0.4% x0.75    0.6% x1.15    0.0% x0.00    1.2% x2.24    0.0% x0.00   0.0010       0.0006    +2.0  (n 56 of 10483)
+    other  65.5%   54.3% x0.83   68.0% x1.04   76.2% x1.16   73.9% x1.13   83.1% x1.27   60.7% x0.93   64.1% x0.98   86.0% x1.31   81.2% x1.24   0.0341       0.0008   +90.1  (n 6868 of 10483)
+    lifts of sh against q over 9 classes: r -0.30
+    lifts of so against q over 9 classes: r +0.08
+    lifts of dk against q over 9 classes: r -0.05
+    lifts of ot against q over 9 classes: r +0.30
+    lifts of pch against q over 9 classes: r +0.36
+    lifts of other against q over 9 classes: r -0.85
+
+==============================================================================================================
+2 OWN PIECES (descriptive): words of G that place; share with a piece of the target item; first pieces
+  hand 1
+    q     words 1015, placed 591 (58 %), with a piece of qokar 591 (100 % of placed); first pieces: r1 qokar 591
+    sh    words 973, placed 807 (83 %), with a piece of sh 460 (57 % of placed); first pieces: r4 sheky 550, r1 sher 547, r3 deeodal 523, r1 okees 478, r1 soefchees 478, r1 shkeal 468
+    so    words 116, placed 72 (62 %), with a piece of soeos 63 (88 % of placed); first pieces: r1 sos 66, r1 soeos 63, r1 soefchees 62, r1 dkals 46, r1 dydas 46, r1 okees 46
+    dk    words 5, placed 4 (80 %), with a piece of dkals 3 (75 % of placed); first pieces: r1 dkals 3, r3 dkedar 3, r1 d 1, r1 daiir 1, r1 dal 1, r1 daram 1
+    ot    words 408, placed 362 (89 %), with a piece of oty 276 (76 % of placed); first pieces: r1 oty 274, r4 oteeody 262, r1 otey 252, r3 otey 177, r4 otodal 153, r0 otodaram 151
+    pch   words 132, placed 85 (64 %), with a piece of pchchy 85 (100 % of placed); first pieces: r1 pchchy 85, r2 p 45, r3 chedaiin 5, r3 chety 5
+  hand 2
+    q     words 2112, placed 986 (47 %), with a piece of qokar 986 (100 % of placed); first pieces: r1 qokar 986
+    sh    words 1085, placed 961 (89 %), with a piece of sh 395 (41 % of placed); first pieces: r4 sheky 779, r1 sher 752, r3 shes 726, r2 e 470, r4 e 414, r1 shkeal 400
+    so    words 123, placed 63 (51 %), with a piece of soeos 63 (100 % of placed); first pieces: r1 soefchees 63, r1 soeos 63, r1 sos 63, r1 dkals 60, r1 dydas 60, r1 okees 60
+    dk    words 6, placed 4 (67 %), with a piece of dkals 1 (25 % of placed); first pieces: r3 dkedar 4, r1 dkals 1, r3 d 1, r3 daiin 1, r3 dal 1, r3 daro 1
+    ot    words 510, placed 426 (84 %), with a piece of oty 179 (42 % of placed); first pieces: r4 oteeody 262, r1 otey 246, r3 otey 239, r1 oty 177, r0 otardaly 165, r3 otal 161
+    pch   words 89, placed 46 (52 %), with a piece of pchchy 46 (100 % of placed); first pieces: r1 pchchy 46, r2 p 18
+  hand 3
+    q     words 1931, placed 911 (47 %), with a piece of qokar 911 (100 % of placed); first pieces: r1 qokar 911
+    sh    words 883, placed 730 (83 %), with a piece of sh 363 (50 % of placed); first pieces: r4 sheky 583, r1 sher 564, r3 shes 549, r1 shkeal 370, r1 okees 369, r1 okeey 369
+    so    words 49, placed 22 (45 %), with a piece of soeos 20 (91 % of placed); first pieces: r1 soefchees 20, r1 soeos 20, r1 sos 20, r1 dkals 14, r1 dydas 14, r1 okees 14
+    dk    words 6, placed 5 (83 %), with a piece of dkals 3 (60 % of placed); first pieces: r3 dkedar 5, r1 dkals 3, r3 d 3, r3 daiin 3, r3 dal 3, r3 daro 3
+    ot    words 881, placed 708 (80 %), with a piece of oty 347 (49 % of placed); first pieces: r4 oteeody 472, r1 otey 420, r3 otey 391, r1 oty 342, r0 otardaly 315, r3 otal 313
+    pch   words 121, placed 50 (41 %), with a piece of pchchy 50 (100 % of placed); first pieces: r1 pchchy 50, r2 p 18, r3 chedaiin 1, r3 chety 1
+
+==============================================================================================================
+2 JUMP: the manuscript
+  hand 1 placed [143 s]
+  hand 2 placed [159 s]
+  hand 3 placed [174 s]
+  plant targets (wave 2's ring 1 cells): q q.o.k.ar; sh s.e.e; so s.o.e.o.s; dk d.k.al.s; ot o.t.y; pch p.e.e.e.e.y
+
+==============================================================================================================
+CONTROL TABLE (jump_map q): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      pairs                       real                  null mean                         sd                     excess                          z
+  plant                           12            1225 [545 1296]     0.5407 [0.4232 0.5763]     0.5146 [0.3912 0.5373]     0.0064 [0.0060 0.0098]     0.0308 [0.0169 0.0433]        4.240 [2.706 6.486]
+  plant neg                       12            1161 [516 1226]     0.3960 [0.3003 0.4184]     0.3954 [0.3013 0.4124]     0.0064 [0.0057 0.0090]    0.0022 [-0.0081 0.0144]      0.3602 [-1.326 2.194]
+  hand 1                           1                        552                     0.3646                     0.3566                     0.0126                     0.0080                     0.6372
+  hand 2                           1                       1262                     0.3927                     0.3901                     0.0083                     0.0026                     0.3149
+  hand 3                           1                       1107                     0.4264                     0.4269                     0.0093                    -0.0005                    -0.0515
+  hand 1 without next in G (beside)     1                        481                     0.2708                     0.2675                     0.0110                     0.0033                     0.3038
+  hand 2 without next in G (beside)     1                       1073                     0.2857                     0.2712                     0.0069                     0.0144                      2.098
+  hand 3 without next in G (beside)     1                        932                     0.3187                     0.3158                     0.0080                     0.0030                     0.3678
+  f66r (hand 5, paper blocks) (beside)     1                     25.000                     0.5048                     0.4187                     0.0708                     0.0861                      1.216
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over plant (median): median +4.24 of 12  -> pass
+  K2         z >= 3 over plant neg (at most 0.1): 0 of 12 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +0.6372  power 0.04, effect seen at power 0.04826 = 1.57 of the reference  -> weak (power 0.04 under 0.8)
+  hand 2               value +0.3149  power 0.13, effect seen at power 0.03185 = 1.03 of the reference  -> weak (power 0.13 under 0.8)
+  hand 3               value -0.05149  power 0.09, effect seen at power 0.03573 = 1.16 of the reference  -> weak (power 0.09 under 0.8)
+  VERDICT: weak
+  rule sha256 e725a049592f892cca5da81e755c4317dceb374bf1b621bd0ad6e3195a6f08f1, registered 2026-10-28T01:30:34Z; 31 rows, 469 s
+
+==============================================================================================================
+CONTROL TABLE (jump_map sh): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      pairs                       real                  null mean                         sd                     excess                          z
+  plant                           12              765 [714 849]     0.4411 [0.4185 0.4731]     0.4052 [0.3823 0.4334]     0.0079 [0.0074 0.0091]     0.0365 [0.0210 0.0521]        4.405 [2.641 6.372]
+  plant neg                       12              815 [753 926]     0.2717 [0.2571 0.2969]     0.2789 [0.2683 0.2904]     0.0069 [0.0060 0.0079]   -0.0064 [-0.0178 0.0096]     -0.8903 [-2.967 1.426]
+  hand 1                           1                        549                     0.2252                     0.2289                     0.0093                    -0.0037                    -0.3978
+  hand 2                           1                        579                     0.1748                     0.1898                     0.0102                    -0.0150                     -1.464
+  hand 3                           1                        474                     0.1409                     0.1699                     0.0095                    -0.0290                     -3.055
+  hand 1 without next in G (beside)     1                        469                     0.2272                     0.2313                     0.0096                    -0.0041                    -0.4284
+  hand 2 without next in G (beside)     1                        517                     0.1775                     0.1953                     0.0110                    -0.0178                     -1.619
+  hand 3 without next in G (beside)     1                        418                     0.1382                     0.1716                     0.0104                    -0.0334                     -3.195
+  f66r (hand 5, paper blocks) (beside)     1                     32.000                     0.2133                     0.2041                     0.0416                     0.0092                     0.2205
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over plant (median): median +4.405 of 12  -> pass
+  K2         z >= 3 over plant neg (at most 0.1): 0 of 12 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value -0.3978  power 0.15, effect seen at power 0.03559 = 0.98 of the reference  -> weak (power 0.15 under 0.8)
+  hand 2               value -1.464  power 0.11, effect seen at power 0.03923 = 1.08 of the reference  -> weak (power 0.11 under 0.8)
+  hand 3               value -3.055  power 0.14, effect seen at power 0.03646 = 1.00 of the reference  -> weak (power 0.14 under 0.8)
+  VERDICT: weak
+  rule sha256 99227fbeb7c4f0ced52da827ca4becb5ccfbec555def2bb2d613427db653072f, registered 2026-10-28T01:30:34Z; 31 rows, 469 s
+
+==============================================================================================================
+CONTROL TABLE (jump_map so): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      pairs                       real                  null mean                         sd                     excess                          z
+  plant                           12              142 [125 173]     0.2710 [0.2079 0.3253]     0.2527 [0.2145 0.2815]     0.0226 [0.0185 0.0243]    0.0259 [-0.0076 0.0439]      1.195 [-0.3275 1.940]
+  plant neg                       12              124 [112 163]     0.2407 [0.2201 0.2695]     0.2345 [0.2265 0.2556]     0.0230 [0.0181 0.0251]    0.0034 [-0.0285 0.0321]      0.2024 [-1.136 1.293]
+  hand 1                           1                     45.000                     0.2717                     0.2303                     0.0333                     0.0414                      1.245
+  hand 2                           1                     77.000                     0.1802                     0.1522                     0.0196                     0.0279                      1.425
+  hand 3                           1                     30.000                     0.2955                     0.1936                     0.0358                     0.1019                      2.844
+  hand 1 without next in G (beside)     1                     45.000                     0.2717                     0.2247                     0.0333                     0.0471                      1.414
+  hand 2 without next in G (beside)     1                     77.000                     0.1802                     0.1515                     0.0198                     0.0287                      1.448
+  hand 3 without next in G (beside)     1                     30.000                     0.2955                     0.1903                     0.0365                     0.1052                      2.887
+  f66r (hand 5, paper blocks) (beside)     1                     0.0000                          -                          -                          -                          -                          -
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over plant (median): median +1.195 of 12  -> FAIL
+  K2         z >= 3 over plant neg (at most 0.1): 0 of 12 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +1.245  power 0.00, effect seen at power 0.1277 = 4.92 of the reference  -> weak (power 0.00 under 0.8)
+  hand 2               value +1.425  power 0.01, effect seen at power 0.0753 = 2.90 of the reference  -> weak (power 0.01 under 0.8)
+  hand 3               value +2.844  power 0.00, effect seen at power 0.1377 = 5.31 of the reference  -> weak (power 0.00 under 0.8)
+  VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
+  rule sha256 f92aca3847e1970eb193c3b3e1e736ccc94eaebc58eec66a99b27c001e549a88, registered 2026-10-28T01:30:34Z; 31 rows, 469 s
+
+==============================================================================================================
+CONTROL TABLE (jump_map dk): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      pairs                       real                  null mean                         sd                     excess                          z
+  plant                           12     47.000 [40.000 62.000]     0.2990 [0.2480 0.3864]     0.2990 [0.2737 0.3286]     0.0456 [0.0424 0.0523]   -0.0095 [-0.0384 0.0765]    -0.2246 [-0.8974 1.658]
+  plant neg                       12     48.000 [36.000 56.000]     0.3032 [0.2333 0.3648]     0.2991 [0.2833 0.3240]     0.0468 [0.0407 0.0533]    0.0083 [-0.0586 0.0691]      0.1764 [-1.344 1.700]
+  hand 1                           1                      3.000                     0.2709                     0.2777                     0.1450                    -0.0068                    -0.0472
+  hand 2                           1                      2.000                     0.6053                     0.2541                     0.2023                     0.3511                      1.735
+  hand 3                           1                      3.000                     0.3148                     0.2717                     0.1811                     0.0431                     0.2380
+  hand 1 without next in G (beside)     1                      3.000                     0.2709                     0.2651                     0.1427                     0.0058                     0.0404
+  hand 2 without next in G (beside)     1                      2.000                     0.6053                     0.2561                     0.2035                     0.3492                      1.716
+  hand 3 without next in G (beside)     1                      3.000                     0.3148                     0.2702                     0.1827                     0.0446                     0.2441
+  f66r (hand 5, paper blocks) (beside)     1                     0.0000                          -                          -                          -                          -                          -
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over plant (median): median -0.2246 of 12  -> FAIL
+  K2         z >= 3 over plant neg (at most 0.1): 0 of 12 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value -0.04718  power 0.00, effect seen at power 0.5569 = 58.47 of the reference  -> weak (power 0.00 under 0.8)
+  hand 2               value +1.735  power 0.00, effect seen at power 0.7773 = 81.61 of the reference  -> weak (power 0.00 under 0.8)
+  hand 3               value +0.238  power 0.00, effect seen at power 0.6956 = 73.03 of the reference  -> weak (power 0.00 under 0.8)
+  VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
+  rule sha256 a092e101e86f1609f3ca7d08580591d2d71b56e72765a16bd57e1c7243e5a2e8, registered 2026-10-28T01:30:34Z; 31 rows, 469 s
+
+==============================================================================================================
+CONTROL TABLE (jump_map ot): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      pairs                       real                  null mean                         sd                     excess                          z
+  plant                           12              461 [369 719]     0.4655 [0.3736 0.5292]     0.4192 [0.4014 0.4872]     0.0168 [0.0134 0.0178]    0.0315 [-0.0303 0.0695]       1.915 [-1.756 3.908]
+  plant neg                       12              450 [368 731]     0.3176 [0.2804 0.3747]     0.3325 [0.3133 0.3787]     0.0155 [0.0125 0.0173]   -0.0103 [-0.0480 0.0081]    -0.7379 [-2.926 0.6089]
+  hand 1                           1                        214                     0.2824                     0.2809                     0.0181                     0.0016                     0.0859
+  hand 2                           1                        288                     0.2816                     0.2889                     0.0167                    -0.0073                    -0.4402
+  hand 3                           1                        484                     0.2841                     0.2742                     0.0129                     0.0098                     0.7606
+  hand 1 without next in G (beside)     1                        196                     0.2637                     0.2606                     0.0186                     0.0031                     0.1687
+  hand 2 without next in G (beside)     1                        263                     0.2504                     0.2603                     0.0168                    -0.0099                    -0.5897
+  hand 3 without next in G (beside)     1                        414                     0.2275                     0.2351                     0.0129                    -0.0077                    -0.5933
+  f66r (hand 5, paper blocks) (beside)     1                      1.000                     0.1429                     0.2261                     0.2805                    -0.0833                    -0.2968
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over plant (median): median +1.915 of 12  -> FAIL
+  K2         z >= 3 over plant neg (at most 0.1): 0 of 12 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +0.08586  power 0.02, effect seen at power 0.06958 = 2.21 of the reference  -> weak (power 0.02 under 0.8)
+  hand 2               value -0.4402  power 0.02, effect seen at power 0.064 = 2.03 of the reference  -> weak (power 0.02 under 0.8)
+  hand 3               value +0.7606  power 0.04, effect seen at power 0.04971 = 1.58 of the reference  -> weak (power 0.04 under 0.8)
+  VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
+  rule sha256 995041d59bdcc0ee8ecf9e0a5e423b3035d839b6ed0d9d6fba8dc348c7e807d7, registered 2026-10-28T01:30:34Z; 31 rows, 469 s
+
+==============================================================================================================
+CONTROL TABLE (jump_map pch): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      pairs                       real                  null mean                         sd                     excess                          z
+  plant                           12        67.500 [58.000 100]     0.3869 [0.3055 0.4245]     0.3057 [0.2882 0.3372]     0.0426 [0.0361 0.0481]    0.0751 [-0.0027 0.1252]      1.748 [-0.0551 3.014]
+  plant neg                       12     63.500 [52.000 87.000]     0.2622 [0.2397 0.3116]     0.2893 [0.2759 0.3045]     0.0438 [0.0357 0.0498]   -0.0256 [-0.0507 0.0158]    -0.6381 [-1.337 0.3175]
+  hand 1                           1                     73.000                     0.2818                     0.2520                     0.0301                     0.0298                     0.9903
+  hand 2                           1                     52.000                     0.2710                     0.2864                     0.0392                    -0.0154                    -0.3930
+  hand 3                           1                     53.000                     0.3132                     0.2679                     0.0410                     0.0454                      1.108
+  hand 1 without next in G (beside)     1                     70.000                     0.2567                     0.2281                     0.0285                     0.0287                      1.006
+  hand 2 without next in G (beside)     1                     50.000                     0.2458                     0.2834                     0.0408                    -0.0376                    -0.9210
+  hand 3 without next in G (beside)     1                     52.000                     0.3000                     0.2652                     0.0405                     0.0348                     0.8608
+  f66r (hand 5, paper blocks) (beside)     1                      1.000                     0.5556                     0.2228                     0.2763                     0.3327                      1.204
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over plant (median): median +1.748 of 12  -> FAIL
+  K2         z >= 3 over plant neg (at most 0.1): 0 of 12 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +0.9903  power 0.04, effect seen at power 0.1156 = 1.54 of the reference  -> weak (power 0.04 under 0.8)
+  hand 2               value -0.393  power 0.02, effect seen at power 0.1507 = 2.01 of the reference  -> weak (power 0.02 under 0.8)
+  hand 3               value +1.108  power 0.02, effect seen at power 0.1574 = 2.10 of the reference  -> weak (power 0.02 under 0.8)
+  VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
+  rule sha256 edbe48f3bcf7e4b4812c48760facbef1b290f443c396456724858bacc327cc20, registered 2026-10-28T01:30:34Z; 31 rows, 469 s
+
+==============================================================================================================
+EXAMPLES in the wheel's letters (a bench with its letter; pieces with ring, item #place, theta of disc 0)
+  hand 2 q: qop = q.o.p: r1 qokar before 'q' #39 + r0 oparairdly before 'op' #1 [theta 222.3-224.6, 2 deg from target] (1 placements)
+         next: chedal = e.e.e.d.al: r3 chedaiin before 'ched' #15 + r1 okal after 'al' #40 [theta 234.8-239.1, 8 deg from target] (14 placements)
+  hand 2 q: qokar = q.o.k.ar: r1 qokar #39 [theta 222.3-231.4, 0 deg from target] (1 placements)
+         next: shd = d.e.e.d: r1 dshdy before 'dsh' #26 [theta 124.9-128.2, 99 deg from target] (1 placements)
+  hand 2 q: qokaiin = q.o.k.aiin: r1 qokar before 'qok' #39 + r3 aiin #27 [theta 224.6-231.4, 0 deg from target] (5 placements)
+         next: chkeey = e.e.k.e.e.y: r3 chedaiin before 'ch' #15 + r1 okeey after 'keey' #37 [theta 202.3-204.8, 22 deg from target] (2 placements)
+  hand 2 q: qokar = q.o.k.ar: r1 qokar #39 [theta 222.3-231.4, 0 deg from target] (1 placements)
+         next: okar = o.k.ar: r1 qokar after 'okar' #39 [theta 222.3-224.6, 2 deg from target] (1 placements)
+  hand 2 sh: shedy = e.d.e.e.d.y: r4 e #8 + r1 dshdy after 'shdy' #26 [theta 123.0-127.4, 66 deg from target] (112 placements)
+         next: eedy = e.e.d.y: r1 sh #17 + r3 chety after 'y' #17 [theta 55.4-58.5, 0 deg from target] (94 placements)
+  hand 2 sh: sheedy = e.e.d.e.e.d.y: r3 chedaiin before 'ch' #15 + r1 dshdy after 'shdy' #26 [theta 123.0-127.4, 66 deg from target] (8 placements)
+         next: otedy = o.t.e.d.y: r1 otey before 'ote' #25 + r4 oteeody after 'dy' #31 [theta 117.1-119.9, 60 deg from target] (8 placements)
+  hand 2 sh: shekal = d.e.e.e.k.al: r4 sheky before 'shek' #30 + r1 ddal after 'al' #20 [theta 80.0-85.1, 23 deg from target] (120 placements)
+         next: qokar = q.o.k.ar: r1 qokar #39 [theta 222.3-231.4, 165 deg from target] (1 placements)
+  hand 2 sh: shedy = e.d.e.e.d.y: r4 e #8 + r1 dshdy after 'shdy' #26 [theta 123.0-127.4, 66 deg from target] (112 placements)
+         next: qokedar = q.o.k.e.d.ar: r1 qokar before 'qo' #39 + r3 dkedar after 'kedar' #10 [theta 224.2-226.2, 167 deg from target] (4 placements)
+  hand 3 q: qokor = q.o.k.o.r: r1 qokar before 'qok' #39 + r3 tchor after 'or' #21 [theta 224.6-231.4, 0 deg from target] (3 placements)
+         next: sharal = e.e.y.ar.al: r1 okeey after 'eey' #37 + r0 aralarar on the line 'aral' #4 [theta 203.9-206.8, 20 deg from target] (80 placements)
+  hand 3 q: qokeol = q.o.k.e.o.l: r1 qokar before 'qok' #39 + r3 lkeeol after 'eol' #9 [theta 224.6-231.4, 0 deg from target] (1 placements)
+         next: okey = o.k.e.y: r1 okey #12 [theta 21.8-26.9, 155 deg from target] (1 placements)
+  hand 3 q: qokey = q.o.k.e.y: r1 qokar before 'qok' #39 + r3 ofchey after 'ey' #2 [theta 224.6-231.4, 0 deg from target] (2 placements)
+         next: chedal = e.e.e.d.al: r3 chedaiin before 'ched' #15 + r1 okal after 'al' #40 [theta 234.8-239.1, 8 deg from target] (14 placements)
+  hand 3 q: qokar = q.o.k.ar: r1 qokar #39 [theta 222.3-231.4, 0 deg from target] (1 placements)
+         next: s = s: r1 dydas after 's' #46 [theta 275.4-279.4, 49 deg from target] (20 placements)
+  hand 3 sh: shokar = d.e.e.o.k.ar: r3 deeodal before 'deeo' #19 + r1 karody before 'kar' #34 [theta 184.2-189.0, 127 deg from target] (39 placements)
+         next: olaldy = o.l.al.d.y: r1 ofol after 'ol' #18 + r0 arkaldy after 'aldy' #8 [theta 62.6-65.8, 6 deg from target] (1 placements)
+  hand 3 sh: shokal = d.e.e.o.k.al: r3 deeodal before 'dee' #19 + r1 okal #41 [theta 240.4-247.1, 170 deg from target] (76 placements)
+         next: chockhy = e.e.o.k.e.e.y: r3 chedaiin before 'ch' #15 + r1 okeey #37 [theta 202.3-209.3, 145 deg from target] (2 placements)
+  hand 3 sh: shey = d.e.e.e.y: r1 sh #17 + r3 ofchey after 'ey' #2 [theta 55.4-58.5, 0 deg from target] (819 placements)
+         next: key = k.e.y: r1 okey after 'key' #12 [theta 21.8-24.0, 33 deg from target] (1 placements)
+  hand 3 sh: sheal = d.e.e.e.al: r3 shes before 'she' #3 + r1 ddal after 'al' #20 [theta 80.0-85.1, 23 deg from target] (241 placements)
+         next: qockhy = q.o.k.e.e.y: r1 qokar before 'qok' #39 + r3 sh #22 [theta 224.6-231.4, 168 deg from target] (3 placements)
+  f66r line 5 (f66r.54, his reading), every word nearest to qokar's middle:
+    qokeeody = q.o.k.e.e.o.d.y: r1 qokar before 'qok' #39 + r4 oteeody after 'eeody' #31 [theta 224.6-231.4, 0 deg from target] (1 placements)
+    qokeody = q.o.k.e.o.d.y: r1 qokar before 'qok' #39 + r4 oteeody after 'eody' #31 [theta 224.6-231.4, 0 deg from target] (1 placements)
+    qokeody = q.o.k.e.o.d.y: r1 qokar before 'qok' #39 + r4 oteeody after 'eody' #31 [theta 224.6-231.4, 0 deg from target] (1 placements)
+    qokar = q.o.k.ar: r1 qokar #39 [theta 222.3-231.4, 0 deg from target] (1 placements)
+    sheky = d.e.e.e.k.y: r4 sheky #30 [inner disc only] (12 placements)
+    qokeeody = q.o.k.e.e.o.d.y: r1 qokar before 'qok' #39 + r4 oteeody after 'eeody' #31 [theta 224.6-231.4, 0 deg from target] (1 placements)
+    okedy = o.k.e.d.y: r1 okeey before 'oke' #37 + r4 oteeody after 'dy' #31 [theta 204.8-207.7, 19 deg from target] (18 placements)
+    kodary (k.o.d.ar.y): does not place
+
+==============================================================================================================
+DECISION (the rules of the headers; 2 jump only)
+  q: weak  hand 1: weak  hand 2: weak  hand 3: weak
+  sh: weak  hand 1: weak  hand 2: weak  hand 3: weak
+  so: under resolution (checks failed: K1)  hand 1: weak  hand 2: weak  hand 3: weak
+  dk: under resolution (checks failed: K1)  hand 1: weak  hand 2: weak  hand 3: weak
+  ot: under resolution (checks failed: K1)  hand 1: weak  hand 2: weak  hand 3: weak
+  pch: under resolution (checks failed: K1)  hand 1: weak  hand 2: weak  hand 3: weak
+  [471 s]
