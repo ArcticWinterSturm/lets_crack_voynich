@@ -1191,3 +1191,58 @@ stav = "osa qonly (q / piece) se staví"
 pohled = "28. 10."
 co = "Zjistit, co řídí, zda písař opíše celou položku, kus, znak nebo q; porovnat mechanismy q (opis z qokar / úkon / značka písaře / qokar jen ukázka) proti sobě."
 fakta = []
+
+[[ukol]]
+id = "T124"
+priorita = "P0"
+oddil = "Od RemoteFoxe"
+nazev = "Připomenout: prstencové rozložení slov, sloupávání vnější slupky"
+remotefox = true
+stav = "nové"
+pohled = "28. 10."
+co = "Připomenout mu dnes večer; pak rozložit slova po prstencích (odkud každý kus) a loupat vnější slupku šifry."
+fakta = []
+
+[[ukol]]
+id = "T125"
+priorita = "P1"
+oddil = "Od RemoteFoxe"
+nazev = "Uklidit skripty"
+remotefox = true
+stav = "nové"
+pohled = "28. 10."
+co = "Archivovat staré skripty a testy, uspořádat scripts/."
+fakta = []
+
+[[ukol]]
+id = "T126"
+priorita = "P1"
+oddil = "Od RemoteFoxe"
+nazev = "Standardní toolkit víc jako library"
+remotefox = true
+stav = "nové"
+pohled = "28. 10."
+co = "Udělat ze scripts/box/ knihovnu s čistým API a dokumentací."
+fakta = []
+
+[[ukol]]
+id = "T127"
+priorita = "P1"
+oddil = "Od RemoteFoxe"
+nazev = "Grafický tool na kontrolu přepisu"
+remotefox = true
+stav = "nové"
+pohled = "28. 10."
+co = "Postavit grafický nástroj: sken a přepis vedle sebe, rychlé opravy čtení."
+fakta = []
+
+[[ukol]]
+id = "T128"
+priorita = "P1"
+oddil = "Od RemoteFoxe"
+nazev = "Toggle na interpretaci znaku v lavici"
+remotefox = true
+stav = "nové"
+pohled = "28. 10."
+co = "Přepínač čtení lavice v box.sources (e+X+e / jednotka / značka) a kanon jako osa."
+fakta = []
