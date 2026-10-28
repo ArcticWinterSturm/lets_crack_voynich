@@ -1,0 +1,330 @@
+box.sources: papir_prepis.txt 1fe8abc64aaf (remotefox-paper; 11 Oct 2026, read into the notation of remotefox/cteni), data/f57v_prstence.tsv 088b918df8a0 (remotefox; read by f57v_reading.joined), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: qline_moves
+registered 2026-10-28T01:22:30Z before any measurement; rule sha256 906e7c226161d8182883e608072796fe42c880e0aad6c105504cb3eb9eb264b1
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "cbc366827201436467c42c99aac3ada4e288305023ec7fccd9782e0371d78532",
+ "name": "qline_moves",
+ "plant": null,
+ "rule": {
+  "changes": "probe of plants and negative plants only, before any look at the manuscript lines:\n1. explained words saturate (plant 74/75, qokar moved 73): the measure is the simplicity score;\n2. qokar swapped with any word-item gave plant z 1.2 to 2.8 (swaps into its own neighbourhood keep it);\n   swaps only outside 45 degrees of qokar and of its opposite gave 2.1 to 6.8; ring 1 only, 30 degrees;\n3. the plant takes Latin reduced to 17 letters (RemoteFox 28 Oct) through control.write;\n4. 'napříč' through box.wheel cuts instead of own arc overlaps (standard components);\n5. negative plants had z 1 to 4.8 against qokar moved: the measure became the gain over null a with the\n   negatives' gain as its null (z a printed beside);\n6. with 10 negatives as the null the plant check passed (4 of 4) and the negative one failed (1 of 4 at\n   z 4.5): the null takes 20 negatives for a steadier sd;\n7. second run, after a look at the first (coordinator 28 Oct): rows beside (post hoc) for the sign at the\n   line start, axes (a) and (b), and where each piece of f66r.54 comes from; the rule, the registered rows,\n   the nulls and the control unchanged (their numbers must equal the first run's);\n8. third run, display only: a word left out of the best path of f66r.54 is shown with its own best chain,\n   '=N' counts distinct chains of items (not the readings of sh); every number as in the second run.",
+  "checks": [
+   {
+    "candidates": [
+     "plant"
+    ],
+    "condition": "z >= 3",
+    "name": "plant",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "negative plant"
+    ],
+    "condition": "z >= 3",
+    "name": "negative",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "null sd",
+   "share": 0.25
+  },
+  "prediction": "plants (grammar 'both, skip 2' from Latin in 17 letters on the real wheel, 4 % local errors): the gain\nof the real qokar above the negatives' gain, z >= 3 in >= 9 of 10 (probe with 10 negatives: 4 of 4,\nz 4.1 to 17); the true chain among the simplest explanations for about 60 % of the clean plant words\n(probe 0.57 to 0.61: the loose grammar often has a simpler chain than the true one).\nnegative plants: z >= 3 in at most 1 of 10, borderline (probe: 1 of 4 at z 4.5, a heavy tail of the\ngain on 75 words), so the negative check may fail and the verdict be 'control failed'.\nq-lines of f66r: almost every word explained on every wheel; z a between 1 and 4 like the negatives,\nz against the negatives between -1 and 2 (no sign beyond the letters); line f66r.54 (qor 1) above the\nothers by eye (sheky on ring 4 on the ray of qokar, karody -> kodary).",
+  "show": [
+   "score",
+   "explained",
+   "z a",
+   "value",
+   "null mean",
+   "null sd",
+   "z"
+  ]
+ },
+ "script": "qline_moves.py",
+ "script sha256": "031a66805b89f8be8f03abcac8fecdb824d5c56a897089105fa097befd9dc914",
+ "seed": 2810,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  plants (grammar 'both, skip 2' from Latin in 17 letters on the real wheel, 4 % local errors): the gain
+  of the real qokar above the negatives' gain, z >= 3 in >= 9 of 10 (probe with 10 negatives: 4 of 4,
+  z 4.1 to 17); the true chain among the simplest explanations for about 60 % of the clean plant words
+  (probe 0.57 to 0.61: the loose grammar often has a simpler chain than the true one).
+  negative plants: z >= 3 in at most 1 of 10, borderline (probe: 1 of 4 at z 4.5, a heavy tail of the
+  gain on 75 words), so the negative check may fail and the verdict be 'control failed'.
+  q-lines of f66r: almost every word explained on every wheel; z a between 1 and 4 like the negatives,
+  z against the negatives between -1 and 2 (no sign beyond the letters); line f66r.54 (qor 1) above the
+  others by eye (sheky on ring 4 on the ray of qokar, karody -> kodary).
+changes of the tool after an earlier look (known before this run):
+  probe of plants and negative plants only, before any look at the manuscript lines:
+  1. explained words saturate (plant 74/75, qokar moved 73): the measure is the simplicity score;
+  2. qokar swapped with any word-item gave plant z 1.2 to 2.8 (swaps into its own neighbourhood keep it);
+     swaps only outside 45 degrees of qokar and of its opposite gave 2.1 to 6.8; ring 1 only, 30 degrees;
+  3. the plant takes Latin reduced to 17 letters (RemoteFox 28 Oct) through control.write;
+  4. 'napříč' through box.wheel cuts instead of own arc overlaps (standard components);
+  5. negative plants had z 1 to 4.8 against qokar moved: the measure became the gain over null a with the
+     negatives' gain as its null (z a printed beside);
+  6. with 10 negatives as the null the plant check passed (4 of 4) and the negative one failed (1 of 4 at
+     z 4.5): the null takes 20 negatives for a steadier sd;
+  7. second run, after a look at the first (coordinator 28 Oct): rows beside (post hoc) for the sign at the
+     line start, axes (a) and (b), and where each piece of f66r.54 comes from; the rule, the registered rows,
+     the nulls and the control unchanged (their numbers must equal the first run's);
+  8. third run, display only: a word left out of the best path of f66r.54 is shown with its own best chain,
+     '=N' counts distinct chains of items (not the readings of sh); every number as in the second run.
+wheel: 185 items on rings 1-4 (box.sources.wheel.rings), anchor qokar = ring 1 place 39
+q-lines (>= 3 q-words) of f66r by paper: 8; lines without q: 11
+  note: the brief listed 7 q-lines; the paper reading has 8 (the extra one is listed below)
+  rary l.2       f66r.51  sign o     q-words 4: sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+  sals l.2       f66r.53  sign sh    q-words 3: shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+  qor l.1        f66r.54  sign y     q-words 5: qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+  dary l.1       f66r.57  sign f     q-words 3: tocpheey dol kaody qokeody qokshy qopaiin dair yko das okyd
+  ykeol l.2      f66r.60  sign air   q-words 3: shor sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+  doly l.2       f66r.73  sign t     q-words 3: ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo dor
+  qokal l.1      f66r.76  sign r     q-words 4: daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+  qokal l.2      f66r.77  sign t     q-words 3: qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+
+null a: qokar swapped with r1.1 saly, r1.2 soeos, r1.5 okees, r1.8 soefchees, r1.20 ddal, r1.21 yty, r1.24 daiir, r1.25 otey, r1.26 dshdy, r1.27 dkals, r1.28 oty, r1.29 pchchy, r1.32 opaiin, r1.33 dal, r1.34 karody, r1.45 shkeal, r1.46 dydas, r1.49 sher, r1.50 saiin
+
+==============================================================================================================
+PLANT RECOVERY (10 plants, grammar both, skip 2; clean words 729, words with a scribal error 22)
+  true chain among the simplest explanations from the true start: 440/729 = 0.604
+  a simpler explanation than the true chain exists: 289/729 = 0.396
+  example plant line: dyrar t qo qokar r rokalseee qoedam qokfo qo
+    dyrar        latin COMPOSITUS     true: thread r2, ruler r4; 'dy' of r1.46 dydas [269.9-279.4] + 'r' of r2.62 r [272.2-274.6] + 'ar' of r4.18 ar [85.9-93.3]
+    t            latin EDITUS         true: skip +2, skip +2; 't' of r4.22 t [117.7-125.7]
+    qo           latin A              true: no move; 'qo' of r1.39 qokar [222.3-231.4]
+    qokar        latin MAGISTRO       true: no move; 'qokar' of r1.39 qokar [222.3-231.4]
+    r            latin EGIDIO         true: thread r2, skip +2; 'r' of r2.54 r [229.9-232.6]
+    rokalseee    latin CORBOILENSI    true: thread r1, skip +2, thread r4; 'r' of r2.54 r [229.9-232.6] + 'okal' of r1.41 okal [240.4-247.1] + 'seee' of r4.30 sheky [228.8-243.8]
+    qoedam       latin INTRODUCENDIS  true: ruler r1; 'qo' of r1.39 qokar [222.3-231.4] + 'edam' of r1.16 rkedam [43.8-52.5]
+    qokfo        latin IN             true: ruler r1, skip +2; 'qok' of r1.39 qokar [222.3-231.4] + 'fo' of r1.18 ofol [61.8-67.2]
+    qo           latin PRACTICAM      true: no move; 'qo' of r1.39 qokar [222.3-231.4]
+
+==============================================================================================================
+SIGN AT THE LINE START (grammar both, skip 2, real wheel): score / explained words per start rule
+  free = any item; (a) = the items that read as the sign; (b) = qokar when the sign is y, else free;
+  best starts = every item from which the line reaches the free optimum (each start run alone); 0 sign items = free start
+  rary l.2     f66r.51  sign o     (12 items)  free   80/8   (a)   76/8   (b)   80/8   best starts 1, qokar among them: no, sign items among them: 0
+  sals l.2     f66r.53  sign sh    ( 2 items)  free   69/9   (a)   67/9   (b)   69/9   best starts 1, qokar among them: no, sign items among them: 0
+  qor l.1      f66r.54  sign y     ( 9 items)  free   58/7   (a)   58/7   (b)   58/7   first word is q: start irrelevant
+  dary l.1     f66r.57  sign f     ( 4 items)  free   49/6   (a)   45/6   (b)   49/6   best starts 7, qokar among them: no, sign items among them: 0
+  ykeol l.2    f66r.60  sign air   ( 0 items)  free   52/8   (a)   52/8   (b)   52/8   best starts 1, qokar among them: no, sign items among them: 0
+  doly l.2     f66r.73  sign t     ( 5 items)  free   99/10  (a)   94/10  (b)   99/10  best starts 1, qokar among them: no, sign items among them: 0
+  qokal l.1    f66r.76  sign r     (13 items)  free   65/8   (a)   61/8   (b)   65/8   best starts 1, qokar among them: no, sign items among them: 0
+  qokal l.2    f66r.77  sign t     ( 5 items)  free   90/10  (a)   90/10  (b)   90/10  first word is q: start irrelevant
+
+  deficit of a start on qokar = score free - score from qokar, every line of f66r (lines starting with a q-word: 0 by rule)
+    sign y: rary l.1     f66r.50  free 25 from qokar 17 deficit 8: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+    sign y: salf l.1     f66r.63  free 41 from qokar 31 deficit 10: pchof sholfosdaiin qotar otalor fchedys chedy dar odair ofaram
+    sign y: fary l.2     f66r.66  free 72 from qokar 64 deficit 8: shor shckheody dal shedy qokor al shes
+    lines with y             n  3  deficit mean 8.67  median 8  [8 10]
+    lines with another sign  n 25  deficit mean 6.44  median 6  [0 16]
+
+==============================================================================================================
+NULL B (lines of f66r without q, grammar both, skip 2, real wheel; share of words explained; 20 draws of 8 of 11 lines)
+  q-lines: 66/75 = 0.880 (non-q words of q-lines 41/47 = 0.872)
+  read 1: free start only                              null 0.787 sd 0.024 [0.732 0.824]  q-lines z +3.95
+  read 2: + free restart at each q place of a q-line   null 0.836 sd 0.033 [0.785 0.926]  q-lines z +1.31
+
+==============================================================================================================
+EXPLANATIONS (grammar both, skip 2, real wheel): word -> simplest explanation on one best path of the line
+  item = ring.place text [start-end deg]; piece in wheel letters; moves between pieces; '=N' = N equally simple chains (distinct items)
+
+rary l.2 (f66r.51): 8/9 words explained, score 80
+  sair         -- not explained (state stays)
+  shekey       [0 moves, 2 pieces] from r4.30 sheky [228.8-243.8]: 'seeek' of r4.30 sheky [228.8-243.8] | 'ey' of r4.30 sheky [228.8-243.8]
+  qokeedar     [1 moves, 3 pieces] from r1.39 qokar [222.3-231.4]: 'qo' of r1.39 qokar [222.3-231.4] | ruler r3 | 'ke' of r3.10 dkedar [49.0-63.8] | 'edar' of r3.10 dkedar [49.0-63.8]
+  okal         [1 moves, 1 pieces] from r3.10 dkedar [49.0-63.8]: ruler r1 | 'okal' of r1.40 okal [233.3-239.1]
+  okedy        [1 moves, 3 pieces] from r1.40 okal [233.3-239.1]: 'ok' of r1.40 okal [233.3-239.1] | ruler r1 | 'ed' of r1.17 sh [55.4-58.5] | 'y' of r1.17 sh [55.4-58.5]
+  qokeedy      [1 moves, 3 pieces] from r1.39 qokar [222.3-231.4]: 'qok' of r1.39 qokar [222.3-231.4] | thread r4 | 'eed' of r4.30 sheky [228.8-243.8] | 'y' of r4.30 sheky [228.8-243.8]
+  qokal        [1 moves, 2 pieces] from r1.39 qokar [222.3-231.4]: 'q' of r1.39 qokar [222.3-231.4] | skip +2 | 'okal' of r1.41 okal [240.4-247.1]
+  okedy        [1 moves, 3 pieces] from r1.41 okal [240.4-247.1]: 'ok' of r1.41 okal [240.4-247.1] | thread r4 | 'ed' of r4.30 sheky [228.8-243.8] | 'y' of r4.30 sheky [228.8-243.8]
+  qokshd       [1 moves, 3 pieces] from r1.39 qokar [222.3-231.4]: 'qo' of r1.39 qokar [222.3-231.4] | ruler r1 | 'ked' of r1.16 rkedam [43.8-52.5] | 'ed' of r1.16 rkedam [43.8-52.5]
+
+sals l.2 (f66r.53): 9/10 words explained, score 69
+  shdy         [0 moves, 1 pieces] from r1.26 dshdy [123.0-130.3]: 'seedy' of r1.26 dshdy [123.0-130.3]
+  qotedy       [2 moves, 3 pieces] from r1.39 qokar [222.3-231.4]: 'q' of r1.39 qokar [222.3-231.4] | thread r4 > skip +2 | 'ote' of r4.31 oteeody [248.8-269.0] | 'dy' of r4.31 oteeody [248.8-269.0]
+  chdy         [0 moves, 2 pieces] from r4.31 oteeody [248.8-269.0]: 'ee' of r4.31 oteeody [248.8-269.0] | 'dy' of r4.31 oteeody [248.8-269.0]
+  chedy        [0 moves, 3 pieces] from r4.31 oteeody [248.8-269.0]: 'e' of r4.31 oteeody [248.8-269.0] | 'ee' of r4.31 oteeody [248.8-269.0] | 'dy' of r4.31 oteeody [248.8-269.0]
+  qotedal      [3 moves, 3 pieces] from r1.39 qokar [222.3-231.4]: 'q' of r1.39 qokar [222.3-231.4] | thread r4 > skip +2 | 'ote' of r4.31 oteeody [248.8-269.0] | ruler r1 | 'dal' of r1.20 ddal [78.2-85.1]
+  chcpheor     -- not explained (state stays)
+  ykady        [3 moves, 3 pieces] from r1.20 ddal [78.2-85.1]: ruler r1 | 'yk' of r1.45 shkeal [258.7-268.1] | thread r3 > thread r1 | 'a' of r1.46 dydas [269.9-279.4] | 'dy' of r1.46 dydas [269.9-279.4]
+  dar          [1 moves, 2 pieces] from r1.46 dydas [269.9-279.4]: 'd' of r1.46 dydas [269.9-279.4] | ruler r4 | 'ar' of r4.18 ar [85.9-93.3]
+  qotey        [2 moves, 3 pieces] from r1.39 qokar [222.3-231.4]: 'q' of r1.39 qokar [222.3-231.4] | thread r4 | 'ot' of r4.29 otodal [202.7-224.1] | ruler r1 | 'ey' of r1.12 okey [21.8-26.9]
+  kolar        [2 moves, 3 pieces =2] from r1.12 okey [21.8-26.9]: 'k' of r1.12 okey [21.8-26.9] | ruler r4 | 'al' of r4.29 otodal [202.7-224.1] | thread r1 | 'ar' of r1.38 daram [211.6-220.1]
+
+qor l.1 (f66r.54): 7/8 words explained, score 58
+  qokeeody     [2 moves, 2 pieces] from r1.39 qokar [222.3-231.4]: 'qok' of r1.39 qokar [222.3-231.4] | thread r4 > skip +2 | 'eeody' of r4.31 oteeody [248.8-269.0]
+  qokeody      [2 moves, 2 pieces] from r1.39 qokar [222.3-231.4]: 'qok' of r1.39 qokar [222.3-231.4] | thread r4 > skip +2 | 'eody' of r4.31 oteeody [248.8-269.0]
+  qokeody      [2 moves, 2 pieces] from r1.39 qokar [222.3-231.4]: 'qok' of r1.39 qokar [222.3-231.4] | thread r4 > skip +2 | 'eody' of r4.31 oteeody [248.8-269.0]
+  qokar        [0 moves, 1 pieces] from r1.39 qokar [222.3-231.4]: 'qokar' of r1.39 qokar [222.3-231.4]
+  sheky        [1 moves, 1 pieces] from r1.39 qokar [222.3-231.4]: thread r4 | 'seeeky' of r4.30 sheky [228.8-243.8]
+  qokeeody     -- not explained (state stays)
+  okedy        [1 moves, 3 pieces] from r1.39 qokar [222.3-231.4]: 'ok' of r1.39 qokar [222.3-231.4] | thread r4 | 'ed' of r4.30 sheky [228.8-243.8] | 'y' of r4.30 sheky [228.8-243.8]
+  kodary       [2 moves, 3 pieces] from r4.30 sheky [228.8-243.8]: 'k' of r4.30 sheky [228.8-243.8] | skip -2 | 'odar' of r4.28 teodar [175.2-197.8] | thread r1 | 'y' of r1.34 karody [182.7-192.2]
+
+dary l.1 (f66r.57): 6/10 words explained, score 49
+  tocpheey     -- not explained (state stays)
+  dol          [1 moves, 2 pieces =7] from r1.13 defo [30.2-35.1]: 'd' of r1.13 defo [30.2-35.1] | thread r3 | 'ol' of r3.9 lkeeol [32.1-45.9]
+  kaody        [2 moves, 2 pieces] from r3.9 lkeeol [32.1-45.9]: 'k' of r3.9 lkeeol [32.1-45.9] | skip +2 > ruler r4 | 'eeody' of r4.31 oteeody [248.8-269.0]
+  qokeody      [2 moves, 2 pieces] from r1.39 qokar [222.3-231.4]: 'qok' of r1.39 qokar [222.3-231.4] | thread r4 > skip +2 | 'eody' of r4.31 oteeody [248.8-269.0]
+  qokshy       [1 moves, 3 pieces] from r1.39 qokar [222.3-231.4]: 'qok' of r1.39 qokar [222.3-231.4] | skip -2 | 'y' of r1.37 okeey [202.3-209.3] | 'eey' of r1.37 okeey [202.3-209.3]
+  qopaiin      -- not explained (state stays)
+  dair         -- not explained (state stays)
+  yko          [1 moves, 3 pieces] from r1.39 qokar [222.3-231.4]: skip -2 | 'y' of r1.37 okeey [202.3-209.3] | 'k' of r1.37 okeey [202.3-209.3] | 'o' of r1.37 okeey [202.3-209.3]
+  das          -- not explained (state stays)
+  okyd         [1 moves, 3 pieces =2] from r1.37 okeey [202.3-209.3]: 'ok' of r1.37 okeey [202.3-209.3] | 'y' of r1.37 okeey [202.3-209.3] | thread r3 | 'd' of r3.22 sh [198.9-203.4]
+
+ykeol l.2 (f66r.60): 8/9 words explained, score 52
+  shor         [0 moves, 2 pieces] from r3.21 tchor [181.9-196.2]: 'r' of r3.21 tchor [181.9-196.2] | 'eeor' of r3.21 tchor [181.9-196.2]
+  sheodal      [1 moves, 2 pieces =2] from r3.21 tchor [181.9-196.2]: skip -2 | 'de' of r3.19 deeodal [154.3-169.1] | 'eeodal' of r3.19 deeodal [154.3-169.1]
+  sholdy       [3 moves, 3 pieces] from r3.19 deeodal [154.3-169.1]: 'deeo' of r3.19 deeodal [154.3-169.1] | skip -2 > thread r4 | 'l' of r4.23 l [127.0-129.9] | thread r1 | 'dy' of r1.26 dshdy [123.0-130.3]
+  qokchedy     [3 moves, 3 pieces] from r1.39 qokar [222.3-231.4]: 'qok' of r1.39 qokar [222.3-231.4] | thread r4 | 'eee' of r4.30 sheky [228.8-243.8] | skip -2 > thread r1 | 'dy' of r1.34 karody [182.7-192.2]
+  qopchy       [3 moves, 3 pieces] from r1.39 qokar [222.3-231.4]: 'q' of r1.39 qokar [222.3-231.4] | thread r4 > skip -2 > ruler r3 | 'of' of r3.2 ofchey [329.3-341.9] | 'eey' of r3.2 ofchey [329.3-341.9]
+  qoty         [2 moves, 3 pieces] from r1.39 qokar [222.3-231.4]: 'q' of r1.39 qokar [222.3-231.4] | thread r4 | 'ot' of r4.29 otodal [202.7-224.1] | thread r3 | 'y' of r3.22 sh [198.9-203.4]
+  chedaiir     -- not explained (state stays)
+  chees        [0 moves, 2 pieces] from r3.22 sh [198.9-203.4]: 'ee' of r3.22 sh [198.9-203.4] | 'ees' of r3.22 sh [198.9-203.4]
+  kardy        [2 moves, 2 pieces] from r3.22 sh [198.9-203.4]: thread r1 > skip -2 | 'kar' of r1.34 karody [182.7-192.2] | 'dy' of r1.34 karody [182.7-192.2]
+
+doly l.2 (f66r.73): 10/10 words explained, score 99
+  ysheeod      [1 moves, 2 pieces] from r3.3 shes [344.1-353.1]: 'yees' of r3.3 shes [344.1-353.1] | ruler r3 | 'eeod' of r3.19 deeodal [154.3-169.1]
+  qoteeod      [2 moves, 2 pieces] from r1.39 qokar [222.3-231.4]: 'q' of r1.39 qokar [222.3-231.4] | thread r4 > skip +2 | 'oteeod' of r4.31 oteeody [248.8-269.0]
+  qotol        [2 moves, 3 pieces] from r1.39 qokar [222.3-231.4]: 'q' of r1.39 qokar [222.3-231.4] | thread r4 | 'oto' of r4.29 otodal [202.7-224.1] | ruler r3 | 'l' of r3.7 l [21.7-25.3]
+  qoky         [1 moves, 2 pieces] from r1.39 qokar [222.3-231.4]: 'qo' of r1.39 qokar [222.3-231.4] | thread r4 | 'ky' of r4.30 sheky [228.8-243.8]
+  chckhedy     [0 moves, 3 pieces] from r4.30 sheky [228.8-243.8]: 'eeek' of r4.30 sheky [228.8-243.8] | 'eed' of r4.30 sheky [228.8-243.8] | 'y' of r4.30 sheky [228.8-243.8]
+  shey         [0 moves, 2 pieces] from r4.30 sheky [228.8-243.8]: 'se' of r4.30 sheky [228.8-243.8] | 'eey' of r4.30 sheky [228.8-243.8]
+  dcheol       [1 moves, 2 pieces] from r4.30 sheky [228.8-243.8]: 'deee' of r4.30 sheky [228.8-243.8] | ruler r1 | 'ol' of r1.18 ofol [61.8-67.2]
+  cheky        [1 moves, 1 pieces] from r1.18 ofol [61.8-67.2]: ruler r4 | 'eeeky' of r4.30 sheky [228.8-243.8]
+  cheo         [1 moves, 2 pieces] from r4.30 sheky [228.8-243.8]: 'ee' of r4.30 sheky [228.8-243.8] | skip -2 | 'eo' of r4.28 teodar [175.2-197.8]
+  dor          [1 moves, 2 pieces] from r4.28 teodar [175.2-197.8]: 'd' of r4.28 teodar [175.2-197.8] | thread r3 | 'or' of r3.21 tchor [181.9-196.2]
+
+qokal l.1 (f66r.76): 8/9 words explained, score 65
+  daiin        [0 moves, 1 pieces] from r3.26 daiin [242.2-253.3]: 'daiin' of r3.26 daiin [242.2-253.3]
+  sheol        [2 moves, 2 pieces] from r3.26 daiin [242.2-253.3]: thread r4 | 'seee' of r4.30 sheky [228.8-243.8] | ruler r1 | 'ol' of r1.18 ofol [61.8-67.2]
+  qocthedy     -- not explained (state stays)
+  qokedy       [1 moves, 3 pieces] from r1.39 qokar [222.3-231.4]: 'qok' of r1.39 qokar [222.3-231.4] | thread r4 | 'ed' of r4.30 sheky [228.8-243.8] | 'y' of r4.30 sheky [228.8-243.8]
+  lchey        [2 moves, 3 pieces =3] from r4.30 sheky [228.8-243.8]: ruler r1 | 'l' of r1.18 ofol [61.8-67.2] | ruler r4 | 'e' of r4.30 sheky [228.8-243.8] | 'eey' of r4.30 sheky [228.8-243.8]
+  qokaly       [3 moves, 3 pieces] from r1.39 qokar [222.3-231.4]: 'qok' of r1.39 qokar [222.3-231.4] | thread r4 | 'al' of r4.29 otodal [202.7-224.1] | skip -2 > ruler r3 | 'y' of r3.3 shes [344.1-353.1]
+  shcthy       [1 moves, 2 pieces] from r3.3 shes [344.1-353.1]: 'seee' of r3.3 shes [344.1-353.1] | skip -2 | 'tey' of r3.1 otey [316.6-325.9]
+  qotal        [1 moves, 3 pieces] from r1.39 qokar [222.3-231.4]: 'q' of r1.39 qokar [222.3-231.4] | thread r4 | 'ot' of r4.29 otodal [202.7-224.1] | 'al' of r4.29 otodal [202.7-224.1]
+  otchdy       [1 moves, 2 pieces] from r4.29 otodal [202.7-224.1]: skip +2 | 'otee' of r4.31 oteeody [248.8-269.0] | 'dy' of r4.31 oteeody [248.8-269.0]
+
+qokal l.2 (f66r.77): 10/10 words explained, score 90
+  qokey        [1 moves, 2 pieces] from r1.39 qokar [222.3-231.4]: 'qok' of r1.39 qokar [222.3-231.4] | skip -2 | 'ey' of r1.37 okeey [202.3-209.3]
+  ar           [1 moves, 1 pieces =2] from r1.37 okeey [202.3-209.3]: skip +2 | 'ar' of r1.39 qokar [222.3-231.4]
+  olkeol       [1 moves, 3 pieces =3] from r1.39 qokar [222.3-231.4]: 'o' of r1.39 qokar [222.3-231.4] | ruler r3 | 'lk' of r3.9 lkeeol [32.1-45.9] | 'eol' of r3.9 lkeeol [32.1-45.9]
+  qokal        [1 moves, 2 pieces] from r1.39 qokar [222.3-231.4]: 'q' of r1.39 qokar [222.3-231.4] | skip +2 | 'okal' of r1.41 okal [240.4-247.1]
+  cheoky       [3 moves, 3 pieces =4] from r1.41 okal [240.4-247.1]: thread r4 | 'eee' of r4.30 sheky [228.8-243.8] | thread r1 > skip -2 | 'ok' of r1.37 okeey [202.3-209.3] | 'y' of r1.37 okeey [202.3-209.3]
+  ykchdy       [2 moves, 3 pieces] from r1.37 okeey [202.3-209.3]: 'y' of r1.37 okeey [202.3-209.3] | 'kee' of r1.37 okeey [202.3-209.3] | thread r4 > skip +2 | 'dy' of r4.31 oteeody [248.8-269.0]
+  chody        [0 moves, 1 pieces] from r4.31 oteeody [248.8-269.0]: 'eeody' of r4.31 oteeody [248.8-269.0]
+  sheody       [0 moves, 3 pieces] from r4.31 oteeody [248.8-269.0]: 'd' of r4.31 oteeody [248.8-269.0] | 'e' of r4.31 oteeody [248.8-269.0] | 'eeody' of r4.31 oteeody [248.8-269.0]
+  qoky         [1 moves, 2 pieces] from r1.39 qokar [222.3-231.4]: 'qo' of r1.39 qokar [222.3-231.4] | thread r4 | 'ky' of r4.30 sheky [228.8-243.8]
+  ldy          [2 moves, 2 pieces] from r4.30 sheky [228.8-243.8]: ruler r1 | 'l' of r1.18 ofol [61.8-67.2] | ruler r4 | 'dy' of r4.31 oteeody [248.8-269.0]
+
+==============================================================================================================
+WHERE EACH PIECE COMES FROM: qor l.1 (f66r.54), grammar both, skip 2, real wheel, the best path of the line
+  piece = letters of the wheel's alphabet; [a-b] = the arc of those letters on the scan; up to 3 equally simple chains
+  (one chain per distinct path of items; readings of sh on the same items are one chain)
+
+  qokeeody  [2 moves, 2 pieces; 1 equally simple chain(s)]
+    chain 1: start on r1.39 qokar [222.3-231.4] (q: jump to qokar)
+      piece 'qok' [222.3-226.2] of r1.39 qokar [222.3-231.4]
+      thread r4  -> r4.29 otodal [202.7-224.1]
+      skip +2    -> r4.31 oteeody [248.8-269.0]
+      piece 'eeody' [256.1-269.0] of r4.31 oteeody [248.8-269.0]
+
+  qokeody  [2 moves, 2 pieces; 1 equally simple chain(s)]
+    chain 1: start on r1.39 qokar [222.3-231.4] (q: jump to qokar)
+      piece 'qok' [222.3-226.2] of r1.39 qokar [222.3-231.4]
+      thread r4  -> r4.29 otodal [202.7-224.1]
+      skip +2    -> r4.31 oteeody [248.8-269.0]
+      piece 'eody' [257.2-269.0] of r4.31 oteeody [248.8-269.0]
+
+  qokeody  [2 moves, 2 pieces; 1 equally simple chain(s)]
+    chain 1: start on r1.39 qokar [222.3-231.4] (q: jump to qokar)
+      piece 'qok' [222.3-226.2] of r1.39 qokar [222.3-231.4]
+      thread r4  -> r4.29 otodal [202.7-224.1]
+      skip +2    -> r4.31 oteeody [248.8-269.0]
+      piece 'eody' [257.2-269.0] of r4.31 oteeody [248.8-269.0]
+
+  qokar  [0 moves, 1 pieces; 1 equally simple chain(s)]
+    chain 1: start on r1.39 qokar [222.3-231.4] (q: jump to qokar)
+      piece 'qokar' [222.3-231.4] of r1.39 qokar [222.3-231.4]
+
+  sheky  [1 moves, 1 pieces; 1 equally simple chain(s)]
+    chain 1: start on r1.39 qokar [222.3-231.4]
+      thread r4  -> r4.30 sheky [228.8-243.8]
+      piece 'seeeky' [228.8-243.8] of r4.30 sheky [228.8-243.8]
+
+  qokeeody: left out of the best path of the line (the state it would leave is worse for the next words);
+    its own best chain from the state before it:
+  qokeeody  [2 moves, 2 pieces; 1 equally simple chain(s)]
+    chain 1: start on r1.39 qokar [222.3-231.4] (q: jump to qokar)
+      piece 'qok' [222.3-226.2] of r1.39 qokar [222.3-231.4]
+      thread r4  -> r4.29 otodal [202.7-224.1]
+      skip +2    -> r4.31 oteeody [248.8-269.0]
+      piece 'eeody' [256.1-269.0] of r4.31 oteeody [248.8-269.0]
+
+  okedy  [1 moves, 3 pieces; 1 equally simple chain(s)]
+    chain 1: start on r1.39 qokar [222.3-231.4]
+      piece 'ok' [224.2-226.2] of r1.39 qokar [222.3-231.4]
+      thread r4  -> r4.30 sheky [228.8-243.8]
+      piece 'ed' [228.8-234.9] of r4.30 sheky [228.8-243.8]
+      piece 'y' [240.8-243.8] of r4.30 sheky [228.8-243.8]
+
+  kodary  [2 moves, 3 pieces; 1 equally simple chain(s)]
+    chain 1: start on r4.30 sheky [228.8-243.8]
+      piece 'k' [237.4-240.8] of r4.30 sheky [228.8-243.8]
+      skip -2    -> r4.28 teodar [175.2-197.8]
+      piece 'odar' [182.2-197.8] of r4.28 teodar [175.2-197.8]
+      thread r1  -> r1.34 karody [182.7-192.2]
+      piece 'y' [190.8-192.2] of r1.34 karody [182.7-192.2]
+
+==============================================================================================================
+AXES (q-lines, every grammar: z a against qokar moved, z of the gain against negative texts; only 'both, skip 2' is the verdict)
+  q-lines                      score 562  explained 66/75  z a +1.59  gain +60.3  negatives' gain +38.2 sd 11.6  z +1.91
+  q-lines both, skip 1|2       score 574  explained 67/75  z a +1.52  gain +57.3  negatives' gain +31.0 sd 11.8  z +2.22
+  q-lines thread, skip 2       score 522  explained 61/75  z a +1.72  gain +125.4  negatives' gain +68.9 sd 17.5  z +3.23
+  q-lines thread, skip 1|2     score 532  explained 62/75  z a +1.42  gain +104.0  negatives' gain +53.4 sd 16.2  z +3.13
+  q-lines ruler, skip 2        score 472  explained 62/75  z a +0.50  gain +19.6  negatives' gain +13.9 sd 11.3  z +0.51
+  q-lines ruler, skip 1|2      score 486  explained 63/75  z a +0.21  gain +8.2  negatives' gain +4.1 sd 10.8  z +0.38
+  q-lines start=sign (a)       score 543  explained 66/75  z a +1.60  gain +60.5  negatives' gain +38.5 sd 11.5  z +1.90
+  q-lines y=qokar (b)          score 562  explained 66/75  z a +1.59  gain +60.3  negatives' gain +38.2 sd 11.6  z +1.91
+
+==============================================================================================================
+CONTROL TABLE (qline_moves): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      score                  explained                        z a                      value                  null mean                    null sd                          z
+  plant                           10              762 [660 909]     73.000 [72.000 77.000]        3.445 [2.066 4.313]           128 [68.579 189]     31.191 [26.982 43.745]      12.084 [8.073 14.114]       8.616 [4.332 12.189]
+  negative plant                  10              397 [248 644]     39.500 [29.000 56.000]       1.587 [0.6807 3.395]     32.632 [14.789 74.789]     31.191 [26.982 43.745]      12.084 [8.073 14.114]      0.2579 [-1.991 3.481]
+  q-lines                          1                        562                     66.000                      1.585                     60.316                     38.234                     11.590                      1.905
+  q-lines both, skip 1|2 (beside)     1                        574                     67.000                      1.524                     57.263                     30.979                     11.849                      2.218
+  q-lines thread, skip 2 (beside)     1                        522                     61.000                      1.722                        125                     68.924                     17.473                      3.233
+  q-lines thread, skip 1|2 (beside)     1                        532                     62.000                      1.417                        104                     53.384                     16.176                      3.129
+  q-lines ruler, skip 2 (beside)     1                        472                     62.000                     0.5028                     19.632                     13.876                     11.321                     0.5084
+  q-lines ruler, skip 1|2 (beside)     1                        486                     63.000                     0.2090                      8.211                      4.147                     10.793                     0.3765
+  self-citation (post hoc)         1                        205                     40.000                     -1.063                    -41.526                     48.245                     19.712                     -4.554
+  q-lines start=sign (a) (post hoc)     1                        543                     66.000                      1.598                     60.474                     38.500                     11.549                      1.903
+  q-lines y=qokar (b) (post hoc)     1                        562                     66.000                      1.585                     60.316                     38.234                     11.590                      1.905
+
+CHECKS (fixed in the registration)
+  plant      z >= 3 over plant (at least 0.9): 10 of 10 satisfy it  -> pass
+  negative   z >= 3 over negative plant (at most 0.1): 1 of 10 satisfy it  -> pass
+
+POWER: the effect to see = 0.25 x the median excess of 'plant', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  q-lines              value +1.905  power 0.17, effect seen at power 44.52 = 0.47 of the reference  -> weak (power 0.17 under 0.8)
+  VERDICT: weak
+  rule sha256 906e7c226161d8182883e608072796fe42c880e0aad6c105504cb3eb9eb264b1, registered 2026-10-28T01:22:30Z; 29 rows, 686 s
