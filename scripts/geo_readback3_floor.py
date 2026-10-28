@@ -19,6 +19,8 @@ Run from data/:
   nine readings of sh and are refused, require_sources)
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3_floor.py checkpoints/geo_readback3b_3aq_*.json checkpoints/geo_readback3c_3aq_power_*.json > geo_readback3c_run.txt
   (the power under both values of qonly beside the runs of geo_readback3b: QONLY_CHANGES; geo_readback3b's power beside)
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback3_floor.py --space 3aq4 checkpoints/geo_readback3d_3aq_*.json > geo_readback3d_run.txt
+  (the letter entered on ring 4, its verdict on its own: INPUT_CHANGES)
 """
 
 from __future__ import annotations
@@ -41,6 +43,7 @@ from geo_readback2_floor import floor_at
 from geo_readback2_floor import described
 from geo_readback2_floor import require_finite
 from geo_readback2_floor import require_sources
+from geo_readback2_floor import twin_report
 
 QONLY_CHANGES = """\
 before the power of 3aq under qonly ran (geo_readback3 power --qonly q / piece, jobs geo_readback3c_3aq_power_qq_*
@@ -55,7 +58,16 @@ before the power of 3aq under qonly ran (geo_readback3 power --qonly q / piece, 
   section 4 on 2aq: f66r excess up to 37 bits, Timm floor up to 65), far inside f66r 3aq's distance to T + 50 (excess
   -552 bits, above floor -602)."""
 
-RULE = dataclasses.replace(g3.RULE, changes=g3.RULE.changes + "\n" + QONLY_CHANGES)
+INPUT_CHANGES = """\
+before wave 3 with the letter entered on ring 4 ran (geo_readback3 --space 3aq4, jobs geo_readback3d_3aq_*: no text of
+  input 4 read in the pool, no f66r number of input 4 seen; geo_readback3's CHANGES of 28 Oct, his words of TODO T120).
+  --space 3aq4: the verdict of input 4 on its own, under a registration of its own (the box named geo_readback3_floor
+  3aq4), over 3aq4's checkpoints only (any other space refused; and 3aq's verdict refuses input 4's). Beside, never a
+  check (his „spíš na 2“): every full plant read by its twin with the letter on the row (geo_readback2_floor.
+  twin_report), and per power class the share told apart from input 2 (geo_readback2.told_apart) next to the share
+  told apart from no count step. Nothing else changes: measure, checks, T, floors and words as for 3aq."""
+
+RULE = dataclasses.replace(g3.RULE, changes=g3.RULE.changes + "\n" + QONLY_CHANGES + "\n" + INPUT_CHANGES)
 
 
 def index_files(paths: list[str]) -> tuple[dict, dict]:
@@ -74,6 +86,8 @@ def index_files(paths: list[str]) -> tuple[dict, dict]:
         record = json.loads(Path(path).read_text())
         if not record.get("finished"):
             raise ValueError(f"{path}: not finished")
+        if record.get("space") != g3.SPACE:
+            raise ValueError(f"{path}: a checkpoint of space {record.get('space')}, not {g3.SPACE} (geo_readback3_floor --space)")
         require_sources(path, record.get("sources"))
         kind = "runs" if record.get("mode") != "power" else "power" if record.get("qonly") is None else "power under qonly"
         registrations[kind].setdefault(str(record.get("registration")), path)
@@ -132,7 +146,7 @@ def assemble(text: str, by_search: dict, limit: int) -> dict | None:
 def merge(args: argparse.Namespace) -> None:
     """Timm's floor, the full plants (with the distinction), f66r, the power and told-apart table, the winner's structure, the eyes."""
     page = gr.Page.of_f66r()
-    box = control.Control("geo_readback3_floor", RULE, g3.measure, seed=g3.SEED, script=__file__)
+    box = control.Control("geo_readback3_floor" + ("" if g3.SPACE == "3aq" else f" {g3.SPACE}"), RULE, g3.measure, seed=g3.SEED, script=__file__)
     searches, power_plants = index_files(args.files)
     print(box.header(sources.banner(*page.provenance) + f"\nwave 3 checkpoints: {len(args.files)} files, the runs and the power each under one geo_readback3 registration; {len(g3.space_batches())} batches, {g3.space_size()} machines; floor margin {g3.MARGIN} bits; limit {args.limit or 'none'}"))
     print(g2.MEANING + "\n")
@@ -155,6 +169,8 @@ def merge(args: argparse.Namespace) -> None:
         plant_excess[name] = (g3.machine_index(machine), found["real"] - found["wheel"].mean(0) - floor)
         print(f"\n{name} (true machine: {machine.describe()}): " + ", ".join(f"{k} {gr.fmt(v)}" for k, v in row.values.items()))
         print("  distinction (excess over 3 dealt wheels, bits): " + ", ".join(f"{k} {v:+.1f}" for k, v in apart.items()))
+        if machine.batch.input == 4:
+            print(twin_report(reader, text, real, dealt, machine))
         print(top_table(found, machine, floor))
     found = assemble("manuscript", searches.get("manuscript", {}), args.limit)
     holds, winner = None, None
@@ -282,6 +298,11 @@ def power_report(plants: list[dict], threshold: float, holds: bool | None, floor
         by_click[(batch.click, batch.shape, batch.piece)] += 1
         hits[(batch.click, batch.shape, batch.piece)] += p["excess"] - floor_at(floor, p["machine"]) > threshold
     lines.append("  by click x shape x piece (drawn per plant): " + ", ".join(f"x{k} {s} {pc} {hits[(k, s, pc)] / n:.2f} of {n}" for (k, s, pc), n in sorted(by_click.items())))
+    entered = [p for p in plants if "input 2" in p]
+    if entered:
+        told = {c: float(np.mean([g2.told_apart(p["input 2"]) for p in got])) for c, got in by_class.items() if all("input 2" in p for p in got)}
+        weak = [g3.power_classes()[c] for c, v in sorted(told.items()) if v < g3.POWER_LINE]
+        lines.append(f"  told apart from input 2 (the letter on the row; gap > {g3.MARGIN:.0f} bits or input 2 cannot pick qokar): {sum(v >= g3.POWER_LINE for v in told.values())} of {len(told)} classes >= {g3.POWER_LINE}, plants {sum(g2.told_apart(p['input 2']) for p in entered)} of {len(entered)}; below {g3.POWER_LINE}: " + ("; ".join(" ".join(str(x) for x in c) for c in weak) or "none"))
     lines.append(f"  read back median {np.median([p['read back'] for p in plants]):.2f}; gap to no step median {np.median([p['distinction']['gap'] for p in plants]):+.1f} bits; seconds a plant median {np.median([p['seconds'] for p in plants]):.0f}")
     return "\n".join(lines)
 
@@ -340,13 +361,16 @@ def read_out(page, wheel: g3.Wheel3, machine: g2.Machine, reader: g3.Reader3, la
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     p.add_argument("files", nargs="+", help="the checkpoints of geo_readback3's jobs")
+    p.add_argument("--space", choices=tuple(g3.SPACES3), default="3aq", help="the verdict: 3aq (the letter on the row) or 3aq4 (on ring 4, its own registration)")
     p.add_argument("--limit", type=int, default=0, help="the first LIMIT batches only, as the jobs ran (0: all)")
     p.add_argument("--tol", type=float, default=gr.TOL)
     return p.parse_args()
 
 
 def main() -> None:
-    merge(parse_args())
+    args = parse_args()
+    g3.enter(args.space)
+    merge(args)
 
 
 if __name__ == "__main__":

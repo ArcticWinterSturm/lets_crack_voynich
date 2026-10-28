@@ -242,7 +242,7 @@ def test_the_floor_of_wave_3_takes_the_power_under_its_own_registration_split_by
     from box import sources
 
     run = tmp_path / "run.json"
-    run.write_text(json.dumps({"mode": "run", "text": "manuscript", "shard": 0, "shards": 1, "registration": "runs", "sources": sources.fingerprint(), "finished": True, "searches": {"real": {}}}))
+    run.write_text(json.dumps({"space": "3aq", "mode": "run", "text": "manuscript", "shard": 0, "shards": 1, "registration": "runs", "sources": sources.fingerprint(), "finished": True, "searches": {"real": {}}}))
     searches, plants = floor.index_files([str(run), power_record(tmp_path, "old.json", "3aq", "runs"), power_record(tmp_path, "qq.json", "3aq", "new", "q"), power_record(tmp_path, "qp.json", "3aq", "new", "piece")])
     assert "manuscript" in searches and set(plants) == {None, "q", "piece"}
     with pytest.raises(ValueError, match="power under qonly checkpoints of 2 registrations"):
