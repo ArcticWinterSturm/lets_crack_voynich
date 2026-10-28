@@ -82,6 +82,16 @@ def test_a_scribal_error_stays_in_its_word():
     assert all(120 < n < 280 for n in seen.values()) and len(seen) == 3, seen
 
 
+def test_an_empty_word_takes_no_miswriting():
+    hands = synthetic_hands()
+    book = control.Book.of(hands, random.Random(1))
+    spec = control.PlantSpec(errors=0.999, foreign=0.0)
+    rng = random.Random(3)
+    written = [scribe((), (), book, spec, rng) for _ in range(300)]
+    assert sum(w == () for w in written) > 50
+    assert all(w == () or 0 < len(w) <= 3 for w in written)
+
+
 def test_foreign_units_are_their_share_of_the_output():
     hands = synthetic_hands()
     book = control.Book.of(hands, random.Random(1))

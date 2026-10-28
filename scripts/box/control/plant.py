@@ -246,11 +246,16 @@ def write(plain: list[tuple[str, ...]], layout: list[Slot], encode: Encoder, cip
 
 
 def scribe(start: Units, core: Units, book: Book, spec: PlantSpec, rng: random.Random) -> Units:
-    """One word as the scribe writes it: one local error in a share `errors` of the words, then foreign units."""
+    """
+    One word as the scribe writes it: one local error in a share `errors` of the words, then foreign units.
+    An empty core (a machine that wrote nothing for the word) has no unit a miswriting could hit, so its
+    miswriting share leaves it as it is (the draws of every other word unchanged).
+    """
     roll = rng.random()
     if roll < spec.errors / 3:
-        k = rng.randrange(len(core))
-        core = core[:k] + (rng.choice(book.units),) + core[k + 1 :]
+        if core:
+            k = rng.randrange(len(core))
+            core = core[:k] + (rng.choice(book.units),) + core[k + 1 :]
     elif roll < 2 * spec.errors / 3 and len(core) > 1:
         k = rng.randrange(len(core))
         core = core[:k] + core[k + 1 :]
