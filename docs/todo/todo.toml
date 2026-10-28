@@ -1189,5 +1189,5 @@ nazev = "Co se kdy opisuje a proč"
 remotefox = true
 stav = "osa qonly (q / piece) se staví"
 pohled = "28. 10."
-co = "Zjistit, co řídí, zda písař opíše celou položku, kus, znak nebo q; dnes jen osy strojů."
+co = "Zjistit, co řídí, zda písař opíše celou položku, kus, znak nebo q; porovnat mechanismy q (opis z qokar / úkon / značka písaře / qokar jen ukázka) proti sobě."
 fakta = []
