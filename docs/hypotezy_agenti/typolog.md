@@ -1,6 +1,6 @@
 # Typolog: jaký jazyk a jaký zápis by dal naměřené vlastnosti (2. 10. 2026)
 
-Podklad: `VLASTNOSTI.md`, `docs/FAKTA.md` (celé), `data/JAZYKY.md`, `docs/gramatika/lazne_ruka2.md`. Nic jsem nepočítal. Všechno níže jsou hypotézy; příklady vět v cizích jazycích píšu z hlavy a před použitím je třeba je ověřit proti edici.
+Podklad: `VLASTNOSTI.md`, `docs/FAKTA.md` (celé), `docs/distributed/korpusy/jazyky_skupiny.md`, `docs/gramatika/lazne_ruka2.md`. Nic jsem nepočítal. Všechno níže jsou hypotézy; příklady vět v cizích jazycích píšu z hlavy a před použitím je třeba je ověřit proti edici.
 
 ## 0. Co říkám předem
 

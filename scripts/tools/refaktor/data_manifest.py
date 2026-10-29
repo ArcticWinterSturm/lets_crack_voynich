@@ -320,7 +320,7 @@ def fakta_codes() -> list[tuple[str, str]]:
 
 
 def families() -> list[tuple[str, re.Pattern]]:
-    with open(REPO / "docs" / "rodiny" / "rodiny.toml", "rb") as handle:
+    with open(REPO / "docs" / "distributed" / "rodiny" / "rodiny.toml", "rb") as handle:
         return [(f["id"], re.compile(f["pattern"])) for f in tomllib.load(handle)["family"]]
 
 
@@ -697,7 +697,7 @@ HEADER = '''
 #                   zustava (beze změny: vstupy, cache, job listy a cokoli se čtenářem, provoz poolu), zahodit (provozní snímek, odpad)
 #   git             ano / ne: stav v gitu po reorganizaci; ven jen co roste nebo se přegenerovává (list results/ nad 1 MB,
 #                   cache, provoz poolu); co zůstává na místě, drží dnešní stav; neverzovaný soubor se jmény strojů dovnitř ne
-#   rodina          obal více běhů: id z docs/rodiny/rodiny.toml (první vzor, který sedí na skupina + "_"),
+#   rodina          obal více běhů: id z docs/distributed/rodiny/rodiny.toml (první vzor, který sedí na skupina + "_"),
 #                   jinak série téhož skriptu; prázdné = samostatná složka (rodina s jedinou skupinou se neobaluje)
 #   skupina         výpisy jednoho pokusu (run + err + png + tsv + job list) = jedna listová složka results/
 #   datum           git: datum commitu, který soubor přidal; neverzované: mtime (datum_zdroj); datum listu = nejstarší soubor

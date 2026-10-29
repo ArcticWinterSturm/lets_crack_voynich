@@ -4,7 +4,7 @@ Rewrite the paths of moved files in the documents of the project.
 Takes a map old path -> new path (the renames git recorded between two commits, a TSV file of moves, or both) and
 rewrites every occurrence in the tracked .md and .toml files outside the frozen places (`FROZEN`): targets of
 markdown links and pictures, resolved the way the site build resolves them (from the project root first, then
-relative to the document), and paths written as code (inline code spans, fenced blocks, strings of TOML files). A
+relative to the document; a document that moved itself also from the folder it came from), and paths written as code (inline code spans, fenced blocks, strings of TOML files). A
 folder that no longer exists and whose files all went to one new folder is mapped too. Paths in plain prose are
 left alone and only counted. Without `--apply` the changes are only listed.
 
@@ -29,7 +29,7 @@ import sh
 log = logging.getLogger("rewrite_paths")
 
 ROOT = Path(__file__).resolve().parents[3]
-FROZEN = ("site/", "docs/archiv/", "scripts/archive/", "tests/archive/", "docs/system/refaktor/data_manifest.toml")
+FROZEN = ("site/", "docs/archiv/", "scripts/archive/", "tests/archive/", "docs/distributed/refaktor/data_manifest.toml")
 FENCE = re.compile(r"^\s{0,3}(`{3,}|~{3,})")
 CODE_SPAN = re.compile(r"(`+)(.+?)\1")
 LINK_TARGET = re.compile(r"(\]\(<?)([^)\s>]+)(>?(?:\s+\"[^\"]*\")?\))")
@@ -54,7 +54,7 @@ def main() -> None:
         raise ValueError("no moves: give --git-range or --map")
 
     moves |= find_folder_moves(moves)
-    rewriter = PathRewriter(moves)
+    rewriter = PathRewriter(moves, find_moved_documents(moves))
     changes: list[PathChange] = []
     prose = Counter()
     for source in list_documents():
@@ -110,6 +110,19 @@ def find_folder_moves(moves: dict[str, str]) -> dict[str, str]:
     return {old: new.pop() for old, new in targets.items() if len(new) == 1 and not (ROOT / old).exists()}
 
 
+def find_moved_documents(moves: dict[str, str]) -> dict[str, str]:
+    """
+    New path -> old path of every document that moved itself; its relative links were written from the old folder.
+    Of several documents merged into one, the first in the map counts.
+    """
+    moved: dict[str, str] = {}
+    for old, new in moves.items():
+        if new.endswith((".md", ".toml")) and (ROOT / new).is_file():
+            moved.setdefault(new, old)
+
+    return moved
+
+
 def list_documents() -> list[str]:
     git = sh.git.bake("--no-pager", "-C", str(ROOT), _tty_out=False)
     tracked = str(git("ls-files", "*.md", "*.toml")).splitlines()
@@ -129,8 +142,9 @@ def report_summary(moves: dict[str, str], changes: list[PathChange], prose: Coun
 
 
 class PathRewriter:
-    def __init__(self, moves: dict[str, str]) -> None:
+    def __init__(self, moves: dict[str, str], moved_documents: dict[str, str] | None = None) -> None:
         self.moves = moves
+        self.moved_documents = moved_documents or {}
         files = sorted((old for old in moves if not self.is_folder(old)), key=len, reverse=True)
         folders = sorted((old for old in moves if self.is_folder(old)), key=len, reverse=True)
         file_pattern = "|".join(re.escape(old) for old in files) or "(?!)"
@@ -188,7 +202,8 @@ class PathRewriter:
     def rewrite_target(self, source: str, number: int, target: str, changes: list[PathChange]) -> str:
         """
         A link target that resolves, as the site build resolves it, to a path that moved points to the new place,
-        written the same way: from the project root or relative to the document.
+        written the same way: from the project root or relative to the document. A link of a document that moved
+        itself and resolves only from its old folder points to the same file from the new folder.
         """
         if re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*:|^#", target):
             return target
@@ -209,12 +224,25 @@ class PathRewriter:
             if new is None:
                 continue
 
-            written = posixpath.relpath(new, folder or ".") if relative else new
-            written += "/" if path.endswith("/") else ""
-            changes.append(PathChange(source, number, "link", path, written))
-            return written + hash_mark + fragment
+            return self.rewritten_target(source, number, path, folder, new, relative, changes) + hash_mark + fragment
 
-        return target
+        if source not in self.moved_documents:
+            return target
+
+        from_old_folder = posixpath.normpath(posixpath.join(posixpath.dirname(self.moved_documents[source]), cleaned))
+        new = from_old_folder if (ROOT / from_old_folder).exists() else self.new_place(from_old_folder)
+        if new is None:
+            return target
+
+        return self.rewritten_target(source, number, path, folder, new, True, changes) + hash_mark + fragment
+
+    def rewritten_target(
+        self, source: str, number: int, path: str, folder: str, new: str, relative: bool, changes: list[PathChange]
+    ) -> str:
+        written = posixpath.relpath(new, folder or ".") if relative else new
+        written += "/" if path.endswith("/") else ""
+        changes.append(PathChange(source, number, "link", path, written))
+        return written
 
     def new_place(self, path: str) -> str | None:
         if path in self.moves:

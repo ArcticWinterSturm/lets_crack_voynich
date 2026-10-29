@@ -6,7 +6,7 @@ Otázka RemoteFox: jaká pomůcka se stavem vyrobí text s naměřenými vlastno
 
 Tabulky uvnitř strojů (které písmeno nebo slabika stojí na kterém políčku, která slova jsou v seznamu) jsou vymyšlené: seřazené podle četnosti v zapisovaném textu, nejčastější na nejčastější kus rukopisu. Jde o to, aby byl vidět postup a aby měření mělo co měřit; nejsou to odhady skutečných tabulek. Ve všech pomůckách se zapisuje slovo *aqua*, aby šly srovnat. Příklady počítají skripty uvedené u každé skupiny, takže nakreslená pomůcka opravdu dává nakreslená slova.
 
-**Proti čemu se tu měří.** Čísla rukopisu na téhle stránce jsou z textu, jak je psán, tedy se slitými slovy nerozdělenými; výjimkou je [tabulka proti odlitému rukopisu](#souhrnna-tabulka-proti-odlitemu-rukopisu) u konce. Od 4. 10. 2026 má měření jednu cestu se čtyřmi podobami rukopisu a tabulkou měr pro každou z nich: [Jak měříme](../../SYSTEM.md). Všechny stroje touhle cestou prošly (druhý běh 5. 10.): typický stroj má v rozsahu rukopisu 10 až 11 měr z 36, nejlepší šifry nad skutečným textem 16 až 20, návod pro písaře 25 až 30; jiná část rukopisu (jiná ruka a oddíl) má v téže škále 21 až 28, vzorek téhož textu 36 ([výsledky strojů](../system/vysledky_stroju.md)). Obě souhrnné tabulky na konci jsou dřívější srovnání a zůstávají jako záznam.
+**Proti čemu se tu měří.** Čísla rukopisu na téhle stránce jsou z textu, jak je psán, tedy se slitými slovy nerozdělenými; výjimkou je [tabulka proti odlitému rukopisu](#souhrnna-tabulka-proti-odlitemu-rukopisu) u konce. Od 4. 10. 2026 má měření jednu cestu se čtyřmi podobami rukopisu a tabulkou měr pro každou z nich: [Jak měříme](../distributed/system.md). Všechny stroje touhle cestou prošly (druhý běh 5. 10.): typický stroj má v rozsahu rukopisu 10 až 11 měr z 36, nejlepší šifry nad skutečným textem 16 až 20, návod pro písaře 25 až 30; jiná část rukopisu (jiná ruka a oddíl) má v téže škále 21 až 28, vzorek téhož textu 36 ([výsledky strojů](../distributed/korpusy/vysledky_stroju.md)). Obě souhrnné tabulky na konci jsou dřívější srovnání a zůstávají jako záznam.
 
 ## Shrnutí
 
@@ -27,7 +27,7 @@ Tabulky uvnitř strojů (které písmeno nebo slabika stojí na kterém políčk
 
 Čísla jsou z měření rukopisu, [ruce 1 / 2 / 3](../../PISARI.md) odstavcového textu, kde není řečeno jinak; bity jsou nad týmž textem zamíchaným uvnitř větší jednotky. Podrobnosti jsou u skupin strojů níž a v `docs/pozorovani/krouzky.md`.
 
-Tabulka měří text, jak je psán, se slitými slovy nerozdělenými. Rozdělení mění řádky o velikosti slovníku, délce slova, svázanosti částí, návaznosti slov, četnostech jader a švu; arch, okraje řádku a zarážky drží (`docs/pozorovani/odlity_korpus.md`, tabulka 1). Dnešní cesta měření je v [Jak měříme](../../SYSTEM.md); z téhle tabulky je v ní zatím jen část (šev, vazba kusů, arch po blocích 300 slov).
+Tabulka měří text, jak je psán, se slitými slovy nerozdělenými. Rozdělení mění řádky o velikosti slovníku, délce slova, svázanosti částí, návaznosti slov, četnostech jader a švu; arch, okraje řádku a zarážky drží (`docs/pozorovani/odlity_korpus.md`, tabulka 1). Dnešní cesta měření je v [Jak měříme](../distributed/system.md); z téhle tabulky je v ní zatím jen část (šev, vazba kusů, arch po blocích 300 slov).
 
 | vlastnost textu | změřeno | co musí pomůcka mít |
 |---|---|---|
@@ -2609,7 +2609,7 @@ Krátký kus (`l`, `ol`, `r`…) se v rukopisu píše dohromady s dalším slove
 
 ### Souhrnná tabulka proti odlitému rukopisu
 
-Tabulka měří proti rukopisu odlitému opatrně (`data/unglued/careful.txt`), se čtyřmi pásmy zvolenými ručně. Je to dřívější srovnání z noci 4. 10. 2026 a zůstává jako záznam. Dnešní cesta měření je v [Jak měříme](../../SYSTEM.md): stroje proti tabulkám čtyř korpusů s rozsahy z půlek; výsledek je ve [výsledcích strojů](../system/vysledky_stroju.md): typický stroj má v rozsahu 10 až 11 měr z 36, jiná část rukopisu 21 až 28, vzorek téhož textu 36. Korpus „opatrně rozdělený“ má tam navíc sejmutý šum a znak navíc na začátku řádku a odstavce, proto se jeho čísla od zdejších mírně liší (různých slov na 20 000 v B 1 708 místo 1 894).
+Tabulka měří proti rukopisu odlitému opatrně (`data/unglued/careful.txt`), se čtyřmi pásmy zvolenými ručně. Je to dřívější srovnání z noci 4. 10. 2026 a zůstává jako záznam. Dnešní cesta měření je v [Jak měříme](../distributed/system.md): stroje proti tabulkám čtyř korpusů s rozsahy z půlek; výsledek je ve [výsledcích strojů](../distributed/korpusy/vysledky_stroju.md): typický stroj má v rozsahu 10 až 11 měr z 36, jiná část rukopisu 21 až 28, vzorek téhož textu 36. Korpus „opatrně rozdělený“ má tam navíc sejmutý šum a znak navíc na začátku řádku a odstavce, proto se jeho čísla od zdejších mírně liší (různých slov na 20 000 v B 1 708 místo 1 894).
 
 | nové místo | staré | stroj | textů | slov rozříznuto | v pásmu (dřív) | návaznost slov (dřív) | čtyři jádra (dřív) | různých slov na 20 000 (dřív) | z nich jednou (dřív) | fakta z 21 (dřív) | na čem padá teď (dřív) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -2697,7 +2697,7 @@ Při shodě v pásmech rozhoduje počet faktů síta s rozsahy posunutými pro o
 
 ## Souhrnná tabulka všech strojů proti rukopisu, jak je psán
 
-Tabulka měří proti rukopisu, jak je psán (slitá slova nerozdělená, volné varianty sloučené), se čtyřmi pásmy zvolenými ručně. Je to dřívější srovnání a zůstává jako záznam; dnešní cesta měření s rozsahy z půlek je v [Jak měříme](../../SYSTEM.md) a její výsledek ve [výsledcích strojů](../system/vysledky_stroju.md): typický stroj má v rozsahu 10 až 11 měr z 36, jiná část rukopisu 21 až 28, vzorek téhož textu 36.
+Tabulka měří proti rukopisu, jak je psán (slitá slova nerozdělená, volné varianty sloučené), se čtyřmi pásmy zvolenými ručně. Je to dřívější srovnání a zůstává jako záznam; dnešní cesta měření s rozsahy z půlek je v [Jak měříme](../distributed/system.md) a její výsledek ve [výsledcích strojů](../distributed/korpusy/vysledky_stroju.md): typický stroj má v rozsahu 10 až 11 měr z 36, jiná část rukopisu 21 až 28, vzorek téhož textu 36.
 
 Seřazeno podle blízkosti k rukopisu: sloupec „v pásmu“ počítá, kolik ze čtyř měr stroj splní (návaznost slov do 0,025, čtyři jádra 40 až 58 %, aspoň 2 000 různých slov na 20 000, délka do 2,0), při shodě rozhoduje počet faktů. Stroje, které na tyhle míry měřené nejsou, jsou na konci. Fakta jsou mediány z různých sad textů (rodina šifer a M 50 až 63 textů, O 9 textů, W 4 texty, G 12 textů), takže mezi skupinami jsou srovnatelná jen zhruba. Kontrola se zamíchanými písmeny stroj není a v tabulce chybí. Pomůcka: kotouč (kruhy na čepu), pásek, tabulka (list), mřížka, hranol.
 

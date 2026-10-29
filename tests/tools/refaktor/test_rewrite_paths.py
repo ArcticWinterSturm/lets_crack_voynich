@@ -53,3 +53,20 @@ def test_toml_strings_are_rewritten(rewriter: rewrite_paths.PathRewriter) -> Non
 
     assert rewritten == 'readers = ["scripts/archive/old.py", "scripts/old_two.py"]'
     assert len(changes) == 1
+
+
+def test_links_of_a_moved_document_are_rewritten_from_its_old_folder(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(rewrite_paths, "ROOT", tmp_path)
+    moves = {"docs/system/a.md": "docs/distributed/a.md", "SYSTEM.md": "docs/distributed/system.md"}
+    for new in [*moves.values(), "images/x.png", "docs/distributed/b.md"]:
+        (tmp_path / new).parent.mkdir(parents=True, exist_ok=True)
+        (tmp_path / new).write_text("")
+    rewriter = rewrite_paths.PathRewriter(moves, rewrite_paths.find_moved_documents(moves))
+
+    text = "[up](../../SYSTEM.md#x) [picture](../../images/x.png) [sibling](b.md) [root](images/x.png)"
+    rewritten, changes = rewriter.rewrite("docs/distributed/a.md", text)
+
+    assert rewritten == "[up](system.md#x) [picture](../../images/x.png) [sibling](b.md) [root](images/x.png)"
+    assert len(changes) == 1

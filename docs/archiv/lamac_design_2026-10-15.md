@@ -1,8 +1,8 @@
 # Lamač: design a dohody (archiv)
 
-> Doslovné znění stránky `remotefox/lamac_design.md` do 15. 10. 2026. Současný stav je na [nové stránce](../../remotefox/lamac_design.md).
+> Doslovné znění stránky `remotefox/lamac_design.md` do 15. 10. 2026. Současný stav je na [nové stránce](../distributed/system.md).
 
-Co o lamači (sudoku po stavech, [popis dnešní verze](../../remotefox/remotefox_bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 22:05 (I117 zapsáno; fronty běží; lamač teorie napsaný, smoke test). V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
+Co o lamači (sudoku po stavech, [popis dnešní verze](../distributed/bruteforcer.md)) platí, co RemoteFox zadal a co je otevřené. Stav k 13. 10. 2026, 22:05 (I117 zapsáno; fronty běží; lamač teorie napsaný, smoke test). V každé kapitole nejdřív **dohodnuto**, pak **otevřené**. Nic z nového ještě neběží ani není napsané; jak se s kolem točí (zobáček, prstence, předchozí slovo) je další krok, ne tenhle design.
 
 ## 1. Co lamač je
 
@@ -122,7 +122,7 @@ Do čtení obcházení nevstupuje (číslo místa je ve všech čtvrtinách stej
 - **Kontrola na míru každé variantě:** jazyk zašifrovaný přesně tou šifrou, kterou lamač hledá (stavy, 0 až 3 písmena, přes kolo, po částech slov). Jinak negativ neříká, jestli „není“, nebo „lamač to nevidí“. Práh: do 0,25 bitu od čistého textu.
 - Jazyky: stará francouzština, latina, střední horní němčina (tři největší zisky z noci), stará čeština, střední francouzština; všechny přes osekanou abecedu („medieval“: `u`=`v`, `i`=`j`, bez diakritiky).
 - **Klíče na konci ano:** nejlepší klíč každého stavu ve výpisu, pár rozluštěných řádků, u kolových variant pro každý znak, kde se chytil. Noc klíče nevypisovala, to byla chyba.
-- Zápis: I113 za noc (alternativa `e e`), I114 primitivní pravidla, I115 za hlavní běh; výsledky krátce na [stránce lamače](../../remotefox/remotefox_bruteforcer.md) v oddílu Výstupy, čísla z výpisů.
+- Zápis: I113 za noc (alternativa `e e`), I114 primitivní pravidla, I115 za hlavní běh; výsledky krátce na [stránce lamače](../distributed/bruteforcer.md) v oddílu Výstupy, čísla z výpisů.
 
 **Otevřené**
 
@@ -149,7 +149,7 @@ Do čtení obcházení nevstupuje (číslo místa je ve všech čtvrtinách stej
 | jádro → písmeno / slabika (`lamac_jadro.py`) | celé ruce 2 a 3 | klíč jádro → 0–1 písmeno nebo 0–3 písmena, rámy stranou, nula zpřeházená jádra | smoke: slabika kontrola prošla (30 %), písmeno ne (1 %, 400 řádků); zařazeno |
 | třídy písmen (samohláska / souhláska), jen šev / jen třída, místo v řádku přímo, část slova jako jednotka, jádro jako číslo | | | nenapsané; po dnešním výsledku má smysl jen to, co nestaví na klíči podle stavu slova |
 
-Výsledky s čísly jsou na [stránce lamače](../../remotefox/remotefox_bruteforcer.md).
+Výsledky s čísly jsou na [stránce lamače](../distributed/bruteforcer.md).
 
 ## 9. Běh
 

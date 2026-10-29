@@ -234,7 +234,7 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - nula (zamíchané glyfy ve slovech), 8 seedů × 400: 12 až 17 (medián 13,5) a 10 až 17 (medián 14)
 - kontrola zasazeným strojem, 8 seedů × 400: prošla 4 z 8 a 5 z 8 (≥ 30/36), medián 28,5 a 32, parametrů shodných medián 8/13 a 10/16
 - blokátory kola 2 (z 24 seedů): čtyři nejčastější jádra 24, předpona × koncovka 24, návrat ob jedno 22, poslední znak jako prediktor 20, shluky 20, mimo vzorec 20, hlava slovníku 19, hapaxy 17
-- → I136 ✔ ne; rodina `docs/rodiny/stroj_slotovy.md`
+- → I136 ✔ ne; rodina `docs/distributed/rodiny/stroj_slotovy.md`
 
 ### 19. 10. 21:10 · Části slov z položek kola (`wheel_part_gate.py`, `wheel_part_gate_run.txt`; Claude)
 - rukopis A 11 630 tokenů, B 25 884; tři části neprázdné 0,218 / 0,281; jader 628 / 840 typů, začátků 6, koncovek 15

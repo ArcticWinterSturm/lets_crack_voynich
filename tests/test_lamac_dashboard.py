@@ -515,7 +515,7 @@ def test_every_job_name_of_the_job_files_has_a_family():
     names = job_file_names()
     assert names
     unregistered = sorted({(file, name) for file, name in names if lamac_dashboard.family_of_name(name).startswith(lamac_dashboard.UNREGISTERED)})
-    assert not unregistered, f"add a pattern to docs/rodiny/rodiny.toml: {unregistered[:20]}"
+    assert not unregistered, f"add a pattern to docs/distributed/rodiny/rodiny.toml: {unregistered[:20]}"
 
 
 def test_every_job_name_of_the_latest_results_has_a_family():
@@ -529,7 +529,7 @@ def test_every_job_name_of_the_latest_results_has_a_family():
     names = {json.loads(raw)["name"] for raw in records if raw.strip()}
     assert names
     unregistered = sorted(name for name in names if lamac_dashboard.family_of_name(name).startswith(lamac_dashboard.UNREGISTERED))
-    assert not unregistered, f"add a pattern to docs/rodiny/rodiny.toml: {unregistered[:20]}"
+    assert not unregistered, f"add a pattern to docs/distributed/rodiny/rodiny.toml: {unregistered[:20]}"
 
 
 def test_writeup_links_follow_the_registry():

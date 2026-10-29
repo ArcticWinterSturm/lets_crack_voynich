@@ -8,7 +8,7 @@
 
 ## Co se měřilo a na čem
 
-Čtyři podoby téhož textu z `scripts/corpus.py` ([korpusy](../system/korpusy.md)), vždy vedle sebe:
+Čtyři podoby téhož textu z `scripts/corpus.py` ([korpusy](../distributed/korpusy/korpusy.md)), vždy vedle sebe:
 
 | podoba | vrstvy | slov odstavců B | různých | rozříznutých psaných slov |
 |---|---|---|---|---|

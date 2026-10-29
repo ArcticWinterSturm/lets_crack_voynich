@@ -2,7 +2,7 @@
 
 Jedna tabulka všech slov rukopisu s polohou a s vrstvami úprav. Přepis se nemění; každá úprava je vrstva, která jde zapnout a vypnout, a skript si řekne o text s těmi vrstvami, které chce. Postaveno 4. 10. 2026 (`scripts/corpus.py`, tabulka `data/corpus/tokens.tsv`, 39 026 slov).
 
-Korpus je první box [systému měření](../../SYSTEM.md). Čtyři korpusy, které se z vrstev skládají (jak je psán, očištěný, opatrně rozdělený, volně rozdělený), popisuje [stránka o korpusech](../system/korpusy.md).
+Korpus je první box [systému měření](../distributed/system.md). Čtyři korpusy, které se z vrstev skládají (jak je psán, očištěný, opatrně rozdělený, volně rozdělený), popisuje [stránka o korpusech](../distributed/korpusy/korpusy.md).
 
 ## Krátce
 
@@ -20,8 +20,8 @@ Korpus je první box [systému měření](../../SYSTEM.md). Čtyři korpusy, kte
 | `letters` | sejme znak před prvním slovem řádku nebo odstavce, když zbytek stojí uvnitř řádků aspoň pětkrát a desetkrát častěji než celé slovo | 1 125 slov | totéž pravidlo na druhém slově řádku: 2,1 % |
 | `careful` | rozdělí slité slovo, jen kusy, které rukopis píše i zvlášť | 6 929 slov | `docs/pozorovani/odlity_korpus.md`: 85 až 90 % hranic správně |
 | `loose` | rozdělí každé slovo, které jde rozdělit na dvě slova vzorce | 9 297 slov | tamtéž: 82 až 95 %, řeže i vedle |
-| `standing` | od 5. 10.: rozdělí slovo mimo vzorec, jen když je celé řetízkem slov, která rukopis píše samostatně aspoň desetkrát; nezastaví se u dvou kusů. Podoba „na samostatná slova“ v systému měření | 4 522 slov | [korpusy](../system/korpusy.md#rozdeleny-na-samostatna-slova): slepené dvojice slov vzorce vrátí správně v 74,0 %, jinak rozdělí 9,3 %, celé nechá 12,0 % |
-| `pieces` | od 5. 10.: rozdělí každé slovo mimo vzorec na slova vzorce až do konce. Jen studie, do měření nepatří: po ní vyjde slovník rukopisu stejně jako slovník jeho zamíchaných znaků | 10 668 slov | [korpusy](../system/korpusy.md#rozdeleny-do-konce-jen-studie): slepené dvojice vrátí správně v 93,7 %; kontrolou textem beze slov neprošla (`docs/FAKTA.md` A45) |
+| `standing` | od 5. 10.: rozdělí slovo mimo vzorec, jen když je celé řetízkem slov, která rukopis píše samostatně aspoň desetkrát; nezastaví se u dvou kusů. Podoba „na samostatná slova“ v systému měření | 4 522 slov | [korpusy](../distributed/korpusy/korpusy.md#rozdeleny-na-samostatna-slova): slepené dvojice slov vzorce vrátí správně v 74,0 %, jinak rozdělí 9,3 %, celé nechá 12,0 % |
+| `pieces` | od 5. 10.: rozdělí každé slovo mimo vzorec na slova vzorce až do konce. Jen studie, do měření nepatří: po ní vyjde slovník rukopisu stejně jako slovník jeho zamíchaných znaků | 10 668 slov | [korpusy](../distributed/korpusy/korpusy.md#rozdeleny-do-konce-jen-studie): slepené dvojice vrátí správně v 93,7 %; kontrolou textem beze slov neprošla (`docs/FAKTA.md` A45) |
 | `merged` | sloučí volné varianty (`t`→`k`, `f`→`p`, `sh`→`ch`, `ii`→`i`) | při čtení | oddíl 2 v `EXPERIMENTY.md` |
 
 Znaky řádku se berou podle toho, kolikrát častěji začínají první slovo řádku než slovo uvnitř: `s` 4,9krát, `y` 4,8krát, `t` 3,6krát, `p` 2,7krát, `d` 2,2krát. U odstavce `p` 93krát, `f` 18krát, `t` 13krát, `k` 3krát. Příklady: `yshey` → `shey`, `dchar` → `char`, `schey` → `chey`; `pcheol` → `cheol`, `tchor` → `chor`.
@@ -63,7 +63,7 @@ Celý rukopis, jak je přepsán (bez slučování): 8 291 různých slov a 70 % 
 | `pieces`, `standing` | slovo po řezu do konce a po řezu na samostatná slova, kusy oddělené mezerou |
 | `pieces_stem`, `standing_stem` | totéž na slově bez znaku navíc |
 
-Starých 26 sloupců je po přidání nových bajt po bajtu stejných. Popis nových sloupců a vzorků souvislého a přerušeného textu: [korpusy, řádky přerušené kresbou](../system/korpusy.md#radky-prerusene-kresbou).
+Starých 26 sloupců je po přidání nových bajt po bajtu stejných. Popis nových sloupců a vzorků souvislého a přerušeného textu: [korpusy, řádky přerušené kresbou](../distributed/korpusy/korpusy.md#radky-prerusene-kresbou).
 
 ## Jak číst
 

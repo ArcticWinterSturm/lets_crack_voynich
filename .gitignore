@@ -17,7 +17,7 @@ data/kostra_p2v2/*queued*.txt
 data/lamac_dashboard.html.*
 data/lamac_jobs_*.txt
 data/kostra_purge_20261018/
-# Data (phase D1, docs/system/refaktor/data_manifest.toml, git = "ne"): pool state and caches; a folder of
+# Data (phase D1, docs/distributed/refaktor/data_manifest.toml, git = "ne"): pool state and caches; a folder of
 # data/results/ names its large or untracked files in its own .gitignore. No trailing slash: worktrees link these.
 data/checkpoints
 data/pool

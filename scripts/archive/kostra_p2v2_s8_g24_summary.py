@@ -1,6 +1,6 @@
 """
 Summary of floor 2 of the skeleton on the small grid, group 2-4 (family kostra_p2v2_s8_g24 of
-docs/rodiny/rodiny.toml), read from its finished checkpoints, one file at a time.
+docs/distributed/rodiny/rodiny.toml), read from its finished checkpoints, one file at a time.
 
 Question  did any configuration of the group 2-4 small grid stand out, and was any of them measured at all?
 Measure   per configuration of the manuscript: bits per letter of the unwound text and the word coverage; a
@@ -28,7 +28,7 @@ from pathlib import Path
 from collections import Counter
 
 CHECKPOINTS = Path("checkpoints")
-REGISTRY = Path("../docs/rodiny/rodiny.toml")
+REGISTRY = Path("../docs/distributed/rodiny/rodiny.toml")
 FAMILY_ID = "kostra_p2v2_s8_g24"
 MIN_COVERAGE = 0.5
 PIECE = re.compile(r"_\d+of\d+$")

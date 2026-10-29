@@ -57,7 +57,7 @@ Rychlost a zbývající čas jsou z práce tohoto běhu (od spuštění procesu,
 
 `tests/box/test_report_only_door.py` projde `scripts/*.py` (bez `scripts/box/`) a shodí test, když skript má vlastní `class Progress` nebo sám volá `put_status(` (`lamac.put_status`, `api.put_status`, vlastní pomocník). Dnešní výjimky stojí v `tests/box/report_allowlist.txt` s důvodem a datem a seznam smí jen ubývat: nový skript na seznam nejde, výjimka, jejíž skript už průběh hlásí přes krabičku, test shodí taky a smaže se.
 
-Výjimky 26. 10.: `geo_readback.py` (zamčený, merge vlny 1 kontroluje sha skriptu; `label_readback.py` jede přes jeho `Progress`), převést po sloučení vlny 1 a popisků; skripty živých rodin (`reads` v `docs/rodiny/rodiny.toml` nebo běží v poolu): `kostra_fingerprints.py` (sdílený stav všech pater kostry), `kostra_sieve.py`, `lamac_hruba.py`, `lamac_verdict.py`, `sieve_pool.py`, `sieve_survivor_read.py`, `solver_kolo.py`; `lamac.py` je transport, přes který krabička píše (a `Job.status` žíhacích lamačů).
+Výjimky 26. 10.: `geo_readback.py` (zamčený, merge vlny 1 kontroluje sha skriptu; `label_readback.py` jede přes jeho `Progress`), převést po sloučení vlny 1 a popisků; skripty živých rodin (`reads` v `docs/distributed/rodiny/rodiny.toml` nebo běží v poolu): `kostra_fingerprints.py` (sdílený stav všech pater kostry), `kostra_sieve.py`, `lamac_hruba.py`, `lamac_verdict.py`, `sieve_pool.py`, `sieve_survivor_read.py`, `solver_kolo.py`; `lamac.py` je transport, přes který krabička píše (a `Job.status` žíhacích lamačů).
 
 Převedeno 26. 10.: `box_bundle_probe.py`, `cipher_units_slots.py`, `sieve_grammar.py` (pilot značky), `lamac_f66r.py`, `lamac_solver.py`, `lamac_sito.py`, `sito_stateful.py`.
 

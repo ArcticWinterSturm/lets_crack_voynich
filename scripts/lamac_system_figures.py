@@ -1,9 +1,9 @@
 """
-Pictures for the two pages about the breaker, remotefox/remotefox_bruteforcer.md (what it measures) and
-remotefox/lamac_design.md (how it runs), for a reader who has never seen the system:
+Pictures for the two pages about the breaker, docs/distributed/bruteforcer.md (what it measures) and
+docs/distributed/system.md (how the pool runs), for a reader who has never seen the system:
 
-  architektura.svg     the breaker as icons: the machines of the pool at the bottom (generic, no host names), rfox_api
-                       with its three stores (the queue, kv, the metrics) in the middle, Claude, the control plane and
+  architektura.svg     the breaker as icons: the machines of the pool at the bottom (generic, no host names), the queue
+                       and its three stores (the queue, kv, the metrics) in the middle, Claude, the control plane and
                        the results on the controller above, the overview page and the storage of the bootstrap at the side (d2; icons from
                        https://icons.terrastruct.com, kept in images/lamac/icons/ and embedded into the SVG)
   zivot_ulohy.svg      the life of one job: message -> taken -> running (checkpoint, status) -> finished -> collected
@@ -447,10 +447,10 @@ pi: "controller" {
   pages: "zápisy, stránky" {class: big; icon: @icons/notepad.svg}
 }
 
-api: "rfox_api" {
+api: "fronta a úložiště" {
   class: area
   icon: @icons/cloud.svg
-  queue: "fronta voynich_lamac\\ntémata · v letu\\nvýsledky · pády" {class: big; icon: @icons/queue.svg}
+  queue: "fronta úloh\\ntémata · v letu\\nvýsledky · pády" {class: big; icon: @icons/queue.svg}
   kv: "kv\\nbalík kódu · stroje · pauza\\nrozkazy · checkpointy" {class: big; icon: @icons/database.svg}
   metrics: "metriky\\njádro-čas · fronta v čase" {class: big; icon: @icons/chart.svg}
 }
@@ -459,7 +459,7 @@ dash: "přehled\\nlamac_dashboard.py\\n(na controlleru)" {class: big; icon: @ico
 
 storage: "storage\\nbootstrap · datový balík" {class: icon; icon: @icons/box.svg}
 
-pool: "Stroje poolu: na každém jedna služba voynich-lamac-queue" {
+pool: "Stroje poolu: na každém jeden runner" {
   class: area
   grid-columns: 7
   grid-gap: 28

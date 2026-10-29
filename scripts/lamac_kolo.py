@@ -1,5 +1,5 @@
 """
-The two-stage breaker through the wheel of f57v (remotefox/lamac_design.md, chapter 6): the dependence on the state
+The two-stage breaker through the wheel of f57v (docs/archiv/lamac_design_2026-10-15.md, chapter 6): the dependence on the state
 is carried by the wheel, the only free table is one key sign -> letters.
 
 Stage 1  the wheel, sign -> sign, by PLACES of the row of seventeen (ring 2), the only reading that gives a

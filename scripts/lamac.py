@@ -1,5 +1,5 @@
 """
-The breaker of 13 Oct 2026 (remotefox/lamac_design.md): a free key sign -> 0 to 3 letters for every state of the
+The breaker of 13 Oct 2026 (docs/archiv/lamac_design_2026-10-15.md): a free key sign -> 0 to 3 letters for every state of the
 device, one language score, against random states, with a control and a checkpoint.
 
 Question  Is the text a language written by a substitution whose key depends on the state of the device?

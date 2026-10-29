@@ -4,7 +4,7 @@
 
 Manifest pokrývá skupiny `enhg`, `mhg`, `oldczech`, `me`, `frm`, `ofr`, `mdu`, `mnd` a `polish`; všechny soubory těchto skupin na disku v manifestu jsou.
 
-| skupina | souborů | slov (`\w+`, jako v `data/JAZYKY.md`) | slov (`wc -w`) | do skenů |
+| skupina | souborů | slov (`\w+`, jako v `docs/distributed/korpusy/jazyky_skupiny.md`) | slov (`wc -w`) | do skenů |
 |---|---|---|---|---|
 | enhg | 98 | 1668540 | 1579489 | 73 |
 | frm | 5 | 436409 | 412098 | 5 |
@@ -19,7 +19,7 @@ Manifest pokrývá skupiny `enhg`, `mhg`, `oldczech`, `me`, `frm`, `ofr`, `mdu`,
 
 Počty slov v tabulkách níže jsou `wc -w` (bílé znaky) a s diskem sedí; sloupec `\w+` je ten, který čtou skripty. Skupina `ofr` (stará francouzština) je v oddílu 5 a přibyla 12. 10. 2026; v tabulce Totals na konci chyběl její řádek, doplněn. Oddíl 8 (maďarština) říká „not delivered“, ale na disku je sedm souborů `hungarian_*.txt`; jsou popsané v `MANIFEST_mediterranean.md`, ne tady.
 
-Čtenáři: skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`) berou každý text s aspoň 12 000 slovy (sloupec „do skenů“), vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`) berou 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech; přehled je v `data/JAZYKY.md`.
+Čtenáři: skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`) berou každý text s aspoň 12 000 slovy (sloupec „do skenů“), vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`) berou 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech; přehled je v `docs/distributed/korpusy/jazyky_skupiny.md`.
 
 Generated for the Voynich statistics project. Word counts = whitespace-separated tokens of the delivered file (punctuation tokens attached to words; ReF/ReM texts contain original punctuation only). All files UTF-8, medieval spelling as in the edition (see per-row notes).
 

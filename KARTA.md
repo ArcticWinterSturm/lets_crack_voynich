@@ -22,7 +22,7 @@ Kam míříme (26. 10.): [docs/smer.md](docs/smer.md), jedna stránka, ze které
 | [`docs/HYPOTEZY.md`](docs/HYPOTEZY.md) | hypotézy se stavem | krátké |
 | [`TODO.md`](TODO.md) | co je otevřené | krátké |
 | [`ZMENY.md`](ZMENY.md) | log: co je nového, jen čerstvé dny | 38 kB |
-| [`SYSTEM.md`](SYSTEM.md) | jak měříme a luštíme: čtení podle kanonu, gramatika strojů, rodiny v poolu, kontrola, soudci | 22 kB |
+| [`docs/distributed/system.md`](docs/distributed/system.md) | jak měříme a luštíme: čtení podle kanonu, gramatika strojů, rodiny v poolu, kontrola, soudci; jak běží pool | 38 kB |
 | [`RUKOPIS.md`](RUKOPIS.md), [`PISARI.md`](PISARI.md), [`DIVNE.md`](DIVNE.md) | rukopis a přepis, pět rukou, zvláštnosti | 9 až 25 kB |
 
 Nečíst celé, hledat podle kódu nebo nadpisu: `docs/FAKTA.md` (tabulky měření), `docs/EXPERIMENTY.md`, `remotefox/remotefox_analyza_kola_pokusy.md`, `remotefox/remotefox_analyza_spojeni_dokumentu.md` (zápisy pokusů), `docs/hypotezy_agenti/mechanismus.md` (74 strojů), `docs/archiv/` (i starý log, `log_01.md` až `log_07.md`).
@@ -73,7 +73,7 @@ Nečíst celé, hledat podle kódu nebo nadpisu: `docs/FAKTA.md` (tabulky měře
 - Krok +1 po řadě sedmnácti mezi začátky sousedních slov: v žádné ruce ani podobě (I146).
 - Krok k po slově pod měkkým solverem nad kolem (HMM, poloha pod každým slovem): stopa v ruce 2 se s hlavou ze švu nezopakovala (I147).
 - Otočení z posledního znaku předchozího slova na řadě (prevword, s3b): žádný program nečte, ani podle ranku, ani podle zisku (I148).
-- Jádro jako jedno písmeno pevným klíčem, rám jako stav (`cap1`, nula drží rámy, šev a místo v řádku): v 9 jazycích zisk −0,019 až +0,011 v rozpětí nul, kontrola prošla (I149, [rám je stav](docs/rodiny/ram_stav.md)).
+- Jádro jako jedno písmeno pevným klíčem, rám jako stav (`cap1`, nula drží rámy, šev a místo v řádku): v 9 jazycích zisk −0,019 až +0,011 v rozpětí nul, kontrola prošla (I149, [rám je stav](docs/distributed/rodiny/ram_stav.md)).
 - Písmeno na slovo z tabulky v pořadí řeči do 45 % nulových slov (F25, F27, F29, F30, I36); přeskládání písmen a pevné trasy slov přes mřížku (F26). Měří návaznost slov, kterou šifra smazala.
 - Řídká zpráva ve volných tvarech (B9), slabika jako slovo (C10, C11), gramatika jazyka (P46), číslice, popisky jako názvy.
 - Ze 74 strojů nevyrobí rukopis celý žádný ([`mechanismus.md`](docs/hypotezy_agenti/mechanismus.md)).
@@ -97,7 +97,7 @@ Stažené závěry, ke kterým se nevrací: `docs/FAKTA.md`, oddíl N.
 ## Otevřené
 
 - Kudy do slova vstupuje otevřený text.
-- Indikátor řádku + krok skórem s3c: běží ([hrubá síla](docs/rodiny/hruba_sila.md)); otočení z předchozího slova s3b nic nečte (I148). Každé čtení nese vazbu slovo → slovo (I162), zatím vše `degenerate` (I163).
+- Indikátor řádku + krok skórem s3c: běží ([hrubá síla](docs/distributed/rodiny/hruba_sila.md)); otočení z předchozího slova s3b nic nečte (I148). Každé čtení nese vazbu slovo → slovo (I162), zatím vše `degenerate` (I163).
 - Síto strojů v poolu (I168): měření 2 dojelo, žádný z 1 163 přeživších nečte svou ruku (I184), ale jeho čtení zpět bylo bez jazyka (I186); měření 3 se čtenářem s jazykem a osami klíče, abecedy a výstupu od vstupní jednotky kontrolou prošlo a běží (I185, I187).
 - Krok po řadě k = 13 skrytou polohou: nuly švu a místa v řádku ho neoddělí (I146).
 - Tabulka švu v abecedě kola (I145): silné švy drží a zostří se, skupiny značek I90 12 ze 14; rozdíl mezi `-r` a `-s` stojí na přepisu. Napasovat ji na kolo.

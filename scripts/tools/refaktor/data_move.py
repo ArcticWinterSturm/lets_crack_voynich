@@ -4,8 +4,8 @@ deleted. Inputs, job lists with readers, caches and the pool's folders stay wher
 
 The move is done twice, because an agent's worktree has the untracked files of the main checkout only as links:
 
-plan:    from docs/system/refaktor/data_manifest.toml and the main checkout's data/, writes
-         docs/system/refaktor/data_moves.tsv: old path <tab> new path for every moved file and every moved folder
+plan:    from docs/distributed/refaktor/data_manifest.toml and the main checkout's data/, writes
+         docs/distributed/refaktor/data_moves.tsv: old path <tab> new path for every moved file and every moved folder
          as a whole (the map for rewrite_paths.py).
 branch:  in the worktree: tracked files `git mv`; an untracked file that goes into git is copied from the main
          checkout and added; any other untracked file gets a link at its new place to the main checkout's file; the
@@ -53,8 +53,8 @@ from tools.refaktor.data_manifest import INFRA
 log = logging.getLogger("data_move")
 
 ROOT = Path(__file__).resolve().parents[3]
-MANIFEST = ROOT / "docs/system/refaktor/data_manifest.toml"
-MOVES = ROOT / "docs/system/refaktor/data_moves.tsv"
+MANIFEST = ROOT / "docs/distributed/refaktor/data_manifest.toml"
+MOVES = ROOT / "docs/distributed/refaktor/data_moves.tsv"
 NOT_MOVED = {"__pycache__"}
 GIT_MV_CHUNK = 200
 

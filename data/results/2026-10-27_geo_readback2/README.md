@@ -6,7 +6,7 @@ id = "geo_readback2"
 datum = 2026-10-27
 title = "geo readback · f66r · wave 2"
 description = "wave 2 of the geometric search on f66r (imports geo_readback, does not change it): 2a = which rings turn against the row (the 8 disc layouts x independent / stacked x the turned disc as 7 geometries), output ring 3 / 1 / alternating, 17 origins of the alphabet; 2b = place 16 of the row as e / bench (ch) / arrow, written when the letter falls on it, the line crosses ring 4's c or the beak lands on it, and the i count of the a family from the state; f66r against three nulls x 20, Timm (two seeds) as the floor + 50 bits; power per class from plants in the manuscript's shape; sieve sigma_e / sigma_i / edge as a listing"
-zdroj = "docs/rodiny/rodiny.toml"
+zdroj = "docs/distributed/rodiny/rodiny.toml"
 listy = ["2026-10-27_geo_readback2_floor", "2026-10-27_geo_readback2b2", "2026-10-27_geo_readback2b2_floor", "2026-10-27_geo_readback2b2_floor2", "2026-10-28_geo_readback2c_controls", "2026-10-28_geo_readback2c_floor", "2026-10-28_geo_readback2d", "2026-10-28_geo_readback2d_floor"]
 soubory = ["geo_readback2_run.txt"]
 verdikt = "ne"

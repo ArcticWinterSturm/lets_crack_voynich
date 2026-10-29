@@ -1,8 +1,8 @@
 # Lamač: co máme a co vyšlo (archiv)
 
-> Doslovné znění stránky `remotefox/remotefox_bruteforcer.md` do 15. 10. 2026. Současný stav je na [nové stránce](../../remotefox/remotefox_bruteforcer.md).
+> Doslovné znění stránky `remotefox/remotefox_bruteforcer.md` do 15. 10. 2026. Současný stav je na [nové stránce](../distributed/bruteforcer.md).
 
-Stav k 13. 10. 2026 večer. Lamač je sada programů, které zkoušejí rodinu po rodině, jestli je text knihy jazyk zapsaný nějakým postupem; každý postup se měří proti nule (co dá stejná volnost bez struktury) a prověřuje kontrolou (jazyk zašifrovaný tím postupem, který lamač musí najít naslepo). Dohody a plán jsou na stránce [Lamač: design a dohody](../../remotefox/lamac_design.md), pojmy ve slovníčku na stránce [Šifra: co o ní odhadujeme](../../remotefox/remotefox_sifra_zjisteni.md).
+Stav k 13. 10. 2026 večer. Lamač je sada programů, které zkoušejí rodinu po rodině, jestli je text knihy jazyk zapsaný nějakým postupem; každý postup se měří proti nule (co dá stejná volnost bez struktury) a prověřuje kontrolou (jazyk zašifrovaný tím postupem, který lamač musí najít naslepo). Dohody a plán jsou na stránce [Lamač: design a dohody](../distributed/system.md), pojmy ve slovníčku na stránce [Šifra: co o ní odhadujeme](../../remotefox/remotefox_sifra_zjisteni.md).
 
 ## Jak to číst
 

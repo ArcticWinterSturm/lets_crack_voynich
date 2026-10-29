@@ -1,6 +1,6 @@
 # Čtyři vyloučení šifer po rozdělení slitých slov
 
-*Pozorování, 5. 10. 2026. V tabulce „Co je jako šifra vyloučené“ v `SIFRA.md` zůstala u čtyř tříd poznámka „nepřeměřeno“: všechna vyloučení vznikla na textu, jak je psán, a slitá slova jsou zvyk v psaní mezer ([odlitý korpus](odlity_korpus.md), [korpusy](../system/korpusy.md)). Tady jsou ta čtyři přeměřená na rozděleném textu, opatrným i volným řezem. Skript `scripts/archive/analysis/recheck_exclusions.py`, výpisy v `data/results/2026-10-04_recheck/`.*
+*Pozorování, 5. 10. 2026. V tabulce „Co je jako šifra vyloučené“ v `SIFRA.md` zůstala u čtyř tříd poznámka „nepřeměřeno“: všechna vyloučení vznikla na textu, jak je psán, a slitá slova jsou zvyk v psaní mezer ([odlitý korpus](odlity_korpus.md), [korpusy](../distributed/korpusy/korpusy.md)). Tady jsou ta čtyři přeměřená na rozděleném textu, opatrným i volným řezem. Skript `scripts/archive/analysis/recheck_exclusions.py`, výpisy v `data/results/2026-10-04_recheck/`.*
 
 ## Krátce
 

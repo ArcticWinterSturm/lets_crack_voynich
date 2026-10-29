@@ -1,5 +1,5 @@
 """
-Write data/JAZYKY.md: every language group of data/period with its size, script and source manifest.
+Write docs/distributed/korpusy/jazyky_skupiny.md: every language group of data/period with its size, script and source manifest.
 
 Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/corpus_table.py
 """
@@ -13,7 +13,7 @@ from collections import Counter
 from collections import defaultdict
 
 SCAN_MINIMUM = 12_000
-OUTPUT = Path("JAZYKY.md")
+OUTPUT = Path("../docs/distributed/korpusy/jazyky_skupiny.md")
 NAMES = {
     "albanian": ("albánština", "Buzuku 1555, Bogdani 1685 — nejstarší dostupné, mimo období; licence TITUS: jen soukromá analýza"),
     "aljamiado": ("aljamiado (španělština psaná arabským písmem, zde přepis latinkou)", ""),

@@ -107,7 +107,7 @@ Záchytný bod zvenku: [rostlina nakreslená dvakrát](docs/reserse/pharma_herba
 
 ## Příloha: přehled hypotéz se stavem
 
-Přehled je v oddílech výše: ✖ v Co to není, ▽ v Co padlo jen slabě, ○ a ▲ v Co zůstává ve hře. Počty „N měr z 36“ se čtou s výhradou A46: text z řetězu znaků rukopisu má sám 17 až 23, škála měří z velké části tvar slova ([které míry platí](docs/system/miry.md#ktere-miry-plati-ve-ktere-podobe)). Plná tabulka: [archiv](docs/archiv/HYPOTEZY_2026-10-13.md#priloha-prehled-hypotez-se-stavem).
+Přehled je v oddílech výše: ✖ v Co to není, ▽ v Co padlo jen slabě, ○ a ▲ v Co zůstává ve hře. Počty „N měr z 36“ se čtou s výhradou A46: text z řetězu znaků rukopisu má sám 17 až 23, škála měří z velké části tvar slova ([které míry platí](docs/distributed/korpusy/miry.md#ktere-miry-plati-ve-ktere-podobe)). Plná tabulka: [archiv](docs/archiv/HYPOTEZY_2026-10-13.md#priloha-prehled-hypotez-se-stavem).
 
 ## Pravidla práce s hypotézami
 

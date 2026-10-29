@@ -4,7 +4,7 @@
 
 Manifest pokrývá skupiny `arabic`, `persian`, `hebrew`, `judeoarabic` a z `greek` jeden soubor (Anna Komnéna); druhý soubor skupiny `greek`, `greek_dioscorides_materia_medica.txt`, je popsaný v `MANIFEST_mediterranean.md`, tabulka výše ho nepočítá.
 
-| skupina | souborů | slov (`\w+`, jako v `data/JAZYKY.md`) | slov (`wc -w`) | do skenů |
+| skupina | souborů | slov (`\w+`, jako v `docs/distributed/korpusy/jazyky_skupiny.md`) | slov (`wc -w`) | do skenů |
 |---|---|---|---|---|
 | arabic | 20 | 3366095 | 3503567 | 20 |
 | greek | 1 | 145836 | 146887 | 1 |
@@ -15,7 +15,7 @@ Manifest pokrývá skupiny `arabic`, `persian`, `hebrew`, `judeoarabic` a z `gre
 
 Počty slov v manifestu jsou `wc -w` (bílé znaky) a s diskem sedí u všech 48 souborů; sloupec `\w+` je ten, který čtou skripty. Žádný počet jsem neměnila.
 
-Čtenáři: skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`) berou každý text s aspoň 12 000 slovy (sloupec „do skenů“), vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`) berou 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech; přehled je v `data/JAZYKY.md`.
+Čtenáři: skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`) berou každý text s aspoň 12 000 slovy (sloupec „do skenů“), vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`) berou 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech; přehled je v `docs/distributed/korpusy/jazyky_skupiny.md`.
 
 Oriental/Greek period corpora (agent: orient). Cleaned: headers, page/milestone markers, HTML, footnotes, diacritics/nikud/tatweel, Latin script, digits stripped; punctuation and paragraph breaks kept. Words = whitespace tokens.
 

@@ -67,7 +67,7 @@ Skoro nic. Celé B má v rozsahu ze souvislého B 35 až 36 měr z 36, souvislé
 | na samostatná slova | `ykeedaiin shekain shedy qokear ochey reeey qokeey olaiiin chedy l keeody oraiin oty` |
 | do konce (jen studie) | `ykee daiin she kain shedy qokear ochey r eeey qokeey ol aiiin chedy l keeody or aiin oty` |
 
-Jak se dělí, kolik slov a jaké mají kontroly, je v [korpusech](../system/korpusy.md).
+Jak se dělí, kolik slov a jaké mají kontroly, je v [korpusech](../distributed/korpusy/korpusy.md).
 
 ### Kontrola: pozná míra rukopis od textu beze slov?
 
@@ -170,7 +170,7 @@ Měr v rozsahu B z 36 (v závorce v rozsahu ze souvislého B), mediány přes te
 | kotouče a tabulky (26 strojů), medián | 10 | 9 | 9 | 12,5 | 10,5 |
 | listy S (9 strojů), medián | 15 | 15 | 13 | 13 | 16 |
 
-Na čem padají v nové podobě: skoro všechny na švu (vazba přes mezeru, šev uvnitř řádku), na `qok` po `-y` a `ok` po `-n`, na oblibě koncovek, na podílu slov jednou a na slově ob jedno. Návod pro písaře šev a oblibu má; padá na slovech jednou, na návaznosti jader, na slovech vázaných na úsek a na slově ob jedno. Úplné seznamy jsou ve [výsledcích strojů](../system/vysledky_stroju.md).
+Na čem padají v nové podobě: skoro všechny na švu (vazba přes mezeru, šev uvnitř řádku), na `qok` po `-y` a `ok` po `-n`, na oblibě koncovek, na podílu slov jednou a na slově ob jedno. Návod pro písaře šev a oblibu má; padá na slovech jednou, na návaznosti jader, na slovech vázaných na úsek a na slově ob jedno. Úplné seznamy jsou ve [výsledcích strojů](../distributed/korpusy/vysledky_stroju.md).
 
 ### Slova psaná jednou: stroj proti rukopisu
 
@@ -209,7 +209,7 @@ Po slepení má podíl slov jednou jako rukopis nebo vyšší všech 73 strojů,
 
 ## Jazyky stejnou cestou
 
-Největší text každé z 83 jazykových skupin, prvních 20 000 slov, ve třech podobách ([popis](../system/jazyky.md)). Zbylých asi 590 textů se nestihlo.
+Největší text každé z 83 jazykových skupin, prvních 20 000 slov, ve třech podobách ([popis](../distributed/korpusy/jazyky.md)). Zbylých asi 590 textů se nestihlo.
 
 Měr z 36 v rozsahu rukopisu (B):
 
@@ -308,7 +308,7 @@ Proti čemu: 83 textů (jeden z každé skupiny), rozsah B.
 - Stroje S1, S5a a Naibbe jsou blíž jazyku A než B, ačkoli jejich tabulky jsou odečtené z B.
 - Tabulka je ve výpisu `data/metrics/compare_run.txt`.
 
-Pravítko mezi skutečnými texty a co z něj plyne pro A a B je ve [srovnání](../system/srovnani.md#pravitko-mezi-jazyky): A a B mají 24 a 25, dvě díla v téže řeči 18 až 25, příbuzné jazyky 13 až 21, nepříbuzné 8 až 12. A a B se tedy liší jako dva texty v jedné řeči od dvou autorů o dvou věcech, ne jako dva jazyky. Šest dvojic a míry šité na rukopis jsou slabé pravítko; víc z něj nečtu.
+Pravítko mezi skutečnými texty a co z něj plyne pro A a B je ve [srovnání](../distributed/korpusy/srovnani.md#pravitko-mezi-jazyky): A a B mají 24 a 25, dvě díla v téže řeči 18 až 25, příbuzné jazyky 13 až 21, nepříbuzné 8 až 12. A a B se tedy liší jako dva texty v jedné řeči od dvou autorů o dvou věcech, ne jako dva jazyky. Šest dvojic a míry šité na rukopis jsou slabé pravítko; víc z něj nečtu.
 
 ## Vyloučení šifer v nové podobě
 

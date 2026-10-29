@@ -325,7 +325,7 @@ def plain(text: str) -> str:
 
 
 def load_families() -> dict[str, dict]:
-    with open(ROOT / "docs/rodiny/rodiny.toml", "rb") as handle:
+    with open(ROOT / "docs/distributed/rodiny/rodiny.toml", "rb") as handle:
         return {family["id"]: family for family in tomllib.load(handle)["family"]}
 
 
@@ -338,7 +338,7 @@ def family_header(
     record = families.get(family)
     if record:
         title, description = record.get("title", family), record.get("description", NOT_WRITTEN)
-        source = "docs/rodiny/rodiny.toml"
+        source = "docs/distributed/rodiny/rodiny.toml"
     else:
         inside = [leaf for leaf in leaves.values() if leaf.path.startswith(path + "/")]
         scripts = sorted({record["skript"] for leaf in inside for record in leaf.records if record["skript"]})

@@ -64,7 +64,7 @@ K otázce „mění, nebo vybírá“ je i jeden nepřímý doklad ze stavby str
 
 **Stav k 6. 10. 2026.** „Šev v rozsahu má šest textů“ platí jen jako počet. [Rozbor těch šesti](../pozorovani/sev_v_jazycich.md) (C16 až C18; bez recenze): amharštině a ge'ezu dělá šev i úzké rozpětí délky slov slabičné písmo (po přepisu do hlásek zbude 0,02 až 0,06 bitu), u velštiny, maltštiny, sardštiny a tagalogu ho nese pár krátkých slov a jde za ním celé další slovo. Šev velikosti rukopisu nesený posledním znakem nemá žádný z 83 textů. Článek tedy může říct víc než „každou vlastnost někdo má, kombinaci nikdo“: návaznost slov nemá obdobu vůbec a šev ji nemá ve své přesné podobě (mělký, rozložený přes slovník, přetržený na konci řádku). Šestice přitom není rukopisu blíž než jazyky bez švu (5 až 12 měr z 36, nejbližší text bez švu 13). Podrobně námět 19.
 
-**Co chybí.** Korpus má nerovné žánry a edice (verš proti próze, moderní přepisy). Tři vlastnosti [síta](../../EXPERIMENTY.md#sito-faktu) se dají měřit jen na Voynichových znacích. Síto bylo laděné tak, aby jím italština neprošla; chce to říct otevřeně a ukázat i jednotlivé míry, ne jen skóre. Rozsahy síta jsou z textu, jak je psán: po opatrném rozdělení slitých slov splní půlky podoby B jen 18 a 19 z 21 a posunou se míry slovníku a návaznosti slov (A19; [tabulky měr pro pět podob textu](../system/tabulky.md)). Srovnávací texty prošly sítem jen proti podobě, jak je psána; systémem měření jich prošlo 83 z asi 670 ([výsledky jazyků](../system/vysledky_jazyku.md)).
+**Co chybí.** Korpus má nerovné žánry a edice (verš proti próze, moderní přepisy). Tři vlastnosti [síta](../../EXPERIMENTY.md#sito-faktu) se dají měřit jen na Voynichových znacích. Síto bylo laděné tak, aby jím italština neprošla; chce to říct otevřeně a ukázat i jednotlivé míry, ne jen skóre. Rozsahy síta jsou z textu, jak je psán: po opatrném rozdělení slitých slov splní půlky podoby B jen 18 a 19 z 21 a posunou se míry slovníku a návaznosti slov (A19; [tabulky měr pro pět podob textu](../distributed/korpusy/tabulky.md)). Srovnávací texty prošly sítem jen proti podobě, jak je psána; systémem měření jich prošlo 83 z asi 670 ([výsledky jazyků](../distributed/korpusy/vysledky_jazyku.md)).
 
 ## 3. Čím se nulová návaznost slov nedá vysvětlit
 
@@ -105,7 +105,7 @@ K otázce „mění, nebo vybírá“ je i jeden nepřímý doklad ze stavby str
 **Stav k 5. 10. 2026.** Kladná půlka námětu („nad seznamem projde 16 z 21“) neunese nic; záporná půlka (test na úrovni slov) zůstává.
 
 - **Skóre 16 z 21 dá i text bez obsahu.** Šum bez jazyka dá přes tutéž zkratku 18 z 21 ([pátá recenze](../../EXPERIMENTY.md#pata-recenze-hesla-ve-zkratce-strom-zodiak-nazvy)) a zamíchaná písmena splní proti rozdělenému rukopisu 16 faktů ([odlitý korpus](../pozorovani/odlity_korpus.md)).
-- **List se seznamem slov a zkratkou (stroj S1) je slabší, než jsme psali.** Šev nesplní (0,105 bitu proti 0,24 až 0,26), a všechno, v čem sedí kromě pořadí, je do něj vloženo tabulkami z rukopisu: týž stroj nad zamíchanými slovy vstupu má stejně měr v rozsahu ([třetí recenze](../pozorovani/recenze_2026-10-06.md#3-co-je-do-s1-vlozeno-tabulkami-kruh)). V jednotné cestě měření má S1 15 / 15 / 15 / 14 měr z 36, o něco míň než jazyk A proti B (17 až 24; [výsledky strojů](../system/vysledky_stroju.md)).
+- **List se seznamem slov a zkratkou (stroj S1) je slabší, než jsme psali.** Šev nesplní (0,105 bitu proti 0,24 až 0,26), a všechno, v čem sedí kromě pořadí, je do něj vloženo tabulkami z rukopisu: týž stroj nad zamíchanými slovy vstupu má stejně měr v rozsahu ([třetí recenze](../pozorovani/recenze_2026-10-06.md#3-co-je-do-s1-vlozeno-tabulkami-kruh)). V jednotné cestě měření má S1 15 / 15 / 15 / 14 měr z 36, o něco míň než jazyk A proti B (17 až 24; [výsledky strojů](../distributed/korpusy/vysledky_stroju.md)).
 - **Na rozděleném textu test hesel ve zkratce sílu nemá,** drží jen mezi plnými slovy ([vyloučení po řezu](../pozorovani/vylouceni_po_rezu.md#3-hesla-ve-zkratce)).
 
 **Co chybí.** Tabulky zkratky jsou vzaté z Voynichu, takže vlastnosti o tvaru znaků procházejí zadarmo. „Seznam“ je uměle zamíchaný text, ne skutečný seznam.
@@ -216,7 +216,7 @@ Společné všem rukám naopak přibylo: slova na `-ol`, `-or` se konci řádku 
 
 **Co je známé.** Že nejistá mezera přepisu se chová napůl jako vnitřek slova (0,494 proti 0,029 u jisté mezery) a že se mezery dají předpovědět z okolních znaků (Rozanova a Temerev 2026). Že mezery možná nejsou mezery mezi slovy (Zandbergen). Že hranice slov jdou ze samotného textu najít asi z 90 % (quimqu 2025). Že část popisků stojí v textu jako sled slov (Ponzi 2016). Že Naibbe ani Timmův generátor nemají tolik slov psaných jednou (41 a 59 % proti 70 %; Rozanova a Temerev 2026). (`docs/reserse/literatura_2026-10-01.md`, oddíl 5; `docs/reserse/anchors.md`.)
 
-**Co by bylo nové.** Možná: které kusy se lepí a jak často, s oporou v nejistých mezerách přepisu; řez s kontrolou na textu se známými hranicemi; a rozpis, která vlastnost textu je vlastnost mezer (pět podob téhož textu, stejná sada měr; [korpusy](../system/korpusy.md), [tabulky](../system/tabulky.md)). Novost neověřena: rešerše z 1. 10. se na slitá slova neptala.
+**Co by bylo nové.** Možná: které kusy se lepí a jak často, s oporou v nejistých mezerách přepisu; řez s kontrolou na textu se známými hranicemi; a rozpis, která vlastnost textu je vlastnost mezer (pět podob téhož textu, stejná sada měr; [korpusy](../distributed/korpusy/korpusy.md), [tabulky](../distributed/korpusy/tabulky.md)). Novost neověřena: rešerše z 1. 10. se na slitá slova neptala.
 
 **Co chybí.**
 
@@ -282,7 +282,7 @@ Sem patří jako oddíl námět 8.
 
 ## 13. Kolik měr sedí: počet, který se nedá číst bez tří referencí
 
-**Co jsme viděli.** Od 4. 10. má měření [jednu cestu](../../SYSTEM.md): rukopis ve čtyřech podobách (jak je psán, očištěný, opatrně a volně rozdělený), jedna sada měr (36 s rozsahem), tabulka pro každou podobu a 68 strojů a šifer proti těm tabulkám, 822 běhů ([zápis](../../EXPERIMENTY.md#sedi-nektery-stroj-na-nekterou-ze-ctyr-podob-rukopisu-system-mereni), [výsledky strojů](../system/vysledky_stroju.md)). Výsledek „stroj má v rozsahu rukopisu X měr z 36“ jsme pak četli třikrát, dvakrát špatně:
+**Co jsme viděli.** Od 4. 10. má měření [jednu cestu](../distributed/system.md): rukopis ve čtyřech podobách (jak je psán, očištěný, opatrně a volně rozdělený), jedna sada měr (36 s rozsahem), tabulka pro každou podobu a 68 strojů a šifer proti těm tabulkám, 822 běhů ([zápis](../../EXPERIMENTY.md#sedi-nektery-stroj-na-nekterou-ze-ctyr-podob-rukopisu-system-mereni), [výsledky strojů](../distributed/korpusy/vysledky_stroju.md)). Výsledek „stroj má v rozsahu rukopisu X měr z 36“ jsme pak četli třikrát, dvakrát špatně:
 
 1. **Proti stropu 36** (4. 10.): „nesedí nic, nejlepší šifry mají 20“. Nikdo neověřil, kolik má rukopis sám.
 2. **Proti stropu „kolem 26“** (po druhé recenzi): druhá půlka podoby B má proti rozsahu z první jen 21 až 28. Recenze to číslo spočítala správně a psala „jiný kus téhož rukopisu“; my jsme ho přečetli jako šum vzorku. Návod pro písaře (25 až 30) byl najednou „stejně blízko jako rukopis“.
@@ -299,7 +299,7 @@ K tomu chyba v měření, kterou našla táž recenze: rukopis se četl se slou�
 **Co chybí.**
 
 - **Rozsahy stojí na jediném rozdílu dvou půlek.** Postavit je z víc kusů tak, aby kus mimo vzorek prošel skoro vším ([TODO](../../TODO.md#1-korpusy-a-system-mereni)).
-- **Míry nejsou nezávislé** (šev je v sadě pětkrát v různých podobách; [míry](../system/miry.md)) a rozptyl mezi texty jednoho stroje bývá větší než rozdíly mezi stroji (list S8 má podle textu 8 až 20 měr; druhá recenze). Víc než počet říká seznam měr, které padají.
+- **Míry nejsou nezávislé** (šev je v sadě pětkrát v různých podobách; [míry](../distributed/korpusy/miry.md)) a rozptyl mezi texty jednoho stroje bývá větší než rozdíly mezi stroji (list S8 má podle textu 8 až 20 měr; druhá recenze). Víc než počet říká seznam měr, které padají.
 - **Stroj se řeže kusy naučenými na rukopisu** a návod pro písaře má tabulky odečtené z rukopisu.
 - **Vnitřky strojů O, P a W** recenzí neprošly.
 - **Srovnávací texty** touhle cestou do večera 5. 10. neprošly; od přepočtu jich prošlo 83 z asi 670 (jeden na skupinu) a šest dvojic dalo pravítko (námět 18).
@@ -460,7 +460,7 @@ Souvisí s tím, co třetí recenze udělala s dosavadním nejbližším strojem
 
 ## 18. Pravítko pro „jazyky“ A a B: tak daleko jako dvě díla v téže řeči
 
-**Co jsme viděli.** Srovnání je od 5. 10. funkce dvou textů: jeden dá rozsah, druhý se do něj má vejít, a počítá se oběma směry. K číslu „A proti B“ tak poprvé stojí, kolik mají dva skutečné texty ([pravítko](../system/srovnani.md#pravitko-mezi-jazyky), C15).
+**Co jsme viděli.** Srovnání je od 5. 10. funkce dvou textů: jeden dá rozsah, druhý se do něj má vejít, a počítá se oběma směry. K číslu „A proti B“ tak poprvé stojí, kolik mají dva skutečné texty ([pravítko](../distributed/korpusy/srovnani.md#pravitko-mezi-jazyky), C15).
 
 - **A a B:** podoba A má v rozsahu B 24 měr z 36, B v rozsahu A 25.
 - **Pravítko ze šesti dvojic:** dvě latinská díla 25 a 23, dvě italská 18 a 20; příbuzné jazyky 13 a 14 (italština a kastilština) a 21 a 20 (raná nová a střední horní němčina); nepříbuzné 11 a 10 (latina a hebrejština) a 12 a 8 (stará čeština a arabština).

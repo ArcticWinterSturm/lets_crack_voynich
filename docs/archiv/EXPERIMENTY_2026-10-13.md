@@ -2110,7 +2110,7 @@ Meze. Práh 50 % (při 60 % má jádro 17 voleb), podmínka „kus nemá jádro�
 **Soubory:** `scripts/corpus.py` (vrstva `bucket`), `scripts/word_bits.py`, `data/corpus/build_run.txt`, `data/word_bits_run.txt`, `data/extreme/earn_run.txt`, `data/metrics/tables/bucket.tsv`, `docs/pozorovani/bucket_korpus.md`, FAKTA A49
 
 ### Sedí některý stroj na některou ze čtyř podob rukopisu? (systém měření)
-Všech 68 strojů a šifer (66 strojů a dvě podoby šifry Naibbe), návod pro písaře a čtyři kontroly prošly [jednou cestou měření](SYSTEM.md): stroj napíše text (4 až 25 textů na stroj, celkem 822 běhů), text projde stejnými vrstvami jako korpus (znak navíc, řez slitých slov, sloučení variant), změří se 36 měr a porovná s rozsahem jazyka B v tabulce toho korpusu. Rozsahy jsou z půlek rukopisu. Bere se medián stroje přes jeho texty.
+Všech 68 strojů a šifer (66 strojů a dvě podoby šifry Naibbe), návod pro písaře a čtyři kontroly prošly [jednou cestou měření](docs/distributed/system.md): stroj napíše text (4 až 25 textů na stroj, celkem 822 běhů), text projde stejnými vrstvami jako korpus (znak navíc, řez slitých slov, sloučení variant), změří se 36 měr a porovná s rozsahem jazyka B v tabulce toho korpusu. Rozsahy jsou z půlek rukopisu. Bere se medián stroje přes jeho texty.
 
 Tohle je druhý běh, z 5. 10. První běh ze 4. 10. měl chybu (text stroje se na rozdíl od rukopisu neslučoval ve volných variantách znaků) a jeho výsledek se četl proti stropu 36, který škála nemá; obojí našla nezávislá [recenze](docs/pozorovani/recenze_2026-10-05_b.md). Starý běh je odložený v `data/metrics/machines_unmerged*`.
 
@@ -2169,7 +2169,7 @@ Námět RemoteFox po zjištění, že mezery jsou nejméně spolehlivá věc v p
 
 Meze: jazyky po jednom textu na skupinu (asi 590 textů neměřeno, běh jde obnovit); kontrola podob má dvě semínka; jeden model hledání mezer v jednom nastavení; pravítko má šest dvojic a část měr je vázaná na znaky rukopisu; slepování jazyka podle délky slova je náhražka za zvyk rukopisu; 8 z 822 uložených běhů vyjde novou funkcí jinak a příčina není dohledaná. Recenze neproběhla.
 
-**Soubory:** `scripts/corpus.py` (sloupce pro kusy psaní, vrstvy `pieces` a `standing`), `scripts/metrics.py` (podoby, vzorky, `similar`, režimy `verify`, `languages`, `compare`), `scripts/extreme_corpora.py`, `scripts/found_spaces.py`, `scripts/recheck_exclusions.py`; výstupy `data/extreme/`, `data/found_spaces/`, `data/metrics/`; [dokument](docs/pozorovani/krajni_korpusy.md); [Jak měříme](SYSTEM.md); FAKTA A45 až A48, C12 až C15
+**Soubory:** `scripts/corpus.py` (sloupce pro kusy psaní, vrstvy `pieces` a `standing`), `scripts/metrics.py` (podoby, vzorky, `similar`, režimy `verify`, `languages`, `compare`), `scripts/extreme_corpora.py`, `scripts/found_spaces.py`, `scripts/recheck_exclusions.py`; výstupy `data/extreme/`, `data/found_spaces/`, `data/metrics/`; [dokument](docs/pozorovani/krajni_korpusy.md); [Jak měříme](docs/distributed/system.md); FAKTA A45 až A48, C12 až C15
 
 
 ### Které stroje jsou rukopisu blízko, když se počítají jen míry, které ho odliší od nesmyslu?
@@ -2271,7 +2271,7 @@ Nezávislá recenze téhle práce neproběhla.
 
 
 ### Padají pravidelnosti rukopisu samy z šifry, která se srovnává podle posledního znaku?
-Otázka RemoteFox a požadavek z [Provedení](SIFRA_2026-10-13.md#provedeni): pravidla nikdo nehlídal, musí z postupu padat sama. Zkoušená šifra: řádek tabulky pro další slovo určuje poslední znak právě napsaného slova, který je vidět na stránce, a každý řádek písma začíná z klidové polohy. Jedenáct strojů nad deseti texty z různých jazyků, 20 000 slov, měřeno [jednou cestou měření](SYSTEM.md) (36 měr, čtyři korpusy). Stroje si z rukopisu berou zásobu tvarů podle četnosti, začátky možné před daným tělem slova a časté poslední znaky; žádnou tabulku „co po čem“. Kontroly: zásoba tvarů bez stavu, postup bez návratu do klidu, zamíchaný vstup.
+Otázka RemoteFox a požadavek z [Provedení](SIFRA_2026-10-13.md#provedeni): pravidla nikdo nehlídal, musí z postupu padat sama. Zkoušená šifra: řádek tabulky pro další slovo určuje poslední znak právě napsaného slova, který je vidět na stránce, a každý řádek písma začíná z klidové polohy. Jedenáct strojů nad deseti texty z různých jazyků, 20 000 slov, měřeno [jednou cestou měření](docs/distributed/system.md) (36 měr, čtyři korpusy). Stroje si z rukopisu berou zásobu tvarů podle četnosti, začátky možné před daným tělem slova a časté poslední znaky; žádnou tabulku „co po čem“. Kontroly: zásoba tvarů bez stavu, postup bez návratu do klidu, zamíchaný vstup.
 
 **Výsledek:** **šev z postupu padá sám, pořadí řeči ne. Nesedí žádná varianta, nejlepší je nad dosavadními šiframi po řezu.**
 

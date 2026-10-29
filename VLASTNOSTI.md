@@ -6,8 +6,8 @@ Hustý souhrn vlastností textu; plné znění s příklady, kontrolami a výhra
 
 - Asi 240 stran, 35 tisíc slov, EVA přepis (ZL3b): `qokeedy` je jméno pro sedm tahů, ne výslovnost.
 - Podoby A (`chol`, `daiin`) a B (`chedy`, `qokeedy`); čísla jsou většinou pro B. Hlavní písaři: ruka 1 (herbář, farmacie, A), ruka 2 (lázně, B), ruka 3 (recepty); `RUKOPIS.md`, `PISARI.md`.
-- Pojistky: 675 dobových textů (`data/JAZYKY.md`) a zamíchaný text.
-- Pět podob korpusu (jak je psán, očištěný, opatrně rozdělený, volně rozdělený, na samostatná slova): `docs/system/korpusy.md`, míry v `docs/system/tabulky.md`. Bity na znak, pevná místa, okraje řádku, obliba archu a návrat ob jedno se dělením nemění.
+- Pojistky: 675 dobových textů (`docs/distributed/korpusy/jazyky_skupiny.md`) a zamíchaný text.
+- Pět podob korpusu (jak je psán, očištěný, opatrně rozdělený, volně rozdělený, na samostatná slova): `docs/distributed/korpusy/korpusy.md`, míry v `docs/distributed/korpusy/tabulky.md`. Bity na znak, pevná místa, okraje řádku, obliba archu a návrat ob jedno se dělením nemění.
 
 ## Znaky
 

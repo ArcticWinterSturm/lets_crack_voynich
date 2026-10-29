@@ -78,7 +78,7 @@ compare   The comparison as a function of two texts. A source is any text measur
           and the gluing hypothesis as queries.
 summary   For every corpus: the machines by the number of measures inside the range of B (medians over the
           texts), written to metrics/machines_<corpus>.tsv.
-markdown  The tables and the summary as docs/system/tabulky.md and docs/system/vysledky_stroju.md.
+markdown  The tables and the summary as docs/distributed/korpusy/tabulky.md and docs/distributed/korpusy/vysledky_stroju.md.
 
 Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/metrics.py tables > metrics/tables_run.txt
 """
@@ -143,7 +143,7 @@ CALIBRATION = {
     "unrelated languages": (("latin_1", "hebrew_1"), ("oldczech_1", "arabic_1")),
 }
 SCRIPT_BOUND = ("k-stems: qok after -y", "k-stems: ok after -n", "ch-stems with a prefix", "outside the pattern", "four commonest cores", "core gain (bits)", "ending -> next core (bits)", "front ~ back piece (bits)", "sheet -> back piece (bits)", "ending climate (mbit)", "ending agreement (neighbours)")
-DOCS = Path("../docs/system")
+DOCS = Path("../docs/distributed/korpusy")
 STACKS = {
     "written": ("unreadable",),
     "clean": ("noise", "letters"),
@@ -1060,14 +1060,14 @@ def language_gluing(every: list[dict]) -> list[str]:
 def markdown() -> None:
     DOCS.mkdir(exist_ok=True)
     tables_ = {stack: stored_table(stack) for stack in STACKS}
-    out = ["# Referenční tabulky měr", "", f"Výsledky pro čtvrtý box [systému měření](../../SYSTEM.md): co naměří stejná sada měr na každé z {len(STACKS)} podob rukopisu. Proti těmhle číslům se zkoušejí stroje. Stránku vyrábí `scripts/metrics.py markdown` z `data/metrics/tables/`; ručně se neupravuje.", ""]
+    out = ["# Referenční tabulky měr", "", f"Výsledky pro čtvrtý box [systému měření](../system.md): co naměří stejná sada měr na každé z {len(STACKS)} podob rukopisu. Proti těmhle číslům se zkoušejí stroje. Stránku vyrábí `scripts/metrics.py markdown` z `data/metrics/tables/`; ručně se neupravuje.", ""]
     out += how_to_read(tables_["written"])
     out += ["## Čtyři korpusy vedle sebe", "", f"Od 6. 10. 2026 je jich {len(STACKS)}: 5. 10. přibyl rozdělený na samostatná slova a 6. 10. bucket korpus (nadpis zůstal kvůli odkazům, které na něj vedou). Jazyk B (text odstavců), každý sloupec jedna podoba rukopisu. Tady je vidět, co která úprava textu s mírou udělá. Podrobné tabulky s jazykem A, půlkami, rukama a rozsahem pro stroje jsou pod tím, pro každý korpus zvlášť.", ""]
     for group in GROUPS:
         out += [f"### {group}", "", "| míra | co říká | " + " | ".join(CZECH_STACKS[stack].lower() for stack in STACKS) + " |", "|---|---|" + "---|" * len(STACKS)]
         out += [f"| {czech_name} | {meaning} | " + " | ".join(told(tables_[stack][name]["B"], kind) for stack in STACKS) + " |" for name, (kind, czech_name, meaning, where) in MEASURES.items() if where == group]
         out.append("")
-    out += ["## Souvislý a kresbou přerušený text vedle sebe", "", "Za kresbou uprostřed řádku písař začíná znovu jako na začátku řádku, takže stránka s kresbami má víc začátků a konců psaní. Tři vzorky to drží zvlášť: **B souvislý** jsou řádky bez kresby na stránkách receptů, čistého textu a lázní; **A nepřerušené** a **A přerušené** jsou řádky jazyka A bez kresby a s kresbou. Řádek zůstává řádkem, vzorek je jen výběr řádků. Vzorky jsou různě dlouhé (počet slov je v tabulce) a míry slovníku na délce závisí; srovnání na stejné délce je v [krajních korpusech](../pozorovani/krajni_korpusy.md).", ""]
+    out += ["## Souvislý a kresbou přerušený text vedle sebe", "", "Za kresbou uprostřed řádku písař začíná znovu jako na začátku řádku, takže stránka s kresbami má víc začátků a konců psaní. Tři vzorky to drží zvlášť: **B souvislý** jsou řádky bez kresby na stránkách receptů, čistého textu a lázní; **A nepřerušené** a **A přerušené** jsou řádky jazyka A bez kresby a s kresbou. Řádek zůstává řádkem, vzorek je jen výběr řádků. Vzorky jsou různě dlouhé (počet slov je v tabulce) a míry slovníku na délce závisí; srovnání na stejné délce je v [krajních korpusech](../../pozorovani/krajni_korpusy.md).", ""]
     for stack in STACKS:
         out += [f"### {CZECH_STACKS[stack]}", "", "| míra | A | A nepřerušené | A přerušené | B | B souvislý | půlky B souvislého | rozsah ze souvislého B |", "|---|---|---|---|---|---|---|---|"]
         for name, (kind, czech_name, meaning, where) in MEASURES.items():
@@ -1125,14 +1125,14 @@ def markdown() -> None:
 
 def language_page() -> None:
     """
-    docs/system/vysledky_jazyku.md: the texts of languages against the tables, form by form.
+    docs/distributed/korpusy/vysledky_jazyku.md: the texts of languages against the tables, form by form.
     """
     every = [row for row in stored_languages() if not row.get("skipped")]
     rows = [row for row in every if not row.get("null")]
     if not rows:
         return
 
-    out = ["# Jazyky proti tabulkám", "", "Vyrobeno skriptem `scripts/metrics.py markdown` z `data/metrics/languages.jsonl`; ručně se neupravuje. Jak se texty jazyků měří, je v [popisu](stroje.md#jazyky-stejnou-cestou), co z toho plyne, v [krajních korpusech](../pozorovani/krajni_korpusy.md).", ""]
+    out = ["# Jazyky proti tabulkám", "", "Vyrobeno skriptem `scripts/metrics.py markdown` z `data/metrics/languages.jsonl`; ručně se neupravuje. Jak se texty jazyků měří, je v [popisu](stroje.md#jazyky-stejnou-cestou), co z toho plyne, v [krajních korpusech](../../pozorovani/krajni_korpusy.md).", ""]
     out += [f"Změřeno {len(rows)} textů z {len({row['group'] for row in rows})} jazykových skupin (prvních {count(LANGUAGE_WORDS)} slov, v řádcích a odstavcích dlouhých jako v jazyce B). Každý text ve třech podobách: jak je; slepený zvykem rukopisu (mezera za slovem vypadne tak často, jak ji rukopis vynechává za slovem téže délky); slepený a znovu rozdělený opatrným řezem (jen latinka). První dvě se čtou proti tabulce „jak je psán“, třetí proti „opatrně rozdělený“. Reference škály: stejnorodý vzorek rukopisu 36 z 36, jiná část rukopisu 21 až 28, jazyk A proti B 17 až 24.", ""]
     out += ["Jedenáct měr je šitých na znaky rukopisu (`qok` po `-y`, jádra, přední a zadní kus) a na jiném písmu mnoho neříká; jsou označené křížkem a druhý počet je bez nich.", ""]
     for form, stack in FORMS.items():

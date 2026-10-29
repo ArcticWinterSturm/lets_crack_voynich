@@ -7,7 +7,7 @@ Phase 1: a record is looked up on the top level of scripts/ or, once moved, in s
 scripts/archive/analysis/ (the folder must be its cil); moved modules stay in the import graph, so a live file
 importing one counts as a live -> archive edge.
 
-Usage: manifest_check.py <repo> [<manifest.toml>]   (default manifest: <repo>/docs/system/refaktor/manifest.toml)
+Usage: manifest_check.py <repo> [<manifest.toml>]   (default manifest: <repo>/docs/distributed/refaktor/manifest.toml)
 Exit 1 when any count that must be 0 is not. Recomputes the import graph by AST (names actually used, aliases
 followed), so it can be rerun after every step of phase 1.
 """
@@ -19,7 +19,7 @@ import collections
 from pathlib import Path
 
 repo = Path(sys.argv[1]).resolve()
-manifest = Path(sys.argv[2]) if len(sys.argv) > 2 else repo / "docs/system/refaktor/manifest.toml"
+manifest = Path(sys.argv[2]) if len(sys.argv) > 2 else repo / "docs/distributed/refaktor/manifest.toml"
 records = tomllib.loads(manifest.read_text())["skript"]
 scripts = repo / "scripts"
 

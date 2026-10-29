@@ -1,6 +1,6 @@
 # Rejstřík teorií
 
-[`teorie.toml`](teorie.toml) drží teorie o šifře, kole a čtení rukopisu jako data: co kdo tvrdí, jestli se to zkoušelo pořádně, s jakým verdiktem a kde je to změřené. Je to výzkumný rejstřík, ne plán práce; plán je v [TODO](../../TODO.md), rodiny úloh v [rejstříku rodin](../rodiny/README.md).
+[`teorie.toml`](teorie.toml) drží teorie o šifře, kole a čtení rukopisu jako data: co kdo tvrdí, jestli se to zkoušelo pořádně, s jakým verdiktem a kde je to změřené. Je to výzkumný rejstřík, ne plán práce; plán je v [TODO](../../TODO.md), rodiny úloh v [rejstříku rodin](../distributed/rodiny/README.md).
 
 Řádek `[[teorie]]` = jedna teorie. Pole:
 

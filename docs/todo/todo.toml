@@ -23,7 +23,7 @@ priorita = "P1"
 oddil = "Od RemoteFoxe"
 nazev = "Uklidit skripty: struktura `scripts/`, knihovna `box`, archiv"
 remotefox = true
-co = "(RemoteFox 28. 10.: „uklidit scripty“; 29. 10.: „ve scripts je nablito na toplevelu stovky scriptu“, „aby se v tom i ja vyznal a aby to i pro subagenty bylo jasne strukturovany“, „zadny agent nemusel vymyslet standardni komponenty a mohl je proste importovat“, „to ze archiv prestane jit spustit je ok“, „chci aby agenti mohli pridat kod a spustit jen relativne maly subset testu co skonci pod pet minut“) — plán `docs/system/refaktor/`: fáze 0 manifest (každý skript → cíl), 1 `archive/` + `archive/analysis/` s README, 2 `box` (language, plaintext, score, memory, job, native, profil abecedy) s README a testy po částech (agent pouští jen testy svého nového kódu, pod 5 min; RemoteFox: „nema smysl pri pridani bruteforceru testovat znova nacitace abecedy … uz odladeny komponenty“, celý framework smí běžet déle), 3 `analysis/`, `bruteforcers/`, `pool/`, `figures/`, `tools/`, 4 šablona lamače a skilly; `wheel_vm*` se nedotýká (VM2)."
+co = "(RemoteFox 28. 10.: „uklidit scripty“; 29. 10.: „ve scripts je nablito na toplevelu stovky scriptu“, „aby se v tom i ja vyznal a aby to i pro subagenty bylo jasne strukturovany“, „zadny agent nemusel vymyslet standardni komponenty a mohl je proste importovat“, „to ze archiv prestane jit spustit je ok“, „chci aby agenti mohli pridat kod a spustit jen relativne maly subset testu co skonci pod pet minut“) — plán `docs/distributed/refaktor/`: fáze 0 manifest (každý skript → cíl), 1 `archive/` + `archive/analysis/` s README, 2 `box` (language, plaintext, score, memory, job, native, profil abecedy) s README a testy po částech (agent pouští jen testy svého nového kódu, pod 5 min; RemoteFox: „nema smysl pri pridani bruteforceru testovat znova nacitace abecedy … uz odladeny komponenty“, celý framework smí běžet déle), 3 `analysis/`, `bruteforcers/`, `pool/`, `figures/`, `tools/`, 4 šablona lamače a skilly; `wheel_vm*` se nedotýká (VM2)."
 pohled = "29. 10."
 stav = "běží fáze 0 (manifest); fáze 1 až po jeho pohledu na souhrn."
 fakta = []
@@ -56,7 +56,7 @@ priorita = "P1"
 oddil = "Od RemoteFoxe"
 nazev = "Toggle na interpretaci znaku v lavici"
 remotefox = true
-co = "(RemoteFox 28. 10.: „toggle na interpretaci znaku v lavici“ (navazuje na jeho „možná by to chtělo vyhodit z kanonu ten explanation pro lavice, to ete … dost možná to má jiný vysvětlení“) — čtení lavice jako přepínač v `box.sources`: `e`+znak+`e` (tee/ete/eet, dnešní kanon) / lavice jako samostatná jednotka / lavice jako značka; kanon v `voynich` přepsat z pravidla na osu.) RemoteFox 29. 10.: „vm musi umet teda prepinat + vsechny sources podle toho jak interpretujeme abecedu, specificky ee / ch, a jestli je na kole ‚e‘ nebo je to ‚c‘ z ch co znaci ze znak jde do lavice“; co pak písař z kola bere, „je zatim otevrena otazka … jen tam ma byt option na to ze az to zjistime, neco tam zapadne. pripadne option na to testovat ruzny hypotezy“ → profil abecedy (jméno + sha v registraci) pro text i položky kola, zástrčka pro hypotézy o lavici na kole; VM dostane tabulky z profilu (doplněk v [zadání VM2](docs/system/wheel_vm2_zadani_2026-10-29.md))."
+co = "(RemoteFox 28. 10.: „toggle na interpretaci znaku v lavici“ (navazuje na jeho „možná by to chtělo vyhodit z kanonu ten explanation pro lavice, to ete … dost možná to má jiný vysvětlení“) — čtení lavice jako přepínač v `box.sources`: `e`+znak+`e` (tee/ete/eet, dnešní kanon) / lavice jako samostatná jednotka / lavice jako značka; kanon v `voynich` přepsat z pravidla na osu.) RemoteFox 29. 10.: „vm musi umet teda prepinat + vsechny sources podle toho jak interpretujeme abecedu, specificky ee / ch, a jestli je na kole ‚e‘ nebo je to ‚c‘ z ch co znaci ze znak jde do lavice“; co pak písař z kola bere, „je zatim otevrena otazka … jen tam ma byt option na to ze az to zjistime, neco tam zapadne. pripadne option na to testovat ruzny hypotezy“ → profil abecedy (jméno + sha v registraci) pro text i položky kola, zástrčka pro hypotézy o lavici na kole; VM dostane tabulky z profilu (doplněk v [zadání VM2](docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md))."
 pohled = "29. 10."
 stav = "v plánu fáze 2 refactoringu a VM2, nikdo na tom nedělá."
 fakta = []
@@ -78,7 +78,7 @@ priorita = "P0"
 oddil = "Od RemoteFoxe"
 nazev = "Nová VM kola: přepis `scripts/wheel_vm.c`, zpětný chod"
 remotefox = true
-co = "([zadání](docs/system/wheel_vm2_zadani_2026-10-29.md), předávka z jiné session; RemoteFox 29. 10.: „má to jít do todo k mým dalším bodům, pustíme se do toho v pátek, až bude reset tokenu“): loupat pozpátku — hypotéza = program s dírami, zkompilovaný do konečného převodníku, Viterbi pozpátku přes text; obecná instrukční sada (dnešní FIND/MARK jako makra), rozpočet stavu, skórování mimo VM, trace jako data. První sezení: přečíst wheel_vm.c/.py a sepsat opcody a skryté díry, navrhnout minimální sadu."
+co = "([zadání](docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md), předávka z jiné session; RemoteFox 29. 10.: „má to jít do todo k mým dalším bodům, pustíme se do toho v pátek, až bude reset tokenu“): loupat pozpátku — hypotéza = program s dírami, zkompilovaný do konečného převodníku, Viterbi pozpátku přes text; obecná instrukční sada (dnešní FIND/MARK jako makra), rozpočet stavu, skórování mimo VM, trace jako data. První sezení: přečíst wheel_vm.c/.py a sepsat opcody a skryté díry, navrhnout minimální sadu."
 pohled = "29. 10."
 stav = "čeká na pátek 30. 10. (reset tokenů), zadání hotové."
 fakta = []
@@ -101,7 +101,7 @@ priorita = "P0"
 oddil = "Od RemoteFoxe"
 nazev = "Vlny 2 a 3 geometrického hledání na f66r"
 remotefox = true
-co = "(jeho postup; `geo_readback2`, `geo_readback3`, [rodina](docs/rodiny/geometricke_hledani.md)). Hotovo pod kanonem `sh`+`y`: vlna 2 (2aq, kotva `q`) f66r nepřečetla, „ne pro skoro úplnou šifru“ v 86 z 306 tříd pod silou s kotvou (qonly `q` i `piece`), jinde slabé ([I238](docs/EXPERIMENTY.md#geometricke-hledani-se-ctenim-zpet-vlna-2-na-f66r-faze-b-b2-c2-i238)); vlna 3 (krok o počet `i` / `e`) taky ne, „ne“ v 231 z 272 tříd ([I244](docs/EXPERIMENTY.md#geometricke-hledani-se-ctenim-zpet-vlna-3-na-f66r-krok-o-pocet-i-nebo-e-i244)). Zbývá: vstup na prstenci 4 (T120), pravítko jako samostatný písař (řádek níž), i-krok na rukou 2–3 (f66r je jedna stránka a `ain` má 1×; T015), otočení disku podle znaku u řádku (T122); 2b bez verdiktu (P-C)."
+co = "(jeho postup; `geo_readback2`, `geo_readback3`, [rodina](docs/distributed/rodiny/geometricke_hledani.md)). Hotovo pod kanonem `sh`+`y`: vlna 2 (2aq, kotva `q`) f66r nepřečetla, „ne pro skoro úplnou šifru“ v 86 z 306 tříd pod silou s kotvou (qonly `q` i `piece`), jinde slabé ([I238](docs/EXPERIMENTY.md#geometricke-hledani-se-ctenim-zpet-vlna-2-na-f66r-faze-b-b2-c2-i238)); vlna 3 (krok o počet `i` / `e`) taky ne, „ne“ v 231 z 272 tříd ([I244](docs/EXPERIMENTY.md#geometricke-hledani-se-ctenim-zpet-vlna-3-na-f66r-krok-o-pocet-i-nebo-e-i244)). Zbývá: vstup na prstenci 4 (T120), pravítko jako samostatný písař (řádek níž), i-krok na rukou 2–3 (f66r je jedna stránka a `ain` má 1×; T015), otočení disku podle znaku u řádku (T122); 2b bez verdiktu (P-C)."
 pohled = "29. 10."
 stav = "hotovo (I238, I244); vstup na 4: vlna 2 slabé (I246), vlna 3 běží (T120), otočení disku zapsáno (I245, slabé), pravítko a i-krok na rukou 2–3 nikdo na tom nedělá."
 fakta = ["I238", "I244", "I245"]
@@ -769,7 +769,7 @@ fakta = ["I88", "I89"]
 id = "T071"
 oddil = "1. Korpusy a systém měření"
 nazev = "Další vrstvy korpusu:"
-co = "počet čárek, pravopis ruky, začátek podle předchozího konce ([korpusy](docs/system/korpusy.md#co-jeste-neni-vrstva)); desetina slov mimo vzorec po řezu (A18); zadní řez a opakovaný řez."
+co = "počet čárek, pravopis ruky, začátek podle předchozího konce ([korpusy](docs/distributed/korpusy/korpusy.md#co-jeste-neni-vrstva)); desetina slov mimo vzorec po řezu (A18); zadní řez a opakovaný řez."
 fakta = ["A18"]
 
 [[ukol]]
@@ -890,7 +890,7 @@ fakta = []
 id = "T088"
 oddil = "8. Prezentace"
 nazev = "Odkaz stroj ↔ výsledky"
-co = "(`mechanismus.md` ↔ `docs/system/vysledky_stroju.md`). **Znak navíc u prvního slova: 24,1 % (A21) proti 18,4 % (A35)** v `docs/FAKTA.md`: proč."
+co = "(`mechanismus.md` ↔ `docs/distributed/korpusy/vysledky_stroju.md`). **Znak navíc u prvního slova: 24,1 % (A21) proti 18,4 % (A35)** v `docs/FAKTA.md`: proč."
 fakta = ["A21", "A35"]
 
 [[ukol]]
@@ -911,7 +911,7 @@ fakta = ["F25", "F28"]
 id = "T091"
 oddil = "9. Údržba"
 nazev = "Otisky mechanismu jako soudce"
-co = "místo 36 měr (I128): kontrola prošla jen s pevným startem řádku, se startem podle odstavce ne; běh nad vzorkem chybí ([síto se stavem](docs/rodiny/sito_stavove.md))."
+co = "místo 36 měr (I128): kontrola prošla jen s pevným startem řádku, se startem podle odstavce ne; běh nad vzorkem chybí ([síto se stavem](docs/distributed/rodiny/sito_stavove.md))."
 fakta = ["I128"]
 
 [[ukol]]

@@ -1,8 +1,8 @@
 # Lamač: co měří a co vyšlo (archiv)
 
-> Doslovné znění stránky `remotefox/remotefox_bruteforcer.md` ze stavu k 15. 10. 2026, 16:40, archivované 18. 10. 2026. Současný stav je na [nové stránce](../../remotefox/remotefox_bruteforcer.md).
+> Doslovné znění stránky `remotefox/remotefox_bruteforcer.md` ze stavu k 15. 10. 2026, 16:40, archivované 18. 10. 2026. Současný stav je na [nové stránce](../distributed/bruteforcer.md).
 
-Stav k 15. 10. 2026, 16:40. Lamač je sada programů, které zkoušejí, jak by se kolem z f57v dalo šifrovat: buď text zašifrují a porovnají s rukopisem, nebo z rukopisu hledají klíč. Každé číslo se čte jen jako odstup od **nuly** (stejný kód, ale kolo s přeházenými texty) a platí jen tam, kde prošla **kontrola** (náš vlastní text zašifrovaný se známým klíčem, který lamač musí najít naslepo). Jak to běží na strojích, je na stránce [Lamač: jak běží](../../remotefox/lamac_design.md); pojmy ve slovníčku na stránce [Šifra: co o ní odhadujeme](../../remotefox/remotefox_sifra_zjisteni.md). Starší znění téhle stránky je v [archivu](remotefox_bruteforcer_2026-10-15.md).
+Stav k 15. 10. 2026, 16:40. Lamač je sada programů, které zkoušejí, jak by se kolem z f57v dalo šifrovat: buď text zašifrují a porovnají s rukopisem, nebo z rukopisu hledají klíč. Každé číslo se čte jen jako odstup od **nuly** (stejný kód, ale kolo s přeházenými texty) a platí jen tam, kde prošla **kontrola** (náš vlastní text zašifrovaný se známým klíčem, který lamač musí najít naslepo). Jak to běží na strojích, je na stránce [Lamač: jak běží](../distributed/system.md); pojmy ve slovníčku na stránce [Šifra: co o ní odhadujeme](../../remotefox/remotefox_sifra_zjisteni.md). Starší znění téhle stránky je v [archivu](remotefox_bruteforcer_2026-10-15.md).
 
 ## Tři rodiny
 

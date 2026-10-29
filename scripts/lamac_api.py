@@ -368,7 +368,7 @@ def show_inflight_messages(api: Api, put_back: bool) -> None:
 
 def show_waiting(api: Api, topic: str | None, lines: int) -> None:
     """
-    The waiting messages (not taken, so nothing changes), grouped by family as docs/rodiny/rodiny.toml says
+    The waiting messages (not taken, so nothing changes), grouped by family as docs/distributed/rodiny/rodiny.toml says
     (lamac_dashboard.family_of_name), with their count and first lines. Until 29 Oct 2026 the family was the name
     up to its first `_`: geo_readback3d sat among the geo_readback2e lines of `geo`, its line was not among the
     three shown and the controller added it a second time. One job by its whole name: `where`.

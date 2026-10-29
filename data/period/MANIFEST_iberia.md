@@ -4,7 +4,7 @@
 
 Manifest pokrývá skupiny `aljamiado`, `aragonese`, `castilian`, `judeocastilian`, `leonese`, `navarro` a `portuguese`; všech 100 souborů těchto skupin na disku v manifestu je a žádná položka bez souboru tu není.
 
-| skupina | souborů | slov (`\w+`, jako v `data/JAZYKY.md`) | slov (`wc -w`) | do skenů |
+| skupina | souborů | slov (`\w+`, jako v `docs/distributed/korpusy/jazyky_skupiny.md`) | slov (`wc -w`) | do skenů |
 |---|---|---|---|---|
 | aljamiado | 1 | 171330 | 171367 | 1 |
 | aragonese | 15 | 2973144 | 3127360 | 15 |
@@ -17,7 +17,7 @@ Manifest pokrývá skupiny `aljamiado`, `aragonese`, `castilian`, `judeocastilia
 
 Počty slov v manifestu (tabulka Files i Totals) jsou regex `\w+` a sedí s diskem u každého souboru; proto `wc -w` dává u kastilských skupin (`aragonese`, `castilian`, `judeocastilian`, `leonese`, `navarro`) o 5 až 9 % víc (samostatné interpunkční znaky přepisu `/`, `;`, `&`, `¶` jsou pro něj slova) a u `portuguese` o 1 % míň. Žádný počet jsem neměnila.
 
-Čtenáři: skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`) berou každý text s aspoň 12 000 slovy (sloupec „do skenů“), vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`) berou 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech; přehled je v `data/JAZYKY.md`.
+Čtenáři: skeny po jednotlivých textech (`lm_scan.py`, `burst_scan.py`) berou každý text s aspoň 12 000 slovy (sloupec „do skenů“), vzorky po skupinách (`period_battery.load_period_samples`: `ending_typology.py`, `parts_hmm.py`, `bruteforce.py`) berou 30 000 slov na skupinu, stejný díl z každého díla, v kusech po 2 000 slovech; přehled je v `docs/distributed/korpusy/jazyky_skupiny.md`.
 
 Iberian period corpora (Castilian, Aragonese, Portuguese, aljamiado, Judeo-Castilian). All files UTF-8, line breaks kept, scholarly apparatus stripped. Word count = regex `\w+` tokens.
 

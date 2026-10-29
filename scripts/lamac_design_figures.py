@@ -1,5 +1,5 @@
 """
-Schemes for remotefox/lamac_design.md: the breaker as agreed with RemoteFox on 13 Oct 2026, drawn.
+Schemes for docs/archiv/lamac_design_2026-10-15.md: the breaker as agreed with RemoteFox on 13 Oct 2026, drawn.
 
 Drawn   lamac_schema_tok.jpg       the flow: text -> units -> state of every unit -> key of that state -> letters
                                    -> score against a language, and the two places where a key is compared

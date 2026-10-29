@@ -3,10 +3,10 @@ The breakers' operations page, one static HTML file that reloads itself every 30
 live architecture picture (the controller, rfox_api's queue, kv and metrics, the machines with a honeycomb per core, the control
 plane's last order, read in one request), the machines (slots, memory,
 beat, pause) with their cores as a honeycomb, the core time and the queue over 24 hours (by topic or by family), what runs where. Then
-the families: a family is what docs/rodiny/rodiny.toml says (the first pattern that matches the job name,
+the families: a family is what docs/distributed/rodiny/rodiny.toml says (the first pattern that matches the job name,
 family_of_name: `kostra_p2v2_s8`, `hruba_cap1`, `f66r`; a name no pattern matches shows on top as an unregistered family), one table row each for those running or waiting, in the order the
 runners get to them (the topics in `voynich/priorita` order, then queue order): what runs on which machine,
-what waits under which topic, done / all, the last done, DLQ, the write-up in docs/rodiny. Done is counted
+what waits under which topic, done / all, the last done, DLQ, the write-up in docs/distributed/rodiny. Done is counted
 from checkpoint names alone (the store's list and data/checkpoints); the numbers so far are read from the
 checkpoints only for an active family the registry marks with `numbers`, folded to the best one. Finished families fold below.
 
@@ -61,7 +61,7 @@ RATE_WINDOW = 2 * 3600
 SUMMARY_VERSION = 3
 REFRESH_SECONDS = 30
 STORE_DOWN = "the store does not answer: nothing to show"
-WRITEUPS = "../site/d/docs/rodiny"
+WRITEUPS = "../site/d/docs/distributed/rodiny"
 TOP = 5
 CHART_WIDTH = 1100
 CHART_HEIGHT = 200
@@ -93,7 +93,7 @@ FLOW_HEX_RADIUS = 7.0
 FLOW_ORDER_ARGUMENT = 16
 
 
-FAMILY_DOCS = Path(__file__).resolve().parent.parent / "docs" / "rodiny"
+FAMILY_DOCS = Path(__file__).resolve().parent.parent / "docs" / "distributed" / "rodiny"
 JOB_OPTION = re.compile(r"--job (\S+)")
 SHARDS = re.compile(r"\d+of(\d+)")
 
@@ -108,7 +108,7 @@ REGISTRY = FAMILY_DOCS / "rodiny.toml"
 
 @dataclass(frozen=True)
 class Family:
-    """One family of the registry docs/rodiny/rodiny.toml: which job names it takes, its short title and the long description shown on hover, its write-up docs/rodiny/<writeup>.md, what it is (reads, control, old), whether its checkpoints carry numbers worth summarising, and its assumptions: what RemoteFox said (remotefox) apart from what an agent added or the code forced (agent)."""
+    """One family of the registry docs/distributed/rodiny/rodiny.toml: which job names it takes, its short title and the long description shown on hover, its write-up docs/distributed/rodiny/<writeup>.md, what it is (reads, control, old), whether its checkpoints carry numbers worth summarising, and its assumptions: what RemoteFox said (remotefox) apart from what an agent added or the code forced (agent)."""
 
     id: str
     pattern: re.Pattern
@@ -331,7 +331,7 @@ def unregistered_html(rows: dict[str, FamilyRow]) -> str:
     for key in sorted(k for k in rows if k.startswith(UNREGISTERED)):
         r = rows[key]
         jobs = sum(r.waiting.values()) + sum(r.running.values()) + r.dlq + len(r.done)
-        lines.append(f'<p class="line warn">{esc(family_title(key))}: {jobs:,} jobs (add a pattern to docs/rodiny/rodiny.toml)</p>')
+        lines.append(f'<p class="line warn">{esc(family_title(key))}: {jobs:,} jobs (add a pattern to docs/distributed/rodiny/rodiny.toml)</p>')
     return f"<section>{''.join(lines)}</section>" if lines else ""
 
 

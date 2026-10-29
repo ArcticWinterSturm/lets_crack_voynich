@@ -21,8 +21,8 @@ from metrics import STACKS
 from metrics import STUDIED
 from metrics import CZECH_STACKS
 
-OUT = Path("../docs/system/system.svg")
-PAGES = "docs/system"
+OUT = Path("../docs/distributed/korpusy/system.svg")
+PAGES = "docs/distributed/korpusy"
 WIDTH = 1000
 TOP = 64
 ROW = 66
