@@ -1,0 +1,1166 @@
+geo_readback3 registration of the runs: 165131a706072f9fce3a4a1bee4c8f68d8337ffe3fcc638a295bb7f336910148; sources units, bench orders tee/ete/eet, sh bench s|r|d|y, reading layer 9a070172ec6e
+geo_readback3 registration of the power: none; sources units, bench orders tee/ete/eet, sh bench s|r|d|y, reading layer 9a070172ec6e
+geo_readback3 registration of the power under qonly: 165131a706072f9fce3a4a1bee4c8f68d8337ffe3fcc638a295bb7f336910148; sources units, bench orders tee/ete/eet, sh bench s|r|d|y, reading layer 9a070172ec6e
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+wave 3 checkpoints: 685 files, the runs and the power each under one geo_readback3 registration; 2968 batches, 516672 machines; floor margin 50.0 bits; limit none
+CONTROL box.control 0.1: geo_readback3_floor 3aq4
+registered 2026-10-29T17:54:30Z before any measurement; rule sha256 bd3ea022da66b61204e22f7ee4e5ed49f463cd49fb30efa8efbdd5c5c60ba57a
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "geo_readback3.measure",
+ "measure sha256": "49bbc07b9885d0b4d18fbdf68eb22d6474d9627f273ff512de08776f9e1f2690",
+ "name": "geo_readback3_floor 3aq4",
+ "plant": null,
+ "rule": {
+  "changes": "registered 27 Oct 2026 before any measurement of wave 3 (no pool run, no f66r number of this space seen).\nHis words: 26 Oct (TODO P0, I225) „počet kroků kola, kdy točíš doprava/doleva, nebo z jakého kola čteš“; „co\n  následuje za i? … musí se měřit per stránku“. 27 Oct: „souhlasím s agentkou a otočením o počet i, právě tohle mě\n  mate [ain proti aiin], tak by to chtělo prověřit. nevím jestli vztáhnout to samý i na počet e“.\nThe controller's reading (not his words): ain / aiin are one sign of the wheel, the number of i the trace of a turn.\nThe agent's (axes, not his): the turn after the word by the last a unit's i (icount), its sense by the ending\n  (icount_nr, both assignments), by every e of the word (ecount; ch = 2, a bench's two e count: the run is not\n  readable under the canon's open bench order); the count made by the scribe from the wheel's piece (a + k i + n /\n  r, runs of free e as k e, benches as drawn), k = 1 + beak mod 3 (state) or 1 + the plain letter's row place mod 3\n  (place); click 1 row item or 17 (a quarter); iecount not built (one source makes i and e one number, I222).\nBefore the pool, known from wave 2 and taken over: the floor per machine from Timm's five seeds under the anchor,\n  the plants above it + 50, 10 power plants a class, (a) needs read >= 0.15; the check 'best machine is the plant's\n  batch but for the unit, a thread for a ruler' (geo_readback2_floor SHAPE_CHANGES: a ruler writes its first line,\n  the thread's); power plants under the anchor (wave 2's phase A read them without it); no sieve, no beside.\nThe distinction (beside, never a check): the plant's machine against its key without the count step (step none and\n  the word steps with the count as drawn; the count made but no turn) on the real wheel and 3 dealt wheels; a gap\n  <= 50 bits = the step not told apart there, reported per class as power.\nbefore the power under qonly (jobs geo_readback3c_3aq_power_qq_* / _qp_*: none of its plants seen), after\n  geo_readback3b's power ran with a piece that is q alone written as nothing (empty verbose words, letters that wrote\n  nothing; geo_readback_qonly_probe section 3). RemoteFox (28 Oct), asked what the scribe writes when the piece is q\n  alone, (a) nothing or (b) another piece: „mno, nevím. buď opíše q, nebo opíše kus“. The controller: an axis of two\n  values, nothing out. Taken over from geo_readback2 (its CHANGES of the same day, the agent's): qonly \"q\" writes the\n  piece as q, \"piece\" writes the piece one glyph further on (qokar's before pieces q -> qo: o), the reader inverts\n  each; the count step is untouched (q and o are no a unit and no e). This script's writer takes the value as\n  geo_readback2.write; qonly None = as geo_readback3b ran (run, plants and Timm unchanged bit for bit). The readers of\n  qonly read f66r and Timm otherwise than geo_readback3b's runs only where geo_readback2's do (the piece before; Timm\n  in verbose under \"q\"); f66r 3aq lies far below its T + 50 (excess -552 bits, above floor -602, T + 50 = 1611;\n  geo_readback3b_run.txt), so the power is told against those runs (geo_readback3_floor QONLY_CHANGES). Predicted:\n  both tables near geo_readback3b's power. Job names\n  geo_readback3c_3aq_power_qq_* and _qp_* (data/geo_readback3_power_qonly_jobs.txt), 2 x 64 parts as before.\nbefore wave 3 with the letter entered on ring 4 (space 3aq4, jobs geo_readback3d_3aq_*: no text of input 4 read in the\n  pool, no f66r number of input 4 seen; the local pass read the plants and Timm only). RemoteFox (TODO T120): 26 Oct,\n  the row of ring 2 „4× se opakuje a možná, jak přepisuješ slovo, jdeš do dalších kvadrantů“, ring 4\n  „taky má abecedu“; 28 Oct „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“. The axis input of geo_readback2 (its\n  CHANGES of the same day, the agent's: ring 4's alphabet of 17 signs on 30 items, the key of wave 2's kind, the item\n  under ring 2's pointer or the first after it, the row's glyph in front, static batches out). 3aq4 = 2aq4's blocks\n  (the batches of 2a entered on 4 that pick qokar) x the 16 count steps, kept() as 3aq (its endings read on the\n  lines of input 4): 2968 batches, 516 672 machines, 224 power classes. 3aq stays bit for bit (enter(\"3aq\"), the\n  default). The count source place is the letter's place in ring 4's alphabet. Plants: plantC4 as in 3aq entered on\n  4; plantC1 (T3), plantC2 (beak T234), plantC3 (T3) cannot pick qokar on 4 or are static there: the same steps,\n  keys and units on T4 (C1), the shape beak on T34 (C2), T234 (C3). The checks as registered. Beside the count step's\n  distinction, the one from input 2 (geo_readback2.input2_distinction: the plant read by its batch and key with the\n  letter on the row, 3 conditioned dealt wheels each; gap > 50 bits or input 2 cannot pick qokar = told apart), a\n  share per class. Runs as geo_readback3b (qonly None), the power under qonly q and piece as geo_readback3c; the\n  verdict by geo_readback3_floor.py --space 3aq4 under a registration of its own. Predicted: as 3aq's controls, the\n  input 2 twins far below; f66r inside the nulls. Job names geo_readback3d_3aq_* (data/geo_readback3d_*_jobs.txt).\nbefore the power of 3aq under qonly ran (geo_readback3 power --qonly q / piece, jobs geo_readback3c_3aq_power_qq_*\n  and _qp_*: none of its plants seen), after geo_readback3b's power (a piece that is q alone written as nothing: empty\n  verbose words) and RemoteFox's answer of 28 Oct (\"mno, nevím. buď opíše q, nebo opíše kus\"; geo_readback3's\n  CHANGES). The checkpoints are told apart by kind: the runs (Timm, the full plants, f66r), the power as\n  geo_readback3b ran it and the power under qonly (both values), each under one registration (they need not be one),\n  the power records split by qonly. Each value of qonly gets a power table of its own with its words, told against the same T + 50\n  and floors from the runs; the power without qonly stays beside without a word when a value is given. Nothing else\n  changes. Bound, registered with the axis: the readers of qonly read f66r and Timm otherwise than the runs' legacy\n  reader only where geo_readback2's do (the piece before, and under \"q\" Timm in verbose; geo_readback_qonly_probe\n  section 4 on 2aq: f66r excess up to 37 bits, Timm floor up to 65), far inside f66r 3aq's distance to T + 50 (excess\n  -552 bits, above floor -602).\nbefore wave 3 with the letter entered on ring 4 ran (geo_readback3 --space 3aq4, jobs geo_readback3d_3aq_*: no text of\n  input 4 read in the pool, no f66r number of input 4 seen; geo_readback3's CHANGES of 28 Oct, his words of TODO T120).\n  --space 3aq4: the verdict of input 4 on its own, under a registration of its own (the box named geo_readback3_floor\n  3aq4), over 3aq4's checkpoints only (any other space refused; and 3aq's verdict refuses input 4's). Beside, never a\n  check (his „spíš na 2“): every full plant read by its twin with the letter on the row (geo_readback2_floor.\n  twin_report), and per power class the share told apart from input 2 (geo_readback2.told_apart) next to the share\n  told apart from no count step. Nothing else changes: measure, checks, T, floors and words as for 3aq.",
+  "checks": [
+   {
+    "candidates": [
+     "plantC1",
+     "plantC2",
+     "plantC3",
+     "plantC4"
+    ],
+    "condition": "excess > 0",
+    "name": "plants above the dealt wheels",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plantC1",
+     "plantC2",
+     "plantC3",
+     "plantC4"
+    ],
+    "condition": "same but unit, ruler as thread >= 1",
+    "name": "best machine is the plant's batch but for the unit, a thread for a ruler",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plantC1",
+     "plantC2",
+     "plantC3",
+     "plantC4"
+    ],
+    "condition": "read back >= 0.15",
+    "name": "plants read back",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plantC1",
+     "plantC2",
+     "plantC3",
+     "plantC4"
+    ],
+    "condition": "above floor > 0",
+    "name": "plants above their floor + 50",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "timm held out",
+     "timm2 held out",
+     "timm3 held out",
+     "timm4 held out",
+     "timm5 held out"
+    ],
+    "condition": "above floor <= 0",
+    "name": "Timm held out below the other seeds' floor + 50",
+    "summary": "every"
+   }
+  ],
+  "holds": "candidate >= 1",
+  "power": null,
+  "prediction": "(a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),\n    the best of them explaining >= 0.15 of f66r's words (read; Fable: an excess without reading is no reading) = a\n    candidate reading: it goes to the labels (the second witness) and f66r is printed decoded, line by line, for\n    the eyes;\n(b) nothing above the floor where the power is >= 0.8 = \"no\" for those combinations (the classes listed as 'no'):\n    \"no for a nearly complete cipher\" (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3\n    to 0.8) the power is not measured and every class is below resolution there;\n(c) nothing above the floor where the power is < 0.8 = below resolution for those combinations (not 'no').\nthe full plants far above their dealt wheels, the best machine of each its batch but for the unit, read back\n  0.2-0.5; plantC4 (ecount: the e of every piece set by the letter's place) the strongest distinction, the i steps\n  weaker: the a family is a few pieces of the wheel (aiin x 7, aiir x 1), most words turn by nothing;\nTimm under the anchor: the floor as in 2aq (the same texts);\npower per class: as 2aq's step none where the count rarely turns (icount, output ring 1 only), the distinction\n  small there; higher with ecount; click 17 moves more of the wheel than click 1;\nf66r: inside the nulls (excess < 0) in most classes.\nPer class: power = the share of its 10 power plants whose machine's excess over its 10 dealt wheels less\n  its Timm floor clears T + 50 bits, T = the largest null G of f66r's three families, the full plants and Timm's\n  seeds; 'no' where f66r is not (a) and power >= 0.8, else 'below resolution'; told apart = the share whose gap\n  to no step > 50 bits.",
+  "show": [
+   "G",
+   "excess",
+   "above floor",
+   "candidate",
+   "rank",
+   "true rank",
+   "true gap",
+   "same but unit, ruler as thread",
+   "read back",
+   "read",
+   "gap to no step"
+  ]
+ },
+ "script": "geo_readback3_floor.py",
+ "script sha256": "6d15003300ed98a4d5e4816103f16fda4e76ca136b517266de92136c96ac8115",
+ "seed": 2710,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  (a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
+      the best of them explaining >= 0.15 of f66r's words (read; Fable: an excess without reading is no reading) = a
+      candidate reading: it goes to the labels (the second witness) and f66r is printed decoded, line by line, for
+      the eyes;
+  (b) nothing above the floor where the power is >= 0.8 = "no" for those combinations (the classes listed as 'no'):
+      "no for a nearly complete cipher" (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3
+      to 0.8) the power is not measured and every class is below resolution there;
+  (c) nothing above the floor where the power is < 0.8 = below resolution for those combinations (not 'no').
+  the full plants far above their dealt wheels, the best machine of each its batch but for the unit, read back
+    0.2-0.5; plantC4 (ecount: the e of every piece set by the letter's place) the strongest distinction, the i steps
+    weaker: the a family is a few pieces of the wheel (aiin x 7, aiir x 1), most words turn by nothing;
+  Timm under the anchor: the floor as in 2aq (the same texts);
+  power per class: as 2aq's step none where the count rarely turns (icount, output ring 1 only), the distinction
+    small there; higher with ecount; click 17 moves more of the wheel than click 1;
+  f66r: inside the nulls (excess < 0) in most classes.
+  Per class: power = the share of its 10 power plants whose machine's excess over its 10 dealt wheels less
+    its Timm floor clears T + 50 bits, T = the largest null G of f66r's three families, the full plants and Timm's
+    seeds; 'no' where f66r is not (a) and power >= 0.8, else 'below resolution'; told apart = the share whose gap
+    to no step > 50 bits.
+changes of the tool after an earlier look (known before this run):
+  registered 27 Oct 2026 before any measurement of wave 3 (no pool run, no f66r number of this space seen).
+  His words: 26 Oct (TODO P0, I225) „počet kroků kola, kdy točíš doprava/doleva, nebo z jakého kola čteš“; „co
+    následuje za i? … musí se měřit per stránku“. 27 Oct: „souhlasím s agentkou a otočením o počet i, právě tohle mě
+    mate [ain proti aiin], tak by to chtělo prověřit. nevím jestli vztáhnout to samý i na počet e“.
+  The controller's reading (not his words): ain / aiin are one sign of the wheel, the number of i the trace of a turn.
+  The agent's (axes, not his): the turn after the word by the last a unit's i (icount), its sense by the ending
+    (icount_nr, both assignments), by every e of the word (ecount; ch = 2, a bench's two e count: the run is not
+    readable under the canon's open bench order); the count made by the scribe from the wheel's piece (a + k i + n /
+    r, runs of free e as k e, benches as drawn), k = 1 + beak mod 3 (state) or 1 + the plain letter's row place mod 3
+    (place); click 1 row item or 17 (a quarter); iecount not built (one source makes i and e one number, I222).
+  Before the pool, known from wave 2 and taken over: the floor per machine from Timm's five seeds under the anchor,
+    the plants above it + 50, 10 power plants a class, (a) needs read >= 0.15; the check 'best machine is the plant's
+    batch but for the unit, a thread for a ruler' (geo_readback2_floor SHAPE_CHANGES: a ruler writes its first line,
+    the thread's); power plants under the anchor (wave 2's phase A read them without it); no sieve, no beside.
+  The distinction (beside, never a check): the plant's machine against its key without the count step (step none and
+    the word steps with the count as drawn; the count made but no turn) on the real wheel and 3 dealt wheels; a gap
+    <= 50 bits = the step not told apart there, reported per class as power.
+  before the power under qonly (jobs geo_readback3c_3aq_power_qq_* / _qp_*: none of its plants seen), after
+    geo_readback3b's power ran with a piece that is q alone written as nothing (empty verbose words, letters that wrote
+    nothing; geo_readback_qonly_probe section 3). RemoteFox (28 Oct), asked what the scribe writes when the piece is q
+    alone, (a) nothing or (b) another piece: „mno, nevím. buď opíše q, nebo opíše kus“. The controller: an axis of two
+    values, nothing out. Taken over from geo_readback2 (its CHANGES of the same day, the agent's): qonly "q" writes the
+    piece as q, "piece" writes the piece one glyph further on (qokar's before pieces q -> qo: o), the reader inverts
+    each; the count step is untouched (q and o are no a unit and no e). This script's writer takes the value as
+    geo_readback2.write; qonly None = as geo_readback3b ran (run, plants and Timm unchanged bit for bit). The readers of
+    qonly read f66r and Timm otherwise than geo_readback3b's runs only where geo_readback2's do (the piece before; Timm
+    in verbose under "q"); f66r 3aq lies far below its T + 50 (excess -552 bits, above floor -602, T + 50 = 1611;
+    geo_readback3b_run.txt), so the power is told against those runs (geo_readback3_floor QONLY_CHANGES). Predicted:
+    both tables near geo_readback3b's power. Job names
+    geo_readback3c_3aq_power_qq_* and _qp_* (data/geo_readback3_power_qonly_jobs.txt), 2 x 64 parts as before.
+  before wave 3 with the letter entered on ring 4 (space 3aq4, jobs geo_readback3d_3aq_*: no text of input 4 read in the
+    pool, no f66r number of input 4 seen; the local pass read the plants and Timm only). RemoteFox (TODO T120): 26 Oct,
+    the row of ring 2 „4× se opakuje a možná, jak přepisuješ slovo, jdeš do dalších kvadrantů“, ring 4
+    „taky má abecedu“; 28 Oct „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“. The axis input of geo_readback2 (its
+    CHANGES of the same day, the agent's: ring 4's alphabet of 17 signs on 30 items, the key of wave 2's kind, the item
+    under ring 2's pointer or the first after it, the row's glyph in front, static batches out). 3aq4 = 2aq4's blocks
+    (the batches of 2a entered on 4 that pick qokar) x the 16 count steps, kept() as 3aq (its endings read on the
+    lines of input 4): 2968 batches, 516 672 machines, 224 power classes. 3aq stays bit for bit (enter("3aq"), the
+    default). The count source place is the letter's place in ring 4's alphabet. Plants: plantC4 as in 3aq entered on
+    4; plantC1 (T3), plantC2 (beak T234), plantC3 (T3) cannot pick qokar on 4 or are static there: the same steps,
+    keys and units on T4 (C1), the shape beak on T34 (C2), T234 (C3). The checks as registered. Beside the count step's
+    distinction, the one from input 2 (geo_readback2.input2_distinction: the plant read by its batch and key with the
+    letter on the row, 3 conditioned dealt wheels each; gap > 50 bits or input 2 cannot pick qokar = told apart), a
+    share per class. Runs as geo_readback3b (qonly None), the power under qonly q and piece as geo_readback3c; the
+    verdict by geo_readback3_floor.py --space 3aq4 under a registration of its own. Predicted: as 3aq's controls, the
+    input 2 twins far below; f66r inside the nulls. Job names geo_readback3d_3aq_* (data/geo_readback3d_*_jobs.txt).
+  before the power of 3aq under qonly ran (geo_readback3 power --qonly q / piece, jobs geo_readback3c_3aq_power_qq_*
+    and _qp_*: none of its plants seen), after geo_readback3b's power (a piece that is q alone written as nothing: empty
+    verbose words) and RemoteFox's answer of 28 Oct ("mno, nevím. buď opíše q, nebo opíše kus"; geo_readback3's
+    CHANGES). The checkpoints are told apart by kind: the runs (Timm, the full plants, f66r), the power as
+    geo_readback3b ran it and the power under qonly (both values), each under one registration (they need not be one),
+    the power records split by qonly. Each value of qonly gets a power table of its own with its words, told against the same T + 50
+    and floors from the runs; the power without qonly stays beside without a word when a value is given. Nothing else
+    changes. Bound, registered with the axis: the readers of qonly read f66r and Timm otherwise than the runs' legacy
+    reader only where geo_readback2's do (the piece before, and under "q" Timm in verbose; geo_readback_qonly_probe
+    section 4 on 2aq: f66r excess up to 37 bits, Timm floor up to 65), far inside f66r 3aq's distance to T + 50 (excess
+    -552 bits, above floor -602).
+  before wave 3 with the letter entered on ring 4 ran (geo_readback3 --space 3aq4, jobs geo_readback3d_3aq_*: no text of
+    input 4 read in the pool, no f66r number of input 4 seen; geo_readback3's CHANGES of 28 Oct, his words of TODO T120).
+    --space 3aq4: the verdict of input 4 on its own, under a registration of its own (the box named geo_readback3_floor
+    3aq4), over 3aq4's checkpoints only (any other space refused; and 3aq's verdict refuses input 4's). Beside, never a
+    check (his „spíš na 2“): every full plant read by its twin with the letter on the row (geo_readback2_floor.
+    twin_report), and per power class the share told apart from input 2 (geo_readback2.told_apart) next to the share
+    told apart from no count step. Nothing else changes: measure, checks, T, floors and words as for 3aq.
+(a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
+    the best of them explaining >= 0.15 of f66r's words (read; Fable: an excess without reading is no reading) = a
+    candidate reading: it goes to the labels (the second witness) and f66r is printed decoded, line by line, for
+    the eyes;
+(b) nothing above the floor where the power is >= 0.8 = "no" for those combinations (the classes listed as 'no'):
+    "no for a nearly complete cipher" (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3
+    to 0.8) the power is not measured and every class is below resolution there;
+(c) nothing above the floor where the power is < 0.8 = below resolution for those combinations (not 'no').
+
+timm (anchor): G wheel 782.783, null G max wheel 1150.728, G 782.783, G raw 782.783, excess -367.944, above floor -417.944, candidate 0, rank 8, best letter thread before step icount_nr [i from place n- r+ x1] T234 in 4 out alt31 | line order lone next cw origin 10, read 0.910
+timm2 (anchor): G wheel 925.689, null G max wheel 1196.694, G 925.689, G raw 925.689, excess -271.006, above floor -321.006, candidate 0, rank 4, best letter beak before step icount [i from state x1] T34 in 4 out r1 | line place lone next cw origin 13, read 0.796
+timm3 (anchor): G wheel 425.011, null G max wheel 832.262, G 425.011, G raw 425.011, excess -407.251, above floor -457.251, candidate 0, rank 6, best letter ruler before step icount_nr [i from place n+ r- x1] T234 r1beak 195 in 4 out alt13 | line place lone reset ccw origin 13, read 0.804
+timm4 (anchor): G wheel 377.574, null G max wheel 693.765, G 377.574, G raw 377.574, excess -316.190, above floor -366.190, candidate 0, rank 8, best letter ruler before step ecount [e from place x1] T234 r1beak 195 in 4 out alt31 | line place lone reset ccw origin 16, read 0.957
+timm5 (anchor): G wheel 388.640, null G max wheel 602.027, G 388.640, G raw 388.640, excess -213.386, above floor -263.386, candidate 0, rank 4, best letter ruler before step ecount [e from place x1] T234 r1beak 332 in 4 out alt31 | line place lone reset ccw origin 16, read 0.925
+timm held out against the other four seeds' floor: G 600.332, excess -550.396, above floor -600.396
+timm2 held out against the other four seeds' floor: G 837.842, excess -358.853, above floor -408.853
+timm3 held out against the other four seeds' floor: G 303.991, excess -528.271, above floor -578.271
+timm4 held out against the other four seeds' floor: G 183.950, excess -509.815, above floor -559.815
+timm5 held out against the other four seeds' floor: G 205.115, excess -396.912, above floor -446.912
+floor per machine (Timm under the anchor): median +27.8, 90 % +171.7, max +925.7 bits; Timm feeds most:
+      +925.7  letter beak before step icount [i from state x1] T34 in 4 out r1 | line place lone next cw origin 13
+      +925.7  letter beak before step icount [i from place x1] T34 in 4 out r1 | line place lone next cw origin 13
+      +905.5  letter beak before step icount [i from state x1] T34 in 4 out r1 | line place lone reset cw origin 13
+      +905.5  letter beak before step icount [i from place x1] T34 in 4 out r1 | line place lone reset cw origin 13
+      +896.7  letter beak before step icount [i from place x1] T34 in 4 out r1 | line place lone next ccw origin 6
+
+plantC1 (true machine: letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone next cw origin 7): G wheel 2683.995, null G max wheel 1189.389, G 2683.995, G raw 2652.479, excess 1494.605, above floor 1444.605, candidate 1, rank 1, best letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone next cw origin 7, read 0.953, same but unit, ruler as thread 1, true rank 1, true gap 0.000, read back 0.729, gap to no step 614.070
+  distinction (excess over 3 dealt wheels, bits): own +2781.1, none +1875.4, length +26.9, wordlast +305.2, cipherlast +243.8, cipherclass +1760.2, none [i from state, no turn] +2167.0, gap +614.1
+  input 2 twin (beside; 3 dealt wheels each): own +2781.1 bits, input 2 +315.0, gap +2466.1; told apart: yes
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+    2684.0   -31.5  0.95    4000.1  letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone next cw origin 7  <- true
+    2683.9   -31.4  0.95    4000.1  letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone reset cw origin 7
+    2562.2   -35.1  0.94    3856.7  letter thread whole step icount [i from place x1] T4 in 4 out alt13 | line place lone next cw origin 7
+    2562.1   -35.0  0.94    3856.7  letter thread whole step icount [i from place x1] T4 in 4 out alt13 | line place lone reset cw origin 7
+    2550.1   -40.7  0.95    3865.8  letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone next ccw origin 6
+    2548.3   -38.9  0.95    3865.8  letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone reset ccw origin 6
+    2546.7   -37.7  0.96    3865.5  letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone reset ccw origin 2
+    2545.7   -36.7  0.96    3865.5  letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone next ccw origin 2
+    2545.0   -21.5  0.95    3857.8  letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone next cw origin 11
+    2543.6   -20.1  0.95    3857.8  letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone reset cw origin 11
+
+plantC2 (true machine: letter beak whole step icount_nr [i from place n+ r- x17] T34 in 4 out alt13 | block place lone reset ccw): G wheel 2693.794, null G max wheel 1230.094, G 2693.794, G raw 2591.026, excess 1463.700, above floor 1413.700, candidate 1, rank 1, best letter beak whole step icount_nr [i from place n+ r- x17] T34 in 4 out alt13 | block place lone next ccw, read 0.965, same but unit, ruler as thread 1, true rank 3, true gap 1.853, read back 0.778, gap to no step 526.748
+  distinction (excess over 3 dealt wheels, bits): own +2417.3, none +1649.9, length +1506.5, wordlast +1377.4, cipherlast +1521.7, cipherclass +1649.6, none [i from place, no turn] +1890.5, gap +526.7
+  input 2 twin (beside; 3 dealt wheels each): own +2417.3 bits, input 2 +136.6, gap +2280.7; told apart: yes
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+    2693.8  -102.8  0.96    3790.7  letter beak whole step icount_nr [i from place n+ r- x17] T34 in 4 out alt13 | block place lone next ccw
+    2692.7  -101.7  0.96    3790.7  letter beak whole step icount [i from place x17] T34 in 4 out alt13 | block place lone next ccw
+    2691.9  -100.9  0.96    3790.7  letter beak whole step icount_nr [i from place n+ r- x17] T34 in 4 out alt13 | block place lone reset ccw  <- true
+    2691.0  -100.0  0.96    3790.7  letter beak whole step icount [i from place x17] T34 in 4 out alt13 | block place lone reset ccw
+    2308.9  -173.9  0.94    3335.1  letter beak whole step icount [i from place x17] T34 in 4 out alt13 | line place lone next cw origin 16
+    2307.4  -172.4  0.94    3335.1  letter beak whole step icount [i from place x17] T34 in 4 out alt13 | line place lone reset cw origin 16
+    2307.3  -172.3  0.94    3335.1  letter beak whole step icount_nr [i from place n+ r- x17] T34 in 4 out alt13 | line place lone next cw origin 16
+    2307.1  -172.2  0.94    3335.1  letter beak whole step icount_nr [i from place n+ r- x17] T34 in 4 out alt13 | line place lone reset cw origin 16
+    2297.5   -96.2  0.90    3295.6  letter beak whole step icount_nr [i from state n+ r- x17] T34 in 4 out alt13 | block place lone next ccw
+    2296.4   -95.1  0.90    3295.6  letter beak whole step icount [i from state x17] T34 in 4 out alt13 | block place lone next ccw
+
+plantC3 (true machine: verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next cw origin 12): G wheel 2504.228, null G max wheel 825.656, G 2504.228, G raw 2502.711, excess 1678.571, above floor 1628.571, candidate 1, rank 1, best verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next cw origin 12, read 0.957, same but unit, ruler as thread 1, true rank 1, true gap 0.000, read back 0.819, gap to no step 1680.432
+  distinction (excess over 3 dealt wheels, bits): own +2427.9, none +718.3, length +747.4, wordlast +739.9, cipherlast +687.9, cipherclass +723.6, none [i from state, no turn] +719.9, gap +1680.4
+  input 2 twin (beside; 3 dealt wheels each): own +2427.9 bits, input 2 cannot pick qokar on the real wheel; told apart: yes
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+    2504.2    -1.5  0.96    2998.2  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next cw origin 12  <- true
+    2444.9     1.3  0.95    2961.8  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone reset cw origin 12
+    2404.9    -4.6  0.96    2839.2  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next cw origin 8
+    2383.8     6.6  0.96    2864.4  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next ccw origin 3
+    2370.7     2.2  0.96    2850.8  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next ccw origin 7
+    2360.6    56.2  0.96    3027.1  verbose thread before step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next cw origin 12
+    2357.5    -8.1  0.95    2803.6  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone reset cw origin 8
+    2334.2     6.6  0.95    2834.8  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone reset ccw origin 3
+    2327.5     1.3  0.96    2777.1  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next ccw origin 5
+    2326.1    18.7  0.95    2814.5  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next cw origin 6
+
+plantC4 (true machine: letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone reset ccw origin 3): G wheel 2805.411, null G max wheel 1109.931, G 2805.411, G raw 2737.020, excess 1695.480, above floor 1645.480, candidate 1, rank 1, best letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone next ccw origin 3, read 0.941, same but unit, ruler as thread 1, true rank 2, true gap 3.733, read back 0.833, gap to no step 1158.743
+  distinction (excess over 3 dealt wheels, bits): own +2619.2, none +812.4, length -33.7, wordlast +260.6, cipherlast +518.7, cipherclass +810.1, none [e from place, no turn] +1460.5, gap +1158.7
+  input 2 twin (beside; 3 dealt wheels each): own +2619.2 bits, input 2 +997.9, gap +1621.3; told apart: yes
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+    2805.4   -68.4  0.94    3647.3  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone next ccw origin 3
+    2801.7   -64.7  0.94    3647.3  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone reset ccw origin 3  <- true
+    2578.5   -88.9  0.94    3385.6  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone reset cw origin 8
+    2578.4   -88.8  0.94    3385.6  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone next cw origin 8
+    2527.5   -91.9  0.95    3377.2  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone next cw origin 12
+    2525.4   -89.9  0.95    3377.2  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone reset cw origin 12
+    2512.6  -100.5  0.94    3303.1  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone next ccw origin 5
+    2511.8   -77.8  0.95    3368.8  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone reset ccw origin 7
+    2511.7   -77.7  0.95    3368.8  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone next ccw origin 7
+    2505.8   -93.7  0.94    3303.1  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone reset ccw origin 5
+
+f66r 3aq4: G signs 200.780, null G max signs 288.166, G wheel 307.300, null G max wheel 805.872, G lines 214.509, null G max lines 336.470, G 307.300, G raw 457.232, excess -498.573, above floor -548.573, candidate 0, rank 21, best letter beak after step ecount [e from place x17] T34 in 4 out alt13 | line ring4 lone next cw origin 7, read 0.882
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     signs    wheel    lines   floor  read   log2 LR  machine
+     -14.1    307.3     -7.2  -105.0  0.88     588.6  letter beak after step ecount [e from place x17] T34 in 4 out alt13 | line ring4 lone next cw origin 7
+     -13.8    303.8     -9.0  -103.9  0.88     589.0  letter beak after step ecount [e from place x17] T34 in 4 out alt13 | line ring4 lone reset cw origin 7
+     -10.1    283.2     -8.7   -67.2  0.87     557.9  letter beak after step icount_nr [i from place n+ r- x17] T34 in 4 out alt13 | line ring4 lone reset cw origin 7
+     -17.4    273.2    -17.8   -67.3  0.87     548.9  letter beak after step icount_nr [i from place n+ r- x17] T34 in 4 out alt13 | line ring4 lone next cw origin 7
+      -4.9    270.3     -5.8   -63.3  0.88     553.6  letter beak after step icount_nr [i from place n- r+ x17] T34 in 4 out alt13 | line ring4 lone reset cw origin 7
+      -4.9    270.3     -5.8   -63.3  0.88     553.6  letter beak after step icount [i from place x17] T34 in 4 out alt13 | line ring4 lone reset cw origin 7
+      -7.5    266.0    -15.4   -94.7  0.88     552.5  letter beak after step ecount [e from place x17] T34 in 4 out alt13 | line order lone next cw origin 7
+      34.1    261.4     59.6   -62.6  0.82     516.7  letter thread before step icount_nr [i from place n+ r- x17] T34 in 4 out alt31 | line order lone next cw origin 16
+     -47.8    261.0    -41.5   -29.8  0.86     569.5  letter beak after step icount_nr [i from place n- r+ x1] T34 in 4 out alt13 | line ring4 lone next cw origin 7
+     -12.1    258.3    -14.1   -61.3  0.88     544.5  letter beak after step icount_nr [i from place n- r+ x17] T34 in 4 out alt13 | line ring4 lone next cw origin 7
+  languages (gain of the best language over Latin, best of 10 machines): real maltese +56.2 bits on letter ruler before step icount_nr [i from place n+ r- x17] T234 r1beak 332 in 4 out alt31 | line order lone next cw origin 16
+    signs: real above 10 of 20 draws; their largest gain +79.9
+    wheel: real above 15 of 20 draws; their largest gain +90.4
+    lines: real above 14 of 20 draws; their largest gain +80.1
+
+power under qonly q (QONLY_CHANGES): a piece that is q alone written as q, read under that value
+
+POWER 3aq4: 2240 power plants over 224 of 224 classes; T + 50 = 1280.1 bits; a cell = power / told apart
+  geometry out unit               icount:st icount_nr:st+ icount_nr:st-     ecount:st     icount:pl icount_nr:pl+ icount_nr:pl-     ecount:pl
+  T34 r1 letter                 0.8*/ 0.9     0.7 / 0.9     0.8*/ 0.9     0.5 / 1.0     0.7 / 1.0     0.6 / 1.0     0.8*/ 1.0     0.5 / 1.0  
+  T34 alt13 letter              0.7 / 1.0     0.6 / 0.8     1.0*/ 1.0     0.6 / 1.0     0.5 / 0.9     1.0*/ 1.0     0.5 / 1.0     0.9*/ 1.0  
+  T34 alt31 letter              1.0*/ 0.9     0.7 / 1.0     1.0*/ 1.0     0.4 / 1.0     0.6 / 1.0     0.7 / 0.9     0.8*/ 1.0     0.7 / 1.0  
+  T34 r1 verbose                0.7 / 1.0     0.7 / 0.9     0.7 / 1.0     0.5 / 1.0     0.5 / 0.8     0.9*/ 0.9     0.9*/ 0.8     0.9*/ 1.0  
+  T34 alt13 verbose             0.9*/ 0.9     0.7 / 1.0     1.0*/ 1.0     1.0*/ 1.0     0.8*/ 0.9     0.9*/ 0.9     0.9*/ 0.9     0.9*/ 1.0  
+  T34 alt31 verbose             0.8*/ 1.0     0.9*/ 1.0     0.7 / 1.0     0.9*/ 1.0     0.8*/ 1.0     0.9*/ 0.8     0.8*/ 0.9     0.7 / 1.0  
+  T4 alt13 letter               0.3 / 1.0     0.8*/ 1.0     0.7 / 1.0     0.7 / 1.0     0.4 / 0.9     0.5 / 0.9     0.7 / 1.0     0.4 / 1.0  
+  T4 alt31 letter               0.8*/ 1.0     0.6 / 1.0     0.9*/ 1.0     0.7 / 1.0     0.5 / 1.0     0.3 / 1.0     0.4 / 1.0     0.5 / 1.0  
+  T4 alt13 verbose              0.7 / 1.0     0.8*/ 1.0     0.7 / 1.0     0.7 / 1.0     0.6 / 1.0     0.7 / 1.0     0.7 / 1.0     0.8*/ 1.0  
+  T4 alt31 verbose              0.6 / 1.0     0.8*/ 1.0     0.7 / 1.0     0.9*/ 1.0     0.8*/ 1.0     0.9*/ 1.0     0.5 / 1.0     0.8*/ 1.0  
+  T234 r1 letter                0.7 / 0.9     0.4 / 0.9     0.6 / 0.9     0.7 / 1.0     0.6 / 1.0     0.6 / 1.0     0.6 / 1.0     0.7 / 1.0  
+  T234/332 r1 letter            0.5 / 1.0     0.6 / 0.9     0.5 / 1.0     0.6 / 1.0     0.5 / 1.0     0.5 / 0.9     0.3 / 1.0     0.6 / 1.0  
+  T234/195 r1 letter            0.5 / 0.8     0.6 / 1.0     0.6 / 1.0     0.7 / 1.0     0.4 / 0.9     0.7 / 0.9     0.3 / 0.8     0.9*/ 1.0  
+  T234 alt13 letter             0.6 / 1.0     0.3 / 1.0     0.3 / 0.9     1.0*/ 1.0     0.7 / 1.0     0.6 / 0.9     0.7 / 1.0     0.6 / 0.9  
+  T234/332 alt13 letter         0.6 / 1.0     0.6 / 1.0     0.5 / 1.0     0.7 / 1.0     0.5 / 1.0     0.1 / 1.0     0.6 / 1.0     0.5 / 1.0  
+  T234/195 alt13 letter         0.4 / 1.0     0.4 / 1.0     0.5 / 1.0     0.5 / 1.0     0.6 / 1.0     0.6 / 1.0     0.7 / 0.9     0.6 / 1.0  
+  T234 alt31 letter             0.5 / 1.0     0.5 / 1.0     0.5 / 1.0     0.5 / 1.0     0.3 / 1.0     0.5 / 1.0     0.8*/ 1.0     0.5 / 1.0  
+  T234/332 alt31 letter         0.6 / 1.0     0.6 / 1.0     0.5 / 1.0     0.5 / 1.0     0.7 / 1.0     0.5 / 1.0     0.2 / 1.0     0.7 / 1.0  
+  T234/195 alt31 letter         0.5 / 1.0     0.7 / 1.0     0.5 / 1.0     0.7 / 1.0     0.4 / 0.9     0.4 / 1.0     0.4 / 1.0     0.4 / 1.0  
+  T234 r1 verbose               0.7 / 1.0     0.8*/ 1.0     0.8*/ 1.0     1.0*/ 1.0     0.7 / 1.0     0.6 / 1.0     0.9*/ 1.0     0.6 / 1.0  
+  T234/332 r1 verbose           0.6 / 1.0     0.7 / 1.0     0.4 / 1.0     0.7 / 1.0     0.9*/ 1.0     0.5 / 1.0     0.7 / 1.0     0.9*/ 1.0  
+  T234/195 r1 verbose           0.6 / 1.0     0.4 / 0.8     0.7 / 1.0     0.3 / 1.0     0.9*/ 1.0     0.3 / 1.0     0.7 / 0.8     0.6 / 1.0  
+  T234 alt13 verbose            0.4 / 1.0     0.9*/ 1.0     0.8*/ 1.0     0.6 / 1.0     0.5 / 0.9     0.7 / 1.0     1.0*/ 1.0     0.6 / 1.0  
+  T234/332 alt13 verbose        0.7 / 1.0     0.9*/ 1.0     0.7 / 1.0     0.7 / 1.0     0.5 / 1.0     0.7 / 1.0     0.7 / 1.0     0.9*/ 1.0  
+  T234/195 alt13 verbose        0.8*/ 1.0     0.7 / 1.0     0.5 / 1.0     0.6 / 1.0     0.8*/ 0.9     0.9*/ 0.9     0.7 / 0.9     0.8*/ 1.0  
+  T234 alt31 verbose            0.9*/ 1.0     0.5 / 1.0     0.7 / 0.9     0.6 / 1.0     0.7 / 1.0     0.9*/ 1.0     0.9*/ 1.0     0.7 / 1.0  
+  T234/332 alt31 verbose        0.9*/ 1.0     0.6 / 1.0     0.8*/ 1.0     0.9*/ 1.0     0.6 / 1.0     0.3 / 1.0     0.7 / 1.0     0.7 / 1.0  
+  T234/195 alt31 verbose        0.8*/ 1.0     0.7 / 1.0     0.8*/ 1.0     0.9*/ 1.0     0.8*/ 1.0     0.9*/ 1.0     0.9*/ 1.0     0.9*/ 1.0  
+  * = 'no' (f66r not (a), power >= 0.8); classes: no 67, below 157
+  told apart < 0.8 = the count step there is not told from the same key without it (step none, the word steps, the count without the turn): the axis is indistinguishable in that class, a statement of power
+  by click x shape x piece (drawn per plant): x1 beak after 1.00 of 19, x1 beak before 0.67 of 18, x1 beak whole 1.00 of 20, x1 ruler after 0.12 of 165, x1 ruler before 0.07 of 180, x1 ruler whole 0.69 of 179, x1 thread after 1.00 of 157, x1 thread before 0.99 of 171, x1 thread whole 1.00 of 186, x17 beak after 1.00 of 38, x17 beak before 0.83 of 29, x17 beak whole 1.00 of 32, x17 ruler after 0.14 of 192, x17 ruler before 0.10 of 166, x17 ruler whole 0.65 of 187, x17 thread after 1.00 of 148, x17 thread before 0.99 of 182, x17 thread whole 1.00 of 171
+  told apart from input 2 (the letter on the row; gap > 50 bits or input 2 cannot pick qokar): 224 of 224 classes >= 0.8, plants 2240 of 2240; below 0.8: none
+  read back median 0.74; gap to no step median +562.0 bits; seconds a plant median 35
+
+power under qonly piece (QONLY_CHANGES): a piece that is q alone written as the piece one glyph further on, read under that value
+
+POWER 3aq4: 2240 power plants over 224 of 224 classes; T + 50 = 1280.1 bits; a cell = power / told apart
+  geometry out unit               icount:st icount_nr:st+ icount_nr:st-     ecount:st     icount:pl icount_nr:pl+ icount_nr:pl-     ecount:pl
+  T34 r1 letter                 0.8*/ 0.9     0.7 / 0.9     0.8*/ 1.0     0.5 / 1.0     0.7 / 1.0     0.6 / 1.0     0.8*/ 1.0     0.5 / 1.0  
+  T34 alt13 letter              0.7 / 1.0     0.6 / 0.8     1.0*/ 1.0     0.7 / 1.0     0.5 / 0.9     1.0*/ 1.0     0.5 / 1.0     0.9*/ 1.0  
+  T34 alt31 letter              1.0*/ 0.9     0.7 / 1.0     1.0*/ 1.0     0.4 / 1.0     0.6 / 1.0     0.7 / 0.9     0.8*/ 1.0     0.7 / 1.0  
+  T34 r1 verbose                0.7 / 1.0     0.7 / 0.9     0.7 / 1.0     0.5 / 1.0     0.5 / 0.8     0.9*/ 0.9     0.9*/ 0.8     0.9*/ 1.0  
+  T34 alt13 verbose             0.9*/ 0.9     0.7 / 1.0     1.0*/ 1.0     1.0*/ 1.0     0.8*/ 0.9     0.9*/ 0.9     0.9*/ 0.9     0.9*/ 1.0  
+  T34 alt31 verbose             0.8*/ 1.0     0.9*/ 1.0     0.7 / 1.0     0.9*/ 1.0     0.8*/ 1.0     0.9*/ 0.8     0.8*/ 0.9     0.7 / 1.0  
+  T4 alt13 letter               0.3 / 1.0     0.8*/ 1.0     0.7 / 1.0     0.7 / 1.0     0.4 / 0.9     0.5 / 0.9     0.7 / 1.0     0.4 / 1.0  
+  T4 alt31 letter               0.8*/ 1.0     0.6 / 1.0     0.9*/ 1.0     0.7 / 1.0     0.5 / 1.0     0.3 / 1.0     0.4 / 1.0     0.5 / 1.0  
+  T4 alt13 verbose              0.7 / 1.0     0.8*/ 1.0     0.7 / 1.0     0.7 / 1.0     0.6 / 1.0     0.7 / 1.0     0.7 / 1.0     0.8*/ 1.0  
+  T4 alt31 verbose              0.6 / 1.0     0.8*/ 1.0     0.7 / 1.0     0.9*/ 1.0     0.8*/ 1.0     0.9*/ 1.0     0.5 / 1.0     0.8*/ 1.0  
+  T234 r1 letter                0.7 / 0.9     0.4 / 0.9     0.6 / 1.0     0.7 / 1.0     0.6 / 1.0     0.6 / 1.0     0.6 / 1.0     0.7 / 1.0  
+  T234/332 r1 letter            0.5 / 1.0     0.6 / 0.9     0.5 / 1.0     0.6 / 1.0     0.5 / 1.0     0.5 / 0.9     0.3 / 1.0     0.6 / 1.0  
+  T234/195 r1 letter            0.5 / 0.8     0.6 / 1.0     0.6 / 1.0     0.7 / 1.0     0.4 / 0.9     0.7 / 0.9     0.3 / 0.8     0.9*/ 1.0  
+  T234 alt13 letter             0.6 / 1.0     0.3 / 1.0     0.3 / 0.9     1.0*/ 1.0     0.7 / 1.0     0.6 / 0.9     0.7 / 1.0     0.6 / 1.0  
+  T234/332 alt13 letter         0.6 / 1.0     0.6 / 1.0     0.5 / 1.0     0.7 / 1.0     0.5 / 1.0     0.1 / 1.0     0.6 / 1.0     0.5 / 1.0  
+  T234/195 alt13 letter         0.4 / 1.0     0.4 / 1.0     0.5 / 1.0     0.5 / 1.0     0.6 / 1.0     0.6 / 1.0     0.7 / 0.9     0.6 / 1.0  
+  T234 alt31 letter             0.5 / 1.0     0.5 / 1.0     0.5 / 1.0     0.5 / 1.0     0.3 / 1.0     0.5 / 1.0     0.8*/ 1.0     0.5 / 1.0  
+  T234/332 alt31 letter         0.6 / 1.0     0.6 / 1.0     0.5 / 1.0     0.5 / 1.0     0.7 / 1.0     0.5 / 1.0     0.2 / 1.0     0.7 / 1.0  
+  T234/195 alt31 letter         0.5 / 1.0     0.7 / 1.0     0.5 / 1.0     0.7 / 1.0     0.4 / 0.9     0.4 / 1.0     0.4 / 1.0     0.4 / 1.0  
+  T234 r1 verbose               0.7 / 1.0     0.8*/ 1.0     0.8*/ 1.0     1.0*/ 1.0     0.7 / 1.0     0.6 / 1.0     0.9*/ 1.0     0.6 / 1.0  
+  T234/332 r1 verbose           0.6 / 1.0     0.7 / 1.0     0.4 / 1.0     0.7 / 1.0     0.9*/ 1.0     0.5 / 1.0     0.7 / 1.0     0.9*/ 1.0  
+  T234/195 r1 verbose           0.6 / 1.0     0.4 / 0.8     0.7 / 1.0     0.2 / 1.0     0.9*/ 1.0     0.3 / 1.0     0.7 / 0.8     0.6 / 1.0  
+  T234 alt13 verbose            0.4 / 1.0     0.9*/ 1.0     0.8*/ 1.0     0.6 / 1.0     0.5 / 0.9     0.7 / 1.0     1.0*/ 1.0     0.6 / 1.0  
+  T234/332 alt13 verbose        0.7 / 1.0     0.9*/ 1.0     0.7 / 1.0     0.7 / 1.0     0.5 / 1.0     0.7 / 1.0     0.7 / 1.0     0.9*/ 1.0  
+  T234/195 alt13 verbose        0.8*/ 1.0     0.7 / 1.0     0.5 / 1.0     0.6 / 1.0     0.8*/ 0.9     0.9*/ 1.0     0.7 / 0.9     0.8*/ 1.0  
+  T234 alt31 verbose            0.9*/ 1.0     0.5 / 1.0     0.7 / 0.9     0.6 / 1.0     0.7 / 1.0     0.9*/ 1.0     0.9*/ 1.0     0.7 / 1.0  
+  T234/332 alt31 verbose        0.9*/ 1.0     0.6 / 1.0     0.8*/ 1.0     0.9*/ 1.0     0.6 / 1.0     0.2 / 1.0     0.7 / 1.0     0.7 / 1.0  
+  T234/195 alt31 verbose        0.8*/ 1.0     0.7 / 1.0     0.8*/ 1.0     0.9*/ 1.0     0.8*/ 1.0     0.9*/ 1.0     0.9*/ 1.0     0.9*/ 1.0  
+  * = 'no' (f66r not (a), power >= 0.8); classes: no 67, below 157
+  told apart < 0.8 = the count step there is not told from the same key without it (step none, the word steps, the count without the turn): the axis is indistinguishable in that class, a statement of power
+  by click x shape x piece (drawn per plant): x1 beak after 1.00 of 19, x1 beak before 0.67 of 18, x1 beak whole 1.00 of 20, x1 ruler after 0.12 of 165, x1 ruler before 0.07 of 180, x1 ruler whole 0.69 of 179, x1 thread after 1.00 of 157, x1 thread before 0.99 of 171, x1 thread whole 1.00 of 186, x17 beak after 1.00 of 38, x17 beak before 0.86 of 29, x17 beak whole 1.00 of 32, x17 ruler after 0.14 of 192, x17 ruler before 0.09 of 166, x17 ruler whole 0.65 of 187, x17 thread after 1.00 of 148, x17 thread before 0.99 of 182, x17 thread whole 1.00 of 171
+  told apart from input 2 (the letter on the row; gap > 50 bits or input 2 cannot pick qokar): 224 of 224 classes >= 0.8, plants 2240 of 2240; below 0.8: none
+  read back median 0.74; gap to no step median +566.8 bits; seconds a plant median 35
+
+winner on f66r: letter beak after step ecount [e from place x17] T34 in 4 out alt13 | line ring4 lone next cw origin 7
+  (e - F) on the full plants it did not write: plantC1 +70.1, plantC2 +1107.2, plantC3 +320.5, plantC4 +123.0; T + 50 = 1280.1
+  not (a); a reader of structure: no
+  the winner on f66r against its key without the count step (3 dealt wheels): own +256.2, none +268.5, length +146.6, wordlast +141.4, cipherlast +147.2, cipherclass +277.0, none [e from place, no turn] +267.4, gap -20.8
+
+reading of f66r for the eyes (sign | word = classes read; ? a slip):
+  #1 excess 307.3 bits: letter beak after step ecount [e from place x17] T34 in 4 out alt13 | line ring4 lone next cw origin 7; best language me (626.0, Latin 570.8)
+        y | p.d.aiin=g o.t.e.e.d.y=s o.p.e.e.e.d.y=to e.e.a.p=? e.e.e.f.e.e.y=d d.e.e.d.d.y=i y.p.e.e.e.s=e e.e.o.l.p.e.e.d=? o.k.e.d.al.s=as
+        o | s.air=? d.e.e.e.k.e.y=to q.o.k.e.e.d.ar=ud o.k.al=a o.k.e.d.y=tid q.o.k.e.e.d.y=d q.o.k.al=a o.k.e.d.y=tin q.o.k.d.e.e.d=?
+        s | y.k.d.e.e.e.d.y=hito e.e.a.d.y=n e.e.t.d.y=d q.o.k.e.e.s=or e.e.e.e.o=? o.k.e.e.o.d.y=uad e.e.e.k.e.e.y=e e.e.e.d.y=e e.e.e.e.k.y=e
+       sh | d.e.e.d.y=ur q.o.t.e.d.y=n e.e.d.y=d e.e.e.d.y=b q.o.t.e.d.al=otu e.e.e.e.p.e.o.r=n y.k.a.d.y=diur d.ar=e q.o.t.e.y=ur k.al.ar=ue
+        y | q.o.k.e.e.o.d.y=uan q.o.k.e.o.d.y=oun q.o.k.e.o.d.y=ouh q.o.k.ar=m d.e.e.e.k.y=to q.o.k.e.e.o.d.y=uan o.k.e.d.y=tid k.o.d.ar.y=oter
+        d | y.k.e.e.o.d.y=dan e.e.o.e.k.e.e.y=d o.k.e.o.d.y=oun e.e.e.k.e.o.d.y=oun q.o.k.e.e.y=d d.y.k.y=uron e.e.e.e.t.o=? r.o.t.aiin=nl
+        o | d.d.e.e.e.o.l=? o.k.aiin=g d.e.e.e.o.d.aiin=uaf
+        f | t.o.e.e.p.e.e.y=to d.o.l=ua k.a.o.d.y=han q.o.k.e.o.d.y=oun q.o.k.d.e.e.y=d q.o.p.aiin=f d.air=? y.k.o=hit d.a.s=r o.k.y.d=uint
+    @169; | d.d.e.e.o.l.d.aiin=uaf d.al.k.y=fid d.e.e.k.y=un q.o.k.y=tin d.e.e.e.k.air=? e.e.o.t.y=n d.ar=te o.k.e.e.y=d d.e.e.d.y=b y.k.o.l=od
+        x | q.o.e.e.e.k.y=to d.e.e.e.e.t.y=tb d.al.al=fe d.e.e.e.d.y=m e.e.e.t.ar=? d.e.e.e.o.d=ua d.e.e.o.k.aiir=tis e.e.e.e.k.e.y=d d.ar.d=ea
+      air | d.e.e.o.r=? d.e.e.e.o.d.al=tas d.e.e.o.l.d.y=uan q.o.k.e.e.e.d.y=e q.o.f.e.e.y=und q.o.t.y=n e.e.e.d.aiir=s e.e.e.e.s=e k.ar.d.y=ean
+        d | q.o.k.e.e.e.y=e q.o.k.aiir=uis e.e.e.k.y=h d.al.y=fr d.aiin=un d.al.d.e.e.e.d.y=tem e.e.e.d.y=d l.k.ar.o.l=sica o.k.e.d.y=tid
+       sh | o.l=ua e.e.e.e.k.y=d d.aiir=? e.e.k.y=d a.x.o.r=hse a.k.ar=hic d.e.e=? y=d d.aiin=ul
+        y | p.e.e.o.f=on d.e.e.o.l.f.o.s.d.aiin=tcth q.o.t.ar=te o.t.al.o.r=ate f.e.e.e.d.y.s=thi e.e.e.d.y=d d.ar=e o.d.air=? o.f.ar.am=d
+        f | d.al.e.e.e.e.e.k.y=fo d.e.e.e.o.l=uc d.air.o.d.y=uan e.e.e.k.e.e.y=d d.e.e.e.d=? y.k.e.d.e.e.o=? l=t l.o.r=ttg d.e.e.e.o.r=o e.e.e.al=s
+        f | d.o.r.d.e.e.e.d.y=i o.k.ar=e d.e.e.e.d.y=m k.e.e.e.o.d.y=oad e.e.x.ar=? d.al.y=fr f.e.e.d.ar=? e.e.e.o.r=n al.y=l r.y=er
+        y | d.e.e.o.r=tte d.e.e.e.e.k.e.o.d.y=uad d.al=f d.e.e.e.d.y=m q.o.k.o.r=ote al=a d.e.e.e.s=ur
+        d | p.d.e.e.e.o.d.y=uan e.e.f.o.l=ta d.e.e.o.f.o.l=ttta o.k.e.o.d.y=tun q.o.k.al.d.y=ath y.t.ar.o.d.y=n d.e.e.e.d.y=to d.e.e.e.d.y=m d.air=?
+        s | s.air=? o.l=ta d.aiin=ul d.aiin=ul d.al=f d.o.l=ua e.e.e.o.d.y=d d.air.al.y=fr d.air.al=f d.o.l.ar.d.e.e.y.d.o.r=udeanag
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=ath o.k.y=tin o.l=ta k.e.e.e.e.k.y=e q.o.k.y=uin d.ar.y=ten o.k.e.e.s=or o.l.y=uad
+        e | t.o.d.e.e.e.y=uad k.e.o.d.y=oun e.e.d.y=d k.e.o.d.y=ouh d.e.e.e.d.y=b d.e.e.e.k.e.e.f.y=? e.e.d.y=n d.e.e.e.o.l=tc d.e.e.o.l=uc k.e.d.y=or d.al.y=fr
+    @172; | r.aiir=s e.e.e.o.l=? k.al=a d.e.e.e.o.d.y=tad e.e.e.e.t.e.d.y=? d.al=f d.e.e.o.l=uc q.o.k.e.o.d.y=oun e.e.o.d.y=d k.e.e.e.o.d.y=oan
+        x | s.d.e.e.e.d.y=ite o.t.e.e.d.y=s y.k.e.e.o.d.y=han d.e.e.e.o.e.e.t.y=ts o.l=ua l.d=tt l.d.e.e.e.d.y=tte e.e.o.k.e.e.y=d e.e.e.k.e.y=d e.e.e.y=d
+        t | y.d.e.e.e.e.o.d=ua q.o.t.e.e.o.d=ta q.o.t.o.l=ta q.o.k.y=tin e.e.e.e.k.e.d.y=d d.e.e.e.y=to d.e.e.e.o.l=uc e.e.e.k.y=b e.e.e.o=? d.o.r=tte
+    @195; | y.d.aiin=dh d.e.e.e.d.y=to o.t.e.e.e.d.y=s o.t.e.o.e.e.e.y=b t.o.l.e.e.e.d.y=b l.d.e.e.e.o.d.y=uad q.o.k.y=uid d.aiin=ul o.t.am=d
+        l | t.e.e.e.o=? d.e.e.e.o.r=o o.t.e.o.d.y=tuh l.p.e.e.e.e.s=? o.l=ua ar=? al.k.e.y=aid o.t.e.y=ur l.t.d.e.e.o.l.y=sch d.e.e.e.e.e.t.y=tb r.o.l=ea
+        r | d.aiin=ul d.e.e.e.o.l=uc q.o.e.e.t.e.d.y=os q.o.k.e.d.y=tin l.e.e.e.y=to q.o.k.al.y=ur d.e.e.e.e.t.y=us q.o.t.al=a o.t.e.e.d.y=s
+        t | q.o.k.e.y=tid ar=b o.l.k.e.o.l=oc q.o.k.al=u e.e.e.o.k.y=e y.k.e.e.d.y=m e.e.o.d.y=d d.e.e.e.o.d.y=uan q.o.k.y=tin l.d.y=tan
+        o | d.o.r=ttg aiin=g d.e.e.e.e.o.l=? l.d.e.e.e.d.y=m l.e.e.e.d.y=to e.e.e.e.d.y=d d.e.e.e.k.o.l=uc d.al.o.l=fa l.o.d.aiin=tl
+        x | d.e.e.e.o.l=? o.t.e.e.y=s l.d.aiin=sl o.k.al.e.e.e.d.y=uo p.e.e.e.d.y=h k.o.d.y=oth q.o.t.e.e.e.d.y=s e.e.p.e.d.y=c
+        f | d.aiin=ul d.e.e.e.y=to q.o.t.e.o.l.y=uch r.aiin=el d.e.e.e.e.d.y=to d.e.e.e.e.t.y=to l.k.e.o.l=sc q.o.k.o.l=om d.k.ar=tic
+        d | l.e.e.e.y=to l.k.e.e.d.y=tin e.e.e.t.y=d d.e.e.e.k.al.y=uo d.e.e.e.e.k.ar=?
+  #2 excess 303.8 bits: letter beak after step ecount [e from place x17] T34 in 4 out alt13 | line ring4 lone reset cw origin 7; best language me (626.3, Latin 571.1)
+        y | p.d.aiin=g o.t.e.e.d.y=s o.p.e.e.e.d.y=to e.e.a.p=? e.e.e.f.e.e.y=d d.e.e.d.d.y=i y.p.e.e.e.s=e e.e.o.l.p.e.e.d=? o.k.e.d.al.s=as
+        o | s.air=? d.e.e.e.k.e.y=to q.o.k.e.e.d.ar=ud o.k.al=a o.k.e.d.y=tid q.o.k.e.e.d.y=d q.o.k.al=a o.k.e.d.y=tin q.o.k.d.e.e.d=?
+        s | y.k.d.e.e.e.d.y=hito e.e.a.d.y=n e.e.t.d.y=d q.o.k.e.e.s=or e.e.e.e.o=? o.k.e.e.o.d.y=uad e.e.e.k.e.e.y=e e.e.e.d.y=e e.e.e.e.k.y=e
+       sh | d.e.e.d.y=ur q.o.t.e.d.y=n e.e.d.y=d e.e.e.d.y=b q.o.t.e.d.al=otu e.e.e.e.p.e.o.r=n y.k.a.d.y=diur d.ar=e q.o.t.e.y=ur k.al.ar=ue
+        y | q.o.k.e.e.o.d.y=uan q.o.k.e.o.d.y=oun q.o.k.e.o.d.y=ouh q.o.k.ar=m d.e.e.e.k.y=to q.o.k.e.e.o.d.y=uan o.k.e.d.y=tid k.o.d.ar.y=oter
+        d | y.k.e.e.o.d.y=dan e.e.o.e.k.e.e.y=d o.k.e.o.d.y=oun e.e.e.k.e.o.d.y=oun q.o.k.e.e.y=d d.y.k.y=uron e.e.e.e.t.o=? r.o.t.aiin=nl
+        o | d.d.e.e.e.o.l=? o.k.aiin=g d.e.e.e.o.d.aiin=uaf
+        f | t.o.e.e.p.e.e.y=to d.o.l=ua k.a.o.d.y=han q.o.k.e.o.d.y=oun q.o.k.d.e.e.y=d q.o.p.aiin=f d.air=? y.k.o=hit d.a.s=r o.k.y.d=uint
+    @169; | d.d.e.e.o.l.d.aiin=uaf d.al.k.y=fid d.e.e.k.y=un q.o.k.y=tin d.e.e.e.k.air=? e.e.o.t.y=n d.ar=te o.k.e.e.y=d d.e.e.d.y=b y.k.o.l=od
+        x | q.o.e.e.e.k.y=to d.e.e.e.e.t.y=tb d.al.al=fe d.e.e.e.d.y=m e.e.e.t.ar=? d.e.e.e.o.d=ua d.e.e.o.k.aiir=tis e.e.e.e.k.e.y=d d.ar.d=ea
+      air | d.e.e.o.r=? d.e.e.e.o.d.al=tas d.e.e.o.l.d.y=uan q.o.k.e.e.e.d.y=e q.o.f.e.e.y=und q.o.t.y=n e.e.e.d.aiir=s e.e.e.e.s=e k.ar.d.y=ean
+        d | q.o.k.e.e.e.y=e q.o.k.aiir=uis e.e.e.k.y=h d.al.y=fr d.aiin=un d.al.d.e.e.e.d.y=tem e.e.e.d.y=d l.k.ar.o.l=sica o.k.e.d.y=tid
+       sh | o.l=ua e.e.e.e.k.y=d d.aiir=? e.e.k.y=d a.x.o.r=hse a.k.ar=hic d.e.e=? y=d d.aiin=ul
+        y | p.e.e.o.f=on d.e.e.o.l.f.o.s.d.aiin=tcth q.o.t.ar=te o.t.al.o.r=ate f.e.e.e.d.y.s=thi e.e.e.d.y=d d.ar=e o.d.air=? o.f.ar.am=d
+        f | d.al.e.e.e.e.e.k.y=fo d.e.e.e.o.l=uc d.air.o.d.y=uan e.e.e.k.e.e.y=d d.e.e.e.d=? y.k.e.d.e.e.o=? l=t l.o.r=ttg d.e.e.e.o.r=o e.e.e.al=s
+        f | d.o.r.d.e.e.e.d.y=i o.k.ar=e d.e.e.e.d.y=m k.e.e.e.o.d.y=oad e.e.x.ar=? d.al.y=fr f.e.e.d.ar=? e.e.e.o.r=n al.y=l r.y=er
+        y | d.e.e.o.r=tte d.e.e.e.e.k.e.o.d.y=uad d.al=f d.e.e.e.d.y=m q.o.k.o.r=ote al=a d.e.e.e.s=ur
+        d | p.d.e.e.e.o.d.y=uan e.e.f.o.l=ta d.e.e.o.f.o.l=ttta o.k.e.o.d.y=tun q.o.k.al.d.y=ath y.t.ar.o.d.y=n d.e.e.e.d.y=to d.e.e.e.d.y=m d.air=?
+        s | s.air=? o.l=ta d.aiin=ul d.aiin=ul d.al=f d.o.l=ua e.e.e.o.d.y=d d.air.al.y=fr d.air.al=f d.o.l.ar.d.e.e.y.d.o.r=udeanag
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=ath o.k.y=tin o.l=ta k.e.e.e.e.k.y=e q.o.k.y=uin d.ar.y=ten o.k.e.e.s=or o.l.y=uad
+        e | t.o.d.e.e.e.y=uad k.e.o.d.y=oun e.e.d.y=d k.e.o.d.y=ouh d.e.e.e.d.y=b d.e.e.e.k.e.e.f.y=? e.e.d.y=n d.e.e.e.o.l=tc d.e.e.o.l=uc k.e.d.y=or d.al.y=fr
+    @172; | r.aiir=s e.e.e.o.l=? k.al=a d.e.e.e.o.d.y=tad e.e.e.e.t.e.d.y=? d.al=f d.e.e.o.l=uc q.o.k.e.o.d.y=oun e.e.o.d.y=d k.e.e.e.o.d.y=oan
+        x | s.d.e.e.e.d.y=ite o.t.e.e.d.y=s y.k.e.e.o.d.y=han d.e.e.e.o.e.e.t.y=ts o.l=ua l.d=tt l.d.e.e.e.d.y=tte e.e.o.k.e.e.y=d e.e.e.k.e.y=d e.e.e.y=d
+        t | y.d.e.e.e.e.o.d=ua q.o.t.e.e.o.d=ta q.o.t.o.l=ta q.o.k.y=tin e.e.e.e.k.e.d.y=d d.e.e.e.y=to d.e.e.e.o.l=uc e.e.e.k.y=b e.e.e.o=? d.o.r=tte
+    @195; | y.d.aiin=dm d.e.e.e.d.y=to o.t.e.e.e.d.y=b o.t.e.o.e.e.e.y=b t.o.l.e.e.e.d.y=b l.d.e.e.e.o.d.y=uad q.o.k.y=uid d.aiin=ul o.t.am=d
+        l | t.e.e.e.o=? d.e.e.e.o.r=o o.t.e.o.d.y=tuh l.p.e.e.e.e.s=? o.l=ua ar=? al.k.e.y=aid o.t.e.y=ur l.t.d.e.e.o.l.y=sch d.e.e.e.e.e.t.y=tb r.o.l=ea
+        r | d.aiin=ul d.e.e.e.o.l=uc q.o.e.e.t.e.d.y=os q.o.k.e.d.y=tin l.e.e.e.y=to q.o.k.al.y=ur d.e.e.e.e.t.y=us q.o.t.al=a o.t.e.e.d.y=s
+        t | q.o.k.e.y=tid ar=b o.l.k.e.o.l=oc q.o.k.al=u e.e.e.o.k.y=e y.k.e.e.d.y=m e.e.o.d.y=d d.e.e.e.o.d.y=uan q.o.k.y=tin l.d.y=tan
+        o | d.o.r=ttg aiin=g d.e.e.e.e.o.l=? l.d.e.e.e.d.y=m l.e.e.e.d.y=to e.e.e.e.d.y=d d.e.e.e.k.o.l=uc d.al.o.l=fa l.o.d.aiin=tl
+        x | d.e.e.e.o.l=? o.t.e.e.y=s l.d.aiin=sl o.k.al.e.e.e.d.y=uo p.e.e.e.d.y=h k.o.d.y=oth q.o.t.e.e.e.d.y=s e.e.p.e.d.y=c
+        f | d.aiin=ul d.e.e.e.y=to q.o.t.e.o.l.y=uch r.aiin=el d.e.e.e.e.d.y=to d.e.e.e.e.t.y=to l.k.e.o.l=sc q.o.k.o.l=om d.k.ar=tic
+        d | l.e.e.e.y=to l.k.e.e.d.y=tin e.e.e.t.y=d d.e.e.e.k.al.y=uo d.e.e.e.e.k.ar=?
+  #3 excess 283.2 bits: letter beak after step icount_nr [i from place n+ r- x17] T34 in 4 out alt13 | line ring4 lone reset cw origin 7; best language me (585.6, Latin 544.0)
+        y | p.d.aiin=g o.t.e.e.d.y=on o.p.e.e.e.d.y=to e.e.a.p=? e.e.e.f.e.e.y=d d.e.e.d.d.y=i y.p.e.e.e.s=e e.e.o.l.p.e.e.d=? o.k.e.d.al.s=as
+        o | s.air=? d.e.e.e.k.e.y=to q.o.k.e.e.d.ar=ue o.k.al=a o.k.e.d.y=tin q.o.k.e.e.d.y=d q.o.k.al=a o.k.e.d.y=tin q.o.k.d.e.e.d=?
+        s | y.k.d.e.e.e.d.y=hito e.e.a.d.y=han e.e.t.d.y=n q.o.k.e.e.s=or e.e.e.e.o=? o.k.e.e.o.d.y=uan e.e.e.k.e.e.y=d e.e.e.d.y=e e.e.e.e.k.y=d
+       sh | d.e.e.d.y=e q.o.t.e.d.y=s e.e.d.y=h e.e.e.d.y=d q.o.t.e.d.al=f e.e.e.e.p.e.o.r=? y.k.a.d.y=hihan d.ar=te q.o.t.e.y=s k.al.ar=ue
+        y | q.o.k.e.e.o.d.y=uan q.o.k.e.o.d.y=tin q.o.k.e.o.d.y=tin q.o.k.ar=c d.e.e.e.k.y=uo q.o.k.e.e.o.d.y=uan o.k.e.d.y=tin k.o.d.ar.y=oen
+        d | y.k.e.e.o.d.y=dan e.e.o.e.k.e.e.y=d o.k.e.o.d.y=uin e.e.e.k.e.o.d.y=oun q.o.k.e.e.y=d d.y.k.y=nin e.e.e.e.t.o=? r.o.t.aiin=el
+        o | d.d.e.e.e.o.l=? o.k.aiin=g d.e.e.e.o.d.aiin=uag
+        f | t.o.e.e.p.e.e.y=uo d.o.l=ua k.a.o.d.y=han q.o.k.e.o.d.y=tin q.o.k.d.e.e.y=d q.o.p.aiin=g d.air=? y.k.o=dit d.a.s=r o.k.y.d=uida
+    @169; | d.d.e.e.o.l.d.aiin=tcul d.al.k.y=fin d.e.e.k.y=d q.o.k.y=uin d.e.e.e.k.air=? e.e.o.t.y=n d.ar=e o.k.e.e.y=d d.e.e.d.y=b y.k.o.l=od
+        x | q.o.e.e.e.k.y=to d.e.e.e.e.t.y=us d.al.al=f d.e.e.e.d.y=to e.e.e.t.ar=? d.e.e.e.o.d=tu d.e.e.o.k.aiir=tis e.e.e.e.k.e.y=d d.ar.d=ea
+      air | d.e.e.o.r=n d.e.e.e.o.d.al=tua d.e.e.o.l.d.y=tcur q.o.k.e.e.e.d.y=e q.o.f.e.e.y=und q.o.t.y=n e.e.e.d.aiir=s e.e.e.e.s=e k.ar.d.y=eth
+        d | q.o.k.e.e.e.y=e q.o.k.aiir=? e.e.e.k.y=d d.al.y=fr d.aiin=ul d.al.d.e.e.e.d.y=i e.e.e.d.y=d l.k.ar.o.l=sica o.k.e.d.y=tin
+       sh | o.l=ta e.e.e.e.k.y=d d.aiir=? e.e.k.y=d a.x.o.r=? a.k.ar=e d.e.e=? y=d d.aiin=ul
+        y | p.e.e.o.f=on d.e.e.o.l.f.o.s.d.aiin=tmthul q.o.t.ar=ue o.t.al.o.r=ate f.e.e.e.d.y.s=thi e.e.e.d.y=d d.ar=ue o.d.air=? o.f.ar.am=d
+        f | d.al.e.e.e.e.e.k.y=fo d.e.e.e.o.l=uc d.air.o.d.y=uan e.e.e.k.e.e.y=d d.e.e.e.d=? y.k.e.d.e.e.o=? l=t l.o.r=ttg d.e.e.e.o.r=o e.e.e.al=u
+        f | d.o.r.d.e.e.e.d.y=i o.k.ar=m d.e.e.e.d.y=to k.e.e.e.o.d.y=oun e.e.x.ar=? d.al.y=fr f.e.e.d.ar=te e.e.e.o.r=o al.y=l r.y=er
+        y | d.e.e.o.r=tte d.e.e.e.e.k.e.o.d.y=uan d.al=f d.e.e.e.d.y=b q.o.k.o.r=ote al=a d.e.e.e.s=ur
+        d | p.d.e.e.e.o.d.y=uan e.e.f.o.l=ta d.e.e.o.f.o.l=ttta o.k.e.o.d.y=tin q.o.k.al.d.y=ath y.t.ar.o.d.y=n d.e.e.e.d.y=to d.e.e.e.d.y=to d.air=?
+        s | s.air=? o.l=ua d.aiin=un d.aiin=tl d.al=f d.o.l=ua e.e.e.o.d.y=d d.air.al.y=fr d.air.al=f d.o.l.ar.d.e.e.y.d.o.r=uabbean
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=ath o.k.y=tin o.l=ta k.e.e.e.e.k.y=e q.o.k.y=uin d.ar.y=ten o.k.e.e.s=or o.l.y=uan
+        e | t.o.d.e.e.e.y=tad k.e.o.d.y=oun e.e.d.y=d k.e.o.d.y=oun d.e.e.e.d.y=to d.e.e.e.k.e.e.f.y=to e.e.d.y=d d.e.e.e.o.l=uc d.e.e.o.l=uc k.e.d.y=or d.al.y=fr
+    @172; | r.aiir=s e.e.e.o.l=? k.al=a d.e.e.e.o.d.y=tad e.e.e.e.t.e.d.y=? d.al=f d.e.e.o.l=uc q.o.k.e.o.d.y=uin e.e.o.d.y=d k.e.e.e.o.d.y=oun
+        x | s.d.e.e.e.d.y=b o.t.e.e.d.y=b y.k.e.e.o.d.y=han d.e.e.e.o.e.e.t.y=ts o.l=ua l.d=tt l.d.e.e.e.d.y=b e.e.o.k.e.e.y=d e.e.e.k.e.y=d e.e.e.y=d
+        t | y.d.e.e.e.e.o.d=ua q.o.t.e.e.o.d=tu q.o.t.o.l=ta q.o.k.y=tin e.e.e.e.k.e.d.y=d d.e.e.e.y=uo d.e.e.e.o.l=uc e.e.e.k.y=e e.e.e.o=? d.o.r=tte
+    @195; | y.d.aiin=dl d.e.e.e.d.y=m o.t.e.e.e.d.y=s o.t.e.o.e.e.e.y=to t.o.l.e.e.e.d.y=uad l.d.e.e.e.o.d.y=uad q.o.k.y=uin d.aiin=ul o.t.am=d
+        l | t.e.e.e.o=? d.e.e.e.o.r=n o.t.e.o.d.y=ouh l.p.e.e.e.e.s=? o.l=ua ar=c al.k.e.y=aid o.t.e.y=on l.t.d.e.e.o.l.y=sch d.e.e.e.e.e.t.y=to r.o.l=nd
+        r | d.aiin=ul d.e.e.e.o.l=? q.o.e.e.t.e.d.y=s q.o.k.e.d.y=tin l.e.e.e.y=to q.o.k.al.y=ur d.e.e.e.e.t.y=us q.o.t.al=a o.t.e.e.d.y=s
+        t | q.o.k.e.y=tid ar=c o.l.k.e.o.l=omom q.o.k.al=a e.e.e.o.k.y=d y.k.e.e.d.y=hid e.e.o.d.y=n d.e.e.e.o.d.y=tan q.o.k.y=tin l.d.y=tan
+        o | d.o.r=ttg aiin=g d.e.e.e.e.o.l=uc l.d.e.e.e.d.y=tad l.e.e.e.d.y=so e.e.e.e.d.y=d d.e.e.e.k.o.l=uc d.al.o.l=fa l.o.d.aiin=sl
+        x | d.e.e.e.o.l=? o.t.e.e.y=s l.d.aiin=tl o.k.al.e.e.e.d.y=uo p.e.e.e.d.y=d k.o.d.y=oth q.o.t.e.e.e.d.y=s e.e.p.e.d.y=d
+        f | d.aiin=ul d.e.e.e.y=to q.o.t.e.o.l.y=s r.aiin=el d.e.e.e.e.d.y=to d.e.e.e.e.t.y=to l.k.e.o.l=sa q.o.k.o.l=tita d.k.ar=tic
+        d | l.e.e.e.y=to l.k.e.e.d.y=tid e.e.e.t.y=d d.e.e.e.k.al.y=to d.e.e.e.e.k.ar=?
+  #4 excess 273.2 bits: letter beak after step icount_nr [i from place n+ r- x17] T34 in 4 out alt13 | line ring4 lone next cw origin 7; best language me (579.8, Latin 534.1)
+        y | p.d.aiin=g o.t.e.e.d.y=on o.p.e.e.e.d.y=to e.e.a.p=? e.e.e.f.e.e.y=d d.e.e.d.d.y=i y.p.e.e.e.s=e e.e.o.l.p.e.e.d=? o.k.e.d.al.s=as
+        o | s.air=? d.e.e.e.k.e.y=to q.o.k.e.e.d.ar=ue o.k.al=a o.k.e.d.y=tin q.o.k.e.e.d.y=d q.o.k.al=a o.k.e.d.y=tin q.o.k.d.e.e.d=?
+        s | y.k.d.e.e.e.d.y=hito e.e.a.d.y=han e.e.t.d.y=n q.o.k.e.e.s=or e.e.e.e.o=? o.k.e.e.o.d.y=uan e.e.e.k.e.e.y=d e.e.e.d.y=e e.e.e.e.k.y=d
+       sh | d.e.e.d.y=e q.o.t.e.d.y=s e.e.d.y=h e.e.e.d.y=d q.o.t.e.d.al=f e.e.e.e.p.e.o.r=? y.k.a.d.y=hihan d.ar=te q.o.t.e.y=s k.al.ar=ue
+        y | q.o.k.e.e.o.d.y=uan q.o.k.e.o.d.y=tin q.o.k.e.o.d.y=tin q.o.k.ar=c d.e.e.e.k.y=uo q.o.k.e.e.o.d.y=uan o.k.e.d.y=tin k.o.d.ar.y=oen
+        d | y.k.e.e.o.d.y=dan e.e.o.e.k.e.e.y=d o.k.e.o.d.y=uin e.e.e.k.e.o.d.y=oun q.o.k.e.e.y=d d.y.k.y=nin e.e.e.e.t.o=? r.o.t.aiin=el
+        o | d.d.e.e.e.o.l=? o.k.aiin=g d.e.e.e.o.d.aiin=uag
+        f | t.o.e.e.p.e.e.y=uo d.o.l=ua k.a.o.d.y=han q.o.k.e.o.d.y=tin q.o.k.d.e.e.y=d q.o.p.aiin=g d.air=? y.k.o=dit d.a.s=r o.k.y.d=uida
+    @169; | d.d.e.e.o.l.d.aiin=tcul d.al.k.y=fin d.e.e.k.y=d q.o.k.y=uin d.e.e.e.k.air=? e.e.o.t.y=n d.ar=e o.k.e.e.y=d d.e.e.d.y=b y.k.o.l=od
+        x | q.o.e.e.e.k.y=to d.e.e.e.e.t.y=us d.al.al=f d.e.e.e.d.y=to e.e.e.t.ar=? d.e.e.e.o.d=tu d.e.e.o.k.aiir=tis e.e.e.e.k.e.y=d d.ar.d=ea
+      air | d.e.e.o.r=n d.e.e.e.o.d.al=tua d.e.e.o.l.d.y=tcur q.o.k.e.e.e.d.y=e q.o.f.e.e.y=und q.o.t.y=n e.e.e.d.aiir=s e.e.e.e.s=e k.ar.d.y=eth
+        d | q.o.k.e.e.e.y=e q.o.k.aiir=? e.e.e.k.y=d d.al.y=fr d.aiin=ul d.al.d.e.e.e.d.y=i e.e.e.d.y=d l.k.ar.o.l=sica o.k.e.d.y=tin
+       sh | o.l=ta e.e.e.e.k.y=d d.aiir=? e.e.k.y=d a.x.o.r=? a.k.ar=e d.e.e=? y=d d.aiin=ul
+        y | p.e.e.o.f=on d.e.e.o.l.f.o.s.d.aiin=tmthul q.o.t.ar=ue o.t.al.o.r=ate f.e.e.e.d.y.s=thi e.e.e.d.y=d d.ar=ue o.d.air=? o.f.ar.am=d
+        f | d.al.e.e.e.e.e.k.y=fo d.e.e.e.o.l=uc d.air.o.d.y=uan e.e.e.k.e.e.y=d d.e.e.e.d=? y.k.e.d.e.e.o=? l=t l.o.r=ttg d.e.e.e.o.r=o e.e.e.al=u
+        f | d.o.r.d.e.e.e.d.y=i o.k.ar=m d.e.e.e.d.y=to k.e.e.e.o.d.y=oun e.e.x.ar=? d.al.y=fr f.e.e.d.ar=te e.e.e.o.r=o al.y=l r.y=er
+        y | d.e.e.o.r=tte d.e.e.e.e.k.e.o.d.y=uan d.al=f d.e.e.e.d.y=b q.o.k.o.r=ote al=a d.e.e.e.s=ur
+        d | p.d.e.e.e.o.d.y=uan e.e.f.o.l=ta d.e.e.o.f.o.l=ttta o.k.e.o.d.y=tin q.o.k.al.d.y=ath y.t.ar.o.d.y=n d.e.e.e.d.y=to d.e.e.e.d.y=to d.air=?
+        s | s.air=? o.l=ua d.aiin=un d.aiin=tl d.al=f d.o.l=ua e.e.e.o.d.y=d d.air.al.y=fr d.air.al=f d.o.l.ar.d.e.e.y.d.o.r=uabbean
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=ath o.k.y=tin o.l=ta k.e.e.e.e.k.y=e q.o.k.y=uin d.ar.y=ten o.k.e.e.s=or o.l.y=uan
+        e | t.o.d.e.e.e.y=tad k.e.o.d.y=oun e.e.d.y=d k.e.o.d.y=oun d.e.e.e.d.y=to d.e.e.e.k.e.e.f.y=to e.e.d.y=d d.e.e.e.o.l=uc d.e.e.o.l=uc k.e.d.y=or d.al.y=fr
+    @172; | r.aiir=s e.e.e.o.l=? k.al=a d.e.e.e.o.d.y=tad e.e.e.e.t.e.d.y=? d.al=f d.e.e.o.l=uc q.o.k.e.o.d.y=uin e.e.o.d.y=d k.e.e.e.o.d.y=oun
+        x | s.d.e.e.e.d.y=b o.t.e.e.d.y=b y.k.e.e.o.d.y=han d.e.e.e.o.e.e.t.y=ts o.l=ua l.d=tt l.d.e.e.e.d.y=b e.e.o.k.e.e.y=d e.e.e.k.e.y=d e.e.e.y=d
+        t | y.d.e.e.e.e.o.d=ua q.o.t.e.e.o.d=tu q.o.t.o.l=ta q.o.k.y=tin e.e.e.e.k.e.d.y=d d.e.e.e.y=uo d.e.e.e.o.l=uc e.e.e.k.y=e e.e.e.o=? d.o.r=tte
+    @195; | y.d.aiin=nl d.e.e.e.d.y=to o.t.e.e.e.d.y=un o.t.e.o.e.e.e.y=to t.o.l.e.e.e.d.y=uad l.d.e.e.e.o.d.y=sad q.o.k.y=uin d.aiin=ul o.t.am=d
+        l | t.e.e.e.o=? d.e.e.e.o.r=n o.t.e.o.d.y=ouh l.p.e.e.e.e.s=? o.l=ua ar=c al.k.e.y=aid o.t.e.y=on l.t.d.e.e.o.l.y=sch d.e.e.e.e.e.t.y=to r.o.l=nd
+        r | d.aiin=ul d.e.e.e.o.l=? q.o.e.e.t.e.d.y=s q.o.k.e.d.y=tin l.e.e.e.y=to q.o.k.al.y=ur d.e.e.e.e.t.y=us q.o.t.al=a o.t.e.e.d.y=s
+        t | q.o.k.e.y=tid ar=c o.l.k.e.o.l=omom q.o.k.al=a e.e.e.o.k.y=d y.k.e.e.d.y=hid e.e.o.d.y=n d.e.e.e.o.d.y=tan q.o.k.y=tin l.d.y=tan
+        o | d.o.r=ttg aiin=g d.e.e.e.e.o.l=uc l.d.e.e.e.d.y=tad l.e.e.e.d.y=so e.e.e.e.d.y=d d.e.e.e.k.o.l=uc d.al.o.l=fa l.o.d.aiin=sl
+        x | d.e.e.e.o.l=? o.t.e.e.y=s l.d.aiin=tl o.k.al.e.e.e.d.y=uo p.e.e.e.d.y=d k.o.d.y=oth q.o.t.e.e.e.d.y=s e.e.p.e.d.y=d
+        f | d.aiin=ul d.e.e.e.y=to q.o.t.e.o.l.y=s r.aiin=el d.e.e.e.e.d.y=to d.e.e.e.e.t.y=to l.k.e.o.l=sa q.o.k.o.l=tita d.k.ar=tic
+        d | l.e.e.e.y=to l.k.e.e.d.y=tid e.e.e.t.y=d d.e.e.e.k.al.y=to d.e.e.e.e.k.ar=?
+  #5 excess 270.3 bits: letter beak after step icount_nr [i from place n- r+ x17] T34 in 4 out alt13 | line ring4 lone reset cw origin 7; best language me (582.3, Latin 539.9)
+        y | p.d.aiin=g o.t.e.e.d.y=on o.p.e.e.e.d.y=to e.e.a.p=? e.e.e.f.e.e.y=d d.e.e.d.d.y=i y.p.e.e.e.s=e e.e.o.l.p.e.e.d=? o.k.e.d.al.s=as
+        o | s.air=? d.e.e.e.k.e.y=to q.o.k.e.e.d.ar=ue o.k.al=a o.k.e.d.y=tin q.o.k.e.e.d.y=d q.o.k.al=a o.k.e.d.y=tin q.o.k.d.e.e.d=?
+        s | y.k.d.e.e.e.d.y=hito e.e.a.d.y=han e.e.t.d.y=n q.o.k.e.e.s=or e.e.e.e.o=? o.k.e.e.o.d.y=uan e.e.e.k.e.e.y=d e.e.e.d.y=e e.e.e.e.k.y=d
+       sh | d.e.e.d.y=e q.o.t.e.d.y=s e.e.d.y=h e.e.e.d.y=d q.o.t.e.d.al=f e.e.e.e.p.e.o.r=? y.k.a.d.y=hihan d.ar=te q.o.t.e.y=s k.al.ar=ue
+        y | q.o.k.e.e.o.d.y=uan q.o.k.e.o.d.y=tin q.o.k.e.o.d.y=tin q.o.k.ar=c d.e.e.e.k.y=uo q.o.k.e.e.o.d.y=uan o.k.e.d.y=tin k.o.d.ar.y=oen
+        d | y.k.e.e.o.d.y=dan e.e.o.e.k.e.e.y=d o.k.e.o.d.y=uin e.e.e.k.e.o.d.y=oun q.o.k.e.e.y=d d.y.k.y=nin e.e.e.e.t.o=? r.o.t.aiin=el
+        o | d.d.e.e.e.o.l=? o.k.aiin=g d.e.e.e.o.d.aiin=uag
+        f | t.o.e.e.p.e.e.y=uo d.o.l=ua k.a.o.d.y=han q.o.k.e.o.d.y=tin q.o.k.d.e.e.y=d q.o.p.aiin=g d.air=? y.k.o=nit d.a.s=r o.k.y.d=uima
+    @169; | d.d.e.e.o.l.d.aiin=tag d.al.k.y=fid d.e.e.k.y=e q.o.k.y=uin d.e.e.e.k.air=? e.e.o.t.y=e d.ar=te o.k.e.e.y=d d.e.e.d.y=e y.k.o.l=hita
+        x | q.o.e.e.e.k.y=to d.e.e.e.e.t.y=us d.al.al=f d.e.e.e.d.y=to e.e.e.t.ar=? d.e.e.e.o.d=tu d.e.e.o.k.aiir=tis e.e.e.e.k.e.y=d d.ar.d=ea
+      air | d.e.e.o.r=n d.e.e.e.o.d.al=tua d.e.e.o.l.d.y=tcur q.o.k.e.e.e.d.y=e q.o.f.e.e.y=und q.o.t.y=n e.e.e.d.aiir=s e.e.e.e.s=e k.ar.d.y=eth
+        d | q.o.k.e.e.e.y=e q.o.k.aiir=? e.e.e.k.y=d d.al.y=fr d.aiin=ul d.al.d.e.e.e.d.y=i e.e.e.d.y=d l.k.ar.o.l=sica o.k.e.d.y=tin
+       sh | o.l=ta e.e.e.e.k.y=d d.aiir=? e.e.k.y=d a.x.o.r=? a.k.ar=e d.e.e=? y=d d.aiin=ul
+        y | p.e.e.o.f=on d.e.e.o.l.f.o.s.d.aiin=tmthul q.o.t.ar=ue o.t.al.o.r=ate f.e.e.e.d.y.s=thi e.e.e.d.y=d d.ar=ue o.d.air=? o.f.ar.am=d
+        f | d.al.e.e.e.e.e.k.y=fo d.e.e.e.o.l=uc d.air.o.d.y=uan e.e.e.k.e.e.y=d d.e.e.e.d=? y.k.e.d.e.e.o=? l=s l.o.r=tte d.e.e.e.o.r=n e.e.e.al=s
+        f | d.o.r.d.e.e.e.d.y=i o.k.ar=m d.e.e.e.d.y=to k.e.e.e.o.d.y=oun e.e.x.ar=? d.al.y=fr f.e.e.d.ar=te e.e.e.o.r=o al.y=l r.y=er
+        y | d.e.e.o.r=tte d.e.e.e.e.k.e.o.d.y=uan d.al=f d.e.e.e.d.y=b q.o.k.o.r=ote al=a d.e.e.e.s=ur
+        d | p.d.e.e.e.o.d.y=uan e.e.f.o.l=ta d.e.e.o.f.o.l=ttta o.k.e.o.d.y=tin q.o.k.al.d.y=ath y.t.ar.o.d.y=n d.e.e.e.d.y=to d.e.e.e.d.y=to d.air=?
+        s | s.air=? o.l=ua d.aiin=tl d.aiin=un d.al=f d.o.l=ua e.e.e.o.d.y=d d.air.al.y=fr d.air.al=f d.o.l.ar.d.e.e.y.d.o.r=udeanag
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=ath o.k.y=tin o.l=ta k.e.e.e.e.k.y=e q.o.k.y=uin d.ar.y=ten o.k.e.e.s=or o.l.y=uan
+        e | t.o.d.e.e.e.y=tad k.e.o.d.y=oun e.e.d.y=d k.e.o.d.y=oun d.e.e.e.d.y=to d.e.e.e.k.e.e.f.y=to e.e.d.y=d d.e.e.e.o.l=uc d.e.e.o.l=uc k.e.d.y=or d.al.y=fr
+    @172; | r.aiir=s e.e.e.o.l=? k.al=a d.e.e.e.o.d.y=tad e.e.e.e.t.e.d.y=? d.al=f d.e.e.o.l=uc q.o.k.e.o.d.y=uin e.e.o.d.y=d k.e.e.e.o.d.y=oun
+        x | s.d.e.e.e.d.y=b o.t.e.e.d.y=b y.k.e.e.o.d.y=han d.e.e.e.o.e.e.t.y=ts o.l=ua l.d=tt l.d.e.e.e.d.y=b e.e.o.k.e.e.y=d e.e.e.k.e.y=d e.e.e.y=d
+        t | y.d.e.e.e.e.o.d=ua q.o.t.e.e.o.d=tu q.o.t.o.l=ta q.o.k.y=tin e.e.e.e.k.e.d.y=d d.e.e.e.y=uo d.e.e.e.o.l=uc e.e.e.k.y=e e.e.e.o=? d.o.r=tte
+    @195; | y.d.aiin=dl d.e.e.e.d.y=m o.t.e.e.e.d.y=s o.t.e.o.e.e.e.y=to t.o.l.e.e.e.d.y=uad l.d.e.e.e.o.d.y=uad q.o.k.y=uin d.aiin=ul o.t.am=d
+        l | t.e.e.e.o=? d.e.e.e.o.r=n o.t.e.o.d.y=ouh l.p.e.e.e.e.s=? o.l=ua ar=c al.k.e.y=aid o.t.e.y=on l.t.d.e.e.o.l.y=sch d.e.e.e.e.e.t.y=to r.o.l=nd
+        r | d.aiin=ul d.e.e.e.o.l=? q.o.e.e.t.e.d.y=s q.o.k.e.d.y=tin l.e.e.e.y=to q.o.k.al.y=ur d.e.e.e.e.t.y=us q.o.t.al=a o.t.e.e.d.y=s
+        t | q.o.k.e.y=tid ar=c o.l.k.e.o.l=omom q.o.k.al=a e.e.e.o.k.y=d y.k.e.e.d.y=hid e.e.o.d.y=n d.e.e.e.o.d.y=tan q.o.k.y=tin l.d.y=tan
+        o | d.o.r=ttg aiin=g d.e.e.e.e.o.l=uc l.d.e.e.e.d.y=tad l.e.e.e.d.y=so e.e.e.e.d.y=d d.e.e.e.k.o.l=uc d.al.o.l=fa l.o.d.aiin=sl
+        x | d.e.e.e.o.l=? o.t.e.e.y=s l.d.aiin=tl o.k.al.e.e.e.d.y=uo p.e.e.e.d.y=d k.o.d.y=oth q.o.t.e.e.e.d.y=s e.e.p.e.d.y=d
+        f | d.aiin=ul d.e.e.e.y=to q.o.t.e.o.l.y=s r.aiin=el d.e.e.e.e.d.y=to d.e.e.e.e.t.y=to l.k.e.o.l=sa q.o.k.o.l=tita d.k.ar=tic
+        d | l.e.e.e.y=to l.k.e.e.d.y=tid e.e.e.t.y=d d.e.e.e.k.al.y=to d.e.e.e.e.k.ar=?
+  #6 excess 270.3 bits: letter beak after step icount [i from place x17] T34 in 4 out alt13 | line ring4 lone reset cw origin 7; best language me (582.3, Latin 539.9)
+        y | p.d.aiin=g o.t.e.e.d.y=on o.p.e.e.e.d.y=to e.e.a.p=? e.e.e.f.e.e.y=d d.e.e.d.d.y=i y.p.e.e.e.s=e e.e.o.l.p.e.e.d=? o.k.e.d.al.s=as
+        o | s.air=? d.e.e.e.k.e.y=to q.o.k.e.e.d.ar=ue o.k.al=a o.k.e.d.y=tin q.o.k.e.e.d.y=d q.o.k.al=a o.k.e.d.y=tin q.o.k.d.e.e.d=?
+        s | y.k.d.e.e.e.d.y=hito e.e.a.d.y=han e.e.t.d.y=n q.o.k.e.e.s=or e.e.e.e.o=? o.k.e.e.o.d.y=uan e.e.e.k.e.e.y=d e.e.e.d.y=e e.e.e.e.k.y=d
+       sh | d.e.e.d.y=e q.o.t.e.d.y=s e.e.d.y=h e.e.e.d.y=d q.o.t.e.d.al=f e.e.e.e.p.e.o.r=? y.k.a.d.y=hihan d.ar=te q.o.t.e.y=s k.al.ar=ue
+        y | q.o.k.e.e.o.d.y=uan q.o.k.e.o.d.y=tin q.o.k.e.o.d.y=tin q.o.k.ar=c d.e.e.e.k.y=uo q.o.k.e.e.o.d.y=uan o.k.e.d.y=tin k.o.d.ar.y=oen
+        d | y.k.e.e.o.d.y=dan e.e.o.e.k.e.e.y=d o.k.e.o.d.y=uin e.e.e.k.e.o.d.y=oun q.o.k.e.e.y=d d.y.k.y=nin e.e.e.e.t.o=? r.o.t.aiin=el
+        o | d.d.e.e.e.o.l=? o.k.aiin=g d.e.e.e.o.d.aiin=uag
+        f | t.o.e.e.p.e.e.y=uo d.o.l=ua k.a.o.d.y=han q.o.k.e.o.d.y=tin q.o.k.d.e.e.y=d q.o.p.aiin=g d.air=? y.k.o=nit d.a.s=r o.k.y.d=uima
+    @169; | d.d.e.e.o.l.d.aiin=tag d.al.k.y=fid d.e.e.k.y=e q.o.k.y=uin d.e.e.e.k.air=? e.e.o.t.y=e d.ar=te o.k.e.e.y=d d.e.e.d.y=e y.k.o.l=hita
+        x | q.o.e.e.e.k.y=to d.e.e.e.e.t.y=us d.al.al=f d.e.e.e.d.y=to e.e.e.t.ar=? d.e.e.e.o.d=tu d.e.e.o.k.aiir=tis e.e.e.e.k.e.y=d d.ar.d=ea
+      air | d.e.e.o.r=n d.e.e.e.o.d.al=tua d.e.e.o.l.d.y=tcur q.o.k.e.e.e.d.y=e q.o.f.e.e.y=und q.o.t.y=n e.e.e.d.aiir=s e.e.e.e.s=e k.ar.d.y=eth
+        d | q.o.k.e.e.e.y=e q.o.k.aiir=? e.e.e.k.y=d d.al.y=fr d.aiin=ul d.al.d.e.e.e.d.y=i e.e.e.d.y=d l.k.ar.o.l=sica o.k.e.d.y=tin
+       sh | o.l=ta e.e.e.e.k.y=d d.aiir=? e.e.k.y=d a.x.o.r=? a.k.ar=e d.e.e=? y=d d.aiin=ul
+        y | p.e.e.o.f=on d.e.e.o.l.f.o.s.d.aiin=tmthul q.o.t.ar=ue o.t.al.o.r=ate f.e.e.e.d.y.s=thi e.e.e.d.y=d d.ar=ue o.d.air=? o.f.ar.am=d
+        f | d.al.e.e.e.e.e.k.y=fo d.e.e.e.o.l=uc d.air.o.d.y=uan e.e.e.k.e.e.y=d d.e.e.e.d=? y.k.e.d.e.e.o=? l=s l.o.r=tte d.e.e.e.o.r=n e.e.e.al=s
+        f | d.o.r.d.e.e.e.d.y=i o.k.ar=m d.e.e.e.d.y=to k.e.e.e.o.d.y=oun e.e.x.ar=? d.al.y=fr f.e.e.d.ar=te e.e.e.o.r=o al.y=l r.y=er
+        y | d.e.e.o.r=tte d.e.e.e.e.k.e.o.d.y=uan d.al=f d.e.e.e.d.y=b q.o.k.o.r=ote al=a d.e.e.e.s=ur
+        d | p.d.e.e.e.o.d.y=uan e.e.f.o.l=ta d.e.e.o.f.o.l=ttta o.k.e.o.d.y=tin q.o.k.al.d.y=ath y.t.ar.o.d.y=n d.e.e.e.d.y=to d.e.e.e.d.y=to d.air=?
+        s | s.air=? o.l=ua d.aiin=tl d.aiin=un d.al=f d.o.l=ua e.e.e.o.d.y=d d.air.al.y=fr d.air.al=f d.o.l.ar.d.e.e.y.d.o.r=udeanag
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=ath o.k.y=tin o.l=ta k.e.e.e.e.k.y=e q.o.k.y=uin d.ar.y=ten o.k.e.e.s=or o.l.y=uan
+        e | t.o.d.e.e.e.y=tad k.e.o.d.y=oun e.e.d.y=d k.e.o.d.y=oun d.e.e.e.d.y=to d.e.e.e.k.e.e.f.y=to e.e.d.y=d d.e.e.e.o.l=uc d.e.e.o.l=uc k.e.d.y=or d.al.y=fr
+    @172; | r.aiir=s e.e.e.o.l=? k.al=a d.e.e.e.o.d.y=tad e.e.e.e.t.e.d.y=? d.al=f d.e.e.o.l=uc q.o.k.e.o.d.y=uin e.e.o.d.y=d k.e.e.e.o.d.y=oun
+        x | s.d.e.e.e.d.y=b o.t.e.e.d.y=b y.k.e.e.o.d.y=han d.e.e.e.o.e.e.t.y=ts o.l=ua l.d=tt l.d.e.e.e.d.y=b e.e.o.k.e.e.y=d e.e.e.k.e.y=d e.e.e.y=d
+        t | y.d.e.e.e.e.o.d=ua q.o.t.e.e.o.d=tu q.o.t.o.l=ta q.o.k.y=tin e.e.e.e.k.e.d.y=d d.e.e.e.y=uo d.e.e.e.o.l=uc e.e.e.k.y=e e.e.e.o=? d.o.r=tte
+    @195; | y.d.aiin=dl d.e.e.e.d.y=m o.t.e.e.e.d.y=s o.t.e.o.e.e.e.y=to t.o.l.e.e.e.d.y=uad l.d.e.e.e.o.d.y=uad q.o.k.y=uin d.aiin=ul o.t.am=d
+        l | t.e.e.e.o=? d.e.e.e.o.r=n o.t.e.o.d.y=ouh l.p.e.e.e.e.s=? o.l=ua ar=c al.k.e.y=aid o.t.e.y=on l.t.d.e.e.o.l.y=sch d.e.e.e.e.e.t.y=to r.o.l=nd
+        r | d.aiin=ul d.e.e.e.o.l=? q.o.e.e.t.e.d.y=s q.o.k.e.d.y=tin l.e.e.e.y=to q.o.k.al.y=ur d.e.e.e.e.t.y=us q.o.t.al=a o.t.e.e.d.y=s
+        t | q.o.k.e.y=tid ar=c o.l.k.e.o.l=omom q.o.k.al=a e.e.e.o.k.y=d y.k.e.e.d.y=hid e.e.o.d.y=n d.e.e.e.o.d.y=tan q.o.k.y=tin l.d.y=tan
+        o | d.o.r=ttg aiin=g d.e.e.e.e.o.l=uc l.d.e.e.e.d.y=tad l.e.e.e.d.y=so e.e.e.e.d.y=d d.e.e.e.k.o.l=uc d.al.o.l=fa l.o.d.aiin=sl
+        x | d.e.e.e.o.l=? o.t.e.e.y=s l.d.aiin=tl o.k.al.e.e.e.d.y=uo p.e.e.e.d.y=d k.o.d.y=oth q.o.t.e.e.e.d.y=s e.e.p.e.d.y=d
+        f | d.aiin=ul d.e.e.e.y=to q.o.t.e.o.l.y=s r.aiin=el d.e.e.e.e.d.y=to d.e.e.e.e.t.y=to l.k.e.o.l=sa q.o.k.o.l=tita d.k.ar=tic
+        d | l.e.e.e.y=to l.k.e.e.d.y=tid e.e.e.t.y=d d.e.e.e.k.al.y=to d.e.e.e.e.k.ar=?
+  #7 excess 266.0 bits: letter beak after step ecount [e from place x17] T34 in 4 out alt13 | line order lone next cw origin 7; best language me (599.5, Latin 532.7)
+        y | p.d.aiin=g o.t.e.e.d.y=on o.p.e.e.e.d.y=h e.e.a.p=? e.e.e.f.e.e.y=d d.e.e.d.d.y=i y.p.e.e.e.s=? e.e.o.l.p.e.e.d=? o.k.e.d.al.s=af
+        o | s.air=? d.e.e.e.k.e.y=to q.o.k.e.e.d.ar=ud o.k.al=a o.k.e.d.y=tid q.o.k.e.e.d.y=d q.o.k.al=a o.k.e.d.y=tin q.o.k.d.e.e.d=?
+        s | y.k.d.e.e.e.d.y=him e.e.a.d.y=? e.e.t.d.y=n q.o.k.e.e.s=or e.e.e.e.o=? o.k.e.e.o.d.y=uad e.e.e.k.e.e.y=e e.e.e.d.y=e e.e.e.e.k.y=e
+       sh | d.e.e.d.y=ur q.o.t.e.d.y=n e.e.d.y=d e.e.e.d.y=b q.o.t.e.d.al=otu e.e.e.e.p.e.o.r=n y.k.a.d.y=diur d.ar=e q.o.t.e.y=ur k.al.ar=ue
+        y | q.o.k.e.e.o.d.y=uan q.o.k.e.o.d.y=oun q.o.k.e.o.d.y=ouh q.o.k.ar=m d.e.e.e.k.y=to q.o.k.e.e.o.d.y=uan o.k.e.d.y=tid k.o.d.ar.y=oter
+        d | y.k.e.e.o.d.y=dan e.e.o.e.k.e.e.y=d o.k.e.o.d.y=ouh e.e.e.k.e.o.d.y=oun q.o.k.e.e.y=d d.y.k.y=uron e.e.e.e.t.o=? r.o.t.aiin=nl
+        o | d.d.e.e.e.o.l=uc o.k.aiin=uif d.e.e.e.o.d.aiin=uaf
+        f | t.o.e.e.p.e.e.y=to d.o.l=ua k.a.o.d.y=han q.o.k.e.o.d.y=oun q.o.k.d.e.e.y=d q.o.p.aiin=f d.air=? y.k.o=hit d.a.s=r o.k.y.d=uint
+    @169; | d.d.e.e.o.l.d.aiin=uaf d.al.k.y=fid d.e.e.k.y=un q.o.k.y=tin d.e.e.e.k.air=? e.e.o.t.y=c d.ar=e o.k.e.e.y=d d.e.e.d.y=b y.k.o.l=od
+        x | q.o.e.e.e.k.y=to d.e.e.e.e.t.y=tb d.al.al=fe d.e.e.e.d.y=m e.e.e.t.ar=? d.e.e.e.o.d=ua d.e.e.o.k.aiir=tis e.e.e.e.k.e.y=d d.ar.d=ea
+      air | d.e.e.o.r=? d.e.e.e.o.d.al=tas d.e.e.o.l.d.y=uan q.o.k.e.e.e.d.y=e q.o.f.e.e.y=und q.o.t.y=n e.e.e.d.aiir=s e.e.e.e.s=e k.ar.d.y=ean
+        d | q.o.k.e.e.e.y=e q.o.k.aiir=uis e.e.e.k.y=h d.al.y=fr d.aiin=un d.al.d.e.e.e.d.y=tem e.e.e.d.y=d l.k.ar.o.l=sica o.k.e.d.y=tid
+       sh | o.l=ua e.e.e.e.k.y=d d.aiir=? e.e.k.y=d a.x.o.r=hse a.k.ar=hic d.e.e=? y=d d.aiin=ul
+        y | p.e.e.o.f=? d.e.e.o.l.f.o.s.d.aiin=ucthul q.o.t.ar=ue o.t.al.o.r=ate f.e.e.e.d.y.s=thi e.e.e.d.y=d d.ar=e o.d.air=? o.f.ar.am=d
+        f | d.al.e.e.e.e.e.k.y=fo d.e.e.e.o.l=ua d.air.o.d.y=tth e.e.e.k.e.e.y=d d.e.e.e.d=? y.k.e.d.e.e.o=? l=s l.o.r=scn d.e.e.e.o.r=o e.e.e.al=s
+        f | d.o.r.d.e.e.e.d.y=i o.k.ar=e d.e.e.e.d.y=m k.e.e.e.o.d.y=oad e.e.x.ar=? d.al.y=fr f.e.e.d.ar=? e.e.e.o.r=n al.y=l r.y=er
+        y | d.e.e.o.r=n d.e.e.e.e.k.e.o.d.y=tad d.al=f d.e.e.e.d.y=b q.o.k.o.r=ote al=a d.e.e.e.s=ur
+        d | p.d.e.e.e.o.d.y=uan e.e.f.o.l=ta d.e.e.o.f.o.l=ttta o.k.e.o.d.y=tuh q.o.k.al.d.y=ath y.t.ar.o.d.y=n d.e.e.e.d.y=to d.e.e.e.d.y=m d.air=?
+        s | s.air=? o.l=ta d.aiin=ul d.aiin=ul d.al=f d.o.l=ua e.e.e.o.d.y=d d.air.al.y=fr d.air.al=f d.o.l.ar.d.e.e.y.d.o.r=usteuntte
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=ath o.k.y=tin o.l=ta k.e.e.e.e.k.y=e q.o.k.y=uin d.ar.y=ten o.k.e.e.s=or o.l.y=uad
+        e | t.o.d.e.e.e.y=uad k.e.o.d.y=ouh e.e.d.y=d k.e.o.d.y=ouh d.e.e.e.d.y=to d.e.e.e.k.e.e.f.y=to e.e.d.y=d d.e.e.e.o.l=uc d.e.e.o.l=ua k.e.d.y=or d.al.y=fr
+    @172; | r.aiir=s e.e.e.o.l=? k.al=a d.e.e.e.o.d.y=tad e.e.e.e.t.e.d.y=e d.al=f d.e.e.o.l=uc q.o.k.e.o.d.y=oun e.e.o.d.y=d k.e.e.e.o.d.y=oan
+        x | s.d.e.e.e.d.y=iad o.t.e.e.d.y=on y.k.e.e.o.d.y=dan d.e.e.e.o.e.e.t.y=to o.l=ua l.d=sa l.d.e.e.e.d.y=sad e.e.o.k.e.e.y=d e.e.e.k.e.y=d e.e.e.y=d
+        t | y.d.e.e.e.e.o.d=ua q.o.t.e.e.o.d=ta q.o.t.o.l=ta q.o.k.y=tin e.e.e.e.k.e.d.y=d d.e.e.e.y=to d.e.e.e.o.l=uc e.e.e.k.y=b e.e.e.o=? d.o.r=tte
+    @195; | y.d.aiin=dh d.e.e.e.d.y=to o.t.e.e.e.d.y=s o.t.e.o.e.e.e.y=b t.o.l.e.e.e.d.y=b l.d.e.e.e.o.d.y=uad q.o.k.y=uid d.aiin=ul o.t.am=d
+        l | t.e.e.e.o=? d.e.e.e.o.r=o o.t.e.o.d.y=tun l.p.e.e.e.e.s=? o.l=ua ar=c al.k.e.y=aid o.t.e.y=ur l.t.d.e.e.o.l.y=sch d.e.e.e.e.e.t.y=us r.o.l=nd
+        r | d.aiin=ul d.e.e.e.o.l=uc q.o.e.e.t.e.d.y=uo q.o.k.e.d.y=uin l.e.e.e.y=to q.o.k.al.y=ur d.e.e.e.e.t.y=us q.o.t.al=a o.t.e.e.d.y=s
+        t | q.o.k.e.y=tid ar=b o.l.k.e.o.l=oc q.o.k.al=u e.e.e.o.k.y=e y.k.e.e.d.y=m e.e.o.d.y=d d.e.e.e.o.d.y=uan q.o.k.y=tin l.d.y=tan
+        o | d.o.r=tte aiin=f d.e.e.e.e.o.l=uc l.d.e.e.e.d.y=tte l.e.e.e.d.y=to e.e.e.e.d.y=d d.e.e.e.k.o.l=uc d.al.o.l=fa l.o.d.aiin=th
+        x | d.e.e.e.o.l=uc o.t.e.e.y=or l.d.aiin=th o.k.al.e.e.e.d.y=an p.e.e.e.d.y=d k.o.d.y=oth q.o.t.e.e.e.d.y=to e.e.p.e.d.y=d
+        f | d.aiin=ul d.e.e.e.y=uo q.o.t.e.o.l.y=uch r.aiin=el d.e.e.e.e.d.y=to d.e.e.e.e.t.y=to l.k.e.o.l=sc q.o.k.o.l=om d.k.ar=tic
+        d | l.e.e.e.y=to l.k.e.e.d.y=tin e.e.e.t.y=d d.e.e.e.k.al.y=uo d.e.e.e.e.k.ar=?
+  #8 excess 261.4 bits: letter thread before step icount_nr [i from place n+ r- x17] T34 in 4 out alt31 | line order lone next cw origin 16; best language friulian (561.4, Latin 507.5)
+        y | p.d.aiin=a o.t.e.e.d.y=d o.p.e.e.e.d.y=? e.e.a.p=? e.e.e.f.e.e.y=lle d.e.e.d.d.y=est y.p.e.e.e.s=e e.e.o.l.p.e.e.d=ldif o.k.e.d.al.s=io
+        o | s.air=? d.e.e.e.k.e.y=er q.o.k.e.e.d.ar=iar o.k.al=? o.k.e.d.y=is q.o.k.e.e.d.y=is q.o.k.al=? o.k.e.d.y=is q.o.k.d.e.e.d=ia
+        s | y.k.d.e.e.e.d.y=es e.e.a.d.y=ldmo e.e.t.d.y=ls q.o.k.e.e.s=if e.e.e.e.o=li o.k.e.e.o.d.y=ho e.e.e.k.e.e.y=lge e.e.e.d.y=ls e.e.e.e.k.y=e
+       sh | d.e.e.d.y=es q.o.t.e.d.y=c e.e.d.y=ls e.e.e.d.y=ls q.o.t.e.d.al=o e.e.e.e.p.e.o.r=lchi y.k.a.d.y=us d.ar=am q.o.t.e.y=d k.al.ar=um
+        y | q.o.k.e.e.o.d.y=ii q.o.k.e.o.d.y=hi q.o.k.e.o.d.y=hi q.o.k.ar=gr d.e.e.e.k.y=ag q.o.k.e.e.o.d.y=ii o.k.e.d.y=hi k.o.d.ar.y=ularc
+        d | y.k.e.e.o.d.y=che e.e.o.e.k.e.e.y=luui o.k.e.o.d.y=ig e.e.e.k.e.o.d.y=lidut q.o.k.e.e.y=hi d.y.k.y=chc e.e.e.e.t.o=lu r.o.t.aiin=?
+        o | d.d.e.e.e.o.l=nti o.k.aiin=? d.e.e.e.o.d.aiin=lua
+        f | t.o.e.e.p.e.e.y=mfe d.o.l=nsi k.a.o.d.y=ughu q.o.k.e.o.d.y=is q.o.k.d.e.e.y=ia q.o.p.aiin=? d.air=? y.k.o=tid d.a.s=an o.k.y.d=dich
+    @169; | d.d.e.e.o.l.d.aiin=nelaa d.al.k.y=la d.e.e.k.y=lu q.o.k.y=ia d.e.e.e.k.air=? e.e.o.t.y=e d.ar=l o.k.e.e.y=in d.e.e.d.y=en y.k.o.l=uii
+        x | q.o.e.e.e.k.y=oc d.e.e.e.e.t.y=ff d.al.al=? d.e.e.e.d.y=ff e.e.e.t.ar=? d.e.e.e.o.d=fin d.e.e.o.k.aiir=? e.e.e.e.k.e.y=li d.ar.d=nco
+      air | d.e.e.o.r=ni d.e.e.e.o.d.al=? d.e.e.o.l.d.y=erig q.o.k.e.e.e.d.y=hic q.o.f.e.e.y=di q.o.t.y=? e.e.e.d.aiir=? e.e.e.e.s=e k.ar.d.y=re
+        d | q.o.k.e.e.e.y=il q.o.k.aiir=? e.e.e.k.y=e d.al.y=nf d.aiin=a d.al.d.e.e.e.d.y=nded e.e.e.d.y=ed l.k.ar.o.l=insu o.k.e.d.y=id
+       sh | o.l=hu e.e.e.e.k.y=e d.aiir=? e.e.k.y=tec a.x.o.r=ft a.k.ar=um d.e.e=e y=c d.aiin=a
+        y | p.e.e.o.f=d d.e.e.o.l.f.o.s.d.aiin=elila q.o.t.ar=r o.t.al.o.r=la f.e.e.e.d.y.s=el e.e.e.d.y=ef d.ar=l o.d.air=ch o.f.ar.am=?
+        f | d.al.e.e.e.e.e.k.y=eg d.e.e.e.o.l=edi d.air.o.d.y=ntan e.e.e.k.e.e.y=tde d.e.e.e.d=fr y.k.e.d.e.e.o=tel l=i l.o.r=is d.e.e.e.o.r=es e.e.e.al=?
+        f | d.o.r.d.e.e.e.d.y=amont o.k.ar=id d.e.e.e.d.y=ant k.e.e.e.o.d.y=unt e.e.x.ar=td d.al.y=ar f.e.e.d.ar=ed e.e.e.o.r=e al.y=t r.y=t
+        y | d.e.e.o.r=ac d.e.e.e.e.k.e.o.d.y=fanf d.al=? d.e.e.e.d.y=ff q.o.k.o.r=ha al=? d.e.e.e.s=e
+        d | p.d.e.e.e.o.d.y=fale e.e.f.o.l=? d.e.e.o.f.o.l=ea o.k.e.o.d.y=iale q.o.k.al.d.y=id y.t.ar.o.d.y=? d.e.e.e.d.y=al d.e.e.e.d.y=al d.air=?
+        s | s.air=? o.l=lc d.aiin=a d.aiin=a d.al=? d.o.l=ari e.e.e.o.d.y=ef d.air.al.y=? d.air.al=? d.o.l.ar.d.e.e.y.d.o.r=hurfom
+        f | t.o.d.e.e.e.o=gali q.o.k.al.d.y=is o.k.y=io o.l=i k.e.e.e.e.k.y=e q.o.k.y=io d.ar.y=ro o.k.e.e.s=if o.l.y=io
+        e | t.o.d.e.e.e.y=ghe k.e.o.d.y=uat e.e.d.y=e k.e.o.d.y=uat d.e.e.e.d.y=eat d.e.e.e.k.e.e.f.y=eillc e.e.d.y=e d.e.e.e.o.l=eri d.e.e.o.l=eri k.e.d.y=uat d.al.y=?
+    @172; | r.aiir=? e.e.e.o.l=ldi k.al=? d.e.e.e.o.d.y=es e.e.e.e.t.e.d.y=ls d.al=? d.e.e.o.l=edi q.o.k.e.o.d.y=is e.e.o.d.y=ls k.e.e.e.o.d.y=ls
+        x | s.d.e.e.e.d.y=so o.t.e.e.d.y=or y.k.e.e.o.d.y=? d.e.e.e.o.e.e.t.y=et o.l=on l.d=in l.d.e.e.e.d.y=io e.e.o.k.e.e.y=lg e.e.e.k.e.y=ls e.e.e.y=e
+        t | y.d.e.e.e.e.o.d=tfe q.o.t.e.e.o.d=di q.o.t.o.l=dui q.o.k.y=ghc e.e.e.e.k.e.d.y=tic d.e.e.e.y=ai d.e.e.e.o.l=eri e.e.e.k.y=e e.e.e.o=lu d.o.r=?
+    @195; | y.d.aiin=a d.e.e.e.d.y=fe o.t.e.e.e.d.y=ca o.t.e.o.e.e.e.y=che t.o.l.e.e.e.d.y=fa l.d.e.e.e.o.d.y=fone q.o.k.y=ie d.aiin=a o.t.am=?
+        l | t.e.e.e.o=ta d.e.e.e.o.r=gh o.t.e.o.d.y=d l.p.e.e.e.e.s=ie o.l=ls ar=r al.k.e.y=? o.t.e.y=d l.t.d.e.e.o.l.y=ielst d.e.e.e.e.e.t.y=f r.o.l=ls
+        r | d.aiin=a d.e.e.e.o.l=fei q.o.e.e.t.e.d.y=d q.o.k.e.d.y=id l.e.e.e.y=il q.o.k.al.y=id d.e.e.e.e.t.y=el q.o.t.al=o o.t.e.e.d.y=ol
+        t | q.o.k.e.y=? ar=r o.l.k.e.o.l=ini q.o.k.al=? e.e.e.o.k.y=e y.k.e.e.d.y=us e.e.o.d.y=e d.e.e.e.o.d.y=ns q.o.k.y=? l.d.y=?
+        o | d.o.r=he aiin=? d.e.e.e.e.o.l=fii l.d.e.e.e.d.y=ide l.e.e.e.d.y=im e.e.e.e.d.y=e d.e.e.e.k.o.l=fii d.al.o.l=nsi l.o.d.aiin=ifa
+        x | d.e.e.e.o.l=lli o.t.e.e.y=on l.d.aiin=a o.k.al.e.e.e.d.y=if p.e.e.e.d.y=em k.o.d.y=ulam q.o.t.e.e.e.d.y=oc e.e.p.e.d.y=ef
+        f | d.aiin=a d.e.e.e.y=nt q.o.t.e.o.l.y=chif r.aiin=? d.e.e.e.e.d.y=elc d.e.e.e.e.t.y=f l.k.e.o.l=bri q.o.k.o.l=idi d.k.ar=oc
+        d | l.e.e.e.y=id l.k.e.e.d.y=ne e.e.e.t.y=f d.e.e.e.k.al.y=ad d.e.e.e.e.k.ar=egr
+  #9 excess 261.0 bits: letter beak after step icount_nr [i from place n- r+ x1] T34 in 4 out alt13 | line ring4 lone next cw origin 7; best language me (599.4, Latin 554.6)
+        y | p.d.aiin=g o.t.e.e.d.y=s o.p.e.e.e.d.y=to e.e.a.p=? e.e.e.f.e.e.y=d d.e.e.d.d.y=i y.p.e.e.e.s=? e.e.o.l.p.e.e.d=? o.k.e.d.al.s=af
+        o | s.air=? d.e.e.e.k.e.y=to q.o.k.e.e.d.ar=te o.k.al=a o.k.e.d.y=tin q.o.k.e.e.d.y=d q.o.k.al=a o.k.e.d.y=tin q.o.k.d.e.e.d=?
+        s | y.k.d.e.e.e.d.y=hito e.e.a.d.y=han e.e.t.d.y=n q.o.k.e.e.s=or e.e.e.e.o=? o.k.e.e.o.d.y=uan e.e.e.k.e.e.y=d e.e.e.d.y=e e.e.e.e.k.y=d
+       sh | d.e.e.d.y=e q.o.t.e.d.y=s e.e.d.y=h e.e.e.d.y=d q.o.t.e.d.al=f e.e.e.e.p.e.o.r=? y.k.a.d.y=hihan d.ar=te q.o.t.e.y=s k.al.ar=ue
+        y | q.o.k.e.e.o.d.y=uan q.o.k.e.o.d.y=tin q.o.k.e.o.d.y=tin q.o.k.ar=c d.e.e.e.k.y=uo q.o.k.e.e.o.d.y=uan o.k.e.d.y=tin k.o.d.ar.y=oen
+        d | y.k.e.e.o.d.y=dan e.e.o.e.k.e.e.y=d o.k.e.o.d.y=uin e.e.e.k.e.o.d.y=oun q.o.k.e.e.y=d d.y.k.y=nin e.e.e.e.t.o=? r.o.t.aiin=el
+        o | d.d.e.e.e.o.l=? o.k.aiin=g d.e.e.e.o.d.aiin=uag
+        f | t.o.e.e.p.e.e.y=uo d.o.l=ua k.a.o.d.y=han q.o.k.e.o.d.y=tin q.o.k.d.e.e.y=d q.o.p.aiin=g d.air=? y.k.o=nit d.a.s=r o.k.y.d=uint
+    @169; | d.d.e.e.o.l.d.aiin=ucul d.al.k.y=fin d.e.e.k.y=d q.o.k.y=uin d.e.e.e.k.air=? e.e.o.t.y=e d.ar=te o.k.e.e.y=d d.e.e.d.y=e y.k.o.l=nd
+        x | q.o.e.e.e.k.y=to d.e.e.e.e.t.y=us d.al.al=f d.e.e.e.d.y=to e.e.e.t.ar=? d.e.e.e.o.d=tu d.e.e.o.k.aiir=tis e.e.e.e.k.e.y=d d.ar.d=ueu
+      air | d.e.e.o.r=o d.e.e.e.o.d.al=uaf d.e.e.o.l.d.y=tcn q.o.k.e.e.e.d.y=d q.o.f.e.e.y=ond q.o.t.y=n e.e.e.d.aiir=s e.e.e.e.s=? k.ar.d.y=can
+        d | q.o.k.e.e.e.y=d q.o.k.aiir=? e.e.e.k.y=d d.al.y=fr d.aiin=ul d.al.d.e.e.e.d.y=i e.e.e.d.y=d l.k.ar.o.l=sica o.k.e.d.y=tin
+       sh | o.l=ta e.e.e.e.k.y=d d.aiir=? e.e.k.y=e a.x.o.r=hte a.k.ar=hic d.e.e=? y=n d.aiin=ul
+        y | p.e.e.o.f=on d.e.e.o.l.f.o.s.d.aiin=tmthul q.o.t.ar=ue o.t.al.o.r=ate f.e.e.e.d.y.s=thi e.e.e.d.y=d d.ar=ue o.d.air=? o.f.ar.am=ond
+        f | d.al.e.e.e.e.e.k.y=fo d.e.e.e.o.l=uc d.air.o.d.y=uan e.e.e.k.e.e.y=d d.e.e.e.d=? y.k.e.d.e.e.o=? l=t l.o.r=tte d.e.e.e.o.r=o e.e.e.al=u
+        f | d.o.r.d.e.e.e.d.y=i o.k.ar=m d.e.e.e.d.y=to k.e.e.e.o.d.y=oun e.e.x.ar=? d.al.y=fr f.e.e.d.ar=te e.e.e.o.r=o al.y=l r.y=er
+        y | d.e.e.o.r=tte d.e.e.e.e.k.e.o.d.y=uan d.al=f d.e.e.e.d.y=b q.o.k.o.r=ote al=a d.e.e.e.s=ur
+        d | p.d.e.e.e.o.d.y=uan e.e.f.o.l=ta d.e.e.o.f.o.l=ttta o.k.e.o.d.y=tin q.o.k.al.d.y=ath y.t.ar.o.d.y=n d.e.e.e.d.y=to d.e.e.e.d.y=to d.air=?
+        s | s.air=? o.l=ua d.aiin=tl d.aiin=ul d.al=f d.o.l=ua e.e.e.o.d.y=d d.air.al.y=fr d.air.al=f d.o.l.ar.d.e.e.y.d.o.r=uactete
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=ath o.k.y=tin o.l=ta k.e.e.e.e.k.y=e q.o.k.y=uin d.ar.y=ten o.k.e.e.s=or o.l.y=uan
+        e | t.o.d.e.e.e.y=tad k.e.o.d.y=oun e.e.d.y=d k.e.o.d.y=oun d.e.e.e.d.y=to d.e.e.e.k.e.e.f.y=to e.e.d.y=d d.e.e.e.o.l=uc d.e.e.o.l=uc k.e.d.y=or d.al.y=fr
+    @172; | r.aiir=s e.e.e.o.l=? k.al=a d.e.e.e.o.d.y=tan e.e.e.e.t.e.d.y=d d.al=f d.e.e.o.l=uc q.o.k.e.o.d.y=uin e.e.o.d.y=d k.e.e.e.o.d.y=oun
+        x | s.d.e.e.e.d.y=b o.t.e.e.d.y=b y.k.e.e.o.d.y=han d.e.e.e.o.e.e.t.y=ts o.l=ua l.d=tt l.d.e.e.e.d.y=b e.e.o.k.e.e.y=d e.e.e.k.e.y=d e.e.e.y=d
+        t | y.d.e.e.e.e.o.d=ua q.o.t.e.e.o.d=tu q.o.t.o.l=ta q.o.k.y=tin e.e.e.e.k.e.d.y=d d.e.e.e.y=uo d.e.e.e.o.l=uc e.e.e.k.y=e e.e.e.o=? d.o.r=tte
+    @195; | y.d.aiin=nl d.e.e.e.d.y=b o.t.e.e.e.d.y=b o.t.e.o.e.e.e.y=uo t.o.l.e.e.e.d.y=uad l.d.e.e.e.o.d.y=uan q.o.k.y=tin d.aiin=ul o.t.am=d
+        l | t.e.e.e.o=? d.e.e.e.o.r=n o.t.e.o.d.y=ouh l.p.e.e.e.e.s=? o.l=ua ar=c al.k.e.y=aid o.t.e.y=on l.t.d.e.e.o.l.y=sch d.e.e.e.e.e.t.y=to r.o.l=nd
+        r | d.aiin=ul d.e.e.e.o.l=uc q.o.e.e.t.e.d.y=uo q.o.k.e.d.y=uin l.e.e.e.y=to q.o.k.al.y=ur d.e.e.e.e.t.y=to q.o.t.al=u o.t.e.e.d.y=n
+        t | q.o.k.e.y=tid ar=c o.l.k.e.o.l=omom q.o.k.al=a e.e.e.o.k.y=d y.k.e.e.d.y=hid e.e.o.d.y=n d.e.e.e.o.d.y=tan q.o.k.y=tin l.d.y=tan
+        o | d.o.r=ttg aiin=g d.e.e.e.e.o.l=? l.d.e.e.e.d.y=m l.e.e.e.d.y=to e.e.e.e.d.y=d d.e.e.e.k.o.l=? d.al.o.l=fa l.o.d.aiin=tl
+        x | d.e.e.e.o.l=? o.t.e.e.y=s l.d.aiin=tl o.k.al.e.e.e.d.y=uo p.e.e.e.d.y=d k.o.d.y=oth q.o.t.e.e.e.d.y=s e.e.p.e.d.y=d
+        f | d.aiin=ul d.e.e.e.y=to q.o.t.e.o.l.y=s r.aiin=el d.e.e.e.e.d.y=b d.e.e.e.e.t.y=us l.k.e.o.l=om q.o.k.o.l=om d.k.ar=uic
+        d | l.e.e.e.y=to l.k.e.e.d.y=tid e.e.e.t.y=d d.e.e.e.k.al.y=to d.e.e.e.e.k.ar=?
+  #10 excess 258.3 bits: letter beak after step icount_nr [i from place n- r+ x17] T34 in 4 out alt13 | line ring4 lone next cw origin 7; best language me (576.5, Latin 530.0)
+        y | p.d.aiin=g o.t.e.e.d.y=on o.p.e.e.e.d.y=to e.e.a.p=? e.e.e.f.e.e.y=d d.e.e.d.d.y=i y.p.e.e.e.s=e e.e.o.l.p.e.e.d=? o.k.e.d.al.s=as
+        o | s.air=? d.e.e.e.k.e.y=to q.o.k.e.e.d.ar=ue o.k.al=a o.k.e.d.y=tin q.o.k.e.e.d.y=d q.o.k.al=a o.k.e.d.y=tin q.o.k.d.e.e.d=?
+        s | y.k.d.e.e.e.d.y=hito e.e.a.d.y=han e.e.t.d.y=n q.o.k.e.e.s=or e.e.e.e.o=? o.k.e.e.o.d.y=uan e.e.e.k.e.e.y=d e.e.e.d.y=e e.e.e.e.k.y=d
+       sh | d.e.e.d.y=e q.o.t.e.d.y=s e.e.d.y=h e.e.e.d.y=d q.o.t.e.d.al=f e.e.e.e.p.e.o.r=? y.k.a.d.y=hihan d.ar=te q.o.t.e.y=s k.al.ar=ue
+        y | q.o.k.e.e.o.d.y=uan q.o.k.e.o.d.y=tin q.o.k.e.o.d.y=tin q.o.k.ar=c d.e.e.e.k.y=uo q.o.k.e.e.o.d.y=uan o.k.e.d.y=tin k.o.d.ar.y=oen
+        d | y.k.e.e.o.d.y=dan e.e.o.e.k.e.e.y=d o.k.e.o.d.y=uin e.e.e.k.e.o.d.y=oun q.o.k.e.e.y=d d.y.k.y=nin e.e.e.e.t.o=? r.o.t.aiin=el
+        o | d.d.e.e.e.o.l=? o.k.aiin=g d.e.e.e.o.d.aiin=uag
+        f | t.o.e.e.p.e.e.y=uo d.o.l=ua k.a.o.d.y=han q.o.k.e.o.d.y=tin q.o.k.d.e.e.y=d q.o.p.aiin=g d.air=? y.k.o=nit d.a.s=r o.k.y.d=uima
+    @169; | d.d.e.e.o.l.d.aiin=tag d.al.k.y=fid d.e.e.k.y=e q.o.k.y=uin d.e.e.e.k.air=? e.e.o.t.y=e d.ar=te o.k.e.e.y=d d.e.e.d.y=e y.k.o.l=hita
+        x | q.o.e.e.e.k.y=to d.e.e.e.e.t.y=us d.al.al=f d.e.e.e.d.y=to e.e.e.t.ar=? d.e.e.e.o.d=tu d.e.e.o.k.aiir=tis e.e.e.e.k.e.y=d d.ar.d=ea
+      air | d.e.e.o.r=n d.e.e.e.o.d.al=tua d.e.e.o.l.d.y=tcur q.o.k.e.e.e.d.y=e q.o.f.e.e.y=und q.o.t.y=n e.e.e.d.aiir=s e.e.e.e.s=e k.ar.d.y=eth
+        d | q.o.k.e.e.e.y=e q.o.k.aiir=? e.e.e.k.y=d d.al.y=fr d.aiin=ul d.al.d.e.e.e.d.y=i e.e.e.d.y=d l.k.ar.o.l=sica o.k.e.d.y=tin
+       sh | o.l=ta e.e.e.e.k.y=d d.aiir=? e.e.k.y=d a.x.o.r=? a.k.ar=e d.e.e=? y=d d.aiin=ul
+        y | p.e.e.o.f=on d.e.e.o.l.f.o.s.d.aiin=tmthul q.o.t.ar=ue o.t.al.o.r=ate f.e.e.e.d.y.s=thi e.e.e.d.y=d d.ar=ue o.d.air=? o.f.ar.am=d
+        f | d.al.e.e.e.e.e.k.y=fo d.e.e.e.o.l=uc d.air.o.d.y=uan e.e.e.k.e.e.y=d d.e.e.e.d=? y.k.e.d.e.e.o=? l=s l.o.r=tte d.e.e.e.o.r=n e.e.e.al=s
+        f | d.o.r.d.e.e.e.d.y=i o.k.ar=m d.e.e.e.d.y=to k.e.e.e.o.d.y=oun e.e.x.ar=? d.al.y=fr f.e.e.d.ar=te e.e.e.o.r=o al.y=l r.y=er
+        y | d.e.e.o.r=tte d.e.e.e.e.k.e.o.d.y=uan d.al=f d.e.e.e.d.y=b q.o.k.o.r=ote al=a d.e.e.e.s=ur
+        d | p.d.e.e.e.o.d.y=uan e.e.f.o.l=ta d.e.e.o.f.o.l=ttta o.k.e.o.d.y=tin q.o.k.al.d.y=ath y.t.ar.o.d.y=n d.e.e.e.d.y=to d.e.e.e.d.y=to d.air=?
+        s | s.air=? o.l=ua d.aiin=tl d.aiin=un d.al=f d.o.l=ua e.e.e.o.d.y=d d.air.al.y=fr d.air.al=f d.o.l.ar.d.e.e.y.d.o.r=udeanag
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=ath o.k.y=tin o.l=ta k.e.e.e.e.k.y=e q.o.k.y=uin d.ar.y=ten o.k.e.e.s=or o.l.y=uan
+        e | t.o.d.e.e.e.y=tad k.e.o.d.y=oun e.e.d.y=d k.e.o.d.y=oun d.e.e.e.d.y=to d.e.e.e.k.e.e.f.y=to e.e.d.y=d d.e.e.e.o.l=uc d.e.e.o.l=uc k.e.d.y=or d.al.y=fr
+    @172; | r.aiir=s e.e.e.o.l=? k.al=a d.e.e.e.o.d.y=tad e.e.e.e.t.e.d.y=? d.al=f d.e.e.o.l=uc q.o.k.e.o.d.y=uin e.e.o.d.y=d k.e.e.e.o.d.y=oun
+        x | s.d.e.e.e.d.y=b o.t.e.e.d.y=b y.k.e.e.o.d.y=han d.e.e.e.o.e.e.t.y=ts o.l=ua l.d=tt l.d.e.e.e.d.y=b e.e.o.k.e.e.y=d e.e.e.k.e.y=d e.e.e.y=d
+        t | y.d.e.e.e.e.o.d=ua q.o.t.e.e.o.d=tu q.o.t.o.l=ta q.o.k.y=tin e.e.e.e.k.e.d.y=d d.e.e.e.y=uo d.e.e.e.o.l=uc e.e.e.k.y=e e.e.e.o=? d.o.r=tte
+    @195; | y.d.aiin=nl d.e.e.e.d.y=to o.t.e.e.e.d.y=un o.t.e.o.e.e.e.y=to t.o.l.e.e.e.d.y=uad l.d.e.e.e.o.d.y=sad q.o.k.y=uin d.aiin=ul o.t.am=d
+        l | t.e.e.e.o=? d.e.e.e.o.r=n o.t.e.o.d.y=ouh l.p.e.e.e.e.s=? o.l=ua ar=c al.k.e.y=aid o.t.e.y=on l.t.d.e.e.o.l.y=sch d.e.e.e.e.e.t.y=to r.o.l=nd
+        r | d.aiin=ul d.e.e.e.o.l=? q.o.e.e.t.e.d.y=s q.o.k.e.d.y=tin l.e.e.e.y=to q.o.k.al.y=ur d.e.e.e.e.t.y=us q.o.t.al=a o.t.e.e.d.y=s
+        t | q.o.k.e.y=tid ar=c o.l.k.e.o.l=omom q.o.k.al=a e.e.e.o.k.y=d y.k.e.e.d.y=hid e.e.o.d.y=n d.e.e.e.o.d.y=tan q.o.k.y=tin l.d.y=tan
+        o | d.o.r=ttg aiin=g d.e.e.e.e.o.l=uc l.d.e.e.e.d.y=tad l.e.e.e.d.y=so e.e.e.e.d.y=d d.e.e.e.k.o.l=uc d.al.o.l=fa l.o.d.aiin=sl
+        x | d.e.e.e.o.l=? o.t.e.e.y=s l.d.aiin=tl o.k.al.e.e.e.d.y=uo p.e.e.e.d.y=d k.o.d.y=oth q.o.t.e.e.e.d.y=s e.e.p.e.d.y=d
+        f | d.aiin=ul d.e.e.e.y=to q.o.t.e.o.l.y=s r.aiin=el d.e.e.e.e.d.y=to d.e.e.e.e.t.y=to l.k.e.o.l=sa q.o.k.o.l=tita d.k.ar=tic
+        d | l.e.e.e.y=to l.k.e.e.d.y=tid e.e.e.t.y=d d.e.e.e.k.al.y=to d.e.e.e.e.k.ar=?
+  #11 excess 258.3 bits: letter beak after step icount [i from place x17] T34 in 4 out alt13 | line ring4 lone next cw origin 7; best language me (576.5, Latin 530.0)
+        y | p.d.aiin=g o.t.e.e.d.y=on o.p.e.e.e.d.y=to e.e.a.p=? e.e.e.f.e.e.y=d d.e.e.d.d.y=i y.p.e.e.e.s=e e.e.o.l.p.e.e.d=? o.k.e.d.al.s=as
+        o | s.air=? d.e.e.e.k.e.y=to q.o.k.e.e.d.ar=ue o.k.al=a o.k.e.d.y=tin q.o.k.e.e.d.y=d q.o.k.al=a o.k.e.d.y=tin q.o.k.d.e.e.d=?
+        s | y.k.d.e.e.e.d.y=hito e.e.a.d.y=han e.e.t.d.y=n q.o.k.e.e.s=or e.e.e.e.o=? o.k.e.e.o.d.y=uan e.e.e.k.e.e.y=d e.e.e.d.y=e e.e.e.e.k.y=d
+       sh | d.e.e.d.y=e q.o.t.e.d.y=s e.e.d.y=h e.e.e.d.y=d q.o.t.e.d.al=f e.e.e.e.p.e.o.r=? y.k.a.d.y=hihan d.ar=te q.o.t.e.y=s k.al.ar=ue
+        y | q.o.k.e.e.o.d.y=uan q.o.k.e.o.d.y=tin q.o.k.e.o.d.y=tin q.o.k.ar=c d.e.e.e.k.y=uo q.o.k.e.e.o.d.y=uan o.k.e.d.y=tin k.o.d.ar.y=oen
+        d | y.k.e.e.o.d.y=dan e.e.o.e.k.e.e.y=d o.k.e.o.d.y=uin e.e.e.k.e.o.d.y=oun q.o.k.e.e.y=d d.y.k.y=nin e.e.e.e.t.o=? r.o.t.aiin=el
+        o | d.d.e.e.e.o.l=? o.k.aiin=g d.e.e.e.o.d.aiin=uag
+        f | t.o.e.e.p.e.e.y=uo d.o.l=ua k.a.o.d.y=han q.o.k.e.o.d.y=tin q.o.k.d.e.e.y=d q.o.p.aiin=g d.air=? y.k.o=nit d.a.s=r o.k.y.d=uima
+    @169; | d.d.e.e.o.l.d.aiin=tag d.al.k.y=fid d.e.e.k.y=e q.o.k.y=uin d.e.e.e.k.air=? e.e.o.t.y=e d.ar=te o.k.e.e.y=d d.e.e.d.y=e y.k.o.l=hita
+        x | q.o.e.e.e.k.y=to d.e.e.e.e.t.y=us d.al.al=f d.e.e.e.d.y=to e.e.e.t.ar=? d.e.e.e.o.d=tu d.e.e.o.k.aiir=tis e.e.e.e.k.e.y=d d.ar.d=ea
+      air | d.e.e.o.r=n d.e.e.e.o.d.al=tua d.e.e.o.l.d.y=tcur q.o.k.e.e.e.d.y=e q.o.f.e.e.y=und q.o.t.y=n e.e.e.d.aiir=s e.e.e.e.s=e k.ar.d.y=eth
+        d | q.o.k.e.e.e.y=e q.o.k.aiir=? e.e.e.k.y=d d.al.y=fr d.aiin=ul d.al.d.e.e.e.d.y=i e.e.e.d.y=d l.k.ar.o.l=sica o.k.e.d.y=tin
+       sh | o.l=ta e.e.e.e.k.y=d d.aiir=? e.e.k.y=d a.x.o.r=? a.k.ar=e d.e.e=? y=d d.aiin=ul
+        y | p.e.e.o.f=on d.e.e.o.l.f.o.s.d.aiin=tmthul q.o.t.ar=ue o.t.al.o.r=ate f.e.e.e.d.y.s=thi e.e.e.d.y=d d.ar=ue o.d.air=? o.f.ar.am=d
+        f | d.al.e.e.e.e.e.k.y=fo d.e.e.e.o.l=uc d.air.o.d.y=uan e.e.e.k.e.e.y=d d.e.e.e.d=? y.k.e.d.e.e.o=? l=s l.o.r=tte d.e.e.e.o.r=n e.e.e.al=s
+        f | d.o.r.d.e.e.e.d.y=i o.k.ar=m d.e.e.e.d.y=to k.e.e.e.o.d.y=oun e.e.x.ar=? d.al.y=fr f.e.e.d.ar=te e.e.e.o.r=o al.y=l r.y=er
+        y | d.e.e.o.r=tte d.e.e.e.e.k.e.o.d.y=uan d.al=f d.e.e.e.d.y=b q.o.k.o.r=ote al=a d.e.e.e.s=ur
+        d | p.d.e.e.e.o.d.y=uan e.e.f.o.l=ta d.e.e.o.f.o.l=ttta o.k.e.o.d.y=tin q.o.k.al.d.y=ath y.t.ar.o.d.y=n d.e.e.e.d.y=to d.e.e.e.d.y=to d.air=?
+        s | s.air=? o.l=ua d.aiin=tl d.aiin=un d.al=f d.o.l=ua e.e.e.o.d.y=d d.air.al.y=fr d.air.al=f d.o.l.ar.d.e.e.y.d.o.r=udeanag
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=ath o.k.y=tin o.l=ta k.e.e.e.e.k.y=e q.o.k.y=uin d.ar.y=ten o.k.e.e.s=or o.l.y=uan
+        e | t.o.d.e.e.e.y=tad k.e.o.d.y=oun e.e.d.y=d k.e.o.d.y=oun d.e.e.e.d.y=to d.e.e.e.k.e.e.f.y=to e.e.d.y=d d.e.e.e.o.l=uc d.e.e.o.l=uc k.e.d.y=or d.al.y=fr
+    @172; | r.aiir=s e.e.e.o.l=? k.al=a d.e.e.e.o.d.y=tad e.e.e.e.t.e.d.y=? d.al=f d.e.e.o.l=uc q.o.k.e.o.d.y=uin e.e.o.d.y=d k.e.e.e.o.d.y=oun
+        x | s.d.e.e.e.d.y=b o.t.e.e.d.y=b y.k.e.e.o.d.y=han d.e.e.e.o.e.e.t.y=ts o.l=ua l.d=tt l.d.e.e.e.d.y=b e.e.o.k.e.e.y=d e.e.e.k.e.y=d e.e.e.y=d
+        t | y.d.e.e.e.e.o.d=ua q.o.t.e.e.o.d=tu q.o.t.o.l=ta q.o.k.y=tin e.e.e.e.k.e.d.y=d d.e.e.e.y=uo d.e.e.e.o.l=uc e.e.e.k.y=e e.e.e.o=? d.o.r=tte
+    @195; | y.d.aiin=nl d.e.e.e.d.y=to o.t.e.e.e.d.y=un o.t.e.o.e.e.e.y=to t.o.l.e.e.e.d.y=uad l.d.e.e.e.o.d.y=sad q.o.k.y=uin d.aiin=ul o.t.am=d
+        l | t.e.e.e.o=? d.e.e.e.o.r=n o.t.e.o.d.y=ouh l.p.e.e.e.e.s=? o.l=ua ar=c al.k.e.y=aid o.t.e.y=on l.t.d.e.e.o.l.y=sch d.e.e.e.e.e.t.y=to r.o.l=nd
+        r | d.aiin=ul d.e.e.e.o.l=? q.o.e.e.t.e.d.y=s q.o.k.e.d.y=tin l.e.e.e.y=to q.o.k.al.y=ur d.e.e.e.e.t.y=us q.o.t.al=a o.t.e.e.d.y=s
+        t | q.o.k.e.y=tid ar=c o.l.k.e.o.l=omom q.o.k.al=a e.e.e.o.k.y=d y.k.e.e.d.y=hid e.e.o.d.y=n d.e.e.e.o.d.y=tan q.o.k.y=tin l.d.y=tan
+        o | d.o.r=ttg aiin=g d.e.e.e.e.o.l=uc l.d.e.e.e.d.y=tad l.e.e.e.d.y=so e.e.e.e.d.y=d d.e.e.e.k.o.l=uc d.al.o.l=fa l.o.d.aiin=sl
+        x | d.e.e.e.o.l=? o.t.e.e.y=s l.d.aiin=tl o.k.al.e.e.e.d.y=uo p.e.e.e.d.y=d k.o.d.y=oth q.o.t.e.e.e.d.y=s e.e.p.e.d.y=d
+        f | d.aiin=ul d.e.e.e.y=to q.o.t.e.o.l.y=s r.aiin=el d.e.e.e.e.d.y=to d.e.e.e.e.t.y=to l.k.e.o.l=sa q.o.k.o.l=tita d.k.ar=tic
+        d | l.e.e.e.y=to l.k.e.e.d.y=tid e.e.e.t.y=d d.e.e.e.k.al.y=to d.e.e.e.e.k.ar=?
+  #12 excess 258.0 bits: letter beak after step icount_nr [i from place n+ r- x1] T34 in 4 out alt31 | line ring4 lone next ccw origin 10; best language turkish (666.7, Latin 605.9)
+        y | p.d.aiin=n o.t.e.e.d.y=i o.p.e.e.e.d.y=i e.e.a.p=? e.e.e.f.e.e.y=la d.e.e.d.d.y=ca y.p.e.e.e.s=h e.e.o.l.p.e.e.d=be o.k.e.d.al.s=co
+        o | s.air=? d.e.e.e.k.e.y=dl q.o.k.e.e.d.ar=a o.k.al=be o.k.e.d.y=ol q.o.k.e.e.d.y=cu q.o.k.al=ce o.k.e.d.y=ol q.o.k.d.e.e.d=de
+        s | y.k.d.e.e.e.d.y=rica e.e.a.d.y=? e.e.t.d.y=? q.o.k.e.e.s=h e.e.e.e.o=? o.k.e.e.o.d.y=ca e.e.e.k.e.e.y=i e.e.e.d.y=i e.e.e.e.k.y=i
+       sh | d.e.e.d.y=ca q.o.t.e.d.y=i e.e.d.y=ca e.e.e.d.y=i q.o.t.e.d.al=de e.e.e.e.p.e.o.r=? y.k.a.d.y=orca d.ar=u q.o.t.e.y=i k.al.ar=ocu
+        y | q.o.k.e.e.o.d.y=ca q.o.k.e.o.d.y=bier q.o.k.e.o.d.y=ol q.o.k.ar=oc d.e.e.e.k.y=ca q.o.k.e.e.o.d.y=ca o.k.e.d.y=ol k.o.d.ar.y=ur
+        d | y.k.e.e.o.d.y=da e.e.o.e.k.e.e.y=i o.k.e.o.d.y=ol e.e.e.k.e.o.d.y=er q.o.k.e.e.y=cu d.y.k.y=caol e.e.e.e.t.o=? r.o.t.aiin=n
+        o | d.d.e.e.e.o.l=ded o.k.aiin=os d.e.e.e.o.d.aiin=es
+        f | t.o.e.e.p.e.e.y=i d.o.l=ded k.a.o.d.y=orca q.o.k.e.o.d.y=bier q.o.k.d.e.e.y=bica q.o.p.aiin=cs d.air=? y.k.o=ric d.a.s=ch o.k.y.d=old
+    @169; | d.d.e.e.o.l.d.aiin=demen d.al.k.y=ccol d.e.e.k.y=du q.o.k.y=r d.e.e.e.k.air=? e.e.o.t.y=cl d.ar=u o.k.e.e.y=cu d.e.e.d.y=ca y.k.o.l=ric
+        x | q.o.e.e.e.k.y=i d.e.e.e.e.t.y=g d.al.al=de d.e.e.e.d.y=ca e.e.e.t.ar=? d.e.e.e.o.d=d d.e.e.o.k.aiir=diog e.e.e.e.k.e.y=i d.ar.d=uf
+      air | d.e.e.o.r=di d.e.e.e.o.d.al=de d.e.e.o.l.d.y=mer q.o.k.e.e.e.d.y=cu q.o.f.e.e.y=la q.o.t.y=cl e.e.e.d.aiir=dg e.e.e.e.s=? k.ar.d.y=ul
+        d | q.o.k.e.e.e.y=cu q.o.k.aiir=? e.e.e.k.y=i d.al.y=der d.aiin=n d.al.d.e.e.e.d.y=deca e.e.e.d.y=i l.k.ar.o.l=aba o.k.e.d.y=ol
+       sh | o.l=a e.e.e.e.k.y=i d.aiir=? e.e.k.y=ol a.x.o.r=gu a.k.ar=oc d.e.e=? y=r d.aiin=n
+        y | p.e.e.o.f=l d.e.e.o.l.f.o.s.d.aiin=mfsen q.o.t.ar=u o.t.al.o.r=cecu f.e.e.e.d.y.s=io e.e.e.d.y=i d.ar=u o.d.air=? o.f.ar.am=la
+        f | d.al.e.e.e.e.e.k.y=dei d.e.e.e.o.l=m d.air.o.d.y=cl e.e.e.k.e.e.y=i d.e.e.e.d=? y.k.e.d.e.e.o=? l=a l.o.r=as d.e.e.e.o.r=di e.e.e.al=?
+        f | d.o.r.d.e.e.e.d.y=duca o.k.ar=cb d.e.e.e.d.y=ca k.e.e.e.o.d.y=da e.e.x.ar=gc d.al.y=der f.e.e.d.ar=u e.e.e.o.r=? al.y=r r.y=h
+        y | d.e.e.o.r=di d.e.e.e.e.k.e.o.d.y=? d.al=de d.e.e.e.d.y=da q.o.k.o.r=bicu al=? d.e.e.e.s=h
+        d | p.d.e.e.e.o.d.y=er e.e.f.o.l=m d.e.e.o.f.o.l=diled o.k.e.o.d.y=ol q.o.k.al.d.y=beca y.t.ar.o.d.y=rl d.e.e.e.d.y=ca d.e.e.e.d.y=ca d.air=?
+        s | s.air=? o.l=a d.aiin=n d.aiin=n d.al=de d.o.l=ded e.e.e.o.d.y=er d.air.al.y=der d.air.al=de d.o.l.ar.d.e.e.y.d.o.r=diaccadu
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=beca o.k.y=ol o.l=a k.e.e.e.e.k.y=i q.o.k.y=ol d.ar.y=ur o.k.e.e.s=h o.l.y=ar
+        e | t.o.d.e.e.e.y=ca k.e.o.d.y=ol e.e.d.y=ca k.e.o.d.y=ol d.e.e.e.d.y=ca d.e.e.e.k.e.e.f.y=ca e.e.d.y=ca d.e.e.e.o.l=b d.e.e.o.l=b k.e.d.y=ol d.al.y=der
+    @172; | r.aiir=? e.e.e.o.l=m k.al=oc d.e.e.e.o.d.y=er e.e.e.e.t.e.d.y=g d.al=de d.e.e.o.l=m q.o.k.e.o.d.y=ol e.e.o.d.y=er k.e.e.e.o.d.y=da
+        x | s.d.e.e.e.d.y=rc o.t.e.e.d.y=i y.k.e.e.o.d.y=er d.e.e.e.o.e.e.t.y=c o.l=a l.d=de l.d.e.e.e.d.y=dc e.e.o.k.e.e.y=or e.e.e.k.e.y=i e.e.e.y=i
+        t | y.d.e.e.e.e.o.d=led q.o.t.e.e.o.d=e q.o.t.o.l=m q.o.k.y=ol e.e.e.e.k.e.d.y=i d.e.e.e.y=ca d.e.e.e.o.l=b e.e.e.k.y=i e.e.e.o=? d.o.r=du
+    @195; | y.d.aiin=n d.e.e.e.d.y=ca o.t.e.e.e.d.y=i o.t.e.o.e.e.e.y=ca t.o.l.e.e.e.d.y=ca l.d.e.e.e.o.d.y=deda q.o.k.y=ol d.aiin=n o.t.am=ca
+        l | t.e.e.e.o=? d.e.e.e.o.r=cl o.t.e.o.d.y=er l.p.e.e.e.e.s=? o.l=a ar=u al.k.e.y=l o.t.e.y=i l.t.d.e.e.o.l.y=dema d.e.e.e.e.e.t.y=ca r.o.l=c
+        r | d.aiin=n d.e.e.e.o.l=b q.o.e.e.t.e.d.y=i q.o.k.e.d.y=bica l.e.e.e.y=ca q.o.k.al.y=ger d.e.e.e.e.t.y=ca q.o.t.al=ge o.t.e.e.d.y=i
+        t | q.o.k.e.y=ol ar=u o.l.k.e.o.l=mim q.o.k.al=be e.e.e.o.k.y=i y.k.e.e.d.y=ru e.e.o.d.y=er d.e.e.e.o.d.y=da q.o.k.y=ol l.d.y=al
+        o | d.o.r=ds aiin=n d.e.e.e.e.o.l=? l.d.e.e.e.d.y=ac l.e.e.e.d.y=da e.e.e.e.d.y=i d.e.e.e.k.o.l=dia d.al.o.l=ded l.o.d.aiin=ain
+        x | d.e.e.e.o.l=? o.t.e.e.y=i l.d.aiin=den o.k.al.e.e.e.d.y=odi p.e.e.e.d.y=i k.o.d.y=ol q.o.t.e.e.e.d.y=i e.e.p.e.d.y=i
+        f | d.aiin=n d.e.e.e.y=ca q.o.t.e.o.l.y=ma r.aiin=n d.e.e.e.e.d.y=ca d.e.e.e.e.t.y=ca l.k.e.o.l=dim q.o.k.o.l=a d.k.ar=cb
+        d | l.e.e.e.y=ma l.k.e.e.d.y=du e.e.e.t.y=i d.e.e.e.k.al.y=ca d.e.e.e.e.k.ar=?
+  #13 excess 257.4 bits: letter beak after step icount_nr [i from place n+ r- x1] T34 in 4 out alt13 | line ring4 lone next cw origin 7; best language me (605.4, Latin 551.1)
+        y | p.d.aiin=g o.t.e.e.d.y=s o.p.e.e.e.d.y=to e.e.a.p=? e.e.e.f.e.e.y=d d.e.e.d.d.y=i y.p.e.e.e.s=? e.e.o.l.p.e.e.d=? o.k.e.d.al.s=af
+        o | s.air=? d.e.e.e.k.e.y=to q.o.k.e.e.d.ar=te o.k.al=a o.k.e.d.y=tin q.o.k.e.e.d.y=d q.o.k.al=a o.k.e.d.y=tin q.o.k.d.e.e.d=?
+        s | y.k.d.e.e.e.d.y=hito e.e.a.d.y=han e.e.t.d.y=n q.o.k.e.e.s=or e.e.e.e.o=? o.k.e.e.o.d.y=uan e.e.e.k.e.e.y=d e.e.e.d.y=e e.e.e.e.k.y=d
+       sh | d.e.e.d.y=e q.o.t.e.d.y=s e.e.d.y=h e.e.e.d.y=d q.o.t.e.d.al=f e.e.e.e.p.e.o.r=? y.k.a.d.y=hihan d.ar=te q.o.t.e.y=s k.al.ar=ue
+        y | q.o.k.e.e.o.d.y=uan q.o.k.e.o.d.y=tin q.o.k.e.o.d.y=tin q.o.k.ar=c d.e.e.e.k.y=uo q.o.k.e.e.o.d.y=uan o.k.e.d.y=tin k.o.d.ar.y=oen
+        d | y.k.e.e.o.d.y=dan e.e.o.e.k.e.e.y=d o.k.e.o.d.y=uin e.e.e.k.e.o.d.y=oun q.o.k.e.e.y=d d.y.k.y=nin e.e.e.e.t.o=? r.o.t.aiin=el
+        o | d.d.e.e.e.o.l=? o.k.aiin=g d.e.e.e.o.d.aiin=un
+        f | t.o.e.e.p.e.e.y=to d.o.l=ua k.a.o.d.y=han q.o.k.e.o.d.y=tin q.o.k.d.e.e.y=d q.o.p.aiin=g d.air=? y.k.o=nit d.a.s=r o.k.y.d=uint
+    @169; | d.d.e.e.o.l.d.aiin=ucul d.al.k.y=fin d.e.e.k.y=d q.o.k.y=uin d.e.e.e.k.air=? e.e.o.t.y=e d.ar=te o.k.e.e.y=d d.e.e.d.y=e y.k.o.l=nd
+        x | q.o.e.e.e.k.y=to d.e.e.e.e.t.y=us d.al.al=f d.e.e.e.d.y=to e.e.e.t.ar=? d.e.e.e.o.d=tu d.e.e.o.k.aiir=tis e.e.e.e.k.e.y=d d.ar.d=ueu
+      air | d.e.e.o.r=o d.e.e.e.o.d.al=uaf d.e.e.o.l.d.y=tcn q.o.k.e.e.e.d.y=d q.o.f.e.e.y=ond q.o.t.y=n e.e.e.d.aiir=s e.e.e.e.s=? k.ar.d.y=can
+        d | q.o.k.e.e.e.y=d q.o.k.aiir=? e.e.e.k.y=d d.al.y=fr d.aiin=ul d.al.d.e.e.e.d.y=i e.e.e.d.y=d l.k.ar.o.l=sica o.k.e.d.y=tin
+       sh | o.l=ta e.e.e.e.k.y=d d.aiir=? e.e.k.y=e a.x.o.r=hse a.k.ar=hic d.e.e=? y=n d.aiin=ul
+        y | p.e.e.o.f=on d.e.e.o.l.f.o.s.d.aiin=tmthul q.o.t.ar=ue o.t.al.o.r=ate f.e.e.e.d.y.s=thi e.e.e.d.y=d d.ar=ue o.d.air=? o.f.ar.am=ond
+        f | d.al.e.e.e.e.e.k.y=fo d.e.e.e.o.l=uc d.air.o.d.y=uan e.e.e.k.e.e.y=d d.e.e.e.d=? y.k.e.d.e.e.o=? l=t l.o.r=tte d.e.e.e.o.r=o e.e.e.al=u
+        f | d.o.r.d.e.e.e.d.y=i o.k.ar=m d.e.e.e.d.y=to k.e.e.e.o.d.y=oun e.e.x.ar=? d.al.y=fr f.e.e.d.ar=te e.e.e.o.r=o al.y=l r.y=er
+        y | d.e.e.o.r=tte d.e.e.e.e.k.e.o.d.y=uan d.al=f d.e.e.e.d.y=b q.o.k.o.r=ote al=a d.e.e.e.s=ur
+        d | p.d.e.e.e.o.d.y=uan e.e.f.o.l=ta d.e.e.o.f.o.l=ttta o.k.e.o.d.y=tin q.o.k.al.d.y=ath y.t.ar.o.d.y=n d.e.e.e.d.y=to d.e.e.e.d.y=to d.air=?
+        s | s.air=? o.l=ua d.aiin=tl d.aiin=ul d.al=f d.o.l=ua e.e.e.o.d.y=d d.air.al.y=fr d.air.al=f d.o.l.ar.d.e.e.y.d.o.r=uabbete
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=ath o.k.y=tin o.l=ta k.e.e.e.e.k.y=e q.o.k.y=uin d.ar.y=ten o.k.e.e.s=or o.l.y=uan
+        e | t.o.d.e.e.e.y=tad k.e.o.d.y=oun e.e.d.y=d k.e.o.d.y=oun d.e.e.e.d.y=to d.e.e.e.k.e.e.f.y=to e.e.d.y=d d.e.e.e.o.l=uc d.e.e.o.l=uc k.e.d.y=or d.al.y=fr
+    @172; | r.aiir=s e.e.e.o.l=? k.al=a d.e.e.e.o.d.y=tan e.e.e.e.t.e.d.y=d d.al=f d.e.e.o.l=uc q.o.k.e.o.d.y=uin e.e.o.d.y=d k.e.e.e.o.d.y=oun
+        x | s.d.e.e.e.d.y=b o.t.e.e.d.y=b y.k.e.e.o.d.y=han d.e.e.e.o.e.e.t.y=ts o.l=ua l.d=tt l.d.e.e.e.d.y=b e.e.o.k.e.e.y=d e.e.e.k.e.y=d e.e.e.y=d
+        t | y.d.e.e.e.e.o.d=ua q.o.t.e.e.o.d=tu q.o.t.o.l=ta q.o.k.y=tin e.e.e.e.k.e.d.y=d d.e.e.e.y=uo d.e.e.e.o.l=uc e.e.e.k.y=e e.e.e.o=? d.o.r=tte
+    @195; | y.d.aiin=nl d.e.e.e.d.y=to o.t.e.e.e.d.y=s o.t.e.o.e.e.e.y=to t.o.l.e.e.e.d.y=uad l.d.e.e.e.o.d.y=uan q.o.k.y=tin d.aiin=ul o.t.am=d
+        l | t.e.e.e.o=? d.e.e.e.o.r=n o.t.e.o.d.y=ouh l.p.e.e.e.e.s=? o.l=ua ar=c al.k.e.y=aid o.t.e.y=on l.t.d.e.e.o.l.y=sch d.e.e.e.e.e.t.y=to r.o.l=nd
+        r | d.aiin=ul d.e.e.e.o.l=uc q.o.e.e.t.e.d.y=on q.o.k.e.d.y=tid l.e.e.e.y=to q.o.k.al.y=ur d.e.e.e.e.t.y=to q.o.t.al=u o.t.e.e.d.y=on
+        t | q.o.k.e.y=tid ar=c o.l.k.e.o.l=omom q.o.k.al=a e.e.e.o.k.y=d y.k.e.e.d.y=hid e.e.o.d.y=n d.e.e.e.o.d.y=tan q.o.k.y=tin l.d.y=tan
+        o | d.o.r=ttg aiin=g d.e.e.e.e.o.l=? l.d.e.e.e.d.y=m l.e.e.e.d.y=to e.e.e.e.d.y=n d.e.e.e.k.o.l=? d.al.o.l=fa l.o.d.aiin=tn
+        x | d.e.e.e.o.l=ta o.t.e.e.y=s l.d.aiin=tl o.k.al.e.e.e.d.y=uo p.e.e.e.d.y=d k.o.d.y=oth q.o.t.e.e.e.d.y=s e.e.p.e.d.y=d
+        f | d.aiin=ul d.e.e.e.y=to q.o.t.e.o.l.y=s r.aiin=el d.e.e.e.e.d.y=to d.e.e.e.e.t.y=to l.k.e.o.l=sm q.o.k.o.l=om d.k.ar=uic
+        d | l.e.e.e.y=to l.k.e.e.d.y=tid e.e.e.t.y=d d.e.e.e.k.al.y=to d.e.e.e.e.k.ar=?
+  #14 excess 254.9 bits: letter beak after step ecount [e from place x17] T34 in 4 out alt13 | line order lone reset cw origin 7; best language me (593.8, Latin 529.5)
+        y | p.d.aiin=g o.t.e.e.d.y=on o.p.e.e.e.d.y=h e.e.a.p=? e.e.e.f.e.e.y=d d.e.e.d.d.y=i y.p.e.e.e.s=? e.e.o.l.p.e.e.d=? o.k.e.d.al.s=af
+        o | s.air=? d.e.e.e.k.e.y=to q.o.k.e.e.d.ar=ud o.k.al=a o.k.e.d.y=tid q.o.k.e.e.d.y=d q.o.k.al=a o.k.e.d.y=tin q.o.k.d.e.e.d=?
+        s | y.k.d.e.e.e.d.y=him e.e.a.d.y=? e.e.t.d.y=n q.o.k.e.e.s=or e.e.e.e.o=? o.k.e.e.o.d.y=uad e.e.e.k.e.e.y=e e.e.e.d.y=e e.e.e.e.k.y=e
+       sh | d.e.e.d.y=ur q.o.t.e.d.y=n e.e.d.y=d e.e.e.d.y=b q.o.t.e.d.al=otu e.e.e.e.p.e.o.r=n y.k.a.d.y=diur d.ar=e q.o.t.e.y=ur k.al.ar=ue
+        y | q.o.k.e.e.o.d.y=uan q.o.k.e.o.d.y=oun q.o.k.e.o.d.y=ouh q.o.k.ar=m d.e.e.e.k.y=to q.o.k.e.e.o.d.y=uan o.k.e.d.y=tid k.o.d.ar.y=oter
+        d | y.k.e.e.o.d.y=dan e.e.o.e.k.e.e.y=d o.k.e.o.d.y=ouh e.e.e.k.e.o.d.y=oun q.o.k.e.e.y=d d.y.k.y=uron e.e.e.e.t.o=? r.o.t.aiin=nl
+        o | d.d.e.e.e.o.l=uc o.k.aiin=uif d.e.e.e.o.d.aiin=uaf
+        f | t.o.e.e.p.e.e.y=to d.o.l=ua k.a.o.d.y=han q.o.k.e.o.d.y=oun q.o.k.d.e.e.y=d q.o.p.aiin=f d.air=? y.k.o=hit d.a.s=r o.k.y.d=uint
+    @169; | d.d.e.e.o.l.d.aiin=uaf d.al.k.y=fid d.e.e.k.y=un q.o.k.y=tin d.e.e.e.k.air=? e.e.o.t.y=c d.ar=e o.k.e.e.y=d d.e.e.d.y=b y.k.o.l=od
+        x | q.o.e.e.e.k.y=to d.e.e.e.e.t.y=tb d.al.al=fe d.e.e.e.d.y=m e.e.e.t.ar=? d.e.e.e.o.d=ua d.e.e.o.k.aiir=tis e.e.e.e.k.e.y=d d.ar.d=ea
+      air | d.e.e.o.r=? d.e.e.e.o.d.al=tas d.e.e.o.l.d.y=uan q.o.k.e.e.e.d.y=e q.o.f.e.e.y=und q.o.t.y=n e.e.e.d.aiir=s e.e.e.e.s=e k.ar.d.y=ean
+        d | q.o.k.e.e.e.y=e q.o.k.aiir=uis e.e.e.k.y=h d.al.y=fr d.aiin=un d.al.d.e.e.e.d.y=tem e.e.e.d.y=d l.k.ar.o.l=sica o.k.e.d.y=tid
+       sh | o.l=ua e.e.e.e.k.y=d d.aiir=? e.e.k.y=d a.x.o.r=hse a.k.ar=hic d.e.e=? y=d d.aiin=ul
+        y | p.e.e.o.f=? d.e.e.o.l.f.o.s.d.aiin=ucthul q.o.t.ar=ue o.t.al.o.r=ate f.e.e.e.d.y.s=thi e.e.e.d.y=d d.ar=e o.d.air=? o.f.ar.am=d
+        f | d.al.e.e.e.e.e.k.y=fo d.e.e.e.o.l=ua d.air.o.d.y=tth e.e.e.k.e.e.y=d d.e.e.e.d=? y.k.e.d.e.e.o=? l=s l.o.r=scn d.e.e.e.o.r=o e.e.e.al=s
+        f | d.o.r.d.e.e.e.d.y=i o.k.ar=e d.e.e.e.d.y=m k.e.e.e.o.d.y=oad e.e.x.ar=? d.al.y=fr f.e.e.d.ar=? e.e.e.o.r=n al.y=l r.y=er
+        y | d.e.e.o.r=n d.e.e.e.e.k.e.o.d.y=tad d.al=f d.e.e.e.d.y=b q.o.k.o.r=ote al=a d.e.e.e.s=ur
+        d | p.d.e.e.e.o.d.y=uad e.e.f.o.l=ta d.e.e.o.f.o.l=ttta o.k.e.o.d.y=tun q.o.k.al.d.y=ath y.t.ar.o.d.y=heuad d.e.e.e.d.y=to d.e.e.e.d.y=to d.air=?
+        s | s.air=? o.l=ua d.aiin=un d.aiin=un d.al=f d.o.l=ua e.e.e.o.d.y=d d.air.al.y=fr d.air.al=f d.o.l.ar.d.e.e.y.d.o.r=udeadan
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=ath o.k.y=tin o.l=ta k.e.e.e.e.k.y=e q.o.k.y=uin d.ar.y=ten o.k.e.e.s=or o.l.y=uad
+        e | t.o.d.e.e.e.y=uad k.e.o.d.y=ouh e.e.d.y=d k.e.o.d.y=ouh d.e.e.e.d.y=to d.e.e.e.k.e.e.f.y=to e.e.d.y=d d.e.e.e.o.l=uc d.e.e.o.l=ua k.e.d.y=or d.al.y=fr
+    @172; | r.aiir=s e.e.e.o.l=? k.al=a d.e.e.e.o.d.y=tad e.e.e.e.t.e.d.y=e d.al=f d.e.e.o.l=uc q.o.k.e.o.d.y=oun e.e.o.d.y=d k.e.e.e.o.d.y=oan
+        x | s.d.e.e.e.d.y=iad o.t.e.e.d.y=on y.k.e.e.o.d.y=dan d.e.e.e.o.e.e.t.y=to o.l=ua l.d=sa l.d.e.e.e.d.y=sad e.e.o.k.e.e.y=d e.e.e.k.e.y=d e.e.e.y=d
+        t | y.d.e.e.e.e.o.d=ua q.o.t.e.e.o.d=ta q.o.t.o.l=ta q.o.k.y=tin e.e.e.e.k.e.d.y=d d.e.e.e.y=to d.e.e.e.o.l=uc e.e.e.k.y=b e.e.e.o=? d.o.r=tte
+    @195; | y.d.aiin=dm d.e.e.e.d.y=to o.t.e.e.e.d.y=b o.t.e.o.e.e.e.y=b t.o.l.e.e.e.d.y=b l.d.e.e.e.o.d.y=uad q.o.k.y=uid d.aiin=ul o.t.am=d
+        l | t.e.e.e.o=? d.e.e.e.o.r=o o.t.e.o.d.y=tuh l.p.e.e.e.e.s=? o.l=ua ar=c al.k.e.y=aid o.t.e.y=om l.t.d.e.e.o.l.y=sch d.e.e.e.e.e.t.y=tb r.o.l=ea
+        r | d.aiin=ul d.e.e.e.o.l=uc q.o.e.e.t.e.d.y=os q.o.k.e.d.y=tin l.e.e.e.y=to q.o.k.al.y=ur d.e.e.e.e.t.y=us q.o.t.al=a o.t.e.e.d.y=s
+        t | q.o.k.e.y=tid ar=b o.l.k.e.o.l=oc q.o.k.al=u e.e.e.o.k.y=e y.k.e.e.d.y=m e.e.o.d.y=d d.e.e.e.o.d.y=uan q.o.k.y=tin l.d.y=tan
+        o | d.o.r=tte aiin=f d.e.e.e.e.o.l=uc l.d.e.e.e.d.y=tte l.e.e.e.d.y=to e.e.e.e.d.y=d d.e.e.e.k.o.l=uc d.al.o.l=fa l.o.d.aiin=th
+        x | d.e.e.e.o.l=uc o.t.e.e.y=or l.d.aiin=th o.k.al.e.e.e.d.y=an p.e.e.e.d.y=d k.o.d.y=oth q.o.t.e.e.e.d.y=to e.e.p.e.d.y=d
+        f | d.aiin=ul d.e.e.e.y=uo q.o.t.e.o.l.y=uch r.aiin=el d.e.e.e.e.d.y=to d.e.e.e.e.t.y=to l.k.e.o.l=sc q.o.k.o.l=om d.k.ar=tic
+        d | l.e.e.e.y=to l.k.e.e.d.y=tin e.e.e.t.y=d d.e.e.e.k.al.y=uo d.e.e.e.e.k.ar=?
+  #15 excess 254.9 bits: letter beak after step icount_nr [i from state n+ r- x17] T34 in 4 out alt13 | line ring4 lone reset cw origin 7; best language me (514.9, Latin 466.3)
+        y | p.d.aiin=g o.t.e.e.d.y=on o.p.e.e.e.d.y=to e.e.a.p=? e.e.e.f.e.e.y=d d.e.e.d.d.y=i y.p.e.e.e.s=e e.e.o.l.p.e.e.d=? o.k.e.d.al.s=as
+        o | s.air=? d.e.e.e.k.e.y=to q.o.k.e.e.d.ar=ue o.k.al=a o.k.e.d.y=tin q.o.k.e.e.d.y=d q.o.k.al=a o.k.e.d.y=tin q.o.k.d.e.e.d=?
+        s | y.k.d.e.e.e.d.y=hito e.e.a.d.y=han e.e.t.d.y=n q.o.k.e.e.s=or e.e.e.e.o=? o.k.e.e.o.d.y=uan e.e.e.k.e.e.y=d e.e.e.d.y=e e.e.e.e.k.y=d
+       sh | d.e.e.d.y=e q.o.t.e.d.y=s e.e.d.y=h e.e.e.d.y=d q.o.t.e.d.al=f e.e.e.e.p.e.o.r=? y.k.a.d.y=hihan d.ar=te q.o.t.e.y=s k.al.ar=ue
+        y | q.o.k.e.e.o.d.y=uan q.o.k.e.o.d.y=tin q.o.k.e.o.d.y=tin q.o.k.ar=c d.e.e.e.k.y=uo q.o.k.e.e.o.d.y=uan o.k.e.d.y=tin k.o.d.ar.y=oen
+        d | y.k.e.e.o.d.y=dan e.e.o.e.k.e.e.y=d o.k.e.o.d.y=uin e.e.e.k.e.o.d.y=oun q.o.k.e.e.y=d d.y.k.y=nin e.e.e.e.t.o=? r.o.t.aiin=?
+        o | d.d.e.e.e.o.l=? o.k.aiin=? d.e.e.e.o.d.aiin=ti
+        f | t.o.e.e.p.e.e.y=to d.o.l=ua k.a.o.d.y=han q.o.k.e.o.d.y=tin q.o.k.d.e.e.y=d q.o.p.aiin=? d.air=? y.k.o=hit d.a.s=r o.k.y.d=uida
+    @169; | d.d.e.e.o.l.d.aiin=? d.al.k.y=fin d.e.e.k.y=d q.o.k.y=uin d.e.e.e.k.air=tis e.e.o.t.y=c d.ar=e o.k.e.e.y=d d.e.e.d.y=b y.k.o.l=od
+        x | q.o.e.e.e.k.y=to d.e.e.e.e.t.y=us d.al.al=f d.e.e.e.d.y=to e.e.e.t.ar=? d.e.e.e.o.d=tu d.e.e.o.k.aiir=? e.e.e.e.k.e.y=d d.ar.d=ea
+      air | d.e.e.o.r=n d.e.e.e.o.d.al=tua d.e.e.o.l.d.y=tcur q.o.k.e.e.e.d.y=e q.o.f.e.e.y=und q.o.t.y=n e.e.e.d.aiir=? e.e.e.e.s=e k.ar.d.y=eth
+        d | q.o.k.e.e.e.y=e q.o.k.aiir=? e.e.e.k.y=d d.al.y=fr d.aiin=? d.al.d.e.e.e.d.y=i e.e.e.d.y=d l.k.ar.o.l=sica o.k.e.d.y=tin
+       sh | o.l=ta e.e.e.e.k.y=d d.aiir=? e.e.k.y=d a.x.o.r=? a.k.ar=e d.e.e=? y=d d.aiin=?
+        y | p.e.e.o.f=on d.e.e.o.l.f.o.s.d.aiin=tmthul q.o.t.ar=ue o.t.al.o.r=ate f.e.e.e.d.y.s=thi e.e.e.d.y=d d.ar=ue o.d.air=s o.f.ar.am=d
+        f | d.al.e.e.e.e.e.k.y=fo d.e.e.e.o.l=uc d.air.o.d.y=uan e.e.e.k.e.e.y=d d.e.e.e.d=? y.k.e.d.e.e.o=? l=t l.o.r=ttg d.e.e.e.o.r=o e.e.e.al=u
+        f | d.o.r.d.e.e.e.d.y=i o.k.ar=m d.e.e.e.d.y=to k.e.e.e.o.d.y=oun e.e.x.ar=? d.al.y=fr f.e.e.d.ar=te e.e.e.o.r=o al.y=l r.y=er
+        y | d.e.e.o.r=tte d.e.e.e.e.k.e.o.d.y=uan d.al=f d.e.e.e.d.y=b q.o.k.o.r=ote al=a d.e.e.e.s=ur
+        d | p.d.e.e.e.o.d.y=uan e.e.f.o.l=ta d.e.e.o.f.o.l=ttta o.k.e.o.d.y=tin q.o.k.al.d.y=ath y.t.ar.o.d.y=n d.e.e.e.d.y=to d.e.e.e.d.y=to d.air=?
+        s | s.air=s o.l=ua d.aiin=un d.aiin=? d.al=f d.o.l=ua e.e.e.o.d.y=d d.air.al.y=fr d.air.al=f d.o.l.ar.d.e.e.y.d.o.r=uabbean
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=ath o.k.y=tin o.l=ta k.e.e.e.e.k.y=e q.o.k.y=uin d.ar.y=ten o.k.e.e.s=or o.l.y=uan
+        e | t.o.d.e.e.e.y=tad k.e.o.d.y=oun e.e.d.y=d k.e.o.d.y=oun d.e.e.e.d.y=to d.e.e.e.k.e.e.f.y=to e.e.d.y=d d.e.e.e.o.l=uc d.e.e.o.l=uc k.e.d.y=or d.al.y=fr
+    @172; | r.aiir=s e.e.e.o.l=? k.al=a d.e.e.e.o.d.y=tad e.e.e.e.t.e.d.y=? d.al=f d.e.e.o.l=uc q.o.k.e.o.d.y=uin e.e.o.d.y=d k.e.e.e.o.d.y=oun
+        x | s.d.e.e.e.d.y=b o.t.e.e.d.y=b y.k.e.e.o.d.y=han d.e.e.e.o.e.e.t.y=ts o.l=ua l.d=tt l.d.e.e.e.d.y=b e.e.o.k.e.e.y=d e.e.e.k.e.y=d e.e.e.y=d
+        t | y.d.e.e.e.e.o.d=ua q.o.t.e.e.o.d=tu q.o.t.o.l=ta q.o.k.y=tin e.e.e.e.k.e.d.y=d d.e.e.e.y=uo d.e.e.e.o.l=uc e.e.e.k.y=e e.e.e.o=? d.o.r=tte
+    @195; | y.d.aiin=? d.e.e.e.d.y=m o.t.e.e.e.d.y=s o.t.e.o.e.e.e.y=to t.o.l.e.e.e.d.y=uad l.d.e.e.e.o.d.y=uad q.o.k.y=uin d.aiin=? o.t.am=d
+        l | t.e.e.e.o=? d.e.e.e.o.r=n o.t.e.o.d.y=ouh l.p.e.e.e.e.s=? o.l=ua ar=c al.k.e.y=aid o.t.e.y=on l.t.d.e.e.o.l.y=sch d.e.e.e.e.e.t.y=to r.o.l=nd
+        r | d.aiin=? d.e.e.e.o.l=ua q.o.e.e.t.e.d.y=s q.o.k.e.d.y=tin l.e.e.e.y=to q.o.k.al.y=ur d.e.e.e.e.t.y=us q.o.t.al=a o.t.e.e.d.y=s
+        t | q.o.k.e.y=tid ar=c o.l.k.e.o.l=omom q.o.k.al=a e.e.e.o.k.y=d y.k.e.e.d.y=hid e.e.o.d.y=n d.e.e.e.o.d.y=tan q.o.k.y=tin l.d.y=tan
+        o | d.o.r=ttg aiin=? d.e.e.e.e.o.l=uc l.d.e.e.e.d.y=tad l.e.e.e.d.y=so e.e.e.e.d.y=d d.e.e.e.k.o.l=uc d.al.o.l=fa l.o.d.aiin=th
+        x | d.e.e.e.o.l=? o.t.e.e.y=s l.d.aiin=? o.k.al.e.e.e.d.y=uo p.e.e.e.d.y=d k.o.d.y=oth q.o.t.e.e.e.d.y=s e.e.p.e.d.y=d
+        f | d.aiin=? d.e.e.e.y=to q.o.t.e.o.l.y=s r.aiin=? d.e.e.e.e.d.y=to d.e.e.e.e.t.y=to l.k.e.o.l=sa q.o.k.o.l=tita d.k.ar=tic
+        d | l.e.e.e.y=to l.k.e.e.d.y=tid e.e.e.t.y=d d.e.e.e.k.al.y=to d.e.e.e.e.k.ar=?
+  #16 excess 254.7 bits: letter beak after step icount_nr [i from place n+ r- x1] T34 in 4 out alt31 | line ring4 lone reset ccw origin 10; best language turkish (667.1, Latin 605.6)
+        y | p.d.aiin=n o.t.e.e.d.y=i o.p.e.e.e.d.y=i e.e.a.p=? e.e.e.f.e.e.y=la d.e.e.d.d.y=ca y.p.e.e.e.s=h e.e.o.l.p.e.e.d=be o.k.e.d.al.s=co
+        o | s.air=? d.e.e.e.k.e.y=dl q.o.k.e.e.d.ar=a o.k.al=be o.k.e.d.y=ol q.o.k.e.e.d.y=cu q.o.k.al=ce o.k.e.d.y=ol q.o.k.d.e.e.d=de
+        s | y.k.d.e.e.e.d.y=rica e.e.a.d.y=? e.e.t.d.y=? q.o.k.e.e.s=h e.e.e.e.o=? o.k.e.e.o.d.y=ca e.e.e.k.e.e.y=i e.e.e.d.y=i e.e.e.e.k.y=i
+       sh | d.e.e.d.y=ca q.o.t.e.d.y=i e.e.d.y=ca e.e.e.d.y=i q.o.t.e.d.al=de e.e.e.e.p.e.o.r=? y.k.a.d.y=orca d.ar=u q.o.t.e.y=i k.al.ar=ocu
+        y | q.o.k.e.e.o.d.y=ca q.o.k.e.o.d.y=bier q.o.k.e.o.d.y=ol q.o.k.ar=oc d.e.e.e.k.y=ca q.o.k.e.e.o.d.y=ca o.k.e.d.y=ol k.o.d.ar.y=ur
+        d | y.k.e.e.o.d.y=da e.e.o.e.k.e.e.y=i o.k.e.o.d.y=ol e.e.e.k.e.o.d.y=er q.o.k.e.e.y=cu d.y.k.y=caol e.e.e.e.t.o=? r.o.t.aiin=n
+        o | d.d.e.e.e.o.l=ded o.k.aiin=os d.e.e.e.o.d.aiin=es
+        f | t.o.e.e.p.e.e.y=i d.o.l=ded k.a.o.d.y=orca q.o.k.e.o.d.y=bier q.o.k.d.e.e.y=bica q.o.p.aiin=cs d.air=? y.k.o=ric d.a.s=ch o.k.y.d=old
+    @169; | d.d.e.e.o.l.d.aiin=demen d.al.k.y=ccol d.e.e.k.y=du q.o.k.y=r d.e.e.e.k.air=? e.e.o.t.y=cl d.ar=u o.k.e.e.y=cu d.e.e.d.y=ca y.k.o.l=ric
+        x | q.o.e.e.e.k.y=i d.e.e.e.e.t.y=g d.al.al=de d.e.e.e.d.y=ca e.e.e.t.ar=? d.e.e.e.o.d=d d.e.e.o.k.aiir=diog e.e.e.e.k.e.y=i d.ar.d=uf
+      air | d.e.e.o.r=di d.e.e.e.o.d.al=de d.e.e.o.l.d.y=mer q.o.k.e.e.e.d.y=cu q.o.f.e.e.y=la q.o.t.y=cl e.e.e.d.aiir=dg e.e.e.e.s=? k.ar.d.y=ul
+        d | q.o.k.e.e.e.y=cu q.o.k.aiir=? e.e.e.k.y=i d.al.y=der d.aiin=n d.al.d.e.e.e.d.y=deca e.e.e.d.y=i l.k.ar.o.l=aba o.k.e.d.y=ol
+       sh | o.l=a e.e.e.e.k.y=i d.aiir=? e.e.k.y=ol a.x.o.r=gu a.k.ar=oc d.e.e=? y=r d.aiin=n
+        y | p.e.e.o.f=l d.e.e.o.l.f.o.s.d.aiin=mfsen q.o.t.ar=u o.t.al.o.r=cecu f.e.e.e.d.y.s=io e.e.e.d.y=i d.ar=u o.d.air=? o.f.ar.am=la
+        f | d.al.e.e.e.e.e.k.y=dei d.e.e.e.o.l=m d.air.o.d.y=cl e.e.e.k.e.e.y=i d.e.e.e.d=? y.k.e.d.e.e.o=? l=a l.o.r=as d.e.e.e.o.r=di e.e.e.al=?
+        f | d.o.r.d.e.e.e.d.y=duca o.k.ar=cb d.e.e.e.d.y=ca k.e.e.e.o.d.y=da e.e.x.ar=gc d.al.y=der f.e.e.d.ar=u e.e.e.o.r=? al.y=r r.y=h
+        y | d.e.e.o.r=di d.e.e.e.e.k.e.o.d.y=? d.al=de d.e.e.e.d.y=da q.o.k.o.r=bicu al=? d.e.e.e.s=h
+        d | p.d.e.e.e.o.d.y=er e.e.f.o.l=m d.e.e.o.f.o.l=diled o.k.e.o.d.y=ol q.o.k.al.d.y=beca y.t.ar.o.d.y=rl d.e.e.e.d.y=ca d.e.e.e.d.y=ca d.air=?
+        s | s.air=? o.l=a d.aiin=n d.aiin=n d.al=de d.o.l=ded e.e.e.o.d.y=er d.air.al.y=der d.air.al=de d.o.l.ar.d.e.e.y.d.o.r=diaccadu
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=beca o.k.y=ol o.l=a k.e.e.e.e.k.y=i q.o.k.y=ol d.ar.y=ur o.k.e.e.s=h o.l.y=ar
+        e | t.o.d.e.e.e.y=ca k.e.o.d.y=ol e.e.d.y=ca k.e.o.d.y=ol d.e.e.e.d.y=ca d.e.e.e.k.e.e.f.y=ca e.e.d.y=ca d.e.e.e.o.l=b d.e.e.o.l=b k.e.d.y=ol d.al.y=der
+    @172; | r.aiir=? e.e.e.o.l=m k.al=oc d.e.e.e.o.d.y=er e.e.e.e.t.e.d.y=g d.al=de d.e.e.o.l=m q.o.k.e.o.d.y=ol e.e.o.d.y=er k.e.e.e.o.d.y=da
+        x | s.d.e.e.e.d.y=rc o.t.e.e.d.y=i y.k.e.e.o.d.y=er d.e.e.e.o.e.e.t.y=c o.l=a l.d=de l.d.e.e.e.d.y=dc e.e.o.k.e.e.y=or e.e.e.k.e.y=i e.e.e.y=i
+        t | y.d.e.e.e.e.o.d=led q.o.t.e.e.o.d=e q.o.t.o.l=m q.o.k.y=ol e.e.e.e.k.e.d.y=i d.e.e.e.y=ca d.e.e.e.o.l=b e.e.e.k.y=i e.e.e.o=? d.o.r=du
+    @195; | y.d.aiin=n d.e.e.e.d.y=ca o.t.e.e.e.d.y=l o.t.e.o.e.e.e.y=ca t.o.l.e.e.e.d.y=ca l.d.e.e.e.o.d.y=deda q.o.k.y=gil d.aiin=n o.t.am=ca
+        l | t.e.e.e.o=? d.e.e.e.o.r=cl o.t.e.o.d.y=er l.p.e.e.e.e.s=? o.l=a ar=u al.k.e.y=l o.t.e.y=i l.t.d.e.e.o.l.y=dema d.e.e.e.e.e.t.y=ca r.o.l=c
+        r | d.aiin=n d.e.e.e.o.l=b q.o.e.e.t.e.d.y=i q.o.k.e.d.y=bica l.e.e.e.y=ca q.o.k.al.y=ger d.e.e.e.e.t.y=ca q.o.t.al=ge o.t.e.e.d.y=i
+        t | q.o.k.e.y=ol ar=u o.l.k.e.o.l=mim q.o.k.al=be e.e.e.o.k.y=i y.k.e.e.d.y=ru e.e.o.d.y=er d.e.e.e.o.d.y=da q.o.k.y=ol l.d.y=al
+        o | d.o.r=ds aiin=n d.e.e.e.e.o.l=? l.d.e.e.e.d.y=ac l.e.e.e.d.y=da e.e.e.e.d.y=i d.e.e.e.k.o.l=dia d.al.o.l=ded l.o.d.aiin=ain
+        x | d.e.e.e.o.l=? o.t.e.e.y=i l.d.aiin=den o.k.al.e.e.e.d.y=odi p.e.e.e.d.y=i k.o.d.y=ol q.o.t.e.e.e.d.y=i e.e.p.e.d.y=i
+        f | d.aiin=n d.e.e.e.y=ca q.o.t.e.o.l.y=ma r.aiin=n d.e.e.e.e.d.y=ca d.e.e.e.e.t.y=ca l.k.e.o.l=dim q.o.k.o.l=a d.k.ar=cb
+        d | l.e.e.e.y=ma l.k.e.e.d.y=du e.e.e.t.y=i d.e.e.e.k.al.y=ca d.e.e.e.e.k.ar=?
+  #17 excess 253.9 bits: letter beak after step icount [i from place x1] T34 in 4 out alt13 | line ring4 lone next cw origin 7; best language me (599.6, Latin 548.6)
+        y | p.d.aiin=g o.t.e.e.d.y=s o.p.e.e.e.d.y=to e.e.a.p=? e.e.e.f.e.e.y=d d.e.e.d.d.y=i y.p.e.e.e.s=? e.e.o.l.p.e.e.d=? o.k.e.d.al.s=af
+        o | s.air=? d.e.e.e.k.e.y=to q.o.k.e.e.d.ar=te o.k.al=a o.k.e.d.y=tin q.o.k.e.e.d.y=d q.o.k.al=a o.k.e.d.y=tin q.o.k.d.e.e.d=?
+        s | y.k.d.e.e.e.d.y=hito e.e.a.d.y=han e.e.t.d.y=n q.o.k.e.e.s=or e.e.e.e.o=? o.k.e.e.o.d.y=uan e.e.e.k.e.e.y=d e.e.e.d.y=e e.e.e.e.k.y=d
+       sh | d.e.e.d.y=e q.o.t.e.d.y=s e.e.d.y=h e.e.e.d.y=d q.o.t.e.d.al=f e.e.e.e.p.e.o.r=? y.k.a.d.y=hihan d.ar=te q.o.t.e.y=s k.al.ar=ue
+        y | q.o.k.e.e.o.d.y=uan q.o.k.e.o.d.y=tin q.o.k.e.o.d.y=tin q.o.k.ar=c d.e.e.e.k.y=uo q.o.k.e.e.o.d.y=uan o.k.e.d.y=tin k.o.d.ar.y=oen
+        d | y.k.e.e.o.d.y=dan e.e.o.e.k.e.e.y=d o.k.e.o.d.y=uin e.e.e.k.e.o.d.y=oun q.o.k.e.e.y=d d.y.k.y=nin e.e.e.e.t.o=? r.o.t.aiin=el
+        o | d.d.e.e.e.o.l=? o.k.aiin=g d.e.e.e.o.d.aiin=un
+        f | t.o.e.e.p.e.e.y=to d.o.l=ua k.a.o.d.y=han q.o.k.e.o.d.y=tin q.o.k.d.e.e.y=d q.o.p.aiin=g d.air=? y.k.o=nit d.a.s=r o.k.y.d=uint
+    @169; | d.d.e.e.o.l.d.aiin=ucul d.al.k.y=fin d.e.e.k.y=d q.o.k.y=uin d.e.e.e.k.air=? e.e.o.t.y=e d.ar=te o.k.e.e.y=d d.e.e.d.y=e y.k.o.l=nd
+        x | q.o.e.e.e.k.y=to d.e.e.e.e.t.y=us d.al.al=f d.e.e.e.d.y=to e.e.e.t.ar=? d.e.e.e.o.d=tu d.e.e.o.k.aiir=tis e.e.e.e.k.e.y=d d.ar.d=ueu
+      air | d.e.e.o.r=o d.e.e.e.o.d.al=uaf d.e.e.o.l.d.y=tcn q.o.k.e.e.e.d.y=d q.o.f.e.e.y=ond q.o.t.y=n e.e.e.d.aiir=s e.e.e.e.s=? k.ar.d.y=can
+        d | q.o.k.e.e.e.y=d q.o.k.aiir=? e.e.e.k.y=d d.al.y=fr d.aiin=ul d.al.d.e.e.e.d.y=i e.e.e.d.y=d l.k.ar.o.l=sica o.k.e.d.y=tin
+       sh | o.l=ta e.e.e.e.k.y=d d.aiir=? e.e.k.y=e a.x.o.r=hte a.k.ar=hic d.e.e=? y=d d.aiin=ul
+        y | p.e.e.o.f=on d.e.e.o.l.f.o.s.d.aiin=tmthul q.o.t.ar=ue o.t.al.o.r=ate f.e.e.e.d.y.s=thi e.e.e.d.y=d d.ar=ue o.d.air=? o.f.ar.am=ond
+        f | d.al.e.e.e.e.e.k.y=fo d.e.e.e.o.l=uc d.air.o.d.y=uan e.e.e.k.e.e.y=d d.e.e.e.d=? y.k.e.d.e.e.o=? l=t l.o.r=tte d.e.e.e.o.r=o e.e.e.al=u
+        f | d.o.r.d.e.e.e.d.y=i o.k.ar=m d.e.e.e.d.y=to k.e.e.e.o.d.y=oun e.e.x.ar=? d.al.y=fr f.e.e.d.ar=te e.e.e.o.r=o al.y=l r.y=er
+        y | d.e.e.o.r=tte d.e.e.e.e.k.e.o.d.y=uan d.al=f d.e.e.e.d.y=b q.o.k.o.r=ote al=a d.e.e.e.s=ur
+        d | p.d.e.e.e.o.d.y=uan e.e.f.o.l=ta d.e.e.o.f.o.l=ttta o.k.e.o.d.y=tin q.o.k.al.d.y=ath y.t.ar.o.d.y=n d.e.e.e.d.y=to d.e.e.e.d.y=to d.air=?
+        s | s.air=? o.l=ua d.aiin=tl d.aiin=ul d.al=f d.o.l=ua e.e.e.o.d.y=d d.air.al.y=fr d.air.al=f d.o.l.ar.d.e.e.y.d.o.r=uabbete
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=ath o.k.y=tin o.l=ta k.e.e.e.e.k.y=e q.o.k.y=uin d.ar.y=ten o.k.e.e.s=or o.l.y=uan
+        e | t.o.d.e.e.e.y=tad k.e.o.d.y=oun e.e.d.y=d k.e.o.d.y=oun d.e.e.e.d.y=to d.e.e.e.k.e.e.f.y=to e.e.d.y=d d.e.e.e.o.l=uc d.e.e.o.l=uc k.e.d.y=or d.al.y=fr
+    @172; | r.aiir=s e.e.e.o.l=? k.al=a d.e.e.e.o.d.y=tan e.e.e.e.t.e.d.y=d d.al=f d.e.e.o.l=uc q.o.k.e.o.d.y=uin e.e.o.d.y=d k.e.e.e.o.d.y=oun
+        x | s.d.e.e.e.d.y=b o.t.e.e.d.y=b y.k.e.e.o.d.y=han d.e.e.e.o.e.e.t.y=ts o.l=ua l.d=tt l.d.e.e.e.d.y=b e.e.o.k.e.e.y=d e.e.e.k.e.y=d e.e.e.y=d
+        t | y.d.e.e.e.e.o.d=ua q.o.t.e.e.o.d=tu q.o.t.o.l=ta q.o.k.y=tin e.e.e.e.k.e.d.y=d d.e.e.e.y=uo d.e.e.e.o.l=uc e.e.e.k.y=e e.e.e.o=? d.o.r=tte
+    @195; | y.d.aiin=nl d.e.e.e.d.y=to o.t.e.e.e.d.y=s o.t.e.o.e.e.e.y=to t.o.l.e.e.e.d.y=uad l.d.e.e.e.o.d.y=uan q.o.k.y=tin d.aiin=ul o.t.am=d
+        l | t.e.e.e.o=? d.e.e.e.o.r=n o.t.e.o.d.y=ouh l.p.e.e.e.e.s=? o.l=ua ar=c al.k.e.y=aid o.t.e.y=on l.t.d.e.e.o.l.y=sch d.e.e.e.e.e.t.y=to r.o.l=nd
+        r | d.aiin=ul d.e.e.e.o.l=uc q.o.e.e.t.e.d.y=on q.o.k.e.d.y=tid l.e.e.e.y=to q.o.k.al.y=ur d.e.e.e.e.t.y=to q.o.t.al=u o.t.e.e.d.y=on
+        t | q.o.k.e.y=tid ar=c o.l.k.e.o.l=omom q.o.k.al=a e.e.e.o.k.y=d y.k.e.e.d.y=hid e.e.o.d.y=n d.e.e.e.o.d.y=tan q.o.k.y=tin l.d.y=tan
+        o | d.o.r=ttg aiin=g d.e.e.e.e.o.l=? l.d.e.e.e.d.y=m l.e.e.e.d.y=to e.e.e.e.d.y=n d.e.e.e.k.o.l=? d.al.o.l=fa l.o.d.aiin=tn
+        x | d.e.e.e.o.l=ta o.t.e.e.y=s l.d.aiin=tl o.k.al.e.e.e.d.y=uo p.e.e.e.d.y=d k.o.d.y=oth q.o.t.e.e.e.d.y=s e.e.p.e.d.y=d
+        f | d.aiin=ul d.e.e.e.y=to q.o.t.e.o.l.y=s r.aiin=el d.e.e.e.e.d.y=to d.e.e.e.e.t.y=to l.k.e.o.l=sm q.o.k.o.l=om d.k.ar=uic
+        d | l.e.e.e.y=to l.k.e.e.d.y=tid e.e.e.t.y=d d.e.e.e.k.al.y=to d.e.e.e.e.k.ar=?
+  #18 excess 253.4 bits: letter beak after step icount [i from place x1] T34 in 4 out alt31 | line ring4 lone next ccw origin 10; best language turkish (664.9, Latin 601.7)
+        y | p.d.aiin=n o.t.e.e.d.y=i o.p.e.e.e.d.y=i e.e.a.p=? e.e.e.f.e.e.y=la d.e.e.d.d.y=ca y.p.e.e.e.s=h e.e.o.l.p.e.e.d=be o.k.e.d.al.s=co
+        o | s.air=? d.e.e.e.k.e.y=dl q.o.k.e.e.d.ar=a o.k.al=be o.k.e.d.y=ol q.o.k.e.e.d.y=cu q.o.k.al=ce o.k.e.d.y=ol q.o.k.d.e.e.d=de
+        s | y.k.d.e.e.e.d.y=rica e.e.a.d.y=? e.e.t.d.y=? q.o.k.e.e.s=h e.e.e.e.o=? o.k.e.e.o.d.y=ca e.e.e.k.e.e.y=i e.e.e.d.y=i e.e.e.e.k.y=i
+       sh | d.e.e.d.y=ca q.o.t.e.d.y=i e.e.d.y=ca e.e.e.d.y=i q.o.t.e.d.al=de e.e.e.e.p.e.o.r=? y.k.a.d.y=orca d.ar=u q.o.t.e.y=i k.al.ar=ocu
+        y | q.o.k.e.e.o.d.y=ca q.o.k.e.o.d.y=bier q.o.k.e.o.d.y=ol q.o.k.ar=oc d.e.e.e.k.y=ca q.o.k.e.e.o.d.y=ca o.k.e.d.y=ol k.o.d.ar.y=ur
+        d | y.k.e.e.o.d.y=da e.e.o.e.k.e.e.y=i o.k.e.o.d.y=ol e.e.e.k.e.o.d.y=er q.o.k.e.e.y=cu d.y.k.y=caol e.e.e.e.t.o=? r.o.t.aiin=n
+        o | d.d.e.e.e.o.l=ded o.k.aiin=os d.e.e.e.o.d.aiin=es
+        f | t.o.e.e.p.e.e.y=i d.o.l=ded k.a.o.d.y=orca q.o.k.e.o.d.y=bier q.o.k.d.e.e.y=bica q.o.p.aiin=cs d.air=? y.k.o=ric d.a.s=ch o.k.y.d=old
+    @169; | d.d.e.e.o.l.d.aiin=demen d.al.k.y=ccol d.e.e.k.y=du q.o.k.y=r d.e.e.e.k.air=? e.e.o.t.y=gl d.ar=u o.k.e.e.y=gu d.e.e.d.y=ca y.k.o.l=ric
+        x | q.o.e.e.e.k.y=i d.e.e.e.e.t.y=g d.al.al=de d.e.e.e.d.y=ca e.e.e.t.ar=? d.e.e.e.o.d=d d.e.e.o.k.aiir=diog e.e.e.e.k.e.y=i d.ar.d=uf
+      air | d.e.e.o.r=di d.e.e.e.o.d.al=de d.e.e.o.l.d.y=mer q.o.k.e.e.e.d.y=cu q.o.f.e.e.y=la q.o.t.y=cl e.e.e.d.aiir=dg e.e.e.e.s=? k.ar.d.y=ul
+        d | q.o.k.e.e.e.y=gu q.o.k.aiir=? e.e.e.k.y=i d.al.y=der d.aiin=n d.al.d.e.e.e.d.y=deca e.e.e.d.y=i l.k.ar.o.l=aba o.k.e.d.y=ol
+       sh | o.l=a e.e.e.e.k.y=i d.aiir=? e.e.k.y=l a.x.o.r=cu a.k.ar=oc d.e.e=? y=r d.aiin=n
+        y | p.e.e.o.f=l d.e.e.o.l.f.o.s.d.aiin=mfsen q.o.t.ar=u o.t.al.o.r=cecu f.e.e.e.d.y.s=io e.e.e.d.y=i d.ar=u o.d.air=? o.f.ar.am=la
+        f | d.al.e.e.e.e.e.k.y=dei d.e.e.e.o.l=m d.air.o.d.y=cl e.e.e.k.e.e.y=i d.e.e.e.d=? y.k.e.d.e.e.o=? l=a l.o.r=as d.e.e.e.o.r=di e.e.e.al=?
+        f | d.o.r.d.e.e.e.d.y=duca o.k.ar=cb d.e.e.e.d.y=ca k.e.e.e.o.d.y=da e.e.x.ar=gc d.al.y=der f.e.e.d.ar=u e.e.e.o.r=? al.y=r r.y=h
+        y | d.e.e.o.r=di d.e.e.e.e.k.e.o.d.y=? d.al=de d.e.e.e.d.y=da q.o.k.o.r=bicu al=? d.e.e.e.s=h
+        d | p.d.e.e.e.o.d.y=er e.e.f.o.l=m d.e.e.o.f.o.l=diled o.k.e.o.d.y=ol q.o.k.al.d.y=beca y.t.ar.o.d.y=rl d.e.e.e.d.y=ca d.e.e.e.d.y=ca d.air=?
+        s | s.air=? o.l=a d.aiin=n d.aiin=n d.al=de d.o.l=ded e.e.e.o.d.y=er d.air.al.y=der d.air.al=de d.o.l.ar.d.e.e.y.d.o.r=diaccadu
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=beca o.k.y=ol o.l=a k.e.e.e.e.k.y=i q.o.k.y=ol d.ar.y=ur o.k.e.e.s=h o.l.y=ar
+        e | t.o.d.e.e.e.y=ca k.e.o.d.y=ol e.e.d.y=ca k.e.o.d.y=ol d.e.e.e.d.y=ca d.e.e.e.k.e.e.f.y=ca e.e.d.y=ca d.e.e.e.o.l=b d.e.e.o.l=b k.e.d.y=ol d.al.y=der
+    @172; | r.aiir=? e.e.e.o.l=m k.al=og d.e.e.e.o.d.y=er e.e.e.e.t.e.d.y=i d.al=de d.e.e.o.l=m q.o.k.e.o.d.y=ol e.e.o.d.y=er k.e.e.e.o.d.y=da
+        x | s.d.e.e.e.d.y=rc o.t.e.e.d.y=i y.k.e.e.o.d.y=er d.e.e.e.o.e.e.t.y=c o.l=a l.d=de l.d.e.e.e.d.y=dc e.e.o.k.e.e.y=or e.e.e.k.e.y=i e.e.e.y=i
+        t | y.d.e.e.e.e.o.d=led q.o.t.e.e.o.d=e q.o.t.o.l=m q.o.k.y=ol e.e.e.e.k.e.d.y=i d.e.e.e.y=ca d.e.e.e.o.l=b e.e.e.k.y=i e.e.e.o=? d.o.r=du
+    @195; | y.d.aiin=n d.e.e.e.d.y=ca o.t.e.e.e.d.y=i o.t.e.o.e.e.e.y=ca t.o.l.e.e.e.d.y=ca l.d.e.e.e.o.d.y=deda q.o.k.y=ol d.aiin=n o.t.am=ca
+        l | t.e.e.e.o=? d.e.e.e.o.r=cl o.t.e.o.d.y=er l.p.e.e.e.e.s=? o.l=a ar=u al.k.e.y=l o.t.e.y=i l.t.d.e.e.o.l.y=dema d.e.e.e.e.e.t.y=ca r.o.l=c
+        r | d.aiin=n d.e.e.e.o.l=b q.o.e.e.t.e.d.y=i q.o.k.e.d.y=bica l.e.e.e.y=ca q.o.k.al.y=ger d.e.e.e.e.t.y=ca q.o.t.al=ge o.t.e.e.d.y=i
+        t | q.o.k.e.y=ol ar=u o.l.k.e.o.l=mim q.o.k.al=be e.e.e.o.k.y=i y.k.e.e.d.y=ru e.e.o.d.y=er d.e.e.e.o.d.y=da q.o.k.y=ol l.d.y=al
+        o | d.o.r=ds aiin=n d.e.e.e.e.o.l=? l.d.e.e.e.d.y=ac l.e.e.e.d.y=da e.e.e.e.d.y=i d.e.e.e.k.o.l=dia d.al.o.l=ded l.o.d.aiin=ain
+        x | d.e.e.e.o.l=? o.t.e.e.y=i l.d.aiin=den o.k.al.e.e.e.d.y=odi p.e.e.e.d.y=i k.o.d.y=ol q.o.t.e.e.e.d.y=i e.e.p.e.d.y=i
+        f | d.aiin=n d.e.e.e.y=ca q.o.t.e.o.l.y=ma r.aiin=n d.e.e.e.e.d.y=ca d.e.e.e.e.t.y=ca l.k.e.o.l=dim q.o.k.o.l=a d.k.ar=cb
+        d | l.e.e.e.y=ma l.k.e.e.d.y=du e.e.e.t.y=i d.e.e.e.k.al.y=ca d.e.e.e.e.k.ar=?
+  #19 excess 253.3 bits: letter beak after step ecount [e from place x17] T34 in 4 out alt13 | line place lone next cw origin 7; best language me (603.5, Latin 548.8)
+        y | p.d.aiin=g o.t.e.e.d.y=on o.p.e.e.e.d.y=h e.e.a.p=? e.e.e.f.e.e.y=d d.e.e.d.d.y=i y.p.e.e.e.s=? e.e.o.l.p.e.e.d=? o.k.e.d.al.s=af
+        o | s.air=? d.e.e.e.k.e.y=to q.o.k.e.e.d.ar=ud o.k.al=a o.k.e.d.y=tim q.o.k.e.e.d.y=d q.o.k.al=a o.k.e.d.y=tin q.o.k.d.e.e.d=?
+        s | y.k.d.e.e.e.d.y=him e.e.a.d.y=? e.e.t.d.y=n q.o.k.e.e.s=or e.e.e.e.o=? o.k.e.e.o.d.y=uad e.e.e.k.e.e.y=e e.e.e.d.y=e e.e.e.e.k.y=e
+       sh | d.e.e.d.y=ur q.o.t.e.d.y=n e.e.d.y=d e.e.e.d.y=b q.o.t.e.d.al=otu e.e.e.e.p.e.o.r=n y.k.a.d.y=diur d.ar=e q.o.t.e.y=ur k.al.ar=ue
+        y | q.o.k.e.e.o.d.y=uan q.o.k.e.o.d.y=oun q.o.k.e.o.d.y=ouh q.o.k.ar=m d.e.e.e.k.y=to q.o.k.e.e.o.d.y=uan o.k.e.d.y=tid k.o.d.ar.y=oter
+        d | y.k.e.e.o.d.y=dad e.e.o.e.k.e.e.y=d o.k.e.o.d.y=oun e.e.e.k.e.o.d.y=d q.o.k.e.e.y=d d.y.k.y=mid e.e.e.e.t.o=? r.o.t.aiin=nc
+        o | d.d.e.e.e.o.l=uc o.k.aiin=uif d.e.e.e.o.d.aiin=th
+        f | t.o.e.e.p.e.e.y=to d.o.l=ua k.a.o.d.y=oth q.o.k.e.o.d.y=oun q.o.k.d.e.e.y=d q.o.p.aiin=f d.air=? y.k.o=hit d.a.s=r o.k.y.d=uint
+    @169; | d.d.e.e.o.l.d.aiin=uaf d.al.k.y=fin d.e.e.k.y=d q.o.k.y=uin d.e.e.e.k.air=? e.e.o.t.y=n d.ar=te o.k.e.e.y=d d.e.e.d.y=b y.k.o.l=od
+        x | q.o.e.e.e.k.y=to d.e.e.e.e.t.y=tb d.al.al=fe d.e.e.e.d.y=m e.e.e.t.ar=? d.e.e.e.o.d=ua d.e.e.o.k.aiir=tis e.e.e.e.k.e.y=d d.ar.d=ea
+      air | d.e.e.o.r=? d.e.e.e.o.d.al=tas d.e.e.o.l.d.y=uan q.o.k.e.e.e.d.y=e q.o.f.e.e.y=und q.o.t.y=n e.e.e.d.aiir=s e.e.e.e.s=e k.ar.d.y=ean
+        d | q.o.k.e.e.e.y=e q.o.k.aiir=uis e.e.e.k.y=h d.al.y=fr d.aiin=un d.al.d.e.e.e.d.y=tem e.e.e.d.y=d l.k.ar.o.l=sica o.k.e.d.y=tid
+       sh | o.l=ua e.e.e.e.k.y=d d.aiir=? e.e.k.y=d a.x.o.r=hse a.k.ar=hic d.e.e=? y=d d.aiin=ul
+        y | p.e.e.o.f=? d.e.e.o.l.f.o.s.d.aiin=uathul q.o.t.ar=ue o.t.al.o.r=ate f.e.e.e.d.y.s=thi e.e.e.d.y=d d.ar=e o.d.air=? o.f.ar.am=d
+        f | d.al.e.e.e.e.e.k.y=fo d.e.e.e.o.l=uc d.air.o.d.y=uad e.e.e.k.e.e.y=d d.e.e.e.d=? y.k.e.d.e.e.o=? l=t l.o.r=tte d.e.e.e.o.r=o e.e.e.al=u
+        f | d.o.r.d.e.e.e.d.y=i o.k.ar=m d.e.e.e.d.y=to k.e.e.e.o.d.y=oan e.e.x.ar=? d.al.y=fr f.e.e.d.ar=te e.e.e.o.r=n al.y=h r.y=gr
+        y | d.e.e.o.r=n d.e.e.e.e.k.e.o.d.y=tan d.al=f d.e.e.e.d.y=to q.o.k.o.r=uie al=a d.e.e.e.s=ur
+        d | p.d.e.e.e.o.d.y=uad e.e.f.o.l=ta d.e.e.o.f.o.l=ttta o.k.e.o.d.y=tun q.o.k.al.d.y=ath y.t.ar.o.d.y=heuad d.e.e.e.d.y=to d.e.e.e.d.y=b d.air=?
+        s | s.air=? o.l=ua d.aiin=tc d.aiin=ul d.al=f d.o.l=ua e.e.e.o.d.y=d d.air.al.y=fr d.air.al=f d.o.l.ar.d.e.e.y.d.o.r=udeadan
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=ath o.k.y=tin o.l=ta k.e.e.e.e.k.y=e q.o.k.y=uin d.ar.y=ten o.k.e.e.s=or o.l.y=uad
+        e | t.o.d.e.e.e.y=uad k.e.o.d.y=ouh e.e.d.y=d k.e.o.d.y=oun d.e.e.e.d.y=to d.e.e.e.k.e.e.f.y=to e.e.d.y=d d.e.e.e.o.l=ua d.e.e.o.l=tc k.e.d.y=or d.al.y=fr
+    @172; | r.aiir=? e.e.e.o.l=? k.al=a d.e.e.e.o.d.y=tad e.e.e.e.t.e.d.y=e d.al=f d.e.e.o.l=uc q.o.k.e.o.d.y=oun e.e.o.d.y=d k.e.e.e.o.d.y=oan
+        x | s.d.e.e.e.d.y=ite o.t.e.e.d.y=s y.k.e.e.o.d.y=had d.e.e.e.o.e.e.t.y=us o.l=ua l.d=sa l.d.e.e.e.d.y=tte e.e.o.k.e.e.y=d e.e.e.k.e.y=e e.e.e.y=e
+        t | y.d.e.e.e.e.o.d=ua q.o.t.e.e.o.d=ta q.o.t.o.l=ta q.o.k.y=tin e.e.e.e.k.e.d.y=d d.e.e.e.y=to d.e.e.e.o.l=uc e.e.e.k.y=b e.e.e.o=? d.o.r=tte
+    @195; | y.d.aiin=dh d.e.e.e.d.y=to o.t.e.e.e.d.y=s o.t.e.o.e.e.e.y=b t.o.l.e.e.e.d.y=b l.d.e.e.e.o.d.y=uad q.o.k.y=uid d.aiin=ul o.t.am=d
+        l | t.e.e.e.o=? d.e.e.e.o.r=o o.t.e.o.d.y=tuh l.p.e.e.e.e.s=? o.l=ua ar=c al.k.e.y=aid o.t.e.y=om l.t.d.e.e.o.l.y=sch d.e.e.e.e.e.t.y=tb r.o.l=ea
+        r | d.aiin=ul d.e.e.e.o.l=uc q.o.e.e.t.e.d.y=os q.o.k.e.d.y=tin l.e.e.e.y=to q.o.k.al.y=ur d.e.e.e.e.t.y=us q.o.t.al=a o.t.e.e.d.y=s
+        t | q.o.k.e.y=tid ar=b o.l.k.e.o.l=oc q.o.k.al=u e.e.e.o.k.y=e y.k.e.e.d.y=m e.e.o.d.y=d d.e.e.e.o.d.y=uan q.o.k.y=tin l.d.y=tan
+        o | d.o.r=tte aiin=f d.e.e.e.e.o.l=uc l.d.e.e.e.d.y=tte l.e.e.e.d.y=to e.e.e.e.d.y=d d.e.e.e.k.o.l=? d.al.o.l=fa l.o.d.aiin=th
+        x | d.e.e.e.o.l=uc o.t.e.e.y=s l.d.aiin=th o.k.al.e.e.e.d.y=an p.e.e.e.d.y=d k.o.d.y=oth q.o.t.e.e.e.d.y=s e.e.p.e.d.y=h
+        f | d.aiin=ul d.e.e.e.y=to q.o.t.e.o.l.y=uch r.aiin=gl d.e.e.e.e.d.y=to d.e.e.e.e.t.y=to l.k.e.o.l=sc q.o.k.o.l=om d.k.ar=tic
+        d | l.e.e.e.y=to l.k.e.e.d.y=tid e.e.e.t.y=d d.e.e.e.k.al.y=uo d.e.e.e.e.k.ar=?
+  #20 excess 253.0 bits: letter beak after step ecount [e from place x17] T34 in 4 out alt13 | line place lone reset cw origin 7; best language me (603.8, Latin 549.1)
+        y | p.d.aiin=g o.t.e.e.d.y=on o.p.e.e.e.d.y=h e.e.a.p=? e.e.e.f.e.e.y=d d.e.e.d.d.y=i y.p.e.e.e.s=? e.e.o.l.p.e.e.d=? o.k.e.d.al.s=af
+        o | s.air=? d.e.e.e.k.e.y=to q.o.k.e.e.d.ar=ud o.k.al=a o.k.e.d.y=tim q.o.k.e.e.d.y=d q.o.k.al=a o.k.e.d.y=tin q.o.k.d.e.e.d=?
+        s | y.k.d.e.e.e.d.y=him e.e.a.d.y=? e.e.t.d.y=n q.o.k.e.e.s=or e.e.e.e.o=? o.k.e.e.o.d.y=uad e.e.e.k.e.e.y=e e.e.e.d.y=e e.e.e.e.k.y=e
+       sh | d.e.e.d.y=ur q.o.t.e.d.y=n e.e.d.y=d e.e.e.d.y=b q.o.t.e.d.al=otu e.e.e.e.p.e.o.r=n y.k.a.d.y=diur d.ar=e q.o.t.e.y=ur k.al.ar=ue
+        y | q.o.k.e.e.o.d.y=uan q.o.k.e.o.d.y=oun q.o.k.e.o.d.y=ouh q.o.k.ar=m d.e.e.e.k.y=to q.o.k.e.e.o.d.y=uan o.k.e.d.y=tid k.o.d.ar.y=oter
+        d | y.k.e.e.o.d.y=dad e.e.o.e.k.e.e.y=d o.k.e.o.d.y=oun e.e.e.k.e.o.d.y=d q.o.k.e.e.y=d d.y.k.y=mid e.e.e.e.t.o=? r.o.t.aiin=nc
+        o | d.d.e.e.e.o.l=uc o.k.aiin=uif d.e.e.e.o.d.aiin=th
+        f | t.o.e.e.p.e.e.y=to d.o.l=ua k.a.o.d.y=oth q.o.k.e.o.d.y=oun q.o.k.d.e.e.y=d q.o.p.aiin=f d.air=? y.k.o=hit d.a.s=r o.k.y.d=uint
+    @169; | d.d.e.e.o.l.d.aiin=uaf d.al.k.y=fin d.e.e.k.y=d q.o.k.y=uin d.e.e.e.k.air=? e.e.o.t.y=n d.ar=te o.k.e.e.y=d d.e.e.d.y=b y.k.o.l=od
+        x | q.o.e.e.e.k.y=to d.e.e.e.e.t.y=tb d.al.al=fe d.e.e.e.d.y=m e.e.e.t.ar=? d.e.e.e.o.d=ua d.e.e.o.k.aiir=tis e.e.e.e.k.e.y=d d.ar.d=ea
+      air | d.e.e.o.r=? d.e.e.e.o.d.al=tas d.e.e.o.l.d.y=uan q.o.k.e.e.e.d.y=e q.o.f.e.e.y=und q.o.t.y=n e.e.e.d.aiir=s e.e.e.e.s=e k.ar.d.y=ean
+        d | q.o.k.e.e.e.y=e q.o.k.aiir=uis e.e.e.k.y=h d.al.y=fr d.aiin=un d.al.d.e.e.e.d.y=tem e.e.e.d.y=d l.k.ar.o.l=sica o.k.e.d.y=tid
+       sh | o.l=ua e.e.e.e.k.y=d d.aiir=? e.e.k.y=d a.x.o.r=hse a.k.ar=hic d.e.e=? y=d d.aiin=ul
+        y | p.e.e.o.f=? d.e.e.o.l.f.o.s.d.aiin=uathul q.o.t.ar=ue o.t.al.o.r=ate f.e.e.e.d.y.s=thi e.e.e.d.y=d d.ar=e o.d.air=? o.f.ar.am=d
+        f | d.al.e.e.e.e.e.k.y=fo d.e.e.e.o.l=uc d.air.o.d.y=uad e.e.e.k.e.e.y=d d.e.e.e.d=? y.k.e.d.e.e.o=? l=t l.o.r=tte d.e.e.e.o.r=o e.e.e.al=u
+        f | d.o.r.d.e.e.e.d.y=i o.k.ar=m d.e.e.e.d.y=to k.e.e.e.o.d.y=oan e.e.x.ar=? d.al.y=fr f.e.e.d.ar=te e.e.e.o.r=n al.y=h r.y=gr
+        y | d.e.e.o.r=n d.e.e.e.e.k.e.o.d.y=tan d.al=f d.e.e.e.d.y=to q.o.k.o.r=uie al=a d.e.e.e.s=ur
+        d | p.d.e.e.e.o.d.y=uad e.e.f.o.l=ta d.e.e.o.f.o.l=ttta o.k.e.o.d.y=tun q.o.k.al.d.y=ath y.t.ar.o.d.y=heuad d.e.e.e.d.y=to d.e.e.e.d.y=b d.air=?
+        s | s.air=? o.l=ua d.aiin=tc d.aiin=ul d.al=f d.o.l=ua e.e.e.o.d.y=d d.air.al.y=fr d.air.al=f d.o.l.ar.d.e.e.y.d.o.r=udeadan
+        f | t.o.d.e.e.e.o=? q.o.k.al.d.y=ath o.k.y=tin o.l=ta k.e.e.e.e.k.y=e q.o.k.y=uin d.ar.y=ten o.k.e.e.s=or o.l.y=uad
+        e | t.o.d.e.e.e.y=uad k.e.o.d.y=ouh e.e.d.y=d k.e.o.d.y=oun d.e.e.e.d.y=to d.e.e.e.k.e.e.f.y=to e.e.d.y=d d.e.e.e.o.l=ua d.e.e.o.l=tc k.e.d.y=or d.al.y=fr
+    @172; | r.aiir=? e.e.e.o.l=? k.al=a d.e.e.e.o.d.y=tad e.e.e.e.t.e.d.y=e d.al=f d.e.e.o.l=uc q.o.k.e.o.d.y=oun e.e.o.d.y=d k.e.e.e.o.d.y=oan
+        x | s.d.e.e.e.d.y=ite o.t.e.e.d.y=s y.k.e.e.o.d.y=had d.e.e.e.o.e.e.t.y=us o.l=ua l.d=sa l.d.e.e.e.d.y=tte e.e.o.k.e.e.y=d e.e.e.k.e.y=e e.e.e.y=e
+        t | y.d.e.e.e.e.o.d=ua q.o.t.e.e.o.d=ta q.o.t.o.l=ta q.o.k.y=tin e.e.e.e.k.e.d.y=d d.e.e.e.y=to d.e.e.e.o.l=uc e.e.e.k.y=b e.e.e.o=? d.o.r=tte
+    @195; | y.d.aiin=dm d.e.e.e.d.y=to o.t.e.e.e.d.y=b o.t.e.o.e.e.e.y=b t.o.l.e.e.e.d.y=b l.d.e.e.e.o.d.y=uad q.o.k.y=uid d.aiin=ul o.t.am=d
+        l | t.e.e.e.o=? d.e.e.e.o.r=o o.t.e.o.d.y=tuh l.p.e.e.e.e.s=? o.l=ua ar=c al.k.e.y=aid o.t.e.y=om l.t.d.e.e.o.l.y=sch d.e.e.e.e.e.t.y=tb r.o.l=ea
+        r | d.aiin=ul d.e.e.e.o.l=uc q.o.e.e.t.e.d.y=os q.o.k.e.d.y=tin l.e.e.e.y=to q.o.k.al.y=ur d.e.e.e.e.t.y=us q.o.t.al=a o.t.e.e.d.y=s
+        t | q.o.k.e.y=tid ar=b o.l.k.e.o.l=oc q.o.k.al=u e.e.e.o.k.y=e y.k.e.e.d.y=m e.e.o.d.y=d d.e.e.e.o.d.y=uan q.o.k.y=tin l.d.y=tan
+        o | d.o.r=tte aiin=f d.e.e.e.e.o.l=uc l.d.e.e.e.d.y=tte l.e.e.e.d.y=to e.e.e.e.d.y=d d.e.e.e.k.o.l=? d.al.o.l=fa l.o.d.aiin=th
+        x | d.e.e.e.o.l=uc o.t.e.e.y=s l.d.aiin=th o.k.al.e.e.e.d.y=an p.e.e.e.d.y=d k.o.d.y=oth q.o.t.e.e.e.d.y=s e.e.p.e.d.y=h
+        f | d.aiin=ul d.e.e.e.y=to q.o.t.e.o.l.y=uch r.aiin=gl d.e.e.e.e.d.y=to d.e.e.e.e.t.y=to l.k.e.o.l=sc q.o.k.o.l=om d.k.ar=tic
+        d | l.e.e.e.y=to l.k.e.e.d.y=tid e.e.e.t.y=d d.e.e.e.k.al.y=uo d.e.e.e.e.k.ar=?
+  null signs draw 16 (its G 288.2): letter thread before step icount_nr [i from state n- r+ x1] T234 r1beak 332 in 4 out r1 | line order lone next ccw origin 7; best language maltese (463.6, Latin 442.7)
+        y | p.d.aiin=? o.t.e.e.d.y=set o.p.e.e.e.d.y=met e.e.a.p=no e.e.e.f.e.e.y=fe d.e.e.d.d.y=r y.p.e.e.e.s=toc e.e.o.l.p.e.e.d=me o.k.e.d.al.s=imi
+        f | s.air=? d.e.e.e.k.e.y=ii q.o.k.e.e.d.ar=on o.k.al=l o.k.e.d.y=ore q.o.k.e.e.d.y=n q.o.k.al=l o.k.e.d.y=ore q.o.k.d.e.e.d=lc
+        r | y.k.d.e.e.e.d.y=isei e.e.a.d.y=li e.e.t.d.y=li q.o.k.e.e.s=nl e.e.e.e.o=? o.k.e.e.o.d.y=nli e.e.e.k.e.e.y=l e.e.e.d.y=li e.e.e.e.k.y=l
+        t | d.e.e.d.y=mo q.o.t.e.d.y=io e.e.d.y=n e.e.e.d.y=n q.o.t.e.d.al=ie e.e.e.e.p.e.o.r=? y.k.a.d.y=ego d.ar=u q.o.t.e.y=i k.al.ar=d
+        f | q.o.k.e.e.o.d.y=heu q.o.k.e.o.d.y=meu q.o.k.e.o.d.y=meu q.o.k.ar=en d.e.e.e.k.y=da q.o.k.e.e.o.d.y=meu o.k.e.d.y=gu k.o.d.ar.y=ttu
+        e | y.k.e.e.o.d.y=liol e.e.o.e.k.e.e.y=al o.k.e.o.d.y=bbal e.e.e.k.e.o.d.y=? q.o.k.e.e.y=m d.y.k.y=acoc e.e.e.e.t.o=? r.o.t.aiin=?
+    @172; | d.d.e.e.e.o.l=ilio o.k.aiin=? d.e.e.e.o.d.aiin=?
+    @195; | t.o.e.e.p.e.e.y=ci d.o.l=tam k.a.o.d.y=tcal q.o.k.e.o.d.y=ral q.o.k.d.e.e.y=sf q.o.p.aiin=a d.air=f y.k.o=ita d.a.s=tai o.k.y.d=nil
+        l | d.d.e.e.o.l.d.aiin=? d.al.k.y=tti d.e.e.k.y=li q.o.k.y=ni d.e.e.e.k.air=? e.e.o.t.y=d d.ar=? o.k.e.e.y=r d.e.e.d.y=fi y.k.o.l=itam
+        s | q.o.e.e.e.k.y=? d.e.e.e.e.t.y=f d.al.al=u d.e.e.e.d.y=fi e.e.e.t.ar=? d.e.e.e.o.d=f d.e.e.o.k.aiir=i e.e.e.e.k.e.y=l d.ar.d=si
+       sh | d.e.e.o.r=lit d.e.e.e.o.d.al=lia d.e.e.o.l.d.y=g q.o.k.e.e.e.d.y=t q.o.f.e.e.y=il q.o.t.y=e e.e.e.d.aiir=i e.e.e.e.s=o k.ar.d.y=bm
+        y | q.o.k.e.e.e.y=i q.o.k.aiir=? e.e.e.k.y=a d.al.y=c d.aiin=? d.al.d.e.e.e.d.y=ata e.e.e.d.y=t l.k.ar.o.l=conc o.k.e.d.y=ia
+        o | o.l=nd e.e.e.e.k.y=u d.aiir=? e.e.k.y=e a.x.o.r=? a.k.ar=? d.e.e=a y=? d.aiin=?
+        d | p.e.e.o.f=ll d.e.e.o.l.f.o.s.d.aiin=alella q.o.t.ar=? o.t.al.o.r=? f.e.e.e.d.y.s=ar e.e.e.d.y=a d.ar=i o.d.air=? o.f.ar.am=?
+        s | d.al.e.e.e.e.e.k.y=au d.e.e.e.o.l=afe d.air.o.d.y=iec e.e.e.k.e.e.y=a d.e.e.e.d=la y.k.e.d.e.e.o=bal l=e l.o.r=? d.e.e.e.o.r=a e.e.e.al=?
+        x | d.o.r.d.e.e.e.d.y=simeg o.k.ar=tt d.e.e.e.d.y=eg k.e.e.e.o.d.y=? e.e.x.ar=? d.al.y=g f.e.e.d.ar=nit e.e.e.o.r=i al.y=? r.y=?
+        t | d.e.e.o.r=sst d.e.e.e.e.k.e.o.d.y=? d.al=? d.e.e.e.d.y=aso q.o.k.o.r=mmi al=? d.e.e.e.s=u
+        f | p.d.e.e.e.o.d.y=cei e.e.f.o.l=? d.e.e.o.f.o.l=? o.k.e.o.d.y=nnti q.o.k.al.d.y=nti y.t.ar.o.d.y=inti d.e.e.e.d.y=ei d.e.e.e.d.y=ei d.air=f
+        d | s.air=? o.l=en d.aiin=? d.aiin=? d.al=t d.o.l=? e.e.e.o.d.y=al d.air.al.y=ti d.air.al=t d.o.l.ar.d.e.e.y.d.o.r=almfis
+        y | t.o.d.e.e.e.o=cra q.o.k.al.d.y=ct o.k.y=? o.l=ga k.e.e.e.e.k.y=ss q.o.k.y=? d.ar.y=t o.k.e.e.s=m o.l.y=?
+        d | t.o.d.e.e.e.y=c k.e.o.d.y=uma e.e.d.y=t k.e.o.d.y=tia d.e.e.e.d.y=ta d.e.e.e.k.e.e.f.y=ttt e.e.d.y=t d.e.e.e.o.l=tic d.e.e.o.l=cic k.e.d.y=ta d.al.y=a
+        o | r.aiir=? e.e.e.o.l=? k.al=? d.e.e.e.o.d.y=ac e.e.e.e.t.e.d.y=? d.al=? d.e.e.o.l=afe q.o.k.e.o.d.y=gec e.e.o.d.y=a k.e.e.e.o.d.y=ba
+        f | s.d.e.e.e.d.y=ffi o.t.e.e.d.y=on y.k.e.e.o.d.y=nti d.e.e.e.o.e.e.t.y=fon o.l=s l.d=si l.d.e.e.e.d.y=sfi e.e.o.k.e.e.y=un e.e.e.k.e.y=n e.e.e.y=m
+        y | y.d.e.e.e.e.o.d=scc q.o.t.e.e.o.d=aga q.o.t.o.l=? q.o.k.y=mc e.e.e.e.k.e.d.y=? d.e.e.e.y=u d.e.e.e.o.l=? e.e.e.k.y=h e.e.e.o=? d.o.r=asi
+        x | y.d.aiin=? d.e.e.e.d.y=be o.t.e.e.e.d.y=cie o.t.e.o.e.e.e.y=cii t.o.l.e.e.e.d.y=cie l.d.e.e.e.o.d.y=itaf q.o.k.y=lf d.aiin=? o.t.am=?
+      air | t.e.e.e.o=? d.e.e.e.o.r=is o.t.e.o.d.y=cife l.p.e.e.e.e.s=se o.l=? ar=? al.k.e.y=? o.t.e.y=c l.t.d.e.e.o.l.y=a d.e.e.e.e.e.t.y=ii r.o.l=?
+        d | d.aiin=? d.e.e.e.o.l=? q.o.e.e.t.e.d.y=c q.o.k.e.d.y=ore l.e.e.e.y=? q.o.k.al.y=lf d.e.e.e.e.t.y=c q.o.t.al=? o.t.e.e.d.y=c
+       sh | q.o.k.e.y=of ar=? o.l.k.e.o.l=? q.o.k.al=l e.e.e.o.k.y=? y.k.e.e.d.y=lf e.e.o.d.y=alf d.e.e.e.o.d.y=ce q.o.k.y=lf l.d.y=re
+        f | d.o.r=att aiin=? d.e.e.e.e.o.l=mem l.d.e.e.e.d.y=mfi l.e.e.e.d.y=mmi e.e.e.e.d.y=mi d.e.e.e.k.o.l=mem d.al.o.l=alm l.o.d.aiin=?
+    @169; | d.e.e.e.o.l=mir o.t.e.e.y=in l.d.aiin=? o.k.al.e.e.e.d.y=ro p.e.e.e.d.y=fn k.o.d.y=dan q.o.t.e.e.e.d.y=hm e.e.p.e.d.y=ho
+        o | d.aiin=? d.e.e.e.y=im q.o.t.e.o.l.y=i r.aiin=? d.e.e.e.e.d.y=on d.e.e.e.e.t.y=i l.k.e.o.l=? q.o.k.o.l=? d.k.ar=ic
+        x | l.e.e.e.y=ss l.k.e.e.d.y=sor e.e.e.t.y=r d.e.e.e.k.al.y=tr d.e.e.e.e.k.ar=of
+  null wheel draw 9 (its G 805.9): letter beak after step icount [i from place x17] T34 in 4 out r1 | line place lone reset ccw origin 3; best language italianmed (950.9, Latin 931.9)
+        y | p.d.aiin=c o.t.e.e.d.y=o o.p.e.e.e.d.y=rto e.e.a.p=? e.e.e.f.e.e.y=t d.e.e.d.d.y=o y.p.e.e.e.s=nt e.e.o.l.p.e.e.d=rat o.k.e.d.al.s=ecu
+        o | s.air=ef d.e.e.e.k.e.y=ut q.o.k.e.e.d.ar=eun o.k.al=u o.k.e.d.y=eno q.o.k.e.e.d.y=lto q.o.k.al=u o.k.e.d.y=eno q.o.k.d.e.e.d=ent
+        s | y.k.d.e.e.e.d.y=oto e.e.a.d.y=to e.e.t.d.y=to q.o.k.e.e.s=i e.e.e.e.o=? o.k.e.e.o.d.y=ero e.e.e.k.e.e.y=t e.e.e.d.y=to e.e.e.e.k.y=u
+       sh | d.e.e.d.y=to q.o.t.e.d.y=lo e.e.d.y=to e.e.e.d.y=to q.o.t.e.d.al=ic e.e.e.e.p.e.o.r=? y.k.a.d.y=neno d.ar=ng q.o.t.e.y=o k.al.ar=g
+        y | q.o.k.e.e.o.d.y=ero q.o.k.e.o.d.y=ero q.o.k.e.o.d.y=ero q.o.k.ar=g d.e.e.e.k.y=ues q.o.k.e.e.o.d.y=ero o.k.e.d.y=eo k.o.d.ar.y=to
+        d | y.k.e.e.o.d.y=nero e.e.o.e.k.e.e.y=ru o.k.e.o.d.y=ero e.e.e.k.e.o.d.y=ero q.o.k.e.e.y=u d.y.k.y=nes e.e.e.e.t.o=? r.o.t.aiin=uic
+        o | d.d.e.e.e.o.l=? o.k.aiin=ec d.e.e.e.o.d.aiin=uonc
+        f | t.o.e.e.p.e.e.y=? d.o.l=mia k.a.o.d.y=to q.o.k.e.o.d.y=ero q.o.k.d.e.e.y=lto q.o.p.aiin=ic d.air=f y.k.o=oer d.a.s=me o.k.y.d=enn
+    @169; | d.d.e.e.o.l.d.aiin=trac d.al.k.y=hes d.e.e.k.y=tes q.o.k.y=es d.e.e.e.k.air=tef e.e.o.t.y=rc d.ar=ng o.k.e.e.y=u d.e.e.d.y=n y.k.o.l=oera
+        x | q.o.e.e.e.k.y=iu d.e.e.e.e.t.y=uu d.al.al=ch d.e.e.e.d.y=uo e.e.e.t.ar=? d.e.e.e.o.d=urm d.e.e.o.k.aiir=uee e.e.e.e.k.e.y=? d.ar.d=gm
+      air | d.e.e.o.r=tra d.e.e.e.o.d.al=trc d.e.e.o.l.d.y=tral q.o.k.e.e.e.d.y=tto q.o.f.e.e.y=rt q.o.t.y=ol e.e.e.d.aiir=te e.e.e.e.s=u k.ar.d.y=gl
+        d | q.o.k.e.e.e.y=u q.o.k.aiir=ee e.e.e.k.y=t d.al.y=co d.aiin=nc d.al.d.e.e.e.d.y=o e.e.e.d.y=u l.k.ar.o.l=agg o.k.e.d.y=el
+       sh | o.l=g e.e.e.e.k.y=u d.aiir=e e.e.k.y=t a.x.o.r=ra a.k.ar=g d.e.e=t y=o d.aiin=nc
+        y | p.e.e.o.f=? d.e.e.o.l.f.o.s.d.aiin=uglc q.o.t.ar=og o.t.al.o.r=icod f.e.e.e.d.y.s=toe e.e.e.d.y=to d.ar=ng o.d.air=if o.f.ar.am=rb
+        f | d.al.e.e.e.e.e.k.y=ut d.e.e.e.o.l=tra d.air.o.d.y=fro e.e.e.k.e.e.y=t d.e.e.e.d=un y.k.e.d.e.e.o=otr l=a l.o.r=gla d.e.e.e.o.r=tra e.e.e.al=?
+        f | d.o.r.d.e.e.e.d.y=o o.k.ar=g d.e.e.e.d.y=uo k.e.e.e.o.d.y=to e.e.x.ar=? d.al.y=co f.e.e.d.ar=ug e.e.e.o.r=u al.y=s r.y=as
+        y | d.e.e.o.r=ton d.e.e.e.e.k.e.o.d.y=tero d.al=c d.e.e.e.d.y=uo q.o.k.o.r=era al=c d.e.e.e.s=ue
+        d | p.d.e.e.e.o.d.y=n e.e.f.o.l=b d.e.e.o.f.o.l=ng o.k.e.o.d.y=ero q.o.k.al.d.y=eco y.t.ar.o.d.y=ngl d.e.e.e.d.y=n d.e.e.e.d.y=n d.air=f
+        s | s.air=ef o.l=ra d.aiin=nc d.aiin=c d.al=h d.o.l=ia e.e.e.o.d.y=ro d.air.al.y=fr d.air.al=fu d.o.l.ar.d.e.e.y.d.o.r=nggnonou
+        f | t.o.d.e.e.e.o=ttr q.o.k.al.d.y=ono o.k.y=es o.l=ia k.e.e.e.e.k.y=t q.o.k.y=es d.ar.y=o o.k.e.e.s=i o.l.y=go
+        e | t.o.d.e.e.e.y=tto k.e.o.d.y=ero e.e.d.y=to k.e.o.d.y=ero d.e.e.e.d.y=nto d.e.e.e.k.e.e.f.y=tt e.e.d.y=to d.e.e.e.o.l=tra d.e.e.o.l=tra k.e.d.y=eno d.al.y=co
+    @172; | r.aiir=ae e.e.e.o.l=ra k.al=b d.e.e.e.o.d.y=tro e.e.e.e.t.e.d.y=? d.al=h d.e.e.o.l=tra q.o.k.e.o.d.y=ero e.e.o.d.y=ro k.e.e.e.o.d.y=to
+        x | s.d.e.e.e.d.y=nuo o.t.e.e.d.y=o y.k.e.e.o.d.y=sero d.e.e.e.o.e.e.t.y=uru o.l=g l.d=am l.d.e.e.e.d.y=auo e.e.o.k.e.e.y=reu e.e.e.k.e.y=? e.e.e.y=u
+        t | y.d.e.e.e.e.o.d=stt q.o.t.e.e.o.d=tt q.o.t.o.l=og q.o.k.y=es e.e.e.e.k.e.d.y=to d.e.e.e.y=to d.e.e.e.o.l=tra e.e.e.k.y=t e.e.e.o=r d.o.r=mia
+    @195; | y.d.aiin=nnc d.e.e.e.d.y=uo o.t.e.e.e.d.y=lo o.t.e.o.e.e.e.y=o t.o.l.e.e.e.d.y=lato l.d.e.e.e.o.d.y=atro q.o.k.y=es d.aiin=nc o.t.am=ob
+        l | t.e.e.e.o=? d.e.e.e.o.r=ra o.t.e.o.d.y=n l.p.e.e.e.e.s=? o.l=g ar=g al.k.e.y=hen o.t.e.y=o l.t.d.e.e.o.l.y=amial d.e.e.e.e.e.t.y=? r.o.l=ag
+        r | d.aiin=nc d.e.e.e.o.l=tra q.o.e.e.t.e.d.y=tto q.o.k.e.d.y=en l.e.e.e.y=at q.o.k.al.y=es d.e.e.e.e.t.y=tt q.o.t.al=oc o.t.e.e.d.y=o
+        t | q.o.k.e.y=eo ar=g o.l.k.e.o.l=gera q.o.k.al=n e.e.e.o.k.y=res y.k.e.e.d.y=sto e.e.o.d.y=ro d.e.e.e.o.d.y=tro q.o.k.y=es l.d.y=ao
+        o | d.o.r=nou aiin=c d.e.e.e.e.o.l=ura l.d.e.e.e.d.y=ato l.e.e.e.d.y=ato e.e.e.e.d.y=to d.e.e.e.k.o.l=tta d.al.o.l=cia l.o.d.aiin=ginc
+        x | d.e.e.e.o.l=ura o.t.e.e.y=o l.d.aiin=ac o.k.al.e.e.e.d.y=uto p.e.e.e.d.y=to k.o.d.y=el q.o.t.e.e.e.d.y=o e.e.p.e.d.y=to
+        f | d.aiin=c d.e.e.e.y=to q.o.t.e.o.l.y=ro r.aiin=ac d.e.e.e.e.d.y=uto d.e.e.e.e.t.y=tt l.k.e.o.l=aera q.o.k.o.l=tta d.k.ar=g
+        d | l.e.e.e.y=au l.k.e.e.d.y=au e.e.e.t.y=u d.e.e.e.k.al.y=nes d.e.e.e.e.k.ar=?
+  null lines draw 13 (its G 336.5): letter thread before step icount_nr [i from state n- r+ x1] T34 in 4 out r1 | line order lone reset ccw origin 16; best language oldenglish (471.3, Latin 449.4)
+        y | d.e.e.o.r=sce d.e.e.e.e.k.e.o.d.y=stn d.al=d d.e.e.e.d.y=san q.o.k.o.r=gea al=? d.e.e.e.s=h
+        o | t.o.d.e.e.e.y=il k.e.o.d.y=egeo e.e.d.y=an k.e.o.d.y=egeo d.e.e.e.d.y=uan d.e.e.e.k.e.e.f.y=aer e.e.d.y=an d.e.e.e.o.l=? d.e.e.o.l=? k.e.d.y=eso d.al.y=eo
+        s | q.o.k.e.e.e.y=ua q.o.k.aiir=? e.e.e.k.y=a d.al.y=fr d.aiin=? d.al.d.e.e.e.d.y=euan e.e.e.d.y=an l.k.ar.o.l=? o.k.e.d.y=i
+       sh | q.o.k.e.e.o.d.y=gean q.o.k.e.o.d.y=igeo q.o.k.e.o.d.y=igeo q.o.k.ar=ge d.e.e.e.k.y=l q.o.k.e.e.o.d.y=ian o.k.e.d.y=uin k.o.d.ar.y=eo
+        y | l.e.e.e.y=e l.k.e.e.d.y=nef e.e.e.t.y=e d.e.e.e.k.al.y=ef d.e.e.e.e.k.ar=eh
+        d | p.d.aiin=? o.t.e.e.d.y=ge o.p.e.e.e.d.y=hte e.e.a.p=st e.e.e.f.e.e.y=? d.e.e.d.d.y=c y.p.e.e.e.s=ftu e.e.o.l.p.e.e.d=mte o.k.e.d.al.s=hri
+        o | d.e.e.d.y=ce q.o.t.e.d.y=f e.e.d.y=e e.e.e.d.y=e q.o.t.e.d.al=fs e.e.e.e.p.e.o.r=? y.k.a.d.y=? d.ar=n q.o.t.e.y=f k.al.ar=r
+        f | s.air=? d.e.e.e.k.e.y=nn q.o.k.e.e.d.ar=ane o.k.al=s o.k.e.d.y=am q.o.k.e.e.d.y=am q.o.k.al=s o.k.e.d.y=am q.o.k.d.e.e.d=and
+    @169; | p.e.e.o.f=b d.e.e.o.l.f.o.s.d.aiin=bben q.o.t.ar=? o.t.al.o.r=ga f.e.e.e.d.y.s=cton e.e.e.d.y=to d.ar=b o.d.air=? o.f.ar.am=?
+        x | d.d.e.e.o.l.d.aiin=? d.al.k.y=ms d.e.e.k.y=n q.o.k.y=ht d.e.e.e.k.air=s e.e.o.t.y=n d.ar=e o.k.e.e.y=ngi d.e.e.d.y=fea y.k.o.l=rb
+      air | r.aiir=? e.e.e.o.l=? k.al=? d.e.e.e.o.d.y=fora e.e.e.e.t.e.d.y=? d.al=h d.e.e.o.l=? q.o.k.e.o.d.y=dora e.e.o.d.y=fa k.e.e.e.o.d.y=hfa
+        d | o.l=nd e.e.e.e.k.y=? d.aiir=? e.e.k.y=e a.x.o.r=rtr a.k.ar=rn d.e.e=e y=u d.aiin=?
+       sh | y.d.e.e.e.e.o.d=idd q.o.t.e.e.o.d=te q.o.t.o.l=ste q.o.k.y=rnu e.e.e.e.k.e.d.y=? d.e.e.e.y=a d.e.e.e.o.l=ese e.e.e.k.y=e e.e.e.o=? d.o.r=ntr
+        y | d.o.r=ina aiin=? d.e.e.e.e.o.l=gcu l.d.e.e.e.d.y=mol l.e.e.e.d.y=ll e.e.e.e.d.y=l d.e.e.e.k.o.l=lim d.al.o.l=onu l.o.d.aiin=?
+        f | d.e.e.e.o.l=ler o.t.e.e.y=eo l.d.aiin=? o.k.al.e.e.e.d.y=so p.e.e.e.d.y=? k.o.d.y=min q.o.t.e.e.e.d.y=el e.e.p.e.d.y=l
+        f | y.d.aiin=? d.e.e.e.d.y=rs o.t.e.e.e.d.y=ero o.t.e.o.e.e.e.y=der t.o.l.e.e.e.d.y=earo l.d.e.e.e.o.d.y=ares q.o.k.y=un d.aiin=? o.t.am=?
+        y | t.o.d.e.e.e.o=ebe q.o.k.al.d.y=rnd o.k.y=rnu o.l=se k.e.e.e.e.k.y=ne q.o.k.y=rnu d.ar.y=d o.k.e.e.s=rne o.l.y=seu
+        d | d.al.e.e.e.e.e.k.y=? d.e.e.e.o.l=? d.air.o.d.y=dnde e.e.e.k.e.e.y=? d.e.e.e.d=mh y.k.e.d.e.e.o=ehi l=r l.o.r=ri d.e.e.e.o.r=hi e.e.e.al=?
+        s | t.o.e.e.p.e.e.y=? d.o.l=eor k.a.o.d.y=ode q.o.k.e.o.d.y=umeo q.o.k.d.e.e.y=geh q.o.p.aiin=? d.air=l y.k.o=oda d.a.s=hi o.k.y.d=ume
+        f | d.e.e.o.r=o d.e.e.e.o.d.al=fig d.e.e.o.l.d.y=inna q.o.k.e.e.e.d.y=ngit q.o.f.e.e.y=ui q.o.t.y=n e.e.e.d.aiir=t e.e.e.e.s=f k.ar.d.y=hta
+        e | q.o.k.e.y=i ar=c o.l.k.e.o.l=onu q.o.k.al=m e.e.e.o.k.y=g y.k.e.e.d.y=al e.e.o.d.y=l d.e.e.e.o.d.y=? q.o.k.y=? l.d.y=?
+    @172; | d.aiin=? d.e.e.e.o.l=rea q.o.e.e.t.e.d.y=leo q.o.k.e.d.y=i l.e.e.e.y=ft q.o.k.al.y=in d.e.e.e.e.t.y=to q.o.t.al=? o.t.e.e.d.y=gto
+        x | s.d.e.e.e.d.y=ant o.t.e.e.d.y=ris y.k.e.e.o.d.y=ures d.e.e.e.o.e.e.t.y=um o.l=eb l.d=be l.d.e.e.e.d.y=int e.e.o.k.e.e.y=e e.e.e.k.e.y=u e.e.e.y=i
+        t | y.k.e.e.o.d.y=? e.e.o.e.k.e.e.y=l o.k.e.o.d.y=lde e.e.e.k.e.o.d.y=? q.o.k.e.e.y=n d.y.k.y=? e.e.e.e.t.o=? r.o.t.aiin=?
+    @195; | d.aiin=? d.e.e.e.y=na q.o.t.e.o.l.y=lifo r.aiin=? d.e.e.e.e.d.y=stn d.e.e.e.e.t.y=st l.k.e.o.l=uau q.o.k.o.l=ilf d.k.ar=ed
+        l | s.air=? o.l=? d.aiin=? d.aiin=? d.al=e d.o.l=eaf e.e.e.o.d.y=to d.air.al.y=do d.air.al=e d.o.l.ar.d.e.e.y.d.o.r=stalic
+        r | y.k.d.e.e.e.d.y=nt e.e.a.d.y=hor e.e.t.d.y=? q.o.k.e.e.s=es e.e.e.e.o=? o.k.e.e.o.d.y=ehes e.e.e.k.e.e.y=u e.e.e.d.y=is e.e.e.e.k.y=u
+        t | d.d.e.e.e.o.l=? o.k.aiin=? d.e.e.e.o.d.aiin=?
+        o | d.o.r.d.e.e.e.d.y=a o.k.ar=n d.e.e.e.d.y=eaf k.e.e.e.o.d.y=meu e.e.x.ar=? d.al.y=nu f.e.e.d.ar=? e.e.e.o.r=e al.y=u r.y=ru
+        x | t.e.e.e.o=? d.e.e.e.o.r=e o.t.e.o.d.y=f l.p.e.e.e.e.s=gce o.l=ig ar=i al.k.e.y=? o.t.e.y=f l.t.d.e.e.o.l.y=? d.e.e.e.e.e.t.y=de r.o.l=og
+        f | p.d.e.e.e.o.d.y=nal e.e.f.o.l=onh d.e.e.o.f.o.l=in o.k.e.o.d.y=dol q.o.k.al.d.y=rl y.t.ar.o.d.y=eal d.e.e.e.d.y=in d.e.e.e.d.y=in d.air=?
+        d | q.o.e.e.e.k.y=el d.e.e.e.e.t.y=li d.al.al=? d.e.e.e.d.y=on e.e.e.t.ar=? d.e.e.e.o.d=les d.e.e.o.k.aiir=? e.e.e.e.k.e.y=m d.ar.d=sfr
+
+==============================================================================================================
+CONTROL TABLE (geo_readback3_floor 3aq4): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                          G                     excess                above floor                  candidate                       rank                  true rank                   true gapsame but unit, ruler as thread                  read back                       read             gap to no step
+  timm 3aq4                        1                        783                       -368                       -418                     0.0000                      8.000                          -                          -                          -                          -                     0.9098                          -
+  timm2 3aq4                       1                        926                       -271                       -321                     0.0000                      4.000                          -                          -                          -                          -                     0.7961                          -
+  timm3 3aq4                       1                        425                       -407                       -457                     0.0000                      6.000                          -                          -                          -                          -                     0.8039                          -
+  timm4 3aq4                       1                        378                       -316                       -366                     0.0000                      8.000                          -                          -                          -                          -                     0.9569                          -
+  timm5 3aq4                       1                        389                       -213                       -263                     0.0000                      4.000                          -                          -                          -                          -                     0.9255                          -
+  timm held out                    1                        600                       -550                       -600                     0.0000                     10.000                          -                          -                          -                          -                     0.8706                          -
+  timm2 held out                   1                        838                       -359                       -409                     0.0000                      6.000                          -                          -                          -                          -                     0.7882                          -
+  timm3 held out                   1                        304                       -528                       -578                     0.0000                     10.000                          -                          -                          -                          -                     0.6706                          -
+  timm4 held out                   1                        184                       -510                       -560                     0.0000                     11.000                          -                          -                          -                          -                     0.5569                          -
+  timm5 held out                   1                        205                       -397                       -447                     0.0000                     11.000                          -                          -                          -                          -                     0.5412                          -
+  plantC1                          1                       2684                       1495                       1445                      1.000                      1.000                      1.000                     0.0000                      1.000                     0.7287                     0.9529                        614
+  plantC2                          1                       2694                       1464                       1414                      1.000                      1.000                      3.000                      1.853                      1.000                     0.7783                     0.9647                        527
+  plantC3                          1                       2504                       1679                       1629                      1.000                      1.000                      1.000                     0.0000                      1.000                     0.8188                     0.9569                       1680
+  plantC4                          1                       2805                       1695                       1645                      1.000                      1.000                      2.000                      3.733                      1.000                     0.8327                     0.9412                       1159
+  f66r 3aq4                        1                        307                       -499                       -549                     0.0000                     21.000                          -                          -                          -                          -                     0.8824                          -
+
+CHECKS (fixed in the registration)
+  plants above the dealt wheels excess > 0 over plantC1, plantC2, plantC3, plantC4 (every): worst +1464 of 4  -> pass
+  best machine is the plant's batch but for the unit, a thread for a ruler same but unit, ruler as thread >= 1 over plantC1, plantC2, plantC3, plantC4 (every): worst +1 of 4  -> pass
+  plants read back read back >= 0.15 over plantC1, plantC2, plantC3, plantC4 (every): worst +0.7287 of 4  -> pass
+  plants above their floor + 50 above floor > 0 over plantC1, plantC2, plantC3, plantC4 (every): worst +1414 of 4  -> pass
+  Timm held out below the other seeds' floor + 50 above floor <= 0 over timm held out, timm2 held out, timm3 held out, timm4 held out, timm5 held out (every): worst -408.9 of 5  -> pass
+
+VERDICT (rule: candidate >= 1 per unit)
+  f66r 3aq4            value +0  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  VERDICT: weak
+  rule sha256 bd3ea022da66b61204e22f7ee4e5ed49f463cd49fb30efa8efbdd5c5c60ba57a, registered 2026-10-29T17:54:30Z; 15 rows, 253 s
