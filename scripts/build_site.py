@@ -101,7 +101,6 @@ PINNED_DOCUMENTS = [
     "DIVNE.md",
     "ZMENY.md",
     "remotefox/INDEX.md",
-    "remotefox/remotefox_load_instructions.md",
     "remotefox/remotefox_teorie.md",
     "remotefox/remotefox_analyza_kola.md",
     "remotefox/remotefox_analyza_kola_pokusy.md",

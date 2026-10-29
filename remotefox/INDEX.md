@@ -8,7 +8,6 @@ Agenti: do těchhle souborů píše jen relace, kterou vede RemoteFox, a jen na 
 
 | soubor | co to je |
 |---|---|
-| [`remotefox_load_instructions.md`](remotefox/remotefox_load_instructions.md) | vstup pro agenta: co číst, kolo f57v a list f66r v datech, rejstřík analýzy kola |
 | [`remotefox_teorie.md`](remotefox/remotefox_teorie.md) | teorie krátce: co si myslí, co ji podporuje a co ne |
 | [`remotefox_sifra_zjisteni.md`](remotefox/remotefox_sifra_zjisteni.md) | pracovní obraz stroje a slovníček |
 | [`remotefox_abeceda.md`](remotefox/remotefox_abeceda.md) | **kanon abecedy**, znak po znaku |

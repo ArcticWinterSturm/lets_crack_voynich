@@ -14,7 +14,6 @@ Kam míříme (26. 10.): [docs/smer.md](docs/smer.md), jedna stránka, ze které
 
 | soubor | co v něm je | velikost |
 |---|---|---|
-| [`remotefox/remotefox_load_instructions.md`](remotefox/remotefox_load_instructions.md) | vstup pro agenta: co číst, kolo f57v a f66r v datech, rejstřík analýzy kola | krátké |
 | [`remotefox/remotefox_sifra_zjisteni.md`](remotefox/remotefox_sifra_zjisteni.md) | pracovní obraz stroje a slovníček | 9 kB |
 | [`remotefox/remotefox_abeceda.md`](remotefox/remotefox_abeceda.md) | **kanon abecedy**, znak po znaku | 43 kB |
 | [`remotefox/remotefox_analyza_kola.md`](remotefox/remotefox_analyza_kola.md) | popis stroje: kolo f57v a list f66r, s obrázky | 272 kB |

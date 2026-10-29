@@ -10,7 +10,7 @@ Marks    Red line: the start of every quarter (quarter 1 at 308.55 degrees is th
          beak of ring 4 and the start of dairal on one ray). Blue ticks: the measured start of every item of the row
          (the quarters are not equal: 97.7 / 89.0 / 84.7 / 88.7 degrees), numbered 1 to 17 inside its quarter
          (place 1 is o, 2 l, 3 d, 4 r, 5 v, 6 x, 7 k, 8 m, 9 f/p, 10 169v, 11 t, 12 r/s, 13 170, 14 171, 15 y,
-         16 e, 17 172), the same numbering as remotefox_load_instructions.md.
+         16 e, 17 172), the same numbering as box.sources.wheel.row() (places of the row from 1).
 Tags     Under every band the reading of each item (box.sources.wheel.rings, his reading) at the item's start angle;
          marks and numbered signs in the alphabet of the transliteration.
 Files    images/teorie/f57v_strips_q1.jpg .. q4.jpg (one quarter each, 3 degrees of overlap on both sides) and

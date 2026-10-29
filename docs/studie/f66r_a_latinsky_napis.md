@@ -16,7 +16,7 @@ Tři slova latinkou pod třemi slovy vlevo: zarovnání slovo na slovo je dané 
 ## 2. Co o něm říká vlastní teorie
 
 - `remotefox_analyza_kola.md`, kapitola výš: hypotéza (12. 10.), „kde se v tom mění klíč“; jisté jen `m` a `mue clef`; věta stojí na třech sporných písmenech; bod 4 „co by rozhodlo“ je přesně tenhle test („jediné místo knihy, kde stojí šifra a její čtení u sebe“).
-- `remotefox_load_instructions.md` ř. 112 a 171: totéž, stav „hypotéza“; `remotefox_analyza_spojeni_dokumentu.md`, pokus o kresbě dole: kolo jako dvě kola po dvou pásech, nakreslená poloha není zvláštní.
+- [`remotefox_analyza_kola.md`, „Nápis latinkou u kresby dvou kol na f66r“](../../remotefox/remotefox_analyza_kola.md#napis-latinkou-u-kresby-dvou-kol-na-f66r-u-en-mue-clef): totéž, stav „hypotéza“; `remotefox_analyza_spojeni_dokumentu.md`, pokus o kresbě dole: kolo jako dvě kola po dvou pásech, nakreslená poloha není zvláštní.
 - `remotefox_teorie.md`, „Latinka na řadě“: latinka 17 míst (`a b c d e f g i l m n o p r s t v`), slovo nese 2 až 3 písmena. Tady 10 písmen na 3 slova = 3,3 písmena na slovo, 1,2 glyfu na písmeno.
 
 ## 3. Prostor
