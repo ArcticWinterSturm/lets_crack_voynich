@@ -1,0 +1,306 @@
+geo_readback3 registration of the runs: 165131a706072f9fce3a4a1bee4c8f68d8337ffe3fcc638a295bb7f336910148; sources units, bench orders tee/ete/eet, sh bench s|r|d|y, reading layer 9a070172ec6e
+geo_readback3 registration of the power: none; sources units, bench orders tee/ete/eet, sh bench s|r|d|y, reading layer 9a070172ec6e
+geo_readback3 registration of the power under qonly: none; sources units, bench orders tee/ete/eet, sh bench s|r|d|y, reading layer 9a070172ec6e
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+wave 3 checkpoints: 396 files, the runs and the power each under one geo_readback3 registration; 2968 batches, 516672 machines; floor margin 50.0 bits; limit none
+CONTROL box.control 0.1: geo_readback3_floor 3aq4
+registered 2026-10-29T13:04:51Z before any measurement; rule sha256 bd3ea022da66b61204e22f7ee4e5ed49f463cd49fb30efa8efbdd5c5c60ba57a
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "geo_readback3.measure",
+ "measure sha256": "49bbc07b9885d0b4d18fbdf68eb22d6474d9627f273ff512de08776f9e1f2690",
+ "name": "geo_readback3_floor 3aq4",
+ "plant": null,
+ "rule": {
+  "changes": "registered 27 Oct 2026 before any measurement of wave 3 (no pool run, no f66r number of this space seen).\nHis words: 26 Oct (TODO P0, I225) „počet kroků kola, kdy točíš doprava/doleva, nebo z jakého kola čteš“; „co\n  následuje za i? … musí se měřit per stránku“. 27 Oct: „souhlasím s agentkou a otočením o počet i, právě tohle mě\n  mate [ain proti aiin], tak by to chtělo prověřit. nevím jestli vztáhnout to samý i na počet e“.\nThe controller's reading (not his words): ain / aiin are one sign of the wheel, the number of i the trace of a turn.\nThe agent's (axes, not his): the turn after the word by the last a unit's i (icount), its sense by the ending\n  (icount_nr, both assignments), by every e of the word (ecount; ch = 2, a bench's two e count: the run is not\n  readable under the canon's open bench order); the count made by the scribe from the wheel's piece (a + k i + n /\n  r, runs of free e as k e, benches as drawn), k = 1 + beak mod 3 (state) or 1 + the plain letter's row place mod 3\n  (place); click 1 row item or 17 (a quarter); iecount not built (one source makes i and e one number, I222).\nBefore the pool, known from wave 2 and taken over: the floor per machine from Timm's five seeds under the anchor,\n  the plants above it + 50, 10 power plants a class, (a) needs read >= 0.15; the check 'best machine is the plant's\n  batch but for the unit, a thread for a ruler' (geo_readback2_floor SHAPE_CHANGES: a ruler writes its first line,\n  the thread's); power plants under the anchor (wave 2's phase A read them without it); no sieve, no beside.\nThe distinction (beside, never a check): the plant's machine against its key without the count step (step none and\n  the word steps with the count as drawn; the count made but no turn) on the real wheel and 3 dealt wheels; a gap\n  <= 50 bits = the step not told apart there, reported per class as power.\nbefore the power under qonly (jobs geo_readback3c_3aq_power_qq_* / _qp_*: none of its plants seen), after\n  geo_readback3b's power ran with a piece that is q alone written as nothing (empty verbose words, letters that wrote\n  nothing; geo_readback_qonly_probe section 3). RemoteFox (28 Oct), asked what the scribe writes when the piece is q\n  alone, (a) nothing or (b) another piece: „mno, nevím. buď opíše q, nebo opíše kus“. The controller: an axis of two\n  values, nothing out. Taken over from geo_readback2 (its CHANGES of the same day, the agent's): qonly \"q\" writes the\n  piece as q, \"piece\" writes the piece one glyph further on (qokar's before pieces q -> qo: o), the reader inverts\n  each; the count step is untouched (q and o are no a unit and no e). This script's writer takes the value as\n  geo_readback2.write; qonly None = as geo_readback3b ran (run, plants and Timm unchanged bit for bit). The readers of\n  qonly read f66r and Timm otherwise than geo_readback3b's runs only where geo_readback2's do (the piece before; Timm\n  in verbose under \"q\"); f66r 3aq lies far below its T + 50 (excess -552 bits, above floor -602, T + 50 = 1611;\n  geo_readback3b_run.txt), so the power is told against those runs (geo_readback3_floor QONLY_CHANGES). Predicted:\n  both tables near geo_readback3b's power. Job names\n  geo_readback3c_3aq_power_qq_* and _qp_* (data/geo_readback3_power_qonly_jobs.txt), 2 x 64 parts as before.\nbefore wave 3 with the letter entered on ring 4 (space 3aq4, jobs geo_readback3d_3aq_*: no text of input 4 read in the\n  pool, no f66r number of input 4 seen; the local pass read the plants and Timm only). RemoteFox (TODO T120): 26 Oct,\n  the row of ring 2 „4× se opakuje a možná, jak přepisuješ slovo, jdeš do dalších kvadrantů“, ring 4\n  „taky má abecedu“; 28 Oct „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“. The axis input of geo_readback2 (its\n  CHANGES of the same day, the agent's: ring 4's alphabet of 17 signs on 30 items, the key of wave 2's kind, the item\n  under ring 2's pointer or the first after it, the row's glyph in front, static batches out). 3aq4 = 2aq4's blocks\n  (the batches of 2a entered on 4 that pick qokar) x the 16 count steps, kept() as 3aq (its endings read on the\n  lines of input 4): 2968 batches, 516 672 machines, 224 power classes. 3aq stays bit for bit (enter(\"3aq\"), the\n  default). The count source place is the letter's place in ring 4's alphabet. Plants: plantC4 as in 3aq entered on\n  4; plantC1 (T3), plantC2 (beak T234), plantC3 (T3) cannot pick qokar on 4 or are static there: the same steps,\n  keys and units on T4 (C1), the shape beak on T34 (C2), T234 (C3). The checks as registered. Beside the count step's\n  distinction, the one from input 2 (geo_readback2.input2_distinction: the plant read by its batch and key with the\n  letter on the row, 3 conditioned dealt wheels each; gap > 50 bits or input 2 cannot pick qokar = told apart), a\n  share per class. Runs as geo_readback3b (qonly None), the power under qonly q and piece as geo_readback3c; the\n  verdict by geo_readback3_floor.py --space 3aq4 under a registration of its own. Predicted: as 3aq's controls, the\n  input 2 twins far below; f66r inside the nulls. Job names geo_readback3d_3aq_* (data/geo_readback3d_*_jobs.txt).\nbefore the power of 3aq under qonly ran (geo_readback3 power --qonly q / piece, jobs geo_readback3c_3aq_power_qq_*\n  and _qp_*: none of its plants seen), after geo_readback3b's power (a piece that is q alone written as nothing: empty\n  verbose words) and RemoteFox's answer of 28 Oct (\"mno, nevím. buď opíše q, nebo opíše kus\"; geo_readback3's\n  CHANGES). The checkpoints are told apart by kind: the runs (Timm, the full plants, f66r), the power as\n  geo_readback3b ran it and the power under qonly (both values), each under one registration (they need not be one),\n  the power records split by qonly. Each value of qonly gets a power table of its own with its words, told against the same T + 50\n  and floors from the runs; the power without qonly stays beside without a word when a value is given. Nothing else\n  changes. Bound, registered with the axis: the readers of qonly read f66r and Timm otherwise than the runs' legacy\n  reader only where geo_readback2's do (the piece before, and under \"q\" Timm in verbose; geo_readback_qonly_probe\n  section 4 on 2aq: f66r excess up to 37 bits, Timm floor up to 65), far inside f66r 3aq's distance to T + 50 (excess\n  -552 bits, above floor -602).\nbefore wave 3 with the letter entered on ring 4 ran (geo_readback3 --space 3aq4, jobs geo_readback3d_3aq_*: no text of\n  input 4 read in the pool, no f66r number of input 4 seen; geo_readback3's CHANGES of 28 Oct, his words of TODO T120).\n  --space 3aq4: the verdict of input 4 on its own, under a registration of its own (the box named geo_readback3_floor\n  3aq4), over 3aq4's checkpoints only (any other space refused; and 3aq's verdict refuses input 4's). Beside, never a\n  check (his „spíš na 2“): every full plant read by its twin with the letter on the row (geo_readback2_floor.\n  twin_report), and per power class the share told apart from input 2 (geo_readback2.told_apart) next to the share\n  told apart from no count step. Nothing else changes: measure, checks, T, floors and words as for 3aq.",
+  "checks": [
+   {
+    "candidates": [
+     "plantC1",
+     "plantC2",
+     "plantC3",
+     "plantC4"
+    ],
+    "condition": "excess > 0",
+    "name": "plants above the dealt wheels",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plantC1",
+     "plantC2",
+     "plantC3",
+     "plantC4"
+    ],
+    "condition": "same but unit, ruler as thread >= 1",
+    "name": "best machine is the plant's batch but for the unit, a thread for a ruler",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plantC1",
+     "plantC2",
+     "plantC3",
+     "plantC4"
+    ],
+    "condition": "read back >= 0.15",
+    "name": "plants read back",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plantC1",
+     "plantC2",
+     "plantC3",
+     "plantC4"
+    ],
+    "condition": "above floor > 0",
+    "name": "plants above their floor + 50",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "timm held out",
+     "timm2 held out",
+     "timm3 held out",
+     "timm4 held out",
+     "timm5 held out"
+    ],
+    "condition": "above floor <= 0",
+    "name": "Timm held out below the other seeds' floor + 50",
+    "summary": "every"
+   }
+  ],
+  "holds": "candidate >= 1",
+  "power": null,
+  "prediction": "(a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),\n    the best of them explaining >= 0.15 of f66r's words (read; Fable: an excess without reading is no reading) = a\n    candidate reading: it goes to the labels (the second witness) and f66r is printed decoded, line by line, for\n    the eyes;\n(b) nothing above the floor where the power is >= 0.8 = \"no\" for those combinations (the classes listed as 'no'):\n    \"no for a nearly complete cipher\" (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3\n    to 0.8) the power is not measured and every class is below resolution there;\n(c) nothing above the floor where the power is < 0.8 = below resolution for those combinations (not 'no').\nthe full plants far above their dealt wheels, the best machine of each its batch but for the unit, read back\n  0.2-0.5; plantC4 (ecount: the e of every piece set by the letter's place) the strongest distinction, the i steps\n  weaker: the a family is a few pieces of the wheel (aiin x 7, aiir x 1), most words turn by nothing;\nTimm under the anchor: the floor as in 2aq (the same texts);\npower per class: as 2aq's step none where the count rarely turns (icount, output ring 1 only), the distinction\n  small there; higher with ecount; click 17 moves more of the wheel than click 1;\nf66r: inside the nulls (excess < 0) in most classes.\nPer class: power = the share of its 10 power plants whose machine's excess over its 10 dealt wheels less\n  its Timm floor clears T + 50 bits, T = the largest null G of f66r's three families, the full plants and Timm's\n  seeds; 'no' where f66r is not (a) and power >= 0.8, else 'below resolution'; told apart = the share whose gap\n  to no step > 50 bits.",
+  "show": [
+   "G",
+   "excess",
+   "above floor",
+   "candidate",
+   "rank",
+   "true rank",
+   "true gap",
+   "same but unit, ruler as thread",
+   "read back",
+   "read",
+   "gap to no step"
+  ]
+ },
+ "script": "geo_readback3_floor.py",
+ "script sha256": "6d15003300ed98a4d5e4816103f16fda4e76ca136b517266de92136c96ac8115",
+ "seed": 2710,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  (a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
+      the best of them explaining >= 0.15 of f66r's words (read; Fable: an excess without reading is no reading) = a
+      candidate reading: it goes to the labels (the second witness) and f66r is printed decoded, line by line, for
+      the eyes;
+  (b) nothing above the floor where the power is >= 0.8 = "no" for those combinations (the classes listed as 'no'):
+      "no for a nearly complete cipher" (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3
+      to 0.8) the power is not measured and every class is below resolution there;
+  (c) nothing above the floor where the power is < 0.8 = below resolution for those combinations (not 'no').
+  the full plants far above their dealt wheels, the best machine of each its batch but for the unit, read back
+    0.2-0.5; plantC4 (ecount: the e of every piece set by the letter's place) the strongest distinction, the i steps
+    weaker: the a family is a few pieces of the wheel (aiin x 7, aiir x 1), most words turn by nothing;
+  Timm under the anchor: the floor as in 2aq (the same texts);
+  power per class: as 2aq's step none where the count rarely turns (icount, output ring 1 only), the distinction
+    small there; higher with ecount; click 17 moves more of the wheel than click 1;
+  f66r: inside the nulls (excess < 0) in most classes.
+  Per class: power = the share of its 10 power plants whose machine's excess over its 10 dealt wheels less
+    its Timm floor clears T + 50 bits, T = the largest null G of f66r's three families, the full plants and Timm's
+    seeds; 'no' where f66r is not (a) and power >= 0.8, else 'below resolution'; told apart = the share whose gap
+    to no step > 50 bits.
+changes of the tool after an earlier look (known before this run):
+  registered 27 Oct 2026 before any measurement of wave 3 (no pool run, no f66r number of this space seen).
+  His words: 26 Oct (TODO P0, I225) „počet kroků kola, kdy točíš doprava/doleva, nebo z jakého kola čteš“; „co
+    následuje za i? … musí se měřit per stránku“. 27 Oct: „souhlasím s agentkou a otočením o počet i, právě tohle mě
+    mate [ain proti aiin], tak by to chtělo prověřit. nevím jestli vztáhnout to samý i na počet e“.
+  The controller's reading (not his words): ain / aiin are one sign of the wheel, the number of i the trace of a turn.
+  The agent's (axes, not his): the turn after the word by the last a unit's i (icount), its sense by the ending
+    (icount_nr, both assignments), by every e of the word (ecount; ch = 2, a bench's two e count: the run is not
+    readable under the canon's open bench order); the count made by the scribe from the wheel's piece (a + k i + n /
+    r, runs of free e as k e, benches as drawn), k = 1 + beak mod 3 (state) or 1 + the plain letter's row place mod 3
+    (place); click 1 row item or 17 (a quarter); iecount not built (one source makes i and e one number, I222).
+  Before the pool, known from wave 2 and taken over: the floor per machine from Timm's five seeds under the anchor,
+    the plants above it + 50, 10 power plants a class, (a) needs read >= 0.15; the check 'best machine is the plant's
+    batch but for the unit, a thread for a ruler' (geo_readback2_floor SHAPE_CHANGES: a ruler writes its first line,
+    the thread's); power plants under the anchor (wave 2's phase A read them without it); no sieve, no beside.
+  The distinction (beside, never a check): the plant's machine against its key without the count step (step none and
+    the word steps with the count as drawn; the count made but no turn) on the real wheel and 3 dealt wheels; a gap
+    <= 50 bits = the step not told apart there, reported per class as power.
+  before the power under qonly (jobs geo_readback3c_3aq_power_qq_* / _qp_*: none of its plants seen), after
+    geo_readback3b's power ran with a piece that is q alone written as nothing (empty verbose words, letters that wrote
+    nothing; geo_readback_qonly_probe section 3). RemoteFox (28 Oct), asked what the scribe writes when the piece is q
+    alone, (a) nothing or (b) another piece: „mno, nevím. buď opíše q, nebo opíše kus“. The controller: an axis of two
+    values, nothing out. Taken over from geo_readback2 (its CHANGES of the same day, the agent's): qonly "q" writes the
+    piece as q, "piece" writes the piece one glyph further on (qokar's before pieces q -> qo: o), the reader inverts
+    each; the count step is untouched (q and o are no a unit and no e). This script's writer takes the value as
+    geo_readback2.write; qonly None = as geo_readback3b ran (run, plants and Timm unchanged bit for bit). The readers of
+    qonly read f66r and Timm otherwise than geo_readback3b's runs only where geo_readback2's do (the piece before; Timm
+    in verbose under "q"); f66r 3aq lies far below its T + 50 (excess -552 bits, above floor -602, T + 50 = 1611;
+    geo_readback3b_run.txt), so the power is told against those runs (geo_readback3_floor QONLY_CHANGES). Predicted:
+    both tables near geo_readback3b's power. Job names
+    geo_readback3c_3aq_power_qq_* and _qp_* (data/geo_readback3_power_qonly_jobs.txt), 2 x 64 parts as before.
+  before wave 3 with the letter entered on ring 4 (space 3aq4, jobs geo_readback3d_3aq_*: no text of input 4 read in the
+    pool, no f66r number of input 4 seen; the local pass read the plants and Timm only). RemoteFox (TODO T120): 26 Oct,
+    the row of ring 2 „4× se opakuje a možná, jak přepisuješ slovo, jdeš do dalších kvadrantů“, ring 4
+    „taky má abecedu“; 28 Oct „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“. The axis input of geo_readback2 (its
+    CHANGES of the same day, the agent's: ring 4's alphabet of 17 signs on 30 items, the key of wave 2's kind, the item
+    under ring 2's pointer or the first after it, the row's glyph in front, static batches out). 3aq4 = 2aq4's blocks
+    (the batches of 2a entered on 4 that pick qokar) x the 16 count steps, kept() as 3aq (its endings read on the
+    lines of input 4): 2968 batches, 516 672 machines, 224 power classes. 3aq stays bit for bit (enter("3aq"), the
+    default). The count source place is the letter's place in ring 4's alphabet. Plants: plantC4 as in 3aq entered on
+    4; plantC1 (T3), plantC2 (beak T234), plantC3 (T3) cannot pick qokar on 4 or are static there: the same steps,
+    keys and units on T4 (C1), the shape beak on T34 (C2), T234 (C3). The checks as registered. Beside the count step's
+    distinction, the one from input 2 (geo_readback2.input2_distinction: the plant read by its batch and key with the
+    letter on the row, 3 conditioned dealt wheels each; gap > 50 bits or input 2 cannot pick qokar = told apart), a
+    share per class. Runs as geo_readback3b (qonly None), the power under qonly q and piece as geo_readback3c; the
+    verdict by geo_readback3_floor.py --space 3aq4 under a registration of its own. Predicted: as 3aq's controls, the
+    input 2 twins far below; f66r inside the nulls. Job names geo_readback3d_3aq_* (data/geo_readback3d_*_jobs.txt).
+  before the power of 3aq under qonly ran (geo_readback3 power --qonly q / piece, jobs geo_readback3c_3aq_power_qq_*
+    and _qp_*: none of its plants seen), after geo_readback3b's power (a piece that is q alone written as nothing: empty
+    verbose words) and RemoteFox's answer of 28 Oct ("mno, nevím. buď opíše q, nebo opíše kus"; geo_readback3's
+    CHANGES). The checkpoints are told apart by kind: the runs (Timm, the full plants, f66r), the power as
+    geo_readback3b ran it and the power under qonly (both values), each under one registration (they need not be one),
+    the power records split by qonly. Each value of qonly gets a power table of its own with its words, told against the same T + 50
+    and floors from the runs; the power without qonly stays beside without a word when a value is given. Nothing else
+    changes. Bound, registered with the axis: the readers of qonly read f66r and Timm otherwise than the runs' legacy
+    reader only where geo_readback2's do (the piece before, and under "q" Timm in verbose; geo_readback_qonly_probe
+    section 4 on 2aq: f66r excess up to 37 bits, Timm floor up to 65), far inside f66r 3aq's distance to T + 50 (excess
+    -552 bits, above floor -602).
+  before wave 3 with the letter entered on ring 4 ran (geo_readback3 --space 3aq4, jobs geo_readback3d_3aq_*: no text of
+    input 4 read in the pool, no f66r number of input 4 seen; geo_readback3's CHANGES of 28 Oct, his words of TODO T120).
+    --space 3aq4: the verdict of input 4 on its own, under a registration of its own (the box named geo_readback3_floor
+    3aq4), over 3aq4's checkpoints only (any other space refused; and 3aq's verdict refuses input 4's). Beside, never a
+    check (his „spíš na 2“): every full plant read by its twin with the letter on the row (geo_readback2_floor.
+    twin_report), and per power class the share told apart from input 2 (geo_readback2.told_apart) next to the share
+    told apart from no count step. Nothing else changes: measure, checks, T, floors and words as for 3aq.
+(a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
+    the best of them explaining >= 0.15 of f66r's words (read; Fable: an excess without reading is no reading) = a
+    candidate reading: it goes to the labels (the second witness) and f66r is printed decoded, line by line, for
+    the eyes;
+(b) nothing above the floor where the power is >= 0.8 = "no" for those combinations (the classes listed as 'no'):
+    "no for a nearly complete cipher" (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3
+    to 0.8) the power is not measured and every class is below resolution there;
+(c) nothing above the floor where the power is < 0.8 = below resolution for those combinations (not 'no').
+
+timm (anchor): G wheel 782.783, null G max wheel 1150.728, G 782.783, G raw 782.783, excess -367.944, above floor -417.944, candidate 0, rank 8, best letter thread before step icount_nr [i from place n- r+ x1] T234 in 4 out alt31 | line order lone next cw origin 10, read 0.910
+timm2 (anchor): G wheel 925.689, null G max wheel 1196.694, G 925.689, G raw 925.689, excess -271.006, above floor -321.006, candidate 0, rank 4, best letter beak before step icount [i from state x1] T34 in 4 out r1 | line place lone next cw origin 13, read 0.796
+timm3 (anchor): G wheel 425.011, null G max wheel 832.262, G 425.011, G raw 425.011, excess -407.251, above floor -457.251, candidate 0, rank 6, best letter ruler before step icount_nr [i from place n+ r- x1] T234 r1beak 195 in 4 out alt13 | line place lone reset ccw origin 13, read 0.804
+timm4 (anchor): G wheel 377.574, null G max wheel 693.765, G 377.574, G raw 377.574, excess -316.190, above floor -366.190, candidate 0, rank 8, best letter ruler before step ecount [e from place x1] T234 r1beak 195 in 4 out alt31 | line place lone reset ccw origin 16, read 0.957
+timm5 (anchor): G wheel 388.640, null G max wheel 602.027, G 388.640, G raw 388.640, excess -213.386, above floor -263.386, candidate 0, rank 4, best letter ruler before step ecount [e from place x1] T234 r1beak 332 in 4 out alt31 | line place lone reset ccw origin 16, read 0.925
+timm held out against the other four seeds' floor: G 600.332, excess -550.396, above floor -600.396
+timm2 held out against the other four seeds' floor: G 837.842, excess -358.853, above floor -408.853
+timm3 held out against the other four seeds' floor: G 303.991, excess -528.271, above floor -578.271
+timm4 held out against the other four seeds' floor: G 183.950, excess -509.815, above floor -559.815
+timm5 held out against the other four seeds' floor: G 205.115, excess -396.912, above floor -446.912
+floor per machine (Timm under the anchor): median +27.8, 90 % +171.7, max +925.7 bits; Timm feeds most:
+      +925.7  letter beak before step icount [i from state x1] T34 in 4 out r1 | line place lone next cw origin 13
+      +925.7  letter beak before step icount [i from place x1] T34 in 4 out r1 | line place lone next cw origin 13
+      +905.5  letter beak before step icount [i from state x1] T34 in 4 out r1 | line place lone reset cw origin 13
+      +905.5  letter beak before step icount [i from place x1] T34 in 4 out r1 | line place lone reset cw origin 13
+      +896.7  letter beak before step icount [i from place x1] T34 in 4 out r1 | line place lone next ccw origin 6
+
+plantC1 (true machine: letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone next cw origin 7): G wheel 2683.995, null G max wheel 1189.389, G 2683.995, G raw 2652.479, excess 1494.605, above floor 1444.605, candidate 1, rank 1, best letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone next cw origin 7, read 0.953, same but unit, ruler as thread 1, true rank 1, true gap 0.000, read back 0.729, gap to no step 614.070
+  distinction (excess over 3 dealt wheels, bits): own +2781.1, none +1875.4, length +26.9, wordlast +305.2, cipherlast +243.8, cipherclass +1760.2, none [i from state, no turn] +2167.0, gap +614.1
+  input 2 twin (beside; 3 dealt wheels each): own +2781.1 bits, input 2 +315.0, gap +2466.1; told apart: yes
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+    2684.0   -31.5  0.95    4000.1  letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone next cw origin 7  <- true
+    2683.9   -31.4  0.95    4000.1  letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone reset cw origin 7
+    2562.2   -35.1  0.94    3856.7  letter thread whole step icount [i from place x1] T4 in 4 out alt13 | line place lone next cw origin 7
+    2562.1   -35.0  0.94    3856.7  letter thread whole step icount [i from place x1] T4 in 4 out alt13 | line place lone reset cw origin 7
+    2550.1   -40.7  0.95    3865.8  letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone next ccw origin 6
+    2548.3   -38.9  0.95    3865.8  letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone reset ccw origin 6
+    2546.7   -37.7  0.96    3865.5  letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone reset ccw origin 2
+    2545.7   -36.7  0.96    3865.5  letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone next ccw origin 2
+    2545.0   -21.5  0.95    3857.8  letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone next cw origin 11
+    2543.6   -20.1  0.95    3857.8  letter thread whole step icount [i from state x1] T4 in 4 out alt13 | line place lone reset cw origin 11
+
+plantC2 (true machine: letter beak whole step icount_nr [i from place n+ r- x17] T34 in 4 out alt13 | block place lone reset ccw): G wheel 2693.794, null G max wheel 1230.094, G 2693.794, G raw 2591.026, excess 1463.700, above floor 1413.700, candidate 1, rank 1, best letter beak whole step icount_nr [i from place n+ r- x17] T34 in 4 out alt13 | block place lone next ccw, read 0.965, same but unit, ruler as thread 1, true rank 3, true gap 1.853, read back 0.778, gap to no step 526.748
+  distinction (excess over 3 dealt wheels, bits): own +2417.3, none +1649.9, length +1506.5, wordlast +1377.4, cipherlast +1521.7, cipherclass +1649.6, none [i from place, no turn] +1890.5, gap +526.7
+  input 2 twin (beside; 3 dealt wheels each): own +2417.3 bits, input 2 +136.6, gap +2280.7; told apart: yes
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+    2693.8  -102.8  0.96    3790.7  letter beak whole step icount_nr [i from place n+ r- x17] T34 in 4 out alt13 | block place lone next ccw
+    2692.7  -101.7  0.96    3790.7  letter beak whole step icount [i from place x17] T34 in 4 out alt13 | block place lone next ccw
+    2691.9  -100.9  0.96    3790.7  letter beak whole step icount_nr [i from place n+ r- x17] T34 in 4 out alt13 | block place lone reset ccw  <- true
+    2691.0  -100.0  0.96    3790.7  letter beak whole step icount [i from place x17] T34 in 4 out alt13 | block place lone reset ccw
+    2308.9  -173.9  0.94    3335.1  letter beak whole step icount [i from place x17] T34 in 4 out alt13 | line place lone next cw origin 16
+    2307.4  -172.4  0.94    3335.1  letter beak whole step icount [i from place x17] T34 in 4 out alt13 | line place lone reset cw origin 16
+    2307.3  -172.3  0.94    3335.1  letter beak whole step icount_nr [i from place n+ r- x17] T34 in 4 out alt13 | line place lone next cw origin 16
+    2307.1  -172.2  0.94    3335.1  letter beak whole step icount_nr [i from place n+ r- x17] T34 in 4 out alt13 | line place lone reset cw origin 16
+    2297.5   -96.2  0.90    3295.6  letter beak whole step icount_nr [i from state n+ r- x17] T34 in 4 out alt13 | block place lone next ccw
+    2296.4   -95.1  0.90    3295.6  letter beak whole step icount [i from state x17] T34 in 4 out alt13 | block place lone next ccw
+
+plantC3 (true machine: verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next cw origin 12): G wheel 2504.228, null G max wheel 825.656, G 2504.228, G raw 2502.711, excess 1678.571, above floor 1628.571, candidate 1, rank 1, best verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next cw origin 12, read 0.957, same but unit, ruler as thread 1, true rank 1, true gap 0.000, read back 0.819, gap to no step 1680.432
+  distinction (excess over 3 dealt wheels, bits): own +2427.9, none +718.3, length +747.4, wordlast +739.9, cipherlast +687.9, cipherclass +723.6, none [i from state, no turn] +719.9, gap +1680.4
+  input 2 twin (beside; 3 dealt wheels each): own +2427.9 bits, input 2 cannot pick qokar on the real wheel; told apart: yes
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+    2504.2    -1.5  0.96    2998.2  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next cw origin 12  <- true
+    2444.9     1.3  0.95    2961.8  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone reset cw origin 12
+    2404.9    -4.6  0.96    2839.2  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next cw origin 8
+    2383.8     6.6  0.96    2864.4  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next ccw origin 3
+    2370.7     2.2  0.96    2850.8  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next ccw origin 7
+    2360.6    56.2  0.96    3027.1  verbose thread before step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next cw origin 12
+    2357.5    -8.1  0.95    2803.6  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone reset cw origin 8
+    2334.2     6.6  0.95    2834.8  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone reset ccw origin 3
+    2327.5     1.3  0.96    2777.1  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next ccw origin 5
+    2326.1    18.7  0.95    2814.5  verbose thread whole step icount_nr [i from state n- r+ x17] T234 in 4 out alt13 | line order lone next cw origin 6
+
+plantC4 (true machine: letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone reset ccw origin 3): G wheel 2805.411, null G max wheel 1109.931, G 2805.411, G raw 2737.020, excess 1695.480, above floor 1645.480, candidate 1, rank 1, best letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone next ccw origin 3, read 0.941, same but unit, ruler as thread 1, true rank 2, true gap 3.733, read back 0.833, gap to no step 1158.743
+  distinction (excess over 3 dealt wheels, bits): own +2619.2, none +812.4, length -33.7, wordlast +260.6, cipherlast +518.7, cipherclass +810.1, none [e from place, no turn] +1460.5, gap +1158.7
+  input 2 twin (beside; 3 dealt wheels each): own +2619.2 bits, input 2 +997.9, gap +1621.3; told apart: yes
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+    2805.4   -68.4  0.94    3647.3  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone next ccw origin 3
+    2801.7   -64.7  0.94    3647.3  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone reset ccw origin 3  <- true
+    2578.5   -88.9  0.94    3385.6  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone reset cw origin 8
+    2578.4   -88.8  0.94    3385.6  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone next cw origin 8
+    2527.5   -91.9  0.95    3377.2  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone next cw origin 12
+    2525.4   -89.9  0.95    3377.2  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone reset cw origin 12
+    2512.6  -100.5  0.94    3303.1  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone next ccw origin 5
+    2511.8   -77.8  0.95    3368.8  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone reset ccw origin 7
+    2511.7   -77.7  0.95    3368.8  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone next ccw origin 7
+    2505.8   -93.7  0.94    3303.1  letter thread whole step ecount [e from place x1] T34 in 4 out alt13 | line place lone reset ccw origin 5
+
+power: no power checkpoints
+
+==============================================================================================================
+CONTROL TABLE (geo_readback3_floor 3aq4): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                          G                     excess                above floor                  candidate                       rank                  true rank                   true gapsame but unit, ruler as thread                  read back                       read             gap to no step
+  timm 3aq4                        1                        783                       -368                       -418                     0.0000                      8.000                          -                          -                          -                          -                     0.9098                          -
+  timm2 3aq4                       1                        926                       -271                       -321                     0.0000                      4.000                          -                          -                          -                          -                     0.7961                          -
+  timm3 3aq4                       1                        425                       -407                       -457                     0.0000                      6.000                          -                          -                          -                          -                     0.8039                          -
+  timm4 3aq4                       1                        378                       -316                       -366                     0.0000                      8.000                          -                          -                          -                          -                     0.9569                          -
+  timm5 3aq4                       1                        389                       -213                       -263                     0.0000                      4.000                          -                          -                          -                          -                     0.9255                          -
+  timm held out                    1                        600                       -550                       -600                     0.0000                     10.000                          -                          -                          -                          -                     0.8706                          -
+  timm2 held out                   1                        838                       -359                       -409                     0.0000                      6.000                          -                          -                          -                          -                     0.7882                          -
+  timm3 held out                   1                        304                       -528                       -578                     0.0000                     10.000                          -                          -                          -                          -                     0.6706                          -
+  timm4 held out                   1                        184                       -510                       -560                     0.0000                     11.000                          -                          -                          -                          -                     0.5569                          -
+  timm5 held out                   1                        205                       -397                       -447                     0.0000                     11.000                          -                          -                          -                          -                     0.5412                          -
+  plantC1                          1                       2684                       1495                       1445                      1.000                      1.000                      1.000                     0.0000                      1.000                     0.7287                     0.9529                        614
+  plantC2                          1                       2694                       1464                       1414                      1.000                      1.000                      3.000                      1.853                      1.000                     0.7783                     0.9647                        527
+  plantC3                          1                       2504                       1679                       1629                      1.000                      1.000                      1.000                     0.0000                      1.000                     0.8188                     0.9569                       1680
+  plantC4                          1                       2805                       1695                       1645                      1.000                      1.000                      2.000                      3.733                      1.000                     0.8327                     0.9412                       1159
+
+CHECKS (fixed in the registration)
+  plants above the dealt wheels excess > 0 over plantC1, plantC2, plantC3, plantC4 (every): worst +1464 of 4  -> pass
+  best machine is the plant's batch but for the unit, a thread for a ruler same but unit, ruler as thread >= 1 over plantC1, plantC2, plantC3, plantC4 (every): worst +1 of 4  -> pass
+  plants read back read back >= 0.15 over plantC1, plantC2, plantC3, plantC4 (every): worst +0.7287 of 4  -> pass
+  plants above their floor + 50 above floor > 0 over plantC1, plantC2, plantC3, plantC4 (every): worst +1414 of 4  -> pass
+  Timm held out below the other seeds' floor + 50 above floor <= 0 over timm held out, timm2 held out, timm3 held out, timm4 held out, timm5 held out (every): worst -408.9 of 5  -> pass
+
+VERDICT (rule: candidate >= 1 per unit)
+  VERDICT: undecided
+  rule sha256 bd3ea022da66b61204e22f7ee4e5ed49f463cd49fb30efa8efbdd5c5c60ba57a, registered 2026-10-29T13:04:51Z; 14 rows, 180 s
