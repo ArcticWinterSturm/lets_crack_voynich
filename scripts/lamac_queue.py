@@ -594,9 +594,15 @@ class Runner:
 
     def drain(self) -> None:
         """Every running job is stopped and its message goes back, then the runner ends (the caller returns):
-        the machine leaves the pool with nothing lost."""
+        the machine leaves the pool with nothing lost. The log tail goes into the store at once, else `logs`
+        would show the last minute's send without the drain (29 Oct 2026)."""
         log(f"leaving the pool: stopping {len(self.running)} jobs")
         self.stop_jobs("machine leaving the pool")
+        log("left the pool")
+        try:
+            self.send_log(force=True)
+        except API_ERRORS as error:
+            log(f"log tail not sent on leaving: {type(error).__name__}: {str(error)[:120]}")
 
     def stop_jobs(self, why: str) -> None:
         """
@@ -623,6 +629,7 @@ class Runner:
             except OSError:
                 pass
             if not self.still_holds(name, self.api.host, r.proc.pid):
+                self.drop_copy(name, r)
                 continue
             self.api.put_back(r.receipt)
             self.api.clear_inflight(name)
@@ -1025,6 +1032,7 @@ class Runner:
             if not self.still_holds(name, self.api.host, r.proc.pid):
                 if name.startswith(TRY_PREFIX):
                     remove_try_folder(name)
+                self.drop_copy(name, r)
                 continue
             if name.startswith(TRY_PREFIX):
                 self.settle_try(name, r)
@@ -1192,6 +1200,23 @@ class Runner:
         whose = "mine" if host == self.api.host else f"held by {host} PID {pid}"
         log(f"{name}: no longer {whose} ({holder}), leaving the message alone")
         return False
+
+    def drop_copy(self, name: str, r: Running) -> None:
+        """
+        A job whose in-flight record, read after still_holds said it is no longer ours, names another receipt: a
+        second message of the same job (29 Oct 2026: a line deferred by the memory pressure watch came back as a new
+        message while the controller, not seeing it, added the job again) was taken elsewhere and its holder wrote the
+        record over ours. That message carries the job on, its holder or the reaper settles it, so ours is a copy and
+        is acked, finished or not; left alone it sat in flight 48 h, put back it would be taken again, its holder
+        would write the record over the live one and the two copies would take the lease from each other until the
+        job finished. A record naming our receipt (the lease went to another machine under the same message) or no
+        record at all: left alone as before.
+        """
+        info = self.api.inflight_record(name)
+        if info is None or info.get("receipt") in (None, r.receipt):
+            return
+        acked = self.api.ack(r.receipt)
+        log(f"{name}: a copy, {info.get('host', '?')} holds the job under another message ({info.get('receipt')}); ours ({r.receipt}) " + ("acked" if acked else "was settled already"))
 
     def reap_dead(self, inflight: dict[str, dict]) -> None:
         """A job in flight without a heartbeat: its machine died (or its runner did). Back into the queue; a

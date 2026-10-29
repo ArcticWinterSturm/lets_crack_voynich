@@ -101,6 +101,7 @@ python scripts/lamac_api.py add --file jobs.txt
 python scripts/lamac_api.py list-inflight
 python scripts/lamac_api.py in-flight [--put-back]   (the queue's messages in flight; --put-back returns those no record names)
 python scripts/lamac_api.py peek [--topic hruba]     (the waiting messages by family, without taking them)
+python scripts/lamac_api.py where <job>              (every trace of one job by its whole name, one line each; reads only)
 python scripts/lamac_api.py dlq            (what died on a traceback)
 python scripts/lamac_api.py dlq-retry <receipt>
 python scripts/lamac_api.py dlq-drop <receipt>
@@ -189,6 +190,7 @@ PURGE_BATCH = 1000  # messages taken per batch: a purge of 35 000 taken at once 
 PURGE_PAUSE = 0.2  # seconds between batches
 PURGE_EXAMPLES = 5
 ORPHAN_GRACE = 300
+WHERE_PAUSE = 0.34  # seconds before each request of `where`: the API takes at most 3 a second
 TRACE = bool(os.environ.get("VOYNICH_API_TRACE"))
 METRIC_EVERY = 600
 METRIC_CORES = "voynich_core_10min"
@@ -229,6 +231,9 @@ def main() -> None:
         show_inflight_messages(api, args.put_back)
     elif args.command == "peek":
         show_waiting(api, args.topic, args.lines)
+    elif args.command == "where":
+        for line in where(api, args.job) or [f"{args.job}: found nowhere (not waiting, not in flight, no record, flag, checkpoint, result or DLQ message)"]:
+            print(line)
     elif args.command == "create-queue":
         print(api.create_queue())
     elif args.command == "dlq":
@@ -362,22 +367,111 @@ def show_inflight_messages(api: Api, put_back: bool) -> None:
 
 
 def show_waiting(api: Api, topic: str | None, lines: int) -> None:
-    """The waiting messages (not taken, so nothing changes), grouped by family (the job name up to its first `_`)
-    with their count and first lines."""
-    from lamac_queue import job_name
+    """
+    The waiting messages (not taken, so nothing changes), grouped by family as docs/rodiny/rodiny.toml says
+    (lamac_dashboard.family_of_name), with their count and first lines. Until 29 Oct 2026 the family was the name
+    up to its first `_`: geo_readback3d sat among the geo_readback2e lines of `geo`, its line was not among the
+    three shown and the controller added it a second time. One job by its whole name: `where`.
+    """
+    from lamac_dashboard import family_of_name
 
     by_family: dict[str, list[dict]] = {}
     messages = api.peek(PEEK_LIMIT, topic)
     for msg in messages:
         line = (msg["content_str"] or "").strip()
-        family = job_name(shlex.split(line)).split("_")[0] if line else "?"
+        family = family_of_name(name_of(line)) if line else "?"
         by_family.setdefault(family, []).append(msg)
-    print(f"{len(messages)} messages waiting" + (f" under the topic {topic}" if topic else ""))
+    print(f"{len(messages)} messages waiting" + (f" under the topic {topic}" if topic else "") + (f" (one peek reads at most {PEEK_LIMIT}, more may wait)" if len(messages) >= PEEK_LIMIT else ""))
     for family, msgs in sorted(by_family.items(), key=lambda item: (-len(item[1]), item[0])):
         topics = sorted({m["topic"] for m in msgs})
         print(f"\n{family}: {len(msgs)}  (topic {', '.join(topics)})")
         for m in msgs[:lines]:
             print(f"   {m['receipt']}  {(m['content_str'] or '<binary or oversized>').strip()}")
+
+
+def where(api: Api, job: str, pause: Callable[[], None] = lambda: time.sleep(WHERE_PAUSE)) -> list[str]:
+    """
+    Every trace of one job, matched by its whole name, one line each: its waiting messages in every topic (with
+    their place in the topic) and under `later`, the messages in flight that carry it (by the record that names
+    their receipt; a message no record names, `later` ones included, by its content), its in-flight record and
+    heartbeat, its status, the flags memneed / killed / deferred, the state of its checkpoint in the store (not
+    its content), its result and DLQ messages and a priority prefix that skips or slows it. Read only: nothing is
+    taken, every request waits `pause` (the API takes at most 3 a second), the store is read key by key and
+    the checkpoint of this job alone.
+    """
+    def ask(read: Callable[[], object]) -> object:
+        pause()
+        return read()
+
+    found = []
+    for topic in sorted(ask(api.stats).get("topics", {})):
+        messages = ask(lambda: api.peek(PURGE_PEEK_LIMIT, topic))
+        for place, msg in enumerate(messages, 1):
+            line, due = waiting_line(msg["topic"], msg["content_str"])
+            if line is not None and name_of(line) == job:
+                found.append(f"waiting    {msg['receipt']}  {msg['topic']} #{place} of {len(messages)}" + (f" (back into {due} at once)" if due else "") + f"  {line}")
+
+    records = ask(api.inflight)
+    owners = {info["receipt"]: name for name, info in records.items()}
+    flying = ask(api.inflight_messages)
+    for msg in flying:
+        head = f"in flight  {msg['receipt']}  {msg['topic']} {msg['age_s'] / 60:.0f} min"
+        holder = owners.get(msg["receipt"])
+        if holder is not None:
+            if holder == job:
+                found.append(f"{head}, its record: {records[job].get('host', '?')} PID {records[job].get('pid', '?')}")
+            continue
+        content = ask(lambda: api.message_content(msg["receipt"]))
+        line, due = waiting_line(msg["topic"], content.decode(errors="replace") if content is not None else None)
+        if line is None or name_of(line) != job:
+            continue
+        if msg["topic"] == LATER_TOPIC:
+            found.append(f"{head}, deferred: back into {due} in {max(0, msg['timeout_s'] - msg['age_s']) / 60:.0f} min  {line}")
+        else:
+            found.append(f"{head}, NO RECORD names it" + (" (just taken?)" if msg["age_s"] < ORPHAN_GRACE else " (orphan: `in-flight --put-back` returns it)") + f"  {line}")
+
+    if job in records:
+        info = records[job]
+        beat = ask(lambda: api.heartbeat(job))
+        held = any(msg["receipt"] == info["receipt"] for msg in flying)
+        found.append(f"record     {info['receipt']}  {info.get('host', '?')} PID {info.get('pid', '?')} since {info.get('started', '?')}, heartbeat " + (f"{(time.time() - beat) / 60:.0f} min ago" if beat else "none") + ("" if held else ", its receipt is NOT in flight"))
+    status = ask(lambda: api.kv_get(f"voynich/status/{job}"))
+    if isinstance(status, dict):
+        text = str(status.get("text", "")).strip().splitlines()
+        found.append(f"status     {status.get('host', '?')} {time.strftime('%Y-%m-%d %H:%M', time.localtime(status['time'])) if isinstance(status.get('time'), (int, float)) else '?'}  {text[0][:160] if text else ''}")
+    for kind in ("memneed", "killed", "deferred"):
+        flag = ask(lambda: api.kv_get(f"voynich/{kind}/{job}"))
+        if flag is not None:
+            found.append(f"flag       {kind} {json.dumps(flag, ensure_ascii=False)}")
+    state = ask(lambda: api.checkpoint_state(job))
+    if state is not None:
+        found.append("checkpoint finished" if state.get("finished") else f"checkpoint not finished, progress {checkpoint_progress(state)}")
+
+    for receipt, info in ask(api.results):
+        if info.get("name") == job:
+            found.append(f"result     {receipt}  {info.get('host', '?')} {info.get('time', '?')}")
+    for receipt, info in ask(api.dead_letters_waiting):
+        if info.get("name") == job:
+            found.append(f"dlq        {receipt}  {info.get('host', '?')} {info.get('time', '?')} code {info.get('code', '?')}")
+    priority = ask(api.priority)
+    for kind in ("skip", "pomalu"):
+        prefixes = [p for p in priority.get(kind, []) if job.startswith(p)]
+        if prefixes:
+            found.append(f"priority   {kind} {', '.join(prefixes)}")
+    return found
+
+
+def waiting_line(topic: str, content: str | None) -> tuple[str | None, str | None]:
+    """(job line, topic it goes back into) of a message's content: under LATER_TOPIC the deferred job's line and topic, else the line itself and None."""
+    if content is None or not content.strip():
+        return None, None
+    if topic != LATER_TOPIC:
+        return content.strip(), None
+    try:
+        body = json.loads(content)
+    except ValueError:
+        return None, None
+    return body.get("line"), body.get("topic")
 
 
 def show_core_time(api: Api) -> None:
@@ -636,9 +730,13 @@ def is_purgeable(topic: str, line: str, topics: list[str] | None) -> bool:
 
 
 def name_of(line: str) -> str:
+    """The job name of a queue line; "" for an empty line or one shlex cannot split."""
     from lamac_queue import job_name
 
-    return job_name(shlex.split(line)) if line else ""
+    try:
+        return job_name(shlex.split(line)) if line else ""
+    except ValueError:
+        return ""
 
 
 def job_family(name: str) -> str:
@@ -906,6 +1004,15 @@ class Api:
         "content_str"}], content_str None for a binary or oversized content."""
         return self.call("GET", f"/queue/sqs/{QUEUE}/peek" + query(amount=amount, topic=topic))
 
+    def message_content(self, receipt: str) -> bytes | None:
+        """The content of a job message in flight (the server gives it for no other state), None when the queue no longer holds it in flight."""
+        try:
+            return self.request("GET", f"/queue/sqs/{QUEUE}/message/{receipt}/content")
+        except urllib.error.HTTPError as error:
+            if error.code == 404:
+                return None
+            raise
+
     def inflight_messages(self, topic: str | None = None) -> list[dict]:
         """The job messages taken and not settled, oldest first, without their content: [{"receipt", "topic",
         "age_s", "timeout_s"}]; age_s counts from the take, timeout_s 0 never times out."""
@@ -1018,6 +1125,11 @@ class Api:
         for msg in taken:
             self.put_back_dlq(msg["receipt"])
         return [(m["receipt"], json.loads(m["content_str"])) for m in taken]
+
+    def dead_letters_waiting(self) -> list[tuple[str, dict]]:
+        """The visible messages of the DLQ (up to PEEK_LIMIT) in one read that takes none of them."""
+        msgs = self.call("GET", f"/queue/sqs/{DLQ}/peek" + query(amount=PEEK_LIMIT))
+        return [(m["receipt"], json.loads(m["content_str"])) for m in msgs if m["content_str"]]
 
     def put_back_dlq(self, receipt: str) -> None:
         self.call("POST", f"/queue/sqs/{DLQ}/message/{receipt}/put_back")
@@ -1438,6 +1550,8 @@ def parse_args() -> argparse.Namespace:
     pk = sub.add_parser("peek", help="the waiting messages by family, without taking them")
     pk.add_argument("--topic", default=None)
     pk.add_argument("--lines", type=int, default=3, help="first lines shown per family")
+    wh = sub.add_parser("where", help="every trace of one job by its whole name: waiting (every topic, `later`), in flight (orphans too), record, flags, checkpoint state, result, DLQ; reads only")
+    wh.add_argument("job", help="the whole job name, e.g. geo_readback3d_3aq_plantC1_real_00")
     sub.add_parser("dlq")
     pr = sub.add_parser("priority", help="show or set the order of topics every runner asks in, and the families that go slow")
     pr.add_argument("topics", nargs="*", help="e.g. sito cpu hruba_v2 hruba pomalu")

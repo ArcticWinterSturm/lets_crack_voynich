@@ -1756,6 +1756,68 @@ def test_reaper_leaves_a_record_another_host_took_since_the_sweep(data_dir):
     assert api.visible == [] and api.inflight()["teorie_o2_v13_page_ofr"]["host"] == "fresh"
 
 
+@pytest.mark.parametrize("finished", [True, False])
+def test_a_copy_whose_record_names_another_receipt_is_acked(data_dir, finished, capsys):
+    """Two messages of one job: the copy taken elsewhere wrote the record over ours. Ours is acked (finished or not), the other message and its record stay."""
+    api = FakeApi()
+    mine = api.add("jadro: --unit letter --lang ofr")
+    other = api.add("jadro: --unit letter --lang ofr")
+    r, procs = runner(api, slots=1)
+    r.round()
+    api.take_job("cpu")
+    api.kv["voynich/inflight/jadro_letter_ofr"] = {**api.kv["voynich/inflight/jadro_letter_ofr"], "receipt": other, "host": "elsewhere", "pid": 77}
+    if finished:
+        api.checkpoints["jadro_letter_ofr"] = {"finished": True}
+    procs[0][1].returncode = 0 if finished else queue.TAKEN_ELSEWHERE
+    r.round()
+    assert api.acked == [mine] and other in api.in_flight and api.visible == [] and api.results == []
+    assert api.inflight()["jadro_letter_ofr"]["receipt"] == other and r.running == {}
+    assert f"jadro_letter_ofr: a copy, elsewhere holds the job under another message ({other}); ours ({mine}) acked" in capsys.readouterr().out
+
+
+def test_a_lease_taken_over_under_the_same_receipt_is_left_alone(data_dir):
+    api = FakeApi()
+    receipt = api.add("jadro: --unit letter --lang ofr")
+    r, procs = runner(api, slots=1)
+    r.round()
+    take_over(api, "jadro_letter_ofr")
+    procs[0][1].returncode = queue.TAKEN_ELSEWHERE
+    r.round()
+    assert api.acked == [] and receipt in api.in_flight and api.visible == []
+
+
+def test_drain_acks_a_killed_copy_whose_record_names_another_receipt(data_dir, monkeypatch):
+    monkeypatch.setattr(queue, "DRAIN_SECONDS", 0)
+    api = FakeApi()
+    mine = api.add("jadro: --unit letter --lang ofr")
+    other = api.add("jadro: --unit letter --lang ofr")
+    r, _ = runner(api, slots=1)
+    r.kill, r.processes = (lambda pid, sig: None), (lambda: {})
+    r.round()
+    api.take_job("cpu")
+    api.kv["voynich/inflight/jadro_letter_ofr"] = {**api.kv["voynich/inflight/jadro_letter_ofr"], "receipt": other, "host": "elsewhere", "pid": 77}
+    r.drain()
+    assert api.acked == [mine] and other in api.in_flight and api.visible == []
+
+
+@pytest.mark.parametrize("how", ["order", "signal"])
+def test_a_drain_sends_the_log_tail_before_the_runner_ends(data_dir, monkeypatch, how):
+    """Without it `logs` showed the tail of the last minute's send, never the drain."""
+    api = FakeApi()
+    r, _ = runner(api)
+    r.kill, r.processes = (lambda pid, sig: None), (lambda: {})
+    monkeypatch.setattr(queue, "running_version", lambda scripts: ("v", None))
+    monkeypatch.setattr(queue.Api, "from_config", staticmethod(lambda: api))
+    monkeypatch.setattr(Runner, "start_heartbeats", lambda self, api: None)
+    monkeypatch.setattr(Runner, "start_pressure_watch", lambda self: None)
+    monkeypatch.setattr(queue.signal, "signal", lambda signum, handler: handler(signum, None) if how == "signal" and signum == queue.signal.SIGTERM else None)
+    if how == "order":
+        api.send_command("here", "drain")
+    queue.serve(r, type("Args", (), {"slots": 2, "mem_floor": 1200})())
+    sent = api.runner_log("here")
+    assert sent is not None and "leaving the pool" in sent and sent.endswith("left the pool")
+
+
 class Recorded(lamac_api.Api):
     """An Api whose requests are answered from `answers` by path and recorded."""
 
