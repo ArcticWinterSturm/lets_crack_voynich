@@ -2,13 +2,14 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-695 běhů, 46 obalů rodin; výsledek zapsaný u 385, „nezapsáno“ u 310.
+694 běhů, 45 obalů rodin; výsledek zapsaný u 386, „nezapsáno“ u 308.
 
 ## 2026-10-29
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [geo_readback2e_controls](2026-10-28_geo_readback2e/2026-10-29_geo_readback2e_controls/README.md) | geo_readback2e | slabé / s výhradou | I246 | nezapsáno |
+| [geo_readback2e](2026-10-29_geo_readback2e/README.md) | — | slabé / s výhradou | I246 | `scripts/geo_readback2_floor.py` |
+| [geo_readback2e_controls](2026-10-29_geo_readback2e_controls/README.md) | — | slabé / s výhradou | I246 | nezapsáno |
 
 ## 2026-10-28
 
@@ -18,13 +19,11 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [geo_readback2c_floor](2026-10-27_geo_readback2/2026-10-28_geo_readback2c_floor/README.md) | geo_readback2 | — | — | nezapsáno |
 | [geo_readback2d](2026-10-27_geo_readback2/2026-10-28_geo_readback2d/README.md) | geo_readback2 | ne / s výhradou | I238 | `scripts/geo_readback2_floor.py` |
 | [geo_readback2d_floor](2026-10-27_geo_readback2/2026-10-28_geo_readback2d_floor/README.md) | geo_readback2 | — | — | nezapsáno |
-| [geo_readback3_power_qonly](2026-10-27_geo_readback3/2026-10-28_geo_readback3_power_qonly/README.md) | geo_readback3 | — | — | `scripts/geo_readback3.py` |
 | [geo_readback3b](2026-10-27_geo_readback3/2026-10-28_geo_readback3b/README.md) | geo_readback3 | ne / s výhradou | I244 | `scripts/geo_readback3.py` |
 | [geo_readback3b_controls](2026-10-27_geo_readback3/2026-10-28_geo_readback3b_controls/README.md) | geo_readback3 | ne / s výhradou | I244 | nezapsáno |
 | [geo_readback3b_floor](2026-10-27_geo_readback3/2026-10-28_geo_readback3b_floor/README.md) | geo_readback3 | — | — | nezapsáno |
 | [geo_readback3c](2026-10-27_geo_readback3/2026-10-28_geo_readback3c/README.md) | geo_readback3 | ne / s výhradou | I244 | `scripts/geo_readback3_floor.py` |
 | [geo_readback3c_floor](2026-10-27_geo_readback3/2026-10-28_geo_readback3c_floor/README.md) | geo_readback3 | — | — | nezapsáno |
-| [geo_readback2e_power](2026-10-28_geo_readback2e/2026-10-28_geo_readback2e_power/README.md) | geo_readback2e | — | — | `scripts/geo_readback2.py` |
 | [geo_readback_qonly_probe](2026-10-28_geo_readback_qonly_probe/README.md) | — | — | — | `scripts/geo_readback_qonly_probe.py` |
 | [jump_map](2026-10-28_jump_map/README.md) | — | s výhradou | I243 | `scripts/jump_map.py` |
 | [line_sign_turn](2026-10-28_line_sign_turn/README.md) | — | slabé / s výhradou | I245 | `scripts/line_sign_turn.py` |

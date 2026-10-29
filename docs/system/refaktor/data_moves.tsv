@@ -189,12 +189,10 @@ data/geo_readback2c_controls_run.txt	data/results/2026-10-27_geo_readback2/2026-
 data/geo_readback2c_floor.err	data/results/2026-10-27_geo_readback2/2026-10-28_geo_readback2c_floor/geo_readback2c_floor.err
 data/geo_readback2d_floor.err	data/results/2026-10-27_geo_readback2/2026-10-28_geo_readback2d_floor/geo_readback2d_floor.err
 data/geo_readback2d_run.txt	data/results/2026-10-27_geo_readback2/2026-10-28_geo_readback2d/geo_readback2d_run.txt
-data/geo_readback2e_controls.err	data/results/2026-10-28_geo_readback2e/2026-10-29_geo_readback2e_controls/geo_readback2e_controls.err
-data/geo_readback2e_controls_run.txt	data/results/2026-10-28_geo_readback2e/2026-10-29_geo_readback2e_controls/geo_readback2e_controls_run.txt
-data/geo_readback2e_power_jobs.txt	data/results/2026-10-28_geo_readback2e/2026-10-28_geo_readback2e_power/geo_readback2e_power_jobs.txt
-data/geo_readback2e_run.err	data/results/2026-10-28_geo_readback2e/geo_readback2e_run.err
-data/geo_readback2e_run.txt	data/results/2026-10-28_geo_readback2e/geo_readback2e_run.txt
-data/geo_readback3_power_qonly_jobs.txt	data/results/2026-10-27_geo_readback3/2026-10-28_geo_readback3_power_qonly/geo_readback3_power_qonly_jobs.txt
+data/geo_readback2e_controls.err	data/results/2026-10-29_geo_readback2e_controls/geo_readback2e_controls.err
+data/geo_readback2e_controls_run.txt	data/results/2026-10-29_geo_readback2e_controls/geo_readback2e_controls_run.txt
+data/geo_readback2e_run.err	data/results/2026-10-29_geo_readback2e/geo_readback2e_run.err
+data/geo_readback2e_run.txt	data/results/2026-10-29_geo_readback2e/geo_readback2e_run.txt
 data/geo_readback3_show_run.txt	data/results/2026-10-27_geo_readback3/2026-10-27_geo_readback3_show/geo_readback3_show_run.txt
 data/geo_readback3b_controls.err	data/results/2026-10-27_geo_readback3/2026-10-28_geo_readback3b_controls/geo_readback3b_controls.err
 data/geo_readback3b_controls_run.txt	data/results/2026-10-27_geo_readback3/2026-10-28_geo_readback3b_controls/geo_readback3b_controls_run.txt

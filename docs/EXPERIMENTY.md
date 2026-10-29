@@ -888,7 +888,7 @@ RemoteFox 26. 10. k řadě prstence 2: „4× se opakuje a možná, jak přepisu
 
 **Meze:** 241 z 252 tříd pod rozlišením, vstup na prstenci 4 tím vyloučený není. „Ne“ jen pro skoro úplnou šifru (F 0,1, 4 % chyb). Platí meze I238: pravítko píše čáru niti (síla pravítka po / před / celé 0,00 / 0,00 / 0,14 = dolní mez), kus s `q` delší než `q` čtený s `q`, kotva `q` pracovní volba (T123). Nejlepší stroj na f66r (`letter ruler after step cipherclass T4 in 4 out alt31`) vysvětlí 0,95 slov, přeházená kola ale čtou stránku líp. Vlna 3 se vstupem na prstenci 4 (3aq4) ještě běží. Jedna stránka.
 
-**Soubory:** `scripts/geo_readback2.py` (`--space 2aq4`), `scripts/geo_readback2_floor.py`, `data/results/2026-10-28_geo_readback2e/2026-10-29_geo_readback2e_controls/geo_readback2e_controls_run.txt`, `data/results/2026-10-28_geo_readback2e/geo_readback2e_run.txt`.
+**Soubory:** `scripts/geo_readback2.py` (`--space 2aq4`), `scripts/geo_readback2_floor.py`, `data/results/2026-10-29_geo_readback2e_controls/geo_readback2e_controls_run.txt`, `data/results/2026-10-29_geo_readback2e/geo_readback2e_run.txt`.
 
 ### Které použití kola vyrobí stránkový počet `e` a `i` (I224)
 

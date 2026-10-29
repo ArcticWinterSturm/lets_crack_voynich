@@ -4,7 +4,7 @@
 jmeno = "geo_readback2e_controls"
 datum = 2026-10-29
 datum_zdroj = "mtime nejstaršího souboru (neverzovaný)"
-rodina = "geo_readback2e"
+rodina = ""
 co = "Geometrické hledání se čtením zpět, vlna 2 na f66r se vstupem na prstenci 4 (I246)"
 otazka = "nezapsáno"
 mira = "nezapsáno"
