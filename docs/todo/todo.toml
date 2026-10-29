@@ -1124,3 +1124,14 @@ co = "`body_of` staví tělo jen z prvního zápisu (v `--body rest` zahodí alt
 pohled = "29. 10."
 stav = "nikdo na tom nedělá"
 fakta = []
+
+[[ukol]]
+id = "T132"
+priorita = "P1"
+oddil = "Od RemoteFoxe"
+nazev = "Slova končící holým `i`: zkontrolovat na skenu a zanalyzovat"
+remotefox = true
+co = "(RemoteFox 29. 10.: „to ze to konci na samotny i imho znamena neco o tom jak kolo kraji pismena“.) V ZL končí běh čárek `i` slovo jen 10× ze 7 175 (0,14 %; 8× za `a`): f3v.3 `okai`, f8r.19 `dai`, f39v.3 `okaii`, f53r.6 `ocki`, f67v1.27 `saii`, f70r2.15 `otai`, f82v.17 `okai`, f100r.24 `sai`, f107v.40 `qokaiii`, f115r.35 `chsi`. Za 96,4 % běhů stojí `n`, `r`, `m`, `l`; zbylé ~3,5 % (`k` 53, `s` 42, `t` 28, `d` 25…) do téže kontroly. Napřed sken (chyba přepisu, zakrytý konec, mezera, nebo skutečné holé `i`), pak co z toho plyne pro řez slova na kole (kde kus z kola končí uvnitř rodiny `a`)."
+pohled = "29. 10."
+stav = "nikdo na tom nedělá"
+fakta = []
