@@ -1114,3 +1114,13 @@ nazev = "Otočení řádku podle značky f66r + krok"
 remotefox = true
 co = "(go RemoteFox 14. 10.): první jednotka řádku (indikátor) a poslední znak předchozího slova; dnes to nese vlna 2 geometrického hledání (klíč ze sloupce, nastavení na řádek)."
 fakta = []
+
+[[ukol]]
+id = "T131"
+priorita = "P1"
+oddil = "Od RemoteFoxe"
+nazev = "`label_readback`: dvě odchylky od kanonu"
+co = "`body_of` staví tělo jen z prvního zápisu (v `--body rest` zahodí alternativy: fRos.6 `darshedy|darchedy`, fRos.8, fRos.9, fRos.114) a `first_glyph` rozsekne rodinu `a` (`aiind` → `ind`, 6 ze 137 popisků fRos; lavici by rozsekl taky). Opravit před každým dalším během. Kontrola fRos pod dnešním kanonem 29. 10. neprošla (pravý stroj až 3., dvojčata o ~1 bit; 137 jednoslovných popisků stroj nerozliší) → do poolu jen s pravidlem „stroj ve třídě dvojčat na vrcholu + čtení zpět ≥ 0,15“ registrovaným předem a ověřeným na nových semínkách plantů (rozhodnutí RemoteFoxe)."
+pohled = "29. 10."
+stav = "nikdo na tom nedělá"
+fakta = []
