@@ -36,7 +36,7 @@ nazev = "Standardní toolkit víc jako library"
 remotefox = true
 co = "(RemoteFox 28. 10.: „standardní toolkit víc jako library“ — `scripts/box/` jako opravdová knihovna (balíček, API, dokumentace, verze), ne sada modulů vedle skriptů.)"
 pohled = "29. 10."
-stav = "nikdo na tom nedělá."
+stav = "pokrývá T125 (fáze 2 refactoringu: box jako knihovna s README, testy a API); RemoteFox 29. 10.: „tohle budeme moct vyhodit po refactoringu“ → smazat po fázi 2."
 fakta = []
 
 [[ukol]]
