@@ -482,16 +482,6 @@ co = "Dokončit architekturu po krabičkách: řetězení pater, checkpoint, úl
 fakta = []
 
 [[ukol]]
-id = "T045"
-priorita = "P2"
-oddil = "Z noci 25./26. 10."
-nazev = "Archiv starých skriptů a testů, struktura repa"
-stav = "návrh hotov, nikdo na tom nedělá"
-pohled = "29. 10."
-co = "Archivovat staré skripty a testy a uspořádat repo (vstupy / odvozené / výsledky po pokusech / archiv, README v každém adresáři)."
-fakta = []
-
-[[ukol]]
 id = "T046"
 priorita = "P2"
 oddil = "Z noci 25./26. 10."
@@ -1196,13 +1186,12 @@ fakta = []
 id = "T125"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
-nazev = "Uklidit skripty"
+nazev = "Uklidit skripty: struktura scripts/, knihovna box, archiv"
 remotefox = true
-stav = "nikdo na tom nedělá"
+stav = "běží fáze 0 (manifest); fáze 1 až po jeho pohledu na souhrn; sloučeno s T045"
 pohled = "29. 10."
-co = "Archivovat staré skripty a testy, uspořádat scripts/."
+co = "Plán docs/system/refaktor/: manifest, archive/ + archive/analysis/ (nespustitelný, README), box (language, plaintext, score, memory, job, native, profil abecedy) s README a testy po částech (agent pouští jen testy svého nového kódu, pod 5 min; odladěné komponenty se znova netestují; celá sada smí běžet déle), analysis/ bruteforcers/ pool/ figures/ tools/, šablona lamače; wheel_vm* beze změny (VM2)."
 fakta = []
-
 [[ukol]]
 id = "T126"
 priorita = "P1"
@@ -1231,11 +1220,22 @@ priorita = "P1"
 oddil = "Od RemoteFoxe"
 nazev = "Toggle na interpretaci znaku v lavici"
 remotefox = true
-stav = "nikdo na tom nedělá"
+stav = "v plánu fáze 2 refactoringu a VM2, nikdo na tom nedělá"
 pohled = "29. 10."
-co = "Přepínač čtení lavice v box.sources (e+X+e / jednotka / značka) a kanon jako osa."
+co = "Přepínač čtení lavice v box.sources (e+X+e / jednotka / značka) a kanon jako osa. 29. 10.: profil abecedy (jméno + sha v registraci) pro text i položky kola (ee/ch, c na kole = e nebo začátek lavice: otevřené), zástrčka pro hypotézy; VM dostane tabulky z profilu."
 fakta = []
 
+
+[[ukol]]
+id = "T130"
+priorita = "P1"
+oddil = "Od RemoteFoxe"
+nazev = "Review deployment systému s RemoteFoxem"
+remotefox = true
+stav = "čeká na termín (30. 10. nebo víkend)"
+pohled = "29. 10."
+co = "Projít s ním, jak funguje runner, API, kv, deploy, bootstrap, try, collect, paměť; controller připraví mapu s odkazy do kódu. Refactoring scripts/ s tím musí počítat."
+fakta = []
 [[ukol]]
 id = "T129"
 priorita = "P0"

@@ -58,3 +58,9 @@ Cíl je samostatná, malá a rychlá binárka, kterou si kdokoli pustí na vlast
 1. Přečíst `scripts/wheel_vm.c` a `scripts/wheel_vm.py` a sepsat, co přesně dnešní opcody dělají a jaké mají implicitní díry (`SRC_SEARCH`, `n_set`, nastavení po stránce/řádku).
 2. Navrhnout minimální obecnou instrukční sadu, ze které jdou dnešní opcody složit jako makra, a ověřit, že stará hypotéza přes ni dá stejné čtení.
 3. Až pak kompilátor do převodníku, rozpočet stavu a trace.
+
+## Doplněk 29. 10. (RemoteFox, po předávce)
+
+- „vm musi umet teda prepinat + vsechny sources podle toho jak interpretujeme abecedu, specificky ee / ch, a jestli je na kole ‚e‘ nebo je to ‚c‘ z ch co znaci ze znak jde do lavice“.
+- Co písař s lavicí na kole dělá, „je zatim otevrena otazka … jen tam ma byt option na to ze az to zjistime, neco tam zapadne. pripadne option na to testovat ruzny hypotezy“ (TODO T128).
+- Z toho pro VM (controller): abeceda je profil se jménem a sha (`box.sources.alphabet.Alphabet` dnes umí text i položky kola: `ee`/`ch`, pořadí lavice, `sh`, `r`/`s`, holé `c` před vysokým znakem jako `e` nebo načatá lavice). C písmena nevidí, tabulky staví kompilátor z profilu. Dnes do instrukcí prosakuje na třech místech (`MARK` a běh `e`, `markrun`, view `.bench`); ve VM2 brát z profilu. Trace nese jméno profilu.
