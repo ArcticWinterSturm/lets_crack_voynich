@@ -8,6 +8,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 os.environ["VOYNICH_OFFLINE"] = "1"
 INTEGRATION_TIMEOUT = 120
+# Tests of scripts/archive/: the archive is frozen and does not run, its tests stay only as a record.
+collect_ignore = ["archive"]
 
 
 def pytest_addoption(parser):

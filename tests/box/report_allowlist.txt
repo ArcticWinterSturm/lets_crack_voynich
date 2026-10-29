@@ -1,16 +1,11 @@
 # script<TAB>own progress<TAB>since<TAB>reason; may only shrink (tests/box/test_report_only_door.py)
 geo_readback.py	class Progress	2026-10-26	locked: wave 1 runs in the pool and its merge checks the script's sha (box.control registration); convert after wave 1 and the labels are merged (label_readback.py uses this Progress)
 geo_readback.py	put_status	2026-10-26	locked: wave 1 runs in the pool and its merge checks the script's sha (box.control registration); convert after wave 1 and the labels are merged (label_readback.py uses this Progress)
-kostra_fingerprints.py	put_status	2026-10-26	status() is the shared status of every kostra floor (kostra_unwind, kostra_alphabet, kostra_anneal, kostra_inscription*); families kostra_p2v2/p2v3/p3v2/p3v4/p4c are reads in rodiny.toml
-kostra_sieve.py	class Progress	2026-10-26	family kostra_p2v4_s8_g24 is reads in rodiny.toml
-kostra_sieve.py	put_status	2026-10-26	family kostra_p2v4_s8_g24 is reads in rodiny.toml
 lamac.py	put_status	2026-10-26	the transport box.report writes through (store, or data/lamac_status without one; STATUS_EVERY); Job.status of the annealing breakers (ramstav reads) stays until those families close
 lamac_hruba.py	put_status	2026-10-26	hruba s3b families (21) are reads in rodiny.toml
 lamac_verdict.py	class Progress	2026-10-26	families verdict and verdictg are reads in rodiny.toml
 lamac_verdict.py	put_status	2026-10-26	families verdict and verdictg are reads in rodiny.toml
 sieve_pool.py	class Progress	2026-10-26	family sieve_pool is reads and runs in the pool now (sieve_pool_l2u3merge_cut_*)
 sieve_pool.py	put_status	2026-10-26	family sieve_pool is reads and runs in the pool now (sieve_pool_l2u3merge_cut_*)
-sieve_survivor_read.py	class Progress	2026-10-26	families survread and survdl are reads in rodiny.toml
-sieve_survivor_read.py	put_status	2026-10-26	families survread and survdl are reads in rodiny.toml
 solver_kolo.py	class Progress	2026-10-26	family solverkolo is reads in rodiny.toml (solver_kolo_motion, solvermotion reads, uses this Progress)
 solver_kolo.py	put_status	2026-10-26	family solverkolo is reads in rodiny.toml (solver_kolo_motion, solvermotion reads, uses this Progress)
