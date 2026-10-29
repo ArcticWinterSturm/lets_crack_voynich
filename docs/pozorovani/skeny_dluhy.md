@@ -129,7 +129,7 @@ Tabulka je v `data/f66r_sloupce.tsv`: 15 slov, 34 znaků a 32 řádků, u každ�
 - **`raral`** stojí u dolního konce vysokého znaku `p` (33.) a u horního konce `d` (34.). Měřeno středy je blíž 34., měřeno účařím (dolní konec nohy `p` je na 2545, účaří slova 2573, účaří `d` 2620) je blíž 33. „Mezi 33. a 34.“ tedy platí.
 - Rozestupy slov ve znacích zůstávají 2, 2, 3, 2, 3, 2, 2, 2, 3, 2, 2, 3, 2, 2.
 
-**Konstanta `PLACE` v `scripts/glossary_f66r.py` se nemění.** Tři hraniční slova jsem zkusil posunout na sousední znak v pracovní kopii skriptu (projektový skript jsem nespouštěl znovu, protože se v něm nic nezměnilo):
+**Konstanta `PLACE` v `scripts/archive/analysis/glossary_f66r.py` se nemění.** Tři hraniční slova jsem zkusil posunout na sousední znak v pracovní kopii skriptu (projektový skript jsem nespouštěl znovu, protože se v něm nic nezměnilo):
 
 | přiřazení | slovo končí znakem u sebe | při novém rozdání | stejně nebo víc | končí tím znakem nebo znakem pod ním | při novém rozdání | stejně nebo víc |
 |---|---|---|---|---|---|---|
@@ -267,5 +267,5 @@ Popis v `okraje_skenu.md` byl nepřesný. Čárky nestojí v jednom prstenci st�
 - **Stáří číslic na f49v.** Tvar říká „jako foliace“, odstín je bledší než foliace a blíž sloupci. Foliaci jsem srovnával jen na pěti listech a ve skenech polovičního rozlišení. Datování tvarů číslic (kdy se která podoba čtyřky a pětky používala) uvádím z obecné znalosti, neověřoval jsem ho v literatuře.
 - **`e` v řádku 5 na f49v.** Je poloviční proti ostatním a tvar se nedá přečíst ani v plném rozlišení. Může to být nedopsaný nebo setřený znak.
 - **Kopie f49v v polovičním rozlišení.** Nevím, proč ji projekt měl malou. Jestli se ve stejném stavu nacházejí další listy herbáře (šířka 1500), tvrzení dřívějších dokumentů o tom, co „na skenu nejde poznat“, se u nich mohou změnit.
-- **Tabulka `LINE` ve `scripts/glossary_f66r.py`** se u znaků 26 a 32 liší od měření o jeden řádek. Na hlavní výsledek to vliv nemá, ale tabulka by se měla opravit podle `data/f66r_sloupce.tsv`.
+- **Tabulka `LINE` ve `scripts/archive/analysis/glossary_f66r.py`** se u znaků 26 a 32 liší od měření o jeden řádek. Na hlavní výsledek to vliv nemá, ale tabulka by se měla opravit podle `data/f66r_sloupce.tsv`.
 - **Pruh na f69r.** Počty čárek ve skupinách jsou s nejistotou o jednu, vnitřní konec pruhu u středu je slitý.

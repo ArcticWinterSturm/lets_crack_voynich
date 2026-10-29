@@ -122,7 +122,7 @@ Horní mez: každé slovo mimo vzorec se rozdělí na slova vzorce, na nejméně
 
 - **Kolik:** 10 668 slov; v textu odstavců všech 8 700 slov mimo vzorec.
 - **Kontrola řezu:** slepená sousední slova vzorce vrátí po dvou správně v 93,7 %, po třech v 88,4 %.
-- **Proč není korpusem měření:** po tomhle řezu vyjdou míry slovníku stejně pro rukopis a pro text, který má znaky uvnitř každého slova zamíchané, i pro slova losovaná znak po znaku. Podíl slov psaných jednou je 44,8 % u rukopisu a 42,5 až 45,5 % u čtyř textů bez slov. Řez drtí cokoli na týchž tisíc kusů. Našla to [recenze z 6. 10.](../pozorovani/recenze_2026-10-06_b.md) a kontrola `scripts/extreme_corpora.py earn` to potvrdila všemi 36 měrami ([krajní korpusy](../pozorovani/krajni_korpusy.md)).
+- **Proč není korpusem měření:** po tomhle řezu vyjdou míry slovníku stejně pro rukopis a pro text, který má znaky uvnitř každého slova zamíchané, i pro slova losovaná znak po znaku. Podíl slov psaných jednou je 44,8 % u rukopisu a 42,5 až 45,5 % u čtyř textů bez slov. Řez drtí cokoli na týchž tisíc kusů. Našla to [recenze z 6. 10.](../pozorovani/recenze_2026-10-06_b.md) a kontrola `scripts/archive/analysis/extreme_corpora.py earn` to potvrdila všemi 36 měrami ([krajní korpusy](../pozorovani/krajni_korpusy.md)).
 - **K čemu je:** vrstva `pieces` v tabulce zůstává a má [tabulku měr](tabulky.md); slouží jako mez pro míry, které nejsou o slovníku.
 
 ## Řádky přerušené kresbou
@@ -138,7 +138,7 @@ Každý řádek tabulky `data/corpus/tokens.tsv` má od 5. 10. čtyři další s
 
 ## Co se korpusem nestalo
 
-**Mezery nalezené znovu.** Námět: mezery z řádku vyhodit a hranice slov najít ze samotného textu, aby srovnání nezáviselo na písařových mezerách ani na vzorci slova. Zkoušel se jeden předem zvolený model (slova losovaná nezávisle, nové slovo hláskované znak po znaku; `scripts/found_spaces.py`). Podmínka pro korpus byla stanovená předem: na textech jazyků musí vrátit aspoň 85 % hranic a aspoň 85 % nalezených hranic musí být správně, jako opatrný řez. Na 76 textech (jeden z každé skupiny) vrátil 83 % hranic, ale správně bylo jen 48 % nalezených: řeže slova na kusy. Korpusem se proto nestal a zůstal jako studie ([krajní korpusy](../pozorovani/krajni_korpusy.md)).
+**Mezery nalezené znovu.** Námět: mezery z řádku vyhodit a hranice slov najít ze samotného textu, aby srovnání nezáviselo na písařových mezerách ani na vzorci slova. Zkoušel se jeden předem zvolený model (slova losovaná nezávisle, nové slovo hláskované znak po znaku; `scripts/archive/analysis/found_spaces.py`). Podmínka pro korpus byla stanovená předem: na textech jazyků musí vrátit aspoň 85 % hranic a aspoň 85 % nalezených hranic musí být správně, jako opatrný řez. Na 76 textech (jeden z každé skupiny) vrátil 83 % hranic, ale správně bylo jen 48 % nalezených: řeže slova na kusy. Korpusem se proto nestal a zůstal jako studie ([krajní korpusy](../pozorovani/krajni_korpusy.md)).
 
 **Řádek jako proud znaků bez mezer** nemůže nést míry slov; je jen vstupem té studie.
 

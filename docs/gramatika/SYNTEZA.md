@@ -295,7 +295,7 @@ Výsledek: víc takových slov než v zamíchaném textu by byla první stopa ob
 
 ## Dodatek: co vyšlo, když se testy spočítaly
 
-Tři z navržených testů jsou spočítané (`scripts/grammar_tests.py`; čísla ve `docs/FAKTA.md`, řádky P9–P11).
+Tři z navržených testů jsou spočítané (`scripts/archive/analysis/grammar_tests.py`; čísla ve `docs/FAKTA.md`, řádky P9–P11).
 
 - **T2, `chol daiin`.** Není to pořadí slov. Slovo na `-l` stojí před slovem na `d-` častěji než za ním (165 proti 91) a poloha v řádku to vysvětlí jen zčásti. Je to šev znaků `-l` → `d-`, který má i ruka 1; `chol` se od ostatních slov na `-l` průkazně neliší.
 - **T1, popisek a konec řádku.** Koncovka popisku je koncovka slova, za kterým nic není; začátek je začátek slova, před kterým nic není (jako první slovo řádku). Rozdíl v jádrech, který vyšel napoprvé, zmizí, když se srovnají slova stejné délky: popisky jsou prostě delší. Věta „popisky nedávají tvar jména“ ze shrnutí tedy platí celá.

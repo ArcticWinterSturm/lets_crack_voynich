@@ -7,7 +7,7 @@ Stav k 13. 10. 2026. Čísla jsou opsaná z disku a ze skriptů; konstanty jsou 
 | soubor nebo funkce | co to je | kdo to čte |
 |---|---|---|
 | `data/ZL3b-n.txt` | přepis ZL3b (23 753 slov podle `wc -w`, tj. i se značkami); nikdy se nepřepisuje | 77 skriptů (přímo), mj. `scripts/lines.py`, `scripts/corpus.py` |
-| `data/ZL3b-n_normalized.txt` | kopie přepisu se znaky přečtenými ze skenů jako jiné znaky (`g`→`m`, holé `h`/`c`→`e`, `I`→`e`, `b`→`in`, `u`→`an`, `j`→`d`, `z`→`?`); vzniká `scripts/normalized_transliteration.py` | `scripts/hidden_space.py`, `scripts/state_key_content.py` |
+| `data/ZL3b-n_normalized.txt` | kopie přepisu se znaky přečtenými ze skenů jako jiné znaky (`g`→`m`, holé `h`/`c`→`e`, `I`→`e`, `b`→`in`, `u`→`an`, `j`→`d`, `z`→`?`); vzniká `scripts/archive/normalized_transliteration.py` | `scripts/archive/analysis/hidden_space.py`, `scripts/archive/analysis/state_key_content.py` |
 | `data/corpus/tokens.tsv` | všech 39 026 slov s polohou a vrstvami úprav; staví `scripts/corpus.py` | 81 skriptů přes `corpus` / `metrics` |
 | `corpus.LAYERS` | `unreadable`, `noise`, `letters`, `careful`, `loose`, `pieces`, `standing`, `bucket`, `ends`, `merged` | `corpus.words_of(token, layers)` |
 | `corpus.STACKS` | 10 složenin vrstev: jak je psán, bez šumu, bez znaků navíc, opatrně rozdělený, volně rozdělený, na samostatná slova, bucket korpus, do konce, jen opatrný řez, jen volný řez | `scripts/metrics.py` |
@@ -17,9 +17,9 @@ Podoby, vrstvy a jejich kontroly: [korpusy](docs/system/korpusy.md), [normalizov
 ## Srovnávací texty
 
 - `data/period/`: 677 textů, 88 jazykových skupin, 40,4 milionu slov. Skupina = název souboru před prvním podtržítkem. Tabulka po skupinách: [JAZYKY](data/JAZYKY.md) (generuje `scripts/corpus_table.py`).
-- Do skenů po jednotlivých textech (`scripts/lm_scan.py`, `scripts/burst_scan.py`, `MINIMUM` = 12 000 slov) jde 509 textů, 168 je pod prahem.
+- Do skenů po jednotlivých textech (`scripts/archive/analysis/lm_scan.py`, `scripts/archive/analysis/burst_scan.py`, `MINIMUM` = 12 000 slov) jde 509 textů, 168 je pod prahem.
 - Vzorky po skupinách (`period_battery.load_period_samples`): `SAMPLE` = 30 000 slov na skupinu v kusech po `CHUNK` = 2 000; text kratší než `CHUNK` se vynechá (29 textů).
-- Mimo `data/period/` leží 13 starších textů: `data/italian_boccaccio.txt`, `latin_caesar.txt`, `spanish_lucanor.txt`, `czech_dalimil.txt`, `czech_babicka.txt`, `german_ackermann.html.txt`, `hungarian.txt`, `finnish.txt`, `basque_gero.txt`, `occitan.txt`, `catalan.txt`, `hebrew.txt`, `arabic.txt` (a `arabic.tar.gz`, `hebrew.tar.gz`). Čtou je mj. `scripts/lines.py` (Boccaccio), `scripts/core_cipher.py`, `scripts/forward.py`, `scripts/real_scripts.py`.
+- Mimo `data/period/` leží 13 starších textů: `data/italian_boccaccio.txt`, `latin_caesar.txt`, `spanish_lucanor.txt`, `czech_dalimil.txt`, `czech_babicka.txt`, `german_ackermann.html.txt`, `hungarian.txt`, `finnish.txt`, `basque_gero.txt`, `occitan.txt`, `catalan.txt`, `hebrew.txt`, `arabic.txt` (a `arabic.tar.gz`, `hebrew.tar.gz`). Čtou je mj. `scripts/lines.py` (Boccaccio), `scripts/archive/core_cipher.py`, `scripts/forward.py`, `scripts/real_scripts.py`.
 
 | manifest | skupin | pozn. |
 |---|---|---|
@@ -37,7 +37,7 @@ Počet skupin vychází ze sloupce „manifest“ v `data/JAZYKY.md`; `italian`,
 
 Omezení: stará čeština (`oldczech`, 90 textů, 1 070 061 slov) je z Vokabuláře webového ÚJČ, jen osobní užití, nešířit.
 
-Doplňková data jazyků: `data/seam_languages/sources.jsonl` (zdroje pro `scripts/seam_languages.py`: `SIX` = `amharic`, `geez`, `maltese`, `sardinian`, `tagalog`, `welsh`).
+Doplňková data jazyků: `data/seam_languages/sources.jsonl` (zdroje pro `scripts/archive/analysis/seam_languages.py`: `SIX` = `amharic`, `geez`, `maltese`, `sardinian`, `tagalog`, `welsh`).
 
 ## Co berou dnešní pokusy
 
@@ -45,29 +45,29 @@ Texty skupiny čte `language_model.Language(group, "medieval")` a `f66r_column_l
 
 | skript | jazyky / soubory | vzorek (konstanta) |
 |---|---|---|
-| `scripts/state_sudoku.py` | `LANGS`: `latin,ofr,frm,oldczech,mhg,italianmed` | `SAMPLE` = 400 řádků, ruka `HAND` = 2 a 3, `MOVES` = 20 000, `RESTARTS` = 2, `DRAWS` = 2 |
-| `scripts/state_sudoku_fast.py` | tytéž `LANGS` (importuje `state_sudoku`); v `data/` běhy pro `latin`, `ofr`, `frm`, `oldczech`, `mhg`, `position_latin`, `position_ofr`, `position_oldczech` | `MOVES` = 2 000 000, `RESTARTS` = 1, `DRAWS` = 2 |
-| `scripts/f66r_wheel_languages.py` | skupiny z příkazové řádky (běhy: `oldczech mhg italianmed latin`, zvlášť `ofr`) | 5 množin slov kola po 14 až 17 slovech, nula 10 množin, tolerance pětiny slov mimo lexikon, lexikon délky 2 až 8 |
-| `scripts/f66r_column_languages.py` | skupiny z příkazové řádky | sloupec 15 slov, nula 20 množin, kontrola 10 množin |
-| `scripts/f66r_column_latin.py` | `latin_*` (25 textů) | `NODE_LIMIT` = 40 000, sloupec 15 slov |
-| `scripts/f57v_centre_languages.py` | skupiny z příkazové řádky | střed 8 slov, `ALLOWED` = 2, `NULL_SETS` = 100, `CONTROL_SETS` = 10 |
-| `scripts/content_stream_climb.py` | `LANGUAGES`: `latin ofr frm oldczech mhg enhg italianmed castilian` | `WINDOW` = 3 000, `MIN_WORD` = 4, `NULL_DRAWS` = 2 (z prostředí), `MIN_GROUP` = 150 řádků |
-| `scripts/substitution_climb.py` | `LANGUAGES`: 21 skupin (`latin ofr frm oldczech mhg enhg italianmed italian occitan castilian aragonese portuguese catalan venetian northitalian francoitalian me mdu hungarian croatian`) | `MIN_GLYPHS` = 60, `ITERS` = 6 000, `RESTARTS` = 2, `NULL_DRAWS` = 3 |
-| `scripts/seam_languages.py` | `period/` + `SIX` (`amharic geez maltese sardinian tagalog welsh`) | `BLOCK` = 300, `ENOUGH` = 300, `SHUFFLES` = 5 |
+| `scripts/archive/state_sudoku.py` | `LANGS`: `latin,ofr,frm,oldczech,mhg,italianmed` | `SAMPLE` = 400 řádků, ruka `HAND` = 2 a 3, `MOVES` = 20 000, `RESTARTS` = 2, `DRAWS` = 2 |
+| `scripts/archive/state_sudoku_fast.py` | tytéž `LANGS` (importuje `state_sudoku`); v `data/` běhy pro `latin`, `ofr`, `frm`, `oldczech`, `mhg`, `position_latin`, `position_ofr`, `position_oldczech` | `MOVES` = 2 000 000, `RESTARTS` = 1, `DRAWS` = 2 |
+| `scripts/archive/f66r_wheel_languages.py` | skupiny z příkazové řádky (běhy: `oldczech mhg italianmed latin`, zvlášť `ofr`) | 5 množin slov kola po 14 až 17 slovech, nula 10 množin, tolerance pětiny slov mimo lexikon, lexikon délky 2 až 8 |
+| `scripts/archive/f66r_column_languages.py` | skupiny z příkazové řádky | sloupec 15 slov, nula 20 množin, kontrola 10 množin |
+| `scripts/archive/f66r_column_latin.py` | `latin_*` (25 textů) | `NODE_LIMIT` = 40 000, sloupec 15 slov |
+| `scripts/archive/analysis/f57v_centre_languages.py` | skupiny z příkazové řádky | střed 8 slov, `ALLOWED` = 2, `NULL_SETS` = 100, `CONTROL_SETS` = 10 |
+| `scripts/archive/content_stream_climb.py` | `LANGUAGES`: `latin ofr frm oldczech mhg enhg italianmed castilian` | `WINDOW` = 3 000, `MIN_WORD` = 4, `NULL_DRAWS` = 2 (z prostředí), `MIN_GROUP` = 150 řádků |
+| `scripts/archive/substitution_climb.py` | `LANGUAGES`: 21 skupin (`latin ofr frm oldczech mhg enhg italianmed italian occitan castilian aragonese portuguese catalan venetian northitalian francoitalian me mdu hungarian croatian`) | `MIN_GLYPHS` = 60, `ITERS` = 6 000, `RESTARTS` = 2, `NULL_DRAWS` = 3 |
+| `scripts/archive/analysis/seam_languages.py` | `period/` + `SIX` (`amharic geez maltese sardinian tagalog welsh`) | `BLOCK` = 300, `ENOUGH` = 300, `SHUFFLES` = 5 |
 | `scripts/period_battery.py` → `ending_typology.py`, `parts_hmm.py`, `bruteforce.py` | všech 88 skupin | `SAMPLE` = 30 000, `CHUNK` = 2 000 |
-| `scripts/lm_scan.py`, `scripts/burst_scan.py` | každý text z `period/` | `MINIMUM` = 12 000; `CAP` = 24 000 (`lm_scan`), `WORDS` = 8 000 (`burst_scan`) |
-| `scripts/extreme_corpora.py` (`languages`) | největší text každé skupiny | `SIZE` = 20 000 slov |
+| `scripts/archive/analysis/lm_scan.py`, `scripts/archive/analysis/burst_scan.py` | každý text z `period/` | `MINIMUM` = 12 000; `CAP` = 24 000 (`lm_scan`), `WORDS` = 8 000 (`burst_scan`) |
+| `scripts/archive/analysis/extreme_corpora.py` (`languages`) | největší text každé skupiny | `SIZE` = 20 000 slov |
 | `scripts/machine_prism.py` | `SOURCE` = `latin_herbarium_egerton747` | |
-| `scripts/hidden_wheel.py` | `letters_of(name)`: jednotlivé soubory `period/<name>.txt` | |
+| `scripts/archive/analysis/hidden_wheel.py` | `letters_of(name)`: jednotlivé soubory `period/<name>.txt` | |
 
 ## Kontroly
 
 - `data/controls/esperanto_fundamenta_krestomatio.txt`, `esperanto_sorcxisto_de_oz.txt`: 2 soubory (120 120 a 34 721 slov); žádný skript v `scripts/` je dnes nečte, zmiňuje je jen `docs/EXPERIMENTY.md`.
-- `data/controls/magic/`: 12 textů (`arsnotoria_*`, `enochian_*`, `magicnames_*`, `starnames_*`, `voces_*`), manifest [MANIFEST_magic](data/controls/magic/MANIFEST_magic.md); čte je `scripts/small_texts.py` (`WORDS` = 2 000, text kratší se vynechá).
-- `data/gibberish/`: 38 textů `Gibberish - D*_NN.txt` (lidský gibberish, Gaskell a Bowern 2022) + `gib.zip`; čte je `scripts/human_randomness.py`.
+- `data/controls/magic/`: 12 textů (`arsnotoria_*`, `enochian_*`, `magicnames_*`, `starnames_*`, `voces_*`), manifest [MANIFEST_magic](data/controls/magic/MANIFEST_magic.md); čte je `scripts/archive/analysis/small_texts.py` (`WORDS` = 2 000, text kratší se vynechá).
+- `data/gibberish/`: 38 textů `Gibberish - D*_NN.txt` (lidský gibberish, Gaskell a Bowern 2022) + `gib.zip`; čte je `scripts/archive/analysis/human_randomness.py`.
 - `data/naibbe/`: 15 souborů z repozitáře šifry Naibbe (kód, šifrované a otevřené příklady, tabulky `references/naibbe_tables.csv`), původ v [ZDROJ](data/naibbe/ZDROJ.md); čte je `scripts/naibbe_tests.py` (`SOURCE` = `naibbe`).
-- `data/extreme/`: výstupy `scripts/extreme_corpora.py` a `scripts/machines_rerank.py` (`earn.jsonl`, `glued.jsonl`, `selfsync.jsonl`, 3 výpisy), ne vstupní texty; čtyři kontrolní texty z B vznikají v běhu: znaky zamíchané uvnitř slov, znaky rozdané přes text, řetěz řádu 1, řetěz řádu 2.
-- Zamíchané nuly: `language_model.shuffled` a `language_model.threshold`, `Language.control(n, rng)` (výřez z posledního desetiny textu jazyka); vlastní `shuffled` mají mj. `scripts/endings.py`, `scripts/grille_test.py`, `scripts/fixed_offset.py`, `scripts/f57v_wheel.py`.
+- `data/extreme/`: výstupy `scripts/archive/analysis/extreme_corpora.py` a `scripts/archive/analysis/machines_rerank.py` (`earn.jsonl`, `glued.jsonl`, `selfsync.jsonl`, 3 výpisy), ne vstupní texty; čtyři kontrolní texty z B vznikají v běhu: znaky zamíchané uvnitř slov, znaky rozdané přes text, řetěz řádu 1, řetěz řádu 2.
+- Zamíchané nuly: `language_model.shuffled` a `language_model.threshold`, `Language.control(n, rng)` (výřez z posledního desetiny textu jazyka); vlastní `shuffled` mají mj. `scripts/endings.py`, `scripts/grille_test.py`, `scripts/archive/analysis/fixed_offset.py`, `scripts/archive/f57v_wheel.py`.
 
 ## Co v datech chybí nebo je slabé
 

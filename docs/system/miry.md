@@ -69,7 +69,7 @@ Konec slova a začátek dalšího na sobě v rukopisu závisí silněji než v j
 
 ## Které míry platí ve které podobě
 
-Od 5. 10. 2026 musí každá míra v každé podobě textu projít kontrolou: pozná rukopis od vlastních znaků, ze kterých někdo odstranil slova? Čtyři takové texty z jazyka B (řádky a počty slov zůstávají): znaky zamíchané uvnitř každého slova; znaky rozdané přes celý text; slova losovaná znak po znaku podle jednoho a podle dvou předchozích znaků. Každý prošel vrstvami podoby jako stroj. Míra v podobě **platí**, když žádný z těch čtyř textů neleží v rozsahu B (`scripts/extreme_corpora.py earn`, výpis `data/extreme/corpora_run.txt`).
+Od 5. 10. 2026 musí každá míra v každé podobě textu projít kontrolou: pozná rukopis od vlastních znaků, ze kterých někdo odstranil slova? Čtyři takové texty z jazyka B (řádky a počty slov zůstávají): znaky zamíchané uvnitř každého slova; znaky rozdané přes celý text; slova losovaná znak po znaku podle jednoho a podle dvou předchozích znaků. Každý prošel vrstvami podoby jako stroj. Míra v podobě **platí**, když žádný z těch čtyř textů neleží v rozsahu B (`scripts/archive/analysis/extreme_corpora.py earn`, výpis `data/extreme/corpora_run.txt`).
 
 | podoba | měr z 36, které poznají rukopis od všech čtyř kontrol | jen od znaků zamíchaných ve slovech | jen od slov losovaných podle dvou znaků |
 |---|---|---|---|

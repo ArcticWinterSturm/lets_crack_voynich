@@ -41,8 +41,8 @@ Kolo se stavem v téhle rodině (jedna cesta po kole do 5 tahů, jeden výpis, k
 
 ## Soubory a kódy
 
-- Scripty: `scripts/f66r_stateful_wheel.py`, `scripts/lamac_f66r.py` (plný běh po kusech).
-- Výpisy: `data/f66r_stateful_wheel_run.txt` (kontroly a vzorek), `data/f66r_rosetta_summary_run.txt` (součet plného běhu, `scripts/f66r_rosetta_summary.py`), `data/pool/lamac_f66r_k*_c23_*_run.txt` (kusy plného běhu, řádek `SUMMARY`).
+- Scripty: `scripts/f66r_stateful_wheel.py`, `scripts/archive/lamac_f66r.py` (plný běh po kusech).
+- Výpisy: `data/f66r_stateful_wheel_run.txt` (kontroly a vzorek), `data/f66r_rosetta_summary_run.txt` (součet plného běhu, `scripts/archive/f66r_rosetta_summary.py`), `data/pool/lamac_f66r_k*_c23_*_run.txt` (kusy plného běhu, řádek `SUMMARY`).
 - FAKTA: I129 v [tabulkách měření](../FAKTA.md).
 - Zápis: [Stateful Wheel na f66r](../EXPERIMENTY.md#stateful-wheel-na-f66r-i129); studie [a nápis](../studie/f66r_a_latinsky_napis.md), [b stejný text dvakrát](../studie/f66r_b_stejny_text_dvakrat.md), [c otočení per řádek](../studie/f66r_c_rotace_per_radek.md).
 

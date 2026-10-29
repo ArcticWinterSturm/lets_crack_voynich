@@ -1,8 +1,8 @@
 # Značky nastavení v přepisu: kde ještě může být řada, klíč nebo počítadlo
 
-*Pozorování, 2. 10. 2026. Zadání RemoteFox: najít v přepisu další místa, kde si písař mohl zapsat nastavení pomůcky (řada značek s pevným pořadím, klíč, počítadlo, značka u řádku), nebo ukázat, že nejsou. Přepis `data/ZL3b-n.txt`. Skript `scripts/setting_marks.py`, jeho výstup `data/setting_marks_run.txt`. Co o řadách víme odjinud: `docs/pozorovani/cisla.md`, `docs/pozorovani/rada_znacek.md`, a prohlídka skenů `docs/pozorovani/okraje_skenu.md`.*
+*Pozorování, 2. 10. 2026. Zadání RemoteFox: najít v přepisu další místa, kde si písař mohl zapsat nastavení pomůcky (řada značek s pevným pořadím, klíč, počítadlo, značka u řádku), nebo ukázat, že nejsou. Přepis `data/ZL3b-n.txt`. Skript `scripts/archive/analysis/setting_marks.py`, jeho výstup `data/setting_marks_run.txt`. Co o řadách víme odjinud: `docs/pozorovani/cisla.md`, `docs/pozorovani/rada_znacek.md`, a prohlídka skenů `docs/pozorovani/okraje_skenu.md`.*
 
-Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/setting_marks.py` (celé necelé 3 minuty; jednotlivé části: přidat `loci`, `vertical`, `ring`, `notes`, `rare`, `lone` nebo `heads`).
+Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/setting_marks.py` (celé necelé 3 minuty; jednotlivé části: přidat `loci`, `vertical`, `ring`, `notes`, `rare`, `lone` nebo `heads`).
 
 > !! **Kandidát.** Nové místo s řadou značek v pevném pořadí přepis neobsahuje. Stejné hledání, které samo najde sloupec na f49v a prstenec na f57v (oba 0 z 1000 zamíchání), nenajde nic dalšího, co by zamíchaný text nenašel taky. Jediná věc, která zamíchání přežije a je nová, není místo, ale vlastnost celého textu: první znak řádku se pod sebou střídá s převažujícím směrem (po `q` přijde o řádek níž `ch` 37krát, obráceně 12krát; nesouměrnost 130 proti 77 ± 10 při náhodném otočení, 0 z 1000). Chová se tedy trochu jako značka, která krokuje, ale pevný cyklus netvoří.
 

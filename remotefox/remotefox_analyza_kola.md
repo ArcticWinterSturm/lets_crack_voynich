@@ -159,7 +159,7 @@ Druhý a čtvrtý prstenec (počítáno zvenku) jsou z jednotlivých znaků, ne 
 > | od `o` | 0 | 1 | 3 | 6 | 10 |
 > | rozestup | | 1 | 2 | 3 | 4 |
 >
-> Jsou to právě čtyři nejčastější znaky, které v textu stojí za `o` (`ol`, `or`, `ok`, `ot`). Všimli jsme si toho zpětně: solver pohybu kola mezi znaky se na rukopisu naučil posuny 1, 3, 6, 10 a ukázalo se, že je nese jen poloha těchto čtyř znaků od `o`. Rostoucí krok v rámci slova (poloha znaku od začátku slova 1, 3, 6, 10) text nemá, ačkoli stejný test zasazený rostoucí krok najde; dvojice znaků na pravé řadě nevyčnívají nad zamíchanými řadami. Je to tedy vlastnost kola, ne textu, a pravděpodobnost takové náhody se zpětně spočítat nedá. → `scripts/row_shift_geometry.py`, `data/row_shift_geometry_run.txt`
+> Jsou to právě čtyři nejčastější znaky, které v textu stojí za `o` (`ol`, `or`, `ok`, `ot`). Všimli jsme si toho zpětně: solver pohybu kola mezi znaky se na rukopisu naučil posuny 1, 3, 6, 10 a ukázalo se, že je nese jen poloha těchto čtyř znaků od `o`. Rostoucí krok v rámci slova (poloha znaku od začátku slova 1, 3, 6, 10) text nemá, ačkoli stejný test zasazený rostoucí krok najde; dvojice znaků na pravé řadě nevyčnívají nad zamíchanými řadami. Je to tedy vlastnost kola, ne textu, a pravděpodobnost takové náhody se zpětně spočítat nedá. → `scripts/archive/analysis/row_shift_geometry.py`, `data/row_shift_geometry_run.txt`
 
 **Čtyři opakování se liší na jediném místě:** na devátém je v první a druhé čtvrtině `f`, ve třetí a čtvrté `p`.
 
@@ -512,7 +512,7 @@ Starší pohled na totéž (8. 10. 2026), bez skupin značek: každá položka k
 
 > !! **RemoteFox, 8. 10. večer**, poté co jsem mu šev ukázala na třech slovech za sebou: „Dobře, a teď se podívej na ten kruh a viď tam ty pravidla. To, co popisuješ, je, že někde je nějaká ne úplně deterministická tabulka, a já říkám, že to kolo je ta tabulka.“
 
-Šev je jediná vazba mezi sousedními slovy na řádku: poslední znak slova ovlivňuje, kterým znakem začne další. Tady beru kolo jako tabulku, která to říká: položka kola a položka vedle ní jsou „konec“ a „začátek dalšího“. Výpis je `data/f57v_seam_on_wheel_run.txt`, dělá ho `scripts/f57v_seam_on_wheel.py`.
+Šev je jediná vazba mezi sousedními slovy na řádku: poslední znak slova ovlivňuje, kterým znakem začne další. Tady beru kolo jako tabulku, která to říká: položka kola a položka vedle ní jsou „konec“ a „začátek dalšího“. Výpis je `data/f57v_seam_on_wheel_run.txt`, dělá ho `scripts/archive/analysis/f57v_seam_on_wheel.py`.
 
 **Tři ze čtyř nejsilnějších švů textu stojí na kole jako sousedé.** V textu podoby B (20 606 dvojic slov vedle sebe) jsou nejsilnější `s` → `a` (6,1krát častěji než náhodou), `o` → `l` (5,0krát), `r` → `a` (3,4krát) a `l` → `k` (3,0krát). Na kole po směru hodin stojí `vs` `ar`, `o` `l` (šestkrát, i jako `o` `lkeeol`), `l` `k` a `dal` `karody`. `r` → `a` na kole nestojí: dvojice, kterou přepis čte ve čtvrtém prstenci `r` `a`, je znak s otazníkem a `y` ([Geometrie kola](remotefox_analyza_spojeni_dokumentu.md#geometrie-kola)). Do opravy čtení večer 8. 10. jsem ji počítala a psala tu „čtyři“.
 
@@ -547,7 +547,7 @@ Podklad je sken kola s naším čtením u každé položky. Barevný pás jsou d
 
 **Po dešifrování.** Když se poslední znak předchozího slova vezme jako klíč a každé slovo se označí stavem, ve kterém bylo napsáno, slova na sobě nezávisejí o nic víc než předtím: [pokus 23](remotefox_analyza_spojeni_dokumentu.md#pokus-23-desifrovani-poslednim-znakem-predchoziho-slova-bez-znalosti-kola).
 
-**Soubory:** `scripts/f57v_seam_on_wheel.py`, `data/f57v_seam_on_wheel_run.txt`, obrázek `scripts/f57v_seam_figure.py`, `data/f57v_seam_figure_run.txt`
+**Soubory:** `scripts/archive/analysis/f57v_seam_on_wheel.py`, `data/f57v_seam_on_wheel_run.txt`, obrázek `scripts/archive/f57v_seam_figure.py`, `data/f57v_seam_figure_run.txt`
 
 ### Směr čtení
 
@@ -1227,7 +1227,7 @@ První prstenec má nad značkami 170 a 171 ve všech čtyřech kopiích řady t
 - **Proti náhodě:** položky prvního prstence rozdané znovu mezi jeho místa dají `o` s vysokým znakem na tom místě ve všech čtyřech kopiích ve 45 rozdáních z 5000, a hned za položkou na `s` nebo `r` v žádném.
 - **Co nesedí:** ve třetí kopii stojí `okeey` o místo dál, protože `v` `r` zabírá místo pod 170 i pod 171. A u `vs` to stejně nevyjde: na jeho místě (nad `x` a `k`) mají další kopie `sar` a `a` `r`, ne slovo končící na `s`. `vo` takové místo nemá.
 
-Skript `scripts/f57v_join_four_times_figure.py`, výpis `data/f57v_join_four_times_figure_run.txt`.
+Skript `scripts/archive/f57v_join_four_times_figure.py`, výpis `data/f57v_join_four_times_figure_run.txt`.
 
 **Co stojí za `v` a za ostatními znaky, kterými kniha nepíše** ([pokus 27](remotefox_analyza_spojeni_dokumentu.md#pokus-27-sedm-pravidelnosti-textu-hledanych-na-kole-a-ctyri-postupy-jak-pomucku-pouzit), hypotéza 1, 11. 10. 2026; obrázek je u [značek jako příkladu pravidla](#znacky-a-slovo-jako-priklad-pravidla)). Slovo hned za takovým znakem je pokaždé psané jako první slovo řádku: `v` `saly`, `x` `deeodal`, `vo` `tchor`, 172 `daiin`, a za čárou začátku `daiin` a `dairal`. Šest slov ze šesti začíná na `d`, `s` nebo `t`; ze slov hned za značkou, kterou kniha píše, tak začínají 4 z 18. Čtené stejně jako skupiny značek (značka říká, čím končí to, co už stojí) by takový znak říkal „před slovem nestojí nic“. S „cokoliv“ se to nevylučuje: obojí říká, že na tom místě není určitý konec. Proti: je to šest slov, a u `v` `r` a `vs` stojí za `v` ještě značka, takže tam platí čtení výš. Přepočet: stojí to na dvou volbách. `x` kniha píše (34 slov mimo list s kolem), a `ar` čtvrtého prstence, které stojí těsně za znakem 171, znakem řádku nezačíná; s ním jako slovem je to 6 ze 7.
 
@@ -1311,7 +1311,7 @@ Vedlejší nález o korpusu: opatrný řez se učí ze všech lokusů přepisu v
 
 Podrobně: [druh textu](remotefox_analyza_kola_pokusy.md#jsou-slova-kola-psana-jako-odstavce-jako-popisky-nebo-jako-texty-stranek-s-kruhy) (I88) a [stavba slov](remotefox_analyza_kola_pokusy.md#z-ceho-jsou-slova-ktera-stoji-jen-na-kole-a-kde-na-kole-stoji) (I89).
 
-**Soubory:** měření, poznámky a oponentury agentů `data/kolo_pomucka_2026-10-09/kolo-cim-je-psane/` (`vysledek.json`, `druh/`, `stavba/`, `historie/`, v každé složce `poznamky.txt` a `oponent/`); první pohled `scripts/f57v_words_among_kinds.py`, `data/f57v_words_among_kinds_run.txt`; první obrázek `scripts/f57v_words_elsewhere_figure.py`
+**Soubory:** měření, poznámky a oponentury agentů `data/kolo_pomucka_2026-10-09/kolo-cim-je-psane/` (`vysledek.json`, `druh/`, `stavba/`, `historie/`, v každé složce `poznamky.txt` a `oponent/`); první pohled `scripts/archive/analysis/f57v_words_among_kinds.py`, `data/f57v_words_among_kinds_run.txt`; první obrázek `scripts/archive/f57v_words_elsewhere_figure.py`
 
 ### Kolo jako dvě kola po dvou pásech
 
@@ -1378,7 +1378,7 @@ Co je zkoušené:
 
 Podrobně: pokusy 18 až 20 na [pracovní stránce](remotefox_analyza_spojeni_dokumentu.md#kolo-je-desifrovaci-pomucka-jak-ji-pouzit).
 
-**Soubory:** `scripts/f57v_two_wheels.py`, `data/f57v_two_wheels_run.txt`, `scripts/f66r_corner_drawing_figure.py`, `data/f66r_corner_drawing_figure_run.txt`, `scripts/f57v_empty_bands.py`, `data/f57v_empty_bands_run.txt`, `scripts/f57v_empty_bands_figure.py`
+**Soubory:** `scripts/archive/analysis/f57v_two_wheels.py`, `data/f57v_two_wheels_run.txt`, `scripts/f66r_corner_drawing_figure.py`, `data/f66r_corner_drawing_figure_run.txt`, `scripts/archive/analysis/f57v_empty_bands.py`, `data/f57v_empty_bands_run.txt`, `scripts/archive/f57v_empty_bands_figure.py`
 
 ### Substituční pravidla jako inverze: co bylo nahrazeno, v textu není
 

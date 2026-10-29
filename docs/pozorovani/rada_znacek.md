@@ -2,7 +2,7 @@
 
 > !! **Vysoká priorita.** Tři stránky mají vedle textu nebo v kresbě řadu jednotlivých značek a berou je ze společné zásoby tvarů, včetně vzácných. Kruh na f57v rozlišuje dva různé tvary, které přepis oba píše `r`, a sloupec na f49v dělá týž rozdíl. Na f66r stojí dva vzácné znaky kruhu hned za sebou ve stejném pořadí jako v kruhu. Je to společná abeceda značek, kandidát na stupnici pomůcky. Že by sloupec na f49v šel v pořadí kruhu, se [po kontrole tvarů na skenech](../../remotefox_analyza_kola_pokusy.md#je-sloupec-na-f49v-taz-rada-jako-kruh-na-f57v-a-sloupec-na-f66r) nepotvrdilo.
 
-Stav 3. 10. 2026. Skripty: `scripts/column_f66r.py` (pořadí proti kruhu, obě stránky), `scripts/column_f49v.py` a `scripts/margin_key.py` (co značka říká o svém řádku). Výpisy: `data/column_f66r_run.txt`, `data/column_f49v_run.txt`, `data/margin_key_run.txt`. Tvary znaků na skenech jsou srovnané v `docs/pozorovani/cisla.md`; otázky, které tam zůstaly otevřené (`e` proti 16. místu kruhu, oblouček, číslice 1 až 5, polohy slov na f66r, stupnice v kresbách), jsou rozhodnuté na skenu f49v ve dvojnásobném rozlišení v `docs/pozorovani/skeny_dluhy.md`.
+Stav 3. 10. 2026. Skripty: `scripts/archive/analysis/column_f66r.py` (pořadí proti kruhu, obě stránky), `scripts/column_f49v.py` a `scripts/archive/analysis/margin_key.py` (co značka říká o svém řádku). Výpisy: `data/column_f66r_run.txt`, `data/column_f49v_run.txt`, `data/margin_key_run.txt`. Tvary znaků na skenech jsou srovnané v `docs/pozorovani/cisla.md`; otázky, které tam zůstaly otevřené (`e` proti 16. místu kruhu, oblouček, číslice 1 až 5, polohy slov na f66r, stupnice v kresbách), jsou rozhodnuté na skenu f49v ve dvojnásobném rozlišení v `docs/pozorovani/skeny_dluhy.md`.
 
 ## Tři místa
 
@@ -39,7 +39,7 @@ slova: rary sals qor dary ykeol saly salf fary qotesy ykaly doly saiin qokal qol
 
 ## f49v proti kruhu: společné tvary ano, pořadí ne
 
-Nejdřív jsem z přepisu ztotožnila čtyři tvary sloupce s tvary kruhu (`f` = `p`; `2` = `r`; `e` = `c`; oblouček `ɔ` = poslední znak kruhu `@172`). Pak pět očíslovaných znaků `o r y e ɔ` vychází na místa 1, 4, 15, 16, 17 kruhu, přesně v jeho pořadí, a proti zamíchání je to 7 z 20 000 (`scripts/column_f66r.py`).
+Nejdřív jsem z přepisu ztotožnila čtyři tvary sloupce s tvary kruhu (`f` = `p`; `2` = `r`; `e` = `c`; oblouček `ɔ` = poslední znak kruhu `@172`). Pak pět očíslovaných znaků `o r y e ɔ` vychází na místa 1, 4, 15, 16, 17 kruhu, přesně v jeho pořadí, a proti zamíchání je to 7 z 20 000 (`scripts/archive/analysis/column_f66r.py`).
 
 **Kontrola tvarů na skenech to nepotvrdila** (`docs/pozorovani/cisla.md`, oddíl „Sloupec na f49v a kruh na f57v: je to táž řada?“, se srovnávacími výřezy):
 
@@ -51,7 +51,7 @@ Nejdřív jsem z přepisu ztotožnila čtyři tvary sloupce s tvary kruhu (`f` =
 ![f49v, e ze sloupce proti 16. místu řady na f57v](../../images/znacky/f49v_e_proti_f57v.jpg)
 - „Dvojka“ ze sloupce není týž tvar jako `r` ve třetím řádku. Je to druhý z obou tvarů, které přepis v kruhu píše `r` (12. místo), kdežto `r` z třetího řádku je první z nich (4. místo). Řada na f49v je tedy jednou `p o r y e ɔ` a dvakrát `p o 2 y e ɔ`.
 
-S tím, co je jisté, čte sloupec místa 9, 1, 4 nebo 12 a 15; `e` a oblouček v kruhu místo nemají. Tak dobrou shodu pořadí dá 46 % všech pořadí šestice (`scripts/column_ring_order.py`). Pořadí tedy nic nedokládá a společné znaky v kruhu ani nestojí vedle sebe. Moje číslo „7 z 20 000“ platilo jen pro ztotožnění, která neplatí.
+S tím, co je jisté, čte sloupec místa 9, 1, 4 nebo 12 a 15; `e` a oblouček v kruhu místo nemají. Tak dobrou shodu pořadí dá 46 % všech pořadí šestice (`scripts/archive/analysis/column_ring_order.py`). Pořadí tedy nic nedokládá a společné znaky v kruhu ani nestojí vedle sebe. Moje číslo „7 z 20 000“ platilo jen pro ztotožnění, která neplatí.
 
 Co obstálo:
 
@@ -123,7 +123,7 @@ Co z toho zbývá: stránka je výjimečná tím, **co** na ní stojí (řada zn
 
 ## Je f66r slovník? (znak ↔ slovo)
 
-Otázka RemoteFox: dva sloupce vedle sebe, slova a znaky, [vypadají jako slovník](../../remotefox_analyza_kola_pokusy.md#je-f66r-slovnik-znak-slovo). Test: `scripts/glossary_f66r.py`, výpis `data/glossary_f66r_run.txt`. Polohy slov vůči znakům jsou odečtené ze skenu (`docs/pozorovani/cisla.md`) a přeměřené (`docs/pozorovani/skeny_dluhy.md`, oddíl B3, tabulka `data/f66r_sloupce.tsv`): dvanáct slov z patnácti sedí jednoznačně, tři stojí na hraně mezi dvěma znaky (`saiin`, `qolsa`, `raral`). Kontrola: tatáž slova rozdaná znovu mezi svá místa.
+Otázka RemoteFox: dva sloupce vedle sebe, slova a znaky, [vypadají jako slovník](../../remotefox_analyza_kola_pokusy.md#je-f66r-slovnik-znak-slovo). Test: `scripts/archive/analysis/glossary_f66r.py`, výpis `data/glossary_f66r_run.txt`. Polohy slov vůči znakům jsou odečtené ze skenu (`docs/pozorovani/cisla.md`) a přeměřené (`docs/pozorovani/skeny_dluhy.md`, oddíl B3, tabulka `data/f66r_sloupce.tsv`): dvanáct slov z patnácti sedí jednoznačně, tři stojí na hraně mezi dvěma znaky (`saiin`, `qolsa`, `raral`). Kontrola: tatáž slova rozdaná znovu mezi svá místa.
 
 ![f66r, středy slov a znaků v levém okraji a účaří řádků textu](../../images/znacky/f66r_sloupce_polohy.jpg)
 
@@ -172,7 +172,7 @@ Nejbližší čtení, které tomu odpovídá: ne slovník významů, ale **tabul
 
 ## Hledání dalších míst
 
-Celý přepis (`docs/pozorovani/znacky_nastaveni.md`, `scripts/setting_marks.py`) a okraje 207 skenů (`docs/pozorovani/okraje_skenu.md`):
+Celý přepis (`docs/pozorovani/znacky_nastaveni.md`, `scripts/archive/analysis/setting_marks.py`) a okraje 207 skenů (`docs/pozorovani/okraje_skenu.md`):
 
 - **Další sloupec značek u řádků není.** Řada `o r y e` se svisle ani vodorovně nikde nevrací, kus sedmnáctky z f57v o čtyřech a více znacích taky ne.
 - **[Stupnice uvnitř kreseb](../../EXPERIMENTY.md#pocitaji-stupnice-uvnitr-kreseb):** vnější prstenec f67r2 (skupiny svislých čárek přeškrtnutých vodorovnou, mezi nimi tečky a kroužky), f67v (rámečky se třemi až pěti drobnými znaky), rozety (malý kruh se skupinami po třech čárkách), f70r1 (devět kroužků za sebou), f69r (šest jednotlivých znaků mezi cípy hvězdy). Počty jsou spočítané v `docs/pozorovani/skeny_dluhy.md`, oddíl C: f67r2 má 12 hřebenů po 4 až 8 zoubcích a nejméně 23 krátkých skupin po 2 až 4 čárkách; f67v má 24 viditelných rámečků, v každém čtyři značky do kříže, a nejsou to písmena; malý kruh na rozetách má 8 skupin po třech čárkách; řada kroužků na rozetách má 8 až 9 kroužků, na f70r1 jich je 9; na f69r je navíc pruh se šesti skupinami čárek. Žádná řada počtů neroste po jedné jako počítadlo a sedmnáctka se neobjevuje nikde.

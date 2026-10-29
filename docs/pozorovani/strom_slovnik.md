@@ -1,6 +1,6 @@
 # Slova jako indexy do stromového slovníku
 
-Hypotéza od kralyka (2. 10. 2026) a co na ni říkají měření. Skript: `scripts/tree_index.py`.
+Hypotéza od kralyka (2. 10. 2026) a co na ni říkají měření. Skript: `scripts/archive/analysis/tree_index.py`.
 
 ## Hypotéza
 

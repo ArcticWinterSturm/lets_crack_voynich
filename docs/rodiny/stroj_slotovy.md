@@ -6,7 +6,7 @@ Obrátit pořadí: místo luštit rukopis zařízením z kola napřed najít *ja
 
 ## Jak
 
-- **Stroj** (`scripts/wheel_assembly.py`): 16 parametrů, každý hypotéza čitelná slovy: písmen na slovo 1 až 3 nebo celé slovo jako jednotka; tabulka jader 10 / 25 / 50 / 100 nejčastějších jader tréninkové půlky; koncovka podle písmene, počítadla v řádku, švu nebo stránky; předpona podle švu z kola (prstence 1 a 3), švu naučeného z knihy, písmene, jen na začátku řádku, nebo žádná; pravděpodobnost švu 1,0 / 0,8 / 0,6; písmeno navíc na začátku řádku 0 / 25 / 50 %; otočení tabulky po slově o 0 až 3; nový start po řádku; nastavení po stránce; homofony; tiché písmeno 0 / 10 / 20 %; posun koncovky po čtvrtinách řádku; ozvěna slova; kolísání písaře (`e`, `i` ± 1); sdružená volba `qo`/`o` před `k`-jádrem po `-y`/`-n`.
+- **Stroj** (`scripts/archive/wheel_assembly.py`): 16 parametrů, každý hypotéza čitelná slovy: písmen na slovo 1 až 3 nebo celé slovo jako jednotka; tabulka jader 10 / 25 / 50 / 100 nejčastějších jader tréninkové půlky; koncovka podle písmene, počítadla v řádku, švu nebo stránky; předpona podle švu z kola (prstence 1 a 3), švu naučeného z knihy, písmene, jen na začátku řádku, nebo žádná; pravděpodobnost švu 1,0 / 0,8 / 0,6; písmeno navíc na začátku řádku 0 / 25 / 50 %; otočení tabulky po slově o 0 až 3; nový start po řádku; nastavení po stránce; homofony; tiché písmeno 0 / 10 / 20 %; posun koncovky po čtvrtinách řádku; ozvěna slova; kolísání písaře (`e`, `i` ± 1); sdružená volba `qo`/`o` před `k`-jádrem po `-y`/`-n`.
 - **Sady** z tréninkové půlky knihy (sudé stránky B, podoba `careful`, sloučené volné tvary); klíč podle četnosti (nejčastější písmeno → nejčastější jádro), nastavení otáčí index.
 - **Otevřený text** stará francouzština (odložená slova), 3 000 slov do řádků a odstavců knihy; odstavec = stránka.
 - **Míra** 36 měr `metrics.measured` proti rozsahům tréninkové půlky (`even`, `q0`, `q2`); 24 měr řídí hledání (OPT), 12 je odložených (VAL), aby bylo vidět, jestli se stroj naučil tvar, nebo tabuli. Strop: liché stránky proti týmž rozsahům **34/36**. Pokrytí = podíl slov lichých stránek, která stroj umí napsat.
@@ -43,7 +43,7 @@ Hledání tedy stroj své třídy najde, když tam je; 400 tahů někdy nestač�
 
 ## Soubory
 
-- Scripty: `scripts/wheel_assembly.py`, `scripts/wheel_assembly_summary.py`, `tests/test_wheel_assembly.py`.
+- Scripty: `scripts/archive/wheel_assembly.py`, `scripts/archive/wheel_assembly_summary.py`, `tests/archive/test_wheel_assembly.py`.
 - Výpisy: `data/wheel_assembly_run.txt` (obě kola, běh po běhu s tabulkou měr nejlepšího programu), `data/wheel_assembly_summary_run.txt`.
 - FAKTA: I136. Zápis: [EXPERIMENTY](../EXPERIMENTY.md#slotovy-stroj-s-obsahem-nedosahne-tvaru-rukopisu-i136).
 

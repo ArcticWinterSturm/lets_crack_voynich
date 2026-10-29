@@ -1,6 +1,6 @@
 # Pátá nezávislá recenze: mezery v inkoustu u I85 a I87
 
-8. 10. 2026, zadání „hledej, co je špatně“. Navazuje na [čtvrtou recenzi](spojeni_recenze_4.md), jejíž nález 3 chtěl změřit mezery uvnitř slov stejným metrem. Nic jsem neměnila, jen četla, přepočítávala a dívala se na sken. Vlastní počty jsou ad hoc přes funkce `unrolled` a `gaps_of` ze `scripts/f57v_ring1_gaps.py`; obrázky jsem si vykreslila mimo repozitář.
+8. 10. 2026, zadání „hledej, co je špatně“. Navazuje na [čtvrtou recenzi](spojeni_recenze_4.md), jejíž nález 3 chtěl změřit mezery uvnitř slov stejným metrem. Nic jsem neměnila, jen četla, přepočítávala a dívala se na sken. Vlastní počty jsou ad hoc přes funkce `unrolled` a `gaps_of` ze `scripts/archive/analysis/f57v_ring1_gaps.py`; obrázky jsem si vykreslila mimo repozitář.
 
 **Verdikt.** Tvrzení o `sal` nedrží: 9,0 bodu je vzdálenost od `a` ke špičce dlouhého tahu `l`, ne mezera mezi písmeny, a ve výšce těl písmen je tam 18,5 bodu, tedy dvakrát až třikrát víc, než kolik je mezi `a` a `l` ve slovech téhož prstence. `sa`–`l` i `l`–`y` jsou obě na hraně a měření mezi `sal,y` a `sa` `l` `y` nerozhodne. I87 drží s výhradou: značky skupin stojí dál od sebe než písmena slova (to vyjde i při férovém srovnání), ale ne „jako položky“ (stojí blíž než položky se slovem) a obě „výjimky psané těsně jako jedno slovo“ jsou chyba míry, ne písaře.
 

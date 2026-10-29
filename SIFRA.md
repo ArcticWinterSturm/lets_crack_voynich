@@ -33,7 +33,7 @@ Plné znění (105 kB, všechny tabulky a postupy) je v [archivu](docs/archiv/SI
 
 ## Jednotka
 
-V abecedě kola (lavice `ee`, znak v lavici `e`+znak+`e`, `k` ≠ `t`, rodina `a` jeden znak); rozsah přes čtyři pevná čtení lavic a `sh`, v závorce EVA se sloučenými volnými tvary (`scripts/canon_recount.py`, I169 až I171).
+V abecedě kola (lavice `ee`, znak v lavici `e`+znak+`e`, `k` ≠ `t`, rodina `a` jeden znak); rozsah přes čtyři pevná čtení lavic a `sh`, v závorce EVA se sloučenými volnými tvary (`scripts/archive/analysis/canon_recount.py`, I169 až I171).
 
 - Slovo nese 9,5 bitu (B i A; v EVA 8,9 a 9,1); jazyky 8,3 až 11,3 (C1). Znak 2,06 až 2,12 bitu (B), 2,27 až 2,33 (A), v EVA 1,9; hlásková písma 2,7 až 3,5 (A2): málo je ve znaku, ne ve slově.
 - Slovník 3 884 až 3 967 slov na 20 000 (B; v EVA 3 290), jazyky medián 3 442; slov jednou 67 až 69 % (C2). Slova se tvoří, neberou se ze seznamu.
@@ -113,7 +113,7 @@ Podrobnosti: [archiv](docs/archiv/SIFRA_2026-10-13.md#co-sifra-jeste-byt-muze).
 
 Kralyk, 3. 10. (`docs/hypotezy_agenti/kralyk.md`):
 
-- **Řídká šifra s pevným odstupem:** řetěz od začátku odstavce najde zasazenou 14 ze 14, rukopis žádný ze sedmi rysů; opis od řádku výš 15 až 16 buněk z 54 proti 0 (`scripts/kralyk_tests.py`). Otevřený zůstává přeskok podle celého slova.
+- **Řídká šifra s pevným odstupem:** řetěz od začátku odstavce najde zasazenou 14 ze 14, rukopis žádný ze sedmi rysů; opis od řádku výš 15 až 16 buněk z 54 proti 0 (`scripts/archive/analysis/kralyk_tests.py`). Otevřený zůstává přeskok podle celého slova.
 - **Naibbe s volbou opisovanou od sousedů:** trefí návaznost, jádra (47 %) a slovník (3 203), ne šev (0,005 proti 0,245) ani slova jednou (41 % proti 65 %). Rukopis čtený Greshkovými tabulkami +0,012 bitu, skutečná šifra +0,588 (`scripts/naibbe_tests.py`).
 
 ## Kde testy nevidí

@@ -2,7 +2,7 @@
 
 **Výsledek: zčásti.** Posun stránky se dá najít a s ním se lamač bez znalosti čtvrtiny dostane přesně na čísla případu se známou čtvrtinou, ale spolehlivě jen na nejdelších textech a ne při každém rozdělení řádků (3 případy ze 4 na 48 000 slovech; při jiném rozdělení týchž řádků 64,8 % → 8,1 a 2,4 %). Míra vážená četností jednotky nepomohla: mimo případ, na kterém jsem ji ladila, je horší než míra druhého lamače.
 
-Skript `scripts/wheel_device_solver3.py`, výpis `data/wheel_device_solver3_run.txt`. Navazuje na `docs/pozorovani/lamac_kola_2.md`. Čísla jsou z výpisu, pokud není řečeno jinak. Na rukopis lamač puštěn nebyl.
+Skript `scripts/archive/wheel_device_solver3.py`, výpis `data/wheel_device_solver3_run.txt`. Navazuje na `docs/pozorovani/lamac_kola_2.md`. Čísla jsou z výpisu, pokud není řečeno jinak. Na rukopis lamač puštěn nebyl.
 
 ## Co se přidalo
 

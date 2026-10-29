@@ -45,7 +45,7 @@ Kolo, které se během psaní neotáčí, z jazyka text rukopisu nevyrobí, ani 
 
 ## Soubory a kódy
 
-- Scripty: `scripts/lamac_sito.py` (`--plant`, `--homophones`, `--choose`), `scripts/sito_check.py`, `scripts/canon_alphabet.py`, `scripts/wheel_programs.py`, `scripts/sito_lavice_check.py`.
+- Scripty: `scripts/lamac_sito.py` (`--plant`, `--homophones`, `--choose`), `scripts/sito_check.py`, `scripts/canon_alphabet.py`, `scripts/wheel_programs.py`, `scripts/archive/analysis/sito_lavice_check.py`.
 - Výpisy: `data/lamac_sito_summary_run.txt`, `data/lamac_sito_plant_run.txt`, `data/sito_check_run.txt`, `data/sito_lavice_check_run.txt`.
 - FAKTA: I122, I127 v [tabulkách měření](../FAKTA.md).
 - Zápisy: [síto programů](../EXPERIMENTY.md#sito-programu-kola-sifruj-a-zmer-i122-bezi), [kontrola na neviděném textu](../EXPERIMENTY.md#kontrola-sita-na-nevidenem-textu-a-proti-rukopisu-i127), [audit kontrol](../studie/e_audit_testu_lamacu.md).

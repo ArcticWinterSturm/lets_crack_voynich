@@ -672,7 +672,7 @@ stav = "zkouseno"
 verdikt = "slabé: M1 nad koly, švem i místem 3 z 18 (ruka 1 nic); M2 řádky = sloučená tabulka, konec předchozího slova pohyb neřídí; M3a ruka 3 slabě"
 fakta = "I156"
 osa = "D, E"
-poznamka = "RemoteFox 22. 10.: „chci něco co najde jak to má vypadat a ten constraint měl snížit bruteforce space z let na dny“. scripts/solver_kolo_motion.py: M1 jedna tabulka, M2 podle poslední jednotky slova před, M3 mezi jednotkami."
+poznamka = "RemoteFox 22. 10.: „chci něco co najde jak to má vypadat a ten constraint měl snížit bruteforce space z let na dny“. scripts/archive/solver_kolo_motion.py: M1 jedna tabulka, M2 podle poslední jednotky slova před, M3 mezi jednotkami."
 
 [[teorie]]
 id = "odkud_q"

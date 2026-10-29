@@ -2,7 +2,7 @@
 
 Nezávislá kontrola nálezu I70 („Jdou sloupce listu f66r po některém prstenci kola?“). Četla jsem zápisy I70 a I71 ve `remotefox_analyza_kola_pokusy.md`, kapitolu „List naproti kolu: f66r“ na `remotefox_analyza_kola.md`, celý skript `scripts/f66r_wheel_match.py` s výpisem `data/f66r_wheel_match_run.txt` a moduly, ze kterých bere data (`f66r_figure.py`, `f57v_reading.py`, `f57v_turntable.py`, `f57v_ring_order.py`). Dvojice slovo a položka jsem prošla na výřezech ze skenů (`images/teorie/f66r_slova_proti_prstenci4.jpg`, `images/teorie/f57v_kolo_sloupec_slov.jpg`). Do skriptu ani do společných dokumentů jsem nesáhla.
 
-Kalibrace: `scripts/f66r_match_calibration.py`, výpis `data/f66r_match_calibration_run.txt` (běh 8 minut 13 sekund, jedno jádro).
+Kalibrace: `scripts/archive/analysis/f66r_match_calibration.py`, výpis `data/f66r_match_calibration_run.txt` (běh 8 minut 13 sekund, jedno jádro).
 
 ## Závěr
 
@@ -185,4 +185,4 @@ Ze 13 běhů, které laťku dosáhly, je 12 v řádcích a textu a jeden ve slou
 - Kontrola kruhy jiných stránek stojí na 23 stránkách a na pravidle slovo proti slovu; o řadě jednotlivých znaků neříká nic.
 - Tvar háčků jsem posuzovala z výřezů na obrázku, ne měřením.
 
-**Soubory:** `scripts/f66r_match_calibration.py`, `data/f66r_match_calibration_run.txt`
+**Soubory:** `scripts/archive/analysis/f66r_match_calibration.py`, `data/f66r_match_calibration_run.txt`

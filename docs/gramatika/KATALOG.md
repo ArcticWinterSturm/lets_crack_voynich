@@ -1,6 +1,6 @@
 # Katalog částí slova
 
-Generuje `scripts/part_catalog.py` z odstavcového textu (34311 slov; A 11228, B 23083). Slovo = předpona + jádro + koncovka (`scripts/word_parts.py`), volné varianty sloučené. ∅ = část chybí.
+Generuje `scripts/archive/part_catalog.py` z odstavcového textu (34311 slov; A 11228, B 23083). Slovo = předpona + jádro + koncovka (`scripts/word_parts.py`), volné varianty sloučené. ∅ = část chybí.
 
 ## Předpony
 

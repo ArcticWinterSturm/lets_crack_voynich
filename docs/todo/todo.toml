@@ -636,7 +636,7 @@ oddil = "Starší"
 nazev = "Popisky, klíč nad celým slovem"
 stav = "stojí, nikdo na tom nedělá"
 pohled = "29. 10."
-co = "Najít klíč měnící celé slovo u popisků (20+ lidských párů) a udělat recenzi `scripts/label_key.py`."
+co = "Najít klíč měnící celé slovo u popisků (20+ lidských párů) a udělat recenzi `scripts/archive/analysis/label_key.py`."
 fakta = ["I28", "I29"]
 
 [[ukol]]
@@ -736,7 +736,7 @@ oddil = "1. Korpusy a systém měření"
 nazev = "Míra návaznosti"
 stav = "stojí, nikdo na tom nedělá"
 pohled = "29. 10."
-co = "Zavést míru návaznosti pro písma se třemi a více tvary (`scripts/todo_scripts.py order`)."
+co = "Zavést míru návaznosti pro písma se třemi a více tvary (`scripts/archive/analysis/todo_scripts.py order`)."
 fakta = []
 
 [[ukol]]
@@ -745,7 +745,7 @@ oddil = "2. Řádek a jeho začátek"
 nazev = "Písmeno na začátku řádku:"
 stav = "stojí, nikdo na tom nedělá"
 pohled = "29. 10."
-co = "Změřit písmeno na začátku řádku: posun koncovek ruky 3, základ proti popiskům, směr střídání po rukách a oddílech (`scripts/setting_marks.py`) a kalibraci „vyhýbá se řádku nad sebou“."
+co = "Změřit písmeno na začátku řádku: posun koncovek ruky 3, základ proti popiskům, směr střídání po rukách a oddílech (`scripts/archive/analysis/setting_marks.py`) a kalibraci „vyhýbá se řádku nad sebou“."
 fakta = []
 
 [[ukol]]
@@ -800,7 +800,7 @@ oddil = "4. Záchytné body zvenku"
 nazev = "„Stav archu“ v literatuře dřív"
 stav = "stojí; paleograf a páry od lidí čekají na lidi zvenku"
 pohled = "29. 10."
-co = "Ověřit, zda je „stav archu“ v literatuře dřív (Sterneck, Polish a Bowern 2021), a sestavit tabulku `LINE` ve `scripts/glossary_f66r.py` podle `data/f66r_sloupce.tsv`."
+co = "Ověřit, zda je „stav archu“ v literatuře dřív (Sterneck, Polish a Bowern 2021), a sestavit tabulku `LINE` ve `scripts/archive/analysis/glossary_f66r.py` podle `data/f66r_sloupce.tsv`."
 fakta = []
 
 [[ukol]]

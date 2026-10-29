@@ -52,7 +52,7 @@ Samotné `h` v tabulce není: přepis ho píše 231krát a na skenu je to pokaž
 
 Skript `scripts/abeceda_table.py`, výpis `data/abeceda_table_run.txt`.
 
-**Přepis bez těch znaků** je `data/ZL3b-n_normalized.txt`: kopie přepisu ve stejném formátu, kde stojí `m` místo `g` (168krát), `e` místo holého `h` (295krát), holého `c` (192krát) a `I` (jednou), `in` místo `b` (15krát), `an` místo `u` (9krát), `d` místo `j` (23krát) a `?` místo `z` (9krát). Každé `j` je v něm `d`; která z nich jsou `l`, označené není. → `scripts/normalized_transliteration.py`, `data/normalized_transliteration_run.txt`
+**Přepis bez těch znaků** je `data/ZL3b-n_normalized.txt`: kopie přepisu ve stejném formátu, kde stojí `m` místo `g` (168krát), `e` místo holého `h` (295krát), holého `c` (192krát) a `I` (jednou), `in` místo `b` (15krát), `an` místo `u` (9krát), `d` místo `j` (23krát) a `?` místo `z` (9krát). Každé `j` je v něm `d`; která z nich jsou `l`, označené není. → `scripts/archive/normalized_transliteration.py`, `data/normalized_transliteration_run.txt`
 
 ## `a`
 
@@ -112,7 +112,7 @@ Kolikrát který z nich stojí na konci slova, podle znaku před ním:
 
 Za `i` a za `a` stojí skoro vždy znak na čárce, za `e` skoro vždy znak na obloučku: patku koncového znaku určuje znak před ním. `b` je v té tabulce nejvzácnější políčko (zdvih `n` na obloučku), ne chyba čtení; přepis rozlišuje čárku a oblouček u všech tří konců stejně důsledně. Sloučit `b` s `n` by znamenalo rozhodnout totéž o `s` s `r` a o `g` s `m`. Jediné místo, kde běžně stojí obojí, je za `o` (`r` 2 185krát, `s` 409krát); jen tam může patka nést něco, co neplyne ze znaku před ní. K témuž patří teorie, že `a` s čárkami a koncem (`aiin`, `ain`, `ar`, `al`, `am`, `air`, `aiir`) je pokaždé jeden znak: [rodina znaku `a`](docs/gramatika/rodina_a.md).
 
-Je to čtení tvaru a rozložení v přepisu, ne měření s kontrolou; součty u `i` a `e` jsou ze dvou řádků výpisu (jeden znak a běh). Co s tím v přepisu, je v `TODO.md`. → `scripts/sign_b.py`, `data/sign_b_run.txt`, `docs/FAKTA.md` P50 a P51
+Je to čtení tvaru a rozložení v přepisu, ne měření s kontrolou; součty u `i` a `e` jsou ze dvou řádků výpisu (jeden znak a běh). Co s tím v přepisu, je v `TODO.md`. → `scripts/archive/analysis/sign_b.py`, `data/sign_b_run.txt`, `docs/FAKTA.md` P50 a P51
 
 ## `c`
 
@@ -318,4 +318,4 @@ Hypotézy RemoteFox pokrývají řádek s `n` a čárkami a poslední řádek, a
 
 > !! **RemoteFox (11. 10. 2026 večer): na šifrovací tabulce chybí `a`. Vysoce podezřelé.** Co k tomu stojí v číslech: `a` samo kniha skoro nepíše, 96,3 % všech `a` stojí v rodině `a` + čárky + konec ([rodina znaku `a`](docs/gramatika/rodina_a.md)), zbylých 541 ze 14 715 hlavně před `s`, na konci slova, před `d` a před `k`. V řadě sedmnácti `a` není, ve čtvrtém prstenci stojí jen uvnitř položek `aiin` a `ar`, a jediné `a` prvního prstence stojí hned před `r`, tedy nejspíš `ar` psané zvlášť. Pod rodinou `a` to sedí: kolo nemá písmeno `a`, má znaky `aiin` a `ar`. Co je divné doopravdy: z rodiny na kole chybějí `al` a `am`, v knize 3 219 a 806 výskytů (`ar` 3 447, `aiin` 3 937), a `al` je přitom na kole uvnitř patnácti slov (`dal`, `otal`, `okal`, `shkeal`, `olkeedal`, `otardaly`, `arkaldy` …). Buď je `al` z `ar` nebo z `l` něčím, co pomůcka dělá jinak než znakem, nebo kolo není celá tabulka. Neměřeno.
 
-**Soubory:** `scripts/f66r_compound_signs.py`, `data/f66r_compound_signs_run.txt`, obrázky `scripts/f66r_compound_signs_figure.py`
+**Soubory:** `scripts/archive/analysis/f66r_compound_signs.py`, `data/f66r_compound_signs_run.txt`, obrázky `scripts/f66r_compound_signs_figure.py`

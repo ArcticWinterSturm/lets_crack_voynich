@@ -1,6 +1,6 @@
 # Koncovky, které si po řezu mění strany obliby: klíč, obliba, nebo konec řádku?
 
-*Pozorování, 5. 10. 2026. Když se přeměřovala čtyři vyloučení šifer na textu s rozdělenými slitými slovy ([zápis](vylouceni_po_rezu.md)), objevila se jedna nová věc: několik podobných koncovek (`al`, `am`, `ar`, `ol`, `or`, `aiin`) si mezi dvěma polovinami stránek „vymění místa“. Tady je rozhodnuto, co to je. Skript `scripts/ending_swap.py`, výpis `data/ending_swap_run.txt`.*
+*Pozorování, 5. 10. 2026. Když se přeměřovala čtyři vyloučení šifer na textu s rozdělenými slitými slovy ([zápis](vylouceni_po_rezu.md)), objevila se jedna nová věc: několik podobných koncovek (`al`, `am`, `ar`, `ol`, `or`, `aiin`) si mezi dvěma polovinami stránek „vymění místa“. Tady je rozhodnuto, co to je. Skript `scripts/archive/analysis/ending_swap.py`, výpis `data/ending_swap_run.txt`.*
 
 > !! **Opraveno po nezávislé recenzi ([recenze](recenze_2026-10-06_b.md), nález 4).** Závěr „obliba, ne klíč“ stojí pro klíč nad celou stranou obliby nebo celým archem. Věta „klíč na jedné stránce z dvanácti by byl vidět“ a celý sloupec „klíč vidět od“ jsou špatně. Síla se měřila tak, že se klíč zasadil do rozdaného textu a srovnal s rozdáními bez klíče. Rukopis se ale měří proti nule udělané z něho samého, a ta by prohozená slova rozdala na obě strany také. Když se zasazený text měří stejně jako rukopis, dá klíč `al` ↔ `am` na jedné stránce z dvanácti u ruky 3 +0,3 odchylky místo +8,6, na čtyřech +6,2 místo +27,0 a na celé straně +31,8 místo +69,0. Vidět je tedy až od třetiny stránek jedné strany u ruky 3 a od poloviny u ruky 2 (11 stránek z 22: +8,4, nejméně +2,0). Stejnou vadu má sloupec „jako kdyby bylo prohozeno“. Co na nule nezávisí a platí dál: mez z místa v řádku (u dvojic s `am` nejvýš 6,2 % prohozeného textu ruky 3) a zkouška po arších. Nově k mezím: klíč, po kterém se šev teprve píše, test nevidí.
 
@@ -186,7 +186,7 @@ Na konci řádku přibývá slov na `-am` a ubývá slov na `-ol` a `-or`; slov 
 ## Jak se to pouští
 
 ```
-cd data && PYTHONPATH=../scripts uv run --project .. python ../scripts/ending_swap.py > ending_swap_run.txt
+cd data && PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/ending_swap.py > ending_swap_run.txt
 ```
 
-Čtyři části, každá jde pustit zvlášť (`pieces`, `old`, `company`, `lineend`); celý běh trvá asi čtyři minuty na jednom jádru. Text: řádky odstavců aspoň o třech slovech, ruce 1 až 3, čtyři korpusy (jak je psán, očištěný, opatrně a volně rozdělený). Slučuje se `t`→`k`, `f`→`p`, `sh`→`ch`, `cth`→`ckh`, `cfh`→`cph` jako v `scripts/group_keys.py`; `ii` s `i` se **neslučuje**, aby `ain` a `aiin` zůstaly zvlášť.
+Čtyři části, každá jde pustit zvlášť (`pieces`, `old`, `company`, `lineend`); celý běh trvá asi čtyři minuty na jednom jádru. Text: řádky odstavců aspoň o třech slovech, ruce 1 až 3, čtyři korpusy (jak je psán, očištěný, opatrně a volně rozdělený). Slučuje se `t`→`k`, `f`→`p`, `sh`→`ch`, `cth`→`ckh`, `cfh`→`cph` jako v `scripts/archive/analysis/group_keys.py`; `ii` s `i` se **neslučuje**, aby `ain` a `aiin` zůstaly zvlášť.

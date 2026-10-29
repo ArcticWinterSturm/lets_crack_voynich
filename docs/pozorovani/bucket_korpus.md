@@ -1,6 +1,6 @@
 # Bucket korpus: každá jednotka jeden bucket
 
-*Pozorování, 6. 10. 2026. Návrh RemoteFox: „Pokud víme, že každé slovo je bucket |začátek|kořen|koncovka|, nedávalo by smysl mít normalizaci, kde uděláme korpus, co bude mít jen tohle? Žádné slovo ‚a‘, pokud je samostatné, tak má být slito k před nebo potom; a vyhodit ilustrace a nechat jen hutný text, kde je to stabilní.“ ([spis teorie kola](../../docs/pozorovani/bucket_korpus.md#bucket-korpus-zadani-a-co-vyslo)). Skripty `scripts/corpus.py` (vrstva `bucket`, kontroly), `scripts/metrics.py` (podoba `bucket`, vzorky hutného textu), `scripts/word_bits.py` (bity jednotky), `scripts/extreme_corpora.py earn`; výpisy `data/corpus/build_run.txt`, `data/word_bits_run.txt`, `data/extreme/earn_run.txt`, `data/metrics/tables/bucket.tsv`.*
+*Pozorování, 6. 10. 2026. Návrh RemoteFox: „Pokud víme, že každé slovo je bucket |začátek|kořen|koncovka|, nedávalo by smysl mít normalizaci, kde uděláme korpus, co bude mít jen tohle? Žádné slovo ‚a‘, pokud je samostatné, tak má být slito k před nebo potom; a vyhodit ilustrace a nechat jen hutný text, kde je to stabilní.“ ([spis teorie kola](../../docs/pozorovani/bucket_korpus.md#bucket-korpus-zadani-a-co-vyslo)). Skripty `scripts/corpus.py` (vrstva `bucket`, kontroly), `scripts/metrics.py` (podoba `bucket`, vzorky hutného textu), `scripts/archive/analysis/word_bits.py` (bity jednotky), `scripts/archive/analysis/extreme_corpora.py earn`; výpisy `data/corpus/build_run.txt`, `data/word_bits_run.txt`, `data/extreme/earn_run.txt`, `data/metrics/tables/bucket.tsv`.*
 
 ## Krátce
 
@@ -25,7 +25,7 @@ K tomu vzorek **jen hutný text**: řádky odstavců, které nepřerušuje kresb
 
 ## Jak se pozná kus
 
-Měří se stejně jako v `scripts/glued_words.py` (`docs/FAKTA.md` A17), jen pro každé slovo, ne pro ruční seznam:
+Měří se stejně jako v `scripts/archive/analysis/glued_words.py` (`docs/FAKTA.md` A17), jen pro každé slovo, ne pro ruční seznam:
 
 - **slitě:** psané slovo mimo vzorec začíná tímhle slovem a zbytek je slovo vzorce (`lchedy` = `l` + `chedy`);
 - **zvlášť:** slovo stojí před slovem vzorce a dohromady by slovem vzorce nebyly (`l chedy`).
@@ -140,7 +140,7 @@ Všechny mezery uvnitř kusů psaní jsou nejisté v 8,1 %.
 
 ## Kontrola 3: zaslouží si podoba místo?
 
-Stejná zkouška jako u ostatních podob (`scripts/extreme_corpora.py earn`, výpis `data/extreme/earn_run.txt`): jazyk B a čtyři texty z něj, ze kterých někdo odstranil slova (znaky zamíchané uvnitř slov; znaky rozdané přes celý text; slova losovaná podle jednoho a podle dvou předchozích znaků). Každý projde vrstvami podoby jako stroj. Míra platí, když žádný z těch čtyř textů neleží v rozsahu B. Podmínka stanovená dřív: řez musí udržet aspoň dvě třetiny měr, které platí v očištěném textu (těch je 11).
+Stejná zkouška jako u ostatních podob (`scripts/archive/analysis/extreme_corpora.py earn`, výpis `data/extreme/earn_run.txt`): jazyk B a čtyři texty z něj, ze kterých někdo odstranil slova (znaky zamíchané uvnitř slov; znaky rozdané přes celý text; slova losovaná podle jednoho a podle dvou předchozích znaků). Každý projde vrstvami podoby jako stroj. Míra platí, když žádný z těch čtyř textů neleží v rozsahu B. Podmínka stanovená dřív: řez musí udržet aspoň dvě třetiny měr, které platí v očištěném textu (těch je 11).
 
 | podoba | měr z 36, které poznají rukopis od všech čtyř kontrol | z jedenácti měr očištěného textu drží | jen od znaků zamíchaných ve slovech | jen od slov losovaných podle dvou znaků |
 |---|---|---|---|---|
@@ -161,7 +161,7 @@ Stejná zkouška jako u ostatních podob (`scripts/extreme_corpora.py earn`, vý
 
 ## Kolik nese jedna jednotka
 
-`scripts/word_bits.py`, výpis `data/word_bits_run.txt`. Entropie jednotky a její řetězový rozklad podle `scripts/word_parts.py`: začátek; jádro při známém začátku; koncovka při známém začátku a jádru. Tři části dají dohromady entropii jednotky. V závorce počet stejně častých voleb (2^H) a počet různých hodnot. Volné tvary sloučené, prvních 20 000 jednotek.
+`scripts/archive/analysis/word_bits.py`, výpis `data/word_bits_run.txt`. Entropie jednotky a její řetězový rozklad podle `scripts/word_parts.py`: začátek; jádro při známém začátku; koncovka při známém začátku a jádru. Tři části dají dohromady entropii jednotky. V závorce počet stejně častých voleb (2^H) a počet různých hodnot. Volné tvary sloučené, prvních 20 000 jednotek.
 
 Pět řádků rychlého počtu z 6. 10. ([spis teorie kola](../../docs/pozorovani/bucket_korpus.md#kolik-nese-jedna-jednotka-podle-podoby-textu)) vyšlo skriptem stejně, největší rozdíl je 0,005 bitu (zaokrouhlení).
 
@@ -257,13 +257,13 @@ Entropie spočítaná z četností vychází níž, tím víc, čím víc je rů
 
 - Testy stavu a pořadí z teorie kola pustit na bucket korpusu vedle pěti podob; lamač tabulkové šifry má podobu `--form`, bucket v něm zatím není.
 - Kus lepený dozadu: totéž měření pro slití s předchozím slovem a rozhodnout, jestli `am`, `dy`, `ain` za slovem patří k němu.
-- Nezávislá recenze `scripts/corpus.py` (vrstva `bucket`) a `scripts/word_bits.py`.
+- Nezávislá recenze `scripts/corpus.py` (vrstva `bucket`) a `scripts/archive/analysis/word_bits.py`.
 
 ## Kolik nese jedna jednotka, podle podoby textu
 
 K otázce RemoteFox, co říkají bity o omezené abecedě. Bity na slovo jsou nejistota, které slovo přijde, když nevíme nic dalšího; 8,9 bitu je stejná nejistota jako losovat ze 480 stejně častých slov, ačkoli různých slov jsou v textu tisíce. Rozdíl mezi těmi dvěma čísly je to, že pár tvarů je hodně častých. Stejně se dá přepočítat každá část slova: kolika stejně častým volbám odpovídá.
 
-Podoba B, prvních 20 000 slov, volné tvary sloučené; rozklad je řetězový (začátek; jádro při známém začátku; koncovka při známém začátku a jádru). V závorce počet stejně častých voleb a počet různých doopravdy. Spočítáno skriptem (`scripts/word_bits.py`, `data/word_bits_run.txt`; `docs/FAKTA.md` A49); rychlý počet z odpoledne vyšel stejně.
+Podoba B, prvních 20 000 slov, volné tvary sloučené; rozklad je řetězový (začátek; jádro při známém začátku; koncovka při známém začátku a jádru). V závorce počet stejně častých voleb a počet různých doopravdy. Spočítáno skriptem (`scripts/archive/analysis/word_bits.py`, `data/word_bits_run.txt`; `docs/FAKTA.md` A49); rychlý počet z odpoledne vyšel stejně.
 
 | podoba textu | slovo | začátek | jádro | koncovka | tři nejčastější jádra |
 |---|---|---|---|---|---|

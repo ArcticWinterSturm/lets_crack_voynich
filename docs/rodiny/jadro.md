@@ -32,7 +32,7 @@ Jádro samo o sobě není písmeno ani slabika s pevným klíčem. Obsah je nejs
 
 ## Soubory a kódy
 
-- Script: `scripts/lamac_jadro.py`.
+- Script: `scripts/archive/lamac_jadro.py`.
 - Výpisy: `data/lamac_jadro_<jednotka>_<jazyk>_run.txt`.
 - FAKTA: I121 v [tabulkách měření](../FAKTA.md).
 - Zápis s tabulkou všech 20 běhů: [jádro slova](../EXPERIMENTY.md#jadro-slova-jako-pismeno-nebo-slabika-i121).

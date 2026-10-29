@@ -36,7 +36,7 @@ Verdikt: **slabé, přepočítává se**: čtení `lines.GLYPHS` nad EVA ([audit
 
 ## Soubory a kódy
 
-- Script: `scripts/wheel_brute.py`.
+- Script: `scripts/archive/wheel_brute.py`.
 - Výpisy: `data/wheel_brute_run.txt`, `data/wheel_brute_ruka1_run.txt`.
 - FAKTA: I109 v [tabulkách měření](../FAKTA.md).
 - Zápis: [řada jako abeceda s otáčením](../../remotefox/remotefox_analyza_kola_pokusy.md#cte-rada-jako-abeceda-po-poradku-s-nekterym-otacenim-list-f66r).

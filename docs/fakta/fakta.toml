@@ -2203,7 +2203,7 @@ kod = "I93"
 sekce = "I"
 fakt = "Řada f57v jako abeceda po pořádku a zobáček `v` prstence 4 jako nastavení text nečtou: ani při libovolném natočení a začátku abecedy, ani s nastavením po slovech, ani s `vo` ukazujícím na prstenec 1."
 cisla = "abeceda: sloupec nejvýš 5 až 6 z 15 (nula 1 až 6, kontrola 11 až 15); index koincidence f66r 0,090 až 0,124 proti nule 0,086 až 0,135, ruka 1 0,079 až 0,114 proti 0,078 až 0,121"
-kontrola = "9 slov sloupce z 15 nemá na prstenci 4 znak; `scripts/f66r_wheel_alphabet.py`"
+kontrola = "9 slov sloupce z 15 nemá na prstenci 4 znak; `scripts/archive/f66r_wheel_alphabet.py`"
 odkaz = "../remotefox_analyza_kola_pokusy.md#je-rada-abeceda-po-poradku-a-zobacek-prstence-4-nastaveni"
 
 [[fakt]]
@@ -2212,7 +2212,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Páry značek kola jsou na krajích slov dvojího druhu: `o d`, `o k` vpředu se na týchž zbytcích nepotkávají, `l o` vpředu a `l m`, `o d` vzadu se na nich střídají."
 cisla = "překryv zbytků proti nezávislosti, 153 dvojic z 18 krajových znaků: `o d` vpředu z −7,0 (3. z 153), `o k` −4,8, `l o` +5,5, `y f` +5,8; vzadu `l m` +15,9 (143.), `o d` +15,0"
-kontrola = "míra nerozliší náhradu od stavby slova; `scripts/mark_pairs_inverse.py`"
+kontrola = "míra nerozliší náhradu od stavby slova; `scripts/archive/analysis/mark_pairs_inverse.py`"
 odkaz = "../remotefox_analyza_kola_pokusy.md#jsou-pary-znacek-zamena-kterou-je-videt-ve-slovniku"
 
 [[fakt]]
@@ -2239,7 +2239,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Osm nápisů středu kola není jazyk přepsaný znak za písmeno v 10 jazycích a 6 čteních znaků."
 cisla = "žádná záměna nedá 6 z 8 v žádné z 60 kombinací; nula 100 osmic slov knihy stejných délek 0 ze 100 ve 49 kombinacích, nejvýš 15"
-kontrola = "kontrola 10 z 10 všude; jen záměna jedna ku jedné; `scripts/f57v_centre_languages.py`"
+kontrola = "kontrola 10 z 10 všude; jen záměna jedna ku jedné; `scripts/archive/analysis/f57v_centre_languages.py`"
 odkaz = "../remotefox_analyza_kola_pokusy.md#je-osm-napisu-ve-stredu-kola-jazyk-prepsany-znak-za-pismeno"
 
 [[fakt]]
@@ -2257,7 +2257,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Písmeno navíc na začátku řádku nastavuje první slovo stejným směrem jako šev, ale ostřeji a nikdy před `q`; znak před řádkem na f49v první slovo nepředpovídá; nerozhodnuto (24. 10.)."
 cisla = "šev → písmena navíc 0,24 bitu (A), 0,36 (B); nula −0,11, −0,09; strop 0,51, 0,62; f49v −0,13 (20 dvojic), f76r 0,08 (9)"
-kontrola = "nula přeházená písmena 200×; `scripts/line_start_seam.py`"
+kontrola = "nula přeházená písmena 200×; `scripts/archive/analysis/line_start_seam.py`"
 odkaz = "../remotefox_analyza_kola_pokusy.md#je-pismeno-navic-na-zacatku-radku-totez-co-posledni-znak-slova-pred"
 
 [[fakt]]
@@ -2275,7 +2275,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Přechodový graf středu není krokem po řádku: druhy skoků mezi třídami jako v nule; třída slova před nepřidá o začátku slova nic nad šev (Moore + šev, ne Mealy)."
 cisla = "bity třída 0,19–0,24, šev 0,11–0,23, třída+šev 0,28–0,46, +třída před 0,27–0,44; `t` 0,29 → 0,39 po řádku, 0,35 → 0,38 po běhu"
-kontrola = "nula přeházené řádky 100×; `scripts/quarter_graph_walk.py`"
+kontrola = "nula přeházené řádky 100×; `scripts/archive/analysis/quarter_graph_walk.py`"
 odkaz = "../remotefox_analyza_kola_pokusy.md#je-prechodovy-graf-stredu-krokem-stroje-a-je-slovo-vystup-prechodu-nebo-stavu"
 
 [[fakt]]
@@ -2284,7 +2284,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Žádný text stranou (126 kruhů, paprsků, popisků, f66r, f57v) není jazyk přepsaný znak za písmeno ve 20 jazycích."
 cisla = "rozdíl slovníkového podílu proti přeházené jednotce medián 0,20, nad 300 glyfů do 0,29, nejdelší 0,14–0,24; kontrola (jazyk pod klíčem) medián 0,42, 19/19 písmen zpět"
-kontrola = "žíhání 6000 × 2, nula 3 přeházení, 20 jazyků, `scripts/substitution_climb.py`"
+kontrola = "žíhání 6000 × 2, nula 3 přeházení, 20 jazyků, `scripts/archive/substitution_climb.py`"
 odkaz = "../remotefox_analyza_kola_pokusy.md#je-nektery-text-stranou-jen-jazyk-prepsany-znak-za-pismeno-bez-sifry"
 
 [[fakt]]
@@ -2293,7 +2293,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Opakovaná slova se stavu (čtvrtina × konec před) drží skoro jen švem; klíčem slova je začátek a vysoký znak (vázané na šev a místo), nejmíň vázané jsou poslední glyf, počet `e` a koncovka."
 cisla = "podíl v nejčastějším stavu 0,193 / nula 0,172 (z +11,6); jen konec před 0,464 / 0,420 (z +16,4); jen čtvrtina 0,385 / 0,371; bity se švem: první glyf 0,194, začátek 0,081"
-kontrola = "nula přeházené řádky 50×; `scripts/state_key_content.py`"
+kontrola = "nula přeházené řádky 50×; `scripts/archive/analysis/state_key_content.py`"
 odkaz = "../remotefox_analyza_kola_pokusy.md#drzi-se-opakovana-slova-stavu-a-ktere-rysy-slova-jsou-klic-a-ktere-obsah"
 
 [[fakt]]
@@ -2302,7 +2302,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Znak před řádkem na f49v, f76r, f66r neříká nic o celém řádku (první glyfy, koncovky, podíl `e`, podíl `t`)."
 cisla = "12 testů, dvě p pod 0,05 (0,014, 0,028), zbytek nic, f66r první glyfy z −1,8"
-kontrola = "nula znaky přeházené 1000×; `scripts/leaf_sign_line.py`"
+kontrola = "nula znaky přeházené 1000×; `scripts/archive/analysis/leaf_sign_line.py`"
 odkaz = "../remotefox_analyza_kola_pokusy.md#rika-znak-pred-radkem-na-f49v-f76r-a-f66r-neco-o-celem-radku"
 
 [[fakt]]
@@ -2320,7 +2320,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Vysoký znak v lavici se chová jako vysoký znak, který si nese `e`: slova s ním stojí v řádku mezi slovy s `e` a slovy s holým vysokým, šev za nimi je směs obou."
 cisla = "místo E 0,459 / G 0,532 / B 0,489; šev B–E 0,22, B–G 0,22, E–G 0,32; drift v lavici 0,42 → 0,53, holý 0,30 → 0,42"
-kontrola = "nula přeházené řádky 100×; `scripts/bench_gallows_as_e.py`"
+kontrola = "nula přeházené řádky 100×; `scripts/archive/analysis/bench_gallows_as_e.py`"
 odkaz = "../remotefox_analyza_kola_pokusy.md#je-vysoky-znak-v-lavici-e-vysoky-znak-e"
 
 [[fakt]]
@@ -2329,7 +2329,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Lavice se chovají jako běhy `e`: `ch` → `ee`/`e` má dvojče u 41–42 % výskytů, `sh` → `eye` nikdy (`eye` se nepíše), `sh` → `ee`/`e` 45–49 %; slova se `sh` stojí v řádku vpředu."
 cisla = "místo E 0,489, C 0,506, S 0,431 (z −9); šev E–C 0,22, E–S 0,22, C–S 0,17"
-kontrola = "nula přeházené řádky 50×; `scripts/benches_as_e.py`"
+kontrola = "nula přeházené řádky 50×; `scripts/archive/analysis/benches_as_e.py`"
 odkaz = "../remotefox_analyza_kola_pokusy.md#jsou-lavice-ch-a-sh-behy-e"
 
 [[fakt]]
@@ -2338,7 +2338,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Nevázaná část slova nenese jazyk jako jedno písmeno na slovo: proud posledních glyfů, koncovek, počtu `e` i jádra nemá v pořadí slov stavbu, ani po skupinách řádků se stejným prvním znakem."
 cisla = "bity po nejlepší záměně = přeházený proud (rozdíl do 0,05) ve všech 16 proudech a do 0,08 ve 30 skupinách, slovník +2 až 8 bodů"
-kontrola = "žíhání, 8 jazyků, nula 2 přeházení; `scripts/content_stream_climb.py`"
+kontrola = "žíhání, 8 jazyků, nula 2 přeházení; `scripts/archive/content_stream_climb.py`"
 odkaz = "../remotefox_analyza_kola_pokusy.md#nese-nevazana-cast-slova-jazyk-jedno-pismeno-na-slovo"
 
 [[fakt]]
@@ -2347,7 +2347,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Řada jako abeceda po pořádku s otáčením f66r nečte: 7040 hypotéz, nejlepší statické a jen z koncovek, 3,8 bitu a salát."
 cisla = "f66r špička 3,80 (+6,4 sd nad polem), ruka 1 3,76; žádné otáčení v top 15"
-kontrola = "kontrola zasazená hypotéza 4. z 5280; `scripts/wheel_brute.py`"
+kontrola = "kontrola zasazená hypotéza 4. z 5280; `scripts/archive/wheel_brute.py`"
 odkaz = "../remotefox_analyza_kola_pokusy.md#cte-rada-jako-abeceda-po-poradku-s-nekterym-otacenim-list-f66r"
 
 [[fakt]]
@@ -2356,7 +2356,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Obsah slov má v pořadí po řádku malou stavbu nad šev i drift: jádro jako číslo (smyčky × počet `e`), koncovka a jádro drží vazbu mezi sousedy do asi čtyř slov; „barva řádku“ je podle I112 barva stránky."
 cisla = "nad nulou držící šev i místo: smyčky × e 0,042/0,038/0,050 bitu (ruky 1/2/3), koncovka 0,029/0,051/0,038; vzdálenost 2 0,02–0,03"
-kontrola = "tři nuly 40×; `scripts/content_sequence_mi.py`"
+kontrola = "tři nuly 40×; `scripts/archive/analysis/content_sequence_mi.py`"
 odkaz = "../remotefox_analyza_kola_pokusy.md#ma-obsah-slov-v-poradi-po-radku-stavbu-bez-jazyka"
 
 [[fakt]]
@@ -2365,7 +2365,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Holé `c` přepisu není `e`, je to načatá lavice kolem vysokého znaku: 48 % na začátku slova, 64 % před `t`/`k`, profil nejblíž `cth`."
 cisla = "vzdálenost profilu c od cth 0,32, od e 0,65 (vzorek e od e 0,07 ± 0,02, z +39); 110 výskytů v odstavcích"
-kontrola = "nula vzorek e stejné velikosti 200×; `scripts/bare_c_as_e.py`"
+kontrola = "nula vzorek e stejné velikosti 200×; `scripts/archive/analysis/bare_c_as_e.py`"
 odkaz = "../remotefox_analyza_kola_pokusy.md#je-hole-c-prepisu-e"
 
 [[fakt]]
@@ -2374,7 +2374,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Barva řádku (podíl dvou smyček, počet `e`, podíl slov A) je barva stránky: stránka a odstavec vysvětlí 22–28 % rozptylu (nula 6 %), vazba na řádek nad ním po odečtení stránky zmizí."
 cisla = "stránka R² 0,22/0,26/0,27, odstavec 0,23/0,27/0,28, oddíl do 0,07, první glyf do 0,05, délka 0,02; řádek nad ním r +0,25–0,30, bez stránky +0,04/+0,05"
-kontrola = "nula přeházené hodnoty 200×; opravuje čtení I110; `scripts/line_colour_sources.py`"
+kontrola = "nula přeházené hodnoty 200×; opravuje čtení I110; `scripts/archive/analysis/line_colour_sources.py`"
 odkaz = "../remotefox_analyza_kola_pokusy.md#odkud-se-bere-barva-radku-z-radku-nebo-ze-stranky"
 
 [[fakt]]
@@ -2410,7 +2410,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Kolo jako tabulka pravidel po úhlu (položka prstence ↔ místa řady nad ní; prstenec 3, 1, 4, dohromady, střídavě po slovech, po třídě, po čtvrtině řádku; oba směry) text jazyku nepřiblíží."
 cisla = "bity textu po přepisu proti zpřeházené tabulce: směr slovo → znaky −0,05 až +0,04, směr běh znaků → položka −0,07 až +0,09, obojí v rozpětí zpřeházených tabulek"
-kontrola = "250 řádků, 150 000 tahů, 2 zpřeházené tabulky; `scripts/wheel_table_rules.py`"
+kontrola = "250 řádků, 150 000 tahů, 2 zpřeházené tabulky; `scripts/archive/analysis/wheel_table_rules.py`"
 odkaz = "archiv/remotefox_bruteforcer_2026-10-18.md#co-vyslo-i115"
 
 [[fakt]]
@@ -2428,7 +2428,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Rám slova (začátek × koncovka) a jádro: rám není nezávislá značka nastavení a obcházení čtvrtin po slovech v něm není."
 cisla = "ruce 2 a 3, 2 277 řádků, 22 064 slov: 123 rámů (5,85 bitu), 1 904 jader (6,2 bitu); I(rám; jádro) 2,29 bitu proti 0,97 ± 0,005 se zpřeházenými jádry"
-kontrola = "20 zpřeházení; `scripts/frame_core_counts.py`, `data/frame_core_counts_run.txt`"
+kontrola = "20 zpřeházení; `scripts/archive/analysis/frame_core_counts.py`, `data/frame_core_counts_run.txt`"
 odkaz = "../remotefox/remotefox_teorie.md#co-z-toho-odvozuji-claude-13-10-v-noci"
 
 [[fakt]]
@@ -2499,7 +2499,7 @@ stav = "✖"
 sekce = "I"
 fakt = "Reverzní solver, žebřík volnosti: žíhaná tabulka ≤ 10 receptů per slovo neoddělí rukopis od nul."
 cisla = "144 střípků (3 řezy × `ete`/`eet`/`tee` × v1/v2 × 8 seedů), odděleno 1 ze 144 (`c23-12 eet v1 s6`); zasazená šifra drží 144 ze 144"
-kontrola = "`scripts/reverzni_solver.py --ladder --bench`, `scripts/lamac_solver.py`"
+kontrola = "`scripts/archive/reverzni_solver.py --ladder --bench`, `scripts/archive/lamac_solver.py`"
 odkaz = "EXPERIMENTY.md#reverzni-solver-zebrik-volnosti-i126"
 
 [[fakt]]
@@ -2535,7 +2535,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Kostra kola se stavem nesloží nápis latinkou na f66r z žádného ze 300 čtení."
 cisla = "0 z 2 950 272 konfigurací, cíle `ykeeschem` / `ykeischem`; kontrola 14 011 nalezeno / 0 minuto / 1 004 bez zasazení; patro 0 kontrola slova 115 ze 120"
-kontrola = "`scripts/kostra_inscription.py`, `scripts/kostra_inscription_report.py`"
+kontrola = "`scripts/archive/kostra_inscription.py`, `scripts/archive/kostra_inscription_report.py`"
 odkaz = "EXPERIMENTY.md#napis-latinkou-na-f66r-kostrou-kola-se-stavem-i130"
 
 [[fakt]]
@@ -2544,7 +2544,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Kostra kola se stavem nesloží nápis latinkou na f66r ani ze čtení písmeno po písmenu."
 cisla = "1 920 čtení v 41 vzorech rovnosti; kontrola 55 916 nalezeno / 0 minuto / 3 988 bez zasazení, kontrolní úloha 39/39"
-kontrola = "`scripts/kostra_inscription_variants.py`, `scripts/kostra_inscription_report.py --variants`"
+kontrola = "`scripts/archive/kostra_inscription_variants.py`, `scripts/archive/kostra_inscription_report.py --variants`"
 odkaz = "EXPERIMENTY.md#napis-latinkou-na-f66r-kostrou-kola-cteni-pismeno-po-pismenu-i131"
 
 [[fakt]]
@@ -2580,7 +2580,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Patro 2 kostry na malé mřížce, skupina 2 až 4: nic měřitelného, mřížka nerozhodne."
 cisla = "512 z 512 dílů, 1 530 konfigurací, nejvyšší pokrytí 0,4665 < 0,5; měřeno 0, vystupuje 0"
-kontrola = "podoba B, 5 nul; `scripts/kostra_p2v2_s8_g24_summary.py`"
+kontrola = "podoba B, 5 nul; `scripts/archive/kostra_p2v2_s8_g24_summary.py`"
 odkaz = "EXPERIMENTY.md#patro-2-kostry-na-male-mrizce-skupina-2-az-4-i142"
 
 [[fakt]]
@@ -2589,7 +2589,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Nerozhodnuto (26. 10., I199: kontrola tu prošla jen losováním cizích kusů mimo tabulku; „ne“ není informace o kole): kolo otočené jednou na stránku (skóre s3b, bez homofonů, pokrytí ≥ 0,4) rukopis nepřečte, žádný program nedosáhne prahu +0,15."
 cisla = "9 jazyků, 899 střípků, 27 016 programů s otočením: medián −0,017, MAD 0,023, p99 +0,055, max +0,145; s tabulkami 30 953, max +0,175 a +0,172"
-kontrola = "pokrytí 0,2 až 0,4 neprohledané; `scripts/hruba_s3b_family_check.py`, `data/hruba_s3b_page_check_run.txt`"
+kontrola = "pokrytí 0,2 až 0,4 neprohledané; `scripts/archive/hruba_s3b_family_check.py`, `data/hruba_s3b_page_check_run.txt`"
 odkaz = "EXPERIMENTY.md#kolo-otocene-jednou-na-stranku-rukopis-neprecte-skore-s3b-i143"
 
 [[fakt]]
@@ -2598,7 +2598,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Patro 2 kostry, míra v3, zařízení `k2c23copy4wholernearest`: rukopis se na kolo nerozvine líp než na zamíchaných kolech; posun pod dno zamíchaného textu nese pořadí slov přes švy, ne kolo."
 cisla = "nejlepší d rukopisu −0,080, nejlepší z každého nulového kola −0,100 až −0,078, p 0,83; dno d −0,014 až +0,068, medián +0,005; pod −0,014 rukopis ve 21 ze 40 konfigurací, nulová kola ve 31 ze 40"
-kontrola = "5 nulových kol, jedno zařízení; `scripts/kostra_unwind.py --measure v3`, `data/kostra_p2v3_k2c23copy4wholernearest_run.txt`"
+kontrola = "5 nulových kol, jedno zařízení; `scripts/archive/kostra_unwind.py --measure v3`, `data/kostra_p2v3_k2c23copy4wholernearest_run.txt`"
 odkaz = "EXPERIMENTY.md#patro-2-kostry-mira-v3-zarizeni-k2c23copy4wholernearest-i144"
 
 [[fakt]]
@@ -2634,7 +2634,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Nerozhodnuto (26. 10., I199: kontrola v režimu rukopisu by od F 0,4 neprošla; „nic nečte“ není informace o kole): hrubá síla s3b, otočení na stránku (page) a z předchozího slova (prevword k0, k1, km1), žádný program nečte, ani podle ranku, ani podle zisku."
 cisla = "A: top 20 podle ranku 13 z 540 programů nad prahem; nových v top 20 podle zisku 0 z 93; B (π-nula, 20 permutací míst): plánty 36 z 36, rukopis 22 ze 180 a 27 z 244, 11 až 12 %"
-kontrola = "práh čtení A ve většině buněk nepřejde (A je pro řídkou šifru slabé); `scripts/hruba_family_verdict_gain.py`, `scripts/lamac_verdict.py`"
+kontrola = "práh čtení A ve většině buněk nepřejde (A je pro řídkou šifru slabé); `scripts/archive/analysis/hruba_family_verdict_gain.py`, `scripts/lamac_verdict.py`"
 odkaz = "EXPERIMENTY.md#verdikt-s3b-pro-page-a-prevword-nic-necte-i148"
 
 [[fakt]]
@@ -2706,7 +2706,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Solver s naučeným pohybem kola (M1 tabulka posunů mezi slovy, M2 podle poslední jednotky slova před, M3a krok po znaku) je slabý; konec předchozího slova pohyb neřídí."
 cisla = "M1 nad koly, švem i místem 3 z 18 (ruka 1 0, ruka 2 1, ruka 3 2; zisk 0,037 až 0,040); M2 nad nulou švu ruka 2 1 ze 6, ruka 3 4 ze 6"
-kontrola = "kontrola M1, M2, M3a prošla, M3b ne (neběžel); `scripts/solver_kolo_motion.py`"
+kontrola = "kontrola M1, M2, M3a prošla, M3b ne (neběžel); `scripts/archive/solver_kolo_motion.py`"
 odkaz = "EXPERIMENTY.md#solver-s-naucenym-pohybem-kola-i156"
 
 [[fakt]]
@@ -2715,7 +2715,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Řada sedmnácti: `o l r k t` na místech 0, 1, 3, 6, 10 (trojúhelníková čísla) je vlastnost kola, ne textu; posuny 1, 3, 6, 10 solveru jsou dvojice `ol`, `or`, `ok`, `ot`."
 cisla = "posun 1 nese `ol` 90 až 98 %, 3 `or` 91 až 99 %, 6 `ok` 96 až 99 %, 10 `ot` 86 až 96 %; sada {1, 3, 6, 10} 0,173 až 0,206 proti mediánu 19 zamíchaných řad 0,148 až 0,182"
-kontrola = "kontrola najde zasazený rostoucí krok z +5,4 až +7,0; `scripts/row_shift_geometry.py`"
+kontrola = "kontrola najde zasazený rostoucí krok z +5,4 až +7,0; `scripts/archive/analysis/row_shift_geometry.py`"
 odkaz = "EXPERIMENTY.md#geometrie-rady-o-l-r-k-t-na-mistech-0-1-3-6-10-i157"
 
 [[fakt]]
@@ -2823,7 +2823,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Opakované řady slov a pořadí nad šev v abecedě kola (mění F18): ruka 2 se ani po srovnání mezer do rozsahu skutečných textů nedostane; pořadí nad šev je ještě menší."
 cisla = "ruce 1 / 2 / 3, mezery srovnané, prvních 10 000 slov, čtveřice z 1000: 0–0,8 / 4,3–5,1 / 0 (nula se zachovaným švem 0,1–0,5 / 2,2–2,5 / 0–0,2); v EVA se sloučenými volnými tvary 1,3 / 29,3 / 0,8"
-kontrola = "`scripts/canon_recount.py` oddíl 5 (funkce `order_beyond_seam.measure`, `repeats.covered`)"
+kontrola = "`scripts/archive/analysis/canon_recount.py` oddíl 5 (funkce `order_beyond_seam.measure`, `repeats.covered`)"
 
 [[fakt]]
 kod = "I170"
@@ -2831,7 +2831,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Délka slova v abecedě kola (mění A6 a A48): slova nejsou skoro stejně dlouhá a herbář A a B se délkou neliší; šev se liší dál."
 cisla = "B 4,52 ± 2,02 jednotky (rozptyl / průměr 0,45; EVA 4,50 ± 1,58, 0,35; zápisy přirozených slov 0,5–0,6), A 4,33 ± 1,91; herbář A / B (prvních 3 358 slov) délka 4,17 / 4,24"
-kontrola = "`scripts/canon_recount.py` oddíly 1 a 4, `data/canon_recount_run.txt`"
+kontrola = "`scripts/archive/analysis/canon_recount.py` oddíly 1 a 4, `data/canon_recount_run.txt`"
 
 [[fakt]]
 kod = "I171"
@@ -2839,7 +2839,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Míry znaků a slov z 5. a 6. 10. v abecedě kola: závěry DIVNE, PISARI a SIFRA drží kromě koncovek po rukách (a I169, I170); „ruce 2 a 3 mají málo koncovek“ platilo jen v EVA."
 cisla = "B (A): bity na znak 2,06–2,12 (2,27–2,33; EVA 1,89 / 2,16), různých slov v 20 000 3 884–3 967 (EVA 3 290; jazyky medián 3 442), entropie slova 9,5 (8,9 / 9,1), Zipf 0,77–0,80 (EVA 0,95)"
-kontrola = "`scripts/canon_recount.py`, `data/canon_recount_run.txt`; jedno pevné čtení na knihu"
+kontrola = "`scripts/archive/analysis/canon_recount.py`, `data/canon_recount_run.txt`; jedno pevné čtení na knihu"
 
 [[fakt]]
 kod = "I132"
@@ -2847,7 +2847,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Patro 3 kostry pozná latinku bez samohlásek jen s tichou sadou."
 cisla = "kontrola s `--silent vowels` 12 ze 13 švů (písmen správně 31 až 57 %), bez sady 0 ze 4 (2 až 13 %); detektor bez sady drží latinu jako jazyk i při vypadávání samohlásek 0,1 / 0,3 / 0,6 / 1"
-kontrola = "`scripts/kostra_alphabet.py --silent`, `scripts/silent_vowels_calibration.py`; zařízení `k2c23copy4wholernearest`, latina, nearest"
+kontrola = "`scripts/archive/kostra_alphabet.py --silent`, `scripts/archive/analysis/silent_vowels_calibration.py`; zařízení `k2c23copy4wholernearest`, latina, nearest"
 odkaz = "EXPERIMENTY.md#ticha-pismena-pro-patro-3-kostry-latinka-bez-samohlasek-i132"
 
 [[fakt]]
@@ -2892,7 +2892,7 @@ stav = "✖"
 sekce = "I"
 fakt = "Dvoufázové síto (vzorek textů vyřízne jádro před plným měřením) je nebezpečné."
 cisla = "94 jader (280 jádro × ruka, 105 projde): vzorek 12 textů s okrajem nejhorší procházející ruky vyřízne nejvýš 15 ze 175 padajících (~2 % textů); 1 písař × 3 jazyky × 1 F s okrajem 1 vyřízne 37 ze 105"
-kontrola = "checkpointy měření 1; `scripts/sieve_two_phase.py`, `data/sieve_two_phase_run.txt`"
+kontrola = "checkpointy měření 1; `scripts/archive/sieve_two_phase.py`, `data/sieve_two_phase_run.txt`"
 odkaz = "EXPERIMENTY.md#dvoufazove-sito-i176"
 
 [[fakt]]
@@ -2910,7 +2910,7 @@ stav = "✖"
 sekce = "I"
 fakt = "Inverzní síto bez klíče (text zpět strojem bez klíče, skóre vazba slov čtení): kontrola neprošla."
 cisla = "16 zasazených textů: vazba slov dá pravý stroj první v 0 z 16 (shodně v 10); pokrytí první mezi náhodnými 10 z 16, `cover_x` 6 z 16"
-kontrola = "přeživší z vadného měření 1; `scripts/inverse_sieve.py`, `data/inverse_sieve_check_run.txt`"
+kontrola = "přeživší z vadného měření 1; `scripts/archive/analysis/inverse_sieve.py`, `data/inverse_sieve_check_run.txt`"
 odkaz = "EXPERIMENTY.md#inverzni-sito-bez-klice-i178"
 
 [[fakt]]
@@ -2919,7 +2919,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Přeživší `l2xd` ruky 2 (6 jader s M11 jako řezem, měření 1): žádný ruku 2 nečte; čtení zpět 0,0 je slepé ke klíči."
 cisla = "`in3sign`: 10 buněk po jednom kusu, 9 z 19 písmen na sdílené buňce, slepé k pravidlu; čtení zpět 0,0 u 671 z 914 přeživších (615 slepých s < 19 buňkami)"
-kontrola = "u jader 1–3 a 5 nerozhodnuto; `scripts/hand2_survivor_read.py`"
+kontrola = "u jader 1–3 a 5 nerozhodnuto; `scripts/archive/analysis/hand2_survivor_read.py`"
 odkaz = "EXPERIMENTY.md#prezivsi-l2xd-ruky-2-i179"
 
 [[fakt]]

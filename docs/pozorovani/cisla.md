@@ -1,8 +1,8 @@
 # Čísla ve Voynichově rukopisu: kde by mohla být a jestli se tak chovají
 
-*Pozorování, 2. 10. 2026. Otázka RemoteFox: „Můžeme tam najít čísla? Na čísla bych čekal jiné znaky, nebo tak něco.“ Přepis `data/ZL3b-n.txt`, skeny `data/scans/`, dobové texty `data/period/`. Skript `scripts/numerals_hunt.py`, tabulka vzácných znaků `data/numerals_hunt.tsv`.*
+*Pozorování, 2. 10. 2026. Otázka RemoteFox: „Můžeme tam najít čísla? Na čísla bych čekal jiné znaky, nebo tak něco.“ Přepis `data/ZL3b-n.txt`, skeny `data/scans/`, dobové texty `data/period/`. Skript `scripts/archive/analysis/numerals_hunt.py`, tabulka vzácných znaků `data/numerals_hunt.tsv`.*
 
-Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/numerals_hunt.py` (celé asi 3 minuty; jednotlivé části: přidat `rare`, `columns`, `words` nebo `strokes`).
+Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/numerals_hunt.py` (celé asi 3 minuty; jednotlivé části: přidat `rare`, `columns`, `words` nebo `strokes`).
 
 ## Verdikt
 
@@ -254,7 +254,7 @@ Dávka by v receptu stála na stálém místě (typicky ke konci položky nebo p
 
 > !! **Vysoká priorita.** Sloupec na f49v a prstenec na f57v jsou jediná dvě místa v rukopisu, kde stojí řada jednotlivých značek v pevném pořadí, takže jsou to hlavní kandidáti na zapsané nastavení pomůcky (viz `docs/hypotezy_agenti/mechanismus.md`, [odkaz](../hypotezy_agenti/mechanismus.md)).
 
-*Pozorování na skenech, 2. 10. 2026. Skeny `data/scans/f49v.jpg` (1500 × 1926) a `data/scans/f57v.jpg` (3028 × 3769), přepis `data/ZL3b-n.txt`. Skript na pořadí: `scripts/column_ring_order.py`, spouští se z kořene projektu `uv run python scripts/column_ring_order.py`. Znak má na f49v 15 až 30 bodů, na f57v 40 až 80 bodů, takže kruh je čitelný mnohem lépe než sloupec.*
+*Pozorování na skenech, 2. 10. 2026. Skeny `data/scans/f49v.jpg` (1500 × 1926) a `data/scans/f57v.jpg` (3028 × 3769), přepis `data/ZL3b-n.txt`. Skript na pořadí: `scripts/archive/analysis/column_ring_order.py`, spouští se z kořene projektu `uv run python scripts/archive/analysis/column_ring_order.py`. Znak má na f49v 15 až 30 bodů, na f57v 40 až 80 bodů, takže kruh je čitelný mnohem lépe než sloupec.*
 
 **Krátká odpověď.** Zásoba tvarů je společná: pět ze šesti znaků řady `p o r y e ɔ` má v prstenci znak téhož tvaru, a sedí i jemnost, kterou jsem nečekal (sloupec i prstenec rozlišují „otazník“ `r` a „dvojku“ `@192;` jako dva různé znaky). Že je to táž řada, ale skeny nedokládají: obloučku `ɔ` v prstenci nic neodpovídá, společné znaky v prstenci nestojí vedle sebe (místa 1, 4 nebo 12, 9, 15, 16) a shoda pořadí „čtyři z pěti“ vyjde u 46 % všech možných pořadí šestice.
 

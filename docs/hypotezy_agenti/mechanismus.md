@@ -161,7 +161,7 @@ Zpět (počítá týž skript): `ACUAUITAEBISINDIEH`; lichý počet písmen se d
 
 **Co vyrobí.** Stavbu slova ze tří částí, šev, oblibu koncovek po arších napříč jádry, totéž slovo u různých věcí a tutéž věc pokaždé jinak, text, který [záměna znak za písmeno](docs/archiv/HYPOTEZY_2026-10-13.md#zamena-pismen-kazde-pismeno-jazyka-ma-svuj-znak) nerozlomí. Slovo ze dvou písmen umí nejvýš 18 × 18 = 324 různých slov.
 
-**Co změřeno.** Kotoučem bylo zapsáno 574 srovnávacích textů (`scripts/disc_cipher.py`, `data/disc_cipher_run.txt`). Kolik jádro slova říká o jádru dalšího slova: medián 0,088 bitu, nejméně 0,008, u 5 % textů do 0,027, nejvýš 0,574; rukopis 0,000 (A) až 0,003 (B) a tak nízko se nedostal žádný text. Tatáž písmena zamíchaná před zápisem dají 0,000, míra tedy měří pořadí písmen. V rodině šifer (oddíl g, „dvojice písmen“, 63 textů): fakta 13, návaznost slov 0,151, jader 0,055, koncovka → jádro 0,022, čtyři jádra 50 %, délka 1,81.
+**Co změřeno.** Kotoučem bylo zapsáno 574 srovnávacích textů (`scripts/archive/disc_cipher.py`, `data/disc_cipher_run.txt`). Kolik jádro slova říká o jádru dalšího slova: medián 0,088 bitu, nejméně 0,008, u 5 % textů do 0,027, nejvýš 0,574; rukopis 0,000 (A) až 0,003 (B) a tak nízko se nedostal žádný text. Tatáž písmena zamíchaná před zápisem dají 0,000, míra tedy měří pořadí písmen. V rodině šifer (oddíl g, „dvojice písmen“, 63 textů): fakta 13, návaznost slov 0,151, jader 0,055, koncovka → jádro 0,022, čtyři jádra 50 %, délka 1,81.
 
 **Test T1: je „počasí“ archu poloha na kruhu?** Kotouč čeká, že archy popsané podíly 16 koncovek leží v rovině prvních dvou hlavních os na prstenci a že existuje jedno kruhové pořadí koncovek, ve kterém má každý arch zvýšené koncovky v jednom souvislém oblouku. Text bez obsahu (`gen_e`, `gen_d`) čeká nezávislé obliby, tedy mrak bez prstence a bez pořadí. Měří `scripts/todo_mechanism.py t1`, výpis `data/todo_mechanism_run.txt`: síla os proti slovům rozdaným náhodně, prstenec (rozptyl vzdálenosti od středu dělený střední vzdáleností; prstenec je nízko, mrak kolem 0,5), oblouk (podíl odložených archů, jejichž zvýšené koncovky tvoří jeden oblouk v pořadí nalezeném na druhé polovině) a sousedé na kruhu (korelace oblib). Vedle rukopisu tři zasazené podoby se stejnými velikostmi jednotek a rozptylem: kotouč s okénkem 4, rodiny (čtyři skupiny koncovek se společnou oblibou), zvyky (každá koncovka zvlášť). V závorce směrodatná odchylka deseti běhů, za lomítkem odchylky nad náhodnými pořadími.
 
@@ -270,7 +270,7 @@ Deset žen na f80r jako položky 31 až 35 místního seznamu: stejná „desít
 
 ![f80r: deset popisků nad řadou žen v lázních, očíslované](../../images/popisky/f80r.jpg)
 
-**Co vyrobí.** To, co žádný jazyk nemá: 1,8 až 2,0 bitu na znak, málo konců na kmeni, nulovou návaznost, 9 bitů na slovo (změřeno na [římských číslicích](../../EXPERIMENTY.md#text-z-cisel-psanych-rimskymi-cislicemi), FAKTA oddíl L, `scripts/numerals.py`). Totéž slovo u různých věcí je u čísel samozřejmost, častá malá čísla dají těžkou hlavu.
+**Co vyrobí.** To, co žádný jazyk nemá: 1,8 až 2,0 bitu na znak, málo konců na kmeni, nulovou návaznost, 9 bitů na slovo (změřeno na [římských číslicích](../../EXPERIMENTY.md#text-z-cisel-psanych-rimskymi-cislicemi), FAKTA oddíl L, `scripts/archive/numerals.py`). Totéž slovo u různých věcí je u čísel samozřejmost, častá malá čísla dají těžkou hlavu.
 
 **Co změřeno.** Proti: popisky se v jednom prstenci opakují (`okaly` třikrát v prstenci f72r2) a nepočítají ani při neznámém začátku a směru (I15, I18); sousední slova nepočítají (F19); jádro o koncovce ví 0,85 bitu, řády čísla o sobě nevědí nic (G10); oblíbená koncovka archu napříč jádry by znamenala stejné jednotky ze všech desítek; šev u čísel není z čeho. Text stránky se na vzácné popisky neodkazuje: z 24 vzácných popisků postav není na vlastní stránce žádný (I13). Test T7 (skupina d) čeká u tříd nebo hodnot víc shod mezi popisky jedné kresby, než dá losování ze stránky; vyšlo jich míň.
 
@@ -794,7 +794,7 @@ AQUA: čtvrtina 1 -> v r l v; čtvrtina 2 -> k x l k; čtvrtina 3 -> s d otodal 
 **Výsledek.**
 
 1. **Řádky pod stejným znakem** (`data/todo_mechanism_run.txt`, oddíl t5). Na f49v mají o něco podobnější profil koncovek (0,537 proti 0,463, p 0,07); jádra (p 0,25) ani první slovo (p 0,62) ne. Test má na 26 řádcích malou sílu: zasazený vliv znaku vidí s jistotou, jen když určuje aspoň polovinu slov řádku. Na f76r nic (p 0,99 a 0,89); na f66r znaky s řádky spárovat nejde (34 znaků vedle 20 řádků).
-2. **Je sloupec písmeno ze začátku řádku, napsané stranou?** (`scripts/margin_key.py`, `data/margin_key_run.txt`). Řádky f49v začínají na `y`, `d` nebo `s` jen ve 12 % (stránky téže ruky medián 38 %, níž jen 5 z 88), přísnější míra rozdíl neukazuje (46 % proti 47 %).
+2. **Je sloupec písmeno ze začátku řádku, napsané stranou?** (`scripts/archive/analysis/margin_key.py`, `data/margin_key_run.txt`). Řádky f49v začínají na `y`, `d` nebo `s` jen ve 12 % (stránky téže ruky medián 38 %, níž jen 5 z 88), přísnější míra rozdíl neukazuje (46 % proti 47 %).
 3. **Říká značka něco o obsahu řádku?** (`scripts/column_f49v.py`, `data/column_f49v_run.txt`). Nic: nejlepší shoda (`oke` v prvním slově 4 z 5 řádků pod `y`) vyjde stejně silná i při zamíchaných značkách v 600 z 5 000 případů.
 4. **Značka jako konec předchozího slova** pro první slovo řádku: neplatí, test měl sílu 59 až 93 % (`docs/pozorovani/dluzne_testy.md`, test 1).
 5. **Řádky rukopisu podle prvního písmene** se za prvním slovem neliší (skupina c, „Řádky podle prvního písmene“).
@@ -881,7 +881,7 @@ Zamíchaný rukopis dá −0,005 až 0,010; stroje, které značkou klíčují, 
 
 ### Řádky podle prvního písmene (změřeno)
 
-Liší se slova v řádku podle toho, jakým písmenem řádek začíná? Řádky odstavcového textu (aspoň tři slova) jsou rozdělené podle prvního znaku; v každé skupině se počítá, jak často mají slova ZA prvním slovem nejčastější koncovky, jádra a začátky `qo-` a `o-`, proti všem řádkům téže ruky. Přerozdělení: první znaky se tisíckrát rozdají znovu mezi řádky téže stránky. Skript `scripts/line_groups.py`, výpis `data/line_groups_run.txt`. Ruka 1:
+Liší se slova v řádku podle toho, jakým písmenem řádek začíná? Řádky odstavcového textu (aspoň tři slova) jsou rozdělené podle prvního znaku; v každé skupině se počítá, jak často mají slova ZA prvním slovem nejčastější koncovky, jádra a začátky `qo-` a `o-`, proti všem řádkům téže ruky. Přerozdělení: první znaky se tisíckrát rozdají znovu mezi řádky téže stránky. Skript `scripts/archive/analysis/line_groups.py`, výpis `data/line_groups_run.txt`. Ruka 1:
 
 ```
      group  lines      -y    -dy   -edy  -aiin   -ain    -ol    -or    -al    -ar      -      k      t     ch     sh    qo-     o-  words
@@ -920,7 +920,7 @@ Kontrola, kde písmeno opravdu posouvá koncovky slov za prvním slovem (tytéž
 
 **Nenastavuje.** Základ prvního slova (slovo bez písmena navíc) je obyčejné slovo z vnitřku řádku beze stopy po písmenu a písmeno se k němu vybírá podle jeho prvních jednoho dvou znaků, s volností mezi dvěma třemi písmeny, kterou nic dalšího neřídí.
 
-Kdyby písmeno nastavovalo pomůcku pro první slovo, nechalo by v základu stopu i mimo jeho začátek (koncovka, počet `e`, délka). Skript `scripts/line_letter.py`, výpis `data/line_letter_run.txt`; ruce 1, 2, 3 zvlášť, řádky aspoň o třech slovech. Písmeno + základ se čte kritériem ze `scripts/extra_letter.py` (první slovo začíná `y`, `d`, `s` nebo `o` a slovo bez prvního znaku je uvnitř řádků aspoň třikrát a častější než celé slovo); koncovka je zadní kus podle `scripts/word_parts.py`. Základ se srovnává se slovy uvnitř řádku se stejným prvním znakem: základ `kal` po `y` proti slovům `kal…`, ne proti `qokal`/`okal` (od slov bez předpony je vzdálen 0,19 / 0,16 / 0,16, od slov `qo-`/`o-` + týž začátek 0,44 / 0,36 / 0,38). Kritérium samo vybírá podle koncovky (`daiin` je uvnitř častější než `aiin`, takže `d` + `aiin` se nepřečte), proto rozhoduje srovnání (iii): základ na začátku řádku proti základu uvnitř řádku čtenému týmž kritériem, se stejným písmenem a prvním znakem. Zasazený signál posune koncovky základů klíčem podle písmene, u všech nebo u čtvrtiny.
+Kdyby písmeno nastavovalo pomůcku pro první slovo, nechalo by v základu stopu i mimo jeho začátek (koncovka, počet `e`, délka). Skript `scripts/archive/analysis/line_letter.py`, výpis `data/line_letter_run.txt`; ruce 1, 2, 3 zvlášť, řádky aspoň o třech slovech. Písmeno + základ se čte kritériem ze `scripts/extra_letter.py` (první slovo začíná `y`, `d`, `s` nebo `o` a slovo bez prvního znaku je uvnitř řádků aspoň třikrát a častější než celé slovo); koncovka je zadní kus podle `scripts/word_parts.py`. Základ se srovnává se slovy uvnitř řádku se stejným prvním znakem: základ `kal` po `y` proti slovům `kal…`, ne proti `qokal`/`okal` (od slov bez předpony je vzdálen 0,19 / 0,16 / 0,16, od slov `qo-`/`o-` + týž začátek 0,44 / 0,36 / 0,38). Kritérium samo vybírá podle koncovky (`daiin` je uvnitř častější než `aiin`, takže `d` + `aiin` se nepřečte), proto rozhoduje srovnání (iii): základ na začátku řádku proti základu uvnitř řádku čtenému týmž kritériem, se stejným písmenem a prvním znakem. Zasazený signál posune koncovky základů klíčem podle písmene, u všech nebo u čtvrtiny.
 
 **1. Základ proti slovům uvnitř.** Vzdálenost rozdělení koncovek nad přerozdělením značek „první slovo“ a „uvnitř“ mezi slova téže stránky se stejným prvním znakem; v závorce kolikrát z 1 000 vyjde aspoň tolik.
 
@@ -1730,7 +1730,7 @@ Míra „slovo = slovo textu“ ani nepotvrdí, ani nevyvrátí: poměr 1,18 dá
 | slova textů, medián 50 | −0,94 (−1,25 až −0,39) | 22 % | 57 % (19 až 89) | 3 442 |
 | slabiky textů, medián 50 | −1,01 (−1,90 až −0,71) | 24 % | 32 % (17 až 55) | 1 114 |
 
-Podíl jednou stojících je u slov blíž rukopisu než u slabik ve 49 textech z 50, počet různých ve 37 z 50; sklon a deset nejčastějších nerozliší. Slovník rukopisu je slovník slov, ne slabik; to platí pro text, jak je psán (po rozdělení slitých slov viz C10). Malé kotouče s jedním nastavením na slabiku dají 794 různých slov a 13 % jednou, kotouč bez otáčení se slovem textu 3 425 a 57 % (`scripts/vocabulary_of_discs.py`, `data/vocabulary_of_discs_run.txt`).
+Podíl jednou stojících je u slov blíž rukopisu než u slabik ve 49 textech z 50, počet různých ve 37 z 50; sklon a deset nejčastějších nerozliší. Slovník rukopisu je slovník slov, ne slabik; to platí pro text, jak je psán (po rozdělení slitých slov viz C10). Malé kotouče s jedním nastavením na slabiku dají 794 různých slov a 13 % jednou, kotouč bez otáčení se slovem textu 3 425 a 57 % (`scripts/archive/analysis/vocabulary_of_discs.py`, `data/vocabulary_of_discs_run.txt`).
 
 ### Popisky jako jména (změřeno)
 

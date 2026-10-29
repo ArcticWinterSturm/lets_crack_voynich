@@ -39,7 +39,7 @@ Znak vedle slova není nastavení kola, ze kterého se slovo přečte, na žádn
 
 ## Soubory a kódy
 
-- Scripty: `scripts/wheel_pair_solver.py`, `scripts/wheel_pair_solver_null.py`.
+- Scripty: `scripts/archive/wheel_pair_solver.py`, `scripts/archive/wheel_pair_solver_null.py`.
 - Výpisy: `data/wheel_pair_solver_run.txt`, `data/wheel_pair_solver_null_run.txt`.
 - FAKTA: I100 v [tabulkách měření](../FAKTA.md).
 - Zápis: [nastavení kola podle znaku](../../remotefox/remotefox_analyza_kola_pokusy.md#vyrabi-nektere-nastaveni-kola-podle-znaku-slovo-vedle-nej).

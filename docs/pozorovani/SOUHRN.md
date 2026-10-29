@@ -1,6 +1,6 @@
 # Čtení očima — souhrn napříč díly (2. 10. 2026)
 
-[Sedm čtenářů](../../EXPERIMENTY.md#sedm-ctenaru-cteni-ocima) (sub-agenti), každý jeden díl rukopisu v syrové EVA (`data/cteni/cast_N.txt`, generuje `scripts/reading_files.py`), jen čtení po 150 řádcích, bez počítání. Jejich zápisy: `cast_1.md` až `cast_7.md`. Tady je, co vidělo víc čtenářů nezávisle, co jen jeden, a co se jim při čtení rozbilo. „Četnosti“ jsou dojmy ze čtení, ne čísla. Namátkou ověřeno 30 citovaných řádků proti čtecím souborům: všechny sedí.
+[Sedm čtenářů](../../EXPERIMENTY.md#sedm-ctenaru-cteni-ocima) (sub-agenti), každý jeden díl rukopisu v syrové EVA (`data/cteni/cast_N.txt`, generuje `scripts/archive/reading_files.py`), jen čtení po 150 řádcích, bez počítání. Jejich zápisy: `cast_1.md` až `cast_7.md`. Tady je, co vidělo víc čtenářů nezávisle, co jen jeden, a co se jim při čtení rozbilo. „Četnosti“ jsou dojmy ze čtení, ne čísla. Namátkou ověřeno 30 citovaných řádků proti čtecím souborům: všechny sedí.
 
 Známá vada: v dílu 6 (f106r–f113v) chyběly ve čtecím souboru prázdné řádky mezi odstavci; čtenář hranice odhadoval.
 

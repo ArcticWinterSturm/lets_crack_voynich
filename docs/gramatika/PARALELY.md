@@ -1,6 +1,6 @@
 # Paralelní místa
 
-Řada slov, která stojí na jednom místě rukopisu a na jiném se vrací s drobnou změnou. Hledat je byl nápad RemoteFox (2. 10. 2026): „tahle struktura slov je tady a pak se opakuje tady, akorát se změnilo tohle“. Stránku generuje `scripts/parallels.py`; ručně needitovat.
+Řada slov, která stojí na jednom místě rukopisu a na jiném se vrací s drobnou změnou. Hledat je byl nápad RemoteFox (2. 10. 2026): „tahle struktura slov je tady a pak se opakuje tady, akorát se změnilo tohle“. Stránku generuje `scripts/archive/analysis/parallels.py`; ručně needitovat.
 
 ## Jak se hledá
 
@@ -27,7 +27,7 @@ Kolem váhy 20 je víc než polovina míst taková, jaká vyjdou i ze zamíchan�
 
 ## Co je na nich vidět
 
-Všechno níže je spočítané v `scripts/todo_parallels.py` (2. 10. 2026) proti třem kontrolám: skutečným textům, textu bez obsahu a zamíchaným stránkám.
+Všechno níže je spočítané v `scripts/archive/analysis/todo_parallels.py` (2. 10. 2026) proti třem kontrolám: skutečným textům, textu bez obsahu a zamíchaným stránkám.
 
 - **Paralel je málo.** Stejné hledání na dvaceti skutečných textech stejné délky (herbáře, receptáře, lékařské spisy, kázání, kroniky; latina, řečtina, arabština, čínština a další) dá proti vlastnímu zamíchání dvacetkrát víc míst (nejméně 6,5×); rukopis 1,6×. Platearius má nad vahou 28 míst 717, rukopis 14.
 - **Nejsou doslovné.** Ve skutečných textech je mezi shodnými slovy paralely 85–97 % doslova stejných a nejdelší doslovná řada má typicky 13 slov. V rukopisu je doslova stejných 53 % a nejdelší řada má čtyři slova (jediná: `ol shedy qokedy qokeedy` na f75v.47 a f84r.22, z běžných slov; zamíchaný text vyrobí taky jednu). Formule typu „vezmi … po … dej“ tu nejsou.

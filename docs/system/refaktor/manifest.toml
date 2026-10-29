@@ -781,7 +781,7 @@ duvod = "kanonická čtečka podle skillu voynich (Kanon, bod 3), ale živý kó
 posledni_zmena = "2026-10-19"
 importuji = 15
 importuji_z = ["archive", "archive/analysis"]
-testy = ["tests/box/test_sources_parity.py", "tests/test_bench_reading.py", "tests/test_fingerprints.py", "tests/test_fingerprints_units.py"]
+testy = ["tests/box/test_sources_parity.py", "tests/archive/test_bench_reading.py", "tests/test_fingerprints.py", "tests/test_fingerprints_units.py"]
 hranicni = true
 
 [[skript]]
@@ -921,7 +921,7 @@ duvod = "mrtvá rodina lamačů (hrubá síla, síto, kostra, solver, starý lam
 posledni_zmena = "2026-10-24"
 importuji = 2
 importuji_z = ["archive", "archive/analysis"]
-testy = ["tests/test_inverse_sieve.py"]
+testy = ["tests/archive/test_inverse_sieve.py"]
 
 [[skript]]
 jmeno = "inverse_native_lib.py"
@@ -930,7 +930,7 @@ duvod = "mrtvá rodina lamačů (hrubá síla, síto, kostra, solver, starý lam
 posledni_zmena = "2026-10-24"
 importuji = 1
 importuji_z = ["archive"]
-testy = ["tests/test_inverse_sieve.py"]
+testy = ["tests/archive/test_inverse_sieve.py"]
 
 [[skript]]
 jmeno = "j_cipher.py"
@@ -954,7 +954,7 @@ duvod = "mrtvá rodina lamačů (hrubá síla, síto, kostra, solver, starý lam
 posledni_zmena = "2026-10-21"
 importuji = 18
 importuji_z = ["archive", "archive/analysis"]
-testy = ["tests/test_bench_reading.py", "tests/test_kostra.py", "tests/test_kostra_alphabet.py", "tests/test_kostra_gate.py", "tests/test_kostra_identity_check.py", "tests/test_kostra_page_setting_check.py", "tests/test_kostra_subst.py"]
+testy = ["tests/archive/test_bench_reading.py", "tests/archive/test_kostra.py", "tests/archive/test_kostra_alphabet.py", "tests/archive/test_kostra_gate.py", "tests/archive/test_kostra_identity_check.py", "tests/archive/test_kostra_page_setting_check.py", "tests/archive/test_kostra_subst.py"]
 
 [[skript]]
 jmeno = "kostra_alphabet.py"
@@ -964,7 +964,7 @@ posledni_zmena = "2026-10-21"
 importuji = 4
 importuji_z = ["archive", "archive/analysis"]
 pool = ["kostra_p3"]
-testy = ["tests/test_kostra.py", "tests/test_kostra_alphabet.py", "tests/test_kostra_sieve.py"]
+testy = ["tests/archive/test_kostra.py", "tests/archive/test_kostra_alphabet.py", "tests/archive/test_kostra_sieve.py"]
 fakta = ["I132"]
 
 [[skript]]
@@ -990,7 +990,7 @@ posledni_zmena = "2026-10-19"
 importuji = 11
 importuji_z = ["archive", "archive/analysis"]
 pool = ["kostra_p1"]
-testy = ["tests/test_kostra.py"]
+testy = ["tests/archive/test_kostra.py"]
 
 [[skript]]
 jmeno = "kostra_gate.py"
@@ -999,7 +999,7 @@ duvod = "mrtvá rodina lamačů (hrubá síla, síto, kostra, solver, starý lam
 posledni_zmena = "2026-10-19"
 importuji = 1
 importuji_z = ["archive"]
-testy = ["tests/test_bench_reading.py", "tests/test_kostra_gate.py"]
+testy = ["tests/archive/test_bench_reading.py", "tests/archive/test_kostra_gate.py"]
 
 [[skript]]
 jmeno = "kostra_gate_summary.py"
@@ -1014,7 +1014,7 @@ cil = "archive"
 duvod = "mrtvá rodina lamačů (hrubá síla, síto, kostra, solver, starý lamač)"
 posledni_zmena = "2026-10-21"
 importuji = 0
-testy = ["tests/test_kostra_identity_check.py"]
+testy = ["tests/archive/test_kostra_identity_check.py"]
 
 [[skript]]
 jmeno = "kostra_inscription.py"
@@ -1024,7 +1024,7 @@ posledni_zmena = "2026-10-22"
 importuji = 6
 importuji_z = ["archive", "archive/analysis"]
 pool = ["kostra_p4"]
-testy = ["tests/test_kostra.py", "tests/test_kostra_subst.py"]
+testy = ["tests/archive/test_kostra.py", "tests/archive/test_kostra_subst.py"]
 fakta = ["I130"]
 
 [[skript]]
@@ -1051,7 +1051,7 @@ posledni_zmena = "2026-10-22"
 importuji = 4
 importuji_z = ["archive", "archive/analysis"]
 pool = ["kostra_p4s", "kostra_p4c"]
-testy = ["tests/test_kostra_subst.py"]
+testy = ["tests/archive/test_kostra_subst.py"]
 fakta = ["I150", "I164"]
 
 [[skript]]
@@ -1062,7 +1062,7 @@ posledni_zmena = "2026-10-22"
 importuji = 5
 importuji_z = ["archive", "archive/analysis"]
 pool = ["kostra_p4v"]
-testy = ["tests/test_kostra_subst.py"]
+testy = ["tests/archive/test_kostra_subst.py"]
 fakta = ["I131"]
 
 [[skript]]
@@ -1080,7 +1080,7 @@ duvod = "mrtvá rodina lamačů (hrubá síla, síto, kostra, solver, starý lam
 posledni_zmena = "2026-10-20"
 importuji = 1
 importuji_z = ["archive"]
-testy = ["tests/test_kostra_unwind.py"]
+testy = ["tests/archive/test_kostra_unwind.py"]
 
 [[skript]]
 jmeno = "kostra_p2v2_s8_g24_summary.py"
@@ -1104,7 +1104,7 @@ cil = "archive"
 duvod = "mrtvá rodina lamačů (hrubá síla, síto, kostra, solver, starý lamač)"
 posledni_zmena = "2026-10-21"
 importuji = 0
-testy = ["tests/test_kostra_page_setting_check.py"]
+testy = ["tests/archive/test_kostra_page_setting_check.py"]
 
 [[skript]]
 jmeno = "kostra_sieve.py"
@@ -1114,7 +1114,7 @@ posledni_zmena = "2026-10-21"
 importuji = 1
 importuji_z = ["archive"]
 pool = ["kostra_p2v4"]
-testy = ["tests/test_kostra_sieve.py"]
+testy = ["tests/archive/test_kostra_sieve.py"]
 
 [[skript]]
 jmeno = "kostra_unwind.py"
@@ -1124,7 +1124,7 @@ posledni_zmena = "2026-10-21"
 importuji = 8
 importuji_z = ["archive"]
 pool = ["kostra_p2"]
-testy = ["tests/test_kostra_identity_check.py", "tests/test_kostra_unwind.py"]
+testy = ["tests/archive/test_kostra_identity_check.py", "tests/archive/test_kostra_unwind.py"]
 fakta = ["I144"]
 
 [[skript]]
@@ -1143,7 +1143,7 @@ posledni_zmena = "2026-10-27"
 importuji = 42
 importuji_z = ["archive", "archive/analysis", "box/report", "box/sources", "bruteforcers/geo_readback", "toplevel"]
 pool = ["(default)"]
-testy = ["tests/box/test_report_progress.py", "tests/test_bundle_subdir.py", "tests/test_key_cap.py", "tests/test_kostra.py", "tests/test_label_readback.py", "tests/test_lamac.py", "tests/test_lamac_hruba_s3.py", "tests/test_lamac_jednotky.py", "tests/test_lamac_kolo.py", "tests/test_lamac_queue.py", "tests/test_sito_stateful.py", "tests/test_solver_kolo.py", "tests/test_solver_kolo_motion.py"]
+testy = ["tests/box/test_report_progress.py", "tests/test_bundle_subdir.py", "tests/test_key_cap.py", "tests/archive/test_kostra.py", "tests/test_label_readback.py", "tests/test_lamac.py", "tests/test_lamac_hruba_s3.py", "tests/archive/test_lamac_jednotky.py", "tests/test_lamac_kolo.py", "tests/test_lamac_queue.py", "tests/test_sito_stateful.py", "tests/test_solver_kolo.py", "tests/archive/test_solver_kolo_motion.py"]
 fakta = ["I115", "I117"]
 hranicni = true
 vytahnout = { "box/job" = ["bundle_file", "machine_name", "pid_alive", "pull_checkpoint", "push_checkpoint_bytes", "put_status"] }
@@ -1155,7 +1155,7 @@ duvod = "vstup mrtvé rodiny poolu (f66r_stateful), fronta smazaná"
 posledni_zmena = "2026-10-26"
 importuji = 0
 pool = ["f66r_stateful"]
-testy = ["tests/test_lamac_f66r.py"]
+testy = ["tests/archive/test_lamac_f66r.py"]
 fakta = ["I129"]
 
 [[skript]]
@@ -1166,7 +1166,7 @@ posledni_zmena = "2026-10-26"
 importuji = 9
 importuji_z = ["archive", "archive/analysis"]
 pool = ["hruba"]
-testy = ["tests/test_key_cap.py", "tests/test_lamac_hruba.py", "tests/test_lamac_hruba_prevring.py", "tests/test_lamac_hruba_resplit.py", "tests/test_lamac_hruba_s3.py", "tests/test_lamac_hruba_turns.py", "tests/test_lamac_queue.py", "tests/test_wheel_programs.py", "tests/test_word_link.py"]
+testy = ["tests/test_key_cap.py", "tests/test_lamac_hruba.py", "tests/test_lamac_hruba_prevring.py", "tests/archive/test_lamac_hruba_resplit.py", "tests/test_lamac_hruba_s3.py", "tests/test_lamac_hruba_turns.py", "tests/test_lamac_queue.py", "tests/test_wheel_programs.py", "tests/test_word_link.py"]
 fakta = ["I120", "I153", "I199"]
 
 [[skript]]
@@ -1193,7 +1193,7 @@ cil = "archive"
 duvod = "mrtvá rodina lamačů (hrubá síla, síto, kostra, solver, starý lamač)"
 posledni_zmena = "2026-10-17"
 importuji = 0
-testy = ["tests/test_lamac_hruba_resplit.py"]
+testy = ["tests/archive/test_lamac_hruba_resplit.py"]
 
 [[skript]]
 jmeno = "lamac_jadro.py"
@@ -1202,7 +1202,7 @@ duvod = "vstup mrtvé rodiny poolu (jadro), fronta smazaná"
 posledni_zmena = "2026-10-15"
 importuji = 0
 pool = ["jadro"]
-testy = ["tests/test_lamac_jadro.py"]
+testy = ["tests/archive/test_lamac_jadro.py"]
 fakta = ["I121"]
 
 [[skript]]
@@ -1212,7 +1212,7 @@ duvod = "vstup mrtvé rodiny poolu (jednotky), fronta smazaná"
 posledni_zmena = "2026-10-14"
 importuji = 0
 pool = ["jednotky"]
-testy = ["tests/test_lamac_jednotky.py"]
+testy = ["tests/archive/test_lamac_jednotky.py"]
 
 [[skript]]
 jmeno = "lamac_kolo.py"
@@ -1222,7 +1222,7 @@ posledni_zmena = "2026-10-20"
 importuji = 31
 importuji_z = ["analysis/kolo", "analysis/lavice", "archive", "archive/analysis", "box/language"]
 pool = ["kolo"]
-testy = ["tests/box/test_sources_parity.py", "tests/test_f66r_stateful_wheel.py", "tests/test_key_cap.py", "tests/test_lamac_hruba.py", "tests/test_lamac_hruba_prevring.py", "tests/test_lamac_hruba_s3.py", "tests/test_lamac_hruba_turns.py", "tests/test_lamac_kolo.py", "tests/test_lamac_sito.py", "tests/test_lamac_solver.py", "tests/test_lamac_teorie.py", "tests/test_reverzni_solver.py", "tests/test_sieve_speedups.py", "tests/test_sito_check.py", "tests/test_wheel_programs.py"]
+testy = ["tests/box/test_sources_parity.py", "tests/test_f66r_stateful_wheel.py", "tests/test_key_cap.py", "tests/test_lamac_hruba.py", "tests/test_lamac_hruba_prevring.py", "tests/test_lamac_hruba_s3.py", "tests/test_lamac_hruba_turns.py", "tests/test_lamac_kolo.py", "tests/test_lamac_sito.py", "tests/archive/test_lamac_solver.py", "tests/test_lamac_teorie.py", "tests/archive/test_reverzni_solver.py", "tests/test_sieve_speedups.py", "tests/test_sito_check.py", "tests/test_wheel_programs.py"]
 vytahnout = { "box/wheel" = ["load_rings"] }
 
 [[skript]]
@@ -1280,7 +1280,7 @@ posledni_zmena = "2026-10-26"
 importuji = 17
 importuji_z = ["archive", "archive/analysis"]
 pool = ["sito"]
-testy = ["tests/test_key_cap.py", "tests/test_lamac_hruba.py", "tests/test_lamac_hruba_prevring.py", "tests/test_lamac_hruba_s3.py", "tests/test_lamac_hruba_turns.py", "tests/test_lamac_sito.py", "tests/test_reverzni_solver.py", "tests/test_sieve_speedups.py", "tests/test_sito_check.py"]
+testy = ["tests/test_key_cap.py", "tests/test_lamac_hruba.py", "tests/test_lamac_hruba_prevring.py", "tests/test_lamac_hruba_s3.py", "tests/test_lamac_hruba_turns.py", "tests/test_lamac_sito.py", "tests/archive/test_reverzni_solver.py", "tests/test_sieve_speedups.py", "tests/test_sito_check.py"]
 fakta = ["I122", "I124"]
 
 [[skript]]
@@ -1307,7 +1307,7 @@ duvod = "vstup mrtvé rodiny poolu (solver), fronta smazaná"
 posledni_zmena = "2026-10-26"
 importuji = 0
 pool = ["solver"]
-testy = ["tests/test_lamac_solver.py"]
+testy = ["tests/archive/test_lamac_solver.py"]
 fakta = ["I126"]
 
 [[skript]]
@@ -1560,7 +1560,7 @@ duvod = "mrtvá rodina lamačů (hrubá síla, síto, kostra, solver, starý lam
 posledni_zmena = "2026-10-16"
 importuji = 1
 importuji_z = ["archive"]
-testy = ["tests/test_lamac_solver.py", "tests/test_reverzni_solver.py"]
+testy = ["tests/archive/test_lamac_solver.py", "tests/archive/test_reverzni_solver.py"]
 fakta = ["I126"]
 
 [[skript]]
@@ -1570,7 +1570,7 @@ duvod = "vstup mrtvé rodiny poolu (seam_constraints), fronta smazaná"
 posledni_zmena = "2026-10-18"
 importuji = 0
 pool = ["seam_constraints"]
-testy = ["tests/test_seam_constraints.py"]
+testy = ["tests/archive/test_seam_constraints.py"]
 
 [[skript]]
 jmeno = "sieve_axes.py"
@@ -1579,7 +1579,7 @@ duvod = "mrtvá rodina lamačů (hrubá síla, síto, kostra, solver, starý lam
 posledni_zmena = "2026-10-26"
 importuji = 14
 importuji_z = ["archive", "archive/analysis"]
-testy = ["tests/test_inverse_sieve.py", "tests/test_native_sieve.py", "tests/test_sieve.py", "tests/test_sieve_alphabet.py", "tests/test_sieve_floors23_lazy.py", "tests/test_sieve_lmreader.py", "tests/test_sieve_pool.py", "tests/test_sieve_pool_m3.py", "tests/test_sieve_pool_m4.py", "tests/test_sieve_span.py", "tests/test_sieve_twins.py"]
+testy = ["tests/archive/test_inverse_sieve.py", "tests/test_native_sieve.py", "tests/test_sieve.py", "tests/archive/test_sieve_alphabet.py", "tests/test_sieve_floors23_lazy.py", "tests/test_sieve_lmreader.py", "tests/test_sieve_pool.py", "tests/test_sieve_pool_m3.py", "tests/test_sieve_pool_m4.py", "tests/test_sieve_span.py", "tests/test_sieve_twins.py"]
 
 [[skript]]
 jmeno = "sieve_check.json"
@@ -1655,7 +1655,7 @@ posledni_zmena = "2026-10-27"
 importuji = 11
 importuji_z = ["archive", "archive/analysis"]
 pool = ["sieve_pool"]
-testy = ["tests/test_native_sieve.py", "tests/test_sieve_alphabet.py", "tests/test_sieve_floors23_lazy.py", "tests/test_sieve_lmreader.py", "tests/test_sieve_pool.py", "tests/test_sieve_pool_m3.py", "tests/test_sieve_pool_m4.py", "tests/test_sieve_span.py", "tests/test_sieve_twins.py"]
+testy = ["tests/test_native_sieve.py", "tests/archive/test_sieve_alphabet.py", "tests/test_sieve_floors23_lazy.py", "tests/test_sieve_lmreader.py", "tests/test_sieve_pool.py", "tests/test_sieve_pool_m3.py", "tests/test_sieve_pool_m4.py", "tests/test_sieve_span.py", "tests/test_sieve_twins.py"]
 fakta = ["I168", "I175", "I177", "I181", "I187", "I205"]
 
 [[skript]]
@@ -1716,7 +1716,7 @@ duvod = "vstup mrtvé rodiny poolu (survread, survdl), fronta smazaná"
 posledni_zmena = "2026-10-24"
 importuji = 0
 pool = ["survread", "survdl"]
-testy = ["tests/test_sieve_survivor_read.py"]
+testy = ["tests/archive/test_sieve_survivor_read.py"]
 fakta = ["I183", "I184"]
 
 [[skript]]
@@ -1761,7 +1761,7 @@ posledni_zmena = "2026-10-21"
 importuji = 4
 importuji_z = ["archive", "archive/analysis"]
 pool = ["solverkolo"]
-testy = ["tests/test_solver_kolo.py", "tests/test_solver_kolo_motion.py"]
+testy = ["tests/test_solver_kolo.py", "tests/archive/test_solver_kolo_motion.py"]
 fakta = ["I147"]
 
 [[skript]]
@@ -1771,7 +1771,7 @@ duvod = "vstup mrtvé rodiny poolu (solvermotion), fronta smazaná"
 posledni_zmena = "2026-10-23"
 importuji = 0
 pool = ["solvermotion"]
-testy = ["tests/test_solver_kolo_motion.py"]
+testy = ["tests/archive/test_solver_kolo_motion.py"]
 fakta = ["I156"]
 
 [[skript]]
@@ -1880,7 +1880,7 @@ cil = "archive"
 duvod = "mrtvá rodina lamačů (hrubá síla, síto, kostra, solver, starý lamač)"
 posledni_zmena = "2026-10-19"
 importuji = 0
-testy = ["tests/test_wheel_assembly.py"]
+testy = ["tests/archive/test_wheel_assembly.py"]
 
 [[skript]]
 jmeno = "wheel_assembly_summary.py"
@@ -1974,7 +1974,7 @@ duvod = "stará knihovna bez živého importéra"
 posledni_zmena = "2026-10-14"
 importuji = 18
 importuji_z = ["archive", "archive/analysis", "box/sources"]
-testy = ["tests/test_f66r_stateful_wheel.py", "tests/test_key_cap.py", "tests/test_lamac_hruba.py", "tests/test_lamac_hruba_prevring.py", "tests/test_lamac_hruba_resplit.py", "tests/test_lamac_hruba_s3.py", "tests/test_lamac_hruba_turns.py", "tests/test_lamac_sito.py", "tests/test_lamac_solver.py", "tests/test_reverzni_solver.py", "tests/test_sieve_speedups.py", "tests/test_sito_check.py", "tests/test_wheel_programs.py"]
+testy = ["tests/test_f66r_stateful_wheel.py", "tests/test_key_cap.py", "tests/test_lamac_hruba.py", "tests/test_lamac_hruba_prevring.py", "tests/archive/test_lamac_hruba_resplit.py", "tests/test_lamac_hruba_s3.py", "tests/test_lamac_hruba_turns.py", "tests/test_lamac_sito.py", "tests/archive/test_lamac_solver.py", "tests/archive/test_reverzni_solver.py", "tests/test_sieve_speedups.py", "tests/test_sito_check.py", "tests/test_wheel_programs.py"]
 fakta = ["I120"]
 vytahnout = { "box/wheel" = ["Wheel"] }
 
@@ -2932,7 +2932,7 @@ duvod = "měření nad mrtvou rodinou lamačů; jeho FAKTA drží současný obr
 posledni_zmena = "2026-10-24"
 importuji = 1
 importuji_z = ["archive"]
-testy = ["tests/test_sieve_survivor_read.py"]
+testy = ["tests/archive/test_sieve_survivor_read.py"]
 fakta = ["I179"]
 hranicni = true
 
@@ -3054,7 +3054,7 @@ duvod = "měření nad mrtvou rodinou lamačů; jeho FAKTA drží současný obr
 posledni_zmena = "2026-10-24"
 importuji = 4
 importuji_z = ["archive", "archive/analysis"]
-testy = ["tests/test_inverse_sieve.py"]
+testy = ["tests/archive/test_inverse_sieve.py"]
 fakta = ["I178"]
 hranicni = true
 
@@ -3807,7 +3807,7 @@ duvod = "měření nad mrtvou rodinou lamačů; jeho FAKTA drží současný obr
 posledni_zmena = "2026-10-26"
 importuji = 18
 importuji_z = ["analysis/kolo", "analysis/lavice", "archive", "archive/analysis"]
-testy = ["tests/test_inverse_sieve.py", "tests/test_marker_position.py", "tests/test_sieve.py", "tests/test_sieve_alphabet.py", "tests/test_sieve_floors23_lazy.py", "tests/test_sieve_pool.py", "tests/test_sieve_pool_m4.py", "tests/test_sieve_readback.py", "tests/test_sieve_span.py", "tests/test_sieve_twins.py"]
+testy = ["tests/archive/test_inverse_sieve.py", "tests/test_marker_position.py", "tests/test_sieve.py", "tests/archive/test_sieve_alphabet.py", "tests/test_sieve_floors23_lazy.py", "tests/test_sieve_pool.py", "tests/test_sieve_pool_m4.py", "tests/test_sieve_readback.py", "tests/test_sieve_span.py", "tests/test_sieve_twins.py"]
 fakta = ["I152", "I205"]
 hranicni = true
 vytahnout = { "box/language" = ["alphabet_words", "plain_chunks", "unit_stream", "wheel"] }
@@ -3894,7 +3894,7 @@ cil = "archive/analysis"
 duvod = "měření nad mrtvou rodinou lamačů; jeho FAKTA drží současný obraz"
 posledni_zmena = "2026-10-16"
 importuji = 0
-testy = ["tests/test_sito_lavice_check.py"]
+testy = ["tests/archive/test_sito_lavice_check.py"]
 fakta = ["I122"]
 hranicni = true
 
@@ -4250,7 +4250,7 @@ duvod = "staré měření (statistika), čte EVA nebo vzniklo před kanonem 19. 
 posledni_zmena = "2026-10-19"
 importuji = 1
 importuji_z = ["archive/analysis"]
-testy = ["tests/test_bench_reading.py", "tests/test_wheel_part_gate.py", "tests/test_wheel_ring3_parts.py"]
+testy = ["tests/archive/test_bench_reading.py", "tests/archive/test_wheel_part_gate.py", "tests/archive/test_wheel_ring3_parts.py"]
 
 [[skript]]
 jmeno = "wheel_periods.py"
@@ -4265,7 +4265,7 @@ cil = "archive/analysis"
 duvod = "staré měření (statistika), čte EVA nebo vzniklo před kanonem 19. 10."
 posledni_zmena = "2026-10-19"
 importuji = 0
-testy = ["tests/test_wheel_ring3_parts.py"]
+testy = ["tests/archive/test_wheel_ring3_parts.py"]
 
 [[skript]]
 jmeno = "wheel_ring4_step.py"
@@ -4447,7 +4447,7 @@ duvod = "detektor jazyka (trigram, slovník)"
 posledni_zmena = "2026-10-20"
 importuji = 42
 importuji_z = ["analysis/sev", "archive", "archive/analysis", "box/language", "box/sources"]
-testy = ["tests/box/test_sources_parity.py", "tests/test_f66r_stateful_wheel.py", "tests/test_key_cap.py", "tests/test_lamac.py", "tests/test_lamac_hruba_s3.py", "tests/test_lamac_jadro.py", "tests/test_lamac_jednotky.py", "tests/test_lamac_kolo.py", "tests/test_lamac_sito.py", "tests/test_lamac_teorie.py", "tests/test_language_model.py", "tests/test_language_model_streaming.py", "tests/test_sieve_speedups.py", "tests/test_sito_check.py"]
+testy = ["tests/box/test_sources_parity.py", "tests/test_f66r_stateful_wheel.py", "tests/test_key_cap.py", "tests/test_lamac.py", "tests/test_lamac_hruba_s3.py", "tests/archive/test_lamac_jadro.py", "tests/archive/test_lamac_jednotky.py", "tests/test_lamac_kolo.py", "tests/test_lamac_sito.py", "tests/test_lamac_teorie.py", "tests/test_language_model.py", "tests/test_language_model_streaming.py", "tests/test_sieve_speedups.py", "tests/test_sito_check.py"]
 
 [[skript]]
 jmeno = "lines.py"
@@ -4456,7 +4456,7 @@ duvod = "řádky a odstavce rukopisu (voynich_paragraphs, GLYPHS); nejimportovan
 posledni_zmena = "2026-10-03"
 importuji = 152
 importuji_z = ["archive", "archive/analysis", "box/language", "box/sources", "figures", "plants"]
-testy = ["tests/test_corpus.py", "tests/test_fingerprints.py", "tests/test_lamac_jednotky.py", "tests/test_lamac_sito.py", "tests/test_night.py"]
+testy = ["tests/test_corpus.py", "tests/test_fingerprints.py", "tests/archive/test_lamac_jednotky.py", "tests/test_lamac_sito.py", "tests/test_night.py"]
 fakta = ["D1", "E1"]
 
 [[skript]]
@@ -4532,7 +4532,7 @@ duvod = "vazba slovo → slovo jako hlášený sloupec (voynich-dev, Kontrola)"
 posledni_zmena = "2026-10-23"
 importuji = 7
 importuji_z = ["analysis/sev", "archive", "archive/analysis"]
-testy = ["tests/test_inverse_sieve.py", "tests/test_word_link.py"]
+testy = ["tests/archive/test_inverse_sieve.py", "tests/test_word_link.py"]
 fakta = ["I162"]
 
 [[skript]]
@@ -4542,7 +4542,7 @@ duvod = "řez slova na předponu, jádro, koncovku"
 posledni_zmena = "2026-10-03"
 importuji = 121
 importuji_z = ["analysis/sev", "archive", "archive/analysis", "box/language", "box/sources", "figures", "plants"]
-testy = ["tests/test_night.py", "tests/test_sito_lavice_check.py", "tests/test_wheel_part_gate.py", "tests/test_wheel_ring3_parts.py"]
+testy = ["tests/test_night.py", "tests/archive/test_sito_lavice_check.py", "tests/archive/test_wheel_part_gate.py", "tests/archive/test_wheel_ring3_parts.py"]
 fakta = ["A4"]
 
 [[skript]]
@@ -4621,7 +4621,7 @@ duvod = "kanon abecedy kola; box.sources.alphabet z něj stojí"
 posledni_zmena = "2026-10-27"
 importuji = 33
 importuji_z = ["analysis/kolo", "analysis/popisky", "analysis/q", "analysis/sev", "analysis/slovo", "archive", "archive/analysis", "box/language", "box/sources"]
-testy = ["tests/box/test_sources_parity.py", "tests/test_bench_reading.py", "tests/test_canon_alphabet.py", "tests/test_lamac_hruba.py", "tests/test_lamac_hruba_turns.py", "tests/test_lamac_sito.py", "tests/test_page_readings.py", "tests/test_sieve.py"]
+testy = ["tests/box/test_sources_parity.py", "tests/archive/test_bench_reading.py", "tests/test_canon_alphabet.py", "tests/test_lamac_hruba.py", "tests/test_lamac_hruba_turns.py", "tests/test_lamac_sito.py", "tests/test_page_readings.py", "tests/test_sieve.py"]
 
 [[skript]]
 jmeno = "corpus.py"
@@ -4630,7 +4630,7 @@ duvod = "normalizovaný korpus; box.sources.manuscript z něj čte"
 posledni_zmena = "2026-10-23"
 importuji = 129
 importuji_z = ["analysis/f66r", "analysis/kolo", "analysis/lavice", "analysis/q", "analysis/sev", "analysis/slovo", "analysis/stranka", "archive", "archive/analysis", "box/language", "box/sources", "figures"]
-testy = ["tests/box/test_sources_default_reading.py", "tests/box/test_sources_parity.py", "tests/test_corpus.py", "tests/test_page_readings.py", "tests/test_page_seed.py", "tests/test_reverzni_solver.py"]
+testy = ["tests/box/test_sources_default_reading.py", "tests/box/test_sources_parity.py", "tests/test_corpus.py", "tests/test_page_readings.py", "tests/test_page_seed.py", "tests/archive/test_reverzni_solver.py"]
 fakta = ["A21", "A22", "A31", "A49"]
 
 [[skript]]
@@ -5115,7 +5115,7 @@ duvod = "stránka provozu poolu"
 posledni_zmena = "2026-10-23"
 importuji = 1
 importuji_z = ["pool"]
-testy = ["tests/test_kostra_sieve.py", "tests/test_kostra_unwind.py", "tests/test_lamac_dashboard.py", "tests/test_lamac_hruba_s3.py", "tests/test_lamac_metrics.py"]
+testy = ["tests/archive/test_kostra_sieve.py", "tests/archive/test_kostra_unwind.py", "tests/test_lamac_dashboard.py", "tests/test_lamac_hruba_s3.py", "tests/test_lamac_metrics.py"]
 
 [[skript]]
 jmeno = "lamac_deploy.py"
@@ -5154,7 +5154,7 @@ duvod = "co čtou přehledy poolu (dashboard)"
 posledni_zmena = "2026-10-26"
 importuji = 5
 importuji_z = ["archive", "figures", "pool"]
-testy = ["tests/box/test_report_progress.py", "tests/test_kostra.py", "tests/test_kostra_sieve.py", "tests/test_lamac_dashboard.py", "tests/test_lamac_f66r.py", "tests/test_lamac_hruba_resplit.py", "tests/test_lamac_metrics.py", "tests/test_lamac_queue.py", "tests/test_lamac_solver.py", "tests/test_lamac_verdict.py", "tests/test_lamac_view.py", "tests/test_solver_kolo.py", "tests/test_solver_kolo_motion.py"]
+testy = ["tests/box/test_report_progress.py", "tests/archive/test_kostra.py", "tests/archive/test_kostra_sieve.py", "tests/test_lamac_dashboard.py", "tests/archive/test_lamac_f66r.py", "tests/archive/test_lamac_hruba_resplit.py", "tests/test_lamac_metrics.py", "tests/test_lamac_queue.py", "tests/archive/test_lamac_solver.py", "tests/test_lamac_verdict.py", "tests/test_lamac_view.py", "tests/test_solver_kolo.py", "tests/archive/test_solver_kolo_motion.py"]
 vytahnout = { "box/score" = ["piece_verdict"] }
 
 [[skript]]
@@ -5245,7 +5245,7 @@ duvod = "runner úloh; nasazení ho spouští touto cestou, proto zůstává na 
 posledni_zmena = "2026-10-29"
 importuji = 3
 importuji_z = ["archive", "pool"]
-testy = ["tests/test_bundle_subdir.py", "tests/test_fingerprints.py", "tests/test_geo_readback.py", "tests/test_geo_readback2.py", "tests/test_geo_readback3.py", "tests/test_geo_readback_input4.py", "tests/test_geo_readback_qonly.py", "tests/test_kostra.py", "tests/test_kostra_sieve.py", "tests/test_label_readback.py", "tests/test_lamac_bootstrap.py", "tests/test_lamac_dashboard.py", "tests/test_lamac_f66r.py", "tests/test_lamac_hruba.py", "tests/test_lamac_hruba_prevring.py", "tests/test_lamac_hruba_turns.py", "tests/test_lamac_jadro.py", "tests/test_lamac_jednotky.py", "tests/test_lamac_kolo.py", "tests/test_lamac_queue.py", "tests/test_lamac_ramstav.py", "tests/test_lamac_sito.py", "tests/test_lamac_solver.py", "tests/test_lamac_teorie.py", "tests/test_lamac_try.py", "tests/test_lamac_verdict.py", "tests/test_seam_constraints.py", "tests/test_sieve_pool.py", "tests/test_sieve_pool_m3.py", "tests/test_sieve_span.py", "tests/test_sito_stateful.py", "tests/test_wheel_programs.py", "tests/test_wheel_vm_power.py"]
+testy = ["tests/test_bundle_subdir.py", "tests/test_fingerprints.py", "tests/test_geo_readback.py", "tests/test_geo_readback2.py", "tests/test_geo_readback3.py", "tests/test_geo_readback_input4.py", "tests/test_geo_readback_qonly.py", "tests/archive/test_kostra.py", "tests/archive/test_kostra_sieve.py", "tests/test_label_readback.py", "tests/test_lamac_bootstrap.py", "tests/test_lamac_dashboard.py", "tests/archive/test_lamac_f66r.py", "tests/test_lamac_hruba.py", "tests/test_lamac_hruba_prevring.py", "tests/test_lamac_hruba_turns.py", "tests/archive/test_lamac_jadro.py", "tests/archive/test_lamac_jednotky.py", "tests/test_lamac_kolo.py", "tests/test_lamac_queue.py", "tests/test_lamac_ramstav.py", "tests/test_lamac_sito.py", "tests/archive/test_lamac_solver.py", "tests/test_lamac_teorie.py", "tests/test_lamac_try.py", "tests/test_lamac_verdict.py", "tests/archive/test_seam_constraints.py", "tests/test_sieve_pool.py", "tests/test_sieve_pool_m3.py", "tests/test_sieve_span.py", "tests/test_sito_stateful.py", "tests/test_wheel_programs.py", "tests/test_wheel_vm_power.py"]
 
 [[skript]]
 jmeno = "lamace.md"
@@ -5504,7 +5504,7 @@ slozka = "tests/analysis/lavice"
 testu = 4
 
 [[test]]
-jmeno = "tests/test_bench_reading.py"
+jmeno = "tests/archive/test_bench_reading.py"
 predmet = "kostra.py"
 verdikt = "smazat"
 testu = 11
@@ -5699,7 +5699,7 @@ slozka = "tests/analysis/slovo"
 testu = 7
 
 [[test]]
-jmeno = "tests/test_inverse_sieve.py"
+jmeno = "tests/archive/test_inverse_sieve.py"
 predmet = "inverse_sieve.py"
 verdikt = "smazat"
 testu = 19
@@ -5722,7 +5722,7 @@ unit_s = 11.0
 archivni = { "build_native.py" = ["(spouští skript)"], "lamac.py" = ["allowed", "lines_of", "page_lines", "prepare", "starting_key", "within_cap"], "lamac_hruba.py" = ["ProgramDevice", "Reading", "anneal_at_coverage_turns", "planted_lines", "table_key", "word_readings"], "lamac_kolo.py" = ["Wheel", "WheelJob", "WheelScorer", "class_of_states", "frequency_key", "page_groups"], "lamac_native.py" = ["*module*", "LIB"], "lamac_prstenec3.py" = ["Ring3"], "lamac_sito.py" = ["parse_program"], "lamac_slozeny.py" = ["ComposedJob", "Device"], "lamac_teorie.py" = ["Teorie"] }
 
 [[test]]
-jmeno = "tests/test_kostra.py"
+jmeno = "tests/archive/test_kostra.py"
 predmet = "kostra.py"
 verdikt = "smazat"
 testu = 21
@@ -5731,7 +5731,7 @@ integration_s = 15.0
 archivni = { "kostra.py" = ["Device", "Skeleton", "TURNS", "Unwinder", "Variant", "add_arguments", "apply_seam", "check"], "kostra_alphabet.py" = ["BASE", "alphabets", "fold_word"], "kostra_fingerprints.py" = ["impossible_why", "n_steps", "status"], "kostra_inscription.py" = ["control", "distinct_items", "readings"], "lamac.py" = ["*module*"] }
 
 [[test]]
-jmeno = "tests/test_kostra_alphabet.py"
+jmeno = "tests/archive/test_kostra_alphabet.py"
 predmet = "kostra_alphabet.py"
 verdikt = "smazat"
 testu = 9
@@ -5740,7 +5740,7 @@ integration_s = 13.0
 archivni = { "kostra.py" = ["Skeleton"], "kostra_alphabet.py" = ["*module*", "BASE", "LANGS", "bigram_arrays", "check_silent_args", "floor2_standing", "lamac", "letters_right"] }
 
 [[test]]
-jmeno = "tests/test_kostra_gate.py"
+jmeno = "tests/archive/test_kostra_gate.py"
 predmet = "kostra_gate.py"
 verdikt = "smazat"
 testu = 8
@@ -5749,7 +5749,7 @@ integration_s = 2.0
 archivni = { "kostra.py" = ["Device", "Skeleton", "WORD_LETTERS", "plain_language", "plain_text"], "kostra_gate.py" = ["coverage", "holds_the_alphabet", "manuscript_words", "piece_counts", "plant", "verdict_of", "with_noise", "words_of"] }
 
 [[test]]
-jmeno = "tests/test_kostra_identity_check.py"
+jmeno = "tests/archive/test_kostra_identity_check.py"
 predmet = "kostra_identity_check.py"
 verdikt = "smazat"
 testu = 3
@@ -5757,7 +5757,7 @@ unit_s = 0.0
 archivni = { "kostra.py" = ["Page", "Skeleton", "Unwinder"], "kostra_identity_check.py" = ["IdentityDevice", "alphabet_of", "shuffled_in_pages"], "kostra_unwind.py" = ["bits_cut", "shuffled_pages"] }
 
 [[test]]
-jmeno = "tests/test_kostra_page_setting_check.py"
+jmeno = "tests/archive/test_kostra_page_setting_check.py"
 predmet = "kostra_page_setting_check.py"
 verdikt = "smazat"
 testu = 3
@@ -5765,7 +5765,7 @@ unit_s = 0.1
 archivni = { "kostra.py" = ["Device", "Page"], "kostra_page_setting_check.py" = ["agreement", "device_skeleton", "diversity", "halves"] }
 
 [[test]]
-jmeno = "tests/test_kostra_sieve.py"
+jmeno = "tests/archive/test_kostra_sieve.py"
 predmet = "kostra_sieve.py"
 verdikt = "smazat"
 testu = 15
@@ -5773,7 +5773,7 @@ unit_s = 6.4
 archivni = { "kostra_alphabet.py" = ["*module*", "LANGS", "floor2_standing", "lamac", "write_v4_jobs"], "kostra_sieve.py" = ["*module*", "PLANT_NULLS", "Progress", "Scribe", "kostra", "lamac", "merged", "p1"] }
 
 [[test]]
-jmeno = "tests/test_kostra_subst.py"
+jmeno = "tests/archive/test_kostra_subst.py"
 predmet = "kostra.py"
 verdikt = "smazat"
 testu = 16
@@ -5781,7 +5781,7 @@ unit_s = 3.8
 archivni = { "kostra.py" = ["Device", "Skeleton", "TURNS", "seam_tables", "seam_variants", "variants"], "kostra_inscription.py" = ["*module*", "TARGETS", "control", "count_hits", "main", "target_words"], "kostra_inscription_subst.py" = ["SubstitutedIndex", "composes", "control", "count_hits", "main", "mark_pairs", "measure", "partners_of"], "kostra_inscription_variants.py" = ["install", "main"] }
 
 [[test]]
-jmeno = "tests/test_kostra_unwind.py"
+jmeno = "tests/archive/test_kostra_unwind.py"
 predmet = "kostra_unwind.py"
 verdikt = "smazat"
 testu = 20
@@ -5829,7 +5829,7 @@ testu = 349
 unit_s = 0.1
 
 [[test]]
-jmeno = "tests/test_lamac_f66r.py"
+jmeno = "tests/archive/test_lamac_f66r.py"
 predmet = "lamac_f66r.py"
 verdikt = "smazat"
 testu = 1
@@ -5855,7 +5855,7 @@ integration_s = 18.0
 archivni = { "lamac_hruba.py" = ["ProgramDevice", "Reading", "STAY", "TurnRule", "best_offset", "in_ring_segment", "input_places", "main"], "lamac_sito.py" = ["parse_program"] }
 
 [[test]]
-jmeno = "tests/test_lamac_hruba_resplit.py"
+jmeno = "tests/archive/test_lamac_hruba_resplit.py"
 predmet = "lamac_hruba_resplit.py"
 verdikt = "smazat"
 testu = 5
@@ -5879,7 +5879,7 @@ unit_s = 37.2
 archivni = { "lamac_hruba.py" = ["ForeignPieces", "INDICATOR_LETTERS", "ProgramDevice", "Reading", "TurnRule", "best_offset", "copying_slip", "parse_args"], "lamac_hruba_read.py" = ["parse_args"], "lamac_kolo.py" = ["TURNS"], "lamac_sito.py" = ["parse_program"] }
 
 [[test]]
-jmeno = "tests/test_lamac_jadro.py"
+jmeno = "tests/archive/test_lamac_jadro.py"
 predmet = "lamac_jadro.py"
 verdikt = "smazat"
 testu = 5
@@ -5887,7 +5887,7 @@ unit_s = 2.0
 archivni = { "lamac_jadro.py" = ["EMPTY", "RARE", "control_lines", "core_of", "shuffle_symbols", "symbol"] }
 
 [[test]]
-jmeno = "tests/test_lamac_jednotky.py"
+jmeno = "tests/archive/test_lamac_jednotky.py"
 predmet = "lamac_jednotky.py"
 verdikt = "smazat"
 testu = 5
@@ -5945,7 +5945,7 @@ integration_s = 73.0
 archivni = { "lamac_sito.py" = ["*module*", "CUTS", "DATA", "MEASURE_MARK", "Pieces", "RECORD_VERSION", "choose_item", "count_kinds"] }
 
 [[test]]
-jmeno = "tests/test_lamac_solver.py"
+jmeno = "tests/archive/test_lamac_solver.py"
 predmet = "lamac_solver.py"
 verdikt = "smazat"
 testu = 3
@@ -6099,7 +6099,7 @@ unit_s = 0.3
 archivni = { "quarter_automaton.py" = ["Alphabet", "Seq", "fit_hmm", "fp_stats", "glyph_weights", "into_one", "norm_into", "readings_tensor"] }
 
 [[test]]
-jmeno = "tests/test_reverzni_solver.py"
+jmeno = "tests/archive/test_reverzni_solver.py"
 predmet = "reverzni_solver.py"
 verdikt = "smazat"
 testu = 0
@@ -6115,7 +6115,7 @@ slozka = "tests/analysis/popisky"
 testu = 4
 
 [[test]]
-jmeno = "tests/test_seam_constraints.py"
+jmeno = "tests/archive/test_seam_constraints.py"
 predmet = "seam_constraints.py"
 verdikt = "smazat"
 testu = 5
@@ -6154,7 +6154,7 @@ unit_s = 0.2
 archivni = { "sieve_axes.py" = ["AXIS_F", "Core", "Scribe"], "sieve_f_regime_check.py" = ["*module*", "foreign_share"], "sieve_grammar.py" = ["BENCH", "Device", "F_GRID", "F_RANGE", "MIDS", "Program", "__file__", "bench_reading"], "sieve_targets.py" = ["canonical_units", "coarse", "measures"] }
 
 [[test]]
-jmeno = "tests/test_sieve_alphabet.py"
+jmeno = "tests/archive/test_sieve_alphabet.py"
 predmet = "sieve_alphabet.py"
 verdikt = "smazat"
 testu = 8
@@ -6227,7 +6227,7 @@ integration_s = 11.0
 archivni = { "core_gain.py" = ["cores"], "lamac_sito.py" = ["CHOOSE", "CUTS", "Pieces", "canon", "encipher", "keys_for", "parse_program", "plain_words"], "wheel_programs.py" = ["Program"] }
 
 [[test]]
-jmeno = "tests/test_sieve_survivor_read.py"
+jmeno = "tests/archive/test_sieve_survivor_read.py"
 predmet = "sieve_survivor_read.py"
 verdikt = "smazat"
 testu = 9
@@ -6253,7 +6253,7 @@ integration_s = 1.0
 archivni = { "lamac_sito.py" = ["parse_program", "plain_words"], "sito_check.py" = ["LIST", "MARGIN", "PLANT", "WORDS", "cipher_reference", "manuscript_half", "print_verdict", "random_programs"] }
 
 [[test]]
-jmeno = "tests/test_sito_lavice_check.py"
+jmeno = "tests/archive/test_sito_lavice_check.py"
 predmet = "sito_lavice_check.py"
 verdikt = "smazat"
 testu = 5
@@ -6278,7 +6278,7 @@ unit_s = 1.9
 archivni = { "lamac.py" = ["*module*"], "solver_kolo.py" = ["EMPTY", "EMPTY_KEY", "Encoded", "Params", "Piece", "Progress", "Spec", "Word"] }
 
 [[test]]
-jmeno = "tests/test_solver_kolo_motion.py"
+jmeno = "tests/archive/test_solver_kolo_motion.py"
 predmet = "solver_kolo_motion.py"
 verdikt = "smazat"
 testu = 5
@@ -6293,7 +6293,7 @@ testu = 6
 archivni = { "verify_collect.py" = ["JobLine", "Verdict", "find_job_lines", "read_collect", "verify"] }
 
 [[test]]
-jmeno = "tests/test_wheel_assembly.py"
+jmeno = "tests/archive/test_wheel_assembly.py"
 predmet = "wheel_assembly.py"
 verdikt = "smazat"
 testu = 10
@@ -6338,7 +6338,7 @@ testu = 21
 unit_s = 0.6
 
 [[test]]
-jmeno = "tests/test_wheel_part_gate.py"
+jmeno = "tests/archive/test_wheel_part_gate.py"
 predmet = "wheel_part_gate.py"
 verdikt = "smazat"
 testu = 5
@@ -6355,7 +6355,7 @@ integration_s = 9.0
 archivni = { "lamac_hruba.py" = ["ProgramDevice"], "lamac_kolo.py" = ["TURNS"], "wheel_programs.py" = ["EMITS", "MOVES", "Program", "distinct", "programs", "read_tables"] }
 
 [[test]]
-jmeno = "tests/test_wheel_ring3_parts.py"
+jmeno = "tests/archive/test_wheel_ring3_parts.py"
 predmet = "wheel_ring3_parts.py"
 verdikt = "smazat"
 testu = 6

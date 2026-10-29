@@ -24,7 +24,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Výsledek:** **platí** (nejsou). Řady znaků jsou tři: f57v (17 znaků čtyřikrát), f49v (třikrát táž šestice, vedle arabské 1–5) a f66r. Žádná prokazatelně nepočítá; čárky `i`, `ii`, `iii` čísla nejsou. Že číslice psala jiná ruka, sken nepotvrdil.
 
-**Soubory:** `scripts/numerals_hunt.py`, `docs/pozorovani/cisla.md`, FAKTA E18
+**Soubory:** `scripts/archive/analysis/numerals_hunt.py`, `docs/pozorovani/cisla.md`, FAKTA E18
 
 ### Je sloupec na f49v táž řada jako kruh na f57v? A sloupec na f66r?
 
@@ -32,7 +32,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 ![Znaky ze sloupce na f49v vedle téhož místa kruhu na f57v ve čtyřech opakováních](images/cisla/sloupec_kruh_srovnani.jpg)
 
-**Soubory:** `scripts/column_f66r.py`, `scripts/column_ring_order.py`, `data/column_f66r_run.txt`, FAKTA E22
+**Soubory:** `scripts/archive/analysis/column_f66r.py`, `scripts/archive/analysis/column_ring_order.py`, `data/column_f66r_run.txt`, FAKTA E22
 
 ### Co ukáže sken f49v v plném rozlišení?
 
@@ -46,7 +46,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Výsledek:** další řada značek není. Hledání najde jen f49v a f57v (0 z 1000 zamíchání); `o r y e` se svisle nevrací. Nové: první znak řádku se pod sebou střídá se směrem (stejný znak pod sebou 267krát proti čekaným 492; `q` nad `ch` 37krát, obráceně 12krát), pevný cyklus to není.
 
-**Soubory:** `scripts/setting_marks.py`, `data/setting_marks_run.txt`, `docs/pozorovani/znacky_nastaveni.md`, FAKTA E19, E20
+**Soubory:** `scripts/archive/analysis/setting_marks.py`, `data/setting_marks_run.txt`, `docs/pozorovani/znacky_nastaveni.md`, FAKTA E19, E20
 
 ### Je sada znaků na kole táž jako sada znaků, které v knize stojí na okraji?
 
@@ -56,7 +56,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Meze:** test vidí jen zásobu G; zasazená kontrola není.
 
-**Soubory:** `scripts/wheel_alphabet.py`, `data/wheel_alphabet_run.txt`, [zpráva](docs/pozorovani/kolo_abeceda_nastaveni.md), FAKTA I44
+**Soubory:** `scripts/archive/analysis/wheel_alphabet.py`, `data/wheel_alphabet_run.txt`, [zpráva](docs/pozorovani/kolo_abeceda_nastaveni.md), FAKTA I44
 
 ### Střed f57v očima pěti čtenářů naslepo: z které strany je která postava a kdo na koho ukazuje
 
@@ -66,7 +66,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Meze:** pět běhů téhož modelu; přiřazení paží je odhad.
 
-**Soubory:** `scripts/readers_f57v.py`, `data/readers_f57v_run.txt`, FAKTA I33
+**Soubory:** `scripts/archive/analysis/readers_f57v.py`, `data/readers_f57v_run.txt`, FAKTA I33
 
 ### Stojí znak `v` jinde než na kole?
 
@@ -118,7 +118,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Meze:** jeden list, patnáct slov, 388 porovnání; nula mění jen pořadí slov.
 
-**Soubory:** `scripts/f66r_wheel_match.py`, `scripts/f66r_match_calibration.py`, `data/f66r_wheel_match_run.txt`, `data/f66r_match_calibration_run.txt`, [kalibrace](docs/pozorovani/spojeni_kalibrace.md), FAKTA I70
+**Soubory:** `scripts/f66r_wheel_match.py`, `scripts/archive/analysis/f66r_match_calibration.py`, `data/f66r_wheel_match_run.txt`, `data/f66r_match_calibration_run.txt`, [kalibrace](docs/pozorovani/spojeni_kalibrace.md), FAKTA I70
 
 ### Co stojí ve sloupci znaků f66r a odkud z kola to je?
 
@@ -136,7 +136,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Meze:** 55 slov, 64 značek, osm nápisů; které čtvrtiny nápis spojuje, je čtení RemoteFox. Bez recenze.
 
-**Soubory:** `scripts/f57v_quarter_words.py`, `data/f57v_quarter_words_run.txt`, FAKTA I73
+**Soubory:** `scripts/archive/analysis/f57v_quarter_words.py`, `data/f57v_quarter_words_run.txt`, FAKTA I73
 
 ## Pokusy o textu vedle značek
 
@@ -158,7 +158,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 ![Sloupec slov a sloupec znaků vlevo od textu f66r](images/cisla/f66r_sloupec.jpg)
 
-**Soubory:** `scripts/glossary_f66r.py`, `data/glossary_f66r_run.txt`, FAKTA I25
+**Soubory:** `scripts/archive/analysis/glossary_f66r.py`, `data/glossary_f66r_run.txt`, FAKTA I25
 
 ### Co říkají položky „značky a slovo“ na f57v?
 
@@ -166,7 +166,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Meze:** vyloučené jsou jen vztahy viditelné na znacích; recenze neproběhla.
 
-**Soubory:** `scripts/f57v_items.py`, `data/f57v_items_run.txt`, FAKTA I31
+**Soubory:** `scripts/archive/analysis/f57v_items.py`, `data/f57v_items_run.txt`, FAKTA I31
 
 ### Jsou dvojice značek záměna, a jsou to znaky ze začátků slov?
 
@@ -174,7 +174,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Meze:** nevidí pravidla měnící kus slova ani pravidla platná v jednom stavu; bez kontroly a recenze.
 
-**Soubory:** `scripts/f57v_mark_pairs.py`, `data/f57v_mark_pairs_run.txt`, FAKTA I37
+**Soubory:** `scripts/archive/analysis/f57v_mark_pairs.py`, `data/f57v_mark_pairs_run.txt`, FAKTA I37
 
 ### Poslední značka a první znak slova za ní k sobě patří
 
@@ -182,7 +182,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Meze:** třináct položek na jedné stránce; prošlo osmou recenzí, která číslo potvrdila a výklad zúžila.
 
-**Soubory:** `scripts/f57v_marks_seam.py`, `data/f57v_marks_seam_run.txt`, FAKTA I38
+**Soubory:** `scripts/archive/analysis/f57v_marks_seam.py`, `data/f57v_marks_seam_run.txt`, FAKTA I38
 
 ### Je skupina značek se slovem příklad pravidla švu, a jak se skupina čte?
 
@@ -198,49 +198,49 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Meze:** rozdíl „zvlášť z obou stran“ (9 % proti 25 %) je hlavně značení přepisu, ne měření skenu.
 
-**Soubory:** `scripts/glyph_gaps.py`, `data/glyph_gaps_run.txt`, FAKTA I45
+**Soubory:** `scripts/archive/analysis/glyph_gaps.py`, `data/glyph_gaps_run.txt`, FAKTA I45
 
 ### Stojí značky na kole f57v dál od sousedů než slova na kole?
 
 **Výsledek:** **nestojí dál.** Značka na kole má od sousedního slova stejnou mezeru jako slovo od slova (prstenec 1: 2,07° proti 2,00°; prstenec 3: 3,37° proti 2,83°); dvě značky vedle sebe stojí těsněji (1,40° a 2,25°). Značka stojí jako krátké slovo: užší mezera 0,68 (21 značek), krátké slovo 0,70, dlouhé 0,95 v prstenci 1; v prstenci 3 rozdíl není. V běžném textu vychází osamělý znak 0,75 a slova 0,82 (I45).
 **Meze:** značek je málo (21 a 11), úhly jsou z jednoho měření skenu a mezera v úhlech je na vnitřních prstencích kratší oblouk, takže se srovnává jen uvnitř prstence.
-**Soubory:** `scripts/f57v_mark_gaps.py`, `data/f57v_mark_gaps_run.txt`, FAKTA I60
+**Soubory:** `scripts/archive/analysis/f57v_mark_gaps.py`, `data/f57v_mark_gaps_run.txt`, FAKTA I60
 
 ### Vyhýbá se začátek řádku začátku řádku nad sebou, a která jeho část?
 
 **Výsledek:** **platí.** Řádek nezačíná stejným znakem jako řádek nad ním, u všech tří rukou a silně: 230 stejných dvojic ze 3 150 (7,3 %) proti čekaným 434, tedy −11,4 odchylky; po rukou −8,2 / −6,8 / −4,5 (ruce 1 / 2 / 3). Vyhýbání patří prvnímu znaku řádku jako takovému, ne znaku navíc: ten sám se vyhýbá jen slabě (38 proti 50) a to, zda řádek znak navíc má, se pod sebou nestřídá (+0,2). O dva řádky níž se znak vrací častěji (393 proti 345, +3,1). Kontroly prošly (prosté rozdání +0,7, zasazené vyhýbání −23,0).
 **Meze:** nula rozdává hodnoty uvnitř stránky, takže drží oblibu stránky, ne polohu v odstavci; bez prvních řádků odstavců vychází 215 z 2 495 proti čekaným 412, závěr drží.
-**Soubory:** `scripts/line_start_under.py`, `data/line_start_under_run.txt`, FAKTA I46, E20
+**Soubory:** `scripts/archive/analysis/line_start_under.py`, `data/line_start_under_run.txt`, FAKTA I46, E20
 
 ### Chybí začátek slova tam, kde by zdvojil znak před sebou?
 
 **Výsledek:** **platí.** Platí pro `o` a `s` u všech rukou a ve všech podobách textu, pro `y` jen u ruky 1, pro `d` nestále; není to celé pravidlo švu, stejně silná vyhýbání jsou i tam, kde o zdvojení nejde. Poměr šancí po stejném znaku (ruce 2 a 3 / ruka 1): `o` po `-o` 0,10 / 0,09 (28 z 227 místo 117), `s` po `-s` 0,03 / 0,00, `y` po `-y` 0,70 / 0,27, `d` po `-d` 0,34 / 0,73. Mimo zdvojení: `d` po `-r` 0,07, `qo` po `-o` 0,13, `d` po `-y` přitahováno 11,7krát. Kontroly: bez pravidla 0,85 až 1,42, se zasazeným pravidlem 0,26 / 0,46 / 0,38.
 **Meze:** `d` a `s` po `-d` a `-s` mají málo případů a široký rozptyl.
-**Soubory:** `scripts/doubled_start.py`, `data/doubled_start_run.txt`, FAKTA I47
+**Soubory:** `scripts/archive/analysis/doubled_start.py`, `data/doubled_start_run.txt`, FAKTA I47
 
 ### Je začátek slova plně daný koncem předchozího slova a zbytkem slova?
 
 **Výsledek:** **ne.** Začátek není plně daný: ruce 2 a 3 hádají začátek ze zbytku slova na 62,7 %, s koncem předchozího slova na 68,7 %, proti textu bez vazby 61,2 % (rukopis +7,5 bodu; zasazené plné pravidlo 94,0 %). Ruka 1: 68,5 → 68,8 % proti 67,3 % bez vazby, vazba slabší, ale je (+2 až +6 bodů podle podoby textu, I57). Víc o začátku říká zbytek slova sám.
 **Meze:** hádá se nejčastější začátek, stav je jen poslední znak předchozího slova, první slova řádků se neměří.
-**Soubory:** `scripts/start_given_state.py`, `data/start_given_state_run.txt`, FAKTA I55
+**Soubory:** `scripts/archive/analysis/start_given_state.py`, `data/start_given_state_run.txt`, FAKTA I55
 
 ### Je koncovka slova daná zbytkem slova a stavem?
 
 **Výsledek:** Koncovku neurčuje ani zbytek slova, ani konec předchozího slova: ze slova bez koncovky jde uhodnout třetina (ruce 2 a 3 35,3 %, ruka 1 40,3 %; prosté hádání 14,4 a 18,4 %), s koncem předchozího slova 33,7 % proti 33,5 % u rozdaných znovu, tedy nic. Začátek jde ze zbytku uhodnout v 63 %, koncovka v 35 %.
 **Meze:** stav daný místem v řádku, řádkem nebo stránkou test nevidí; závislost koncovky na místě v řádku je známá (D16).
-**Soubory:** `scripts/ending_given_state.py`, `data/ending_given_state_run.txt`, FAKTA I56
+**Soubory:** `scripts/archive/analysis/ending_given_state.py`, `data/ending_given_state_run.txt`, FAKTA I56
 
 ### Který stav říká něco o začátku a o koncovce slova?
 
 **Výsledek:** O začátku slova říká něco předchozí slovo (ruce 2 a 3 +7,2 bodu, při držené stránce +5,3), o koncovce stránka (+3,9 až +4,5); u začátku dělá rozdíl mezi stránkami hlavně ruka a oddíl (ruka sama +2,2). První znak řádku (−0,5 až +0,6) a místo v řádku u rukou 2 a 3 neříkají nic; u ruky 1 má první znak řádku u začátků slabou stopu +0,5 až +1,1 i při držené stránce. Stav se slovem nenese dál než o jedno slovo (začátek předchozího slova +1). Zasazená kontrola: míra nevidí pravidlo v desetině slov, v polovině jasně (+9,1 / +18,7), „nic“ tedy znamená, že stav neřídí čtvrtinu slov a víc.
 **Meze:** hádá se nejčastější tvar, stav měnící význam slova a ne tvar míra nevidí (I42, I50, I51); první slovo řádku se neměří.
-**Soubory:** `scripts/parts_given_states.py`, `data/parts_given_states_run.txt`, FAKTA I57, H17
+**Soubory:** `scripts/archive/analysis/parts_given_states.py`, `data/parts_given_states_run.txt`, FAKTA I57, H17
 
 ### Sahá první znak řádku přes celý řádek, nebo jen k sousednímu slovu?
 
 **Výsledek:** **otevřené.** U ruky 1 je stopa prvního znaku řádku přes všechna slova řádku mimo náhodu (+0,5 až +0,9 bodu, 2,4 až 3,2 odchylky, žádné ze čtyřiceti rozdání tak vysoko, ve všech pěti podobách) a šev ji vysvětlí jen zčásti (při drženém posledním znaku předchozího slova zbude +0,15 až +0,54, ve čtyřech podobách z pěti pořád mimo náhodu). Je velká asi jako zasazené pravidlo řádku ve čtvrtině slov (+0,27 a +0,89). Kde v řádku sedí, říct nejde (druhé slovo −0,4 až +0,3). U rukou 2 a 3 nic (−0,5 až +0,1). Dřívější závěr „sedí na druhém slově, je to řetěz přes první slovo“ je staženo.
 **Meze:** rozdíly jsou zlomky bodu na čtyřiceti rozdáních; ruka 1 má 1 250 řádků, rozhodnout ji tímto měřením nejde.
-**Soubory:** `scripts/line_glyph_reach.py`, `data/line_glyph_reach_run.txt`, FAKTA I59, I42, I51
+**Soubory:** `scripts/archive/analysis/line_glyph_reach.py`, `data/line_glyph_reach_run.txt`, FAKTA I59, I42, I51
 
 ### Krátké řádky a zbytky popisků: dvě měření ke znaku na začátku
 
@@ -248,7 +248,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 - **První znak popisku jako klíč ke zbytku:** neplatí. Zbytky popisků pod stejným prvním znakem jsou si podobnější (+0,077, +7,8 odchylky), ale obyčejná slova na místě popisků stejně (+0,088 až +0,136), jde o stavbu slov. Shoda posledních dvou znaků: rukopis +0,010 (0,1 odchylky), zasazené pravidlo +0,043 (6,0).
 
 **Meze:** klíč, který mění celý zbytek slova k nepoznání, test nevidí; 966 popisků na 42 stránkách.
-**Soubory:** `scripts/label_first_glyph_key.py`, `data/label_first_glyph_key_run.txt`, FAKTA I48
+**Soubory:** `scripts/archive/analysis/label_first_glyph_key.py`, `data/label_first_glyph_key_run.txt`, FAKTA I48
 
 ### Která slova kola stojí i jinde v knize, a kde stojí `dairal`?
 
@@ -256,7 +256,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 - **`dairal`:** čtyři výskyty jinde (f66r.68, f67v1.27, f86v6.36, f115v.39), v běžném textu 3, z toho 2 jako první v řádku (67 %); `air` první v řádku 0 z 64, `dair` 26 z 93 (28 %).
 
 **Meze:** bez zasazené kontroly; shluk může říkat jen „kruhové texty sdílejí slovník“, správná nula (jiný kruhový text knihy na místě kola) není změřena; pravděpodobnosti jsou z Poissonova počtu.
-**Soubory:** `scripts/f57v_words.py`, `data/f57v_words_run.txt`, `scripts/theory_page_figures.py`, `data/theory_page_figures_run.txt`, `scripts/f57v_contained_words.py`, `data/f57v_contained_words_run.txt`, `images/teorie/f57v_kolo_stejna_slova.jpg`, `images/teorie/f57v_kolo_slova_v_slovech.jpg`, FAKTA I64, I65, I66
+**Soubory:** `scripts/archive/analysis/f57v_words.py`, `data/f57v_words_run.txt`, `scripts/theory_page_figures.py`, `data/theory_page_figures_run.txt`, `scripts/f57v_contained_words.py`, `data/f57v_contained_words_run.txt`, `images/teorie/f57v_kolo_stejna_slova.jpg`, `images/teorie/f57v_kolo_slova_v_slovech.jpg`, FAKTA I64, I65, I66
 
 ### Je první čtvrtina třetího prstence zápis přepisovacího pravidla se dvěma příklady?
 
@@ -265,7 +265,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 - **V knize:** slov, která začínají glyfem ze svého konce, je o něco míň ve všech šesti podobách (2090 proti 2204, −4,1 odchylky v textu, jak je psán); `o…od` 21 proti 28,8, `l…ol` 37 proti 80,1.
 
 **Meze:** jeden list a dva příklady; sloučení `k`/`t` bylo přidáno až po prvním běhu, 2 % je podíl mezi dvojicemi rámů, ne zkouška s nulou; pravidlo měnící slovo k nepoznání počty nevidí.
-**Soubory:** `scripts/f57v_rewrite_rule.py`, `data/f57v_rewrite_rule_run.txt`, `images/znacky/f57v_dvojice_tvary.jpg`, FAKTA I68, I31, I37, I38, I45
+**Soubory:** `scripts/archive/analysis/f57v_rewrite_rule.py`, `data/f57v_rewrite_rule_run.txt`, `images/znacky/f57v_dvojice_tvary.jpg`, FAKTA I68, I31, I37, I38, I45
 
 ### Čtou se prstence 1 a 3 zprava doleva?
 
@@ -274,7 +274,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Výsledek:** **ne.** Písmena ve slovech pozpátku nejdou (platí); pořadí položek proti směru hodinových ručiček šev textu nemá; že prstence nejsou text čtený pozpátku, platí, že mají pořadí po směru, je slabé.
 **Meze:** jeden list, 48 slov, 26 a 20 švů; obrácení je po glyfech; šev po směru je v absolutní hodnotě pod mediánem kontroly; bez nezávislé recenze.
-**Soubory:** `scripts/f57v_reading_direction.py`, `data/f57v_reading_direction_run.txt`, FAKTA I69, I67
+**Soubory:** `scripts/archive/analysis/f57v_reading_direction.py`, `data/f57v_reading_direction_run.txt`, FAKTA I69, I67
 
 ### Co dělá znak před řádkem s textem řádku na f66r a f49v?
 
@@ -283,7 +283,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 - **Řádky téhož znaku na f66r:** méně podobné než náhodné, 50 dvojic slov se stejným jádrem proti 79,4 (1,3 %); na f49v obráceně (70 proti 42,8).
 
 **Meze:** 32 a 26 řádků, jen sedm znaků na listu má aspoň dva řádky; na f49v je sloupec pevná řada, takže rozdání znaků tam není úplně fér nula; bez nezávislé recenze.
-**Soubory:** `scripts/f66r_line_parts.py`, `data/f66r_line_parts_run.txt`, FAKTA I72, I70, I79
+**Soubory:** `scripts/archive/analysis/f66r_line_parts.py`, `data/f66r_line_parts_run.txt`, FAKTA I72, I70, I79
 
 ### Jdou přechody v textu téhož písaře najít na kole?
 
@@ -318,7 +318,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Výsledek:** **ne.** V sedmnácti jazycích nedá žádná záměna 13 a víc slov z 15; v kastilštině a aragonštině (největší slovníky, 51 a 33 tisíc slov) sloupec 13 z 15 dá (`dado tant ved fado orien tano gado vesito feno talc veran venta dadan`), dvěma záměnami, které se neshodují skoro v ničem. Nula: 0 z 19 ve všech jazycích, u kastilštiny 1 ze 150 a u aragonštiny 0 ze 150. Kontrola: 15 z 15.
 **Meze:** jen záměna jedna ku jedné, stará francouzština v korpusu není, čtení sloupce podle přepisu ZL; první běh měl chybný řešič, čísla jsou z opraveného běhu.
-**Soubory:** `scripts/f66r_column_latin.py`, `data/f66r_column_latin_run.txt`, `scripts/f66r_column_languages.py`, `data/f66r_column_languages_run.txt`, `data/f66r_column_languages_ofr_run.txt`, `data/f66r_column_bignull_castilian_run.txt`, `data/f66r_column_bignull_aragonese_run.txt`, FAKTA I92
+**Soubory:** `scripts/archive/f66r_column_latin.py`, `data/f66r_column_latin_run.txt`, `scripts/archive/f66r_column_languages.py`, `data/f66r_column_languages_run.txt`, `data/f66r_column_languages_ofr_run.txt`, `data/f66r_column_bignull_castilian_run.txt`, `data/f66r_column_bignull_aragonese_run.txt`, FAKTA I92
 
 ### Je řada abeceda po pořádku a zobáček prstence 4 nastavení?
 
@@ -328,110 +328,110 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 - **`v` a `vo` ukazují na prstenec 1:** celá položka pokryje 3,4 % slov listu, kraje 37 %, jiné kruhy knihy dají medián 5,4 % a 41 %.
 
 **Meze:** nastavovalo se jen `v` prstence 4; prohození `v` a `vo` je bez otevřeného textu nerozlišitelné.
-**Soubory:** `scripts/f66r_wheel_alphabet.py`, `data/f66r_wheel_alphabet_run.txt`, `scripts/f57v_index_setting.py`, `data/f57v_index_setting_run.txt`, `data/f57v_index_setting_34_run.txt`, FAKTA I93
+**Soubory:** `scripts/archive/f66r_wheel_alphabet.py`, `data/f66r_wheel_alphabet_run.txt`, `scripts/archive/analysis/f57v_index_setting.py`, `data/f57v_index_setting_run.txt`, `data/f57v_index_setting_34_run.txt`, FAKTA I93
 
 ### Jsou páry značek záměna, kterou je vidět ve slovníku?
 
 **Výsledek:** Páry z kola jsou dvojího druhu a nejsilnější komplementární dvojice z kola nejsou. Vpředu se `o d` (3. ze 153, z −7,0) a `o k` (8., −4,8) na zbytcích nepotkávají, `l o` (+5,5) a `y f` (+5,8) se střídají; vzadu se `l m` (+15,9) a `o d` (+15,0) střídají nejsilněji (`dal`/`dam` 84×). Nejkomplementárnější v knize: `o`/`q` vpředu (−17,7) a `y` proti `n`, `r`, `l`, `m` vzadu (−32 až −15).
 **Meze:** míra nerozliší náhradu od stavby slova.
-**Soubory:** `scripts/mark_pairs_inverse.py`, `data/mark_pairs_inverse_run.txt`, FAKTA I94
+**Soubory:** `scripts/archive/analysis/mark_pairs_inverse.py`, `data/mark_pairs_inverse_run.txt`, FAKTA I94
 
 ### Jde čtvrtina kola po řádku dopředu?
 
 **Výsledek:** **slabě ano,** ale je to místo v řádku, ne stav: z kroků, kde se třída mění, jde dopředu 53,4 % (nula 50,0 ± 0,3 %, z +11; ruka 1 56 %, ruka 2 52,5 %, ruka 3 53 %), proti nule držící šev z +13,5, kontrola 92 %. S nulou držící místo v řádku náklon zmizí (z −2,0 až +0,9), třída slova závisí na jeho místě v řádku, ne na slovech před ním.
 **Meze:** třídy jsou hrubé; od zvyku ruky při plnění řádku to míra nerozliší.
-**Soubory:** `scripts/quarter_walk.py`, `data/quarter_walk_run.txt`, `scripts/quarter_walk_position.py`, `data/quarter_walk_position_run.txt`, FAKTA I95
+**Soubory:** `scripts/quarter_walk.py`, `data/quarter_walk_run.txt`, `scripts/archive/analysis/quarter_walk_position.py`, `data/quarter_walk_position_run.txt`, FAKTA I95
 
 ### Jde s místem v řádku i počet `e` a smyčka vysokého znaku?
 
 **Výsledek:** **počet `e` ne, smyčka ano.** Počet `e` po řádku skoro neklesá (1,42 → 1,37, z +2,2). Podíl dvou smyček roste od 30 % na druhém slově k 44 až 45 % u konce (z −9,9), u všech rukou; kontrola jen `k` proti `t` drží (`t` 27 % → 38 %, z −8,9). Volba `k`/`t` tedy jde s místem slova v řádku, nezávisle na třídě slova.
 **Meze:** míra je spád po místech, ne tvar řady; kolo cvakané po slovech neodliší od zvyku ruky.
-**Soubory:** `scripts/line_position_profile.py`, `data/line_position_profile_run.txt`, FAKTA I96
+**Soubory:** `scripts/archive/analysis/line_position_profile.py`, `data/line_position_profile_run.txt`, FAKTA I96
 
 ### Jsou slova na prstencích kola jazyk přepsaný znak za písmeno?
 
 **Výsledek:** **ne.** Prstenec 3 a prstenec 4 se středem nedají 14 ze 17 v žádném jazyce a čtení (80 kombinací). Prstenec 1, druhá půlka, 14 krátkých slov: 11 až 13 ze 14 v několika jazycích, ale nula to dá ve 2 až 8 sadách z 10.
-**Soubory:** `scripts/f66r_wheel_languages.py`, `data/f66r_wheel_languages_run.txt`, `data/f66r_wheel_languages_ofr_run.txt`, FAKTA I98
+**Soubory:** `scripts/archive/f66r_wheel_languages.py`, `data/f66r_wheel_languages_run.txt`, `data/f66r_wheel_languages_ofr_run.txt`, FAKTA I98
 
 ### Je osm nápisů ve středu kola jazyk přepsaný znak za písmeno?
 
 **Výsledek:** **ne.** V žádné z 60 kombinací jazyk × čtení nedá záměna 6 z 8; nula 0 ze 100 ve 49 kombinacích, nejvýš 15 ze 100; kontrola 10 z 10 všude. Sloupec f66r pod čtením „rodina `a` jeden znak“ dá 12 z 15 ve všech jazycích, ale sedí jen krátká slova z krajů, ne slova s `k`, `t`, `e`: není to jazyk, je to délka slov po tom čtení.
-**Soubory:** `scripts/f57v_centre_languages.py`, `data/f57v_centre_languages_run.txt`, `data/f66r_wheel_languages_ofr_run.txt`, FAKTA I97
+**Soubory:** `scripts/archive/analysis/f57v_centre_languages.py`, `data/f57v_centre_languages_run.txt`, `data/f66r_wheel_languages_ofr_run.txt`, FAKTA I97
 
 ### Je písmeno navíc na začátku řádku totéž co poslední znak slova před?
 
 **Výsledek:** **zčásti.** Šev na dvojicích navíc ušetří 0,24 bitu (A) a 0,36 (B), nula −0,11 a −0,09, strop 0,51 a 0,62. Po písmenu navíc nikdy nestojí `q` (po `-y` uvnitř řádku v 33 %). Na f49v znak před řádkem první znak nepředpovídá (−0,13, nula −0,12), na f76r slabě (0,08, nula −0,6).
-**Soubory:** `scripts/line_start_seam.py`, `data/line_start_seam_run.txt`, FAKTA I99
+**Soubory:** `scripts/archive/analysis/line_start_seam.py`, `data/line_start_seam_run.txt`, FAKTA I99
 
 ### Vyrábí některé nastavení kola podle znaku slovo vedle něj?
 
 **Výsledek:** **ne.** Z 825 konzistentních teorií má nejlepší na listech a kole z +3,2 až +3,8 (trefy 3 z 19, 1 z 5, 4 z 25, 4 z 15), tedy náhoda. Kniha dává až z +12, ale proti kolu s přeházenými položkami jen +1,3 až +3,0: trefy dělá tabulka písmene navíc (E14).
 **Meze:** prostor teorií je zdegenerovaný, 76 teorií má na kontrole z ≥ 3.
-**Soubory:** `scripts/wheel_pair_solver.py`, `data/wheel_pair_solver_run.txt`, `scripts/wheel_pair_solver_null.py`, `data/wheel_pair_solver_null_run.txt`, FAKTA I100
+**Soubory:** `scripts/archive/wheel_pair_solver.py`, `data/wheel_pair_solver_run.txt`, `scripts/archive/wheel_pair_solver_null.py`, `data/wheel_pair_solver_null_run.txt`, FAKTA I100
 
 ### Je přechodový graf středu krokem stroje, a je slovo výstup přechodu, nebo stavu?
 
 **Výsledek:** **ne.** Druhy kroků se od nuly liší o 1 až 2 body. Třída 0,19 až 0,24 bitu, šev 0,11 až 0,23, třída + šev 0,28 až 0,46; třída slova před nepřidá nic nad šev. Slovo je výstup stavu a posledního znaku slova před, ne přechodu. `t` roste s místem v řádku (0,29 → 0,39), s místem v běhu třídy ne.
-**Soubory:** `scripts/quarter_graph_walk.py`, `data/quarter_graph_walk_run.txt`, FAKTA I101
+**Soubory:** `scripts/archive/analysis/quarter_graph_walk.py`, `data/quarter_graph_walk_run.txt`, FAKTA I101
 
 ### Je některý text stranou jen jazyk přepsaný znak za písmeno, bez šifry?
 
 **Výsledek:** **ne.** Ze 126 jednotek s 60 a více glyfy má rozdíl podílu proti přeházené jednotce medián 0,20 (kontrola s jazykem pod klíčem 0,42); 5 jednotek má 0,35 a víc, všechny do 181 glyfů, všech 22 nad 300 glyfů do 0,29. Vítězný jazyk je největší slovník, ne jazyk.
 **Meze:** na kusech pod 120 glyfů test nerozliší jazyk od šumu ani u kontroly.
-**Soubory:** `scripts/substitution_climb.py`, `data/substitution_climb_run.txt`, `scripts/language_model.py`, FAKTA I102
+**Soubory:** `scripts/archive/substitution_climb.py`, `data/substitution_climb_run.txt`, `scripts/language_model.py`, FAKTA I102
 
 ### Drží se opakovaná slova stavu, a které rysy slova jsou klíč a které obsah?
 
 **Výsledek:** Opakovaná slova se stavu drží skoro jen švem: celý stav 0,193 proti nule 0,172 (z +11,6), jen konec slova před 0,464 proti 0,420 (z +16,4), jen čtvrtina 0,385 proti 0,371. Klíč je začátek a vysoký znak (první glyf 0,194 bitu se koncem slova před), obsah spíš konec; nejméně vázané jsou poslední glyf (0,009), počet `e` (0,006) a koncovka (0,023).
-**Soubory:** `scripts/state_key_content.py`, `data/state_key_content_run.txt`, `data/state_key_content_normalized_run.txt`, FAKTA I103
+**Soubory:** `scripts/archive/analysis/state_key_content.py`, `data/state_key_content_run.txt`, `data/state_key_content_normalized_run.txt`, FAKTA I103
 
 ### Říká znak před řádkem na f49v, f76r a f66r něco o celém řádku?
 
 **Výsledek:** **ne.** f49v (20 řádků): podíl slov s `e` p 0,014, koncovky p 0,028, ostatní nic; f76r a f66r nic. Dvě hodnoty pod 0,05 z dvanácti testů jsou náhoda.
-**Soubory:** `scripts/leaf_sign_line.py`, `data/leaf_sign_line_run.txt`, FAKTA I104
+**Soubory:** `scripts/archive/analysis/leaf_sign_line.py`, `data/leaf_sign_line_run.txt`, FAKTA I104
 
 ### Chová se některý glyf jako mezera?
 
 **Výsledek:** **předpověď nevyšla.** Předpověď, že mezera přeruší paměť nejvíc, nevyšla. Přes mezeru si glyf za ní drží 5,8 % své entropie, přes `a` 2,2 %, `sh` 3,4 %, `t` 3,7 %, `k` 4,3 %, `p` 5,4 %, `ch` 5,6 %; `o`, `d`, `y`, `s`, `e` paměť nesou (10 až 37 %).
 **Meze:** míra nerozliší skrytou hranici od stavby slova.
-**Soubory:** `scripts/hidden_space.py`, `data/hidden_space_run.txt`, `data/hidden_space_normalized_run.txt`, FAKTA I105
+**Soubory:** `scripts/archive/analysis/hidden_space.py`, `data/hidden_space_run.txt`, `data/hidden_space_normalized_run.txt`, FAKTA I105
 
 ### Je vysoký znak v lavici `e` + vysoký znak + `e`?
 
 **Výsledek:** **sedí se složeninou.** Místo v řádku: E vpředu 0,459 (z −12,6), G vzadu 0,532 (z +13,2), B mezi 0,489 (z −1,9). B stejně daleko od E jako od G (0,22 a 0,22). Vysoký v lavici driftuje jako holý (0,42 → 0,53 proti 0,30 → 0,42). Tři čtvrtiny výskytů mají v knize dvojče s holým vysokým (`chckhy` ↔ `chky`).
 **Meze:** psaní skoro nedává `e` před vysoký znak, `eke` takhle ověřit nejde.
-**Soubory:** `scripts/bench_gallows_as_e.py`, `data/bench_gallows_as_e_run.txt`, FAKTA I106
+**Soubory:** `scripts/archive/analysis/bench_gallows_as_e.py`, `data/bench_gallows_as_e_run.txt`, FAKTA I106
 
 ### Jsou lavice `ch` a `sh` běhy `e`?
 
 **Výsledek:** `ch` → `ee` dvojče u 253 typů z 2412, `ch` → `e` 394; `sh` → `ee` 156 z 3934, `sh` → `eye` 0 z 1072. Místo v řádku E 0,489, C 0,506, S 0,431 (z −9,0). `ch` se chová jako `ee` nebo `e`; `sh` jako `ee` nebo `e` s něčím navíc, co táhne slovo k začátku řádku; co je v lavici `sh` vepsané, z textu nejde určit.
-**Soubory:** `scripts/benches_as_e.py`, `data/benches_as_e_run.txt`, FAKTA I107
+**Soubory:** `scripts/archive/analysis/benches_as_e.py`, `data/benches_as_e_run.txt`, FAKTA I107
 
 ### Nese nevázaná část slova jazyk, jedno písmeno na slovo?
 
 **Výsledek:** **ne.** Ve všech 16 proudech jsou bity po nejlepší záměně rovné přeházenému proudu (rozdíl do 0,05; ruka 1 poslední glyf 3,30 proti 3,29), slovníkový podíl 2 až 8 bodů nad přeházeným. Skupiny podle prvního znaku (30 proudů): nejvýš o 0,08; jediný velký rozdíl (0,58 proti 0,10, řádky na `q`) je artefakt římských číslic ve slovníku `frm`.
-**Soubory:** `scripts/content_stream_climb.py`, `data/content_stream_climb_run.txt`, `data/content_stream_climb_skupiny_run.txt`, FAKTA I108
+**Soubory:** `scripts/archive/content_stream_climb.py`, `data/content_stream_climb_run.txt`, `data/content_stream_climb_skupiny_run.txt`, FAKTA I108
 
 ### Čte řada jako abeceda po pořádku s některým otáčením list f66r?
 
 **Výsledek:** **ne.** Ze 7040 hypotéz je na f66r nejlepší 3,80 bitu (+6,4 sd nad mediánem pole 5,41), „staticky, jen koncovka, italská abeceda od 18 pozpátku“; všech 15 nejlepších je statických a z koncovek, žádné otáčení. Ruka 1 3,76 bitu. Jazyk by měl 3,0 až 3,3 bitu; je to přejmenování koncovek `y`/`dy`.
-**Soubory:** `scripts/wheel_brute.py`, `data/wheel_brute_run.txt`, `data/wheel_brute_ruka1_run.txt`, FAKTA I109
+**Soubory:** `scripts/archive/wheel_brute.py`, `data/wheel_brute_run.txt`, `data/wheel_brute_ruka1_run.txt`, FAKTA I109
 
 ### Má obsah slov v pořadí po řádku stavbu, bez jazyka?
 
 **Výsledek:** **ano, malá a robustní.** Nad nulou držící šev i místo, vzdálenost 1, ruky 1/2/3: smyčky × počet `e` 0,042/0,038/0,050 bitu (z +12/+10/+17), koncovka 0,029/0,051/0,038, jádro 0,030/0,047/0,046. Vazba plocho do čtyř slov v ruce 1, dvě slova a pak nic v rukách 2 a 3.
 **Meze:** nula pro všechny ruce dohromady míchá ruky, proto platí čísla po rukách; barva řádku z této nuly se v I112 ukázala jako barva stránky.
-**Soubory:** `scripts/content_sequence_mi.py`, `data/content_sequence_mi_run.txt`, `scripts/content_distance_profile.py`, `data/content_distance_profile_run.txt`, FAKTA I110
+**Soubory:** `scripts/archive/analysis/content_sequence_mi.py`, `data/content_sequence_mi_run.txt`, `scripts/archive/analysis/content_distance_profile.py`, `data/content_distance_profile_run.txt`, FAKTA I110
 
 ### Je holé `c` přepisu `e`?
 
 **Výsledek:** **`c` není `e` na místě `e`, je to načatá lavice.** Holé `c`: 110 výskytů, 48 % na začátku slova, 64 % těsně před `t` (37 %) nebo `k` (27 %). Nejblíž je profil `cth` (0,32), `e` je daleko (0,65, vzorek `e` od `e` 0,07 ± 0,02, z +39). Je to první tah lavice bez druhého tahu.
-**Soubory:** `scripts/bare_c_as_e.py`, `data/bare_c_as_e_run.txt`, FAKTA I111
+**Soubory:** `scripts/archive/analysis/bare_c_as_e.py`, `data/bare_c_as_e_run.txt`, FAKTA I111
 
 ### Odkud se bere barva řádku: z řádku, nebo ze stránky?
 
 **Výsledek:** **barva je stránky.** Stránka R² 0,22 / 0,26 / 0,27 (smyčky / `e` / A) proti nule 0,06; odstavec 0,23 / 0,27 / 0,28. Řádek nad ním koreluje r +0,25 / +0,30 / +0,30, po odečtení průměru stránky zbyde r +0,04 / +0,05 (z +2). Nastavení se mění po stránkách, ne po řádcích.
-**Soubory:** `scripts/line_colour_sources.py`, `data/line_colour_sources_run.txt`, FAKTA I112
+**Soubory:** `scripts/archive/analysis/line_colour_sources.py`, `data/line_colour_sources_run.txt`, FAKTA I112
 
 ## Pokusy se stroji a koly
 
@@ -444,12 +444,12 @@ Pomůcky postavené podle f57v a sloupců a to, co napíšou.
 
 ![Arch, který čtenáři dostali: 24 znaků kola v náhodném pořadí](images/teorie/f57v_hacky_naslepo.jpg)
 
-**Soubory:** `scripts/f57v_hook_shapes.py`, `data/f57v_hook_shapes_raters.tsv`, `data/f57v_hook_shapes_run.txt`, FAKTA I79
+**Soubory:** `scripts/archive/analysis/f57v_hook_shapes.py`, `data/f57v_hook_shapes_raters.tsv`, `data/f57v_hook_shapes_run.txt`, FAKTA I79
 
 ### Jsou řádky f66r varianty jedné věty a proč mají stejný počet slov?
 
 **Výsledek:** **slabé.** Slova na stejném místě dvou řádků jsou si podobnější než v přeházených řádcích o 0,2 až 1,2 % (opatrný řez 11,0 %), ale f66r je v tom mezi stránkami 27. až 70. z 90. Rozptyl počtu slov v 27 plných řádcích je 0,73 až 1,00 toho, co dá nové naplnění (tolik nebo míň v 16,5 až 55,7 %): stejný počet slov dává šířka řádku. Řádky u téhož slova sloupce nejsou podobnější než u různých slov (rozdíl −0,052 až +0,011).
-**Soubory:** `scripts/f66r_lines_alike.py`, `data/f66r_lines_alike_run.txt`, FAKTA I78
+**Soubory:** `scripts/archive/analysis/f66r_lines_alike.py`, `data/f66r_lines_alike_run.txt`, FAKTA I78
 
 ### Co říkají sloupce f66r o sobě navzájem, bez řádků textu?
 
@@ -460,48 +460,48 @@ Pomůcky postavené podle f57v a sloupců a to, co napíšou.
 - **Znaky jako glyfy slova (17):** poslední glyf slova je mezi jeho znaky u 5 z 15 (rozdání 2,5; 5,2 %), všech pět má šablonu (0,4 %); čtyři z pěti jsou I25, nové je `saly`.
 - **Slova z kola (18):** tři slova z 15 (`saiin`, `saly`, `dary`) psaná položkami kola, čekáno 0,68 (1,76 %).
 **Meze:** patnáct slov a 34 znaků; šablona i „poslední glyf mezi znaky“ vybrané po prohlédnutí.
-**Soubory:** `scripts/f66r_column_alone.py`, `data/f66r_column_alone_run.txt`, FAKTA I77
+**Soubory:** `scripts/archive/analysis/f66r_column_alone.py`, `data/f66r_column_alone_run.txt`, FAKTA I77
 
 ### Děje se s dvojicemi značek z kola něco v textu téhož písaře?
 
 **Výsledek:** **slabé.** Text nedělá s dvojicemi z kola nic, co by nedělal s jinými dvojicemi podobných znaků, až na to, že oba znaky stojí ve slovech vedle sebe (`ol`, `ok`, `od`, `ar`): hladina 0,74 až 0,79 u ruky 1 (p 0,004 až 0,036), 0,74 až 0,77 u ruky 2, celý text 0,68 až 0,76. Psané pořadí se od obráceného neliší (p 0,17 až 0,85); rozdíl ruky 1 proti rukám 2 a 3 test nerozliší.
 **Meze:** záměnu a oblékání kontrola u kola v realistické síle neviděla; měřitelných dvojic je deset.
-**Soubory:** `scripts/mark_pairs_in_text.py`, `data/mark_pairs_in_text_run.txt`, `data/mark_pairs_in_text_run_first.txt`, `docs/pozorovani/spojeni_dvojice.md`, FAKTA I76
+**Soubory:** `scripts/archive/analysis/mark_pairs_in_text.py`, `data/mark_pairs_in_text_run.txt`, `data/mark_pairs_in_text_run_first.txt`, `docs/pozorovani/spojeni_dvojice.md`, FAKTA I76
 
 ### Říká krok po čtvrtém prstenci šev ruky 1, a stojí to na tom, jak se prstenec čte?
 
 **Výsledek:** **slabá stopa.** Stopa stojí na jediném slově prstence: `teodar` stojí dvě místa za `y`. Když slovo prstence dává svůj první glyf, zamíchané prstence dopadnou stejně nebo líp v 0,75 % (háčky jako v přepisu) a 2,25 % (jako `r`); bez toho pravidla 15,30 a 22,45 %. Ruce 2 a 3: 15,7 až 63,0 %.
 **Meze:** je to jedno políčko rodiny I75, kolo je jedno; kontrola vidí krok od 4,2 % švů, ruka 1 má 4,0 %.
-**Soubory:** `scripts/wheel_ring4_step.py`, `data/wheel_ring4_step_run.txt`, `data/wheel_ring4_step_run_first.txt`, FAKTA I81
+**Soubory:** `scripts/archive/analysis/wheel_ring4_step.py`, `data/wheel_ring4_step_run.txt`, `data/wheel_ring4_step_run_first.txt`, FAKTA I81
 
 ### Je šev řada a čtvrtý prstenec pootočené proti sobě?
 
 **Výsledek:** Z 90 políček jsou pod 5 % dvě (náhodou 4,5), nejmenší 3,0 %; ruka 1 nevyčnívá v žádné části. Stálé pootočení test vidí od 10 až 20 % slov, krok po slově od 10 %, stav z prvního znaku řádku od 5 %. Pod desetinou slov zůstává otevřené.
-**Soubory:** `scripts/wheel_two_rings.py`, `data/wheel_two_rings_run.txt`, `data/wheel_two_rings_run_first.txt`, `scripts/wheel_two_rings_hooks.py`, `data/wheel_two_rings_hooks_run.txt`, `docs/pozorovani/spojeni_dva_prstence.md`, FAKTA I80
+**Soubory:** `scripts/archive/analysis/wheel_two_rings.py`, `data/wheel_two_rings_run.txt`, `data/wheel_two_rings_run_first.txt`, `scripts/archive/analysis/wheel_two_rings_hooks.py`, `data/wheel_two_rings_hooks_run.txt`, `docs/pozorovani/spojeni_dva_prstence.md`, FAKTA I80
 
 ### Je šev pootočení prstenců skutečného kola?
 
 **Výsledek:** Šev na skutečném kole nevychází líp než na kole s rozdanými znaky: vzácných políček 61 z 1 050, zamíchaná kola průměrně 51,4. Jediná stopa u ruky 1: čtvrtý prstenec ob jedno místo, 908 zásahů proti 582,8 čekaným na 7 396 švech (zamíchaná kola 1,7 až 2,4 %), ale stojí na pravidle „slovo prstence dává první glyf“ (z jednotlivých znaků 17,7 až 35,7 %).
 **Meze:** stopy vybrané po prohlédnutí; test dva prstence proti sobě vidí až od 37 % slov (zúžen v I80); kolo je jedno.
-**Soubory:** `scripts/wheel_rotation_search.py`, `data/wheel_rotation_search_run.txt`, `data/wheel_rotation_search_within_run.txt`, `docs/pozorovani/spojeni_otaceni.md`, FAKTA I75
+**Soubory:** `scripts/archive/wheel_rotation_search.py`, `data/wheel_rotation_search_run.txt`, `data/wheel_rotation_search_within_run.txt`, `docs/pozorovani/spojeni_otaceni.md`, FAKTA I75
 
 ### Kde v odstavcích f66r a f49v stojí číslované znaky a co stojí u druhých řádků?
 
 **Výsledek:** **slabé.** Znaky 169 a 172 stojí u druhých řádků odstavců, které začínají na `t`, ale 195 tam nestojí: se všemi třemi dva ze tří (5,65 %), bez 195 dva ze dvou (2,02 %). Řádky na `sair` jsou na listu všechny tři druhé řádky odstavců 1, 4 a 5 (0,20 %), v knize mimo f66r jeden druhý řádek ze 735 (0,14 %). Odstavce nejsou tatáž věta ve variantách (0,223 proti 0,214; 19,2 %).
 **Meze:** tři číslované znaky a pět odstavců, rysy vybrané po prohlédnutí.
-**Soubory:** `scripts/f66r_paragraphs.py`, `data/f66r_paragraphs_run.txt`, FAKTA I82
+**Soubory:** `scripts/archive/analysis/f66r_paragraphs.py`, `data/f66r_paragraphs_run.txt`, FAKTA I82
 
 ### Je znak sloupce f66r počet nebo úhel na kole?
 
 **Výsledek:** **slabé.** Jediná stopa na hraně: odpočítáno od konce prvního prstence padnou tři slova sloupce ze 13 na podobnou položku (`saiin` na `saiin`, `qokal` na `qokar`, `ykeol` na `shkeal`; rozdání 0,97 %), přes všech 27 čísel 3,6 %; s položkami podle přepisu 2,5 %, jmenovaná slova mizí. Na f49v nic (1 řádek ze 17, 85,9 %). Úhel (21) nic: 0,368 proti 0,345 (23,4 %). Tentýž znak nedává totéž slovo, funkce „znak → slovo“ to není.
 **Meze:** třináct slov, druhá tabulka a teorie 21 přidané po prohlédnutí.
-**Soubory:** `scripts/f66r_counting.py`, `data/f66r_counting_run.txt`, FAKTA I83
+**Soubory:** `scripts/archive/analysis/f66r_counting.py`, `data/f66r_counting_run.txt`, FAKTA I83
 
 ### Jsou slova sloupce f66r blíž tomu, co je psáno na kole, než stejně vzácná slova knihy?
 
 **Výsledek:** **platí s výhradou.** Průměrná podoba sloupce 0,757 proti 0,634 u stejně vzácných slov knihy (0,03 % tažených sloupců), ale nesou to tři slova psaná na kole celá (`saiin`, `saly`, `dary`) a jejich sourozenci; osm slov mimo rodiny a `saiin` kolu blíž není (0,669 proti 0,640; 26,00 %). Jen celé položky 1,46 %, čtvrtý prstenec sám 1,23 %.
 **Meze:** kontrola se známou odpovědí není; které slovo z rodiny ponechat, bylo zvoleno po první tabulce.
-**Soubory:** `scripts/f66r_words_from_wheel.py`, `data/f66r_words_from_wheel_run.txt`, `data/f66r_words_from_wheel_run_first.txt`, FAKTA I84
+**Soubory:** `scripts/archive/analysis/f66r_words_from_wheel.py`, `data/f66r_words_from_wheel_run.txt`, `data/f66r_words_from_wheel_run_first.txt`, FAKTA I84
 
 ### Je sloupec slov f66r blízko právě kolu f57v, a záleží na pořadí položek na kole?
 
@@ -510,12 +510,12 @@ Pomůcky postavené podle f57v a sloupců a to, co napíšou.
 
 ![Spoj prvního prstence: saiin, čára začátku, značka v, saly a soeos](images/teorie/f57v_zacatek_prvniho_prstence.jpg)
 
-**Soubory:** `scripts/f66r_words_from_circles.py`, `data/f66r_words_from_circles_run.txt`, `scripts/f57v_ring1_start.py`, `data/f57v_ring1_start_run.txt`, `scripts/f57v_ring1_gaps.py`, `data/f57v_ring1_gaps_run.txt`, FAKTA I85
+**Soubory:** `scripts/archive/analysis/f66r_words_from_circles.py`, `data/f66r_words_from_circles_run.txt`, `scripts/archive/analysis/f57v_ring1_start.py`, `data/f57v_ring1_start_run.txt`, `scripts/archive/analysis/f57v_ring1_gaps.py`, `data/f57v_ring1_gaps_run.txt`, FAKTA I85
 
 ### Jsou slova sloupce f66r slova z okrajů řádků?
 
 **Výsledek:** **měření drží, nález to není (je to známé A28).** Slova tvaru šablony stojí poslední v řádku v 51,1 % výskytů (93 ze 182), ale tři čtvrtiny končí na `-ry` nebo `-ly` a jiná slova na tyto konce tam stojí ve 47,1 %; proti slovům se stejnými dvěma posledními glyfy šablona nic nepřidává (51,4 % proti 51,7 %). Sloupec jako celek 14,5 %, 69 % výskytů je uprostřed řádku; slova kola na okrajích nestojí (9,1 % proti 12,8 %).
-**Soubory:** `scripts/f66r_column_line_edges.py`, `data/f66r_column_line_edges_run.txt`, FAKTA I86
+**Soubory:** `scripts/archive/analysis/f66r_column_line_edges.py`, `data/f66r_column_line_edges_run.txt`, FAKTA I86
 
 ### Stojí značky ve skupinách od sebe jako položky, nebo jako písmena slova?
 
@@ -523,7 +523,7 @@ Pomůcky postavené podle f57v a sloupců a to, co napíšou.
 
 **Meze:** čtvrtý prstenec je vynechaný, dvojic značek je jen deset a tři a míra skoro jen opakuje tabulku úhlů položek (26,9 proti 27,0).
 
-**Soubory:** `scripts/f57v_mark_gaps.py`, `data/f57v_mark_gaps_run.txt`, `scripts/f57v_ring1_gaps.py`, I87
+**Soubory:** `scripts/archive/analysis/f57v_mark_gaps.py`, `data/f57v_mark_gaps_run.txt`, `scripts/archive/analysis/f57v_ring1_gaps.py`, I87
 
 ### Šifry nad řadou sedmnácti značek (M8 až M11)
 
@@ -545,7 +545,7 @@ Pomůcky postavené podle f57v a sloupců a to, co napíšou.
 
 **Meze:** zkoušeno 240 výkladů z 66 milionů, síto je osm hrubých čísel na 2 000 slovech.
 
-**Soubory:** `scripts/f57v_wheel.py`, `scripts/f57v_wheels.py`, `data/f57v_wheels_run.txt`, `data/f57v_wheels.tsv`, `docs/pozorovani/f57v_kola.md`, I32
+**Soubory:** `scripts/archive/f57v_wheel.py`, `scripts/archive/analysis/f57v_wheels.py`, `data/f57v_wheels_run.txt`, `data/f57v_wheels.tsv`, `docs/pozorovani/f57v_kola.md`, I32
 
 ### Pomůcka podle teorie kola na krátkém textu (rychlý pokus)
 
@@ -576,7 +576,7 @@ ven:     dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 
 **Meze:** jeden lamač, jedna míra, 12 000 slov. Prošlo osmou recenzí.
 
-**Soubory:** `scripts/wheel_device_solver.py`, `data/wheel_device_solver_run.txt`, I41
+**Soubory:** `scripts/archive/wheel_device_solver.py`, `data/wheel_device_solver_run.txt`, I41
 
 ### Stačilo by prvnímu lamači víc textu?
 
@@ -584,7 +584,7 @@ ven:     dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 
 **Meze:** jeden lamač, jeden jazyk, jedno rozdání. Bez recenze.
 
-**Soubory:** `scripts/wheel_device_solver_scale.py`, `data/wheel_device_solver_scale_run.txt`, I49
+**Soubory:** `scripts/archive/wheel_device_solver_scale.py`, `data/wheel_device_solver_scale_run.txt`, I49
 
 ### Druhý lamač: jde pomůcka rozlousknout z návaznosti?
 
@@ -592,7 +592,7 @@ ven:     dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 
 **Meze:** slabiky, naše pomůcka se známým pravidlem, parametry voleny s pohledem na pravdu. Bez recenze.
 
-**Soubory:** `scripts/wheel_device_solver2.py`, `data/wheel_device_solver2_run.txt`, [zpráva](docs/pozorovani/lamac_kola_2.md), I54
+**Soubory:** `scripts/archive/wheel_device_solver2.py`, `data/wheel_device_solver2_run.txt`, [zpráva](docs/pozorovani/lamac_kola_2.md), I54
 
 ### Třetí lamač: posun stránky jako další neznámá
 
@@ -600,7 +600,7 @@ ven:     dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 
 **Meze:** rozptyl jen přes rozdělení řádků, pomůcka naše se známým pravidlem. Bez recenze.
 
-**Soubory:** `scripts/wheel_device_solver3.py`, `data/wheel_device_solver3_run.txt`, [zpráva](docs/pozorovani/lamac_kola_3.md), I58
+**Soubory:** `scripts/archive/wheel_device_solver3.py`, `data/wheel_device_solver3_run.txt`, [zpráva](docs/pozorovani/lamac_kola_3.md), I58
 
 ### Mění stav to, co následuje po slově? Vrstvy teorie jednotlivě a uvnitř archu
 
@@ -608,7 +608,7 @@ ven:     dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 
 **Meze:** stav je třída znaku (čtyři nejčastější a ostatní), nulová slova jen do čtvrtiny, jedno rozdání každé zasazené tabulky. Po recenzi 7. 10.
 
-**Soubory:** `scripts/state_kinds.py`, `data/state_kinds_run.txt`, I42
+**Soubory:** `scripts/archive/analysis/state_kinds.py`, `data/state_kinds_run.txt`, I42
 
 ### Kolik textu by test obou kol naráz potřeboval?
 
@@ -616,7 +616,7 @@ ven:     dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 
 **Meze:** delší text je tentýž rozvrh několikrát za sebou, čísla mezi dvěma rozdáními kolísají až o polovinu. Bez recenze.
 
-**Soubory:** `scripts/state_kinds_size.py`, `data/state_kinds_size_run.txt`, I53
+**Soubory:** `scripts/archive/analysis/state_kinds_size.py`, `data/state_kinds_size_run.txt`, I53
 
 ### Je kolo stránky nějaké jednoduché dělení stránek?
 
@@ -624,7 +624,7 @@ ven:     dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 
 **Meze:** špatné dělení dalo na zasazeném kole až +3,9, míra kolísá kolem ±1. Po recenzi 7. 10. (nález 6).
 
-**Soubory:** `scripts/state_groups.py`, `data/state_groups_run.txt`, `scripts/state_groups_power.py`, `data/state_groups_power_run.txt`, `scripts/state_groups_power2.py`, `data/state_groups_power2_run.txt`, I50
+**Soubory:** `scripts/archive/analysis/state_groups.py`, `data/state_groups_run.txt`, `scripts/archive/analysis/state_groups_power.py`, `data/state_groups_power_run.txt`, `scripts/archive/analysis/state_groups_power2.py`, `data/state_groups_power2_run.txt`, I50
 
 ### Dá se dělení archů najít hledáním, bez hádání?
 
@@ -632,7 +632,7 @@ ven:     dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 
 **Meze:** jedno rozdání, druhý běh je jiné rozdání než první. Po recenzi 7. 10. (nález 3).
 
-**Soubory:** `scripts/state_groups_search.py`, `data/state_groups_search_run.txt`, I52
+**Soubory:** `scripts/archive/analysis/state_groups_search.py`, `data/state_groups_search_run.txt`, I52
 
 ### Je v textu rozvrh nastavení po řádcích?
 
@@ -640,7 +640,7 @@ ven:     dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 
 **Meze:** jedno rozdání zasazené tabulky, šest délek, podoby textu na sobě závisejí. Po recenzi 7. 10. (nález 7).
 
-**Soubory:** `scripts/state_line_cycle.py`, `data/state_line_cycle_run.txt`, `scripts/state_line_cycle_hand1.py`, `data/state_line_cycle_hand1_run.txt`, `scripts/state_line_cycle_power.py`, `data/state_line_cycle_power_run.txt`, I51
+**Soubory:** `scripts/archive/analysis/state_line_cycle.py`, `data/state_line_cycle_run.txt`, `scripts/archive/analysis/state_line_cycle_hand1.py`, `data/state_line_cycle_hand1_run.txt`, `scripts/archive/analysis/state_line_cycle_power.py`, `data/state_line_cycle_power_run.txt`, I51
 
 ### Je v textu nastavení řádku, které není nikde zapsané?
 
@@ -648,7 +648,7 @@ ven:     dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 
 **Meze:** pomalu se měnící nastavení test od plynulé změny textu po stránce (+4,1 až +5,8 u slova) neodliší. Bez recenze.
 
-**Soubory:** `scripts/line_setting.py`, `data/line_setting_run.txt`, `scripts/line_setting_figure.py`, `data/line_setting_figure_run.txt`, `images/teorie/nastaveni_radku.png`, I91
+**Soubory:** `scripts/archive/analysis/line_setting.py`, `data/line_setting_run.txt`, `scripts/archive/line_setting_figure.py`, `data/line_setting_figure_run.txt`, `images/teorie/nastaveni_radku.png`, I91
 
 ### Je šev pootočení kola? (jedno rozdělení začátků posunuté po kruhu)
 
@@ -656,7 +656,7 @@ ven:     dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 
 **Meze:** zkouší jen čistý posun jednoho rozdělení přes všechny začátky. Po recenzi 7. 10. (nález 9).
 
-**Soubory:** `scripts/seam_as_shift.py`, `data/seam_as_shift_run.txt`, I43
+**Soubory:** `scripts/archive/analysis/seam_as_shift.py`, `data/seam_as_shift_run.txt`, I43
 
 ### Říká kolo, které znaky jsou písmena? (kostry slov ze znaků kola a ze zbytku)
 
@@ -664,7 +664,7 @@ ven:     dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 
 **Meze:** zkouší jen čtení, kde jedno slovo nese jednu jednotku danou kostrou; nula nedrží místo v řádku (F23) a kontroly byly bez nulových slov.
 
-**Soubory:** `scripts/wheel_skeleton.py`, `data/wheel_skeleton_run.txt`, I35
+**Soubory:** `scripts/archive/analysis/wheel_skeleton.py`, `data/wheel_skeleton_run.txt`, I35
 
 ### Je střed kola návod k přeskládání slov?
 
@@ -677,7 +677,7 @@ ven:     dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 - **Přeházení bez pevného vzoru:** u ruky 3 se pořadí od přeházeného neliší víc, než test rozliší (0,9 odchylky; tabulka bez nul 5,1, latina 10,9) (F25).
 - **Skladba řádku:** kus slova s málo třídami vyvážení nenese (rukopis −4,6 až +1,2, nosič 14 až 39 odchylek) (F28).
 
-**Soubory:** `scripts/tie_by_distance.py`, `data/tie_by_distance_run.txt`, `scripts/line_composition.py`, `data/line_composition_run.txt`, `scripts/table_solver.py`, `data/table_solver_twos_run.txt`, `data/table_solver_fours_run.txt`, `data/table_solver_backwards_run.txt`, F25, F26, F28, F30
+**Soubory:** `scripts/archive/analysis/tie_by_distance.py`, `data/tie_by_distance_run.txt`, `scripts/archive/analysis/line_composition.py`, `data/line_composition_run.txt`, `scripts/archive/table_solver.py`, `data/table_solver_twos_run.txt`, `data/table_solver_fours_run.txt`, `data/table_solver_backwards_run.txt`, F25, F26, F28, F30
 
 ### Otáčí tabulku poslední znak předchozího slova? (stav ze švu)
 
@@ -685,7 +685,7 @@ ven:     dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 
 **Meze:** stav je třída posledního znaku (čtyři nejčastější a ostatní), každá kontrola je jedno rozdání a odchylky z deseti přeházení jsou hrubé. Prošlo sedmou recenzí.
 
-**Soubory:** `scripts/state_from_seam.py`, `data/state_from_seam_run.txt`, `scripts/table_solver.py`, `data/table_solver_state_bench.txt`, `data/table_solver_state_run.txt`, I36
+**Soubory:** `scripts/archive/analysis/state_from_seam.py`, `data/state_from_seam_run.txt`, `scripts/archive/table_solver.py`, `data/table_solver_state_bench.txt`, `data/table_solver_state_run.txt`, I36
 
 ### Pravidla jako inverze: jak to potvrdit, a znak `x` v knize
 
@@ -710,7 +710,7 @@ Deník je v archivu.
 - **Recenze:** [druhá](docs/pozorovani/recenze_2026-10-05_b.md), [třetí](docs/pozorovani/recenze_2026-10-06.md), [čtvrtá](docs/pozorovani/recenze_2026-10-06_b.md).
 - **Stroje podle f57v:** [F1 až F3, tři pomůcky postavené doslova podle f57v](docs/hypotezy_agenti/mechanismus.md#f1-az-f3-tri-pomucky-postavene-doslova-podle-f57v) s nákresy v `images/stroje/` (například [řetěz postav](images/stroje/f57v_04_retez_postav.svg)), stroje M8 až M11, testy T5 a T6 tamtéž, [přesná kopie kola s rodinou výkladů](docs/pozorovani/f57v_kola.md) (`images/znacky/f57v_kolo.svg`).
 - **Znak navíc na začátku řádku:** [Vlastnosti, Řádek a odstavec](VLASTNOSTI.md#radek-a-odstavec), [normalizovaný korpus](docs/pozorovani/normalizovany_korpus.md), zápisy v `EXPERIMENTY.md` ([T6](EXPERIMENTY.md#jdou-zacatky-radku-pod-sebou-po-kruhu-t6), [pevné pořadí](EXPERIMENTY.md#jdou-znaky-navic-pred-radky-pod-sebou-v-pevnem-poradi), [dva klíče](EXPERIMENTY.md#dva-klice-naraz-znamena-znak-radku-neco-uvnitr-sve-stranky), [čím řádek začíná](EXPERIMENTY.md#cim-radek-zacina-slovem-se-zacatkem-nebo-holym), [za kresbou](EXPERIMENTY.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku)), [seznam přestěhovaných zápisů](EXPERIMENTY.md#kolo-na-f57v-a-sloupce-znacek-na-f49v-a-f66r-prestehovano).
-- **Skripty:** `scripts/column_f49v.py`, `scripts/column_f66r.py`, `scripts/column_ring_order.py`, `scripts/margin_key.py`, `scripts/numerals_hunt.py`, `scripts/setting_marks.py`, `scripts/f57v_device.py`, `scripts/f57v_drawing.py`, `scripts/ring_strips.py`, `scripts/glossary_f66r.py`, `scripts/cipher_marks.py`, `scripts/mark_figures.py`, `scripts/f57v_items.py`, `scripts/readers_f57v.py`, `scripts/f57v_wheel.py`, `scripts/f57v_wheels.py`, `scripts/line_initials.py`, `scripts/todo_mechanism.py` (T5 a T6), `scripts/marks_order.py`, `scripts/marks_page.py`, `scripts/drawing_restart.py`.
+- **Skripty:** `scripts/column_f49v.py`, `scripts/archive/analysis/column_f66r.py`, `scripts/archive/analysis/column_ring_order.py`, `scripts/archive/analysis/margin_key.py`, `scripts/archive/analysis/numerals_hunt.py`, `scripts/archive/analysis/setting_marks.py`, `scripts/f57v_device.py`, `scripts/f57v_drawing.py`, `scripts/ring_strips.py`, `scripts/archive/analysis/glossary_f66r.py`, `scripts/cipher_marks.py`, `scripts/mark_figures.py`, `scripts/archive/analysis/f57v_items.py`, `scripts/archive/analysis/readers_f57v.py`, `scripts/archive/f57v_wheel.py`, `scripts/archive/analysis/f57v_wheels.py`, `scripts/line_initials.py`, `scripts/todo_mechanism.py` (T5 a T6), `scripts/archive/analysis/marks_order.py`, `scripts/archive/analysis/marks_page.py`, `scripts/archive/analysis/drawing_restart.py`.
 - **Data:** `data/f57v_prstence.tsv`, `data/f57v_polozky.tsv`, `data/f66r_sloupce.tsv`, `data/f57v_wheels.tsv`, `data/readers_f57v/`, `data/corpus/tokens.tsv`.
 - **Literatura:** [rešerše k f57v, f49v a f66r](docs/reserse/f57v_literatura.md); námět na článek v [námětech](docs/clanky/NAMETY.md), číslo 21.
 - **Skeny:** `data/scans/f57v.jpg`, `data/scans/f49v.jpg`, `data/scans/f49v_full.jpg`, `data/scans/f66r.jpg`; výřezy v `images/cisla/` a `images/znacky/`.
@@ -722,5 +722,5 @@ RemoteFox (13. 10. 2026): „úplně primitivní debilní rewrite rules“: pár
 
 **Meze:** jen záměna jednoho glyfu za jiný v začátku a jádru; slovo knihy jako měřítko říká, co text zná, ne co je čitelné; prstenec 4 a střed nezkoušené.
 
-**Soubory:** `scripts/wheel_pair_rules.py`, `data/wheel_pair_rules_run.txt`, FAKTA I114
+**Soubory:** `scripts/archive/analysis/wheel_pair_rules.py`, `data/wheel_pair_rules_run.txt`, FAKTA I114
 

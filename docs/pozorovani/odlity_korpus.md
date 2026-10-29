@@ -89,7 +89,7 @@ Celá tabulka 66 strojů je v `docs/hypotezy_agenti/mechanismus.md`. Mimo starou
 Řeže se syrová EVA; volné tvary slučují až čtecí funkce jako vždy (`lines.voynich_paragraphs` a `pages.voynich_pages`: `t→k`, `f→p`, `cth→ckh`, `cfh→cph`, `sh→ch`, `ii→i`; `label_pages.read` a `machines_labels.read_rows` nic). Korpus je uložený ve formátu přepisu (`data/unglued/careful.txt`, `loose.txt`, `rest.txt`): hlavičky stránek a značky lokusů beze změny, nový řez je tečka. Čtou ho `unglued.pages(form)` a `unglued.paragraphs(language, form)`; `unglued.read_as_manuscript(form)` ho podstrčí každé staré čtecí funkci.
 
 - **Opatrná podoba.** Slovo mimo vzorec přední kus + počet `e` + zadní kus se rozřízne na dvě, když kratší část je *kus* a delší část stojí v přepisu aspoň dvakrát sama. Kus je slovo, které (1) stojí samo aspoň v 0,1 % slov (39krát z 38 718) a (2) se s týmž sousedem píše i zvlášť aspoň v 5 % míst, kde se potkávají; vpředu a vzadu se počítá zvlášť. Z více možných řezů vyhraje ten s nejčastějšími částmi. Když řez na dvě neplatí, odřízne se kus od zbytku, který jde rozříznout na dvě.
-- **Volná podoba.** Pravidlo z `scripts/glued_words.py`: každé slovo mimo vzorec, které jde rozříznout na dvě slova ve vzorci, se rozřízne u nejkratšího kusu.
+- **Volná podoba.** Pravidlo z `scripts/archive/analysis/glued_words.py`: každé slovo mimo vzorec, které jde rozříznout na dvě slova ve vzorci, se rozřízne u nejkratšího kusu.
 - **Zbytek (`rest`).** Opatrná podoba bez odříznutých kusů: text jen z „plných“ slov.
 
 Podmínka (2) přibyla po prvním pohledu na data, před měřením vlastností. Samotná podmínka (1) řezala `chek+y` (66krát), `chd+ar`, `qo+daiin`, `o+daiin`, tedy slova, která rukopis zvlášť nepíše skoro nikdy.

@@ -36,7 +36,7 @@ Každý psaný řádek před řezem a po něm:
 
 Na f106r.30 je vidět, proč na řezu záleží: písař na jednom řádku napsal `lkaiin` dohromady a `l kain` zvlášť. Na f34v.6 je vidět, kde se oba řezy rozcházejí (`ched ar` proti `che dar`).
 
-**Jak se měřilo.** Staré testy jsem nepřepisovala. Skript `scripts/cut_grammar_tests.py` jim jen podá slova z `scripts/corpus.py`. Podoba „jak je psán“ je do slova text starého čtenáře (5 352 lokusů, 0 přečtených jinak) a její výpis je do znaku výpis původních skriptů, takže rozdíl v jiné podobě je řez a ne obal. Nové otázky mají vlastní skripty a u každé kontrolu se známou odpovědí.
+**Jak se měřilo.** Staré testy jsem nepřepisovala. Skript `scripts/archive/analysis/cut_grammar_tests.py` jim jen podá slova z `scripts/corpus.py`. Podoba „jak je psán“ je do slova text starého čtenáře (5 352 lokusů, 0 přečtených jinak) a její výpis je do znaku výpis původních skriptů, takže rozdíl v jiné podobě je řez a ne obal. Nové otázky mají vlastní skripty a u každé kontrolu se známou odpovědí.
 
 **Kontrola na jazycích.** Osm textů z `data/period` po 24 000 slovech (latinský lékařský spis, italský herbář, středoanglická chirurgie, německý herbář, staročeská bible, maďarský kodex, hebrejský komentář, arabský lékařský spis) v pěti podobách:
 
@@ -201,10 +201,10 @@ Co je nové, ale slabší, než tu stálo: **slitý tvar není slovo s vlastní 
 
 ## Co jsem našla v původních skriptech
 
-- `scripts/grammar_tests.py`, funkce `spread` (T7): podmínka `elif not core` nikdy neplatí, protože `word_parts.parts` vrací pro prázdné jádro `"-"`. Třída „no core“ se nikdy nevypíše a slova bez jádra padají do „the rest“. Verdikt P11 to nemění (tři vypsané třídy vyšly stejně), ale třída D a P v testu chybí.
+- `scripts/archive/analysis/grammar_tests.py`, funkce `spread` (T7): podmínka `elif not core` nikdy neplatí, protože `word_parts.parts` vrací pro prázdné jádro `"-"`. Třída „no core“ se nikdy nevypíše a slova bez jádra padají do „the rest“. Verdikt P11 to nemění (tři vypsané třídy vyšly stejně), ale třída D a P v testu chybí.
 - `docs/FAKTA.md` P12 uvádí „vazba koncovka → koncovka předchozího slova B asi 35 tisícin“. Skript dává 278 proti 224, tedy 54 (sloupec „prev ending | start“). Jedno z čísel je z jiného běhu nebo jiného sloupce; stálo by za to srovnat.
-- `scripts/class_seam.py` a `scripts/unglued.py` (`depth`) volají `order_beyond_seam.respace`, který mezery přepíše podle hlasování okolních znaků. Na rozděleném textu to řez zčásti zruší; `unglued.py` to ví a obchází, `class_seam.py` ne.
-- `scripts/parallels.py` není chybně, ale je slepý ke slitým slovům (viz výš); věta „opisování s obměnou to není“ v `PARALELY.md` na tom nestojí, stojí na zasazených okopírovaných řadách.
+- `scripts/archive/analysis/class_seam.py` a `scripts/unglued.py` (`depth`) volají `order_beyond_seam.respace`, který mezery přepíše podle hlasování okolních znaků. Na rozděleném textu to řez zčásti zruší; `unglued.py` to ví a obchází, `class_seam.py` ne.
+- `scripts/archive/analysis/parallels.py` není chybně, ale je slepý ke slitým slovům (viz výš); věta „opisování s obměnou to není“ v `PARALELY.md` na tom nestojí, stojí na zasazených okopírovaných řadách.
 
 ## Navržené změny vět
 
@@ -245,9 +245,9 @@ Kódy přidělí hlavní session.
 
 ## Soubory
 
-- `scripts/cut_texts.py`, `data/cut_texts_run.txt`: čtyři podoby rukopisu, třídy tvaru, jazyky slité a rozříznuté, zamíchání; kolik hranic vrátí pravidla na jazycích.
-- `scripts/cut_grammar_tests.py`, `data/cut_grammar_tests_run.txt`: staré testy na čtyřech podobách.
-- `scripts/cut_classes.py`, `data/cut_classes_run.txt`: třídy, pořadí, kusy jako funkční slova, kus zvlášť proti kusu odříznutému.
-- `scripts/cut_endings.py`, `data/cut_endings_run.txt`: koncovka a začátek, rukopis a jazyky.
-- `scripts/cut_parallels.py`, `data/cut_parallels_run.txt`: paralely po řezu, zasazená kontrola, test mince.
+- `scripts/archive/cut_texts.py`, `data/cut_texts_run.txt`: čtyři podoby rukopisu, třídy tvaru, jazyky slité a rozříznuté, zamíchání; kolik hranic vrátí pravidla na jazycích.
+- `scripts/archive/analysis/cut_grammar_tests.py`, `data/cut_grammar_tests_run.txt`: staré testy na čtyřech podobách.
+- `scripts/archive/analysis/cut_classes.py`, `data/cut_classes_run.txt`: třídy, pořadí, kusy jako funkční slova, kus zvlášť proti kusu odříznutému.
+- `scripts/archive/analysis/cut_endings.py`, `data/cut_endings_run.txt`: koncovka a začátek, rukopis a jazyky.
+- `scripts/archive/analysis/cut_parallels.py`, `data/cut_parallels_run.txt`: paralely po řezu, zasazená kontrola, test mince.
 - `data/cut_cache/`: uložené mezivýsledky (přerušený běh pokračuje, kde skončil; smazáním souboru se blok spočítá znovu).

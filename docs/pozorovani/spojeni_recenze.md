@@ -122,7 +122,7 @@ Vlastní kontrolní počty (ad hoc, mimo repozitář, `/home/bystrousak/.claude/
 
 **Co je špatně (čtením).**
 
-- **Rám je definovaný „začíná první značkou a končí oběma v kterémkoli pořadí“,** protože `okeeod` končí značkami v pořadí a `lkeeol` obráceně (`scripts/f57v_rewrite_rule.py`, funkce `frame`). S jedním pořadím je to jeden rám z 15: „v pořadí“ 1 (25,17 %), „obráceně“ 1 (9,29 %) (`data/f57v_rewrite_rule_run.txt:34`, `:35`); 0,51 % (`:36`) vznikne až spojením. Hypotéza vznikla z těch dvou položek, takže 0,51 % říká jen, jak nezvyklé jsou při definici, která je obě pustí. Stránka analýzy to ví (poznámka „jeden příklad sedí popředu, druhý pozpátku“), FAKTA a `ZMENY.md` ne.
+- **Rám je definovaný „začíná první značkou a končí oběma v kterémkoli pořadí“,** protože `okeeod` končí značkami v pořadí a `lkeeol` obráceně (`scripts/archive/analysis/f57v_rewrite_rule.py`, funkce `frame`). S jedním pořadím je to jeden rám z 15: „v pořadí“ 1 (25,17 %), „obráceně“ 1 (9,29 %) (`data/f57v_rewrite_rule_run.txt:34`, `:35`); 0,51 % (`:36`) vznikne až spojením. Hypotéza vznikla z těch dvou položek, takže 0,51 % říká jen, jak nezvyklé jsou při definici, která je obě pustí. Stránka analýzy to ví (poznámka „jeden příklad sedí popředu, druhý pozpátku“), FAKTA a `ZMENY.md` ne.
 - **Společné středy:** v textu, jak je psán, 3 z 16 a 20 a stejně nebo víc sdílí 22 % dvojic rámů (`:74`); v podobách s řezem 0 až 1 (15 až 100 %); jen po sloučení volných tvarů 2 % (`:75`), bucket 8 %. Sloučení bylo přidáno po prvním běhu; FAKTA to říká v poznámce, nadpis ne. Dvanáct zkoušených variant, dvě pod 5 % a jsou to skoro tytéž texty.
 - **Drobnost:** FAKTA má u volných znaků „rozdání 0,7 až 2,3“; bucket má 0 / 0,0 (`:108`).
 
@@ -149,7 +149,7 @@ Vlastní kontrolní počty (ad hoc, mimo repozitář, `/home/bystrousak/.claude/
 
 **Kde.** `docs/FAKTA.md:303`; `remotefox_analyza_spojeni_dokumentu.md:18` a `:45`; `ZMENY.md:18`.
 
-**Co je špatně (čtením).** Počet „pod 5 % dvanáct ze 147“ je z oboustranných podílů (`scripts/f66r_line_parts.py`, `two_sided`). Čísla vypsaná v řádku jsou z bližšího konce: 3,7 %, 3,4 %, 1,3 %, 0,96 %, 1,7 %. Oboustranně jsou „16 proti 27,7“ a „25 proti 15,6“ nad 5 % (7,4 a 6,8 %) a mezi těmi dvanácti nejsou (`data/f66r_line_parts_run.txt:463` až `:474`). „Úbytek se potvrdil“ je tedy jednostranné číslo, přes podoby 2,7 až 7,0 %, bez položky `y` 15,5 % (`:271`), a celé na zarovnání z I70. Rychlý počet říkal „11 proti 23“, skript 16 proti 27,7: zmenšil se, jak předpověď v docstringu čekala.
+**Co je špatně (čtením).** Počet „pod 5 % dvanáct ze 147“ je z oboustranných podílů (`scripts/archive/analysis/f66r_line_parts.py`, `two_sided`). Čísla vypsaná v řádku jsou z bližšího konce: 3,7 %, 3,4 %, 1,3 %, 0,96 %, 1,7 %. Oboustranně jsou „16 proti 27,7“ a „25 proti 15,6“ nad 5 % (7,4 a 6,8 %) a mezi těmi dvanácti nejsou (`data/f66r_line_parts_run.txt:463` až `:474`). „Úbytek se potvrdil“ je tedy jednostranné číslo, přes podoby 2,7 až 7,0 %, bez položky `y` 15,5 % (`:271`), a celé na zarovnání z I70. Rychlý počet říkal „11 proti 23“, skript 16 proti 27,7: zmenšil se, jak předpověď v docstringu čekala.
 
 **Kontrola.** Plné pravidlo u znaku se čtyřmi řádky je silný signál (všechna slova); poloviční test vidí ve 24 až 74 % běhů a devět znaků ze šestnácti má jeden řádek. Zápis to říká a slovo „nic, co by šlo vyčíst“ tomu odpovídá. Řádek FAKTA ale nemá značku výhrady.
 
@@ -174,7 +174,7 @@ Vlastní kontrolní počty (ad hoc, mimo repozitář, `/home/bystrousak/.claude/
 | náhodné popisky knihy | 3 000 | 2,9 | 2 (0,07 %) | 0,4 % |
 | náhodná vzácná slova odstavců | 3 000 | 2,5 | 0 | 0,07 % |
 
-  Sloupec f66r má 7. Rodina `rary` `dary` `fary`, `sals` `saly` `salf`, `doly` je tedy na patnáct slov opravdu nezvyklá. Srovnání v zápisu je ale špatně zvolené: šablonu má 0,6 % slov odstavců, ale 2,3 % čtyřglyfových slov odstavců, 1,3 % popisků a 7,5 % čtyřglyfových popisků. Skript navíc „souhlásku“ na prvním a čtvrtém místě vůbec nekontroluje (`scripts/f66r_column_words.py:92`), což výsledek nemění.
+  Sloupec f66r má 7. Rodina `rary` `dary` `fary`, `sals` `saly` `salf`, `doly` je tedy na patnáct slov opravdu nezvyklá. Srovnání v zápisu je ale špatně zvolené: šablonu má 0,6 % slov odstavců, ale 2,3 % čtyřglyfových slov odstavců, 1,3 % popisků a 7,5 % čtyřglyfových popisků. Skript navíc „souhlásku“ na prvním a čtvrtém místě vůbec nekontroluje (`scripts/archive/analysis/f66r_column_words.py:92`), což výsledek nemění.
 - **Kód I70 a kalibrace:** indexy, směr, nula s nejlepším začátkem, rozhodování o laťce při postupném rozdávání. Souhlasím s předchozí recenzí, chybu jsem nenašla. Že všech 13 náhodných listů dosáhlo laťky v řádcích nebo ve sloupci znaků a žádný ve sloupci slov, odpovídá podílu těch porovnání v hledání (332 z 388) a není to známka rozbité nuly.
 - **Kód I75:** tabulky pravidel (krok, pootočení, stav po místech a po úhlech, zarovnání, které vydrží) proti pořadí vstupů ve vztazích, očekávané počty po stránkách a po čteném znaku, řazení kol mezi sebou, zasazení čtyř pravidel. Sedí.
 - **Kód I76:** tabulka sousedství, řazení mezi podobné dvojice, přesazení sady, oboustranné p. Sedí.

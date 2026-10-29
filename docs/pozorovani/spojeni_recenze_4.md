@@ -1,6 +1,6 @@
 # Čtvrtá nezávislá recenze: I85, I86 a souhrn „Kde to stojí (8. 10. ráno)“
 
-8. 10. 2026, zadání „hledej, co je špatně“. Navazuje na [třetí recenzi](spojeni_recenze_3.md). Nic jsem neměnila, jen četla a přepočítávala; vlastní počty jsou ad hoc (text, jak je psán, řádky odstavců o aspoň třech slovech, bez f57v a f66r, tedy stejný výběr jako `scripts/f66r_column_line_edges.py`; zkouška pořadí vlastním semínkem, 1 000 přeházení).
+8. 10. 2026, zadání „hledej, co je špatně“. Navazuje na [třetí recenzi](spojeni_recenze_3.md). Nic jsem neměnila, jen četla a přepočítávala; vlastní počty jsou ad hoc (text, jak je psán, řádky odstavců o aspoň třech slovech, bez f57v a f66r, tedy stejný výběr jako `scripts/archive/analysis/f66r_column_line_edges.py`; zkouška pořadí vlastním semínkem, 1 000 přeházení).
 
 **Verdikt.** I86 jako měření drží (čísla sedí, pár slov ho nenese), ale jako nález nedrží: je to A28 řečené jinak a věta „levý sloupec listu nese slova z okrajů řádků“ z čísel neplyne. I85 drží s výhradou: skript je správně a `sa` `l` `y` zkoušku pořadí přežije i po započtení patnácti slov (asi 3 %), ale obě poloviny zápisu stojí na dvou čteních, která se vylučují, a věta „první prstenec začíná slovem `saly` a končí slovem `saiin`“ je čtení, ne měření. Souhrn počítá jedno pozorování (dvě trojice skoro stejných slov ve sloupci) pětkrát pod různými jmény.
 
@@ -75,7 +75,7 @@
 - „Slov psaných přesně tři nebo víc v 0,5 %“ ve výpisu stojí na 5 přeházeních z tisíce; mně vyšlo 1 z tisíce. Řád sedí, číslice ne.
 - „Nese to jediné místo“ je silnější než tabulka: z rozdílu 0,074 nese rodina `saly` (`saly`, `sals`, `salf`) asi 0,039 a rodina `dary` (`dary`, `rary`, `fary`) asi 0,027. `dary` je `y` `dar` v obráceném pořadí položek a po směru zápisu vypadne.
 
-**Co je v pořádku.** `order_of_items` (`scripts/f66r_words_from_circles.py`, od ř. 90) rozdává položky uvnitř prstence včetně číslovaných, skutečné i přeházené kolo jdou stejnou `forms_of` s oběma směry a prstenec je v obou uzavřený. Chybu jsem nenašla; čísla výpisu jsem reprodukovala (0,757; 0,68; `saly` 0,7 %; `dary` 12,7 %).
+**Co je v pořádku.** `order_of_items` (`scripts/archive/analysis/f66r_words_from_circles.py`, od ř. 90) rozdává položky uvnitř prstence včetně číslovaných, skutečné i přeházené kolo jdou stejnou `forms_of` s oběma směry a prstenec je v obou uzavřený. Chybu jsem nenašla; čísla výpisu jsem reprodukovala (0,757; 0,68; `saly` 0,7 %; `dary` 12,7 %).
 
 **Jak opravit.** K „0,6 %“ všude připsat „nejmenší z patnácti slov; po započtení asi 3 %“ a do skriptu přidat řádek jen po směru zápisu.
 
@@ -108,7 +108,7 @@ Dál: **`saiin` na konci prvního prstence** je v „Co drží“ (tři slova ps
 
 ### 7. I86: „souhláska“ ve skriptu znamená „ne `a`, ne `o`“
 
-`scripts/f66r_column_line_edges.py`, ř. 101: `word[0] not in VOWELS and word[3] not in VOWELS`, kde `VOWELS = ("a", "o")`. Souhláskou je tedy i `y`, `e`, `g`, a čtvrté místo je `y` u 138 ze 182 výskytů. Pojem je převzatý z I77, kde je to stejně. Zápis by měl říct „čtvrtý glyf cokoli kromě `a` a `o`, ve třech čtvrtinách výskytů `y`“; pak je vidět, že jde o konec `-ry`/`-ly`. Přísně (ani jeden konec `y`, `e`, `i`) zbude 38 výskytů v podobě clean a 4 v podobě careful, takže „šest podob“ měří šestkrát slova na `-y`.
+`scripts/archive/analysis/f66r_column_line_edges.py`, ř. 101: `word[0] not in VOWELS and word[3] not in VOWELS`, kde `VOWELS = ("a", "o")`. Souhláskou je tedy i `y`, `e`, `g`, a čtvrté místo je `y` u 138 ze 182 výskytů. Pojem je převzatý z I77, kde je to stejně. Zápis by měl říct „čtvrtý glyf cokoli kromě `a` a `o`, ve třech čtvrtinách výskytů `y`“; pak je vidět, že jde o konec `-ry`/`-ly`. Přísně (ani jeden konec `y`, `e`, `i`) zbude 38 výskytů v podobě clean a 4 v podobě careful, takže „šest podob“ měří šestkrát slova na `-y`.
 
 ### 8. I86: seznam „nejčastější“ je vybraný a dvě čísla zápisu nejsou ve výpisu
 

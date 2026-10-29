@@ -1,6 +1,6 @@
 # Čtyři vyloučení šifer po rozdělení slitých slov
 
-*Pozorování, 5. 10. 2026. V tabulce „Co je jako šifra vyloučené“ v `SIFRA.md` zůstala u čtyř tříd poznámka „nepřeměřeno“: všechna vyloučení vznikla na textu, jak je psán, a slitá slova jsou zvyk v psaní mezer ([odlitý korpus](odlity_korpus.md), [korpusy](../system/korpusy.md)). Tady jsou ta čtyři přeměřená na rozděleném textu, opatrným i volným řezem. Skript `scripts/recheck_exclusions.py`, výpisy v `data/recheck/`.*
+*Pozorování, 5. 10. 2026. V tabulce „Co je jako šifra vyloučené“ v `SIFRA.md` zůstala u čtyř tříd poznámka „nepřeměřeno“: všechna vyloučení vznikla na textu, jak je psán, a slitá slova jsou zvyk v psaní mezer ([odlitý korpus](odlity_korpus.md), [korpusy](../system/korpusy.md)). Tady jsou ta čtyři přeměřená na rozděleném textu, opatrným i volným řezem. Skript `scripts/archive/analysis/recheck_exclusions.py`, výpisy v `data/recheck/`.*
 
 ## Krátce
 
@@ -86,7 +86,7 @@ Vyloučení je tedy stejně silné jako před řezem („padlo slabě“): drž�
 
 ## 4. Klíč po stránkách nebo arších (H17)
 
-`scripts/group_keys.py` beze změny, všechny oddíly; ruce 1 / 2 / 3. Koncovky se párují mezi dvěma sadami řádků podle toho, s jakými jádry stojí; „přesunuto“ je počet koncovek spárovaných s jinou než se sebou.
+`scripts/archive/analysis/group_keys.py` beze změny, všechny oddíly; ruce 1 / 2 / 3. Koncovky se párují mezi dvěma sadami řádků podle toho, s jakými jádry stojí; „přesunuto“ je počet koncovek spárovaných s jinou než se sebou.
 
 | míra | jak je psán | opatrně | volně | bez odříznutých kusů | kontrola |
 |---|---|---|---|---|---|
@@ -115,7 +115,7 @@ Jen stránky bez kreseb (oddíly S a T, ruka 3): strany obliby, koncovky, z −0
 
 ## Co se pouštělo a jak
 
-- `scripts/recheck_exclusions.py` pustí staré skripty `transposition.py`, `grid_order.py`, `slot_info.py`, `padding.py` a `group_keys.py` beze změny, s přepisem podstrčeným přes `unglued.read_as_manuscript`, a jejich výpisy uloží do `data/recheck/<skript>_<podoba>.txt` (podoby `written`, `careful`, `loose`, u klíčů i `rest`). Tři nové míry (E7, skoro jisté znaky, hesla) píše do `line_order.txt`, `certain_glyphs.txt` a `keyword_cores.txt` (jednotlivé texty v `keyword_cores.jsonl`).
+- `scripts/archive/analysis/recheck_exclusions.py` pustí staré skripty `transposition.py`, `grid_order.py`, `slot_info.py`, `padding.py` a `group_keys.py` beze změny, s přepisem podstrčeným přes `unglued.read_as_manuscript`, a jejich výpisy uloží do `data/recheck/<skript>_<podoba>.txt` (podoby `written`, `careful`, `loose`, u klíčů i `rest`). Tři nové míry (E7, skoro jisté znaky, hesla) píše do `line_order.txt`, `certain_glyphs.txt` a `keyword_cores.txt` (jednotlivé texty v `keyword_cores.jsonl`).
 - **Mezipaměti:** žádný z těch pěti skriptů ani čtenáři přepisu, které používají, si výsledky neukládá (prošla jsem je), takže nebylo co přesměrovat. Sledovaný soubor se nezměnil žádný.
 - `grid_order.py` má `Pool(4)`; skript mu podstrčí vlastní, který srovnávací texty projde jednou se dvěma procesy a výsledek dá všem třem podobám. `core_gain.py` má `Pool(3)` a čte rukopis jen jak je psán, takže jeho `main` nepouštím a volám jeho funkce (`gain`, `cores`, `mixed`) se dvěma procesy.
 - Nepodařilo se: E7 a podíl skoro jistých znaků nemají původní skript (viz výš); obojí je změřené znovu a rozdíl proti starým číslům je popsaný.

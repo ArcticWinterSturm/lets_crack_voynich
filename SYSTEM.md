@@ -52,7 +52,7 @@ Rodina = jedna představa o tom, jak se kolem šifruje, s nástrojem a kontrolou
 - **[Hrubá síla po programech](docs/rodiny/hruba_sila.md)** (`scripts/lamac_hruba.py`): každý program kola dá tabulku kusů, rukopis se do ní rozseká a klíč (položka → písmeno) se žíhá pod trigramy jazyka, v devíti dobových jazycích. Skóre s3c: zisk na napsaný kus proti nule, která kusy programu přeskupí do buněk se stejným obsazením, průměr přes pět losů; program, u kterého se nula od vlastního rozdělení nedostane dál, je neměřitelný. Skóre s2 částečnou šifru nevidí (I140), s3b má hlučnou nulu z jednoho losu. Každý záznam nese i vazbu slovo → slovo (pole `wl_*`), pořadí nemění.
 - **[Síto strojů](docs/rodiny/sito_stroju.md)** (`scripts/sieve_pool.py`): stroje z gramatiky se všemi osami, které nemůžou napsat text s vlastnostmi rukopisu, hrubá síla nemusí zkoušet. Patro 1 bez klíče a textu na programu, čtení zpět (čtenář s kolem, klíčem a nastavením musí text rozsekat jednoznačně, `scripts/sieve_readback.py`), patra 2 a 3 na vygenerovaném textu proti pásmu rukopisu po rukách. Podmínky M1 až M28 měří `scripts/sieve_targets.py` v hrubé abecedě, ve které alternativy kanonu splynou, s tolerancí z rozdílu sudých a lichých stránek; kontrola nechala 13 (I168).
 - **[Kostra kola se stavem](docs/rodiny/kostra.md)** (`scripts/kostra_*.py`): jeden postup z dílů kola pro celou knihu, mění se jen nastavení; patra od nejlevnějšího, patro 4 je nápis latinkou na f66r (Rosetta).
-- **[Měkký solver](docs/rodiny/solver.md)** (`scripts/solver_kolo.py`, `scripts/solver_kolo_motion.py`): HMM s polohou na kole pod každým slovem a pohybem mezi slovy.
+- **[Měkký solver](docs/rodiny/solver.md)** (`scripts/solver_kolo.py`, `scripts/archive/solver_kolo_motion.py`): HMM s polohou na kole pod každým slovem a pohybem mezi slovy.
 - **Lamač klíče podle stavu** (`scripts/lamac.py`, ze 13. 10.): klíč znak → písmena pro každý stav zařízení; čte znaky jako glyfy přepisu, ne v kanonu, takže dnes do poolu nejde.
 
 Do poolu se rodina dostane přes `try` (kontrolní běh a změření času kusu) a job soubor `data/<rodina>_jobs.txt`; zařazuje controller po deployi.
@@ -110,7 +110,7 @@ Všechno z adresáře `data/`, před příkazem `PYTHONPATH=../scripts` a Python
 | kontrola síta v poolu | `try ../scripts/sieve_pool.py check --plants 0:5`, pak `sieve_pool.py check-summary try/…` | `data/sieve_pool_check_run.txt`, `scripts/sieve_pool_check.json` |
 | úlohy síta | `../scripts/sieve_pool.py jobs --space l2 --cores-per-job 100` | job soubor; souhrn `sieve_pool.py summary` |
 | kontrola hrubé síly | `try ../scripts/lamac_hruba.py … --plant "<program>" --plant-shape manuscript --plant-foreign 0.8 --plant-foreign-mode insert --plant-errors 0.04` | výpis s FOUND / close / MISSED a rankem plantu |
-| vazba slovo → slovo | `../scripts/word_link_check.py` | kontrola, rukopis a zpětné čtení |
+| vazba slovo → slovo | `../scripts/archive/analysis/word_link_check.py` | kontrola, rukopis a zpětné čtení |
 | postavit korpus | `../scripts/corpus.py build` | `data/corpus/tokens.tsv` |
 | slovník po vrstvách | `../scripts/corpus.py table` | `data/corpus/table_run.txt` |
 | změřit kusy rukopisu | `../scripts/metrics.py tables` | `data/metrics/tables/*.tsv` (asi čtyři minuty) |
@@ -120,7 +120,7 @@ Všechno z adresáře `data/`, před příkazem `PYTHONPATH=../scripts` a Python
 | srovnat výběr zdrojů oběma směry | `../scripts/metrics.py compare` | `data/metrics/sources.jsonl`, výpis `data/metrics/compare_run.txt` |
 | seřadit stroje a jazyky | `../scripts/metrics.py summary` | `data/metrics/machines_*.tsv`, `data/metrics/languages_summary.txt` |
 | stránky s tabulkami | `../scripts/metrics.py markdown` | `docs/system/tabulky.md`, `vysledky_stroju.md`, `vysledky_jazyku.md` |
-| kontrola podob | `../scripts/extreme_corpora.py earn` | které míry kde poznají rukopis od textu beze slov |
+| kontrola podob | `../scripts/archive/analysis/extreme_corpora.py earn` | které míry kde poznají rukopis od textu beze slov |
 | schéma popisu textu | `../scripts/system_diagram.py` | `docs/system/system.svg` (podoby bere ze seznamu v `metrics.py`) |
 
 ## Jak přidat další věc
@@ -142,7 +142,7 @@ Všechno z adresáře `data/`, před příkazem `PYTHONPATH=../scripts` a Python
 - **Tabulka „co text žádá po zařízení“** z `docs/hypotezy_agenti/mechanismus.md` (kotouče, políčka tabulky, skutečné archy). Čte skutečné archy a složky, které stroj nemá.
 - **Jednorázové pokusy** v `EXPERIMENTY.md` zůstávají, jak byly, se svým čtením a svým výpisem; co stojí na čtení před kanonem nebo na vadném skóre, je v [auditu přeměření](data/remeasure_audit_2026-10-21.md).
 - **Čtyři odvážnější vrstvy** (konec řádku, počet čárek, pravopis ruky, začátek slova podle předchozího konce) jsou popsané v [korpusech](docs/system/korpusy.md#co-jeste-neni-vrstva).
-- **Stroje popisu proti bucket korpusu.** Podoba má tabulku a prošla kontrolou se zamíchanými znaky, ale uložené běhy strojů ji ještě nemají: dopočítá je `metrics.py machines` (jen chybějící podobu), pak `summary` a `markdown`. Do té doby skripty, které čtou výsledky strojů po všech podobách (`scripts/machines_rerank.py`, `scripts/extreme_corpora.py machines`), na podobě bez běhů spadnou.
+- **Stroje popisu proti bucket korpusu.** Podoba má tabulku a prošla kontrolou se zamíchanými znaky, ale uložené běhy strojů ji ještě nemají: dopočítá je `metrics.py machines` (jen chybějící podobu), pak `summary` a `markdown`. Do té doby skripty, které čtou výsledky strojů po všech podobách (`scripts/archive/analysis/machines_rerank.py`, `scripts/archive/analysis/extreme_corpora.py machines`), na podobě bez běhů spadnou.
 - **Společná půda pro rukopis a jazyky.** Podoba, která by nezávisela na písařových mezerách ani na vzorci slova (mezery nalezené znovu), kontrolou neprošla; jazyky se proto srovnávají s rukopisem, jak je psán, a jako poškozené stejným zvykem.
 - **Kus psaní jako řádek.** Vzorky přerušeného textu berou řádek, jak je v přepisu; část řádku po jedné straně kresby se jako samostatný řádek neměří.
 - **Oprava jedné míry.** „Koncovka → další jádro“ se měří proti zamíchání, které nedrží první a poslední slovo řádku; přepočet je v `TODO.md`.

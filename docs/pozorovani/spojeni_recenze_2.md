@@ -75,7 +75,7 @@ Krát 388 porovnání je to v obou jednotných čteních nic. **Číslo „0,48 
 
 ### 3. I77, teorie 18: „tolik, kolik dá četnost“ je ze špatné nuly (střední; mění výsledek zkoušky)
 
-**Kde.** `scripts/f66r_column_alone.py:350` až `:357`; `data/f66r_column_alone_run.txt:119` až `:122`; `docs/FAKTA.md:308` („čekáno 2,5 (47,8 %)“); `remotefox_analyza_kola_pokusy.md:2302`, `:2308`; `ZMENY.md:20` („tolik dá četnost“); `EXPERIMENTY.md:584` (teorii 18 nezmiňuje); stránka `:67` a `:229`.
+**Kde.** `scripts/archive/analysis/f66r_column_alone.py:350` až `:357`; `data/f66r_column_alone_run.txt:119` až `:122`; `docs/FAKTA.md:308` („čekáno 2,5 (47,8 %)“); `remotefox_analyza_kola_pokusy.md:2302`, `:2308`; `ZMENY.md:20` („tolik dá četnost“); `EXPERIMENTY.md:584` (teorii 18 nezmiňuje); stránka `:67` a `:229`.
 
 **Co je špatně (čtením).** Čekaný počet je `15 × podíl slov běžícího textu psaných položkami kola` (12,6 % jednou položkou, 4,3 % dvěma až čtyřmi). Ten podíl nesou běžná slova (`ol` 554krát, `or` 390krát, `dy`, `dol`, `saiin`, `ar`). Slova sloupce běžná nejsou: pět z patnácti v knize vůbec není (`salf`, `fary`, `qotesy`, `qolsa`, `raral`), šest dalších stojí nejvýš šestkrát. Výpis sám uvádí o řádek výš, že z různých slov knihy je položkami kola psáno 0,6 % a 0,5 % (`:119`), tedy desetkrát až dvacetkrát míň, a zápis bere to větší číslo.
 
@@ -97,7 +97,7 @@ Krát 388 porovnání je to v obou jednotných čteních nic. **Číslo „0,48 
 
 **Kde.** `docs/FAKTA.md:312`; `remotefox_analyza_kola_pokusy.md:2350`, `:2359`, `:2361`, `:2366`; `ZMENY.md:15`; `EXPERIMENTY.md:588`; stránka `:28` a `:89`.
 
-**Kód (čtením a přepočtem).** Chybu jsem nenašla. Oprava nuly je správná: `orders` se losují jednou na čtení a jdou přes všech šest podob (`scripts/wheel_ring4_step.py:81`, `:85`, `:88`); totéž u rukou 2 a 3 (`:106`, `:108`). Kroky −17 až +17 jsou všech 34 posunů na prstenci o 35 místech, výběr kroku je tedy zaplacený celý. Čísla ve FAKTA, `remotefox_analyza_kola_pokusy.md` a `ZMENY.md` sedí s výpisem (`data/wheel_ring4_step_run.txt:12` až `:15`, `:25` až `:27`, `:33` až `:40`, `:46`).
+**Kód (čtením a přepočtem).** Chybu jsem nenašla. Oprava nuly je správná: `orders` se losují jednou na čtení a jdou přes všech šest podob (`scripts/archive/analysis/wheel_ring4_step.py:81`, `:85`, `:88`); totéž u rukou 2 a 3 (`:106`, `:108`). Kroky −17 až +17 jsou všech 34 posunů na prstenci o 35 místech, výběr kroku je tedy zaplacený celý. Čísla ve FAKTA, `remotefox_analyza_kola_pokusy.md` a `ZMENY.md` sedí s výpisem (`data/wheel_ring4_step_run.txt:12` až `:15`, `:25` až `:27`, `:33` až `:40`, `:46`).
 
 **Vlastní počet** (funkce skriptu, 2 000 rozdání, jiné semínko, průměr šesti podob, krok vždy +2):
 
@@ -114,7 +114,7 @@ Krát 388 porovnání je to v obou jednotných čteních nic. **Číslo „0,48 
 - **Stopa pod 5 % stojí na jediné položce prstence.** Slovo `teodar` stojí dvě místa za `y` a dává `y`→`t` (126 proti 61,3). Ostatní slova prstence (`aiin`, `ar`, `dar`, `otodal`, `sheky`, `oteeody`) čtená prvním glyfem tam můžou zůstat a číslo je stejně 6,7 %, s háčky jako `r` 12,2 %. Zápis říká „stojí na jednom pravidle čtení“; přesněji stojí na jednom slově.
 - **Dvě ze čtyř nesoucích dvojic jsou jedna známá věc.** `y`→`k` a `y`→`t` je vysoký znak po `-y` (D18), a `k` s `t` jsou volné tvary. Prstenec má `y` dvakrát, jednou dvě místa před `k`, jednou dvě místa před `teodar`. Nula to započítává (rozdává tytéž položky), takže procento je v pořádku; věta „krok říká šev ruky 1“ ale znamená „prstenec má `y` dvakrát dvě místa před vysokým znakem a `l` dvě místa před `d`“.
 - **„S háčky jako `r` je to slabší“ čísla nenesou.** 0,75 a 2,25 % ve výpisu, 1,05 a 1,40 % u mě: při 2 000 rozdáních je nejistota každého čísla asi ±0,4 až 0,6 bodu a obě čtení se neliší. Se všemi šesti háčky jako `s`, což arch I79 nevylučuje (nález 2), je to 0,10 %. Čtení háčků tedy číslem hýbe mezi 0,1 a 2 %; to je další volba, kterou nikdo neřekl předem.
-- **„Odpovídá pravidlu, které by řídilo zhruba dvanáctinu švů“ (`remotefox_analyza_kola_pokusy.md:2361`, `ZMENY.md:15`, stránka `:89`).** Skutečný přebytek je 1 046 − 682,2 = 364 švů z 9 004, tedy 4,0 % (`data/wheel_ring4_step_run.txt:46`; počet švů vlastní počet). Kontrola při 4,2 % přesunutých švů dává medián 40,7 % a vidí 1 kolo z 10 (`:25`). Ruka 1 má tedy číslo, jaké zasazené pravidlo dává až při dvojnásobném přesunu, protože její přebytek sedí v několika těžkých políčkách švu, ne rovnoměrně. `planted` navíc počítá přesun hrubě, i s tím, co už na cíli stálo (`scripts/wheel_ring4_step.py:168` až `:171`). Kontrola říká, od kdy test vidí; neříká, kolik švů by pravidlo u ruky 1 řídilo.
+- **„Odpovídá pravidlu, které by řídilo zhruba dvanáctinu švů“ (`remotefox_analyza_kola_pokusy.md:2361`, `ZMENY.md:15`, stránka `:89`).** Skutečný přebytek je 1 046 − 682,2 = 364 švů z 9 004, tedy 4,0 % (`data/wheel_ring4_step_run.txt:46`; počet švů vlastní počet). Kontrola při 4,2 % přesunutých švů dává medián 40,7 % a vidí 1 kolo z 10 (`:25`). Ruka 1 má tedy číslo, jaké zasazené pravidlo dává až při dvojnásobném přesunu, protože její přebytek sedí v několika těžkých políčkách švu, ne rovnoměrně. `planted` navíc počítá přesun hrubě, i s tím, co už na cíli stálo (`scripts/archive/analysis/wheel_ring4_step.py:168` až `:171`). Kontrola říká, od kdy test vidí; neříká, kolik švů by pravidlo u ruky 1 řídilo.
 - **„Jsou to nejsilnější dvojice švu ruky 1 vůbec“ (`remotefox_analyza_kola_pokusy.md:2359`) sedí zhruba** (vlastní počet): podle přebytku jsou `l`→`d`, `y`→`k`, `y`→`t` druhá, třetí a pátá; první je `y`→`q` (405 proti 256,1), které na kole být nemůže.
 
 **Jak opravit.** „Stopa stojí na slově `teodar` dvě místa za `y` (bez něj 7 až 12 %) a na tom, že prstenec má `l` dvě místa před `d`; `y`→`k` a `y`→`t` jsou D18. Čtení háčků číslem hýbe mezi 0,1 a 2 %.“ Větu o dvanáctině švů nahradit „test vidí zasazený krok od 8 % přesunutých švů; přebytek u ruky 1 je 4 % švů“.
@@ -133,7 +133,7 @@ Krát 388 porovnání je to v obou jednotných čteních nic. **Číslo „0,48 
 
 **Teorie 15 (běžící text): síla (vlastní počet).** Zápis kontrolu nemá. Stejné skóre švu na patnácti slovech knihy jdoucích za sebou (dva sousední řádky; 163 vzorků) vyjde pod 5 % v 51 % případů, na osmi slovech jednoho řádku ve 33 %. Skutečný běžící text by tedy test poznal asi v polovině případů; „sloupec není běžící text“ (71,8 %) je „padlo slabě“, jak má zápis, ne „nic“ bez výhrady, jak má souhrn (`:24`).
 
-**Vyhlazení (`scorer`, `scripts/f66r_column_alone.py:210` až `:224`).** Pět přičtených k viděnému i čekanému počtu: dvojice dvou vzácných glyfů dává skóre u nuly (`f`→`f` −0,01, `a`→`x` 0,26; `data/f66r_column_alone_run.txt:73`, `:78`). Artefakt první verze je pryč; čtením sedí.
+**Vyhlazení (`scorer`, `scripts/archive/analysis/f66r_column_alone.py:210` až `:224`).** Pět přičtených k viděnému i čekanému počtu: dvojice dvou vzácných glyfů dává skóre u nuly (`f`→`f` −0,01, `a`→`x` 0,26; `data/f66r_column_alone_run.txt:73`, `:78`). Artefakt první verze je pryč; čtením sedí.
 
 **Jak opravit.** V souhrnu a na stránce: „sedm slov má jednu šablonu (drží i po recenzi); že mají právě dva znaky a že pět z nich končí jedním ze svých znaků, je vybráno po prohlédnutí a to druhé je z větší části I25“. Větu o počtu řádků opravit podle výpisů.
 
@@ -145,7 +145,7 @@ Krát 388 porovnání je to v obou jednotných čteních nic. **Číslo „0,48 
 
 **Co je špatně (čtením výpisu a docstringu; kód jen zčásti).**
 
-- **„Od 10 % slov u 6 pravidel ze 7“ míchá tři pravidla, na kterých se míra vybírala ze čtrnácti, se čtyřmi odloženými.** Docstring říká, že síla se čte z odložených (`scripts/wheel_two_rings.py`, oddíl „Changed“). Z těch vidí test při 10 % tři ze čtyř (`data/wheel_two_rings_run.txt:62`: 42,6 %, nevidí; `:66`, `:70`, `:74` vidí, poslední s 3,6 %) a při 20 % všechny čtyři. Nadpis FAKTA („od 10 až 20 % slov“) to unese; „6 ze 7“ ne.
+- **„Od 10 % slov u 6 pravidel ze 7“ míchá tři pravidla, na kterých se míra vybírala ze čtrnácti, se čtyřmi odloženými.** Docstring říká, že síla se čte z odložených (`scripts/archive/analysis/wheel_two_rings.py`, oddíl „Changed“). Z těch vidí test při 10 % tři ze čtyř (`data/wheel_two_rings_run.txt:62`: 42,6 %, nevidí; `:66`, `:70`, `:74` vidí, poslední s 3,6 %) a při 20 % všechny čtyři. Nadpis FAKTA („od 10 až 20 % slov“) to unese; „6 ze 7“ ne.
 - **Jedna realizace na řádek, jen ruka 1, jen text, jak je psán;** zamíchaný text je taky jeden na každou část (14,4 / 35,4 / 85,0 / 27,0 / 8,8 %; `:101` až `:105`). Totéž vytkla první recenze u I75. Zápis to v mezích má.
 - **Při 5 % slov hlásí míra vzácnost pod 5 % u tří zasazených textů ze sedmi, ale s jiným pravidlem, než bylo zasazeno** (`:49` 4,9 %, `:57` 3,7 %, `:69` 0,8 %). Zápis to čte přísně („při 5 % žádné“), což je v pořádku; znamená to ale, že „pod desetinou nevidí“ je opatrný odhad, ne ostrá mez.
 - **90 políček nezávislých není** (šest podob jednoho textu); „náhodou 4,5“ je horní odhad. Na závěru to nic nemění.
@@ -161,7 +161,7 @@ Krát 388 porovnání je to v obou jednotných čteních nic. **Číslo „0,48 
 - **`EXPERIMENTY.md:586`** je nejsilnější znění I79 v repozitáři („ano, `r`; … kontrola na známých znacích prošla“) a nemá žádnou z mezí zápisu.
 - **`remotefox_analyza_kola_pokusy.md:2396` a `docs/FAKTA.md:311`** berou „háčky jsou `r`“ jako dané („které jsou podle I79 `r`“).
 - **Řádky I77, I78, I79 a I80 v `docs/FAKTA.md` nemají značku výhrady,** ačkoli I77 a I78 mají v nadpisu „slabé“ a všechny „bez recenze“. I81 ji má.
-- **I78, počet slov:** poslední řádek při novém naplnění bere všechna zbylá slova (`scripts/f66r_lines_alike.py`, `filled`), což může rozptyl naplnění zvedat a poměr tlačit pod 1 (předpověď, která nevyšla, 0,73 až 0,77). Mezi stránkami se měří stejně, takže pořadí f66r (20. až 56. z 90) to neovlivní. Nepřepočítáno.
+- **I78, počet slov:** poslední řádek při novém naplnění bere všechna zbylá slova (`scripts/archive/analysis/f66r_lines_alike.py`, `filled`), což může rozptyl naplnění zvedat a poměr tlačit pod 1 (předpověď, která nevyšla, 0,73 až 0,77). Mezi stránkami se měří stejně, takže pořadí f66r (20. až 56. z 90) to neovlivní. Nepřepočítáno.
 
 ## Co se nepotvrdilo (podezření, která jsem prověřila)
 

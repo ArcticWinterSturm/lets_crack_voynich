@@ -1,6 +1,6 @@
 # Otočná mřížka měněná po arších: test periody skládaný od začátku archu
 
-*5. a 6. 10. 2026. Test, který si vyžádala [třetí recenze](recenze_2026-10-06.md) (nález 1): na rukopisu dosud neběžel. Skript `scripts/sheet_period.py`, výpisy `data/sheet_period_power_run.txt` (síla), `data/sheet_period_run.txt` (rukopis), `data/sheet_period_look_run.txt` (druhý pohled na to, co vyčnívalo), `data/sheet_period_example.txt` (příklad). Uložené řádky běhů jsou v `data/sheet_period/`. Společné kapitoly (`EXPERIMENTY.md`, `docs/FAKTA.md`, `ZMENY.md`, `SIFRA.md`, `HYPOTEZY.md`, `KARTA.md`) jsem neměnila; návrhy řádků a vět jsou na konci.*
+*5. a 6. 10. 2026. Test, který si vyžádala [třetí recenze](recenze_2026-10-06.md) (nález 1): na rukopisu dosud neběžel. Skript `scripts/archive/analysis/sheet_period.py`, výpisy `data/sheet_period_power_run.txt` (síla), `data/sheet_period_run.txt` (rukopis), `data/sheet_period_look_run.txt` (druhý pohled na to, co vyčnívalo), `data/sheet_period_example.txt` (příklad). Uložené řádky běhů jsou v `data/sheet_period/`. Společné kapitoly (`EXPERIMENTY.md`, `docs/FAKTA.md`, `ZMENY.md`, `SIFRA.md`, `HYPOTEZY.md`, `KARTA.md`) jsem neměnila; návrhy řádků a vět jsou na konci.*
 
 ## Krátce
 

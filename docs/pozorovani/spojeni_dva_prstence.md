@@ -160,4 +160,4 @@ Před prvním během (docstring skriptu): rukopis nic, nejmenší podíl krát 9
 
 ## Soubory
 
-`scripts/wheel_two_rings.py`, `data/wheel_two_rings_run.txt` (konečný běh, 294 s, bez `Pool`, BLAS na dvou vláknech), `data/wheel_two_rings_run_first.txt` (první verze, jen kontroly).
+`scripts/archive/analysis/wheel_two_rings.py`, `data/wheel_two_rings_run.txt` (konečný běh, 294 s, bez `Pool`, BLAS na dvou vláknech), `data/wheel_two_rings_run_first.txt` (první verze, jen kontroly).

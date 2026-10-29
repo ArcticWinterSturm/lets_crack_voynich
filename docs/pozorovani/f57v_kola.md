@@ -2,7 +2,7 @@
 
 > !! **Stav: pilot, 5. 10. 2026.** Kolo je postavené jako přesná kopie stránky a nad ním rodina 66 milionů způsobů, jak ho číst. Pilot zkusil 240 z nich na třech textech a totéž na dvanácti kontrolních kolech se stejným rozvržením a jiným obsahem. Dvě věci vyšly: (1) skoro žádné čtení nejde přečíst zpět, protože proti sedmnácti značkám jedné čtvrtiny stojí v prstencích jen 6 až 13 různých položek; (2) skutečné kolo nedopadlo líp než kontrolní. Zkouška na položkách „značky + slovo“ ani zkouška sloupce z f49v jako rozvrhu nastavení nenašly nic nad kontrolu. Z pilotu tedy o f57v neplyne nic; je to 240 čtení z 66 milionů a tři ze čtyř vlastností čtení středu jsou odhad jedné čtenářky.
 
-*Zadání RemoteFox, 5. 10. 2026: „Nemůžeme prostě postavit skutečné prstence, které budou přesná kopie těch na stránce? A k tomu permutace odhadů kombinací, třeba prohoď tyhle čtvrtiny, když vyjde tohle.“ Domněnka: f57v je klíč, střed říká „udělej kolo a k tomu ještě jednu permutaci“, kříž uprostřed říká, co dělat, když vyjde která čtvrtina, a proto čtyři postavy stojí v tak zvláštních pózách a ukazují na sebe. Skripty `scripts/f57v_wheel.py` (kolo) a `scripts/f57v_wheels.py` (rodina, zkoušky, hledání), výpis `data/f57v_wheels_run.txt`, tabulka `data/f57v_wheels.tsv` (řádek za každého člena, kolo a text). Měření stránky, ze kterého se vychází, je v `docs/pozorovani/f57v_kotouc.md`; čtení položek „značky + slovo“ ze strany stavby slova v `docs/pozorovani/f57v_polozky_cteni.md`.*
+*Zadání RemoteFox, 5. 10. 2026: „Nemůžeme prostě postavit skutečné prstence, které budou přesná kopie těch na stránce? A k tomu permutace odhadů kombinací, třeba prohoď tyhle čtvrtiny, když vyjde tohle.“ Domněnka: f57v je klíč, střed říká „udělej kolo a k tomu ještě jednu permutaci“, kříž uprostřed říká, co dělat, když vyjde která čtvrtina, a proto čtyři postavy stojí v tak zvláštních pózách a ukazují na sebe. Skripty `scripts/archive/f57v_wheel.py` (kolo) a `scripts/archive/analysis/f57v_wheels.py` (rodina, zkoušky, hledání), výpis `data/f57v_wheels_run.txt`, tabulka `data/f57v_wheels.tsv` (řádek za každého člena, kolo a text). Měření stránky, ze kterého se vychází, je v `docs/pozorovani/f57v_kotouc.md`; čtení položek „značky + slovo“ ze strany stavby slova v `docs/pozorovani/f57v_polozky_cteni.md`.*
 
 ## 1. Co je postavené
 
@@ -148,7 +148,7 @@ Důvod je tabulka z oddílu 1: sedmnáct značek ukazuje na 6 až 13 různých p
 Jeden příkaz, jeden proces, obnovitelný (přeskočí, co už je v tabulce):
 
 ```
-cd data && PYTHONPATH=../scripts uv run --project .. python ../scripts/f57v_wheels.py full members=20000 > f57v_wheels_full_run.txt
+cd data && PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/f57v_wheels.py full members=20000 > f57v_wheels_full_run.txt
 ```
 
 Jeden běh trvá 136 ms (Raspberry Pi, vedle tří jiných úloh). Člen se měří na dvou textech a třinácti kolech, tedy 26 běhů: **tisíc členů je asi hodina, dvacet tisíc asi dvacet hodin**. Dá se rozdělit mezi procesy volbou `part=1/3`, `part=2/3`, `part=3/3` (každý píše do vlastní tabulky, výpis pak `report full`). Co projde čtením zpět a sítem, půjde plným měřením 36 měr přes `scripts/metrics.py`, až bude přestavěný.
@@ -183,4 +183,4 @@ Tohle jsou místa, kde je potřeba oko na skenu nebo rozhodnutí:
 
 ## Soubory
 
-`scripts/f57v_wheel.py`, `scripts/f57v_wheels.py`, `data/f57v_wheels_run.txt`, `data/f57v_wheels.tsv`, `images/znacky/f57v_kolo.svg`. Spouští se z `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/f57v_wheels.py pilot > f57v_wheels_run.txt` (první běh asi 25 minut, další jen přepíše výpis z uložené tabulky).
+`scripts/archive/f57v_wheel.py`, `scripts/archive/analysis/f57v_wheels.py`, `data/f57v_wheels_run.txt`, `data/f57v_wheels.tsv`, `images/znacky/f57v_kolo.svg`. Spouští se z `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/f57v_wheels.py pilot > f57v_wheels_run.txt` (první běh asi 25 minut, další jen přepíše výpis z uložené tabulky).

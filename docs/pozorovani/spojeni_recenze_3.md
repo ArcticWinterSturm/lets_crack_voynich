@@ -33,7 +33,7 @@ Zadání: hledat, co je špatně, hlavně u I84. Četla jsem řádky I82 až I84
 - **Druh slova vysvětlí třetinu přebytku** (čekání stoupne z 0,634 na 0,677, tedy o 0,043 z 0,123). Zbylé dvě třetiny jsou dva běhy (`sa` `l` `y`, `dar` `y`) a jejich sourozenci.
 - **„Jedno slovo z každé rodiny“ rodiny nevyřazuje.** Ponechaná `rary` a `sals` mají 0,75 právě díky `dary` a `sal` (`data/f66r_words_from_wheel_run.txt:5`, `:6`). Věta „to je k listu přísné“ (`remotefox_analyza_kola_pokusy.md:2506`) platí jen napůl.
 - **Mezi patnácticemi popisků** leží těch osm slov 0,029 nad svými slovy k porovnání a stejně nebo výš je 33 patnáctic z 54; mezi 26 kruhovými texty je pro ně f57v čtvrté (za fRos, f69r, f71r).
-- **Test vznikl po shodách.** Docstring to říká sám (`scripts/f66r_words_from_wheel.py:38` a `:39`: „Seen beforehand“); tvary (běhy do čtyř, oba směry) jsou převzaté z teorie 18, která vznikla nad postřehem `sa l y`.
+- **Test vznikl po shodách.** Docstring to říká sám (`scripts/archive/analysis/f66r_words_from_wheel.py:38` a `:39`: „Seen beforehand“); tvary (běhy do čtyř, oba směry) jsou převzaté z teorie 18, která vznikla nad postřehem `sa l y`.
 
 **Jak opravit.** Do skriptu a zápisu přidat řádek „osm slov mimo rodiny a `saiin`“ a nulu ze slov téhož druhu. Čtení přepsat: „tři slova sloupce jsou na kole psaná celá a dvě z nich mají ve sloupci po dvou sourozencích; ostatních osm slov kolu blíž není“. „Slovník téhož druhu“ vypustit, nebo říct, že druh nese třetinu a o slovech mimo rodiny neříká nic.
 
@@ -41,7 +41,7 @@ Zadání: hledat, co je špatně, hlavně u I84. Četla jsem řádky I82 až I84
 
 ### 2. `dar` `y` „pozpátku“ je třetí způsob čtení, ne čtení proti směru zápisu (vážný)
 
-**Co je špatně.** `forms_of` (`scripts/f66r_words_from_wheel.py:186` až `:190`) bere položky běhu v obráceném pořadí a každou skládá z glyfů po směru. U samostatných značek je to totéž co čtení pozpátku; u `y` `dar` ne. Čtvrtý prstenec má `… s d y dar teodar …`: po směru `ydar`, proti směru `rady`. `dary` na kole není ani v jednom směru čtení. Dokumenty píšou „`dar` `y` pozpátku“ a „čteno pozpátku“ (`remotefox_analyza_kola_pokusy.md:2485`, stránka `:242`, `ZMENY.md:13`). Na `dary` visí i `rary` a `fary` (0,75 jen přes tenhle tvar).
+**Co je špatně.** `forms_of` (`scripts/archive/analysis/f66r_words_from_wheel.py:186` až `:190`) bere položky běhu v obráceném pořadí a každou skládá z glyfů po směru. U samostatných značek je to totéž co čtení pozpátku; u `y` `dar` ne. Čtvrtý prstenec má `… s d y dar teodar …`: po směru `ydar`, proti směru `rady`. `dary` na kole není ani v jednom směru čtení. Dokumenty píšou „`dar` `y` pozpátku“ a „čteno pozpátku“ (`remotefox_analyza_kola_pokusy.md:2485`, stránka `:242`, `ZMENY.md:13`). Na `dary` visí i `rary` a `fary` (0,75 jen přes tenhle tvar).
 
 **Důkaz (vlastní počet,** `check3_b.py`, `check3_j.py`**).**
 
@@ -65,7 +65,7 @@ Zadání: hledat, co je špatně, hlavně u I84. Četla jsem řádky I82 až I84
 
 ### 3. „Žádný z 3 000“ s rodinami v tažených sloupcích je o řád přestřelené (střední)
 
-**Co je špatně.** Kód (`scripts/f66r_words_from_wheel.py:126` až `:137`) dělá, co zápis říká, a jeho číslo jsem reprodukovala (tažené 0,625, směrodatná odchylka 0,037, nejvyšší 0,748; z = 3,6). Sourozenci odvození záměnou glyfu jsou ale většinou neslova: z trojice jsou v knize průměrně 1,36 slova, ve sloupci 2 ze 3 (`dary` 21krát, `saly` 3krát). A kotva rodiny je tažená z třídy vzácnějšího `rary` a `sals`, ne častějšího `dary` a `saly`.
+**Co je špatně.** Kód (`scripts/archive/analysis/f66r_words_from_wheel.py:126` až `:137`) dělá, co zápis říká, a jeho číslo jsem reprodukovala (tažené 0,625, směrodatná odchylka 0,037, nejvyšší 0,748; z = 3,6). Sourozenci odvození záměnou glyfu jsou ale většinou neslova: z trojice jsou v knize průměrně 1,36 slova, ve sloupci 2 ze 3 (`dary` 21krát, `saly` 3krát). A kotva rodiny je tažená z třídy vzácnějšího `rary` a `sals`, ne častějšího `dary` a `saly`.
 
 **Důkaz (vlastní počet,** `check3_d.py`, `check3_k.py`; 3 000 a 20 000 sloupců**).**
 
@@ -87,7 +87,7 @@ Zadání: hledat, co je špatně, hlavně u I84. Četla jsem řádky I82 až I84
 
 ### 4. „Druhý z 55“ mezi popisky stojí na týchž dvou bězích (střední)
 
-**Co je v pořádku.** `above` (`scripts/f66r_words_from_wheel.py:153` až `:158`) je správně; reprodukovala jsem 0,122, průměr 0,036 a jednu patnáctici výš. Drží to i s nulou jen ze slov popisků (0,098 proti průměru 0,012; jedna výš) a s posuvnými okny (4 z 538). Popisky mají rodiny taky: dvojic slov o glyf vedle má f66r 6, patnáctice popisků průměrně 3,7 a devět jich má šest nebo víc.
+**Co je v pořádku.** `above` (`scripts/archive/analysis/f66r_words_from_wheel.py:153` až `:158`) je správně; reprodukovala jsem 0,122, průměr 0,036 a jednu patnáctici výš. Drží to i s nulou jen ze slov popisků (0,098 proti průměru 0,012; jedna výš) a s posuvnými okny (4 z 538). Popisky mají rodiny taky: dvojic slov o glyf vedle má f66r 6, patnáctice popisků průměrně 3,7 a devět jich má šest nebo víc.
 
 **Co je špatně (vlastní počet,** `check3_f.py`**).**
 
@@ -138,7 +138,7 @@ Rozlišení „slovník“ proti „pravidlo“ je vedené správně v tom, že 
 
 ### 7. I83: nula rozdává počty mezi výskyty, ne mezi znaky; jmenované dvojice stojí na dvou spojených položkách (střední)
 
-**Co je špatně.** `orders` (`scripts/f66r_counting.py:101`) míchá 29 počtů mezi 29 míst sloupce. V datech má tentýž znak všude tentýž počet: 13 slov stojí u 7 různých znaků (`y` třikrát, `f`, `x`, `d`, `o` dvakrát). Zápis to má v mezích („tentýž znak stojí u různých slov“), nula to nedrží.
+**Co je špatně.** `orders` (`scripts/archive/analysis/f66r_counting.py:101`) míchá 29 počtů mezi 29 míst sloupce. V datech má tentýž znak všude tentýž počet: 13 slov stojí u 7 různých znaků (`y` třikrát, `f`, `x`, `d`, `o` dvakrát). Zápis to má v mezích („tentýž znak stojí u různých slov“), nula to nedrží.
 
 **Důkaz (vlastní počet,** `check3_h.py`, 20 000 rozdání**).**
 

@@ -99,7 +99,7 @@ Směr: kolo je pomůcka, ne generátor kusů textu; RemoteFoxovo čtení z 6. 10
 Dál v tomhle pořadí (pohled 29. 10.: stojí, nikdo na tom nedělá):
 
 2. **Znak navíc na začátku řádku** (I34, I48, A35, A23): jen delší kus textu; za kresbou uprostřed řádku totéž; sloupec značek podél kresby, `<->`/`<~>`; oddělit `y`, `d` před `ch`, `sh` od slov na `to-`, `so-`, `ta-`; f49v řádek po řádku. (N2)
-3. **Popisky, klíč nad celým slovem** (I28, I29): klíč měnící celé slovo; 20+ lidských párů; recenze `scripts/label_key.py`. (N3)
+3. **Popisky, klíč nad celým slovem** (I28, I29): klíč měnící celé slovo; 20+ lidských párů; recenze `scripts/archive/analysis/label_key.py`. (N3)
 4. **Tři dluhy:** „koncovka → další jádro“ s nulou držící okraje (A 0,054, B 0,112 místo 0,030, 0,082) a opravit `docs/FAKTA.md`, `mechanismus.md`; perioda po arších (E24, E25) jinak než počítáním slov; vnitřky strojů O, P, W a T1 až T7. (N4)
 5. **Konec řádku `-am`** (A30 až A33): záměna, nebo jiná slova? Sousedé, paralely (`docs/gramatika/PARALELY.md`), sken. (N5)
 6. **Koncovky měnící strany obliby:** recenze `ending_swap.py`; `aiin`/`ain`; arch H2 ruky 3 (`am` 17 z 34); ruka 2 (6 % v lázních, 22 % jinde). (N6)
@@ -115,13 +115,13 @@ Pohled 29. 10.: stojí, nikdo na tom nedělá.
 - **Řez se učí i z f57v:** kus `d` jen z 5 míst kola (9,2 % proti 4,3 %, práh 5 %); rozhodnout, zda bez f57v (I88, I89).
 - **Další vrstvy korpusu:** počet čárek, pravopis ruky, začátek podle předchozího konce ([korpusy](docs/system/korpusy.md#co-jeste-neni-vrstva)); desetina slov mimo vzorec po řezu (A18); zadní řez a opakovaný řez.
 - **Do sady měr:** „co text žádá po zařízení“, dosah švu na vysoký znak (D18), rozsahy z víc kusů (`data/metrics/machines.jsonl`), rozsah pro „slov známých z B“.
-- **Míra návaznosti** pro písma se třemi a více tvary (`scripts/todo_scripts.py order`).
+- **Míra návaznosti** pro písma se třemi a více tvary (`scripts/archive/analysis/todo_scripts.py order`).
 
 ## 2. Řádek a jeho začátek
 
 Pohled 29. 10.: stojí, nikdo na tom nedělá.
 
-- **Písmeno na začátku řádku:** posun koncovek ruky 3; základ proti popiskům; směr střídání po rukách a oddílech (`scripts/setting_marks.py`); kalibrace „vyhýbá se řádku nad sebou“ na jiných textech.
+- **Písmeno na začátku řádku:** posun koncovek ruky 3; základ proti popiskům; směr střídání po rukách a oddílech (`scripts/archive/analysis/setting_marks.py`); kalibrace „vyhýbá se řádku nad sebou“ na jiných textech.
 
 ## 3. Stroje a šifry
 
@@ -137,7 +137,7 @@ Pohled 29. 10.: stojí; paleograf a páry od lidí čekají na lidi zvenku.
 
 - **Sloupec f49v a kruh 17 znaků na f57v:** proč místa 1, 4, 9, 12, 15; kde řada začíná vůči postavám; číslice 1 až 5 u sloupce f49v mají tvar jako foliace (RemoteFox 24. 10., okem: pravděpodobně pozdější ruka foliátora, nerozhodnuto; inkoust měřen stejně sytý jako sloupec, `cisla.md`), jistotu dá jen paleograf (`docs/pozorovani/rada_znacek.md`, `skeny_dluhy.md`, `cisla.md`).
 - **Herbář v plném rozlišení** (dnes 1 500 bodů v `data/scans/`). **Páry „táž rostlina dvakrát“ od lidí:** 20+ předem. **Popisky ve skutečných rukopisech:** dobové popsané obrázky (v projektu nejsou).
-- **„Stav archu“ v literatuře dřív** (Sterneck, Polish a Bowern 2021)? **Tabulka `LINE` ve `scripts/glossary_f66r.py`** podle `data/f66r_sloupce.tsv` (znaky 26, 32).
+- **„Stav archu“ v literatuře dřív** (Sterneck, Polish a Bowern 2021)? **Tabulka `LINE` ve `scripts/archive/analysis/glossary_f66r.py`** podle `data/f66r_sloupce.tsv` (znaky 26, 32).
 
 ## 5. Popisky a názvy
 
@@ -164,7 +164,7 @@ Pohled 29. 10.: stojí, nikdo na tom nedělá.
 Pohled 29. 10.: stojí, nikdo na tom nedělá.
 
 - **Vzhled v prohlížeči** nezkontrolován; **kliknutí na obrázek** vede na `data/`; **původ obrázků** doplnit do `IMAGE_ORIGINS` v `scripts/build_site.py` a sken pro 5 obrázků listů 85, 86.
-- **Přepis nad skenem:** řádky má 194 z 227 listů (`scripts/line_boxes.py`); chybí f75r, 6 listů se sloupci, 4 v kruhu, 20 bez odstavců; hledač zahazuje krátká slova (`SHORTEST`, `without_margin`), oprava bez délek lokusů; zkouška konců (`line_box_ends.py`) nevidí vybledlá slova (f58r.9, f104v.11, f105r.36); ověřit na telefonu.
+- **Přepis nad skenem:** řádky má 194 z 227 listů (`scripts/archive/line_boxes.py`); chybí f75r, 6 listů se sloupci, 4 v kruhu, 20 bez odstavců; hledač zahazuje krátká slova (`SHORTEST`, `without_margin`), oprava bez délek lokusů; zkouška konců (`line_box_ends.py`) nevidí vybledlá slova (f58r.9, f104v.11, f105r.36); ověřit na telefonu.
 - **Odkaz stroj ↔ výsledky** (`mechanismus.md` ↔ `docs/system/vysledky_stroju.md`). **Znak navíc u prvního slova: 24,1 % (A21) proti 18,4 % (A35)** v `docs/FAKTA.md`: proč.
 
 ## 9. Údržba
@@ -182,7 +182,7 @@ Pohled 29. 10.: stojí, nikdo na tom nedělá. Hrubá síla po programech, síto
 - **Hrubá síla s3b, po prevword:** indikátor + krok skórem s3b (kontrola prošla, I141; úlohy `data/hruba_s3b_indicator_jobs.txt`); kandidát = rank ≥ +0,15 po vyřazení tabulek, pak π-nula, čtení `cap1` i `cap2` a opakování na druhé půlce rukopisu.
 - **Práh pro homofony:** plant s homofony při F 0,8 dává +0,145, těsně pod +0,15 (I143); ověřit na víc programech, než se práh pro rodiny s homofony použije.
 - **Hrubá síla s3b, pokrytí 0,2 až 0,4:** hlavní běh žíhá jen programy s pokrytím ≥ 0,4, řídká šifra pod ním je slepá skvrna (kontrola k3 měla 0,27); doplněk `--min-cover 0.2 --max-cover 0.4` (stránka: `data/hruba_s3b_page_cov20to40_jobs.txt`).
-- **Hrubá síla s3b, nula z jednoho losu je hlučná** (21. 10.): zisk úlohy stojí na jednom losu `regrouped_cells`; kandidáti se ověřují `scripts/hruba_s3b_cells_check.py` přes 20 losů (dosud 0 ze 4 nad +0,15). Skóre s3c (nula z úlomků programu, obsazení přesně, K = 5, překryv > 0,25 = neměřitelné; kontroly 12/12, `data/hruba_s3c_check_run.txt`): z 23 kandidátů s3b 21 neměřitelných, 2 kolem nuly; na rukopisu změří page ~71 %, indikátor k0 44 % / k3 73 %, prevword jen ~1 % programů. Rozhodnout: indikátor a komplement za s3c, a pro prevword jiná nula (π-nula míst testuje pravidlo otočení). Třetí vada: žíhání nuly uvízne, losy jsou dvouvrcholové (frm prevword k1 sh93: 13 losů +0,24, 7 kolem 0) → nejlepší los z K nebo delší žíhání nuly; týká se i s3c.
+- **Hrubá síla s3b, nula z jednoho losu je hlučná** (21. 10.): zisk úlohy stojí na jednom losu `regrouped_cells`; kandidáti se ověřují `scripts/archive/hruba_s3b_cells_check.py` přes 20 losů (dosud 0 ze 4 nad +0,15). Skóre s3c (nula z úlomků programu, obsazení přesně, K = 5, překryv > 0,25 = neměřitelné; kontroly 12/12, `data/hruba_s3c_check_run.txt`): z 23 kandidátů s3b 21 neměřitelných, 2 kolem nuly; na rukopisu změří page ~71 %, indikátor k0 44 % / k3 73 %, prevword jen ~1 % programů. Rozhodnout: indikátor a komplement za s3c, a pro prevword jiná nula (π-nula míst testuje pravidlo otočení). Třetí vada: žíhání nuly uvízne, losy jsou dvouvrcholové (frm prevword k1 sh93: 13 losů +0,24, 7 kolem 0) → nejlepší los z K nebo delší žíhání nuly; týká se i s3c.
 - **Krok po řadě, k = 13** (po I146: krok +1 ne): skrytá poloha bere ve všech rukou k = 13, ale nuly švu a místa v řádku trhají řádek; změřit k = 13 jen pod nulou, která drží šev i řádek (`scripts/seam_row_step.py`).
 - **Síto strojů, model písaře** (po I152): patro 3 vyřadí všechny stroje gramatiky na `q` na začátku slova a podílu hapaxů; do gramatiky přidat `q-` jako začátek slova (od 26. 10.: `q` jen z `qokar`, P-C) a uzavřenější slovník, pak test dosažitelnosti.
 - **Prevring** (I153): kontrola prošla 3 ze 4, rukopis neměří (4 z 1 119 programů); čeká na skóre, které rukopis změří.

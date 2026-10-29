@@ -2,7 +2,7 @@
 
 **Výsledek: slabé. Tabulka „znak → co se stane“ z těch dvou listů nevychází.** Ze 147 měr vyšlo pod 5 % dvanáct (náhodou by jich bylo asi 7,4) a pod 1 % jedna (náhodou asi 1,5); nejvzácnější výsledek má 0,96 % a po vynásobení počtem měr z něj nezbyde nic. Kontrola říká, co to znamená: pravidlo, které by u znaku se čtyřmi řádky měnilo koncovku všech slov, by postup našel v 97 až 100 % běhů, znak přidaný před čtvrtinu slov ve 100 %; pravidlo u znaku s jedním řádkem nenajde nikdy. Teorie 1 („znak z kola říká, co se v řádcích vedle slova nepíše“) má stopu ve správném směru (16 slov proti 27,7), ale jen na 3,7 %.
 
-Teorie 1 pracovní stránky `remotefox_analyza_spojeni_dokumentu.md`. Skript `scripts/f66r_line_parts.py`, výpis `data/f66r_line_parts_run.txt`; první běh s chybou v jedné míře je `data/f66r_line_parts_run_first.txt`. Čísla jsou opsaná z výpisu. Běh trvá 2 min 50 s, když stroj nedělá nic jiného. Bez recenze.
+Teorie 1 pracovní stránky `remotefox_analyza_spojeni_dokumentu.md`. Skript `scripts/archive/analysis/f66r_line_parts.py`, výpis `data/f66r_line_parts_run.txt`; první běh s chybou v jedné míře je `data/f66r_line_parts_run_first.txt`. Čísla jsou opsaná z výpisu. Běh trvá 2 min 50 s, když stroj nedělá nic jiného. Bez recenze.
 
 ## Co je co
 

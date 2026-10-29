@@ -216,4 +216,4 @@ Vyšlo: v celku ano (61 vzácných políček proti 51,4; 1 řádek z 35). Nevyš
 
 ## Soubory
 
-`scripts/wheel_rotation_search.py`, `data/wheel_rotation_search_run.txt` (znaky rozdané mezi všechna místa prstence), `data/wheel_rotation_search_within_run.txt` (přepínač `--within`: jen mezi místa téhož druhu). Každý běh trvá asi šest minut, bez `Pool`.
+`scripts/archive/wheel_rotation_search.py`, `data/wheel_rotation_search_run.txt` (znaky rozdané mezi všechna místa prstence), `data/wheel_rotation_search_within_run.txt` (přepínač `--within`: jen mezi místa téhož druhu). Každý běh trvá asi šest minut, bez `Pool`.

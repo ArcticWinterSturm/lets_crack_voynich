@@ -291,7 +291,7 @@ Jak to čtu. Skupiny značek na kole vypadají v textu jako kusy obyčejných sl
 
 ## Co bych zkoušela dál
 
-1. **Záměnu jinak.** Místo „kolik rámů nosí oba znaky“ se dívat, jestli je tvar s druhým znakem vázaný na stav: řádky pod stejným znakem na začátku, stránky, archy. Tedy test, který vidí význam (jako `scripts/state_from_seam.py`), ne četnost; a pravidlo zasadit do textu, který kolo se stavem opravdu generuje.
+1. **Záměnu jinak.** Místo „kolik rámů nosí oba znaky“ se dívat, jestli je tvar s druhým znakem vázaný na stav: řádky pod stejným znakem na začátku, stránky, archy. Tedy test, který vidí význam (jako `scripts/archive/analysis/state_from_seam.py`), ne četnost; a pravidlo zasadit do textu, který kolo se stavem opravdu generuje.
 2. **Sloupec f66r jako výčet zaměnitelných znaků.** Stopa říká, že skupiny z f66r jsou znaky, které se před stejným zbytkem slova střídají. Dá se předpovědět a změřit zvlášť: jestli slovo sloupce (`rary`, `fary`, `dary`) se svými znaky (`y o`, `y o`, `f 169`) dá existující slova po dosazení na začátek; rychlý počet v I71 říká, že ne, ale byl bez skriptu.
 3. **Skupiny značek jako slova s mezerami.** Když jsou `a r`, `o l`, `d o l` kusy běžných slov, měly by se dát najít v textu jako slova psaná přes nejistou mezeru (`o,l`, `a,r`) častěji než jiné dvojice; a na skenech změřit, jestli jsou mezery mezi značkami na kole stejné jako mezi slovy, nebo menší.
 4. **Širší srovnání.** Totéž s jinými mezemi podobnosti (dvakrát, 0,2; bez podmínky místa) a se sloučenými volnými tvary, aby bylo vidět, jestli sousedství drží i pak.
@@ -299,4 +299,4 @@ Jak to čtu. Skupiny značek na kole vypadají v textu jako kusy obyčejných sl
 
 ## Soubory
 
-`scripts/mark_pairs_in_text.py`, `data/mark_pairs_in_text_run.txt` (konečný běh, 299 s na Raspberry Pi 5, bez `Pool`), `data/mark_pairs_in_text_run_first.txt` (první verze: 52 měr, práh jen podle čekaného počtu, kontrola jen na falešných kolech).
+`scripts/archive/analysis/mark_pairs_in_text.py`, `data/mark_pairs_in_text_run.txt` (konečný běh, 299 s na Raspberry Pi 5, bez `Pool`), `data/mark_pairs_in_text_run_first.txt` (první verze: 52 měr, práh jen podle čekaného počtu, kontrola jen na falešných kolech).

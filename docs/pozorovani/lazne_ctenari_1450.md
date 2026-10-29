@@ -8,7 +8,7 @@ Malý pokus z 5. 10. 2026, námět RemoteFox: dát subagentům jen obrázky a ž
 - **Dvacet listů lázní** (f75r až f84v), zamíchaných, pod náhodnými jmény `list_01` až `list_20`, se zakrytým číslem listu. Z projektu nic.
 - **Úkol:** popsat, co je nakresleno a dá se spočítat; říct, co je to za knihu; seřadit listy; napsat tři věci, které by musely platit o písmu, kdyby čtení bylo správné.
 
-Zadání je v `data/readers_1450/zadani.txt`, odpovědi v `data/readers_1450/<čtenář>.json`, klíč jmen v `data/readers_1450/key.json`. Vyhodnocení dělá `scripts/readers_1450.py`, výpis je v `data/readers_1450_run.txt`.
+Zadání je v `data/readers_1450/zadani.txt`, odpovědi v `data/readers_1450/<čtenář>.json`, klíč jmen v `data/readers_1450/key.json`. Vyhodnocení dělá `scripts/archive/analysis/readers_1450.py`, výpis je v `data/readers_1450_run.txt`.
 
 ## Co vyšlo
 

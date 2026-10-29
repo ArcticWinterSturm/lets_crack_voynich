@@ -1,6 +1,6 @@
 # Konec řádku: `m`, slova na `-ly` a `-ry` a ruka 1
 
-*5. 10. 2026. Čtyři věci, které zbyly po testu úbytku (FAKTA A30): vrstva korpusu pro `m` na konci řádku, co jsou slova na `-ly` a `-ry`, proč u ruky 1 rodiny tvarů na konci řádku ubývá, a oprava pravidla konce řádku podle [recenze](recenze_2026-10-05_a.md). Skripty `scripts/line_end_m.py`, `scripts/line_end_y.py`, `scripts/line_end_hand1.py`, `scripts/line_unit.py end`, vrstva v `scripts/corpus.py`.*
+*5. 10. 2026. Čtyři věci, které zbyly po testu úbytku (FAKTA A30): vrstva korpusu pro `m` na konci řádku, co jsou slova na `-ly` a `-ry`, proč u ruky 1 rodiny tvarů na konci řádku ubývá, a oprava pravidla konce řádku podle [recenze](recenze_2026-10-05_a.md). Skripty `scripts/archive/analysis/line_end_m.py`, `scripts/archive/analysis/line_end_y.py`, `scripts/archive/analysis/line_end_hand1.py`, `scripts/archive/analysis/line_unit.py end`, vrstva v `scripts/corpus.py`.*
 
 > !! **Opraveno po nezávislé recenzi ([recenze](recenze_2026-10-06_b.md), nález 6).** Hlavní závěr stojí: záměna `m` za `r` nebo `l` z vah neplyne a vyloučená není. Dvě věci v oddílu 1 neplatí. Kontrola „zasazená záměna“ nic nezkouší: míra sčítá u každého kmene tvary na `-r`, `-l` a `-m` dohromady, takže záměna ten součet nezmění a číslo 47 ± 11 je tentýž zamíchaný text jako 48 ± 12. A věta „ruce 2 a 3 vypadají jako text, kde na konci řádku stojí jiná slova“ oporu nemá: stejně nerovné jsou na konci řádku i rodiny, které s `m` nesouvisejí (7,3 až 8,9 na kmen proti 10,3 u rodiny `-r`, `-l`, `-m`). U rukou 2 a 3 čísla záměně neodporují o nic víc než čemukoli jinému. Oprava je v oddílu 1 pod tabulkou; kontrola se zasazeným `y` v oddílu 4 má podle výpisu stejnou stavbu a nejspíš stejnou vadu, ověřené to není.
 
@@ -340,9 +340,9 @@ Přebytek slov psaných jednou na konci řádku (A29) je beze změny 17,3 proti 
 
 | co | skript | výpis |
 |---|---|---|
-| váhy po kmenech, odhad `r`/`l`, vrstva, slovník | `scripts/line_end_m.py` | `data/line_end_m_run.txt` |
-| slova na `-ly`, `-ry` | `scripts/line_end_y.py` | `data/line_end_y_run.txt` |
-| ruka 1 | `scripts/line_end_hand1.py` | `data/line_end_hand1_run.txt` |
+| váhy po kmenech, odhad `r`/`l`, vrstva, slovník | `scripts/archive/analysis/line_end_m.py` | `data/line_end_m_run.txt` |
+| slova na `-ly`, `-ry` | `scripts/archive/analysis/line_end_y.py` | `data/line_end_y_run.txt` |
+| ruka 1 | `scripts/archive/analysis/line_end_hand1.py` | `data/line_end_hand1_run.txt` |
 | vrstva `ends` | `scripts/corpus.py` | `data/corpus/build_run.txt`, `data/corpus/tokens.tsv` |
-| pravidlo konce řádku | `scripts/line_unit.py end` | `data/line_unit_end_run.txt` (a týž oddíl v `data/line_unit_run.txt`); starý `data/line_unit_end_run_first.txt` |
+| pravidlo konce řádku | `scripts/archive/analysis/line_unit.py end` | `data/line_unit_end_run.txt` (a týž oddíl v `data/line_unit_run.txt`); starý `data/line_unit_end_run_first.txt` |
 | testy vrstvy | `tests/test_corpus.py` | 14 testů |

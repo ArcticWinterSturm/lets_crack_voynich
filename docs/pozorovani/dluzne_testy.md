@@ -1,8 +1,8 @@
 # Dlužné testy z textu: sedm věcí, které byly navržené a nikdo je nespočítal
 
-*Pozorování, 3. 10. 2026. Zadání RemoteFox: spočítat testy, které v projektu zůstaly jen jako návrh, a u každého říct, co plyne pro pomůcku. Přepis `data/ZL3b-n.txt`. Skript `scripts/owed_tests.py` (jedna funkce na test, `t1` až `t7`), výpis `data/owed_tests_run.txt`.*
+*Pozorování, 3. 10. 2026. Zadání RemoteFox: spočítat testy, které v projektu zůstaly jen jako návrh, a u každého říct, co plyne pro pomůcku. Přepis `data/ZL3b-n.txt`. Skript `scripts/archive/analysis/owed_tests.py` (jedna funkce na test, `t1` až `t7`), výpis `data/owed_tests_run.txt`.*
 
-Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/owed_tests.py` (celé asi 15 minut; jednotlivý test: přidat `t1` až `t7`).
+Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/owed_tests.py` (celé asi 15 minut; jednotlivý test: přidat `t1` až `t7`).
 
 ## Shrnutí
 
@@ -223,7 +223,7 @@ V závorce je, kolikrát kontrola dala aspoň tolik co rukopis. Ostatní oddíly
 
 **Otázka.** Proč testy T2 a T4 nenašly zasazené značky a třídy ve zkratce M2, a mění se po opravě kontroly jejich závěr?
 
-**Jak se měřilo.** Jádro `write` ze `scripts/keyword_cipher.py` je v `scripts/owed_tests.py` okopírované tak, aby u každého napsaného slova vracelo, z čeho vzniklo (slovo vstupu, zvolené jádro, zvolená koncovka, třída, jestli je to značka). Kopie píše stejný text jako originál, slovo od slova (ověřeno u latiny i italštiny). Funkce testů (`uneven`, `class_test`, `kappa`) jsou importované ze `scripts/todo_mechanism.py` beze změny.
+**Jak se měřilo.** Jádro `write` ze `scripts/keyword_cipher.py` je v `scripts/archive/analysis/owed_tests.py` okopírované tak, aby u každého napsaného slova vracelo, z čeho vzniklo (slovo vstupu, zvolené jádro, zvolená koncovka, třída, jestli je to značka). Kopie píše stejný text jako originál, slovo od slova (ověřeno u latiny i italštiny). Funkce testů (`uneven`, `class_test`, `kappa`) jsou importované ze `scripts/todo_mechanism.py` beze změny.
 
 ### T4: třídy koncovek
 
