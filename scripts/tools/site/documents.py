@@ -13,6 +13,7 @@ from markdown_it.token import Token
 
 from tools.site import config
 from tools.site import workers
+from tools.site import directives
 from tools.site.config import SITE_DIR
 from tools.site.markdown import folded
 from tools.site.paths import parent_of
@@ -63,7 +64,7 @@ class Documents:
         """
         self.index_codes()
         fingerprint = self.render_fingerprint()
-        keys = [(sha256_of((config.ROOT / document.source).read_bytes()), fingerprint) for document in self.documents]
+        keys = [self.document_key(document, fingerprint) for document in self.documents]
         stale = [
             position
             for position, document in enumerate(self.documents)
@@ -105,6 +106,13 @@ class Documents:
         state = (sorted(self.targets.items()), sorted(self.dir_targets.items()), svgs, previewed, sources)
         return sha256_of(repr(state).encode())
 
+    def document_key(self, document: Document, fingerprint: str) -> tuple[str, str, str]:
+        """
+        The key of the rendered markdown of a document: its text, its surroundings, and its directives.
+        """
+        source = (config.ROOT / document.source).read_bytes()
+        return sha256_of(source), fingerprint, directives.key_of(document.source, source.decode("utf-8"))
+
     def take_rendered(self, document: Document, record: RenderedDocument) -> None:
         document.title = record.title
         document.body = record.body
@@ -131,7 +139,7 @@ class Documents:
         """
         self.rendering = RenderedDocument()
         text = (config.ROOT / document.source).read_text(encoding="utf-8")
-        tokens = MARKDOWN.parse(text)
+        tokens = directives.expand(document.source, MARKDOWN.parse(text))
         used_slugs: set[str] = set()
         stem = posixpath.basename(document.source).removesuffix(".md")
         preamble = SearchSection(heading="", anchor="")

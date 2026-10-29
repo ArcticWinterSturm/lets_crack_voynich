@@ -12,10 +12,10 @@ from dataclasses import field
 from dataclasses import dataclass
 
 from tools.site.paths import sha256_of
+from tools.site.directives import RENDERERS
 from tools.site.markdown import RenderedDocument
 
 PACKAGE = Path(__file__).resolve().parent
-RENDERERS = PACKAGE / "directives"
 
 
 def code_version() -> str:
@@ -23,12 +23,11 @@ def code_version() -> str:
     sha256 of the code every page depends on: this package without its directive renderers (the key of a document
     carries the renderers it uses), its assets, and label_pages.py.
     """
+    renderers = {Path(renderer.__file__).resolve() for renderer in RENDERERS.values()}
     files = [
         file
         for file in sorted(PACKAGE.rglob("*"))
-        if file.suffix in (".py", ".css", ".js")
-        and "__pycache__" not in file.parts
-        and not (file.parent == RENDERERS and file.name != "__init__.py")
+        if file.suffix in (".py", ".css", ".js") and "__pycache__" not in file.parts and file not in renderers
     ]
     files.append(PACKAGE.parents[1] / "label_pages.py")
     return sha256_of(
@@ -43,7 +42,7 @@ class BuildCache:
     package). A cache written by another version of the code is not used.
     """
 
-    documents: dict[str, tuple[tuple[str, str], RenderedDocument]] = field(default_factory=dict)
+    documents: dict[str, tuple[tuple[str, str, str], RenderedDocument]] = field(default_factory=dict)
     written: dict[str, str] = field(default_factory=dict)
     references: dict[str, tuple[str, set[str], list[str]]] = field(default_factory=dict)
     navigations: dict[str, list[str]] = field(default_factory=dict)

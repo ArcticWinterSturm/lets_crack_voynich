@@ -1,0 +1,173 @@
+import importlib.util
+from pathlib import Path
+
+import pytest
+from tools.site import cli
+from tools.site import directives
+
+FACTS = """
+[[fakt]]
+kod = "A1"
+stav = "✔"
+sekce = "A"
+fakt = "Signs have fixed places in the word."
+cisla = "`q` first 99,4 %"
+kontrola = "`q_marker.py`"
+odkaz = "gramatika/KATALOG.md"
+
+[[fakt]]
+kod = "A2"
+sekce = "A"
+fakt = "A claim with a | bar."
+cisla = "1"
+kontrola = "x"
+
+[[fakt]]
+kod = "N1"
+sekce = "N"
+stazeno = true
+fakt = "Withdrawn: words are words."
+"""
+TASKS = """
+[[ukol]]
+id = "T1"
+priorita = "P0"
+oddil = "Od RemoteFoxe"
+nazev = "Read f66r"
+remotefox = true
+stav = "nobody works on it"
+pohled = "29. 10."
+co = "Read the page."
+fakta = ["A1"]
+"""
+THEORIES = """
+[[teorie]]
+id = "wheel"
+text = "The wheel ciphers."
+kdo = "oba"
+stav = "bezi"
+verdikt = "open"
+fakta = "A1"
+"""
+
+
+@pytest.fixture
+def registers(project: Path) -> Path:
+    for path, text in (
+        ("docs/fakta/fakta.toml", FACTS),
+        ("docs/todo/todo.toml", TASKS),
+        ("docs/teorie/teorie.toml", THEORIES),
+    ):
+        (project / path).parent.mkdir(parents=True, exist_ok=True)
+        (project / path).write_text(text, encoding="utf-8")
+    (project / "docs" / "gramatika").mkdir()
+    (project / "docs" / "gramatika" / "KATALOG.md").write_text("# Catalogue\n", encoding="utf-8")
+    return project
+
+
+def write_page(project: Path, text: str) -> Path:
+    page = project / "docs" / "c.md"
+    page.write_text(f"# Page C\n\n## Facts\n\n{text}\n", encoding="utf-8")
+    return page
+
+
+def rendered(project: Path) -> str:
+    return (project / "site" / "d" / "docs" / "c.html").read_text(encoding="utf-8")
+
+
+def test_facts_by_code_become_a_table(registers: Path) -> None:
+    write_page(registers, '```{fakta}\nkody = ["A2", "A1"]\n```')
+
+    site = cli.build(jobs=1)
+
+    page = rendered(registers)
+    assert site.missing_references == []
+    assert page.index("A claim with a | bar.") < page.index("Signs have fixed places")
+    assert '<a href="gramatika/KATALOG.html">odkaz</a>' in page
+
+
+def test_filter_and_view_choose_rows_and_renderer(registers: Path) -> None:
+    write_page(registers, '```{fakta}\nstazeno = true\nview = "seznam"\n```')
+
+    cli.build(jobs=1)
+
+    page = rendered(registers)
+    assert "<li><strong>FAKTA N1</strong> Withdrawn: words are words.</li>" in page
+    assert "A1" not in page.split("<h2")[1]
+
+
+def test_todo_and_theories(registers: Path) -> None:
+    write_page(registers, '```{todo}\nremotefox = true\n```\n\n```{teorie}\nstav = "bezi"\n```')
+
+    cli.build(jobs=1)
+
+    page = rendered(registers)
+    assert "<strong>P0 · Read f66r</strong> (T1) Read the page. · 29. 10.: nobody works on it (FAKTA A1)" in page
+    assert "<td><code>wheel</code></td>" in page
+
+
+@pytest.mark.parametrize(
+    ("block", "error"),
+    [
+        ("```{factz}\n```", "unknown directive"),
+        ('```{fakta}\nview = "graf"\n```', "has no view 'graf'"),
+        ('```{fakta}\nkody = ["Z9"]\n```', "no kod Z9"),
+        ('```{fakta}\nsekce = "Q"\n```', "chooses no row"),
+        ('```{fakta}\nradek = "A1"\n```', "unknown arguments of a directive: radek"),
+        ('```{include}\nstranka = "docs/b.md"\nkotva = "nowhere"\n```', "has no heading with the anchor 'nowhere'"),
+        ('- item\n\n  ```{fakta}\n  kody = ["A1"]\n  ```', "top level"),
+    ],
+)
+def test_wrong_directive_fails_the_build(registers: Path, block: str, error: str) -> None:
+    write_page(registers, block)
+
+    with pytest.raises(ValueError, match=error):
+        cli.build(jobs=1)
+
+
+def test_include_shows_a_section_of_another_page(registers: Path) -> None:
+    (registers / "docs" / "b.md").write_text(
+        "# Page B\n\n## Section\n\nSee [the catalogue](gramatika/KATALOG.md) and [above](#page-b).\n\n"
+        "### Detail\n\nMore.\n\n## Next\n\nNot included.\n",
+        encoding="utf-8",
+    )
+    write_page(registers, '```{include}\nstranka = "docs/b.md"\nkotva = "section"\n```')
+
+    site = cli.build(jobs=1)
+
+    page = rendered(registers)
+    assert site.broken == []
+    assert '<h3 id="section">Section' in page
+    assert '<h4 id="detail">Detail' in page
+    assert '<a href="b.html#section">b.md → Section</a>' in page
+    assert '<a href="gramatika/KATALOG.html">the catalogue</a>' in page
+    assert '<a href="b.html#page-b">above</a>' in page
+    assert "Not included." not in page
+
+
+def test_changed_register_renders_again_only_pages_that_use_it(registers: Path) -> None:
+    write_page(registers, '```{fakta}\nkody = ["A1"]\n```')
+    cli.build(jobs=1)
+    assert cli.build(jobs=1).documents_rendered == 0
+
+    facts = registers / "docs" / "fakta" / "fakta.toml"
+    facts.write_text(FACTS.replace("99,4 %", "99,5 %"), encoding="utf-8")
+    site = cli.build(jobs=1)
+
+    assert site.documents_rendered == 1
+    assert "99,5 %" in rendered(registers)
+
+
+def test_key_carries_the_code_of_the_renderer(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    file = tmp_path / "probe.py"
+    file.write_text("def depends(args):\n    return []\n\n\ndef render(args, data):\n    return 'one'\n")
+    spec = importlib.util.spec_from_file_location("probe", file)
+    probe = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(probe)
+    monkeypatch.setitem(directives.RENDERERS, ("fakta", "tabulka"), probe)
+    text = "```{fakta}\n```\n"
+
+    before = directives.key_of("a.md", text)
+    file.write_text(file.read_text().replace("'one'", "'two'"))
+
+    assert directives.key_of("a.md", text) != before
