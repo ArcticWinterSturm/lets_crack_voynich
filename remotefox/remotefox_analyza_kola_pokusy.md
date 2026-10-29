@@ -12,7 +12,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 ![Sloupec znaků na okraji f49v](images/cisla/f49v_sloupec_26.jpg)
 
-**Soubory:** `docs/log.md`, FAKTA E17
+**Soubory:** `docs/archiv/log_08.md`, FAKTA E17
 
 ### Kruh na f57v
 

@@ -1,6 +1,6 @@
 # Písaři
 
-Rukopis psalo pět lidí. Rozlišila je podle tvaru písma Lisa Fagin Davis (2020) a přepis ZL3b má u každé stránky číslo ruky. Tahle stránka říká, kdo co napsal, co mají ruce společné, čím se liší a co jsme na nich měřili. Čísla jsou ve `docs/FAKTA.md` (řádky H11, H12, B3, B4, D8, F18, A18 až A20, A33 až A35) a v `docs/log.md`; všechny míry po rukách v pěti podobách textu jsou v `docs/distributed/korpusy/tabulky.md`.
+Rukopis psalo pět lidí. Rozlišila je podle tvaru písma Lisa Fagin Davis (2020) a přepis ZL3b má u každé stránky číslo ruky. Tahle stránka říká, kdo co napsal, co mají ruce společné, čím se liší a co jsme na nich měřili. Čísla jsou ve `docs/FAKTA.md` (řádky H11, H12, B3, B4, D8, F18, A18 až A20, A33 až A35) a v `docs/archiv/log_08.md`; všechny míry po rukách v pěti podobách textu jsou v `docs/distributed/korpusy/tabulky.md`.
 
 Míry znaků a slov jsou od 23. 10. v [abecedě kola](remotefox_abeceda.md) (lavice `ch` = `ee`, znak v lavici `e`+znak+`e`, `k` a `t` dvě písmena, rodina `a` jeden znak; `scripts/archive/analysis/canon_recount.py`, výpis `data/results/2026-10-23_canon_recount/canon_recount_run.txt`, FAKTA I169 až I171). Rozsah je přes čtyři pevná čtení lavic a `sh`; v závorce číslo z EVA se sloučenými volnými tvary (5. a 6. 10.). Co rozdělení slitých slov a srovnání s jazyky, zůstává z EVA.
 

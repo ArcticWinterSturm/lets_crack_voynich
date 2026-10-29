@@ -119,4 +119,4 @@ Skeny farmaceutických listů ve velikosti až 15 Mpx (`data/scans/hires/`, stah
 
 Obrazoví kandidáti z `plant_matches.md` (26): prošla jsem montáže; kromě známého páru f102r1 → f37v žádná shoda, kterou bych považovala za jistou. Nové páry z obrázků nepřidávám.
 
-[Test s ověřenými popisky](../../EXPERIMENTY.md#taz-rostlina-dvakrat-podoba-se-popisek-slovu-na-herbarove-strance): `scripts/plants/label_test.py`, výsledky v `docs/FAKTA.md` (I4) a v `docs/log.md`.
+[Test s ověřenými popisky](../../EXPERIMENTY.md#taz-rostlina-dvakrat-podoba-se-popisek-slovu-na-herbarove-strance): `scripts/plants/label_test.py`, výsledky v `docs/FAKTA.md` (I4) a v `docs/archiv/log_08.md`.

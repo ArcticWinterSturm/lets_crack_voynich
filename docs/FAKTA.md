@@ -89,7 +89,7 @@ sekce = "I"
 
 | pokus | výsledek | skript |
 |---|---|---|
-| [17+ středověkých šifer a písem](../EXPERIMENTY.md#generativni-test-17-stredovekych-sifer-a-pisem) × italština, latina, okcitánština | žádná nesedí; nejblíž zápis bez samohlásek + koncové tvary (0,21 vs prostý text 0,30) | `forward.py`, `docs/log.md` |
+| [17+ středověkých šifer a písem](../EXPERIMENTY.md#generativni-test-17-stredovekych-sifer-a-pisem) × italština, latina, okcitánština | žádná nesedí; nejblíž zápis bez samohlásek + koncové tvary (0,21 vs prostý text 0,30) | `forward.py`, `docs/archiv/log_08.md` |
 | [rozvláčná záměna](../EXPERIMENTY.md#jsou-pismena-ve-skutecnosti-skupiny-glyfu-rozvlacna-zamena) (písmeno = pevná skupina glyfů) | po rozřezání by se otisk vrátil k jazyku; Voynich zůstává daleko | `chunks.py` |
 | generátor H20 (italština → šablona) | 10/13 faktů; 13/15 po ladění, ale na neladěných rysech selhal (přeučení) | `h20.py` |
 | [generátor bez obsahu](../EXPERIMENTY.md#generator-bez-obsahu-gen-a) `gen_a` | 18/21 (padá: podíl jednorázových slov 0,52, shluky ~1,1, počasí koncovek ~20) | `gen_a.py` |

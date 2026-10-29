@@ -88,7 +88,6 @@ PINNED_DOCUMENTS = [
     "TODO.md",
     "docs/EXPERIMENTY.md",
     "docs/FAKTA.md",
-    "docs/log.md",
     "docs/pozorovani/SOUHRN.md",
     "docs/pozorovani/poradi_slov.md",
     "docs/pozorovani/hranice_slov.md",
@@ -157,7 +156,6 @@ FACTS_SOURCE = "docs/FAKTA.md"
 FACTS_REGISTER = "docs/fakta/fakta.toml"
 MACHINES_SOURCE = "docs/hypotezy_agenti/mechanismus.md"
 UNLINKED_SOURCES = (
-    "docs/log.md",
     "docs/hypotezy_agenti/kralyk_naibbe_c.md",
     "docs/hypotezy_agenti/kralyk_pevny_odstup.md",
 )

@@ -72,7 +72,7 @@ Celá slova jsou v tabulkách uspořádaná: písmeno dává zadní část slova
 - nereprodukuje podle autora vazby na dálku (každé losování je bez paměti), jevy vázané na místo v řádku, odstavci a stránce, a slovník: v rukopisu existuje jen asi 29 % různých slov, která šifra napíše, a šifra umí napsat asi pět šestin slov podoby B; platí pro podobu B;
 - kritika tamtéž (Torsten Timm): tabulky jsou naplněné slovy rukopisu a poměry laděné na jeho četnosti, takže shoda v těch vlastnostech není nezávislý doklad; složitost je skok proti doloženým šifrám 15. století.
 
-**Co o Naibbe říká projekt.** Sami jsme ji neměřili. Z literatury (Rozanova a Temerev 2026, `docs/reserse/anchors.md`): šifra reprodukuje slabou návaznost slov, ale ne šev (0,006 až 0,009 bitu proti 0,197) ani podíl slov psaných jednou (41 % proti 70 % jejich mírou); to je řádek D13. V generativním testu sedmnácti šifer (`docs/log.md`, řádek H12 „typ Naibbe“) je jen hrubá napodobenina se třemi vlastními tabulkami, ne Greshkovy tabulky: vyšla s délkou slova 3,50 ± 0,50, podílem jednorázových slov 0,22 a vazbou přes hranici slov 0,01.
+**Co o Naibbe říká projekt.** Sami jsme ji neměřili. Z literatury (Rozanova a Temerev 2026, `docs/reserse/anchors.md`): šifra reprodukuje slabou návaznost slov, ale ne šev (0,006 až 0,009 bitu proti 0,197) ani podíl slov psaných jednou (41 % proti 70 % jejich mírou); to je řádek D13. V generativním testu sedmnácti šifer (`docs/archiv/log_08.md`, řádek H12 „typ Naibbe“) je jen hrubá napodobenina se třemi vlastními tabulkami, ne Greshkovy tabulky: vyšla s délkou slova 3,50 ± 0,50, podílem jednorázových slov 0,22 a vazbou přes hranici slov 0,01.
 
 ## Hypotéza 1: Naibbe, kde volbu tabulky písař opisuje od sousedů (Naibbe-C)
 

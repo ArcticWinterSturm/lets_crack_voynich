@@ -2,7 +2,7 @@
 
 Zápisy jsou zkrácené na data (výsledek, čísla, meze, soubory). Plné znění každého zápisu je pod stejným nadpisem v [archivu](docs/archiv/EXPERIMENTY_2026-10-13.md).
 
-Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **otevřené**. Čísla z `docs/FAKTA.md` (platí) a `docs/log.md`. Přehled v `KARTA.md`.
+Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **otevřené**. Čísla z `docs/FAKTA.md` (platí) a `docs/archiv/log_08.md`. Přehled v `KARTA.md`.
 
 ## 1. Znaky a stavba slova
 
@@ -12,7 +12,7 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 
 ### Je `q` skrytá mezera mezi slovy?
 **Výsledek:** **platí** (není). Po q-slově přijde q-slovo častěji (A 13,3 % proti 9,3 %, B 21,4 % proti 18,6 %); četnost q-slov se mezi A a B liší dvakrát.
-**Soubory:** `scripts/q_marker.py`, `docs/log.md`
+**Soubory:** `scripts/q_marker.py`, `docs/archiv/log_08.md`
 
 ### Mají znaky pevné místo ve slově?
 **Výsledek:** **platí.** Na konci `n` 98,8 %, `m` 96,2 %; uprostřed `i` 99,8 %, `e` 99,0 %. Pevnost pozic 0,80; běžné texty 0,58–0,71, čínština po slabikách 0,96.
@@ -20,7 +20,7 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 
 ### Jsou slova psaná pozpátku?
 **Výsledek:** **platí** pro jazyky s jednotvárnými koncovkami. Rozdíl pestrosti začátku a konce: latina +0,76, Voynich A +0,76, B +1,00, tedy stejný směr jako čtené normálně.
-**Soubory:** `docs/log.md`
+**Soubory:** `docs/archiv/log_08.md`
 
 ### Kolik informace nese jeden znak?
 **Výsledek:** **platí.** Voynich B 2,12 bitu na znak (po sloučení variant 1,89–1,95); z 503 textů podobně málo jen tři texty klasické čínštiny v pinyinu (2,11–2,15), ostatní od 2,69.
@@ -28,7 +28,7 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 
 ### Je nízká informace na znak způsobená výplní po jednotlivých znacích?
 **Výsledek:** **platí** (není). Skoro jistých znaků je 8 % (`q→o` 98 %, `i→n` 86 %), v jazycích 0–3 %; na úroveň jazyka by jich muselo být asi 40 %.
-**Soubory:** `docs/log.md`
+**Soubory:** `docs/archiv/log_08.md`
 
 ### Výplň typu „la/ma“: které části slova nesou informaci?
 **Výsledek:** **platí.** Kontrola: výplň 0,00 bitu, obsah 0,70. Po odstranění `qo-` a `-ey` stoupne informace na znak jen z 1,95 na 2,08 (čistá výplň by dala asi 2,24), takže to čistá výplň není.
@@ -48,19 +48,19 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 
 ### Je vysoký znak (gallows) obyčejné písmeno?
 **Výsledek:** **platí** (není). Dvakrát ve slově jen v 1 % (latina `e` 15 %); rytmus mezi sousedy žádný (0,541 proti zamíchanému 0,526).
-**Soubory:** `docs/log.md`, FAKTA A7
+**Soubory:** `docs/archiv/log_08.md`, FAKTA A7
 
 ### Které znaky jsou samohlásky? (Suchotinův algoritmus)
 **Výsledek:** **platí.** Samohlásky `o e a y (n)`; kontrola na italštině a latině prošla.
-**Soubory:** `docs/log.md`, FAKTA A9
+**Soubory:** `docs/archiv/log_08.md`, FAKTA A9
 
 ### Zdvojené souhlásky a souhláskové shluky
 **Výsledek:** **platí.** Zdvojení 0,3 % slov (jazyky 4,0–12,6 %); shluky 0,09 (jazyky 0,11–0,17).
-**Soubory:** `docs/log.md`, FAKTA A8
+**Soubory:** `docs/archiv/log_08.md`, FAKTA A8
 
 ### `p` a `f` před `e`
 **Výsledek:** **platí.** Po `k` následuje `e` v 39 %, po `t` ve 28 %, po `p` pod 1 %; po `p` je `ch` v 54 %, po `f` ve 49 %. V literatuře známé. Viz [slepé srovnání rukopisu s návodem](#slepe-srovnani-rukopis-navod).
-**Soubory:** `docs/log.md`, FAKTA A12
+**Soubory:** `docs/archiv/log_08.md`, FAKTA A12
 
 ### Jsou „písmena“ ve skutečnosti skupiny glyfů? (rozvláčná záměna)
 **Výsledek:** **platí** (není). Kontrola prošla (3,11 proti 3,14 bitu na jednotku); Voynich zůstane daleko (30 jednotek 2,27 bitu, 3,28 jednotky na slovo).
@@ -72,15 +72,15 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 
 ### Jsou koncové znaky jen koncové tvary písmen?
 **Výsledek:** **platí** (nejsou). Skoro každý znak ze středu slova má jako „koncový tvar“ totéž `y`; koncovky jsou malá společná sada zakončení.
-**Soubory:** `scripts/archive/analysis/posforms.py`, `docs/log.md`
+**Soubory:** `scripts/archive/analysis/posforms.py`, `docs/archiv/log_08.md`
 
 ### Slepená slova: je slovo nejmenší jednotka?
 **Výsledek:** **platí** (není). Slova s jediným výskytem jdou rozříznout ve 33,5 % (A) a 41,2 % (B), zamíchaná písmena 4,9 % a 4,1 %, texty medián 5,7 %.
-**Soubory:** `docs/log.md`, `VLASTNOSTI.md`
+**Soubory:** `docs/archiv/log_08.md`, `VLASTNOSTI.md`
 
 ### Písařské opravy v přepisu
 **Výsledek:** **otevřené.** Přepis značí asi 20 míst na 38 tisíc slov; bez [prohlídky skenů](docs/pozorovani/opravy.md) to nerozhoduje.
-**Soubory:** `docs/log.md`, `KARTA.md`
+**Soubory:** `docs/archiv/log_08.md`, `KARTA.md`
 
 ### Je slovo řada malých kroužků, z nichž každý má pár poloh?
 **Výsledek:** **kroužky neplatí, tři části platí jako popis tvaru, ne jako doklad pomůcky.** Deset míst by dalo 12,5 až 13,1 bitu na slovo, text má 7,8 až 8,5; přední a zadní kus sdílejí 0,56 až 0,74 bitu; počty `e` a `i` nekrokují. [Značka na okraji](docs/pozorovani/rada_znacek.md) f49v místo slova neurčuje (−0,038).
@@ -106,7 +106,7 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 
 ### Je i počet `e` a volba `a/o` v koncovce volná?
 **Výsledek:** **platí** (není volná). Jádro odstraní chyb: `e/ee` +23 %, `al/ol` +37 %, `ey/eey` +35 %, `ar/or` +10 % (B).
-**Soubory:** `docs/log.md`, FAKTA B5
+**Soubory:** `docs/archiv/log_08.md`, FAKTA B5
 
 ### Sloučení volných variant a testy znovu
 **Výsledek:** **platí** jen zčásti. Různých slov 7202 → 5635, informace na znak 2,13 → 1,95. Že sloučení přiblíží Voynich jazyku, je **staženo** (šum metody ±10–20 bodů).
@@ -132,15 +132,15 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 
 ### Soustava střídání začátku slova uvnitř téhož jádra
 **Výsledek:** **platí.** B: po `-y` `qo-` 1,69×, `ch-` 0,64×; po `-n` `ch-` 1,63×, `qo-` 0,39×; kontrola přes konec řádku je plochá.
-**Soubory:** `docs/log.md`, `docs/pozorovani/hranice_slov.md`, FAKTA D4
+**Soubory:** `docs/archiv/log_08.md`, `docs/pozorovani/hranice_slov.md`, FAKTA D4
 
 ### Tři podoby jader na `k`; jádra na `ch` bez předpony
 **Výsledek:** **platí.** `k… / ok… / qok…` v B po `-y` 12/29/59 %, po `-n` 3/74/23, po `-o` 53/16/31; jádra na `ch` jsou v 99–100 % bez předpony.
-**Soubory:** `docs/log.md`, FAKTA D2, D3
+**Soubory:** `docs/archiv/log_08.md`, FAKTA D2, D3
 
 ### Rozhoduje poslední znak, nebo to, jaké slovo předchází?
 **Výsledek:** **platí.** Poměr „poslední znak / celé slovo“: Voynich B 1,38, A 1,26; jazyky 0,28–0,58; řečtina 1,37. Rozhoduje znak.
-**Soubory:** `docs/log.md`, FAKTA D5
+**Soubory:** `docs/archiv/log_08.md`, FAKTA D5
 
 ### Který směr: mění se začátek dalšího slova, nebo konec předchozího?
 **Výsledek:** **platí.** V B má totéž slovo `qo-` po `-y` v 52 %, jinak v 17 %; směr je dopředný. Kalibrace na řečtině správně.
@@ -148,27 +148,27 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 
 ### Je šev stejný u všech písařů?
 **Výsledek:** **platí** s upřesněním. Písaři 2 a 3 mají tabulku skoro totožnou; síla švu je věc ruky (viz oddíl 8).
-**Soubory:** `docs/log.md`, FAKTA D8, H11
+**Soubory:** `docs/archiv/log_08.md`, FAKTA D8, H11
 
 ### Jaký tvar má slovo o samotě? (popisky)
 **Výsledek:** **platí.** V [jednoslovných popiscích](docs/popisky/PREHLED.md) jádra na `k`: `ok` 92 %, `qok` 2 %, holé `k` 6 % (zodiak 99 % `ok`); `o-` není obecná značka jména.
-**Soubory:** `docs/log.md`, FAKTA D9
+**Soubory:** `docs/archiv/log_08.md`, FAKTA D9
 
 ### Nepovinné mezery u krátkých kousků
 **Výsledek:** **platí.** `sain` 142× proti `s ain` 41×; mezi slovy o 5 a více glyfech zbývá 0,121 bitu (jazyky 0,013–0,054).
-**Soubory:** `docs/log.md`, FAKTA D10
+**Soubory:** `docs/archiv/log_08.md`, FAKTA D10
 
 ### Drží šev i na jistých mezerách a v syrovém přepisu?
 **Výsledek:** **platí.** Jen jisté mezery: `qo` po `-y` 3,88× (B). Syrový přepis: zisk slova B 0,001, A 0,002.
-**Soubory:** `docs/log.md`, FAKTA C8
+**Soubory:** `docs/archiv/log_08.md`, FAKTA C8
 
 ### Co přesně spouští `qok`, `ok` a holé `k`?
 **Výsledek:** **platí.** `qok` po `-edy` 66 %, `-chey` 59 %, `-ody` 58 %; `ok` po `-ain` 74 %; holé `k` po `-ol` 64 %. V A se koncové `y` chová jinak.
-**Soubory:** `docs/log.md`
+**Soubory:** `docs/archiv/log_08.md`
 
 ### Co je `q`: ruší střet samohlásek, nebo otvírá úsek?
 **Výsledek:** **staženo.** V popiscích je `qo-` vzácné (2 %), ale na začátku řádku ho má 39 % jader na `k` (B); ani jedna hypotéza nevysvětlí obojí.
-**Soubory:** `docs/log.md`
+**Soubory:** `docs/archiv/log_08.md`
 
 ### Kolik švu vysvětlí pravidlo předpon?
 **Výsledek:** **platí.** Pravidlo předpon vrátí asi čtvrtinu vazby (245 → 60 mbit); zbytek je volba druhu slova: po `…n` slovo na `ch…` 1,61×, po `…y` 0,66×.
@@ -176,7 +176,7 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 
 ### Odříznutí spuštěných předpon
 **Výsledek:** **slabé.** Test je kruhový: odříznutí podle předchozího slova samo vyrobí vazbu.
-**Soubory:** `docs/log.md`
+**Soubory:** `docs/archiv/log_08.md`
 
 ### Italská obdoba: pomocná samohláska podle souseda
 **Výsledek:** **platí** jako shoda typu pravidla (`i-` po souhlásce 54,6 %, po samohlásce 9,7 %); jako doklad jazyka **staženo** (FAKTA N2): pravidlo na švu je konvence zápisu.
@@ -204,7 +204,7 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 
 ### Kde ve slově sedí vazba na souseda?
 **Výsledek:** **staženo.** Že vazbu nesou jádra (100–113 mbit), dalo první měření; přísnější dalo zisk slova na jádrech 0,001, jediná vazba vede z konce slova do začátku dalšího (FAKTA F2, F17).
-**Soubory:** `docs/log.md`
+**Soubory:** `docs/archiv/log_08.md`
 
 ### Je skutečná mezera až před jádrem dalšího slova?
 **Výsledek:** **ne. Začátek patří ke svému slovu.** Začátek ~ vlastní jádro 0,571 (B), začátek ~ koncovka předchozího slova 0,116 (B), tedy třikrát až patnáctkrát slabší; koncovka říká o jádru dalšího slova stejně nebo víc než o jeho začátku.
@@ -1054,11 +1054,11 @@ RemoteFox 28. 10. (TODO T122): „u jiných řádků to možná nevychází, pro
 
 ### Gallows jako hranice slabik: vyjde po rozdělení jazyk?
 **Výsledek:** **staženo.** Okcitánština 14,1 % zásahů, kontrola se zamíchanými slovy 14,2 %; tři častá slova dělala 47 % zásahů.
-**Soubory:** `scripts/archive/analysis/split_gallows.py`, `docs/log.md`
+**Soubory:** `scripts/archive/analysis/split_gallows.py`, `docs/archiv/log_08.md`
 
 ### Mezery srovnané podle okolních znaků
 **Výsledek:** **platí.** Změní se 3,4 % (A) a 2,8 % (B) mezer; opakované trojice B stoupnou z 35,9 na 64,2 z tisíce.
-**Soubory:** `scripts/archive/analysis/agent_tests.py`, `docs/log.md`
+**Soubory:** `scripts/archive/analysis/agent_tests.py`, `docs/archiv/log_08.md`
 
 ## 5. Řádek, odstavec, stránka
 
@@ -1085,7 +1085,7 @@ RemoteFox 28. 10. (TODO T122): „u jiných řádků to možná nevychází, pro
 
 ### `-am` a `g` na konci řádku
 **Výsledek:** **platí.** Slova na `-m` na konci řádku A 11 %, B 20 %; uprostřed 1,8 a 0,6 %. Publikováno.
-**Soubory:** `docs/log.md`, FAKTA E4
+**Soubory:** `docs/archiv/log_08.md`, FAKTA E4
 
 ### Značí zdobné `p/f` začátek odstavce?
 **Výsledek:** **platí.** První slova odstavce na `p/f`: recepty 59 %, herbář 43 %, jiné řádky 1 %.
@@ -1097,20 +1097,20 @@ RemoteFox 28. 10. (TODO T122): „u jiných řádků to možná nevychází, pro
 
 ### Mají recepty závěrečnou formuli?
 **Výsledek:** **platí** (ne). Pět nejčastějších posledních slov pokryje 13 % (všechna slova 12 %).
-**Soubory:** `docs/log.md`, FAKTA E10
+**Soubory:** `docs/archiv/log_08.md`, FAKTA E10
 
 ### Formule v herbáři
 **Výsledek:** **platí** (chybí). Voynich 4 z 95 stránek; Macer 37 ze 107, Crescenzi 23 ze 130.
-**Soubory:** `docs/log.md`, FAKTA E10
+**Soubory:** `docs/archiv/log_08.md`, FAKTA E10
 
 ### Je první slovo stránky herbáře jméno rostliny?
 **Výsledek:** **platí** (není). První slovo se opakuje 1,8× (druhé 2,9×); `pchor` stojí nad třemi různými rostlinami (f19r, f21r, f52v).
-**Soubory:** `docs/log.md`, FAKTA E9, I16
+**Soubory:** `docs/archiv/log_08.md`, FAKTA E9, I16
 
 ### Je první slovo odstavce nadpis?
 **Výsledek:** **platí** (není). Jedinečnost (44–52 %) dělá přilepená gallows; pod ní je slovo, které se jinde vyskytuje v 61–78 %.
 
-**Soubory:** `docs/log.md`
+**Soubory:** `docs/archiv/log_08.md`
 
 ### Text zapsaný do tabulky a čtený po sloupcích
 **Výsledek:** **platí** (není). Voynich B vedle 178, pod sebou 20 mbit; transponovaná latina 8 a 166.
@@ -1118,7 +1118,7 @@ RemoteFox 28. 10. (TODO T122): „u jiných řádků to možná nevychází, pro
 
 ### Přeházená slova uvnitř řádku
 **Výsledek:** **platí** (nejsou) pro sousedy: B 146 / 45 / 33 mbit, poměr 0,31 jako jazyky; přeházené jazyky 0,75–1,02. Se švem odečteným závěr neplatí (F25, [zápis](#je-poradi-slov-v-radku-necim-vic-nez-svem)).
-**Soubory:** `docs/log.md`, FAKTA E7
+**Soubory:** `docs/archiv/log_08.md`, FAKTA E7
 
 ### Čte se text pod sebou nebo šikmo?
 **Výsledek:** **platí** (nečte). Voynich −0,010 až 0,008; texty po sloupcích medián 0,186.
@@ -1141,15 +1141,15 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Opisoval písař z řádku nad sebou?
 **Výsledek:** **platí** (nepotvrzeno). Bez krajních pozic B +0,004, jazyky +0,023.
-**Soubory:** `docs/log.md`
+**Soubory:** `docs/archiv/log_08.md`
 
 ### Proud písmen v jednom rysu slova nebo po řádcích
 **Výsledek:** **platí** (nenese). Zisk rysu nejvýš 0,05 bitu.
-**Soubory:** `docs/log.md`, FAKTA F9
+**Soubory:** `docs/archiv/log_08.md`, FAKTA F9
 
 ### Je řádek přeskládaný pytel termínů?
 **Výsledek:** **otevřené.** B 0,786, generátor 0,787; test nerozhodl.
-**Soubory:** `docs/log.md`
+**Soubory:** `docs/archiv/log_08.md`
 
 ### Skáče slovník na hranici odstavce?
 **Výsledek:** **slabé.** Metoda nerozlišuje: generátor má skok stejný jako Voynich B.
@@ -1241,19 +1241,19 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Opakované dvojice slov
 **Výsledek:** **platí.** Voynich 1,24–1,28×, všechny skutečné texty 1,49–4,59×.
-**Soubory:** `docs/log.md`, FAKTA F5
+**Soubory:** `docs/archiv/log_08.md`, FAKTA F5
 
 ### Lokální opakování: text, nebo opisování?
 **Výsledek:** **platí** po opravě. Voynich 1,9–3,2×, jednotlivé texty 1,5–3,7×, opisovací generátor 11–16×.
-**Soubory:** `docs/log.md`, FAKTA F7, N9
+**Soubory:** `docs/archiv/log_08.md`, FAKTA F7, N9
 
 ### Je totéž slovo zapsané pokaždé jinak?
 **Výsledek:** **platí** (nepotvrzeno). Po sloučení obměn opakované dvojice klesnou (B 1,24 → 1,09).
-**Soubory:** `docs/log.md`
+**Soubory:** `docs/archiv/log_08.md`
 
 ### Schovávají se funkční slova v předponách?
 **Výsledek:** **platí** (neschovávají). Po přilepení stoupnou opakované dvojice na 3,9–18.
-**Soubory:** `docs/log.md`
+**Soubory:** `docs/archiv/log_08.md`
 
 ### Opakování slova ob jedno (ABA)
 **Výsledek:** **platí.** ABA: B 2,6×, A 1,9×; jazyky 0,5–1,15; Timm–Schinner 49×.
@@ -1261,7 +1261,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Zbytková vazba sousedů bez slučování
 **Výsledek:** **otevřené.** B má asi 0,09 bitu, které held-out model nevidí; stejně vypadá simulovaná šifra.
-**Soubory:** `docs/log.md`
+**Soubory:** `docs/archiv/log_08.md`
 
 ### Sahá syntax tříd slov za souseda?
 **Výsledek:** **slabé.** Přebytek B 28, A 13 mbit; jazyky 12–51.
@@ -1269,19 +1269,19 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Slovosled: hledí častá slova dopředu, nebo dozadu?
 **Výsledek:** **staženo.** Že B má nerománský slovosled (0,48 proti 0,54–0,63), míra na jádrech nerozlišuje.
-**Soubory:** `docs/log.md`, FAKTA N4, K
+**Soubory:** `docs/archiv/log_08.md`, FAKTA N4, K
 
 ### Slabika s nástupem a kodou na okrajích slova
 **Výsledek:** **platí** (není). Slabikové proudy textů mají zisk tříd 0,95–1,06 bitu, Voynich 0,10 a 0,04.
-**Soubory:** `docs/log.md`
+**Soubory:** `docs/archiv/log_08.md`
 
 ### Smysluplná slova, pořadí v řádku zamíchané
 **Výsledek:** **slabé.** Voynich kolem nuly ± 20 mbit; oslabeno, ne vyloučeno.
-**Soubory:** `docs/log.md`, `HYPOTEZY.md`
+**Soubory:** `docs/archiv/log_08.md`, `HYPOTEZY.md`
 
 ### Většina slov jsou nuly, obsah je jen v označených slovech
 **Výsledek:** **slabé.** Žádný proud nenese jazykový sled (zisk nejvýš 0,004).
-**Soubory:** `scripts/archive/analysis/line_key.py`, `docs/log.md`
+**Soubory:** `scripts/archive/analysis/line_key.py`, `docs/archiv/log_08.md`
 
 ### Mají skutečné seznamy a tabulky návaznost slov?
 **Výsledek:** **platí** (mají). *Alphita* 0,15, astronomické tabulky 0,31–0,60, pozemková kniha 0,43.
@@ -1329,7 +1329,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Slovník stránek: pomalý drift, nebo obsah?
 **Výsledek:** **platí.** Na vzdálenost 1/2/3/9/33 stránek 0,122 / 0,099 / 0,096 / 0,097 / 0,087; žádný drift.
-**Soubory:** `docs/log.md`, FAKTA H10
+**Soubory:** `docs/archiv/log_08.md`, FAKTA H10
 
 ### Kolik paralelních míst mají skutečné texty a text bez obsahu?
 **Výsledek:** **platí.** Skutečné texty mají typicky dvacetkrát víc míst než jejich zamíchání (rukopis 1,6×) a opakují doslova (85–97 % shodných slov, rukopis 53 %); generátor bez obsahu má paralel stejně jako rukopis.
@@ -1979,7 +1979,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 ### Přímý pokus o rozluštění podle severoitalské hypotézy
 **Výsledek:** **slabé.** Skutečný text i zamíchaný se rozluští na „platná slova“ v 86–93 %.
 
-**Soubory:** `scripts/archive/word_solver.py`, `docs/log.md`, FAKTA K
+**Soubory:** `scripts/archive/word_solver.py`, `docs/archiv/log_08.md`, FAKTA K
 
 ### Útok na „písmeno na slovo“
 **Výsledek:** **slabé.** Voynich B nejvýš +0,07 (simulovaná šifra z italštiny +0,28). S 30–50 % prázdných slov je útok slepý. „Silně oslabena“ staženo; šifru s pevným klíčem vyloučily až shluky častých slov.
@@ -1999,7 +1999,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 ### Vazba sousedních částí slova proti písmenům jazyků
 **Výsledek:** **slabé.** B 0,36 / 0,05 / 0,035 bitu na vzdálenost 1/2/3; písmena 44 jazykových skupin 0,28–0,93 / 0,09–0,33. Nerovností se čtení vyloučit nedá.
 
-**Soubory:** `docs/log.md`, FAKTA L
+**Soubory:** `docs/archiv/log_08.md`, FAKTA L
 
 ### Lamač přísné záměny proti 463 textům
 **Výsledek:** **platí** jen pro přísnou záměnu 1:1 se slovními mezerami. Lamač rozlomí každý text (nejhůř 96,5 % písmen), Voynich pod žádným (nejníž 3,77–3,88; jiná kniha téhož jazyka 2,8–3,7). Latina s [volnými tvary](#2-volne-varianty-dva-tvary-jedno-pismeno) a ligaturami dá 3,4–5,9, takže takové písmo vyloučené není.
@@ -2024,7 +2024,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 ### Stačil by zodiak jako záchytný bod?
 **Výsledek:** **otevřené** (odloženo). 966 slov na 12 stránkách, 567 typů, 441 jednorázových; crib je nejspíš podurčený.
 
-**Soubory:** `docs/log.md`, FAKTA I8
+**Soubory:** `docs/archiv/log_08.md`, FAKTA I8
 
 ### Najde lamač v rukopisu tabulku „písmeno na slovo“?
 **Výsledek:** Zisk na skutečném textu se od zisků na zamíchaném neliší (z dvanácti případů je jednou nad všemi třemi zamíchanými a čtyřikrát pod všemi třemi) a starty se na klíči neshodnou (44 až 69 %, u zasazené tabulky 73 až 99 %). Zasazenou tabulku lamač najde až do 45 % nulových slov (u ruky 3 do 30 %); její zisk 1 542 až 7 329 je 2,4 až 4,7krát víc než u rukopisu. Totéž v pěti podobách textu (11 případů z 48 nad všemi zamíchanými, 16 pod), u slov bez začátku (F29; 363 až 575 proti 359 až 599) a po vrácených prohozeních (F30; rozdíl −135 až +60 natů): nic.
@@ -2563,7 +2563,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### Tři recenze noční práce
 **Výsledek:** **platí.** Každá našla přehnaná tvrzení: lamač vylučuje jen přísnou záměnu, [opakované řady nechybějí u ruky 2](EXPERIMENTY.md#opakovane-rady-slov-ruky-2-co-to-je), [akrostich je vyloučen jen slabě](EXPERIMENTY.md#akrostich-zprava-v-prvnich-znacich-radku), [návod je z větší části kruh](EXPERIMENTY.md#navod-pro-pisare-z-vyslovnych-pravidel), [míra návaznosti podhodnocuje pětkrát](EXPERIMENTY.md#mira-navaznosti-slov-ktera-neoslepne-u-volnych-tvaru).
 
-**Soubory:** `docs/log.md`, FAKTA N12–N17
+**Soubory:** `docs/archiv/log_08.md`, FAKTA N12–N17
 
 ### Syntéza gramatiky: dají se odvodit slovní druhy?
 **Výsledek:** **platí** jako rozbor. Tvarosloví bez skladby; většina je pravopis polohy (začátek slova je [šev](VLASTNOSTI.md#sev-mezi-slovy) a značka místa v řádku), zbývá jádro a rodina koncovky. Jméno od slovesa odlišit nejde: všechny třídy slov berou stejné konce a stojí v libovolném pořadí.
@@ -2641,7 +2641,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### Prohlídka kreseb lázní
 **Výsledek:** **platí** jako pozorování, bez měření (f77r, f78r: trubky, tekutiny, bazény, [popisky](VLASTNOSTI.md#popisky-a-obrazky) u konců trubek).
 
-**Soubory:** `images/f77r.jpg`, `images/f78r.jpg`, `docs/log.md`
+**Soubory:** `images/f77r.jpg`, `images/f78r.jpg`, `docs/archiv/log_08.md`
 
 ### Abeceda z obrázků, milník 1
 **Výsledek:** **platí** s velkým šumem (25–40 % chybných štítků); 28 skenů, 4026 výřezů znaků. Žádná dvojice znaků přepisu nesplynula.
@@ -2663,17 +2663,17 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### Jsou popisky jedno slovo?
 **Výsledek:** **platí.** 87 % z 1029 popisků je jednoslovných (farmacie 94 %, zodiak 86 %).
 
-**Soubory:** `docs/log.md`, FAKTA I1
+**Soubory:** `docs/archiv/log_08.md`, FAKTA I1
 
 ### Jsou popisky z častých slov?
 **Výsledek:** **platí** (nejsou). 13 % mezi 100 nejčastějšími typy (náhodné slovo 45 %); 47 % se v textu nevyskytuje.
 
-**Soubory:** `docs/log.md`, FAKTA I2
+**Soubory:** `docs/archiv/log_08.md`, FAKTA I2
 
 ### Jsou popisky zodiaku čísla?
 **Výsledek:** **platí** (nejsou). Na dvou a více stránkách 15 % popisků (náhodná slova 22 %); v jednom prstenci se opakují (`okaly` 3× na f72r2). Test podobnosti sousedů v kruhu nerozhodl.
 
-**Soubory:** `docs/log.md`, FAKTA I3, I15
+**Soubory:** `docs/archiv/log_08.md`, FAKTA I3, I15
 
 ### Odkazují popisky na text vlastní stránky?
 **Výsledek:** **slabé.** Lázně 3,86 proti 3,08 (p = 0,006, po korekci na hraně); farmacie nic. 60 % popisků je někde v textu, 16 % na vlastní stránce.
@@ -2707,7 +2707,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### Končí herbářová stránka jménem rostliny?
 **Výsledek:** **platí** (ne). Rozdíl dělá [tvar slova „o samotě“](EXPERIMENTY.md#jaky-tvar-ma-slovo-o-samote-popisky); proti posledním slovům jiných řádků není průkazný (p 0,12).
 
-**Soubory:** `docs/log.md`
+**Soubory:** `docs/archiv/log_08.md`
 
 ### Jsou popisky zodiaku číselná řada (stupně, dny)?
 **Výsledek:** **platí** (nejsou). Všechny míry leží do 1,6 směrodatné odchylky od zamíchaných popisků; na kontrolách (římské a latinské číslovky s pětinou chyb) vychází 11 až 83 odchylek. `ok` a `ot` nejsou desítky, střídají se náhodně. Jen 9 % popisků je na víc než jedné stránce.
@@ -2810,7 +2810,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### Aljamiado a směr čtení
 **Výsledek:** **platí.** Vyvracející studie nenalezena; návrh je jen na osobním blogu. Parisel 2026: uvnitř slov struktura zprava doleva, na hranicích zleva doprava.
 
-**Soubory:** `docs/log.md`
+**Soubory:** `docs/archiv/log_08.md`
 
 ### Záchytné body a priorita nálezu na hranici slov
 **Výsledek:** **platí.** Názvy měsíců jsou pozdější ruka, severní francouzština; f116v a poznámky k barvám ukazují na německy mluvícího přispěvatele. Jev na [hranici slov](VLASTNOSTI.md#sev-mezi-slovy) je publikovaný; nové je měření uvnitř téhož jádra a kalibrace.
@@ -2842,12 +2842,12 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### „Hlavně proč“: dobové obdoby postupu
 **Výsledek:** **slabé.** Rozbor (Lullovy kruhy, Fontana, paměťová slova, knihy losů) je z paměti agenta, neověřený; k čemu text byl, z něj vyčíst nejde.
 
-**Soubory:** `docs/hypotezy_agenti/historik.md`, `docs/log.md`
+**Soubory:** `docs/hypotezy_agenti/historik.md`, `docs/archiv/log_08.md`
 
 ### Úvahy z první noci bez měření
 **Výsledek:** **otevřené.** Datování ([podvrh pro Rudolfa II.](docs/archiv/HYPOTEZY_2026-10-13.md#podvrh-pro-rudolfa-ii)) je vnější fakt; úvaha proti textu bez obsahu neplatí jako závěr: [postup bez čitelného obsahu](HYPOTEZY.md#postup-bez-citelneho-obsahu) je jedna z možností ve hře.
 
-**Soubory:** `docs/log.md`, `HYPOTEZY.md`
+**Soubory:** `docs/archiv/log_08.md`, `HYPOTEZY.md`
 
 ## Jak pokusy spustit
 

@@ -29,7 +29,7 @@ Rozdělený text se opravdu četl: staré čtenáře přepisu vidí v podobě B 
 **Síla testu.** Kontroly E8 a E15 jsou na latině a na 517 srovnávacích textech; rukopis nečtou, takže jsou stejné jako dřív (sken textů běžel znovu, jednou pro všechny tři podoby). U E7 je kontrola nová a jede na rozděleném textu samém (slova zamíchaná v řádku).
 
 **Co se nepodařilo a co test nevidí.**
-- E7 nemá skript (první noc, jen `docs/log.md`). Změřila jsem ho znovu vlastní mírou: informace mezi 200 nejčastějšími slovy nad slovy zamíchanými ve stránce, začátky `qo-`, `o-`, `q-` před vysokým znakem sejmuté. Stará čísla 146 / 45 / 33 a poměr 0,31 to přesně nedá (138 / 23 / 10, poměr 0,17): původní míra nejspíš nedržela stránku, takže jí na větších vzdálenostech zůstávalo téma stránky. Jazyky stejnou mírou: latina 205 / 37, čeština 247 / 40, italština 489 / 98.
+- E7 nemá skript (první noc, jen `docs/archiv/log_08.md`). Změřila jsem ho znovu vlastní mírou: informace mezi 200 nejčastějšími slovy nad slovy zamíchanými ve stránce, začátky `qo-`, `o-`, `q-` před vysokým znakem sejmuté. Stará čísla 146 / 45 / 33 a poměr 0,31 to přesně nedá (138 / 23 / 10, poměr 0,17): původní míra nejspíš nedržela stránku, takže jí na větších vzdálenostech zůstávalo téma stránky. Jazyky stejnou mírou: latina 205 / 37, čeština 247 / 40, italština 489 / 98.
 - Svislá vazba v E8 po řezu vzrostla z 20 na 40. Nula tam míchá slova po stránce a nedrží místo slova v řádku; po řezu stojí krátké kusy na určitých místech řádku častěji. `grid_order.py`, který míchá uvnitř řádku, žádnou svislou vazbu nevidí. Samostatně jsem to nerozebírala.
 - Kdyby byl text zapsaný po sloupcích tak, že políčkem je slovo, jak je psáno, řez políčka posune (v řádku přibude slovo zhruba na každém pátém místě). To pokrývá starý běh na psaném textu a posuny −3 až 3.
 - Přeskládání písmen uvnitř slova tyhle tři testy neměří; to stojí na pevných místech znaků ve slově (A1, A2).
@@ -52,7 +52,7 @@ Rozdělený text se opravdu četl: staré čtenáře přepisu vidí v podobě B 
 **Síla testu.** Kontrola la/ma je na češtině a rukopis nečte; přebírám ji (ve výpisech je znovu, 0,00 a 0,70).
 
 **Co se nepodařilo a co test nevidí.**
-- Číslo 8 % nemá skript. Změřila jsem ho znovu: znaky podle `lines.GLYPHS` dají 9,6 %, písmena EVA 8,7 % (starých 8 % bylo nejspíš tohle). Bity na znak vyšly u rukopisu i u jazyků na setinu stejně jako v `docs/log.md` (2,12; latina 3,29; italština 3,14), takže míra je táž.
+- Číslo 8 % nemá skript. Změřila jsem ho znovu: znaky podle `lines.GLYPHS` dají 9,6 %, písmena EVA 8,7 % (starých 8 % bylo nejspíš tohle). Bity na znak vyšly u rukopisu i u jazyků na setinu stejně jako v `docs/archiv/log_08.md` (2,12; latina 3,29; italština 3,14), takže míra je táž.
 - Míra hlídá výplň po znacích. Rozvláčnou záměnu, kde jednotkou je celý krátký kus (`ol`, `ar`) nebo celé slovo, nevidí; to je věc řádků „slovo za slovo“ a „slabika na slovo“.
 
 ## 3. Hesla ve zkratce

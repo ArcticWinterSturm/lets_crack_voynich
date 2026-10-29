@@ -48,9 +48,9 @@ data/
   - `docs/distributed/rodiny/*.md`: 60 (`geometricke_hledani` 20, `README` 11, `kostra` 9, `wheel_vm` 6, `hruba_sila` 4, `sito_stroju` 3, sedm souborů po 1)
   - **`remotefox/`: 27** (`remotefox_bruteforcer.md` 16, `remotefox_sifra_zjisteni.md` 11)
   - `docs/smer.md` 2; `docs/distributed/system.md`, `KARTA.md`, `TODO.md` po 1
-- **Cesty v `kódu`:** navíc 1 368 cest, ze kterých `build_site` dělá odkazy. Po přesunu z nich zůstane holý text. Nejvíc jich je v `docs/EXPERIMENTY.md` (312), `docs/FAKTA.md` (262), `ZMENY.md` (154), `remotefox/remotefox_analyza_kola_pokusy.md` (124), `docs/log.md` (83), `docs/fakta/fakta.toml` (77) a `scripts/INDEX.md` (47). **V `remotefox/` jich je 191**, z toho 18 v `remotefox_analyza_kola.md`, která se bez jeho pokynu nemění.
+- **Cesty v `kódu`:** navíc 1 368 cest, ze kterých `build_site` dělá odkazy. Po přesunu z nich zůstane holý text. Nejvíc jich je v `docs/EXPERIMENTY.md` (312), `docs/FAKTA.md` (262), `ZMENY.md` (154), `remotefox/remotefox_analyza_kola_pokusy.md` (124), `docs/archiv/log_08.md` (83), `docs/fakta/fakta.toml` (77) a `scripts/INDEX.md` (47). **V `remotefox/` jich je 191**, z toho 18 v `remotefox_analyza_kola.md`, která se bez jeho pokynu nemění.
 - **Jména, která nejsou jednoznačná:** 18 přesouvaných souborů nemá v repu jednoznačné jméno (`wheel_table_rules_*`, `line_start_run.txt` …). Holé jméno je proto po přesunu nenajde.
-- **Doporučení:** dokumenty nepřepisovat. Stačí, když `build_site` dostane mapu přesunů z manifestu (stará cesta → nová) a starou cestu přesměruje. V `remotefox/` se tak nesáhne na nic, funguje to i pro `ZMENY.md`, `docs/log.md` a `docs/archiv/` a vyřeší to i nejednoznačná jména. Mechanický přepis cesty v `remotefox/` jen na jeho pokyn.
+- **Doporučení:** dokumenty nepřepisovat. Stačí, když `build_site` dostane mapu přesunů z manifestu (stará cesta → nová) a starou cestu přesměruje. V `remotefox/` se tak nesáhne na nic, funguje to i pro `ZMENY.md`, `docs/archiv/log_08.md` a `docs/archiv/` a vyřeší to i nejednoznačná jména. Mechanický přepis cesty v `remotefox/` jen na jeho pokyn.
 
 ## Git: data ven, malé výsledky ano
 
