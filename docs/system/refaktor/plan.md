@@ -1,6 +1,6 @@
 # Refaktoring scripts/ a data/: plán
 
-Stav 29. 10. 2026. Manifest skriptů: [manifest_souhrn.md](manifest_souhrn.md) (data v `manifest.toml`). Manifest dat: připravuje se.
+Stav 29. 10. 2026. Manifest skriptů: [manifest_souhrn.md](manifest_souhrn.md) (data v `manifest.toml`). Manifest dat: [data_souhrn.md](data_souhrn.md) (D0), data v `data_manifest.toml` (přepočtený pro D1), mapa přesunu `data_moves.tsv`.
 
 ## Proč (RemoteFox 29. 10. 2026)
 
@@ -77,6 +77,7 @@ RemoteFox 29. 10. k synced blokům a datům v markdownu: „idealni by bylo neco
 - Před změnou `.gitignore` musí `wt.py` linkovat do worktree i ignorované položky (dnes jen neverzované neignorované).
 - Odpad (provozní snímky, `pytest_*` krom měření dob, 3 složky) smazat po výpisu nanečisto.
 - Generátor a kontrola manifestu do `scripts/tools/refaktor/` (dnes mimo repo); před přesunem se manifest přepočítá (`data/` roste).
+- **D1 (větev `data_d1`, 29. 10.):** 2 549 souborů a 18 složek do `data/results/` (694 běhů, 45 obalů rodin), README s hlavičkou u každé složky a katalog [data/results/README.md](../../../data/results/README.md); z gitu 1 516 souborů (68 MB: listy nad 1 MB a cache), statické vstupy zůstaly; vlna 3d a job listy se čtenáři (i přes f-string a konstantu modulu) zůstaly na toplevelu; odpad smazán. Po slití krok `data_move.py main` v hlavním stromu ([README nástrojů](../../../scripts/tools/refaktor/README.md)).
 
 ## Rohatka zdrojů
 
@@ -93,7 +94,7 @@ RemoteFox 29. 10. k synced blokům a datům v markdownu: „idealni by bylo neco
 | 0 | manifest skriptů ✔ (uzávěr 0 / 0); manifest dat | 29. 10. |
 | 1a | archiv všeho, co nemá vytahovaná jména ani řezané hrany; README archivu; pravidlo v `build_site` | hned |
 | 1b | vytažení jmen (`vytahnout`) do boxu (`box/job` z `lamac.py`, `box/wheel` z `geo_readback`…), zbytek do archivu | po verdiktu vlny 3d a po deployi opravy runneru (sha registrace `geo_readback3`) |
-| D | data podle manifestu dat | po 1a (stejné dokumenty) |
+| D | data podle manifestu dat; D1 ve větvi `data_d1`, čeká na slití a krok `main` | po 1a (stejné dokumenty) |
 | 2 | box: language, plaintext, score (tři floory → jeden, test parity na hotových checkpointech), memory, job, native, profil abecedy | po resetu 30. 10. |
 | 3 | `analysis/`, `bruteforcers/`, `pool/`, `figures/`, `tools/`; mapa runneru; deploy | mezi vlnami |
 | 3a | analýzy sjednotit na `box.sources` (jeho čtení, kde existují; RemoteFox: „tohle asi chce sjednotit a projet znova analýzy a pak updatovat dokumenty s měřeníma“): 23 z 55 čte text mimo box (21 jen `canon_alphabet` / `corpus` / `cipher_units` / `core_vocabulary`, 2 smíšeně; odhad z importů 29. 10.) → přepsat; pak všech 55 znovu, výstupy do `data/results/`, tabulka staré číslo → nové, změny do FAKTA, dokumentů a měření na jeho stránkách | po fázi 2 (box.language) |
