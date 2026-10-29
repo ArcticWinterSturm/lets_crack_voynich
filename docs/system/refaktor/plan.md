@@ -37,7 +37,7 @@ data/results/yyyy-mm-dd_jmeno/   README (co, míra, výsledek, skript, commit, F
 | importy | absolutní z kořene `scripts/` (`from box.language import lines`), každá složka balík, `PYTHONPATH=../scripts` beze změny | jedno pravidlo; žádné `PYTHONPATH` přes všechny složky (kolize jmen, skrytá struktura) |
 | runner | zůstává na toplevelu | přesun = přepsat unity na strojích; samostatně po review (T130) |
 | pool | balík nese všechny živé podsložky; mapa runneru s cestami; úloha bez prefixu = chyba (dnes spouští `lamac.py`, ten jde do archivu) | fail loud |
-| odkazy v dokumentech | `build_site` najde `scripts/X.py` podle jména v novém stromu (jména zůstávají unikátní, test to hlídá) | 3 438 cest se nepřepisuje, `remotefox/` se nedotkne |
+| odkazy v dokumentech | po každém přesunu se cesty (`scripts/X.py`, `data/…`) v dokumentech i `remotefox/` přepíšou podle manifestu (RemoteFox: „dokumenty i remotefox/ můžeš přepsat pokud jde o nějaké odkazy“); chybějící cíl = chyba buildu | agentky čtou markdown ze souborů, ne z webu: mapa jen v buildu by jim nechala staré cesty |
 | `wheel_vm_power_merge` | zůstává ve `wheel_vm/` | `wheel_vm*` zamčené do VM2 |
 | `verify_collect` | archiv | ověřuje jen checkpointy síta; obchůzka ve skillu se upraví |
 | `fingerprints` | archiv | kanonická čtečka je `box.sources`; skill `voynich` (Kanon, bod 3) se upraví |
@@ -67,6 +67,20 @@ RemoteFox 29. 10. k synced blokům a datům v markdownu: „idealni by bylo neco
 - Fail loud: neznámá direktiva, chybějící kotva, neexistující kód = chyba buildu.
 - `FAKTA.md` a `TODO.md` = úvod + direktiva; ručně se píše jen TOML. Agentky: stav se píše jednou na kanonickém místě, jinde `include`.
 - `build_site.py` (2 756 řádků v jednom souboru) → balík (cache, dokumenty, direktivy a renderery, odkazy, galerie a skeny, náhledy, CLI) s README a testy po částech. Po fázi 1a (ta mění pravidlo odkazů v `build_site.py`).
+
+## Data (manifest [data_souhrn.md](data_souhrn.md))
+
+- 1 042 souborů a 60 složek: výsledky 764, job listy 132, vstupy 51, pool 48, err 30, odpad 9, cache 8. `results/`: 460 položek za 30 dní, 47 obalů rodin, 404 samostatných.
+- Vstupy zůstávají na místě (48 má čtenáře, `ZL3b-n.txt` čte 87 skriptů); `input/` se nezakládá, dokud je čtenáři neberou přes `box.sources`.
+- Odkazy: cesty v dokumentech i `remotefox/` se přepíšou podle manifestu (92 markdown odkazů, 1 368 cest v backtickách). Odkaz na chybějící cíl dnes build jen vypíše → bude chyba.
+- Git (RemoteFox 29. 10.: „data asi nemaj bejt v gitu. vysledky pokud jsou maly muzou byt“, zúženo: „jo, přesně“): ven jen to, co roste nebo se přegenerovává — velké výsledky (práh listu 1 MB), mezipaměti, provozní snímky (checkpointy v gitu nejsou). Statické vstupy, které už v gitu jsou (skeny, `period/`, `plants/`, `kolo_pomucka`), zůstávají: historie se nepřepisuje, takže by `git rm --cached` nic neušetřil a klon by přišel o zdrojový materiál.
+- Před změnou `.gitignore` musí `wt.py` linkovat do worktree i ignorované položky (dnes jen neverzované neignorované).
+- Odpad (provozní snímky, `pytest_*` krom měření dob, 3 složky) smazat po výpisu nanečisto.
+- Generátor a kontrola manifestu do `scripts/tools/refaktor/` (dnes mimo repo); před přesunem se manifest přepočítá (`data/` roste).
+
+## Pořadí
+
+1a archiv skriptů → balík `build_site` (direktivy, chybějící cíl = chyba) + přepis cest podle manifestů → D1 přesun dat (+ `wt.py`, `.gitignore`) → 1b (po verdiktu 3d a deployi runneru) → 2 → 3, 3a → 4.
 
 ## Fáze
 
