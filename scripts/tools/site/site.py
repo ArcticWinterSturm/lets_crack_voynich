@@ -6,6 +6,8 @@ split by subject into the classes `Site` is made of; they share the state set up
 from __future__ import annotations
 
 import posixpath
+from datetime import datetime
+from concurrent.futures import ThreadPoolExecutor
 
 from tools.site import config
 from tools.site.links import Links
@@ -37,10 +39,14 @@ from tools.site.config import IMAGE_SUFFIXES
 from tools.site.paths import gallery_out_path
 from tools.site.pages import document_sort_key
 from tools.site.paths import document_out_path
+from tools.site.paths import find_creation_time
 from tools.site.paths import find_project_files
 from tools.site.config import MAX_VIEWABLE_BYTES
 from tools.site.markdown import RenderedDocument
+from tools.site.paths import find_committed_files
 from tools.site.paths import find_repository_files
+
+GIT_WORKERS = 8
 
 
 class Site(Documents, Links, LinkCheck, Scans, Gallery, Previews, Pages):
@@ -123,7 +129,7 @@ class Site(Documents, Links, LinkCheck, Scans, Gallery, Previews, Pages):
                 self.targets[path] = f"{SITE_DIR}/f/{path}.html"
 
         self.documents.sort(key=document_sort_key)
-        self.menu = build_menu(self.documents)
+        self.menu = build_menu(self.documents, self.find_creation_times())
         missing_writers = sorted(
             {script for _, _, scripts in config.IMAGE_ORIGINS for script in scripts} - set(self.targets)
         )
@@ -141,6 +147,28 @@ class Site(Documents, Links, LinkCheck, Scans, Gallery, Previews, Pages):
         self.relate_images_to_scans()
         self.relate_pages_to_scans()
         self.locate_loci_on_scans()
+
+    def find_creation_times(self) -> dict[str, datetime]:
+        """
+        When each document of `NEWEST_FIRST_FOLDERS` came into the project. Git answers in ~0.4 s a file, so a
+        committed file is asked once (in parallel) and kept in the cache under its path; a file not committed yet is
+        new now.
+        """
+        sources = [
+            document.source for document in self.documents if parent_of(document.source) in config.NEWEST_FIRST_FOLDERS
+        ]
+        if not sources:
+            return {}
+
+        in_head = find_committed_files(sorted({parent_of(source) for source in sources}))
+        committed = [source for source in sources if source in in_head]
+        unknown = [source for source in committed if source not in self.cache.created]
+        with ThreadPoolExecutor(max_workers=GIT_WORKERS) as pool:
+            asked = dict(zip(unknown, pool.map(find_creation_time, unknown)))
+        self.next_cache.created = {source: self.cache.created.get(source) or asked[source] for source in committed}
+
+        now = datetime.now().astimezone()
+        return {source: self.next_cache.created.get(source, now) for source in sources}
 
     def link_data_to_github(self, in_data: list[str]) -> None:
         """

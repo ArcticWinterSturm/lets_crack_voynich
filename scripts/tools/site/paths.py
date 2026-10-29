@@ -8,6 +8,7 @@ import os
 import re
 import hashlib
 import posixpath
+import subprocess
 import unicodedata
 from datetime import datetime
 from urllib.parse import quote
@@ -62,6 +63,26 @@ def find_repository_files(folder: str) -> set[str]:
     git = sh.git.bake("--no-pager", "-C", str(config.ROOT), _tty_out=False)
     listed = str(git("ls-files", "-z", "--cached", "--others", "--exclude-standard", "--", folder))
     return {path for path in listed.split("\0") if path}
+
+
+def find_committed_files(folders: list[str]) -> set[str]:
+    git = sh.git.bake("--no-pager", "-C", str(config.ROOT), _tty_out=False)
+    listed = str(git("ls-tree", "-r", "-z", "--name-only", "HEAD", "--", *folders))
+    return {path for path in listed.split("\0") if path}
+
+
+def find_creation_time(path: str) -> datetime:
+    """
+    When the committed file came into the project: the author date of the oldest commit that added it, across moves.
+    """
+    # subprocess, not sh: this runs in threads, and sh forks in Python code, which may deadlock the child there.
+    added = subprocess.run(
+        ["git", "--no-pager", "-C", str(config.ROOT), "log", "--follow", "--diff-filter=A", "--format=%aI", "--", path],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout.split()
+    return datetime.fromisoformat(added[-1])
 
 
 def group_by_folder(paths: list[str]) -> dict[str, list[str]]:

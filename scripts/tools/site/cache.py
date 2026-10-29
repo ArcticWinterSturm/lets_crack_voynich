@@ -9,6 +9,7 @@ from __future__ import annotations
 import pickle
 from pathlib import Path
 from dataclasses import field
+from datetime import datetime
 from dataclasses import dataclass
 
 from tools.site.paths import sha256_of
@@ -47,6 +48,7 @@ class BuildCache:
     references: dict[str, tuple[str, set[str], list[str]]] = field(default_factory=dict)
     navigations: dict[str, list[str]] = field(default_factory=dict)
     images: dict[str, tuple[tuple[int, int], tuple[int, int]]] = field(default_factory=dict)
+    created: dict[str, datetime] = field(default_factory=dict)
 
     @classmethod
     def load(cls, file: Path) -> BuildCache:

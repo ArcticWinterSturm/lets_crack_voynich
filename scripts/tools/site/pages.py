@@ -11,6 +11,7 @@ import posixpath
 import unicodedata
 from pathlib import Path
 from dataclasses import field
+from datetime import datetime
 from urllib.parse import quote
 from dataclasses import dataclass
 
@@ -169,15 +170,18 @@ def render_toc(document: Document) -> str:
 
 def render_menu_folder(page_out: str, folder: MenuFolder, is_open: bool) -> str:
     """
-    A folder of the menu: its title (a link to its page when it has one), its documents, then its folders. A folder
-    with nothing but its page is a plain link.
+    A folder of the menu: its title (a link to its page when it has one), its documents (led by its page in
+    `OVERVIEW_FOLDERS`), then its folders. A folder with nothing but its page is a plain link.
     """
     title = html.escape(folder.title)
     if folder.page is not None:
         current = " class=current" if folder.page.out == page_out else ""
         title = f'<a{current} href="{relative_href(page_out, folder.page.out)}">{title}</a>'
 
-    links = "".join(render_navigation_link(page_out, document) for document in folder.documents)
+    documents = folder.documents
+    if folder.page is not None and folder.path in config.OVERVIEW_FOLDERS:
+        documents = [folder.page, *documents]
+    links = "".join(render_navigation_link(page_out, document, folder.page) for document in documents)
     inner = "".join(render_menu_folder(page_out, child, is_open=page_out in child.outs) for child in folder.folders)
     if not links and not inner:
         return title
@@ -185,8 +189,10 @@ def render_menu_folder(page_out: str, folder: MenuFolder, is_open: bool) -> str:
     return f"<details{' open' if is_open else ''}><summary>{title}</summary>{links}{inner}</details>"
 
 
-def render_navigation_link(page_out: str, document: Document) -> str:
+def render_navigation_link(page_out: str, document: Document, folder_page: Document | None) -> str:
     label = posixpath.basename(document.source).removesuffix(".md")
+    if document is folder_page:
+        label = config.OVERVIEW_LABEL
     current = " class=current" if document.out == page_out else ""
     subtitle = f"<small>{html.escape(document.title)}</small>" if document.title != label else ""
     return f'<a{current} href="{relative_href(page_out, document.out)}">{html.escape(label)}{subtitle}</a>'
@@ -198,16 +204,27 @@ def document_sort_key(document: Document) -> tuple[int, list[str | int]]:
     return pinned_rank, natural_key(document.source)
 
 
-def build_menu(documents: list[Document]) -> list[MenuFolder]:
+def build_menu(documents: list[Document], created: dict[str, datetime]) -> list[MenuFolder]:
     """
     The tree of the menu from the documents in their order: every folder that holds a document, and every titled
     folder above one, sits in the nearest such folder above it; the roots of the menu and the top folders are roots.
+    The documents of `NEWEST_FIRST_FOLDERS` go by when they were created, the newest first; a document of
+    `MENU_PLACEMENTS` goes to its place in another folder.
+
+    Args:
+        documents: Every document, in the order of `document_sort_key`.
+        created: When each document of `NEWEST_FIRST_FOLDERS` came into the project.
 
     Returns:
         The roots in the order of the menu.
     """
     folders: dict[str, MenuFolder] = {}
+    placed = []
     for document in documents:
+        if document.source in config.MENU_PLACEMENTS:
+            placed.append(document)
+            continue
+
         path = parent_of(document.source)
         for ancestor in titled_ancestors(path):
             folders.setdefault(ancestor, MenuFolder(path=ancestor))
@@ -226,6 +243,12 @@ def build_menu(documents: list[Document]) -> list[MenuFolder]:
 
     for folder in folders.values():
         folder.folders.sort(key=folder_rank)
+        if folder.path in config.NEWEST_FIRST_FOLDERS:
+            folder.documents.sort(key=lambda document: created[document.source], reverse=True)
+    for document in placed:
+        path, previous = config.MENU_PLACEMENTS[document.source]
+        neighbours = folders[path].documents
+        neighbours.insert([neighbour.source for neighbour in neighbours].index(previous) + 1, document)
     roots.sort(key=folder_rank)
     for root in roots:
         collect_outs(root)

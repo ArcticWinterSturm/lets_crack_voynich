@@ -1,7 +1,7 @@
 """
 What the site is made of: where it is written, the folders of the menu and which documents lead it and the home page,
 which documents carry the codes of the project, and who writes which pictures. Tests change `ROOT`, `IMAGE_ORIGINS`,
-`FOLDER_TITLES` and `MENU_ROOTS`, so the rest of the package reads them through `config`.
+`FOLDER_TITLES`, `MENU_ROOTS` and the order of the menu, so the rest of the package reads them through `config`.
 """
 
 from pathlib import Path
@@ -69,6 +69,15 @@ FOLDER_TITLES = {
     "scripts": "Scripty",
 }
 LAST_FOLDERS = ("docs/clanky",)
+# The README.md of these folders is also the first item of their menu, labelled OVERVIEW_LABEL.
+OVERVIEW_FOLDERS = {"docs/distributed/rodiny"}
+OVERVIEW_LABEL = "přehled"
+# The documents of these folders go from the newest to the oldest: by the day git first saw the file, across moves
+# (a file not committed yet is new now).
+NEWEST_FIRST_FOLDERS = {"docs/distributed/rodiny"}
+# A document shown in the menu of another folder, right after a document there, and no longer in its own. The file
+# stays where it is (relative links lead from there).
+MENU_PLACEMENTS = {"docs/FAKTA.md": (".", "VLASTNOSTI.md")}
 PINNED_DOCUMENTS = [
     "UVOD.md",
     "RUKOPIS.md",

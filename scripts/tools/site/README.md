@@ -6,7 +6,7 @@ Statický web bez serveru: `index.html` v kořeni repa, všechno ostatní v `sit
 python3 scripts/build_site.py [--jobs N] [--full]
 ```
 
-**Menu** je strom složek s dokumenty (`config.FOLDER_TITLES`, `MENU_ROOTS`): napřed kořen repa, Distributed analysis a RemoteFox analýza, pak ostatní; `README.md` složky je její stránka (odkaz na nadpisu složky), ne položka. **Data** (`data/`) na webu nejsou, kromě obrázků v galerii: odkaz na soubor nebo složku pod `data/` vede na GitHub, a jen na to, co by tam git ukázal (sledované, nebo nové a neignorované); jiný cíl je chybějící cíl. Build proto běží jen v git checkoutu.
+**Menu** je strom složek s dokumenty (`config.FOLDER_TITLES`, `MENU_ROOTS`): napřed kořen repa, Distributed analysis a RemoteFox analýza, pak ostatní; `README.md` složky je její stránka (odkaz na nadpisu složky), ne položka; ve složkách `OVERVIEW_FOLDERS` je navíc první položkou s popiskem „přehled“. Dokumenty složky jdou podle `document_sort_key` (připíchnuté, pak abecedně), ve složkách `NEWEST_FIRST_FOLDERS` od nejnovějšího po nejstarší podle data, kdy soubor vznikl v gitu (`git log --follow --diff-filter=A`, přes přesuny; necommitnutý = teď). `MENU_PLACEMENTS` ukáže dokument v menu jiné složky za daným dokumentem a ve vlastní složce už ne; soubor se nepřesouvá. **Data** (`data/`) na webu nejsou, kromě obrázků v galerii: odkaz na soubor nebo složku pod `data/` vede na GitHub, a jen na to, co by tam git ukázal (sledované, nebo nové a neignorované); jiný cíl je chybějící cíl. Build proto běží jen v git checkoutu.
 
 Build je přírůstkový. Odkaz na neexistující cíl (markdown odkaz, obrázek, odkaz v SVG), rozbitý odkaz nebo kotva ve vygenerovaném HTML, skript v `IMAGE_ORIGINS`, který neexistuje, a každá chyba direktivy = chyba buildu (`ValueError`, návratový kód 1). Cesta v backtickách, která nikam nevede, chyba není (často jmenuje plánovaný nebo smazaný soubor); jen se neprolinkuje.
 
@@ -39,6 +39,7 @@ Třídy modulů (`Documents`, `Links` …) nemají vlastní stav; sdílejí stav
 - markdown dokumentu: sha zdroje + otisk okolí (kam vede každý soubor a složka, kódy a tvrzení z `docs/fakta/fakta.toml`, stránka strojů, SVG, které obrázky mají náhled) + sha direktiv dokumentu (pro každou: jméno, pohled, argumenty, sha kódu rendereru a sha každé závislosti z `depends`);
 - kotvy a odkazy vygenerované stránky: sha stránky;
 - rozměry obrázku: velikost a mtime souboru; náhled se dělá znovu, jen když je obrázek novější.
+- datum vzniku dokumentu v `NEWEST_FIRST_FOLDERS`: cesta, jen u souborů v HEAD (git na soubor ~0,4 s, studená cache se ptá paralelně); jiný soubor pod stejnou cestou mezi dvěma buildy (smazaný a hned znovu přidaný, přesunutý na místo starého) si nese staré datum do `--full`.
 
 Každá stránka se v paměti skládá při každém buildu a zapisuje se, jen když se změnil její text; menu, popisky a zpětné odkazy tak nezastarají. `--full` cache ignoruje.
 

@@ -19,6 +19,7 @@ def project(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
     sh.git("init", "-q", str(tmp_path))
     monkeypatch.setattr(config, "ROOT", tmp_path)
     monkeypatch.setattr(config, "IMAGE_ORIGINS", [])
+    monkeypatch.setattr(config, "MENU_PLACEMENTS", {})
     (tmp_path / "data").mkdir()
     (tmp_path / "data" / "ZL3b-n.txt").write_text(TRANSLITERATION, encoding="latin-1")
     (tmp_path / "images").mkdir()
