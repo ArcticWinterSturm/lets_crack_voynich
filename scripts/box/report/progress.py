@@ -1,8 +1,8 @@
 """
-The progress of a pool job or a try: the status head lamac_view.PROGRESS reads, written through lamac.put_status (at
-most once in lamac.STATUS_EVERY seconds per job, the last one forced), and, when the job has a checkpoint, the
-checkpoint at most once in lamac.PUSH_EVERY seconds (lamac.push_due), forced at a phase end and on a stop; SIGTERM
-saves the checkpoint and exits lamac.STOPPED, which the runner answers by putting the job back into the queue.
+The progress of a pool job or a try: the status head lamac_view.PROGRESS reads, written through box.job.put_status (at
+most once in box.job.STATUS_EVERY seconds per job, the last one forced), and, when the job has a checkpoint, the
+checkpoint at most once in box.job.PUSH_EVERY seconds (box.job.push_due), forced at a phase end and on a stop; SIGTERM
+saves the checkpoint and exits box.job.STOPPED, which the runner answers by putting the job back into the queue.
 """
 
 from __future__ import annotations
@@ -12,6 +12,8 @@ import sys
 import time
 from pathlib import Path
 from collections.abc import Callable
+
+from box import job
 
 STATUS_DIR = Path("lamac_status")
 TRY_PREFIX = "try_"
@@ -44,9 +46,9 @@ class Progress:
         part: The first word of the head, the stage or the family (`sieve`, `stage2`, `part`); no spaces.
         unit: What the rate counts, one word (`conf`, `programs`); the head says `<rate> <unit>/s`.
         done: The work a resumed checkpoint already holds.
-        checkpoint: Saves the job's state now and pushes it to the store forced (lamac.push_checkpoint_bytes with
-            force=True); the box decides when. With it, SIGTERM is answered by a checkpoint and lamac.STOPPED.
-        status_dir: Where lamac.put_status writes when there is no store (data/lamac_status from data/).
+        checkpoint: Saves the job's state now and pushes it to the store forced (box.job.push_checkpoint_bytes with
+            force=True); the box decides when. With it, SIGTERM is answered by a checkpoint and box.job.STOPPED.
+        status_dir: Where box.job.put_status writes when there is no store (data/lamac_status from data/).
     """
 
     def __init__(
@@ -72,7 +74,7 @@ class Progress:
         self.status_dir = status_dir
         self.started = time.time()
         if self.checkpoint is not None:
-            lamac().install_stop()
+            job.install_stop()
 
     def expect(self, work: float) -> None:
         self.total += work
@@ -83,8 +85,8 @@ class Progress:
 
     def put(self, what: str = "", done: float | None = None, step: tuple[int, int] | None = None, detail: str = "", force: bool = False) -> None:
         """
-        The status now (lamac.put_status lets one through every STATUS_EVERY seconds unless `force`), the checkpoint
-        when lamac.push_due says it is time or `force` (a phase end), and a stop when SIGTERM came.
+        The status now (box.job.put_status lets one through every STATUS_EVERY seconds unless `force`), the checkpoint
+        when box.job.push_due says it is time or `force` (a phase end), and a stop when SIGTERM came.
 
         Args:
             what: What runs now, a few words.
@@ -98,9 +100,9 @@ class Progress:
 
         if done is not None:
             self.done = done
-        if self.checkpoint is not None and lamac().stop_requested():
+        if self.checkpoint is not None and job.stop_requested():
             self.stop()
-        if self.checkpoint is not None and (force or lamac().push_due(self.name)):
+        if self.checkpoint is not None and (force or job.push_due(self.name)):
             self.checkpoint()
         self.write(what, step, detail, force)
 
@@ -112,11 +114,11 @@ class Progress:
         """SIGTERM: the checkpoint, the status saying so, and the exit that puts the job back into the queue."""
         self.checkpoint()
         self.write("stopped", None, "", force=True)
-        sys.exit(lamac().STOPPED)
+        sys.exit(job.STOPPED)
 
     def write(self, what: str, step: tuple[int, int] | None, detail: str, force: bool) -> None:
         text = self.head(what, step) + "\n" + (detail.rstrip("\n") + "\n" if detail else "")
-        lamac().put_status(self.name, text, self.status_dir, force=force)
+        job.put_status(self.name, text, self.status_dir, force=force)
 
     def head(self, what: str, step: tuple[int, int] | None = None) -> str:
         """`<job> @<host>  <part> k/n <what>  NN%  <rate> <unit>/s  left N min  running M min  HH:MM:SS`."""
@@ -126,17 +128,9 @@ class Progress:
         pct = 100 * self.done / self.total if self.total else 100.0
         k, n = step if step is not None else (self.done, self.total)
         what = " ".join(what.split()) or "…"
-        return f"{self.name} @{lamac().machine_name()}  {self.part} {k:.0f}/{n:.0f} {what}  {min(pct, 100):.0f}%  {format_rate(rate)} {self.unit}/s  left {left}  running {elapsed / 60:.0f} min  {time.strftime('%H:%M:%S')}"
+        return f"{self.name} @{job.machine_name()}  {self.part} {k:.0f}/{n:.0f} {what}  {min(pct, 100):.0f}%  {format_rate(rate)} {self.unit}/s  left {left}  running {elapsed / 60:.0f} min  {time.strftime('%H:%M:%S')}"
 
 
 def format_rate(rate: float) -> str:
     """Digits only, no exponent: lamac_view.PROGRESS reads `[\\d,.]+`."""
     return f"{rate:,.2f}" if rate >= 1 else f"{rate:.4f}"
-
-
-def lamac():
-    # Imported on first use: `import lamac` costs ~0.7 s (lamac_native, the language model), a local run without a
-    # status never pays it. Looked up as a module attribute every time, so tests can patch lamac.put_status.
-    import lamac as module
-
-    return module

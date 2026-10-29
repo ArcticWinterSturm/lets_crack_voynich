@@ -166,10 +166,10 @@ def read_text(page: str) -> str:
 
 
 def bundled() -> dict[str, dict[str, str]]:
-    import lamac
+    from box import job
 
     try:
-        path = lamac.bundle_file(BUNDLE)
+        path = job.bundle_file(BUNDLE)
     except FileNotFoundError:
         return {}
     return json.loads(path.read_text(encoding="utf-8"))["pages"]

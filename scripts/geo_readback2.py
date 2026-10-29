@@ -1758,9 +1758,9 @@ def decode_array(text: str, dtype=np.float32) -> np.ndarray:
 def load(path: Path | None, registration: str, job: str | None = None) -> dict | None:
     """A checkpoint this job already wrote (a resumed job, the store's copy when it got further): only under the same registration."""
     if path is not None and job is not None:
-        import lamac
+        from box.job import pull_checkpoint
 
-        lamac.pull_checkpoint(path)
+        pull_checkpoint(path)
     if path is None or not path.exists():
         return None
     record = json.loads(path.read_text())

@@ -6,17 +6,17 @@ import signal
 from pathlib import Path
 
 import pytest
-import lamac
+from box import job
 import lamac_view
 from box import report
 
 
 @pytest.fixture
 def offline(monkeypatch):
-    monkeypatch.setattr(lamac, "_REMOTE", None)
-    monkeypatch.setattr(lamac, "STATUS_AT", {})
-    monkeypatch.setattr(lamac, "PUSHED_AT", {})
-    monkeypatch.setattr(lamac, "STOP_REQUESTED", False)
+    monkeypatch.setattr(job, "_REMOTE", None)
+    monkeypatch.setattr(job, "STATUS_AT", {})
+    monkeypatch.setattr(job, "PUSHED_AT", {})
+    monkeypatch.setattr(job, "STOP_REQUESTED", False)
 
 
 def test_the_head_is_what_lamac_view_reads(offline, tmp_path):
@@ -61,7 +61,7 @@ def test_step_and_absolute_done(offline, tmp_path):
 
 def test_no_name_writes_nothing(offline, tmp_path, monkeypatch):
     seen = []
-    monkeypatch.setattr(lamac, "put_status", lambda *a, **k: seen.append(a))
+    monkeypatch.setattr(job, "put_status", lambda *a, **k: seen.append(a))
     progress = report.Progress(None, total=2, checkpoint=lambda: seen.append("checkpoint"))
     progress.advance(1, "x")
     progress.finish()
@@ -103,6 +103,6 @@ def test_sigterm_saves_the_checkpoint_and_exits_stopped(offline, tmp_path):
     finally:
         signal.signal(signal.SIGTERM, before)
 
-    assert stopped.value.code == lamac.STOPPED
+    assert stopped.value.code == job.STOPPED
     assert saved == [1, 2]
     assert " stopped " in (tmp_path / "try_x_6.txt").read_text()

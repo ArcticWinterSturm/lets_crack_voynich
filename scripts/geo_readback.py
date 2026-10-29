@@ -471,9 +471,9 @@ def save(path: Path, record: dict, push: bool) -> None:
     tmp.write_bytes(data)
     tmp.replace(path)
     if push:
-        import lamac
+        from box.job import push_checkpoint_bytes
 
-        lamac.push_checkpoint_bytes(path.stem, data, force=True)
+        push_checkpoint_bytes(path.stem, data, force=True)
 
 
 def encode(values: np.ndarray) -> str:
@@ -2647,12 +2647,13 @@ class Progress:
                     flush=True,
                 )
             return
-        import lamac
+        from box.job import put_status
+        from box.job import machine_name
 
         left = (self.total - self.done) * elapsed / self.done / 60 if self.done else 0
         pct = 100 * self.done / self.total if self.total else 100
-        head = f"{self.name} @{lamac.machine_name()}  part {self.done}/{self.total} {what}  {pct:.0f}%  … left {left:.0f} min  running {elapsed / 60:.0f} min  {time.strftime('%H:%M:%S')}"
-        lamac.put_status(self.name, head + "\n", STATUS_DIR, force=force)
+        head = f"{self.name} @{machine_name()}  part {self.done}/{self.total} {what}  {pct:.0f}%  … left {left:.0f} min  running {elapsed / 60:.0f} min  {time.strftime('%H:%M:%S')}"
+        put_status(self.name, head + "\n", STATUS_DIR, force=force)
 
 
 if __name__ == "__main__":

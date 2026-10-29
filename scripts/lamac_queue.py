@@ -192,7 +192,6 @@ from dataclasses import field
 from dataclasses import dataclass
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import lamac  # noqa: E402
 import pool_outputs  # noqa: E402
 from lamac_api import Api  # noqa: E402
 from lamac_api import TRY_TOPIC  # noqa: E402
@@ -214,6 +213,7 @@ from lamac_bootstrap import bundle_name  # noqa: E402
 from lamac_bootstrap import BUNDLE_SUBDIR  # noqa: E402
 from lamac_bootstrap import is_bundle_path  # noqa: E402
 from lamac_bootstrap import remove_empty_dirs  # noqa: E402
+from box.job import pid_alive  # noqa: E402
 
 POLL_SECONDS = 20
 REAP_EVERY = 300
@@ -409,10 +409,10 @@ def drain_running_runner() -> None:
     for pid in pids:
         os.kill(pid, signal.SIGUSR1)
     waited = 0
-    while any(lamac.pid_alive(str(pid)) for pid in pids) and waited < DRAIN_SECONDS + 30:
+    while any(pid_alive(str(pid)) for pid in pids) and waited < DRAIN_SECONDS + 30:
         time.sleep(2)
         waited += 2
-    print("machine left the pool" if not any(lamac.pid_alive(str(pid)) for pid in pids) else "the runner did not stop in time", flush=True)
+    print("machine left the pool" if not any(pid_alive(str(pid)) for pid in pids) else "the runner did not stop in time", flush=True)
 
 
 @dataclass
@@ -470,7 +470,7 @@ class Adopted:
         try:
             pid, status = os.waitpid(self.pid, os.WNOHANG)
         except ChildProcessError:
-            if not lamac.pid_alive(str(self.pid)):
+            if not pid_alive(str(self.pid)):
                 self.returncode = 0 if self.is_finished(self.name) else VANISHED
             return self.returncode
         if pid == self.pid:
@@ -1225,7 +1225,7 @@ class Runner:
         for name, info in inflight.items():
             if name in self.running or name in beats:
                 continue
-            if info.get("host") == self.api.host and lamac.pid_alive(str(info.get("pid", ""))):
+            if info.get("host") == self.api.host and pid_alive(str(info.get("pid", ""))):
                 self.api.beat(name)
                 continue
             if not self.still_holds(name, info.get("host"), info.get("pid")):
@@ -1271,7 +1271,7 @@ class Runner:
         return bool(state and state.get("finished"))
 
     def fill_slots(self) -> None:
-        held_here = [name for name, info in self.held.items() if name not in self.running and info.get("host") == self.api.host and lamac.pid_alive(str(info.get("pid", "")))]
+        held_here = [name for name, info in self.held.items() if name not in self.running and info.get("host") == self.api.host and pid_alive(str(info.get("pid", "")))]
         busy = len(self.running) + len(held_here)
         priority = self.api.priority()
         offered = {"cpu", "pomalu", "test", *self.tables}

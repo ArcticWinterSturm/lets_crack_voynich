@@ -97,7 +97,9 @@ def live(cil):
 
 
 def shared_ok(src, dst):
-    return dst == "wheel_vm" or dst.startswith("box/") or dst == "toplevel" or src == dst or {src, dst} <= {"toplevel", "pool"}
+    # box/job takes the store client (lamac_api.Api, machine_name) from pool until phase 2 moves it into the box.
+    store_client = src == "box/job" and dst == "pool"
+    return dst == "wheel_vm" or dst.startswith("box/") or dst == "toplevel" or src == dst or {src, dst} <= {"toplevel", "pool"} or store_client
 
 
 to_archive, cross, cut = [], [], 0

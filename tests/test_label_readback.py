@@ -2,7 +2,7 @@ import sys
 import json
 import shlex
 import pytest
-import lamac
+from box import job
 import lamac_queue
 import label_readback as lr
 from pathlib import Path
@@ -68,7 +68,7 @@ def test_run_as_the_runner_launches_it_saves_and_pushes_the_finished_checkpoint(
     job = shlex.split(line)
     name = lamac_queue.job_name(job)
     store = Store()
-    monkeypatch.setattr(lamac, "remote_store", lambda: store)
+    monkeypatch.setattr(job, "remote_store", lambda: store)
     monkeypatch.setattr(lr.gr, "BATCHES", lr.gr.BATCHES[:1])
     monkeypatch.setattr(lr.gr, "MACHINES", lr.gr.MACHINES[: len(lr.gr.MEMBERS)])
     for constant, value in (("LANG_LETTERS", 2000), ("LANG_MIN_LETTERS", 2000), ("LANG_CHARACTERS", 20_000), ("LANG_TOP", 2)):

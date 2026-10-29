@@ -13,7 +13,13 @@ from dataclasses import dataclass
 
 import pytest
 
-import lamac
+import box.job
+from box.job import push_due
+from box.job import PUSH_EVERY
+from box.job import piece_suffix
+from box.job import TAKEN_ELSEWHERE
+from box.job import pull_checkpoint
+from box.job import push_checkpoint_bytes
 import lamac_api
 import lamac_queue as queue
 from lamac_queue import Runner
@@ -435,14 +441,14 @@ def test_pull_checkpoint_takes_the_further_remote_copy(tmp_path: Path, monkeypat
 
     cp = tmp_path / "job.json"
     cp.write_text(json.dumps({"done": {"a": 1}, "phase": {"move": 10}}))
-    monkeypatch.setattr(lamac, "_REMOTE", Store(json.dumps({"done": {"a": 1, "b": 2}, "phase": {"move": 3}}).encode()))
-    lamac.pull_checkpoint(cp)
+    monkeypatch.setattr(box.job, "_REMOTE", Store(json.dumps({"done": {"a": 1, "b": 2}, "phase": {"move": 3}}).encode()))
+    pull_checkpoint(cp)
     assert len(json.loads(cp.read_text())["done"]) == 2
-    monkeypatch.setattr(lamac, "_REMOTE", Store(json.dumps({"done": {}, "phase": {"move": 999}}).encode()))
-    lamac.pull_checkpoint(cp)
+    monkeypatch.setattr(box.job, "_REMOTE", Store(json.dumps({"done": {}, "phase": {"move": 999}}).encode()))
+    pull_checkpoint(cp)
     assert len(json.loads(cp.read_text())["done"]) == 2
-    monkeypatch.setattr(lamac, "_REMOTE", None)
-    lamac.pull_checkpoint(cp)
+    monkeypatch.setattr(box.job, "_REMOTE", None)
+    pull_checkpoint(cp)
 
 
 def test_runner_adopts_jobs_its_machine_already_runs(data_dir):
@@ -652,7 +658,7 @@ def test_adopted_stranger_is_watched_by_pid(monkeypatch):
     def not_ours(pid, flags):
         raise ChildProcessError
     monkeypatch.setattr(queue.os, "waitpid", not_ours)
-    monkeypatch.setattr(queue.lamac, "pid_alive", lambda pid: pid == "7")
+    monkeypatch.setattr(queue, "pid_alive", lambda pid: pid == "7")
     assert queue.Adopted(7, "x", lambda name: False).poll() is None
     assert queue.Adopted(8, "x", lambda name: True).poll() == 0
     assert queue.Adopted(9, "x", lambda name: False).poll() == queue.VANISHED
@@ -687,7 +693,7 @@ def test_a_job_of_test_adopted_after_a_re_exec_keeps_its_topic_and_its_line(data
         raise ChildProcessError
 
     monkeypatch.setattr(queue.os, "waitpid", not_our_child)
-    monkeypatch.setattr(queue.lamac, "pid_alive", lambda pid: pid in alive)
+    monkeypatch.setattr(queue, "pid_alive", lambda pid: pid in alive)
     after, launched = runner(api, slots=1)
     sent = []
     after.kill = lambda pid, sig: sent.append((pid, sig))
@@ -721,45 +727,45 @@ def test_inflight_is_read_once_per_reap_interval(tmp_path, monkeypatch):
 
 def test_checkpoint_push_is_throttled_per_job(monkeypatch):
     """At most one push a minute per job; a forced push (phase end, stop) always goes."""
-    monkeypatch.setattr(lamac, "PUSHED_AT", {})
+    monkeypatch.setattr(box.job, "PUSHED_AT", {})
     now = [1000.0]
-    monkeypatch.setattr(lamac.time, "time", lambda: now[0])
-    assert lamac.push_due("job_a")
-    assert not lamac.push_due("job_a")
-    assert lamac.push_due("job_b")
-    assert lamac.push_due("job_a", force=True)
-    now[0] += lamac.PUSH_EVERY
-    assert lamac.push_due("job_a")
+    monkeypatch.setattr(box.job.time, "time", lambda: now[0])
+    assert push_due("job_a")
+    assert not push_due("job_a")
+    assert push_due("job_b")
+    assert push_due("job_a", force=True)
+    now[0] += PUSH_EVERY
+    assert push_due("job_a")
 
 
 def test_an_unfinished_checkpoint_never_overwrites_a_finished_one_from_outside_the_lease(monkeypatch):
     """17 Oct 2026: t14's stale copies of nine shards, finished elsewhere, overwrote them on their stop-save."""
-    monkeypatch.setattr(lamac, "PUSHED_AT", {})
+    monkeypatch.setattr(box.job, "PUSHED_AT", {})
     api = FakeApi(host="t14")
     api.put_checkpoint_bytes = lambda job, data: api.checkpoints.__setitem__(job, json.loads(data))
-    monkeypatch.setattr(lamac, "_REMOTE", api)
+    monkeypatch.setattr(box.job, "_REMOTE", api)
     finished = {"records": [1, 2], "finished": True}
     unfinished = json.dumps({"records": [1], "finished": False}).encode()
 
     api.checkpoints["f66r_1"] = finished
     with pytest.raises(SystemExit) as stop:
-        lamac.push_checkpoint_bytes("f66r_1", unfinished, force=True)
-    assert stop.value.code == lamac.TAKEN_ELSEWHERE
+        push_checkpoint_bytes("f66r_1", unfinished, force=True)
+    assert stop.value.code == TAKEN_ELSEWHERE
     assert api.checkpoints["f66r_1"] == finished
 
     api.kv["voynich/inflight/f66r_1"] = {"receipt": "r", "host": "vps", "pid": 5}
     with pytest.raises(SystemExit):
-        lamac.push_checkpoint_bytes("f66r_1", unfinished, force=True)
+        push_checkpoint_bytes("f66r_1", unfinished, force=True)
     assert api.checkpoints["f66r_1"] == finished
 
     api.kv["voynich/inflight/f66r_1"] = {"receipt": "r", "host": "t14", "pid": os.getpid()}
-    lamac.push_checkpoint_bytes("f66r_1", unfinished, force=True)
+    push_checkpoint_bytes("f66r_1", unfinished, force=True)
     assert api.checkpoints["f66r_1"] == {"records": [1], "finished": False}
 
-    lamac.push_checkpoint_bytes("f66r_2", unfinished, force=True)
+    push_checkpoint_bytes("f66r_2", unfinished, force=True)
     assert api.checkpoints["f66r_2"] == {"records": [1], "finished": False}
     api.checkpoints["f66r_3"] = {"records": [1], "finished": False}
-    lamac.push_checkpoint_bytes("f66r_3", json.dumps(finished).encode(), force=True)
+    push_checkpoint_bytes("f66r_3", json.dumps(finished).encode(), force=True)
     assert api.checkpoints["f66r_3"] == finished
 
 
@@ -1122,14 +1128,13 @@ def test_orphan_breaker_processes_get_sigterm_at_start_and_drain(data_dir):
 def test_job_name_tail_is_the_same_in_the_runner_and_in_the_job():
     """The runner names the checkpoint from the command line, the job names its status from its args: one name."""
     import argparse
-    import lamac
     for values, args in ((
         {"--part": "kontrola"}, argparse.Namespace(part="kontrola")),
         ({"--phase": "rukopis:null1", "--seed": "2"}, argparse.Namespace(part="rukopis", phase="rukopis:null1", seed=2)),
         ({"--phase": "kontrola:states"}, argparse.Namespace(part="kontrola", phase="kontrola:states", seed=None)),
         ({}, argparse.Namespace(part="all")),
     ):
-        assert queue.part_suffix(values) == lamac.piece_suffix(args), values
+        assert queue.part_suffix(values) == piece_suffix(args), values
     assert queue.job_name(["teorie:", "--open", "2", "--out", "1", "--state", "page", "--lang", "ofr", "--sample", "6", "--phase", "kontrola:null0", "--seed", "0"]) == "teorie_o2_v1_page_s6_ofr_kontrola-null0_s0"
 
 
@@ -1912,7 +1917,7 @@ def test_a_stale_local_checkpoint_of_a_job_the_store_forgot_is_removed_and_the_j
     """The job was put aside (forgotten in the store) and queued again under the same name; another machine still
     holds the old finished copy on disk. It must not be acked as done from that copy."""
     # The first runner's PIDs are fake; a real process with PID 1000 (a fresh boot) made the second runner see the job held here.
-    monkeypatch.setattr(queue.lamac, "pid_alive", lambda pid: False)
+    monkeypatch.setattr(queue, "pid_alive", lambda pid: False)
     api = FakeApi()
     api.add("jadro: --unit letter --lang ofr")
     stale = data_dir / "checkpoints" / "jadro_letter_ofr.json"
@@ -2425,7 +2430,7 @@ def test_a_try_gone_while_no_runner_watched_it_goes_back_not_as_a_result(data_di
         raise ChildProcessError
 
     monkeypatch.setattr(queue.os, "waitpid", not_a_child)
-    monkeypatch.setattr(queue.lamac, "pid_alive", lambda pid: False)
+    monkeypatch.setattr(queue, "pid_alive", lambda pid: False)
     r, _ = runner(api, slots=1)
     r.adopt_running()
     r.settle_ended()
