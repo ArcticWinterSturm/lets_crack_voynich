@@ -1,0 +1,135 @@
+"""
+The site being built: every file of the project and what the generated pages need to know about it. The work is
+split by subject into the classes `Site` is made of; they share the state set up here.
+"""
+
+from __future__ import annotations
+
+import posixpath
+
+from tools.site import config
+from tools.site.links import Links
+from tools.site.pages import Pages
+from tools.site.scans import Scans
+from tools.site.config import SITE_DIR
+from tools.site.gallery import Gallery
+from tools.site.paths import parent_of
+from tools.site.paths import suffix_of
+from tools.site.cache import BuildCache
+from tools.site.markdown import Heading
+from tools.site.paths import dir_anchor
+from tools.site.config import CACHE_FILE
+from tools.site.markdown import Document
+from tools.site.markdown import ImageUse
+from tools.site.paths import natural_key
+from tools.site.previews import Previews
+from tools.site.scans import LocatedLocus
+from tools.site.documents import Documents
+from tools.site.config import TEXT_SUFFIXES
+from tools.site.link_check import LinkCheck
+from tools.site.paths import image_out_path
+from tools.site.config import IMAGE_SUFFIXES
+from tools.site.paths import gallery_out_path
+from tools.site.pages import document_sort_key
+from tools.site.paths import document_out_path
+from tools.site.paths import find_project_files
+from tools.site.config import MAX_VIEWABLE_BYTES
+from tools.site.markdown import RenderedDocument
+from tools.site.config import BULK_DIR_FILE_COUNT
+
+
+class Site(Documents, Links, LinkCheck, Scans, Gallery, Previews, Pages):
+    def __init__(self, cache: BuildCache | None = None, jobs: int = 1) -> None:
+        self.cache = cache or BuildCache()
+        self.next_cache = BuildCache()
+        self.jobs = jobs
+        self.rendering = RenderedDocument()
+        self.thumbnails: dict[str, tuple[int, int]] = {}
+        self.pages: dict[str, tuple[str, str]] = {}
+        self.navigation_texts: dict[str, str] = {}
+        self.documents_rendered = 0
+        self.rewritten = 0
+        self.pages_parsed = 0
+        self.removed = 0
+        self.broken: list[tuple[str, str]] = []
+        self.documents: list[Document] = []
+        self.images: list[str] = []
+        self.listed_files: list[str] = []
+        self.viewable_files: list[str] = []
+        self.targets: dict[str, str] = {}
+        self.dir_targets: dict[str, tuple[str, str]] = {}
+        self.paths_by_name: dict[str, list[str]] = {}
+        self.missing_references: list[tuple[str, str]] = []
+        self.scans_behind: dict[str, list[str]] = {}
+        self.derived_images: dict[str, list[str]] = {}
+        self.transliteration: dict[str, list[str]] = {}
+        self.locus_texts: dict[str, str] = {}
+        self.located_loci: dict[str, list[LocatedLocus]] = {}
+        self.line_searches: dict[str, list[dict]] = {}
+        self.scan_sizes: dict[str, tuple[int, int]] = {}
+        self.pages_on_scan: dict[str, list[str]] = {}
+        self.unassigned_images: list[str] = []
+        self.image_uses: dict[str, list[ImageUse]] = {}
+        self.scan_mentions: dict[str, list[ImageUse]] = {}
+        self.experiments: list[tuple[Heading, str]] = []
+        self.analyses: dict[str, list[Heading]] = {}
+        self.home_pages: dict[str, Document] = {}
+        self.shared_navigations: dict[str, str] = {}
+        self.search_pages: list[dict[str, str]] = []
+        self.search_sections: list[dict[str, str | int]] = []
+        self.written: set[str] = set()
+        self.thumbnails_created = 0
+
+    def discover_sources(self) -> None:
+        sources = find_project_files()
+        files_per_dir: dict[str, int] = {}
+        for path in sources:
+            if suffix_of(path) not in IMAGE_SUFFIXES:
+                files_per_dir[parent_of(path)] = files_per_dir.get(parent_of(path), 0) + 1
+
+        for path in sources:
+            suffix = suffix_of(path)
+            self.paths_by_name.setdefault(posixpath.basename(path), []).append(path)
+            self.targets[path] = path
+
+            if suffix == ".md":
+                self.documents.append(Document(source=path, out=document_out_path(path)))
+                self.targets[path] = document_out_path(path)
+                continue
+
+            if suffix in IMAGE_SUFFIXES:
+                self.images.append(path)
+                self.targets[path] = image_out_path(path)
+                continue
+
+            self.listed_files.append(path)
+            is_bulk = path.startswith("data/") and files_per_dir[parent_of(path)] > BULK_DIR_FILE_COUNT
+            is_small = (config.ROOT / path).stat().st_size <= MAX_VIEWABLE_BYTES
+            if suffix in TEXT_SUFFIXES and is_small and not is_bulk:
+                self.viewable_files.append(path)
+                self.targets[path] = f"{SITE_DIR}/f/{path}.html"
+
+        self.documents.sort(key=document_sort_key)
+        missing_writers = sorted(
+            {script for _, _, scripts in config.IMAGE_ORIGINS for script in scripts} - set(self.targets)
+        )
+        if missing_writers:
+            raise ValueError(f"config.IMAGE_ORIGINS names scripts that do not exist: {', '.join(missing_writers)}")
+
+        for directory in self.image_dirs():
+            self.dir_targets[directory] = (gallery_out_path(directory), "")
+        for directory in self.file_dirs():
+            self.dir_targets[directory] = (
+                f"{SITE_DIR}/soubory.html",
+                dir_anchor(directory),
+            )
+
+        self.relate_images_to_scans()
+        self.relate_pages_to_scans()
+        self.locate_loci_on_scans()
+
+    def file_dirs(self) -> list[str]:
+        return sorted({parent_of(path) for path in self.listed_files}, key=natural_key)
+
+    def save_cache(self) -> None:
+        self.next_cache.save(config.ROOT / CACHE_FILE)

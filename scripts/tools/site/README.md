@@ -1,0 +1,77 @@
+# Web projektu: balík `tools.site`
+
+Statický web bez serveru: `index.html` v kořeni repa, všechno ostatní v `site/` (není v gitu). Vstup zůstává `scripts/build_site.py` (volají ho skilly a lidi), kód je tady.
+
+```
+python3 scripts/build_site.py [--jobs N] [--full]
+```
+
+Build je přírůstkový. Odkaz na neexistující cíl (markdown odkaz, obrázek, odkaz v SVG), rozbitý odkaz nebo kotva ve vygenerovaném HTML, skript v `IMAGE_ORIGINS`, který neexistuje, a každá chyba direktivy = chyba buildu (`ValueError`, návratový kód 1). Cesta v backtickách, která nikam nevede, chyba není (často jmenuje plánovaný nebo smazaný soubor); jen se neprolinkuje.
+
+## Moduly
+
+| modul | co dělá |
+|---|---|
+| `cli.py` | `main()` (argumenty, souhrn, chyba buildu) a `build()` (pořadí kroků) |
+| `site.py` | `Site`: stav celého webu a nalezení souborů projektu; skládá se z tříd modulů níž |
+| `config.py` | co web tvoří: kam se píše, menu, dlaždice domovské stránky, dokumenty s kódy projektu, kdo kreslí které obrázky |
+| `paths.py` | cesty projektu a webu, slugy, velikosti a časy |
+| `markdown.py` | parser, `[toggle]`, prostý text tokenů, záznamy dokumentu (`Document`, `RenderedDocument` …) |
+| `documents.py` | `Documents`: vykreslení markdownu (ve workerech, z cache), stránky dokumentů a souborů |
+| `directives/` | direktivy v markdownu a jejich renderery (níž) |
+| `links.py` | `Links`: odkazy, obrázky, cesty v kódu a kódy projektu (A1, M11, f57v) míří na vygenerované stránky |
+| `link_check.py` | `LinkCheck`: kontrola každého `href` a `src` všech stránek proti souborům a kotvám |
+| `scans.py` | `Scans`: který sken ukazuje kterou stránku, přepis pod skenem, řádky a popisky na skenu |
+| `gallery.py` | `Gallery`: galerie, stránka obrázku, původ obrázku, popisky pod obrázky v dokumentech |
+| `previews.py` | `Previews`: náhledy obrázků a jejich rozměry |
+| `pages.py` | `Pages`: rám stránky, menu, index hledání, zápis souboru jen při změně; `assets/` = CSS a JS webu |
+| `cache.py` | `BuildCache` a verze kódu |
+| `workers.py` | forkovaní workeři |
+
+Třídy modulů (`Documents`, `Links` …) nemají vlastní stav; sdílejí stav `Site` a dělí jeho práci podle tématu.
+
+## Cache
+
+`site/.cache/site.pickle`: dva pickly, napřed verze kódu (sha balíku bez rendererů direktiv, assetů a `label_pages.py`), pak `BuildCache`; jiná verze = cache se nepoužije. Klíče:
+
+- markdown dokumentu: sha zdroje + otisk okolí (kam vede každý soubor a složka, řádky FAKTA, stránka strojů, SVG, které obrázky mají náhled) + sha direktiv dokumentu (pro každou: jméno, pohled, argumenty, sha kódu rendereru a sha každé závislosti z `depends`);
+- kotvy a odkazy vygenerované stránky: sha stránky;
+- rozměry obrázku: velikost a mtime souboru; náhled se dělá znovu, jen když je obrázek novější.
+
+Každá stránka se v paměti skládá při každém buildu a zapisuje se, jen když se změnil její text; menu, popisky a zpětné odkazy tak nezastarají. `--full` cache ignoruje.
+
+## Direktivy
+
+Fenced blok s info stringem ve složených závorkách, tělo = argumenty v TOML. Stojí na nejvyšší úrovni dokumentu (ne v seznamu ani v citaci).
+
+````
+```{fakta}
+sekce = "A"
+```
+````
+
+| direktiva | argumenty | co vloží |
+|---|---|---|
+| `include` | `stranka` (cesta od kořene), `kotva` (kotva nadpisu na webu), `uroven` (úroveň vloženého nadpisu; výchozí o jednu pod nadpisem, pod kterým direktiva stojí) | oddíl jiné stránky (synced block): od nadpisu po další nadpis stejné nebo vyšší úrovně, nadpisy posunuté, relativní odkazy přepsané od kořene, nahoře odkaz „zdroj“; kanonické místo zůstává tam, kde je |
+| `fakta` | `kody`, nebo filtr `sekce`, `stav`, `stazeno`; `view = "tabulka"` (výchozí) / `"seznam"` | řádky `docs/fakta/fakta.toml` |
+| `todo` | `id`, nebo filtr `priorita`, `oddil`, `remotefox`; `view = "seznam"` | položky `docs/todo/todo.toml` |
+| `teorie` | `id`, nebo filtr `stav`, `kdo`; `view = "tabulka"` | řádky `docs/teorie/teorie.toml` |
+
+Renderer = modul v `directives/` s `depends(args) -> list[Path]` (cesty od kořene repa, jejichž obsah výstup určuje) a `render(args, data) -> str`, kde `data` je text každé závislosti; vrací markdown, který se vloží místo bloku a projde stejným zpracováním jako text dokumentu (odkazy, kódy, kotvy, hledání). Jméno direktivy a `view` vybírají renderer (`directives.RENDERERS`).
+
+Chyba buildu: neznámá direktiva nebo pohled, neznámý argument, chybějící stránka nebo kotva, neexistující kód nebo id, filtr, který nic nevybere, direktiva mimo nejvyšší úroveň, direktiva ve výstupu jiné direktivy.
+
+### Místo pro výsledky baterie analýz (zatím není)
+
+- `results`: direktiva nad výsledky baterie (`data/results/…/analysis_results.toml`) nebo hlavičkou README výsledku; `view = …` vybírá pohled (tabulka čísel, srovnání s minulým během).
+- `view.py` vedle README výsledku: vlastní renderer téhož tvaru (`depends`, `render`), který si výsledek přinese; registruje se cestou, ne jménem, a sha jeho kódu jde do klíče stránky stejně jako u vestavěných rendererů.
+
+Obojí přijde s baterií analýz (plán, fáze 3a); smlouva rendereru se pro ně nemění.
+
+## Testy
+
+`tests/tools/site/` po modulech (`test_site_cache.py`, `test_site_links.py`, `test_site_markdown.py`, `test_site_gallery.py`, `test_site_directives.py`), celá skupina pod deset sekund:
+
+```
+timeout -s KILL 120 ~/voynich_venv/bin/python3 -m pytest -q tests/tools/site
+```
