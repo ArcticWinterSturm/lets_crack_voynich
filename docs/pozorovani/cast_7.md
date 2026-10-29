@@ -88,7 +88,7 @@ Písmeno `l` stojí samo: `chl l` (f116r.14, .21, .29 dvakrát), `o l keey` (.39
 
 Skupina `ea`, jinde skoro neviděná: `shear` (.1, .43), `cheychear` (.14), `sheal` (.28), `lkeeal ... chear` (.29), `lkeal` (.39), `sheain` (.41), `cheam` (.37).
 
-**f116v.** Jediný řádek, [popisek](../../SIFRA.md#popisky) `oror sheey`. `sheey` je v běžném textu o stránku dřív (f116r.21, f116r.30? ne – tam `shey`; jistě f116r.33 a f115v.31, .42, .44). `oror` jako samostatné slovo jsem v běžném textu neviděl; nejblíž jsou `ror` (f115r.29, f115v.9, f115v.26), `oraro` (f115r.3), `orar` (f115r.43), `lror` (f115v.39), `rorol` (f115r.2).
+**f116v.** Jediný řádek, [popisek](../archiv/SIFRA_2026-10-13.md#popisky) `oror sheey`. `sheey` je v běžném textu o stránku dřív (f116r.21, f116r.30? ne – tam `shey`; jistě f116r.33 a f115v.31, .42, .44). `oror` jako samostatné slovo jsem v běžném textu neviděl; nejblíž jsou `ror` (f115r.29, f115v.9, f115v.26), `oraro` (f115r.3), `orar` (f115r.43), `lror` (f115v.39), `rorol` (f115r.2).
 
 ![Stránka f116v: jediný popisek](../../data/scans/f116v.jpg)
 

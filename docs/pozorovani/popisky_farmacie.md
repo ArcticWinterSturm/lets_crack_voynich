@@ -1,6 +1,6 @@
 # Popisky farmacie v textu herbáře: čtení očima
 
-Nápad RemoteFox: slovo, které ve farmacii stojí jako [popisek](../../SIFRA.md#popisky) u kusu rostliny, by mohlo být jméno rostliny nebo její části. Pak by totéž slovo mělo v herbáři stát na stránce rostliny, která takový kus má.
+Nápad RemoteFox: slovo, které ve farmacii stojí jako [popisek](../archiv/SIFRA_2026-10-13.md#popisky) u kusu rostliny, by mohlo být jméno rostliny nebo její části. Pak by totéž slovo mělo v herbáři stát na stránce rostliny, která takový kus má.
 
 [Zkoušeno očima](../../EXPERIMENTY.md#stoji-slovo-z-popisku-korene-u-rostliny-ktera-takovy-koren-ma), bez počítání. Vybral jsem 13 popiskových slov z farmacie (16 kusů rostlin), která jsou v herbáři vzácná, a prošel všechny herbářové stránky, kde stojí. Celkem 25 dvojic „slovo → stránka“ a k tomu 9 druhých stran týchž listů. Podklady: `docs/popisky/<stránka>.md`, `images/popisky/`, `data/cteni_popisky/`, skeny `data/scans/`.
 

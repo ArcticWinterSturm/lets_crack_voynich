@@ -1790,7 +1790,7 @@ Seznam děr z rozhovoru 6. 10. 2026, od té, která rozhoduje nejvíc. RemoteFox
 3. **Odkud je slévání.** Tři kandidáti, kteří se nevylučují: vstup se před zápisem ořízne (začátek slova nebo první slabika, takže různá slova se stejným začátkem vyjdou stejně); kolo má pod víc polohami totéž; a polohy, které se skoro nepoužívají. Nezodpovězená otázka na RemoteFox, který tajné abecedy rukou psal: když se zkracuje z hlavy a rychle, bere se začátek slova, nebo jeho kostra?
 4. **Kdo to četl.** Se sléváním text nejde přečíst bez kontextu. Buď to byla pomůcka pro toho, kdo obsah znal, nebo čtení nahrazovaly kresby.
 5. **Co je sloupec `p o r y e ɔ`:** rozvrh nastavení po řádcích, nebo jiný zápis téhož, co jinde nese znak u prvního slova ([oddíl](#list-f49v-sloupec-pred-radky-a-v-nem-rada-peti)).
-6. **Co do hypotézy nepatří.** Přeskládání slov: podle RemoteFox chce mezikrok na papíře, nadělá chyby a na celou knihu je nepraktické ([Provedení](SIFRA.md#provedeni)). A šifry, kde psané slovo nese jedno písmeno ([Šifra není neefektivní](#sifra-neni-neefektivni)).
+6. **Co do hypotézy nepatří.** Přeskládání slov: podle RemoteFox chce mezikrok na papíře, nadělá chyby a na celou knihu je nepraktické ([Provedení](../docs/archiv/SIFRA_2026-10-13.md#provedeni)). A šifry, kde psané slovo nese jedno písmeno ([Šifra není neefektivní](#sifra-neni-neefektivni)).
 
 ### Jiná vysvětlení týchž věcí
 

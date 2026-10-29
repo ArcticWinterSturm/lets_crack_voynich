@@ -18,7 +18,6 @@ Kam míříme (26. 10.): [docs/smer.md](docs/smer.md), jedna stránka, ze které
 | [`remotefox/remotefox_abeceda.md`](remotefox/remotefox_abeceda.md) | **kanon abecedy**, znak po znaku | 43 kB |
 | [`remotefox/remotefox_analyza_kola.md`](remotefox/remotefox_analyza_kola.md) | popis stroje: kolo f57v a list f66r, s obrázky | 272 kB |
 | [`remotefox/remotefox_teorie.md`](remotefox/remotefox_teorie.md) | teorie RemoteFox, co ji podporuje a co ne | 13 kB |
-| [`SIFRA.md`](SIFRA.md) | vlastnosti šifry s kódy | krátké |
 | [`VLASTNOSTI.md`](VLASTNOSTI.md) | co text dělá | krátké |
 | [`docs/HYPOTEZY.md`](docs/HYPOTEZY.md) | hypotézy se stavem | krátké |
 | [`TODO.md`](TODO.md) | co je otevřené | krátké |

@@ -38,7 +38,7 @@ Přes konec řádku je celá tabulka plochá a vazba mezi slovy mizí (znak→zn
 
 ## 4. Popisky: výchozí tvar
 
-Jednoslovné [popisky](../../SIFRA.md#popisky) u obrázků nemají souseda. Jádra na `k` mají v popiscích tvar `ok-` v 92 % (zodiak 99 %, farmacie 88 %, lázně 92 %). A `o-` v popiscích dostávají zase jen jádra třídy `k/l/r/p/e` (69–100 %), ne jádra na `ch/d/s/a/y` (3–20 %). Je to tedy hláskové pravidlo třídy začátků, ne obecná značka jména.
+Jednoslovné [popisky](../archiv/SIFRA_2026-10-13.md#popisky) u obrázků nemají souseda. Jádra na `k` mají v popiscích tvar `ok-` v 92 % (zodiak 99 %, farmacie 88 %, lázně 92 %). A `o-` v popiscích dostávají zase jen jádra třídy `k/l/r/p/e` (69–100 %), ne jádra na `ch/d/s/a/y` (3–20 %). Je to tedy hláskové pravidlo třídy začátků, ne obecná značka jména.
 
 ## 5. Robustnost
 

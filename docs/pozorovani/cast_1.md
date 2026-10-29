@@ -18,7 +18,7 @@
 
 **f1v.** `dol` se vrací v jednom řádku třikrát a s obměnami: `dol cthey ykol dol dolo ykol do lchiody` (f1v.7). `chol` čtyřikrát v f1v.8 (`okolshol kol kechy chol ky chol cthol chody chol daiin`). `chody` a jeho obaly: `chody` (f1v.2, f1v.8, f1v.10), `kotchody` (f1v.3), `chokody` (f1v.4), `schody` (f1v.10).
 
-**f2r.** `dan` třikrát blízko sebe a vždy na konci: `chol dan ytchaiin dan` (f2r.5), `chol dan` (f2r.7), `shan dan` (f2r.11). `saiin` (f2r.6, f2r.10, f2r.12). Dvojčata `ypchol ... ypchaiin` (f2r.1). [Popisky](../../SIFRA.md#popisky) `ytoail` (f2r.14) a `ios an on` (f2r.15) vypadají jinak než text (krátká slova, `ios`, `on` jsem jinde neviděl); `an` je v textu téže stránky: `yor an chan` (f2r.12).
+**f2r.** `dan` třikrát blízko sebe a vždy na konci: `chol dan ytchaiin dan` (f2r.5), `chol dan` (f2r.7), `shan dan` (f2r.11). `saiin` (f2r.6, f2r.10, f2r.12). Dvojčata `ypchol ... ypchaiin` (f2r.1). [Popisky](../archiv/SIFRA_2026-10-13.md#popisky) `ytoail` (f2r.14) a `ios an on` (f2r.15) vypadají jinak než text (krátká slova, `ios`, `on` jsem jinde neviděl); `an` je v textu téže stránky: `yor an chan` (f2r.12).
 
 ![Stránka f2r s popiskem u pravého okraje](../../data/scans/f2r.jpg)
 

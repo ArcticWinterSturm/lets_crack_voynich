@@ -262,7 +262,7 @@ K článku patří jako oddíly začátek a konec řádku z námětu 5.
 - **Popisek se opakuje hlavně uvnitř své stránky** (35krát proti 18 při rozdání). Sdílené popisky jsou běžná slova textu (typicky 14 výskytů), popisky z jediné stránky v textu většinou nejsou; mezi třemi čteními to nerozhoduje, protože slovo, které je popiskem na víc stránkách, je časté už z výběru.
 - **První znak popisku není znak navíc před běžným slovem** (6. 10., sázka RemoteFox; I34, bez recenze). Po sejmutí jednoho znaku zbyde běžné slovo u 7,9 % popisků, u 7,3 % slov uvnitř řádku a u 33,1 % prvních slov řádku; po sejmutí dvou u 19,1 % popisků a u 24,4 % slov psaných jednou. Čtení „klíč je první znak a zbytek je běžné slovo“ tím neprošlo. Jestli je první znak klíčem ke zbytku slova, které běžné není, zkoušeno není, a zkouška „stejný zbytek pod různým znakem na jedné stránce“ (0 z 82) neměla sílu.
 
-Tři čtení (obecná slova, klíč podle stránky, žádný obsah) jsou rozepsaná ve [Vlastnostech šifry](../../SIFRA.md#popisky). Podezření na klíč podle stránky je námět RemoteFox.
+Tři čtení (obecná slova, klíč podle stránky, žádný obsah) jsou rozepsaná ve [Vlastnostech šifry](../archiv/SIFRA_2026-10-13.md#popisky). Podezření na klíč podle stránky je námět RemoteFox.
 
 **Co je známé.** Že popisky jsou z velké části slova psaná jednou a začínají na `ok-`/`ot-`, že zodiak a farmacie sdílejí jen 13 slov a že nejčastější slova textu mezi popisky nejsou (Zandbergen 2026). Že třetina popisků v textu není vůbec (Ponzi 2016). Že popisky farmacie se v odstavcích vedle sebe nevracejí (fórum, vlákno 2013). (`docs/reserse/literatura_2026-10-01.md`, oddíl 6.)
 
@@ -365,7 +365,7 @@ S námětem 13 se překrývá; dá se napsat jako jeden metodický článek o dv
 
 ## 15. Pravidla, která musí padat z postupu sama: šifra, která se srovnává podle posledního znaku
 
-**Co jsme viděli.** Východisko není měření, ale námitka RemoteFox z praxe ručního šifrování ([Vlastnosti šifry, provedení](../../SIFRA.md#provedeni); [Co je divné, lidská stránka](../../DIVNE.md#lidska-stranka)): písař neudrží v hlavě několik stran pravidel; chyby při mechanické práci nevidí on ani nikdo jiný v patnáctém století, statistika je dnes vidí; a nebyl důvod se snažit. Pravidelnosti, které text drží u všech rukou, tedy nikdo nehlídal vědomě. Musí být vedlejší účinek postupu. Z toho zadání: postavit postup, u kterého vzniknou samy, a změřit ho.
+**Co jsme viděli.** Východisko není měření, ale námitka RemoteFox z praxe ručního šifrování ([Vlastnosti šifry, provedení](../archiv/SIFRA_2026-10-13.md#provedeni); [Co je divné, lidská stránka](../../DIVNE.md#lidska-stranka)): písař neudrží v hlavě několik stran pravidel; chyby při mechanické práci nevidí on ani nikdo jiný v patnáctém století, statistika je dnes vidí; a nebyl důvod se snažit. Pravidelnosti, které text drží u všech rukou, tedy nikdo nehlídal vědomě. Musí být vedlejší účinek postupu. Z toho zadání: postavit postup, u kterého vzniknou samy, a změřit ho.
 
 Námitka je starší než tenhle stroj a vedla víc pokusů:
 

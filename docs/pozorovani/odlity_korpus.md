@@ -201,6 +201,6 @@ Rozsahy 21 faktů jsou v `scripts/facts.py` dané z půlek slité podoby B. Pro 
 - **Volná podoba jen pro sedmnáct strojů:** nové měření vzalo všechny stroje proti všem čtyřem korpusům, tedy i proti volně rozdělenému (822 běhů, 68 strojů a šifer, pět kontrol). Proti volně rozdělenému textu má návod pro písaře 30 měr z 36 v rozsahu, Naibbe 17, S5a 15, S1 14, kontrola se zamíchanými písmeny 17; jiná část rukopisu (půlka jazyka B proti rozsahu z druhé půlky, tedy jiná ruka a oddíl) má 25 a 21, vzorek téhož textu 36, jazyk A proti rozsahu B 17 (druhý běh z 5. 10.).
 - **Slova psaná jednou, která žádný stroj nemá:** rozebraná zvlášť. Z větší části jsou to slitá slova, která opatrný řez nechal, a šum přepisu, a stojí na okrajích řádku (A20).
 - **Šum přepisu a znak navíc na začátku řádku:** jsou z nich vrstvy normalizovaného korpusu (A21, A22).
-- **Vyloučené třídy šifer a periody po řezu:** prošlé znovu. Nic se nevrátilo do hry, tři vyloučení stojí na jiném důvodu, mřížka pevné velikosti je nejistá a čtyři třídy přeměřené nejsou ([SIFRA](../../SIFRA.md#co-je-jako-sifra-vyloucene), C10).
+- **Vyloučené třídy šifer a periody po řezu:** prošlé znovu. Nic se nevrátilo do hry, tři vyloučení stojí na jiném důvodu, mřížka pevné velikosti je nejistá a čtyři třídy přeměřené nejsou ([SIFRA](../archiv/SIFRA_2026-10-13.md#co-je-jako-sifra-vyloucene), C10).
 
 Dál platí: souhrn strojů neprošel nezávislou recenzí a tabulky strojů jsou odečtené ze slitého rukopisu (kruh).

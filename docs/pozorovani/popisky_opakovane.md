@@ -1,6 +1,6 @@
 # Opakované popisky očima: stojí stejné slovo u stejné věci?
 
-Psáno 4. 10. 2026. Otázka RemoteFox: stejné slovo stojí jako popisek u kreseb na různých stránkách ([`SIFRA.md`, oddíl Popisky](../../SIFRA.md#popisky)). Buď jsou ta slova obecná, nebo šifra dává stejný zápis různým věcem podle stránky. Dřív jsem očima srovnala jen kusy rostlin ([19 dvojic](ocima_kontroly.md#1-jsou-si-kusy-rostlin-se-stejnym-popiskem-podobne)). Tady je průchod všemi 121 slovy, která jsou popiskem víc než jednou. Obrázky jsou v `images/popisky_opakovane/`, dělá je `scripts/label_crops.py`.
+Psáno 4. 10. 2026. Otázka RemoteFox: stejné slovo stojí jako popisek u kreseb na různých stránkách ([`SIFRA.md`, oddíl Popisky](../archiv/SIFRA_2026-10-13.md#popisky)). Buď jsou ta slova obecná, nebo šifra dává stejný zápis různým věcem podle stránky. Dřív jsem očima srovnala jen kusy rostlin ([19 dvojic](ocima_kontroly.md#1-jsou-si-kusy-rostlin-se-stejnym-popiskem-podobne)). Tady je průchod všemi 121 slovy, která jsou popiskem víc než jednou. Obrázky jsou v `images/popisky_opakovane/`, dělá je `scripts/label_crops.py`.
 
 ## Krátce
 

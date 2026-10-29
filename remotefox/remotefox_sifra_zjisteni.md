@@ -195,6 +195,13 @@ S prošlou kontrolou a ve čtení podle kanonu:
 
 Nerozhodnuto po testu síly hrubé síly (I199): kolo otočené jednou na stránku (I143), otočení z posledního znaku předchozího slova (I148), přeživší síta měření 2 (I184). Kontroly tam procházely jen proto, že se cizí kusy losovaly mimo tabulku programu, nebo jich bylo nejvýš polovina.
 
+**Stroje před kolem (3. až 6. 10.):** žádný z 68 nevyrobí rukopis (`docs/system/vysledky_stroju.md`); nejblíž Naibbe a seznamy slov S1 až S8, oba bez švu a bez slov jednou. Šifra srovnávaná podle posledního znaku: šev vznikne jen tehdy, když stav mění začátek slova, ne celé slovo.
+
+Návrhy zvenku, Kralyk, 3. 10. (`docs/hypotezy_agenti/kralyk.md`):
+
+- **Řídká šifra s pevným odstupem:** řetěz od začátku odstavce najde zasazenou 14 ze 14, rukopis žádný ze sedmi rysů; opis od řádku výš 15 až 16 buněk z 54 proti 0 (`scripts/archive/analysis/kralyk_tests.py`). Otevřený zůstává přeskok podle celého slova.
+- **Naibbe s volbou opisovanou od sousedů:** trefí návaznost, jádra (47 %) a slovník (3 203), ne šev (0,005 proti 0,245) ani slova jednou (41 % proti 65 %). Rukopis čtený Greshkovými tabulkami +0,012 bitu, skutečná šifra +0,588 (`scripts/naibbe_tests.py`).
+
 ## Slabé, přepočítává se
 
 Tyhle záporné výsledky četly rukopis před kanonem (rodina `a` řezaná, `ee` a lavice jako glyfy, `t` jako `k`) nebo stály na skóre s2; pořadí přepočtu je v [auditu](../data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md).
@@ -208,10 +215,23 @@ Tyhle záporné výsledky četly rukopis před kanonem (rodina `a` řezaná, `ee
 - Sudoku po stavech: volná záměna glyf → písmeno zvlášť pro každý stav (třída slova, část řádku, znak před, místo ve slově, stránka); proti nule, která drží třídu slova, zisk −0,03 až +0,07 bitu (I113, I115, I117).
 - Stroj podle teorie (I123), jádro jako písmeno nebo slabika (I121), reverzní solver (I125, I126), nápis na f66r kostrou (I130, I131), indikátor a předchozí slovo se skórem s2 (I140).
 
+## Kde testy nevidí
+
+- **Inverzi pravidla:** nahrazená strana v textu není; potvrdit může jen díra v knize, stejná dvojice na dvou místech kola a předpověď z kola na list.
+- **Natočení vnitřního kola řídící méně než desetinu až pětinu slov** (I80); stav závislý na slovech už napsaných (pokus 24); volbu mezi místy téhož znaku (`l` pětkrát ve čtvrtém prstenci); kolo nebo klíč řídící čtvrtinu slov a míň.
+- **Ruku 1** (nejmíň textu, slabý šev; I59). **Znaky k řádkům f66r pod řádkem 66** (devět znaků vedle osmi řádků 73 až 80): nálezy o znaku na okraji na tom visí.
+- Klíč nad celými slovy nebo začátky slov (H17 hlídá koncovky a jádra); kolo po archu; mřížku po arších (E23, E24).
+- **Nula „šev uvnitř odstavce“ nedrží místo v řádku:** stojí na ní F23, F24, I35. Míra „koncovka → další jádro“ je podhodnocená (B 0,082 → 0,112); přepočet dlužný.
+- **Měřítko:** počet měr v rozsahu nepozná text bez pořadí (A46); rozdělení slitých slov je jeden model řezu (A18); jazyky jednou cestou jeden text na skupinu (C15). Konec řádku: změna znaku, nebo jiná slova, nerozhodnutelné (A30).
+
 ## Kde to stojí
 
 Stroj: kolo nastavené pro stránku (počet `e`, počet `i`, jádro) s pamětí na sousední stránku; uvnitř řádku pomalý stav držící dvě až čtyři slova; hrubá třída jdoucí dopředu; jemné počítadlo; šev, který šifra bez stavu nevyrobí (I214). Slovo: typ (~10 bitů) hláskovaný skoro beze zbytku poziční gramatikou, rám + jádro; začátek je zčásti rám (šev), zčásti obsah. Obsah: ne písmeno za písmeno žádnou záměnou latiny, ne písmeno za slovo, ne jádro za písmeno pevným klíčem, ne opis kusů z kola jako tabulky (I140, I182, I188, I197).
 
 Program kola musí projít jiným prstencem (P-A), nehledá znak na prstenci (P-B) a `q` bere jen z `qokar` (P-C). S tím se hledá jeho postup: geometrické hledání se čtením zpět (vlna 1 a popisky slabé; vlny 2 a 3 pod kanonem `sh`+`y` „ne“ pro skoro úplnou šifru v 86 z 306 a 231 z 272 tříd, jinde slabé, I238, I244; vstup na prstenci 4: vlna 2 nepřečetla, „ne“ jen v 11 z 252 tříd, I246, vlna 3 běží; znak u řádku jako otočení vnitřního disku slabé, I245) a interpret v C (síla patra 1 přes losy doběhla, čeká na zápis; od 30. 10. přepis na zpětný chod). Starší „ne“ (teorie, jádro, reverzní solver, síto, nápis na f66r kostrou) četla rukopis před kanonem a přepočítávají se; hrubá síla po programech a síto s cizími kusy do 0,5 rukopis v jeho skutečném režimu nezkoušely (I199).
+
+- **Rámec je [teorie RemoteFox](remotefox_teorie.md).** Pro: pomůcka se stavem schová pořadí a jde číst (I39), na kole jsou znaky z okrajů (I44), konec slova řídí začátek dalšího jen uvnitř řádku (D6), řádek nezačíná jako řádek nad ním (I46), začátek chybí tam, kde by zdvojil znak před sebou (I47). Proti: poslední znak sám tabulkou neotáčí (I36), znak na začátku řádku sám nic nenastavuje u rukou 2 a 3 (I42, I57), pravidlo kořen → koncovka v textu není (I56), doslovné kolo text nepřečte (I32). Nerozhodnutelné: obě kola naráz (I53), otočení lamačem (I54, I58).
+- Celý rámec (vnitřní kolo s nezapsaným nastavením, vnější s rámy a tabulkou švu, snížená abeceda) jako jeden stroj nikdo nepostavil.
+- **Písmeno na slovo s volnou výplní:** vyloučená jen s jednou pevnou tabulkou; padá u rukou 2 a 3 při nejvýš čtvrtině nul (F24, F25, F27). Přeházení slov v řádku je od losování bez paměti nerozlišitelné (F25).
 
 Nejbližší krok: doběhnout vstup na prstenci 4 ve vlně 3 (vlna 2 hotová, I246); od pátku nová VM kola se zpětným chodem; slovo sloupce f66r jako nastavení bloku a který disk nese klíč řádku a který stránky; zapsat sílu interpretu z losů 1 až 10, pak rozlišit dvojčata čtením dalších stránek téhož nastavení (ruka 5: f57r, f66v; popisky); síto s kotvami `q` přepojit na interpret; počet `i` jako instrukce u strojů, které píšou `q`.

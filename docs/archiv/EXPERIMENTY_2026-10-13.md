@@ -2229,7 +2229,7 @@ Meze: jeden text na jazyk (plus pět druhých děl); tři ze šesti jsou bible; 
 
 
 ### Drží čtyři vyloučení šifer i po rozdělení slitých slov?
-Čtyři třídy z tabulky ve [Vlastnostech šifry](SIFRA.md#co-je-jako-sifra-vyloucene) (přeskládání slov a sloupců, výplň, hesla ve zkratce, klíč po stránkách nebo arších) byly vyloučené na textu, jak je psán. Staré skripty se beze změny pustily na opatrně a volně rozděleném textu a pro srovnání na psaném. Že opravdu četly rozdělený text, je vidět na počtech slov (podoba B 27 786 a 28 975 místo 23 188).
+Čtyři třídy z tabulky ve [Vlastnostech šifry](SIFRA_2026-10-13.md#co-je-jako-sifra-vyloucene) (přeskládání slov a sloupců, výplň, hesla ve zkratce, klíč po stránkách nebo arších) byly vyloučené na textu, jak je psán. Staré skripty se beze změny pustily na opatrně a volně rozděleném textu a pro srovnání na psaném. Že opravdu četly rozdělený text, je vidět na počtech slov (podoba B 27 786 a 28 975 místo 23 188).
 
 **Výsledek:** **přeskládání a výplň drží; hesla drží slabě a jen mezi plnými slovy; klíč po arších drží s výhradou.**
 
@@ -2271,7 +2271,7 @@ Nezávislá recenze téhle práce neproběhla.
 
 
 ### Padají pravidelnosti rukopisu samy z šifry, která se srovnává podle posledního znaku?
-Otázka RemoteFox a požadavek z [Provedení](SIFRA.md#provedeni): pravidla nikdo nehlídal, musí z postupu padat sama. Zkoušená šifra: řádek tabulky pro další slovo určuje poslední znak právě napsaného slova, který je vidět na stránce, a každý řádek písma začíná z klidové polohy. Jedenáct strojů nad deseti texty z různých jazyků, 20 000 slov, měřeno [jednou cestou měření](SYSTEM.md) (36 měr, čtyři korpusy). Stroje si z rukopisu berou zásobu tvarů podle četnosti, začátky možné před daným tělem slova a časté poslední znaky; žádnou tabulku „co po čem“. Kontroly: zásoba tvarů bez stavu, postup bez návratu do klidu, zamíchaný vstup.
+Otázka RemoteFox a požadavek z [Provedení](SIFRA_2026-10-13.md#provedeni): pravidla nikdo nehlídal, musí z postupu padat sama. Zkoušená šifra: řádek tabulky pro další slovo určuje poslední znak právě napsaného slova, který je vidět na stránce, a každý řádek písma začíná z klidové polohy. Jedenáct strojů nad deseti texty z různých jazyků, 20 000 slov, měřeno [jednou cestou měření](SYSTEM.md) (36 měr, čtyři korpusy). Stroje si z rukopisu berou zásobu tvarů podle četnosti, začátky možné před daným tělem slova a časté poslední znaky; žádnou tabulku „co po čem“. Kontroly: zásoba tvarů bez stavu, postup bez návratu do klidu, zamíchaný vstup.
 
 **Výsledek:** **šev z postupu padá sám, pořadí řeči ne. Nesedí žádná varianta, nejlepší je nad dosavadními šiframi po řezu.**
 
@@ -3076,7 +3076,7 @@ Skupiny aspoň pěti popisků jedné kresby (62 skupin, 3 117 dvojic): podíl dv
 **Soubory:** `scripts/todo_mechanism.py t7`, `data/todo_mechanism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (T7), FAKTA I27
 
 ### Stojí stejný popisek u stejné věci? (všech 121 opakovaných popisků očima)
-Otázka RemoteFox k podezření na klíč podle stránky ([Vlastnosti šifry, popisky](SIFRA.md#popisky)). Ke každému ze 121 slov, která jsou popiskem aspoň dvakrát (357 výskytů), se vyřízly všechny výskyty ze skenů vedle sebe a prohlédly: co je u popisku nakreslené a jestli jde o stejnou věc, stejný druh, podobnou, nebo úplně jinou. Výřez byl k dispozici u 331 výskytů; 18 chybí (12 na růžicích). Posuzovala jedna čtenářka, ne naslepo.
+Otázka RemoteFox k podezření na klíč podle stránky ([Vlastnosti šifry, popisky](SIFRA_2026-10-13.md#popisky)). Ke každému ze 121 slov, která jsou popiskem aspoň dvakrát (357 výskytů), se vyřízly všechny výskyty ze skenů vedle sebe a prohlédly: co je u popisku nakreslené a jestli jde o stejnou věc, stejný druh, podobnou, nebo úplně jinou. Výřez byl k dispozici u 331 výskytů; 18 chybí (12 na růžicích). Posuzovala jedna čtenářka, ne naslepo.
 
 **Výsledek:** **stejné slovo stojí u úplně jiných věcí u 75 slov ze 121 (62 %); u slov, která jsou popiskem aspoň třikrát, u 39 ze 45 (87 %).**
 

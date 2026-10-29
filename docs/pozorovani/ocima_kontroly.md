@@ -12,7 +12,7 @@ Krátce:
 
 ### Co jsem brala
 
-Farmaceutický oddíl (f88r–f89v2, f99r–f102v2) má v `docs/popisky/` [225 popisků](../../SIFRA.md#popisky): 189 u kusu rostliny, 36 u nádoby. Pět z nich nemá v `data/labels/` obdélník a vypadlo (žádný není opakované slovo).
+Farmaceutický oddíl (f88r–f89v2, f99r–f102v2) má v `docs/popisky/` [225 popisků](../archiv/SIFRA_2026-10-13.md#popisky): 189 u kusu rostliny, 36 u nádoby. Pět z nich nemá v `data/labels/` obdélník a vypadlo (žádný není opakované slovo).
 
 Slov, která tu stojí aspoň dvakrát, je dvanáct. Počítám i slovo uvnitř víceslovného popisku, stejně jako `docs/popisky/SLOVA.md`:
 
