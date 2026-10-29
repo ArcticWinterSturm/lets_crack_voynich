@@ -32,6 +32,7 @@ import numpy as np
 from box.plaintext import latin17
 from box.wheel import readback
 import geo_readback2 as g2
+from box.wheel import machine_spaces
 import geo_readback3 as g3
 import geo_readback2_floor as f2
 from pathlib import Path
@@ -44,32 +45,32 @@ SAMPLE_BATCHES = 8
 SAMPLE_DRAWS = 3
 
 
-def wheel_section(real: g2.Wheel) -> None:
+def wheel_section(real: machine_spaces.Wheel) -> None:
     print("1. Pieces that are q alone on the real wheel (rings 1 and 3, every kind of piece) and what 'piece' writes instead:")
     for ring in (1, 3):
-        for piece in g2.PIECES:
+        for piece in machine_spaces.PIECES:
             table = real.pieces(ring, piece)
             for entry, readings in enumerate(table.readings):
-                if all(g2.q_only(r) for r in readings):
+                if all(machine_spaces.q_only(r) for r in readings):
                     print(f"   ring {ring} {piece:6} {float(table.lo[entry]):.2f}-{float(table.hi[entry]):.2f} deg: {readings} -> {real.beyond_q(ring, piece, entry)} (the next piece {table.readings[entry + 1]} at {float(table.lo[entry + 1]):.2f}-{float(table.hi[entry + 1]):.2f}, q dropped)")
 
 
-def direction_section(real: g2.Wheel) -> None:
+def direction_section(real: machine_spaces.Wheel) -> None:
     print("\n2. Which way the line runs over ring 1 when the disc turns on by one row item (sigma + sense, the letter's place kept; thread, every cell), and where the line cuts a piece that is q alone (before; cells of 68 x 17 with an output ring 1):")
-    for name, geo in g2.GEOMETRIES.items():
+    for name, geo in machine_spaces.GEOMETRIES.items():
         if name == "NONE":
             continue
-        for r1beak in g2.R1BEAKS if geo.pointer == 1 else (308,):
+        for r1beak in machine_spaces.R1BEAKS if geo.pointer == 1 else (308,):
             psis, _ = real.angles(geo, "thread", 1, r1beak)
             moves = []
-            for sigma in range(g2.NPOS):
-                after = (sigma + geo.sense) % g2.NPOS
-                for offset in range(g2.NPLACE):
-                    place = (sigma + offset) % g2.NPLACE
-                    moved = float(psis[0][after, (place - after) % g2.NPLACE]) - float(psis[0][sigma, offset])
+            for sigma in range(machine_spaces.NPOS):
+                after = (sigma + geo.sense) % machine_spaces.NPOS
+                for offset in range(machine_spaces.NPLACE):
+                    place = (sigma + offset) % machine_spaces.NPLACE
+                    moved = float(psis[0][after, (place - after) % machine_spaces.NPLACE]) - float(psis[0][sigma, offset])
                     moves.append((moved + 180) % 360 - 180)
             moves = np.array(moves)
-            cells = {shape: sum(g2.q_only(real.cut_piece(g2.Batch("letter", shape, "before", "none", name, "r1", r1beak=r1beak), 1, s, o)) for s in range(g2.NPOS) for o in range(g2.NPLACE)) for shape in readback.SHAPES}
+            cells = {shape: sum(machine_spaces.q_only(real.cut_piece(machine_spaces.Batch("letter", shape, "before", "none", name, "r1", r1beak=r1beak), 1, s, o)) for s in range(machine_spaces.NPOS) for o in range(machine_spaces.NPLACE)) for shape in readback.SHAPES}
             beak = "" if r1beak == 308 else f"/{r1beak}"
             print(f"   {name + beak:9} ring 1 {'turns' if geo.moves(1) else 'stands with the row'}, sense {geo.sense:+d}: the line over ring 1 moves to larger angles in {int((moves > 0.01).sum())} cells, smaller in {int((moves < -0.01).sum())}, not at all in {int((np.abs(moves) <= 0.01).sum())} (median {np.median(moves):+.2f} deg); cells cutting q alone: " + ", ".join(f"{shape} {n}" for shape, n in cells.items()))
 
@@ -79,11 +80,11 @@ def power_machines(wave: int):
     if wave == 2:
         classes = g2.power_classes("2aq")
         for c in range(len(classes)):
-            members = [b for b in g2.space_batches("2aq") if g2.power_class(b) == classes[c]]
+            members = [b for b in machine_spaces.space_batches("2aq") if g2.power_class(b) == classes[c]]
             for r in range(g2.POWER_REPLICATES):
                 rng = random.Random(f"{g2.SEED} power 2aq {c} {r}")
                 batch = rng.choice(members)
-                yield c, r, g2.Machine(batch, rng.choice(g2.space_members("2aq", batch.geometry))), rng
+                yield c, r, machine_spaces.Machine(batch, rng.choice(machine_spaces.space_members("2aq", batch.geometry))), rng
         return
     classes = g3.power_classes()
     for c in range(len(classes)):
@@ -91,14 +92,14 @@ def power_machines(wave: int):
         for r in range(g2.POWER_REPLICATES):
             rng = random.Random(f"{g3.SEED} power {c} {r}")
             batch = rng.choice(members)
-            yield c, r, g2.Machine(batch, rng.choice(g3.space_members(batch.geometry))), rng
+            yield c, r, machine_spaces.Machine(batch, rng.choice(g3.space_members(batch.geometry))), rng
 
 
 def census_section(world: readback.World, page: readback.Page, progress: report.Progress) -> None:
     print("\n3. Every power plant of both waves (geo_readback2c_2aq_power / geo_readback3b_3aq_power, their machines, keys and Latin):")
     for wave in (2, 3):
-        wheel = g2.Wheel(world.real) if wave == 2 else g3.Wheel3(world.real)
-        writer = g2.write if wave == 2 else g3.write
+        wheel = machine_spaces.Wheel(world.real) if wave == 2 else g3.Wheel3(world.real)
+        writer = machine_spaces.write if wave == 2 else g3.write
         counts = collections.Counter()
         for c, r, machine, rng in power_machines(wave):
             skip = 2000 + 9000 * (r + 1) + 37 * c
@@ -159,7 +160,7 @@ def first_change(old_log: list, new_log: list, qonly: str) -> int | None:
     return None
 
 
-def forget(wheel: g2.Wheel) -> None:
+def forget(wheel: machine_spaces.Wheel) -> None:
     """The writer's caches of a wheel (a cell a key; thousands of batches would hold them all)."""
     wheel._written.clear()
     for produced in getattr(wheel, "_produced", {}).values():
@@ -168,17 +169,17 @@ def forget(wheel: g2.Wheel) -> None:
 
 def reading_section(world: readback.World, page: readback.Page, progress: report.Progress) -> None:
     print(f"\n4. The reading of f66r and of Timm's five seeds (timm4 has a bare q, every seed q inside words) under each value against the legacy reader, every key, the real wheel and the batch's first {SAMPLE_DRAWS} dealt wheels: excess = real - mean of the dealt; the floor F = the largest excess over the seeds. {SAMPLE_BATCHES} batches of 2aq with the piece before (the only kind that cuts q alone, on some wheel) and {SAMPLE_BATCHES // 2} with whole / after, evenly over the space:")
-    real = g2.Wheel(world.real)
+    real = machine_spaces.Wheel(world.real)
     dealt = g2.DealtWheels(real)
     texts = {"f66r": page} | {name: page.with_lines(readback.timm_lines(page, random.Random(g2.SEED + seed))) for name, seed in g2.TIMMS.items()}
     readers = {value: g2.Reader(world, anchor=True, qonly=value) for value in VALUES}
-    before = [b for b in g2.space_batches("2aq") if b.piece == "before"]
-    other = [b for b in g2.space_batches("2aq") if b.piece != "before"]
+    before = [b for b in machine_spaces.space_batches("2aq") if b.piece == "before"]
+    other = [b for b in machine_spaces.space_batches("2aq") if b.piece != "before"]
     samples = {"before": before[:: len(before) // SAMPLE_BATCHES][:SAMPLE_BATCHES], "whole / after": other[:: len(other) // (SAMPLE_BATCHES // 2)][: SAMPLE_BATCHES // 2]}
     for label, batches in samples.items():
         found = {value: {"same f66r": 0, "same timm": 0, "f66r": 0.0, "floor": 0.0} for value in g2.QONLY}
         for batch in batches:
-            members = list(g2.space_members("2aq", batch.geometry))
+            members = list(machine_spaces.space_members("2aq", batch.geometry))
             wheels = [real] + [dealt.draw(batch, k) for k in range(1, SAMPLE_DRAWS + 1)]
             excess = {}
             for value in VALUES:
@@ -200,9 +201,9 @@ def reading_section(world: readback.World, page: readback.Page, progress: report
 
 
 @functools.cache
-def affected() -> list[g2.Batch]:
-    real = g2.real_wheel()
-    return [b for b in g2.space_batches("2aq") if b.piece == "before" and any(g2.q_only(real.cut_piece(b, 1, s, o)) for s in range(g2.NPOS) for o in range(g2.NPLACE))]
+def affected() -> list[machine_spaces.Batch]:
+    real = machine_spaces.real_wheel()
+    return [b for b in machine_spaces.space_batches("2aq") if b.piece == "before" and any(machine_spaces.q_only(real.cut_piece(b, 1, s, o)) for s in range(machine_spaces.NPOS) for o in range(machine_spaces.NPLACE))]
 
 
 def anchored_floor() -> np.ndarray:
@@ -227,7 +228,7 @@ def strong_picks(floor: np.ndarray, world: readback.World, page: readback.Page, 
         rows += json.loads(path.read_text())["plants"]
     rows.sort(key=lambda p: -(p["excess"] - floor[p["machine"]]))
     machines = {(c, r): machine for c, r, machine, _ in power_machines(2)}
-    real = g2.Wheel(world.real)
+    real = machine_spaces.Wheel(world.real)
     picks: dict[str, list] = {unit: [] for unit in readback.UNITS_IN}
     for p in rows:
         machine = machines[(p["class"], p["replicate"])]
@@ -237,7 +238,7 @@ def strong_picks(floor: np.ndarray, world: readback.World, page: readback.Page, 
         log: list = []
         plain = [(letter,) for letter in world.lm.letters_of(latin17.PLANT_TEXT, (1 if unit == "verbose" else 8) * page.size, skip=2000 + 9000 * (p["replicate"] + 1) + 37 * p["class"])]
         kwargs = {} if unit == "verbose" else {"lengths": [len(readback.Page.canonical(word)) for word in page.words]}
-        g2.write(page, real, machine, plain, pieces_log=log, anchor=True, **kwargs)
+        machine_spaces.write(page, real, machine, plain, pieces_log=log, anchor=True, **kwargs)
         if any(not piece for cut in log for piece in cut):
             picks[unit].append((p["class"], p["replicate"]))
         forget(real)
@@ -249,7 +250,7 @@ def power_section(world: readback.World, page: readback.Page, progress: report.P
     picks = strong_picks(floor, world, page)
     print(f"\n5. Power plants of 2aq (geo_readback2c's legacy power: the plants with a piece that is q alone that cleared T + 50 by the most, per unit) written and read by their own machine under each value, and each read by the machine of a plant of the other unit (negative); excess over the 10 dealt wheels less the machine's Timm floor against T + 50 = {THRESHOLD_2AQ} (geo_readback2c_run.txt):")
     plants = {(c, r): (machine, rng) for c, r, machine, rng in power_machines(2) if (c, r) in picks}
-    real = g2.Wheel(world.real)
+    real = machine_spaces.Wheel(world.real)
     dealt = g2.DealtWheels(real, keep=20)
     for value in g2.QONLY:
         reader = g2.Reader(world, anchor=True, qonly=value)
@@ -257,8 +258,8 @@ def power_section(world: readback.World, page: readback.Page, progress: report.P
         for c, r in picks:
             machine, _ = plants[(c, r)]
             rng = random.Random(f"{g2.SEED} power 2aq {c} {r}")
-            rng.choice([b for b in g2.space_batches("2aq") if g2.power_class(b) == g2.power_classes("2aq")[c]])
-            rng.choice(g2.space_members("2aq", machine.batch.geometry))
+            rng.choice([b for b in machine_spaces.space_batches("2aq") if g2.power_class(b) == g2.power_classes("2aq")[c]])
+            rng.choice(machine_spaces.space_members("2aq", machine.batch.geometry))
             texts[(c, r)] = g2.plant(page, world, machine, rng, skip=2000 + 9000 * (r + 1) + 37 * c, anchor=True, qonly=value)[0]
         for i, key in enumerate(picks):
             for label, (machine, _) in (("own", plants[key]), ("foreign", plants[picks[(i + len(picks) // 2) % len(picks)]])):
@@ -277,7 +278,7 @@ def main() -> None:
     args = p.parse_args()
     world = readback.World.build()
     page = readback.Page.of_f66r()
-    real = g2.Wheel(world.real)
+    real = machine_spaces.Wheel(world.real)
     total = 10 * (len(g2.power_classes("2aq")) + len(g3.power_classes())) + SAMPLE_BATCHES + SAMPLE_BATCHES // 2 + 2 * 2 * 4
     progress = report.Progress(report.job_name(), total=total, part="qonly", unit="step")
     print(__doc__.split("\n\n")[0] + "\n")

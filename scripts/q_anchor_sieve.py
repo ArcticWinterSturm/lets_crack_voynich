@@ -62,7 +62,7 @@ import wheel_vm as vm
 from box.plaintext import latin17
 from box.score import search_result
 from box.wheel import readback
-import geo_readback2 as g2
+from box.wheel import machine_spaces
 
 from box import report
 from box import control
@@ -115,7 +115,7 @@ def qokar_geometry(table: readback.WheelTable) -> str:
     return (
         f"qokar on ring 1: {item.start:.2f}-{item.end:.2f} deg ({units}); the only q of rings 0-5\n"
         f"row items (ring 2) whose middle stands on qokar: {', '.join(f'{k} ({table.rowmid[k]:.2f})' for k in rows)}\n"
-        f"beaks: ring 4 {table.beak4:.2f}, ring 3 {table.beak3:.2f}, ring 1 {', '.join(f'{v:.2f}' for v in g2.r1beak_angles().values())}"
+        f"beaks: ring 4 {table.beak4:.2f}, ring 3 {table.beak3:.2f}, ring 1 {', '.join(f'{v:.2f}' for v in machine_spaces.r1beak_angles().values())}"
     )
 
 
@@ -129,17 +129,17 @@ def wave1_classes() -> list[Klass]:
     return [Klass("wave 1", ("ring 3 (+ ring 4 glyph)", shape, piece), n, 0) for (shape, piece), n in sorted(out.items())]
 
 
-def wave2_q_cells(wheel: g2.Wheel, batch: g2.Batch) -> int:
+def wave2_q_cells(wheel: machine_spaces.Wheel, batch: machine_spaces.Batch) -> int:
     if 1 not in {batch.ring(0), batch.ring(1)}:
         return 0
     return sum("q" in wheel.written(batch, 1, s, o)[0] for s in range(NPOS) for o in range(NPLACE))
 
 
-def wave2_classes(wheel: g2.Wheel, progress: report.Progress) -> list[Klass]:
+def wave2_classes(wheel: machine_spaces.Wheel, progress: report.Progress) -> list[Klass]:
     grouped: dict[tuple, list[int]] = defaultdict(lambda: [0, 0])
-    for space in g2.SPACES:
-        for batch in g2.space_batches(space):
-            members = len(g2.space_members(space, batch.geometry))
+    for space in machine_spaces.SPACES:
+        for batch in machine_spaces.space_batches(space):
+            members = len(machine_spaces.space_members(space, batch.geometry))
             beak = f" r1beak {batch.r1beak}" if batch.geo.pointer == 1 else ""
             key = (space, batch.output, batch.geometry + beak, batch.shape, batch.piece)
             cells = wave2_q_cells(wheel, batch)
@@ -159,7 +159,7 @@ def human_cells(view: vm.View, axes: dict) -> np.ndarray:
     shift = 34 if axes["counter"] == "opposite" else 0
     for p, o in itertools.product(range(NPOS), range(NPLACE)):
         place = (p + o) % NPLACE
-        q = p if axes["place16"] == "beak" and place == g2.PLACE16 else p + o
+        q = p if axes["place16"] == "beak" and place == machine_spaces.PLACE16 else p + o
         d = (q + shift) % NPOS
         glyph = view.pick_glyph[d] if axes["counter"] == "glyph" else None
         out[p, o] = ((glyph,) if glyph else ()) + tuple(view.pick[d])
@@ -212,20 +212,20 @@ def latin_letters(n: int, rng: random.Random) -> list[int]:
     return letters[start : start + n]
 
 
-def forward_wave2(wheel: g2.Wheel, page: readback.Page, rng: random.Random, progress: report.Progress) -> dict[str, list[int]]:
+def forward_wave2(wheel: machine_spaces.Wheel, page: readback.Page, rng: random.Random, progress: report.Progress) -> dict[str, list[int]]:
     """Known answer for wave 2: sampled machines written on f66r's words from Latin; [machines, with q, q words, words]."""
     lengths = [len(readback.Page.canonical(w)) for w in page.words]
     out: dict[str, list[int]] = defaultdict(lambda: [0, 0, 0, 0])
-    for space in g2.SPACES:
-        batches = list(g2.space_batches(space))
-        by_status: dict[bool, list[g2.Batch]] = defaultdict(list)
+    for space in machine_spaces.SPACES:
+        batches = list(machine_spaces.space_batches(space))
+        by_status: dict[bool, list[machine_spaces.Batch]] = defaultdict(list)
         for batch in batches:
             by_status[wave2_q_cells(wheel, batch) > 0].append(batch)
         for status, pool in by_status.items():
             for batch in rng.sample(pool, min(FORWARD_SAMPLE, len(pool))):
-                member = rng.choice(g2.space_members(space, batch.geometry))
+                member = rng.choice(machine_spaces.space_members(space, batch.geometry))
                 plain = [(x,) for x in latin_letters(4 * sum(lengths), rng)]
-                words = g2.write(page, wheel, g2.Machine(batch, member), plain, lengths=lengths)
+                words = machine_spaces.write(page, wheel, machine_spaces.Machine(batch, member), plain, lengths=lengths)
                 q = sum("q" in w for w in words)
                 row = out[f"wave 2 {space} {'q' if status else 'never'}"]
                 row[0] += 1
@@ -290,7 +290,7 @@ def summary(name: str, classes: list[Klass]) -> str:
 def writers(args: argparse.Namespace) -> None:
     rng = random.Random(SEED)
     table = readback.WheelTable.real()
-    wheel = g2.Wheel(table)
+    wheel = machine_spaces.Wheel(table)
     words, with_q, hands, first = q_share()
     text = sources.pages()
     print(sources.banner(text))
@@ -300,7 +300,7 @@ def writers(args: argparse.Namespace) -> None:
     print(f"words of paragraphs with q: {with_q} of {words} ({with_q / words:.1%}); first q at unit 0 / 1 / 2 / 3+: {first[0]} / {first[1]} / {first[2]} / {first[3]}")
     print("per hand (q words / words): " + ", ".join(f"{h} {q}/{n} ({q / n:.1%})" for h, (q, n) in hands.items()))
     print()
-    batches = sum(len(g2.space_batches(s)) for s in g2.SPACES)
+    batches = sum(len(machine_spaces.space_batches(s)) for s in machine_spaces.SPACES)
     live = sum(1 for _ in vm.human_space())
     progress = report.Progress(report.job_name(), total=batches + live + 2 * 2 * FORWARD_SAMPLE * 2 + 2 * 4 * FORWARD_SAMPLE, part="writers")
     w1 = wave1_classes()
@@ -311,7 +311,7 @@ def writers(args: argparse.Namespace) -> None:
     print()
     print("Wave 2 (geo_readback2): output ring per letter (letter unit: its order in the word; verbose: the word's order in the line)")
     print(summary("wave 2, both spaces", w2))
-    for space in g2.SPACES:
+    for space in machine_spaces.SPACES:
         print(summary(f"wave 2 space {space}", [k for k in w2 if k.key[0] == space]))
     by_route: dict[tuple, list[int]] = defaultdict(lambda: [0, 0])
     for k in w2:
@@ -393,7 +393,7 @@ def shift_move(c: int) -> tuple[int, ...]:
     return tuple((s + c) % NPOS for s in range(NPOS))
 
 
-def wave2_kin(wheel: g2.Wheel, batch: g2.Batch, members: int) -> Kin:
+def wave2_kin(wheel: machine_spaces.Wheel, batch: machine_spaces.Batch, members: int) -> Kin:
     pieces = tuple(frozenset(p for o in range(NPLACE) if "q" in (p := wheel.written(batch, 1, s, o)[0])) for s in range(NPOS))
     sense = batch.sense
     if batch.step == "running":
@@ -405,11 +405,11 @@ def wave2_kin(wheel: g2.Wheel, batch: g2.Batch, members: int) -> Kin:
     return Kin("wave 2", label, members, batch.unit, batch.output, move, pieces, cipher, sense if cipher else 0)
 
 
-def wave2_kins(wheel: g2.Wheel) -> tuple[list[Kin], Counter]:
+def wave2_kins(wheel: machine_spaces.Wheel) -> tuple[list[Kin], Counter]:
     """Wave 2's machines with a pointer per word free of the plain text, and how the q writers of 2a split by coverage."""
     out, coverage = [], Counter()
-    for batch in g2.space_batches("2a"):
-        members = len(g2.space_members("2a", batch.geometry))
+    for batch in machine_spaces.space_batches("2a"):
+        members = len(machine_spaces.space_members("2a", batch.geometry))
         if not wave2_q_cells(wheel, batch):
             continue
         if batch.step not in WAVE2_WORD_STEPS[batch.unit]:
@@ -645,7 +645,7 @@ def human_plant(world: readback.World, shape: list[list[tuple]], axes: dict, rng
     return out, beaks, made
 
 
-def wave2_plant(world: readback.World, wheel: g2.Wheel, shape: list[list[tuple]], batch: g2.Batch, rng: random.Random, foreign: float) -> tuple[list[list[tuple]], list[int]]:
+def wave2_plant(world: readback.World, wheel: machine_spaces.Wheel, shape: list[list[tuple]], batch: machine_spaces.Batch, rng: random.Random, foreign: float) -> tuple[list[list[tuple]], list[int]]:
     """
     A plant written by geo_readback2.write (the scribe inside, so the cipher-driven step sees the word as written):
     every line's sign drawn from the row's first quarter, rule place, line setting, so the pointer at a line's start
@@ -654,7 +654,7 @@ def wave2_plant(world: readback.World, wheel: g2.Wheel, shape: list[list[tuple]]
     lines = [[frozenset({w[0]}) for w in line] for line in shape]
     signs = [rng.choice([k for k in wheel.table.rowkey[:NPLACE] if k and wheel.table.place_of(k) is not None]) for _ in lines]
     page = readback.Page(lines, list(range(len(lines))), signs, [[k] for k in range(len(lines))])
-    member = g2.Member("line", "place", "next", 1, rng.randrange(NPLACE))
+    member = machine_spaces.Member("line", "place", "next", 1, rng.randrange(NPLACE))
     lengths = [len(readback.Page.canonical(w)) for w in page.words]
     spec = control.PlantSpec(phi=0.0, errors=readback.ERR, foreign=foreign)
     plain = [(x,) for x in latin_letters(4 * sum(lengths), rng)]
@@ -664,8 +664,8 @@ def wave2_plant(world: readback.World, wheel: g2.Wheel, shape: list[list[tuple]]
         clean.append(word)
         return control.plant.scribe((), word, world.book, spec, rng) if word else word
 
-    written = g2.write(page, wheel, g2.Machine(batch, member), plain, scribe=scribe, lengths=lengths)
-    reset, _, _ = g2.events(page, wheel.table, batch, member)
+    written = machine_spaces.write(page, wheel, machine_spaces.Machine(batch, member), plain, scribe=scribe, lengths=lengths)
+    reset, _, _ = machine_spaces.events(page, wheel.table, batch, member)
     out, at, starts, made = [], 0, [], set()
     for n, line in enumerate(lines):
         starts.append(int(reset[at]))
@@ -676,7 +676,7 @@ def wave2_plant(world: readback.World, wheel: g2.Wheel, shape: list[list[tuple]]
     return out, starts, made
 
 
-PLANT_W2 = g2.Batch("letter", "thread", "before", "cipherlast", "T34", "r1")
+PLANT_W2 = machine_spaces.Batch("letter", "thread", "before", "cipherlast", "T34", "r1")
 PLANT_AXES = {"discs": "12|34", "input": "row", "quarters": "none", "direction": 1, "counter": "same", "output": "ring1", "piece": "before", "shape": "thread", "step": "+1 word", "place16": "copy", "count": "none", "unit": "letter"}
 PLANTS = (("plant1", "+1 word", 0.0), ("plant17", "+17 word", 0.0), ("plant17F", "+17 word", readback.FOREIGN))
 
@@ -700,7 +700,7 @@ def true_setting_kept(sieve: Sieve, kin: int, lines: list[list[tuple]], beaks: l
 def kinematic(args: argparse.Namespace) -> None:
     rng = random.Random(SEED)
     table = readback.WheelTable.real()
-    wheel = g2.Wheel(table)
+    wheel = machine_spaces.Wheel(table)
     texts, banner = manuscript_lines()
     print(banner)
     print("q_anchor_sieve kinematic: q words as anchors of the pointer, machines whose pointer per word is free of the plain text (step 2)")

@@ -2,11 +2,13 @@ import sys
 import json
 import shlex
 import pytest
-from box import job
+import box.job
 import lamac_queue
 import label_readback as lr
 from pathlib import Path
 from collections import Counter
+
+from box.wheel import readback
 
 
 def test_first_glyph_takes_ch_sh_and_numbered_signs_whole():
@@ -38,7 +40,7 @@ def test_label_pages_are_lines_of_one_word_with_the_first_glyph_as_the_sign():
     assert page.size == 40 and all(len(line) == 1 for line in page.lines)
     assert page.blocks == [[k, k] for k in range(40)] and len(page.row_sign) == 40
     whole = lr.label_pages("whole", ("2",), 40)["2"]
-    assert any(len(lr.gr.Page.canonical(a)) > len(lr.gr.Page.canonical(b)) for a, b in zip(whole.words, page.words))
+    assert any(len(readback.Page.canonical(a)) > len(readback.Page.canonical(b)) for a, b in zip(whole.words, page.words))
 
 
 class Store:
@@ -68,11 +70,11 @@ def test_run_as_the_runner_launches_it_saves_and_pushes_the_finished_checkpoint(
     job = shlex.split(line)
     name = lamac_queue.job_name(job)
     store = Store()
-    monkeypatch.setattr(job, "remote_store", lambda: store)
-    monkeypatch.setattr(lr.gr, "BATCHES", lr.gr.BATCHES[:1])
-    monkeypatch.setattr(lr.gr, "MACHINES", lr.gr.MACHINES[: len(lr.gr.MEMBERS)])
+    monkeypatch.setattr(box.job, "remote_store", lambda: store)
+    monkeypatch.setattr(readback, "BATCHES", readback.BATCHES[:1])
+    monkeypatch.setattr(readback, "MACHINES", readback.MACHINES[: len(readback.MEMBERS)])
     for constant, value in (("LANG_LETTERS", 2000), ("LANG_MIN_LETTERS", 2000), ("LANG_CHARACTERS", 20_000), ("LANG_TOP", 2)):
-        monkeypatch.setattr(lr.gr, constant, value)
+        monkeypatch.setattr(readback, constant, value)
     monkeypatch.setattr(sys, "argv", ["label_readback.py", *job[1:], "--checkpoint", f"checkpoints/{name}.json"])
     monkeypatch.chdir(tmp_path)
     lr.main()

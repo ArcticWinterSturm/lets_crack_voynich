@@ -65,7 +65,7 @@ import argparse
 import itertools
 import numpy as np
 from box.plaintext import latin17
-import geo_readback2 as g2
+from box.wheel import machine_spaces
 import icount_instruction as ic
 
 from box import report
@@ -428,8 +428,8 @@ def rule_of(reading: str, rule: str) -> control.Rule:
     )
 
 
-VERBOSE = {r: g2.Batch(unit="verbose", shape="thread", piece="whole", step="none", geometry="T34", output=f"r{r}") for r in (1, 3)}
-CORE = {r: g2.Batch(unit="letter", shape="thread", piece="whole", step="none", geometry="T34", output=f"r{r}") for r in (1, 3)}
+VERBOSE = {r: machine_spaces.Batch(unit="verbose", shape="thread", piece="whole", step="none", geometry="T34", output=f"r{r}") for r in (1, 3)}
+CORE = {r: machine_spaces.Batch(unit="letter", shape="thread", piece="whole", step="none", geometry="T34", output=f"r{r}") for r in (1, 3)}
 
 
 @dataclass
@@ -444,25 +444,25 @@ class Base:
 
 def write_base(layout: list[tuple[str, list[int]]], letters: list[int], rng: random.Random) -> list[Base]:
     """Wave 2's machine over the hand's layout: verbose (ring 4 glyph in front), thread, whole, T34, out alt13 / alt31 drawn per page."""
-    cells = g2.real_wheel()
+    cells = machine_spaces.real_wheel()
     out, at = [], 0
     for page, lengths in layout:
-        sigma, origin = rng.randrange(g2.NPOS), rng.randrange(g2.NPLACE)
+        sigma, origin = rng.randrange(machine_spaces.NPOS), rng.randrange(machine_spaces.NPLACE)
         first = rng.choice((1, 3))
         ring_before = None
         for k, length in enumerate(lengths):
             for n in range(length):
                 ring = first if n % 2 == 0 else 4 - first
-                place = (origin + letters[at % len(letters)]) % g2.NPLACE
+                place = (origin + letters[at % len(letters)]) % machine_spaces.NPLACE
                 at += 1
-                offset = (place - sigma) % g2.NPLACE
+                offset = (place - sigma) % machine_spaces.NPLACE
                 full, _ = cells.written(VERBOSE[ring], ring, sigma, offset)
                 core, _ = cells.written(CORE[ring], ring, sigma, offset)
                 prefix = len(full) - len(core)
                 starts = ((0, 4, ring_before), (1, ring, 4)) if prefix else ((0, ring, ring_before),)
                 out.append(Base(page, k, full, starts))
                 ring_before = ring
-                sigma = (sigma + 1) % g2.NPOS
+                sigma = (sigma + 1) % machine_spaces.NPOS
     return out
 
 

@@ -46,6 +46,7 @@ from box.plaintext import latin17
 from box.score import search_result
 from box.wheel import readback
 import geo_readback2 as g2
+from box.wheel import machine_spaces
 from pathlib import Path
 from collections import Counter
 
@@ -53,28 +54,28 @@ from box import control
 from box import sources
 from geo_readback2 import EDGE_FLOOR
 from geo_readback2 import FAMILIES
-from geo_readback2 import GEOMETRIES
+from box.wheel.machine_spaces import GEOMETRIES
 from geo_readback2 import MARGIN
 from geo_readback2 import MEANING
-from geo_readback2 import Machine
+from box.wheel.machine_spaces import Machine
 from geo_readback2 import PLANTS
 from geo_readback2 import POWER_LINE
 from geo_readback2 import READ_TOP
 from geo_readback2 import Reader
-from geo_readback2 import SPACES
-from geo_readback2 import SPACE_GEOMETRIES
+from box.wheel.machine_spaces import SPACES
+from box.wheel.machine_spaces import SPACE_GEOMETRIES
 from geo_readback2 import TIMMS
-from geo_readback2 import Wheel
+from box.wheel.machine_spaces import Wheel
 from geo_readback2 import decode
 from geo_readback2 import decode_array
-from geo_readback2 import equivalents
+from box.wheel.machine_spaces import equivalents
 from geo_readback2 import machine_at
 from geo_readback2 import machine_index
 from geo_readback2 import make_text
 from geo_readback2 import null_wheel
 from geo_readback2 import power_classes
 from geo_readback2 import sieve_writers
-from geo_readback2 import space_batches
+from box.wheel.machine_spaces import space_batches
 from geo_readback2 import space_size
 from geo_readback2 import used_size
 
@@ -233,14 +234,14 @@ def index_files(paths: list[str], verdict: str = "2aq") -> tuple[dict, dict, dic
         if not record.get("finished"):
             raise ValueError(f"{path}: not finished")
         space = record.get("space")
-        if (space in g2.SPACE_INPUT) != (verdict in g2.SPACE_INPUT) or (verdict in g2.SPACE_INPUT and space != verdict):
-            raise ValueError(f"{path}: a checkpoint of space {space}, not of the verdict {verdict}'s (input {g2.SPACE_INPUT.get(verdict, 2)})")
+        if (space in machine_spaces.SPACE_INPUT) != (verdict in machine_spaces.SPACE_INPUT) or (verdict in machine_spaces.SPACE_INPUT and space != verdict):
+            raise ValueError(f"{path}: a checkpoint of space {space}, not of the verdict {verdict}'s (input {machine_spaces.SPACE_INPUT.get(verdict, 2)})")
         registration_of[path] = str(record.get("registration"))
         sources_of[path] = record.get("sources")
         mode = record.get("mode", "run")
         if mode == "power":
             qonly = record.get("qonly")
-            phase_of[path] = "A" if record["space"] not in g2.SUBSPACES else "A2" if qonly is None else "A3"
+            phase_of[path] = "A" if record["space"] not in machine_spaces.SUBSPACES else "A2" if qonly is None else "A3"
             power_records.setdefault(record["space"] if qonly is None else (record["space"], qonly), []).extend(record["plants"])
         elif mode == "sieve":
             phase_of[path] = "A"
@@ -315,7 +316,7 @@ def merge(args: argparse.Namespace) -> None:
     the sieve of the q writers, the winner's structure column, the eyes.
     """
     page = readback.Page.of_f66r()
-    entered = args.space in g2.SPACE_INPUT
+    entered = args.space in machine_spaces.SPACE_INPUT
     box = control.Control("geo_readback2_floor" + (f" {args.space}" if entered else ""), RULE, measure, seed=g2.SEED, script=__file__)
     searches, power_records, sieve_records, beside_record = index_files(args.files, args.space)
     sizes = f"{args.space} {space_size(args.space)} (the letter on ring 4)" if entered else f"2a {space_size('2a')}, 2b {space_size('2b')}, 2aq {space_size('2aq')}"
@@ -352,7 +353,7 @@ def merge(args: argparse.Namespace) -> None:
         print(power_report(space, power_records[space], threshold, None, floors[space]))
         print(sieve_report(space, sieve_records[space], None))
     for space in (args.space,):
-        base = g2.SUBSPACES[space]
+        base = machine_spaces.SUBSPACES[space]
         print(f"\n{'=' * 30} VERDICT {space}: the q writers of {base}, {len(space_batches(space))} batches, {space_size(space)} machines {'=' * 30}")
         floor_used, null_max = anchor_floor(box, space, searches, args.limit)
         plant_excess = {}
@@ -382,7 +383,7 @@ def merge(args: argparse.Namespace) -> None:
             print(top_table(found, space, None, floor_used))
             print(languages_report(found, space))
         threshold = (max(null_max) if null_max else math.nan) + MARGIN
-        q_plants = [p for p in power_records[base] if g2.writes_q(machine_at(base, p["machine"]).batch)]
+        q_plants = [p for p in power_records[base] if machine_spaces.writes_q(machine_at(base, p["machine"]).batch)]
         anchored = power_records[space]
         qonly_tables = {qonly: power_records[(space, qonly)] for qonly in g2.QONLY if power_records.get((space, qonly))}
         if qonly_tables:
@@ -404,7 +405,7 @@ def merge(args: argparse.Namespace) -> None:
         else:
             print(f"{space} power: the {len(q_plants)} of {len(power_records[base])} power plants of {base} whose machine writes q")
             print(power_report(base, q_plants, threshold, manuscript_holds, floors[base]))
-        q_writers = [w for w in sieve_records[base] if g2.writes_q(sieve_writers(base)[w["writer"]][0])]
+        q_writers = [w for w in sieve_records[base] if machine_spaces.writes_q(sieve_writers(base)[w["writer"]][0])]
         print(f"{space} sieve: the q writers of {base}")
         print(sieve_report(base, q_writers, found))
         if winner is not None:

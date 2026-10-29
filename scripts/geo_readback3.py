@@ -86,6 +86,7 @@ from box.plaintext import latin17
 from box.score import search_result
 from box.wheel import readback
 import geo_readback2 as g2
+from box.wheel import machine_spaces
 from pathlib import Path
 from collections import Counter
 from dataclasses import dataclass
@@ -94,8 +95,8 @@ from box import control
 from box import report
 from box import sources
 
-NPOS = g2.NPOS
-NPLACE = g2.NPLACE
+NPOS = machine_spaces.NPOS
+NPLACE = machine_spaces.NPLACE
 SEED = 2710
 SPACE = "3aq"
 BASE = "2aq"
@@ -104,7 +105,7 @@ SOURCES = ("state", "place")
 CLICKS = (1, NPLACE)
 COUNTS = (1, 2, 3)
 OLD_STEPS = ("none", *readback.WORD_STEPS)
-A_FAMILY = g2.A_FAMILY
+A_FAMILY = machine_spaces.A_FAMILY
 MARGIN = g2.MARGIN
 READ_LINE = g2.READ_LINE
 POWER_LINE = g2.POWER_LINE
@@ -121,7 +122,7 @@ STEP_VALUES = tuple(
 
 
 @dataclass(frozen=True)
-class Batch3(g2.Batch):
+class Batch3(machine_spaces.Batch):
     """
     A batch of wave 2 with a count step: what the count counts (i of the a family, e), what sets it (source), the
     click of the turn (row items a count) and, for icount_nr, which ending turns with the sense (nr). Step none: the
@@ -141,9 +142,9 @@ class Batch3(g2.Batch):
         return f"{self.unit} {self.shape} {self.piece} step {self.step} [{self.count} from {self.source}{nr}{turn}] {self.geometry}{beak}{entry} out {self.output}"
 
 
-def drawn(batch: g2.Batch) -> g2.Batch:
+def drawn(batch: machine_spaces.Batch) -> machine_spaces.Batch:
     """The wave 2 batch with the same lines and pieces (step none, the count as drawn)."""
-    return g2.Batch(batch.unit, batch.shape, batch.piece, "none", batch.geometry, batch.output, batch.e16, batch.trigger, batch.ivalue, batch.r1beak, batch.input)
+    return machine_spaces.Batch(batch.unit, batch.shape, batch.piece, "none", batch.geometry, batch.output, batch.e16, batch.trigger, batch.ivalue, batch.r1beak, batch.input)
 
 
 def count_at(source: str, sigma: int, offset: int) -> int:
@@ -202,10 +203,10 @@ def produced_pieces(items, piece: str, count: str, k: int) -> readback.PieceTabl
     return readback.PieceTable(np.array([e[0] for e in entries]), np.array([e[1] for e in entries]), [e[2] for e in entries])
 
 
-class Produced(g2.Wheel):
+class Produced(machine_spaces.Wheel):
     """A wheel whose pieces carry the count k (wave 2's geometry, the angles shared with the wheel it is made of)."""
 
-    def __init__(self, base: g2.Wheel, count: str, k: int) -> None:
+    def __init__(self, base: machine_spaces.Wheel, count: str, k: int) -> None:
         super().__init__(base.table)
         self._angles = base._angles
         self.count, self.k = count, k
@@ -216,7 +217,7 @@ class Produced(g2.Wheel):
         return self._pieces[(ring, piece)]
 
 
-class Wheel3(g2.Wheel):
+class Wheel3(machine_spaces.Wheel):
     """
     Wave 2's wheel (a wave 2 batch reads and writes on it bit for bit as on g2.Wheel) that also knows the count
     batches: a cell (beak, offset) writes the piece of the wheel with the count k its source gives there.
@@ -232,7 +233,7 @@ class Wheel3(g2.Wheel):
             self._produced[(count, k)] = Produced(self, count, k)
         return self._produced[(count, k)]
 
-    def cells(self, batch: g2.Batch, ring: int, tol: float, qonly: str | None = None) -> g2.Cells:
+    def cells(self, batch: machine_spaces.Batch, ring: int, tol: float, qonly: str | None = None) -> machine_spaces.Cells:
         if not isinstance(batch, Batch3):
             return super().cells(batch, ring, tol, qonly)
         key = (batch.count, batch.source, *g2.block_key(batch), ring, tol, qonly)
@@ -240,7 +241,7 @@ class Wheel3(g2.Wheel):
             self._counted[key] = self.counted_cells(batch, ring, tol, qonly)
         return self._counted[key]
 
-    def counted_cells(self, batch: Batch3, ring: int, tol: float, qonly: str | None = None) -> g2.Cells:
+    def counted_cells(self, batch: Batch3, ring: int, tol: float, qonly: str | None = None) -> machine_spaces.Cells:
         proxy = drawn(batch)
         per_k = {k: self.produced(batch.count, k).cells(proxy, ring, tol, qonly) for k in COUNTS}
         found: list[set] = []
@@ -257,15 +258,15 @@ class Wheel3(g2.Wheel):
         by_last: dict[str, list[int]] = {}
         for k, core in enumerate(cores):
             by_last.setdefault(core[-1], []).append(k)
-        return g2.Cells(cores, index, by_last, arrow)
+        return machine_spaces.Cells(cores, index, by_last, arrow)
 
-    def written(self, batch: g2.Batch, ring: int, sigma: int, offset: int, qonly: str | None = None) -> tuple[tuple[str, ...], bool]:
+    def written(self, batch: machine_spaces.Batch, ring: int, sigma: int, offset: int, qonly: str | None = None) -> tuple[tuple[str, ...], bool]:
         if not isinstance(batch, Batch3):
             return super().written(batch, ring, sigma, offset, qonly)
         return self.produced(batch.count, count_at(batch.source, sigma, offset)).written(drawn(batch), ring, sigma, offset, qonly)
 
 
-def turn_of(batch: g2.Batch, units: tuple[str, ...]) -> int:
+def turn_of(batch: machine_spaces.Batch, units: tuple[str, ...]) -> int:
     """The count a word written as `units` turns the beak by, signed by the ending for icount_nr (0: no turn)."""
     if not isinstance(batch, Batch3) or batch.step == "none":
         return 0
@@ -280,7 +281,7 @@ def turn_of(batch: g2.Batch, units: tuple[str, ...]) -> int:
     return k
 
 
-def move_of(batch: g2.Batch, units: tuple[str, ...]) -> int:
+def move_of(batch: machine_spaces.Batch, units: tuple[str, ...]) -> int:
     """The beak's move after the word: the count x the click, in the batch's sense."""
     return batch.sense * (batch.click if isinstance(batch, Batch3) else 0) * turn_of(batch, units)
 
@@ -298,7 +299,7 @@ class Moved(readback.Page):
         return reset, turn, origin
 
 
-def moved(page: readback.Page, batch: g2.Batch) -> readback.Page:
+def moved(page: readback.Page, batch: machine_spaces.Batch) -> readback.Page:
     """The page as a count batch reads it (the turn of every word from its first canonical reading); else the page."""
     if not isinstance(batch, Batch3) or batch.step == "none":
         return page
@@ -318,11 +319,11 @@ class Reader3(g2.Reader):
         return g2.matmul(alpha, model.mixture(((1, 1.0),) if batch.unit == "verbose" else model.slip_lengths))
 
 
-def decode(page, reader: g2.Reader, wheel: g2.Wheel, machine: g2.Machine, lm=None) -> list:
+def decode(page, reader: g2.Reader, wheel: machine_spaces.Wheel, machine: machine_spaces.Machine, lm=None) -> list:
     return g2.decode(moved(page, machine.batch), reader, wheel, machine, lm)
 
 
-def write(page, wheel: g2.Wheel, machine: g2.Machine, plain, scribe=lambda word: word, lengths=None, grouped=None, pieces_log=None, beaks=None, anchor: bool = False, qonly: str | None = None) -> list[tuple[str, ...]]:
+def write(page, wheel: machine_spaces.Wheel, machine: machine_spaces.Machine, plain, scribe=lambda word: word, lengths=None, grouped=None, pieces_log=None, beaks=None, anchor: bool = False, qonly: str | None = None) -> list[tuple[str, ...]]:
     """
     geo_readback2.write (no hook for a turn read off the word just written) with the count step: after the word the
     beak turns by what the scribe wrote (move_of, his slips and foreign units included, as the reader sees the
@@ -333,14 +334,14 @@ def write(page, wheel: g2.Wheel, machine: g2.Machine, plain, scribe=lambda word:
         ValueError: anchor, and the machine cannot pick qokar on this wheel.
     """
     b, m = machine.batch, machine.member
-    reset, turn, origin = g2.events(page, wheel.table, b, m)
+    reset, turn, origin = machine_spaces.events(page, wheel.table, b, m)
     stream = [letter for word in plain for letter in word] if lengths is not None else []
     passes = wheel.passes(b.step, b.sense) if b.trigger == "pass" else None
-    jumps = g2.anchored(page)[1] if anchor else np.zeros(page.size, dtype=bool)
-    target = g2.jump_target(wheel, b) if jumps.any() else None
+    jumps = machine_spaces.anchored(page)[1] if anchor else np.zeros(page.size, dtype=bool)
+    target = machine_spaces.jump_target(wheel, b) if jumps.any() else None
     if jumps.any() and target is None:
         raise ValueError(f"{machine.describe()} cannot pick qokar on wheel {wheel.name}")
-    at, sigma, out = 0, g2.start_of(b), []
+    at, sigma, out = 0, machine_spaces.start_of(b), []
     for t in range(len(lengths) if lengths is not None else len(plain)):
         if reset[t] >= 0:
             sigma = int(reset[t])
@@ -360,11 +361,11 @@ def write(page, wheel: g2.Wheel, machine: g2.Machine, plain, scribe=lambda word:
             if letter is None:
                 break
             place = (int(origin[t]) + m.direction * letter) % NPLACE
-            ring = b.ring(g2.parity_of(page, t, len(word), b.unit))
+            ring = b.ring(machine_spaces.parity_of(page, t, len(word), b.unit))
             offset = (place - sigma) % NPLACE
             piece, arrow = wheel.written(b, ring, sigma, offset, qonly if anchor else None)
-            if anchor and not (qonly == "q" and g2.q_only(wheel.cut_piece(b, ring, sigma, offset))):
-                piece = g2.without_q(piece)
+            if anchor and not (qonly == "q" and machine_spaces.q_only(wheel.cut_piece(b, ring, sigma, offset))):
+                piece = machine_spaces.without_q(piece)
             if lengths is not None and len(written) > len(head) and len(written) + len(piece) - lengths[t] > lengths[t] - len(written):
                 break
             if lengths is not None:
@@ -372,11 +373,11 @@ def write(page, wheel: g2.Wheel, machine: g2.Machine, plain, scribe=lambda word:
             if arrow:
                 sigma = (sigma - 1) % NPOS
             if passes is not None:
-                piece = piece + g2.SIXTEEN[b.e16] * int(passes[sigma, letter])
+                piece = piece + machine_spaces.SIXTEEN[b.e16] * int(passes[sigma, letter])
             word += (letter,)
             written += piece
             cut.append(piece)
-            sigma = g2.after_letter(sigma, letter, b.step, b.sense, wheel)
+            sigma = machine_spaces.after_letter(sigma, letter, b.step, b.sense, wheel)
             if lengths is not None and len(written) >= lengths[t]:
                 break
         letters_written = scribe(written[len(head):])
@@ -391,7 +392,7 @@ def write(page, wheel: g2.Wheel, machine: g2.Machine, plain, scribe=lambda word:
     return out
 
 
-def plant(page: readback.Page, world: readback.World, machine: g2.Machine, rng: random.Random, skip: int = 2000, wheel: g2.Wheel | None = None, log: dict | None = None, qonly: str | None = None) -> tuple[readback.Page, g2.Truth]:
+def plant(page: readback.Page, world: readback.World, machine: machine_spaces.Machine, rng: random.Random, skip: int = 2000, wheel: machine_spaces.Wheel | None = None, log: dict | None = None, qonly: str | None = None) -> tuple[readback.Page, g2.Truth]:
     """
     geo_readback2.plant under the anchor with the count step's writer: Latin across the words cut at f66r's word
     lengths (verbose: a word a letter), the plant's own column of signs, F 0.1 foreign units, 4 % local slips that
@@ -423,23 +424,23 @@ def plant(page: readback.Page, world: readback.World, machine: g2.Machine, rng: 
 
 
 @functools.cache
-def base_batches() -> tuple[g2.Batch, ...]:
+def base_batches() -> tuple[machine_spaces.Batch, ...]:
     """One batch of 2aq per block (its step none): what the count steps are added to."""
-    return tuple(b for b in g2.space_batches(BASE) if b.step == "none")
+    return tuple(b for b in machine_spaces.space_batches(BASE) if b.step == "none")
 
 
-def with_step(base: g2.Batch, step: str, count: str, source: str, click: int, nr: int) -> Batch3:
-    fields = {f.name: getattr(base, f.name) for f in dataclasses.fields(g2.Batch)}
+def with_step(base: machine_spaces.Batch, step: str, count: str, source: str, click: int, nr: int) -> Batch3:
+    fields = {f.name: getattr(base, f.name) for f in dataclasses.fields(machine_spaces.Batch)}
     return Batch3(**(fields | {"step": step}), count=count, source=source, click=click, nr=nr)
 
 
 @functools.cache
-def endings(base: g2.Batch) -> frozenset[str]:
+def endings(base: machine_spaces.Batch) -> frozenset[str]:
     """
     The endings (n, r) of the a-family units with i that the block's line cuts on the real wheel in some cell of
     its output rings (the first line, as the scribe writes: geo_readback2.Wheel.write_cell).
     """
-    wheel = g2.real_wheel()
+    wheel = machine_spaces.real_wheel()
     out = set()
     for ring in {base.ring(0), base.ring(1)}:
         pieces = wheel.pieces(ring, base.piece)
@@ -448,7 +449,7 @@ def endings(base: g2.Batch) -> frozenset[str]:
     return frozenset(out)
 
 
-def kept(base: g2.Batch, value: tuple) -> bool:
+def kept(base: machine_spaces.Batch, value: tuple) -> bool:
     """
     Out: an i step where the block's line never cuts an a unit with i on the real wheel (it would turn only by the
     scribe's foreign units, filler); icount_nr where every ending the block writes turns with the sense (nr +1 and
@@ -467,8 +468,8 @@ def space_batches() -> tuple[Batch3, ...]:
     return tuple(with_step(base, *value) for base in base_batches() for value in STEP_VALUES if kept(base, value))
 
 
-def space_members(geometry: str) -> tuple[g2.Member, ...]:
-    return g2.space_members(BASE, geometry)
+def space_members(geometry: str) -> tuple[machine_spaces.Member, ...]:
+    return machine_spaces.space_members(BASE, geometry)
 
 
 @functools.cache
@@ -491,26 +492,26 @@ def batch_position() -> dict[Batch3, int]:
     return {batch: k for k, batch in enumerate(space_batches())}
 
 
-def machine_at(index: int) -> g2.Machine:
+def machine_at(index: int) -> machine_spaces.Machine:
     layout = space_layout()
     k = int(np.searchsorted([start for start, _ in layout], index, side="right")) - 1
     batch = space_batches()[k]
-    return g2.Machine(batch, space_members(batch.geometry)[index - layout[k][0]])
+    return machine_spaces.Machine(batch, space_members(batch.geometry)[index - layout[k][0]])
 
 
-def machine_index(machine: g2.Machine) -> int:
+def machine_index(machine: machine_spaces.Machine) -> int:
     k = batch_position()[machine.batch]
     return space_layout()[k][0] + space_members(machine.batch.geometry).index(machine.member)
 
 
-def counterparts(batch: Batch3) -> tuple[g2.Batch, ...]:
+def counterparts(batch: Batch3) -> tuple[machine_spaces.Batch, ...]:
     """The same lines and keys without the count step: 2aq's batches of the block with step none and the word steps (count as drawn), and the count made but no turn."""
     key = g2.block_key(batch)
-    old = tuple(b for b in g2.space_batches(BASE) if g2.block_key(b) == key and b.step in OLD_STEPS)
+    old = tuple(b for b in machine_spaces.space_batches(BASE) if g2.block_key(b) == key and b.step in OLD_STEPS)
     return (*old, with_step(drawn(batch), "none", batch.count, batch.source, 1, 0))
 
 
-def counterpart_label(batch: g2.Batch) -> str:
+def counterpart_label(batch: machine_spaces.Batch) -> str:
     return f"none [{batch.count} from {batch.source}, no turn]" if isinstance(batch, Batch3) else batch.step
 
 
@@ -594,16 +595,16 @@ def power_classes() -> tuple[tuple, ...]:
 
 PLANTS_OF = {
     "3aq": {
-        "plantC1": g2.Machine(with_step(g2.Batch("letter", "thread", "whole", "none", "T3", "alt13"), "icount", "i", "state", 1, 0), g2.Member("line", "place", "next", 1, 7)),
-        "plantC2": g2.Machine(with_step(g2.Batch("letter", "beak", "whole", "none", "T234", "alt13"), "icount_nr", "i", "place", NPLACE, 1), g2.Member("block", "place", "reset", -1, 0)),
-        "plantC3": g2.Machine(with_step(g2.Batch("verbose", "thread", "whole", "none", "T3", "alt13"), "icount_nr", "i", "state", NPLACE, -1), g2.Member("line", "order", "next", 1, 12)),
-        "plantC4": g2.Machine(with_step(g2.Batch("letter", "thread", "whole", "none", "T34", "alt13"), "ecount", "e", "place", 1, 0), g2.Member("line", "place", "reset", -1, 3)),
+        "plantC1": machine_spaces.Machine(with_step(machine_spaces.Batch("letter", "thread", "whole", "none", "T3", "alt13"), "icount", "i", "state", 1, 0), machine_spaces.Member("line", "place", "next", 1, 7)),
+        "plantC2": machine_spaces.Machine(with_step(machine_spaces.Batch("letter", "beak", "whole", "none", "T234", "alt13"), "icount_nr", "i", "place", NPLACE, 1), machine_spaces.Member("block", "place", "reset", -1, 0)),
+        "plantC3": machine_spaces.Machine(with_step(machine_spaces.Batch("verbose", "thread", "whole", "none", "T3", "alt13"), "icount_nr", "i", "state", NPLACE, -1), machine_spaces.Member("line", "order", "next", 1, 12)),
+        "plantC4": machine_spaces.Machine(with_step(machine_spaces.Batch("letter", "thread", "whole", "none", "T34", "alt13"), "ecount", "e", "place", 1, 0), machine_spaces.Member("line", "place", "reset", -1, 3)),
     },
     "3aq4": {
-        "plantC1": g2.Machine(with_step(g2.Batch("letter", "thread", "whole", "none", "T4", "alt13", input=4), "icount", "i", "state", 1, 0), g2.Member("line", "place", "next", 1, 7)),
-        "plantC2": g2.Machine(with_step(g2.Batch("letter", "beak", "whole", "none", "T34", "alt13", input=4), "icount_nr", "i", "place", NPLACE, 1), g2.Member("block", "place", "reset", -1, 0)),
-        "plantC3": g2.Machine(with_step(g2.Batch("verbose", "thread", "whole", "none", "T234", "alt13", input=4), "icount_nr", "i", "state", NPLACE, -1), g2.Member("line", "order", "next", 1, 12)),
-        "plantC4": g2.Machine(with_step(g2.Batch("letter", "thread", "whole", "none", "T34", "alt13", input=4), "ecount", "e", "place", 1, 0), g2.Member("line", "place", "reset", -1, 3)),
+        "plantC1": machine_spaces.Machine(with_step(machine_spaces.Batch("letter", "thread", "whole", "none", "T4", "alt13", input=4), "icount", "i", "state", 1, 0), machine_spaces.Member("line", "place", "next", 1, 7)),
+        "plantC2": machine_spaces.Machine(with_step(machine_spaces.Batch("letter", "beak", "whole", "none", "T34", "alt13", input=4), "icount_nr", "i", "place", NPLACE, 1), machine_spaces.Member("block", "place", "reset", -1, 0)),
+        "plantC3": machine_spaces.Machine(with_step(machine_spaces.Batch("verbose", "thread", "whole", "none", "T234", "alt13", input=4), "icount_nr", "i", "state", NPLACE, -1), machine_spaces.Member("line", "order", "next", 1, 12)),
+        "plantC4": machine_spaces.Machine(with_step(machine_spaces.Batch("letter", "thread", "whole", "none", "T34", "alt13", input=4), "ecount", "e", "place", 1, 0), machine_spaces.Member("line", "place", "reset", -1, 3)),
     },
 }
 PLANTS = PLANTS_OF[SPACE]
@@ -674,7 +675,7 @@ def search(reader: Reader3, page, wheel_of, batches: tuple[int, ...], progress, 
         batch = space_batches()[batches[i]]
         members = list(space_members(batch.geometry))
         wheel = wheel_of(batch)
-        if not g2.q_states(wheel, batch).any():
+        if not machine_spaces.q_states(wheel, batch).any():
             raise ValueError(f"{label}: {batch.describe()} cannot pick qokar on wheel {wheel.name}")
         total, explained = reader.run(page, wheel, batch, members)
         scores[at : at + len(members)] = total
@@ -746,14 +747,14 @@ def run(args: argparse.Namespace) -> None:
     checkpoint()
 
 
-def excess_of(reader: Reader3, text, real: Wheel3, wheels: list, batch: g2.Batch, member: g2.Member) -> tuple[float, float]:
+def excess_of(reader: Reader3, text, real: Wheel3, wheels: list, batch: machine_spaces.Batch, member: machine_spaces.Member) -> tuple[float, float]:
     """A machine's score on the real wheel and its excess over the mean of `wheels`."""
     own, _ = reader.run(text, real, batch, [member])
     null = [reader.run(text, wheel, batch, [member])[0][0] for wheel in wheels]
     return float(own[0]), float(own[0] - np.mean(null))
 
 
-def distinction(reader: Reader3, text, real: Wheel3, dealt: DealtWheels, machine: g2.Machine) -> dict[str, float]:
+def distinction(reader: Reader3, text, real: Wheel3, dealt: DealtWheels, machine: machine_spaces.Machine) -> dict[str, float]:
     """
     The machine's excess and its counterparts' (counterparts: no count step) over the first COUNTERPART_DRAWS dealt
     wheels of the batch, and the gap = the machine's less the best counterpart's.
@@ -798,7 +799,7 @@ def power(args: argparse.Namespace) -> None:
     for c, r in todo[len(record["plants"]) :]:
         rng = random.Random(f"{SEED} power {c} {r}" if SPACE == "3aq" else f"{SEED} power {SPACE} {c} {r}")
         batch = rng.choice([b for b in space_batches() if power_class(b) == classes[c]])
-        machine = g2.Machine(batch, rng.choice(space_members(batch.geometry)))
+        machine = machine_spaces.Machine(batch, rng.choice(space_members(batch.geometry)))
         text, truth = plant(page, world, machine, rng, skip=2000 + 9000 * (r + 1) + 37 * c, wheel=real, qonly=qonly)
         started = time.time()
         apart = distinction(reader, text, real, dealt, machine)
@@ -939,7 +940,7 @@ def show(args: argparse.Namespace) -> None:
     real = Wheel3(world.real)
     print(control_box().header(sources.banner(*page.provenance)))
     print("1. The wheel's a family with i, written under the count (thread, whole piece, T34; the cell (beak, offset) where the line cuts it):")
-    base = g2.Batch("letter", "thread", "whole", "none", "T34", "alt13")
+    base = machine_spaces.Batch("letter", "thread", "whole", "none", "T34", "alt13")
     for ring in (1, 3):
         seen = set()
         for sigma in range(NPOS):

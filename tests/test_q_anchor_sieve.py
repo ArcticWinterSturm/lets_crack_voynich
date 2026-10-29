@@ -7,7 +7,7 @@ import pytest
 import numpy as np
 from box.plaintext import latin17
 from box.wheel import readback
-import geo_readback2 as g2
+from box.wheel import machine_spaces
 import q_anchor_sieve as qs
 
 
@@ -40,16 +40,16 @@ def test_a_piece_fits_on_the_words_q():
 
 
 def test_wave2_ring1_standing_reaches_qokar_only_on_rows_52_to_54(table):
-    wheel = g2.Wheel(table)
-    batch = g2.Batch("letter", "thread", "before", "none", "T34", "r1")
+    wheel = machine_spaces.Wheel(table)
+    batch = machine_spaces.Batch("letter", "thread", "before", "none", "T34", "r1")
     cells = {(s + o) % readback.NPOS for s in range(readback.NPOS) for o in range(latin17.NPLACE) if "q" in wheel.written(batch, 1, s, o)[0]}
     assert cells == {52, 53, 54}
-    assert qs.wave2_q_cells(wheel, g2.Batch("letter", "thread", "before", "none", "T2", "r1")) == 0
+    assert qs.wave2_q_cells(wheel, machine_spaces.Batch("letter", "thread", "before", "none", "T2", "r1")) == 0
 
 
 def test_the_sieve_keeps_the_window(table):
-    wheel = g2.Wheel(table)
-    kin = qs.wave2_kin(wheel, g2.Batch("letter", "thread", "before", "none", "T34", "r1"), 1)
+    wheel = machine_spaces.Wheel(table)
+    kin = qs.wave2_kin(wheel, machine_spaces.Batch("letter", "thread", "before", "none", "T34", "r1"), 1)
     sieve = qs.Sieve([kin])
     q_word = (("q", "o", "l"),)
     plain = (("d", "a", "i", "n"),)
@@ -59,8 +59,8 @@ def test_the_sieve_keeps_the_window(table):
 
 
 def test_a_cipher_step_moves_by_the_written_word(table):
-    wheel = g2.Wheel(table)
-    kin = qs.wave2_kin(wheel, g2.Batch("letter", "thread", "before", "length", "T34", "r1"), 1)
+    wheel = machine_spaces.Wheel(table)
+    kin = qs.wave2_kin(wheel, machine_spaces.Batch("letter", "thread", "before", "length", "T34", "r1"), 1)
     sieve = qs.Sieve([kin])
     long_word = (("d", "a", "i", "n", "o", "l", "o", "r", "o", "l"),)
     q_word = (("q", "o", "l"),)

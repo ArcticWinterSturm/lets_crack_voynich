@@ -17,7 +17,7 @@ from box.plaintext import latin17  # noqa: E402
 from box.report import legacy  # noqa: E402
 from box.score import search_result  # noqa: E402
 from box.wheel import readback  # noqa: E402
-import geo_readback2 as g2  # noqa: E402
+from box.wheel import machine_spaces  # noqa: E402
 import wheel_vm as vm  # noqa: E402
 
 
@@ -328,12 +328,12 @@ def test_the_q_mask_keeps_the_true_program_and_cuts_one_that_cannot_write_q(worl
 
 def test_the_turning_ring_1_meets_the_lines_where_wave_2_t2_does(world):
     table = world.real
-    wheel = g2.Wheel(table)
+    wheel = machine_spaces.Wheel(table)
     sigma = np.arange(vm.NPOS)[:, None]
     k = (sigma + np.arange(vm.NPLACE)[None, :]) % vm.NPOS
     ours = (table.rowmid[k] - table.rowmid[sigma] + table.beak4) % 360
     for shape in ("thread", "ruler"):
-        lines, _ = wheel.angles(g2.GEOMETRIES["T2"], shape, 1)
+        lines, _ = wheel.angles(machine_spaces.GEOMETRIES["T2"], shape, 1)
         assert np.abs((lines[0] - ours + 180) % 360 - 180).max() < 1e-9
-    lines, _ = wheel.angles(g2.GEOMETRIES["T2"], "beak", 1)
+    lines, _ = wheel.angles(machine_spaces.GEOMETRIES["T2"], "beak", 1)
     assert np.abs((lines[0] - table.beak4 + 180) % 360 - 180).max() < 1e-9

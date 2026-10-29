@@ -20,6 +20,7 @@ from box.plaintext import latin17
 from box.score import search_result
 from box.wheel import readback
 import geo_readback2 as g2
+from box.wheel import machine_spaces
 import geo_readback3 as g3
 from pathlib import Path
 
@@ -79,7 +80,7 @@ def entered():
 def test_the_spaces_of_input_2_are_the_spaces_before_the_axis(before):
     old2, old3 = before
     for space in ("2a", "2b", "2aq"):
-        assert [b.describe() for b in g2.space_batches(space)] == [b.describe() for b in old2.space_batches(space)]
+        assert [b.describe() for b in machine_spaces.space_batches(space)] == [b.describe() for b in old2.space_batches(space)]
         assert g2.space_size(space) == old2.space_size(space) and g2.power_classes(space) == old2.power_classes(space)
         assert g2.parts_for(space, "manuscript") == old2.parts_for(space, "manuscript")
     assert [b.describe() for b in g3.space_batches()] == [b.describe() for b in old3.space_batches()]
@@ -93,13 +94,13 @@ def test_input_2_writes_and_reads_bit_for_bit_as_before_the_axis(world, page, be
     machine, old_machine = g2.PLANTS["2a"][name], old2.PLANTS["2a"][name]
     text, _ = g2.make_text(name, "2aq", page, world)
     assert text.words == old2.make_text(name, "2aq", page, world)[0].words
-    members = list(g2.space_members("2aq", machine.batch.geometry))[:2]
+    members = list(machine_spaces.space_members("2aq", machine.batch.geometry))[:2]
     a = old2.Reader(world, anchor=True, qonly=qonly).run(text, old2.Wheel(world.real), old_machine.batch, members)
-    b = g2.Reader(world, anchor=True, qonly=qonly).run(text, g2.Wheel(world.real), machine.batch, members)
+    b = g2.Reader(world, anchor=True, qonly=qonly).run(text, machine_spaces.Wheel(world.real), machine.batch, members)
     assert a[0].tobytes() == b[0].tobytes() and a[1].tobytes() == b[1].tobytes()
     plain = [(letter,) for letter in world.lm.letters_of(latin17.PLANT_TEXT, 8 * page.size)]
     lengths = [len(readback.Page.canonical(w)) for w in page.words]
-    assert old2.write(page, old2.Wheel(world.real), old_machine, plain, lengths=lengths, anchor=True, qonly="piece") == g2.write(page, g2.Wheel(world.real), machine, plain, lengths=lengths, anchor=True, qonly="piece")
+    assert old2.write(page, old2.Wheel(world.real), old_machine, plain, lengths=lengths, anchor=True, qonly="piece") == machine_spaces.write(page, machine_spaces.Wheel(world.real), machine, plain, lengths=lengths, anchor=True, qonly="piece")
 
 
 def test_wave_3_of_input_2_reads_bit_for_bit_as_before_the_axis(world, page, before):
@@ -130,33 +131,33 @@ def test_a_power_plant_of_input_2_writes_the_record_of_before_the_axis_but_for_t
 
 
 def test_ring_4s_alphabet_is_17_signs_on_30_items_in_the_order_from_the_rows_zero(world):
-    alphabet = g2.ring4_alphabet(world.real)
+    alphabet = machine_spaces.ring4_alphabet(world.real)
     assert [sign for sign, _ in alphabet] == ["l", "r", "m", "aiin", "d", "@170;", "e", "f", "s", "y", "k", "x", "@171;", "ar", "o", "t", "v"]
     assert sum(len(items) for _, items in alphabet) == 30
     assert {sign: len(items) for sign, items in alphabet if len(items) > 1} == {"l": 5, "r": 3, "s": 3, "y": 3, "d": 2, "x": 2, "o": 2}
     dealt = readback.null_draw("wheel", None, world.real, 1)[1]
-    assert sorted(sign for sign, _ in g2.ring4_alphabet(dealt)) == sorted(sign for sign, _ in alphabet)
+    assert sorted(sign for sign, _ in machine_spaces.ring4_alphabet(dealt)) == sorted(sign for sign, _ in alphabet)
 
 
 @pytest.mark.parametrize("geometry", ["T34", "T4", "T234"])
 def test_the_line_of_input_4_runs_through_an_item_of_the_letters_sign(world, geometry):
-    wheel = g2.Wheel(world.real)
-    alphabet = g2.ring4_alphabet(world.real)
-    batch = g2.Batch("letter", "thread", "whole", "none", geometry, "r1", input=4)
+    wheel = machine_spaces.Wheel(world.real)
+    alphabet = machine_spaces.ring4_alphabet(world.real)
+    batch = machine_spaces.Batch("letter", "thread", "whole", "none", geometry, "r1", input=4)
     on_ring4, _ = wheel.angles(batch.geo, "thread", 4, batch.r1beak, 4)
-    place = (np.arange(g2.NPOS)[:, None] + np.arange(g2.NPLACE)[None, :]) % g2.NPLACE
+    place = (np.arange(machine_spaces.NPOS)[:, None] + np.arange(machine_spaces.NPLACE)[None, :]) % machine_spaces.NPLACE
     for (sigma, offset), angle in np.ndenumerate(on_ring4[0]):
         sign, items = alphabet[place[sigma, offset]]
         assert any(abs(float(angle) - item.middle) < 1e-6 for item in items), (sigma, offset, sign)
-    states = {tuple(np.round(on_ring4[0][place == j], 6)) for j in range(g2.NPLACE)}
+    states = {tuple(np.round(on_ring4[0][place == j], 6)) for j in range(machine_spaces.NPLACE)}
     assert any(len(set(s)) > 1 for s in states) == batch.geo.moves(4)
 
 
 def test_a_static_batch_writes_one_piece_a_letter_whatever_the_state(world):
-    wheel = g2.real_wheel()
-    place = (np.arange(g2.NPOS)[:, None] + np.arange(g2.NPLACE)[None, :]) % g2.NPLACE
+    wheel = machine_spaces.real_wheel()
+    place = (np.arange(machine_spaces.NPOS)[:, None] + np.arange(machine_spaces.NPLACE)[None, :]) % machine_spaces.NPLACE
     seen = set()
-    for batch in g2.all_batches("2a"):
+    for batch in machine_spaces.all_batches("2a"):
         entered4 = dataclasses.replace(batch, input=4)
         key = (batch.geometry, batch.shape, batch.output, batch.r1beak)
         if key in seen:
@@ -165,27 +166,27 @@ def test_a_static_batch_writes_one_piece_a_letter_whatever_the_state(world):
         moves = False
         for ring in {batch.ring(0), batch.ring(1)}:
             psi = wheel.angles(entered4.geo, entered4.shape, ring, entered4.r1beak, 4)[0][0]
-            moves |= any(len(set(np.round(psi[place == j], 6))) > 1 for j in range(g2.NPLACE))
-        assert g2.static(entered4) == (not moves), entered4.describe()
-    assert all(not g2.static(b) and b.input == 4 for b in g2.space_batches("2aq4"))
+            moves |= any(len(set(np.round(psi[place == j], 6))) > 1 for j in range(machine_spaces.NPLACE))
+        assert machine_spaces.static(entered4) == (not moves), entered4.describe()
+    assert all(not machine_spaces.static(b) and b.input == 4 for b in machine_spaces.space_batches("2aq4"))
 
 
 @pytest.mark.parametrize("name", ["plantA1", "plantA2", "plantA3"])
 def test_every_piece_input_4_writes_is_a_core_of_its_cell(world, name):
     batch = g2.PLANTS["2a4"][name].batch
-    wheel = g2.Wheel(world.real)
+    wheel = machine_spaces.Wheel(world.real)
     rng = random.Random(4)
     for ring in sorted({batch.ring(0), batch.ring(1)}):
         cells = wheel.cells(batch, ring, search_result.TOL)
         for _ in range(200):
-            sigma, offset = rng.randrange(g2.NPOS), rng.randrange(g2.NPLACE)
+            sigma, offset = rng.randrange(machine_spaces.NPOS), rng.randrange(machine_spaces.NPLACE)
             piece, _ = wheel.written(batch, ring, sigma, offset)
-            assert piece in {cells.cores[k] for k in cells.index[sigma * g2.NPLACE + offset] if k < len(cells.cores)}
+            assert piece in {cells.cores[k] for k in cells.index[sigma * machine_spaces.NPLACE + offset] if k < len(cells.cores)}
 
 
 def test_the_glyph_in_front_of_input_4_is_the_rows(world):
-    wheel = g2.Wheel(world.real)
-    batch = g2.Batch("verbose", "thread", "whole", "none", "T34", "r1", input=4)
+    wheel = machine_spaces.Wheel(world.real)
+    batch = machine_spaces.Batch("verbose", "thread", "whole", "none", "T34", "r1", input=4)
     _, fronts = wheel.angles(batch.geo, "thread", 1, 308, 4)
     for sigma, offset in [(0, 0), (5, 3), (40, 16)]:
         glyph = wheel.front_glyph(4, float(fronts[0][sigma, offset]))
@@ -196,15 +197,15 @@ def test_the_glyph_in_front_of_input_4_is_the_rows(world):
 
 
 def test_the_block_setting_of_input_4_starts_the_alphabet_at_the_blocks_second_sign(world, page):
-    origin = g2.block_origin4(page, world.real)
-    signs = [sign for sign, _ in g2.ring4_alphabet(world.real)]
+    origin = machine_spaces.block_origin4(page, world.real)
+    signs = [sign for sign, _ in machine_spaces.ring4_alphabet(world.real)]
     for rows in page.blocks:
         sign = page.row_sign[rows[1]]
         texted = [r for r in rows if r in page.line_row]
         if sign in signs:
             assert origin[page.line_start[page.line_row.index(texted[0])]] == signs.index(sign)
     batch = g2.PLANTS["2a4"]["plantA2"].batch
-    _, _, got = g2.events(page, world.real, batch, g2.PLANTS["2a4"]["plantA2"].member)
+    _, _, got = machine_spaces.events(page, world.real, batch, g2.PLANTS["2a4"]["plantA2"].member)
     assert np.array_equal(got, origin)
 
 
@@ -213,8 +214,8 @@ def test_a_plant_of_input_4_is_found_among_its_keys_read_back_and_told_from_inpu
     machine = g2.PLANTS["2a4"][name]
     text, truth = g2.make_text(name, "2aq4", page, world)
     reader = g2.Reader(world, anchor=True)
-    wheel = g2.Wheel(world.real)
-    members = list(g2.space_members("2aq4", machine.batch.geometry))
+    wheel = machine_spaces.Wheel(world.real)
+    members = list(machine_spaces.space_members("2aq4", machine.batch.geometry))
     members = [m for m in members if m.origin in (0, machine.member.origin)]
     total, read = reader.run(text, wheel, machine.batch, members)
     k = members.index(machine.member)
@@ -225,16 +226,16 @@ def test_a_plant_of_input_4_is_found_among_its_keys_read_back_and_told_from_inpu
 
 
 def test_the_space_of_input_4_is_2as_batches_on_ring_4_through_the_q_sieve():
-    entered4 = {dataclasses.replace(b, input=4) for b in g2.space_batches("2a")}
-    assert set(g2.space_batches("2a4")) == {b for b in entered4 if not g2.static(b)}
-    assert set(g2.space_batches("2aq4")) == {b for b in g2.space_batches("2a4") if g2.writes_q(b)}
-    assert all(m.batch in set(g2.space_batches("2aq4")) for m in g2.PLANTS["2a4"].values())
+    entered4 = {dataclasses.replace(b, input=4) for b in machine_spaces.space_batches("2a")}
+    assert set(machine_spaces.space_batches("2a4")) == {b for b in entered4 if not machine_spaces.static(b)}
+    assert set(machine_spaces.space_batches("2aq4")) == {b for b in machine_spaces.space_batches("2a4") if machine_spaces.writes_q(b)}
+    assert all(m.batch in set(machine_spaces.space_batches("2aq4")) for m in g2.PLANTS["2a4"].values())
     assert g2.texts_of("2aq4") == g2.texts_of("2aq")
 
 
 def test_wave_3_on_input_4_is_2aq4s_blocks_and_enter_restores_3aq(entered):
     assert g3.SPACE == "3aq4" and all(b.input == 4 for b in g3.space_batches())
-    assert {g2.block_key(g3.drawn(b)) for b in g3.space_batches()} <= {g2.block_key(b) for b in g2.space_batches("2aq4")}
+    assert {g2.block_key(g3.drawn(b)) for b in g3.space_batches()} <= {g2.block_key(b) for b in machine_spaces.space_batches("2aq4")}
     assert all(m.batch in set(g3.space_batches()) for m in g3.PLANTS.values())
     g3.enter("3aq")
     assert len(g3.space_batches()) == 2752 and all(b.input == 2 for b in g3.space_batches())

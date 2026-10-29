@@ -15,6 +15,7 @@ from box.plaintext import latin17
 from box.score import search_result
 from box.wheel import readback
 import geo_readback2 as g2
+from box.wheel import machine_spaces
 from pathlib import Path
 
 
@@ -29,65 +30,65 @@ def page():
 
 
 def test_i_count_from_the_state():
-    assert g2.i_count(("d", "aiin"), "state", 0) == ("d", "ain")
-    assert g2.i_count(("d", "aiin"), "state", 4) == ("d", "aiin")
-    assert g2.i_count(("aiir", "o"), "state", 2) == ("aiiir", "o")
-    assert g2.i_count(("d", "aiin"), "drawn", 0) == ("d", "aiin")
-    assert g2.i_count(("ar",), "state", 0) == ("ar",)
+    assert machine_spaces.i_count(("d", "aiin"), "state", 0) == ("d", "ain")
+    assert machine_spaces.i_count(("d", "aiin"), "state", 4) == ("d", "aiin")
+    assert machine_spaces.i_count(("aiir", "o"), "state", 2) == ("aiiir", "o")
+    assert machine_spaces.i_count(("d", "aiin"), "drawn", 0) == ("d", "aiin")
+    assert machine_spaces.i_count(("ar",), "state", 0) == ("ar",)
 
 
 def test_the_beak_passes_place_16_once_a_quarter(world):
-    wheel = g2.Wheel(world.real)
+    wheel = machine_spaces.Wheel(world.real)
     assert (wheel.passes("quarter", 1) == 1).all()
     one = wheel.passes("one", 1)
-    assert one[g2.PLACE16 - 1].sum() == g2.NPLACE and one[g2.PLACE16].sum() == 0
+    assert one[machine_spaces.PLACE16 - 1].sum() == machine_spaces.NPLACE and one[machine_spaces.PLACE16].sum() == 0
 
 
 def test_the_beak_shape_is_not_built_where_both_beaks_turn_together():
-    assert g2.degenerate(g2.Batch("letter", "beak", "whole", "none", "T2", "r3"))
-    assert not g2.degenerate(g2.Batch("letter", "beak", "whole", "none", "T34", "r3"))
-    assert not any(b.shape == "beak" and g2.degenerate(b) for b in g2.space_batches("2a"))
+    assert machine_spaces.degenerate(machine_spaces.Batch("letter", "beak", "whole", "none", "T2", "r3"))
+    assert not machine_spaces.degenerate(machine_spaces.Batch("letter", "beak", "whole", "none", "T34", "r3"))
+    assert not any(b.shape == "beak" and machine_spaces.degenerate(b) for b in machine_spaces.space_batches("2a"))
 
 
 @pytest.mark.parametrize("batch", [
-    g2.Batch("letter", "thread", "after", "none", "T234", "r1"),
-    g2.Batch("letter", "beak", "whole", "one", "T234", "r3", r1beak=195),
-    g2.Batch("verbose", "ruler", "after", "none", "T234", "alt13", r1beak=332),
-    g2.Batch("verbose", "ruler", "before", "one", "T4", "alt31"),
-    g2.Batch("letter", "beak", "whole", "none", "T3", "r3"),
-    g2.Batch("letter", "thread", "after", "none", "T34", "r3", "e", "letter", "drawn"),
-    g2.Batch("letter", "thread", "whole", "one", "T2", "r3", "bench", "ring4", "state"),
-    g2.Batch("letter", "thread", "after", "none", "T34", "r3", "arrow", "ring4", "drawn"),
+    machine_spaces.Batch("letter", "thread", "after", "none", "T234", "r1"),
+    machine_spaces.Batch("letter", "beak", "whole", "one", "T234", "r3", r1beak=195),
+    machine_spaces.Batch("verbose", "ruler", "after", "none", "T234", "alt13", r1beak=332),
+    machine_spaces.Batch("verbose", "ruler", "before", "one", "T4", "alt31"),
+    machine_spaces.Batch("letter", "beak", "whole", "none", "T3", "r3"),
+    machine_spaces.Batch("letter", "thread", "after", "none", "T34", "r3", "e", "letter", "drawn"),
+    machine_spaces.Batch("letter", "thread", "whole", "one", "T2", "r3", "bench", "ring4", "state"),
+    machine_spaces.Batch("letter", "thread", "after", "none", "T34", "r3", "arrow", "ring4", "drawn"),
 ])
 def test_every_piece_written_is_a_core_of_its_cell(world, batch):
-    wheel = g2.Wheel(world.real)
+    wheel = machine_spaces.Wheel(world.real)
     rng = random.Random(1)
     for ring in sorted({batch.ring(0), batch.ring(1)}):
         cells = wheel.cells(batch, ring, search_result.TOL)
         for _ in range(200):
-            sigma, offset = rng.randrange(g2.NPOS), rng.randrange(g2.NPLACE)
+            sigma, offset = rng.randrange(machine_spaces.NPOS), rng.randrange(machine_spaces.NPLACE)
             piece, arrow = wheel.written(batch, ring, sigma, offset)
-            cell = sigma * g2.NPLACE + offset
+            cell = sigma * machine_spaces.NPLACE + offset
             cores = {cells.cores[k] for k in cells.index[cell] if k < len(cells.cores)}
             assert piece in cores
             assert arrow == bool(cells.arrow[cell])
 
 
 def test_place_16_writes_e_before_the_piece(world):
-    wheel = g2.Wheel(world.real)
-    plain = g2.Batch("letter", "thread", "after", "none", "T34", "r3")
-    marked = g2.Batch("letter", "thread", "after", "none", "T34", "r3", "bench", "letter", "drawn")
-    for sigma in range(g2.NPOS):
-        offset = (g2.PLACE16 - sigma) % g2.NPLACE
+    wheel = machine_spaces.Wheel(world.real)
+    plain = machine_spaces.Batch("letter", "thread", "after", "none", "T34", "r3")
+    marked = machine_spaces.Batch("letter", "thread", "after", "none", "T34", "r3", "bench", "letter", "drawn")
+    for sigma in range(machine_spaces.NPOS):
+        offset = (machine_spaces.PLACE16 - sigma) % machine_spaces.NPLACE
         assert wheel.written(marked, 3, sigma, offset)[0] == ("e", "e") + wheel.written(plain, 3, sigma, offset)[0]
-        assert wheel.written(marked, 3, sigma, (offset + 1) % g2.NPLACE)[0] == wheel.written(plain, 3, sigma, (offset + 1) % g2.NPLACE)[0]
+        assert wheel.written(marked, 3, sigma, (offset + 1) % machine_spaces.NPLACE)[0] == wheel.written(plain, 3, sigma, (offset + 1) % machine_spaces.NPLACE)[0]
 
 
 def test_a_batch_reads_as_each_key_alone(world, page):
     reader = g2.Reader(world)
-    wheel = g2.Wheel(world.real)
-    batch = g2.Batch("letter", "thread", "after", "one", "T2", "alt13")
-    members = [m for m in g2.space_members("2a", "T2") if m.origin in (0, 5)][:8] + [m for m in g2.space_members("2a", "T2") if m.setting == "block"][:2]
+    wheel = machine_spaces.Wheel(world.real)
+    batch = machine_spaces.Batch("letter", "thread", "after", "one", "T2", "alt13")
+    members = [m for m in machine_spaces.space_members("2a", "T2") if m.origin in (0, 5)][:8] + [m for m in machine_spaces.space_members("2a", "T2") if m.setting == "block"][:2]
     together, read = reader.run(page, wheel, batch, members)
     alone = np.array([reader.run(page, wheel, batch, [m])[0][0] for m in members])
     assert np.allclose(together, alone, rtol=1e-4, atol=0.05)
@@ -95,9 +96,9 @@ def test_a_batch_reads_as_each_key_alone(world, page):
 
 @pytest.mark.parametrize("geometry", ["T4", "T2"])
 def test_merged_geometries_read_alike(world, geometry):
-    wheel = g2.Wheel(world.real)
-    kept = next(b for b, also in g2.equivalents("2a").items() if geometry in also[1:] or (b.geometry == geometry and len(also) > 1))
-    merged = g2.Batch(kept.unit, kept.shape, kept.piece, kept.step, next(g for g in g2.equivalents("2a")[kept] if g != kept.geometry), kept.output)
+    wheel = machine_spaces.Wheel(world.real)
+    kept = next(b for b, also in machine_spaces.equivalents("2a").items() if geometry in also[1:] or (b.geometry == geometry and len(also) > 1))
+    merged = machine_spaces.Batch(kept.unit, kept.shape, kept.piece, kept.step, next(g for g in machine_spaces.equivalents("2a")[kept] if g != kept.geometry), kept.output)
     for ring in sorted({kept.ring(0), kept.ring(1)}):
         a, b = wheel.cells(kept, ring, search_result.TOL), wheel.cells(merged, ring, search_result.TOL)
         assert a.cores == b.cores and np.array_equal(a.index, b.index)
@@ -110,8 +111,8 @@ def test_a_plant_is_found_among_its_keys_and_read_back(world, page, name):
     machine = g2.PLANTS[space][name]
     text, truth = g2.make_text(name, space, page, world)
     reader = g2.Reader(world)
-    wheel = g2.Wheel(world.real)
-    members = list(g2.space_members(space, machine.batch.geometry))
+    wheel = machine_spaces.Wheel(world.real)
+    members = list(machine_spaces.space_members(space, machine.batch.geometry))
     total, read = reader.run(text, wheel, machine.batch, members)
     k = members.index(machine.member)
     assert total[k] >= total.max() - 20
@@ -131,7 +132,7 @@ def test_every_job_line_runs_geo_readback2_under_its_own_name():
         assert names[-1] == job[job.index("--job") + 1]
     assert len(names) == len(set(names))
     runs = sum(1 for line in lines if " run " in line)
-    timm = sum(g2.parts_for(space, text) * (1 + sum(n for _, n in g2.draws_of(text))) for space in g2.SPACES for text in g2.TIMMS)
+    timm = sum(g2.parts_for(space, text) * (1 + sum(n for _, n in g2.draws_of(text))) for space in machine_spaces.SPACES for text in g2.TIMMS)
     verdict = sum(g2.parts_for(space, text) * (1 + sum(n for _, n in g2.draws_of(text))) for space in g2.VERDICT_SPACES for text in (*g2.PLANTS["2a"], "manuscript"))
     assert runs == timm + verdict
     assert all(name.startswith("geo_readback2b_") for name in names)
@@ -162,15 +163,15 @@ def test_the_rerun_of_b2_and_c2_is_the_first_run_under_names_of_its_own():
 
 
 def test_the_exact_reading_of_beside_finds_a_machine_that_wrote_the_words(world):
-    wheel = g2.Wheel(world.real)
-    batch = g2.Batch("letter", "thread", "after", "one", "T34", "r3", "e", "letter", "drawn")
-    member = g2.Member("line", "place", "next", 1, 0)
+    wheel = machine_spaces.Wheel(world.real)
+    batch = machine_spaces.Batch("letter", "thread", "after", "one", "T34", "r3", "e", "letter", "drawn")
+    member = machine_spaces.Member("line", "place", "next", 1, 0)
     base = gr.f76r3_page()
     free = g2.FreeStart(base.lines, base.line_row, base.row_sign, base.blocks)
-    words = g2.write(g2.FixedPage(9, 0, 4), wheel, g2.Machine(batch, member), [(3, 7), (0, 14, 2), (11,), (5, 5)])
+    words = machine_spaces.write(g2.FixedPage(9, 0, 4), wheel, machine_spaces.Machine(batch, member), [(3, 7), (0, 14, 2), (11,), (5, 5)])
     page = g2.FreeStart([[frozenset({w}) for w in words]], [0], ["o"], [[0]])
     exact = g2.Reader(world, foreign=0.0)
-    uniform = g2.Model(np.full(g2.NPLACE, 1 / g2.NPLACE, dtype=np.float32), np.full((g2.NPLACE, g2.NPLACE), 1 / g2.NPLACE, dtype=np.float32), ((1, 1.0),))
+    uniform = g2.Model(np.full(machine_spaces.NPLACE, 1 / machine_spaces.NPLACE, dtype=np.float32), np.full((machine_spaces.NPLACE, machine_spaces.NPLACE), 1 / machine_spaces.NPLACE, dtype=np.float32), ((1, 1.0),))
     found, _ = exact.run(page, wheel, batch, [member], uniform, slips=False, free=True)
     assert np.isfinite(found[0])
     other, _ = exact.run(free, wheel, batch, [member], uniform, slips=False, free=True)
@@ -273,39 +274,39 @@ def test_a_reading_needs_the_best_machine_to_explain_some_of_the_page():
 
 
 def test_parts_are_dealt_by_work_and_cover_every_batch_once():
-    for space in g2.SPACES:
+    for space in machine_spaces.SPACES:
         n = g2.parts_for(space, "manuscript") + 2
         parts = g2.assignment(space, n)
-        assert sorted(k for part in parts for k in part) == list(range(len(g2.space_batches(space))))
-        loads = [sum(g2.batch_cost(space, g2.space_batches(space)[k]) for k in part) for part in parts]
+        assert sorted(k for part in parts for k in part) == list(range(len(machine_spaces.space_batches(space))))
+        loads = [sum(g2.batch_cost(space, machine_spaces.space_batches(space)[k]) for k in part) for part in parts]
         assert max(loads) < 1.1 * min(loads)
-    assert "NONE" not in g2.SPACE_GEOMETRIES["2a"]
+    assert "NONE" not in machine_spaces.SPACE_GEOMETRIES["2a"]
 
 
 def test_ring_1_has_three_beaks_and_they_start_the_page_where_ring_1_points():
-    angles = g2.r1beak_angles()
-    assert [round(angles[b]) for b in g2.R1BEAKS] == [309, 333, 196]
-    assert [g2.start_of(g2.Batch("letter", "thread", "after", "none", "T234", "r1", r1beak=b)) for b in g2.R1BEAKS] == [0, 5, 46]
-    assert g2.start_of(g2.Batch("letter", "thread", "after", "none", "T34", "r3")) == 0
-    beaks = {b.r1beak for b in g2.space_batches("2a") if b.geometry == "T234"}
-    assert beaks == set(g2.R1BEAKS) and {b.r1beak for b in g2.space_batches("2a") if b.geometry != "T234"} == {308}
+    angles = machine_spaces.r1beak_angles()
+    assert [round(angles[b]) for b in machine_spaces.R1BEAKS] == [309, 333, 196]
+    assert [machine_spaces.start_of(machine_spaces.Batch("letter", "thread", "after", "none", "T234", "r1", r1beak=b)) for b in machine_spaces.R1BEAKS] == [0, 5, 46]
+    assert machine_spaces.start_of(machine_spaces.Batch("letter", "thread", "after", "none", "T34", "r3")) == 0
+    beaks = {b.r1beak for b in machine_spaces.space_batches("2a") if b.geometry == "T234"}
+    assert beaks == set(machine_spaces.R1BEAKS) and {b.r1beak for b in machine_spaces.space_batches("2a") if b.geometry != "T234"} == {308}
 
 
 def test_another_beak_of_ring_1_moves_the_start_of_the_key(world, page):
-    plain = g2.Batch("letter", "thread", "after", "none", "T234", "r1")
-    other = g2.Batch("letter", "thread", "after", "none", "T234", "r1", r1beak=195)
-    member = g2.Member("line", "place", "reset", 1, 0)
-    a, b = g2.events(page, world.real, plain, member), g2.events(page, world.real, other, member)
+    plain = machine_spaces.Batch("letter", "thread", "after", "none", "T234", "r1")
+    other = machine_spaces.Batch("letter", "thread", "after", "none", "T234", "r1", r1beak=195)
+    member = machine_spaces.Member("line", "place", "reset", 1, 0)
+    a, b = machine_spaces.events(page, world.real, plain, member), machine_spaces.events(page, world.real, other, member)
     shown = a[0] >= 0
-    assert (b[0][shown] == (a[0][shown] + 46) % g2.NPOS).all() and (b[0][~shown] == -1).all()
-    wheel = g2.Wheel(world.real)
+    assert (b[0][shown] == (a[0][shown] + 46) % machine_spaces.NPOS).all() and (b[0][~shown] == -1).all()
+    wheel = machine_spaces.Wheel(world.real)
     assert wheel.written(plain, 1, 0, 3) != wheel.written(other, 1, 0, 3) or wheel.written(plain, 1, 7, 3) != wheel.written(other, 1, 7, 3)
 
 
 def test_the_q_subspace_holds_the_machines_that_write_q():
     assert g2.space_size("2aq") == 307152
-    assert all(g2.writes_q(b) for b in g2.space_batches("2aq")[:: 97])
-    assert not any(g2.writes_q(b) for b in g2.space_batches("2b")[:: 211])
+    assert all(machine_spaces.writes_q(b) for b in machine_spaces.space_batches("2aq")[:: 97])
+    assert not any(machine_spaces.writes_q(b) for b in machine_spaces.space_batches("2b")[:: 211])
     assert (g2.base_index("2aq") < g2.space_size("2a")).all() and len(set(g2.base_index("2aq").tolist())) == g2.space_size("2aq")
     k = 1234
     assert g2.machine_at("2aq", k) == g2.machine_at("2a", int(g2.base_index("2aq")[k]))
@@ -327,29 +328,29 @@ def test_a_plant_of_a_q_writer_reads_back_under_the_anchor(world, page):
     text, truth = g2.make_text("plantA3", "2aq", page, world)
     assert [readback.Page.canonical(w)[0] == "q" for w in text.words] == ["q" in readback.Page.canonical(w) for w in page.words]
     reader = g2.Reader(world, anchor=True)
-    wheel = g2.Wheel(world.real)
-    members = list(g2.space_members("2aq", machine.batch.geometry))
+    wheel = machine_spaces.Wheel(world.real)
+    members = list(machine_spaces.space_members("2aq", machine.batch.geometry))
     total, read = reader.run(text, wheel, machine.batch, members)
     k = members.index(machine.member)
     assert np.isfinite(total).all() and total[k] >= total.max() - 20
     assert latin17.letters_back(g2.decode(text, reader, wheel, machine), truth.plain) > 0.2
-    assert 0 < g2.q_states(wheel, machine.batch).sum() < g2.NPOS
+    assert 0 < machine_spaces.q_states(wheel, machine.batch).sum() < machine_spaces.NPOS
 
 
 def test_the_jump_lands_where_the_line_picks_qokar_and_stays_there(world):
-    wheel = g2.Wheel(world.real)
+    wheel = machine_spaces.Wheel(world.real)
     batch = g2.PLANTS["2a"]["plantA2"].batch
-    states = g2.q_states(wheel, batch)
-    target = g2.jump_target(wheel, batch)
+    states = machine_spaces.q_states(wheel, batch)
+    target = machine_spaces.jump_target(wheel, batch)
     assert states[target].all() and (target[states] == np.flatnonzero(states)).all()
-    assert g2.jump_target(wheel, g2.space_batches("2a")[0]) is None or g2.writes_q(g2.space_batches("2a")[0])
+    assert machine_spaces.jump_target(wheel, machine_spaces.space_batches("2a")[0]) is None or machine_spaces.writes_q(machine_spaces.space_batches("2a")[0])
 
 
 def test_the_anchor_leaves_a_text_without_q_bit_for_bit(world, page):
     no_q = page.with_lines([[w for w in line if not any("q" in r for r in w)] for line in page.lines])
-    wheel = g2.Wheel(world.real)
+    wheel = machine_spaces.Wheel(world.real)
     for machine in g2.PLANTS["2a"].values():
-        members = list(g2.space_members("2aq", machine.batch.geometry))[:24]
+        members = list(machine_spaces.space_members("2aq", machine.batch.geometry))[:24]
         a, _ = g2.Reader(world, anchor=True).run(no_q, wheel, machine.batch, members)
         b, _ = g2.Reader(world).run(no_q, wheel, machine.batch, members)
         assert a.tobytes() == b.tobytes()
@@ -361,13 +362,13 @@ def test_a_q_inside_a_word_is_a_jump_there_not_a_unit(world, page):
     lines[0][1] = frozenset({("o", "o", "q", "e", "d")})
     lines[1][0] = frozenset({("q",)})
     odd = page.with_lines(lines)
-    wheel = g2.Wheel(world.real)
+    wheel = machine_spaces.Wheel(world.real)
     reader = g2.Reader(world, anchor=True)
     total, _ = reader.run(odd, wheel, machine.batch, [machine.member])
     assert np.isfinite(total).all()
     decoded = g2.decode(odd, reader, wheel, machine)
     assert decoded[len(page.lines[0])] in (None, ())
-    stripped, jumps = g2.anchored(odd)
+    stripped, jumps = machine_spaces.anchored(odd)
     assert jumps[1] and jumps[len(page.lines[0])] and stripped.words[len(page.lines[0])] == frozenset({()})
     verbose = g2.PLANTS["2a"]["plantA3"]
     assert np.isfinite(reader.run(odd, wheel, verbose.batch, [verbose.member])[0]).all()
@@ -375,14 +376,14 @@ def test_a_q_inside_a_word_is_a_jump_there_not_a_unit(world, page):
 
 
 def test_dealt_wheels_are_the_draws_on_which_the_batch_picks_qokar(world):
-    real = g2.Wheel(world.real)
+    real = machine_spaces.Wheel(world.real)
     dealt = g2.DealtWheels(real)
     batch = g2.PLANTS["2a"]["plantA1"].batch
     draws = dealt.draws(batch, 4)
     assert draws == sorted(draws) and len(set(draws)) == 4
-    assert all(g2.q_states(dealt.wheel(j), batch).any() for j in draws)
+    assert all(machine_spaces.q_states(dealt.wheel(j), batch).any() for j in draws)
     skipped = [j for j in range(1, draws[-1]) if j not in draws]
-    assert not any(g2.q_states(g2.Wheel(readback.null_draw("wheel", None, real.table, j)[1]), batch).any() for j in skipped)
+    assert not any(machine_spaces.q_states(machine_spaces.Wheel(readback.null_draw("wheel", None, real.table, j)[1]), batch).any() for j in skipped)
     assert g2.DealtWheels(real).draws(batch, 2) == draws[:2]
 
 
@@ -420,9 +421,9 @@ def test_the_machines_of_b2_and_c2_read_as_at_d4cbfa0d(world, page, b2c2):
     assert old_text.words == new_text.words
     old_machine, new_machine = b2c2.PLANTS["2a"]["plantA3"], g2.PLANTS["2a"]["plantA3"]
     old_members = list(b2c2.space_members("2aq", old_machine.batch.geometry))[:4]
-    new_members = list(g2.space_members("2aq", new_machine.batch.geometry))[:4]
+    new_members = list(machine_spaces.space_members("2aq", new_machine.batch.geometry))[:4]
     a = b2c2.Reader(world, anchor=True).run(new_text, b2c2.Wheel(world.real), old_machine.batch, old_members)
-    b = g2.Reader(world, anchor=True).run(new_text, g2.Wheel(world.real), new_machine.batch, new_members)
+    b = g2.Reader(world, anchor=True).run(new_text, machine_spaces.Wheel(world.real), new_machine.batch, new_members)
     assert a[0].tobytes() == b[0].tobytes() and a[1].tobytes() == b[1].tobytes()
 
 
@@ -460,7 +461,7 @@ def test_the_floor_reads_the_anchored_power_as_a_phase_of_its_own(tmp_path):
 
     def power_record(name, space, registration):
         path = tmp_path / name
-        found = {"sources": sources.fingerprint()} if space in g2.SUBSPACES else {}
+        found = {"sources": sources.fingerprint()} if space in machine_spaces.SUBSPACES else {}
         path.write_text(json.dumps({"mode": "power", "space": space, "registration": registration, "finished": True, "plants": [{"class": 0, "machine": 0}]} | found))
         return str(path)
 

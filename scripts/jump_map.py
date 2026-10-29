@@ -75,7 +75,7 @@ import random
 import argparse
 import numpy as np
 from box.plaintext import latin17
-import geo_readback2 as g2
+from box.wheel import machine_spaces
 import icount_instruction as ic
 
 from box import report
@@ -366,27 +366,27 @@ def mutual(g: np.ndarray, c: np.ndarray) -> float:
     return ic.plug_in_mi(g.astype(np.int64), ic.codes(list(c)))
 
 
-VERBOSE = {r: g2.Batch(unit="verbose", shape="thread", piece="whole", step="none", geometry="T34", output=f"r{r}") for r in (1, 3)}
-CORE1 = g2.Batch(unit="letter", shape="thread", piece="whole", step="none", geometry="T34", output="r1")
+VERBOSE = {r: machine_spaces.Batch(unit="verbose", shape="thread", piece="whole", step="none", geometry="T34", output=f"r{r}") for r in (1, 3)}
+CORE1 = machine_spaces.Batch(unit="letter", shape="thread", piece="whole", step="none", geometry="T34", output="r1")
 
 
 def reach(cells, target: tuple[str, ...]) -> list[int | None]:
     """For every beak state the offset from which the line picks the target item on ring 1, else None."""
     out = []
-    for s in range(g2.NPOS):
-        out.append(next((o for o in range(g2.NPLACE) if cells.written(CORE1, 1, s, o)[0] == target), None))
+    for s in range(machine_spaces.NPOS):
+        out.append(next((o for o in range(machine_spaces.NPLACE) if cells.written(CORE1, 1, s, o)[0] == target), None))
     return out
 
 
 def write_plant(layout: list[tuple[str, list[int]]], letters: list[int], target: tuple[str, ...], share: float, jump: bool, seed: int, shim: ic.Shim) -> Text:
     """Wave 2's writer over the hand's layout; in a share of words the target item, the beak moved to it (jump) or not."""
-    cells = g2.real_wheel()
+    cells = machine_spaces.real_wheel()
     reachable = reach(cells, target)
     rng, srng = random.Random(seed), random.Random(seed + 1)
     spec = control.PlantSpec(phi=0.0, errors=SLIPS, foreign=FOREIGN)
     at, out = 0, []
     for page, lengths in layout:
-        sigma, origin = rng.randrange(g2.NPOS), rng.randrange(g2.NPLACE)
+        sigma, origin = rng.randrange(machine_spaces.NPOS), rng.randrange(machine_spaces.NPLACE)
         first = rng.choice((1, 3))
         lines = []
         for length in lengths:
@@ -394,16 +394,16 @@ def write_plant(layout: list[tuple[str, list[int]]], letters: list[int], target:
             for n in range(length):
                 if rng.random() < share:
                     if jump:
-                        k = next(k for k in range(g2.NPOS) if reachable[(sigma + k) % g2.NPOS] is not None)
-                        sigma = (sigma + k) % g2.NPOS
+                        k = next(k for k in range(machine_spaces.NPOS) if reachable[(sigma + k) % machine_spaces.NPOS] is not None)
+                        sigma = (sigma + k) % machine_spaces.NPOS
                     units = target
                 else:
                     ring = first if n % 2 == 0 else 4 - first
-                    place = (origin + letters[at % len(letters)]) % g2.NPLACE
+                    place = (origin + letters[at % len(letters)]) % machine_spaces.NPLACE
                     at += 1
-                    units, _ = cells.written(VERBOSE[ring], ring, sigma, (place - sigma) % g2.NPLACE)
+                    units, _ = cells.written(VERBOSE[ring], ring, sigma, (place - sigma) % machine_spaces.NPLACE)
                 line.append(unit_tok(scribe((), tuple(units), shim, spec, srng)))
-                sigma = (sigma + 1) % g2.NPOS
+                sigma = (sigma + 1) % machine_spaces.NPOS
             lines.append(line)
         out.append((page, lines))
     return out
@@ -419,9 +419,9 @@ def group_share(pairs: Pairs, group: str) -> float:
 
 def target_units(group: str) -> tuple[str, ...]:
     """The target item as wave 2's writer spells it on ring 1 (one of the item's readings)."""
-    cells = g2.real_wheel()
+    cells = machine_spaces.real_wheel()
     _, place, _ = GROUPS[group]
-    found = {cells.written(CORE1, 1, s, o)[0] for s in range(g2.NPOS) for o in range(g2.NPLACE)}
+    found = {cells.written(CORE1, 1, s, o)[0] for s in range(machine_spaces.NPOS) for o in range(machine_spaces.NPLACE)}
     exact = [c for c in found if c in set(item_readings(place))]
     if len(exact) != 1:
         raise ValueError(f"{group}: the target item #{place} is {exact} among wave 2's ring 1 cells")

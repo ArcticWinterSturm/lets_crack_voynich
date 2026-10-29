@@ -90,7 +90,7 @@ import itertools
 import numpy as np
 import e_state_mark as esm
 from box.plaintext import latin17
-import geo_readback2 as g2
+from box.wheel import machine_spaces
 
 from box import report
 from box import control
@@ -519,7 +519,7 @@ class Shim:
         return (rng.choices(self.units, self.weights)[0],)
 
 
-BATCHES = {ring: g2.Batch(unit="verbose", shape="thread", piece="whole", step="none", geometry="T34", output=f"r{ring}", ivalue="state") for ring in (1, 3)}
+BATCHES = {ring: machine_spaces.Batch(unit="verbose", shape="thread", piece="whole", step="none", geometry="T34", output=f"r{ring}", ivalue="state") for ring in (1, 3)}
 
 
 def family_count(piece: tuple[str, ...]) -> int:
@@ -532,26 +532,26 @@ def write_plant(layout: list[tuple[str, list[int]]], kind: str, letters: list[in
     word; the beak and the origin drawn per page. kind: step (i = places the beak moves after the word), ring
     (i odd -> the next word from ring 1, even -> ring 3), neg (no instruction). Local slips and foreign units after.
     """
-    cells = g2.real_wheel()
+    cells = machine_spaces.real_wheel()
     spec = control.PlantSpec(phi=0.0, errors=SLIPS, foreign=FOREIGN)
     out, at = [], 0
     for page, lengths in layout:
-        sigma, origin, ring = rng.randrange(g2.NPOS), rng.randrange(g2.NPLACE), 3
+        sigma, origin, ring = rng.randrange(machine_spaces.NPOS), rng.randrange(machine_spaces.NPLACE), 3
         lines = []
         for length in lengths:
             line = []
             for n in range(length):
                 if kind == "neg":
                     ring = 1 if n % 2 else 3
-                place = (origin + letters[at % len(letters)]) % g2.NPLACE
+                place = (origin + letters[at % len(letters)]) % machine_spaces.NPLACE
                 at += 1
-                piece, _ = cells.written(BATCHES[ring], ring, sigma, (place - sigma) % g2.NPLACE)
+                piece, _ = cells.written(BATCHES[ring], ring, sigma, (place - sigma) % machine_spaces.NPLACE)
                 k = family_count(piece)
                 line.append(scribe((), piece, shim, spec, rng))
                 if kind == "step":
-                    sigma = (sigma + k) % g2.NPOS
+                    sigma = (sigma + k) % machine_spaces.NPOS
                 else:
-                    sigma = (sigma + 1) % g2.NPOS
+                    sigma = (sigma + 1) % machine_spaces.NPOS
                     if kind == "ring" and k:
                         ring = 1 if k % 2 else 3
             lines.append(line)

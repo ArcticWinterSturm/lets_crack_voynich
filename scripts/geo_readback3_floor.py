@@ -35,6 +35,7 @@ from box.plaintext import latin17
 from box.score import search_result
 from box.wheel import readback
 import geo_readback2 as g2
+from box.wheel import machine_spaces
 import geo_readback3 as g3
 from pathlib import Path
 from collections import Counter
@@ -233,7 +234,7 @@ def anchor_floor(box: control.Control, searches: dict, limit: int) -> tuple[np.n
     return floor, null_max
 
 
-def top_table(found: dict, truth: g2.Machine | None, floor, n: int = 10) -> str:
+def top_table(found: dict, truth: machine_spaces.Machine | None, floor, n: int = 10) -> str:
     families = [f for f in g3.FAMILIES if f in found and len(found[f]) >= 2]
     excess = {f: found["real"] - found[f].mean(0) - (floor if f == "wheel" else 0.0) for f in families}
     floor = np.broadcast_to(floor, found["real"].shape)
@@ -341,7 +342,7 @@ def reading_report(found: dict, page: readback.Page, reader: g3.Reader3, real: g
     return "\nreading of f66r for the eyes (sign | word = classes read; ? a slip):\n" + "\n".join(blocks)
 
 
-def read_out(page, wheel: g3.Wheel3, machine: g2.Machine, reader: g3.Reader3, label: str) -> str:
+def read_out(page, wheel: g3.Wheel3, machine: machine_spaces.Machine, reader: g3.Reader3, label: str) -> str:
     model, names = reader.languages()
     values, _ = reader.run(page, wheel, machine.batch, [machine.member] * len(names), model)
     best = int(values.argmax())

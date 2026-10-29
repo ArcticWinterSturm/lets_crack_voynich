@@ -14,6 +14,7 @@ from box.score import search_result
 from box.wheel import readback
 from box.sources import f66r
 import geo_readback2 as g2
+from box.wheel import machine_spaces
 import geo_readback3 as g3
 from pathlib import Path
 
@@ -52,7 +53,7 @@ def test_the_count_comes_from_the_state_or_the_letters_place():
 
 
 def test_the_turn_is_the_count_written():
-    base = g2.Batch("letter", "thread", "whole", "none", "T3", "alt13")
+    base = machine_spaces.Batch("letter", "thread", "whole", "none", "T3", "alt13")
     icount = g3.with_step(base, "icount", "i", "state", 1, 0)
     nr = g3.with_step(base, "icount_nr", "i", "state", 1, 1)
     back = g3.with_step(base, "icount_nr", "i", "state", 1, -1)
@@ -67,7 +68,7 @@ def test_the_turn_is_the_count_written():
 
 
 def test_the_bench_order_never_changes_the_turn_of_a_word_of_f66r(page):
-    base = g2.Batch("letter", "thread", "whole", "none", "T3", "alt13")
+    base = machine_spaces.Batch("letter", "thread", "whole", "none", "T3", "alt13")
     split = set()
     for step, count, nr in (("icount", "i", 0), ("icount_nr", "i", 1), ("ecount", "e", 0)):
         batch = g3.with_step(base, step, count, "state", 1, nr)
@@ -98,24 +99,24 @@ def test_a_turn_goes_to_the_next_word_and_a_reset_overrides_it(world, page):
     batch = g3.PLANTS["plantC4"].batch
     member = g3.PLANTS["plantC4"].member
     moved = g3.moved(page, batch)
-    reset, turn, _ = page.events(world.real, readback.Member(g2.DISCS_OF_SENSE[batch.sense], member.setting, member.rule, member.lone, member.direction))
-    _, turned, _ = moved.events(world.real, readback.Member(g2.DISCS_OF_SENSE[batch.sense], member.setting, member.rule, member.lone, member.direction))
+    reset, turn, _ = page.events(world.real, readback.Member(machine_spaces.DISCS_OF_SENSE[batch.sense], member.setting, member.rule, member.lone, member.direction))
+    _, turned, _ = moved.events(world.real, readback.Member(machine_spaces.DISCS_OF_SENSE[batch.sense], member.setting, member.rule, member.lone, member.direction))
     moves = np.array(moved.moves)
     assert moves.any()
     assert (turned[1:] - turn[1:] == np.where(reset[1:] < 0, moves[:-1], 0)).all() and turned[0] == turn[0]
-    assert g3.moved(page, g2.Batch("letter", "thread", "whole", "none", "T34", "alt13")) is page
+    assert g3.moved(page, machine_spaces.Batch("letter", "thread", "whole", "none", "T34", "alt13")) is page
 
 
 def test_wave_2_reads_and_writes_bit_for_bit_on_the_wheel_of_wave_3(world, page):
-    old, new = g2.Wheel(world.real), g3.Wheel3(world.real)
+    old, new = machine_spaces.Wheel(world.real), g3.Wheel3(world.real)
     for name, machine in g2.PLANTS["2a"].items():
-        members = list(g2.space_members("2aq", machine.batch.geometry))[:12]
+        members = list(machine_spaces.space_members("2aq", machine.batch.geometry))[:12]
         a, ra = g2.Reader(world, anchor=True).run(page, old, machine.batch, members)
         b, rb = g3.Reader3(world, anchor=True).run(page, new, machine.batch, members)
         assert a.tobytes() == b.tobytes() and ra.tobytes() == rb.tobytes()
         plain = [(letter,) for letter in world.lm.letters_of(latin17.PLANT_TEXT, 8 * page.size)]
         lengths = [len(readback.Page.canonical(w)) for w in page.words]
-        assert g2.write(page, old, machine, plain, lengths=lengths, anchor=True) == g3.write(page, new, machine, plain, lengths=lengths, anchor=True)
+        assert machine_spaces.write(page, old, machine, plain, lengths=lengths, anchor=True) == g3.write(page, new, machine, plain, lengths=lengths, anchor=True)
         assert g2.decode(page, g2.Reader(world, anchor=True), old, machine) == g3.decode(page, g3.Reader3(world, anchor=True), new, machine)
 
 
@@ -150,7 +151,7 @@ def test_the_writer_turns_where_the_reader_turns(world, page):
     machine = g3.PLANTS["plantC2"]
     log: dict = {}
     text, _ = g3.plant(page, world, machine, random.Random(5), log=log)
-    reset, turn, _ = g2.events(g3.moved(text, machine.batch), world.real, machine.batch, machine.member)
+    reset, turn, _ = machine_spaces.events(g3.moved(text, machine.batch), world.real, machine.batch, machine.member)
     beaks, checked = log["beaks"], 0
     for t in range(1, len(beaks)):
         if reset[t] >= 0 or "q" in log["written"][t]:
@@ -213,7 +214,7 @@ def test_f66r_without_its_sh_words_reads_bit_for_bit_as_under_the_nine_readings(
     drop_nine = [[w for w, s in zip(line, ls) if not s] for line, ls in zip(nine.lines, sh)]
     wheel = g3.Wheel3(world.real)
     for machine in list(g2.PLANTS["2a"].values())[:2]:
-        members = list(g2.space_members("2aq", machine.batch.geometry))[:12]
+        members = list(machine_spaces.space_members("2aq", machine.batch.geometry))[:12]
         a, ra = g3.Reader3(world, anchor=True).run(page.with_lines(drop), wheel, machine.batch, members)
         b, rb = g3.Reader3(world, anchor=True).run(nine.with_lines(drop_nine), wheel, machine.batch, members)
         assert a.tobytes() == b.tobytes() and ra.tobytes() == rb.tobytes()

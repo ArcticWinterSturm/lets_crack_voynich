@@ -5,6 +5,8 @@ import numpy as np
 import pytest
 
 import icount_instruction as ic
+from box.plaintext import latin17
+from box.wheel import machine_spaces
 
 
 def word(written: str, letters: tuple[str, ...]) -> SimpleNamespace:
@@ -69,7 +71,7 @@ def layout(pages: int = 24, lines: int = 18, words: int = 8) -> list[tuple[str, 
 def test_ring_plant_writes_the_next_word_from_the_ring_its_i_says(monkeypatch):
     monkeypatch.setattr(ic, "SLIPS", 0.0)
     monkeypatch.setattr(ic, "FOREIGN", 0.0)
-    cells = ic.g2.real_wheel()
+    cells = machine_spaces.real_wheel()
     ring1 = {cells.written(ic.BATCHES[1], 1, s, o)[0] for s in range(68) for o in range(17)}
     ring3 = {cells.written(ic.BATCHES[3], 3, s, o)[0] for s in range(68) for o in range(17)}
     shim = ic.Shim([("o", "k", "y"), ("d", "aiin")])
@@ -90,7 +92,7 @@ def test_ring_plant_writes_the_next_word_from_the_ring_its_i_says(monkeypatch):
 def test_ring_plant_passes_and_the_negative_does_not():
     fit = ic.Fit()
     shim = ic.Shim([("o", "k", "y"), ("d", "aiin"), ("e", "e", "d", "y")])
-    letters = ic.gr.LatinModel.letters_of(ic.gr.PLANT_TEXT, 20_000, skip=2000)
+    letters = latin17.LatinModel.letters_of(latin17.PLANT_TEXT, 20_000, skip=2000)
     rng = random.Random(11)
     shape = layout(pages=16, lines=30, words=10)
     ring = ic.placed(ic.plant_tokens(ic.write_plant(shape, "ring", letters, shim, rng)), fit)
