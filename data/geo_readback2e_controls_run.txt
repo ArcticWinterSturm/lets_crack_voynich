@@ -1,1 +1,454 @@
-/home/bystrousak/public/tmp/voynich/data/geo_readback2e_controls_run.txt
+geo_readback2 registration of phase A: none; sources none
+geo_readback2 registration of phase A2: none; sources none
+geo_readback2 registration of phase A3: none; sources none
+geo_readback2 registration of phase B/C: cc8f521d108bb0bb5f4744ee8d2432f58b7b6819f360a76fa7fce19ee2e4b057; sources units, bench orders tee/ete/eet, sh bench s|r|d|y, reading layer 9a070172ec6e
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+wave 2 checkpoints: 352 files, phase A and phases B / C each under one geo_readback2 registration; machines 2aq4 291600 (the letter on ring 4); floor margin 50.0 bits; limit none
+CONTROL box.control 0.1: geo_readback2_floor 2aq4
+registered 2026-10-29T05:29:25Z before any measurement; rule sha256 57d4336c4607fb4764b750c87679c81494e3733972ff2984026a6871a94c4f54
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "f81f43baa93e3d5e83321ccf81a50d6daf787a26b96d217650f403cedb879f98",
+ "name": "geo_readback2_floor 2aq4",
+ "plant": null,
+ "rule": {
+  "changes": "before any pool run, after the local smoke look (the first 9 batches of each space, 3 dealt wheels; Fable's review):\n  Timm seed 101 came out +601 bits over the dealt wheels (letter thread whole step letter, T34, out r3, read 0.35),\n  seed 202 -54: the check 'Timm at the null (margin share <= 0.05)' would fail by construction where the real wheel\n  reads Timm's vocabulary (f66r's own words) better than dealt wheels, while Timm is the floor; replaced by 'the\n  plants above the floor + 50'. Timm with five seeds (the floor the largest); 10 power plants a class ('no' at 8 of\n  10: with 5 a class of true power 0.5 says a false 'no' with p 0.19); the word 'no' is for a nearly complete\n  cipher only. The probe of the +601 machine (registered here, before the pool): on plants written by OTHER\n  machines it explains 0.19-0.67 of the words with +512 to +1542 bits over the dealt wheels while it reads 0.01\n  to 0.05 of their letters back (their own machines 0.09-0.52): it reads the wheel's vocabulary, not the text;\n  every machine with pieces does so in some measure. So the floor is per machine: F(m) = the largest excess of m\n  over its dealt wheels on Timm's five seeds (f66r's own vocabulary without content), taken off m's excess in the\n  wheel family (the signs and lines families keep the real wheel on both sides and need none), for f66r, the\n  plants and the power plants alike; no global floor; G raw beside. The floor is the largest of the five\n  seeds, not the median (decided now). (a) also needs the best machine to explain >= 0.15 of f66r's words\n  (read): an excess without reading is no reading.\nafter phase A was dropped (27 BLAS threads a job, unequal parts), still before any look at f66r in the pool:\n  NONE (1234, no state) out of the search and the verdict (RemoteFox: a static code book without state is seen by\n  statistics; the program must go through another ring depending on the turn). For a winning machine of (a) the\n  floor-corrected excess (e - F) on the space's full plants it did not write: above T + 50 on any of them = a\n  reader of structure, (a) falls to 'candidate, the labels' second witness and a reading for the eyes needed'\n  (Fable). Parts balanced by measured work and named geo_readback2b_* (the dropped phase A's names stay unused).\n  RemoteFox (27 Oct): ring 1 has three beaks (v at 308, the v of vs at 332, v at 195), possibly other starting\n  points: an axis r1beak where ring 1's beak is the pointer (T234): the pointer, the start (the row item under that\n  beak: 0, 5, 46; the place rule counts from it, a reset goes back to it) and the reading beak of the shape beak;\n  plantA1 at 195. Not taken (cost): the start for every geometry (all keys x 3, ~x 2.9) and the shape beak read\n  under the other beaks of ring 1 in the other geometries (~x 1.5 of 2a).\nbefore phases B and C (phase A, Timm's floors, the power plants and the sieve, stays as it ran, under its own\n  registration), still before any look at f66r: RemoteFox's hard condition P-C (every q only from qokar, ring 1,\n  the glyph at 222.30-224.15 deg). (1) B and C read only the machines that can write q at all: 2aq = 2a's batches\n  with a q piece in some cell (q_anchor_sieve.wave2_q_cells, its step 1: 529 920 of 837 072 machines never write\n  q, all of 2b, in 2a the output r3 and the geometries T2 / T23 for ring 1); 2b has no verdict (P-C excludes it).\n  The floor of a 2aq machine is its 2a floor (phase A, read without P-C: a higher floor, so conservative); the\n  power of 2aq is told from phase A's power plants whose machine writes q. (2) P-C in the reading: q is never a\n  foreign unit and a word with q is never a slip, so at a q word the state can only stand where a line over\n  qokar gives a piece with q that fits (q_anchor_sieve step 3: 17-19 of 68 states; elsewhere probability 0).\n  (3) The plants' scribe never makes a q the machine did not write (box.control's slips and foreign units would\n  put false q on 5-14 % of the q lines): drawn again while it does.\nbefore phase B2, after phase B's control table (the plants only; f66r never ran in the pool, phase C was not queued):\n  phase B (geo_readback2b_2aq_*, registration 9d61f7df) gave nan for every plant: P-C as a probability 0 (a word\n  with q only from a piece with q, on every wheel) left 68 % of the 2aq machines at -inf on the real wheel and up\n  to 92 % on a dealt one; the mean over the draws went +inf / NaN, G and the null G inf, the verdict inf - inf (the\n  floor fails loud since 21411578). Its checkpoints stay under their registration and are not read again.\n  RemoteFox (27 Oct, to the controller's two offers, q from the column word of f66r or q as an act): \"beru q jako\n  úkon teď, 66 jako tabulku zatím ne\"; and on the space: \"podstatný je, že to chce vyřadit ty rodiny, co neumí\n  napsat slova na q výběrem qokaru\".\n  The controller's inference (an axis, not his words): a word with q anchors the state, the pointer at qokar of\n  that wheel; q is a jump, not a piece; the rest of the word is read by the machine's rule from there.\n  Built (the agent's, axes): (1) the space stays 2aq: a batch that cannot pick qokar (no place of the 17 gives a\n  piece of ring 1, an output ring, that holds the q: q_anchor_sieve.wave2_q_cells as before) is out. (2) The\n  anchor: at a q the scribe turns the disc on in the batch's sense until its line picks qokar (jump_target: one\n  state from every state, the one it has when it already picks qokar); q is no unit. Letter unit: the jump\n  stands where the q stands in the word (the letters before it from the state, after it from qokar, by the\n  machine's normal rule; several q, several jumps; a bare q, the jump alone); a slipped word with q starts from\n  the jumped state. Verbose (a word is one piece): every q of the word jumps before the piece. f66r and the plants\n  have q only first (44 of 287 words); Timm's self-citation also inside words (1-33 a seed) and bare. Reader,\n  decoder and the plants' scribe alike. A piece of the wheel with q is never written (q is an act): the reader keeps the\n  wheel's pieces as they are (a piece with q explains no word, so a text without q reads bit for bit as before),\n  the scribe drops the q of such a piece; its slips never touch the jump's q (a lost jump would throw the state for\n  the rest of the line, not a local error). The plants jump where f66r has a word with q (44 of 287 words).\n  (3) The trigger of the jump: none, a q in the text is a jump; 'after -y' (D4) is not built. (4) The wheel null:\n  whether a batch picks qokar depends on the wheel, so the dealt wheels of a batch are the first 10 (f66r: 20) of\n  the wheel family's draws on which that batch picks qokar (DealtWheels); 2aq was cut on the real wheel by the\n  same rule, the null asks the same question. Every machine keeps 10 finite draws; the registered mean over the\n  draws and the leave-one-out null G stay; no nan-aware mean, no sieve inside the statistic. Rejected: the mean\n  over the draws where a machine is feasible (on phase B's checkpoints the true machine of plantA2 ranks 198: a\n  machine with 1-4 feasible draws has a noisy null), feasibility as a probability 0 (inf - inf). (5) The floor:\n  Timm's five seeds read under the anchor in 2aq against the same conditioned draws (phase A read q words as\n  pieces: another measure); a new check: every Timm seed held out stays below the floor of the other four + 50.\n  The power table stays phase A's (read without the anchor: told as such). (6) A job takes the store's checkpoint\n  before it resumes (lamac.pull_checkpoint: a job moved to another machine started afresh). Job names\n  geo_readback2b2_* (phase B2: the plants and Timm of 2aq; phase C2: f66r and beside).\nbefore the anchored power (phase A2), after phase C2's verdict (I238: f66r 2aq not (a), the word 'weak': the power\n  of 2aq was phase A's, read without the anchor, so the rule could not say 'no'), and before wave 2 is run again\n  under the canon of sh of 26 Oct (box.sources, main 32c3bd06: sh a bench with s, r, d or y; f66r and the wheel\n  read anew; jobs geo_readback2c_*): RemoteFox (27 Oct): \"hoď tam tu sílu pod kotvou\". Built: power --space 2aq,\n  POWER_REPLICATES power plants for every class of 2aq (its q writers; the class as phase A's, shape, piece and key\n  drawn among the class's 2aq machines), each written with the anchor (a jump to qokar wherever f66r has a word\n  with q, the scribe as the full plants of 2aq) and read by its own machine under the anchor on the real wheel and\n  on the batch's first 10 dealt wheels on which it picks qokar (DealtWheels): the measure of f66r. The floor that\n  takes it off is Timm's under the anchor and T stays as registered (f66r's three families, the full plants and\n  Timm's seeds of 2aq), all from the run the floor reads, so a class's power is the share of its plants whose\n  (e - F) clears T + 50; 'no' where f66r is not (a) and power >= 0.8, 'no for a nearly complete cipher' only\n  (F 0.1, 4 % slips). Unchanged: run, the reader, the scribe, the plants and every machine of 2aq (a test reads\n  them against d4cbfa0d bit for bit: the code of B2 / C2; 32c3bd06 changes the readings, not the code), phase A's\n  power of 2a / 2b (a run of classes a part, as it ran); 2aq's classes are dealt to the parts in turn (every part\n  mixes the units). Bound: a ruler writes psis[0], the thread's line (SHAPE_CHANGES of geo_readback2_floor; both\n  lines of a ruler are wave 3's TODO), so a ruler-drawn power plant is a thread-written text read by the ruler's\n  reader, a superset that reads more on the dealt wheels as well: the power of every class, all of which draw\n  ruler plants, is a lower bound (phase A's q writers in I238: ruler after 0.00, ruler before 0.03, ruler whole\n  0.45 above T + 50, thread 0.79-0.98). Predicted before the run: near phase A's q-writer table (I238: 105 'no' of\n  the 302 classes with q-writer plants), the T234 rows strongest, the verbose letter / wordlast steps lowest;\n  under the anchor the jumps fix the state at the words with q, which helps the reader and its dealt wheels alike.\n  Job names geo_readback2c_2aq_power_* (data/geo_readback2_power_anchor_jobs.txt).\nbefore phase A3, the power of 2aq under qonly (jobs geo_readback2d_2aq_power_qq_* / _qp_*: none of its plants seen),\n  after phase A2 ran: under the anchor the scribe drops the q of every piece (q is an act), so a piece that is q alone\n  left nothing: an empty verbose word, a letter that wrote nothing (the manuscript has no empty word; A2's plants\n  have them, geo_readback_qonly_probe section 3). The only such piece of the wheel is qokar's before piece at\n  223.23-224.38 deg (the line on the q glyph, ring 1; section 1). RemoteFox (28 Oct), asked what the scribe writes when\n  the piece is q alone, (a) nothing or (b) another piece: „mno, nevím. buď opíše q, nebo opíše kus“. The controller:\n  an axis of two values, nothing out. Built (the agent's, an axis qonly of the scribe and the reader, the same\n  machines, keys and Latin for both values): \"q\", the piece written as q (picking qokar shows as q; after the jump's\n  q that makes q q, every act its q); \"piece\", the piece the line cuts one glyph further on, its q dropped. Further\n  on = the way the line runs over ring 1 when the disc turns on: to larger angles where ring 1 turns (T2 / T23 /\n  T234, sense -1: 1088 of 1156 cells, the rest the quarter's wrap; section 2), which is also qokar's reading order;\n  where ring 1 stands with the row (T34 / T3 / T4, most cells that cut q alone) turning on does not move the line over\n  ring 1 and the same direction is taken. qokar's before pieces q -> qo: 'piece' writes o. The reader inverts each\n  value: under \"q\" a q in a letter-unit word is the jump or the end of a letter's span (only a cell whose piece is q\n  alone gives it weight, and there the line already picks qokar, the jump stands still), a verbose word ending in q\n  keeps that q as its piece; under \"piece\" a cell whose piece is q alone holds the next piece (o). Every other piece\n  with q stays as registered (the scribe drops its q, the reader keeps it, it explains no word). qonly None = as B2,\n  C2 and A2 ran (run, make_text and the floor's plants unchanged bit for bit, a test against d4cbfa0d; kept only to\n  read those checkpoints, the value 'nothing' is out). A plant under qonly fails loud on an empty word. Not bit for\n  bit, registered here: under \"q\" the letter unit may read f66r's word-initial q also as a piece q alone, Timm's\n  bare q (timm4) is a piece q alone or a slip, no longer the jump alone; under \"piece\" a cell of q alone explains o.\n  So the readers of qonly read f66r and Timm otherwise than C2's legacy reader in the batches with the piece before\n  (and under \"q\" Timm in verbose); on a sample (section 4: 8 batches before, 4 whole / after, real + 3 dealt wheels)\n  a machine's f66r excess moves by up to 37 bits (\"q\") / 30 (\"piece\"), its Timm floor by up to 65 / 51 (whole /\n  after: f66r bit for bit, the floor up to 38 under \"q\" by timm4's bare q, bit for bit under \"piece\"), against f66r\n  2aq's excess of -665 bits (above floor -715, T + 50 = 2122): the verdict 'not (a)' cannot move, so A3's power is\n  told against C2's f66r, T and Timm floors (geo_readback2_floor QONLY_CHANGES); a plant within ~65 bits of the\n  threshold may fall the other way under its value's own floor. A plant under qonly is the legacy one up to its first\n  piece that is q alone; after it the texts may part (the word steps count what was written, the letter unit cuts the\n  stream at f66r's word lengths). Predicted: both tables near A2's (a piece q alone is under 1 % of the\n  pieces written), the verbose before classes up a little (an empty word read as no letter threw the beak's move),\n  \"piece\" and \"q\" within a few plants of each other. Job names geo_readback2d_2aq_power_qq_* and _qp_*\n  (data/geo_readback2_power_qonly_jobs.txt), 2 x 54 parts as A2.\nbefore wave 2 with the letter entered on ring 4 (space 2aq4, jobs geo_readback2e_2aq_*: no text of input 4 read in the\n  pool, no f66r number of input 4 seen; the local pass read the plants and Timm only), after phases A2, A3, B2 and C2 of\n  2aq (I238). RemoteFox (TODO T120): 26 Oct, the design of the axes, the row of ring 2\n  „4× se opakuje a možná, jak přepisuješ slovo, jdeš do dalších kvadrantů“, ring 4 „taky má abecedu“; 28 Oct\n  „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“. The design had the input ring 2 / 4; the code never:\n  every batch so far entered the letter on the row. Input 2 stays bit for bit (its batches, keys, tables, writer, reader, plants and job files; a test\n  against 43eefa1e). Built (the agent's, an axis `input` of the batch, 2 or 4):\n  ring 4's alphabet: its one-unit items, 30 of its 35 (the words dar, teodar, otodal, sheky, oteeody are no signs),\n    are 17 signs (aiin and ar one sign each by the canon; ring 4 has neither @169 nor @172 of the row, and has s,\n    aiin, ar, which the row has not), in the order they first come clockwise from the row's zero item: l r m aiin d\n    @170 e f s y k x @171 ar o t v (from ring 4's beak v the same circle); homophones: every item of a sign carries\n    the sign's letter (canon 5: l x5, r s y x3, d x o x2, the other ten once). On a dealt wheel its own ring 4.\n  the key is wave 2's kind: the 17 classes in the alphabet's order from an origin (17 under the line setting; under\n    the block setting the block's second sign, now in ring 4's alphabet, a sign ring 4 lacks leaving it) clockwise or\n    not. The sign rules that set the state (place / ring4 / order) and the steps stay: the state is the turn in row\n    items (68), as wave 2 counts it.\n  the mirror of input 2: of the letter's sign the item under ring 2's pointer (the row's zero item, which ring 4's\n    beak points at in state 0) or the first after it clockwise, ring 4 turned by the state where it moves (input 2:\n    of the place's four row items the first clockwise from the pointer's beak). The line runs through that item\n    (thread; ruler both sides) and cuts the output ring as before; the shape beak turns the disc until the letter's\n    item stands under ring 2's pointer (ring 4 turns) or the pointer's beak (ring 3 / 1) on it (ring 4 stands with\n    the row). The glyph in front (verbose, and as a reading alternative) is the row's glyph under the line, the\n    counter-sign on ring 2 (input 2: ring 4's).\n  out, a code book without state (as NONE): a batch whose every output ring stands with ring 4 against the row, or\n    whose line is set by the letter alone (the shape beak, ring 4 standing): 1134 of 2a's 4482 batches. The q sieve\n    and the anchor of 2aq the same (P-C: every q from qokar): 2aq4 = 2a's batches entered on ring 4 whose line picks\n    qokar on the real wheel, 1674 batches, 291 600 machines; of 2aq's 1782 batches entered on 4, 1026 are in it, 756\n    are not (T3, the shape beak of T234: static, or no line over qokar), and 648 batches of T234 (thread, ruler) pick\n    qokar on 4 only.\n  plants: plantA1 and plantA2 as in 2a, entered on 4; plantA3's batch (T3 alt13) cannot pick qokar on 4: verbose\n    thread whole step letter T34 alt13 with its key. The checks as registered for 2aq.\n  the distinction from input 2 (beside, never a check; his „spíš na 2“): every power plant of 2aq4 also read by its\n    batch and key with the letter on the row, its excess over that batch's own first 3 conditioned dealt wheels\n    against the plant's machine's over its first 3; gap > 50 bits, or input 2 cannot pick qokar at all, = the axis\n    told apart there, a share per class beside the power.\n  the runs (Timm x 5, the plants, f66r) as phases B2 / C2 ran (qonly None), the power under qonly q and piece as phase\n    A3 (RemoteFox 28 Oct): the same measure, floor, T and words; the verdict of input 4 by geo_readback2_floor.py\n    --space 2aq4 under a registration of its own.\n  Predicted: the plants of input 4 far above their dealt wheels (probe over 3 dealt wheels, their machine alone:\n    plantA1 +2048 bits, read back 0.72; plantA2 +255, 0.36; plantA3 +1499, 0.79), their input 2 twins below them by\n    380-2460 bits; power per class near 2aq's where ring 4 turns, lower where a sign of one item (ten of the 17)\n    gives one piece (ring 4 and the output ring turning together); f66r inside the nulls, as 2aq. Job names\n    geo_readback2e_2aq_* (data/geo_readback2e_controls_jobs.txt, _manuscript_jobs.txt, _power_jobs.txt).\nafter phase B2's control table, before any look at f66r (B2 controls seen 27 Oct 2026; the f66r rows of phase C2 not\n  seen at this registration): 4 of the 5 checks passed; plantA2 failed 'best machine is the plant's batch but for the\n  unit' on the shape alone: its machine letter ruler before step one T4 out alt31 | block ring4 lone reset ccw, the\n  winner the same machine with the shape thread (read 0.992), the true machine ranked 213. The cause, from the code:\n  Wheel.write_cell writes psis[0], the first line of a ruler, which is the thread's line, so a ruler-written plant is\n  letter for letter a thread-written plant (plantA2's batch: equal in all 2312 cells of rings 1 and 3, sigma 0-67 x\n  offset 0-16, on the real wheel and its 10 dealt wheels); Cells.of reads every line of the shape, so the ruler\n  reader is a superset of the thread reader (every cell's cores contain the thread's) and explains more on the dealt\n  wheels too, which lowers its excess (plantA2's checkpoints: ruler above thread by +284 bits on the real wheel and\n  +1558 to +2195 on the 10 dealt wheels; raw excess ruler +1304, thread +2926). The check was unwinnable for ruler\n  plants by construction. Replaced in this registration by 'best machine is the plant's batch but for the unit, a\n  thread for a ruler': the batches equal once the unit is the winner's, and the shape too unless both shapes are\n  thread or ruler. Only this pair: a ruler writes its first line, the thread's (psis[0]); the shape beak is another\n  scribe (the other ring's beak), a beak winner of a thread plant is a miss. 'same but unit' stays beside.\n  geo_readback2 (its RULE, registration and checkpoints) is unchanged.\nbefore phase A2 ran (the power of 2aq under the anchor, geo_readback2 power --space 2aq, jobs\n  geo_readback2c_2aq_power_*: none of its plants seen), after phase C2's report under 5ad18b1c (I238: f66r 2aq not\n  (a); the verdict 'weak': the power was phase A's, read without the anchor) and before wave 2 runs again under the\n  canon of sh of 26 Oct (main 32c3bd06, jobs geo_readback2c_*): RemoteFox (27 Oct) \"hoď tam tu sílu pod kotvou\".\n  The checkpoints are told apart by kind, no longer by registration alone: phase A = the power and sieve of 2a / 2b\n  and the runs under their registration (Timm of 2a / 2b), phase A2 = the power of 2aq, phases B / C = every other\n  run (2aq's plants, Timm and f66r; they may share phase A2's registration), each phase under one registration.\n  When phase A2's checkpoints are given, the power of 2aq is theirs: a class's share of power plants whose excess\n  over its conditioned dealt wheels less the machine's floor under the anchor (Timm of 2aq) clears the same T + 50;\n  the classes are 2aq's; phase A's q-writer table stays beside without a word. Nothing else changes: the checks, the\n  rows of the plants, of Timm and of f66r, T, the sieve, the structure column and the eyes are 5ad18b1c's (on C2's\n  checkpoints the report is line for line the same but for the power). The power of a class drawing ruler plants\n  is a lower bound (a ruler writes the thread's line; geo_readback2's CHANGES). The box's verdict word stays the\n  rule's (it declares no control.Power); 'no' is said per class in the power table.\nbefore phase A3 ran (the power of 2aq under qonly, geo_readback2 power --space 2aq --qonly q / piece, jobs\n  geo_readback2d_2aq_power_qq_* and _qp_*: none of its plants seen), after phase A2's power (geo_readback2c_2aq_power_*,\n  a piece that is q alone written as nothing: empty verbose words) and RemoteFox's answer of 28 Oct (\"mno, nevím. buď\n  opíše q, nebo opíše kus\"; geo_readback2's CHANGES). Phase A3 is a kind of its own: the power records of 2aq that carry\n  qonly, under one registration (geo_readback2's, after the change; it need not be B / C's). Each value of qonly gets\n  a power table of its own with its words ('no' where f66r is not (a) and the power >= 0.8), told against the same T +\n  50 and the same floors as A2 (C2's f66r and B2's plants and Timm, under their registration). When A3 is given, A2's\n  table stays beside without a word. Nothing else changes (checks, rows, T, sieve, structure, eyes: as before). Bound,\n  registered with the axis: the readers of qonly read f66r and Timm otherwise than C2's legacy reader only in the\n  batches with the piece before (and under \"q\" Timm in verbose; geo_readback_qonly_probe section 4: a machine's f66r\n  excess by up to 37 bits, its Timm floor by up to 65), far inside f66r's distance to T + 50 (excess -665 bits, above\n  floor -715 under C2); a power plant within ~65 bits of T + 50 may fall the other way under its value's own floor.\nbefore wave 2 with the letter entered on ring 4 ran (geo_readback2 --space 2aq4, jobs geo_readback2e_2aq_*: no text of\n  input 4 read in the pool, no f66r number of input 4 seen; geo_readback2's CHANGES of 28 Oct, his words of TODO T120).\n  --space 2aq4: the verdict of input 4 on its own, under a registration of its own (the box named geo_readback2_floor\n  2aq4), over 2aq4's checkpoints only (any other space refused; and 2aq's verdict refuses input 4's): no phase A (the\n  floor is Timm's under the anchor, as 2aq's), the runs one phase under one registration, the power under qonly q and\n  piece one table each, as phase A3. Beside, never a check (his „spíš na 2“): every full plant read by its batch and\n  key with the letter on the row (input 2), its excess over that batch's first 3 conditioned dealt wheels against\n  its own machine's over its first 3, and per power class the share told apart (gap > 50 bits, or input 2 cannot\n  pick qokar; geo_readback2.told_apart). Nothing else changes: measure, checks, T, floors and words as for 2aq.\n  Fixed after the controls of geo_readback2e_2aq_* came home (352 checkpoints), before any f66r number of 2aq4 was\n  seen: without power checkpoints of 2aq4 the power section read phase A's floors of 2a4, which has no phase A\n  (KeyError); it now says 'power not run' and the controls and their checks are reported.",
+  "checks": [
+   {
+    "candidates": [
+     "plantA1",
+     "plantA2",
+     "plantA3"
+    ],
+    "condition": "excess > 0",
+    "name": "plants above the dealt wheels",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plantA1",
+     "plantA2",
+     "plantA3"
+    ],
+    "condition": "same but unit, ruler as thread >= 1",
+    "name": "best machine is the plant's batch but for the unit, a thread for a ruler",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plantA1",
+     "plantA2",
+     "plantA3"
+    ],
+    "condition": "read back >= 0.15",
+    "name": "plants read back",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "plantA1",
+     "plantA2",
+     "plantA3"
+    ],
+    "condition": "above floor > 0",
+    "name": "plants above their floor + 50",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "timm held out",
+     "timm2 held out",
+     "timm3 held out",
+     "timm4 held out",
+     "timm5 held out"
+    ],
+    "condition": "above floor <= 0",
+    "name": "Timm held out below the other seeds' floor + 50",
+    "summary": "every"
+   }
+  ],
+  "holds": "candidate >= 1",
+  "power": null,
+  "prediction": "(a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),\n    the best of them explaining >= 0.15 of f66r's words (read; Fable: an excess without reading is no reading) = a\n    candidate reading: it goes to the labels (the second witness) and f66r is printed decoded, line by line, for\n    the eyes;\n(b) nothing above the floor where the power is >= 0.8 = \"no\" for those combinations (the classes listed as 'no'):\n    \"no for a nearly complete cipher\" (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3\n    to 0.8) the power is not measured and every class is below resolution there;\n(c) nothing above the floor where the power is < 0.8 = below resolution for those combinations (not 'no').\nthe full plants (F 0.1, 4 % slips, their own column, the manuscript's shape) far above their 10 dealt wheels, the\n  best machine of each its batch but for the unit (the unit is a nested model), read back 0.2-0.5 of the letters;\n  plantA2 (both output rings fixed against the row: the state only picks the quarter) the weakest;\nTimm (five seeds): the floor per machine, its largest excess over the five (the machines Timm feeds most beside);\npower per class (everything but shape and piece, which are drawn): high for step none / quarter and the word\n  steps, lower for the steps per letter, lowest for the fixed frames (T4, and ring 3 under T23 / T234 / T3's ring 1)\n  and the alternations under them; verbose under resolution where it was in wave 1;\n2b: e / bench from place 16 adds e the plant needs and the manuscript has; the reading of e as an arrow leaves the\n  text as wave 1 wrote it but shifts the beak, so its power is wave 1's;\nf66r: mine, as in wave 1, inside the nulls in both spaces (excess < 0): \"no\" for the classes with power >= 0.8,\n  below resolution elsewhere; the sieve: some machines in the band of sigma_e (step none / quarter, pieces cut\n  in half), sigma_i in the band only with the i count from the state (2b, i:state), the edge >= 0.15 only with\n  steps that carry the beak across the word.\nPer class (registered here): power = the share of its 10 power plants whose own machine's excess over\n  10 dealt wheels less that machine's Timm floor clears T + 50 bits, T = the largest null G of the manuscript's\n  three families, the space's full plants and Timm's seeds; a class is 'no' when f66r is not (a) and its power >=\n  0.8, else 'below resolution'.",
+  "show": [
+   "G",
+   "excess",
+   "above floor",
+   "candidate",
+   "rank",
+   "true rank",
+   "true gap",
+   "same but unit",
+   "same but unit, ruler as thread",
+   "read back",
+   "read",
+   "margin share"
+  ]
+ },
+ "script": "geo_readback2_floor.py",
+ "script sha256": "1e26cf664734eabda10dd15678c011c9a7e3d46de410b2ab03323537aea7683e",
+ "seed": 2627,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  (a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
+      the best of them explaining >= 0.15 of f66r's words (read; Fable: an excess without reading is no reading) = a
+      candidate reading: it goes to the labels (the second witness) and f66r is printed decoded, line by line, for
+      the eyes;
+  (b) nothing above the floor where the power is >= 0.8 = "no" for those combinations (the classes listed as 'no'):
+      "no for a nearly complete cipher" (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3
+      to 0.8) the power is not measured and every class is below resolution there;
+  (c) nothing above the floor where the power is < 0.8 = below resolution for those combinations (not 'no').
+  the full plants (F 0.1, 4 % slips, their own column, the manuscript's shape) far above their 10 dealt wheels, the
+    best machine of each its batch but for the unit (the unit is a nested model), read back 0.2-0.5 of the letters;
+    plantA2 (both output rings fixed against the row: the state only picks the quarter) the weakest;
+  Timm (five seeds): the floor per machine, its largest excess over the five (the machines Timm feeds most beside);
+  power per class (everything but shape and piece, which are drawn): high for step none / quarter and the word
+    steps, lower for the steps per letter, lowest for the fixed frames (T4, and ring 3 under T23 / T234 / T3's ring 1)
+    and the alternations under them; verbose under resolution where it was in wave 1;
+  2b: e / bench from place 16 adds e the plant needs and the manuscript has; the reading of e as an arrow leaves the
+    text as wave 1 wrote it but shifts the beak, so its power is wave 1's;
+  f66r: mine, as in wave 1, inside the nulls in both spaces (excess < 0): "no" for the classes with power >= 0.8,
+    below resolution elsewhere; the sieve: some machines in the band of sigma_e (step none / quarter, pieces cut
+    in half), sigma_i in the band only with the i count from the state (2b, i:state), the edge >= 0.15 only with
+    steps that carry the beak across the word.
+  Per class (registered here): power = the share of its 10 power plants whose own machine's excess over
+    10 dealt wheels less that machine's Timm floor clears T + 50 bits, T = the largest null G of the manuscript's
+    three families, the space's full plants and Timm's seeds; a class is 'no' when f66r is not (a) and its power >=
+    0.8, else 'below resolution'.
+changes of the tool after an earlier look (known before this run):
+  before any pool run, after the local smoke look (the first 9 batches of each space, 3 dealt wheels; Fable's review):
+    Timm seed 101 came out +601 bits over the dealt wheels (letter thread whole step letter, T34, out r3, read 0.35),
+    seed 202 -54: the check 'Timm at the null (margin share <= 0.05)' would fail by construction where the real wheel
+    reads Timm's vocabulary (f66r's own words) better than dealt wheels, while Timm is the floor; replaced by 'the
+    plants above the floor + 50'. Timm with five seeds (the floor the largest); 10 power plants a class ('no' at 8 of
+    10: with 5 a class of true power 0.5 says a false 'no' with p 0.19); the word 'no' is for a nearly complete
+    cipher only. The probe of the +601 machine (registered here, before the pool): on plants written by OTHER
+    machines it explains 0.19-0.67 of the words with +512 to +1542 bits over the dealt wheels while it reads 0.01
+    to 0.05 of their letters back (their own machines 0.09-0.52): it reads the wheel's vocabulary, not the text;
+    every machine with pieces does so in some measure. So the floor is per machine: F(m) = the largest excess of m
+    over its dealt wheels on Timm's five seeds (f66r's own vocabulary without content), taken off m's excess in the
+    wheel family (the signs and lines families keep the real wheel on both sides and need none), for f66r, the
+    plants and the power plants alike; no global floor; G raw beside. The floor is the largest of the five
+    seeds, not the median (decided now). (a) also needs the best machine to explain >= 0.15 of f66r's words
+    (read): an excess without reading is no reading.
+  after phase A was dropped (27 BLAS threads a job, unequal parts), still before any look at f66r in the pool:
+    NONE (1234, no state) out of the search and the verdict (RemoteFox: a static code book without state is seen by
+    statistics; the program must go through another ring depending on the turn). For a winning machine of (a) the
+    floor-corrected excess (e - F) on the space's full plants it did not write: above T + 50 on any of them = a
+    reader of structure, (a) falls to 'candidate, the labels' second witness and a reading for the eyes needed'
+    (Fable). Parts balanced by measured work and named geo_readback2b_* (the dropped phase A's names stay unused).
+    RemoteFox (27 Oct): ring 1 has three beaks (v at 308, the v of vs at 332, v at 195), possibly other starting
+    points: an axis r1beak where ring 1's beak is the pointer (T234): the pointer, the start (the row item under that
+    beak: 0, 5, 46; the place rule counts from it, a reset goes back to it) and the reading beak of the shape beak;
+    plantA1 at 195. Not taken (cost): the start for every geometry (all keys x 3, ~x 2.9) and the shape beak read
+    under the other beaks of ring 1 in the other geometries (~x 1.5 of 2a).
+  before phases B and C (phase A, Timm's floors, the power plants and the sieve, stays as it ran, under its own
+    registration), still before any look at f66r: RemoteFox's hard condition P-C (every q only from qokar, ring 1,
+    the glyph at 222.30-224.15 deg). (1) B and C read only the machines that can write q at all: 2aq = 2a's batches
+    with a q piece in some cell (q_anchor_sieve.wave2_q_cells, its step 1: 529 920 of 837 072 machines never write
+    q, all of 2b, in 2a the output r3 and the geometries T2 / T23 for ring 1); 2b has no verdict (P-C excludes it).
+    The floor of a 2aq machine is its 2a floor (phase A, read without P-C: a higher floor, so conservative); the
+    power of 2aq is told from phase A's power plants whose machine writes q. (2) P-C in the reading: q is never a
+    foreign unit and a word with q is never a slip, so at a q word the state can only stand where a line over
+    qokar gives a piece with q that fits (q_anchor_sieve step 3: 17-19 of 68 states; elsewhere probability 0).
+    (3) The plants' scribe never makes a q the machine did not write (box.control's slips and foreign units would
+    put false q on 5-14 % of the q lines): drawn again while it does.
+  before phase B2, after phase B's control table (the plants only; f66r never ran in the pool, phase C was not queued):
+    phase B (geo_readback2b_2aq_*, registration 9d61f7df) gave nan for every plant: P-C as a probability 0 (a word
+    with q only from a piece with q, on every wheel) left 68 % of the 2aq machines at -inf on the real wheel and up
+    to 92 % on a dealt one; the mean over the draws went +inf / NaN, G and the null G inf, the verdict inf - inf (the
+    floor fails loud since 21411578). Its checkpoints stay under their registration and are not read again.
+    RemoteFox (27 Oct, to the controller's two offers, q from the column word of f66r or q as an act): "beru q jako
+    úkon teď, 66 jako tabulku zatím ne"; and on the space: "podstatný je, že to chce vyřadit ty rodiny, co neumí
+    napsat slova na q výběrem qokaru".
+    The controller's inference (an axis, not his words): a word with q anchors the state, the pointer at qokar of
+    that wheel; q is a jump, not a piece; the rest of the word is read by the machine's rule from there.
+    Built (the agent's, axes): (1) the space stays 2aq: a batch that cannot pick qokar (no place of the 17 gives a
+    piece of ring 1, an output ring, that holds the q: q_anchor_sieve.wave2_q_cells as before) is out. (2) The
+    anchor: at a q the scribe turns the disc on in the batch's sense until its line picks qokar (jump_target: one
+    state from every state, the one it has when it already picks qokar); q is no unit. Letter unit: the jump
+    stands where the q stands in the word (the letters before it from the state, after it from qokar, by the
+    machine's normal rule; several q, several jumps; a bare q, the jump alone); a slipped word with q starts from
+    the jumped state. Verbose (a word is one piece): every q of the word jumps before the piece. f66r and the plants
+    have q only first (44 of 287 words); Timm's self-citation also inside words (1-33 a seed) and bare. Reader,
+    decoder and the plants' scribe alike. A piece of the wheel with q is never written (q is an act): the reader keeps the
+    wheel's pieces as they are (a piece with q explains no word, so a text without q reads bit for bit as before),
+    the scribe drops the q of such a piece; its slips never touch the jump's q (a lost jump would throw the state for
+    the rest of the line, not a local error). The plants jump where f66r has a word with q (44 of 287 words).
+    (3) The trigger of the jump: none, a q in the text is a jump; 'after -y' (D4) is not built. (4) The wheel null:
+    whether a batch picks qokar depends on the wheel, so the dealt wheels of a batch are the first 10 (f66r: 20) of
+    the wheel family's draws on which that batch picks qokar (DealtWheels); 2aq was cut on the real wheel by the
+    same rule, the null asks the same question. Every machine keeps 10 finite draws; the registered mean over the
+    draws and the leave-one-out null G stay; no nan-aware mean, no sieve inside the statistic. Rejected: the mean
+    over the draws where a machine is feasible (on phase B's checkpoints the true machine of plantA2 ranks 198: a
+    machine with 1-4 feasible draws has a noisy null), feasibility as a probability 0 (inf - inf). (5) The floor:
+    Timm's five seeds read under the anchor in 2aq against the same conditioned draws (phase A read q words as
+    pieces: another measure); a new check: every Timm seed held out stays below the floor of the other four + 50.
+    The power table stays phase A's (read without the anchor: told as such). (6) A job takes the store's checkpoint
+    before it resumes (lamac.pull_checkpoint: a job moved to another machine started afresh). Job names
+    geo_readback2b2_* (phase B2: the plants and Timm of 2aq; phase C2: f66r and beside).
+  before the anchored power (phase A2), after phase C2's verdict (I238: f66r 2aq not (a), the word 'weak': the power
+    of 2aq was phase A's, read without the anchor, so the rule could not say 'no'), and before wave 2 is run again
+    under the canon of sh of 26 Oct (box.sources, main 32c3bd06: sh a bench with s, r, d or y; f66r and the wheel
+    read anew; jobs geo_readback2c_*): RemoteFox (27 Oct): "hoď tam tu sílu pod kotvou". Built: power --space 2aq,
+    POWER_REPLICATES power plants for every class of 2aq (its q writers; the class as phase A's, shape, piece and key
+    drawn among the class's 2aq machines), each written with the anchor (a jump to qokar wherever f66r has a word
+    with q, the scribe as the full plants of 2aq) and read by its own machine under the anchor on the real wheel and
+    on the batch's first 10 dealt wheels on which it picks qokar (DealtWheels): the measure of f66r. The floor that
+    takes it off is Timm's under the anchor and T stays as registered (f66r's three families, the full plants and
+    Timm's seeds of 2aq), all from the run the floor reads, so a class's power is the share of its plants whose
+    (e - F) clears T + 50; 'no' where f66r is not (a) and power >= 0.8, 'no for a nearly complete cipher' only
+    (F 0.1, 4 % slips). Unchanged: run, the reader, the scribe, the plants and every machine of 2aq (a test reads
+    them against d4cbfa0d bit for bit: the code of B2 / C2; 32c3bd06 changes the readings, not the code), phase A's
+    power of 2a / 2b (a run of classes a part, as it ran); 2aq's classes are dealt to the parts in turn (every part
+    mixes the units). Bound: a ruler writes psis[0], the thread's line (SHAPE_CHANGES of geo_readback2_floor; both
+    lines of a ruler are wave 3's TODO), so a ruler-drawn power plant is a thread-written text read by the ruler's
+    reader, a superset that reads more on the dealt wheels as well: the power of every class, all of which draw
+    ruler plants, is a lower bound (phase A's q writers in I238: ruler after 0.00, ruler before 0.03, ruler whole
+    0.45 above T + 50, thread 0.79-0.98). Predicted before the run: near phase A's q-writer table (I238: 105 'no' of
+    the 302 classes with q-writer plants), the T234 rows strongest, the verbose letter / wordlast steps lowest;
+    under the anchor the jumps fix the state at the words with q, which helps the reader and its dealt wheels alike.
+    Job names geo_readback2c_2aq_power_* (data/geo_readback2_power_anchor_jobs.txt).
+  before phase A3, the power of 2aq under qonly (jobs geo_readback2d_2aq_power_qq_* / _qp_*: none of its plants seen),
+    after phase A2 ran: under the anchor the scribe drops the q of every piece (q is an act), so a piece that is q alone
+    left nothing: an empty verbose word, a letter that wrote nothing (the manuscript has no empty word; A2's plants
+    have them, geo_readback_qonly_probe section 3). The only such piece of the wheel is qokar's before piece at
+    223.23-224.38 deg (the line on the q glyph, ring 1; section 1). RemoteFox (28 Oct), asked what the scribe writes when
+    the piece is q alone, (a) nothing or (b) another piece: „mno, nevím. buď opíše q, nebo opíše kus“. The controller:
+    an axis of two values, nothing out. Built (the agent's, an axis qonly of the scribe and the reader, the same
+    machines, keys and Latin for both values): "q", the piece written as q (picking qokar shows as q; after the jump's
+    q that makes q q, every act its q); "piece", the piece the line cuts one glyph further on, its q dropped. Further
+    on = the way the line runs over ring 1 when the disc turns on: to larger angles where ring 1 turns (T2 / T23 /
+    T234, sense -1: 1088 of 1156 cells, the rest the quarter's wrap; section 2), which is also qokar's reading order;
+    where ring 1 stands with the row (T34 / T3 / T4, most cells that cut q alone) turning on does not move the line over
+    ring 1 and the same direction is taken. qokar's before pieces q -> qo: 'piece' writes o. The reader inverts each
+    value: under "q" a q in a letter-unit word is the jump or the end of a letter's span (only a cell whose piece is q
+    alone gives it weight, and there the line already picks qokar, the jump stands still), a verbose word ending in q
+    keeps that q as its piece; under "piece" a cell whose piece is q alone holds the next piece (o). Every other piece
+    with q stays as registered (the scribe drops its q, the reader keeps it, it explains no word). qonly None = as B2,
+    C2 and A2 ran (run, make_text and the floor's plants unchanged bit for bit, a test against d4cbfa0d; kept only to
+    read those checkpoints, the value 'nothing' is out). A plant under qonly fails loud on an empty word. Not bit for
+    bit, registered here: under "q" the letter unit may read f66r's word-initial q also as a piece q alone, Timm's
+    bare q (timm4) is a piece q alone or a slip, no longer the jump alone; under "piece" a cell of q alone explains o.
+    So the readers of qonly read f66r and Timm otherwise than C2's legacy reader in the batches with the piece before
+    (and under "q" Timm in verbose); on a sample (section 4: 8 batches before, 4 whole / after, real + 3 dealt wheels)
+    a machine's f66r excess moves by up to 37 bits ("q") / 30 ("piece"), its Timm floor by up to 65 / 51 (whole /
+    after: f66r bit for bit, the floor up to 38 under "q" by timm4's bare q, bit for bit under "piece"), against f66r
+    2aq's excess of -665 bits (above floor -715, T + 50 = 2122): the verdict 'not (a)' cannot move, so A3's power is
+    told against C2's f66r, T and Timm floors (geo_readback2_floor QONLY_CHANGES); a plant within ~65 bits of the
+    threshold may fall the other way under its value's own floor. A plant under qonly is the legacy one up to its first
+    piece that is q alone; after it the texts may part (the word steps count what was written, the letter unit cuts the
+    stream at f66r's word lengths). Predicted: both tables near A2's (a piece q alone is under 1 % of the
+    pieces written), the verbose before classes up a little (an empty word read as no letter threw the beak's move),
+    "piece" and "q" within a few plants of each other. Job names geo_readback2d_2aq_power_qq_* and _qp_*
+    (data/geo_readback2_power_qonly_jobs.txt), 2 x 54 parts as A2.
+  before wave 2 with the letter entered on ring 4 (space 2aq4, jobs geo_readback2e_2aq_*: no text of input 4 read in the
+    pool, no f66r number of input 4 seen; the local pass read the plants and Timm only), after phases A2, A3, B2 and C2 of
+    2aq (I238). RemoteFox (TODO T120): 26 Oct, the design of the axes, the row of ring 2
+    „4× se opakuje a možná, jak přepisuješ slovo, jdeš do dalších kvadrantů“, ring 4 „taky má abecedu“; 28 Oct
+    „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“. The design had the input ring 2 / 4; the code never:
+    every batch so far entered the letter on the row. Input 2 stays bit for bit (its batches, keys, tables, writer, reader, plants and job files; a test
+    against 43eefa1e). Built (the agent's, an axis `input` of the batch, 2 or 4):
+    ring 4's alphabet: its one-unit items, 30 of its 35 (the words dar, teodar, otodal, sheky, oteeody are no signs),
+      are 17 signs (aiin and ar one sign each by the canon; ring 4 has neither @169 nor @172 of the row, and has s,
+      aiin, ar, which the row has not), in the order they first come clockwise from the row's zero item: l r m aiin d
+      @170 e f s y k x @171 ar o t v (from ring 4's beak v the same circle); homophones: every item of a sign carries
+      the sign's letter (canon 5: l x5, r s y x3, d x o x2, the other ten once). On a dealt wheel its own ring 4.
+    the key is wave 2's kind: the 17 classes in the alphabet's order from an origin (17 under the line setting; under
+      the block setting the block's second sign, now in ring 4's alphabet, a sign ring 4 lacks leaving it) clockwise or
+      not. The sign rules that set the state (place / ring4 / order) and the steps stay: the state is the turn in row
+      items (68), as wave 2 counts it.
+    the mirror of input 2: of the letter's sign the item under ring 2's pointer (the row's zero item, which ring 4's
+      beak points at in state 0) or the first after it clockwise, ring 4 turned by the state where it moves (input 2:
+      of the place's four row items the first clockwise from the pointer's beak). The line runs through that item
+      (thread; ruler both sides) and cuts the output ring as before; the shape beak turns the disc until the letter's
+      item stands under ring 2's pointer (ring 4 turns) or the pointer's beak (ring 3 / 1) on it (ring 4 stands with
+      the row). The glyph in front (verbose, and as a reading alternative) is the row's glyph under the line, the
+      counter-sign on ring 2 (input 2: ring 4's).
+    out, a code book without state (as NONE): a batch whose every output ring stands with ring 4 against the row, or
+      whose line is set by the letter alone (the shape beak, ring 4 standing): 1134 of 2a's 4482 batches. The q sieve
+      and the anchor of 2aq the same (P-C: every q from qokar): 2aq4 = 2a's batches entered on ring 4 whose line picks
+      qokar on the real wheel, 1674 batches, 291 600 machines; of 2aq's 1782 batches entered on 4, 1026 are in it, 756
+      are not (T3, the shape beak of T234: static, or no line over qokar), and 648 batches of T234 (thread, ruler) pick
+      qokar on 4 only.
+    plants: plantA1 and plantA2 as in 2a, entered on 4; plantA3's batch (T3 alt13) cannot pick qokar on 4: verbose
+      thread whole step letter T34 alt13 with its key. The checks as registered for 2aq.
+    the distinction from input 2 (beside, never a check; his „spíš na 2“): every power plant of 2aq4 also read by its
+      batch and key with the letter on the row, its excess over that batch's own first 3 conditioned dealt wheels
+      against the plant's machine's over its first 3; gap > 50 bits, or input 2 cannot pick qokar at all, = the axis
+      told apart there, a share per class beside the power.
+    the runs (Timm x 5, the plants, f66r) as phases B2 / C2 ran (qonly None), the power under qonly q and piece as phase
+      A3 (RemoteFox 28 Oct): the same measure, floor, T and words; the verdict of input 4 by geo_readback2_floor.py
+      --space 2aq4 under a registration of its own.
+    Predicted: the plants of input 4 far above their dealt wheels (probe over 3 dealt wheels, their machine alone:
+      plantA1 +2048 bits, read back 0.72; plantA2 +255, 0.36; plantA3 +1499, 0.79), their input 2 twins below them by
+      380-2460 bits; power per class near 2aq's where ring 4 turns, lower where a sign of one item (ten of the 17)
+      gives one piece (ring 4 and the output ring turning together); f66r inside the nulls, as 2aq. Job names
+      geo_readback2e_2aq_* (data/geo_readback2e_controls_jobs.txt, _manuscript_jobs.txt, _power_jobs.txt).
+  after phase B2's control table, before any look at f66r (B2 controls seen 27 Oct 2026; the f66r rows of phase C2 not
+    seen at this registration): 4 of the 5 checks passed; plantA2 failed 'best machine is the plant's batch but for the
+    unit' on the shape alone: its machine letter ruler before step one T4 out alt31 | block ring4 lone reset ccw, the
+    winner the same machine with the shape thread (read 0.992), the true machine ranked 213. The cause, from the code:
+    Wheel.write_cell writes psis[0], the first line of a ruler, which is the thread's line, so a ruler-written plant is
+    letter for letter a thread-written plant (plantA2's batch: equal in all 2312 cells of rings 1 and 3, sigma 0-67 x
+    offset 0-16, on the real wheel and its 10 dealt wheels); Cells.of reads every line of the shape, so the ruler
+    reader is a superset of the thread reader (every cell's cores contain the thread's) and explains more on the dealt
+    wheels too, which lowers its excess (plantA2's checkpoints: ruler above thread by +284 bits on the real wheel and
+    +1558 to +2195 on the 10 dealt wheels; raw excess ruler +1304, thread +2926). The check was unwinnable for ruler
+    plants by construction. Replaced in this registration by 'best machine is the plant's batch but for the unit, a
+    thread for a ruler': the batches equal once the unit is the winner's, and the shape too unless both shapes are
+    thread or ruler. Only this pair: a ruler writes its first line, the thread's (psis[0]); the shape beak is another
+    scribe (the other ring's beak), a beak winner of a thread plant is a miss. 'same but unit' stays beside.
+    geo_readback2 (its RULE, registration and checkpoints) is unchanged.
+  before phase A2 ran (the power of 2aq under the anchor, geo_readback2 power --space 2aq, jobs
+    geo_readback2c_2aq_power_*: none of its plants seen), after phase C2's report under 5ad18b1c (I238: f66r 2aq not
+    (a); the verdict 'weak': the power was phase A's, read without the anchor) and before wave 2 runs again under the
+    canon of sh of 26 Oct (main 32c3bd06, jobs geo_readback2c_*): RemoteFox (27 Oct) "hoď tam tu sílu pod kotvou".
+    The checkpoints are told apart by kind, no longer by registration alone: phase A = the power and sieve of 2a / 2b
+    and the runs under their registration (Timm of 2a / 2b), phase A2 = the power of 2aq, phases B / C = every other
+    run (2aq's plants, Timm and f66r; they may share phase A2's registration), each phase under one registration.
+    When phase A2's checkpoints are given, the power of 2aq is theirs: a class's share of power plants whose excess
+    over its conditioned dealt wheels less the machine's floor under the anchor (Timm of 2aq) clears the same T + 50;
+    the classes are 2aq's; phase A's q-writer table stays beside without a word. Nothing else changes: the checks, the
+    rows of the plants, of Timm and of f66r, T, the sieve, the structure column and the eyes are 5ad18b1c's (on C2's
+    checkpoints the report is line for line the same but for the power). The power of a class drawing ruler plants
+    is a lower bound (a ruler writes the thread's line; geo_readback2's CHANGES). The box's verdict word stays the
+    rule's (it declares no control.Power); 'no' is said per class in the power table.
+  before phase A3 ran (the power of 2aq under qonly, geo_readback2 power --space 2aq --qonly q / piece, jobs
+    geo_readback2d_2aq_power_qq_* and _qp_*: none of its plants seen), after phase A2's power (geo_readback2c_2aq_power_*,
+    a piece that is q alone written as nothing: empty verbose words) and RemoteFox's answer of 28 Oct ("mno, nevím. buď
+    opíše q, nebo opíše kus"; geo_readback2's CHANGES). Phase A3 is a kind of its own: the power records of 2aq that carry
+    qonly, under one registration (geo_readback2's, after the change; it need not be B / C's). Each value of qonly gets
+    a power table of its own with its words ('no' where f66r is not (a) and the power >= 0.8), told against the same T +
+    50 and the same floors as A2 (C2's f66r and B2's plants and Timm, under their registration). When A3 is given, A2's
+    table stays beside without a word. Nothing else changes (checks, rows, T, sieve, structure, eyes: as before). Bound,
+    registered with the axis: the readers of qonly read f66r and Timm otherwise than C2's legacy reader only in the
+    batches with the piece before (and under "q" Timm in verbose; geo_readback_qonly_probe section 4: a machine's f66r
+    excess by up to 37 bits, its Timm floor by up to 65), far inside f66r's distance to T + 50 (excess -665 bits, above
+    floor -715 under C2); a power plant within ~65 bits of T + 50 may fall the other way under its value's own floor.
+  before wave 2 with the letter entered on ring 4 ran (geo_readback2 --space 2aq4, jobs geo_readback2e_2aq_*: no text of
+    input 4 read in the pool, no f66r number of input 4 seen; geo_readback2's CHANGES of 28 Oct, his words of TODO T120).
+    --space 2aq4: the verdict of input 4 on its own, under a registration of its own (the box named geo_readback2_floor
+    2aq4), over 2aq4's checkpoints only (any other space refused; and 2aq's verdict refuses input 4's): no phase A (the
+    floor is Timm's under the anchor, as 2aq's), the runs one phase under one registration, the power under qonly q and
+    piece one table each, as phase A3. Beside, never a check (his „spíš na 2“): every full plant read by its batch and
+    key with the letter on the row (input 2), its excess over that batch's first 3 conditioned dealt wheels against
+    its own machine's over its first 3, and per power class the share told apart (gap > 50 bits, or input 2 cannot
+    pick qokar; geo_readback2.told_apart). Nothing else changes: measure, checks, T, floors and words as for 2aq.
+    Fixed after the controls of geo_readback2e_2aq_* came home (352 checkpoints), before any f66r number of 2aq4 was
+    seen: without power checkpoints of 2aq4 the power section read phase A's floors of 2a4, which has no phase A
+    (KeyError); it now says 'power not run' and the controls and their checks are reported.
+(a) a machine above its own Timm floor + 50 bits AND above the maximum of every null family (signs, wheel, lines),
+    the best of them explaining >= 0.15 of f66r's words (read; Fable: an excess without reading is no reading) = a
+    candidate reading: it goes to the labels (the second witness) and f66r is printed decoded, line by line, for
+    the eyes;
+(b) nothing above the floor where the power is >= 0.8 = "no" for those combinations (the classes listed as 'no'):
+    "no for a nearly complete cipher" (F 0.1 foreign units, 4 % slips, as the plants); for a partial cipher (F 0.3
+    to 0.8) the power is not measured and every class is below resolution there;
+(c) nothing above the floor where the power is < 0.8 = below resolution for those combinations (not 'no').
+
+
+============================== VERDICT 2aq4: the q writers of 2a4, 1674 batches, 291600 machines ==============================
+2aq4 timm (anchor): G wheel 727.458, null G max wheel 1048.538, G 727.458, G raw 727.458, excess -321.080, above floor -371.080, candidate 0, rank 8, best letter thread before step none T234 r1beak 195 in 4 out alt31 | line order lone next cw origin 10, read 0.882, margin share -0.441
+2aq4 timm2 (anchor): G wheel 938.320, null G max wheel 1218.293, G 938.320, G raw 938.320, excess -279.972, above floor -329.972, candidate 0, rank 4, best letter beak before step none T34 in 4 out r1 | line place lone next ccw origin 6, read 0.804, margin share -0.298
+2aq4 timm3 (anchor): G wheel 450.092, null G max wheel 740.971, G 450.092, G raw 450.092, excess -290.879, above floor -340.879, candidate 0, rank 5, best letter ruler before step cipherclass (agent) T234 r1beak 195 in 4 out alt13 | line place lone reset ccw origin 13, read 0.808, margin share -0.646
+2aq4 timm4 (anchor): G wheel 269.873, null G max wheel 464.659, G 269.873, G raw 269.873, excess -194.786, above floor -244.786, candidate 0, rank 9, best letter ruler before step cipherclass (agent) T234 r1beak 195 in 4 out alt31 | line place lone next ccw origin 13, read 0.800, margin share -0.722
+2aq4 timm5 (anchor): G wheel 286.220, null G max wheel 374.227, G 286.220, G raw 286.220, excess -88.007, above floor -138.007, candidate 0, rank 5, best letter thread before step none T234 r1beak 195 in 4 out alt31 | line place lone reset cw origin 6, read 0.620, margin share -0.307
+2aq4 timm held out against the other four seeds' floor: G 580.328, excess -468.210, above floor -518.210
+2aq4 timm2 held out against the other four seeds' floor: G 857.331, excess -360.962, above floor -410.962
+2aq4 timm3 held out against the other four seeds' floor: G 357.901, excess -383.069, above floor -433.069
+2aq4 timm4 held out against the other four seeds' floor: G 166.166, excess -298.492, above floor -348.492
+2aq4 timm5 held out against the other four seeds' floor: G 148.717, excess -225.511, above floor -275.511
+2aq4 floor per machine (Timm under the anchor) = its largest excess over the five seeds: median +21.9, 90 % +166.3, max +938.3 bits; Timm feeds most:
+      +938.3  letter beak before step none T34 in 4 out r1 | line place lone next ccw origin 6
+      +936.4  letter beak before step none T34 in 4 out r1 | line place lone next cw origin 13
+      +935.8  letter beak before step cipherclass (agent) T34 in 4 out r1 | line place lone next cw origin 13
+      +918.2  letter beak before step cipherclass (agent) T34 in 4 out r1 | line place lone next ccw origin 6
+      +915.6  letter beak before step none T34 in 4 out r1 | line place lone reset ccw origin 6
+
+2aq4 plantA1 (true machine: letter thread after step none T234 r1beak 195 in 4 out r1 | line place lone next cw origin 7): G wheel 1950.614, null G max wheel 1329.277, G 1950.614, G raw 1967.793, excess 621.337, above floor 571.337, candidate 1, rank 1, best letter thread after step none T234 r1beak 195 in 4 out r1 | line place lone reset cw origin 7, read 1.000, margin share 0.319, same but unit 1, true rank 2, true gap 0.312, read back 0.723, same but unit, ruler as thread 1
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+    1950.6    17.2  1.00    4134.6  letter thread after step none T234 r1beak 195 in 4 out r1 | line place lone reset cw origin 7
+    1950.3    17.5  1.00    4134.6  letter thread after step none T234 r1beak 195 in 4 out r1 | line place lone next cw origin 7  <- true
+    1771.5    25.3  1.00    3953.4  letter thread after step none T234 r1beak 195 in 4 out r1 | line place lone next ccw origin 2
+    1769.8    27.0  1.00    3953.4  letter thread after step none T234 r1beak 195 in 4 out r1 | line place lone reset ccw origin 2
+    1747.0    51.0  0.98    3958.3  letter thread after step cipherclass (agent) T234 r1beak 195 in 4 out r1 | line place lone reset cw origin 7
+    1746.4    51.6  0.98    3958.3  letter thread after step cipherclass (agent) T234 r1beak 195 in 4 out r1 | line place lone next cw origin 7
+    1702.7    10.8  1.00    3870.6  letter thread after step none T234 r1beak 195 in 4 out r1 | line place lone reset ccw origin 15
+    1699.5    14.0  1.00    3870.6  letter thread after step none T234 r1beak 195 in 4 out r1 | line place lone next ccw origin 15
+    1665.2   -20.9  1.00    3787.7  letter thread after step none T234 r1beak 195 in 4 out r1 | line place lone next ccw origin 14
+    1660.9   -16.5  1.00    3787.7  letter thread after step none T234 r1beak 195 in 4 out r1 | line place lone reset ccw origin 14
+  input 2 twin (beside; 3 dealt wheels each): own +2047.6 bits, input 2 -409.1, gap +2456.6; told apart: yes
+
+2aq4 plantA2 (true machine: letter ruler before step one T4 in 4 out alt31 | block ring4 lone reset ccw): G wheel 1137.245, null G max wheel 933.795, G 1137.245, G raw 1064.260, excess 203.450, above floor 153.450, candidate 1, rank 1, best letter thread before step one T4 in 4 out alt31 | block ring4 lone reset ccw, read 0.996, margin share 0.179, same but unit 0, true rank 5638, true gap 967.044, read back 0.365, same but unit, ruler as thread 1
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+    1137.2   -73.0  1.00    3674.2  letter thread before step one T4 in 4 out alt31 | block ring4 lone reset ccw
+    1061.0   -82.5  0.99    3602.4  letter thread before step one T4 in 4 out alt31 | block ring4 lone next ccw
+     895.2   -84.8  0.99    3398.1  letter thread before step one T4 in 4 out alt31 | block ring4 lone reset cw
+     827.5   -87.1  0.98    3342.6  letter thread before step one T4 in 4 out alt31 | block ring4 lone next cw
+     568.1  -126.1  0.91    2376.9  letter thread before step cipherclass (agent) T4 in 4 out alt31 | line ring4 lone reset cw origin 2
+     564.0  -130.3  0.90    2381.9  letter thread before step cipherclass (agent) T4 in 4 out alt31 | line ring4 lone reset ccw origin 14
+     536.4  -146.3  0.89    2326.2  letter thread before step cipherclass (agent) T4 in 4 out alt31 | line ring4 lone next ccw origin 14
+     534.3   -92.6  0.91    2373.9  letter thread before step cipherclass (agent) T4 in 4 out alt31 | line ring4 lone reset ccw origin 10
+     520.5   -75.2  0.91    2406.7  letter thread before step cipherclass (agent) T4 in 4 out alt31 | line ring4 lone reset cw origin 1
+     513.6   -66.1  0.76    1563.7  letter thread whole step one T4 in 4 out alt31 | block ring4 lone reset ccw
+     170.2   127.5  1.00    4041.2  letter ruler before step one T4 in 4 out alt31 | block ring4 lone reset ccw  <- true
+  input 2 twin (beside; 3 dealt wheels each): own +254.8 bits, input 2 -124.5, gap +379.3; told apart: yes
+
+2aq4 plantA3 (true machine: verbose thread whole step letter (agent) T34 in 4 out alt13 | line order lone next cw origin 12): G wheel 1497.996, null G max wheel 729.386, G 1497.996, G raw 1468.511, excess 768.610, above floor 718.610, candidate 1, rank 1, best verbose thread whole step letter (agent) T34 in 4 out alt13 | line order lone next cw origin 12, read 0.973, margin share 0.513, same but unit 1, true rank 1, true gap 0.000, read back 0.787, same but unit, ruler as thread 1
+  excess over the mean of the draws, bits (wheel: less the machine's Timm floor, beside):
+     wheel   floor  read   log2 LR  machine
+    1498.0   -29.5  0.97    2822.8  verbose thread whole step letter (agent) T34 in 4 out alt13 | line order lone next cw origin 12  <- true
+    1471.5   -29.5  0.97    2785.9  verbose thread whole step letter (agent) T34 in 4 out alt13 | line order lone reset cw origin 12
+    1398.8    11.1  0.99    2857.8  verbose thread before step letter (agent) T34 in 4 out alt13 | line order lone next cw origin 12
+    1378.6     5.7  0.98    2820.9  verbose thread before step letter (agent) T34 in 4 out alt13 | line order lone reset cw origin 12
+    1283.1    48.0  0.99    2769.2  verbose thread after step letter (agent) T34 in 4 out alt13 | line order lone next cw origin 12
+    1265.4    40.9  0.99    2732.0  verbose thread after step letter (agent) T34 in 4 out alt13 | line order lone reset cw origin 12
+    1191.7   -31.0  0.93    2390.2  verbose thread whole step letter (agent) T34 in 4 out alt13 | line place lone next cw origin 12
+    1187.7   -31.0  0.93    2382.9  verbose thread whole step letter (agent) T34 in 4 out alt13 | line place lone reset cw origin 12
+    1119.5    11.5  0.95    2454.3  verbose thread before step letter (agent) T34 in 4 out alt13 | line place lone next cw origin 12
+    1115.8    11.7  0.95    2447.4  verbose thread before step letter (agent) T34 in 4 out alt13 | line place lone reset cw origin 12
+  input 2 twin (beside; 3 dealt wheels each): own +1498.8 bits, input 2 +395.2, gap +1103.7; told apart: yes
+
+2aq4 power: not run (no power checkpoints of 2aq4 given); no word per class
+2aq4 sieve: the q writers of 2a4
+
+sieve 2a4: no sieve checkpoints
+
+==============================================================================================================
+CONTROL TABLE (geo_readback2_floor 2aq4): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                          G                     excess                above floor                  candidate                       rank                  true rank                   true gap              same but unitsame but unit, ruler as thread                  read back                       read               margin share
+  timm 2aq4                        1                        727                       -321                       -371                     0.0000                      8.000                          -                          -                          -                          -                          -                     0.8824                    -0.4414
+  timm2 2aq4                       1                        938                       -280                       -330                     0.0000                      4.000                          -                          -                          -                          -                          -                     0.8039                    -0.2984
+  timm3 2aq4                       1                        450                       -291                       -341                     0.0000                      5.000                          -                          -                          -                          -                          -                     0.8078                    -0.6463
+  timm4 2aq4                       1                        270                       -195                       -245                     0.0000                      9.000                          -                          -                          -                          -                          -                     0.8000                    -0.7218
+  timm5 2aq4                       1                        286                    -88.007                       -138                     0.0000                      5.000                          -                          -                          -                          -                          -                     0.6196                    -0.3075
+  timm held out                    1                        580                       -468                       -518                     0.0000                     10.000                          -                          -                          -                          -                          -                     0.9020                    -0.8068
+  timm2 held out                   1                        857                       -361                       -411                     0.0000                      6.000                          -                          -                          -                          -                          -                     0.7961                    -0.4210
+  timm3 held out                   1                        358                       -383                       -433                     0.0000                      9.000                          -                          -                          -                          -                          -                     0.7647                     -1.070
+  timm4 held out                   1                        166                       -298                       -348                     0.0000                     11.000                          -                          -                          -                          -                          -                     0.6157                     -1.796
+  timm5 held out                   1                        149                       -226                       -276                     0.0000                     11.000                          -                          -                          -                          -                          -                     0.5176                     -1.516
+  plantA1                          1                       1951                        621                        571                      1.000                      1.000                      2.000                     0.3121                      1.000                      1.000                     0.7232                      1.000                     0.3185
+  plantA2                          1                       1137                        203                        153                      1.000                      1.000                       5638                        967                     0.0000                      1.000                     0.3650                     0.9961                     0.1789
+  plantA3                          1                       1498                        769                        719                      1.000                      1.000                      1.000                     0.0000                      1.000                      1.000                     0.7875                     0.9725                     0.5131
+
+CHECKS (fixed in the registration)
+  plants above the dealt wheels excess > 0 over plantA1, plantA2, plantA3 (every): worst +203.4 of 3  -> pass
+  best machine is the plant's batch but for the unit, a thread for a ruler same but unit, ruler as thread >= 1 over plantA1, plantA2, plantA3 (every): worst +1 of 3  -> pass
+  plants read back read back >= 0.15 over plantA1, plantA2, plantA3 (every): worst +0.365 of 3  -> pass
+  plants above their floor + 50 above floor > 0 over plantA1, plantA2, plantA3 (every): worst +153.4 of 3  -> pass
+  Timm held out below the other seeds' floor + 50 above floor <= 0 over timm held out, timm2 held out, timm3 held out, timm4 held out, timm5 held out (every): worst -275.5 of 5  -> pass
+
+VERDICT (rule: candidate >= 1 per unit)
+  VERDICT: undecided
+  rule sha256 57d4336c4607fb4764b750c87679c81494e3733972ff2984026a6871a94c4f54, registered 2026-10-29T05:29:25Z; 13 rows, 93 s
