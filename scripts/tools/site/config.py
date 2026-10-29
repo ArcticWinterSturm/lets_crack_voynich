@@ -95,7 +95,7 @@ PINNED_DOCUMENTS = [
     "docs/HYPOTEZY.md",
     "PISARI.md",
     "TODO.md",
-    "docs/EXPERIMENTY.md",
+    "docs/POKUSY.md",
     "docs/FAKTA.md",
     "docs/pozorovani/SOUHRN.md",
     "docs/pozorovani/poradi_slov.md",
@@ -144,7 +144,8 @@ CODED_SOURCES = (
     "remotefox/remotefox_sifra_zjisteni.md",
     "PISARI.md",
     "TODO.md",
-    "docs/EXPERIMENTY.md",
+    "docs/POKUSY.md",
+    "docs/archiv/EXPERIMENTY_do_2026-10-29.md",
     "RUKOPIS.md",
     "docs/FAKTA.md",
     "docs/hypotezy_agenti/mechanismus.md",
@@ -166,7 +167,7 @@ CODED_SOURCES = (
     "docs/pozorovani/opravy.md",
     "docs/pozorovani/okraje_skenu.md",
 )
-EXPERIMENTS_SOURCE = "docs/EXPERIMENTY.md"
+EXPERIMENTS_SOURCE = "docs/archiv/EXPERIMENTY_do_2026-10-29.md"
 
 
 MAX_ANALYSES = 3

@@ -59,6 +59,7 @@ sekce = "A"
 | `fakta` | `kody`, nebo filtr `sekce`, `stav`, `stazeno`; `view = "tabulka"` (výchozí) / `"seznam"` | řádky `docs/fakta/fakta.toml` ve tvaru tabulek `FAKTA.md`: čtyři sloupce, oddíly O, P a N vlastní (`fakta.LAYOUTS`); řádky jdoucí po sobě se stejnými sloupci = jedna tabulka |
 | `todo` | `id`, nebo filtr `priorita`, `oddil`, `remotefox`; `view = "seznam"` | položky `docs/todo/todo.toml` ve tvaru `TODO.md`: `- **P0 · název** co · pohled: stav`, `cislo` = číslovaná položka, `uvod` = odstavec před ní |
 | `teorie` | `id`, nebo filtr `stav`, `kdo`; `view = "tabulka"` | řádky `docs/teorie/teorie.toml` |
+| `results` | filtr `od` (první den, `"2026-10-20"`), `rodina` (id, nebo seznam); `view = "vety"` | běhy `data/results/` z hlaviček jejich README (parser `tools.refaktor.results_readme`) po dnech od nejnovějšího: věta `co — verdikt; FAKTA kódy · README` (odkaz na GitHub), běhy jednoho dne se stejnou větou v jedné; běhy bez výsledku ve skládacím oddílu dole, běhy jednoho obalu rodiny tam jedním řádkem |
 
 Renderer = modul v `directives/` s `depends(args) -> list[Path]` (cesty od kořene repa, jejichž obsah výstup určuje) a `render(args, data) -> str`, kde `data` je text každé závislosti; vrací markdown, který se vloží místo bloku a projde stejným zpracováním jako text dokumentu (odkazy, kódy, kotvy, hledání). Jméno direktivy a `view` vybírají renderer (`directives.RENDERERS`).
 
@@ -66,7 +67,7 @@ Chyba buildu: neznámá direktiva nebo pohled, neznámý argument, chybějící 
 
 ### Místo pro výsledky baterie analýz (zatím není)
 
-- `results`: direktiva nad výsledky baterie (`data/results/…/analysis_results.toml`) nebo hlavičkou README výsledku; `view = …` vybírá pohled (tabulka čísel, srovnání s minulým během).
+- `results` nad výsledky baterie (`data/results/…/analysis_results.toml`): další pohled (`view = …`: tabulka čísel, srovnání s minulým během) vedle `vety`, který už čte hlavičky README.
 - `view.py` vedle README výsledku: vlastní renderer téhož tvaru (`depends`, `render`), který si výsledek přinese; registruje se cestou, ne jménem, a sha jeho kódu jde do klíče stránky stejně jako u vestavěných rendererů.
 
 Obojí přijde s baterií analýz (plán, fáze 3a); smlouva rendereru se pro ně nemění.

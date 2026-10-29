@@ -23,6 +23,7 @@ from tools.site.directives import fakta
 from tools.site.directives import teorie
 from tools.site.markdown import MARKDOWN
 from tools.site.directives import include
+from tools.site.directives import results
 from tools.site.directives import fakta_list
 
 RENDERERS: dict[tuple[str, str], ModuleType] = {
@@ -31,8 +32,9 @@ RENDERERS: dict[tuple[str, str], ModuleType] = {
     ("fakta", "seznam"): fakta_list,
     ("todo", "seznam"): todo,
     ("teorie", "tabulka"): teorie,
+    ("results", "vety"): results,
 }
-DEFAULT_VIEWS = {"include": "oddil", "fakta": "tabulka", "todo": "seznam", "teorie": "tabulka"}
+DEFAULT_VIEWS = {"include": "oddil", "fakta": "tabulka", "todo": "seznam", "teorie": "tabulka", "results": "vety"}
 OPENING_FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})\s*\{([^}]*)\}\s*$")
 INFO = re.compile(r"^\{([^}]*)\}$")
 

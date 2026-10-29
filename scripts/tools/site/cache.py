@@ -22,7 +22,8 @@ PACKAGE = Path(__file__).resolve().parent
 def code_version() -> str:
     """
     sha256 of the code every page depends on: this package without its directive renderers (the key of a document
-    carries the renderers it uses), its assets, and label_pages.py.
+    carries the renderers it uses), its assets, label_pages.py, and the parser of the headers of results the
+    renderer {results} imports.
     """
     renderers = {Path(renderer.__file__).resolve() for renderer in RENDERERS.values()}
     files = [
@@ -31,6 +32,7 @@ def code_version() -> str:
         if file.suffix in (".py", ".css", ".js") and "__pycache__" not in file.parts and file not in renderers
     ]
     files.append(PACKAGE.parents[1] / "label_pages.py")
+    files.append(PACKAGE.parent / "refaktor" / "results_readme.py")
     return sha256_of(
         b"".join(file.relative_to(file.parents[1]).as_posix().encode() + file.read_bytes() for file in files)
     )

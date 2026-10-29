@@ -220,3 +220,101 @@ def test_key_carries_the_code_of_the_renderer(tmp_path: Path, monkeypatch: pytes
     file.write_text(file.read_text().replace("'one'", "'two'"))
 
     assert directives.key_of("a.md", text) != before
+
+
+GITHUB_RESULTS = "https://github.com/Bystroushaak/lets_crack_voynich/blob/main/data/results"
+
+
+def write_result(project: Path, folder: str, header: str) -> None:
+    readme = project / "data" / "results" / folder / "README.md"
+    readme.parent.mkdir(parents=True, exist_ok=True)
+    readme.write_text(f"# {folder}\n\n```toml\n{header}```\n\nProse.\n", encoding="utf-8")
+
+
+def run_header(
+    day: str, what: str, verdict: str = "", facts: str = "", result: str = "1 of 2", family: str = ""
+) -> str:
+    return (
+        f'jmeno = "{what.lower()}"\ndatum = {day}\nrodina = "{family}"\nco = "{what}"\nverdikt = "{verdict}"\n'
+        f'vysledek = "{result}"\nfakta = [{facts}]\n'
+    )
+
+
+@pytest.fixture
+def results(registers: Path) -> Path:
+    write_result(registers, "2026-10-28_alpha", run_header("2026-10-28", "Alpha", "ne", '"A1"'))
+    write_result(registers, "2026-10-29_beta", run_header("2026-10-29", "Beta", "platí"))
+    write_result(registers, "2026-10-29_beta_controls", run_header("2026-10-29", "Beta", "platí"))
+    write_result(registers, "2026-10-29_gamma", run_header("2026-10-29", "Gamma", result="nezapsáno"))
+    write_result(registers, "2026-10-27_fam", '[rodina]\nid = "fam"\nvyplneno = "auto"\n')
+    for name in ("a", "b"):
+        header = run_header("2026-10-27", f"Fam {name}", result="nezapsáno", family="fam")
+        write_result(registers, f"2026-10-27_fam/2026-10-27_fam_{name}", header)
+    return registers
+
+
+def test_results_are_sentences_by_day_newest_first(results: Path) -> None:
+    write_page(results, "```{results}\n```")
+
+    site = cli.build(jobs=1)
+
+    page = rendered(results)
+    assert site.missing_references == []
+    assert page.index('<h3 id="29-10">') < page.index('<h3 id="28-10">') < page.index("Bez zapsaného výsledku")
+    assert (
+        f'<li>Alpha — <strong>ne</strong>; FAKTA A1 · <a href="{GITHUB_RESULTS}/2026-10-28_alpha/README.md">'
+        "README</a></li>" in page
+    )
+    assert (
+        f'<li>Beta — <strong>platí</strong> · README <a href="{GITHUB_RESULTS}/2026-10-29_beta/README.md">beta</a>, '
+        f'<a href="{GITHUB_RESULTS}/2026-10-29_beta_controls/README.md">beta</a></li>' in page
+    )
+    folded = page.split('<details class="fold"><summary>3 běhy, jejichž README nemá výsledek ani verdikt</summary>')[1]
+    assert folded.index("Gamma") < folded.index("rodina <code>fam</code>: 2 běhy")
+    assert f'<a href="{GITHUB_RESULTS}/2026-10-27_fam/README.md">README</a>' in folded
+
+
+def test_results_filters(results: Path) -> None:
+    write_page(results, '```{results}\nod = "2026-10-29"\n```\n\n```{results}\nrodina = "fam"\n```')
+
+    cli.build(jobs=1)
+
+    page = rendered(results)
+    assert "Alpha" not in page
+    assert page.count("Beta") == 1
+    assert "1 běh," in page and "2 běhy" in page
+
+
+def test_results_filter_choosing_nothing_fails_the_build(results: Path) -> None:
+    write_page(results, '```{results}\nrodina = "nobody"\n```')
+
+    with pytest.raises(ValueError, match="chooses no run"):
+        cli.build(jobs=1)
+
+
+def test_changed_result_renders_again_only_the_page_that_uses_it(results: Path) -> None:
+    write_page(results, "```{results}\n```")
+    cli.build(jobs=1)
+    assert cli.build(jobs=1).documents_rendered == 0
+
+    write_result(results, "2026-10-28_alpha", run_header("2026-10-28", "Alpha", "slabé", '"A1"'))
+    site = cli.build(jobs=1)
+
+    assert site.documents_rendered == 1
+    assert "Alpha — <strong>slabé</strong>" in rendered(results)
+
+
+def test_new_result_shows_on_the_page(results: Path) -> None:
+    write_page(results, "```{results}\n```")
+    cli.build(jobs=1)
+
+    write_result(results, "2026-10-30_delta", run_header("2026-10-30", "Delta", "slabé"))
+    cli.build(jobs=1)
+
+    assert '<h3 id="30-10">' in rendered(results)
+
+
+def test_brief_cuts_at_a_word_and_never_inside_code() -> None:
+    assert directives.results.brief("short `code`") == "short `code`"
+    assert directives.results.brief("one two three four", 9) == "one two …"
+    assert directives.results.brief("one `two three` four", 12) == "one …"

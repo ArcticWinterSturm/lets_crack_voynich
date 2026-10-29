@@ -4,7 +4,7 @@ README of every folder of data/results/ and the catalog data/results/README.md.
 fill:    a README.md for every leaf folder and every family folder the data move (data_move.py) made, filled by
          machine: the header is the first ```toml block (what, question, measure, null, control from the producing
          script's docstring, its old data paths rewritten by the move map; result and verdict from docs/fakta/fakta.toml rows and `**Výsledek:**` of
-         docs/EXPERIMENTY.md / remotefox/remotefox_analyza_kola_pokusy.md sections that name the folder's files;
+         docs/archiv/EXPERIMENTY_do_2026-10-29.md / remotefox/remotefox_analyza_kola_pokusy.md sections that name the folder's files;
          date and commit from git, as the data manifest has them); what cannot be found is "nezapsáno". A README
          whose header says anything but vyplneno = "auto…" is left alone.
 catalog: data/results/README.md, a table by day built only from the headers of the READMEs, so it serves results
@@ -44,7 +44,7 @@ RESULTS = ROOT / "data/results"
 NOT_WRITTEN = "nezapsáno"
 VERDICTS = ("platí", "ne", "slabé", "zčásti", "nerozhodnuto", "staženo")
 FACT_VERDICT = {"✔": "platí", "✖": "ne", "⚠": "s výhradou"}
-WRITEUPS = ("docs/EXPERIMENTY.md", "remotefox/remotefox_analyza_kola_pokusy.md")
+WRITEUPS = ("docs/archiv/EXPERIMENTY_do_2026-10-29.md", "remotefox/remotefox_analyza_kola_pokusy.md")
 LABELS = {
     "otazka": r"Questions?",
     "mira": r"Measures?|Measured|Counted|Rule",
@@ -426,7 +426,12 @@ def write_readme(folder: str, header: dict, prose: str) -> bool:
 
 
 def read_header(readme: Path) -> dict | None:
-    match = re.search(r"```toml\n(.*?)```", readme.read_text(encoding="utf-8"), re.DOTALL)
+    return parse_header(readme.read_text(encoding="utf-8"))
+
+
+def parse_header(text: str) -> dict | None:
+    """The header of a README of a result: its first ```toml block; None when it has none."""
+    match = re.search(r"```toml\n(.*?)```", text, re.DOTALL)
     return tomllib.loads(match.group(1)) if match else None
 
 
