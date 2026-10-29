@@ -15,7 +15,7 @@ skripty = ["scripts/archive/label_crib.py"]
 commit = "3c3488a4"
 verdikt = "platí"
 vysledek = "platí (nevypadnou). 651 názvů v jedenácti seznamech; nejlepší klíč přečte 4–7 popisků z 380, stejně jako u náhodných slov textu, zatímco zasazených deset názvů metoda najde skoro vždy. `doaro` = Taurus nepřečte žádný další popisek."
-zdroj_vysledku = "docs/EXPERIMENTY.md: Vypadnou z popisků názvy měsíců, znamení nebo hvězd?"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Vypadnou z popisků názvy měsíců, znamení nebo hvězd?"
 fakta = []
 soubory = ["label_crib.tsv"]
 data_v_gitu = true

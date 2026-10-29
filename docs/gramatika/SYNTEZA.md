@@ -1,6 +1,6 @@
 # Syntéza: dá se z toho odvodit gramatika?
 
-Odpověď na otázku RemoteFox z 2. 10. 2026: dá se z toho, co víme, odvodit gramatika, a co může určovat podstatná jména a co slovesa. Podklady: [tři pokusy o gramatiku](../../EXPERIMENTY.md#tri-lingviste-pokus-o-gramatiku) (`docs/gramatika/herbar_ruka1.md`, `docs/gramatika/lazne_ruka2.md`, `docs/gramatika/recepty_ruka3.md`), katalog částí slova (`docs/gramatika/KATALOG.md`), paralelní místa (`docs/gramatika/PARALELY.md`), [sedm čtenářů](../../EXPERIMENTY.md#sedm-ctenaru-cteni-ocima) (`docs/pozorovani/SOUHRN.md`, `docs/pozorovani/cast_1.md` až `cast_7.md`), tabulky měření (`docs/FAKTA.md`), popisky (`docs/popisky/PREHLED.md`) a text sám (`data/cteni/`). Nic se tu nepočítalo strojem; kde uvádím počet, je to prosté dohledání slova v čtecích souborech a říkám to.
+Odpověď na otázku RemoteFox z 2. 10. 2026: dá se z toho, co víme, odvodit gramatika, a co může určovat podstatná jména a co slovesa. Podklady: [tři pokusy o gramatiku](../archiv/EXPERIMENTY_do_2026-10-29.md#tri-lingviste-pokus-o-gramatiku) (`docs/gramatika/herbar_ruka1.md`, `docs/gramatika/lazne_ruka2.md`, `docs/gramatika/recepty_ruka3.md`), katalog částí slova (`docs/gramatika/KATALOG.md`), paralelní místa (`docs/gramatika/PARALELY.md`), [sedm čtenářů](../archiv/EXPERIMENTY_do_2026-10-29.md#sedm-ctenaru-cteni-ocima) (`docs/pozorovani/SOUHRN.md`, `docs/pozorovani/cast_1.md` až `cast_7.md`), tabulky měření (`docs/FAKTA.md`), popisky (`docs/popisky/PREHLED.md`) a text sám (`data/cteni/`). Nic se tu nepočítalo strojem; kde uvádím počet, je to prosté dohledání slova v čtecích souborech a říkám to.
 
 ## Shrnutí
 
@@ -276,7 +276,7 @@ Co: u ruky 1 spočítat dvojice `X daiin` a `daiin X` zvlášť podle posledníh
 Výsledek: nesouměrnost jen u `chol` znamená vazbu dvou konkrétních slov, první svého druhu. Nesouměrnost u všech slov na `-l` znamená šev i u ruky 1. Když ve vnitřních pozicích zmizí, byla to poloha v řádku.
 
 **T3. Zbude po odečtení pravopisu nějaká návaznost?**
-Co: každé slovo převést na základní tvar: odříznout `qo-`/`o-` u jader na vysoký znak, odříznout písmeno navíc u prvního slova řádku, sloučit `k`/`t`, `ch`/`sh`, `p`/`f` s `k`, `-ain`/`-aiin`, vrátit `-m` na `-l`/`-r`, sloučit `-y`/`-ey`/`-eey`, srovnat mezery u kousků třídy P. Na tom proudu znovu změřit [zisk slova](../../EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) (F1), shodu koncovek (G1) a opakované řady (F18), po rukách.
+Co: každé slovo převést na základní tvar: odříznout `qo-`/`o-` u jader na vysoký znak, odříznout písmeno navíc u prvního slova řádku, sloučit `k`/`t`, `ch`/`sh`, `p`/`f` s `k`, `-ain`/`-aiin`, vrátit `-m` na `-l`/`-r`, sloučit `-y`/`-ey`/`-eey`, srovnat mezery u kousků třídy P. Na tom proudu znovu změřit [zisk slova](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) (F1), shodu koncovek (G1) a opakované řady (F18), po rukách.
 Výsledek: když zisk slova zůstane u nuly, pravopis žádnou skladbu nezakrýval a verdikt platí. Když vyskočí nad 0,02 (nejnižší skutečný text), zakrýval. Čekám první výsledek: na jádrech samotných je zisk 0,001 (F2) a ruka 2 po sloučení má opakované řady jen z šesti nejčastějších slov.
 Kontrola: skutečný text, na který se uměle nasadí šev, značky řádku a volné tvary; převod musí vrátit původní zisk.
 
@@ -291,7 +291,7 @@ Výsledek: když součet obou drží a jen se přelévá z volného do přilepen
 
 **T6. Drží se některé základní slovo jednoho hesla?** (malá naděje)
 Co: v receptech u každého odstavce najít základní tvar (z T3), který se v něm vrací a v sousedních dvou odstavcích chybí, jako `chedar` na f115r.4–7 (pokus: recepty). Srovnat se zamícháním odstavců uvnitř stránky.
-Výsledek: víc takových slov než v zamíchaném textu by byla první stopa obsahu vázaného na heslo. Projekt už měřil [skok slovníku na hranici odstavce](../../EXPERIMENTY.md#skace-slovnik-na-hranici-odstavce) a metoda nerozlišovala (`EXPERIMENTY.md`); se základními tvary místo syrových slov může mít větší sílu, ale nečekám to.
+Výsledek: víc takových slov než v zamíchaném textu by byla první stopa obsahu vázaného na heslo. Projekt už měřil [skok slovníku na hranici odstavce](../archiv/EXPERIMENTY_do_2026-10-29.md#skace-slovnik-na-hranici-odstavce) a metoda nerozlišovala (`EXPERIMENTY.md`); se základními tvary místo syrových slov může mít větší sílu, ale nečekám to.
 
 ## Dodatek: co vyšlo, když se testy spočítaly
 

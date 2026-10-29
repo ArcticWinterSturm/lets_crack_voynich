@@ -15,7 +15,7 @@ skripty = ["scripts/archive/kostra_p4c_candidates.py"]
 commit = "efc3c828"
 verdikt = "ne"
 vysledek = "pro zařízení `copy4proj_above` na řezu 34 ne, celek běží. Hotovo 2 082 ze 4 005 dílů (782 sloučených), 3 774 773 konfigurací. Nápis složí 2 778, všechny na `k2c34copy4proj_above*` (176 + 484 + 484) a `k4c34copy4proj_above*` (718 + 718 + 198); s nulou chyb písaře žádná a s jednou lokální chybou (špatný nebo vynechaný kus) taky žádná. Každý zásah tedy potřebuje uklouznuté otočení, rozhozený stav, který písař udělat nesmí (chyby jen lokální). Zařízení je posuvné okno přes prstenec 3: 317 až 340 různých kusů proti ~10 u ostatních; 30 čerstvých nulových tabulek skládá stejně nebo víc s p 0,26 až 0,58 na kombinaci, součet p 0,77. · I155: Rosetta f66r v kanonu s jednou chybou písaře (`kostra_p4c`), průběžně: zařízení `copy4proj_above` na řezu 34 nápis bez uklouznutého stavu nesloží; celek běží (2 082 ze 4 005 dílů (782 sloučených), 3 774 773 konfigurací (celek: I164); skládá 2 778, všechny na `k2c34`/`k4c34copy4proj_above*`; s nulou chyb 0, s jednou lokální chybou (špatný nebo vynechaný kus) 0, každý zásah stojí na uklouznutém otočení; zařízení = posuvné okno přes prstenec 3 (317 až 340 kusů), 30 nulových tabulek p 0,26 až 0,58 na kombinaci, součet 0,77)"
-zdroj_vysledku = "docs/EXPERIMENTY.md: Rosetta f66r v kanonu s jednou chybou písaře, průběžně (I155); docs/fakta/fakta.toml I155"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Rosetta f66r v kanonu s jednou chybou písaře, průběžně (I155); docs/fakta/fakta.toml I155"
 fakta = ["I155"]
 soubory = ["kostra_p4c_candidates_run.txt"]
 data_v_gitu = true

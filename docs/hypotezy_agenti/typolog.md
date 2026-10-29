@@ -51,7 +51,7 @@ foliorum  → [fo]    + třída -m   → [ ][ ][ch] [e][d][y]
 rute      → [ru]    + třída -e   → [q][o][k]  [ee][ ][y]
 ```
 
-**Omezení.** 1 ano. 2 ano. 6 a 7 částečně. 4 ano, je-li koncovka volná. **3 cestou C1**: projekt už [změřil 16 z 21](../../EXPERIMENTY.md#sifry-na-dvou-slotech-slova-zkratka-zacatek-trida-konce) (`head_ciphers.py`), ale jen nad seznamem zamíchaným po 300 slovech; nad souvislým textem 0,11–0,78. Skutečný receptář má návaznost 0,35–0,56. Kandidát tedy stojí na tom, zda existuje výčet bez pořadí, a to žádný skutečný žánr není (oddíl C).
+**Omezení.** 1 ano. 2 ano. 6 a 7 částečně. 4 ano, je-li koncovka volná. **3 cestou C1**: projekt už [změřil 16 z 21](../archiv/EXPERIMENTY_do_2026-10-29.md#sifry-na-dvou-slotech-slova-zkratka-zacatek-trida-konce) (`head_ciphers.py`), ale jen nad seznamem zamíchaným po 300 slovech; nad souvislým textem 0,11–0,78. Skutečný receptář má návaznost 0,35–0,56. Kandidát tedy stojí na tom, zda existuje výčet bez pořadí, a to žádný skutečný žánr není (oddíl C).
 
 **Jazyk a cesta.** Latina nebo italština, severní Itálie, lékařské prostředí. Nejméně exotické.
 
@@ -128,7 +128,7 @@ qayna-t-ğıl  [qayna][t][ğıl]
 
 ### 7. Slovo jako číslo v písmenné soustavě s pevnými místy (kódová kniha)
 
-**Skutečný vzor.** Řecké a hebrejské písmenné číslice: jiná písmena pro jednotky, desítky, stovky, každé jen na svém místě; `͵ατμε` = 1345 je `[͵α][τ][μ][ε]`. Cisterciácké číslice (13.–15. století) skládají číslo do 9999 z jedné značky se čtyřmi místy. [Římské číslice už projekt měřil](../../EXPERIMENTY.md#text-z-cisel-psanych-rimskymi-cislicemi): trefí bity na znak, počet konců, zisk slova 0,000 a 9 bitů na slovo, tedy to, co žádný jazyk.
+**Skutečný vzor.** Řecké a hebrejské písmenné číslice: jiná písmena pro jednotky, desítky, stovky, každé jen na svém místě; `͵ατμε` = 1345 je `[͵α][τ][μ][ε]`. Cisterciácké číslice (13.–15. století) skládají číslo do 9999 z jedné značky se čtyřmi místy. [Římské číslice už projekt měřil](../archiv/EXPERIMENTY_do_2026-10-29.md#text-z-cisel-psanych-rimskymi-cislicemi): trefí bity na znak, počet konců, zisk slova 0,000 a 9 bitů na slovo, tedy to, co žádný jazyk.
 
 **Omezení.** 2 ano. 1 ano (mřížka je plná z definice). C5 ano (častá čísla nejsou kratší). 8 ano (totéž číslo u různých věcí je přirozené). 3 cestou C5. **Proti:** místa čísla jsou na sobě skoro nezávislá, ve Voynichu jádro říká o koncovce 0,85 bitu (G10). Jazyk by pod tím byl jen přes kódovou knihu a ta píše totéž vždy stejně (padá na 4), ledaže má na slovo víc čísel. Z hlavy to nejde.
 

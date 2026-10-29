@@ -62,7 +62,7 @@ Texty skupiny čte `language_model.Language(group, "medieval")` a `f66r_column_l
 
 ## Kontroly
 
-- `data/controls/esperanto_fundamenta_krestomatio.txt`, `esperanto_sorcxisto_de_oz.txt`: 2 soubory (120 120 a 34 721 slov); žádný skript v `scripts/` je dnes nečte, zmiňuje je jen `docs/EXPERIMENTY.md`.
+- `data/controls/esperanto_fundamenta_krestomatio.txt`, `esperanto_sorcxisto_de_oz.txt`: 2 soubory (120 120 a 34 721 slov); žádný skript v `scripts/` je dnes nečte, zmiňuje je jen `docs/archiv/EXPERIMENTY_do_2026-10-29.md`.
 - `data/controls/magic/`: 12 textů (`arsnotoria_*`, `enochian_*`, `magicnames_*`, `starnames_*`, `voces_*`), manifest [MANIFEST_magic](data/controls/magic/MANIFEST_magic.md); čte je `scripts/archive/analysis/small_texts.py` (`WORDS` = 2 000, text kratší se vynechá).
 - `data/gibberish/`: 38 textů `Gibberish - D*_NN.txt` (lidský gibberish, Gaskell a Bowern 2022) + `gib.zip`; čte je `scripts/archive/analysis/human_randomness.py`.
 - `data/naibbe/`: 15 souborů z repozitáře šifry Naibbe (kód, šifrované a otevřené příklady, tabulky `references/naibbe_tables.csv`), původ v [ZDROJ](data/naibbe/ZDROJ.md); čte je `scripts/naibbe_tests.py` (`SOURCE` = `naibbe`).

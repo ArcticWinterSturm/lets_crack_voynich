@@ -11,7 +11,7 @@ Co lamače měří a co vyšlo, je na stránce [Bruteforcer](bruteforcer.md); ta
 3. **[Rodina v poolu](#rodiny-uloh).** Jedna představa o šifrování a nástroj, který ji projde celou: hrubá síla po programech, síto strojů, kostra kola se stavem, měkký solver. Úlohy jsou kusy do hodiny a běží na strojích poolu ([jak to běží](#jak-bezi-pool)).
 4. **[Kontrola se zasazeným textem](#kontrola).** Nástroj musí naslepo najít náš text zašifrovaný známým strojem, ve tvaru rukopisu, s cizími kusy a s lokálními chybami písaře. Dokud kontrola neprojde, „rukopis nečte“ znamená jen „slabé“.
 5. **[Soudci čteného textu](#soudci-cteneho-textu).** Trigramy a slovník dobových jazyků, vazba slovo → slovo a rozmanitost slov proti pásmu jazyků téhož tvaru.
-6. **Verdikt a zápis.** Zisk rukopisu nad nulou spočítanou týmž kódem, kandidát jako odlehlá hodnota proti celé rodině; výsledek jde do [EXPERIMENTY](../EXPERIMENTY.md), [FAKTA](../FAKTA.md), [rejstříku teorií](../teorie/README.md) a na stránku rodiny ([rodiny pokusů](rodiny/README.md)).
+6. **Verdikt a zápis.** Zisk rukopisu nad nulou spočítanou týmž kódem, kandidát jako odlehlá hodnota proti celé rodině; výsledek jde do [EXPERIMENTY](../archiv/EXPERIMENTY_do_2026-10-29.md), [FAKTA](../FAKTA.md), [rejstříku teorií](../teorie/README.md) a na stránku rodiny ([rodiny pokusů](rodiny/README.md)).
 
 ## Čtení rukopisu
 

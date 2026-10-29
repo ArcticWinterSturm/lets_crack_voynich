@@ -180,7 +180,7 @@ Co z toho plyne:
 
 ### Slepé hledání a jeho síla
 
-Ve Voynichu nemůžu hledat „slovo po jednotce“, protože [předchozí slovo další nenapovídá](../../EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) (F1). Zbývá hledat **malou skupinu slov, která se v textu drží pohromadě**: pro 150 nejčastějších slov spočítám výskyty v kusech po 60 slovech a hledám osmici, jejíž počty spolu nejvíc stoupají a klesají.
+Ve Voynichu nemůžu hledat „slovo po jednotce“, protože [předchozí slovo další nenapovídá](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) (F1). Zbývá hledat **malou skupinu slov, která se v textu drží pohromadě**: pro 150 nejčastějších slov spočítám výskyty v kusech po 60 slovech a hledám osmici, jejíž počty spolu nejvíc stoupají a klesají.
 
 Kontrola na skutečných textech, kde je každé slovo nahrazené kódem (35 textů, které mají mezi 150 nejčastějšími slovy aspoň tři číslovky):
 
@@ -205,7 +205,7 @@ Druhá kontrola, zasazený signál: do voynichovských receptů jsem na místa, 
 | herbář A (ruka 1) | 8 020 | `daiin cthor otaiin chodaiin qotol qotor choiin ytor` | 0,197 | 0,178 ± 0,011 | 0,204 ± 0,011 |
 | kruhy a paprsky | 2 721 | `k m t @170; @171; @172; f @169;v` | 0,936 | 0,364 ± 0,027 | |
 
-- **Recepty:** nejlepší osmice jsou slova na `-edy`/`-eey` s předponou `qok-`/`ok-`. Proti zamíchání celé sekce je to silné, ale když slova zamíchám jen uvnitř stránek, zbude 2,4 sd. Skupina tedy drží pohromadě hlavně proto, že některé stránky mají těch slov víc. To je známý [posun slovníku po stránkách](../../EXPERIMENTY.md#slovnik-stranek-pomaly-drift-nebo-obsah), ne číslovky: osm tvarů jednoho vzoru, které tvoří 5 % slov sekce, je na číslovky moc (skutečné receptáře 0,5–2 %) a nejsou krátké.
+- **Recepty:** nejlepší osmice jsou slova na `-edy`/`-eey` s předponou `qok-`/`ok-`. Proti zamíchání celé sekce je to silné, ale když slova zamíchám jen uvnitř stránek, zbude 2,4 sd. Skupina tedy drží pohromadě hlavně proto, že některé stránky mají těch slov víc. To je známý [posun slovníku po stránkách](../archiv/EXPERIMENTY_do_2026-10-29.md#slovnik-stranek-pomaly-drift-nebo-obsah), ne číslovky: osm tvarů jednoho vzoru, které tvoří 5 % slov sekce, je na číslovky moc (skutečné receptáře 0,5–2 %) a nejsou krátké.
 - **Lázně a herbář A:** nejlepší osmice se od zamíchání uvnitř stránek neliší (1,9 sd a méně než 0).
 - **Kruhy:** hledání samo najde řadu z f57v. To je jediné místo, kde skupina vyčnívá jasně.
 
@@ -232,7 +232,7 @@ Proti číslům mluví tři věci:
 - **Je jich moc.** Slova na `-a(i)n` tvoří 12–18 % všech slov; samotné `daiin` 4,8 % herbáře A. Číslovky 2–12 dohromady mají ve skutečných herbářích 0,3 %.
 - **V receptech není rozložení „číselnější“ než jinde.** Liší se [podle ruky](../../PISARI.md) (ruka 1: 15 : 84 : 2 v herbáři i ve farmacii), což projekt už ví (B4).
 
-Jedna věc ale s „[je to jen zvyk písaře](../../EXPERIMENTY.md#je-pocet-carek-i-ain-aiin-zvyk-pisare)“ úplně nesedí: **táž ruka 2 píše v lázních jednu čárku v 53 %, v herbáři v 19 %.** Platí to i pro jeden kmen: `dain`/`daiin` 40/81 v lázních proti 6/55 v herbáři. Počet čárek tedy závisí i na oddílu nebo na tom, co se píše. Neříká to, že jde o čísla (v lázních se od herbáře liší skoro všechno), ale B4 by stálo za to přeměřit po oddílech.
+Jedna věc ale s „[je to jen zvyk písaře](../archiv/EXPERIMENTY_do_2026-10-29.md#je-pocet-carek-i-ain-aiin-zvyk-pisare)“ úplně nesedí: **táž ruka 2 píše v lázních jednu čárku v 53 %, v herbáři v 19 %.** Platí to i pro jeden kmen: `dain`/`daiin` 40/81 v lázních proti 6/55 v herbáři. Počet čárek tedy závisí i na oddílu nebo na tom, co se píše. Neříká to, že jde o čísla (v lázních se od herbáře liší skoro všechno), ale B4 by stálo za to přeměřit po oddílech.
 
 ### Kde stojí `daiin`
 
@@ -244,7 +244,7 @@ Dávka by v receptu stála na stálém místě (typicky ke konci položky nebo p
 | lázně (87 odstavců) | 1,30 % | 2,6 % (+3,0 sd) | 1,2 % (−0,1 sd) | 0,0 % (−1,1 sd) |
 | herbář A (179 odstavců) | 4,83 % | 4,0 % (−1,2 sd) | 7,2 % (+3,5 sd) | 11,7 % (+4,3 sd) |
 
-- **V receptech `daiin` na konci odstavce nestojí** častěji než kdekoli jinde. Stojí na začátku řádku, což je známé [písmeno navíc před prvním slovem řádku](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic) (E3: `d` + `aiin`).
+- **V receptech `daiin` na konci odstavce nestojí** častěji než kdekoli jinde. Stojí na začátku řádku, což je známé [písmeno navíc před prvním slovem řádku](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) (E3: `d` + `aiin`).
 - **Odstavec bez jediného slova na `-aiin`:** v receptech 5 z 292 (při zamíchání 1,8 ± 1,3). „Každý recept má svou dávku“ z toho neplyne ani jedním směrem; při 18 % slov je `-aiin` skoro v každém odstavci i náhodou.
 - **Slovo před `daiin`/`aiin`:** v receptech nejčastěji `or` (20×, náhodou 2,6), `r`, `ar`, `s`. To jsou známé kousky rozdělených slov (`or ain`, F14), ne jednotky míry.
 - **Herbář A:** odstavec končí slovem `daiin` v 11,7 % (21 ze 179), dvakrát častěji než náhodné místo. Zčásti je to konec řádku (7,2 %; F15 ví, že `dain` ke konci řádku přibývá). Je to jediné místo, kde `daiin` stojí tam, kde by mohla stát závěrečná dávka, ale stejně dobře tam může stát běžné koncové slovo věty.

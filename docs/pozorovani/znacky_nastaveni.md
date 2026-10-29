@@ -15,7 +15,7 @@ Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. pyt
 3. **První znak řádku se řídí řádkem nad sebou a má směr.** To první projekt zná (E12), směr je nový. Je to nejbližší věc ke „značce u řádku, která se posouvá“, ale poměry jsou 2 až 3 ku 1, ne pevná řada.
 4. **Vzácné znaky nestojí v pravidelném kroku.** Na okrajích řádků jich je víc, než dá náhoda, ale jsou to známé koncové tvary a ozdobné první znaky stránek, pokaždé jiný kód.
 5. **Osamělé znaky v textu nemají pravidelné místo ani krok.** Nejlepší stránka (f79r) se při stejném hledání na zamíchaném textu najde v 77 případech z 1000.
-6. **Hlavička stránky ani [archu](../../EXPERIMENTY.md#je-jednotkou-arch-pergamenu) není.** První znak, první slovo ani první řádek nejsou na stránkách jednoho archu stejné častěji, než když se stránky téhož oddílu a téže ruky zamíchají.
+6. **Hlavička stránky ani [archu](../archiv/EXPERIMENTY_do_2026-10-29.md#je-jednotkou-arch-pergamenu) není.** První znak, první slovo ani první řádek nejsou na stránkách jednoho archu stejné častěji, než když se stránky téhož oddílu a téže ruky zamíchají.
 
 ## Co se hledalo a jak
 

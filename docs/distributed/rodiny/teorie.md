@@ -42,6 +42,6 @@ V téhle podobě (písmeno = položka, otočení jen se stránkou a řádkem) ko
 - Script: `scripts/lamac_teorie.py`.
 - Výpisy: `data/pool/lamac_teorie_*_run.txt`.
 - FAKTA: I123 v [tabulkách měření](../../FAKTA.md).
-- Zápisy: [stroj podle teorie](../../EXPERIMENTY.md#stroj-podle-teorie-s-proslou-kontrolou-i123), tabulka po bězích na [stránce lamače](../bruteforcer.md#stroj-podle-teorie-prvni-verdikty-s-proslou-kontrolou).
+- Zápisy: [stroj podle teorie](../../archiv/EXPERIMENTY_do_2026-10-29.md#stroj-podle-teorie-s-proslou-kontrolou-i123), tabulka po bězích na [stránce lamače](../bruteforcer.md#stroj-podle-teorie-prvni-verdikty-s-proslou-kontrolou).
 
 Stav: **hotovo** (14. až 16. 10.; platí běhy po opravě lamače z 15. 10.).

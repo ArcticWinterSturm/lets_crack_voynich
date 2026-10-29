@@ -63,6 +63,6 @@ Drift po řádku, který rukopis má, umí vyrobit kolo, které se posouvá po s
 - Scripty: `scripts/sito_stateful.py` (`--measure fingerprints`, `--fixed-start`), `scripts/fingerprints.py`, `scripts/archive/fingerprints_report.py` (součet celého běhu).
 - Výpisy: `data/results/2026-10-16_sito_stateful/sito_stateful_run.txt` (36 měr), `data/results/2026-10-16_sito_stateful/2026-10-16_fingerprints/fingerprints_run.txt` (otisky rukopisu, kontrola, zkušební kus), `data/results/2026-10-16_fingerprints_report/fingerprints_report_run.txt` (celý běh s pevným startem).
 - FAKTA: I128 v [tabulkách měření](../../FAKTA.md); otisky stojí na řádcích D1, D2, D18, E1, I95, I96, I101, I112.
-- Zápis: [síto se stavem](../../EXPERIMENTY.md#sito-se-stavem-i128).
+- Zápis: [síto se stavem](../../archiv/EXPERIMENTY_do_2026-10-29.md#sito-se-stavem-i128).
 
 Stav: **hotovo** pro 36 měr a pro otisky s pevným startem (16. 10.); míra z otisků jako soudce bez pevného startu se staví.

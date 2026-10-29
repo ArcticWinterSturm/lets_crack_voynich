@@ -20,6 +20,6 @@ data_v_gitu = true
 vyplneno = "ručně"
 ```
 
-Geometrické hledání se čtením zpět, vlna 3 na f66r se vstupem na prstenci 4 (I247). Zápis pokusu: [docs/EXPERIMENTY.md](../../../docs/EXPERIMENTY.md#geometricke-hledani-se-ctenim-zpet-vlna-3-na-f66r-se-vstupem-na-prstenci-4-i247).
+Geometrické hledání se čtením zpět, vlna 3 na f66r se vstupem na prstenci 4 (I247). Zápis pokusu: [docs/EXPERIMENTY.md](../../../docs/archiv/EXPERIMENTY_do_2026-10-29.md#geometricke-hledani-se-ctenim-zpet-vlna-3-na-f66r-se-vstupem-na-prstenci-4-i247).
 
 Soubory: [geo_readback3d_run.txt](geo_readback3d_run.txt) (finální floor se silou a f66r). Kontrolní běh před f66r (lokální průchod, jen planty a Timm): [data/geo_readback3d_controls_run.txt](../../geo_readback3d_controls_run.txt).

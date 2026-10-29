@@ -2,7 +2,7 @@
 
 ## Myšlenka
 
-Obrátit pořadí: místo luštit rukopis zařízením z kola napřed najít *jakýkoli* malý stroj, který nese otevřený text a píše text tvaru rukopisu, a teprve ten přiřadit dílům kola. Každá rodina z kola dosud končí na 10 až 20 z 36 měr a mine vždy totéž: stavbu slova (pozice znaků, „mimo vzorec“), šev, lokalitu (shluky, barva odstavce, obliba archu) a `k`-kmeny po `-y`/`-n` ([brána kostry, I135](../../EXPERIMENTY.md#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135), staženo). Stroj je proto slotový: slovo = předpona + jádro + koncovka ze sad, písmena otevřeného textu volí jádro (a se skupinou i koncovku nebo předponu), šev, místo v řádku a stránka nastavují zbytek. Návrh „kolo-assembly“ je RemoteFoxův (16. 10.), tohle je jeho dopředná půlka.
+Obrátit pořadí: místo luštit rukopis zařízením z kola napřed najít *jakýkoli* malý stroj, který nese otevřený text a píše text tvaru rukopisu, a teprve ten přiřadit dílům kola. Každá rodina z kola dosud končí na 10 až 20 z 36 měr a mine vždy totéž: stavbu slova (pozice znaků, „mimo vzorec“), šev, lokalitu (shluky, barva odstavce, obliba archu) a `k`-kmeny po `-y`/`-n` ([brána kostry, I135](../../archiv/EXPERIMENTY_do_2026-10-29.md#dopredna-brana-kostry-nepusti-zadne-zarizeni-i135), staženo). Stroj je proto slotový: slovo = předpona + jádro + koncovka ze sad, písmena otevřeného textu volí jádro (a se skupinou i koncovku nebo předponu), šev, místo v řádku a stránka nastavují zbytek. Návrh „kolo-assembly“ je RemoteFoxův (16. 10.), tohle je jeho dopředná půlka.
 
 ## Jak
 
@@ -45,6 +45,6 @@ Hledání tedy stroj své třídy najde, když tam je; 400 tahů někdy nestač�
 
 - Scripty: `scripts/archive/wheel_assembly.py`, `scripts/archive/wheel_assembly_summary.py`, `tests/archive/test_wheel_assembly.py`.
 - Výpisy: `data/results/2026-10-19_wheel_assembly/wheel_assembly_run.txt` (obě kola, běh po běhu s tabulkou měr nejlepšího programu), `data/results/2026-10-19_wheel_assembly_summary/wheel_assembly_summary_run.txt`.
-- FAKTA: I136. Zápis: [EXPERIMENTY](../../EXPERIMENTY.md#slotovy-stroj-s-obsahem-nedosahne-tvaru-rukopisu-i136).
+- FAKTA: I136. Zápis: [EXPERIMENTY](../../archiv/EXPERIMENTY_do_2026-10-29.md#slotovy-stroj-s-obsahem-nedosahne-tvaru-rukopisu-i136).
 
 Stav: **staženo** (19. 10. 2026, [FAKTA N23](../../FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim)): test četl rukopis jedním čtením na knihu a skládal slovo z pevných sad; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola.

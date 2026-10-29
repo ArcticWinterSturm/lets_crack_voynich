@@ -81,13 +81,13 @@ Gaskell, D. E. & Bowern, C. L. (2022), "Gibberish after all? Voynichese is stati
 Jádro ("token identity téměř nepredikuje další token; pořadí sedí na hranách; T&S generator dává taky ~0") je **už publikováno** — Reddy & Knight 2011 kvalitativně, Rozanova & Temerev 2026 kvantitativně na ZL3b se stejnými kontrolami (A/B zvlášť ≈ 0, edge 0.197 bits, T&S generator weak order). Náš výsledek je z velké části **nezávislá replikace jinou metodou**.
 
 Co R&T nemají a my ano:
-1. **[Nested / screening-off test na celé další slovo](../../EXPERIMENTY.md#kolik-vazby-sousedu-je-slovni-a-kolik-hranicni).** R&T ukazují "whole previous token predicts next *first glyph* no better than last glyph" a zvlášť MI token→token. Netestují I(W_t; W_t+1 | class_t, class_t+1) ≈ 0, tj. že celá adjacent závislost je Markov na (last glyph, first-glyph-po-prefixu). To je silnější tvrzení: předchozí slovo je svým posledním glyfem plně "screened off".
+1. **[Nested / screening-off test na celé další slovo](../archiv/EXPERIMENTY_do_2026-10-29.md#kolik-vazby-sousedu-je-slovni-a-kolik-hranicni).** R&T ukazují "whole previous token predicts next *first glyph* no better than last glyph" a zvlášť MI token→token. Netestují I(W_t; W_t+1 | class_t, class_t+1) ≈ 0, tj. že celá adjacent závislost je Markov na (last glyph, first-glyph-po-prefixu). To je silnější tvrzení: předchozí slovo je svým posledním glyfem plně "screened off".
 2. **[Held-out interpolated LM (bits/word)](../pozorovani/poradi_slov.md#2-held-out-jazykovy-model) místo plug-in MI s capem.** R&T sami přiznávají 98 % shuffle bias a závislost na capu; held-out cross-entropy gain tenhle problém nemá (a není nutné volit cap). Hypotéza: robustnější, ale ověřit, že smoothing/interpolace nepotlačuje gain u malých korpusů.
 3. **Kontrola pravopisné nestability:** ENHG verš s nestabilním spellingem (nejnižší, stále 0.04) a **consonant skeletons (0.13–0.32)** — vyvrací námitku "abjad / verbose cipher / variantní spelling rozmaže word bigramy", kterou R&T neřeší (jejich kontroly jsou normalizované edice).
 4. **Class definice přes prefix (qo-/o-)** — R&T berou surový první glyf (proto dominuje y→q). Naše třída po odstranění prefixu je jiná dekompozice; v B nese většinu MI (last, first) — kompatibilní s R&T 0.248 bits pro B, ale čísla nejsou přímo srovnatelná.
 
 Co nové **není** / slabiny:
-- [T&S generator](../../EXPERIMENTY.md#opisovani-s-obmenou-timm-schinner) = 0.000 replikuje R&T (i je to proti nám: tenhle test **nediskriminuje** generator vs VMS; diskriminují podle R&T edge coupling a hapax share).
+- [T&S generator](../archiv/EXPERIMENTY_do_2026-10-29.md#opisovani-s-obmenou-timm-schinner) = 0.000 replikuje R&T (i je to proti nám: tenhle test **nediskriminuje** generator vs VMS; diskriminují podle R&T edge coupling a hapax share).
 - Chybí kalibrace na human gibberish — literatura ji nemá a G&B data jsou na to příliš krátká.
 - Amancio 2013 tvrdí "word order not by chance" — R&T to vykládají jako edge/long-range efekt; náš nested test to umí rozhodnout přímo (pokud class-bigram vysvětlí i jejich network statistiky), ale to jsme nespočítali.
 

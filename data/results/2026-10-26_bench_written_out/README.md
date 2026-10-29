@@ -15,7 +15,7 @@ skripty = ["scripts/bench_written_out.py"]
 commit = "4bda916b"
 verdikt = "s výhradou"
 vysledek = "po stránkách slabě platí, pokračování podobu nevolí. Mezislovní korelace stránky (podoba téhož slova se na stránce posouvá spolu s jinými slovy): z +4,86 / +2,46 / +3,86, kontrola prošla (plant 0,2 z 4,2; 0,4 z 15,2), síla na polovině plantu 0,2 jen 0,19. Vzájemná informace podoby se stránkou při daném slově z +2,5 / +2,3 / +2,7, kontrola neprošla. Pokračování (bez stránky v klíči): z −0,01 / +2,37 / +1,61, kontrola prošla, ne / slabé / ne. · I218: Volba lavice proti rozepsanému `e` u téhož slova jde slabě po stránkách, pokračování (`y` / `dy`) ji nevolí. Podobu nejsilněji volí předpona: nese ji místo lavicového tahu (`ee`/`sh`) v předponě, odstupňovaně (tah na konci předpony > tah dřív > žádný); čtení „předpona = stav šifry“ se nepotvrdilo (ve skupině bez tahu `qo`/`o`/`y`/`l` předpona v rukách 1, 2 nevolí nic). Lavici na začátku slova spojení tahu nevysvětlí. (korelace stránky z +4,86 / +2,46 / +3,86 (kontrola prošla, síla 0,19 na polovině plantu 0,2); MI při slovu z +2,5 / +2,3 / +2,7 (kontrola neprošla); pokračování z −0,01 / +2,37 / +1,61; předpona z +3,5 / +20,4 / +24,5 (K1 0,6 a 0,8 prošla, K2 čistá); lavicový tah kdekoli v předponě z +3,7 / +32,9 / +35,3; podíl lavic: tah na konci 0,88 / 0,96 / 0,95, tah dřív (`cho`, `sho`) 0,81 / 0,50 / 0,49, bez tahu 0,32 / 0,08 / 0,05, začátek slova 0,91 / 0,50 / 0,28)"
-zdroj_vysledku = "docs/EXPERIMENTY.md: Lavice, nebo rozepsané `e` u téhož slova (I218); docs/fakta/fakta.toml I218"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Lavice, nebo rozepsané `e` u téhož slova (I218); docs/fakta/fakta.toml I218"
 fakta = ["I218"]
 soubory = ["bench_written_out_run.txt"]
 data_v_gitu = true

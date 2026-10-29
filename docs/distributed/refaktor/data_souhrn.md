@@ -48,7 +48,7 @@ data/
   - `docs/distributed/rodiny/*.md`: 60 (`geometricke_hledani` 20, `README` 11, `kostra` 9, `wheel_vm` 6, `hruba_sila` 4, `sito_stroju` 3, sedm souborů po 1)
   - **`remotefox/`: 27** (`remotefox_bruteforcer.md` 16, `remotefox_sifra_zjisteni.md` 11)
   - `docs/smer.md` 2; `docs/distributed/system.md`, `docs/archiv/KARTA_2026-10-29.md`, `TODO.md` po 1
-- **Cesty v `kódu`:** navíc 1 368 cest, ze kterých `build_site` dělá odkazy. Po přesunu z nich zůstane holý text. Nejvíc jich je v `docs/EXPERIMENTY.md` (312), `docs/FAKTA.md` (262), `ZMENY.md` (154), `remotefox/remotefox_analyza_kola_pokusy.md` (124), `docs/archiv/log_08.md` (83), `docs/fakta/fakta.toml` (77) a `scripts/INDEX.md` (47). **V `remotefox/` jich je 191**, z toho 18 v `remotefox_analyza_kola.md`, která se bez jeho pokynu nemění.
+- **Cesty v `kódu`:** navíc 1 368 cest, ze kterých `build_site` dělá odkazy. Po přesunu z nich zůstane holý text. Nejvíc jich je v `docs/archiv/EXPERIMENTY_do_2026-10-29.md` (312), `docs/FAKTA.md` (262), `ZMENY.md` (154), `remotefox/remotefox_analyza_kola_pokusy.md` (124), `docs/archiv/log_08.md` (83), `docs/fakta/fakta.toml` (77) a `scripts/INDEX.md` (47). **V `remotefox/` jich je 191**, z toho 18 v `remotefox_analyza_kola.md`, která se bez jeho pokynu nemění.
 - **Jména, která nejsou jednoznačná:** 18 přesouvaných souborů nemá v repu jednoznačné jméno (`wheel_table_rules_*`, `line_start_run.txt` …). Holé jméno je proto po přesunu nenajde.
 - **Doporučení:** dokumenty nepřepisovat. Stačí, když `build_site` dostane mapu přesunů z manifestu (stará cesta → nová) a starou cestu přesměruje. V `remotefox/` se tak nesáhne na nic, funguje to i pro `ZMENY.md`, `docs/archiv/log_08.md` a `docs/archiv/` a vyřeší to i nejednoznačná jména. Mechanický přepis cesty v `remotefox/` jen na jeho pokyn.
 
@@ -134,7 +134,7 @@ Obal rodiny má hlavičku `[rodina]` s poli `id`, `datum`, `title` a `descriptio
 - `skript`: výrobce je znám u 670 listů. Z docstringu skriptu jde `otazka`, `mira`, `nula` a `kontrola`. Ze 401 skriptů má popisek „Measure“ 134, „Null“ 116, „Control“ 105 a „Question“ 75; jinde se do `otazka` vezme první odstavec.
 - `vysledek` a `verdikt`:
   - u 230 listů z řádku FAKTA (věta, čísla, ✔ ⚠ ✖ → verdikt),
-  - u 85 listů z `**Výsledek:**` v `docs/EXPERIMENTY.md`, kde oddíl soubor jmenuje.
+  - u 85 listů z `**Výsledek:**` v `docs/archiv/EXPERIMENTY_do_2026-10-29.md`, kde oddíl soubor jmenuje.
 - `datum` a `commit` z gitu.
 - **Bez výsledku:** 444 listů nemá ani FAKTA, ani EXPERIMENTY, takže dostanou `verdikt = ""` a `vyplneno = "auto, výsledek nezapsán"`. U 46 z nich chybí i výrobce. Tyhle listy katalog ukáže zvlášť.
 

@@ -11,7 +11,7 @@ listy = ["2026-10-24_sieve_survivor_read2_check", "2026-10-24_sieve_survivor_rea
 soubory = ["sieve_survivor_read_jobs.txt", "sieve_survivor_read_run.txt"]
 verdikt = "slabé / s výhradou"
 vysledek = "slabé; žádný přeživší nečte svou ruku, většina neověřitelná. Každý přeživší řezu měření 2 (`l2xd2`, fold; ruka 1 263, ruka 2 891 s M11 jako značkou, ruka 3 9 jader; 597 skupin čtení) rozlámán na své ruce jako v I179, se zasazenou latinou a starou češtinou téhož stroje mezi blízkými a vzdálenými náhodnými stroji. Nečte 93 / 289 / 1 jader, neověřitelné 170 / 602 / 8; nejvyšší z ruky nad nulou přes 597 skupin je +2,7, maximum šumu. · I183: Ověření přeživších síta měření 2 (`l2xd2`, fold, řez) luštěním, verze 1: žádný nečte svou ruku, většina neověřitelná (597 skupin čtení, 1 163 jader (ruka 1 263, ruka 2 891 s M11 jako značkou, ruka 3 9): nečte 93 / 289 / 1, neověřitelné 170 / 602 / 8; nejvyšší z ruky nad nulou přes 597 skupin +2,7 = maximum šumu; neověřitelné hlavně tam, kde vzdálený náhodný stroj přebije zisk vlastního plantu)"
-zdroj_vysledku = "docs/EXPERIMENTY.md: Ověření přeživších síta luštěním, verze 1 (I183); docs/fakta/fakta.toml I183"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Ověření přeživších síta luštěním, verze 1 (I183); docs/fakta/fakta.toml I183"
 fakta = ["I183"]
 vyplneno = "auto"
 ```

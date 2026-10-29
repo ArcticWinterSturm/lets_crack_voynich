@@ -1,6 +1,6 @@
 # Čtení lázní přes popisky, část 2: f80r, f82r, f82v, f84r
 
-Nápad RemoteFox: slovo, které někde stojí jako popisek u kresby, v běžném textu [nahradit věcí, na kterou ukazuje](../../EXPERIMENTY.md#zacne-text-davat-smysl-kdyz-se-popiskova-slova-nahradi-vecmi), a podívat se, jestli text začne dávat smysl. Tady je čtení čtyř stránek, slovo za slovem, bez skriptů. Podklady: `data/cteni_popisky/<stránka>.txt`, `images/popisky/<stránka>.jpg`, `docs/popisky/<stránka>.md`, `docs/popisky/SLOVA.md`.
+Nápad RemoteFox: slovo, které někde stojí jako popisek u kresby, v běžném textu [nahradit věcí, na kterou ukazuje](../archiv/EXPERIMENTY_do_2026-10-29.md#zacne-text-davat-smysl-kdyz-se-popiskova-slova-nahradi-vecmi), a podívat se, jestli text začne dávat smysl. Tady je čtení čtyř stránek, slovo za slovem, bez skriptů. Podklady: `data/cteni_popisky/<stránka>.txt`, `images/popisky/<stránka>.jpg`, `docs/popisky/<stránka>.md`, `docs/popisky/SLOVA.md`.
 
 Počty v tomhle souboru jsem dělal ručně při čtení. Berte je jako přibližné, o jedno dvě se mohu mýlit.
 
@@ -26,7 +26,7 @@ Text má tři bloky: f84r.13–26 pod horním bazénem, f84r.27–35 pod prostř
 - Stránka je „stránka na `-edy`“: `shedy` asi 18×, `qokedy` a `qokeedy` na většině řádků, `qotedy` 8×, `otedy` 6×, `okedy` 6×, k tomu `tedy`, `dytedy`, `shedytedy`, `teedy`.
 - Tři popisky stránky se v textu vracejí: `otedy` (postava 8), `okedy` (postava 4), `dshedy` (postava 12). K tomu `or` z popisku 2 (`or shekar`), které stojí v textu 11×.
 - `otedy` stojí hned v prvních dvou řádcích pod horním bazénem (f84r.13, f84r.14), pak f84r.25 (2×), f84r.37, f84r.38. `okedy` stojí v f84r.18, f84r.25, f84r.36 a třikrát v posledních dvou řádcích (f84r.45, f84r.46), tedy nejdál od kresby, kde je popiskem.
-- `dshedy` je v textu vždy první slovo řádku: f84r.39, a na dalších mých stránkách f80r.30, f82r.7, f82r.17, f82v.24. Podle `VLASTNOSTI.md` [dostává první slovo řádku písmeno navíc](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic) (`d`, `y`, `s`, `o`). `dshedy` je tedy nejspíš `shedy` v poloze na začátku řádku. Popisek 12 by pak byl nejčastější slovo stránky, ne jméno jedné ženy.
+- `dshedy` je v textu vždy první slovo řádku: f84r.39, a na dalších mých stránkách f80r.30, f82r.7, f82r.17, f82v.24. Podle `VLASTNOSTI.md` [dostává první slovo řádku písmeno navíc](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) (`d`, `y`, `s`, `o`). `dshedy` je tedy nejspíš `shedy` v poloze na začátku řádku. Popisek 12 by pak byl nejčastější slovo stránky, ne jméno jedné ženy.
 - `dar` je tu 12× na 387 slov. Na f80r 3×, na f82v 2×, na f82r 1×.
 
 ### Označená slova

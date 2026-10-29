@@ -15,7 +15,7 @@ skripty = ["scripts/archive/analysis/variant_code.py"]
 commit = "bf736773"
 verdikt = ""
 vysledek = "padlo spolehlivě pro kód písmen v bitech v osmi dlouhých proudech, i se skluzy; ve čtyřech kratších jen slabě; nahrazuje slabý výsledek B8. Rukopis má proti řádkům s přeházenými bity −0,006 až +0,006 bitu (−2,4 až +1,4 odchylky); zasazený kód tam +0,073 až +0,085 (27–46 odchylek). Zisk dělá složení řádku, ne pořadí bitů. · B9: Ve volných tvarech není kód písmen v bitech, ani když se čte bez zarovnání: zisk z delšího kontextu dělá složení řádku, ne pořadí. Spolehlivě v osmi dlouhých proudech, slabě ve čtyřech kratších (zisk(k) = H(bit | 1 před) − H(bit | k před), čtyři volby (`k`/`t`, `ch`/`sh`, `ain`/`aiin`, `e`/`ee`) × ruce 1 až 3, syrový přepis. Nad řetězy prvního řádu při šesti předchozích bitech: `k`/`t` +0,029 / +0,012 / +0,008 (9,0 / 4,9 / 3,6 odchylky), `ain`/`aiin` u ruky 2 +0,059 (6,6), `ch`/`sh` nejvýš +0,009, `e`/`ee` nejvýš +0,008. Proti řádkům s bity v náhodném pořadí ve 48 srovnáních −2,4 až +1,8 odchylky; v osmi dlouhých proudech (3 896 až 5 633 bitů) −0,006 až +0,006 bitu)"
-zdroj_vysledku = "docs/EXPERIMENTY.md: Je ve volných tvarech zpráva, když se čte bez zarovnání?; docs/fakta/fakta.toml B9"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Je ve volných tvarech zpráva, když se čte bez zarovnání?; docs/fakta/fakta.toml B9"
 fakta = ["B9"]
 soubory = ["variant_code_run.txt"]
 data_v_gitu = true

@@ -7,7 +7,7 @@ Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. pyt
 ## Shrnutí
 
 - **Okraj f49v nehraje roli konce předchozího slova.** Řádek tabulky švu pro značku nepředpoví začátek řádku pod ní líp než řádek pro jinou značku (p 0,80 až 0,91). Zasazený signál by test poznal v 59 až 93 % běhů. Na f76r a f66r je to nerozhodnuto (7 až 8 řádků, resp. neznámé párování).
-- **[Písmeno navíc](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic) na začátku řádku se jako konec předchozího slova chová jen u `s` a `o`.** U `y` a `d`, která dělají 51 až 65 % případů, to neplatí: po slově na `-y` přijde `q-` (33 %), za písmenem `y` stojí `k`, `t`, `ch` a `q` nikdy.
+- **[Písmeno navíc](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) na začátku řádku se jako konec předchozího slova chová jen u `s` a `o`.** U `y` a `d`, která dělají 51 až 65 % případů, to neplatí: po slově na `-y` přijde `q-` (33 %), za písmenem `y` stojí `k`, `t`, `ch` a `q` nikdy.
 - **[Šev](../../VLASTNOSTI.md#sev-mezi-slovy) přes konec řádku je opravdu přerušený a písmeno navíc ho nenahrazuje.** Poslední znak řádku říká o začátku dalšího řádku 0 ± 0,01 bitu ve všech podobách cíle; uvnitř řádku 0,09 až 0,26 bitu.
 - **Směr ve střídání prvního znaku řádku je skutečný, ale cyklus to není.** Přežije kontrolu, která drží složení podle polohy v odstavci (131 proti 74 ± 10), je u rukou 1 a 2 a hluboko v odstavci. O dva řádky níž ale krok nepokračuje, žádná délka cyklu nevyčnívá a směr nepatří zvlášť základu ani písmenu navíc, jen tomu, co je na začátku řádku vidět.
 - **Kontroly T2 a T4 selhaly kvůli šifře, ne kvůli testům.** Šifra M2 v `scripts/keyword_cipher.py` nemá pevné značky (jedna značka má průměrně 9,6 podoby) ani vzácná jádra (14 a 41 kusů). Po opravě: T4 pozná třídy tam, kde vzácné jádro je jedno heslo (shoda 0,57 a 0,87), a závěr T4 se zužuje: vyloučená je jen tahle podoba M2. T2 najde jen 13 ze 48 pevných značek, takže zůstává nerozhodnutý.
@@ -71,7 +71,7 @@ Na f49v po značkách (ruka 1, první znak): pod `y` začíná pět řádků na 
 
 ## 2. Písmeno před řádkem jako předchozí slovo v celém rukopisu
 
-**Otázka.** Chová se základ prvního slova řádku (bez [písmena navíc](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic)) jako slovo, které následuje po slově končícím tímhle písmenem?
+**Otázka.** Chová se základ prvního slova řádku (bez [písmena navíc](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic)) jako slovo, které následuje po slově končícím tímhle písmenem?
 
 **Jak se měřilo.** Řádky od druhého v odstavci, jejichž první slovo se čte jako písmeno `y`, `d`, `s` nebo `o` a základ. Tabulka švu z dvojic uvnitř řádků téže ruky. Míra: bity z řádku tabulky pro písmeno, na začátek základu, průměr na řádek. Kontroly: písmena zamíchaná mezi řádky (1000krát) a všech 24 způsobů, jak čtyřem písmenům přidělit čtyři řádky tabulky (vlastní přiřazení má být nejlepší). Zasazený signál: začátek základu vylosovaný z řádku tabulky pro jeho písmeno. Dvě obměny tabulky: bez začátků na `q` (písmeno navíc před `q` nikdy nestojí, takže by řádek `-y` prohrával už z tohohle důvodu) a jen ze slov o třech a víc znacích (osamělé `s` nebo `o` uvnitř řádku může být samo odtržené písmeno, viz test 7).
 
@@ -355,7 +355,7 @@ Na dvojici řádků, v odchylkách vlastního rozdání.
 - **Která část se mění nejvíc a nejmíň.** Nejvíc vysoký znak: +7,7 odchylky v ruce 3, +3,2 v ruce 2, +2,3 v ruce 1. V ruce 1 ještě počet `e` (+3,1) a koncový znak (+2,6). Nejmíň začátek slova (+1,2, −1,6, +1,4) a v rukách 2 a 3 koncový znak (−0,6 a −0,4).
 - **Síla.** Jedna část přepsaná ve všech slovech řádku je vidět jasně (průměr +0,15 až +0,18, korelace o 4 až 6 odchylek níž). Přepsaná v polovině slov je vidět jen napůl (korelace o 1 až 3 odchylky níž). Slabší jev tohoto druhu test nevyloučí.
 
-**Co to říká o pomůcce.** Mezi řádky se nepřestavuje jedno místo pomůcky. Řádek má drobnou vlastní barvu, která jde přes víc částí naráz a nejvíc sedí na vysokém znaku (v jednom řádku převládá `k`, v dalším `t`). To je známá [ozvěna](../../EXPERIMENTY.md#ozvena-vraci-se-stejne-jadro) (stejné jádro se vrací do tří čtyř slov), ne značka, která říká, kterou částí se pohnulo. Pět značek `o r y e p` jako jména pěti částí slova nemá v běžném textu oporu.
+**Co to říká o pomůcce.** Mezi řádky se nepřestavuje jedno místo pomůcky. Řádek má drobnou vlastní barvu, která jde přes víc částí naráz a nejvíc sedí na vysokém znaku (v jednom řádku převládá `k`, v dalším `t`). To je známá [ozvěna](../archiv/EXPERIMENTY_do_2026-10-29.md#ozvena-vraci-se-stejne-jadro) (stejné jádro se vrací do tří čtyř slov), ne značka, která říká, kterou částí se pohnulo. Pět značek `o r y e p` jako jména pěti částí slova nemá v běžném textu oporu.
 
 ## 7. Jednotlivý znak mezi slovy jako šev napsaný zvlášť
 

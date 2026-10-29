@@ -13,7 +13,7 @@ Kolo s P polohami, které se po každém slově (řádku, archu) pootočí o kro
 - **slova:** každé slovo v pořadí čtení (kolo krokované po slově);
 - **řádky:** jen první slovo každého řádku, řádek po řádku (kolo krokované po řádku);
 - **písmeno:** jen první slova řádků, které začínají týmž znakem (`y`, `d`, `s`, `o`, `q`, `ch`, `sh`), každý znak zvlášť (kolo krokované jen na takovém řádku);
-- **archy:** [každý arch](../../EXPERIMENTY.md#je-jednotkou-arch-pergamenu) jako podíly patnácti nejčastějších kusů (kolo krokované po archu).
+- **archy:** [každý arch](../archiv/EXPERIMENTY_do_2026-10-29.md#je-jednotkou-arch-pergamenu) jako podíly patnácti nejčastějších kusů (kolo krokované po archu).
 
 Řady slov, řádků a písmen začínají na každém archu znovu; dvojice přes hranici archu se nepočítají.
 

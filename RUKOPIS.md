@@ -69,7 +69,7 @@ Abecedu přepisu (EVA) a její rozšíření o číslované znaky popisuje web R
 Několik věcí, které jsou na písmu vidět na první pohled:
 
 - **Vysoké znaky se smyčkami** (říká se jim gallows, šibenice): čtyři tvary, které vyčnívají nad řádek. Ve slově bývá nejvýš jeden.
-- **Znaky s pevným místem:** [tvar podobný čtyřce stojí jen na začátku slova](EXPERIMENTY.md#maji-znaky-pevne-misto-ve-slove), tvar podobný devítce hlavně na konci.
+- **Znaky s pevným místem:** [tvar podobný čtyřce stojí jen na začátku slova](docs/archiv/EXPERIMENTY_do_2026-10-29.md#maji-znaky-pevne-misto-ve-slove), tvar podobný devítce hlavně na konci.
 - **Řady krátkých čárek** zakončené obloučkem, na konci slov.
 - **Zdobené první řádky odstavců** s protaženými vysokými znaky.
 
@@ -97,9 +97,9 @@ Aby se s textem dalo počítat, musí se obrázek převést na písmena. Dělá 
 - U každé stránky je v hlavičce oddíl, podoba textu (A nebo B), písař, složka a arch pergamenu.
 - Jak řádky přepisu sedí na písmo, jde vidět na stránce skenu v galerii: přepis listu je pod obrázkem a na 194 listech se ukáže po najetí myší na řádek ([jak si rukopis prohlédnout](#jak-si-rukopis-prohlednout)).
 
-**Co přepis neumí.** Rozhodnutí, co je jeden znak a kde je mezera, udělal člověk, a všechno další na něm stojí. Proto jsme část věcí ověřovali přímo na skenech: že `k` a `t` jsou tvarem různé znaky, že čárky v `aiin` jsou skutečné tahy, že [mezery jdou z velké části odhadnout z okolních znaků](EXPERIMENTY.md#je-mezera-dana-okolnimi-znaky) (`docs/FAKTA.md`, řádky B6 a E11; `docs/reserse/glyph_results.md`).
+**Co přepis neumí.** Rozhodnutí, co je jeden znak a kde je mezera, udělal člověk, a všechno další na něm stojí. Proto jsme část věcí ověřovali přímo na skenech: že `k` a `t` jsou tvarem různé znaky, že čárky v `aiin` jsou skutečné tahy, že [mezery jdou z velké části odhadnout z okolních znaků](docs/archiv/EXPERIMENTY_do_2026-10-29.md#je-mezera-dana-okolnimi-znaky) (`docs/FAKTA.md`, řádky B6 a E11; `docs/reserse/glyph_results.md`).
 
-**Mezera a slitá slova.** [Krátký kus se píše dohromady s dalším slovem podle toho, který to je](EXPERIMENTY.md#jsou-slita-slova-chyba-pisare-nebo-zpusob-psani-mezer): `l` v 90 % případů, `ol` v 71 %, `ar` v 31 %. Kde takový kus stojí zvlášť, mají přepisovatelé nejistou mezeru ve 36 až 62 % míst; v celém textu v 8 %. Je to tedy zvyk v psaní mezer, ne chyba přepisu ani písaře, a „slovo“ přepisu jsou dost často dvě slova bez mezery. Slovník rukopisu je tím asi dvakrát větší, než jaký vyjde po rozdělení (`docs/FAKTA.md`, řádky A17 až A19 a A22).
+**Mezera a slitá slova.** [Krátký kus se píše dohromady s dalším slovem podle toho, který to je](docs/archiv/EXPERIMENTY_do_2026-10-29.md#jsou-slita-slova-chyba-pisare-nebo-zpusob-psani-mezer): `l` v 90 % případů, `ol` v 71 %, `ar` v 31 %. Kde takový kus stojí zvlášť, mají přepisovatelé nejistou mezeru ve 36 až 62 % míst; v celém textu v 8 %. Je to tedy zvyk v psaní mezer, ne chyba přepisu ani písaře, a „slovo“ přepisu jsou dost často dvě slova bez mezery. Slovník rukopisu je tím asi dvakrát větší, než jaký vyjde po rozdělení (`docs/FAKTA.md`, řádky A17 až A19 a A22).
 
 **Čtyři podoby téhož textu.** Přepis se nikdy nepřepisuje. Každé slovo je v jedné tabulce (`data/corpus/tokens.tsv`, 39 026 slov) s polohou a s tím, co z něj udělá která úprava, a měří se na čtyřech základních podobách: jak je psán, očištěný, opatrně rozdělený a volně rozdělený (další dvě, na samostatná slova a bucket korpus, jsou v `docs/distributed/korpusy/korpusy.md`). Řádek f50r.4 ruky 2:
 
@@ -110,7 +110,7 @@ Aby se s textem dalo počítat, musí se obrázek převést na písmena. Dělá 
 | opatrně rozdělený | `chdy qokas chedy qokchdy qokaiin or ar al ol keodaiin ol s` | slitá slova rozdělená tam, kde rukopis sám píše kus i zvlášť (17,9 % slov) |
 | volně rozdělený | `chdy qokas chedy qokchdy qokaiin or ar al ol keo daiin ol s` | rozdělené každé slovo, které jde složit ze dvou slov běžné stavby (24 % slov); horní mez, řeže i vedle |
 
-Znak navíc je skutečný: pravidlo, které ho sejme, jen když po něm zbyde běžné slovo, zasáhne u 24,1 % prvních slov řádku (`y`, `d`, `t`, `s`, `p`) a u 45,5 % prvních slov odstavce (`p`, `t`, `k`, `f`); u druhých slov řádku, kde být nemá, u 2,1 %. Spolehlivé je pravidlo u `y`, `d` a `s`; u `t` a `p` začátek řádku od vnitřku skoro nerozliší (`docs/FAKTA.md`, řádek A21). A nepatří jen levému okraji stránky: [první slovo za kresbou, která řádek přerušuje](EXPERIMENTY.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku), začíná na `d`, `y`, `s` skoro tak často jako první slovo řádku (42 % a 48 %; slovo uvnitř týchž řádků 16 %; řádek A35). Pravidlo znaku navíc zasáhne za kresbou u 10,4 % slov; v témže počtu zasáhne u 18,4 % prvních slov řádků, které nezačínají odstavec, a u 1,0 % druhých slov řádku ([čtvrtá recenze](docs/pozorovani/recenze_2026-10-06_b.md)). Podrobně v `docs/distributed/korpusy/korpusy.md` a `docs/pozorovani/normalizovany_korpus.md`; co rozdělení dělá s vlastnostmi textu, je ve `VLASTNOSTI.md`.
+Znak navíc je skutečný: pravidlo, které ho sejme, jen když po něm zbyde běžné slovo, zasáhne u 24,1 % prvních slov řádku (`y`, `d`, `t`, `s`, `p`) a u 45,5 % prvních slov odstavce (`p`, `t`, `k`, `f`); u druhých slov řádku, kde být nemá, u 2,1 %. Spolehlivé je pravidlo u `y`, `d` a `s`; u `t` a `p` začátek řádku od vnitřku skoro nerozliší (`docs/FAKTA.md`, řádek A21). A nepatří jen levému okraji stránky: [první slovo za kresbou, která řádek přerušuje](docs/archiv/EXPERIMENTY_do_2026-10-29.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku), začíná na `d`, `y`, `s` skoro tak často jako první slovo řádku (42 % a 48 %; slovo uvnitř týchž řádků 16 %; řádek A35). Pravidlo znaku navíc zasáhne za kresbou u 10,4 % slov; v témže počtu zasáhne u 18,4 % prvních slov řádků, které nezačínají odstavec, a u 1,0 % druhých slov řádku ([čtvrtá recenze](docs/pozorovani/recenze_2026-10-06_b.md)). Podrobně v `docs/distributed/korpusy/korpusy.md` a `docs/pozorovani/normalizovany_korpus.md`; co rozdělení dělá s vlastnostmi textu, je ve `VLASTNOSTI.md`.
 
 ## Dvě podoby textu: A a B
 
@@ -147,10 +147,10 @@ Nejjednodušší poznávací znamení je skupina `ed`: v A skoro není, v B ji m
 
 - **A:** většina herbáře a celá farmacie. Píše ji ruka 1.
 - **B:** lázně, recepty na konci knihy, menší část herbáře. Píšou ji ruce 2, 3 a 5.
-- V herbáři jsou stránky A a B promíchané, ale ne nahodile: [celý arch pergamenu je vždy jedna podoba a jedna ruka](EXPERIMENTY.md#je-jednotkou-arch-pergamenu). Když se archy složily do knihy, dostaly se stránky A a B vedle sebe.
+- V herbáři jsou stránky A a B promíchané, ale ne nahodile: [celý arch pergamenu je vždy jedna podoba a jedna ruka](docs/archiv/EXPERIMENTY_do_2026-10-29.md#je-jednotkou-arch-pergamenu). Když se archy složily do knihy, dostaly se stránky A a B vedle sebe.
 - Ruka 3 napsala hlavně B, ale i 750 slov A.
 
-**Co to není.** [Dva různé jazyky ani dvě různé šifry.](EXPERIMENTY.md#jsou-a-a-b-dva-jazyky)
+**Co to není.** [Dva různé jazyky ani dvě různé šifry.](docs/archiv/EXPERIMENTY_do_2026-10-29.md#jsou-a-a-b-dva-jazyky)
 
 - Slovník je z velké části společný. Slova, která se vyskytují v obou podobách, pokrývají tři čtvrtiny textu A a dvě třetiny textu B.
 - Jádra slov jsou stejná a mají stejné oblíbené koncovky. Rozdíl je v tom, která koncovka se zrovna nosí: část koncovek s `o` v A odpovídá koncovkám s `e` v B (`chol` ↔ `chedy`).
@@ -160,8 +160,8 @@ Nejjednodušší poznávací znamení je skupina `ed`: v A skoro není, v B ji m
 
 **Co to tedy je.** Jistě se neví. Čísla říkají tohle:
 
-- **[Přechod je plynulý, se dvěma hrby.](EXPERIMENTY.md#je-prechod-a-b-plynuly-nebo-skokovy-prepinac-cho-che)** Když se pro každou stránku spočítá podíl `che-` proti `cho-`, většina stránek leží u jednoho z konců, ale čtvrtina mezi nimi (pozdní herbář A, farmacie, herbář B). Mezi „čistou A“ a „čistou B“ jsou mezistupně.
-- **[Jde to za archem a za rukou, ne za obrázkem.](EXPERIMENTY.md#jde-text-za-obrazkem-nebo-za-vyrobni-davkou)** Stránky téhož archu mají stejnou podobu, i když jsou v knize daleko od sebe.
+- **[Přechod je plynulý, se dvěma hrby.](docs/archiv/EXPERIMENTY_do_2026-10-29.md#je-prechod-a-b-plynuly-nebo-skokovy-prepinac-cho-che)** Když se pro každou stránku spočítá podíl `che-` proti `cho-`, většina stránek leží u jednoho z konců, ale čtvrtina mezi nimi (pozdní herbář A, farmacie, herbář B). Mezi „čistou A“ a „čistou B“ jsou mezistupně.
+- **[Jde to za archem a za rukou, ne za obrázkem.](docs/archiv/EXPERIMENTY_do_2026-10-29.md#jde-text-za-obrazkem-nebo-za-vyrobni-davkou)** Stránky téhož archu mají stejnou podobu, i když jsou v knize daleko od sebe.
 - **Styl ruky je silnější než podoba.** Ruka 3 má svůj šev a své zvyky na konci řádku v A i v B.
 - **Šev a délku slova rozvržení stránky nedělá.** Za každou kresbou, která řádek přeruší, se začíná znovu jako na začátku řádku (řádek A35 ve `docs/FAKTA.md`), a podoba A je hlavně na stránkách bylin, kde kresba přeruší třetinu řádků (recepty žádný). Napsaly jsme proto 5. 10., že část rozdílu mezi A a B může být jen tohle. Poctivá zkouška je vzít obě podoby ze stránek se stejným rozvržením, tedy z herbáře (po 3 406 slovech): šev 0,147 proti 0,217 bitu a délka slova 3,76 proti 4,21 znaku se liší i tam. Dvě další míry, které jsme uváděly jako rozdíl A proti B, jsou ale rozdíl oddílů: `qok` po `-y` má herbář A ve 29 % a herbář B ve 35 %, sedmdesát procent mají až lázně a recepty ([krajní korpusy](docs/pozorovani/krajni_korpusy.md#dela-rozdil-a-a-b-rozvrzeni-stranky); řádek A48 po [páté recenzi](docs/pozorovani/recenze_2026-10-05_e.md)). Herbář B je malý vzorek a část řádku po jedné straně kresby se jako samostatný řádek neměřila.
 

@@ -90,7 +90,7 @@ Pravidlo: crop třídy plant, margin top1−top2 ≥ 0.035 (horní kvartil), rec
   - na Q19 labely splývají s odstavci a kresbami (f99r: 3 bloby proti 33 lokusům);
   - kontejnerové labely u okraje panelu chybí.
 - Sloupce `label_*` s konfidencí `low`/`medium` jsou proto **nepoužitelné**. Jediné spolehlivé asociace jsou 4 řádky s konfidencí `manual`: f102r2_m09=koldarod, f102r2_15=odalydary, f102v1_16=loralody, f89v2_m13=daseky. Ty pocházejí z tagů ZL a z mé vizuální identifikace.
-- Pro [předregistrovaný test label-vs-text](../../EXPERIMENTY.md#taz-rostlina-dvakrat-podoba-se-popisek-slovu-na-herbarove-strance) doporučuji brát jen asociace s ručním nebo ZL tagem, ne automatiku.
+- Pro [předregistrovaný test label-vs-text](../archiv/EXPERIMENTY_do_2026-10-29.md#taz-rostlina-dvakrat-podoba-se-popisek-slovu-na-herbarove-strance) doporučuji brát jen asociace s ručním nebo ZL tagem, ne automatiku.
 
 ## Omezení
 

@@ -11,7 +11,7 @@ listy = ["2026-10-23_seam_physics_remotefox", "2026-10-23_seam_physics_seeded_re
 soubory = ["seam_physics_run.txt"]
 verdikt = "ne / s výhradou"
 vysledek = "ne pro paprsek a sousední položku, slabé pro čtvrtinu. Po poslední jednotce slova stojí kolo na položce, která ji nese; další slovo začne první jednotkou položky s ní svázané (paprsek na jiný prstenec, táž čtvrtina, další nebo předchozí položka). Ze 102 pravidel (prstenec × vstup značka / konec / cokoli × vztah) na knize (8 podob a rozdělení rukou, 8 594 až 29 281 dvojic) žádné s p ≤ 0,01 proti rozdaným prstencům; na pěti stránkách jedno v podobě careful a jiné v loose (náhoda čeká 1), nad všemi 19 zamíchanými koly na obou nikde. · I167: Šev jen z kola (po poslední jednotce stojí kolo na položce, další slovo začne položkou na paprsku, ve čtvrtině, vedle): žádné ze 102 pravidel (kniha (8 podob a rozdělení rukou, 8 594 až 29 281 dvojic): 0 pravidel s p ≤ 0,01; 5 stránek: 1 pravidlo v podobě careful a jiné v loose (očekávaná náhoda 1), žádné na obou)"
-zdroj_vysledku = "docs/EXPERIMENTY.md: Fyzický šev z geometrie kola (I167); docs/fakta/fakta.toml I167"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Fyzický šev z geometrie kola (I167); docs/fakta/fakta.toml I167"
 fakta = ["I167"]
 vyplneno = "auto"
 ```

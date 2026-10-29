@@ -114,7 +114,7 @@ Tohle je nejlepší řádek, který mám. Dvě slova z horní kresby vedle sebe,
 
 → `qokaiin cheky rar chedy` [sloupec nad ženou] [trubka] `y qotal` [sloupec nad ženou] `rain`
 
-`qokal dar` a hned `qotal dal`: dvakrát stejná stavba, `qo` + vysoký znak + `al`, pak `da` + `r`/`l`. Vypadá to jako jedna dvojice slov řečená dvakrát s obměnou znaků, které projekt zná jako [zaměnitelné](../../EXPERIMENTY.md#ktere-dvojice-znaku-jsou-zamenitelne) (`k`/`t`) nebo sousední (`r`/`l`). Jestli `dar` je trubka a `dal` žena, rozdíl mezi nimi je jeden tah na konci. To sedí spíš na dvě podoby jednoho slova než na dvě věci.
+`qokal dar` a hned `qotal dal`: dvakrát stejná stavba, `qo` + vysoký znak + `al`, pak `da` + `r`/`l`. Vypadá to jako jedna dvojice slov řečená dvakrát s obměnou znaků, které projekt zná jako [zaměnitelné](../archiv/EXPERIMENTY_do_2026-10-29.md#ktere-dvojice-znaku-jsou-zamenitelne) (`k`/`t`) nebo sousední (`r`/`l`). Jestli `dar` je trubka a `dal` žena, rozdíl mezi nimi je jeden tah na konci. To sedí spíš na dvě podoby jednoho slova než na dvě věci.
 
 **f77r.14 a f77r.27** (vedle levé ženy s trubkou)
 
@@ -131,7 +131,7 @@ Rámec `…aiin shedy qokeedy qotedy` se vrací doslova po třinácti řádcích
 
 → [postava f84r] `qokeedy qopchedy qokaly` [článek trubky, tato stránka] [trubka f83v] `o keeal am`
 
-`dshedy` je na f78r třikrát a pokaždé první v řádku; v celých lázních je první v řádku 18× z 19. Je to `shedy` s písmenem, [které se přidává na začátek řádku](../../EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic). „Postava z f84r“ je tedy poloha v řádku, ne věc. `dar` na téže stránce stojí u trubky, ale v textu je zrovna u dolního bazénu, daleko od ní.
+`dshedy` je na f78r třikrát a pokaždé první v řádku; v celých lázních je první v řádku 18× z 19. Je to `shedy` s písmenem, [které se přidává na začátek řádku](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic). „Postava z f84r“ je tedy poloha v řádku, ne věc. `dar` na téže stránce stojí u trubky, ale v textu je zrovna u dolního bazénu, daleko od ní.
 
 ## Hypotézy o významu slov
 
@@ -143,7 +143,7 @@ Stav: nedrží.
 **`qokal` (a `okal`) = žena, postava.**
 Pro: popisek nad ženou na f75v, `okal` u postavy na f82r; na f77v 17×, kde je sedm žen, každá u své trubky; `qokal dar` by bylo „žena u trubky“ (f77v.22, f77v.33, f77v.41, f75v.12, f75v.38).
 Proti: na f78r je 17 žen a `qokal` jednou. Na f75v je asi 30 žen a `qokal` 6×. Na f76v ani jednou. `qokal dar` stojí i v herbáři (f39r.16), `qokal dal` v receptech (f103r.41) a v herbáři (f54v.10). Počet slova nejde za počtem postav.
-Stav: nedrží jako „žena“. Hromadění na f77v je skutečné, ale [shlukování častých slov po stránkách](../../EXPERIMENTY.md#shlukuji-se-casta-slova) projekt zná i bez kreseb.
+Stav: nedrží jako „žena“. Hromadění na f77v je skutečné, ale [shlukování častých slov po stránkách](../archiv/EXPERIMENTY_do_2026-10-29.md#shlukuji-se-casta-slova) projekt zná i bez kreseb.
 
 **`dal` = žena, `dar` = trubka.**
 Pro: `dal` nad ženou (f75v, dvakrát), `dar` u trubky (f78r); dvojice `qokal dar` a `qokal dal`.

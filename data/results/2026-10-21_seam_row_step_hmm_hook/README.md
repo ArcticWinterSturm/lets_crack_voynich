@@ -15,7 +15,7 @@ skripty = ["scripts/seam_row_step.py"]
 commit = "a0198e31"
 verdikt = "ne / s výhradou"
 vysledek = "ne. Kontrola najde zasazený krok přímo od 2 % slov (z nad (b) 1,8 až 7,3, ruka 1 nejvýš 3,4; od 5 % 6,6 až 13,6), skrytou polohou od 5 % (z +37,3). Rukopis nemá d = 1 nad (b) i (c) v žádné ruce ani podobě, s háčkem ani bez (např. ruka 3, standing: 5,4 %, z 3,8 / 3,3 / 1,5 nad (a) / (b) / (c)). Začátek řádku: od znaku navíc k první jednotce d = 1 v ruce 3 24 % proti 19 % (z +5,1), v ruce 2 14 % proti 10 %, nese ho hlavně znak navíc `y` před lavicí. Skrytá poloha bere ve všech rukou a podobách k = 13 (standing ruka 2: +0,0158 bitu na slovo, z 14,7 / 17,9 nad (b) / (c)), nerozhodnuto. · I146: Krok +1 po řadě sedmnácti mezi prvními jednotkami sousedních slov (přední rámy prstence 3 `o` → `l` → `d` → `r`): rukopis ho nemá (kontrola najde zasazený krok přímo od 2 % slov (z nad nulou se švem 1,8 až 7,3, ruka 1 nejvýš 3,4; od 5 % 6,6 až 13,6), skrytou polohou od 5 % (z +37,3); rukopis: d = 1 nad nulou se švem i nulou s místem v řádku v žádné ruce ani podobě, s háčkem `r`/`s` i bez (ruka 3, standing: 5,4 %, z proti přeházení / švu / místu v řádku 3,8 / 3,3 / 1,5); skrytá poloha bere ve všech rukou k = 13 (standing ruka 2: +0,0158 bitu na slovo, z 14,7 / 17,9))"
-zdroj_vysledku = "docs/EXPERIMENTY.md: Krok +1 po řadě sedmnácti mezi začátky sousedních slov (I146); docs/fakta/fakta.toml I146"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Krok +1 po řadě sedmnácti mezi začátky sousedních slov (I146); docs/fakta/fakta.toml I146"
 fakta = ["I146"]
 soubory = ["seam_row_step_hmm_hook.txt"]
 data_v_gitu = true

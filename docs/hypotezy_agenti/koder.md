@@ -11,7 +11,7 @@ Značení: slovo = Voynichovo slovo; jednotka = kus otevřeného textu (písmeno
 Dekodér z hlavy je funkce `u = d(slovo, viditelný stav)` s popisem v desítkách položek. Proud `u` je pak otevřený text sám (nebo jeho zobrazení) a nese jeho závislosti v plné síle. Soukromá náhoda (kostka, homofony) pravou vzájemnou informaci nesnižuje, jen ji schová před odhadem, který počítá s celými slovy. Po sloučení slov do tříd dekodéru se vrátí. Proto platí:
 
 - Kodér, který zachovává pořadí a píše jednotku do přihrádky, přenese do proudu té přihrádky závislost ρ² · g (obě sousední místa musí být nosná).
-- Projekt změřil proud písmen 44 jazykových skupin: g = 0,28–0,93 bitu na vzdálenost 1, 0,09–0,33 na 2, 0,03–0,13 na 3. Proud slov: [held-out zisk](../../EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) medián 0,25, minimum 0,020.
+- Projekt změřil proud písmen 44 jazykových skupin: g = 0,28–0,93 bitu na vzdálenost 1, 0,09–0,33 na 2, 0,03–0,13 na 3. Proud slov: [held-out zisk](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) medián 0,25, minimum 0,020.
 - Voynich: všech 81 políček „část → část“ na vzdálenost 2–4 leží v −0,020 až 0,017; na vzdálenost 1 je nenulový jen konec → začátek (0,03–0,11) a ten řídí znak, ne slovo (D5).
 
 Z toho: písmenový proud v kterékoli jedné přihrádce má ρ ≤ √(0,02 / 0,28) = **0,27**. Slovní proud má ρ ≤ √(0,005 / 0,25) = **0,14** pro typický text a ρ ≤ 0,5 pro nejméně návazný text z 503.
@@ -32,7 +32,7 @@ Písař z hlavy neumí komprimovat. Latina má asi 4,0 bitu na písmeno bez kont
 - **[Šev](../../VLASTNOSTI.md#sev-mezi-slovy)** (konec → začátek dalšího slova, dopředný, platí i pro slova s jedním výskytem, totéž slovo má `qo-` po `-y` v 52 % a jinak v 17 %): předpona není vlastnost slova, ale místa. Přihrádka předpony (1,41 bitu) je tedy buď zvyk, nebo kanál klíčovaný viditelným stavem. Slovníkový obsah nenese.
 - **Koncovka** se u téhož jádra střídá v jednom řádku (P3) a jde za archem (H4, H9). Jádro o ní ví 0,85 z 2,24 bitu. Volných zbývá asi 1,4 bitu a z nich 0,07–0,2 bere arch.
 - **Shluky jader** (kostry slov se shlukují 1,5–1,7, H8): jádro nemůže být písmeno ani slabika pod pevnou tabulkou, protože četnosti písmen jsou v blocích po 200 slovech stálé (šifra s pevným klíčem 0,9–1,0). Jádro je buď jednotka velikosti slova (téma), nebo zvyk s pomalým stavem, nebo tabulka, která se mění po arších.
-- **[Opakované řady 4 slov](../../EXPERIMENTY.md#opakovane-rady-tri-az-sesti-slov) 0–5,6 z 1000** proti mediánu 87: pevné zobrazení slova na slovo je vyloučené. Klíč s n stejně častými hodnotami sníží počet opakování n-krát; z mediánu 87 pod 5,6 je třeba n ≥ 16, z pátého percentilu (14) stačí n ≥ 3.
+- **[Opakované řady 4 slov](../archiv/EXPERIMENTY_do_2026-10-29.md#opakovane-rady-tri-az-sesti-slov) 0–5,6 z 1000** proti mediánu 87: pevné zobrazení slova na slovo je vyloučené. Klíč s n stejně častými hodnotami sníží počet opakování n-krát; z mediánu 87 pod 5,6 je třeba n ≥ 16, z pátého percentilu (14) stačí n ≥ 3.
 - **Řetězce 16 znaků se opakují jako v textech**: náhoda není na úrovni znaků. Volí se celé slovo nebo celá přihrádka.
 
 ### A4. Rozpočet po kanálech
@@ -42,7 +42,7 @@ Písař z hlavy neumí komprimovat. Latina má asi 4,0 bitu na písmeno bez kont
 | jádro | 5,26 | jádro → jádro ≈ 0 na 1–4; shlukuje se | 0,27 × 5,26 = **1,4**; po sdruženém testu 0,45 | asi 5 |
 | koncovka | 2,24 (při známém zbytku 1,4) | proud koncovek 0,03 (písmena ≥ 0,22); počasí archu | **0,4–0,6** | asi 1,2 |
 | předpona | 1,41 | jen šev 0,03–0,11 | **0,4**; s klíčem ze švu až 1,3 (rodina 4) | 0 (je to vlastnost místa) |
-| [volné tvary](../../EXPERIMENTY.md#2-volne-varianty-dva-tvary-jedno-pismeno) `k/t`, `ch/sh`, `ain/aiin` | 0,6–0,9 (**odhad**: gallows v 43–54 % slov × entropie 0,91–0,98, `aiin` 0,1–0,16, zbytek `ch/sh`) | žádný kód pevné délky 3–8 (B8); setrvačnost 62,5 proti 57,5 % (B3) | **≤ 0,9**, jen kód proměnné délky | totéž |
+| [volné tvary](../archiv/EXPERIMENTY_do_2026-10-29.md#2-volne-varianty-dva-tvary-jedno-pismeno) `k/t`, `ch/sh`, `ain/aiin` | 0,6–0,9 (**odhad**: gallows v 43–54 % slov × entropie 0,91–0,98, `aiin` 0,1–0,16, zbytek `ch/sh`) | žádný kód pevné délky 3–8 (B8); setrvačnost 62,5 proti 57,5 % (B3) | **≤ 0,9**, jen kód proměnné délky | totéž |
 | místo: mezery | asi 0,1 (**odhad**: volitelná mezera u 10–15 % slov × 0,77 bitu) | 94–96 % mezer dáno okolím | **≤ 0,1** | totéž |
 | místo: začátek řádku | asi 0,1–0,2 | písmeno navíc dané následujícím znakem z 0,63–0,80 bitu; vazba jen o řádek | **≈ 0** jako proud; možný jako klíč (rodina 3) | — |
 | řídká místa | ρ × 9 | proud vzácných slov 0,000 (F13) | značená místa: **vyloučeno** tam, kde se zkoušelo; neznačená: 0,14 × 9 = **1,3** | — |
@@ -63,7 +63,7 @@ Pořadí podle toho, jak snadno by to dělal písař 15. století. U každé je 
 **Příklad.** recipe `tedy`, radicem `qotchaiin`, ireos `lsheol`, coque `okshedy`, aqua `chedy`, pluviali `psheey`, tertia `olkedy`, pars `pchol`, consumatur `okshor`. `coque` a `consumatur` mají stejné jádro: čtenář musí recept znát.
 **Rychlost.** Jedno heslo na slovo; pevně dané asi 3 + 2,8 + 2,3 = 8 bitů, tedy 2 písmena na slovo z průměrných 5,5 (**odhad**).
 **Dekodér.** Tři tabulky a znalost oboru; je to paměťová pomůcka, ne jednoznačný zápis.
-**Proti měřením.** `head_ciphers.py` dal 16 z 21, ale jen nad zamíchaným seznamem. [Skutečné seznamy a recepty návaznost mají](../../EXPERIMENTY.md#maji-skutecne-seznamy-a-tabulky-navaznost-slov) (0,13–0,56, F11). Rodina tedy potřebuje, aby pořadí hesel bylo náhodné, a to žádný z 503 textů nemá.
+**Proti měřením.** `head_ciphers.py` dal 16 z 21, ale jen nad zamíchaným seznamem. [Skutečné seznamy a recepty návaznost mají](../archiv/EXPERIMENTY_do_2026-10-29.md#maji-skutecne-seznamy-a-tabulky-navaznost-slov) (0,13–0,56, F11). Rodina tedy potřebuje, aby pořadí hesel bylo náhodné, a to žádný z 503 textů nemá.
 **Test.** Shoda třídy koncovky u vzácných jader. Jednotky: dvojice výskytů téhož jádra s 2–6 výskyty a délkou ≥ 3 znaky. Statistika: podíl dvojic, jejichž koncovky padnou do stejné třídy, při nejlepším dělení 16 koncovek do 5 tříd (hledat dělení na polovině dat, měřit na druhé). Zpráva: ≥ 0,7 (slovo určuje poslední písmeno). `gen_d`: totéž hledání dá asi 0,3–0,4. Rozhodující je ale vnější kotva (oddíl C).
 
 ### 2. Nosná slova značená volným tvarem, zbytek výplň

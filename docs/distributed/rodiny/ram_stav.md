@@ -28,7 +28,7 @@ Rukopis, `cap1`: zisk −0,019 až +0,011 při rozpětí nul 0,003 až 0,011, ve
 
 Verdikt: **ne** pro `cap1` (jádro = jedno písmeno pevným klíčem, rám jen stav); `cap2`, `unit` a `frame` bez verdiktu (kontrola neprošla).
 
-Varianta `shift` (25. a 26. 10., [I191](../../EXPERIMENTY.md#ram-je-stav-jadro-cte-klic-otoceny-po-tride-ramu-i191)): jeden klíč jádro → buňka, buňky seřazené po řadě, po prstenci 3 nebo v mřížce znak × počet `e`, klíč otočený o posun podle třídy předního rámu. Kontrola čte zasazený text do 60 % slov výplně a zamíchané pořadí buněk padá (1 ze 16 písmen); rukopis ve všech 29 bězích (ruce 1 až 3, ruce 2+3 v 9 jazycích, pět stránek, stránky zvlášť) v nule: **ne do 60 % výplně**, nad tím je test slepý (rukopis v režimu I140 nejde od nuly odlišit). Pevný klíč v téže kostře čte zasazený text do 50 % výplně; podmínka „zasazený klíč musí projít“ u částečné šifry přefitování neměří.
+Varianta `shift` (25. a 26. 10., [I191](../../archiv/EXPERIMENTY_do_2026-10-29.md#ram-je-stav-jadro-cte-klic-otoceny-po-tride-ramu-i191)): jeden klíč jádro → buňka, buňky seřazené po řadě, po prstenci 3 nebo v mřížce znak × počet `e`, klíč otočený o posun podle třídy předního rámu. Kontrola čte zasazený text do 60 % slov výplně a zamíchané pořadí buněk padá (1 ze 16 písmen); rukopis ve všech 29 bězích (ruce 1 až 3, ruce 2+3 v 9 jazycích, pět stránek, stránky zvlášť) v nule: **ne do 60 % výplně**, nad tím je test slepý (rukopis v režimu I140 nejde od nuly odlišit). Pevný klíč v téže kostře čte zasazený text do 50 % výplně; podmínka „zasazený klíč musí projít“ u částečné šifry přefitování neměří.
 
 ## Co z toho plyne pro stroj
 

@@ -15,7 +15,7 @@ skripty = ["scripts/bench_neighbours.py"]
 commit = "7b99b823"
 verdikt = "platí"
 vysledek = "platí ve všech třech rukách, kontrola prošla (čtení podle kanonu, `ch` = `ee`). Za lavicí chybí rodina `a`, `q`, `n`, `i` o 0,099 / 0,345 / 0,375 častěji než za holým vysokým znakem (z 5,8 / 15,1 / 10,8; popisně 87 % proti 63 %); první znak za lavicí z krajů řady o 0,38 / 0,37 / 0,43 častěji (z 20,7 / 16,0 / 15,7). `sh` proti holým `s r d` 0,59 / 0,38 / 0,38. Krok +4 jen slabě (0,057 / 0,016 / 0,039). První běh v EVA čtení (`ch` jako kus) dal 0,41 / 0,48 / 0,53; je v `changes` registrace, ruka 1 je podle kanonu o dost slabší. · I215: Vysoký znak v lavici se chová jako vysoký znak s `e` za sebou (čtení podle kanonu, `ch` = `ee`): za lavicí chybí rodina `a`, `q`, `n`, `i` v 87 % proti 63 % za holým vysokým znakem; `ckh` 91 % ≈ `k` + `e`/`ee` 92 %, holé `k` bez `e` 32 % (`cth` 86 / 89 / 40 %); první znak za lavicí z krajů řady (`y e o`). Lavice je tvar běhu `e` u vysokého znaku, ne značka přechodu. `sh` má za sebou totéž častěji než holé `s r d`. Krok +4 místa jen slabě. (lavice minus holý (bez rodiny `a`, `q`, `n`, `i` za znakem): 0,099 / 0,345 / 0,375 (z 5,8 / 15,1 / 10,8); první znak z krajů řady 0,38 / 0,37 / 0,43 (z 20,7 / 16,0 / 15,7); `sh` proti holým `s r d` 0,59 / 0,38 / 0,38 (z 27,4 / 32,5 / 17,9); krok +4 0,057 / 0,016 / 0,039 (z 4,0 / 0,7 / 3,7))"
-zdroj_vysledku = "docs/EXPERIMENTY.md: Lavice a její sousedé (I215); docs/fakta/fakta.toml I215"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Lavice a její sousedé (I215); docs/fakta/fakta.toml I215"
 fakta = ["I215"]
 soubory = ["bench_neighbours_run.txt"]
 data_v_gitu = true

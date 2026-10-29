@@ -25,7 +25,7 @@ Plné znění (postupy, všechna čísla, recenze) je v [archivu](docs/archiv/HY
 
 Vyškrtnuto proti textu, jak je psán; po rozdělení slitých slov drží, kde není psáno jinak.
 
-- **Záměna písmen 1:1** ✖ (A1, A2): znaky nesou 1,9 bitu; [lamač](EXPERIMENTY.md#lamac-prisne-zameny-proti-463-textum) rozlomil všech 463 textů, Voynich žádný.
+- **Záměna písmen 1:1** ✖ (A1, A2): znaky nesou 1,9 bitu; [lamač](archiv/EXPERIMENTY_do_2026-10-29.md#lamac-prisne-zameny-proti-463-textum) rozlomil všech 463 textů, Voynich žádný.
 - **Jazyk vlastním písmem slovo za slovo** ✖ (F1, G1, G5, C13, C14): v 503 textech nejméně 0,020 bitu návaznosti, Voynich 0,005; po řezu mezi plnými slovy 0,006, dvojice 1,13 až 1,15krát proti nejméně 1,35krát (A19, C10).
 - **Kódová kniha, záměna celých slov** ✖ pro ruce 1 a 3 (F1, F18): čtveřice slov se nevrací (0 až 1 z tisíce, texty typicky 87).
 - **Kolo otočené jednou na stránku** ✖ (I143; písmeno = položka, bez homofonů, programy s pokrytím ≥ 0,4, skóre s3b): 27 016 programů v 9 jazycích, nejvýš +0,145 pod prahem +0,15. Starší „kolo bez stavu“ ze síta nad francouzštinou (I122, I124, I127) četlo rukopis před kanonem, je jen ▽.
@@ -79,7 +79,7 @@ Vyškrtnuto proti textu, jak je psán; po rozdělení slitých slov drží, kde 
 
 - [Návod pro písaře](docs/gramatika/navod_pisare.md) splní 19 až 21 z 21 faktů, ale skóre je z větší části kruh (N16); osm z devíti čtenářů ho rozezná.
 - Lokalita slov (P43): vlastní opakované slovo 0,31 až 0,37 proti 0,01 až 0,07, vázaná 1,5krát proti 1,08 až 1,15.
-- Škála strojů: návod 25 až 30 měr z 36, jiná část rukopisu 21 až 28, nejlepší šifry 16 až 20. Z měr odlišujících od nesmyslu návod 69 %, žádný jiný stroj víc než třetinu ([zápis](EXPERIMENTY.md#ktere-stroje-jsou-rukopisu-blizko-kdyz-se-pocitaji-jen-miry-ktere-ho-odlisi-od-nesmyslu)).
+- Škála strojů: návod 25 až 30 měr z 36, jiná část rukopisu 21 až 28, nejlepší šifry 16 až 20. Z měr odlišujících od nesmyslu návod 69 %, žádný jiný stroj víc než třetinu ([zápis](archiv/EXPERIMENTY_do_2026-10-29.md#ktere-stroje-jsou-rukopisu-blizko-kdyz-se-pocitaji-jen-miry-ktere-ho-odlisi-od-nesmyslu)).
 
 ### Zápis se stavem
 

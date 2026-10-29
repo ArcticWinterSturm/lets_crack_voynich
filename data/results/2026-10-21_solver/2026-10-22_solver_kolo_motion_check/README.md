@@ -15,7 +15,7 @@ skripty = ["scripts/archive/solver_kolo_motion.py"]
 commit = "4f332110"
 verdikt = "slabé / s výhradou"
 vysledek = "slabé. Pohyb mezi slovy jednou tabulkou posunů (M1) nad zamíchanými koly i nulami švu a místa ve 3 z 18 (ruka 1 0 ze 6, ruka 2 1, ruka 3 2; zisk 0,037 až 0,040 bitu na slovo, nejbližší nula o 0,0002 až 0,0024 níž). Tabulka podle poslední jednotky předchozího slova (M2) má všechny řádky stejné jako sloučená tabulka (ruka 2 written: každý řádek nahoře posun 7, sloučená 7 při 0,70), takže konec předchozího slova pohyb neřídí; nad zamíchanými koly ruka 2 v 5 ze 6, ale nad nulou švu jen v 1, ruka 3 ve 4 ze 6 nad všemi nulami. Krok po znaku (M3a): ruka 3 nad nulami ve 3 ze 6 podob s mezerou 0,007 až 0,020 bitu při zisku ~0,8, ruce 1 a 2 nic; nahoře posun 6 (0,42 až 0,46 v ruce 3), to je dvojice `o`→`k` (I157). · I156: Solver s naučeným pohybem kola (M1 tabulka posunů mezi slovy, M2 podle poslední jednotky slova před, M3a krok po znaku): slabé; konec předchozího slova pohyb neřídí (M1 nad koly, švem i místem 3 z 18 (ruka 1 0, ruka 2 1, ruka 3 2; zisk 0,037 až 0,040, nula o 0,0002 až 0,0024 níž); M2 řádky = sloučená tabulka, nad nulou švu ruka 2 1 ze 6, ruka 3 4 ze 6; M3a ruka 3 3 ze 6, mezera 0,007 až 0,020 při zisku ~0,8, nahoře posun 6 = `o`→`k`)"
-zdroj_vysledku = "docs/EXPERIMENTY.md: Solver s naučeným pohybem kola (I156); docs/fakta/fakta.toml I156"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Solver s naučeným pohybem kola (I156); docs/fakta/fakta.toml I156"
 fakta = ["I156"]
 soubory = ["solver_kolo_motion_check_run.txt"]
 data_v_gitu = true

@@ -15,7 +15,7 @@ skripty = ["scripts/wheel_ring_state.py"]
 commit = "3306ae3a"
 verdikt = "platí / ne"
 vysledek = "emise platí (z +4,1 / +5,3 / +6,9, f66r +7,9; nejlíp vstupní → výstupní prstenec, výstup hlavně prstence 1 a 3, řada nikde); graf postav ne pro ruce (z +0,3 / +0,6 / −3,1, síla 1,00), f66r slabé (−2,3, síla 0,12). · I211: Výstupní prstenec jako skrytý stav (HMM nad slovy řádku, emise = kusy položek části kola): slova jdou z kusů jednoho prstence líp než na kole s položkami rozdanými znovu mezi prstence; nejlíp vstupní → výstupní prstenec (D), výstup hlavně prstence 1 a 3, řada nikde. Měří skladbu z jednoho prstence, ne sled stavů (z_wheel ruce +4,1 / +5,3 / +6,9, f66r +7,9 (rs_hook +4,5); obsazenost výstupu D prstenec 1 0,34 / 0,68 / 0,60, f66r 0,55; prstenec 3 0,57 / 0,24 / 0,32, f66r 0,34; prstenec 2 0,00 všude; únik 0,15 / 0,17 / 0,19, f66r 0,14; celá položka 0,07 až 0,08) · I212: Graf postav středu jako přechody stavu (ruce 1 → 2, 4; 2 → 4; 3 → 4, 2; 4 → 3, nebo pohledy) mezi sousedními slovy řádku: ne pro ruce, f66r slabé (z_graph ruce +0,3 / +0,6 / −3,1 (síla 1,00), f66r −2,3 (síla 0,12); hmota přechodů na hranách rukou 0,43 / 0,38 / 0,39 proti zamíchaným slovům 0,43 / 0,37 / 0,43)"
-zdroj_vysledku = "docs/EXPERIMENTY.md: Výstupní prstenec jako skrytý stav a graf postav (I211, I212); docs/fakta/fakta.toml I211; docs/fakta/fakta.toml I212"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Výstupní prstenec jako skrytý stav a graf postav (I211, I212); docs/fakta/fakta.toml I211; docs/fakta/fakta.toml I212"
 fakta = ["I211", "I212"]
 soubory = ["wheel_ring_state_run.txt"]
 data_v_gitu = true

@@ -83,7 +83,7 @@ Nenašel jsem nic od Emmy May Smith, Marca Ponziho, Koena Gheuense ani Feastera 
 - Donald Fisk, PCA „caterpillar-shaped cloud" [S, zmínka ve vlákně 5751].
 
 ### Verdikt
-**Známé.** Plynulost i mezistupně jsou u Zandbergena od 1998, všechny naše rysy jsou pojmenované (`-edy`/`ed`, `qo-`, `-ol/-or` proti `-al/-ar`, `chol` ↔ `chedy`; `lk` jsem ve čtených zdrojích nenašel [?]). **Pozor na konflikt:** náš H7 („hlavní je plynulý přechod") stojí proti Pariselovu [diskrétnímu přepínači](../../EXPERIMENTY.md#je-prechod-a-b-plynuly-nebo-skokovy-prepinac-cho-che) `cho/che` a strmému skoku u L&D; u nás nové je nanejvýš kvantifikace „1. osa 52 %, 35× nad šum" a H2 (A–B menší než kolísání uvnitř A).
+**Známé.** Plynulost i mezistupně jsou u Zandbergena od 1998, všechny naše rysy jsou pojmenované (`-edy`/`ed`, `qo-`, `-ol/-or` proti `-al/-ar`, `chol` ↔ `chedy`; `lk` jsem ve čtených zdrojích nenašel [?]). **Pozor na konflikt:** náš H7 („hlavní je plynulý přechod") stojí proti Pariselovu [diskrétnímu přepínači](../archiv/EXPERIMENTY_do_2026-10-29.md#je-prechod-a-b-plynuly-nebo-skokovy-prepinac-cho-che) `cho/che` a strmému skoku u L&D; u nás nové je nanejvýš kvantifikace „1. osa 52 %, 35× nad šum" a H2 (A–B menší než kolísání uvnitř A).
 
 ---
 
@@ -172,7 +172,7 @@ Nenašel jsem nic od Emmy May Smith, Marca Ponziho, Koena Gheuense ani Feastera 
 - Koen Gheuens, „Entropy Hunting IV: nulls" (2020), https://herculeaf.wordpress.com/2020/09/28/entropy-hunting-iv-nulls/ [V]: h2 po odebrání jednotlivých glyfů; Pelling v komentáři: nuly poznáš podle plochých kontaktních tabulek, ne podle entropie.
 
 ### Verdikt
-**U nás nové, ale proti hypotéze, kterou nikdo vážně nehájí.** [Test „řez před gallows → závislost mezi kusy"](../../EXPERIMENTY.md#je-vysoky-znak-skutecny-oddelovac-slov) (I9, zisk 0,000 / 0,001 proti mediánu 0,094 u 450 textů) jsem nikde nenašel. Publikované jsou jen gallows jako nuly (Morningstar, vyvráceno), jako iniciály/ozdoby (Currier, Stafford), jako zkratky (Davis) a rozestupy (Bunn). Citovat Bunna jako nejbližší.
+**U nás nové, ale proti hypotéze, kterou nikdo vážně nehájí.** [Test „řez před gallows → závislost mezi kusy"](../archiv/EXPERIMENTY_do_2026-10-29.md#je-vysoky-znak-skutecny-oddelovac-slov) (I9, zisk 0,000 / 0,001 proti mediánu 0,094 u 450 textů) jsem nikde nenašel. Publikované jsou jen gallows jako nuly (Morningstar, vyvráceno), jako iniciály/ozdoby (Currier, Stafford), jako zkratky (Davis) a rozestupy (Bunn). Citovat Bunna jako nejbližší.
 
 ---
 
@@ -195,7 +195,7 @@ Nenašel jsem nic od Emmy May Smith, Marca Ponziho, Koena Gheuense ani Feastera 
 - Reddy & Knight 2011 [V]: abjad; Hauer & Kondrak 2016 (alphagram + bez samohlásek) [S].
 
 ### Verdikt
-**Hypotéza známá od roku 1943, konkrétní tvar ne.** Model „[první písmena + třída koncovky](../../EXPERIMENTY.md#sifry-na-dvou-slotech-slova-zkratka-zacatek-trida-konce)" jsem nenašel; nejblíž je Caveney/JKP (`y` = libovolná koncovka) a Davis (`p`/`f`). Publikované testy měří jen znakovou entropii skutečných písařských zkratek (vyjde opačným směrem) — test ztrátového zkracování na úrovni slov (hapaxy, pořadí, hrany) v literatuře není. Pokud takový máme, je **u nás nový**; citovat L&B 2020 a B&L 2021 jako předchozí negativní výsledek.
+**Hypotéza známá od roku 1943, konkrétní tvar ne.** Model „[první písmena + třída koncovky](../archiv/EXPERIMENTY_do_2026-10-29.md#sifry-na-dvou-slotech-slova-zkratka-zacatek-trida-konce)" jsem nenašel; nejblíž je Caveney/JKP (`y` = libovolná koncovka) a Davis (`p`/`f`). Publikované testy měří jen znakovou entropii skutečných písařských zkratek (vyjde opačným směrem) — test ztrátového zkracování na úrovni slov (hapaxy, pořadí, hrany) v literatuře není. Pokud takový máme, je **u nás nový**; citovat L&B 2020 a B&L 2021 jako předchozí negativní výsledek.
 
 ---
 

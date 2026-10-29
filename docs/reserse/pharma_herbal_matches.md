@@ -85,7 +85,7 @@ Nezahrnuto, protože chybí explicitní folio: Markových ~108 párů (sheet), P
 | — | otory `f102v2.8` ↔ `f89v2.11` | (pharma-pharma) | Stejný vzácný label, podobné listy | Oocephalus | `f89v2.11` je v ZL `@Lc` = **kontejner**, takže tvrzení je sporné |
 | — | f89v1 [1,1] ↔ f102v2 [3,4] | (pharma-pharma) | „same“ label, podobný kořen | Stolfi Notes/040 | neověřeno |
 
-**[Vlastní rychlý test](../../EXPERIMENTY.md#taz-rostlina-dvakrat-podoba-se-popisek-slovu-na-herbarove-strance):** pro všechny páry s labelem (5, 6, 7, 9, 10–17, 20–25, 27–29, 31, 32, 38) jsem hledal label jako celé slovo v textu spárované herbal stránky (ZL). **0 zásahů.** Jediný přesný zásah (opchor na f13r) patří k obrázku, který Rene páruje s f13v. Shodu label = jméno rostliny v herbal textu tedy data nepodporují. Bernd (s.19) a Koen došli ke stejnému závěru: „no convincing parallels“.
+**[Vlastní rychlý test](../archiv/EXPERIMENTY_do_2026-10-29.md#taz-rostlina-dvakrat-podoba-se-popisek-slovu-na-herbarove-strance):** pro všechny páry s labelem (5, 6, 7, 9, 10–17, 20–25, 27–29, 31, 32, 38) jsem hledal label jako celé slovo v textu spárované herbal stránky (ZL). **0 zásahů.** Jediný přesný zásah (opchor na f13r) patří k obrázku, který Rene páruje s f13v. Shodu label = jméno rostliny v herbal textu tedy data nepodporují. Bernd (s.19) a Koen došli ke stejnému závěru: „no convincing parallels“.
 
 ## Nejlepší zdroje
 
@@ -119,4 +119,4 @@ Skeny farmaceutických listů ve velikosti až 15 Mpx (`data/scans/hires/`, stah
 
 Obrazoví kandidáti z `plant_matches.md` (26): prošla jsem montáže; kromě známého páru f102r1 → f37v žádná shoda, kterou bych považovala za jistou. Nové páry z obrázků nepřidávám.
 
-[Test s ověřenými popisky](../../EXPERIMENTY.md#taz-rostlina-dvakrat-podoba-se-popisek-slovu-na-herbarove-strance): `scripts/plants/label_test.py`, výsledky v `docs/FAKTA.md` (I4) a v `docs/archiv/log_08.md`.
+[Test s ověřenými popisky](../archiv/EXPERIMENTY_do_2026-10-29.md#taz-rostlina-dvakrat-podoba-se-popisek-slovu-na-herbarove-strance): `scripts/plants/label_test.py`, výsledky v `docs/FAKTA.md` (I4) a v `docs/archiv/log_08.md`.

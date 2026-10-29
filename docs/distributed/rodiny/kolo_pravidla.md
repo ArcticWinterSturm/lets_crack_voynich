@@ -36,6 +36,6 @@ Dvojice na kole nejsou doslovná přepisovací pravidla, ani jako záměna glyfu
 - Scripty: `scripts/archive/analysis/wheel_pair_rules.py`, `scripts/archive/analysis/wheel_table_rules.py`.
 - Výpisy: `data/results/2026-10-13_wheel_pair_rules/wheel_pair_rules_run.txt`, `data/wheel_table_rules_*_run.txt`.
 - FAKTA: I114, I116 v [tabulkách měření](../../FAKTA.md).
-- Zápisy: [páry značek](../../../remotefox/remotefox_analyza_kola_pokusy.md#jsou-pary-znacek-kola-primitivni-prepisovaci-pravidla), [tabulka po úhlu](../../EXPERIMENTY.md#kolo-jako-tabulka-pravidel-po-uhlu-osm-hypotez).
+- Zápisy: [páry značek](../../../remotefox/remotefox_analyza_kola_pokusy.md#jsou-pary-znacek-kola-primitivni-prepisovaci-pravidla), [tabulka po úhlu](../../archiv/EXPERIMENTY_do_2026-10-29.md#kolo-jako-tabulka-pravidel-po-uhlu-osm-hypotez).
 
 Stav: **hotovo** (13. 10.).

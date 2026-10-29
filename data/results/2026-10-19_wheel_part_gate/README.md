@@ -15,7 +15,7 @@ skripty = ["scripts/archive/analysis/wheel_part_gate.py"]
 commit = "8ea0e3d9"
 verdikt = "ne"
 vysledek = "ne. Celé kolo pokryje slov A 0,334 / 0,336 / 0,485 (přesně / kanon / dvojice) při nule 0,359 / 0,365 / 0,523 (±0,05 až 0,08), B 0,363 / 0,363 / 0,433 při nule 0,402 / 0,406 / 0,477, tedy pod nulou; kontrola 1,000, s 5 % zašuměných glyfů 0,857 až 0,910. Po přihrádkách (kolo, kanon): začátky 4 ze 6 typů (chybí `q`, `qo`), tokenů 0,812 A / 0,673 B; jádra typů 0,032 / 0,026, tokenů 0,431 / 0,601 jen díky jednoznakovým `k`, `ch`=`sh` (nula 0,448 / 0,615); koncovky typů 0,333, tokenů 0,512 / 0,527 (dvojicí 0,880 / 0,689); kolo nenese `kee` (`ckh`, `kch`; 1 206 A, 951 B), `eeo`, `eee`, `pee`, `ke`, `eekee`, koncovky `edy`, `eey`, `ey`. Jediný prstenec nad nulou je 3 (A 0,277 proti 0,151, z 2,2; dvojicí 0,345, z 2,8; B z 1,6), slabé."
-zdroj_vysledku = "docs/EXPERIMENTY.md: Části slov z položek kola: kolo nenapíše víc než zamíchané kolo (I137)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Části slov z položek kola: kolo nenapíše víc než zamíchané kolo (I137)"
 fakta = []
 soubory = ["wheel_part_gate_run.txt"]
 data_v_gitu = true

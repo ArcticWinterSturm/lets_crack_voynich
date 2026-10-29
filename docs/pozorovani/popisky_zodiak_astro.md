@@ -34,7 +34,7 @@ Co jsem viděl:
 
 - **Jeden kmen v obměnách.** Vnější prstenec: `otalalg`, `otald`, `otaldar`, `otaly`, `otal arar`, `otaldy`, tedy šestkrát `otal` s jiným koncem. Vedle toho řada `oty`, `oky ody`, `oty ar`, `otody`, `okody`, `okydy`. Vnitřní prstenec od 10:00 do 4:00: `otar am`, `otar al`, `otalar`, `otalam`, `dolaram`, `okaram`. To je šest popisků za sebou složených ze tří kousků (`otar/otal/ok`, `ar/al`, `am/al/ar`) v různém pořadí.
 - **Oblečená a nahá postava se ve slově neliší.** Oblečené vpravo mají `otody`, `otald`, `otaldar`, `okody`; nahé vlevo `otaldy`, `okeoly`, `okydy`. Tytéž kmeny, tytéž konce.
-- **Vnitřní prstenec končí na `-am`.** Pět z deseti (`otar am`, `otalam`, `dolaram`, `okaram`, a `opysam` venku). `-am` je v běžném textu [koncovka konce řádku](../../EXPERIMENTY.md#am-a-g-na-konci-radku). Popisek se tu chová jako krátký řádek.
+- **Vnitřní prstenec končí na `-am`.** Pět z deseti (`otar am`, `otalam`, `dolaram`, `okaram`, a `opysam` venku). `-am` je v běžném textu [koncovka konce řádku](../archiv/EXPERIMENTY_do_2026-10-29.md#am-a-g-na-konci-radku). Popisek se tu chová jako krátký řádek.
 - **Nejkratší popisky jsou tam, kde je nejmíň místa.** Nahoře (f70v2.5 až f70v2.7) jsou postavy namačkané a slova jsou `oty`, `oky ody`, `oty ar`, psaná do dvou řádků mezi sudy.
 
 ![f70v2, popisek 4](../../images/popisky/f70v2_4.jpg)
@@ -277,7 +277,7 @@ Proti: hodnot je moc. Na f71r je patnáct popisků a patnáct různých slov, je
 
 Pro: malý počet kousků, které se skládají (`otar`/`otal` + `ar`/`al` + `am`), připomíná skládání číslovek.
 
-Proti: řada nepostupuje. `okal`, `okaly`, `okal` za sebou; `otaly` dvakrát vedle sebe. [Projekt to má změřené](../../EXPERIMENTY.md#jsou-popisky-zodiaku-ciselna-rada-stupne-dny) (`docs/FAKTA.md` I18) a čtení to potvrzuje.
+Proti: řada nepostupuje. `okal`, `okaly`, `okal` za sebou; `otaly` dvakrát vedle sebe. [Projekt to má změřené](../archiv/EXPERIMENTY_do_2026-10-29.md#jsou-popisky-zodiaku-ciselna-rada-stupne-dny) (`docs/FAKTA.md` I18) a čtení to potvrzuje.
 
 ### Odkaz do textu kruhu (popisek je slovo z textu, který běží kolem)
 

@@ -133,4 +133,4 @@ Baxovy hodnoty (Appendix 1, EVA → zvuk): k=/k/, y=/n/, d=/t,d/, r=/r/, m=/r/ (
 
 ## Důsledek pro test
 
-Rozdělení prvního glyfu (p/t/k/f ≈ 108 stran Herbal A) je samo o sobě silný argument proti „[první slovo = jméno](../../EXPERIMENTY.md#je-prvni-slovo-stranky-herbare-jmeno-rostliny) pod prostou substitucí“; test by měl počítat s variantou „gallows je ozdobná/strukturní iniciála a jméno začíná až za ní“ a s tím, že pevných kotev je reálně 3–13, ne 124.
+Rozdělení prvního glyfu (p/t/k/f ≈ 108 stran Herbal A) je samo o sobě silný argument proti „[první slovo = jméno](../archiv/EXPERIMENTY_do_2026-10-29.md#je-prvni-slovo-stranky-herbare-jmeno-rostliny) pod prostou substitucí“; test by měl počítat s variantou „gallows je ozdobná/strukturní iniciála a jméno začíná až za ní“ a s tím, že pevných kotev je reálně 3–13, ne 124.

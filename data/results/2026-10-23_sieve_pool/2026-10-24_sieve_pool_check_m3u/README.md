@@ -15,7 +15,7 @@ skripty = ["scripts/sieve_pool.py"]
 commit = "7651e564"
 verdikt = "kontrola prošla / platí"
 vysledek = "kontrola prošla. Čtení zpět čtenářem s jazykem (lmcer ≤ 0,10, hodnota v záznamu, práh jde dolů bez přepočtu), klíč náhodný nebo navržený a abeceda fold / merge / drop jako osy. 88 variant 29 plantů: čtení zpět ve 100 % losů, tytéž texty s chybným klíčem padají ve 100 %, rozházený a slepý stroj padají; drží 15 podmínek (bez M2, která společně s ostatními nedosáhla 95 %); fold s náhodným klíčem dá text měření 2 bit po bitu. Osa výstupu vztaženého k jednotce, kterou se vstoupilo (RemoteFox: „napiš od `aiin` dál“; prostor `l2u`): 40 variant 16 plantů, čtení zpět 100 %, čtenář bez osy (celá položka) padá ve 100 %, patra 2+3 ≥ 95 %. · I187: Kontrola síta, měření 3 (čtení zpět čtenářem s jazykem, lmcer ≤ 0,10; klíč náhodný / navržený, abeceda fold / merge / drop) a osy výstupu od vstupní jednotky (`l2u`): obě prošly (88 variant 29 plantů: čtení zpět 100 %, s chybným klíčem padá 100 %, 15 podmínek (M1 M4 M6 M7 M8 M9e M9a M11 M13 M15 M16 M21 M27h M27x M28; M2 vypadla, společně pod 95 %); fold s náhodným klíčem = text měření 2 bit po bitu; osa `l2u`: 40 variant 16 plantů, čtení zpět 100 %, čtenář bez osy (celá položka) padá 100 %, patra 2+3 ≥ 95 %)"
-zdroj_vysledku = "docs/EXPERIMENTY.md: Kontrola síta, měření 3 (I187); docs/fakta/fakta.toml I187"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Kontrola síta, měření 3 (I187); docs/fakta/fakta.toml I187"
 fakta = ["I187"]
 soubory = ["sieve_pool_check_m3u_run.txt"]
 data_v_gitu = true

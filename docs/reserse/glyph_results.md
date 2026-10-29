@@ -34,7 +34,7 @@ Kontext a plán: `glyph_alphabet.md`. Linku postavil agent (Sonnet) v `scripts/g
 - Všechny kontroly (zamíchané, půlky) ~0,5 ✓.
 - **Voynich se chová jako text z různých písmen s ~25–40 % chybných štítků.** Žádná dvojice EVA znaků nespadla k 0,5 → **v tomto rozlišení EVA nic nerozlišuje zbytečně**; všechny dvojice jsou tvarově jiné asi tak, jak jsou jiná různá písmena.
 - Nejhůř oddělitelné: `a`/`e` 0,72, `h`/`i` 0,77, `k`/`t` 0,78, `l`/`r` 0,79, `l`/`n` 0,79. `a`/`o` ve stejném okolí 0,69 (jen 96 výřezů).
-- **`k`/`t` (a `ch`/`sh`):** tvarem jsou různé (0,78 / 0,88), chováním stejné ([dřívější měření: nic nepředpoví volbu](../../EXPERIMENTY.md#co-rozhoduje-mezi-k-a-t)) → **[dva tvary, jedno písmeno](../../EXPERIMENTY.md#2-volne-varianty-dva-tvary-jedno-pismeno)** — přesně Bherzetova kombinace „tvar + chování“: jiný tvar, stejné chování = varianta ruky.
+- **`k`/`t` (a `ch`/`sh`):** tvarem jsou různé (0,78 / 0,88), chováním stejné ([dřívější měření: nic nepředpoví volbu](../archiv/EXPERIMENTY_do_2026-10-29.md#co-rozhoduje-mezi-k-a-t)) → **[dva tvary, jedno písmeno](../archiv/EXPERIMENTY_do_2026-10-29.md#2-volne-varianty-dva-tvary-jedno-pismeno)** — přesně Bherzetova kombinace „tvar + chování“: jiný tvar, stejné chování = varianta ruky.
 - Přenos mezi písaři (naučeno na písaři 3): písař 2 0,45, písař 1 0,24 → ruce se liší víc, než by se čekalo od stejné abecedy psané jinou rukou; ale písař 1 má jen 142 výřezů.
 
 
@@ -189,7 +189,7 @@ Písaři 2, 3, 5 se přenášejí na sebe (0,59–0,71, srovnej s 0,56–0,80 uv
 
 Co se změnilo:
 - **a/o:** v M1 oddělitelnost s čištěním klesala (0,87 → 0,79) a podezření bylo na artefakt řezání. Teď s lepším řezáním roste na 0,93–0,96, i v identickém kontextu (0,88–0,91). **Potvrzeno: pokles v M1 byl artefakt.**
-- **c/s (ch/sh) a k/t:** v M1 vycházelo c/s 0,88–0,96, teď 0,71–0,78, a to stabilně přes všechny brány (0,70–0,76 od „nic“ po „strict“) a v identickém kontextu (0,71–0,80). Nejsou to tedy dvě téměř totožná písmena (AUC by bylo ~0,5, kontrola „halves“ 0,49–0,53), ale patří mezi nejhůř oddělitelné dvojice u všech rukou. To sedí s [dřívějším výsledkem „různý tvar, stejné chování“](../../EXPERIMENTY.md#2-volne-varianty-dva-tvary-jedno-pismeno), jen s výrazně nižší mírou tvarové odlišnosti než v M1.
+- **c/s (ch/sh) a k/t:** v M1 vycházelo c/s 0,88–0,96, teď 0,71–0,78, a to stabilně přes všechny brány (0,70–0,76 od „nic“ po „strict“) a v identickém kontextu (0,71–0,80). Nejsou to tedy dvě téměř totožná písmena (AUC by bylo ~0,5, kontrola „halves“ 0,49–0,53), ale patří mezi nejhůř oddělitelné dvojice u všech rukou. To sedí s [dřívějším výsledkem „různý tvar, stejné chování“](../archiv/EXPERIMENTY_do_2026-10-29.md#2-volne-varianty-dva-tvary-jedno-pismeno), jen s výrazně nižší mírou tvarové odlišnosti než v M1.
 - `n/r`, `l/r` zůstávají dobře oddělitelné i ve stejném kontextu (0,89–0,98); `d/l` je 0,91 bez omezení, ale jen 0,66 (pooled strict) při hlídání souseda, takže část oddělení `d/l` dělá kontext.
 - **cth/ckh:** 0,72 (n = 17/24) až 0,61 v loose; příliš málo dat na závěr.
 - **p/f, y/g:** po branách nezměřitelné (viz výše), jediné číslo p/f je bez bran a hrubé.
@@ -210,7 +210,7 @@ Písař 3 v úrovni clean a strict dosahuje na stejné míry (4000 výřezů, 15
 
 **i / ii / iii** (`iruns2.py`): u každého běhu `i` se z inkoustu spočítají svislé tahy (vrcholy profilu sloupců), nezávisle na řezech uvnitř běhu.
 - 1 × `i`: 99–100 % běhů má 1 tah; 2 × `i`: 93–100 % má 2 tahy (n = 96–258 podle brány, jednotlivě u písařů 2 a 3 stejně); 3 × `i`: n = 14, z toho 57 % tři tahy (jen bez bran).
-- Bez bran vychází 89 % (1×) a 64 % (2×, 30 % má 1 tah). Brány vybírají slova s pravidelnými šířkami, takže část „dokonalé shody“ vyrábí výběr. Fakt, že *v dobře zarovnaných slovech* `ii` skutečně dělá dva tahy a šířka `ii` je dvojnásobná (28 px proti 13–14 px), je ale silná stopa, že [jde o počet, ne o zvyk](../../EXPERIMENTY.md#je-pocet-carek-i-ain-aiin-zvyk-pisare); hlasování o `iii` (nedostatek dat) zatím nic neříká.
+- Bez bran vychází 89 % (1×) a 64 % (2×, 30 % má 1 tah). Brány vybírají slova s pravidelnými šířkami, takže část „dokonalé shody“ vyrábí výběr. Fakt, že *v dobře zarovnaných slovech* `ii` skutečně dělá dva tahy a šířka `ii` je dvojnásobná (28 px proti 13–14 px), je ale silná stopa, že [jde o počet, ne o zvyk](../archiv/EXPERIMENTY_do_2026-10-29.md#je-pocet-carek-i-ain-aiin-zvyk-pisare); hlasování o `iii` (nedostatek dat) zatím nic neříká.
 
 ## 5. Kalibrace na skutečném rukopisu (`gothic.py`, `gothic_run.py`)
 
@@ -339,7 +339,7 @@ Ve volných sadách je stabilní dvoushluk (0,66–0,91), ale menší shluk (52 
 | s | ne | slabě, jen písař 2 (next, n = 210) | jedno písmeno (málo dat) |
 | i | ne | ne | jedno písmeno |
 
-**Kandidát na skryté písmeno se nenašel.** Žádný glyf se nepřiblížil pozitivní kontrole a/o (z 13–17, zisk 0,7–0,9) ani v duálním testu, ani v předpovědi volby z kontextu. Nejblíž: `y` podle předchozího glyfu (z 8,6 u písaře 3, ale jen 2,7 u písaře 2; AUC `dy` vs `ey` 0,77 / 0,68) a `k` před `h` (ligatura). Verdikt „varianta ruky“ pro [k/t](../../EXPERIMENTY.md#co-rozhoduje-mezi-k-a-t) a ch/sh z minulých měření zůstává: ani slité dvojice k+t a ch+sh se nedají podle kontextu předpovědět (0 %), tedy tvarem odlišné, chováním stejné, přesně jako negativní kontrola má vypadat.
+**Kandidát na skryté písmeno se nenašel.** Žádný glyf se nepřiblížil pozitivní kontrole a/o (z 13–17, zisk 0,7–0,9) ani v duálním testu, ani v předpovědi volby z kontextu. Nejblíž: `y` podle předchozího glyfu (z 8,6 u písaře 3, ale jen 2,7 u písaře 2; AUC `dy` vs `ey` 0,77 / 0,68) a `k` před `h` (ligatura). Verdikt „varianta ruky“ pro [k/t](../archiv/EXPERIMENTY_do_2026-10-29.md#co-rozhoduje-mezi-k-a-t) a ch/sh z minulých měření zůstává: ani slité dvojice k+t a ch+sh se nedají podle kontextu předpovědět (0 %), tedy tvarem odlišné, chováním stejné, přesně jako negativní kontrola má vypadat.
 
 ## Omezení
 

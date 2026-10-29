@@ -15,7 +15,7 @@ skripty = ["scripts/qline_moves.py"]
 commit = "8be288d6"
 verdikt = "slabé / s výhradou"
 vysledek = "slabé. Gramatika „obojí, skok 2“ (verdikt): zisk +60,3 proti negativům +38,2 ± 11,6, z +1,91, síla 0,17 (z a +1,59; vysvětleno 66 ze 75 slov). Kontrola prošla: plant (latina na 17 písmen, 4 % chyb) z ≥ 3 v 10 z 10, negativ v 1 z 10. Vedle: napříč jen nití z +3,23 (skok 1|2 +3,13), pravítkem +0,51: „napříč = nit“ je kandidát z 6 gramatik bez korekce. Znak u řádku: start z `qokar` u řádků se znakem `y` ztrácí 8 / 10 / 8 bodů (jiné znaky průměr 6,44), `y` jako skok na `qokar` nesedí; start z položek, které čtou jako znak řádku, nepomůže nikde. · I242: Gramatika tahů z `qokar` na q-řádcích f66r: slabé. RemoteFoxova gramatika „napříč, kus, skok“ (každé `q` = skok na `qokar`) vysvětlí 8 q-řádků f66r na pravém kole jen o málo líp než s `qokar` přesunutým, o nic víc než negativní texty stejného tvaru. „Napříč = nit“ kandidát (6 gramatik bez korekce); `y` u řádku jako skok na `qokar` na 3 řádcích nesedí. (zisk pravého `qokar` +60,3 proti negativům +38,2 ± 11,6, z +1,91, síla 0,17 (z a +1,59; vysvětleno 66 ze 75 slov); nit, skok 2 z +3,23, pravítko z +0,51; start z `qokar` u řádků se znakem `y` ztrácí 8 / 10 / 8 bodů (jiné znaky průměr 6,44))"
-zdroj_vysledku = "docs/EXPERIMENTY.md: Gramatika tahů na q-řádcích f66r (I242); docs/fakta/fakta.toml I242"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Gramatika tahů na q-řádcích f66r (I242); docs/fakta/fakta.toml I242"
 fakta = ["I242"]
 soubory = ["qline_moves_run.txt"]
 data_v_gitu = true

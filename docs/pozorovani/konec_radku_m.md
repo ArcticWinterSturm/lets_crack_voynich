@@ -16,7 +16,7 @@
 
 ## Na co se ptám
 
-Na konci řádku stojí víckrát slova, která končí na `m` (`am`, `dam`, `okam`), a slova, která končí na `y` po `l` nebo `r` (`oly`, `ary`, `daly`). Test z rána 5. 10. ([zápis](../../EXPERIMENTY.md#pridava-se-na-konci-radku-znak-nebo-tam-stoji-jina-slova)) řekl: slov z rodiny `okar`, `okal`, `okam` je na konci řádku stejně jako uvnitř (270 a 275 na tisíc slov), jen se v ní `-m` zvedne z 6 na 114. Z toho se četlo, že písař na konci řádku píše `m` místo `r` nebo `l`. U `y` váha neseděla, takže slova na `-ly` a `-ry` tam „stojí navíc“.
+Na konci řádku stojí víckrát slova, která končí na `m` (`am`, `dam`, `okam`), a slova, která končí na `y` po `l` nebo `r` (`oly`, `ary`, `daly`). Test z rána 5. 10. ([zápis](../archiv/EXPERIMENTY_do_2026-10-29.md#pridava-se-na-konci-radku-znak-nebo-tam-stoji-jina-slova)) řekl: slov z rodiny `okar`, `okal`, `okam` je na konci řádku stejně jako uvnitř (270 a 275 na tisíc slov), jen se v ní `-m` zvedne z 6 na 114. Z toho se četlo, že písař na konci řádku píše `m` místo `r` nebo `l`. U `y` váha neseděla, takže slova na `-ly` a `-ry` tam „stojí navíc“.
 
 Zbyly čtyři otázky:
 

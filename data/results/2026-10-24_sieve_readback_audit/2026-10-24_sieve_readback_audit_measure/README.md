@@ -15,7 +15,7 @@ skripty = ["scripts/sieve_readback_audit.py"]
 commit = "9f1e2b8c"
 verdikt = "zčásti"
 vysledek = "zčásti artefakt. Na vzorku 480 jader, která řez měření 2 vyřízl (40 na vstup), je víceznačnost čtení zpět skoro celá z kola (kusy různých buněk vypadají stejně; amb2 ≤ 0,1 0 z 480). Řez ale měřil čtenáře bez jazyka a tři náhodné klíče: čtenář s trigramem písmen (≤ 10 % chybných písmen) přečte 147 z 480 = 30,6 %, s navrženým klíčem 34,6 %. Vstupy z řady sedmnácti čte 12 až 19 ze 40, ze znaků prstenců 1 a 3 1 až 4 ze 40."
-zdroj_vysledku = "docs/EXPERIMENTY.md: Audit čtení zpět síta (I186)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Audit čtení zpět síta (I186)"
 fakta = []
 soubory = ["sieve_readback_audit_measure_run.txt"]
 data_v_gitu = true

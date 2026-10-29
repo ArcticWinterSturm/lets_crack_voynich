@@ -15,7 +15,7 @@ skripty = ["scripts/archive/analysis/inverse_sieve.py"]
 commit = "d86192ae"
 verdikt = "kontrola neprošla"
 vysledek = "kontrola neprošla. Text se čte zpátky strojem bez klíče (buňka = znak, skryté otočení řádku nebo stránky podle nejlepšího čtení, Viterbiho řez, výplně přeskočené); skóre = vazba slov čtení a pokrytí nad nulou s jednotkami zamíchanými ve slovech. Na 16 zasazených textech (8 strojů, latina a stará čeština, tvar ruky 2) dá vazba slov pravý stroj na první místo v 0 z 16 (první nebo shodně v 10); pokrytí ho dá první mezi náhodnými v 10 z 16, `cover_x` první v 6 z 16 (u strojů s víceznakovými kusy +0,37 až +0,47). Na rukopisu (914 přeživších síta měření 1 a 300 náhodných jader, ruce 1 až 3) přeživší nad náhodnými nevystoupí: `cover_x` přeživších nejvýš +0,063 / +0,087 / +0,071, náhodných +0,058 / +0,079 / +0,074."
-zdroj_vysledku = "docs/EXPERIMENTY.md: Inverzní síto bez klíče (I178)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Inverzní síto bez klíče (I178)"
 fakta = []
 soubory = ["inverse_sieve_check_small_run.txt"]
 data_v_gitu = true

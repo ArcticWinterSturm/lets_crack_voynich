@@ -6,7 +6,7 @@
 2. Model „lidské ruky“: jedno písmeno v hlavě, jeden písař → pokaždé trochu jiný tvar; změřit, v čem se liší.
 3. Rozdělit všechny znaky Voynichu do skupin tak, aby jedna skupina = tvary, které jde vyrobit z jedné představy v hlavě tímtéž modelem ruky.
 
-Proč to má cenu: všechno, co jsme měřili, stojí na EVA přepisu (ZL3b). Dělení na znaky (`ch` jeden znak nebo dva, `i/ii/iii` [počet nebo zvyk](../../EXPERIMENTY.md#je-pocet-carek-i-ain-aiin-zvyk-pisare), `a` vs. `o`, mezery `.` vs. `,`) rozhodl přepisovač od oka. Srovnávací korpusy jsou naopak čistý text se známou abecedou → nesymetrie, kterou jsme nekontrolovali.
+Proč to má cenu: všechno, co jsme měřili, stojí na EVA přepisu (ZL3b). Dělení na znaky (`ch` jeden znak nebo dva, `i/ii/iii` [počet nebo zvyk](../archiv/EXPERIMENTY_do_2026-10-29.md#je-pocet-carek-i-ain-aiin-zvyk-pisare), `a` vs. `o`, mezery `.` vs. `,`) rozhodl přepisovač od oka. Srovnávací korpusy jsou naopak čistý text se známou abecedou → nesymetrie, kterou jsme nekontrolovali.
 
 ![Výřezy znaku ch podle písařů 3 a 1: jeden znak, nebo dva?](../../images/glyphs/split_ch.png)
 
@@ -30,7 +30,7 @@ Proč to má cenu: všechno, co jsme měřili, stojí na EVA přepisu (ZL3b). D�
 3. **Segmentace:** znaky, nebo rovnou tahy (HieroSA / skeletonizace); u tahů se z dat musí zjistit i to, které tahy tvoří jedno písmeno (spřežky `ch`, `cth`, gallows).
 4. **[Model ruky](glyph_results.md#3-model-ruky-po-pisarich-hand-py-obrazky-images-glyphs-hands-tier-pismeno-png) (bod 2):** pro každého z pěti písařů zvlášť — rozptyl tvaru uvnitř třídy vs. mezi třídami.
 5. **Shlukování (bod 3) + kontext:** podobné tvarem **a** stejné okolí = varianta; podobné tvarem, jiné okolí = dvě písmena (gotické čárky jsou tvarově stejné, a přesto různá písmena). Kontextovou část už máme (`glyph_pairs.py`, `posforms.py`).
-6. **Výstup:** vlastní přepis s odvozenou abecedou → zopakovat klíčové testy ([informace na znak](../../EXPERIMENTY.md#kolik-informace-nese-jeden-znak), [pevné pozice](../../EXPERIMENTY.md#maji-znaky-pevne-misto-ve-slove), [shoda zakončení](../../EXPERIMENTY.md#shoduji-se-koncovky-sousednich-slov), řádky) a porovnat s EVA. Co se změní, byl artefakt přepisu.
+6. **Výstup:** vlastní přepis s odvozenou abecedou → zopakovat klíčové testy ([informace na znak](../archiv/EXPERIMENTY_do_2026-10-29.md#kolik-informace-nese-jeden-znak), [pevné pozice](../archiv/EXPERIMENTY_do_2026-10-29.md#maji-znaky-pevne-misto-ve-slove), [shoda zakončení](../archiv/EXPERIMENTY_do_2026-10-29.md#shoduji-se-koncovky-sousednich-slov), řádky) a porovnat s EVA. Co se změní, byl artefakt přepisu.
 
 Rozsah: několik večerů; nejdražší je segmentace.
 

@@ -15,7 +15,7 @@ skripty = ["scripts/wheel_e_inverse.py"]
 commit = "73036b9b"
 verdikt = "platí"
 vysledek = "žádný stroj vlny 1 to nezopakuje (0 z 544 pro `e` i `i`); opis kusů kola počet `i` měnit nemůže. Kolo zná rodinu `a` s `n` jen jako `aiin` (`opaiin`, `saiin`, `aiin`, `chedaiin`, `daiin`), takže opis nikdy nedá `ain` ani `aiiin`: σ_i = 0 u všech strojů ze stavby kola. Počet `e` vzhledem ke kostře opis celé položky taky nemění (σ_e = 0 přesně); nenulové jen při useknuté půlce, jednom znaku nebo `e` z prstence 4 (v pásmu rukopisu 36 strojů, hlavně krok „žádný“). Obrácení na nastavení po stránkách je pod rozlišením (kontrola neprošla: jedno číslo na stránku nastavení neurčí). · I224: Opis kusů kola stránkový počet `i` vyrobit nemůže a počet `e` jen useknutím položky: kolo zná rodinu `a` s `n` jen jako `aiin`, takže σ_i = 0 u všech strojů vlny 1; opis celé položky má σ_e vzhledem ke kostře 0. Žádný z 544 strojů nezopakuje stránkové kolísání `e` a `i` rukopisu. (σ_i = 0 u 544 / 544; σ_e: 507 pod pásmem, 36 v pásmu, 0 nad (rukopis σ_e 0,143 / 0,164, σ_i 0,155 / 0,149); `e`+`i` v pásmu 0 / 544)"
-zdroj_vysledku = "docs/EXPERIMENTY.md: Které použití kola vyrobí stránkový počet `e` a `i` (I224); docs/fakta/fakta.toml I224"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Které použití kola vyrobí stránkový počet `e` a `i` (I224); docs/fakta/fakta.toml I224"
 fakta = ["I224"]
 soubory = ["wheel_e_inverse_run.txt"]
 data_v_gitu = true

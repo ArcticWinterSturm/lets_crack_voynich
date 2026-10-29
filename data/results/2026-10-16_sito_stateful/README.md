@@ -11,7 +11,7 @@ listy = ["2026-10-16_fingerprint", "2026-10-16_fingerprints"]
 soubory = ["sito_stateful_jobs.txt", "sito_stateful_run.txt"]
 verdikt = "slabé / s výhradou"
 vysledek = "slabé. Kontrola neprošla: zasazená stavová šifra `k2 below whole | char+17` 27/36 a její nula také 27/36, zasazený program mezi programy pod `char+17` první ze 117, ale zasazené pravidlo 126. ze 145 → 36 měr najdou program, otáčení nevidí. Zasazená šifra proti rukopisu ve všech 30 kombinacích (bez stavu / se stavem × slovo / slabika / kus × 5 přepisů) 1 až 6/36. Zkušební střípek 15 konfigurací (4 vyřazeny počty, 6 s nulou): nejlepší 10/36 při nule 5 (`k4 above next whole + facing above half2 | quarter/word`, slovo, `end_rev`); rukopis sám 35/36. · I128: Síto se stavem (145 pravidel otáčení × slovo/slabika/kus × 5 přepisů koncovek) je slabé: kontrola neprošla, zasazená `k2 below whole | char+17` 27/36 a její nula 27/36, zasazené pravidlo 126. ze 145 (program první ze 117) (zasazená šifra proti rukopisu ve 30 kombinacích 1 až 6/36; zkušební střípek 15 konfigurací, nejlepší 10/36 při nule 5 (`quarter/word`, `end_rev`); rukopis 35/36)"
-zdroj_vysledku = "docs/EXPERIMENTY.md: Síto se stavem (I128); docs/fakta/fakta.toml I128"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Síto se stavem (I128); docs/fakta/fakta.toml I128"
 fakta = ["I128"]
 vyplneno = "auto"
 ```

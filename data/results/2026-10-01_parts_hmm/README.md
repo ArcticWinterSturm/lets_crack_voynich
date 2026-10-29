@@ -15,7 +15,7 @@ skripty = ["scripts/archive/parts_hmm.py"]
 commit = "3c3488a4"
 verdikt = "platí"
 vysledek = "platí. Voynich +0,13 až +0,19, generátor bez obsahu +0,14 až +0,17, simulovaná šifra +0,035 až +0,044. Vazby částí jsou stavba slova, stopa písmen žádná."
-zdroj_vysledku = "docs/EXPERIMENTY.md: Útok na „část slova = písmeno“"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Útok na „část slova = písmeno“"
 fakta = []
 soubory = ["parts_hmm.tsv"]
 data_v_gitu = true

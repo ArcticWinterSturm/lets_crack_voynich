@@ -21,7 +21,7 @@ Síto šifru najde: když místo rukopisu dostane náš text zašifrovaný progr
 - První seznam: 111 859 různých tabulek, všechny tři řezy celé (každý program jednou). U zhruba čtvrtiny programů neprojde branou počtů jejich vlastní nula, ty zůstávají bez verdiktu. Nejlepší zisk +8 / +9 / +9 měr (10 až 11 z 36 proti nule 2); slova knihy nejvýš +26,1 / +32,3 / +28,4 bodu nad nulou, vždy u opisu celé položky nebo průmětu.
 - Druhý seznam: 631 256 programů (opisy 1 až 3 znaků, slepení „z kruhu 3, nebo z 1“), 3 × 600 střípků, běží.
 
-Čísla: [zápis I122](../EXPERIMENTY.md#sito-programu-kola-sifruj-a-zmer-i122-bezi), `data/lamac_sito_summary_run.txt`, kalibrace `data/lamac_sito_plant_run.txt`.
+Čísla: [zápis I122](EXPERIMENTY_do_2026-10-29.md#sito-programu-kola-sifruj-a-zmer-i122-bezi), `data/lamac_sito_summary_run.txt`, kalibrace `data/lamac_sito_plant_run.txt`.
 
 ## Lamač kola: oprava z 15. 10.
 
@@ -84,7 +84,7 @@ Každý program kola dá tabulku a ta je zařízením pro lamač kola: krátké 
 
 ## Jádra: písmeno, nebo slabika (I121)
 
-Klíč jádro slova → jedno písmeno, nebo 1 až 3 písmena, celé ruce 2 a 3, nula = jádra zpřeházená přes celý text. **Ne:** v 20 bězích (10 jazyků × písmeno, slabika) dává rukopis −0,01 až +0,05 bitu nad nulou, v rozpětí nul; kontrola prošla v 15 z nich (+0,20 až +0,69). V pěti se klíč v kontrole nevrátil, ty jsou slabé. Tabulka v [zápisu I121](../EXPERIMENTY.md#jadro-slova-jako-pismeno-nebo-slabika-i121).
+Klíč jádro slova → jedno písmeno, nebo 1 až 3 písmena, celé ruce 2 a 3, nula = jádra zpřeházená přes celý text. **Ne:** v 20 bězích (10 jazyků × písmeno, slabika) dává rukopis −0,01 až +0,05 bitu nad nulou, v rozpětí nul; kontrola prošla v 15 z nich (+0,20 až +0,69). V pěti se klíč v kontrole nevrátil, ty jsou slabé. Tabulka v [zápisu I121](EXPERIMENTY_do_2026-10-29.md#jadro-slova-jako-pismeno-nebo-slabika-i121).
 
 ## Co vyšlo (I115)
 

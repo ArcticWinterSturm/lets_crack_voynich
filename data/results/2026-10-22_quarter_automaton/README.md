@@ -11,7 +11,7 @@ listy = ["2026-10-23_quarter_automaton_hmm_f49v_remotefox", "2026-10-23_quarter_
 soubory = ["quarter_automaton_run.txt"]
 verdikt = "ne"
 vysledek = "ne nebo nerozlišitelné; automat zůstává osou síta. Stav = čtvrtina řady, ze které písař píše (RemoteFox 22. 10.); místo 9 nese ve čtvrtinách 1 a 2 `f`, ve 3 a 4 `p`. f/p jako viditelná půlka stavu: 81 výskytů na pěti stránkách, nerozlišitelné všude. HMM se čtyřmi stavy vázanými na kolo: pravé kolo 7., 8. a 11. z 20 (osa jednotka, slovo, řádek; 19 zamíchaných kol). Nápisy středu jako podmínky Mealy: p 0,073, nerozlišitelné. Vysoký znak K / FP / T nese buňku nad švovou nulou (pět stránek z +12,8, f58r a f85r1 zvlášť), pořadí po řádku ne. Přítok do čtvrtiny 1 kontrolou neprošel (míra neoddělí start řádku od návratu); normovaný obsazeností dá rukopis spíš vysoko (20., 18. a 11. z 20), test uzavřen."
-zdroj_vysledku = "docs/EXPERIMENTY.md: Automat čtvrtin (I166)"
+zdroj_vysledku = "docs/archiv/EXPERIMENTY_do_2026-10-29.md: Automat čtvrtin (I166)"
 fakta = []
 vyplneno = "auto"
 ```

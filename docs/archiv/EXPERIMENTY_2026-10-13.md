@@ -657,7 +657,7 @@ Zarovnání okolí všech dvojic výskytů vzácných slov; srovnání se strán
 **Soubory:** `scripts/parallels.py`, `docs/gramatika/PARALELY.md`
 
 ### Pravidla polohy, která viděli čtenáři
-[Čtenáři](EXPERIMENTY.md#sedm-ctenaru-cteni-ocima) a [tři gramatiky](EXPERIMENTY.md#tri-lingviste-pokus-o-gramatiku) vypsali desítky pravidel typu „tohle slovo neotvírá řádek“. Každé spočítáno pro ruce 1, 2, 3 zvlášť proti náhodnému rozmístění na téže stránce, kde to šlo se zasazeným signálem.
+[Čtenáři](EXPERIMENTY_do_2026-10-29.md#sedm-ctenaru-cteni-ocima) a [tři gramatiky](EXPERIMENTY_do_2026-10-29.md#tri-lingviste-pokus-o-gramatiku) vypsali desítky pravidel typu „tohle slovo neotvírá řádek“. Každé spočítáno pro ruce 1, 2, 3 zvlášť proti náhodnému rozmístění na téže stránce, kde to šlo se zasazeným signálem.
 
 **Výsledek:** **zčásti platí**. Drží: před `q` žádná řádková značka; `dy` a holé `aiin` neotvírají řádek; volné `s` před `a`/`o` a nikdy před `q`; otvírák `y cheeo l` + `k`/`t` v receptech; druhý řádek odstavce na `d`. Většina je důsledek už známých pravidel řádku a [švu](VLASTNOSTI.md#sev-mezi-slovy). Nedrží: `s` jako spojka, `dain`/`daiin` jako počítadlo, `daiin shey` jako formule, dlouhé odstavce jako slepená hesla.
 
@@ -1386,7 +1386,7 @@ Co mají všichni [písaři](PISARI.md#co-maji-vsichni-stejne) společné a co j
 **Soubory:** `scripts/hands.py`, FAKTA H11
 
 ### Hlavní výsledky zvlášť pro každou ruku
-[Síto](EXPERIMENTY.md#sito-faktu) a hlavní míry pro ruce 1–5.
+[Síto](EXPERIMENTY_do_2026-10-29.md#sito-faktu) a hlavní míry pro ruce 1–5.
 
 **Výsledek:** **platí.** Zisk slova 0,002 / 0,003 / 0,002; shluky 1,44 / 1,70 / 1,40; sítem B projde 16 / 21 / 20 z 21. Ruce se dělí na dvě skupiny podle švu (2 a 3 silný; 1, 4, 5 slabý). Z 52 archů píše 50 jedna ruka.
 
@@ -2665,7 +2665,7 @@ Varianta H20 nad italskými recepty.
 ### Opisování s obměnou (Timm & Schinner)
 Vlastní opisovací generátor a test „skoro dvojčat“.
 
-**Výsledek:** **platí** (vyloučen v jejich podobě). Test dvojčat ho sám nevyloučí, ale generátor má [ABA](EXPERIMENTY.md#opakovani-slova-ob-jedno-aba) 49×, zarovnaná opakování 4–6× a šev jen 0,03–0,05.
+**Výsledek:** **platí** (vyloučen v jejich podobě). Test dvojčat ho sám nevyloučí, ale generátor má [ABA](EXPERIMENTY_do_2026-10-29.md#opakovani-slova-ob-jedno-aba) 49×, zarovnaná opakování 4–6× a šev jen 0,03–0,05.
 
 **Soubory:** `scripts/self_citation.py`, `scripts/lm_gain.py`, FAKTA L
 
@@ -2679,7 +2679,7 @@ Tvary slov z pravidel písma, téma odstavce, tabulka švu; bez Voynichova slovn
 ### Generátor s opisováním z vlastního archu
 `gen_a` + opisování a obměna slov z téhož archu.
 
-**Výsledek:** **platí** (nestačí). Nejvýš 18 z 21; stav [archu](EXPERIMENTY.md#je-jednotkou-arch-pergamenu) opisováním nevznikne.
+**Výsledek:** **platí** (nestačí). Nejvýš 18 z 21; stav [archu](EXPERIMENTY_do_2026-10-29.md#je-jednotkou-arch-pergamenu) opisováním nevznikne.
 
 **Soubory:** `scripts/gen_c.py`, FAKTA L
 
@@ -2698,7 +2698,7 @@ Obliba koncovek a začátků jader přelosovaná po 1100 slovech, průběžná t
 **Soubory:** `scripts/gen_e.py`, `docs/gramatika/navod_pisare.md`, FAKTA L, N16
 
 ### Míra návaznosti slov, která neoslepne u volných tvarů
-Recenze: když má písmeno [dva volné tvary](EXPERIMENTY.md#2-volne-varianty-dva-tvary-jedno-pismeno), slovník se rozdrobí a míra [„předchozí slovo říká něco o dalším“](EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) nevidí nic, takže nulu u rukopisu nejde brát jako důkaz. Nová míra nejdřív spáruje zaměnitelné znaky (jen z počtů slov, bez pořadí) a pak měří totéž.
+Recenze: když má písmeno [dva volné tvary](EXPERIMENTY_do_2026-10-29.md#2-volne-varianty-dva-tvary-jedno-pismeno), slovník se rozdrobí a míra [„předchozí slovo říká něco o dalším“](EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) nevidí nic, takže nulu u rukopisu nejde brát jako důkaz. Nová míra nejdřív spáruje zaměnitelné znaky (jen z počtů slov, bez pořadí) a pak měří totéž.
 
 **Výsledek:** **platí** (nula u rukopisu není slepota míry). Skutečný text v písmu s tvary 50:50: stará míra 0,002, nová 0,357, při velikosti jedné ruky nejméně 0,049 u všech 35 jazyků. Rukopis 0,001–0,002. Kryje jen písmo, kde má znak jeden volný druhý tvar.
 
@@ -2737,7 +2737,7 @@ Generátor s tabulkami z A, měřený proti A stejně jako B proti B.
 ### Sedm čtenářů: čtení očima
 Každý agent jeden díl rukopisu, jen čtení, pozorování s adresami řádků. Ověřeno 30 citovaných řádků.
 
-**Výsledek:** **platí.** Všech sedm nezávisle: [písmeno navíc před prvním slovem řádku](EXPERIMENTY.md#ma-prvni-slovo-radku-znak-navic), `p/f` v prvním řádku odstavce, `-m` na konci řádku, „barva“ koncovek stránky. Četnosti jsou dojmy; řada postřehů pak změřena.
+**Výsledek:** **platí.** Všech sedm nezávisle: [písmeno navíc před prvním slovem řádku](EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic), `p/f` v prvním řádku odstavce, `-m` na konci řádku, „barva“ koncovek stránky. Četnosti jsou dojmy; řada postřehů pak změřena.
 
 **Soubory:** `scripts/reading_files.py`, `data/cteni/`, `docs/pozorovani/SOUHRN.md`, FAKTA P
 
@@ -2751,14 +2751,14 @@ Tři kapitoly nezávisle, s postojem „je to jazyk“.
 ### Slepé čtení výstupů přísného lamače
 Šest čtenářů, každý svůj jazyk a tři vzorky: skutečný text s 8 % překlepů, cizí jazyk pod špatným klíčem, rozlomený Voynich.
 
-**Výsledek:** **platí** s omezením. Skutečný text přečetlo 6 ze 6, Voynich odmítlo 6 ze 6 (jistota 97–99 %). Čtenáři četli výstup téhož lamače; platí pro [přísnou záměnu](EXPERIMENTY.md#lamac-prisne-zameny-proti-463-textum).
+**Výsledek:** **platí** s omezením. Skutečný text přečetlo 6 ze 6, Voynich odmítlo 6 ze 6 (jistota 97–99 %). Čtenáři četli výstup téhož lamače; platí pro [přísnou záměnu](EXPERIMENTY_do_2026-10-29.md#lamac-prisne-zameny-proti-463-textum).
 
 **Soubory:** `scripts/read_samples_strict.py`, `data/substitution_read/`, `data/substitution_read_key.txt`
 
 ### Slepé čtení výstupů lamače s více znaky na písmeno
 Tři jazyky, vzorky s mezerami i bez; kontrola je [text návodu](docs/gramatika/navod_pisare.md) bez obsahu.
 
-**Výsledek:** **slabé.** Voynich ani návod nikdo nepřečetl, skutečný text s překlepy ano. Voynich není čitelnější než text bez obsahu. [Lamač](EXPERIMENTY.md#lamac-s-vice-znaky-na-pismeno-i-bez-mezer) sám není spolehlivý.
+**Výsledek:** **slabé.** Voynich ani návod nikdo nepřečetl, skutečný text s překlepy ano. Voynich není čitelnější než text bez obsahu. [Lamač](EXPERIMENTY_do_2026-10-29.md#lamac-s-vice-znaky-na-pismeno-i-bez-mezer) sám není spolehlivý.
 
 **Soubory:** `scripts/read_samples_variants.py`, `scripts/read_samples_nospace.py`, `data/homophone_read/`, `data/nospace_read/`, FAKTA L
 
@@ -2779,26 +2779,26 @@ Devět čtenářů ve třech kolech dostalo dvojici „rukopis / text návodu“
 ### Tři recenze noční práce
 Agent se zadáním „hledej, co je špatně“, třikrát po sobě.
 
-**Výsledek:** **platí.** Každá našla přehnaná tvrzení: lamač vylučuje jen přísnou záměnu, [opakované řady nechybějí u ruky 2](EXPERIMENTY.md#opakovane-rady-slov-ruky-2-co-to-je), [akrostich je vyloučen jen slabě](EXPERIMENTY.md#akrostich-zprava-v-prvnich-znacich-radku), [návod je z větší části kruh](EXPERIMENTY.md#navod-pro-pisare-z-vyslovnych-pravidel), [míra návaznosti podhodnocuje pětkrát](EXPERIMENTY.md#mira-navaznosti-slov-ktera-neoslepne-u-volnych-tvaru).
+**Výsledek:** **platí.** Každá našla přehnaná tvrzení: lamač vylučuje jen přísnou záměnu, [opakované řady nechybějí u ruky 2](EXPERIMENTY_do_2026-10-29.md#opakovane-rady-slov-ruky-2-co-to-je), [akrostich je vyloučen jen slabě](EXPERIMENTY_do_2026-10-29.md#akrostich-zprava-v-prvnich-znacich-radku), [návod je z větší části kruh](EXPERIMENTY_do_2026-10-29.md#navod-pro-pisare-z-vyslovnych-pravidel), [míra návaznosti podhodnocuje pětkrát](EXPERIMENTY_do_2026-10-29.md#mira-navaznosti-slov-ktera-neoslepne-u-volnych-tvaru).
 
 **Soubory:** `docs/log.md`, FAKTA N12–N17
 
 ### Syntéza gramatiky: dají se odvodit slovní druhy?
-Jeden čtenář dostal všechny dokumenty, [tři pokusy o gramatiku](EXPERIMENTY.md#tri-lingviste-pokus-o-gramatiku), [pozorování sedmi čtenářů](EXPERIMENTY.md#sedm-ctenaru-cteni-ocima) a [stránky popisků](docs/popisky/PREHLED.md) a měl říct, co může být jméno a co sloveso. Jen čtení a dohledávání příkladů.
+Jeden čtenář dostal všechny dokumenty, [tři pokusy o gramatiku](EXPERIMENTY_do_2026-10-29.md#tri-lingviste-pokus-o-gramatiku), [pozorování sedmi čtenářů](EXPERIMENTY_do_2026-10-29.md#sedm-ctenaru-cteni-ocima) a [stránky popisků](docs/popisky/PREHLED.md) a měl říct, co může být jméno a co sloveso. Jen čtení a dohledávání příkladů.
 
 **Výsledek:** **platí** jako rozbor. Tvarosloví bez skladby, a většina toho tvarosloví je pravopis polohy (začátek slova je [šev](VLASTNOSTI.md#sev-mezi-slovy) a značka místa v řádku). Po odečtení polohy zbývá jádro a rodina koncovky. Jméno od slovesa odlišit nejde: všechny třídy slov berou stejné konce a stojí v libovolném pořadí.
 
 **Soubory:** `docs/gramatika/SYNTEZA.md`
 
 ### Je `chol daiin` u ruky 1 pořadí slov?
-Jediný kandidát na skladbu [ze syntézy](EXPERIMENTY.md#synteza-gramatiky-daji-se-odvodit-slovni-druhy). Počítáno jen na vnitřních místech řádku, proti zamíchání, které drží slovo v jeho pětině řádku.
+Jediný kandidát na skladbu [ze syntézy](EXPERIMENTY_do_2026-10-29.md#synteza-gramatiky-daji-se-odvodit-slovni-druhy). Počítáno jen na vnitřních místech řádku, proti zamíchání, které drží slovo v jeho pětině řádku.
 
 **Výsledek:** **platí** (není). Slovo na `-l` stojí před slovem na `d-` častěji než za ním (165 proti 91, tedy 0,64 při základu 0,55); je to šev znaků `-l` → `d-`. `chol` před `daiin` 21× a za ním 5×, ale od ostatních slov na `-l` se průkazně neliší.
 
 **Soubory:** `scripts/grammar_tests.py`, FAKTA P9
 
 ### Je popisek jen slovo, za kterým nic nenásleduje?
-V lázních srovnány [jednoslovné popisky](EXPERIMENTY.md#jsou-popisky-jedno-slovo), poslední slova řádků a vnitřní slova.
+V lázních srovnány [jednoslovné popisky](EXPERIMENTY_do_2026-10-29.md#jsou-popisky-jedno-slovo), poslední slova řádků a vnitřní slova.
 
 **Výsledek:** **slabé.** Koncovku má popisek stejnou jako poslední slovo řádku a začátek jako první slovo řádku (nic před ním nestojí). Rozdíl v jádrech, který vyšel napoprvé, je délka slova: popisky jsou delší a při stejné délce mají vysoký znak stejně často jako ostatní slova. 99 popisků z 11 stránek.
 
@@ -2835,14 +2835,14 @@ Kdyby odstavec byl heslo o jedné věci, mělo by v něm být slovo, které se o
 ### Začne text dávat smysl, když se popisková slova nahradí věcmi?
 V textu každé stránky je u slova, které někde stojí jako popisek, připsáno, u čeho stojí (postava, trubka, kus rostliny, hvězda). Dva čtenáři četli osm stránek lázní s mapou popisků a výřezy a zkoušeli číst „přes věci“.
 
-**Výsledek:** **platí** (nezačne), jako čtení bez počítání. Popisková slova jsou z velké části nejběžnější slova oddílu a totéž slovo stojí u ženy i u trubky. Text u kresby o kresbě nemluví. Dojem čtenářů, že [popisky jedné kresby jsou obměny jednoho jádra](EXPERIMENTY.md#jsou-popisky-jedne-kresby-sourozenci-vic-nez-da-mala-zasoba-t7), se počtem nepotvrdil.
+**Výsledek:** **platí** (nezačne), jako čtení bez počítání. Popisková slova jsou z velké části nejběžnější slova oddílu a totéž slovo stojí u ženy i u trubky. Text u kresby o kresbě nemluví. Dojem čtenářů, že [popisky jedné kresby jsou obměny jednoho jádra](EXPERIMENTY_do_2026-10-29.md#jsou-popisky-jedne-kresby-sourozenci-vic-nez-da-mala-zasoba-t7), se počtem nepotvrdil.
 
 **Soubory:** `docs/pozorovani/popisky_lazne_1.md`, `docs/pozorovani/popisky_lazne_2.md`, `docs/popisky/SLOVA.md`, `scripts/label_pages.py`, FAKTA P15
 
 ### Stojí slovo z popisku kořene u rostliny, která takový kořen má?
 Čtenář vzal 13 vzácných slov z popisků u výrazných kusů rostlin ve farmacii, došel na všechny herbářové stránky, kde to slovo stojí v textu, a srovnal výřez kusu se skenem rostliny.
 
-**Výsledek:** **platí** (nestojí), jako čtení jedněma očima. Z 25 dvojic nemá 22 žádnou podobu kresby. Totéž slovo stojí u tří nepodobných kusů a slouží jako popisek i u hvězd. [Dvakrát stálo slovo na líci listu a podobná rostlina na rubu](EXPERIMENTY.md#stoji-slovo-popisku-na-druhe-strane-listu-kde-je-podobna-rostlina); to je k ověření počtem.
+**Výsledek:** **platí** (nestojí), jako čtení jedněma očima. Z 25 dvojic nemá 22 žádnou podobu kresby. Totéž slovo stojí u tří nepodobných kusů a slouží jako popisek i u hvězd. [Dvakrát stálo slovo na líci listu a podobná rostlina na rubu](EXPERIMENTY_do_2026-10-29.md#stoji-slovo-popisku-na-druhe-strane-listu-kde-je-podobna-rostlina); to je k ověření počtem.
 
 **Soubory:** `docs/pozorovani/popisky_farmacie.md`, `docs/popisky/SLOVA.md`, FAKTA P16
 
@@ -2967,7 +2967,7 @@ Druh popisku podle přepisu, ověřeno na skenu f84r.
 **Soubory:** `scripts/plants/label_test.py`, `scripts/plants/hires.py`, `scripts/plants/view.py`, `docs/reserse/pharma_herbal_matches.md`, FAKTA I4
 
 ### Obrazové párování farmacie ↔ herbář
-Model DINOv2 hledá k výřezu rostliny herbářovou stránku. Ověřeno na [9 silných párech](EXPERIMENTY.md#pary-rostlin-v-literature-a-urceni-rostlin).
+Model DINOv2 hledá k výřezu rostliny herbářovou stránku. Ověřeno na [9 silných párech](EXPERIMENTY_do_2026-10-29.md#pary-rostlin-v-literature-a-urceni-rostlin).
 
 **Výsledek:** **platí** zčásti. Medián pořadí 8 ze 129 (náhoda 65); nové páry neurčí a popisky ke kresbám přiřadit neumí (0 ze 4). První předregistrovaný test proto nebyl proveden.
 
@@ -2976,14 +2976,14 @@ Model DINOv2 hledá k výřezu rostliny herbářovou stránku. Ověřeno na [9 s
 ### Předregistrovaný test párů rostlin
 Tři posuzovatelé naslepo, jen z kreseb; páry zapsány dřív, než se četly popisky.
 
-**Výsledek:** **otevřené.** Na 8 nových párech žádná podobnost (0,53 / 0,46 / 0,50); [dřívější nález](EXPERIMENTY.md#taz-rostlina-dvakrat-podoba-se-popisek-slovu-na-herbarove-strance) se nepotvrdil. Test by signál viděl, jen kdyby byla většina párů pravá (5 z 8: 92 %, 3 z 8: 27 %). Posuzovatelé jsou běhy téhož modelu.
+**Výsledek:** **otevřené.** Na 8 nových párech žádná podobnost (0,53 / 0,46 / 0,50); [dřívější nález](EXPERIMENTY_do_2026-10-29.md#taz-rostlina-dvakrat-podoba-se-popisek-slovu-na-herbarove-strance) se nepotvrdil. Test by signál viděl, jen kdyby byla většina párů pravá (5 z 8: 92 %, 3 z 8: 27 %). Posuzovatelé jsou běhy téhož modelu.
 
 **Soubory:** `scripts/plants/rating_sheets.py`, `scripts/plants/prereg_test.py`, `data/plants/rating/`, FAKTA I17
 
 ### Končí herbářová stránka jménem rostliny?
 Jednorázová slova na konci stránky proti farmaceutickým popiskům.
 
-**Výsledek:** **platí** (ne). Rozdíl dělá [tvar slova „o samotě“](EXPERIMENTY.md#jaky-tvar-ma-slovo-o-samote-popisky); proti posledním slovům jiných řádků není průkazný (p 0,12).
+**Výsledek:** **platí** (ne). Rozdíl dělá [tvar slova „o samotě“](EXPERIMENTY_do_2026-10-29.md#jaky-tvar-ma-slovo-o-samote-popisky); proti posledním slovům jiných řádků není průkazný (p 0,12).
 
 **Soubory:** `docs/log.md`
 
@@ -3175,16 +3175,16 @@ Měsíce na zodiaku, f116v, určené rostliny, co je už publikované.
 **Soubory:** `docs/reserse/dialect_survey.md`, FAKTA J
 
 ### Literatura k pořadí slov
-Je [nulový zisk slova](EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) nový?
+Je [nulový zisk slova](EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) nový?
 
 **Výsledek:** **platí.** Jádro je publikované (Reddy & Knight 2011, Rozanova & Temerev 2026); naše je held-out test na celé slovo a kontroly.
 
 **Soubory:** `docs/reserse/word_order_literature.md`
 
 ### Literatura k nálezům z 1. 10.
-[Arch](EXPERIMENTY.md#je-jednotkou-arch-pergamenu), [přechod A→B](EXPERIMENTY.md#je-prechod-a-b-plynuly-nebo-skokovy-prepinac-cho-che), slova jako slabiky, koncovky, mezery, popisky, gallows, zkratky.
+[Arch](EXPERIMENTY_do_2026-10-29.md#je-jednotkou-arch-pergamenu), [přechod A→B](EXPERIMENTY_do_2026-10-29.md#je-prechod-a-b-plynuly-nebo-skokovy-prepinac-cho-che), slova jako slabiky, koncovky, mezery, popisky, gallows, zkratky.
 
-**Výsledek:** **platí.** Většina je známá (Layfield & Davis 2026, Zandbergen, Stolfi, Tiltman, Ponzi). Nové je šíře srovnání a test [gallows jako oddělovače](EXPERIMENTY.md#je-vysoky-znak-skutecny-oddelovac-slov).
+**Výsledek:** **platí.** Většina je známá (Layfield & Davis 2026, Zandbergen, Stolfi, Tiltman, Ponzi). Nové je šíře srovnání a test [gallows jako oddělovače](EXPERIMENTY_do_2026-10-29.md#je-vysoky-znak-skutecny-oddelovac-slov).
 
 **Soubory:** `docs/reserse/literatura_2026-10-01.md`, FAKTA O
 
@@ -3218,7 +3218,7 @@ cd data && PYTHONPATH=../scripts uv run --project .. python ../scripts/<skript>.
 uv run pytest tests
 ```
 
-Závislosti jsou v `pyproject.toml` (`uv sync`). Testy ve `tests/` jsou [síto faktů](EXPERIMENTY.md#sito-faktu): 21 změřených vlastností Voynichu B s rozsahy, kterými musí projít obě půlky textu.
+Závislosti jsou v `pyproject.toml` (`uv sync`). Testy ve `tests/` jsou [síto faktů](EXPERIMENTY_do_2026-10-29.md#sito-faktu): 21 změřených vlastností Voynichu B s rozsahy, kterými musí projít obě půlky textu.
 
 Sdílené moduly, na kterých stojí skoro všechno:
 

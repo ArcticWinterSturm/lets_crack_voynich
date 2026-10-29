@@ -23,7 +23,7 @@ Voynich B má skoro celou vazbu sousedů na hranici. Pravidlo `qo-/ok-` z ní vy
 
 ## 2. Held-out jazykový model
 
-[Zisk slovního bigramu](../../EXPERIMENTY.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) nad třídním bigramem (bity na slovo):
+[Zisk slovního bigramu](../archiv/EXPERIMENTY_do_2026-10-29.md#pomaha-predchozi-slovo-hadat-dalsi-zisk-slova) nad třídním bigramem (bity na slovo):
 
 - Voynich B 0,005, A 0,003. Když se předchozí slovo redukuje na jádro a konec, vychází 0,008 / 0,005. Když se na jádra redukuje i cíl, 0,001.
 - 412 dobových textů (≥ 12k slov): minimum 0,031 (latinský *Philobiblon*). Nejníž leží raně novohornoněmecké verše s rozkolísaným pravopisem. Mezi texty se stejně chudým slovníkem (unigram < 10 bitů) je minimum 0,054.
@@ -34,14 +34,14 @@ Voynich B má skoro celou vazbu sousedů na hranici. Pravidlo `qo-/ok-` z ní vy
 
 | model | zisk slova |
 |---|---|
-| [opisovací generátor (Timm & Schinner)](../../EXPERIMENTY.md#opisovani-s-obmenou-timm-schinner) | 0,000 |
+| [opisovací generátor (Timm & Schinner)](../archiv/EXPERIMENTY_do_2026-10-29.md#opisovani-s-obmenou-timm-schinner) | 0,000 |
 | **písmeno italského textu → náhodně vybrané voynichovské slovo z „jeho“ sady** | **0,011** |
 | totéž se zamíchanými písmeny | 0,000 |
 | italský text, každé slovo v k náhodných zápisech (k = 2 / 4 / 8) | 0,19 / 0,055 / 0,012 |
 
 **Závěr:** voynichovské slovo **není slovo otevřeného textu**. To vylučuje přirozený jazyk zapsaný vlastním písmem i každou šifru, která zachovává slova: záměnu písmen, kódovou knihu, zkratky i slabiky zapsané 1:1. Záchrana přes volné varianty zápisu by potřebovala asi 8 zápisů na slovo. Výchozí jazyk by pak měl kolem 6,8 bitu na slovo, což je chudší než kterýkoli skutečný text.
 
-**Nerozliší to:** nesmysl od šifry, kde slovo nese menší jednotku (písmeno) plus náhodnou výplň. [Hledání nejlepšího rozdělení slov do tříd](../../EXPERIMENTY.md#hledani-skrytych-trid-slov) (výměnný algoritmus) má na takové šifře tak malou sílu, že simulace (0,045) i Voynich B (0,046) vycházejí stejně.
+**Nerozliší to:** nesmysl od šifry, kde slovo nese menší jednotku (písmeno) plus náhodnou výplň. [Hledání nejlepšího rozdělení slov do tříd](../archiv/EXPERIMENTY_do_2026-10-29.md#hledani-skrytych-trid-slov) (výměnný algoritmus) má na takové šifře tak malou sílu, že simulace (0,045) i Voynich B (0,046) vycházejí stejně.
 
 ## 3b. Přímý útok na šifru „písmeno na slovo“
 
@@ -57,11 +57,11 @@ Na simulaci útok najde správný jazyk. Ve Voynichu není skrytý řetězec pí
 
 ## 4. Opakování ob jedno slovo
 
-Voynich B [opakuje slovo ob jedno](../../EXPERIMENTY.md#opakovani-slova-ob-jedno-aba) (`chedy qokain chedy`) 2,6× častěji, než by dal řetězec prvního řádu. U A je to 1,9×. Jazyky mají 0,5–1,15, simulovaná šifra 0,8 a opisovací generátor 49. Opisovací generátor je tím vyloučený i z druhé strany (zarovnaná opakování 4–6× na všech vzdálenostech, Voynich jen na vzdálenosti 2).
+Voynich B [opakuje slovo ob jedno](../archiv/EXPERIMENTY_do_2026-10-29.md#opakovani-slova-ob-jedno-aba) (`chedy qokain chedy`) 2,6× častěji, než by dal řetězec prvního řádu. U A je to 1,9×. Jazyky mají 0,5–1,15, simulovaná šifra 0,8 a opisovací generátor 49. Opisovací generátor je tím vyloučený i z druhé strany (zarovnaná opakování 4–6× na všech vzdálenostech, Voynich jen na vzdálenosti 2).
 
 ## 5. Popisky
 
-[87 % z 1029 popisků je jednoslovných](../../EXPERIMENTY.md#jsou-popisky-jedno-slovo). Kdyby slovo neslo slabiku, jméno rostliny nebo hvězdy by mělo jednu slabiku. Kdyby neslo písmeno, popisky by musely být klíčová písmena odkazující do textu.
+[87 % z 1029 popisků je jednoslovných](../archiv/EXPERIMENTY_do_2026-10-29.md#jsou-popisky-jedno-slovo). Kdyby slovo neslo slabiku, jméno rostliny nebo hvězdy by mělo jednu slabiku. Kdyby neslo písmeno, popisky by musely být klíčová písmena odkazující do textu.
 
 ## Dopad na dosavadní hypotézu
 
