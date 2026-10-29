@@ -1,6 +1,6 @@
 # Závěry k přeměření (audit 21. 10. 2026)
 
-Zdroj: `docs/FAKTA.md`, `docs/distributed/rodiny/README.md`, `docs/distributed/rodiny/rodiny.toml`, `remotefox/remotefox_sifra_zjisteni.md`, `KARTA.md` (Vyloučeno), audit převodu 19. 10., stav hrubé síly 21. 10. ~03:00. Fronta nekontrolována; „zařazeno“ a „čeká“ jsou podle zápisů z 21. 10. ~03:00. Nic nepřepočítáno.
+Zdroj: `docs/FAKTA.md`, `docs/distributed/rodiny/README.md`, `docs/distributed/rodiny/rodiny.toml`, `remotefox/remotefox_sifra_zjisteni.md`, `docs/archiv/KARTA_2026-10-29.md` (Vyloučeno), audit převodu 19. 10., stav hrubé síly 21. 10. ~03:00. Fronta nekontrolována; „zařazeno“ a „čeká“ jsou podle zápisů z 21. 10. ~03:00. Nic nepřepočítáno.
 
 Vady (zkratky ve sloupci „vada“):
 

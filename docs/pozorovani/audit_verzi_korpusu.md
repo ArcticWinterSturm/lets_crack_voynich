@@ -8,7 +8,7 @@ Jak audit vznikl: tři čtenáři (agenti) prošli `docs/FAKTA.md` řádek po ř
 
 - **Z 268 řádků s kódem jich 92 stojí na vrstveném korpusu nebo je po 4. 10. přeměřených, 145 jen na textu, jak je psán, a 15 je kvalitativních nebo bez dohledatelného skriptu.** Zbytek do součtu jsou stažené závěry oddílu N.
 - **Většina řádků „jen jak je psán“ měří věci, které řez slitých slov nemění:** stavbu slova, místa znaků, volné tvary, okraje řádku, tvary na skenech.
-- **Rizikových řádků je šestnáct.** Stojí na nich vyloučení nebo „co víme jistě“ v `KARTA.md` nebo `SIFRA.md` a očištění nebo řez by číslo mohly pohnout. U žádného audit nenašel důvod čekat, že by se závěr obrátil; chybějí čísla po podobách textu.
+- **Rizikových řádků je šestnáct.** Stojí na nich vyloučení nebo „co víme jistě“ v `docs/archiv/KARTA_2026-10-29.md` nebo `SIFRA.md` a očištění nebo řez by číslo mohly pohnout. U žádného audit nenašel důvod čekat, že by se závěr obrátil; chybějí čísla po podobách textu.
 
 | kód | co říká | čím je změřen | co by očištění nebo řez mohly změnit |
 |---|---|---|---|

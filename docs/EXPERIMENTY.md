@@ -2,7 +2,7 @@
 
 Zápisy jsou zkrácené na data (výsledek, čísla, meze, soubory). Plné znění každého zápisu je pod stejným nadpisem v [archivu](docs/archiv/EXPERIMENTY_2026-10-13.md).
 
-Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **otevřené**. Čísla z `docs/FAKTA.md` (platí) a `docs/archiv/log_08.md`. Přehled v `KARTA.md`.
+Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **otevřené**. Čísla z `docs/FAKTA.md` (platí) a `docs/archiv/log_08.md`. Přehled v `docs/archiv/KARTA_2026-10-29.md`.
 
 ## 1. Znaky a stavba slova
 
@@ -80,7 +80,7 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 
 ### Písařské opravy v přepisu
 **Výsledek:** **otevřené.** Přepis značí asi 20 míst na 38 tisíc slov; bez [prohlídky skenů](docs/pozorovani/opravy.md) to nerozhoduje.
-**Soubory:** `docs/archiv/log_08.md`, `KARTA.md`
+**Soubory:** `docs/archiv/log_08.md`, `docs/archiv/KARTA_2026-10-29.md`
 
 ### Je slovo řada malých kroužků, z nichž každý má pár poloh?
 **Výsledek:** **kroužky neplatí, tři části platí jako popis tvaru, ne jako doklad pomůcky.** Deset míst by dalo 12,5 až 13,1 bitu na slovo, text má 7,8 až 8,5; přední a zadní kus sdílejí 0,56 až 0,74 bitu; počty `e` a `i` nekrokují. [Značka na okraji](docs/pozorovani/rada_znacek.md) f49v místo slova neurčuje (−0,038).

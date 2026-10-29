@@ -1,6 +1,6 @@
 # Otočná mřížka měněná po arších: test periody skládaný od začátku archu
 
-*5. a 6. 10. 2026. Test, který si vyžádala [třetí recenze](recenze_2026-10-06.md) (nález 1): na rukopisu dosud neběžel. Skript `scripts/archive/analysis/sheet_period.py`, výpisy `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_power/sheet_period_power_run.txt` (síla), `data/results/2026-10-06_sheet_period/sheet_period_run.txt` (rukopis), `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_look/sheet_period_look_run.txt` (druhý pohled na to, co vyčnívalo), `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_example/sheet_period_example.txt` (příklad). Uložené řádky běhů jsou v `data/sheet_period/`. Společné kapitoly (`EXPERIMENTY.md`, `docs/FAKTA.md`, `ZMENY.md`, `SIFRA.md`, `HYPOTEZY.md`, `KARTA.md`) jsem neměnila; návrhy řádků a vět jsou na konci.*
+*5. a 6. 10. 2026. Test, který si vyžádala [třetí recenze](recenze_2026-10-06.md) (nález 1): na rukopisu dosud neběžel. Skript `scripts/archive/analysis/sheet_period.py`, výpisy `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_power/sheet_period_power_run.txt` (síla), `data/results/2026-10-06_sheet_period/sheet_period_run.txt` (rukopis), `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_look/sheet_period_look_run.txt` (druhý pohled na to, co vyčnívalo), `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_example/sheet_period_example.txt` (příklad). Uložené řádky běhů jsou v `data/sheet_period/`. Společné kapitoly (`EXPERIMENTY.md`, `docs/FAKTA.md`, `ZMENY.md`, `SIFRA.md`, `HYPOTEZY.md`, `docs/archiv/KARTA_2026-10-29.md`) jsem neměnila; návrhy řádků a vět jsou na konci.*
 
 ## Krátce
 
@@ -351,7 +351,7 @@ Tohle je moje čtení, ne měření. Test po arších reaguje na jakékoli pořa
   → „| mřížka, jejíž velikost se mění po arších; kolo krokované jen po arších | ○ | [test periody skládaný od začátku archu](docs/pozorovani/perioda_po_arsich.md) na rukopisu nenašel nic (36 hlavních testů: mediány +0,1 / +0,5 / 0,0), ale sílu nemá: mřížku S1 zasazenou do archů rukopisu najde stejně často jako tentýž text bez mřížky (2 až 3 ze 6 proti 2 až 4 ze 6). Slabě vyloučena jen u ruky 3 mřížka nad textem slovo za slovo s přesným počtem slov. Rozhodlo by to až vědět, které archy patří k sobě, a spolehlivý počet slov. Kolo krokované jen po arších test nerozhodne |“
 - **„Co k tomu přibylo 3. 10.“ a zmínka u třetí recenze („mřížku měněnou po arších test periody tak, jak běžel, vidět nemohl“):** doplnit větu „Test v opravené podobě běžel 5. 10.: rukopis v něm nemá nic, ale test nemá sílu (`docs/pozorovani/perioda_po_arsich.md`).“
 
-### `KARTA.md`
+### `docs/archiv/KARTA_2026-10-29.md`
 
 - **Věta o testu otočné mřížky po řezu** („Signál, který test otočné mřížky ukazoval po řezu u rukou 2 a 3, je místo slova v řádku, ne mřížka … Síla testu proti takové nule je ale malá, takže mřížka pevné velikosti …“): připsat za ni „Mřížku, jejíž velikost se mění po arších, test nerozhodne: na rukopisu nic nenašel, ale nevidí ji ani zasazenou.“
 - Obraz se jinak nemění: „co zůstává ve hře“ zůstává, jak je.

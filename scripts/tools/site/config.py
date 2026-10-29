@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[3]
 
 SITE_DIR = "site"
 SITE_NAME = "Voynich"
-HOME_SOURCE = "KARTA.md"
+HOME_SOURCE = "UVOD.md"
 
 
 CACHE_FILE = f"{SITE_DIR}/.cache/site.pickle"
@@ -70,7 +70,7 @@ FOLDER_TITLES = {
 }
 LAST_FOLDERS = ("docs/clanky",)
 PINNED_DOCUMENTS = [
-    "KARTA.md",
+    "UVOD.md",
     "RUKOPIS.md",
     "DIVNE.md",
     "ZMENY.md",
@@ -101,54 +101,14 @@ PINNED_DOCUMENTS = [
     "scripts/INDEX.md",
 ]
 HOME_CARDS = [
-    ("RUKOPIS.md", "Rukopis", "historie, znaky, přepis"),
+    ("RUKOPIS.md", "Rukopis", "co to je, odkud se vzal, písmo a přepis"),
     ("DIVNE.md", "Co je na rukopisu divné", "vypadá to jako jazyk, šifra i nesmysl, a není to nic z toho"),
-    ("ZMENY.md", "Co je nového", "výsledky podle data, nejnovější nahoře"),
-    ("VLASTNOSTI.md", "Vlastnosti", "co text dělá a nedělá"),
+    ("VLASTNOSTI.md", "Vlastnosti", "co text dělá a nedělá, lidsky na jedné stránce"),
+    ("docs/FAKTA.md", "Fakta", "změřené výsledky s čísly a kontrolami"),
     ("docs/HYPOTEZY.md", "Hypotézy", "co to není, co to může být a proč"),
-    ("PISARI.md", "Písaři", "pět rukou a čím se liší"),
-    ("remotefox/remotefox_teorie.md", "RemoteFoxova teorie", "krátce: co si myslí, co to podporuje a co ne"),
-    (
-        "remotefox/remotefox_analyza_kola.md",
-        "Analýza kola",
-        "kolo na f57v znak po znaku: naše čtení, řada značek, střed, list naproti a co je změřeno",
-    ),
-    (
-        "remotefox/remotefox_analyza_kola_pokusy.md",
-        "Analýza kola: pokusy",
-        "zápisy všech pokusů o kole, sloupcích značek a teorii kola",
-    ),
-    (
-        "remotefox/remotefox_analyza_spojeni_dokumentu.md",
-        "Spojení kola a listu f66r",
-        "jak k sobě kolo a list naproti patří: hra s písmenky, teorie a co z nich zbylo",
-    ),
-    (
-        "remotefox/remotefox_abeceda.md",
-        "Abeceda",
-        "co víme o každém znaku EVA: kde je na kole, kde chybí, kde přepis čte jinak",
-    ),
-    (
-        "remotefox/remotefox_f66r_alt_prepis.md",
-        "f66r: přepis z papíru",
-        "list f66r, jak ho RemoteFox přečetl sám, a čím se liší od přepisu ZL",
-    ),
-    (
-        "tools/reverse_index/index.html",
-        "Slova po stránkách",
-        "kde které slovo stojí: na stránce, v odstavci, v popisku, v kruhu, na okraji řádku",
-    ),
-    (
-        "tools/f57v_pohyb/index.html",
-        "Kolo f57v v pohybu",
-        "kolo nakreslené inkoustem, vnitřní prstence se otáčejí a index skládá řádek (obrázek, ne měření)",
-    ),
-    ("docs/distributed/system.md", "Systém", "jak měříme a jak běží pool: čtení, gramatika strojů, rodiny, kontrola"),
-    ("TODO.md", "Co dál", "otevřené otázky a plány"),
-    ("docs/EXPERIMENTY.md", "Experimenty", "všechny pokusy a jak dopadly"),
-    ("docs/FAKTA.md", "Tabulky měření", "čísla ke každému tvrzení"),
-    ("docs/log.md", "Log", "vyprávění po nocích a záznamy měření"),
-    ("docs/pozorovani/SOUHRN.md", "Pozorování", "čtení rukopisu po částech"),
+    ("remotefox/remotefox_teorie.md", "RemoteFoxova teorie", "co si myslí, co to podporuje a co ne"),
+    ("remotefox/remotefox_analyza_kola.md", "Analýza kola", "kolo na f57v znak po znaku"),
+    ("ZMENY.md", "Co je nového", "výsledky podle data, nejnovější nahoře"),
 ]
 
 
@@ -162,7 +122,6 @@ UNLINKED_SOURCES = (
 # Documents where A1, M11 or T5 are the codes of the project. Elsewhere (surveys, grammars by hand, proposals
 # of the agents, manifests) the same shapes are numbers of their own and only "FAKTA D1" is linked.
 CODED_SOURCES = (
-    "KARTA.md",
     "DIVNE.md",
     "remotefox/remotefox_teorie.md",
     "remotefox/remotefox_analyza_kola.md",

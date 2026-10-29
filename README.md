@@ -8,7 +8,7 @@ Hobby výzkum Voynichova rukopisu. Kolo na f57v bereme jako šifrovací pomůcku
 
 ## Kde začít
 
-- [`KARTA.md`](KARTA.md): stav na jedné stránce
+- [`docs/archiv/KARTA_2026-10-29.md`](docs/archiv/KARTA_2026-10-29.md): stav na jedné stránce
 - [`ZMENY.md`](ZMENY.md): co je nového
 - [`docs/distributed/system.md`](docs/distributed/system.md): jak měříme a luštíme
 - [`remotefox/remotefox_abeceda.md`](remotefox/remotefox_abeceda.md): abeceda kola, jak se rukopis čte

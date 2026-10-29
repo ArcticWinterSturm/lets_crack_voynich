@@ -216,7 +216,7 @@ Do žádného z dokumentů jsem nesáhla.
 - Oddíl 2, třída P: za první odstavec doplnit „Po rozdělení slitých slov je kousků čtvrtina všech slov B (26,5 % místo 11,4 %). Že jsou slité a ne součást delšího slova, je změřeno: táž dvojice kus + slovo stojí slitě i zvlášť skoro jako při hodu mincí (rozptyl 2,05; skutečná dlouhá slova 5,6 až 32).“
 - Dodatek, za poslední odstavec: „**Po rozdělení slitých slov** (`docs/gramatika/po_rezu.md`) se verdikt nemění. T1, T2, T4, T5, T6 a T7 vyšly na opatrně i volně rozděleném textu stejně. Pořadí tříd nad šev stouplo z 58 na 93 tisícin bitu, celé uvnitř psaných slov (kus → zbytek); osm jazyků má 334 až 759 a po stejném poškození 380 až 703.“
 
-**`KARTA.md`**, „Co je vyloučeno“
+**`docs/archiv/KARTA_2026-10-29.md`**, „Co je vyloučeno“
 
 - „**Gramatika jazyka:** tvarosloví ano, skladba ne; jméno od slovesa odlišit nejde, koncovka slovo do třídy neřadí.“ → „**Gramatika jazyka:** tvarosloví ano, skladba ne; jméno od slovesa odlišit nejde, koncovka ani začátek slovo do třídy neřadí. Platí i [po rozdělení slitých slov](docs/gramatika/po_rezu.md): pořadí tříd nad šev je čtvrtina nejslabšího z osmi jazyků a mezi celými psanými slovy se řezem nezměnilo.“
 - Věta 1 („Po rozdělení slitých slov je v podobě B vidět vazba krátkého kusu na slovo za ním (0,033 bitu, texty nejméně 0,020)“) srovnává rozdělený rukopis s nerozdělenými texty. Navrhuji: „… vazba krátkého kusu na slovo za ním. Měřeno stejně na rukopisu i na jazycích slitých a rozdělených tímtéž způsobem je to čtvrtina toho, co má nejslabší jazyk (93 proti 380 tisícinám bitu nad šev); mezi plnými slovy zůstává, co bylo.“
