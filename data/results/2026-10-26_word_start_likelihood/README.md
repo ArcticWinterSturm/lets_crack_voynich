@@ -1,0 +1,29 @@
+# 2026-10-26 word_start_likelihood
+
+```toml
+jmeno = "word_start_likelihood"
+datum = 2026-10-26
+datum_zdroj = "git: commit fcaf80f7, který přidal nejstarší soubor"
+rodina = ""
+co = "Začátky slov z prstence 1 a zobáčky jako teleporty (I233)"
+otazka = "RemoteFox (26 Oct 2026): the start of every word comes from ring 1 (`ok` begins 5 of ring 1's items of 3 or more glyphs, 1 of ring 3's, none of ring 4's). word_start_ring took whether a ring offers a start at all and so could not see density; this takes density: a pointer lands on an item of the ring uniformly, and the word's start is what the item begins with."
+mira = "for every word of a hand (canon readings with every alternative; words under 2 units out; q as a sign = dropped, or as a piece = kept): start = its first two units. P(start | source) = (the number of the source's items whose first two units read as one of the word's readings + ALPHA) / (the number of items + ALPHA x the number of distinct starts in the hand). bits(source) = mean log2 P over the words. value = mean over words of log2 P(ring 1) - max(log2 P(ring 3), log2 P(ring 4)): bits per word for ring 1 over the better of the other rings. Beside (the controller's addition): the stretches of ring 1 between the beaks as sole sources, U3 (from the beak at 195.5 degrees) and U2 (from 332.4):…"
+nula = "the items dealt between rings 1, 3, 4 at random, the counts held (DRAWS deals; the stretches stay what they are): z of value; beside, every item's \"start\" taken from inside it at a random offset."
+kontrola = "plant: hand 2 with PLANT_SHARE of its words given the start of a random item of ring 1 (q kept as it was); its value above the dealt rings with z >= 3. Prediction (written before the run) the plant as the control says. value near 0 in every hand (|z| < 2): ring 1 offers `ok` five times, but ring 3 offers `daiin`, `ke`, `che` and ring 4 `ot`, `dar`, `she` with five items, so per item ring 4 is as dense in the book's starts as ring 1; the inside-items null will sit at the same place. The stretches: U3 under ring 1 (it has `ok` twice but loses `ot`, `so`, `sa`, `d` starts), U2 near ring 1."
+skript = "scripts/word_start_likelihood.py"
+skripty = ["scripts/word_start_likelihood.py"]
+commit = "fcaf80f7"
+verdikt = "slabé"
+vysledek = "slabé, spíš proti. (1) prstenec 1 proti 3+4 −0,06 / −0,05 / −0,10 (z −1,8 / −1,3 / −2,0, `q` jako značka). (2) prstenec 3 je stejně dobrý jako 1: ruka 1 −7,67 proti −7,74 bitu na slovo, ruka 2 −7,41 / −7,28, ruka 3 −7,46 / −7,43. (3) okna za zobáčky z −0,24 až +1,51 proti náhodným oknům. Kontrola neprošla: plant (30 % slov se začátkem položky prstence 1) z 1,21 a 1,37, práh 3."
+zdroj_vysledku = "docs/EXPERIMENTY.md: Začátky slov z prstence 1 a zobáčky jako teleporty (I233)"
+fakta = []
+soubory = ["word_start_likelihood_run.txt"]
+data_v_gitu = true
+vyplneno = "auto"
+```
+
+Začátky slov z prstence 1 a zobáčky jako teleporty (I233)
+
+Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+
+Soubory: [word_start_likelihood_run.txt](word_start_likelihood_run.txt).

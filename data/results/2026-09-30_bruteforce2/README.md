@@ -1,0 +1,29 @@
+# 2026-09-30 bruteforce2
+
+```toml
+jmeno = "bruteforce2"
+datum = 2026-09-30
+datum_zdroj = "mtime nejstaršího souboru (v gitu až od počátečního importu 3c3488a4)"
+rodina = ""
+co = "Hrubá síla přes 912 mechanismů"
+otazka = "nezapsáno"
+mira = "nezapsáno"
+nula = "nezapsáno"
+kontrola = "nezapsáno"
+skript = "nezapsáno"
+skripty = []
+commit = "3c3488a4"
+verdikt = "platí"
+vysledek = "platí. „Písmeno na slovo + 4 zápisy podle hranice + 50 % nul“ prošlo 18 z 19 na starém sítu; na shlucích a počasí koncovek padá (síto)."
+zdroj_vysledku = "docs/EXPERIMENTY.md: Hrubá síla přes 912 mechanismů"
+fakta = []
+soubory = ["bruteforce2.tsv"]
+data_v_gitu = true
+vyplneno = "auto"
+```
+
+Hrubá síla přes 912 mechanismů
+
+Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+
+Soubory: [bruteforce2.tsv](bruteforce2.tsv).

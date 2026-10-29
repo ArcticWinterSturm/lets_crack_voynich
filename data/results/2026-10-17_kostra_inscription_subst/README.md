@@ -1,0 +1,29 @@
+# 2026-10-17 kostra_inscription_subst
+
+```toml
+jmeno = "kostra_inscription_subst"
+datum = 2026-10-17
+datum_zdroj = "git: commit 12026f3a, který přidal nejstarší soubor"
+rodina = ""
+co = "Floor 4 with RemoteFox's dictated readings (kostra_inscription_variants.py, set main: 1 920 readings in 41 patterns, words and merged) and a substitution table after the wheel (RemoteFox, 17 Oct 2026…"
+otazka = "does a configuration of the skeleton (device x turn x step x start x seam variant x empty x pf x rs) write the inscription of f66r `otcheodaiin | chty | ykeeschem` (or `... ykeischem`) from one of the dictated Latin readings, with at most ERRORS slips of the scribe, more often with the manuscript's table than with relabelled tables?"
+mira = "--every N --limit M: every N-th configuration of the device, at most M of them, no checkpoint (the tempo and the hit rate on a sample)."
+nula = "on every configuration, NULL_TABLES tables of random pairs: the graph of the true table with its units relabelled at random among the units the device's pieces and the targets use (same number of pairs, same degrees). A finding is a configuration the manuscript's table composes more often than every null table. With errors the null tables compose more often too: the power is read off the check (kostra_inscription_canon_check.py), never assumed."
+kontrola = "per turn x seam variant: a pattern enciphered by a random configuration with a random key, of the inscription's length in units (CONTROL_LENGTH), every unit with partners replaced by a random partner with probability 1/2, then the seam rule; once clean and once with one error of the scribe (when ERRORS >= 1); the search with the true table must find both."
+skript = "scripts/archive/kostra_inscription_subst.py"
+skripty = ["scripts/archive/kostra_inscription_subst.py"]
+commit = "12026f3a"
+verdikt = ""
+vysledek = "nezapsáno"
+zdroj_vysledku = ""
+fakta = []
+soubory = ["kostra_inscription_subst_run.txt"]
+data_v_gitu = true
+vyplneno = "auto, výsledek nezapsán"
+```
+
+Floor 4 with RemoteFox's dictated readings (kostra_inscription_variants.py, set main: 1 920 readings in 41 patterns, words and merged) and a substitution table after the wheel (RemoteFox, 17 Oct 2026…
+
+Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+
+Soubory: [kostra_inscription_subst_run.txt](kostra_inscription_subst_run.txt).

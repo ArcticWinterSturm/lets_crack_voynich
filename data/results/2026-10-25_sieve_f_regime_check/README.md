@@ -1,0 +1,29 @@
+# 2026-10-25 sieve_f_regime_check
+
+```toml
+jmeno = "sieve_f_regime_check"
+datum = 2026-10-25
+datum_zdroj = "git: commit 743fdb6b, který přidal nejstarší soubor"
+rodina = ""
+co = "Does the sieve's F axis reach the manuscript's regime, and does a planted machine there pass the sieve's conditions?"
+otazka = "(1) What share of a text's units is foreign at F, per null mode x unit C of the scribe? (2) A planted machine whose own 'manuscript' is written at F 0.85 (and at 0.3, the old regime): does it pass the kept conditions of the sieve (measure 3, scripts/sieve_pool_check_m3.json) when the sieve scans the old grid of F and when it scans the new one, and which conditions kill it?"
+mira = "(1) foreign units / all units in the wheel's units (before coarse), errors 0, q and marker none, the first SHARE_PAGES pages of hand 2, the core of plant 0; units per word beside it. The letters' units are counted at Device.write called from the walk itself (every other write is a null's); with coarse switched off the seamword nulls compare raw units with the seam's coarse symbols (a few more draws, the share unchanged). (2) as the sieve pool's check (sieve_pool.check_part): the plant's own text at the centre F is the 'manuscript', the band of a condition the hull of its value +- tol read with the bench as e e and as e; DRAWS draws of a fresh key x the 9 languages (its own first, sieve_pool…"
+nula = "none: (2) checks the sieve (would the true machine survive it), it measures nothing on the manuscript."
+kontrola = "(1) inside nulls give a share equal to F (the definition); (2) the centre F 0.3 passes on both grids (0.32 is on both)."
+skript = "scripts/sieve_f_regime_check.py"
+skripty = ["scripts/sieve_f_regime_check.py"]
+commit = "743fdb6b"
+verdikt = ""
+vysledek = "nezapsáno"
+zdroj_vysledku = ""
+fakta = []
+soubory = ["sieve_f_regime_check_run.txt"]
+data_v_gitu = true
+vyplneno = "auto, výsledek nezapsán"
+```
+
+Does the sieve's F axis reach the manuscript's regime, and does a planted machine there pass the sieve's conditions?
+
+Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+
+Soubory: [sieve_f_regime_check_run.txt](sieve_f_regime_check_run.txt).

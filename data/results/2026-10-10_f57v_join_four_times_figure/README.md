@@ -1,0 +1,29 @@
+# 2026-10-10 f57v_join_four_times_figure
+
+```toml
+jmeno = "f57v_join_four_times_figure"
+datum = 2026-10-10
+datum_zdroj = "git: commit 84ad5af7, který přidal nejstarší soubor"
+rodina = ""
+co = "The join that ring 1 of the wheel of f57v shows over the signs 170 and 171 of every copy of the row (images/teorie/f57v_spoj_ctyrikrat.jpg) and the count behind it."
+otazka = "Over 171 ring 1 has okey, otey, okeey and the marks o k (trials 11 and 14 of the working page). What stands right before them, and is the pair the end of a word followed by the start the text gives after such an end?"
+mira = "For every copy the item of ring 1 that begins with o and a tall sign (a word, or the marks o and k one after the other) and begins between the sign 170 and the sign y of that copy, with the item before it; and the starts the text gives after that end before a tall sign (the table of scripts/f57v_mark_readings.py: bucket form, t as k, f as p, sh as ch, hands 1, 2 and 3)."
+nula = "The items of ring 1 dealt anew among their places, DEALS times: in how many deals has every copy such an item at that place, and in how many does it also stand right after an item that ends in s or r."
+kontrola = "nezapsáno"
+skript = "scripts/archive/f57v_join_four_times_figure.py"
+skripty = ["scripts/archive/f57v_join_four_times_figure.py"]
+commit = "84ad5af7"
+verdikt = ""
+vysledek = "nezapsáno"
+zdroj_vysledku = ""
+fakta = []
+soubory = ["f57v_join_four_times_figure_run.txt"]
+data_v_gitu = true
+vyplneno = "auto, výsledek nezapsán"
+```
+
+The join that ring 1 of the wheel of f57v shows over the signs 170 and 171 of every copy of the row (images/teorie/f57v_spoj_ctyrikrat.jpg) and the count behind it.
+
+Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+
+Soubory: [f57v_join_four_times_figure_run.txt](f57v_join_four_times_figure_run.txt).
