@@ -880,6 +880,16 @@ RemoteFox 27. 10.: „souhlasím s agentkou a otočením o počet i, právě toh
 
 **Soubory:** `scripts/geo_readback3.py`, `scripts/geo_readback3_floor.py`, `data/geo_readback3b_controls_run.txt`, `data/geo_readback3b_run.txt`, `data/geo_readback3c_run.txt` (síla qonly).
 
+### Geometrické hledání se čtením zpět, vlna 2 na f66r se vstupem na prstenci 4 (I246)
+
+RemoteFox 26. 10. k řadě prstence 2: „4× se opakuje a možná, jak přepisuješ slovo, jdeš do dalších kvadrantů“, prstenec 4 „taky má abecedu“; 28. 10.: „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“ (T120). Vlna 2 s kotvou `q` (jako I238) s písmenem na abecedě prstence 4 místo řady prstence 2: prostor 2aq4, 291 600 strojů v 1 674 dávkách; abeceda = 17 jednoznakových znaků prstence 4 na 30 položkách, homofony všechny položky znaku, protiznak z řady. Kanon `sh`+`y`, jeho čtení f66r, Timm × 5 pod kotvou jako podlaha, tři plné planty, síla po třídách. Předpověď před během: f66r uvnitř nul.
+
+**Výsledek: slabé, stránka nepřečtena; „ne“ pro skoro úplnou šifru jen v 11 z 252 tříd, 241 pod rozlišením.** Kontrola 5 z 5 (`box.control` geo_readback2_floor 2aq4, pravidlo 57d4336c): planty nad svou podlahou + 50 +571 / +153 / +719, čtou zpět nejhůř 0,365, Timm vynechaný nejvýš −275,5. f66r: pravé kolo 238 proti maximu přeházených kol 755 (poslední z 21), znaky sloupce 220 / 290, řádky 195 / 271; excess −517, nad podlahou −567, kandidát žádný; předpověď sedí. Síla pod kotvou (2 520 plantů, T + 50 = 1 379,3 bitu) dává tytéž počty pro qonly `q` i `piece`; z 11 tříd „ne“ je 10 s jednotkou `verbose`; vstup 4 je od vstupu 2 rozlišen v 248 z 252 tříd. Proti vstupu na řadě prstence 2 (I238: −707 / −757, „ne“ v 86 z 306) leží f66r stejně v nulách, planty jsou ale slabší (+153 až +719 proti +1 092 až +1 947) a „ne“ pokrývá jen 11 tříd.
+
+**Meze:** 241 z 252 tříd pod rozlišením, vstup na prstenci 4 tím vyloučený není. „Ne“ jen pro skoro úplnou šifru (F 0,1, 4 % chyb). Platí meze I238: pravítko píše čáru niti (síla pravítka po / před / celé 0,00 / 0,00 / 0,14 = dolní mez), kus s `q` delší než `q` čtený s `q`, kotva `q` pracovní volba (T123). Nejlepší stroj na f66r (`letter ruler after step cipherclass T4 in 4 out alt31`) vysvětlí 0,95 slov, přeházená kola ale čtou stránku líp. Vlna 3 se vstupem na prstenci 4 (3aq4) ještě běží. Jedna stránka.
+
+**Soubory:** `scripts/geo_readback2.py` (`--space 2aq4`), `scripts/geo_readback2_floor.py`, `data/geo_readback2e_controls_run.txt`, `data/geo_readback2e_run.txt`.
+
 ### Které použití kola vyrobí stránkový počet `e` a `i` (I224)
 
 RemoteFox 26. 10.: „jak by muselo být kolo nastaveno či používáno, aby se tohle objevovalo“ (k I219, I220). Pro 544 různě píšících strojů vlny 1 a každé nastavení na stránku: kolik `e` a `i` vzhledem ke kostře slova vydají, a jestli se to mezi nastaveními mění tolik, jako se v rukopisu mění mezi stránkami (σ_e 0,143 / 0,164, σ_i 0,155 / 0,149, ruce 2 / 3). Pak obrácení: nastavení stránky z jejího přebytku `e`.

@@ -6,14 +6,15 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 29. 10. 2026, 10:27.
+Stav k 29. 10. 2026, 14:41.
 
-- Vstup latinkou na prstenci 4 (TODO T120; RemoteFox 28. 10.: „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“): vlny 2 a 3 geometrického hledání znovu s písmenem na abecedě prstence 4 (17 jednoznakových znaků na 30 položkách). Kontroly vlny 2 prošly 5 z 5 (`data/geo_readback2e_controls_run.txt`), f66r vlny 2 čeká na řadě; kontroly vlny 3 258 z 396. Stav běhu, ne verdikt.
+- Vstup latinkou na prstenci 4 (TODO T120; RemoteFox 28. 10.: „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“): vlny 2 a 3 geometrického hledání znovu s písmenem na abecedě prstence 4 (17 jednoznakových znaků na 30 položkách). Vlna 2 hotová (I246, slabé, „ne“ v 11 z 252 tříd); vlna 3 (3aq4) běží. Stav běhu, ne verdikt.
 - Od pátku 30. 10.: nová VM kola, zpětný chod (TODO T129, [zadání](docs/system/wheel_vm2_zadani_2026-10-29.md)).
 - Zaparkováno: pravidlo prevring, dokud skóre na rukopisu neměří (I153).
 
 ## 29. 10. 2026
 
+- 14:41 · **Vlna 2 se vstupem na prstenci 4 f66r nepřečetla: slabé, „ne pro skoro úplnou šifru“ jen v 11 z 252 tříd (I246).** 2aq4 (291 600 strojů, abeceda prstence 4, kotva `q`), kontroly 5/5: excess −517, nad podlahou −567, poslední z 21; planty nad podlahou +153 až +719; 241 tříd pod rozlišením, od vstupu 2 rozlišeno v 248 z 252. Proti vstupu na řadě (I238: −707 / −757, „ne“ 86 z 306) stejně v nulách, slabší planty a menší síla. Vlna 3 se vstupem 4 běží. → `scripts/geo_readback2_floor.py`, `data/geo_readback2e_run.txt`, `data/geo_readback2e_controls_run.txt`, FAKTA I246
 - 14:02 · **`remotefox/remotefox_load_instructions.md` smazán** (RemoteFox: artefakt starého běhu; stav k 13. 10., rejstřík a tabulka čtení byly kopie `remotefox_analyza_kola.md`).
 - 10:31 · **Znak u řádku f66r vnitřní disk neotáčí měřitelně: slabé, v praxi ne (I245).** Model polohy znaku na řadě nad gramatikou nit + skok 2: f66r z −0,23, síla 0,05; kontrola prošla (plant 10 z 10, negativ 0 z 10); čtyři řádky se znakem `y` chtějí čtyři různá otočení (δ 49 / 64 / 58 / 0). RemoteFox: slovo sloupce jako nastavení bloku, natočení uvnitř bloku blíž než náhodně jen náznakem (z −0,95 až −0,98, dopočet). Meze: jedna stránka, otáčen jen vnitřní disk. → `scripts/line_sign_turn.py`, `data/line_sign_turn_run.txt`, `docs/FAKTA.md` I245
 

@@ -3509,6 +3509,15 @@ cisla = "f66r 12|34 z −0,23 (síla 0,05), 1|234 +0,09, 123|4 +1,44; plant medi
 kontrola = "registrace `box.control` 7d59ac5a před měřením; plant 10 z 10 z ≥ 3, negativ 0 z 10; jeho čtení f66r (papírové bloky); otáčen jen vnitřní disk; `scripts/line_sign_turn.py`, `data/line_sign_turn_run.txt`"
 odkaz = "EXPERIMENTY.md#otoceni-disku-podle-znaku-u-radku-f66r-i245"
 
+[[fakt]]
+kod = "I246"
+stav = "⚠"
+sekce = "I"
+fakt = "Vlna 2 se vstupem na prstenci 4 (2aq4, abeceda prstence 4) f66r nepřečetla: pravé kolo pod přeházenými, planty čtou; „ne pro skoro úplnou šifru“ jen v 11 z 252 tříd, 241 pod rozlišením: slabé."
+cisla = "G wheel 238 proti max nul 755; excess −517, nad podlahou −567, poslední z 21; planty A1–A3 nad podlahou +571 / +153 / +719; Timm vynechaný nejvýš −275,5; od vstupu 2 rozlišeno v 248 z 252 tříd; vstup 2 (I238) −707 / −757, „ne“ 86 z 306"
+kontrola = "`box.control` geo_readback2_floor 2aq4 (pravidlo 57d4336c), kontrola 5 z 5; předpověď „f66r uvnitř nul“ sedí; meze I238 (pravítko = nit, kotva `q`), vlna 3 se vstupem 4 běží; `data/geo_readback2e_controls_run.txt`, `data/geo_readback2e_run.txt`"
+odkaz = "EXPERIMENTY.md#geometricke-hledani-se-ctenim-zpet-vlna-2-na-f66r-se-vstupem-na-prstenci-4-i246"
+
 # Oddíl O: tabulka „naše fakta × stav × kdo“. První sloupec je výčet odkazů na kódy A–I, ne vlastní kód;
 # proto je kod zde s předponou „O/“ (jinak by se tloukl s řádky oddílů D, E, G, H, I).
 

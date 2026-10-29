@@ -535,3 +535,12 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - řádky se znakem `y`: nejlepší δ 49 / 64 / 58 / 0, společné δ 60; ř. 5 nejlíp δ 64 = −21° (`oteeody` pod `qokar`)
 - blok (RemoteFox 29. 10.: slovo sloupce jako nastavení bloku), dopočet z tabulky po řádcích 12|34: průměrná vzdálenost nejlepších δ v bloku 10,95 proti 12,88 ± 1,98 při blocích rozdaných, z −0,98 (controller −0,95, jiný los nuly)
 - → I245 slabé, v praxi ne; slovo sloupce jako nastavení bloku jen náznak; otáčen jen vnitřní disk (který disk nese klíč řádku a který stránky, otevřené)
+
+### 29. 10. 14:41 · Vlna 2 geometrického hledání se vstupem na prstenci 4 (geo_readback2 `--space 2aq4`, geo_readback2_floor; zápis Claude)
+
+- prostor 2aq4: 291 600 strojů v 1 674 dávkách, písmeno na abecedě prstence 4 (17 jednoznakových znaků na 30 položkách), kotva `q`, kanon `sh`+`y`, jeho čtení f66r; pravidlo 57d4336c registrované před měřením
+- kontroly 5/5: planty nad rozdanými koly nejhůř +203,4, nad podlahou + 50 +571,3 / +153,5 / +718,6, zpět nejhůř 0,365; Timm vynechaný nejvýš −275,5
+- f66r 2aq4: G wheel 238,1 proti max 755,1, signs 219,6 / 290,5, lines 194,6 / 271,2; excess −517,0, nad podlahou −567,0, rank 21, kandidát 0; nejlepší `letter ruler after step cipherclass T4 in 4 out alt31`, read 0,95; předpověď „f66r uvnitř nul“ sedí
+- síla pod kotvou (2 520 plantů, T + 50 = 1 379,3): qonly `q` i `piece` „ne“ 11 / pod rozlišením 241 (10 z 11 jednotka `verbose`); tvar × kus: pravítko po / před / celé 0,00 / 0,00 / 0,14, nit celé 0,89, zobáček celé 1,00; od vstupu 2 rozlišeno v 248 z 252 tříd (planty 2 495 z 2 520)
+- srovnání se vstupem na řadě (I238, `data/geo_readback2d_run.txt`): −707 / −757, „ne“ 86 z 306, planty nad podlahou +1 092 až +1 947
+- → I246 slabé (vstup 4 ve vlně 2: „ne“ jen v 11 z 252 tříd); vlna 3 se vstupem 4 (3aq4) běží; T120 otevřená
