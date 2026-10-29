@@ -15,7 +15,7 @@
     if (link) window.location.href = link.href;
   });
   const toc = document.querySelector("details.toc");
-  if (toc && window.matchMedia("(max-width: 1150px)").matches) toc.removeAttribute("open");
+  if (toc && window.matchMedia("(max-width: 1400px)").matches) toc.removeAttribute("open");
   const current = side.querySelector("a.current");
   if (current) side.scrollTop = current.offsetTop - side.clientHeight / 2;
   const unfold = () => {

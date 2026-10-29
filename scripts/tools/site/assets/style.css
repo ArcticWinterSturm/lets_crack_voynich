@@ -151,7 +151,7 @@ details.dir summary span { color: var(--muted); font-size: .85rem; }
 .hit small { display: block; color: var(--muted); font-family: system-ui, sans-serif; }
 .hit p { margin: .3rem 0 0; font-size: .92rem; }
 mark { background: var(--mark); color: inherit; border-radius: 2px; }
-@media (max-width: 1150px) {
+@media (max-width: 1400px) {
   .content { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .content > article, .content > .toc { grid-column: 1; }
   .content > .toc { justify-self: stretch; width: auto; }
