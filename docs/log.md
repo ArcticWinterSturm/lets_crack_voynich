@@ -526,3 +526,12 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - vlna 3 síla (2 720 plantů): bez qonly „ne“ 233 / 39, qonly `q` 231 / 41, qonly `piece` 232 / 40 (332c25ec); krok rozlišen (told apart ≥ 0,8) v 271 z 272 tříd; `ecount` „ne“ 57 z 68 tříd (`q`)
 - `ain` v jeho čtení f66r 1× (rodina `a` s `n` jinak `aiin`)
 - → I238 (vlna 2: ne v 86 z 306 tříd, jinak slabé), I244 (vlna 3: ne v 231 z 272, jinak slabé); meze vstup na 2, pravítko = nit, kotva `q` pracovní volba, i-krok na f66r slabý
+
+### 29. 10. 10:31 · Otočení disku podle znaku u řádku f66r (line_sign_turn, měřeno 28. 10. večer; zápis Claude, denní update)
+
+- registrace 7d59ac5a před měřením; gramatika nit + skok 2 z I242, δ 0–67, 32 řádků, 287 slov (jeho čtení, papírové bloky)
+- kontrola: plant z ≥ 3 v 10 z 10 (medián 5,58, 3,45 až 6,72), negativ 0 z 10 (medián 0,09) → prošla
+- f66r: 12|34 z −0,23 (síla 0,05), 1|234 +0,09, 123|4 +1,44; `qokar` přesunutý jinam −0,55 až +1,30
+- řádky se znakem `y`: nejlepší δ 49 / 64 / 58 / 0, společné δ 60; ř. 5 nejlíp δ 64 = −21° (`oteeody` pod `qokar`)
+- blok (RemoteFox 29. 10.: slovo sloupce jako nastavení bloku), dopočet z tabulky po řádcích 12|34: průměrná vzdálenost nejlepších δ v bloku 10,95 proti 12,88 ± 1,98 při blocích rozdaných, z −0,98 (controller −0,95, jiný los nuly)
+- → I245 slabé, v praxi ne; slovo sloupce jako nastavení bloku jen náznak; otáčen jen vnitřní disk (který disk nese klíč řádku a který stránky, otevřené)

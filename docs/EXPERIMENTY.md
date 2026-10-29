@@ -1014,6 +1014,16 @@ Výklad controllera z RemoteFoxových paprsků nápisů středu (TODO T121; Remo
 
 **Soubory:** `scripts/jump_map.py`, `data/jump_map_run.txt`.
 
+### Otočení disku podle znaku u řádku f66r (I245)
+
+RemoteFox 28. 10. (TODO T122): „u jiných řádků to možná nevychází, protože jiný písmeno před řádkem otočí kolo jinak“. Gramatika nit + skok 2 z `qline_moves` (I242), vnitřní disk otočený o δ · 360/68 (δ 0 až 67; rozvržení 12|34 hlavní, 1|234 a 123|4 vedle), matice skóre řádek × δ pro 32 řádků f66r v jeho čtení (papírové bloky). Verdikt: δ předpovězené místem znaku na řadě (δ = ±(místo − místo `y`) + 17k, 8 modelů) proti znakům permutovaným mezi řádky, týž kód; vedle konzistence „stejný znak → stejné δ“ bez modelu a kola s `qokar` jinde. Registrace `box.control` před měřením; konzistence jako verdikt neprošla sondou plantů (síla), proto model polohy.
+
+**Výsledek: slabé, v praxi ne.** f66r 12|34 z −0,23 (síla 0,05), 1|234 +0,09, 123|4 +1,44. Kontrola prošla: plant (latina, mapa znak → δ, 4 % lokálních chyb) z ≥ 3 v 10 z 10 (medián 5,58), negativ (δ znovu na každý řádek) v 0 z 10. Čtyři řádky se znakem `y` nemají společné otočení (nejlepší δ 49 / 64 / 58 / 0); ř. 5 (f66r.54) sedí nejlíp při δ 64 = −21°, to je artefakt skórování (`oteeody` pod `qokar`). RemoteFox 29. 10. k tomu: „čtyři řádky se znakem y chtějí čtyři různá otočení; tohle jsou data … velmi zajímavý je, co jsou ty slova na 66 před těma znakama“ → slovo sloupce jako nastavení bloku: řádky s `y` leží ve čtyřech blocích (`qor`, `rary`, `salf`, `fary`); nejlepší δ řádků téhož bloku jsou si blíž než při blocích rozdaných jen náznakem (průměrná vzdálenost 10,9 proti 12,8 ± 2,0 místa, z −0,95 až −0,98 podle losu nuly; dopočet z tabulky po řádcích, ne registrované měření).
+
+**Meze:** jedna stránka, 32 řádků, 287 slov; otáčen jen vnitřní disk (RemoteFox 29. 10.: „pořád je možný, že jeden nastavuje řádek a druhej stránku“; na f66r je stránková část konstantní); míra je stažená k δ 60 až 67 (`oteeody` pod `qokar`), blokový test chce míru bez toho artefaktu; mapa „stejný znak → stejné δ“ bez modelu na jedné stránce sílu nemá.
+
+**Soubory:** `scripts/line_sign_turn.py`, `data/line_sign_turn_run.txt`, `tests/test_line_sign_turn.py`; pozorování [f66r ř. 5 a paprsek `qokar`](pozorovani/f66r_radek5_qokar.md).
+
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
 **Soubory:** `scripts/space_info.py`, `data/space_info.tsv`, FAKTA E11

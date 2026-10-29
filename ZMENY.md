@@ -6,10 +6,15 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 26. 10. 2026, 08:44.
+Stav k 29. 10. 2026, 10:27.
 
-- Síto měření 3 (čtenář s jazykem, I187), osa výstupu od vstupní jednotky (`l2u3`; RemoteFox: „napiš od `aiin` dál“): řez běží od 25. 10. kolem půlnoci; k ránu 1 496 z 4 666 úloh, 397 358 jader, přežije pro aspoň jednu ruku 2 499 = 0,63 % (ruka 1 997, ruka 2 1 610, ruka 3 62). Stav běhu, ne verdikt; bez souhrnu a ověření nic neplyne. **Souhrn bez verdiktu o kole** (audit 25. 10.: ve `fw` módech je to substituce slepá k pravidlu, 0 z 4 930 kusů nezačíná vlastní jednotkou buňky; výsledek vypoví o jednotce C a výplních, ne o kole). Za ním abeceda merge (`l2u3merge`, nezačala), pak měření 3 nad `l2xd` (`l2xd3*`). Zbytek `l2u` (navržený klíč, drop) a `l2uo` čeká na rozhodnutí o ceně.
+- Vstup latinkou na prstenci 4 (TODO T120; RemoteFox 28. 10.: „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“): vlny 2 a 3 geometrického hledání znovu s písmenem na abecedě prstence 4 (17 jednoznakových znaků na 30 položkách). Kontroly vlny 2 prošly 5 z 5 (`data/geo_readback2e_controls_run.txt`), f66r vlny 2 čeká na řadě; kontroly vlny 3 258 z 396. Stav běhu, ne verdikt.
+- Od pátku 30. 10.: nová VM kola, zpětný chod (TODO T129, [zadání](docs/system/wheel_vm2_zadani_2026-10-29.md)).
 - Zaparkováno: pravidlo prevring, dokud skóre na rukopisu neměří (I153).
+
+## 29. 10. 2026
+
+- 10:31 · **Znak u řádku f66r vnitřní disk neotáčí měřitelně: slabé, v praxi ne (I245).** Model polohy znaku na řadě nad gramatikou nit + skok 2: f66r z −0,23, síla 0,05; kontrola prošla (plant 10 z 10, negativ 0 z 10); čtyři řádky se znakem `y` chtějí čtyři různá otočení (δ 49 / 64 / 58 / 0). RemoteFox: slovo sloupce jako nastavení bloku, natočení uvnitř bloku blíž než náhodně jen náznakem (z −0,95 až −0,98, dopočet). Meze: jedna stránka, otáčen jen vnitřní disk. → `scripts/line_sign_turn.py`, `data/line_sign_turn_run.txt`, `docs/FAKTA.md` I245
 
 ## 28. 10. 2026
 

@@ -3500,6 +3500,15 @@ cisla = "G wheel 366 proti max nul 918; excess −551,8, nad podlahou −601,8, 
 kontrola = "`box.control` geo_readback3_floor a2ab5bf4 (síla qonly 332c25ec), kontrola 5 z 5; meze: i-krok na f66r slabý (`ain` v jeho čtení 1×, test patří na ruce 2–3), `ecount` = všechna `e` slova, meze vlny 2; `data/geo_readback3b_run.txt`, `data/geo_readback3c_run.txt`"
 odkaz = "EXPERIMENTY.md#geometricke-hledani-se-ctenim-zpet-vlna-3-na-f66r-krok-o-pocet-i-nebo-e-i244"
 
+[[fakt]]
+kod = "I245"
+stav = "⚠"
+sekce = "I"
+fakt = "Znak u řádku f66r jako otočení vnitřního disku (model polohy znaku na řadě) nepředpoví otočení líp než znaky permutované mezi řádky: slabé, v praxi ne; slovo sloupce jako nastavení bloku jen náznak."
+cisla = "f66r 12|34 z −0,23 (síla 0,05), 1|234 +0,09, 123|4 +1,44; plant medián z 5,58, negativ 0,09; nejlepší δ řádků s `y` 49 / 64 / 58 / 0 (z 68); ř. 5 nejlíp δ 64 = −21° (artefakt: `oteeody` pod `qokar`); blok: vzdálenost nejlepších δ v bloku 10,9 proti 12,8 ± 2,0, z −0,95 až −0,98 (dopočet z tabulky po řádcích)"
+kontrola = "registrace `box.control` 7d59ac5a před měřením; plant 10 z 10 z ≥ 3, negativ 0 z 10; jeho čtení f66r (papírové bloky); otáčen jen vnitřní disk; `scripts/line_sign_turn.py`, `data/line_sign_turn_run.txt`"
+odkaz = "EXPERIMENTY.md#otoceni-disku-podle-znaku-u-radku-f66r-i245"
+
 # Oddíl O: tabulka „naše fakta × stav × kdo“. První sloupec je výčet odkazů na kódy A–I, ne vlastní kód;
 # proto je kod zde s předponou „O/“ (jinak by se tloukl s řádky oddílů D, E, G, H, I).
 

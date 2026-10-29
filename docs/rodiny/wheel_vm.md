@@ -35,4 +35,4 @@ RemoteFox 26. 10.: kolo jako bytecode pro interpret v C („nakrmíme program, k
 - Scripty: `scripts/wheel_vm.py`, `scripts/wheel_vm.c`, `scripts/wheel_vm_lib.py`, `scripts/wheel_vm_known.py`, `scripts/wheel_vm_known_scribe.py`, `scripts/wheel_vm_power.py`, `scripts/wheel_vm_power_merge.py`, `scripts/wheel_vm_power_rerank_probe.py`, `scripts/q_anchor_sieve.py`.
 - FAKTA I230, I236; rodina úloh `wheel_vm_power` v `rodiny.toml`.
 
-Stav: **čeká na zápis** (síla patra 1 přes losy 1 až 10 doběhla; losy 11 až 20 se nepouštějí); hrubá síla s interpretem čeká na verdikt vlny 2 a na rozlišení dvojčat.
+Stav: **čeká na zápis** (síla patra 1 přes losy 1 až 10 doběhla; losy 11 až 20 se nepouštějí); hrubá síla s interpretem čeká na rozlišení dvojčat. Od pátku 30. 10. přepis interpretu na zpětný chod (RemoteFox 29. 10.: dopředný chod „zkoušíme měsíc a moc nikam nevede“; hypotéza = program s dírami, konečný převodník, Viterbi pozpátku, skórování mimo VM; [zadání](../system/wheel_vm2_zadani_2026-10-29.md), TODO T129).
