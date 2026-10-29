@@ -1,0 +1,3 @@
+cost model from 267 finished l2x cut jobs (28835 cores): blind floor 1 56.0%, readback 0.44 s, reads back 34.6%, floors 2+3 248 s; seeing floor 1 98.8%, readback 0.53 s, reads back 2.0%, floors 2+3 263 s; scans of a scribe with a group of its own 28.6%
+cut: l2x shards taken 324 of 36040; rule-blind classes 6108 (3420 pass floor 1) = 28.4% of the cores; blocks [(0, 19), (19, 44), (44, 70), (70, 87), (87, 134), (134, 181)]
+cut: l2x left 35716 jobs, 19,111 core-h = 15.0 days; l2xd 11906 seeing jobs + 20547 class jobs = 32453, 9,012 core-h (seeing 4,455, classes 4,557) = 7.1 days; saved 53%

@@ -1,8 +1,0 @@
-hands 123: words that give back their own start: 16795 of 28108 tokens (60%); among words repeated at once: 391 of 493 (79%)
-   the commonest repeated words: [('chol', 'fixed', 50), ('dain', 'fixed', 32), ('okain', 'fixed', 31), ('chedy', 'fixed', 26), ('qokeedy', 'fixed', 24), ('chor', 'fixed', 22), ('or', 'fixed', 19), ('qokedy', 'fixed', 18), ('ar', 'fixed', 18), ('dy', 'fixed', 15), ('okedy', 'not', 11), ('qokain', 'not', 11), ('qokeey', 'fixed', 11), ('okar', 'fixed', 9)]
-hands 1: words that give back their own start: 5723 of 8388 tokens (68%); among words repeated at once: 168 of 193 (87%)
-hands 2: words that give back their own start: 5229 of 9152 tokens (57%); among words repeated at once: 118 of 155 (76%)
-hands 3: words that give back their own start: 6104 of 10302 tokens (59%); among words repeated at once: 110 of 145 (76%)
-
-words of the wheel: does the word give back its own start (paragraph table)?
-   saly ne  soeos ne  okees ANO  soefchees ne  sos ne  okey ne  defo ne  rkedam --  ofol ANO  sar ne  ddal ne  yty ne  daiir ne  otey ne  dshdy ne  dkals ne  oty ne  pchchy ne  opaiin ANO  dal ANO  karody ne  okeey ne  daram ANO  qokar ne  okal ne  shkeal ANO  dydas ANO  sher ANO  saiin ne  daiin ANO  ofchey ANO  shes ANO  okeeod ne  lkeeol ne  dkedar ne  aros ANO  chedaiin ANO  eeety ne  deeodal ne  tchor ne  kedar ne  aiin ne  otal ne  daro ANO  ar ANO  dar ne  teodar ne  otodal ne  sheky ANO  oteeody ne

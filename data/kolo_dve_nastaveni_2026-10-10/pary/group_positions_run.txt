@@ -1,7 +1,0 @@
-groups as positions on the wheel itself; 1000 deals per null; 'groups' = groups with two glyphs, following words and a position
-  W1/angle/earlier       groups 12  score   5.90   groups dealt: share 0.0510 (mean  4.35)   positions dealt: share 0.1650 (mean  5.11)
-  W1/angle/later         groups 11  score   1.47   groups dealt: share 0.9960 (mean  4.32)   positions dealt: share 0.9540 (mean  2.56)
-  W1/bucket/earlier      groups 12  score   4.46   groups dealt: share 0.2460 (mean  3.69)   positions dealt: share 0.5420 (mean  4.54)
-  W1/bucket/later        groups 11  score   3.05   groups dealt: share 0.7720 (mean  3.81)   positions dealt: share 0.0740 (mean  2.33)
-  best-of-4 under null 'groups dealt': best real share 0.0510, share of deals with a best share as small 0.1580
-  best-of-4 under null 'positions dealt': best real share 0.0740, share of deals with a best share as small 0.2010

@@ -1,6 +1,6 @@
 # Co je nakresleno v oddílu „lázně“ (f75r–f84v)
 
-Popis je jen z obrázků. Text, [popisky](../popisky/PREHLED.md) ani hypotézy o nich jsem nečetl. Díval jsem se na zmenšeniny celých stránek a na výřezy kreseb. Počty jsou v `data/lazne_obrazky.tsv`. Počty postav v plných bazénech a počty řádků jsou odhady; co je nejisté, stojí na konci.
+Popis je jen z obrázků. Text, [popisky](../popisky/PREHLED.md) ani hypotézy o nich jsem nečetl. Díval jsem se na zmenšeniny celých stránek a na výřezy kreseb. Počty jsou v `data/results/2026-10-02_lazne_obrazky/lazne_obrazky.tsv`. Počty postav v plných bazénech a počty řádků jsou odhady; co je nejisté, stojí na konci.
 
 Slova, která používám: **bazén** je velká plocha vody s více postavami. **Káď** je malá nádoba pro jednu postavu, často na noze jako kalich. **Trubka** je kreslená roura nebo tenký pramen. **Výtok** je konec trubky, ze kterého něco teče nebo kape. „Korunou“ myslím korunu, věnec, čepec nebo závoj, tedy cokoli víc než vlasy.
 

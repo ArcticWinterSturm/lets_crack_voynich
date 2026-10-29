@@ -1,6 +1,6 @@
 # Bucket korpus: každá jednotka jeden bucket
 
-*Pozorování, 6. 10. 2026. Návrh RemoteFox: „Pokud víme, že každé slovo je bucket |začátek|kořen|koncovka|, nedávalo by smysl mít normalizaci, kde uděláme korpus, co bude mít jen tohle? Žádné slovo ‚a‘, pokud je samostatné, tak má být slito k před nebo potom; a vyhodit ilustrace a nechat jen hutný text, kde je to stabilní.“ ([spis teorie kola](../../docs/pozorovani/bucket_korpus.md#bucket-korpus-zadani-a-co-vyslo)). Skripty `scripts/corpus.py` (vrstva `bucket`, kontroly), `scripts/metrics.py` (podoba `bucket`, vzorky hutného textu), `scripts/archive/analysis/word_bits.py` (bity jednotky), `scripts/archive/analysis/extreme_corpora.py earn`; výpisy `data/corpus/build_run.txt`, `data/word_bits_run.txt`, `data/extreme/earn_run.txt`, `data/metrics/tables/bucket.tsv`.*
+*Pozorování, 6. 10. 2026. Návrh RemoteFox: „Pokud víme, že každé slovo je bucket |začátek|kořen|koncovka|, nedávalo by smysl mít normalizaci, kde uděláme korpus, co bude mít jen tohle? Žádné slovo ‚a‘, pokud je samostatné, tak má být slito k před nebo potom; a vyhodit ilustrace a nechat jen hutný text, kde je to stabilní.“ ([spis teorie kola](../../docs/pozorovani/bucket_korpus.md#bucket-korpus-zadani-a-co-vyslo)). Skripty `scripts/corpus.py` (vrstva `bucket`, kontroly), `scripts/metrics.py` (podoba `bucket`, vzorky hutného textu), `scripts/archive/analysis/word_bits.py` (bity jednotky), `scripts/archive/analysis/extreme_corpora.py earn`; výpisy `data/corpus/build_run.txt`, `data/results/2026-10-06_word_bits/word_bits_run.txt`, `data/extreme/earn_run.txt`, `data/metrics/tables/bucket.tsv`.*
 
 ## Krátce
 
@@ -161,7 +161,7 @@ Stejná zkouška jako u ostatních podob (`scripts/archive/analysis/extreme_corp
 
 ## Kolik nese jedna jednotka
 
-`scripts/archive/analysis/word_bits.py`, výpis `data/word_bits_run.txt`. Entropie jednotky a její řetězový rozklad podle `scripts/word_parts.py`: začátek; jádro při známém začátku; koncovka při známém začátku a jádru. Tři části dají dohromady entropii jednotky. V závorce počet stejně častých voleb (2^H) a počet různých hodnot. Volné tvary sloučené, prvních 20 000 jednotek.
+`scripts/archive/analysis/word_bits.py`, výpis `data/results/2026-10-06_word_bits/word_bits_run.txt`. Entropie jednotky a její řetězový rozklad podle `scripts/word_parts.py`: začátek; jádro při známém začátku; koncovka při známém začátku a jádru. Tři části dají dohromady entropii jednotky. V závorce počet stejně častých voleb (2^H) a počet různých hodnot. Volné tvary sloučené, prvních 20 000 jednotek.
 
 Pět řádků rychlého počtu z 6. 10. ([spis teorie kola](../../docs/pozorovani/bucket_korpus.md#kolik-nese-jedna-jednotka-podle-podoby-textu)) vyšlo skriptem stejně, největší rozdíl je 0,005 bitu (zaokrouhlení).
 
@@ -213,7 +213,7 @@ Otázka, kvůli které podoba vznikla. Jádro B:
 - **Co zůstává, má dvě části.** Očištění textu dělá 0,16 bitu (25 → 22). Zbylých 0,22 je účet dvou věcí proti sobě: přilepení zvlášť psaných kusů jádro zvedá (o 0,32 bitu, na 28 voleb, protože `l` před `chedy` dá jádro `lch`), řez slov o dvou jednotkách ho snižuje (o 0,54).
 - **Jednotek bez jádra je v bucket korpusu míň než v psaném textu** (14,8 % proti 16,3 %), protože se lepí i kusy, které rukopis píše zvlášť. Čekala jsem 17 až 19 %; ta předpověď nevyšla. Předpověď jádra (4,2 až 4,4 bitu) vyšla.
 - **„13 × 4 × 5 poloh“ platí jen pro text po řezu.** Kde je jednotkou bucket, je to 19 × 4 × 5, u ruky 3 25 × 4 × 5. Začátek a koncovka se mezi podobami skoro nehnou (1,92 až 2,06 a 2,16 až 2,29 bitu).
-- **Jednotka bucket korpusu nese 8,57 bitu,** o třetinu bitu míň než psané slovo a o 0,63 bitu víc než jednotka po řezu na samostatná slova. Slabiky čtyřiceti textů mají 7,38 až 8,69 bitu (medián 7,86), slova 7,83 až 10,51 (medián 8,96; `data/syllable_units_run.txt`). Bucket leží v obou rozsazích, blíž slovu.
+- **Jednotka bucket korpusu nese 8,57 bitu,** o třetinu bitu míň než psané slovo a o 0,63 bitu víc než jednotka po řezu na samostatná slova. Slabiky čtyřiceti textů mají 7,38 až 8,69 bitu (medián 7,86), slova 7,83 až 10,51 (medián 8,96; `data/results/2026-10-04_syllable_units/syllable_units_run.txt`). Bucket leží v obou rozsazích, blíž slovu.
 
 ### Oprava na velikost vzorku
 
@@ -263,7 +263,7 @@ Entropie spočítaná z četností vychází níž, tím víc, čím víc je rů
 
 K otázce RemoteFox, co říkají bity o omezené abecedě. Bity na slovo jsou nejistota, které slovo přijde, když nevíme nic dalšího; 8,9 bitu je stejná nejistota jako losovat ze 480 stejně častých slov, ačkoli různých slov jsou v textu tisíce. Rozdíl mezi těmi dvěma čísly je to, že pár tvarů je hodně častých. Stejně se dá přepočítat každá část slova: kolika stejně častým volbám odpovídá.
 
-Podoba B, prvních 20 000 slov, volné tvary sloučené; rozklad je řetězový (začátek; jádro při známém začátku; koncovka při známém začátku a jádru). V závorce počet stejně častých voleb a počet různých doopravdy. Spočítáno skriptem (`scripts/archive/analysis/word_bits.py`, `data/word_bits_run.txt`; `docs/FAKTA.md` A49); rychlý počet z odpoledne vyšel stejně.
+Podoba B, prvních 20 000 slov, volné tvary sloučené; rozklad je řetězový (začátek; jádro při známém začátku; koncovka při známém začátku a jádru). V závorce počet stejně častých voleb a počet různých doopravdy. Spočítáno skriptem (`scripts/archive/analysis/word_bits.py`, `data/results/2026-10-06_word_bits/word_bits_run.txt`; `docs/FAKTA.md` A49); rychlý počet z odpoledne vyšel stejně.
 
 | podoba textu | slovo | začátek | jádro | koncovka | tři nejčastější jádra |
 |---|---|---|---|---|---|
@@ -274,7 +274,7 @@ Podoba B, prvních 20 000 slov, volné tvary sloučené; rozklad je řetězový 
 | **na samostatná slova** | **7,94** | 1,97 (4 ze 7) | **3,68 (13 z 581)** | 2,29 (5 z 16) | `k` 25 %, prázdné 23 %, `ch` 13 % |
 | **bucket korpus** | **8,57** | 2,06 (4 ze 7) | **4,26 (19 z 989)** | 2,25 (5 z 16) | `k` 26 %, prázdné 15 %, `ch` 13 % |
 
-Stejnou mírou na 20 000 jednotkách 40 srovnávacích textů (`data/syllable_units_run.txt`): slabika 7,38 až 8,69 bitu (medián 7,86), slovo 7,83 až 10,51 (medián 8,96).
+Stejnou mírou na 20 000 jednotkách 40 srovnávacích textů (`data/results/2026-10-04_syllable_units/syllable_units_run.txt`): slabika 7,38 až 8,69 bitu (medián 7,86), slovo 7,83 až 10,51 (medián 8,96).
 
 - **Psané slovo nese tolik co slovo jazyka, jednotka po posledním rozdělení tolik co prostřední slabika, jednotka bucket korpusu leží mezi nimi, blíž slovu (8,57).** „Slabika na slabiku, nejvýš slovo“ sedí na bity, aniž by se muselo cokoli slévat, pokud zprávu nese celá jednotka.
 - **Pomůcka se chová jako 19 × 4 × 5 poloh, ne 13 × 4 × 5.** Jádro se řezem smrskne z 25 na 13 stejně častých voleb, ale šest desetin toho poklesu dělaly kusy bez jádra, které řez odřízl od jejich slov: v [bucket korpusu](#bucket-korpus-zadani-a-co-vyslo), kde se kusy vrátí, má jádro 19 voleb (ruce 1 / 2 / 3: 22 / 14 / 25). Začátek a koncovka se mezi podobami skoro nehnou. Řádově to sedí k počtům na kole (sedmnáct značek, pod nimi 6 až 13 různých věcí), ale počet stejně častých voleb a počet různých věcí na obrázku nejsou tatáž veličina.

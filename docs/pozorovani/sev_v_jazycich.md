@@ -1,6 +1,6 @@
 # Šest jazyků se švem jako rukopis: je to totéž?
 
-Námět RemoteFox z 5. 10. 2026 (`TODO.md`, bod 10). Skript `scripts/archive/analysis/seam_languages.py`, výpis `data/seam_languages_run.txt`. Všechna čísla jsou opsaná z výpisu.
+Námět RemoteFox z 5. 10. 2026 (`TODO.md`, bod 10). Skript `scripts/archive/analysis/seam_languages.py`, výpis `data/results/2026-10-05_seam_languages/seam_languages_run.txt`. Všechna čísla jsou opsaná z výpisu.
 
 **Šev** je v projektu název pro to, že začátek slova jde za posledním znakem slova před ním ([co text dělá](../../VLASTNOSTI.md#sev-mezi-slovy)). Měří se v bitech: kolik poslední znak slova říká o prvním znaku dalšího, nad tentýž text se zamíchanými slovy. Podoba B rukopisu má 0,245 bitu, jazyky mediánem 0,077. V měření jednou cestou ([krajní korpusy](krajni_korpusy.md)) ale šest textů z 83 leží v rozsahu podoby B (0,221 až 0,277): amharština, ge'ez, maltština, sardština, tagalog a velština. Tady je srovnávám s rukopisem zblízka.
 

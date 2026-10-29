@@ -26,7 +26,7 @@ Páry vyrobené jednou teorií (náhodný znak řady A, slovo = položka, kterou
 - Listy a kolo: nejlepší teorie z +3,2 až +3,8 (trefy 3 z 19, 1 z 5, 4 z 25, 4 z 15), při 825 teoriích tedy náhoda.
 - Kniha (písmeno navíc, šev): až z +12, ale proti kolu s přeházenými položkami jen +1,3 až +3,0. Trefy dělá tabulka písmene navíc (E14), ne kolo.
 
-Verdikt: **slabé, přepočítává se**: slova přes `extra_letter.read` a `lines.GLYPHS` nad EVA ([audit](../../data/remeasure_audit_2026-10-21.md) ř. 18).
+Verdikt: **slabé, přepočítává se**: slova přes `extra_letter.read` a `lines.GLYPHS` nad EVA ([audit](../../data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md) ř. 18).
 
 ## Co z toho plyne pro stroj
 
@@ -40,7 +40,7 @@ Znak vedle slova není nastavení kola, ze kterého se slovo přečte, na žádn
 ## Soubory a kódy
 
 - Scripty: `scripts/archive/wheel_pair_solver.py`, `scripts/archive/wheel_pair_solver_null.py`.
-- Výpisy: `data/wheel_pair_solver_run.txt`, `data/wheel_pair_solver_null_run.txt`.
+- Výpisy: `data/results/2026-10-12_wheel_pair_solver/wheel_pair_solver_run.txt`, `data/results/2026-10-12_wheel_pair_solver_null/wheel_pair_solver_null_run.txt`.
 - FAKTA: I100 v [tabulkách měření](../FAKTA.md).
 - Zápis: [nastavení kola podle znaku](../../remotefox/remotefox_analyza_kola_pokusy.md#vyrabi-nektere-nastaveni-kola-podle-znaku-slovo-vedle-nej).
 

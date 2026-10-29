@@ -1,6 +1,6 @@
 # Značky nastavení v přepisu: kde ještě může být řada, klíč nebo počítadlo
 
-*Pozorování, 2. 10. 2026. Zadání RemoteFox: najít v přepisu další místa, kde si písař mohl zapsat nastavení pomůcky (řada značek s pevným pořadím, klíč, počítadlo, značka u řádku), nebo ukázat, že nejsou. Přepis `data/ZL3b-n.txt`. Skript `scripts/archive/analysis/setting_marks.py`, jeho výstup `data/setting_marks_run.txt`. Co o řadách víme odjinud: `docs/pozorovani/cisla.md`, `docs/pozorovani/rada_znacek.md`, a prohlídka skenů `docs/pozorovani/okraje_skenu.md`.*
+*Pozorování, 2. 10. 2026. Zadání RemoteFox: najít v přepisu další místa, kde si písař mohl zapsat nastavení pomůcky (řada značek s pevným pořadím, klíč, počítadlo, značka u řádku), nebo ukázat, že nejsou. Přepis `data/ZL3b-n.txt`. Skript `scripts/archive/analysis/setting_marks.py`, jeho výstup `data/results/2026-10-02_setting_marks/setting_marks_run.txt`. Co o řadách víme odjinud: `docs/pozorovani/cisla.md`, `docs/pozorovani/rada_znacek.md`, a prohlídka skenů `docs/pozorovani/okraje_skenu.md`.*
 
 Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/setting_marks.py` (celé necelé 3 minuty; jednotlivé části: přidat `loci`, `vertical`, `ring`, `notes`, `rare`, `lone` nebo `heads`).
 

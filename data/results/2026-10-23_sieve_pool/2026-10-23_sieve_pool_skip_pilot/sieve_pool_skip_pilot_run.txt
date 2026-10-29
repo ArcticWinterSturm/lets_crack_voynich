@@ -1,0 +1,22 @@
+SKIP PILOT: does the sieve (readback, floors 2+3 per hand) tell a machine with a periodic skip (every N letters,
+N 2..12, shift +-1 or +-k, phase per line) from its twin without it? Pairs of l2 (uniform sample), cut mode; noise =
+the twin again with another seed (how often the verdicts differ by chance). Cross = the skip machine's text read
+with the twin's turns (share of letters not read exactly; > 0.1 = the reader without the skip fails).
+  pairs 240 of 240
+
+  all: 240 pairs, 205 pass floor 1 (the skip does not change floor 1)
+    readback passes: twin 8.8%, skip 8.3%, twin other seed 8.3%; verdict differs twin/skip 0.5%, twin/noise 0.5%
+    floors 2+3 (pairs where both reached them): the set of surviving hands differs twin/skip 29.4% of 17, twin/noise 17.6% of 17; cores surviving some hand: twin 4, skip 4, noise 0
+    cross-read (skip text, twin's reader): fails 92.2% of 205, wrong median 0.833
+
+  turn-blind programs: 65 pairs, 33 pass floor 1 (the skip does not change floor 1)
+    readback passes: twin 39.4%, skip 39.4%, twin other seed 39.4%; verdict differs twin/skip 0.0%, twin/noise 0.0%
+    floors 2+3 (pairs where both reached them): the set of surviving hands differs twin/skip 23.1% of 13, twin/noise 15.4% of 13; cores surviving some hand: twin 2, skip 3, noise 0
+    cross-read (skip text, twin's reader): fails 60.6% of 33, wrong median 0.405
+
+  programs that see the turn: 175 pairs, 172 pass floor 1 (the skip does not change floor 1)
+    readback passes: twin 2.9%, skip 2.3%, twin other seed 2.3%; verdict differs twin/skip 0.6%, twin/noise 0.6%
+    floors 2+3 (pairs where both reached them): the set of surviving hands differs twin/skip 50.0% of 4, twin/noise 25.0% of 4; cores surviving some hand: twin 2, skip 1, noise 0
+    cross-read (skip text, twin's reader): fails 98.3% of 172, wrong median 0.875
+
+  VERDICT: twin/skip minus twin/noise: readback +0.0%, floors 2+3 +11.8% (of 17 pairs with all three); the sieve SEES the periodic skip (threshold 5%)

@@ -1,0 +1,29 @@
+# 2026-10-21 hruba_s3b_candidate_prevword_k1
+
+```toml
+jmeno = "hruba_s3b_candidate_prevword_k1"
+datum = 2026-10-21
+datum_zdroj = "git: commit 064aa358, který přidal nejstarší soubor"
+rodina = "hruba_old"
+co = "nezapsáno"
+otazka = "nezapsáno"
+mira = "nezapsáno"
+nula = "nezapsáno"
+kontrola = "nezapsáno"
+skript = "nezapsáno"
+skripty = []
+commit = "064aa358"
+verdikt = ""
+vysledek = "nezapsáno"
+zdroj_vysledku = ""
+fakta = []
+soubory = ["hruba_s3b_candidate_prevword_k1_castilian_26_run.txt", "hruba_s3b_candidate_prevword_k1_castilian_30_run.txt", "hruba_s3b_candidate_prevword_k1_castilian_33_run.txt", "hruba_s3b_candidate_prevword_k1_castilian_62_run.txt", "hruba_s3b_candidate_prevword_k1_castilian_64_run.txt", "hruba_s3b_candidate_prevword_k1_castilian_65_run.txt", "hruba_s3b_candidate_prevword_k1_castilian_69_run.txt", "hruba_s3b_candidate_prevword_k1_castilian_98_run.txt", "hruba_s3b_candidate_prevword_k1_frm_12_run.txt", "hruba_s3b_candidate_prevword_k1_frm_16_run.txt", "hruba_s3b_candidate_prevword_k1_frm_18_run.txt", "hruba_s3b_candidate_prevword_k1_frm_1_run.txt", "hruba_s3b_candidate_prevword_k1_frm_26_run.txt", "hruba_s3b_candidate_prevword_k1_frm_30_run.txt", "hruba_s3b_candidate_prevword_k1_frm_33_run.txt", "hruba_s3b_candidate_prevword_k1_frm_35_run.txt", "hruba_s3b_candidate_prevword_k1_frm_39_run.txt", "hruba_s3b_candidate_prevword_k1_frm_44_run.txt", "hruba_s3b_candidate_prevword_k1_frm_50_run.txt", "hruba_s3b_candidate_prevword_k1_frm_69_run.txt", "hruba_s3b_candidate_prevword_k1_frm_78_run.txt", "hruba_s3b_candidate_prevword_k1_frm_7_run.txt", "hruba_s3b_candidate_prevword_k1_frm_83_run.txt", "hruba_s3b_candidate_prevword_k1_frm_8_run.txt", "hruba_s3b_candidate_prevword_k1_frm_93_run.txt", "hruba_s3b_candidate_prevword_k1_frm_94_run.txt", "hruba_s3b_candidate_prevword_k1_frm_95_run.txt", "hruba_s3b_candidate_prevword_k1_frm_98_run.txt", "hruba_s3b_candidate_prevword_k1_frm_99_run.txt", "hruba_s3b_candidate_prevword_k1_latin_66_run.txt", "hruba_s3b_candidate_prevword_k1_mhg_66_run.txt", "hruba_s3b_candidate_prevword_k1_mhg_80_run.txt", "hruba_s3b_candidate_prevword_k1_mhg_83_run.txt"]
+data_v_gitu = true
+vyplneno = "auto, výsledek nezapsán"
+```
+
+Co to je: nezapsáno.
+
+Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+
+Soubory: [hruba_s3b_candidate_prevword_k1_castilian_26_run.txt](hruba_s3b_candidate_prevword_k1_castilian_26_run.txt), [hruba_s3b_candidate_prevword_k1_castilian_30_run.txt](hruba_s3b_candidate_prevword_k1_castilian_30_run.txt), [hruba_s3b_candidate_prevword_k1_castilian_33_run.txt](hruba_s3b_candidate_prevword_k1_castilian_33_run.txt), [hruba_s3b_candidate_prevword_k1_castilian_62_run.txt](hruba_s3b_candidate_prevword_k1_castilian_62_run.txt), [hruba_s3b_candidate_prevword_k1_castilian_64_run.txt](hruba_s3b_candidate_prevword_k1_castilian_64_run.txt), [hruba_s3b_candidate_prevword_k1_castilian_65_run.txt](hruba_s3b_candidate_prevword_k1_castilian_65_run.txt), [hruba_s3b_candidate_prevword_k1_castilian_69_run.txt](hruba_s3b_candidate_prevword_k1_castilian_69_run.txt), [hruba_s3b_candidate_prevword_k1_castilian_98_run.txt](hruba_s3b_candidate_prevword_k1_castilian_98_run.txt), [hruba_s3b_candidate_prevword_k1_frm_12_run.txt](hruba_s3b_candidate_prevword_k1_frm_12_run.txt), [hruba_s3b_candidate_prevword_k1_frm_16_run.txt](hruba_s3b_candidate_prevword_k1_frm_16_run.txt), [hruba_s3b_candidate_prevword_k1_frm_18_run.txt](hruba_s3b_candidate_prevword_k1_frm_18_run.txt), [hruba_s3b_candidate_prevword_k1_frm_1_run.txt](hruba_s3b_candidate_prevword_k1_frm_1_run.txt), [hruba_s3b_candidate_prevword_k1_frm_26_run.txt](hruba_s3b_candidate_prevword_k1_frm_26_run.txt), [hruba_s3b_candidate_prevword_k1_frm_30_run.txt](hruba_s3b_candidate_prevword_k1_frm_30_run.txt), [hruba_s3b_candidate_prevword_k1_frm_33_run.txt](hruba_s3b_candidate_prevword_k1_frm_33_run.txt), [hruba_s3b_candidate_prevword_k1_frm_35_run.txt](hruba_s3b_candidate_prevword_k1_frm_35_run.txt), [hruba_s3b_candidate_prevword_k1_frm_39_run.txt](hruba_s3b_candidate_prevword_k1_frm_39_run.txt), [hruba_s3b_candidate_prevword_k1_frm_44_run.txt](hruba_s3b_candidate_prevword_k1_frm_44_run.txt), [hruba_s3b_candidate_prevword_k1_frm_50_run.txt](hruba_s3b_candidate_prevword_k1_frm_50_run.txt), [hruba_s3b_candidate_prevword_k1_frm_69_run.txt](hruba_s3b_candidate_prevword_k1_frm_69_run.txt), [hruba_s3b_candidate_prevword_k1_frm_78_run.txt](hruba_s3b_candidate_prevword_k1_frm_78_run.txt), [hruba_s3b_candidate_prevword_k1_frm_7_run.txt](hruba_s3b_candidate_prevword_k1_frm_7_run.txt), [hruba_s3b_candidate_prevword_k1_frm_83_run.txt](hruba_s3b_candidate_prevword_k1_frm_83_run.txt), [hruba_s3b_candidate_prevword_k1_frm_8_run.txt](hruba_s3b_candidate_prevword_k1_frm_8_run.txt), [hruba_s3b_candidate_prevword_k1_frm_93_run.txt](hruba_s3b_candidate_prevword_k1_frm_93_run.txt), [hruba_s3b_candidate_prevword_k1_frm_94_run.txt](hruba_s3b_candidate_prevword_k1_frm_94_run.txt), [hruba_s3b_candidate_prevword_k1_frm_95_run.txt](hruba_s3b_candidate_prevword_k1_frm_95_run.txt), [hruba_s3b_candidate_prevword_k1_frm_98_run.txt](hruba_s3b_candidate_prevword_k1_frm_98_run.txt), [hruba_s3b_candidate_prevword_k1_frm_99_run.txt](hruba_s3b_candidate_prevword_k1_frm_99_run.txt), [hruba_s3b_candidate_prevword_k1_latin_66_run.txt](hruba_s3b_candidate_prevword_k1_latin_66_run.txt), [hruba_s3b_candidate_prevword_k1_mhg_66_run.txt](hruba_s3b_candidate_prevword_k1_mhg_66_run.txt), [hruba_s3b_candidate_prevword_k1_mhg_80_run.txt](hruba_s3b_candidate_prevword_k1_mhg_80_run.txt), [hruba_s3b_candidate_prevword_k1_mhg_83_run.txt](hruba_s3b_candidate_prevword_k1_mhg_83_run.txt).

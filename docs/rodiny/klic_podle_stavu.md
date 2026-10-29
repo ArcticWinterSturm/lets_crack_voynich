@@ -33,7 +33,7 @@ Text jazyka zašifrovaný klíčem po stavech (základní klíč a 40 % políče
 
 Rozpětí nul do 0,08. Sudoku po stavech s lavicí `e e` dalo nad náhodnými stavy +0,06 až +0,13 bitu v pěti jazycích, s místem ve slově latina +0,15 a stará francouzština +0,24; slovník 0,22 až 0,52 sbíral odpad z krátkých slov (`sssiii`, `iiii`). Dřívější +0,33 u místa ve slově byla chyba nuly (míchala tabulku začátku s koncovkou).
 
-Verdikt: **slabé, přepočítává se**: lavice a `ee` jako znaky, bez prohození dvou písmen ([audit](../../data/remeasure_audit_2026-10-21.md) ř. 19). Zisk nad volnou nulou zmizí, jakmile nula míchá stavy jen uvnitř třídy slova: tabulka po stavech vyhrávala jen tím, že si přizpůsobila písmena znakům častým ve svém stavu.
+Verdikt: **slabé, přepočítává se**: lavice a `ee` jako znaky, bez prohození dvou písmen ([audit](../../data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md) ř. 19). Zisk nad volnou nulou zmizí, jakmile nula míchá stavy jen uvnitř třídy slova: tabulka po stavech vyhrávala jen tím, že si přizpůsobila písmena znakům častým ve svém stavu.
 
 ## Co z toho plyne pro stroj
 

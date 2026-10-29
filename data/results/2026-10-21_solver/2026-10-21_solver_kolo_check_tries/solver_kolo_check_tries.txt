@@ -1,0 +1,9 @@
+try_solver-kolo_20261021T014457_539067  queued under `urgent` (4bb0788c-e599-46cb-ad6e-d9c6fd667c3d), script a640fe917f8f in the store for 86400 s
+try_solver-kolo_20261021T014458_fbb7ee  queued under `urgent` (6756e587-3648-4c97-9da3-8ce81be2b1ba), script a640fe917f8f in the store for 86400 s
+try_solver-kolo_20261021T014458_ba05ea  queued under `urgent` (97f54dbb-213c-479b-8b6a-99029dc06d6f), script a640fe917f8f in the store for 86400 s
+try_solver-kolo_20261021T014458_e31655  queued under `urgent` (183fb7e2-5c5a-4272-b39d-3c85385de02e), script a640fe917f8f in the store for 86400 s
+try_solver-kolo_20261021T014459_fd4b1c  queued under `urgent` (8ac8697f-0bf1-493d-afea-b8d25579ef21), script a640fe917f8f in the store for 86400 s
+try_solver-kolo_20261021T014500_acbf38  queued under `urgent` (5aefdd74-3821-4b68-bb70-44c2cefcb165), script a640fe917f8f in the store for 86400 s
+try_solver-kolo_20261021T014500_4b804a  queued under `urgent` (99500baf-24ca-471c-878f-e656225ff940), script a640fe917f8f in the store for 86400 s
+try_solver-kolo_20261021T014501_a9981d  queued under `urgent` (2e701802-8d56-4078-9337-ac00d67321d5), script a640fe917f8f in the store for 86400 s
+try_solver-kolo_20261021T014501_eb543f  queued under `urgent` (60e14be1-79ef-4b54-9abc-fc285d657708), script a640fe917f8f in the store for 86400 s

@@ -107,7 +107,7 @@ Všechno z adresáře `data/`, před příkazem `PYTHONPATH=../scripts` a Python
 | krok | příkaz | co vznikne |
 |---|---|---|
 | cíle síta (podmínky M1 až M28) | `../scripts/sieve_targets.py` (`--add M28 …` jen nové) | `scripts/sieve_targets.json`, jede s balíkem kódu na stroje |
-| kontrola síta v poolu | `try ../scripts/sieve_pool.py check --plants 0:5`, pak `sieve_pool.py check-summary try/…` | `data/sieve_pool_check_run.txt`, `scripts/sieve_pool_check.json` |
+| kontrola síta v poolu | `try ../scripts/sieve_pool.py check --plants 0:5`, pak `sieve_pool.py check-summary try/…` | `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`, `scripts/sieve_pool_check.json` |
 | úlohy síta | `../scripts/sieve_pool.py jobs --space l2 --cores-per-job 100` | job soubor; souhrn `sieve_pool.py summary` |
 | kontrola hrubé síly | `try ../scripts/lamac_hruba.py … --plant "<program>" --plant-shape manuscript --plant-foreign 0.8 --plant-foreign-mode insert --plant-errors 0.04` | výpis s FOUND / close / MISSED a rankem plantu |
 | vazba slovo → slovo | `../scripts/archive/analysis/word_link_check.py` | kontrola, rukopis a zpětné čtení |
@@ -140,7 +140,7 @@ Všechno z adresáře `data/`, před příkazem `PYTHONPATH=../scripts` a Python
 - **Ruce 4 a 5 v sítu:** 544 a 874 slov odstavců na podmínky nestačí, nerozhodnutelné.
 - **Pokrytí 0,2 až 0,4 v hrubé síle:** hlavní běh žíhá jen programy, které napíšou aspoň 0,4 kusů rukopisu; řidší šifra je doplněk.
 - **Tabulka „co text žádá po zařízení“** z `docs/hypotezy_agenti/mechanismus.md` (kotouče, políčka tabulky, skutečné archy). Čte skutečné archy a složky, které stroj nemá.
-- **Jednorázové pokusy** v `EXPERIMENTY.md` zůstávají, jak byly, se svým čtením a svým výpisem; co stojí na čtení před kanonem nebo na vadném skóre, je v [auditu přeměření](data/remeasure_audit_2026-10-21.md).
+- **Jednorázové pokusy** v `EXPERIMENTY.md` zůstávají, jak byly, se svým čtením a svým výpisem; co stojí na čtení před kanonem nebo na vadném skóre, je v [auditu přeměření](data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md).
 - **Čtyři odvážnější vrstvy** (konec řádku, počet čárek, pravopis ruky, začátek slova podle předchozího konce) jsou popsané v [korpusech](docs/system/korpusy.md#co-jeste-neni-vrstva).
 - **Stroje popisu proti bucket korpusu.** Podoba má tabulku a prošla kontrolou se zamíchanými znaky, ale uložené běhy strojů ji ještě nemají: dopočítá je `metrics.py machines` (jen chybějící podobu), pak `summary` a `markdown`. Do té doby skripty, které čtou výsledky strojů po všech podobách (`scripts/archive/analysis/machines_rerank.py`, `scripts/archive/analysis/extreme_corpora.py machines`), na podobě bez běhů spadnou.
 - **Společná půda pro rukopis a jazyky.** Podoba, která by nezávisela na písařových mezerách ani na vzorci slova (mezery nalezené znovu), kontrolou neprošla; jazyky se proto srovnávají s rukopisem, jak je psán, a jako poškozené stejným zvykem.

@@ -1,0 +1,7 @@
+ruka 23: 250 řádků, 5595 slov, 10203 znaků; 248 stavů; jazyky ['oldczech']; žíhání 1 x 100000, nula 1x náhodné stavy
+
+== kontrola: jazyk pod klíčem závislým na stavu (bity na písmeno)
+   oldczech   jeden klíč 3.734 | klíče po stavech 3.812 | náhodné stavy 4.053 | zisk stavů nad náhodnými +0.240 | slovník 0.27, čistý text 3.26 | nari umel umil cuiti cisi uidi rima scodu diet risi leui iiste iacis liti puti piue uine u
+
+== rukopis
+   oldczech   jeden klíč 3.155 | klíče po stavech 4.004 | náhodné stavy 4.469 | zisk stavů nad náhodnými +0.465 | slovník 0.27 | liii sili iiti iilii ssiii cuii esula iesd memu iemu sili haii lsiii siie uissi hniii usti

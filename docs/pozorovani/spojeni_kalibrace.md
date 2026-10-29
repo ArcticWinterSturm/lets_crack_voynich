@@ -1,8 +1,8 @@
 # Sloupec slov f66r na čtvrtém prstenci: recenze a kalibrace (8. 10. 2026, ráno)
 
-Nezávislá kontrola nálezu I70 („Jdou sloupce listu f66r po některém prstenci kola?“). Četla jsem zápisy I70 a I71 ve `remotefox_analyza_kola_pokusy.md`, kapitolu „List naproti kolu: f66r“ na `remotefox_analyza_kola.md`, celý skript `scripts/f66r_wheel_match.py` s výpisem `data/f66r_wheel_match_run.txt` a moduly, ze kterých bere data (`f66r_figure.py`, `f57v_reading.py`, `f57v_turntable.py`, `f57v_ring_order.py`). Dvojice slovo a položka jsem prošla na výřezech ze skenů (`images/teorie/f66r_slova_proti_prstenci4.jpg`, `images/teorie/f57v_kolo_sloupec_slov.jpg`). Do skriptu ani do společných dokumentů jsem nesáhla.
+Nezávislá kontrola nálezu I70 („Jdou sloupce listu f66r po některém prstenci kola?“). Četla jsem zápisy I70 a I71 ve `remotefox_analyza_kola_pokusy.md`, kapitolu „List naproti kolu: f66r“ na `remotefox_analyza_kola.md`, celý skript `scripts/f66r_wheel_match.py` s výpisem `data/results/2026-10-08_f66r_wheel_match/f66r_wheel_match_run.txt` a moduly, ze kterých bere data (`f66r_figure.py`, `f57v_reading.py`, `f57v_turntable.py`, `f57v_ring_order.py`). Dvojice slovo a položka jsem prošla na výřezech ze skenů (`images/teorie/f66r_slova_proti_prstenci4.jpg`, `images/teorie/f57v_kolo_sloupec_slov.jpg`). Do skriptu ani do společných dokumentů jsem nesáhla.
 
-Kalibrace: `scripts/archive/analysis/f66r_match_calibration.py`, výpis `data/f66r_match_calibration_run.txt` (běh 8 minut 13 sekund, jedno jádro).
+Kalibrace: `scripts/archive/analysis/f66r_match_calibration.py`, výpis `data/results/2026-10-08_f66r_match_calibration/f66r_match_calibration_run.txt` (běh 8 minut 13 sekund, jedno jádro).
 
 ## Závěr
 
@@ -31,7 +31,7 @@ Nálezů 10: vážný 1, středních 5, drobné 4. Chybu v indexech, směru ani 
 
 Vzácnost se mezi čteními liší sedmkrát až pětadvacetkrát. Původní tabulka říká totéž (0,26 %, 0,20 %, 0,52 % u vybledlého `l`), jen se nad ní nepočítalo dál: po vynásobení 388 je to u všech tří čtení 78 až 100 %. Kalibrace to potvrzuje z druhé strany: nejvzácnější porovnání náhodného listu má medián 0,49 %.
 
-**Čím ověřeno.** `data/f66r_match_calibration_run.txt`, oddíl „K recenzi“, 100 000 přeházení na řádek; výřezy ze skenu.
+**Čím ověřeno.** `data/results/2026-10-08_f66r_match_calibration/f66r_match_calibration_run.txt`, oddíl „K recenzi“, 100 000 přeházení na řádek; výřezy ze skenu.
 
 **Navržené přepsání.** „Počet shod na čtení skoro nestojí (7 až 8 z 15), vzácnost ano: 0,03 % platí jen tehdy, když jsou položky na 70° a 24° dva různé znaky. Mají týž tvar; při jednom čtení obou je to 7 z 15 a 0,5 až 0,8 %, tedy obyčejný výsledek hledání.“ Rozhodnout by šlo jen tvarem: porovnat oba háčky s `r` v řadě (tam je `r` osmkrát a `s` ani jednou) dřív, než se kdokoli podívá, kterému slovu to pomůže.
 
@@ -185,4 +185,4 @@ Ze 13 běhů, které laťku dosáhly, je 12 v řádcích a textu a jeden ve slou
 - Kontrola kruhy jiných stránek stojí na 23 stránkách a na pravidle slovo proti slovu; o řadě jednotlivých znaků neříká nic.
 - Tvar háčků jsem posuzovala z výřezů na obrázku, ne měřením.
 
-**Soubory:** `scripts/archive/analysis/f66r_match_calibration.py`, `data/f66r_match_calibration_run.txt`
+**Soubory:** `scripts/archive/analysis/f66r_match_calibration.py`, `data/results/2026-10-08_f66r_match_calibration/f66r_match_calibration_run.txt`

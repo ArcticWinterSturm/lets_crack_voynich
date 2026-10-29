@@ -29,7 +29,7 @@ import sh
 log = logging.getLogger("rewrite_paths")
 
 ROOT = Path(__file__).resolve().parents[3]
-FROZEN = ("site/", "docs/archiv/", "scripts/archive/", "tests/archive/")
+FROZEN = ("site/", "docs/archiv/", "scripts/archive/", "tests/archive/", "docs/system/refaktor/data_manifest.toml")
 FENCE = re.compile(r"^\s{0,3}(`{3,}|~{3,})")
 CODE_SPAN = re.compile(r"(`+)(.+?)\1")
 LINK_TARGET = re.compile(r"(\]\(<?)([^)\s>]+)(>?(?:\s+\"[^\"]*\")?\))")

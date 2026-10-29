@@ -1,8 +1,0 @@
-label, first word           nic   6%  o  81%  qo   1%  y  12%   qo/(o+qo) 2%  n 557
-circle/ray, after -y        nic  10%  o  77%  qo   7%  y   7%   qo/(o+qo) 8%  n 377
-circle/ray, first word      nic   6%  o  75%  qo   2%  y  17%   qo/(o+qo) 3%  n 143
-circle/ray, after -r        nic   3%  o  79%  qo   4%  y  14%   qo/(o+qo) 5%  n 118
-circle/ray, after -l        nic   8%  o  77%  qo   4%  y  10%   qo/(o+qo) 5%  n 115
-circle/ray, after -n        nic   3%  o  85%  qo   3%  y   9%   qo/(o+qo) 3%  n 101
-circle/ray, after -s        nic   3%  o  87%  qo   3%  y   7%   qo/(o+qo) 4%  n 60
-circle/ray, after -o        nic  45%  o  35%  qo   8%  y  12%   qo/(o+qo) 18%  n 40

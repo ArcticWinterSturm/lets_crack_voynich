@@ -6,8 +6,8 @@ __pycache__/
 *.sync-conflict-*
 RELACE.md
 .syncthing.*
-data/metrics/texts/
-data/cut_cache/
+data/metrics/texts
+data/cut_cache
 data/scans/*.pkl
 data/wheel_programs_tables.jsonl
 data/lamac_dashboard.html
@@ -17,3 +17,23 @@ data/kostra_p2v2/*queued*.txt
 data/lamac_dashboard.html.*
 data/lamac_jobs_*.txt
 data/kostra_purge_20261018/
+# Data (phase D1, docs/system/refaktor/data_manifest.toml, git = "ne"): pool state and caches; a folder of
+# data/results/ names its large or untracked files in its own .gitignore. No trailing slash: worktrees link these.
+data/checkpoints
+data/pool
+data/try
+data/lamac_status
+data/lamac_fronta
+data/obchuzka
+data/kostra_p2v4_try
+data/kostra_canon_sh_cache
+data/lamac_floors.json
+data/results_log.jsonl
+data/grille_test_hands.jsonl
+data/grille_test_rows.jsonl
+data/kostra_p4c_candidates_nulls.jsonl
+data/machines_grille_rows.jsonl
+data/machines_labels_rows.jsonl
+data/sito_stateful_programs.jsonl
+data/wheel_atlas_paths.jsonl
+data/wheel_periods_rows.jsonl

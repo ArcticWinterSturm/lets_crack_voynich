@@ -1,8 +1,0 @@
-vs and ar apart (15 groups); o or the hook (r, s): exactly one in 13 of 15; dealt anew as many in 0.0061
-vs and ar apart (15 groups); o, a or y: exactly one in 12 of 15; dealt anew as many in 0.0184
-vs ar as one group (14 groups); o or the hook (r, s): exactly one in 11 of 14; dealt anew as many in 0.0369
-vs ar as one group (14 groups); o, a or y: exactly one in 12 of 14; dealt anew as many in 0.0063
-ring 1 alone, vs and ar apart (10 groups); o or the hook (r, s): exactly one in 9 of 10; dealt anew as many in 0.0265
-ring 1 alone, vs and ar apart (10 groups); o, a or y: exactly one in 7 of 10; dealt anew as many in 0.1782
-ring 3 alone (5 groups); o or the hook (r, s): exactly one in 4 of 5; dealt anew as many in 0.3834
-ring 3 alone (5 groups); o, a or y: exactly one in 5 of 5; dealt anew as many in 0.1257

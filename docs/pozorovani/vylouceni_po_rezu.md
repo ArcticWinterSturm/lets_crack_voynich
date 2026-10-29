@@ -1,6 +1,6 @@
 # Čtyři vyloučení šifer po rozdělení slitých slov
 
-*Pozorování, 5. 10. 2026. V tabulce „Co je jako šifra vyloučené“ v `SIFRA.md` zůstala u čtyř tříd poznámka „nepřeměřeno“: všechna vyloučení vznikla na textu, jak je psán, a slitá slova jsou zvyk v psaní mezer ([odlitý korpus](odlity_korpus.md), [korpusy](../system/korpusy.md)). Tady jsou ta čtyři přeměřená na rozděleném textu, opatrným i volným řezem. Skript `scripts/archive/analysis/recheck_exclusions.py`, výpisy v `data/recheck/`.*
+*Pozorování, 5. 10. 2026. V tabulce „Co je jako šifra vyloučené“ v `SIFRA.md` zůstala u čtyř tříd poznámka „nepřeměřeno“: všechna vyloučení vznikla na textu, jak je psán, a slitá slova jsou zvyk v psaní mezer ([odlitý korpus](odlity_korpus.md), [korpusy](../system/korpusy.md)). Tady jsou ta čtyři přeměřená na rozděleném textu, opatrným i volným řezem. Skript `scripts/archive/analysis/recheck_exclusions.py`, výpisy v `data/results/2026-10-04_recheck/`.*
 
 ## Krátce
 
@@ -11,7 +11,7 @@
 | hesla ve zkratce | **drží stejně slabě jako dřív, ale jen mezi plnými slovy**; na celém rozděleném textu **test nemá sílu** | bez odříznutých kusů má rukopis 0,000 až 0,003 bitu a šifra medián 0,040; s kusy přestane míra měřit pořadí (šifra se zamíchanými slovy dá po řezu medián 0,065) |
 | klíč po stránkách nebo arších (H17) | **drží pro klíč, který přejmenuje sadu koncovek nebo jader; „přesunuto 0“ už neplatí** | zasazené pootočení osmi koncovek test vidí pořád (z nad +90); po řezu si ale mezi stranami obliby vymění místa dvě až pět podobných koncovek (`al`, `am`, `ar`, `ol`, `or`, `aiin`), u volného řezu nad nulou |
 
-Rozdělený text se opravdu četl: staré čtenáře přepisu vidí v podobě B 27 786 slov (opatrně) a 28 975 (volně) místo 23 188, u rukou 1 / 2 / 3 11 915 / 12 783 / 14 265 a 12 423 / 13 238 / 14 907 místo 10 481 / 10 806 / 11 703. Každý výpis ten počet nese v prvním řádku. Běh na textu, jak je psán, dal u všech starých skriptů stará čísla (u `group_keys.py` do znaku stejný výpis jako `data/group_keys_run.txt`).
+Rozdělený text se opravdu četl: staré čtenáře přepisu vidí v podobě B 27 786 slov (opatrně) a 28 975 (volně) místo 23 188, u rukou 1 / 2 / 3 11 915 / 12 783 / 14 265 a 12 423 / 13 238 / 14 907 místo 10 481 / 10 806 / 11 703. Každý výpis ten počet nese v prvním řádku. Běh na textu, jak je psán, dal u všech starých skriptů stará čísla (u `group_keys.py` do znaku stejný výpis jako `data/results/2026-10-03_group_keys/group_keys_run.txt`).
 
 ## 1. Přeskládání slov a sloupců
 
@@ -115,7 +115,7 @@ Jen stránky bez kreseb (oddíly S a T, ruka 3): strany obliby, koncovky, z −0
 
 ## Co se pouštělo a jak
 
-- `scripts/archive/analysis/recheck_exclusions.py` pustí staré skripty `transposition.py`, `grid_order.py`, `slot_info.py`, `padding.py` a `group_keys.py` beze změny, s přepisem podstrčeným přes `unglued.read_as_manuscript`, a jejich výpisy uloží do `data/recheck/<skript>_<podoba>.txt` (podoby `written`, `careful`, `loose`, u klíčů i `rest`). Tři nové míry (E7, skoro jisté znaky, hesla) píše do `line_order.txt`, `certain_glyphs.txt` a `keyword_cores.txt` (jednotlivé texty v `keyword_cores.jsonl`).
+- `scripts/archive/analysis/recheck_exclusions.py` pustí staré skripty `transposition.py`, `grid_order.py`, `slot_info.py`, `padding.py` a `group_keys.py` beze změny, s přepisem podstrčeným přes `unglued.read_as_manuscript`, a jejich výpisy uloží do `data/results/2026-10-04_recheck/<skript>_<podoba>.txt` (podoby `written`, `careful`, `loose`, u klíčů i `rest`). Tři nové míry (E7, skoro jisté znaky, hesla) píše do `line_order.txt`, `certain_glyphs.txt` a `keyword_cores.txt` (jednotlivé texty v `keyword_cores.jsonl`).
 - **Mezipaměti:** žádný z těch pěti skriptů ani čtenáři přepisu, které používají, si výsledky neukládá (prošla jsem je), takže nebylo co přesměrovat. Sledovaný soubor se nezměnil žádný.
 - `grid_order.py` má `Pool(4)`; skript mu podstrčí vlastní, který srovnávací texty projde jednou se dvěma procesy a výsledek dá všem třem podobám. `core_gain.py` má `Pool(3)` a čte rukopis jen jak je psán, takže jeho `main` nepouštím a volám jeho funkce (`gain`, `cores`, `mixed`) se dvěma procesy.
 - Nepodařilo se: E7 a podíl skoro jistých znaků nemají původní skript (viz výš); obojí je změřené znovu a rozdíl proti starým číslům je popsaný.

@@ -1,6 +1,0 @@
-O5 lines of one block, column by column, no decoding: glyphs in common minus the average over shuffled columns
-  design (rary, qor): 4 pairs of lines, 23 columns, identical words in one column 0, excess 3.00 glyphs; share of shuffles with at least as much 0.2360
-  held-out transcript: 4 pairs of lines, 33 columns, identical words in one column 0, excess 6.25 glyphs; share of shuffles with at least as much 0.1310
-  held-out project only: 12 pairs of lines, 102 columns, identical words in one column 0, excess -0.44 glyphs; share of shuffles with at least as much 0.5475
-  all: 20 pairs of lines, 158 columns, identical words in one column 0, excess 8.81 glyphs; share of shuffles with at least as much 0.2155
-  block salf has the sign f before both lines f66r.64 and f66r.65: identical words in one column 0 of 9

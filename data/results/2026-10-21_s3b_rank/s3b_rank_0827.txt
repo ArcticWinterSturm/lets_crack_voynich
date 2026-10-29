@@ -1,0 +1,123 @@
+== plant controls
+   ('castilian', 'nsh_s18_msh', 1, 46, 0.468, 0.054, 19, 21, True)
+   ('castilian', 'prevword_k0_nsh_s18_msh', 1, 48, 0.384, 0.069, 18, 21, True)
+   ('castilian', 'prevword_k0_rev_nsh_s18_msh', 1, 47, 0.37, 0.086, 19, 21, True)
+   ('castilian', 'prevword_k1_nsh_s18_msh', 1, 48, 0.395, 0.066, 19, 21, True)
+   ('castilian', 'prevword_k1_rev_nsh_s18_msh', 1, 47, 0.442, 0.076, 18, 21, True)
+   ('castilian', 'prevword_km1_nsh_s18_msh', 1, 49, 0.398, 0.055, 19, 21, True)
+   ('castilian', 'prevword_km1_rev_nsh_s18_msh', 1, 46, 0.399, 0.066, 18, 21, True)
+   ('enhg', 'nsh_s18_msh', 1, 49, 0.299, 0.053, 14, 22, True)
+   ('enhg', 'prevword_k0_nsh_s18_msh', 1, 50, 0.306, 0.054, 16, 22, True)
+   ('enhg', 'prevword_k0_rev_nsh_s18_msh', 1, 48, 0.421, 0.047, 16, 22, True)
+   ('enhg', 'prevword_k1_nsh_s18_msh', 1, 49, 0.431, 0.046, 16, 22, True)
+   ('enhg', 'prevword_k1_rev_nsh_s18_msh', 1, 48, 0.282, 0.047, 14, 22, True)
+   ('enhg', 'prevword_km1_nsh_s18_msh', 1, 49, 0.29, 0.11, 15, 22, True)
+   ('enhg', 'prevword_km1_rev_nsh_s18_msh', 1, 47, 0.292, 0.045, 14, 22, True)
+   ('frm', 'nsh_s18_msh', 1, 48, 0.464, 0.087, 19, 20, True)
+   ('frm', 'prevword_k0_nsh_s18_msh', 1, 48, 0.46, 0.088, 19, 20, True)
+   ('frm', 'prevword_k0_rev_nsh_s18_msh', 1, 49, 0.501, 0.094, 19, 20, True)
+   ('frm', 'prevword_k1_nsh_s18_msh', 1, 49, 0.411, 0.065, 19, 20, True)
+   ('frm', 'prevword_k1_rev_nsh_s18_msh', 1, 47, 0.438, 0.068, 19, 20, True)
+   ('frm', 'prevword_km1_nsh_s18_msh', 1, 49, 0.479, 0.058, 19, 20, True)
+   ('frm', 'prevword_km1_rev_nsh_s18_msh', 1, 49, 0.452, 0.079, 19, 20, True)
+   ('italianmed', 'nsh_s18_msh', 1, 47, 0.427, 0.061, 19, 19, True)
+   ('italianmed', 'prevword_k0_nsh_s18_msh', 1, 48, 0.51, 0.052, 19, 19, True)
+   ('italianmed', 'prevword_k0_rev_nsh_s18_msh', 1, 48, 0.453, 0.049, 19, 19, True)
+   ('italianmed', 'prevword_k1_nsh_s18_msh', 1, 49, 0.512, 0.046, 19, 19, True)
+   ('italianmed', 'prevword_k1_rev_nsh_s18_msh', 1, 46, 0.518, 0.067, 19, 19, True)
+   ('italianmed', 'prevword_km1_nsh_s18_msh', 1, 46, 0.481, 0.069, 19, 19, True)
+   ('italianmed', 'prevword_km1_rev_nsh_s18_msh', 1, 47, 0.456, 0.029, 19, 19, True)
+   ('latin', 'nsh_s18_msh', 1, 47, 0.405, 0.038, 19, 19, True)
+   ('latin', 'nsh_s18_msh_ins80', 1, 44, 0.236, 0.038, 12, 16, True)
+   ('latin', 'prevword_k0_nsh_s18_msh', 1, 47, 0.439, 0.06, 19, 19, True)
+   ('latin', 'prevword_k0_rev_nsh_s18_msh', 1, 48, 0.478, 0.052, 19, 19, True)
+   ('latin', 'prevword_k1_nsh_s18_msh', 1, 47, 0.458, 0.042, 19, 19, True)
+   ('latin', 'prevword_k1_rev_nsh_s18_msh', 1, 47, 0.511, 0.045, 19, 19, True)
+   ('latin', 'prevword_km1_nsh_s18_msh', 1, 47, 0.477, 0.062, 19, 19, True)
+   ('latin', 'prevword_km1_rev_nsh_s18_msh', 1, 47, 0.388, 0.096, 17, 19, True)
+   ('me', 'nsh_s18_msh', 1, 47, 0.429, 0.075, 18, 21, True)
+   ('me', 'prevword_k0_nsh_s18_msh', 1, 49, 0.433, 0.069, 18, 21, True)
+   ('me', 'prevword_k0_rev_nsh_s18_msh', 1, 47, 0.392, 0.105, 18, 21, True)
+   ('me', 'prevword_k1_nsh_s18_msh', 1, 47, 0.411, 0.032, 18, 21, True)
+   ('me', 'prevword_k1_rev_nsh_s18_msh', 1, 46, 0.454, 0.098, 18, 21, True)
+   ('me', 'prevword_km1_nsh_s18_msh', 1, 49, 0.447, 0.056, 18, 21, True)
+   ('me', 'prevword_km1_rev_nsh_s18_msh', 1, 47, 0.406, 0.061, 18, 21, True)
+   ('mhg', 'nsh_s18_msh', 1, 50, 0.4, 0.057, 18, 22, True)
+   ('mhg', 'prevword_k0_nsh_s18_msh', 1, 50, 0.314, 0.047, 18, 22, True)
+   ('mhg', 'prevword_k0_rev_nsh_s18_msh', 1, 48, 0.363, 0.076, 17, 22, True)
+   ('mhg', 'prevword_k1_nsh_s18_msh', 1, 48, 0.393, 0.063, 18, 22, True)
+   ('mhg', 'prevword_k1_rev_nsh_s18_msh', 1, 48, 0.438, 0.07, 18, 22, True)
+   ('mhg', 'prevword_km1_nsh_s18_msh', 1, 50, 0.346, 0.09, 17, 22, True)
+   ('mhg', 'prevword_km1_rev_nsh_s18_msh', 1, 48, 0.412, 0.056, 17, 22, True)
+   ('occitan', 'nsh_s18_msh', 1, 44, 0.346, 0.092, 15, 19, True)
+   ('occitan', 'prevword_k0_nsh_s18_msh', 1, 47, 0.428, 0.066, 15, 19, True)
+   ('occitan', 'prevword_k0_rev_nsh_s18_msh', 1, 43, 0.462, 0.028, 15, 19, True)
+   ('occitan', 'prevword_k1_nsh_s18_msh', 1, 46, 0.457, 0.073, 15, 19, True)
+   ('occitan', 'prevword_k1_rev_nsh_s18_msh', 1, 43, 0.375, 0.04, 15, 19, True)
+   ('occitan', 'prevword_km1_nsh_s18_msh', 1, 44, 0.377, 0.067, 15, 19, True)
+   ('occitan', 'prevword_km1_rev_nsh_s18_msh', 1, 44, 0.428, 0.09, 15, 19, True)
+   ('oldczech', 'nsh_s18_msh', 1, 47, 0.27, 0.056, 16, 19, True)
+   ('oldczech', 'prevword_k0_nsh_s18_msh', 1, 47, 0.332, 0.053, 16, 19, True)
+   ('oldczech', 'prevword_k0_rev_nsh_s18_msh', 1, 47, 0.285, 0.056, 16, 19, True)
+   ('oldczech', 'prevword_k1_nsh_s18_msh', 1, 48, 0.263, 0.077, 16, 19, True)
+   ('oldczech', 'prevword_k1_rev_nsh_s18_msh', 1, 47, 0.41, 0.063, 16, 19, True)
+   ('oldczech', 'prevword_km1_nsh_s18_msh', 1, 48, 0.248, 0.062, 16, 19, True)
+   ('oldczech', 'prevword_km1_rev_nsh_s18_msh', 1, 46, 0.336, 0.049, 16, 19, True)
+== manuscript, n programs 81173
+  all                          n  81173 median -0.0090 MAD 0.0150 max +0.3840 >=0.15: 53
+  fam page                     n  27045 median -0.0170 MAD 0.0230 max +0.1450 >=0.15: 0
+  fam prevword_k0              n  31320 median -0.0070 MAD 0.0120 max +0.3690 >=0.15: 28
+  fam prevword_k1              n  22808 median -0.0060 MAD 0.0120 max +0.3840 >=0.15: 25
+  lang castilian               n   6485 median -0.0130 MAD 0.0200 max +0.2400 >=0.15: 6
+  lang enhg                    n   9965 median -0.0080 MAD 0.0130 max +0.1040 >=0.15: 0
+  lang frm                     n   9965 median -0.0120 MAD 0.0190 max +0.3840 >=0.15: 39
+  lang italianmed              n   9965 median -0.0090 MAD 0.0140 max +0.0860 >=0.15: 0
+  lang latin                   n   9965 median -0.0070 MAD 0.0150 max +0.2040 >=0.15: 3
+  lang me                      n   6485 median -0.0110 MAD 0.0160 max +0.1370 >=0.15: 0
+  lang mhg                     n   9965 median -0.0060 MAD 0.0160 max +0.2060 >=0.15: 5
+  lang occitan                 n   8413 median -0.0090 MAD 0.0150 max +0.1080 >=0.15: 0
+  lang oldczech                n   9965 median -0.0070 MAD 0.0140 max +0.1470 >=0.15: 0
+== tables (turn_matters False), n 10650
+  tables all                   n  10650 median +0.0000 MAD 0.0000 max +0.1790 >=0.15: 4
+  +0.1790 frm        prevword_k1  | k4 next opposite proj_above | hruba_83of100_frm_shbench_open_s3b_cap1_prevword_k1_nsh_s18
+  +0.1790 frm        prevword_k0  | k4 next opposite proj_above | hruba_83of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
+  +0.1750 castilian  page         | k4 facing prev proj_above | hruba_54of100_castilian_shbench_open_s3b_cap1_nsh_s18
+  +0.1720 me         page         | k2 opposite proj_above | hruba_95of100_me_shbench_open_s3b_cap1_nsh_s18
+  +0.1420 frm        prevword_k1  | k2 quarter quarter proj_above | hruba_53of100_frm_shbench_open_s3b_cap1_prevword_k1_nsh_s18
+== top 10 (no tables)
+  +0.3840 z  17.7 frm        prevword_k1  written 1954 cover 0.469 | k2 quarter facing proj_above + next opposite proj_below | hruba_95of100_frm_shbench_open_s3b_cap1_prevword_k1_nsh_s18
+  +0.3690 z  17.0 frm        prevword_k0  written 3687 cover 0.545 | k2 opposite next whole + next next proj_below | hruba_46of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
+  +0.3110 z  14.4 frm        prevword_k0  written 2122 cover 0.474 | k2 below prev proj_above + prev opposite proj_below | hruba_76of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
+  +0.3050 z  14.1 frm        prevword_k0  written 14275 cover 0.838 | k4 next above proj_above | hruba_70of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
+  +0.3010 z  13.9 frm        prevword_k1  written 3411 cover 0.535 | k2 opposite quarter whole + next facing proj_below | hruba_8of100_frm_shbench_open_s3b_cap1_prevword_k1_nsh_s18
+  +0.2930 z  13.6 frm        prevword_k1  written 1782 cover 0.44 | k3 above whole + above proj_below | hruba_39of100_frm_shbench_open_s3b_cap1_prevword_k1_nsh_s18
+  +0.2850 z  13.2 frm        prevword_k1  written 2008 cover 0.5 | k2 quarter facing proj_above + prev opposite proj_below | hruba_16of100_frm_shbench_open_s3b_cap1_prevword_k1_nsh_s18
+  +0.2700 z  12.5 frm        prevword_k0  written 3481 cover 0.578 | k2 prev whole + next opposite proj_below | hruba_47of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
+  +0.2680 z  12.5 frm        prevword_k0  written 2794 cover 0.582 | k2 · whole + next facing proj_below | hruba_26of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
+  +0.2660 z  12.4 frm        prevword_k0  written 2116 cover 0.43 | k2 opposite prev proj_below + facing above proj_below | hruba_78of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
+== shards per family/lang
+   ('page', 'castilian') 100
+   ('page', 'enhg') 100
+   ('page', 'frm') 100
+   ('page', 'italianmed') 100
+   ('page', 'latin') 100
+   ('page', 'me') 100
+   ('page', 'mhg') 100
+   ('page', 'occitan') 100
+   ('page', 'oldczech') 100
+   ('prevword_k0', 'castilian') 100
+   ('prevword_k0', 'enhg') 100
+   ('prevword_k0', 'frm') 100
+   ('prevword_k0', 'italianmed') 100
+   ('prevword_k0', 'latin') 100
+   ('prevword_k0', 'me') 100
+   ('prevword_k0', 'mhg') 100
+   ('prevword_k0', 'occitan') 100
+   ('prevword_k0', 'oldczech') 100
+   ('prevword_k1', 'enhg') 100
+   ('prevword_k1', 'frm') 100
+   ('prevword_k1', 'italianmed') 100
+   ('prevword_k1', 'latin') 100
+   ('prevword_k1', 'mhg') 100
+   ('prevword_k1', 'occitan') 57
+   ('prevword_k1', 'oldczech') 100

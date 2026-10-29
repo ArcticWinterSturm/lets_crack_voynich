@@ -8,7 +8,7 @@ RemoteFox 26. 10.: kolo jako bytecode pro interpret v C („nakrmíme program, k
 
 - **Prostor** (`scripts/wheel_vm.py`, `scripts/wheel_vm.c`): stav ve třech úrovních (stránka: posuny disků, počátek a směr abecedy, výstupní prstenec; řádek; písmeno). Lidský prostor: fáze A bez kroku, B krok o písmeno nebo slovo, C zarovnání.
 - **Mrtvé programy:** `find` na prstenci (P-B, žádný prstenec nemá všech 17 znaků řady, I236); od 27. 10. programy, které `q` nenapíšou (P-C). Prstenec 1 se pod 1|2|34 točí s ukazatelem jako ve vlně 2 (T2). Ve čtení zpět je maska kotev `q` (slovo s `q` jen z kusu s `q`, bez uklouznutí), výchozí vypnutá.
-- **Shoda s vlnou 1:** všech 10 368 strojů vlny 1 na f66r dává v interpretu totéž co v Pythonu, skóre 10 368 z 10 368, čtení zpět 432 z 432, dopředu 432 z 432 ([výpis](../../data/wheel_vm_check_run.txt)).
+- **Shoda s vlnou 1:** všech 10 368 strojů vlny 1 na f66r dává v interpretu totéž co v Pythonu, skóre 10 368 z 10 368, čtení zpět 432 z 432, dopředu 432 z 432 ([výpis](../../data/results/2026-10-26_wheel_vm_check/wheel_vm_check_run.txt)).
 - **Pořadí patra 1:** přebytek nad stránkou náhodných slov (ReadBack), ne surové skóre.
 
 ## Kontrola
@@ -19,10 +19,10 @@ RemoteFox 26. 10.: kolo jako bytecode pro interpret v C („nakrmíme program, k
 ## Co vyšlo
 
 - **Dvě vady opravené, přeměření slabé** ([I230](../EXPERIMENTY.md#interpret-wheel-vm-se-znamou-odpovedi-i230)): přetečení hlavičky přepisovalo registry prstenců 2 a 3 (fáze A pak čte zpět 0,70 místo 0,37); díry prstence 4 tiše psaly předchozí kus, proto `find` ven (132 192 z 347 004 živých programů patra 1, 38,1 %). Na jednom losu pravý program A 3., B 7., C 4.
-- **Síla, los 0** ([výpis](../../data/wheel_vm_power_try_run.txt)): čte 1 ze 3 losů. A: vítězí dvojče o osu vedle, čte zpět 0,069 při náhodě 0,061 (pravý program 0,208, strop 0,356). B: vítězí dvojče, 0,209 při náhodě 0,067 (pravý 0,383, strop 0,535). C: vítězí pravý program, 0,520 při náhodě 0,060.
-- **Síla, losy 1 až 10** ([výpis](../../data/wheel_vm_power_run.txt)): vítěz čte v A 6 z 10, v B 3 z 10, v C 6 z 10; slučovač: nerozhodnuto (síla nedeklarovaná). Zatím nezapsané.
-- **Přeřazení patra 1 čtením zpět na jedné stránce nenese** (sonda c089d1f4, [výpis](../../data/wheel_vm_power_rerank_probe_run.txt), [mez](../../data/wheel_vm_power_rerank_probe_bound_run.txt)): Viterbi dekód pod bigramem je „latinský“ z konstrukce na každé stránce, i na náhodných slovech. Trigram, zisk trigramu nad bigramem a plochý dekód nevidí ani strop; latinský slovník strop vidí (z 3,99), ale dvojče dá nad pravý program (nejhorší −3,30). Na f66r (525 až 746 písmen) nevidí žádné skóre čtení s polovinou písmen špatně (z nejvýš 2,1). Dvojčata odliší jen jiný text téhož nastavení: ≥ 4 stránky na los.
-- **Kotvy `q`** ([výpis](../../data/q_anchor_sieve_run.txt)): `q` nenapíše 134 028 z 214 812 programů lidského prostoru (62,4 %), s prstencem 1 točeným pod 1|2|34 170 748 (79,5 %). Interpret po zavedení P-C hlásí 61 812 živých programů (commit eb984d00).
+- **Síla, los 0** ([výpis](../../data/results/2026-10-27_wheel_vm_power_try/wheel_vm_power_try_run.txt)): čte 1 ze 3 losů. A: vítězí dvojče o osu vedle, čte zpět 0,069 při náhodě 0,061 (pravý program 0,208, strop 0,356). B: vítězí dvojče, 0,209 při náhodě 0,067 (pravý 0,383, strop 0,535). C: vítězí pravý program, 0,520 při náhodě 0,060.
+- **Síla, losy 1 až 10** ([výpis](../../data/results/2026-10-27_wheel_vm_power/wheel_vm_power_run.txt)): vítěz čte v A 6 z 10, v B 3 z 10, v C 6 z 10; slučovač: nerozhodnuto (síla nedeklarovaná). Zatím nezapsané.
+- **Přeřazení patra 1 čtením zpět na jedné stránce nenese** (sonda c089d1f4, [výpis](../../data/results/2026-10-27_wheel_vm_power_rerank_probe/wheel_vm_power_rerank_probe_run.txt), [mez](../../data/results/2026-10-27_wheel_vm_power_rerank_probe_bound/wheel_vm_power_rerank_probe_bound_run.txt)): Viterbi dekód pod bigramem je „latinský“ z konstrukce na každé stránce, i na náhodných slovech. Trigram, zisk trigramu nad bigramem a plochý dekód nevidí ani strop; latinský slovník strop vidí (z 3,99), ale dvojče dá nad pravý program (nejhorší −3,30). Na f66r (525 až 746 písmen) nevidí žádné skóre čtení s polovinou písmen špatně (z nejvýš 2,1). Dvojčata odliší jen jiný text téhož nastavení: ≥ 4 stránky na los.
+- **Kotvy `q`** ([výpis](../../data/results/2026-10-27_q_anchor_sieve/q_anchor_sieve_run.txt)): `q` nenapíše 134 028 z 214 812 programů lidského prostoru (62,4 %), s prstencem 1 točeným pod 1|2|34 170 748 (79,5 %). Interpret po zavedení P-C hlásí 61 812 živých programů (commit eb984d00).
 
 ## Meze
 

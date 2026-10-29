@@ -602,7 +602,7 @@ Z pracovní stránky o [spojení kola a listu f66r](../../remotefox_analyza_spoj
 
 - **Míra byla zvolená po pohledu na list** a tři ze čtyř slov „naproti“ stojí na téže dvojici `y` a `o`.
 - **Čtení znaků není jisté právě tady:** pod `171` stojí i znaky, které přepis čte `r` a `s` a které čtyři čtenáři naslepo přečetli jako jeden tvar (I79), a jeden z nich nese otazník (námět 22).
-- **Zápis mezi pokusy a řádek faktů chybí;** čísla jsou na pracovní stránce, ve výpisu `data/f66r_signs_under_numbers_run.txt` a v poznámkách oponentů.
+- **Zápis mezi pokusy a řádek faktů chybí;** čísla jsou na pracovní stránce, ve výpisu `data/results/2026-10-09_f66r_signs_under_numbers/f66r_signs_under_numbers_run.txt` a v poznámkách oponentů.
 - **Nezávislá recenze** mimo dva oponenty téže noci.
 - **Co se pod `171` dělá,** z toho neplyne; bez postupu je to poloha, ne nález o šifře.
 

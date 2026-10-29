@@ -1,2 +1,0 @@
-f66r.50: longest run against ring 3 clockwise only: 3 words (2.30); ring 3 dealt anew: 74 of 5000 deals as good (0.0148)
-f66r.63: longest run against ring 3 clockwise only: 2 words (1.50); ring 3 dealt anew: 638 of 5000 deals as good (0.1276)

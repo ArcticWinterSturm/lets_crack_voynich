@@ -107,7 +107,7 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - slabika: frm 3,585 / 3,576 / −0,01 (+0,39; 0,03); occitan 3,710 / 3,733 / +0,02 (+0,33; 0,11); castilian 3,786 / 3,790 / +0,00 (+0,42, klíč nevrácen; 0,09); me 3,905 / 3,931 / +0,03 (+0,36, klíč nevrácen; 0,11); enhg 3,717 / 3,751 / +0,03 (+0,41, klíč nevrácen; 0,16)
 - rozpětí nul 0,003 až 0,018; práh 0,10 → I121: ne (15 běhů s prošlou kontrolou), slabé (5 bez vráceného klíče); tabulka 20 z 20 hotová
 
-### 15. 10. 12:50 · Síto programů kola, první seznam celý (`lamac_sito.py`, `data/lamac_sito_summary_run.txt`; voynich-bf)
+### 15. 10. 12:50 · Síto programů kola, první seznam celý (`lamac_sito.py`, `data/results/2026-10-15_lamac_sito/2026-10-15_lamac_sito_summary/lamac_sito_summary_run.txt`; voynich-bf)
 - řezy 2/3; 2/3 + 1/2; 2/3 + 3/4: s mírami 58 911 / 70 772 / 70 546, zdegenerovaných 52 948 / 41 041 / 41 313, nula bez verdiktu 28 504 / 27 120 / 25 779
 - nad nulou 9 146 z 30 407 / 14 181 z 43 652 / 13 763 z 44 767; nejlepší zisk +7 / +9 / +9 měr (7/36 proti 0; 11/36 proti 2; 11/36 proti 2); zasazená šifra 27/36, rukopis 36/36
 - slova knihy nejvýš +26,1 / +32,3 / +28,4 b. nad nulou; vedou opisy celé položky (`whole`) a průmětu
@@ -123,7 +123,7 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - rukopis (bez kola / kolo / nula / zisk, rozpětí nul): 3,19 / 3,35 / 3,35 / −0,01 (0,10); 3,23 / 3,25 / 3,28 / +0,02 (0,05); 3,28 / 3,30 / 3,35 / +0,05 (0,01); 3,36 / 3,42 / 3,43 / +0,01 (0,10)
 - → I123: tři ne, pageline nerozhodnuto; kolo všude čte hůř než jeden klíč bez kola
 
-### 15. 10. 19:25 · Síto programů kola, první seznam dopočítán (`lamac_sito.py`, `data/lamac_sito_summary_run.txt`; voynich-bf)
+### 15. 10. 19:25 · Síto programů kola, první seznam dopočítán (`lamac_sito.py`, `data/results/2026-10-15_lamac_sito/2026-10-15_lamac_sito_summary/lamac_sito_summary_run.txt`; voynich-bf)
 - každý program jednou; s mírami 58 866 / 70 774 / 70 575, zdegenerovaných 52 993 / 41 032 / 41 284, nula bez verdiktu 27 013 / 25 093 / 25 014
 - nad nulou 9 499 z 31 853 / 14 511 z 45 681 / 14 026 z 45 561; nejlepší zisk +8 / +9 / +9 měr (10/36 proti 2; 11/36 proti 2; 11/36 proti 2)
 - slova knihy nejvýš +26,1 / +32,3 / +28,4 b.; → I122 ✖, druhý seznam běží
@@ -131,7 +131,7 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 ### 15. 10. 21:20 · `o2_v13_pageline_s6_ofr` s 12 seedy (`lamac_teorie.py`; voynich-bf)
 - rukopis: stavy 3,30 / nula 3,33 / zisk +0,04, rozpětí nul 0,02 (4 seedy: +0,05 / 0,01) → ne; I123 = čtyři ne
 
-### 16. 10. 02:39 · Reverzní solver, brána (`reverzni_solver.py`, `data/reverzni_solver_run.txt`; voynich-bf)
+### 16. 10. 02:39 · Reverzní solver, brána (`reverzni_solver.py`, `data/results/2026-10-16_reverzni_solver/reverzni_solver_run.txt`; voynich-bf)
 - 25 receptů × rukopis / nula slov / nula prstenců: řádků s ≥ 1 čtením nejvýš 1,7 % / 1,4 % / 4,1 % (`k3 prev above proj_below`), ostatní 0 až 1,4 %; medián čtení 0 všude; slov vysvětlených nejvýš 78,1 %
 - kontrola: zasazený text s pevným otočením řádku, 67 z 67 řádků drží otočení u tří receptů; zúžení jen u řídkého (medián 2, jediné čtení 22 z 67)
 - → I125 ✖: pro jeden recept a jedno otočení na řádek vazba nemá zuby
@@ -143,7 +143,7 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - bez kola 3,03 až 3,40, kolo 3,23 až 3,54: kolo všude hůř
 - → I123: 12 ne, nerozhodnuto page frm a page italianmed (pod 0,10), me slabé
 
-### 16. 10. 03:34 · Reverzní solver, žebřík (`reverzni_solver.py --ladder`, `data/reverzni_solver_ladder_run.txt`; voynich-bf)
+### 16. 10. 03:34 · Reverzní solver, žebřík (`reverzni_solver.py --ladder`, `data/results/2026-10-16_reverzni_solver_ladder/reverzni_solver_ladder_run.txt`; voynich-bf)
 - řádků s čtením / medián otočení, rukopis / nula slov / nula prstenců: stupeň 2: 21,6 % / 0 · 17,9 % / 0 · 12,5 % / 0; 3a strop: 67,4 % / 13 · 66,9 % / 4 · 47,3 % / 0; 3a žíhané: 63,8 % / 3 · 64,6 % / 1 · 42,4 % / 0; 3b: 100 % / 13 · 100 % / 17 · 100 % / 6; stupeň 4 slovník: 96,7 % tokenů, 91,8 % různých slov
 - kontrola: stupeň 2 pár drží 66/66, ale medián 17 otočení; 3a tabulka drží 67/67, medián 1, žíhač 52/67; 3b pár drží, žíhač 15/67, nuly 100 %
 - → I126 ✖; slabé: 13 proti 4 otočení na stropu 3a bez nuly pro podobnost slov v řádku
@@ -153,14 +153,14 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - řádků s takovým slovem 708 z 2 328 (30,4 %) → bez čtení na všech stupních
 - → žebřík znovu s kánonem (pořadí `ete`/`eet`/`tee` jako parametr); u síta prověřit totéž na straně rukopisu
 
-### 16. 10. 03:56 · Síto, lavicové šibenice a reference brány (`sito_lavice_check.py`, `data/sito_lavice_check_run.txt`; voynich-bf)
+### 16. 10. 03:56 · Síto, lavicové šibenice a reference brány (`sito_lavice_check.py`, `data/results/2026-10-16_sito/2026-10-16_sito_lavice_check/sito_lavice_check_run.txt`; voynich-bf)
 - `ckh`/`cph`: 918 slov z 27 485 (3,3 %), 758 z 2 478 řádků; v druzích začátků/koncovek/rámů 0, v jádrech 81 z 907
 - `k2 below proj_below`, seed 7, proti rozsahům rukopisu: řez 23 / 23+12 / 23+34 = 4 / 3 / 3 měr (nula 4 / 5 / 4), po rozvinutí ete/eet/tee nejvýš +1
 - `--plant` měří proti třetinám zasazeného textu, ne proti rukopisu: odtud 23 až 27/36
 - šifra nesloučená (`t` 15×, `f` 9×, `sh` 7× na kole): slova knihy +5 bodů po sloučení u programu i nuly, měry beze změny
 - → strop brány lavicemi ne; věta o 27/36 proti 36/36 opravena v FAKTA
 
-### 16. 10. 04:12 · Reverzní solver, brána žebříku s kánonem (`reverzni_solver.py --ladder --bench ete|eet|tee --rungs 1,2,ceiling,4`, `data/reverzni_solver_ladder_run.txt`; voynich-bf)
+### 16. 10. 04:12 · Reverzní solver, brána žebříku s kánonem (`reverzni_solver.py --ladder --bench ete|eet|tee --rungs 1,2,ceiling,4`, `data/results/2026-10-16_reverzni_solver_ladder/reverzni_solver_ladder_run.txt`; voynich-bf)
 - `ckh`/`cph` → `e k e` / `e p e` (a `eet`, `tee`) v rukopisu, nulách, zasazených textech i kouscích kola; nepostavitelných slov 0, strop slovníku 100 % slov i různých slov
 - řez 2/3, řádků s čtením / medián otočení, rukopis · nula slov · nula prstenců: 1) 17,3 % / 0 · 14,9 % / 0 · 17,3 % / 0; 2) 29,7 % / 0 · 24,9 % / 0 · 17,5 % / 0; strop 3a 96,5 % / 17 · 96,4 % / 17 · 68,4 % (eet 68,3, tee 67,5) / 1; 4) 100 % / 17 všude
 - kontrola: zasazené otočení 67/67 (stupeň 1, tři recepty), pár 66/66 (stupeň 2), zasazené texty 100 % (stupeň 4); běh 388 / 411 / 323 s
@@ -301,7 +301,7 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - kostra s8 g2-4: 512 z 512, 256 zařízení, 334 z 512 větví bez položek, 1 530 konfigurací, pokrytí max 0,4665, měřeno 0, vystupuje 0; kontroly švů 220 ze 476; „stands out“ ve výpisech se jménem `g2-4` patří starým rodinám (p2 v1, p2v2 bez `_s8`)
 - → I140 platí (s2 slepé, rodiny s2 slabé), I141 platí pro kontrolu (rukopis bez verdiktu), I142 nerozhodnuto (nic měřitelného)
 
-### 21. 10. 01:53 · Skóre s3b: kontroly hrubé síly po opravě nuly (`lamac_hruba.py --score s3`, `data/hruba_s3b_controls_run.txt`; agent s3b)
+### 21. 10. 01:53 · Skóre s3b: kontroly hrubé síly po opravě nuly (`lamac_hruba.py --score s3`, `data/results/2026-10-19_hruba_old/2026-10-21_hruba_s3b_controls/hruba_s3b_controls_run.txt`; agent s3b)
 
 - nula s3: buňky plněné od největšího deficitu → obsazení nedrženo; nejvyšší outlier prevword k0 `k2 prev proj_above + next opposite proj_below`: 2 225 kusů ve 3 buňkách místo 16, nula 3,90, zisk +0,30
 - s3b (88fa76e5): od největšího typu kusu, každý do náhodné buňky, kam se vejde; tentýž outlier zisk −0,017, π-nula 20 losů −0,041 až +0,034 (medián +0,002)
@@ -335,7 +335,7 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - skrytá poloha: nejlepší k 13 ve všech rukou a podobách (standing ruka 2 +0,0158, z 14,7 / 17,9; ruka 3 +0,0159, z 7,3 / 15,3; ruka 1 +0,0120, z 9,3 / 22,0); nad (a) mají zisk všechna k kromě 0
 - → I146 ne pro krok +1; k = 13 nerozhodnuto (nuly (b), (c) trhají řádek)
 
-### 22. 10. 16:34 · Měkký solver nad kolem, varianty B a Bs (`solver_kolo.py`, `data/solverkolo_B_summary_run.txt`, `data/solverkolo_Bs_summary_run.txt`)
+### 22. 10. 16:34 · Měkký solver nad kolem, varianty B a Bs (`solver_kolo.py`, `data/results/2026-10-21_solverkolo/2026-10-22_solverkolo_B_summary/solverkolo_B_summary_run.txt`, `data/results/2026-10-21_solverkolo/2026-10-22_solverkolo_Bs_summary/solverkolo_Bs_summary_run.txt`)
 
 - kontrola (ruka 2, standing, písařské skluzy): rám B F 0,5 (přepsáno 0,357 slov) stupeň 2 k 1, otočení o čtvrtinu vedle, kolo 19/19, nuly 3/3 → found; Bs rámy F 0,5 k 1, otočení 23 přesně, 19/19; F 0,3 (0,216 slov) k 53, kolo 4/19 → not found; stupeň 1 sám zasazený krok nenajde ani při F 0,5
 - B ruka 2, bucket / careful / clean / loose / standing / written: stupeň 1 +0,0262 / +0,0302 / +0,0275 / +0,0245 / +0,0265 / +0,0439, nejlepší zamíchané kolo +0,0212 / +0,0219 / +0,0211 / +0,0213 / +0,0194 / +0,0394; stupeň 2 +0,0307 / +0,0337 / +0,0299 / +0,0280 / +0,0288 / +0,0475 proti +0,0250 / +0,0242 / +0,0243 / +0,0221 / +0,0243 / +0,0441; volný model 2,81 až 2,88 bitu; vše FINDING
@@ -346,83 +346,83 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 
 ### 22. 10. 17:00 · Dorovnání zápisů 21. a 22. 10.: verdikt s3b, rám = stav, Rosetta p4s, šev jako filtr, síto, prevring, I75/I81 (Claude)
 
-- verdikt s3b ráno (`data/hruba_family_verdict_run.txt`): čtení A 13 z 540 nad prahem (27 buněk × top 20), čtou běhy jednotlivých písmen; plant A projde práh jen v menšině buněk; π-nula planty 36 z 36, rukopis 22 ze 180, zisky 0,0005 až 0,014
-- verdikt s3b podle zisku (`data/hruba_family_verdict_gain_run.txt`): nových v top 20 čtení A 0 z 93, π-nula 27 z 244
+- verdikt s3b ráno (`data/results/2026-10-19_hruba_old/2026-10-21_hruba_family_verdict/hruba_family_verdict_run.txt`): čtení A 13 z 540 nad prahem (27 buněk × top 20), čtou běhy jednotlivých písmen; plant A projde práh jen v menšině buněk; π-nula planty 36 z 36, rukopis 22 ze 180, zisky 0,0005 až 0,014
+- verdikt s3b podle zisku (`data/results/2026-10-19_hruba_old/2026-10-21_hruba_family_verdict_gain/hruba_family_verdict_gain_run.txt`): nových v top 20 čtení A 0 z 93, π-nula 27 z 244
 - → I148 ne (A pro řídkou šifru slabé)
-- rám = stav `cap1` (`data/lamac_ramstav_check_run.txt`, `data/lamac_ramstav_cap1_latin_run.txt`, `data/lamac_ramstav_cap1_castilian_run.txt`, `data/pool/lamac_ramstav_cap1_*_run.txt`, `data/ramstav_check_0627.txt`): kontrola plant30 8 z 8, plant50 5 z 8, zamíchaný 0; rukopis zisk −0,019 až +0,011, rozpětí nul 0,003 až 0,011
+- rám = stav `cap1` (`data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_check/lamac_ramstav_check_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_cap1_latin/lamac_ramstav_cap1_latin_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_cap1_castilian/lamac_ramstav_cap1_castilian_run.txt`, `data/pool/lamac_ramstav_cap1_*_run.txt`, `data/results/2026-10-21_ramstav_check/ramstav_check_0627.txt`): kontrola plant30 8 z 8, plant50 5 z 8, zamíchaný 0; rukopis zisk −0,019 až +0,011, rozpětí nul 0,003 až 0,011
 - → I149 ne; `cap2`, `unit`, `frame` kontrolou neprošly
 - Rosetta f66r `kostra_p4s` (staré čtení): 768 z 769 dílů, 5 879 328 konfigurací, rukopis 0, nulové tabulky 11 785, kontroly 27 961 / 0 minuto; znaky cíle umí 105 z 384 zařízení (kanon 87)
 - → I150 slabé; přepočet `kostra_p4c` běží
-- šev jako filtr (`data/navrh_sev_jako_podminka_2026-10-22.md`, prototyp): nosič medián 8,4 z 25, závislost na otočení = `turn_matters` 100 % / 99,7 %, směs G 0,3 1 z 6, G 0,6 5 z 6, G 1,0 6 z 6; 38 % dvojic švu končí mimo řadu
+- šev jako filtr (`data/results/2026-10-22_navrh_sev_jako_podminka_2026-10-22/navrh_sev_jako_podminka_2026-10-22.md`, prototyp): nosič medián 8,4 z 25, závislost na otočení = `turn_matters` 100 % / 99,7 %, směs G 0,3 1 z 6, G 0,6 5 z 6, G 1,0 6 z 6; 38 % dvojic švu končí mimo řadu
 - → I151 ne jako filtr
-- síto patra 1+2 (`data/sieve_pilot_run.txt`): patro 1 343 z 1 576, patro 2 893 z 1 233, přežije 340 (21,6 %), prevword 47 %
-- síto patro 3 (`data/sieve_check3_run.txt`, `data/sieve_pilot3_run.txt`, `data/sieve_pilot3_noM20_run.txt`): kontrola zasazených ≥ 95 %, vyřazeny M3a, M19, M22, M22cv; 150 ze 150 ven, M20q ve všech; bez M20 60 z 60, M27x 65 % (jediný důvod 30), M27t 32 %
+- síto patra 1+2 (`data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_pilot/sieve_pilot_run.txt`): patro 1 343 z 1 576, patro 2 893 z 1 233, přežije 340 (21,6 %), prevword 47 %
+- síto patro 3 (`data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_check3/sieve_check3_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_pilot3/sieve_pilot3_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_pilot3_noM20/sieve_pilot3_noM20_run.txt`): kontrola zasazených ≥ 95 %, vyřazeny M3a, M19, M22, M22cv; 150 ze 150 ven, M20q ve všech; bez M20 60 z 60, M27x 65 % (jediný důvod 30), M27t 32 %
 - → I152: gramatika nedosáhne `q` na začátku slova ani podílu hapaxů; model písaře
 - prevring (zkoušky lamače, latina): planty 3 ze 4 rank 1 (+0,243, +0,112, +0,340), čtvrtý přeskočen pokrytím 28 %; rukopis změřeno 4 z 1 119 (+0,002 až +0,040)
 - → I153 nerozhodnuto, zaparkováno
-- I75/I81 v kanonu (`data/seam_ring_place_run.txt`): test B průměrné p 0,20 až 0,89, test A 0,13 až 0,99
+- I75/I81 v kanonu (`data/results/2026-10-22_seam_ring_place/seam_ring_place_run.txt`): test B průměrné p 0,20 až 0,89, test A 0,13 až 0,99
 - → I154 ne (bez zasazené kontroly)
 
 ### 22. 10. 22:20 · Rosetta p4c průběžně, solver pohybu, geometrie řady, čtení zpět, začátek řádku, `q`, popisky a stav (zápis výsledků; Claude)
 
-- Rosetta f66r `kostra_p4c` (`data/kostra_p4c_candidates_run.txt`, checkpointy): 2 082 ze 4 005 dílů (782 sloučených), 3 774 773 konfigurací, skládá 2 778, všechny `k2c34`/`k4c34copy4proj_above*` (176 + 484 + 484 + 718 + 718 + 198); s nulou chyb 0, s jednou chybou bez uklouznutí (`slips` prázdné) 0; kontrola metody: s uklouznutím vzorek 31 ze 40; zařízení 317 až 340 kusů, 30 nulových tabulek p 0,26 až 0,58, součet 0,77
+- Rosetta f66r `kostra_p4c` (`data/results/2026-10-22_kostra_p4c/2026-10-22_kostra_p4c_candidates/kostra_p4c_candidates_run.txt`, checkpointy): 2 082 ze 4 005 dílů (782 sloučených), 3 774 773 konfigurací, skládá 2 778, všechny `k2c34`/`k4c34copy4proj_above*` (176 + 484 + 484 + 718 + 718 + 198); s nulou chyb 0, s jednou chybou bez uklouznutí (`slips` prázdné) 0; kontrola metody: s uklouznutím vzorek 31 ze 40; zařízení 317 až 340 kusů, 30 nulových tabulek p 0,26 až 0,58, součet 0,77
 - → I155 ✖ pro zařízení `copy4proj_above` (stav se nesmí rozhodit); celek běží
-- solver pohybu (`data/solver_kolo_motion_run.txt`, kontrola `data/solver_kolo_motion_check_run.txt`): M1 nad koly + švem + místem 3 z 18 (h1 0, h2 1, h3 2), zisk 0,037 až 0,040, náskok 0,0002 až 0,0024; M2 řádky = sloučená tabulka, nad švem h2 1 ze 6, h3 4 ze 6; M3a h3 3 ze 6, mezera 0,007 až 0,020 při zisku ~0,8, posun 6 0,42 až 0,46; M3b kontrolou neprošel (32 % pohybů)
+- solver pohybu (`data/results/2026-10-21_solver/2026-10-22_solver_kolo_motion/solver_kolo_motion_run.txt`, kontrola `data/results/2026-10-21_solver/2026-10-22_solver_kolo_motion_check/solver_kolo_motion_check_run.txt`): M1 nad koly + švem + místem 3 z 18 (h1 0, h2 1, h3 2), zisk 0,037 až 0,040, náskok 0,0002 až 0,0024; M2 řádky = sloučená tabulka, nad švem h2 1 ze 6, h3 4 ze 6; M3a h3 3 ze 6, mezera 0,007 až 0,020 při zisku ~0,8, posun 6 0,42 až 0,46; M3b kontrolou neprošel (32 % pohybů)
 - → I156 slabé; poslední jednotka předchozího slova pohyb neřídí
-- geometrie řady (`data/row_shift_geometry_run.txt`): `o` 0, `l` 1, `r` 3, `k` 6, `t` 10; posuny nesou `ol` 90 až 98 %, `or` 91 až 99 %, `ok` 96 až 99 %, `ot` 86 až 96 %; sada {1,3,6,10} z −0,1 až +0,2 proti 19 zamíchaným řadám, rostoucí krok z −1,2 až +1,8 (kontrola +5,4 až +7,0)
+- geometrie řady (`data/results/2026-10-22_row_shift_geometry/row_shift_geometry_run.txt`): `o` 0, `l` 1, `r` 3, `k` 6, `t` 10; posuny nesou `ol` 90 až 98 %, `or` 91 až 99 %, `ok` 96 až 99 %, `ot` 86 až 96 %; sada {1,3,6,10} z −0,1 až +0,2 proti 19 zamíchaným řadám, rostoucí krok z −1,2 až +1,8 (kontrola +5,4 až +7,0)
 - → I157 vlastnost kola, ne textu
-- čtení zpět (`data/sieve_readback_check_run.txt`, `data/sieve_readback_pilot_run.txt`): kontrola 2 ze 2, planty síta 1 z 23; přeživší pater 1 až 3 13 z 15 ven, patro 1 344 z 381 (90,3 %); aritmetika: 2,42e5 až 3,32e5 strojů, 18,3 až 25,1 dne
+- čtení zpět (`data/results/2026-10-22_sieve_readback/2026-10-22_sieve_readback_check/sieve_readback_check_run.txt`, `data/results/2026-10-22_sieve_readback/2026-10-22_sieve_readback_pilot/sieve_readback_pilot_run.txt`): kontrola 2 ze 2, planty síta 1 z 23; přeživší pater 1 až 3 13 z 15 ven, patro 1 344 z 381 (90,3 %); aritmetika: 2,42e5 až 3,32e5 strojů, 18,3 až 25,1 dne
 - → I158 řeže silně, ověřit na homofonech
-- začátek řádku (`data/line_start_state_run.txt`): all3 nad švem h1 +0,0045 až +0,0057 (z 3,3 až 4,4), h2 +0,0069 až +0,0081 (z 5,3 až 7,5), h3 +0,0005 až +0,0017 (z 0,4 až 1,5); plant +0,0247
+- začátek řádku (`data/results/2026-10-22_line_start_state/line_start_state_run.txt`): all3 nad švem h1 +0,0045 až +0,0057 (z 3,3 až 4,4), h2 +0,0069 až +0,0081 (z 5,3 až 7,5), h3 +0,0005 až +0,0017 (z 0,4 až 1,5); plant +0,0247
 - → I159 slabé, ruce 1 a 2
-- `q` (`data/q_origin_run.txt`, 5 stránek): prev_end 0,111 bitu p < 0,003, next_unit 0,214 p < 0,003; po `-y` 91 ze 148 slov `q o` proti 103 z 293 `o`; podpis volné předpony mlčí; lexikální plant spouští značku 0,93
+- `q` (`data/results/2026-10-22_q_origin/q_origin_run.txt`, 5 stránek): prev_end 0,111 bitu p < 0,003, next_unit 0,214 p < 0,003; po `-y` 91 ze 148 slov `q o` proti 103 z 293 `o`; podpis volné předpony mlčí; lexikální plant spouští značku 0,93
 - → I160 `q` není volná předpona, šev přes `q`
-- popisky a stav (`data/label_state_run.txt`): vzdálenost bez stavu 6,1, oddíl 12,3, stránka 19,8, výskyt 34,5; multi_kind 53 proti 72,8 ± 12,9; kind_same 0,441 proti 0,336 / 0,335; kontrola 0,72 až 0,95
+- popisky a stav (`data/results/2026-10-22_label_state/label_state_run.txt`): vzdálenost bez stavu 6,1, oddíl 12,3, stránka 19,8, výskyt 34,5; multi_kind 53 proti 72,8 ± 12,9; kind_same 0,441 proti 0,336 / 0,335; kontrola 0,72 až 0,95
 - → I161 popisky stav nepotřebují; stav nulovaný na řádku nevyvratitelný
 
 ### 23. 10. 08:25 · Noční výsledky 22./23. 10.: word_link, Rosetta p4c celá, síto v poolu, značka, automat čtvrtin, fyzický šev (zápis výsledků; Claude)
 
-- word_link na strojích síta (`data/word_link_check_machines_run.txt`): `language` při klíči 100 / 50 / 25 / 0 % 21 / 9 / 8 / 5 z 23, klíč 0 % s pravým stavem 21, stav 0 % s pravým klíčem 5, šifrový text 1; jazyky (`data/word_link_check_run.txt`) přirozená slova 23 z 27, přeřezaná na délky rukopisu 5 z 27; kaše `degenerate`, cyklus `garbage`
+- word_link na strojích síta (`data/results/2026-10-23_word_link_check/2026-10-23_word_link_check_machines/word_link_check_machines_run.txt`): `language` při klíči 100 / 50 / 25 / 0 % 21 / 9 / 8 / 5 z 23, klíč 0 % s pravým stavem 21, stav 0 % s pravým klíčem 5, šifrový text 1; jazyky (`data/results/2026-10-23_word_link_check/word_link_check_run.txt`) přirozená slova 23 z 27, přeřezaná na délky rukopisu 5 z 27; kaše `degenerate`, cyklus `garbage`
 - → I162 platí jako míra stavu, slepá ke klíči
-- síto (`data/word_link_sieve_run.txt`): M28 planty 23 z 23 ve 100 %, venku 13 ze 102 náhodných; M28c 30 až 100 %, nepoužitelná; M28w 2 ze 102 jako M13
-- rukopis proti švové nule: 5 stránek slovo −0,034, vnitřek +0,014; kniha slovo +0,039 (z 6,4), vnitřek +0,069 (z 10,1), jádro +0,011, délka +0,011 (z 15,0); retro (`data/word_link_retro_run.txt`) 17 čtení rukopisu `degenerate`, nová čtení `try_lamac-hruba-read_20261023T0325*` 6 z 6 `degenerate`; checkpointy hruby s3c od v54: 1 325 souborů, 18 140 záznamů, vše `degenerate`
+- síto (`data/results/2026-10-23_word_link_check/2026-10-23_word_link_sieve/word_link_sieve_run.txt`): M28 planty 23 z 23 ve 100 %, venku 13 ze 102 náhodných; M28c 30 až 100 %, nepoužitelná; M28w 2 ze 102 jako M13
+- rukopis proti švové nule: 5 stránek slovo −0,034, vnitřek +0,014; kniha slovo +0,039 (z 6,4), vnitřek +0,069 (z 10,1), jádro +0,011, délka +0,011 (z 15,0); retro (`data/results/2026-10-23_word_link_check/2026-10-23_word_link_retro/word_link_retro_run.txt`) 17 čtení rukopisu `degenerate`, nová čtení `try_lamac-hruba-read_20261023T0325*` 6 z 6 `degenerate`; checkpointy hruby s3c od v54: 1 325 souborů, 18 140 záznamů, vše `degenerate`
 - → I163 slabé; šev dvě jednotky hluboko, třída `language` knihy stojí na nule bez švu
-- Rosetta p4c (checkpointy, proudový souhrn): 4 005 dílů hotových, 5 900 544 konfigurací, 9 252 zásahů jen `k2c34`/`k4c34copy4proj_above*` (merged 7 410, words 1 738; 104 bez prázdných položek); kontroly 73 293 / 1 / 30 836 bez plantu, bez plantu 630 merged + 350 words dílů; readback (`data/kostra_p4c_readback_run.txt`): klíčů při 0 chybách 0, přečteno 0,646 / nuly 0,606 / náhodné 0,609, zasazená latina klíčem z nápisu z −1,33
+- Rosetta p4c (checkpointy, proudový souhrn): 4 005 dílů hotových, 5 900 544 konfigurací, 9 252 zásahů jen `k2c34`/`k4c34copy4proj_above*` (merged 7 410, words 1 738; 104 bez prázdných položek); kontroly 73 293 / 1 / 30 836 bez plantu, bez plantu 630 merged + 350 words dílů; readback (`data/results/2026-10-22_kostra_p4c/2026-10-23_kostra_p4c_readback/kostra_p4c_readback_run.txt`): klíčů při 0 chybách 0, přečteno 0,646 / nuly 0,606 / náhodné 0,609, zasazená latina klíčem z nápisu z −1,33
 - → I164 ✖ slabé ne / slepé
-- síto v poolu (`data/sieve_pool_check_run.txt`, `data/sieve_pool_pilot_l2_run.txt`): 13 podmínek, M1 vypadl, čtení zpět 22 z 23; pilot 240 jader: patro 1 14,6 %, řez 91,2 %, patra 2+3 95,1 / 99,5 / 97,1 %; 139,7 jádro-s / ~50 dní / 5,83 % bez řezu, 11,0 jádro-s / ~4 dny / 1,67 % s řezem
+- síto v poolu (`data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_pilot_l2/sieve_pool_pilot_l2_run.txt`): 13 podmínek, M1 vypadl, čtení zpět 22 z 23; pilot 240 jader: patro 1 14,6 %, řez 91,2 %, patra 2+3 95,1 / 99,5 / 97,1 %; 139,7 jádro-s / ~50 dní / 5,83 % bez řezu, 11,0 jádro-s / ~4 dny / 1,67 % s řezem
 - → I168 kontrola prošla; ve frontě řez, pak doplněk
-- značka (`data/marker_position_run.txt`, `data/sieve_pilot_marker_run.txt`): 5 stránek word_first, word_last `driven` 12 z 12, line_first nerozlišitelné; síto 15 → 31 z 200 s některou značkou
+- značka (`data/results/2026-10-22_marker_position/marker_position_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-23_sieve_pilot_marker/sieve_pilot_marker_run.txt`): 5 stránek word_first, word_last `driven` 12 z 12, line_first nerozlišitelné; síto 15 → 31 z 200 s některou značkou
 - → I165 žádná pseudonáhodná značka
-- automat čtvrtin (`data/quarter_automaton_run.txt`): f/p 81 výskytů nerozlišitelné; HMM 7. / 8. / 11. z 20; Mealy p 0,073; K/FP/T v buňce z +12,8; přítok do 1 kontrolou neprošel, rukopis 20. / 18. / 11. z 20
+- automat čtvrtin (`data/results/2026-10-22_quarter_automaton/quarter_automaton_run.txt`): f/p 81 výskytů nerozlišitelné; HMM 7. / 8. / 11. z 20; Mealy p 0,073; K/FP/T v buňce z +12,8; přítok do 1 kontrolou neprošel, rukopis 20. / 18. / 11. z 20
 - → I166 ne nebo nerozlišitelné, test uzavřen
-- fyzický šev (`data/seam_physics_run.txt`): kontrola 2 ze 3 (čtvrtina ne); kniha 0 ze 102 pravidel s p ≤ 0,01, pět stránek 1 + 1 v různých podobách
+- fyzický šev (`data/results/2026-10-22_seam_physics/seam_physics_run.txt`): kontrola 2 ze 3 (čtvrtina ne); kniha 0 ze 102 pravidel s p ≤ 0,01, pět stránek 1 + 1 v různých podobách
 - → I167 ne (čtvrtina slabé)
 
 ### 24. 10. 08:25 · Zápis výsledků 23./24. 10.: periodický skip, lavice, pevná náhoda na stránku, síto (M11, zrychlení, dvoufázové, inverzní, přeživší ruky 2, dvě vady, měření 2) (denní update; Claude)
 
-- skip (`data/kostra_p4c_skip_readback_run.txt`): nápis s 0 chybami 64 rozvrhů (perioda 56, latinka 8) vše s klíčem uklouznutí; nulové tabulky 269 (202 / 41 / 26), žádný; pět stránek bez skipu z +7,35, se skipem +5,82 (max +12,66), nuly a náhodné se skipem +1,22 (max +5,57); kontrola (`*_control*_run.txt`) neprošla: plný klíč +0,68 / −0,41 proti náhodným až +2,66 (seeded +1,22 / +0,35, čtení RemoteFoxe +1,13 / +0,43); pilot síta (`data/sieve_pool_skip_pilot_run.txt`) 240 párů, patra 2+3 +11,8 % nad šumem ze 17 párů (šum 17,6 %)
+- skip (`data/results/2026-10-22_kostra_p4c/2026-10-23_kostra_p4c_skip_readback/kostra_p4c_skip_readback_run.txt`): nápis s 0 chybami 64 rozvrhů (perioda 56, latinka 8) vše s klíčem uklouznutí; nulové tabulky 269 (202 / 41 / 26), žádný; pět stránek bez skipu z +7,35, se skipem +5,82 (max +12,66), nuly a náhodné se skipem +1,22 (max +5,57); kontrola (`*_control*_run.txt`) neprošla: plný klíč +0,68 / −0,41 proti náhodným až +2,66 (seeded +1,22 / +0,35, čtení RemoteFoxe +1,13 / +0,43); pilot síta (`data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_skip_pilot/sieve_pool_skip_pilot_run.txt`) 240 párů, patra 2+3 +11,8 % nad šumem ze 17 párů (šum 17,6 %)
 - → I172 nerozhodnuto: osa algoritmu nevyvrácená, jen neodlišitelná
-- lavice (`data/bench_reading_axis*_run.txt`): kolo A / B / C +0,343 / +0,287 / +0,296, kontrola 9 / 11 / 11 / 10 z 18; kniha 9 981 : 158 (63 : 1), pět stránek 412 : 5; síto v56 (historie `data/sieve_pool_check_run.txt`) prošlo, 16 podmínek, plant s `e` jen přes obal 95 % (samotné 55 / 15 %)
+- lavice (`data/bench_reading_axis*_run.txt`): kolo A / B / C +0,343 / +0,287 / +0,296, kontrola 9 / 11 / 11 / 10 z 18; kniha 9 981 : 158 (63 : 1), pět stránek 412 : 5; síto v56 (historie `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`) prošlo, 16 podmínek, plant s `e` jen přes obal 95 % (samotné 55 / 15 %)
 - → I173 kolo nerozliší, síto bere obojí
 - pevná náhoda na stránku (`data/*_seeded*_run.txt`): I159 plant +0,0207, ruce +0,0044–0,0056 / +0,0071–0,0079 / +0,0005–0,0017; I164 0,646 / 0,606 / 0,611; I165 line_first s 30 planty síla 90 / 91 %, rukopis pseudonáhodně 8 / 7 z 12 přes `rest_w1`; I166 Mealy p 0,092 / 0,089, K/FP/T z +12,5 / +13,0
 - → I174 žádný verdikt se neobrátil; I99 nerozhodnuto
-- síto: M11 u ruky 2 jen značka (RemoteFox, I175); dvoufázové síto (`data/sieve_two_phase_run.txt`) nejvýš 15 ze 175 (I176 ne); zrychlení bit po bitu, C ×5,7 až ×7,9 (`data/sieve_profile*_run.txt`, I177); inverzní síto (`data/inverse_sieve_*_run.txt`) vazba slov první 0 z 16, pokrytí 10, `cover_x` 6 (I178 ne); přeživší ruky 2 (`data/hand2_survivor_read_run.txt`) nečtou, čtení zpět 0,0 u 671 z 914 slepé ke klíči (I179); dvě vady (`data/sieve_fix_impact*_run.txt`) 1 081 → 297, 1 638 → 732, 215 → 108 (I180); kontrola měření 2 (`data/sieve_pool_check_run.txt`) prošla, 16 podmínek (I181)
+- síto: M11 u ruky 2 jen značka (RemoteFox, I175); dvoufázové síto (`data/results/2026-10-24_sieve_two_phase/sieve_two_phase_run.txt`) nejvýš 15 ze 175 (I176 ne); zrychlení bit po bitu, C ×5,7 až ×7,9 (`data/sieve_profile*_run.txt`, I177); inverzní síto (`data/inverse_sieve_*_run.txt`) vazba slov první 0 z 16, pokrytí 10, `cover_x` 6 (I178 ne); přeživší ruky 2 (`data/results/2026-10-24_hand2_survivor_read/hand2_survivor_read_run.txt`) nečtou, čtení zpět 0,0 u 671 z 914 slepé ke klíči (I179); dvě vady (`data/sieve_fix_impact*_run.txt`) 1 081 → 297, 1 638 → 732, 215 → 108 (I180); kontrola měření 2 (`data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`) prošla, 16 podmínek (I181)
 - → síto měření 2 běží; přeživší po doběhnutí ověřit luštěním se zasazenou kontrolou
 
 ### 25. 10. 08:29 · Zápis výsledků 24. 10. odpoledne a noci: ověření přeživších síta (verze 1 a 2), osa abecedy, audit čtení zpět, měření 3 a osa výstupu od vstupní jednotky (denní update; Claude)
 
-- ověření v1 (`data/sieve_survivor_read_run.txt`): 597 skupin, 1 163 jader (263 / 891 / 9); nečte 93 / 289 / 1, neověřitelné 170 / 602 / 8; max z ruky +2,7
+- ověření v1 (`data/results/2026-10-24_sieve_survivor_read/sieve_survivor_read_run.txt`): 597 skupin, 1 163 jader (263 / 891 / 9); nečte 93 / 289 / 1, neověřitelné 170 / 602 / 8; max z ruky +2,7
 - → I183 slabé: nikdo nečte, většina neověřitelná (výplň měření 2 půlí zisk pravého stroje)
-- ověření v2 (`data/sieve_survivor_read2_run.txt`, kontrola `data/sieve_survivor_read2_check_run.txt`): 320 z 320 úloh; nečte 154 / 512 / 5, neověřitelné 109 / 379 / 4 (+248 rozhodnutých, vše „nečte“); dl − povrch nejméně +0,283, medián +0,732, 0 z 597 pod povrchem, 86 pod nejlepším strojem z poolu; kontrola planty 12 → 19 z 28, skupiny 3 → 9 ze 14, druhá latina 9 / 9, přeházená 0 / 9, náhodný kandidát 3 / 216
+- ověření v2 (`data/results/2026-10-24_sieve_survivor_read/2026-10-25_sieve_survivor_read2/sieve_survivor_read2_run.txt`, kontrola `data/results/2026-10-24_sieve_survivor_read/2026-10-24_sieve_survivor_read2_check/sieve_survivor_read2_check_run.txt`): 320 z 320 úloh; nečte 154 / 512 / 5, neověřitelné 109 / 379 / 4 (+248 rozhodnutých, vše „nečte“); dl − povrch nejméně +0,283, medián +0,732, 0 z 597 pod povrchem, 86 pod nejlepším strojem z poolu; kontrola planty 12 → 19 z 28, skupiny 3 → 9 ze 14, druhá latina 9 / 9, přeházená 0 / 9, náhodný kandidát 3 / 216
 - → I184 ne: žádné jádro nečte svou ruku
 - osa abecedy (`data/sieve_alphabet_*_run.txt`): 8 z 12 vstupů < 19 buněk; ztrátové planty fold 0–45 %, merge / drop 100 %; regres 0 z 29 se liší
 - → I185 platí
 - audit čtení zpět (`data/sieve_readback_audit_*_run.txt`): 480 vyříznutých jader, amb2 ≤ 0,1 0, lmcer ≤ 0,1 147 (30,6 %), navržený klíč 166 (34,6 %); řada sedmnácti 12–19 ze 40, znaky 1–4 ze 40
 - → I186 zčásti artefakt: „ne“ pro řadu sedmnácti a znaky jen pro čtenáře bez jazyka (výhrada u I180, I181)
-- měření 3 (`data/sieve_pool_check_m3_run.txt`, `data/sieve_pool_check_m3u_run.txt`): 88 variant, čtení zpět 100 %, chybný klíč padá 100 %, 15 podmínek bez M2, fold = měření 2 bit po bitu; osa `l2u` 40 variant, čtenář bez osy padá 100 %
+- měření 3 (`data/results/2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3/sieve_pool_check_m3_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3u/sieve_pool_check_m3u_run.txt`): 88 variant, čtení zpět 100 %, chybný klíč padá 100 %, 15 podmínek bez M2, fold = měření 2 bit po bitu; osa `l2u` 40 variant, čtenář bez osy padá 100 %
 - → I187 kontrola prošla; `l2u3` běží (25. 10. ráno 1 496 z 4 666 úloh, 2 499 z 397 358 jader = 0,63 %, stav běhu)
 
-### 25. 10. 17:48 · Horní mez pokrytí rukopisu kolem (`scripts/wheel_coverage_bound.py`, `data/wheel_coverage_bound_run.txt`; voynich-24, audit)
+### 25. 10. 17:48 · Horní mez pokrytí rukopisu kolem (`scripts/wheel_coverage_bound.py`, `data/results/2026-10-25_wheel_coverage_bound/wheel_coverage_bound_run.txt`; voynich-24, audit)
 
 - libovolný podřetězec kterékoli položky, pět stránek / ruce 1 / 2 / 3: jednotky 98,9 / 98,3 / 98,1 / 97,4 %, celá slova 95,1 / 93,9 / 92,1 / 88,9 %; nepokryté `ain` 14 / 228 / 594 / 773, `air` 32 / 85 / 103 / 281, `i`, `n`, `an`, `aiiin`
 - jednoznakové položky prstence 4: 90,8 / 93,5 / 90,5 / 89,2 % jednotek; všechny jednoznakové 92,2 / 94,7 / 91,5 / 90,7 %; řada 85,5 / 88,4 / 86,1 / 84,3 %; celé položky 94,3 / 95,2 / 92,8 / 91,8 % jednotek, 75,3 / 81,3 / 71,0 / 67,1 % slov
@@ -434,19 +434,19 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 
 ### 26. 10. 08:45 · Noc 25./26. 10.: kolo po písmenu, rám a jádro, tabulka švu na kole, atlas, síla hrubé síly, návaznost slov, barva stránky, záměny po písmenech, síto měření 4, kódový plant, zákon zkratky (zápis výsledků; Claude)
 
-- kolo otočené po každém písmenu (`data/wheel_letter_turn_blocks_run.txt`, `_counter_run.txt`): písmenový stroj 0 z 13 824 textů drží bloky s H a I; počítadlo 9 až 25 typů jader na 1 000 proti 58,5 až 86,0 → I189 ne
-- rám nebo obsah (`data/cipher_units_slots_run.txt`): začátek nese šev u 25 až 50 % slov, není nezávislý na zbytku slova, konec zčásti z jádra, úplné přemapování po slovech vyloučeno → I190 zčásti
-- rám = stav, jádro čte klíč otočený po třídě rámu (`data/lamac_ramstav_shift_run.txt`): rukopis nic nečte do 60 % slov výplně, nad tím test slepý → I191 ne
-- tabulka švu na kole (`data/wheel_inversion_seam_run.txt`): I90 s nulou 12 ze 14 proti 6,2 (p 0,004); kolo celé 10 švů z 34 proti 9,6 → I192 ne; dvojice značek po směru 5 z 9 při liftu ≥ 2 → I193; inverze substitucí 18 z 34 proti 58 ze 103 (p 0,84) → I194 ne; „nic“ na místě `v`, `x`, 169–172 39 % proti 22 % (p 0,11) → I195 slabé
-- slovník jader bez švu (`data/core_vocabulary_run.txt`): M1 1 646 až 2 217 typů na 10 000 proti latině 3 549 až 4 253 → I196 slabé
+- kolo otočené po každém písmenu (`data/results/2026-10-25_wheel_letter_turn/2026-10-25_wheel_letter_turn_blocks/wheel_letter_turn_blocks_run.txt`, `_counter_run.txt`): písmenový stroj 0 z 13 824 textů drží bloky s H a I; počítadlo 9 až 25 typů jader na 1 000 proti 58,5 až 86,0 → I189 ne
+- rám nebo obsah (`data/results/2026-10-25_cipher_units_slots/cipher_units_slots_run.txt`): začátek nese šev u 25 až 50 % slov, není nezávislý na zbytku slova, konec zčásti z jádra, úplné přemapování po slovech vyloučeno → I190 zčásti
+- rám = stav, jádro čte klíč otočený po třídě rámu (`data/results/2026-10-21_lamac_ramstav/2026-10-26_lamac_ramstav_shift/lamac_ramstav_shift_run.txt`): rukopis nic nečte do 60 % slov výplně, nad tím test slepý → I191 ne
+- tabulka švu na kole (`data/results/2026-10-26_wheel_inversion_seam/wheel_inversion_seam_run.txt`): I90 s nulou 12 ze 14 proti 6,2 (p 0,004); kolo celé 10 švů z 34 proti 9,6 → I192 ne; dvojice značek po směru 5 z 9 při liftu ≥ 2 → I193; inverze substitucí 18 z 34 proti 58 ze 103 (p 0,84) → I194 ne; „nic“ na místě `v`, `x`, 169–172 39 % proti 22 % (p 0,11) → I195 slabé
+- slovník jader bez švu (`data/results/2026-10-26_core_vocabulary/core_vocabulary_run.txt`): M1 1 646 až 2 217 typů na 10 000 proti latině 3 549 až 4 253 → I196 slabé
 - atlas kola: sdílené pravidlo skládání nejlépe z 3,1 v jedné nule ze 184 testů → I197 ne; posun řady na stránku 0,81 proti 0,80 ± 0,03 → I198 ne
-- síla hrubé síly (`data/hruba_replace_strength_run.txt`): zasazený program od F 0,4 nežíhá, protlačený rank 1 jen při F 0,5 (latina +0,094, klíč 5 z 19) → I199; „ne“ z I143, I148, I184 nerozhodnuto, rodina s3c zastavená
-- návaznost slov (`data/word_order_operations_run.txt`): F1 po přeházení od řádku výš 0,000, základna 0,070; H uvnitř 2,06 až 2,22 proti 3,1 až 3,4 nevysvětlí žádný kandidát z jazyka → I200 zčásti
-- barva stránky (`data/page_colour_core_echo_run.txt`): po přeházení jader se stejným předním rámem zůstane 0,20 až 0,26 barvy jádra → I201; počet `e` a `k`/`t` stránka 1,05 až 1,13× nuly i u slova bez `e`, řádek 1,02 až 1,12×, paměť na sousední stránku → I202
-- záměny po písmenech (`data/low_entropy_substitution_run.txt`): žádný z pěti tvarů netrefí H uvnitř, délku a typy naráz → I203 ne; poměr hláskovací cena / H typu 1,22 až 1,25 = strop bigramu jednotek, 0,4 bitu na přechod proti 1,2 až 1,8 → I204
-- síto měření 4 (`data/sieve_pool_check_m4_run.txt`, `data/sieve_pool_negative_m4_run.txt`): rozházený stroj v rámci plantů projde 9 z 23, substituce 8 z 23, cizí planty se stejným písařem 43,5 % → I205 kontrola neprošla
-- kódový plant (`data/codeword_grammar_run.txt`): žádný ze 14 bodů nesedí ve všech 11 sloupcích; rámy kola A a náhodná gramatika B stejná značka v 7 až 10 sloupcích z 11, bity na přechod 0,33 až 0,47 (ruce 0,40 až 0,42); Zipfem podle délky délka 2,8 až 3,4, H uvnitř 2,8, s-e 0,09 až 0,11; slabika 3 724 typů, H typu 10,9 → I206 ne
-- zákon zkratky (`data/abbreviation_law_run.txt`, `data/abbreviation_law_a_glyphs_run.txt`): ρ ruce −0,308 / −0,244 / −0,273, latina −0,277 [−0,366 −0,175]; bez hapaxů −0,18 až −0,20; rodina `a` po glyfech −0,335 / −0,294 / −0,334 → I207 platí, předpověď voynich-24 nesplněna
+- síla hrubé síly (`data/results/2026-10-19_hruba_old/2026-10-26_hruba_replace_strength/hruba_replace_strength_run.txt`): zasazený program od F 0,4 nežíhá, protlačený rank 1 jen při F 0,5 (latina +0,094, klíč 5 z 19) → I199; „ne“ z I143, I148, I184 nerozhodnuto, rodina s3c zastavená
+- návaznost slov (`data/results/2026-10-26_word_order_operations/word_order_operations_run.txt`): F1 po přeházení od řádku výš 0,000, základna 0,070; H uvnitř 2,06 až 2,22 proti 3,1 až 3,4 nevysvětlí žádný kandidát z jazyka → I200 zčásti
+- barva stránky (`data/results/2026-10-26_page_colour_core_echo/page_colour_core_echo_run.txt`): po přeházení jader se stejným předním rámem zůstane 0,20 až 0,26 barvy jádra → I201; počet `e` a `k`/`t` stránka 1,05 až 1,13× nuly i u slova bez `e`, řádek 1,02 až 1,12×, paměť na sousední stránku → I202
+- záměny po písmenech (`data/results/2026-10-26_low_entropy_substitution/low_entropy_substitution_run.txt`): žádný z pěti tvarů netrefí H uvnitř, délku a typy naráz → I203 ne; poměr hláskovací cena / H typu 1,22 až 1,25 = strop bigramu jednotek, 0,4 bitu na přechod proti 1,2 až 1,8 → I204
+- síto měření 4 (`data/results/2026-10-23_sieve_pool/2026-10-26_sieve_pool_check_m4/sieve_pool_check_m4_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-26_sieve_pool_negative_m4/sieve_pool_negative_m4_run.txt`): rozházený stroj v rámci plantů projde 9 z 23, substituce 8 z 23, cizí planty se stejným písařem 43,5 % → I205 kontrola neprošla
+- kódový plant (`data/results/2026-10-26_codeword_grammar/codeword_grammar_run.txt`): žádný ze 14 bodů nesedí ve všech 11 sloupcích; rámy kola A a náhodná gramatika B stejná značka v 7 až 10 sloupcích z 11, bity na přechod 0,33 až 0,47 (ruce 0,40 až 0,42); Zipfem podle délky délka 2,8 až 3,4, H uvnitř 2,8, s-e 0,09 až 0,11; slabika 3 724 typů, H typu 10,9 → I206 ne
+- zákon zkratky (`data/abbreviation_law_run.txt`, `data/results/2026-10-26_abbreviation_law_a_glyphs/abbreviation_law_a_glyphs_run.txt`): ρ ruce −0,308 / −0,244 / −0,273, latina −0,277 [−0,366 −0,175]; bez hapaxů −0,18 až −0,20; rodina `a` po glyfech −0,335 / −0,294 / −0,334 → I207 platí, předpověď voynich-24 nesplněna
 - → co po noci platí o slově: (1) úprava není po písmenech: 0,4 bitu nad H typu na přechod proti 1,2 až 1,8 u záměn písmen a 0,85 až 1,0 u libovolného krátkého kódu; (2) převod slova na slovo poziční gramatiky, který drží pořadí délek (zákon zkratky jako latina), mírně slučuje (typy 1 678 až 2 304, H typu 9,0 až 10,0), volí přední a zadní rám spolu (s-e 0,18 až 0,23 proti 0,09 až 0,11 u plantů) a v němž geometrie kola nic nenese (čtvrté „ne“ pro kolo jako materiál: I182, I188, I197, I206); (3) pořadí slov smaže jakékoli přeházení od řádku výš, stránka nastavuje jádro (vysoký znak a počet `e`) s pamětí na sousední stránku, nastavení šifry proti zvyku písaře nerozlišeno; (4) RemoteFoxova věta ze 6. 10. „převedeš ho po [slovech, slabikách, písmenech], výstup je jedno slovo“ má odpověď: po slovech nebo slabikách, ne po písmenech; tvar výstupu dává gramatika rámů; kódový model a „jazyk + úprava slova“ se sbíhají, rozdíl (slovník proti pravidlu nad slovem) tyto míry nerozliší
 - → planty, které padly: písmeno → jednotka a pět tvarů záměny, kódová slova Zipfem podle délky, slabika → strukturovaná jednotka, přeházení samo; nesplněné předpovědi voynich-24: základna F1 0,15 až 0,2 (je 0,070), řádek nechá vazbu (nenechá), vše po písmenech ≥ 1,8 (K3, K5 pod), zkratka ≈ 0 (jako latina)
 
@@ -465,23 +465,23 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 
 ### 27. 10. 00:05 · Večer 26. 10.: útok na mapu růžic, popisky ruky 4 a mapy, interpret `wheel_vm` na známé odpovědi, zobáčky, `q`, začátky slov, vazba `-y` → `qo-` (zápis výsledků; Claude)
 
-- útok se známým textem na mapu (`data/rosette_known_text_run.txt`): mapa 61 popisků proti max nul 62 / 68 (excess −7), první znak jako klíč 48 proti 56 / 59 (−11), tolerance 0 −5 / −1, přísný stroj −3 / 0; `ddss{sh}x` proveditelné při 340 z 340; obrácené hledání cesty (`data/rosette_path_reverse_free_run.txt`) −7,4 / −12,2 / −7,4, cesta −12,6; římské číslo (`data/rosette_roman_read_run.txt`) při 2 z 340 nastavení, nula 0 až 330 → I229: uvnitř nul, ale stroje bez kroku přes jiný prstenec, teorii netestuje; substituce po kroku kola zastavená (84 % kusů je znak řady)
-- popisky vlnou 1 (`data/label_readback_floor_run.txt`, `data/label_readback_fRos_floor_run.txt`): ruka 4 G 1 195 proti 1 608 (−413), plant +2 870; mapa v jeho čtení 238 proti 341 (−104), plant +711, ale jeho stroj třetí → I227 rozšířené: uvnitř nul, na mapě kontrola padá na identitě vnořených strojů
-- `wheel_vm` na známé odpovědi (`data/wheel_vm_known_run.txt`, `data/wheel_vm_known_overlap_run.txt`): oprava hlavičky A 0,37 → 0,70; díry prstence 4 (místa 10 a 17) dělaly plant C z 20 % vadný; `find` na prstenci ven, 132 192 z 347 004 programů patra 1 (38,1 %); přebytek A 3., B 7., C 4., zpět 0,44 / 0,30 / 0,11, C bez počátku → I230 slabé, víc losů běží
-- zobáčky × sekce (`data/beak_window_words_run.txt`, `data/beak_window_items_run.txt`): kontrola neprošla (plant z 1,95 a 2,63); `qo-` slova lázní na U3 z +2,06, rank 1 ze 73 → I231 nerozhodnuto
-- `q` ↔ čtvrtina (`data/q_quarter_sign_run.txt`): (a) z −1,6 / −6,5 / −7,7, (b) v písmenech bez periody 17, (c) `-y` 1,59 / 1,68 / 1,78×, `-e` nic → I232 nepodpořeno, `qo-` po `-y` je hláska `y`
-- začátky slov z prstence 1 (`data/word_start_ring_run.txt`, `_likelihood_run.txt`, `_beaks_run.txt`): z −1,8 / −1,3 / −2,0; prstenec 3 stejně dobrý; okna za zobáčky z nejvýš 1,51; kontrola neprošla → I233 slabé / proti
-- vazba `-y` → `qo-` po stránkách (`data/qo_after_y_pages_run.txt`): z −2,2 / −0,46 / −0,28, plant z 0,98 → I234 uniformní v mezích vzorkování, slabé
+- útok se známým textem na mapu (`data/results/2026-10-26_rosette_known_text/rosette_known_text_run.txt`): mapa 61 popisků proti max nul 62 / 68 (excess −7), první znak jako klíč 48 proti 56 / 59 (−11), tolerance 0 −5 / −1, přísný stroj −3 / 0; `ddss{sh}x` proveditelné při 340 z 340; obrácené hledání cesty (`data/results/2026-10-26_rosette_path_reverse_free/rosette_path_reverse_free_run.txt`) −7,4 / −12,2 / −7,4, cesta −12,6; římské číslo (`data/results/2026-10-26_rosette_roman_read/rosette_roman_read_run.txt`) při 2 z 340 nastavení, nula 0 až 330 → I229: uvnitř nul, ale stroje bez kroku přes jiný prstenec, teorii netestuje; substituce po kroku kola zastavená (84 % kusů je znak řady)
+- popisky vlnou 1 (`data/results/2026-10-26_label_readback/2026-10-26_label_readback_floor/label_readback_floor_run.txt`, `data/results/2026-10-26_label_readback/2026-10-26_label_readback_fRos_floor/label_readback_fRos_floor_run.txt`): ruka 4 G 1 195 proti 1 608 (−413), plant +2 870; mapa v jeho čtení 238 proti 341 (−104), plant +711, ale jeho stroj třetí → I227 rozšířené: uvnitř nul, na mapě kontrola padá na identitě vnořených strojů
+- `wheel_vm` na známé odpovědi (`data/wheel_vm_known_run.txt`, `data/results/2026-10-26_wheel_vm_known_overlap/wheel_vm_known_overlap_run.txt`): oprava hlavičky A 0,37 → 0,70; díry prstence 4 (místa 10 a 17) dělaly plant C z 20 % vadný; `find` na prstenci ven, 132 192 z 347 004 programů patra 1 (38,1 %); přebytek A 3., B 7., C 4., zpět 0,44 / 0,30 / 0,11, C bez počátku → I230 slabé, víc losů běží
+- zobáčky × sekce (`data/results/2026-10-26_beak_window_words/beak_window_words_run.txt`, `data/results/2026-10-26_beak_window_words/2026-10-26_beak_window_items/beak_window_items_run.txt`): kontrola neprošla (plant z 1,95 a 2,63); `qo-` slova lázní na U3 z +2,06, rank 1 ze 73 → I231 nerozhodnuto
+- `q` ↔ čtvrtina (`data/results/2026-10-26_q_quarter_sign/q_quarter_sign_run.txt`): (a) z −1,6 / −6,5 / −7,7, (b) v písmenech bez periody 17, (c) `-y` 1,59 / 1,68 / 1,78×, `-e` nic → I232 nepodpořeno, `qo-` po `-y` je hláska `y`
+- začátky slov z prstence 1 (`data/results/2026-10-26_word_start_ring/word_start_ring_run.txt`, `_likelihood_run.txt`, `_beaks_run.txt`): z −1,8 / −1,3 / −2,0; prstenec 3 stejně dobrý; okna za zobáčky z nejvýš 1,51; kontrola neprošla → I233 slabé / proti
+- vazba `-y` → `qo-` po stránkách (`data/results/2026-10-26_qo_after_y_pages/qo_after_y_pages_run.txt`): z −2,2 / −0,46 / −0,28, plant z 0,98 → I234 uniformní v mezích vzorkování, slabé
 - pozorování: `q` na kole jen v `qokar` (prstenec 1, 222,3°), v knize 5 434 z 39 008 slov (13,9 %); f76r.3 `qo-` po `-y` třikrát, přetržené po `-d` → I235; žádný prstenec nemá všech 17 znaků řady → I236; ciferník mapy 8 nápisů po 45° (jeho čtení) → I237
 - → večer zúžil hlavně stroje: záměna přiloženým kolem a `find` na prstenci jsou ven podmínkou, ne měřením; statistiky kolem `q` a zobáčků bez prošlé kontroly nic nerozhodly, `q` z `qokar` zůstává kotvou pro síto
 
 ### 27. 10. 18:49 · Vlna 2 geometrického hledání, fáze B, B2, C2 (geo_readback2_floor; zápis Claude)
 
-- fáze B (`data/geo_readback2_run.txt`): P-C jako pravděpodobnost nula ve skóre; 68 % strojů 2aq na −inf na pravém kole, až 92 % na rozdaném; tři ze čtyř kontrol nan → FAIL, čtení zpět 0,37 → nevyhodnotitelné
+- fáze B (`data/results/2026-10-27_geo_readback2/geo_readback2_run.txt`): P-C jako pravděpodobnost nula ve skóre; 68 % strojů 2aq na −inf na pravém kole, až 92 % na rozdaném; tři ze čtyř kontrol nan → FAIL, čtení zpět 0,37 → nevyhodnotitelné
 - kotva (RemoteFox 27. 10.: „beru q jako úkon teď, 66 jako tabulku zatím ne“): 2aq 307 152 z 734 832, `q` = skok na `qokar`, rozdaná kola jen ta, kde dávka `qokar` vybere (10, f66r 20); podlaha z pěti Timmů pod kotvou medián +9,5, 90 % +124,5, nejvýš +722,9 bitu
-- B2 pod d0e4b037 (`data/geo_readback2b2_run.txt`): 4 z 5; u plantA2 vyhrál týž stroj s nití (zpět 0,992), pravý 213., mezera 1 647,6 bitu; příčina: `Wheel.write_cell` píše `psis[0]` (čára niti); pod 5ad18b1c (`data/geo_readback2b2_floor2_run.txt`) 5 z 5
+- B2 pod d0e4b037 (`data/results/2026-10-27_geo_readback2/2026-10-27_geo_readback2b2/geo_readback2b2_run.txt`): 4 z 5; u plantA2 vyhrál týž stroj s nití (zpět 0,992), pravý 213., mezera 1 647,6 bitu; příčina: `Wheel.write_cell` píše `psis[0]` (čára niti); pod 5ad18b1c (`data/results/2026-10-27_geo_readback2/2026-10-27_geo_readback2b2_floor2/geo_readback2b2_floor2_run.txt`) 5 z 5
 - planty: excess +2 043 / +1 876 / +1 141, nad podlahou +1 993 / +1 826 / +1 091, zpět 0,42 / 0,35 / 0,47; Timm vynechaný −859 až −255,5
-- C2 f66r (`data/geo_readback2c2_run.txt`): G wheel 331,7 / max nul 996,8, signs 314,4 / 316,5, lines 209,1 / 289,3; excess −665,1, nad podlahou −715,1, pravé kolo 21. z 21; nejlepší `letter beak after step cipherclass T34 out alt31`, read 0,71; verdikt weak (síla nan)
+- C2 f66r (`data/results/2026-10-27_geo_readback2c2/geo_readback2c2_run.txt`): G wheel 331,7 / max nul 996,8, signs 314,4 / 316,5, lines 209,1 / 289,3; excess −665,1, nad podlahou −715,1, pravé kolo 21. z 21; nejlepší `letter beak after step cipherclass T34 out alt31`, read 0,71; verdikt weak (síla nan)
 - síla z fáze A (bez kotvy): 2 299 plantů 2a, jejichž stroj píše `q`, nad 302 z 540 tříd, práh 2 062,3 bitu; „ne“ 105, pod rozlišením 197
 - → f66r ani pod kotvou `q` nepřečtena, slabé (I238); zbývá síla pod kotvou, pravítko jako samostatný písař (vlna 3), 2b bez verdiktu
 
@@ -514,7 +514,7 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - jump_map: spouštěč lifty `sh` proti `q` r −0,52 / −0,48 / −0,30; `q` za sebou proti nule švu 0,35 / 1,16 / 1,19×; skok `q` z 0,637 / 0,315 / −0,051 (síla 0,04 / 0,13 / 0,09), `sh` −0,398 / −1,464 / −3,055; K1 q 4,24, `sh` 4,405; `so` `dk` `ot` `pch` K1 FAIL → text skok nepotvrzuje (I243)
 - bench_switch pod kanonem `sh` = s|r|d|y z `box.sources`: mark 24 z 0,571 / 1,045 / 0,162 (síla 1,00), mark any 0,233 / 1,255 / −1,359 (0,98 / 0,96 / 0,87) → ne; canon any 0,657 / 1,071 / −1,638 (0,44 / 0,78 / 0,19) → slabé (dřív nerozhodnuto); canon 24 K1 FAIL
 - icount_instruction pod týmž kanonem: E a K beze změny (I239); prstenec z −1,051 / −0,503 / 3,679, síla 0,90 / 0,93 / 1,00; posun −1,76 / −1,07 / 1,647, plant kroku 0,27 FAIL → I240 verdikt stejný
-- → I242 slabé, I243 slabé (sh ≠ q), I241 opraveno (canon slabé), I240 nová čísla; I238 se přepočítává (kontroly vlny 2 5/5, `data/geo_readback2c_controls_run.txt`)
+- → I242 slabé, I243 slabé (sh ≠ q), I241 opraveno (canon slabé), I240 nová čísla; I238 se přepočítává (kontroly vlny 2 5/5, `data/results/2026-10-27_geo_readback2/2026-10-28_geo_readback2c_controls/geo_readback2c_controls_run.txt`)
 
 ### 28. 10. 19:37 · Vlny 2 a 3 geometrického hledání na f66r pod kanonem `sh`+`y`, síla pod kotvou a osa qonly (geo_readback2_floor, geo_readback3_floor; zápis Claude)
 
@@ -542,5 +542,5 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - kontroly 5/5: planty nad rozdanými koly nejhůř +203,4, nad podlahou + 50 +571,3 / +153,5 / +718,6, zpět nejhůř 0,365; Timm vynechaný nejvýš −275,5
 - f66r 2aq4: G wheel 238,1 proti max 755,1, signs 219,6 / 290,5, lines 194,6 / 271,2; excess −517,0, nad podlahou −567,0, rank 21, kandidát 0; nejlepší `letter ruler after step cipherclass T4 in 4 out alt31`, read 0,95; předpověď „f66r uvnitř nul“ sedí
 - síla pod kotvou (2 520 plantů, T + 50 = 1 379,3): qonly `q` i `piece` „ne“ 11 / pod rozlišením 241 (10 z 11 jednotka `verbose`); tvar × kus: pravítko po / před / celé 0,00 / 0,00 / 0,14, nit celé 0,89, zobáček celé 1,00; od vstupu 2 rozlišeno v 248 z 252 tříd (planty 2 495 z 2 520)
-- srovnání se vstupem na řadě (I238, `data/geo_readback2d_run.txt`): −707 / −757, „ne“ 86 z 306, planty nad podlahou +1 092 až +1 947
+- srovnání se vstupem na řadě (I238, `data/results/2026-10-27_geo_readback2/2026-10-28_geo_readback2d/geo_readback2d_run.txt`): −707 / −757, „ne“ 86 z 306, planty nad podlahou +1 092 až +1 947
 - → I246 slabé (vstup 4 ve vlně 2: „ne“ jen v 11 z 252 tříd); vlna 3 se vstupem 4 (3aq4) běží; T120 otevřená

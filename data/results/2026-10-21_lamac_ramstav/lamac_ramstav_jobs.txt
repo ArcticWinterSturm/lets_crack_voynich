@@ -1,0 +1,33 @@
+# lamac_ramstav.py cap1 (frame = state, core = content); latin done (data/lamac_ramstav_check_run.txt, data/lamac_ramstav_cap1_latin_run.txt)
+# checks first in every language, then the manuscript (castilian's manuscript ran as a try: data/lamac_ramstav_cap1_castilian_run.txt, read it once its checks pass); cap2, unit and frame fail the check
+ramstav: --check --check-part plant30 --variant cap1 --lang castilian --job ramstav_check_cap1_castilian_plant30
+ramstav: --check --check-part plant50 --variant cap1 --lang castilian --job ramstav_check_cap1_castilian_plant50
+ramstav: --check --check-part shuffled --variant cap1 --lang castilian --job ramstav_check_cap1_castilian_shuffled
+ramstav: --check --check-part plant30 --variant cap1 --lang enhg --job ramstav_check_cap1_enhg_plant30
+ramstav: --check --check-part plant50 --variant cap1 --lang enhg --job ramstav_check_cap1_enhg_plant50
+ramstav: --check --check-part shuffled --variant cap1 --lang enhg --job ramstav_check_cap1_enhg_shuffled
+ramstav: --check --check-part plant30 --variant cap1 --lang frm --job ramstav_check_cap1_frm_plant30
+ramstav: --check --check-part plant50 --variant cap1 --lang frm --job ramstav_check_cap1_frm_plant50
+ramstav: --check --check-part shuffled --variant cap1 --lang frm --job ramstav_check_cap1_frm_shuffled
+ramstav: --check --check-part plant30 --variant cap1 --lang italianmed --job ramstav_check_cap1_italianmed_plant30
+ramstav: --check --check-part plant50 --variant cap1 --lang italianmed --job ramstav_check_cap1_italianmed_plant50
+ramstav: --check --check-part shuffled --variant cap1 --lang italianmed --job ramstav_check_cap1_italianmed_shuffled
+ramstav: --check --check-part plant30 --variant cap1 --lang me --job ramstav_check_cap1_me_plant30
+ramstav: --check --check-part plant50 --variant cap1 --lang me --job ramstav_check_cap1_me_plant50
+ramstav: --check --check-part shuffled --variant cap1 --lang me --job ramstav_check_cap1_me_shuffled
+ramstav: --check --check-part plant30 --variant cap1 --lang mhg --job ramstav_check_cap1_mhg_plant30
+ramstav: --check --check-part plant50 --variant cap1 --lang mhg --job ramstav_check_cap1_mhg_plant50
+ramstav: --check --check-part shuffled --variant cap1 --lang mhg --job ramstav_check_cap1_mhg_shuffled
+ramstav: --check --check-part plant30 --variant cap1 --lang occitan --job ramstav_check_cap1_occitan_plant30
+ramstav: --check --check-part plant50 --variant cap1 --lang occitan --job ramstav_check_cap1_occitan_plant50
+ramstav: --check --check-part shuffled --variant cap1 --lang occitan --job ramstav_check_cap1_occitan_shuffled
+ramstav: --check --check-part plant30 --variant cap1 --lang oldczech --job ramstav_check_cap1_oldczech_plant30
+ramstav: --check --check-part plant50 --variant cap1 --lang oldczech --job ramstav_check_cap1_oldczech_plant50
+ramstav: --check --check-part shuffled --variant cap1 --lang oldczech --job ramstav_check_cap1_oldczech_shuffled
+ramstav: --variant cap1 --lang enhg --job ramstav_cap1_enhg
+ramstav: --variant cap1 --lang frm --job ramstav_cap1_frm
+ramstav: --variant cap1 --lang italianmed --job ramstav_cap1_italianmed
+ramstav: --variant cap1 --lang me --job ramstav_cap1_me
+ramstav: --variant cap1 --lang mhg --job ramstav_cap1_mhg
+ramstav: --variant cap1 --lang occitan --job ramstav_cap1_occitan
+ramstav: --variant cap1 --lang oldczech --job ramstav_cap1_oldczech

@@ -1,0 +1,29 @@
+# 2026-10-11 wheel_as_manual_figures
+
+```toml
+jmeno = "wheel_as_manual_figures"
+datum = 2026-10-11
+datum_zdroj = "git: commit 47604c6f, který přidal nejstarší soubor"
+rodina = ""
+co = "Eight pictures for trial 27 of the working page: what the wheel of f57v shows of seven regularities of the text, and the count of every one of them on the items of the wheel."
+otazka = "Seven agents each looked on the wheel for one measured regularity of the text (the extra sign at the start of a line, the first line of a paragraph, the end of a line, the tall signs, the counts of e, the build of a word, what the seam leaves out). What of it stands on the wheel, item by item?"
+mira = "nezapsáno"
+nula = "nezapsáno"
+kontrola = "nezapsáno"
+skript = "scripts/wheel_as_manual_figures.py"
+skripty = ["scripts/wheel_as_manual_figures.py"]
+commit = "47604c6f"
+verdikt = ""
+vysledek = "nezapsáno"
+zdroj_vysledku = ""
+fakta = []
+soubory = ["wheel_as_manual_figures_run.txt"]
+data_v_gitu = true
+vyplneno = "auto, výsledek nezapsán"
+```
+
+Eight pictures for trial 27 of the working page: what the wheel of f57v shows of seven regularities of the text, and the count of every one of them on the items of the wheel.
+
+Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+
+Soubory: [wheel_as_manual_figures_run.txt](wheel_as_manual_figures_run.txt).

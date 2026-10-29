@@ -2,7 +2,7 @@
 
 > !! **Část o konci řádku je od 5. 10. odpoledne překonaná** ([Konec řádku: `m`, `ly`, `ry`](konec_radku_m.md)). Kontroly, které tu jsou popsané, byly podle recenze špatně a jsou opravené: „opravitelných“ posledních slov je 17,7 % a předposledních 4,7 % (tady 15,7 a 3,5). Že se na konci řádku znak přidává nebo zaměňuje, z počtů rozhodnout nejde.
 
-Tři otázky, které zbyly po 4. 10. 2026: co říká místo slova v řádku o slově samém, jestli se na konci řádku se slovem něco dělá (jako se na začátku přidává znak navíc), a jestli signál v testu mřížky na rozděleném textu je něco víc než místo slova v řádku. Měřeno 4. a 5. 10. 2026, skript `scripts/archive/analysis/line_unit.py`, výpis `data/line_unit_run.txt`. Čtyři korpusy podle [stránky o korpusech](../system/korpusy.md) (jak je psán, očištěný, opatrně rozdělený, volně rozdělený), text odstavců, ruce 1, 2 a 3.
+Tři otázky, které zbyly po 4. 10. 2026: co říká místo slova v řádku o slově samém, jestli se na konci řádku se slovem něco dělá (jako se na začátku přidává znak navíc), a jestli signál v testu mřížky na rozděleném textu je něco víc než místo slova v řádku. Měřeno 4. a 5. 10. 2026, skript `scripts/archive/analysis/line_unit.py`, výpis `data/results/2026-10-05_line_unit/line_unit_run.txt`. Čtyři korpusy podle [stránky o korpusech](../system/korpusy.md) (jak je psán, očištěný, opatrně rozdělený, volně rozdělený), text odstavců, ruce 1, 2 a 3.
 
 ## Krátce
 
@@ -138,9 +138,9 @@ Co ta zbylá slova jsou: v očištěném korpusu je mezi posledními slovy psan�
 
 ## 3. Kontrola k testu mřížky
 
-Test periody (`scripts/grille_test.py`) hledá velikost bloku N, při které se vazba mezi předním kusem jednoho slova a zadním kusem slova o 1 až 12 míst vedle opakuje na stejných místech bloku. Na rozděleném textu ukázal u rukou 2 a 3 signál 9 až 17 odchylek s nejlepší velikostí 8 až 9, když bloky začínají od druhého slova řádku (`data/recheck/grille_test_*.txt`). Řádek má kolem deseti slov, takže blok té velikosti je skoro řádek a místo v bloku je skoro místo v řádku.
+Test periody (`scripts/grille_test.py`) hledá velikost bloku N, při které se vazba mezi předním kusem jednoho slova a zadním kusem slova o 1 až 12 míst vedle opakuje na stejných místech bloku. Na rozděleném textu ukázal u rukou 2 a 3 signál 9 až 17 odchylek s nejlepší velikostí 8 až 9, když bloky začínají od druhého slova řádku (`data/results/2026-10-04_recheck/grille_test_*.txt`). Řádek má kolem deseti slov, takže blok té velikosti je skoro řádek a místo v bloku je skoro místo v řádku.
 
-Tady se stejná statistika (stejné funkce, N od 8 do 100) měří proti pěti zamícháním, která drží čím dál víc. Slova se rozdávají jen mezi místy se stejným klíčem; 30 zamíchání pro každé. Mezipaměť `data/grille_test_*.jsonl` se nečte ani nepíše, všechno se počítá znovu z textu (`unglued.read_as_manuscript`). Čísla rukopisu se shodují s `data/recheck/` (ruka 2 opatrně: N 71, 15,1; volně: N 9, 12,6; ruka 3 volně: N 8, 17,1).
+Tady se stejná statistika (stejné funkce, N od 8 do 100) měří proti pěti zamícháním, která drží čím dál víc. Slova se rozdávají jen mezi místy se stejným klíčem; 30 zamíchání pro každé. Mezipaměť `data/grille_test_*.jsonl` se nečte ani nepíše, všechno se počítá znovu z textu (`unglued.read_as_manuscript`). Čísla rukopisu se shodují s `data/results/2026-10-04_recheck/` (ruka 2 opatrně: N 71, 15,1; volně: N 9, 12,6; ruka 3 volně: N 8, 17,1).
 
 Bloky od druhého slova řádku, nejvyšší hodnota přes N 8 až 12. U každého zamíchání průměr ± rozptyl a v závorce, o kolik odchylek nad ním rukopis stojí:
 

@@ -4,7 +4,10 @@ Inventory of data/ for the D0 reorganisation: one [[soubor]] per top-level file,
 Reads the main repo (data/, scripts/, tests/, docs) and writes data_manifest.toml plus stats.json for the summary.
 Does not open the contents of checkpoints/ or pool/ (only counts their entries).
 
-Usage: python3 data_manifest.py <repo> <out_dir>
+Files of a pool wave that still runs (--hold, a regex on the name) and files changed after a moment (--hold-since)
+stay where they are.
+
+Usage: python3 data_manifest.py <repo> <out_dir> [--hold REGEX ...] [--hold-since 2026-10-29T15:40]
 """
 
 from __future__ import annotations
@@ -16,19 +19,20 @@ import sys
 import json
 import fnmatch
 import tomllib
+import argparse
+import datetime
 import subprocess
 from pathlib import Path
 from collections import defaultdict
 
-REPO = Path(sys.argv[1]).resolve()
-OUT = Path(sys.argv[2]).resolve()
-DATA = REPO / "data"
+REPO = OUT = DATA = Path()
 
 LANG_TEXTS = re.compile(r"^(arabic|basque|catalan|czech|finnish|german|hebrew|hungarian|italian|latin|occitan|spanish)(_[a-z]+)?(\.html)?\.txt$")
 POOL_SNAPSHOT = re.compile(
     r"^(inflight(_msgs)?_\d{4}|dlq(_before_retry|_retry|_poison)?_\d{4}|obchuzka_\d{4}|commands_\d{4}|refetch(_merge\d+)?_\d{4}"
     r"|purge_.*|add_.*_\d{4}|collect_\d{4}_.*|peek_\d{4}|l2x_inflight|p2v2_new_\d{4}|surv_[a-z]_\d{4})\.(txt|lst|list)$"
 )
+DASHBOARD_PREVIEW = re.compile(r"^(lamac_dashboard_.*preview.*\.(html|png)|dashboard_schema_check\.png)$")
 POOL_STATE = re.compile(r"^(lamac_dashboard.*|lamac_floors\.json|results_log\.jsonl|lamac_jobs_.*\.txt)$")
 JOB_LIST = re.compile(r"(_jobs\.txt|_part_\d+|_parts\.txt|_tries\d*\.txt)$")
 RUN_TAIL = re.compile(r"_run(_[a-z0-9_]+|\d+)?$")
@@ -56,10 +60,11 @@ FOLDERS = {
     "diag_lost_messages": ("pool", "zahodit", "jednorázová diagnostika ztracených zpráv (provoz)"),
     "lamac_ramstav_shift_parts": ("job_list", "zustava", "díly job listu ramstav shift"),
     "kostra_purge_20261018": ("pool", "zahodit", "záznam purge fronty 18. 10. (v .gitignore)"),
+    "kolo_pomucka_2026-10-09": ("input", "zustava", "pracovní složka agentů 9. 10. (skripty, výpisy, oponentury); statický vstup, zůstává v gitu"),
     "kostra_p2v4_try": ("pool", "zustava", "try výsledky kostra p2v4"),
     ".ruff_cache": ("odpad", "zahodit", "cache ruff"),
-    "cut_cache": ("cache", "cache/cut_cache/", "mezipaměť řezů (v .gitignore)"),
-    "kostra_canon_sh_cache": ("cache", "cache/kostra_canon_sh_cache/", "mezipaměť kostry"),
+    "cut_cache": ("cache", "zustava", "mezipaměť řezů (v .gitignore)"),
+    "kostra_canon_sh_cache": ("cache", "zustava", "mezipaměť kostry"),
     "period": ("input", "zustava", "dobové korpusy (box.sources.paths.PERIOD, datový balík poolu)"),
     "corpus": ("input", "zustava", "tokens.tsv z ZL (box.sources.paths.TOKENS, datový balík poolu)"),
     "metrics": ("input", "zustava", "texty pro míry (datový balík poolu)"),
@@ -84,6 +89,9 @@ TOKEN = re.compile(r"[\w./-]+")
 WRITE_LINE = re.compile(
     r"(>{1,2}\s*\S*%s|['\"]\s*,\s*['\"][wa]b?\+?['\"]|\bmode\s*=\s*['\"][wa]|write_text|write_bytes|savefig|to_csv|json\.dump\b|\.dump\(|"
     r"--out|\bout\w*\s*=|\bOUT\w*\s*=|output\w*\s*=|OUTPUT\w*\s*=|\.write\(|print\(.*file=)"
+)
+GENERIC_WRITER = re.compile(
+    r"write_text|write_bytes|savefig|to_csv|json\.dump|\.dump\(|['\"][wa]b?\+?['\"]|mode\s*=\s*['\"][wa]|\b(out|OUT)\w*\s*=|--out"
 )
 READ_LINE = re.compile(r"(open\(|read_text|read_bytes|loadtxt|read_csv|json\.load|tomllib\.load|\.load\(|readlines|csv\.reader|exists\(|\bfor\b.*\bin\b|iterdir|glob|Path\()")
 
@@ -124,6 +132,8 @@ class Script:
         self.doc_lines = self.docstring_lines()
         self.tokens = set(TOKEN.findall(self.text))
         self.globs = self.literal_globs()
+        self.fstring_reads = self.reading_fstrings()
+        self.module_constants = self.string_constants_of_module()
 
     def docstring_lines(self) -> set[int]:
         try:
@@ -143,6 +153,51 @@ class Script:
             return []
         patterns = re.findall(r"glob\(\s*['\"]([^'\"{}]+)['\"]", self.text)
         return [p for p in patterns if "/" not in p and len(re.sub(r"[*?\[\].]", "", p.split("*")[0])) >= 4]
+
+    def reading_fstrings(self) -> list[re.Pattern]:
+        """
+        F-strings of live code on a line that reads (READ_LINE, no writer), as a regex with every {…} a name part:
+        f"{files}_controls_jobs.txt" read by a test is a reader the token scan does not see.
+        """
+        if self.rel.startswith(("scripts/archive/", "tests/archive/", "scripts/tools/refaktor/")):
+            return []
+        try:
+            tree = ast.parse(self.text)
+        except SyntaxError:
+            return []
+        found = []
+        for node in ast.walk(tree):
+            if not isinstance(node, ast.JoinedStr):
+                continue
+            literal = "".join(v.value for v in node.values if isinstance(v, ast.Constant))
+            line = self.lines[node.lineno - 1]
+            if len(re.sub(r"\W", "", literal)) < 6 or not READ_LINE.search(line) or GENERIC_WRITER.search(line):
+                continue
+            parts = [re.escape(v.value) if isinstance(v, ast.Constant) else "[^/]*" for v in node.values]
+            found.append(re.compile(r"(?:.*/)?" + "".join(parts) + "$"))
+        return found
+
+    def string_constants_of_module(self) -> dict[str, set[str]]:
+        """UPPER_CASE module-level names -> the strings in their value (INPUT4_JOBS = {"power": "x_jobs.txt"})."""
+        try:
+            tree = ast.parse(self.text)
+        except SyntaxError:
+            return {}
+        found = {}
+        for node in tree.body:
+            if isinstance(node, ast.Assign) and len(node.targets) == 1 and isinstance(node.targets[0], ast.Name):
+                name = node.targets[0].id
+                strings = {n.value for n in ast.walk(node.value) if isinstance(n, ast.Constant) and isinstance(n.value, str)}
+                if name.isupper() and strings:
+                    found[name] = strings
+        return found
+
+    def uses_constant(self, module: str, constant: str) -> bool:
+        """`alias.CONSTANT` after importing `module` (as anything), or `from module import CONSTANT`."""
+        alias = re.search(r"^\s*import\s+(?:[\w.]+\.)?%s(?:\s+as\s+(\w+))?\s*$" % re.escape(module), self.text, re.M)
+        if alias and re.search(r"\b%s\.%s\b" % (re.escape(alias.group(1) or module), constant), self.text):
+            return True
+        return bool(re.search(r"^\s*from\s+(?:[\w.]+\.)?%s\s+import\s+[^\n]*\b%s\b" % (re.escape(module), constant), self.text, re.M))
 
     def mentions(self, name: str) -> bool:
         return name in self.tokens or f"data/{name}" in self.tokens or any(t.endswith(f"/data/{name}") for t in self.tokens if t.endswith(name))
@@ -294,13 +349,25 @@ def script_by_name(name: str, script_stems: dict[str, str]) -> str:
 
 
 def main() -> None:
+    global REPO, OUT, DATA
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("repo", type=Path)
+    parser.add_argument("out", type=Path)
+    parser.add_argument("--hold", action="append", default=[], help="regex on a top-level name that stays in place")
+    parser.add_argument("--hold-since", type=datetime.datetime.fromisoformat, help="files changed after it stay")
+    arguments = parser.parse_args()
+    REPO, OUT = arguments.repo.resolve(), arguments.out.resolve()
+    DATA = REPO / "data"
     OUT.mkdir(parents=True, exist_ok=True)
     global ROOT_COMMIT
     ROOT_COMMIT = git("rev-list", "--max-parents=0", "--abbrev-commit", "HEAD").split()[-1]
     added, changed = history()
     tracked = set(git("ls-files", "data").splitlines())
     scripts = load_scripts()
-    script_stems = {Path(s.rel).stem: s.rel for s in scripts if s.rel.startswith("scripts/") and "/" not in s.rel[len("scripts/"):]}
+    live = [s for s in scripts if not s.rel.startswith(("scripts/archive/", "tests/archive/", "scripts/tools/refaktor/"))]
+    archived = [s for s in scripts if s.rel.startswith("scripts/archive/")]
+    script_stems = {Path(s.rel).stem: s.rel for s in archived}
+    script_stems |= {Path(s.rel).stem: s.rel for s in scripts if s.rel.startswith("scripts/") and "/" not in s.rel[len("scripts/"):]}
     top_files = sorted(p.name for p in DATA.iterdir() if p.is_file() and not p.is_symlink())
     top_dirs = sorted(p.name for p in DATA.iterdir() if p.is_dir())
     ignored = gitignored([f"data/{n}" for n in top_files] + [f"data/{d}/" for d in top_dirs])
@@ -343,7 +410,7 @@ def main() -> None:
             rec["commit"] = ""
             rec["datum"] = __import__("datetime").date.fromtimestamp(path.stat().st_mtime).isoformat()
             rec["datum_zdroj"] = "mtime"
-        writers, readers, docs, glob_readers = [], [], [], []
+        writers, readers, docs, glob_readers, fstring_readers, constant_readers = [], [], [], [], [], []
         for s in scripts:
             if s.mentions(name):
                 roles = s.roles(name)
@@ -355,6 +422,12 @@ def main() -> None:
                     docs.append(s.rel)
             for pattern in s.glob_reads(name):
                 glob_readers.append(f"{s.rel} (glob {pattern})")
+            if any(pattern.match(name) for pattern in s.fstring_reads):
+                fstring_readers.append(s.rel)
+            for constant, strings in s.module_constants.items():
+                if name in strings:
+                    module = Path(s.rel).stem
+                    constant_readers += [f"{u.rel} ({module}.{constant})" for u in live if u is not s and u.uses_constant(module, constant)]
         by_name = script_by_name(name, script_stems)
         if writers:
             producer, source = writers[0], "kod" if len(writers) == 1 else "kod (více: " + ", ".join(writers[1:]) + ")"
@@ -369,6 +442,8 @@ def main() -> None:
                 glob_readers.append(f"data/{job_file} (argument úlohy)")
         own = set(writers) | {producer}
         rec["ctenari"] = sorted(set(r for r in readers if r not in own)) + sorted(glob_readers)
+        rec["ctenari"] += sorted(f"{r} (f-string)" for r in set(fstring_readers) - own - set(readers))
+        rec["ctenari"] += sorted(set(constant_readers))
         rec["cte_sam_zapisovatel"] = any(r in own for r in readers)
         rec["zminky_docstring"] = len(docs)
         rec["fakta"] = sorted({code for code, text in facts if re.search(r"(?<![\w.-])(?:data/)?%s(?![\w.-])" % re.escape(name), text)}, key=lambda c: (c[0], int(re.sub(r"\D", "", c) or 0), c))
@@ -381,8 +456,12 @@ def main() -> None:
         rec["skupina"] = group_of(name)
         records.append(rec)
 
+    hold_since = arguments.hold_since.timestamp() if arguments.hold_since else float("inf")
     for rec in records:
         classify(rec)
+        if any(re.search(pattern, rec["jmeno"]) for pattern in arguments.hold) or (DATA / rec["jmeno"]).stat().st_mtime > hold_since:
+            rec["hold"] = True
+            rec["poznamka"] = "; ".join(x for x in (rec["poznamka"], "běžící vlna nebo nový od snímku: nepřesouvá se") if x)
     assign_families(records, fams)
     assign_targets(records)
     folders = folder_records(top_dirs, tracked, added, changed, scripts, links, facts, ignored)
@@ -405,7 +484,10 @@ def classify(rec: dict) -> None:
     elif POOL_STATE.match(name):
         druh = "pool"
         note.append("stav provozu poolu, píše ho provozní kód")
-    elif name.startswith("pytest_"):
+    elif DASHBOARD_PREVIEW.match(name):
+        druh = "pool"
+        note.append("náhled dashboardu poolu (provoz)")
+    elif name.startswith("pytest_") and not name.startswith("pytest_durations"):
         druh = "odpad"
         note.append("výpis běhu testů")
     elif name.endswith(".err"):
@@ -433,7 +515,7 @@ def classify(rec: dict) -> None:
 
 
 def assign_families(records: list[dict], fams: list) -> None:
-    movable = [r for r in records if r["druh"] in ("vysledek", "err", "job_list") and not r["ctenari"]]
+    movable = [r for r in records if r["druh"] in ("vysledek", "err", "job_list") and not r["ctenari"] and not r.get("hold")]
     for rec in movable:
         group = rec["skupina"]
         rec["rodina"] = next((fid for fid, pattern in fams if pattern.match(group + "_")), "")
@@ -470,18 +552,16 @@ def assign_targets(records: list[dict]) -> None:
             family_date[family] = min(family_date.get(family, "9999"), date)
     for rec in records:
         druh = rec["druh"]
-        if "rodina" in rec:
+        if rec.get("hold"):
+            rec["cil"] = "zustava"
+        elif "rodina" in rec:
             leaf = f"{leaf_date[(rec['rodina'], rec['skupina'])]}_{rec['skupina']}/"
             wrapper = f"results/{family_date[rec['rodina']]}_{rec['rodina']}/" if rec["rodina"] else ""
             rec["cil"] = (wrapper if rec["skupina"] == rec["rodina"] else wrapper + leaf) if wrapper else f"results/{leaf}"
         elif druh == "pool":
-            rec["cil"] = "zahodit" if POOL_SNAPSHOT.match(rec["jmeno"]) else "zustava"
+            rec["cil"] = "zahodit" if POOL_SNAPSHOT.match(rec["jmeno"]) or DASHBOARD_PREVIEW.match(rec["jmeno"]) else "zustava"
         elif druh == "odpad":
             rec["cil"] = "zahodit"
-        elif druh == "cache":
-            rec["cil"] = "cache/"
-        elif druh == "input":
-            rec["cil"] = "zustava" if rec["ctenari"] else "input/"
         else:
             rec["cil"] = "zustava"
         rec.setdefault("rodina", "")
@@ -555,7 +635,9 @@ def write_manifest(records: list[dict], folders: list[dict]) -> None:
     file_fields = ["jmeno", "druh", "cil", "git", "rodina", "skupina", "datum", "datum_zdroj", "commit", "skript", "skript_zdroj", "fakta", "odkazy", "odkazy_rozbije", "ctenari", "velikost", "v_gitu", "poznamka"]
     folder_fields = ["jmeno", "druh", "cil", "git", "datum", "datum_zdroj", "commit", "skript", "fakta", "odkazy", "odkazy_rozbije", "ctenari", "souboru", "velikost", "v_gitu", "poznamka"]
     decide_git(records, folders)
-    lines = [HEADER.strip(), ""]
+    head = git("rev-parse", "--short=8", "HEAD").strip()
+    taken = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
+    lines = [HEADER.strip(), f"# Stav: data/ hlavního stromu na HEAD {head}, {taken}.", ""]
     for rec in records:
         lines.append("[[soubor]]")
         lines += [f"{f} = {toml_value(rec.get(f, ''))}" for f in file_fields]
@@ -574,42 +656,47 @@ INFRA = re.compile(r"rpi5|rfoxstaging|shoggden|bherzet|rfoxplayground|api\.rfox|
 
 
 def decide_git(records: list[dict], folders: list[dict]) -> None:
+    """
+    Out of git goes only what grows or is generated again: results whose leaf is over 1 MB, caches, the pool's
+    state; tracked inputs, job lists and folders staying in place stay tracked, untracked ones stay untracked.
+    A file not yet tracked that names machines does not go in.
+    """
     leaf_size = defaultdict(int)
-    for rec in records:
+    for rec in records + folders:
         if rec["cil"].startswith("results/"):
             leaf_size[rec["cil"]] += rec["velikost"]
     for rec in records:
-        druh, cil = rec["druh"], rec["cil"]
-        if cil.startswith("results/"):
-            rec["git"] = "ano" if leaf_size[cil] <= SMALL else "ne"
-        elif druh == "input" or (druh == "job_list" and cil == "zustava"):
-            rec["git"] = "ano" if rec["velikost"] <= SMALL else "ne"
-        else:
+        if rec["cil"].startswith("results/"):
+            rec["git"] = "ano" if leaf_size[rec["cil"]] <= SMALL else "ne"
+        elif rec["druh"] in ("cache", "pool", "odpad") or rec["cil"] == "zahodit":
             rec["git"] = "ne"
-        if rec["git"] == "ano" and INFRA.search((DATA / rec["jmeno"]).read_text(errors="replace")):
+        else:
+            rec["git"] = "ano" if rec["v_gitu"] else "ne"
+        if rec["git"] == "ano" and not rec["v_gitu"] and INFRA.search((DATA / rec["jmeno"]).read_text(errors="replace")):
             rec["git"] = "ne"
             rec["poznamka"] = "; ".join(x for x in (rec["poznamka"], "obsahuje cesty nebo jména strojů, do veřejného repa ne") if x)
     for rec in folders:
-        if rec["druh"] == "vysledek":
-            rec["git"] = "ano" if rec["velikost"] <= SMALL else "ne"
-        elif rec["druh"] == "input":
-            rec["git"] = "ano" if rec["velikost"] <= SMALL else "ne"
-        else:
+        if rec["cil"].startswith("results/"):
+            rec["git"] = "ano" if leaf_size[rec["cil"]] <= SMALL else "ne"
+        elif rec["druh"] in ("cache", "pool", "odpad") or rec["cil"] == "zahodit":
             rec["git"] = "ne"
+        else:
+            rec["git"] = "ano" if rec["v_gitu"] else "ne"
 
 
 ROOT_COMMIT = ""
 
 HEADER = '''
-# data_manifest.toml: inventura data/ pro reorganizaci (fáze D0, 29. 10. 2026). Nic se podle něj zatím nepřesouvá.
-# Vygenerováno skriptem mimo git (data_manifest.py, kontrola data_manifest_check.py vypisuje samé nuly); ruční opravy jen v poli poznamka.
+# data_manifest.toml: inventura data/ pro reorganizaci (fáze D1: podle ní se přesouvá).
+# Vygenerováno scripts/tools/refaktor/data_manifest.py (kontrola data_manifest_check.py vypisuje samé nuly); ručně se nic neopravuje.
 # [[soubor]] = soubor na toplevelu data/, [[slozka]] = podsložka data/.
 # Pole:
 #   jmeno           jméno souboru (u složky s lomítkem)
 #   druh            input / vysledek / cache / pool / job_list / err / odpad
-#   cil             navržené místo (u složky: kam jde její obsah): results/YYYY-MM-DD_<skupina>/ nebo results/YYYY-MM-DD_<rodina>/YYYY-MM-DD_<skupina>/,
-#                   input/, cache/, zustava (beze změny), zahodit (návrh smazat; rozhoduje RemoteFox)
-#   git             ano / ne: navržený stav v gitu po reorganizaci (výsledková složka do 1 MB, vstup do 1 MB ano)
+#   cil             místo (u složky: kam jde její obsah): results/YYYY-MM-DD_<skupina>/ nebo results/YYYY-MM-DD_<rodina>/YYYY-MM-DD_<skupina>/,
+#                   zustava (beze změny: vstupy, cache, job listy a cokoli se čtenářem, provoz poolu), zahodit (provozní snímek, odpad)
+#   git             ano / ne: stav v gitu po reorganizaci; ven jen co roste nebo se přegenerovává (list results/ nad 1 MB,
+#                   cache, provoz poolu); co zůstává na místě, drží dnešní stav; neverzovaný soubor se jmény strojů dovnitř ne
 #   rodina          obal více běhů: id z docs/rodiny/rodiny.toml (první vzor, který sedí na skupina + "_"),
 #                   jinak série téhož skriptu; prázdné = samostatná složka (rodina s jedinou skupinou se neobaluje)
 #   skupina         výpisy jednoho pokusu (run + err + png + tsv + job list) = jedna listová složka results/
@@ -620,7 +707,8 @@ HEADER = '''
 #   odkazy          markdown odkazy na soubor v .md/.toml mimo site/ a docs/archiv/;
 #                   odkazy_rozbije = kolik z nich jde přes cestu se složkou (holé jméno build_site najde i po přesunu)
 #   ctenari         skripty a testy, které soubor ČTOU (jméno v kódu mimo docstring bez zápisu, literální glob, hodnota volby
-#                   v docstringovém příkazu, argument řádku v job listu); bez výrobce. Jména skládaná za běhu (f-string) nevidí.
+#                   v docstringovém příkazu, argument řádku v job listu, f-string živého kódu na čtecím řádku, modulová
+#                   konstanta, kterou jiný soubor používá jako modul.KONSTANTA); bez výrobce.
 #   velikost        bajty; v_gitu = verzovaný dnes
 '''
 

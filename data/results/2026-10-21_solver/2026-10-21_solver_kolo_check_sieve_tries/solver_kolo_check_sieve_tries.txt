@@ -1,0 +1,10 @@
+try_solver-kolo_20261021T041624_71d4a5 B front 0.3 sieve
+try_solver-kolo_20261021T041625_ed0741 B front 0.5 sieve
+try_solver-kolo_20261021T051505_52586f B front 0.5 sieve
+try_solver-kolo_20261021T051505_bd2215 B front 0.5 sieve
+try_solver-kolo_20261021T051505_bead07 B front 0.5 sieve
+try_solver-kolo_20261021T051506_569d8a B front 0.5 sieve
+try_solver-kolo_20261021T051506_e8fd97 B front 0.5 sieve
+try_solver-kolo_20261021T051506_f82a77 B front 0.5 sieve
+try_solver-kolo_20261021T051506_85a69f B front 0.5 sieve
+try_solver-kolo_20261021T051507_8cf106 B front 0.5 sieve

@@ -1,0 +1,86 @@
+== join of floor 2 parts, measure v2: kostra_p2v2_k4c34copy3wholernearest_g2-4_A, 109 parts, 1958 configurations expected
+   completeness: 109 distinct parts 1..109, all finished, measure v2, 1958 configurations = the shard's list, none duplicated
+
+== controls (plant at k0, 20 pages): plant bits/letter (nulls), margin = lowest null - plant, power
+   vword_e0 seamfwdov60    k0 45: 3.583 (nulls 4.673..4.716), coverage 1.000, margin 1.091, passed, power 1.00 (wrong steps 4.639..4.654), in 1 parts
+   vword_e0 seamfwdov80    k0 38: 3.476 (nulls 4.627..4.716), coverage 1.000, margin 1.151, passed, power 1.00 (wrong steps 4.652..4.671), in 28 parts
+   vword_e0 seamfwdpr60    k0 41: 3.576 (nulls 4.726..4.770), coverage 1.000, margin 1.151, passed, power 1.00 (wrong steps 4.571..4.694), in 2 parts
+   vword_e0 seamrevov100   k0  4: 3.480 (nulls 4.644..4.712), coverage 1.000, margin 1.164, passed, power 1.00 (wrong steps 4.611..4.648), in 27 parts
+   vword_e0 seamrevov60    k0 12: 3.597 (nulls 4.686..4.733), coverage 1.000, margin 1.089, passed, power 1.00 (wrong steps 4.676..4.697), in 12 parts
+   vword_e0 seamrevov80    k0  5: 3.376 (nulls 4.676..4.737), coverage 1.000, margin 1.300, passed, power 1.00 (wrong steps 4.599..4.654), in 4 parts
+   vword_e0 seamrevpr100   k0 44: 3.587 (nulls 4.699..4.767), coverage 1.000, margin 1.113, passed, power 1.00 (wrong steps 4.644..4.688), in 27 parts
+   vword_e0 seamrevpr60    k0 38: 3.588 (nulls 4.673..4.777), coverage 1.000, margin 1.085, passed, power 1.00 (wrong steps 4.585..4.717), in 13 parts
+   vword_e0 seamrevpr80    k0 56: 3.495 (nulls 4.696..4.779), coverage 1.000, margin 1.202, passed, power 1.00 (wrong steps 4.467..4.694), in 3 parts
+
+== per step (all configurations of the step): best real, best of each null, nulls <= real, p
+   vword_e0 k  0: 24 configurations, best vword_e0 k 0 merge_merge_seamfwdov80_strip 4.664 (coverage 0.286), null bests 4.562..4.705, 16 of 19 <= real, p 0.85, gap -0.103
+   vword_e0 k  1: 36 configurations, best vword_e0 k 1 merge_merge_seamfwdov80_strip 5.025 (coverage 0.251), null bests 4.706..4.936, 19 of 19 <= real, p 1.00, gap -0.319
+   vword_e0 k  2: 32 configurations, best vword_e0 k 2 merge_merge_seamfwdov80_strip 5.034 (coverage 0.240), null bests 4.741..4.954, 19 of 19 <= real, p 1.00, gap -0.293
+   vword_e0 k  3: 36 configurations, best vword_e0 k 3 merge_merge_seamfwdov80_strip 5.026 (coverage 0.238), null bests 4.802..4.973, 19 of 19 <= real, p 1.00, gap -0.224
+   vword_e0 k  4: 34 configurations, best vword_e0 k 4 merge_merge_seamfwdov80_strip 5.036 (coverage 0.235), null bests 4.858..4.966, 19 of 19 <= real, p 1.00, gap -0.177
+   vword_e0 k  5: 30 configurations, best vword_e0 k 5 merge_merge_seamfwdov80_strip 5.030 (coverage 0.237), null bests 4.867..4.973, 19 of 19 <= real, p 1.00, gap -0.162
+   vword_e0 k  6: 40 configurations, best vword_e0 k 6 merge_merge_seamfwdov80_strip 5.013 (coverage 0.235), null bests 4.848..4.973, 19 of 19 <= real, p 1.00, gap -0.165
+   vword_e0 k  7: 32 configurations, best vword_e0 k 7 asis_merge_seamfwdov80_strip 5.028 (coverage 0.235), null bests 4.872..4.972, 19 of 19 <= real, p 1.00, gap -0.156
+   vword_e0 k  8: 34 configurations, best vword_e0 k 8 asis_merge_seamfwdov80_strip 5.031 (coverage 0.229), null bests 4.874..4.967, 19 of 19 <= real, p 1.00, gap -0.157
+   vword_e0 k  9: 36 configurations, best vword_e0 k 9 merge_merge_seamfwdov80_strip 5.029 (coverage 0.231), null bests 4.880..4.977, 19 of 19 <= real, p 1.00, gap -0.149
+   vword_e0 k 10: 30 configurations, best vword_e0 k 10 merge_merge_seamfwdov80_strip 5.025 (coverage 0.234), null bests 4.865..4.959, 19 of 19 <= real, p 1.00, gap -0.159
+   vword_e0 k 11: 31 configurations, best vword_e0 k 11 asis_merge_seamfwdov80_strip 5.029 (coverage 0.232), null bests 4.863..4.976, 19 of 19 <= real, p 1.00, gap -0.167
+   vword_e0 k 12: 33 configurations, best vword_e0 k 12 merge_merge_seamfwdov80_strip 5.019 (coverage 0.231), null bests 4.866..4.955, 19 of 19 <= real, p 1.00, gap -0.154
+   vword_e0 k 13: 31 configurations, best vword_e0 k 13 merge_merge_seamfwdov80_strip 5.033 (coverage 0.227), null bests 4.878..4.963, 19 of 19 <= real, p 1.00, gap -0.155
+   vword_e0 k 14: 32 configurations, best vword_e0 k 14 merge_merge_seamfwdov80_strip 5.030 (coverage 0.236), null bests 4.854..4.955, 19 of 19 <= real, p 1.00, gap -0.176
+   vword_e0 k 15: 28 configurations, best vword_e0 k 15 merge_merge_seamfwdov80_strip 5.021 (coverage 0.232), null bests 4.849..4.954, 19 of 19 <= real, p 1.00, gap -0.172
+   vword_e0 k 16: 38 configurations, best vword_e0 k 16 asis_merge_seamfwdov80_strip 5.013 (coverage 0.241), null bests 4.855..4.965, 19 of 19 <= real, p 1.00, gap -0.158
+   vword_e0 k 17: 36 configurations, best vword_e0 k 17 asis_merge_seamfwdov80_strip 5.037 (coverage 0.226), null bests 4.865..4.957, 19 of 19 <= real, p 1.00, gap -0.171
+   vword_e0 k 18: 38 configurations, best vword_e0 k 18 merge_merge_seamfwdov80_strip 5.015 (coverage 0.231), null bests 4.865..4.968, 19 of 19 <= real, p 1.00, gap -0.150
+   vword_e0 k 19: 30 configurations, best vword_e0 k 19 merge_merge_seamfwdov80_strip 5.007 (coverage 0.238), null bests 4.855..4.944, 19 of 19 <= real, p 1.00, gap -0.152
+   vword_e0 k 20: 34 configurations, best vword_e0 k 20 asis_merge_seamfwdov80_strip 4.985 (coverage 0.241), null bests 4.830..4.938, 19 of 19 <= real, p 1.00, gap -0.155
+   vword_e0 k 21: 33 configurations, best vword_e0 k 21 merge_merge_seamfwdov80_strip 5.024 (coverage 0.234), null bests 4.869..4.955, 19 of 19 <= real, p 1.00, gap -0.155
+   vword_e0 k 22: 30 configurations, best vword_e0 k 22 merge_merge_seamfwdov80_strip 5.024 (coverage 0.235), null bests 4.865..4.954, 19 of 19 <= real, p 1.00, gap -0.159
+   vword_e0 k 23: 32 configurations, best vword_e0 k 23 merge_merge_seamfwdov80_strip 5.030 (coverage 0.231), null bests 4.864..4.971, 19 of 19 <= real, p 1.00, gap -0.166
+   vword_e0 k 24: 30 configurations, best vword_e0 k 24 asis_merge_seamfwdov80_strip 5.010 (coverage 0.232), null bests 4.873..4.969, 19 of 19 <= real, p 1.00, gap -0.137
+   vword_e0 k 25: 42 configurations, best vword_e0 k 25 merge_merge_seamfwdov80_strip 5.039 (coverage 0.232), null bests 4.878..4.952, 19 of 19 <= real, p 1.00, gap -0.161
+   vword_e0 k 26: 40 configurations, best vword_e0 k 26 merge_merge_seamfwdov80_strip 5.040 (coverage 0.234), null bests 4.878..4.963, 19 of 19 <= real, p 1.00, gap -0.161
+   vword_e0 k 27: 28 configurations, best vword_e0 k 27 merge_merge_seamfwdov80_strip 5.028 (coverage 0.233), null bests 4.870..4.969, 19 of 19 <= real, p 1.00, gap -0.158
+   vword_e0 k 28: 34 configurations, best vword_e0 k 28 merge_merge_seamfwdov80_strip 5.030 (coverage 0.235), null bests 4.861..4.953, 19 of 19 <= real, p 1.00, gap -0.170
+   vword_e0 k 29: 30 configurations, best vword_e0 k 29 merge_merge_seamfwdov80_strip 5.015 (coverage 0.238), null bests 4.792..4.938, 19 of 19 <= real, p 1.00, gap -0.223
+   vword_e0 k 30: 32 configurations, best vword_e0 k 30 asis_merge_seamfwdov80_strip 5.012 (coverage 0.236), null bests 4.803..4.927, 19 of 19 <= real, p 1.00, gap -0.209
+   vword_e0 k 31: 40 configurations, best vword_e0 k 31 merge_merge_seamfwdov80_strip 5.024 (coverage 0.236), null bests 4.858..4.949, 19 of 19 <= real, p 1.00, gap -0.167
+   vword_e0 k 32: 32 configurations, best vword_e0 k 32 merge_merge_seamfwdov80_strip 5.001 (coverage 0.238), null bests 4.870..4.974, 19 of 19 <= real, p 1.00, gap -0.132
+   vword_e0 k 33: 40 configurations, best vword_e0 k 33 merge_merge_seamfwdov80_strip 5.033 (coverage 0.238), null bests 4.877..4.959, 19 of 19 <= real, p 1.00, gap -0.155
+   vword_e0 k 34: 32 configurations, best vword_e0 k 34 merge_merge_seamfwdov80_strip 5.030 (coverage 0.231), null bests 4.872..4.956, 19 of 19 <= real, p 1.00, gap -0.159
+   vword_e0 k 35: 38 configurations, best vword_e0 k 35 merge_merge_seamfwdov80_strip 5.024 (coverage 0.237), null bests 4.869..4.970, 19 of 19 <= real, p 1.00, gap -0.156
+   vword_e0 k 36: 34 configurations, best vword_e0 k 36 merge_merge_seamfwdov80_strip 5.035 (coverage 0.231), null bests 4.866..4.965, 19 of 19 <= real, p 1.00, gap -0.169
+   vword_e0 k 37: 32 configurations, best vword_e0 k 37 asis_asis_seamfwdov80_strip 5.026 (coverage 0.203), null bests 4.868..4.951, 19 of 19 <= real, p 1.00, gap -0.158
+   vword_e0 k 38: 32 configurations, best vword_e0 k 38 merge_merge_seamfwdov80_strip 5.031 (coverage 0.233), null bests 4.865..4.953, 19 of 19 <= real, p 1.00, gap -0.166
+   vword_e0 k 39: 35 configurations, best vword_e0 k 39 asis_merge_seamfwdov80_strip 4.973 (coverage 0.241), null bests 4.825..4.937, 19 of 19 <= real, p 1.00, gap -0.147
+   vword_e0 k 40: 34 configurations, best vword_e0 k 40 asis_merge_seamfwdov80_strip 5.007 (coverage 0.237), null bests 4.850..4.944, 19 of 19 <= real, p 1.00, gap -0.157
+   vword_e0 k 41: 32 configurations, best vword_e0 k 41 merge_merge_seamfwdov80_strip 5.014 (coverage 0.231), null bests 4.850..4.969, 19 of 19 <= real, p 1.00, gap -0.164
+   vword_e0 k 42: 32 configurations, best vword_e0 k 42 merge_merge_seamfwdov80_strip 5.018 (coverage 0.230), null bests 4.859..4.948, 19 of 19 <= real, p 1.00, gap -0.159
+   vword_e0 k 43: 32 configurations, best vword_e0 k 43 merge_merge_seamfwdov80_strip 5.031 (coverage 0.239), null bests 4.849..4.964, 19 of 19 <= real, p 1.00, gap -0.182
+   vword_e0 k 44: 30 configurations, best vword_e0 k 44 merge_asis_seamfwdov80_strip 5.016 (coverage 0.200), null bests 4.857..4.952, 19 of 19 <= real, p 1.00, gap -0.159
+   vword_e0 k 45: 32 configurations, best vword_e0 k 45 asis_merge_seamfwdov80_strip 5.033 (coverage 0.231), null bests 4.848..4.964, 19 of 19 <= real, p 1.00, gap -0.185
+   vword_e0 k 46: 30 configurations, best vword_e0 k 46 merge_merge_seamfwdov80_strip 5.034 (coverage 0.230), null bests 4.886..4.960, 19 of 19 <= real, p 1.00, gap -0.148
+   vword_e0 k 47: 36 configurations, best vword_e0 k 47 merge_merge_seamfwdov80_strip 5.030 (coverage 0.231), null bests 4.861..4.948, 19 of 19 <= real, p 1.00, gap -0.168
+   vword_e0 k 48: 33 configurations, best vword_e0 k 48 merge_merge_seamfwdov80_strip 5.022 (coverage 0.233), null bests 4.861..4.966, 19 of 19 <= real, p 1.00, gap -0.162
+   vword_e0 k 49: 30 configurations, best vword_e0 k 49 merge_merge_seamfwdov80_strip 5.031 (coverage 0.232), null bests 4.867..4.958, 19 of 19 <= real, p 1.00, gap -0.164
+   vword_e0 k 50: 34 configurations, best vword_e0 k 50 merge_merge_seamfwdov80_strip 5.027 (coverage 0.231), null bests 4.883..4.974, 19 of 19 <= real, p 1.00, gap -0.144
+   vword_e0 k 51: 32 configurations, best vword_e0 k 51 merge_merge_seamfwdov80_strip 5.038 (coverage 0.233), null bests 4.875..4.971, 19 of 19 <= real, p 1.00, gap -0.163
+   vword_e0 k 52: 42 configurations, best vword_e0 k 52 asis_merge_seamfwdov80_strip 5.022 (coverage 0.236), null bests 4.866..4.965, 19 of 19 <= real, p 1.00, gap -0.157
+   vword_e0 k 53: 34 configurations, best vword_e0 k 53 merge_merge_seamfwdov80_strip 5.017 (coverage 0.238), null bests 4.865..4.972, 19 of 19 <= real, p 1.00, gap -0.152
+   vword_e0 k 54: 24 configurations, best vword_e0 k 54 asis_merge_seamfwdov80_strip 5.035 (coverage 0.232), null bests 4.864..4.971, 19 of 19 <= real, p 1.00, gap -0.171
+   vword_e0 k 55: 33 configurations, best vword_e0 k 55 merge_merge_seamfwdov80_strip 5.037 (coverage 0.237), null bests 4.860..4.964, 19 of 19 <= real, p 1.00, gap -0.177
+   vword_e0 k 56: 32 configurations, best vword_e0 k 56 merge_merge_seamfwdov80_strip 5.023 (coverage 0.244), null bests 4.812..4.957, 19 of 19 <= real, p 1.00, gap -0.211
+   vword_e0 k 57: 31 configurations, best vword_e0 k 57 merge_merge_seamfwdov80_strip 5.032 (coverage 0.248), null bests 4.769..4.952, 19 of 19 <= real, p 1.00, gap -0.263
+   vword_e0 k 58: 34 configurations, best vword_e0 k 58 merge_merge_seamfwdov80_strip 5.018 (coverage 0.256), null bests 4.700..4.931, 19 of 19 <= real, p 1.00, gap -0.318
+
+== max statistic over the steps
+   vword_e0 all steps: 1958 configurations, best vword_e0 k 0 merge_merge_seamfwdov80_strip 4.664 (coverage 0.286), null bests 4.562..4.705, 16 of 19 <= real, p 0.85, gap -0.103
+   vword_e0 without k 0: 1934 configurations, best vword_e0 k 39 asis_merge_seamfwdov80_strip 4.973 (coverage 0.241), null bests 4.700..4.914, 19 of 19 <= real, p 1.00, gap -0.273
+   shard all steps: 1958 configurations, best vword_e0 k 0 merge_merge_seamfwdov80_strip 4.664 (coverage 0.286), null bests 4.562..4.705, 16 of 19 <= real, p 0.85, gap -0.103
+   shard without k 0: 1934 configurations, best vword_e0 k 39 asis_merge_seamfwdov80_strip 4.973 (coverage 0.241), null bests 4.700..4.914, 19 of 19 <= real, p 1.00, gap -0.273
+   single configurations below all their nulls: 0 of 1958 (expected ~98 by chance, cells correlated)
+
+== verdict
+   device k4c34copy3wholernearest, group 2-4, form A: 1958 configurations, 59 steps (0..58)
+   controls passed 9 of 9, lowest power 1.00, lowest margin 1.085
+   RULED OUT: without k 0 p 1.00, gap -0.273

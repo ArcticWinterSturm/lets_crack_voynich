@@ -1,4 +1,0 @@
-strict, hand 1: 7442 runs; as good as the proposal 2; of them with five or more changes 2; of those with both places in another hand 2
-strict, hands 2 and 3: 17298 runs; as good as the proposal 51; of them with five or more changes 7; of those with both places in another hand 1
-loose, hand 1: 7442 runs; as good as the proposal 3; of them with five or more changes 2; of those with both places in another hand 2
-loose, hands 2 and 3: 17298 runs; as good as the proposal 63; of them with five or more changes 7; of those with both places in another hand 1

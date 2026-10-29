@@ -90,7 +90,7 @@ oddil = "Od RemoteFoxe"
 nazev = "f66r ř. 5 a paprsek `qokar`"
 remotefox = true
 uvod = "Pravidlo jeho [stránky teorie](remotefox/remotefox_teorie.md#jak-se-to-ma-vyzkouset): teorie `postup_kolo_2026_10_26` je vyloučená až po všech hodnotách všech os s prošlou kontrolou, když nic nepřečte nad maximum tří nul; „ne“ u osy jen z testu, který postup vidí (čtení zpět, nula přeházené kolo se svázaným klíčem)."
-co = "([celé pozorování](docs/pozorovani/f66r_radek5_qokar.md); RemoteFox 28. 10.: „tohle chce dát celý na todo … abys to na mě mohla vybalit“): řádek `y qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary` celý z výseče 183–269° prstenců 1 a 4 přes hranici čtvrtin 3/4, `sheky` napříč od `qokar`, nápis `ocfhor okear` míří na `qokar`. Gramatika tahů na 8 q-řádcích slabé ([I242](docs/EXPERIMENTY.md#gramatika-tahu-na-q-radcich-f66r-i242); z +1,9, síla 0,17), „napříč = nit“ kandidát. Další krok (jeho očekávání): „u jiných řádků to možná nevychází, protože jiný písmeno před řádkem otočí kolo jinak“ → otočení disku podle znaku u řádku; úsek začíná za zobáčkem 195° (`v r okeey daram qokar`, RemoteFox: „velmi podezřelé“), jeho hypotéza: „možná nějak ten zobáček r tě dostane sem, a pak nějak vybereš začátek třetího slova“ (1. `okeey`, 2. `daram`, 3. `qokar` → `q`). · 28. 10. večer: otočení disku podle znaku u řádku změřeno (`scripts/line_sign_turn.py`, `data/line_sign_turn_run.txt`): slabé, v praxi ne — kontrola prošla (plant 10/10, negativ 0/10), f66r z −0,23; čtyři řádky se znakem `y` nemají společné otočení (δ 49 / 64 / 58 / 0); řádek 5 sedí nejlíp při −21° (artefakt skórování: `oteeody` pod `qokar`). Mapa „stejný znak → stejné δ“ bez modelu na jedné stránce nemá sílu; chce víc stránek se znaky u řádků. Zapsáno ([I245](docs/EXPERIMENTY.md#otoceni-disku-podle-znaku-u-radku-f66r-i245)). Další krok (RemoteFox 29. 10.: „čtyři řádky se znakem y chtějí čtyři různá otočení; tohle jsou data … velmi zajímavý je, co jsou ty slova na 66 před těma znakama“): slovo sloupce jako nastavení bloku — čtyři řádky s `y` leží ve čtyřech blocích (`qor`, `rary`, `salf`, `fary`); natočení uvnitř bloku blíž než náhodně jen náznakem (průměrná vzdálenost 10,9 vs 12,8 ± 2,0 míst, z −0,95, controller z `data/line_sign_turn_run.txt`); souhlasí bloky `qokal`, `qolsa`, `raral`, `fary`, `dary`, `saiin`, `doly`; míra je stažená k δ 60–67 (oteeody pod qokar) → test s mírou bez toho artefaktu. A (RemoteFox 29. 10.): „pozor, máme taky víc prstenců. pořád je možný, že jeden nastavuje řádek a druhej stránku“ → T122 otáčel jen vnitřní disk; osa: který disk nese klíč řádku a který klíč stránky (rozdělení disků z vlny 2: 1|2|34, 12|34, 1|23|4, 123|4 …; viz `voynich-provoz/predavky/model_stavu_tri_urovne_2026-10-26.md`), na f66r stránková část konstantní."
+co = "([celé pozorování](docs/pozorovani/f66r_radek5_qokar.md); RemoteFox 28. 10.: „tohle chce dát celý na todo … abys to na mě mohla vybalit“): řádek `y qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary` celý z výseče 183–269° prstenců 1 a 4 přes hranici čtvrtin 3/4, `sheky` napříč od `qokar`, nápis `ocfhor okear` míří na `qokar`. Gramatika tahů na 8 q-řádcích slabé ([I242](docs/EXPERIMENTY.md#gramatika-tahu-na-q-radcich-f66r-i242); z +1,9, síla 0,17), „napříč = nit“ kandidát. Další krok (jeho očekávání): „u jiných řádků to možná nevychází, protože jiný písmeno před řádkem otočí kolo jinak“ → otočení disku podle znaku u řádku; úsek začíná za zobáčkem 195° (`v r okeey daram qokar`, RemoteFox: „velmi podezřelé“), jeho hypotéza: „možná nějak ten zobáček r tě dostane sem, a pak nějak vybereš začátek třetího slova“ (1. `okeey`, 2. `daram`, 3. `qokar` → `q`). · 28. 10. večer: otočení disku podle znaku u řádku změřeno (`scripts/line_sign_turn.py`, `data/results/2026-10-28_line_sign_turn/line_sign_turn_run.txt`): slabé, v praxi ne — kontrola prošla (plant 10/10, negativ 0/10), f66r z −0,23; čtyři řádky se znakem `y` nemají společné otočení (δ 49 / 64 / 58 / 0); řádek 5 sedí nejlíp při −21° (artefakt skórování: `oteeody` pod `qokar`). Mapa „stejný znak → stejné δ“ bez modelu na jedné stránce nemá sílu; chce víc stránek se znaky u řádků. Zapsáno ([I245](docs/EXPERIMENTY.md#otoceni-disku-podle-znaku-u-radku-f66r-i245)). Další krok (RemoteFox 29. 10.: „čtyři řádky se znakem y chtějí čtyři různá otočení; tohle jsou data … velmi zajímavý je, co jsou ty slova na 66 před těma znakama“): slovo sloupce jako nastavení bloku — čtyři řádky s `y` leží ve čtyřech blocích (`qor`, `rary`, `salf`, `fary`); natočení uvnitř bloku blíž než náhodně jen náznakem (průměrná vzdálenost 10,9 vs 12,8 ± 2,0 míst, z −0,95, controller z `data/results/2026-10-28_line_sign_turn/line_sign_turn_run.txt`); souhlasí bloky `qokal`, `qolsa`, `raral`, `fary`, `dary`, `saiin`, `doly`; míra je stažená k δ 60–67 (oteeody pod qokar) → test s mírou bez toho artefaktu. A (RemoteFox 29. 10.): „pozor, máme taky víc prstenců. pořád je možný, že jeden nastavuje řádek a druhej stránku“ → T122 otáčel jen vnitřní disk; osa: který disk nese klíč řádku a který klíč stránky (rozdělení disků z vlny 2: 1|2|34, 12|34, 1|23|4, 123|4 …; viz `voynich-provoz/predavky/model_stavu_tri_urovne_2026-10-26.md`), na f66r stránková část konstantní."
 pohled = "29. 10."
 stav = "otočení disku podle znaku zapsáno (I245); slovo sloupce jako nastavení bloku (míra bez artefaktu δ 60–67) a osa „který disk nese klíč řádku a který stránky“ nikdo na tom nedělá."
 fakta = ["I242", "I245"]
@@ -111,7 +111,7 @@ id = "T002"
 oddil = "Od RemoteFoxe"
 nazev = "Vlna 3 · Pravítko jako samostatný písař"
 remotefox = true
-co = "(`geo_readback2`): zapisovač pravítka píše jen první čáru (`Wheel.write_cell` bere `psis[0]` = čára niti), plant psaný pravítkem je po znacích plant psaný nití; ve vlně 3 ať písař pravítka losuje stranu čáry po písmenu. Síla pravítka z fáze A (řádek tvar × kus ve výpisu síly; tvar se losuje po plantu, není to třída) je proto spodní odhad (konzervativní); floor B2 bere kontrolu „batch až na jednotku, thread za ruler“ (beak je jiný písař, ten se nezaměňuje) (`data/geo_readback2b2_floor2_run.txt`)."
+co = "(`geo_readback2`): zapisovač pravítka píše jen první čáru (`Wheel.write_cell` bere `psis[0]` = čára niti), plant psaný pravítkem je po znacích plant psaný nití; ve vlně 3 ať písař pravítka losuje stranu čáry po písmenu. Síla pravítka z fáze A (řádek tvar × kus ve výpisu síly; tvar se losuje po plantu, není to třída) je proto spodní odhad (konzervativní); floor B2 bere kontrolu „batch až na jednotku, thread za ruler“ (beak je jiný písař, ten se nezaměňuje) (`data/results/2026-10-27_geo_readback2/2026-10-27_geo_readback2b2_floor2/geo_readback2b2_floor2_run.txt`)."
 pohled = "29. 10."
 stav = "nikdo na tom nedělá; vlny 2 a 3 hotové se zapisovačem, který píše čáru niti (síla tříd s pravítkem dolní mez, I238, I244)."
 fakta = ["I238", "I244"]
@@ -133,7 +133,7 @@ priorita = "P0"
 oddil = "Od RemoteFoxe"
 nazev = "Síto s kotvami `q`"
 remotefox = true
-co = "(`q_jen_z_qokar`, 26. 10.: „q je na kole jedno, tak těžko přijde někde jinde“). Hotovo kroky 1 až 3 (`scripts/q_anchor_sieve.py`, `data/q_anchor_sieve_run.txt`): `q` nikdy nenapíše 10 368 z 10 368 strojů vlny 1, 529 920 z 837 072 vlny 2 (63,3 %; celý prostor 2b) a 134 028 z 214 812 programů interpretu (62,4 %); dohromady 674 316 z 1 062 252 (63,5 %). Kinematicky (ukazatel na slovo nezávislý na otevřeném textu) drží `q`-řádky rukou 1 až 3 při kusu s `q`, který sedí na slovo, 35 / 34 / 34 tříd z 625 a 19,5 / 19,4 / 19,5 ze 68 počátků řádku (asi 2 bity na `q`-řádek); kontrola (plant1, plant17, plantW2) prošla. P-C už je ve vlně 2 (fáze B a C) a v interpretu (programy bez `q` mrtvé, maska kotev ve čtení zpět, výchozí vypnutá). Zbývá: síto přepojit na `wheel_vm.writes_q` (dnes stará kopie geometrie) a pustit znovu."
+co = "(`q_jen_z_qokar`, 26. 10.: „q je na kole jedno, tak těžko přijde někde jinde“). Hotovo kroky 1 až 3 (`scripts/q_anchor_sieve.py`, `data/results/2026-10-27_q_anchor_sieve/q_anchor_sieve_run.txt`): `q` nikdy nenapíše 10 368 z 10 368 strojů vlny 1, 529 920 z 837 072 vlny 2 (63,3 %; celý prostor 2b) a 134 028 z 214 812 programů interpretu (62,4 %); dohromady 674 316 z 1 062 252 (63,5 %). Kinematicky (ukazatel na slovo nezávislý na otevřeném textu) drží `q`-řádky rukou 1 až 3 při kusu s `q`, který sedí na slovo, 35 / 34 / 34 tříd z 625 a 19,5 / 19,4 / 19,5 ze 68 počátků řádku (asi 2 bity na `q`-řádek); kontrola (plant1, plant17, plantW2) prošla. P-C už je ve vlně 2 (fáze B a C) a v interpretu (programy bez `q` mrtvé, maska kotev ve čtení zpět, výchozí vypnutá). Zbývá: síto přepojit na `wheel_vm.writes_q` (dnes stará kopie geometrie) a pustit znovu."
 pohled = "29. 10."
 stav = "přepojení síta nikdo nedělá; P-C kotva (skok na `qokar`) je ve vlnách 2 a 3, obě zapsané (I238, I244)."
 fakta = ["I238", "I244"]
@@ -296,7 +296,7 @@ id = "T016"
 priorita = "P1"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Interpret `wheel_vm` na víc losech"
-co = "(I230 na jednom losu: A 3., B 7., C 4.): `wheel_vm_power` (20 losů × 3 fáze; úspěch = vítěz přečte ≥ 0,3 písmen a ≥ 2× náhoda). Try losu 0: čte 1 ze 3 losů (C), v A a B vyhraje dvojče o osu vedle (`data/wheel_vm_power_try_run.txt`). Losy 1 až 10 doběhly ([výpis](data/wheel_vm_power_run.txt)): vítěz čte v A 6 z 10, v B 3 z 10, v C 6 z 10; slučovač: nerozhodnuto (síla nedeklarovaná)."
+co = "(I230 na jednom losu: A 3., B 7., C 4.): `wheel_vm_power` (20 losů × 3 fáze; úspěch = vítěz přečte ≥ 0,3 písmen a ≥ 2× náhoda). Try losu 0: čte 1 ze 3 losů (C), v A a B vyhraje dvojče o osu vedle (`data/results/2026-10-27_wheel_vm_power_try/wheel_vm_power_try_run.txt`). Losy 1 až 10 doběhly ([výpis](data/results/2026-10-27_wheel_vm_power/wheel_vm_power_run.txt)): vítěz čte v A 6 z 10, v B 3 z 10, v C 6 z 10; slučovač: nerozhodnuto (síla nedeklarovaná)."
 pohled = "29. 10."
 stav = "zápis losů 1 až 10 nikdo nedělá; losy 11 až 20 se nepouštějí."
 fakta = ["I230"]
@@ -306,7 +306,7 @@ id = "T017"
 priorita = "P1"
 oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Rozlišit dvojčata patra 1 čtením jiného textu."
-co = "Sonda přeřazení (c089d1f4, `data/wheel_vm_power_rerank_probe_run.txt`, `…_bound_run.txt`): žádné skóre dekódovaného proudu jedné stránky nenese. Trigram, zisk trigramu nad bigramem ani plochý dekód nevidí ani strop (pravý program při vylosovaném nastavení) proti stránkám náhodných slov; slovník strop vidí (z 3,99), ale dvojče dá nad pravý program (nejhorší −3,30). Mez: f66r nese 525 až 746 písmen, čtení s polovinou písmen špatně nevidí žádné skóre (z nejvýš 2,1). Další krok: dvojčata odliší jen jiný text téhož nastavení (druhá stránka téže ruky, popisky), ≥ 4 stránky na los. Rozdělaný `wheel_vm_power_rerank` (větev `fable`, nesloučený) stojí."
+co = "Sonda přeřazení (c089d1f4, `data/results/2026-10-27_wheel_vm_power_rerank_probe/wheel_vm_power_rerank_probe_run.txt`, `…_bound_run.txt`): žádné skóre dekódovaného proudu jedné stránky nenese. Trigram, zisk trigramu nad bigramem ani plochý dekód nevidí ani strop (pravý program při vylosovaném nastavení) proti stránkám náhodných slov; slovník strop vidí (z 3,99), ale dvojče dá nad pravý program (nejhorší −3,30). Mez: f66r nese 525 až 746 písmen, čtení s polovinou písmen špatně nevidí žádné skóre (z nejvýš 2,1). Další krok: dvojčata odliší jen jiný text téhož nastavení (druhá stránka téže ruky, popisky), ≥ 4 stránky na los. Rozdělaný `wheel_vm_power_rerank` (větev `fable`, nesloučený) stojí."
 pohled = "29. 10."
 stav = "nikdo na tom nedělá."
 fakta = []
@@ -953,7 +953,7 @@ fakta = ["I132"]
 id = "T097"
 oddil = "9. Údržba"
 nazev = "Hrubá síla s3b, po prevword:"
-co = "indikátor + krok skórem s3b (kontrola prošla, I141; úlohy `data/hruba_s3b_indicator_jobs.txt`); kandidát = rank ≥ +0,15 po vyřazení tabulek, pak π-nula, čtení `cap1` i `cap2` a opakování na druhé půlce rukopisu."
+co = "indikátor + krok skórem s3b (kontrola prošla, I141; úlohy `data/results/2026-10-19_hruba_old/2026-10-21_hruba_s3b_indicator/hruba_s3b_indicator_jobs.txt`); kandidát = rank ≥ +0,15 po vyřazení tabulek, pak π-nula, čtení `cap1` i `cap2` a opakování na druhé půlce rukopisu."
 fakta = ["I141"]
 
 [[ukol]]
@@ -967,14 +967,14 @@ fakta = ["I143"]
 id = "T099"
 oddil = "9. Údržba"
 nazev = "Hrubá síla s3b, pokrytí 0,2 až 0,4:"
-co = "hlavní běh žíhá jen programy s pokrytím ≥ 0,4, řídká šifra pod ním je slepá skvrna (kontrola k3 měla 0,27); doplněk `--min-cover 0.2 --max-cover 0.4` (stránka: `data/hruba_s3b_page_cov20to40_jobs.txt`)."
+co = "hlavní běh žíhá jen programy s pokrytím ≥ 0,4, řídká šifra pod ním je slepá skvrna (kontrola k3 měla 0,27); doplněk `--min-cover 0.2 --max-cover 0.4` (stránka: `data/results/2026-10-19_hruba_old/2026-10-21_hruba_s3b_page_cov20to40/hruba_s3b_page_cov20to40_jobs.txt`)."
 fakta = []
 
 [[ukol]]
 id = "T100"
 oddil = "9. Údržba"
 nazev = "Hrubá síla s3b, nula z jednoho losu je hlučná"
-co = "(21. 10.): zisk úlohy stojí na jednom losu `regrouped_cells`; kandidáti se ověřují `scripts/archive/hruba_s3b_cells_check.py` přes 20 losů (dosud 0 ze 4 nad +0,15). Skóre s3c (nula z úlomků programu, obsazení přesně, K = 5, překryv > 0,25 = neměřitelné; kontroly 12/12, `data/hruba_s3c_check_run.txt`): z 23 kandidátů s3b 21 neměřitelných, 2 kolem nuly; na rukopisu změří page ~71 %, indikátor k0 44 % / k3 73 %, prevword jen ~1 % programů. Rozhodnout: indikátor a komplement za s3c, a pro prevword jiná nula (π-nula míst testuje pravidlo otočení). Třetí vada: žíhání nuly uvízne, losy jsou dvouvrcholové (frm prevword k1 sh93: 13 losů +0,24, 7 kolem 0) → nejlepší los z K nebo delší žíhání nuly; týká se i s3c."
+co = "(21. 10.): zisk úlohy stojí na jednom losu `regrouped_cells`; kandidáti se ověřují `scripts/archive/hruba_s3b_cells_check.py` přes 20 losů (dosud 0 ze 4 nad +0,15). Skóre s3c (nula z úlomků programu, obsazení přesně, K = 5, překryv > 0,25 = neměřitelné; kontroly 12/12, `data/results/2026-10-19_hruba_old/2026-10-21_hruba_s3c_check/hruba_s3c_check_run.txt`): z 23 kandidátů s3b 21 neměřitelných, 2 kolem nuly; na rukopisu změří page ~71 %, indikátor k0 44 % / k3 73 %, prevword jen ~1 % programů. Rozhodnout: indikátor a komplement za s3c, a pro prevword jiná nula (π-nula míst testuje pravidlo otočení). Třetí vada: žíhání nuly uvízne, losy jsou dvouvrcholové (frm prevword k1 sh93: 13 losů +0,24, 7 kolem 0) → nejlepší los z K nebo delší žíhání nuly; týká se i s3c."
 fakta = []
 
 [[ukol]]
@@ -1068,7 +1068,7 @@ id = "T113"
 oddil = "9. Údržba"
 nazev = "Přeměřit závěry na vadném hodnocení nebo čtení"
 remotefox = true
-co = "(RemoteFox 21. 10.): seznam s prioritami `data/remeasure_audit_2026-10-21.md`, pak přepočty podle priority 1."
+co = "(RemoteFox 21. 10.): seznam s prioritami `data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md`, pak přepočty podle priority 1."
 fakta = []
 
 [[ukol]]
@@ -1097,7 +1097,7 @@ id = "T117"
 oddil = "9. Údržba"
 nazev = "Kostra, druhá vlna"
 remotefox = true
-co = "(zapsáno 20. 10. na jeho pokyn): podoba A a skupiny 1 až 4 (`data/kostra_p2v2_rest_jobs.txt`), kde něco vystoupí kroky 5 až 16, švy 0,8 a 0,6, `--folds sent`, `q` strip jako parametr, 19 nul místo 5; patro 5 (`kostra_anneal`) po opravě skóre; patro 1 ne jako síto. Nepouští se (I224)."
+co = "(zapsáno 20. 10. na jeho pokyn): podoba A a skupiny 1 až 4 (`data/results/2026-10-18_kostra_p2v2/2026-10-20_kostra_p2v2_rest/kostra_p2v2_rest_jobs.txt`), kde něco vystoupí kroky 5 až 16, švy 0,8 a 0,6, `--folds sent`, `q` strip jako parametr, 19 nul místo 5; patro 5 (`kostra_anneal`) po opravě skóre; patro 1 ne jako síto. Nepouští se (I224)."
 fakta = ["I224"]
 
 [[ukol]]

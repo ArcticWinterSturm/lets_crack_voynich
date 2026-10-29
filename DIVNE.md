@@ -2,7 +2,7 @@
 
 Seznam rozporů. Každá položka říká, čemu se text podobá a v čem tomu zároveň odporuje, s číslem a odkazem na měření. Nejsou tu výklady, co rukopis je; ty má [Hypotézy](HYPOTEZY.md). Tady je jen to, co nesedí. Stav k 6. 10. 2026, popisky a kolo k 23. 10.
 
-Čísla, která závisí na čtení znaků, jsou od 23. 10. v [abecedě kola](remotefox_abeceda.md) (lavice `ch` = `ee`, znak v lavici `e`+znak+`e`, `k` a `t` dvě písmena, rodina `a` jeden znak; `scripts/archive/analysis/canon_recount.py`, výpis `data/canon_recount_run.txt`). Rozsah „X až Y“ je přes čtyři pevná čtení lavic a `sh` (znak vpředu, uprostřed, vzadu; `sh` se `s` nebo `d`); v závorce je číslo z EVA přepisu se sloučenými volnými tvary, jak se měřilo 5. a 6. 10. Srovnání s jazyky a se stroji a míry nad celými slovy, u kterých to není řečeno, zůstávají z EVA.
+Čísla, která závisí na čtení znaků, jsou od 23. 10. v [abecedě kola](remotefox_abeceda.md) (lavice `ch` = `ee`, znak v lavici `e`+znak+`e`, `k` a `t` dvě písmena, rodina `a` jeden znak; `scripts/archive/analysis/canon_recount.py`, výpis `data/results/2026-10-23_canon_recount/canon_recount_run.txt`). Rozsah „X až Y“ je přes čtyři pevná čtení lavic a `sh` (znak vpředu, uprostřed, vzadu; `sh` se `s` nebo `d`); v závorce je číslo z EVA přepisu se sloučenými volnými tvary, jak se měřilo 5. a 6. 10. Srovnání s jazyky a se stroji a míry nad celými slovy, u kterých to není řečeno, zůstávají z EVA.
 
 ## Krátce
 

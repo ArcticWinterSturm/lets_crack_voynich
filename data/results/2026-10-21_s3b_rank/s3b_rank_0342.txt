@@ -1,0 +1,46 @@
+== plant controls
+   ('castilian', 'nsh_s18_msh', 1, 46, 0.468, 0.054, 19, 21, True)
+   ('enhg', 'nsh_s18_msh', 1, 49, 0.299, 0.053, 14, 22, True)
+   ('frm', 'nsh_s18_msh', 1, 48, 0.464, 0.087, 19, 20, True)
+   ('italianmed', 'nsh_s18_msh', 1, 47, 0.427, 0.061, 19, 19, True)
+   ('latin', 'nsh_s18_msh', 1, 47, 0.405, 0.038, 19, 19, True)
+   ('latin', 'nsh_s18_msh_ins80', 1, 44, 0.236, 0.038, 12, 16, True)
+   ('me', 'nsh_s18_msh', 1, 47, 0.429, 0.075, 18, 21, True)
+   ('mhg', 'nsh_s18_msh', 1, 50, 0.4, 0.057, 18, 22, True)
+   ('occitan', 'nsh_s18_msh', 1, 44, 0.346, 0.092, 15, 19, True)
+   ('oldczech', 'nsh_s18_msh', 1, 47, 0.27, 0.056, 16, 19, True)
+== manuscript, n programs 31343
+  all                          n  31343 median -0.0130 MAD 0.0200 max +0.1750 >=0.15: 2
+  fam page                     n  30953 median -0.0130 MAD 0.0200 max +0.1750 >=0.15: 2
+  fam prevword_k0              n    390 median -0.0060 MAD 0.0130 max +0.1330 >=0.15: 0
+  lang castilian               n   3443 median -0.0160 MAD 0.0230 max +0.1750 >=0.15: 1
+  lang enhg                    n   3443 median -0.0110 MAD 0.0180 max +0.0800 >=0.15: 0
+  lang frm                     n   3443 median -0.0180 MAD 0.0240 max +0.1450 >=0.15: 0
+  lang italianmed              n   3443 median -0.0150 MAD 0.0190 max +0.0790 >=0.15: 0
+  lang latin                   n   3833 median -0.0100 MAD 0.0190 max +0.1330 >=0.15: 0
+  lang me                      n   3409 median -0.0140 MAD 0.0200 max +0.1720 >=0.15: 1
+  lang mhg                     n   3443 median -0.0100 MAD 0.0210 max +0.1180 >=0.15: 0
+  lang occitan                 n   3443 median -0.0120 MAD 0.0190 max +0.1060 >=0.15: 0
+  lang oldczech                n   3443 median -0.0100 MAD 0.0190 max +0.0920 >=0.15: 0
+== top 10
+  +0.1750 z   6.3 castilian  page   written 21764 cover 0.705 | k4 facing prev proj_above | hruba_54of100_castilian_shbench_open_s3b_cap1_nsh_s18
+  +0.1720 z   6.2 me         page   written 18731 cover 0.79 | k2 opposite proj_above | hruba_95of100_me_shbench_open_s3b_cap1_nsh_s18
+  +0.1450 z   5.3 frm        page   written 1364 cover 0.586 | k3 above opposite proj_below + above facing whole | hruba_31of100_frm_shbench_open_s3b_cap1_nsh_s18
+  +0.1370 z   5.1 castilian  page   written 1293 cover 0.5 | k3 above prev proj_below + above twin whole | hruba_22of100_castilian_shbench_open_s3b_cap1_nsh_s18
+  +0.1330 z   4.9 latin      prevword_k0 written 2511 cover 0.406 | k2 below prev proj_above + facing next proj_below | hruba_0of100_latin_shbench_open_s3b_cap1_prevword_k0_nsh_s18
+  +0.1310 z   4.9 me         page   written 18731 cover 0.79 | k2 next opposite proj_above | hruba_62of100_me_shbench_open_s3b_cap1_nsh_s18
+  +0.1210 z   4.5 castilian  page   written 7296 cover 0.82 | k1 opposite twin proj_above | hruba_30of100_castilian_shbench_open_s3b_cap1_nsh_s18
+  +0.1180 z   4.4 mhg        page   written 2137 cover 0.579 | k2 quarter opposite whole + next opposite proj_below | hruba_87of100_mhg_shbench_open_s3b_cap1_nsh_s18
+  +0.1160 z   4.4 frm        page   written 1272 cover 0.403 | k1 below facing proj_below + next below whole | hruba_33of100_frm_shbench_open_s3b_cap1_nsh_s18
+  +0.1140 z   4.3 frm        page   written 7296 cover 0.82 | k1 opposite twin proj_above | hruba_30of100_frm_shbench_open_s3b_cap1_nsh_s18
+== shards per family/lang
+   ('page', 'castilian') 100
+   ('page', 'enhg') 100
+   ('page', 'frm') 100
+   ('page', 'italianmed') 100
+   ('page', 'latin') 100
+   ('page', 'me') 99
+   ('page', 'mhg') 100
+   ('page', 'occitan') 100
+   ('page', 'oldczech') 100
+   ('prevword_k0', 'latin') 11

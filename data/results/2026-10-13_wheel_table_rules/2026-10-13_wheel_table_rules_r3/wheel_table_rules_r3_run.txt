@@ -1,0 +1,13 @@
+tabulka prstence 1: 29 pravidel: soefchees↔t, l↔r, rkedam↔ol, sh↔d, ofol↔v, sar↔x, ddal↔mf, dshdy↔e, dkals↔ol, oty↔d, pchchy↔rv, a↔x, opaiin↔m, karody↔tr, okeey↔y, qokar↔ldr, okal↔v, okal↔k, d↔m, l↔p, shkeal↔t, dydas↔r, sher↔ye, v↔o, saly↔ld, soeos↔rv, vs↔x, ar↔k, okees↔mf
+tabulka prstence 3: 20 pravidel: d↔t, okeeod↔r, lkeeol↔e, dkedar↔ldr, yf↔x, aros↔mf, k↔e, chety↔ol, deeodal↔vxk, vo↔p, tchor↔tr, kedar↔e, dal↔d, daiin↔km, otal↔r, v↔e, daiin↔ol, otey↔dr, ofchey↔vxk, shes↔mf
+tabulka prstence 4: 20 pravidel: e↔r, l↔e, k↔o, x↔d, l↔r, r↔x, o↔r, t↔y, s↔o, d↔d, dar↔km, teodar↔ptr, otodal↔yeol, sheky↔rvx, oteeody↔pt, x↔r, l↔l, r↔r, m↔v, aiin↔km
+
+ofr: 250 řádků; čistý text jazyka 3.03 bitu na písmeno; jeden klíč, 150000 tahů
+
+   jak je psán: 3.062
+   r3           směr A: zasaženo    71, bity 3.054, zpřeházená tabulka 3.037, rozdíl +0.017, proti psanému -0.008
+   r3           směr B: zasaženo   318, bity 3.130, zpřeházená tabulka 3.044, rozdíl +0.086, proti psanému +0.068
+
+== pořadí (záporný rozdíl = tabulka kola dělá text jazyku bližší než zpřeházená)
+   +0.017  r3           směr A  zasaženo 71  bity 3.054 / zpřeházená 3.037
+   +0.086  r3           směr B  zasaženo 318  bity 3.130 / zpřeházená 3.044

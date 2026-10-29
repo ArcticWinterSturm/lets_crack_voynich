@@ -1,6 +1,0 @@
-DESIGN BLOCKS (rary, qor)
-  F1 copy: score 50.5; null c 0.0910; null a 0.0370
-  F2 sign: score 39.0; null c 0.0230; null b 0.8220
-  F3 block sum: score 52.0; null c 0.0020; null a 0.1780
-  F3 block least: score 14.8; null c 0.2400; null a 0.6050
-  F4 learned: score 92.4; null c 0.0010; null b 0.2070; the same lines under the prior alone, null c 0.3130

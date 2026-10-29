@@ -1,0 +1,29 @@
+# 2026-10-23 q_origin_seeded
+
+```toml
+jmeno = "q_origin_seeded"
+datum = 2026-10-23
+datum_zdroj = "git: commit 1cf09888, který přidal nejstarší soubor"
+rodina = "q_origin"
+co = "Where does the scribe get q at the start of a word?"
+otazka = "Where does the scribe get q at the start of a word? On the wheel q stands only in the item qokar (ring 1); in the manuscript q stands first in its word (q o ... in nearly all), and the sieve of machines needs a mechanism that writes it (sieve_grammar.py, scribe axis q: none / prefix_o / y_to_qo; theory odkud_q). Five hypotheses side by side, none chosen (RemoteFox 22 Oct 2026: test them all):"
+mira = "on the population, mutual information of the q flag with prev_end the last unit of the word before in the line (^ at the line start) -> d, e place first word / second / last / inside of the line -> d page the page (pooled scope only; = hand) -> d next_unit the unit after o in the core ($ when the core is o alone) -> b, c next_word the first unit of the next word in the line ($ at the line end) -> b core the core itself (q bound to a word type rather than chosen per token) -> against a okar = mean longest common prefix of the core with o k ar, q words minus plain o words -> c a_drop = share of q o X tokens whose o X exists as a word of the scope, against the same share for u o X tokens with…"
+nula = "for the MI and okar: the q flag permuted inside each page (keeps page and hand; for page itself over the scope), PERMS permutations, p one-sided; significant at p <= ALPHA. a_drop and a_y: two-proportion z."
+kontrola = "planted texts of the size of each scope: the scope's text with every leading q removed, then q put back on the population by one hypothesis at the scope's own rate of q (odds ODDS for the favoured words), then the scribe's local errors (ERRORS of the words: one unit replaced or dropped, or q added or dropped). free a: q on any population word with one probability lexical q bound to word types (every token of the chosen o types gets q; the null of a) marker b: favoured when the unit after o is one of the commonest units other than k (about 1/3) qokar c: favoured when the core starts o k rule d: favoured on the first two words of a line, and on f66r and f85r1 in the pooled scope seam e: favou…"
+skript = "scripts/q_origin.py"
+skripty = ["scripts/q_origin.py"]
+commit = "1cf09888"
+verdikt = ""
+vysledek = "nezapsáno"
+zdroj_vysledku = ""
+fakta = []
+soubory = ["q_origin_seeded_run.txt"]
+data_v_gitu = true
+vyplneno = "auto, výsledek nezapsán"
+```
+
+Where does the scribe get q at the start of a word?
+
+Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není.
+
+Soubory: [q_origin_seeded_run.txt](q_origin_seeded_run.txt).

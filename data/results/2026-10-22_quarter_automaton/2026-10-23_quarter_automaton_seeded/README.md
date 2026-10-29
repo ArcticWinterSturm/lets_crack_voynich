@@ -1,0 +1,29 @@
+# 2026-10-23 quarter_automaton_seeded
+
+```toml
+jmeno = "quarter_automaton_seeded"
+datum = 2026-10-23
+datum_zdroj = "git: commit 1cf09888, který přidal nejstarší soubor"
+rodina = "quarter_automaton"
+co = "The centre of the wheel as an automaton over the four quarters of the row (RemoteFox, 22 Oct 2026): the state is the quarter the scribe writes from (input, output or both: open)."
+otazka = "The centre of the wheel as an automaton over the four quarters of the row (RemoteFox, 22 Oct 2026): the state is the quarter the scribe writes from (input, output or both: open). The row is the same in every quarter except place 9: quarters 1 and 2 hold `f`, 3 and 4 hold `p`, so `f` / `p` in the text may be the visible half of the state (1-2 vs 3-4). Scope (RemoteFox, 22 Oct): only the pages f66r, f49v, f58r, f85r1, f85r2, each alone and the five together; the rest of the manuscript is not measured. A page is one hand."
+mira = "nezapsáno"
+nula = "label permutations, the text kept: seam = within (page, word length 1-3/4-5/6+ units, gallows at the word's start or not, class of the last unit of the word before: y, n, l, r/s, other, line start) - holds the seam and the length of the word; place = within (page, first line or not, place bin, last word or not, place in the word, bench or bare) - holds the place in the line and the page. Tests 1 and 3 use place (a change of f / p beyond what the place gives); test 4 uses seam for MI and both for S. A finding = p < 0.01 (DRAWS). Control everything on the same pages first, the text of the page itself, labels rewritten (same length and shape): test 1 the gaze automaton (each line starts in 1,…"
+kontrola = "nezapsáno"
+skript = "scripts/quarter_automaton.py"
+skripty = ["scripts/quarter_automaton.py"]
+commit = "1cf09888"
+verdikt = "s výhradou"
+vysledek = "I166: Střed kola jako automat nad čtyřmi čtvrtinami (f/p jako půlka stavu, HMM 4 čtvrtin, nápisy jako podmínky Mealy, přítok do čtvrtiny 1): na pěti stránkách ne nebo nerozlišitelné; automat zůstává osou síta (f/p (81 výskytů) nerozlišitelné na všech stránkách; HMM: pravé kolo 7., 8. a 11. z 20 (jednotka, slovo, řádek); Mealy p 0,092 (5 stránek; čtení RemoteFoxe 0,089); vysoký znak K/FP/T v buňce nad švovou nulou z +12,5 (+13,0), pořadí po řádku ne; přítok do 1 (normováno obsazeností) rukopis 20., 18. a 11. z 20)"
+zdroj_vysledku = "docs/fakta/fakta.toml I166"
+fakta = ["I166"]
+soubory = ["quarter_automaton_seeded_run.txt"]
+data_v_gitu = true
+vyplneno = "auto"
+```
+
+The centre of the wheel as an automaton over the four quarters of the row (RemoteFox, 22 Oct 2026): the state is the quarter the scribe writes from (input, output or both: open).
+
+Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu.
+
+Soubory: [quarter_automaton_seeded_run.txt](quarter_automaton_seeded_run.txt).

@@ -65,4 +65,4 @@ Kontrola: s prvním čtením každé závorky, s čárkou čtenou jako mezera a 
 - **Počet stránek u slova zahrnuje i „jen možná“.** `dairal` má v nástroji devět stránek, jistě stojí na pěti; na f58v, f106r, f108v a f111r vzniká jen spojením přes nejistou mezeru (`dair,al`; na f108v navíc s nejistým čtením, `da[ir:is],al`).
 - **Nástroj nezná naše čtení ani podoby textu:** žádné rozdělení slitých slov, žádné sloučení volných tvarů. Je to přepis.
 
-**Soubory:** `scripts/archive/reverse_index.py`, `data/reverse_index.json`, `tools/reverse_index/index.html`, `tools/reverse_index/data.js`
+**Soubory:** `scripts/archive/reverse_index.py`, `data/results/2026-10-08_reverse_index/reverse_index.json`, `tools/reverse_index/index.html`, `tools/reverse_index/data.js`

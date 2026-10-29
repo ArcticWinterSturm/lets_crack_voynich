@@ -1,8 +1,0 @@
-real wheel: {'W-circle judged': 30, 'W-circle': 15, 'W-paragraph judged': 31, 'W-paragraph': 15, 'either': 17, 'either judged': 19, 'A-circle judged': 9, 'A-circle': 9, 'A-paragraph judged': 16, 'A-paragraph': 13, 'bare': 5, 'bare all': 5}
-A-circle     real  9 (judged 9); dealt: mean 5.60, at least the real value in 181 of 5000; spread [(1, 20), (2, 107), (3, 354), (4, 793), (5, 1135), (6, 1133), (7, 848), (8, 429), (9, 142), (10, 29), (11, 10)]
-A-paragraph  real 13 (judged 16); dealt: mean 7.24, at least the real value in 27 of 5000; spread [(1, 4), (2, 20), (3, 84), (4, 258), (5, 564), (6, 850), (7, 1047), (8, 903), (9, 656), (10, 368), (11, 164), (12, 55), (13, 21), (14, 5), (15, 1)]
-W-circle     real 15 (judged 30); dealt: mean 14.59, at least the real value in 2569 of 5000; spread [(6, 1), (7, 2), (8, 10), (9, 28), (10, 81), (11, 220), (12, 453), (13, 700), (14, 936), (15, 913), (16, 732), (17, 519), (18, 256), (19, 118), (20, 24), (21, 5), (22, 2)]
-W-paragraph  real 15 (judged 31); dealt: mean 13.57, at least the real value in 1755 of 5000; spread [(5, 2), (6, 2), (7, 15), (8, 63), (9, 114), (10, 280), (11, 469), (12, 713), (13, 805), (14, 782), (15, 698), (16, 503), (17, 320), (18, 158), (19, 53), (20, 16), (21, 5), (22, 1), (25, 1)]
-bare         real  5 (judged 5); dealt: mean 2.43, at least the real value in 9 of 5000; spread [(2, 3087), (3, 1662), (4, 242), (5, 9)]
-either       real 17 (judged 19); dealt: mean 16.24, at least the real value in 2177 of 5000; spread [(11, 1), (12, 13), (13, 89), (14, 357), (15, 934), (16, 1429), (17, 1358), (18, 656), (19, 163)]
-A-circle: every judged word fits, with at least 9 judged: 8 of 5000
