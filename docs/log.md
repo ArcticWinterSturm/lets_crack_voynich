@@ -544,3 +544,12 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - síla pod kotvou (2 520 plantů, T + 50 = 1 379,3): qonly `q` i `piece` „ne“ 11 / pod rozlišením 241 (10 z 11 jednotka `verbose`); tvar × kus: pravítko po / před / celé 0,00 / 0,00 / 0,14, nit celé 0,89, zobáček celé 1,00; od vstupu 2 rozlišeno v 248 z 252 tříd (planty 2 495 z 2 520)
 - srovnání se vstupem na řadě (I238, `data/results/2026-10-27_geo_readback2/2026-10-28_geo_readback2d/geo_readback2d_run.txt`): −707 / −757, „ne“ 86 z 306, planty nad podlahou +1 092 až +1 947
 - → I246 slabé (vstup 4 ve vlně 2: „ne“ jen v 11 z 252 tříd); vlna 3 se vstupem 4 (3aq4) běží; T120 otevřená
+
+### 29. 10. 19:00 · Vlna 3 geometrického hledání se vstupem na prstenci 4 (geo_readback3 `--space 3aq4`, geo_readback3_floor `--space 3aq4`; zápis Claude)
+
+- prostor 3aq4: bloky 2aq4 × 16 kroků (počet `i` / `e`), 516 672 strojů v 2 968 dávkách, písmeno na abecedě prstence 4, kotva `q`, kanon `sh`+`y`, jeho čtení f66r; pravidlo bd3ea022 registrované před měřením; měřeno v 4b0d4f5d
+- kontroly 5/5: planty nad rozdanými koly nejhůř +1 464, nad podlahou + 50 +1 444,6 / +1 413,7 / +1 628,6 / +1 645,5, zpět nejhůř 0,729; Timm vynechaný nejvýš −408,9; dvojčata se vstupem 2 všechna rozlišena (C3 vstupem 2 `qokar` nevybere)
+- f66r 3aq4: G wheel 307,3 proti max 805,9, signs 200,8 / 288,2, lines 214,5 / 336,5; excess −498,6, nad podlahou −548,6, rank 21, kandidát 0; nejlepší `letter beak after step ecount [e from place x17] T34 in 4 out alt13`, read 0,88, od klíče bez kroku odstup −20,8; předpověď „f66r inside the nulls in most classes“ sedí
+- síla pod kotvou (2 240 plantů, T + 50 = 1 280,1): qonly `q` i `piece` „ne“ 67 (`letter` 15, `verbose` 52) / pod rozlišením 157; pravítko klik 1 po / před / celé 0,12 / 0,07 / 0,69, klik 17 0,14 / 0,10 / 0,65, nit 0,99 až 1,00; read back medián 0,74; od vstupu 2 rozlišeno ve 224 z 224 tříd (planty 2 240 z 2 240); verdikt krabičky weak (síla nedeklarovaná)
+- srovnání: vlna 2 vstup 4 (I246) −517 / −567, „ne“ 11 z 252; vlna 3 vstup 2 (I244) −551,8 / −601,8, „ne“ 231 z 272
+- → I247 slabé (vstup 4 ve vlně 3: „ne“ v 67 z 224 tříd); vstup 4 má obě vlny hotové, f66r ve všech v nulách; T120 otevřená (pod rozlišením 241 / 157 tříd)

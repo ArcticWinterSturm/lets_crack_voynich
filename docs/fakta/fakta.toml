@@ -3286,7 +3286,15 @@ stav = "⚠"
 sekce = "I"
 fakt = "[Vlna 2 se vstupem na prstenci 4 f66r nepřečetla](EXPERIMENTY.md#geometricke-hledani-se-ctenim-zpet-vlna-2-na-f66r-se-vstupem-na-prstenci-4-i246): ve 291 600 strojích 2aq4 (vlna 2 s kotvou `q`, písmeno na abecedě prstence 4 = 17 jednoznakových znaků na 30 položkách; RemoteFox 28. 10.: „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“) pravé kolo nečte stránku líp než přeházená kola; planty se najdou a přečtou. „Ne pro skoro úplnou šifru“ jen v 11 z 252 tříd (10 z nich jednotka `verbose`), 241 pod rozlišením: slabé."
 cisla = "G wheel 238 proti max nul 755, signs 220 / 290, lines 195 / 271; excess −517, nad podlahou −567, poslední z 21, kandidát 0; planty A1–A3 nad podlahou +571 / +153 / +719, zpět nejhůř 0,365; Timm vynechaný nejvýš −275,5; síla 2 520 plantů, T + 50 = 1 379,3, qonly `q` i `piece` 11 / 241; od vstupu 2 rozlišeno v 248 z 252 tříd; vstup 2 (I238) −707 / −757, „ne“ 86 z 306"
-kontrola = "kontrola 5 z 5 (`box.control` geo_readback2_floor 2aq4, pravidlo 57d4336c); předpověď „f66r uvnitř nul“ sedí; meze I238 (pravítko = nit, síla pravítka 0,00 / 0,00 / 0,14; kotva `q`), vlna 3 se vstupem 4 běží; `scripts/geo_readback2_floor.py`, `data/results/2026-10-29_geo_readback2e_controls/geo_readback2e_controls_run.txt`, `data/results/2026-10-29_geo_readback2e/geo_readback2e_run.txt`"
+kontrola = "kontrola 5 z 5 (`box.control` geo_readback2_floor 2aq4, pravidlo 57d4336c); předpověď „f66r uvnitř nul“ sedí; meze I238 (pravítko = nit, síla pravítka 0,00 / 0,00 / 0,14; kotva `q`), vlna 3 se vstupem 4 I247; `scripts/geo_readback2_floor.py`, `data/results/2026-10-29_geo_readback2e_controls/geo_readback2e_controls_run.txt`, `data/results/2026-10-29_geo_readback2e/geo_readback2e_run.txt`"
+
+[[fakt]]
+kod = "I247"
+stav = "⚠"
+sekce = "I"
+fakt = "[Vlna 3 se vstupem na prstenci 4 f66r nepřečetla](EXPERIMENTY.md#geometricke-hledani-se-ctenim-zpet-vlna-3-na-f66r-se-vstupem-na-prstenci-4-i247): ve 516 672 strojích 3aq4 (vlna 3 = krok kola po slově o počet `i` nebo `e`, písmeno na abecedě prstence 4; RemoteFox 28. 10.: „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“) pravé kolo nečte stránku líp než přeházená kola; planty se najdou a přečtou. „Ne pro skoro úplnou šifru“ v 67 z 224 tříd (52 z nich jednotka `verbose`), 157 pod rozlišením: slabé."
+cisla = "G wheel 307,3 proti max nul 805,9, signs 200,8 / 288,2, lines 214,5 / 336,5; excess −498,6, nad podlahou −548,6, poslední z 21, kandidát 0; planty C1–C4 nad podlahou +1 444,6 / +1 413,7 / +1 628,6 / +1 645,5, zpět nejhůř 0,729; Timm vynechaný nejvýš −408,9; síla 2 240 plantů, T + 50 = 1 280,1, qonly `q` i `piece` 67 / 157, read back medián 0,74; od vstupu 2 rozlišeno ve 224 z 224 tříd; vlna 2 vstup 4 (I246) −517 / −567, „ne“ 11 z 252; vlna 3 vstup 2 (I244) −551,8 / −601,8, „ne“ 231 z 272"
+kontrola = "kontrola 5 z 5 (`box.control` geo_readback3_floor 3aq4, pravidlo bd3ea022); předpověď „f66r uvnitř nul ve většině tříd“ sedí; meze I244 a I238 (pravítko = nit, síla pravítka klik 1 po / před / celé 0,12 / 0,07 / 0,69; kotva `q`; i-krok na f66r slabý test); nejlepší stroj na f66r od klíče bez kroku nerozlišen (−20,8); `scripts/geo_readback3_floor.py`, `data/geo_readback3d_controls_run.txt`, `data/results/2026-10-29_geo_readback3d/geo_readback3d_run.txt`"
 
 [[fakt]]
 kod = "O/H5, H6"

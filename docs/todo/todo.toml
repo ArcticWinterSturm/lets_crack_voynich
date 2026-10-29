@@ -103,7 +103,7 @@ nazev = "Vlny 2 a 3 geometrického hledání na f66r"
 remotefox = true
 co = "(jeho postup; `geo_readback2`, `geo_readback3`, [rodina](docs/distributed/rodiny/geometricke_hledani.md)). Hotovo pod kanonem `sh`+`y`: vlna 2 (2aq, kotva `q`) f66r nepřečetla, „ne pro skoro úplnou šifru“ v 86 z 306 tříd pod silou s kotvou (qonly `q` i `piece`), jinde slabé ([I238](docs/EXPERIMENTY.md#geometricke-hledani-se-ctenim-zpet-vlna-2-na-f66r-faze-b-b2-c2-i238)); vlna 3 (krok o počet `i` / `e`) taky ne, „ne“ v 231 z 272 tříd ([I244](docs/EXPERIMENTY.md#geometricke-hledani-se-ctenim-zpet-vlna-3-na-f66r-krok-o-pocet-i-nebo-e-i244)). Zbývá: vstup na prstenci 4 (T120), pravítko jako samostatný písař (řádek níž), i-krok na rukou 2–3 (f66r je jedna stránka a `ain` má 1×; T015), otočení disku podle znaku u řádku (T122); 2b bez verdiktu (P-C)."
 pohled = "29. 10."
-stav = "hotovo (I238, I244); vstup na 4: vlna 2 slabé (I246), vlna 3 běží (T120), otočení disku zapsáno (I245, slabé), pravítko a i-krok na rukou 2–3 nikdo na tom nedělá."
+stav = "hotovo (I238, I244); vstup na 4: vlna 2 slabé (I246), vlna 3 slabé (I247; T120), otočení disku zapsáno (I245, slabé), pravítko a i-krok na rukou 2–3 nikdo na tom nedělá."
 fakta = ["I238", "I244", "I245"]
 
 [[ukol]]
@@ -245,8 +245,8 @@ nazev = "Osa strojů: vstupní prstenec 2 / 4"
 remotefox = true
 co = "(RemoteFox 26. 10.: vstup latinkou na řadě 2 — „4× se opakuje“ — nebo 4; 28. 10.: „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“): verdikty vln 2 a 3 platí jen pro vstup na 2; od 28. 10. večer osa vstupu v `geo_readback2` / `geo_readback3` (`--space 2aq4` / `3aq4`, rodiny `geo_readback2e`, `geo_readback3d`): abeceda prstence 4 = jeho 17 jednoznakových znaků na 30 položkách, homofony všechny položky znaku, protiznak z řady."
 pohled = "29. 10."
-stav = "vlna 2 (2aq4) hotová, f66r nepřečtena, slabé ([I246](docs/EXPERIMENTY.md#geometricke-hledani-se-ctenim-zpet-vlna-2-na-f66r-se-vstupem-na-prstenci-4-i246)): excess −517, nad podlahou −567, „ne pro skoro úplnou šifru“ jen v 11 z 252 tříd, 241 pod rozlišením; vlna 3 (3aq4) běží."
-fakta = ["I238", "I244", "I246"]
+stav = "obě vlny se vstupem na 4 spočítané, f66r nepřečtena, slabé: vlna 2 (2aq4, [I246](docs/EXPERIMENTY.md#geometricke-hledani-se-ctenim-zpet-vlna-2-na-f66r-se-vstupem-na-prstenci-4-i246)) excess −517, nad podlahou −567, „ne pro skoro úplnou šifru“ v 11 z 252 tříd; vlna 3 (3aq4, [I247](docs/EXPERIMENTY.md#geometricke-hledani-se-ctenim-zpet-vlna-3-na-f66r-se-vstupem-na-prstenci-4-i247)) excess −498,6, nad podlahou −548,6, „ne“ v 67 z 224 tříd. Pod rozlišením zbývá 241 / 157 tříd (hlavně pravítko); vstup 4 vyloučený není, další krok jen se silnějším rozlišením nebo na dalších stránkách."
+fakta = ["I238", "I244", "I246", "I247"]
 
 [[ukol]]
 id = "T123"
