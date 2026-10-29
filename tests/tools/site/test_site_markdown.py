@@ -1,7 +1,7 @@
 from tools.site.paths import slugify
-from tools.site.paths import unique_slug
-from tools.site.markdown import MARKDOWN
 from tools.site.markdown import folded
+from tools.site.markdown import MARKDOWN
+from tools.site.paths import unique_slug
 
 
 def test_slug_drops_accents_and_counts_repeats() -> None:

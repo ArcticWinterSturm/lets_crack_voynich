@@ -18,7 +18,7 @@ Scripty se pouští z `data/`: `cd data && PYTHONPATH=../scripts uv run --projec
 | [Stroje](scripts/stroje.md) | 50 | generátory a šifry, které mají text vyrobit |
 | [Popisky](scripts/popisky.md) | 14 | popisky, zodiak, rostliny, číslice |
 | [Knihovna](scripts/knihovna.md) | 15 | sdílené moduly |
-| [Web a údržba](scripts/web-a-udrzba.md) | 7 | prezentace, nástroje, úklid |
+| [Web a údržba](scripts/web-a-udrzba.md) | 10 | prezentace, nástroje, úklid |
 | [Jiné](scripts/jine.md) | 7 | co jinam nepadlo |
 
 Podle druhu: 279× měření, 53× obrázek, 52× lamač, 27× nástroj, 25× generátor, 23× knihovna, 10× výpis, 1× souhrn.
