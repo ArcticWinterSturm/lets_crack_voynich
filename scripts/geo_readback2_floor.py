@@ -134,7 +134,10 @@ before wave 2 with the letter entered on ring 4 ran (geo_readback2 --space 2aq4,
   piece one table each, as phase A3. Beside, never a check (his „spíš na 2“): every full plant read by its batch and
   key with the letter on the row (input 2), its excess over that batch's first 3 conditioned dealt wheels against
   its own machine's over its first 3, and per power class the share told apart (gap > 50 bits, or input 2 cannot
-  pick qokar; geo_readback2.told_apart). Nothing else changes: measure, checks, T, floors and words as for 2aq."""
+  pick qokar; geo_readback2.told_apart). Nothing else changes: measure, checks, T, floors and words as for 2aq.
+  Fixed after the controls of geo_readback2e_2aq_* came home (352 checkpoints), before any f66r number of 2aq4 was
+  seen: without power checkpoints of 2aq4 the power section read phase A's floors of 2a4, which has no phase A
+  (KeyError); it now says 'power not run' and the controls and their checks are reported."""
 
 
 def measure(data, rng) -> dict[str, object]:
@@ -389,6 +392,8 @@ def merge(args: argparse.Namespace) -> None:
                 print(power_report(space, plants, threshold, manuscript_holds, floor_used))
                 if entered:
                     print(distinction_report(space, plants))
+        elif entered:
+            print(f"\n{space} power: not run (no power checkpoints of {space} given); no word per class")
         elif anchored:
             print(f"{space} power beside (phase A, read without the anchor; no word): the {len(q_plants)} of {len(power_records[base])} power plants of {base} whose machine writes q")
             print(power_report(base, q_plants, threshold, None, floors[base]))

@@ -1,0 +1,1 @@
+/home/bystrousak/public/tmp/voynich/data/geo_readback2e_controls_run.txt
