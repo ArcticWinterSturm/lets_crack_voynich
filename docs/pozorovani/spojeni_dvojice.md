@@ -1,6 +1,6 @@
 # Dvojice značek z kola a skupiny znaků z f66r v běžném textu
 
-Pracovní poznámky k hypotéze 9 RemoteFox ze stránky `remotefox_analyza_kola.md` („zkusit podrtit u stejného písaře statistiku těch párů písmen z potenciálních rewrite rules, vidíme nad textem, že by se něco dělo s těmi páry?“). Noční větev 8. 10. 2026, měřil agent. Do spisu `remotefox_analyza_kola_pokusy.md` ani do `docs/FAKTA.md` to zapsané není; čísla jsou opsaná z `data/mark_pairs_in_text_run.txt`.
+Pracovní poznámky k hypotéze 9 RemoteFox ze stránky `remotefox_analyza_kola.md` („zkusit podrtit u stejného písaře statistiku těch párů písmen z potenciálních rewrite rules, vidíme nad textem, že by se něco dělo s těmi páry?“). Noční větev 8. 10. 2026, měřil agent. Do spisu `remotefox_analyza_kola_pokusy.md` ani do `docs/FAKTA.md` to zapsané není; čísla jsou opsaná z `data/results/2026-10-08_mark_pairs_in_text/mark_pairs_in_text_run.txt`.
 
 ## Výsledek
 
@@ -12,7 +12,7 @@ Tři nejsilnější věci:
 2. **Ruka 1 se od rukou 2 a 3 neliší.** Rozdíl hladiny ruka 1 minus ruka 2 je v téže míře −0,02 až +0,05 (p 0,598 až 0,814), ruka 1 minus ruka 3 +0,04 až +0,10 (p 0,279 až 0,786). Ze 168 rodin „dvě ruce × míra“ nedrží žádná; pod 0,05 jsou 2 políčka (ruka 1 minus ruka 2), 7 (ruka 1 minus ruka 3) a 1 (ruka 2 minus ruka 3, kde kolo nepsal nikdo), pokaždé ze zhruba 300.
 3. **Skupiny z f66r jsou naopak znaky, které se ve slovech zastupují.** V míře „záměna kdekoli ve slově“ (kolik rámů, tedy slov s jedním znakem vyndaným, nosí oba znaky) mají skupiny z f66r hladinu 0,64 až 0,69 u ruky 1, 0,66 až 0,76 u ruky 2, 0,68 až 0,74 u ruky 3 a 0,68 až 0,77 v celém textu (p 0,009 až 0,205; u ruky 3 medián 0,025, násobeno rodinami 1). Dvojice z kola jsou v téže míře pod středem (0,39 až 0,45 u ruky 1) a skupiny z f66r jsou v sousedství uprostřed (0,49 až 0,54). Stopa, ne nález: nepředpověděla jsem ji a po vynásobení nedrží.
 
-Kolik se zkoušelo: 56 měr na dvojici, dvě sady dvojic (kolo, f66r), pět textů (ruce 1, 2, 3, 5 a celý text), šest podob textu, u každého políčka hladina a rozptyl, k tomu tři dvojice rukou. Políček s výsledkem je 5 951, nejmenší p mezi nimi 0,001, vynásobeno 1. Přístroj jsem po kontrole dvakrát upravila (níž); první verze je v `data/mark_pairs_in_text_run_first.txt`.
+Kolik se zkoušelo: 56 měr na dvojici, dvě sady dvojic (kolo, f66r), pět textů (ruce 1, 2, 3, 5 a celý text), šest podob textu, u každého políčka hladina a rozptyl, k tomu tři dvojice rukou. Políček s výsledkem je 5 951, nejmenší p mezi nimi 0,001, vynásobeno 1. Přístroj jsem po kontrole dvakrát upravila (níž); první verze je v `data/results/2026-10-08_mark_pairs_in_text/mark_pairs_in_text_run_first.txt`.
 
 ## Co je nové proti I37, I38 a I68
 
@@ -299,4 +299,4 @@ Jak to čtu. Skupiny značek na kole vypadají v textu jako kusy obyčejných sl
 
 ## Soubory
 
-`scripts/archive/analysis/mark_pairs_in_text.py`, `data/mark_pairs_in_text_run.txt` (konečný běh, 299 s na Raspberry Pi 5, bez `Pool`), `data/mark_pairs_in_text_run_first.txt` (první verze: 52 měr, práh jen podle čekaného počtu, kontrola jen na falešných kolech).
+`scripts/archive/analysis/mark_pairs_in_text.py`, `data/results/2026-10-08_mark_pairs_in_text/mark_pairs_in_text_run.txt` (konečný běh, 299 s na Raspberry Pi 5, bez `Pool`), `data/results/2026-10-08_mark_pairs_in_text/mark_pairs_in_text_run_first.txt` (první verze: 52 měr, práh jen podle čekaného počtu, kontrola jen na falešných kolech).

@@ -19,7 +19,7 @@ Text jazyka napsaný jedno písmeno (slabika) na slovo, jádra přidělená podl
 
 Rukopis dává −0,01 až +0,05 bitu nad nulou, v rozpětí nul (0,002 až 0,018) nebo těsně nad ním, pod prahem 0,10. Rozluštěný text má ve slovníku jazyka 3 až 16 % slov.
 
-Verdikt: **slabé, přepočítává se**: jádro z `lines.GLYPHS` a `word_parts` nad EVA ([audit](../../data/remeasure_audit_2026-10-21.md) ř. 20). V abecedě kola s nulou, která drží rámy, zkouší totéž [rám je stav](ram_stav.md): `cap1` ne.
+Verdikt: **slabé, přepočítává se**: jádro z `lines.GLYPHS` a `word_parts` nad EVA ([audit](../../data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md) ř. 20). V abecedě kola s nulou, která drží rámy, zkouší totéž [rám je stav](ram_stav.md): `cap1` ne.
 
 ## Co z toho plyne pro stroj
 

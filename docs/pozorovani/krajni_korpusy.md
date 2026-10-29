@@ -1,6 +1,6 @@
 # Krajní korpusy, souvislý text a jazyky stejnou cestou
 
-*5. 10. 2026. Námět RemoteFox: mezery jsou nejméně spolehlivá věc v přepisu, takže přidat krajní podoby textu (rozdělený co nejvíc; mezery vyhozené a nalezené znovu), měřit souvislý text zvlášť a všechno pustit znovu. Během práce přibyly tři věci: [čtvrtá recenze](recenze_2026-10-06_b.md) ukázala, že rozdělení „do konce“ nerozliší rukopis od šumu; RemoteFox chtěl do systému texty skutečných jazyků, slepené stejně jako rukopis; a chtěl srovnání jako funkci dvou textů. Skripty `scripts/corpus.py`, `scripts/metrics.py`, `scripts/archive/analysis/extreme_corpora.py`, `scripts/archive/analysis/found_spaces.py`; výpisy `data/extreme/`, `data/found_spaces_run.txt`, `data/metrics/`.*
+*5. 10. 2026. Námět RemoteFox: mezery jsou nejméně spolehlivá věc v přepisu, takže přidat krajní podoby textu (rozdělený co nejvíc; mezery vyhozené a nalezené znovu), měřit souvislý text zvlášť a všechno pustit znovu. Během práce přibyly tři věci: [čtvrtá recenze](recenze_2026-10-06_b.md) ukázala, že rozdělení „do konce“ nerozliší rukopis od šumu; RemoteFox chtěl do systému texty skutečných jazyků, slepené stejně jako rukopis; a chtěl srovnání jako funkci dvou textů. Skripty `scripts/corpus.py`, `scripts/metrics.py`, `scripts/archive/analysis/extreme_corpora.py`, `scripts/archive/analysis/found_spaces.py`; výpisy `data/extreme/`, `data/results/2026-10-05_found_spaces/found_spaces_run.txt`, `data/metrics/`.*
 
 > !! **Pátá recenze (5. 10. 2026) tenhle dokument prošla. Body v „Krátce“ jsou podle ní opravené, rozbor níž je v původním znění.** ([recenze](recenze_2026-10-05_e.md); `docs/FAKTA.md` A46, A48, C12 až C15.) Stojí a je pevnější: slepení nedělá z jazyka rukopis. Jinak, než se tu psalo: čísla „klesne na 71 %“ a „řez vrátí 94 %“ říkají míň, než vypadají (první dělá hlavně losování při slévání, druhé platí jen pro slévání losem); návaznost 0,031 bitu po opatrném řezu z části vyrábí řez sám; „text beze slov“ z řetězu znaků píše z 84 % skutečná slova rukopisu; šest jazyků se švem ho nemá téhož druhu jako rukopis ([rozbor](sev_v_jazycich.md)); pásma pravítka pro A a B se překrývají; a z rozdílů A proti B při stejném rozvržení drží šev a délka slova, `qok` po `-y` ne.
 
@@ -312,7 +312,7 @@ Pravítko mezi skutečnými texty a co z něj plyne pro A a B je ve [srovnání]
 
 ## Vyloučení šifer v nové podobě
 
-Tři ze čtyř tříd z [vyloučení po řezu](vylouceni_po_rezu.md) jsem pustila na podobě „na samostatná slova“ (`scripts/archive/analysis/recheck_exclusions.py --forms standing`, výpisy `data/recheck/*_standing.txt`). Staré skripty opravdu četly rozdělený text: v podobě B vidí 26 109 slov místo 23 188. Žádný z nich si výsledky neukládá. Rozdělení do konce se neměřilo, korpusem není.
+Tři ze čtyř tříd z [vyloučení po řezu](vylouceni_po_rezu.md) jsem pustila na podobě „na samostatná slova“ (`scripts/archive/analysis/recheck_exclusions.py --forms standing`, výpisy `data/results/2026-10-04_recheck/*_standing.txt`). Staré skripty opravdu četly rozdělený text: v podobě B vidí 26 109 slov místo 23 188. Žádný z nich si výsledky neukládá. Rozdělení do konce se neměřilo, korpusem není.
 
 | třída | míra | jak je psán | opatrně | na samostatná slova | kontrola |
 |---|---|---|---|---|---|

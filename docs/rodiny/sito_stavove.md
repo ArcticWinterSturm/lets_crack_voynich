@@ -55,13 +55,13 @@ Drift po řádku, který rukopis má, umí vyrobit kolo, které se posouvá po s
 
 - Kontrola s otisky prošla jen s pevným startem řádku; se startem podle odstavce otisky otáčení nevidí.
 - Že přepis koncovek z kola vyrábí šev a že drift i šev vznikají i na zamíchaném kole, se ukázalo při ladění; výpis s čísly zatím v repu není.
-- Celý běh s otisky zatím nemá zápis v `EXPERIMENTY.md` ani řádek FAKTA; čísla jsou z výpisu `data/fingerprints_report_run.txt`.
+- Celý běh s otisky zatím nemá zápis v `EXPERIMENTY.md` ani řádek FAKTA; čísla jsou z výpisu `data/results/2026-10-16_fingerprints_report/fingerprints_report_run.txt`.
 - Jen stará francouzština, jen řez 2/3, jednotka slovo u otisků.
 
 ## Soubory a kódy
 
 - Scripty: `scripts/sito_stateful.py` (`--measure fingerprints`, `--fixed-start`), `scripts/fingerprints.py`, `scripts/archive/fingerprints_report.py` (součet celého běhu).
-- Výpisy: `data/sito_stateful_run.txt` (36 měr), `data/fingerprints_run.txt` (otisky rukopisu, kontrola, zkušební kus), `data/fingerprints_report_run.txt` (celý běh s pevným startem).
+- Výpisy: `data/results/2026-10-16_sito_stateful/sito_stateful_run.txt` (36 měr), `data/results/2026-10-16_sito_stateful/2026-10-16_fingerprints/fingerprints_run.txt` (otisky rukopisu, kontrola, zkušební kus), `data/results/2026-10-16_fingerprints_report/fingerprints_report_run.txt` (celý běh s pevným startem).
 - FAKTA: I128 v [tabulkách měření](../FAKTA.md); otisky stojí na řádcích D1, D2, D18, E1, I95, I96, I101, I112.
 - Zápis: [síto se stavem](../EXPERIMENTY.md#sito-se-stavem-i128).
 

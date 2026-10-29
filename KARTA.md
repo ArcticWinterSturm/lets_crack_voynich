@@ -81,7 +81,7 @@ Nečíst celé, hledat podle kódu nebo nadpisu: `docs/FAKTA.md` (tabulky měře
 
 ## Slabé, přepočítává se
 
-Stojí na skóre s2, vadné nule s3 nebo čtení rukopisu před kanonem; řádky a ceny přepočtu v [auditu](data/remeasure_audit_2026-10-21.md).
+Stojí na skóre s2, vadné nule s3 nebo čtení rukopisu před kanonem; řádky a ceny přepočtu v [auditu](data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md).
 
 - Text knihy jako jazyk přepsaný znak za písmeno: sloupec f66r (I92), střed kola (I97), prstence (I98), 126 kruhů, paprsků a popisků (I102); čtení nad EVA.
 - Klíč posouvaný nebo přepínaný po slovech, řádcích, stránkách, arších nad koncovkami a jádry (A23, A24, H17); čtení nad EVA, rozhodne otočení na stránku.

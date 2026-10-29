@@ -1,6 +1,6 @@
 # Je šev dva prstence kola pootočené proti sobě? Zúžený test
 
-Poznámky k větvi z rána 8. 10. 2026. Navazuje na široké hledání (`docs/pozorovani/spojeni_otaceni.md`, FAKTA I75), které rodinu „dva prstence proti sobě“ vidělo až od 37 % slov. Čísla jsou opsaná z `data/wheel_two_rings_run.txt`, kde to říkám, z `data/wheel_two_rings_run_first.txt`. Bez recenze.
+Poznámky k větvi z rána 8. 10. 2026. Navazuje na široké hledání (`docs/pozorovani/spojeni_otaceni.md`, FAKTA I75), které rodinu „dva prstence proti sobě“ vidělo až od 37 % slov. Čísla jsou opsaná z `data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run.txt`, kde to říkám, z `data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run_first.txt`. Bez recenze.
 
 > ?? **RemoteFox:** „koukej, co se stane, když najdeš ty písmena v tom kole … a observuj, co se děje, když rotuješ třeba tak, aby se srovnaly různé věci, co já vím současný znak a poslední předchozího slova.“
 
@@ -136,7 +136,7 @@ Před prvním během (docstring skriptu): rukopis nic, nejmenší podíl krát 9
 
 ## První verze, která neměla sílu
 
-`data/wheel_two_rings_run_first.txt`: jen zasazené texty, rukopis se nepočítal; 300 kol. Míra pro stálé φ byla průměrné pořadí výstupů pravidla mezi prvními znaky po každém posledním znaku. Zasazená pravidla viděla hůř než „z“: 40° při 10 a 20 % slov 96,3 a 17,0 % („z“ 84,7 a 1,0 %), 130° při 10 % 17,7 % („z“ pod 0,3 %), 200° při 20 % 6,7 % („z“ pod 0,3 %). Strop té míry je nízko, protože pravidlo čte jen asi sedm posledních znaků. Pak jsem na týchž třech pravidlech zkusila čtrnáct měr (bez výpisu, pořád bez rukopisu) a vybrala oříznuté odchylky políček. Protože byla vybraná na těch třech pravidlech, pojmenovala jsem čtyři další dřív, než jsem je zasadila; sílu čtu z nich (3 ze 4 při 10 % slov, 4 ze 4 při 20 %).
+`data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run_first.txt`: jen zasazené texty, rukopis se nepočítal; 300 kol. Míra pro stálé φ byla průměrné pořadí výstupů pravidla mezi prvními znaky po každém posledním znaku. Zasazená pravidla viděla hůř než „z“: 40° při 10 a 20 % slov 96,3 a 17,0 % („z“ 84,7 a 1,0 %), 130° při 10 % 17,7 % („z“ pod 0,3 %), 200° při 20 % 6,7 % („z“ pod 0,3 %). Strop té míry je nízko, protože pravidlo čte jen asi sedm posledních znaků. Pak jsem na týchž třech pravidlech zkusila čtrnáct měr (bez výpisu, pořád bez rukopisu) a vybrala oříznuté odchylky políček. Protože byla vybraná na těch třech pravidlech, pojmenovala jsem čtyři další dřív, než jsem je zasadila; sílu čtu z nich (3 ze 4 při 10 % slov, 4 ze 4 při 20 %).
 
 ## Meze
 
@@ -160,4 +160,4 @@ Před prvním během (docstring skriptu): rukopis nic, nejmenší podíl krát 9
 
 ## Soubory
 
-`scripts/archive/analysis/wheel_two_rings.py`, `data/wheel_two_rings_run.txt` (konečný běh, 294 s, bez `Pool`, BLAS na dvou vláknech), `data/wheel_two_rings_run_first.txt` (první verze, jen kontroly).
+`scripts/archive/analysis/wheel_two_rings.py`, `data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run.txt` (konečný běh, 294 s, bez `Pool`, BLAS na dvou vláknech), `data/results/2026-10-08_wheel_two_rings/wheel_two_rings_run_first.txt` (první verze, jen kontroly).

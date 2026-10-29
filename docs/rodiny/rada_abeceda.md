@@ -23,7 +23,7 @@ Stará francouzština (273 slov) zašifrovaná jednou hypotézou pole (latinka 2
 
 Na f66r je nejlepší 3,80 bitu (+6,4 sd nad mediánem pole 5,41): kolo stojí, čte se jen koncovka, italská abeceda od místa 18 pozpátku. Všech 15 nejlepších hypotéz je bez otáčení a z koncovek; výstup je salát (`dert sese dsee sese`), tedy přejmenování koncovek `y` / `dy`. Ruka 1: 3,76 bitu. Jazyk by měl 3,0 až 3,3 bitu.
 
-Verdikt: **slabé, přepočítává se**: čtení `lines.GLYPHS` nad EVA ([audit](../../data/remeasure_audit_2026-10-21.md) ř. 17).
+Verdikt: **slabé, přepočítává se**: čtení `lines.GLYPHS` nad EVA ([audit](../../data/results/2026-10-21_remeasure_audit_2026-10-21/remeasure_audit_2026-10-21.md) ř. 17).
 
 ## Co z toho plyne pro stroj
 
@@ -37,7 +37,7 @@ Verdikt: **slabé, přepočítává se**: čtení `lines.GLYPHS` nad EVA ([audit
 ## Soubory a kódy
 
 - Script: `scripts/archive/wheel_brute.py`.
-- Výpisy: `data/wheel_brute_run.txt`, `data/wheel_brute_ruka1_run.txt`.
+- Výpisy: `data/results/2026-10-12_wheel_brute/wheel_brute_run.txt`, `data/results/2026-10-12_wheel_brute_ruka1/wheel_brute_ruka1_run.txt`.
 - FAKTA: I109 v [tabulkách měření](../FAKTA.md).
 - Zápis: [řada jako abeceda s otáčením](../../remotefox/remotefox_analyza_kola_pokusy.md#cte-rada-jako-abeceda-po-poradku-s-nekterym-otacenim-list-f66r).
 

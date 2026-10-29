@@ -298,7 +298,7 @@ Celý obraz konce řádku u ruky 1, na tisíc slov poslední / uvnitř: `-ol`, `
 
 ## 6. Oprava pravidla konce řádku (`line_unit.py end`)
 
-Recenze našla tři věci; všechny tři jsou opravené a režim je přepočítaný. Starý výpis je v `data/line_unit_end_run_first.txt`.
+Recenze našla tři věci; všechny tři jsou opravené a režim je přepočítaný. Starý výpis je v `data/results/2026-10-05_line_unit_end/line_unit_end_run_first.txt`.
 
 **Reference planých zásahů (nález 2.2).** Četnost slov se pro každé zkoušené místo počítala jinak, takže předposlední slovo blokovala slova z konců řádků. Teď je jedna reference pro všechna místa: slova před posledními třemi slovy řádku.
 
@@ -340,9 +340,9 @@ Přebytek slov psaných jednou na konci řádku (A29) je beze změny 17,3 proti 
 
 | co | skript | výpis |
 |---|---|---|
-| váhy po kmenech, odhad `r`/`l`, vrstva, slovník | `scripts/archive/analysis/line_end_m.py` | `data/line_end_m_run.txt` |
-| slova na `-ly`, `-ry` | `scripts/archive/analysis/line_end_y.py` | `data/line_end_y_run.txt` |
-| ruka 1 | `scripts/archive/analysis/line_end_hand1.py` | `data/line_end_hand1_run.txt` |
+| váhy po kmenech, odhad `r`/`l`, vrstva, slovník | `scripts/archive/analysis/line_end_m.py` | `data/results/2026-10-05_line_end_m/line_end_m_run.txt` |
+| slova na `-ly`, `-ry` | `scripts/archive/analysis/line_end_y.py` | `data/results/2026-10-05_line_end_y/line_end_y_run.txt` |
+| ruka 1 | `scripts/archive/analysis/line_end_hand1.py` | `data/results/2026-10-05_line_end_hand1/line_end_hand1_run.txt` |
 | vrstva `ends` | `scripts/corpus.py` | `data/corpus/build_run.txt`, `data/corpus/tokens.tsv` |
-| pravidlo konce řádku | `scripts/archive/analysis/line_unit.py end` | `data/line_unit_end_run.txt` (a týž oddíl v `data/line_unit_run.txt`); starý `data/line_unit_end_run_first.txt` |
+| pravidlo konce řádku | `scripts/archive/analysis/line_unit.py end` | `data/results/2026-10-05_line_unit_end/line_unit_end_run.txt` (a týž oddíl v `data/results/2026-10-05_line_unit/line_unit_run.txt`); starý `data/results/2026-10-05_line_unit_end/line_unit_end_run_first.txt` |
 | testy vrstvy | `tests/test_corpus.py` | 14 testů |

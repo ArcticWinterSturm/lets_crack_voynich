@@ -2,7 +2,7 @@
 
 > !! **Vysoká priorita.** Tři stránky mají vedle textu nebo v kresbě řadu jednotlivých značek a berou je ze společné zásoby tvarů, včetně vzácných. Kruh na f57v rozlišuje dva různé tvary, které přepis oba píše `r`, a sloupec na f49v dělá týž rozdíl. Na f66r stojí dva vzácné znaky kruhu hned za sebou ve stejném pořadí jako v kruhu. Je to společná abeceda značek, kandidát na stupnici pomůcky. Že by sloupec na f49v šel v pořadí kruhu, se [po kontrole tvarů na skenech](../../remotefox_analyza_kola_pokusy.md#je-sloupec-na-f49v-taz-rada-jako-kruh-na-f57v-a-sloupec-na-f66r) nepotvrdilo.
 
-Stav 3. 10. 2026. Skripty: `scripts/archive/analysis/column_f66r.py` (pořadí proti kruhu, obě stránky), `scripts/column_f49v.py` a `scripts/archive/analysis/margin_key.py` (co značka říká o svém řádku). Výpisy: `data/column_f66r_run.txt`, `data/column_f49v_run.txt`, `data/margin_key_run.txt`. Tvary znaků na skenech jsou srovnané v `docs/pozorovani/cisla.md`; otázky, které tam zůstaly otevřené (`e` proti 16. místu kruhu, oblouček, číslice 1 až 5, polohy slov na f66r, stupnice v kresbách), jsou rozhodnuté na skenu f49v ve dvojnásobném rozlišení v `docs/pozorovani/skeny_dluhy.md`.
+Stav 3. 10. 2026. Skripty: `scripts/archive/analysis/column_f66r.py` (pořadí proti kruhu, obě stránky), `scripts/column_f49v.py` a `scripts/archive/analysis/margin_key.py` (co značka říká o svém řádku). Výpisy: `data/results/2026-10-02_column_f66r/column_f66r_run.txt`, `data/results/2026-10-02_column_f49v/column_f49v_run.txt`, `data/results/2026-10-02_margin_key/margin_key_run.txt`. Tvary znaků na skenech jsou srovnané v `docs/pozorovani/cisla.md`; otázky, které tam zůstaly otevřené (`e` proti 16. místu kruhu, oblouček, číslice 1 až 5, polohy slov na f66r, stupnice v kresbách), jsou rozhodnuté na skenu f49v ve dvojnásobném rozlišení v `docs/pozorovani/skeny_dluhy.md`.
 
 ## Tři místa
 
@@ -123,7 +123,7 @@ Co z toho zbývá: stránka je výjimečná tím, **co** na ní stojí (řada zn
 
 ## Je f66r slovník? (znak ↔ slovo)
 
-Otázka RemoteFox: dva sloupce vedle sebe, slova a znaky, [vypadají jako slovník](../../remotefox_analyza_kola_pokusy.md#je-f66r-slovnik-znak-slovo). Test: `scripts/archive/analysis/glossary_f66r.py`, výpis `data/glossary_f66r_run.txt`. Polohy slov vůči znakům jsou odečtené ze skenu (`docs/pozorovani/cisla.md`) a přeměřené (`docs/pozorovani/skeny_dluhy.md`, oddíl B3, tabulka `data/f66r_sloupce.tsv`): dvanáct slov z patnácti sedí jednoznačně, tři stojí na hraně mezi dvěma znaky (`saiin`, `qolsa`, `raral`). Kontrola: tatáž slova rozdaná znovu mezi svá místa.
+Otázka RemoteFox: dva sloupce vedle sebe, slova a znaky, [vypadají jako slovník](../../remotefox_analyza_kola_pokusy.md#je-f66r-slovnik-znak-slovo). Test: `scripts/archive/analysis/glossary_f66r.py`, výpis `data/results/2026-10-02_glossary_f66r/glossary_f66r_run.txt`. Polohy slov vůči znakům jsou odečtené ze skenu (`docs/pozorovani/cisla.md`) a přeměřené (`docs/pozorovani/skeny_dluhy.md`, oddíl B3, tabulka `data/f66r_sloupce.tsv`): dvanáct slov z patnácti sedí jednoznačně, tři stojí na hraně mezi dvěma znaky (`saiin`, `qolsa`, `raral`). Kontrola: tatáž slova rozdaná znovu mezi svá místa.
 
 ![f66r, středy slov a znaků v levém okraji a účaří řádků textu](../../images/znacky/f66r_sloupce_polohy.jpg)
 

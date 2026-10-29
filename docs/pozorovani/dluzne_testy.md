@@ -1,6 +1,6 @@
 # Dlužné testy z textu: sedm věcí, které byly navržené a nikdo je nespočítal
 
-*Pozorování, 3. 10. 2026. Zadání RemoteFox: spočítat testy, které v projektu zůstaly jen jako návrh, a u každého říct, co plyne pro pomůcku. Přepis `data/ZL3b-n.txt`. Skript `scripts/archive/analysis/owed_tests.py` (jedna funkce na test, `t1` až `t7`), výpis `data/owed_tests_run.txt`.*
+*Pozorování, 3. 10. 2026. Zadání RemoteFox: spočítat testy, které v projektu zůstaly jen jako návrh, a u každého říct, co plyne pro pomůcku. Přepis `data/ZL3b-n.txt`. Skript `scripts/archive/analysis/owed_tests.py` (jedna funkce na test, `t1` až `t7`), výpis `data/results/2026-10-03_owed_tests/owed_tests_run.txt`.*
 
 Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/owed_tests.py` (celé asi 15 minut; jednotlivý test: přidat `t1` až `t7`).
 

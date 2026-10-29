@@ -1,6 +1,6 @@
 # Otočná mřížka měněná po arších: test periody skládaný od začátku archu
 
-*5. a 6. 10. 2026. Test, který si vyžádala [třetí recenze](recenze_2026-10-06.md) (nález 1): na rukopisu dosud neběžel. Skript `scripts/archive/analysis/sheet_period.py`, výpisy `data/sheet_period_power_run.txt` (síla), `data/sheet_period_run.txt` (rukopis), `data/sheet_period_look_run.txt` (druhý pohled na to, co vyčnívalo), `data/sheet_period_example.txt` (příklad). Uložené řádky běhů jsou v `data/sheet_period/`. Společné kapitoly (`EXPERIMENTY.md`, `docs/FAKTA.md`, `ZMENY.md`, `SIFRA.md`, `HYPOTEZY.md`, `KARTA.md`) jsem neměnila; návrhy řádků a vět jsou na konci.*
+*5. a 6. 10. 2026. Test, který si vyžádala [třetí recenze](recenze_2026-10-06.md) (nález 1): na rukopisu dosud neběžel. Skript `scripts/archive/analysis/sheet_period.py`, výpisy `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_power/sheet_period_power_run.txt` (síla), `data/results/2026-10-06_sheet_period/sheet_period_run.txt` (rukopis), `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_look/sheet_period_look_run.txt` (druhý pohled na to, co vyčnívalo), `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_example/sheet_period_example.txt` (příklad). Uložené řádky běhů jsou v `data/sheet_period/`. Společné kapitoly (`EXPERIMENTY.md`, `docs/FAKTA.md`, `ZMENY.md`, `SIFRA.md`, `HYPOTEZY.md`, `KARTA.md`) jsem neměnila; návrhy řádků a vět jsou na konci.*
 
 ## Krátce
 
@@ -15,7 +15,7 @@
 
 Otočná mřížka je čtverec s vyříznutými okénky. Položí se na list, do okének se po řádcích napíšou první slova textu, mřížka se otočí o čtvrt otáčky, píše se dál, a po čtyřech polohách je čtverec plný. Pak se čtverec opíše po řádcích do knihy. Slova zůstanou stejná, změní se jen jejich pořadí, a to v každém čtverci stejně.
 
-Příklad na latinské větě *aqua vitae bis in die recipe radicem et folia (salviae)* a mřížce 3 × 3 (devět políček, desáté slovo už patří do dalšího čtverce). Okénka jsou vyříznutá v prvním řádku uprostřed, ve druhém uprostřed a ve třetím vlevo (`data/sheet_period_example.txt`):
+Příklad na latinské větě *aqua vitae bis in die recipe radicem et folia (salviae)* a mřížce 3 × 3 (devět políček, desáté slovo už patří do dalšího čtverce). Okénka jsou vyříznutá v prvním řádku uprostřed, ve druhém uprostřed a ve třetím vlevo (`data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_example/sheet_period_example.txt`):
 
 | poloha | první řádek | druhý řádek | třetí řádek |
 |---|---|---|---|
@@ -268,7 +268,7 @@ Proti volnější nule (jen arch) je to podle předpovědi: bloky od konce řád
 
 ### Druhý pohled na to, co vyčnívalo
 
-Jedenáct hodnot z několika tisíc, které byly nejvýš, znovu se 150 zamícháními proti dvěma přísnějším nulám (`data/sheet_period_look_run.txt`). První číslo je původní, druhé proti nule s prvním řádkem odstavce, třetí proti přeházeným celým řádkům.
+Jedenáct hodnot z několika tisíc, které byly nejvýš, znovu se 150 zamícháními proti dvěma přísnějším nulám (`data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_look/sheet_period_look_run.txt`). První číslo je původní, druhé proti nule s prvním řádkem odstavce, třetí proti přeházeným celým řádkům.
 
 | co | původně | první řádek držen | celé řádky přeházené |
 |---|---|---|---|
@@ -327,9 +327,9 @@ Tohle je moje čtení, ne měření. Test po arších reaguje na jakékoli pořa
 
 | stav | fakt | čísla | kontrola / skript |
 |---|---|---|---|
-| ⚠ | Test periody skládaný od začátku archu mřížku měněnou po arších v podmínkách rukopisu nevidí, když velikost archu nezná | zasazená mřížka 9/16/25/36 po arších, 6 textů, rozložení ruky 1 / 2 / 3: nad slovy jazyka nalezena (po arších, bije 20 zamíchání) 1 / 4 / 6 ze 6, arch trefí svou velikost 13 / 27 / 31 %; nad seznamem S1 2 / 2 / 3 ze 6 a 4 / 5 / 8 %, tentýž text bez mřížky 2 / 4 / 3 ze 6; při známých velikostech hodnota při správné velikosti mediánem +6,1 / +8,6 / +7,8 (slova) a +2,3 / +3,3 / +2,0 (S1) | `sheet_period.py power`, `data/sheet_period_power_run.txt`; zamíchaná slova ruky 0 ze 4; náhoda trefy 2,7 % |
+| ⚠ | Test periody skládaný od začátku archu mřížku měněnou po arších v podmínkách rukopisu nevidí, když velikost archu nezná | zasazená mřížka 9/16/25/36 po arších, 6 textů, rozložení ruky 1 / 2 / 3: nad slovy jazyka nalezena (po arších, bije 20 zamíchání) 1 / 4 / 6 ze 6, arch trefí svou velikost 13 / 27 / 31 %; nad seznamem S1 2 / 2 / 3 ze 6 a 4 / 5 / 8 %, tentýž text bez mřížky 2 / 4 / 3 ze 6; při známých velikostech hodnota při správné velikosti mediánem +6,1 / +8,6 / +7,8 (slova) a +2,3 / +3,3 / +2,0 (S1) | `sheet_period.py power`, `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_power/sheet_period_power_run.txt`; zamíchaná slova ruky 0 ze 4; náhoda trefy 2,7 % |
 | ⚠ | Ztracené slovo a slepení mřížku po arších před testem schovají | ruka 3, slova jazyka, po arších odchylka mediánem: přesně +6,8 (4,4 až 21,0), 1 / 2 / 3 slova na arch +4,9 / +4,6 / +3,1; slepeno 13,6 % mezer: počítání mimo na 41 místech z 300 slov, po řezu s chybami opatrného pravidla 9,5, volného 27; nalezeno 0 až 2 ze 6 | `sheet_period.py power`; řez napodoben změřenými chybami (87,5 % a 1,8 %; 88,5 % a 8,9 %), ne puštěn |
-| ✔ | Rukopis v testu periody po arších nemá nic, co by ukazovalo na jednu nebo několik velikostí | jednotka arch, 36 kombinací ruky, podoby a pohledu, nula držící místo v řádku: mediány +0,1 (společná velikost) / +0,5 (po arších) / 0,0 (sdílená), p do 0,05 u 2 / 3 / 1 (náhoda 1,2); jen 9, 16, 25, 36 nejvýš +2,8; tři nejvyšší hodnoty (4,1; 3,4; 3,6) po 150 zamícháních 2,2 až 2,4 a proti přeházeným řádkům 0,4 až 1,7 | `sheet_period.py manuscript`, `look`; `data/sheet_period_run.txt`, `data/sheet_period_look_run.txt`; síla viz řádek výš: nulový výsledek nevylučuje |
+| ✔ | Rukopis v testu periody po arších nemá nic, co by ukazovalo na jednu nebo několik velikostí | jednotka arch, 36 kombinací ruky, podoby a pohledu, nula držící místo v řádku: mediány +0,1 (společná velikost) / +0,5 (po arších) / 0,0 (sdílená), p do 0,05 u 2 / 3 / 1 (náhoda 1,2); jen 9, 16, 25, 36 nejvýš +2,8; tři nejvyšší hodnoty (4,1; 3,4; 3,6) po 150 zamícháních 2,2 až 2,4 a proti přeházeným řádkům 0,4 až 1,7 | `sheet_period.py manuscript`, `look`; `data/results/2026-10-06_sheet_period/sheet_period_run.txt`, `data/results/2026-10-06_sheet_period/2026-10-06_sheet_period_look/sheet_period_look_run.txt`; síla viz řádek výš: nulový výsledek nevylučuje |
 | ⚠ | U ruky 3 je vyloučena (slabě) mřížka po arších nad textem slovo za slovo s přesným počtem slov | zasazená 4,4 až 21,0 odchylky u 6 textů ze 6; rukopis ruky 3 ve 12 kombinacích −1,3 až +2,0 | `sheet_period.py`; 6 textů, 20 zamíchání; s jedním ztraceným slovem na arch 1,7 až 11,5 |
 | ✔ | Test periody od začátku odstavce ukáže signál, který je první řádek odstavce | ruka 3, volně rozdělený, bez začátku: 9,0 odchylky proti nule držící místo v řádku; když slova prvního řádku zůstanou v prvních řádcích 2,3, proti přeházeným celým řádkům 0,7 | `sheet_period.py look`, 150 zamíchání |
 | ⚠ | Testy po arších jsou proti nule držící místo v řádku kladné asi dvakrát častěji, než dá náhoda, bez oblíbené velikosti | p do 0,05 u 34 testů ze 432 (náhoda 14); nejvýš ruka 3, jen jisté mezery, bloky od konce řádku: +4,0 a +3,7 proti přísnějším nulám (p 0,007); text v pořadí řeči bez mřížky dá mediánem +0,6 až +3,0 | `sheet_period.py manuscript`, `look`; čím to je (řádek, odstavec), neměřeno |

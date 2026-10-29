@@ -10,7 +10,7 @@ Odkud na kole musí písař vzít kusy každého slova f66r a 200 nejčastějš�
 
 **Meze:** atlas nemá počet `e` s místem, „pod čím po otočení“ ani směr zobáčků; jediný opakující se kandidát „posun řady −8“ z 2,2 až 2,8, nestavět.
 
-**Soubory:** `scripts/wheel_atlas.py`, `data/wheel_atlas_f66r.md`, `scripts/wheel_atlas_rules.py`, `scripts/wheel_atlas_page_turn.py` s výpisy.
+**Soubory:** `scripts/wheel_atlas.py`, `data/results/2026-10-26_wheel_atlas/2026-10-26_wheel_atlas_f66r/wheel_atlas_f66r.md`, `scripts/wheel_atlas_rules.py`, `scripts/wheel_atlas_page_turn.py` s výpisy.
 
 ### Úhly glyfů a pravítko (nástroj)
 
@@ -20,7 +20,7 @@ RemoteFox: „nit do středu kola, nebo pravítko, a opisovat, co je na druhé s
 
 **Meze:** u spoje glyfů (lavice, šibenice se smyčkou) posun až ~0,5°; jednotka na čáře jde celá do jedné půlky. Ukázka na f76r.3 je bez nuly: `qokey` jedna čára složí ze dvou kusů 4×, `qokeey` ani jednou.
 
-**Soubory:** `scripts/f57v_glyph_angles.py`, `data/f57v_glyph_angles_run.txt`, `scripts/box/wheel/README.md`, `scripts/f76r_ruler_line.py`, `data/f76r_ruler_line_run.txt`.
+**Soubory:** `scripts/f57v_glyph_angles.py`, `data/results/2026-10-26_f57v_glyph_angles/f57v_glyph_angles_run.txt`, `scripts/box/wheel/README.md`, `scripts/f76r_ruler_line.py`, `data/results/2026-10-26_f76r_ruler_line/f76r_ruler_line_run.txt`.
 
 ### Výstupní prstenec jako skrytý stav, graf postav (I211, I212)
 
@@ -30,7 +30,7 @@ Vysvětlí slova líp skrytý stav „ze které části kola písař opisuje“ 
 
 **Meze:** emisi projde i plant se stavem losovaným po každém slově (z 3,6 a 9,3), takže měří, že slova jdou z kusů jednoho prstence, ne sled stavů. Bez otáčení disku; 14 až 19 % slov únikem.
 
-**Soubory:** `scripts/wheel_ring_state.py`, `data/wheel_ring_state_run.txt`.
+**Soubory:** `scripts/wheel_ring_state.py`, `data/results/2026-10-26_wheel_ring_state/wheel_ring_state_run.txt`.
 
 ### Žvatlání jako krok na kole (I213)
 
@@ -40,7 +40,7 @@ RemoteFox: „`qokeey qokey qokeed okedy` … hodně umělá slova“. Jsou mal�
 
 **Meze:** kontroly obou pojmenovaných hypotéz (naproti, `qo` ve čtvrtině `qokar`) taky neprošly (34 a 35 ze 40). `qo` ve čtvrtině `qokar`: z −0,2 / −0,1 / −1,6.
 
-**Soubory:** `scripts/neighbour_wheel_steps.py`, `data/neighbour_wheel_steps_run.txt`.
+**Soubory:** `scripts/neighbour_wheel_steps.py`, `data/results/2026-10-26_neighbour_wheel_steps/neighbour_wheel_steps_run.txt`.
 
 ### Znak před řádkem a popisky od čáry začátku (I210)
 
@@ -50,7 +50,7 @@ Předtesty 1 a 2 vlny 1. Nese znak navíc před řádkem informaci o slovech od 
 
 **Meze:** f66r (32 řádků) a f49v (26) samy pod rozlišením; jemnější nula by s 508 řádky skoro nic nepohnula; popisky bez plantu.
 
-**Soubory:** `scripts/column_char_line_info.py`, `data/column_char_line_info_run.txt`.
+**Soubory:** `scripts/column_char_line_info.py`, `data/results/2026-10-26_column_char_line_info/column_char_line_info_run.txt`.
 
 ### Geometrické hledání, vlna 1
 

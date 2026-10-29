@@ -38,7 +38,7 @@ Stav 3. 10. 2026 večer, všech šest navržených testů spočítáno. Podrobn�
 - Nuly ve vzdálenosti slov, návaznosti a lokalitě o řídké šifře s vatou bez opisu nic neříkají: řetěz sám je pro ně neviditelný. V tom měl kralyk pravdu.
 - Zbývá: přeskok podle celého slova (test pevného odstupu na něj nemá sílu), stálý přeskok stejný pro všechna slova, kombinace rysů, řetěz, který nezačíná prvním slovem odstavce.
 
-Skripty a výpisy: `scripts/naibbe_tests.py`, `data/naibbe_tests_run.txt`, `scripts/archive/analysis/fixed_offset.py`, `data/fixed_offset_run.txt`, `scripts/archive/analysis/kralyk_tests.py`, `data/kralyk_tests_run.txt`.
+Skripty a výpisy: `scripts/naibbe_tests.py`, `data/results/2026-10-03_naibbe_tests/naibbe_tests_run.txt`, `scripts/archive/analysis/fixed_offset.py`, `data/results/2026-10-03_fixed_offset/fixed_offset_run.txt`, `scripts/archive/analysis/kralyk_tests.py`, `data/results/2026-10-03_kralyk_tests/kralyk_tests_run.txt`.
 
 ## O čem je zbytek dokumentu
 
@@ -161,7 +161,7 @@ Kde si nejsem čtením jistá: návrh neříká, jestli se volba tabulky u dvoji
 
 ## Co se spočítalo
 
-Testy K1 a K2 z oddílu „Co by rozhodlo“ a k nim pravidlo S1 z kralykova návrhu (K1b), 3. 10. 2026. Skript `scripts/naibbe_tests.py`, výpis `data/naibbe_tests_run.txt`, tabulky a autorův šifrový text v `data/naibbe/` (zdroj a citace v `data/naibbe/ZDROJ.md`). Předpověď je zapsaná v hlavičce skriptu před měřením.
+Testy K1 a K2 z oddílu „Co by rozhodlo“ a k nim pravidlo S1 z kralykova návrhu (K1b), 3. 10. 2026. Skript `scripts/naibbe_tests.py`, výpis `data/results/2026-10-03_naibbe_tests/naibbe_tests_run.txt`, tabulky a autorův šifrový text v `data/naibbe/` (zdroj a citace v `data/naibbe/ZDROJ.md`). Předpověď je zapsaná v hlavičce skriptu před měřením.
 
 **Čím se šifrovalo.** Vlastní implementací z autorových tabulek, která si u každého slova pamatuje písmeno, tabulku a roli; autorův `naibbe.py` tohle nevrací a pravidlo S1 neumí. Při stejném semínku dává slovo od slova totéž co autorova funkce `encrypt_naibbe` (čtyři texty po 22 až 34 tisících slov, pokaždé shoda). Balíček 52 karet, dělení 17/36, jako v `naibbe.py`. Zašifrováno 50 textů psaných latinkou (jeden z každé jazykové skupiny, stejný výběr jako u strojů S1 až S3), z každého 20 000 slov, řádky po 10 slovech, odstavce po 8 řádcích, archy po 300 slovech; k tomu autorův hotový šifrový text Plinia (prvních 20 000 slov). Písmena mimo 23 písmen tabulek se vynechala, nejvýš 9,7 % textu. Před měřením se slova sloučila stejně jako rukopis v `lines.voynich_paragraphs` (`t→k`, `f→p`, `cth→ckh`, `cfh→cph`, `ii→i`, `sh→ch`), protože na takovém textu je síto kalibrované.
 
@@ -307,7 +307,7 @@ Kde si nejsem čtením jistá: návrh neříká, jak platné slovo vzniká ze sl
 - **Opisování s obměnou** jako zdroj vaty: generátor Timma a Schinnera je v jejich podobě vyloučen (opakování ob slovo 49krát, zarovnaná opakování 4 až 6krát, šev 0,03 až 0,05; F6, F8, D13), opisování uvnitř archu není vidět a paralelních míst je řádově míň než v textech (F21), opis z řádku výš nepotvrzen. Vata „hlavně opisem“ má tedy proti sobě víc měření než signál.
 - **Kontrola délkou řádku** (oddíl 6.2 návrhu) stojí na tom, že se podobná slova hromadí pod sebou; naše měření to nenašlo (E15).
 - **Slova vázaná na odstavec** (P14, P43): rukopis 1,08 až 1,15krát nad rozdání, texty medián 1,5.
-- **Test pevného odstupu sám se právě počítá** (`scripts/archive/analysis/fixed_offset.py`, výpis `data/fixed_offset_run.txt`; viz `ZMENY.md`, „Právě se dělá“). Ve výpisu, jak stál při psaní tohohle rozboru, zasazenou šifru součet skóre nenajde (odchylka součtu od nuly zamíchaných řádků u zasazeného textu −2,3 až +2,2, u rukopisu −0,9 až +2,9), takže o rukopisu zatím nic neříká. Závěr patří do zápisu toho pokusu, ne sem.
+- **Test pevného odstupu sám se právě počítá** (`scripts/archive/analysis/fixed_offset.py`, výpis `data/results/2026-10-03_fixed_offset/fixed_offset_run.txt`; viz `ZMENY.md`, „Právě se dělá“). Ve výpisu, jak stál při psaní tohohle rozboru, zasazenou šifru součet skóre nenajde (odchylka součtu od nuly zamíchaných řádků u zasazeného textu −2,3 až +2,2, u rukopisu −0,9 až +2,9), takže o rukopisu zatím nic neříká. Závěr patří do zápisu toho pokusu, ne sem.
 
 ### Co změřené není a muselo by se spočítat
 

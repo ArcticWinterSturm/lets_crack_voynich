@@ -30,4 +30,4 @@ Jak audit vznikl: tři čtenáři (agenti) prošli `docs/FAKTA.md` řádek po ř
 
 Skripty a čím čtou text: `topic_locality.py` (`lines`), `order_beyond_seam.py` (`lines`, `q_marker`), `word_distance.py` (`pages`), `part_attention.py` (`pages`), `facts.py` (`lines`), `slot_rings.py` (`label_pages`), `todo_rules.py` (`lines`, `label_pages`), `transposition.py` (`q_marker`), `null_readings.py` (`label_pages`), `class_seam.py` (`order_beyond_seam`). Žádný z nich nečte `corpus`.
 
-Meze: „rizikový“ je úsudek čtenářů, ne měření. Tabulky řádek po řádku, jak je čtenáři sepsali (bez diakritiky a bez redakce), jsou v `data/audit_korpusu_2026-10-06/`.
+Meze: „rizikový“ je úsudek čtenářů, ne měření. Tabulky řádek po řádku, jak je čtenáři sepsali (bez diakritiky a bez redakce), jsou v `data/results/2026-10-06_audit_korpusu/`.

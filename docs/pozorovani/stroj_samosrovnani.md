@@ -2,7 +2,7 @@
 
 > !! **Šev z postupu padá sám, zbytek jen zčásti, a pořadí řeči postup neschová.** Šifra, u které se řádek tabulky pro další slovo bere z posledního znaku právě napsaného slova a řádek písma začíná z klidu, dá šev uvnitř řádku (0,34 až 0,36 bitu; rukopis 0,24) a po rozdělení slitých slov ho má v rozsahu rukopisu v 9 textech z 10. Písař při tom nic nehlídá a čtenář čte slovo po slovu. Nejlepší varianta (P4) má v rozsahu rukopisu 19 / 16 / 21 / 23 měr z 36 ve čtyřech korpusech; řetěz s dorazem O2 má 10 / 11 / 7 / 9, list S1 15 / 15 / 15 / 14, návod pro písaře 25 / 25 / 29 / 30 (tyhle tři z druhého běhu měření strojů, 5. 10.). Samo nepadá: podíl slov psaných jednou (41 až 52 % proti 65 %), obliba koncovek po arších, slovo vracející se ob jedno, a hlavně pořadí řeči, které je v zápisu vidět (návaznost slov 1,2 bitu proti 0,005). Pořadí schová až zápis řádku na přeskáčku podle pásku (0,04 bitu, pořád nad rozsahem).
 
-*Pozorování, 5. 10. 2026. Zadání RemoteFox: postavit a změřit postup psaní, u kterého pravidelnosti rukopisu vzniknou samy, bez toho, aby je písař hlídal ([požadavky z praxe](../../SIFRA.md#provedeni)). Skript `scripts/archive/machines_selfsync.py`, výpis `data/machines_selfsync_run.txt`. Měřeno [systémem měření](../../SYSTEM.md) (36 měr, čtyři korpusy, rozsahy z půlek jazyka B), srovnání s [výsledky ostatních strojů](../system/vysledky_stroju.md).*
+*Pozorování, 5. 10. 2026. Zadání RemoteFox: postavit a změřit postup psaní, u kterého pravidelnosti rukopisu vzniknou samy, bez toho, aby je písař hlídal ([požadavky z praxe](../../SIFRA.md#provedeni)). Skript `scripts/archive/machines_selfsync.py`, výpis `data/results/2026-10-05_machines_selfsync/machines_selfsync_run.txt`. Měřeno [systémem měření](../../SYSTEM.md) (36 měr, čtyři korpusy, rozsahy z půlek jazyka B), srovnání s [výsledky ostatních strojů](../system/vysledky_stroju.md).*
 
 **Druhé kolo (5. 10. v noci)** zkoušelo dostat z postupu začátek řádku, oblibu koncovek po arších a slova psaná jednou; je [na konci](#druhe-kolo). Krátce: začátek řádku jde jen zčásti (70 % proti 88 %), oblibu koncovek dá list seznamu na arch přesně (176 mbit proti 169), ale za cenu hlavy slovníku, a slova jednou nezvedne nic nad 57 %.
 
@@ -224,7 +224,7 @@ Zapsané v hlavičce skriptu. První zkouška (dva texty, jen šev, slovník a n
 
 ## Druhé kolo
 
-Tři věci, které nejlepšímu stroji prvního kola (P4) chybějí, zkoušené jako vedlejší účinek postupu, ne jako pravidlo navíc. Všechny varianty stojí na P4 (kruh začátků podle posledního znaku, pásek, zvyk slévat). Výpis `data/machines_selfsync_run2.txt` (dvě volání skriptu za sebou: P4 až P11 a P12 až P14), stejných deset textů.
+Tři věci, které nejlepšímu stroji prvního kola (P4) chybějí, zkoušené jako vedlejší účinek postupu, ne jako pravidlo navíc. Všechny varianty stojí na P4 (kruh začátků podle posledního znaku, pásek, zvyk slévat). Výpis `data/results/2026-10-05_machines_selfsync/machines_selfsync_run2.txt` (dvě volání skriptu za sebou: P4 až P11 a P12 až P14), stejných deset textů.
 
 **Měřeno proti novým tabulkám.** Během druhého kola se po druhé recenzi změnil `scripts/metrics.py`: slovník se počítá na 9 000 slovech místo 10 000 (posunuly se rozsahy dvou měr slovníku, ostatních 34 je stejných). P4 má proti novým tabulkám stejných 19 / 16 / 21 / 23 měr jako v prvním kole. Jak tu škálu číst: vzorek téhož textu (každá druhá stránka jazyka B) má 36 měr z 36, jiná část rukopisu (jiná ruka a oddíl) 21 až 28. Srovnávací řádky ostatních strojů se v té době přeměřovaly, takže ve výpisu jsou ze staršího běhu (`machines_unmerged_*`).
 
@@ -355,6 +355,6 @@ Neřešeno. U P4 až P6 zbývá návaznost slov 0,033 až 0,038 bitu proti 0,005
 ## Soubory
 
 - `scripts/archive/machines_selfsync.py`: stroje, čtení zpět, měření přes `scripts/metrics.py`
-- `data/machines_selfsync_run.txt`: celý výpis prvního kola (110 běhů, hodnoty všech 36 měr, matice po textech)
-- `data/machines_selfsync_run2.txt`: výpis druhého kola (80 a 30 běhů, proti tabulkám z 5. 10.)
+- `data/results/2026-10-05_machines_selfsync/machines_selfsync_run.txt`: celý výpis prvního kola (110 běhů, hodnoty všech 36 měr, matice po textech)
+- `data/results/2026-10-05_machines_selfsync/machines_selfsync_run2.txt`: výpis druhého kola (80 a 30 běhů, proti tabulkám z 5. 10.)
 - srovnávací řádky: `data/metrics/machines_*.tsv`

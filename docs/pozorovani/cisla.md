@@ -1,6 +1,6 @@
 # Čísla ve Voynichově rukopisu: kde by mohla být a jestli se tak chovají
 
-*Pozorování, 2. 10. 2026. Otázka RemoteFox: „Můžeme tam najít čísla? Na čísla bych čekal jiné znaky, nebo tak něco.“ Přepis `data/ZL3b-n.txt`, skeny `data/scans/`, dobové texty `data/period/`. Skript `scripts/archive/analysis/numerals_hunt.py`, tabulka vzácných znaků `data/numerals_hunt.tsv`.*
+*Pozorování, 2. 10. 2026. Otázka RemoteFox: „Můžeme tam najít čísla? Na čísla bych čekal jiné znaky, nebo tak něco.“ Přepis `data/ZL3b-n.txt`, skeny `data/scans/`, dobové texty `data/period/`. Skript `scripts/archive/analysis/numerals_hunt.py`, tabulka vzácných znaků `data/results/2026-10-02_numerals_hunt/numerals_hunt.tsv`.*
 
 Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/numerals_hunt.py` (celé asi 3 minuty; jednotlivé části: přidat `rare`, `columns`, `words` nebo `strokes`).
 
@@ -19,7 +19,7 @@ Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. pyt
 
 ### Co jsem hledal
 
-Číslice by měly tvořit malou uzavřenou sadu (deset znaků, nebo pár znaků, které se skládají jako římské `i v x`), stát samostatně nebo ve skupinách, a být husté v receptech a u diagramů. Udělal jsem soupis všech vzácných znaků přepisu: 85 kódů `@NNN;` a vzácná písmena `g x v b j z u`. U každého počet, stránky, druh lokusu a místo ve slově. Celá tabulka je v `data/numerals_hunt.tsv`.
+Číslice by měly tvořit malou uzavřenou sadu (deset znaků, nebo pár znaků, které se skládají jako římské `i v x`), stát samostatně nebo ve skupinách, a být husté v receptech a u diagramů. Udělal jsem soupis všech vzácných znaků přepisu: 85 kódů `@NNN;` a vzácná písmena `g x v b j z u`. U každého počet, stránky, druh lokusu a místo ve slově. Celá tabulka je v `data/results/2026-10-02_numerals_hunt/numerals_hunt.tsv`.
 
 ### Co jsem našel
 

@@ -44,7 +44,7 @@ Jádro samo, čtené jedním klíčem přes celou knihu, jazyk nenese, ani když
 ## Soubory a kódy
 
 - Script: `scripts/lamac_ramstav.py` (`--check`, `--variant cap1|cap2|unit|frame`).
-- Výpisy: kontrola latiny `data/lamac_ramstav_check_run.txt`, kontroly ostatních jazyků `data/lamac_ramstav_check_cap1_<jazyk>_<plant>_run.txt`, rukopis `data/lamac_ramstav_cap1_<jazyk>_run.txt`, souhrn všech 9 jazyků `data/ramstav_check_0627.txt`.
+- Výpisy: kontrola latiny `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_check/lamac_ramstav_check_run.txt`, kontroly ostatních jazyků `data/lamac_ramstav_check_cap1_<jazyk>_<plant>_run.txt`, rukopis `data/lamac_ramstav_cap1_<jazyk>_run.txt`, souhrn všech 9 jazyků `data/results/2026-10-21_ramstav_check/ramstav_check_0627.txt`.
 - Starší test jádra ve čtení před kanonem: [jádro slova](jadro.md) (I121).
 
 Stav: **hotovo** pro `cap1` (21. 10.) a `shift` (26. 10.).

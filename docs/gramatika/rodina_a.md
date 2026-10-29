@@ -69,4 +69,4 @@ Ruka 1 píše hlavně `aiin`, ruce 2 a 3 mají `ar` a `al` skoro stejně často 
 
 Je to počítání, ne test: žádná nula ani zasazená kontrola. Nic se neslučuje, `i` a `ii` zůstávají zvlášť.
 
-**Soubory:** `scripts/archive/analysis/a_family.py`, `data/a_family_run.txt`, FAKTA P52
+**Soubory:** `scripts/archive/analysis/a_family.py`, `data/results/2026-10-09_a_family/a_family_run.txt`, FAKTA P52

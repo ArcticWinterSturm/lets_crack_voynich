@@ -245,9 +245,9 @@ Kódy přidělí hlavní session.
 
 ## Soubory
 
-- `scripts/archive/cut_texts.py`, `data/cut_texts_run.txt`: čtyři podoby rukopisu, třídy tvaru, jazyky slité a rozříznuté, zamíchání; kolik hranic vrátí pravidla na jazycích.
-- `scripts/archive/analysis/cut_grammar_tests.py`, `data/cut_grammar_tests_run.txt`: staré testy na čtyřech podobách.
-- `scripts/archive/analysis/cut_classes.py`, `data/cut_classes_run.txt`: třídy, pořadí, kusy jako funkční slova, kus zvlášť proti kusu odříznutému.
-- `scripts/archive/analysis/cut_endings.py`, `data/cut_endings_run.txt`: koncovka a začátek, rukopis a jazyky.
-- `scripts/archive/analysis/cut_parallels.py`, `data/cut_parallels_run.txt`: paralely po řezu, zasazená kontrola, test mince.
+- `scripts/archive/cut_texts.py`, `data/results/2026-10-05_cut_texts/cut_texts_run.txt`: čtyři podoby rukopisu, třídy tvaru, jazyky slité a rozříznuté, zamíchání; kolik hranic vrátí pravidla na jazycích.
+- `scripts/archive/analysis/cut_grammar_tests.py`, `data/results/2026-10-05_cut_grammar_tests/cut_grammar_tests_run.txt`: staré testy na čtyřech podobách.
+- `scripts/archive/analysis/cut_classes.py`, `data/results/2026-10-05_cut_classes/cut_classes_run.txt`: třídy, pořadí, kusy jako funkční slova, kus zvlášť proti kusu odříznutému.
+- `scripts/archive/analysis/cut_endings.py`, `data/results/2026-10-05_cut_endings/cut_endings_run.txt`: koncovka a začátek, rukopis a jazyky.
+- `scripts/archive/analysis/cut_parallels.py`, `data/results/2026-10-05_cut_parallels/cut_parallels_run.txt`: paralely po řezu, zasazená kontrola, test mince.
 - `data/cut_cache/`: uložené mezivýsledky (přerušený běh pokračuje, kde skončil; smazáním souboru se blok spočítá znovu).

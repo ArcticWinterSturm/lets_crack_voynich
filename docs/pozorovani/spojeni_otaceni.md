@@ -1,6 +1,6 @@
 # Je šev pootočení prstenců kola proti sobě?
 
-Poznámky k noční větvi z 8. 10. 2026. Hledání, ne vyvracení: zadání RemoteFox bylo najít, jak by kolo na f57v dělalo vazbu mezi koncem slova a začátkem dalšího. Čísla jsou opsaná z výpisů `data/wheel_rotation_search_run.txt` a `data/wheel_rotation_search_within_run.txt`; kde stojí dvě čísla s lomítkem, je první z prvního výpisu a druhé z druhého (dvě nuly, viz níž). Bez recenze.
+Poznámky k noční větvi z 8. 10. 2026. Hledání, ne vyvracení: zadání RemoteFox bylo najít, jak by kolo na f57v dělalo vazbu mezi koncem slova a začátkem dalšího. Čísla jsou opsaná z výpisů `data/results/2026-10-08_wheel_rotation_search/wheel_rotation_search_run.txt` a `data/results/2026-10-08_wheel_rotation_search_within/wheel_rotation_search_within_run.txt`; kde stojí dvě čísla s lomítkem, je první z prvního výpisu a druhé z druhého (dvě nuly, viz níž). Bez recenze.
 
 > ?? **RemoteFox:** „koukej, co se stane, když najdeš ty písmena v tom kole někde, ať už libovolné z nich, a observuj, co se děje, když rotuješ třeba tak, aby se srovnaly různé věci, co já vím současný znak a poslední předchozího slova, protože ten víme ze statistik, že s tím nějak souvisí.“
 
@@ -216,4 +216,4 @@ Vyšlo: v celku ano (61 vzácných políček proti 51,4; 1 řádek z 35). Nevyš
 
 ## Soubory
 
-`scripts/archive/wheel_rotation_search.py`, `data/wheel_rotation_search_run.txt` (znaky rozdané mezi všechna místa prstence), `data/wheel_rotation_search_within_run.txt` (přepínač `--within`: jen mezi místa téhož druhu). Každý běh trvá asi šest minut, bez `Pool`.
+`scripts/archive/wheel_rotation_search.py`, `data/results/2026-10-08_wheel_rotation_search/wheel_rotation_search_run.txt` (znaky rozdané mezi všechna místa prstence), `data/results/2026-10-08_wheel_rotation_search_within/wheel_rotation_search_within_run.txt` (přepínač `--within`: jen mezi místa téhož druhu). Každý běh trvá asi šest minut, bez `Pool`.

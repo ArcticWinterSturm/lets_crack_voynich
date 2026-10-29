@@ -189,6 +189,6 @@ Co by rozhodlo, a tady to není:
 - Navíc jsem přidala: užší zásoby, W s prahem „aspoň dvakrát“, variantu značek 1. a 3. prstence podle glyfů (kvůli `sh` a `ch'`), popisky bez tří listů se značkami, seznam slov o jednom glyfu z textu a u všech záporných kontrol práh „aspoň dvakrát“.
 - Zasazená kontrola se známou odpovědí tu není: test je počítání nad 23 druhy a jeho sílu udává přesná nula.
 
-**Soubory:** `scripts/archive/analysis/wheel_alphabet.py`, `data/wheel_alphabet_run.txt`
+**Soubory:** `scripts/archive/analysis/wheel_alphabet.py`, `data/results/2026-10-06_wheel_alphabet/wheel_alphabet_run.txt`
 
 Pouští se z `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/wheel_alphabet.py > wheel_alphabet_run.txt`

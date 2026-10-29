@@ -44,7 +44,7 @@ Hledání tedy stroj své třídy najde, když tam je; 400 tahů někdy nestač�
 ## Soubory
 
 - Scripty: `scripts/archive/wheel_assembly.py`, `scripts/archive/wheel_assembly_summary.py`, `tests/archive/test_wheel_assembly.py`.
-- Výpisy: `data/wheel_assembly_run.txt` (obě kola, běh po běhu s tabulkou měr nejlepšího programu), `data/wheel_assembly_summary_run.txt`.
+- Výpisy: `data/results/2026-10-19_wheel_assembly/wheel_assembly_run.txt` (obě kola, běh po běhu s tabulkou měr nejlepšího programu), `data/results/2026-10-19_wheel_assembly_summary/wheel_assembly_summary_run.txt`.
 - FAKTA: I136. Zápis: [EXPERIMENTY](../EXPERIMENTY.md#slotovy-stroj-s-obsahem-nedosahne-tvaru-rukopisu-i136).
 
 Stav: **staženo** (19. 10. 2026, [FAKTA N23](../FAKTA.md#n-stazene-a-opravene-zavery-nevracet-se-k-nim)): test četl rukopis jedním čtením na knihu a skládal slovo z pevných sad; kolo přitom píše slovo po krocích (`e` dvakrát = `ee`, `e`+`d`+`e` = lavice s `d`), takže „ne“ je vlastnost testu, ne kola.

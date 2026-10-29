@@ -2,7 +2,7 @@
 
 > !! **Kandidát.** Slovo rukopisu jde rozřezat na deset drobných míst, ale ta místa nejsou volná. Chová se jako tři větší části: přední kus, počet `e` a zadní kus. Přední kus má kolem sedmnácti běžných nastavení, zadní kolem patnácti, počet `e` tři. Ani tyhle tři části ale nejsou nezávislé: přední kus sdílí se zadním 0,56 až 0,74 bitu. Dva kotouče po sedmnácti polohách a malé počítadlo jsou proto popis tvaru slova, ne doklad pomůcky.
 
-*Pozorování, 2. 10. 2026. Zadání RemoteFox: [je slovo řada malých kroužků, z nichž každý má pár poloh](../../EXPERIMENTY.md#je-slovo-rada-malych-krouzku-z-nichz-kazdy-ma-par-poloh)? Měřeno na textu odstavců [rukou 1, 2 a 3](../../PISARI.md) v přepisu `data/ZL3b-n.txt`. Skript `scripts/slot_rings.py`, výpisy `data/slot_rings_run.txt` (deset míst, sousední slova, okraje řádku, f49v) a `data/slot_pieces_run.txt` (přední a zadní kus). Šifra postavená na výsledku je v `docs/hypotezy_agenti/mechanismus.md`, oddíl M7.*
+*Pozorování, 2. 10. 2026. Zadání RemoteFox: [je slovo řada malých kroužků, z nichž každý má pár poloh](../../EXPERIMENTY.md#je-slovo-rada-malych-krouzku-z-nichz-kazdy-ma-par-poloh)? Měřeno na textu odstavců [rukou 1, 2 a 3](../../PISARI.md) v přepisu `data/ZL3b-n.txt`. Skript `scripts/slot_rings.py`, výpisy `data/results/2026-10-02_slot_rings/slot_rings_run.txt` (deset míst, sousední slova, okraje řádku, f49v) a `data/results/2026-10-02_slot_pieces/slot_pieces_run.txt` (přední a zadní kus). Šifra postavená na výsledku je v `docs/hypotezy_agenti/mechanismus.md`, oddíl M7.*
 
 Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/slot_rings.py` (všechno) nebo s argumentem `pieces` (jen přední a zadní kus).
 
@@ -267,7 +267,7 @@ Co tenhle popis drží a co ne:
 
 Co z toho zbývá jako poctivé tvrzení: řád velikosti sedí (kotouč s 15 až 25 polohami je to, co by se na stránku velikosti f57v vešlo a co tvar slova žádá), přesné číslo 17 nic nedokazuje.
 
-**Zkouška šifrou.** Šifra postavená přesně na tomhle (slabika na slovo, začátek slabiky volí přední kus, zbytek slabiky volí počet `e` a zadní kus) je změřená v `docs/hypotezy_agenti/mechanismus.md`, oddíl „[M7. Dva kotouče po sedmnácti a počítadlo e](../hypotezy_agenti/mechanismus.md#m7-dva-kotouce-po-sedmnacti-a-pocitadlo-e)“. Výsledek na 50 textech (`data/cipher_family_run3.txt`, mediány):
+**Zkouška šifrou.** Šifra postavená přesně na tomhle (slabika na slovo, začátek slabiky volí přední kus, zbytek slabiky volí počet `e` a zadní kus) je změřená v `docs/hypotezy_agenti/mechanismus.md`, oddíl „[M7. Dva kotouče po sedmnácti a počítadlo e](../hypotezy_agenti/mechanismus.md#m7-dva-kotouce-po-sedmnacti-a-pocitadlo-e)“. Výsledek na 50 textech (`data/results/2026-10-02_cipher_family/cipher_family_run3.txt`, mediány):
 
 | | kotouč otočený jednou za arch | oba kotouče se točí po každém slově | rukopis |
 |---|---|---|---|

@@ -44,7 +44,7 @@ PYTHONPATH=scripts ~/voynich_venv/bin/python3 -m box.sources wheel ruler 202.3  
 - Pravítko v θ je totéž pravítko v θ+180 s prohozenými stranami; `placements` drží jen polovinu, kde první oblouk začíná pod 180°.
 - **Krok** `step_between(a, b, discs)` = nejmenší pohyb z čáry, která skládá jedno slovo, na čáru, která skládá další: |změna θ| + součet |změn otočení disků| (otočení absolutní proti referenci).
 
-## Přesnost (z `data/f57v_glyph_angles_run.txt`)
+## Přesnost (z `data/results/2026-10-26_f57v_glyph_angles/f57v_glyph_angles_run.txt`)
 
 - Konce položek prstenců 1–4 jsou z tabulky prstenců (`box.sources.wheel.rings`). Na inkoustu sedí s mediánem 0,05–0,10° a v 90 % do 0,2–1,15°.
 - Řezy uvnitř položek prstenců (pološířka údolí inkoustu kolem řezu): medián ±0,10–0,15°, 90 % do ±0,35°, nejvýš ±0,8°. Zhruba 40 % řezů leží v mezeře mezi glyfy, zbytek na spoji (lavice, šibenice se smyčkou nad sousedem). U spoje rozhoduje i odhad šířek glyfů. Kontrolní obrázky `data/f57v_glyph_angles_ring*.png` tam ukazují posun až o ~0,5° (např. `e|e` v `okeeod`), tedy víc, než je šířka údolí. Nápisy středu jsou horší: medián ±0,4°, 90 % do ±1,6°.
@@ -52,7 +52,7 @@ PYTHONPATH=scripts ~/voynich_venv/bin/python3 -m box.sources wheel ruler 202.3  
 
 ## Co tu zatím není
 
-- nula pro skládání (otočené prstence, položky přeházené mezi místy, slova řádku v jiném pořadí; návrh na konci `data/f76r_ruler_line_run.txt`);
+- nula pro skládání (otočené prstence, položky přeházené mezi místy, slova řádku v jiném pořadí; návrh na konci `data/results/2026-10-26_f76r_ruler_line/f76r_ruler_line_run.txt`);
 - řez uvnitř jednotky (lavice `ch` = `e e` rozříznutá napůl): dnes jde jednotka na čáře celá do jedné půlky;
 - pool: jako `box.sources` zatím jen lokálně.
 

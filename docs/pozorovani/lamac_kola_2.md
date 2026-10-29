@@ -2,7 +2,7 @@
 
 **Výsledek: zvládl zčásti.** Když zná čtvrtinu stránky a má kolem 48 000 napsaných slov, přečte druhý lamač na řádcích, které při hledání neviděl, správně 35 až 90 % slov a vrátí 75 až 92 % návaznosti otevřeného textu; na 12 000 slovech a bez znalosti čtvrtiny stránky pomůcku nerozlouskne.
 
-Skript `scripts/archive/wheel_device_solver2.py`, výpis `data/wheel_device_solver2_run.txt`. Všechna čísla níž jsou z výpisu, pokud není řečeno jinak. Na rukopis lamač puštěn nebyl.
+Skript `scripts/archive/wheel_device_solver2.py`, výpis `data/results/2026-10-07_wheel_device_solver2/wheel_device_solver2_run.txt`. Všechna čísla níž jsou z výpisu, pokud není řečeno jinak. Na rukopis lamač puštěn nebyl.
 
 ## Jak lamač pracuje
 

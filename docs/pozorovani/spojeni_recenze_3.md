@@ -1,6 +1,6 @@
 # Třetí nezávislá recenze: zápisy I82 až I84 (8. 10. 2026, 8:12 až 8:35)
 
-Zadání: hledat, co je špatně, hlavně u I84. Četla jsem řádky I82 až I84 v `docs/FAKTA.md`, jejich zápisy ve `remotefox_analyza_kola_pokusy.md`, odrážky v `ZMENY.md` a `EXPERIMENTY.md`, na stránce `remotefox_analyza_spojeni_dokumentu.md` souhrn „Kde to stojí (8. 10. ráno)“, řádek 22 tabulky teorií a oddíl „Teorie 22“, tři skripty a jejich výpisy, a výpis `data/f66r_words_from_circles_run.txt` (podoba z 8:23). Do skriptů, výpisů ani dokumentů jsem nesáhla; tenhle soubor je jediný, který jsem zapsala.
+Zadání: hledat, co je špatně, hlavně u I84. Četla jsem řádky I82 až I84 v `docs/FAKTA.md`, jejich zápisy ve `remotefox_analyza_kola_pokusy.md`, odrážky v `ZMENY.md` a `EXPERIMENTY.md`, na stránce `remotefox_analyza_spojeni_dokumentu.md` souhrn „Kde to stojí (8. 10. ráno)“, řádek 22 tabulky teorií a oddíl „Teorie 22“, tři skripty a jejich výpisy, a výpis `data/results/2026-10-08_f66r_words_from_circles/f66r_words_from_circles_run.txt` (podoba z 8:23). Do skriptů, výpisů ani dokumentů jsem nesáhla; tenhle soubor je jediný, který jsem zapsala.
 
 **Čísla řádků platí pro commit `8f48e93`.** Vlastní kontrolní počty (ad hoc, `/home/bystrousak/.claude/jobs/18963875/tmp/check3_*.py`; importují funkce skriptů, zdroj `f66r_counting.py` upravují jen v paměti) jsou označené **„vlastní počet“**. Co je jen ze čtení kódu a výpisu, je označené **„čtením“**.
 
@@ -31,7 +31,7 @@ Zadání: hledat, co je špatně, hlavně u I84. Četla jsem řádky I82 až I84
 | všech 15 proti slovům se stejnou dvojicí | 0,757 | 0,677 | 0,28 % |
 
 - **Druh slova vysvětlí třetinu přebytku** (čekání stoupne z 0,634 na 0,677, tedy o 0,043 z 0,123). Zbylé dvě třetiny jsou dva běhy (`sa` `l` `y`, `dar` `y`) a jejich sourozenci.
-- **„Jedno slovo z každé rodiny“ rodiny nevyřazuje.** Ponechaná `rary` a `sals` mají 0,75 právě díky `dary` a `sal` (`data/f66r_words_from_wheel_run.txt:5`, `:6`). Věta „to je k listu přísné“ (`remotefox_analyza_kola_pokusy.md:2506`) platí jen napůl.
+- **„Jedno slovo z každé rodiny“ rodiny nevyřazuje.** Ponechaná `rary` a `sals` mají 0,75 právě díky `dary` a `sal` (`data/results/2026-10-08_f66r_words_from_wheel/f66r_words_from_wheel_run.txt:5`, `:6`). Věta „to je k listu přísné“ (`remotefox_analyza_kola_pokusy.md:2506`) platí jen napůl.
 - **Mezi patnácticemi popisků** leží těch osm slov 0,029 nad svými slovy k porovnání a stejně nebo výš je 33 patnáctic z 54; mezi 26 kruhovými texty je pro ně f57v čtvrté (za fRos, f69r, f71r).
 - **Test vznikl po shodách.** Docstring to říká sám (`scripts/archive/analysis/f66r_words_from_wheel.py:38` a `:39`: „Seen beforehand“); tvary (běhy do čtyř, oba směry) jsou převzaté z teorie 18, která vznikla nad postřehem `sa l y`.
 
@@ -56,7 +56,7 @@ Zadání: hledat, co je špatně, hlavně u I84. Četla jsem řádky I82 až I84
 | běhy nejvýš dvou položek | 271 | 0,723 | 0,623 | 0,11 % | 0,85 % | 6,05 % |
 
 - **Různých tvarů je 704,** ne „kolem tisíce“ (`remotefox_analyza_kola_pokusy.md:2514`, `docs/FAKTA.md:315`).
-- **Jen s celými položkami nezbyde nic;** stejně to má nová část výpisu hlavní relace (`data/f66r_words_from_circles_run.txt`: f57v 9. z 26, a kolo jen ze slov s běhy 0,019 nad, 29,72 %).
+- **Jen s celými položkami nezbyde nic;** stejně to má nová část výpisu hlavní relace (`data/results/2026-10-08_f66r_words_from_circles/f66r_words_from_circles_run.txt`: f57v 9. z 26, a kolo jen ze slov s běhy 0,019 nad, 29,72 %).
 - **Výsledek tedy stojí na bězích samostatných značek** (`sa` `l` `y`, `d` `o` `l`, `o` `r`) **a na jednom běhu s prohozenými položkami.** To je postřeh RemoteFox doslova, ne víc.
 
 **Jak opravit.** V zápisu a na stránce psát „`y` `dar`, položky v obráceném pořadí“. Do tabulky zápisu přidat řádky „jen po směru“ a „jen celé položky“. Hlavní číslo uvádět jako rozsah 0,02 až 0,8 % podle toho, jestli se prohozené položky berou.
@@ -105,7 +105,7 @@ Zadání: hledat, co je špatně, hlavně u I84. Četla jsem řádky I82 až I84
 
 ### 5. Výpis proti kruhovým textům: f57v je první z 26, ze stejného důvodu (pro informaci)
 
-**Co plyne z** `data/f66r_words_from_circles_run.txt`**.** Sloupec je kolu f57v blíž než kterémukoli jinému kruhovému textu (0,122 proti 0,074 u f73v). To je doklad, že nejde o vlastnost kruhových textů obecně; jiný test než nula ze slov knihy to je a I84 v něm obstál.
+**Co plyne z** `data/results/2026-10-08_f66r_words_from_circles/f66r_words_from_circles_run.txt`**.** Sloupec je kolu f57v blíž než kterémukoli jinému kruhovému textu (0,122 proti 0,074 u f73v). To je doklad, že nejde o vlastnost kruhových textů obecně; jiný test než nula ze slov knihy to je a I84 v něm obstál.
 
 **Meze (vlastní počet,** `check3_c.py`, `check3_e.py`; 80 slov k porovnání na slovo**).**
 
@@ -167,7 +167,7 @@ Bez spojení zmizí `o`–`saiin`, `r`–`qokar` a `x`–`shkeal` a nastoupí `o
 
 ### 8. I82 (čtením)
 
-Chybu jsem nenašla. Tři hypergeometrická čísla jsem přepočítala ručně: 2 ze 3 číslovaných u 5 druhých řádků z 32 je 280/4 960 = 5,65 %; u dvou řádků odstavců na `t` 30/4 960 = 0,60 %; tři řádky na `sair` u pěti druhých řádků 10/4 960 = 0,20 % (`data/f66r_paragraphs_run.txt:27`, `:28`, `:36`). Zápis říká, že rysy jsou vybrané po prohlédnutí, a 195 bere. `paired_off`, dělení na odstavce a f49v jsem neověřovala.
+Chybu jsem nenašla. Tři hypergeometrická čísla jsem přepočítala ručně: 2 ze 3 číslovaných u 5 druhých řádků z 32 je 280/4 960 = 5,65 %; u dvou řádků odstavců na `t` 30/4 960 = 0,60 %; tři řádky na `sair` u pěti druhých řádků 10/4 960 = 0,20 % (`data/results/2026-10-08_f66r_paragraphs/f66r_paragraphs_run.txt:27`, `:28`, `:36`). Zápis říká, že rysy jsou vybrané po prohlédnutí, a 195 bere. `paired_off`, dělení na odstavce a f49v jsem neověřovala.
 
 ## Co se nepotvrdilo
 

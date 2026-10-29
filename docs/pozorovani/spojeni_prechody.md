@@ -2,7 +2,7 @@
 
 Podklad k dívání k hypotéze 7 ze stránky `remotefox_analyza_kola.md` (RemoteFox: „sjet výstup stejného písaře a udělat statistiku přechodů, pak to zkusit najít v těch kolech“). Není to test: jsou to tabulky, co za čím v textu následuje, jako obrázky, a tytéž tabulky s osami v pořadí kola. Jediné číslo s nulou je u úhlopříčky, na konci.
 
-Skript `scripts/scribe_transitions.py`, výpis `data/scribe_transitions_run.txt` (všechny tabulky čísly, všechna jádra s počty), obrázky `images/spojeni/`. Čísla jsou opsaná z výpisu. Běh trvá asi dvě minuty. Bez nezávislé recenze.
+Skript `scripts/scribe_transitions.py`, výpis `data/results/2026-10-08_scribe_transitions/scribe_transitions_run.txt` (všechny tabulky čísly, všechna jádra s počty), obrázky `images/spojeni/`. Čísla jsou opsaná z výpisu. Běh trvá asi dvě minuty. Bez nezávislé recenze.
 
 ## Jak obrázky číst
 

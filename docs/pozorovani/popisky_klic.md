@@ -1,6 +1,6 @@
 # Popisky a klíč podle stránky: existuje pravidlo, které popisek jedné stránky převede na popisek druhé?
 
-*Pozorování, 4. a 5. 10. 2026. Námět RemoteFox ze 4. 10. (`SIFRA.md`, oddíl „Popisky“): popisky jsou jména věcí zapsaná šifrou, jejíž klíč závisí na stránce. Skript `scripts/archive/analysis/label_key.py`, výpis `data/label_key_run.txt`. Popisky v psané podobě, nic se neslučuje (`k` a `t`, `ch` a `sh` zůstávají zvlášť, protože klíč může sedět právě tam).*
+*Pozorování, 4. a 5. 10. 2026. Námět RemoteFox ze 4. 10. (`SIFRA.md`, oddíl „Popisky“): popisky jsou jména věcí zapsaná šifrou, jejíž klíč závisí na stránce. Skript `scripts/archive/analysis/label_key.py`, výpis `data/results/2026-10-05_label_key/label_key_run.txt`. Popisky v psané podobě, nic se neslučuje (`k` a `t`, `ch` a `sh` zůstávají zvlášť, protože klíč může sedět právě tam).*
 
 Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/label_key.py > label_key_run.txt` (asi 5 minut).
 

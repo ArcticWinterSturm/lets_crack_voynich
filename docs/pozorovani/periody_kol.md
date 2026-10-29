@@ -2,7 +2,7 @@
 
 > !! **Kolo v textu vidět není.** V žádné ruce, v žádné části slova (přední kus, počet `e`, zadní kus) a v žádné skupině (slova, první slova řádků, řádky se stejným písmenem, archy) nevyšla perioda od 2 do 40: nejvyšší skóre je 4,1 při prahu 5 a kontroly bez kola dávají až 4,5. Test by přitom našel kolo krokované po slově nebo po řádku, které působí aspoň na polovinu slov, s P = 4, 6, 12 i 17 pokaždé a dvě kola naráz taky; kolo krokované po archu nebo jen na řádcích s jedním písmenem test neuvidí, na to je v rukopisu málo kroků.
 
-*Pozorování, 3. 10. 2026. Otázka RemoteFox: kolo, které se pootočí o krok po každém slově, po řádku nebo po archu, nechá v textu periodu; je v rukopisu vidět? Skript `scripts/wheel_periods.py`, výpis `data/wheel_periods_run.txt`. Měřeno na textu odstavců [rukou 1, 2 a 3](../../PISARI.md) v přepisu `data/ZL3b-n.txt`; slovo rozdělené na přední kus, počet `e` a zadní kus jako v `docs/pozorovani/krouzky.md`. Test navazuje na [test periody u otočné mřížky](../hypotezy_agenti/mechanismus.md#test-periody-jde-mrizka-poznat) (`docs/hypotezy_agenti/mechanismus.md`, skupina (f)).*
+*Pozorování, 3. 10. 2026. Otázka RemoteFox: kolo, které se pootočí o krok po každém slově, po řádku nebo po archu, nechá v textu periodu; je v rukopisu vidět? Skript `scripts/wheel_periods.py`, výpis `data/results/2026-10-03_wheel_periods/wheel_periods_run.txt`. Měřeno na textu odstavců [rukou 1, 2 a 3](../../PISARI.md) v přepisu `data/ZL3b-n.txt`; slovo rozdělené na přední kus, počet `e` a zadní kus jako v `docs/pozorovani/krouzky.md`. Test navazuje na [test periody u otočné mřížky](../hypotezy_agenti/mechanismus.md#test-periody-jde-mrizka-poznat) (`docs/hypotezy_agenti/mechanismus.md`, skupina (f)).*
 
 ## Jak se hledá
 
@@ -29,7 +29,7 @@ Kolo s P polohami, které se po každém slově (řádku, archu) pootočí o kro
 
 ## Kontroly bez kola
 
-Nejvyšší skóre přes P od 2 do 40 v řadách, kde kolo není (výpis `data/wheel_periods_run.txt`, nahoře):
+Nejvyšší skóre přes P od 2 do 40 v řadách, kde kolo není (výpis `data/results/2026-10-03_wheel_periods/wheel_periods_run.txt`, nahoře):
 
 | řada | text zamíchaný uvnitř archu (ruce i šifra) | srovnávací texty zapsané šifrou, jak jsou |
 |---|---|---|
