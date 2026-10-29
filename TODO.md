@@ -12,17 +12,23 @@ Kolo na f57v je šifrovací pomůcka, text nese obsah, slova na sebe nenavazují
 
 ### Od RemoteFoxe (co zadal; pohled 29. 10.)
 
+Co zadal RemoteFox sám, jeho slovy. Má přednost před ostatními oddíly; položky se bez něj nepřeformulovávají ani neslučují.
+
 ```{todo}
 oddil = "Od RemoteFoxe"
 ```
 
 ### Geometrické hledání, interpret a stavba slova (P0, P1)
 
+Hlavní linie luštění: hledání postupu s kolem geometricky (čtení zpět na f66r), interpret programů kola (`wheel_vm`) a modely toho, jak se skládá slovo. Odtud jdou úlohy do poolu.
+
 ```{todo}
 oddil = "Geometrické hledání, interpret a stavba slova"
 ```
 
 ### Z noci 25./26. 10. (pohled 29. 10.)
+
+Testy a nápady z nočního rozboru 25./26. 10.: atlas tahů, zpětné omezení, kotvy a přepočty měr. Menší kroky, které zúží hledání.
 
 Směr: kolo je pomůcka, ne generátor kusů textu; RemoteFoxovo čtení z 6. 10. „kolo = abeceda nastavení, střed = transpozice ve slově, malá sada pravidel přepisu“ (`remotefox/remotefox_analyza_kola.md` ř. 249, 1713–1717, 1745, 1885–1913) je jediné čtení kola, kterému data neodporují.
 
@@ -32,11 +38,15 @@ oddil = "Z noci 25./26. 10."
 
 ### Starší (projde se při převodu na data; pohled 29. 10.: stojí, nikdo na tom nedělá, pokud u položky není jinak)
 
+Položky z doby před kanonem abecedy a geometrickým hledáním (zhruba do 23. 10.). Část už neplatí; před prací na nich projít, jestli mají smysl.
+
 ```{todo}
 oddil = "Starší"
 ```
 
 ## 1. Korpusy a systém měření
+
+Na čem a čím se měří: vrstvy korpusu, sada měr, řez slov. Údržba měřicího základu, ne luštění samo.
 
 Pohled 29. 10.: stojí, nikdo na tom nedělá.
 
@@ -46,6 +56,8 @@ oddil = "1. Korpusy a systém měření"
 
 ## 2. Řádek a jeho začátek
 
+Co dělá začátek řádku (písmeno navíc, první slovo) a jestli nese nějaké nastavení.
+
 Pohled 29. 10.: stojí, nikdo na tom nedělá.
 
 ```{todo}
@@ -53,6 +65,8 @@ oddil = "2. Řádek a jeho začátek"
 ```
 
 ## 3. Stroje a šifry
+
+Šifrové modely mimo kolo, které ještě nejsou rozhodnuté: šev za prvním znakem, homofony, mřížka.
 
 Pohled 29. 10.: stojí, nikdo na tom nedělá.
 
@@ -62,6 +76,8 @@ oddil = "3. Stroje a šifry"
 
 ## 4. Záchytné body zvenku
 
+Co by šlo opřít o něco mimo samotný text: sloupec na f49v, herbář v plném rozlišení, literatura.
+
 Pohled 29. 10.: stojí; paleograf a páry od lidí čekají na lidi zvenku.
 
 ```{todo}
@@ -69,6 +85,8 @@ oddil = "4. Záchytné body zvenku"
 ```
 
 ## 5. Popisky a názvy
+
+Popisky u kreseb a jména (rostlin, hvězd) jako místa, kde by mohl být znám otevřený text.
 
 Pohled 29. 10.: stojí, nikdo na tom nedělá.
 
@@ -78,6 +96,8 @@ oddil = "5. Popisky a názvy"
 
 ## 6. Obrázky očima
 
+Práce s kresbami bez počítání: herbář stránku po stránce, co obrázky vyprávějí, jak se kresba váže k textu.
+
 Pohled 29. 10.: stojí, nikdo na tom nedělá.
 
 ```{todo}
@@ -85,6 +105,8 @@ oddil = "6. Obrázky očima"
 ```
 
 ## 7. Čísla
+
+Hledání čísel a číslovek psaných slovy.
 
 Pohled 29. 10.: stojí, nikdo na tom nedělá.
 
@@ -94,6 +116,8 @@ oddil = "7. Čísla"
 
 ## 8. Prezentace
 
+Jak web a výsledky vypadají pro čtenáře: vzhled, přepis nad skenem, odkazy mezi strojem a jeho výsledkem.
+
 Pohled 29. 10.: stojí, nikdo na tom nedělá.
 
 ```{todo}
@@ -101,6 +125,8 @@ oddil = "8. Prezentace"
 ```
 
 ## 9. Údržba
+
+Kód, nástroje, staré audity a věci odložené, dokud RemoteFox neřekne. Nic z toho nevede přímo k přečtení.
 
 Pohled 29. 10.: stojí, nikdo na tom nedělá. Hrubá síla po programech, síto a kostra se od 26. 10. nepouštějí (test síly I199, I205; opis kusů kola odporuje I224); jejich položky níž čekají, až se k nim směr vrátí.
 
