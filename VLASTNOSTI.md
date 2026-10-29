@@ -95,7 +95,7 @@ Kanonická abeceda (lavice `ch` = `ee`, rodina `a` jeden znak, `g` = `m`, `h` = 
 - Barva stránky (informace o stránce v jednotkách textu) je v rukou 0,13 až 0,19, v jazycích nejvýš 0,05. Leží v rámu i v jádru slova (přebytek rámu +0,042 / +0,022 / +0,034, jádra +0,047 / +0,048 / +0,019): ruka 1 má přední rám a jádro, ruka 2 jádro, ruka 3 zadní rám. Stránka volí hlavně holou šibenici proti šibenici s `e` a počet `e` (jádra `k`, `ke`, `kee`, `eee`, `ee`); zda jako nastavení, nebo slovník stránky, test nerozliší. (I200, I201)
 - Se stránkou se mění i tvar vysokého znaku (holý / lavice / `ee` / `sh`) nad počet `e`, hlavně spojené `ch` proti rozepsanému `ee`; podoby `ckhy` / `kchy` / `keey` téhož jádra se po stránkách rozdělují různě. (I216, I221)
 - A a B jsou jeden slovník ve dvou podobách: stejná jádra a oblíbené koncovky (`chol` ↔ `chedy`), plynulý přechod se dvěma hrby. (H1, H7)
-- Rozdíl A/B zčásti dělá oddíl a rozvržení (herbář: šev 0,147 proti 0,217 bitu). (A48)
+- Rozdíl A/B zčásti dělá oddíl a rozvržení: v herbáři je šev A 0,110–0,135 proti 0,184–0,208 bitu u B (EVA 0,148 / 0,217), délkou se A a B v herbáři neliší (4,17 / 4,24 jednotky). (A48, I170)
 - A a B jsou si blízko jako dvojice děl v jedné řeči; jednu řeč od dvou nerozliší. (C15)
 - Pevná místa znaků a značky řádků mají všechny ruce stejné, liší se v síle švu. (H11)
 
