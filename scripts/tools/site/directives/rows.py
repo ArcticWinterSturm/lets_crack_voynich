@@ -14,8 +14,8 @@ from urllib.parse import unquote
 from tools.site import config
 from tools.site.paths import URL_SCHEME
 
-FACTS = Path("docs/fakta/fakta.toml")
-FACTS_PAGE = "docs/FAKTA.md"
+FACTS = Path(config.FACTS_REGISTER)
+FACTS_PAGE = config.FACTS_SOURCE
 TASKS = Path("docs/todo/todo.toml")
 THEORIES = Path("docs/teorie/teorie.toml")
 LINK_TARGET = re.compile(r"(\]\()([^)\s]+)")

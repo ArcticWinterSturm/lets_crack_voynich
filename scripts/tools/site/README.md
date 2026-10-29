@@ -34,7 +34,7 @@ Třídy modulů (`Documents`, `Links` …) nemají vlastní stav; sdílejí stav
 
 `site/.cache/site.pickle`: dva pickly, napřed verze kódu (sha balíku bez rendererů direktiv, assetů a `label_pages.py`), pak `BuildCache`; jiná verze = cache se nepoužije. Klíče:
 
-- markdown dokumentu: sha zdroje + otisk okolí (kam vede každý soubor a složka, řádky FAKTA, stránka strojů, SVG, které obrázky mají náhled) + sha direktiv dokumentu (pro každou: jméno, pohled, argumenty, sha kódu rendereru a sha každé závislosti z `depends`);
+- markdown dokumentu: sha zdroje + otisk okolí (kam vede každý soubor a složka, kódy a tvrzení z `docs/fakta/fakta.toml`, stránka strojů, SVG, které obrázky mají náhled) + sha direktiv dokumentu (pro každou: jméno, pohled, argumenty, sha kódu rendereru a sha každé závislosti z `depends`);
 - kotvy a odkazy vygenerované stránky: sha stránky;
 - rozměry obrázku: velikost a mtime souboru; náhled se dělá znovu, jen když je obrázek novější.
 
@@ -53,8 +53,8 @@ sekce = "A"
 | direktiva | argumenty | co vloží |
 |---|---|---|
 | `include` | `stranka` (cesta od kořene), `kotva` (kotva nadpisu na webu), `uroven` (úroveň vloženého nadpisu; výchozí o jednu pod nadpisem, pod kterým direktiva stojí) | oddíl jiné stránky (synced block): od nadpisu po další nadpis stejné nebo vyšší úrovně, nadpisy posunuté, relativní odkazy přepsané od kořene, nahoře odkaz „zdroj“; kanonické místo zůstává tam, kde je |
-| `fakta` | `kody`, nebo filtr `sekce`, `stav`, `stazeno`; `view = "tabulka"` (výchozí) / `"seznam"` | řádky `docs/fakta/fakta.toml` |
-| `todo` | `id`, nebo filtr `priorita`, `oddil`, `remotefox`; `view = "seznam"` | položky `docs/todo/todo.toml` |
+| `fakta` | `kody`, nebo filtr `sekce`, `stav`, `stazeno`; `view = "tabulka"` (výchozí) / `"seznam"` | řádky `docs/fakta/fakta.toml` ve tvaru tabulek `FAKTA.md`: čtyři sloupce, oddíly O, P a N vlastní (`fakta.LAYOUTS`); řádky jdoucí po sobě se stejnými sloupci = jedna tabulka |
+| `todo` | `id`, nebo filtr `priorita`, `oddil`, `remotefox`; `view = "seznam"` | položky `docs/todo/todo.toml` ve tvaru `TODO.md`: `- **P0 · název** co · pohled: stav`, `cislo` = číslovaná položka, `uvod` = odstavec před ní |
 | `teorie` | `id`, nebo filtr `stav`, `kdo`; `view = "tabulka"` | řádky `docs/teorie/teorie.toml` |
 
 Renderer = modul v `directives/` s `depends(args) -> list[Path]` (cesty od kořene repa, jejichž obsah výstup určuje) a `render(args, data) -> str`, kde `data` je text každé závislosti; vrací markdown, který se vloží místo bloku a projde stejným zpracováním jako text dokumentu (odkazy, kódy, kotvy, hledání). Jméno direktivy a `view` vybírají renderer (`directives.RENDERERS`).

@@ -4,6 +4,8 @@ from pathlib import Path
 import pytest
 from tools.site import cli
 from tools.site import directives
+from tools.site.directives import todo
+from tools.site.directives import rows
 
 FACTS = """
 [[fakt]]
@@ -27,6 +29,7 @@ kod = "N1"
 sekce = "N"
 stazeno = true
 fakt = "Withdrawn: words are words."
+proc = "F1: a word is no word of a language"
 """
 TASKS = """
 [[ukol]]
@@ -102,8 +105,54 @@ def test_todo_and_theories(registers: Path) -> None:
     cli.build(jobs=1)
 
     page = rendered(registers)
-    assert "<strong>P0 · Read f66r</strong> (T1) Read the page. · 29. 10.: nobody works on it (FAKTA A1)" in page
+    assert "<li><strong>P0 · Read f66r</strong> Read the page. · 29. 10.: nobody works on it</li>" in page
     assert "<td><code>wheel</code></td>" in page
+
+
+def test_section_with_other_columns_gets_its_own_table(registers: Path) -> None:
+    write_page(registers, '```{fakta}\nkody = ["A1", "N1"]\n```')
+
+    cli.build(jobs=1)
+
+    page = rendered(registers)
+    assert page.count("<table>") == 2
+    assert "<th>proč neplatí</th>" in page
+    assert "<td>F1: a word is no word of a language</td>" in page
+
+
+def test_todo_item_is_written_back_as_it_stood() -> None:
+    register = """
+[[ukol]]
+id = "T1"
+oddil = "Older"
+nazev = "Bullet"
+co = "first."
+
+[[ukol]]
+id = "T2"
+oddil = "Older"
+cislo = 2
+nazev = "Numbered:"
+uvod = "Then in this order:"
+co = ": clinging text"
+pohled = "29. 10."
+stav = "nobody"
+"""
+
+    text = todo.render({"oddil": "Older"}, {rows.TASKS: register})
+
+    assert text == "- **Bullet** first.\n\nThen in this order:\n\n2. **Numbered:**: clinging text · 29. 10.: nobody\n"
+
+
+def test_codes_lead_to_rows_of_the_register(registers: Path) -> None:
+    (registers / "docs" / "FAKTA.md").write_text('# Facts\n\n```{fakta}\nsekce = "A"\n```\n', encoding="utf-8")
+    write_page(registers, "As FAKTA A2 says.")
+
+    site = cli.build(jobs=1)
+
+    assert site.broken == []
+    assert 'href="FAKTA.html#A2" title="A claim with a | bar."' in rendered(registers)
+    assert '<tr id="A2">' in (registers / "site" / "d" / "docs" / "FAKTA.html").read_text(encoding="utf-8")
 
 
 @pytest.mark.parametrize(

@@ -144,6 +144,7 @@ HOME_CARDS = [
 
 
 FACTS_SOURCE = "docs/FAKTA.md"
+FACTS_REGISTER = "docs/fakta/fakta.toml"
 MACHINES_SOURCE = "docs/hypotezy_agenti/mechanismus.md"
 UNLINKED_SOURCES = (
     "docs/log.md",

@@ -89,8 +89,9 @@ class Documents:
     def render_fingerprint(self) -> str:
         """
         Everything besides its own text that the markdown of a document is rendered against: where every
-        file and folder of the project leads (links, bare file names, scans of pages), the rows of FAKTA and
-        the page of machines (codes), the SVGs that go inline and which pictures are shown as previews.
+        file and folder of the project leads (links, bare file names, scans of pages), the codes and claims of
+        the register of facts and the page of machines (codes), the SVGs that go inline and which pictures are
+        shown as previews.
         """
         svgs = [(path, *file_signature(path)) for path in self.images if suffix_of(path) == ".svg"]
         previewed = [
@@ -98,12 +99,15 @@ class Documents:
             for path in self.images
             if suffix_of(path) != ".svg" and (config.ROOT / path).stat().st_size > ARTICLE_IMAGE_BYTES
         ]
-        sources = [
-            (config.ROOT / source).read_bytes()
-            for source in (FACTS_SOURCE, MACHINES_SOURCE)
-            if (config.ROOT / source).is_file()
-        ]
-        state = (sorted(self.targets.items()), sorted(self.dir_targets.items()), svgs, previewed, sources)
+        machines = (config.ROOT / MACHINES_SOURCE).read_bytes() if (config.ROOT / MACHINES_SOURCE).is_file() else b""
+        state = (
+            sorted(self.targets.items()),
+            sorted(self.dir_targets.items()),
+            svgs,
+            previewed,
+            sorted(self.facts.items()),
+            machines,
+        )
         return sha256_of(repr(state).encode())
 
     def document_key(self, document: Document, fingerprint: str) -> tuple[str, str, str]:

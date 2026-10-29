@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import re
 import html
+import tomllib
 import posixpath
 from urllib.parse import unquote
 
@@ -29,12 +30,13 @@ from tools.site.markdown import html_token
 from tools.site.markdown import plain_text
 from tools.site.paths import relative_href
 from tools.site.config import CODED_SOURCES
+from tools.site.config import FACTS_REGISTER
 from tools.site.config import MACHINES_SOURCE
 from tools.site.config import UNLINKED_SOURCES
 
 CODE = re.compile(r"(?<![\w/.-])(M\d{1,2}b?|[A-PSTW]\d{1,3})(?![\w-])")
 FOLIO = re.compile(r"(?<![\w/.-])(f\d{1,3}[rv]\d?)(?!\w)")
-FACT_ROW = re.compile(r"^\| ([A-P]\d{1,3})\b[^|]*\|([^|]*)\|")
+FACT_CODE = re.compile(r"^[A-P]\d{1,3}$")
 MACHINE_CODE = re.compile(r"\b(M\d{1,2}b?|[FOPWGST]\d{1,2})\b")
 MACHINE_RANGE = re.compile(r"\b([FOPWGSTM])(\d{1,2}) až \1(\d{1,2})\b")
 SHEET_BEFORE = re.compile(r"(arch|archu|archy|archem|archů|sheet|složk[ay])\s*$")
@@ -57,11 +59,11 @@ class Links:
         self.facts: dict[str, tuple[str, str, str]] = {}
         self.machines: dict[str, tuple[str, str, str]] = {}
         if FACTS_SOURCE in outs:
-            for line in (config.ROOT / FACTS_SOURCE).read_text(encoding="utf-8").splitlines():
-                row = FACT_ROW.match(line)
-                if row:
-                    claim = re.sub(r"[*`]", "", row.group(2)).strip()
-                    self.facts[row.group(1)] = (outs[FACTS_SOURCE], row.group(1), claim)
+            with open(config.ROOT / FACTS_REGISTER, "rb") as register:
+                for row in tomllib.load(register)["fakt"]:
+                    if FACT_CODE.match(row["kod"]):
+                        claim = re.sub(r"[*`]", "", row["fakt"]).strip()
+                        self.facts[row["kod"]] = (outs[FACTS_SOURCE], row["kod"], claim)
 
         if MACHINES_SOURCE not in outs:
             return
