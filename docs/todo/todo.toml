@@ -111,7 +111,7 @@ id = "T002"
 oddil = "Od RemoteFoxe"
 nazev = "Vlna 3 · Pravítko jako samostatný písař"
 remotefox = true
-co = "(`geo_readback2`): zapisovač pravítka píše jen první čáru (`Wheel.write_cell` bere `psis[0]` = čára niti), plant psaný pravítkem je po znacích plant psaný nití; ve vlně 3 ať písař pravítka losuje stranu čáry po písmenu. Síla pravítka z fáze A (řádek tvar × kus ve výpisu síly; tvar se losuje po plantu, není to třída) je proto spodní odhad (konzervativní); floor B2 bere kontrolu „batch až na jednotku, thread za ruler“ (beak je jiný písař, ten se nezaměňuje) (`data/results/2026-10-26_geo_readback2/2026-10-27_geo_readback2b2_floor2/geo_readback2b2_floor2_run.txt`)."
+co = "(`geo_readback2`): zapisovač pravítka píše jen první čáru (`Wheel.write_cell` bere `psis[0]` = čára niti), plant psaný pravítkem je po znacích plant psaný nití; ve vlně 3 ať písař pravítka losuje stranu čáry po písmenu. Síla pravítka z fáze A (řádek tvar × kus ve výpisu síly; tvar se losuje po plantu, není to třída) je proto spodní odhad (konzervativní); floor B2 bere kontrolu „batch až na jednotku, thread za ruler“ (beak je jiný písař, ten se nezaměňuje) (`data/results/2026-10-27_geo_readback2/2026-10-27_geo_readback2b2_floor2/geo_readback2b2_floor2_run.txt`)."
 pohled = "29. 10."
 stav = "nikdo na tom nedělá; vlny 2 a 3 hotové se zapisovačem, který píše čáru niti (síla tříd s pravítkem dolní mez, I238, I244)."
 fakta = ["I238", "I244"]

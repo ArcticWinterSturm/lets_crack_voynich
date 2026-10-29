@@ -477,9 +477,9 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 
 ### 27. 10. 18:49 · Vlna 2 geometrického hledání, fáze B, B2, C2 (geo_readback2_floor; zápis Claude)
 
-- fáze B (`data/results/2026-10-26_geo_readback2/geo_readback2_run.txt`): P-C jako pravděpodobnost nula ve skóre; 68 % strojů 2aq na −inf na pravém kole, až 92 % na rozdaném; tři ze čtyř kontrol nan → FAIL, čtení zpět 0,37 → nevyhodnotitelné
+- fáze B (`data/results/2026-10-27_geo_readback2/geo_readback2_run.txt`): P-C jako pravděpodobnost nula ve skóre; 68 % strojů 2aq na −inf na pravém kole, až 92 % na rozdaném; tři ze čtyř kontrol nan → FAIL, čtení zpět 0,37 → nevyhodnotitelné
 - kotva (RemoteFox 27. 10.: „beru q jako úkon teď, 66 jako tabulku zatím ne“): 2aq 307 152 z 734 832, `q` = skok na `qokar`, rozdaná kola jen ta, kde dávka `qokar` vybere (10, f66r 20); podlaha z pěti Timmů pod kotvou medián +9,5, 90 % +124,5, nejvýš +722,9 bitu
-- B2 pod d0e4b037 (`data/results/2026-10-26_geo_readback2/2026-10-27_geo_readback2b2/geo_readback2b2_run.txt`): 4 z 5; u plantA2 vyhrál týž stroj s nití (zpět 0,992), pravý 213., mezera 1 647,6 bitu; příčina: `Wheel.write_cell` píše `psis[0]` (čára niti); pod 5ad18b1c (`data/results/2026-10-26_geo_readback2/2026-10-27_geo_readback2b2_floor2/geo_readback2b2_floor2_run.txt`) 5 z 5
+- B2 pod d0e4b037 (`data/results/2026-10-27_geo_readback2/2026-10-27_geo_readback2b2/geo_readback2b2_run.txt`): 4 z 5; u plantA2 vyhrál týž stroj s nití (zpět 0,992), pravý 213., mezera 1 647,6 bitu; příčina: `Wheel.write_cell` píše `psis[0]` (čára niti); pod 5ad18b1c (`data/results/2026-10-27_geo_readback2/2026-10-27_geo_readback2b2_floor2/geo_readback2b2_floor2_run.txt`) 5 z 5
 - planty: excess +2 043 / +1 876 / +1 141, nad podlahou +1 993 / +1 826 / +1 091, zpět 0,42 / 0,35 / 0,47; Timm vynechaný −859 až −255,5
 - C2 f66r (`data/results/2026-10-27_geo_readback2c2/geo_readback2c2_run.txt`): G wheel 331,7 / max nul 996,8, signs 314,4 / 316,5, lines 209,1 / 289,3; excess −665,1, nad podlahou −715,1, pravé kolo 21. z 21; nejlepší `letter beak after step cipherclass T34 out alt31`, read 0,71; verdikt weak (síla nan)
 - síla z fáze A (bez kotvy): 2 299 plantů 2a, jejichž stroj píše `q`, nad 302 z 540 tříd, práh 2 062,3 bitu; „ne“ 105, pod rozlišením 197
@@ -514,7 +514,7 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - jump_map: spouštěč lifty `sh` proti `q` r −0,52 / −0,48 / −0,30; `q` za sebou proti nule švu 0,35 / 1,16 / 1,19×; skok `q` z 0,637 / 0,315 / −0,051 (síla 0,04 / 0,13 / 0,09), `sh` −0,398 / −1,464 / −3,055; K1 q 4,24, `sh` 4,405; `so` `dk` `ot` `pch` K1 FAIL → text skok nepotvrzuje (I243)
 - bench_switch pod kanonem `sh` = s|r|d|y z `box.sources`: mark 24 z 0,571 / 1,045 / 0,162 (síla 1,00), mark any 0,233 / 1,255 / −1,359 (0,98 / 0,96 / 0,87) → ne; canon any 0,657 / 1,071 / −1,638 (0,44 / 0,78 / 0,19) → slabé (dřív nerozhodnuto); canon 24 K1 FAIL
 - icount_instruction pod týmž kanonem: E a K beze změny (I239); prstenec z −1,051 / −0,503 / 3,679, síla 0,90 / 0,93 / 1,00; posun −1,76 / −1,07 / 1,647, plant kroku 0,27 FAIL → I240 verdikt stejný
-- → I242 slabé, I243 slabé (sh ≠ q), I241 opraveno (canon slabé), I240 nová čísla; I238 se přepočítává (kontroly vlny 2 5/5, `data/results/2026-10-26_geo_readback2/2026-10-28_geo_readback2c_controls/geo_readback2c_controls_run.txt`)
+- → I242 slabé, I243 slabé (sh ≠ q), I241 opraveno (canon slabé), I240 nová čísla; I238 se přepočítává (kontroly vlny 2 5/5, `data/results/2026-10-27_geo_readback2/2026-10-28_geo_readback2c_controls/geo_readback2c_controls_run.txt`)
 
 ### 28. 10. 19:37 · Vlny 2 a 3 geometrického hledání na f66r pod kanonem `sh`+`y`, síla pod kotvou a osa qonly (geo_readback2_floor, geo_readback3_floor; zápis Claude)
 
@@ -542,5 +542,5 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - kontroly 5/5: planty nad rozdanými koly nejhůř +203,4, nad podlahou + 50 +571,3 / +153,5 / +718,6, zpět nejhůř 0,365; Timm vynechaný nejvýš −275,5
 - f66r 2aq4: G wheel 238,1 proti max 755,1, signs 219,6 / 290,5, lines 194,6 / 271,2; excess −517,0, nad podlahou −567,0, rank 21, kandidát 0; nejlepší `letter ruler after step cipherclass T4 in 4 out alt31`, read 0,95; předpověď „f66r uvnitř nul“ sedí
 - síla pod kotvou (2 520 plantů, T + 50 = 1 379,3): qonly `q` i `piece` „ne“ 11 / pod rozlišením 241 (10 z 11 jednotka `verbose`); tvar × kus: pravítko po / před / celé 0,00 / 0,00 / 0,14, nit celé 0,89, zobáček celé 1,00; od vstupu 2 rozlišeno v 248 z 252 tříd (planty 2 495 z 2 520)
-- srovnání se vstupem na řadě (I238, `data/results/2026-10-26_geo_readback2/2026-10-28_geo_readback2d/geo_readback2d_run.txt`): −707 / −757, „ne“ 86 z 306, planty nad podlahou +1 092 až +1 947
+- srovnání se vstupem na řadě (I238, `data/results/2026-10-27_geo_readback2/2026-10-28_geo_readback2d/geo_readback2d_run.txt`): −707 / −757, „ne“ 86 z 306, planty nad podlahou +1 092 až +1 947
 - → I246 slabé (vstup 4 ve vlně 2: „ne“ jen v 11 z 252 tříd); vlna 3 se vstupem 4 (3aq4) běží; T120 otevřená

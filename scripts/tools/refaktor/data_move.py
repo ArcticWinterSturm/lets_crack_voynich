@@ -10,8 +10,13 @@ plan:    from docs/system/refaktor/data_manifest.toml and the main checkout's da
 branch:  in the worktree: tracked files `git mv`; an untracked file that goes into git is copied from the main
          checkout and added; any other untracked file gets a link at its new place to the main checkout's file; the
          old links and the links of the junk go.
-untrack: in the worktree: files the manifest takes out of git (git = "ne") leave the index; a folder of results/
-         with such files gets a .gitignore naming them (`*` when nothing but the README stays).
+replan:  in the worktree after `branch`, when the manifest was computed again: the map in HEAD against a new plan;
+         every file whose place changes goes there (`git mv`, a link moved), a folder of results/ left with nothing
+         but its README goes; writes the new map and the transitions (current path <tab> new path) for
+         rewrite_paths.py. Then rewrite_paths.py --map <transitions> --apply, untrack, results_readme.py fill.
+untrack: in the worktree: files the manifest takes out of git (git = "ne") leave the index, files it puts in come
+         in (a link replaced by a copy); every folder of results/ with files out of git gets a .gitignore naming
+         them (`*` when nothing but the README stays); can run again, it writes the .gitignore files anew.
 main:    in the main checkout after the merge (--before = main before the merge): an untracked file goes to its new
          place, an old copy of a file the merge already brought is deleted when it is the same, a file the merge
          took out of git (and so off the disk) is written back from --before, at its new place or, when it stays
@@ -21,7 +26,8 @@ main:    in the main checkout after the merge (--before = main before the merge)
 Run from the project root:
     PYTHONPATH=scripts python3 -m tools.refaktor.data_move plan --main <main checkout>
     PYTHONPATH=scripts python3 -m tools.refaktor.data_move branch --main <main checkout>
-    PYTHONPATH=scripts python3 -m tools.refaktor.data_move untrack
+    PYTHONPATH=scripts python3 -m tools.refaktor.data_move replan --main <main checkout> --transitions <file>
+    PYTHONPATH=scripts python3 -m tools.refaktor.data_move untrack --main <main checkout>
     PYTHONPATH=scripts python3 -m tools.refaktor.data_move main --before <commit> [--apply]
 """
 
@@ -58,7 +64,10 @@ def main() -> None:
     commands = parser.add_subparsers(dest="command", required=True)
     for name in ("plan", "branch"):
         commands.add_parser(name).add_argument("--main", type=Path, required=True, help="the main checkout")
-    commands.add_parser("untrack")
+    replan = commands.add_parser("replan")
+    replan.add_argument("--main", type=Path, required=True, help="the main checkout")
+    replan.add_argument("--transitions", type=Path, required=True, help="where to write current -> new paths")
+    commands.add_parser("untrack").add_argument("--main", type=Path, required=True, help="the main checkout")
     main_step = commands.add_parser("main")
     main_step.add_argument("--before", required=True, help="main before the merge")
     main_step.add_argument("--apply", action="store_true", help="do it (default: only list)")
@@ -71,8 +80,12 @@ def main() -> None:
         write_plan(plan_moves(manifest, arguments.main.resolve()), list_junk(manifest))
     elif arguments.command == "branch":
         move_in_branch(plan_moves(manifest, arguments.main.resolve()), list_junk(manifest), arguments.main.resolve())
+    elif arguments.command == "replan":
+        moves = plan_moves(manifest, arguments.main.resolve())
+        replan_in_branch(previous_plan(), moves, arguments.transitions)
+        write_plan(moves, list_junk(manifest))
     elif arguments.command == "untrack":
-        take_out_of_git(manifest)
+        take_out_of_git(manifest, arguments.main.resolve())
     else:
         move_in_main(read_plan(), folders_moved(manifest), list_junk(manifest), arguments.before, arguments.apply)
 
@@ -222,7 +235,54 @@ def delete_links_and_empty_folders(folder: Path) -> int:
     return deleted
 
 
-def take_out_of_git(manifest: dict) -> None:
+def previous_plan() -> dict[str, str]:
+    """The map as HEAD has it."""
+    git = sh.git.bake("--no-pager", "-C", ROOT, _tty_out=False)
+    text = git("show", f"HEAD:{MOVES.relative_to(ROOT).as_posix()}")
+    return dict(line.split("\t") for line in text.splitlines() if line and not line.startswith("#"))
+
+
+def replan_in_branch(previous: dict[str, str], moves: list[Move], transitions_file: Path) -> None:
+    """
+    Every file goes from where the previous map put it (or its old place, when the map did not move it) to where
+    the new plan puts it (or its old place); folder rows are not files. Folders of results/ left with nothing but
+    README.md and .gitignore are removed.
+    """
+    git = sh.git.bake("--no-pager", "-C", ROOT, _tty_out=False)
+    tracked = set(git("ls-files", "data/").splitlines())
+    previous_files = {old: new for old, new in previous.items() if not (ROOT / new).is_dir()}
+    planned = {move.old: move.new for move in moves if not move.folder}
+    transitions = {}
+    for old in sorted(previous_files.keys() | planned.keys()):
+        current, wanted = previous_files.get(old, old), planned.get(old, old)
+        if current != wanted:
+            transitions[current] = wanted
+
+    for current, wanted in sorted(transitions.items()):
+        (ROOT / wanted).parent.mkdir(parents=True, exist_ok=True)
+        if current in tracked:
+            git.mv(current, wanted)
+        else:
+            os.rename(ROOT / current, ROOT / wanted)
+
+    emptied = []
+    for directory, _, _ in os.walk(ROOT / "data/results", topdown=False):
+        entries = set(os.listdir(directory))
+        if entries <= {"README.md", ".gitignore"} and Path(directory) != ROOT / "data/results":
+            relative = Path(directory).relative_to(ROOT).as_posix()
+            kept = [f"{relative}/{name}" for name in entries if f"{relative}/{name}" in tracked]
+            if kept:
+                git.rm("-q", "-f", *kept)
+            shutil.rmtree(directory, ignore_errors=True)
+            emptied.append(relative)
+
+    transitions_file.write_text("".join(f"{current}\t{wanted}\n" for current, wanted in transitions.items()))
+    log.info("moved again: %d files; folders of results/ removed: %d", len(transitions), len(emptied))
+    for relative in emptied:
+        log.info("   %s", relative)
+
+
+def take_out_of_git(manifest: dict, main_checkout: Path) -> None:
     """
     Files of data/results/ not meant for git (links: untracked; tracked ones the manifest marks git = "ne") are
     named in the .gitignore of their leaf folder, `*` when nothing but the README stays (never in a family's
@@ -230,15 +290,29 @@ def take_out_of_git(manifest: dict) -> None:
     with git = "ne" (caches).
     """
     git = sh.git.bake("--no-pager", "-C", ROOT, _tty_out=False)
+    old_ignores = [path for path in git("ls-files", "data/results").splitlines() if path.endswith("/.gitignore")]
+    if old_ignores:
+        git.rm("-q", "-f", *old_ignores)
     tracked = set(git("ls-files", "data/").splitlines())
     leaves = leaves_of_new_paths(manifest)
     families = {posixpath.dirname(leaf) for leaf in leaves.values() if leaf.count("/") == 3}
+    old_of = {new: old for old, new in read_plan()}
 
-    ignored, everything, out = defaultdict(set), defaultdict(set), []
+    ignored, everything, out, back = defaultdict(set), defaultdict(set), [], []
     for path, (leaf, in_git) in leaves.items():
         relative = path[len(leaf) + 1 :]
         everything[leaf].add(relative)
-        if (ROOT / path).is_symlink() or not in_git:
+        source = ROOT / path
+        if in_git and path not in tracked:
+            if source.is_symlink():
+                source.unlink()
+                shutil.copy2(main_checkout / old_of[path], source)
+            if not INFRA.search(source.read_text(errors="replace")):
+                back.append(path)
+                continue
+            source.unlink()
+            os.symlink(main_checkout / old_of[path], source)
+        if source.is_symlink() or not in_git:
             ignored[leaf].add(relative)
         if path in tracked and not in_git:
             out.append(path)
@@ -257,7 +331,10 @@ def take_out_of_git(manifest: dict) -> None:
 
     for start in range(0, len(out), GIT_MV_CHUNK):
         git.rm("--cached", "-q", *out[start : start + GIT_MV_CHUNK])
+    for start in range(0, len(back), GIT_MV_CHUNK):
+        git.add(*back[start : start + GIT_MV_CHUNK])
     git.add(*ignore_files)
+    log.info("into the index (meant for git, not tracked): %d", len(back))
     size = sum((ROOT / path).stat().st_size for path in out)
     log.info("out of the index: %d files, %.1f MB; .gitignore in %d folders", len(out), size / 1e6, len(ignore_files))
     for path in sorted(out):

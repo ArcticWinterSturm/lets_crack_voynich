@@ -18,9 +18,9 @@
 #   odkazy          markdown odkazy na soubor v .md/.toml mimo site/ a docs/archiv/;
 #                   odkazy_rozbije = kolik z nich jde přes cestu se složkou (holé jméno build_site najde i po přesunu)
 #   ctenari         skripty a testy, které soubor ČTOU (jméno v kódu mimo docstring bez zápisu, literální glob, hodnota volby
-#                   v docstringovém příkazu, argument řádku v job listu); bez výrobce. Jména skládaná za běhu (f-string) nevidí.
+#                   v docstringovém příkazu, argument řádku v job listu, f-string živého kódu na čtecím řádku); bez výrobce.
 #   velikost        bajty; v_gitu = verzovaný dnes
-# Stav: data/ hlavního stromu na HEAD 8cf24002, 2026-10-29 17:14.
+# Stav: data/ hlavního stromu na HEAD 19410eba, 2026-10-29 17:50.
 
 [[soubor]]
 jmeno = "JAZYKY.md"
@@ -181,126 +181,6 @@ ctenari = []
 velikost = 4903
 v_gitu = true
 poznamka = ""
-
-[[soubor]]
-jmeno = "add_l2u3_0002.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "add_l2u3"
-datum = "2026-10-25"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 933824
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
-jmeno = "add_l2u3merge_0002.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "add_l2u3merge"
-datum = "2026-10-25"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 773658
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
-jmeno = "add_m3_l2xd3_1600.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "add_m3_l2xd3"
-datum = "2026-10-24"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 2479985
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
-jmeno = "add_m3_l2xd3des_1600.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "add_m3_l2xd3des"
-datum = "2026-10-24"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 1623495
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
-jmeno = "add_m3_l2xd3merge_1600.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "add_m3_l2xd3merge"
-datum = "2026-10-24"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 2163724
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
-jmeno = "add_m3_l2xd3mergedes_1600.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "add_m3_l2xd3mergedes"
-datum = "2026-10-24"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 2865822
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
 
 [[soubor]]
 jmeno = "agent_grammar_key.txt"
@@ -1183,26 +1063,6 @@ v_gitu = true
 poznamka = ""
 
 [[soubor]]
-jmeno = "collect_1722_p2v2.lst"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "collect_1722_p2v2"
-datum = "2026-10-18"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 2930
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
 jmeno = "column_char_line_info_run.txt"
 druh = "vysledek"
 cil = "results/2026-10-26_column_char_line_info/"
@@ -1261,26 +1121,6 @@ ctenari = []
 velikost = 1657
 v_gitu = true
 poznamka = ""
-
-[[soubor]]
-jmeno = "commands_0546.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "commands"
-datum = "2026-10-20"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 1701
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
 
 [[soubor]]
 jmeno = "content_distance_profile_run.txt"
@@ -1563,26 +1403,6 @@ v_gitu = true
 poznamka = "dobový text / zdroj"
 
 [[soubor]]
-jmeno = "dashboard_schema_check.png"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "dashboard_schema_check"
-datum = "2026-10-19"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 290724
-v_gitu = false
-poznamka = "náhled dashboardu poolu (provoz)"
-
-[[soubor]]
 jmeno = "directive_parity_run.txt"
 druh = "vysledek"
 cil = "zustava"
@@ -1621,86 +1441,6 @@ ctenari = []
 velikost = 473
 v_gitu = true
 poznamka = ""
-
-[[soubor]]
-jmeno = "dlq_0547.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "dlq"
-datum = "2026-10-20"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 5126
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
-jmeno = "dlq_before_retry_1100.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "dlq_before_retry"
-datum = "2026-10-24"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 70210
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
-jmeno = "dlq_poison_1340.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "dlq_poison"
-datum = "2026-10-24"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 2297
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
-jmeno = "dlq_retry_1100.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "dlq_retry"
-datum = "2026-10-24"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 3959
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
 
 [[soubor]]
 jmeno = "doubled_start_run.txt"
@@ -4317,7 +4057,7 @@ skript_zdroj = "kod"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = ["tests/test_geo_readback2.py"]
+ctenari = ["tests/test_geo_readback2.py", "tests/test_geo_readback3.py (f-string)"]
 velikost = 93908
 v_gitu = true
 poznamka = ""
@@ -4325,7 +4065,7 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2_floor.err"
 druh = "err"
-cil = "results/2026-10-26_geo_readback2/2026-10-27_geo_readback2_floor/"
+cil = "results/2026-10-27_geo_readback2/2026-10-27_geo_readback2_floor/"
 git = "ne"
 rodina = "geo_readback2"
 skupina = "geo_readback2_floor"
@@ -4357,7 +4097,7 @@ skript_zdroj = "kod"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = ["tests/test_geo_readback2.py"]
+ctenari = ["tests/test_geo_readback2.py", "tests/test_geo_readback3.py (f-string)"]
 velikost = 24940
 v_gitu = true
 poznamka = ""
@@ -4365,9 +4105,9 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2_phaseA_jobs.txt"
 druh = "job_list"
-cil = "results/2026-10-26_geo_readback2/2026-10-26_geo_readback2_phaseA/"
+cil = "zustava"
 git = "ano"
-rodina = "geo_readback2"
+rodina = ""
 skupina = "geo_readback2_phaseA"
 datum = "2026-10-26"
 datum_zdroj = "git"
@@ -4377,7 +4117,7 @@ skript_zdroj = "jmeno"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = []
+ctenari = ["tests/test_geo_readback2.py (f-string)"]
 velikost = 76916
 v_gitu = true
 poznamka = ""
@@ -4405,9 +4145,9 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2_phaseB_jobs.txt"
 druh = "job_list"
-cil = "results/2026-10-26_geo_readback2/2026-10-26_geo_readback2_phaseB/"
+cil = "zustava"
 git = "ano"
-rodina = "geo_readback2"
+rodina = ""
 skupina = "geo_readback2_phaseB"
 datum = "2026-10-26"
 datum_zdroj = "git"
@@ -4417,7 +4157,7 @@ skript_zdroj = "jmeno"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = []
+ctenari = ["tests/test_geo_readback2.py (f-string)"]
 velikost = 16992
 v_gitu = true
 poznamka = ""
@@ -4445,9 +4185,9 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2_phaseC_jobs.txt"
 druh = "job_list"
-cil = "results/2026-10-26_geo_readback2/2026-10-26_geo_readback2_phaseC/"
+cil = "zustava"
 git = "ano"
-rodina = "geo_readback2"
+rodina = ""
 skupina = "geo_readback2_phaseC"
 datum = "2026-10-26"
 datum_zdroj = "git"
@@ -4457,7 +4197,7 @@ skript_zdroj = "jmeno"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = []
+ctenari = ["tests/test_geo_readback2.py (f-string)"]
 velikost = 24940
 v_gitu = true
 poznamka = ""
@@ -4465,9 +4205,9 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2_power_anchor_jobs.txt"
 druh = "job_list"
-cil = "results/2026-10-26_geo_readback2/2026-10-27_geo_readback2_power_anchor/"
+cil = "zustava"
 git = "ano"
-rodina = "geo_readback2"
+rodina = ""
 skupina = "geo_readback2_power_anchor"
 datum = "2026-10-27"
 datum_zdroj = "git"
@@ -4477,7 +4217,7 @@ skript_zdroj = "kod"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = []
+ctenari = ["tests/test_geo_readback2.py (f-string)"]
 velikost = 4850
 v_gitu = true
 poznamka = ""
@@ -4485,9 +4225,9 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2_power_qonly_jobs.txt"
 druh = "job_list"
-cil = "results/2026-10-26_geo_readback2/2026-10-28_geo_readback2_power_qonly/"
+cil = "zustava"
 git = "ano"
-rodina = "geo_readback2"
+rodina = ""
 skupina = "geo_readback2_power_qonly"
 datum = "2026-10-28"
 datum_zdroj = "git"
@@ -4497,7 +4237,7 @@ skript_zdroj = "kod"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = []
+ctenari = ["tests/test_geo_readback2.py (f-string)"]
 velikost = 11320
 v_gitu = true
 poznamka = ""
@@ -4505,9 +4245,9 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2_rerun_controls_jobs.txt"
 druh = "job_list"
-cil = "results/2026-10-26_geo_readback2/2026-10-27_geo_readback2_rerun_controls/"
+cil = "zustava"
 git = "ano"
-rodina = "geo_readback2"
+rodina = ""
 skupina = "geo_readback2_rerun_controls"
 datum = "2026-10-27"
 datum_zdroj = "git"
@@ -4517,7 +4257,7 @@ skript_zdroj = "jmeno"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = []
+ctenari = ["tests/test_geo_readback2.py (f-string)", "tests/test_geo_readback3.py (f-string)"]
 velikost = 44344
 v_gitu = true
 poznamka = ""
@@ -4525,9 +4265,9 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2_rerun_manuscript_jobs.txt"
 druh = "job_list"
-cil = "results/2026-10-26_geo_readback2/2026-10-27_geo_readback2_rerun_manuscript/"
+cil = "zustava"
 git = "ano"
-rodina = "geo_readback2"
+rodina = ""
 skupina = "geo_readback2_rerun_manuscript"
 datum = "2026-10-27"
 datum_zdroj = "git"
@@ -4537,7 +4277,7 @@ skript_zdroj = "jmeno"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = []
+ctenari = ["tests/test_geo_readback2.py (f-string)", "tests/test_geo_readback3.py (f-string)"]
 velikost = 24940
 v_gitu = true
 poznamka = ""
@@ -4545,7 +4285,7 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2_run.txt"
 druh = "vysledek"
-cil = "results/2026-10-26_geo_readback2/"
+cil = "results/2026-10-27_geo_readback2/"
 git = "ano"
 rodina = "geo_readback2"
 skupina = "geo_readback2"
@@ -4565,7 +4305,7 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2b2_floor.err"
 druh = "err"
-cil = "results/2026-10-26_geo_readback2/2026-10-27_geo_readback2b2_floor/"
+cil = "results/2026-10-27_geo_readback2/2026-10-27_geo_readback2b2_floor/"
 git = "ano"
 rodina = "geo_readback2"
 skupina = "geo_readback2b2_floor"
@@ -4585,7 +4325,7 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2b2_floor2_run.txt"
 druh = "vysledek"
-cil = "results/2026-10-26_geo_readback2/2026-10-27_geo_readback2b2_floor2/"
+cil = "results/2026-10-27_geo_readback2/2026-10-27_geo_readback2b2_floor2/"
 git = "ano"
 rodina = "geo_readback2"
 skupina = "geo_readback2b2_floor2"
@@ -4605,7 +4345,7 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2b2_run.txt"
 druh = "vysledek"
-cil = "results/2026-10-26_geo_readback2/2026-10-27_geo_readback2b2/"
+cil = "results/2026-10-27_geo_readback2/2026-10-27_geo_readback2b2/"
 git = "ano"
 rodina = "geo_readback2"
 skupina = "geo_readback2b2"
@@ -4665,7 +4405,7 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2c_controls.err"
 druh = "err"
-cil = "results/2026-10-26_geo_readback2/2026-10-28_geo_readback2c_controls/"
+cil = "results/2026-10-27_geo_readback2/2026-10-28_geo_readback2c_controls/"
 git = "ano"
 rodina = "geo_readback2"
 skupina = "geo_readback2c_controls"
@@ -4685,7 +4425,7 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2c_controls_run.txt"
 druh = "vysledek"
-cil = "results/2026-10-26_geo_readback2/2026-10-28_geo_readback2c_controls/"
+cil = "results/2026-10-27_geo_readback2/2026-10-28_geo_readback2c_controls/"
 git = "ano"
 rodina = "geo_readback2"
 skupina = "geo_readback2c_controls"
@@ -4705,7 +4445,7 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2c_floor.err"
 druh = "err"
-cil = "results/2026-10-26_geo_readback2/2026-10-28_geo_readback2c_floor/"
+cil = "results/2026-10-27_geo_readback2/2026-10-28_geo_readback2c_floor/"
 git = "ano"
 rodina = "geo_readback2"
 skupina = "geo_readback2c_floor"
@@ -4745,7 +4485,7 @@ poznamka = "mezivýstup: výsledek, který čte další skript"
 [[soubor]]
 jmeno = "geo_readback2d_floor.err"
 druh = "err"
-cil = "results/2026-10-26_geo_readback2/2026-10-28_geo_readback2d_floor/"
+cil = "results/2026-10-27_geo_readback2/2026-10-28_geo_readback2d_floor/"
 git = "ano"
 rodina = "geo_readback2"
 skupina = "geo_readback2d_floor"
@@ -4765,7 +4505,7 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2d_run.txt"
 druh = "vysledek"
-cil = "results/2026-10-26_geo_readback2/2026-10-28_geo_readback2d/"
+cil = "results/2026-10-27_geo_readback2/2026-10-28_geo_readback2d/"
 git = "ano"
 rodina = "geo_readback2"
 skupina = "geo_readback2d"
@@ -4785,7 +4525,7 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2e_controls.err"
 druh = "err"
-cil = "results/2026-10-28_geo_readback2e/2026-10-28_geo_readback2e_controls/"
+cil = "results/2026-10-28_geo_readback2e/2026-10-29_geo_readback2e_controls/"
 git = "ne"
 rodina = "geo_readback2e"
 skupina = "geo_readback2e_controls"
@@ -4805,9 +4545,9 @@ poznamka = "obsahuje cesty nebo jména strojů, do veřejného repa ne"
 [[soubor]]
 jmeno = "geo_readback2e_controls_jobs.txt"
 druh = "job_list"
-cil = "results/2026-10-28_geo_readback2e/2026-10-28_geo_readback2e_controls/"
+cil = "zustava"
 git = "ano"
-rodina = "geo_readback2e"
+rodina = ""
 skupina = "geo_readback2e_controls"
 datum = "2026-10-28"
 datum_zdroj = "git"
@@ -4817,7 +4557,7 @@ skript_zdroj = "kod"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = []
+ctenari = ["tests/test_geo_readback3.py (f-string)"]
 velikost = 44696
 v_gitu = true
 poznamka = ""
@@ -4825,7 +4565,7 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2e_controls_run.txt"
 druh = "vysledek"
-cil = "results/2026-10-28_geo_readback2e/2026-10-28_geo_readback2e_controls/"
+cil = "results/2026-10-28_geo_readback2e/2026-10-29_geo_readback2e_controls/"
 git = "ano"
 rodina = "geo_readback2e"
 skupina = "geo_readback2e_controls"
@@ -4845,9 +4585,9 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback2e_manuscript_jobs.txt"
 druh = "job_list"
-cil = "results/2026-10-28_geo_readback2e/2026-10-28_geo_readback2e_manuscript/"
+cil = "zustava"
 git = "ano"
-rodina = "geo_readback2e"
+rodina = ""
 skupina = "geo_readback2e_manuscript"
 datum = "2026-10-28"
 datum_zdroj = "git"
@@ -4857,7 +4597,7 @@ skript_zdroj = "kod"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = []
+ctenari = ["tests/test_geo_readback3.py (f-string)"]
 velikost = 25071
 v_gitu = true
 poznamka = ""
@@ -4925,9 +4665,9 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback3_controls_jobs.txt"
 druh = "job_list"
-cil = "results/2026-10-27_geo_readback3/2026-10-27_geo_readback3_controls/"
+cil = "zustava"
 git = "ano"
-rodina = "geo_readback3"
+rodina = ""
 skupina = "geo_readback3_controls"
 datum = "2026-10-27"
 datum_zdroj = "git"
@@ -4937,7 +4677,7 @@ skript_zdroj = "jmeno"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = []
+ctenari = ["tests/test_geo_readback3.py (f-string)"]
 velikost = 49778
 v_gitu = true
 poznamka = ""
@@ -4945,9 +4685,9 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback3_manuscript_jobs.txt"
 druh = "job_list"
-cil = "results/2026-10-27_geo_readback3/2026-10-27_geo_readback3_manuscript/"
+cil = "zustava"
 git = "ano"
-rodina = "geo_readback3"
+rodina = ""
 skupina = "geo_readback3_manuscript"
 datum = "2026-10-27"
 datum_zdroj = "git"
@@ -4957,7 +4697,7 @@ skript_zdroj = "jmeno"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = []
+ctenari = ["tests/test_geo_readback3.py (f-string)"]
 velikost = 22509
 v_gitu = true
 poznamka = ""
@@ -5005,7 +4745,7 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback3b_controls.err"
 druh = "err"
-cil = "results/2026-10-27_geo_readback3/2026-10-27_geo_readback3b_controls/"
+cil = "results/2026-10-27_geo_readback3/2026-10-28_geo_readback3b_controls/"
 git = "ano"
 rodina = "geo_readback3"
 skupina = "geo_readback3b_controls"
@@ -5025,9 +4765,9 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback3b_controls_jobs.txt"
 druh = "job_list"
-cil = "results/2026-10-27_geo_readback3/2026-10-27_geo_readback3b_controls/"
+cil = "zustava"
 git = "ano"
-rodina = "geo_readback3"
+rodina = ""
 skupina = "geo_readback3b_controls"
 datum = "2026-10-27"
 datum_zdroj = "git"
@@ -5037,7 +4777,7 @@ skript_zdroj = "kod"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = []
+ctenari = ["tests/test_geo_readback3.py (f-string)"]
 velikost = 50238
 v_gitu = true
 poznamka = ""
@@ -5045,7 +4785,7 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback3b_controls_run.txt"
 druh = "vysledek"
-cil = "results/2026-10-27_geo_readback3/2026-10-27_geo_readback3b_controls/"
+cil = "results/2026-10-27_geo_readback3/2026-10-28_geo_readback3b_controls/"
 git = "ano"
 rodina = "geo_readback3"
 skupina = "geo_readback3b_controls"
@@ -5085,9 +4825,9 @@ poznamka = ""
 [[soubor]]
 jmeno = "geo_readback3b_manuscript_jobs.txt"
 druh = "job_list"
-cil = "results/2026-10-27_geo_readback3/2026-10-27_geo_readback3b_manuscript/"
+cil = "zustava"
 git = "ano"
-rodina = "geo_readback3"
+rodina = ""
 skupina = "geo_readback3b_manuscript"
 datum = "2026-10-27"
 datum_zdroj = "git"
@@ -5097,7 +4837,7 @@ skript_zdroj = "kod"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = []
+ctenari = ["tests/test_geo_readback3.py (f-string)"]
 velikost = 22692
 v_gitu = true
 poznamka = ""
@@ -5177,7 +4917,7 @@ skript_zdroj = "kod"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = []
+ctenari = ["tests/test_geo_readback3.py (f-string)"]
 velikost = 50404
 v_gitu = true
 poznamka = "běžící vlna nebo nový od snímku: nepřesouvá se"
@@ -5217,7 +4957,7 @@ skript_zdroj = "kod"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = []
+ctenari = ["tests/test_geo_readback3.py (f-string)"]
 velikost = 25071
 v_gitu = true
 poznamka = "běžící vlna nebo nový od snímku: nepřesouvá se"
@@ -5337,7 +5077,7 @@ skript_zdroj = "kod"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = ["tests/test_geo_readback.py"]
+ctenari = ["tests/test_geo_readback.py", "tests/test_geo_readback3.py (f-string)"]
 velikost = 3236
 v_gitu = true
 poznamka = ""
@@ -7803,106 +7543,6 @@ v_gitu = true
 poznamka = ""
 
 [[soubor]]
-jmeno = "inflight_0023.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "inflight"
-datum = "2026-10-19"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 5565
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
-jmeno = "inflight_0546.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "inflight"
-datum = "2026-10-20"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 4901
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
-jmeno = "inflight_1722.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "inflight"
-datum = "2026-10-18"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 7308
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
-jmeno = "inflight_1922.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "inflight"
-datum = "2026-10-18"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 4399
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
-jmeno = "inflight_msgs_0023.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "inflight_msgs"
-datum = "2026-10-19"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 9241
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
 jmeno = "information_budget_run.txt"
 druh = "vysledek"
 cil = "results/2026-10-14_information_budget/"
@@ -9843,26 +9483,6 @@ v_gitu = true
 poznamka = ""
 
 [[soubor]]
-jmeno = "l2x_inflight.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "l2x_inflight"
-datum = "2026-10-23"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 5809
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
 jmeno = "l2xd2_compl_part_00"
 druh = "job_list"
 cil = "results/2026-10-24_l2xd2_compl/"
@@ -10483,6 +10103,26 @@ v_gitu = true
 poznamka = ""
 
 [[soubor]]
+jmeno = "label_readback_fRos2_probe_run.txt"
+druh = "vysledek"
+cil = "zustava"
+git = "ano"
+rodina = ""
+skupina = "label_readback_fRos2_probe"
+datum = "2026-10-29"
+datum_zdroj = "git"
+commit = "c1e9dc75"
+skript = "scripts/label_readback.py"
+skript_zdroj = "jmeno"
+fakta = []
+odkazy = 0
+odkazy_rozbije = 0
+ctenari = []
+velikost = 4569
+v_gitu = true
+poznamka = "běžící vlna nebo nový od snímku: nepřesouvá se"
+
+[[soubor]]
 jmeno = "label_readback_fRos_floor_run.txt"
 druh = "vysledek"
 cil = "results/2026-10-26_label_readback/2026-10-26_label_readback_fRos_floor/"
@@ -10658,7 +10298,7 @@ fakta = []
 odkazy = 0
 odkazy_rozbije = 0
 ctenari = []
-velikost = 215716
+velikost = 207161
 v_gitu = false
 poznamka = "stav provozu poolu, píše ho provozní kód; běžící vlna nebo nový od snímku: nepřesouvá se"
 
@@ -10678,7 +10318,7 @@ fakta = []
 odkazy = 0
 odkazy_rozbije = 0
 ctenari = []
-velikost = 5489
+velikost = 5430
 v_gitu = false
 poznamka = "stav provozu poolu, píše ho provozní kód; běžící vlna nebo nový od snímku: nepřesouvá se"
 
@@ -10718,229 +10358,9 @@ fakta = []
 odkazy = 0
 odkazy_rozbije = 0
 ctenari = []
-velikost = 18
+velikost = 19
 v_gitu = false
 poznamka = "stav provozu poolu, píše ho provozní kód; běžící vlna nebo nový od snímku: nepřesouvá se"
-
-[[soubor]]
-jmeno = "lamac_dashboard_age_preview.html"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "lamac_dashboard_age_preview"
-datum = "2026-10-17"
-datum_zdroj = "mtime"
-commit = ""
-skript = "scripts/lamac_dashboard.py"
-skript_zdroj = "jmeno"
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 97466
-v_gitu = false
-poznamka = "stav provozu poolu, píše ho provozní kód"
-
-[[soubor]]
-jmeno = "lamac_dashboard_age_preview.png"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "lamac_dashboard_age_preview"
-datum = "2026-10-17"
-datum_zdroj = "mtime"
-commit = ""
-skript = "scripts/lamac_dashboard.py"
-skript_zdroj = "jmeno"
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 235155
-v_gitu = false
-poznamka = "stav provozu poolu, píše ho provozní kód"
-
-[[soubor]]
-jmeno = "lamac_dashboard_fallback_preview.html"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "lamac_dashboard_fallback_preview"
-datum = "2026-10-17"
-datum_zdroj = "mtime"
-commit = ""
-skript = "scripts/lamac_dashboard.py"
-skript_zdroj = "jmeno"
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 15004
-v_gitu = false
-poznamka = "stav provozu poolu, píše ho provozní kód"
-
-[[soubor]]
-jmeno = "lamac_dashboard_fallback_preview.png"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "lamac_dashboard_fallback_preview"
-datum = "2026-10-17"
-datum_zdroj = "mtime"
-commit = ""
-skript = "scripts/lamac_dashboard.py"
-skript_zdroj = "jmeno"
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 160398
-v_gitu = false
-poznamka = "stav provozu poolu, píše ho provozní kód"
-
-[[soubor]]
-jmeno = "lamac_dashboard_preview.html"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "lamac_dashboard_preview"
-datum = "2026-10-21"
-datum_zdroj = "mtime"
-commit = ""
-skript = "scripts/lamac_dashboard.py"
-skript_zdroj = "jmeno"
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 186925
-v_gitu = false
-poznamka = "stav provozu poolu, píše ho provozní kód"
-
-[[soubor]]
-jmeno = "lamac_dashboard_preview.png"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "lamac_dashboard_preview"
-datum = "2026-10-21"
-datum_zdroj = "mtime"
-commit = ""
-skript = "scripts/lamac_dashboard.py"
-skript_zdroj = "jmeno"
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 504996
-v_gitu = false
-poznamka = "stav provozu poolu, píše ho provozní kód"
-
-[[soubor]]
-jmeno = "lamac_dashboard_preview_dark_queue.png"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "lamac_dashboard_preview_dark_queue"
-datum = "2026-10-21"
-datum_zdroj = "mtime"
-commit = ""
-skript = "scripts/lamac_dashboard.py"
-skript_zdroj = "jmeno"
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 82839
-v_gitu = false
-poznamka = "stav provozu poolu, píše ho provozní kód"
-
-[[soubor]]
-jmeno = "lamac_dashboard_preview_family_queue.png"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "lamac_dashboard_preview_family_queue"
-datum = "2026-10-21"
-datum_zdroj = "mtime"
-commit = ""
-skript = "scripts/lamac_dashboard.py"
-skript_zdroj = "jmeno"
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 81941
-v_gitu = false
-poznamka = "stav provozu poolu, píše ho provozní kód"
-
-[[soubor]]
-jmeno = "lamac_dashboard_preview_queue.png"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "lamac_dashboard_preview_queue"
-datum = "2026-10-21"
-datum_zdroj = "mtime"
-commit = ""
-skript = "scripts/lamac_dashboard.py"
-skript_zdroj = "jmeno"
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 32204
-v_gitu = false
-poznamka = "stav provozu poolu, píše ho provozní kód"
-
-[[soubor]]
-jmeno = "lamac_dashboard_versions_preview.html"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "lamac_dashboard_versions_preview"
-datum = "2026-10-17"
-datum_zdroj = "mtime"
-commit = ""
-skript = "scripts/lamac_dashboard.py"
-skript_zdroj = "jmeno"
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 17615
-v_gitu = false
-poznamka = "stav provozu poolu, píše ho provozní kód"
-
-[[soubor]]
-jmeno = "lamac_dashboard_versions_preview.png"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "lamac_dashboard_versions_preview"
-datum = "2026-10-17"
-datum_zdroj = "mtime"
-commit = ""
-skript = "scripts/lamac_dashboard.py"
-skript_zdroj = "jmeno"
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 205962
-v_gitu = false
-poznamka = "stav provozu poolu, píše ho provozní kód"
 
 [[soubor]]
 jmeno = "lamac_design_figures_run.txt"
@@ -12823,26 +12243,6 @@ v_gitu = true
 poznamka = ""
 
 [[soubor]]
-jmeno = "obchuzka_0547.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "obchuzka"
-datum = "2026-10-20"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 3133
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
 jmeno = "occitan.txt"
 druh = "input"
 cil = "zustava"
@@ -12921,26 +12321,6 @@ ctenari = []
 velikost = 95331
 v_gitu = true
 poznamka = ""
-
-[[soubor]]
-jmeno = "p2v2_new_1922.list"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "p2v2_new"
-datum = "2026-10-18"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 7835
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
 
 [[soubor]]
 jmeno = "page_autocorrelation_run.txt"
@@ -13123,26 +12503,6 @@ v_gitu = true
 poznamka = ""
 
 [[soubor]]
-jmeno = "peek_0546.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "peek"
-datum = "2026-10-20"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 1943
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
 jmeno = "peel_page_layer_run.txt"
 druh = "vysledek"
 cil = "results/2026-10-26_peel_page_layer/"
@@ -13183,46 +12543,6 @@ v_gitu = true
 poznamka = ""
 
 [[soubor]]
-jmeno = "purge_l2_compl.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "purge_l2_compl"
-datum = "2026-10-23"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 4343
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
-jmeno = "purge_l2_compl_2.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "purge_l2_compl_2"
-datum = "2026-10-23"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 557
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
 jmeno = "pytest_durations.txt"
 druh = "vysledek"
 cil = "results/2026-10-18_pytest_durations/"
@@ -13261,146 +12581,6 @@ ctenari = []
 velikost = 58632
 v_gitu = false
 poznamka = "obsahuje cesty nebo jména strojů, do veřejného repa ne"
-
-[[soubor]]
-jmeno = "pytest_integration_final.txt"
-druh = "odpad"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "pytest_integration_final"
-datum = "2026-10-18"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 1102
-v_gitu = false
-poznamka = "výpis běhu testů"
-
-[[soubor]]
-jmeno = "pytest_integration_n3.txt"
-druh = "odpad"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "pytest_integration_n3"
-datum = "2026-10-18"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 12249
-v_gitu = false
-poznamka = "výpis běhu testů"
-
-[[soubor]]
-jmeno = "pytest_integration_serial.txt"
-druh = "odpad"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "pytest_integration_serial"
-datum = "2026-10-18"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 1225
-v_gitu = false
-poznamka = "výpis běhu testů"
-
-[[soubor]]
-jmeno = "pytest_sito_check_alone.txt"
-druh = "odpad"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "pytest_sito_check_alone"
-datum = "2026-10-18"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 589
-v_gitu = false
-poznamka = "výpis běhu testů"
-
-[[soubor]]
-jmeno = "pytest_sito_stateful_alone.txt"
-druh = "odpad"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "pytest_sito_stateful_alone"
-datum = "2026-10-18"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 912
-v_gitu = false
-poznamka = "výpis běhu testů"
-
-[[soubor]]
-jmeno = "pytest_timing_before.txt"
-druh = "odpad"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "pytest_timing_before"
-datum = "2026-10-18"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 17320
-v_gitu = false
-poznamka = "výpis běhu testů"
-
-[[soubor]]
-jmeno = "pytest_unit_flaky.txt"
-druh = "odpad"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "pytest_unit_flaky"
-datum = "2026-10-18"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 1371
-v_gitu = false
-poznamka = "výpis běhu testů"
 
 [[soubor]]
 jmeno = "q_anchor_sieve_run.txt"
@@ -13843,46 +13023,6 @@ v_gitu = true
 poznamka = ""
 
 [[soubor]]
-jmeno = "refetch_2328.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "refetch"
-datum = "2026-10-23"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 1190
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
-jmeno = "refetch_merge17_1545.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "refetch_merge17"
-datum = "2026-10-24"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 952
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
 jmeno = "remeasure_audit_2026-10-21.md"
 druh = "vysledek"
 cil = "results/2026-10-21_remeasure_audit_2026-10-21/"
@@ -13918,7 +13058,7 @@ fakta = []
 odkazy = 0
 odkazy_rozbije = 0
 ctenari = ["scripts/lamac_api_setup.py", "scripts/lamac_view.py"]
-velikost = 51084373
+velikost = 51113504
 v_gitu = false
 poznamka = "stav provozu poolu, píše ho provozní kód; běžící vlna nebo nový od snímku: nepřesouvá se"
 
@@ -18043,46 +17183,6 @@ v_gitu = true
 poznamka = ""
 
 [[soubor]]
-jmeno = "surv_c_0227.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "surv_c"
-datum = "2026-10-26"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 229
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
-jmeno = "surv_s_0227.txt"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-rodina = ""
-skupina = "surv_s"
-datum = "2026-10-26"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-skript_zdroj = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-velikost = 256
-v_gitu = false
-poznamka = "provozní snímek poolu (jména strojů / front), do veřejného repa nepatří"
-
-[[soubor]]
 jmeno = "syllable_units_run.txt"
 druh = "vysledek"
 cil = "results/2026-10-04_syllable_units/"
@@ -19697,7 +18797,7 @@ skript_zdroj = "jmeno"
 fakta = []
 odkazy = 0
 odkazy_rozbije = 0
-ctenari = ["scripts/lamac_hruba.py", "tests/test_lamac_sito.py", "data/results/2026-10-16_sito/2026-10-19_sito_lang/sito_lang_jobs.txt (argument úlohy)", "data/results/2026-10-16_sito/2026-10-19_sito_lang_sh/sito_lang_sh_jobs.txt (argument úlohy)"]
+ctenari = ["scripts/lamac_hruba.py", "tests/test_lamac_sito.py", "data/sito_lang_jobs.txt (argument úlohy)", "data/sito_lang_sh_jobs.txt (argument úlohy)"]
 velikost = 4999832
 v_gitu = false
 poznamka = "mezivýstup: výsledek, který čte další skript"
@@ -20883,24 +19983,6 @@ v_gitu = true
 poznamka = ""
 
 [[slozka]]
-jmeno = ".ruff_cache/"
-druh = "odpad"
-cil = "zahodit"
-git = "ne"
-datum = "2026-10-22"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-souboru = 3
-velikost = 290
-v_gitu = 0
-poznamka = "cache ruff"
-
-[[slozka]]
 jmeno = "agent_grammar/"
 druh = "vysledek"
 cil = "results/2026-10-02_agent_grammar/"
@@ -20949,8 +20031,8 @@ fakta = ["I120", "I124", "I126"]
 odkazy = 0
 odkazy_rozbije = 0
 ctenari = ["scripts/archive/analysis/hruba_family_verdict_gain.py", "scripts/archive/analysis/kostra_p4c_readback.py", "scripts/archive/analysis/sieve_alphabet.py", "scripts/archive/analysis/sieve_fix_impact.py", "scripts/archive/analysis/wheel_table_rules.py", "scripts/archive/f66r_rosetta_summary.py", "scripts/archive/fingerprints_report.py", "scripts/archive/hruba_s2_family_best.py", "scripts/archive/hruba_s3b_family_check.py", "scripts/archive/kostra_alphabet.py", "scripts/archive/kostra_inscription_report.py", "scripts/archive/kostra_p2v2_coverage.py", "scripts/archive/kostra_p2v2_join.py", "scripts/archive/kostra_p2v2_s8_g24_summary.py", "scripts/archive/kostra_p4c_candidates.py", "scripts/archive/kostra_sieve.py", "scripts/archive/lamac_f66r.py", "scripts/archive/lamac_hruba_resplit.py", "scripts/archive/lamac_jadro.py", "scripts/archive/lamac_jednotky.py", "scripts/archive/lamac_slovo.py", "scripts/archive/lamac_solver.py", "scripts/archive/sieve_profile.py", "scripts/archive/sieve_survivor_read.py", "scripts/archive/sieve_two_phase.py", "scripts/geo_readback2.py", "scripts/geo_readback2_floor.py", "scripts/geo_readback3_floor.py", "scripts/geo_readback_floor.py", "scripts/geo_readback_qonly_probe.py", "scripts/hruba_family_verdict.py", "scripts/lamac.py", "scripts/lamac_api.py", "scripts/lamac_dashboard.py", "scripts/lamac_hruba.py", "scripts/lamac_hruba_rank.py", "scripts/lamac_kolo.py", "scripts/lamac_prstenec3.py", "scripts/lamac_pull.py", "scripts/lamac_queue.py", "scripts/lamac_ramstav.py", "scripts/lamac_sito.py", "scripts/lamac_slozeny.py", "scripts/lamac_system_figures.py", "scripts/sieve_readback_audit.py", "scripts/sito_stateful.py", "scripts/solver_kolo.py", "scripts/verify_collect.py", "scripts/wheel_vm_power_merge.py"]
-souboru = 66518
-velikost = 20248081202
+souboru = 66578
+velikost = 20317356022
 v_gitu = 0
 poznamka = "výsledky úloh poolu (collect-results), 5,9 GB"
 
@@ -21061,24 +20143,6 @@ souboru = 438
 velikost = 1364998
 v_gitu = 0
 poznamka = "mezipaměť řezů (v .gitignore)"
-
-[[slozka]]
-jmeno = "diag_lost_messages/"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-datum = "2026-10-22"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-souboru = 6
-velikost = 632597
-v_gitu = 0
-poznamka = "jednorázová diagnostika ztracených zpráv (provoz)"
 
 [[slozka]]
 jmeno = "extreme/"
@@ -21331,24 +20395,6 @@ souboru = 3
 velikost = 16086
 v_gitu = 3
 poznamka = "složka výstupů jednoho pokusu (odhad)"
-
-[[slozka]]
-jmeno = "kostra_purge_20261018/"
-druh = "pool"
-cil = "zahodit"
-git = "ne"
-datum = "2026-10-22"
-datum_zdroj = "mtime"
-commit = ""
-skript = ""
-fakta = []
-odkazy = 0
-odkazy_rozbije = 0
-ctenari = []
-souboru = 11
-velikost = 231914
-v_gitu = 0
-poznamka = "záznam purge fronty 18. 10. (v .gitignore)"
 
 [[slozka]]
 jmeno = "kralyk_tests/"
@@ -21741,8 +20787,8 @@ fakta = ["I115", "I117", "I120", "I121", "I123", "I149"]
 odkazy = 0
 odkazy_rozbije = 0
 ctenari = ["scripts/lamac_api.py", "scripts/pool_outputs.py", "scripts/verify_collect.py"]
-souboru = 33169
-velikost = 388124900
+souboru = 33170
+velikost = 388128774
 v_gitu = 0
 poznamka = "výstupy úloh poolu"
 

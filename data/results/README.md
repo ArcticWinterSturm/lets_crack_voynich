@@ -2,24 +2,28 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-706 běhů, 46 obalů rodin; výsledek zapsaný u 385, „nezapsáno“ u 321.
+695 běhů, 46 obalů rodin; výsledek zapsaný u 385, „nezapsáno“ u 310.
+
+## 2026-10-29
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [geo_readback2e_controls](2026-10-28_geo_readback2e/2026-10-29_geo_readback2e_controls/README.md) | geo_readback2e | slabé / s výhradou | I246 | nezapsáno |
 
 ## 2026-10-28
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [geo_readback2_power_qonly](2026-10-26_geo_readback2/2026-10-28_geo_readback2_power_qonly/README.md) | geo_readback2 | — | — | `scripts/geo_readback2.py` |
-| [geo_readback2c_controls](2026-10-26_geo_readback2/2026-10-28_geo_readback2c_controls/README.md) | geo_readback2 | ne / s výhradou | I238 | nezapsáno |
-| [geo_readback2c_floor](2026-10-26_geo_readback2/2026-10-28_geo_readback2c_floor/README.md) | geo_readback2 | — | — | nezapsáno |
-| [geo_readback2d](2026-10-26_geo_readback2/2026-10-28_geo_readback2d/README.md) | geo_readback2 | ne / s výhradou | I238 | `scripts/geo_readback2_floor.py` |
-| [geo_readback2d_floor](2026-10-26_geo_readback2/2026-10-28_geo_readback2d_floor/README.md) | geo_readback2 | — | — | nezapsáno |
+| [geo_readback2c_controls](2026-10-27_geo_readback2/2026-10-28_geo_readback2c_controls/README.md) | geo_readback2 | ne / s výhradou | I238 | nezapsáno |
+| [geo_readback2c_floor](2026-10-27_geo_readback2/2026-10-28_geo_readback2c_floor/README.md) | geo_readback2 | — | — | nezapsáno |
+| [geo_readback2d](2026-10-27_geo_readback2/2026-10-28_geo_readback2d/README.md) | geo_readback2 | ne / s výhradou | I238 | `scripts/geo_readback2_floor.py` |
+| [geo_readback2d_floor](2026-10-27_geo_readback2/2026-10-28_geo_readback2d_floor/README.md) | geo_readback2 | — | — | nezapsáno |
 | [geo_readback3_power_qonly](2026-10-27_geo_readback3/2026-10-28_geo_readback3_power_qonly/README.md) | geo_readback3 | — | — | `scripts/geo_readback3.py` |
 | [geo_readback3b](2026-10-27_geo_readback3/2026-10-28_geo_readback3b/README.md) | geo_readback3 | ne / s výhradou | I244 | `scripts/geo_readback3.py` |
+| [geo_readback3b_controls](2026-10-27_geo_readback3/2026-10-28_geo_readback3b_controls/README.md) | geo_readback3 | ne / s výhradou | I244 | nezapsáno |
 | [geo_readback3b_floor](2026-10-27_geo_readback3/2026-10-28_geo_readback3b_floor/README.md) | geo_readback3 | — | — | nezapsáno |
 | [geo_readback3c](2026-10-27_geo_readback3/2026-10-28_geo_readback3c/README.md) | geo_readback3 | ne / s výhradou | I244 | `scripts/geo_readback3_floor.py` |
 | [geo_readback3c_floor](2026-10-27_geo_readback3/2026-10-28_geo_readback3c_floor/README.md) | geo_readback3 | — | — | nezapsáno |
-| [geo_readback2e_controls](2026-10-28_geo_readback2e/2026-10-28_geo_readback2e_controls/README.md) | geo_readback2e | slabé / s výhradou | I246 | `scripts/geo_readback2.py` |
-| [geo_readback2e_manuscript](2026-10-28_geo_readback2e/2026-10-28_geo_readback2e_manuscript/README.md) | geo_readback2e | — | — | `scripts/geo_readback2.py` |
 | [geo_readback2e_power](2026-10-28_geo_readback2e/2026-10-28_geo_readback2e_power/README.md) | geo_readback2e | — | — | `scripts/geo_readback2.py` |
 | [geo_readback_qonly_probe](2026-10-28_geo_readback_qonly_probe/README.md) | — | — | — | `scripts/geo_readback_qonly_probe.py` |
 | [jump_map](2026-10-28_jump_map/README.md) | — | s výhradou | I243 | `scripts/jump_map.py` |
@@ -30,21 +34,14 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [geo_readback2_floor](2026-10-26_geo_readback2/2026-10-27_geo_readback2_floor/README.md) | geo_readback2 | — | — | `scripts/geo_readback2_floor.py` |
-| [geo_readback2_power_anchor](2026-10-26_geo_readback2/2026-10-27_geo_readback2_power_anchor/README.md) | geo_readback2 | — | — | `scripts/geo_readback2.py` |
-| [geo_readback2_rerun_controls](2026-10-26_geo_readback2/2026-10-27_geo_readback2_rerun_controls/README.md) | geo_readback2 | — | — | `scripts/geo_readback2.py` |
-| [geo_readback2_rerun_manuscript](2026-10-26_geo_readback2/2026-10-27_geo_readback2_rerun_manuscript/README.md) | geo_readback2 | — | — | `scripts/geo_readback2.py` |
-| [geo_readback2b2](2026-10-26_geo_readback2/2026-10-27_geo_readback2b2/README.md) | geo_readback2 | ne | — | nezapsáno |
-| [geo_readback2b2_floor](2026-10-26_geo_readback2/2026-10-27_geo_readback2b2_floor/README.md) | geo_readback2 | — | — | nezapsáno |
-| [geo_readback2b2_floor2](2026-10-26_geo_readback2/2026-10-27_geo_readback2b2_floor2/README.md) | geo_readback2 | ne | — | `scripts/geo_readback2_floor.py` |
 | [bench_switch](2026-10-27_bench_switch/README.md) | — | ne / platí | I241 | `scripts/bench_switch.py` |
+| [geo_readback2_floor](2026-10-27_geo_readback2/2026-10-27_geo_readback2_floor/README.md) | geo_readback2 | — | — | `scripts/geo_readback2_floor.py` |
+| [geo_readback2b2](2026-10-27_geo_readback2/2026-10-27_geo_readback2b2/README.md) | geo_readback2 | ne | — | nezapsáno |
+| [geo_readback2b2_floor](2026-10-27_geo_readback2/2026-10-27_geo_readback2b2_floor/README.md) | geo_readback2 | — | — | nezapsáno |
+| [geo_readback2b2_floor2](2026-10-27_geo_readback2/2026-10-27_geo_readback2b2_floor2/README.md) | geo_readback2 | ne | — | `scripts/geo_readback2_floor.py` |
 | [geo_readback2c2](2026-10-27_geo_readback2c2/README.md) | — | ne | — | nezapsáno |
 | [geo_readback2c2_floor](2026-10-27_geo_readback2c2_floor/README.md) | — | — | — | nezapsáno |
-| [geo_readback3_controls](2026-10-27_geo_readback3/2026-10-27_geo_readback3_controls/README.md) | geo_readback3 | — | — | `scripts/geo_readback3.py` |
-| [geo_readback3_manuscript](2026-10-27_geo_readback3/2026-10-27_geo_readback3_manuscript/README.md) | geo_readback3 | — | — | `scripts/geo_readback3.py` |
 | [geo_readback3_show](2026-10-27_geo_readback3/2026-10-27_geo_readback3_show/README.md) | geo_readback3 | — | — | `scripts/geo_readback3.py` |
-| [geo_readback3b_controls](2026-10-27_geo_readback3/2026-10-27_geo_readback3b_controls/README.md) | geo_readback3 | ne / s výhradou | I244 | `scripts/geo_readback3.py` |
-| [geo_readback3b_manuscript](2026-10-27_geo_readback3/2026-10-27_geo_readback3b_manuscript/README.md) | geo_readback3 | — | — | `scripts/geo_readback3.py` |
 | [icount_instruction](2026-10-27_icount_instruction/README.md) | — | zčásti / s výhradou / platí | I239, I240 | `scripts/icount_instruction.py` |
 | [q_anchor_sieve](2026-10-27_q_anchor_sieve/README.md) | — | — | — | `scripts/q_anchor_sieve.py` |
 | [wheel_vm_power](2026-10-27_wheel_vm_power/README.md) | — | — | — | `scripts/wheel_vm_power.py` |
@@ -89,9 +86,6 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [gallows_e_setting](2026-10-26_gallows_e_setting/README.md) | — | — | — | `scripts/gallows_e_setting.py` |
 | [geo_readback_beside](2026-10-26_geo_readback/2026-10-26_geo_readback_beside/README.md) | geo_readback | — | — | `scripts/geo_readback.py` |
 | [geo_readback_controls](2026-10-26_geo_readback/2026-10-26_geo_readback_controls/README.md) | geo_readback | slabé | — | `scripts/geo_readback.py` |
-| [geo_readback2_phaseA](2026-10-26_geo_readback2/2026-10-26_geo_readback2_phaseA/README.md) | geo_readback2 | — | — | `scripts/geo_readback2.py` |
-| [geo_readback2_phaseB](2026-10-26_geo_readback2/2026-10-26_geo_readback2_phaseB/README.md) | geo_readback2 | — | — | `scripts/geo_readback2.py` |
-| [geo_readback2_phaseC](2026-10-26_geo_readback2/2026-10-26_geo_readback2_phaseC/README.md) | geo_readback2 | — | — | `scripts/geo_readback2.py` |
 | [geo_readback_floor](2026-10-26_geo_readback_floor/README.md) | — | slabé / s výhradou | I223 | `scripts/geo_readback_floor.py` |
 | [i_state_mark](2026-10-26_i_state_mark/README.md) | — | platí | I220 | `scripts/i_state_mark.py` |
 | [i_state_mark_k1](2026-10-26_i_state_mark_k1/README.md) | — | — | — | `scripts/i_state_mark.py` |

@@ -90,6 +90,9 @@ WRITE_LINE = re.compile(
     r"(>{1,2}\s*\S*%s|['\"]\s*,\s*['\"][wa]b?\+?['\"]|\bmode\s*=\s*['\"][wa]|write_text|write_bytes|savefig|to_csv|json\.dump\b|\.dump\(|"
     r"--out|\bout\w*\s*=|\bOUT\w*\s*=|output\w*\s*=|OUTPUT\w*\s*=|\.write\(|print\(.*file=)"
 )
+GENERIC_WRITER = re.compile(
+    r"write_text|write_bytes|savefig|to_csv|json\.dump|\.dump\(|['\"][wa]b?\+?['\"]|mode\s*=\s*['\"][wa]|\b(out|OUT)\w*\s*=|--out"
+)
 READ_LINE = re.compile(r"(open\(|read_text|read_bytes|loadtxt|read_csv|json\.load|tomllib\.load|\.load\(|readlines|csv\.reader|exists\(|\bfor\b.*\bin\b|iterdir|glob|Path\()")
 
 
@@ -129,6 +132,8 @@ class Script:
         self.doc_lines = self.docstring_lines()
         self.tokens = set(TOKEN.findall(self.text))
         self.globs = self.literal_globs()
+        self.fstring_reads = self.reading_fstrings()
+        self.module_constants = self.string_constants_of_module()
 
     def docstring_lines(self) -> set[int]:
         try:
@@ -148,6 +153,51 @@ class Script:
             return []
         patterns = re.findall(r"glob\(\s*['\"]([^'\"{}]+)['\"]", self.text)
         return [p for p in patterns if "/" not in p and len(re.sub(r"[*?\[\].]", "", p.split("*")[0])) >= 4]
+
+    def reading_fstrings(self) -> list[re.Pattern]:
+        """
+        F-strings of live code on a line that reads (READ_LINE, no writer), as a regex with every {…} a name part:
+        f"{files}_controls_jobs.txt" read by a test is a reader the token scan does not see.
+        """
+        if self.rel.startswith(("scripts/archive/", "tests/archive/", "scripts/tools/refaktor/")):
+            return []
+        try:
+            tree = ast.parse(self.text)
+        except SyntaxError:
+            return []
+        found = []
+        for node in ast.walk(tree):
+            if not isinstance(node, ast.JoinedStr):
+                continue
+            literal = "".join(v.value for v in node.values if isinstance(v, ast.Constant))
+            line = self.lines[node.lineno - 1]
+            if len(re.sub(r"\W", "", literal)) < 6 or not READ_LINE.search(line) or GENERIC_WRITER.search(line):
+                continue
+            parts = [re.escape(v.value) if isinstance(v, ast.Constant) else "[^/]*" for v in node.values]
+            found.append(re.compile(r"(?:.*/)?" + "".join(parts) + "$"))
+        return found
+
+    def string_constants_of_module(self) -> dict[str, set[str]]:
+        """UPPER_CASE module-level names -> the strings in their value (INPUT4_JOBS = {"power": "x_jobs.txt"})."""
+        try:
+            tree = ast.parse(self.text)
+        except SyntaxError:
+            return {}
+        found = {}
+        for node in tree.body:
+            if isinstance(node, ast.Assign) and len(node.targets) == 1 and isinstance(node.targets[0], ast.Name):
+                name = node.targets[0].id
+                strings = {n.value for n in ast.walk(node.value) if isinstance(n, ast.Constant) and isinstance(n.value, str)}
+                if name.isupper() and strings:
+                    found[name] = strings
+        return found
+
+    def uses_constant(self, module: str, constant: str) -> bool:
+        """`alias.CONSTANT` after importing `module` (as anything), or `from module import CONSTANT`."""
+        alias = re.search(r"^\s*import\s+(?:[\w.]+\.)?%s(?:\s+as\s+(\w+))?\s*$" % re.escape(module), self.text, re.M)
+        if alias and re.search(r"\b%s\.%s\b" % (re.escape(alias.group(1) or module), constant), self.text):
+            return True
+        return bool(re.search(r"^\s*from\s+(?:[\w.]+\.)?%s\s+import\s+[^\n]*\b%s\b" % (re.escape(module), constant), self.text, re.M))
 
     def mentions(self, name: str) -> bool:
         return name in self.tokens or f"data/{name}" in self.tokens or any(t.endswith(f"/data/{name}") for t in self.tokens if t.endswith(name))
@@ -314,6 +364,7 @@ def main() -> None:
     added, changed = history()
     tracked = set(git("ls-files", "data").splitlines())
     scripts = load_scripts()
+    live = [s for s in scripts if not s.rel.startswith(("scripts/archive/", "tests/archive/", "scripts/tools/refaktor/"))]
     archived = [s for s in scripts if s.rel.startswith("scripts/archive/")]
     script_stems = {Path(s.rel).stem: s.rel for s in archived}
     script_stems |= {Path(s.rel).stem: s.rel for s in scripts if s.rel.startswith("scripts/") and "/" not in s.rel[len("scripts/"):]}
@@ -359,7 +410,7 @@ def main() -> None:
             rec["commit"] = ""
             rec["datum"] = __import__("datetime").date.fromtimestamp(path.stat().st_mtime).isoformat()
             rec["datum_zdroj"] = "mtime"
-        writers, readers, docs, glob_readers = [], [], [], []
+        writers, readers, docs, glob_readers, fstring_readers, constant_readers = [], [], [], [], [], []
         for s in scripts:
             if s.mentions(name):
                 roles = s.roles(name)
@@ -371,6 +422,12 @@ def main() -> None:
                     docs.append(s.rel)
             for pattern in s.glob_reads(name):
                 glob_readers.append(f"{s.rel} (glob {pattern})")
+            if any(pattern.match(name) for pattern in s.fstring_reads):
+                fstring_readers.append(s.rel)
+            for constant, strings in s.module_constants.items():
+                if name in strings:
+                    module = Path(s.rel).stem
+                    constant_readers += [f"{u.rel} ({module}.{constant})" for u in live if u is not s and u.uses_constant(module, constant)]
         by_name = script_by_name(name, script_stems)
         if writers:
             producer, source = writers[0], "kod" if len(writers) == 1 else "kod (více: " + ", ".join(writers[1:]) + ")"
@@ -385,6 +442,8 @@ def main() -> None:
                 glob_readers.append(f"data/{job_file} (argument úlohy)")
         own = set(writers) | {producer}
         rec["ctenari"] = sorted(set(r for r in readers if r not in own)) + sorted(glob_readers)
+        rec["ctenari"] += sorted(f"{r} (f-string)" for r in set(fstring_readers) - own - set(readers))
+        rec["ctenari"] += sorted(set(constant_readers))
         rec["cte_sam_zapisovatel"] = any(r in own for r in readers)
         rec["zminky_docstring"] = len(docs)
         rec["fakta"] = sorted({code for code, text in facts if re.search(r"(?<![\w.-])(?:data/)?%s(?![\w.-])" % re.escape(name), text)}, key=lambda c: (c[0], int(re.sub(r"\D", "", c) or 0), c))
@@ -648,7 +707,8 @@ HEADER = '''
 #   odkazy          markdown odkazy na soubor v .md/.toml mimo site/ a docs/archiv/;
 #                   odkazy_rozbije = kolik z nich jde přes cestu se složkou (holé jméno build_site najde i po přesunu)
 #   ctenari         skripty a testy, které soubor ČTOU (jméno v kódu mimo docstring bez zápisu, literální glob, hodnota volby
-#                   v docstringovém příkazu, argument řádku v job listu); bez výrobce. Jména skládaná za běhu (f-string) nevidí.
+#                   v docstringovém příkazu, argument řádku v job listu, f-string živého kódu na čtecím řádku, modulová
+#                   konstanta, kterou jiný soubor používá jako modul.KONSTANTA); bez výrobce.
 #   velikost        bajty; v_gitu = verzovaný dnes
 '''
 
