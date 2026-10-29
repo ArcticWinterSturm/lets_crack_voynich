@@ -1235,3 +1235,14 @@ stav = "nové"
 pohled = "28. 10."
 co = "Přepínač čtení lavice v box.sources (e+X+e / jednotka / značka) a kanon jako osa."
 fakta = []
+
+[[ukol]]
+id = "T129"
+priorita = "P0"
+oddil = "Od RemoteFoxe"
+nazev = "Nová VM kola: přepis scripts/wheel_vm.c, zpětný chod"
+remotefox = true
+stav = "začne v pátek 30. 10. po resetu tokenů"
+pohled = "29. 10."
+co = "Přepsat wheel_vm.c na malou rychlou VM s obecnou instrukční sadou, kompilací hypotéz do převodníku a zpětným chodem (zadání docs/system/wheel_vm2_zadani_2026-10-29.md)."
+fakta = []
