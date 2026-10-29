@@ -1,0 +1,7 @@
+ruka 23: 250 řádků, 2443 slov, 11965 znaků; 64 stavů; jazyky ['latin']; žíhání 1 x 40000, nula 1x náhodné stavy
+
+== kontrola: jazyk pod klíčem závislým na stavu (bity na písmeno)
+   latin      jeden klíč 5.002 | klíče po stavech 4.485 | náhodné stavy 5.124 | zisk stavů nad náhodnými +0.640 | slovník 0.12, čistý text 3.14 | unus mala nudus minis coco nutu post nate disi utar accio uero rape uade leui teri uola ag
+
+== rukopis
+   latin      jeden klíč 3.315 | klíče po stavech 4.181 | náhodné stavy 4.589 | zisk stavů nad náhodnými +0.408 | slovník 0.12 | uisus cccc orbi audis mire uiii uola trina sinu sole egro tuis auri uuae senes calo sssiu 

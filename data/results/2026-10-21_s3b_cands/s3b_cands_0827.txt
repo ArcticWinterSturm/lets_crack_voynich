@@ -1,0 +1,53 @@
++0.384	prevword_k1	frm	95	NEW	w1954	c0.469	k2 quarter facing proj_above + next opposite proj_below
++0.369	prevword_k0	frm	46	DONE	w3687	c0.545	k2 opposite next whole + next next proj_below
++0.311	prevword_k0	frm	76	DONE	w2122	c0.474	k2 below prev proj_above + prev opposite proj_below
++0.305	prevword_k0	frm	70	DONE	w14275	c0.838	k4 next above proj_above
++0.301	prevword_k1	frm	8	NEW	w3411	c0.535	k2 opposite quarter whole + next facing proj_below
++0.293	prevword_k1	frm	39	NEW	w1782	c0.44	k3 above whole + above proj_below
++0.285	prevword_k1	frm	16	NEW	w2008	c0.5	k2 quarter facing proj_above + prev opposite proj_below
++0.270	prevword_k0	frm	47	DONE	w3481	c0.578	k2 prev whole + next opposite proj_below
++0.268	prevword_k0	frm	26	DONE	w2794	c0.582	k2 · whole + next facing proj_below
++0.266	prevword_k0	frm	78	DONE	w2116	c0.43	k2 opposite prev proj_below + facing above proj_below
++0.259	prevword_k1	frm	7	NEW	w1678	c0.423	k3 above next proj_below + above twin whole
++0.259	prevword_k0	frm	39	DONE	w1811	c0.53	k2 below above whole + opposite opposite proj_below
++0.255	prevword_k1	frm	44	NEW	w1608	c0.437	k2 below next proj_above + opposite facing proj_below
++0.248	prevword_k1	frm	50	NEW	w2393	c0.573	k2 quarter proj_below + prev proj_above
++0.245	prevword_k1	frm	69	NEW	w2301	c0.49	k2 below above proj_below + facing facing proj_above
++0.242	prevword_k0	frm	92	DONE	w20046	c0.838	k2 below next proj_above
++0.240	prevword_k0	frm	11	DONE	w2187	c0.553	k2 opposite quarter whole + next next proj_below
++0.240	prevword_k0	castilian	70	DONE	w14275	c0.838	k4 next above proj_above
++0.238	prevword_k1	frm	93	NEW	w2086	c0.457	k1 below opposite whole + below prev proj_below
++0.230	prevword_k1	frm	12	NEW	w3238	c0.572	k2 quarter whole + opposite facing proj_below
++0.228	prevword_k1	frm	30	NEW	w11468	c0.821	k1 opposite twin proj_above
++0.218	prevword_k1	frm	83	NEW	w2125	c0.565	k2 opposite next proj_above + prev facing proj_below
++0.206	prevword_k0	mhg	24	DONE	w2633	c0.401	k2 twin proj_below + facing facing proj_below
++0.204	prevword_k0	latin	24	DONE	w2633	c0.401	k2 twin proj_below + facing facing proj_below
++0.200	prevword_k1	mhg	83	NEW	w2588	c0.406	k2 · proj_below + below above proj_below
++0.200	prevword_k0	castilian	12	DONE	w2218	c0.506	k2 next next proj_above + prev opposite proj_below
++0.199	prevword_k1	frm	18	NEW	w3478	c0.434	k1 below facing proj_above + below next proj_below
++0.195	prevword_k0	castilian	92	DONE	w20046	c0.838	k2 below next proj_above
++0.194	prevword_k0	frm	4	DONE	w3247	c0.575	k2 quarter next whole + next next proj_below
++0.191	prevword_k1	frm	33	NEW	w13981	c0.838	k4 prev above proj_above
++0.190	prevword_k1	frm	26	NEW	w2263	c0.464	k1 below opposite proj_below + prev quarter proj_below
++0.189	prevword_k0	frm	60	DONE	w2398	c0.527	k2 facing facing whole + next next proj_below
++0.187	prevword_k0	frm	99	DONE	w16228	c0.838	k3 prev opposite proj_above
++0.186	prevword_k1	mhg	66	DONE	w2623	c0.632	k2 quarter next proj_below + facing prev proj_below
++0.185	prevword_k0	frm	90	DONE	w2229	c0.573	k2 facing facing whole + prev quarter proj_below
++0.184	prevword_k0	frm	33	DONE	w14275	c0.838	k4 prev above proj_above
++0.182	prevword_k0	frm	17	DONE	w3137	c0.582	k2 prev whole + facing next proj_below
++0.182	prevword_k0	castilian	68	DONE	w2454	c0.423	k2 above quarter proj_below + quarter quarter proj_below
++0.180	prevword_k1	frm	98	NEW	w2204	c0.54	k2 opposite prev proj_above + prev opposite proj_below
++0.179	prevword_k0	castilian	99	DONE	w16228	c0.838	k3 prev opposite proj_above
++0.178	prevword_k1	frm	35	NEW	w2356	c0.63	k2 quarter prev proj_below + next facing whole
++0.177	prevword_k0	castilian	84	DONE	w1927	c0.574	k2 next proj_below + opposite facing proj_below
++0.173	prevword_k1	mhg	80	NEW	w3672	c0.536	k2 next whole + facing next proj_below
++0.173	prevword_k0	frm	69	DONE	w2158	c0.537	k2 above below proj_below + prev facing proj_above
++0.170	prevword_k1	frm	78	NEW	w2014	c0.544	k2 quarter opposite proj_below + prev opposite proj_above
++0.168	prevword_k0	frm	65	DONE	w2154	c0.53	k2 · proj_above + prev prev proj_below
++0.167	prevword_k1	frm	94	NEW	w3437	c0.583	k2 facing quarter whole + facing next proj_below
++0.166	prevword_k1	latin	66	DONE	w2623	c0.632	k2 quarter next proj_below + facing prev proj_below
++0.165	prevword_k1	frm	99	NEW	w11766	c0.813	k1 quarter twin proj_above
++0.157	prevword_k0	latin	54	DONE	w2238	c0.561	k2 quarter opposite proj_below + next next proj_above
++0.154	prevword_k0	mhg	16	DONE	w3516	c0.457	k2 quarter twin proj_above + facing facing whole
++0.151	prevword_k1	frm	1	NEW	w1953	c0.426	k2 above below proj_below + quarter prev proj_below
++0.150	prevword_k0	frm	4	DONE	w2156	c0.459	k2 below above proj_below + next quarter proj_above

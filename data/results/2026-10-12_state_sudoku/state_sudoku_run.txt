@@ -1,0 +1,2 @@
+ruka 23: 250 řádků, 2443 slov, 11965 znaků; 64 stavů; jazyky ['latin', 'ofr', 'frm', 'oldczech', 'mhg', 'italianmed']; žíhání 1 x 40000, nula 1x náhodné stavy
+

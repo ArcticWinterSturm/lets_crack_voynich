@@ -1,0 +1,94 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py)
+CONTROL box.control 0.1: label_readback
+registered 2026-10-26T16:19:37Z before any measurement; rule sha256 61662ef1e19645dea33d8c554fc657292af9346ae0b44c29f698d6a1c83bc30e
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "geo_readback.measure",
+ "measure sha256": "50853295c624015b2340f4ee575b5ecec8be29ab9e37050e302a29aa502eeb34",
+ "name": "label_readback",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "excess > 0",
+    "name": "plant above the dealt wheels",
+    "summary": "every"
+   },
+   {
+    "candidates": "plant",
+    "condition": "true rank <= 1",
+    "name": "plant's machine first",
+    "summary": "every"
+   },
+   {
+    "candidates": "plant",
+    "condition": "read back >= 0.15",
+    "name": "plant reads back above chance",
+    "summary": "every"
+   },
+   {
+    "candidates": "timm",
+    "condition": "excess <= 0",
+    "name": "timm not found",
+    "summary": "every"
+   }
+  ],
+  "holds": "excess > 0",
+  "power": null,
+  "prediction": "the plant's machine first and above its dealt wheels (as on f66r); timm\n          inside; the labels of every hand inside the nulls unless the sign rule is the right one, in which case\n          hand 1 (his hand, 270 labels) shows it first; the share of labels whose first glyph is a row sign\n          (o k t ...) is over 0.8 (D9: lone words begin ok 92 %), so the signs null will barely move for them:\n          the wheel null decides.",
+  "show": [
+   "G",
+   "excess",
+   "rank",
+   "true rank",
+   "read back",
+   "read",
+   "best"
+  ]
+ },
+ "script": "label_readback.py",
+ "script sha256": "cb842decd75015af7656b56132582dc14085b92998bbb0c91161876a577fecc0",
+ "seed": 2610
+}
+END REGISTRATION
+prediction (written before the run):
+  the plant's machine first and above its dealt wheels (as on f66r); timm
+            inside; the labels of every hand inside the nulls unless the sign rule is the right one, in which case
+            hand 1 (his hand, 270 labels) shows it first; the share of labels whose first glyph is a row sign
+            (o k t ...) is over 0.8 (D9: lone words begin ok 92 %), so the signs null will barely move for them:
+            the wheel null decides.
+changes of the tool after an earlier look (known before this run):
+  none
+
+1 plant: G wheel 2391.333, null G max wheel 1242.093, G 2391.333, excess 1149.240, rank 1, best letter thread after step cipherclass (agent) | line place lone next 12|34 cw, read 0.992, key first 1, true rank 3, true raw rank 617, true read 0.992, read back 0.438, seconds 278.200
+  excess over the mean of the draws, bits:
+     wheel  read   log2 LR  machine
+    2391.3  0.99    2327.3  letter thread after step cipherclass (agent) | line place lone next 12|34 cw
+    2391.3  0.99    2327.3  letter thread after step cipherclass (agent) | line place lone reset 12|34 cw
+    2389.0  0.99    2328.4  letter thread after step none | line place lone reset 12|34 cw
+    2389.0  0.99    2328.4  letter thread after step none | line place lone next 1|2|34 cw
+    2389.0  0.99    2328.4  letter thread after step none | line place lone reset 1|2|34 cw
+    2389.0  0.99    2328.4  letter thread after step none | line place lone next 12|34 cw  <- true
+    2372.6  0.99    2304.3  letter thread after step cipherclass (agent) | block place lone reset 12|34 cw
+    2372.6  0.99    2304.3  letter thread after step cipherclass (agent) | block place lone next 12|34 cw
+    2368.2  0.99    2302.4  letter thread after step none | block place lone reset 12|34 cw
+    2368.2  0.99    2302.4  letter thread after step none | block place lone reset 1|2|34 cw
+  best reads: ti stu s ra n tut umi te rust ? e t ae e r e i t stu mn amo re la in ono fr u u cu cu m e i is or coli fecum o e di
+
+==============================================================================================================
+CONTROL TABLE (label_readback): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                          G                     excess                       rank                  true rank                  read back                       read                       best
+  plant                            1                       2391                       1149                      1.000                      3.000                     0.4383                     0.9915                          -
+
+CHECKS (fixed in the registration)
+  plant above the dealt wheels excess > 0 over plant (every): worst +1149 of 1  -> pass
+  plant's machine first true rank <= 1 over plant (every): worst +3 of 1  -> FAIL
+  plant reads back above chance read back >= 0.15 over plant (every): worst +0.4383 of 1  -> pass
+  timm not found excess <= 0 over timm (every): no rows  -> FAIL
+
+VERDICT (rule: excess > 0 per unit)
+  VERDICT: control failed (checks failed: plant's machine first, timm not found; the units' words are not a verdict)
+  rule sha256 61662ef1e19645dea33d8c554fc657292af9346ae0b44c29f698d6a1c83bc30e, registered 2026-10-26T16:19:37Z; 1 rows, 11 s

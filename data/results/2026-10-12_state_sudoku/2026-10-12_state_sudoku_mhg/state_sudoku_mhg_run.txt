@@ -1,0 +1,7 @@
+ruka 23: 250 řádků, 2443 slov, 11965 znaků; 64 stavů; jazyky ['mhg']; žíhání 1 x 40000, nula 1x náhodné stavy
+
+== kontrola: jazyk pod klíčem závislým na stavu (bity na písmeno)
+   mhg        jeden klíč 3.992 | klíče po stavech 3.836 | náhodné stavy 4.450 | zisk stavů nad náhodnými +0.614 | slovník 0.22, čistý text 3.08 | rennen uise inne gesige sese sunge iene iene rine blet uasent tete unsen sest orte rinden 
+
+== rukopis
+   mhg        jeden klíč 3.291 | klíče po stavech 4.286 | náhodné stavy 4.450 | zisk stavů nad náhodnými +0.164 | slovník 0.13 | uume erte uoln gebs selu eine stue senf suie heet site heet leue sute seit leue selb uibe 

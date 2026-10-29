@@ -1,0 +1,7 @@
+ruka 23: 250 řádků, 5595 slov, 10203 znaků; 248 stavů; jazyky ['latin']; žíhání 1 x 100000, nula 1x náhodné stavy
+
+== kontrola: jazyk pod klíčem závislým na stavu (bity na písmeno)
+   latin      jeden klíč 5.008 | klíče po stavech 4.208 | náhodné stavy 5.088 | zisk stavů nad náhodnými +0.881 | slovník 0.16, čistý text 3.14 | toto tote oret inane gres unio sole tipi retia nisi spem tipi mera adae ursi ilia rubum tu
+
+== rukopis
+   latin      jeden klíč 3.398 | klíče po stavech 4.491 | náhodné stavy 4.997 | zisk stavů nad náhodnými +0.507 | slovník 0.09 | anno etre iiii unum uere orat erue esto ssiu queras animo uani ossa modo tuti quia estu li

@@ -1,0 +1,30 @@
++0.3690	prevword_k0	frm	46	k2 opposite next whole + next next proj_below	hruba_46of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.3110	prevword_k0	frm	76	k2 below prev proj_above + prev opposite proj_below	hruba_76of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.3050	prevword_k0	frm	70	k4 next above proj_above	hruba_70of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.2700	prevword_k0	frm	47	k2 prev whole + next opposite proj_below	hruba_47of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.2680	prevword_k0	frm	26	k2 · whole + next facing proj_below	hruba_26of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.2660	prevword_k0	frm	78	k2 opposite prev proj_below + facing above proj_below	hruba_78of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.2590	prevword_k0	frm	39	k2 below above whole + opposite opposite proj_below	hruba_39of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.2420	prevword_k0	frm	92	k2 below next proj_above	hruba_92of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.2400	prevword_k0	frm	11	k2 opposite quarter whole + next next proj_below	hruba_11of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.2400	prevword_k0	castilian	70	k4 next above proj_above	hruba_70of100_castilian_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.2060	prevword_k0	mhg	24	k2 twin proj_below + facing facing proj_below	hruba_24of100_mhg_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.2040	prevword_k0	latin	24	k2 twin proj_below + facing facing proj_below	hruba_24of100_latin_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.2000	prevword_k0	castilian	12	k2 next next proj_above + prev opposite proj_below	hruba_12of100_castilian_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.1950	prevword_k0	castilian	92	k2 below next proj_above	hruba_92of100_castilian_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.1940	prevword_k0	frm	4	k2 quarter next whole + next next proj_below	hruba_4of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.1890	prevword_k0	frm	60	k2 facing facing whole + next next proj_below	hruba_60of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.1870	prevword_k0	frm	99	k3 prev opposite proj_above	hruba_99of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.1860	prevword_k1	mhg	66	k2 quarter next proj_below + facing prev proj_below	hruba_66of100_mhg_shbench_open_s3b_cap1_prevword_k1_nsh_s18
++0.1850	prevword_k0	frm	90	k2 facing facing whole + prev quarter proj_below	hruba_90of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.1840	prevword_k0	frm	33	k4 prev above proj_above	hruba_33of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.1820	prevword_k0	frm	17	k2 prev whole + facing next proj_below	hruba_17of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.1820	prevword_k0	castilian	68	k2 above quarter proj_below + quarter quarter proj_below	hruba_68of100_castilian_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.1790	prevword_k0	castilian	99	k3 prev opposite proj_above	hruba_99of100_castilian_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.1770	prevword_k0	castilian	84	k2 next proj_below + opposite facing proj_below	hruba_84of100_castilian_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.1730	prevword_k0	frm	69	k2 above below proj_below + prev facing proj_above	hruba_69of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.1680	prevword_k0	frm	65	k2 · proj_above + prev prev proj_below	hruba_65of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.1660	prevword_k1	latin	66	k2 quarter next proj_below + facing prev proj_below	hruba_66of100_latin_shbench_open_s3b_cap1_prevword_k1_nsh_s18
++0.1570	prevword_k0	latin	54	k2 quarter opposite proj_below + next next proj_above	hruba_54of100_latin_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.1540	prevword_k0	mhg	16	k2 quarter twin proj_above + facing facing whole	hruba_16of100_mhg_shbench_open_s3b_cap1_prevword_k0_nsh_s18
++0.1500	prevword_k0	frm	4	k2 below above proj_below + next quarter proj_above	hruba_4of100_frm_shbench_open_s3b_cap1_prevword_k0_nsh_s18

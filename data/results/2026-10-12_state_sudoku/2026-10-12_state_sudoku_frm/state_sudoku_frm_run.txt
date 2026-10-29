@@ -1,0 +1,7 @@
+ruka 23: 250 řádků, 2443 slov, 11965 znaků; 64 stavů; jazyky ['frm']; žíhání 1 x 40000, nula 1x náhodné stavy
+
+== kontrola: jazyk pod klíčem závislým na stavu (bity na písmeno)
+   frm        jeden klíč 5.080 | klíče po stavech 4.535 | náhodné stavy 5.205 | zisk stavů nad náhodnými +0.671 | slovník 0.07, čistý text 3.02 | eloi uies cuer sert fuer turc arme sans dois bieu uoit este estes primo dist cheu item uau
+
+== rukopis
+   frm        jeden klíč 3.060 | klíče po stavech 4.062 | náhodné stavy 4.434 | zisk stavů nad náhodnými +0.372 | slovník 0.12 | iiiie ssse essai assis eusse alee iiiie sssi eleu isse quel ssse iiii cent isse paie ssse 

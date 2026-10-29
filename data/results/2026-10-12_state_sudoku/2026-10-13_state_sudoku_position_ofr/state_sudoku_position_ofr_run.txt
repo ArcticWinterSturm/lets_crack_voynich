@@ -1,0 +1,7 @@
+ruka 23: 250 řádků, 5595 slov, 10203 znaků; 248 stavů; jazyky ['ofr']; žíhání 1 x 100000, nula 1x náhodné stavy
+
+== kontrola: jazyk pod klíčem závislým na stavu (bity na písmeno)
+   ofr        jeden klíč 3.849 | klíče po stavech 3.829 | náhodné stavy 4.271 | zisk stavů nad náhodnými +0.442 | slovník 0.10, čistý text 3.02 | poure uent eles aise leue doit tere uenu sont este siut sera eres rois ualt tenu tint uees
+
+== rukopis
+   ofr        jeden klíč 3.332 | klíče po stavech 4.451 | náhodné stavy 4.803 | zisk stavů nad náhodnými +0.352 | slovník 0.05 | issi liee lons escu iere anel elle alee iere iist iist iiii uoise lies liee mate issi uiii

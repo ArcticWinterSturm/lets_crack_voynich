@@ -1,0 +1,13 @@
+# lamac_ramstav tries submitted 2026-10-21 (UTC names); results land in data/try/<name>.txt
+try_lamac-ramstav_20261021T004644_f2327f  --check --variant cap1 --lang latin --check-part shuffled
+try_lamac-ramstav_20261021T004644_2ead57  --check --variant cap2 --lang latin
+try_lamac-ramstav_20261021T004645_a94138  --check --variant unit --lang latin
+try_lamac-ramstav_20261021T004645_e42c31  --check --variant frame --lang latin --check-part plant30
+try_lamac-ramstav_20261021T004646_8639ce  --check --variant frame --lang latin --check-part plant50
+try_lamac-ramstav_20261021T004647_b073e3  --check --variant frame --lang latin --check-part shuffled
+try_lamac-ramstav_20261021T004647_f31a88  --variant cap1 --lang latin (manuscript; time of one job)
+# second round (frame warm-started from cap1; cap2/unit not resubmitted: the score prefers the collapse, see the check file)
+try_lamac-ramstav_20261021T015450_e07367  --check --variant frame --lang latin --check-part plant30
+try_lamac-ramstav_20261021T015450_421021  --check --variant frame --lang latin --check-part plant50
+try_lamac-ramstav_20261021T015451_20882e  --check --variant frame --lang latin --check-part shuffled
+try_lamac-ramstav_20261021T015451_18c40d  --variant cap1 --lang castilian (manuscript; time of one job, "done in")

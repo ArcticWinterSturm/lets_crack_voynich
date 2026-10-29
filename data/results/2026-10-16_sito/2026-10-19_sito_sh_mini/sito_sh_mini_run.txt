@@ -1,0 +1,103 @@
+manuscript in the alphabet of the wheel (bench gallows tee, sh s, 3004 words): endings 16, beginnings 7, frames 95; measures ranged 36
+planted k2 below proj_below as the book: endings 7, beginnings 4, frames 24; measures ranged 36
+programů v střípku 99, řezy 23, jazyk latin, slov 3000
+   k1 below above whole                                         koncovky ×1.00 rámy ×1.25 | measures in range 14/36 (null 13, gain +1) | book words 0.3% (null 1.5%) | 5.8 s
+   k4 facing prev sign                                          koncovky ×0.71 rámy ×1.00 | measures in range 16/36 (null 15, gain +1) | book words 6.5% (null 1.3%) | 5.0 s
+   k1 below below proj_above + next below proj_above            koncovky ×0.57 rámy ×0.50 | measures in range 19/36 (null 17, gain +2) | book words 0.0% (null 0.0%) | 5.5 s
+   k1 below next proj_above + facing opposite whole             koncovky ×1.00 rámy ×1.04 | measures in range 14/36 (null 14, gain +0) | book words 0.0% (null 0.0%) | 5.2 s
+   k1 below prev proj_above + twin below whole                  koncovky ×1.00 rámy ×1.29 | measures in range 19/36 (null 12, gain +7) | book words 0.1% (null 0.0%) | 4.2 s
+   k1 below quarter proj_above + quarter opposite whole         koncovky ×0.86 rámy ×1.04 | measures in range 13/36 (null 14, gain -1) | book words 0.0% (null 0.0%) | 4.9 s
+   k1 facing facing whole + next opposite whole                 koncovky ×1.14 rámy ×1.29 | measures in range 14/36 (null 14, gain +0) | book words 0.1% (null 0.0%) | 4.7 s
+   k1 facing quarter proj_below + next facing half2             koncovky ×1.43 rámy ×1.29 | measures in range 13/36 (null 14, gain -1) | book words 0.1% (null 0.0%) | 4.0 s
+   k1 next opposite whole + prev below whole                    koncovky ×0.29 rámy ×0.38 | measures in range 15/36 (null 14, gain +1) | book words 0.1% (null 0.0%) | 4.0 s
+   k1 opposite below whole + quarter below proj_below           koncovky ×1.43 rámy ×1.00 | measures in range 20/36 (null 15, gain +5) | book words 0.4% (null 1.3%) | 3.7 s
+   k1 opposite opposite proj_below + opposite twin proj_below   koncovky ×1.00 rámy ×0.29 | measures in range 21/36, book words 0.4% | NULL FAILED (degenerate: cover 0.80, endings x0.57, frames x0.17), no verdict | 1.7 s
+   k1 opposite quarter whole + twin quarter proj_below          koncovky ×0.71 rámy ×0.83 | measures in range 20/36 (null 14, gain +6) | book words 0.7% (null 0.0%) | 3.4 s
+   k1 prev whole + below below whole                            koncovky ×1.43 rámy ×1.88 | measures in range 16/36, book words 0.0% | NULL FAILED (kinds: cover 0.97, endings x1.29, frames x2.21), no verdict | 2.2 s
+   k1 quarter next half1 + next below proj_below                koncovky ×1.57 rámy ×1.92 | measures in range 19/36, book words 0.1% | NULL FAILED (kinds: cover 0.80, endings x1.71, frames x2.21), no verdict | 2.2 s
+   k1 quarter quarter half1 + prev facing whole                 koncovky ×1.00 rámy ×1.25 | measures in range 14/36 (null 16, gain -2) | book words 0.0% (null 0.0%) | 5.3 s
+   k1 · half1 + next twin proj_below                            koncovky ×1.14 rámy ×1.62 | measures in range 13/36 (null 18, gain -5) | book words 0.0% (null 0.0%) | 3.0 s
+   k2 above below proj_below + opposite prev whole              koncovky ×1.29 rámy ×1.54 | measures in range 18/36 (null 17, gain +1) | book words 0.4% (null 1.8%) | 4.0 s
+   k2 above facing whole + twin facing proj_above               koncovky ×0.71 rámy ×0.83 | measures in range 20/36 (null 10, gain +10) | book words 0.0% (null 0.0%) | 3.8 s
+   k2 above next whole + above prev whole                       koncovky ×1.14 rámy ×1.25 | measures in range 14/36 (null 14, gain +0) | book words 0.0% (null 0.0%) | 5.2 s
+   k2 above opposite whole + twin twin proj_below               koncovky ×1.00 rámy ×1.17 | measures in range 14/36 (null 16, gain -2) | book words 0.0% (null 0.6%) | 5.7 s
+   k2 above quarter half1 + opposite below half2                koncovky ×1.43 rámy ×1.67 | measures in range 16/36 (null 16, gain +0) | book words 0.4% (null 0.0%) | 5.4 s
+   k2 below above proj_above + next facing proj_below           koncovky ×1.14 rámy ×1.21 | measures in range 15/36 (null 11, gain +4) | book words 1.0% (null 0.7%) | 2.9 s
+   k2 below below proj_above + opposite below proj_above        koncovky ×0.86 rámy ×0.92 | measures in range 17/36 (null 19, gain -2) | book words 0.0% (null 0.9%) | 3.9 s
+   k2 below facing half2 + twin twin proj_above                 koncovky ×0.71 rámy ×0.62 | measures in range 17/36 (null 16, gain +1) | book words 0.0% (null 0.0%) | 4.0 s
+   k2 below half1 + below prev half2                            koncovky ×1.14 rámy ×1.54 | measures in range 12/36 (null 15, gain -3) | book words 0.0% (null 0.0%) | 3.8 s
+   k2 below next proj_above + prev quarter proj_above           koncovky ×0.86 rámy ×0.67 | measures in range 19/36 (null 18, gain +1) | book words 0.5% (null 0.7%) | 4.6 s
+   k2 below opposite half1 + prev opposite proj_above           koncovky ×0.86 rámy ×0.83 | measures in range 14/36 (null 17, gain -3) | book words 0.0% (null 0.0%) | 3.1 s
+   k2 below opposite whole + facing twin whole                  koncovky ×0.86 rámy ×0.96 | measures in range 17/36 (null 18, gain -1) | book words 0.7% (null 0.4%) | 4.3 s
+   k2 below prev proj_below + twin opposite proj_below          koncovky ×0.57 rámy ×0.67 | measures in range 16/36 (null 19, gain -3) | book words 1.2% (null 0.8%) | 4.3 s
+   k2 below proj_below + quarter proj_above                     koncovky ×1.00 rámy ×1.08 | measures in range 14/36 (null 18, gain -4) | book words 1.1% (null 0.2%) | 4.1 s
+   k2 below quarter proj_below + prev below half2               koncovky ×1.29 rámy ×0.92 | measures in range 17/36 (null 15, gain +2) | book words 0.0% (null 0.0%) | 3.5 s
+   k2 facing above half1 + facing quarter proj_below            koncovky ×1.57 rámy ×1.71 | measures in range 21/36 (null 15, gain +6) | book words 0.3% (null 0.4%) | 3.0 s
+   k2 facing facing proj_below + facing twin whole              koncovky ×1.00 rámy ×1.21 | measures in range 18/36 (null 18, gain +0) | book words 1.7% (null 2.1%) | 4.1 s
+   k2 facing prev proj_below + twin quarter proj_above          koncovky ×1.29 rámy ×1.42 | measures in range 17/36 (null 21, gain -4) | book words 0.2% (null 0.9%) | 4.6 s
+   k2 facing quarter whole + next quarter proj_below            koncovky ×1.14 rámy ×1.08 | measures in range 16/36 (null 16, gain +0) | book words 0.8% (null 1.6%) | 4.1 s
+   k2 next facing proj_above + next next proj_below             koncovky ×1.43 rámy ×1.83 | measures in range 16/36 (null 14, gain +2) | book words 1.4% (null 1.9%) | 4.3 s
+   k2 next proj_below + below prev proj_below                   koncovky ×0.86 rámy ×1.12 | measures in range 16/36 (null 17, gain -1) | book words 2.8% (null 0.1%) | 3.9 s
+   k2 opposite above proj_below + prev quarter proj_above       koncovky ×1.00 rámy ×0.79 | measures in range 15/36 (null 15, gain +0) | book words 0.0% (null 2.8%) | 4.7 s
+   k2 opposite facing proj_above + facing below proj_below      koncovky ×1.00 rámy ×1.38 | measures in range 19/36 (null 15, gain +4) | book words 2.2% (null 1.1%) | 4.1 s
+   k2 opposite opposite proj_above + facing below half1         koncovky ×0.71 rámy ×0.88 | measures in range 16/36 (null 19, gain -3) | book words 0.4% (null 0.0%) | 4.4 s
+   k2 opposite prev whole + facing opposite proj_above          koncovky ×0.71 rámy ×0.71 | measures in range 14/36 (null 14, gain +0) | book words 0.0% (null 0.0%) | 4.4 s
+   k2 opposite quarter proj_below + facing next whole           koncovky ×1.43 rámy ×1.38 | measures in range 18/36 (null 21, gain -3) | book words 0.3% (null 2.2%) | 4.0 s
+   k2 prev below proj_above + prev quarter proj_below           koncovky ×1.43 rámy ×1.04 | measures in range 13/36 (null 17, gain -4) | book words 1.4% (null 0.6%) | 3.4 s
+   k2 prev proj_below + opposite facing whole                   koncovky ×0.71 rámy ×0.88 | measures in range 16/36 (null 17, gain -1) | book words 0.5% (null 0.7%) | 3.7 s
+   k2 quarter below half1 + next twin whole                     koncovky ×0.71 rámy ×0.88 | measures in range 17/36 (null 20, gain -3) | book words 0.5% (null 0.9%) | 3.7 s
+   k2 quarter facing whole + facing prev proj_below             koncovky ×1.43 rámy ×1.04 | measures in range 15/36 (null 18, gain -3) | book words 0.9% (null 1.5%) | 3.8 s
+   k2 quarter prev proj_above + twin prev whole                 koncovky ×0.71 rámy ×1.00 | measures in range 13/36 (null 14, gain -1) | book words 0.0% (null 0.0%) | 4.2 s
+   k2 quarter quarter proj_above + quarter next proj_below      koncovky ×1.57 rámy ×1.79 | measures in range 16/36, book words 1.6% | NULL FAILED (kinds: cover 0.93, endings x1.71, frames x2.08), no verdict | 2.8 s
+   k2 twin whole + below facing whole                           koncovky ×1.43 rámy ×1.12 | measures in range 19/36 (null 18, gain +1) | book words 0.3% (null 0.3%) | 3.9 s
+   k2 · whole + opposite prev proj_below                        koncovky ×1.57 rámy ×0.92 | measures in range 19/36 (null 17, gain +2) | book words 0.0% (null 0.4%) | 4.0 s
+   k3 above above whole + opposite next half2                   koncovky ×1.00 rámy ×1.21 | measures in range 17/36 (null 14, gain +3) | book words 0.0% (null 1.1%) | 2.3 s
+   k3 above below whole + quarter next half2                    koncovky ×1.29 rámy ×1.58 | measures in range 17/36 (null 14, gain +3) | book words 0.0% (null 0.0%) | 3.9 s
+   k3 above next proj_above + opposite facing half2             koncovky ×1.29 rámy ×2.12 | out: more kinds than the book | 0.3 s
+   k3 above opposite proj_below + opposite facing proj_below    koncovky ×0.86 rámy ×1.04 | measures in range 18/36 (null 19, gain -1) | book words 9.7% (null 0.8%) | 2.9 s
+   k3 above prev whole + prev facing whole                      koncovky ×0.86 rámy ×0.88 | measures in range 16/36 (null 17, gain -1) | book words 0.3% (null 0.1%) | 4.2 s
+   k3 above quarter proj_above + next facing half1              koncovky ×0.86 rámy ×0.96 | measures in range 15/36, book words 0.2% | NULL FAILED (degenerate: cover 0.80, endings x0.14, frames x0.21), no verdict | 2.0 s
+   k3 above whole + opposite quarter proj_below                 koncovky ×1.00 rámy ×1.04 | measures in range 16/36 (null 20, gain -4) | book words 3.0% (null 4.0%) | 3.2 s
+   k3 below above whole + opposite quarter whole                koncovky ×0.86 rámy ×1.00 | measures in range 13/36 (null 14, gain -1) | book words 0.0% (null 0.0%) | 4.7 s
+   k3 below next sign + quarter prev whole                      koncovky ×1.00 rámy ×1.25 | measures in range 13/36 (null 15, gain -2) | book words 0.0% (null 0.0%) | 4.4 s
+   k3 below prev proj_above + opposite below whole              koncovky ×0.86 rámy ×1.00 | measures in range 14/36 (null 16, gain -2) | book words 0.0% (null 4.0%) | 4.3 s
+   k3 below quarter sign + above opposite proj_above            koncovky ×1.14 rámy ×1.21 | measures in range 16/36 (null 14, gain +2) | book words 1.7% (null 3.6%) | 3.7 s
+   k3 below whole + quarter facing half2                        koncovky ×1.00 rámy ×0.88 | measures in range 13/36 (null 13, gain +0) | book words 0.0% (null 0.0%) | 4.5 s
+   k3 facing facing whole + next above proj_below               koncovky ×0.86 rámy ×1.04 | measures in range 18/36 (null 18, gain +0) | book words 0.0% (null 1.0%) | 3.8 s
+   k3 facing opposite whole + facing facing proj_below          koncovky ×0.86 rámy ×0.92 | measures in range 14/36 (null 14, gain +0) | book words 0.0% (null 4.0%) | 4.8 s
+   k3 facing proj_below + prev proj_above                       koncovky ×1.14 rámy ×1.08 | measures in range 21/36 (null 17, gain +4) | book words 0.7% (null 0.5%) | 4.7 s
+   k3 next above proj_below + prev quarter whole                koncovky ×1.00 rámy ×1.38 | measures in range 15/36 (null 16, gain -1) | book words 1.1% (null 1.4%) | 3.5 s
+   k3 next opposite proj_below + next facing proj_above         koncovky ×1.14 rámy ×1.21 | measures in range 19/36 (null 16, gain +3) | book words 0.5% (null 0.5%) | 4.2 s
+   k3 next whole + above prev whole                             koncovky ×1.00 rámy ×1.21 | measures in range 15/36 (null 15, gain +0) | book words 0.1% (null 1.0%) | 4.0 s
+   k3 opposite below proj_above + opposite opposite whole       koncovky ×1.14 rámy ×1.25 | measures in range 13/36 (null 12, gain +1) | book words 0.0% (null 0.0%) | 3.8 s
+   k3 opposite half1 + above opposite proj_below                koncovky ×1.29 rámy ×1.04 | measures in range 14/36 (null 17, gain -3) | book words 1.3% (null 0.7%) | 2.6 s
+   k3 opposite opposite proj_above + prev facing proj_below     koncovky ×1.00 rámy ×0.96 | measures in range 17/36 (null 20, gain -3) | book words 0.1% (null 0.4%) | 4.8 s
+   k3 opposite prev proj_below + quarter quarter proj_above     koncovky ×1.14 rámy ×1.08 | measures in range 17/36 (null 19, gain -2) | book words 0.3% (null 0.0%) | 4.3 s
+   k3 opposite quarter half2 + next above proj_above            koncovky ×1.29 rámy ×1.00 | measures in range 14/36 (null 17, gain -3) | book words 0.0% (null 0.0%) | 3.1 s
+   k3 prev above whole + prev above proj_below                  koncovky ×1.00 rámy ×0.92 | measures in range 18/36 (null 16, gain +2) | book words 1.9% (null 1.9%) | 4.0 s
+   k3 prev proj_below + opposite prev whole                     koncovky ×0.86 rámy ×0.88 | measures in range 14/36 (null 14, gain +0) | book words 0.0% (null 0.0%) | 5.1 s
+   k3 quarter above whole + prev opposite whole                 koncovky ×1.14 rámy ×1.12 | measures in range 17/36 (null 15, gain +2) | book words 0.3% (null 0.8%) | 4.3 s
+   k3 quarter half1 + next above proj_above                     koncovky ×1.57 rámy ×1.50 | measures in range 15/36 (null 13, gain +2) | book words 0.0% (null 0.6%) | 2.7 s
+   k3 quarter opposite proj_below + quarter next half2          koncovky ×0.86 rámy ×1.00 | measures in range 13/36 (null 15, gain -2) | book words 0.0% (null 0.0%) | 3.6 s
+   k3 quarter proj_above + quarter prev whole                   koncovky ×0.86 rámy ×0.96 | measures in range 20/36 (null 20, gain +0) | book words 0.0% (null 0.0%) | 4.3 s
+   k3 quarter whole + next opposite proj_below                  koncovky ×0.71 rámy ×0.92 | measures in range 13/36 (null 15, gain -2) | book words 0.0% (null 0.0%) | 4.8 s
+   k3 · proj_below + facing above proj_above                    koncovky ×1.14 rámy ×1.21 | measures in range 14/36 (null 17, gain -3) | book words 2.0% (null 2.5%) | 2.6 s
+   k4 above above proj_below + facing facing sign               koncovky ×1.29 rámy ×1.17 | measures in range 19/36 (null 20, gain -1) | book words 1.0% (null 3.9%) | 3.2 s
+   k4 above facing half2 + twin below whole                     koncovky ×1.14 rámy ×0.96 | measures in range 13/36 (null 14, gain -1) | book words 0.0% (null 0.0%) | 3.8 s
+   k4 above next proj_above + opposite above whole              koncovky ×0.57 rámy ×0.67 | measures in range 16/36 (null 18, gain -2) | book words 0.0% (null 0.0%) | 4.6 s
+   k4 above opposite whole + quarter above half2                koncovky ×1.14 rámy ×1.25 | measures in range 13/36 (null 14, gain -1) | book words 0.0% (null 0.0%) | 5.1 s
+   k4 above proj_below + above next proj_below                  koncovky ×0.71 rámy ×0.42 | measures in range 15/36 (null 15, gain +0) | book words 2.3% (null 0.0%) | 4.5 s
+   k4 above whole + prev above proj_below                       koncovky ×0.71 rámy ×0.83 | measures in range 13/36 (null 13, gain +0) | book words 0.0% (null 0.0%) | 5.2 s
+   k4 facing opposite proj_above + prev facing sign             koncovky ×0.57 rámy ×0.67 | measures in range 14/36 (null 16, gain -2) | book words 0.0% (null 0.0%) | 3.7 s
+   k4 facing sign + twin quarter whole                          koncovky ×0.57 rámy ×0.83 | measures in range 13/36 (null 18, gain -5) | book words 0.0% (null 0.0%) | 3.0 s
+   k4 next opposite proj_above + prev prev whole                koncovky ×0.86 rámy ×0.88 | measures in range 14/36 (null 15, gain -1) | book words 0.1% (null 1.5%) | 4.0 s
+   k4 opposite above half1 + next facing sign                   koncovky ×0.71 rámy ×0.62 | measures in range 13/36 (null 12, gain +1) | book words 0.0% (null 0.0%) | 4.2 s
+   k4 opposite next whole + prev above proj_above               koncovky ×0.71 rámy ×1.00 | measures in range 20/36 (null 19, gain +1) | book words 0.1% (null 0.3%) | 4.7 s
+   k4 opposite proj_above + prev proj_above                     koncovky ×0.86 rámy ×0.83 | measures in range 14/36 (null 14, gain +0) | book words 0.0% (null 0.7%) | 4.4 s
+   k4 prev opposite proj_above + prev prev sign                 koncovky ×0.86 rámy ×0.92 | measures in range 14/36 (null 14, gain +0) | book words 0.0% (null 0.3%) | 3.3 s
+   k4 quarter above half1 + quarter above half2                 koncovky ×1.00 rámy ×1.08 | measures in range 14/36 (null 15, gain -1) | book words 0.0% (null 0.0%) | 3.9 s
+   k4 quarter next whole + next twin proj_below                 koncovky ×1.00 rámy ×1.04 | measures in range 18/36 (null 15, gain +3) | book words 0.1% (null 5.9%) | 3.9 s
+   k4 quarter quarter sign + facing above proj_below            koncovky ×0.57 rámy ×0.67 | measures in range 13/36 (null 13, gain +0) | book words 2.0% (null 0.6%) | 3.8 s
+   k4 twin whole + quarter prev proj_above                      koncovky ×0.71 rámy ×0.92 | measures in range 14/36 (null 18, gain -4) | book words 0.0% (null 2.2%) | 3.5 s
+   k2 below proj_below                                          koncovky ×1.00 rámy ×1.04 | measures in range 28/36 (null 21, gain +7) | book words 25.3% (null 10.9%) | 3.8 s
+PLANT k2 below proj_below: FOUND, rank 1 of 93 judged (99 sieved); measures in range 28/36 (null 21, gain +7) | book words 25.3% (null 10.9%)
