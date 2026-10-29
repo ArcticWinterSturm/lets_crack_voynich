@@ -100,3 +100,38 @@ def test_full_ignores_cache(project: Path) -> None:
 
     assert site.documents_rendered == 3
     assert site.rewritten == 0
+
+
+def test_script_names_under_scripts_are_unique() -> None:
+    scripts = build_site.ROOT / "scripts"
+    paths = [
+        path.relative_to(build_site.ROOT).as_posix()
+        for path in scripts.rglob("*")
+        if path.is_file() and "__pycache__" not in path.parts
+    ]
+    repeated = {
+        name: found
+        for name, found in build_site.scripts_by_name(paths).items()
+        if len(found) > 1 and name not in {"__init__.py", "__main__.py", "README.md"}
+    }
+
+    assert repeated == {}
+
+
+def test_moved_script_is_found_by_its_top_level_path(project: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    (project / "scripts" / "archive").mkdir(parents=True)
+    (project / "scripts" / "archive" / "old_measure.py").write_text('"""An old measurement."""\n', encoding="utf-8")
+    (project / "scripts" / "archive" / "old_figure.py").write_text('"""Draws the picture."""\n', encoding="utf-8")
+    (project / "docs" / "c.md").write_text(
+        "# Page C\n\nMeasured by `scripts/old_measure.py`, see [it](../scripts/old_measure.py).\n", encoding="utf-8"
+    )
+    monkeypatch.setattr(build_site, "IMAGE_ORIGINS", [("images/picture.png", "", ["scripts/old_figure.py"])])
+
+    site = build_site.build(jobs=1)
+
+    assert site.broken == []
+    assert site.missing_references == []
+    page = (project / "site" / "d" / "docs" / "c.html").read_text(encoding="utf-8")
+    assert page.count("scripts/archive/old_measure.py") == 2
+    pages = [path.read_text(encoding="utf-8") for path in (project / "site").rglob("*.html")]
+    assert any("scripts/archive/old_figure.py" in text for text in pages)

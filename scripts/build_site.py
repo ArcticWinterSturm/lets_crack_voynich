@@ -158,6 +158,11 @@ HOME_CARDS = [
 MARKDOWN = MarkdownIt("commonmark", {"html": False}).enable(["table", "strikethrough"])
 TOGGLE = "[toggle]"
 PATH_LIKE = re.compile(r"^[\w.~/-]+$")
+# Documents name scripts by their old top-level path `scripts/X.py`; the refactor moves them into folders of
+# scripts/ (the archive first), so such a path is found by the file name in the tree. These folders keep names
+# of their own that repeat elsewhere (glyphs/lines.py, plants/segment.py, the examples of box/control) and are
+# always named by their full path.
+SCRIPTS_NOT_FOUND_BY_NAME = ("scripts/glyphs/", "scripts/plants/", "scripts/box/control/examples/")
 FACTS_SOURCE = "docs/FAKTA.md"
 MACHINES_SOURCE = "docs/hypotezy_agenti/mechanismus.md"
 UNLINKED_SOURCES = (
@@ -386,6 +391,7 @@ class Site:
         self.targets: dict[str, str] = {}
         self.dir_targets: dict[str, tuple[str, str]] = {}
         self.paths_by_name: dict[str, list[str]] = {}
+        self.scripts_by_name: dict[str, list[str]] = {}
         self.missing_references: list[tuple[str, str]] = []
         self.scans_behind: dict[str, list[str]] = {}
         self.derived_images: dict[str, list[str]] = {}
@@ -416,6 +422,7 @@ class Site:
                     files_per_dir.get(parent_of(path), 0) + 1
                 )
 
+        self.scripts_by_name = scripts_by_name(sources)
         for path in sources:
             suffix = suffix_of(path)
             self.paths_by_name.setdefault(posixpath.basename(path), []).append(path)
@@ -1009,6 +1016,11 @@ class Site:
             if candidate in self.targets or candidate in self.dir_targets:
                 return candidate
 
+        for candidate in candidates:
+            moved = self.find_moved_script(candidate)
+            if moved is not None:
+                return moved
+
         same_name = self.paths_by_name.get(posixpath.basename(cleaned), [])
         suffix = re.sub(r"^(\.\./)+", "", cleaned)
         matching = [
@@ -1020,6 +1032,24 @@ class Site:
             return matching[0]
 
         return None
+
+    def find_moved_script(self, path: str) -> str | None:
+        """
+        The file a top-level script path `scripts/X` written in a document or in IMAGE_ORIGINS stands at now
+        that X moved into a folder of scripts/ (the archive). None when nothing moved or the name is not unique.
+        """
+        if not path.startswith("scripts/") or path.count("/") != 1:
+            return None
+
+        found = self.scripts_by_name.get(posixpath.basename(path), [])
+        return found[0] if len(found) == 1 else None
+
+    def script_page(self, script: str) -> str:
+        """Output path of the page of a script named in IMAGE_ORIGINS, wherever in scripts/ it stands now."""
+        if script in self.targets:
+            return self.targets[script]
+
+        return self.targets[self.find_moved_script(script)]
 
     def target_of(self, path: str) -> tuple[str, str]:
         """
@@ -1101,7 +1131,7 @@ class Site:
         parts = []
         if scripts:
             links = ", ".join(
-                f'<a href="{relative_href(page_out, self.targets[script])}"><code>{posixpath.basename(script)}</code></a>'
+                f'<a href="{relative_href(page_out, self.script_page(script))}"><code>{posixpath.basename(script)}</code></a>'
                 for script in scripts
             )
             verb = "skriptem" if len(scripts) == 1 else "skripty"
@@ -1517,7 +1547,7 @@ class Site:
             return f'<p class="meta">Původ obrázků této složky není v projektu zapsán.{overview}</p>'
 
         links = ", ".join(
-            f'<a href="{relative_href(page_out, self.targets[script])}"><code>{posixpath.basename(script)}</code></a>'
+            f'<a href="{relative_href(page_out, self.script_page(script))}"><code>{posixpath.basename(script)}</code></a>'
             for script in scripts
         )
         writers = f"Obrázky zapisuje skript {links}" if len(scripts) == 1 else f"Obrázky zapisují skripty {links}"
@@ -1831,6 +1861,19 @@ def gallery_out_path(directory: str) -> str:
 
 def image_out_path(path: str) -> str:
     return f"{SITE_DIR}/g/i/{path}.html"
+
+
+def scripts_by_name(paths: list[str]) -> dict[str, list[str]]:
+    """
+    The files under scripts/ by file name, without the folders of SCRIPTS_NOT_FOUND_BY_NAME; a name with more
+    than one file is not found by name (tests/test_build_site.py keeps them unique).
+    """
+    found: dict[str, list[str]] = {}
+    for path in paths:
+        if path.startswith("scripts/") and not path.startswith(SCRIPTS_NOT_FOUND_BY_NAME):
+            found.setdefault(posixpath.basename(path), []).append(path)
+
+    return found
 
 
 def is_image(path: str) -> bool:
