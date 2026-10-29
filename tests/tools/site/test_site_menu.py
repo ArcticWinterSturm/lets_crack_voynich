@@ -141,7 +141,7 @@ def test_placed_document_shows_in_another_folder_after_its_neighbour(
     cli.build(jobs=1)
 
     navigation = navigation_of(project, "index.html")
-    labels = (">KARTA<", ">VLASTNOSTI<", ">FAKTA<", ">PISARI<", f"<summary>{config.FOLDER_TITLES['docs']}")
+    labels = (">UVOD<", ">VLASTNOSTI<", ">FAKTA<", ">PISARI<", f"<summary>{config.FOLDER_TITLES['docs']}")
     order = [navigation.index(label) for label in labels]
     assert order == sorted(order)
     assert navigation.count(">FAKTA<") == 1

@@ -24,7 +24,7 @@ def project(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
     (tmp_path / "data" / "ZL3b-n.txt").write_text(TRANSLITERATION, encoding="latin-1")
     (tmp_path / "images").mkdir()
     Image.new("RGB", (40, 30), "white").save(tmp_path / "images" / "picture.png")
-    (tmp_path / "KARTA.md").write_text("# Home\n\nSee [the other page](docs/b.md).\n", encoding="utf-8")
+    (tmp_path / "UVOD.md").write_text("# Home\n\nSee [the other page](docs/b.md).\n", encoding="utf-8")
     (tmp_path / "docs").mkdir()
     (tmp_path / "docs" / "a.md").write_text(
         "# Page A\n\nLink to [a section](b.md#section).\n\n![a picture](../images/picture.png)\n",
