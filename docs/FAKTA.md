@@ -4,7 +4,7 @@ Podklad ke čtecím kapitolám. `VLASTNOSTI.md` říká slovy, co text dělá; t
 
 Jak číst: „mbit“ = tisícina bitu, vždy nad stejným textem zamíchaným. „A“ a „B“ jsou Currierovy „jazyky“ ([dvě podoby textu](../RUKOPIS.md#dve-podoby-textu-a-a-b)). Skripty jsou ve `scripts/`, pouští se z `data/` (viz [konec](../EXPERIMENTY.md#jak-pokusy-spustit) `EXPERIMENTY.md`). Hvězdička * = v sítu faktů (`scripts/facts.py`, [oddíl M](#m-sito-faktu-scripts-facts-py-tests-test-facts-py)).
 
-Stav: ✔ drží · ⚠ drží s výhradou · ✖ staženo ([oddíl N](#n-stazene-a-opravene-zavery-nevracet-se-k-nim)).
+Stav: ✔ drží · ⚠ drží s výhradou · ✖ ne (výsledek „ne“). Stažené závěry jsou v [oddílu N](#n-stazene-a-opravene-zavery-nevracet-se-k-nim).
 
 ## A. Znaky a stavba slova
 

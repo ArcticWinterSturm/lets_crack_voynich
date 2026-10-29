@@ -78,6 +78,10 @@ RemoteFox 29. 10. k synced blokům a datům v markdownu: „idealni by bylo neco
 - Odpad (provozní snímky, `pytest_*` krom měření dob, 3 složky) smazat po výpisu nanečisto.
 - Generátor a kontrola manifestu do `scripts/tools/refaktor/` (dnes mimo repo); před přesunem se manifest přepočítá (`data/` roste).
 
+## Rohatka zdrojů
+
+`tests/box/test_sources_only_door.py` (zdroje se čtou jen přes `box.sources`) dnes skenuje jen `scripts/*.py`; `scripts/tools/site/scans.py` a `scripts/tools/refaktor/` čtou ZL mimo její dohled a po fázi 3 by neviděla nic. Ve fázi 2: sken do hloubky (mimo `archive/`), výjimky pro nástroje jako pojmenované řádky s důvodem.
+
 ## Pořadí
 
 1a archiv skriptů → balík `build_site` (direktivy, chybějící cíl = chyba) + přepis cest podle manifestů → D1 přesun dat (+ `wt.py`, `.gitignore`) → 1b (po verdiktu 3d a deployi runneru) → 2 → 3, 3a → 4.
