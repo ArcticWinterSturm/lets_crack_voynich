@@ -97,22 +97,25 @@ def check(args: argparse.Namespace) -> None:
     import numpy as np
 
     import wheel_vm as vm
-    import geo_readback as geo
+    from box.plaintext import latin17
+    from box.report import legacy
+    from box.score import search_result
+    from box.wheel import readback
     from box import report
     from box import sources
 
-    page = geo.Page.of_f66r()
+    page = readback.Page.of_f66r()
     print(sources.banner(*page.provenance))
-    world = geo.World.build()
+    world = readback.World.build()
     table = world.real
-    ref = geo.Reader(world, geo.TOL, geo.Progress(None, 0))
+    ref = readback.Reader(world, search_result.TOL, legacy.Progress(None, 0))
     mine = vm.Reader(world)
-    print(f"native build: {vm.lib().name}; f66r {page.size} words, {len(page.types)} types; {len(geo.MACHINES)} machines in {len(geo.BATCHES)} batches")
-    batches = geo.BATCHES[: args.batches] if args.batches else geo.BATCHES
-    plain = [(letter,) for letter in world.lm.letters_of(geo.PLANT_TEXT, 8 * page.size)]
-    lengths = [len(geo.Page.canonical(w)) for w in page.words]
-    words = world.lm.words_of(geo.PLANT_TEXT, 60)
-    rng = random.Random(geo.SEED)
+    print(f"native build: {vm.lib().name}; f66r {page.size} words, {len(page.types)} types; {len(readback.MACHINES)} machines in {len(readback.BATCHES)} batches")
+    batches = readback.BATCHES[: args.batches] if args.batches else readback.BATCHES
+    plain = [(letter,) for letter in world.lm.letters_of(latin17.PLANT_TEXT, 8 * page.size)]
+    lengths = [len(readback.Page.canonical(w)) for w in page.words]
+    words = world.lm.words_of(latin17.PLANT_TEXT, 60)
+    rng = random.Random(readback.SEED)
     progress = report.Progress(report.job_name(), total=len(batches), part="check")
     bad = {"score": 0, "explained": 0, "decode": 0, "forward": 0}
     machines = decoded = 0
@@ -128,16 +131,16 @@ def check(args: argparse.Namespace) -> None:
         machines += len(a)
         bad["score"] += int((a != b).sum())
         bad["explained"] += int((ea != eb).any(1).sum())
-        for member in rng.sample(geo.MEMBERS, 2):
-            m = geo.Machine(batch, member)
+        for member in rng.sample(readback.MEMBERS, 2):
+            m = readback.Machine(batch, member)
             decoded += 1
-            bad["decode"] += geo.decode(page, ref, m) != mine.decode(page, table, m)
+            bad["decode"] += readback.decode(page, ref, m) != mine.decode(page, table, m)
             if batch.unit == "letter":
-                same = geo.forward(page, table, m, plain, lengths=lengths) == mine.forward(page, table, m, plain, lengths=lengths)
-                same &= geo.forward(page, table, m, words) == mine.forward(page, table, m, words)
+                same = readback.forward(page, table, m, plain, lengths=lengths) == mine.forward(page, table, m, plain, lengths=lengths)
+                same &= readback.forward(page, table, m, words) == mine.forward(page, table, m, words)
             else:
                 single = plain[: page.size]
-                same = geo.forward(page, table, m, single) == mine.forward(page, table, m, single)
+                same = readback.forward(page, table, m, single) == mine.forward(page, table, m, single)
             bad["forward"] += not same
         if (a != b).any():
             print(f"  DIFFERENT {batch}: {int((a != b).sum())} machines, largest {float(np.abs(a - b).max()):.3g} bits")

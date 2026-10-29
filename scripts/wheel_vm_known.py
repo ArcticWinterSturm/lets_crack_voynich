@@ -54,7 +54,8 @@ import argparse
 import numpy as np
 import wheel_vm as vm
 import multiprocessing
-import geo_readback as geo
+from box.plaintext import latin17
+from box.wheel import readback
 from box import report
 from box import control
 from box import sources
@@ -113,22 +114,22 @@ RULE = control.Rule(
     ),
 )
 
-WORLD: geo.World | None = None
+WORLD: readback.World | None = None
 
 
 def main() -> None:
     global WORLD
     args = parse_args()
-    page = geo.Page.of_f66r()
+    page = readback.Page.of_f66r()
     text = next(t for t in sources.corpora.texts("occitan") if t.name == TEXT)
     run_box = control.Control("wheel_vm_known", RULE, measure, seed=args.seed, script=__file__)
     print(run_box.header(sources.banner(*page.provenance, text.source)))
 
-    WORLD = geo.World.build()
+    WORLD = readback.World.build()
     plain = known_plain()
-    spec = control.PlantSpec(phi=0.0, errors=geo.ERR, foreign=geo.FOREIGN)
+    spec = control.PlantSpec(phi=0.0, errors=readback.ERR, foreign=readback.FOREIGN)
     sizes = dict(zip(vm.PHASES, args.programs))
-    print(f"\nplain text: {TEXT}, passages starting {' / '.join(PASSAGES)}: {len(plain)} letters in the 17 classes {geo.LETTERS17}")
+    print(f"\nplain text: {TEXT}, passages starting {' / '.join(PASSAGES)}: {len(plain)} letters in the 17 classes {latin17.LETTERS17}")
     print("  " + letters(plain[:240]) + " ...")
     print(f"page: f66r's lines and word lengths (his reading), {page.size} words in {len(page.lines)} lines; scribe {spec.errors:.0%} local slips, F {spec.foreign}")
     print(f"search: a program x {ORIGINS} starts, B x {vm.NPOS} per line; floor 1 = the first {args.floor1_lines} lines, floor 2 = the best {FLOOR2} machines on the whole page; {args.workers} processes")
@@ -165,10 +166,10 @@ def known_plain() -> list[int]:
     missing = [p for p in PASSAGES if p not in chosen]
     if missing:
         raise ValueError(f"{TEXT}: no line starts with {missing}")
-    return geo.fold("".join(word for p in PASSAGES for word in chosen[p]))
+    return latin17.fold("".join(word for p in PASSAGES for word in chosen[p]))
 
 
-def draw_known(phase: str, page: geo.Page, plain: list[int], spec: control.PlantSpec, rng: random.Random, n: int) -> Known:
+def draw_known(phase: str, page: readback.Page, plain: list[int], spec: control.PlantSpec, rng: random.Random, n: int) -> Known:
     """The true program of a phase, its settings, its cipher of the plain text, the space searched and the null texts."""
     pool = live_programs(phase)
     axes = rng.choice(pool)
@@ -176,8 +177,8 @@ def draw_known(phase: str, page: geo.Page, plain: list[int], spec: control.Plant
     written, taken = encrypt(WORLD, page, axes, setting, plain, WORLD.book, spec, rng)
     programs = subspace(axes, pool, n, rng)
     texts = {
-        "known": page.with_lines(geo.laid_out(written, page)),
-        "random words": page.with_lines(geo.laid_out(vm.random_words(written, rng), page)),
+        "known": page.with_lines(readback.laid_out(written, page)),
+        "random words": page.with_lines(readback.laid_out(vm.random_words(written, rng), page)),
     }
     texts["shuffled wheel"] = texts["known"]
     return Known(phase, axes, setting, written, taken, programs, texts, rng.randrange(1 << 30))
@@ -188,7 +189,7 @@ def live_programs(phase: str) -> list[dict]:
     return [a for a in vm.human_space(phase) if not vm.dead(a) and a["unit"] == "letter" and a["discs"] != "1|2|3|4"]
 
 
-def encrypt(world: geo.World, page: geo.Page, axes: dict, setting: Setting, plain: list[int], book: control.Book | None, spec: control.PlantSpec, rng: random.Random, text: str | None = None) -> tuple[list[tuple[str, ...]], list[tuple[int, ...]]]:
+def encrypt(world: readback.World, page: readback.Page, axes: dict, setting: Setting, plain: list[int], book: control.Book | None, spec: control.PlantSpec, rng: random.Random, text: str | None = None) -> tuple[list[tuple[str, ...]], list[tuple[int, ...]]]:
     """
     The program writing the plain letters in the manuscript's shape (f66r's word lengths), then the scribe on
     every word; the cipher words and the letters every word took. text: the program's text form when it is not
@@ -199,7 +200,7 @@ def encrypt(world: geo.World, page: geo.Page, axes: dict, setting: Setting, plai
     """
     writer = vm.Machine(world, page, world.real, "letter", vm.human_views(axes["piece"], axes["shape"]))
     program = writer.assemble(text or vm.human_program(axes))
-    lengths = [len(geo.Page.canonical(w)) for w in page.words]
+    lengths = [len(readback.Page.canonical(w)) for w in page.words]
     words, taken = writer.forward(program, writer.keys(page_in=[setting.origin, 0, 0, 0]), plain, lengths=lengths, setting=setting.lines(), per_line=True, marks=setting.marks)
     if sum(taken) > len(plain):
         raise ValueError(f"the page took {sum(taken)} letters, the text has {len(plain)}")
@@ -254,7 +255,7 @@ def run_searches(tasks: list[Task], workers: int, floor1_lines: int) -> dict[tup
 def start_worker() -> None:
     global WORLD
     if WORLD is None:
-        WORLD = geo.World.build()
+        WORLD = readback.World.build()
 
 
 def search(task: Task, floor1_lines: int, done_queue) -> Found:
@@ -341,8 +342,8 @@ def measure(data, rng: random.Random) -> dict[str, float]:
         "start right": int(found.true_origin == known.setting.origin),
         "lines exact": sum(b == t for b, t in pairs),
         "lines same letters": sum((b - t - shift) % vm.NPLACE == 0 for b, t in pairs),
-        "letters back": geo.letters_back(found.true_read, known.taken),
-        "chance": geo.letters_back(found.true_read, moved),
+        "letters back": latin17.letters_back(found.true_read, known.taken),
+        "chance": latin17.letters_back(found.true_read, moved),
     }
 
 
@@ -365,7 +366,7 @@ def read_beside(known: Known, found: dict[tuple[str, str], Found]) -> str:
     """(c): the first SHOW_LINES lines: the cipher, the original letters every word took and what was read."""
     mine = found[(known.phase, "known")]
     shift = mine.true_origin - known.setting.origin
-    out = ["", f"phase {known.phase}, the true program read back at the settings the search found: start {mine.true_origin} (drawn {known.setting.origin}); per line B found / drawn, = same letters, x not", "  ~ = a word read as a slip, letters in the classes " + geo.LETTERS17]
+    out = ["", f"phase {known.phase}, the true program read back at the settings the search found: start {mine.true_origin} (drawn {known.setting.origin}); per line B found / drawn, = same letters, x not", "  ~ = a word read as a slip, letters in the classes " + latin17.LETTERS17]
     out += beside_lines(known, mine.true_read, mine.true_beaks, shift)
     excess = mine.floor1 - found[(known.phase, "random words")].floor1
     first = int(excess.argmax())
@@ -374,7 +375,7 @@ def read_beside(known: Known, found: dict[tuple[str, str], Found]) -> str:
         diff = differences(known.axes, known.programs[mine.winner])
         out += ["", f"phase {known.phase}: the raw score's winner is another program ({diff}), start {mine.winner_origin}; its reading:"]
         out += beside_lines(known, mine.winner_read, mine.winner_beaks, mine.winner_origin - known.setting.origin)
-        out.append(f"  winner's letters back {geo.letters_back(mine.winner_read, known.taken):.3f}")
+        out.append(f"  winner's letters back {latin17.letters_back(mine.winner_read, known.taken):.3f}")
     return "\n".join(out)
 
 
@@ -400,7 +401,7 @@ def beside_lines(known: Known, read: list, beaks: list[int], shift: int) -> list
 
 
 def letters(classes) -> str:
-    return "".join(geo.LETTERS17[c] for c in classes)
+    return "".join(latin17.LETTERS17[c] for c in classes)
 
 
 def parse_args() -> argparse.Namespace:
@@ -415,18 +416,18 @@ def parse_args() -> argparse.Namespace:
 class MachineShelf:
     """The machines of one search, one for every page and piece x shape (building one costs seconds: its views)."""
 
-    def __init__(self, world: geo.World, table: geo.WheelTable) -> None:
+    def __init__(self, world: readback.World, table: readback.WheelTable) -> None:
         self.world = world
         self.table = table
         self.machines: dict[tuple, vm.Machine] = {}
 
-    def machine(self, page: geo.Page, axes: dict) -> vm.Machine:
+    def machine(self, page: readback.Page, axes: dict) -> vm.Machine:
         key = (id(page), axes["piece"], axes["shape"])
         if key not in self.machines:
             self.machines[key] = vm.Machine(self.world, page, self.table, "letter", vm.human_views(axes["piece"], axes["shape"]))
         return self.machines[key]
 
-    def read(self, page: geo.Page, axes: dict, origin: int, beaks, text: str | None = None) -> list:
+    def read(self, page: readback.Page, axes: dict, origin: int, beaks, text: str | None = None) -> list:
         machine = self.machine(page, axes)
         setting = np.array([[int(b), 0, 0, 0] for b in beaks], dtype=np.int32)
         read, _ = machine.decode(machine.assemble(text or vm.human_program(axes)), machine.keys(page_in=[origin, 0, 0, 0]), setting, per_line=True)
@@ -451,7 +452,7 @@ class Known:
     written: list[tuple[str, ...]]
     taken: list[tuple[int, ...]]
     programs: list[dict]
-    texts: dict[str, geo.Page]
+    texts: dict[str, readback.Page]
     wheel_seed: int
 
 
@@ -459,7 +460,7 @@ class Known:
 class Task:
     phase: str
     kind: str
-    page: geo.Page
+    page: readback.Page
     wheel_seed: int | None
     programs: list[dict]
 

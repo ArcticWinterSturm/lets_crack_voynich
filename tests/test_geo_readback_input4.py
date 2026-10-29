@@ -16,7 +16,9 @@ import importlib.util
 import pytest
 import numpy as np
 import lamac_queue
-import geo_readback as gr
+from box.plaintext import latin17
+from box.score import search_result
+from box.wheel import readback
 import geo_readback2 as g2
 import geo_readback3 as g3
 from pathlib import Path
@@ -28,12 +30,12 @@ DATA = REPO / "data"
 
 @pytest.fixture(scope="module")
 def world():
-    return gr.World.build()
+    return readback.World.build()
 
 
 @pytest.fixture(scope="module")
 def page():
-    return gr.Page.of_f66r()
+    return readback.Page.of_f66r()
 
 
 def import_at(commit: str, name: str, tmp: Path):
@@ -48,16 +50,21 @@ def import_at(commit: str, name: str, tmp: Path):
 
 
 @pytest.fixture(scope="module")
-def before(tmp_path_factory):
+def before(tmp_path_factory, geo_readback_before_1b):
     """geo_readback2 and geo_readback3 at 43eefa1e (before the axis), the old wave 3 on the old wave 2."""
     tmp = tmp_path_factory.mktemp("before")
-    old2 = import_at(BEFORE, "geo_readback2", tmp)
-    current = sys.modules["geo_readback2"]
-    sys.modules["geo_readback2"] = old2
+    current_gr = sys.modules["geo_readback"]
+    sys.modules["geo_readback"] = geo_readback_before_1b
     try:
-        old3 = import_at(BEFORE, "geo_readback3", tmp)
+        old2 = import_at(BEFORE, "geo_readback2", tmp)
+        current = sys.modules["geo_readback2"]
+        sys.modules["geo_readback2"] = old2
+        try:
+            old3 = import_at(BEFORE, "geo_readback3", tmp)
+        finally:
+            sys.modules["geo_readback2"] = current
     finally:
-        sys.modules["geo_readback2"] = current
+        sys.modules["geo_readback"] = current_gr
     yield old2, old3
     del sys.modules["geo_readback2_before"], sys.modules["geo_readback3_before"]
 
@@ -90,8 +97,8 @@ def test_input_2_writes_and_reads_bit_for_bit_as_before_the_axis(world, page, be
     a = old2.Reader(world, anchor=True, qonly=qonly).run(text, old2.Wheel(world.real), old_machine.batch, members)
     b = g2.Reader(world, anchor=True, qonly=qonly).run(text, g2.Wheel(world.real), machine.batch, members)
     assert a[0].tobytes() == b[0].tobytes() and a[1].tobytes() == b[1].tobytes()
-    plain = [(letter,) for letter in world.lm.letters_of(gr.PLANT_TEXT, 8 * page.size)]
-    lengths = [len(gr.Page.canonical(w)) for w in page.words]
+    plain = [(letter,) for letter in world.lm.letters_of(latin17.PLANT_TEXT, 8 * page.size)]
+    lengths = [len(readback.Page.canonical(w)) for w in page.words]
     assert old2.write(page, old2.Wheel(world.real), old_machine, plain, lengths=lengths, anchor=True, qonly="piece") == g2.write(page, g2.Wheel(world.real), machine, plain, lengths=lengths, anchor=True, qonly="piece")
 
 
@@ -110,7 +117,7 @@ def test_a_power_plant_of_input_2_writes_the_record_of_before_the_axis_but_for_t
     old2, _ = before
     records = []
     for module, name in ((old2, "old.json"), (g2, "new.json")):
-        args = argparse.Namespace(space="2aq", qonly="q", shard=1, shards=module.power_parts("2aq"), limit=1, tol=gr.TOL, checkpoint=str(tmp_path / name), job=None)
+        args = argparse.Namespace(space="2aq", qonly="q", shard=1, shards=module.power_parts("2aq"), limit=1, tol=search_result.TOL, checkpoint=str(tmp_path / name), job=None)
         module.power(args)
         records.append(json.loads((tmp_path / name).read_text()))
     old, new = records
@@ -127,7 +134,7 @@ def test_ring_4s_alphabet_is_17_signs_on_30_items_in_the_order_from_the_rows_zer
     assert [sign for sign, _ in alphabet] == ["l", "r", "m", "aiin", "d", "@170;", "e", "f", "s", "y", "k", "x", "@171;", "ar", "o", "t", "v"]
     assert sum(len(items) for _, items in alphabet) == 30
     assert {sign: len(items) for sign, items in alphabet if len(items) > 1} == {"l": 5, "r": 3, "s": 3, "y": 3, "d": 2, "x": 2, "o": 2}
-    dealt = gr.null_draw("wheel", None, world.real, 1)[1]
+    dealt = readback.null_draw("wheel", None, world.real, 1)[1]
     assert sorted(sign for sign, _ in g2.ring4_alphabet(dealt)) == sorted(sign for sign, _ in alphabet)
 
 
@@ -169,7 +176,7 @@ def test_every_piece_input_4_writes_is_a_core_of_its_cell(world, name):
     wheel = g2.Wheel(world.real)
     rng = random.Random(4)
     for ring in sorted({batch.ring(0), batch.ring(1)}):
-        cells = wheel.cells(batch, ring, gr.TOL)
+        cells = wheel.cells(batch, ring, search_result.TOL)
         for _ in range(200):
             sigma, offset = rng.randrange(g2.NPOS), rng.randrange(g2.NPLACE)
             piece, _ = wheel.written(batch, ring, sigma, offset)
@@ -182,8 +189,8 @@ def test_the_glyph_in_front_of_input_4_is_the_rows(world):
     _, fronts = wheel.angles(batch.geo, "thread", 1, 308, 4)
     for sigma, offset in [(0, 0), (5, 3), (40, 16)]:
         glyph = wheel.front_glyph(4, float(fronts[0][sigma, offset]))
-        row = next((item for item in world.real.row if gr.within(np.array(float(fronts[0][sigma, offset])), item.start, item.end)), None)
-        assert glyph == (row.key if row is not None and row.key in gr.WRITABLE else None)
+        row = next((item for item in world.real.row if readback.within(np.array(float(fronts[0][sigma, offset])), item.start, item.end)), None)
+        assert glyph == (row.key if row is not None and row.key in readback.WRITABLE else None)
         piece, _ = wheel.written(batch, 1, sigma, offset)
         assert piece[: 1 if glyph else 0] == ((glyph,) if glyph else ())
 
@@ -212,7 +219,7 @@ def test_a_plant_of_input_4_is_found_among_its_keys_read_back_and_told_from_inpu
     total, read = reader.run(text, wheel, machine.batch, members)
     k = members.index(machine.member)
     assert total[k] >= total.max() - 20 and read[k].mean() > 0.8
-    assert gr.letters_back(g2.decode(text, reader, wheel, machine), truth.plain) > 0.3
+    assert latin17.letters_back(g2.decode(text, reader, wheel, machine), truth.plain) > 0.3
     twin, _ = reader.run(text, wheel, dataclasses.replace(machine.batch, input=2), [machine.member])
     assert twin[0] < total[k] - g2.MARGIN
 
@@ -240,7 +247,7 @@ def test_a_count_plant_of_input_4_reads_back(world, page, entered):
     text, truth = g3.make_text("plantC4", page, world)
     reader = g3.Reader3(world, anchor=True)
     wheel = g3.Wheel3(world.real)
-    assert gr.letters_back(g3.decode(text, reader, wheel, machine), truth.plain) > 0.2
+    assert latin17.letters_back(g3.decode(text, reader, wheel, machine), truth.plain) > 0.2
     assert g3.counterparts(machine.batch) and all(b.input == 4 for b in g3.counterparts(machine.batch))
 
 

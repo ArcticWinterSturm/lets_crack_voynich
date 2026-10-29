@@ -1,6 +1,4 @@
 # script<TAB>own progress<TAB>since<TAB>reason; may only shrink (tests/box/test_report_only_door.py)
-geo_readback.py	class Progress	2026-10-26	locked: wave 1 runs in the pool and its merge checks the script's sha (box.control registration); convert after wave 1 and the labels are merged (label_readback.py uses this Progress)
-geo_readback.py	put_status	2026-10-26	locked: wave 1 runs in the pool and its merge checks the script's sha (box.control registration); convert after wave 1 and the labels are merged (label_readback.py uses this Progress)
 lamac.py	put_status	2026-10-26	the transport box.report writes through (store, or data/lamac_status without one; STATUS_EVERY); Job.status of the annealing breakers (ramstav reads) stays until those families close
 lamac_hruba.py	put_status	2026-10-26	hruba s3b families (21) are reads in rodiny.toml
 lamac_verdict.py	class Progress	2026-10-26	families verdict and verdictg are reads in rodiny.toml

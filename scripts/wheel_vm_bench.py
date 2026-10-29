@@ -33,7 +33,8 @@ from collections import Counter
 import numpy as np
 
 import wheel_vm as vm
-import geo_readback as geo
+from box.plaintext import latin17
+from box.wheel import readback
 from box import report
 from box import sources
 
@@ -54,10 +55,10 @@ def main() -> None:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     p.add_argument("--sample", type=int, default=SAMPLE, help="programs a phase and page")
     args = p.parse_args()
-    f66r = geo.Page.of_f66r()
+    f66r = readback.Page.of_f66r()
     hand2_name, hand2 = longest_page("2")
     print(sources.banner(*f66r.provenance))
-    world = geo.World.build()
+    world = readback.World.build()
     print(f"interpreter build {vm.lib().name} on {platform.machine()}, one core; pages: f66r {f66r.size} words in {len(f66r.lines)} lines (his reading), {hand2_name} {hand2.size} words in {len(hand2.lines)} lines (hand 2, the longest)")
     print(space_report())
 
@@ -91,16 +92,16 @@ def main() -> None:
     print(cost_report(rows, pages))
 
 
-def longest_page(hand: str) -> tuple[str, geo.Page]:
+def longest_page(hand: str) -> tuple[str, readback.Page]:
     """The longest page of a hand in his reading where there is one, as a geo_readback.Page (no column of signs)."""
     best = max(sources.pages(hands=hand), key=lambda p: len(p.words()))
     lines = [[frozenset(word.readings()) for word in line] for line in best.lines() if line]
-    return best.name, geo.Page(lines, list(range(len(lines))), ["o"] * len(lines), [[k] for k in range(len(lines))])
+    return best.name, readback.Page(lines, list(range(len(lines))), ["o"] * len(lines), [[k] for k in range(len(lines))])
 
 
-def latin(world: geo.World) -> tuple[list[int], list[int]]:
+def latin(world: readback.World) -> tuple[list[int], list[int]]:
     """LETTERS letters of held-out Latin and the ends of its words."""
-    words = world.lm.words_of(geo.PLANT_TEXT, LETTERS)
+    words = world.lm.words_of(latin17.PLANT_TEXT, LETTERS)
     plain, ends = [], []
     for w in words:
         plain += list(w)

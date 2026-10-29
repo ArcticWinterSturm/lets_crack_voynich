@@ -44,7 +44,9 @@ import json
 import random
 import argparse
 import numpy as np
-import geo_readback as gr
+from box.report import legacy
+from box.score import search_result
+from box.wheel import readback
 from pathlib import Path
 from collections import Counter
 
@@ -107,25 +109,25 @@ def main() -> None:
 def check(args: argparse.Namespace) -> None:
     """Every text of every hand against its null families in one process (a local probe with --size and --nulls)."""
     pages = label_pages(args.body, args.hands, args.size)
-    run_box = control.Control("label_readback", RULE, gr.measure, seed=gr.SEED, script=__file__)
+    run_box = control.Control("label_readback", RULE, readback.measure, seed=readback.SEED, script=__file__)
     print(run_box.header(sources.banner(*(p.provenance for p in pages.values()))))
     print(describe(pages, args))
-    world = gr.World.build()
+    world = readback.World.build()
     plans = {name: [(family, args.nulls or draws) for family, draws in NULL_PLAN[name]] for name in args.texts}
-    progress = gr.Progress(args.job, len(pages) * sum(1 + sum(draws for _, draws in plan) for plan in plans.values()) * len(gr.BATCHES))
-    reader = gr.Reader(world, args.tol, progress)
+    progress = legacy.Progress(args.job, len(pages) * sum(1 + sum(draws for _, draws in plan) for plan in plans.values()) * len(readback.BATCHES))
+    reader = readback.Reader(world, args.tol, progress)
     for hand, page in pages.items():
         for name in args.texts:
-            text, truth = gr.make_text(name, page, world)
+            text, truth = readback.make_text(name, page, world)
             found = {"real": reader.search(text, world.real, f"{hand} {name}")}
             for family, draws in plans[name]:
-                found[family] = [reader.search(*gr.null_draw(family, text, world.real, k), f"{hand} {name} {family} {k}") for k in range(1, draws + 1)]
+                found[family] = [reader.search(*readback.null_draw(family, text, world.real, k), f"{hand} {name} {family} {k}") for k in range(1, draws + 1)]
             data = (found, text, truth, reader)
             row = run_box.manuscript(hand, data) if name == "manuscript" else run_box.candidate(name, hand, data)
-            print(f"\n{hand} {name}" + (f" (true machine: {truth.machine.describe()})" if truth else "") + ": " + ", ".join(f"{k} {gr.fmt(v) if isinstance(v, float) else v}" for k, v in row.values.items()))
-            print(gr.top_table(found, text, truth, reader), flush=True)
+            print(f"\n{hand} {name}" + (f" (true machine: {truth.machine.describe()})" if truth else "") + ": " + ", ".join(f"{k} {search_result.fmt(v) if isinstance(v, float) else v}" for k, v in row.values.items()))
+            print(readback.top_table(found, text, truth, reader), flush=True)
             if name == "manuscript":
-                print(gr.reading_report(found, text, reader, hand), flush=True)
+                print(readback.reading_report(found, text, reader, hand), flush=True)
     progress.finish()
     print(run_box.report())
 
@@ -134,23 +136,23 @@ def run(args: argparse.Namespace) -> None:
     """A pool piece: some searches of one text of one hand, scores and read shares into the checkpoint."""
     hand = args.hands[0]
     page = label_pages(args.body, (hand,), args.size)[hand]
-    run_box = control.Control("label_readback", RULE, gr.measure, seed=gr.SEED, script=__file__)
+    run_box = control.Control("label_readback", RULE, readback.measure, seed=readback.SEED, script=__file__)
     print(run_box.header(sources.banner(page.provenance)))
-    world = gr.World.build()
-    text, _ = gr.make_text(args.texts[0], page, world)
-    progress = gr.Progress(args.job, len(args.searches) * len(gr.BATCHES))
-    reader = gr.Reader(world, args.tol, progress)
+    world = readback.World.build()
+    text, _ = readback.make_text(args.texts[0], page, world)
+    progress = legacy.Progress(args.job, len(args.searches) * len(readback.BATCHES))
+    reader = readback.Reader(world, args.tol, progress)
     record = {"hand": hand, "text": args.texts[0], "body": args.body, "registration": run_box.sha, "searches": {}}
     for search in args.searches:
         family, _, draw = search.partition(":")
-        unit, table = (text, world.real) if family == "real" else gr.null_draw(family, text, world.real, int(draw))
+        unit, table = (text, world.real) if family == "real" else readback.null_draw(family, text, world.real, int(draw))
         result = reader.search(unit, table, f"{hand} {args.texts[0]} {search}")
-        record["searches"][search] = {"scores": gr.encode(result.scores), "read": gr.encode(result.read), "seconds": round(result.seconds, 1), "languages": result.languages}
-        print(f"{search}: best {result.scores.max():.1f} ({gr.MACHINES[int(result.scores.argmax())].describe()}), {result.seconds:.0f} s", flush=True)
+        record["searches"][search] = {"scores": readback.encode(result.scores), "read": readback.encode(result.read), "seconds": round(result.seconds, 1), "languages": result.languages}
+        print(f"{search}: best {result.scores.max():.1f} ({readback.MACHINES[int(result.scores.argmax())].describe()}), {result.seconds:.0f} s", flush=True)
     progress.finish()
     record["finished"] = True
     if args.checkpoint:
-        gr.save(Path(args.checkpoint), record, push=args.job is not None)
+        search_result.save(Path(args.checkpoint), record, push=args.job is not None)
 
 
 def jobs(args: argparse.Namespace) -> None:
@@ -169,10 +171,10 @@ def jobs(args: argparse.Namespace) -> None:
 def merge(args: argparse.Namespace) -> None:
     """The verdict from the pieces' checkpoints, text by text and hand by hand."""
     pages = label_pages(args.body, args.hands, args.size)
-    run_box = control.Control("label_readback", RULE, gr.measure, seed=gr.SEED, script=__file__)
+    run_box = control.Control("label_readback", RULE, readback.measure, seed=readback.SEED, script=__file__)
     print(run_box.header(sources.banner(*(p.provenance for p in pages.values()))))
-    world = gr.World.build()
-    reader = gr.Reader(world, args.tol, gr.Progress(None, 0))
+    world = readback.World.build()
+    reader = readback.Reader(world, args.tol, legacy.Progress(None, 0))
     found: dict[tuple[str, str], dict] = {}
     for path in args.checkpoints:
         record = json.loads(Path(path).read_text())
@@ -180,7 +182,7 @@ def merge(args: argparse.Namespace) -> None:
             raise ValueError(f"{path}: another registration ({record.get('registration')}) than this header ({run_box.sha})")
         for search, got in record["searches"].items():
             family, _, _ = search.partition(":")
-            result = gr.SearchResult(search, gr.decode_array(got["scores"]), gr.decode_array(got["read"]), got["seconds"], got.get("languages", []))
+            result = search_result.SearchResult(search, readback.decode_array(got["scores"]), readback.decode_array(got["read"]), got["seconds"], got.get("languages", []))
             slot = found.setdefault((record["hand"], record["text"]), {})
             if family == "real":
                 slot["real"] = result
@@ -188,17 +190,17 @@ def merge(args: argparse.Namespace) -> None:
                 slot.setdefault(family, []).append(result)
     for (hand, name), got in sorted(found.items()):
         page = pages[hand]
-        text, truth = gr.make_text(name, page, world)
+        text, truth = readback.make_text(name, page, world)
         data = (got, text, truth, reader)
         row = run_box.manuscript(hand, data) if name == "manuscript" else run_box.candidate(name, hand, data)
-        print(f"\n{hand} {name}: " + ", ".join(f"{k} {gr.fmt(v) if isinstance(v, float) else v}" for k, v in row.values.items()))
-        print(gr.top_table(got, text, truth, reader))
+        print(f"\n{hand} {name}: " + ", ".join(f"{k} {search_result.fmt(v) if isinstance(v, float) else v}" for k, v in row.values.items()))
+        print(readback.top_table(got, text, truth, reader))
         if name == "manuscript":
-            print(gr.reading_report(got, text, reader, hand))
+            print(readback.reading_report(got, text, reader, hand))
     print(run_box.report())
 
 
-def label_pages(body: str, hands: tuple[str, ...], size: int | None) -> dict[str, gr.Page]:
+def label_pages(body: str, hands: tuple[str, ...], size: int | None) -> dict[str, readback.Page]:
     """
     One Page per hand: every label a line of one word with its first glyph as the sign of its row.
 
@@ -228,9 +230,9 @@ def label_pages(body: str, hands: tuple[str, ...], size: int | None) -> dict[str
             sign = first_glyph(word.written)
             shown = word if body == "whole" else body_of(word, sign)
             lines.append([frozenset(shown.readings())])
-            signs.append(gr.mark_key(sign))
+            signs.append(readback.mark_key(sign))
         n = len(words)
-        pages[hand] = gr.Page(lines, list(range(n)), signs, [[k, k] for k in range(n)], (words[0], wheel_data.glyphs(1)))
+        pages[hand] = readback.Page(lines, list(range(n)), signs, [[k, k] for k in range(n)], (words[0], wheel_data.glyphs(1)))
     return pages
 
 
@@ -287,11 +289,11 @@ def body_of(word: Word, sign: str) -> Word:
     return Word(body, (body,), word.page, word.locus, word.kind, word.hand, word.language, word.index, word.uncertain, word.source, word.alphabet)
 
 
-def describe(pages: dict[str, gr.Page], args: argparse.Namespace) -> str:
+def describe(pages: dict[str, readback.Page], args: argparse.Namespace) -> str:
     out = [f"labels as lines of one word, body {args.body}, tol {args.tol}; hands: " + ", ".join(f"{h} {p.size} labels" for h, p in pages.items())]
     for hand, page in pages.items():
         signs = Counter(page.row_sign)
-        known = sum(n for s, n in signs.items() if gr.WheelTable.real().place_of(s) is not None)
+        known = sum(n for s, n in signs.items() if readback.WheelTable.real().place_of(s) is not None)
         out.append(f"  hand {hand}: first glyph a row sign in {known / page.size:.0%} ({', '.join(f'{s} {n}' for s, n in signs.most_common(8))})")
     return "\n".join(out)
 
@@ -306,7 +308,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--body", default="rest", choices=BODIES)
     parser.add_argument("--size", type=int, default=None, help="the first n labels of a hand (a local probe)")
     parser.add_argument("--nulls", type=int, default=None, help="draws per null family instead of NULL_PLAN")
-    parser.add_argument("--tol", type=float, default=gr.TOL)
+    parser.add_argument("--tol", type=float, default=search_result.TOL)
     parser.add_argument("--per-job", type=int, default=3)
     parser.add_argument("--out", default="label_readback_jobs.txt")
     parser.add_argument("--checkpoint", default=None)

@@ -29,7 +29,8 @@ import functools
 import argparse
 import collections
 import numpy as np
-import geo_readback as gr
+from box.plaintext import latin17
+from box.wheel import readback
 import geo_readback2 as g2
 import geo_readback3 as g3
 import geo_readback2_floor as f2
@@ -68,7 +69,7 @@ def direction_section(real: g2.Wheel) -> None:
                     moved = float(psis[0][after, (place - after) % g2.NPLACE]) - float(psis[0][sigma, offset])
                     moves.append((moved + 180) % 360 - 180)
             moves = np.array(moves)
-            cells = {shape: sum(g2.q_only(real.cut_piece(g2.Batch("letter", shape, "before", "none", name, "r1", r1beak=r1beak), 1, s, o)) for s in range(g2.NPOS) for o in range(g2.NPLACE)) for shape in gr.SHAPES}
+            cells = {shape: sum(g2.q_only(real.cut_piece(g2.Batch("letter", shape, "before", "none", name, "r1", r1beak=r1beak), 1, s, o)) for s in range(g2.NPOS) for o in range(g2.NPLACE)) for shape in readback.SHAPES}
             beak = "" if r1beak == 308 else f"/{r1beak}"
             print(f"   {name + beak:9} ring 1 {'turns' if geo.moves(1) else 'stands with the row'}, sense {geo.sense:+d}: the line over ring 1 moves to larger angles in {int((moves > 0.01).sum())} cells, smaller in {int((moves < -0.01).sum())}, not at all in {int((np.abs(moves) <= 0.01).sum())} (median {np.median(moves):+.2f} deg); cells cutting q alone: " + ", ".join(f"{shape} {n}" for shape, n in cells.items()))
 
@@ -93,7 +94,7 @@ def power_machines(wave: int):
             yield c, r, g2.Machine(batch, rng.choice(g3.space_members(batch.geometry))), rng
 
 
-def census_section(world: gr.World, page: gr.Page, progress: report.Progress) -> None:
+def census_section(world: readback.World, page: readback.Page, progress: report.Progress) -> None:
     print("\n3. Every power plant of both waves (geo_readback2c_2aq_power / geo_readback3b_3aq_power, their machines, keys and Latin):")
     for wave in (2, 3):
         wheel = g2.Wheel(world.real) if wave == 2 else g3.Wheel3(world.real)
@@ -104,11 +105,11 @@ def census_section(world: gr.World, page: gr.Page, progress: report.Progress) ->
             column = page.with_signs([random.Random(f"{c} {r}").choice(page.row_sign) for _ in page.row_sign])
             unit = machine.batch.unit
             if unit == "verbose":
-                plain = [(letter,) for letter in world.lm.letters_of(gr.PLANT_TEXT, page.size, skip=skip)]
+                plain = [(letter,) for letter in world.lm.letters_of(latin17.PLANT_TEXT, page.size, skip=skip)]
                 kwargs = {}
             else:
-                plain = [(letter,) for letter in world.lm.letters_of(gr.PLANT_TEXT, 8 * page.size, skip=skip)]
-                kwargs = {"lengths": [len(gr.Page.canonical(word)) for word in page.words]}
+                plain = [(letter,) for letter in world.lm.letters_of(latin17.PLANT_TEXT, 8 * page.size, skip=skip)]
+                kwargs = {"lengths": [len(readback.Page.canonical(word)) for word in page.words]}
             texts, logs = {}, {}
             for value in VALUES:
                 logs[value] = []
@@ -129,11 +130,11 @@ def census_section(world: gr.World, page: gr.Page, progress: report.Progress) ->
             for value in g2.QONLY:
                 rng.setstate(state)
                 text, _ = g2.plant(page, world, machine, rng, skip=skip, anchor=True, qonly=value) if wave == 2 else g3.plant(page, world, machine, rng, skip=skip, wheel=wheel, qonly=value)
-                counts[unit, f"{value}: full plants (slips) with an empty word"] += any(not gr.Page.canonical(word) for word in text.words)
+                counts[unit, f"{value}: full plants (slips) with an empty word"] += any(not readback.Page.canonical(word) for word in text.words)
             forget(wheel)
             progress.advance(1, f"wave {wave} class {c}")
         print(f"   wave {wave}:")
-        for unit in gr.UNITS_IN:
+        for unit in readback.UNITS_IN:
             row = {k[1]: v for k, v in counts.items() if k[0] == unit}
             print(f"     {unit:8} " + ", ".join(f"{k} {v}" for k, v in row.items()))
 
@@ -165,11 +166,11 @@ def forget(wheel: g2.Wheel) -> None:
         produced._written.clear()
 
 
-def reading_section(world: gr.World, page: gr.Page, progress: report.Progress) -> None:
+def reading_section(world: readback.World, page: readback.Page, progress: report.Progress) -> None:
     print(f"\n4. The reading of f66r and of Timm's five seeds (timm4 has a bare q, every seed q inside words) under each value against the legacy reader, every key, the real wheel and the batch's first {SAMPLE_DRAWS} dealt wheels: excess = real - mean of the dealt; the floor F = the largest excess over the seeds. {SAMPLE_BATCHES} batches of 2aq with the piece before (the only kind that cuts q alone, on some wheel) and {SAMPLE_BATCHES // 2} with whole / after, evenly over the space:")
     real = g2.Wheel(world.real)
     dealt = g2.DealtWheels(real)
-    texts = {"f66r": page} | {name: page.with_lines(gr.timm_lines(page, random.Random(g2.SEED + seed))) for name, seed in g2.TIMMS.items()}
+    texts = {"f66r": page} | {name: page.with_lines(readback.timm_lines(page, random.Random(g2.SEED + seed))) for name, seed in g2.TIMMS.items()}
     readers = {value: g2.Reader(world, anchor=True, qonly=value) for value in VALUES}
     before = [b for b in g2.space_batches("2aq") if b.piece == "before"]
     other = [b for b in g2.space_batches("2aq") if b.piece != "before"]
@@ -216,7 +217,7 @@ def anchored_floor() -> np.ndarray:
     return floor
 
 
-def strong_picks(floor: np.ndarray, world: gr.World, page: gr.Page, per_unit: int = 2) -> list[tuple[int, int]]:
+def strong_picks(floor: np.ndarray, world: readback.World, page: readback.Page, per_unit: int = 2) -> list[tuple[int, int]]:
     """
     Plants of geo_readback2c's power (legacy) that cut a piece that is q alone and cleared T + 50 by the most, per
     unit: the strong classes where the value of qonly can matter.
@@ -227,23 +228,23 @@ def strong_picks(floor: np.ndarray, world: gr.World, page: gr.Page, per_unit: in
     rows.sort(key=lambda p: -(p["excess"] - floor[p["machine"]]))
     machines = {(c, r): machine for c, r, machine, _ in power_machines(2)}
     real = g2.Wheel(world.real)
-    picks: dict[str, list] = {unit: [] for unit in gr.UNITS_IN}
+    picks: dict[str, list] = {unit: [] for unit in readback.UNITS_IN}
     for p in rows:
         machine = machines[(p["class"], p["replicate"])]
         unit = machine.batch.unit
         if machine.batch.piece != "before" or len(picks[unit]) >= per_unit or p["excess"] - floor[p["machine"]] <= THRESHOLD_2AQ:
             continue
         log: list = []
-        plain = [(letter,) for letter in world.lm.letters_of(gr.PLANT_TEXT, (1 if unit == "verbose" else 8) * page.size, skip=2000 + 9000 * (p["replicate"] + 1) + 37 * p["class"])]
-        kwargs = {} if unit == "verbose" else {"lengths": [len(gr.Page.canonical(word)) for word in page.words]}
+        plain = [(letter,) for letter in world.lm.letters_of(latin17.PLANT_TEXT, (1 if unit == "verbose" else 8) * page.size, skip=2000 + 9000 * (p["replicate"] + 1) + 37 * p["class"])]
+        kwargs = {} if unit == "verbose" else {"lengths": [len(readback.Page.canonical(word)) for word in page.words]}
         g2.write(page, real, machine, plain, pieces_log=log, anchor=True, **kwargs)
         if any(not piece for cut in log for piece in cut):
             picks[unit].append((p["class"], p["replicate"]))
         forget(real)
-    return [pick for unit in gr.UNITS_IN for pick in picks[unit]]
+    return [pick for unit in readback.UNITS_IN for pick in picks[unit]]
 
 
-def power_section(world: gr.World, page: gr.Page, progress: report.Progress) -> None:
+def power_section(world: readback.World, page: readback.Page, progress: report.Progress) -> None:
     floor = anchored_floor()
     picks = strong_picks(floor, world, page)
     print(f"\n5. Power plants of 2aq (geo_readback2c's legacy power: the plants with a piece that is q alone that cleared T + 50 by the most, per unit) written and read by their own machine under each value, and each read by the machine of a plant of the other unit (negative); excess over the 10 dealt wheels less the machine's Timm floor against T + 50 = {THRESHOLD_2AQ} (geo_readback2c_run.txt):")
@@ -274,8 +275,8 @@ def main() -> None:
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     p.add_argument("--sections", default="12345", help="which sections to run")
     args = p.parse_args()
-    world = gr.World.build()
-    page = gr.Page.of_f66r()
+    world = readback.World.build()
+    page = readback.Page.of_f66r()
     real = g2.Wheel(world.real)
     total = 10 * (len(g2.power_classes("2aq")) + len(g3.power_classes())) + SAMPLE_BATCHES + SAMPLE_BATCHES // 2 + 2 * 2 * 4
     progress = report.Progress(report.job_name(), total=total, part="qonly", unit="step")

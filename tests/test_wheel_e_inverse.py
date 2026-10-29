@@ -9,14 +9,14 @@ import random
 import numpy as np
 import pytest
 
-import geo_readback as geo
+from box.wheel import readback
 import wheel_e_inverse as w
 from box import sources
 
 
 @pytest.fixture(scope="module")
 def table():
-    return geo.WheelTable.real()
+    return readback.WheelTable.real()
 
 
 def test_units_counted_as_the_manuscript():
@@ -46,22 +46,22 @@ def test_sigma_sees_a_page_shift():
 
 
 def test_fixed_page_writes_at_its_setting(table):
-    writer = w.Writer(geo.Batch("verbose", "thread", "whole", "none"), 1, "12|34")
+    writer = w.Writer(readback.Batch("verbose", "thread", "whole", "none"), 1, "12|34")
     letters = list(range(17))
     for sigma, origin in ((0, 0), (23, 5), (67, 16)):
-        words = geo.forward(w.Fixed(sigma, origin, len(letters)), table, writer.machine, [(x,) for x in letters])
-        assert words == [geo.letter_output(table, writer.batch, origin, 1, x, sigma) for x in letters]
+        words = readback.forward(w.Fixed(sigma, origin, len(letters)), table, writer.machine, [(x,) for x in letters])
+        assert words == [readback.letter_output(table, writer.batch, origin, 1, x, sigma) for x in letters]
 
 
 def test_inverse_finds_a_walk_not_a_spread():
     """On a one-to-one mu the walk is found; on a two-to-one mu (sin) it is not, which is what the real machines do."""
     rng = random.Random(5)
-    ramp = np.linspace(-0.3, 0.3, geo.NPOS)
+    ramp = np.linspace(-0.3, 0.3, readback.NPOS)
     walk = w.walk_of(40, rng)
     xs = ramp[walk] + np.array([rng.gauss(0, 0.01) for _ in walk])
     assert w.step_measure((xs, ramp, walk), random.Random(1))["z"] >= 3
-    spread = [rng.randrange(geo.NPOS) for _ in range(40)]
+    spread = [rng.randrange(readback.NPOS) for _ in range(40)]
     assert w.step_measure((ramp[spread], ramp, spread), random.Random(1))["z"] < 3
-    sin = 0.3 * np.sin(np.arange(geo.NPOS) * 2 * np.pi / geo.NPOS)
+    sin = 0.3 * np.sin(np.arange(readback.NPOS) * 2 * np.pi / readback.NPOS)
     noisy = sin[walk] + np.array([rng.gauss(0, 0.01) for _ in walk])
     assert w.step_measure((noisy, sin, walk), random.Random(1))["z"] < 3

@@ -64,7 +64,8 @@ import functools
 import dataclasses
 import numpy as np
 import wheel_vm as vm
-import geo_readback as geo
+from box.plaintext import latin17
+from box.wheel import readback
 import wheel_vm_power as power
 import wheel_vm_power_merge as merge
 import wheel_vm_power_rerank as rerank
@@ -123,7 +124,7 @@ def main() -> None:
     args = parse_args()
     started = time.time()
     draws, skipped, _ = merge.load(args.inputs)
-    base = geo.Page.of_f66r()
+    base = readback.Page.of_f66r()
     if args.bound:
         bound(draws, base)
         print(f"{time.time() - started:.0f} s")
@@ -136,7 +137,7 @@ def main() -> None:
     if not draws:
         raise ValueError("no complete draw")
 
-    world = geo.World.build()
+    world = readback.World.build()
     worlds = {"": world, "flat ": dataclasses.replace(world, lm=flat(world.lm))}
     progress = report.Progress(report.job_name(), total=len(draws), part="draw", unit="draw")
     for (phase, seed), shards in sorted(draws.items()):
@@ -151,13 +152,13 @@ def main() -> None:
     print(f"{time.time() - started:.0f} s")
 
 
-def flat(lm: geo.LatinModel) -> geo.LatinModel:
+def flat(lm: latin17.LatinModel) -> latin17.LatinModel:
     """The language without letters: unigram and bigram uniform over the 17 classes, word lengths kept."""
     p = -math.log2(vm.NPLACE)
     return dataclasses.replace(lm, unigram=np.full(vm.NPLACE, p), bigram=np.full((vm.NPLACE, vm.NPLACE), p), _powers={})
 
 
-def stats(lm: geo.LatinModel, parts: list[list[int]]) -> dict[str, float]:
+def stats(lm: latin17.LatinModel, parts: list[list[int]]) -> dict[str, float]:
     """Per letter: the trigram's log2 P, and the trigram's gain over the bigram at every position with two before."""
     letters = sum(len(part) for part in parts)
     tri = sum(lm.log2_trigram(part) for part in parts)
@@ -187,13 +188,13 @@ def difference(data, rng) -> dict[str, float]:
 class Pages:
     """Machines of one set of views for the cipher page, a random-words page and the null pages, per world."""
 
-    def __init__(self, worlds: dict[str, geo.World], page: geo.Page) -> None:
+    def __init__(self, worlds: dict[str, readback.World], page: readback.Page) -> None:
         self.worlds = worlds
-        self.pages: dict[str | int, geo.Page] = {"text": page, "random": vm.random_words_page(page, RANDOM_SEED)}
+        self.pages: dict[str | int, readback.Page] = {"text": page, "random": vm.random_words_page(page, RANDOM_SEED)}
         self.pages |= {k: vm.random_words_page(page, NULL_SEED + k) for k in range(NULL_PAGES)}
         self.views: tuple[str, str] | None = None
         self.built: dict[tuple[str, str | int], vm.Machine] = {}
-        self.reader: geo.Reader | None = None
+        self.reader: readback.Reader | None = None
 
     def machine(self, world: str, axes: dict, key: str | int) -> vm.Machine:
         if rerank.views_of(axes) != self.views:
@@ -238,7 +239,7 @@ def scored(run: control.Control, lm, pages: Pages, axes: dict, key: str, origin:
     return z, reads
 
 
-def probe_draw(run: control.Control, lm, worlds: dict[str, geo.World], draw: power.Draw, ranked: list[vm.Ranked], phase: str, seed: int) -> list[str]:
+def probe_draw(run: control.Control, lm, worlds: dict[str, readback.World], draw: power.Draw, ranked: list[vm.Ranked], phase: str, seed: int) -> list[str]:
     order = vm.by_excess(ranked)
     near = [i for i in order if i != 0 and power.distance(draw.programs[i], draw.axes) == 1]
     twin = near[0]
@@ -253,8 +254,8 @@ def probe_draw(run: control.Control, lm, worlds: dict[str, geo.World], draw: pow
     ]
 
     def line(label: str, k, reads: dict, z: dict, start) -> str:
-        back = geo.letters_back(reads[""], draw.taken)
-        flat_back = geo.letters_back(reads["flat "], draw.taken)
+        back = latin17.letters_back(reads[""], draw.taken)
+        flat_back = latin17.letters_back(reads["flat "], draw.taken)
         return f"  {label:34} {k:>4} {back:6.3f} {flat_back:6.3f} {start:5d}  " + " ".join(f"{z[m]:11.2f}" for m in MEASURES)
 
     z_of = {}
@@ -267,7 +268,7 @@ def probe_draw(run: control.Control, lm, worlds: dict[str, geo.World], draw: pow
 
     axes = draw.axes
     ceiling_read = pages.decoded("", axes, "text", draw.setting.origin, draw.setting.beaks)
-    back, chance = geo.letters_back(ceiling_read, draw.taken), geo.letters_back(ceiling_read, moved)
+    back, chance = latin17.letters_back(ceiling_read, draw.taken), latin17.letters_back(ceiling_read, moved)
     name = "ceiling reads" if power.reads(back, chance) else "ceiling under the share"
     z, reads = scored(run, lm, pages, axes, "text", draw.setting.origin, draw.setting.beaks, "candidate", name, f"{phase} {seed}")
     out.append(line(f"ceiling ({name})", "-", reads, z, draw.setting.origin))
@@ -288,11 +289,11 @@ def probe_draw(run: control.Control, lm, worlds: dict[str, geo.World], draw: pow
     return out
 
 
-def bound(draws: dict, base: geo.Page) -> None:
+def bound(draws: dict, base: readback.Page) -> None:
     """The bound run: the true plain letters, and with a share replaced, against the probe's null."""
     run = control.Control("wheel_vm_power_rerank_probe_bound", BOUND_RULE, measure, seed=0, script=__file__)
     print(run.header(sources.banner(*base.provenance)))
-    world = geo.World.build()
+    world = readback.World.build()
     worlds = {"": world, "flat ": dataclasses.replace(world, lm=flat(world.lm))}
     print(f"lexicon: {len(latin_lexicon())} folded Latin words of {LEX_MIN}-{LEX_MAX} letters")
     progress = report.Progress(report.job_name(), total=len(draws), part="draw", unit="draw")
@@ -318,14 +319,14 @@ def bound(draws: dict, base: geo.Page) -> None:
 @functools.cache
 def latin_lexicon() -> frozenset[tuple[int, ...]]:
     """The folded words of the Latin model's training lines (geo_readback.LatinModel.trained: every Latin text but the held-out one, its first LM_LETTERS / texts letters)."""
-    names = [text.name for text in sources.corpora.texts("latin") if text.name != geo.PLANT_TEXT]
-    per_text = geo.LM_LETTERS // len(names)
+    names = [text.name for text in sources.corpora.texts("latin") if text.name != latin17.PLANT_TEXT]
+    per_text = latin17.LM_LETTERS // len(names)
     out = set()
     for name in names:
         taken = 0
         for line in sources.corpora.words("latin", tokenizer="model", only=name):
             for word in line:
-                letters = geo.fold(word)
+                letters = latin17.fold(word)
                 taken += len(letters)
                 if LEX_MIN <= len(letters) <= LEX_MAX:
                     out.add(tuple(letters))

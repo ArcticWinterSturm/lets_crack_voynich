@@ -5,14 +5,15 @@ reaches ring 1, the piece fit, and the sieve keeps exactly the pointer settings 
 
 import pytest
 import numpy as np
-import geo_readback as gr
+from box.plaintext import latin17
+from box.wheel import readback
 import geo_readback2 as g2
 import q_anchor_sieve as qs
 
 
 @pytest.fixture(scope="module")
 def table():
-    return gr.WheelTable.real()
+    return readback.WheelTable.real()
 
 
 def test_qokar_is_the_only_q(table):
@@ -41,7 +42,7 @@ def test_a_piece_fits_on_the_words_q():
 def test_wave2_ring1_standing_reaches_qokar_only_on_rows_52_to_54(table):
     wheel = g2.Wheel(table)
     batch = g2.Batch("letter", "thread", "before", "none", "T34", "r1")
-    cells = {(s + o) % gr.NPOS for s in range(gr.NPOS) for o in range(gr.NPLACE) if "q" in wheel.written(batch, 1, s, o)[0]}
+    cells = {(s + o) % readback.NPOS for s in range(readback.NPOS) for o in range(latin17.NPLACE) if "q" in wheel.written(batch, 1, s, o)[0]}
     assert cells == {52, 53, 54}
     assert qs.wave2_q_cells(wheel, g2.Batch("letter", "thread", "before", "none", "T2", "r1")) == 0
 
@@ -53,7 +54,7 @@ def test_the_sieve_keeps_the_window(table):
     q_word = (("q", "o", "l"),)
     plain = (("d", "a", "i", "n"),)
     kept = set(np.flatnonzero(sieve.line([plain, q_word, plain], 1)[0]).tolist())
-    assert kept == {s for s in range(gr.NPOS) if any((s + o) % gr.NPOS == 52 for o in range(gr.NPLACE))}
+    assert kept == {s for s in range(readback.NPOS) if any((s + o) % readback.NPOS == 52 for o in range(latin17.NPLACE))}
     assert sieve.line([plain, plain], 1)[0].all()
 
 
@@ -65,4 +66,4 @@ def test_a_cipher_step_moves_by_the_written_word(table):
     q_word = (("q", "o", "l"),)
     after = set(np.flatnonzero(sieve.line([long_word, q_word], 1)[0]).tolist())
     at_once = set(np.flatnonzero(sieve.line([q_word], 1)[0]).tolist())
-    assert after == {(s - 10) % gr.NPOS for s in at_once}
+    assert after == {(s - 10) % readback.NPOS for s in at_once}

@@ -9,7 +9,10 @@ import random
 import pytest
 import numpy as np
 import lamac_queue
-import geo_readback as gr
+from box.plaintext import latin17
+from box.score import search_result
+from box.wheel import readback
+from box.sources import f66r
 import geo_readback2 as g2
 import geo_readback3 as g3
 from pathlib import Path
@@ -17,29 +20,29 @@ from pathlib import Path
 
 @pytest.fixture(scope="module")
 def world():
-    return gr.World.build()
+    return readback.World.build()
 
 
 @pytest.fixture(scope="module")
 def page():
-    return gr.Page.of_f66r()
+    return readback.Page.of_f66r()
 
 
-def unit(*readings: tuple[str, ...]) -> gr.Unit3:
-    return gr.Unit3(tuple(readings), 0.0, 1.0)
+def unit(*readings: tuple[str, ...]) -> readback.Unit3:
+    return readback.Unit3(tuple(readings), 0.0, 1.0)
 
 
 def test_the_scribe_writes_the_a_family_and_the_free_e_with_k():
     daiin = (unit(("d",)), unit(("aiin",)))
-    assert [gr.readings_of(g3.produce(daiin, "i", k))[0] for k in g3.COUNTS] == [("d", "ain"), ("d", "aiin"), ("d", "aiiin")]
-    assert gr.readings_of(g3.produce((unit(("aiir",)),), "i", 3))[0] == ("aiiir",)
-    assert gr.readings_of(g3.produce((unit(("ar",)), unit(("al",))), "i", 1))[0] == ("ar", "al")
+    assert [readback.readings_of(g3.produce(daiin, "i", k))[0] for k in g3.COUNTS] == [("d", "ain"), ("d", "aiin"), ("d", "aiiin")]
+    assert readback.readings_of(g3.produce((unit(("aiir",)),), "i", 3))[0] == ("aiiir",)
+    assert readback.readings_of(g3.produce((unit(("ar",)), unit(("al",))), "i", 1))[0] == ("ar", "al")
     pchchy = (unit(("p",)), unit(("e", "e")), unit(("e", "e")), unit(("y",)))
-    assert gr.readings_of(g3.produce(pchchy, "e", 1))[0] == ("p", "e", "y")
-    assert gr.readings_of(g3.produce(pchchy, "e", 3))[0] == ("p", "e", "e", "e", "y")
+    assert readback.readings_of(g3.produce(pchchy, "e", 1))[0] == ("p", "e", "y")
+    assert readback.readings_of(g3.produce(pchchy, "e", 3))[0] == ("p", "e", "e", "e", "y")
     bench = unit(("s", "e", "e"), ("e", "s", "e"), ("e", "e", "s"))
     sheer = (bench, unit(("e",)), unit(("r",)))
-    assert gr.readings_of(g3.produce(sheer, "e", 2)) == (("s", "e", "e", "e", "e", "r"), ("e", "s", "e", "e", "e", "r"), ("e", "e", "s", "e", "e", "r"))
+    assert readback.readings_of(g3.produce(sheer, "e", 2)) == (("s", "e", "e", "e", "e", "r"), ("e", "s", "e", "e", "e", "r"), ("e", "e", "s", "e", "e", "r"))
 
 
 def test_the_count_comes_from_the_state_or_the_letters_place():
@@ -84,7 +87,7 @@ def test_every_piece_written_is_a_core_of_its_cell(world, name):
     batch = g3.PLANTS[name].batch
     rng = random.Random(2)
     for ring in sorted({batch.ring(0), batch.ring(1)}):
-        cells = wheel.cells(batch, ring, gr.TOL)
+        cells = wheel.cells(batch, ring, search_result.TOL)
         for _ in range(300):
             sigma, offset = rng.randrange(g3.NPOS), rng.randrange(g3.NPLACE)
             piece, _ = wheel.written(batch, ring, sigma, offset)
@@ -95,8 +98,8 @@ def test_a_turn_goes_to_the_next_word_and_a_reset_overrides_it(world, page):
     batch = g3.PLANTS["plantC4"].batch
     member = g3.PLANTS["plantC4"].member
     moved = g3.moved(page, batch)
-    reset, turn, _ = page.events(world.real, gr.Member(g2.DISCS_OF_SENSE[batch.sense], member.setting, member.rule, member.lone, member.direction))
-    _, turned, _ = moved.events(world.real, gr.Member(g2.DISCS_OF_SENSE[batch.sense], member.setting, member.rule, member.lone, member.direction))
+    reset, turn, _ = page.events(world.real, readback.Member(g2.DISCS_OF_SENSE[batch.sense], member.setting, member.rule, member.lone, member.direction))
+    _, turned, _ = moved.events(world.real, readback.Member(g2.DISCS_OF_SENSE[batch.sense], member.setting, member.rule, member.lone, member.direction))
     moves = np.array(moved.moves)
     assert moves.any()
     assert (turned[1:] - turn[1:] == np.where(reset[1:] < 0, moves[:-1], 0)).all() and turned[0] == turn[0]
@@ -110,8 +113,8 @@ def test_wave_2_reads_and_writes_bit_for_bit_on_the_wheel_of_wave_3(world, page)
         a, ra = g2.Reader(world, anchor=True).run(page, old, machine.batch, members)
         b, rb = g3.Reader3(world, anchor=True).run(page, new, machine.batch, members)
         assert a.tobytes() == b.tobytes() and ra.tobytes() == rb.tobytes()
-        plain = [(letter,) for letter in world.lm.letters_of(gr.PLANT_TEXT, 8 * page.size)]
-        lengths = [len(gr.Page.canonical(w)) for w in page.words]
+        plain = [(letter,) for letter in world.lm.letters_of(latin17.PLANT_TEXT, 8 * page.size)]
+        lengths = [len(readback.Page.canonical(w)) for w in page.words]
         assert g2.write(page, old, machine, plain, lengths=lengths, anchor=True) == g3.write(page, new, machine, plain, lengths=lengths, anchor=True)
         assert g2.decode(page, g2.Reader(world, anchor=True), old, machine) == g3.decode(page, g3.Reader3(world, anchor=True), new, machine)
 
@@ -127,7 +130,7 @@ def test_a_plant_is_found_among_its_keys_and_read_back(world, page, name):
     k = members.index(machine.member)
     assert np.isfinite(total).all() and total[k] >= total.max() - 20
     assert read[k].mean() > 0.8
-    assert gr.letters_back(g3.decode(text, reader, wheel, machine), truth.plain) > 0.2
+    assert latin17.letters_back(g3.decode(text, reader, wheel, machine), truth.plain) > 0.2
 
 
 @pytest.mark.parametrize("name", list(g3.PLANTS))
@@ -197,12 +200,12 @@ def test_every_job_line_runs_geo_readback3_under_its_own_name(files, prefix):
 def test_f66r_without_its_sh_words_reads_bit_for_bit_as_under_the_nine_readings(world, page, monkeypatch):
     from box import sources
 
-    lines = gr.f66r.lines
+    lines = f66r.lines
     before = sources.Alphabet(sh_letters=sources.alphabet.SH_BEFORE_26OCT)
-    monkeypatch.setattr(gr.f66r, "lines", lambda reading="remotefox", alphabet=None: lines(reading, before))
-    nine = gr.Page.of_f66r()
+    monkeypatch.setattr(f66r, "lines", lambda reading="remotefox", alphabet=None: lines(reading, before))
+    nine = readback.Page.of_f66r()
     monkeypatch.undo()
-    sh = [["sh" in "".join(w.variants) for w in line] for line in gr.f66r.lines()]
+    sh = [["sh" in "".join(w.variants) for w in line] for line in f66r.lines()]
     pairs = [(a, b, s) for la, lb, ls in zip(nine.lines, page.lines, sh) for a, b, s in zip(la, lb, ls)]
     assert len(pairs) == sum(map(len, page.lines)) and all(a == b for a, b, s in pairs if not s)
     assert sum(1 for a, b, s in pairs if s and a != b) > 0

@@ -1,5 +1,6 @@
 import os
 import sys
+import types
 from pathlib import Path
 
 import pytest
@@ -33,3 +34,21 @@ def pytest_collection_modifyitems(config, items):
     for item in items:
         if "slow" in item.keywords:
             item.add_marker(skip)
+
+
+@pytest.fixture(scope="session")
+def geo_readback_before_1b() -> types.ModuleType:
+    """
+    geo_readback as the scripts of older commits import it: the current module with the names phase 1b of the
+    refactor moved into the box (the same objects), for the tests that run an old geo_readback2 / 3 beside the new one.
+    """
+    import geo_readback
+    from box.wheel import readback
+    from box.report import legacy
+    from box.plaintext import latin17
+    from box.score import search_result
+
+    merged = types.ModuleType("geo_readback")
+    for module in (legacy, search_result, latin17, readback, geo_readback):
+        merged.__dict__.update(vars(module))
+    return merged

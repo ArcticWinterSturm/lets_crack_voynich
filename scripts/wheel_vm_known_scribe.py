@@ -41,7 +41,8 @@ import random
 import argparse
 import numpy as np
 import wheel_vm as vm
-import geo_readback as geo
+from box.plaintext import latin17
+from box.wheel import readback
 import wheel_vm_known as known
 from box import report
 from box import control
@@ -54,9 +55,9 @@ DRAWS = 3
 OVERLAP_DRAWS = 1
 SPECS = {
     "a no scribe": control.PlantSpec(phi=0.0, errors=0.0, foreign=0.0),
-    "b slips 4 %": control.PlantSpec(phi=0.0, errors=geo.ERR, foreign=0.0),
-    "c F 0.1": control.PlantSpec(phi=0.0, errors=0.0, foreign=geo.FOREIGN),
-    "d both": control.PlantSpec(phi=0.0, errors=geo.ERR, foreign=geo.FOREIGN),
+    "b slips 4 %": control.PlantSpec(phi=0.0, errors=readback.ERR, foreign=0.0),
+    "c F 0.1": control.PlantSpec(phi=0.0, errors=0.0, foreign=readback.FOREIGN),
+    "d both": control.PlantSpec(phi=0.0, errors=readback.ERR, foreign=readback.FOREIGN),
 }
 PREDICTION = """prediction (written before the run):
   (a) and (b) read about as the clean writing (~0.4 of the letters), (c) and (d) fall; in (c) and (d) the words
@@ -82,12 +83,12 @@ def main() -> None:
         overlap()
         return
 
-    page = geo.Page.of_f66r()
+    page = readback.Page.of_f66r()
     text = next(t for t in sources.corpora.texts("occitan") if t.name == known.TEXT)
     print(sources.banner(*page.provenance, text.source))
     print(PREDICTION, flush=True)
 
-    known.WORLD = geo.World.build()
+    known.WORLD = readback.World.build()
     world = known.WORLD
     plain = known.known_plain()
     rng = random.Random(known.SEED)
@@ -116,12 +117,12 @@ def main() -> None:
 
 def overlap() -> None:
     """The true programs of C and A from wheel_vm_known_run.txt, C shared / whole, A as run / fixed, scribes (a) and (d)."""
-    page = geo.Page.of_f66r()
+    page = readback.Page.of_f66r()
     text = next(t for t in sources.corpora.texts("occitan") if t.name == known.TEXT)
     print(sources.banner(*page.provenance, text.source))
     print(OVERLAP_PREDICTION, flush=True)
 
-    known.WORLD = geo.World.build()
+    known.WORLD = readback.World.build()
     world = known.WORLD
     plain = known.known_plain()
     cases = []
@@ -172,10 +173,10 @@ def written_truth(phase: str) -> tuple[dict, known.Setting]:
     return axes, known.Setting(int(origin), [int(b) for b in beaks.split()], [int(c) for c in marks.rpartition(": ")[2]])
 
 
-def read_case(name: str, draw: int, axes: dict, page: geo.Page, written: list, clean: list, taken: list, setting: known.Setting, text: str | None = None) -> Case:
+def read_case(name: str, draw: int, axes: dict, page: readback.Page, written: list, clean: list, taken: list, setting: known.Setting, text: str | None = None) -> Case:
     """One written text read back at the drawn settings and searched over its starts and B per line."""
     world = known.WORLD
-    cipher = page.with_lines(geo.laid_out(written, page))
+    cipher = page.with_lines(readback.laid_out(written, page))
     shelf = known.MachineShelf(world, world.real)
     machine = shelf.machine(cipher, axes)
     program = machine.assemble(text or vm.human_program(axes))
@@ -189,13 +190,13 @@ def read_case(name: str, draw: int, axes: dict, page: geo.Page, written: list, c
     return Case(
         name,
         draw,
-        geo.letters_back(read, taken),
+        latin17.letters_back(read, taken),
         letters_back_of(read, taken, before),
         letters_back_of(read, taken, after),
         sum(changed) / len(changed),
         found,
         found == setting.origin,
-        geo.letters_back(read_found, taken),
+        latin17.letters_back(read_found, taken),
         at_drawn - float(tables[found].max(1).sum()),
     )
 
@@ -207,7 +208,7 @@ def final_e_run(word: tuple[str, ...]) -> int:
     return n
 
 
-def split_at_first_change(page: geo.Page, changed: list[bool]) -> tuple[list[int], list[int]]:
+def split_at_first_change(page: readback.Page, changed: list[bool]) -> tuple[list[int], list[int]]:
     """The words of every line before its first changed word, and those after it (the changed word in neither)."""
     before, after, at = [], [], 0
     for line in page.lines:
@@ -222,7 +223,7 @@ def split_at_first_change(page: geo.Page, changed: list[bool]) -> tuple[list[int
 def letters_back_of(read: list, taken: list, words: list[int]) -> float:
     if not words:
         return float("nan")
-    return geo.letters_back([read[t] for t in words], [taken[t] for t in words])
+    return latin17.letters_back([read[t] for t in words], [taken[t] for t in words])
 
 
 def table(rows: list[Case]) -> str:

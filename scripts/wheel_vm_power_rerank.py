@@ -53,7 +53,8 @@ import random
 import argparse
 import numpy as np
 import wheel_vm as vm
-import geo_readback as geo
+from box.plaintext import latin17
+from box.wheel import readback
 import wheel_vm_power as power
 import wheel_vm_power_merge as merge
 from box import control
@@ -125,7 +126,7 @@ RULE = control.Rule(
 class Reading:
     """A program decoding one page at one setting: what the trigram scores."""
 
-    lm: geo.LatinModel
+    lm: latin17.LatinModel
     machine: vm.Machine
     axes: dict
     origin: int
@@ -168,7 +169,7 @@ def main() -> None:
     args = parse_args()
     started = time.time()
     draws, skipped, first = merge.load(args.inputs)
-    base = geo.Page.of_f66r()
+    base = readback.Page.of_f66r()
     run = control.Control(
         "wheel_vm_power_rerank", RULE, measure_draw, seed=0, script=__file__
     )
@@ -188,7 +189,7 @@ def main() -> None:
     if not draws:
         raise ValueError("no complete draw")
 
-    world = geo.World.build()
+    world = readback.World.build()
     redrawn = {
         key: redraw(world, base, key[0], key[1], shards)
         for key, shards in sorted(draws.items())
@@ -249,7 +250,7 @@ def main() -> None:
 
 
 def redraw(
-    world: geo.World, base: geo.Page, phase: str, seed: int, shards: list[dict]
+    world: readback.World, base: readback.Page, phase: str, seed: int, shards: list[dict]
 ) -> tuple[power.Draw, list[vm.Ranked]]:
     """
     The draw of the shards redrawn from its seed and their ranks put together.
@@ -320,7 +321,7 @@ def shuffled(stream: list[int], rng: random.Random) -> list[int]:
 
 
 def score_draw(
-    world: geo.World,
+    world: readback.World,
     draw: power.Draw,
     ranked: list[vm.Ranked],
     run: control.Control,
@@ -366,7 +367,7 @@ def score_draw(
     )
     ceiling_read = ceiling.decode()
     moved = power.moved_plain(draw.taken)
-    back, chance = geo.letters_back(ceiling_read, draw.taken), geo.letters_back(
+    back, chance = latin17.letters_back(ceiling_read, draw.taken), latin17.letters_back(
         ceiling_read, moved
     )
     row = run.candidate(
@@ -393,10 +394,10 @@ def measure_draw(scored: Scored, rng) -> dict[str, float]:
     excess = np.array([r.excess for r in ranked])
     moved = power.moved_plain(draw.taken)
     old, new = scored.old_winner, scored.new_winner
-    back_old = geo.letters_back(scored.reads_of[old], draw.taken)
-    back_new = geo.letters_back(scored.reads_of[new], draw.taken)
-    chance_old = geo.letters_back(scored.reads_of[old], moved)
-    chance_new = geo.letters_back(scored.reads_of[new], moved)
+    back_old = latin17.letters_back(scored.reads_of[old], draw.taken)
+    back_new = latin17.letters_back(scored.reads_of[new], draw.taken)
+    chance_old = latin17.letters_back(scored.reads_of[old], moved)
+    chance_new = latin17.letters_back(scored.reads_of[new], moved)
     return {
         "programs scored": len(scored.pool),
         "true rank": int((excess > excess[0]).sum()) + 1,
@@ -430,9 +431,9 @@ def describe_draw(scored: Scored, top: int) -> list[str]:
         f"  {'prog':>4} {'rank':>4} {'excess':>8} {'z':>6} {'back':>6} {'chance':>6} {'reads':>5} {'start':>5}  program",
     ]
     for i in sorted(scored.z, key=lambda i: by_excess[i]):
-        back, chance = geo.letters_back(
+        back, chance = latin17.letters_back(
             scored.reads_of[i], draw.taken
-        ), geo.letters_back(scored.reads_of[i], moved)
+        ), latin17.letters_back(scored.reads_of[i], moved)
         who = (
             "the true program"
             if i == 0
@@ -503,7 +504,7 @@ class Machines:
     programs come grouped by views; the Machines of the views before are dropped, the Reader is shared).
     """
 
-    def __init__(self, world: geo.World, page: geo.Page, null_pages: int) -> None:
+    def __init__(self, world: readback.World, page: readback.Page, null_pages: int) -> None:
         self.world = world
         self.page = page
         self.null_pages = [
@@ -511,7 +512,7 @@ class Machines:
         ]
         self.views: tuple[str, str] | None = None
         self.built: dict[str | int, vm.Machine] = {}
-        self.reader: geo.Reader | None = None
+        self.reader: readback.Reader | None = None
 
     def text(self, axes: dict) -> vm.Machine:
         return self.of(axes, "text", self.page)
@@ -519,7 +520,7 @@ class Machines:
     def nulls(self, axes: dict) -> list[vm.Machine]:
         return [self.of(axes, k, page) for k, page in enumerate(self.null_pages)]
 
-    def of(self, axes: dict, key: str | int, page: geo.Page) -> vm.Machine:
+    def of(self, axes: dict, key: str | int, page: readback.Page) -> vm.Machine:
         if views_of(axes) != self.views:
             self.views = views_of(axes)
             self.built = {}

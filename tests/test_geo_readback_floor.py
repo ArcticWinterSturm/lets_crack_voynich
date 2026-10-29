@@ -1,23 +1,23 @@
 import numpy as np
-import geo_readback as gr
+from box.wheel import readback
 import geo_readback_floor as fl
 
 
 def test_readable_mask_leaves_out_the_glyph_machines():
     mask = fl.readable()
-    assert mask.sum() == sum(1 for m in gr.MACHINES if m.batch.piece != "glyph")
-    assert all(m.batch.piece != "glyph" for m, keep in zip(gr.MACHINES, mask) if keep)
+    assert mask.sum() == sum(1 for m in readback.MACHINES if m.batch.piece != "glyph")
+    assert all(m.batch.piece != "glyph" for m, keep in zip(readback.MACHINES, mask) if keep)
 
 
 def test_measure_scores_the_true_machine_and_the_floor():
-    n = len(gr.MACHINES)
+    n = len(readback.MACHINES)
     rng = np.random.default_rng(1)
     nulls = rng.normal(0, 1, (4, n))
     real = rng.normal(0, 1, n)
     truth = fl.TRUE_MACHINES["plant"]
-    k = gr.MACHINES.index(truth)
+    k = readback.MACHINES.index(truth)
     real[k] += 100
-    glyph = next(i for i, m in enumerate(gr.MACHINES) if m.batch.piece == "glyph")
+    glyph = next(i for i, m in enumerate(readback.MACHINES) if m.batch.piece == "glyph")
     real[glyph] += 1000
     found = {"real": real, "wheel": nulls}
     values = fl.measure((found, truth, 10.0, 50.0), None)

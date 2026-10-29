@@ -16,7 +16,7 @@ from __future__ import annotations
 
 import sys
 import random
-import geo_readback as gr
+from box.plaintext import latin17
 import rosette_known_text as kt
 import rosette_path_reverse as rp
 
@@ -49,7 +49,7 @@ def main() -> None:
     print(f"strict machine (tolerance 0, row element first); labels {len(labels)}, the wheel cuts {sum(1 for l in labels if l.segs)}")
     suspect = next(l for l in labels if l.locus == kt.SUSPECT)
     settings = roman_settings(wheel, bits, suspect)
-    print(f"{suspect.written} ({suspect.locus}) is a Roman numeral under {len(settings)} settings (sigma, step, alphabet): " + "; ".join(f"sigma {s} step {kt.STEP_LIST[t]} origin {gr.LETTERS17[o]} {'cw' if d == 1 else 'ccw'} = {n}" for s, t, o, d, n in settings))
+    print(f"{suspect.written} ({suspect.locus}) is a Roman numeral under {len(settings)} settings (sigma, step, alphabet): " + "; ".join(f"sigma {s} step {kt.STEP_LIST[t]} origin {latin17.LETTERS17[o]} {'cw' if d == 1 else 'ccw'} = {n}" for s, t, o, d, n in settings))
     for sigma, step, origin, direction, numeral in settings:
         print(read_all(wheel, bits, labels, sigma, step, origin, direction, f"ddss{{sh}}x = {numeral}"))
     for k in range(2):
@@ -73,7 +73,7 @@ def roman_settings(wheel: rp.Wheel, bits, suspect: kt.Label) -> list[tuple[int, 
 
 def transform(base: str, origin: int, direction: int) -> str:
     """A base plaintext (alphabet origin a, clockwise) under another alphabet."""
-    return "".join(gr.LETTERS17[(direction * (gr.LETTERS17.index(x) - origin)) % 17] for x in base)
+    return "".join(latin17.LETTERS17[(direction * (latin17.LETTERS17.index(x) - origin)) % 17] for x in base)
 
 
 def readings(wheel: rp.Wheel, bits, label: kt.Label, sigma: int, step: int, origin: int, direction: int) -> list[str]:
@@ -85,7 +85,7 @@ def readings(wheel: rp.Wheel, bits, label: kt.Label, sigma: int, step: int, orig
 
 
 def read_all(wheel: rp.Wheel, bits, labels: list[kt.Label], sigma: int, step: int, origin: int, direction: int, why: str) -> str:
-    lines = [f"\n== sigma {sigma} step {kt.STEP_LIST[step]} alphabet origin {gr.LETTERS17[origin]} {'cw' if direction == 1 else 'ccw'} ({why})"]
+    lines = [f"\n== sigma {sigma} step {kt.STEP_LIST[step]} alphabet origin {latin17.LETTERS17[origin]} {'cw' if direction == 1 else 'ccw'} ({why})"]
     lines.append("  left column and the clock first, then the map by ZL group; a label -> its plaintexts (count, the first ones)")
     group = None
     for label in labels:

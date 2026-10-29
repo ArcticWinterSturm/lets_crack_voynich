@@ -82,7 +82,9 @@ import argparse
 import dataclasses
 import functools
 import numpy as np
-import geo_readback as gr
+from box.plaintext import latin17
+from box.score import search_result
+from box.wheel import readback
 import geo_readback2 as g2
 from pathlib import Path
 from collections import Counter
@@ -101,7 +103,7 @@ SPACES3 = {"3aq": "2aq", "3aq4": "2aq4"}
 SOURCES = ("state", "place")
 CLICKS = (1, NPLACE)
 COUNTS = (1, 2, 3)
-OLD_STEPS = ("none", *gr.WORD_STEPS)
+OLD_STEPS = ("none", *readback.WORD_STEPS)
 A_FAMILY = g2.A_FAMILY
 MARGIN = g2.MARGIN
 READ_LINE = g2.READ_LINE
@@ -156,39 +158,39 @@ def with_i(unit: str, k: int) -> str:
     return f"a{'i' * k}{found.group(2)}" if found else unit
 
 
-def free_e(unit: gr.Unit3) -> bool:
+def free_e(unit: readback.Unit3) -> bool:
     """A unit of the wheel that is e only in every reading (e, ch); a bench (s.e.e) is not."""
     return all(reading and set(reading) == {"e"} for reading in unit.readings)
 
 
-def produce(units: tuple[gr.Unit3, ...], count: str, k: int) -> tuple[gr.Unit3, ...]:
+def produce(units: tuple[readback.Unit3, ...], count: str, k: int) -> tuple[readback.Unit3, ...]:
     """
     The units of a piece as the scribe writes them under the count k: every a-family unit with i gets k i; every
     run of free e units (e, ch) becomes k e on the run's arc; benches as drawn.
     """
     if count == "i":
         return tuple(dataclasses.replace(u, readings=tuple(tuple(with_i(x, k) for x in r) for r in u.readings)) for u in units)
-    out: list[gr.Unit3] = []
-    run: list[gr.Unit3] = []
+    out: list[readback.Unit3] = []
+    run: list[readback.Unit3] = []
     for unit in (*units, None):
         if unit is not None and free_e(unit):
             run.append(unit)
             continue
         if run:
-            out.append(gr.Unit3((("e",) * k,), run[0].start, run[-1].end))
+            out.append(readback.Unit3((("e",) * k,), run[0].start, run[-1].end))
             run = []
         if unit is not None:
             out.append(unit)
     return tuple(out)
 
 
-def produced_pieces(items, piece: str, count: str, k: int) -> gr.PieceTable:
+def produced_pieces(items, piece: str, count: str, k: int) -> readback.PieceTable:
     """gr.PieceTable.of (wave 1, locked) with the count made in every piece after it is cut."""
     entries = []
     for item in items:
         units = item.units
         if piece == "whole" or len(units) == 1:
-            entries.append((item.start, item.end, gr.readings_of(produce(units, count, k))))
+            entries.append((item.start, item.end, readback.readings_of(produce(units, count, k))))
             continue
         if piece == "glyph":
             raise ValueError("the glyph piece is not in wave 2")
@@ -196,8 +198,8 @@ def produced_pieces(items, piece: str, count: str, k: int) -> gr.PieceTable:
         bounds = [item.start, *middles, item.end]
         for b in range(len(units) + 1):
             part = units[:b] if piece == "before" else units[b:]
-            entries.append((bounds[b], bounds[b + 1], gr.readings_of(produce(part or units, count, k))))
-    return gr.PieceTable(np.array([e[0] for e in entries]), np.array([e[1] for e in entries]), [e[2] for e in entries])
+            entries.append((bounds[b], bounds[b + 1], readback.readings_of(produce(part or units, count, k))))
+    return readback.PieceTable(np.array([e[0] for e in entries]), np.array([e[1] for e in entries]), [e[2] for e in entries])
 
 
 class Produced(g2.Wheel):
@@ -208,7 +210,7 @@ class Produced(g2.Wheel):
         self._angles = base._angles
         self.count, self.k = count, k
 
-    def pieces(self, ring: int, piece: str) -> gr.PieceTable:
+    def pieces(self, ring: int, piece: str) -> readback.PieceTable:
         if (ring, piece) not in self._pieces:
             self._pieces[(ring, piece)] = produced_pieces(self.table.rings[ring], piece, self.count, self.k)
         return self._pieces[(ring, piece)]
@@ -220,7 +222,7 @@ class Wheel3(g2.Wheel):
     batches: a cell (beak, offset) writes the piece of the wheel with the count k its source gives there.
     """
 
-    def __init__(self, table: gr.WheelTable) -> None:
+    def __init__(self, table: readback.WheelTable) -> None:
         super().__init__(table)
         self._produced: dict = {}
         self._counted: dict = {}
@@ -284,7 +286,7 @@ def move_of(batch: g2.Batch, units: tuple[str, ...]) -> int:
 
 
 @dataclass
-class Moved(gr.Page):
+class Moved(readback.Page):
     """A page whose words turn the beak after them (moves[t] after word t): added to the next word's turn unless it resets."""
 
     moves: tuple = ()
@@ -296,11 +298,11 @@ class Moved(gr.Page):
         return reset, turn, origin
 
 
-def moved(page: gr.Page, batch: g2.Batch) -> gr.Page:
+def moved(page: readback.Page, batch: g2.Batch) -> readback.Page:
     """The page as a count batch reads it (the turn of every word from its first canonical reading); else the page."""
     if not isinstance(batch, Batch3) or batch.step == "none":
         return page
-    moves = tuple(move_of(batch, gr.Page.canonical(word)) for word in page.words)
+    moves = tuple(move_of(batch, readback.Page.canonical(word)) for word in page.words)
     return Moved(page.lines, page.line_row, page.row_sign, page.blocks, page.provenance, moves=moves)
 
 
@@ -384,12 +386,12 @@ def write(page, wheel: g2.Wheel, machine: g2.Machine, plain, scribe=lambda word:
         if grouped is not None:
             grouped.append(word)
         if word:
-            sigma = (sigma + b.sense * gr.word_move(b.step, letters_written, (int(origin[t]) + m.direction * word[-1]) % NPLACE, wheel.table)) % NPOS
+            sigma = (sigma + b.sense * readback.word_move(b.step, letters_written, (int(origin[t]) + m.direction * word[-1]) % NPLACE, wheel.table)) % NPOS
         sigma = (sigma + move_of(b, letters_written)) % NPOS
     return out
 
 
-def plant(page: gr.Page, world: gr.World, machine: g2.Machine, rng: random.Random, skip: int = 2000, wheel: g2.Wheel | None = None, log: dict | None = None, qonly: str | None = None) -> tuple[gr.Page, g2.Truth]:
+def plant(page: readback.Page, world: readback.World, machine: g2.Machine, rng: random.Random, skip: int = 2000, wheel: g2.Wheel | None = None, log: dict | None = None, qonly: str | None = None) -> tuple[readback.Page, g2.Truth]:
     """
     geo_readback2.plant under the anchor with the count step's writer: Latin across the words cut at f66r's word
     lengths (verbose: a word a letter), the plant's own column of signs, F 0.1 foreign units, 4 % local slips that
@@ -401,23 +403,23 @@ def plant(page: gr.Page, world: gr.World, machine: g2.Machine, rng: random.Rando
     """
     wheel = wheel or Wheel3(world.real)
     column = page.with_signs([rng.choice(page.row_sign) for _ in page.row_sign])
-    spec = control.PlantSpec(phi=0.0, errors=gr.ERR, foreign=gr.FOREIGN)
+    spec = control.PlantSpec(phi=0.0, errors=readback.ERR, foreign=readback.FOREIGN)
     grouped: list = []
     pieces: list = []
     beaks: list = []
     scribe = lambda word: g2.scribe_without_q(word, world.book, spec, rng)
     if machine.batch.unit == "verbose":
-        plain = [(letter,) for letter in world.lm.letters_of(gr.PLANT_TEXT, page.size, skip=skip)]
+        plain = [(letter,) for letter in world.lm.letters_of(latin17.PLANT_TEXT, page.size, skip=skip)]
         written = write(column, wheel, machine, plain, scribe, grouped=grouped, pieces_log=pieces, beaks=beaks, anchor=True, qonly=qonly)
     else:
-        plain = [(letter,) for letter in world.lm.letters_of(gr.PLANT_TEXT, 8 * page.size, skip=skip)]
-        lengths = [len(gr.Page.canonical(word)) for word in page.words]
+        plain = [(letter,) for letter in world.lm.letters_of(latin17.PLANT_TEXT, 8 * page.size, skip=skip)]
+        lengths = [len(readback.Page.canonical(word)) for word in page.words]
         written = write(column, wheel, machine, plain, scribe, lengths=lengths, grouped=grouped, pieces_log=pieces, beaks=beaks, anchor=True, qonly=qonly)
     if qonly is not None and not all(written):
         raise ValueError(f"{machine.describe()}: {sum(1 for word in written if not word)} empty words under qonly {qonly}")
     if log is not None:
         log |= {"pieces": pieces, "beaks": beaks, "written": written}
-    return column.with_lines(gr.laid_out(written, column)), g2.Truth(machine, grouped)
+    return column.with_lines(readback.laid_out(written, column)), g2.Truth(machine, grouped)
 
 
 @functools.cache
@@ -627,7 +629,7 @@ def texts() -> tuple[str, ...]:
     return (*PLANTS, *TIMMS, "manuscript")
 
 
-def make_text(name: str, page: gr.Page, world: gr.World) -> tuple[gr.Page, g2.Truth | None]:
+def make_text(name: str, page: readback.Page, world: readback.World) -> tuple[readback.Page, g2.Truth | None]:
     """
     f66r and Timm's five seeds as in 2aq (the same texts, geo_readback2.make_text), or a full plant of 3aq.
 
@@ -650,12 +652,12 @@ class DealtWheels(g2.DealtWheels):
         else:
             if len(self.wheels) >= g2.DEALT_KEEP:
                 del self.wheels[next(iter(self.wheels))]
-            self.wheels[j] = Wheel3(gr.null_draw("wheel", None, self.real.table, j)[1])
+            self.wheels[j] = Wheel3(readback.null_draw("wheel", None, self.real.table, j)[1])
         return self.wheels[j]
 
 
 def null_wheel(family: str, page, real: Wheel3, k: int) -> tuple[object, Wheel3]:
-    null_page, table = gr.null_draw(family, page, real.table, k)
+    null_page, table = readback.null_draw(family, page, real.table, k)
     return null_page, real if table is real.table else Wheel3(table)
 
 
@@ -681,7 +683,7 @@ def search(reader: Reader3, page, wheel_of, batches: tuple[int, ...], progress, 
         progress.advance(1, f"{label} {i + 1}/{len(batches)}")
 
 
-def language_top(reader: Reader3, page, wheel_of, machines: np.ndarray, scores: np.ndarray, top: int = gr.LANG_TOP) -> list[list]:
+def language_top(reader: Reader3, page, wheel_of, machines: np.ndarray, scores: np.ndarray, top: int = readback.LANG_TOP) -> list[list]:
     model, names = reader.languages()
     out = []
     for at in np.argsort(-scores)[:top]:
@@ -698,10 +700,10 @@ def control_box() -> control.Control:
 
 def run(args: argparse.Namespace) -> None:
     """A pool piece: some searches of one text over a part of 3aq's batches, under the anchor (as geo_readback2.run)."""
-    page = gr.Page.of_f66r()
+    page = readback.Page.of_f66r()
     box = control_box()
     print(box.header(sources.banner(*page.provenance)))
-    world = gr.World.build()
+    world = readback.World.build()
     text, _ = make_text(args.text, page, world)
     batches = assignment(args.shards, args.limit)[args.shard]
     machines = shard_machines(batches)
@@ -714,7 +716,7 @@ def run(args: argparse.Namespace) -> None:
     def checkpoint() -> None:
         record["searches"] = {name: {"scores": g2.encode(s["scores"]), "read": g2.encode(np.round(s["read"] * 255), np.uint8), "done": s["done"], "seconds": s["seconds"], "languages": s["languages"]} for name, s in state.items()}
         if path is not None:
-            gr.save(path, record, push=args.job is not None)
+            search_result.save(path, record, push=args.job is not None)
 
     done = sum(s["done"] for s in state.values())
     progress = report.Progress(report.job_name(path), total=len(args.searches) * len(batches), part=SPACE, unit="batch", done=done, checkpoint=checkpoint)
@@ -772,10 +774,10 @@ def power(args: argparse.Namespace) -> None:
     --qonly: a piece that is q alone written and read as q or as the piece one glyph further on (the same machines
     and texts for both).
     """
-    page = gr.Page.of_f66r()
+    page = readback.Page.of_f66r()
     box = control_box()
     print(box.header(sources.banner(*page.provenance)))
-    world = gr.World.build()
+    world = readback.World.build()
     qonly = getattr(args, "qonly", None)
     classes = power_classes()
     lo, hi = len(classes) * args.shard // args.shards, len(classes) * (args.shard + 1) // args.shards
@@ -786,7 +788,7 @@ def power(args: argparse.Namespace) -> None:
 
     def checkpoint() -> None:
         if path is not None:
-            gr.save(path, record, push=args.job is not None)
+            search_result.save(path, record, push=args.job is not None)
 
     todo = [(c, r) for c in range(lo, hi) for r in range(POWER_REPLICATES)][: args.limit or None]
     progress = report.Progress(report.job_name(path), total=len(todo), part="power", unit="plant", done=len(record["plants"]), checkpoint=checkpoint)
@@ -802,7 +804,7 @@ def power(args: argparse.Namespace) -> None:
         apart = distinction(reader, text, real, dealt, machine)
         own, explained = reader.run(text, real, batch, [machine.member])
         null = [reader.run(text, dealt.draw(batch, k), batch, [machine.member])[0][0] for k in range(1, g2.PLANT_DRAWS[0][1] + 1)]
-        back = gr.letters_back(decode(text, reader, real, machine), truth.plain)
+        back = latin17.letters_back(decode(text, reader, real, machine), truth.plain)
         entered = {} if batch.input == 2 else {"input 2": g2.input2_distinction(reader, text, real, dealt, machine, float(own[0]), null)}
         record["plants"].append({"class": c, "replicate": r, "machine": machine_index(machine), "excess": float(own[0] - np.mean(null)), "score": float(own[0]), "null sd": float(np.std(null, ddof=1)), "read": float(explained[0].mean()), "read back": back, "distinction": apart, "seconds": round(time.time() - started, 1)} | entered)
         for wheel in [real, *dealt.wheels.values()]:
@@ -932,8 +934,8 @@ def show(args: argparse.Namespace) -> None:
     of ring 1 and 3 under each source and the turn that follows; a full plant's first lines (plain, written, beak);
     where the plants' counts come from (the machine's pieces or the scribe's foreign units and slips).
     """
-    world = gr.World.build()
-    page = gr.Page.of_f66r()
+    world = readback.World.build()
+    page = readback.Page.of_f66r()
     real = Wheel3(world.real)
     print(control_box().header(sources.banner(*page.provenance)))
     print("1. The wheel's a family with i, written under the count (thread, whole piece, T34; the cell (beak, offset) where the line cuts it):")
@@ -954,8 +956,8 @@ def show(args: argparse.Namespace) -> None:
                 print(f"  ring {ring} beak {sigma:2d} offset {offset:2d}: drawn {'.'.join(piece):12} -> " + " | ".join(rows))
     print("\n   e (ecount): pieces with runs of free e, under the count k (benches as drawn):")
     for item in [it for it in [*world.real.rings[1], *world.real.rings[3]] if any(free_e(u) for u in it.units)][:8]:
-        drawn_units = gr.readings_of(item.units)[0]
-        print(f"  {item.text:12} drawn {'.'.join(drawn_units):16} " + " ".join(f"k={k}: {'.'.join(gr.readings_of(produce(item.units, 'e', k))[0])}" for k in COUNTS) + f"; ecount turns {drawn_units.count('e')} e as drawn")
+        drawn_units = readback.readings_of(item.units)[0]
+        print(f"  {item.text:12} drawn {'.'.join(drawn_units):16} " + " ".join(f"k={k}: {'.'.join(readback.readings_of(produce(item.units, 'e', k))[0])}" for k in COUNTS) + f"; ecount turns {drawn_units.count('e')} e as drawn")
     reader = Reader3(world, anchor=True)
     for name, machine in PLANTS.items():
         log: dict = {}
@@ -966,14 +968,14 @@ def show(args: argparse.Namespace) -> None:
         print(f"\n2. {name}: {machine.describe()}")
         print(f"   counted units in the text {seen}, made by the machine's pieces {made} (the rest: the scribe's foreign units and slips, F 0.1, 4 %); words that turn {sum(1 for t in turns if t)} of {len(turns)}, turns {dict(sorted(Counter(turns).items()))}")
         decoded = decode(text, reader, real, machine)
-        print(f"   read back {gr.letters_back(decoded, truth.plain):.2f} of the letters by its own machine on the real wheel")
+        print(f"   read back {latin17.letters_back(decoded, truth.plain):.2f} of the letters by its own machine on the real wheel")
         at = 0
         for line in page.lines[:3]:
             words = []
             for _ in line:
-                plain = "".join(gr.LETTERS17[x] for x in truth.plain[at])
+                plain = "".join(latin17.LETTERS17[x] for x in truth.plain[at])
                 read = decoded[at]
-                shown = "?" if read is None else "".join(gr.LETTERS17[x] for x in ((read,) if isinstance(read, int) else read))
+                shown = "?" if read is None else "".join(latin17.LETTERS17[x] for x in ((read,) if isinstance(read, int) else read))
                 words.append(f"{plain}->{'.'.join(log['written'][at])}@{log['beaks'][at]}{f'{turns[at]:+d}' if turns[at] else ''}={shown}")
                 at += 1
             print("   " + " ".join(words))
@@ -1062,7 +1064,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--shard", type=int, default=0)
     p.add_argument("--shards", type=int, default=1)
     p.add_argument("--limit", type=int, default=0, help="run: the first LIMIT batches only; power: the first LIMIT plants of the part (0: all)")
-    p.add_argument("--tol", type=float, default=gr.TOL)
+    p.add_argument("--tol", type=float, default=search_result.TOL)
     p.add_argument("--qonly", choices=g2.QONLY, default=None, help="power: a piece that is q alone written as q or as the next piece (none: as geo_readback3b ran, nothing)")
     p.add_argument("--checkpoint", default=None)
     p.add_argument("--job", default=None)

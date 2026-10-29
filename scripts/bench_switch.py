@@ -64,7 +64,7 @@ import random
 import argparse
 import itertools
 import numpy as np
-import geo_readback as gr
+from box.plaintext import latin17
 import geo_readback2 as g2
 import icount_instruction as ic
 
@@ -595,7 +595,7 @@ def probe() -> None:
     hand = manuscript_text(sources.pages(hands="2"), "hand 2")
     print(f"  hand 2 benches per word {hand.benches_per_word():.3f}", flush=True)
     shim = ic.Shim([w.readings()[0] for w in sources.pages(hands="2").words() if w.readings()])
-    letters = gr.LatinModel.letters_of(gr.PLANT_TEXT, 40_000, skip=2000)
+    letters = latin17.LatinModel.letters_of(latin17.PLANT_TEXT, 40_000, skip=2000)
     bases = write_base(layout_of(hand), letters, random.Random(SEED + 999))
     print(f"  base words {len(bases)}, with a ring 4 glyph {sum(len(b.starts) == 2 for b in bases)}  [{time.time() - started:.0f} s]", flush=True)
     for reading, flavour in (("mark", "mark"), ("canon", "draw")):
@@ -652,7 +652,7 @@ def main() -> None:
             runs[(reading, rule)].manuscript("f66r (hand 5, paper blocks)", data, verdict=False)
     progress.advance(1, "f66r")
 
-    letters = gr.LatinModel.letters_of(gr.PLANT_TEXT, 40_000, skip=2000)
+    letters = latin17.LatinModel.letters_of(latin17.PLANT_TEXT, 40_000, skip=2000)
     for h in HANDS:
         shim = ic.Shim([w.readings()[0] for w in raw[h].words() if w.readings()])
         per_word = hands[h].benches_per_word()

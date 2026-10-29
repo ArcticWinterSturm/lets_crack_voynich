@@ -11,7 +11,9 @@ import random
 import pytest
 import numpy as np
 import lamac_queue
-import geo_readback as gr
+from box.plaintext import latin17
+from box.score import search_result
+from box.wheel import readback
 import geo_readback2 as g2
 import geo_readback3 as g3
 from pathlib import Path
@@ -23,12 +25,12 @@ BEFORE_VERBOSE = g2.Batch("verbose", "thread", "before", "none", "T34", "r1")
 
 @pytest.fixture(scope="module")
 def world():
-    return gr.World.build()
+    return readback.World.build()
 
 
 @pytest.fixture(scope="module")
 def page():
-    return gr.Page.of_f66r()
+    return readback.Page.of_f66r()
 
 
 def q_alone_cells(wheel, batch):
@@ -51,7 +53,7 @@ def test_the_wheel_cuts_q_alone_only_on_qokar_and_the_next_piece_is_o(world):
 def test_every_piece_written_under_qonly_is_a_core_of_its_cell(world, batch, qonly):
     wheel = g2.Wheel(world.real)
     for ring in sorted({batch.ring(0), batch.ring(1)}):
-        cells = wheel.cells(batch, ring, gr.TOL, qonly)
+        cells = wheel.cells(batch, ring, search_result.TOL, qonly)
         for sigma in range(g2.NPOS):
             for offset in range(g2.NPLACE):
                 piece, _ = wheel.written(batch, ring, sigma, offset, qonly)
@@ -83,8 +85,8 @@ def test_no_power_plant_of_a_part_keeps_an_empty_word_and_only_q_alone_changes(w
     for c, r, machine, rng in power_plants(34):
         skip = 2000 + 9000 * (r + 1) + 37 * c
         verbose = machine.batch.unit == "verbose"
-        plain = [(letter,) for letter in world.lm.letters_of(gr.PLANT_TEXT, (1 if verbose else 8) * page.size, skip=skip)]
-        kwargs = {} if verbose else {"lengths": [len(gr.Page.canonical(word)) for word in page.words]}
+        plain = [(letter,) for letter in world.lm.letters_of(latin17.PLANT_TEXT, (1 if verbose else 8) * page.size, skip=skip)]
+        kwargs = {} if verbose else {"lengths": [len(readback.Page.canonical(word)) for word in page.words]}
         log: list = []
         legacy = g2.write(page, wheel, machine, plain, pieces_log=log, anchor=True, **kwargs)
         legacy_empty += sum(1 for word in legacy if not word)
@@ -96,14 +98,14 @@ def test_no_power_plant_of_a_part_keeps_an_empty_word_and_only_q_alone_changes(w
             state = rng.getstate()
             text, _ = g2.plant(page, world, machine, rng, skip=skip, anchor=True, qonly=qonly)
             rng.setstate(state)
-            assert all(gr.Page.canonical(word) for word in text.words)
+            assert all(readback.Page.canonical(word) for word in text.words)
         wheel._written.clear()
     assert legacy_empty > 0 and changed["q"] == changed["piece"] > 0
 
 
 def test_the_legacy_writer_left_empty_words_where_both_values_write_q_or_o(world, page, monkeypatch):
     wheel = g2.Wheel(world.real)
-    plain = [(letter,) for letter in world.lm.letters_of(gr.PLANT_TEXT, page.size)]
+    plain = [(letter,) for letter in world.lm.letters_of(latin17.PLANT_TEXT, page.size)]
     for member in g2.space_members("2aq", "T34"):
         machine = g2.Machine(BEFORE_VERBOSE, member)
         logs = {qonly: [] for qonly in (None, *g2.QONLY)}
@@ -126,7 +128,7 @@ def test_a_text_where_no_piece_is_q_alone_reads_bit_for_bit_under_both_values(wo
     real = g2.Wheel(world.real)
     dealt = g2.DealtWheels(real)
     members = list(g2.space_members("2aq", machine.batch.geometry))[:12]
-    timm = page.with_lines(gr.timm_lines(page, random.Random(g2.SEED + g2.TIMMS["timm4"])))
+    timm = page.with_lines(readback.timm_lines(page, random.Random(g2.SEED + g2.TIMMS["timm4"])))
     for wheel in [real, dealt.draw(machine.batch, 1), dealt.draw(machine.batch, 2)]:
         legacy = g2.Reader(world, anchor=True).run(page, wheel, machine.batch, members)
         for qonly in g2.QONLY:
@@ -142,29 +144,29 @@ def test_the_reader_of_each_value_reads_its_own_plant_better_than_the_legacy_rea
     real = g2.Wheel(world.real)
     machine = g2.Machine(BEFORE_VERBOSE, g2.Member("line", "place", "next", 1, 0))
     text, truth = g2.plant(page, world, machine, random.Random(5), anchor=True, qonly=qonly)
-    words = [gr.Page.canonical(word) for word in text.words]
+    words = [readback.Page.canonical(word) for word in text.words]
     assert any(word[-1:] == ("q" if qonly == "q" else "o",) for word in words)
     own = g2.Reader(world, anchor=True, qonly=qonly)
     legacy = g2.Reader(world, anchor=True)
     assert own.run(text, real, machine.batch, [machine.member])[0][0] > legacy.run(text, real, machine.batch, [machine.member])[0][0]
-    assert gr.letters_back(g2.decode(text, own, real, machine), truth.plain) >= gr.letters_back(g2.decode(text, legacy, real, machine), truth.plain)
+    assert latin17.letters_back(g2.decode(text, own, real, machine), truth.plain) >= latin17.letters_back(g2.decode(text, legacy, real, machine), truth.plain)
 
 
 def test_a_q_inside_a_letter_unit_word_is_the_jump_or_a_piece_that_is_q_alone_under_q(world, page):
     real = g2.Wheel(world.real)
     machine = g2.Machine(BEFORE, g2.Member("line", "place", "next", 1, 0))
     reader = g2.Reader(world, anchor=True, qonly="q")
-    spans = reader.word_spans(frozenset({("o", "q", "d")}), real.cells(BEFORE, 1, gr.TOL, "q"), "letter")
+    spans = reader.word_spans(frozenset({("o", "q", "d")}), real.cells(BEFORE, 1, search_result.TOL, "q"), "letter")
     ends = {(a, b) for a, found in spans.starts.items() for b, _ in found}
     assert (1, 2) in ends and not any(a < 2 < b for a, b in ends)
-    legacy = g2.Reader(world, anchor=True).word_spans(frozenset({("o", "q", "d")}), real.cells(BEFORE, 1, gr.TOL), "letter")
+    legacy = g2.Reader(world, anchor=True).word_spans(frozenset({("o", "q", "d")}), real.cells(BEFORE, 1, search_result.TOL), "letter")
     assert not any(a <= 1 < b for a, found in legacy.starts.items() for b, _ in found)
-    plain = [(letter,) for letter in world.lm.letters_of(gr.PLANT_TEXT, 8 * page.size)]
-    lengths = [len(gr.Page.canonical(word)) for word in page.words]
+    plain = [(letter,) for letter in world.lm.letters_of(latin17.PLANT_TEXT, 8 * page.size)]
+    lengths = [len(readback.Page.canonical(word)) for word in page.words]
     log: list = []
     g2.write(page, real, machine, plain, lengths=lengths, pieces_log=log, anchor=True)
     written = g2.write(page, real, machine, plain, lengths=lengths, anchor=True, qonly="q")
-    text = page.with_lines(gr.laid_out(written, page))
+    text = page.with_lines(readback.laid_out(written, page))
     assert any(not piece for cut in log for piece in cut)
     assert reader.run(text, real, BEFORE, [machine.member])[0][0] > g2.Reader(world, anchor=True).run(text, real, BEFORE, [machine.member])[0][0]
 
@@ -172,8 +174,8 @@ def test_a_q_inside_a_letter_unit_word_is_the_jump_or_a_piece_that_is_q_alone_un
 @pytest.mark.parametrize("qonly", g2.QONLY)
 def test_wave_2_batches_write_under_qonly_bit_for_bit_on_the_wheel_of_wave_3(world, page, qonly):
     old, new = g2.Wheel(world.real), g3.Wheel3(world.real)
-    plain = [(letter,) for letter in world.lm.letters_of(gr.PLANT_TEXT, 8 * page.size)]
-    lengths = [len(gr.Page.canonical(w)) for w in page.words]
+    plain = [(letter,) for letter in world.lm.letters_of(latin17.PLANT_TEXT, 8 * page.size)]
+    lengths = [len(readback.Page.canonical(w)) for w in page.words]
     machine = g2.Machine(BEFORE, g2.Member("line", "place", "next", 1, 0))
     assert g2.write(page, old, machine, plain, lengths=lengths, anchor=True, qonly=qonly) == g3.write(page, new, machine, plain, lengths=lengths, anchor=True, qonly=qonly)
     members = list(g2.space_members("2aq", "T34"))[:6]
@@ -181,7 +183,7 @@ def test_wave_2_batches_write_under_qonly_bit_for_bit_on_the_wheel_of_wave_3(wor
     b = g3.Reader3(world, anchor=True, qonly=qonly).run(page, new, BEFORE, members)[0]
     assert a.tobytes() == b.tobytes()
     batch = g3.with_step(BEFORE, "icount", "i", "state", 1, 0)
-    cells = new.cells(batch, 1, gr.TOL, qonly)
+    cells = new.cells(batch, 1, search_result.TOL, qonly)
     for sigma, offset in q_alone_cells(old, BEFORE):
         piece, _ = new.written(batch, 1, sigma, offset, qonly)
         assert piece == ("q",) if qonly == "q" else piece == ("o",)

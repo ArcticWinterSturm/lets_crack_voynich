@@ -74,7 +74,7 @@ import time
 import random
 import argparse
 import numpy as np
-import geo_readback as gr
+from box.plaintext import latin17
 import geo_readback2 as g2
 import icount_instruction as ic
 
@@ -457,7 +457,7 @@ def probe() -> None:
     hand = manuscript_text(sources.pages(hands="2"))
     pairs = Pairs.of(hand)
     shim = ic.Shim([t.canon for _, lines in hand for line in lines for t in line if t])
-    letters = gr.LatinModel.letters_of(gr.PLANT_TEXT, 40_000, skip=2000)
+    letters = latin17.LatinModel.letters_of(latin17.PLANT_TEXT, 40_000, skip=2000)
     for group in ("q", "sh", "so"):
         share = group_share(pairs, group)
         target = target_units(group)
@@ -550,7 +550,7 @@ def main() -> None:
         runs[group].manuscript("f66r (hand 5, paper blocks)", jump_data(f66r, placer, group), verdict=False)
     progress.advance(1, "f66r")
 
-    letters = gr.LatinModel.letters_of(gr.PLANT_TEXT, 40_000, skip=2000)
+    letters = latin17.LatinModel.letters_of(latin17.PLANT_TEXT, 40_000, skip=2000)
     targets = {g: target_units(g) for g in GROUPS}
     print("  plant targets (wave 2's ring 1 cells): " + "; ".join(f"{g} {'.'.join(t)}" for g, t in targets.items()))
     for h in HANDS:

@@ -25,7 +25,7 @@ import math
 import random
 import argparse
 import numpy as np
-import geo_readback as geo
+from box.wheel import readback
 import wheel_vm_power as power
 from box import control
 from box import sources
@@ -43,7 +43,7 @@ def main() -> None:
     if first["script sha256"] != script_sha:
         raise ValueError(f"the shards ran wheel_vm_power.py {first['script sha256'][:12]}, this one is {script_sha[:12]}: the draws cannot be redrawn")
 
-    base = geo.Page.of_f66r()
+    base = readback.Page.of_f66r()
     run_box = control.Control("wheel_vm_power", power.RULE, power.measure, seed=0, script=power.__file__)
     print(run_box.header(sources.banner(*base.provenance)))
     print(f"\nmerge: {len(draws)} complete draws from {len(args.inputs)} inputs; the shards' rule, script and measure sha256 equal this registration's")
@@ -52,7 +52,7 @@ def main() -> None:
     if not draws:
         raise ValueError("no complete draw")
 
-    world = geo.World.build()
+    world = readback.World.build()
     rows, readings = [], []
     for (phase, seed), shards in sorted(draws.items()):
         row, beside = measure_draw(world, base, run_box, phase, seed, shards)
@@ -123,7 +123,7 @@ def read_record(path: Path) -> dict:
     return record
 
 
-def measure_draw(world: geo.World, base: geo.Page, run_box: control.Control, phase: str, seed: int, shards: list[dict]) -> tuple[dict, list[str]]:
+def measure_draw(world: readback.World, base: readback.Page, run_box: control.Control, phase: str, seed: int, shards: list[dict]) -> tuple[dict, list[str]]:
     """
     One draw redrawn, its shards' ranks put together, read back and measured.
 

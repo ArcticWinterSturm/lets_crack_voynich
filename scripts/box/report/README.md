@@ -57,12 +57,14 @@ Rychlost a zbývající čas jsou z práce tohoto běhu (od spuštění procesu,
 
 `tests/box/test_report_only_door.py` projde `scripts/*.py` (bez `scripts/box/`) a shodí test, když skript má vlastní `class Progress` nebo sám volá `put_status(` (`box.job.put_status`, `api.put_status`, vlastní pomocník). Dnešní výjimky stojí v `tests/box/report_allowlist.txt` s důvodem a datem a seznam smí jen ubývat: nový skript na seznam nejde, výjimka, jejíž skript už průběh hlásí přes krabičku, test shodí taky a smaže se.
 
-Výjimky 26. 10.: `geo_readback.py` (zamčený, merge vlny 1 kontroluje sha skriptu; `label_readback.py` jede přes jeho `Progress`), převést po sloučení vlny 1 a popisků; skripty živých rodin (`reads` v `docs/distributed/rodiny/rodiny.toml` nebo běží v poolu): `kostra_fingerprints.py` (sdílený stav všech pater kostry), `kostra_sieve.py`, `lamac_hruba.py`, `lamac_verdict.py`, `sieve_pool.py`, `sieve_survivor_read.py`, `solver_kolo.py`; `lamac.py` je transport, přes který krabička píše (a `Job.status` žíhacích lamačů).
+Výjimky 26. 10.: skripty živých rodin (`reads` v `docs/distributed/rodiny/rodiny.toml` nebo běží v poolu): `kostra_fingerprints.py` (sdílený stav všech pater kostry), `kostra_sieve.py`, `lamac_hruba.py`, `lamac_verdict.py`, `sieve_pool.py`, `sieve_survivor_read.py`, `solver_kolo.py`; `lamac.py` (`Job.status` žíhacích lamačů).
+
+Starý průběh vlny 1 (`Progress` z `geo_readback.py`, hlava `part k/n …  NN%  … left N min`) stojí od fáze 1b refaktoringu v `box/report/legacy.py` a píše přes `box.job.put_status`; hlásí přes něj ještě `label_readback.py` a `wheel_vm.py` (`Progress(None, 0)` = jen stderr). Rohatka `box/` neprochází, převod na `report.Progress` patří do fáze 2.
 
 Převedeno 26. 10.: `box_bundle_probe.py`, `cipher_units_slots.py`, `sieve_grammar.py` (pilot značky), `lamac_f66r.py`, `lamac_solver.py`, `lamac_sito.py`, `sito_stateful.py`.
 
 ## Dashboard
 
-`lamac_view.PROGRESS` bere rychlost jako volitelnou a jednotku jako libovolné slovo, takže čte i hlavy bez rychlosti (`geo_readback.Progress`: `NN%  … left N min`, `sieve_survivor_read`: `NN%  left N min`); `row.speed` je pak `None`.
+`lamac_view.PROGRESS` bere rychlost jako volitelnou a jednotku jako libovolné slovo, takže čte i hlavy bez rychlosti (`box.report.legacy.Progress`: `NN%  … left N min`, `sieve_survivor_read`: `NN%  left N min`); `row.speed` je pak `None`.
 
 Testy: `tests/box/test_report_progress.py` (hlava proti `lamac_view.PROGRESS`, 20 s, `job_name`, kadence checkpointu, skutečný SIGTERM → checkpoint a `STOPPED`), `tests/box/test_report_only_door.py` (rohatka).

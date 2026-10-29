@@ -37,7 +37,8 @@ import sys
 import json
 import argparse
 import numpy as np
-import geo_readback as gr
+from box.score import search_result
+from box.wheel import readback
 from pathlib import Path
 
 from box import control
@@ -47,9 +48,9 @@ TIMM_SHARE = 0.01
 TEXTS = ("plant", "plant2", "plantF5", "timm", "manuscript")
 UNREADABLE = "glyph"
 TRUE_MACHINES = {
-    "plant": gr.Machine(gr.Batch("letter", "thread", "after", "none"), gr.Member("12|34", "line", "place", "next", 1)),
-    "plantF5": gr.Machine(gr.Batch("letter", "thread", "after", "none"), gr.Member("12|34", "line", "place", "next", 1)),
-    "plant2": gr.Machine(gr.Batch("verbose", "thread", "after", "letter"), gr.Member("1|2|34", "line", "ring4", "reset", -1)),
+    "plant": readback.Machine(readback.Batch("letter", "thread", "after", "none"), readback.Member("12|34", "line", "place", "next", 1)),
+    "plantF5": readback.Machine(readback.Batch("letter", "thread", "after", "none"), readback.Member("12|34", "line", "place", "next", 1)),
+    "plant2": readback.Machine(readback.Batch("verbose", "thread", "after", "letter"), readback.Member("1|2|34", "line", "ring4", "reset", -1)),
 }
 RULE = control.Rule(
     holds="above floor > 0",
@@ -74,8 +75,8 @@ def main() -> None:
         raise ValueError(f"checkpoints of {len(registrations)} registrations: {registrations}")
     found = gather(records)
     units = sorted({unit for unit, _ in found})
-    run = control.Control("geo_readback_floor", RULE, measure, seed=gr.SEED, script=__file__)
-    print(run.header(f"geo_readback-style checkpoints, registration {registrations.pop()}, {len(records)} files; units {units}; machines {len(gr.MACHINES)}, readable {int(readable().sum())}; floor margin {args.margin} bits"))
+    run = control.Control("geo_readback_floor", RULE, measure, seed=readback.SEED, script=__file__)
+    print(run.header(f"geo_readback-style checkpoints, registration {registrations.pop()}, {len(records)} files; units {units}; machines {len(readback.MACHINES)}, readable {int(readable().sum())}; floor margin {args.margin} bits"))
     for unit in units:
         floor = float("nan")
         if (unit, "timm") in found:
@@ -87,7 +88,7 @@ def main() -> None:
                 continue
             data = (found[(unit, name)], TRUE_MACHINES.get(name), floor, args.margin)
             row = run.manuscript(unit, data) if name == "manuscript" else run.candidate(name, unit, data)
-            print(f"\n{unit} {name}: " + ", ".join(f"{k} {gr.fmt(v) if isinstance(v, float) else v}" for k, v in row.values.items()))
+            print(f"\n{unit} {name}: " + ", ".join(f"{k} {search_result.fmt(v) if isinstance(v, float) else v}" for k, v in row.values.items()))
             print(top_table(found[(unit, name)], TRUE_MACHINES.get(name)))
         for name in ("plant", "manuscript"):
             if (unit, name) in found:
@@ -103,7 +104,7 @@ def gather(records: list[dict]) -> dict[tuple[str, str], dict]:
         slot = found.setdefault((unit, record["text"]), {})
         for search, got in record["searches"].items():
             family, _, _ = search.partition(":")
-            scores = gr.decode_array(got["scores"])
+            scores = readback.decode_array(got["scores"])
             if family == "real":
                 slot["real"] = scores
             else:
@@ -118,18 +119,18 @@ def gather(records: list[dict]) -> dict[tuple[str, str], dict]:
 
 
 def readable() -> np.ndarray:
-    return np.array([m.batch.piece != UNREADABLE for m in gr.MACHINES])
+    return np.array([m.batch.piece != UNREADABLE for m in readback.MACHINES])
 
 
 def measure(data, rng) -> dict[str, object]:
     found, truth, floor, margin = data
     mask = readable()
     real = found["real"][mask]
-    machines = [m for m, keep in zip(gr.MACHINES, mask) if keep]
+    machines = [m for m, keep in zip(readback.MACHINES, mask) if keep]
     out: dict[str, object] = {}
     margins = []
-    for family in [f for f in gr.FAMILIES if f in found]:
-        stats = gr.statistic(real, found[family][:, mask])
+    for family in [f for f in readback.FAMILIES if f in found]:
+        stats = readback.statistic(real, found[family][:, mask])
         out[f"G {family}"] = stats["G"]
         out[f"null G max {family}"] = stats["null G max"]
         margins.append(stats["margin"])
@@ -147,10 +148,10 @@ def measure(data, rng) -> dict[str, object]:
 
 
 ONE_WORD_LINES = False
-WORD_CLASS = frozenset(("none", *gr.WORD_STEPS))
+WORD_CLASS = frozenset(("none", *readback.WORD_STEPS))
 
 
-def equivalent_step(a: gr.Machine, b: gr.Machine) -> bool:
+def equivalent_step(a: readback.Machine, b: readback.Machine) -> bool:
     """On texts of one word per line (labels) a step taken after every word cannot act: those steps are one class."""
     same_rest = (a.batch.unit, a.batch.shape, a.batch.piece, a.member.discs, a.member.setting, a.member.rule, a.member.direction) == (b.batch.unit, b.batch.shape, b.batch.piece, b.member.discs, b.member.setting, b.member.rule, b.member.direction)
     return ONE_WORD_LINES and a != b and a.batch.step in WORD_CLASS and b.batch.step in WORD_CLASS and same_rest
@@ -160,19 +161,19 @@ def measure_unreadable(data, rng) -> dict[str, object]:
     found, _, _, _ = data
     mask = ~readable()
     wheel = found["real"][mask] - found["wheel"][:, mask].mean(0)
-    stats = gr.statistic(found["real"][mask], found["wheel"][:, mask])
-    machines = [m for m, keep in zip(gr.MACHINES, mask) if keep]
+    stats = readback.statistic(found["real"][mask], found["wheel"][:, mask])
+    machines = [m for m, keep in zip(readback.MACHINES, mask) if keep]
     return {"G": stats["G"], "excess": stats["margin"], "best": machines[int(wheel.argmax())].describe()}
 
 
-def same_but_unit(a: gr.Machine, b: gr.Machine) -> bool:
+def same_but_unit(a: readback.Machine, b: readback.Machine) -> bool:
     steps_agree = a.batch.step == b.batch.step or (ONE_WORD_LINES and a.batch.step in WORD_CLASS and b.batch.step in WORD_CLASS)
     return steps_agree and (a.batch.shape, a.batch.piece, a.member) == (b.batch.shape, b.batch.piece, b.member)
 
 
-def top_table(found: dict, truth: gr.Machine | None, n: int = 8) -> str:
+def top_table(found: dict, truth: readback.Machine | None, n: int = 8) -> str:
     mask = readable()
-    machines = [m for m, keep in zip(gr.MACHINES, mask) if keep]
+    machines = [m for m, keep in zip(readback.MACHINES, mask) if keep]
     wheel = found["real"][mask] - found["wheel"][:, mask].mean(0)
     order = np.argsort(-wheel)[:n]
     lines = ["  excess over the mean of the dealt wheels, readable machines:", f"  {'bits':>8}  machine"]

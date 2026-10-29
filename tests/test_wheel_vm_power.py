@@ -14,7 +14,8 @@ import pytest
 
 import lamac_queue
 import wheel_vm as vm
-import geo_readback as geo
+from box.plaintext import latin17
+from box.wheel import readback
 import wheel_vm_power as power
 import wheel_vm_power_merge as merge
 from box import report
@@ -33,8 +34,8 @@ def world():
     bigram /= bigram.sum(1, keepdims=True)
     unigram = rng.random(17) + 0.05
     unigram /= unigram.sum()
-    lm = geo.LatinModel(np.log2(unigram), np.log2(bigram), ((1, 0.2), (2, 0.3), (3, 0.3), (5, 0.2)), 1000, 1)
-    return geo.World(lm, Flat(), geo.WheelTable.real(), None)
+    lm = latin17.LatinModel(np.log2(unigram), np.log2(bigram), ((1, 0.2), (2, 0.3), (3, 0.3), (5, 0.2)), 1000, 1)
+    return readback.World(lm, Flat(), readback.WheelTable.real(), None)
 
 
 def test_the_lines_after_the_model_stopped_reading():
@@ -126,10 +127,10 @@ def test_the_merge_puts_the_shards_of_a_draw_together_and_refuses_another_rule(t
 def test_the_plain_text_is_what_the_latin_model_never_read():
     seen = 0
     for text in power.sources.corpora.texts("latin"):
-        whole = sum(len(geo.fold("".join(w))) for w in power.sources.corpora.words("latin", tokenizer="model", only=text.name))
-        if text.name != geo.PLANT_TEXT:
+        whole = sum(len(latin17.fold("".join(w))) for w in power.sources.corpora.words("latin", tokenizer="model", only=text.name))
+        if text.name != latin17.PLANT_TEXT:
             seen += whole - sum(map(len, power.unseen_lines(text.name)))
-    assert seen == geo.LatinModel.trained(geo.PLANT_TEXT).letters
+    assert seen == latin17.LatinModel.trained(latin17.PLANT_TEXT).letters
 
     name, line, plain = power.draw_plain(random.Random(3))
     assert len(plain) == power.PLAIN_LETTERS
@@ -138,7 +139,7 @@ def test_the_plain_text_is_what_the_latin_model_never_read():
 
 @pytest.mark.integration
 def test_the_search_resumes_from_its_checkpoint_and_the_cipher_reads_back(world):
-    page = geo.Page.of_f66r()
+    page = readback.Page.of_f66r()
     pool = power.live_programs("A")
     rng = random.Random(5)
     axes = pool[321]
@@ -146,7 +147,7 @@ def test_the_search_resumes_from_its_checkpoint_and_the_cipher_reads_back(world)
     setting = power.Setting(rng.randrange(17), [rng.randrange(68) for _ in page.lines], [rng.randrange(1, 4) for _ in page.words])
     written, taken = power.encrypt(world, page, axes, setting, plain, rng, control.PlantSpec(phi=0.0, errors=0.0, foreign=0.0))
     programs = [axes, pool[0], pool[5000]]
-    draw = power.Draw("A", "t", 0, plain, axes, setting, written, taken, programs, page.with_lines(geo.laid_out(written, page)), [])
+    draw = power.Draw("A", "t", 0, plain, axes, setting, written, taken, programs, page.with_lines(readback.laid_out(written, page)), [])
 
     ranked = {"1": [-1e9, 0.0, 0.0, [0, 0, 0, 0], [0] * len(page.lines)]}
     power.search(world, draw, ranked, report.Progress(None, total=2, done=1), [1, 2])

@@ -66,7 +66,8 @@ import numpy as np
 import e_state_mark as esm
 import i_state_mark as ism
 import f66r_column_e as fce
-import geo_readback as geo
+from box.plaintext import latin17
+from box.wheel import readback
 
 from box import control
 from box import sources
@@ -128,13 +129,13 @@ RULE = control.Rule(
 class Writer:
     """One wave-1 machine as far as writing goes: the batch, the direction of the alphabet, the sense of the discs."""
 
-    batch: geo.Batch
+    batch: readback.Batch
     direction: int
     discs: str
 
     @property
-    def machine(self) -> geo.Machine:
-        return geo.Machine(self.batch, geo.Member(self.discs, "line", "place", "next", self.direction))
+    def machine(self) -> readback.Machine:
+        return readback.Machine(self.batch, readback.Member(self.discs, "line", "place", "next", self.direction))
 
     def describe(self) -> str:
         b = self.batch
@@ -163,20 +164,20 @@ class Fixed:
 
 def writers() -> list[Writer]:
     out = []
-    for unit in geo.UNITS_IN:
+    for unit in readback.UNITS_IN:
         for shape in SHAPES:
-            for piece in geo.PIECES:
-                for step in geo.STEPS:
-                    batch = geo.Batch(unit, shape, piece, step)
-                    for direction in geo.DIRECTIONS:
-                        for discs in geo.DISCS if step != "none" else ("12|34",):
+            for piece in readback.PIECES:
+                for step in readback.STEPS:
+                    batch = readback.Batch(unit, shape, piece, step)
+                    for direction in readback.DIRECTIONS:
+                        for discs in readback.DISCS if step != "none" else ("12|34",):
                             out.append(Writer(batch, direction, discs))
     return out
 
 
 def settings(rng: random.Random) -> tuple[list[tuple[int, int]], list[tuple[int, int]]]:
-    beak = [(s, 0) for s in range(geo.NPOS)]
-    every = [(s, o) for s in range(geo.NPOS) for o in range(geo.NPLACE)]
+    beak = [(s, 0) for s in range(readback.NPOS)]
+    every = [(s, o) for s in range(readback.NPOS) for o in range(latin17.NPLACE)]
     return beak, rng.sample(every, PAIR_SETTINGS)
 
 
@@ -184,7 +185,7 @@ def latin_stream(letters: int) -> list[int]:
     """Folded Latin letters from the period's Latin texts in order, long enough for every chunk."""
     out: list[int] = []
     for text in sources.corpora.texts("latin"):
-        out += geo.LatinModel.letters_of(text.name, 80_000)
+        out += latin17.LatinModel.letters_of(text.name, 80_000)
         if len(out) >= letters:
             return out[:letters]
     raise ValueError(f"the Latin texts hold {len(out)} letters, {letters} needed")
@@ -237,7 +238,7 @@ def page_means(tokens: list[Token]) -> dict[object, float]:
 
 @dataclass
 class Shared:
-    table: geo.WheelTable
+    table: readback.WheelTable
     chunks: list[list[int]]
     lengths: list[list[int]]
     beak: list[tuple[int, int]]
@@ -249,17 +250,17 @@ SHARED: Shared | None = None
 
 def cache_writer() -> None:
     """forward calls geo_readback.letter_output by its module name; a cached copy of the same function, this process only."""
-    if not hasattr(geo.letter_output, "cache_info"):
-        geo.letter_output = functools.lru_cache(maxsize=None)(geo.letter_output)
+    if not hasattr(readback.letter_output, "cache_info"):
+        readback.letter_output = functools.lru_cache(maxsize=None)(readback.letter_output)
 
 
-def write(writer: Writer, table: geo.WheelTable, sigma: int, origin: int, chunk: list[int], lengths: list[int]) -> list[str]:
+def write(writer: Writer, table: readback.WheelTable, sigma: int, origin: int, chunk: list[int], lengths: list[int]) -> list[str]:
     """The machine writing one page at one setting: the cipher words as joined unit strings."""
     machine = writer.machine
     if writer.batch.unit == "verbose":
-        words = geo.forward(Fixed(sigma, origin, len(lengths)), table, machine, [(letter,) for letter in chunk[: len(lengths)]])
+        words = readback.forward(Fixed(sigma, origin, len(lengths)), table, machine, [(letter,) for letter in chunk[: len(lengths)]])
     else:
-        words = geo.forward(Fixed(sigma, origin, len(lengths)), table, machine, [(letter,) for letter in chunk], lengths=lengths)
+        words = readback.forward(Fixed(sigma, origin, len(lengths)), table, machine, [(letter,) for letter in chunk], lengths=lengths)
     return ["".join(word) for word in words]
 
 
@@ -289,7 +290,7 @@ def measure_writer(writer: Writer) -> dict:
     beak = {k: write(writer, s.table, sigma, origin, s.chunks[k], s.lengths[k]) for k, (sigma, origin) in enumerate(s.beak)}
     offset = len(s.beak)
     pair = {k: write(writer, s.table, sigma, origin, s.chunks[offset + k], s.lengths[offset + k]) for k, (sigma, origin) in enumerate(s.pair)}
-    place = {k: beak[k] for k in range(geo.NPLACE)}
+    place = {k: beak[k] for k in range(latin17.NPLACE)}
     e_tok = tokens_of_pages(beak)[0]
     mu = page_means(e_tok)
     return {
@@ -297,7 +298,7 @@ def measure_writer(writer: Writer) -> dict:
         "beak": grid_sigmas(beak),
         "place": grid_sigmas(place),
         "pair": grid_sigmas(pair),
-        "mu": np.array([mu[k] for k in range(geo.NPOS)]),
+        "mu": np.array([mu[k] for k in range(readback.NPOS)]),
         "units per word": statistics.fmean(len(w) for words in beak.values() for w in words),
     }
 
@@ -344,15 +345,15 @@ def step_measure(data, rng: random.Random) -> dict:
     xs, mu, truth = data
     xs = np.asarray(xs, dtype=float)
     est = invert(xs, mu)
-    real = float(circular(est[1:], est[:-1], geo.NPOS).mean())
+    real = float(circular(est[1:], est[:-1], readback.NPOS).mean())
     nrng = np.random.default_rng(rng.randrange(2**32))
-    nulls = np.array([float(circular(p[1:], p[:-1], geo.NPOS).mean()) for p in (nrng.permutation(est) for _ in range(NULL_DRAWS))])
+    nulls = np.array([float(circular(p[1:], p[:-1], readback.NPOS).mean()) for p in (nrng.permutation(est) for _ in range(NULL_DRAWS))])
     mean, sd = float(nulls.mean()), float(nulls.std(ddof=1))
     out = {"pages": len(xs), "step": real, "null mean": mean, "null sd": sd, "excess": mean - real, "z": (mean - real) / sd if sd else math.nan, "rec": math.nan, "rz": math.nan}
     if truth is not None:
         truth = np.asarray(truth)
-        rec = float(circular(est, truth, geo.NPOS).mean())
-        rnull = np.array([float(circular(est, nrng.permutation(truth), geo.NPOS).mean()) for _ in range(NULL_DRAWS)])
+        rec = float(circular(est, truth, readback.NPOS).mean())
+        rnull = np.array([float(circular(est, nrng.permutation(truth), readback.NPOS).mean()) for _ in range(NULL_DRAWS)])
         rsd = float(rnull.std(ddof=1))
         out.update({"rec": rec, "rz": (float(rnull.mean()) - rec) / rsd if rsd else math.nan})
     return out
@@ -369,7 +370,7 @@ def hand_pages(tokens: list[Token]) -> tuple[list[str], np.ndarray]:
     return kept, np.array([means[p] for p in kept])
 
 
-def plant_pages(writer: Writer, table: geo.WheelTable, walk: list[int], sizes: list[int], stream: list[int], lengths: list[int], rng: random.Random) -> np.ndarray:
+def plant_pages(writer: Writer, table: readback.WheelTable, walk: list[int], sizes: list[int], stream: list[int], lengths: list[int], rng: random.Random) -> np.ndarray:
     """Hand-shaped pages written at the given settings, each with a Latin chunk from a random place; their mean e excess."""
     pages, lat = {}, 0
     for p, (sigma, size) in enumerate(zip(walk, sizes)):
@@ -391,13 +392,13 @@ def hand_sizes(tokens: list[Token], pages: list[str]) -> list[int]:
 
 
 def walk_of(n: int, rng: random.Random) -> list[int]:
-    out = [rng.randrange(geo.NPOS)]
+    out = [rng.randrange(readback.NPOS)]
     for _ in range(n - 1):
-        out.append((out[-1] + rng.randint(-2, 2)) % geo.NPOS)
+        out.append((out[-1] + rng.randint(-2, 2)) % readback.NPOS)
     return out
 
 
-def f66r_step(mu: np.ndarray, table: geo.WheelTable, rng: random.Random) -> dict:
+def f66r_step(mu: np.ndarray, table: readback.WheelTable, rng: random.Random) -> dict:
     """(b): the setting of every sign group of f66r from its e excess against the sign's place (17 places)."""
     signed = fce.f66r_signed_lines()
     base = fce.baseline(sources.pages(language=fce.language_of("f66r")), fce.VARIABLES["e"])
@@ -405,18 +406,18 @@ def f66r_step(mu: np.ndarray, table: geo.WheelTable, rng: random.Random) -> dict
     groups: dict[str, list[float]] = {}
     for line in lines:
         x = fce.excess(line, base)
-        place = table.place_of(geo.mark_key(line.sign))
+        place = table.place_of(readback.mark_key(line.sign))
         if not math.isnan(x) and place is not None:
             groups.setdefault(line.sign, []).append(x)
     signs = [s for s, xs in groups.items() if len(xs) >= fce.MIN_LINES]
     if len(signs) < 3:
         return {"signs": len(signs), "dist": math.nan, "z": math.nan}
     xs = np.array([statistics.fmean(groups[s]) for s in signs])
-    places = np.array([table.place_of(geo.mark_key(s)) for s in signs])
-    est = invert(xs, mu[: geo.NPLACE]) % geo.NPLACE
-    real = float(circular(est, places, geo.NPLACE).mean())
+    places = np.array([table.place_of(readback.mark_key(s)) for s in signs])
+    est = invert(xs, mu[: latin17.NPLACE]) % latin17.NPLACE
+    real = float(circular(est, places, latin17.NPLACE).mean())
     nrng = np.random.default_rng(rng.randrange(2**32))
-    nulls = np.array([float(circular(est, nrng.permutation(places), geo.NPLACE).mean()) for _ in range(NULL_DRAWS)])
+    nulls = np.array([float(circular(est, nrng.permutation(places), latin17.NPLACE).mean()) for _ in range(NULL_DRAWS)])
     sd = float(nulls.std(ddof=1))
     return {"signs": len(signs), "dist": real, "z": (float(nulls.mean()) - real) / sd if sd else math.nan}
 
@@ -443,7 +444,7 @@ def main() -> None:
         found = sorted({(g.text, i_raw(g.text)) for g in sources.wheel.glyphs(ring) if ism.FAMILY.search(g.text)})
         print(f"  ring {ring}: " + ", ".join(f"{t} ({n})" for t, n in found))
 
-    table = geo.WheelTable.real()
+    table = readback.WheelTable.real()
     assert np.array_equal(table.lines("ruler")[0], table.lines("thread")[0]), "ruler writes as thread"
     beak, pair = settings(rng)
     lengths_all = hand_lengths()
@@ -460,7 +461,7 @@ def main() -> None:
         pos += n
     SHARED = Shared(table, chunks, lengths, beak, pair)
     machines = writers()
-    print(f"\nSTEP 1: {len(machines)} writing machines (wave 1: unit {len(geo.UNITS_IN)} x shape {len(SHAPES)} (ruler = thread) x piece {len(geo.PIECES)} x step {len(geo.STEPS)} x direction 2 x discs 2, step none once), settings: beak {len(beak)}, place {geo.NPLACE}, pair {len(pair)}; {WORDS} words a setting, Latin {pos} letters")
+    print(f"\nSTEP 1: {len(machines)} writing machines (wave 1: unit {len(readback.UNITS_IN)} x shape {len(SHAPES)} (ruler = thread) x piece {len(readback.PIECES)} x step {len(readback.STEPS)} x direction 2 x discs 2, step none once), settings: beak {len(beak)}, place {latin17.NPLACE}, pair {len(pair)}; {WORDS} words a setting, Latin {pos} letters")
 
     results = []
     started = time.time()
@@ -487,7 +488,7 @@ def report_step1(results: list[dict], ms: dict) -> None:
     print("\n" + "=" * 110 + "\nSTEP 1: SIGMA PER MACHINE (beak grid; median [min max] over direction and discs), against hands 2 / 3")
     print(f"  manuscript: e {fmt(ref['2']['e'])} / {fmt(ref['3']['e'])}  e raw {fmt(ref['2']['e raw'])} / {fmt(ref['3']['e raw'])}  i {fmt(ref['2']['i'])} / {fmt(ref['3']['i'])}  i raw {fmt(ref['2']['i raw'])} / {fmt(ref['3']['i raw'])}")
     print(f"  {'unit shape piece step':34}{'n':>3}{'sigma_e':>24}{'e raw':>24}{'sigma_i':>10}{'i raw':>24}{'e place':>10}{'e pair':>10}{'units/w':>9}")
-    by_batch: dict[geo.Batch, list[dict]] = {}
+    by_batch: dict[readback.Batch, list[dict]] = {}
     for r in results:
         by_batch.setdefault(r["writer"].batch, []).append(r)
 
@@ -507,7 +508,7 @@ def report_step1(results: list[dict], ms: dict) -> None:
     for label, key in (("e (given the skeleton), beak grid", ("beak", "e")), ("e, place grid", ("place", "e")), ("e, pair grid", ("pair", "e")), ("e raw, beak grid", ("beak", "e raw")), ("i (given the word), beak grid", ("beak", "i")), ("i raw, beak grid", ("beak", "i raw"))):
         print(f"  {label}")
         var = key[1]
-        for family, members in (("all", results), *((f"step {s}", [r for r in results if r["writer"].batch.step == s]) for s in geo.STEPS), *((f"unit {u}", [r for r in results if r["writer"].batch.unit == u]) for u in geo.UNITS_IN), *((f"piece {p}", [r for r in results if r["writer"].batch.piece == p]) for p in geo.PIECES)):
+        for family, members in (("all", results), *((f"step {s}", [r for r in results if r["writer"].batch.step == s]) for s in readback.STEPS), *((f"unit {u}", [r for r in results if r["writer"].batch.unit == u]) for u in readback.UNITS_IN), *((f"piece {p}", [r for r in results if r["writer"].batch.piece == p]) for p in readback.PIECES)):
             counts = {"under": 0, "in": 0, "over": 0, "nan": 0, "mixed": 0}
             for r in members:
                 words = {in_band(r[key[0]][var], ms[h][var]) for h in HANDS}
@@ -517,7 +518,7 @@ def report_step1(results: list[dict], ms: dict) -> None:
     print(f"  machines within the band in e AND i for hands 2 and 3 (beak grid): {len(both)} of {len(results)}")
 
 
-def step2(run: control.Control, gate: list[dict], ms: dict, table: geo.WheelTable, stream: list[int], lengths_all: list[int]) -> None:
+def step2(run: control.Control, gate: list[dict], ms: dict, table: readback.WheelTable, stream: list[int], lengths_all: list[int]) -> None:
     print("\n" + "=" * 110 + "\nSTEP 2: THE INVERSE (e alone)")
     hands = {h: hand_pages(manuscript_tokens(h)["e"]) for h in HANDS}
     for h, (pages, xs) in hands.items():
@@ -530,7 +531,7 @@ def step2(run: control.Control, gate: list[dict], ms: dict, table: geo.WheelTabl
             walk = walk_of(len(sizes), plant_rng)
             xs = plant_pages(r["writer"], table, walk, sizes, stream, lengths_all, plant_rng)
             run.candidate("plant walk", f"{r['writer'].describe()} #{rep}", (xs, r["mu"], walk))
-            spread = [plant_rng.randrange(geo.NPOS) for _ in sizes]
+            spread = [plant_rng.randrange(readback.NPOS) for _ in sizes]
             xs = plant_pages(r["writer"], table, spread, sizes, stream, lengths_all, plant_rng)
             run.candidate("plant random", f"{r['writer'].describe()} #{rep}", (xs, r["mu"], spread))
         print(f"  plants of {r['writer'].describe()} done", file=sys.stderr)

@@ -57,7 +57,7 @@ import sys
 import random
 import itertools
 import numpy as np
-import geo_readback as gr
+from box.plaintext import latin17
 import rosette_path_reverse as rp
 from collections import Counter
 from collections import defaultdict
@@ -94,7 +94,7 @@ RULE = control.Rule(
     changes=__doc__.split("Changes   ")[1].split("\nPrediction")[0],
 )
 ALPHABETS = np.array([(origin, direction) for direction in (1, -1) for origin in range(17)])
-SHORT_WORDS = {1: [gr.LETTERS17[i] for i in range(17)], 2: ["".join(p) for p in itertools.product(gr.LETTERS17, repeat=2)]}
+SHORT_WORDS = {1: [latin17.LETTERS17[i] for i in range(17)], 2: ["".join(p) for p in itertools.product(latin17.LETTERS17, repeat=2)]}
 
 
 def main() -> None:
@@ -170,13 +170,13 @@ def keep_best(nulls: list[Found], found: Found) -> None:
 
 
 def fold(word: str) -> tuple[int, ...]:
-    return tuple(gr.fold(word))
+    return tuple(latin17.fold(word))
 
 
 def letters_of(word: str) -> list[int]:
     """A candidate folded to the row letters; a short word (exhaustive list) is already in row letters."""
     if word in SHORT_WORDS[1] or word in SHORT_WORDS[2]:
-        return [gr.LETTERS17.index(x) for x in word]
+        return [latin17.LETTERS17.index(x) for x in word]
     return list(fold(word))
 
 
@@ -309,7 +309,7 @@ class Found:
     def eyes(self, name: str, wheel: rp.Wheel, settings: list[tuple[int, int]] | None = None, short: bool = False) -> str:
         n, (sigma, step, a) = self.best(settings)
         origin, direction = ALPHABETS[a]
-        lines = [f"\n== {name}: best setting sigma {sigma} step {STEP_LIST[step]} origin {gr.LETTERS17[origin]} dir {'cw' if direction == 1 else 'ccw'} writes {n} labels; settings writing 2+: {int((self.count >= 2).sum())}, 3+: {int((self.count >= 3).sum())}, 4+: {int((self.count >= 4).sum())}"]
+        lines = [f"\n== {name}: best setting sigma {sigma} step {STEP_LIST[step]} origin {latin17.LETTERS17[origin]} dir {'cw' if direction == 1 else 'ccw'} writes {n} labels; settings writing 2+: {int((self.count >= 2).sum())}, 3+: {int((self.count >= 3).sum())}, 4+: {int((self.count >= 4).sum())}"]
         by_group: dict[str, list[str]] = defaultdict(list)
         readings: dict[str, list[str]] = defaultdict(list)
         for i, (words, h) in self.hit.items():
@@ -355,7 +355,7 @@ def trace_pieces(wheel: rp.Wheel, seg: tuple, letters: list[int], sigma: int, of
         if fit is None:
             return None
         chosen.setdefault(text, fit[0])
-        out.append(f"{text}<-{'row' if fit[0].ring == 2 else 'ring ' + str(fit[0].ring)} {fit[0].angle:.0f}° place {fit[1] % 17 + 1}={gr.LETTERS17[letters[k]]}")
+        out.append(f"{text}<-{'row' if fit[0].ring == 2 else 'ring ' + str(fit[0].ring)} {fit[0].angle:.0f}° place {fit[1] % 17 + 1}={latin17.LETTERS17[letters[k]]}")
     return out
 
 
@@ -468,9 +468,9 @@ def roman(wheel: rp.Wheel, bits: np.ndarray, labels: list[Label], others: list[L
                 base = plaintexts(wheel, bits, label.segs[0], (sigma, step), cap=1000) if label.segs else []
                 got = set()
                 for word in base:
-                    places = [gr.LETTERS17.index(x) for x in word]
+                    places = [latin17.LETTERS17.index(x) for x in word]
                     for origin, direction in ALPHABETS:
-                        text = "".join(gr.LETTERS17[(direction * (q - origin)) % 17] for q in places)
+                        text = "".join(latin17.LETTERS17[(direction * (q - origin)) % 17] for q in places)
                         if ROMAN.match(text):
                             got.add(text)
                 settings += bool(got)
@@ -540,7 +540,7 @@ def plaintexts(wheel: rp.Wheel, bits: np.ndarray, seg: tuple, setting: tuple[int
         for (ks, _), letters in zip(allowed, choice):
             for k, letter in zip(ks, letters):
                 word[k] = int(letter)
-        out.append("".join(gr.LETTERS17[x] for x in word))
+        out.append("".join(latin17.LETTERS17[x] for x in word))
         if len(out) >= cap:
             break
     return out

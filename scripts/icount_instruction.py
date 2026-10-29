@@ -89,7 +89,7 @@ import argparse
 import itertools
 import numpy as np
 import e_state_mark as esm
-import geo_readback as gr
+from box.plaintext import latin17
 import geo_readback2 as g2
 
 from box import report
@@ -633,7 +633,7 @@ def probe() -> None:
     started = time.time()
     text = sources.pages(hands="2")
     fit = Fit()
-    letters = gr.LatinModel.letters_of(gr.PLANT_TEXT, 40_000, skip=2000)
+    letters = latin17.LatinModel.letters_of(latin17.PLANT_TEXT, 40_000, skip=2000)
     shim = Shim([w.readings()[0] for w in text.words() if w.readings()])
     rng = random.Random(SEED + 999)
     rows = {kind: placed(plant_tokens(write_plant(layout_of(text), kind, letters, shim, rng)), fit) for kind in ("step", "ring", "neg")}
@@ -711,7 +711,7 @@ def main() -> None:
         runs["ring"].manuscript(f"hand {h} S_dir (ending; sign)", data[h], measure=measure_dir, verdict=False)
         runs["ring"].manuscript(f"hand {h} S_dir rs_hook", placed(tokens_rs[h], fit, rs_hook=True), measure=measure_dir, verdict=False)
 
-    letters = gr.LatinModel.letters_of(gr.PLANT_TEXT, 40_000, skip=2000)
+    letters = latin17.LatinModel.letters_of(latin17.PLANT_TEXT, 40_000, skip=2000)
     for h in HANDS:
         shim = Shim([w.readings()[0] for w in texts[h].words() if w.readings()])
         layout = layout_of(texts[h])

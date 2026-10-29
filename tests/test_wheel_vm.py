@@ -13,7 +13,10 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
-import geo_readback as geo  # noqa: E402
+from box.plaintext import latin17  # noqa: E402
+from box.report import legacy  # noqa: E402
+from box.score import search_result  # noqa: E402
+from box.wheel import readback  # noqa: E402
 import geo_readback2 as g2  # noqa: E402
 import wheel_vm as vm  # noqa: E402
 
@@ -30,23 +33,23 @@ def world():
     bigram /= bigram.sum(1, keepdims=True)
     unigram = rng.random(17) + 0.05
     unigram /= unigram.sum()
-    lm = geo.LatinModel(np.log2(unigram), np.log2(bigram), ((1, 0.2), (2, 0.3), (3, 0.3), (5, 0.2)), 1000, 1)
-    return geo.World(lm, Flat(), geo.WheelTable.real(), None)
+    lm = latin17.LatinModel(np.log2(unigram), np.log2(bigram), ((1, 0.2), (2, 0.3), (3, 0.3), (5, 0.2)), 1000, 1)
+    return readback.World(lm, Flat(), readback.WheelTable.real(), None)
 
 
 @pytest.fixture(scope="module")
 def page():
-    return geo.Page.of_f66r()
+    return readback.Page.of_f66r()
 
 
 def test_one_batch_of_wave_1_scores_bit_for_bit(world, page):
-    batch = geo.Batch("letter", "thread", "after", "one")
-    ref = geo.Reader(world, geo.TOL, geo.Progress(None, 0))
+    batch = readback.Batch("letter", "thread", "after", "one")
+    ref = readback.Reader(world, search_result.TOL, legacy.Progress(None, 0))
     machine = vm.Machine(world, page, world.real, "letter", [vm.ViewSpec(3, "after", "thread").name], reader=ref)
     totals, explained = ref.run_batch(page, world.real, batch)
     for k in (0, 7, 30, 47):
-        member = geo.MEMBERS[k]
-        scale, expl = machine.score(machine.assemble(vm.wave1_program(geo.Machine(batch, member))), machine.keys(page.events(world.real, member)))
+        member = readback.MEMBERS[k]
+        scale, expl = machine.score(machine.assemble(vm.wave1_program(readback.Machine(batch, member))), machine.keys(page.events(world.real, member)))
         total = np.float64(0.0)
         for x in np.log2(scale):
             total += x
@@ -55,14 +58,14 @@ def test_one_batch_of_wave_1_scores_bit_for_bit(world, page):
 
 
 def test_decode_and_forward_match_geo_readback(world, page):
-    ref = geo.Reader(world, geo.TOL, geo.Progress(None, 0))
+    ref = readback.Reader(world, search_result.TOL, legacy.Progress(None, 0))
     mine = vm.Reader(world)
-    machine = geo.Machine(geo.Batch("letter", "ruler", "before", "wordlast"), geo.MEMBERS[13])
+    machine = readback.Machine(readback.Batch("letter", "ruler", "before", "wordlast"), readback.MEMBERS[13])
     mine.machines[(id(page), world.real.name, "letter")] = vm.Machine(world, page, world.real, "letter", [vm.ViewSpec(3, "before", "ruler").name], reader=ref)
-    assert mine.decode(page, world.real, machine) == geo.decode(page, ref, machine)
+    assert mine.decode(page, world.real, machine) == readback.decode(page, ref, machine)
     plain = [(k % 17,) for k in range(5 * page.size)]
-    lengths = [len(geo.Page.canonical(w)) for w in page.words]
-    assert mine.forward(page, world.real, machine, plain, lengths=lengths) == geo.forward(page, world.real, machine, plain, lengths=lengths)
+    lengths = [len(readback.Page.canonical(w)) for w in page.words]
+    assert mine.forward(page, world.real, machine, plain, lengths=lengths) == readback.forward(page, world.real, machine, plain, lengths=lengths)
 
 
 def test_software_fma_gives_the_hardware_numbers(world, page, monkeypatch):
@@ -108,17 +111,17 @@ def test_marker_graph_and_glyph_operations_write_what_they_read(world, page):
     plain = [rng.randrange(17) for _ in range(6 * page.size)]
     drawn = np.array([[rng.randrange(68), 0, 0, 0] for _ in page.lines])
     marks = [rng.randrange(1, 4) for _ in page.words]
-    lengths = [len(geo.Page.canonical(w)) for w in page.words]
+    lengths = [len(readback.Page.canonical(w)) for w in page.words]
     words, taken = writer.forward(program, writer.keys(page_in=[3, 0, 0, 0]), plain, lengths=lengths, setting=drawn, per_line=True, marks=marks)
     assert all(w[-1] in vm.A_FAMILY_N.values() for w in words)
-    reader = vm.Machine(world, page.with_lines(geo.laid_out(words, page)), world.real, "letter", views)
+    reader = vm.Machine(world, page.with_lines(readback.laid_out(words, page)), world.real, "letter", views)
     read, state = reader.decode(program, reader.keys(page_in=[3, 0, 0, 0]), drawn, per_line=True)
     truth, at = [], 0
     for k in taken:
         truth.append(tuple(plain[at : at + k]))
         at += k
-    chance = geo.letters_back(read, truth[7:] + truth[:7])
-    assert geo.letters_back(read, truth) > 2 * chance
+    chance = latin17.letters_back(read, truth[7:] + truth[:7])
+    assert latin17.letters_back(read, truth) > 2 * chance
     assert (state[:, 0] >= 0).mean() > 0.8
     regs = vm.Machine.registers(program, int(state[5, 1]))
     assert set(regs) == {"P", "R", "G"} and 0 <= regs["P"] < 68 and 0 <= regs["R"] < 3 and 0 <= regs["G"] < 4
@@ -144,16 +147,16 @@ def test_the_e_marker_writes_a_run_of_e_it_reads_as_the_count(world, page):
     plain = [rng.randrange(17) for _ in range(6 * page.size)]
     drawn = np.array([[rng.randrange(68), 0, 0, 0] for _ in page.lines])
     marks = [rng.randrange(1, 4) for _ in page.words]
-    lengths = [len(geo.Page.canonical(w)) for w in page.words]
+    lengths = [len(readback.Page.canonical(w)) for w in page.words]
     words, taken = writer.forward(program, writer.keys(page_in=[2, 0, 0, 0]), plain, lengths=lengths, setting=drawn, per_line=True, marks=marks)
     assert all(w[-c:] == ("e",) * c for w, c in zip(words, marks))
-    reader = vm.Machine(world, page.with_lines(geo.laid_out(words, page)), world.real, "letter", views)
+    reader = vm.Machine(world, page.with_lines(readback.laid_out(words, page)), world.real, "letter", views)
     read, _ = reader.decode(program, reader.keys(page_in=[2, 0, 0, 0]), drawn, per_line=True)
     truth, at = [], 0
     for k in taken:
         truth.append(tuple(plain[at : at + k]))
         at += k
-    assert geo.letters_back(read, truth) > 2 * geo.letters_back(read, truth[7:] + truth[:7])
+    assert latin17.letters_back(read, truth) > 2 * latin17.letters_back(read, truth[7:] + truth[:7])
 
 
 def test_the_search_modes_score_as_the_parity_mode(world, page):
@@ -174,7 +177,7 @@ def test_random_words_keep_the_lengths_and_the_units(page):
     assert sorted(u for w in dealt for u in w) == sorted(u for w in words for u in w)
     null = vm.random_words_page(page)
     assert [len(line) for line in null.lines] == [len(line) for line in page.lines]
-    assert [len(geo.Page.canonical(w)) for w in null.words] == [len(geo.Page.canonical(w)) for w in page.words]
+    assert [len(readback.Page.canonical(w)) for w in null.words] == [len(readback.Page.canonical(w)) for w in page.words]
 
 
 def test_floor_1_orders_by_the_excess_over_random_words(world, page):
@@ -208,9 +211,9 @@ def test_the_whole_run_marker_reads_no_more_than_the_shared_one(world, page):
     plain = [rng.randrange(17) for _ in range(6 * page.size)]
     drawn = np.array([[rng.randrange(68), 0, 0, 0] for _ in page.lines])
     marks = [rng.randrange(1, 4) for _ in page.words]
-    lengths = [len(geo.Page.canonical(w)) for w in page.words]
+    lengths = [len(readback.Page.canonical(w)) for w in page.words]
     words, taken = writer.forward(shared, writer.keys(page_in=[2, 0, 0, 0]), plain, lengths=lengths, setting=drawn, per_line=True, marks=marks)
-    reader = vm.Machine(world, page.with_lines(geo.laid_out(words, page)), world.real, "letter", views)
+    reader = vm.Machine(world, page.with_lines(readback.laid_out(words, page)), world.real, "letter", views)
     whole = reader.assemble("markrun whole\n" + vm.human_program(axes))
     assert "markrun whole" in vm.disassemble(whole, reader.names)
     settings = np.array([[b, 0, 0, 0] for b in range(0, 68, 4)])
@@ -222,7 +225,7 @@ def test_the_whole_run_marker_reads_no_more_than_the_shared_one(world, page):
     for k in taken:
         truth.append(tuple(plain[at : at + k]))
         at += k
-    assert geo.letters_back(read, truth) > 2 * geo.letters_back(read, truth[7:] + truth[:7])
+    assert latin17.letters_back(read, truth) > 2 * latin17.letters_back(read, truth[7:] + truth[:7])
 
 
 RING4 = {"discs": "12|34", "input": "ring4", "quarters": "none", "direction": 1, "counter": "glyph", "output": "ring1", "piece": "before", "shape": "thread", "step": "align word", "place16": "bench", "count": "e turn", "unit": "letter"}
@@ -238,7 +241,7 @@ def test_ring_4_has_two_holes_and_its_find_is_dead(world):
 def test_the_writer_refuses_a_letter_on_a_hole_of_ring_4_and_writes_the_others(world, page):
     writer = vm.Machine(world, page, world.real, "letter", vm.human_views("before", "thread"))
     program = writer.assemble(vm.human_program(RING4))
-    lengths = [len(geo.Page.canonical(w)) for w in page.words]
+    lengths = [len(readback.Page.canonical(w)) for w in page.words]
     drawn = np.array([[b % 68, 0, 0, 0] for b in range(0, 7 * len(page.lines), 7)])
     marks = [1 + k % 3 for k in range(page.size)]
     letters = [0, 1, 2, 3, 5, 6] * page.size
@@ -254,7 +257,7 @@ def test_the_writer_refuses_a_letter_on_a_hole_of_ring_4_and_writes_the_others(w
 def test_the_writer_refuses_a_free_marker_without_a_count(world, page):
     writer = vm.Machine(world, page, world.real, "letter", vm.human_views("before", "thread"))
     program = writer.assemble(vm.human_program(dict(RING4, input="row")))
-    lengths = [len(geo.Page.canonical(w)) for w in page.words]
+    lengths = [len(readback.Page.canonical(w)) for w in page.words]
     with pytest.raises(vm.Unwritable, match="its marker") as refused:
         writer.forward(program, writer.keys(page_in=[5, 0, 0, 0]), list(range(17)) * page.size, lengths=lengths, setting=np.zeros((len(page.lines), 4)), per_line=True)
     assert refused.value.code == -7 and refused.value.word == 0
@@ -269,7 +272,7 @@ def q_plant(world, page, axes, seed):
     rng = random.Random(seed)
     plain = [rng.randrange(17) for _ in range(6 * page.size)]
     drawn = np.array([[rng.randrange(68), 0, 0, 0] for _ in page.lines])
-    lengths = [len(geo.Page.canonical(w)) for w in page.words]
+    lengths = [len(readback.Page.canonical(w)) for w in page.words]
     words, taken = writer.forward(program, writer.keys(page_in=[4, 0, 0, 0]), plain, lengths=lengths, setting=drawn, per_line=True)
     truth, at = [], 0
     for k in taken:
@@ -282,7 +285,7 @@ def test_ring_1_turns_with_the_pointer_only_under_1_2_34(world):
     assert vm.ViewSpec.parse("r1.before.thread.turn").disc == 0 and vm.ViewSpec.parse("r1.before.thread").disc == 3
     assert "r1.before.thread.turn" in vm.human_program(dict(QWRITER, discs="1|2|34"))
     assert "r1.before.thread.turn" not in vm.human_program(QWRITER)
-    stand, turn = vm.View(vm.ViewSpec.parse("r1.before.thread"), world.real, geo.TOL), vm.View(vm.ViewSpec.parse("r1.before.thread.turn"), world.real, geo.TOL)
+    stand, turn = vm.View(vm.ViewSpec.parse("r1.before.thread"), world.real, search_result.TOL), vm.View(vm.ViewSpec.parse("r1.before.thread.turn"), world.real, search_result.TOL)
     assert stand.pick[: vm.NPOS] != turn.pick[: vm.NPOS] or stand.pick[5 * vm.NPOS : 6 * vm.NPOS] != turn.pick[5 * vm.NPOS : 6 * vm.NPOS]
     with pytest.raises(vm.VmError, match="only ring 1"):
         vm.ViewSpec.parse("r3.before.thread.turn")
@@ -302,7 +305,7 @@ def test_writes_q_is_what_the_writer_writes(world, page, axes, writes):
 def test_the_q_mask_keeps_the_true_program_and_cuts_one_that_cannot_write_q(world, page):
     words, taken, drawn = q_plant(world, page, QWRITER, 0)
     assert sum("q" in w for w in words) >= 3
-    cipher = page.with_lines(geo.laid_out(words, page))
+    cipher = page.with_lines(readback.laid_out(words, page))
     views = vm.human_views("before", "thread")
     plain_reader = vm.Machine(world, cipher, world.real, "letter", views)
     anchored = vm.Machine(world, cipher, world.real, "letter", views, q_anchor=True)
@@ -315,10 +318,10 @@ def test_the_q_mask_keeps_the_true_program_and_cuts_one_that_cannot_write_q(worl
     assert np.allclose(anchored.score(true, keys, settings, mode=3), lines, atol=1e-6, equal_nan=True)
     assert (at_drawn <= np.array([plain_reader.score(true, keys, settings, mode=2)[n, b] for n, (b, *_) in enumerate(drawn)]) + 1e-6).all()
     read, _ = anchored.decode(true, keys, drawn, per_line=True)
-    assert geo.letters_back(read, taken) > 2 * geo.letters_back(read, taken[7:] + taken[:7])
+    assert latin17.letters_back(read, taken) > 2 * latin17.letters_back(read, taken[7:] + taken[:7])
     blind = anchored.assemble(vm.human_program(dict(QWRITER, output="ring3")))
     cut = anchored.score(blind, keys, settings, mode=2).max(1)
-    q_lines = [n for n, line in enumerate(cipher.lines) if any("q" in geo.Page.canonical(cipher.words[t]) for t in range(cipher.line_start[n], cipher.line_start[n] + len(line)))]
+    q_lines = [n for n, line in enumerate(cipher.lines) if any("q" in readback.Page.canonical(cipher.words[t]) for t in range(cipher.line_start[n], cipher.line_start[n] + len(line)))]
     assert q_lines and np.isneginf(cut[q_lines]).all()
     assert np.isfinite(np.delete(cut, q_lines)).all()
 

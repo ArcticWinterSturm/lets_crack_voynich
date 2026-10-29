@@ -59,15 +59,17 @@ from collections import defaultdict
 
 import numpy as np
 import wheel_vm as vm
-import geo_readback as gr
+from box.plaintext import latin17
+from box.score import search_result
+from box.wheel import readback
 import geo_readback2 as g2
 
 from box import report
 from box import control
 from box import sources
 
-NPOS = gr.NPOS
-NPLACE = gr.NPLACE
+NPOS = readback.NPOS
+NPLACE = latin17.NPLACE
 QOKAR = "qokar"
 SEED = 2627
 FORWARD_SAMPLE = 40
@@ -106,7 +108,7 @@ def q_share() -> tuple[int, int, dict[str, tuple[int, int]], Counter]:
     return words, with_q, {h: (v[1], v[0]) for h, v in sorted(hands.items())}, first
 
 
-def qokar_geometry(table: gr.WheelTable) -> str:
+def qokar_geometry(table: readback.WheelTable) -> str:
     item = next(it for it in table.rings[1] if it.text == QOKAR)
     units = " ".join(f"{''.join(u.readings[0])} {u.start:.2f}-{u.end:.2f}" for u in item.units)
     rows = [k for k in range(NPOS) if (table.rowmid[k] - item.start) % 360 < (item.end - item.start) % 360]
@@ -119,11 +121,11 @@ def qokar_geometry(table: gr.WheelTable) -> str:
 
 def wave1_classes() -> list[Klass]:
     """Wave 1 writes a piece of ring 3, in verbose with ring 4's glyph in front (gr.WRITABLE): never ring 1."""
-    table = gr.WheelTable.real()
+    table = readback.WheelTable.real()
     ring3_q = any("q" in "".join(r) for item in table.rings[3] for u in item.units for r in u.readings)
-    if ring3_q or "q" in gr.WRITABLE:
+    if ring3_q or "q" in readback.WRITABLE:
         raise ValueError("wave 1 can write q: the table of rings changed")
-    out = Counter((m.batch.shape, m.batch.piece) for m in gr.MACHINES)
+    out = Counter((m.batch.shape, m.batch.piece) for m in readback.MACHINES)
     return [Klass("wave 1", ("ring 3 (+ ring 4 glyph)", shape, piece), n, 0) for (shape, piece), n in sorted(out.items())]
 
 
@@ -180,8 +182,8 @@ def human_rings(axes: dict) -> frozenset[str]:
     return frozenset(rings)
 
 
-def human_classes(table: gr.WheelTable, progress: report.Progress) -> tuple[list[Klass], dict]:
-    views = {(piece, shape): vm.View(vm.ViewSpec.parse(f"r1.{piece}.{shape}"), table, gr.TOL) for piece in vm.HUMAN_AXES["piece"] for shape in vm.HUMAN_AXES["shape"]}
+def human_classes(table: readback.WheelTable, progress: report.Progress) -> tuple[list[Klass], dict]:
+    views = {(piece, shape): vm.View(vm.ViewSpec.parse(f"r1.{piece}.{shape}"), table, search_result.TOL) for piece in vm.HUMAN_AXES["piece"] for shape in vm.HUMAN_AXES["shape"]}
     grouped: dict[tuple, list[int]] = defaultdict(lambda: [0, 0])
     cells_of: dict[tuple, np.ndarray] = {}
     for axes in vm.human_space():
@@ -205,14 +207,14 @@ def human_classes(table: gr.WheelTable, progress: report.Progress) -> tuple[list
 
 
 def latin_letters(n: int, rng: random.Random) -> list[int]:
-    letters = gr.fold("".join(w for line in sources.corpora.words("latin", only=gr.PLANT_TEXT) for w in line))
+    letters = latin17.fold("".join(w for line in sources.corpora.words("latin", only=latin17.PLANT_TEXT) for w in line))
     start = rng.randrange(len(letters) - n)
     return letters[start : start + n]
 
 
-def forward_wave2(wheel: g2.Wheel, page: gr.Page, rng: random.Random, progress: report.Progress) -> dict[str, list[int]]:
+def forward_wave2(wheel: g2.Wheel, page: readback.Page, rng: random.Random, progress: report.Progress) -> dict[str, list[int]]:
     """Known answer for wave 2: sampled machines written on f66r's words from Latin; [machines, with q, q words, words]."""
-    lengths = [len(gr.Page.canonical(w)) for w in page.words]
+    lengths = [len(readback.Page.canonical(w)) for w in page.words]
     out: dict[str, list[int]] = defaultdict(lambda: [0, 0, 0, 0])
     for space in g2.SPACES:
         batches = list(g2.space_batches(space))
@@ -234,9 +236,9 @@ def forward_wave2(wheel: g2.Wheel, page: gr.Page, rng: random.Random, progress: 
     return out
 
 
-def forward_human(world: gr.World, page: gr.Page, rng: random.Random, progress: report.Progress) -> dict[str, list[int]]:
+def forward_human(world: readback.World, page: readback.Page, rng: random.Random, progress: report.Progress) -> dict[str, list[int]]:
     """Known answer for the human space: sampled live programs on f66r's words, B random per line, markers random."""
-    lengths = [len(gr.Page.canonical(w)) for w in page.words]
+    lengths = [len(readback.Page.canonical(w)) for w in page.words]
     live = [a for a in vm.human_space() if not vm.dead(a)]
     machines: dict[tuple, vm.Machine] = {}
     by_status: dict[str, list[dict]] = defaultdict(list)
@@ -287,7 +289,7 @@ def summary(name: str, classes: list[Klass]) -> str:
 
 def writers(args: argparse.Namespace) -> None:
     rng = random.Random(SEED)
-    table = gr.WheelTable.real()
+    table = readback.WheelTable.real()
     wheel = g2.Wheel(table)
     words, with_q, hands, first = q_share()
     text = sources.pages()
@@ -335,8 +337,8 @@ def writers(args: argparse.Namespace) -> None:
     corrected = [Klass(k.family, k.key, k.machines, 0 if k.note else k.q_cells) for k in human]
     print(summary("human with ring 1 under 1|2|34 turning with rings 3-4 (wave 2's T2 geometry)", corrected))
     print()
-    world = gr.World.build()
-    page = gr.Page.of_f66r()
+    world = readback.World.build()
+    page = readback.Page.of_f66r()
     checks = {**forward_wave2(wheel, page, rng, progress), **forward_human(world, page, rng, progress)}
     print("Known answer (the writers on held-out Latin, f66r's word lengths, random members / beaks per line / markers):")
     print("  sample | machines run | machines that wrote q | q words | words")
@@ -418,8 +420,8 @@ def wave2_kins(wheel: g2.Wheel) -> tuple[list[Kin], Counter]:
     return out, coverage
 
 
-def human_kins(table: gr.WheelTable) -> tuple[list[Kin], Counter]:
-    views = {(piece, shape): vm.View(vm.ViewSpec.parse(f"r1.{piece}.{shape}"), table, gr.TOL) for piece in vm.HUMAN_AXES["piece"] for shape in vm.HUMAN_AXES["shape"]}
+def human_kins(table: readback.WheelTable) -> tuple[list[Kin], Counter]:
+    views = {(piece, shape): vm.View(vm.ViewSpec.parse(f"r1.{piece}.{shape}"), table, search_result.TOL) for piece in vm.HUMAN_AXES["piece"] for shape in vm.HUMAN_AXES["shape"]}
     out, coverage, cells_of = [], Counter(), {}
     for axes in vm.human_space():
         if vm.dead(axes) or "r1" not in human_rings(axes):
@@ -493,7 +495,7 @@ class Sieve:
         self.unit_verbose = np.array([k.unit == "verbose" for k in self.kins])
         self.by_cipher = {step: np.array([k.sense if k.cipher == step else 0 for k in self.kins], dtype=np.int64) for step in CIPHER_STEPS}
         self.cipher_kin = np.array([bool(k.cipher) for k in self.kins])
-        self.table = gr.WheelTable.real()
+        self.table = readback.WheelTable.real()
         self.parity = [k.parity for k in self.kins]
         self.types: dict[tuple, int] = {}
         self.feasible: list[np.ndarray] = []
@@ -565,7 +567,7 @@ class Sieve:
         written = min(readings, key=lambda r: (len(r), r))
         out = np.zeros(len(self.kins), dtype=np.int64)
         for step, sense in self.by_cipher.items():
-            out += sense * gr.word_move(step, written, 0, self.table)
+            out += sense * readback.word_move(step, written, 0, self.table)
         return out
 
 
@@ -621,18 +623,18 @@ def shuffled(lines: list[list[tuple]], rng: random.Random) -> list[list[tuple]]:
     return out
 
 
-def human_plant(world: gr.World, shape: list[list[tuple]], axes: dict, rng: random.Random, foreign: float) -> tuple[list[list[tuple]], list[int]]:
+def human_plant(world: readback.World, shape: list[list[tuple]], axes: dict, rng: random.Random, foreign: float) -> tuple[list[list[tuple]], list[int]]:
     """A plant written by wheel_vm's forward with a human program, B per line drawn, then box.control's scribe."""
     lines = [[frozenset({w[0]}) for w in line] for line in shape]
-    page = gr.Page(lines, list(range(len(lines))), ["o"] * len(lines), [[k] for k in range(len(lines))])
+    page = readback.Page(lines, list(range(len(lines))), ["o"] * len(lines), [[k] for k in range(len(lines))])
     machine = vm.Machine(world, page, world.real, axes["unit"], vm.human_views(axes["piece"], axes["shape"]))
     program = machine.assemble(vm.human_program(axes))
-    lengths = [len(gr.Page.canonical(w)) for w in page.words]
+    lengths = [len(readback.Page.canonical(w)) for w in page.words]
     beaks = [rng.randrange(NPOS) for _ in lines]
     setting = np.array([[b, 0, 0, 0] for b in beaks], dtype=np.int32)
     plain = latin_letters(4 * sum(lengths), rng)
     words, _ = machine.forward(program, machine.keys(page_in=[rng.randrange(NPLACE), 0, 0, 0]), plain, lengths=lengths, setting=setting, per_line=True, marks=[1] * len(lengths))
-    spec = control.PlantSpec(phi=0.0, errors=gr.ERR, foreign=foreign)
+    spec = control.PlantSpec(phi=0.0, errors=readback.ERR, foreign=foreign)
     written = [control.plant.scribe((), w, world.book, spec, rng) if w else w for w in words]
     out, at, made = [], 0, set()
     for n, line in enumerate(lines):
@@ -643,7 +645,7 @@ def human_plant(world: gr.World, shape: list[list[tuple]], axes: dict, rng: rand
     return out, beaks, made
 
 
-def wave2_plant(world: gr.World, wheel: g2.Wheel, shape: list[list[tuple]], batch: g2.Batch, rng: random.Random, foreign: float) -> tuple[list[list[tuple]], list[int]]:
+def wave2_plant(world: readback.World, wheel: g2.Wheel, shape: list[list[tuple]], batch: g2.Batch, rng: random.Random, foreign: float) -> tuple[list[list[tuple]], list[int]]:
     """
     A plant written by geo_readback2.write (the scribe inside, so the cipher-driven step sees the word as written):
     every line's sign drawn from the row's first quarter, rule place, line setting, so the pointer at a line's start
@@ -651,10 +653,10 @@ def wave2_plant(world: gr.World, wheel: g2.Wheel, shape: list[list[tuple]], batc
     """
     lines = [[frozenset({w[0]}) for w in line] for line in shape]
     signs = [rng.choice([k for k in wheel.table.rowkey[:NPLACE] if k and wheel.table.place_of(k) is not None]) for _ in lines]
-    page = gr.Page(lines, list(range(len(lines))), signs, [[k] for k in range(len(lines))])
+    page = readback.Page(lines, list(range(len(lines))), signs, [[k] for k in range(len(lines))])
     member = g2.Member("line", "place", "next", 1, rng.randrange(NPLACE))
-    lengths = [len(gr.Page.canonical(w)) for w in page.words]
-    spec = control.PlantSpec(phi=0.0, errors=gr.ERR, foreign=foreign)
+    lengths = [len(readback.Page.canonical(w)) for w in page.words]
+    spec = control.PlantSpec(phi=0.0, errors=readback.ERR, foreign=foreign)
     plain = [(x,) for x in latin_letters(4 * sum(lengths), rng)]
     clean: list[tuple[str, ...]] = []
 
@@ -676,7 +678,7 @@ def wave2_plant(world: gr.World, wheel: g2.Wheel, shape: list[list[tuple]], batc
 
 PLANT_W2 = g2.Batch("letter", "thread", "before", "cipherlast", "T34", "r1")
 PLANT_AXES = {"discs": "12|34", "input": "row", "quarters": "none", "direction": 1, "counter": "same", "output": "ring1", "piece": "before", "shape": "thread", "step": "+1 word", "place16": "copy", "count": "none", "unit": "letter"}
-PLANTS = (("plant1", "+1 word", 0.0), ("plant17", "+17 word", 0.0), ("plant17F", "+17 word", gr.FOREIGN))
+PLANTS = (("plant1", "+1 word", 0.0), ("plant17", "+17 word", 0.0), ("plant17F", "+17 word", readback.FOREIGN))
 
 
 def kin_of_axes(kins: list[Kin], axes: dict) -> int:
@@ -697,7 +699,7 @@ def true_setting_kept(sieve: Sieve, kin: int, lines: list[list[tuple]], beaks: l
 
 def kinematic(args: argparse.Namespace) -> None:
     rng = random.Random(SEED)
-    table = gr.WheelTable.real()
+    table = readback.WheelTable.real()
     wheel = g2.Wheel(table)
     texts, banner = manuscript_lines()
     print(banner)
@@ -709,7 +711,7 @@ def kinematic(args: argparse.Namespace) -> None:
     print("coverage of the q writers (machines / programs): " + ", ".join(f"{k} {v}" for k, v in sorted({**cov2, **covh}.items())))
     sieve = Sieve(kins)
     shape = texts["hand 2"][:PLANT_LINES]
-    world = gr.World.build()
+    world = readback.World.build()
     plants = {}
     for k, (name, step, foreign) in enumerate(PLANTS):
         axes = {**PLANT_AXES, "step": step}

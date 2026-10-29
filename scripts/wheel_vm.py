@@ -84,7 +84,9 @@ from dataclasses import dataclass
 
 import numpy as np
 
-import geo_readback as geo
+from box.report import legacy
+from box.score import search_result
+from box.wheel import readback
 
 ABI = 4
 BUCKETS = 1 << 20
@@ -347,7 +349,7 @@ class View:
     formulas as geo_readback.WheelTable for the standing ring, as geo_readback2.Wheel for the turning one.
     """
 
-    def __init__(self, spec: ViewSpec, table: geo.WheelTable, tol: float) -> None:
+    def __init__(self, spec: ViewSpec, table: readback.WheelTable, tol: float) -> None:
         self.spec = spec
         sigma = np.arange(NPOS)[:, None]
         delta = np.arange(spec.ndelta)[None, :]
@@ -366,8 +368,8 @@ class View:
         else:
             lines = [(table.beak1 - (table.rowmid[place] - table.beak4) + 0 * sigma) % 360]
         items = table.rings[spec.ring]
-        pieces = table.pieces(spec.piece) if spec.ring == 3 else geo.PieceTable.of(items, spec.piece)
-        tolerance = tol * geo.CLICK
+        pieces = table.pieces(spec.piece) if spec.ring == 3 else readback.PieceTable.of(items, spec.piece)
+        tolerance = tol * readback.CLICK
         ncell = NPOS * spec.ndelta
         found: list[set] = [set() for _ in range(ncell)]
         glyph_at: list[list] = [[] for _ in lines]
@@ -389,7 +391,7 @@ class View:
         self.cell_col = np.array([sets.setdefault(frozenset(c), len(sets)) for c in found], dtype=np.int32)
         position = {core: k for k, core in enumerate(self.cores)}
         self.coresets = [sorted(position[c] for c in s) for s in sets]
-        self.longest = geo.FOREIGN_SPAN * max(len(c) for c in self.cores) + 2
+        self.longest = readback.FOREIGN_SPAN * max(len(c) for c in self.cores) + 2
 
     def dress(self, core: tuple) -> tuple:
         return ("e", *core, "e") if self.spec.bench else tuple(core)
@@ -416,7 +418,7 @@ class View:
                 for k in by_last.get(span[-1], ()):
                     if anchored and "q" not in self.cores[k]:
                         continue
-                    if len(self.cores[k]) <= len(span) <= geo.FOREIGN_SPAN * len(self.cores[k]) + 2:
+                    if len(self.cores[k]) <= len(span) <= readback.FOREIGN_SPAN * len(self.cores[k]) + 2:
                         values[k] = ratio(span, self.cores[k])
                 row = values[index].max(1).astype(np.float32)
                 best = row if best is None else np.maximum(best, row)
@@ -532,10 +534,10 @@ class Machine:
     of the word are cut (a line with no such state scores -inf). Off by default (wave 1's numbers).
     """
 
-    def __init__(self, world: geo.World, page: geo.Page, table: geo.WheelTable, unit: str, views: list[str], tol: float = geo.TOL, reader: geo.Reader | None = None, q_anchor: bool = False) -> None:
+    def __init__(self, world: readback.World, page: readback.Page, table: readback.WheelTable, unit: str, views: list[str], tol: float = search_result.TOL, reader: readback.Reader | None = None, q_anchor: bool = False) -> None:
         self.world, self.page, self.table, self.unit, self.tol = world, page, table, unit, tol
         self.q_anchor = q_anchor
-        self.reader = reader or geo.Reader(world, tol, geo.Progress(None, 0))
+        self.reader = reader or readback.Reader(world, tol, legacy.Progress(None, 0))
         if len(views) > 64:
             raise VmError(f"{len(views)} views: at most 64 (a row's views are one 64-bit mask)")
         self.specs = [ViewSpec.parse(v) for v in views]
@@ -566,8 +568,8 @@ class Machine:
         self._slip_k = np.array([k for k, _ in lengths], dtype=np.int32)
         self._log_unigram = np.ascontiguousarray(lm.unigram, dtype=np.float64)
         self._log_bigram = np.ascontiguousarray(lm.bigram, dtype=np.float64)
-        self._err = float(np.float32(geo.ERR))
-        self._log2_err = float(np.log2(geo.ERR))
+        self._err = float(np.float32(readback.ERR))
+        self._log2_err = float(np.log2(readback.ERR))
         self._n_slip = len(lengths)
 
     def unit_id(self, unit: str) -> int:
@@ -581,7 +583,7 @@ class Machine:
         self.vocab: dict[str, int] = {}
         self.units: list[str] = []
         types = page.types
-        canon = [geo.Page.canonical(r) for r in types]
+        canon = [readback.Page.canonical(r) for r in types]
         longest = max(v.longest for v in self.views)
         rows: dict[tuple, int] = {}
         span_a, span_b, span_row, span_off = [], [], [], [0]
@@ -624,10 +626,10 @@ class Machine:
         be read without a slip (q anchor), else 0.
         """
         def last(us):
-            return (self.table.place_of(us[-1]) or 0, int(us[-1] in geo.STEP_CLASS)) if us else (0, 0)
+            return (self.table.place_of(us[-1]) or 0, int(us[-1] in readback.STEP_CLASS)) if us else (0, 0)
 
         icount = next((c for c, u in A_FAMILY_N.items() if units and units[-1] == u), 0)
-        lost = 1 if self.unit == "verbose" else max(1, round(len(units) * (1 - geo.FOREIGN)))
+        lost = 1 if self.unit == "verbose" else max(1, round(len(units) * (1 - readback.FOREIGN)))
         trail = 0
         while trail < 3 and trail < len(units) and units[-1 - trail] == "e":
             trail += 1
@@ -684,7 +686,7 @@ class Machine:
         marks = [self.unit_id(A_FAMILY_N[c]) if c else self.unit_id("e") for c in range(4)]
         self._mark_unit = np.array(marks, dtype=np.int32)
         self._unit_place = np.array([p if (p := self.table.place_of(u)) is not None else -1 for u in self.units], dtype=np.int32)
-        self._unit_class = np.array([int(u in geo.STEP_CLASS) for u in self.units], dtype=np.int32)
+        self._unit_class = np.array([int(u in readback.STEP_CLASS) for u in self.units], dtype=np.int32)
         self._find4 = find4_table(self.table)
 
     def keys(self, events: tuple[np.ndarray, np.ndarray, np.ndarray] | None = None, page_in=None, line_in=None) -> KeyArrays:
@@ -767,7 +769,7 @@ class Machine:
         return words, [int(x) for x in taken]
 
 
-def find4_table(table: geo.WheelTable) -> np.ndarray:
+def find4_table(table: readback.WheelTable) -> np.ndarray:
     """
     For every row place: where ring 4 carries the same glyph, the first copy clockwise from the beak of ring 4, as
     row positions from the beak (the ray at P + j when the beak points at P); -1 where ring 4 has no such glyph.
@@ -778,7 +780,7 @@ def find4_table(table: geo.WheelTable) -> np.ndarray:
         copies = sorted((item for item in table.rings[4] if item.key == key), key=lambda item: (item.middle - table.beak4) % 360)
         if copies:
             target = (table.rowmid[0] + (copies[0].middle - table.beak4)) % 360
-            out[place] = int(np.argmin(geo.circular(table.rowmid - target)))
+            out[place] = int(np.argmin(readback.circular(table.rowmid - target)))
     return out
 
 
@@ -832,10 +834,10 @@ class WorkBuffers:
 # ---- wave 1 as programs ----
 
 def wave1_views() -> list[str]:
-    return [ViewSpec(3, piece, shape).name for shape in geo.SHAPES for piece in geo.PIECES]
+    return [ViewSpec(3, piece, shape).name for shape in readback.SHAPES for piece in readback.PIECES]
 
 
-def wave1_program(machine: geo.Machine) -> str:
+def wave1_program(machine: readback.Machine) -> str:
     """One machine of geo_readback (wave 1) in the text form."""
     b, m = machine.batch, machine.member
     view = ViewSpec(3, b.piece, b.shape).name
@@ -865,25 +867,25 @@ def wave1_program(machine: geo.Machine) -> str:
 class Reader:
     """geo_readback.Reader's run_batch through the interpreter: same arguments, same numbers."""
 
-    def __init__(self, world: geo.World, tol: float = geo.TOL) -> None:
+    def __init__(self, world: readback.World, tol: float = search_result.TOL) -> None:
         self.world = world
         self.tol = tol
-        self.reader = geo.Reader(world, tol, geo.Progress(None, 0))
+        self.reader = readback.Reader(world, tol, legacy.Progress(None, 0))
         self.machines: dict[tuple, Machine] = {}
 
-    def machine(self, page: geo.Page, table: geo.WheelTable, unit: str) -> Machine:
+    def machine(self, page: readback.Page, table: readback.WheelTable, unit: str) -> Machine:
         key = (id(page), table.name, unit)
         if key not in self.machines:
             self.machines[key] = Machine(self.world, page, table, unit, wave1_views(), self.tol, self.reader)
         return self.machines[key]
 
-    def run_batch(self, page: geo.Page, table: geo.WheelTable, batch: geo.Batch) -> tuple[np.ndarray, np.ndarray]:
+    def run_batch(self, page: readback.Page, table: readback.WheelTable, batch: readback.Batch) -> tuple[np.ndarray, np.ndarray]:
         """The 48 machines of a batch: log2 likelihood ratio and the words explained (geo_readback.Reader.run_batch)."""
         vm = self.machine(page, table, batch.unit)
-        totals = np.zeros(len(geo.MEMBERS))
-        explained = np.zeros((len(geo.MEMBERS), page.size), dtype=bool)
-        for k, member in enumerate(geo.MEMBERS):
-            program = vm.assemble(wave1_program(geo.Machine(batch, member)))
+        totals = np.zeros(len(readback.MEMBERS))
+        explained = np.zeros((len(readback.MEMBERS), page.size), dtype=bool)
+        for k, member in enumerate(readback.MEMBERS):
+            program = vm.assemble(wave1_program(readback.Machine(batch, member)))
             scale, expl = vm.score(program, vm.keys(page.events(table, member)))
             total = np.float64(0.0)
             for x in np.log2(scale):
@@ -892,14 +894,14 @@ class Reader:
             explained[k] = expl
         return totals, explained
 
-    def decode(self, page: geo.Page, table: geo.WheelTable, machine: geo.Machine) -> list:
+    def decode(self, page: readback.Page, table: readback.WheelTable, machine: readback.Machine) -> list:
         """geo_readback.decode: per word its letters (verbose: one letter), None for a slip."""
         vm = self.machine(page, table, machine.batch.unit)
         program = vm.assemble(wave1_program(machine))
         read, _ = vm.decode(program, vm.keys(page.events(table, machine.member)))
         return [r if r is None else (r[0] if machine.batch.unit == "verbose" else r) for r in read]
 
-    def forward(self, page: geo.Page, table: geo.WheelTable, machine: geo.Machine, plain: list[tuple[int, ...]], lengths: list[int] | None = None) -> list[tuple[str, ...]]:
+    def forward(self, page: readback.Page, table: readback.WheelTable, machine: readback.Machine, plain: list[tuple[int, ...]], lengths: list[int] | None = None) -> list[tuple[str, ...]]:
         """geo_readback.forward without the scribe: the words the machine writes."""
         vm = self.machine(page, table, machine.batch.unit)
         program = vm.assemble(wave1_program(machine))
@@ -959,7 +961,7 @@ def q_cells(piece: str, shape: str, turn: bool) -> np.ndarray:
     """Ring 1's cells (rho x d, 68 x 68) whose written piece (the line's cut, as vm_forward writes) holds q; real wheel."""
     key = (piece, shape, turn)
     if key not in _Q_CELLS:
-        view = View(ViewSpec(1, piece, shape, turn=turn), geo.WheelTable.real(), geo.TOL)
+        view = View(ViewSpec(1, piece, shape, turn=turn), readback.WheelTable.real(), search_result.TOL)
         _Q_CELLS[key] = np.array(["q" in c for c in view.pick]).reshape(NPOS, NPOS)
     return _Q_CELLS[key]
 
@@ -1074,13 +1076,13 @@ def random_words(words: list[tuple[str, ...]], rng: random.Random) -> list[tuple
     return out
 
 
-def random_words_page(page: geo.Page, seed: int = NULL_SEED) -> geo.Page:
+def random_words_page(page: readback.Page, seed: int = NULL_SEED) -> readback.Page:
     """
     The page's random words on its lines, from every word's first canonical reading (what the letter unit reads; a
     verbose machine reads every reading of the page and only the canonical one of the null, which favours the page).
     """
-    words = [geo.Page.canonical(w) for w in page.words]
-    return page.with_lines(geo.laid_out(random_words(words, random.Random(seed)), page))
+    words = [readback.Page.canonical(w) for w in page.words]
+    return page.with_lines(readback.laid_out(random_words(words, random.Random(seed)), page))
 
 
 @dataclass(frozen=True)
@@ -1104,7 +1106,7 @@ class ReadBack:
     14.0 -> 29.9 s a program), + 2.2 s once for the null's Machine.
     """
 
-    def __init__(self, world: geo.World, page: geo.Page, table: geo.WheelTable, unit: str, views: list[str], starts=STARTS, seed: int = NULL_SEED, tol: float = geo.TOL, q_anchor: bool = False) -> None:
+    def __init__(self, world: readback.World, page: readback.Page, table: readback.WheelTable, unit: str, views: list[str], starts=STARTS, seed: int = NULL_SEED, tol: float = search_result.TOL, q_anchor: bool = False) -> None:
         self.text = Machine(world, page, table, unit, views, tol, q_anchor=q_anchor)
         self.null = Machine(world, random_words_page(page, seed), table, unit, views, tol, self.text.reader, q_anchor=q_anchor)
         self.starts = [list(s) for s in starts]

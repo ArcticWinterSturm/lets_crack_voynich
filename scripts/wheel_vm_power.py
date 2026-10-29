@@ -52,7 +52,9 @@ import argparse
 import functools
 import numpy as np
 import wheel_vm as vm
-import geo_readback as geo
+from box.plaintext import latin17
+from box.score import search_result
+from box.wheel import readback
 from box import report
 from box import control
 from box import sources
@@ -70,7 +72,7 @@ SHOW_LINES = 6
 SEEDS = range(1, 21)
 MAX_REDRAWS = 50
 RECORD = "RECORD "
-SCRIBE = control.PlantSpec(phi=0.0, errors=geo.ERR, foreign=geo.FOREIGN)
+SCRIBE = control.PlantSpec(phi=0.0, errors=readback.ERR, foreign=readback.FOREIGN)
 
 RULE = control.Rule(
     holds="reads >= 1",
@@ -122,7 +124,7 @@ class Draw:
     written: list[tuple[str, ...]]
     taken: list[tuple[int, ...]]
     programs: list[dict]
-    page: geo.Page
+    page: readback.Page
     redraws: list[str]
 
     def fingerprint(self) -> str:
@@ -137,12 +139,12 @@ def main() -> None:
     args = parse_args()
     started = time.time()
     path = Path(args.checkpoint) if args.checkpoint else None
-    base = geo.Page.of_f66r()
+    base = readback.Page.of_f66r()
     run_box = control.Control("wheel_vm_power", RULE, measure, seed=draw_seed(args.phase, args.seed), script=__file__)
     header = run_box.header(sources.banner(*base.provenance))
     print(header)
 
-    world = geo.World.build()
+    world = readback.World.build()
     draw = draw_one(args.phase, args.programs, base, world, run_box.rng)
     mine = list(range(args.shard, len(draw.programs), args.shards))
     print(describe(draw))
@@ -168,7 +170,7 @@ def main() -> None:
 
     def checkpoint() -> None:
         if path is not None:
-            geo.save(path, record, push=args.job is not None)
+            search_result.save(path, record, push=args.job is not None)
 
     progress = report.Progress(report.job_name(path), total=len(mine), part=f"phase{args.phase}", unit="prog", done=len(record["ranked"]), checkpoint=checkpoint)
     search(world, draw, record["ranked"], progress, mine)
@@ -190,7 +192,7 @@ def rule_sha() -> str:
     return hashlib.sha256(json.dumps(RULE.as_dict(), sort_keys=True).encode()).hexdigest()
 
 
-def draw_one(phase: str, n_programs: int, base: geo.Page, world: geo.World, rng: random.Random) -> Draw:
+def draw_one(phase: str, n_programs: int, base: readback.Page, world: readback.World, rng: random.Random) -> Draw:
     """
     The text, the true program and its settings, the cipher, the space; in this order from `rng`.
 
@@ -212,7 +214,7 @@ def draw_one(phase: str, n_programs: int, base: geo.Page, world: geo.World, rng:
                 raise ValueError(f"phase {phase}: {MAX_REDRAWS} programs in a row cannot write {text} line {line}") from e
 
     programs = subspace(axes, pool, n_programs, rng)
-    page = base.with_lines(geo.laid_out(written, base))
+    page = base.with_lines(readback.laid_out(written, base))
     return Draw(phase, text, line, plain, axes, setting, written, taken, programs, page, redraws)
 
 
@@ -235,10 +237,10 @@ def unseen_lines(name: str) -> list[list[int]]:
     The folded lines of a Latin text that geo_readback.LatinModel.trained(PLANT_TEXT) never reads: it reads every
     other text line by line and stops after the line that reaches LM_LETTERS / (texts - 1) letters.
     """
-    lines = [geo.fold("".join(words)) for words in sources.corpora.words("latin", tokenizer="model", only=name)]
-    if name == geo.PLANT_TEXT:
+    lines = [latin17.fold("".join(words)) for words in sources.corpora.words("latin", tokenizer="model", only=name)]
+    if name == latin17.PLANT_TEXT:
         return lines
-    return lines_after(lines, geo.LM_LETTERS // (len(sources.corpora.texts("latin")) - 1))
+    return lines_after(lines, latin17.LM_LETTERS // (len(sources.corpora.texts("latin")) - 1))
 
 
 def lines_after(lines: list[list[int]], per_text: int) -> list[list[int]]:
@@ -256,7 +258,7 @@ def live_programs(phase: str) -> list[dict]:
     return [a for a in vm.human_space(phase) if not vm.dead(a) and a["unit"] == "letter" and a["discs"] != "1|2|3|4"]
 
 
-def encrypt(world: geo.World, base: geo.Page, axes: dict, setting: Setting, plain: list[int], rng: random.Random, spec: control.PlantSpec = SCRIBE) -> tuple[list[tuple[str, ...]], list[tuple[int, ...]]]:
+def encrypt(world: readback.World, base: readback.Page, axes: dict, setting: Setting, plain: list[int], rng: random.Random, spec: control.PlantSpec = SCRIBE) -> tuple[list[tuple[str, ...]], list[tuple[int, ...]]]:
     """
     The program writing the plain letters in f66r's word lengths at the drawn settings, then the scribe on every
     word (as wheel_vm_known); the cipher words and the letters every word took.
@@ -266,7 +268,7 @@ def encrypt(world: geo.World, base: geo.Page, axes: dict, setting: Setting, plai
     """
     writer = vm.Machine(world, base, world.real, "letter", vm.human_views(axes["piece"], axes["shape"]))
     program = writer.assemble(vm.human_program(axes))
-    lengths = [len(geo.Page.canonical(w)) for w in base.words]
+    lengths = [len(readback.Page.canonical(w)) for w in base.words]
     words, taken = writer.forward(program, writer.keys(page_in=[setting.origin, 0, 0, 0]), plain, lengths=lengths, setting=setting.lines(), per_line=True, marks=setting.marks)
     if sum(taken) > len(plain):
         raise ValueError(f"the page took {sum(taken)} letters, the text has {len(plain)}")
@@ -297,7 +299,7 @@ def distance(a: dict, b: dict) -> int:
     return sum(a[k] != b[k] for k in a)
 
 
-def search(world: geo.World, draw: Draw, ranked: dict[str, list], progress: report.Progress, indices: list[int]) -> None:
+def search(world: readback.World, draw: Draw, ranked: dict[str, list], progress: report.Progress, indices: list[int]) -> None:
     """
     Floor 1 (wheel_vm.ReadBack) for the programs `indices` of the space not in `ranked` yet (a resumed job),
     grouped by their views so one ReadBack lives at a time; `ranked` (index -> [excess, raw, null, start, beaks]) is
@@ -341,7 +343,7 @@ class Result:
     beside: list[str]
 
 
-def read_back(world: geo.World, draw: Draw, ranked: list[vm.Ranked]) -> Result:
+def read_back(world: readback.World, draw: Draw, ranked: list[vm.Ranked]) -> Result:
     """The winner by excess and the true program read at what the search found; the true program at the drawn settings."""
     winner = vm.by_excess(ranked)[0]
     w, t = ranked[winner], ranked[0]
@@ -358,7 +360,7 @@ def same_views(a: dict, b: dict) -> bool:
     return (a["piece"], a["shape"]) == (b["piece"], b["shape"])
 
 
-def machine_of(world: geo.World, draw: Draw, axes: dict) -> vm.Machine:
+def machine_of(world: readback.World, draw: Draw, axes: dict) -> vm.Machine:
     return vm.Machine(world, draw.page, world.real, "letter", vm.human_views(axes["piece"], axes["shape"]))
 
 
@@ -377,8 +379,8 @@ def measure(result: Result, rng: random.Random) -> dict[str, float]:
     excess = np.array([r.excess for r in ranked])
     raw = np.array([r.raw for r in ranked])
     moved = moved_plain(draw.taken)
-    back = geo.letters_back(result.winner_read, draw.taken)
-    chance = geo.letters_back(result.winner_read, moved)
+    back = latin17.letters_back(result.winner_read, draw.taken)
+    chance = latin17.letters_back(result.winner_read, moved)
     d = distance(draw.programs[result.winner], draw.axes)
     far = excess[[i for i, a in enumerate(draw.programs) if distance(a, draw.axes) > 1]]
     z = float((excess[result.winner] - far.mean()) / far.std(ddof=1)) if len(far) >= 3 and far.std() > 0 else float("nan")
@@ -393,10 +395,10 @@ def measure(result: Result, rng: random.Random) -> dict[str, float]:
         "winner back": back,
         "chance": chance,
         "reads": int(reads(back, chance)),
-        "true back": geo.letters_back(result.true_read, draw.taken),
+        "true back": latin17.letters_back(result.true_read, draw.taken),
         "start right": int(ranked[0].start[0] == draw.setting.origin),
-        "ceiling": geo.letters_back(result.ceiling_read, draw.taken),
-        "ceiling chance": geo.letters_back(result.ceiling_read, moved),
+        "ceiling": latin17.letters_back(result.ceiling_read, draw.taken),
+        "ceiling chance": latin17.letters_back(result.ceiling_read, moved),
         "winner z far": z,
         "redraws": len(draw.redraws),
     }
@@ -433,7 +435,7 @@ def differences(axes: dict, other: dict) -> str:
 
 
 def letters(classes) -> str:
-    return "".join(geo.LETTERS17[c] for c in classes)
+    return "".join(latin17.LETTERS17[c] for c in classes)
 
 
 def program_name(axes: dict) -> str:
@@ -447,7 +449,7 @@ def describe(draw: Draw) -> str:
             f"phase {draw.phase}: text {draw.text} from unseen line {draw.line}: " + letters(draw.plain[:120]) + " ...",
             "true program: " + ", ".join(f"{k} {v}" for k, v in draw.axes.items()),
             f"drawn: start {draw.setting.origin}; B per line {' '.join(map(str, draw.setting.beaks))}",
-            f"wrote {len(draw.written)} words, {sum(map(len, draw.written))} units from {sum(map(len, draw.taken))} plain letters; scribe {geo.ERR:.0%} local slips, F {geo.FOREIGN}",
+            f"wrote {len(draw.written)} words, {sum(map(len, draw.written))} units from {sum(map(len, draw.taken))} plain letters; scribe {readback.ERR:.0%} local slips, F {readback.FOREIGN}",
             f"redraws (programs that cannot write the text): {len(draw.redraws)}" + "".join(f"\n  {r}" for r in draw.redraws),
             f"space: {len(draw.programs)} programs = the true one + {sum(distance(a, draw.axes) == 1 for a in draw.programs)} one axis away + {sum(distance(a, draw.axes) > 1 for a in draw.programs)} drawn from the {len(live_programs(draw.phase))} of the phase",
         ]

@@ -45,7 +45,7 @@ import math
 import random
 import itertools
 import numpy as np
-import geo_readback as gr
+from box.plaintext import latin17
 from dataclasses import dataclass
 from collections import Counter
 
@@ -80,7 +80,7 @@ RULE = control.Rule(
 def main() -> None:
     args = parse_args()
     wheel = Wheel.load()
-    lm = gr.LatinModel.trained(gr.PLANT_TEXT)
+    lm = latin17.LatinModel.trained(latin17.PLANT_TEXT)
     rng = random.Random(SEED)
     labels = rosette_labels()
     run = control.Control("rosette_path_reverse", RULE, measure, SEED, None, __file__)
@@ -194,7 +194,7 @@ class Candidate:
     trace: tuple[Trace, ...] = ()
 
     def describe(self) -> str:
-        return f"sigma {self.sigma} origin {gr.LETTERS17[self.origin]} dir {'cw' if self.direction == 1 else 'ccw'} step {self.step} | " + " | ".join("+".join("".join(piece) for piece in word) for word in self.segments)
+        return f"sigma {self.sigma} origin {latin17.LETTERS17[self.origin]} dir {'cw' if self.direction == 1 else 'ccw'} step {self.step} | " + " | ".join("+".join("".join(piece) for piece in word) for word in self.segments)
 
     def where(self) -> str:
         return "; ".join(f"{text}<-{'row' if ring == 2 else 'ring ' + str(ring)} {angle:.0f}° place {place % 17 + 1}{'/q' + str(place // 17 + 1) if ring != 2 else ''}={letter}" for text, ring, angle, place, letter in self.trace)
@@ -224,7 +224,7 @@ def assignments(wheel: Wheel, seg: tuple, mode: str) -> list[dict[str, Element |
     return [dict(zip(repeated, choice)) for choice in itertools.product(*(wheel.by_text[t] for t in repeated))]
 
 
-def search(wheel: Wheel, lm: gr.LatinModel, words: list[list[str]], mode: str, top: int = TOP) -> list[Candidate]:
+def search(wheel: Wheel, lm: latin17.LatinModel, words: list[list[str]], mode: str, top: int = TOP) -> list[Candidate]:
     """The best candidates over settings and steps: one setting and step for all the words, the step carried across them."""
     segs = [segmentations(wheel, u) for u in words]
     found: list[Candidate] = []
@@ -258,7 +258,7 @@ def search(wheel: Wheel, lm: gr.LatinModel, words: list[list[str]], mode: str, t
     return found[:top]
 
 
-def best_over_alphabets(wheel: Wheel, lm: gr.LatinModel, seg: tuple, sigma: int, step: int | None, t0: int, fixed: dict) -> list:
+def best_over_alphabets(wheel: Wheel, lm: latin17.LatinModel, seg: tuple, sigma: int, step: int | None, t0: int, fixed: dict) -> list:
     """For every alphabet (origin, direction): the best plain text of one word, as (score, plain, trace) or None."""
     if step is None:
         return best_align(wheel, lm, seg, sigma, fixed)
@@ -276,7 +276,7 @@ def best_over_alphabets(wheel: Wheel, lm: gr.LatinModel, seg: tuple, sigma: int,
     return out
 
 
-def viterbi(lm: gr.LatinModel, seg: tuple, letters: list[dict[int, tuple[int, Element]]]):
+def viterbi(lm: latin17.LatinModel, seg: tuple, letters: list[dict[int, tuple[int, Element]]]):
     n = len(seg)
     score = np.full(17, NEG)
     for letter in letters[0]:
@@ -296,11 +296,11 @@ def viterbi(lm: gr.LatinModel, seg: tuple, letters: list[dict[int, tuple[int, El
     for k in range(n - 1, 0, -1):
         plain.append(int(back[k][plain[-1]]))
     plain.reverse()
-    trace = tuple(("".join(seg[k]), letters[k][c][1].ring, letters[k][c][1].angle, letters[k][c][0], gr.LETTERS17[c]) for k, c in enumerate(plain))
-    return float(score[last]), "".join(gr.LETTERS17[c] for c in plain), trace
+    trace = tuple(("".join(seg[k]), letters[k][c][1].ring, letters[k][c][1].angle, letters[k][c][0], latin17.LETTERS17[c]) for k, c in enumerate(plain))
+    return float(score[last]), "".join(latin17.LETTERS17[c] for c in plain), trace
 
 
-def best_align(wheel: Wheel, lm: gr.LatinModel, seg: tuple, sigma: int, fixed: dict) -> list:
+def best_align(wheel: Wheel, lm: latin17.LatinModel, seg: tuple, sigma: int, fixed: dict) -> list:
     """The beak aligned with the previous letter's place after every piece: the state is the place of the last letter."""
     out = []
     for a in range(34):
@@ -316,7 +316,7 @@ def best_align(wheel: Wheel, lm: gr.LatinModel, seg: tuple, sigma: int, fixed: d
                     for p in wheel.places_of(e, prev_place):
                         letter = ((p % 17) - origin) * direction % 17
                         gain = float(lm.unigram[letter] if prev_letter is None else lm.bigram[prev_letter, letter])
-                        cand = (score + gain, plain + [letter], trace + [(text, e.ring, e.angle, p, gr.LETTERS17[letter])])
+                        cand = (score + gain, plain + [letter], trace + [(text, e.ring, e.angle, p, latin17.LETTERS17[letter])])
                         if (letter, p) not in new or cand[0] > new[(letter, p)][0]:
                             new[(letter, p)] = cand
             states = new
@@ -326,7 +326,7 @@ def best_align(wheel: Wheel, lm: gr.LatinModel, seg: tuple, sigma: int, fixed: d
             out.append(None)
             continue
         score, plain, trace = max(states.values(), key=lambda v: v[0])
-        out.append((score, "".join(gr.LETTERS17[c] for c in plain), tuple(trace)))
+        out.append((score, "".join(latin17.LETTERS17[c] for c in plain), tuple(trace)))
     return out
 
 
@@ -349,7 +349,7 @@ def dealt(units: list[str], rng: random.Random) -> list[str]:
     return out
 
 
-def table(name: str, row, wheel: Wheel, lm: gr.LatinModel, words: list[list[str]], mode: str) -> str:
+def table(name: str, row, wheel: Wheel, lm: latin17.LatinModel, words: list[list[str]], mode: str) -> str:
     v = row.values
     lines = [f"\n{name}: best {v['value']:.1f} bits, null max {v['null max']:.1f}, excess {v['excess']:+.1f}, z {v['z']:+.1f} (null mean {v['null mean']:.1f}, sd {v['null sd']:.1f})", f"  {'bits':>7}  plain                    setting"]
     best = search(wheel, lm, words, mode)
@@ -363,7 +363,7 @@ def table(name: str, row, wheel: Wheel, lm: gr.LatinModel, words: list[list[str]
 
 
 def x_note(wheel: Wheel, c: Candidate) -> str:
-    xs = [f"{gr.LETTERS17[((p % 17) - c.origin) * c.direction % 17]} (ring {e.ring} {e.angle:.0f}°)" for e in wheel.by_text.get("x", []) for p in wheel.places_of(e, c.sigma)]
+    xs = [f"{latin17.LETTERS17[((p % 17) - c.origin) * c.direction % 17]} (ring {e.ring} {e.angle:.0f}°)" for e in wheel.by_text.get("x", []) for p in wheel.places_of(e, c.sigma)]
     out = ["x under this setting would stand for " + ", ".join(dict.fromkeys(xs))]
     pairs = [(a, b) for (ta, _, _, _, a), (tb, _, _, _, b) in zip(c.trace, c.trace[1:]) if ta == tb]
     if pairs:

@@ -2,14 +2,14 @@ import random
 
 import numpy as np
 import pytest
-import geo_readback as geo
+from box.plaintext import latin17
 import wheel_vm_power_rerank as rerank
 
 
-def uniform_model(with_trigram: bool) -> geo.LatinModel:
-    n = geo.NPLACE
+def uniform_model(with_trigram: bool) -> latin17.LatinModel:
+    n = latin17.NPLACE
     kwargs = {"trigram": np.log2(np.full((n, n, n), 1 / n))} if with_trigram else {}
-    return geo.LatinModel(
+    return latin17.LatinModel(
         np.log2(np.full(n, 1 / n)),
         np.log2(np.full((n, n), 1 / n)),
         ((1, 1.0),),
@@ -21,8 +21,8 @@ def uniform_model(with_trigram: bool) -> geo.LatinModel:
 
 def test_the_trigram_of_a_uniform_model_costs_log2_17_a_letter():
     lm = uniform_model(True)
-    assert lm.log2_trigram([0, 1, 2, 3]) == pytest.approx(4 * np.log2(1 / geo.NPLACE))
-    assert lm.log2_trigram([5]) == pytest.approx(np.log2(1 / geo.NPLACE))
+    assert lm.log2_trigram([0, 1, 2, 3]) == pytest.approx(4 * np.log2(1 / latin17.NPLACE))
+    assert lm.log2_trigram([5]) == pytest.approx(np.log2(1 / latin17.NPLACE))
     assert lm.log2_trigram([]) == 0.0
 
 
@@ -49,4 +49,4 @@ def test_the_measure_of_a_stream_is_per_letter():
     lm = uniform_model(True)
     out = rerank.measure_stream((lm, [1, 2, 3, 4, 5]), None)
     assert out["letters"] == 5
-    assert out["value"] == pytest.approx(np.log2(1 / geo.NPLACE))
+    assert out["value"] == pytest.approx(np.log2(1 / latin17.NPLACE))

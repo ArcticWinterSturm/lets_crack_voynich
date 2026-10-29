@@ -11,18 +11,21 @@ import pytest
 import numpy as np
 import lamac_queue
 import geo_readback as gr
+from box.plaintext import latin17
+from box.score import search_result
+from box.wheel import readback
 import geo_readback2 as g2
 from pathlib import Path
 
 
 @pytest.fixture(scope="module")
 def world():
-    return gr.World.build()
+    return readback.World.build()
 
 
 @pytest.fixture(scope="module")
 def page():
-    return gr.Page.of_f66r()
+    return readback.Page.of_f66r()
 
 
 def test_i_count_from_the_state():
@@ -60,7 +63,7 @@ def test_every_piece_written_is_a_core_of_its_cell(world, batch):
     wheel = g2.Wheel(world.real)
     rng = random.Random(1)
     for ring in sorted({batch.ring(0), batch.ring(1)}):
-        cells = wheel.cells(batch, ring, gr.TOL)
+        cells = wheel.cells(batch, ring, search_result.TOL)
         for _ in range(200):
             sigma, offset = rng.randrange(g2.NPOS), rng.randrange(g2.NPLACE)
             piece, arrow = wheel.written(batch, ring, sigma, offset)
@@ -96,7 +99,7 @@ def test_merged_geometries_read_alike(world, geometry):
     kept = next(b for b, also in g2.equivalents("2a").items() if geometry in also[1:] or (b.geometry == geometry and len(also) > 1))
     merged = g2.Batch(kept.unit, kept.shape, kept.piece, kept.step, next(g for g in g2.equivalents("2a")[kept] if g != kept.geometry), kept.output)
     for ring in sorted({kept.ring(0), kept.ring(1)}):
-        a, b = wheel.cells(kept, ring, gr.TOL), wheel.cells(merged, ring, gr.TOL)
+        a, b = wheel.cells(kept, ring, search_result.TOL), wheel.cells(merged, ring, search_result.TOL)
         assert a.cores == b.cores and np.array_equal(a.index, b.index)
     assert kept.sense == merged.sense
 
@@ -113,7 +116,7 @@ def test_a_plant_is_found_among_its_keys_and_read_back(world, page, name):
     k = members.index(machine.member)
     assert total[k] >= total.max() - 20
     assert read[k].mean() > 0.9
-    assert gr.letters_back(g2.decode(text, reader, wheel, machine), truth.plain) > 0.2
+    assert latin17.letters_back(g2.decode(text, reader, wheel, machine), truth.plain) > 0.2
 
 
 def test_every_job_line_runs_geo_readback2_under_its_own_name():
@@ -322,14 +325,14 @@ def test_the_scribe_of_a_plant_never_makes_a_q(world):
 def test_a_plant_of_a_q_writer_reads_back_under_the_anchor(world, page):
     machine = g2.PLANTS["2a"]["plantA3"]
     text, truth = g2.make_text("plantA3", "2aq", page, world)
-    assert [gr.Page.canonical(w)[0] == "q" for w in text.words] == ["q" in gr.Page.canonical(w) for w in page.words]
+    assert [readback.Page.canonical(w)[0] == "q" for w in text.words] == ["q" in readback.Page.canonical(w) for w in page.words]
     reader = g2.Reader(world, anchor=True)
     wheel = g2.Wheel(world.real)
     members = list(g2.space_members("2aq", machine.batch.geometry))
     total, read = reader.run(text, wheel, machine.batch, members)
     k = members.index(machine.member)
     assert np.isfinite(total).all() and total[k] >= total.max() - 20
-    assert gr.letters_back(g2.decode(text, reader, wheel, machine), truth.plain) > 0.2
+    assert latin17.letters_back(g2.decode(text, reader, wheel, machine), truth.plain) > 0.2
     assert 0 < g2.q_states(wheel, machine.batch).sum() < g2.NPOS
 
 
@@ -379,7 +382,7 @@ def test_dealt_wheels_are_the_draws_on_which_the_batch_picks_qokar(world):
     assert draws == sorted(draws) and len(set(draws)) == 4
     assert all(g2.q_states(dealt.wheel(j), batch).any() for j in draws)
     skipped = [j for j in range(1, draws[-1]) if j not in draws]
-    assert not any(g2.q_states(g2.Wheel(gr.null_draw("wheel", None, real.table, j)[1]), batch).any() for j in skipped)
+    assert not any(g2.q_states(g2.Wheel(readback.null_draw("wheel", None, real.table, j)[1]), batch).any() for j in skipped)
     assert g2.DealtWheels(real).draws(batch, 2) == draws[:2]
 
 
@@ -387,7 +390,7 @@ B2C2_COMMIT = "d4cbfa0d"
 
 
 @pytest.fixture(scope="module")
-def b2c2(tmp_path_factory):
+def b2c2(tmp_path_factory, geo_readback_before_1b):
     """geo_readback2 as phases B2 and C2 ran it (d4cbfa0d), imported beside the current one."""
     import sys
     import subprocess
@@ -400,7 +403,12 @@ def b2c2(tmp_path_factory):
     spec = importlib.util.spec_from_file_location("geo_readback2_b2c2", path)
     module = importlib.util.module_from_spec(spec)
     sys.modules[spec.name] = module
-    spec.loader.exec_module(module)
+    current = sys.modules["geo_readback"]
+    sys.modules["geo_readback"] = geo_readback_before_1b
+    try:
+        spec.loader.exec_module(module)
+    finally:
+        sys.modules["geo_readback"] = current
     yield module
     del sys.modules[spec.name]
 
@@ -425,7 +433,7 @@ def test_a_run_of_b2_and_c2_writes_the_checkpoint_of_d4cbfa0d_but_for_the_regist
     records = []
     for module, name in ((b2c2, "old.json"), (g2, "new.json")):
         monkeypatch.setattr(module, "language_top", lambda *args, **kwargs: [])
-        args = argparse.Namespace(space="2aq", text="plantA1", searches=["wheel:1"], shard=0, shards=1, limit=1, tol=gr.TOL, checkpoint=str(tmp_path / name), job=None)
+        args = argparse.Namespace(space="2aq", text="plantA1", searches=["wheel:1"], shard=0, shards=1, limit=1, tol=search_result.TOL, checkpoint=str(tmp_path / name), job=None)
         module.run(args)
         records.append(json.loads((tmp_path / name).read_text()))
     old, new = records
@@ -483,7 +491,7 @@ def test_the_job_file_of_the_anchored_power_runs_every_class_of_2aq_under_new_na
 def test_a_power_plant_of_2aq_is_written_and_read_under_the_anchor(tmp_path):
     import argparse
 
-    args = argparse.Namespace(space="2aq", shard=1, shards=g2.power_parts("2aq"), limit=1, tol=gr.TOL, checkpoint=str(tmp_path / "p.json"), job=None)
+    args = argparse.Namespace(space="2aq", shard=1, shards=g2.power_parts("2aq"), limit=1, tol=search_result.TOL, checkpoint=str(tmp_path / "p.json"), job=None)
     g2.power(args)
     record = json.loads((tmp_path / "p.json").read_text())
     plant = record["plants"][0]

@@ -13,7 +13,8 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
-import geo_readback as geo  # noqa: E402
+from box.plaintext import latin17  # noqa: E402
+from box.wheel import readback  # noqa: E402
 import wheel_vm_known as known  # noqa: E402
 from box import control  # noqa: E402
 
@@ -30,8 +31,8 @@ def world():
     bigram /= bigram.sum(1, keepdims=True)
     unigram = rng.random(17) + 0.05
     unigram /= unigram.sum()
-    lm = geo.LatinModel(np.log2(unigram), np.log2(bigram), ((1, 0.2), (2, 0.3), (3, 0.3), (5, 0.2)), 1000, 1)
-    return geo.World(lm, Flat(), geo.WheelTable.real(), None)
+    lm = latin17.LatinModel(np.log2(unigram), np.log2(bigram), ((1, 0.2), (2, 0.3), (3, 0.3), (5, 0.2)), 1000, 1)
+    return readback.World(lm, Flat(), readback.WheelTable.real(), None)
 
 
 @pytest.fixture(scope="module")
@@ -58,7 +59,7 @@ def test_the_space_holds_the_true_program_and_every_neighbour(pool):
 
 
 def test_a_cipher_reads_back_at_its_drawn_settings(world, pool):
-    page = geo.Page.of_f66r()
+    page = readback.Page.of_f66r()
     axes = pool[777]
     rng = random.Random(5)
     plain = [rng.randrange(17) for _ in range(6 * page.size)]
@@ -66,16 +67,16 @@ def test_a_cipher_reads_back_at_its_drawn_settings(world, pool):
     spec = control.PlantSpec(phi=0.0, errors=0.0, foreign=0.0)
     written, taken = known.encrypt(world, page, axes, setting, plain, None, spec, rng)
     assert len(written) == page.size and sum(map(len, taken)) <= len(plain)
-    cipher = page.with_lines(geo.laid_out(written, page))
+    cipher = page.with_lines(readback.laid_out(written, page))
     read = known.MachineShelf(world, world.real).read(cipher, axes, setting.origin, setting.beaks)
-    assert geo.letters_back(read, taken) > 2 * geo.letters_back(read, taken[7:] + taken[:7])
+    assert latin17.letters_back(read, taken) > 2 * latin17.letters_back(read, taken[7:] + taken[:7])
 
 
 def test_the_scribe_check_finds_a_changed_run_of_e_and_splits_its_line():
     import wheel_vm_known_scribe as scribe
 
     assert scribe.final_e_run(("o", "k", "e", "e")) == 2 and scribe.final_e_run(("e", "d")) == 0
-    page = geo.Page([[frozenset({("o",)})] * 3, [frozenset({("o",)})] * 2], [0, 1], ["o", "o"], [[0], [1]])
+    page = readback.Page([[frozenset({("o",)})] * 3, [frozenset({("o",)})] * 2], [0, 1], ["o", "o"], [[0], [1]])
     before, after = scribe.split_at_first_change(page, [False, True, False, False, False])
     assert before == [0, 3, 4] and after == [2]
 
