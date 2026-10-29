@@ -9,8 +9,6 @@ alphabet_sheet.py	f66r_sloupce
 bench_reading_axis.py	ZL3b
 bench_reading_axis.py	cteni
 bruteforce.py	period
-build_site.py	ZL3b
-build_site.py	alt_prepis
 cipher_family.py	period
 cipher_marks.py	period
 cipher_units.py	period
