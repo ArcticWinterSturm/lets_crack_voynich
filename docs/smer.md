@@ -57,7 +57,7 @@ Stojí, nikdo na nich nedělá: kotvy `q` přepojit na interpret, počet `i` a k
 ## Co čeká na tebe
 
 - Režim F: rukopis má podle I140 82 až 89 % cizích kusů, planty vlny 2 i interpretu mají F 0,1. Prostor s jednotkou = znak a otočením po písmenu, nebo F 0,8 až 0,9? Do té doby platí „ne“ jen pro skoro úplnou šifru.
-- Přečíst f58r, f85r1 a f85r2. Šablony čekají ([f58r](../remotefox/cteni/f58r.txt) a [sken](../site/g/i/data/scans/f58r.jpg.html); [f85r1](../remotefox/cteni/f85r1.txt) a [sken](../site/g/i/data/scans/c_85r_part_part_of_85_86_foldout.jpg.html); [f85r2](../remotefox/cteni/f85r2.txt) a [sken](../site/g/i/data/scans/c_85r_part_86v_part_part_of_85_86_foldout.jpg.html)). Tvoje čtení je zlatý standard; dokud ho nemáme, měří se tam strojový převod přepisu ZL.
+- Přečíst f58r, f85r1 a f85r2. Šablony čekají ([f58r](../remotefox/cteni/f58r.txt) a [sken](../data/scans/f58r.jpg); [f85r1](../remotefox/cteni/f85r1.txt) a [sken](../data/scans/c_85r_part_part_of_85_86_foldout.jpg); [f85r2](../remotefox/cteni/f85r2.txt) a [sken](../data/scans/c_85r_part_86v_part_part_of_85_86_foldout.jpg)). Tvoje čtení je zlatý standard; dokud ho nemáme, měří se tam strojový převod přepisu ZL.
 - Paleograf na číslice 1 až 5 u sloupce f49v: psal je písař, nebo pozdější foliátor? Tvoje oko říká foliátor, rozhodnuté to není ([čísla](pozorovani/cisla.md)). Jde o to, jestli někoho shánět.
 
 ## Co se změnilo v pořádku

@@ -11,6 +11,7 @@ TRANSLITERATION = """<f1r>      <! $Q=A $P=A $F=a $B=1 $I=T $L=A $H=1 $C=1 $X=V>
 @pytest.fixture
 def project(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
     monkeypatch.setattr(build_site, "ROOT", tmp_path)
+    monkeypatch.setattr(build_site, "IMAGE_ORIGINS", [])
     (tmp_path / "data").mkdir()
     (tmp_path / "data" / "ZL3b-n.txt").write_text(TRANSLITERATION, encoding="latin-1")
     (tmp_path / "images").mkdir()
@@ -102,36 +103,26 @@ def test_full_ignores_cache(project: Path) -> None:
     assert site.rewritten == 0
 
 
-def test_script_names_under_scripts_are_unique() -> None:
-    scripts = build_site.ROOT / "scripts"
-    paths = [
-        path.relative_to(build_site.ROOT).as_posix()
-        for path in scripts.rglob("*")
-        if path.is_file() and "__pycache__" not in path.parts
-    ]
-    repeated = {
-        name: found
-        for name, found in build_site.scripts_by_name(paths).items()
-        if len(found) > 1 and name not in {"__init__.py", "__main__.py", "README.md"}
-    }
+def test_main_raises_on_link_to_missing_target(project: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    (project / "docs" / "a.md").write_text("# Page A\n\nLink to [nothing](nowhere.md).\n", encoding="utf-8")
+    monkeypatch.setattr("sys.argv", ["build_site.py", "--jobs", "1"])
 
-    assert repeated == {}
+    with pytest.raises(ValueError, match="1 links in md to a missing target"):
+        build_site.main()
 
 
-def test_moved_script_is_found_by_its_top_level_path(project: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+def test_moved_script_is_not_found_by_its_old_path(project: Path) -> None:
     (project / "scripts" / "archive").mkdir(parents=True)
     (project / "scripts" / "archive" / "old_measure.py").write_text('"""An old measurement."""\n', encoding="utf-8")
-    (project / "scripts" / "archive" / "old_figure.py").write_text('"""Draws the picture."""\n', encoding="utf-8")
-    (project / "docs" / "c.md").write_text(
-        "# Page C\n\nMeasured by `scripts/old_measure.py`, see [it](../scripts/old_measure.py).\n", encoding="utf-8"
-    )
-    monkeypatch.setattr(build_site, "IMAGE_ORIGINS", [("images/picture.png", "", ["scripts/old_figure.py"])])
+    (project / "docs" / "c.md").write_text("# Page C\n\nSee [it](../scripts/old_measure.py).\n", encoding="utf-8")
 
     site = build_site.build(jobs=1)
 
-    assert site.broken == []
-    assert site.missing_references == []
-    page = (project / "site" / "d" / "docs" / "c.html").read_text(encoding="utf-8")
-    assert page.count("scripts/archive/old_measure.py") == 2
-    pages = [path.read_text(encoding="utf-8") for path in (project / "site").rglob("*.html")]
-    assert any("scripts/archive/old_figure.py" in text for text in pages)
+    assert site.missing_references == [("docs/c.md", "../scripts/old_measure.py")]
+
+
+def test_image_origin_naming_missing_script_fails(project: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(build_site, "IMAGE_ORIGINS", [("images/picture.png", "", ["scripts/old_figure.py"])])
+
+    with pytest.raises(ValueError, match="scripts/old_figure.py"):
+        build_site.build(jobs=1)
