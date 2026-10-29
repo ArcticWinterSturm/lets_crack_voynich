@@ -1,0 +1,90 @@
+
+Probe before the pool: can label_readback's plant check pass on the rosettes map's labels (fRos) under today's
+canon? The plant (F 0.1, as registered) and plantF5 (F 0.5, the manuscript mode of partial cipher) of
+geo_readback.make_text in the labels' shape, one real search and one dealt wheel each, through label_readback.check.
+
+Prediction (written before any run): both plants above the dealt wheel by hundreds of bits and read back >= 0.15;
+the plant's true machine NOT first: a tie within ~2 bits with its step one/none and block/line twins (as on
+26 Oct: rank 3, 1.3 bits behind), so "true rank <= 1" fails for plant, and for plantF5 the rank is worse.
+Done wrong if: a plant at or under its dealt wheel, or read back < 0.15 (the generator or reader broken under the
+canon), or the true machine missing from the top table entirely.
+
+Run from data/: PYTHONPATH=../scripts python3 fros_probe.py > label_readback_fRos2_probe_run.txt
+
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py)
+CONTROL box.control 0.1: label_readback
+registered 2026-10-29T16:37:12Z before any measurement; rule sha256 29a8305e801e0cd6bbd02d45a5aae8abe7bc3e38d58eead841e032e49ec24a7e
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "geo_readback.measure",
+ "measure sha256": "59b86c23af0ae67cfadbab89ecda4e3a98b55659850daed27fcae80b5ac4ac34",
+ "name": "label_readback",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "excess > 0",
+    "name": "plant above the dealt wheels",
+    "summary": "every"
+   },
+   {
+    "candidates": "plant",
+    "condition": "true rank <= 1",
+    "name": "plant's machine first",
+    "summary": "every"
+   },
+   {
+    "candidates": "plant",
+    "condition": "read back >= 0.15",
+    "name": "plant reads back above chance",
+    "summary": "every"
+   },
+   {
+    "candidates": "timm",
+    "condition": "excess <= 0",
+    "name": "timm not found",
+    "summary": "every"
+   }
+  ],
+  "holds": "excess > 0",
+  "power": null,
+  "prediction": "the plant's machine first and above its dealt wheels (as on f66r); timm\n          inside; the labels of every hand inside the nulls unless the sign rule is the right one, in which case\n          hand 1 (his hand, 270 labels) shows it first; the share of labels whose first glyph is a row sign\n          (o k t ...) is over 0.8 (D9: lone words begin ok 92 %), so the signs null will barely move for them:\n          the wheel null decides.",
+  "show": [
+   "G",
+   "excess",
+   "rank",
+   "true rank",
+   "read back",
+   "read",
+   "best"
+  ]
+ },
+ "script": "label_readback.py",
+ "script sha256": "2623f5e3939d7b02e68a2dc3d25067d8bd6c5502d222656146c299935e37cadd",
+ "seed": 2610,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 17,
+  "sha256": "9a070172ec6ecda8ed17848287a51220ffb94a2cfc8d06c562d61addcec76282"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  the plant's machine first and above its dealt wheels (as on f66r); timm
+            inside; the labels of every hand inside the nulls unless the sign rule is the right one, in which case
+            hand 1 (his hand, 270 labels) shows it first; the share of labels whose first glyph is a row sign
+            (o k t ...) is over 0.8 (D9: lone words begin ok 92 %), so the signs null will barely move for them:
+            the wheel null decides.
+changes of the tool after an earlier look (known before this run):
+  none
+labels as lines of one word, body rest, tol 1.0; hands: fRos 137 labels
+  hand fRos: first glyph a row sign in 88% (o 92, d 15, a 6, y 6, s 4, ch 3, sh 3, r 3)
+
+fRos plant (true machine: letter thread after step none | line place lone next 12|34 cw): G wheel 1330.564, null G max wheel nan, G 1330.564, excess nan, rank nan, best letter thread after step cipherclass (agent) | line place lone next 1|2|34 cw, read 0.993, key first 0, true rank 3, true raw rank 699, true read 0.993, read back 0.466, seconds 226.200
+
+probe stopped after the plant row: top_table needs >= 2 wheel draws (z of one draw is nan), KeyError; plantF5, timm and manuscript not run.
+result: true rank 3 (best: step cipherclass | line place 1|2|34, a twin of the true step none | line place 12|34), read back 0.466, G over one dealt wheel 1330.6 bits, 226 s per search on x86.
+verdict of the probe: the check "plant's machine first" fails as on 26 Oct; nothing goes to the pool.
