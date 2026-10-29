@@ -1,6 +1,6 @@
 """
-Pages of the site: the frame every page is written into, the menu at the side, the index of the search, the assets,
-and the writing of files only when their text changed.
+Pages of the site: the frame every page is written into, the menu at the side (a tree of folders), the index of the
+search, the assets, and the writing of files only when their text changed.
 """
 
 from __future__ import annotations
@@ -10,7 +10,9 @@ import json
 import posixpath
 import unicodedata
 from pathlib import Path
+from dataclasses import field
 from urllib.parse import quote
+from dataclasses import dataclass
 
 from tools.site import config
 from tools.site.config import SITE_DIR
@@ -20,13 +22,10 @@ from tools.site.config import SITE_NAME
 from tools.site.config import CACHE_FILE
 from tools.site.markdown import Document
 from tools.site.paths import natural_key
-from tools.site.config import LAST_SECTION
+from tools.site.config import FOLDER_PAGE
 from tools.site.paths import relative_href
 from tools.site.config import TOC_MAX_LEVEL
-from tools.site.config import SECTION_TITLES
 from tools.site.markdown import SearchSection
-from tools.site.config import MANIFEST_SECTION
-from tools.site.config import PINNED_DOCUMENTS
 
 ASSETS = Path(__file__).resolve().parent / "assets"
 STYLE = (ASSETS / "style.css").read_text(encoding="utf-8")
@@ -100,17 +99,13 @@ class Pages:
         return self.shared_navigations[folder]
 
     def render_navigation_from(self, page_out: str) -> str:
-        sections: dict[str, list[Document]] = {}
-        for document in self.documents:
-            sections.setdefault(section_title(document.source), []).append(document)
-
-        parts = []
-        for position, (title, documents) in enumerate(sections.items()):
-            links = "".join(render_navigation_link(page_out, document) for document in documents)
-            is_open = position < 2 or any(document.out == page_out for document in documents)
-            parts.append(
-                f'<details{" open" if is_open else ""}><summary>{html.escape(title)}</summary>{links}</details>'
-            )
+        """
+        The first two roots of the menu are open, and every folder that holds the page.
+        """
+        parts = [
+            render_menu_folder(page_out, folder, is_open=position < 2 or page_out in folder.outs)
+            for position, folder in enumerate(self.menu)
+        ]
 
         extras = [
             (f"{SITE_DIR}/g/index.html", "Galerie"),
@@ -172,6 +167,24 @@ def render_toc(document: Document) -> str:
     return f'<details class="toc" open><summary>Obsah stránky</summary><nav>{links}</nav></details>'
 
 
+def render_menu_folder(page_out: str, folder: MenuFolder, is_open: bool) -> str:
+    """
+    A folder of the menu: its title (a link to its page when it has one), its documents, then its folders. A folder
+    with nothing but its page is a plain link.
+    """
+    title = html.escape(folder.title)
+    if folder.page is not None:
+        current = " class=current" if folder.page.out == page_out else ""
+        title = f'<a{current} href="{relative_href(page_out, folder.page.out)}">{title}</a>'
+
+    links = "".join(render_navigation_link(page_out, document) for document in folder.documents)
+    inner = "".join(render_menu_folder(page_out, child, is_open=page_out in child.outs) for child in folder.folders)
+    if not links and not inner:
+        return title
+
+    return f"<details{' open' if is_open else ''}><summary>{title}</summary>{links}{inner}</details>"
+
+
 def render_navigation_link(page_out: str, document: Document) -> str:
     label = posixpath.basename(document.source).removesuffix(".md")
     current = " class=current" if document.out == page_out else ""
@@ -179,26 +192,90 @@ def render_navigation_link(page_out: str, document: Document) -> str:
     return f'<a{current} href="{relative_href(page_out, document.out)}">{html.escape(label)}{subtitle}</a>'
 
 
-def document_sort_key(document: Document) -> tuple[int, int, list[str | int]]:
-    titles = list(SECTION_TITLES.values())
-    title = section_title(document.source)
-    section_rank = titles.index(title) if title in titles else len(titles) + (title == MANIFEST_SECTION)
-    if title == LAST_SECTION:
-        section_rank = len(titles) + 2
-    pinned_rank = (
-        PINNED_DOCUMENTS.index(document.source) if document.source in PINNED_DOCUMENTS else len(PINNED_DOCUMENTS)
-    )
-    return section_rank, pinned_rank, natural_key(document.source)
+def document_sort_key(document: Document) -> tuple[int, list[str | int]]:
+    pinned = config.PINNED_DOCUMENTS
+    pinned_rank = pinned.index(document.source) if document.source in pinned else len(pinned)
+    return pinned_rank, natural_key(document.source)
 
 
-def section_title(source: str) -> str:
-    directory = parent_of(source)
-    if directory in SECTION_TITLES:
-        return SECTION_TITLES[directory]
-    if directory.startswith("data"):
-        return MANIFEST_SECTION
+def build_menu(documents: list[Document]) -> list[MenuFolder]:
+    """
+    The tree of the menu from the documents in their order: every folder that holds a document, and every titled
+    folder above one, sits in the nearest such folder above it; the roots of the menu and the top folders are roots.
 
-    return directory
+    Returns:
+        The roots in the order of the menu.
+    """
+    folders: dict[str, MenuFolder] = {}
+    for document in documents:
+        path = parent_of(document.source)
+        for ancestor in titled_ancestors(path):
+            folders.setdefault(ancestor, MenuFolder(path=ancestor))
+
+        folder = folders.setdefault(path, MenuFolder(path=path))
+        if posixpath.basename(document.source) == FOLDER_PAGE and path != ".":
+            folder.page = document
+        else:
+            folder.documents.append(document)
+
+    roots = []
+    for path in sorted(folders, key=natural_key):
+        folder, parent = folders[path], menu_parent(path, folders)
+        folder.title = config.FOLDER_TITLES.get(path, path if parent is None else path[len(parent) + 1 :])
+        (roots if parent is None else folders[parent].folders).append(folder)
+
+    for folder in folders.values():
+        folder.folders.sort(key=folder_rank)
+    roots.sort(key=folder_rank)
+    for root in roots:
+        collect_outs(root)
+
+    return roots
+
+
+def titled_ancestors(path: str) -> list[str]:
+    ancestors = []
+    while path != ".":
+        path = parent_of(path)
+        if path in config.FOLDER_TITLES and path != ".":
+            ancestors.append(path)
+
+    return ancestors
+
+
+def menu_parent(path: str, folders: dict[str, MenuFolder]) -> str | None:
+    if path in config.MENU_ROOTS:
+        return None
+
+    ancestor = parent_of(path)
+    while ancestor != ".":
+        if ancestor in folders:
+            return ancestor
+        ancestor = parent_of(ancestor)
+
+    return None
+
+
+def folder_rank(folder: MenuFolder) -> tuple[int, int, list[str | int]]:
+    titled = list(config.FOLDER_TITLES)
+    if folder.path in config.MENU_ROOTS:
+        return 0, config.MENU_ROOTS.index(folder.path), []
+    if folder.path in config.LAST_FOLDERS:
+        return 3, 0, natural_key(folder.path)
+    if folder.path in config.FOLDER_TITLES:
+        return 1, titled.index(folder.path), []
+
+    return 2, 0, natural_key(folder.path)
+
+
+def collect_outs(folder: MenuFolder) -> set[str]:
+    folder.outs = {document.out for document in folder.documents}
+    if folder.page is not None:
+        folder.outs.add(folder.page.out)
+    for child in folder.folders:
+        folder.outs |= collect_outs(child)
+
+    return folder.outs
 
 
 PAGE_TEMPLATE = """<!doctype html>
@@ -231,3 +308,17 @@ PAGE_TEMPLATE = """<!doctype html>
 </body>
 </html>
 """
+
+
+@dataclass
+class MenuFolder:
+    """
+    A folder of the menu: its page (README.md), its documents, its folders, and the outputs of all pages inside it.
+    """
+
+    path: str
+    title: str = ""
+    page: Document | None = None
+    documents: list[Document] = field(default_factory=list)
+    folders: list[MenuFolder] = field(default_factory=list)
+    outs: set[str] = field(default_factory=set)

@@ -89,9 +89,9 @@ class Documents:
     def render_fingerprint(self) -> str:
         """
         Everything besides its own text that the markdown of a document is rendered against: where every
-        file and folder of the project leads (links, bare file names, scans of pages), the codes and claims of
-        the register of facts and the page of machines (codes), the SVGs that go inline and which pictures are
-        shown as previews.
+        file and folder of the project leads (links, bare file names, scans of pages, data on GitHub), the codes and
+        claims of the register of facts and the page of machines (codes), the SVGs that go inline and which pictures
+        are shown as previews.
         """
         svgs = [(path, *file_signature(path)) for path in self.images if suffix_of(path) == ".svg"]
         previewed = [
@@ -103,6 +103,7 @@ class Documents:
         state = (
             sorted(self.targets.items()),
             sorted(self.dir_targets.items()),
+            sorted(self.github_targets.items()),
             svgs,
             previewed,
             sorted(self.facts.items()),
@@ -238,7 +239,7 @@ class Documents:
             (
                 f"{SITE_DIR}/soubory.html",
                 "Soubory",
-                f"{len(self.listed_files)} skriptů a výstupů",
+                f"{len(self.listed_files)} skriptů a nástrojů",
             )
         )
         items = "".join(
@@ -273,8 +274,8 @@ class Documents:
         out = f"{SITE_DIR}/soubory.html"
         parts = [
             "<h1>Soubory</h1>",
-            '<p class="meta">Skripty, testy a datové výstupy. Malé textové soubory mají vlastní stránku; '
-            "velké korpusy a binární soubory jsou jen vyjmenované s odkazem na originál.</p>",
+            '<p class="meta">Skripty, testy a nástroje. Malé textové soubory mají vlastní stránku, ostatní jsou jen '
+            "vyjmenované s odkazem na originál. Data (<code>data/</code>) tu nejsou, odkazy na ně vedou na GitHub.</p>",
             '<input id="ui-filter" type="search" placeholder="Filtrovat podle názvu…">',
         ]
         by_directory = group_by_folder(self.listed_files)

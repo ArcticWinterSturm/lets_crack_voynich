@@ -9,6 +9,7 @@ import re
 import html
 import tomllib
 import posixpath
+from urllib.parse import quote
 from urllib.parse import unquote
 
 from markdown_it.token import Token
@@ -244,8 +245,7 @@ class Links:
             link.attrSet("title", "Cíl odkazu v projektu neexistuje")
             return None
 
-        target_out, target_fragment = self.target_of(found)
-        link.attrSet("href", relative_href(document.out, target_out, fragment or target_fragment))
+        link.attrSet("href", self.href_of(document.out, found, fragment))
         return found if is_image(found) else None
 
     def rewrite_image(self, document: Document, image: Token, caption: str) -> str | None:
@@ -292,8 +292,7 @@ class Links:
             if is_image(linked):
                 self.note_image(linked, document)
 
-            target = self.target_of(linked)
-            return f'href="{relative_href(document.out, target[0], fragment or target[1])}"'
+            return f'href="{self.href_of(document.out, linked, fragment)}"'
 
         return re.sub(r'href="(?!#)([^"]+)"', rewritten, (config.ROOT / source).read_text(encoding="utf-8"))
 
@@ -309,7 +308,7 @@ class Links:
         if is_image(found):
             self.note_image(found, document)
 
-        href = relative_href(document.out, *self.target_of(found))
+        href = self.href_of(document.out, found)
         code.type = "html_inline"
         code.content = f'<a class="path" href="{href}"><code>{html.escape(content)}</code></a>'
 
@@ -329,7 +328,7 @@ class Links:
             posixpath.normpath(posixpath.join(parent_of(document.source), cleaned)),
         ]
         for candidate in candidates:
-            if candidate in self.targets or candidate in self.dir_targets:
+            if candidate in self.targets or candidate in self.dir_targets or candidate in self.github_targets:
                 return candidate
 
         same_name = self.paths_by_name.get(posixpath.basename(cleaned), [])
@@ -339,6 +338,16 @@ class Links:
             return matching[0]
 
         return None
+
+    def href_of(self, page_out: str, path: str, fragment: str = "") -> str:
+        """
+        The href on a page for a file or folder of the project: relative to the page, or to GitHub for data.
+        """
+        if path in self.github_targets:
+            return self.github_targets[path] + (f"#{quote(fragment)}" if fragment else "")
+
+        target_out, target_fragment = self.target_of(path)
+        return relative_href(page_out, target_out, fragment or target_fragment)
 
     def target_of(self, path: str) -> tuple[str, str]:
         """

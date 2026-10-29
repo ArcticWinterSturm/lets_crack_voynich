@@ -6,6 +6,8 @@ Statický web bez serveru: `index.html` v kořeni repa, všechno ostatní v `sit
 python3 scripts/build_site.py [--jobs N] [--full]
 ```
 
+**Menu** je strom složek s dokumenty (`config.FOLDER_TITLES`, `MENU_ROOTS`): napřed kořen repa, Distributed analysis a RemoteFox analýza, pak ostatní; `README.md` složky je její stránka (odkaz na nadpisu složky), ne položka. **Data** (`data/`) na webu nejsou, kromě obrázků v galerii: odkaz na soubor nebo složku pod `data/` vede na GitHub, a jen na to, co by tam git ukázal (sledované, nebo nové a neignorované); jiný cíl je chybějící cíl. Build proto běží jen v git checkoutu.
+
 Build je přírůstkový. Odkaz na neexistující cíl (markdown odkaz, obrázek, odkaz v SVG), rozbitý odkaz nebo kotva ve vygenerovaném HTML, skript v `IMAGE_ORIGINS`, který neexistuje, a každá chyba direktivy = chyba buildu (`ValueError`, návratový kód 1). Cesta v backtickách, která nikam nevede, chyba není (často jmenuje plánovaný nebo smazaný soubor); jen se neprolinkuje.
 
 ## Moduly
@@ -70,7 +72,7 @@ Obojí přijde s baterií analýz (plán, fáze 3a); smlouva rendereru se pro n�
 
 ## Testy
 
-`tests/tools/site/` po modulech (`test_site_cache.py`, `test_site_links.py`, `test_site_markdown.py`, `test_site_gallery.py`, `test_site_directives.py`), celá skupina pod deset sekund:
+`tests/tools/site/` po modulech (`test_site_cache.py`, `test_site_links.py`, `test_site_menu.py`, `test_site_markdown.py`, `test_site_gallery.py`, `test_site_directives.py`), celá skupina pod deset sekund:
 
 ```
 timeout -s KILL 120 ~/voynich_venv/bin/python3 -m pytest -q tests/tools/site

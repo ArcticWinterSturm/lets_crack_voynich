@@ -1,7 +1,7 @@
 """
-What the site is made of: where it is written, which documents lead the menu and the home page, which documents carry
-the codes of the project, and who writes which pictures. Tests change `ROOT` and `IMAGE_ORIGINS`, so the rest of the
-package reads them as `config.ROOT` and `config.IMAGE_ORIGINS`.
+What the site is made of: where it is written, the folders of the menu and which documents lead it and the home page,
+which documents carry the codes of the project, and who writes which pictures. Tests change `ROOT`, `IMAGE_ORIGINS`,
+`FOLDER_TITLES` and `MENU_ROOTS`, so the rest of the package reads them through `config`.
 """
 
 from pathlib import Path
@@ -26,34 +26,49 @@ SKIPPED_DIRS = {
     "__pycache__",
     ".git",
 }
-SKIPPED_FILES = {"index.html", "uv.lock", ".gitignore", "RELACE.md", "README.md", "data/naibbe/README.md"}
+SKIPPED_FILES = {"index.html", "uv.lock", ".gitignore", "RELACE.md", "README.md"}
 IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg"}
 TEXT_SUFFIXES = {".py", ".txt", ".tsv", ".csv", ".log", ".xml", ".toml", ".json"}
 TABLE_SUFFIXES = {".tsv": "\t", ".csv": ","}
 MAX_VIEWABLE_BYTES = 200_000
-BULK_DIR_FILE_COUNT = 60
 THUMBNAIL_SIZE = (360, 360)
 ARTICLE_IMAGE_SIZE = (1600, 2400)
 ARTICLE_IMAGE_BYTES = 500_000
 TOC_MAX_LEVEL = 3
 
 
-LAST_SECTION = "Náměty na články"
-SECTION_TITLES = {
+# Data are not on the site: a link to a file or folder under DATA_DIR leads to it on GitHub, and only to what git
+# would show there (tracked, or new and not ignored). Pictures under DATA_DIR stay in the gallery.
+DATA_DIR = "data"
+GITHUB_FILE = "https://github.com/Bystroushaak/lets_crack_voynich/blob/main/"
+GITHUB_FOLDER = "https://github.com/Bystroushaak/lets_crack_voynich/tree/main/"
+
+
+# The menu is a tree of the folders that hold documents, each folder inside the nearest folder above it that is in
+# the menu. MENU_ROOTS lead the menu in this order and never sit inside another folder ("." holds the documents of the
+# project root). Siblings follow the order of FOLDER_TITLES, folders without a title (shown by their path) after them,
+# LAST_FOLDERS last. The README.md of a folder is its page: the title of the folder links it.
+FOLDER_PAGE = "README.md"
+MENU_ROOTS = (".", "docs/distributed", "remotefox")
+FOLDER_TITLES = {
     ".": "Čtení",
-    "remotefox": "RemoteFox výzkum",
+    "docs/distributed": "Distributed analysis",
+    "docs/distributed/rodiny": "Rodiny",
+    "docs/distributed/korpusy": "Korpusy a míry",
+    "docs/distributed/vm": "VM",
+    "docs/distributed/refaktor": "Refactoring",
+    "remotefox": "RemoteFox analýza",
     "docs": "Podklady",
-    "tools": "Nástroje",
-    "scripts": "Scripty",
     "docs/pozorovani": "Pozorování",
     "docs/gramatika": "Gramatika",
     "docs/hypotezy_agenti": "Hypotézy agentů",
     "docs/reserse": "Rešerše",
     "docs/popisky": "Popisky",
-    "docs/distributed/rodiny": "Rodiny pokusů",
-    "docs/clanky": LAST_SECTION,
+    "docs/clanky": "Náměty na články",
+    "tools": "Nástroje",
+    "scripts": "Scripty",
 }
-MANIFEST_SECTION = "Korpusy"
+LAST_FOLDERS = ("docs/clanky",)
 PINNED_DOCUMENTS = [
     "KARTA.md",
     "RUKOPIS.md",
@@ -74,7 +89,6 @@ PINNED_DOCUMENTS = [
     "docs/EXPERIMENTY.md",
     "docs/FAKTA.md",
     "docs/log.md",
-    "docs/distributed/rodiny/README.md",
     "docs/pozorovani/SOUHRN.md",
     "docs/pozorovani/poradi_slov.md",
     "docs/pozorovani/hranice_slov.md",
@@ -86,8 +100,6 @@ PINNED_DOCUMENTS = [
     "docs/gramatika/PARALELY.md",
     "docs/gramatika/navod_pisare.md",
     "scripts/INDEX.md",
-    "docs/distributed/korpusy/korpusy_soubory.md",
-    "docs/distributed/korpusy/jazyky_skupiny.md",
 ]
 HOME_CARDS = [
     ("RUKOPIS.md", "Rukopis", "historie, znaky, přepis"),

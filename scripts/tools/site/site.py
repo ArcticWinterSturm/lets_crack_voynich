@@ -11,20 +11,25 @@ from tools.site import config
 from tools.site.links import Links
 from tools.site.pages import Pages
 from tools.site.scans import Scans
+from tools.site.config import DATA_DIR
 from tools.site.config import SITE_DIR
 from tools.site.gallery import Gallery
 from tools.site.paths import parent_of
 from tools.site.paths import suffix_of
 from tools.site.cache import BuildCache
 from tools.site.markdown import Heading
+from tools.site.pages import MenuFolder
+from tools.site.pages import build_menu
 from tools.site.paths import dir_anchor
 from tools.site.config import CACHE_FILE
 from tools.site.markdown import Document
 from tools.site.markdown import ImageUse
 from tools.site.paths import natural_key
 from tools.site.previews import Previews
+from tools.site.config import GITHUB_FILE
 from tools.site.scans import LocatedLocus
 from tools.site.documents import Documents
+from tools.site.config import GITHUB_FOLDER
 from tools.site.config import TEXT_SUFFIXES
 from tools.site.link_check import LinkCheck
 from tools.site.paths import image_out_path
@@ -35,7 +40,7 @@ from tools.site.paths import document_out_path
 from tools.site.paths import find_project_files
 from tools.site.config import MAX_VIEWABLE_BYTES
 from tools.site.markdown import RenderedDocument
-from tools.site.config import BULK_DIR_FILE_COUNT
+from tools.site.paths import find_repository_files
 
 
 class Site(Documents, Links, LinkCheck, Scans, Gallery, Previews, Pages):
@@ -58,6 +63,8 @@ class Site(Documents, Links, LinkCheck, Scans, Gallery, Previews, Pages):
         self.viewable_files: list[str] = []
         self.targets: dict[str, str] = {}
         self.dir_targets: dict[str, tuple[str, str]] = {}
+        self.github_targets: dict[str, str] = {}
+        self.menu: list[MenuFolder] = []
         self.paths_by_name: dict[str, list[str]] = {}
         self.missing_references: list[tuple[str, str]] = []
         self.scans_behind: dict[str, list[str]] = {}
@@ -81,14 +88,21 @@ class Site(Documents, Links, LinkCheck, Scans, Gallery, Previews, Pages):
         self.thumbnails_created = 0
 
     def discover_sources(self) -> None:
+        """
+        Find every file of the project and what its link leads to: a document to its page, a picture to its page in
+        the gallery, a small text file to its page, another file to itself. Files under `DATA_DIR` other than
+        pictures get no page; a link to them leads to GitHub.
+        """
         sources = find_project_files()
-        files_per_dir: dict[str, int] = {}
-        for path in sources:
-            if suffix_of(path) not in IMAGE_SUFFIXES:
-                files_per_dir[parent_of(path)] = files_per_dir.get(parent_of(path), 0) + 1
+        in_data = [path for path in sources if is_data(path) and suffix_of(path) not in IMAGE_SUFFIXES]
+        if in_data:
+            self.link_data_to_github(in_data)
 
         for path in sources:
             suffix = suffix_of(path)
+            if is_data(path) and suffix not in IMAGE_SUFFIXES:
+                continue
+
             self.paths_by_name.setdefault(posixpath.basename(path), []).append(path)
             self.targets[path] = path
 
@@ -103,13 +117,13 @@ class Site(Documents, Links, LinkCheck, Scans, Gallery, Previews, Pages):
                 continue
 
             self.listed_files.append(path)
-            is_bulk = path.startswith("data/") and files_per_dir[parent_of(path)] > BULK_DIR_FILE_COUNT
             is_small = (config.ROOT / path).stat().st_size <= MAX_VIEWABLE_BYTES
-            if suffix in TEXT_SUFFIXES and is_small and not is_bulk:
+            if suffix in TEXT_SUFFIXES and is_small:
                 self.viewable_files.append(path)
                 self.targets[path] = f"{SITE_DIR}/f/{path}.html"
 
         self.documents.sort(key=document_sort_key)
+        self.menu = build_menu(self.documents)
         missing_writers = sorted(
             {script for _, _, scripts in config.IMAGE_ORIGINS for script in scripts} - set(self.targets)
         )
@@ -128,8 +142,29 @@ class Site(Documents, Links, LinkCheck, Scans, Gallery, Previews, Pages):
         self.relate_pages_to_scans()
         self.locate_loci_on_scans()
 
+    def link_data_to_github(self, in_data: list[str]) -> None:
+        """
+        A file under `DATA_DIR` that git would show on GitHub, and every folder above it, leads there; a file git
+        would not show (ignored, a cache or a big output) leads nowhere, so a link to it is a link to a missing target.
+        """
+        shown = find_repository_files(DATA_DIR)
+        for path in in_data:
+            if path not in shown:
+                continue
+
+            self.github_targets[path] = GITHUB_FILE + path
+            self.paths_by_name.setdefault(posixpath.basename(path), []).append(path)
+            folder = parent_of(path)
+            while folder != "." and folder not in self.github_targets:
+                self.github_targets[folder] = GITHUB_FOLDER + folder
+                folder = parent_of(folder)
+
     def file_dirs(self) -> list[str]:
         return sorted({parent_of(path) for path in self.listed_files}, key=natural_key)
 
     def save_cache(self) -> None:
         self.next_cache.save(config.ROOT / CACHE_FILE)
+
+
+def is_data(path: str) -> bool:
+    return path.startswith(DATA_DIR + "/")

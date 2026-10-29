@@ -12,6 +12,8 @@ import unicodedata
 from datetime import datetime
 from urllib.parse import quote
 
+import sh
+
 from tools.site import config
 from tools.site.config import SITE_DIR
 from tools.site.config import HOME_SOURCE
@@ -50,6 +52,16 @@ def find_project_files() -> list[str]:
             found.append(relative)
 
     return sorted(found, key=natural_key)
+
+
+def find_repository_files(folder: str) -> set[str]:
+    """
+    Files under the folder that GitHub shows once the work is committed: tracked, or new and not ignored. Fails when
+    the project is not a git checkout.
+    """
+    git = sh.git.bake("--no-pager", "-C", str(config.ROOT), _tty_out=False)
+    listed = str(git("ls-files", "-z", "--cached", "--others", "--exclude-standard", "--", folder))
+    return {path for path in listed.split("\0") if path}
 
 
 def group_by_folder(paths: list[str]) -> dict[str, list[str]]:

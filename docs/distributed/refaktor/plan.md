@@ -98,6 +98,6 @@ RemoteFox 29. 10. k synced blokům a datům v markdownu: „idealni by bylo neco
 | 2 | box: language, plaintext, score (tři floory → jeden, test parity na hotových checkpointech), memory, job, native, profil abecedy | po resetu 30. 10. |
 | 3 | `analysis/`, `bruteforcers/`, `pool/`, `figures/`, `tools/`; mapa runneru; deploy | mezi vlnami |
 | 3a | analýzy sjednotit na `box.sources` (jeho čtení, kde existují; RemoteFox: „tohle asi chce sjednotit a projet znova analýzy a pak updatovat dokumenty s měřeníma“): 23 z 55 čte text mimo box (21 jen `canon_alphabet` / `corpus` / `cipher_units` / `core_vocabulary`, 2 smíšeně; odhad z importů 29. 10.) → přepsat; pak všech 55 znovu, výstupy do `data/results/`, tabulka staré číslo → nové, změny do FAKTA, dokumentů a měření na jeho stránkách | po fázi 2 (box.language) |
-| 4 | šablona lamače, README všude, skilly | nakonec |
+| 4 | šablona lamače, README všude (oddíl „Jak to funguje v kódu“ [Bruteforceru](../bruteforcer.md#jak-to-funguje-v-kodu) přejde do README krabiček), skilly | nakonec |
 
 Každá fáze ve worktree; slévá controller, po slití build v hlavním checkoutu, celá sada testů, kontrola uzávěru 0.

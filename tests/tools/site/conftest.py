@@ -1,5 +1,6 @@
 from pathlib import Path
 
+import sh
 import pytest
 from PIL import Image
 from tools.site import config
@@ -13,8 +14,9 @@ TRANSLITERATION = """<f1r>      <! $Q=A $P=A $F=a $B=1 $I=T $L=A $H=1 $C=1 $X=V>
 def project(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
     """
     A project of three documents and one picture: the home page links page B, page A links a section of B and shows
-    the picture.
+    the picture. It is a git checkout with nothing committed, so every file not ignored would be on GitHub.
     """
+    sh.git("init", "-q", str(tmp_path))
     monkeypatch.setattr(config, "ROOT", tmp_path)
     monkeypatch.setattr(config, "IMAGE_ORIGINS", [])
     (tmp_path / "data").mkdir()

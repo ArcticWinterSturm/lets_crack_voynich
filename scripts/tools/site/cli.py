@@ -36,6 +36,7 @@ def main() -> None:
     parser.add_argument("--full", action="store_true", help="ignore the cache and render everything again")
     arguments = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(message)s")
+    logging.getLogger("sh").setLevel(logging.WARNING)
     Image.MAX_IMAGE_PIXELS = None
 
     site = build(jobs=arguments.jobs, full=arguments.full)

@@ -172,7 +172,7 @@ class Scans:
             for page in pages
         )
         source = (
-            f'<a href="{relative_href(page_out, self.targets[TRANSLITERATION])}">{html.escape(TRANSLITERATION)}</a>'
+            f'<a href="{self.href_of(page_out, TRANSLITERATION)}">{html.escape(TRANSLITERATION)}</a>'
         )
         guide = (
             f'<a href="{relative_href(page_out, self.targets[TRANSLITERATION_GUIDE], "prepis")}">jak se přepis čte</a>'

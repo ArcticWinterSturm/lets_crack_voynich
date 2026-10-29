@@ -57,3 +57,33 @@ def test_image_origin_naming_missing_script_fails(project: Path, monkeypatch: py
 
     with pytest.raises(ValueError, match="scripts/old_figure.py"):
         cli.build(jobs=1)
+
+
+def test_data_are_not_pages_and_their_links_lead_to_github(project: Path) -> None:
+    (project / "data" / "results").mkdir()
+    (project / "data" / "results" / "README.md").write_text("# A result\n", encoding="utf-8")
+    (project / "data" / "results" / "run.txt").write_text("numbers\n", encoding="utf-8")
+    (project / "docs" / "c.md").write_text(
+        "# Page C\n\n[result](../data/results/README.md#a) [folder](../data/results/) `data/results/run.txt`\n",
+        encoding="utf-8",
+    )
+
+    site = cli.build(jobs=1)
+
+    assert "data/results/README.md" not in {document.source for document in site.documents}
+    assert not (project / "site" / "f" / "data").exists()
+    page = (project / "site" / "d" / "docs" / "c.html").read_text(encoding="utf-8")
+    github = "https://github.com/Bystroushaak/lets_crack_voynich"
+    assert f'href="{github}/blob/main/data/results/README.md#a"' in page
+    assert f'href="{github}/tree/main/data/results"' in page
+    assert f'<a class="path" href="{github}/blob/main/data/results/run.txt"><code>' in page
+
+
+def test_link_to_data_git_would_not_show_is_a_missing_target(project: Path) -> None:
+    (project / ".gitignore").write_text("data/big.jsonl\n", encoding="utf-8")
+    (project / "data" / "big.jsonl").write_text("{}\n", encoding="utf-8")
+    (project / "docs" / "c.md").write_text("# Page C\n\n[big](../data/big.jsonl) [gone](../data/gone.txt)\n")
+
+    site = cli.build(jobs=1)
+
+    assert site.missing_references == [("docs/c.md", "../data/big.jsonl"), ("docs/c.md", "../data/gone.txt")]
