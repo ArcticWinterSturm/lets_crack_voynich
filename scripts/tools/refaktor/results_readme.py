@@ -3,7 +3,7 @@ README of every folder of data/results/ and the catalog data/results/README.md.
 
 fill:    a README.md for every leaf folder and every family folder the data move (data_move.py) made, filled by
          machine: the header is the first ```toml block (what, question, measure, null, control from the producing
-         script's docstring; result and verdict from docs/fakta/fakta.toml rows and `**Výsledek:**` of
+         script's docstring, its old data paths rewritten by the move map; result and verdict from docs/fakta/fakta.toml rows and `**Výsledek:**` of
          docs/EXPERIMENTY.md / remotefox/remotefox_analyza_kola_pokusy.md sections that name the folder's files;
          date and commit from git, as the data manifest has them); what cannot be found is "nezapsáno". A README
          whose header says anything but vyplneno = "auto…" is left alone.
@@ -35,6 +35,7 @@ from dataclasses import dataclass
 from tools.refaktor.data_move import MANIFEST
 from tools.refaktor.data_move import read_plan
 from tools.refaktor.data_move import leaves_of_new_paths
+from tools.refaktor.rewrite_paths import PathRewriter
 
 log = logging.getLogger("results_readme")
 
@@ -50,7 +51,7 @@ LABELS = {
     "nula": r"Nulls?",
     "kontrola": r"Controls?|Checks?",
 }
-LABEL = re.compile(r"^(%s)\b:?\s+" % "|".join(LABELS.values()))
+LABEL = re.compile(rf"^({'|'.join(LABELS.values())})\b:?\s+")
 CODE_SPAN = re.compile(r"`([^`]+)`")
 DAY = re.compile(r"^(\d{4}-\d{2}-\d{2})_(.+)$")
 FIELD_LIMIT = 700
@@ -101,8 +102,13 @@ def fill_readmes() -> None:
         else:
             skipped += 1
 
-    log.info("README written: %d (leaves with a result %d, without %d), families %d", written,
-             with_result, written - len(families) - with_result, len(families))
+    log.info(
+        "README written: %d (leaves with a result %d, without %d), families %d",
+        written,
+        with_result,
+        written - len(families) - with_result,
+        len(families),
+    )
     log.info("README left alone (not filled by machine): %d", skipped)
 
 
@@ -187,7 +193,7 @@ def read_docstring(script: str) -> dict[str, str]:
         return {}
 
     blocks = re.split(r"\n\s*\n|\n(?=[A-Z][\w-]*(?: [\w-]+)?(?::\s+|\s{2,})\S)", text)
-    paragraphs = [" ".join(part.split()) for part in blocks if part.strip()]
+    paragraphs = [moved_paths_rewritten(" ".join(part.split())) for part in blocks if part.strip()]
     found = {}
     for paragraph in paragraphs:
         label = LABEL.match(paragraph)
@@ -246,17 +252,31 @@ def load_writeups() -> list[Writeup]:
 
 
 def matching_writeups(leaf: Leaf, writeups: list[Writeup]) -> list[Writeup]:
-    """Sections naming a file of the leaf by its old path or bare name, or the moved folder by its old path."""
+    """
+    Sections naming a file of the leaf by its old or new path or by its bare name, or the moved folder by its old
+    or new path (the documents carry the new paths once rewrite_paths.py ran).
+    """
     olds = {old for old, new in plan_rows() if new in leaf.files}
     folders = {"/".join(old.split("/")[:2]) for old in olds if old.count("/") >= 2}
+    paths = olds | folders | set(leaf.files) | ({leaf.path} if folders else set())
     names = {posixpath.basename(old) for old in olds if old.count("/") == 1}
     matching = []
     for writeup in writeups:
-        named = {posixpath.basename(path) for path in writeup.files if "/" not in path}
-        if writeup.files & (olds | folders) or named & names:
+        named = {path for path in writeup.files if "/" not in path}
+        if writeup.files & paths or named & names:
             matching.append(writeup)
 
     return matching
+
+
+def moved_paths_rewritten(text: str) -> str:
+    """Old data paths a docstring names, written as the documents have them after rewrite_paths.py."""
+    return path_rewriter().rewrite_code("", 0, text, "code", [])
+
+
+@functools.cache
+def path_rewriter() -> PathRewriter:
+    return PathRewriter(dict(plan_rows()))
 
 
 @functools.cache
@@ -350,7 +370,11 @@ def leaf_prose(leaf: Leaf, header: dict) -> str:
         "",
         "Hlavička vyplněná strojově při přesunu dat (29. 10. 2026, fáze D1): otázka, míra, nula a kontrola z docstringu "
         "skriptu, výsledek a verdikt z řádků FAKTA a zápisů pokusů, které soubory jmenují, datum a commit z gitu. "
-        + ("Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není." if header["vysledek"] == NOT_WRITTEN else ""),
+        + (
+            "Výsledek ve FAKTA ani v zápisu pokusu, který by soubory jmenoval, není."
+            if header["vysledek"] == NOT_WRITTEN
+            else ""
+        ),
         "",
         files_line(leaf.path, leaf.files),
     ]
@@ -402,7 +426,7 @@ def write_readme(folder: str, header: dict, prose: str) -> bool:
 
 
 def read_header(readme: Path) -> dict | None:
-    match = re.search(r"```toml\n(.*?)```", readme.read_text(encoding="utf-8"), re.S)
+    match = re.search(r"```toml\n(.*?)```", readme.read_text(encoding="utf-8"), re.DOTALL)
     return tomllib.loads(match.group(1)) if match else None
 
 
@@ -446,9 +470,11 @@ def write_catalog() -> None:
     lines = [
         "# Výsledky",
         "",
-        "Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem "
-        "`scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: "
-        "`YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.",
+        (
+            "Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem "
+            "`scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: "
+            "`YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`."
+        ),
         "",
         f"{len(rows)} běhů, {families} obalů rodin; výsledek zapsaný u {written}, „nezapsáno“ u {len(rows) - written}.",
     ]

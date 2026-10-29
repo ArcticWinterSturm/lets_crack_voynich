@@ -1,0 +1,45 @@
+from pathlib import Path
+
+import pytest
+from tools.refaktor import results_readme
+
+DOCSTRING = '''"""
+Is `a` one sign? (RemoteFox, 9 Oct.)
+
+Counted   For every `a`, what stands after it.
+Letters   The share of runs of `i`.
+Null:     shuffled words.
+
+Run from data/: python3 ../scripts/x.py > x_run.txt
+"""
+'''
+
+
+def test_docstring_labels_in_columns_split_into_fields(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(results_readme, "ROOT", tmp_path)
+    (tmp_path / "x.py").write_text(DOCSTRING)
+
+    found = results_readme.read_docstring("x.py")
+
+    assert found["co"] == "Is `a` one sign?"
+    assert found["otazka"] == "Is `a` one sign? (RemoteFox, 9 Oct.)"
+    assert found["mira"] == "For every `a`, what stands after it."
+    assert found["nula"] == "shuffled words."
+    assert "kontrola" not in found
+
+
+def test_verdict_is_the_written_word_never_a_guess() -> None:
+    assert (
+        results_readme.writeup_verdict("**slabé, stránka nepřečtena; jen 11 z 252 tříd a mnohem víc textu.** x")
+        == "slabé"
+    )
+    assert results_readme.writeup_verdict("**platí** (není).") == "platí"
+    assert results_readme.writeup_verdict("Bez tučného verdiktu.") == ""
+
+
+def test_nothing_found_is_written_as_not_written() -> None:
+    assert results_readme.describe_result([], {}, []) == ("nezapsáno", "", "")
+
+    fact = {"kod": "I1", "stav": "✖", "fakt": "**Ne**", "cisla": "z 0,1"}
+    result, verdict, source = results_readme.describe_result(["I1"], {"I1": fact}, [])
+    assert (result, verdict, source) == ("I1: Ne (z 0,1)", "ne", "docs/fakta/fakta.toml I1")

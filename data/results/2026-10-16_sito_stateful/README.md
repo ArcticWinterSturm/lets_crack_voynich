@@ -5,7 +5,7 @@
 id = "sito_stateful"
 datum = 2026-10-16
 title = "série skriptu scripts/sito_stateful.py"
-description = "The sieve with state (RemoteFox, 16 Oct 2026): can a wheel that TURNS while the scribe writes make Old French into a text of the manuscript's shape, where the stateless sieve could not (data/sito_che…"
+description = "The sieve with state (RemoteFox, 16 Oct 2026): can a wheel that TURNS while the scribe writes make Old French into a text of the manuscript's shape, where the stateless sieve could not (data/results/…"
 zdroj = "série běhů téhož skriptu (scripts/sito_stateful.py)"
 listy = ["2026-10-16_fingerprint", "2026-10-16_fingerprints"]
 soubory = ["sito_stateful_jobs.txt", "sito_stateful_run.txt"]

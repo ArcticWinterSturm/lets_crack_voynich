@@ -128,7 +128,9 @@ def list_junk(manifest: dict) -> list[str]:
 
 
 def folders_moved(manifest: dict) -> list[str]:
-    return [f"data/{record['jmeno'].rstrip('/')}" for record in manifest["slozka"] if record["cil"].startswith("results/")]
+    return [
+        f"data/{record['jmeno'].rstrip('/')}" for record in manifest["slozka"] if record["cil"].startswith("results/")
+    ]
 
 
 def write_plan(moves: list[Move], junk: list[str]) -> None:
@@ -182,7 +184,9 @@ def move_in_branch(moves: list[Move], junk: list[str], main_checkout: Path) -> N
         git.add(*copied[start : start + GIT_MV_CHUNK])
 
     old_links = delete_old_links([move.old for move in moves], junk)
-    log.info("git mv: %d, copied into git: %d, linked: %d", sum(map(len, by_target_folder.values())), len(copied), linked)
+    log.info(
+        "git mv: %d, copied into git: %d, linked: %d", sum(map(len, by_target_folder.values())), len(copied), linked
+    )
     log.info("old links and junk links deleted: %d", old_links)
 
 
