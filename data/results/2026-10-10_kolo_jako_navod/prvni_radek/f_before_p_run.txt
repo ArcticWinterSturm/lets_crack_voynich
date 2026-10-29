@@ -1,8 +1,0 @@
-first word left out: f before p 216, p before f 218 (0.498); words in another order give a difference as large or larger in 225 of 500
-   hand 1: f before p 50, p before f 50 (0.500)
-   hand 2: f before p 65, p before f 79 (0.451)
-   hand 3: f before p 86, p before f 72 (0.544)
-first word kept: f before p 272, p before f 376 (0.420); words in another order give a difference as large or larger in 498 of 500
-   hand 1: f before p 76, p before f 78 (0.494)
-   hand 2: f before p 68, p before f 136 (0.333)
-   hand 3: f before p 106, p before f 127 (0.455)

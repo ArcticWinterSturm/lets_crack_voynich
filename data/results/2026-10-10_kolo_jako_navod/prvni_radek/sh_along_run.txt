@@ -1,4 +1,0 @@
-other lines: share of sh among words that begin with a bench, by place from the start: 0.61 0.44 0.34 0.33 0.34 0.29 0.28 0.27 0.21 0.21  n 179 809 623 617 553 593 543 484 381 579
-   from the end: 0.17 0.23 0.26 0.29 0.30 0.31 0.35 0.37 0.39 0.44
-first lines: share of sh among words that begin with a bench, by place from the start: 0.80 0.60 0.58 0.52 0.53 0.47 0.54 0.47 0.49 0.35  n 5 221 154 159 130 160 136 145 99 115
-   from the end: 0.44 0.46 0.46 0.44 0.55 0.48 0.56 0.57 0.59 0.58

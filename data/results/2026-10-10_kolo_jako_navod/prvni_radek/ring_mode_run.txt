@@ -1,7 +1,0 @@
-p+f share 0.19 and more: 10 rings; words that begin with a bench 56, with sh 24 (0.43); p 38 f 9 t 69 k 28
-p+f share under 0.19: 49 rings; words that begin with a bench 415, with sh 109 (0.26); p 32 f 6 t 460 k 403
-
-wheel f57v:
-   ring1: begin with sh ['shkeal', 'sher'], with ch []; p 2 f 3 t 3 k 10
-   ring3: begin with sh ['shes'], with ch ['chedaiin']; p 0 f 1 t 4 k 4
-   ring4: begin with sh ['sheky'], with ch []; p 0 f 0 t 3 k 1

@@ -1,9 +1,0 @@
-the real f86v5.7: mean of the six 0.24, rank 149 of 513; two highest 1.25, rank 11 of 513; two highest, neighbouring 1.25, rank 3 of 513; pattern yes
-ONE sign changed in each of the two words, 400 plants: pattern seen in 100%
-   mean of the six: median rank 6 of 514; among the first ten in 76%; no better than rank 149 in 0%
-   two highest: median rank 2 of 514; among the first ten in 100%; no better than rank 149 in 0%
-   two highest, neighbouring: median rank 1 of 514; among the first ten in 100%; no better than rank 149 in 0%
-TWO signs changed in each of the two words, 400 plants: pattern seen in 30%
-   mean of the six: median rank 17 of 514; among the first ten in 37%; no better than rank 149 in 11%
-   two highest: median rank 11 of 514; among the first ten in 49%; no better than rank 149 in 0%
-   two highest, neighbouring: median rank 12 of 514; among the first ten in 49%; no better than rank 149 in 0%

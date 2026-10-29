@@ -1,4 +1,0 @@
-the best of the counts equals the step at 4 of 20 pairs: words ending l, line after
-steps: y>o +3  y>d +5  d>o +15  o>f +8  f>169 +1  169>x +13  y>f +11  f>f +17  f>y +6  y>o +3  o>d +2  f>c +7  c>172 +1  172>x +6  x>t +5  t>o +7  o>195 +16  195>l +2  l>r +2  r>t +7  t>o +7  o>x +5  x>p +3  p>d +11
-words in the line of the first sign: 9 9 10 11 8 8 3 8 10 10 9 11 9 9 10 11 7 - 9 12 9 11 10 10 - 10 9 12 9 10 9 8 9 5
-signs in shuffled order, the best count of each: median share 20%; as good as the real column or better in 217 of 400

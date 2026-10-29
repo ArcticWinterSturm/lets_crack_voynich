@@ -1,7 +1,0 @@
-hand 1: lines of four and more words 1349; with a descent 9 (0.7 %), words shuffled inside the line 8.7; first lines of paragraphs 222: 0, shuffled 1.2
-hand 2: lines of four and more words 1188; with a descent 29 (2.4 %), words shuffled inside the line 13.5; first lines of paragraphs 164: 2, shuffled 2.3
-hand 3: lines of four and more words 1169; with a descent 24 (2.1 %), words shuffled inside the line 15.2; first lines of paragraphs 294: 7, shuffled 5.4
-hand 5: lines of four and more words 91; with a descent 4 (4.4 %), words shuffled inside the line 2.1; first lines of paragraphs 16: 2, shuffled 0.3
-   f66r.54: qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary   2 1 1 0 3 2 1 0
-   f66r.67 (first line of a paragraph): psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair   3 2 2 1 0 0 3 3 0
-   f66r.70 (first line of a paragraph): todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly   3 1 2 1 3 5 2 3 2 1 0

@@ -1,6 +1,0 @@
-last marks cover of the nine first places: ['d', 'f', 'k', 'l', 'm', 'o', 'r', 'v', 'x'] 9
-marks of every group in random order: all nine covered in 16.0%
-8 or fewer of 19 at a share of 63%: 5.2%
-8 or fewer of 19 at a share of 72%: 0.6%
-ring 3: last marks on the row d o f y k x o 172 v: next sign 1 to 8 places ahead 3 of 8
-ring 1: last marks on the row v r d m o y r r l k: next sign 1 to 8 places ahead 3 of 9

@@ -14,7 +14,8 @@ untrack: in the worktree: files the manifest takes out of git (git = "ne") leave
          with such files gets a .gitignore naming them (`*` when nothing but the README stays).
 main:    in the main checkout after the merge (--before = main before the merge): an untracked file goes to its new
          place, an old copy of a file the merge already brought is deleted when it is the same, a file the merge
-         took out of git (and so off the disk) is written back from --before; then the junk is deleted. Without
+         took out of git (and so off the disk) is written back from --before, at its new place or, when it stays
+         (a cache), at its old one; then the junk is deleted. Without
          --apply it only lists what it would do.
 
 Run from the project root:
@@ -305,12 +306,21 @@ def move_in_main(rows: list[tuple[str, str]], folders: list[str], junk: list[str
         elif git("cat-file", "-t", f"{before}:{old}", _ok_code=[0, 128]).strip() == "blob":
             done["restored from git"] += 1
             if apply:
-                target.parent.mkdir(parents=True, exist_ok=True)
-                with open(target, "wb") as handle:
-                    git("cat-file", "blob", f"{before}:{old}", _out=handle, _tty_out=False)
+                restore_from_git(git, before, old, target)
         else:
             done["missing"] += 1
             log.info("missing: %s", old)
+
+    moved = {old for old, _ in rows}
+    deleted = git("diff", "--no-renames", "--name-only", "--diff-filter=D", before, "HEAD", "--", "data/").splitlines()
+    for path in deleted:
+        if path in moved or any(path == item or path.startswith(item + "/") for item in junk):
+            continue
+
+        if not (ROOT / path).exists():
+            done["restored in place (left git)"] += 1
+            if apply:
+                restore_from_git(git, before, path, ROOT / path)
 
     for folder in folders:
         left = [path for path in list_files(ROOT / folder)] if (ROOT / folder).exists() else []
@@ -333,6 +343,12 @@ def move_in_main(rows: list[tuple[str, str]], folders: list[str], junk: list[str
 
     log.info("%s", ", ".join(f"{what} {count}" for what, count in sorted(done.items())))
     log.info("applied" if apply else "dry run: nothing changed (use --apply)")
+
+
+def restore_from_git(git: sh.Command, before: str, path: str, target: Path) -> None:
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with open(target, "wb") as handle:
+        git("cat-file", "blob", f"{before}:{path}", _out=handle)
 
 
 if __name__ == "__main__":

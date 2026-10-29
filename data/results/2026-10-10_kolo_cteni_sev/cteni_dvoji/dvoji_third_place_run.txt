@@ -1,4 +1,0 @@
-f86v6: 43 lines, 465 words; N 50, kal 14, Nal 1
-real: lines of f86v6 beginning with the row 1, with the pair 1
-null A (words of f86v6 dealt inside the page), 2000 deals: a line begins with the row 38, with the pair 18, both 0
-null B (words of hand 2 dealt inside the hand, 1205 lines), 2000 deals: f86v6 row 18, f86v6 pair 4, f86v6 both 1, either page row 30, either page pair 15, either page both 1

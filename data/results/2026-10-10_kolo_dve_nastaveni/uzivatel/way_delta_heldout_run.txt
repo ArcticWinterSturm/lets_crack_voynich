@@ -1,7 +1,0 @@
-blocks ['sals', 'dary', 'ykeol', 'saly', 'salf', 'fary', 'qotesy', 'ykaly', 'doly', 'saiin', 'qokal', 'qolsa', 'raral']; 2000 draws
-D/last/row    columns sharing the commonest shift, summed over 16 pairs:  32 (usable columns 112)   null a: mean 28.96 share 0.124   null c: mean 33.33 share 1.000
-D/first/row    columns sharing the commonest shift, summed over 16 pairs:  11 (usable columns 30)   null a: mean 12.78 share 0.904   null c: mean 10.47 share 0.397
-D/gallows/row    columns sharing the commonest shift, summed over 16 pairs:  12 (usable columns 37)   null a: mean 13.49 share 0.870   null c: mean 12.13 share 1.000
-D/last/ring4  columns sharing the commonest shift, summed over 16 pairs:  33 (usable columns 137)   null a: mean 28.77 share 0.042   null c: mean 33.77 share 0.777
-D/first/ring4  columns sharing the commonest shift, summed over 16 pairs:  13 (usable columns 38)   null a: mean 14.46 share 0.871   null c: mean 12.45 share 0.331
-D/gallows/ring4  columns sharing the commonest shift, summed over 16 pairs:  12 (usable columns 37)   null a: mean 13.40 share 0.852   null c: mean 12.09 share 1.000
