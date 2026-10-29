@@ -2,7 +2,8 @@
 Independent check of data_manifest.toml against the repo; every count it prints must be 0.
 
 A different method from the generator: every string constant of the code (AST, docstrings out, f-string parts in)
-and every literal glob of scripts/ and tests/, matched against the files the manifest sends to results/.
+and every literal glob of scripts/ and tests/, matched against the files the manifest sends to results/. The archive
+(frozen, not meant to run) and the refactor tools themselves are not read.
 
 Usage: python3 data_manifest_check.py <repo> <manifest>
 """
@@ -17,9 +18,10 @@ from pathlib import Path
 
 REPO = Path(sys.argv[1]).resolve()
 MANIFEST = Path(sys.argv[2])
-FIXTURE_ONLY = {"tests/test_move_pool_outputs.py", "tests/test_kostra_unwind.py"}
-FIXTURE_PAIRS = {("kostra_p3v2_jobs.txt", "tests/test_kostra_alphabet.py")}
-FAMILY_NAME_PAIRS = {("kostra_p3v2/", "scripts/kostra_alphabet.py"), ("kostra_p3v2/", "tests/test_lamac_dashboard.py")}
+NOT_READ = ("scripts/archive/", "tests/archive/", "scripts/tools/refaktor/")
+FIXTURE_ONLY = {"tests/test_move_pool_outputs.py"}
+FIXTURE_PAIRS = set()
+FAMILY_NAME_PAIRS = {("kostra_p3v2/", "tests/test_lamac_dashboard.py")}
 
 
 def constants(path: Path) -> tuple[set[str], list[str]]:
@@ -59,7 +61,7 @@ def main() -> None:
         if "__pycache__" in path.parts:
             continue
         rel = path.relative_to(REPO).as_posix()
-        if rel in FIXTURE_ONLY:
+        if rel in FIXTURE_ONLY or rel.startswith(NOT_READ):
             continue
         code[rel] = constants(path)
 
