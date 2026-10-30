@@ -39,10 +39,11 @@ Control   A planted setting in the real text: every glyph value has a target fro
           and (3).
 Merged    Nothing beyond the canon (alphabet of the wheel, alternatives per unit as one value). r and s apart;
           the book is also given with canon_alphabet rs_hook (bare r and s one value).
-Sets      book: the occurrences of A23 exactly (marks_order.marked_paragraphs: corpus letter "L:" in the lines
-          after the first of paragraphs of hands 1 2 3 with two marked lines or more), and all "L:" marks of
-          every hand; per hand 1, 2, 3. The glyph comes from corpus (ZL, the letters layer), the words of the line
-          from box.sources (his reading where he read the page, ZL elsewhere), the glyph taken off the first word.
+Sets      book: the occurrences of A23 exactly (marks_order.marked_paragraphs: the extra glyph in front of the
+          lines after the first of paragraphs of hands 1 2 3 with two marked lines or more), and all "L" marks of
+          every hand; per hand 1, 2, 3. The glyph and the words of the line come from box.sources under the
+          battery's transcription and alphabet (Word.sign: corpus's letters layer on ZL, the same locus on his
+          pages; the words his reading where he read the page, ZL elsewhere), the glyph taken off the first word.
           f66r: the signs of the column and their lines as his reading from paper pairs them (box.sources.f66r
           paper_rows and lines("paper")), descriptive. f49v: the signs of the column (loci f49v.1, .3 ...) with
           the line under each (his reading of the scan, box.sources.page), descriptive.
@@ -60,25 +61,31 @@ Labels    Second part (RemoteFox, 26 Oct 2026: "maybe the first letter is not a 
           labels included; where none, the same page any length, then the same hand), LABEL_DRAWS times;
           p = share of draws at least as high (l d r k t) / as low (v x). By hand.
 
-Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/f66r/column_char_line_info.py > column_char_line_info_run.txt
+Draws     one random stream per set (box.result.draws).
+
+Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/f66r/column_char_line_info.py [--transcription zl] [--alphabet rs_hook] > column_char_line_info_run.txt
+In the battery: run(sources) (scripts/analysis/run_all.py).
 """
 
 from __future__ import annotations
 
+import sys
 import time
-import corpus
 import random
+import argparse
 import numpy as np
-from box.language import reading_units
 from collections import Counter
 from dataclasses import dataclass
+from box.language import reading_units
 
+from box import result
 from box import sources
 from box.sources import f66r
-from box.sources.alphabet import CANON
-from box.sources.alphabet import RS_HOOK
+from box.result.draws import stream
 from box.sources.alphabet import Alphabet
 
+COST = "heavy"
+SEED = 23
 A23_HANDS = "123"
 A23_COUNT = 508
 RARE = 5
@@ -118,52 +125,102 @@ class Coded:
     features: dict[str, tuple[np.ndarray, np.ndarray, int]]
 
 
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the whole run; S and S3 of the A23 set against nulls (1), (3) and (4), the plants, the labels."""
+    found = analyse(setting)
+    a23, seam, plants, labels = found["a23"], found["seam"], found["plants"], found["labels"]
+    passed = all(plants.values())
+    page, hand_c = a23["page"], a23["hand x C"]
+    carries = page["S"]["p"] < 0.01 and hand_c["S"]["p"] < 0.01
+    along = carries and page["S3"]["p"] < 0.01 and hand_c["S3"]["p"] < 0.01
+    verdict = "platí" if carries else "ne" if page["S"]["p"] > 0.05 else "slabé"
+    numbers = []
+    for null, row in (("page", page), ("hand x C", hand_c), ("page x last", seam)):
+        for stat in ("S", "S3"):
+            numbers.append(result.Number(f"{stat} excess {null}", row[stat]["excess"], "bitu", f"{stat} nad nulou {null}, sada A23"))
+            numbers.append(result.Number(f"{stat} z {null}", row[stat]["z"], "", f"z {stat} nad nulou {null}"))
+    numbers += [result.Number(f"labels {key}", value, "", f"popisky v o, {label}") for key, label, value in labels]
+    said = lambda row: f"S +{result.czech(row['S']['excess'])} bitu (z {result.czech(row['S']['z'])}), S3 z {result.czech(row['S3']['z'])}"  # noqa: E731
+    word = {"platí": "znak řekne o slovech řádku víc než o prvním" + (" a drží i od 3. slova" if along else ""), "ne": "znak o dalších slovech řádku nic neřekne", "slabé": "náznak, pod pravidlem"}[verdict]
+    return result.Result(
+        name="column_char_line_info",
+        title="Znak před řádkem a slova řádku",
+        question="Nese znak navíc před řádkem (A23) informaci o slovech řádku za prvním slovem?",
+        sentence=f"Sada A23 ({found['lines']} řádků): proti nule stránky {said(page)}; proti nule ruka × třída prvního slova {said(hand_c)}; proti nule stránka × poslední jednotka prvního slova {said(seam)}: {word}.",
+        numbers=tuple(numbers),
+        null="znaky permutované mezi řádky téže stránky (1), téže ruky se stejnou třídou prvního slova (3), téže stránky se stejnou poslední jednotkou prvního slova (4); 1000 losů",
+        check=result.Check(passed, "zasazené nastavení síly 0,10 (přední rám / jádro) musí dát S s p < 0,01 proti nulám (1) a (3): " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in plants.items()) + "."),
+        verdict=verdict if passed else "kontrola neprošla",
+        facts=("I210", "A23"),
+        reads="znak před řádkem a slova řádku z box.sources (Word.sign), jednotky hlavní podoby; f66r a f49v popisně; popisky v o",
+        banner=found["banner"],
+    )
+
+
 def main() -> None:
-    rng = random.Random(23)
-    text = sources.pages()
-    print(sources.banner(text))
-    print("glyphs in front of lines: corpus.tokens() letter 'L:' (ZL, the letters layer of corpus.py), as marks_order.py loads them for A23")
+    args = parse_args()
+    analyse(sources.using(args.transcription, args.alphabet))
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--transcription", choices=sources.TRANSCRIPTIONS, default="remotefox")
+    parser.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
+    return parser.parse_args()
+
+
+def analyse(setting: sources.Sources) -> dict:
+    """The whole run as the printout shows it; returns the A23 set's rows, null (4), the plants' checks and the labels."""
+    alphabet, hooked = setting.alphabet, setting.hooked().alphabet
+    text = setting.pages()
+    banner = sources.banner(text)
+    print(banner)
+    print("glyphs in front of lines: box.sources Word.sign (corpus's letters layer 'L:' on ZL, the same locus on his pages), as marks_order.py loads them for A23")
     print_prediction()
 
-    words_at = {line[0].locus: line for line in text.lines() if line}
-    a23 = book_lines(words_at, A23_HANDS, True, CANON)
+    a23 = book_lines(text, A23_HANDS, True, alphabet)
     if len(a23) != A23_COUNT:
         raise ValueError(f"A23 has {A23_COUNT} occurrences, loaded {len(a23)}")
 
     started = time.time()
     print("\n== Book ==")
     print(header())
-    report("A23 set, hands 1 2 3", a23, ("page", "hand", "hand x C"), rng)
-    report("all L: marks, every hand", book_lines(words_at, "", False, CANON), ("page", "hand", "hand x C"), rng)
+    rows = report("A23 set, hands 1 2 3", a23, ("page", "hand", "hand x C"), stream(SEED, "A23"))
+    report("all L: marks, every hand", book_lines(text, "", False, alphabet), ("page", "hand", "hand x C"), stream(SEED, "all marks"))
     for hand in "123":
-        report(f"A23 set, hand {hand}", [line for line in a23 if line.hand == hand], ("page", "hand x C"), rng)
-    report("A23 set, rs_hook", book_lines(words_at, A23_HANDS, True, RS_HOOK), ("page", "hand x C"), rng)
-    report("A23 set, I(glyph; X | C) (not used)", a23, ("page",), rng, conditional=True)
-    bands("A23 set, by the place of the word", a23, rng)
+        report(f"A23 set, hand {hand}", [line for line in a23 if line.hand == hand], ("page", "hand x C"), stream(SEED, "A23", hand))
+    report("A23 set, rs_hook", book_lines(text, A23_HANDS, True, hooked), ("page", "hand x C"), stream(SEED, "A23 rs_hook"))
+    report("A23 set, I(glyph; X | C) (not used)", a23, ("page",), stream(SEED, "A23 conditional"), conditional=True)
+    bands("A23 set, by the place of the word", a23, stream(SEED, "bands"))
 
-    seam_page_null(a23)
+    seam = seam_page_null(a23)
 
     print("\n== Control: planted setting in the A23 set ==")
     print(header())
+    plants = {}
     for kind in ("front", "core"):
         for strength in STRENGTHS:
-            report(f"plant {kind}, strength {strength:.2f}", planted(a23, kind, strength, rng), ("page", "hand x C"), rng, PLANT_DRAWS)
+            rng = stream(SEED, "plant", kind, strength)
+            found = report(f"plant {kind}, strength {strength:.2f}", planted(a23, kind, strength, rng), ("page", "hand x C"), rng, PLANT_DRAWS)
+            if strength == 0.10:
+                plants[f"plant {kind}"] = found["page"]["S"]["p"] < 0.01 and found["hand x C"]["S"]["p"] < 0.01
 
     print("\n== f66r: the column signs of his paper reading and their lines (descriptive) ==")
     paper = f66r_lines()
     print(sources.banner(f66r.paper_text()[1]))
     print(f"{len(paper)} lines with a sign and text; signs: " + " ".join(f"{g} {n}" for g, n in Counter(line.glyph for line in paper).most_common()))
-    small_page("f66r", paper, rng)
+    small_page("f66r", paper, stream(SEED, "f66r"))
 
     print("\n== f49v: the column signs and the line under each (his reading, descriptive) ==")
-    page = sources.page("f49v", kind="LP")
+    page = setting.page("f49v", kind="LP")
     print(sources.banner(page))
     column = f49v_lines(page)
     print(f"{len(column)} lines with a sign; signs: " + " ".join(f"{g} {n}" for g, n in Counter(line.glyph for line in column).most_common()))
-    small_page("f49v", column, rng)
+    small_page("f49v", column, stream(SEED, "f49v"))
 
-    labels_section(text, rng)
+    labels = labels_section(setting, text, stream(SEED, "labels"))
     print(f"\ntime {time.time() - started:.0f} s")
+    return {"a23": rows, "seam": seam, "plants": plants, "labels": labels, "lines": len(a23), "banner": banner}
 
 
 def print_prediction() -> None:
@@ -178,39 +235,32 @@ def print_prediction() -> None:
     print("  Measure: I(glyph; X) against the nulls; 'given the first word' = null (3) (see the docstring).")
 
 
-def book_lines(words_at: dict[str, list], hands: str, a23: bool, alphabet: Alphabet) -> list[Line]:
+def book_lines(text: sources.Text, hands: str, a23: bool, alphabet: Alphabet) -> list[Line]:
     """
     The marked lines with their words. a23: only the lines marks_order.marked_paragraphs keeps (lines after the
-    first of a paragraph, paragraphs with two marked lines or more); otherwise every 'L:' mark.
+    first of a paragraph, paragraphs with two marked lines or more); otherwise every 'L' mark.
     """
     out = []
-    for token in marked_tokens(hands, a23):
-        glyph = token.letter[2:]
-        words = words_at[f"{token.page}.{token.locus}"]
+    for words in marked_lines(text, hands, a23):
+        glyph = words[0].sign
         first = taken_off(words[0], glyph, alphabet)
         rest = tuple(alphabet.units(w.written) for w in words[1:])
-        out.append(Line(key_of(alphabet.units(glyph)[0]) if alphabet.rs_hook else glyph, token.page, token.hand, first, rest))
+        out.append(Line(key_of(alphabet.units(glyph)[0]) if alphabet.rs_hook else glyph, words[0].page, words[0].hand, first, rest))
     return out
 
 
-def marked_tokens(hands: str, a23: bool) -> list:
-    """The first tokens of lines with a glyph taken off ('L:'), as marks_order.marked_paragraphs groups them."""
+def marked_lines(text: sources.Text, hands: str, a23: bool) -> list[list[sources.Word]]:
+    """The lines with a glyph in front (box.sources Word.sign), as marks_order.marked_paragraphs groups them."""
     if not a23:
-        return [t for t in corpus.tokens() if t.kind == "P" and t.place == 1 and t.letter.startswith("L:") and (not hands or t.hand in hands)]
+        return [line for line in text.lines() if line[0].sign_kind == "L" and (not hands or line[0].hand in hands)]
 
-    paragraphs: list[list] = []
-    page, closing = None, False
-    for token in corpus.tokens():
-        if token.kind != "P" or token.place != 1 or token.hand not in hands:
-            continue
-
-        if token.opens or token.mark in "@*" or token.page != page or closing or not paragraphs:
-            paragraphs.append([])
-        else:
-            paragraphs[-1].append(token)
-        page, closing = token.page, bool(token.closes)
-    marked = [[t for t in lines if t.letter != "-"] for lines in paragraphs]
-    return [t for lines in marked if len(lines) >= 2 for t in lines]
+    out = []
+    for page in text:
+        for paragraph in page.paragraphs:
+            marked = [line for line in paragraph[1:] if line[0].sign and line[0].hand in hands]
+            if len(marked) >= 2:
+                out += marked
+    return out
 
 
 def taken_off(word, glyph: str, alphabet: Alphabet) -> Units:
@@ -227,7 +277,7 @@ def f66r_lines() -> list[Line]:
     return [Line(row.sign, "f66r", "5", line[0].units, tuple(w.units for w in line[1:])) for row, line in zip(rows, lines)]
 
 
-def f49v_lines(page) -> list[Line]:
+def f49v_lines(page: sources.Text) -> list[Line]:
     by_locus = {line[0].line: line for line in page.lines() if line}
     out = []
     for number, line in sorted(by_locus.items()):
@@ -383,16 +433,26 @@ def header() -> str:
     return f"  {'set':<36}{'lines':>6}{'pairs':>7} {'stat':<5}{'real':>8}  {'null':<10}{'mean':>8} {'sd':<7}{'excess':>9}{'z':>7}{'p':>8}   per feature (real bits: first front back core)"
 
 
-def report(label: str, lines: list[Line], nulls: tuple[str, ...], rng: random.Random, draws: int = NULL_DRAWS, conditional: bool = False) -> None:
+def report(label: str, lines: list[Line], nulls: tuple[str, ...], rng: random.Random, draws: int = NULL_DRAWS, conditional: bool = False) -> dict[str, dict[str, dict[str, float]]]:
+    """Prints S and S3 against every null; returns them per null and statistic (real, excess, z, p)."""
     data = coded(lines)
     real = measures(data, data.glyph, conditional)
     per = " ".join(f"{real[name]:.4f}" for name in FEATURES)
+    out: dict[str, dict[str, dict[str, float]]] = {}
     for k, null in enumerate(nulls):
         drawn = null_draws(data, strata(lines, data, null), draws, rng, conditional)
+        out[null] = {}
         for stat in ("S", "S3"):
             lead = f"  {label:<36}{len(lines):>6}{len(data.line):>7}" if k == 0 and stat == "S" else " " * 51
             tail = f"   {per}" if k == 0 and stat == "S" else ""
             print(f"{lead} {stat:<5}{real[stat]:>8.4f}  {null:<10}" + told(real[stat], [d[stat] for d in drawn]) + tail)
+            out[null][stat] = summary(real[stat], [d[stat] for d in drawn])
+    return out
+
+
+def summary(real: float, nulls: list[float]) -> dict[str, float]:
+    mean, spread = float(np.mean(nulls)), float(np.std(nulls)) or 1e-12
+    return {"real": real, "excess": real - mean, "z": (real - mean) / spread, "p": (1 + sum(v >= real for v in nulls)) / (1 + len(nulls))}
 
 
 def bands(label: str, lines: list[Line], rng: random.Random, nulls: tuple[str, ...] = ("page", "hand x C")) -> None:
@@ -420,14 +480,14 @@ def bands(label: str, lines: list[Line], rng: random.Random, nulls: tuple[str, .
     print(f"    {'first':<8}" + f"{' / '.join(parts):>32}" + "   (first unit of word 2, k=2 only)")
 
 
-def seam_page_null(a23: list[Line]) -> None:
+def seam_page_null(a23: list[Line]) -> dict[str, dict[str, float]]:
     """
     Null (4), asked by the review of 26 Oct: glyphs permuted among the lines of the same page with the same last
     unit of the first word. It holds the seam (end of the first word -> start of the second) and the colour of the
     page at once, which null (1) and null (3) each hold only half of. Its own random generator, so that the
     numbers of the other sections stay as they were.
     """
-    rng = random.Random(210)
+    rng = stream(SEED, "page x last")
     lasts = last_units(a23)
     groups = Counter(f"{line.page}/{last}" for line, last in zip(a23, lasts))
     glyphs: dict[str, set[str]] = {}
@@ -438,12 +498,13 @@ def seam_page_null(a23: list[Line]) -> None:
     print("  last unit of the first word: " + " ".join(f"{u} {n}" for u, n in Counter(lasts).most_common()))
     print(f"  {len(groups)} cells (page x last unit); lines in cells of two lines or more with two glyphs or more (the lines the null can move): {moving} of {len(a23)}")
     print(header())
-    report("A23 set, hands 1 2 3", a23, ("page x last",), rng)
+    found = report("A23 set, hands 1 2 3", a23, ("page x last",), rng)
     bands("A23 set, by the place of the word", a23, rng, ("page x last",))
     print("\n  control against null (4):")
     for kind in ("front", "core"):
         for strength in STRENGTHS:
             report(f"plant {kind}, strength {strength:.2f}", planted(a23, kind, strength, rng), ("page x last",), rng, PLANT_DRAWS)
+    return found["page x last"]
 
 
 def planted(lines: list[Line], kind: str, strength: float, rng: random.Random) -> list[Line]:
@@ -486,8 +547,9 @@ LABEL_DRAWS = 2000
 SHOWN = 8
 
 
-def labels_section(text, rng: random.Random) -> None:
-    labels_text = sources.pages(kind="L")
+def labels_section(setting: sources.Sources, text, rng: random.Random) -> list[tuple[str, str, float]]:
+    """Prints the labels in o against the null and the references; returns the shares of all hands (key, label, value)."""
+    labels_text = setting.pages(kind="L")
     loci = labels_text.lines()
     labels = [line[0] for line in loci if len(line) == 1 and len(line[0].units) >= 2]
     in_o = [w for w in labels if key_of(w.units[0]) == "o"]
@@ -502,7 +564,8 @@ def labels_section(text, rng: random.Random) -> None:
     print("         over the null; v x ~0 everywhere because v x are rare in the whole text.")
     print("  Rule: 'holds' = share of l d r k t above the null with p < 0.01 (all hands) and above both references.")
 
-    every = sources.pages(kind="PLCR")
+    every = setting.pages(kind="PLCR")
+    out: list[tuple[str, str, float]] = []
     pool = o_pool(every)
     mid, starts = reference_tables(text)
     gen = random.Random(rng.randrange(2**32))
@@ -526,6 +589,9 @@ def labels_section(text, rng: random.Random) -> None:
         print(f"    share v x:       labels {real_unw:.3f}; " + "; ".join(f"{name.split(')')[0]}) {share(row, UNWRITTEN):.3f}" for name, row in refs.items()) + f"; null mean {unw.mean():.3f}, p(low) {(1 + np.sum(unw <= real_unw)) / (1 + LABEL_DRAWS):.4f}")
         per = "  ".join(f"{u} {second[u] / len(chosen):.3f}/{np.mean([d[u] for d in drawn]) / len(chosen):.3f}" for u in PREFERRED)
         print(f"    per unit, labels/null: {per}; null fallbacks {fallback}")
+        if hands == "all":
+            out += [("ldrkt", "podíl l d r k t za o", real_pref), ("ldrkt null", "podíl l d r k t v nule", float(pref.mean())), ("ldrkt p", "p podílu l d r k t", float((1 + np.sum(pref >= real_pref)) / (1 + LABEL_DRAWS)))]
+    return out
 
 
 def o_pool(every) -> dict[tuple[str, int], list[str]]:
@@ -594,4 +660,8 @@ def top(row: Counter) -> str:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except ValueError as error:
+        print(f"error: {error}", file=sys.stderr)
+        sys.exit(1)

@@ -53,13 +53,19 @@ Merged    nothing beyond the canon: k and t apart, p and f apart as units (one p
           row): the manuscript is read twice, without it and with canon_alphabet's rs_hook (a bare r or s read as
           either, both readings weighted as above); --rs-hook reads the whole run with it. A step that differs
           between the two is a distortion of the transcription, not a finding.
-Reading   only in the alphabet of the wheel: canon_alphabet.unit_readings (the units alphabet: the a family one
-          unit, ch -> e e, a bench gallows and sh as e + X + e in every order as alternatives, sh with s r d,
-          bare c before a gallows as the begun bench, g -> m, bare h -> e, j -> d, b -> i n, u -> an); the words
-          of the five forms of corpus.py (metrics.STACKS: written, clean, careful, loose, standing, and bucket),
-          never the merged layer.
+Reading   only in the alphabet of the wheel: box.sources under the battery's transcription and alphabet profile (his
+          readings where he made them, ZL elsewhere, by default; the units of the main spelling: the a family one
+          unit, ch -> e e, a bench gallows and sh as e + X + e in every order as alternatives, sh with s r d y,
+          bare c before a gallows as the begun bench, g -> m, bare h -> e, j -> d, b -> i n, u -> an; --merge-pf
+          and --rs-hook switch the profile); the words of the five forms of corpus.py (metrics.STACKS: written,
+          clean, careful, loose, standing, and bucket; on his pages his own word division, box.sources.using),
+          never the merged layer. The piece of writing and the extra sign in front of the line are box.sources
+          Word.part and Word.sign. Until 30 Oct 2026 the words came from corpus.tokens() and canon_alphabet with sh
+          as s, r or d; under ZL with that alphabet the pieces are the same (tests/test_seam_row_step.py).
+Draws     one numpy generator per unit (a form, hand and plant share; a reading, form and hand; box.result.draws).
 
-Run from data/: PYTHONPATH=../scripts uv run --project .. python ../scripts/analysis/sev/seam_row_step.py > seam_row_step_run.txt
+Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/sev/seam_row_step.py [--transcription zl] [--alphabet rs_hook] > seam_row_step_run.txt
+In the battery: run(sources), the direct part only (the verdict of I146); the hidden position is a run of its own.
 The hidden position takes about half a minute per text on a Raspberry Pi 5 (all 18 models at once); the direct part
 alone: --no-hmm; the hidden position alone, in parts: --only-hmm --hands 2 3 --hmm-forms (the plant on the last cut,
 F = HMM_PLANT_F, with null (b)), --only-hmm --no-hmm-plant --hmm-forms standing, ... --hmm-forms clean.
@@ -70,8 +76,8 @@ from __future__ import annotations
 import os
 import sys
 import math
-import inspect
 import argparse
+import dataclasses
 from pathlib import Path
 from collections import Counter
 
@@ -79,10 +85,13 @@ os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")  # BLAS threads fight each ot
 import numpy as np  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-import corpus  # noqa: E402
 import metrics  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
+from box import result  # noqa: E402
+from box import sources  # noqa: E402
+from box.result.draws import generator  # noqa: E402
 
+COST = "heavy"
 PLACES = 17
 ROW = ("o", "l", "d", "r", "v", "x", "k", "m", "f/p", "169", "t", "r?", "170", "171", "y", "e", "172")
 PLACE_OF = {"o": 0, "l": 1, "d": 2, "r": 3, "v": 4, "x": 5, "k": 6, "m": 7, "f": 8, "p": 8, "t": 10, "y": 14, "e": 15}
@@ -101,6 +110,7 @@ HMM_PLANT_F = (0.05, 0.15, 0.3)
 SLIP = 0.1
 OMIT = 0.03
 SEED = 2110
+CHECK_F = 0.05
 
 PREDICTION = """\
 Prediction (written before the manuscript is measured, 21 Oct 2026):
@@ -118,39 +128,84 @@ F = 0.05 (the response looked linear in F)."""
 
 
 
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the direct part (control, manuscript with and without the r/s hook, line start); no hidden position."""
+    args = parse_args([])
+    args.no_hmm = True
+    found = analyse(setting, args)
+    off = "r/s hook off"
+    numbers = []
+    for hand in ("1", "2", "3"):
+        res = found["manuscript"][off, LAST_CUT, hand]
+        numbers += [
+            result.Number(f"d1 {hand}", float(res["share"][1]), "", f"podíl kroku d = 1 mezi dvojicemi na řadě, {LAST_CUT}, ruka {hand}"),
+            result.Number(f"z b {hand}", float(res["z"]["b"][1]), "", f"z kroku d = 1 nad nulou se švem (b), ruka {hand}"),
+            result.Number(f"z c {hand}", float(res["z"]["c"][1]), "", f"z kroku d = 1 nad nulou s místem v řádku (c), ruka {hand}"),
+        ]
+    plants = found["plants"]
+    edge = min(z for (form, hand, f), z in plants.items() if f == CHECK_F)
+    numbers.append(result.Number("plant z b min", edge, "", f"nejslabší z zasazeného kroku (F {result.czech(CHECK_F)}) nad (b) přes podoby a ruce"))
+    hits = sorted({(form, hand) for (label, form, hand), res in found["manuscript"].items() if res["z"]["b"][1] >= FINDING_Z and res["z"]["c"][1] >= FINDING_Z})
+    numbers.append(result.Number("d1 findings", len(hits), "", "podob a rukou, kde d = 1 stojí nad (b) i (c)"))
+    passed = edge >= FINDING_Z
+    said = " / ".join(result.czech(float(found["manuscript"][off, LAST_CUT, h]["z"]["b"][1])) for h in ("1", "2", "3"))
+    return result.Result(
+        name="seam_row_step",
+        title="Krok +1 po řadě sedmnácti mezi slovy",
+        question="Stojí první jednotka slova o k míst po řadě sedmnácti za první jednotkou slova před ním častěji, než dá šev, místo v řádku a stránka?",
+        sentence=f"Krok d = 1 nad nulou se švem ({LAST_CUT}) z ruce 1 / 2 / 3 {said}; d = 1 nad (b) i (c) v {len(hits)} podobách a rukou; zasazený krok s F {result.czech(CHECK_F)} nejslabší z {result.czech(edge)}.",
+        numbers=tuple(numbers),
+        null="slova rozdaná v kusu psaní (a), mezi místy stránky se stejnou poslední jednotkou slova před i vlastní (b, drží šev), mezi místy se stejným místem v kusu (c); 200 losů",
+        check=result.Check(passed, f"zasazený krok +1 v {result.czech(CHECK_F * 100)} % slov musí vyjít nad nulou se švem (z ≥ 3) v každé podobě a ruce (pravidlo baterie z čísel běhu 21. 10.)" + (": prošla." if passed else ": neprošla.")),
+        verdict=("ne" if not hits else "zčásti") if passed else "kontrola neprošla",
+        facts=("I146",),
+        reads="jednotky hlavní podoby slova, šest podob korpusu (metrics.STACKS), kusy řádku a znak navíc z box.sources; přímá míra, bez skryté polohy",
+        banner=found["banner"],
+    )
+
+
 def main() -> None:
     args = parse_args()
-    rng = np.random.default_rng(args.seed)
-    table = Table(Reading(args.q_strip, args.canonical, args.merge_pf, args.r_twelve, args.rs_hook))
+    analyse(sources.using(args.transcription, args.alphabet), args)
+
+
+def analyse(setting: sources.Sources, args: argparse.Namespace) -> dict:
+    """The whole run as the printout shows it; returns the direct rows of the manuscript and the plants' z of d = 1 over (b)."""
+    table = Table(Reading(args.q_strip, args.canonical, args.r_twelve), profiled(setting, args.merge_pf, args.rs_hook))
+    banner = sources.banner(table.setting.pages(hands="123"))
+    say(banner)
     say(f"row of ring 2, places 1 to 17: {' '.join(ROW)}")
-    say(f"reading: canon_alphabet.unit_readings, first-unit readings weighted {'canonical only' if args.canonical else '1/n'}, q {'stripped' if args.q_strip else 'kept'}, p/f {'merged' if args.merge_pf else 'apart'}, r at {'4 and 12' if args.r_twelve else '4'}, {table.reading.label()}")
+    say(f"reading: box.sources, {table.setting.describe()}, first-unit readings weighted {'canonical only' if args.canonical else '1/n'}, q {'stripped' if args.q_strip else 'kept'}, r at {'4 and 12' if args.r_twelve else '4'}, {table.label()}")
     say(f"nulls: {args.nulls} draws each (direct), {args.hmm_nulls} (hidden position); plant F {PLANT_F}, slip {SLIP} to 0 and to +2 each, omit {OMIT}; finding: z >= {FINDING_Z} over (b) and (c)")
     say("")
     say(PREDICTION)
 
     if args.only_hmm:
-        hidden_position(table, args, rng)
-        return
+        hidden_position(table, args)
+        return {"manuscript": {}, "plants": {}, "banner": banner}
 
     texts = {(form, hand): table.pieces(form, hand) for form in args.forms for hand in args.hands}
     say("\n== Control (direct): plant of the step +1, share of d = 1 among the pairs on the row, z against each null")
     say(f"{'form':<9} {'hand':<4} {'F':>5} {'pairs':>6} {'on row':>7} {'d=1':>6}   {'z(a)':>6} {'z(b)':>6} {'z(c)':>6}   best d over (b)")
+    plants = {}
     for (form, hand), pieces in texts.items():
         for f in PLANT_F:
+            rng = generator(args.seed, "plant", form, hand, f)
             planted = table.plant(pieces, f, rng)
             res = direct(table, Slots(planted, table), args.nulls, rng)
             z = res["z"]
             best = int(np.argmax(z["b"]))
+            plants[form, hand, f] = float(z["b"][1])
             say(f"{form:<9} {hand:<4} {f:>5.2f} {res['pairs']:>6} {res['on_row']:>7.1%} {res['share'][1]:>6.1%}   {z['a'][1]:>6.1f} {z['b'][1]:>6.1f} {z['c'][1]:>6.1f}   d={best} z {z['b'][best]:.1f}")
 
-    readings = [table] + ([] if args.rs_hook or args.no_hook_supplement else [Table(Reading(args.q_strip, args.canonical, args.merge_pf, args.r_twelve, True))])
+    readings = [table] + ([] if args.rs_hook or args.no_hook_supplement else [Table(table.reading, profiled(setting, args.merge_pf, True))])
     found = {}
     for t in readings:
-        label = t.reading.label()
+        label = t.label()
         hooked = texts if t is table else {(form, hand): t.pieces(form, hand) for form in args.forms for hand in args.hands}
         say(f"\n== Manuscript (direct, {label}): share of every step d among neighbouring pairs on the row; null mean and z")
         for (form, hand), pieces in hooked.items():
-            res = direct(t, Slots(pieces, t), args.nulls, rng)
+            res = direct(t, Slots(pieces, t), args.nulls, generator(args.seed, "manuscript", label, form, hand))
             found[label, form, hand] = res
             print_direct(form, hand, res)
 
@@ -158,38 +213,40 @@ def main() -> None:
         say("   null: the extra signs dealt among the lines of the same page that have one")
         for (form, hand), pieces in hooked.items():
             if "letters" in metrics.STACKS[form]:
-                print_line_start(form, hand, line_start(t, Slots(pieces, t), args.nulls, rng))
+                print_line_start(form, hand, line_start(t, Slots(pieces, t), args.nulls, generator(args.seed, "line start", label, form, hand)))
 
     if not args.q_strip:
-        say(f"\n== Supplement: q stripped (the unit after q is the first unit), form {LAST_CUT}, {table.reading.label()}")
-        stripped = Table(Reading(True, args.canonical, args.merge_pf, args.r_twelve, args.rs_hook))
+        say(f"\n== Supplement: q stripped (the unit after q is the first unit), form {LAST_CUT}, {table.label()}")
+        stripped = Table(Reading(True, args.canonical, args.r_twelve), table.setting)
         for hand in args.hands:
-            print_direct(LAST_CUT, hand, direct(stripped, Slots(stripped.pieces(LAST_CUT, hand), stripped), args.nulls, rng))
+            print_direct(LAST_CUT, hand, direct(stripped, Slots(stripped.pieces(LAST_CUT, hand), stripped), args.nulls, generator(args.seed, "q stripped", hand)))
 
     if not args.no_hmm:
-        hidden_position(table, args, rng)
+        hidden_position(table, args)
 
     say("\n== Summary (direct): steps d with z >= %.0f over both (b) and (c)" % FINDING_Z)
     for (label, form, hand), res in found.items():
         hits = [d for d in range(PLACES) if res["z"]["b"][d] >= FINDING_Z and res["z"]["c"][d] >= FINDING_Z]
         low = [d for d in range(PLACES) if res["z"]["b"][d] <= -FINDING_Z and res["z"]["c"][d] <= -FINDING_Z]
         say(f"{label:<14} {form:<9} hand {hand}: above {hits or '-'}; below {low or '-'}")
+    return {"manuscript": found, "plants": plants, "banner": banner}
+
+
+def profiled(setting: sources.Sources, merge_pf: bool, rs_hook: bool) -> sources.Sources:
+    """The setting with p and f merged and the r/s hook switched on when asked (on top of its profile)."""
+    alphabet = dataclasses.replace(setting.alphabet, merge_pf=setting.alphabet.merge_pf or merge_pf, rs_hook=setting.alphabet.rs_hook or rs_hook)
+    return dataclasses.replace(setting, alphabet=alphabet)
 
 
 class Reading:
     """
-    The reading parameters: q stripped, the canonical first-unit reading only, p and f merged as units, r on place 12
-    too, and the r/s hook of canon_alphabet (a bare r or s read as either; RemoteFox 21 Oct 2026: the transcription
-    mixes them, and r is place 4 of the row while s is off it).
+    The reading parameters beyond the alphabet profile: q stripped, the canonical first-unit reading only, r on place
+    12 too. p and f merged and the r/s hook (a bare r or s read as either; RemoteFox 21 Oct 2026: the transcription
+    mixes them, and r is place 4 of the row while s is off it) are switches of the profile (Table.setting).
     """
 
-    def __init__(self, q_strip: bool, canonical: bool, merge_pf: bool, r_twelve: bool, rs_hook: bool = False) -> None:
-        self.q_strip, self.canonical, self.merge_pf, self.r_twelve, self.rs_hook = q_strip, canonical, merge_pf, r_twelve, rs_hook
-        if rs_hook and "rs_hook" not in inspect.signature(canon.unit_readings).parameters:
-            raise SystemExit("canon_alphabet.unit_readings has no rs_hook here (an older canon_alphabet on PYTHONPATH)")
-
-    def label(self) -> str:
-        return f"r/s hook {'on' if self.rs_hook else 'off'}"
+    def __init__(self, q_strip: bool, canonical: bool, r_twelve: bool) -> None:
+        self.q_strip, self.canonical, self.r_twelve = q_strip, canonical, r_twelve
 
 
 class Piece:
@@ -205,8 +262,9 @@ class Table:
     off-row unit, PLACES + n), the symbol of its canonical first unit and its last unit (canonical reading).
     """
 
-    def __init__(self, reading: Reading) -> None:
+    def __init__(self, reading: Reading, setting: sources.Sources) -> None:
         self.reading = reading
+        self.setting = setting
         self.off_row: dict[str, int] = {}
         self.firsts: list[tuple[tuple[int, float], ...]] = []
         self.canon: list[int] = []
@@ -222,12 +280,15 @@ class Table:
             return ((PLACE_OF[unit], 1.0),)
         return ((PLACES + self.off_row.setdefault(unit, len(self.off_row)), 1.0),)
 
-    def word(self, eva: str) -> int | None:
-        key = ("w", eva)
+    def label(self) -> str:
+        return f"r/s hook {'on' if self.setting.alphabet.rs_hook else 'off'}"
+
+    def word(self, word: sources.Word) -> int | None:
+        key = ("w", word.written)
         if key in self.ids:
             return self.ids[key]
 
-        units = canon.unit_readings(eva, merge_pf=self.reading.merge_pf, **({"rs_hook": True} if self.reading.rs_hook else {}))
+        units = list(word.units)
         if not units:
             self.ids[key] = None
             return None
@@ -269,26 +330,28 @@ class Table:
 
     def pieces(self, form: str, hand: str) -> list[Piece]:
         """
-        The text of paragraphs of one hand in one form as pieces of writing (corpus part), the extra sign of the
-        line on its first piece when the form takes it off (layer letters) and its word gives words.
+        The text of paragraphs of one hand in one form as pieces of writing (box.sources Word.part), the extra sign of
+        the line on its first piece when the form takes it off (layer letters) and the word it stands on gives words.
         """
         layers = metrics.STACKS[form]
         letters = "letters" in layers
         out: list[Piece] = []
-        here = None
-        for token in corpus.tokens():
-            if token.kind != "P" or token.hand != hand or token.page == "f57v":
+        for page in self.setting.pages(hands=hand, layers=layers):
+            if page.name == "f57v":
                 continue
 
-            words = [w for w in (self.word("".join(g)) for g in corpus.words_of(token, layers)) if w is not None]
-            key = (token.page, token.locus, token.part)
-            if key != here:
-                if not words:
-                    continue
-                here = key
-                letter = self.symbols(token.letter.split(":")[1]) if letters and token.letter != "-" else None
-                out.append(Piece(token.page, letter, []))
-            out[-1].words.extend(words)
+            for line in page.lines():
+                here = None
+                for w in line:
+                    profile = self.word(w)
+                    if (w.locus, w.part) != here:
+                        if profile is None:
+                            continue
+                        here = (w.locus, w.part)
+                        letter = self.symbols(w.sign) if letters and w.sign else None
+                        out.append(Piece(page.name, letter, []))
+                    if profile is not None:
+                        out[-1].words.append(profile)
         return out
 
     def plant(self, pieces: list[Piece], f: float, rng: np.random.Generator) -> list[Piece]:
@@ -452,13 +515,14 @@ def print_line_start(form: str, hand: str, res: dict) -> None:
     say(f"{form:<9} hand {hand}: {res['lines']} lines with an extra sign, sign on the row {res['letters_on_row']:.0%}, pair on the row {res['on_row']:.0%}; d=1 {res['share'][1]:.0%} ({res['mean'][1]:.0%}, z {res['z'][1]:+.1f}); largest |z|: {shown}")
 
 
-def hidden_position(table: Table, args: argparse.Namespace, rng: np.random.Generator) -> None:
+def hidden_position(table: Table, args: argparse.Namespace) -> None:
     kinds = args.hmm_null_kinds
-    say(f"\n== Hidden position ({table.reading.label()}): gain of the model with step k over the free model, bits per word; eps = share of words off the step")
+    say(f"\n== Hidden position ({table.label()}): gain of the model with step k over the free model, bits per word; eps = share of words off the step")
     say(f"   control first (plant, form {LAST_CUT}), then the manuscript; z against the nulls {', '.join(kinds)} drawn with the same code")
     for hand in [h for h in args.hands if h != "1" and not args.no_hmm_plant]:
         pieces = table.pieces(LAST_CUT, hand)
         for f in HMM_PLANT_F:
+            rng = generator(args.seed, "hidden plant", hand, f)
             slots = Slots(table.plant(pieces, f, rng), table)
             gains, eps, nulls = hmm_with_nulls(table, slots, kinds, args.hmm_nulls, rng)
             best = int(np.argmax(gains))
@@ -468,7 +532,7 @@ def hidden_position(table: Table, args: argparse.Namespace, rng: np.random.Gener
     for form in args.hmm_forms:
         for hand in args.hands:
             slots = Slots(table.pieces(form, hand), table)
-            gains, eps, nulls = hmm_with_nulls(table, slots, kinds, args.hmm_nulls, rng)
+            gains, eps, nulls = hmm_with_nulls(table, slots, kinds, args.hmm_nulls, generator(args.seed, "hidden", table.label(), form, hand))
             z = {n: zscore(gains, v) for n, v in nulls.items()}
             say(f"\n-- {form}, hand {hand}: {len(slots.word)} words, {len(slots.pieces)} pieces; best k {int(np.argmax(gains))}")
             say(f"   {'k':>3} {'gain':>8} {'eps':>5}" + "".join(f"   {'(' + n + ')':>8} {'z':>6}" for n in nulls))
@@ -585,8 +649,10 @@ def say(text: str) -> None:
     print(text, flush=True)
 
 
-def parse_args() -> argparse.Namespace:
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    p.add_argument("--transcription", choices=sources.TRANSCRIPTIONS, default="remotefox")
+    p.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
     p.add_argument("--forms", nargs="+", default=list(FORMS), choices=FORMS)
     p.add_argument("--hands", nargs="+", default=list(HANDS))
     p.add_argument("--nulls", type=int, default=NULLS)
@@ -603,8 +669,12 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--rs-hook", action="store_true", help="read a bare r or s as either (canon_alphabet rs_hook) in the whole run")
     p.add_argument("--no-hook-supplement", action="store_true", help="skip the manuscript read again with the r/s hook")
     p.add_argument("--seed", type=int, default=SEED)
-    return p.parse_args()
+    return p.parse_args(argv)
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except ValueError as error:
+        print(f"error: {error}", file=sys.stderr)
+        sys.exit(1)

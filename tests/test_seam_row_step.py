@@ -3,14 +3,30 @@ from pathlib import Path
 from collections import Counter
 
 import numpy as np
+import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+import corpus  # noqa: E402
+import metrics  # noqa: E402
+import canon_alphabet as canon  # noqa: E402
+from box import sources  # noqa: E402
+from box.sources import paths  # noqa: E402
+from box.sources import manuscript  # noqa: E402
+from box.sources.alphabet import Alphabet  # noqa: E402
+from box.sources.provenance import Source  # noqa: E402
+from box.sources.alphabet import SH_BEFORE_26OCT  # noqa: E402
 from analysis.sev import seam_row_step as srs  # noqa: E402
 
+OLD = sources.using("zl", Alphabet(sh_letters=SH_BEFORE_26OCT))
 
-def table_with(words: list[str]) -> tuple[srs.Table, list[int]]:
-    table = srs.Table(srs.Reading(False, False, False, False))
-    return table, [table.word(w) for w in words]
+
+def word_of(written: str, setting: sources.Sources = OLD) -> sources.Word:
+    return manuscript.Word(written, (written,), "f1", "f1.1", "P", "1", "A", 0, False, Source("test", "", "zl"), setting.alphabet)
+
+
+def table_with(words: list[str], q_strip: bool = False) -> tuple[srs.Table, list[int]]:
+    table = srs.Table(srs.Reading(q_strip, False, False), OLD)
+    return table, [table.word(word_of(w)) for w in words]
 
 
 def test_first_unit_weights_follow_the_readings():
@@ -24,8 +40,14 @@ def test_first_unit_weights_follow_the_readings():
 
 
 def test_q_strip_reads_the_unit_after_q():
-    table = srs.Table(srs.Reading(True, False, False, False))
-    assert table.firsts[table.word("qokeey")] == ((0, 1.0),)
+    table, (qokeey,) = table_with(["qokeey"], q_strip=True)
+    assert table.firsts[qokeey] == ((0, 1.0),)
+
+
+def test_the_canon_reads_sh_with_y_on_the_row():
+    table = srs.Table(srs.Reading(False, False, False), sources.using("zl"))
+    weights = dict(table.firsts[table.word(word_of("sheey", sources.using("zl")))])
+    assert abs(weights[15] - 8 / 12) < 1e-9 and abs(weights[14] - 1 / 12) < 1e-9
 
 
 def test_steps_counts_d_along_the_row():
@@ -88,3 +110,35 @@ def test_hidden_position_finds_a_planted_step():
     ll, eps = srs.fit_hidden(obs, active, np.full(n_lines, -1), 20)
     assert int(np.argmax(ll[: srs.PLACES])) == 1
     assert ll[1] > ll[srs.PLACES]
+
+
+
+def old_pieces(form: str, hand: str) -> list[tuple[str, str | None, list[str]]]:
+    """The loader before 30 Oct 2026 (corpus.tokens; words without units left out), its words as written."""
+    layers = metrics.STACKS[form]
+    letters = "letters" in layers
+    out = []
+    here = None
+    for token in corpus.tokens():
+        if token.kind != "P" or token.hand != hand or token.page == "f57v":
+            continue
+
+        words = [w for w in ("".join(g) for g in corpus.words_of(token, layers)) if canon.unit_readings(w)]
+        key = (token.page, token.locus, token.part)
+        if key != here:
+            if not words:
+                continue
+            here = key
+            letter = token.letter.split(":")[1] if letters and token.letter != "-" else None
+            out.append((token.page, letter, []))
+        out[-1][2].extend(words)
+    return out
+
+
+@pytest.mark.parametrize("form", ["written", "clean", "standing", "bucket"])
+def test_pieces_under_zl_are_the_old_pieces(form):
+    table = srs.Table(srs.Reading(False, False, False), OLD)
+    new = table.pieces(form, "2")
+    with paths.in_data(), manuscript.zl_corpus():
+        old = old_pieces(form, "2")
+    assert [(piece.page, piece.letter, piece.words) for piece in new] == [(page, table.symbols(letter) if letter else None, [table.word(word_of(w)) for w in words]) for page, letter, words in old]

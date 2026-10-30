@@ -3,11 +3,13 @@ Do the labels need a cipher with state? (RemoteFox, 22 Oct 2026: in the labels t
 things and different words at the same thing, so the same cipher word must mean different things on different
 pages, and then equality of words, even of a wheel word against the text, means nothing.)
 
-Data: every word of three glyphs or more on a label locus of the ZL transcription (label_pages.read), its page,
-section, and the kind of thing from the locus type (Lz Ln figure, Lt water, Ls star, Lf Lp plant, Lc vessel; L0
-La Lx other). Words are compared in the units alphabet of the canon (canon_alphabet.unit_readings): two
-occurrences are one word when every unit has the same set of readings; r and s apart, and again with rs_hook
-(the transcription mixes them up). The only identity of a drawn object the transcription gives is the zodiac
+Data: every word of three glyphs or more on a label locus (box.sources under the battery's transcription and
+alphabet: kind L, the readable words; his reading where he read the page, ZL elsewhere), its page, section (the
+page's picture) and the kind of thing from the locus type (Word.locus_type: Lz Ln figure, Lt water, Ls star, Lf Lp
+plant, Lc vessel; L0 La Lx other). Words are compared in the units of the alphabet profile: two occurrences are one
+word when every unit has the same set of readings; r and s apart, and again with rs_hook (the transcription mixes
+them up). Until 30 Oct 2026 the labels came from box.sources.labels.read (ZL read by itself) and canon_alphabet with
+sh as s, r or d; under ZL the words, pages, loci, kinds and sections are the same (tests/test_label_state.py). The only identity of a drawn object the transcription gives is the zodiac
 sign: Aries and Taurus each stand on two pages (f70v1 f71r, f71v f72r1). There is no link label -> individual
 object in the repo beyond that (by eye, docs/pozorovani/popisky_opakovane.md: only `dar` on f99r and f99v).
 
@@ -41,26 +43,31 @@ the places, breaks page and kind; its spread is the scale of the fit). Control: 
 setting is classified against the sets of all other texts (sum of squared z over the measures); the planted
 machine must come out first. Nothing is merged but what the canon reads as one.
 
-Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/popisky/label_state.py > label_state_run.txt
+Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/popisky/label_state.py [--transcription zl] [--alphabet rs_hook] > label_state_run.txt
+In the battery: run(sources) (scripts/analysis/run_all.py).
 """
 
 from __future__ import annotations
 
 import re
+import sys
 import math
 import random
 import bisect
+import argparse
 import statistics
 import multiprocessing
+from lines import GLYPHS
+from box import result
+from box import sources
 from pathlib import Path
 from itertools import combinations
 from dataclasses import dataclass
 from collections import Counter
 from collections import defaultdict
-from box.sources.labels import read
 from box.sources.labels import MINIMUM
-from canon_alphabet import unit_readings
 
+COST = "heavy"
 KINDS = {"Lz": "figure", "Ln": "figure", "Lt": "water", "Ls": "star", "Lf": "plant", "Lp": "plant", "Lc": "vessel"}
 CONCRETE = ("figure", "water", "star", "plant", "vessel")
 SIGNS = {
@@ -94,15 +101,55 @@ PLAIN_WORD = re.compile(r"[^\W\d_]{4,}")
 Key = tuple[frozenset, ...]
 
 
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the whole run; the manuscript's distance to every machine, the control's right shares."""
+    found = analyse(setting)
+    distances, right, observed = found["distances"], found["right"], found["observed"]
+    nearest = min(distances, key=distances.get)
+    numbers = [result.Number(f"distance {m}", distances[m], "", f"vzdálenost rukopisu od stroje {CZECH[m]}") for m in MACHINES]
+    numbers += [result.Number(name, observed[name], "", f"popisky: {name}") for name in MEASURES]
+    numbers += [result.Number(f"right {m}", right[m], "", f"kontrola: zasazený stroj {CZECH[m]} poznán") for m in MACHINES]
+    passed = all(right[m] > max(found["confusion"][m][other] / found["texts"] for other in MACHINES if other != m) for m in MACHINES)
+    return result.Result(
+        name="label_state",
+        title="Popisky a šifra se stavem",
+        question="Potřebují popisky šifru se stavem (stejné slovo u různých věcí, různá slova u téže)?",
+        sentence=f"Rukopis je nejblíž stroji {CZECH[nearest]}: vzdálenost " + ", ".join(f"{CZECH[m]} {result.czech(distances[m])}" for m in MACHINES) + f" ({found['texts']} dobových textů); kontrola poznala zasazené stroje " + " / ".join(result.czech(right[m]) for m in MACHINES) + ".",
+        numbers=tuple(numbers),
+        null="slova přeházená mezi místy popisků (1000 losů; měřítko přizpůsobení)",
+        check=result.Check(passed, "zasazená sada každého stroje se musí zařadit ke svému stroji častěji než k jinému" + (": prošla." if passed else ": neprošla.")),
+        verdict=("platí" if nearest == "stateless" else "ne") if passed else "kontrola neprošla",
+        facts=("I161",),
+        reads="slova popisků o třech glyfech a víc (box.sources, druh L), druh věci z typu lokusu, oddíl z obrázku stránky",
+        banner=found["banner"],
+    )
+
+
 def main() -> None:
-    pages = read()
-    labels = read_labels(pages, rs_hook=False)
-    labels_rs = read_labels(pages, rs_hook=True)
+    args = parse_args()
+    analyse(sources.using(args.transcription, args.alphabet))
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--transcription", choices=sources.TRANSCRIPTIONS, default="remotefox")
+    parser.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
+    return parser.parse_args()
+
+
+def analyse(setting: sources.Sources) -> dict:
+    """The whole run as the printout shows it; returns the manuscript's measures and distances and the control."""
+    label_text = setting.pages(kind="L", layers=("unreadable",))
+    banner = sources.banner(label_text)
+    print(banner)
+    labels = read_labels(label_text, setting.alphabet)
+    labels_rs = read_labels(label_text, setting.hooked().alphabet)
     print_prediction()
+    SHUFFLE_SCALE.clear()
     describe_manuscript(labels, labels_rs)
 
     global TEXT_WORDS, TEXT_CUMULATIVE, PLACES, UNITS, OBSERVED, FIT_SCALE
-    TEXT_WORDS, TEXT_CUMULATIVE, UNITS = text_distribution(pages)
+    TEXT_WORDS, TEXT_CUMULATIVE, UNITS = text_distribution(setting.pages(kind="PCR", layers=("unreadable",)), setting.alphabet)
     PLACES = [(label.page, label.section, label.kind) for label in labels]
     observed = measure(labels)
     OBSERVED = observed
@@ -110,13 +157,15 @@ def main() -> None:
 
     texts = sorted(PERIOD.glob("*.txt"))
     with multiprocessing.get_context("fork").Pool(1) as pool:
-        results = [result for result in pool.imap(simulate_text, texts, chunksize=4) if result is not None]
+        results = [found for found in pool.imap(simulate_text, texts, chunksize=4) if found is not None]
 
     print(f"\n## Simulation: {len(results)} period texts of {len(texts)} (the rest under {SMALLEST_TEXT} words)")
     print_fits(results)
     print_distributions(results, observed)
-    print_control(results)
-    print_manuscript_class(results, observed)
+    confusion = print_control(results)
+    distances = print_manuscript_class(results, observed)
+    right = {m: confusion[m][m] / len(results) for m in MACHINES}
+    return {"observed": observed, "distances": distances, "confusion": confusion, "right": right, "texts": len(results), "banner": banner}
 
 
 def print_prediction() -> None:
@@ -140,24 +189,20 @@ class Label:
     shown: str
 
 
-def read_labels(pages: dict, rs_hook: bool) -> list[Label]:
+def read_labels(text: sources.Text, alphabet: sources.Alphabet) -> list[Label]:
     labels = []
-    for page in pages.values():
-        for line in page.lines:
-            if not line.kind.startswith("L"):
+    for page in text:
+        for word in page.words():
+            if len(GLYPHS.findall(word.written)) < MINIMUM:
                 continue
 
-            for word in line.words:
-                if len(word) < MINIMUM:
-                    continue
-
-                key, shown = wheel_key("".join(word), rs_hook)
-                labels.append(Label(page.name, page.section, KINDS.get(line.kind, "other"), key, shown))
+            key, shown = wheel_key(word.written, alphabet)
+            labels.append(Label(page.name, page.picture, KINDS.get(word.locus_type, "other"), key, shown))
     return labels
 
 
-def wheel_key(written: str, rs_hook: bool) -> tuple[Key, str]:
-    readings = unit_readings(written, rs_hook=rs_hook)
+def wheel_key(written: str, alphabet: sources.Alphabet) -> tuple[Key, str]:
+    readings = alphabet.units(written)
     key = tuple(frozenset(unit) for unit in readings)
     shown = "".join("".join(unit[0]) for unit in readings)
     return key, shown
@@ -289,16 +334,11 @@ def sign_excess(labels: list[Label]) -> float:
     return statistics.mean(same) - statistics.mean(other)
 
 
-def text_distribution(pages: dict) -> tuple[list[Key], dict[float, list[float]], list[frozenset]]:
+def text_distribution(text: sources.Text, alphabet: sources.Alphabet) -> tuple[list[Key], dict[float, list[float]], list[frozenset]]:
     counts = Counter()
-    for page in pages.values():
-        for line in page.lines:
-            if line.kind.startswith("L"):
-                continue
-
-            for word in line.words:
-                if len(word) >= MINIMUM:
-                    counts[wheel_key("".join(word), rs_hook=False)[0]] += 1
+    for word in text.words():
+        if len(GLYPHS.findall(word.written)) >= MINIMUM:
+            counts[wheel_key(word.written, alphabet)[0]] += 1
 
     words = list(counts)
     cumulative = {}
@@ -320,7 +360,7 @@ def simulate_text(path: Path) -> dict | None:
         return None
 
     seed = sum(path.name.encode())
-    result = {"text": path.stem, "fits": {}, "sets": {}, "planted": {}}
+    simulated = {"text": path.stem, "fits": {}, "sets": {}, "planted": {}}
     for machine in MACHINES:
         best = None
         for window in WINDOWS:
@@ -332,12 +372,12 @@ def simulate_text(path: Path) -> dict | None:
                         best = (distance, setting)
 
         setting = best[1]
-        result["fits"][machine] = setting
-        result["sets"][machine] = [
+        simulated["fits"][machine] = setting
+        simulated["sets"][machine] = [
             measure(simulate(plain, machine, setting, random.Random(seed * 7 + r))) for r in range(REPEATS)
         ]
-        result["planted"][machine] = measure(simulate(plain, machine, setting, random.Random(seed * 13 + 999)))
-    return result
+        simulated["planted"][machine] = measure(simulate(plain, machine, setting, random.Random(seed * 13 + 999)))
+    return simulated
 
 
 def fit_distance(values: dict) -> float:
@@ -385,7 +425,7 @@ def with_scribal_error(word: Key, rng: random.Random) -> Key:
 def print_fits(results: list[dict]) -> None:
     print("\nfitted settings (window, generic share, flattening of the cipher word distribution) over texts:")
     for machine in MACHINES:
-        found = Counter(result["fits"][machine] for result in results)
+        found = Counter(simulated["fits"][machine] for simulated in results)
         print(f"  {machine:10s} " + ", ".join(f"{w}/{g}/{a} x{n}" for (w, g, a), n in found.most_common(5)))
 
 
@@ -395,7 +435,7 @@ def print_distributions(results: list[dict], observed: dict) -> None:
     for name in MEASURES:
         cells = []
         for machine in MACHINES:
-            column = [row[name] for result in results for row in result["sets"][machine]]
+            column = [row[name] for simulated in results for row in simulated["sets"][machine]]
             mean = statistics.mean(column)
             deviation = statistics.pstdev(column) or 1e-9
             cells.append(
@@ -404,16 +444,16 @@ def print_distributions(results: list[dict], observed: dict) -> None:
         print(f"  {name:14s} {format_value(observed[name]):>10s}  " + "  ".join(f"{c:>22s}" for c in cells))
 
 
-def print_control(results: list[dict]) -> None:
+def print_control(results: list[dict]) -> dict[str, Counter]:
     print(
         "\ncontrol: planted set of every text classified against the sets of all other texts (rows planted, columns chosen):"
     )
     totals = moment_sums(results)
     confusion = {m: Counter() for m in MACHINES}
-    for result in results:
-        others = subtract(totals, moment_sums([result]))
+    for simulated in results:
+        others = subtract(totals, moment_sums([simulated]))
         for machine in MACHINES:
-            confusion[machine][classify(result["planted"][machine], others)[0]] += 1
+            confusion[machine][classify(simulated["planted"][machine], others)[0]] += 1
 
     print(f"  {'planted':10s} " + " ".join(f"{m:>10s}" for m in MACHINES))
     for machine in MACHINES:
@@ -423,21 +463,23 @@ def print_control(results: list[dict]) -> None:
             + " ".join(f"{row[m]:>10d}" for m in MACHINES)
             + f"   right {row[machine] / sum(row.values()):.2f}"
         )
+    return confusion
 
 
-def print_manuscript_class(results: list[dict], observed: dict) -> None:
+def print_manuscript_class(results: list[dict], observed: dict) -> dict[str, float]:
     chosen, distances = classify(observed, moment_sums(results))
     print("\nmanuscript, distance to every machine (sum of squared z over the measures; lower is nearer):")
     for machine in MACHINES:
         print(f"  {machine:10s} {distances[machine]:10.1f}")
     print(f"  nearest: {chosen}")
+    return distances
 
 
 def moment_sums(results: list[dict]) -> dict:
     sums = {}
     for machine in MACHINES:
         for name in MEASURES:
-            column = [row[name] for result in results for row in result["sets"][machine]]
+            column = [row[name] for simulated in results for row in simulated["sets"][machine]]
             sums[machine, name] = (len(column), sum(column), sum(v * v for v in column))
     return sums
 
@@ -474,5 +516,12 @@ FIT_SCALE: dict = {}
 SHUFFLE_SCALE: dict = {}
 
 
+CZECH = {"stateless": "bez stavu", "page": "se stavem po stránce", "section": "se stavem po oddílu", "occurrence": "s volbou po výskytu"}
+
+
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except ValueError as error:
+        print(f"error: {error}", file=sys.stderr)
+        sys.exit(1)

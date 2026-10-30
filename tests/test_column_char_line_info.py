@@ -74,3 +74,39 @@ def test_page_x_last_null_moves_glyphs_only_between_lines_of_one_page_and_one_la
         members = [lines[k] for k in np.flatnonzero(groups == group)]
         assert len({m.page for m in members}) == 1
         assert len({cc.key_of(m.first[-1]) for m in members}) == 1
+
+
+def old_marked_tokens(hands: str, a23: bool) -> list:
+    """The loader before 30 Oct 2026 (corpus.tokens, letter 'L:'), verbatim."""
+    import corpus
+
+    if not a23:
+        return [t for t in corpus.tokens() if t.kind == "P" and t.place == 1 and t.letter.startswith("L:") and (not hands or t.hand in hands)]
+
+    paragraphs: list[list] = []
+    page, closing = None, False
+    for token in corpus.tokens():
+        if token.kind != "P" or token.place != 1 or token.hand not in hands:
+            continue
+
+        if token.opens or token.mark in "@*" or token.page != page or closing or not paragraphs:
+            paragraphs.append([])
+        else:
+            paragraphs[-1].append(token)
+        page, closing = token.page, bool(token.closes)
+    marked = [[t for t in lines if t.letter != "-"] for lines in paragraphs]
+    return [t for lines in marked if len(lines) >= 2 for t in lines]
+
+
+def test_the_marked_lines_under_zl_are_the_old_ones():
+    from box import sources
+    from box.sources import paths
+    from box.sources import manuscript
+
+    text = sources.pages("zl")
+    for hands, a23 in (("123", True), ("", False)):
+        with paths.in_data(), manuscript.zl_corpus():
+            old = [(f"{t.page}.{t.locus}", t.letter[2:]) for t in old_marked_tokens(hands, a23)]
+        new = [(line[0].locus, line[0].sign) for line in cc.marked_lines(text, hands, a23)]
+        assert new == old
+    assert len(cc.book_lines(text, cc.A23_HANDS, True, CANON)) == cc.A23_COUNT
