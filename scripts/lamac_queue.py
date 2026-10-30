@@ -84,16 +84,19 @@ Orders     every round the runner reads `voynich/command/<host>` in the store (`
 Memory     every round the memory of every running job is read from /proc/<pid>/status of its process and its
            descendants: VmHWM (the process's own high-water mark, so a short peak while loading between two rounds
            is not missed) into the peak kept per family, VmRSS as what stopping the job would free now. The peak is
-           kept per family (lamac_api.job_family with a piece's phase and seed starred as well, `*` written
-           `N`: `sito_Nof600_ofr_c23_m3`, `teorie_o2_v13_page_s6_ofr_N`). The peak is shared in the store as
+           kept per family (box.memory.family: the shard, a piece's phase and seed starred, `*` written `N`:
+           `sito_Nof600_ofr_c23_m3`, `geo_readback3d_3aq_power_qq_N`). The peak is shared in the store as
            `voynich/mem/<family>` = {peak_mb, samples, jobs, time, host}, written at most once in MEM_PUSH_EVERY per
            family while it grows and once in MEM_REFRESH_EVERY otherwise, read at most once in MEM_READ_EVERY, so a
            new machine starts from what the pool learnt. A skeleton job's family is its floor (`kostra_p2v2`), its
            shards have no NofM. A family is trusted after MEM_MIN_SAMPLES samples or MEM_MIN_JOBS measured jobs
-           that ended well (short shards never reach the samples); one not trusted counts its entry in
-           MEM_UNTRUSTED_FAMILY_MB (by name prefix), else MEM_DEFAULT_MB, never less than it has shown so far, and
-           never another family's peak (20 Oct 2026: the brute force's memory follows its language's corpus, 155 MB
-           latin to 1150 MB castilian, and the one peak of the program made every unseen family count castilian's).
+           that ended well (short shards never reach the samples); one not trusted counts its relatives' peak times
+           RELATIVE_MARGIN (the same role of the same program in another wave, read from the store once in
+           MEM_READ_EVERY per program), else its entry in MEM_UNTRUSTED_FAMILY_MB (by name prefix), else
+           MEM_DEFAULT_MB, never less than it has shown so far, and never the peak of a family that is not its
+           relative (20 Oct 2026: the brute force's memory follows its language's corpus, 155 MB latin to 1150 MB
+           castilian, and the one peak of the program made every unseen family count castilian's). The estimate
+           and its constants are box.memory's.
            The room for a job is MemAvailable minus --mem-floor, a small reserve for the system; what the running
            jobs may still grow is not reserved (RemoteFox 20 Oct 2026: "když to chcípne, tak to chcípne, ne že tam
            rezervuješ 708 MB pro úlohy, co tu paměť nikdy nežerou"); a job that outgrows its room is stopped by
@@ -196,11 +199,11 @@ from dataclasses import dataclass
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pool_outputs  # noqa: E402
+from box import memory  # noqa: E402
 from lamac_api import Api  # noqa: E402
 from lamac_api import TRY_TOPIC  # noqa: E402
 from lamac_api import SLOT_CAPS  # noqa: E402
 from lamac_api import topic_of  # noqa: E402
-from lamac_api import job_family  # noqa: E402
 from lamac_api import git_revision  # noqa: E402
 from lamac_api import TRY_PREFIX  # noqa: E402
 from lamac_api import TRY_ANY_HOST  # noqa: E402
@@ -245,6 +248,7 @@ REEXEC_ENV = "VOYNICH_RUNNER_REEXEC"
 # What a call to the store raises when the store or the way to it fails (lamac_api.Api.request turns http.client's errors into ConnectionError).
 API_ERRORS = (urllib.error.URLError, OSError, ValueError)
 SCRIPTS = {"geo_readback:": "geo_readback.py", "geo_readback2:": "geo_readback2.py", "geo_readback3:": "geo_readback3.py", "label_readback:": "label_readback.py", "wheel_vm_power:": "wheel_vm_power.py"}
+PROGRAMS = tuple(prefix.removesuffix(":") for prefix in SCRIPTS)
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))
 # lamac_sito.MEASURE_MARK, not imported: the sieve pulls in every measure module (test_lamac_sito checks they agree)
 SIEVE_MEASURE_MARK = "_m3"
@@ -253,13 +257,7 @@ TRY_OUTPUT_LIMIT = 40_000
 TRY_KILL_AFTER = 30
 TIMED_OUT = 124
 MEM_PREFIX = "voynich/mem/"
-MEM_DEFAULT_MB = 600
 MEM_FLOOR_MB = 300
-# A sieve family not yet trusted: 1.3x the sieve's peak of 19 Oct 2026 (323 MB, sito_Nof15_latin_c23_m3, 544 samples);
-# each language x reading is its own family, so most pieces start untrusted.
-MEM_UNTRUSTED_FAMILY_MB = {"sito_": 420}
-MEM_MIN_SAMPLES = 30
-MEM_MIN_JOBS = 3
 MEM_READ_EVERY = 1800
 MEM_PUSH_EVERY = 300
 MEM_REFRESH_EVERY = 3600
@@ -273,9 +271,7 @@ PRESSURE_SETTLE_SECONDS = 10
 PRESSURE_STOP_LIMIT = 3
 MEMNEED_PREFIX = "voynich/memneed/"
 MEMNEED_READ_EVERY = 300
-MEMNEED_GROWTH = 1.5
 MEMNEED_TTL = 3 * 86400
-PIECE_TAIL = re.compile(r"_(?:kontrola|rukopis)-[a-z0-9]+(?:_s\d+)?$")
 # A slot is one core: numpy's BLAS and friends otherwise open a thread per core (26 Oct 2026, staging: 27 threads and
 # 1.2 to 1.5 cores per geo_readback2 job, load 40 on 14 cores). The native kernels are freestanding C, no threads of their own.
 JOB_THREAD_CAPS = {name: "1" for name in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "NUMEXPR_NUM_THREADS", "VECLIB_MAXIMUM_THREADS")}
@@ -325,7 +321,7 @@ def serve(runner: Runner, args: argparse.Namespace) -> None:
     """The runner from its start's settings and adoptions through its rounds, until a drain or an `exit`."""
     runner.paused = runner.api.is_paused()
     runner.version, runner.release = running_version(CODE_DIR)
-    log(f"queue {runner.api.url}, machine {runner.api.host}, code {runner.release or '?'} ({runner.version}), slots {args.slots}, tables {', '.join(runner.tables) or 'none'}, memory now {available_mb()} MB, floor {args.mem_floor} MB" + (", PAUSED (resume with `lamac_api.py command <host> resume`)" if runner.paused else ""))
+    log(f"queue {runner.api.url}, machine {runner.api.host}, code {runner.release or '?'} ({runner.version}), slots {args.slots}, tables {', '.join(runner.tables) or 'none'}, memory now {memory.available_mb()} MB, floor {args.mem_floor} MB" + (", PAUSED (resume with `lamac_api.py command <host> resume`)" if runner.paused else ""))
     draining = []
     signal.signal(signal.SIGUSR1, lambda signum, frame: draining.append(signum))
     signal.signal(signal.SIGTERM, lambda signum, frame: draining.append(signum))
@@ -521,6 +517,7 @@ class Runner:
     pressure_quiet_until: float = 0.0
     memneed: dict[str, dict] = field(default_factory=dict)
     memneed_read_at: float = 0.0
+    relatives: dict[str, tuple[float, dict]] = field(default_factory=dict)
     code_checked_at: float = field(default_factory=lambda: time.time())  # looked up per call, so a test's clock reaches it
 
     def adopt_running(self) -> None:
@@ -759,7 +756,7 @@ class Runner:
         for line in self.api.take_due():
             log(f"deferred job due, back into its topic: {line}")
         self.report_cores()
-        self.api.machine_beat(self.slots, len(self.running), (self.free_mb or available_mb)(), self.all_cores, "paused" if self.paused else "running", os.getpriority(os.PRIO_PROCESS, 0), self.metric_at, self.metric_cores, cores=os.cpu_count(), version=self.version, release=self.release, mem_skipped=self.mem_skipped)
+        self.api.machine_beat(self.slots, len(self.running), (self.free_mb or memory.available_mb)(), self.all_cores, "paused" if self.paused else "running", os.getpriority(os.PRIO_PROCESS, 0), self.metric_at, self.metric_cores, cores=os.cpu_count(), version=self.version, release=self.release, mem_skipped=self.mem_skipped)
         if not self.beating:
             self.heartbeats()
         if time.time() - self.swept_at >= self.reap_every:
@@ -805,12 +802,12 @@ class Runner:
         """The memory of every running job: its high-water mark into its family's peak, the changed peaks to the store."""
         self.rss_now = {}
         for name, r in self.running.items():
-            memory = (self.rss or tree_memory_mb)(r.proc.pid)
-            if memory is None:
+            measured = (self.rss or memory.tree_memory_mb)(r.proc.pid)
+            if measured is None:
                 continue
-            self.rss_now[name], mb = memory
+            self.rss_now[name], mb = measured
             r.peak_mb, r.samples = max(r.peak_mb, mb), r.samples + 1
-            peak = self.peak(memory_family(name))
+            peak = self.peak(memory.family(name))
             peak.samples += 1
             peak.new_samples += 1
             if mb > peak.peak_mb:
@@ -825,10 +822,10 @@ class Runner:
         """
         if not r.samples:
             return
-        peak = self.peak(memory_family(name))
+        peak = self.peak(memory.family(name))
         peak.jobs += 1
         peak.new_samples += 1
-        peak.urgent = peak.urgent or peak.jobs <= MEM_MIN_JOBS
+        peak.urgent = peak.urgent or peak.jobs <= memory.MEM_MIN_JOBS
 
     def peak(self, family: str) -> Peak:
         """The family's peak, merged with the store's value when that was last read MEM_READ_EVERY ago or never."""
@@ -859,17 +856,32 @@ class Runner:
 
     def need_mb(self, name: str) -> int:
         """
-        The memory a job is expected to take at its peak: its family's once that is trusted, else its
-        MEM_UNTRUSTED_FAMILY_MB entry or MEM_DEFAULT_MB, never below what the family has shown so far; and for a job
-        flagged in `voynich/memneed/` MEMNEED_GROWTH times what it held when it was stopped (it was still growing).
+        The memory a job is expected to take at its peak (box.memory.estimate): its family's once that is trusted,
+        else its relatives' peak times RELATIVE_MARGIN, else its MEM_UNTRUSTED_FAMILY_MB entry or MEM_DEFAULT_MB,
+        never below what the family has shown so far; and for a job flagged in `voynich/memneed/` MEMNEED_GROWTH
+        times what it held when it was stopped (it was still growing).
         """
         self.read_memneed()
-        peak = self.peak(memory_family(name))
-        if trusted(peak):
-            expected = peak.peak_mb
-        else:
-            expected = max(peak.peak_mb, next((mb for prefix, mb in MEM_UNTRUSTED_FAMILY_MB.items() if name.startswith(prefix)), MEM_DEFAULT_MB))
-        return max(expected, round(int(self.memneed.get(name, {}).get("mb", 0)) * MEMNEED_GROWTH))
+        family = memory.family(name)
+        peak = self.peak(family)
+        is_trusted = memory.trusted(peak.samples, peak.jobs)
+        inherited = 0 if is_trusted else self.relatives_mb(family)
+        return memory.estimate(name, peak.peak_mb, is_trusted, inherited, int(self.memneed.get(name, {}).get("mb", 0)))
+
+    def relatives_mb(self, family: str) -> int:
+        """
+        The largest stored peak of the family's relatives (box.memory.inherited_mb): the store's families of its
+        program read in one request, at most once in MEM_READ_EVERY per program; 0 for a family of no program.
+        """
+        parts = memory.program_of(family, PROGRAMS)
+        if parts is None:
+            return 0
+        program = parts[0]
+        read_at, stored = self.relatives.get(program, (0.0, {}))
+        if time.time() - read_at >= MEM_READ_EVERY:
+            stored = {program + name: value for name, value in self.api.kv_values_by_name(MEM_PREFIX + program).items()}
+            self.relatives[program] = (time.time(), stored)
+        return memory.inherited_mb(family, stored, PROGRAMS)
 
     def read_memneed(self) -> None:
         """
@@ -883,7 +895,7 @@ class Runner:
         self.memneed = {job: flag for job, flag in flags.items() if isinstance(flag, dict)}
         self.memneed_read_at = time.time()
         for job, flag in self.memneed.items():
-            peak = self.peaks.setdefault(memory_family(job), Peak())
+            peak = self.peaks.setdefault(memory.family(job), Peak())
             peak.peak_mb = max(peak.peak_mb, int(flag.get("mb", 0)))
 
     def raise_memneed(self, name: str, mb: int, counts_stop: bool) -> dict:
@@ -898,7 +910,7 @@ class Runner:
         key = MEMNEED_PREFIX + name
         stored = self.api.kv_get(key)
         stored = stored if isinstance(stored, dict) else {}
-        family = memory_family(name)
+        family = memory.family(name)
         flag = {"mb": max(mb, int(stored.get("mb", 0))), "host": self.api.host, "time": time.strftime("%Y-%m-%dT%H:%M:%S"), "stops": int(stored.get("stops", 0)) + int(counts_stop), "family": family}
         self.api.kv_put(key, flag, MEMNEED_TTL)
         self.memneed[name] = flag
@@ -910,7 +922,7 @@ class Runner:
 
     def room_mb(self, skip: str | None = None) -> tuple[int, int]:
         """(room, free): MemAvailable minus the floor; with `skip`, as if that job had stopped."""
-        free = (self.free_mb or available_mb)()
+        free = (self.free_mb or memory.available_mb)()
         return free - self.mem_floor_mb + self.rss_now.get(skip, 0), free
 
     def send_log(self, force: bool = False) -> None:
@@ -979,7 +991,7 @@ class Runner:
         floor, gets SIGKILL. Below the floor, with no stop pending and PRESSURE_SETTLE_SECONDS after the last, the job
         holding the most above the estimate it was admitted with gets SIGTERM; no job above its estimate, none.
         """
-        free = (self.free_mb or available_mb)()
+        free = (self.free_mb or memory.available_mb)()
         now = time.time()
         kill = self.kill or os.kill
         for name, stop in list(self.pressure_stops.items()):
@@ -1006,9 +1018,9 @@ class Runner:
         for name, r in list(self.running.items()):
             if r.stopping or r.job.is_try or name in self.pressure_stops:
                 continue
-            memory = (self.rss or tree_memory_mb)(r.proc.pid)
-            if memory is not None and memory[0] > r.expected_mb:
-                over.append((memory[0] - r.expected_mb, name, r, *memory))
+            measured = (self.rss or memory.tree_memory_mb)(r.proc.pid)
+            if measured is not None and measured[0] > r.expected_mb:
+                over.append((measured[0] - r.expected_mb, name, r, *measured))
         if not over:
             self.note("memory pressure", f"free {free} MB below the floor {self.mem_floor_mb} MB and no job above its estimate: none stopped, the pressure is not the jobs' growth")
             return
@@ -1383,7 +1395,7 @@ class Runner:
                 if need > room:
                     too_big.append(receipt)
                     left_alone.add(taken_topic)
-                    unfit[f"{job.name} (memory flag)" if job.name in self.memneed else memory_family(job.name)] = need
+                    unfit[f"{job.name} (memory flag)" if job.name in self.memneed else memory.family(job.name)] = need
                     continue
                 if job.is_try:
                     try:
@@ -1533,60 +1545,6 @@ def shorten(text: str, limit: int) -> str:
         return text
     half = limit // 2
     return f"{text[:half]}\n… {len(text) - 2 * half} characters cut …\n{text[-half:]}"
-
-
-def available_mb() -> int:
-    """MemAvailable of /proc/meminfo in MB (inside a container it is the container's figure)."""
-    for line in Path("/proc/meminfo").read_text().splitlines():
-        if line.startswith("MemAvailable:"):
-            return int(line.split()[1]) // 1024
-    raise ValueError("MemAvailable missing in /proc/meminfo")
-
-
-def memory_family(name: str) -> str:
-    """
-    The jobs that take about the same memory: a skeleton job by its floor (`kostra_p2v2_k2c23_g2-4_A` ->
-    `kostra_p2v2`: its shards carry no NofM), any other by lamac_api.job_family with a piece's phase and seed
-    starred too, `*` as `N` (a store key).
-    """
-    if name.startswith("kostra_"):
-        return "_".join(name.split("_")[:2])
-    if name.startswith("sieve_pool_") and not re.search(r"\d+of\d+", name):
-        # l2xd jobs are named by class or shard block (`sieve_pool_l2xd_cut_c104_105_0`), not NofM: one family a space x mode
-        return "_".join(name.split("_")[:4])
-    return PIECE_TAIL.sub("_*", job_family(name)).replace("*", "N")
-
-
-def trusted(peak: Peak) -> bool:
-    return peak.samples >= MEM_MIN_SAMPLES or peak.jobs >= MEM_MIN_JOBS
-
-
-def tree_memory_mb(pid: int) -> tuple[int, int] | None:
-    """
-    (VmRSS, VmHWM) of the process and its descendants in MB (a try runs under `timeout`, a job may fork): what the
-    tree holds now and the sum of each process's high-water mark. None when the process is gone.
-    """
-    rss_kb, hwm_kb, todo, seen = 0, 0, [pid], set()
-    while todo:
-        p = todo.pop()
-        if p in seen:
-            continue
-        seen.add(p)
-        try:
-            status = Path(f"/proc/{p}/status").read_text()
-        except OSError:
-            if p == pid:
-                return None
-            continue
-        fields = dict(line.split(":", 1) for line in status.splitlines() if line.startswith(("VmRSS:", "VmHWM:")))
-        rss_kb += int(fields.get("VmRSS", "0 kB").split()[0])
-        hwm_kb += int(fields.get("VmHWM", "0 kB").split()[0])
-        for children in Path(f"/proc/{p}/task").glob("*/children"):
-            try:
-                todo.extend(int(c) for c in children.read_text().split())
-            except OSError:
-                continue
-    return rss_kb // 1024, hwm_kb // 1024
 
 
 def log(text: str) -> None:

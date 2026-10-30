@@ -22,6 +22,7 @@ from box.job import pull_checkpoint
 from box.job import push_checkpoint_bytes
 import lamac_api
 import lamac_queue as queue
+from box import memory
 from lamac_queue import Runner
 
 
@@ -842,26 +843,6 @@ def test_memory_floor_also_makes_room_for_a_higher_topic(data_dir):
     assert r.running["jadro_letter_ofr"].stopping
 
 
-def test_memory_family_stars_the_shard_and_the_piece():
-    assert queue.memory_family("sito_12of600_ofr_c23-12_m3") == "sito_Nof600_ofr_c23-12_m3"
-    assert queue.memory_family("teorie_o2_v13_page_s6_ofr_rukopis-null1_s2") == "teorie_o2_v13_page_s6_ofr_N"
-    assert queue.memory_family("jadro_letter_ofr_kontrola-states") == "jadro_letter_ofr_N"
-    assert queue.memory_family("jadro_letter_ofr") == "jadro_letter_ofr"
-
-
-def test_sieve_jobs_without_nofm_share_their_space_and_mode():
-    assert queue.memory_family("sieve_pool_l2xd_cut_s11913n3") == "sieve_pool_l2xd_cut"
-    assert queue.memory_family("sieve_pool_l2xd_cut_c104_105_0") == "sieve_pool_l2xd_cut"
-    assert queue.memory_family("sieve_pool_l2xd_cut_f12_3n100") == "sieve_pool_l2xd_cut"
-    assert queue.memory_family("sieve_pool_l2x_cut_244of36040") == "sieve_pool_l2x_cut_Nof36040"
-
-
-def test_skeleton_shards_share_their_floors_family():
-    assert queue.memory_family("kostra_p2v2_k2c23copy3first1rnearest_g2-4_A") == "kostra_p2v2"
-    assert queue.memory_family("kostra_p2v2_d_g7_B") == "kostra_p2v2"
-    assert queue.memory_family("kostra_p1_d_g2_f") == "kostra_p1"
-
-
 def test_a_heavy_family_on_top_does_not_starve_a_lighter_one_below(data_dir):
     """Hundreds of 700 MB p2v2 shards in urgent and 1500 free less the 1200 floor: one look at urgent, then the
     p1 shard in test (230 MB, known) runs; urgent is not looked at again this round."""
@@ -897,7 +878,7 @@ def test_short_jobs_write_their_peak_when_they_end(data_dir):
     assert not any(key.startswith("voynich/mem/program/") for key in api.kv)
     other, _ = runner(api, slots=1)
     assert other.need_mb("kostra_p2v2_x_g9_B") == 300
-    assert other.need_mb("kostra_p2v3_x_g9_B") == queue.MEM_DEFAULT_MB
+    assert other.need_mb("kostra_p2v3_x_g9_B") == memory.MEM_DEFAULT_MB
 
 
 def test_heavy_job_on_top_waits_and_a_lighter_one_below_is_taken(data_dir):
@@ -971,12 +952,6 @@ def test_the_family_peak_is_the_high_water_mark_not_the_rss_of_the_round(data_di
     assert r.running["sito_0of120_ofr_c23_m3"].peak_mb == 1146
 
 
-def test_tree_memory_reads_rss_and_high_water_mark_from_proc():
-    rss, hwm = queue.tree_memory_mb(os.getpid())
-    assert 0 < rss <= hwm
-    assert queue.tree_memory_mb(2**22 + 1) is None
-
-
 def test_what_a_running_job_may_still_grow_is_not_reserved(data_dir):
     """
     Just launched, the shard has not grown to its 1500 MB yet: 3500 free less the 1200 floor is room for a second
@@ -1007,11 +982,31 @@ def test_an_untrusted_family_counts_its_own_estimate_never_the_programs_peak():
     api.kv["voynich/mem/sito_Nof15_ofr_c23_m3"] = {"peak_mb": 900, "samples": 100}
     r, _ = runner(api)
     assert r.need_mb("hruba_3of20_latin_shbench_open_s2_cap1_prevword_k0") == 155
-    assert r.need_mb("hruba_3of20_latin_shbench_open_s2_cap1_prevword_k1") == queue.MEM_DEFAULT_MB
+    assert r.need_mb("hruba_3of20_latin_shbench_open_s2_cap1_prevword_k1") == memory.MEM_DEFAULT_MB
     assert r.need_mb("hruba_3of20_castilian_shbench_open_s2_cap1_prevword_k0") == 910
-    assert r.need_mb("hruba_3of20_mhg_shbench_open_s2_cap1_prevword_k2") == queue.MEM_DEFAULT_MB
-    assert r.need_mb("sito_1of15_latin_c23_shs_tee_m3") == queue.MEM_UNTRUSTED_FAMILY_MB["sito_"]
+    assert r.need_mb("hruba_3of20_mhg_shbench_open_s2_cap1_prevword_k2") == memory.MEM_DEFAULT_MB
+    assert r.need_mb("sito_1of15_latin_c23_shs_tee_m3") == memory.MEM_UNTRUSTED_FAMILY_MB["sito_"]
     assert r.need_mb("sito_1of15_ofr_c23_m3") == 900
+
+
+def test_a_new_wave_inherits_its_relatives_peak_until_it_is_trusted(data_dir):
+    """
+    30 Oct 2026: every shard of a wave was a family of its own and started at MEM_DEFAULT_MB; the power of 3d held
+    up to 2764 MB. A new wave's family (shard starred) now counts the peak of the same role in an earlier wave times
+    RELATIVE_MARGIN, read once per program; another role or program is no relative; trusted, its own peak.
+    """
+    api = FakeApi()
+    api.kv["voynich/mem/geo_readback3c_3aq_power_qq_05"] = {"peak_mb": 1909, "samples": 40, "jobs": 1}
+    api.kv["voynich/mem/geo_readback3b_3aq_manuscript_real_N"] = {"peak_mb": 684, "samples": 100, "jobs": 3}
+    api.kv["voynich/mem/geo_readback2c_2aq_power_qq_N"] = {"peak_mb": 5000, "samples": 100, "jobs": 9}
+    r, _ = runner(api)
+    assert r.need_mb("geo_readback3d_3aq_power_qq_17") == round(1909 * memory.RELATIVE_MARGIN)
+    assert r.need_mb("geo_readback3d_3aq_manuscript_real_02") == round(684 * memory.RELATIVE_MARGIN)
+    assert r.need_mb("geo_readback3d_3aq_timm_real_00") == memory.MEM_DEFAULT_MB
+    assert api.prefix_reads.count("voynich/mem/geo_readback3") == 1
+    api.kv["voynich/mem/geo_readback3d_3aq_power_qq_N"] = {"peak_mb": 2764, "samples": 5, "jobs": 3}
+    r.peaks.clear()
+    assert r.need_mb("geo_readback3d_3aq_power_qq_17") == 2764
 
 
 def test_the_vps_takes_castilian_beside_a_skeleton_shard(data_dir):
@@ -1201,7 +1196,7 @@ def test_sigterm_from_systemctl_stop_drains_like_sigusr1(data_dir, monkeypatch, 
     monkeypatch.setattr(queue, "parse_args", lambda: args)
     monkeypatch.setattr(queue.Api, "from_config", staticmethod(FakeApi))
     monkeypatch.setattr(queue, "table_topics", list)
-    monkeypatch.setattr(queue, "available_mb", lambda: 5000)
+    monkeypatch.setattr(memory, "available_mb", lambda: 5000)
     monkeypatch.setattr(queue, "POLL_SECONDS", 0)
     monkeypatch.setattr(Runner, "adopt_running", lambda self: None)
     monkeypatch.setattr(Runner, "start_heartbeats", lambda self, api: None)
@@ -1256,7 +1251,7 @@ def test_a_restarted_runner_stays_paused(data_dir, monkeypatch):
     monkeypatch.setattr(queue, "parse_args", lambda: argparse.Namespace(drain=False, slots=1, all_cores=True, mem_floor=0, python="python3"))
     monkeypatch.setattr(queue.Api, "from_config", staticmethod(lambda: api))
     monkeypatch.setattr(queue, "table_topics", list)
-    monkeypatch.setattr(queue, "available_mb", lambda: 5000)
+    monkeypatch.setattr(memory, "available_mb", lambda: 5000)
     monkeypatch.setattr(queue, "POLL_SECONDS", 0)
     monkeypatch.setattr(Runner, "adopt_running", lambda self: None)
     monkeypatch.setattr(Runner, "start_heartbeats", lambda self, api: None)
@@ -1486,7 +1481,7 @@ def start_runner(api: FakeApi, scripts: Path, monkeypatch, reexec: bool = False)
     monkeypatch.setattr(queue, "parse_args", lambda: argparse.Namespace(drain=False, slots=1, all_cores=True, mem_floor=0, python="python3"))
     monkeypatch.setattr(queue.Api, "from_config", staticmethod(lambda: api))
     monkeypatch.setattr(queue, "table_topics", list)
-    monkeypatch.setattr(queue, "available_mb", lambda: 5000)
+    monkeypatch.setattr(memory, "available_mb", lambda: 5000)
     monkeypatch.setattr(queue, "POLL_SECONDS", 0)
     monkeypatch.setattr(Runner, "adopt_running", lambda self: None)
     monkeypatch.setattr(Runner, "start_heartbeats", lambda self, api: None)
@@ -2084,7 +2079,7 @@ def test_main_restores_the_stored_settings(data_dir, monkeypatch):
     monkeypatch.setattr(queue, "parse_args", lambda: argparse.Namespace(drain=False, slots=3, all_cores=True, mem_floor=0, python="python3"))
     monkeypatch.setattr(queue.Api, "from_config", staticmethod(lambda: api))
     monkeypatch.setattr(queue, "table_topics", list)
-    monkeypatch.setattr(queue, "available_mb", lambda: 5000)
+    monkeypatch.setattr(memory, "available_mb", lambda: 5000)
     monkeypatch.setattr(queue, "POLL_SECONDS", 0)
     monkeypatch.setattr(Runner, "adopt_running", lambda self: None)
     monkeypatch.setattr(Runner, "start_heartbeats", lambda self, api: None)
@@ -2326,7 +2321,7 @@ def crashing_start(api: FakeApi, monkeypatch, error: BaseException) -> list:
     monkeypatch.setattr(queue, "parse_args", lambda: argparse.Namespace(drain=False, slots=1, all_cores=True, mem_floor=0, python="python3"))
     monkeypatch.setattr(queue.Api, "from_config", staticmethod(lambda: api))
     monkeypatch.setattr(queue, "table_topics", list)
-    monkeypatch.setattr(queue, "available_mb", lambda: 5000)
+    monkeypatch.setattr(memory, "available_mb", lambda: 5000)
     monkeypatch.setattr(queue, "POLL_SECONDS", 0)
     monkeypatch.setattr(Runner, "start_heartbeats", lambda self, api: None)
 
@@ -2382,7 +2377,7 @@ def test_a_store_error_in_a_round_is_logged_and_the_runner_goes_on(data_dir, mon
     monkeypatch.setattr(queue, "parse_args", lambda: argparse.Namespace(drain=False, slots=1, all_cores=True, mem_floor=0, python="python3"))
     monkeypatch.setattr(queue.Api, "from_config", staticmethod(lambda: api))
     monkeypatch.setattr(queue, "table_topics", list)
-    monkeypatch.setattr(queue, "available_mb", lambda: 5000)
+    monkeypatch.setattr(memory, "available_mb", lambda: 5000)
     monkeypatch.setattr(queue, "POLL_SECONDS", 0)
     monkeypatch.setattr(Runner, "start_heartbeats", lambda self, api: None)
     monkeypatch.setattr(Runner, "round", two_rounds)

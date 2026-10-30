@@ -156,6 +156,7 @@ from dataclasses import replace
 from dataclasses import dataclass
 from collections.abc import Callable
 from collections.abc import Iterator
+from box.memory import job_family
 from lamac_bootstrap import code_files
 from lamac_api_setup import known_hosts
 from lamac_bootstrap import bundle_name
@@ -737,11 +738,6 @@ def name_of(line: str) -> str:
         return job_name(shlex.split(line)) if line else ""
     except ValueError:
         return ""
-
-
-def job_family(name: str) -> str:
-    """The job name with its shard number starred: `sito_12of600_ofr_c23-12_v2` -> `sito_*of600_ofr_c23-12_v2`."""
-    return re.sub(r"\d+of(\d+)", r"*of\1", name)
 
 
 def skip_without(skip: list[str], purged: list[str], kept: list[str]) -> list[str]:
