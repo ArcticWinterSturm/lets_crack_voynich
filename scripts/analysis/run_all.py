@@ -44,6 +44,7 @@ def main() -> int:
     setting = sources.using(args.transcription, args.alphabet)
     chosen = analyses(args.only.split(",") if args.only else None, args.fast)
     started = datetime.datetime.now(datetime.UTC)
+    head = commit()
     folder = RESULTS / result.folder_name(started.date(), setting.transcription, setting.profile["name"])
     previous = Path(args.against) / result.collector.TOML if args.against else result.previous_run(RESULTS, folder)
     folder.mkdir(parents=True, exist_ok=True)
@@ -65,7 +66,7 @@ def main() -> int:
         "transcription": setting.transcription,
         "alphabet": setting.profile["name"],
         "alphabet_sha": setting.profile["sha"],
-        "commit": commit(),
+        "commit": head,
         "fast": args.fast,
         "only": args.only or "",
         "seconds": sum(r.seconds for r in results),

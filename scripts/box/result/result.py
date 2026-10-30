@@ -10,6 +10,7 @@ Everything else is English like the rest of the scripts.
 from __future__ import annotations
 
 import math
+import numbers
 import statistics
 import dataclasses
 from dataclasses import dataclass
@@ -33,6 +34,10 @@ class Number:
     value: float
     unit: str = ""
     label: str = ""
+
+    def __post_init__(self) -> None:
+        plain = int(self.value) if isinstance(self.value, numbers.Integral) and not isinstance(self.value, bool) else float(self.value)
+        object.__setattr__(self, "value", plain)
 
     def said(self) -> str:
         """The number in Czech for analysis.md: label, value with a decimal comma, unit."""

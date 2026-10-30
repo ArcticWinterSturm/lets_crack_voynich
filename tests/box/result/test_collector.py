@@ -107,3 +107,11 @@ def test_previous_prefers_the_same_setting_then_any(tmp_path):
         collector.previous_run(tmp_path, tmp_path / "2026-10-29_analysis_zl_canon").parent.name
         == "2026-10-29_analysis_zl_canon"
     )
+
+
+def test_numpy_values_write_valid_toml(tmp_path):
+    import numpy as np
+
+    found = a_result("seam_table_canon", np.float64(0.19))
+    collector.write(tmp_path / "2026-10-30_analysis_zl_canon", RUN, [found], None)
+    assert result.load(tmp_path / "2026-10-30_analysis_zl_canon" / collector.TOML)[1][0].numbers[0].value == 0.19

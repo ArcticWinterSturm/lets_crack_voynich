@@ -86,3 +86,10 @@ def test_stamped_carries_the_run():
         3.0,
         "x_run.txt",
     )
+
+
+def test_numpy_numbers_become_plain_ones():
+    import numpy as np
+
+    assert type(result.Number("x", np.float64(0.5)).value) is float
+    assert type(result.Number("n", np.int64(3)).value) is int
