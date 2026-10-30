@@ -222,8 +222,8 @@ oddil = "Od RemoteFoxe"
 nazev = "Režim F a prostor programů po auditu 25. 10. (I188):"
 remotefox = true
 co = "inventář kola pokryje text po jednotkách, programy s pevným výstupem a otočením na stránku nebo slovo jen 0,11 až 0,18 (I140); rukopis by podle I140 měl 82 až 89 % cizích kusů. Rozhodnout s RemoteFoxem: prostor s jednotkou = znak a otočením po písmenu nebo volbou výskytu, nebo F 0,8 až 0,9. Hrubá síla po programech a síto se od 26. 10. nepouštějí; totéž teď platí pro plant interpretu (F 0,1). Celý audit: předávka controllera `audit_2026-10-25.md`."
-pohled = "29. 10."
-stav = "čeká na RemoteFoxe."
+pohled = "30. 10."
+stav = "čeká na RemoteFoxe; planty vlny 2 i interpretu mají F 0,1, do rozhodnutí platí „ne“ jen pro skoro úplnou šifru."
 fakta = ["I188", "I140"]
 
 [[ukol]]
@@ -787,6 +787,16 @@ co = "pro písma se třemi a více tvary (`scripts/archive/analysis/todo_scripts
 fakta = []
 
 [[ukol]]
+id = "T133"
+priorita = "P1"
+oddil = "1. Korpusy a systém měření"
+nazev = "Přečíst f58r, f85r1 a f85r2"
+co = "(RemoteFox ze skenu): šablony čekají ([f58r](remotefox/cteni/f58r.txt) a [sken](data/scans/f58r.jpg); [f85r1](remotefox/cteni/f85r1.txt) a [sken](data/scans/c_85r_part_part_of_85_86_foldout.jpg); [f85r2](remotefox/cteni/f85r2.txt) a [sken](data/scans/c_85r_part_86v_part_part_of_85_86_foldout.jpg)). Jeho čtení je zlatý standard; dokud ho nemáme, měří se tam strojový převod přepisu ZL."
+pohled = "30. 10."
+stav = "čeká na RemoteFoxe."
+fakta = []
+
+[[ukol]]
 id = "T074"
 oddil = "2. Řádek a jeho začátek"
 nazev = "Písmeno na začátku řádku:"
@@ -834,6 +844,16 @@ id = "T080"
 oddil = "4. Záchytné body zvenku"
 nazev = "„Stav archu“ v literatuře dřív"
 co = "(Sterneck, Polish a Bowern 2021)? **Tabulka `LINE` ve `scripts/archive/analysis/glossary_f66r.py`** podle `data/f66r_sloupce.tsv` (znaky 26, 32)."
+fakta = []
+
+[[ukol]]
+id = "T134"
+priorita = "P1"
+oddil = "4. Záchytné body zvenku"
+nazev = "Paleograf na číslice 1 až 5 u sloupce f49v: shánět?"
+co = "Psal je písař, nebo pozdější foliátor? RemoteFoxovo oko říká foliátor (24. 10.), rozhodnuté to není ([čísla](docs/pozorovani/cisla.md); T078). Jde o to, jestli někoho shánět."
+pohled = "30. 10."
+stav = "čeká na RemoteFoxe."
 fakta = []
 
 [[ukol]]
