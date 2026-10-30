@@ -53,6 +53,7 @@ from dataclasses import replace
 from box.language.i_tokens import tokens_of
 
 COST = "light"
+ALPHABET_AWARE = False
 SEED = 2628
 K1_04_CHANGES = "K1 moved to the plant 0.4 after the look (the plant of the row calibrated on the dealt text, K1 at 0.2 may be the limit of the plant, not of the measure)."
 

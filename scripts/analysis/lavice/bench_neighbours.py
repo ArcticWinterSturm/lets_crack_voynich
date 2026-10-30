@@ -14,7 +14,7 @@ Measure   value   = share of benched high signs followed only by row signs minus
           step4   = share of place differences equal to +4 (mod 17) in the run of row signs after it, benched minus plain
           plume   = share of sh followed only by row signs minus the same for plain s r d
           Every value against its own null: the bench flags dealt anew among the occurrences of the same sign
-          within the hand (20 draws), so what is tested is whether the bench depends on what follows at all. A null
+          within the hand (DRAWS = 200 draws), so what is tested is whether the bench depends on what follows at all. A null
           that deals words among the pages leaves all four values exactly as they are (they live inside the word)
           and is not used.
 Plant     The hand's own text with the benches taken off the high signs and put back on a share of them so that
@@ -28,6 +28,12 @@ Prediction (written before the run, from the probes of 26 Oct with ch = ee: pool
 Changes   The first registered run (7b99b823) read the continuation in EVA with ch as a piece (value 0.41 / 0.48 /
           0.53, 86 % against 42 % pooled); a side reader pointed out that the canon reads ch as ee, two row signs.
           Re-registered with the canon's reading after that look; the plants and nulls unchanged.
+          30 Oct 2026 (battery, phase 3a): the null 20 -> 200 draws. With 20 the sd of the null was an estimate from
+          20 values and K2 (the random benches |z| < 2 in every hand) failed under ZL on one hand at z -2.08; 200
+          draws first, under the old single stream: K2 worst |z| 1.03 under ZL, 1.96 under his reading, the hands
+          z 7.1 / 14.3 / 12.2 (ZL). Then every row, its null and its plant from their own stream (box.control
+          streams="row"), so a hand's numbers do not hang on the hands drawn before it. K2 is "every hand of three
+          under |z| < 2": a faultless null fails it about once in seven runs (0.95^3); its margin is printed.
 Not here  Whether the bench marks the transition or records the position (T1b, the page conditional on what
           follows); the angles of the pieces around the bench (T2).
 
@@ -47,10 +53,11 @@ from box import control
 from box import sources
 
 COST = "light"
+ALPHABET_AWARE = False
 SEED = 26102026
 SIZE = 10000
 HANDS = ("1", "2", "3")
-DRAWS = 20
+DRAWS = 200
 STRENGTHS = (0.2, 0.4)
 ROW = set("oldrvxkmfptsye")
 EDGE = set("yeo")
@@ -87,6 +94,7 @@ def run(setting: sources.Sources) -> result.Result:
         for key, z, label in (("value", "z", "jen znaky řady po lavici minus po holém"), ("first", "first z", "první znak na konci řady"), ("step4", "step4 z", "krok +4"), ("plume", "plume z", "jen znaky řady po `sh` minus po holém s r d")):
             numbers += [result.Number(f"{key} {h}", result.row_value(control_run, row, key), "", f"{label}, ruka {h}"), result.Number(f"{z} {h}", result.row_value(control_run, row, z), "", f"z ({label}), ruka {h}")]
     plant_z, random_z = result.row_value(control_run, "plant 0.2", "z"), result.row_value(control_run, "random", "z")
+    random_worst = max(abs(float(row.values["z"])) for row in control_run.rows if row.name == "random")
     passed = result.control_passed(verdict)
     values = " / ".join(result.czech(result.row_value(control_run, f"hand {h}", "value")) for h in HANDS)
     zs = " / ".join(result.czech(result.row_value(control_run, f"hand {h}", "z")) for h in HANDS)
@@ -99,7 +107,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Podíl výskytů, po kterých jdou ve slově už jen znaky řady, je po vysokém znaku v lavici o {values} vyšší než po holém (ruce 1 / 2 / 3, z {zs}); totéž u `sh` proti holému s r d z {plumes}; krok +4 po řadě z {steps}.",
         numbers=tuple(numbers),
         null=f"příznak lavice rozdaný mezi výskyty téhož znaku v ruce ({DRAWS} losů)",
-        check=result.Check(passed, f"zasazená lavice o síle 0,2 má vyjít se z ≥ 3 (medián z {result.czech(plant_z)}), náhodně vrácené lavice pod |z| < 2 (medián z {result.czech(random_z)})" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "z zasazené lavice 0,2"), result.Number("random z", random_z, "", "z náhodných lavic"))),
+        check=result.Check(passed, f"zasazená lavice o síle 0,2 má vyjít se z ≥ 3 (medián z {result.czech(plant_z)}), náhodně vrácené lavice v každé ruce pod |z| < 2 (medián z {result.czech(random_z)}, nejhorší |z| {result.czech(random_worst)}; nula {DRAWS} losů)" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "z zasazené lavice 0,2"), result.Number("random z", random_z, "", "z náhodných lavic"), result.Number("random worst z", random_worst, "", "nejhorší |z| náhodných lavic"))),
         verdict=result.from_control(verdict.word),
         facts=("I215",),
         reads="zapsané EVA slova (lavice čtená jako e + znak + e jen pro test řady; profil abecedy se neuplatní), prvních 10 000 slov ruky",
@@ -109,15 +117,15 @@ def run(setting: sources.Sources) -> result.Result:
 
 def measure_all(setting: sources.Sources) -> tuple[control.Control, control.Verdict, str]:
     texts = {f"hand {h}": written_words(h, setting) for h in HANDS}
-    run = control.Control("bench_neighbours", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet)
+    run = control.Control("bench_neighbours", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet, streams="row")
     banner = sources.banner(*(t for t, _ in texts.values()))
     print(run.header(banner))
     print(f"tokens per hand: {', '.join(f'{name} {len(words)}' for name, (_, words) in texts.items())}; null draws {DRAWS}; the written EVA words of box.sources (his reading where he read the page)")
 
     for name, (_, words) in texts.items():
         for d in STRENGTHS:
-            run.candidate(f"plant {d}", name, rebench(words, d, run.rng))
-        run.candidate("random", name, rebench(words, 0.0, run.rng))
+            run.candidate(f"plant {d}", name, rebench(words, d, run.stream("plant", d, name)))
+        run.candidate("random", name, rebench(words, 0.0, run.stream("random", name)))
     for name, (_, words) in texts.items():
         run.manuscript(name, words)
     verdict = run.verdict()

@@ -29,6 +29,7 @@ from box import sources
 from dataclasses import dataclass
 
 COST = "light"
+ALPHABET_AWARE = False
 PAGES = ("f49v", "f66r")
 LOW, HIGH = 0.05, 0.10
 

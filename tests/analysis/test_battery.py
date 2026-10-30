@@ -1,3 +1,7 @@
+import types
+
+import pytest
+
 from box import result
 from analysis import run_all
 
@@ -32,3 +36,24 @@ def test_merged_keeps_the_earlier_and_replaces_the_fresh():
 
     kept = run_all.merged([made("a", 1), made("b", 1)], [made("b", 2), made("c", 2)])
     assert [(r.name, r.numbers[0].value) for r in kept] == [("a", 1), ("b", 2), ("c", 2)]
+
+
+def test_an_analysis_blind_to_the_alphabet_is_left_out_under_another_profile():
+    blind = types.ModuleType("analysis.x.blind")
+    blind.ALPHABET_AWARE = False
+    aware = types.ModuleType("analysis.x.aware")
+    assert run_all.left_out([blind, aware], "canon") == []
+    assert run_all.left_out([blind, aware], "rs_hook") == [blind]
+
+
+def test_alphabet_aware_must_be_a_bool():
+    odd = types.ModuleType("analysis.x.odd")
+    odd.ALPHABET_AWARE = "no"
+    with pytest.raises(ValueError):
+        result.alphabet_aware(odd)
+
+
+def test_the_pilot_analyses_that_read_eva_say_so():
+    found = {run_all.name_of(module): module for module in run_all.analyses(None, fast=False)}
+    assert not result.alphabet_aware(found["bench_neighbours"]) and not result.alphabet_aware(found["minim_agreement"])
+    assert result.alphabet_aware(found["seam_table_canon"])

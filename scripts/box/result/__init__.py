@@ -15,6 +15,8 @@ from box.result.result import Number
 from box.result.result import Result
 from box.result.collector import load
 from box.result.collector import write
+from box.result.result import alphabet_aware
+from box.result.collector import differences
 from box.result.result import stamped
 from box.result.result import VERDICTS
 from box.result.collector import folder_name
@@ -26,6 +28,8 @@ from box.result.collector import previous_run
 __all__ = [
     "COSTS",
     "VERDICTS",
+    "alphabet_aware",
+    "differences",
     "Check",
     "Number",
     "Result",

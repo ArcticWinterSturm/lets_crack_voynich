@@ -50,6 +50,7 @@ from analysis.kolo import wheel_atlas as wa
 from analysis.kolo import wheel_atlas_rules as rules
 
 COST = "light"
+ALPHABET_AWARE = False
 DRAWS = 20
 SEED = 26102026
 MIN_TOKENS = 15

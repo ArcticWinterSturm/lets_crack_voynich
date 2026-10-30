@@ -1,4 +1,5 @@
 import datetime
+import dataclasses
 import tomllib
 
 from box import result
@@ -127,3 +128,14 @@ def test_a_long_list_of_moved_numbers_is_cut(tmp_path):
     many = lambda value: result.Result("q_origin", "q", "?", "", tuple(result.Number(f"n{k}", value) for k in range(7)), "", result.Check(None, ""), "popis")  # noqa: E731
     lines = collector.changes([many(1.0)], [many(2.0)])
     assert lines[0].count("→") == collector.SHOWN_MOVES and "a 3 dalších čísel" in lines[0]
+
+
+def test_differences_ignore_the_time_and_see_any_other_bit(tmp_path):
+    collector.write(tmp_path / "2026-10-30_analysis_a", RUN, [a_result("seam_table_canon", 0.19)], None)
+    later = dict(RUN, started="2026-10-30 19:00 UTC", seconds=9.0)
+    collector.write(tmp_path / "2026-10-30_analysis_b", later, [dataclasses.replace(a_result("seam_table_canon", 0.19), seconds=7.0)], tmp_path / "2026-10-30_analysis_a" / collector.TOML)
+    assert collector.differences(tmp_path / "2026-10-30_analysis_a" / collector.TOML, tmp_path / "2026-10-30_analysis_b" / collector.TOML) == []
+
+    collector.write(tmp_path / "2026-10-30_analysis_c", RUN, [a_result("seam_table_canon", 0.19 + 1e-15)], None)
+    moved = collector.differences(tmp_path / "2026-10-30_analysis_a" / collector.TOML, tmp_path / "2026-10-30_analysis_c" / collector.TOML)
+    assert len(moved) == 2 and all(line.startswith("seam_table_canon.") for line in moved)

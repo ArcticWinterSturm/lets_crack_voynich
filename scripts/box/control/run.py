@@ -33,6 +33,7 @@ from collections.abc import Callable
 from collections.abc import Iterable
 
 from box import sources
+from box.control.streams import seed_of
 from box.control.rule import END
 from box.control.rule import Rule
 from box.control.plant import Book
@@ -51,6 +52,7 @@ VERSION = "0.1"
 KINDS = ("candidate", "manuscript", "beside", "post hoc")
 VERDICTS = ("holds", "no", "weak", "undecided", "control failed")
 SIDE_SEED = 1_000_003
+STREAMS = ("run", "row")
 
 Measure = Callable[..., Mapping | object]
 
@@ -91,10 +93,18 @@ class Control:
     alphabet: the alphabet the family reads in (box.sources.fingerprint of it goes into the registration, so a
     new canon or reading is a new registration and a checkpoint of the old one is not resumed).
     side_rng is a second stream for post hoc rows, so that they never move the numbers of the registered ones.
+    streams: "run" (one stream `rng` through the rows in the order they are measured) or "row" (every row and the
+    null of every row draw from their own stream, box.control.streams of the seed, the row's kind, name and text,
+    so a row's numbers do not depend on the rows before it or their order; the family takes its own draws, plants
+    and the like, from stream(*parts)). "row" goes into the registration; "run" leaves it as it was.
     """
 
-    def __init__(self, name: str, rule: Rule, measure: Measure, seed: int, spec: PlantSpec | None = None, script: str | Path | None = None, alphabet: sources.Alphabet = sources.CANON) -> None:
+    def __init__(self, name: str, rule: Rule, measure: Measure, seed: int, spec: PlantSpec | None = None, script: str | Path | None = None, alphabet: sources.Alphabet = sources.CANON, streams: str = "run") -> None:
+        if streams not in STREAMS:
+            raise ValueError(f"streams {streams!r} is not one of {', '.join(STREAMS)}")
+
         self.name = name
+        self.streams = streams
         self._rule = rule
         self.measure = measure
         self.seed = seed
@@ -113,6 +123,8 @@ class Control:
             "plant": spec.as_dict() if spec else None,
             "sources": sources.fingerprint(alphabet),
         }
+        if streams != "run":
+            self.registration["streams"] = streams
         self.sha = rules.registration_sha(self.registration)
         self.registered_at: str | None = None
         self.started = time.time()
@@ -140,15 +152,23 @@ class Control:
 
     def candidate(self, name: str, text: str, data, measure: Measure | None = None) -> Row:
         """A row of the control: candidate `name` (plant, negative, null, reference) on text `text`."""
-        return self.add("candidate", name, text, data, measure, self.rng)
+        return self.add("candidate", name, text, data, measure, self.row_rng("candidate", name, text))
 
     def manuscript(self, unit: str, data, measure: Measure | None = None, verdict: bool = True) -> Row:
         """A unit of the manuscript (a hand, a page set); verdict=False: a row beside (rs_hook, another variable), no verdict."""
-        return self.add("manuscript" if verdict else "beside", unit, unit, data, measure, self.rng)
+        kind = "manuscript" if verdict else "beside"
+        return self.add(kind, unit, unit, data, measure, self.row_rng(kind, unit, unit))
 
     def post_hoc(self, name: str, text: str, data, measure: Measure | None = None) -> Row:
         """A row added after a look: printed as post hoc, never in a check or the verdict, drawn from side_rng."""
-        return self.add("post hoc", name, text, data, measure, self.side_rng)
+        return self.add("post hoc", name, text, data, measure, self.side_rng if self.streams == "run" else self.stream("post hoc", name, text))
+
+    def stream(self, *parts: object) -> random.Random:
+        """A stream of its own for the family's draws (a plant of a hand ...): box.control.streams of the seed and the parts."""
+        return random.Random(seed_of(self.seed, *parts))
+
+    def row_rng(self, kind: str, name: str, text: str) -> random.Random:
+        return self.rng if self.streams == "run" else self.stream(kind, name, text)
 
     def add(self, kind: str, name: str, text: str, data, measure: Measure | None, rng: random.Random) -> Row:
         """
@@ -165,7 +185,10 @@ class Control:
 
     def null(self, row: Row, texts: Iterable, value: str, measure: Measure | None = None) -> Row:
         """The box's null for a row: `value` of the measure over the null texts; the row gets null mean, null sd, excess, z."""
-        rng = self.side_rng if row.kind == "post hoc" else self.rng
+        if self.streams == "row":
+            rng = self.stream("null", row.kind, row.name, row.text, value)
+        else:
+            rng = self.side_rng if row.kind == "post hoc" else self.rng
         xs = [float(as_values((measure or self.measure)(data, rng))[value]) for data in texts]
         mean = statistics.fmean(xs)
         sd = statistics.stdev(xs) if len(xs) > 1 else math.nan

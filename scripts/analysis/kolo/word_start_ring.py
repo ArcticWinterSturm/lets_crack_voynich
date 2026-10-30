@@ -25,6 +25,9 @@ Prediction (written before the run) the plant as the control says. (1) ring 1 ab
           (starts from inside the items) will show the same, so it is ring 1's letters, not its item starts. q as a
           piece: shares near 0 (only qokar). (2) the distance does not depend on the last unit of the word before
           (|z| < 2 for every last unit); the share at distance 0 at its null.
+Changes   30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription and alphabet), every row,
+          its null, the plant and the distances of (2) from their own stream (box.control streams="row"; before,
+          one stream through the rows in their order).
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/word_start_ring.py > word_start_ring_run.txt
@@ -40,10 +43,12 @@ import statistics
 from collections import Counter
 from collections import defaultdict
 
+from box import result
 from box import control
 from box import sources
 from box.sources import wheel
 
+COST = "light"
 SEED = 2610
 DRAWS = 200
 HANDS = ("1", "2", "3")
@@ -58,39 +63,80 @@ RULE = control.Rule(
     checks=(control.Check("plant above the dealt rings", "plant", HOLDS, "every"),),
     power=control.Power(effect="excess", sd="null sd", reference="plant", share=0.25),
     show=("share 1", "share 34", "value", "n", "null mean", "null sd", "excess", "z"),
-    prediction=__doc__.split("Prediction (written before the run) ")[1].split("\n\nRun from")[0],
+    prediction=__doc__.split("Prediction (written before the run) ")[1].split("\nChanges")[0],
+    changes=__doc__.split("Changes   ")[1].split("\n\nRun from")[0],
 )
 
 Starts = dict[int, frozenset[str]]
 
 
 def main() -> None:
-    args = parse_args()
-    hands = {hand: sources.pages(hands=hand) for hand in HANDS}
-    run = control.Control("word_start_ring", RULE, measure, SEED, None, __file__)
-    print(run.header(sources.banner(*(text.provenance for text in hands.values()))))
+    measure_all(sources.using(), parse_args().draws)
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: (1) per hand with q as a sign (the verdict) and as a piece, the plant; (2) stays in the printout."""
+    control_run, verdict, banner = measure_all(setting, DRAWS)
+    numbers = []
+    for label, short in (("q as a sign", "sign"), ("q as a piece", "piece")):
+        for hand in HANDS:
+            row = f"(1) {label} | hand {hand}"
+            words = "`q` jako značka" if short == "sign" else "`q` jako kus"
+            numbers += [
+                result.Number(f"value {short} {hand}", result.row_value(control_run, row, "value"), "", f"prstenec 1 minus 3+4, {words}, ruka {hand}"),
+                result.Number(f"z {short} {hand}", result.row_value(control_run, row, "z"), "", f"z, {words}, ruka {hand}"),
+            ]
+    inside = " / ".join(result.czech(result.row_value(control_run, f"(1) q as a sign, starts from inside the items | hand {h}", "value")) for h in HANDS)
+    values = " / ".join(result.czech(result.row_value(control_run, f"(1) q as a sign | hand {h}", "value")) for h in HANDS)
+    zs = " / ".join(result.czech(result.row_value(control_run, f"(1) q as a sign | hand {h}", "z")) for h in HANDS)
+    plant_z = result.row_value(control_run, "plant", "z")
+    passed = result.control_passed(verdict)
+    return result.Result(
+        name="word_start_ring",
+        title="Začátek slova z prstence 1?",
+        question="Bere se začátek každého slova (první dvě jednotky) z položky prstence 1?",
+        sentence=f"Podíl slov, jejichž začátek je začátkem položky prstence 1, minus totéž pro prstence 3 a 4: {values} (ruce 1 / 2 / 3, `q` jako značka; z {zs} proti prstencům rozdaným náhodně); se začátky braných zevnitř položek {inside}.",
+        numbers=tuple(numbers),
+        null=f"položky rozdané mezi prstence 1, 3, 4 při stejných počtech ({DRAWS} losů)",
+        check=result.Check(passed, f"ruka 2 s 30 % slov se začátkem položky prstence 1 má vyjít se z ≥ 3 (z {result.czech(plant_z)})" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "z zasazeného textu"),)),
+        verdict=result.from_control(verdict.word),
+        reads="jednotky abecedy kola se všemi čteními (prvních 64 čtení začátku), text odstavců po rukou; kolo f57v jeho čtením",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources, draws: int) -> tuple[control.Control, control.Verdict, str]:
+    hands = {hand: setting.pages(hands=hand) for hand in HANDS}
+    run = control.Control("word_start_ring", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet, streams="row")
+    banner = sources.banner(*(text.provenance for text in hands.values()))
+    print(run.header(banner))
     items = {ring: [item for item in wheel.glyphs(ring) if len(item.units) >= START] for ring in RINGS}
     starts = {ring: item_starts(items[ring], 0) for ring in RINGS}
     print(describe(hands, items, starts))
 
     words = {hand: [word_units(word) for word in text.words() if len(word.units) >= START + 1 or (len(word.units) == START and word.units[0][0] != ("q",))] for hand, text in hands.items()}
-    plant = [head(word, True) for word in plant_words(words["2"], items[1], run.rng)]
+    plant = [head(word, True) for word in plant_words(words["2"], items[1], run.stream("plant"))]
     row = run.candidate("plant", "hand 2, 30 % starts of ring 1", (plant, starts))
-    run.null(row, ((plant, dealt_starts(items, run.rng)) for _ in range(args.draws)), "value")
+    null_rng = run.stream("dealt", row.name)
+    run.null(row, ((plant, dealt_starts(items, null_rng)) for _ in range(draws)), "value")
     for hand, found in words.items():
         for label, drop in (("q as a sign", True), ("q as a piece", False)):
             heads = [head(word, drop) for word in found]
             row = run.manuscript(f"(1) {label} | hand {hand}", (heads, starts))
-            run.null(row, ((heads, dealt_starts(items, run.rng)) for _ in range(args.draws)), "value")
+            null_rng = run.stream("dealt", row.name)
+            run.null(row, ((heads, dealt_starts(items, null_rng)) for _ in range(draws)), "value")
             row = run.manuscript(f"(1) {label}, starts from inside the items | hand {hand}", (heads, starts), verdict=False)
-            run.null(row, ((heads, inside_starts(items, run.rng)) for _ in range(args.draws)), "value")
+            null_rng = run.stream("inside", row.name)
+            run.null(row, ((heads, inside_starts(items, null_rng)) for _ in range(draws)), "value")
         print(f"  hand {hand} (1) measured", file=sys.stderr, flush=True)
 
-    print(run.report())
+    verdict = run.verdict()
+    print(run.report(verdict))
     for hand, text in hands.items():
-        print(distances(text, items[1], run.side_rng, args.draws, hand))
+        print(distances(text, items[1], run.stream("distances", hand), draws, hand))
         print(f"  hand {hand} (2) measured", file=sys.stderr, flush=True)
     print(for_the_eyes(words["2"], starts))
+    return run, verdict, banner
 
 
 def measure(data, rng) -> dict[str, float]:

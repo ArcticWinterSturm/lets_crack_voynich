@@ -31,6 +31,8 @@ MARKDOWN = "analysis.md"
 README = "README.md"
 PREFIX = "_analysis_"
 SHOWN_MOVES = 4
+TIMED_RUN = {"started", "seconds", "previous"}
+TIMED_RESULT = {"started", "seconds"}
 TRANSCRIPTION_WORDS = {"remotefox": "jeho čtení tam, kde stránku přečetl (f49v, f66r), jinde ZL", "zl": "ZL všude"}
 
 
@@ -64,6 +66,32 @@ def load(path: Path) -> tuple[dict, list[Result]]:
     return data["run"], [Result.from_dict(result) for result in data.get("result", [])]
 
 
+def differences(first: Path, second: Path) -> list[str]:
+    """
+    What differs between two analysis_results.toml besides the time of the run (TIMED): one line per key, empty when
+    the two runs said the same, number for number to the last bit. Two runs of one setting must give none.
+    """
+    run_a, results_a = load(first)
+    run_b, results_b = load(second)
+    keys = sorted((set(run_a) | set(run_b)) - TIMED_RUN)
+    out = [f"run.{key}: {run_a.get(key)!r} -> {run_b.get(key)!r}" for key in keys if run_a.get(key) != run_b.get(key)]
+    by_name = {found.name: found for found in results_b}
+    for found in results_a:
+        other = by_name.pop(found.name, None)
+        if other is None:
+            out.append(f"{found.name}: only in {first}")
+            continue
+
+        a, b = untimed(found), untimed(other)
+        out += [f"{found.name}.{key}: {a[key]!r} -> {b[key]!r}" for key in a if repr(a[key]) != repr(b[key])]
+    out += [f"{name}: only in {second}" for name in by_name]
+    return out
+
+
+def untimed(found: Result) -> dict:
+    return {key: value for key, value in found.as_dict().items() if key not in TIMED_RESULT}
+
+
 def write(folder: Path, run: dict, results: list[Result], previous: Path | None) -> None:
     """analysis_results.toml, analysis.md and README.md of one run; previous is read before anything is written."""
     old = load(previous) if previous else None
@@ -83,12 +111,14 @@ def markdown(run: dict, results: list[Result], old: tuple[dict, list[Result]] | 
         header_sentence(run, results),
         "",
     ]
+    if run.get("skipped"):
+        lines += [f"Pod abecedou {run['alphabet']} vynechané, protože čtou zapsané EVA nebo atlas v pevném čtení a profil abecedy se jich netýká (jejich čísla jsou v běhu pod canon): {', '.join(run['skipped'])}.", ""]
     if old is None:
         lines += ["První běh baterie: není s čím srovnat.", ""]
     else:
         against = run["previous"]
         lines += [f"## Co se změnilo proti běhu {against}", ""]
-        lines += changes(old[1], results)
+        lines += changes(old[1], results, run.get("skipped", ()))
         lines.append("")
     lines += ["## Výsledky", ""]
     lines += [said(result) for result in results]
@@ -109,9 +139,9 @@ def header_sentence(run: dict, results: list[Result]) -> str:
     return sentence + f" Celý výpis každé analýzy leží vedle jako `<jméno>_run.txt`, čísla pro agenty v `{TOML}`."
 
 
-def changes(old: list[Result], new: list[Result]) -> list[str]:
+def changes(old: list[Result], new: list[Result], skipped=()) -> list[str]:
     """One line per analysis whose number, verdict or control moved; the unmoved in one line at the end."""
-    before = {result.name: result for result in old}
+    before = {result.name: result for result in old if result.name not in skipped}
     lines, still = [], []
     for result in new:
         was = before.pop(result.name, None)

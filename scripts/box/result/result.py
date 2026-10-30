@@ -115,6 +115,19 @@ class Result:
         return cls(**values)
 
 
+def alphabet_aware(module) -> bool:
+    """
+    Whether the alphabet profile reaches the analysis: its ALPHABET_AWARE, True when it does not say.
+
+    Raises:
+        ValueError: ALPHABET_AWARE that is not a bool.
+    """
+    aware = getattr(module, "ALPHABET_AWARE", True)
+    if not isinstance(aware, bool):
+        raise ValueError(f"{module.__name__}: ALPHABET_AWARE {aware!r} is not a bool")
+    return aware
+
+
 def from_control(word: str) -> str:
     """The verdict of box.control (holds, no, weak, undecided, control failed) in the words of the documents."""
     return CONTROL_VERDICTS[word]

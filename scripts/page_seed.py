@@ -7,7 +7,8 @@ place of ZL) moved the draws of every page after it: nulls and checks of pages w
 (the check of marker_position on f85r2: 47 -> 64 % with the same text). Here every stream is derived from (base seed,
 scope, purpose, ...): scope is the page or the group of pages ("f66r", "five"), purpose what the draws are for
 ("null", "check", "plant", ...), more parts where a loop needs its own stream (a stack, a rep). The derivation is a
-hash of the parts, never a draw from another stream, so the draws of a page depend on its own text alone.
+hash of the parts, never a draw from another stream, so the draws of a page depend on its own text alone (the
+derivation lives in box.control.streams).
 
     rng(SEED, "f85r2", "check")          random.Random
     np_rng(SEED, "f85r2", "null", stack) numpy Generator
@@ -21,26 +22,13 @@ Run: imported only.
 
 from __future__ import annotations
 
-import random
-import hashlib
+from box.control.streams import rng
+from box.control.streams import np_rng
+from box.control.streams import seed_of
 
-import numpy as np
+__all__ = ["FIVE", "np_rng", "rng", "scope", "seed_of"]
 
 FIVE = ("f66r", "f49v", "f58r", "f85r1", "f85r2")
-
-
-def seed_of(base: int, *parts: object) -> int:
-    """A 63-bit seed from the base seed and the parts (page or group, purpose, ...); stable across runs and machines."""
-    key = "\x1f".join(str(p) for p in (base, *parts))
-    return int.from_bytes(hashlib.sha256(key.encode()).digest()[:8], "big") >> 1
-
-
-def rng(base: int, *parts: object) -> random.Random:
-    return random.Random(seed_of(base, *parts))
-
-
-def np_rng(base: int, *parts: object) -> np.random.Generator:
-    return np.random.default_rng(seed_of(base, *parts))
 
 
 def scope(pages: str | tuple[str, ...] | list[str]) -> str:
