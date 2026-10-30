@@ -1,4 +1,4 @@
-battery: wheel_coverage_bound, transcription zl, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 18:49:10 UTC
+battery: wheel_coverage_bound, transcription zl, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 22:34:02 UTC
 Upper bound of how much of the manuscript the wheel of f57v can write at all.
 
 Question   I140 says the best brute-force programs write 0.11 to 0.18 of the manuscript's pieces at one turn. Is that
@@ -22,6 +22,8 @@ Text       the five pages f66r, f49v, f58r, f85r1, f85r2 and hands 1, 2, 3 of th
            default; the battery passes its own), every word the units of its main spelling with every reading of a
            unit as an alternative; k and t apart, p and f apart, no rs hook. Up to 29 Oct through corpus.py with sh
            in nine readings.
+Changes    30 Oct 2026 (battery, phase 3a): every null (kind, cap, text) and the shuffled hand 2 from their own stream
+           (box.control.streams); before, one stream through them in their order.
 Run from data/: PYTHONPATH=../scripts python ../scripts/analysis/kolo/wheel_coverage_bound.py > wheel_coverage_bound_run.txt
 
 text: transcription zl, alphabet canon (sha256 61acb5910ca0)
@@ -32,12 +34,12 @@ inventory                     pieces              five pages                  ha
 ring 4 single signs               17      90.8%  63.9%  4.56      93.5%  75.6%  4.20      90.5%  63.8%  4.39      89.2%  59.4%  4.46      90.5%  63.8%  4.39
 single signs, any ring            20      92.2%  68.3%  4.65      94.7%  79.2%  4.27      91.5%  67.0%  4.46      90.7%  63.2%  4.54      91.5%  67.0%  4.46
 row of 17 (ring 2)                17      85.5%  45.0%  5.26      88.4%  56.9%  4.65      86.1%  49.3%  4.94      84.3%  42.8%  5.13      82.9%  37.6%  4.48
-whole items                       73      94.3%  75.6%  3.83      95.2%  81.3%  3.61      92.8%  71.0%  3.72      91.8%  67.1%  3.87      91.8%  68.1%  4.27
+whole items                       73      94.3%  75.6%  3.83      95.2%  81.3%  3.61      92.8%  71.0%  3.72      91.8%  67.1%  3.87      91.8%  68.0%  4.27
 substrings, <= 1                  25      98.9%  95.2%  4.65      98.3%  93.9%  4.36      98.1%  92.1%  4.56      97.4%  88.9%  4.60      98.1%  92.1%  4.56
 substrings, <= 2                  86      98.9%  95.2%  2.69      98.3%  93.9%  2.52      98.1%  92.1%  2.62      97.4%  88.9%  2.70      98.1%  92.1%  3.12
-substrings, <= 3                 156      98.9%  95.2%  2.20      98.3%  93.9%  2.07      98.1%  92.1%  2.12      97.4%  88.9%  2.17      98.1%  92.1%  2.87
-substrings, any                  271      98.9%  95.2%  1.99      98.3%  93.9%  1.82      98.1%  92.1%  1.92      97.4%  88.9%  1.96      98.1%  92.1%  2.80
-substrings, ring 1               183      98.9%  95.2%  2.27      98.3%  93.9%  2.25      98.1%  92.1%  2.08      97.4%  88.9%  2.16      98.1%  92.1%  2.95
+substrings, <= 3                 156      98.9%  95.2%  2.20      98.3%  93.9%  2.07      98.1%  92.1%  2.12      97.4%  88.9%  2.17      98.1%  92.1%  2.88
+substrings, any                  271      98.9%  95.2%  1.99      98.3%  93.9%  1.82      98.1%  92.1%  1.92      97.4%  88.9%  1.96      98.1%  92.1%  2.81
+substrings, ring 1               183      98.9%  95.2%  2.27      98.3%  93.9%  2.25      98.1%  92.1%  2.08      97.4%  88.9%  2.16      98.1%  92.1%  2.96
 substrings, ring 2                18      85.5%  45.0%  5.26      88.4%  56.9%  4.65      86.1%  49.3%  4.94      84.3%  42.8%  5.13      82.9%  37.6%  4.48
 substrings, ring 3               110      93.9%  75.2%  2.27      94.1%  78.1%  1.94      92.2%  69.3%  2.23      91.4%  67.0%  2.19      92.2%  69.3%  2.81
 substrings, ring 4                66      94.1%  75.8%  2.64      94.4%  79.0%  2.51      92.3%  69.4%  2.56      91.5%  67.3%  2.61      92.3%  69.4%  3.31
@@ -59,25 +61,25 @@ hand 3: 1349 of 51998 units uncovered (2.6%), 1124 of them a-family variants (wi
 ==============================================================================================================
 C  nulls, 20 draws each: 'dealt' = the items' units dealt anew over items of the same lengths (breaks the word shape of the items);
    'book words' = every item replaced by a random word of hands 1 to 3 of the same length in units (keeps the shape, loses the wheel's own words)
-   substrings, <= 2   five pages   dealt       pieces per word  2.69 vs null  2.99 +- 0.08 (z -3.5); longest piece  1.91 vs null  1.82 +- 0.03 (z +3.1)
-   substrings, <= 2   five pages   book words  pieces per word  2.69 vs null  2.72 +- 0.04 (z -0.9); longest piece  1.91 vs null  1.88 +- 0.01 (z +2.1)
-   substrings, <= 2   hand 2       dealt       pieces per word  2.62 vs null  2.92 +- 0.12 (z -2.4); longest piece  1.91 vs null  1.82 +- 0.05 (z +1.7)
-   substrings, <= 2   hand 2       book words  pieces per word  2.62 vs null  2.59 +- 0.03 (z +1.0); longest piece  1.91 vs null  1.89 +- 0.01 (z +2.4)
-   substrings, <= 3   five pages   dealt       pieces per word  2.20 vs null  2.76 +- 0.07 (z -7.8); longest piece  2.53 vs null  2.11 +- 0.09 (z +4.9)
-   substrings, <= 3   five pages   book words  pieces per word  2.20 vs null  2.24 +- 0.03 (z -1.4); longest piece  2.53 vs null  2.48 +- 0.02 (z +2.7)
-   substrings, <= 3   hand 2       dealt       pieces per word  2.12 vs null  2.71 +- 0.12 (z -4.7); longest piece  2.55 vs null  2.15 +- 0.11 (z +3.7)
-   substrings, <= 3   hand 2       book words  pieces per word  2.12 vs null  2.11 +- 0.03 (z +0.4); longest piece  2.55 vs null  2.52 +- 0.02 (z +1.4)
-   substrings, any    five pages   dealt       pieces per word  1.99 vs null  2.80 +- 0.12 (z -7.0); longest piece  3.04 vs null  2.11 +- 0.11 (z +8.7)
-   substrings, any    five pages   book words  pieces per word  1.99 vs null  1.98 +- 0.05 (z +0.1); longest piece  3.04 vs null  3.05 +- 0.05 (z -0.2)
-   substrings, any    hand 2       dealt       pieces per word  1.92 vs null  2.74 +- 0.15 (z -5.5); longest piece  3.07 vs null  2.09 +- 0.15 (z +6.7)
-   substrings, any    hand 2       book words  pieces per word  1.92 vs null  1.80 +- 0.05 (z +2.8); longest piece  3.07 vs null  3.24 +- 0.06 (z -2.6)
+   substrings, <= 2   five pages   dealt       pieces per word  2.69 vs null  3.05 +- 0.08 (z -4.3); longest piece  1.91 vs null  1.79 +- 0.03 (z +3.9)
+   substrings, <= 2   five pages   book words  pieces per word  2.69 vs null  2.72 +- 0.04 (z -0.7); longest piece  1.91 vs null  1.88 +- 0.01 (z +2.9)
+   substrings, <= 2   hand 2       dealt       pieces per word  2.62 vs null  2.96 +- 0.09 (z -3.6); longest piece  1.91 vs null  1.82 +- 0.04 (z +2.2)
+   substrings, <= 2   hand 2       book words  pieces per word  2.62 vs null  2.58 +- 0.03 (z +1.2); longest piece  1.91 vs null  1.89 +- 0.01 (z +1.9)
+   substrings, <= 3   five pages   dealt       pieces per word  2.20 vs null  2.77 +- 0.13 (z -4.3); longest piece  2.53 vs null  2.11 +- 0.11 (z +3.7)
+   substrings, <= 3   five pages   book words  pieces per word  2.20 vs null  2.23 +- 0.04 (z -0.6); longest piece  2.53 vs null  2.49 +- 0.02 (z +1.6)
+   substrings, <= 3   hand 2       dealt       pieces per word  2.12 vs null  2.75 +- 0.12 (z -5.3); longest piece  2.55 vs null  2.07 +- 0.12 (z +4.1)
+   substrings, <= 3   hand 2       book words  pieces per word  2.12 vs null  2.10 +- 0.03 (z +0.6); longest piece  2.55 vs null  2.53 +- 0.02 (z +1.4)
+   substrings, any    five pages   dealt       pieces per word  1.99 vs null  2.79 +- 0.12 (z -6.9); longest piece  3.04 vs null  2.11 +- 0.13 (z +7.1)
+   substrings, any    five pages   book words  pieces per word  1.99 vs null  1.95 +- 0.06 (z +0.6); longest piece  3.04 vs null  3.10 +- 0.05 (z -1.1)
+   substrings, any    hand 2       dealt       pieces per word  1.92 vs null  2.73 +- 0.13 (z -6.2); longest piece  3.07 vs null  2.11 +- 0.15 (z +6.5)
+   substrings, any    hand 2       book words  pieces per word  1.92 vs null  1.78 +- 0.04 (z +4.2); longest piece  3.07 vs null  3.27 +- 0.06 (z -3.5)
 
 ==============================================================================================================
 D  check of the measure: hand 2 as written against hand 2 with the units of every word shuffled
-   substrings, <= 2   whole words  92.1% vs shuffled  92.1%; pieces per word  2.62 vs  3.12; longest piece  1.91 vs  1.79
-   substrings, <= 3   whole words  92.1% vs shuffled  92.1%; pieces per word  2.12 vs  2.87; longest piece  2.55 vs  2.14
-   substrings, any    whole words  92.1% vs shuffled  92.1%; pieces per word  1.92 vs  2.80; longest piece  3.07 vs  2.26
-   whole items        whole words  71.0% vs shuffled  68.1%; pieces per word  3.72 vs  4.27; longest piece  1.69 vs  1.18
+   substrings, <= 2   whole words  92.1% vs shuffled  92.1%; pieces per word  2.62 vs  3.12; longest piece  1.91 vs  1.78
+   substrings, <= 3   whole words  92.1% vs shuffled  92.1%; pieces per word  2.12 vs  2.88; longest piece  2.55 vs  2.13
+   substrings, any    whole words  92.1% vs shuffled  92.1%; pieces per word  1.92 vs  2.81; longest piece  3.07 vs  2.25
+   whole items        whole words  71.0% vs shuffled  68.0%; pieces per word  3.72 vs  4.27; longest piece  1.69 vs  1.18
 
 ==============================================================================================================
 E  the wheel's own text (rings 1 and 3 as words) under whole items: must be 100 %

@@ -1,4 +1,4 @@
-battery: minim_agreement, transcription remotefox, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 18:47:01 UTC
+battery: minim_agreement, transcription remotefox, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 22:45:25 UTC
 box.sources: remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
 Asked after I220 (the number of i in the a family goes by the page in hands 2 and 3): if ZL miscounted the i strokes,
 a page effect in the number of i could be the transcriber's, not the scribe's. A description, no null: under 5 % of the

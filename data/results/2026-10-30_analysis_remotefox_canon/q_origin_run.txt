@@ -1,4 +1,4 @@
-battery: q_origin, transcription remotefox, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 18:45:03 UTC
+battery: q_origin, transcription remotefox, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 22:41:15 UTC
 
 Where does the scribe get q at the start of a word? On the wheel q stands only in the item qokar (ring 1); in the
 manuscript q stands first in its word (q o ... in nearly all), and the sieve of machines needs a mechanism that

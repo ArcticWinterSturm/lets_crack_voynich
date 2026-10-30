@@ -1,0 +1,488 @@
+battery: bench_shape_page, transcription zl, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 22:40:19 UTC
+
+
+##############################################################################################################
+RERUN with the plant on the non-dominant shapes (--minority): a new registration; the first run above stays as it was
+##############################################################################################################
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: bench_shape_page T1b rerun
+registered 2026-10-30T22:40:19Z before any measurement; rule sha256 e2af81e896f34fa99aa8f9380a04505a2aa6aea983ab5068d83eaf531cbaccf8
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.lavice.bench_shape_page.measure",
+ "measure sha256": "9b4301ac756c3e7e5c65d693c0dc1dfb8c50df48650e618ec75a2db5a91384ff",
+ "name": "bench_shape_page T1b rerun",
+ "plant": null,
+ "rule": {
+  "changes": "Tool change after a look (controller, 26 Oct: \"plant losuje preferovaný tvar mezi tvary, které v jádru nepřevládají\"):\n  the plant draws the preferred shape among the shapes that do not dominate in the core. Every page draws its\n  preferred value uniformly from the hand's values; a token in the planted share takes it only when its core has\n  it and it is not the core's dominant value. The first run (same file, above) drew it by the tokens, mostly the\n  bare sign, so at 0.2 almost nothing moved and K1 failed (median z 1.0 / 0.1 / 2.86 for T1b / T1c / T1c2).\n  K1 now at 0.2 and 0.4. Seeds, measure, null, negatives and the other checks unchanged; the manuscript rows are\n  the first run's numbers again (the same seeds, measured before any plant).\n30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription; the written EVA form, so the\n  alphabet profile does not reach it); every row, its null and the plants of every text from their own stream\n  (box.control streams=\"row\"; before, one stream per registration through the rows in their order). The battery\n  runs this rerun (the plant on the non-dominant shapes); --after, --transition and --first stay on the command line.",
+  "checks": [
+   {
+    "candidates": "page 0.2",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "page 0.4",
+    "condition": "z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "word 0.2"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "page 0.2",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "Fable (from the brief, before the run): bound to the page, yes; beyond the number of e, yes for sh / ee + sign,\n  for the k / t bench \"I do not know\".\nMine (the agent's, before the run; nothing of these measures seen, the shape counts per hand seen):\n  (a) z >= 3 in hands 2 and 3 (carried by I202 through the number of e), hand 1 likely as well.\n  (b) the five shapes given the core and the number of e: z < 3 in at least two hands (a bench is how e K e is\n      drawn); bench / not the same; ch next to the sign / not z < 3; sh / not too few tokens to say.\n  (c) k-t against p-f in benches: z >= 3 in hand 1 at most, and under 3 without the first lines of paragraphs.\n  (c2) |r| < 0.3, |z| < 2 in every hand.\nRules (fixed before the run; box.control per measure, verdict per hand by \"holds\"):\n  T1b shape beyond e: holds z >= 3; checks K1 \"page 0.2\" median z >= 3, K2 \"0 dealt\" and \"word 0.2\" z >= 3 in at\n      most 0.1 of their texts; power 0.5 x the median excess of \"page 0.2\" at 0.8.\n  T1c k-t / p-f in benches: the same rule and checks on the bench tokens.\n  T1c2 correlation: holds |z| >= 3; checks K1 \"corr 0.2\" median z >= 3, K2 \"0 dealt\" |z| >= 3 in at most 0.1;\n      power 0.5 x the median excess of \"corr 0.2\".\n  A failed check: \"under resolution\" for that measure, no verdict.\nFamilies (fixed before the run): T1b holds in >= 2 hands -> state (5, 7, 8, 9), spelling (6) out; T1b \"no\" in every\n  hand -> spelling or event, state out; otherwise undecided. T1c / T1c2 hold -> reading 9 gains, else it gains\n  nothing.",
+  "show": [
+   "tokens",
+   "kept",
+   "h",
+   "excess",
+   "z",
+   "normed",
+   "cross",
+   "cross_z"
+  ]
+ },
+ "script": "bench_shape_page.py",
+ "script sha256": "b0385e20ad21734eed166fc3f1230d5b6dce96e2d6f625b3b90d5a0fa9a3511a",
+ "seed": 2610,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "f42ea8aa302a262e70b5c9e61ef5e05a41b58943717253329a84dccf87b4d80e"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Fable (from the brief, before the run): bound to the page, yes; beyond the number of e, yes for sh / ee + sign,
+    for the k / t bench "I do not know".
+  Mine (the agent's, before the run; nothing of these measures seen, the shape counts per hand seen):
+    (a) z >= 3 in hands 2 and 3 (carried by I202 through the number of e), hand 1 likely as well.
+    (b) the five shapes given the core and the number of e: z < 3 in at least two hands (a bench is how e K e is
+        drawn); bench / not the same; ch next to the sign / not z < 3; sh / not too few tokens to say.
+    (c) k-t against p-f in benches: z >= 3 in hand 1 at most, and under 3 without the first lines of paragraphs.
+    (c2) |r| < 0.3, |z| < 2 in every hand.
+  Rules (fixed before the run; box.control per measure, verdict per hand by "holds"):
+    T1b shape beyond e: holds z >= 3; checks K1 "page 0.2" median z >= 3, K2 "0 dealt" and "word 0.2" z >= 3 in at
+        most 0.1 of their texts; power 0.5 x the median excess of "page 0.2" at 0.8.
+    T1c k-t / p-f in benches: the same rule and checks on the bench tokens.
+    T1c2 correlation: holds |z| >= 3; checks K1 "corr 0.2" median z >= 3, K2 "0 dealt" |z| >= 3 in at most 0.1;
+        power 0.5 x the median excess of "corr 0.2".
+    A failed check: "under resolution" for that measure, no verdict.
+  Families (fixed before the run): T1b holds in >= 2 hands -> state (5, 7, 8, 9), spelling (6) out; T1b "no" in every
+    hand -> spelling or event, state out; otherwise undecided. T1c / T1c2 hold -> reading 9 gains, else it gains
+    nothing.
+changes of the tool after an earlier look (known before this run):
+  Tool change after a look (controller, 26 Oct: "plant losuje preferovaný tvar mezi tvary, které v jádru nepřevládají"):
+    the plant draws the preferred shape among the shapes that do not dominate in the core. Every page draws its
+    preferred value uniformly from the hand's values; a token in the planted share takes it only when its core has
+    it and it is not the core's dominant value. The first run (same file, above) drew it by the tokens, mostly the
+    bare sign, so at 0.2 almost nothing moved and K1 failed (median z 1.0 / 0.1 / 2.86 for T1b / T1c / T1c2).
+    K1 now at 0.2 and 0.4. Seeds, measure, null, negatives and the other checks unchanged; the manuscript rows are
+    the first run's numbers again (the same seeds, measured before any plant).
+  30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription; the written EVA form, so the
+    alphabet profile does not reach it); every row, its null and the plants of every text from their own stream
+    (box.control streams="row"; before, one stream per registration through the rows in their order). The battery
+    runs this rerun (the plant on the non-dominant shapes); --after, --transition and --first stay on the command line.
+CONTROL box.control 0.1: bench_shape_page T1c rerun
+registered 2026-10-30T22:40:19Z before any measurement; rule sha256 022f3d82fe2c93c2fbe6b47abc881d4669246a9e2342c26aee14b799bd76459b
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.lavice.bench_shape_page.measure",
+ "measure sha256": "9b4301ac756c3e7e5c65d693c0dc1dfb8c50df48650e618ec75a2db5a91384ff",
+ "name": "bench_shape_page T1c rerun",
+ "plant": null,
+ "rule": {
+  "changes": "Tool change after a look (controller, 26 Oct: \"plant losuje preferovaný tvar mezi tvary, které v jádru nepřevládají\"):\n  the plant draws the preferred shape among the shapes that do not dominate in the core. Every page draws its\n  preferred value uniformly from the hand's values; a token in the planted share takes it only when its core has\n  it and it is not the core's dominant value. The first run (same file, above) drew it by the tokens, mostly the\n  bare sign, so at 0.2 almost nothing moved and K1 failed (median z 1.0 / 0.1 / 2.86 for T1b / T1c / T1c2).\n  K1 now at 0.2 and 0.4. Seeds, measure, null, negatives and the other checks unchanged; the manuscript rows are\n  the first run's numbers again (the same seeds, measured before any plant).\n30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription; the written EVA form, so the\n  alphabet profile does not reach it); every row, its null and the plants of every text from their own stream\n  (box.control streams=\"row\"; before, one stream per registration through the rows in their order). The battery\n  runs this rerun (the plant on the non-dominant shapes); --after, --transition and --first stay on the command line.",
+  "checks": [
+   {
+    "candidates": "page 0.2",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "page 0.4",
+    "condition": "z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "word 0.2"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "page 0.2",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "see T1b; variable k-t / p-f",
+  "show": [
+   "tokens",
+   "kept",
+   "h",
+   "excess",
+   "z",
+   "normed",
+   "cross",
+   "cross_z"
+  ]
+ },
+ "script": "bench_shape_page.py",
+ "script sha256": "b0385e20ad21734eed166fc3f1230d5b6dce96e2d6f625b3b90d5a0fa9a3511a",
+ "seed": 2611,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "f42ea8aa302a262e70b5c9e61ef5e05a41b58943717253329a84dccf87b4d80e"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  see T1b; variable k-t / p-f
+changes of the tool after an earlier look (known before this run):
+  Tool change after a look (controller, 26 Oct: "plant losuje preferovaný tvar mezi tvary, které v jádru nepřevládají"):
+    the plant draws the preferred shape among the shapes that do not dominate in the core. Every page draws its
+    preferred value uniformly from the hand's values; a token in the planted share takes it only when its core has
+    it and it is not the core's dominant value. The first run (same file, above) drew it by the tokens, mostly the
+    bare sign, so at 0.2 almost nothing moved and K1 failed (median z 1.0 / 0.1 / 2.86 for T1b / T1c / T1c2).
+    K1 now at 0.2 and 0.4. Seeds, measure, null, negatives and the other checks unchanged; the manuscript rows are
+    the first run's numbers again (the same seeds, measured before any plant).
+  30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription; the written EVA form, so the
+    alphabet profile does not reach it); every row, its null and the plants of every text from their own stream
+    (box.control streams="row"; before, one stream per registration through the rows in their order). The battery
+    runs this rerun (the plant on the non-dominant shapes); --after, --transition and --first stay on the command line.
+CONTROL box.control 0.1: bench_shape_page T1c2 rerun
+registered 2026-10-30T22:40:19Z before any measurement; rule sha256 aadf2ade45b1f2f3e4a05d3343bf834a82cde36aa7b4f280470ed11bd3d07c29
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.lavice.bench_shape_page.correlation",
+ "measure sha256": "3ce8d5f16e8404084fbe52f1196fcc656446fa162c47d6e8c6b0c3c8ac9adc32",
+ "name": "bench_shape_page T1c2 rerun",
+ "plant": null,
+ "rule": {
+  "changes": "Tool change after a look (controller, 26 Oct: \"plant losuje preferovaný tvar mezi tvary, které v jádru nepřevládají\"):\n  the plant draws the preferred shape among the shapes that do not dominate in the core. Every page draws its\n  preferred value uniformly from the hand's values; a token in the planted share takes it only when its core has\n  it and it is not the core's dominant value. The first run (same file, above) drew it by the tokens, mostly the\n  bare sign, so at 0.2 almost nothing moved and K1 failed (median z 1.0 / 0.1 / 2.86 for T1b / T1c / T1c2).\n  K1 now at 0.2 and 0.4. Seeds, measure, null, negatives and the other checks unchanged; the manuscript rows are\n  the first run's numbers again (the same seeds, measured before any plant).\n30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription; the written EVA form, so the\n  alphabet profile does not reach it); every row, its null and the plants of every text from their own stream\n  (box.control streams=\"row\"; before, one stream per registration through the rows in their order). The battery\n  runs this rerun (the plant on the non-dominant shapes); --after, --transition and --first stay on the command line.",
+  "checks": [
+   {
+    "candidates": "corr 0.2",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "corr 0.4",
+    "condition": "z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": "0 dealt",
+    "condition": "|z| >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "|z| >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "corr 0.2",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "see T1b; Pearson r of the page's p-f share of benches against its mean e shift",
+  "show": [
+   "pages",
+   "r",
+   "null mean",
+   "null sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "bench_shape_page.py",
+ "script sha256": "b0385e20ad21734eed166fc3f1230d5b6dce96e2d6f625b3b90d5a0fa9a3511a",
+ "seed": 2612,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "f42ea8aa302a262e70b5c9e61ef5e05a41b58943717253329a84dccf87b4d80e"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  see T1b; Pearson r of the page's p-f share of benches against its mean e shift
+changes of the tool after an earlier look (known before this run):
+  Tool change after a look (controller, 26 Oct: "plant losuje preferovaný tvar mezi tvary, které v jádru nepřevládají"):
+    the plant draws the preferred shape among the shapes that do not dominate in the core. Every page draws its
+    preferred value uniformly from the hand's values; a token in the planted share takes it only when its core has
+    it and it is not the core's dominant value. The first run (same file, above) drew it by the tokens, mostly the
+    bare sign, so at 0.2 almost nothing moved and K1 failed (median z 1.0 / 0.1 / 2.86 for T1b / T1c / T1c2).
+    K1 now at 0.2 and 0.4. Seeds, measure, null, negatives and the other checks unchanged; the manuscript rows are
+    the first run's numbers again (the same seeds, measured before any plant).
+  30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription; the written EVA form, so the
+    alphabet profile does not reach it); every row, its null and the plants of every text from their own stream
+    (box.control streams="row"; before, one stream per registration through the rows in their order). The battery
+    runs this rerun (the plant on the non-dominant shapes); --after, --transition and --first stay on the command line.
+
+==============================================================================================================
+THE SHAPES IN THE MANUSCRIPT (first high sign of every word)
+
+  hand 1: 4791 words with a high sign, 112 pages; 103 words with ? left out
+    shape        bare    bench     ee+K     K+ee       sh
+    tokens       2475      968       93     1074      181
+    e = 0        1618        0        0        0        0
+    e = 1         443        0        0        0        0
+    e = 2         311      652       56      856      130
+    e = 3          84      190        8      171       36
+    e = 4          19      126       29       47       15
+    benches by sign: ckh 296  cth 532  cph 107  cfh 33
+    cores x number of e with >= 2 shapes: 187 of 1565, tokens 2061 of 4791; the largest:
+      ty         e 2: cthy (bench) x94  tchy (K+ee) x22  chty (ee+K) x7  teey (bare) x4  tshy (sh) x2  shty (sh) x1
+      qoky       e 2: qokchy (K+ee) x41  qokeey (bare) x34  qockhy (bench) x12  qokshy (sh) x3
+      ky         e 2: kchy (K+ee) x30  ckhy (bench) x26  keey (bare) x21  kshy (sh) x6  chky (ee+K) x3  shky (sh) x1
+      tol        e 2: cthol (bench) x52  tchol (K+ee) x13  tshol (sh) x5  chtol (ee+K) x2  teeol (bare) x1
+      qoty       e 2: qotchy (K+ee) x49  qoteey (bare) x9  qocthy (bench) x6  qotshy (sh) x4
+
+  hand 2: 5447 words with a high sign, 46 pages; 41 words with ? left out
+    shape        bare    bench     ee+K     K+ee       sh
+    tokens       4157      513       49      572      156
+    e = 0        2299        0        0        0        0
+    e = 1         916        0        0        0        0
+    e = 2         756      133       29      256       64
+    e = 3         134      120        8      284       83
+    e = 4          52      260       12       32        9
+    benches by sign: ckh 294  cth 172  cph 37  cfh 10
+    cores x number of e with >= 2 shapes: 108 of 1269, tokens 1709 of 5447; the largest:
+      qokdy      e 2: qokeedy (bare) x165  qokchdy (K+ee) x31  qoekedy (bare) x2  qockhdy (bench) x1  qokshdy (sh) x1
+      ky         e 4: chckhy (bench) x72  checkhy (bench) x30  cheeky (bare) x13  chckhey (bench) x11  chkeey (ee+K) x4  chekey (bare) x3
+      qoky       e 2: qokeey (bare) x98  qokchy (K+ee) x12  qockhy (bench) x1
+      ty         e 4: chcthy (bench) x31  checthy (bench) x21  chetey (bare) x3  cheety (bare) x2  tcheey (K+ee) x2  chcthey (bench) x2
+      okdy       e 2: okeedy (bare) x52  okchdy (K+ee) x10
+
+  hand 3: 6388 words with a high sign, 31 pages; 62 words with ? left out
+    shape        bare    bench     ee+K     K+ee       sh
+    tokens       4913      392       79      858      146
+    e = 0        2658        0        0        0        0
+    e = 1         773        0        0        0        0
+    e = 2        1216      125       63      333       58
+    e = 3         201       75        1      460       73
+    e = 4          65      192       15       65       15
+    benches by sign: ckh 221  cth 122  cph 39  cfh 10
+    cores x number of e with >= 2 shapes: 160 of 1841, tokens 2089 of 6388; the largest:
+      qoky       e 2: qokeey (bare) x167  qokchy (K+ee) x12  qokshy (sh) x5  qockhy (bench) x4
+      qokdy      e 2: qokeedy (bare) x133  qokchdy (K+ee) x17  qokshdy (sh) x2
+      oky        e 2: okeey (bare) x97  okchy (K+ee) x3  okshy (sh) x3  ockhy (bench) x2  oekey (bare) x1
+      ky         e 4: chckhy (bench) x44  checkhy (bench) x16  chckhey (bench) x13  cheeky (bare) x6  checkhey (bench) x5  cheekey (bare) x3
+      oty        e 2: oteey (bare) x67  otchy (K+ee) x8  octhy (bench) x4
+  manuscript hand 1 [6 s]
+  manuscript hand 2 [10 s]
+  manuscript hand 3 [15 s]
+  controls hand 1 #0 [19 s]
+  controls hand 1 #1 [24 s]
+  controls hand 1 #2 [29 s]
+  controls hand 1 #3 [33 s]
+  controls hand 2 #0 [36 s]
+  controls hand 2 #1 [39 s]
+  controls hand 2 #2 [42 s]
+  controls hand 2 #3 [45 s]
+  controls hand 3 #0 [48 s]
+  controls hand 3 #1 [50 s]
+  controls hand 3 #2 [53 s]
+  controls hand 3 #3 [56 s]
+
+==============================================================================================================
+CONTROL TABLE (bench_shape_page T1b rerun): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                          h                     excess                          z                     normed                      cross                    cross_z
+  0 dealt                         12           5447 [4791 6388]           2046 [1703 2072]       1.087 [0.9623 1.416]    0.0017 [-0.0152 0.0228]      0.1872 [-1.698 2.290]    0.0012 [-0.0138 0.0234]                          -                          -
+  page 0.1                        12           5447 [4791 6388]           2048 [1698 2079]        1.191 [1.046 1.470]    0.0042 [-0.0072 0.0268]     0.4158 [-0.6410 2.696]    0.0037 [-0.0059 0.0252]                          -                          -
+  page 0.2                        12           5447 [4791 6388]           2042 [1696 2077]        1.238 [1.083 1.542]    0.0141 [-0.0069 0.0407]      1.514 [-0.6773 4.568]    0.0092 [-0.0045 0.0366]                          -                          -
+  page 0.4                        12           5447 [4791 6388]           2046 [1694 2074]        1.387 [1.227 1.633]     0.0911 [0.0320 0.1253]       7.864 [3.711 13.020]     0.0692 [0.0196 0.0980]                          -                          -
+  word 0.2                        12           5447 [4791 6388]           2018 [1678 2055]        1.306 [1.179 1.558]   -0.0011 [-0.0188 0.0233]     -0.1736 [-1.574 2.408]   -0.0007 [-0.0145 0.0197]                          -                          -
+  hand 1                           1                       4791                       2057                      1.376                     0.0558                      7.234                     0.0405                          -                          -
+  hand 2                           1                       5447                       1707                      1.037                     0.0904                      9.315                     0.0871                          -                          -
+  hand 3                           1                       6388                       2079                     0.9190                     0.0578                      6.712                     0.0629                          -                          -
+  hand 1 (a) (beside)              1                       4791                       3662                      1.380                     0.0478                      6.232                     0.0346                          -                          -
+  hand 1 e (beside)                1                       4791                       3791                      1.530                     0.0307                      3.915                     0.0201                     0.0347                      9.310
+  hand 1 bench (beside)            1                       4791                       1868                     0.7600                     0.0340                      3.897                     0.0447                     0.0668                      8.577
+  hand 1 ch (beside)               1                       4791                       1982                     0.8624                     0.0495                      5.853                     0.0574                     0.1155                     15.645
+  hand 1 sh (beside)               1                       4791                       1581                     0.3691                     0.0025                     0.3768                     0.0067                     0.0567                      6.118
+  hand 2 (a) (beside)              1                       5447                       3246                     0.9866                     0.0563                      7.964                     0.0571                          -                          -
+  hand 2 e (beside)                1                       5447                       3708                      1.340                     0.0494                      6.296                     0.0369                     0.0351                     16.231
+  hand 2 bench (beside)            1                       5447                       1351                     0.4745                     0.0236                      2.600                     0.0498                     0.0094                      1.296
+  hand 2 ch (beside)               1                       5447                       1578                     0.6431                     0.0710                      6.924                     0.1104                     0.0461                      8.686
+  hand 2 sh (beside)               1                       5447                       1094                     0.3815                     0.0058                     0.6660                     0.0152                     0.0393                      4.064
+  hand 3 (a) (beside)              1                       6388                       3725                     0.9294                     0.0637                      8.332                     0.0686                          -                          -
+  hand 3 e (beside)                1                       6388                       4730                      1.286                     0.0485                      7.117                     0.0377                     0.0291                     18.629
+  hand 3 bench (beside)            1                       6388                       1263                     0.4564                     0.0181                      2.154                     0.0396                     0.0071                      1.313
+  hand 3 ch (beside)               1                       6388                       1993                     0.5957                     0.0415                      5.876                     0.0696                     0.0576                     17.653
+  hand 3 sh (beside)               1                       6388                       1273                     0.3497                     0.0103                      1.356                     0.0293                     0.0425                      8.080
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over page 0.2 (median): median +1.514 of 12  -> FAIL
+  K1 0.4     z >= 3 over page 0.4 (median): median +7.864 of 12  -> pass
+  K2         z >= 3 over 0 dealt, word 0.2 (at most 0.1): 0 of 24 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'page 0.2', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +7.234  power 0.02, effect seen at power 0.02961 = 2.10 of the reference  -> holds (z >= 3)
+  hand 2               value +9.315  power 0.01, effect seen at power 0.03729 = 2.65 of the reference  -> holds (z >= 3)
+  hand 3               value +6.712  power 0.01, effect seen at power 0.0331 = 2.35 of the reference  -> holds (z >= 3)
+  VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
+  rule sha256 e2af81e896f34fa99aa8f9380a04505a2aa6aea983ab5068d83eaf531cbaccf8, registered 2026-10-30T22:40:19Z; 78 rows, 56 s
+
+==============================================================================================================
+CONTROL TABLE (bench_shape_page T1c rerun): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                          h                     excess                          z                     normed                      cross                    cross_z
+  0 dealt                         12              513 [392 968]              326 [216 723]     0.5402 [0.4328 0.5844]   -0.0065 [-0.0537 0.0177]     -0.3080 [-2.381 1.314]   -0.0128 [-0.1013 0.0381]   -0.0066 [-0.0330 0.0504]     -0.2061 [-1.238 2.456]
+  page 0.1                        12              513 [392 968]              326 [216 723]     0.6504 [0.5080 0.6905]    0.0126 [-0.0527 0.0355]      0.7796 [-2.292 2.315]    0.0215 [-0.0866 0.0574]    0.0107 [-0.0608 0.0459]      0.1855 [-2.231 2.242]
+  page 0.2                        12              513 [392 968]              326 [217 723]     0.7036 [0.5759 0.7749]    0.0119 [-0.0204 0.0343]     0.6240 [-0.8939 1.552]    0.0177 [-0.0316 0.0545]    0.0385 [-0.0222 0.1359]      1.381 [-0.4240 3.226]
+  page 0.4                        12              513 [392 968]              322 [213 721]     0.8622 [0.7896 0.9054]     0.0715 [0.0127 0.1366]       2.906 [0.7134 5.190]     0.0829 [0.0143 0.1526]     0.1081 [0.0076 0.2546]       4.519 [0.1621 7.664]
+  word 0.2                        12              513 [392 968]              324 [213 718]     0.6982 [0.6350 0.7716]   -0.0017 [-0.0417 0.0205]     -0.0625 [-3.125 1.311]   -0.0025 [-0.0560 0.0276]   -0.0089 [-0.0674 0.0549]     -0.1881 [-2.257 2.474]
+  hand 1                           1                        968                        723                     0.5535                     0.0063                     0.5554                     0.0113                     0.0061                     0.4039
+  hand 2                           1                        513                        326                     0.4062                     0.0262                      1.571                     0.0645                     0.0790                      2.445
+  hand 3                           1                        392                        220                     0.4844                     0.0197                      1.108                     0.0407                     0.0437                      1.190
+  hand 1 no 1st (beside)           1                        791                        502                     0.3829                     0.0106                     0.7588                     0.0277                     0.0043                     0.2513
+  hand 2 no 1st (beside)           1                        453                        273                     0.1941                     0.0218                      1.712                     0.1121                     0.0336                     0.8867
+  hand 3 no 1st (beside)           1                        302                        148                     0.2239                     0.0028                     0.1698                     0.0127                    -0.0061                    -0.2002
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over page 0.2 (median): median +0.624 of 12  -> FAIL
+  K1 0.4     z >= 3 over page 0.4 (median): median +2.906 of 12  -> FAIL
+  K2         z >= 3 over 0 dealt, word 0.2 (at most 0.1): 0 of 24 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'page 0.2', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +0.5554  power 0.01, effect seen at power 0.0434 = 3.64 of the reference  -> weak (power 0.01 under 0.8)
+  hand 2               value +1.571  power 0.00, effect seen at power 0.06406 = 5.38 of the reference  -> weak (power 0.00 under 0.8)
+  hand 3               value +1.108  power 0.00, effect seen at power 0.06841 = 5.75 of the reference  -> weak (power 0.00 under 0.8)
+  VERDICT: control failed (checks failed: K1, K1 0.4; the units' words are not a verdict)
+  rule sha256 022f3d82fe2c93c2fbe6b47abc881d4669246a9e2342c26aee14b799bd76459b, registered 2026-10-30T22:40:19Z; 66 rows, 56 s
+
+==============================================================================================================
+CONTROL TABLE (bench_shape_page T1c2 rerun): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      pages                          r                  null mean                    null sd                     excess                          z
+  0 dealt                         12     38.000 [26.000 90.000]    0.0910 [-0.2947 0.3626]    0.1025 [-0.0723 0.1556]     0.1478 [0.0831 0.1692]   -0.0310 [-0.2417 0.2626]     -0.2248 [-1.623 1.790]
+  corr 0.1                        12     38.000 [26.000 90.000]    0.2597 [-0.1104 0.6124]    0.0915 [-0.0654 0.1812]     0.1413 [0.0833 0.1779]    0.1757 [-0.0456 0.4311]      1.308 [-0.3078 3.697]
+  corr 0.2                        12     38.000 [26.000 90.000]     0.3571 [0.0957 0.4992]    0.1024 [-0.0708 0.1542]     0.1470 [0.0845 0.1737]     0.2836 [0.0930 0.3755]       2.139 [0.5357 3.984]
+  corr 0.4                        12     38.000 [26.000 90.000]     0.6089 [0.2487 0.7558]    0.1093 [-0.0508 0.1815]     0.1555 [0.0839 0.1973]     0.4935 [0.2632 0.6280]        3.580 [1.663 6.813]
+  hand 1                           1                     90.000                    -0.0261                     0.1294                     0.0858                    -0.1555                     -1.812
+  hand 2                           1                     38.000                     0.2458                     0.1450                     0.1305                     0.1008                     0.7721
+  hand 3                           1                     26.000                     0.0115                    -0.0535                     0.1521                     0.0650                     0.4273
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over corr 0.2 (median): median +2.139 of 12  -> FAIL
+  K1 0.4     z >= 3 over corr 0.4 (median): median +3.58 of 12  -> pass
+  K2         |z| >= 3 over 0 dealt (at most 0.1): 0 of 12 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'corr 0.2', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: |z| >= 3 per unit)
+  hand 1               value +1.812  power 0.09, effect seen at power 0.3297 = 1.16 of the reference  -> weak (power 0.09 under 0.8)
+  hand 2               value +0.7721  power 0.03, effect seen at power 0.5013 = 1.77 of the reference  -> weak (power 0.03 under 0.8)
+  hand 3               value +0.4273  power 0.02, effect seen at power 0.5843 = 2.06 of the reference  -> weak (power 0.02 under 0.8)
+  VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
+  rule sha256 aadf2ade45b1f2f3e4a05d3343bf834a82cde36aa7b4f280470ed11bd3d07c29, registered 2026-10-30T22:40:19Z; 51 rows, 56 s
+
+==============================================================================================================
+EXAMPLES of (b): cores with several shapes at one number of e, the page with the most benches against the page with the fewest
+
+  hand 1
+    ty         e 2: 130 tokens on 15 pages with >= 3
+      f1r     bench 1.00: cthy x3
+      f19r    bench 0.00: tchy x4
+    qoky       e 2: 90 tokens on 6 pages with >= 3
+      f22r    bench 0.33: qokchy x2  qockhy x1
+      f18v    bench 0.00: qokchy x4  qokshy x1
+    ky         e 2: 88 tokens on 6 pages with >= 3
+      f8r     bench 0.33: chky x1  ckhy x1  kchy x1
+      f1r     bench 0.00: keey x2  kshy x1  kchy x1
+    tol        e 2: 73 tokens on 6 pages with >= 3
+      f44v    bench 1.00: cthol x3
+      f49v    bench 0.33: tchol x2  cthol x1
+    ky         e 4: 64 tokens on 5 pages with >= 3
+      f52v    bench 1.00: chckheey x1  ckheeey x1  ckheey x1
+      f42v    bench 0.00: chkchy x2  chekchey x1
+
+  hand 2
+    ky         e 4: 144 tokens on 23 pages with >= 3
+      f33v    bench 1.00: chckhy x3
+      f78r    bench 0.60: checkhy x2  cheeky x2  chckhy x1
+    qoky       e 2: 111 tokens on 18 pages with >= 3
+      f77v    bench 0.20: qokeey x3  qockhy x1  qokchy x1
+      f31r    bench 0.00: qokeey x2  qokchy x1
+    ty         e 4: 67 tokens on 10 pages with >= 3
+      f75r    bench 1.00: chcthy x2  checthy x1
+      f77r    bench 0.33: chetey x1  chcthy x1  cheety x1
+    qotdy      e 2: 54 tokens on 7 pages with >= 3
+      f85r1   bench 0.33: qotchdy x2  qocthdy x1
+      f75v    bench 0.00: qoteedy x2  qotchdy x1
+    kdy        e 2: 47 tokens on 6 pages with >= 3
+      f33v    bench 0.33: kchdy x1  ckhdy x1  keedy x1
+      f34v    bench 0.00: keedy x2  kchdy x2
+
+  hand 3
+    qoky       e 2: 188 tokens on 17 pages with >= 3
+      f107r   bench 0.33: qokchy x1  qokeey x1  qockhy x1
+      f103r   bench 0.00: qokeey x27  qokshy x1
+    oky        e 2: 106 tokens on 13 pages with >= 3
+      f113r   bench 0.33: okeey x2  ockhy x1
+      f103r   bench 0.00: okeey x10
+    ky         e 4: 101 tokens on 12 pages with >= 3
+      f95r2   bench 1.00: chckhy x2  chckhey x1
+      f113v   bench 0.25: cheeky x1  keechy x1  chckhey x1  chekey x1
+    oty        e 2: 79 tokens on 14 pages with >= 3
+      f104r   bench 0.33: oteey x2  octhy x1
+      f94v    bench 0.00: oteey x3  otchy x3
+    otdy       e 2: 68 tokens on 13 pages with >= 3
+      f114r   bench 0.33: octhdy x1  oteedy x1  otchdy x1
+      f103r   bench 0.00: oteedy x5
+
+==============================================================================================================
+FAMILIES (the rule of the header)
+  T1b under resolution (checks failed: K1): no family
+  T1c: control failed; T1c2: control failed  -> reading 9 gains nothing

@@ -8,8 +8,8 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [analysis_remotefox_canon](2026-10-30_analysis_remotefox_canon/README.md) | — | popis | I198, I188, I215, I160, I234, I145, I90, I214, I220 | `scripts/analysis/run_all.py` |
-| [analysis_zl_canon](2026-10-30_analysis_zl_canon/README.md) | — | popis | I198, I188, I215, I160, I234, I145, I90, I214, I220 | `scripts/analysis/run_all.py` |
+| [analysis_remotefox_canon](2026-10-30_analysis_remotefox_canon/README.md) | — | popis | I231, I198, I197, I188, I217, I215, I216, I160, I232, I234, I145, I90, I214, I222, I220 | `scripts/analysis/run_all.py` |
+| [analysis_zl_canon](2026-10-30_analysis_zl_canon/README.md) | — | popis | I231, I198, I197, I188, I217, I215, I216, I160, I232, I234, I145, I90, I214, I222, I220 | `scripts/analysis/run_all.py` |
 | [baterie_b](2026-10-30_baterie_b/README.md) | baterie_b | popis | I146, I161, I200, I201, I203, I204, I206, I207, I210 | `scripts/analysis/run_all.py` |
 | [analysis_remotefox_canon](2026-10-30_baterie_b/2026-10-30_analysis_remotefox_canon/README.md) | — | popis | I207, I201, I200, I206, I203, I204, I210, A23, I146, I161 | `scripts/analysis/run_all.py` |
 | [analysis_zl_canon](2026-10-30_baterie_b/2026-10-30_analysis_zl_canon/README.md) | — | popis | I207, I201, I200, I206, I203, I204, I210, A23, I146, I161 | `scripts/analysis/run_all.py` |

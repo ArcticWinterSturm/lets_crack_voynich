@@ -1,0 +1,127 @@
+battery: e_i_one_knob, transcription zl, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 22:43:10 UTC
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: e_i_one_knob
+registered 2026-10-30T22:43:11Z before any measurement; rule sha256 f2ff3375f38adfd7270d0900591b14c39c376396dc2d2e86eff06c6073251a1b
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.stranka.e_i_one_knob.measure",
+ "measure sha256": "295a6bb2e1e389fed55a5848037e59302fe1df99543ddf052fda013800d6e382",
+ "name": "e_i_one_knob",
+ "plant": null,
+ "rule": {
+  "changes": "30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription; the written EVA form,\n          so the alphabet profile does not reach it), every row and every plant from its own stream (box.control\n          streams=\"row\"; before, one stream through the rows in their order).",
+  "checks": [
+   {
+    "candidates": "one state 0.4",
+    "condition": "|z| >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "two states 0.4"
+    ],
+    "condition": "|z| >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "|z| >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "one state 0.4",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "Controller (26 Oct): one state of the page predicts a positive correlation, two knobs ~0.\nMine (the agent's, before the run; none of these correlations seen): two knobs, |z| under 3 in hands 2+3; e is the\n  pen's material at the high sign and in the frame, i is the length of a stroke run inside one unit of the wheel, and I\n  see no reason for one setting to move both. Weakly held.\nCalibration before the run (plants on the dealt hands, no manuscript number): median z of 4 texts, hands 2+3 / hand 2 / hand 3 /\n  hand 1: one state 0.2 4.3 / 3.2 / 2.9 / 4.2, one state 0.4 6.5 / 4.8 / 4.0 / 6.8, two states 0.4 -0.6 / 0.5 / -0.1 /\n  0.8, 0 dealt 0.0 / 0.3 / -0.5 / 0.8 (e_i_one_knob.py --calibrate, seed 2740).\nRules (fixed before the run): holds |z| >= 3; K1 \"one state 0.4\" median |z| >= 3; K2 \"0 dealt\" and \"two states 0.4\"\n  |z| >= 3 in at most 0.1 of their texts; power 0.5 x the median excess of \"one state 0.4\" at 0.8. \"one state 0.2\" is\n  printed, not a check. A failed check: under resolution, no word.\nDecision (fixed before the run): \"one setting\" when hands 2+3 holds (the sign of r says whether the knobs turn the same\n  way); \"two knobs\" when hands 2+3 is \"no\"; otherwise undecided. Hands 2 and 3 alone and hand 1 are reported, they do\n  not decide.",
+  "show": [
+   "pages",
+   "r",
+   "null mean",
+   "sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "e_i_one_knob.py",
+ "script sha256": "4e566181a2f526f60a34245bbcaba63e40c6f3a4728c3937e1fb37717d7939c7",
+ "seed": 2640,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "f42ea8aa302a262e70b5c9e61ef5e05a41b58943717253329a84dccf87b4d80e"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Controller (26 Oct): one state of the page predicts a positive correlation, two knobs ~0.
+  Mine (the agent's, before the run; none of these correlations seen): two knobs, |z| under 3 in hands 2+3; e is the
+    pen's material at the high sign and in the frame, i is the length of a stroke run inside one unit of the wheel, and I
+    see no reason for one setting to move both. Weakly held.
+  Calibration before the run (plants on the dealt hands, no manuscript number): median z of 4 texts, hands 2+3 / hand 2 / hand 3 /
+    hand 1: one state 0.2 4.3 / 3.2 / 2.9 / 4.2, one state 0.4 6.5 / 4.8 / 4.0 / 6.8, two states 0.4 -0.6 / 0.5 / -0.1 /
+    0.8, 0 dealt 0.0 / 0.3 / -0.5 / 0.8 (e_i_one_knob.py --calibrate, seed 2740).
+  Rules (fixed before the run): holds |z| >= 3; K1 "one state 0.4" median |z| >= 3; K2 "0 dealt" and "two states 0.4"
+    |z| >= 3 in at most 0.1 of their texts; power 0.5 x the median excess of "one state 0.4" at 0.8. "one state 0.2" is
+    printed, not a check. A failed check: under resolution, no word.
+  Decision (fixed before the run): "one setting" when hands 2+3 holds (the sign of r says whether the knobs turn the same
+    way); "two knobs" when hands 2+3 is "no"; otherwise undecided. Hands 2 and 3 alone and hand 1 are reported, they do
+    not decide.
+changes of the tool after an earlier look (known before this run):
+  30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription; the written EVA form,
+            so the alphabet profile does not reach it), every row and every plant from its own stream (box.control
+            streams="row"; before, one stream through the rows in their order).
+
+==============================================================================================================
+THE TOKENS (descriptive, no null)
+  hand 1: e tokens (words outside the a family) 8993, i tokens 1488, pages with both shifts 96
+  hand 2: e tokens (words outside the a family) 9252, i tokens 1554, pages with both shifts 46
+  hand 3: e tokens (words outside the a family) 9504, i tokens 2199, pages with both shifts 30
+  controls hands 2+3 [10 s]
+  controls hand 2 [16 s]
+  controls hand 3 [22 s]
+  controls hand 1 [28 s]
+
+==============================================================================================================
+CONTROL TABLE (e_i_one_knob): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      pages                          r                  null mean                         sd                     excess                          z
+  0 dealt                         16     61.000 [30.000 96.000]    0.0642 [-0.4009 0.1779]    0.0011 [-0.0054 0.0054]     0.1319 [0.1000 0.1885]    0.0646 [-0.4020 0.1783]      0.5049 [-2.177 1.566]
+  one state 0.2                   16     61.000 [30.000 96.000]     0.4513 [0.2623 0.7218]    0.0007 [-0.0023 0.0038]     0.1322 [0.1005 0.1917]     0.4504 [0.2615 0.7188]        3.479 [1.759 5.320]
+  one state 0.4                   16     61.000 [30.000 96.000]     0.7458 [0.6328 0.9233]    0.0017 [-0.0059 0.0099]     0.1341 [0.1008 0.1917]     0.7436 [0.6387 0.9231]        5.621 [4.180 7.358]
+  two states 0.2                  16     61.000 [30.000 96.000]   -0.0264 [-0.2955 0.2318]    0.0017 [-0.0030 0.0057]     0.1310 [0.0991 0.1905]   -0.0266 [-0.2938 0.2348]     -0.2008 [-1.575 2.036]
+  two states 0.4                  16     61.000 [30.000 96.000]    0.0127 [-0.1325 0.2647]   -0.0009 [-0.0074 0.0086]     0.1321 [0.1005 0.1893]    0.0126 [-0.1297 0.2687]     0.0800 [-0.8291 2.265]
+  hands 2+3                        1                     76.000                     0.1597                    -0.0005                     0.1179                     0.1602                      1.358
+  hand 2                           1                     46.000                     0.2643                    -0.0028                     0.1443                     0.2671                      1.851
+  hand 3                           1                     30.000                     0.0111                     0.0086                     0.1901                     0.0025                     0.0131
+  hand 1                           1                     96.000                    -0.0115                    -0.0029                     0.1035                    -0.0086                    -0.0831
+  hands 2+3 e every word (beside)     1                     76.000                     0.2182                     0.0017                     0.1138                     0.2164                      1.901
+  hand 2 e every word (beside)     1                     46.000                     0.3080                     0.0005                     0.1479                     0.3075                      2.079
+  hand 3 e every word (beside)     1                     30.000                     0.0696                    -0.0041                     0.1841                     0.0737                     0.4004
+  hand 1 e every word (beside)     1                     96.000                    -0.0253                    -0.0002                     0.1025                    -0.0251                    -0.2445
+
+CHECKS (fixed in the registration)
+  K1         |z| >= 3 over one state 0.4 (median): median +5.621 of 16  -> pass
+  K2         |z| >= 3 over 0 dealt, two states 0.4 (at most 0.1): 0 of 32 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'one state 0.4', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: |z| >= 3 per unit)
+  hands 2+3            value +1.358  power 0.56, effect seen at power 0.4531 = 0.61 of the reference  -> weak (power 0.56 under 0.8)
+  hand 2               value +1.851  power 0.34, effect seen at power 0.5544 = 0.75 of the reference  -> weak (power 0.34 under 0.8)
+  hand 3               value +0.01309  power 0.15, effect seen at power 0.7302 = 0.98 of the reference  -> weak (power 0.15 under 0.8)
+  hand 1               value +0.08312  power 0.72, effect seen at power 0.3976 = 0.53 of the reference  -> weak (power 0.72 under 0.8)
+  VERDICT: weak
+  rule sha256 f2ff3375f38adfd7270d0900591b14c39c376396dc2d2e86eff06c6073251a1b, registered 2026-10-30T22:43:11Z; 88 rows, 27 s
+
+==============================================================================================================
+DECISION (the rule of the header)
+  weak  hands 2+3: weak (r +0.160)  hand 2: weak (r +0.264)  hand 3: weak (r +0.011)  hand 1: weak (r -0.012)
+  -> undecided

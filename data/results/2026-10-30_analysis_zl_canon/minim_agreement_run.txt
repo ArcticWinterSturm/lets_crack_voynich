@@ -1,4 +1,4 @@
-battery: minim_agreement, transcription zl, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 18:39:43 UTC
+battery: minim_agreement, transcription zl, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 22:45:23 UTC
 box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
 Asked after I220 (the number of i in the a family goes by the page in hands 2 and 3): if ZL miscounted the i strokes,
 a page effect in the number of i could be the transcriber's, not the scribe's. A description, no null: under 5 % of the

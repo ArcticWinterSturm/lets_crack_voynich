@@ -1,0 +1,831 @@
+battery: bench_event, transcription remotefox, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 22:35:43 UTC
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: bench_event alike
+registered 2026-10-30T22:35:45Z before any measurement; rule sha256 16299440dfed99e8425141df376c178bd171df43964c4b4b74b9d4b0caacebe3
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.lavice.bench_event.measure",
+ "measure sha256": "09549e2f317d192027e91088a7290fc223df13e94f08acaae0d885e7a447d1a2",
+ "name": "bench_event alike",
+ "plant": null,
+ "rule": {
+  "changes": "Two development looks on the plants only (--develop; the manuscript was not measured before this run):\n1. per hand, windows same 0-2.5, step 2.5-12, quarter 78-102, half 168-180 degrees, 2 plants per hand: the\n   90 degree plant found at quarter z median 3.0, 180 at half 4.1, 5 degrees at step 0.5; ~90 bench triples per\n   hand. Hence the verdict unit is the three hands pooled (and the plant one text of the three hands pooled).\n2. the plants' bench-minus-plain histogram of the angle differences (1 degree bins, 4 plants x 3 hands): a 5\n   degree turn takes weight from 0-2 degrees and spreads it over 4-16, a 90 degree turn puts it at 75-105. The\n   windows moved to same 0-2, step 3-16, quarter 75-105, half 165-180; replicates 2 -> 5. With these, pooled:\n   quarter z 6.2 on the 90 degree plant, half 7.3 on 180, same -5.5 on \"turn any\", step 1.8 on 5 degrees, ring\n   2.5 on the ring plant, alike -3.2 [-5.1 -1.2] on 90 and -3.8 [-4.1 -2.6] on \"turn any\"; alike's plant moved\n   from \"turn 90\" to \"turn any\" (the question of (a) is a turn of any size).\n30 Oct 2026 (battery, phase 3a): the text from the battery's setting (its transcription, rs_hook beside from\n          the same); the angles come from the atlas of the written form in its fixed reading, so the battery leaves the\n          analysis out under another alphabet profile; every row, its null and every plant (per plant, replicate and\n          hand) from their own stream (box.control streams=\"row\"; before, one stream for the plants and one per\n          registration through the rows in their order).",
+  "checks": [
+   {
+    "candidates": "turn any",
+    "condition": "alike z <= -3",
+    "name": "K1 plant",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "no turn",
+    "condition": "|alike z| >= 3",
+    "name": "K2 no turn",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "alike z <= -3",
+  "power": {
+   "effect": "alike excess",
+   "power": 0.8,
+   "reference": "turn any",
+   "sd": "alike sd",
+   "share": 0.5
+  },
+  "prediction": "Controller and RemoteFox ask whether the bench is an event (readings 3, 4; 1 / 2 as a ring crossing). Mine, from\nI215 / I216 (the bench sits inside the build of the word: after it only row signs follow) and from the plants'\npower: no event seen. Per value on the pooled hands:\n  alike   z > -3 (the neighbours around a bench are as alike as around the same core without one);\n  same    z > -3; quarter z < 3; half z < 3;\n  step    K1 fails (the 5 degree plant is found at z ~1.8): below resolution, whatever the manuscript gives;\n  ring    K1 fails (the ring plant z ~2.5): below resolution.\nDecision table (READING at the end, over the registered words; a value whose control failed does not enter):\n  step holds and neither quarter nor half      -> reading 3 (a turn by about one sign)\n  quarter or half holds                        -> reading 4 (next quarter / across the centre)\n  ring holds and same does not                 -> readings 1 / 2 (another ring, no turn)\n  only same or alike holds                     -> an event, its kind not told\n  nothing holds                                -> no event seen (for the values whose control passed)",
+  "show": [
+   "alike",
+   "alike excess",
+   "alike z",
+   "bench",
+   "plain",
+   "strata",
+   "angled"
+  ]
+ },
+ "script": "bench_event.py",
+ "script sha256": "41d9c860f1412ee12f9121bf988f872a71b9e028fa41f8ec7c237b6db9413fed",
+ "seed": 26102031,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "f42ea8aa302a262e70b5c9e61ef5e05a41b58943717253329a84dccf87b4d80e"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Controller and RemoteFox ask whether the bench is an event (readings 3, 4; 1 / 2 as a ring crossing). Mine, from
+  I215 / I216 (the bench sits inside the build of the word: after it only row signs follow) and from the plants'
+  power: no event seen. Per value on the pooled hands:
+    alike   z > -3 (the neighbours around a bench are as alike as around the same core without one);
+    same    z > -3; quarter z < 3; half z < 3;
+    step    K1 fails (the 5 degree plant is found at z ~1.8): below resolution, whatever the manuscript gives;
+    ring    K1 fails (the ring plant z ~2.5): below resolution.
+  Decision table (READING at the end, over the registered words; a value whose control failed does not enter):
+    step holds and neither quarter nor half      -> reading 3 (a turn by about one sign)
+    quarter or half holds                        -> reading 4 (next quarter / across the centre)
+    ring holds and same does not                 -> readings 1 / 2 (another ring, no turn)
+    only same or alike holds                     -> an event, its kind not told
+    nothing holds                                -> no event seen (for the values whose control passed)
+changes of the tool after an earlier look (known before this run):
+  Two development looks on the plants only (--develop; the manuscript was not measured before this run):
+  1. per hand, windows same 0-2.5, step 2.5-12, quarter 78-102, half 168-180 degrees, 2 plants per hand: the
+     90 degree plant found at quarter z median 3.0, 180 at half 4.1, 5 degrees at step 0.5; ~90 bench triples per
+     hand. Hence the verdict unit is the three hands pooled (and the plant one text of the three hands pooled).
+  2. the plants' bench-minus-plain histogram of the angle differences (1 degree bins, 4 plants x 3 hands): a 5
+     degree turn takes weight from 0-2 degrees and spreads it over 4-16, a 90 degree turn puts it at 75-105. The
+     windows moved to same 0-2, step 3-16, quarter 75-105, half 165-180; replicates 2 -> 5. With these, pooled:
+     quarter z 6.2 on the 90 degree plant, half 7.3 on 180, same -5.5 on "turn any", step 1.8 on 5 degrees, ring
+     2.5 on the ring plant, alike -3.2 [-5.1 -1.2] on 90 and -3.8 [-4.1 -2.6] on "turn any"; alike's plant moved
+     from "turn 90" to "turn any" (the question of (a) is a turn of any size).
+  30 Oct 2026 (battery, phase 3a): the text from the battery's setting (its transcription, rs_hook beside from
+            the same); the angles come from the atlas of the written form in its fixed reading, so the battery leaves the
+            analysis out under another alphabet profile; every row, its null and every plant (per plant, replicate and
+            hand) from their own stream (box.control streams="row"; before, one stream for the plants and one per
+            registration through the rows in their order).
+
+CONTROL box.control 0.1: bench_event same
+registered 2026-10-30T22:35:45Z before any measurement; rule sha256 6114dbd10d5b421c74554511fd292ee5ca296f3602d6d3fccf0c5821decc9d13
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.lavice.bench_event.measure",
+ "measure sha256": "09549e2f317d192027e91088a7290fc223df13e94f08acaae0d885e7a447d1a2",
+ "name": "bench_event same",
+ "plant": null,
+ "rule": {
+  "changes": "Two development looks on the plants only (--develop; the manuscript was not measured before this run):\n1. per hand, windows same 0-2.5, step 2.5-12, quarter 78-102, half 168-180 degrees, 2 plants per hand: the\n   90 degree plant found at quarter z median 3.0, 180 at half 4.1, 5 degrees at step 0.5; ~90 bench triples per\n   hand. Hence the verdict unit is the three hands pooled (and the plant one text of the three hands pooled).\n2. the plants' bench-minus-plain histogram of the angle differences (1 degree bins, 4 plants x 3 hands): a 5\n   degree turn takes weight from 0-2 degrees and spreads it over 4-16, a 90 degree turn puts it at 75-105. The\n   windows moved to same 0-2, step 3-16, quarter 75-105, half 165-180; replicates 2 -> 5. With these, pooled:\n   quarter z 6.2 on the 90 degree plant, half 7.3 on 180, same -5.5 on \"turn any\", step 1.8 on 5 degrees, ring\n   2.5 on the ring plant, alike -3.2 [-5.1 -1.2] on 90 and -3.8 [-4.1 -2.6] on \"turn any\"; alike's plant moved\n   from \"turn 90\" to \"turn any\" (the question of (a) is a turn of any size).\n30 Oct 2026 (battery, phase 3a): the text from the battery's setting (its transcription, rs_hook beside from\n          the same); the angles come from the atlas of the written form in its fixed reading, so the battery leaves the\n          analysis out under another alphabet profile; every row, its null and every plant (per plant, replicate and\n          hand) from their own stream (box.control streams=\"row\"; before, one stream for the plants and one per\n          registration through the rows in their order).",
+  "checks": [
+   {
+    "candidates": "turn any",
+    "condition": "same z <= -3",
+    "name": "K1 plant",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "no turn",
+    "condition": "|same z| >= 3",
+    "name": "K2 no turn",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "same z <= -3",
+  "power": {
+   "effect": "same excess",
+   "power": 0.8,
+   "reference": "turn any",
+   "sd": "same sd",
+   "share": 0.5
+  },
+  "prediction": "Controller and RemoteFox ask whether the bench is an event (readings 3, 4; 1 / 2 as a ring crossing). Mine, from\nI215 / I216 (the bench sits inside the build of the word: after it only row signs follow) and from the plants'\npower: no event seen. Per value on the pooled hands:\n  alike   z > -3 (the neighbours around a bench are as alike as around the same core without one);\n  same    z > -3; quarter z < 3; half z < 3;\n  step    K1 fails (the 5 degree plant is found at z ~1.8): below resolution, whatever the manuscript gives;\n  ring    K1 fails (the ring plant z ~2.5): below resolution.\nDecision table (READING at the end, over the registered words; a value whose control failed does not enter):\n  step holds and neither quarter nor half      -> reading 3 (a turn by about one sign)\n  quarter or half holds                        -> reading 4 (next quarter / across the centre)\n  ring holds and same does not                 -> readings 1 / 2 (another ring, no turn)\n  only same or alike holds                     -> an event, its kind not told\n  nothing holds                                -> no event seen (for the values whose control passed)",
+  "show": [
+   "same",
+   "same excess",
+   "same z",
+   "bench",
+   "plain",
+   "strata",
+   "angled"
+  ]
+ },
+ "script": "bench_event.py",
+ "script sha256": "41d9c860f1412ee12f9121bf988f872a71b9e028fa41f8ec7c237b6db9413fed",
+ "seed": 26102032,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "f42ea8aa302a262e70b5c9e61ef5e05a41b58943717253329a84dccf87b4d80e"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Controller and RemoteFox ask whether the bench is an event (readings 3, 4; 1 / 2 as a ring crossing). Mine, from
+  I215 / I216 (the bench sits inside the build of the word: after it only row signs follow) and from the plants'
+  power: no event seen. Per value on the pooled hands:
+    alike   z > -3 (the neighbours around a bench are as alike as around the same core without one);
+    same    z > -3; quarter z < 3; half z < 3;
+    step    K1 fails (the 5 degree plant is found at z ~1.8): below resolution, whatever the manuscript gives;
+    ring    K1 fails (the ring plant z ~2.5): below resolution.
+  Decision table (READING at the end, over the registered words; a value whose control failed does not enter):
+    step holds and neither quarter nor half      -> reading 3 (a turn by about one sign)
+    quarter or half holds                        -> reading 4 (next quarter / across the centre)
+    ring holds and same does not                 -> readings 1 / 2 (another ring, no turn)
+    only same or alike holds                     -> an event, its kind not told
+    nothing holds                                -> no event seen (for the values whose control passed)
+changes of the tool after an earlier look (known before this run):
+  Two development looks on the plants only (--develop; the manuscript was not measured before this run):
+  1. per hand, windows same 0-2.5, step 2.5-12, quarter 78-102, half 168-180 degrees, 2 plants per hand: the
+     90 degree plant found at quarter z median 3.0, 180 at half 4.1, 5 degrees at step 0.5; ~90 bench triples per
+     hand. Hence the verdict unit is the three hands pooled (and the plant one text of the three hands pooled).
+  2. the plants' bench-minus-plain histogram of the angle differences (1 degree bins, 4 plants x 3 hands): a 5
+     degree turn takes weight from 0-2 degrees and spreads it over 4-16, a 90 degree turn puts it at 75-105. The
+     windows moved to same 0-2, step 3-16, quarter 75-105, half 165-180; replicates 2 -> 5. With these, pooled:
+     quarter z 6.2 on the 90 degree plant, half 7.3 on 180, same -5.5 on "turn any", step 1.8 on 5 degrees, ring
+     2.5 on the ring plant, alike -3.2 [-5.1 -1.2] on 90 and -3.8 [-4.1 -2.6] on "turn any"; alike's plant moved
+     from "turn 90" to "turn any" (the question of (a) is a turn of any size).
+  30 Oct 2026 (battery, phase 3a): the text from the battery's setting (its transcription, rs_hook beside from
+            the same); the angles come from the atlas of the written form in its fixed reading, so the battery leaves the
+            analysis out under another alphabet profile; every row, its null and every plant (per plant, replicate and
+            hand) from their own stream (box.control streams="row"; before, one stream for the plants and one per
+            registration through the rows in their order).
+
+CONTROL box.control 0.1: bench_event step
+registered 2026-10-30T22:35:45Z before any measurement; rule sha256 9a80b64a28224f119419c4dce279cc7b9ab79effa40d8f562e1d92b2f1d2d094
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.lavice.bench_event.measure",
+ "measure sha256": "09549e2f317d192027e91088a7290fc223df13e94f08acaae0d885e7a447d1a2",
+ "name": "bench_event step",
+ "plant": null,
+ "rule": {
+  "changes": "Two development looks on the plants only (--develop; the manuscript was not measured before this run):\n1. per hand, windows same 0-2.5, step 2.5-12, quarter 78-102, half 168-180 degrees, 2 plants per hand: the\n   90 degree plant found at quarter z median 3.0, 180 at half 4.1, 5 degrees at step 0.5; ~90 bench triples per\n   hand. Hence the verdict unit is the three hands pooled (and the plant one text of the three hands pooled).\n2. the plants' bench-minus-plain histogram of the angle differences (1 degree bins, 4 plants x 3 hands): a 5\n   degree turn takes weight from 0-2 degrees and spreads it over 4-16, a 90 degree turn puts it at 75-105. The\n   windows moved to same 0-2, step 3-16, quarter 75-105, half 165-180; replicates 2 -> 5. With these, pooled:\n   quarter z 6.2 on the 90 degree plant, half 7.3 on 180, same -5.5 on \"turn any\", step 1.8 on 5 degrees, ring\n   2.5 on the ring plant, alike -3.2 [-5.1 -1.2] on 90 and -3.8 [-4.1 -2.6] on \"turn any\"; alike's plant moved\n   from \"turn 90\" to \"turn any\" (the question of (a) is a turn of any size).\n30 Oct 2026 (battery, phase 3a): the text from the battery's setting (its transcription, rs_hook beside from\n          the same); the angles come from the atlas of the written form in its fixed reading, so the battery leaves the\n          analysis out under another alphabet profile; every row, its null and every plant (per plant, replicate and\n          hand) from their own stream (box.control streams=\"row\"; before, one stream for the plants and one per\n          registration through the rows in their order).",
+  "checks": [
+   {
+    "candidates": "turn 5",
+    "condition": "step z >= 3",
+    "name": "K1 plant",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "no turn",
+    "condition": "|step z| >= 3",
+    "name": "K2 no turn",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "turn 90",
+     "turn 180",
+     "turn any",
+     "ring"
+    ],
+    "condition": "step z >= 3",
+    "name": "K3 apart",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "step z >= 3",
+  "power": {
+   "effect": "step excess",
+   "power": 0.8,
+   "reference": "turn 5",
+   "sd": "step sd",
+   "share": 0.5
+  },
+  "prediction": "Controller and RemoteFox ask whether the bench is an event (readings 3, 4; 1 / 2 as a ring crossing). Mine, from\nI215 / I216 (the bench sits inside the build of the word: after it only row signs follow) and from the plants'\npower: no event seen. Per value on the pooled hands:\n  alike   z > -3 (the neighbours around a bench are as alike as around the same core without one);\n  same    z > -3; quarter z < 3; half z < 3;\n  step    K1 fails (the 5 degree plant is found at z ~1.8): below resolution, whatever the manuscript gives;\n  ring    K1 fails (the ring plant z ~2.5): below resolution.\nDecision table (READING at the end, over the registered words; a value whose control failed does not enter):\n  step holds and neither quarter nor half      -> reading 3 (a turn by about one sign)\n  quarter or half holds                        -> reading 4 (next quarter / across the centre)\n  ring holds and same does not                 -> readings 1 / 2 (another ring, no turn)\n  only same or alike holds                     -> an event, its kind not told\n  nothing holds                                -> no event seen (for the values whose control passed)",
+  "show": [
+   "step",
+   "step excess",
+   "step z",
+   "bench",
+   "plain",
+   "strata",
+   "angled"
+  ]
+ },
+ "script": "bench_event.py",
+ "script sha256": "41d9c860f1412ee12f9121bf988f872a71b9e028fa41f8ec7c237b6db9413fed",
+ "seed": 26102033,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "f42ea8aa302a262e70b5c9e61ef5e05a41b58943717253329a84dccf87b4d80e"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Controller and RemoteFox ask whether the bench is an event (readings 3, 4; 1 / 2 as a ring crossing). Mine, from
+  I215 / I216 (the bench sits inside the build of the word: after it only row signs follow) and from the plants'
+  power: no event seen. Per value on the pooled hands:
+    alike   z > -3 (the neighbours around a bench are as alike as around the same core without one);
+    same    z > -3; quarter z < 3; half z < 3;
+    step    K1 fails (the 5 degree plant is found at z ~1.8): below resolution, whatever the manuscript gives;
+    ring    K1 fails (the ring plant z ~2.5): below resolution.
+  Decision table (READING at the end, over the registered words; a value whose control failed does not enter):
+    step holds and neither quarter nor half      -> reading 3 (a turn by about one sign)
+    quarter or half holds                        -> reading 4 (next quarter / across the centre)
+    ring holds and same does not                 -> readings 1 / 2 (another ring, no turn)
+    only same or alike holds                     -> an event, its kind not told
+    nothing holds                                -> no event seen (for the values whose control passed)
+changes of the tool after an earlier look (known before this run):
+  Two development looks on the plants only (--develop; the manuscript was not measured before this run):
+  1. per hand, windows same 0-2.5, step 2.5-12, quarter 78-102, half 168-180 degrees, 2 plants per hand: the
+     90 degree plant found at quarter z median 3.0, 180 at half 4.1, 5 degrees at step 0.5; ~90 bench triples per
+     hand. Hence the verdict unit is the three hands pooled (and the plant one text of the three hands pooled).
+  2. the plants' bench-minus-plain histogram of the angle differences (1 degree bins, 4 plants x 3 hands): a 5
+     degree turn takes weight from 0-2 degrees and spreads it over 4-16, a 90 degree turn puts it at 75-105. The
+     windows moved to same 0-2, step 3-16, quarter 75-105, half 165-180; replicates 2 -> 5. With these, pooled:
+     quarter z 6.2 on the 90 degree plant, half 7.3 on 180, same -5.5 on "turn any", step 1.8 on 5 degrees, ring
+     2.5 on the ring plant, alike -3.2 [-5.1 -1.2] on 90 and -3.8 [-4.1 -2.6] on "turn any"; alike's plant moved
+     from "turn 90" to "turn any" (the question of (a) is a turn of any size).
+  30 Oct 2026 (battery, phase 3a): the text from the battery's setting (its transcription, rs_hook beside from
+            the same); the angles come from the atlas of the written form in its fixed reading, so the battery leaves the
+            analysis out under another alphabet profile; every row, its null and every plant (per plant, replicate and
+            hand) from their own stream (box.control streams="row"; before, one stream for the plants and one per
+            registration through the rows in their order).
+
+CONTROL box.control 0.1: bench_event quarter
+registered 2026-10-30T22:35:45Z before any measurement; rule sha256 c78786ed1a08884bf64b55f8abad33fb9839f234259598ec5ec986aa99ab24cd
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.lavice.bench_event.measure",
+ "measure sha256": "09549e2f317d192027e91088a7290fc223df13e94f08acaae0d885e7a447d1a2",
+ "name": "bench_event quarter",
+ "plant": null,
+ "rule": {
+  "changes": "Two development looks on the plants only (--develop; the manuscript was not measured before this run):\n1. per hand, windows same 0-2.5, step 2.5-12, quarter 78-102, half 168-180 degrees, 2 plants per hand: the\n   90 degree plant found at quarter z median 3.0, 180 at half 4.1, 5 degrees at step 0.5; ~90 bench triples per\n   hand. Hence the verdict unit is the three hands pooled (and the plant one text of the three hands pooled).\n2. the plants' bench-minus-plain histogram of the angle differences (1 degree bins, 4 plants x 3 hands): a 5\n   degree turn takes weight from 0-2 degrees and spreads it over 4-16, a 90 degree turn puts it at 75-105. The\n   windows moved to same 0-2, step 3-16, quarter 75-105, half 165-180; replicates 2 -> 5. With these, pooled:\n   quarter z 6.2 on the 90 degree plant, half 7.3 on 180, same -5.5 on \"turn any\", step 1.8 on 5 degrees, ring\n   2.5 on the ring plant, alike -3.2 [-5.1 -1.2] on 90 and -3.8 [-4.1 -2.6] on \"turn any\"; alike's plant moved\n   from \"turn 90\" to \"turn any\" (the question of (a) is a turn of any size).\n30 Oct 2026 (battery, phase 3a): the text from the battery's setting (its transcription, rs_hook beside from\n          the same); the angles come from the atlas of the written form in its fixed reading, so the battery leaves the\n          analysis out under another alphabet profile; every row, its null and every plant (per plant, replicate and\n          hand) from their own stream (box.control streams=\"row\"; before, one stream for the plants and one per\n          registration through the rows in their order).",
+  "checks": [
+   {
+    "candidates": "turn 90",
+    "condition": "quarter z >= 3",
+    "name": "K1 plant",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "no turn",
+    "condition": "|quarter z| >= 3",
+    "name": "K2 no turn",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "turn 5",
+     "turn 180",
+     "turn any",
+     "ring"
+    ],
+    "condition": "quarter z >= 3",
+    "name": "K3 apart",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "quarter z >= 3",
+  "power": {
+   "effect": "quarter excess",
+   "power": 0.8,
+   "reference": "turn 90",
+   "sd": "quarter sd",
+   "share": 0.5
+  },
+  "prediction": "Controller and RemoteFox ask whether the bench is an event (readings 3, 4; 1 / 2 as a ring crossing). Mine, from\nI215 / I216 (the bench sits inside the build of the word: after it only row signs follow) and from the plants'\npower: no event seen. Per value on the pooled hands:\n  alike   z > -3 (the neighbours around a bench are as alike as around the same core without one);\n  same    z > -3; quarter z < 3; half z < 3;\n  step    K1 fails (the 5 degree plant is found at z ~1.8): below resolution, whatever the manuscript gives;\n  ring    K1 fails (the ring plant z ~2.5): below resolution.\nDecision table (READING at the end, over the registered words; a value whose control failed does not enter):\n  step holds and neither quarter nor half      -> reading 3 (a turn by about one sign)\n  quarter or half holds                        -> reading 4 (next quarter / across the centre)\n  ring holds and same does not                 -> readings 1 / 2 (another ring, no turn)\n  only same or alike holds                     -> an event, its kind not told\n  nothing holds                                -> no event seen (for the values whose control passed)",
+  "show": [
+   "quarter",
+   "quarter excess",
+   "quarter z",
+   "bench",
+   "plain",
+   "strata",
+   "angled"
+  ]
+ },
+ "script": "bench_event.py",
+ "script sha256": "41d9c860f1412ee12f9121bf988f872a71b9e028fa41f8ec7c237b6db9413fed",
+ "seed": 26102034,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "f42ea8aa302a262e70b5c9e61ef5e05a41b58943717253329a84dccf87b4d80e"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Controller and RemoteFox ask whether the bench is an event (readings 3, 4; 1 / 2 as a ring crossing). Mine, from
+  I215 / I216 (the bench sits inside the build of the word: after it only row signs follow) and from the plants'
+  power: no event seen. Per value on the pooled hands:
+    alike   z > -3 (the neighbours around a bench are as alike as around the same core without one);
+    same    z > -3; quarter z < 3; half z < 3;
+    step    K1 fails (the 5 degree plant is found at z ~1.8): below resolution, whatever the manuscript gives;
+    ring    K1 fails (the ring plant z ~2.5): below resolution.
+  Decision table (READING at the end, over the registered words; a value whose control failed does not enter):
+    step holds and neither quarter nor half      -> reading 3 (a turn by about one sign)
+    quarter or half holds                        -> reading 4 (next quarter / across the centre)
+    ring holds and same does not                 -> readings 1 / 2 (another ring, no turn)
+    only same or alike holds                     -> an event, its kind not told
+    nothing holds                                -> no event seen (for the values whose control passed)
+changes of the tool after an earlier look (known before this run):
+  Two development looks on the plants only (--develop; the manuscript was not measured before this run):
+  1. per hand, windows same 0-2.5, step 2.5-12, quarter 78-102, half 168-180 degrees, 2 plants per hand: the
+     90 degree plant found at quarter z median 3.0, 180 at half 4.1, 5 degrees at step 0.5; ~90 bench triples per
+     hand. Hence the verdict unit is the three hands pooled (and the plant one text of the three hands pooled).
+  2. the plants' bench-minus-plain histogram of the angle differences (1 degree bins, 4 plants x 3 hands): a 5
+     degree turn takes weight from 0-2 degrees and spreads it over 4-16, a 90 degree turn puts it at 75-105. The
+     windows moved to same 0-2, step 3-16, quarter 75-105, half 165-180; replicates 2 -> 5. With these, pooled:
+     quarter z 6.2 on the 90 degree plant, half 7.3 on 180, same -5.5 on "turn any", step 1.8 on 5 degrees, ring
+     2.5 on the ring plant, alike -3.2 [-5.1 -1.2] on 90 and -3.8 [-4.1 -2.6] on "turn any"; alike's plant moved
+     from "turn 90" to "turn any" (the question of (a) is a turn of any size).
+  30 Oct 2026 (battery, phase 3a): the text from the battery's setting (its transcription, rs_hook beside from
+            the same); the angles come from the atlas of the written form in its fixed reading, so the battery leaves the
+            analysis out under another alphabet profile; every row, its null and every plant (per plant, replicate and
+            hand) from their own stream (box.control streams="row"; before, one stream for the plants and one per
+            registration through the rows in their order).
+
+CONTROL box.control 0.1: bench_event half
+registered 2026-10-30T22:35:45Z before any measurement; rule sha256 8edc44d3b54c277a76f30d466a3a856b3f9263c733322b4db25313bc041f8a5b
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.lavice.bench_event.measure",
+ "measure sha256": "09549e2f317d192027e91088a7290fc223df13e94f08acaae0d885e7a447d1a2",
+ "name": "bench_event half",
+ "plant": null,
+ "rule": {
+  "changes": "Two development looks on the plants only (--develop; the manuscript was not measured before this run):\n1. per hand, windows same 0-2.5, step 2.5-12, quarter 78-102, half 168-180 degrees, 2 plants per hand: the\n   90 degree plant found at quarter z median 3.0, 180 at half 4.1, 5 degrees at step 0.5; ~90 bench triples per\n   hand. Hence the verdict unit is the three hands pooled (and the plant one text of the three hands pooled).\n2. the plants' bench-minus-plain histogram of the angle differences (1 degree bins, 4 plants x 3 hands): a 5\n   degree turn takes weight from 0-2 degrees and spreads it over 4-16, a 90 degree turn puts it at 75-105. The\n   windows moved to same 0-2, step 3-16, quarter 75-105, half 165-180; replicates 2 -> 5. With these, pooled:\n   quarter z 6.2 on the 90 degree plant, half 7.3 on 180, same -5.5 on \"turn any\", step 1.8 on 5 degrees, ring\n   2.5 on the ring plant, alike -3.2 [-5.1 -1.2] on 90 and -3.8 [-4.1 -2.6] on \"turn any\"; alike's plant moved\n   from \"turn 90\" to \"turn any\" (the question of (a) is a turn of any size).\n30 Oct 2026 (battery, phase 3a): the text from the battery's setting (its transcription, rs_hook beside from\n          the same); the angles come from the atlas of the written form in its fixed reading, so the battery leaves the\n          analysis out under another alphabet profile; every row, its null and every plant (per plant, replicate and\n          hand) from their own stream (box.control streams=\"row\"; before, one stream for the plants and one per\n          registration through the rows in their order).",
+  "checks": [
+   {
+    "candidates": "turn 180",
+    "condition": "half z >= 3",
+    "name": "K1 plant",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "no turn",
+    "condition": "|half z| >= 3",
+    "name": "K2 no turn",
+    "summary": "at most 0.1"
+   },
+   {
+    "candidates": [
+     "turn 5",
+     "turn 90",
+     "turn any",
+     "ring"
+    ],
+    "condition": "half z >= 3",
+    "name": "K3 apart",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "half z >= 3",
+  "power": {
+   "effect": "half excess",
+   "power": 0.8,
+   "reference": "turn 180",
+   "sd": "half sd",
+   "share": 0.5
+  },
+  "prediction": "Controller and RemoteFox ask whether the bench is an event (readings 3, 4; 1 / 2 as a ring crossing). Mine, from\nI215 / I216 (the bench sits inside the build of the word: after it only row signs follow) and from the plants'\npower: no event seen. Per value on the pooled hands:\n  alike   z > -3 (the neighbours around a bench are as alike as around the same core without one);\n  same    z > -3; quarter z < 3; half z < 3;\n  step    K1 fails (the 5 degree plant is found at z ~1.8): below resolution, whatever the manuscript gives;\n  ring    K1 fails (the ring plant z ~2.5): below resolution.\nDecision table (READING at the end, over the registered words; a value whose control failed does not enter):\n  step holds and neither quarter nor half      -> reading 3 (a turn by about one sign)\n  quarter or half holds                        -> reading 4 (next quarter / across the centre)\n  ring holds and same does not                 -> readings 1 / 2 (another ring, no turn)\n  only same or alike holds                     -> an event, its kind not told\n  nothing holds                                -> no event seen (for the values whose control passed)",
+  "show": [
+   "half",
+   "half excess",
+   "half z",
+   "bench",
+   "plain",
+   "strata",
+   "angled"
+  ]
+ },
+ "script": "bench_event.py",
+ "script sha256": "41d9c860f1412ee12f9121bf988f872a71b9e028fa41f8ec7c237b6db9413fed",
+ "seed": 26102035,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "f42ea8aa302a262e70b5c9e61ef5e05a41b58943717253329a84dccf87b4d80e"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Controller and RemoteFox ask whether the bench is an event (readings 3, 4; 1 / 2 as a ring crossing). Mine, from
+  I215 / I216 (the bench sits inside the build of the word: after it only row signs follow) and from the plants'
+  power: no event seen. Per value on the pooled hands:
+    alike   z > -3 (the neighbours around a bench are as alike as around the same core without one);
+    same    z > -3; quarter z < 3; half z < 3;
+    step    K1 fails (the 5 degree plant is found at z ~1.8): below resolution, whatever the manuscript gives;
+    ring    K1 fails (the ring plant z ~2.5): below resolution.
+  Decision table (READING at the end, over the registered words; a value whose control failed does not enter):
+    step holds and neither quarter nor half      -> reading 3 (a turn by about one sign)
+    quarter or half holds                        -> reading 4 (next quarter / across the centre)
+    ring holds and same does not                 -> readings 1 / 2 (another ring, no turn)
+    only same or alike holds                     -> an event, its kind not told
+    nothing holds                                -> no event seen (for the values whose control passed)
+changes of the tool after an earlier look (known before this run):
+  Two development looks on the plants only (--develop; the manuscript was not measured before this run):
+  1. per hand, windows same 0-2.5, step 2.5-12, quarter 78-102, half 168-180 degrees, 2 plants per hand: the
+     90 degree plant found at quarter z median 3.0, 180 at half 4.1, 5 degrees at step 0.5; ~90 bench triples per
+     hand. Hence the verdict unit is the three hands pooled (and the plant one text of the three hands pooled).
+  2. the plants' bench-minus-plain histogram of the angle differences (1 degree bins, 4 plants x 3 hands): a 5
+     degree turn takes weight from 0-2 degrees and spreads it over 4-16, a 90 degree turn puts it at 75-105. The
+     windows moved to same 0-2, step 3-16, quarter 75-105, half 165-180; replicates 2 -> 5. With these, pooled:
+     quarter z 6.2 on the 90 degree plant, half 7.3 on 180, same -5.5 on "turn any", step 1.8 on 5 degrees, ring
+     2.5 on the ring plant, alike -3.2 [-5.1 -1.2] on 90 and -3.8 [-4.1 -2.6] on "turn any"; alike's plant moved
+     from "turn 90" to "turn any" (the question of (a) is a turn of any size).
+  30 Oct 2026 (battery, phase 3a): the text from the battery's setting (its transcription, rs_hook beside from
+            the same); the angles come from the atlas of the written form in its fixed reading, so the battery leaves the
+            analysis out under another alphabet profile; every row, its null and every plant (per plant, replicate and
+            hand) from their own stream (box.control streams="row"; before, one stream for the plants and one per
+            registration through the rows in their order).
+
+CONTROL box.control 0.1: bench_event ring
+registered 2026-10-30T22:35:45Z before any measurement; rule sha256 eae3ac29fc0bfd64e8fd457ddd65f0b7621abfe9ecc424f4dfeb13a7cc5e0605
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.lavice.bench_event.measure",
+ "measure sha256": "09549e2f317d192027e91088a7290fc223df13e94f08acaae0d885e7a447d1a2",
+ "name": "bench_event ring",
+ "plant": null,
+ "rule": {
+  "changes": "Two development looks on the plants only (--develop; the manuscript was not measured before this run):\n1. per hand, windows same 0-2.5, step 2.5-12, quarter 78-102, half 168-180 degrees, 2 plants per hand: the\n   90 degree plant found at quarter z median 3.0, 180 at half 4.1, 5 degrees at step 0.5; ~90 bench triples per\n   hand. Hence the verdict unit is the three hands pooled (and the plant one text of the three hands pooled).\n2. the plants' bench-minus-plain histogram of the angle differences (1 degree bins, 4 plants x 3 hands): a 5\n   degree turn takes weight from 0-2 degrees and spreads it over 4-16, a 90 degree turn puts it at 75-105. The\n   windows moved to same 0-2, step 3-16, quarter 75-105, half 165-180; replicates 2 -> 5. With these, pooled:\n   quarter z 6.2 on the 90 degree plant, half 7.3 on 180, same -5.5 on \"turn any\", step 1.8 on 5 degrees, ring\n   2.5 on the ring plant, alike -3.2 [-5.1 -1.2] on 90 and -3.8 [-4.1 -2.6] on \"turn any\"; alike's plant moved\n   from \"turn 90\" to \"turn any\" (the question of (a) is a turn of any size).\n30 Oct 2026 (battery, phase 3a): the text from the battery's setting (its transcription, rs_hook beside from\n          the same); the angles come from the atlas of the written form in its fixed reading, so the battery leaves the\n          analysis out under another alphabet profile; every row, its null and every plant (per plant, replicate and\n          hand) from their own stream (box.control streams=\"row\"; before, one stream for the plants and one per\n          registration through the rows in their order).",
+  "checks": [
+   {
+    "candidates": "ring",
+    "condition": "ring z >= 3",
+    "name": "K1 plant",
+    "summary": "at least 0.8"
+   },
+   {
+    "candidates": "no turn",
+    "condition": "|ring z| >= 3",
+    "name": "K2 no turn",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "ring z >= 3",
+  "power": {
+   "effect": "ring excess",
+   "power": 0.8,
+   "reference": "ring",
+   "sd": "ring sd",
+   "share": 0.5
+  },
+  "prediction": "Controller and RemoteFox ask whether the bench is an event (readings 3, 4; 1 / 2 as a ring crossing). Mine, from\nI215 / I216 (the bench sits inside the build of the word: after it only row signs follow) and from the plants'\npower: no event seen. Per value on the pooled hands:\n  alike   z > -3 (the neighbours around a bench are as alike as around the same core without one);\n  same    z > -3; quarter z < 3; half z < 3;\n  step    K1 fails (the 5 degree plant is found at z ~1.8): below resolution, whatever the manuscript gives;\n  ring    K1 fails (the ring plant z ~2.5): below resolution.\nDecision table (READING at the end, over the registered words; a value whose control failed does not enter):\n  step holds and neither quarter nor half      -> reading 3 (a turn by about one sign)\n  quarter or half holds                        -> reading 4 (next quarter / across the centre)\n  ring holds and same does not                 -> readings 1 / 2 (another ring, no turn)\n  only same or alike holds                     -> an event, its kind not told\n  nothing holds                                -> no event seen (for the values whose control passed)",
+  "show": [
+   "ring",
+   "ring excess",
+   "ring z",
+   "bench",
+   "plain",
+   "strata",
+   "angled"
+  ]
+ },
+ "script": "bench_event.py",
+ "script sha256": "41d9c860f1412ee12f9121bf988f872a71b9e028fa41f8ec7c237b6db9413fed",
+ "seed": 26102036,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "f42ea8aa302a262e70b5c9e61ef5e05a41b58943717253329a84dccf87b4d80e"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  Controller and RemoteFox ask whether the bench is an event (readings 3, 4; 1 / 2 as a ring crossing). Mine, from
+  I215 / I216 (the bench sits inside the build of the word: after it only row signs follow) and from the plants'
+  power: no event seen. Per value on the pooled hands:
+    alike   z > -3 (the neighbours around a bench are as alike as around the same core without one);
+    same    z > -3; quarter z < 3; half z < 3;
+    step    K1 fails (the 5 degree plant is found at z ~1.8): below resolution, whatever the manuscript gives;
+    ring    K1 fails (the ring plant z ~2.5): below resolution.
+  Decision table (READING at the end, over the registered words; a value whose control failed does not enter):
+    step holds and neither quarter nor half      -> reading 3 (a turn by about one sign)
+    quarter or half holds                        -> reading 4 (next quarter / across the centre)
+    ring holds and same does not                 -> readings 1 / 2 (another ring, no turn)
+    only same or alike holds                     -> an event, its kind not told
+    nothing holds                                -> no event seen (for the values whose control passed)
+changes of the tool after an earlier look (known before this run):
+  Two development looks on the plants only (--develop; the manuscript was not measured before this run):
+  1. per hand, windows same 0-2.5, step 2.5-12, quarter 78-102, half 168-180 degrees, 2 plants per hand: the
+     90 degree plant found at quarter z median 3.0, 180 at half 4.1, 5 degrees at step 0.5; ~90 bench triples per
+     hand. Hence the verdict unit is the three hands pooled (and the plant one text of the three hands pooled).
+  2. the plants' bench-minus-plain histogram of the angle differences (1 degree bins, 4 plants x 3 hands): a 5
+     degree turn takes weight from 0-2 degrees and spreads it over 4-16, a 90 degree turn puts it at 75-105. The
+     windows moved to same 0-2, step 3-16, quarter 75-105, half 165-180; replicates 2 -> 5. With these, pooled:
+     quarter z 6.2 on the 90 degree plant, half 7.3 on 180, same -5.5 on "turn any", step 1.8 on 5 degrees, ring
+     2.5 on the ring plant, alike -3.2 [-5.1 -1.2] on 90 and -3.8 [-4.1 -2.6] on "turn any"; alike's plant moved
+     from "turn 90" to "turn any" (the question of (a) is a turn of any size).
+  30 Oct 2026 (battery, phase 3a): the text from the battery's setting (its transcription, rs_hook beside from
+            the same); the angles come from the atlas of the written form in its fixed reading, so the battery leaves the
+            analysis out under another alphabet profile; every row, its null and every plant (per plant, replicate and
+            hand) from their own stream (box.control streams="row"; before, one stream for the plants and one per
+            registration through the rows in their order).
+
+tokens per hand: hand 1 10000, hand 2 10000, hand 3 10000; null draws 200; plants 5 per hand
+hand 1: vocabulary 2753 types, 91% of the tokens with an angled piece
+hand 2: vocabulary 2195 types, 91% of the tokens with an angled piece
+hand 3: vocabulary 2895 types, 89% of the tokens with an angled piece
+  turn 5 #1: no covering word in 5.3% / 5.8% / 4.6% of the slots
+  turn 5 #2: no covering word in 5.5% / 4.5% / 4.5% of the slots
+  turn 5 #3: no covering word in 5.0% / 6.5% / 4.6% of the slots
+  turn 5 #4: no covering word in 4.5% / 4.5% / 3.3% of the slots
+  turn 5 #5: no covering word in 6.2% / 4.2% / 4.2% of the slots
+  turn 90 #1: no covering word in 6.6% / 4.9% / 5.0% of the slots
+  turn 90 #2: no covering word in 7.0% / 6.4% / 5.0% of the slots
+  turn 90 #3: no covering word in 8.1% / 5.3% / 5.0% of the slots
+  turn 90 #4: no covering word in 6.6% / 5.9% / 2.4% of the slots
+  turn 90 #5: no covering word in 7.0% / 5.4% / 3.5% of the slots
+  turn 180 #1: no covering word in 6.8% / 5.3% / 3.6% of the slots
+  turn 180 #2: no covering word in 5.7% / 4.9% / 4.3% of the slots
+  turn 180 #3: no covering word in 4.6% / 5.7% / 5.2% of the slots
+  turn 180 #4: no covering word in 5.1% / 4.4% / 2.6% of the slots
+  turn 180 #5: no covering word in 9.4% / 6.7% / 5.0% of the slots
+  turn any #1: no covering word in 5.5% / 4.6% / 4.3% of the slots
+  turn any #2: no covering word in 5.7% / 5.1% / 3.8% of the slots
+  turn any #3: no covering word in 6.2% / 4.6% / 7.1% of the slots
+  turn any #4: no covering word in 6.8% / 3.7% / 4.5% of the slots
+  turn any #5: no covering word in 5.2% / 5.2% / 3.6% of the slots
+  ring #1: no covering word in 49.3% / 42.3% / 40.8% of the slots
+  ring #2: no covering word in 44.1% / 45.4% / 44.3% of the slots
+  ring #3: no covering word in 46.6% / 47.8% / 41.9% of the slots
+  ring #4: no covering word in 47.8% / 44.3% / 42.1% of the slots
+  ring #5: no covering word in 46.4% / 46.6% / 39.3% of the slots
+  no turn #1: no covering word in 4.7% / 3.9% / 6.8% of the slots
+  no turn #2: no covering word in 6.5% / 4.8% / 2.2% of the slots
+  no turn #3: no covering word in 5.8% / 4.0% / 3.7% of the slots
+  no turn #4: no covering word in 4.0% / 7.2% / 3.4% of the slots
+  no turn #5: no covering word in 7.8% / 3.5% / 3.6% of the slots
+words without a reading of the atlas: 0
+
+==============================================================================================================
+CONTROL TABLE (bench_event alike): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      alike               alike excess                    alike z                      bench                      plain                     strata                     angled
+  turn 5                           5  -0.0764 [-0.1242 -0.0252]  -0.0588 [-0.0974 -0.0066]    -2.287 [-3.758 -0.3040]              255 [247 294]              405 [377 459]              197 [179 222]     0.9856 [0.9774 0.9867]
+  turn 90                          5  -0.1051 [-0.1208 -0.0466]  -0.0942 [-0.0992 -0.0406]     -3.084 [-3.625 -1.648]              250 [247 269]              376 [340 400]              187 [178 193]     0.9794 [0.9753 0.9876]
+  turn 180                         5  -0.1021 [-0.1086 -0.0934]  -0.0894 [-0.0991 -0.0809]     -3.219 [-3.739 -2.692]              281 [265 291]              433 [389 448]              191 [181 200]     0.9793 [0.9759 0.9835]
+  turn any                         5  -0.1013 [-0.1480 -0.0596]  -0.0886 [-0.1155 -0.0504]     -3.283 [-4.135 -1.824]              257 [225 269]              374 [329 399]              187 [173 194]     0.9798 [0.9700 0.9893]
+  ring                             5  -0.0841 [-0.1173 -0.0525]  -0.0583 [-0.0995 -0.0495]     -2.139 [-3.370 -1.856]              260 [204 279]              359 [326 411]              178 [148 194]     0.8992 [0.8897 0.9321]
+  no turn                          5    0.0043 [-0.0365 0.0418]    0.0159 [-0.0197 0.0479]     0.6093 [-0.7115 1.897]              304 [293 333]              477 [443 488]              196 [187 203]     0.9861 [0.9811 0.9874]
+  hands pooled                     1                     0.0561                     0.0700                      2.888                        376                        484                        220                     0.8430
+  hands pooled edges in (beside)     1                     0.0430                     0.0465                      2.686                        661                        860                        354                     0.8481
+  hands pooled rs_hook (beside)     1                     0.0587                     0.0723                      3.008                        376                        484                        220                     0.8430
+  hand 1 (beside)                  1                     0.0026                     0.0374                     0.6937                        110                        127                     79.000                     0.8354
+  hand 1 edges in (beside)         1                     0.0138                     0.0175                     0.5133                        230                        240                        146                     0.8489
+  hand 1 rs_hook (beside)          1                     0.0117                     0.0411                     0.8387                        110                        127                     79.000                     0.8354
+  hand 2 (beside)                  1                     0.1018                     0.1024                      2.593                        151                        165                     77.000                     0.8513
+  hand 2 edges in (beside)         1                     0.0802                     0.0706                      2.548                        257                        308                        119                     0.8496
+  hand 2 rs_hook (beside)          1                     0.1018                     0.1141                      2.642                        151                        165                     77.000                     0.8513
+  hand 3 (beside)                  1                     0.0351                     0.0650                      1.605                        115                        192                     64.000                     0.8404
+  hand 3 edges in (beside)         1                     0.0096                     0.0383                      1.348                        174                        312                     89.000                     0.8457
+  hand 3 rs_hook (beside)          1                     0.0351                     0.0585                      1.524                        115                        192                     64.000                     0.8404
+
+CHECKS (fixed in the registration)
+  K1 plant   alike z <= -3 over turn any (at least 0.8): 3 of 5 satisfy it  -> FAIL
+  K2 no turn |alike z| >= 3 over no turn (at most 0.1): 0 of 5 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median alike excess of 'turn any', at power 0.8, against each unit's null sd (alike sd)
+
+VERDICT (rule: alike z <= -3 per unit)
+  hands pooled         value +2.888  power 0.12, effect seen at power 0.09315 = 1.05 of the reference  -> weak (power 0.12 under 0.8)
+  VERDICT: control failed (checks failed: K1 plant; the units' words are not a verdict)
+  rule sha256 16299440dfed99e8425141df376c178bd171df43964c4b4b74b9d4b0caacebe3, registered 2026-10-30T22:35:45Z; 42 rows, 147 s
+
+==============================================================================================================
+CONTROL TABLE (bench_event same): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                       same                same excess                     same z                      bench                      plain                     strata                     angled
+  turn 5                           5  -0.0399 [-0.0423 -0.0248]  -0.0303 [-0.0384 -0.0208]     -2.622 [-3.923 -1.887]              255 [247 294]              405 [377 459]              197 [179 222]     0.9856 [0.9774 0.9867]
+  turn 90                          5  -0.0743 [-0.0746 -0.0677]  -0.0644 [-0.0654 -0.0603]     -6.476 [-6.545 -6.134]              250 [247 269]              376 [340 400]              187 [178 193]     0.9794 [0.9753 0.9876]
+  turn 180                         5  -0.0781 [-0.0863 -0.0576]  -0.0651 [-0.0680 -0.0530]     -6.352 [-6.418 -5.915]              281 [265 291]              433 [389 448]              191 [181 200]     0.9793 [0.9759 0.9835]
+  turn any                         5  -0.0664 [-0.0737 -0.0553]  -0.0544 [-0.0638 -0.0479]     -6.213 [-6.619 -5.148]              257 [225 269]              374 [329 399]              187 [173 194]     0.9798 [0.9700 0.9893]
+  ring                             5  -0.0457 [-0.0740 -0.0337]  -0.0338 [-0.0539 -0.0305]     -3.231 [-4.954 -2.703]              260 [204 279]              359 [326 411]              178 [148 194]     0.8992 [0.8897 0.9321]
+  no turn                          5     0.0200 [0.0074 0.0322]     0.0198 [0.0050 0.0300]       2.096 [0.4391 2.739]              304 [293 333]              477 [443 488]              196 [187 203]     0.9861 [0.9811 0.9874]
+  hands pooled                     1                     0.0195                     0.0166                      1.687                        376                        484                        220                     0.8430
+  hands pooled edges in (beside)     1                     0.0102                     0.0076                      1.101                        661                        860                        354                     0.8481
+  hands pooled rs_hook (beside)     1                     0.0210                     0.0166                      1.731                        376                        484                        220                     0.8430
+  hand 1 (beside)                  1                     0.0261                     0.0300                      2.497                        110                        127                     79.000                     0.8354
+  hand 1 edges in (beside)         1                     0.0060                     0.0147                      1.483                        230                        240                        146                     0.8489
+  hand 1 rs_hook (beside)          1                     0.0274                     0.0298                      2.598                        110                        127                     79.000                     0.8354
+  hand 2 (beside)                  1                     0.0228                     0.0009                     0.0431                        151                        165                     77.000                     0.8513
+  hand 2 edges in (beside)         1                     0.0167                    -0.0035                    -0.2330                        257                        308                        119                     0.8496
+  hand 2 rs_hook (beside)          1                     0.0242                     0.0013                     0.0684                        151                        165                     77.000                     0.8513
+  hand 3 (beside)                  1                     0.0085                     0.0221                      1.602                        115                        192                     64.000                     0.8404
+  hand 3 edges in (beside)         1                     0.0079                     0.0143                      1.497                        174                        312                     89.000                     0.8457
+  hand 3 rs_hook (beside)          1                     0.0104                     0.0217                      1.467                        115                        192                     64.000                     0.8404
+
+CHECKS (fixed in the registration)
+  K1 plant   same z <= -3 over turn any (at least 0.8): 5 of 5 satisfy it  -> pass
+  K2 no turn |same z| >= 3 over no turn (at most 0.1): 0 of 5 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median same excess of 'turn any', at power 0.8, against each unit's null sd (same sd)
+
+VERDICT (rule: same z <= -3 per unit)
+  hands pooled         value +1.687  power 0.41, effect seen at power 0.03785 = 0.70 of the reference  -> weak (power 0.41 under 0.8)
+  VERDICT: weak
+  rule sha256 6114dbd10d5b421c74554511fd292ee5ca296f3602d6d3fccf0c5821decc9d13, registered 2026-10-30T22:35:45Z; 42 rows, 147 s
+
+==============================================================================================================
+CONTROL TABLE (bench_event step): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                       step                step excess                     step z                      bench                      plain                     strata                     angled
+  turn 5                           5    0.0149 [-0.0075 0.0251]    0.0088 [-0.0081 0.0286]      0.9233 [-1.075 2.819]              255 [247 294]              405 [377 459]              197 [179 222]     0.9856 [0.9774 0.9867]
+  turn 90                          5  -0.0151 [-0.0306 -0.0100]  -0.0117 [-0.0208 -0.0065]    -1.651 [-3.094 -0.8195]              250 [247 269]              376 [340 400]              187 [178 193]     0.9794 [0.9753 0.9876]
+  turn 180                         5  -0.0158 [-0.0342 -0.0114]  -0.0138 [-0.0278 -0.0078]     -2.030 [-4.169 -1.408]              281 [265 291]              433 [389 448]              191 [181 200]     0.9793 [0.9759 0.9835]
+  turn any                         5  -0.0181 [-0.0274 -0.0072]  -0.0175 [-0.0235 -0.0055]    -1.914 [-3.060 -0.6584]              257 [225 269]              374 [329 399]              187 [173 194]     0.9798 [0.9700 0.9893]
+  ring                             5     0.0129 [0.0079 0.0412]     0.0112 [0.0082 0.0336]       1.463 [0.7364 4.064]              260 [204 279]              359 [326 411]              178 [148 194]     0.8992 [0.8897 0.9321]
+  no turn                          5  -0.0083 [-0.0132 -0.0012]  -0.0060 [-0.0102 -0.0013]   -0.9488 [-1.418 -0.1615]              304 [293 333]              477 [443 488]              196 [187 203]     0.9861 [0.9811 0.9874]
+  hands pooled                     1                     0.0029                     0.0025                     0.3539                        376                        484                        220                     0.8430
+  hands pooled edges in (beside)     1                     0.0075                     0.0067                      1.064                        661                        860                        354                     0.8481
+  hands pooled rs_hook (beside)     1                     0.0029                     0.0019                     0.2863                        376                        484                        220                     0.8430
+  hand 1 (beside)                  1                     0.0048                     0.0023                     0.1970                        110                        127                     79.000                     0.8354
+  hand 1 edges in (beside)         1                     0.0069                     0.0019                     0.1618                        230                        240                        146                     0.8489
+  hand 1 rs_hook (beside)          1                     0.0042                     0.0052                     0.4211                        110                        127                     79.000                     0.8354
+  hand 2 (beside)                  1                     0.0159                     0.0089                     0.6910                        151                        165                     77.000                     0.8513
+  hand 2 edges in (beside)         1                     0.0095                     0.0066                     0.8027                        257                        308                        119                     0.8496
+  hand 2 rs_hook (beside)          1                     0.0156                     0.0092                     0.7415                        151                        165                     77.000                     0.8513
+  hand 3 (beside)                  1                    -0.0127                    -0.0070                    -0.7071                        115                        192                     64.000                     0.8404
+  hand 3 edges in (beside)         1                     0.0068                     0.0121                      1.104                        174                        312                     89.000                     0.8457
+  hand 3 rs_hook (beside)          1                    -0.0119                    -0.0050                    -0.5376                        115                        192                     64.000                     0.8404
+
+CHECKS (fixed in the registration)
+  K1 plant   step z >= 3 over turn 5 (at least 0.8): 0 of 5 satisfy it  -> FAIL
+  K2 no turn |step z| >= 3 over no turn (at most 0.1): 0 of 5 satisfy it  -> pass
+  K3 apart   step z >= 3 over turn 90, turn 180, turn any, ring (at most 0.1): 1 of 20 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median step excess of 'turn 5', at power 0.8, against each unit's null sd (step sd)
+
+VERDICT (rule: step z >= 3 per unit)
+  hands pooled         value +0.3539  power 0.01, effect seen at power 0.02719 = 3.08 of the reference  -> weak (power 0.01 under 0.8)
+  VERDICT: control failed (checks failed: K1 plant; the units' words are not a verdict)
+  rule sha256 9a80b64a28224f119419c4dce279cc7b9ab79effa40d8f562e1d92b2f1d2d094, registered 2026-10-30T22:35:45Z; 42 rows, 147 s
+
+==============================================================================================================
+CONTROL TABLE (bench_event quarter): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                    quarter             quarter excess                  quarter z                      bench                      plain                     strata                     angled
+  turn 5                           5    0.0033 [-0.0043 0.0128]   -0.0020 [-0.0064 0.0162]    -0.2726 [-0.7583 1.712]              255 [247 294]              405 [377 459]              197 [179 222]     0.9856 [0.9774 0.9867]
+  turn 90                          5     0.0766 [0.0666 0.0809]     0.0674 [0.0533 0.0692]        5.892 [4.478 7.152]              250 [247 269]              376 [340 400]              187 [178 193]     0.9794 [0.9753 0.9876]
+  turn 180                         5    0.0054 [-0.0113 0.0128]    0.0062 [-0.0078 0.0095]     0.8978 [-0.8692 1.213]              281 [265 291]              433 [389 448]              191 [181 200]     0.9793 [0.9759 0.9835]
+  turn any                         5     0.0273 [0.0177 0.0284]     0.0246 [0.0148 0.0265]        2.346 [1.700 2.737]              257 [225 269]              374 [329 399]              187 [173 194]     0.9798 [0.9700 0.9893]
+  ring                             5    0.0021 [-0.0043 0.0137]   -0.0012 [-0.0114 0.0112]    -0.0960 [-1.015 0.9999]              260 [204 279]              359 [326 411]              178 [148 194]     0.8992 [0.8897 0.9321]
+  no turn                          5    0.0038 [-0.0178 0.0060]    0.0011 [-0.0140 0.0026]     0.1512 [-2.032 0.3593]              304 [293 333]              477 [443 488]              196 [187 203]     0.9861 [0.9811 0.9874]
+  hands pooled                     1                     0.0003                     0.0006                     0.0596                        376                        484                        220                     0.8430
+  hands pooled edges in (beside)     1                    -0.0169                    -0.0096                     -1.064                        661                        860                        354                     0.8481
+  hands pooled rs_hook (beside)     1                    -0.0007                     0.0027                     0.2305                        376                        484                        220                     0.8430
+  hand 1 (beside)                  1                    -0.0008                    -0.0007                    -0.0350                        110                        127                     79.000                     0.8354
+  hand 1 edges in (beside)         1                    -0.0043                    -0.0078                    -0.5478                        230                        240                        146                     0.8489
+  hand 1 rs_hook (beside)          1                    -0.0083                    -0.0062                    -0.3297                        110                        127                     79.000                     0.8354
+  hand 2 (beside)                  1                    -0.0158                    -0.0110                    -0.5754                        151                        165                     77.000                     0.8513
+  hand 2 edges in (beside)         1                    -0.0427                    -0.0249                     -1.605                        257                        308                        119                     0.8496
+  hand 2 rs_hook (beside)          1                    -0.0219                    -0.0115                    -0.5995                        151                        165                     77.000                     0.8513
+  hand 3 (beside)                  1                     0.0180                     0.0151                     0.7930                        115                        192                     64.000                     0.8404
+  hand 3 edges in (beside)         1                     0.0077                     0.0101                     0.6718                        174                        312                     89.000                     0.8457
+  hand 3 rs_hook (beside)          1                     0.0281                     0.0218                      1.151                        115                        192                     64.000                     0.8404
+
+CHECKS (fixed in the registration)
+  K1 plant   quarter z >= 3 over turn 90 (at least 0.8): 5 of 5 satisfy it  -> pass
+  K2 no turn |quarter z| >= 3 over no turn (at most 0.1): 0 of 5 satisfy it  -> pass
+  K3 apart   quarter z >= 3 over turn 5, turn 180, turn any, ring (at most 0.1): 0 of 20 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median quarter excess of 'turn 90', at power 0.8, against each unit's null sd (quarter sd)
+
+VERDICT (rule: quarter z >= 3 per unit)
+  hands pooled         value +0.05961  power 0.55, effect seen at power 0.04153 = 0.62 of the reference  -> weak (power 0.55 under 0.8)
+  VERDICT: weak
+  rule sha256 c78786ed1a08884bf64b55f8abad33fb9839f234259598ec5ec986aa99ab24cd, registered 2026-10-30T22:35:45Z; 42 rows, 147 s
+
+==============================================================================================================
+CONTROL TABLE (bench_event half): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                       half                half excess                     half z                      bench                      plain                     strata                     angled
+  turn 5                           5    0.0043 [-0.0005 0.0139]    0.0063 [-0.0025 0.0133]      1.197 [-0.5378 2.440]              255 [247 294]              405 [377 459]              197 [179 222]     0.9856 [0.9774 0.9867]
+  turn 90                          5     0.0012 [0.0003 0.0088]     0.0047 [0.0020 0.0090]      0.7874 [0.3336 1.502]              250 [247 269]              376 [340 400]              187 [178 193]     0.9794 [0.9753 0.9876]
+  turn 180                         5     0.0730 [0.0507 0.0800]     0.0606 [0.0418 0.0675]        6.881 [4.413 7.847]              281 [265 291]              433 [389 448]              191 [181 200]     0.9793 [0.9759 0.9835]
+  turn any                         5     0.0155 [0.0011 0.0165]     0.0130 [0.0026 0.0179]       1.927 [0.3308 2.479]              257 [225 269]              374 [329 399]              187 [173 194]     0.9798 [0.9700 0.9893]
+  ring                             5    0.0133 [-0.0200 0.0185]    0.0068 [-0.0183 0.0123]      0.6848 [-2.360 1.683]              260 [204 279]              359 [326 411]              178 [148 194]     0.8992 [0.8897 0.9321]
+  no turn                          5    0.0016 [-0.0155 0.0067]    0.0036 [-0.0082 0.0046]     0.7036 [-1.453 0.9144]              304 [293 333]              477 [443 488]              196 [187 203]     0.9861 [0.9811 0.9874]
+  hands pooled                     1                    -0.0019                    -0.0036                    -0.4266                        376                        484                        220                     0.8430
+  hands pooled edges in (beside)     1                    -0.0002                    -0.0059                    -0.9112                        661                        860                        354                     0.8481
+  hands pooled rs_hook (beside)     1                     0.0030                     0.0006                     0.0604                        376                        484                        220                     0.8430
+  hand 1 (beside)                  1                    -0.0202                    -0.0141                    -0.7428                        110                        127                     79.000                     0.8354
+  hand 1 edges in (beside)         1                     0.0024                    -0.0025                    -0.1835                        230                        240                        146                     0.8489
+  hand 1 rs_hook (beside)          1                    -0.0144                    -0.0126                    -0.6480                        110                        127                     79.000                     0.8354
+  hand 2 (beside)                  1                    -0.0003                     0.0004                     0.0307                        151                        165                     77.000                     0.8513
+  hand 2 edges in (beside)         1                    -0.0078                    -0.0122                     -1.134                        257                        308                        119                     0.8496
+  hand 2 rs_hook (beside)          1                     0.0022                     0.0011                     0.0819                        151                        165                     77.000                     0.8513
+  hand 3 (beside)                  1                     0.0094                     0.0033                     0.2401                        115                        192                     64.000                     0.8404
+  hand 3 edges in (beside)         1                    -0.0007                    -0.0033                    -0.2854                        174                        312                     89.000                     0.8457
+  hand 3 rs_hook (beside)          1                     0.0161                     0.0068                     0.4309                        115                        192                     64.000                     0.8404
+
+CHECKS (fixed in the registration)
+  K1 plant   half z >= 3 over turn 180 (at least 0.8): 5 of 5 satisfy it  -> pass
+  K2 no turn |half z| >= 3 over no turn (at most 0.1): 0 of 5 satisfy it  -> pass
+  K3 apart   half z >= 3 over turn 5, turn 90, turn any, ring (at most 0.1): 0 of 20 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median half excess of 'turn 180', at power 0.8, against each unit's null sd (half sd)
+
+VERDICT (rule: half z >= 3 per unit)
+  hands pooled         value -0.4266  power 0.72, effect seen at power 0.03247 = 0.54 of the reference  -> weak (power 0.72 under 0.8)
+  VERDICT: weak
+  rule sha256 8edc44d3b54c277a76f30d466a3a856b3f9263c733322b4db25313bc041f8a5b, registered 2026-10-30T22:35:45Z; 42 rows, 147 s
+
+==============================================================================================================
+CONTROL TABLE (bench_event ring): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                       ring                ring excess                     ring z                      bench                      plain                     strata                     angled
+  turn 5                           5     0.0221 [0.0151 0.0474]    0.0092 [-0.0012 0.0456]     0.6618 [-0.0731 3.230]              255 [247 294]              405 [377 459]              197 [179 222]     0.9856 [0.9774 0.9867]
+  turn 90                          5     0.0363 [0.0214 0.0646]     0.0280 [0.0198 0.0498]        2.001 [1.363 3.406]              250 [247 269]              376 [340 400]              187 [178 193]     0.9794 [0.9753 0.9876]
+  turn 180                         5     0.0326 [0.0267 0.0640]     0.0247 [0.0180 0.0474]        1.794 [1.300 3.301]              281 [265 291]              433 [389 448]              191 [181 200]     0.9793 [0.9759 0.9835]
+  turn any                         5     0.0353 [0.0197 0.0550]     0.0224 [0.0102 0.0388]       1.577 [0.7302 2.494]              257 [225 269]              374 [329 399]              187 [173 194]     0.9798 [0.9700 0.9893]
+  ring                             5     0.0445 [0.0124 0.0935]     0.0303 [0.0068 0.0707]       2.115 [0.4351 3.410]              260 [204 279]              359 [326 411]              178 [148 194]     0.8992 [0.8897 0.9321]
+  no turn                          5   -0.0086 [-0.0231 0.0139]  -0.0106 [-0.0275 -0.0013]   -0.9108 [-2.494 -0.1046]              304 [293 333]              477 [443 488]              196 [187 203]     0.9861 [0.9811 0.9874]
+  hands pooled                     1                     0.0083                    -0.0003                    -0.0153                        376                        484                        220                     0.8430
+  hands pooled edges in (beside)     1                     0.0126                    -0.0038                    -0.3056                        661                        860                        354                     0.8481
+  hands pooled rs_hook (beside)     1                    -0.0016                    -0.0059                    -0.3543                        376                        484                        220                     0.8430
+  hand 1 (beside)                  1                     0.0075                    -0.0118                    -0.3799                        110                        127                     79.000                     0.8354
+  hand 1 edges in (beside)         1                    -0.0129                    -0.0293                     -1.333                        230                        240                        146                     0.8489
+  hand 1 rs_hook (beside)          1                     0.0009                    -0.0073                    -0.2470                        110                        127                     79.000                     0.8354
+  hand 2 (beside)                  1                    -0.0081                    -0.0057                    -0.1799                        151                        165                     77.000                     0.8513
+  hand 2 edges in (beside)         1                     0.0254                     0.0158                     0.7243                        257                        308                        119                     0.8496
+  hand 2 rs_hook (beside)          1                    -0.0030                    -0.0068                    -0.2153                        151                        165                     77.000                     0.8513
+  hand 3 (beside)                  1                     0.0292                     0.0132                     0.5332                        115                        192                     64.000                     0.8404
+  hand 3 edges in (beside)         1                     0.0211                    -0.0073                    -0.3594                        174                        312                     89.000                     0.8457
+  hand 3 rs_hook (beside)          1                    -0.0015                    -0.0040                    -0.1425                        115                        192                     64.000                     0.8404
+
+CHECKS (fixed in the registration)
+  K1 plant   ring z >= 3 over ring (at least 0.8): 1 of 5 satisfy it  -> FAIL
+  K2 no turn |ring z| >= 3 over no turn (at most 0.1): 0 of 5 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median ring excess of 'ring', at power 0.8, against each unit's null sd (ring sd)
+
+VERDICT (rule: ring z >= 3 per unit)
+  hands pooled         value -0.01534  power 0.02, effect seen at power 0.06359 = 2.10 of the reference  -> weak (power 0.02 under 0.8)
+  VERDICT: control failed (checks failed: K1 plant; the units' words are not a verdict)
+  rule sha256 eae3ac29fc0bfd64e8fd457ddd65f0b7621abfe9ecc424f4dfeb13a7cc5e0605, registered 2026-10-30T22:35:45Z; 42 rows, 147 s
+
+==============================================================================================================
+NEIGHBOURS AROUND THE MIDDLE (bench / plain, balanced strata; I213: near neighbouring pairs 0.18 to 0.21)
+  hands pooled                 alike 0.242 / 0.186   repeat 0.016 / 0.017   triples 376 / 484 in 220 strata, angled 84%
+  hands pooled edges in        alike 0.221 / 0.178   repeat 0.014 / 0.016   triples 661 / 860 in 354 strata, angled 85%
+  hands pooled rs_hook         alike 0.245 / 0.186   repeat 0.016 / 0.017   triples 376 / 484 in 220 strata, angled 84%
+  hand 1                       alike 0.255 / 0.252   repeat 0.009 / 0.000   triples 110 / 127 in 79 strata, angled 84%
+  hand 1 edges in              alike 0.230 / 0.217   repeat 0.009 / 0.008   triples 230 / 240 in 146 strata, angled 85%
+  hand 1 rs_hook               alike 0.264 / 0.252   repeat 0.009 / 0.000   triples 110 / 127 in 79 strata, angled 84%
+  hand 2                       alike 0.272 / 0.170   repeat 0.026 / 0.030   triples 151 / 165 in 77 strata, angled 85%
+  hand 2 edges in              alike 0.249 / 0.169   repeat 0.019 / 0.026   triples 257 / 308 in 119 strata, angled 85%
+  hand 2 rs_hook               alike 0.272 / 0.170   repeat 0.026 / 0.030   triples 151 / 165 in 77 strata, angled 85%
+  hand 3                       alike 0.191 / 0.156   repeat 0.009 / 0.016   triples 115 / 192 in 64 strata, angled 84%
+  hand 3 edges in              alike 0.167 / 0.157   repeat 0.011 / 0.013   triples 174 / 312 in 89 strata, angled 85%
+  hand 3 rs_hook               alike 0.191 / 0.156   repeat 0.009 / 0.016   triples 115 / 192 in 64 strata, angled 84%
+
+==============================================================================================================
+READING (the decision table of the prediction, over the registered verdicts)
+  below resolution (control failed): alike, step, ring
+  hands pooled: no event seen; alike weak, same weak, step weak, quarter weak, half weak, ring weak

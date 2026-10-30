@@ -1,5 +1,9 @@
-battery: seam_table_canon, transcription zl, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 18:38:01 UTC
+battery: seam_table_canon, transcription zl, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 22:42:27 UTC
 box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+/home/bystrousak/.cache/voynich_worktrees/baterieA/scripts/box/language/seam_table.py:164: RuntimeWarning: Mean of empty slice
+  mean, sd = np.nanmean(dealt, axis=0), np.nanstd(dealt, axis=0, ddof=1)
+/home/bystrousak/voynich_venv/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1997: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
 
 ##### bucket, hands 123, rs_hook False: 28393 pairs;  start 0.094 bits, null 0.008, above 0.086;  first 0.213 bits, null 0.021, above 0.192;  ending 0.062 bits, null 0.034, above 0.028
 
