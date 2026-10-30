@@ -67,6 +67,7 @@ import lm_gain
 from collections import Counter
 from dataclasses import dataclass
 
+from box import result
 from box import control
 from box import sources
 from box.control.plant import plain_words
@@ -78,6 +79,7 @@ from box.language.link_bound import on_lines
 from box.language.link_bound import LETTERS17
 from box.language.link_bound import ROW_PLACES
 
+COST = "heavy"
 SEED = 2610
 SIZE = 10_000
 LONG = 100_000
@@ -143,7 +145,10 @@ RULE = control.Rule(
         "   1.0 (was 0.25); the nulls in numpy (the same plug-in MI), lm_gain nulls 5 draws (was 10).\n"
         "5. the full run of that rule (d17a148c: holds, checks passed) printed the truth only against the in-line null; under\n"
         "   a step per word that null keeps the line-local part of the link (C ring 'true' 0.20 against log2 68 - H(step) ~1.1).\n"
-        "   true glob added (all tokens permuted); nothing else changed."
+        "   true glob added (all tokens permuted); nothing else changed.\n"
+        "6. 30 Oct 2026 (battery, phase 3a): the hands from the battery's setting (control.hands with its transcription and\n"
+        "   alphabet, rs_hook beside from the same); every row, the deal of the homophones, the encipherment and the in-line\n"
+        "   null of every text from their own stream (box.control streams=\"row\"; before, one stream through the rows in order)."
     ),
 )
 
@@ -161,11 +166,51 @@ class Sample:
 
 
 def main(argv: list[str] | None = None) -> control.Control:
-    args = parse_args(argv)
-    hands = control.hands(SIZE)
-    hooked = control.hands(SIZE, alphabet=sources.RS_HOOK)
-    run = control.Control("word_link_bound", RULE, measure, SEED, None, __file__)
-    print(run.header(sources.banner(*hands.values())))
+    return measure_all(sources.using(), parse_args(argv).stride)[0]
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: wl in and its z per hand, the never-moving ciphers beside, the checks."""
+    control_run, verdict, banner = measure_all(setting, 1)
+    numbers = []
+    for h in ("1", "2", "3"):
+        row = f"hand {h}"
+        numbers += [
+            result.Number(f"wl in {h}", result.row_value(control_run, row, "wl in"), "bitu", f"vazba slov bez okrajových slov řádku, ruka {h}"),
+            result.Number(f"wl in z {h}", result.row_value(control_run, row, "wl in z"), "", f"z, ruka {h}"),
+            result.Number(f"edge {h}", result.row_value(control_run, row, "edge"), "bitu", f"okraje slov (poslední → první jednotka), ruka {h}"),
+            result.Number(f"lm F1 {h}", result.row_value(control_run, row, "lm F1"), "bitu", f"F1 (lm_gain), ruka {h}"),
+        ]
+    for name in FIXED:
+        numbers.append(result.Number(f"wl in {name}", result.row_value(control_run, name, "wl in"), "bitu", f"vazba slov, šifra s pevným stavem ({name})"))
+        numbers.append(result.Number(f"true {name}", result.row_value(control_run, name, "true"), "bitu", f"pravda, šifra s pevným stavem ({name})"))
+
+    def said(key: str) -> str:
+        return " / ".join(result.czech(result.row_value(control_run, f"hand {h}", key)) for h in ("1", "2", "3"))
+
+    shares = {name: statistics.fmean(float(r.values["wl in z"]) >= 3 for r in control_run.rows if r.name == name) for name in (*FIXED, "null words in line")}
+    passed = result.control_passed(verdict)
+    return result.Result(
+        name="word_link_bound",
+        title="Vazba slov proti mezi šifry s pevným stavem",
+        question="Může stav šifry uvnitř stránky stát (nebo se jen občas pohnout), když vazba slovo → slovo nesmí klesnout pod vazbu písmen otevřeného textu?",
+        sentence=f"Vazba slov bez okrajových slov řádku ruce {said('wl in')} bitu (z {said('wl in z')}), latina šifrovaná s pevným stavem a homofony ze slovníku ruky {result.czech(result.row_value(control_run, FIXED[0], 'wl in'))} (pravda {result.czech(result.row_value(control_run, FIXED[0], 'true'))}); F1 rukou {said('lm F1')}; okraje slov {said('edge')}.",
+        numbers=tuple(numbers),
+        null=f"slova zamíchaná v řádku ({DRAWS} losů, lm_gain {LM_DRAWS})",
+        check=result.Check(passed, f"šifra s pevným stavem má z ≥ 3 aspoň v 0,9 textů (řada {result.czech(shares[FIXED[0]])}, 68 míst {result.czech(shares[FIXED[1]])}), nula slov v řádku nanejvýš v 0,1 ({result.czech(shares['null words in line'])})" + (", prošla." if passed else ", neprošla."), tuple(result.Number(f"share {name}", value, "", f"podíl textů se z ≥ 3, {name}") for name, value in shares.items())),
+        verdict=result.from_control(verdict.word),
+        facts=("I208",),
+        reads="jedno čtení typu slova (MDL, box.control.hands), 10 000 tokenů na ruku; vedle háček r/s; latina z box.sources.corpora",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources, stride: int) -> tuple[control.Control, control.Verdict, str]:
+    hands = control.hands(SIZE, alphabet=setting.alphabet, reading=setting.transcription)
+    hooked = control.hands(SIZE, alphabet=setting.hooked().alphabet, reading=setting.transcription)
+    run = control.Control("word_link_bound", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet, streams="row")
+    banner = sources.banner(*hands.values())
+    print(run.header(banner))
     print(f"merges: 17 places {' '.join(LETTERS17.upper())}; " + ", ".join(f"{a}->{b or '(dropped)'}" for a, b in FOLD17.items()))
     shape = hands[SHAPE]
     print(f"tokens per row {SIZE:,}; long sample up to {LONG:,}; shape {SHAPE} ({len(shape.lines)} lines, {len(set(shape.pages))} pages)")
@@ -175,7 +220,7 @@ def main(argv: list[str] | None = None) -> control.Control:
     vocabulary = Counter(shape.tokens())
     layout = control.lay_out(SIZE, shape)
     pages = [s.page for s in layout]
-    texts = sources.corpora.texts("latin")[:: args.stride]
+    texts = sources.corpora.texts("latin")[::stride]
     for k, text in enumerate(texts, 1):
         words = plain_words(text.name, "latin", READ)
         raw = [c for c in "".join(words) if "a" <= c <= "z"]
@@ -186,13 +231,13 @@ def main(argv: list[str] | None = None) -> control.Control:
 
         for name, when, output, homophones in SIMULATIONS:
             places = RING_PLACES if output == "ring" else ROW_PLACES
-            pools = deal(vocabulary, places, homophones, run.rng)
-            lines, place_lines = encipher(folded, layout_long, when, places, pools, key, run.rng)
+            pools = deal(vocabulary, places, homophones, run.stream("deal", name, text.name))
+            lines, place_lines = encipher(folded, layout_long, when, places, pools, key, run.stream("encipher", name, text.name))
             short = first(lines, SIZE)
             run.candidate(name, text.name, Sample(short, pages[: len(short)], lines, long_pages, place_lines, full))
             if name == REFERENCE:
                 written = control.Written("plant", short, pages[: len(short)], [s.paragraph for s in layout][: len(short)])
-                run.candidate("null words in line", text.name, Sample(control.null_text(written, "words in line", run.rng).lines, pages[: len(short)]))
+                run.candidate("null words in line", text.name, Sample(control.null_text(written, "words in line", run.stream("null words in line", text.name)).lines, pages[: len(short)]))
 
         run.candidate("latin letters raw", text.name, letters_sample(raw, layout, layout_long, full))
         run.candidate("latin letters 17", text.name, letters_sample(folded, layout, layout_long, full))
@@ -212,7 +257,7 @@ def main(argv: list[str] | None = None) -> control.Control:
     verdict = run.verdict()
     print(run.report(verdict))
     print(summary(run))
-    return run
+    return run, verdict, banner
 
 
 def measure(sample: Sample, rng: random.Random) -> dict[str, float]:

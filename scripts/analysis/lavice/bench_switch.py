@@ -52,6 +52,10 @@ Checks per measure: its plant median z >= 3; plant neg and dealt z >= 3 in at mo
 
 What is merged: nothing beyond the canon (all alternatives, `sh` with y); `p` / `f` apart; the a family one unit.
 
+Changes   30 Oct 2026 (battery, phase 3a): the hands, the plants' shim and f66r from the battery's setting
+          (transcription and alphabet; rs_hook beside from the same); every row draws its null from its own stream
+          (box.control streams="row"); the plants and the dealt texts keep their seeds per hand and replicate.
+
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/lavice/bench_switch.py > bench_switch_run.txt
 """
 
@@ -69,6 +73,7 @@ from box.wheel import machine_spaces
 from box.wheel import icount
 
 from box import report
+from box import result
 from box import control
 from box import sources
 from box import wheel
@@ -77,6 +82,7 @@ from dataclasses import field
 from dataclasses import dataclass
 from box.control.plant import scribe
 
+COST = "heavy"
 SEED = 2741
 HANDS = ("1", "2", "3")
 READINGS = ("mark", "canon")
@@ -174,9 +180,9 @@ def manuscript_text(text, name: str) -> Text:
     return Text(name, pages)
 
 
-def f66r_text(alphabet=sources.CANON) -> Text:
+def f66r_text(setting: sources.Sources = sources.using()) -> Text:
     """The text lines of f66r in the order of his paper blocks (box.sources.f66r.blocks(by="paper"))."""
-    page = list(sources.page("f66r", alphabet=alphabet))[0]
+    page = list(setting.page("f66r"))[0]
     by_locus = {line[0].locus: line for paragraph in page.paragraphs for line in paragraph if line}
     lines = [[word_of(w) for w in by_locus[locus]] for block in sources.f66r.blocks(by="paper") for locus in block.lines if locus in by_locus]
     return Text("f66r", [("f66r", lines)])
@@ -425,6 +431,7 @@ def rule_of(reading: str, rule: str) -> control.Rule:
         power=control.Power(effect="excess", sd="sd", reference="plant", share=0.5),
         show=SHOW,
         prediction=f"({reading} {rule}) {what}, bench read as {'its letter (the e as a mark)' if reading == 'mark' else 'e X e (canon)'}\n{PREDICTION}",
+        changes=__doc__.split("Changes   ")[1].split("\n\nRun from")[0],
     )
 
 
@@ -612,13 +619,52 @@ def main() -> None:
     if args.probe:
         probe()
         return
+    measure_all(sources.using())
+
+
+MAIN = ("mark", "24")
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: z per hand of every reading and rule; the verdict of his precise variant (mark 24)."""
+    runs, verdicts, banner = measure_all(setting)
+    numbers = []
+    for (reading, rule), control_run in runs.items():
+        for h in HANDS:
+            numbers += [
+                result.Number(f"{reading} {rule} z {h}", result.row_value(control_run, f"hand {h}", "z"), "", f"z, lavice na přepnutí ({reading} {rule}), ruka {h}"),
+                result.Number(f"{reading} {rule} rate {h}", result.row_value(control_run, f"hand {h}", "rate"), "", f"podíl lavic na přepnutí ({reading} {rule}), ruka {h}"),
+            ]
+
+    def zs(key: tuple[str, str], stat: str = "z") -> str:
+        return " / ".join(result.czech(result.row_value(runs[key], f"hand {h}", stat)) for h in HANDS)
+
+    failed = [" ".join(key) for key, v in verdicts.items() if v.failed]
+    plant_z = result.row_value(runs[MAIN], "plant", "z")
+    return result.Result(
+        name="bench_switch",
+        title="Lavice na přepnutí prstence",
+        question="Stojí lavice tam, kde se ve slově mění prstenec kola (obecně, nebo při vstupu na prstenec 2 / 4), víc než nula?",
+        sentence=f"Přesná varianta (mark 24) z {zs(MAIN)} (ruce 1 / 2 / 3), obecná (mark any) z {zs(('mark', 'any'))}; podíl lavic na přepnutí {zs(('mark', 'any'), 'rate')} proti nule {zs(('mark', 'any'), 'null mean')}; kanonické čtení any z {zs(('canon', 'any'))}.",
+        numbers=tuple(numbers),
+        null=f"lavice rozdané mezi místa téže stránky a třídy ({NULL_DRAWS} losů)",
+        check=result.Check(not verdicts[MAIN].failed, f"zasazené lavice na přepnutí mají vyjít z ≥ 3 (mark 24 medián z {result.czech(plant_z)}), lavice na náhodných místech a rozdané ne; neprošla u {', '.join(failed) or 'žádné'} ze {len(verdicts)} registrací", (result.Number("mark 24 plant z", plant_z, "", "z zasazeného textu (mark 24)"),)),
+        verdict=result.from_control("control failed" if verdicts[MAIN].failed else verdicts[MAIN].word),
+        facts=("I241",),
+        reads="jednotky abecedy kola se všemi čteními (lavice jako znak nebo e X e), text odstavců po rukou; f66r v blocích jeho papírového čtení vedle; vedle háček r/s",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources) -> tuple[dict, dict, str]:
     started = time.time()
-    raw = {h: sources.pages(hands=h) for h in HANDS}
-    raw_rs = {h: sources.pages(hands=h, alphabet=sources.RS_HOOK) for h in HANDS}
-    runs = {(r, u): control.Control(f"bench_switch {r} {u}", rule_of(r, u), measure_for(u), SEED + 10 * READINGS.index(r) + RULES.index(u), None, __file__) for r in READINGS for u in RULES}
+    raw = {h: setting.pages(hands=h) for h in HANDS}
+    raw_rs = {h: setting.hooked().pages(hands=h) for h in HANDS}
+    runs = {(r, u): control.Control(f"bench_switch {r} {u}", rule_of(r, u), measure_for(u), SEED + 10 * READINGS.index(r) + RULES.index(u), None, __file__, alphabet=setting.alphabet, streams="row") for r in READINGS for u in RULES}
+    banner = sources.banner(*raw.values())
     first = True
     for run in runs.values():
-        print(("" if first else "\n") + run.header(*([sources.banner(*raw.values())] if first else [])))
+        print(("" if first else "\n") + run.header(*([banner] if first else [])))
         first = False
     sys.stdout.flush()
     progress = report.Progress(report.job_name(), total=len(HANDS) * (2 + REPLICATES * 2 * (len(READINGS) * len(RULES) + len(READINGS))) + 2, part="bench_switch")
@@ -644,7 +690,7 @@ def main() -> None:
             d = tables[(h, reading)]
             print(f"  hand {h} {reading}: words {d.words}, placed {d.placed}, benches {d.benches_all}, sites kept {len(d.label)} (benches {int(d.label.sum())})  [{time.time() - started:.0f} s]", flush=True)
             progress.advance(1, f"hand {h} {reading}")
-    f66r = f66r_text()
+    f66r = f66r_text(setting)
     for reading in READINGS:
         data = sites_table(f66r, reading, chain, keep_examples=4)
         tables[("f66r", reading)] = data
@@ -692,6 +738,7 @@ def main() -> None:
         print(f"  {' '.join(key)}: {'under resolution (checks failed: ' + ', '.join(v.failed) + ')' if v.failed else v.word}  {words}")
     print(f"  [{time.time() - started:.0f} s]")
     progress.finish()
+    return runs, verdicts, banner
 
 
 def parse_args() -> argparse.Namespace:

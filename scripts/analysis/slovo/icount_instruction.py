@@ -75,6 +75,11 @@ Part 4: tokens and placements printed in the wheel's letters (the a family one s
 What is merged: nothing beyond the canon (box.sources readings, every alternative); i runs 1-3; the a family's form
 put back to aiin / aiir only to place the anchor.
 
+Changes   30 Oct 2026 (battery, phase 3a): the hands from the battery's setting (transcription and alphabet); every row
+          draws its null from its own stream (box.control streams="row"), as do the plants of E (e_state.controls),
+          the plants of K (per candidate, unit and replicate) and the descriptive J (per hand); the wheel's plants and
+          the shuffled texts keep their seeds per hand and replicate.
+
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/icount_instruction.py > icount_instruction_run.txt
 """
 
@@ -92,6 +97,7 @@ from box.plaintext import latin17
 from box.wheel import machine_spaces
 
 from box import report
+from box import result
 from box import control
 from box import sources
 from collections import Counter
@@ -105,7 +111,9 @@ from box.wheel.icount import groups
 from box.wheel.icount import within
 from box.wheel.icount import plug_in_mi
 
+COST = "heavy"
 SEED = 2651
+BATTERY_CHANGES = __doc__.split("Changes   ")[1].split("\n\nRun from")[0]
 HANDS = ("1", "2", "3")
 FAMILY = re.compile(r"a(i{1,3})([nr])")
 FAMILY_RS = re.compile(r"a(i{1,3})([nrs])")
@@ -182,6 +190,7 @@ def e_rule() -> control.Rule:
         power=control.Power(effect="excess", sd="sd", reference="page 0.2", share=0.5),
         show=e_state.SHOW,
         prediction=f"(E) the ending n / r by the page | stem and number of i\n{PREDICTION}",
+        changes=BATTERY_CHANGES,
     )
 
 
@@ -300,6 +309,7 @@ def k_rule() -> control.Rule:
         power=control.Power(effect="excess", sd="sd", reference="one knob 0.4", share=0.5),
         show=SHOW_K,
         prediction=f"(K) the number of i and the ending move together over the pages\n{PREDICTION}",
+        changes=BATTERY_CHANGES,
     )
 
 
@@ -416,6 +426,7 @@ def two_rule(name: str, plant: str, what: str) -> control.Rule:
         power=control.Power(effect="excess", sd="sd", reference=plant, share=0.5),
         show=SHOW2,
         prediction=f"({name}) {what}\n{PREDICTION}",
+        changes=BATTERY_CHANGES,
     )
 
 
@@ -551,19 +562,57 @@ def main() -> None:
     if args.probe:
         probe()
         return
+    measure_all(sources.using())
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: E (ending by the page), K (i and ending together), step and ring per hand; the verdict of E."""
+    runs, verdicts, banner = measure_all(setting)
+    numbers = []
+    for key, label in (("E", "koncovka po stránkách"), ("step", "posun mod 17 podle počtu `i`"), ("ring", "prstenec dalšího slova podle počtu `i`")):
+        for h in HANDS:
+            numbers.append(result.Number(f"{key} z {h}", result.row_value(runs[key], f"hand {h}", "z"), "", f"z, {label}, ruka {h}"))
+    for unit in K_UNITS:
+        said = unit.replace("hands", "ruce").replace("hand", "ruka")
+        numbers += [
+            result.Number(f"K r {unit}", result.row_value(runs["K"], unit, "r"), "", f"r posunu počtu `i` a koncovky po stránkách, {said}"),
+            result.Number(f"K z {unit}", result.row_value(runs["K"], unit, "z"), "", f"z, {said}"),
+        ]
+
+    def zs(key: str) -> str:
+        return " / ".join(result.czech(result.row_value(runs[key], f"hand {h}", "z")) for h in HANDS)
+
+    failed = [key for key, v in verdicts.items() if v.failed]
+    return result.Result(
+        name="icount_instruction",
+        title="Počet `i` jako instrukce",
+        question="Mění se koncovka `n` / `r` rodiny `a` se stránkou (konfigurace kola), jde s počtem `i` jedním nastavením, a určuje počet `i` krok nebo prstenec dalšího slova na kole?",
+        sentence=f"Koncovka po stránkách z {zs('E')} (ruce 1 / 2 / 3); počet `i` a koncovka spolu ruce 2+3 r {result.czech(result.row_value(runs['K'], 'hands 2+3', 'r'))} (z {result.czech(result.row_value(runs['K'], 'hands 2+3', 'z'))}); prstenec dalšího slova z {zs('ring')}; posun mod 17 z {zs('step')}.",
+        numbers=tuple(numbers),
+        null="stránky zamíchané uvnitř kmene a počtu `i` (E), posuny zamíchané mezi stránkami (K), počty `i` zamíchané uvnitř vrstev (step, ring)",
+        check=result.Check(not verdicts["E"].failed, f"každá registrace má svůj zasazený text; neprošla u {', '.join(failed) or 'žádné'} ze {len(verdicts)} (verdikt je E)", tuple(result.Number(f"{key} control", float(not v.failed), "", f"kontrola {key} prošla") for key, v in verdicts.items())),
+        verdict=result.from_control("control failed" if verdicts["E"].failed else verdicts["E"].word),
+        facts=("I239", "I240"),
+        reads="zapsané EVA pro rodinu `a` (počet `i`, koncovka), jednotky abecedy kola se všemi čteními pro umístění na kole; text odstavců po rukou; vedle háček r/s",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources) -> tuple[dict, dict, str]:
     started = time.time()
     progress = report.Progress(report.job_name(), total=3 + 3 * 4 * REPLICATES + 3, part="icount")
-    texts = {h: sources.pages(hands=h) for h in HANDS}
+    texts = {h: setting.pages(hands=h) for h in HANDS}
     tokens = {h: tokens_of(t) for h, t in texts.items()}
     tokens_rs = {h: tokens_of(t, rs_hook=True) for h, t in texts.items()}
 
     runs = {
-        "E": control.Control("icount_instruction E", e_rule(), e_state.measure, SEED, None, __file__),
-        "K": control.Control("icount_instruction K", k_rule(), measure_k, SEED + 1, None, __file__),
-        "step": control.Control("icount_instruction step", two_rule("S_step", "plant step", "I(number of i; delta to the next word)"), measure_step, SEED + 2, None, __file__),
-        "ring": control.Control("icount_instruction ring", two_rule("S_ring", "plant ring", "I(number of i; rings of the next word)"), measure_ring, SEED + 3, None, __file__),
+        "E": control.Control("icount_instruction E", e_rule(), e_state.measure, SEED, None, __file__, alphabet=setting.alphabet, streams="row"),
+        "K": control.Control("icount_instruction K", k_rule(), measure_k, SEED + 1, None, __file__, alphabet=setting.alphabet, streams="row"),
+        "step": control.Control("icount_instruction step", two_rule("S_step", "plant step", "I(number of i; delta to the next word)"), measure_step, SEED + 2, None, __file__, alphabet=setting.alphabet, streams="row"),
+        "ring": control.Control("icount_instruction ring", two_rule("S_ring", "plant ring", "I(number of i; rings of the next word)"), measure_ring, SEED + 3, None, __file__, alphabet=setting.alphabet, streams="row"),
     }
-    print(runs["E"].header(sources.banner(*texts.values())))
+    banner = sources.banner(*texts.values())
+    print(runs["E"].header(banner))
     for key in ("K", "step", "ring"):
         print("\n" + runs[key].header())
     sys.stdout.flush()
@@ -589,14 +638,14 @@ def main() -> None:
     for unit, members in K_UNITS.items():
         for k in range(REPLICATES):
             for candidate in K_CANDIDATES:
-                runs["K"].candidate(candidate, f"{unit} #{k}", [k_plant(joint[h], candidate, runs["K"].rng) for h in members])
+                plant_rng = runs["K"].stream("plant", candidate, unit, k)
+                runs["K"].candidate(candidate, f"{unit} #{k}", [k_plant(joint[h], candidate, plant_rng) for h in members])
     progress.advance(1, "part 1 controls")
     print(f"  part 1 [{time.time() - started:.0f} s]", file=sys.stderr, flush=True)
 
     print("J (descriptive, no verdict): within-page tie of i and the ending; N1 = i permuted inside the page, N2 = pages permuted inside the stem")
-    jrng = random.Random(SEED + 9)
     for h in HANDS:
-        print(describe_j(f"hand {h}", joint[h], jrng))
+        print(describe_j(f"hand {h}", joint[h], runs["E"].stream("J", h)))
 
     print("\n" + "=" * 110 + "\nPART 2, 3: the wheel (box.wheel, discs 12|34, thread, <= 2 pieces of one line, fewest pieces)")
     fit = Fit()
@@ -650,6 +699,7 @@ def main() -> None:
         print(f"  {key}: {'under resolution (checks failed: ' + ', '.join(v.failed) + ')' if v.failed else v.word}  {words}")
     print(f"  [{time.time() - started:.0f} s]")
     progress.finish()
+    return runs, verdicts, banner
 
 
 def parse_args() -> argparse.Namespace:

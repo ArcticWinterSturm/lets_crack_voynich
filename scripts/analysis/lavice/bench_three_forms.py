@@ -56,6 +56,10 @@ Control  box.control, free flow, on the hand's own words: the base text = the fo
          find "page" (0.2 and 0.4) and not "cont"; (b) must find "nbr 0.4" and neither "page" nor "cont".
 What is merged   bench orders (a bench is one glyph); the four signs apart (k t p f in the key); numbers of e as they
          stand; r and s apart (pooled only in the rs_hook row).
+Changes   30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription); the forms are the written
+          EVA form, so the battery leaves the analysis out under another alphabet profile (the neighbours' distances
+          read the units, a side half); every row, its null and the plants of every text from their own stream
+          (box.control streams="row"; before, one stream per registration through the rows in their order).
 
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/lavice/bench_three_forms.py > bench_three_forms_run.txt
 """
@@ -71,13 +75,17 @@ from box.control import page_value
 from box.control import information
 from analysis.lavice import bench_neighbours as bn
 
+from box import result
 from box import control
 from box import sources
 from collections import Counter
 from dataclasses import dataclass, replace
 from analysis.lavice.neighbour_wheel_steps import NEAR, pair_distance
 
+COST = "heavy"
+ALPHABET_AWARE = False
 SEED = 26102620
+BATTERY_CHANGES = __doc__.split("Changes   ")[1].split("\n\nRun from")[0]
 HANDS = ("1", "2", "3")
 REPLICATES = 4
 STRENGTHS = (0.2, 0.4)
@@ -228,8 +236,8 @@ def plume_shapes(written: str, signs: str = "s") -> list[Shape]:
     return out
 
 
-def hand_text(hand: str):
-    return sources.pages(hands=hand)
+def hand_text(hand: str, setting: sources.Sources = sources.using()):
+    return setting.pages(hands=hand)
 
 
 def neighbours_of(text) -> tuple[list[tuple[str, str, str, str | None, str | None]], dict[str, tuple]]:
@@ -563,6 +571,7 @@ def page_rule(stat: str, prediction: str) -> control.Rule:
         power=control.Power(effect=stat, sd="one", reference="page 0.2", share=0.5) if z_scale else control.Power(effect="excess", sd="sd", reference="page 0.2", share=0.5),
         show=("tokens", "kept", "words", "excess", "z", "normed", "cross", "cross_z"),
         prediction=prediction,
+        changes=BATTERY_CHANGES,
     )
 
 
@@ -578,7 +587,7 @@ def neighbour_rule(stat: str, prediction: str) -> control.Rule:
         power=control.Power(effect=f"{label}excess", sd=f"{label}sd", reference="nbr 0.4", share=0.5),
         show=("tokens", "kept", "words", "pairs", f"{label}value", f"{label}excess", stat),
         prediction=prediction,
-        changes=NEIGHBOUR_CHANGES,
+        changes=f"{NEIGHBOUR_CHANGES}\n{BATTERY_CHANGES}",
     )
 
 
@@ -586,15 +595,16 @@ FAMILIES = ("high", "plume")
 NEIGHBOUR_KEYS = ("b near", "b same")
 
 
-def controls() -> dict[tuple[str, str], control.Control]:
+def controls(setting: sources.Sources = sources.using()) -> dict[tuple[str, str], control.Control]:
+    made = {"alphabet": setting.alphabet, "streams": "row"}
     out = {}
     for k, family in enumerate(FAMILIES):
         what = "ckhy / kchy / keey (high signs)" if family == "high" else "sh / s+ee / ee+s / ese"
         first = PREDICTION if family == "high" else "see the high family's (a)"
-        out[(family, "a")] = control.Control(f"bench_three_forms {family} (a) form | word against the page, MI: {what}", page_rule("z", first), page_measure, SEED + 10 * k, None, __file__)
-        out[(family, "a'")] = control.Control(f"bench_three_forms {family} (a') the same, cross-word correlation of the page", page_rule("cross_z", "see the high family's (a)"), page_measure, SEED + 10 * k + 1, None, __file__)
-        out[(family, "b near")] = control.Control(f"bench_three_forms {family} (b near) the neighbours of the forms against each other, near = distance <= {NEAR}, page held", neighbour_rule("z", "see the high family's (a)"), neighbour_measure, SEED + 10 * k + 2, None, __file__)
-        out[(family, "b same")] = control.Control(f"bench_three_forms {family} (b same) the same with the neighbour itself (distance 0), page held", neighbour_rule("same z", "see the high family's (a)"), neighbour_measure, SEED + 10 * k + 3, None, __file__)
+        out[(family, "a")] = control.Control(f"bench_three_forms {family} (a) form | word against the page, MI: {what}", page_rule("z", first), page_measure, SEED + 10 * k, None, __file__, **made)
+        out[(family, "a'")] = control.Control(f"bench_three_forms {family} (a') the same, cross-word correlation of the page", page_rule("cross_z", "see the high family's (a)"), page_measure, SEED + 10 * k + 1, None, __file__, **made)
+        out[(family, "b near")] = control.Control(f"bench_three_forms {family} (b near) the neighbours of the forms against each other, near = distance <= {NEAR}, page held", neighbour_rule("z", "see the high family's (a)"), neighbour_measure, SEED + 10 * k + 2, None, __file__, **made)
+        out[(family, "b same")] = control.Control(f"bench_three_forms {family} (b same) the same with the neighbour itself (distance 0), page held", neighbour_rule("same z", "see the high family's (a)"), neighbour_measure, SEED + 10 * k + 3, None, __file__, **made)
     return out
 
 
@@ -611,8 +621,8 @@ class HandData:
     beside: dict[str, dict[str, list[Token]]]
 
 
-def hand_data(hand: str) -> HandData:
-    words, readings = neighbours_of(hand_text(hand))
+def hand_data(hand: str, setting: sources.Sources = sources.using()) -> HandData:
+    words, readings = neighbours_of(hand_text(hand, setting))
     high = with_two_forms(high_tokens(words))
     plume = with_two_forms(plume_tokens(words, "s"))
     beside = {
@@ -641,14 +651,47 @@ def describe(data: HandData) -> None:
 
 
 def main() -> None:
-    runs = controls()
-    texts = [hand_text(h) for h in HANDS]
+    measure_all(sources.using())
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: (a') and (a) per hand of both families, the pairs and the e-count reference, the neighbours; the registered reading."""
+    runs, verdicts, banner, words = measure_all(setting)
+    numbers = []
+    rows = [("high", "a'", "", "cross_z", "korelace stránky, vysoké znaky"), ("high", "a", "", "z", "MI podoby se stránkou při slovu"), ("high", "a'", " ch | ee", "cross_z", "`ch` proti `ee`"), ("high", "a'", " bench | ee", "cross_z", "lavice proti `ee`"), ("high", "a'", " e count (reference)", "cross_z", "reference: počet `e`"), ("high", "b same", "", "same z", "týž soused"), ("plume", "a'", "", "cross_z", "korelace stránky, `sh`")]
+    for family, key, suffix, stat, label in rows:
+        for h in HANDS:
+            numbers.append(result.Number(f"{family} {key}{suffix} {stat} {h}", result.row_value(runs[(family, key)], f"hand {h}{suffix}", stat), "", f"z, {label}, ruka {h}"))
+
+    def zs(family: str, key: str, suffix: str, stat: str) -> str:
+        return " / ".join(result.czech(result.row_value(runs[(family, key)], f"hand {h}{suffix}", stat)) for h in HANDS)
+
+    failed = [f"{family} {key}" for (family, key), v in verdicts.items() if v.failed]
+    return result.Result(
+        name="bench_three_forms",
+        title="Tři podoby `ckhy` / `kchy` / `keey`",
+        question="Jsou podoby lavice, spojeného `ch` a rozepsaného `ee` u téhož jádra různá slova (jiné rozdělení po stránkách, jiní sousedé), nebo jedno slovo?",
+        sentence=f"Korelace stránky podob vysokého znaku z {zs('high', "a'", '', 'cross_z')} (ruce 1 / 2 / 3), `ch` proti `ee` {zs('high', "a'", ' ch | ee', 'cross_z')}, lavice proti `ee` {zs('high', "a'", ' bench | ee', 'cross_z')}, reference počet `e` {zs('high', "a'", ' e count (reference)', 'cross_z')}; týž soused z {zs('high', 'b same', '', 'same z')}; `sh` z {zs('plume', "a'", '', 'cross_z')}.",
+        numbers=tuple(numbers),
+        null=f"stránky zamíchané mezi tokeny téhož slova ({PAGE_DRAWS} losů), sousedé zamíchaní uvnitř stránky ({NEIGHBOUR_DRAWS} losů)",
+        check=result.Check(not verdicts[("high", "a'")].failed, f"zasazená stránka 0,2 a 0,4 musí vyjít, pokračování ne; sousedé zasazení 0,4; kontrola neprošla u {', '.join(failed) or 'žádné'} z {len(verdicts)} registrací (rozhoduje registrované čtení: různá slova {words['high']}, `sh` {words['plume']})", (result.Number("failed registrations", len(failed), "", "registrací s neprošlou kontrolou"),)),
+        verdict=result.from_control(words["high"]),
+        facts=("I221",),
+        reads="zapsané EVA hlavní podoby slova (podoba lavice / `ch` / `ee`; profil abecedy se neuplatní), čtení jednotek jen pro vzdálenost sousedů; text odstavců po rukou",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources) -> tuple[dict, dict, str, dict]:
+    runs = controls(setting)
+    texts = [hand_text(h, setting) for h in HANDS]
+    banner = sources.banner(*texts)
     first = True
     for run in runs.values():
-        print(run.header(sources.banner(*texts)) if first else run.header())
+        print(run.header(banner) if first else run.header())
         first = False
 
-    hands = [hand_data(h) for h in HANDS]
+    hands = [hand_data(h, setting) for h in HANDS]
     print("\n" + "=" * 110 + "\nTHE FORMS IN THE MANUSCRIPT (words = (prefix, sign, number of e, continuation); plume (prefix, number of e, continuation))")
     for data in hands:
         describe(data)
@@ -674,10 +717,9 @@ def main() -> None:
     for data in hands:
         for family in FAMILIES:
             tokens = data.families[family]
-            rng = runs[(family, "a")].rng
             for k in range(REPLICATES):
                 text = f"{data.name} #{k}"
-                for label, planted in candidates(tokens, rng).items():
+                for label, planted in candidates(tokens, runs[(family, "a")].stream("controls", text)).items():
                     runs[(family, "a")].candidate(label, text, planted)
                     runs[(family, "a'")].candidate(label, text, planted)
                     moved = blocks_of(planted, data.readings) if label.startswith("nbr") else blocks[(data.name, family)]
@@ -692,6 +734,8 @@ def main() -> None:
     print("\n" + "=" * 110 + "\nREADING (the rule of the header)")
     for line in reading(verdicts):
         print("  " + line)
+    words = {family: family_reading(verdicts, family)[0] for family in FAMILIES}
+    return runs, verdicts, banner, words
 
 
 def family_reading(verdicts: dict, family: str) -> tuple[str, list[str]]:

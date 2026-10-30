@@ -79,6 +79,7 @@ from box.language import word_classes
 from box.language import e_state
 from box.language import link_bound
 
+from box import result
 from box import control
 from box import report
 from box import sources
@@ -87,6 +88,8 @@ from collections import Counter
 from dataclasses import dataclass
 from self_citation import self_citation_text
 
+COST = "heavy"
+ALPHABET_AWARE = False
 SEED = 2630
 SIZE = 10_000
 READ = 30_000
@@ -588,11 +591,11 @@ Decision (fixed before the run): a layer is the "first peeled layer" when its ch
   'no' where the units say 'no' (power >= 0.8), 'under resolution' where they say 'weak' or the control failed."""
 
 
-def hand_texts(alphabet: sources.Alphabet = sources.CANON) -> tuple[dict[str, control.Written], list]:
+def hand_texts(setting: sources.Sources = sources.using()) -> tuple[dict[str, control.Written], list]:
     """The hands as lines of written words (first SIZE tokens), with pages and paragraphs, and their texts for the banner."""
     out, texts = {}, []
     for hand in HANDS:
-        text = sources.pages(hands=hand, layers=("noise",), alphabet=alphabet)
+        text = setting.pages(hands=hand, layers=("noise",))
         texts.append(text)
         lines, pages, paragraphs = [], [], []
         for page in text:
@@ -690,36 +693,67 @@ def wheel_alphabet(token: Symbols) -> str:
 
 
 def main(argv: list[str] | None = None) -> None:
-    args = parse_args(argv)
+    measure_all(sources.using(), parse_args(argv).stride)
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: jump z per layer and hand; the registered decision (the earliest layer that peels) as the verdict."""
+    runs, verdicts, peeled = measure_all(setting, 1)
+    numbers = []
+    for layer in LAYERS:
+        for h in HANDS:
+            numbers.append(result.Number(f"{layer} jump z {h}", result.row_value(runs[layer], f"hand {h}", "jump z"), "", f"z skoku vazby po sloupnutí {layer}, ruka {h}"))
+    failed = [layer for layer, v in verdicts.items() if v.failed]
+    word = "control failed" if len(failed) == len(LAYERS) else "holds" if peeled else "no" if all(sum(u.word == "no" for u in v.units) >= 2 for layer, v in verdicts.items() if layer not in failed) else "undecided"
+
+    def zs(layer: str) -> str:
+        return " / ".join(result.czech(result.row_value(runs[layer], f"hand {h}", "jump z")) for h in HANDS)
+
+    return result.Result(
+        name="peel_page_layer",
+        title="Sloupnutí vrstvy stránky",
+        question="Vrátí sloupnutí vrstvy, která se mění se stránkou (běhy `e`, počet `i`, podoby, rámy), vazbu mezi slovy, jakou má šifra s pevným stavem?",
+        sentence="z skoku vazby po sloupnutí (ruce 1 / 2 / 3): " + "; ".join(f"{layer} {zs(layer)}" for layer in LAYERS) + f". Registrované rozhodnutí: první sloupnutá vrstva {peeled or 'žádná'}.",
+        numbers=tuple(numbers),
+        null=f"slova zamíchaná v řádku ({DRAWS} losů)",
+        check=result.Check(len(failed) < len(LAYERS), f"latina šifrovaná s pevným stavem a oblečená vrstvou musí skok ukázat, zamíchaná písmena, obsah `e`, Timm a zamíchaná slova ne; kontrola neprošla u {', '.join(failed) or 'žádné'} z {len(LAYERS)} vrstev", tuple(result.Number(f"{layer} control", float(not verdicts[layer].failed), "", f"kontrola vrstvy {layer} prošla") for layer in LAYERS)),
+        verdict=result.from_control(word),
+        facts=("I226",),
+        reads="zapsané EVA hlavní podoby slova, 10 000 tokenů na ruku, vrstva noise (profil abecedy se neuplatní); latina z box.sources.corpora",
+        banner=sources.banner(*hand_texts(setting)[1]),
+    )
+
+
+def measure_all(setting: sources.Sources, stride: int) -> tuple[dict, dict, str]:
     word_classes.K = BROWN_K  # exchange() reads the module's K
-    hands, texts = hand_texts()
+    hands, texts = hand_texts(setting)
     hooked = {f"{name} rs_hook": hand for name, hand in hands.items()}
     shape = hands[SHAPE]
     inventory = Inventory.of([w for line in shape.lines for w in line])
-    runs = {layer: control.Control(f"peel_page_layer {layer}", rule(layer, PREDICTION, CHANGES), measure, SEED + k, None, __file__) for k, layer in enumerate(LAYERS)}
+    runs = {layer: control.Control(f"peel_page_layer {layer}", rule(layer, PREDICTION, CHANGES), measure, SEED + k, None, __file__, alphabet=setting.alphabet, streams="row") for k, layer in enumerate(LAYERS)}
     print(sources.banner(*texts))
     for run in runs.values():
         print(run.header())
     print(f"\ntokens per row {SIZE:,}; shape {SHAPE} ({len(shape.lines)} lines, {len(set(shape.pages))} pages); shares {SHARE}")
     print(f"hand 2 inventory: i runs {dict(inventory.i_runs)}; e runs {dict(inventory.e_runs)}; forms {dict(inventory.forms)}; k/t {dict(inventory.kt)}; p/f {dict(inventory.pf)}; e marks per gap {inventory.insert:.3f}; frame pairs {len(inventory.frames_any)} ({len(inventory.frames_plain)} without e)")
 
-    latin = sources.corpora.texts("latin")[:: args.stride]
+    latin = sources.corpora.texts("latin")[::stride]
     layout = control.lay_out(SIZE, shape)
     hand_vocabulary = Counter(w for line in shape.lines for w in line)
     per_layer = 4 * len(latin) + 1 + 3 * len(hands)
     progress = report.Progress(report.job_name(), total=len(LAYERS) * per_layer, part="layer", unit="row")
     calibration = []
     for k, (layer, run) in enumerate(runs.items(), 1):
-        rng = run.rng
         base_vocabulary = Counter(peel(parse(w), layer) for line in shape.lines for w in line)
         for t, text in enumerate(latin):
+            rng = run.stream("text", text.name)
             letters = latin_letters(text.name)
             pools = link_bound.deal(base_vocabulary, link_bound.ROW_PLACES, "hand", rng)
             machine = Machine(layer, inventory, SHARE, rng)
             lines, pages = encipher(letters, layout, pools, Writer(rng, machine))
             run.candidate("machine", text.name, Sample(lines, pages, layer, brown=t < BROWN_TEXTS))
             if t < BROWN_TEXTS and layer in ("L1", "L2", "L3", "D"):
-                calibration.append((layer, text.name, *strength(lines, pages, run.side_rng)))
+                calibration.append((layer, text.name, *strength(lines, pages, run.stream("calibration", text.name))))
             base_lines, _ = encipher(letters, layout, pools, Writer(rng))
             run.candidate("base", text.name, Sample(base_lines, pages, layer))
             shuffled = letters[:]
@@ -734,10 +768,10 @@ def main(argv: list[str] | None = None) -> None:
             progress.advance(4, f"{layer} {text.name}", step=(k, len(LAYERS)))
         seed_words = [tuple(w) for line in shape.lines for w in line][:20]
         glyphs = Counter(c for line in shape.lines for w in line for c in w)
-        timm = ["".join(w) for w in self_citation_text(seed_words, glyphs, SIZE, rng)]
+        timm = ["".join(w) for w in self_citation_text(seed_words, glyphs, SIZE, run.stream("timm"))]
         run.candidate("Timm", "self citation", Sample(link_bound.on_lines(timm, layout), [s.page for s in layout], layer))
         for name, hand in hands.items():
-            run.candidate("null words in line", name, Sample(in_line(hand, rng), hand.pages, layer))
+            run.candidate("null words in line", name, Sample(in_line(hand, run.stream("null words in line", name)), hand.pages, layer))
         for name, hand in hands.items():
             run.manuscript(name, Sample(hand.lines, hand.pages, layer, brown=True))
         for name, hand in hooked.items():
@@ -760,7 +794,10 @@ def main(argv: list[str] | None = None) -> None:
     for layer, run in runs.items():
         verdicts[layer] = run.verdict()
         print(run.report(verdicts[layer]))
-    print(decide(runs, verdicts, hands))
+    decision = decide(runs, verdicts, hands)
+    print(decision)
+    peeled = decision.split("first peeled layer: ", 1)[1].split("\n", 1)[0] if "first peeled layer: " in decision else ""
+    return runs, verdicts, peeled
 
 
 def decide(runs: dict, verdicts: dict, hands: dict) -> str:
@@ -808,7 +845,11 @@ of the machine 0.025 / 0.015-0.028 at share 0.3, 0.064-0.076 / 0.077-0.120 at 0.
 0.039 (e) and 0.030 / 0.128 / 0.083 (i) on these 10,000 tokens: e 0.4, i 0.5; form, k/t, p/f, frames and the
 insertion rate of D have no strength in I219 / I220 and take 0.4 like e. (2) A timing probe printed the measure of
 hand 2 at L3 (by mistake, after the prediction above was written): wl in z 12.4, gain +0.053, jump z 3.27, jump != z
-3.57; and of one Latin machine at L3 / L6 / D (jump z 7.0 / 40.2 / 9.2). Nothing else of the manuscript seen."""
+3.57; and of one Latin machine at L3 / L6 / D (jump z 7.0 / 40.2 / 9.2). Nothing else of the manuscript seen.
+30 Oct 2026 (battery, phase 3a): the hands from the battery's setting (transcription; the written EVA form, so the
+alphabet profile does not reach it); every row, its null and the draws of every layer and Latin text (homophones,
+machine, shuffle, Timm, the hands' in-line nulls) from their own stream (box.control streams="row"; before, one
+stream per layer through the texts in their order)."""
 
 
 def parse_args(argv: list[str] | None) -> argparse.Namespace:

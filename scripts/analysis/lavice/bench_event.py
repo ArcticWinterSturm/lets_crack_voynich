@@ -56,6 +56,11 @@ Merges    nothing in the bench or the core beyond bench_shape_page (an sh next t
           and f p apart; r and s apart (rs_hook beside); in (b) the pieces of ring 2, marks and single letters are
           left out (every sign stands on the wheel five times and more), so are the centre and dairal.
 Develop   --develop measures the plants only (no registration, no manuscript): the look the windows were set by.
+Changes   30 Oct 2026 (battery, phase 3a): the text from the battery's setting (its transcription, rs_hook beside from
+          the same); the angles come from the atlas of the written form in its fixed reading, so the battery leaves the
+          analysis out under another alphabet profile; every row, its null and every plant (per plant, replicate and
+          hand) from their own stream (box.control streams="row"; before, one stream for the plants and one per
+          registration through the rows in their order).
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/lavice/bench_event.py > bench_event_run.txt
@@ -69,6 +74,7 @@ import random
 import argparse
 import itertools
 import numpy as np
+from box import result
 from box import control
 from box import sources
 from box.wheel.atlas import RINGS
@@ -82,6 +88,8 @@ from analysis.lavice import bench_neighbours as bench
 from analysis.lavice import bench_shape_page as shape
 from analysis.lavice import neighbour_wheel_steps as steps
 
+COST = "light"
+ALPHABET_AWARE = False
 NAME = "bench_event"
 SEED = 26102031
 SIZE = 10000
@@ -137,10 +145,49 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--develop", action="store_true", help="measure the plants only, no registration, no manuscript")
     args = parser.parse_args()
+    measure_all(sources.using(), args.develop)
 
-    hands = {f"hand {h}": hand_text(h) for h in HANDS}
-    runs = {stat: control.Control(f"{NAME} {stat}", rule_of(stat), measure, SEED + k, None, __file__) for k, stat in enumerate(REGISTERED)}
-    if not args.develop:
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: every registered value on the pooled hands (z), the decision table as the verdict."""
+    runs, verdicts = measure_all(setting, False)
+    numbers = []
+    for stat, control_run in runs.items():
+        numbers.append(result.Number(f"{stat} z", result.row_value(control_run, "hands pooled", f"{stat} z"), "", f"z, {stat}, ruce spojené"))
+        numbers.append(result.Number(f"{stat} plant z", result.row_value(control_run, REGISTERED[stat][0], f"{stat} z"), "", f"z zasazeného textu ({REGISTERED[stat][0]}), {stat}"))
+    alike = runs["alike"]
+    numbers += [
+        result.Number("alike bench", result.row_value(alike, "hands pooled", "alike bench"), "", "podíl skoro stejných sousedů kolem lavice"),
+        result.Number("alike plain", result.row_value(alike, "hands pooled", "alike plain"), "", "podíl skoro stejných sousedů kolem holého znaku"),
+        result.Number("bench triples", result.row_value(alike, "hands pooled", "bench"), "", "trojic s lavicí"),
+    ]
+    failed = [stat for stat, v in verdicts.items() if v.failed]
+    usable = {v.word for stat, v in verdicts.items() if stat not in failed}
+    word = "control failed" if not usable else "holds" if "holds" in usable else "no" if usable == {"no"} else "weak" if "weak" in usable else "undecided"
+
+    def z(stat: str) -> str:
+        return result.czech(result.row_value(runs[stat], "hands pooled", f"{stat} z"))
+
+    return result.Result(
+        name="bench_event",
+        title="Lavice jako událost na kole",
+        question="Otočí se kolo kolem slova s lavicí (o znak, o čtvrtinu, přes střed) nebo přejde na jiný prstenec, proti témuž jádru bez lavice na téže stránce?",
+        sentence=f"Ruce spojené, lavice minus holý znak proti nule: skok o čtvrtinu z {z('quarter')}, přes střed z {z('half')}, otočení o znak z {z('step')}, otočení vůbec (same) z {z('same')}, jiný prstenec z {z('ring')}, podobnost sousedů z {z('alike')}.",
+        numbers=tuple(numbers),
+        null=f"příznak lavice rozdaný uvnitř vrstev (stránka, jádro), {DRAWS} losů",
+        check=result.Check(len(failed) < len(verdicts), f"každá hodnota má svůj zasazený stroj; kontrola neprošla u {', '.join(failed) or 'žádné'} ze {len(verdicts)} (ty jsou pod rozlišením a do verdiktu nejdou)", tuple(result.Number(f"{stat} control", float(not verdicts[stat].failed), "", f"kontrola {stat} prošla") for stat in verdicts)),
+        verdict=result.from_control(word),
+        facts=("I217",),
+        reads="zapsané EVA pro lavici a jádro, úhly z atlasu kola v pevném čtení zapsaného slova (profil abecedy se neuplatní), jednotky abecedy kola pro podobnost sousedů; 10 000 tokenů na ruku (vrstva noise)",
+        banner=sources.banner(*(setting.pages(hands=h, layers=("noise",)) for h in HANDS)),
+    )
+
+
+def measure_all(setting: sources.Sources, develop: bool) -> tuple[dict, dict]:
+    hands = {f"hand {h}": hand_text(h, setting) for h in HANDS}
+    runs = {stat: control.Control(f"{NAME} {stat}", rule_of(stat), measure, SEED + k, None, __file__, alphabet=setting.alphabet, streams="row") for k, stat in enumerate(REGISTERED)}
+    first = next(iter(runs.values()))
+    if not develop:
         banner = sources.banner(*(raw for raw, _ in hands.values()))
         for k, run in enumerate(runs.values()):
             print(run.header(banner) if k == 0 else "\n" + run.header())
@@ -150,25 +197,24 @@ def main() -> None:
     vocabs = {name: Vocab.of(text, angles) for name, (_, text) in hands.items()}
     for name, vocab in vocabs.items():
         print(f"{name}: vocabulary {len(vocab.tokens)} types, {vocab.angled_share:.0%} of the tokens with an angled piece", file=sys.stderr)
-    plant_rng = random.Random(SEED)
     plant_rows: dict[str, list[dict]] = {p: [] for p in PLANTS}
     for plant_name in PLANTS:
         for r in range(REPLICATES):
             triples, misses = [], []
             for name, (_, text) in hands.items():
-                written, missed = plant(text, vocabs[name], plant_name, plant_rng)
+                written, missed = plant(text, vocabs[name], plant_name, first.stream("plant", plant_name, r, name))
                 triples.extend(t for t in triples_of(written, angles, False) if not t.edge)
                 misses.append(f"{missed:.1%}")
             print(f"  {plant_name} #{r + 1}: no covering word in {' / '.join(misses)} of the slots", file=sys.stderr)
-            if args.develop:
+            if develop:
                 plant_rows[plant_name].append(measure(triples, random.Random(r)))
                 continue
             for run in runs.values():
                 run.candidate(plant_name, f"hands pooled #{r + 1}", triples)
 
-    if args.develop:
+    if develop:
         print_development(plant_rows)
-        return
+        return runs, {}
 
     found = {name: (triples_of(text, angles, False), triples_of(text, angles, True)) for name, (_, text) in hands.items()}
     pooled = [t for canon, _ in found.values() for t in canon]
@@ -188,12 +234,13 @@ def main() -> None:
         print(run.report(verdicts[stat]))
     print(describe(runs["alike"]))
     print(reading_of(verdicts))
+    return runs, verdicts
 
 
-def hand_text(hand: str) -> tuple[sources.Text, Text]:
-    """The paragraph text of a hand, the first SIZE tokens cut at whole lines, every word in the canon and with rs_hook."""
-    canon = sources.pages("remotefox", hands=hand, layers=("noise",))
-    hook = sources.pages("remotefox", hands=hand, layers=("noise",), alphabet=sources.RS_HOOK)
+def hand_text(hand: str, setting: sources.Sources = sources.using()) -> tuple[sources.Text, Text]:
+    """The paragraph text of a hand, the first SIZE tokens cut at whole lines, every word in the setting and with rs_hook."""
+    canon = setting.pages(hands=hand, layers=("noise",))
+    hook = setting.hooked().pages(hands=hand, layers=("noise",))
     lines, pages, paragraphs = [], [], []
     left = SIZE
     for paragraph_id, (page, paragraph, paragraph_hook) in enumerate((p, a, b) for p, q in zip(canon, hook) for a, b in zip(p.paragraphs, q.paragraphs)):
@@ -227,7 +274,7 @@ def rule_of(stat: str) -> control.Rule:
         power=control.Power(effect=f"{stat} excess", sd=f"{stat} sd", reference=plant_name, share=0.5),
         show=(stat, f"{stat} excess", f"{stat} z", "bench", "plain", "strata", "angled"),
         prediction=PREDICTION,
-        changes=CHANGES,
+        changes=CHANGES + "\n" + __doc__.split("Changes   ")[1].split("\n\nRun from")[0],
     )
 
 

@@ -44,6 +44,9 @@ Control  box.control, free flow, the T1(b) machine of bench_shape_page on the ma
 What is merged   s / r / d inside sh (one letter S); bench orders (tee / ete / eet: a bench is e K e); numbers of e from
          4 up; nothing else. Beside A: r and s merged in the skeleton (rs_hook, rule 6) and sh read as s + ee
          (canon "see": S -> s).
+Changes   30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription; the written EVA form,
+          so the alphabet profile does not reach it); every row, its null and its plants (box.language.e_state.controls)
+          from their own stream (box.control streams="row"; before, one stream through the rows in their order).
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/e_state_mark.py > e_state_mark_run.txt
@@ -58,6 +61,7 @@ import random
 import argparse
 import numpy as np
 
+from box import result
 from box import control
 from box import sources
 from collections import Counter
@@ -75,6 +79,8 @@ from box.language.e_words import words_of
 from box.language.e_words import rs_merged
 from box.language.e_words import tokens_all
 
+COST = "heavy"
+ALPHABET_AWARE = False
 SEED = 2627
 HANDS = ("1", "2", "3")
 REPLICATES = 4
@@ -184,6 +190,7 @@ def page_rule(holds: str, effect: str, show: tuple[str, ...], what: str) -> cont
         power=control.Power(effect=effect, sd="sd" if effect == "excess" else "cross_sd", reference="page 0.2", share=0.5),
         show=show,
         prediction=f"{what}\n{PREDICTION}",
+        changes=__doc__.split("Changes   ")[1].split("\n\nRun from")[0],
     )
 
 
@@ -198,6 +205,7 @@ def neighbour_rule() -> control.Rule:
         power=control.Power(effect="excess", sd="sd", reference="line 0.4", share=1.0),
         show=SHOW_NEIGHBOURS,
         prediction=f"(d) neighbours beyond the page\n{PREDICTION}",
+        changes=__doc__.split("Changes   ")[1].split("\n\nRun from")[0],
     )
 
 
@@ -218,14 +226,50 @@ def describe(name: str, words: list[Word]) -> None:
 
 def main() -> None:
     parse_args()
-    texts = {f"hand {h}": sources.pages(hands=h) for h in HANDS}
+    measure_all(sources.using())
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: z per hand of A, B, C1-C4 and D; the verdict is the registered decision."""
+    runs, verdicts, banner, fits = measure_all(setting)
+    keys = {"A": ("z", "A celé slovo"), "B": ("cross_z", "B korelace stránky"), "C1": ("z", "C1 u vysokého znaku"), "C2": ("z", "C2 rám slova s vysokým znakem"), "C3": ("z", "C3 slova bez vysokého znaku"), "C4": ("z", "C4 začátek slova"), "D": ("z", "D sousedé")}
+    numbers = []
+    for key, (value, label) in keys.items():
+        for h in HANDS:
+            numbers.append(result.Number(f"{key} z {h}", result.row_value(runs[key], f"hand {h}", value), "", f"z, {label}, ruka {h}"))
+
+    def zs(key: str) -> str:
+        return " / ".join(result.czech(result.row_value(runs[key], f"hand {h}", keys[key][0])) for h in HANDS)
+
+    failed = [key for key, v in verdicts.items() if v.failed]
+    word = "control failed" if "A" in failed else {"state": "holds", "material": "no"}.get(fits, "undecided")
+    page_z = result.row_value(runs["A"], "page 0.2", "z")
+    return result.Result(
+        name="e_state_mark",
+        title="Mění se počet `e` se stránkou všude ve slově?",
+        question="Je počet `e` ve slově vlastnost stránky (konfigurace kola) všude ve slově, nebo jen u vysokého znaku?",
+        sentence=f"I(počet `e`; stránka | kostra) z {zs('A')} (ruce 1 / 2 / 3); korelace stránky z {zs('B')}; u vysokého znaku {zs('C1')}, rám slova s vysokým znakem {zs('C2')}, bez vysokého znaku {zs('C3')}, začátek slova {zs('C4')}; sousedé nad stránku {zs('D')}.",
+        numbers=tuple(numbers),
+        null=f"stránky zamíchané mezi tokeny každé kostry ({NULL_DRAWS} losů); u sousedů počty `e` zamíchané v buňce kostra × stránka × první řádek",
+        check=result.Check("A" not in failed, f"zasazená stránka 0,2 a 0,4 musí vyjít, rozdané hodnoty a kostra 0,4 ne; u sousedů zasazený řádek 0,4 a 0,8 (A: medián z stránky 0,2 {result.czech(page_z)})" + (f"; neprošla v {', '.join(failed)} (ta část je pod rozlišením, registrované rozhodnutí ji nepočítá)." if failed else "; prošla.") + f" Rozhodnutí: {fits}.", (result.Number("A page 0.2 z", page_z, "", "z zasazené stránky 0,2 (A)"), result.Number("failed registrations", len(failed), "", "registrací s neprošlou kontrolou"))),
+        verdict=result.from_control(word),
+        facts=("I219",),
+        reads="zapsané EVA hlavní podoby slova (počet `e`: e 1, ch 2, lavice 2, sh 2; profil abecedy se neuplatní), text odstavců po rukou, slova s ? vynechaná",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources) -> tuple[dict, dict, str, str]:
+    texts = {f"hand {h}": setting.pages(hands=h) for h in HANDS}
+    made = {"alphabet": setting.alphabet, "streams": "row"}
     runs = {
-        "A": control.Control("e_state_mark A", page_rule("z >= 3", "excess", SHOW, "(a) every word: number of e | skeleton"), measure, SEED, None, __file__),
-        "B": control.Control("e_state_mark B", page_rule("cross_z >= 3", "cross_excess", SHOW_CROSS, "(b) every word: cross-word correlation of the page"), measure, SEED + 1, None, __file__),
-        **{part: control.Control(f"e_state_mark {part}", page_rule("z >= 3", "excess", SHOW, f"({part}) {what}"), measure, SEED + 2 + k, None, __file__) for k, (part, what) in enumerate(PARTS.items())},
-        "D": control.Control("e_state_mark D", neighbour_rule(), neighbours, SEED + 9, None, __file__),
+        "A": control.Control("e_state_mark A", page_rule("z >= 3", "excess", SHOW, "(a) every word: number of e | skeleton"), measure, SEED, None, __file__, **made),
+        "B": control.Control("e_state_mark B", page_rule("cross_z >= 3", "cross_excess", SHOW_CROSS, "(b) every word: cross-word correlation of the page"), measure, SEED + 1, None, __file__, **made),
+        **{part: control.Control(f"e_state_mark {part}", page_rule("z >= 3", "excess", SHOW, f"({part}) {what}"), measure, SEED + 2 + k, None, __file__, **made) for k, (part, what) in enumerate(PARTS.items())},
+        "D": control.Control("e_state_mark D", neighbour_rule(), neighbours, SEED + 9, None, __file__, **made),
     }
-    print(runs["A"].header(sources.banner(*texts.values())))
+    banner = sources.banner(*texts.values())
+    print(runs["A"].header(banner))
     for key, run in runs.items():
         if key != "A":
             print("\n" + run.header())
@@ -264,8 +308,11 @@ def main() -> None:
         verdicts[key] = run.verdict()
         print(run.report(verdicts[key]))
     print("\n" + "=" * 110 + "\nDECISION (the rule of the header)")
-    for line in decide(verdicts):
+    lines = decide(verdicts)
+    for line in lines:
         print("  " + line)
+    fits = "state" if "'e is a state mark' fits" in lines[-1] else "material" if "'e is wheel material' fits" in lines[-1] else "neither"
+    return runs, verdicts, banner, fits
 
 
 def words_by_hand(verdict) -> dict[str, str]:

@@ -73,9 +73,11 @@ import statistics
 from dataclasses import dataclass
 from functools import cached_property
 
+from box import result
 from box import control
 from box import sources
 
+COST = "heavy"
 NAME = "neighbour_wheel_steps"
 SEED = 2610
 HANDS = ("1", "2", "3")
@@ -579,13 +581,13 @@ def sector_plant(data: ItemData, rng: random.Random) -> ItemData:
     return ItemData(data.pairs, qo, data.o)
 
 
-def manuscript_docs(alphabet) -> tuple[dict[str, Doc], list]:
+def manuscript_docs(setting: sources.Sources) -> tuple[dict[str, Doc], list]:
     docs, texts = {}, []
     for hand in HANDS:
-        text = sources.pages(hands=hand, layers=("noise",), alphabet=alphabet)
+        text = setting.pages(hands=hand, layers=("noise",))
         texts.append(text)
         docs[f"hand {hand}"] = doc_of_text(f"hand {hand}", text, SIZE)
-    text = sources.page("f66r", alphabet=alphabet)
+    text = setting.page("f66r")
     texts.append(text)
     docs["f66r"] = doc_of_text("f66r", text, None)
     return docs, texts
@@ -624,7 +626,11 @@ differ only through the readings of sh (shedy shedy); (2) H-opposite takes per p
 stand opposite (tied items split evenly) instead of 'some pair opposite', which the tied sources of qokedy (9
 items) and qokeedy (4) decided alone. After the first full run (registered 11:01Z) only post hoc lines were added
 (which source item pairs make H-opposite, the hands without the pairs touching okey or okeey, the e-variant item
-pairs of the wheel); the rules, measures, plants and predictions are as they were."""
+pairs of the wheel); the rules, measures, plants and predictions are as they were.
+30 Oct 2026 (battery, phase 3a): the hands, f66r and the plant's book from the battery's setting (transcription and
+alphabet; rs_hook beside from the same); every row, its null, the book, the plants, the frames, the negatives, the
+side nulls and the synthetic plants from their own streams (box.control streams="row"; before, one stream per
+registration through the rows in their order)."""
 PREDICTION = """\
 plant: z >= 3 in every text (the frame walks on N and O, a repeated word changes by one step); timm, substitution,
 noise and the plant's words dealt across the text: z < 3 in at least 90 % of the texts.
@@ -675,55 +681,105 @@ def framed(plant: control.Plant, book: control.Book, rng: random.Random, walk: b
 
 
 def main() -> None:
+    measure_all(sources.using())
+
+
+UNITS = ("hand 1", "hand 2", "hand 3", "f66r")
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: near share and geo z per unit, H-opposite and H-qo-sector z; the verdict of the main rule."""
+    runs, verdicts, banner = measure_all(setting)
+    main_run = runs["main"]
+    numbers = []
+    for unit in UNITS:
+        name = unit.replace("hand", "ruka")
+        numbers += [
+            result.Number(f"near {unit}", result.row_value(main_run, unit, "near"), "", f"podíl blízkých sousedních dvojic, {name}"),
+            result.Number(f"geo {unit}", result.row_value(main_run, unit, "geo"), "", f"podíl změn po geometrii kola (N + O), {name}"),
+            result.Number(f"geo z {unit}", result.row_value(main_run, unit, "z"), "", f"z geo proti přeházenému kolu, {name}"),
+            result.Number(f"E {unit}", result.row_value(main_run, unit, "E"), "", f"podíl změn e ±1, {name}"),
+            result.Number(f"G {unit}", result.row_value(main_run, unit, "G"), "", f"podíl záměn šibenic, {name}"),
+            result.Number(f"opposite z {unit}", result.row_value(runs["opposite"], unit, "z"), "", f"z, H-naproti, {name}"),
+            result.Number(f"sector z {unit}", result.row_value(runs["sector"], unit, "z"), "", f"z, H-qo ve čtvrtině qokar, {name}"),
+        ]
+
+    def said(key: str, of: str = "main") -> str:
+        return " / ".join(result.czech(result.row_value(runs[of], unit, key)) for unit in UNITS)
+
+    plant_share = statistics.fmean(float(r.values["z"]) >= 3 for r in main_run.rows if r.name == "plant")
+    passed = result.control_passed(verdicts["main"])
+    return result.Result(
+        name="neighbour_wheel_steps",
+        title="Žvatlání jako krok na kole",
+        question="Jsou malé změny mezi skoro stejnými sousedními slovy řádku kroky na kole f57v (sousední nebo protější položka) víc, než dá náhoda?",
+        sentence=f"Blízké sousední dvojice (editační vzdálenost 1 až 2) ruce 1 / 2 / 3 / f66r {said('near')}; podíl změn po geometrii kola {said('geo')} (z proti přeházenému kolu {said('z')}); `e` ±1 {said('E')}, záměna šibenic {said('G')}; H-naproti z {said('z', 'opposite')}, H-qo ve čtvrtině `qokar` z {said('z', 'sector')}.",
+        numbers=tuple(numbers),
+        null=f"kolo s položkami rozdanými znovu ({NULL_WHEELS} kol, u pojmenovaných hypotéz {ITEM_DRAWS})",
+        check=result.Check(passed, f"latina s rámem, který jde po kole krok za krokem, má vyjít se z ≥ 3 aspoň v 0,9 textů (vyšla v {result.czech(plant_share)}), Timm, substituce, šum a rozdaná slova ne" + (", prošla." if passed else ", neprošla."), (result.Number("plant share", plant_share, "", "podíl textů plantu se z ≥ 3"),)),
+        verdict=result.from_control(verdicts["main"].word),
+        facts=("I213",),
+        reads="jednotky abecedy kola se všemi čteními po výskytu, ruce 1, 2, 3 (10 000 tokenů, vrstva noise) a f66r; vedle háček r/s; kniha plantu přes box.control.hands (MDL)",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources) -> tuple[dict, dict, str]:
     started = time.time()
-    hands = control.hands()
-    docs, texts = manuscript_docs(sources.CANON)
-    docs_rs, texts_rs = manuscript_docs(sources.RS_HOOK)
-    run = control.Control(NAME, RULE, measure, SEED, SPEC, __file__)
-    run_opposite = control.Control(f"{NAME}: H-opposite", RULE_OPPOSITE, measure_opposite, SEED + 1, None, __file__)
-    run_sector = control.Control(f"{NAME}: H-qo-sector", RULE_SECTOR, measure_sector, SEED + 2, None, __file__)
-    print(run.header(sources.banner(*hands.values(), *texts, *texts_rs)))
+    hands = control.hands(alphabet=setting.alphabet, reading=setting.transcription)
+    docs, texts = manuscript_docs(setting)
+    docs_rs, texts_rs = manuscript_docs(setting.hooked())
+    made = {"alphabet": setting.alphabet, "streams": "row"}
+    run = control.Control(NAME, RULE, measure, SEED, SPEC, __file__, **made)
+    run_opposite = control.Control(f"{NAME}: H-opposite", RULE_OPPOSITE, measure_opposite, SEED + 1, None, __file__, **made)
+    run_sector = control.Control(f"{NAME}: H-qo-sector", RULE_SECTOR, measure_sector, SEED + 2, None, __file__, **made)
+    banner = sources.banner(*hands.values(), *texts, *texts_rs)
+    print(run.header(banner))
     print(run_opposite.header())
     print(run_sector.header())
     print(wheel_summary())
 
-    book = control.Book.of(hands, run.rng)
+    book = control.Book.of(hands, run.stream("book"))
     side: dict[str, dict] = {}
-    for plant in control.plants(SPEC, book, hands, run.rng):
-        written = {"plant": framed(plant, book, run.rng, True), "timm": framed(plant, book, run.rng, False)}
-        written["substitution"] = control.negative("substitution", plant, book, SPEC, run.rng)
-        written["noise"] = control.negative("noise", plant, book, SPEC, run.rng)
-        written["null words"] = control.null_text(written["plant"], "words", run.rng)
+    for plant in control.plants(SPEC, book, hands, run.stream("plants")):
+        written = {"plant": framed(plant, book, run.stream("plant", plant.name), True), "timm": framed(plant, book, run.stream("timm", plant.name), False)}
+        written["substitution"] = control.negative("substitution", plant, book, SPEC, run.stream("substitution", plant.name))
+        written["noise"] = control.negative("noise", plant, book, SPEC, run.stream("noise", plant.name))
+        written["null words"] = control.null_text(written["plant"], "words", run.stream("null words", plant.name))
         for name, text in written.items():
             run.candidate(name, plant.name, doc_of_written(text))
-        side[f"plant {plant.name}"] = side_nulls(doc_of_written(written["plant"]), run.side_rng)
-        side[f"timm {plant.name}"] = side_nulls(doc_of_written(written["timm"]), run.side_rng)
+        side[f"plant {plant.name}"] = side_nulls(doc_of_written(written["plant"]), run.stream("side", "plant", plant.name))
+        side[f"timm {plant.name}"] = side_nulls(doc_of_written(written["timm"]), run.stream("side", "timm", plant.name))
         print(f"  {plant.name}  [{time.time() - started:.0f} s]", file=sys.stderr, flush=True)
-        run.post_hoc("book words", plant.name, doc_of_written(control.negative("book words", plant, book, SPEC, run.side_rng)))
+        run.post_hoc("book words", plant.name, doc_of_written(control.negative("book words", plant, book, SPEC, run.stream("book words", plant.name))))
 
     for unit, doc in docs.items():
         run.manuscript(unit, doc)
-        side[unit] = side_nulls(doc, run.side_rng)
+        side[unit] = side_nulls(doc, run.stream("side", unit))
         print(f"  {unit}  [{time.time() - started:.0f} s]", file=sys.stderr, flush=True)
     for unit, doc in docs_rs.items():
         run.manuscript(f"{unit} rs_hook", doc, verdict=False)
-    print(run.report())
+    verdict = run.verdict()
+    print(run.report(verdict))
     print(side_table(side))
 
     items = {unit: item_data(doc) for unit, doc in docs.items()}
+    verdicts = {}
     for control_run, plant_of in ((run_opposite, opposite_plant), (run_sector, sector_plant)):
         for unit, data in items.items():
             for k in range(SYNTHETIC_DRAWS):
-                control_run.candidate("synthetic plant", unit, plant_of(data, control_run.rng))
+                control_run.candidate("synthetic plant", unit, plant_of(data, control_run.stream("synthetic plant", unit, k)))
             for w in range(1, NULL_WHEELS + 1):
                 control_run.candidate("dealt wheel", unit, ItemData(data.pairs, data.qo, data.o, w))
         for unit, data in items.items():
             control_run.manuscript(unit, data)
-        print(control_run.report())
+        verdicts[control_run.name] = control_run.verdict()
+        print(control_run.report(verdicts[control_run.name]))
     print(cluster_post_hoc())
     print(opposite_post_hoc(items))
     print(examples(docs, items))
     print(f"\ndone in {time.time() - started:.0f} s; {len(DISTANCES)} word pairs, {len(ALIGNED)} alignments cached")
+    return {"main": run, "opposite": run_opposite, "sector": run_sector}, {"main": verdict, "opposite": verdicts[run_opposite.name], "sector": verdicts[run_sector.name]}, banner
 
 
 def wheel_summary() -> str:

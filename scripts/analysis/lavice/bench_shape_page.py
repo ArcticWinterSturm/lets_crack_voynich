@@ -97,6 +97,7 @@ import argparse
 import numpy as np
 from box.control import information
 
+from box import result
 from box import control
 from box import sources
 from collections import Counter
@@ -107,6 +108,8 @@ from box.control.page_value import slips
 from box.control.page_value import options
 from box.control.page_value import page_plant
 
+COST = "light"
+ALPHABET_AWARE = False
 SEED = 2610
 HANDS = ("1", "2", "3")
 HIGH = frozenset("ktpf")
@@ -149,7 +152,11 @@ Tool change after a look (controller, 26 Oct: "plant losuje preferovaný tvar me
   it and it is not the core's dominant value. The first run (same file, above) drew it by the tokens, mostly the
   bare sign, so at 0.2 almost nothing moved and K1 failed (median z 1.0 / 0.1 / 2.86 for T1b / T1c / T1c2).
   K1 now at 0.2 and 0.4. Seeds, measure, null, negatives and the other checks unchanged; the manuscript rows are
-  the first run's numbers again (the same seeds, measured before any plant)."""
+  the first run's numbers again (the same seeds, measured before any plant).
+30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription; the written EVA form, so the
+  alphabet profile does not reach it); every row, its null and the plants of every text from their own stream
+  (box.control streams="row"; before, one stream per registration through the rows in their order). The battery
+  runs this rerun (the plant on the non-dominant shapes); --after, --transition and --first stay on the command line."""
 
 
 def main() -> None:
@@ -161,17 +168,55 @@ def main() -> None:
         transition_main(args.first)
         return
 
-    minority = args.minority
-    texts = {f"hand {h}": sources.pages(hands=h) for h in HANDS}
+    measure_shapes(sources.using(), args.minority)
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the rerun (--minority); z per hand of T1b (shape over the number of e), its beside rows, T1c, T1c2."""
+    runs, words, banner = measure_shapes(setting, True)
+    b = runs["b"]
+    labels = {"": "tvar nad počet `e`", " ch": "`ch` u znaku", " bench": "lavice ano / ne", " sh": "`sh`"}
+    numbers = []
+    for suffix, label in labels.items():
+        for h in HANDS:
+            numbers.append(result.Number(f"T1b{suffix} z {h}", result.row_value(b, f"hand {h}{suffix}", "z"), "", f"z, {label}, ruka {h}"))
+    for key, label in (("c", "T1c k–t / p–f"), ("c2", "T1c2 r podílu p–f a posunu `e`")):
+        for h in HANDS:
+            numbers.append(result.Number(f"{key} z {h}", result.row_value(runs[key], f"hand {h}", "z"), "", f"z, {label}, ruka {h}"))
+
+    def zs(run_of: control.Control, suffix: str = "") -> str:
+        return " / ".join(result.czech(result.row_value(run_of, f"hand {h}{suffix}", "z")) for h in HANDS)
+
+    failed = [key for key, verdict in words.items() if verdict.failed]
+    page_z = {share: result.row_value(b, f"page {share}", "z") for share in (0.2, 0.4)}
+    return result.Result(
+        name="bench_shape_page",
+        title="Tvar vysokého znaku po stránkách",
+        question="Mění se tvar vysokého znaku (holý, lavice, `ee` spojené či rozepsané, `sh`) se stránkou (konfigurace kola) nad počet `e` a jádro slova?",
+        sentence=f"I(tvar; stránka | jádro, počet `e`) z {zs(b)} (ruce 1 / 2 / 3); `ch` u znaku z {zs(b, ' ch')}; lavice ano / ne z {zs(b, ' bench')}; `sh` z {zs(b, ' sh')}; k–t / p–f z {zs(runs['c'])}; podíl p–f proti posunu `e` z {zs(runs['c2'])}.",
+        numbers=tuple(numbers),
+        null=f"stránky zamíchané mezi tokeny téhož jádra ({NULL_DRAWS} losů)",
+        check=result.Check(not failed, f"zasazený preferovaný tvar stránky 0,2 a 0,4 má vyjít z ≥ 3 (T1b medián z {result.czech(page_z[0.2])} a {result.czech(page_z[0.4])}), rozdané hodnoty a vazba na slovo ne" + (f"; neprošla v {', '.join(failed)}." if failed else "; prošla."), tuple(result.Number(f"T1b page {share} z", z, "", f"z zasazené stránky {result.czech(share)} (T1b)") for share, z in page_z.items())),
+        verdict=result.from_control("control failed" if words["b"].failed else words["b"].word),
+        facts=("I216",),
+        reads="zapsané EVA hlavní podoby slova, první vysoký znak slova (profil abecedy se neuplatní), text odstavců po rukou",
+        banner=banner,
+    )
+
+
+def measure_shapes(setting: sources.Sources, minority: bool) -> tuple[dict, dict, str]:
+    texts = {f"hand {h}": setting.pages(hands=h) for h in HANDS}
     tag = " rerun" if minority else ""
+    made = {"alphabet": setting.alphabet, "streams": "row"}
     runs = {
-        "b": control.Control(f"bench_shape_page T1b{tag}", rule("shape", minority), measure, SEED, None, __file__),
-        "c": control.Control(f"bench_shape_page T1c{tag}", rule("k-t / p-f", minority), measure, SEED + 1, None, __file__),
-        "c2": control.Control(f"bench_shape_page T1c2{tag}", corr_rule(minority), correlation, SEED + 2, None, __file__),
+        "b": control.Control(f"bench_shape_page T1b{tag}", rule("shape", minority), measure, SEED, None, __file__, **made),
+        "c": control.Control(f"bench_shape_page T1c{tag}", rule("k-t / p-f", minority), measure, SEED + 1, None, __file__, **made),
+        "c2": control.Control(f"bench_shape_page T1c2{tag}", corr_rule(minority), correlation, SEED + 2, None, __file__, **made),
     }
     if minority:
         print("\n\n" + "#" * 110 + "\nRERUN with the plant on the non-dominant shapes (--minority): a new registration; the first run above stays as it was\n" + "#" * 110)
-    print(runs["b"].header(sources.banner(*texts.values())))
+    banner = sources.banner(*texts.values())
+    print(runs["b"].header(banner))
     print(runs["c"].header())
     print(runs["c2"].header())
 
@@ -196,22 +241,25 @@ def main() -> None:
         shifts = page_shift(found)
         for k in range(REPLICATES):
             text = f"{name} #{k}"
-            base = deal(tokens_b(found), b.rng)
-            b.candidate("0 dealt", text, slips(base, b.rng))
+            rng = b.stream("controls", text)
+            base = deal(tokens_b(found), rng)
+            b.candidate("0 dealt", text, slips(base, rng))
             for share in SHARES:
-                b.candidate(f"page {share}", text, slips(page_plant(base, share, b.rng, minority), b.rng))
-            b.candidate(f"word {NOISE_SHARE}", text, slips(word_plant(base, NOISE_SHARE, b.rng), b.rng))
+                b.candidate(f"page {share}", text, slips(page_plant(base, share, rng, minority), rng))
+            b.candidate(f"word {NOISE_SHARE}", text, slips(word_plant(base, NOISE_SHARE, rng), rng))
 
-            base = deal(tokens_c(found), c.rng)
-            c.candidate("0 dealt", text, slips(base, c.rng))
+            rng = c.stream("controls", text)
+            base = deal(tokens_c(found), rng)
+            c.candidate("0 dealt", text, slips(base, rng))
             for share in SHARES:
-                c.candidate(f"page {share}", text, slips(page_plant(base, share, c.rng, minority), c.rng))
-            c.candidate(f"word {NOISE_SHARE}", text, slips(word_plant(base, NOISE_SHARE, c.rng), c.rng))
+                c.candidate(f"page {share}", text, slips(page_plant(base, share, rng, minority), rng))
+            c.candidate(f"word {NOISE_SHARE}", text, slips(word_plant(base, NOISE_SHARE, rng), rng))
 
-            base = deal(tokens_c(found), c2.rng)
-            c2.candidate("0 dealt", text, (slips(base, c2.rng), shifts))
+            rng = c2.stream("controls", text)
+            base = deal(tokens_c(found), rng)
+            c2.candidate("0 dealt", text, (slips(base, rng), shifts))
             for share in SHARES:
-                c2.candidate(f"corr {share}", text, (slips(corr_plant(base, shifts, share, c2.rng), c2.rng), shifts))
+                c2.candidate(f"corr {share}", text, (slips(corr_plant(base, shifts, share, rng), rng), shifts))
             print(f"  controls {text} [{time_of(b)}]", file=sys.stderr, flush=True)
 
     words = {}
@@ -225,6 +273,7 @@ def main() -> None:
     print("\n" + "=" * 110 + "\nFAMILIES (the rule of the header)")
     print("  " + families(words["b"]))
     print(f"  T1c: {words['c'].word}; T1c2: {words['c2'].word}  -> reading 9 {'gains' if 'holds' in (words['c'].word, words['c2'].word) else 'gains nothing'}")
+    return runs, words, banner
 
 
 def parse_args() -> argparse.Namespace:

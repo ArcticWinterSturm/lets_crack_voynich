@@ -51,6 +51,7 @@ from box.language import e_words
 from box.language import i_tokens
 from box.control import page_value
 
+from box import result
 from box import control
 from box import sources
 from box.sources import f66r
@@ -62,6 +63,8 @@ from box.score.page_sigma import i_item
 from box.score.page_sigma import page_sigma
 from box.score.page_sigma import MIN_PAGE_ITEMS
 
+COST = "light"
+ALPHABET_AWARE = False
 SEED = 2630
 PERMUTATIONS = 2000
 REPLICATES = 40
@@ -86,7 +89,11 @@ Rules (fixed before the run; one box.control per variable, the verdict on f66r):
 CHANGES = """\
 After the first run (26 Oct, 15:55 UTC; same rule, same seeds): no plant up to 4 x sigma was found in >= 0.8 of its
   replicates (f66r e: 4 x sigma median z 3.1, 0.50 found; K1 failed, f66r z -0.41), so the strengths 6 and 8 x sigma
-  were added to say from which strength it finds the column. Nothing else changed; the verdict rule is the same."""
+  were added to say from which strength it finds the column. Nothing else changed; the verdict rule is the same.
+30 Oct 2026 (battery, phase 3a): f49v, the language baseline and the hands of sigma from the battery's setting
+  (transcription; f66r stays his reading from paper, the truth for f66r; the written EVA form, so the alphabet profile
+  does not reach it); every row, its null and every plant from their own stream (box.control streams="row"; before,
+  one stream through the rows in their order); the languages in sorted order."""
 
 
 @dataclass(frozen=True)
@@ -152,7 +159,7 @@ def f66r_signed_lines() -> list[tuple[str, str, list]]:
     return out
 
 
-def f49v_signed_lines() -> list[tuple[str, str, list]]:
+def f49v_signed_lines(setting: sources.Sources = sources.using()) -> list[tuple[str, str, list]]:
     """
     (sign, locus, words) of f49v: the sign of locus 2k-1 beside the line of locus 2k.
 
@@ -160,12 +167,12 @@ def f49v_signed_lines() -> list[tuple[str, str, list]]:
         ValueError: When a line has no sign before it.
     """
     signs = {}
-    for line in sources.page("f49v", kind="L").lines():
+    for line in setting.page("f49v", kind="L").lines():
         if len(line) != 1:
             raise ValueError(f"{line[0].locus}: a sign of the column with {len(line)} words")
         signs[int(line[0].locus.split(".")[1])] = line[0].written
     out = []
-    for line in sources.page("f49v").lines():
+    for line in setting.page("f49v").lines():
         number = int(line[0].locus.split(".")[1])
         if number - 1 not in signs:
             raise ValueError(f"{line[0].locus}: no sign of the column before it")
@@ -173,8 +180,8 @@ def f49v_signed_lines() -> list[tuple[str, str, list]]:
     return out
 
 
-def language_of(name: str) -> str:
-    return next(iter(sources.page(name))).language
+def language_of(name: str, setting: sources.Sources) -> str:
+    return next(iter(setting.page(name))).language
 
 
 def baseline(pages, variable: Variable) -> Baseline:
@@ -317,11 +324,57 @@ def strength_table(run: control.Control) -> list[str]:
 
 def main() -> None:
     parse_args()
-    signed = {"f66r": f66r_signed_lines(), "f49v": f49v_signed_lines()}
-    languages = {name: language_of(name) for name in signed}
-    pages = {lang: sources.pages(language=lang) for lang in set(languages.values())}
-    runs = {v: control.Control(f"f66r_column_e {v}", rule(v), measure, SEED + k, None, __file__) for k, v in enumerate(("e", "i"))}
-    print(runs["e"].header(sources.banner(signed["f66r"][0][2][0], sources.page("f49v"), *pages.values())))
+    measure_all(sources.using())
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: F and z of e and i on f66r (the verdict on e), f49v beside, the strength from which the plant is found."""
+    runs, verdicts, banner = measure_all(setting)
+    numbers = []
+    for v, run_v in runs.items():
+        for row, label in (("f66r", "f66r"), ("f49v", "f49v (vedle)")):
+            numbers += [
+                result.Number(f"{v} F {row}", result.row_value(run_v, row, "F"), "", f"F počtu `{v}` mezi znaky sloupce, {label}"),
+                result.Number(f"{v} z {row}", result.row_value(run_v, row, "z"), "", f"z, `{v}`, {label}"),
+            ]
+        numbers.append(result.Number(f"{v} found from", found_from(run_v, "plant"), "× σ", f"zasazený sloupec `{v}` nalezen od síly (NaN = do {STRENGTHS[-1]} × σ ne)"))
+    failed = [v for v, verdict in verdicts.items() if verdict.failed]
+    plant_z = result.row_value(runs["e"], "plant 1.0", "z")
+
+    def said(v: str, row: str) -> str:
+        return result.czech(result.row_value(runs[v], row, "z"))
+
+    found = found_from(runs["e"], "plant")
+    return result.Result(
+        name="f66r_column_e",
+        title="Počet `e` a `i` v řádku f66r podle znaku sloupce",
+        question="Váže se počet `e` (a `i`) v řádku f66r ke znaku sloupce vedle řádku, zapsanému nastavení kola?",
+        sentence=f"F přebytku `e` v řádku mezi znaky sloupce f66r z {said('e', 'f66r')}, `i` z {said('i', 'f66r')}; na f49v (vedle) `e` z {said('e', 'f49v')}; zasazený sloupec v síle stránkového efektu měřidlo najde " + (f"od {result.czech(found)} × σ." if not math.isnan(found) else f"až nad {result.czech(STRENGTHS[-1])} × σ."),
+        numbers=tuple(numbers),
+        null=f"znaky sloupce zamíchané mezi řádky ({PERMUTATIONS} losů)",
+        check=result.Check(not failed, f"zasazený sloupec v síle stránkového efektu (1 × σ) má vyjít z ≥ 3 (medián z `e` {result.czech(plant_z)}), rozdané hodnoty ne" + (f"; neprošla u {', '.join(failed)}: pod rozlišením." if failed else "; prošla."), (result.Number("e plant 1.0 z", plant_z, "", "z zasazeného sloupce 1 × σ (`e`)"),)),
+        verdict=result.from_control("control failed" if verdicts["e"].failed else verdicts["e"].word),
+        reads="f66r jeho čtení z papíru (pravda pro f66r, přepis baterie se ho netýká); f49v, srovnávací jazyk a ruce pro σ z přepisu baterie; zapsané EVA hlavní podoby slova (profil abecedy se neuplatní)",
+        banner=banner,
+    )
+
+
+def found_from(run: control.Control, prefix: str) -> float:
+    """The smallest strength whose plant has z >= 3 in >= FOUND of its replicates; NaN when none."""
+    for k in STRENGTHS:
+        zs = [float(r.values["z"]) for r in run.rows if r.kind == "candidate" and r.name == f"{prefix} {k}"]
+        if zs and sum(z >= 3 for z in zs) / len(zs) >= FOUND:
+            return k
+    return math.nan
+
+
+def measure_all(setting: sources.Sources) -> tuple[dict, dict, str]:
+    signed = {"f66r": f66r_signed_lines(), "f49v": f49v_signed_lines(setting)}
+    languages = {name: language_of(name, setting) for name in signed}
+    pages = {lang: setting.pages(language=lang) for lang in sorted(set(languages.values()))}
+    runs = {v: control.Control(f"f66r_column_e {v}", rule(v), measure, SEED + k, None, __file__, alphabet=setting.alphabet, streams="row") for k, v in enumerate(("e", "i"))}
+    banner = sources.banner(signed["f66r"][0][2][0], setting.page("f49v"), *pages.values())
+    print(runs["e"].header(banner))
     print(f"f66r: his reading from paper through box.sources.f66r (paper_rows + lines('paper')), language {languages['f66r']}; f49v: his reading, language {languages['f49v']}")
     print("\n" + runs["i"].header())
 
@@ -331,7 +384,7 @@ def main() -> None:
         describe(name, signed[name], bases[(name, "e")], bases[(name, "i")])
 
     print("\n" + "=" * 110 + "\nTHE SIZE OF THE PAGE EFFECT (sigma: sd of the true page means of the excess per word, hands 1 2 3 and beside)")
-    hand_tokens = {h: sources.pages(hands=h) for h in (*REFERENCE_HANDS, "5")}
+    hand_tokens = {h: setting.pages(hands=h) for h in (*REFERENCE_HANDS, "5")}
     sigmas = {}
     for v, tokens_of in (("e", lambda t: e_words.tokens_all(e_words.words_of(t))), ("i", i_tokens.tokens_of)):
         per = {h: page_sigma(tokens_of(text), MIN_PAGE_ITEMS[v]) for h, text in hand_tokens.items()}
@@ -352,18 +405,20 @@ def main() -> None:
             lines, base = lines_of(signed[name], VARIABLES[v]), bases[(name, v)]
             for k in range(REPLICATES):
                 text = f"{name} #{k}"
-                run.candidate(f"{prefix}0 dealt", text, (plant(lines, base, 0.0, sigmas[v], run.rng), base))
+                run.candidate(f"{prefix}0 dealt", text, (plant(lines, base, 0.0, sigmas[v], run.stream("plant", v, text, 0.0)), base))
                 for strength in STRENGTHS:
-                    run.candidate(f"{prefix}plant {strength}", text, (plant(lines, base, strength, sigmas[v], run.rng), base))
+                    run.candidate(f"{prefix}plant {strength}", text, (plant(lines, base, strength, sigmas[v], run.stream("plant", v, text, strength)), base))
             print(f"  controls {v} {name} done", file=sys.stderr, flush=True)
 
+    verdicts = {}
     for v, run in runs.items():
-        verdict = run.verdict()
+        verdict = verdicts[v] = run.verdict()
         print(run.report(verdict))
         print("\nSTRENGTH (descriptive: from which shift the measure finds the column, sigma = the page effect)")
         print("\n".join(strength_table(run)))
         word = "under resolution" if verdict.failed else verdict.word
         print(f"\nDECISION {v}: {word}" + (f" (checks failed: {', '.join(verdict.failed)})" if verdict.failed else ""))
+    return runs, verdicts, banner
 
 
 def parse_args() -> argparse.Namespace:

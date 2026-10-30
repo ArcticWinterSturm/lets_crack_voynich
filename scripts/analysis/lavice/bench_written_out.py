@@ -69,6 +69,10 @@ Rerun (--prefix --rerun; the one rerun the controller allowed after the first --
          stroke at the end, a bench stroke earlier (h or ee in the prefix: cho, sho, cheo ...), no bench stroke}, its
          plant "any s", (B any) stroke anywhere against none, (E) end against earlier, (W any) / (W none) the prefix
          inside each of its groups. The rule and the reading are in RERUN_PREDICTION.
+Changes   30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription; the written EVA form, so
+          the alphabet profile does not reach it); every row, its null and the plants of every text from their own
+          stream (box.control streams="row"; before, one stream through the rows in their order). The battery runs the
+          main measure and the prefix rerun; --prefix alone stays on the command line.
 
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/lavice/bench_written_out.py > bench_written_out_run.txt
           then: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/lavice/bench_written_out.py --prefix >> bench_written_out_run.txt
@@ -86,12 +90,16 @@ from box.control import page_value
 from analysis.lavice import bench_neighbours as bn
 from analysis.lavice import bench_shape_page as bsp
 
+from box import result
 from box import control
 from box import sources
 from collections import Counter
 from dataclasses import dataclass, replace
 
+COST = "heavy"
+ALPHABET_AWARE = False
 SEED = 26102611
+BATTERY_CHANGES = __doc__.split("Changes   ")[1].split("\n\nRun from")[0]
 HANDS = ("1", "2", "3")
 REPLICATES = 4
 STRENGTHS = (0.2, 0.4)
@@ -293,18 +301,62 @@ def rule(stat: str, plant: str, other: str, prediction: str, z_power: bool = Fal
         power=control.Power(effect=stat, sd="one", reference=f"{plant} 0.2", share=0.5) if z_power else control.Power(effect="excess", sd="sd", reference=f"{plant} 0.2", share=0.5),
         show=("tokens", "kept", "excess", "z", "normed", "cross", "cross_z"),
         prediction=prediction,
+        changes=BATTERY_CHANGES,
     )
 
 
 def main() -> None:
-    texts = {f"hand {h}": sources.pages(hands=h) for h in HANDS}
+    measure_page(sources.using())
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the page and the continuation (a, a', b, b-hand) and the prefix rerun (P, B any); the verdict of (a')."""
+    page_runs, page_verdicts, banner = measure_page(setting)
+    prefix_runs, prefix_verdicts, _ = measure_prefix(setting)
+    shown = (
+        (page_runs, "a", "z", "MI podoby se stránkou při slovu"),
+        (page_runs, "a'", "cross_z", "korelace stránky"),
+        (page_runs, "b-hand", "z", "pokračování bez stránky"),
+        (prefix_runs, "P", "z", "předpona"),
+        (prefix_runs, "B any", "z", "lavicový tah kdekoli v předponě"),
+    )
+    numbers = []
+    for runs_of, key, stat, label in shown:
+        for h in HANDS:
+            numbers.append(result.Number(f"{key} {stat} {h}", result.row_value(runs_of[key], f"hand {h}", stat), "", f"z, {label}, ruka {h}"))
+
+    def zs(runs_of: dict, key: str, stat: str) -> str:
+        return " / ".join(result.czech(result.row_value(runs_of[key], f"hand {h}", stat)) for h in HANDS)
+
+    checks = {f"{key}": not v.failed for key, v in page_verdicts.items()} | {f"prefix {key}": not v.failed for key, v in prefix_verdicts.items()}
+    passed = [key for key, ok in checks.items() if ok]
+    plant_z = result.row_value(page_runs["a'"], "page 0.2", "cross_z")
+    return result.Result(
+        name="bench_written_out",
+        title="Lavice, nebo rozepsané `e`",
+        question="Volí se lavice proti rozepsanému `e` u téhož slova po stránkách (konfigurace kola), podle pokračování, nebo podle předpony?",
+        sentence=f"Korelace stránky (podoba téhož slova se posouvá spolu s jinými slovy stránky) z {zs(page_runs, "a'", 'cross_z')} (ruce 1 / 2 / 3); MI podoby se stránkou při slovu z {zs(page_runs, 'a', 'z')}; pokračování bez stránky z {zs(page_runs, 'b-hand', 'z')}; předpona z {zs(prefix_runs, 'P', 'z')}, lavicový tah kdekoli v předponě z {zs(prefix_runs, 'B any', 'z')}.",
+        numbers=tuple(numbers),
+        null="hodnoty lavice ano / ne rozdané mezi tokeny téhož slova (buňky)",
+        check=result.Check(not page_verdicts["a'"].failed, f"u korelace stránky (a') zasazená stránka 0,2 a 0,4 musí vyjít, pokračování a rozdané ne (medián z stránky 0,2 {result.czech(plant_z)}); kontroly prošly u {', '.join(passed) or 'žádné'} z {len(checks)} registrací" + (", u (a') prošla." if not page_verdicts["a'"].failed else ", u (a') neprošla."), (result.Number("a' page 0.2 cross_z", plant_z, "", "z zasazené stránky 0,2 (a')"), result.Number("checks passed", len(passed), "", "registrací s prošlou kontrolou"))),
+        verdict=result.from_control("control failed" if page_verdicts["a'"].failed else page_verdicts["a'"].word),
+        facts=("I218",),
+        reads="zapsané EVA hlavní podoby slova, vysoký znak v lavici nebo holý s `e` za ním (profil abecedy se neuplatní), text odstavců po rukou, slova s ? vynechaná",
+        banner=banner,
+    )
+
+
+def measure_page(setting: sources.Sources) -> tuple[dict, dict, str]:
+    texts = {f"hand {h}": setting.pages(hands=h) for h in HANDS}
+    made = {"alphabet": setting.alphabet, "streams": "row"}
     runs = {
-        "a": control.Control("bench_written_out (a) bench | word against the page, MI", rule("z", "page", "cont", PREDICTION), measure, SEED, None, __file__),
-        "a'": control.Control("bench_written_out (a') the same, cross-word correlation of the page", rule("cross_z", "page", "cont", "see (a)", z_power=True), measure, SEED + 1, None, __file__),
-        "b": control.Control("bench_written_out (b) bench | word without continuation, page against the continuation", rule("z", "cont", "page", "see (a)"), measure, SEED + 2, None, __file__),
-        "b-hand": control.Control("bench_written_out (b-hand) the same without the page in the key", rule("z", "cont", "page", "see (a)"), measure, SEED + 3, None, __file__),
+        "a": control.Control("bench_written_out (a) bench | word against the page, MI", rule("z", "page", "cont", PREDICTION), measure, SEED, None, __file__, **made),
+        "a'": control.Control("bench_written_out (a') the same, cross-word correlation of the page", rule("cross_z", "page", "cont", "see (a)", z_power=True), measure, SEED + 1, None, __file__, **made),
+        "b": control.Control("bench_written_out (b) bench | word without continuation, page against the continuation", rule("z", "cont", "page", "see (a)"), measure, SEED + 2, None, __file__, **made),
+        "b-hand": control.Control("bench_written_out (b-hand) the same without the page in the key", rule("z", "cont", "page", "see (a)"), measure, SEED + 3, None, __file__, **made),
     }
-    print(runs["a"].header(sources.banner(*texts.values())))
+    banner = sources.banner(*texts.values())
+    print(runs["a"].header(banner))
     for key in ("a'", "b", "b-hand"):
         print(runs[key].header())
 
@@ -321,10 +373,10 @@ def main() -> None:
         runs["b"].manuscript(f"{name} prefix", tokens_prefix(forms), verdict=False)
         print(f"  manuscript {name} [{time.time() - runs['a'].started:.0f} s]", file=sys.stderr, flush=True)
 
-    rng = runs["a"].rng
     for name, (forms, _, _) in hands.items():
         for k in range(REPLICATES):
             text = f"{name} #{k}"
+            rng = runs["a"].stream("controls", text)
             base = dealt(forms, rng)
             candidates = {"0 dealt": slips(base, rng)}
             for s in STRENGTHS:
@@ -345,6 +397,7 @@ def main() -> None:
     print("\n" + "=" * 110 + "\nREADING (the rule of the header)")
     for line in reading(verdicts):
         print("  " + line)
+    return runs, verdicts, banner
 
 
 def describe(name: str, forms: list[Form], skipped: int, with_ch: int) -> None:
@@ -495,7 +548,12 @@ def prefix_main() -> None:
 
 
 def rerun_main() -> None:
-    texts = {f"hand {h}": sources.pages(hands=h) for h in HANDS}
+    measure_prefix(sources.using())
+
+
+def measure_prefix(setting: sources.Sources) -> tuple[dict, dict, str]:
+    """The prefix rerun (--prefix --rerun)."""
+    texts = {f"hand {h}": setting.pages(hands=h) for h in HANDS}
     cell_k2 = ("0 dealt", *(f"page {s}" for s in RERUN_STRENGTHS))
     pen_k2 = (*cell_k2, *(f"pen {s}" for s in RERUN_STRENGTHS))
     any_k2 = (*cell_k2, *(f"any {s}" for s in RERUN_STRENGTHS))
@@ -517,11 +575,14 @@ def rerun_main() -> None:
             SEED + 20 + k,
             None,
             __file__,
+            alphabet=setting.alphabet,
+            streams="row",
         )
         for k, (key, (title, plant, k2)) in enumerate(measures.items())
     }
     print("\n" + "#" * 110 + "\nPREFIX RERUN (--prefix --rerun): plants 0.6 / 0.8, (W) without the page, the stroke-anywhere reading\n" + "#" * 110)
-    print(runs["P"].header(sources.banner(*texts.values())))
+    banner = sources.banner(*texts.values())
+    print(runs["P"].header(banner))
     for key in list(runs)[1:]:
         print(runs[key].header())
 
@@ -536,10 +597,10 @@ def rerun_main() -> None:
             run.manuscript(name, rerun_tokens(key, forms, fine[name]))
         print(f"  manuscript {name} [{time.time() - runs['P'].started:.0f} s]", file=sys.stderr, flush=True)
 
-    rng = runs["P"].rng
     for name, forms in hands.items():
         for k in range(REPLICATES):
             text = f"{name} #{k}"
+            rng = runs["P"].stream("controls", text)
             base = dealt_in_cells(forms, rng)
             pages = {p: rng.randrange(2) for p in sorted({f.page for f in forms})}
             prefixes = prefix_preferences(forms, rng, (stroke_group, any_group))
@@ -561,6 +622,7 @@ def rerun_main() -> None:
     print("\n" + "=" * 110 + "\nREADING (the rule of the header)")
     for line in rerun_reading(verdicts):
         print("  " + line)
+    return runs, verdicts, banner
 
 
 def stroke_place(prefix: str) -> str:
@@ -635,7 +697,7 @@ def prefix_rule(plant: str, k2: tuple[str, ...], prediction: str, strengths: tup
         power=control.Power(effect="excess", sd="sd", reference=f"{plant} {weak}", share=0.5),
         show=("tokens", "kept", "excess", "z", "normed"),
         prediction=prediction,
-        changes=changes,
+        changes=f"{changes}\n{BATTERY_CHANGES}",
     )
 
 

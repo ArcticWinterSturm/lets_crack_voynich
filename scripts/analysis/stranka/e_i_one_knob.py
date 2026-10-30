@@ -27,6 +27,9 @@ Control  box.control, free flow, on the manuscript itself: in each hand the e va
          these coupled preferences. "two states s": the same with one rank for e and another for i. "0 dealt".
          Shares 0.2 and 0.4 (the page plants of I219 / I220). REPLICATES texts per unit.
 What is merged   nothing beyond e_state_mark and i_state_mark (e capped at 4, s / r / d inside sh one letter).
+Changes   30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription; the written EVA form,
+          so the alphabet profile does not reach it), every row and every plant from its own stream (box.control
+          streams="row"; before, one stream through the rows in their order).
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/e_i_one_knob.py > e_i_one_knob_run.txt
@@ -47,11 +50,14 @@ from box.language import e_words
 from box.language import e_state
 from box.control import page_value
 
+from box import result
 from box import control
 from box import sources
 from collections import Counter
 from dataclasses import replace
 
+COST = "light"
+ALPHABET_AWARE = False
 SEED = 2640
 HANDS = ("1", "2", "3")
 UNITS = {"hands 2+3": ("2", "3"), "hand 2": ("2",), "hand 3": ("3",), "hand 1": ("1",)}
@@ -161,6 +167,7 @@ CANDIDATES = ("0 dealt", *(f"one state {s}" for s in SHARES), *(f"two states {s}
 
 def rule(calibration: str) -> control.Rule:
     return control.Rule(
+        changes=__doc__.split("Changes   ")[1].split("\n\nRun from")[0],
         holds="|z| >= 3",
         checks=(
             control.Check("K1", "one state 0.4", "|z| >= 3"),
@@ -177,8 +184,8 @@ CALIBRATION = """median z of 4 texts, hands 2+3 / hand 2 / hand 3 /
   0.8, 0 dealt 0.0 / 0.3 / -0.5 / 0.8 (e_i_one_knob.py --calibrate, seed 2740)."""
 
 
-def load() -> tuple[dict, dict, dict]:
-    texts = {h: sources.pages(hands=h) for h in HANDS}
+def load(setting: sources.Sources) -> tuple[dict, dict, dict]:
+    texts = {h: setting.pages(hands=h) for h in HANDS}
     hands = {h: (e_words.tokens_all(family_free_words(t)), tokens_of(t)) for h, t in texts.items()}
     every = {h: (e_words.tokens_all(e_words.words_of(t)), hands[h][1]) for h, t in texts.items()}
     return texts, hands, every
@@ -197,14 +204,49 @@ def calibrate(hands: dict) -> None:
 
 def main() -> None:
     args = parse_args()
-    started = time.time()
-    texts, hands, every = load()
     if args.calibrate:
-        calibrate(hands)
+        calibrate(load(sources.using())[1])
         return
 
-    run = control.Control("e_i_one_knob", rule(CALIBRATION), measure, SEED, None, __file__)
-    print(run.header(sources.banner(*texts.values())))
+    measure_all(sources.using())
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: r and z per unit; the verdict is the registered decision on hands 2+3."""
+    control_run, verdict, banner = measure_all(setting)
+    numbers = []
+    for unit in UNITS:
+        numbers += [
+            result.Number(f"r {unit}", result.row_value(control_run, unit, "r"), "", f"r posunů `e` a `i` po stránkách, {unit.replace('hands', 'ruce').replace('hand', 'ruka')}"),
+            result.Number(f"z {unit}", result.row_value(control_run, unit, "z"), "", f"z, {unit.replace('hands', 'ruce').replace('hand', 'ruka')}"),
+            result.Number(f"pages {unit}", result.row_value(control_run, unit, "pages"), "stránek", f"stránek s oběma posuny, {unit.replace('hands', 'ruce').replace('hand', 'ruka')}"),
+        ]
+    words = {u.unit: u.word for u in verdict.units}
+    word = "control failed" if verdict.failed else words["hands 2+3"]
+    one_z, dealt_z = result.row_value(control_run, "one state 0.4", "z"), result.row_value(control_run, "0 dealt", "z")
+    passed = result.control_passed(verdict)
+    rs = " / ".join(result.czech(result.row_value(control_run, u, "r")) for u in UNITS)
+    return result.Result(
+        name="e_i_one_knob",
+        title="Jedno nastavení stránky, nebo dva knoflíky (`e` a `i`)?",
+        question="Posouvá stránka (konfigurace kola), která mění počet `e`, zároveň počet `i`?",
+        sentence=f"Pearsonovo r posunu počtu `e` a posunu počtu `i` po stránkách: ruce 2+3 / ruka 2 / ruka 3 / ruka 1 {rs} (ruce 2+3 z {result.czech(result.row_value(control_run, 'hands 2+3', 'z'))}); rozhoduje ruce 2+3.",
+        numbers=tuple(numbers),
+        null=f"posuny `i` zamíchané mezi stránkami ruky ({NULL_DRAWS} losů)",
+        check=result.Check(passed, f"zasazený jeden stav 0,4 má vyjít |z| ≥ 3 (medián z {result.czech(one_z)}), rozdané hodnoty a dva stavy 0,4 nanejvýš v desetině textů (medián z rozdaných {result.czech(dealt_z)})" + (", prošla." if passed else ", neprošla."), (result.Number("one state z", one_z, "", "z zasazeného jednoho stavu 0,4"), result.Number("dealt z", dealt_z, "", "z rozdaných hodnot"))),
+        verdict=result.from_control(word),
+        facts=("I222",),
+        reads="zapsané EVA hlavní podoby slova (počet `e` mimo rodinu `a`, počet `i` v rodině `a`; profil abecedy se neuplatní), text odstavců po rukou, slova s ? vynechaná",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources) -> tuple[control.Control, control.Verdict, str]:
+    started = time.time()
+    texts, hands, every = load(setting)
+    run = control.Control("e_i_one_knob", rule(CALIBRATION), measure, SEED, None, __file__, alphabet=setting.alphabet, streams="row")
+    banner = sources.banner(*texts.values())
+    print(run.header(banner))
     print("\n" + "=" * 110 + "\nTHE TOKENS (descriptive, no null)")
     for h in HANDS:
         blocks = paired([hands[h]])
@@ -217,7 +259,8 @@ def main() -> None:
     for unit, members in UNITS.items():
         for k in range(REPLICATES):
             for candidate in CANDIDATES:
-                run.candidate(candidate, f"{unit} #{k}", [planted(hands[h], candidate, run.rng) for h in members])
+                plant_rng = run.stream("plant", candidate, unit, k)
+                run.candidate(candidate, f"{unit} #{k}", [planted(hands[h], candidate, plant_rng) for h in members])
         print(f"  controls {unit} [{time.time() - started:.0f} s]", file=sys.stderr, flush=True)
 
     verdict = run.verdict()
@@ -225,6 +268,7 @@ def main() -> None:
     print("\n" + "=" * 110 + "\nDECISION (the rule of the header)")
     for line in decide(verdict, run):
         print("  " + line)
+    return run, verdict, banner
 
 
 def decide(verdict, run: control.Control) -> list[str]:
