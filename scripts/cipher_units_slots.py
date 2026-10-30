@@ -16,10 +16,13 @@ word before, the length of the word, the start of a paragraph); thresholds taken
 Added by the agent: the slot definitions in units, the held-out measure of (2), the shape of the check machines
 (frame inventories, rule tables, the frame from the core as a table lookup standing for ring 3).
 
-Reading  one loader: corpus with --reading remotefox (his readings of the scan where he made them, ZL elsewhere),
-         paragraph text, stack "without noise", every word through canon_alphabet.unit_readings (the a family one
-         unit, ch = e e, a sign in a bench e + X + e in three orders, sh the bench with s, r or d, k and t apart,
-         f and p apart; with --rs-hook a bare r or s read as either). Each text is cut by cipher_units.segment (the
+Reading  one loader, manuscript_docs(setting): box.sources under a transcription and an alphabet profile (his
+         readings of the scan where he made them, ZL elsewhere, by default; --alphabet), paragraph text, stack
+         "without noise", every word the units of its main spelling (the a family one unit, ch = e e, a sign in a
+         bench e + X + e in three orders, sh the bench with s, r, d or y, k and t apart, f and p apart; with
+         --rs-hook a bare r or s read as either). Until 30 Oct 2026 the loader was corpus.paragraph_tokens with
+         sh as s, r or d (SH_BEFORE_26OCT); under ZL with that alphabet the two give the same docs (test
+         tests/test_mdl_reader_parity.py). Each text is cut by cipher_units.segment (the
          MDL inventory of I182, imported unchanged); a word type takes the reading the inventory codes cheapest.
          Period texts: letters (lower case, NFKD without diacritics, any script), no folding.
 
@@ -91,10 +94,10 @@ import math
 import random
 import argparse
 import unicodedata
-import corpus
 import numpy as np
 import cipher_units as cu
 from box import report
+from box import sources
 from pathlib import Path
 from collections import Counter
 from dataclasses import field
@@ -181,12 +184,13 @@ def main() -> None:
         return
 
     rng = random.Random(SEED)
-    corpus.reading_from_argv(["--reading", "remotefox"])
+    setting = sources.using("remotefox", args.alphabet)
+    setting = setting.hooked() if args.rs_hook else setting
     print(__doc__.split("\n\n")[0].strip())
-    print(f"\nreading: corpus remotefox (his pages from the scan, ZL elsewhere), stack {cu.STACK}, rs_hook {args.rs_hook}, draws {args.draws} (band {BAND_DRAWS})\n")
+    print(f"\nreading: box.sources, {setting.describe()}, stack {cu.STACK}, draws {args.draws} (band {BAND_DRAWS})\n")
     print(PREDICTION)
 
-    docs = manuscript_docs(args.rs_hook)
+    docs = manuscript_docs(setting)
     if sum(len(line) for line in docs["five pages"].lines) != FIVE_WORDS:
         raise ValueError(f"the five pages have {sum(len(line) for line in docs['five pages'].lines)} words, FIVE_WORDS says {FIVE_WORDS}")
 
@@ -226,6 +230,7 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("command", nargs="?", default="run", choices=("run", "band"))
     parser.add_argument("--rs-hook", action="store_true", help="read a bare r or s as either (canon rule 6)")
+    parser.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
     parser.add_argument("--draws", type=int, default=DRAWS)
     parser.add_argument("--band", nargs="*", default=[], help="outputs of the band parts to merge")
     parser.add_argument("--part", type=int, default=0)
@@ -235,28 +240,26 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def manuscript_docs(rs_hook: bool) -> dict[str, Doc]:
-    out = {"five pages": doc_of_tokens("five pages", corpus.paragraph_tokens(pages=frozenset(cu.PAGES)), rs_hook)}
+def manuscript_docs(setting: sources.Sources) -> dict[str, Doc]:
+    """
+    The five pages and hands 1, 2, 3 under the setting's transcription and alphabet (rs_hook: setting.hooked()),
+    the text of paragraphs without noise; every word the units of its main spelling with all their readings.
+    """
+    out = {"five pages": doc_of_text("five pages", setting.pages(only=frozenset(cu.PAGES), layers=cu.STACK))}
     for hand in cu.HANDS:
-        out[f"hand {hand}"] = doc_of_tokens(f"hand {hand}", corpus.paragraph_tokens(hands=hand), rs_hook)
+        out[f"hand {hand}"] = doc_of_text(f"hand {hand}", setting.pages(hands=hand, layers=cu.STACK))
     return out
 
 
-def doc_of_tokens(name: str, paragraphs: list[list[list[corpus.Token]]], rs_hook: bool) -> Doc:
+def doc_of_text(name: str, text: sources.Text) -> Doc:
     lines, meta = [], []
-    on_page = Counter()
-    for paragraph in paragraphs:
-        first = True
-        for line in paragraph:
-            words = [cu.word_key(w, rs_hook) for token in line for w in corpus.words_of(token, cu.STACK)]
-            if not words:
-                continue
-
-            page = line[0].page
-            lines.append(words)
-            meta.append(LineMeta(page, on_page[page], first))
-            on_page[page] += 1
-            first = False
+    for page in text:
+        on_page = 0
+        for paragraph in page.paragraphs:
+            for k, line in enumerate(paragraph):
+                lines.append([word.units for word in line])
+                meta.append(LineMeta(page.name, on_page, k == 0))
+                on_page += 1
     return Doc(name, lines, meta)
 
 

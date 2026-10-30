@@ -16,6 +16,7 @@ import numpy as np
 import cipher_units as cu
 import core_vocabulary as cv
 import cipher_units_slots as cus
+from box import sources
 from collections import Counter
 from box.language.bigram_gain import gain
 from dataclasses import dataclass
@@ -43,9 +44,12 @@ MEASURES = LINK_MEASURES + SHAPE_MEASURES
 Units = tuple[str, ...]
 
 
-def manuscript_hands() -> dict[str, Written]:
-    """Hands 1, 2, 3 in the reading the MDL inventory of each picks, with pages and paragraphs, first SIZE tokens."""
-    docs = cus.manuscript_docs(rs_hook=False)
+def manuscript_hands(setting: sources.Sources) -> dict[str, Written]:
+    """
+    Hands 1, 2, 3 under the setting (cipher_units_slots.manuscript_docs) in the reading the MDL inventory of each
+    picks, with pages and paragraphs, first SIZE tokens.
+    """
+    docs = cus.manuscript_docs(setting)
     out = {}
     for hand in cu.HANDS:
         doc = docs[f"hand {hand}"]

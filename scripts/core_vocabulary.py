@@ -17,10 +17,10 @@ agent (axes, not fixed choices): the candidates are the start column of the seam
 prefixes of word_parts); the test that picks them; the two merge levels; the syllabifier; the plant's substitution
 (a Latin letter -> one unit of the manuscript) and its three seam modes; the verdict rule.
 
-Reading  one loader: corpus with --reading remotefox (his readings of the scan where he made them, f49v and f66r;
-         ZL elsewhere), stack "without noise", every word through canon_alphabet.unit_readings (the a family one unit,
-         ch = e e, a sign in a bench e + X + e in three orders, sh the bench with s, r or d, k and t apart, f and p
-         apart); a word type takes the reading the MDL inventory of cipher_units codes cheapest (as in
+Reading  one loader, cipher_units_slots.manuscript_docs(setting): box.sources (his readings of the scan where he
+         made them, f49v and f66r; ZL elsewhere; --alphabet a profile), stack "without noise", every word the units
+         of its main spelling (the a family one unit, ch = e e, a sign in a bench e + X + e in three orders, sh the
+         bench with s, r, d or y, k and t apart, f and p apart; until 30 Oct 2026 corpus with sh as s, r or d); a word type takes the reading the MDL inventory of cipher_units codes cheapest (as in
          cipher_units_slots). A section at the end repeats the manuscript with rs_hook (a bare r or s read as either).
 What is merged   a word w = p + R with p a start of the seam table and R not empty (the first matching start in the
          order qo, o, q, d, y, s). A start p is merged only when the seam chooses it: among the tokens of the
@@ -83,13 +83,13 @@ import re
 import sys
 import math
 import time
-import corpus
 import random
 import argparse
 import word_parts
 import numpy as np
 import cipher_units as cu
 import cipher_units_slots as cus
+from box import sources
 from pathlib import Path
 from collections import Counter
 from dataclasses import dataclass
@@ -159,13 +159,13 @@ def main() -> None:
     args = parse_args()
     started = time.time()
     rng = random.Random(SEED)
-    corpus.reading_from_argv(["--reading", "remotefox"])
+    setting = sources.using("remotefox", args.alphabet)
     print(__doc__.split("\n\n")[0].strip())
-    print(f"\nreading: corpus remotefox (f49v, f66r from his readings of the scan, ZL elsewhere), stack {cu.STACK}, canon units, MDL reading per type; draws {args.draws}\n")
+    print(f"\nreading: box.sources, {setting.describe()}, stack {cu.STACK}, MDL reading per type; draws {args.draws}\n")
     print(PREDICTION)
     print(TOOL_CHANGES)
 
-    texts = manuscript_texts(rs_hook=False)
+    texts = manuscript_texts(setting)
     seam = SeamTable.of(texts["hands 1-3"])
     print("\n" + "=" * 110 + "\nTHE SEAM TABLE THE PLANTS USE (hands 1 to 3, start of the next word by the last unit of the word before)")
     seam.report()
@@ -185,21 +185,22 @@ def main() -> None:
     print(f"  [{time.time() - started:.0f} s]")
 
     print("\n" + "=" * 110 + "\nMANUSCRIPT WITH rs_hook (a bare r or s read as either; canon rule 6)")
-    run_manuscript(manuscript_texts(rs_hook=True), bands, rng, args.draws, full=False)
+    run_manuscript(manuscript_texts(setting.hooked()), bands, rng, args.draws, full=False)
     print(f"\n[done in {time.time() - started:.0f} s]")
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
     parser.add_argument("--draws", type=int, default=DRAWS)
     parser.add_argument("--stride", type=int, default=1, help="every k-th text of data/period only (a quick test)")
     return parser.parse_args()
 
 
-def manuscript_texts(rs_hook: bool) -> dict[str, Lines]:
+def manuscript_texts(setting: sources.Sources) -> dict[str, Lines]:
     """The five pages and hands 1, 2, 3 in the reading the MDL inventory of each text picks, and hands 1 to 3 pooled."""
     out = {}
-    for name, doc in cus.manuscript_docs(rs_hook).items():
+    for name, doc in cus.manuscript_docs(setting).items():
         cut = cu.segment(cu.Text(name, doc.lines))
         out[name] = Lines(name, [[cut.best[key][0] for key in line] for line in doc.lines], [m.page for m in doc.meta])
     hands = [out[f"hand {h}"] for h in cu.HANDS]

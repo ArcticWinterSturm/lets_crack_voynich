@@ -32,7 +32,7 @@ Grammar A (exactly)  FRONT  -  o  l  d  r                       (5)
 Grammar B            the same slots with the same option lengths (front 0 1 1 1 1, core 1..5 four times each,
                      back 0 1 1 1 1 1 2 1), every option a string of units drawn uniformly from the wheel alphabet
                      (options distinct inside a slot; code words that coincide as strings kept once).
-Wheel alphabet       the units of the items of rings 1 to 4 of f57v (f57v_reading.joined, canon units), numbered
+Wheel alphabet       the units of the items of rings 1 to 4 of f57v (box.sources.wheel.rings, canon units), numbered
                      signs left out: e o d s y k r l t v ar al f aiin x m p am a aiir q (21).
 Zipf (the rule)      the types of the first SIZE words of the text ranked by count (ties: first seen first); the
                      code words sorted by length in units, ties in a fixed random order drawn per text; the k-th
@@ -56,8 +56,9 @@ Writing              the first SIZE words of the text laid on the lines, paragra
                      book's rows by rank; the only part of the manuscript in the plant, and the same as every earlier
                      plant W); seam "own": the start one of the grammar's own non-empty front options (A and (ii):
                      o l d r; B: B's).
-Reading  manuscript: one loader, corpus.use_reading("remotefox") (his readings of the scan where he made them, ZL
-         elsewhere), canon units through canon_alphabet.unit_readings, a word type takes the reading the MDL
+Reading  manuscript: one loader, box.sources under the battery's transcription and alphabet (his readings of the
+         scan where he made them, ZL elsewhere, by default), the units of the main spelling of every word, a word
+         type takes the reading the MDL
          inventory of cipher_units codes cheapest; hands 1, 2, 3, first SIZE tokens each (word_order_operations.
          manuscript_hands); beside them rs_hook=True (bare r and s both readings).
 Measures (the same code on hands and plants; the first SIZE tokens as written)
@@ -85,34 +86,38 @@ Checks   N0 (letter -> unit, low_entropy_substitution) through this writer and t
 Fit      a measure fits when the range of the texts (min to max) overlaps the range of hands 1 to 3; a candidate
          fits only when every column of COLUMNS fits at one point of the grid (Latin, 25 texts); italianmed beside.
 
+Draws    one random stream per unit (a hand, a period text; box.result.draws).
+
 Run from data/:
-PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/codeword_grammar.py > codeword_grammar_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/codeword_grammar.py [--transcription zl] [--alphabet rs_hook] > codeword_grammar_run.txt
+In the battery: run(sources) (scripts/analysis/run_all.py).
 """
 
 from __future__ import annotations
 
-import csv
 import sys
 import math
 import time
-import corpus
 import random
 import argparse
 import numpy as np
-import f57v_reading
 import canon_alphabet
 import cipher_units as cu
 import core_vocabulary as cv
 import cipher_units_slots as cus
+from box import result
+from box import sources
 from pathlib import Path
 from itertools import product
 from collections import Counter
 from dataclasses import dataclass
+from box.result.draws import stream
 from box.language import word_order
 from box.language import stream_bits
 from collections.abc import Callable
 from analysis.slovo import low_entropy_substitution as les
 
+COST = "heavy"
 SEED = 28
 SIZE = 10000
 DRAWS = 20
@@ -120,7 +125,6 @@ PHI = 0.25
 ERRORS = cv.ERRORS
 NEAR = 0.1
 PERIOD = Path("period")
-RINGS = Path("f57v_prstence.tsv")
 GROUPS = {"latin": "latin_", "italianmed": "italianmed_"}
 FRONT_A = ((), ("o",), ("l",), ("d",), ("r",))
 SIGNS_A = ("k", "t", "p", "f")
@@ -184,30 +188,67 @@ Units = tuple[str, ...]
 Encoder = Callable[[str], Units]
 
 
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the whole run; the hands' profile, the point of the grid nearest to them and its columns, the checks."""
+    found = analyse(setting)
+    rows = found["hands"]
+    numbers = []
+    for h in cu.HANDS:
+        r = rows[f"hand {h}"]
+        numbers += [
+            result.Number(f"H inside {h}", r["H inside"], "bitu", f"entropie jednotky uvnitř slova, ruka {h}"),
+            result.Number(f"length {h}", r["length"], "", f"jednotek na slovo, ruka {h}"),
+            result.Number(f"bits/tr {h}", r["bits/tr"], "bitu", f"bity nad H typu na přechod, ruka {h}"),
+            result.Number(f"s-e {h}", r["s-e"], "", f"vazba začátek–konec slova, ruka {h}"),
+        ]
+    best, hits = found["best"], found["hits"]
+    numbers.append(result.Number("best hits", hits, "", f"sloupců (z {len(COLUMNS)}) trefených nejbližším bodem mřížky (latina)"))
+    said = lambda key: " / ".join(result.czech(rows[f"hand {h}"][key]) for h in cu.HANDS)  # noqa: E731
+    return result.Result(
+        name="codeword_grammar",
+        title="Gramatika kódových slov",
+        question="Vysvětlí rukopis kódová slova z poziční gramatiky (rámy kola), přiřazená latinským slovům Zipfem?",
+        sentence=f"Ruce 1 / 2 / 3: H uvnitř {said('H inside')} bitu, délka {said('length')}, bity nad H typu na přechod {said('bits/tr')}, s-e {said('s-e')}; nejbližší bod mřížky {best} trefí {hits} z {len(COLUMNS)} sloupců.",
+        numbers=tuple(numbers),
+        null="gramatika B (tytéž sloty, náhodné řetězce abecedy kola); ruce se srovnávají s body mřížky",
+        check=result.Check(found["passed"], "N0 (písmeno → jednotka) nesmí sedět, slova z bigramu jednotek rukou musí mít bity na přechod u rukou: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + "."),
+        verdict=("platí" if hits == len(COLUMNS) else "ne") if found["passed"] else "kontrola neprošla",
+        facts=("I206",),
+        reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky; vedle háček r/s; abeceda kola z box.sources.wheel",
+        banner=found["banner"],
+    )
+
+
 def main() -> None:
     args = parse_args()
+    analyse(sources.using(args.transcription, args.alphabet), args.stride)
+
+
+def analyse(setting: sources.Sources, stride: int = 1) -> dict:
+    """The whole run as the printout shows it; returns the hands' rows, the nearest Latin point and its hits, the checks."""
     started = time.time()
-    rng = random.Random(SEED)
-    corpus.use_reading("remotefox")
     print(__doc__.split("\n\n")[0].strip())
-    print("\nreading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3, first", SIZE, "tokens each; plants on the lines of hand 2\n")
+    print(f"\nreading: box.sources, {setting.describe()}, paragraph text, MDL reading per type; hands 1, 2, 3, first", SIZE, "tokens each; plants on the lines of hand 2\n")
     print(PREDICTION)
     print(TOOL_CHANGES)
 
-    wheel = wheel_alphabet()
+    wheel = wheel_alphabet(setting.alphabet)
     print(f"\nwheel alphabet ({len(wheel)}): {' '.join(cu.show((u,)) for u in wheel)}")
     print(f"grammar A: front {' '.join(cu.show(f) or '-' for f in FRONT_A)}; core ({' | '.join(SIGNS_A)}) + e x 0..{E_RUN - 1}; back {' '.join(cu.show(b) or '-' for b in BACK_A)}")
 
-    hands = word_order.manuscript_hands()
+    hands = word_order.manuscript_hands(setting)
+    banner = sources.banner(setting.pages(hands="123", layers=cu.STACK))
+    print(banner)
     pooled = cv.Lines("hands 1-3", [line for h in hands.values() for line in h.lines], [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     classes = les.UnitClasses.of(pooled)
     shape = hands["hand 2"]
 
     print("\n" + "=" * 120 + "\nMANUSCRIPT (same code)")
-    manuscript = {name: profile(text, None, rng) for name, text in hands.items()}
-    for name, text in les.manuscript_hands_rs_hook().items():
-        manuscript[f"{name}, rs_hook"] = profile(text, None, rng)
+    manuscript = {name: profile(text, None, stream(SEED, name)) for name, text in hands.items()}
+    for name, text in les.manuscript_hands_rs_hook(setting).items():
+        manuscript[f"{name}, rs_hook"] = profile(text, None, stream(SEED, name, "rs_hook"))
+    rng = stream(SEED, "bigram words")
     manuscript["check: hands' unit bigram"] = profile(les.bigram_words(pooled, shape, rng), None, rng)
     print_rows(manuscript)
     hand_rows = [manuscript[f"hand {h}"] for h in cu.HANDS]
@@ -217,10 +258,11 @@ def main() -> None:
     results: dict[str, dict[str, list[dict[str, float]]]] = {}
     samples: dict[str, tuple[list[tuple[str, Units]], list[Units]]] = {}
     for group, prefix in GROUPS.items():
-        paths = sorted(PERIOD.glob(f"{prefix}*.txt"))[:: args.stride]
+        paths = sorted(PERIOD.glob(f"{prefix}*.txt"))[::stride]
         results[group] = {p: [] for p in [*points, *REFERENCES]}
         print("\n" + "=" * 120 + f"\n{group.upper()}: {len(paths)} texts")
         for k, path in enumerate(paths, 1):
+            rng = stream(SEED, path.stem)
             words = [w.lower() for w in cus.read_words(path, cv.READ_LIMIT)][:SIZE]
             grammars = {"A": Grammar.wheel(), "B": Grammar.random_like(Grammar.wheel(), wheel, rng)}
             for point in points:
@@ -241,9 +283,10 @@ def main() -> None:
         print(f"  [{time.time() - started:.0f} s]")
 
     print("\n" + "=" * 120 + "\nCHECKS")
-    report_checks(results["latin"], manuscript, hand_rows)
+    checks = report_checks(results["latin"], manuscript, hand_rows)
     print("\n" + "=" * 120 + "\nFIT: the range of the texts (min - max) overlaps the range of hands 1 to 3 (Y), or lies below (lo) / above (hi)")
-    best = {group: report_fit(group, results[group], hand_rows) for group in results}
+    fitted = {group: report_fit(group, results[group], hand_rows) for group in results}
+    best = {group: point for group, (point, _) in fitted.items()}
     print("\n" + "=" * 120 + "\nBITS OVER H TYPE A TRANSITION (one table): median [min max] over the Latin texts; hands and checks as measured")
     report_bits(results, manuscript)
     print("\n" + "=" * 120 + f"\nSAMPLES: the {SAMPLE} commonest types of the first Latin text and their code words (no start, no errors), and the {SAMPLE} commonest written words")
@@ -253,10 +296,13 @@ def main() -> None:
     print(f"  {'hands 1-3':24}written: " + " ".join(cu.show(w) for w, _ in Counter(pooled.tokens()).most_common(SAMPLE)))
     print(f"\nnearest to the hands (most columns fitting, then the distance of the medians): latin {best['latin']}, italianmed {best['italianmed']}")
     print(f"\n[done in {time.time() - started:.0f} s]")
+    return {"hands": manuscript, "best": best["latin"], "hits": fitted["latin"][1], "checks": checks, "passed": all(checks.values()), "banner": banner}
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--transcription", choices=sources.TRANSCRIPTIONS, default="remotefox")
+    parser.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
     parser.add_argument("--stride", type=int, default=1, help="every k-th text of a group only (a quick test)")
     return parser.parse_args()
 
@@ -266,16 +312,12 @@ def grid_points() -> list[str]:
     return points + [f"ii syllable {s}" for s in SEAMS]
 
 
-def wheel_alphabet() -> list[str]:
-    """The canon units of the items of rings 1 to 4 (RemoteFox's reading), the numbered signs left out, by count."""
-    items: dict[str, list[f57v_reading.Item]] = {}
-    with RINGS.open(encoding="utf-8") as table:
-        for row in csv.DictReader(table, delimiter="\t"):
-            items.setdefault(f"prstenec{row['prstenec']}", []).append((row["text"], float(row["uhel_zacatku"]), float(row["uhel_konce"])))
+def wheel_alphabet(alphabet: sources.Alphabet) -> list[str]:
+    """The canon units of the items of rings 1 to 4 (RemoteFox's reading, box.sources.wheel), the numbered signs left out, by count."""
     counts = Counter()
-    for found in f57v_reading.joined(items).values():
-        for text, _, _ in found:
-            for options in canon_alphabet.unit_readings(text):
+    for items in sources.wheel.rings(alphabet=alphabet).values():
+        for item in items:
+            for options in item.units:
                 counts.update(options[0])
     return [u for u, _ in counts.most_common() if not (len(u) == 1 and ord(u) >= canon_alphabet.PRIVATE_USE)]
 
@@ -459,7 +501,7 @@ def marks(rows: list[dict[str, float]], hands: list[dict[str, float]]) -> list[s
     return out
 
 
-def report_checks(latin: dict[str, list[dict[str, float]]], manuscript: dict[str, dict[str, float]], hands: list[dict[str, float]]) -> None:
+def report_checks(latin: dict[str, list[dict[str, float]]], manuscript: dict[str, dict[str, float]], hands: list[dict[str, float]]) -> dict[str, bool]:
     n0 = marks(latin["N0 letter"], hands)
     failing = [m for m, x in zip(COLUMNS, n0) if x != "Y" and m != "colour"]
     print(f"  N0     columns N0 fails besides colour: {', '.join(failing) or 'none'}  -> {'pass' if failing else 'FAIL'}")
@@ -473,10 +515,11 @@ def report_checks(latin: dict[str, list[dict[str, float]]], manuscript: dict[str
         same = [m for m, x, y in zip(COLUMNS, marks(latin[p], hands), marks(latin[b], hands)) if x == y]
         medians = "  ".join(f"{m} {np.nanmedian([r[m] for r in latin[p]]):.3f}/{np.nanmedian([r[m] for r in latin[b]]):.3f}" for m in ("H inside", "bits/tr", "s-e", "c-e"))
         print(f"  GEOM   {p[4:]:18} A against B: same mark in {len(same)}/{len(COLUMNS)} columns; medians A/B  {medians}")
+    return {"N0": bool(failing), "RATIO": near}
 
 
-def report_fit(group: str, rows: dict[str, list[dict[str, float]]], hands: list[dict[str, float]]) -> str:
-    """The fit table; returns the point with most columns fitting (ties: the nearer medians)."""
+def report_fit(group: str, rows: dict[str, list[dict[str, float]]], hands: list[dict[str, float]]) -> tuple[str, int]:
+    """The fit table; returns the point with most columns fitting (ties: the nearer medians) and its columns."""
     print(f"\n  {group}")
     print(f"  {'point':24}" + "".join(f"{m:>9}" for m in COLUMNS) + "   all   besides colour")
     ranked = []
@@ -494,7 +537,7 @@ def report_fit(group: str, rows: dict[str, list[dict[str, float]]], hands: list[
             ranked.append((-hits, distance, point))
         print(f"  {point:24}" + "".join(f"{x:>9}" for x in mk) + f"   {hits}/{len(COLUMNS)}  {besides}/{len(COLUMNS) - 1}" + ("   FITS" if hits == len(COLUMNS) else ""))
     ranked.sort()
-    return ranked[0][2]
+    return ranked[0][2], -ranked[0][0]
 
 
 def report_bits(results: dict[str, dict[str, list[dict[str, float]]]], manuscript: dict[str, dict[str, float]]) -> None:

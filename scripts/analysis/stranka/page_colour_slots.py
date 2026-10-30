@@ -8,11 +8,11 @@ the count of e and the share of A words, features of both frame and core. Remote
 set by pages" (remotefox_teorie.md, line ~201). Colour mainly in the frame -> the page setting picks the frame (his
 outer wheel); mainly in the core -> the setting changes the content too, another machine.
 
-Reading  one loader: corpus.use_reading("remotefox") (his readings of the scan where he made them, ZL elsewhere),
-         paragraph text, every word through canon_alphabet.unit_readings, a word type in the reading the MDL
-         inventory of cipher_units codes cheapest; hands 1, 2, 3, each its first 10 000 tokens
-         (word_order_operations.manuscript_hands, imported); the manuscript again with rs_hook (a bare r or s read as
-         either).
+Reading  one loader: box.sources under the battery's transcription and alphabet (his readings of the scan where he
+         made them, ZL elsewhere, by default), paragraph text, every word the units of its main spelling, a word type
+         in the reading the MDL inventory of cipher_units codes cheapest; hands 1, 2, 3, each its first 10 000 tokens
+         (box.language.word_order.manuscript_hands); the manuscript again with rs_hook (a bare r or s read as
+         either). Draws: one random stream per unit (a hand, a Latin text; box.result.draws).
 Split    cipher_units_slots.slots(word, "units2"), the split of step 4 (word_order_operations' s-e and c-e): the
          first two units the start, the last two the end, the rest the core (empty for words of up to 4 units).
          frame = start + end. "units1" (one unit each side) as the sensitivity: its core is larger.
@@ -43,7 +43,8 @@ Examples per hand the starts, ends and cores (units2) whose share among the inne
 What is merged   nothing (no M1 merge of the starts).
 
 Run from data/:
-PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/page_colour_slots.py > page_colour_slots_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/page_colour_slots.py [--transcription zl] [--alphabet rs_hook] > page_colour_slots_run.txt
+In the battery: run(sources) (scripts/analysis/run_all.py).
 """
 
 from __future__ import annotations
@@ -51,17 +52,20 @@ from __future__ import annotations
 import sys
 import math
 import time
-import corpus
 import random
 import argparse
 import numpy as np
 import cipher_units as cu
 import core_vocabulary as cv
 import cipher_units_slots as cus
-from box.language import word_order
+from box import result
+from box import sources
 from pathlib import Path
 from collections import Counter
+from box.result.draws import stream
+from box.language import word_order
 
+COST = "heavy"
 SEED = 2610
 SIZE = word_order.SIZE
 PLANT_SHARE = 0.5
@@ -102,58 +106,96 @@ Changes of the tool after a test run (none of them after a look at the manuscrip
      core plant 0.050 / 0.050, 0.183 / 0.147, 0.227 / 0.230. The checks K1 and K2 were seen at 0.5 in that run."""
 
 
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the whole run; the colour of frame and core per hand against the place null, the checks K1 to K4."""
+    found = analyse(setting)
+    checks = found["checks"]
+    passed = all(checks.values())
+    frame, core = found["frame"], found["core"]
+    numbers = []
+    for h in cu.HANDS:
+        numbers += [
+            result.Number(f"whole {h}", found["whole"][h], "", f"barva stránky celého slova, ruka {h}"),
+            result.Number(f"frame excess {h}", frame[h], "", f"přebytek rámu nad náhodnými místy, ruka {h}"),
+            result.Number(f"core excess {h}", core[h], "", f"přebytek jádra nad náhodnými místy, ruka {h}"),
+        ]
+    where = {"frame": "v rámu", "core": "v jádru", "both": "v rámu i v jádru"}[found["verdict"]]
+    said = lambda values: " / ".join(result.czech(values[h]) for h in cu.HANDS)  # noqa: E731
+    return result.Result(
+        name="page_colour_slots",
+        title="Barva stránky v rámu a v jádru",
+        question="Leží barva stránky v rámu slova (začátek + konec), nebo v jádru?",
+        sentence=f"Barva stránky celého slova ruce 1 / 2 / 3 {said(found['whole'])}; přebytek rámu nad stejným počtem jednotek z náhodných míst {said(frame)}, jádra {said(core)} (dělení units2): barva leží {where}.",
+        numbers=tuple(numbers),
+        null="stejný počet jednotek z náhodných míst slova (5 losů); slova přeházená přes ruku pro barvu vůbec",
+        check=result.Check(passed, "zasazené nastavení stránky do rámu / do jádra latiny se musí ukázat ve své části, latina bez nastavení nikde, přeházená ruka nikde: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in checks.items()) + "."),
+        verdict=("platí" if found["verdict"] != "both" else "zčásti") if passed else "kontrola neprošla",
+        facts=("I201",),
+        reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky; vedle háček r/s",
+        banner=found["banner"],
+    )
+
+
 def main() -> None:
     args = parse_args()
+    analyse(sources.using(args.transcription, args.alphabet), args.stride, args.plant_share, args.skip_manuscript, args.skip_filler)
+
+
+def analyse(setting: sources.Sources, stride: int = 1, plant_share: float = PLANT_SHARE, skip_manuscript: bool = False, skip_filler: bool = False) -> dict:
+    """The whole run as the printout shows it; returns the hands' colours, the excesses (units2), the checks, the verdict."""
     started = time.time()
-    rng = random.Random(SEED)
-    corpus.use_reading("remotefox")
     print(__doc__.split("\n\n")[0].strip())
-    print("\nreading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3, first", SIZE, "tokens each\n")
+    print(f"\nreading: box.sources, {setting.describe()}, paragraph text, MDL reading per type; hands 1, 2, 3, first", SIZE, "tokens each\n")
     print(PREDICTION)
     print(TOOL_CHANGES)
 
-    hands = word_order.manuscript_hands()
+    hands = word_order.manuscript_hands(setting)
+    banner = sources.banner(setting.pages(hands="123", layers=cu.STACK))
+    print(banner)
     pooled = cv.Lines("hands 1-3", [line for h in hands.values() for line in h.lines], [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = word_order.BookWords.of(pooled, rng)
+    book = word_order.BookWords.of(pooled, stream(SEED, "book"))
     shape = hands["hand 2"]
     page_words = PageWords.of(shape)
 
     manuscript: dict[str, dict[str, dict[str, float]]] = {}
-    if not args.skip_manuscript:
+    if not skip_manuscript:
         print("\n" + "=" * 110 + "\nMANUSCRIPT: page colour of each part of the word")
+        hooked = hands_rs_hook(setting)
         for name, text in hands.items():
-            manuscript[name] = colour_parts(text, rng)
-            manuscript[f"{name}, shuffled across the hand"] = colour_parts(word_order.shuffled_across(text, rng), rng)
-        for name, text in hands_rs_hook().items():
-            manuscript[name] = colour_parts(text, rng)
+            manuscript[name] = colour_parts(text, stream(SEED, name))
+            shuffled = f"{name}, shuffled across the hand"
+            manuscript[shuffled] = colour_parts(word_order.shuffled_across(text, stream(SEED, shuffled)), stream(SEED, shuffled, "colour"))
+        for name, text in hooked.items():
+            manuscript[name] = colour_parts(text, stream(SEED, name))
         print_parts(manuscript)
         print_units(hands)
         print(f"  [{time.time() - started:.0f} s]")
 
         print("\n" + "=" * 110 + "\nEXAMPLES: the pieces (units2) whose share in a line the page explains best (R2 page - null)")
         for name, text in hands.items():
-            print_examples(name, text, rng)
+            print_examples(name, text, stream(SEED, "examples", name))
 
         print("\n" + "=" * 110 + f"\nADJACENT SAME WORD in a line, against the words shuffled inside their lines ({ADJACENT_SHUFFLES}x)")
-        for name, text in [*hands.items(), *hands_rs_hook().items()]:
-            print_adjacent(name, text, rng)
+        for name, text in [*hands.items(), *hooked.items()]:
+            print_adjacent(name, text, stream(SEED, "adjacent", name))
         print(f"  [{time.time() - started:.0f} s]")
 
-    paths = sorted(PERIOD.glob("latin_*.txt"))[:: args.stride]
-    print("\n" + "=" * 110 + f"\nLATIN: {len(paths)} texts, plant share {args.plant_share}")
+    paths = sorted(PERIOD.glob("latin_*.txt"))[::stride]
+    print("\n" + "=" * 110 + f"\nLATIN: {len(paths)} texts, plant share {plant_share}")
     latin: dict[str, list[dict[str, dict[str, float]]]] = {c: [] for c in ("0 base", "frame plant", "core plant", "e book words", "e page words")}
     fits: dict[str, list[dict[str, float]]] = {"e book words": [], "e page words": []}
     for k, path in enumerate(paths, 1):
+        rng = stream(SEED, path.stem)
         words = [w.lower() for w in cus.read_words(path, cv.READ_LIMIT)]
         ciphers = {"text": word_order.Cipher.of([tuple(w) for w in words], seam, units, rng)}
         base = word_order.build("0 base", words, [], ciphers, shape, seam, units, book, rng)
         frequencies = Counter(c for w in words[:SIZE] for c in w)
         latin["0 base"].append(colour_parts(base, rng))
         for mode in ("frame", "core"):
-            latin[f"{mode} plant"].append(colour_parts(planted(base, mode, ciphers["text"], frequencies, args.plant_share, rng), rng))
-        if not args.skip_filler:
+            latin[f"{mode} plant"].append(colour_parts(planted(base, mode, ciphers["text"], frequencies, plant_share, rng), rng))
+        if not skip_filler:
             book_filler = word_order.build("e book words", words, [], ciphers, shape, seam, units, book, rng)
             page_filler = write_page_filler([c for w in words for c in w], shape, seam, units, book, page_words, rng)
             for name, text in (("e book words", book_filler), ("e page words", page_filler)):
@@ -161,20 +203,25 @@ def main() -> None:
                 fits[name].append(word_order.measure_text(text, rng))
         print(f"  {k}/{len(paths)} {path.stem}  [{time.time() - started:.0f} s]", file=sys.stderr, flush=True)
     print_latin(latin)
-    if not args.skip_filler and not args.skip_manuscript:
-        measured = {f"hand {h}": word_order.measure_text(hands[f"hand {h}"], rng) for h in cu.HANDS}
+    if not skip_filler and not skip_manuscript:
+        measured = {f"hand {h}": word_order.measure_text(hands[f"hand {h}"], stream(SEED, "fit", h)) for h in cu.HANDS}
         print("\n  the I140 mode, the filler from the book against from the same page of hand 2: word_order_operations.measure_text")
         word_order.print_summary("latin", fits, measured)
         word_order.report_fit("latin", fits, measured)
     print(f"  [{time.time() - started:.0f} s]")
 
     print("\n" + "=" * 110 + "\nCHECKS AND VERDICT")
-    report(latin, manuscript)
+    found = report(latin, manuscript)
     print(f"\n[done in {time.time() - started:.0f} s]")
+    found["banner"] = banner
+    found["whole"] = {h: manuscript[f"hand {h}"]["units2"]["whole"] for h in cu.HANDS} if manuscript else {}
+    return found
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--transcription", choices=sources.TRANSCRIPTIONS, default="remotefox")
+    parser.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
     parser.add_argument("--stride", type=int, default=1, help="every k-th Latin text only (a quick test)")
     parser.add_argument("--plant-share", type=float, default=PLANT_SHARE)
     parser.add_argument("--skip-manuscript", action="store_true", help="the Latin side only (calibration of the plant)")
@@ -182,20 +229,9 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def hands_rs_hook() -> dict[str, word_order.Written]:
-    """word_order_operations.manuscript_hands with a bare r or s read as either."""
-    docs = cus.manuscript_docs(rs_hook=True)
-    out = {}
-    for hand in cu.HANDS:
-        doc = docs[f"hand {hand}"]
-        cut = cu.segment(cu.Text(doc.name, doc.lines))
-        paragraphs, k = [], -1
-        for meta in doc.meta:
-            k += meta.paragraph_first
-            paragraphs.append(f"{meta.page}:{k}")
-        lines = [[cut.best[key][0] for key in line] for line in doc.lines]
-        out[f"{doc.name}, rs_hook"] = word_order.Written(doc.name, lines, [m.page for m in doc.meta], paragraphs).first(SIZE)
-    return out
+def hands_rs_hook(setting: sources.Sources) -> dict[str, word_order.Written]:
+    """word_order.manuscript_hands with a bare r or s read as either."""
+    return {f"{name}, rs_hook": text for name, text in word_order.manuscript_hands(setting.hooked()).items()}
 
 
 def colour_parts(text: word_order.Written, rng: random.Random) -> dict[str, dict[str, float]]:
@@ -280,14 +316,14 @@ def write_page_filler(letters: list[str], shape: word_order.Written, seam: cv.Se
     """word_order_operations.write_filler ("e book words") with the filler drawn from the words of the same page of the shape."""
     alphabet = sorted(set(letters))
     content = dict(zip(alphabet, rng.sample(book.commonest, len(alphabet))))
-    stream = iter(letters)
+    plain = iter(letters)
     lines, pages, paragraphs = [], [], []
     for slot in word_order.lay_out(SIZE, shape):
         page = slot.page.split(":", 1)[1]
         previous = cv.START
         line = []
         for _ in range(slot.length):
-            letter = next(stream, None) if rng.random() < word_order.CONTENT_SHARE else None
+            letter = next(plain, None) if rng.random() < word_order.CONTENT_SHARE else None
             core = content[letter] if letter is not None else page_words.draw(page, previous, rng)
             word = word_order.with_errors((), core, seam, units, rng)
             line.append(word)
@@ -371,7 +407,8 @@ def print_latin(latin: dict[str, list[dict[str, dict[str, float]]]]) -> None:
             print(f"  {candidate:14}" + "".join(f"{word_order.cell(v):>22}" for v in values.values()))
 
 
-def report(latin: dict[str, list[dict[str, dict[str, float]]]], manuscript: dict[str, dict[str, dict[str, float]]]) -> None:
+def report(latin: dict[str, list[dict[str, dict[str, float]]]], manuscript: dict[str, dict[str, dict[str, float]]]) -> dict:
+    """Prints the checks and the verdict per split; returns the checks, the units2 excesses per hand and the units2 verdict."""
     def med(candidate: str, key: str, definition: str = "units2") -> float:
         rows = [r[definition] for r in latin[candidate]]
         if key == "frame exc":
@@ -387,12 +424,13 @@ def report(latin: dict[str, list[dict[str, dict[str, float]]]], manuscript: dict
     print(f"  K2 core plant: core excess {med('core plant', 'core exc'):+.4f}, frame excess {med('core plant', 'frame exc'):+.4f}  -> {'pass' if k2 else 'FAIL'}")
     print(f"  K3 Latin base: whole {med('0 base', 'whole'):+.4f}, frame {med('0 base', 'frame'):+.4f}, core {med('0 base', 'core'):+.4f}  -> {'pass' if k3 else 'FAIL'}")
     if not manuscript:
-        return
+        return {"checks": {"K1": k1, "K2": k2, "K3": k3}}
 
     shuffled = [manuscript[f"hand {h}, shuffled across the hand"][d] for h in cu.HANDS for d in DEFINITIONS]
     worst = max(abs(r[p]) for r in shuffled for p in PARTS)
     k4 = worst <= 0.01
     print(f"  K4 page null: the largest |colour| of any part of a shuffled hand {worst:.4f}  -> {'pass' if k4 else 'FAIL'}")
+    found: dict = {"checks": {"K1": k1, "K2": k2, "K3": k3, "K4": k4}}
     for definition in DEFINITIONS:
         rows = {h: manuscript[f"hand {h}"][definition] for h in cu.HANDS}
         frame = {h: r["frame"] - r["rnd frame"] for h, r in rows.items()}
@@ -406,6 +444,9 @@ def report(latin: dict[str, list[dict[str, dict[str, float]]]], manuscript: dict
         line = "  ".join(f"hand {h} frame {frame[h]:+.4f} core {core[h]:+.4f}" for h in cu.HANDS)
         valid = "" if (k1 and k2 and k3 and k4) else "  (checks failed: no verdict)"
         print(f"  {definition}: {line}  -> {verdict}{valid}")
+        if definition == "units2":
+            found.update(frame=frame, core=core, verdict=verdict)
+    return found
 
 
 def fmt(x: float) -> str:
@@ -413,4 +454,8 @@ def fmt(x: float) -> str:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except ValueError as error:
+        print(f"error: {error}", file=sys.stderr)
+        sys.exit(1)

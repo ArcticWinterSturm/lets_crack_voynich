@@ -24,10 +24,10 @@ dictionary (the types of the same Latin text in random order, a new order each p
 data/names drawn uniformly), the reference language (italianmed, all its texts), the colour features and the fit
 rule.
 
-Reading  one loader: corpus.use_reading("remotefox") (his readings of the scan where he made them, ZL elsewhere),
-         paragraph text, stack "without noise", every word through canon_alphabet.unit_readings (the a family one
-         unit, ch = e e, a sign in a bench e + X + e in three orders, sh the bench with s, r or d, k and t apart, f
-         and p apart); a word type takes the reading the MDL inventory of cipher_units codes cheapest (as in
+Reading  one loader: box.sources under the battery's transcription and alphabet (his readings of the scan where he
+         made them, ZL elsewhere, by default), paragraph text, stack "without noise", every word the units of its
+         main spelling (the a family one unit, ch = e e, a sign in a bench e + X + e in three orders, sh the bench
+         with s, r, d or y, k and t apart, f and p apart); a word type takes the reading the MDL inventory of cipher_units codes cheapest (as in
          core_vocabulary and cipher_units_slots); hands 1, 2, 3, each cut to its first SIZE tokens.
 Plants   (every candidate, every text of the group: all latin_* texts of data/period, and all italianmed_* texts
          as the reference language) the first SIZE words of the text (NFKD, lower case, letters) laid on the lines,
@@ -75,25 +75,29 @@ Checks   written before the run, printed with the result: the base must show the
          page shuffle must keep the base's page colour and the null must lose it (else the shuffle is wrong).
 Fit      a candidate fits a measure when the range of its texts (min to max) overlaps the range of hands 1 to 3.
 
+Draws    one random stream per unit (a hand, a period text; box.result.draws).
+
 Run from data/:
-PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/sev/word_order_operations.py > word_order_operations_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/sev/word_order_operations.py [--transcription zl] [--alphabet rs_hook] > word_order_operations_run.txt
+In the battery: run(sources) (scripts/analysis/run_all.py).
 """
 
 from __future__ import annotations
 
 import sys
 import time
-import corpus
-import random
 import argparse
 import numpy as np
 import unicodedata
 import cipher_units as cu
 import core_vocabulary as cv
 import cipher_units_slots as cus
+from box import result
+from box import sources
 from pathlib import Path
 from collections import Counter
 from language_model import WORD
+from box.result.draws import stream
 from box.language.word_order import fmt
 from box.language.word_order import SIZE
 from box.language.word_order import build
@@ -107,6 +111,7 @@ from box.language.word_order import SHAPE_MEASURES
 from box.language.word_order import shuffled_across
 from box.language.word_order import manuscript_hands
 
+COST = "heavy"
 SEED = 26
 PERIOD = Path("period")
 NAMES = Path("names")
@@ -150,28 +155,69 @@ Changes of the tool after a test run (every 9th text) that had shown the manuscr
      cipher_units_slots.read_words (it lowers before NFKD; latin_bernard_gordon_de_crisi kept an M and a T: 27 letters)."""
 
 
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the whole run; the hands' link, inner entropy and colour against the Latin candidates, the checks."""
+    found = analyse(setting)
+    hands, latin = found["hands"], found["latin"]
+    median = lambda candidate, m: float(np.nanmedian([r[m] for r in latin[candidate]]))  # noqa: E731
+    numbers = []
+    for h in cu.HANDS:
+        r = hands[f"hand {h}"]
+        numbers += [
+            result.Number(f"F1 {h}", r["F1"], "", f"vazba slov F1, ruka {h}"),
+            result.Number(f"H inside {h}", r["H inside"], "bitu", f"entropie uvnitř slova, ruka {h}"),
+            result.Number(f"colour {h}", r["colour"], "", f"barva stránky, ruka {h}"),
+        ]
+    numbers += [
+        result.Number("F1 base", median("0 base", "F1"), "", "latina bez přeházení, medián F1"),
+        result.Number("F1 a line", median("a line", "F1"), "", "latina přeházená v řádku, medián F1"),
+        result.Number("H inside base", median("0 base", "H inside"), "bitu", "latina, medián entropie uvnitř slova"),
+        result.Number("colour base", median("0 base", "colour"), "", "latina, medián barvy stránky"),
+    ]
+    said = lambda key: " / ".join(result.czech(hands[f"hand {h}"][key]) for h in cu.HANDS)  # noqa: E731
+    return result.Result(
+        name="word_order_operations",
+        title="Kudy mizí návaznost slov",
+        question="Která operace šifry smaže vazbu slovo → slovo latiny a co z rukopisu zůstane nevysvětleno?",
+        sentence=f"Vazba F1 latiny {result.czech(median('0 base', 'F1'))}, po přeházení v řádku {result.czech(median('a line', 'F1'))}, ruce 1 / 2 / 3 {said('F1')}; entropie uvnitř slova latina {result.czech(median('0 base', 'H inside'))}, ruce {said('H inside')}; barva stránky latina {result.czech(median('0 base', 'colour'))}, ruce {said('colour')}.",
+        numbers=tuple(numbers),
+        null="latina přeházená přes celý text (null text) a ruce přeházené přes ruku, stejný kód",
+        check=result.Check(found["passed"], "C1 latina ukáže vazbu, C2 slovník, jména a přeházený text žádnou, C3 přeházení po stránce drží barvu: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + "."),
+        verdict="popis" if found["passed"] else "kontrola neprošla",
+        facts=("I200",),
+        reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky",
+        banner=found["banner"],
+    )
+
+
 def main() -> None:
     args = parse_args()
+    analyse(sources.using(args.transcription, args.alphabet), args.stride)
+
+
+def analyse(setting: sources.Sources, stride: int = 1) -> dict:
+    """The whole run as the printout shows it; returns the hands' rows, the candidates' rows per text and the checks."""
     started = time.time()
-    rng = random.Random(SEED)
-    corpus.use_reading("remotefox")
     print(__doc__.split("\n\n")[0].strip())
-    print("\nreading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3, first", SIZE, "tokens each\n")
+    print(f"\nreading: box.sources, {setting.describe()}, paragraph text, MDL reading per type; hands 1, 2, 3, first", SIZE, "tokens each\n")
     print(PREDICTION)
     print(TOOL_CHANGES)
 
-    hands = manuscript_hands()
+    hands = manuscript_hands(setting)
+    banner = sources.banner(setting.pages(hands="123", layers=cu.STACK))
+    print(banner)
     pooled = cv.Lines("hands 1-3", [line for h in hands.values() for line in h.lines], [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = BookWords.of(pooled, rng)
+    book = BookWords.of(pooled, stream(SEED, "book"))
     shape = hands["hand 2"]
     print(f"\nshape of the plants: hand 2, {len(shape.lines)} lines, {len(set(shape.paragraphs))} paragraphs, {len(set(shape.pages))} pages; substitution targets: " + " ".join(cu.show((u,)) for u in units))
 
     print("\n" + "=" * 110 + "\nMANUSCRIPT (same code)")
     manuscript: dict[str, dict[str, float]] = {}
     for name, text in hands.items():
-        manuscript[name] = measure_text(text, rng)
+        manuscript[name] = measure_text(text, stream(SEED, name))
+        rng = stream(SEED, name, "shuffled")
         manuscript[f"{name}, shuffled across the hand"] = measure_text(shuffled_across(text, rng), rng)
     print_rows(manuscript)
     print(f"  [{time.time() - started:.0f} s]")
@@ -179,10 +225,11 @@ def main() -> None:
     results: dict[str, dict[str, list[dict[str, float]]]] = {}
     names = read_names()
     for group, prefix in GROUPS.items():
-        paths = sorted(PERIOD.glob(f"{prefix}*.txt"))[:: args.stride]
+        paths = sorted(PERIOD.glob(f"{prefix}*.txt"))[::stride]
         results[group] = {c: [] for c in CANDIDATES}
         print("\n" + "=" * 110 + f"\n{group.upper()}: {len(paths)} texts")
         for k, path in enumerate(paths, 1):
+            rng = stream(SEED, path.stem)
             words = [w.lower() for w in cus.read_words(path, cv.READ_LIMIT)]
             ciphers = {"text": Cipher.of([tuple(w) for w in words], seam, units, rng), "names": Cipher.of(names, seam, units, rng)}
             for candidate in CANDIDATES:
@@ -193,15 +240,18 @@ def main() -> None:
         print(f"  [{time.time() - started:.0f} s]")
 
     print("\n" + "=" * 110 + "\nCHECKS (Latin)")
-    report_checks(results["latin"], manuscript)
+    checks = report_checks(results["latin"], manuscript)
     print("\n" + "=" * 110 + "\nFIT: the range of the texts (min - max) overlaps the range of hands 1 to 3")
     for group in results:
         report_fit(group, results[group], manuscript)
     print(f"\n[done in {time.time() - started:.0f} s]")
+    return {"hands": manuscript, "latin": results["latin"], "checks": checks, "passed": all(checks.values()), "banner": banner}
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--transcription", choices=sources.TRANSCRIPTIONS, default="remotefox")
+    parser.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
     parser.add_argument("--stride", type=int, default=1, help="every k-th text of a group only (a quick test)")
     return parser.parse_args()
 
@@ -224,7 +274,7 @@ def print_rows(rows: dict[str, dict[str, float]]) -> None:
         print()
 
 
-def report_checks(latin: dict[str, list[dict[str, float]]], manuscript: dict[str, dict[str, float]]) -> None:
+def report_checks(latin: dict[str, list[dict[str, float]]], manuscript: dict[str, dict[str, float]]) -> dict[str, bool]:
     def median(candidate: str, m: str) -> float:
         return float(np.nanmedian([r[m] for r in latin[candidate]]))
 
@@ -232,19 +282,23 @@ def report_checks(latin: dict[str, list[dict[str, float]]], manuscript: dict[str
     lowest = min(r["F1"] for r in latin["0 base"])
     c1 = median("0 base", "F1") >= 0.05 and median("0 base", "g1") >= 0.05 and lowest > top_hand
     print(f"  C1 base shows the link: median F1 {median('0 base', 'F1'):.3f}, g1 {median('0 base', 'g1'):.3f}; lowest Latin F1 {lowest:.3f} against the highest hand {top_hand:.3f}  -> {'pass' if c1 else 'FAIL'}")
+    checks = {"C1": c1}
     for candidate in ("d dictionary", "d names", "null text"):
         f1, g1 = median(candidate, "F1"), median(candidate, "g1")
         ok = abs(f1) <= 0.01 and abs(g1) <= 0.01
+        checks[f"C2 {candidate}"] = ok
         print(f"  C2 {candidate:13} no link: median F1 {f1:+.4f}, g1 {g1:+.4f}  -> {'pass' if ok else 'FAIL'}")
     base, page, null = median("0 base", "colour"), median("a page", "colour"), median("null text", "colour")
     if base < 0.01:
         print(f"  C3 page colour: base {base:.4f} below 0.01  -> void (the Latin pages carry no colour to keep)")
     else:
         ok = page >= 0.5 * base and null <= 0.5 * base
+        checks["C3"] = ok
         print(f"  C3 page colour: base {base:.4f}, a page {page:.4f}, null text {null:.4f}  -> {'pass' if ok else 'FAIL'}")
     for hand in cu.HANDS:
         row = manuscript[f"hand {hand}, shuffled across the hand"]
         print(f"  hand {hand} shuffled across the hand: F1 {row['F1']:+.4f}, g1 {row['g1']:+.4f}, colour {row['colour']:+.4f}, seam {row['seam']:+.4f}")
+    return checks
 
 
 if __name__ == "__main__":

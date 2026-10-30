@@ -10,7 +10,6 @@ analysis/lavice/bench_reading_axis.py	cteni	a reader of the day the ratchet came
 analysis/popisky/label_state.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
 analysis/sev/word_order_operations.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
 analysis/slovo/abbreviation_law.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
-analysis/slovo/codeword_grammar.py	f57v_prstence	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
 analysis/slovo/codeword_grammar.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
 analysis/slovo/low_entropy_substitution.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
 analysis/stranka/gallows_e_setting.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor

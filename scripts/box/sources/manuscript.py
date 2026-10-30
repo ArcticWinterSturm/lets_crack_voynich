@@ -15,6 +15,14 @@ Shape     A Text is pages, a page paragraphs (the text of paragraphs as corpus.p
           other kind every locus is a paragraph of its own), a paragraph lines, a line Words. The paragraphs and
           the hand, language and kind of a locus come from ZL for his pages too: his loci are the loci of ZL
           (page_readings checks it).
+Placement Every word knows where it stands (30 Oct 2026, data, not a reading): part is the piece of writing of
+          its line it stands in (the line, or the part of a line on one side of a drawing: ZL's <-> and his /;
+          corpus part, FAKTA A35); sign and sign_kind are the extra glyph in front of the line that corpus's layer
+          letters takes off the first word ("L" in a line, "P" on the first line of a paragraph; FAKTA A23), on
+          the first word the first token of the line gives, "" elsewhere; on his pages the sign ZL's layer gives
+          that locus (his first word may not begin with it). locus_type is the type of the locus in ZL (P0, Pb,
+          Lz, Lf, Cc, R1 ...: the kind and the letter after it; the labels' subtypes Lz Ln figure, Lt water, Ls
+          star, Lf Lp plant, Lc vessel, L0 La Lx other). A Page carries its picture ($I of the page: H, A, Z, B ...).
 Wraps     corpus (the table, the paragraphs, the layers), page_readings (his readings; on the pool the bundle
           scripts/page_readings.json), canon_alphabet (through box.sources.alphabet). Nothing in them changes.
 """
@@ -23,10 +31,12 @@ from __future__ import annotations
 
 import re
 import corpus
+import functools
 import itertools
 import contextlib
 import page_readings
 from typing import Literal
+from q_marker import LOCUS
 from dataclasses import field
 from dataclasses import dataclass
 from collections.abc import Iterator
@@ -91,7 +101,7 @@ def pages(reading: Reading = "remotefox", *, hands: str | None = None, language:
 
             first = paragraph[0][0]
             if first.page not in out:
-                out[first.page] = Page(first.page, first.hand, first.language, sources[first.page], [])
+                out[first.page] = Page(first.page, first.hand, first.language, sources[first.page], [], first.picture)
             out[first.page].paragraphs.append(lines)
     return Text(out.values(), reading, alphabet, tuple(layers))
 
@@ -131,6 +141,17 @@ def locus_notes(page: str) -> dict[str, str]:
         found = tag.match(line)
         if found:
             out[found.group(1)] = found.group(2)
+    return out
+
+
+@functools.cache
+def locus_types() -> dict[str, str]:
+    """The type of every locus of ZL (f66r.12 -> P0, f67r1.3 -> Lz): the kind and the letter after it in the locus tag."""
+    out: dict[str, str] = {}
+    for line in paths.ZL.read_text(encoding="latin-1").splitlines():
+        found = LOCUS.match(line)
+        if found:
+            out[f"{found.group(1)}.{found.group(2)}"] = found.group(4) + found.group(5)
     return out
 
 
@@ -190,21 +211,38 @@ def page_source(page: str, by_him: bool, reading: str) -> Source:
 
 def zl_words(tokens: list[corpus.Token], source: Source, alphabet: Alphabet, layers: tuple[str, ...]) -> list[Word]:
     out: list[Word] = []
+    locus = f"{tokens[0].page}.{tokens[0].locus}"
+    locus_type = locus_types().get(locus, "")
     for token in tokens:
-        for glyphs in corpus.words_of(token, layers):
+        sign, kind = line_sign(token)
+        for k, glyphs in enumerate(corpus.words_of(token, layers)):
             written = "".join(glyphs)
-            out.append(Word(written, (written,), token.page, f"{token.page}.{token.locus}", token.kind, token.hand, token.language, len(out), False, source, alphabet))
+            marked = k == 0 and sign
+            out.append(Word(written, (written,), token.page, locus, token.kind, token.hand, token.language, len(out), False, source, alphabet, token.part, sign if marked else "", kind if marked else "", locus_type))
     return out
 
 
 def his_words(line: page_readings.ReadLine, first: corpus.Token, source: Source, alphabet: Alphabet, layers: tuple[str, ...]) -> list[Word]:
     out: list[Word] = []
-    for word in line.words:
+    locus_type = locus_types().get(line.locus, "")
+    sign, kind = line_sign(first)
+    part = 1
+    for k, word in enumerate(line.words):
+        part += line.spaces[k] == "/"
         noise = corpus.noise_of(word.eva)
         if ("noise" in layers and noise != "-") or ("unreadable" in layers and noise == "unreadable"):
             continue
-        out.append(Word(word.eva, word.variants, first.page, line.locus, line.kind, first.hand, first.language, len(out), word.uncertain, source, alphabet))
+        marked = k == 0 and sign
+        out.append(Word(word.eva, word.variants, first.page, line.locus, line.kind, first.hand, first.language, len(out), word.uncertain, source, alphabet, part, sign if marked else "", kind if marked else "", locus_type))
     return out
+
+
+def line_sign(token: corpus.Token) -> tuple[str, str]:
+    """The extra glyph corpus's layer letters takes off in front of a line ("L:y" -> ("y", "L")), on the line's first token only."""
+    if token.place != 1 or token.letter == "-":
+        return "", ""
+    kind, _, glyph = token.letter.partition(":")
+    return glyph, kind
 
 
 @dataclass(frozen=True, slots=True)
@@ -213,7 +251,8 @@ class Word:
     One word of the manuscript where it stands. written is its main EVA (his reading translated back to EVA as
     page_readings does it), variants every EVA spelling of it, the main first (his {a|b}; one for ZL). units are
     the units of the main spelling with all their readings (the alphabet), alternatives the units of every
-    spelling. index is the place in the line from 0; uncertain is his ? after the word.
+    spelling. index is the place in the line from 0; uncertain is his ? after the word. part, sign, sign_kind
+    and locus_type say where it stands (the module, Placement).
     """
 
     written: str
@@ -227,6 +266,10 @@ class Word:
     uncertain: bool
     source: Source
     alphabet: Alphabet
+    part: int = 1
+    sign: str = ""
+    sign_kind: str = ""
+    locus_type: str = ""
     alternatives: tuple[Units, ...] = field(init=False, repr=False)
 
     def __post_init__(self) -> None:
@@ -264,6 +307,7 @@ class Page:
     language: str
     source: Source
     paragraphs: list[list[list[Word]]]
+    picture: str = ""
 
     def lines(self) -> list[list[Word]]:
         return [line for paragraph in self.paragraphs for line in paragraph]

@@ -29,9 +29,13 @@ Checks   Latin from every latin_* text of data/period in the fixed substitution 
          paragraph, shares SHARES; the base. The base's cores have almost no e (the random substitution gives e to a
          rare letter), so the variation is planted.
 What is merged   the words with the same word without e; the numbers of e from 4 up.
+Reading  box.sources under the battery's transcription and alphabet (his readings where he made them, ZL elsewhere,
+         by default), box.language.word_order.manuscript_hands (MDL reading per type, first 10 000 tokens a hand).
+         Draws: one random stream per unit (a hand and variable, a Latin text; box.result.draws).
 
 Run from data/:
-PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/page_e_given_skeleton.py > page_e_given_skeleton_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/page_e_given_skeleton.py [--transcription zl] [--alphabet rs_hook] > page_e_given_skeleton_run.txt
+In the battery: run(sources) (scripts/analysis/run_all.py).
 """
 
 from __future__ import annotations
@@ -39,15 +43,17 @@ from __future__ import annotations
 import sys
 import math
 import time
-import corpus
 import random
 import argparse
 import numpy as np
 import cipher_units as cu
 import core_vocabulary as cv
+from box import result
+from box import sources
 from pathlib import Path
 from collections import Counter
 from dataclasses import dataclass
+from box.result.draws import stream
 from box.language import word_order
 from box.control.information import as_numbers
 from box.control.information import conditional_mi
@@ -56,6 +62,7 @@ from box.control.information import conditional_entropy
 from analysis.stranka import page_colour_core_echo as pce
 from box.control.information import cross_word_correlation
 
+COST = "heavy"
 SEED = 2612
 NULL_DRAWS = 20
 HALVINGS = 10
@@ -94,24 +101,60 @@ Changes of the tool after looking at the manuscript (one test run, every 12th La
      asks the same question (do different words of a page shift alike?) with all pairs."""
 
 
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the whole run; per hand I(e; page | word without e) over its null and the agreement, the checks."""
+    found = analyse(setting)
+    rows = found["hands"]
+    numbers = []
+    for h in cu.HANDS:
+        r = rows[f"hand {h}"]
+        numbers += [
+            result.Number(f"normed {h}", r.normed, "", f"I(počet e; stránka | slovo bez e) nad nulou / H, ruka {h}"),
+            result.Number(f"z {h}", r.z, "", f"z nad nulou, ruka {h}"),
+            result.Number(f"cross {h}", r.cross, "", f"korelace posunu napříč slovy stránky, ruka {h}"),
+            result.Number(f"cross z {h}", r.cross_z, "", f"z korelace napříč slovy, ruka {h}"),
+        ]
+    page = [rows[f"hand {h}"].z >= 3 for h in cu.HANDS]
+    verdict = "platí" if all(page) else "zčásti" if any(page) else "ne"
+    said = lambda key: " / ".join(result.czech(getattr(rows[f"hand {h}"], key)) for h in cu.HANDS)  # noqa: E731
+    return result.Result(
+        name="page_e_given_skeleton",
+        title="Počet e na stránce mimo slovo",
+        question="Říká stránka počet e u šibenice i mimo slovo, ve kterém e sedí (nastavení, ne slovník)?",
+        sentence=f"I(počet e; stránka | slovo bez e) nad nulou, normované, ruce 1 / 2 / 3 {said('normed')} (z {said('z')}); posun různých slov stránky spolu {said('cross')} (z {said('cross_z')}).",
+        numbers=tuple(numbers),
+        null="stránky permutované mezi tokeny každého slova bez e (20 losů)",
+        check=result.Check(found["passed"], "latina s e nastaveným po stránce / odstavci musí dát přebytek, po slově ne: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + "."),
+        verdict=verdict if found["passed"] else "kontrola neprošla",
+        facts=(),
+        reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky; jen slova s vysokým znakem",
+        banner=found["banner"],
+    )
+
+
 def main() -> None:
     args = parse_args()
+    analyse(sources.using(args.transcription, args.alphabet), args.stride)
+
+
+def analyse(setting: sources.Sources, stride: int = 1) -> dict:
+    """The whole run as the printout shows it; returns the rows of e per hand and the checks."""
     started = time.time()
-    rng = random.Random(SEED)
-    corpus.use_reading("remotefox")
     print(__doc__.split("\n\n")[0].strip())
-    print("\nreading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3, first", word_order.SIZE, "tokens each\n")
+    print(f"\nreading: box.sources, {setting.describe()}, paragraph text, MDL reading per type; hands 1, 2, 3, first", word_order.SIZE, "tokens each\n")
     print(PREDICTION)
     print(TOOL_CHANGES)
 
-    hands = word_order.manuscript_hands()
+    hands = word_order.manuscript_hands(setting)
+    banner = sources.banner(setting.pages(hands="123", layers=cu.STACK))
+    print(banner)
     print("\n" + "=" * 110 + f"\nMANUSCRIPT: I(variable; page | word without it), null: pages permuted inside every word without it ({NULL_DRAWS} draws)")
     print_header()
     results = {}
     for variable in VARIABLES:
         for name, text in hands.items():
             tokens = tokens_of(text, variable)
-            results[(variable, name)] = measure(tokens, rng)
+            results[(variable, name)] = measure(tokens, stream(SEED, variable, name))
             print_row(f"{name}, {variable}", results[(variable, name)])
     print(f"  [{time.time() - started:.0f} s]")
 
@@ -119,17 +162,18 @@ def main() -> None:
     for name, text in hands.items():
         print_examples(name, tokens_of(text, "e"))
 
-    paths = sorted(PERIOD.glob("latin_*.txt"))[:: args.stride]
+    paths = sorted(PERIOD.glob("latin_*.txt"))[::stride]
     pooled_lines = [line for h in hands.values() for line in h.lines]
     pooled = cv.Lines("hands 1-3", pooled_lines, [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = word_order.BookWords.of(pooled, rng)
+    book = word_order.BookWords.of(pooled, stream(SEED, "book"))
     shape = hands["hand 2"]
     numbers = [ges.count_core_e(w) for line in pooled_lines for w in line if ges.has_high(w)]
     print("\n" + "=" * 110 + f"\nCHECKS: Latin, {len(paths)} texts, shape of hand 2, e in the core set per page / word / paragraph in a share {SHARES} of the words with a high sign; variable e")
     rows: dict[str, list[Result]] = {}
     for k, path in enumerate(paths, 1):
+        rng = stream(SEED, path.stem)
         base, _, _ = pce.base_text(path, seam, units, book, shape, rng)
         texts = {"0 base": base}
         for share in SHARES:
@@ -170,10 +214,18 @@ def main() -> None:
     if checks and not any(results[("e", n)].z >= 3 for n in hands):
         print("  no hand above the null: the number of e is the page's vocabulary")
     print(f"\n[done in {time.time() - started:.0f} s]")
+    return {
+        "hands": {name: results[("e", name)] for name in hands},
+        "checks": {"K1": k1, "K2": k2, "K3": k3},
+        "passed": checks,
+        "banner": banner,
+    }
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--transcription", choices=sources.TRANSCRIPTIONS, default="remotefox")
+    parser.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
     parser.add_argument("--stride", type=int, default=1, help="every k-th Latin text only (a quick test)")
     return parser.parse_args()
 

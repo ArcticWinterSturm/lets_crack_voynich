@@ -40,9 +40,13 @@ Checks   Latin from every latin_* text of data/period in the fixed substitution 
 Hands    1, 2, 3, whole (the loader of word_order_operations.manuscript_hands without its cut at SIZE tokens: the cut
          would leave 50 / 20 / 11 pairs, whole hands 50 / 20 / 12).
 What is merged   the numbers of e from 4 up.
+Reading  box.sources under the battery's transcription and alphabet (his readings where he made them, ZL elsewhere,
+         by default), cipher_units_slots.manuscript_docs (MDL reading per type). Draws: one random stream per unit
+         (a hand and variable, a Latin text and shape; box.result.draws).
 
 Run from data/:
-PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/page_turn_jump.py > page_turn_jump_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/page_turn_jump.py [--transcription zl] [--alphabet rs_hook] > page_turn_jump_run.txt
+In the battery: run(sources) (scripts/analysis/run_all.py).
 """
 
 from __future__ import annotations
@@ -51,19 +55,22 @@ import re
 import sys
 import math
 import time
-import corpus
 import random
 import argparse
 import numpy as np
 import cipher_units as cu
 import core_vocabulary as cv
 import cipher_units_slots as cus
+from box import result
+from box import sources
 from pathlib import Path
 from collections import Counter
+from box.result.draws import stream
 from box.language import word_order
 from analysis.stranka import gallows_e_setting as ges
 from analysis.stranka import page_colour_core_echo as pce
 
+COST = "heavy"
 SEED = 2613
 BLOCK = 3
 NULL_DRAWS = 20
@@ -110,23 +117,62 @@ Changes of the tool after looking at the manuscript (one test run, every 12th La
      twice the step beside it as a sensitivity, without a rule. K5 stays on the step fixed before."""
 
 
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the whole run; the leaf measure of e per hand (z leaf, z page') and the blocks' J, the checks."""
+    found = analyse(setting)
+    leaves, blocks = found["leaves"], found["blocks"]
+    numbers = []
+    for h in cu.HANDS:
+        r = leaves[f"hand {h}"]
+        numbers += [
+            result.Number(f"z leaf {h}", r["z leaf"], "", f"z listu (líc a rub si blíž než dvě stránky), ruka {h}"),
+            result.Number(f"z page' {h}", r["z page'"], "", f"z struktury stránek proti přeházení, ruka {h}"),
+            result.Number(f"J {h}", blocks[f"hand {h}"]["J"], "", f"poměr skoku v blocích (0 spojitost, 1 skok), ruka {h}"),
+        ]
+    words = {h: leaf_verdict(leaves[f"hand {h}"]) for h in cu.HANDS}
+    kinds = set(words.values())
+    passed = found["passed"]
+    verdict = "nerozhodnuto" if kinds == {"undecided"} else "platí" if len(kinds) == 1 else "zčásti"
+    czech_word = {"undecided": "nerozhodnuto", "the two sides of a leaf are two random pages (a setting per page)": "skok (nastavení po stránce)"}
+    said = "; ".join(f"ruka {h} {czech_word.get(w, 'spojitost přes obrátku')}" for h, w in words.items())
+    zs = " / ".join(result.czech(leaves[f"hand {h}"]["z leaf"]) for h in cu.HANDS)
+    return result.Result(
+        name="page_turn_jump",
+        title="Skok počtu e na obrátce listu",
+        question="Skočí počet e u šibenice na obrátce listu (nastavení šifry), nebo jde dál jako zvyk písaře?",
+        sentence=f"Líc a rub jednoho listu proti dvěma stránkám ruky: z listu ruce 1 / 2 / 3 {zs}; {said}.",
+        numbers=tuple(numbers),
+        null="dvojice náhodných stránek ruky (20 losů) a slova přeházená přes ruku",
+        check=result.Check(passed, "latina s e nastaveným po stránce musí dát skok, se driftem spojitost, po slově nic (list, tvary rukou 1 a 2): " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + "."),
+        verdict=verdict if passed else "kontrola neprošla",
+        facts=(),
+        reads="jedno čtení typu slova (MDL), celé ruce; jen slova s vysokým znakem",
+        banner=found["banner"],
+    )
+
+
 def main() -> None:
     args = parse_args()
+    analyse(sources.using(args.transcription, args.alphabet), args.stride)
+
+
+def analyse(setting: sources.Sources, stride: int = 1) -> dict:
+    """The whole run as the printout shows it; returns the leaf and block rows of e per hand and the checks."""
     started = time.time()
-    rng = random.Random(SEED)
-    corpus.use_reading("remotefox")
     print(__doc__.split("\n\n")[0].strip())
-    print("\nreading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3 whole\n")
+    print(f"\nreading: box.sources, {setting.describe()}, paragraph text, MDL reading per type; hands 1, 2, 3 whole\n")
     print(PREDICTION)
     print(TOOL_CHANGES)
 
-    hands = whole_hands()
+    hands = whole_hands(setting)
+    banner = sources.banner(setting.pages(hands="123", layers=cu.STACK))
+    print(banner)
     print("\n" + "=" * 110 + f"\nMANUSCRIPT: blocks of {BLOCK} lines; D = squared difference of block means")
     print_header()
     results = {}
     for name, text in hands.items():
         for variable in VARIABLES:
-            results[(name, variable)] = measure(text, variable, rng)
+            results[(name, variable)] = measure(text, variable, stream(SEED, "blocks", name, variable))
             print_row(f"{name}, {variable}", results[(name, variable)])
     print(f"  [{time.time() - started:.0f} s]")
 
@@ -135,7 +181,7 @@ def main() -> None:
     leaves = {}
     for name, text in hands.items():
         for variable in VARIABLES:
-            leaves[(name, variable)] = leaf(text, variable, rng)
+            leaves[(name, variable)] = leaf(text, variable, stream(SEED, "leaf", name, variable))
             print_leaf_row(f"{name}, {variable}", leaves[(name, variable)])
 
     print("\n" + "=" * 110 + "\nEXAMPLES in the wheel alphabet: the last line of a recto and the first line of its verso, e (block means)")
@@ -144,20 +190,21 @@ def main() -> None:
 
     print("\n" + "=" * 110 + f"\nSIDE (descriptive): the pages' mean e (pages with >= {MIN_PAGE_TOKENS} words with a high sign), bins of 0.25")
     for name, text in hands.items():
-        print_discreteness(name, text, rng)
+        print_discreteness(name, text, stream(SEED, "side", name))
 
-    paths = sorted(PERIOD.glob("latin_*.txt"))[:: args.stride]
+    paths = sorted(PERIOD.glob("latin_*.txt"))[::stride]
     pooled_lines = [line for h in hands.values() for line in h.lines]
     pooled = cv.Lines("hands 1-3", pooled_lines, [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = word_order.BookWords.of(pooled, rng)
+    book = word_order.BookWords.of(pooled, stream(SEED, "book"))
     numbers = [ges.count_core_e(w) for line in pooled_lines for w in line if ges.has_high(w)]
     rows: dict[tuple[str, str], list[dict]] = {}
     for shape_name in SHAPES:
         shape = hands[shape_name]
         print("\n" + "=" * 110 + f"\nCHECKS: Latin, {len(paths)} texts, shape of {shape_name}, share {SHARE}; variable e")
         for k, path in enumerate(paths, 1):
+            rng = stream(SEED, shape_name, path.stem)
             base, _, _ = pce.base_text(path, seam, units, book, shape, rng)
             base = without_cycle(base)
             texts = {
@@ -179,7 +226,7 @@ def main() -> None:
     print(f"  [{time.time() - started:.0f} s]")
 
     print("\n" + "=" * 110 + "\nCHECKS AND VERDICT (hand 1 by the checks in its shape, hands 2 and 3 by the checks in the shape of hand 2)")
-    passed = {}
+    passed, checks = {}, {}
     for shape_name in SHAPES:
         med = lambda c, key: float(np.nanmedian([m[key] for m in rows[(shape_name, c)]]))  # noqa: E731
         k0 = med("0 base", "z page") < 2
@@ -196,6 +243,7 @@ def main() -> None:
         print(f"    K4 (ii) per page, leaf: z leaf {med('(ii) page', 'z leaf'):+.1f}  -> {verdict_word(k4)}")
         print(f"    K5 drift, leaf: z leaf {med('drift', 'z leaf'):+.1f}  -> {verdict_word(k5)}   (drift x2, no rule: z leaf {med('drift x2', 'z leaf'):+.1f})")
         passed[shape_name] = {"blocks": k0 and k1 and k2 and k3, "leaf": k3 and k4 and k5}
+        checks.update({f"{key} {shape_name}": value for key, value in (("K3", k3), ("K4", k4), ("K5", k5))})
     for (name, variable), r in leaves.items():
         ok = passed[name if name in passed else "hand 2"]["leaf"]
         print(f"  leaf {name}, {variable}: {r['n leaf']} folios, beta' {r["beta'"]:.4f}, gamma' {r["gamma'"]:.4f}, delta' {r["delta'"]:.4f} ({r['n delta']}), z leaf {r['z leaf']:+.1f}, z page' {r["z page'"]:+.1f}  -> {leaf_verdict(r)}{'' if ok else '  (checks failed: no verdict)'}")
@@ -203,10 +251,19 @@ def main() -> None:
         ok = passed[name if name in passed else "hand 2"]["blocks"]
         print(f"  blocks {name}, {variable}: {r['n beta']} folios, J {r['J']:.2f}, z continuity {r['z cont']:+.1f}, z jump {r['z jump']:+.1f}, z page {r['z page']:+.1f}  -> {verdict(r)}{'' if ok else '  (checks failed: no verdict)'}")
     print(f"\n[done in {time.time() - started:.0f} s]")
+    return {
+        "leaves": {name: leaves[(name, "e")] for name in hands},
+        "blocks": {name: results[(name, "e")] for name in hands},
+        "checks": checks,
+        "passed": all(checks.values()),
+        "banner": banner,
+    }
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--transcription", choices=sources.TRANSCRIPTIONS, default="remotefox")
+    parser.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
     parser.add_argument("--stride", type=int, default=1, help="every k-th Latin text only (a quick test)")
     return parser.parse_args()
 
@@ -276,9 +333,9 @@ def print_leaf_row(label: str, r: dict[str, float]) -> None:
     print(f"  {label:14}{r['n leaf']:>7}{r["beta'"]:>9.4f}{r["gamma'"]:>9.4f}{r["delta'"]:>9.4f}{r['n delta']:>8}{r['z leaf']:>+8.1f}{r["z page'"]:>+8.1f}")
 
 
-def whole_hands() -> dict[str, word_order.Written]:
-    """Hands 1, 2, 3 as word_order_operations.manuscript_hands, without the cut at SIZE tokens."""
-    docs = cus.manuscript_docs(rs_hook=False)
+def whole_hands(setting: sources.Sources) -> dict[str, word_order.Written]:
+    """Hands 1, 2, 3 as word_order.manuscript_hands, without the cut at SIZE tokens."""
+    docs = cus.manuscript_docs(setting)
     out = {}
     for hand in cu.HANDS:
         doc = docs[f"hand {hand}"]

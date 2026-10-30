@@ -42,9 +42,13 @@ Checks   Latin from every latin_* text of data/period in the fixed substitution 
          over pairs of different words). The random substitution gives e to a rare Latin letter in most texts, so
          the cores of the base have almost no e: the whole variation of the number of e in the checks is planted.
 What is merged   nothing; the numbers of e at the top are capped (4 in the core, 6 in the word).
+Reading  box.sources under the battery's transcription and alphabet (his readings where he made them, ZL elsewhere,
+         by default), box.language.word_order.manuscript_hands (MDL reading per type, first 10 000 tokens a hand).
+         Draws: one random stream per unit (a hand, a Latin text; box.result.draws).
 
 Run from data/:
-PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/gallows_e_setting.py > gallows_e_setting_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/gallows_e_setting.py [--transcription zl] [--alphabet rs_hook] > gallows_e_setting_run.txt
+In the battery: run(sources) (scripts/analysis/run_all.py).
 """
 
 from __future__ import annotations
@@ -52,17 +56,20 @@ from __future__ import annotations
 import sys
 import math
 import time
-import corpus
 import random
 import argparse
 import numpy as np
 import cipher_units as cu
 import core_vocabulary as cv
+from box import result
+from box import sources
 from pathlib import Path
 from collections import Counter
+from box.result.draws import stream
 from box.language import word_order
 from analysis.stranka import page_colour_core_echo as pce
 
+COST = "heavy"
 SEED = 2610
 NULL_DRAWS = 20
 CONTROL_DRAWS = 20
@@ -115,17 +122,55 @@ Changes of the tool after looking at the manuscript (one test run, every 8th Lat
      nothing in the checks stood for a page vocabulary. Added the check (v) content (see Checks)."""
 
 
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the whole run; per hand the line and page excess of e in the core, the checks K0 to K3."""
+    found = analyse(setting)
+    rows = found["hands"]
+    passed = found["passed"]
+    numbers = []
+    for h in cu.HANDS:
+        r = rows[f"hand {h}"]
+        numbers += [
+            result.Number(f"line x {h}", r["line x"], "", f"přebytek sousedů v řádku / nula, ruka {h}"),
+            result.Number(f"line z {h}", r["line z"], "", f"z přebytku sousedů v řádku, ruka {h}"),
+            result.Number(f"page {h}", r["page"], "", f"přebytek stránky (b)/(c), ruka {h}"),
+            result.Number(f"page z {h}", r["page z"], "", f"z přebytku stránky, ruka {h}"),
+        ]
+    page = all(rows[f"hand {h}"]["page z"] >= Z_BAR for h in cu.HANDS)
+    line = any(rows[f"hand {h}"]["line x"] >= LINE_BAR and rows[f"hand {h}"]["line z"] >= Z_BAR for h in cu.HANDS)
+    verdict = "platí" if page and not line else "zčásti" if page or line else "ne"
+    said = lambda key: " / ".join(result.czech(rows[f"hand {h}"][key]) for h in cu.HANDS)  # noqa: E731
+    return result.Result(
+        name="gallows_e_setting",
+        title="Počet e u šibenice: nastavení řádku, nebo stránky",
+        question="Je počet e u šibenice nastavení (drží mezi slovy řádku nebo stránky), nebo slovník stránky?",
+        sentence=f"Počet e v jádru: přebytek sousedů v řádku nad nulou ruce 1 / 2 / 3 ×{said('line x')} (z {said('line z')}), přebytek stránky {said('page')} (z {said('page z')}); {'vlastnost stránky, ne řádku' if page and not line else 'řádek nese nastavení' if line else 'stránka nic nenese'}.",
+        numbers=tuple(numbers),
+        null="slova přeházená uvnitř stránky (řádek) a přes ruku (stránka), 20 losů",
+        check=result.Check(passed, "latina s počtem e nastaveným po řádku / stránce / slově musí ukázat svůj rozsah, základ a nastavení po slově nic: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + "."),
+        verdict=verdict if passed else "kontrola neprošla",
+        facts=(),
+        reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky; jen slova s vysokým znakem",
+        banner=found["banner"],
+    )
+
+
 def main() -> None:
     args = parse_args()
+    analyse(sources.using(args.transcription, args.alphabet), args.stride)
+
+
+def analyse(setting: sources.Sources, stride: int = 1) -> dict:
+    """The whole run as the printout shows it; returns e in core of every hand (all words) and the checks."""
     started = time.time()
-    rng = random.Random(SEED)
-    corpus.use_reading("remotefox")
     print(__doc__.split("\n\n")[0].strip())
-    print("\nreading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3, first", word_order.SIZE, "tokens each\n")
+    print(f"\nreading: box.sources, {setting.describe()}, paragraph text, MDL reading per type; hands 1, 2, 3, first", word_order.SIZE, "tokens each\n")
     print(PREDICTION)
     print(TOOL_CHANGES)
 
-    hands = word_order.manuscript_hands()
+    hands = word_order.manuscript_hands(setting)
+    banner = sources.banner(setting.pages(hands="123", layers=cu.STACK))
+    print(banner)
     print("\n" + "=" * 110 + f"\nMANUSCRIPT: P(same value) over pairs of words with a high sign; nulls {NULL_DRAWS} draws")
     results = {}
     for inner in (False, True):
@@ -133,26 +178,27 @@ def main() -> None:
         for name, text in hands.items():
             text = inner_only(text) if inner else text
             values = feature_values(text, FEATURES)
-            results[(inner, name)] = measure(values, text, FEATURES, NULL_DRAWS, rng)
+            results[(inner, name)] = measure(values, text, FEATURES, NULL_DRAWS, stream(SEED, "manuscript", inner, name))
             print_measure(name, results[(inner, name)])
     print(f"  [{time.time() - started:.0f} s]")
 
     print("\n" + "=" * 110 + "\nEXAMPLES in the wheel alphabet (core in brackets, its number of e after the line)")
     for name, text in hands.items():
-        print_examples(name, text, rng)
+        print_examples(name, text, stream(SEED, "examples", name))
 
-    paths = sorted(PERIOD.glob("latin_*.txt"))[:: args.stride]
+    paths = sorted(PERIOD.glob("latin_*.txt"))[::stride]
     pooled_lines = [line for h in hands.values() for line in h.lines]
     pooled = cv.Lines("hands 1-3", pooled_lines, [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = word_order.BookWords.of(pooled, rng)
+    book = word_order.BookWords.of(pooled, stream(SEED, "book"))
     shape = hands["hand 2"]
     numbers = [count_core_e(w) for line in pooled_lines for w in line if has_high(w)]
     print("\n" + "=" * 110 + f"\nCHECKS: Latin, {len(paths)} texts, shape of hand 2, e in the core set per line / page / word in a share {SHARES} of the words with a high sign")
     print("  the numbers of e set, drawn from the hands' cores: " + "  ".join(f"{k}: {v / len(numbers):.3f}" for k, v in sorted(Counter(numbers).items())))
     rows: dict[str, list[dict]] = {}
     for k, path in enumerate(paths, 1):
+        rng = stream(SEED, path.stem)
         base, _, _ = pce.base_text(path, seam, units, book, shape, rng)
         texts = {"0 base": base}
         for share in SHARES:
@@ -192,10 +238,18 @@ def main() -> None:
             print(f"      diagnosis (no rule fixed before the run): line against its neighbour line (a2)/(b1) x{r['near x']:.3f} (z {r['near z']:+.1f}); drift (b1)/(b) x{r['drift x']:.3f} (z {r['drift z']:+.1f}); paragraph (bp)/(b) x{r['para x']:.3f} (z {r['para z']:+.1f})")
             print(f"      different words only: (a)/(b) x{r['line ne x']:.3f} (z {r['line ne z']:+.1f}), (a2)/(b1) x{r['near ne x']:.3f} (z {r['near ne z']:+.1f}), page (b)/(c) {r['page ne']:.3f} (z {r['page ne z']:+.1f})")
     print(f"\n[done in {time.time() - started:.0f} s]")
+    return {
+        "hands": {name: results[(False, name)]["e in core"] for name in hands},
+        "checks": {"K0": k0, "K1": k1, "K2": k2, "K3": k3},
+        "passed": checks,
+        "banner": banner,
+    }
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--transcription", choices=sources.TRANSCRIPTIONS, default="remotefox")
+    parser.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
     parser.add_argument("--stride", type=int, default=1, help="every k-th Latin text only (a quick test)")
     return parser.parse_args()
 

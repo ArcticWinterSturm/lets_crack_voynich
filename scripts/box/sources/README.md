@@ -43,6 +43,7 @@ for word in text.words():
 | stroj pro programy | `sources.wheel.device()` | `box.wheel.programs.Wheel` nad `rings()` | totéž |
 | úhel každého glyfu a jednotky v položce (prstence 1–4, střed = 0, `dairal` = 5) | `sources.wheel.glyphs(1)`, `glyph_rings()` | `scripts/box/sources/data/f57v_glyph_angles.tsv` (změřeno na skenu, `scripts/f57v_glyph_angles.py`) | jeho čtení kola |
 | pravítko, nit, otáčení disků | `box.wheel` (`scripts/box/wheel/README.md`) | nad `glyphs()` | disky `12\|34` |
+| kde slovo stojí: kus řádku za kresbou, znak navíc před řádkem, typ lokusu (podtyp popisku), obrázek stránky | `word.part`, `word.sign` + `word.sign_kind` (`"L"` / `"P"`), `word.locus_type` (`P0`, `Lz`, `Lf` …), `page.picture` | ZL: `corpus` (`part`, vrstva `letters`), značka lokusu v `data/ZL3b-n.txt`; jeho stránky: jeho `/`, znak lokusu ze ZL | oddíl „Kde slovo stojí“ |
 | f66r řádky | `sources.f66r.lines()`; `"paper"`, `"zl"` | `remotefox/cteni/f66r.txt`; `papir_prepis.txt`; ZL | `cteni` |
 | f66r sloupce s výškami | `sources.f66r.column()` | `data/f66r_sloupce.tsv` + jeho texty z `cteni` | – |
 | f66r bloky (slovo sloupce + znaky + řádky) | `sources.f66r.blocks()`; `by="height"` | dělení podle `papir_prepis.txt` (kde není, jeho kopie `scripts/box/sources/data/papir_prepis.json`); podle výšky na skenu | podle papíru |
@@ -54,6 +55,19 @@ for word in text.words():
 Profil = `Alphabet` se jménem a sha (`profile()`): sha256 jeho přepínačů v kanonické podobě, jméno `canon` pro přepínače kanonu, jinak přepínače, které se od kanonu liší. Nese ho registrace běhu (`box.control` přes `fingerprint()["profile"]`), takže běh pod jinou abecedou je jiná registrace. VM2 ať staví tabulky z profilu a trace nese jeho jméno ([zadání VM2](../../../docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md), doplněk 29. 10.).
 
 Zástrčka pro hypotézy o lavici: přepínač `bench` (RemoteFox 28. 10., TODO T128: „toggle na interpretaci znaku v lavici“, tři výklady: `e` + znak + `e` / lavice jako samostatná jednotka / lavice jako značka; 29. 10.: co písař z kola pro lavici bere, „je zatim otevrena otazka … option na to ze az to zjistime, neco tam zapadne“). Mění jen lavice v textu (`ch`, `ckh` `cth` `cph` `cfh`, `sh` jako lavice, holé `c` před šibenicí); všechno ostatní čte jako kanon. Pod `unit` a `mark` stojí v textu znaky, které kolo nemá (`cth`, `^`): kterou položkou kola se píšou (jeho otázka 29. 10.: je `e` na kole písmeno, nebo `c` z `ch`, které posílá znak do lavice), je hypotéza lamače nebo VM, ne volba zdrojů. Výchozí `canon` čte beze změny (test `tests/box/sources/test_sources_profile.py`). Nová hypotéza = nová hodnota v `BENCHES` a větev v `Alphabet.bench_readings`.
+
+## Kde slovo stojí (30. 10. 2026)
+
+Data o místě slova, ne čtení (čtení se tím nemění, jen se dá zeptat, kde slovo stojí; dřív to analýzy braly z `corpus.tokens()` mimo dveře):
+
+| pole | co | ZL | jeho stránky |
+|---|---|---|---|
+| `word.part` | kus psaní řádku, ve kterém slovo stojí (řádek, nebo část řádku na jedné straně kresby; FAKTA A35: písař začíná za kresbou znovu), od 1 | `corpus` `part` (ZL `<->`) | jeho `/` v `remotefox/cteni` |
+| `word.sign`, `word.sign_kind` | znak navíc před řádkem, který vrstva `letters` korpusu ubírá prvnímu slovu (FAKTA A23): `"L"` v řádku, `"P"` na prvním řádku odstavce; jen na prvním slově, které dá první token řádku, jinde `""` | `corpus` `letter` (`L:y`) | znak, který vrstva dá témuž lokusu v ZL (jeho první slovo jím začínat nemusí) |
+| `word.locus_type` | typ lokusu v ZL: druh a písmeno za ním (`P0`, `Pb`, `Lz`, `Cc` …); podtypy popisků `Lz` `Ln` postava, `Lt` voda, `Ls` hvězda, `Lf` `Lp` rostlina, `Lc` nádoba, `L0` `La` `Lx` jiné | značka lokusu v `data/ZL3b-n.txt` (`manuscript.locus_types()`) | týž lokus v ZL |
+| `page.picture` | obrázek stránky (`$I`: `H`, `A`, `Z`, `B` …) | `corpus` `picture` | ZL |
+
+Slovo samo (`written`, `units`) se podle vrstev nemění: pod vrstvou `letters` je na stránkách ZL znak už ubraný (kmen), na jeho stránkách ne (naučené vrstvy na ně nesahají, `setting.py`). Testy `tests/box/sources/test_sources_placement.py` (každé slovo ZL proti svému tokenu `corpus`, jeho `/`, znak jeho lokusu, obrázek).
 
 ## Čtení a jeho meze
 
@@ -113,7 +127,7 @@ Seznam programů (`wheel_programs_list`) rohatka zatím nehlídá, protože ho b
 | `provenance.py` | `Source`, `banner()`, `fingerprint()` (abeceda, její profil (jméno, sha) + jedna sha256 přes čtecí vrstvu: moduly `box.sources`, jejich data, `canon_alphabet`, `corpus`, `page_readings` i s balíkem, `f57v_reading`, `f57v_drawing`; jde do registrace `box.control`) |
 | `alphabet.py` | `Alphabet`, `CANON`, `RS_HOOK` nad `canon_alphabet.unit_readings`; `profile()` (jméno, sha), přepínač `bench` (`canon` / `unit` / `mark`, `BENCH_MARK`, `bench_slots`) |
 | `setting.py` | `Sources`, `using()`: přepis + profil abecedy pro baterii analýz (`box.result`); smíšené vrstvy na jeho stránkách |
-| `manuscript.py` | `pages`, `page`, `lines`, `words`, `read_pages`, `diff`; `Word`, `Page`, `Text` nad `corpus` a `page_readings` |
+| `manuscript.py` | `pages`, `page`, `lines`, `words`, `read_pages`, `diff`, `locus_types`; `Word` (i kde stojí: `part`, `sign`, `locus_type`), `Page` (`picture`), `Text` nad `corpus` a `page_readings` |
 | `wheel.py` | `rings`, `items`, `row`, `geometry`, `centre`, `device` nad `f57v_prstence.tsv` a `f57v_reading` (ten se nemění); `glyphs`, `glyph_rings`, `pieces`, `unit_spans` nad `f57v_glyph_angles.tsv` |
 | `f66r.py` | `lines`, `column`, `blocks`, `forms` |
 | `corpora.py` | `languages`, `texts`, `words` nad `metrics` a `language_model` |

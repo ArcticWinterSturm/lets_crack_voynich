@@ -31,8 +31,9 @@ Candidates (one table per text, drawn at random inside the classes; each written
   K4 ending + e/o      a common ending -> one ending sign; in the stem a consonant -> a body unit, a front vowel -> e,
                        a back vowel -> o (an abbreviation of the endings, a two-vowel script)
   K5 ending + skeleton as K4, the stem vowels left out except the first letter of the word (-> o)
-Reading  manuscript: one loader, corpus.use_reading("remotefox") (his readings of the scan where he made them, ZL
-         elsewhere), canon units through canon_alphabet.unit_readings, a word type takes the reading the MDL
+Reading  manuscript: one loader, box.sources under the battery's transcription and alphabet (his readings of the
+         scan where he made them, ZL elsewhere, by default), the units of the main spelling of every word (box.
+         language.word_order.manuscript_hands), a word type takes the reading the MDL
          inventory of cipher_units codes cheapest; hands 1, 2, 3, first 10 000 tokens each; once more with
          rs_hook=True (bare r and s both readings). Plants: the first 10 000 words of the text laid on the lines of
          hand 2 (word_order_operations.lay_out).
@@ -53,8 +54,11 @@ Null     the negative check N0 (a fixed letter substitution must lie above the h
          are not compared with a null, only with the candidates.
 Fit      a candidate fits a measure when the range of its texts (min to max) overlaps the range of hands 1 to 3.
 
+Draws    one random stream per unit (a hand, a period text and candidate; box.result.draws).
+
 Run from data/:
-PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/low_entropy_substitution.py > low_entropy_substitution_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/low_entropy_substitution.py [--transcription zl] [--alphabet rs_hook] > low_entropy_substitution_run.txt
+In the battery: run(sources) (scripts/analysis/run_all.py).
 """
 
 from __future__ import annotations
@@ -62,19 +66,22 @@ from __future__ import annotations
 import sys
 import math
 import time
-import corpus
 import random
 import argparse
 import numpy as np
 import cipher_units as cu
-from box.language import stream_bits
 import core_vocabulary as cv
 import cipher_units_slots as cus
-from box.language import word_order
+from box import result
+from box import sources
 from pathlib import Path
 from collections import Counter
+from box.result.draws import stream
+from box.language import word_order
+from box.language import stream_bits
 from collections.abc import Callable
 
+COST = "heavy"
 SEED = 27
 SIZE = 10000
 DRAWS = 20
@@ -134,17 +141,54 @@ Units = tuple[str, ...]
 Encoder = Callable[[str], Units]
 
 
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the whole run; the hands' H inside, length, types and ratio, the best candidate and its fit, the checks."""
+    found = analyse(setting)
+    rows = found["hands"]
+    numbers = []
+    for h in cu.HANDS:
+        r = rows[f"hand {h}"]
+        numbers += [
+            result.Number(f"H inside {h}", r["H inside"], "bitu", f"entropie jednotky uvnitř slova, ruka {h}"),
+            result.Number(f"length {h}", r["length"], "", f"jednotek na slovo, ruka {h}"),
+            result.Number(f"types M1 {h}", r["types M1"], "", f"typů po sloučení začátků, ruka {h}"),
+            result.Number(f"H type {h}", r["H type"], "bitu", f"bity typu slova, ruka {h}"),
+            result.Number(f"ratio {h}", r["ratio"], "", f"cena hláskování / H typu, ruka {h}"),
+        ]
+    best, hits = found["best"], found["hits"]
+    numbers.append(result.Number("best hits", hits, "", f"cílů (z {len(TARGETS)}) trefených nejlepším kandidátem latiny"))
+    said = lambda key: " / ".join(result.czech(rows[f"hand {h}"][key]) for h in cu.HANDS)  # noqa: E731
+    return result.Result(
+        name="low_entropy_substitution",
+        title="Záměna s nízkou entropií",
+        question="Dá záměna latiny po písmenech s pevným vzorem entropii uvnitř slova, délku a slovník rukopisu naráz?",
+        sentence=f"Ruce 1 / 2 / 3: H uvnitř {said('H inside')} bitu, délka {said('length')}, typy {said('types M1')}, cena hláskování / H typu {said('ratio')}; nejlepší kandidát latiny {best} trefí {hits} ze {len(TARGETS)} cílů.",
+        numbers=tuple(numbers),
+        null="negativní kontrola N0 (pevná záměna písmen musí ležet nad rukama v H uvnitř); ruce se srovnávají s kandidáty",
+        check=result.Check(found["passed"], "NEG, POS, MOVE a slova z bigramu jednotek rukou (poměr u rukou): " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + "."),
+        verdict=("platí" if hits == len(TARGETS) else "ne") if found["passed"] else "kontrola neprošla",
+        facts=("I203", "I204"),
+        reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky; vedle háček r/s",
+        banner=found["banner"],
+    )
+
+
 def main() -> None:
     args = parse_args()
+    analyse(sources.using(args.transcription, args.alphabet), args.stride)
+
+
+def analyse(setting: sources.Sources, stride: int = 1) -> dict:
+    """The whole run as the printout shows it; returns the hands' rows, the best Latin candidate, the checks."""
     started = time.time()
-    rng = random.Random(SEED)
-    corpus.use_reading("remotefox")
     print(__doc__.split("\n\n")[0].strip())
-    print("\nreading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3, first", SIZE, "tokens each; plants on the lines of hand 2\n")
+    print(f"\nreading: box.sources, {setting.describe()}, paragraph text, MDL reading per type; hands 1, 2, 3, first", SIZE, "tokens each; plants on the lines of hand 2\n")
     print(PREDICTION)
     print(TOOL_CHANGES)
 
-    hands = word_order.manuscript_hands()
+    hands = word_order.manuscript_hands(setting)
+    banner = sources.banner(setting.pages(hands="123", layers=cu.STACK))
+    print(banner)
     pooled = cv.Lines("hands 1-3", [line for h in hands.values() for line in h.lines], [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     classes = UnitClasses.of(pooled)
@@ -153,9 +197,10 @@ def main() -> None:
     print(f"ending signs: {' '.join(cu.show((u,)) for u in classes.endings)};  body: {' '.join(cu.show((u,)) for u in classes.body)}")
 
     print("\n" + "=" * 110 + "\nMANUSCRIPT (same code)")
-    manuscript = {name: measure_text(text, rng) for name, text in hands.items()}
-    for name, text in manuscript_hands_rs_hook().items():
-        manuscript[f"{name}, rs_hook"] = measure_text(text, rng)
+    manuscript = {name: measure_text(text, stream(SEED, name)) for name, text in hands.items()}
+    for name, text in manuscript_hands_rs_hook(setting).items():
+        manuscript[f"{name}, rs_hook"] = measure_text(text, stream(SEED, name, "rs_hook"))
+    rng = stream(SEED, "bigram words")
     manuscript["check: hands' unit bigram"] = measure_text(bigram_words(pooled, shape, rng), rng)
     print_rows(manuscript)
     hand_rows = [manuscript[f"hand {h}"] for h in cu.HANDS]
@@ -166,13 +211,14 @@ def main() -> None:
     samples: dict[str, list[tuple[str, Units]]] = {}
     commonest: dict[str, list[Units]] = {}
     for group, prefix in GROUPS.items():
-        paths = sorted(PERIOD.glob(f"{prefix}*.txt"))[:: args.stride]
+        paths = sorted(PERIOD.glob(f"{prefix}*.txt"))[::stride]
         results[group] = {c: [] for c in CANDIDATES}
         print("\n" + "=" * 110 + f"\n{group.upper()}: {len(paths)} texts")
         for k, path in enumerate(paths, 1):
             words = [w.lower() for w in cus.read_words(path, cv.READ_LIMIT)]
             shared = []
             for candidate in CANDIDATES:
+                rng = stream(SEED, path.stem, candidate)
                 encode, lost = make_encoder(candidate, words, classes, rng)
                 shared.append(f"{candidate.split()[0]} {lost}")
                 text = write(words[:SIZE], encode, shape, seam, classes.units, rng)
@@ -186,13 +232,15 @@ def main() -> None:
         print(f"  [{time.time() - started:.0f} s]")
 
     print("\n" + "=" * 110 + "\nCHECKS (Latin)")
-    report_checks(results["latin"], hand_rows)
+    checks = report_checks(results["latin"], hand_rows)
     check = manuscript["check: hands' unit bigram"]["ratio"]
     low, high = min(h["ratio"] for h in hand_rows), max(h["ratio"] for h in hand_rows)
     near = low - RATIO_NEAR <= check <= high + RATIO_NEAR
     print(f"  RATIO words of the hands' unit bigram: ratio {check:.3f} against the hands {low:.3f} to {high:.3f} (within {RATIO_NEAR})  -> {'pass' if near else 'FAIL'}")
+    checks["RATIO"] = near
     print("\n" + "=" * 110 + "\nFIT: the range of the texts (min - max) overlaps the range of hands 1 to 3")
-    best = {group: report_fit(group, results[group], hand_rows) for group in results}
+    fitted = {group: report_fit(group, results[group], hand_rows) for group in results}
+    best = {group: candidate for group, (candidate, _) in fitted.items()}
     print("\n" + "=" * 110 + f"\nSAMPLES: the first {SAMPLE_WORDS} words of the first Latin text, each candidate's core (no start, no errors)")
     for candidate, pairs in samples.items():
         print(f"  {candidate:22}" + "  ".join(f"{w}={cu.show(c)}" for w, c in pairs))
@@ -202,17 +250,20 @@ def main() -> None:
     print(f"  {'hands 1-3':22}" + " ".join(cu.show(w) for w, _ in Counter(pooled.tokens()).most_common(20)))
     print(f"\nbest by the three targets: latin {best['latin']}, italianmed {best['italianmed']}")
     print(f"\n[done in {time.time() - started:.0f} s]")
+    return {"hands": manuscript, "best": best["latin"], "hits": fitted["latin"][1], "checks": checks, "passed": all(checks.values()), "banner": banner}
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--transcription", choices=sources.TRANSCRIPTIONS, default="remotefox")
+    parser.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
     parser.add_argument("--stride", type=int, default=1, help="every k-th text of a group only (a quick test)")
     return parser.parse_args()
 
 
-def manuscript_hands_rs_hook() -> dict[str, word_order.Written]:
-    """word_order_operations.manuscript_hands with bare r and s read as both (canon rule 6)."""
-    docs = cus.manuscript_docs(rs_hook=True)
+def manuscript_hands_rs_hook(setting: sources.Sources) -> dict[str, word_order.Written]:
+    """word_order.manuscript_hands with bare r and s read as both (canon rule 6); the paragraphs are the pages."""
+    docs = cus.manuscript_docs(setting.hooked())
     out = {}
     for hand in cu.HANDS:
         doc = docs[f"hand {hand}"]
@@ -384,7 +435,7 @@ def print_summary(group: str, by_candidate: dict[str, list[dict[str, float]]], h
     print(f"  {'hands 1/2/3':22}" + "".join(f"{' / '.join(word_order.fmt(h[m]) for h in hands):>22}" for m in MEASURES))
 
 
-def report_checks(latin: dict[str, list[dict[str, float]]], hands: list[dict[str, float]]) -> None:
+def report_checks(latin: dict[str, list[dict[str, float]]], hands: list[dict[str, float]]) -> dict[str, bool]:
     def median(candidate: str) -> float:
         return float(np.nanmedian([r["H inside"] for r in latin[candidate]]))
 
@@ -396,10 +447,11 @@ def report_checks(latin: dict[str, list[dict[str, float]]], hands: list[dict[str
     medians = [median(c) for c in CANDIDATES]
     spread = max(medians) - min(medians)
     print(f"  MOVE medians of H inside over the candidates {min(medians):.3f} to {max(medians):.3f}, spread {spread:.3f} (needs >= 0.5)  -> {'pass' if spread >= 0.5 else 'FAIL'}")
+    return {"NEG": lowest > top, "POS": drop >= 1.0, "MOVE": spread >= 0.5}
 
 
-def report_fit(group: str, by_candidate: dict[str, list[dict[str, float]]], hands: list[dict[str, float]]) -> str:
-    """The fit table; returns the candidate with most of the three targets fitting (ties: the nearer medians)."""
+def report_fit(group: str, by_candidate: dict[str, list[dict[str, float]]], hands: list[dict[str, float]]) -> tuple[str, int]:
+    """The fit table; returns the candidate with most of the three targets fitting (ties: the nearer medians) and its hits."""
     print(f"\n  {group}   (Y = overlaps the hands, lo / hi = the texts lie below / above; targets: {', '.join(TARGETS)})")
     print(f"  {'candidate':22}" + "".join(f"{m:>11}" for m in MEASURES) + "   targets   all")
     ranked = []
@@ -416,7 +468,7 @@ def report_fit(group: str, by_candidate: dict[str, list[dict[str, float]]], hand
         ranked.append((-hits, distance, candidate))
         print(f"  {candidate:22}" + "".join(f"{x:>11}" for x in marks) + f"   {hits}/{len(TARGETS)}       {marks.count('Y')}/{len(MEASURES)}")
     ranked.sort()
-    return ranked[0][2]
+    return ranked[0][2], -ranked[0][0]
 
 
 class UnitClasses:

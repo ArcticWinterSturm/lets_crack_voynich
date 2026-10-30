@@ -20,9 +20,13 @@ Checks   Latin from every latin_* text of data/period in the fixed substitution 
          of the words with a high sign the e of the core set (ii) free per page, drift (page_turn_jump.drifted: a level
          walking along the lines in writing order, step 0.1 a line), (iii) per word.
 What is merged   the numbers of e from 4 up.
+Reading  box.sources under the battery's transcription and alphabet (his readings where he made them, ZL elsewhere,
+         by default), page_turn_jump.whole_hands (MDL reading per type, whole hands). Draws: one random stream per
+         unit (a hand and variable, a shape and Latin text; box.result.draws).
 
 Run from data/:
-PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/page_autocorrelation.py > page_autocorrelation_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/page_autocorrelation.py [--transcription zl] [--alphabet rs_hook] > page_autocorrelation_run.txt
+In the battery: run(sources) (scripts/analysis/run_all.py).
 """
 
 from __future__ import annotations
@@ -30,24 +34,28 @@ from __future__ import annotations
 import sys
 import math
 import time
-import corpus
 import random
 import argparse
 import numpy as np
 import core_vocabulary as cv
+from box import result
+from box import sources
 from pathlib import Path
 from collections import Counter
+from box.result.draws import stream
 from box.language import word_order
 from analysis.stranka import page_turn_jump as ptj
 from analysis.stranka import gallows_e_setting as ges
 from analysis.stranka import page_colour_core_echo as pce
 
+COST = "heavy"
 SEED = 2614
 NULL_DRAWS = 20
 LAGS = (1, 2, 4, 8, 16)
 SHARE = 0.5
 MIN_PAGE_TOKENS = ptj.MIN_PAGE_TOKENS
 VARIABLES = ("e", "bare", "k/t")
+HANDS = ("1", "2", "3")
 PERIOD = Path("period")
 PREDICTION = """\
 Prediction (written before the run; page_turn_jump's numbers known, nothing of this measure):
@@ -68,35 +76,73 @@ TOOL_CHANGES = """\
 Changes of the tool after looking at the manuscript: none."""
 
 
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the whole run; r(1), z(1) and the fall of e per hand, the checks per shape."""
+    found = analyse(setting)
+    rows = found["hands"]
+    numbers = []
+    for h in HANDS:
+        r = rows[f"hand {h}"]
+        numbers += [
+            result.Number(f"r1 {h}", r["r1"], "", f"autokorelace středů stránek na vzdálenost 1, ruka {h}"),
+            result.Number(f"z1 {h}", r["z1"], "", f"z autokorelace na vzdálenost 1, ruka {h}"),
+            result.Number(f"zfall {h}", r["zfall"], "", f"z poklesu r(1) − r(16), ruka {h}"),
+        ]
+    words = {h: verdict(rows[f"hand {h}"]) for h in HANDS}
+    kinds = set(words.values())
+    verdict_word_ = "nerozhodnuto" if kinds == {"undecided"} else "platí" if len(kinds) == 1 else "zčásti"
+    czech_word = {"falls (a drift or sections)": "klesá (drift nebo oddíly)", "correlated, not falling within 16 pages": "korelovaná, do 16 stránek neklesá", "flat (free per page)": "plochá (volná po stránce)", "undecided": "nerozhodnuto"}
+    said = lambda key: " / ".join(result.czech(rows[f"hand {h}"][key]) for h in HANDS)  # noqa: E731
+    return result.Result(
+        name="page_autocorrelation",
+        title="Počet e po stránkách v pořadí knihy",
+        question="Jde počet e stránky po pořadí stránek (drift, oddíly), nebo je volný po stránce?",
+        sentence=f"Autokorelace středního počtu e stránek na vzdálenost 1 ruce 1 / 2 / 3 {said('r1')} (z {said('z1')}), pokles do 16 stránek z {said('zfall')}: " + "; ".join(f"ruka {h} {czech_word[w]}" for h, w in words.items()) + ".",
+        numbers=tuple(numbers),
+        null="středy stránek permutované uvnitř ruky (20 losů)",
+        check=result.Check(found["passed"], "latina s e volným po stránce plochá, s driftem klesá, po slově plochá (tvar každé ruky): " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + "."),
+        verdict=verdict_word_ if found["passed"] else "kontrola neprošla",
+        facts=(),
+        reads="jedno čtení typu slova (MDL), celé ruce; jen slova s vysokým znakem, stránky s ≥ 20 hodnotami",
+        banner=found["banner"],
+    )
+
+
 def main() -> None:
     args = parse_args()
+    analyse(sources.using(args.transcription, args.alphabet), args.stride)
+
+
+def analyse(setting: sources.Sources, stride: int = 1) -> dict:
+    """The whole run as the printout shows it; returns the rows of e per hand and the checks per shape."""
     started = time.time()
-    rng = random.Random(SEED)
-    corpus.use_reading("remotefox")
     print(__doc__.split("\n\n")[0].strip())
-    print("\nreading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3 whole\n")
+    print(f"\nreading: box.sources, {setting.describe()}, paragraph text, MDL reading per type; hands 1, 2, 3 whole\n")
     print(PREDICTION)
     print(TOOL_CHANGES)
 
-    hands = ptj.whole_hands()
+    hands = ptj.whole_hands(setting)
+    banner = sources.banner(setting.pages(hands="123", layers=("noise",)))
+    print(banner)
     print("\n" + "=" * 110 + f"\nMANUSCRIPT: autocorrelation of the pages' means over the distance in the order (pages with >= {MIN_PAGE_TOKENS} values), null {NULL_DRAWS} draws")
     print_header()
     results = {}
     for name, text in hands.items():
         for variable in VARIABLES:
-            results[(name, variable)] = measure(text, variable, rng)
+            results[(name, variable)] = measure(text, variable, stream(SEED, name, variable))
             print_row(f"{name}, {variable}", results[(name, variable)])
 
-    paths = sorted(PERIOD.glob("latin_*.txt"))[:: args.stride]
+    paths = sorted(PERIOD.glob("latin_*.txt"))[::stride]
     pooled_lines = [line for h in hands.values() for line in h.lines]
     pooled = cv.Lines("hands 1-3", pooled_lines, [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = word_order.BookWords.of(pooled, rng)
+    book = word_order.BookWords.of(pooled, stream(SEED, "book"))
     numbers = [ges.count_core_e(w) for line in pooled_lines for w in line if ges.has_high(w)]
     rows: dict[tuple[str, str], list[dict]] = {}
     for shape_name, shape in hands.items():
         for k, path in enumerate(paths, 1):
+            rng = stream(SEED, shape_name, path.stem)
             base, _, _ = pce.base_text(path, seam, units, book, shape, rng)
             base = ptj.without_cycle(base)
             texts = {
@@ -113,21 +159,25 @@ def main() -> None:
         print_row(f"{shape_name}, {candidate}", {k: float(np.nanmedian([m[k] for m in ms])) for k in ms[0]})
 
     print("\n" + "=" * 110 + "\nCHECKS AND VERDICT")
-    passed = {}
+    passed, checks = {}, {}
     for shape_name in hands:
         med = lambda c, key: float(np.nanmedian([m[key] for m in rows[(shape_name, c)]]))  # noqa: E731
         k1 = abs(med("(ii) page", "z1")) < 2
         k2 = med("drift", "z1") >= 3 and med("drift", "zfall") >= 2
         k3 = abs(med("(iii) word", "z1")) < 2
         passed[shape_name] = k1 and k2 and k3
+        checks.update({f"K1 {shape_name}": k1, f"K2 {shape_name}": k2, f"K3 {shape_name}": k3})
         print(f"  shape of {shape_name}: K1 (ii) z(1) {med('(ii) page', 'z1'):+.1f} -> {verdict_word(k1)};  K2 drift z(1) {med('drift', 'z1'):+.1f}, z(1 - 16) {med('drift', 'zfall'):+.1f} -> {verdict_word(k2)};  K3 (iii) z(1) {med('(iii) word', 'z1'):+.1f} -> {verdict_word(k3)}")
     for (name, variable), r in results.items():
         print(f"  {name}, {variable}: {r['pages']} pages, r(1) {r['r1']:+.3f} (z {r['z1']:+.1f}, the rule sees r(1) >= {3 * r['sd1']:.2f}), r(16) {r['r16']:+.3f}, z(1 - 16) {r['zfall']:+.1f}  -> {verdict(r)}{'' if passed[name] else '  (checks failed: no verdict)'}")
     print(f"\n[done in {time.time() - started:.0f} s]")
+    return {"hands": {name: results[(name, "e")] for name in hands}, "checks": checks, "passed": all(checks.values()), "banner": banner}
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--transcription", choices=sources.TRANSCRIPTIONS, default="remotefox")
+    parser.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
     parser.add_argument("--stride", type=int, default=1, help="every k-th Latin text only (a quick test)")
     return parser.parse_args()
 

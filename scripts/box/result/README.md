@@ -21,6 +21,10 @@ Proč: RemoteFox 29. 10.: „ty analysis scripty by mozna melo jit nejak pustit 
 
 Z běhu `box.control`: `control_passed(verdict)`, `row_value(run, row, key)` (medián přes texty kandidáta).
 
+## Losy: proud po jednotce
+
+`box.result.draws.stream(SEED, *jednotka)` je `random.Random` jedné jednotky analýzy (ruka, text z `data/period`, stroj kontroly …), osévaný řetězcem: losy jednotky se nepohnou, když jiná jednotka přibude, odpadne nebo poběží v jiném pořadí, a jsou stejné z procesu do procesu (řetězec hashuje `random` přes sha512, ne solenou `hash`). Žádné losování přes `set` (pořadí podle solené `hash`); co se losuje ze sady, napřed `sorted`. Test `tests/box/result/test_draws.py`.
+
 ## Collector
 
 `write(folder, run, results, previous)` píše `analysis_results.toml` (všechno, `load()` ho přečte zpět), `analysis.md` (nahoře co se pohnulo proti minulému běhu: číslo staré → nové, verdikt, kontrola; pak jedna odrážka = jedna analýza; neprošlá kontrola ⚠ a „čísla nejsou fakt“) a `README.md` s hlavičkou ```` ```toml ```` pro katalog. Složka `YYYY-MM-DD_analysis_<přepis>_<abeceda>` (`folder_name`). Minulý běh (`previous_run`): toml už ve složce (druhý běh téhož dne), jinak poslední dřívější složka téhož přepisu a abecedy, jinak poslední dřívější baterie vůbec.

@@ -14,10 +14,11 @@ wheel" (a walk of steps forward along a ring or along a spoke, the extra steps o
 reconstruction of the wheel (exact seriation of the ten signs the row shares with the text; rings 1, 3, 4 are not
 reconstructed).
 
-Reading  one loader: corpus with --reading remotefox (his readings of the scan where he made them, ZL elsewhere),
-         paragraph text, stack "without noise", every word through canon_alphabet.unit_readings (the a family one
-         unit, ch = e e, a sign in a bench e + X + e in three orders, sh the bench with s, r or d, a bare c before a
-         gallows the begun bench, k and t apart, f and p apart; with --rs-hook a bare r or s read as either). The
+Reading  one loader, manuscript_texts(setting): box.sources (his readings of the scan where he made them, ZL
+         elsewhere; --alphabet a profile), paragraph text, stack "without noise", every word the units of its main
+         spelling (the a family one unit, ch = e e, a sign in a bench e + X + e in three orders, sh the bench with
+         s, r, d or y, a bare c before a gallows the begun bench, k and t apart, f and p apart; with --rs-hook a
+         bare r or s read as either; until 30 Oct 2026 corpus with sh as s, r or d). The
          reading of each word type is the one the inventory codes cheapest (per occurrence, as the canon asks: the
          word takes the reading that composes). The wheel's items go through the same function, first reading.
 
@@ -83,8 +84,8 @@ import random
 import argparse
 import itertools
 import unicodedata
-import corpus
 import numpy as np
+from box import sources
 from box.sources import ring_table
 import canon_alphabet as canon
 from pathlib import Path
@@ -134,13 +135,14 @@ Key = tuple[Position, ...]
 def main() -> None:
     args = parse_args()
     rng = random.Random(SEED)
-    corpus.reading_from_argv(["--reading", "remotefox"])
+    setting = sources.using("remotefox", args.alphabet)
+    setting = setting.hooked() if args.rs_hook else setting
     print(__doc__.split("\n\n")[0].strip())
-    print(f"\nreading: corpus remotefox (his pages from the scan, ZL elsewhere), stack {STACK}, rs_hook {args.rs_hook}, draws {args.draws}\n")
+    print(f"\nreading: box.sources, {setting.describe()}, stack {STACK}, draws {args.draws}\n")
     print(PREDICTION)
 
     wheel = f57v_wheel()
-    texts = manuscript_texts(args.rs_hook)
+    texts = manuscript_texts(setting)
     results = {name: segment(text) for name, text in texts.items()}
     shape = hand_shape(texts["hand 2"], results["hand 2"])
     texts["hand 2, units dealt"] = dealt(texts["hand 2"], rng)
@@ -182,6 +184,7 @@ def main() -> None:
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--rs-hook", action="store_true", help="read a bare r or s as either (canon rule 6)")
+    parser.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
     parser.add_argument("--draws", type=int, default=DRAWS)
     return parser.parse_args()
 
@@ -195,18 +198,20 @@ def first_reading(written: str) -> Units:
     return tuple(unit for position in canon.unit_readings(written) for unit in position[0])
 
 
-def manuscript_texts(rs_hook: bool) -> dict[str, Text]:
+def manuscript_texts(setting: sources.Sources) -> dict[str, Text]:
+    """
+    Hands 1, 2, 3 and the five pages under the setting (rs_hook: setting.hooked()), the text of paragraphs without
+    noise, every word the units of its main spelling with all their readings.
+    """
     out = {}
     for hand in HANDS:
-        out[f"hand {hand}"] = Text(f"hand {hand}", [[word_key(w, rs_hook) for w in line] for paragraph in corpus.paragraphs(STACK, hands=hand) for line in paragraph])
-    pages = frozenset(PAGES)
+        out[f"hand {hand}"] = Text(f"hand {hand}", [[word.units for word in line] for line in setting.lines(hands=hand, layers=STACK)])
+    five = setting.pages(only=frozenset(PAGES), layers=STACK)
     lines, page_of = [], []
-    for paragraph in corpus.paragraph_tokens(pages=pages):
-        for line in paragraph:
-            words = [word_key(w, rs_hook) for token in line for w in corpus.words_of(token, STACK)]
-            if words:
-                lines.append(words)
-                page_of.append(line[0].page)
+    for page in five:
+        for line in page.lines():
+            lines.append([word.units for word in line])
+            page_of.append(page.name)
     out["five pages"] = Text("five pages", lines, page_of=page_of)
     return out
 
