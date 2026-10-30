@@ -73,7 +73,7 @@ rgyal  [ ][r][g][y][a][l]
 
 Proti Voynichu: `[q][o][l][k][ch][e][d][y]`; `k` → `ok` → `qok` podle posledního znaku předchozího slova (D2) je stejný druh pravidla jako `gi/kyi/gyi`.
 
-**Omezení.** 1 ano. 2 ano (tibetština ve Wylieho přepisu má v korpusu pevnost pozic vysokou a šev 0,25, [FAKTA M](../FAKTA.md#m-sito-faktu-scripts-facts-py-tests-test-facts-py)). Šev řízený znakem a směrem dopředu ano (D5, D6). 7 ano. **3 ne**: tibetština projde jen 6 z 18 a návaznost slabik má silnou. **4 ne**: překladová literatura je plná formulí. Šev v tibetštině nese deset částic; ve Voynichu ho nesou i slova, která se vyskytnou jednou (D7), a to typ „částice“ vylučuje a nechává jen typ „přeskok souhlásky“ jako v korejštině.
+**Omezení.** 1 ano. 2 ano (tibetština ve Wylieho přepisu má v korpusu pevnost pozic vysokou a šev 0,25, [FAKTA M](../FAKTA.md#m-sito-faktu-scripts-archive-facts-py-tests-archive-test-facts-py)). Šev řízený znakem a směrem dopředu ano (D5, D6). 7 ano. **3 ne**: tibetština projde jen 6 z 18 a návaznost slabik má silnou. **4 ne**: překladová literatura je plná formulí. Šev v tibetštině nese deset částic; ve Voynichu ho nesou i slova, která se vyskytnou jednou (D7), a to typ „částice“ vylučuje a nechává jen typ „přeskok souhlásky“ jako v korejštině.
 
 **Jazyk a cesta.** Tibetština ani korejština v Evropě nejsou. Princip slabičného bloku s přihrádkami mohl vidět františkán nebo kupec na cestě k chánům ('Phags-pa je na mongolských pečetích a paizách). Jazyk pod tím by musel být jednoslabičný, nebo by písař dělil na slabiky evropský jazyk.
 

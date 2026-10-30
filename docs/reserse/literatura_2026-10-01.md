@@ -112,7 +112,7 @@ Nenašel jsem nic od Emmy May Smith, Marca Ponziho, Koena Gheuense ani Feastera 
 - **Reddy & Knight 2011** [V]: binomické délky mají i arabština (Buckwalter) a angličtina bez samohlásek → abjad; předvídatelnost písmen „similarly to Pinyin". Zandbergen (a4_word.html) [V]: texty bez samohlásek mají entropii mnohem vyšší než Voynich.
 
 ### Verdikt
-**Známé.** „Slovo = slabika se sloty" je Stolfi 1997–2002, „jako římské číslice / kódová kniha" Tiltman 1967 a Stolfi 2000, sloty Zattera 2022. Náš G5 a [oddíl M](../FAKTA.md#m-sito-faktu-scripts-facts-py-tests-test-facts-py) („do rozsahu se dostane jen klasická čínština v pinyinu") je kvantitativní **replikace Stolfiho 2002 jinou mírou** a musí se uvádět s protiargumentem R&T (uzavřený inventář, pořadí) — ten ostatně náš oddíl M potvrzuje („čínština … žádný šev a silnou návaznost"). **U nás nové:** šíře srovnání (503 textů, 84 skupin) a míry koncovek; samotná teze ne.
+**Známé.** „Slovo = slabika se sloty" je Stolfi 1997–2002, „jako římské číslice / kódová kniha" Tiltman 1967 a Stolfi 2000, sloty Zattera 2022. Náš G5 a [oddíl M](../FAKTA.md#m-sito-faktu-scripts-archive-facts-py-tests-archive-test-facts-py) („do rozsahu se dostane jen klasická čínština v pinyinu") je kvantitativní **replikace Stolfiho 2002 jinou mírou** a musí se uvádět s protiargumentem R&T (uzavřený inventář, pořadí) — ten ostatně náš oddíl M potvrzuje („čínština … žádný šev a silnou návaznost"). **U nás nové:** šíře srovnání (503 textů, 84 skupin) a míry koncovek; samotná teze ne.
 
 ---
 
