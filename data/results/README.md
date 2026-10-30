@@ -2,7 +2,7 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-698 běhů, 45 obalů rodin; výsledek zapsaný u 390, „nezapsáno“ u 308.
+701 běhů, 45 obalů rodin; výsledek zapsaný u 393, „nezapsáno“ u 308.
 
 ## 2026-10-30
 
@@ -10,6 +10,9 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 |---|---|---|---|---|
 | [analysis_remotefox_canon](2026-10-30_analysis_remotefox_canon/README.md) | — | popis | I198, I188, I215, I160, I234, I145, I90, I214, I220 | `scripts/analysis/run_all.py` |
 | [analysis_zl_canon](2026-10-30_analysis_zl_canon/README.md) | — | popis | I198, I188, I215, I160, I234, I145, I90, I214, I220 | `scripts/analysis/run_all.py` |
+| [baterie_b](2026-10-30_baterie_b/README.md) | baterie_b | popis | I146, I161, I200, I201, I203, I204, I206, I207, I210 | `scripts/analysis/run_all.py` |
+| [analysis_remotefox_canon](2026-10-30_baterie_b/2026-10-30_analysis_remotefox_canon/README.md) | — | popis | I207, I201, I200, I206, I203, I204, I210, A23, I146, I161 | `scripts/analysis/run_all.py` |
+| [analysis_zl_canon](2026-10-30_baterie_b/2026-10-30_analysis_zl_canon/README.md) | — | popis | I207, I201, I200, I206, I203, I204, I210, A23, I146, I161 | `scripts/analysis/run_all.py` |
 | [geo_readback_readings_control](2026-10-30_geo_readback_readings_control/README.md) | — | platí | I248, I223, I238, I244, I246, I247 | `scripts/geo_readback_readings_control.py` |
 
 ## 2026-10-29
