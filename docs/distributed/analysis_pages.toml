@@ -1,0 +1,61 @@
+# Stránky, které nesou výsledky baterie analýz (scripts/analysis/run_all.py, krabička box.result).
+#
+# RemoteFox 29. 10. 2026: „to spis asi jeden list, treba toml se seznamem mist. idealne bych se casem chtel spousty
+# stranek zbavit, na druhou stranu kdyz to prepocitame, tak v soucasnosti je chci updatovat“.
+#
+# Po běhu baterie se podle tohohle seznamu aktualizují stránky: druh "wiki" = jen současný stav (číslo se přepíše na
+# nové, historie je v gitu a v README výsledků), druh "log" = postupné zápisy (nové číslo jde jako nový zápis, staré
+# zůstává). Hypotézy a teze na stránkách remotefox/ jen s jeho potvrzením; měření doplnit smí kdokoli. Seznam je
+# zároveň mapa stránek, které se dají časem zrušit.
+#
+# Pole: soubor (od kořene repa), kotva (nadpis oddílu jako v odkazu; "" = celá stránka), druh, vysledky (jména
+# analýz baterie = Result.name), fakta (kódy, které tam stojí), poznamka.
+# Kostra 30. 10. (pilot fáze 3a): jen stránky s čísly deseti pilotních analýz, ne úplný soupis.
+
+[[stranka]]
+soubor = "docs/fakta/fakta.toml"
+kotva = ""
+druh = "wiki"
+vysledky = ["seam_table_canon", "q_origin", "wheel_coverage_bound", "wheel_atlas_page_turn", "seam_without_state", "qo_after_y_pages", "bench_neighbours", "i_state_mark"]
+fakta = ["I145", "I160", "I188", "I198", "I214", "I234", "I215", "I220"]
+poznamka = "zdroj pravdy FAKTA; docs/FAKTA.md se z něj vykresluje"
+
+[[stranka]]
+soubor = "remotefox/remotefox_sifra_zjisteni.md"
+kotva = "ram-sev-a-krok-v-abecede-kola-21-10"
+druh = "wiki"
+vysledky = ["seam_table_canon"]
+fakta = ["I145", "I90"]
+poznamka = "jeho stránka; nese i obrázek images/teorie/sev_jako_tabulka_kanon.png (kreslí jen seam_table_canon.py main, baterie ne)"
+
+[[stranka]]
+soubor = "VLASTNOSTI.md"
+kotva = "sev-mezi-slovy"
+druh = "wiki"
+vysledky = ["seam_table_canon", "seam_without_state"]
+fakta = ["I145", "I214"]
+poznamka = "mění controller dávkově (voynich-provoz, Rozhodování)"
+
+[[stranka]]
+soubor = "docs/smer.md"
+kotva = "kde-jsme"
+druh = "wiki"
+vysledky = ["seam_table_canon", "wheel_coverage_bound", "i_state_mark"]
+fakta = ["I145", "I188", "I220"]
+poznamka = ""
+
+[[stranka]]
+soubor = "remotefox/remotefox_analyza_kola_pokusy.md"
+kotva = "je-skupina-znacek-se-slovem-priklad-pravidla-svu-a-jak-se-skupina-cte"
+druh = "log"
+vysledky = ["seam_table_canon"]
+fakta = ["I90"]
+poznamka = "pokusy o kole: nové číslo jako nový zápis"
+
+[[stranka]]
+soubor = "ZMENY.md"
+kotva = ""
+druh = "log"
+vysledky = []
+fakta = []
+poznamka = "běh baterie = jedna odrážka s odkazem na analysis.md, čísla se nepřepisují"
