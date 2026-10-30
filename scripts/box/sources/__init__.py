@@ -34,6 +34,9 @@ from box.sources.provenance import banner
 from box.sources.provenance import fingerprint
 from box.sources.manuscript import Reading
 from box.sources.manuscript import read_pages
+from box.sources.setting import using
+from box.sources.setting import Sources
+from box.sources.setting import TRANSCRIPTIONS
 from box.sources.manuscript import locus_notes
 
-__all__ = ["CANON", "RS_HOOK", "Alphabet", "Page", "Reading", "Source", "Text", "Word", "alphabet", "banner", "corpora", "diff", "f66r", "fingerprint", "lines", "locus_notes", "page", "pages", "read_pages", "wheel", "words"]
+__all__ = ["CANON", "RS_HOOK", "Alphabet", "Page", "Reading", "Source", "Sources", "TRANSCRIPTIONS", "Text", "Word", "alphabet", "banner", "corpora", "diff", "f66r", "fingerprint", "lines", "locus_notes", "page", "pages", "read_pages", "using", "wheel", "words"]

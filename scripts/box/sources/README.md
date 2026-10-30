@@ -34,6 +34,7 @@ for word in text.words():
 | které stránky přečetl | `sources.read_pages()` | `page_readings.READ_BY_REMOTEFOX` | – |
 | jeho čtení proti ZL | `sources.diff("f66r")` | `page_readings.line_changes` | – |
 | jiná abeceda | `alphabet=sources.RS_HOOK`, `sources.Alphabet(merge_pf=True)` | `canon_alphabet.unit_readings` | `sources.CANON` |
+| zdroje nastavené přepisem a profilem (baterie analýz) | `sources.using("remotefox", "canon")` → `.pages(...)`, `.page`, `.lines`, `.words`, `.hooked()`, `.describe()`; profil podle jména `sources.alphabet.named("rs_hook+bench=mark")` | jako `pages`; pod `remotefox` vrstvy učené na textu (`bucket` …) jen na stránkách ZL, jeho stránky drží jeho dělení slov | `remotefox`, `canon` |
 | profil abecedy (jméno a sha) | `sources.CANON.profile()` → `{"name": "canon", "sha": …}`; jméno = přepínače odlišné od kanonu (`rs_hook`, `bench=mark`) | sha256 kanonické podoby přepínačů (`Alphabet.switches()`) | `canon` |
 | co je lavice (T128) | `sources.Alphabet(bench="mark")`, `bench="unit"` | lavice = značka `^` + znak (`cth` = `^ t`, `ch` = `^`) / jednotka, jak je psaná (`cth`, `ch`, `sh`) | `bench="canon"`: `e` + znak + `e` |
 | kolo f57v, prstence 1 až 4 | `sources.wheel.rings()`, `items(2)` | `data/f57v_prstence.tsv` + `f57v_reading.joined` | jeho čtení kola |
@@ -111,6 +112,7 @@ Seznam programů (`wheel_programs_list`) rohatka zatím nehlídá, protože ho b
 | `paths.py` | jediné místo s cestami k surovým souborům |
 | `provenance.py` | `Source`, `banner()`, `fingerprint()` (abeceda, její profil (jméno, sha) + jedna sha256 přes čtecí vrstvu: moduly `box.sources`, jejich data, `canon_alphabet`, `corpus`, `page_readings` i s balíkem, `f57v_reading`, `f57v_drawing`; jde do registrace `box.control`) |
 | `alphabet.py` | `Alphabet`, `CANON`, `RS_HOOK` nad `canon_alphabet.unit_readings`; `profile()` (jméno, sha), přepínač `bench` (`canon` / `unit` / `mark`, `BENCH_MARK`, `bench_slots`) |
+| `setting.py` | `Sources`, `using()`: přepis + profil abecedy pro baterii analýz (`box.result`); smíšené vrstvy na jeho stránkách |
 | `manuscript.py` | `pages`, `page`, `lines`, `words`, `read_pages`, `diff`; `Word`, `Page`, `Text` nad `corpus` a `page_readings` |
 | `wheel.py` | `rings`, `items`, `row`, `geometry`, `centre`, `device` nad `f57v_prstence.tsv` a `f57v_reading` (ten se nemění); `glyphs`, `glyph_rings`, `pieces`, `unit_spans` nad `f57v_glyph_angles.tsv` |
 | `f66r.py` | `lines`, `column`, `blocks`, `forms` |

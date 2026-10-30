@@ -1,0 +1,234 @@
+"""
+The collector of the battery: the Results of one run into one folder of data/results/,
+
+    YYYY-MM-DD_analysis_<transcription>_<alphabet>/
+        analysis_results.toml   every Result whole, for the agents (box.result.load reads it back)
+        analysis.md             one sentence per analysis for RemoteFox, the control with it; on top what moved
+                                against the previous run (the old number -> the new one)
+        README.md               the ```toml header of every result folder (results_readme catalog reads it)
+        <analysis>_run.txt      the printout of every analysis (written by the battery while it runs)
+
+The previous run is, in this order: the analysis_results.toml already in the folder (a rerun the same day), the
+latest earlier folder of the same transcription and alphabet, the latest earlier battery folder of any.
+"""
+
+from __future__ import annotations
+
+import json
+import math
+import tomllib
+import datetime
+import dataclasses
+from pathlib import Path
+
+from box.result.result import Check
+from box.result.result import czech
+from box.result.result import Number
+from box.result.result import Result
+
+TOML = "analysis_results.toml"
+MARKDOWN = "analysis.md"
+README = "README.md"
+PREFIX = "_analysis_"
+TRANSCRIPTION_WORDS = {"remotefox": "jeho čtení tam, kde stránku přečetl (f49v, f66r), jinde ZL", "zl": "ZL všude"}
+
+
+def folder_name(day: datetime.date, transcription: str, alphabet: str) -> str:
+    """YYYY-MM-DD_analysis_<transcription>_<alphabet>, the profile name made safe for a path (+ = | to -)."""
+    safe = alphabet.replace("+", "-").replace("=", "-").replace("|", "-")
+    return f"{day.isoformat()}{PREFIX}{transcription}_{safe}"
+
+
+def previous_run(results: Path, folder: Path) -> Path | None:
+    """The analysis_results.toml to diff against (see the module), or None for the first run."""
+    if (folder / TOML).exists():
+        return folder / TOML
+
+    setting = folder.name.split(PREFIX, 1)[1]
+    earlier = sorted(
+        (path for path in results.glob(f"*{PREFIX}*/{TOML}") if path.parent.name < folder.name),
+        key=lambda path: path.parent.name,
+    )
+    same = [path for path in earlier if path.parent.name.split(PREFIX, 1)[1] == setting]
+    if same:
+        return same[-1]
+    return earlier[-1] if earlier else None
+
+
+def load(path: Path) -> tuple[dict, list[Result]]:
+    """The run header and the Results of an analysis_results.toml."""
+    data = tomllib.loads(path.read_text(encoding="utf-8"))
+    return data["run"], [Result.from_dict(result) for result in data.get("result", [])]
+
+
+def write(folder: Path, run: dict, results: list[Result], previous: Path | None) -> None:
+    """analysis_results.toml, analysis.md and README.md of one run; previous is read before anything is written."""
+    old = load(previous) if previous else None
+    folder.mkdir(parents=True, exist_ok=True)
+    run = dict(run, previous=previous.parent.name if previous else "")
+    toml = to_toml(run, results)
+    tomllib.loads(toml)
+    (folder / TOML).write_text(toml, encoding="utf-8")
+    (folder / MARKDOWN).write_text(markdown(run, results, old), encoding="utf-8")
+    (folder / README).write_text(readme(folder, run, results), encoding="utf-8")
+
+
+def markdown(run: dict, results: list[Result], old: tuple[dict, list[Result]] | None) -> str:
+    lines = [
+        f"# Baterie analýz: {run['transcription']}, abeceda {run['alphabet']}",
+        "",
+        header_sentence(run, results),
+        "",
+    ]
+    if old is None:
+        lines += ["První běh baterie: není s čím srovnat.", ""]
+    else:
+        against = run["previous"]
+        lines += [f"## Co se změnilo proti běhu {against}", ""]
+        lines += changes(old[1], results)
+        lines.append("")
+    lines += ["## Výsledky", ""]
+    lines += [said(result) for result in results]
+    return "\n".join(lines) + "\n"
+
+
+def header_sentence(run: dict, results: list[Result]) -> str:
+    seconds = sum(r.seconds for r in results if not math.isnan(r.seconds))
+    failed = sum(1 for r in results if r.check.passed is False)
+    broken = sum(1 for r in results if r.verdict == "spadla")
+    sentence = (
+        f"Běh {run['started']} (commit `{run['commit']}`), {len(results)} analýz za {duration(seconds)}"
+        f"{', jen lehké (--fast)' if run.get('fast') else ''}. Text: {TRANSCRIPTION_WORDS.get(run['transcription'], run['transcription'])}; "
+        f"abeceda {run['alphabet']} (sha256 {run['alphabet_sha'][:12]})."
+    )
+    if failed or broken:
+        sentence += f" Kontrola neprošla u {failed}, spadlo {broken}: jejich čísla nejsou fakt."
+    return sentence + f" Celý výpis každé analýzy leží vedle jako `<jméno>_run.txt`, čísla pro agenty v `{TOML}`."
+
+
+def changes(old: list[Result], new: list[Result]) -> list[str]:
+    """One line per analysis whose number, verdict or control moved; the unmoved in one line at the end."""
+    before = {result.name: result for result in old}
+    lines, still = [], []
+    for result in new:
+        was = before.pop(result.name, None)
+        if was is None:
+            lines.append(f"- **{result.title}:** nová v baterii.")
+            continue
+
+        moved = moved_numbers(was, result)
+        if was.verdict != result.verdict:
+            moved.append(f"verdikt {was.verdict} → {result.verdict}")
+        if was.check.passed != result.check.passed:
+            moved.append(f"kontrola {control_word(was.check.passed)} → {control_word(result.check.passed)}")
+        if moved:
+            lines.append(f"- **{result.title}:** " + "; ".join(moved) + ".")
+        else:
+            still.append(result.title)
+    lines += [f"- **{result.title}:** v tomto běhu chybí." for result in before.values()]
+    if still:
+        lines.append(f"- Beze změny ({len(still)}): {', '.join(still)}.")
+    return lines
+
+
+def moved_numbers(old: Result, new: Result) -> list[str]:
+    was = {number.name: number for number in (*old.numbers, *old.check.numbers)}
+    out = []
+    for number in (*new.numbers, *new.check.numbers):
+        before = was.get(number.name)
+        if before is None:
+            out.append(f"{number.label or number.name} nově {czech(number.value)}{unit(number)}")
+        elif czech(before.value) != czech(number.value):
+            out.append(f"{number.label or number.name} {czech(before.value)} → {czech(number.value)}{unit(number)}")
+    return out
+
+
+def said(result: Result) -> str:
+    """The sentence of one analysis: title, FAKTA codes, verdict, the sentence, the control."""
+    codes = f" ({', '.join(result.facts)})" if result.facts else ""
+    if result.verdict == "spadla":
+        return f"- ✖ **{result.title}**{codes}: spadla, výsledek není; chyba ve `{result.log}`."
+    mark = "⚠ " if result.check.passed is False else ""
+    flag = " Kontrola neprošla, čísla nejsou fakt." if result.check.passed is False else ""
+    control = f" Kontrola: {result.check.what}" if result.check.what else ""
+    return f"- {mark}**{result.title}**{codes}, {result.verdict}: {result.sentence}{control}{flag}"
+
+
+def readme(folder: Path, run: dict, results: list[Result]) -> str:
+    facts = list(dict.fromkeys(code for result in results for code in result.facts))
+    header = {
+        "jmeno": folder.name.split("_", 1)[1],
+        "datum": run["date"],
+        "datum_zdroj": "běh baterie",
+        "rodina": "",
+        "co": f"Baterie analýz ({len(results)}), text {run['transcription']}, abeceda {run['alphabet']}",
+        "otazka": "Současný pohled analýzami na rukopis: každá analýza jednou větou s kontrolou, změny proti minulému běhu.",
+        "mira": "každá analýza svou (analysis_results.toml)",
+        "nula": "každá analýza svou",
+        "kontrola": f"u každé analýzy zvlášť; neprošla u {sum(1 for r in results if r.check.passed is False)} z {len(results)}",
+        "skript": "scripts/analysis/run_all.py",
+        "skripty": ["scripts/analysis/run_all.py", *sorted({result.script for result in results if result.script})],
+        "commit": run["commit"],
+        "verdikt": "popis",
+        "vysledek": f"{len(results)} analýz, přehled v {MARKDOWN}",
+        "zdroj_vysledku": MARKDOWN,
+        "fakta": facts,
+        "soubory": [TOML, MARKDOWN, *(result.log for result in results if result.log)],
+        "data_v_gitu": True,
+        "vyplneno": "battery",
+    }
+    body = "\n".join(f"{key} = {toml_value(value)}" for key, value in header.items())
+    title = folder.name.replace("_", " ", 1)
+    return f"# {title}\n\n```toml\n{body}\n```\n\nPřehled pro RemoteFoxe: [{MARKDOWN}]({MARKDOWN}). Čísla pro agenty: [{TOML}]({TOML}).\n"
+
+
+def to_toml(run: dict, results: list[Result]) -> str:
+    lines = ["[run]", *(f"{key} = {toml_value(value)}" for key, value in run.items())]
+    for result in results:
+        lines += ["", "[[result]]"]
+        for key, value in dataclasses.asdict(result).items():
+            if key in ("numbers", "check"):
+                continue
+            lines.append(f"{key} = {toml_value(value)}")
+        lines.append(f"check = {inline_check(result.check)}")
+        lines.append("numbers = [")
+        lines += [f"  {inline_number(number)}," for number in result.numbers]
+        lines.append("]")
+    return "\n".join(lines) + "\n"
+
+
+def inline_check(check: Check) -> str:
+    passed = "" if check.passed is None else f"passed = {toml_value(check.passed)}, "
+    numbers = ", ".join(inline_number(number) for number in check.numbers)
+    return f"{{ {passed}what = {toml_value(check.what)}, numbers = [{numbers}] }}"
+
+
+def inline_number(number: Number) -> str:
+    return "{ " + ", ".join(f"{key} = {toml_value(value)}" for key, value in dataclasses.asdict(number).items()) + " }"
+
+
+def toml_value(value) -> str:
+    if isinstance(value, bool):
+        return "true" if value else "false"
+    if isinstance(value, int):
+        return str(value)
+    if isinstance(value, float):
+        return "nan" if math.isnan(value) else ("inf" if value > 0 else "-inf") if math.isinf(value) else repr(value)
+    if isinstance(value, datetime.date):
+        return value.isoformat()
+    if isinstance(value, (list, tuple)):
+        return "[" + ", ".join(toml_value(item) for item in value) + "]"
+    return json.dumps(value, ensure_ascii=False)
+
+
+def control_word(passed: bool | None) -> str:
+    return "žádná" if passed is None else "prošla" if passed else "neprošla"
+
+
+def unit(number: Number) -> str:
+    return f" {number.unit}" if number.unit else ""
+
+
+def duration(seconds: float) -> str:
+    minutes = round(seconds / 60)
+    return f"{seconds:.0f} s" if seconds < 90 else f"{minutes} min"

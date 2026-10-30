@@ -1,7 +1,8 @@
 """
 The seam table in the alphabet of the wheel (I90 again): the text read in units (Reader, Text), the groups of marks
 of rings 1 and 3 (ring_items, groups), the fit of a table of the last unit of a word against the first of the next
-(fit, FLOOR) and its printout (show). Taken verbatim from seam_table_canon.py in phase 1b of the refactor.
+(fit, FLOOR) and its printout (show). Taken verbatim from seam_table_canon.py in phase 1b of the refactor; the
+reader in an Alphabet of box.sources and over every spelling of a word since the battery (phase 3a).
 """
 
 from __future__ import annotations
@@ -16,6 +17,8 @@ import canon_alphabet as canon
 import f57v_reading as reading
 from pathlib import Path
 from collections import Counter
+from collections.abc import Iterable
+from box.sources.alphabet import Alphabet
 
 RINGS = Path("f57v_prstence.tsv")
 MOST = 4096
@@ -27,37 +30,45 @@ ENDINGS = sorted([("e", "e", "d", "y"), ("e", "d", "y"), ("e", "e", "y"), ("d", 
 FEATURES = ("last", "first", "start", "ending")
 NOTHING = "nic"
 Word = tuple[str, ...]
+Spellings = tuple[str, ...]
 
 
 class Reader:
-    """The distributions of a word's features over its readings in the units alphabet, cached by the written word."""
+    """
+    The distributions of a word's features over its readings in the alphabet (every spelling of the word an equal
+    share, every reading of a spelling an equal share of that), cached by the spellings.
+    """
 
-    def __init__(self, rs_hook: bool) -> None:
-        self.rs_hook = rs_hook
-        self.cache: dict[str, dict] = {}
+    def __init__(self, alphabet: Alphabet) -> None:
+        self.alphabet = alphabet
+        self.cache: dict[tuple[str, ...], dict] = {}
         self.capped: set[str] = set()
 
-    def features(self, written: str) -> dict:
-        if written not in self.cache:
-            self.cache[written] = self.compute(written)
-        return self.cache[written]
+    @property
+    def rs_hook(self) -> bool:
+        return self.alphabet.rs_hook
 
-    def compute(self, written: str) -> dict:
-        units = canon.unit_readings(written, rs_hook=self.rs_hook)
-        size = math.prod(len(u) for u in units)
-        if size > MOST:
-            self.capped.add(written)
-        combos = list(itertools.islice(itertools.product(*units), MOST))
-        weight = 1 / len(combos)
+    def features(self, *variants: str) -> dict:
+        if variants not in self.cache:
+            self.cache[variants] = self.compute(variants)
+        return self.cache[variants]
+
+    def compute(self, variants: tuple[str, ...]) -> dict:
         out = {name: Counter() for name in (*FEATURES, "shape")}
-        for combo in combos:
-            symbols = tuple(s for part in combo for s in part)
-            prefix, rest, ending = split(symbols)
-            out["last"][symbols[-1]] += weight
-            out["first"][symbols[0]] += weight
-            out["start"]["".join(prefix) or "-"] += weight
-            out["ending"]["".join(ending) or "-"] += weight
-            out["shape"]["".join(prefix) or NOTHING, (rest + ending)[0] if rest + ending else "-"] += weight
+        for written in variants:
+            units = self.alphabet.units(written)
+            if math.prod(len(u) for u in units) > MOST:
+                self.capped.add(written)
+            combos = list(itertools.islice(itertools.product(*units), MOST))
+            weight = 1 / len(combos) / len(variants)
+            for combo in combos:
+                symbols = tuple(s for part in combo for s in part)
+                prefix, rest, ending = split(symbols)
+                out["last"][symbols[-1]] += weight
+                out["first"][symbols[0]] += weight
+                out["start"]["".join(prefix) or "-"] += weight
+                out["ending"]["".join(ending) or "-"] += weight
+                out["shape"]["".join(prefix) or NOTHING, (rest + ending)[0] if rest + ending else "-"] += weight
         return out
 
 
@@ -71,23 +82,37 @@ def split(symbols: Word) -> tuple[Word, Word, Word]:
     return prefix, rest[: len(rest) - len(ending)], ending
 
 
-class Text:
-    """The lines of one stack and hands as type ids, and the weighted tables of the seam on them."""
+def corpus_lines(paragraphs: list) -> list[list[Spellings]]:
+    """The lines of corpus.paragraphs as words of one spelling each (ZL)."""
+    return [[("".join(word),) for word in line] for paragraph in paragraphs for line in paragraph]
 
-    def __init__(self, paragraphs: list, reader: Reader) -> None:
+
+def text_lines(text: Iterable) -> list[list[Spellings]]:
+    """The lines of a box.sources Text as the spellings of every word (his {a|b} all, the main first)."""
+    return [[word.variants for word in line] for page in text for line in page.lines()]
+
+
+class Text:
+    """
+    The lines of one stack and hands as type ids, and the weighted tables of the seam on them. A word is the tuple
+    of its spellings (corpus_lines, text_lines); the pairs keep the words of more than one glyph as written (the
+    main spelling).
+    """
+
+    def __init__(self, lines_of_words: list[list[Spellings]], reader: Reader) -> None:
         self.reader = reader
         written, lines, valid = [], [], []
-        for key, line in enumerate(line for paragraph in paragraphs for line in paragraph):
+        for key, line in enumerate(lines_of_words):
             for word in line:
-                written.append("".join(word))
+                written.append(word)
                 lines.append(key)
-                valid.append(len(word) > 1)
+                valid.append(len(canon.GLYPHS.findall(word[0])) > 1)
         self.types = list(dict.fromkeys(written))
         index = {w: i for i, w in enumerate(self.types)}
         self.ids = np.array([index[w] for w in written], dtype=np.int64)
         self.lines = np.array(lines, dtype=np.int64)
         self.valid = np.array(valid, dtype=bool)
-        self.values = {name: list(dict.fromkeys(v for w in self.types for v in reader.features(w)[name])) for name in FEATURES}
+        self.values = {name: list(dict.fromkeys(v for w in self.types for v in reader.features(*w)[name])) for name in FEATURES}
         self.matrices = {name: self.matrix(name) for name in FEATURES}
         self.pairs = float(self.pair_ids(self.ids, self.valid)[0].size)
 
@@ -95,7 +120,7 @@ class Text:
         column = {v: i for i, v in enumerate(self.values[name])}
         m = np.zeros((len(self.types), len(column)))
         for t, w in enumerate(self.types):
-            for v, weight in self.reader.features(w)[name].items():
+            for v, weight in self.reader.features(*w)[name].items():
                 m[t, column[v]] = weight
         return m
 
@@ -122,8 +147,8 @@ class Text:
         pairs = Counter(zip(a.tolist(), b.tolist()))
         out: dict[tuple[str, str], Counter] = {}
         for (x, y), times in pairs.items():
-            ends = self.reader.features(self.types[x])["last"]
-            shapes = self.reader.features(self.types[y])["shape"]
+            ends = self.reader.features(*self.types[x])["last"]
+            shapes = self.reader.features(*self.types[y])["shape"]
             for end, we in ends.items():
                 for (start, first), ws in shapes.items():
                     out.setdefault((end, first), Counter())[start] += times * we * ws

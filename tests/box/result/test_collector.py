@@ -1,0 +1,109 @@
+import datetime
+import tomllib
+
+from box import result
+from box.result import collector
+
+RUN = {
+    "date": datetime.date(2026, 10, 30),
+    "started": "2026-10-30 18:00 UTC",
+    "transcription": "remotefox",
+    "alphabet": "canon",
+    "alphabet_sha": "61acb5910ca0" * 4,
+    "commit": "8d22f6f4",
+    "fast": False,
+    "only": "",
+    "seconds": 3.0,
+}
+
+
+def a_result(name: str, value: float, passed: bool | None = None, verdict: str = "popis") -> result.Result:
+    return result.Result(
+        name,
+        name.replace("_", " "),
+        "?",
+        f"{name} říká {value}.",
+        (result.Number("bits", value, "bitu", "nad nulou"),),
+        "nula",
+        result.Check(passed, "kontrola"),
+        verdict,
+        ("I145",),
+        log=f"{name}_run.txt",
+        seconds=1.5,
+    )
+
+
+def test_folder_name_makes_the_profile_safe_for_a_path():
+    assert (
+        collector.folder_name(datetime.date(2026, 10, 30), "zl", "rs_hook+bench=mark")
+        == "2026-10-30_analysis_zl_rs_hook-bench-mark"
+    )
+
+
+def test_write_reads_back_and_the_catalog_header_parses(tmp_path):
+    folder = tmp_path / "2026-10-30_analysis_remotefox_canon"
+    results = [
+        a_result("seam_table_canon", 0.19),
+        a_result("qo_after_y_pages", 1.2, passed=False, verdict="kontrola neprošla"),
+    ]
+    collector.write(folder, RUN, results, None)
+    run, back = result.load(folder / collector.TOML)
+    assert back == results
+    assert run["previous"] == ""
+    readme = (folder / collector.README).read_text(encoding="utf-8")
+    header = tomllib.loads(readme.split("```toml\n", 1)[1].split("```", 1)[0])
+    assert header["fakta"] == ["I145"] and header["datum"] == datetime.date(2026, 10, 30)
+
+
+def test_markdown_says_each_analysis_once_and_flags_a_failed_control(tmp_path):
+    folder = tmp_path / "2026-10-30_analysis_remotefox_canon"
+    collector.write(
+        folder,
+        RUN,
+        [
+            a_result("seam_table_canon", 0.19),
+            a_result("qo_after_y_pages", 1.2, passed=False, verdict="kontrola neprošla"),
+        ],
+        None,
+    )
+    text = (folder / collector.MARKDOWN).read_text(encoding="utf-8")
+    lines = [line for line in text.splitlines() if line.startswith("- ")]
+    assert len(lines) == 2
+    assert lines[1].startswith("- ⚠ ") and "čísla nejsou fakt" in lines[1]
+    assert "První běh" in text
+
+
+def test_markdown_puts_what_moved_on_top(tmp_path):
+    first = tmp_path / "2026-10-29_analysis_zl_canon"
+    collector.write(first, RUN, [a_result("seam_table_canon", 0.19), a_result("q_origin", 0.11)], None)
+    second = tmp_path / "2026-10-30_analysis_remotefox_canon"
+    previous = collector.previous_run(tmp_path, second)
+    assert previous == first / collector.TOML
+    collector.write(
+        second,
+        RUN,
+        [a_result("seam_table_canon", 0.2), a_result("q_origin", 0.11), a_result("bench_neighbours", 0.3)],
+        previous,
+    )
+    text = (second / collector.MARKDOWN).read_text(encoding="utf-8")
+    moved = text.split("## Co se změnilo proti běhu 2026-10-29_analysis_zl_canon", 1)[1].split("## Výsledky", 1)[0]
+    assert "nad nulou 0,190 → 0,200 bitu" in moved
+    assert "bench neighbours:** nová v baterii" in moved
+    assert "Beze změny (1): q origin" in moved
+
+
+def test_previous_prefers_the_same_setting_then_any(tmp_path):
+    for name in ("2026-10-28_analysis_remotefox_canon", "2026-10-29_analysis_zl_canon"):
+        collector.write(tmp_path / name, RUN, [a_result("q_origin", 0.1)], None)
+    assert (
+        collector.previous_run(tmp_path, tmp_path / "2026-10-30_analysis_remotefox_canon").parent.name
+        == "2026-10-28_analysis_remotefox_canon"
+    )
+    assert (
+        collector.previous_run(tmp_path, tmp_path / "2026-10-30_analysis_remotefox_rs_hook").parent.name
+        == "2026-10-29_analysis_zl_canon"
+    )
+    assert (
+        collector.previous_run(tmp_path, tmp_path / "2026-10-29_analysis_zl_canon").parent.name
+        == "2026-10-29_analysis_zl_canon"
+    )

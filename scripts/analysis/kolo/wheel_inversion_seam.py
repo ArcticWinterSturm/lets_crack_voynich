@@ -67,6 +67,8 @@ from scipy.stats import fisher_exact
 import canon_alphabet as canon
 import f57v_reading as reading
 from box.language import seam_table
+from box.sources.alphabet import Alphabet
+from box.sources.alphabet import SH_BEFORE_26OCT
 from pathlib import Path
 from collections import Counter
 from collections import defaultdict
@@ -623,8 +625,8 @@ def planted(rings: dict[str, list[str]], reader: seam_table.Reader, starts: dict
 def seam_cover(rings_full: dict, hook: bool) -> list[str]:
     rings = {ring: [item[0] for item in rings_full[ring]] for ring in RINGS_Q2}
     angle = {(ring, k): item[1] for ring in RINGS_Q2 for k, item in enumerate(rings_full[ring])}
-    reader = seam_table.Reader(hook)
-    text = seam_table.Text(corpus.paragraphs(metrics.LAYERS["bucket"], hands="123"), reader)
+    reader = seam_table.Reader(Alphabet(rs_hook=hook, sh_letters=SH_BEFORE_26OCT))
+    text = seam_table.Text(seam_table.corpus_lines(corpus.paragraphs(metrics.LAYERS["bucket"], hands="123")), reader)
     seams = SeamTable(text)
     starts = text.starts()
     real = cover(rings, reader, seams, starts)
@@ -734,7 +736,7 @@ def seam_cover(rings_full: dict, hook: bool) -> list[str]:
         md.append(f"- lift ≥ {czech(lift_min, 1)}: {czech(hit, 1)} z {czech(total, 1)} (podíl {czech(share, 2)}); N1 průměr {czech(float(nulls2['N1'].mean()), 2)}, ≥ kolo v {czech(tails['N1'], 3)}; N2 průměr {czech(float(nulls2['N2'].mean()), 2)}, ≥ kolo v {czech(tails['N2'], 3)} ({DEALS_FINE} losů)")
     md += ["", "Citlivost na čtení `saiin`: kolo čtu jako RemoteFox (`saiin` jedno slovo, 8. 10.); ZL tam má nejistou mezeru `s,aiin`, a s ní by kolo neslo navíc nejsilnější šev tabulky `-s` → `aiin` (7,5×) po směru jako značka > slovo, tedy 11 švů z 34 místo 10.", ""]
 
-    text1 = seam_table.Text(corpus.paragraphs(metrics.LAYERS["bucket"], hands="1"), reader)
+    text1 = seam_table.Text(seam_table.corpus_lines(corpus.paragraphs(metrics.LAYERS["bucket"], hands="1")), reader)
     starts1 = text1.starts()
     fits1 = judged1 = 0
     for ring in RINGS_Q2:

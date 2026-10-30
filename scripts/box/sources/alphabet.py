@@ -100,6 +100,32 @@ class Alphabet:
         return {"name": profile_name(self), "sha": hashlib.sha256(canonical.encode("utf-8")).hexdigest()}
 
 
+def named(name: str) -> Alphabet:
+    """
+    The Alphabet of a profile name (profile()["name"]): "canon", or the switches that differ from the canon joined
+    by "+" ("rs_hook", "bench=mark", "rs_hook+merge_pf", "sh_letters=s|r|d").
+
+    Raises:
+        ValueError: An unknown switch or a value the switch does not take.
+    """
+    if name == "canon":
+        return CANON
+
+    fields = {f.name: f for f in dataclasses.fields(Alphabet)}
+    switches: dict[str, object] = {}
+    for part in name.split("+"):
+        key, _, value = part.partition("=")
+        if key not in fields:
+            raise ValueError(f"unknown switch {key!r} in the profile {name!r}: one of {', '.join(fields)}")
+        if not value:
+            switches[key] = True
+        elif isinstance(getattr(CANON, key), tuple):
+            switches[key] = tuple(value.split("|"))
+        else:
+            switches[key] = value
+    return Alphabet(**switches)
+
+
 def profile_name(alphabet: Alphabet) -> str:
     canon = CANON.switches()
     differ = []
