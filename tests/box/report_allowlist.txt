@@ -1,9 +1,1 @@
 # script<TAB>own progress<TAB>since<TAB>reason; may only shrink (tests/box/test_report_only_door.py)
-lamac.py	put_status	2026-10-26	the transport box.report writes through (store, or data/lamac_status without one; STATUS_EVERY); Job.status of the annealing breakers (ramstav reads) stays until those families close
-lamac_hruba.py	put_status	2026-10-26	hruba s3b families (21) are reads in rodiny.toml
-lamac_verdict.py	class Progress	2026-10-26	families verdict and verdictg are reads in rodiny.toml
-lamac_verdict.py	put_status	2026-10-26	families verdict and verdictg are reads in rodiny.toml
-sieve_pool.py	class Progress	2026-10-26	family sieve_pool is reads and runs in the pool now (sieve_pool_l2u3merge_cut_*)
-sieve_pool.py	put_status	2026-10-26	family sieve_pool is reads and runs in the pool now (sieve_pool_l2u3merge_cut_*)
-solver_kolo.py	class Progress	2026-10-26	family solverkolo is reads in rodiny.toml (solver_kolo_motion, solvermotion reads, uses this Progress)
-solver_kolo.py	put_status	2026-10-26	family solverkolo is reads in rodiny.toml (solver_kolo_motion, solvermotion reads, uses this Progress)
