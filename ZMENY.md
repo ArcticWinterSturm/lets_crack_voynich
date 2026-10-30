@@ -1,6 +1,6 @@
 # Co je nového
 
-Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Každý řádek říká, co vyšlo, a odkazuje tam, kde je to rozepsané. Podrobný zápis čísel je na konci `docs/archiv/log_08.md`, seznam pokusů podle témat v `EXPERIMENTY.md`.
+Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Každý řádek říká, co vyšlo, a odkazuje tam, kde je to rozepsané. Podrobný zápis čísel je na konci `docs/archiv/log_08.md`, pokusy po dnech na stránce [Pokusy](docs/POKUSY.md).
 
 Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`), u odrážek do 12. 10. je to čas commitu, který řádek naposled změnil (s datem, když se liší od dne v nadpisu). Tvar: ``- 14:05 · **Co vyšlo, jednou větou.** Čísla a meze. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. Drží jen čerstvé dny; starší pokračují stejným tvarem v [archivu](docs/archiv/ZMENY_do_2026-10-10.md).
 

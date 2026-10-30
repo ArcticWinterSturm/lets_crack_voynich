@@ -257,7 +257,7 @@ Skripty jsou ve `scripts/`, každý má v hlavičce, co měří. Pouštějí se 
 
 ```
 cd data && mkdir -p results/$(date +%F)_<jmeno> && PYTHONPATH=../scripts uv run --project .. python ../scripts/<skript>.py > results/$(date +%F)_<jmeno>/<jmeno>_run.txt
-uv run pytest tests
+timeout -s KILL 300 uv run pytest -q tests/<dotčená část>   # ne celou sadu: agent pouští jen testy svého kódu, celou sadu controller při slévání
 ```
 
 Závislosti jsou v `pyproject.toml` (`uv sync`). Testy ve `tests/` jsou [síto faktů](../archiv/EXPERIMENTY_do_2026-10-29.md#sito-faktu): 21 změřených vlastností Voynichu B s rozsahy, kterými musí projít obě půlky textu.
