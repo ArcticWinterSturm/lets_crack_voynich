@@ -1,6 +1,6 @@
 # Atlas kola: f66r v čtení RemoteFoxe
 
-Každé slovo složené z kusů kola f57v, od nejmenšího počtu kusů. Kus je celá položka prstence, její začátek nebo konec, kus uvnitř položky, nebo jeden znak (značka nebo znak řady sedmnácti). Žádná statistika, žádná nula: atlas na čtení. Skript `scripts/wheel_atlas.py`, plný výpis `data/results/2026-10-26_wheel_atlas/wheel_atlas_run.txt` (až pět rozkladů na slovo a jejich počet), pro program `data/wheel_atlas_paths.jsonl`.
+Každé slovo složené z kusů kola f57v, od nejmenšího počtu kusů. Kus je celá položka prstence, její začátek nebo konec, kus uvnitř položky, nebo jeden znak (značka nebo znak řady sedmnácti). Žádná statistika, žádná nula: atlas na čtení. Skript `scripts/analysis/kolo/wheel_atlas.py`, plný výpis `data/results/2026-10-26_wheel_atlas/wheel_atlas_run.txt` (až pět rozkladů na slovo a jejich počet), pro program `data/wheel_atlas_paths.jsonl`.
 
 Text: `remotefox/cteni/f66r.txt` (čtení RemoteFoxe ze skenu, ne ZL), sloupec slov, 32 řádků textu a popisek pod kresbou; sloupec 34 samostatných znaků vynechaný (každý je jeden znak kola). Jeho alternativy (`{r|s}`, `{o|a}` …) jsou varianty slova; dvě slova přes nejistou mezeru (`,`) jsou zkoušená i spojená.
 

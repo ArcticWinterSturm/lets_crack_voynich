@@ -97,7 +97,7 @@ Přehled pokusů 1 až 28 odpovídá nadpisům níže.
 
 ![Všechna v kola f57v vyříznutá ze skenu a narovnaná](images/teorie/f57v_zobacky.jpg)
 
-**Soubory:** `scripts/f57v_beaks_figure.py`, `data/results/2026-10-09_f57v_beaks_figure/f57v_beaks_figure_run.txt`
+**Soubory:** `scripts/figures/f57v_beaks_figure.py`, `data/results/2026-10-09_f57v_beaks_figure/f57v_beaks_figure_run.txt`
 
 #### Pokus 9: `f` a `p` na listu
 
@@ -115,7 +115,7 @@ Přehled pokusů 1 až 28 odpovídá nadpisům níže.
 
 ![První a třetí prstenec jako čtyři řádky jedné tabulky](images/teorie/f57v_ctyri_radky_jedne_tabulky.jpg)
 
-**Soubory:** `scripts/archive/analysis/f66r_gallows_and_e.py`, `data/results/2026-10-09_f66r_gallows_and_e/f66r_gallows_and_e_run.txt`, `scripts/f57v_virtual_wheel.py`, `data/kolo_pomucka_2026-10-09/kolo-graficky/ctvrtiny/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-graficky/stred/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/ctvrtina/poznamky.txt`
+**Soubory:** `scripts/archive/analysis/f66r_gallows_and_e.py`, `data/results/2026-10-09_f66r_gallows_and_e/f66r_gallows_and_e_run.txt`, `scripts/figures/f57v_virtual_wheel.py`, `data/kolo_pomucka_2026-10-09/kolo-graficky/ctvrtiny/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-graficky/stred/poznamky.txt`, `data/kolo_pomucka_2026-10-09/kolo-alberti/ctvrtina/poznamky.txt`
 
 #### Pokus 12: Znak před řádkem jako místo na kole, ostře
 
@@ -155,7 +155,7 @@ Padly: značka čtvrtiny uvnitř slova, šev jako krok po prstenci nebo přes st
 #### Pokus 17: Co z písma textu kolo samostatně nemá
 
 **Výsledek:** Samostatné znaky kola dělají 72 % znaků textu; chybí `ch`, `n`, `i`, `q` a složené znaky. S `aiin` a `ar` jako jedním znakem je začátek čtvrtého prstence jedna řada bez výjimky (27 položek) a sloupec znaků listu taky (34 z 34).
-**Soubory:** `scripts/archive/analysis/f66r_compound_signs.py`, `data/results/2026-10-09_f66r_compound_signs/f66r_compound_signs_run.txt`, `scripts/f66r_compound_signs_figure.py`, `data/results/2026-10-09_f66r_compound_signs_figure/f66r_compound_signs_figure_run.txt`
+**Soubory:** `scripts/archive/analysis/f66r_compound_signs.py`, `data/results/2026-10-09_f66r_compound_signs/f66r_compound_signs_run.txt`, `scripts/figures/f66r_compound_signs_figure.py`, `data/results/2026-10-09_f66r_compound_signs_figure/f66r_compound_signs_figure_run.txt`
 
 #### Pokus 18: Prázdné pásy mezi prstenci
 
@@ -179,7 +179,7 @@ Padly: značka čtvrtiny uvnitř slova, šev jako krok po prstenci nebo přes st
 **Výsledek:** **hypotéza.** RemoteFox přečetl kresbu dole na f66r (ležící člověk a dvě kola) jako pokyn rozložit kolo na dvě po dvou pásech. Plyne z toho, že se točí jedním kusem a polohy z pokusů 5, 6 a 15 platí jinak; rozhraní kol je řada a třetí prstenec. Vnitřní kolo otáčené po půl stupni: jak je nakreslené, stojí pět položek na paprsku proti stejné vnější (obvyklá poloha tři, jedna z dvaceti šest a víc, nejlepší osm, a to o 253,5° a 309° až 310,5°); nakreslená poloha není zvláštní.
 
 **Meze:** pohled bez zasazené kontroly; co se při točení má srovnat, není jasné.
-**Soubory:** `scripts/archive/analysis/f57v_two_wheels.py`, `data/results/2026-10-10_f57v_two_wheels/f57v_two_wheels_run.txt`, `scripts/f66r_corner_drawing_figure.py`, `data/results/2026-10-10_f66r_corner_drawing_figure/f66r_corner_drawing_figure_run.txt`
+**Soubory:** `scripts/archive/analysis/f57v_two_wheels.py`, `data/results/2026-10-10_f57v_two_wheels/f57v_two_wheels_run.txt`, `scripts/figures/f66r_corner_drawing_figure.py`, `data/results/2026-10-10_f66r_corner_drawing_figure/f66r_corner_drawing_figure_run.txt`
 
 #### Pokus 21: Srovnat písmena, rozložit slova, skákat po segmentech
 
@@ -207,7 +207,7 @@ Padly: značka čtvrtiny uvnitř slova, šev jako krok po prstenci nebo přes st
 ![Dva pruhy bodů: co říká sousední slovo v textu, jak je zapsán, a co přidá po dešifrování stavem; rukopis červeně, jazyky modře, rozdaná slova šedě](images/teorie/slova_po_desifrovani_stavem.png)
 
 **Meze:** test nevidí stav nezapsaný v textu, víc napsaných slov za jednu věc, slova přeházená v řádku ani klíč z otevřeného slova; jazyk s vazbou několikrát slabší než latina by neviděl.
-**Soubory:** `scripts/archive/analysis/state_tagged_words.py`, `data/state_tagged_words_run.txt`, `scripts/state_tagged_words_figure.py`, `data/results/2026-10-10_state_tagged_words_figure/state_tagged_words_figure_run.txt`
+**Soubory:** `scripts/archive/analysis/state_tagged_words.py`, `data/state_tagged_words_run.txt`, `scripts/figures/state_tagged_words_figure.py`, `data/results/2026-10-10_state_tagged_words_figure/state_tagged_words_figure_run.txt`
 
 #### Pokus 24: Dva řádky bloku jako tentýž text přes dvě nastavení dvou kol
 
@@ -229,7 +229,7 @@ Padly: značka čtvrtiny uvnitř slova, šev jako krok po prstenci nebo přes st
 
 **Meze:** testy nevidí šifru, kterou se řídí míň než třetina slov, stav závislý na napsaných slovech ani jednotku jinou než slovo, kus slova nebo znak; nikdo nečetl, co z kola vyleze jako text.
 
-**Soubory:** `data/results/2026-10-10_kolo_dve_nastaveni/`, `scripts/f66r_blocks_figure.py`, `data/results/2026-10-10_f66r_blocks_figure/f66r_blocks_figure_run.txt`
+**Soubory:** `data/results/2026-10-10_kolo_dve_nastaveni/`, `scripts/figures/f66r_blocks_figure.py`, `data/results/2026-10-10_f66r_blocks_figure/f66r_blocks_figure_run.txt`
 
 #### Pokus 25: Značky jako přepisovací pravidla: co z kola vyleze jako text
 
@@ -314,7 +314,7 @@ Padly: značka čtvrtiny uvnitř slova, šev jako krok po prstenci nebo přes st
 
 **Meze:** Skoro vše viděno až po prohlédnutí kola o 55 slovech; hypotézy 4 až 7 čtou tatáž slova a postupy jsou čtyři složení týchž nálezů.
 
-**Soubory:** `data/results/2026-10-10_kolo_jako_navod/`, `scripts/wheel_as_manual_figures.py`, `data/results/2026-10-11_wheel_as_manual_figures/wheel_as_manual_figures_run.txt`
+**Soubory:** `data/results/2026-10-10_kolo_jako_navod/`, `scripts/figures/wheel_as_manual_figures.py`, `data/results/2026-10-11_wheel_as_manual_figures/wheel_as_manual_figures_run.txt`
 
 #### Pokus 28: List přes dvě kola se sníženou abecedou
 
@@ -350,7 +350,7 @@ Dál: list f66r (znak jako písmeno slova, `x` s `ol`), rodiny slov ve výsecíc
 
 ### Čím pracovat
 
-`scripts/f57v_virtual_wheel.py` (kroky `align`, `ray`, `same`, `word`, `clicks`, `settings`, `show`), narovnané čtvrtiny `images/teorie/f57v_ctvrtina_1.jpg` až `4`, `scripts/archive/analysis/f66r_rewrite_rules.py`, `scripts/archive/analysis/f66r_line_decoding.py`, `scripts/archive/analysis/f57v_seam_on_wheel.py`.
+`scripts/figures/f57v_virtual_wheel.py` (kroky `align`, `ray`, `same`, `word`, `clicks`, `settings`, `show`), narovnané čtvrtiny `images/teorie/f57v_ctvrtina_1.jpg` až `4`, `scripts/archive/analysis/f66r_rewrite_rules.py`, `scripts/archive/analysis/f66r_line_decoding.py`, `scripts/archive/analysis/f57v_seam_on_wheel.py`.
 
 ### Jak odevzdávat
 
@@ -413,7 +413,7 @@ Přestěhováno na stránku analýzy kola, do částí „Značky a slovo jako p
 
 **Výsledek:** Výpis, kde na kole stojí každý znak vedle slova sloupce f66r a co stojí na stejném paprsku.
 
-**Soubory:** `data/results/2026-10-08_f66r_letter_play/f66r_letter_play_run.txt`, `scripts/archive/analysis/f66r_letter_play.py`, `scripts/f57v_virtual_wheel.py`, `data/results/2026-10-08_f57v_virtual_wheel/f57v_virtual_wheel_run.txt`
+**Soubory:** `data/results/2026-10-08_f66r_letter_play/f66r_letter_play_run.txt`, `scripts/archive/analysis/f66r_letter_play.py`, `scripts/figures/f57v_virtual_wheel.py`, `data/results/2026-10-08_f57v_virtual_wheel/f57v_virtual_wheel_run.txt`
 
 ### Kde něco sedí
 

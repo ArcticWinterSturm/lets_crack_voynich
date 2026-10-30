@@ -10,8 +10,8 @@ otazka = "Ring 1 carries three `v`: at 308.2 degrees (the start, `v saly soeos`)
 mira = "for a section and a stretch: the share of word tokens (canon readings with every alternative; a leading q dropped, q taken as a sign, not a piece; words under MIN_UNITS units out) that read as 1 or 2 pieces of the stretch. A piece is a run of MIN_RUN or more units of an item of rings 1, 3, 4 (the whole item or a part of it) lying inside the stretch's arc, in every reading of its units; one-unit items (`o`, `l`, `r`, `d` ...) are not pieces. With --pieces whole a piece is a whole item (every reading of its units; one-unit items in), so a word is one item or two items one after the other: rarer and more specific (U3 holds `okeey`, `okal`, `qokar`: the baths' qokeey x78, qokal x102, qokar x45)…"
 nula = "(a) the same arc width at every shift of STEP degrees round the wheel: the value at each, z and rank of the real stretch among them; (b) the words dealt between the sections at the real stretch (DEALS deals, the sizes held): z deal of the share."
 kontrola = "plant: herbal B with PLANT_SHARE of its tokens replaced by random words of 1 or 2 pieces of U3, against the other sections; at U3 it must be first among the shifts with z >= 3, at U1 and U2 inside them (z < 2)."
-skript = "scripts/beak_window_words.py"
-skripty = ["scripts/beak_window_words.py"]
+skript = "scripts/analysis/kolo/beak_window_words.py"
+skripty = ["scripts/analysis/kolo/beak_window_words.py"]
 commit = "65f114eb"
 verdikt = "nerozhodnuto"
 vysledek = "nerozhodnuto, kontrola neprošla v žádné podobě. Kusy: plant z 1,95 (rank 2), lázně U3 z 1,41, recepty U3 z 1,51. Celé položky: plant z 2,63, první ze 73 posunů (práh z 3); recepty U3 z 2,24 (rank 1), lázně U3 z 0,94. Vedle: slova `qo-` lázní (bez `q`) z celých položek U3 0,21 proti 0,12 ± 0,04 posunů, první ze 73 (z +2,06); ostatní slova lázní z +0,85. Sedí na RemoteFoxovo „`qo` z U3“, pod neprošlou kontrolou to ale nic neváží."

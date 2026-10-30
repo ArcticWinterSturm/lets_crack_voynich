@@ -1,6 +1,6 @@
 # Popisky a kde se jejich slova vracejí v textu
 
-Generuje `scripts/label_pages.py`; ručně needitovat. U každé stránky s popisky: obrázek s očíslovanými popisky, každý popisek jako nadpis a pod ním řádky běžného textu, kde stojí totéž slovo, s řádkem před a po. Slovo je zapsané přepisem (viz `RUKOPIS.md`), takže „stejné slovo“ znamená stejnou řadu znaků.
+Generuje `scripts/figures/label_pages.py`; ručně needitovat. U každé stránky s popisky: obrázek s očíslovanými popisky, každý popisek jako nadpis a pod ním řádky běžného textu, kde stojí totéž slovo, s řádkem před a po. Slovo je zapsané přepisem (viz `RUKOPIS.md`), takže „stejné slovo“ znamená stejnou řadu znaků.
 
 Všechna slova, která někde stojí jako popisek, jsou v `docs/popisky/SLOVA.md`. Co o popiscích víme, je ve `VLASTNOSTI.md`, oddíl „Popisky a obrázky“: popisek je většinou jedno vzácné slovo, asi 60 % jich jde najít někde v textu, a totéž slovo stojí u různých věcí. Stránka slouží k prohlížení; že se slovo popisku vrací v textu, samo neříká, že text o té věci mluví.
 

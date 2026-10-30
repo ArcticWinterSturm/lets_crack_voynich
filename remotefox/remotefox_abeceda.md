@@ -50,7 +50,7 @@ Jeden řádek na znak EVA, od nejčastějšího. *Ukázka* jsou výřezy znaku z
 
 Samotné `h` v tabulce není: přepis ho píše 231krát a na skenu je to pokaždé `e` ([oddíl `h`](#h)). `I`, které přepis píše jednou v knize a čtyřikrát na kole, je `c`, a to je `e`. Není v ní ani `g`: přepis ho píše 150krát a je to lehce zkreslené `m` ([oddíl `g`](#g)). A `j`, které přepis píše 13krát, je `d`, párkrát `l`, a `b`, které píše 15krát, je koncovka `-in`, a `u`, které píše osmkrát, je `-an` ([oddíl](#b-j-u-z)). Holé `c`, které přepis píše 133krát, je `e` ([oddíl `c`](#c)). U `z` rozhodnuto není.
 
-Skript `scripts/abeceda_table.py`, výpis `data/results/2026-10-11_abeceda_table/abeceda_table_run.txt`.
+Skript `scripts/figures/abeceda_table.py`, výpis `data/results/2026-10-11_abeceda_table/abeceda_table_run.txt`.
 
 **Přepis bez těch znaků** je `data/ZL3b-n_normalized.txt`: kopie přepisu ve stejném formátu, kde stojí `m` místo `g` (168krát), `e` místo holého `h` (295krát), holého `c` (192krát) a `I` (jednou), `in` místo `b` (15krát), `an` místo `u` (9krát), `d` místo `j` (23krát) a `?` místo `z` (9krát). Každé `j` je v něm `d`; která z nich jsou `l`, označené není. → `scripts/archive/normalized_transliteration.py`, `data/results/2026-10-12_normalized_transliteration/normalized_transliteration_run.txt`
 
@@ -269,7 +269,7 @@ Nahoře všech osmnáct slov z řádků listu f66r, která takový znak mají, v
 >
 > ![Deset náhodných slov s holým c v odstavcovém textu, vyříznutých ze skenů se sousedy; slovo podtržené červeně](images/teorie/c_v_textu.jpg)
 >
-> Skript `scripts/bare_c_figure.py`, výpis `data/results/2026-10-11_bare_c_figure/bare_c_figure_run.txt`.
+> Skript `scripts/figures/bare_c_figure.py`, výpis `data/results/2026-10-11_bare_c_figure/bare_c_figure_run.txt`.
 >
 > **Oko RemoteFox na těch deseti místech** (11. 10. 2026 večer): `cty` na f28r.2 je nejspíš slité `e` s `t`: kdo píše `e` odspodu, projede horním tahem až do `t`. `qotecir` na f108r.3 je „100 % `qotear`“. `cod` na f49r.13 je `eod` nebo `dod` (nad obloučkem slabý stín, snad vybledlé `d`). `cky` na f113r.31 je nepovedené `ch`. `ctoiin` na f42r.21 je `etaiin`; řádek je celý zvláštní, začíná něčím jako slité `sho`. `ocki` na f53r.6 je `ckh` se zkomoleným pravým obloučkem. `ckcho` na f93r.29 a `ctey` na f27r.11 jsou totéž co f28r.2: `e` psané odspodu a napojené jedním tahem na vysoký znak. Z deseti holých `c` tedy čte šest jako `e` před vysokým znakem, dvě jako zkažené `ch` nebo `ckh`, jedno jako `a` a jedno jako `d` nebo `e`.
 >
@@ -318,4 +318,4 @@ Hypotézy RemoteFox pokrývají řádek s `n` a čárkami a poslední řádek, a
 
 > !! **RemoteFox (11. 10. 2026 večer): na šifrovací tabulce chybí `a`. Vysoce podezřelé.** Co k tomu stojí v číslech: `a` samo kniha skoro nepíše, 96,3 % všech `a` stojí v rodině `a` + čárky + konec ([rodina znaku `a`](docs/gramatika/rodina_a.md)), zbylých 541 ze 14 715 hlavně před `s`, na konci slova, před `d` a před `k`. V řadě sedmnácti `a` není, ve čtvrtém prstenci stojí jen uvnitř položek `aiin` a `ar`, a jediné `a` prvního prstence stojí hned před `r`, tedy nejspíš `ar` psané zvlášť. Pod rodinou `a` to sedí: kolo nemá písmeno `a`, má znaky `aiin` a `ar`. Co je divné doopravdy: z rodiny na kole chybějí `al` a `am`, v knize 3 219 a 806 výskytů (`ar` 3 447, `aiin` 3 937), a `al` je přitom na kole uvnitř patnácti slov (`dal`, `otal`, `okal`, `shkeal`, `olkeedal`, `otardaly`, `arkaldy` …). Buď je `al` z `ar` nebo z `l` něčím, co pomůcka dělá jinak než znakem, nebo kolo není celá tabulka. Neměřeno.
 
-**Soubory:** `scripts/archive/analysis/f66r_compound_signs.py`, `data/results/2026-10-09_f66r_compound_signs/f66r_compound_signs_run.txt`, obrázky `scripts/f66r_compound_signs_figure.py`
+**Soubory:** `scripts/archive/analysis/f66r_compound_signs.py`, `data/results/2026-10-09_f66r_compound_signs/f66r_compound_signs_run.txt`, obrázky `scripts/figures/f66r_compound_signs_figure.py`

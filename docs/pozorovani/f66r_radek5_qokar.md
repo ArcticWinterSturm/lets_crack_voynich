@@ -12,7 +12,7 @@ y   qokeeody  qokeody  qokeody  qokar  sheky  qokeeody  okedy  kodary
 
 ## Odkud řádek bere kusy
 
-Rozpis z `scripts/qline_moves.py` (gramatika „both, skip 2“; `r1.39` = prstenec 1, místo 39; úhly písmen kusu ze skenu):
+Rozpis z `scripts/analysis/f66r/qline_moves.py` (gramatika „both, skip 2“; `r1.39` = prstenec 1, místo 39; úhly písmen kusu ze skenu):
 
 | slovo | tahy a kusy |
 |---|---|
@@ -38,8 +38,8 @@ Celý řádek žije v jedné výseči kola, zhruba 183–269°, na prstencích 1
 
 ## Co změřily agentky (28. 10.)
 
-- **Gramatika tahů na 8 q-řádcích** (`scripts/qline_moves.py`, `data/results/2026-10-28_qline_moves/qline_moves_run.txt`): **slabé**. Zisk pravého `qokar` proti negativním textům z +1,9, proti přesunutému `qokar` z +1,6; síla na 8 řádcích jen 0,17. Kontrola prošla (plant 10/10, negativní 1/10). „Napříč = nit“ (týž úhel, jiný prstenec) je jediná osa nad negativy (z +3,2), pravítko nerozliší nic; 6 gramatik bez korekce na víc srovnání → kandidát na zúžení, ne nález. „`y` = skok na `qokar`“ na třech řádcích bez `q` se znakem `y` nesedí (start z `qokar` horší než volný).
-- **Střed jako mapa skoků** (`scripts/jump_map.py`, `data/results/2026-10-28_jump_map/jump_map_run.txt`): předpověď „slova na `sh` se chovají jako slova na `q`“ **neplatí** v žádné ze tří měr (opakování, kusy u cíle 57°, spouštěč; `sh` má spouštěč opačný: nahoru po `-n`, `-r`, `-l`). Opakování q-slov za sebou je s nulou, která drží stránku a šev, jen ~1,2× (hrubých 3,8× bez stránky bylo skoro celé stránka). Kotvou zůstává `q` jako výběr kusu, ne posun stavu.
+- **Gramatika tahů na 8 q-řádcích** (`scripts/analysis/f66r/qline_moves.py`, `data/results/2026-10-28_qline_moves/qline_moves_run.txt`): **slabé**. Zisk pravého `qokar` proti negativním textům z +1,9, proti přesunutému `qokar` z +1,6; síla na 8 řádcích jen 0,17. Kontrola prošla (plant 10/10, negativní 1/10). „Napříč = nit“ (týž úhel, jiný prstenec) je jediná osa nad negativy (z +3,2), pravítko nerozliší nic; 6 gramatik bez korekce na víc srovnání → kandidát na zúžení, ne nález. „`y` = skok na `qokar`“ na třech řádcích bez `q` se znakem `y` nesedí (start z `qokar` horší než volný).
+- **Střed jako mapa skoků** (`scripts/analysis/kolo/jump_map.py`, `data/results/2026-10-28_jump_map/jump_map_run.txt`): předpověď „slova na `sh` se chovají jako slova na `q`“ **neplatí** v žádné ze tří měr (opakování, kusy u cíle 57°, spouštěč; `sh` má spouštěč opačný: nahoru po `-n`, `-r`, `-l`). Opakování q-slov za sebou je s nulou, která drží stránku a šev, jen ~1,2× (hrubých 3,8× bez stránky bylo skoro celé stránka). Kotvou zůstává `q` jako výběr kusu, ne posun stavu.
 
 ## Co čeká RemoteFox
 

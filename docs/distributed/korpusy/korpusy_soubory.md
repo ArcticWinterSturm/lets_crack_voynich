@@ -16,7 +16,7 @@ Podoby, vrstvy a jejich kontroly: [korpusy](docs/distributed/korpusy/korpusy.md)
 
 ## Srovnávací texty
 
-- `data/period/`: 677 textů, 88 jazykových skupin, 40,4 milionu slov. Skupina = název souboru před prvním podtržítkem. Tabulka po skupinách: [JAZYKY](docs/distributed/korpusy/jazyky_skupiny.md) (generuje `scripts/corpus_table.py`).
+- `data/period/`: 677 textů, 88 jazykových skupin, 40,4 milionu slov. Skupina = název souboru před prvním podtržítkem. Tabulka po skupinách: [JAZYKY](docs/distributed/korpusy/jazyky_skupiny.md) (generuje `scripts/tools/corpus_table.py`).
 - Do skenů po jednotlivých textech (`scripts/archive/analysis/lm_scan.py`, `scripts/archive/analysis/burst_scan.py`, `MINIMUM` = 12 000 slov) jde 509 textů, 168 je pod prahem.
 - Vzorky po skupinách (`period_battery.load_period_samples`): `SAMPLE` = 30 000 slov na skupinu v kusech po `CHUNK` = 2 000; text kratší než `CHUNK` se vynechá (29 textů).
 - Mimo `data/period/` leží 13 starších textů: `data/italian_boccaccio.txt`, `latin_caesar.txt`, `spanish_lucanor.txt`, `czech_dalimil.txt`, `czech_babicka.txt`, `german_ackermann.html.txt`, `hungarian.txt`, `finnish.txt`, `basque_gero.txt`, `occitan.txt`, `catalan.txt`, `hebrew.txt`, `arabic.txt` (a `arabic.tar.gz`, `hebrew.tar.gz`). Čtou je mj. `scripts/lines.py` (Boccaccio), `scripts/archive/core_cipher.py`, `scripts/forward.py`, `scripts/real_scripts.py`.

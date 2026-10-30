@@ -75,7 +75,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Meze:** jeden výřez na f3r; úhel `v` uvnitř `169v`, `vs`, `vo` je odhad. Dřívější „dvanáctkrát“ (I7) opraveno.
 
-**Soubory:** `scripts/theory_page_figures.py`, `scripts/f57v_quarters.py`, `data/results/2026-10-08_f57v_quarters/f57v_quarters_run.txt`, FAKTA I61
+**Soubory:** `scripts/figures/theory_page_figures.py`, `scripts/figures/f57v_quarters.py`, `data/results/2026-10-08_f57v_quarters/f57v_quarters_run.txt`, FAKTA I61
 
 ### Je na začátku prstenců nakreslená čára, a kde leží hranice čtvrtin?
 
@@ -83,7 +83,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Meze:** konce tahů odečtené okem asi na půl stupně; přímka stojí na třech krátkých tazích.
 
-**Soubory:** `scripts/f57v_quarters.py`, `data/results/2026-10-08_f57v_quarters/f57v_quarters_run.txt`, `images/teorie/f57v_kolo_ctvrtiny.jpg`, FAKTA I62
+**Soubory:** `scripts/figures/f57v_quarters.py`, `data/results/2026-10-08_f57v_quarters/f57v_quarters_run.txt`, `images/teorie/f57v_kolo_ctvrtiny.jpg`, FAKTA I62
 
 ### Co leží na jedné loukoti se znaky řady a kam míří nápisy středu?
 
@@ -93,7 +93,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Meze:** bez nuly a kontroly; shoda přesně na znak je náhoda asi jedna ku pěti (odhad).
 
-**Soubory:** `scripts/f57v_quarters.py`, `data/results/2026-10-08_f57v_quarters/f57v_quarters_run.txt`, `images/teorie/f57v_prechodovy_graf.svg`, FAKTA I63
+**Soubory:** `scripts/figures/f57v_quarters.py`, `data/results/2026-10-08_f57v_quarters/f57v_quarters_run.txt`, `images/teorie/f57v_prechodovy_graf.svg`, FAKTA I63
 
 ### Jsou prstence 1 a 3 jeden text, který se čte od třetího?
 
@@ -150,7 +150,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Výsledek:** **neplatí** jako tabulka čtená po paprsku; obstojí jako výčet značek s textem. Jednotlivé znaky tvoří 32 % kusů v prvním prstenci, 35 % ve třetím, 79 % ve čtvrtém (jiné kruhy medián 3 %). Prstence zarovnané nejsou (stejně dobrých pootočení 43, 57 a 99 %); stejné slovo proti téže značce ve dvou čtvrtinách 0 ze 102 dvojic.
 
-**Soubory:** `scripts/ring_strips.py`, `scripts/f57v_drawing.py`, `docs/pozorovani/f57v_kotouc.md`, FAKTA I23, I24
+**Soubory:** `scripts/figures/ring_strips.py`, `scripts/f57v_drawing.py`, `docs/pozorovani/f57v_kotouc.md`, FAKTA I23, I24
 
 ### Je f66r slovník? (znak ↔ slovo)
 
@@ -190,7 +190,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Meze:** osmnáct skupin, bez nuly a kontroly; nejčastější začátek „nic“ sedí snadno.
 
-**Soubory:** `scripts/archive/analysis/f57v_mark_readings.py`, `data/results/2026-10-10_f57v_mark_readings/f57v_mark_readings_run.txt`, `scripts/seam_table_figure.py`, FAKTA I90
+**Soubory:** `scripts/archive/analysis/f57v_mark_readings.py`, `data/results/2026-10-10_f57v_mark_readings/f57v_mark_readings_run.txt`, `scripts/figures/seam_table_figure.py`, FAKTA I90
 
 ### Stojí osamělé znaky v běžném textu zvlášť jako značky na kole?
 
@@ -256,7 +256,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 - **`dairal`:** čtyři výskyty jinde (f66r.68, f67v1.27, f86v6.36, f115v.39), v běžném textu 3, z toho 2 jako první v řádku (67 %); `air` první v řádku 0 z 64, `dair` 26 z 93 (28 %).
 
 **Meze:** bez zasazené kontroly; shluk může říkat jen „kruhové texty sdílejí slovník“, správná nula (jiný kruhový text knihy na místě kola) není změřena; pravděpodobnosti jsou z Poissonova počtu.
-**Soubory:** `scripts/archive/analysis/f57v_words.py`, `data/results/2026-10-08_f57v_words/f57v_words_run.txt`, `scripts/theory_page_figures.py`, `data/results/2026-10-07_theory_page_figures/theory_page_figures_run.txt`, `scripts/f57v_contained_words.py`, `data/results/2026-10-08_f57v_contained_words/f57v_contained_words_run.txt`, `images/teorie/f57v_kolo_stejna_slova.jpg`, `images/teorie/f57v_kolo_slova_v_slovech.jpg`, FAKTA I64, I65, I66
+**Soubory:** `scripts/archive/analysis/f57v_words.py`, `data/results/2026-10-08_f57v_words/f57v_words_run.txt`, `scripts/figures/theory_page_figures.py`, `data/results/2026-10-07_theory_page_figures/theory_page_figures_run.txt`, `scripts/figures/f57v_contained_words.py`, `data/results/2026-10-08_f57v_contained_words/f57v_contained_words_run.txt`, `images/teorie/f57v_kolo_stejna_slova.jpg`, `images/teorie/f57v_kolo_slova_v_slovech.jpg`, FAKTA I64, I65, I66
 
 ### Je první čtvrtina třetího prstence zápis přepisovacího pravidla se dvěma příklady?
 
@@ -294,7 +294,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 - **Šev na úhlopříčce:** u švu ruky 1 v pořadí řady leží na nejlepší úhlopříčce 20,5 % přebytku, náhodné pořadí dá 21,7 %; čtvrtý prstenec 7,7 % proti 8,6 %. Ze 64 kombinací není žádná vzácnější než 11,8 %.
 
 **Meze:** ruka 5 má jen 476 slov; zasazené pravidlo „o čtyři místa dál“ odliší číslo u řady od náhodného pořadí až od pětiny dvojic (4,4 %); bez nezávislé recenze.
-**Soubory:** `scripts/scribe_transitions.py`, `data/results/2026-10-08_scribe_transitions/scribe_transitions_run.txt`, `docs/pozorovani/spojeni_prechody.md`, `images/spojeni/`, FAKTA I74
+**Soubory:** `scripts/figures/scribe_transitions.py`, `data/results/2026-10-08_scribe_transitions/scribe_transitions_run.txt`, `docs/pozorovani/spojeni_prechody.md`, `images/spojeni/`, FAKTA I74
 
 ### Jsou slova kola psaná jako odstavce, jako popisky, nebo jako texty stránek s kruhy?
 
@@ -710,7 +710,7 @@ Deník je v archivu.
 - **Recenze:** [druhá](docs/pozorovani/recenze_2026-10-05_b.md), [třetí](docs/pozorovani/recenze_2026-10-06.md), [čtvrtá](docs/pozorovani/recenze_2026-10-06_b.md).
 - **Stroje podle f57v:** [F1 až F3, tři pomůcky postavené doslova podle f57v](docs/hypotezy_agenti/mechanismus.md#f1-az-f3-tri-pomucky-postavene-doslova-podle-f57v) s nákresy v `images/stroje/` (například [řetěz postav](images/stroje/f57v_04_retez_postav.svg)), stroje M8 až M11, testy T5 a T6 tamtéž, [přesná kopie kola s rodinou výkladů](docs/pozorovani/f57v_kola.md) (`images/znacky/f57v_kolo.svg`).
 - **Znak navíc na začátku řádku:** [Vlastnosti, Řádek a odstavec](VLASTNOSTI.md#radek-a-odstavec), [normalizovaný korpus](docs/pozorovani/normalizovany_korpus.md), zápisy v `EXPERIMENTY.md` ([T6](../docs/archiv/EXPERIMENTY_do_2026-10-29.md#jdou-zacatky-radku-pod-sebou-po-kruhu-t6), [pevné pořadí](../docs/archiv/EXPERIMENTY_do_2026-10-29.md#jdou-znaky-navic-pred-radky-pod-sebou-v-pevnem-poradi), [dva klíče](../docs/archiv/EXPERIMENTY_do_2026-10-29.md#dva-klice-naraz-znamena-znak-radku-neco-uvnitr-sve-stranky), [čím řádek začíná](../docs/archiv/EXPERIMENTY_do_2026-10-29.md#cim-radek-zacina-slovem-se-zacatkem-nebo-holym), [za kresbou](../docs/archiv/EXPERIMENTY_do_2026-10-29.md#zacina-pisar-za-kresbou-znovu-jako-na-zacatku-radku)), [seznam přestěhovaných zápisů](../docs/archiv/EXPERIMENTY_do_2026-10-29.md#kolo-na-f57v-a-sloupce-znacek-na-f49v-a-f66r-prestehovano).
-- **Skripty:** `scripts/archive/analysis/column_f49v.py`, `scripts/archive/analysis/column_f66r.py`, `scripts/archive/analysis/column_ring_order.py`, `scripts/archive/analysis/margin_key.py`, `scripts/archive/analysis/numerals_hunt.py`, `scripts/archive/analysis/setting_marks.py`, `scripts/archive/analysis/f57v_device.py`, `scripts/f57v_drawing.py`, `scripts/ring_strips.py`, `scripts/archive/analysis/glossary_f66r.py`, `scripts/archive/cipher_marks.py`, `scripts/archive/mark_figures.py`, `scripts/archive/analysis/f57v_items.py`, `scripts/archive/analysis/readers_f57v.py`, `scripts/archive/f57v_wheel.py`, `scripts/archive/analysis/f57v_wheels.py`, `scripts/archive/analysis/line_initials.py`, `scripts/archive/analysis/todo_mechanism.py` (T5 a T6), `scripts/archive/analysis/marks_order.py`, `scripts/archive/analysis/marks_page.py`, `scripts/archive/analysis/drawing_restart.py`.
+- **Skripty:** `scripts/archive/analysis/column_f49v.py`, `scripts/archive/analysis/column_f66r.py`, `scripts/archive/analysis/column_ring_order.py`, `scripts/archive/analysis/margin_key.py`, `scripts/archive/analysis/numerals_hunt.py`, `scripts/archive/analysis/setting_marks.py`, `scripts/archive/analysis/f57v_device.py`, `scripts/f57v_drawing.py`, `scripts/figures/ring_strips.py`, `scripts/archive/analysis/glossary_f66r.py`, `scripts/archive/cipher_marks.py`, `scripts/archive/mark_figures.py`, `scripts/archive/analysis/f57v_items.py`, `scripts/archive/analysis/readers_f57v.py`, `scripts/archive/f57v_wheel.py`, `scripts/archive/analysis/f57v_wheels.py`, `scripts/archive/analysis/line_initials.py`, `scripts/archive/analysis/todo_mechanism.py` (T5 a T6), `scripts/archive/analysis/marks_order.py`, `scripts/archive/analysis/marks_page.py`, `scripts/archive/analysis/drawing_restart.py`.
 - **Data:** `data/f57v_prstence.tsv`, `data/f57v_polozky.tsv`, `data/f66r_sloupce.tsv`, `data/results/2026-10-05_f57v_wheels/f57v_wheels.tsv`, `data/readers_f57v/`, `data/corpus/tokens.tsv`.
 - **Literatura:** [rešerše k f57v, f49v a f66r](docs/reserse/f57v_literatura.md); námět na článek v [námětech](docs/clanky/NAMETY.md), číslo 21.
 - **Skeny:** `data/scans/f57v.jpg`, `data/scans/f49v.jpg`, `data/scans/f49v_full.jpg`, `data/scans/f66r.jpg`; výřezy v `images/cisla/` a `images/znacky/`.

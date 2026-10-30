@@ -10,8 +10,8 @@ otazka = "Which substitution with a fixed pattern lowers the entropy inside the 
 mira = "nezapsáno"
 nula = "the negative check N0 (a fixed letter substitution must lie above the hands in H inside); the hands' rows are not compared with a null, only with the candidates."
 kontrola = "nezapsáno"
-skript = "scripts/low_entropy_substitution.py"
-skripty = ["scripts/low_entropy_substitution.py"]
+skript = "scripts/analysis/slovo/low_entropy_substitution.py"
+skripty = ["scripts/analysis/slovo/low_entropy_substitution.py"]
 commit = "4cafdb4e"
 verdikt = "ne / platí"
 vysledek = "I203: Záměna latiny po písmenech s pevným vzorem nedá entropii uvnitř slova, délku a slovník rukopisu naráz: pět tvarů (+ `e`, lepidlo, samohláska → běh `e`, slabika → jednotka, koncovka → znak, koncovka + kostra) (žádný netrefí zároveň H uvnitř 2,06 až 2,22, délku 4,3 až 4,5 a typy 1 678 až 2 304 (latina, mediány: písmeno → jednotka + `e` H 2,15, délka 11,5; koncovka + kostra délka 3,86, H 3,21, typy 3 113; samohláska → běh `e` H 2,53, délka 7,31); rozpočet: slova rukopisu nesou ~10 bitů jako typy (I119) jako slova latiny, ale hláskují se za 11 až 12 bitů proti 20 až 28 u latiny pod záměnou; rozdíl je tvar slovníku (bigramová gramatika), ne množství informace) · I204: Slova rukopisu nesou 9,1 až 10,0 bitu jako typy a hláskují se skoro beze zbytku poziční gramatikou: jednotka slova rukopisu nese 0,4 bitu nad to, co slovo jako typ potřebuje; záměny latiny po písmenech 1,2 až 1,8, zkrácené kódy 0,85 až 1,0 (H typu (Witten–Bell jako I119) ruce 9,55 / 9,05 / 9,96, latina 10,1 až 12,5 (žádná ztráta půlky bitů); hláskovací cena 11,3 až 12,2 bitu; poměr cena / H typu ruce 1,235 / 1,249 / 1,223 = strop slov z bigramu jednotek (1,216); záměny po písmenech 1,8 až 2,5 (písmeno → jednotka 2,08, + `e` 2,48, lepidlo 2,21, samohláska → běh `e` 1,90, koncovka → znak 1,83); slabika → jednotka 1,29 a koncovka + kostra 1,42 jen zkrácením (H uvnitř 3,2 až 3,9, délka 2,8 až 3,9); bity nad H typu na přechod, (cena − H typu) / (délka + 1): ruce 0,42 / 0,41 / 0,40, písmeno → jednotka 1,77, + `e` 1,…"

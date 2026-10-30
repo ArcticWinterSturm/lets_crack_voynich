@@ -107,7 +107,7 @@ Hlavička je první blok `toml` v `README.md`. Na webu se ukáže jako blok a ka
 jmeno = "seam_table_canon"
 datum = 2026-10-21
 rodina = ""                       # id z docs/distributed/rodiny/rodiny.toml, prázdné = samostatně
-skript = "scripts/seam_table_canon.py"
+skript = "scripts/analysis/sev/seam_table_canon.py"
 commit = "ab12cd34"
 prikaz = "--cuts 23 --reading remotefox"
 otazka = "…"                      # z docstringu skriptu

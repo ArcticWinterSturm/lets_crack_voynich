@@ -4,9 +4,9 @@
 [rodina]
 id = "beak_window_words"
 datum = 2026-10-26
-title = "série skriptu scripts/beak_window_words.py"
+title = "série skriptu scripts/analysis/kolo/beak_window_words.py"
 description = "Do the beaks of ring 1 cut the wheel into output sections: does every section of the book draw its pieces from one?"
-zdroj = "série běhů téhož skriptu (scripts/beak_window_words.py)"
+zdroj = "série běhů téhož skriptu (scripts/analysis/kolo/beak_window_words.py)"
 listy = ["2026-10-26_beak_window_items", "2026-10-26_beak_window_words_look1", "2026-10-26_beak_window_words_look2"]
 soubory = ["beak_window_words_run.txt"]
 verdikt = "nerozhodnuto / s výhradou"

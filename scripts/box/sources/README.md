@@ -6,7 +6,7 @@
 - **Alternativy po výskytu, všechny:** slovo nese každou variantu `{a|b}`, kterou RemoteFox zapsal, ne jen první, a každé čtení jednotek podle kanonu (lavice, `sh` ve dvanácti čteních: lavice s `s`, `r`, `d` nebo `y`, RemoteFox 26. 10.; devět bez `y` jen jako `Alphabet(sh_letters=SH_BEFORE_26OCT)` pro reprodukci starých běhů). `word.readings()` je dá všechny, kanonické první.
 - **Každý výstup nese zdroj** (`Source`: soubor, sha256, čtení, poznámka). První řádek každého výpisu je `sources.banner(...)`.
 - **Cesty se berou od `__file__`** (`paths.py`), ne od pracovního adresáře: totéž z kořene repa, z `data/` i z jiné složky.
-- **Zatím jen lokálně.** Runner už umí balík kódu s `scripts/box/**` (`.py`, `.json`, `.md`, `.tsv`), ale úloha pro pool na `box.sources` stát smí až po deployi balíku s `box/` (dvoufázový deploy, krok 1 návrhu architektury dat); ověří to sonda `scripts/box_bundle_probe.py`.
+- **Zatím jen lokálně.** Runner už umí balík kódu s `scripts/box/**` (`.py`, `.json`, `.md`, `.tsv`), ale úloha pro pool na `box.sources` stát smí až po deployi balíku s `box/` (dvoufázový deploy, krok 1 návrhu architektury dat); ověří to sonda `scripts/pool/box_bundle_probe.py`.
 - **Malá data, která datový balík poolu nenese, jedou v balíku kódu** ve `scripts/box/sources/data/` (`paths.BUNDLED`): tabulka úhlů glyfů f57v leží jen tam; `papir_prepis.json` je přesná kopie `papir_prepis.txt` (text a sha256 týchž bajtů). Originál v kořeni repa je pravda a zůstává, kde je; test `tests/box/test_sources_bundled_data.py` spadne, když se kopie rozejde, obnoví ji `python -m box.sources f66r copy`. Jiné přípony než `.py`, `.json`, `.md`, `.tsv` runner nerozbalí (test to hlídá).
 
 ## Jak to zavolat

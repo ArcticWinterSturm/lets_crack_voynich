@@ -48,6 +48,6 @@ První prstenec má tím 51 položek místo 54. Hledání celého slova na prvn�
 - **Polohy jsou měření inkoustu na skenu** (`data/f57v_prstence.tsv`). Slovo spojené ze dvou položek přepisu sahá od začátku první po konec druhé.
 - **Hledání po znacích najde jen znak, který stojí sám.** Znak uvnitř slova prstence se nehledá.
 
-- **List f66r je na stránce opsaný z výpisu `data/f66r_figure_run.txt`.** Když se změní čtení listu, je třeba pustit `scripts/f66r_figure.py` a potom `scripts/f57v_turntable.py`.
+- **List f66r je na stránce opsaný z výpisu `data/f66r_figure_run.txt`.** Když se změní čtení listu, je třeba pustit `scripts/figures/f66r_figure.py` a potom `scripts/figures/f57v_turntable.py`.
 
-**Soubory:** `scripts/f57v_turntable.py`, `scripts/f57v_reading.py`, `tools/f57v_kolo/index.html`, `data/f57v_prstence.tsv`, `data/f66r_figure_run.txt`
+**Soubory:** `scripts/figures/f57v_turntable.py`, `scripts/f57v_reading.py`, `tools/f57v_kolo/index.html`, `data/f57v_prstence.tsv`, `data/f66r_figure_run.txt`

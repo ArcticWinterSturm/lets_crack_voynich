@@ -10,8 +10,8 @@ otazka = "Geometric search with reading back, wave 3 on f66r: the step of the wh
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "box.control, registered here before anything is measured: four full plants (PLANTS, every new axis value in one of them; F 0.1, 4 % local slips, the shape of f66r, q a jump), each searched over the whole space against 10 dealt wheels: above them, its batch the best but for the unit (a thread for a ruler), read back >= 0.15, above its machine's floor + 50; Timm's seeds held out below the other four's floor + 50."
-skript = "scripts/geo_readback3.py"
-skripty = ["scripts/geo_readback3.py"]
+skript = "scripts/bruteforcers/geo_readback/geo_readback3.py"
+skripty = ["scripts/bruteforcers/geo_readback/geo_readback3.py"]
 commit = "ae73224c"
 verdikt = ""
 vysledek = "nezapsáno"

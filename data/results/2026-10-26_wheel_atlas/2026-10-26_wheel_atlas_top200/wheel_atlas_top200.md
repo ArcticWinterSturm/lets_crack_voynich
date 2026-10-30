@@ -1,6 +1,6 @@
 # Atlas kola: 200 nejčastějších slov knihy
 
-Každé slovo složené z kusů kola f57v, od nejmenšího počtu kusů. Kus je celá položka prstence, její začátek nebo konec, kus uvnitř položky, nebo jeden znak (značka nebo znak řady sedmnácti). Žádná statistika, žádná nula: atlas na čtení. Skript `scripts/wheel_atlas.py`, plný výpis `data/results/2026-10-26_wheel_atlas/wheel_atlas_run.txt` (až pět rozkladů na slovo a jejich počet), pro program `data/wheel_atlas_paths.jsonl`.
+Každé slovo složené z kusů kola f57v, od nejmenšího počtu kusů. Kus je celá položka prstence, její začátek nebo konec, kus uvnitř položky, nebo jeden znak (značka nebo znak řady sedmnácti). Žádná statistika, žádná nula: atlas na čtení. Skript `scripts/analysis/kolo/wheel_atlas.py`, plný výpis `data/results/2026-10-26_wheel_atlas/wheel_atlas_run.txt` (až pět rozkladů na slovo a jejich počet), pro program `data/wheel_atlas_paths.jsonl`.
 
 Text: celá kniha přes `corpus.py` (`use_reading("remotefox")`: f49v a f66r v čtení RemoteFoxe, jinde ZL), všechny druhy lokusů, slova s nečitelným znakem vynechaná; 200 nejčastějších zapsaných tvarů.
 

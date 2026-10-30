@@ -10,8 +10,8 @@ otazka = "For each word: which decompositions into pieces of the wheel's items h
 mira = "None. The count of pieces orders the decompositions; nothing is scored against a null (RemoteFox: no statistics, an atlas). That a word can be composed says nothing by itself: every sign stands on the wheel five times and more (canon, point 5); what a reader can use is where the pieces lie."
 nula = "None by design."
 kontrola = "tests/test_wheel_atlas.py on words decomposed by hand (`daiin` a whole item of ring 3, `qokal` = `q` from `qokar` + the whole item `okal`, `chedy` = the start of `chedaiin` + `y`, a reversed piece, a sign the wheel lacks, the relations between pieces)."
-skript = "scripts/wheel_atlas.py"
-skripty = ["scripts/wheel_atlas.py"]
+skript = "scripts/analysis/kolo/wheel_atlas.py"
+skripty = ["scripts/analysis/kolo/wheel_atlas.py"]
 commit = "55e35e40"
 verdikt = ""
 vysledek = "nezapsáno"

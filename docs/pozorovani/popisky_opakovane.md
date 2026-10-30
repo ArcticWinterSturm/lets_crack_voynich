@@ -1,6 +1,6 @@
 # Opakované popisky očima: stojí stejné slovo u stejné věci?
 
-Psáno 4. 10. 2026. Otázka RemoteFox: stejné slovo stojí jako popisek u kreseb na různých stránkách ([`SIFRA.md`, oddíl Popisky](../archiv/SIFRA_2026-10-13.md#popisky)). Buď jsou ta slova obecná, nebo šifra dává stejný zápis různým věcem podle stránky. Dřív jsem očima srovnala jen kusy rostlin ([19 dvojic](ocima_kontroly.md#1-jsou-si-kusy-rostlin-se-stejnym-popiskem-podobne)). Tady je průchod všemi 121 slovy, která jsou popiskem víc než jednou. Obrázky jsou v `images/popisky_opakovane/`, dělá je `scripts/label_crops.py`.
+Psáno 4. 10. 2026. Otázka RemoteFox: stejné slovo stojí jako popisek u kreseb na různých stránkách ([`SIFRA.md`, oddíl Popisky](../archiv/SIFRA_2026-10-13.md#popisky)). Buď jsou ta slova obecná, nebo šifra dává stejný zápis různým věcem podle stránky. Dřív jsem očima srovnala jen kusy rostlin ([19 dvojic](ocima_kontroly.md#1-jsou-si-kusy-rostlin-se-stejnym-popiskem-podobne)). Tady je průchod všemi 121 slovy, která jsou popiskem víc než jednou. Obrázky jsou v `images/popisky_opakovane/`, dělá je `scripts/figures/label_crops.py`.
 
 ## Krátce
 
@@ -34,7 +34,7 @@ Psáno 4. 10. 2026. Otázka RemoteFox: stejné slovo stojí jako popisek u krese
 | neviděno | výskyt bez obdélníku, neviděla jsem ho | 18 |
 
 - Verdikt: **stejná věc** (totéž nakreslené), **stejný druh věci** (všechny výskyty u jednoho druhu z tabulky; postavy zodiaku a lázní beru jako jeden druh), **podobné** (příbuzné druhy, třeba postava v lázni a proud vody vedle ní), **úplně jiné věci** (aspoň dva různé druhy), **nejde poznat** (druhý výskyt jsem neviděla, nebo žádný výskyt nestojí u jasné věci).
-- Kontrola náhodou je z přepisu, ne z očí: `scripts/label_crops.py --chance` míchá slova mezi všemi 1 037 místy popisků (2 000krát) a počítá slova, jejichž všechny výskyty jsou jednoho druhu podle typu lokusu.
+- Kontrola náhodou je z přepisu, ne z očí: `scripts/figures/label_crops.py --chance` míchá slova mezi všemi 1 037 místy popisků (2 000krát) a počítá slova, jejichž všechny výskyty jsou jednoho druhu podle typu lokusu.
 
 ## Tabulka: slovo, výskyty, co je nakreslené, verdikt
 

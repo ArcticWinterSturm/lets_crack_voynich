@@ -10,8 +10,8 @@ otazka = "The labels as the second witness of wave 1 (RemoteFox 26 Oct 2026: \"m
 mira = "geo_readback.measure: G = the best machine's z against the dealt wheels, excess = the smallest margin of G over the null G of every family."
 nula = "signs = the first glyphs dealt among the labels (the set of settings kept, the tie label <-> setting broken); wheel = the items of rings 1, 3, 4 dealt among the slots of their ring. Each draw the whole search. \"lines\" of geo_readback is the same as \"signs\" here and is not run."
 kontrola = "plant = geo_readback.make_text(\"plant\"): Latin in the labels' shape (one cipher word per label, cut at the label's length, under its own drawn signs), the letter unit, half after, no step, rule place, F 0.1, 4 % slips: its machine must be first against the dealt wheels and read back; timm = self-citation on the labels' slots: must stay inside the nulls. Rule registered first through box.control. Prediction (written before any run) the plant's machine first and above its dealt wheels (as on f66r); timm inside; the labels of every hand inside the nulls unless the sign rule is the right one, in which case hand 1 (his hand, 270 labels) shows it first; the share of labels whose first glyph is a…"
-skript = "scripts/label_readback.py"
-skripty = ["scripts/label_readback.py"]
+skript = "scripts/bruteforcers/label_readback/label_readback.py"
+skripty = ["scripts/bruteforcers/label_readback/label_readback.py"]
 commit = "nezapsáno"
 verdikt = ""
 vysledek = "nezapsáno"

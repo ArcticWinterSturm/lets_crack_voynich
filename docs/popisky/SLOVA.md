@@ -1,6 +1,6 @@
 # Všechna slova použitá jako popisek
 
-Generuje `scripts/label_pages.py`; ručně needitovat. Každé slovo o třech a více znacích, které někde v rukopisu stojí jako popisek u kresby: kolikrát, kde a u čeho, a na kolika řádcích běžného textu se vyskytuje. Seřazeno podle počtu popisků, pak podle výskytů v textu.
+Generuje `scripts/figures/label_pages.py`; ručně needitovat. Každé slovo o třech a více znacích, které někde v rukopisu stojí jako popisek u kresby: kolikrát, kde a u čeho, a na kolika řádcích běžného textu se vyskytuje. Seřazeno podle počtu popisků, pak podle výskytů v textu.
 
 Celkem 801 různých slov v 1037 popiscích; 360 z nich je i v běžném textu, 121 stojí jako popisek víc než jednou.
 

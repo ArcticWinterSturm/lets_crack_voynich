@@ -1,6 +1,6 @@
 # Kolo f57v: inverze substitucí a kolo jako tabulka švu
 
-Výstup `scripts/wheel_inversion_seam.py` (výpis `data/results/2026-10-26_wheel_inversion_seam/wheel_inversion_seam_run.txt`). Text: ZL3b-n with RemoteFox's readings of f49v, f66r (corpus.use_reading('remotefox')), stack bucket. Kolo: `f57v_reading.joined` (naše čtení prstenců). Zápis v abecedě kola: lavice `ee`, vysoký znak v lavici a `sh` jako `e`+znak+`e` (u příkladů z knihy `{e[s|r|d]e}` = devět čtení `sh`), rodina `a` jako jedna jednotka, číslované znaky ‹169› až ‹172›.
+Výstup `scripts/analysis/kolo/wheel_inversion_seam.py` (výpis `data/results/2026-10-26_wheel_inversion_seam/wheel_inversion_seam_run.txt`). Text: ZL3b-n with RemoteFox's readings of f49v, f66r (corpus.use_reading('remotefox')), stack bucket. Kolo: `f57v_reading.joined` (naše čtení prstenců). Zápis v abecedě kola: lavice `ee`, vysoký znak v lavici a `sh` jako `e`+znak+`e` (u příkladů z knihy `{e[s|r|d]e}` = devět čtení `sh`), rodina `a` jako jedna jednotka, číslované znaky ‹169› až ‹172›.
 
 ## 1. Inverze substitucí: co kolo píše a co kniha píše na tom místě
 

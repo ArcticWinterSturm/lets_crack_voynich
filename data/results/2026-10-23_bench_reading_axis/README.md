@@ -4,9 +4,9 @@
 [rodina]
 id = "bench_reading_axis"
 datum = 2026-10-23
-title = "série skriptu scripts/bench_reading_axis.py"
+title = "série skriptu scripts/analysis/lavice/bench_reading_axis.py"
 description = "The reading of the bench (EVA ch) as an axis, not a fixed choice (RemoteFox 23 Oct 2026: \"the main problem is that ch is almost absent from the rings\"; whatever ch is, the wheel must be able to write…"
-zdroj = "série běhů téhož skriptu (scripts/bench_reading_axis.py)"
+zdroj = "série běhů téhož skriptu (scripts/analysis/lavice/bench_reading_axis.py)"
 listy = ["2026-10-23_bench_reading_axis_seeded", "2026-10-23_bench_reading_axis_seeded_zl", "2026-10-23_bench_reading_axis_zl"]
 soubory = ["bench_reading_axis_run.txt"]
 verdikt = ""

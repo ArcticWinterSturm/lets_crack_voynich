@@ -6,7 +6,7 @@
 
 Nákres kreslí `scripts/f57v_drawing.py` z úhlů v `data/f57v_prstence.tsv`; vzácné znaky, které přepis neumí zapsat písmenem, jsou v něm zapsané číslem v lomených závorkách.
 
-*Pozorování na skenu `data/scans/f57v.jpg` (3028 × 3769), 2. 10. 2026. Je to měření, ne výklad. Tabulky: `data/f57v_prstence.tsv` (každé slovo a znak všech čtyř prstenců s úhlem začátku a konce) a `data/f57v_polozky.tsv` (skupiny jednotlivých znaků se slovem za nimi). Pásy vyrábí `scripts/ring_strips.py`, spouští se z kořene projektu `uv run python scripts/ring_strips.py`. Úhly jsou ve stupních, 0° je nahoře na stránce, roste po směru hodin. Písmo ve všech prstencích stojí hlavou ven a čte se po směru hodin. Co už bylo změřeno dřív (tvary značek, srovnání s f49v a f66r), je v `docs/pozorovani/cisla.md` a `docs/pozorovani/rada_znacek.md` a tady se neopakuje.*
+*Pozorování na skenu `data/scans/f57v.jpg` (3028 × 3769), 2. 10. 2026. Je to měření, ne výklad. Tabulky: `data/f57v_prstence.tsv` (každé slovo a znak všech čtyř prstenců s úhlem začátku a konce) a `data/f57v_polozky.tsv` (skupiny jednotlivých znaků se slovem za nimi). Pásy vyrábí `scripts/figures/ring_strips.py`, spouští se z kořene projektu `uv run python scripts/figures/ring_strips.py`. Úhly jsou ve stupních, 0° je nahoře na stránce, roste po směru hodin. Písmo ve všech prstencích stojí hlavou ven a čte se po směru hodin. Co už bylo změřeno dřív (tvary značek, srovnání s f49v a f66r), je v `docs/pozorovani/cisla.md` a `docs/pozorovani/rada_znacek.md` a tady se neopakuje.*
 
 ![f57v, čtyři prstence narovnané do pásů; čtyři řady po 96°, v každé řadě prstence 1 až 4 pod sebou na společné úhlové ose, pod každým pásem přepis a změřený rozsah každého slova](../../images/cisla/f57v_pasy.jpg)
 

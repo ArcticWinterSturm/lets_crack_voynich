@@ -15,7 +15,7 @@ Co lamače měří a co vyšlo, je na stránce [Bruteforcer](bruteforcer.md); ta
 
 ## Čtení rukopisu
 
-Kanon je [Abeceda](../../remotefox/remotefox_abeceda.md); kód je jedna sdílená knihovna, `scripts/canon_alphabet.py` (`unit_readings`), a `scripts/archive/fingerprints.py` (`readings`, abeceda jednotek). Rukopis se čte ze souboru `data/ZL3b-n.txt`, jak ho čte `scripts/label_pages.py`, ne přes sloučení v korpusu.
+Kanon je [Abeceda](../../remotefox/remotefox_abeceda.md); kód je jedna sdílená knihovna, `scripts/canon_alphabet.py` (`unit_readings`), a `scripts/archive/fingerprints.py` (`readings`, abeceda jednotek). Rukopis se čte ze souboru `data/ZL3b-n.txt`, jak ho čte `scripts/figures/label_pages.py`, ne přes sloučení v korpusu.
 
 - **Jednotky slova:** rodina `a` (`ain`, `aiin`, `air`, `ar`, `al`, `am` …) je jedna jednotka, jak je psána; jiný běh `i` je `i`.
 - **Lavice:** `ch` = `e e`; znak vepsaný do lavice (`ckh`, `cth`, `cph`, `cfh`) = `e` + znak + `e` ve všech třech pořadích; `sh` = lavice s `s`, `r` nebo `d` (devět čtení).
@@ -141,17 +141,17 @@ Pool se ovládá zprávami z controlleru (`scripts/lamac_api.py`), ne přes ssh:
 
 ### Přehled
 
-`scripts/lamac_dashboard.py` → `data/lamac_dashboard.html` je stránka, ze které se čte, co se děje: nahoře živý obrázek architektury (controller, fronta, úložiště a metriky, stroje s pláství po jádrech, poslední rozkaz), pod ním stroje a jejich jádra, výpočetní čas, fronta za 24 hodin (po tématech nebo po rodinách), co kde běží a rodiny úloh v pořadí, v jakém na ně runnery dojdou: co běží, co čeká, hotovo z celku, pády, odkaz na stránku rodiny. Generuje se každých 30 s na jednom stroji poolu; vedle času vygenerování červeně počítá, jak je obsah starý. Čtení fronty (jeden průchod za obnovení), checkpointy a postup úloh sdílí `scripts/lamac_view.py`.
+`scripts/lamac_dashboard.py` → `data/lamac_dashboard.html` je stránka, ze které se čte, co se děje: nahoře živý obrázek architektury (controller, fronta, úložiště a metriky, stroje s pláství po jádrech, poslední rozkaz), pod ním stroje a jejich jádra, výpočetní čas, fronta za 24 hodin (po tématech nebo po rodinách), co kde běží a rodiny úloh v pořadí, v jakém na ně runnery dojdou: co běží, co čeká, hotovo z celku, pády, odkaz na stránku rodiny. Generuje se každých 30 s na jednom stroji poolu; vedle času vygenerování červeně počítá, jak je obsah starý. Čtení fronty (jeden průchod za obnovení), checkpointy a postup úloh sdílí `scripts/pool/lamac_view.py`.
 
 ### Výsledky: od hotové úlohy k zápisu
 
-Vyzvednutí výsledků (z `data/`) projde frontu výsledků: checkpoint každé hotové úlohy zkopíruje z úložiště do `data/checkpoints/`, výstup `try` do `data/try/`, zprávu zapíše do `data/results_log.jsonl` a teprve potom ji z fronty potvrdí. Pak se výsledek ověří (výpis, kontrola prošla?, verdikt) a zapíše podle protokolu (EXPERIMENTY, FAKTA, ZMENY). Nakonec `scripts/lamac_put_aside.py <úloha>`: nejdřív lokální kopie checkpointu, pak přesun do `data/checkpoints/zpracovano/`, a až potom smazání z úložiště. Úloha tím zmizí z přehledu.
+Vyzvednutí výsledků (z `data/`) projde frontu výsledků: checkpoint každé hotové úlohy zkopíruje z úložiště do `data/checkpoints/`, výstup `try` do `data/try/`, zprávu zapíše do `data/results_log.jsonl` a teprve potom ji z fronty potvrdí. Pak se výsledek ověří (výpis, kontrola prošla?, verdikt) a zapíše podle protokolu (EXPERIMENTY, FAKTA, ZMENY). Nakonec `scripts/pool/lamac_put_aside.py <úloha>`: nejdřív lokální kopie checkpointu, pak přesun do `data/checkpoints/zpracovano/`, a až potom smazání z úložiště. Úloha tím zmizí z přehledu.
 
 **Pády** mají ve frontě pádů řádek úlohy, stroj a konec chybového výpisu. Příčina se opraví v kódu (s testem), nasadí a úloha jde zpátky do fronty.
 
 ### Jak se připojí nový stroj
 
-Controller vydá stroji jméno a přístup. Na novém stroji (Debian nebo Ubuntu, Python 3.9 a víc, bez sudo) pak stačí pustit jeden skript, `scripts/lamac_bootstrap.py`, který udělá sám, a při druhém spuštění jen aktualizuje:
+Controller vydá stroji jméno a přístup. Na novém stroji (Debian nebo Ubuntu, Python 3.9 a víc, bez sudo) pak stačí pustit jeden skript, `scripts/pool/lamac_bootstrap.py`, který udělá sám, a při druhém spuštění jen aktualizuje:
 
 1. nainstaluje uv do `~/.local/bin`;
 2. zapíše přístupový soubor jen pro vlastníka;
@@ -223,7 +223,7 @@ Všechno z adresáře `data/`, před příkazem `PYTHONPATH=../scripts` a Python
 | seřadit stroje a jazyky | `../scripts/metrics.py summary` | `data/metrics/machines_*.tsv`, `data/metrics/languages_summary.txt` |
 | stránky s tabulkami | `../scripts/metrics.py markdown` | `docs/distributed/korpusy/tabulky.md`, `vysledky_stroju.md`, `vysledky_jazyku.md` |
 | kontrola podob | `../scripts/archive/analysis/extreme_corpora.py earn` | které míry kde poznají rukopis od textu beze slov |
-| schéma popisu textu | `../scripts/system_diagram.py` | `docs/distributed/korpusy/system.svg` (podoby bere ze seznamu v `metrics.py`) |
+| schéma popisu textu | `../scripts/figures/system_diagram.py` | `docs/distributed/korpusy/system.svg` (podoby bere ze seznamu v `metrics.py`) |
 
 ## Jak přidat další věc
 
@@ -249,7 +249,7 @@ Všechno z adresáře `data/`, před příkazem `PYTHONPATH=../scripts` a Python
 - **Kus psaní jako řádek.** Vzorky přerušeného textu berou řádek, jak je v přepisu; část řádku po jedné straně kresby se jako samostatný řádek neměří.
 - **Oprava jedné míry.** „Koncovka → další jádro“ se měří proti zamíchání, které nedrží první a poslední slovo řádku; přepočet je v `TODO.md`.
 
-**Soubory:** `scripts/lamac_queue.py` (runner), `scripts/lamac_api.py` (fronta, úložiště, řídicí rovina, `try`, výsledky), `scripts/lamac_api_setup.py`, `scripts/lamac_bootstrap.py` (připojení stroje), `scripts/lamac_dashboard.py` (přehled), `scripts/lamac_view.py` (co přehledy čtou), `scripts/lamac_metrics.py` (jádro-čas a fronta v čase), `scripts/lamac_put_aside.py` (odložení po zápisu), `scripts/lamac_deploy.py` (záložní nasazení, když řídicí rovina leží), `scripts/archive/lamac_hruba_resplit.py` (dělení hrubé síly na hodinové střípky), `scripts/archive/lamac_hruba_read.py` (čtení záznamů hrubé síly), `docs/distributed/rodiny/rodiny.toml` (rodiny úloh); obrázky `scripts/lamac_system_figures.py` → `images/lamac/`.
+**Soubory:** `scripts/lamac_queue.py` (runner), `scripts/lamac_api.py` (fronta, úložiště, řídicí rovina, `try`, výsledky), `scripts/pool/lamac_api_setup.py`, `scripts/pool/lamac_bootstrap.py` (připojení stroje), `scripts/lamac_dashboard.py` (přehled), `scripts/pool/lamac_view.py` (co přehledy čtou), `scripts/pool/lamac_metrics.py` (jádro-čas a fronta v čase), `scripts/pool/lamac_put_aside.py` (odložení po zápisu), `scripts/pool/lamac_deploy.py` (záložní nasazení, když řídicí rovina leží), `scripts/archive/lamac_hruba_resplit.py` (dělení hrubé síly na hodinové střípky), `scripts/archive/lamac_hruba_read.py` (čtení záznamů hrubé síly), `docs/distributed/rodiny/rodiny.toml` (rodiny úloh); obrázky `scripts/figures/lamac_system_figures.py` → `images/lamac/`.
 
 ## Jak pokusy spustit
 
@@ -272,7 +272,7 @@ Sdílené moduly, na kterých stojí skoro všechno:
 - `scripts/archive/facts.py`: síto faktů.
 - `scripts/lm_gain.py`: návaznost slov a čtení srovnávacích textů.
 
-Generované stránky: `scripts/archive/part_catalog.py` ([katalog částí slova](../gramatika/KATALOG.md)), `scripts/archive/analysis/parallels.py` ([paralelní místa](../gramatika/PARALELY.md)), `scripts/label_pages.py` ([popisky](../popisky/PREHLED.md)), `scripts/archive/gen_e.py recipe` ([návod pro písaře](../gramatika/navod_pisare.md)), `scripts/corpus_table.py` (přehled srovnávacích textů); [FAKTA](../FAKTA.md) a [TODO](../../TODO.md) z `docs/fakta/fakta.toml` a `docs/todo/todo.toml` (ručně se píše jen do TOML), [Pokusy](../POKUSY.md) z hlaviček README výsledků. Prezentaci staví `uv run python scripts/build_site.py` z kořene projektu; po změně dokumentů se pouští znovu.
+Generované stránky: `scripts/archive/part_catalog.py` ([katalog částí slova](../gramatika/KATALOG.md)), `scripts/archive/analysis/parallels.py` ([paralelní místa](../gramatika/PARALELY.md)), `scripts/figures/label_pages.py` ([popisky](../popisky/PREHLED.md)), `scripts/archive/gen_e.py recipe` ([návod pro písaře](../gramatika/navod_pisare.md)), `scripts/tools/corpus_table.py` (přehled srovnávacích textů); [FAKTA](../FAKTA.md) a [TODO](../../TODO.md) z `docs/fakta/fakta.toml` a `docs/todo/todo.toml` (ručně se píše jen do TOML), [Pokusy](../POKUSY.md) z hlaviček README výsledků. Prezentaci staví `uv run python scripts/build_site.py` z kořene projektu; po změně dokumentů se pouští znovu.
 
 ## Pasti při měření
 

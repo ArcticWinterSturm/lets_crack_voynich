@@ -61,7 +61,7 @@ Od běžného přepisu rukopisu (ZL) se proto obrázky a tabulky na téhle strá
 
 ![Každé místo, kde kolo čteme jinak než přepis, vyříznuté ze skenu se sousedy; pod pásem naše čtení, změněné místo červeně; u e vedle toho z textu listu f66r dvě e, lavice a vysoký znak v lavici](images/teorie/f57v_cteni_jinak.jpg)
 
-Skript `scripts/f57v_readings_figure.py`, výpis `data/results/2026-10-11_f57v_readings_figure/f57v_readings_figure_run.txt`.
+Skript `scripts/figures/f57v_readings_figure.py`, výpis `data/results/2026-10-11_f57v_readings_figure/f57v_readings_figure_run.txt`.
 
 Znak čtvrtého prstence čteme `y` a otazníky u pěti `r` kreslíme od 8. 10. 2026 pozdě večer; řada má tím sedmnáct různých znaků. Začátek vnějšího prstence čteme `saly` od 8. 10. 2026; do té doby `sa` a značky `l`, `y`. Měření citovaná na téhle stránce (spoj prstenců, dva příklady pravidla, směr čtení a další, I67 až I87) jsou spočítaná ještě se třemi položkami a přeměřená nejsou: odtud 1 643 začátků (53 × 31 položek) a 15 skupin značek, mezi nimi `l y`. Značku `g` vnějšího prstence čteme `m` od 9. 10. 2026 (RemoteFox: „není tam g, místo toho je m“); v citovaných měřeních a ve starších zápisech stojí táž dvojice značek ještě jako `l g`.
 
@@ -184,7 +184,7 @@ Zleva první až čtvrtá čtvrtina, znak otočený, aby stál rovně. V první 
 - **Přepočet druhými agenty:** čísla sedí. Oba sloupce znaků před řádky (f66r a f49v) berou z lichých míst 34 znaků z 37, kdežto čtvrtý prstenec bere z obou (10 z lichých, 8 ze sudých). Značky prstenců 1 a 3 jsou jako jednotlivé znaky taky hlavně z lichých míst (23 z 31). Proti: ruka 4 znakem z devátého místa odstavec nezačíná nikdy (0 z 29), a `q` se `s`, které v řadě nejsou, otvírají 27 % řádků.
 - **K otázce, jestli je `v` oddělovač:** znaky, kterými kniha nepíše, stojí na místech 5, 6, 10, 12, 13, 14 a 17. Místa 5 a 13 (`v` a 170) leží právě mezi dvojicí pro řádek (`d`, `y`) a dvojicí pro odstavec (`k`, `t`).
 
-Skript `scripts/wheel_as_manual_figures.py`, výpis `data/results/2026-10-11_wheel_as_manual_figures/wheel_as_manual_figures_run.txt`.
+Skript `scripts/figures/wheel_as_manual_figures.py`, výpis `data/results/2026-10-11_wheel_as_manual_figures/wheel_as_manual_figures_run.txt`.
 
 ### Čtvrtý prstenec: celý text
 
@@ -344,7 +344,7 @@ Vrch prvního prstence je zrcadlo kolem `o d`: zvenku dovnitř `soeos` a `sos` (
 2. **Rám jako pár.** Stojí v knize slova se stejným jádrem a různým rámem blízko sebe (`okeey lkeey` sedmkrát, pokus 27)? Spočítat pro všechny dvojice rámů z kola, proti rozdání.
 3. **Řada jako zásoba rámů.** Kolik slov knihy má rám vpředu i vzadu z prvních osmi míst řady, proti slovům s rámem odjinud.
 
-Skript obrázků `scripts/f57v_frames_figure.py`, výpis `data/results/2026-10-11_f57v_frames_figure/f57v_frames_figure_run.txt`.
+Skript obrázků `scripts/figures/f57v_frames_figure.py`, výpis `data/results/2026-10-11_f57v_frames_figure/f57v_frames_figure_run.txt`.
 
 ### Spoj prstenců 1 a 3
 
@@ -504,7 +504,7 @@ Jak to čtu (výklad, ne měření): prstence 1 a 3 jsou seznam zápisů „kone
 
 Meze: osmnáct skupin; je to pohled, které čtení sedí, ne test proti náhodě; kolo podle našeho čtení; `f` se bere jako `p`, `sh` jako `ch`, `t` jako `k`. Podrobně: [zápis](remotefox_analyza_kola_pokusy.md#je-skupina-znacek-se-slovem-priklad-pravidla-svu-a-jak-se-skupina-cte), I90.
 
-**Soubory:** `scripts/archive/analysis/f57v_mark_readings.py`, `data/results/2026-10-10_f57v_mark_readings/f57v_mark_readings_run.txt`, obrázek `scripts/seam_table_figure.py`, `data/seam_table_figure_run.txt`
+**Soubory:** `scripts/archive/analysis/f57v_mark_readings.py`, `data/results/2026-10-10_f57v_mark_readings/f57v_mark_readings_run.txt`, obrázek `scripts/figures/seam_table_figure.py`, `data/seam_table_figure_run.txt`
 
 #### Sousední položky kola jako šev
 
@@ -1151,7 +1151,7 @@ Teorie, které se k šipce vážou:
 - **Zobáček, který ukazuje na slovo nad sebou,** a `v` jako oddělovač skupin znaků řady (RemoteFox; oba rámečky jsou u [řady sedmnácti](#druhy-prstenec-rada-sedmnacti)).
 - **Index jako ukazatel** ([pracovní stránka](remotefox_analyza_spojeni_dokumentu.md#kolo-je-desifrovaci-pomucka-jak-ji-pouzit)). U Albertiho je index znak jednoho kotouče, který se staví pod znak druhého. Na kole stojí `v` na začátku prvního a čtvrtého prstence a na konci třetího, tedy u nakreslené čáry začátku. Zkoušeno zčásti (pokusy 5 a 6 tamtéž).
 
-Skript `scripts/f57v_v_arrows_figure.py`, výpis `data/results/2026-10-09_f57v_v_arrows_figure/f57v_v_arrows_figure_run.txt`.
+Skript `scripts/figures/f57v_v_arrows_figure.py`, výpis `data/results/2026-10-09_f57v_v_arrows_figure/f57v_v_arrows_figure_run.txt`.
 
 ### `dairal` jako vsuvka
 
@@ -1378,7 +1378,7 @@ Co je zkoušené:
 
 Podrobně: pokusy 18 až 20 na [pracovní stránce](remotefox_analyza_spojeni_dokumentu.md#kolo-je-desifrovaci-pomucka-jak-ji-pouzit).
 
-**Soubory:** `scripts/archive/analysis/f57v_two_wheels.py`, `data/results/2026-10-10_f57v_two_wheels/f57v_two_wheels_run.txt`, `scripts/f66r_corner_drawing_figure.py`, `data/results/2026-10-10_f66r_corner_drawing_figure/f66r_corner_drawing_figure_run.txt`, `scripts/archive/analysis/f57v_empty_bands.py`, `data/results/2026-10-10_f57v_empty_bands/f57v_empty_bands_run.txt`, `scripts/archive/f57v_empty_bands_figure.py`
+**Soubory:** `scripts/archive/analysis/f57v_two_wheels.py`, `data/results/2026-10-10_f57v_two_wheels/f57v_two_wheels_run.txt`, `scripts/figures/f66r_corner_drawing_figure.py`, `data/results/2026-10-10_f66r_corner_drawing_figure/f66r_corner_drawing_figure_run.txt`, `scripts/archive/analysis/f57v_empty_bands.py`, `data/results/2026-10-10_f57v_empty_bands/f57v_empty_bands_run.txt`, `scripts/archive/f57v_empty_bands_figure.py`
 
 ### Substituční pravidla jako inverze: co bylo nahrazeno, v textu není
 
@@ -1532,7 +1532,7 @@ Co by rozhodlo:
 3. Slovník staré francouzštiny: `muer` s předmětem bez členu, `u` a `en` před slovesem.
 4. Jestli tři slova latinkou odpovídají třem voynichovým slovům nad nimi (`otcheo`, `daiin`, `chty`): bylo by to jediné místo knihy, kde stojí šifra a její čtení u sebe.
 
-Skript obrázku `scripts/f66r_corner_words_figure.py`, výpis `data/results/2026-10-12_f66r_corner_words_figure/f66r_corner_words_figure_run.txt`.
+Skript obrázku `scripts/figures/f66r_corner_words_figure.py`, výpis `data/results/2026-10-12_f66r_corner_words_figure/f66r_corner_words_figure_run.txt`.
 
 ### Slova sloupce otočená
 
@@ -1542,7 +1542,7 @@ Skript obrázku `scripts/f66r_corner_words_figure.py`, výpis `data/results/2026
 
 Patnáct slov levého sloupce odshora dolů, každé vyříznuté ze skenu a čtyřikrát vedle sebe: jak stojí, zrcadlově, vzhůru nohama a vzhůru nohama zrcadlově (tedy otočené o půl kruhu). Slovo se otáčí samo a zůstává ve svém řádku. U prvních řádků je na pravém kraji výřezu vidět začátek znaku z druhého sloupce.
 
-Skript `scripts/f66r_column_words_turned_figure.py`, výpis `data/results/2026-10-12_f66r_column_words_turned_figure/f66r_column_words_turned_figure_run.txt`.
+Skript `scripts/figures/f66r_column_words_turned_figure.py`, výpis `data/results/2026-10-12_f66r_column_words_turned_figure/f66r_column_words_turned_figure_run.txt`.
 
 ### Sloupec slov jde po čtvrtém prstenci
 
@@ -1599,7 +1599,7 @@ Kolo vlevo, list vpravo, tak jak leží obě půlky archu. Od každého slova le
 - **Celá jsou na kole tři slova:** `saly` a `saiin` stojí v prvním prstenci hned vedle sebe, z obou stran čáry začátku; `dary` jen jako dvě položky v opačném pořadí.
 - **`qotesy` má dvě čáry,** protože `otey` stojí v prvním i ve třetím prstenci.
 - **Bez čáry zůstala `ykaly`, `qolsa` a `raral`.**
-- **Čáry jsou tabulka ve skriptu, ne měření.** Dá se ručně přepsat (`LINKS` v `scripts/f66r_wheel_lines.py`) a obrázek se překreslí. Co je kterému slovu nejblíž a kolik to váží proti náhodě, je změřené zvlášť ([zápis](remotefox_analyza_kola_pokusy.md#jsou-slova-sloupce-f66r-bliz-tomu-co-je-psano-na-kole-nez-stejne-vzacna-slova-knihy), I84): mimo ty dvě trojice a `saiin` sloupec kolu blíž není. Přepočítáno 12. 10. 2026 s dnešním čtením kola; čáry i závěr vyšly stejně.
+- **Čáry jsou tabulka ve skriptu, ne měření.** Dá se ručně přepsat (`LINKS` v `scripts/figures/f66r_wheel_lines.py`) a obrázek se překreslí. Co je kterému slovu nejblíž a kolik to váží proti náhodě, je změřené zvlášť ([zápis](remotefox_analyza_kola_pokusy.md#jsou-slova-sloupce-f66r-bliz-tomu-co-je-psano-na-kole-nez-stejne-vzacna-slova-knihy), I84): mimo ty dvě trojice a `saiin` sloupec kolu blíž není. Přepočítáno 12. 10. 2026 s dnešním čtením kola; čáry i závěr vyšly stejně.
 
 ### Slova sloupce po částech
 
@@ -1616,7 +1616,7 @@ Totéž bez ruční tabulky: slovo se rozdělí podle pravidel projektu a čára
 - **Jednotlivé znaky jsou bez čar** (modře): každý je na kole značkou na jednom až osmi místech, čar by bylo 114 a nic by neříkaly.
 - **Proti obrázku výš zmizely čáry „o písmeno vedle“ a `dary` jako `y` `dar`:** tady se bere jen slovo nebo část, která na kole stojí doslova.
 
-Řada sedmnácti se nepočítá, je to abeceda. Hranice částí na listu jsou odhad podle počtu znaků. Skript `scripts/f66r_wheel_parts.py`, místa všech částí i jednotlivých znaků ve výpisu `data/results/2026-10-08_f66r_wheel_parts/f66r_wheel_parts_run.txt`. Přepočítáno 12. 10. 2026 s dnešním čtením kola; vyšlo stejně.
+Řada sedmnácti se nepočítá, je to abeceda. Hranice částí na listu jsou odhad podle počtu znaků. Skript `scripts/figures/f66r_wheel_parts.py`, místa všech částí i jednotlivých znaků ve výpisu `data/results/2026-10-08_f66r_wheel_parts/f66r_wheel_parts_run.txt`. Přepočítáno 12. 10. 2026 s dnešním čtením kola; vyšlo stejně.
 
 ### Co není ověřené
 
@@ -1628,7 +1628,7 @@ Třetí místo v knize, kde stojí něco jako klíč: [sken f49v](data/scans/f49
 
 ![List f49v](images/teorie/f49v_sken.jpg)
 
-Tentýž list se čtením v latince: znak sloupce vlevo od něj červeně, znaky psané číslem fialově, v textu nad každým slovem modře, jako na obrázcích kola a listu f66r. Číslice 1 až 5 na okraji popsané nejsou, jsou vidět vedle druhého až šestého znaku (`o` `r` `y` `e` `140`). Tři znaky, které přepis píše číslem, čteme `r` (RemoteFox, 12. 10. 2026): 192 a 164 ve sloupci a 243 v řádku `oaiin cheky r cho …`. Kde které slovo na řádku stojí, hledal skript z inkoustu stejně jako na f66r (`scripts/f49v_figure.py`, výpis `data/results/2026-10-11_f49v_figure/f49v_figure_run.txt`).
+Tentýž list se čtením v latince: znak sloupce vlevo od něj červeně, znaky psané číslem fialově, v textu nad každým slovem modře, jako na obrázcích kola a listu f66r. Číslice 1 až 5 na okraji popsané nejsou, jsou vidět vedle druhého až šestého znaku (`o` `r` `y` `e` `140`). Tři znaky, které přepis píše číslem, čteme `r` (RemoteFox, 12. 10. 2026): 192 a 164 ve sloupci a 243 v řádku `oaiin cheky r cho …`. Kde které slovo na řádku stojí, hledal skript z inkoustu stejně jako na f66r (`scripts/figures/f49v_figure.py`, výpis `data/results/2026-10-11_f49v_figure/f49v_figure_run.txt`).
 
 ![List f49v se čtením v latince u každého znaku sloupce a nad každým slovem](images/teorie/f49v_sken_s_prepisem.jpg)
 

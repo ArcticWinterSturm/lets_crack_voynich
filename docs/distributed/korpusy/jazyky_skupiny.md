@@ -1,6 +1,6 @@
 # JAZYKY — srovnávací texty
 
-Generováno skriptem `scripts/corpus_table.py` ze složky `data/period/` (z `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/corpus_table.py`). Ručně needitovat.
+Generováno skriptem `scripts/tools/corpus_table.py` ze složky `data/period/` (z `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/tools/corpus_table.py`). Ručně needitovat.
 
 Celkem 88 jazykových skupin, 677 textů, 40.4 milionu slov. Skupina = všechno před prvním podtržítkem v názvu souboru.
 

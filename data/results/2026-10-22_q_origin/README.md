@@ -4,9 +4,9 @@
 [rodina]
 id = "q_origin"
 datum = 2026-10-22
-title = "série skriptu scripts/q_origin.py"
+title = "série skriptu scripts/analysis/q/q_origin.py"
 description = "Where does the scribe get q at the start of a word?"
-zdroj = "série běhů téhož skriptu (scripts/q_origin.py)"
+zdroj = "série běhů téhož skriptu (scripts/analysis/q/q_origin.py)"
 listy = ["2026-10-23_q_origin_remotefox", "2026-10-23_q_origin_seeded", "2026-10-23_q_origin_seeded_remotefox"]
 soubory = ["q_origin_run.txt"]
 verdikt = "`q` není volná předpona / platí"

@@ -1,6 +1,6 @@
 # Rozbor dnešní VM kola (`wheel_vm.c` + `wheel_vm.py`)
 
-První sezení podle [zadání VM2](wheel_vm2_zadani_2026-10-29.md), bod „Na první sezení“: co dnešní stroj přesně dělá, kde má skryté díry, kde do něj prosakuje výklad abecedy, a návrh malé obecné instrukční sady. Čteno nad `main` 0455ff33 (30. 10. 2026). Odkazy `wheel_vm.c:315` jsou řádky souborů ve `scripts/`; `geo:1380` je `scripts/geo_readback.py`. Kód se v tomhle sezení neměnil.
+První sezení podle [zadání VM2](wheel_vm2_zadani_2026-10-29.md), bod „Na první sezení“: co dnešní stroj přesně dělá, kde má skryté díry, kde do něj prosakuje výklad abecedy, a návrh malé obecné instrukční sady. Čteno nad `main` 0455ff33 (30. 10. 2026). Odkazy `wheel_vm.c:315` jsou řádky souborů ve `scripts/`; `geo:1380` je `scripts/bruteforcers/geo_readback/geo_readback.py`. Kód se v tomhle sezení neměnil.
 
 ## Ve zkratce
 
