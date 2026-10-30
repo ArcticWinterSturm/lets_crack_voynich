@@ -11,6 +11,10 @@ Stav k 29. 10. 2026, 19:00.
 - Od pátku 30. 10.: nová VM kola, zpětný chod (TODO T129, [zadání](docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md)).
 - Zaparkováno: pravidlo prevring, dokud skóre na rukopisu neměří (I153).
 
+## 31. 10. 2026
+
+- 00:08 · **Baterie analýz, část A: dva běhy pod jinou náhodou Pythonu dají shodný výsledek; ve smlouvě 51 z 55 analýz.** Losy jdou po jednotkách (`box.control` `streams="row"`); dvě nuly losovaly v pořadí množiny řetězců (`wheel_atlas_page_turn`, `line_sign_turn`), opraveno. I215 s nulou 200 losů platí: lavice minus holý 0,099 / 0,345 / 0,375, z 7,3 / 14,8 / 12,3, K2 nejhorší |z| 1,24 (dřív 20 losů a −2,08). Analýzy, kterých se abeceda netýká, baterie pod jiným profilem vynechá. → `scripts/analysis/README.md`, `data/results/2026-10-30_analysis_remotefox_canon/`, `_zl_canon/`, FAKTA I215
+
 ## 30. 10. 2026
 
 - 19:13 · **Geometrické hledání čte nově všechna čtení slova; pevné čtení plant s lavicemi v jiném pořadí zhorší, všechna čtení ho najdou (I248, T135).** `--readings all` (automat čtení slova, součet vážený knižními jednotkami) je výchozí pro nové běhy, pevné čtení `canonical` zůstává jako `legacy`. Kontrola na 7 plných plantech vln 2 a 3: u jednotky `letter` zisk +190 až +863 bitů a čtení zpět 0,33 až 0,43 → 0,34 až 0,54, text s jedním čtením čtou obě stejně, zamíchaný se nečte (0,02 až 0,07). Vlny 1–3 (I223, I238, I244, I246, I247) platí jen pro pevné čtení; přepočet vln 2 a 3 ≈ 2 200 jádrohodin čeká na rozhodnutí. → `scripts/geo_readback_readings_control.py`, [výsledek](data/results/2026-10-30_geo_readback_readings_control/README.md), I248
