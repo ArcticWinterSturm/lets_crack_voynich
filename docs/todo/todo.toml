@@ -57,8 +57,8 @@ oddil = "Od RemoteFoxe"
 nazev = "Toggle na interpretaci znaku v lavici"
 remotefox = true
 co = "(RemoteFox 28. 10.: „toggle na interpretaci znaku v lavici“ (navazuje na jeho „možná by to chtělo vyhodit z kanonu ten explanation pro lavice, to ete … dost možná to má jiný vysvětlení“) — čtení lavice jako přepínač v `box.sources`: `e`+znak+`e` (tee/ete/eet, dnešní kanon) / lavice jako samostatná jednotka / lavice jako značka; kanon v `voynich` přepsat z pravidla na osu.) RemoteFox 29. 10.: „vm musi umet teda prepinat + vsechny sources podle toho jak interpretujeme abecedu, specificky ee / ch, a jestli je na kole ‚e‘ nebo je to ‚c‘ z ch co znaci ze znak jde do lavice“; co pak písař z kola bere, „je zatim otevrena otazka … jen tam ma byt option na to ze az to zjistime, neco tam zapadne. pripadne option na to testovat ruzny hypotezy“ → profil abecedy (jméno + sha v registraci) pro text i položky kola, zástrčka pro hypotézy o lavici na kole; VM dostane tabulky z profilu (doplněk v [zadání VM2](docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md))."
-pohled = "29. 10."
-stav = "v plánu fáze 2 refactoringu a VM2, nikdo na tom nedělá."
+pohled = "30. 10."
+stav = "zčásti: fáze 2 (30. 10.) — `Alphabet.profile()` (jméno + sha v registraci) a přepínač `bench` = canon / unit / mark v `box.sources.alphabet` (jen text); kolo a VM čekají na VM2 (otázky slib 35)"
 fakta = []
 
 [[ukol]]
