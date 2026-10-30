@@ -19,6 +19,12 @@
 #                   přesunem modulu; modul pak jde do svého cíle bez nich
 #   rez             importy, které importér při rozdělení ve fázi 1 zahodí (část, která je potřebuje, jde do archivu
 #                   nebo zůstane u rodiny)
+#   vstup           true = na toplevelu scripts/ zůstal tenký vstup téhož jména, který volá main() modulu v cil (fáze 3:
+#                   cesta, kterou volá cron, unit nebo stroje)
+#
+# Fáze 3 (30. 10. 2026): živé skripty leží ve své složce cil (scripts/analysis/<téma>/X.py, scripts/pool/X.py …), importují
+# se absolutně z kořene scripts/ (from pool.lamac_api import Api); na toplevelu zůstaly cíle box/* (přesun je práce
+# boxu; šest z nich hashuje otisk čtecí vrstvy), wheel_vm (zamčené do VM2), lamac_queue, build_site a tenké vstupy.
 #
 # Uzávěr (kontrola manifest_check.py): žádný živý soubor (cil mimo archive*) nepoužívá jméno z modulu v archivu, které
 # není ve vytahnout, ani jméno z modulu jiné cílové složky (sdílené patří do box/; výjimky: toplevel <-> pool,
@@ -28,7 +34,7 @@
 #   slozka (budoucí složka v tests/), testu (počet z pytest --collect-only bez integration), unit_s a integration_s
 #   (stěna z měření 26. 10. 2026, jinak chybí = neměřeno), archivni (moduly v archivu, na kterých test stojí).
 #
-# Počty podle cíle: analysis/f66r 3, analysis/kolo 13, analysis/lavice 8, analysis/popisky 4, analysis/q 4, analysis/sev 5, analysis/slovo 4, analysis/stranka 14, archive 178, archive/analysis 283, box/control 1, box/language 17, box/plaintext 4, box/score 3, box/sources 8, box/wheel 3, bruteforcers/geo_readback 4, bruteforcers/label_readback 1, figures 41, pool 12, tools 3, toplevel 14, wheel_vm 11
+# Počty podle cíle: analysis/f66r 3, analysis/kolo 13, analysis/lavice 8, analysis/popisky 4, analysis/q 4, analysis/sev 5, analysis/slovo 4, analysis/stranka 14, archive 179, archive/analysis 283, box/control 1, box/language 17, box/plaintext 4, box/sources 8, box/wheel 3, bruteforcers/geo_readback 8, bruteforcers/label_readback 1, figures 41, pool 12, tools 2, toplevel 15, wheel_vm 11 (po fázi 3, 30. 10.)
 
 [[skript]]
 jmeno = "column_char_line_info.py"
@@ -4593,8 +4599,8 @@ fakta = ["D13"]
 
 [[skript]]
 jmeno = "geo_readback2_floor.py"
-cil = "box/score"
-duvod = "verdikt vlny 2 (I238); sloučit do box/score"
+cil = "bruteforcers/geo_readback"
+duvod = "verdikt vlny 2 (I238); sloučit do box/score; fáze 3: tenký skript verdiktu vlny k lamači (strojovna je od fáze 2 v box.score.floor)"
 posledni_zmena = "2026-10-29"
 importuji = 2
 importuji_z = ["box/score", "bruteforcers/geo_readback"]
@@ -4604,8 +4610,8 @@ rez = ["geo_readback2", "geo_readback"]
 
 [[skript]]
 jmeno = "geo_readback3_floor.py"
-cil = "box/score"
-duvod = "verdikt vlny 3 (I244); sloučit do box/score"
+cil = "bruteforcers/geo_readback"
+duvod = "verdikt vlny 3 (I244); sloučit do box/score; fáze 3: tenký skript verdiktu vlny k lamači (strojovna je od fáze 2 v box.score.floor)"
 posledni_zmena = "2026-10-28"
 importuji = 0
 testy = ["tests/test_geo_readback3.py", "tests/test_geo_readback_input4.py", "tests/test_geo_readback_qonly.py"]
@@ -4614,8 +4620,8 @@ rez = ["geo_readback3", "geo_readback2", "geo_readback"]
 
 [[skript]]
 jmeno = "geo_readback_floor.py"
-cil = "box/score"
-duvod = "verdikt vlny 1 nad podlahou Timma (I223); sloučit s floor vln 2 a 3"
+cil = "bruteforcers/geo_readback"
+duvod = "verdikt vlny 1 nad podlahou Timma (I223); sloučit s floor vln 2 a 3; fáze 3: tenký skript verdiktu vlny k lamači (strojovna je od fáze 2 v box.score.floor)"
 posledni_zmena = "2026-10-26"
 importuji = 0
 testy = ["tests/test_geo_readback_floor.py"]
@@ -4761,6 +4767,14 @@ duvod = "kontrola osy qonly vln 2 a 3 před během"
 posledni_zmena = "2026-10-28"
 importuji = 0
 testy = ["tests/test_geo_readback_qonly.py"]
+
+[[skript]]
+jmeno = "geo_readback_readings_control.py"
+cil = "bruteforcers/geo_readback"
+duvod = "kontrola každého čtení slova (T135) pro vlny 2 a 3; přibyl po fázi 0"
+posledni_zmena = "2026-10-30"
+importuji = 0
+testy = ["tests/test_readback_readings.py"]
 
 [[skript]]
 jmeno = "label_readback.py"
@@ -5091,8 +5105,9 @@ hranicni = true
 
 [[skript]]
 jmeno = "lamac_api.py"
+vstup = true
 cil = "pool"
-duvod = "klient fronty úloh a jejích příkazů"
+duvod = "klient fronty úloh a jejích příkazů; na toplevelu zůstal tenký vstup téhož jména (cron controllera, pomocník slotů na strojích, skilly)"
 posledni_zmena = "2026-10-29"
 importuji = 7
 importuji_z = ["archive", "pool", "toplevel"]
@@ -5118,8 +5133,9 @@ testy = ["tests/box/test_sources_bundled_data.py", "tests/test_bundle_subdir.py"
 
 [[skript]]
 jmeno = "lamac_dashboard.py"
+vstup = true
 cil = "pool"
-duvod = "stránka provozu poolu"
+duvod = "stránka provozu poolu; na toplevelu zůstal tenký vstup téhož jména (timer dashboardu na vps ze Syncthing kopie repa)"
 posledni_zmena = "2026-10-23"
 importuji = 1
 importuji_z = ["pool"]
@@ -5143,8 +5159,9 @@ testy = ["tests/test_lamac_metrics.py"]
 
 [[skript]]
 jmeno = "lamac_pull.py"
+vstup = true
 cil = "pool"
-duvod = "stažení výstupů běhů"
+duvod = "stažení výstupů běhů; na toplevelu zůstal tenký vstup téhož jména (unit stahovače na rpi5 z repa)"
 posledni_zmena = "2026-10-27"
 importuji = 0
 
@@ -5184,8 +5201,8 @@ testy = ["tests/test_move_pool_outputs.py"]
 
 [[skript]]
 jmeno = "build_site.py"
-cil = "tools"
-duvod = "staví web (index.html, site/)"
+cil = "toplevel"
+duvod = "staví web (index.html, site/); tenký vstup, kód je balík tools/site (fáze 1a), cestu volají skilly"
 posledni_zmena = "2026-10-29"
 importuji = 1
 importuji_z = ["archive"]
