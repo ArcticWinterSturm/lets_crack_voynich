@@ -76,9 +76,10 @@ def banner(*things) -> str:
 
 def fingerprint(alphabet: Alphabet = CANON) -> dict[str, object]:
     """
-    What turns the raw sources into readings, for a registration (box.control): the alphabet and one sha256 over
-    the files of the reading layer, every module of box.sources and its bundled data, the modules it wraps
-    (READING_MODULES: the canon, ZL's table, his readings with their bundle, the wheel). A change of the canon, of
+    What turns the raw sources into readings, for a registration (box.control): the alphabet, its profile (name and
+    sha of its switches, Alphabet.profile) and one sha256 over the files of the reading layer, every module of
+    box.sources and its bundled data, the modules it wraps (READING_MODULES: the canon, ZL's table, his readings
+    with their bundle, the wheel). A change of the canon, of
     his reading of a page or of the wheel changes it; so does any edit of those files (a resumed job then starts
     afresh, which is the safe side). All of them travel in the code bundle, so the repo and the pool hash the same
     bytes. ZL itself and the period corpora are fixed files of data/ and are not hashed.
@@ -90,7 +91,7 @@ def fingerprint(alphabet: Alphabet = CANON) -> dict[str, object]:
     for path in files:
         stat = path.stat()
         digest.update(f"{paths.relative(path)} {file_sha256(path, stat.st_mtime_ns, stat.st_size)}\n".encode("utf-8"))
-    return {"alphabet": alphabet.describe(), "files": len(files), "sha256": digest.hexdigest()}
+    return {"alphabet": alphabet.describe(), "profile": alphabet.profile(), "files": len(files), "sha256": digest.hexdigest()}
 
 
 def sources_of(thing) -> tuple[Source, ...]:

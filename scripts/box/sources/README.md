@@ -34,6 +34,8 @@ for word in text.words():
 | které stránky přečetl | `sources.read_pages()` | `page_readings.READ_BY_REMOTEFOX` | – |
 | jeho čtení proti ZL | `sources.diff("f66r")` | `page_readings.line_changes` | – |
 | jiná abeceda | `alphabet=sources.RS_HOOK`, `sources.Alphabet(merge_pf=True)` | `canon_alphabet.unit_readings` | `sources.CANON` |
+| profil abecedy (jméno a sha) | `sources.CANON.profile()` → `{"name": "canon", "sha": …}`; jméno = přepínače odlišné od kanonu (`rs_hook`, `bench=mark`) | sha256 kanonické podoby přepínačů (`Alphabet.switches()`) | `canon` |
+| co je lavice (T128) | `sources.Alphabet(bench="mark")`, `bench="unit"` | lavice = značka `^` + znak (`cth` = `^ t`, `ch` = `^`) / jednotka, jak je psaná (`cth`, `ch`, `sh`) | `bench="canon"`: `e` + znak + `e` |
 | kolo f57v, prstence 1 až 4 | `sources.wheel.rings()`, `items(2)` | `data/f57v_prstence.tsv` + `f57v_reading.joined` | jeho čtení kola |
 | řada sedmnácti (68 položek) | `sources.wheel.row()` | totéž | totéž |
 | geometrie, střed | `sources.wheel.geometry()`, `sources.wheel.centre()` | totéž, slova středu z `f57v_drawing` | totéž |
@@ -45,6 +47,12 @@ for word in text.words():
 | f66r bloky (slovo sloupce + znaky + řádky) | `sources.f66r.blocks()`; `by="height"` | dělení podle `papir_prepis.txt` (kde není, jeho kopie `scripts/box/sources/data/papir_prepis.json`); podle výšky na skenu | podle papíru |
 | tři podoby jeho f66r | `sources.f66r.forms()` | `cteni`, `papir_prepis.txt`, `remotefox/remotefox_f66r_alt_prepis.md` | – |
 | dobové korpusy | `sources.corpora.languages()`, `texts("latin")`, `words("latin")` | `data/period/*.txt` | tokenizace `metrics` |
+
+## Profil abecedy a lavice (T128, 30. 10.)
+
+Profil = `Alphabet` se jménem a sha (`profile()`): sha256 jeho přepínačů v kanonické podobě, jméno `canon` pro přepínače kanonu, jinak přepínače, které se od kanonu liší. Nese ho registrace běhu (`box.control` přes `fingerprint()["profile"]`), takže běh pod jinou abecedou je jiná registrace. VM2 ať staví tabulky z profilu a trace nese jeho jméno ([zadání VM2](../../../docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md), doplněk 29. 10.).
+
+Zástrčka pro hypotézy o lavici: přepínač `bench` (RemoteFox 28. 10., TODO T128: „toggle na interpretaci znaku v lavici“, tři výklady: `e` + znak + `e` / lavice jako samostatná jednotka / lavice jako značka; 29. 10.: co písař z kola pro lavici bere, „je zatim otevrena otazka … option na to ze az to zjistime, neco tam zapadne“). Mění jen lavice v textu (`ch`, `ckh` `cth` `cph` `cfh`, `sh` jako lavice, holé `c` před šibenicí); všechno ostatní čte jako kanon. Pod `unit` a `mark` stojí v textu znaky, které kolo nemá (`cth`, `^`): kterou položkou kola se píšou (jeho otázka 29. 10.: je `e` na kole písmeno, nebo `c` z `ch`, které posílá znak do lavice), je hypotéza lamače nebo VM, ne volba zdrojů. Výchozí `canon` čte beze změny (test `tests/box/sources/test_sources_profile.py`). Nová hypotéza = nová hodnota v `BENCHES` a větev v `Alphabet.bench_readings`.
 
 ## Čtení a jeho meze
 
@@ -101,8 +109,8 @@ Seznam programů (`wheel_programs_list`) rohatka zatím nehlídá, protože ho b
 | soubor | co dělá |
 |---|---|
 | `paths.py` | jediné místo s cestami k surovým souborům |
-| `provenance.py` | `Source`, `banner()`, `fingerprint()` (abeceda + jedna sha256 přes čtecí vrstvu: moduly `box.sources`, jejich data, `canon_alphabet`, `corpus`, `page_readings` i s balíkem, `f57v_reading`, `f57v_drawing`; jde do registrace `box.control`) |
-| `alphabet.py` | `Alphabet`, `CANON`, `RS_HOOK` nad `canon_alphabet.unit_readings` |
+| `provenance.py` | `Source`, `banner()`, `fingerprint()` (abeceda, její profil (jméno, sha) + jedna sha256 přes čtecí vrstvu: moduly `box.sources`, jejich data, `canon_alphabet`, `corpus`, `page_readings` i s balíkem, `f57v_reading`, `f57v_drawing`; jde do registrace `box.control`) |
+| `alphabet.py` | `Alphabet`, `CANON`, `RS_HOOK` nad `canon_alphabet.unit_readings`; `profile()` (jméno, sha), přepínač `bench` (`canon` / `unit` / `mark`, `BENCH_MARK`, `bench_slots`) |
 | `manuscript.py` | `pages`, `page`, `lines`, `words`, `read_pages`, `diff`; `Word`, `Page`, `Text` nad `corpus` a `page_readings` |
 | `wheel.py` | `rings`, `items`, `row`, `geometry`, `centre`, `device` nad `f57v_prstence.tsv` a `f57v_reading` (ten se nemění); `glyphs`, `glyph_rings`, `pieces`, `unit_spans` nad `f57v_glyph_angles.tsv` |
 | `f66r.py` | `lines`, `column`, `blocks`, `forms` |
