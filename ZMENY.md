@@ -11,6 +11,10 @@ Stav k 29. 10. 2026, 19:00.
 - Od pátku 30. 10.: nová VM kola, zpětný chod (TODO T129, [zadání](docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md)).
 - Zaparkováno: pravidlo prevring, dokud skóre na rukopisu neměří (I153).
 
+## 30. 10. 2026
+
+- 19:13 · **Geometrické hledání čte nově všechna čtení slova; pevné čtení plant s lavicemi v jiném pořadí zhorší, všechna čtení ho najdou (I248, T135).** `--readings all` (automat čtení slova, součet vážený knižními jednotkami) je výchozí pro nové běhy, pevné čtení `canonical` zůstává jako `legacy`. Kontrola na 7 plných plantech vln 2 a 3: u jednotky `letter` zisk +190 až +863 bitů a čtení zpět 0,33 až 0,43 → 0,34 až 0,54, text s jedním čtením čtou obě stejně, zamíchaný se nečte (0,02 až 0,07). Vlny 1–3 (I223, I238, I244, I246, I247) platí jen pro pevné čtení; přepočet vln 2 a 3 ≈ 2 200 jádrohodin čeká na rozhodnutí. → `scripts/geo_readback_readings_control.py`, [výsledek](data/results/2026-10-30_geo_readback_readings_control/README.md), I248
+
 ## 29. 10. 2026
 
 - 19:00 · **Vlna 3 se vstupem na prstenci 4 f66r nepřečetla: slabé, „ne pro skoro úplnou šifru“ v 67 z 224 tříd (I247).** 3aq4 (516 672 strojů, krok o počet `i` / `e`, abeceda prstence 4, kotva `q`), kontroly 5/5: excess −498,6, nad podlahou −548,6, poslední z 21; planty nad podlahou +1 414 až +1 646; 157 tříd pod rozlišením (pravítko slabé, klik 1 0,07 až 0,69), od vstupu 2 rozlišeno ve 224 z 224. Vstup 4 má obě vlny hotové: vlna 2 (I246) „ne“ 11 z 252, vlna 3 se vstupem na řadě (I244) „ne“ 231 z 272; f66r ve všech čtyřech v nulách. → `scripts/bruteforcers/geo_readback/geo_readback3_floor.py --space 3aq4`, `data/results/2026-10-29_geo_readback3d/geo_readback3d_run.txt`, FAKTA I247

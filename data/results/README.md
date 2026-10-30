@@ -2,7 +2,13 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-695 běhů, 45 obalů rodin; výsledek zapsaný u 387, „nezapsáno“ u 308.
+696 běhů, 45 obalů rodin; výsledek zapsaný u 388, „nezapsáno“ u 308.
+
+## 2026-10-30
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [geo_readback_readings_control](2026-10-30_geo_readback_readings_control/README.md) | — | platí | I248, I223, I238, I244, I246, I247 | `scripts/geo_readback_readings_control.py` |
 
 ## 2026-10-29
 

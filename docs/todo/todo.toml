@@ -1163,5 +1163,5 @@ oddil = "Geometrické hledání, interpret a stavba slova"
 nazev = "Geometrické hledání čte f66r jedním pevným čtením"
 co = "Rozbor VM (`docs/distributed/vm/vm1_rozbor.md`, 30. 10.): jednotka `letter` bere z každého slova jen `Page.canonical` (nejkratší čtení, `geo_readback.py:1380`) — lavice vždy `eet`, `sh` vždy `d e e`; 85 z 287 slov f66r. Proti kanonu „alternativy po výskytu“. Týká se vln 1–3 geometrického hledání (I223, I238, I244, I246, I247): jejich „ne“ platí jen pro tohle pevné čtení — doplnit mez do FAKTA. Oprava: čtení zpět přes všechna čtení slova (nebo profil abecedy); ve VM2 jako otázka 4 pro RemoteFoxe."
 pohled = "30. 10."
-stav = "nikdo na tom nedělá"
-fakta = ["I223", "I238", "I244", "I246", "I247"]
+stav = "opraveno 30. 10. (`--readings all`, výchozí pro nové běhy; kontrola I248 prošla); přepočet vln 2 a 3 pod `all` ≈ 2 200 jádrohodin čeká na RemoteFoxe: job soubory `data/geo_readback2f_{controls,manuscript,power}_jobs.txt` (1 056 / 488 / 634) a `data/geo_readback3e_{controls,manuscript,power}_jobs.txt` (1 188 / 488 / 652), nezařazeno"
+fakta = ["I223", "I238", "I244", "I246", "I247", "I248"]

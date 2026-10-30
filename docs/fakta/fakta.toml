@@ -3297,6 +3297,14 @@ cisla = "G wheel 307,3 proti max nul 805,9, signs 200,8 / 288,2, lines 214,5 / 3
 kontrola = "kontrola 5 z 5 (`box.control` geo_readback3_floor 3aq4, pravidlo bd3ea022); předpověď „f66r uvnitř nul ve většině tříd“ sedí; meze I244 a I238 (pravítko = nit, síla pravítka klik 1 po / před / celé 0,12 / 0,07 / 0,69; kotva `q`; i-krok na f66r slabý test); nejlepší stroj na f66r od klíče bez kroku nerozlišen (−20,8); `scripts/bruteforcers/geo_readback/geo_readback3_floor.py`, `data/geo_readback3d_controls_run.txt`, `data/results/2026-10-29_geo_readback3d/geo_readback3d_run.txt`; mez: platí pro pevné čtení slova (`canonical`), T135"
 
 [[fakt]]
+kod = "I248"
+stav = "✔"
+sekce = "I"
+fakt = "[Pevné čtení slova plant s lavicemi v jiném pořadí zhorší, všechna čtení ho najdou](../data/results/2026-10-30_geo_readback_readings_control/README.md) (T135): geometrické hledání čte nově všechna čtení slova (`--readings all`: automat čtení, součet vážený knižními jednotkami, krok po slově po třídách konce), pevné čtení `canonical` (lavice `eet`, `sh` = `d e e`) zůstává jako `legacy`; na plných plantech vln 2 a 3 jednotky `letter`, kde písař kreslí e + X + e lavicí, `legacy` ztrácí bity i čtení zpět, `all` je drží; text s jedním čtením na slovo čtou obě stejně. Jednotka `verbose` brala všechna čtení (maximum) už předtím."
+cisla = "plantA1, A2, C1, C2, C4: zisk `all` nad `legacy` +190 / +257 / +753 / +863 / +763 bitů (každá lavice), +201 / +184 / +554 / +560 / +558 (lavice s pravděpodobností 0,5); zpět 0,38 / 0,33 / 0,39 / 0,43 / 0,39 → 0,41 / 0,34 / 0,48 / 0,52 / 0,54; `legacy` čte špatně 34 až 104 slov; zamíchaný text zpět 0,02 až 0,07; `verbose` (A3, C3) −59 až −136 bitů, z 12,1 až 12,8 → 12,8 až 14,3; cena `all` 2,0× `letter`, 1,05× `verbose`, 2,8× síla"
+kontrola = "kontrola 5 z 5 na 7 plantech (`box.control` geo_readback_readings_control, jedna registrace pro lokální běh i dva `try`); zisk kontrolován jen u `letter` (po kouřovém běhu plantA3, zapsáno v registraci); model písaře (lavice s pravděpodobností 0,5) agentčin; f66r neměřen, přepočet vln 2 a 3 čeká (`scripts/geo_readback2.py jobs6`, `scripts/geo_readback3.py jobs4`); `scripts/geo_readback_readings_control.py`"
+
+[[fakt]]
 kod = "O/H5, H6"
 stav = "**známé**"
 sekce = "O"

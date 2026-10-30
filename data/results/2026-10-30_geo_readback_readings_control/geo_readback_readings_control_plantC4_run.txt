@@ -1,0 +1,126 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox; from the bundle scripts/page_readings.json), data/f66r_sloupce.tsv 7f3ddea70b85 (scan; heights of the columns on the scan), scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: geo_readback_readings_control
+registered 2026-10-30T17:11:04Z before any measurement; rule sha256 38fc3f6dd6e285da99449023d657715110a9b3e5d2f19db64faae664dc0f646d
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "31e845b672f749cf031bb7144110c2d99d8c921cb7bd8f00d3d0514bcbdb82a5",
+ "name": "geo_readback_readings_control",
+ "plant": null,
+ "rule": {
+  "changes": "after a smoke run of plantA3 alone (verbose), before any letter plant was read: verbose reads every reading under\n  legacy already (the best of them in every cell, as wave 1 built it), so there legacy against all is the best\n  reading against their weighted mean, not one reading against all (plantA3 benches: gain -75.6 bits, z 12.8 ->\n  14.3): the gain check covers the letter plants only, verbose rows are named apart and checked for the rest. The\n  gain in bits under all carries the mean's dilution on words read right (at most log2 of their readings, on the\n  dealt wheels alike); z beside.",
+  "checks": [
+   {
+    "candidates": [
+     "written",
+     "written verbose"
+    ],
+    "condition": "|gain| <= 0.001",
+    "name": "words of one reading read alike",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "drawn",
+     "benches",
+     "drawn verbose",
+     "benches verbose"
+    ],
+    "condition": "z all >= 3",
+    "name": "drawn plants above their dealt wheels under all",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "drawn",
+     "benches",
+     "drawn verbose",
+     "benches verbose"
+    ],
+    "condition": "read back all >= 0.15",
+    "name": "all reads the drawn plants back",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "benches"
+    ],
+    "condition": "gain > 0",
+    "name": "all reads a letter plant of benches better than legacy",
+    "summary": "every"
+   },
+   {
+    "candidates": [
+     "shuffled",
+     "shuffled verbose"
+    ],
+    "condition": "read back all <= 0.1",
+    "name": "the shuffled text is not read back",
+    "summary": "every"
+   }
+  ],
+  "holds": "gain > 0",
+  "power": null,
+  "prediction": "written: legacy and all read it alike (gain 0, the same words); drawn and benches: under legacy the true machine\n  loses excess on the words it misreads (a bench in another order than eet, sh with another sign or order than\n  d e e) and reads less back; under all its excess stays near the written text's: gain > 0 on every plant of\n  benches, about half of that on the drawn ones; all reads every drawn plant above its dealt wheels (z >= 3) and\n  back (>= 0.15); the verbose plant (plantA3: a word a letter, no order inside it) gains least; shuffled: read back\n  at chance (<= 0.1) under both, its excess far below the plant's (the wheel's vocabulary keeps some: Timm's floor).",
+  "show": [
+   "misread",
+   "excess legacy",
+   "excess all",
+   "gain",
+   "z legacy",
+   "z all",
+   "rank legacy",
+   "rank all",
+   "read back legacy",
+   "read back all"
+  ]
+ },
+ "script": "try_geo-readback-readings-control_20261030T171056_b2a3eb.py",
+ "script sha256": "1ee862b6f8a33600340ddb6510da061e1fe140e1ac1c3cec9df717f87180db49",
+ "seed": 1350,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 21,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "765a15c1ce269e401f1444038df88310eb463e506a652ee7e6d10f44f11b49d9"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  written: legacy and all read it alike (gain 0, the same words); drawn and benches: under legacy the true machine
+    loses excess on the words it misreads (a bench in another order than eet, sh with another sign or order than
+    d e e) and reads less back; under all its excess stays near the written text's: gain > 0 on every plant of
+    benches, about half of that on the drawn ones; all reads every drawn plant above its dealt wheels (z >= 3) and
+    back (>= 0.15); the verbose plant (plantA3: a word a letter, no order inside it) gains least; shuffled: read back
+    at chance (<= 0.1) under both, its excess far below the plant's (the wheel's vocabulary keeps some: Timm's floor).
+changes of the tool after an earlier look (known before this run):
+  after a smoke run of plantA3 alone (verbose), before any letter plant was read: verbose reads every reading under
+    legacy already (the best of them in every cell, as wave 1 built it), so there legacy against all is the best
+    reading against their weighted mean, not one reading against all (plantA3 benches: gain -75.6 bits, z 12.8 ->
+    14.3): the gain check covers the letter plants only, verbose rows are named apart and checked for the rest. The
+    gain in bits under all carries the mean's dilution on words read right (at most log2 of their readings, on the
+    dealt wheels alike); z beside.
+
+==============================================================================================================
+CONTROL TABLE (geo_readback_readings_control): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                    misread              excess legacy                 excess all                       gain                   z legacy                      z all                rank legacy                   rank all           read back legacy              read back all
+  written                          1                     0.0000                       3866                       3866                     0.0000                     11.823                     11.823                      1.000                      1.000                     0.5482                     0.5482
+  drawn                            1                     57.000                       3204                       3761                        558                      9.908                     11.534                      1.000                      1.000                     0.4337                     0.5442
+  benches                          1                     95.000                       2973                       3736                        763                      8.912                     11.134                      1.000                      1.000                     0.3855                     0.5422
+  shuffled                         1                        287                        981                       1211                        230                      3.534                      4.300                     21.000                     35.000                     0.0462                     0.0382
+
+CHECKS (fixed in the registration)
+  words of one reading read alike |gain| <= 0.001 over written, written verbose (every): worst +0 of 1  -> pass
+  drawn plants above their dealt wheels under all z all >= 3 over drawn, benches, drawn verbose, benches verbose (every): worst +11.13 of 2  -> pass
+  all reads the drawn plants back read back all >= 0.15 over drawn, benches, drawn verbose, benches verbose (every): worst +0.5422 of 2  -> pass
+  all reads a letter plant of benches better than legacy gain > 0 over benches (every): worst +763.3 of 1  -> pass
+  the shuffled text is not read back read back all <= 0.1 over shuffled, shuffled verbose (every): worst +0.03815 of 1  -> pass
+
+VERDICT (rule: gain > 0 per unit)
+  VERDICT: undecided
+  rule sha256 38fc3f6dd6e285da99449023d657715110a9b3e5d2f19db64faae664dc0f646d, registered 2026-10-30T17:11:04Z; 4 rows, 452 s
+
