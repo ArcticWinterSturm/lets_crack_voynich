@@ -64,7 +64,7 @@ What is merged: nothing beyond the canon (all alternatives, `sh` with y); `p` / 
 `r` and `s` apart (rs_hook not run: the groups do not stand on r / s except sh's bench letter, which takes all four).
 
 Changes   30 Oct 2026 (battery, phase 3a): the hands from the battery's setting (transcription and alphabet); f66r
-          beside stays his paper reading (the blocks of papir_prepis pair with his loci); the nulls of 1 and 3 from a
+          beside stays his paper reading (the paper blocks of box.sources.f66r pair with his loci); the nulls of 1 and 3 from a
           stream per hand and part, every row of 2 from its own stream (box.control streams="row"; before, one numpy
           stream through the hands and one stream per run through its rows in order).
 

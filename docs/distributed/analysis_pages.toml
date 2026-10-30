@@ -10,14 +10,14 @@
 #
 # Pole: soubor (od kořene repa), kotva (nadpis oddílu jako v odkazu; "" = celá stránka), druh, vysledky (jména
 # analýz baterie = Result.name), fakta (kódy, které tam stojí), poznamka.
-# Kostra 30. 10. (pilot fáze 3a): jen stránky s čísly deseti pilotních analýz, ne úplný soupis.
+# Kostra 30. 10. (pilot fáze 3a a část A): stránka FAKTA nese kódy všech analýz baterie s kódem; ostatní stránky jen pilotní, ne úplný soupis.
 
 [[stranka]]
 soubor = "docs/fakta/fakta.toml"
 kotva = ""
 druh = "wiki"
-vysledky = ["seam_table_canon", "q_origin", "wheel_coverage_bound", "wheel_atlas_page_turn", "seam_without_state", "qo_after_y_pages", "bench_neighbours", "i_state_mark"]
-fakta = ["I145", "I160", "I188", "I198", "I214", "I234", "I215", "I220"]
+vysledky = ["line_sign_turn", "qline_moves", "beak_window_words", "jump_map", "wheel_atlas_page_turn", "wheel_atlas_rules", "wheel_coverage_bound", "wheel_ring_state", "bench_event", "bench_neighbours", "bench_shape_page", "bench_switch", "bench_three_forms", "bench_written_out", "neighbour_wheel_steps", "q_origin", "q_quarter_sign", "qo_after_y_pages", "seam_table_canon", "seam_without_state", "word_link_bound", "icount_instruction", "e_i_one_knob", "e_state_mark", "i_state_mark", "peel_page_layer", "wheel_e_inverse"]
+fakta = ["I145", "I160", "I188", "I197", "I198", "I208", "I211", "I212", "I213", "I214", "I215", "I216", "I217", "I218", "I219", "I220", "I221", "I222", "I224", "I226", "I231", "I232", "I234", "I239", "I240", "I241", "I242", "I243", "I245"]
 poznamka = "zdroj pravdy FAKTA; docs/FAKTA.md se z něj vykresluje"
 
 [[stranka]]

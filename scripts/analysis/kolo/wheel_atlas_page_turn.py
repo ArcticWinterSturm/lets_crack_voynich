@@ -33,6 +33,9 @@ Caveat    The atlas has no turn; a row delta between two pieces stands for "the 
           the first" and the page's common k for one offset of the disks, with the frame of the word taken from the
           row and the core from an item k places on. A turn that changes along the page (T5c: the colour drifts
           over neighbouring lines) would not show as one k per page.
+Changes   30 Oct 2026 (battery, phase 3a): the null A dealt the hands in the hash order of a set of strings from one
+          stream, so its draws (and every z) changed from process to process; now the hands in sorted order, and A,
+          B and the plant each from its own stream (box.control.streams).
 
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/wheel_atlas_page_turn.py > wheel_atlas_page_turn_run.txt
 """
@@ -43,6 +46,7 @@ import random
 import argparse
 from box import result
 from box import sources
+from box.control import streams
 from box.wheel import atlas
 from collections import Counter
 from collections import defaultdict
@@ -122,10 +126,10 @@ def measure_all(setting: sources.Sources, draws: int) -> tuple[dict[bool, tuple[
                 admits[word.eva] = deltas
         sizes = [len(d) for d in admits.values()]
         print(f"\n-- {'single letters allowed' if letters else 'pieces of two units and more only (no single letters)'}: {len(admits)} words of 200 admit a delta; deltas per word mean {sum(sizes) / len(sizes):.1f} of {len(rules.ROW_DELTAS)}, all {len(rules.ROW_DELTAS)} for {sum(1 for n in sizes if n == len(rules.ROW_DELTAS))} words")
-        rng = random.Random(SEED)
         real = score_pages(pages, admits)
-        draws_of = {"A tokens dealt within the hand": [score_pages(dealt(pages, rng), admits) for _ in range(draws)], "B deltas permuted among the words": [score_pages(pages, permuted(admits, rng)) for _ in range(draws)]}
-        plant = score_pages(planted(pages, admits, rng, PLANT_SHARE), admits)
+        dealt_rng, permuted_rng, plant_rng = (streams.rng(SEED, letters, purpose) for purpose in ("dealt", "permuted", "plant"))
+        draws_of = {"A tokens dealt within the hand": [score_pages(dealt(pages, dealt_rng), admits) for _ in range(draws)], "B deltas permuted among the words": [score_pages(pages, permuted(admits, permuted_rng)) for _ in range(draws)]}
+        plant = score_pages(planted(pages, admits, plant_rng, PLANT_SHARE), admits)
         zs = report(real, draws_of, plant)
         passes[letters] = (len(admits), weighted_share(real), zs)
     return passes, banner
@@ -163,7 +167,7 @@ def score_pages(pages: dict[tuple[str, str], list[str]], admits: dict[str, froze
 def dealt(pages: dict[tuple[str, str], list[str]], rng: random.Random) -> dict[tuple[str, str], list[str]]:
     """The same tokens dealt to the same pages anew within each hand (page sizes kept)."""
     out = {}
-    for hand in {h for h, _ in pages}:
+    for hand in sorted({h for h, _ in pages}):
         keys = [key for key in pages if key[0] == hand]
         pool = [t for key in keys for t in pages[key]]
         rng.shuffle(pool)

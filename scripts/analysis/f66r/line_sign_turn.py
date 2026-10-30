@@ -216,7 +216,7 @@ def measure_all(setting: sources.Sources, plant_count: int, negative_count: int,
 STATE: dict = {}
 
 
-def setup(setting: sources.Sources) -> None:
+def setup(setting: sources.Sources = sources.using()) -> None:
     """The geometry, the wheels (real and dealt), the lines of f66r with their signs: loaded once, before the workers fork."""
     geometry = qm.load_geometry()
     real = qm.real_board(geometry)
