@@ -376,22 +376,16 @@ def jump_best_source(score: np.ndarray, target: np.ndarray) -> tuple[np.ndarray,
     return out, source
 
 
-@dataclass
-class WordSpans:
-    length: int
-    units: tuple[str, ...]
-    starts: dict[int, list[tuple[int, np.ndarray]]]
-
-
 class Reader:
     """Reads a page back with the machines of a batch (rows = keys) or one machine (rows = languages)."""
 
-    def __init__(self, world: readback.World, tol: float = search_result.TOL, foreign: float = readback.FOREIGN, anchor: bool = False, qonly: str | None = None) -> None:
+    def __init__(self, world: readback.World, tol: float = search_result.TOL, foreign: float = readback.FOREIGN, anchor: bool = False, qonly: str | None = None, readings: str = "legacy") -> None:
         self.world = world
         self.tol = tol
         self.foreign = foreign
         self.anchor = anchor
         self.qonly = qonly
+        self.readings = readings
         self.ratio: dict[tuple, float] = {}
         self.latin = Model.latin(world.lm)
         self._languages: Model | None = None
@@ -409,10 +403,10 @@ class Reader:
             self.ratio[key] = readback.with_foreign(span, core, self.foreign, self.world.units)
         return self.ratio[key]
 
-    def spans(self, page, wheel: Wheel, batch: Batch, ring: int) -> list[WordSpans]:
+    def spans(self, page, wheel: Wheel, batch: Batch, ring: int) -> list[readback.WordSpans]:
         """For every word type of the page: its spans with the weight of every cell (beak, offset), cached per wheel."""
         cells = wheel.cells(batch, ring, self.tol, self.qonly)
-        key = (id(cells), batch.unit, self.foreign, self.anchor, self.qonly)
+        key = (id(cells), batch.unit, self.foreign, self.anchor, self.qonly, self.readings)
         known = wheel.spans.setdefault(key, {})
         if len(wheel.spans) > 8:
             for old in list(wheel.spans)[:-4]:
@@ -422,22 +416,26 @@ class Reader:
                 known[readings] = self.word_spans(readings, cells, batch.unit)
         return [known[readings] for readings in page.types]
 
-    def word_spans(self, readings: frozenset, cells: Cells, unit: str) -> WordSpans:
-        units = readback.Page.canonical(readings)
-        if not units:
-            return WordSpans(0, units, {})
-        if unit == "verbose":
-            vector = np.max([cells.weights(reading, self.span_ratio) for reading in readings], 0)
-            return WordSpans(len(units), units, {0: [(len(units), vector)]} if vector.any() else {})
-        starts: dict[int, list] = {}
-        for a in range(len(units)):
-            for b in range(a + 1, min(len(units), a + cells.longest_span) + 1):
-                if self.anchor and "q" in units[a : b - (self.qonly == "q")]:
-                    break
-                vector = cells.weights(units[a:b], self.span_ratio)
-                if vector.any():
-                    starts.setdefault(a, []).append((b, vector))
-        return WordSpans(len(units), units, starts)
+    def word_spans(self, readings: frozenset, cells: Cells, unit: str) -> readback.WordSpans:
+        """readback.word_spans; under the anchor a span holds no q (qonly "q": but as its last unit, a piece that is q alone)."""
+        return readback.word_spans(readings, cells, unit, self.readings, self.span_ratio, self.world.units, self.allowed)
+
+    def allowed(self, span: tuple[str, ...]) -> bool:
+        return not self.anchor or "q" not in span[: len(span) - (self.qonly == "q")]
+
+    def ends_moved(self, batch: Batch) -> bool:
+        """Whether the end of a word moves the beak by what the word reads (then every end class moves on its own)."""
+        return batch.step in readback.WORD_STEPS
+
+    def word_end(self, mass: np.ndarray, batch: Batch, keys: Keys, t: int, reading: tuple[str, ...], wheel: Wheel) -> np.ndarray:
+        """The mass after the move a word read as `reading` makes (word_move; under the anchor without its jumps)."""
+        return word_move(mass, batch.step, keys, t, copied(reading, batch.unit, self.qonly) if self.anchor else reading, wheel)
+
+    def after_word(self, parts: list[np.ndarray], slip: np.ndarray, mass: np.ndarray, scale: np.ndarray, ends: tuple, batch: Batch, keys: Keys, t: int, wheel: Wheel) -> np.ndarray:
+        """The rows' mass, normalised, after the word: one move for one end class, else every class (its share of the slip) its own."""
+        if len(parts) == 1 or not self.ends_moved(batch):
+            return self.word_end((mass / scale[:, None, None]).astype(np.float32), batch, keys, t, ends[0].reading, wheel)
+        return sum(self.word_end(((part + end.share * slip) / scale[:, None, None]).astype(np.float32), batch, keys, t, end.reading, wheel) for part, end in zip(parts, ends))
 
     def run(self, page, wheel: Wheel, batch: Batch, members: list[Member], model: Model | None = None, slips: bool = True, free: bool = False, trace: list | None = None) -> tuple[np.ndarray, np.ndarray]:
         """
@@ -477,9 +475,11 @@ class Reader:
                 alpha = jump(alpha, target)
             groups = keys.groups(t)
             places = keys.places(t)
-            found = self.word(page, t, alpha, groups, places, keys, batch, tables, arrows, passes, model, wheel, target)
+            parts = self.word(page, t, alpha, groups, places, keys, batch, tables, arrows, passes, model, wheel, target)
+            found = parts[0] if len(parts) == 1 else sum(parts[1:], parts[0])
+            word = tables[rings[0]][page.type_of[t]]
             start = jump(alpha, target) if has_q[t] else alpha
-            slip = readback.ERR * self.slip(start, batch, model, tables[rings[0]][page.type_of[t]].length, wheel) if slips else np.zeros_like(found)
+            slip = readback.ERR * self.slip(start, batch, model, word.length, wheel) if slips else np.zeros_like(found)
             mass = found + slip
             scale = mass.sum((1, 2), dtype=np.float64)
             dead = scale <= 0
@@ -488,32 +488,31 @@ class Reader:
             if trace is not None:
                 trace.append(np.where(dead, -np.inf, np.log2(scale)))
             explained[:, t] = found.sum((1, 2)) > slip.sum((1, 2))
-            alpha = word_move((mass / scale[:, None, None]).astype(np.float32), batch.step, keys, t, copied(readback.Page.canonical(page.words[t]), batch.unit, self.qonly) if self.anchor else readback.Page.canonical(page.words[t]), wheel)
+            alpha = self.after_word(parts, slip, mass, scale, word.ends, batch, keys, t, wheel)
         return total, explained
 
-    def word(self, page, t, alpha, groups, places, keys, batch, tables, arrows, passes, model, wheel, target=None) -> np.ndarray:
+    def word(self, page, t, alpha, groups, places, keys, batch, tables, arrows, passes, model, wheel, target=None) -> list[np.ndarray]:
         """
-        The mass after word t written by the machine (no slip): over (units read, parity) inside the word; under the
-        anchor a q is the jump (no letter, the parity kept), the letters before it from the state, after it from qokar;
-        under qonly "q" a q is also the end of a letter's span (a piece that is q alone, written q: only cells where
-        the line picks qokar give it weight, and there the jump stands still).
+        The mass after word t written by the machine (no slip), one per end class of the word: over (lattice node,
+        parity) inside the word; under the anchor a q is the jump (no letter, the parity kept), the letters before it
+        from the state, after it from qokar; under qonly "q" a q is also the end of a letter's span (a piece that is
+        q alone, written q: only cells where the line picks qokar give it weight, and there the jump stands still).
         """
         parity_of_word = (t - max(s for s in page.line_start if s <= t)) % 2 if batch.unit == "verbose" else 0
-        n = tables[batch.ring(0)][page.type_of[t]].length
-        units = tables[batch.ring(0)][page.type_of[t]].units
+        first = tables[batch.ring(0)][page.type_of[t]]
+        lattice = first.lattice
         layers: dict[tuple[int, int], np.ndarray] = {(0, 0): alpha}
         letter16 = (places == PLACE16)[:, None, :] if batch.trigger == "letter" and batch.e16 == "arrow" else None
         bench = len(SIXTEEN[batch.e16]) if batch.trigger == "pass" else 0
-        for a in range(n):
+        for a in range(first.size):
             for parity in (0, 1):
                 here = layers.get((a, parity))
                 if here is None:
                     continue
-                if self.anchor and batch.unit == "letter" and units[a] == "q":
+                if self.anchor and batch.unit == "letter" and "q" in lattice.after[a]:
+                    after_q = lattice.after[a]["q"]
                     moved = jump(here, target)
-                    layers[(a + 1, parity)] = moved if (a + 1, parity) not in layers else layers[(a + 1, parity)] + moved
-                    if self.qonly != "q":
-                        continue
+                    layers[(after_q, parity)] = moved if (after_q, parity) not in layers else layers[(after_q, parity)] + moved
                 ring = batch.ring(parity_of_word if batch.unit == "verbose" else parity)
                 word = tables[ring][page.type_of[t]]
                 if a not in word.starts:
@@ -525,21 +524,29 @@ class Reader:
                     value = before * weights.reshape(-1).take(cells)[inverse]
                     if arrow is not None:
                         value = arrow_back(value, arrow)
-                    targets = [(b, value)] if passes is None else self.passed(value, passes, b, bench, units)
+                    targets = [(b, value)] if passes is None else self.passed(value, passes, b, bench, lattice)
                     for end, part in targets:
                         moved = step_move(part, batch.step, keys.sense, wheel)
                         slot = (end, 1 - parity if batch.alternating and batch.unit == "letter" else 0)
                         layers[slot] = moved if slot not in layers else layers[slot] + moved
-        out = [layers[(n, p)] for p in (0, 1) if (n, p) in layers]
-        return sum(out) if out else np.zeros_like(alpha)
+        out = []
+        for end in first.ends:
+            arrived = [layers[(node, p)] for node in end.nodes for p in (0, 1) if (node, p) in layers]
+            mass = sum(arrived) if arrived else np.zeros_like(alpha)
+            out.append(mass if end.scale == 1.0 else (mass * end.scale).astype(np.float32))
+        return out
 
     @staticmethod
-    def passed(value: np.ndarray, passes: np.ndarray, b: int, bench: int, units: tuple[str, ...]) -> list[tuple[int, np.ndarray]]:
-        """The e (bench: e e) the beak writes every time it lands on place 16 while it moves: the next units must be them."""
+    def passed(value: np.ndarray, passes: np.ndarray, b: int, bench: int, lattice: readback.Lattice | None) -> list[tuple[int, np.ndarray]]:
+        """
+        The e (bench: e e) the beak writes every time it lands on place 16 while it moves: the next units must be them
+        (a verbose word has no lattice: its one letter is the whole word, nothing follows it).
+        """
         out = []
         for count in np.unique(passes):
-            end = b + int(count) * bench
-            if end > len(units) or any(u != "e" for u in units[b:end]):
+            e = ("e",) * (int(count) * bench)
+            end = (b if not e else None) if lattice is None else lattice.follow(b, e)
+            if end is None:
                 continue
             out.append((end, np.where((passes == count)[None], value, 0)))
         return out
@@ -610,19 +617,20 @@ def decode(page, reader: Reader, wheel: Wheel, machine: Machine, lm: readback.Si
             score = jump_best(score, q_target)
         places = keys.places(t)[0]
         offsets = (places[None, :] - beaks) % NPLACE
-        n = tables[rings[0]][page.type_of[t]].length
-        units = tables[rings[0]][page.type_of[t]].units
+        first = tables[rings[0]][page.type_of[t]]
+        n = first.length
+        lattice = first.lattice
         best = {(0, 0): score}
         trail: dict = {}
         jumped: dict = {}
         verbose_parity = parity_of(page, t, 0, b.unit) if b.unit == "verbose" else 0
-        for a in range(n):
+        for a in range(first.size):
             for parity in (0, 1):
                 if (a, parity) not in best or not np.isfinite(best[(a, parity)]).any():
                     continue
-                if reader.anchor and b.unit == "letter" and units[a] == "q":
+                if reader.anchor and b.unit == "letter" and "q" in lattice.after[a]:
                     moved, source = jump_best_source(best[(a, parity)], q_target)
-                    slot = (a + 1, parity)
+                    slot = (lattice.after[a]["q"], parity)
                     if slot not in best:
                         best[slot] = np.full((NPOS, NPLACE), -np.inf)
                         trail[slot] = np.zeros((4, NPOS, NPLACE), dtype=np.int64)
@@ -631,8 +639,6 @@ def decode(page, reader: Reader, wheel: Wheel, machine: Machine, lm: readback.Si
                     best[slot] = np.where(better, moved, best[slot])
                     trail[slot] = np.where(better[None], np.stack([np.full_like(source, a), np.full_like(source, parity), source, np.broadcast_to(letters_axis, source.shape)]), trail[slot])
                     jumped[slot] |= better
-                    if reader.qonly != "q":
-                        continue
                 ring = b.ring(verbose_parity if b.unit == "verbose" else parity)
                 word = tables[ring][page.type_of[t]]
                 if a not in word.starts:
@@ -655,8 +661,9 @@ def decode(page, reader: Reader, wheel: Wheel, machine: Machine, lm: readback.Si
                         counts = passes[after_arrow, letters_axis]
                         splits = []
                         for count in np.unique(counts):
-                            end = end_unit + int(count) * bench
-                            if end <= len(units) and all(u == "e" for u in units[end_unit:end]):
+                            e = ("e",) * (int(count) * bench)
+                            end = (end_unit if not e else None) if lattice is None else lattice.follow(end_unit, e)
+                            if end is not None:
                                 splits.append((end, counts == count))
                     for end, mask in splits:
                         moved, source = scatter_best(np.where(mask, value, -np.inf), target)
@@ -670,8 +677,12 @@ def decode(page, reader: Reader, wheel: Wheel, machine: Machine, lm: readback.Si
                         best[slot] = np.where(better, moved, best[slot])
                         trail[slot] = np.where(better[None], np.stack([np.full_like(source, a), np.full_like(source, parity), source, previous]), trail[slot])
                         jumped[slot] &= ~better
-        final_slots = [(n, p) for p in (0, 1) if (n, p) in best]
-        final = np.max([best[s] for s in final_slots], 0) if final_slots else np.full((NPOS, NPLACE), -np.inf)
+        ends = []
+        for end in first.ends:
+            slots = [(node, p) for node in end.nodes for p in (0, 1) if (node, p) in best]
+            value = np.max([best[s] for s in slots], 0) if slots else np.full((NPOS, NPLACE), -np.inf)
+            ends.append((end, slots, value if end.scale == 1.0 else value + np.log2(end.scale)))
+        final = readback.best_of([value for _, _, value in ends])
         gain = ((jump_best(score, q_target) if has_q[t] else score)[:, :, None] + lm.bigram[None]).max(1)
         letters_lost = 1 if b.unit == "verbose" else max(1, round(n * (1 - readback.FOREIGN)))
         if b.step == "letter" and b.unit == "verbose":
@@ -679,15 +690,15 @@ def decode(page, reader: Reader, wheel: Wheel, machine: Machine, lm: readback.Si
         else:
             slip = np.roll(gain, b.sense * {"one": letters_lost, "quarter": NPLACE * letters_lost}.get(b.step, 0), 0)
         slip = slip + np.log2(readback.ERR)
-        written = copied(readback.Page.canonical(page.words[t]), b.unit, reader.qonly) if reader.anchor else readback.Page.canonical(page.words[t])
         if not np.isfinite(final).any() and not np.isfinite(slip).any():
             out.append(None)
             continue
         if final.max() < slip.max():
             out.append(None)
-            score = single_word_move(slip, b.step, keys, t, written, wheel)
+            score = readback.best_of([single_word_move(reader, slip if end.share == 1.0 else slip + np.log2(end.share), b, keys, t, end.reading, wheel) for end, _, _ in ends])
             continue
-        slot = max(final_slots, key=lambda s: best[s].max())
+        top, slots, _ = max(ends, key=lambda e: e[2].max())
+        slot = max(slots, key=lambda s: best[s].max())
         sigma, letter = np.unravel_index(int(best[slot].argmax()), best[slot].shape)
         letters = []
         position, parity = slot
@@ -697,12 +708,12 @@ def decode(page, reader: Reader, wheel: Wheel, machine: Machine, lm: readback.Si
             a, p, src, prev = trail[(position, parity)][:, sigma, letter]
             position, parity, sigma, letter = int(a), int(p), int(src), int(prev)
         out.append((letters[0] if letters else ()) if b.unit == "verbose" else tuple(reversed(letters)))
-        score = single_word_move(final, b.step, keys, t, written, wheel)
+        score = readback.best_of([single_word_move(reader, value, b, keys, t, end.reading, wheel) for end, _, value in ends])
     return out
 
 
-def single_word_move(score: np.ndarray, step: str, keys: Keys, t: int, written: tuple[str, ...], wheel: Wheel) -> np.ndarray:
-    return word_move(score[None], step, keys, t, written, wheel)[0]
+def single_word_move(reader: Reader, score: np.ndarray, batch: Batch, keys: Keys, t: int, reading: tuple[str, ...], wheel: Wheel) -> np.ndarray:
+    return reader.word_end(score[None], batch, keys, t, reading, wheel)[0]
 
 
 PLANTS = {
@@ -759,12 +770,13 @@ class Truth:
     plain: list
 
 
-def plant(page: readback.Page, world: readback.World, machine: Machine, rng: random.Random, skip: int = 2000, anchor: bool = False, qonly: str | None = None) -> tuple[readback.Page, Truth]:
+def plant(page: readback.Page, world: readback.World, machine: Machine, rng: random.Random, skip: int = 2000, anchor: bool = False, qonly: str | None = None, readings: str = "legacy") -> tuple[readback.Page, Truth]:
     """
     A plant in the manuscript's shape (gr.make_text): Latin held out of the model across the words, every cipher
     word cut where it reaches the length of f66r's word in its place (letter unit; verbose writes a word a
     letter), f66r's lines under the plant's own column of signs, F 0.1 foreign units and 4 % local slips;
-    anchor: q by the jump wherever f66r has a word with q (write), a piece that is q alone as qonly says.
+    anchor: q by the jump wherever f66r has a word with q (write), a piece that is q alone as qonly says;
+    readings all: the words as the manuscript shows them (readback.drawn_lines: benches with every order).
 
     Raises:
         ValueError: Under qonly, an empty word (the manuscript has none; the scribe never writes nothing).
@@ -783,10 +795,15 @@ def plant(page: readback.Page, world: readback.World, machine: Machine, rng: ran
         written = write(column, wheel, machine, plain, scribe, lengths=lengths, grouped=grouped, anchor=anchor, qonly=qonly)
     if qonly is not None and not all(written):
         raise ValueError(f"{machine.describe()}: {sum(1 for word in written if not word)} empty words under qonly {qonly}")
-    return column.with_lines(readback.laid_out(written, column)), Truth(machine, grouped)
+    return column.with_lines(lined(written, column, readings)), Truth(machine, grouped)
 
 
-def make_text(name: str, space: str, page: readback.Page, world: readback.World) -> tuple[readback.Page, Truth | None]:
+def lined(written: list[tuple[str, ...]], column: readback.Page, readings: str) -> list[list[frozenset]]:
+    """The written words on the page's lines: legacy each as written (one reading), all as the manuscript shows them."""
+    return readback.drawn_lines(written, column) if readings == "all" else readback.laid_out(written, column)
+
+
+def make_text(name: str, space: str, page: readback.Page, world: readback.World, readings: str = "legacy") -> tuple[readback.Page, Truth | None]:
     """
     f66r, Timm's self-citation on its lines (five seeds: the floor is the largest), or a full plant.
 
@@ -796,11 +813,11 @@ def make_text(name: str, space: str, page: readback.Page, world: readback.World)
     if name == "manuscript":
         return page, None
     if name in TIMMS:
-        return page.with_lines(readback.timm_lines(page, random.Random(SEED + TIMMS[name]))), None
+        return page.with_lines(readback.timm_lines(page, random.Random(SEED + TIMMS[name]), readings)), None
     plants = PLANTS[SUBSPACES.get(space, space)]
     if name not in plants:
         raise ValueError(f"unknown text {name!r} in space {space}")
-    return plant(page, world, plants[name], random.Random(SEED + sum(map(ord, name))), anchor=space in SUBSPACES)
+    return plant(page, world, plants[name], random.Random(SEED + sum(map(ord, name))), anchor=space in SUBSPACES, readings=readings)
 
 
 def block_key(batch: Batch) -> tuple:
@@ -984,8 +1001,19 @@ class DealtWheels:
         return self.wheel(self.draws(batch, k)[k - 1])
 
 
-def control_box() -> control.Control:
-    return control.Control("geo_readback2", RULE, measure, seed=SEED, script=__file__)
+def control_box(readings: str = "legacy") -> control.Control:
+    """The registration of a run: geo_readback2's RULE, under --readings all with READINGS_CHANGES (a new registration)."""
+    return control.Control("geo_readback2", rule_of(readings), measure, seed=SEED, script=__file__)
+
+
+def rule_of(readings: str) -> control.Rule:
+    """
+    Raises:
+        ValueError: An unknown reading of the words.
+    """
+    if readings not in readback.READINGS:
+        raise ValueError(f"readings are one of {readback.READINGS}, not {readings!r}")
+    return RULE if readings == "legacy" else dataclasses.replace(RULE, changes=RULE.changes + "\n" + READINGS_CHANGES)
 
 
 def encode(values: np.ndarray, dtype=np.float32) -> str:
@@ -1017,15 +1045,15 @@ def run(args: argparse.Namespace) -> None:
     (float32) and read shares (0-255) into the checkpoint, with the shard's best machines under every language.
     """
     page = readback.Page.of_f66r()
-    box = control_box()
+    box = control_box(args.readings)
     print(box.header(sources.banner(*page.provenance)))
     world = readback.World.build()
-    text, _ = make_text(args.text, args.space, page, world)
+    text, _ = make_text(args.text, args.space, page, world, args.readings)
     batches = shard_batches(args.space, args.shard, args.shards, args.limit)
     machines = shard_machines(args.space, batches)
     size = len(machines)
     path = Path(args.checkpoint) if args.checkpoint else None
-    record = load(path, box.sha, args.job) or {"space": args.space, "text": args.text, "shard": args.shard, "shards": args.shards, "limit": args.limit, "batches": list(batches), "registration": box.sha, "sources": box.registration["sources"], "searches": {}}
+    record = load(path, box.sha, args.job) or {"space": args.space, "text": args.text, "shard": args.shard, "shards": args.shards, "limit": args.limit, "batches": list(batches), "registration": box.sha, "sources": box.registration["sources"], "readings": args.readings, "searches": {}}
     state: dict[str, dict] = {}
     for name, got in record["searches"].items():
         state[name] = {"scores": decode_array(got["scores"]), "read": decode_array(got["read"], np.uint8) / 255, "done": got["done"], "seconds": got["seconds"], "languages": got.get("languages")}
@@ -1037,7 +1065,7 @@ def run(args: argparse.Namespace) -> None:
 
     done = sum(s["done"] for s in state.values())
     progress = report.Progress(report.job_name(path), total=len(args.searches) * len(batches), part=args.space, unit="batch", done=done, checkpoint=checkpoint)
-    reader = Reader(world, args.tol, anchor=args.space in SUBSPACES)
+    reader = Reader(world, args.tol, anchor=args.space in SUBSPACES, readings=args.readings)
     real = Wheel(world.real)
     dealt = DealtWheels(real)
     for search_name in args.searches:
@@ -1102,7 +1130,7 @@ def power(args: argparse.Namespace) -> None:
         ValueError: --qonly outside the anchor (without it no q is dropped, nothing to say).
     """
     page = readback.Page.of_f66r()
-    box = control_box()
+    box = control_box(args.readings)
     print(box.header(sources.banner(*page.provenance)))
     world = readback.World.build()
     anchor = args.space in SUBSPACES
@@ -1112,7 +1140,7 @@ def power(args: argparse.Namespace) -> None:
     classes = power_classes(args.space)
     mine = power_slice(args.space, args.shard, args.shards)
     path = Path(args.checkpoint) if args.checkpoint else None
-    record = load(path, box.sha, args.job) or {"space": args.space, "mode": "power", "shard": args.shard, "shards": args.shards, "registration": box.sha, "sources": box.registration["sources"], "plants": []} | ({} if qonly is None else {"qonly": qonly})
+    record = load(path, box.sha, args.job) or {"space": args.space, "mode": "power", "shard": args.shard, "shards": args.shards, "registration": box.sha, "sources": box.registration["sources"], "readings": args.readings, "plants": []} | ({} if qonly is None else {"qonly": qonly})
     if record.get("qonly") != qonly:
         raise ValueError(f"{path}: a checkpoint of qonly {record.get('qonly')}, not {qonly}")
 
@@ -1122,7 +1150,7 @@ def power(args: argparse.Namespace) -> None:
 
     todo = [(c, r) for c in mine for r in range(POWER_REPLICATES)][: args.limit or None]
     progress = report.Progress(report.job_name(path), total=len(todo), part="power", unit="plant", done=len(record["plants"]), checkpoint=checkpoint)
-    reader = Reader(world, args.tol, anchor=anchor, qonly=qonly)
+    reader = Reader(world, args.tol, anchor=anchor, qonly=qonly, readings=args.readings)
     real = Wheel(world.real)
     draws = PLANT_DRAWS[0][1]
     dealt = DealtWheels(real, keep=2 * draws)
@@ -1133,7 +1161,7 @@ def power(args: argparse.Namespace) -> None:
         batch = rng.choice(members)
         member = rng.choice(space_members(args.space, batch.geometry))
         machine = Machine(batch, member)
-        text, truth = plant(page, world, machine, rng, skip=2000 + 9000 * (r + 1) + 37 * c, anchor=anchor, qonly=qonly)
+        text, truth = plant(page, world, machine, rng, skip=2000 + 9000 * (r + 1) + 37 * c, anchor=anchor, qonly=qonly, readings=args.readings)
         started = time.time()
         nulls = [dealt.draw(batch, k) for k in range(1, draws + 1)] if anchor else fixed
         own, explained = reader.run(text, real, batch, [member])
@@ -1494,6 +1522,20 @@ f66r: mine, as in wave 1, inside the nulls in both spaces (excess < 0): "no" for
   in half), sigma_i in the band only with the i count from the state (2b, i:state), the edge >= 0.15 only with
   steps that carry the beak across the word."""
 
+READINGS_CHANGES = """\
+T135, 30 Oct (the analysis of the VM, docs/distributed/vm/vm1_rozbor.md), a registration of its own before any run
+  under it: --readings all reads every reading of a word (the canon: alternatives by occurrence), not its first
+  canonical one (legacy, as the waves ran: the shortest, then the first in order; a bench always eet, sh always
+  d e e; 85 of f66r's 287 words have more than one reading). The letter unit walks the word's readings folded into
+  one automaton (readback.Lattice), every path weighted by the book units of its readings: log2 P(word | machine) /
+  P(word | book units) with both sides summed over the readings (the order inside a bench and the sign of sh are
+  not seen); verbose the same weighted mean in place of the best reading; a word step (wave 3: the count) moves
+  the beak per end class of the readings; decode takes the best reading and path. The texts the search writes
+  (plants, Timm) are drawn as the manuscript shows them (readback.drawn: e + X + e together, X in k t p f s r d y,
+  a bench with probability 0.5, read in every order). legacy reads words of one reading bit for bit as all.
+  Predicted: the controls pass as under legacy; a plant whose machine writes benches in other orders than the
+  canonical one reads better (excess, read back) than under legacy; f66r: no prediction (the question)."""
+
 RULE = control.Rule(
     holds="candidate >= 1",
     checks=(
@@ -1699,6 +1741,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--nulls", type=int, default=10, help="beside: dealt wheels")
     p.add_argument("--tol", type=float, default=search_result.TOL)
     p.add_argument("--qonly", choices=QONLY, default=None, help="power under the anchor: a piece that is q alone written as q or as the next piece (none: as phase A2 ran, nothing)")
+    p.add_argument("--readings", choices=readback.READINGS, default="all", help="run, power: every reading of a word (all, T135) or its first canonical one (legacy: waves 1-3 as they ran)")
     p.add_argument("--checkpoint", default=None)
     p.add_argument("--job", default=None)
     p.add_argument("--out", default="geo_readback2_controls_jobs.txt")

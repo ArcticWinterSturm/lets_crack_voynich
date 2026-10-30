@@ -42,6 +42,7 @@ from box.score import search_result
 from box import control
 from box import sources
 from box.score import floor
+from geo_readback2_floor import readings_of
 from geo_readback2_floor import twin_report
 
 QONLY_CHANGES = """\
@@ -121,12 +122,14 @@ def space_of() -> floor.Space:
 def merge(args: argparse.Namespace) -> None:
     """Timm's floor, the full plants (with the distinction), f66r, the power and told-apart table, the winner's structure, the eyes."""
     page = readback.Page.of_f66r()
-    box = control.Control("geo_readback3_floor" + ("" if g3.SPACE == "3aq" else f" {g3.SPACE}"), RULE, g3.measure, seed=g3.SEED, script=__file__)
+    readings = readings_of(args.files)
+    rule = RULE if readings == "legacy" else dataclasses.replace(RULE, changes=RULE.changes + "\n" + g2.READINGS_CHANGES)
+    box = control.Control("geo_readback3_floor" + ("" if g3.SPACE == "3aq" else f" {g3.SPACE}"), rule, g3.measure, seed=g3.SEED, script=__file__)
     searches, power_plants = index_files(args.files)
     print(box.header(sources.banner(*page.provenance) + f"\nwave 3 checkpoints: {len(args.files)} files, the runs and the power each under one geo_readback3 registration; {len(g3.space_batches())} batches, {g3.space_size()} machines; floor margin {g3.MARGIN} bits; limit {args.limit or 'none'}"))
     print(g2.MEANING + "\n")
     world = readback.World.build()
-    reader = g3.Reader3(world, args.tol, anchor=True)
+    reader = g3.Reader3(world, args.tol, anchor=True, readings=readings)
     real = g3.Wheel3(world.real)
     dealt = g3.DealtWheels(real)
     space = space_of()
@@ -138,7 +141,7 @@ def merge(args: argparse.Namespace) -> None:
         if found is None:
             continue
         floor.require_finite(g3.SPACE, name, found, timm_floor)
-        text, truth = g3.make_text(name, page, world)
+        text, truth = g3.make_text(name, page, world, readings)
         back = latin17.letters_back(g3.decode(text, reader, real, machine), truth.plain)
         apart = g3.distinction(reader, text, real, dealt, machine)
         row = box.candidate(name, name, (found, machine, timm_floor, back, apart["gap"]))

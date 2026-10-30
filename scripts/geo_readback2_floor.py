@@ -184,6 +184,27 @@ def space_of(space: str) -> floor.Space:
     )
 
 
+def readings_of(paths: list[str]) -> str:
+    """
+    The reading of the words the checkpoints were read under (T135: legacy where a checkpoint does not say, the
+    waves before it), read one file at a time.
+
+    Raises:
+        ValueError: Checkpoints read under more than one reading.
+    """
+    found: dict[str, str] = {}
+    for path in paths:
+        found.setdefault(json.loads(Path(path).read_text()).get("readings", "legacy"), path)
+    if len(found) > 1:
+        raise ValueError(f"checkpoints read under {len(found)} readings of the words: {', '.join(f'{k} ({p})' for k, p in found.items())}")
+    return next(iter(found), "legacy")
+
+
+def rule_of(readings: str) -> control.Rule:
+    """The floor's registration: RULE, under readings all with geo_readback2's READINGS_CHANGES."""
+    return RULE if readings == "legacy" else dataclasses.replace(RULE, changes=RULE.changes + "\n" + g2.READINGS_CHANGES)
+
+
 def index_files(paths: list[str], verdict: str = "2aq") -> tuple[dict, dict, dict, dict | None]:
     """
     The checkpoints by kind: searches {(space, text): {search: {shard: path}}}, power and sieve records, beside.
@@ -251,13 +272,14 @@ def merge(args: argparse.Namespace) -> None:
     """
     page = readback.Page.of_f66r()
     entered = args.space in machine_spaces.SPACE_INPUT
-    box = control.Control("geo_readback2_floor" + (f" {args.space}" if entered else ""), RULE, measure, seed=g2.SEED, script=__file__)
+    readings = readings_of(args.files)
+    box = control.Control("geo_readback2_floor" + (f" {args.space}" if entered else ""), rule_of(readings), measure, seed=g2.SEED, script=__file__)
     searches, power_records, sieve_records, beside_record = index_files(args.files, args.space)
     sizes = f"{args.space} {space_size(args.space)} (the letter on ring 4)" if entered else f"2a {space_size('2a')}, 2b {space_size('2b')}, 2aq {space_size('2aq')}"
     print(box.header(sources.banner(*page.provenance) + f"\nwave 2 checkpoints: {len(args.files)} files, phase A and phases B / C each under one geo_readback2 registration; machines {sizes}; floor margin {MARGIN} bits; limit {args.limit or 'none'}"))
     print(MEANING + "\n")
     world = readback.World.build()
-    reader = Reader(world, args.tol, anchor=True)
+    reader = Reader(world, args.tol, anchor=True, readings=readings)
     real = Wheel(world.real)
     dealt = g2.DealtWheels(real)
     floors, timm_null = {}, {}
@@ -296,7 +318,7 @@ def merge(args: argparse.Namespace) -> None:
             if found is None:
                 continue
             floor.require_finite(space, name, found, floor_used)
-            text, truth = make_text(name, space, page, world)
+            text, truth = make_text(name, space, page, world, readings)
             back = latin17.letters_back(g2.decode(text, reader, real, machine), truth.plain)
             row = box.candidate(name, name, (found, machine, floor_used, space, back))
             null_max.append(row.values["null G max wheel"])

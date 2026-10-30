@@ -308,10 +308,23 @@ def moved(page: readback.Page, batch: machine_spaces.Batch) -> readback.Page:
 
 
 class Reader3(g2.Reader):
-    """Wave 2's reader; a count batch reads its page with the turns folded in and slips with no move inside the word."""
+    """
+    Wave 2's reader; a count batch slips with no move inside the word. legacy: the page read with the turns of the
+    words' first canonical readings folded in (as wave 3 ran); all: the turn after every end class of a word, as
+    that class reads (T135; the same turn where a reset does not follow, and a reset forgets the beak either way).
+    """
 
     def run(self, page, wheel, batch, members, *args, **kwargs):
-        return super().run(moved(page, batch), wheel, batch, members, *args, **kwargs)
+        return super().run(moved(page, batch) if self.readings == "legacy" else page, wheel, batch, members, *args, **kwargs)
+
+    def ends_moved(self, batch) -> bool:
+        return super().ends_moved(batch) or (self.readings != "legacy" and counts(batch))
+
+    def word_end(self, mass, batch, keys, t, reading, wheel):
+        mass = super().word_end(mass, batch, keys, t, reading, wheel)
+        if self.readings == "legacy" or not counts(batch):
+            return mass
+        return np.roll(mass, move_of(batch, reading), axis=1)
 
     def slip(self, alpha, batch, model, units, wheel):
         if not isinstance(batch, Batch3):
@@ -320,7 +333,12 @@ class Reader3(g2.Reader):
 
 
 def decode(page, reader: g2.Reader, wheel: machine_spaces.Wheel, machine: machine_spaces.Machine, lm=None) -> list:
-    return g2.decode(moved(page, machine.batch), reader, wheel, machine, lm)
+    return g2.decode(moved(page, machine.batch) if reader.readings == "legacy" else page, reader, wheel, machine, lm)
+
+
+def counts(batch: machine_spaces.Batch) -> bool:
+    """A batch whose scribe turns the wheel by a count he wrote."""
+    return isinstance(batch, Batch3) and batch.step != "none"
 
 
 def write(page, wheel: machine_spaces.Wheel, machine: machine_spaces.Machine, plain, scribe=lambda word: word, lengths=None, grouped=None, pieces_log=None, beaks=None, anchor: bool = False, qonly: str | None = None) -> list[tuple[str, ...]]:
@@ -392,12 +410,12 @@ def write(page, wheel: machine_spaces.Wheel, machine: machine_spaces.Machine, pl
     return out
 
 
-def plant(page: readback.Page, world: readback.World, machine: machine_spaces.Machine, rng: random.Random, skip: int = 2000, wheel: machine_spaces.Wheel | None = None, log: dict | None = None, qonly: str | None = None) -> tuple[readback.Page, g2.Truth]:
+def plant(page: readback.Page, world: readback.World, machine: machine_spaces.Machine, rng: random.Random, skip: int = 2000, wheel: machine_spaces.Wheel | None = None, log: dict | None = None, qonly: str | None = None, readings: str = "legacy") -> tuple[readback.Page, g2.Truth]:
     """
     geo_readback2.plant under the anchor with the count step's writer: Latin across the words cut at f66r's word
     lengths (verbose: a word a letter), the plant's own column of signs, F 0.1 foreign units, 4 % local slips that
-    never make a q; q a jump where f66r has a word with q, a piece that is q alone as qonly says. log gets the
-    pieces and the beaks.
+    never make a q; q a jump where f66r has a word with q, a piece that is q alone as qonly says; readings all: the
+    words as the manuscript shows them (geo_readback2.lined). log gets the pieces and the beaks.
 
     Raises:
         ValueError: Under qonly, an empty word (the manuscript has none; the scribe never writes nothing).
@@ -420,7 +438,7 @@ def plant(page: readback.Page, world: readback.World, machine: machine_spaces.Ma
         raise ValueError(f"{machine.describe()}: {sum(1 for word in written if not word)} empty words under qonly {qonly}")
     if log is not None:
         log |= {"pieces": pieces, "beaks": beaks, "written": written}
-    return column.with_lines(readback.laid_out(written, column)), g2.Truth(machine, grouped)
+    return column.with_lines(g2.lined(written, column, readings)), g2.Truth(machine, grouped)
 
 
 @functools.cache
@@ -630,7 +648,7 @@ def texts() -> tuple[str, ...]:
     return (*PLANTS, *TIMMS, "manuscript")
 
 
-def make_text(name: str, page: readback.Page, world: readback.World) -> tuple[readback.Page, g2.Truth | None]:
+def make_text(name: str, page: readback.Page, world: readback.World, readings: str = "legacy") -> tuple[readback.Page, g2.Truth | None]:
     """
     f66r and Timm's five seeds as in 2aq (the same texts, geo_readback2.make_text), or a full plant of 3aq.
 
@@ -638,10 +656,10 @@ def make_text(name: str, page: readback.Page, world: readback.World) -> tuple[re
         ValueError: An unknown text.
     """
     if name == "manuscript" or name in TIMMS:
-        return g2.make_text(name, BASE, page, world)
+        return g2.make_text(name, BASE, page, world, readings)
     if name not in PLANTS:
         raise ValueError(f"unknown text {name!r}")
-    return plant(page, world, PLANTS[name], random.Random(SEED + sum(map(ord, name))))
+    return plant(page, world, PLANTS[name], random.Random(SEED + sum(map(ord, name))), readings=readings)
 
 
 class DealtWheels(g2.DealtWheels):
@@ -695,21 +713,25 @@ def language_top(reader: Reader3, page, wheel_of, machines: np.ndarray, scores: 
     return out
 
 
-def control_box() -> control.Control:
-    return control.Control("geo_readback3", RULE, measure, seed=SEED, script=__file__)
+def control_box(readings: str = "legacy") -> control.Control:
+    """The registration of a run: geo_readback3's RULE, under --readings all with geo_readback2's READINGS_CHANGES."""
+    if readings not in readback.READINGS:
+        raise ValueError(f"readings are one of {readback.READINGS}, not {readings!r}")
+    rule = RULE if readings == "legacy" else dataclasses.replace(RULE, changes=RULE.changes + "\n" + g2.READINGS_CHANGES)
+    return control.Control("geo_readback3", rule, measure, seed=SEED, script=__file__)
 
 
 def run(args: argparse.Namespace) -> None:
     """A pool piece: some searches of one text over a part of 3aq's batches, under the anchor (as geo_readback2.run)."""
     page = readback.Page.of_f66r()
-    box = control_box()
+    box = control_box(args.readings)
     print(box.header(sources.banner(*page.provenance)))
     world = readback.World.build()
-    text, _ = make_text(args.text, page, world)
+    text, _ = make_text(args.text, page, world, args.readings)
     batches = assignment(args.shards, args.limit)[args.shard]
     machines = shard_machines(batches)
     path = Path(args.checkpoint) if args.checkpoint else None
-    record = g2.load(path, box.sha, args.job) or {"space": SPACE, "text": args.text, "shard": args.shard, "shards": args.shards, "limit": args.limit, "batches": list(batches), "registration": box.sha, "sources": box.registration["sources"], "searches": {}}
+    record = g2.load(path, box.sha, args.job) or {"space": SPACE, "text": args.text, "shard": args.shard, "shards": args.shards, "limit": args.limit, "batches": list(batches), "registration": box.sha, "sources": box.registration["sources"], "readings": args.readings, "searches": {}}
     state: dict[str, dict] = {}
     for name, got in record["searches"].items():
         state[name] = {"scores": g2.decode_array(got["scores"]), "read": g2.decode_array(got["read"], np.uint8) / 255, "done": got["done"], "seconds": got["seconds"], "languages": got.get("languages")}
@@ -721,7 +743,7 @@ def run(args: argparse.Namespace) -> None:
 
     done = sum(s["done"] for s in state.values())
     progress = report.Progress(report.job_name(path), total=len(args.searches) * len(batches), part=SPACE, unit="batch", done=done, checkpoint=checkpoint)
-    reader = Reader3(world, args.tol, anchor=True)
+    reader = Reader3(world, args.tol, anchor=True, readings=args.readings)
     real = Wheel3(world.real)
     dealt = DealtWheels(real)
     for search_name in args.searches:
@@ -776,14 +798,14 @@ def power(args: argparse.Namespace) -> None:
     and texts for both).
     """
     page = readback.Page.of_f66r()
-    box = control_box()
+    box = control_box(args.readings)
     print(box.header(sources.banner(*page.provenance)))
     world = readback.World.build()
     qonly = getattr(args, "qonly", None)
     classes = power_classes()
     lo, hi = len(classes) * args.shard // args.shards, len(classes) * (args.shard + 1) // args.shards
     path = Path(args.checkpoint) if args.checkpoint else None
-    record = g2.load(path, box.sha, args.job) or {"space": SPACE, "mode": "power", "shard": args.shard, "shards": args.shards, "registration": box.sha, "sources": box.registration["sources"], "plants": []} | ({} if qonly is None else {"qonly": qonly})
+    record = g2.load(path, box.sha, args.job) or {"space": SPACE, "mode": "power", "shard": args.shard, "shards": args.shards, "registration": box.sha, "sources": box.registration["sources"], "readings": args.readings, "plants": []} | ({} if qonly is None else {"qonly": qonly})
     if record.get("qonly") != qonly:
         raise ValueError(f"{path}: a checkpoint of qonly {record.get('qonly')}, not {qonly}")
 
@@ -793,14 +815,14 @@ def power(args: argparse.Namespace) -> None:
 
     todo = [(c, r) for c in range(lo, hi) for r in range(POWER_REPLICATES)][: args.limit or None]
     progress = report.Progress(report.job_name(path), total=len(todo), part="power", unit="plant", done=len(record["plants"]), checkpoint=checkpoint)
-    reader = Reader3(world, args.tol, anchor=True, qonly=qonly)
+    reader = Reader3(world, args.tol, anchor=True, qonly=qonly, readings=args.readings)
     real = Wheel3(world.real)
     dealt = DealtWheels(real)
     for c, r in todo[len(record["plants"]) :]:
         rng = random.Random(f"{SEED} power {c} {r}" if SPACE == "3aq" else f"{SEED} power {SPACE} {c} {r}")
         batch = rng.choice([b for b in space_batches() if power_class(b) == classes[c]])
         machine = machine_spaces.Machine(batch, rng.choice(space_members(batch.geometry)))
-        text, truth = plant(page, world, machine, rng, skip=2000 + 9000 * (r + 1) + 37 * c, wheel=real, qonly=qonly)
+        text, truth = plant(page, world, machine, rng, skip=2000 + 9000 * (r + 1) + 37 * c, wheel=real, qonly=qonly, readings=args.readings)
         started = time.time()
         apart = distinction(reader, text, real, dealt, machine)
         own, explained = reader.run(text, real, batch, [machine.member])
@@ -1067,6 +1089,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--limit", type=int, default=0, help="run: the first LIMIT batches only; power: the first LIMIT plants of the part (0: all)")
     p.add_argument("--tol", type=float, default=search_result.TOL)
     p.add_argument("--qonly", choices=g2.QONLY, default=None, help="power: a piece that is q alone written as q or as the next piece (none: as geo_readback3b ran, nothing)")
+    p.add_argument("--readings", choices=readback.READINGS, default="all", help="run, power: every reading of a word (all, T135) or its first canonical one (legacy: wave 3 as it ran)")
     p.add_argument("--checkpoint", default=None)
     p.add_argument("--job", default=None)
     p.add_argument("--out", default="geo_readback3b_controls_jobs.txt")

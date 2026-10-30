@@ -50,6 +50,9 @@ LANG_CHARACTERS = 3_000_000
 LANG_TOP = 10
 READ_TOP = 20
 UNITS_IN = ("letter", "verbose")
+READINGS = ("legacy", "all")
+BENCH_SHARE = 0.5
+BENCH_SIGNS = frozenset("ktpf") | frozenset(sources.CANON.sh_letters)
 SHAPES = ("thread", "ruler", "beak")
 PIECES = ("whole", "before", "after", "glyph")
 STEPS = (
@@ -427,8 +430,8 @@ def language_pass(
         places = (int(origin[t]) + m.direction * np.arange(NPLACE)) % NPLACE
         cells = (beaks * NPLACE + (places[None, :] - beaks) % NPLACE).reshape(-1)
         word = spans[page.type_of[t]]
-        layers: list[np.ndarray | None] = [alpha] + [None] * word.length
-        for a in range(word.length):
+        layers: list[np.ndarray | None] = [alpha] + [None] * (word.size - 1)
+        for a in range(word.size):
             if layers[a] is None or a not in word.starts:
                 continue
             before = layers[a] @ models.bigram
@@ -441,11 +444,8 @@ def language_pass(
                     table,
                 )
                 layers[end] = moved if layers[end] is None else layers[end] + moved
-        found = (
-            layers[word.length]
-            if layers[word.length] is not None
-            else np.zeros_like(alpha)
-        )
+        parts = ended(layers, word.ends, alpha)
+        found = parts[0] if len(parts) == 1 else sum(parts[1:], parts[0])
         slip = np.zeros_like(alpha)
         for k, share in lengths:
             letters = alpha @ models.power(k)
@@ -459,8 +459,19 @@ def language_pass(
         scale = mass.sum((1, 2), dtype=np.float64)
         total += np.log2(scale)
         alpha = (mass / scale[:, None, None]).astype(np.float32)
-        if b.step in WORD_STEPS:
-            written = Page.canonical(page.words[t])
+        if b.step in WORD_STEPS and b.step != "wordlast" and len(parts) > 1:
+            alpha = sum(
+                np.roll(
+                    ((part + end.share * ERR * slip) / scale[:, None, None]).astype(
+                        np.float32
+                    ),
+                    m.sense * word_move(b.step, end.reading, 0, table),
+                    1,
+                )
+                for part, end in zip(parts, word.ends)
+            )
+        elif b.step in WORD_STEPS:
+            written = word.ends[0].reading
             if b.step == "wordlast":
                 alpha = np.take_along_axis(
                     alpha,
@@ -522,12 +533,18 @@ class Reader:
     """Reads pages back with every machine: the span tables per (wheel, shape, piece) and the batched forward pass."""
 
     def __init__(
-        self, world: World, tol: float, progress: Progress, foreign: float = FOREIGN
+        self,
+        world: World,
+        tol: float,
+        progress: Progress,
+        foreign: float = FOREIGN,
+        readings: str = "legacy",
     ) -> None:
         self.world = world
         self.tol = tol
         self.foreign = foreign
         self.progress = progress
+        self.readings = readings
         self._languages: LanguageModels | None = None
         self.ratio: dict[tuple, float] = {}
 
@@ -565,9 +582,8 @@ class Reader:
             alpha = keys.apply(alpha, t)
             cells = keys.cells(t)
             word = spans[page.type_of[t]]
-            n = word.length
-            layers: list[np.ndarray | None] = [alpha] + [None] * n
-            for a in range(n):
+            layers: list[np.ndarray | None] = [alpha] + [None] * (word.size - 1)
+            for a in range(word.size):
                 if layers[a] is None or a not in word.starts:
                     continue
                 before = layers[a] @ lm.p_bigram
@@ -580,19 +596,35 @@ class Reader:
                         table=table,
                     )
                     layers[b] = moved if layers[b] is None else layers[b] + moved
-            found = layers[n] if layers[n] is not None else np.zeros_like(alpha)
-            slip = ERR * self.slip(alpha, batch, keys.sense, n, table)
+            parts = ended(layers, word.ends, alpha)
+            found = parts[0] if len(parts) == 1 else sum(parts[1:], parts[0])
+            slip = ERR * self.slip(alpha, batch, keys.sense, word.length, table)
             mass = found + slip
             scale = mass.sum((1, 2), dtype=np.float64)
             total += np.log2(scale)
             explained[:, t] = found.sum((1, 2)) > slip.sum((1, 2))
-            alpha = word_shifted(
-                (mass / scale[:, None, None]).astype(np.float32),
-                batch.step,
-                keys,
-                t,
-                page.canonical(page.words[t]),
-                table,
+            if len(parts) == 1 or batch.step not in WORD_STEPS:
+                alpha = word_shifted(
+                    (mass / scale[:, None, None]).astype(np.float32),
+                    batch.step,
+                    keys,
+                    t,
+                    word.ends[0].reading,
+                    table,
+                )
+                continue
+            alpha = sum(
+                word_shifted(
+                    ((part + end.share * slip) / scale[:, None, None]).astype(
+                        np.float32
+                    ),
+                    batch.step,
+                    keys,
+                    t,
+                    end.reading,
+                    table,
+                )
+                for part, end in zip(parts, word.ends)
             )
         return total, explained
 
@@ -622,7 +654,7 @@ class Reader:
         self, page: Page, table: WheelTable, batch: Batch
     ) -> list[WordSpans]:
         """For every word type of the page: the spans of its units and, for each, the weight of every cell (beak, offset)."""
-        key = (batch.unit, batch.shape, batch.piece, self.tol, self.foreign)
+        key = (batch.unit, batch.shape, batch.piece, self.tol, self.foreign, self.readings)
         if key not in table.spans:
             table.spans.clear()
             self.ratio.clear()
@@ -634,21 +666,9 @@ class Reader:
         return [known[readings] for readings in page.types]
 
     def word_spans(self, readings: frozenset, cells: Cells, unit: str) -> WordSpans:
-        units = Page.canonical(readings)
-        if unit == "verbose":
-            vector = np.max(
-                [cells.weights(reading, self.span_ratio) for reading in readings], 0
-            )
-            return WordSpans(
-                len(units), {0: [(len(units), vector)]} if vector.any() else {}
-            )
-        starts: dict[int, list] = {}
-        for a in range(len(units)):
-            for b in range(a + 1, min(len(units), a + cells.longest_span) + 1):
-                vector = cells.weights(units[a:b], self.span_ratio)
-                if vector.any():
-                    starts.setdefault(a, []).append((b, vector))
-        return WordSpans(len(units), starts)
+        return word_spans(
+            readings, cells, unit, self.readings, self.span_ratio, self.world.units
+        )
 
     def span_ratio(self, span: tuple[str, ...], core: tuple[str, ...]) -> float:
         """P(span | the scribe wrote core with foreign units) / P(span | book units), cached."""
@@ -749,10 +769,233 @@ def with_foreign(
     return row[m]
 
 
+@dataclass(frozen=True)
+class WordEnd:
+    """
+    One way a word ends: the lattice nodes where its readings of one end class stop, the reading the word steps
+    take for them (every reading of the class moves the beak alike), the share of the book's mass of the word's
+    readings the class holds (a slip's mass goes to the classes by it) and the factor that turns the mass the
+    lattice brings to its nodes into log2 P(word | machine) / P(word | book units) terms (1 for one reading).
+    """
+
+    nodes: tuple[int, ...]
+    reading: tuple[str, ...]
+    share: float = 1.0
+    scale: float = 1.0
+
+
+@dataclass(frozen=True)
+class Lattice:
+    """
+    The readings of a word as one automaton (T135; the canon: alternatives by occurrence, the word takes the
+    reading the wheel composes): node 0 the start, the nodes in topological order, after[node] = {unit: node};
+    readings that share a prefix or a suffix share its nodes, so a span read once serves every reading through it.
+    Readings that end alike (end_key: what any word step reads off the word) end at the nodes of one WordEnd.
+    legacy: the first canonical reading alone (the waves 1-3 as they ran); all: every reading of the word, each
+    path weighted by its readings' book units (span_weight), so the forward pass sums P(reading | machine) over
+    the readings against P(word | book units) = the sum of their book mass: the likelihood of what is written
+    when the order inside a bench (and the sign of sh) is not seen.
+    """
+
+    first: tuple[str, ...]
+    after: tuple[dict[str, int], ...]
+    ends: tuple[WordEnd, ...]
+    weighted: bool = False
+    rho: float = 1.0
+
+    @classmethod
+    def of(cls, readings: frozenset, mode: str, units: UnitModel) -> Lattice:
+        """
+        Raises:
+            ValueError: An unknown mode.
+        """
+        if mode not in READINGS:
+            raise ValueError(f"readings are one of {READINGS}, not {mode!r}")
+        first = Page.canonical(readings)
+        chosen = (first,) if mode == "legacy" else tuple(sorted(readings, key=lambda r: (len(r), r)))
+        classes = list(dict.fromkeys(end_key(r) for r in chosen))
+        after, ends_at = minimal_automaton([(r, classes.index(end_key(r))) for r in chosen])
+        if len(chosen) == 1:
+            return cls(first, after, (WordEnd(tuple(n for n, c in ends_at.items() if c == 0), first),))
+        mass = {r: math.prod(units.p(u) for u in r) for r in chosen}
+        total = sum(mass.values())
+        rho = total ** (1 / max(1, len(first)))
+        ends = []
+        for k, key in enumerate(classes):
+            members = [r for r in chosen if end_key(r) == key]
+            ends.append(WordEnd(tuple(n for n, c in ends_at.items() if c == k), members[0], sum(mass[r] for r in members) / total, rho ** len(members[0]) / total))
+        return cls(first, after, tuple(ends), True, rho)
+
+    @property
+    def size(self) -> int:
+        return len(self.after)
+
+    def follow(self, node: int, units: tuple[str, ...]) -> int | None:
+        """The node the units lead to from node, None where no reading goes on so."""
+        for unit in units:
+            node = self.after[node].get(unit)
+            if node is None:
+                return None
+        return node
+
+    def spans(self, node: int, longest: int) -> list[tuple[tuple[str, ...], int]]:
+        """Every (span, node it ends at) of 1 to `longest` units from node, shorter first, then in order of the units."""
+        out = []
+        level = [((), node)]
+        for _ in range(longest):
+            level = [(span + (unit,), target) for span, at in level for unit, target in sorted(self.after[at].items())]
+            if not level:
+                break
+            out += level
+        return out
+
+    def span_weight(self, span: tuple[str, ...], units: UnitModel) -> float:
+        """The book mass of the span's units, scaled by rho a unit (1 for one reading: the legacy pass bit for bit)."""
+        if not self.weighted:
+            return 1.0
+        return math.prod(units.p(u) / self.rho for u in span)
+
+
+def end_key(reading: tuple[str, ...]) -> tuple:
+    """
+    What any word step reads off a reading (readback.word_move, geo_readback2's copied, geo_readback3's count turn):
+    its length, last unit, q, number of e, a-family units. Readings with one key move the beak alike after the word.
+    """
+    return (len(reading), reading[-1] if reading else None, reading.count("q"), reading[:1] == ("q",), reading.count("e"), tuple(u for u in reading if u.startswith("a")))
+
+
+def minimal_automaton(readings: list[tuple[tuple[str, ...], int]]) -> tuple[tuple[dict[str, int], ...], dict[int, int]]:
+    """
+    The smallest deterministic automaton of the readings (each with its end class): a trie folded where the rest of
+    the readings and their end classes are the same, numbered from the start in topological order (a single reading
+    is the chain 0 .. n). Returns after[node] = {unit: node} and {end node: its class}.
+    """
+    children: list[dict[str, int]] = [{}]
+    ending: list[int | None] = [None]
+    for reading, kind in readings:
+        node = 0
+        for unit in reading:
+            if unit not in children[node]:
+                children[node][unit] = len(children)
+                children.append({})
+                ending.append(None)
+            node = children[node][unit]
+        ending[node] = kind
+    signature: dict[tuple, int] = {}
+    merged: list[int] = [0] * len(children)
+
+    def fold(node: int) -> int:
+        key = (ending[node], tuple(sorted((unit, fold(child)) for unit, child in children[node].items())))
+        merged[node] = signature.setdefault(key, len(signature))
+        return merged[node]
+
+    fold(0)
+    edges: dict[int, dict[str, int]] = {}
+    ends: dict[int, int] = {}
+    for node, children_of in enumerate(children):
+        edges.setdefault(merged[node], {unit: merged[child] for unit, child in children_of.items()})
+        if ending[node] is not None:
+            ends[merged[node]] = ending[node]
+    order: list[int] = []
+    seen: set[int] = set()
+
+    def visit(node: int) -> None:
+        seen.add(node)
+        for unit in sorted(edges[node], reverse=True):
+            if edges[node][unit] not in seen:
+                visit(edges[node][unit])
+        order.append(node)
+
+    visit(merged[0])
+    number = {node: k for k, node in enumerate(reversed(order))}
+    after = tuple({unit: number[target] for unit, target in sorted(edges[node].items())} for node in reversed(order))
+    return after, {number[node]: kind for node, kind in ends.items()}
+
+
 @dataclass
 class WordSpans:
+    """
+    A word's spans: starts[node] = [(node, weight of every cell)], the layers a pass needs (`size`), how the word
+    ends (`ends`), the units a slip of it counts (`length`, its first canonical reading), its lattice (letter unit).
+    """
+
     length: int
     starts: dict[int, list[tuple[int, np.ndarray]]]
+    size: int
+    ends: tuple[WordEnd, ...]
+    lattice: Lattice | None = None
+
+
+def word_spans(
+    readings: frozenset,
+    cells: Cells,
+    unit: str,
+    mode: str,
+    ratio,
+    units: UnitModel,
+    allowed=lambda span: True,
+) -> WordSpans:
+    """
+    For one word: the spans of its units the machine may write as one letter and the weight of every cell for each.
+    The letter unit walks the word's lattice (Lattice: legacy the first canonical reading, all every reading);
+    verbose writes the word as one letter: legacy the best of its readings in every cell (as the waves ran), all
+    their mean weighted by the readings' book mass, one per end class. `allowed` drops spans (the q anchor).
+    """
+    lattice = Lattice.of(readings, mode, units)
+    first = lattice.first
+    if unit == "verbose":
+        return verbose_spans(readings, cells, mode, ratio, units, first)
+    starts: dict[int, list] = {}
+    for a in range(lattice.size):
+        for span, b in lattice.spans(a, cells.longest_span):
+            if not allowed(span):
+                continue
+            vector = cells.weights(span, ratio)
+            if vector.any():
+                weight = lattice.span_weight(span, units)
+                starts.setdefault(a, []).append(
+                    (b, vector if weight == 1.0 else (vector * weight).astype(np.float32))
+                )
+    return WordSpans(len(first), starts, lattice.size, lattice.ends, lattice)
+
+
+def verbose_spans(
+    readings: frozenset,
+    cells: Cells,
+    mode: str,
+    ratio,
+    units: UnitModel,
+    first: tuple[str, ...],
+) -> WordSpans:
+    """A verbose word (one letter): node 0 to an end node per end class (legacy: one, the best reading per cell)."""
+    if mode == "legacy" or len(readings) == 1:
+        vector = np.max([cells.weights(reading, ratio) for reading in readings], 0) if first else np.zeros(1)
+        ends = (WordEnd((len(first),), first),)
+        return WordSpans(len(first), {0: [(len(first), vector)]} if vector.any() else {}, len(first) + 1, ends)
+
+    chosen = sorted(readings, key=lambda r: (len(r), r))
+    mass = {r: math.prod(units.p(u) for u in r) for r in chosen}
+    total = sum(mass.values())
+    classes: dict[tuple, list] = {}
+    for reading in chosen:
+        classes.setdefault(end_key(reading), []).append(reading)
+    starts, ends = [], []
+    for k, members in enumerate(classes.values()):
+        vector = sum(mass[r] / total * cells.weights(r, ratio).astype(np.float64) for r in members).astype(np.float32)
+        if vector.any():
+            starts.append((1 + k, vector))
+        ends.append(WordEnd((1 + k,), members[0], sum(mass[r] for r in members) / total))
+    return WordSpans(len(first), {0: starts} if starts else {}, 1 + len(classes), tuple(ends))
+
+
+def ended(layers, ends: tuple[WordEnd, ...], like: np.ndarray) -> list[np.ndarray]:
+    """The mass at every end class of a word (zeros where none arrived), scaled to P(word | machine) / P(word | book)."""
+    out = []
+    for end in ends:
+        arrived = [layers[n] for n in end.nodes if layers[n] is not None]
+        mass = sum(arrived[1:], arrived[0]) if arrived else np.zeros_like(like)
+        out.append(mass if end.scale == 1.0 else (mass * end.scale).astype(np.float32))
+    return out
 
 
 class KeyArrays:
@@ -1283,16 +1526,68 @@ def laid_out(words: list[tuple[str, ...]], page: Page) -> list[list[frozenset]]:
     return out
 
 
-def timm_lines(page: Page, rng: random.Random) -> list[list[frozenset]]:
-    """Timm's self-citation (self_citation.py) from f66r's first five words and its units, on f66r's lines."""
+def drawn_lines(words: list[tuple[str, ...]], page: Page) -> list[list[frozenset]]:
+    """
+    laid_out as the manuscript would show the words (drawn: benches the scribe draws, read with every order), the
+    draws seeded by the words themselves (the same text draws alike in every process and run).
+    """
+    rng = random.Random("drawn " + repr(words))
+    lines = laid_out(words, page)
+    return [[drawn(next(iter(word)), rng) for word in line] for line in lines]
+
+
+def drawn(
+    units: tuple[str, ...], rng: random.Random, share: float = BENCH_SHARE
+) -> frozenset:
+    """
+    The readings of a word written as `units` as the manuscript shows it (T135, the agent's model of the scribe,
+    the canon read backwards): wherever e + X + e stand together in some order, X a bench gallows (k t p f) or a
+    sign of sh (s r d y), the scribe draws them as one bench (cXh, sh) with probability `share`, and a bench reads
+    as the canon reads it, every order (sh: every one of its signs in every order); elsewhere a unit is itself. On
+    f66r about half of such runs are benches (his reading: 134 inside words with readings, 106 written out).
+    """
+    pieces: list[tuple[tuple[str, ...], ...]] = []
+    i = 0
+    while i < len(units):
+        window = units[i : i + 3]
+        letters = [u for u in window if u != "e"]
+        if (
+            len(window) == 3
+            and len(letters) == 1
+            and letters[0] in BENCH_SIGNS
+            and rng.random() < share
+        ):
+            signs = sources.CANON.sh_letters if letters[0] in sources.CANON.sh_letters else letters
+            pieces.append(
+                tuple(
+                    tuple(sign if c == "t" else "e" for c in order)
+                    for sign in signs
+                    for order in sources.CANON.orders
+                )
+            )
+            i += 3
+            continue
+        pieces.append(((units[i],),))
+        i += 1
+    return frozenset(
+        tuple(u for piece in combo for u in piece)
+        for combo in itertools.product(*pieces)
+    )
+
+
+def timm_lines(
+    page: Page, rng: random.Random, readings: str = "legacy"
+) -> list[list[frozenset]]:
+    """
+    Timm's self-citation (self_citation.py) from f66r's first five words and its units, on f66r's lines; all:
+    drawn as the manuscript shows a text (drawn_lines), as f66r's own words carry their readings.
+    """
     canonical = [Page.canonical(w) for w in page.words]
     inventory = Counter(u for w in canonical for u in w)
-    return laid_out(
-        self_citation.self_citation_text(canonical[:5], inventory, page.size, rng)[
-            : page.size
-        ],
-        page,
-    )
+    words = self_citation.self_citation_text(canonical[:5], inventory, page.size, rng)[
+        : page.size
+    ]
+    return drawn_lines(words, page) if readings == "all" else laid_out(words, page)
 
 
 def statistic(real: np.ndarray, nulls: np.ndarray) -> dict[str, float]:
@@ -1386,9 +1681,12 @@ def decode(
         offsets = (places[None, :] - beaks) % NPLACE
         word = spans[page.type_of[t]]
         n = word.length
-        best = [score] + [np.full((NPOS, NPLACE), -np.inf) for _ in range(n)]
-        trail = [None] + [np.zeros((3, NPOS, NPLACE), dtype=np.int64) for _ in range(n)]
-        for a in range(n):
+        size = word.size
+        best = [score] + [np.full((NPOS, NPLACE), -np.inf) for _ in range(size - 1)]
+        trail = [None] + [
+            np.zeros((3, NPOS, NPLACE), dtype=np.int64) for _ in range(size - 1)
+        ]
+        for a in range(size):
             if a not in word.starts or not np.isfinite(best[a]).any():
                 continue
             options = best[a][:, :, None] + lm.bigram[None]
@@ -1427,17 +1725,36 @@ def decode(
                 0,
             )
         slip = slip + np.log2(ERR)
-        if best[n].max() < slip.max():
+        candidates = [(node, end) for end in word.ends for node in end.nodes]
+        values = [
+            best[node] if end.scale == 1.0 else best[node] + np.log2(end.scale)
+            for node, end in candidates
+        ]
+        top = max(range(len(candidates)), key=lambda k: values[k].max())
+        if values[top].max() < slip.max():
             out.append(None)
-            score = decoded_shift(
-                slip, b.step, m, int(origin[t]), page.canonical(page.words[t]), table
+            score = best_of(
+                [
+                    decoded_shift(
+                        slip if end.share == 1.0 else slip + np.log2(end.share),
+                        b.step,
+                        m,
+                        int(origin[t]),
+                        end.reading,
+                        table,
+                    )
+                    for end in word.ends
+                ]
             )
             continue
-        final = decoded_shift(
-            best[n], b.step, m, int(origin[t]), page.canonical(page.words[t]), table
+        final = best_of(
+            [
+                decoded_shift(value, b.step, m, int(origin[t]), end.reading, table)
+                for value, (_, end) in zip(values, candidates)
+            ]
         )
-        sigma, letter = np.unravel_index(int(best[n].argmax()), best[n].shape)
-        letters, position = [], n
+        sigma, letter = np.unravel_index(int(values[top].argmax()), values[top].shape)
+        letters, position = [], candidates[top][0]
         while position > 0:
             letters.append(int(letter))
             a, source, previous = trail[position][:, sigma, letter]
@@ -1445,6 +1762,11 @@ def decode(
         out.append(letters[0] if b.unit == "verbose" else tuple(reversed(letters)))
         score = final
     return out
+
+
+def best_of(scores: list[np.ndarray]) -> np.ndarray:
+    """The best score of every (beak, letter) over the ends of a word (one end: itself)."""
+    return scores[0] if len(scores) == 1 else np.maximum.reduce(scores)
 
 
 def decoded_shift(
