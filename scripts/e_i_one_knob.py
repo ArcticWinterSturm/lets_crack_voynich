@@ -41,9 +41,11 @@ import time
 import random
 import argparse
 import numpy as np
-import i_state_mark as ism
-import e_state_mark as esm
-import bench_shape_page as bsp
+from box.language.i_tokens import FAMILY
+from box.language.i_tokens import tokens_of
+from box.language import e_words
+from box.language import e_state
+from box.control import page_value
 
 from box import control
 from box import sources
@@ -73,21 +75,21 @@ Decision (fixed before the run): "one setting" when hands 2+3 holds (the sign of
   not decide."""
 
 
-def family_free_words(text) -> list[esm.Word]:
+def family_free_words(text) -> list[e_words.Word]:
     out = []
     for page in text:
         for p, paragraph in enumerate(page.paragraphs):
             for k, line in enumerate(paragraph):
                 for n, w in enumerate(line):
-                    if "?" in w.written or ism.FAMILY.search(w.written):
+                    if "?" in w.written or FAMILY.search(w.written):
                         continue
-                    out.append(esm.Word(page.name, k == 0, (page.name, p, k), n, 0 < n < len(line) - 1, esm.parse(w.written)))
+                    out.append(e_words.Word(page.name, k == 0, (page.name, p, k), n, 0 < n < len(line) - 1, e_words.parse(w.written)))
     return out
 
 
-def page_shifts(tokens: list[esm.Token], minimum: int) -> dict[str, float]:
+def page_shifts(tokens: list[e_state.Token], minimum: int) -> dict[str, float]:
     """The mean shift of every page from its tokens' key means, over the keys I219 / I220 keep."""
-    by_key: dict[object, list[esm.Token]] = {}
+    by_key: dict[object, list[e_state.Token]] = {}
     for t in tokens:
         by_key.setdefault(t.key, []).append(t)
     shifts: dict[str, list[float]] = {}
@@ -129,11 +131,11 @@ def measure(hands: list[tuple[list, list]], rng: random.Random) -> dict:
     return {"pages": sum(len(x) for x, _ in blocks), "r": real, "null mean": mean, "sd": sd, "excess": real - mean, "z": (real - mean) / sd if sd else math.nan}
 
 
-def ranked_plant(tokens: list[esm.Token], share: float, rank: dict[str, float], rng: random.Random) -> list[esm.Token]:
+def ranked_plant(tokens: list[e_state.Token], share: float, rank: dict[str, float], rng: random.Random) -> list[e_state.Token]:
     """bench_shape_page.page_plant(minority=True) with the page's preferred value at its rank among the hand's distinct values."""
     pool = sorted({t.value for t in tokens})
-    allowed = bsp.options(tokens)
-    dominant = {key: Counter(tokens[i].value for i in idx).most_common(1)[0][0] for key, idx in bsp.groups_of(tokens).items()}
+    allowed = page_value.options(tokens)
+    dominant = {key: Counter(tokens[i].value for i in idx).most_common(1)[0][0] for key, idx in page_value.groups_of(tokens).items()}
     out = []
     for t in tokens:
         want = pool[min(int(rank[t.page] * len(pool)), len(pool) - 1)]
@@ -143,7 +145,7 @@ def ranked_plant(tokens: list[esm.Token], share: float, rank: dict[str, float], 
 
 
 def planted(hand: tuple[list, list], candidate: str, rng: random.Random) -> tuple[list, list]:
-    e_tokens, i_tokens = bsp.deal(hand[0], rng), bsp.deal(hand[1], rng)
+    e_tokens, i_tokens = page_value.deal(hand[0], rng), page_value.deal(hand[1], rng)
     if candidate != "0 dealt":
         kind, share = candidate.rsplit(" ", 1)
         pages = sorted({t.page for t in e_tokens} | {t.page for t in i_tokens})
@@ -151,7 +153,7 @@ def planted(hand: tuple[list, list], candidate: str, rng: random.Random) -> tupl
         rank_i = rank_e if kind == "one state" else {p: rng.random() for p in pages}
         e_tokens = ranked_plant(e_tokens, float(share), rank_e, rng)
         i_tokens = ranked_plant(i_tokens, float(share), rank_i, rng)
-    return bsp.slips(e_tokens, rng), bsp.slips(i_tokens, rng)
+    return page_value.slips(e_tokens, rng), page_value.slips(i_tokens, rng)
 
 
 CANDIDATES = ("0 dealt", *(f"one state {s}" for s in SHARES), *(f"two states {s}" for s in SHARES))
@@ -177,8 +179,8 @@ CALIBRATION = """median z of 4 texts, hands 2+3 / hand 2 / hand 3 /
 
 def load() -> tuple[dict, dict, dict]:
     texts = {h: sources.pages(hands=h) for h in HANDS}
-    hands = {h: (esm.tokens_all(family_free_words(t)), ism.tokens_of(t)) for h, t in texts.items()}
-    every = {h: (esm.tokens_all(esm.words_of(t)), hands[h][1]) for h, t in texts.items()}
+    hands = {h: (e_words.tokens_all(family_free_words(t)), tokens_of(t)) for h, t in texts.items()}
+    every = {h: (e_words.tokens_all(e_words.words_of(t)), hands[h][1]) for h, t in texts.items()}
     return texts, hands, every
 
 

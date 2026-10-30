@@ -4,7 +4,6 @@ import pytest
 import lamac_api
 import threading
 import lamac_view
-import lamac_hruba_rank as rank
 from pathlib import Path
 from lamac_view import Row
 
@@ -69,19 +68,6 @@ def test_balls():
     assert lamac_view.balls(0) == "○○○○" and lamac_view.balls(4) == "●●●●" and lamac_view.balls(2) == "●●○○" and lamac_view.balls(None) == "····"
 
 
-def test_rank_histogram_and_verdicts():
-    assert rank.histogram([-1.3, -1.2, -0.4, 0.0]).startswith("−1 │█")
-    assert rank.verdict({"gain": 0.5, "vs_single": 0.35}) == "velmi dobrý"
-    assert rank.verdict({"gain": 0.5, "vs_single": -0.5}) == "špatný"
-    assert rank.overall_verdict([], []) == "zatím nic prožíháno"
-    bad = [{"gain": 0.3, "vs_single": -0.5}]
-    assert rank.overall_verdict(bad, []).startswith("žádná naděje")
-    good = [{"gain": 0.5, "vs_single": 0.4}]
-    assert rank.overall_verdict(good, good).startswith("JE CO ČÍST")
-    weak = [{"gain": 0.1, "vs_single": 0.05}]
-    assert rank.overall_verdict(weak, weak).startswith("slabé")
-
-
 def test_only_breaker_families_are_jobs():
     assert lamac_view.is_job_name("teorie_o2_v13_page_s6_ofr") and lamac_view.is_job_name("hruba_0of4_latin") and lamac_view.is_job_name("states64_ofr_kontrola")
     assert not lamac_view.is_job_name("c") and not lamac_view.is_job_name("smoke_x")
@@ -101,18 +87,6 @@ def test_occupancy_runs_only_records_with_a_heartbeat_and_counts_the_rest_apart(
     assert occ.stale == ["c"] and occ.orphans == 1
     assert view.occupancy is occ
     assert lamac_view.pool_cores(view.machines, occ) == (2, 4, 1)
-
-
-def test_rank_shard_state_and_host_come_from_the_store_statuses():
-    import time
-    fresh = {"time": time.time() - 60, "text": "hruba_0of4_latin @rpi5  hruba 1/2 x  0%"}
-    old = {"time": time.time() - 3600, "text": "hruba_1of4_latin @rfoxstaging  hruba 1/2 x  0%"}
-    assert rank.shard_state({"finished": True}, None) == "hotovo"
-    assert rank.shard_state({}, fresh) == "běží"
-    assert rank.shard_state({}, old) == "stojí"
-    assert rank.shard_state({}, None) == "stojí"
-    assert rank.shard_host(fresh) == "rpi5"
-    assert rank.shard_host(None) == ""
 
 
 class FakeApi:
@@ -408,5 +382,3 @@ def test_checkpoint_states_never_read_the_checkpoint_prefix_with_values(tmp_path
     assert sorted(api.asked) == sorted(["GET /kv/?prefix=voynich%2Fcheckpoint%2F", *(f"GET /kv/voynich/checkpoint/{job}" for job in jobs)])
     with pytest.raises(ValueError):
         api.kv_values("voynich/checkpoint/")
-
-

@@ -70,7 +70,7 @@ from f57v_reading import CENTRE
 from f57v_reading import joined
 from dataclasses import field
 from dataclasses import dataclass
-from f66r_wheel_match import tokens
+from figures.f66r_signs import tokens
 from matplotlib.patches import Rectangle
 from matplotlib.colors import LinearSegmentedColormap
 

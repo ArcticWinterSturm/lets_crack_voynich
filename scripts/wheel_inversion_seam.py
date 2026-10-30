@@ -66,7 +66,7 @@ import numpy as np
 from scipy.stats import fisher_exact
 import canon_alphabet as canon
 import f57v_reading as reading
-import seam_table_canon as seam
+from box.language import seam_table
 from pathlib import Path
 from collections import Counter
 from collections import defaultdict
@@ -101,7 +101,7 @@ def main() -> None:
     corpus.use_reading("remotefox")
     source = f"ZL3b-n with RemoteFox's readings of {', '.join(page_readings.READ_BY_REMOTEFOX)} (corpus.use_reading('remotefox')), stack bucket"
     print(f"text: {source}")
-    rings = reading.joined(seam.ring_items())
+    rings = reading.joined(seam_table.ring_items())
     md = ["# Kolo f57v: inverze substitucí a kolo jako tabulka švu", "", f"Výstup `scripts/wheel_inversion_seam.py` (výpis `data/wheel_inversion_seam_run.txt`). Text: {source}. Kolo: `f57v_reading.joined` (naše čtení prstenců). Zápis v abecedě kola: lavice `ee`, vysoký znak v lavici a `sh` jako `e`+znak+`e` (u příkladů z knihy `{{e[s|r|d]e}}` = devět čtení `sh`), rodina `a` jako jedna jednotka, číslované znaky ‹169› až ‹172›.", ""]
     for hook in (False, True):
         print(f"\n\n################################ rs_hook {hook} ################################")
@@ -185,7 +185,7 @@ def render(written: str, hook: bool) -> str:
 
 
 def show(text: str) -> str:
-    return "".join(NAMES.get(ch) or seam.show(ch) for ch in text)
+    return "".join(NAMES.get(ch) or seam_table.show(ch) for ch in text)
 
 
 def item_strings(ring: str, item: str, hook: bool, q1: bool) -> Strings:
@@ -478,7 +478,7 @@ def czech(value: float, places: int) -> str:
 class SeamTable:
     """The seam table of I145 (first unit of the next word), cells classed."""
 
-    def __init__(self, text: seam.Text) -> None:
+    def __init__(self, text: seam_table.Text) -> None:
         table = text.table("first", DEALS_TABLE, random.Random(SEED))
         self.table = table
         rows, cols = table.observed.sum(axis=1), table.observed.sum(axis=0)
@@ -491,7 +491,7 @@ class SeamTable:
     def kind_at(self, r: int, c: int) -> str:
         t = self.table
         lift, z, n, e = t.lift[r, c], t.z[r, c], t.observed[r, c], self.expected[r, c]
-        if lift >= STRONG_LIFT and n >= STRONG_MIN and self.row_sum[r] >= seam.FLOOR and z >= STRONG_Z:
+        if lift >= STRONG_LIFT and n >= STRONG_MIN and self.row_sum[r] >= seam_table.FLOOR and z >= STRONG_Z:
             return "seam"
         if e >= MIN_EXPECTED and n < 1:
             return "never"
@@ -514,7 +514,7 @@ class SeamTable:
         return f"{t.lift[r, c]:.2f}× (z {t.z[r, c]:.1f}, {t.observed[r, c]:.0f} of exp. {self.expected[r, c]:.0f})"
 
 
-def places(rings: dict[str, list[str]], reader: seam.Reader) -> list[dict]:
+def places(rings: dict[str, list[str]], reader: seam_table.Reader) -> list[dict]:
     """Every neighbouring pair of items on rings 1 and 3, both directions, with the weighted (end, start) pairs it carries."""
     out = []
     for ring in RINGS_Q2:
@@ -531,7 +531,7 @@ def places(rings: dict[str, list[str]], reader: seam.Reader) -> list[dict]:
     return out
 
 
-def cover(rings: dict[str, list[str]], reader: seam.Reader, seams: SeamTable, starts: dict) -> dict:
+def cover(rings: dict[str, list[str]], reader: seam_table.Reader, seams: SeamTable, starts: dict) -> dict:
     found = places(rings, reader)
     carried = Counter()
     carried_cw = Counter()
@@ -555,8 +555,8 @@ def cover(rings: dict[str, list[str]], reader: seam.Reader, seams: SeamTable, st
         shares[kind] = c["seam"] / total if total else 0.0
     fits = judged = 0
     for ring in RINGS_Q2:
-        for marks, before, after in seam.groups(ring, rings[ring]):
-            score, _ = seam.fit(starts, reader, marks[-1], after)
+        for marks, before, after in seam_table.groups(ring, rings[ring]):
+            score, _ = seam_table.fit(starts, reader, marks[-1], after)
             if score is not None:
                 judged += 1
                 fits += score >= 0.5
@@ -593,7 +593,7 @@ def dealt(rings: dict[str, list[str]], how: str, rng: random.Random) -> dict[str
     return out
 
 
-def planted(rings: dict[str, list[str]], reader: seam.Reader, starts: dict) -> dict[str, list[str]]:
+def planted(rings: dict[str, list[str]], reader: seam_table.Reader, starts: dict) -> dict[str, list[str]]:
     """For every run of marks, the word after it swapped for a word of the same ring that fits there (greedy, each word placed once)."""
     out = {}
     for ring in RINGS_Q2:
@@ -604,14 +604,14 @@ def planted(rings: dict[str, list[str]], reader: seam.Reader, starts: dict) -> d
             after = (k + 1) % len(items)
             if not flags[k] or flags[after]:
                 continue
-            score, _ = seam.fit(starts, reader, items[k], items[after])
+            score, _ = seam_table.fit(starts, reader, items[k], items[after])
             if score is not None and score >= 0.5:
                 used.add(after)
                 continue
             for j in range(len(items)):
                 if flags[j] or j in used or j == after:
                     continue
-                new = seam.fit(starts, reader, items[k], items[j])[0]
+                new = seam_table.fit(starts, reader, items[k], items[j])[0]
                 if new is not None and new >= 0.5:
                     items[after], items[j] = items[j], items[after]
                     used.add(after)
@@ -623,15 +623,15 @@ def planted(rings: dict[str, list[str]], reader: seam.Reader, starts: dict) -> d
 def seam_cover(rings_full: dict, hook: bool) -> list[str]:
     rings = {ring: [item[0] for item in rings_full[ring]] for ring in RINGS_Q2}
     angle = {(ring, k): item[1] for ring in RINGS_Q2 for k, item in enumerate(rings_full[ring])}
-    reader = seam.Reader(hook)
-    text = seam.Text(corpus.paragraphs(metrics.LAYERS["bucket"], hands="123"), reader)
+    reader = seam_table.Reader(hook)
+    text = seam_table.Text(corpus.paragraphs(metrics.LAYERS["bucket"], hands="123"), reader)
     seams = SeamTable(text)
     starts = text.starts()
     real = cover(rings, reader, seams, starts)
     print(f"\n=== Q2: the wheel as a seam table (paragraphs, bucket, hands 1 to 3, {text.pairs:.0f} pairs)")
-    print(f"  seams of the table (lift >= {STRONG_LIFT}, z >= {STRONG_Z}, >= {STRONG_MIN:.0f} observed, row >= {seam.FLOOR}): {len(seams.strong)}")
+    print(f"  seams of the table (lift >= {STRONG_LIFT}, z >= {STRONG_Z}, >= {STRONG_MIN:.0f} observed, row >= {seam_table.FLOOR}): {len(seams.strong)}")
     md = ["## 2. Kolo jako tabulka švu (prstence 1 a 3, obě strany, oba směry)", ""]
-    md += [f"Tabulka švu = I145 (`seam_table_canon.Text`, poslední jednotka slova → první jednotka slova za ním v řádku, odstavce rukou 1 až 3, {text.pairs:.0f} dvojic, z proti slovům rozdaným v řádku znovu, {DEALS_TABLE} rozdání). Šev tabulky = políčko s liftem ≥ {czech(STRONG_LIFT, 1)}, z ≥ {czech(STRONG_Z, 0)}, ≥ {STRONG_MIN:.0f} výskyty a řádkem ≥ {seam.FLOOR} dvojic: **{len(seams.strong)} švů**. Text se dvojici vyhýbá: lift ≤ {czech(AVOID_LIFT, 1)} a z ≤ −{czech(STRONG_Z, 0)}; nepíše ji: 0 výskytů při čekaných ≥ {MIN_EXPECTED:.0f}. Místa na kole: každé dvě sousední položky prstence (značka > značka ve skupině, poslední značka > slovo, slovo > první značka, slovo > slovo), po směru (konec položky, začátek další) i proti směru. Dvojici kolo nese, když na ní stojí váha čtení ≥ 0,5.", ""]
+    md += [f"Tabulka švu = I145 (`seam_table_canon.Text`, poslední jednotka slova → první jednotka slova za ním v řádku, odstavce rukou 1 až 3, {text.pairs:.0f} dvojic, z proti slovům rozdaným v řádku znovu, {DEALS_TABLE} rozdání). Šev tabulky = políčko s liftem ≥ {czech(STRONG_LIFT, 1)}, z ≥ {czech(STRONG_Z, 0)}, ≥ {STRONG_MIN:.0f} výskyty a řádkem ≥ {seam_table.FLOOR} dvojic: **{len(seams.strong)} švů**. Text se dvojici vyhýbá: lift ≤ {czech(AVOID_LIFT, 1)} a z ≤ −{czech(STRONG_Z, 0)}; nepíše ji: 0 výskytů při čekaných ≥ {MIN_EXPECTED:.0f}. Místa na kole: každé dvě sousední položky prstence (značka > značka ve skupině, poslední značka > slovo, slovo > první značka, slovo > slovo), po směru (konec položky, začátek další) i proti směru. Dvojici kolo nese, když na ní stojí váha čtení ≥ 0,5.", ""]
 
     by_pair = defaultdict(list)
     for place in real["places"]:
@@ -734,12 +734,12 @@ def seam_cover(rings_full: dict, hook: bool) -> list[str]:
         md.append(f"- lift ≥ {czech(lift_min, 1)}: {czech(hit, 1)} z {czech(total, 1)} (podíl {czech(share, 2)}); N1 průměr {czech(float(nulls2['N1'].mean()), 2)}, ≥ kolo v {czech(tails['N1'], 3)}; N2 průměr {czech(float(nulls2['N2'].mean()), 2)}, ≥ kolo v {czech(tails['N2'], 3)} ({DEALS_FINE} losů)")
     md += ["", "Citlivost na čtení `saiin`: kolo čtu jako RemoteFox (`saiin` jedno slovo, 8. 10.); ZL tam má nejistou mezeru `s,aiin`, a s ní by kolo neslo navíc nejsilnější šev tabulky `-s` → `aiin` (7,5×) po směru jako značka > slovo, tedy 11 švů z 34 místo 10.", ""]
 
-    text1 = seam.Text(corpus.paragraphs(metrics.LAYERS["bucket"], hands="1"), reader)
+    text1 = seam_table.Text(corpus.paragraphs(metrics.LAYERS["bucket"], hands="1"), reader)
     starts1 = text1.starts()
     fits1 = judged1 = 0
     for ring in RINGS_Q2:
-        for marks, before, after in seam.groups(ring, rings[ring]):
-            score, _ = seam.fit(starts1, reader, marks[-1], after)
+        for marks, before, after in seam_table.groups(ring, rings[ring]):
+            score, _ = seam_table.fit(starts1, reader, marks[-1], after)
             if score is not None:
                 judged1 += 1
                 fits1 += score >= 0.5
@@ -749,8 +749,8 @@ def seam_cover(rings_full: dict, hook: bool) -> list[str]:
         shuffled = dealt(rings, "N3", rng1)
         f = j = 0
         for ring in RINGS_Q2:
-            for marks, before, after in seam.groups(ring, shuffled[ring]):
-                score, _ = seam.fit(starts1, reader, marks[-1], after)
+            for marks, before, after in seam_table.groups(ring, shuffled[ring]):
+                score, _ = seam_table.fit(starts1, reader, marks[-1], after)
                 if score is not None:
                     j += 1
                     f += score >= 0.5
@@ -761,7 +761,7 @@ def seam_cover(rings_full: dict, hook: bool) -> list[str]:
     return md
 
 
-def mark_seams(rings: dict[str, list[str]], reader: seam.Reader, seams: SeamTable, lift_min: float) -> tuple[float, float, float]:
+def mark_seams(rings: dict[str, list[str]], reader: seam_table.Reader, seams: SeamTable, lift_min: float) -> tuple[float, float, float]:
     """The weight of the pairs of marks with the clock that are seams of the table at lift >= lift_min, of the weight of those the table knows."""
     hit = total = 0.0
     for place in places(rings, reader):

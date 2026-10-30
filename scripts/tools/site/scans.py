@@ -10,8 +10,8 @@ import html
 import json
 from dataclasses import dataclass
 
-from label_pages import SCANS
-from label_pages import read as read_loci
+from box.sources.labels import SCANS
+from box.sources.labels import read as read_loci
 
 from tools.site import config
 from tools.site.paths import relative_href

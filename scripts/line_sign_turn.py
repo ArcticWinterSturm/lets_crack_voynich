@@ -64,7 +64,7 @@ from box.wheel import BACK
 from box.wheel.disc import cuts_on_ring
 from box.sources import f66r
 from box.sources import wheel
-from f57v_device import fold
+from box.wheel.device_letters import fold
 
 STEPS = 68
 STEP_DEG = 360.0 / STEPS

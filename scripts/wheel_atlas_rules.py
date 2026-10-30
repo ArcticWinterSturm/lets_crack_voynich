@@ -51,6 +51,7 @@ import random
 import argparse
 import itertools
 import wheel_atlas as wa
+from box.wheel import atlas
 from collections import Counter
 from dataclasses import dataclass
 from collections import defaultdict
@@ -68,7 +69,7 @@ def main() -> None:
     parser.add_argument("--sources", default="f66r,top200", help="comma separated: f66r, top200")
     args = parser.parse_args()
 
-    wheel = wa.load_wheel()
+    wheel = atlas.load_wheel()
     sources = {name: loader() for name, loader in (("f66r", wa.f66r_words), ("top200", wa.top_words)) if name in args.sources.split(",")}
     print("wheel_atlas_rules: shared rules over the atlas of the wheel, real wheel against DRAWS shuffled wheels")
     print("prediction (written before the run): pieces from items carry nothing over the shuffled wheel (I182, I188), the coverage of the relation rules on the real wheel lies inside the draws; if anything stands out it is the frame rule or a fixed row delta, and on f66r rather than the book")
@@ -105,8 +106,8 @@ class Measured:
         return len(self.covered[rule])
 
 
-def measure(wheel: wa.Wheel, words: list[wa.Word], produced: bool, letters: bool = True) -> Measured:
-    index = wa.PieceIndex(wheel)
+def measure(wheel: atlas.Wheel, words: list[atlas.Word], produced: bool, letters: bool = True) -> Measured:
+    index = atlas.PieceIndex(wheel)
     relations = Relations(wheel)
     pairs = mark_pairs(wheel)
     covered: dict[str, dict[str, int]] = defaultdict(dict)
@@ -114,7 +115,7 @@ def measure(wheel: wa.Wheel, words: list[wa.Word], produced: bool, letters: bool
     pieces: dict[str, int] = {}
     missing = single = 0
     for word in words:
-        readings = wa.word_readings(word.variants, rs_hook=False)
+        readings = atlas.word_readings(word.variants, rs_hook=False)
         if produced:
             readings = strip_produced(readings)
         run = wa.decompose(readings, index, backward=False, letters=letters)
@@ -143,12 +144,12 @@ PATHS_USED = 10
 class Relations:
     """The relation rules two items satisfy, as a bitmask over RULES, computed once per pair of items of one wheel."""
 
-    def __init__(self, wheel: wa.Wheel) -> None:
+    def __init__(self, wheel: atlas.Wheel) -> None:
         self.wheel = wheel
         self.row_of = {item.id: wheel.row_index(item.mid) for item in wheel.items}
         self.cache: dict[tuple[str, str], int] = {}
 
-    def mask(self, a: wa.Item, b: wa.Item) -> int:
+    def mask(self, a: atlas.Item, b: atlas.Item) -> int:
         key = (a.id, b.id)
         found = self.cache.get(key)
         if found is None:
@@ -156,30 +157,30 @@ class Relations:
             self.cache[key] = found
         return found
 
-    def compute(self, x: wa.Item, y: wa.Item) -> int:
+    def compute(self, x: atlas.Item, y: atlas.Item) -> int:
         bits = 0
         if x is y:
             bits |= 1 << 0
-        if x.ring == y.ring and x.ring in wa.RINGS:
+        if x.ring == y.ring and x.ring in atlas.RINGS:
             n = self.wheel.ring_size(x.ring)
             delta = (y.number - x.number) % n
             if min(delta, n - delta) == 1:
                 bits |= 1 << 1
-        if x.ring != y.ring and wa.overlapping(x, y):
+        if x.ring != y.ring and atlas.overlapping(x, y):
             bits |= 1 << 2
         rx, ry = self.row_of[x.id], self.row_of[y.id]
-        full = 4 * wa.ROW_LENGTH
+        full = 4 * atlas.ROW_LENGTH
         delta_row = (ry - rx) % full
         if delta_row > full // 2:
             delta_row -= full
-        if delta_row != 0 and (rx - ry) % wa.ROW_LENGTH == 0:
+        if delta_row != 0 and (rx - ry) % atlas.ROW_LENGTH == 0:
             bits |= 1 << 3
         if delta_row in ROW_DELTAS:
             bits |= 1 << (4 + ROW_DELTAS.index(delta_row))
         return bits
 
 
-def rules_of(kept: list[wa.Path_], index: wa.PieceIndex, relations: Relations) -> list[tuple[str, str]]:
+def rules_of(kept: list[atlas.Path_], index: atlas.PieceIndex, relations: Relations) -> list[tuple[str, str]]:
     """
     Every rule some kept decomposition of two pieces or more satisfies, with one witness assignment of places.
     Relation rules: a layered reachability over the items that give each piece, every item carrying the mask of
@@ -206,7 +207,7 @@ def rules_of(kept: list[wa.Path_], index: wa.PieceIndex, relations: Relations) -
     return list(found.items())
 
 
-def reach(places: list[list[wa.Place]], relations: Relations) -> tuple[int, list[dict[str, int]], list[dict[str, wa.Place]]] | None:
+def reach(places: list[list[atlas.Place]], relations: Relations) -> tuple[int, list[dict[str, int]], list[dict[str, atlas.Place]]] | None:
     """
     Layered reachability over the items that give each piece: every item of a layer carries the mask of rules a
     chain of places up to it can still satisfy. Returns the mask reachable at the last layer, the history and the
@@ -231,7 +232,7 @@ def reach(places: list[list[wa.Place]], relations: Relations) -> tuple[int, list
     return final, history, layers
 
 
-def delta_mask(kept: list[wa.Path_], index: wa.PieceIndex, relations: Relations) -> frozenset[int]:
+def delta_mask(kept: list[atlas.Path_], index: atlas.PieceIndex, relations: Relations) -> frozenset[int]:
     """The row deltas k some kept decomposition of two pieces or more can satisfy for every consecutive pair."""
     out = 0
     for path in kept[:PATHS_USED]:
@@ -246,7 +247,7 @@ def delta_mask(kept: list[wa.Path_], index: wa.PieceIndex, relations: Relations)
     return frozenset(k for i, k in enumerate(ROW_DELTAS) if out & (1 << (4 + i)))
 
 
-def backtrack(history: list[dict[str, int]], layers: list[dict[str, wa.Place]], bit: int, relations: Relations) -> list[wa.Place]:
+def backtrack(history: list[dict[str, int]], layers: list[dict[str, atlas.Place]], bit: int, relations: Relations) -> list[atlas.Place]:
     """One chain of places, found from the last layer back, whose every pair satisfies the rule of the bit."""
     flag = 1 << bit
     chosen = [layers[-1][next(key for key, bits in history[-1].items() if bits & flag)]]
@@ -255,11 +256,11 @@ def backtrack(history: list[dict[str, int]], layers: list[dict[str, wa.Place]], 
     return chosen[::-1]
 
 
-def witness_text(path: wa.Path_, assignment: list[wa.Place]) -> str:
-    return " + ".join(f"{wa.render(piece)} ← {wa.plain(place.short())}" for piece, place in zip(path.pieces, assignment))
+def witness_text(path: atlas.Path_, assignment: list[atlas.Place]) -> str:
+    return " + ".join(f"{atlas.render(piece)} ← {atlas.plain(place.short())}" for piece, place in zip(path.pieces, assignment))
 
 
-def mark_pairs(wheel: wa.Wheel) -> list[tuple[wa.Units, wa.Units, str]]:
+def mark_pairs(wheel: atlas.Wheel) -> list[tuple[atlas.Units, atlas.Units, str]]:
     """Consecutive marks on rings 1 and 3 as pairs of single units (first, second, where)."""
     out = []
     for ring in ("1", "3"):
@@ -270,7 +271,7 @@ def mark_pairs(wheel: wa.Wheel) -> list[tuple[wa.Units, wa.Units, str]]:
     return out
 
 
-def frame_rules(readings: list[wa.Reading], pairs: list[tuple[wa.Units, wa.Units, str]]) -> list[tuple[str, str]]:
+def frame_rules(readings: list[atlas.Reading], pairs: list[tuple[atlas.Units, atlas.Units, str]]) -> list[tuple[str, str]]:
     """The frame rule: the word starts with the first mark of a pair and ends with both marks, either order, anything between."""
     for reading in readings:
         units = reading.units
@@ -278,48 +279,48 @@ def frame_rules(readings: list[wa.Reading], pairs: list[tuple[wa.Units, wa.Units
             if len(units) < 3 or units[:1] != first:
                 continue
             if units[-2:] in (first + second, second + first):
-                core = wa.render(units[1:-2]) or "∅"
-                return [("frame from a pair of marks", f"{where}: {wa.render(first)} + {core} + {wa.render(units[-2:])}")]
+                core = atlas.render(units[1:-2]) or "∅"
+                return [("frame from a pair of marks", f"{where}: {atlas.render(first)} + {core} + {atlas.render(units[-2:])}")]
     return []
 
 
-def strip_produced(readings: list[wa.Reading]) -> list[wa.Reading]:
+def strip_produced(readings: list[atlas.Reading]) -> list[atlas.Reading]:
     """The readings without every `e` and without a word-initial `q`; readings that collapse to nothing are dropped."""
-    out: dict[wa.Units, wa.Reading] = {}
+    out: dict[atlas.Units, atlas.Reading] = {}
     for reading in readings:
         units = tuple(u for u in reading.units if u != "e")
         if units[:1] == ("q",):
             units = units[1:]
         if units:
-            out.setdefault(units, wa.Reading(reading.variant, units, reading.notes))
+            out.setdefault(units, atlas.Reading(reading.variant, units, reading.notes))
     return list(out.values())
 
 
-def shuffled(wheel: wa.Wheel, rng: random.Random, row: bool) -> wa.Wheel:
+def shuffled(wheel: atlas.Wheel, rng: random.Random, row: bool) -> atlas.Wheel:
     """
     The wheel with the texts of its items dealt anew among the items' places within each ring (1, 3, 4, centre),
     the mark flag travelling with the text; with row=True the seventeen signs of the row dealt anew too, the same
     order in all four copies.
     """
     items = []
-    for ring in wa.RING_ORDER:
+    for ring in atlas.RING_ORDER:
         originals = wheel.by_ring[ring]
         if ring == "2":
-            order = list(range(wa.ROW_LENGTH))
+            order = list(range(atlas.ROW_LENGTH))
             if row:
                 rng.shuffle(order)
-            texts = [(originals[q * wa.ROW_LENGTH + order[k]].text, True, originals[q * wa.ROW_LENGTH + order[k]].doubted) for q in range(4) for k in range(wa.ROW_LENGTH)]
+            texts = [(originals[q * atlas.ROW_LENGTH + order[k]].text, True, originals[q * atlas.ROW_LENGTH + order[k]].doubted) for q in range(4) for k in range(atlas.ROW_LENGTH)]
         elif ring == "vně":
             texts = [(i.text, i.mark, i.doubted) for i in originals]
         else:
             texts = [(i.text, i.mark, i.doubted) for i in originals]
             rng.shuffle(texts)
         for original, (text, mark, doubt) in zip(originals, texts):
-            items.append(wa.Item(original.ring, original.number, text, original.start, original.end, mark, doubt))
-    return wa.Wheel(items)
+            items.append(atlas.Item(original.ring, original.number, text, original.start, original.end, mark, doubt))
+    return atlas.Wheel(items)
 
 
-def report(real: Measured, nulls: dict[str, list[Measured]], words: list[wa.Word]) -> None:
+def report(real: Measured, nulls: dict[str, list[Measured]], words: list[atlas.Word]) -> None:
     multi_tokens = sum(w.count for w in words if real.pieces.get(w.eva, 0) >= 2)
     print(f"   words composed {len(real.pieces)} of {len(words)} (missing a sign: {real.missing}); one piece {real.single}; two pieces or more {len(real.pieces) - real.single} words, {multi_tokens} occurrences; mean pieces {sum(real.pieces.values()) / max(1, len(real.pieces)):.2f}")
     for name, draws in nulls.items():
@@ -377,16 +378,16 @@ def greedy(measured: Measured, total: int) -> tuple[int, ...]:
     return tuple(reached + [-1] * (len(COVER_MARKS) - len(reached)))
 
 
-def check(wheel: wa.Wheel) -> None:
+def check(wheel: atlas.Wheel) -> None:
     """The wheel's own words come out whole; the frame rule finds okeeod and lkeeol."""
-    index = wa.PieceIndex(wheel)
+    index = atlas.PieceIndex(wheel)
     own = [i for i in wheel.by_ring["3"] if not i.mark]
     whole = 0
     for item in own:
-        run = wa.decompose([wa.Reading(item.text, units, ()) for units, _ in item.readings], index, backward=False, letters=True)
+        run = wa.decompose([atlas.Reading(item.text, units, ()) for units, _ in item.readings], index, backward=False, letters=True)
         whole += run.best == (0, 1)
     pairs = mark_pairs(wheel)
-    frames = [w for word in ("okeeod", "lkeeol") for _, w in frame_rules(wa.word_readings((word,), False), pairs)]
+    frames = [w for word in ("okeeod", "lkeeol") for _, w in frame_rules(atlas.word_readings((word,), False), pairs)]
     print(f"check: ring 3 words whole items {whole} of {len(own)}; frame rule on okeeod / lkeeol: {len(frames)} of 2 ({'; '.join(frames)})")
     if whole != len(own) or len(frames) != 2:
         raise ValueError("check failed")

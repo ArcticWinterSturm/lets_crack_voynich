@@ -67,10 +67,10 @@ import random
 import argparse
 import numpy as np
 import cipher_units as cu
-import information_budget
+from box.language import stream_bits
 import core_vocabulary as cv
 import cipher_units_slots as cus
-import word_order_operations as woo
+from box.language import word_order
 from pathlib import Path
 from collections import Counter
 from collections.abc import Callable
@@ -144,7 +144,7 @@ def main() -> None:
     print(PREDICTION)
     print(TOOL_CHANGES)
 
-    hands = woo.manuscript_hands()
+    hands = word_order.manuscript_hands()
     pooled = cv.Lines("hands 1-3", [line for h in hands.values() for line in h.lines], [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     classes = UnitClasses.of(pooled)
@@ -210,7 +210,7 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def manuscript_hands_rs_hook() -> dict[str, woo.Written]:
+def manuscript_hands_rs_hook() -> dict[str, word_order.Written]:
     """word_order_operations.manuscript_hands with bare r and s read as both (canon rule 6)."""
     docs = cus.manuscript_docs(rs_hook=True)
     out = {}
@@ -218,11 +218,11 @@ def manuscript_hands_rs_hook() -> dict[str, woo.Written]:
         doc = docs[f"hand {hand}"]
         cut = cu.segment(cu.Text(doc.name, doc.lines))
         lines = [[cut.best[key][0] for key in line] for line in doc.lines]
-        out[doc.name] = woo.Written(doc.name, lines, [m.page for m in doc.meta], [m.page for m in doc.meta]).first(SIZE)
+        out[doc.name] = word_order.Written(doc.name, lines, [m.page for m in doc.meta], [m.page for m in doc.meta]).first(SIZE)
     return out
 
 
-def bigram_words(text: cv.Lines, shape: woo.Written, rng: random.Random) -> woo.Written:
+def bigram_words(text: cv.Lines, shape: word_order.Written, rng: random.Random) -> word_order.Written:
     """SIZE words drawn from the bigram of units of the text (start and end marked), on the lines of the shape: the check of the ratio."""
     follow: dict[str, Counter] = {}
     for w in text.tokens():
@@ -243,10 +243,10 @@ def bigram_words(text: cv.Lines, shape: woo.Written, rng: random.Random) -> woo.
         if word:
             words.append(tuple(word))
     lines = []
-    slots = woo.lay_out(SIZE, shape)
+    slots = word_order.lay_out(SIZE, shape)
     for slot in slots:
         lines.append(words[slot.at : slot.at + slot.length])
-    return woo.Written("bigram words", lines, [s.page for s in slots], [s.paragraph for s in slots])
+    return word_order.Written("bigram words", lines, [s.page for s in slots], [s.paragraph for s in slots])
 
 
 def make_encoder(candidate: str, words: list[str], classes: UnitClasses, rng: random.Random) -> tuple[Encoder, int]:
@@ -320,7 +320,7 @@ def abbreviated(word: str, table: dict[str, str], end_sign: dict[str, str], skel
     return tuple(out) + end
 
 
-def write(words: list[str], encode: Encoder, shape: woo.Written, seam: cv.SeamTable, units: list[str], rng: random.Random) -> woo.Written:
+def write(words: list[str], encode: Encoder, shape: word_order.Written, seam: cv.SeamTable, units: list[str], rng: random.Random) -> word_order.Written:
     """The words enciphered in reading order on the lines of the shape: start of the seam table by rule, core, local errors."""
     cores = [encode(w) for w in words]
     ends = Counter(c[-1] for c in cores)
@@ -328,23 +328,23 @@ def write(words: list[str], encode: Encoder, shape: woo.Written, seam: cv.SeamTa
     row_of[START] = START
     rule: dict[str, Units] = {}
     lines, pages, paragraphs = [], [], []
-    for slot in woo.lay_out(len(cores), shape):
+    for slot in word_order.lay_out(len(cores), shape):
         previous = START
         line = []
         for core in cores[slot.at : slot.at + slot.length]:
             if previous not in rule:
                 rule[previous] = seam.draw(row_of.get(previous), rng)
             start = rule[previous] if rng.random() < PHI else ()
-            word = woo.with_errors(start, core, seam, units, rng)
+            word = word_order.with_errors(start, core, seam, units, rng)
             line.append(word)
             previous = word[-1]
         lines.append(line)
         pages.append(slot.page)
         paragraphs.append(slot.paragraph)
-    return woo.Written("plant", lines, pages, paragraphs)
+    return word_order.Written("plant", lines, pages, paragraphs)
 
 
-def measure_text(text: woo.Written, rng: random.Random) -> dict[str, float]:
+def measure_text(text: word_order.Written, rng: random.Random) -> dict[str, float]:
     tokens = [w for line in text.lines for w in line]
     m0 = cv.measure(tokens, SIZE)
     if m0 is None:
@@ -353,9 +353,9 @@ def measure_text(text: woo.Written, rng: random.Random) -> dict[str, float]:
     lines = cv.Lines(text.name, text.lines, text.pages)
     passed = cv.derive(lines, rng, DRAWS).passed
     m1 = cv.measure(cv.merge(lines, passed, "M1")[0].tokens(), SIZE)
-    s_e, c_e = woo.slot_links(tokens, rng)
+    s_e, c_e = word_order.slot_links(tokens, rng)
     spelling = (m0["length mean"] + 1) * m0["H inside"]
-    h_type = information_budget.stream_bits(tokens[:SIZE], 0)[0]
+    h_type = stream_bits.stream_bits(tokens[:SIZE], 0)[0]
     return {
         "H inside": m0["H inside"],
         "length": m0["length mean"],
@@ -364,7 +364,7 @@ def measure_text(text: woo.Written, rng: random.Random) -> dict[str, float]:
         "H type": h_type,
         "ratio": spelling / h_type,
         "types M0": m0["types"],
-        "seam": woo.seam_bits(text, rng),
+        "seam": word_order.seam_bits(text, rng),
         "s-e": s_e,
         "c-e": c_e,
     }
@@ -373,15 +373,15 @@ def measure_text(text: woo.Written, rng: random.Random) -> dict[str, float]:
 def print_rows(rows: dict[str, dict[str, float]]) -> None:
     print(f"  {'text':28}" + "".join(f"{m:>11}" for m in MEASURES))
     for name, values in rows.items():
-        print(f"  {name[:27]:28}" + "".join(f"{woo.fmt(values[m]):>11}" for m in MEASURES))
+        print(f"  {name[:27]:28}" + "".join(f"{word_order.fmt(values[m]):>11}" for m in MEASURES))
 
 
 def print_summary(group: str, by_candidate: dict[str, list[dict[str, float]]], hands: list[dict[str, float]]) -> None:
     print(f"\n  {group}: median [min max] over the texts")
     print(f"  {'candidate':22}" + "".join(f"{m:>22}" for m in MEASURES))
     for candidate, rows in by_candidate.items():
-        print(f"  {candidate:22}" + "".join(f"{woo.cell([r[m] for r in rows]):>22}" for m in MEASURES))
-    print(f"  {'hands 1/2/3':22}" + "".join(f"{' / '.join(woo.fmt(h[m]) for h in hands):>22}" for m in MEASURES))
+        print(f"  {candidate:22}" + "".join(f"{word_order.cell([r[m] for r in rows]):>22}" for m in MEASURES))
+    print(f"  {'hands 1/2/3':22}" + "".join(f"{' / '.join(word_order.fmt(h[m]) for h in hands):>22}" for m in MEASURES))
 
 
 def report_checks(latin: dict[str, list[dict[str, float]]], hands: list[dict[str, float]]) -> None:

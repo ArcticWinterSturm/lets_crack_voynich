@@ -46,11 +46,15 @@ import numpy as np
 import cipher_units as cu
 import core_vocabulary as cv
 import gallows_e_setting as ges
-import word_order_operations as wo
+from box.language import word_order
 import page_colour_core_echo as pce
 from pathlib import Path
 from collections import Counter
 from dataclasses import dataclass
+from box.control.information import as_numbers
+from box.control.information import conditional_mi
+from box.control.information import conditional_entropy
+from box.control.information import cross_word_correlation
 
 SEED = 2612
 NULL_DRAWS = 20
@@ -96,11 +100,11 @@ def main() -> None:
     rng = random.Random(SEED)
     corpus.use_reading("remotefox")
     print(__doc__.split("\n\n")[0].strip())
-    print("\nreading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3, first", wo.SIZE, "tokens each\n")
+    print("\nreading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3, first", word_order.SIZE, "tokens each\n")
     print(PREDICTION)
     print(TOOL_CHANGES)
 
-    hands = wo.manuscript_hands()
+    hands = word_order.manuscript_hands()
     print("\n" + "=" * 110 + f"\nMANUSCRIPT: I(variable; page | word without it), null: pages permuted inside every word without it ({NULL_DRAWS} draws)")
     print_header()
     results = {}
@@ -120,7 +124,7 @@ def main() -> None:
     pooled = cv.Lines("hands 1-3", pooled_lines, [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = wo.BookWords.of(pooled, rng)
+    book = word_order.BookWords.of(pooled, rng)
     shape = hands["hand 2"]
     numbers = [ges.count_core_e(w) for line in pooled_lines for w in line if ges.has_high(w)]
     print("\n" + "=" * 110 + f"\nCHECKS: Latin, {len(paths)} texts, shape of hand 2, e in the core set per page / word / paragraph in a share {SHARES} of the words with a high sign; variable e")
@@ -137,7 +141,7 @@ def main() -> None:
     print("  median [min max] over the texts")
     print(f"  {'candidate':18}" + "".join(f"{k:>24}" for k in CONTROL_KEYS))
     for candidate, results_of in rows.items():
-        print(f"  {candidate:18}" + "".join(f"{wo.cell([getattr(r, k) for r in results_of]):>24}" for k in CONTROL_KEYS))
+        print(f"  {candidate:18}" + "".join(f"{word_order.cell([getattr(r, k) for r in results_of]):>24}" for k in CONTROL_KEYS))
     print(f"  [{time.time() - started:.0f} s]")
 
     print("\n" + "=" * 110 + "\nCHECKS AND VERDICT")
@@ -178,7 +182,7 @@ def verdict_word(ok: bool) -> str:
     return "pass" if ok else "FAIL"
 
 
-def tokens_of(text: wo.Written, variable: str) -> list[Token]:
+def tokens_of(text: word_order.Written, variable: str) -> list[Token]:
     """The words with a high sign: page, the word without the variable, the variable (number of e, or k / t)."""
     out = []
     for line, page in zip(text.lines, text.pages):
@@ -240,31 +244,6 @@ def measure(tokens: list[Token], rng: random.Random) -> Result:
     )
 
 
-def conditional_mi(groups: list[tuple[list, list]]) -> float:
-    """Plug-in I(value; page | word) in bits, weighted by the tokens of each word."""
-    total = sum(len(v) for v, _ in groups)
-    if not total:
-        return math.nan
-    out = 0.0
-    for values, pages in groups:
-        n = len(values)
-        joint = Counter(zip(values, pages))
-        pv, pp = Counter(values), Counter(pages)
-        out += sum(c * math.log2(c * n / (pv[v] * pp[p])) for (v, p), c in joint.items()) / total
-    return out
-
-
-def conditional_entropy(groups: list[tuple[list, list]]) -> float:
-    total = sum(len(v) for v, _ in groups)
-    if not total:
-        return math.nan
-    out = 0.0
-    for values, _ in groups:
-        n = len(values)
-        out -= sum(c * math.log2(c / n) for c in Counter(values).values()) / total
-    return out
-
-
 def agreement(groups: list[tuple[list, list]], rng: random.Random) -> float:
     """Pearson over pages of the mean shift (value - its word's mean) in two random halves of the words, mean of HALVINGS."""
     shifts = []
@@ -288,39 +267,6 @@ def agreement(groups: list[tuple[list, list]], rng: random.Random) -> float:
         b = [sums[1][p] / counts[1][p] for p in common]
         rs.append(float(np.corrcoef(a, b)[0, 1]))
     return float(np.mean(rs)) if rs else math.nan
-
-
-def cross_word_correlation(groups: list[tuple[list, list]], _pages: list[str] | None) -> float:
-    """Mean product of the shifts of two tokens of one page with different words, over the mean square shift."""
-    page_sum: Counter = Counter()
-    page_n: Counter = Counter()
-    word_page_sum: Counter = Counter()
-    word_page_n: Counter = Counter()
-    square, total = 0.0, 0
-    for k, (values, pages) in enumerate(groups):
-        x = as_numbers(values)
-        x = x - x.mean()
-        square += float((x**2).sum())
-        total += len(x)
-        for v, p in zip(x, pages):
-            page_sum[p] += v
-            page_n[p] += 1
-            word_page_sum[(k, p)] += v
-            word_page_n[(k, p)] += 1
-    if not total or not square:
-        return math.nan
-    within_sum = Counter()
-    within_n = Counter()
-    for (k, p), v in word_page_sum.items():
-        within_sum[p] += v * v
-        within_n[p] += word_page_n[(k, p)] ** 2
-    products = sum((page_sum[p] ** 2 - within_sum[p]) / 2 for p in page_sum)
-    pairs = sum((page_n[p] ** 2 - within_n[p]) / 2 for p in page_n)
-    return (products / pairs) / (square / total) if pairs else math.nan
-
-
-def as_numbers(values: list) -> np.ndarray:
-    return np.array([1.0 if v == "k" else 0.0 for v in values]) if isinstance(values[0], str) else np.array([float(v) for v in values])
 
 
 def print_header() -> None:

@@ -68,8 +68,8 @@ import time
 import random
 import numpy as np
 import bench_neighbours as bn
-import bench_shape_page as bsp
-import page_e_given_skeleton as pe
+from box.control import page_value
+from box.control import information
 
 from box import control
 from box import sources
@@ -330,17 +330,17 @@ def page_measure(tokens: list[Token], rng: random.Random) -> dict:
     if not groups:
         return {"tokens": len(tokens), "kept": 0, "excess": math.nan, "sd": math.nan, "z": math.nan, "cross": math.nan, "cross_z": math.nan, "one": 1.0}
 
-    real = pe.conditional_mi(groups)
+    real = information.conditional_mi(groups)
     cross = categorical_cross(groups)
     nrng = np.random.default_rng(rng.randrange(2**32))
     nulls, crosses = [], []
     for _ in range(PAGE_DRAWS):
         shuffled = [(values, list(nrng.permutation(pages))) for values, pages in groups]
-        nulls.append(pe.conditional_mi(shuffled))
+        nulls.append(information.conditional_mi(shuffled))
         crosses.append(categorical_cross(shuffled))
     mean, sd = float(np.mean(nulls)), float(np.std(nulls, ddof=1))
     cmean, csd = float(np.nanmean(crosses)), float(np.nanstd(crosses, ddof=1))
-    h = pe.conditional_entropy(groups)
+    h = information.conditional_entropy(groups)
     return {
         "tokens": len(tokens),
         "kept": sum(len(ts) for ts in kept),
@@ -464,8 +464,8 @@ def neighbour_measure(company: Company, rng: random.Random) -> dict:
     return out
 
 
-def as_bsp(tokens: list[Token]) -> list[bsp.Token]:
-    return [bsp.Token(t.page, t.key, t.form, False) for t in tokens]
+def as_bsp(tokens: list[Token]) -> list[page_value.Token]:
+    return [page_value.Token(t.page, t.key, t.form, False) for t in tokens]
 
 
 def with_forms(tokens: list[Token], forms: list) -> list[Token]:
@@ -481,11 +481,11 @@ def options(tokens: list[Token]) -> dict[tuple, list[str]]:
 
 def dealt(tokens: list[Token], rng: random.Random) -> list[Token]:
     """The forms permuted among the tokens of every word: nothing of page or neighbours left."""
-    return with_forms(tokens, [t.value for t in bsp.deal(as_bsp(tokens), rng)])
+    return with_forms(tokens, [t.value for t in page_value.deal(as_bsp(tokens), rng)])
 
 
 def page_plant(tokens: list[Token], share: float, rng: random.Random) -> list[Token]:
-    return with_forms(tokens, [t.value for t in bsp.page_plant(as_bsp(tokens), share, rng, True)])
+    return with_forms(tokens, [t.value for t in page_value.page_plant(as_bsp(tokens), share, rng, True)])
 
 
 def cont_plant(tokens: list[Token], share: float, rng: random.Random) -> list[Token]:

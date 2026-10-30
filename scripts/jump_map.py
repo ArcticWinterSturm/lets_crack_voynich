@@ -76,7 +76,7 @@ import argparse
 import numpy as np
 from box.plaintext import latin17
 from box.wheel import machine_spaces
-import icount_instruction as ic
+from box.wheel import icount
 
 from box import report
 from box import control
@@ -195,7 +195,7 @@ class Placer:
     """Placements of words on the wheel (icount_instruction.Fit) and what a line of them gives the measures."""
 
     def __init__(self) -> None:
-        self.fit = ic.Fit()
+        self.fit = icount.Fit()
         self._arcs: dict = {}
         self._own: dict = {}
 
@@ -244,8 +244,8 @@ class Pairs:
                 for a, b in zip(line, line[1:]):
                     if a is not None and b is not None:
                         rows.append((page, a, b))
-        pages = ic.codes([r[0] for r in rows]) if rows else np.zeros(0, dtype=np.int64)
-        seams = ic.codes([(r[0], r[1].seam) for r in rows]) if rows else np.zeros(0, dtype=np.int64)
+        pages = icount.codes([r[0] for r in rows]) if rows else np.zeros(0, dtype=np.int64)
+        seams = icount.codes([(r[0], r[1].seam) for r in rows]) if rows else np.zeros(0, dtype=np.int64)
         words = {}
         fw = np.array([words.setdefault(r[1].written, len(words)) for r in rows], dtype=np.int64)
         sw = np.array([words.setdefault(r[2].written, len(words)) for r in rows], dtype=np.int64)
@@ -262,7 +262,7 @@ class Pairs:
 
 def dealt(strata: np.ndarray, rng: np.random.Generator) -> np.ndarray:
     """A permutation of the slots inside every stratum."""
-    return ic.within(strata, rng)
+    return icount.within(strata, rng)
 
 
 def repeat_rows(pairs: Pairs, group: str, rng: np.random.Generator) -> dict:
@@ -303,7 +303,7 @@ def jump_data(pairs: Pairs, placer: Placer, group: str, without_same: bool = Fal
     if without_same:
         f[pairs.second == group] = math.nan
     keep = ~np.isnan(f)
-    return JumpData(f[keep], ic.groups(list(pairs.seam[keep])) if keep.any() else np.zeros(0, dtype=np.int64), (pairs.first == group)[keep])
+    return JumpData(f[keep], icount.groups(list(pairs.seam[keep])) if keep.any() else np.zeros(0, dtype=np.int64), (pairs.first == group)[keep])
 
 
 def measure_jump(data: JumpData, rng: random.Random) -> dict:
@@ -363,7 +363,7 @@ def trigger_rows(pairs: Pairs, rng: np.random.Generator) -> tuple[list[str], dic
 
 
 def mutual(g: np.ndarray, c: np.ndarray) -> float:
-    return ic.plug_in_mi(g.astype(np.int64), ic.codes(list(c)))
+    return icount.plug_in_mi(g.astype(np.int64), icount.codes(list(c)))
 
 
 VERBOSE = {r: machine_spaces.Batch(unit="verbose", shape="thread", piece="whole", step="none", geometry="T34", output=f"r{r}") for r in (1, 3)}
@@ -378,7 +378,7 @@ def reach(cells, target: tuple[str, ...]) -> list[int | None]:
     return out
 
 
-def write_plant(layout: list[tuple[str, list[int]]], letters: list[int], target: tuple[str, ...], share: float, jump: bool, seed: int, shim: ic.Shim) -> Text:
+def write_plant(layout: list[tuple[str, list[int]]], letters: list[int], target: tuple[str, ...], share: float, jump: bool, seed: int, shim: icount.Shim) -> Text:
     """Wave 2's writer over the hand's layout; in a share of words the target item, the beak moved to it (jump) or not."""
     cells = machine_spaces.real_wheel()
     reachable = reach(cells, target)
@@ -431,7 +431,7 @@ def target_units(group: str) -> tuple[str, ...]:
 def item_readings(place: int) -> list[tuple[str, ...]]:
     from box import wheel
 
-    state = wheel.Wheel(discs=ic.DISCS)
+    state = wheel.Wheel(discs=icount.DISCS)
     return [r for p in wheel.pieces(state, sides=(wheel.FRONT,)) if p.ring == 1 and p.place == place and p.part == "whole" for r in p.readings]
 
 
@@ -456,7 +456,7 @@ def probe() -> None:
     placer = Placer()
     hand = manuscript_text(sources.pages(hands="2"))
     pairs = Pairs.of(hand)
-    shim = ic.Shim([t.canon for _, lines in hand for line in lines for t in line if t])
+    shim = icount.Shim([t.canon for _, lines in hand for line in lines for t in line if t])
     letters = latin17.LatinModel.letters_of(latin17.PLANT_TEXT, 40_000, skip=2000)
     for group in ("q", "sh", "so"):
         share = group_share(pairs, group)
@@ -554,7 +554,7 @@ def main() -> None:
     targets = {g: target_units(g) for g in GROUPS}
     print("  plant targets (wave 2's ring 1 cells): " + "; ".join(f"{g} {'.'.join(t)}" for g, t in targets.items()))
     for h in HANDS:
-        shim = ic.Shim([t.canon for _, lines in hands[h] for line in lines for t in line if t])
+        shim = icount.Shim([t.canon for _, lines in hands[h] for line in lines for t in line if t])
         for k in range(REPLICATES):
             prng = random.Random(SEED * 10 + 100 * int(h) + k)
             start = prng.randrange(len(letters))

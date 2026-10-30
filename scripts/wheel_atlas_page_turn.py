@@ -42,6 +42,7 @@ import random
 import argparse
 import corpus
 import wheel_atlas as wa
+from box.wheel import atlas
 from collections import Counter
 from collections import defaultdict
 import wheel_atlas_rules as rules
@@ -58,8 +59,8 @@ def main() -> None:
     parser.add_argument("--draws", type=int, default=DRAWS)
     args = parser.parse_args()
 
-    wheel = wa.load_wheel()
-    index = wa.PieceIndex(wheel)
+    wheel = atlas.load_wheel()
+    index = atlas.PieceIndex(wheel)
     relations = rules.Relations(wheel)
     words = wa.top_words()
     pages = page_tokens({word.eva for word in words})
@@ -69,7 +70,7 @@ def main() -> None:
     for letters in (True, False):
         admits = {}
         for word in words:
-            run = wa.decompose(wa.word_readings(word.variants, rs_hook=False), index, backward=False, letters=letters)
+            run = wa.decompose(atlas.word_readings(word.variants, rs_hook=False), index, backward=False, letters=letters)
             if run.best is None or run.best[0] > 0 or run.best[1] < 2:
                 continue
             deltas = rules.delta_mask(run.kept, index, relations)

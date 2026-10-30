@@ -95,13 +95,13 @@ import contextlib
 import word_parts
 from pathlib import Path
 from lines import GLYPHS
-from slot_rings import cut
+from box.sources.slot_cut import cut
 from q_marker import LOCUS
 from variants import merge
-from unglued import fits
-from unglued import glue
-from unglued import Cutter
-from unglued import cut_by
+from box.sources.glue import fits
+from box.sources.glue import glue
+from box.sources.glue import Cutter
+from box.sources.glue import cut_by
 from q_marker import tokenize
 from q_marker import PAGE_VAR
 from q_marker import INLINE_TAG
@@ -112,9 +112,9 @@ from q_marker import ALTERNATIVE
 from q_marker import PAGE_HEADER
 from dataclasses import fields
 from dataclasses import dataclass
-from unglued import glue_rates
+from box.sources.glue import glue_rates
 from q_marker import INLINE_COMMENT
-from unglued import manuscript_cutter
+from box.sources.glue import manuscript_cutter
 
 SOURCE = Path("ZL3b-n.txt")
 TABLE = Path("corpus/tokens.tsv")

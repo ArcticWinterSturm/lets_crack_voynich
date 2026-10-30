@@ -39,22 +39,22 @@ PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/i_state_mark.py --k1
 
 from __future__ import annotations
 
-import re
 import sys
 import time
 import argparse
 import e_state_mark as esm
+from box.language import e_state
 
 from box import control
 from box import sources
 from collections import Counter
 from dataclasses import replace
+from box.language.i_tokens import tokens_of
 
 SEED = 2628
 K1_04_CHANGES = "K1 moved to the plant 0.4 after the look (the plant of the row calibrated on the dealt text, K1 at 0.2 may be the limit of the plant, not of the measure)."
 
 HANDS = esm.HANDS
-FAMILY = re.compile(r"ai+n")
 PREDICTION = """\
 RemoteFox (26 Oct): by the page ("nastavení / skok"): A holds, B holds (a setting of the page), D does not hold.
 Fable: "nevím, pro i nikdo neměřil" (no prediction).
@@ -74,26 +74,8 @@ Decision (fixed before the run): "by the page" fits when A holds in >= 2 hands a
   "no" in >= 2 hands. Otherwise undecided."""
 
 
-def tokens_of(text) -> list[esm.Token]:
-    out = []
-    for page in text:
-        for p, paragraph in enumerate(page.paragraphs):
-            for k, line in enumerate(paragraph):
-                rank = 0
-                for n, w in enumerate(line):
-                    if "?" in w.written:
-                        continue
-                    m = FAMILY.search(w.written)
-                    if m is None:
-                        continue
-                    key = f"{w.written[: m.start() + 1]}·{w.written[m.end() - 1 :]}"
-                    out.append(esm.Token(page.name, key, m.end() - m.start() - 2, k == 0, (page.name, p, k), rank, 0 < n < len(line) - 1))
-                    rank += 1
-    return out
-
-
 def rules(k1_04: bool = False) -> dict[str, control.Rule]:
-    a = replace(esm.page_rule("z >= 3", "excess", esm.SHOW, ""), prediction=f"(a) number of i | word without it\n{PREDICTION}")
+    a = replace(esm.page_rule("z >= 3", "excess", e_state.SHOW, ""), prediction=f"(a) number of i | word without it\n{PREDICTION}")
     if k1_04:
         a = replace(a, checks=tuple(c for c in a.checks if c.name != "K1"), changes=K1_04_CHANGES)
     return {
@@ -108,7 +90,7 @@ def rules(k1_04: bool = False) -> dict[str, control.Rule]:
     }
 
 
-def describe(name: str, tokens: list[esm.Token]) -> None:
+def describe(name: str, tokens: list[e_state.Token]) -> None:
     values = Counter(t.value for t in tokens)
     print(f"\n  {name}: {len(tokens)} words of the family on {len({t.page for t in tokens})} pages; i: " + "  ".join(f"{v}:{values[v]}" for v in sorted(values)))
     groups: dict[object, Counter] = {}
@@ -123,7 +105,7 @@ def describe(name: str, tokens: list[esm.Token]) -> None:
 def main() -> None:
     args = parse_args()
     texts = {f"hand {h}": sources.pages(hands=h) for h in HANDS}
-    measures = {"A": esm.measure, "B": esm.measure, "D": esm.neighbours}
+    measures = {"A": e_state.measure, "B": e_state.measure, "D": esm.neighbours}
     tag = " (K1 0.4)" if args.k1_04 else ""
     runs = {key: control.Control(f"i_state_mark {key}{tag if key == 'A' else ''}", rule, measures[key], SEED + k, None, __file__) for k, (key, rule) in enumerate(rules(args.k1_04).items())}
     print(runs["A"].header(sources.banner(*texts.values())))
@@ -143,9 +125,9 @@ def main() -> None:
     for name, tokens in hands.items():
         for k in range(esm.REPLICATES):
             text = f"{name} #{k}"
-            esm.controls(runs["A"], tokens, text)
-            esm.controls(runs["B"], tokens, text)
-            esm.controls(runs["D"], tokens, text, line=True)
+            e_state.controls(runs["A"], tokens, text)
+            e_state.controls(runs["B"], tokens, text)
+            e_state.controls(runs["D"], tokens, text, line=True)
             print(f"  controls {text} [{time.time() - started:.0f} s]", file=sys.stderr, flush=True)
 
     verdicts = {}

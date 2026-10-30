@@ -58,12 +58,12 @@ import numpy as np
 import cipher_units as cu
 import core_vocabulary as cv
 import cipher_units_slots as cus
-import word_order_operations as wo
+from box.language import word_order
 from pathlib import Path
 from collections import Counter
 
 SEED = 2610
-SIZE = wo.SIZE
+SIZE = word_order.SIZE
 PLANT_SHARE = 0.5
 RANDOM_SPLITS = 5
 PAGE_ROW_FLOOR = 5
@@ -112,11 +112,11 @@ def main() -> None:
     print(PREDICTION)
     print(TOOL_CHANGES)
 
-    hands = wo.manuscript_hands()
+    hands = word_order.manuscript_hands()
     pooled = cv.Lines("hands 1-3", [line for h in hands.values() for line in h.lines], [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = wo.BookWords.of(pooled, rng)
+    book = word_order.BookWords.of(pooled, rng)
     shape = hands["hand 2"]
     page_words = PageWords.of(shape)
 
@@ -125,7 +125,7 @@ def main() -> None:
         print("\n" + "=" * 110 + "\nMANUSCRIPT: page colour of each part of the word")
         for name, text in hands.items():
             manuscript[name] = colour_parts(text, rng)
-            manuscript[f"{name}, shuffled across the hand"] = colour_parts(wo.shuffled_across(text, rng), rng)
+            manuscript[f"{name}, shuffled across the hand"] = colour_parts(word_order.shuffled_across(text, rng), rng)
         for name, text in hands_rs_hook().items():
             manuscript[name] = colour_parts(text, rng)
         print_parts(manuscript)
@@ -147,25 +147,25 @@ def main() -> None:
     fits: dict[str, list[dict[str, float]]] = {"e book words": [], "e page words": []}
     for k, path in enumerate(paths, 1):
         words = [w.lower() for w in cus.read_words(path, cv.READ_LIMIT)]
-        ciphers = {"text": wo.Cipher.of([tuple(w) for w in words], seam, units, rng)}
-        base = wo.build("0 base", words, [], ciphers, shape, seam, units, book, rng)
+        ciphers = {"text": word_order.Cipher.of([tuple(w) for w in words], seam, units, rng)}
+        base = word_order.build("0 base", words, [], ciphers, shape, seam, units, book, rng)
         frequencies = Counter(c for w in words[:SIZE] for c in w)
         latin["0 base"].append(colour_parts(base, rng))
         for mode in ("frame", "core"):
             latin[f"{mode} plant"].append(colour_parts(planted(base, mode, ciphers["text"], frequencies, args.plant_share, rng), rng))
         if not args.skip_filler:
-            book_filler = wo.build("e book words", words, [], ciphers, shape, seam, units, book, rng)
+            book_filler = word_order.build("e book words", words, [], ciphers, shape, seam, units, book, rng)
             page_filler = write_page_filler([c for w in words for c in w], shape, seam, units, book, page_words, rng)
             for name, text in (("e book words", book_filler), ("e page words", page_filler)):
                 latin[name].append(colour_parts(text, rng))
-                fits[name].append(wo.measure_text(text, rng))
+                fits[name].append(word_order.measure_text(text, rng))
         print(f"  {k}/{len(paths)} {path.stem}  [{time.time() - started:.0f} s]", file=sys.stderr, flush=True)
     print_latin(latin)
     if not args.skip_filler and not args.skip_manuscript:
-        measured = {f"hand {h}": wo.measure_text(hands[f"hand {h}"], rng) for h in cu.HANDS}
+        measured = {f"hand {h}": word_order.measure_text(hands[f"hand {h}"], rng) for h in cu.HANDS}
         print("\n  the I140 mode, the filler from the book against from the same page of hand 2: word_order_operations.measure_text")
-        wo.print_summary("latin", fits, measured)
-        wo.report_fit("latin", fits, measured)
+        word_order.print_summary("latin", fits, measured)
+        word_order.report_fit("latin", fits, measured)
     print(f"  [{time.time() - started:.0f} s]")
 
     print("\n" + "=" * 110 + "\nCHECKS AND VERDICT")
@@ -182,7 +182,7 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def hands_rs_hook() -> dict[str, wo.Written]:
+def hands_rs_hook() -> dict[str, word_order.Written]:
     """word_order_operations.manuscript_hands with a bare r or s read as either."""
     docs = cus.manuscript_docs(rs_hook=True)
     out = {}
@@ -194,35 +194,35 @@ def hands_rs_hook() -> dict[str, wo.Written]:
             k += meta.paragraph_first
             paragraphs.append(f"{meta.page}:{k}")
         lines = [[cut.best[key][0] for key in line] for line in doc.lines]
-        out[f"{doc.name}, rs_hook"] = wo.Written(doc.name, lines, [m.page for m in doc.meta], paragraphs).first(SIZE)
+        out[f"{doc.name}, rs_hook"] = word_order.Written(doc.name, lines, [m.page for m in doc.meta], paragraphs).first(SIZE)
     return out
 
 
-def colour_parts(text: wo.Written, rng: random.Random) -> dict[str, dict[str, float]]:
+def colour_parts(text: word_order.Written, rng: random.Random) -> dict[str, dict[str, float]]:
     """page_colour of the text with every word replaced by each of its parts, per definition."""
     out = {}
     for definition in DEFINITIONS:
         split = {w: cus.slots(cus.Word(w, ()), definition)[0] for line in text.lines for w in line}
-        row = {"whole": wo.page_colour(text, rng)}
-        row["start"] = wo.page_colour(mapped(text, lambda w: split[w][0]), rng)
-        row["end"] = wo.page_colour(mapped(text, lambda w: split[w][2]), rng)
-        row["frame"] = wo.page_colour(mapped(text, lambda w: split[w][0] + split[w][2]), rng)
-        row["core"] = wo.page_colour(mapped(text, lambda w: split[w][1]), rng)
+        row = {"whole": word_order.page_colour(text, rng)}
+        row["start"] = word_order.page_colour(mapped(text, lambda w: split[w][0]), rng)
+        row["end"] = word_order.page_colour(mapped(text, lambda w: split[w][2]), rng)
+        row["frame"] = word_order.page_colour(mapped(text, lambda w: split[w][0] + split[w][2]), rng)
+        row["core"] = word_order.page_colour(mapped(text, lambda w: split[w][1]), rng)
         rnd_frame = rnd_core = 0.0
         for _ in range(RANDOM_SPLITS):
             frame_part, core_part = random_split(text, split, rng)
-            rnd_frame += wo.page_colour(frame_part, rng) / RANDOM_SPLITS
-            rnd_core += wo.page_colour(core_part, rng) / RANDOM_SPLITS
+            rnd_frame += word_order.page_colour(frame_part, rng) / RANDOM_SPLITS
+            rnd_core += word_order.page_colour(core_part, rng) / RANDOM_SPLITS
         row["rnd frame"], row["rnd core"] = rnd_frame, rnd_core
         out[definition] = row
     return out
 
 
-def mapped(text: wo.Written, part) -> wo.Written:
-    return wo.Written(text.name, [[part(w) for w in line] for line in text.lines], text.pages, text.paragraphs)
+def mapped(text: word_order.Written, part) -> word_order.Written:
+    return word_order.Written(text.name, [[part(w) for w in line] for line in text.lines], text.pages, text.paragraphs)
 
 
-def random_split(text: wo.Written, split: dict, rng: random.Random) -> tuple[wo.Written, wo.Written]:
+def random_split(text: word_order.Written, split: dict, rng: random.Random) -> tuple[word_order.Written, word_order.Written]:
     """Every token: as many units as its core picked at random places (kept in order), the rest the frame-sized part."""
     frames, cores = [], []
     for line in text.lines:
@@ -233,10 +233,10 @@ def random_split(text: wo.Written, split: dict, rng: random.Random) -> tuple[wo.
             c.append(tuple(u for i, u in enumerate(w) if i in picked))
         frames.append(f)
         cores.append(c)
-    return (wo.Written(text.name, frames, text.pages, text.paragraphs), wo.Written(text.name, cores, text.pages, text.paragraphs))
+    return (word_order.Written(text.name, frames, text.pages, text.paragraphs), word_order.Written(text.name, cores, text.pages, text.paragraphs))
 
 
-def planted(base: wo.Written, mode: str, cipher: wo.Cipher, frequencies: Counter, share: float, rng: random.Random) -> wo.Written:
+def planted(base: word_order.Written, mode: str, cipher: word_order.Cipher, frequencies: Counter, share: float, rng: random.Random) -> word_order.Written:
     """A page setting: one plain letter per page (by frequency), its unit in front of (frame) or inside the core of share of the words of 4+ units."""
     letters, weights = list(frequencies), list(frequencies.values())
     unit_of = {page: cipher.substitution[rng.choices(letters, weights)[0]] for page in sorted(set(base.pages))}
@@ -249,7 +249,7 @@ def planted(base: wo.Written, mode: str, cipher: wo.Cipher, frequencies: Counter
                 w = w[:k] + (unit_of[page],) + w[k:]
             out.append(w)
         lines.append(out)
-    return wo.Written(f"{mode} plant", lines, base.pages, base.paragraphs)
+    return word_order.Written(f"{mode} plant", lines, base.pages, base.paragraphs)
 
 
 class PageWords:
@@ -260,7 +260,7 @@ class PageWords:
         self.whole = whole
 
     @classmethod
-    def of(cls, shape: wo.Written) -> PageWords:
+    def of(cls, shape: word_order.Written) -> PageWords:
         rows: dict[str, dict[str, list]] = {}
         whole: dict[str, list] = {}
         for line, page in zip(shape.lines, shape.pages):
@@ -276,26 +276,26 @@ class PageWords:
         return rng.choice(row if len(row) >= PAGE_ROW_FLOOR else self.whole[page])
 
 
-def write_page_filler(letters: list[str], shape: wo.Written, seam: cv.SeamTable, units: list[str], book: wo.BookWords, page_words: PageWords, rng: random.Random) -> wo.Written:
+def write_page_filler(letters: list[str], shape: word_order.Written, seam: cv.SeamTable, units: list[str], book: word_order.BookWords, page_words: PageWords, rng: random.Random) -> word_order.Written:
     """word_order_operations.write_filler ("e book words") with the filler drawn from the words of the same page of the shape."""
     alphabet = sorted(set(letters))
     content = dict(zip(alphabet, rng.sample(book.commonest, len(alphabet))))
     stream = iter(letters)
     lines, pages, paragraphs = [], [], []
-    for slot in wo.lay_out(SIZE, shape):
+    for slot in word_order.lay_out(SIZE, shape):
         page = slot.page.split(":", 1)[1]
         previous = cv.START
         line = []
         for _ in range(slot.length):
-            letter = next(stream, None) if rng.random() < wo.CONTENT_SHARE else None
+            letter = next(stream, None) if rng.random() < word_order.CONTENT_SHARE else None
             core = content[letter] if letter is not None else page_words.draw(page, previous, rng)
-            word = wo.with_errors((), core, seam, units, rng)
+            word = word_order.with_errors((), core, seam, units, rng)
             line.append(word)
             previous = word[-1]
         lines.append(line)
         pages.append(slot.page)
         paragraphs.append(slot.paragraph)
-    return wo.Written("e page words", lines, pages, paragraphs)
+    return word_order.Written("e page words", lines, pages, paragraphs)
 
 
 def print_parts(rows: dict[str, dict[str, dict[str, float]]]) -> None:
@@ -307,7 +307,7 @@ def print_parts(rows: dict[str, dict[str, dict[str, float]]]) -> None:
             print(f"  {name[:39]:40}" + "".join(f"{fmt(r[p]):>10}" for p in PARTS) + f"{fmt(r['frame'] - r['rnd frame']):>11}{fmt(r['core'] - r['rnd core']):>10}")
 
 
-def print_units(hands: dict[str, wo.Written]) -> None:
+def print_units(hands: dict[str, word_order.Written]) -> None:
     """Which three units the colour measure takes in each part (units2), and how many units a word has per part."""
     print("\n  the three commonest units the measure takes (units2), and the mean units per word")
     for name, text in hands.items():
@@ -316,16 +316,16 @@ def print_units(hands: dict[str, wo.Written]) -> None:
         parts = {"whole": tokens, "frame": [s + e for s, _, e in split], "core": [c for _, c, _ in split]}
         cells = []
         for part, words in parts.items():
-            top = [u for u, _ in Counter(u for w in words for u in w).most_common(wo.COLOUR_UNITS)]
+            top = [u for u, _ in Counter(u for w in words for u in w).most_common(word_order.COLOUR_UNITS)]
             cells.append(f"{part} {' '.join(cu.show((u,)) for u in top)} ({np.mean([len(w) for w in words]):.2f} units)")
         print(f"  {name:8} " + "   ".join(cells) + f"   words with an empty core {np.mean([not c for _, c, _ in split]):.2f}")
 
 
-def print_examples(name: str, text: wo.Written, rng: random.Random) -> None:
-    rows = [(line[1:-1], page) for line, page in zip(text.lines, text.pages) if len(line) >= wo.MIN_LINE_WORDS]
+def print_examples(name: str, text: word_order.Written, rng: random.Random) -> None:
+    rows = [(line[1:-1], page) for line, page in zip(text.lines, text.pages) if len(line) >= word_order.MIN_LINE_WORDS]
     labels = cus.encode([page for _, page in rows])
     nrng = np.random.default_rng(rng.randrange(2**32))
-    nulls = [nrng.permutation(labels) for _ in range(wo.COLOUR_DRAWS)]
+    nulls = [nrng.permutation(labels) for _ in range(word_order.COLOUR_DRAWS)]
     lines_on = Counter(page for _, page in rows)
     print(f"\n  {name}: {len(rows)} lines, {len(lines_on)} pages")
     for k, slot in enumerate(("start", "core", "end")):
@@ -334,7 +334,7 @@ def print_examples(name: str, text: wo.Written, rng: random.Random) -> None:
         scored = []
         for piece, _ in pieces.most_common(EXAMPLE_PIECES):
             x = np.array([sum(cus.slots(cus.Word(w, ()), "units2")[0][k] == piece for w in inner) / len(inner) for inner, _ in rows])
-            excess = wo.r_squared(labels, x) - float(np.mean([wo.r_squared(h, x) for h in nulls]))
+            excess = word_order.r_squared(labels, x) - float(np.mean([word_order.r_squared(h, x) for h in nulls]))
             by_page = {}
             for (inner, page), v in zip(rows, x):
                 by_page.setdefault(page, []).append(v)
@@ -346,7 +346,7 @@ def print_examples(name: str, text: wo.Written, rng: random.Random) -> None:
         print(f"    {slot:5} {shown}")
 
 
-def print_adjacent(name: str, text: wo.Written, rng: random.Random) -> None:
+def print_adjacent(name: str, text: word_order.Written, rng: random.Random) -> None:
     def share(lines: list[list[cu.Units]]) -> float:
         pairs = [(a, b) for line in lines for a, b in zip(line, line[1:])]
         return sum(a == b for a, b in pairs) / len(pairs)
@@ -368,7 +368,7 @@ def print_latin(latin: dict[str, list[dict[str, dict[str, float]]]]) -> None:
             values = {p: [r[definition][p] for r in rows] for p in PARTS}
             values["frame exc"] = [r[definition]["frame"] - r[definition]["rnd frame"] for r in rows]
             values["core exc"] = [r[definition]["core"] - r[definition]["rnd core"] for r in rows]
-            print(f"  {candidate:14}" + "".join(f"{wo.cell(v):>22}" for v in values.values()))
+            print(f"  {candidate:14}" + "".join(f"{word_order.cell(v):>22}" for v in values.values()))
 
 
 def report(latin: dict[str, list[dict[str, dict[str, float]]]], manuscript: dict[str, dict[str, dict[str, float]]]) -> None:

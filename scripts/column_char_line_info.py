@@ -69,7 +69,7 @@ import time
 import corpus
 import random
 import numpy as np
-import lamac_ramstav as rs
+from box.language import reading_units
 from collections import Counter
 from dataclasses import dataclass
 
@@ -252,7 +252,7 @@ def is_e(readings: tuple[tuple[str, ...], ...]) -> bool:
 
 def split(word: Units) -> tuple[Units, Units, Units]:
     kinds = ["high" if is_high(u) else "e" if is_e(u) else "other" for u in word]
-    span = rs.core_span(kinds, "he", False, "erun")
+    span = reading_units.core_span(kinds, "he", False, "erun")
     if span is None:
         return word, (), ()
     lo, hi = span

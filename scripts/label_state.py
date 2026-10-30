@@ -57,8 +57,8 @@ from itertools import combinations
 from dataclasses import dataclass
 from collections import Counter
 from collections import defaultdict
-from label_pages import read
-from label_pages import MINIMUM
+from box.sources.labels import read
+from box.sources.labels import MINIMUM
 from canon_alphabet import unit_readings
 
 KINDS = {"Lz": "figure", "Ln": "figure", "Lt": "water", "Ls": "star", "Lf": "plant", "Lp": "plant", "Lc": "vessel"}

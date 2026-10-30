@@ -594,13 +594,13 @@ def sieve_report(space: str, writers: list[dict], found: dict | None) -> str:
     """sigma_e, sigma_i (given skeleton / word) and the edge of every writer against hands 2 and 3 (bands 0.5-2 x)."""
     if not writers:
         return f"\nsieve {space}: no sieve checkpoints"
-    import wheel_e_inverse as wei
+    from box.score import sigma_bands
 
-    hands = {h: wei.manuscript_sigmas(wei.manuscript_tokens(h)) for h in wei.HANDS}
+    hands = {h: sigma_bands.manuscript_sigmas(sigma_bands.manuscript_tokens(h)) for h in sigma_bands.HANDS}
     table = sieve_writers(space)
 
     def band(value: float, key: str) -> bool:
-        return all(wei.in_band(value, hands[h][key]) == "in" for h in wei.HANDS)
+        return all(sigma_bands.in_band(value, hands[h][key]) == "in" for h in sigma_bands.HANDS)
 
     e = [band(w["e"], "e") for w in writers]
     i = [band(w["i"], "i") for w in writers]

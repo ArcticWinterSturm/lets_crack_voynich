@@ -80,7 +80,7 @@ import numpy as np
 from box import report
 from box import control
 from box import sources
-from f57v_device import fold
+from box.wheel.device_letters import fold
 from box.wheel import BACK
 from box.wheel import FRONT
 from box.wheel.disc import cuts_on_ring

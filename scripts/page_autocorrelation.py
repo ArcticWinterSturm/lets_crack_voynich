@@ -37,7 +37,7 @@ import numpy as np
 import page_turn_jump as ptj
 import core_vocabulary as cv
 import gallows_e_setting as ges
-import word_order_operations as wo
+from box.language import word_order
 import page_colour_core_echo as pce
 from pathlib import Path
 from collections import Counter
@@ -92,7 +92,7 @@ def main() -> None:
     pooled = cv.Lines("hands 1-3", pooled_lines, [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = wo.BookWords.of(pooled, rng)
+    book = word_order.BookWords.of(pooled, rng)
     numbers = [ges.count_core_e(w) for line in pooled_lines for w in line if ges.has_high(w)]
     rows: dict[tuple[str, str], list[dict]] = {}
     for shape_name, shape in hands.items():
@@ -144,7 +144,7 @@ def verdict(r: dict) -> str:
     return "undecided"
 
 
-def measure(text: wo.Written, variable: str, rng: random.Random) -> dict[str, float]:
+def measure(text: word_order.Written, variable: str, rng: random.Random) -> dict[str, float]:
     means_of = ptj.page_values(text, variable)
     m = np.array([means_of[p] for p in dict.fromkeys(text.pages) if p in means_of])
     real = autocorrelation(m)

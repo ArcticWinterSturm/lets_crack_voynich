@@ -63,8 +63,7 @@ import multiprocessing
 import functools
 import statistics
 import numpy as np
-import e_state_mark as esm
-import i_state_mark as ism
+from box.language import i_tokens
 import f66r_column_e as fce
 from box.plaintext import latin17
 from box.wheel import readback
@@ -73,15 +72,22 @@ from box import control
 from box import sources
 from dataclasses import dataclass
 from concurrent.futures import ProcessPoolExecutor
+from box.score.sigma_bands import BAND
+from box.score.sigma_bands import HANDS
+from box.score.sigma_bands import Token
+from box.score.sigma_bands import i_raw
+from box.score.sigma_bands import in_band
+from box.score.sigma_bands import grid_sigmas
+from box.score.sigma_bands import hand_lengths
+from box.score.sigma_bands import latin_stream
+from box.score.sigma_bands import tokens_of_pages
+from box.score.sigma_bands import manuscript_sigmas
+from box.score.sigma_bands import manuscript_tokens
 
 SEED = 2641
 WORDS = 400
 PAIR_SETTINGS = 68
-BAND = (0.5, 2.0)
-HANDS = ("2", "3")
 BESIDE_HANDS = ("1",)
-MIN_PAGE_E = fce.MIN_PAGE_ITEMS["e"]
-MIN_PAGE_I = fce.MIN_PAGE_ITEMS["i"]
 MIN_STEP2_E = 100
 NULL_DRAWS = 999
 PLANT_REPLICATES = 5
@@ -143,13 +149,6 @@ class Writer:
         return f"{b.unit} {b.shape} {b.piece} {b.step} {'cw' if self.direction == 1 else 'ccw'}{sense}"
 
 
-@dataclass(frozen=True)
-class Token:
-    page: object
-    key: object
-    value: int
-
-
 class Fixed:
     """A page with no sign inside it: the beak reset to sigma at the first word, the alphabet's origin held."""
 
@@ -179,49 +178,6 @@ def settings(rng: random.Random) -> tuple[list[tuple[int, int]], list[tuple[int,
     beak = [(s, 0) for s in range(readback.NPOS)]
     every = [(s, o) for s in range(readback.NPOS) for o in range(latin17.NPLACE)]
     return beak, rng.sample(every, PAIR_SETTINGS)
-
-
-def latin_stream(letters: int) -> list[int]:
-    """Folded Latin letters from the period's Latin texts in order, long enough for every chunk."""
-    out: list[int] = []
-    for text in sources.corpora.texts("latin"):
-        out += latin17.LatinModel.letters_of(text.name, 80_000)
-        if len(out) >= letters:
-            return out[:letters]
-    raise ValueError(f"the Latin texts hold {len(out)} letters, {letters} needed")
-
-
-def canonical_length(word) -> int:
-    return len(min(word.readings(), key=lambda r: (len(r), r)))
-
-
-def hand_lengths() -> list[int]:
-    return [canonical_length(w) for h in HANDS for page in sources.pages(hands=h) for para in page.paragraphs for line in para for w in line if "?" not in w.written]
-
-
-def e_value(written: str) -> tuple[object, int]:
-    p = esm.parse(written)
-    return p.skeleton, p.total
-
-
-def i_value(written: str) -> tuple[object, int] | None:
-    return fce.i_item(written)
-
-
-def i_raw(written: str) -> int:
-    found = ism.FAMILY.search(written)
-    return found.end() - found.start() - 2 if found else 0
-
-
-def sigma_of(tokens: list[Token], min_items: int) -> float:
-    """f66r_column_e.page_sigma; NaN with fewer than two pages that hold enough items."""
-    pages = {t.page for t in tokens}
-    counts = {p: 0 for p in pages}
-    for t in tokens:
-        counts[t.page] += 1
-    if sum(n >= min_items for n in counts.values()) < 2:
-        return math.nan
-    return fce.page_sigma(tokens, min_items)[0]
 
 
 def page_means(tokens: list[Token]) -> dict[object, float]:
@@ -264,25 +220,6 @@ def write(writer: Writer, table: readback.WheelTable, sigma: int, origin: int, c
     return ["".join(word) for word in words]
 
 
-def tokens_of_pages(pages: dict[object, list[str]]) -> tuple[list[Token], list[Token], list[Token], list[Token]]:
-    e_tok, e_raw, i_tok, i_all = [], [], [], []
-    for page, words in pages.items():
-        for w in words:
-            key, value = e_value(w)
-            e_tok.append(Token(page, key, value))
-            e_raw.append(Token(page, 0, value))
-            found = i_value(w)
-            if found is not None:
-                i_tok.append(Token(page, *found))
-            i_all.append(Token(page, 0, i_raw(w)))
-    return e_tok, e_raw, i_tok, i_all
-
-
-def grid_sigmas(pages: dict[object, list[str]]) -> dict[str, float]:
-    e_tok, e_raw, i_tok, i_all = tokens_of_pages(pages)
-    return {"e": sigma_of(e_tok, MIN_PAGE_E), "e raw": sigma_of(e_raw, MIN_PAGE_E), "i": sigma_of(i_tok, MIN_PAGE_I), "i raw": sigma_of(i_all, MIN_PAGE_E)}
-
-
 def measure_writer(writer: Writer) -> dict:
     """Step 1 for one machine: sigma per grid, and mu_e(s) on the beak grid."""
     cache_writer()
@@ -301,31 +238,6 @@ def measure_writer(writer: Writer) -> dict:
         "mu": np.array([mu[k] for k in range(readback.NPOS)]),
         "units per word": statistics.fmean(len(w) for words in beak.values() for w in words),
     }
-
-
-def manuscript_tokens(hand: str) -> dict[str, list]:
-    text = sources.pages(hands=hand)
-    e = esm.tokens_all(esm.words_of(text))
-    i = ism.tokens_of(text)
-    raw_i = [Token(w.page, 0, i_raw(w.written)) for page in text for para in page.paragraphs for line in para for w in line if "?" not in w.written]
-    return {
-        "e": [Token(t.page, t.key, t.value) for t in e],
-        "e raw": [Token(t.page, 0, t.value) for t in e],
-        "i": [Token(t.page, t.key, t.value) for t in i],
-        "i raw": raw_i,
-        "e rs": [Token(t.page, esm.rs_merged(w.parsed), w.parsed.total) for t, w in zip(e, esm.words_of(text))],
-    }
-
-
-def manuscript_sigmas(tokens: dict[str, list]) -> dict[str, float]:
-    return {k: sigma_of(v, MIN_PAGE_I if k == "i" else MIN_PAGE_E) for k, v in tokens.items()}
-
-
-def in_band(value: float, reference: float) -> str:
-    if math.isnan(value):
-        return "nan"
-    ratio = value / reference
-    return "under" if ratio < BAND[0] else "over" if ratio > BAND[1] else "in"
 
 
 def circular(a: np.ndarray, b: np.ndarray, n: int) -> np.ndarray:
@@ -441,7 +353,7 @@ def main() -> None:
 
     print("\n" + "=" * 110 + "\nTHE a FAMILY ON THE WHEEL (every item with ai+n, its number of i)")
     for ring in (1, 3, 4):
-        found = sorted({(g.text, i_raw(g.text)) for g in sources.wheel.glyphs(ring) if ism.FAMILY.search(g.text)})
+        found = sorted({(g.text, i_raw(g.text)) for g in sources.wheel.glyphs(ring) if i_tokens.FAMILY.search(g.text)})
         print(f"  ring {ring}: " + ", ".join(f"{t} ({n})" for t, n in found))
 
     table = readback.WheelTable.real()

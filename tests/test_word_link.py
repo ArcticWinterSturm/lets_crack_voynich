@@ -1,10 +1,8 @@
 import math
 import pytest
 import random
-from types import SimpleNamespace
 
 import word_link as wl
-import lamac_hruba as hruba
 
 SMALL = {"groups": ("latin", "oldczech"), "windows": 2, "draws": 4}
 
@@ -66,13 +64,6 @@ def test_record_fields_are_flat_and_rounded():
     assert fields["wl_class"] in ("degenerate", "garbage", "language", "none")
     assert {"wl_word", "wl_inner", "wl_core", "wl_length", "wl_top", "wl_predict", "wl_inner_z", "wl_div_entropy"} <= set(fields)
     assert all(not isinstance(v, float) or math.isfinite(v) for v in fields.values())
-
-
-def test_read_lines_follow_the_scorers_pieces_and_skip_words_without_a_turn():
-    cut = [[["a", "b"], ["c"]], [["d"], ["e", "f"]]]
-    turns = [[0, None], [1, 1]]
-    sc = SimpleNamespace(out=["x", "", "y", "z", "w"])
-    assert hruba.read_lines(cut, turns, sc) == [["x", None], ["y", "zw"]]
 
 
 def test_predictability_is_full_for_a_cycle_and_low_for_a_language():

@@ -2,7 +2,8 @@ import random
 from types import SimpleNamespace
 
 import f66r_column_e as fce
-import i_state_mark as ism
+from box.score import page_sigma
+from box.language import i_tokens
 
 
 def lines_by_sign(values_by_sign: dict[str, list[list[int]]]) -> list[fce.Line]:
@@ -16,7 +17,7 @@ def lines_by_sign(values_by_sign: dict[str, list[list[int]]]) -> list[fce.Line]:
 def test_i_item_is_the_key_and_value_of_i_state_mark():
     words = "daiin okal qokain dain chol aiiin otaiin".split()
     page = SimpleNamespace(name="f1r", paragraphs=[[[SimpleNamespace(written=w) for w in words]]])
-    assert [fce.i_item(w) for w in words if fce.i_item(w)] == [(t.key, t.value) for t in ism.tokens_of([page])]
+    assert [page_sigma.i_item(w) for w in words if page_sigma.i_item(w)] == [(t.key, t.value) for t in i_tokens.tokens_of([page])]
 
 
 def test_measure_finds_a_strong_column_and_not_a_flat_one():

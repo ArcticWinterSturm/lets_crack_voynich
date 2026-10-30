@@ -85,7 +85,7 @@ import itertools
 import unicodedata
 import corpus
 import numpy as np
-import lamac_kolo as kolo
+from box.sources import ring_table
 import canon_alphabet as canon
 from pathlib import Path
 from collections import Counter
@@ -187,7 +187,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def f57v_wheel() -> Wheel:
-    rings = kolo.load_rings()
+    rings = ring_table.load_rings()
     return Wheel({ring: [(first_reading(text), start, end) for text, start, end in rings[ring]] for ring in (1, 2, 3, 4)})
 
 

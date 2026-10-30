@@ -1,6 +1,7 @@
 from types import SimpleNamespace
 
 import i_state_mark as ism
+from box.language import i_tokens
 
 
 def page(name: str, lines: list[str]) -> SimpleNamespace:
@@ -10,7 +11,7 @@ def page(name: str, lines: list[str]) -> SimpleNamespace:
 
 def test_tokens_take_the_number_of_i_and_blank_it_in_the_key():
     text = [page("f1r", ["daiin okal qokain dain chol", "aiiin s?ain otaiin"])]
-    got = [(t.key, t.value, t.pos, t.inner, t.first_line) for t in ism.tokens_of(text)]
+    got = [(t.key, t.value, t.pos, t.inner, t.first_line) for t in i_tokens.tokens_of(text)]
     assert got == [
         ("da·n", 2, 0, False, True),
         ("qoka·n", 1, 1, True, True),

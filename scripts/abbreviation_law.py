@@ -54,7 +54,7 @@ import argparse
 import numpy as np
 import cipher_units as cu
 import core_vocabulary as cv
-import lamac_ramstav as ramstav
+from box.language import reading_units
 import cipher_units_slots as cus
 from pathlib import Path
 from scipy.stats import spearmanr
@@ -184,8 +184,8 @@ def manuscript(rs_hook: bool) -> dict[str, list[tuple[tuple[str, ...], tuple[boo
 
 def frame(key: tuple) -> tuple[bool, bool]:
     """lamac_ramstav's cut (Reading()) on a word's canon readings: is the front frame, is the back frame not empty."""
-    reading = ramstav.Reading()
-    span = ramstav.core_span([ramstav.unit_kind(u) for u in key], reading.core, reading.sh_core, reading.no_high)
+    reading = reading_units.Reading()
+    span = reading_units.core_span([reading_units.unit_kind(u) for u in key], reading.core, reading.sh_core, reading.no_high)
     if span is None:
         return True, False
 

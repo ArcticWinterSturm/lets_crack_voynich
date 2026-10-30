@@ -66,7 +66,7 @@ import itertools
 import numpy as np
 from box.plaintext import latin17
 from box.wheel import machine_spaces
-import icount_instruction as ic
+from box.wheel import icount
 
 from box import report
 from box import control
@@ -284,7 +284,7 @@ class Chain:
     """Placements on the wheel (icount_instruction.Fit) and the line's chain of nearest placements."""
 
     def __init__(self) -> None:
-        self.fit = ic.Fit()
+        self.fit = icount.Fit()
         self._steps: dict = {}
 
     def placed(self, word: Word | None, reading: str) -> list:
@@ -383,7 +383,7 @@ def sites_table(text: Text, reading: str, chain: Chain, keep_examples: int = 0) 
                     rows.append((site.bench, found[0], found[1]))
                     keys.append(key)
     arr = np.array(rows, dtype=bool).reshape(-1, 3)
-    return Sites(arr[:, 0], {"any": arr[:, 1], "24": arr[:, 2]}, ic.groups(keys), words, placed_count, benches_all, examples)
+    return Sites(arr[:, 0], {"any": arr[:, 1], "24": arr[:, 2]}, icount.groups(keys), words, placed_count, benches_all, examples)
 
 
 EMPTY = Sites(np.zeros(0, dtype=bool), {"any": np.zeros(0, dtype=bool), "24": np.zeros(0, dtype=bool)}, np.zeros(0, dtype=np.int64), 0, 0, 0)
@@ -406,7 +406,7 @@ def measure_for(rule: str):
             return head | {"rate": math.nan, "null mean": math.nan, "sd": math.nan, "excess": math.nan, "z": math.nan}
         real = float((label & hit).sum()) / n
         nrng = np.random.default_rng(rng.randrange(2**32))
-        nulls = np.array([float((label[ic.within(strata, nrng)] & hit).sum()) / n for _ in range(NULL_DRAWS)])
+        nulls = np.array([float((label[icount.within(strata, nrng)] & hit).sum()) / n for _ in range(NULL_DRAWS)])
         mean, sd = float(nulls.mean()), float(nulls.std(ddof=1))
         return head | {"rate": real, "null mean": mean, "sd": sd, "excess": real - mean, "z": (real - mean) / sd if sd else math.nan}
 
@@ -496,7 +496,7 @@ def benched(units: tuple[str, ...], marks: set[int], flavour: str) -> tuple[str,
     return tuple(out)
 
 
-def plant_texts(bases: list[Base], rule: str, flavour: str, per_word: float, shim: ic.Shim, seed: int) -> tuple[Text, Text, int]:
+def plant_texts(bases: list[Base], rule: str, flavour: str, per_word: float, shim: icount.Shim, seed: int) -> tuple[Text, Text, int]:
     """The plant and the plant neg (as many benches at random sites), the same slips; and the number of benches."""
     rng = random.Random(seed)
     places = [(w, k) for w, base in enumerate(bases) for k in eligible(base, rule, flavour)]
@@ -594,7 +594,7 @@ def probe() -> None:
     chain = Chain()
     hand = manuscript_text(sources.pages(hands="2"), "hand 2")
     print(f"  hand 2 benches per word {hand.benches_per_word():.3f}", flush=True)
-    shim = ic.Shim([w.readings()[0] for w in sources.pages(hands="2").words() if w.readings()])
+    shim = icount.Shim([w.readings()[0] for w in sources.pages(hands="2").words() if w.readings()])
     letters = latin17.LatinModel.letters_of(latin17.PLANT_TEXT, 40_000, skip=2000)
     bases = write_base(layout_of(hand), letters, random.Random(SEED + 999))
     print(f"  base words {len(bases)}, with a ring 4 glyph {sum(len(b.starts) == 2 for b in bases)}  [{time.time() - started:.0f} s]", flush=True)
@@ -654,7 +654,7 @@ def main() -> None:
 
     letters = latin17.LatinModel.letters_of(latin17.PLANT_TEXT, 40_000, skip=2000)
     for h in HANDS:
-        shim = ic.Shim([w.readings()[0] for w in raw[h].words() if w.readings()])
+        shim = icount.Shim([w.readings()[0] for w in raw[h].words() if w.readings()])
         per_word = hands[h].benches_per_word()
         for k in range(REPLICATES):
             prng = random.Random(SEED * 10 + 100 * int(h) + k)

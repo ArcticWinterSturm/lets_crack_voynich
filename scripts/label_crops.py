@@ -33,9 +33,9 @@ from PIL import ImageDraw
 from PIL import ImageFont
 from dataclasses import dataclass
 from collections import defaultdict
-from label_pages import read
-from label_pages import Page
-from label_pages import MINIMUM
+from box.sources.labels import read
+from box.sources.labels import Page
+from box.sources.labels import MINIMUM
 
 MINIMUM_USES = 2
 TILE = 400

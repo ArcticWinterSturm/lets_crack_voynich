@@ -47,9 +47,9 @@ import random
 import argparse
 import statistics
 import numpy as np
-import e_state_mark as esm
-import i_state_mark as ism
-import bench_shape_page as bsp
+from box.language import e_words
+from box.language import i_tokens
+from box.control import page_value
 
 from box import control
 from box import sources
@@ -58,13 +58,15 @@ from functools import partial
 from dataclasses import dataclass
 from collections import Counter
 from collections.abc import Callable
+from box.score.page_sigma import i_item
+from box.score.page_sigma import page_sigma
+from box.score.page_sigma import MIN_PAGE_ITEMS
 
 SEED = 2630
 PERMUTATIONS = 2000
 REPLICATES = 40
 STRENGTHS = (0.5, 1.0, 2.0, 3.0, 4.0, 6.0, 8.0)
 MIN_LINES = 2
-MIN_PAGE_ITEMS = {"e": 20, "i": 8}
 REFERENCE_HANDS = ("1", "2", "3")
 FOUND = 0.8
 SHOW = ("lines", "signs", "F", "null mean", "sd", "excess", "z", "p", "eta2")
@@ -107,21 +109,13 @@ class Baseline:
 
 
 def e_item(written: str) -> tuple[object, int]:
-    p = esm.parse(written)
-    return p.skeleton, esm.cap(p.total)
+    p = e_words.parse(written)
+    return p.skeleton, e_words.cap(p.total)
 
 
 def e_rs_item(written: str) -> tuple[object, int]:
-    p = esm.parse(written)
-    return esm.rs_merged(p), esm.cap(p.total)
-
-
-def i_item(written: str) -> tuple[object, int] | None:
-    """The key and the number of i exactly as i_state_mark.tokens_of."""
-    m = ism.FAMILY.search(written)
-    if m is None:
-        return None
-    return f"{written[: m.start() + 1]}·{written[m.end() - 1 :]}", m.end() - m.start() - 2
+    p = e_words.parse(written)
+    return e_words.rs_merged(p), e_words.cap(p.total)
 
 
 VARIABLES = {"e": Variable("e", e_item), "e rs": Variable("e rs", e_rs_item), "i": Variable("i", i_item)}
@@ -247,21 +241,6 @@ def measure(data: tuple[list[Line], Baseline], rng: random.Random, min_lines: in
     }
 
 
-def page_sigma(tokens: list[esm.Token], min_items: int) -> tuple[float, int]:
-    """The sd of the true page means of the excess per token over the key's mean in the hand, and the number of pages."""
-    sums: dict[object, list[int]] = {}
-    for t in tokens:
-        sums.setdefault(t.key, []).append(t.value)
-    means = {k: statistics.fmean(v) for k, v in sums.items()}
-    by_page: dict[str, list[float]] = {}
-    for t in tokens:
-        by_page.setdefault(t.page, []).append(t.value - means[t.key])
-    pages = [xs for xs in by_page.values() if len(xs) >= min_items]
-    page_means = [statistics.fmean(xs) for xs in pages]
-    sampling = statistics.fmean(statistics.variance(xs) / len(xs) for xs in pages)
-    return math.sqrt(max(statistics.variance(page_means) - sampling, 0.0)), len(pages)
-
-
 def shift(value: int, by: float, low: int, high: int, rng: random.Random) -> int:
     whole = math.floor(by)
     moved = value + whole + (1 if rng.random() < by - whole else 0)
@@ -282,7 +261,7 @@ def plant(lines: list[Line], base: Baseline, strength: float, sigma: float, rng:
             options = base.values.get(key, [value])
             value = rng.choice(options)
             value = shift(value, shifts[line.sign], min(options), max(options), rng)
-            if rng.random() < bsp.ERRORS:
+            if rng.random() < page_value.ERRORS:
                 value = rng.choice(sorted(set(options)))
             items.append((key, value))
         out.append(Line(line.sign, line.locus, tuple(items)))
@@ -354,7 +333,7 @@ def main() -> None:
     print("\n" + "=" * 110 + "\nTHE SIZE OF THE PAGE EFFECT (sigma: sd of the true page means of the excess per word, hands 1 2 3 and beside)")
     hand_tokens = {h: sources.pages(hands=h) for h in (*REFERENCE_HANDS, "5")}
     sigmas = {}
-    for v, tokens_of in (("e", lambda t: esm.tokens_all(esm.words_of(t))), ("i", ism.tokens_of)):
+    for v, tokens_of in (("e", lambda t: e_words.tokens_all(e_words.words_of(t))), ("i", i_tokens.tokens_of)):
         per = {h: page_sigma(tokens_of(text), MIN_PAGE_ITEMS[v]) for h, text in hand_tokens.items()}
         sigmas[v] = statistics.median(per[h][0] for h in REFERENCE_HANDS)
         print(f"  {v}: " + "  ".join(f"hand {h} {s:.3f} ({n} pages)" for h, (s, n) in per.items()) + f"  -> sigma {sigmas[v]:.3f} per word (median of hands {', '.join(REFERENCE_HANDS)})")

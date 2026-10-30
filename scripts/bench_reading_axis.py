@@ -80,10 +80,10 @@ from dataclasses import dataclass
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import corpus  # noqa: E402
-import lamac_kolo  # noqa: E402
+from box.sources import ring_table  # noqa: E402
 import page_readings  # noqa: E402
 import page_seed  # noqa: E402
-import sieve_grammar as sg  # noqa: E402
+from box.language import unit_stream  # noqa: E402
 from q_marker import LOCUS  # noqa: E402
 from q_marker import PAGE_VAR  # noqa: E402
 from q_marker import tokenize  # noqa: E402
@@ -311,7 +311,7 @@ def all_words(pages: dict[str, list[list[Tokens]]]) -> list[Tokens]:
 
 
 def wheel_items(reading: Reading) -> list[tuple[str, list[Word]]]:
-    rings = lamac_kolo.load_rings()
+    rings = ring_table.load_rings()
     return [(text, realize(eva_tokens(text), reading, cap=9)) for r in (1, 2, 3, 4) for text, _, _ in rings[r]]
 
 
@@ -426,11 +426,11 @@ def plant_check(pages: dict[str, list[list[Tokens]]], readings: list[Reading], r
 
 def plant_text(truth: Reading, machine: tuple[tuple[int, ...], str], shape: list[list[int]], foreign: list[Word], rng: random.Random) -> list[Tokens]:
     """Latin written by the wheel read in `truth`, rendered by the scribe into tokens (B for the bench)."""
-    rings = lamac_kolo.load_rings()
+    rings = ring_table.load_rings()
     ring_set, edit = machine
     ring_items = {r: [realize(eva_tokens(t), truth)[0] for t, _, _ in rings[r]] for r in ring_set}
     cells = [(r, i) for r in ring_set for i, units in enumerate(ring_items[r]) if len(units) >= 2 or r == 4]
-    chunks = sg.plain_chunks("latin", "group", rng)
+    chunks = unit_stream.plain_chunks("latin", "group", rng)
     letters = "abcdefghilmnopqrstu"
     key = {c: cells[rng.randrange(len(cells))] for c in letters}
     out: list[Tokens] = []

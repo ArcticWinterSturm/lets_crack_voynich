@@ -86,31 +86,30 @@ import math
 import time
 import random
 import argparse
-import itertools
 import numpy as np
-import e_state_mark as esm
+from box.language import e_state
 from box.plaintext import latin17
 from box.wheel import machine_spaces
 
 from box import report
 from box import control
 from box import sources
-from box import wheel
 from collections import Counter
 from dataclasses import dataclass
 from box.control.plant import scribe
+from box.wheel.icount import Fit
+from box.wheel.icount import Shim
+from box.wheel.icount import UNIT
+from box.wheel.icount import codes
+from box.wheel.icount import groups
+from box.wheel.icount import within
+from box.wheel.icount import plug_in_mi
 
 SEED = 2651
 HANDS = ("1", "2", "3")
 FAMILY = re.compile(r"a(i{1,3})([nr])")
 FAMILY_RS = re.compile(r"a(i{1,3})([nrs])")
-UNIT = re.compile(r"^a(i+)([nr])$")
-WHEEL_FORM = {"n": "aiin", "r": "aiir"}
-DISCS = "12|34"
-CLICK = 360 / 68
-CLIP = 17
 QUARTER = 17
-MOST = 2
 NULL_DRAWS = 200
 K_NULL_DRAWS = 500
 REPLICATES = 4
@@ -168,8 +167,8 @@ def tokens_of(text, rs_hook: bool = False) -> list[Token]:
     return out
 
 
-def e_tokens(tokens: list[Token]) -> list[esm.Token]:
-    return [esm.Token(t.page, (t.stem, t.count), 0 if t.end == "n" else 1, t.first_line, t.line, t.pos, t.inner) for t in tokens]
+def e_tokens(tokens: list[Token]) -> list[e_state.Token]:
+    return [e_state.Token(t.page, (t.stem, t.count), 0 if t.end == "n" else 1, t.first_line, t.line, t.pos, t.inner) for t in tokens]
 
 
 def e_rule() -> control.Rule:
@@ -178,10 +177,10 @@ def e_rule() -> control.Rule:
         checks=(
             control.Check("K1", "page 0.2", "z >= 3"),
             control.Check("K1 0.4", "page 0.4", "z >= 3"),
-            control.Check("K2", ("0 dealt", f"skeleton {esm.SKELETON_SHARE}"), "z >= 3", "at most 0.1"),
+            control.Check("K2", ("0 dealt", f"skeleton {e_state.SKELETON_SHARE}"), "z >= 3", "at most 0.1"),
         ),
         power=control.Power(effect="excess", sd="sd", reference="page 0.2", share=0.5),
-        show=esm.SHOW,
+        show=e_state.SHOW,
         prediction=f"(E) the ending n / r by the page | stem and number of i\n{PREDICTION}",
     )
 
@@ -204,11 +203,6 @@ class Joint:
 
     def with_values(self, count: np.ndarray, end: np.ndarray) -> Joint:
         return Joint(self.page, self.stem, count, end)
-
-
-def codes(values: list) -> np.ndarray:
-    index = {v: k for k, v in enumerate(dict.fromkeys(values))}
-    return np.array([index[v] for v in values], dtype=np.int64)
 
 
 def residuals(value: np.ndarray, key: np.ndarray) -> np.ndarray:
@@ -246,13 +240,6 @@ def pearson(blocks: list[tuple[np.ndarray, np.ndarray, np.ndarray]]) -> float:
         return math.nan
     sx, sy = math.sqrt(np.average(x * x, weights=w)), math.sqrt(np.average(y * y, weights=w))
     return float(np.average(x * y, weights=w) / (sx * sy)) if sx and sy else math.nan
-
-
-def within(labels: np.ndarray, rng: np.random.Generator) -> np.ndarray:
-    """An index that permutes the tokens among those with the same label: values[within(labels, rng)]."""
-    out = np.empty(len(labels), dtype=np.int64)
-    out[np.argsort(labels, kind="stable")] = np.lexsort((rng.random(len(labels)), labels))
-    return out
 
 
 def in_stem(joint: Joint, rng: np.random.Generator) -> Joint:
@@ -316,18 +303,6 @@ def k_rule() -> control.Rule:
     )
 
 
-def plug_in_mi(x: np.ndarray, y: np.ndarray) -> float:
-    """I(x; y) in bits from the counts."""
-    if len(x) == 0:
-        return math.nan
-    nx, ny = x.max() + 1, y.max() + 1
-    table = np.bincount(x * ny + y, minlength=nx * ny).reshape(nx, ny).astype(float)
-    p = table / table.sum()
-    px, py = p.sum(1, keepdims=True), p.sum(0, keepdims=True)
-    nz = p > 0
-    return float((p[nz] * np.log2(p[nz] / (px @ py)[nz])).sum())
-
-
 def conditional_mi(x: np.ndarray, y: np.ndarray, z: np.ndarray) -> float:
     """I(x; y | z), the pages weighted by their tokens."""
     return float(sum((z == v).mean() * plug_in_mi(x[z == v], y[z == v]) for v in np.unique(z)))
@@ -347,63 +322,6 @@ def describe_j(name: str, joint: Joint, rng: random.Random) -> str:
     z1 = (real - np.mean(n1)) / np.std(n1, ddof=1)
     z2 = (real - np.mean(n2)) / np.std(n2, ddof=1)
     return f"  {name:12} I(i; end | page) {real:.4f} bit (pooled I(i; end) {pooled:.4f}); N1 {np.mean(n1):.4f} +- {np.std(n1, ddof=1):.4f} z {z1:+.1f}; N2 {np.mean(n2):.4f} +- {np.std(n2, ddof=1):.4f} z {z2:+.1f}"
-
-
-class Fit:
-    """Words on the wheel f57v (box.wheel): placements of 1-2 pieces of one thread, fewest pieces only; pairs by the smallest step."""
-
-    def __init__(self) -> None:
-        self.state = wheel.Wheel(discs=DISCS)
-        self.discs = len(self.state.groups)
-        self.pieces = wheel.pieces(self.state, sides=(wheel.FRONT,))
-        self._placed: dict[tuple, list] = {}
-        self._pairs: dict[tuple, tuple | None] = {}
-
-    def placed(self, readings: tuple) -> list:
-        if readings not in self._placed:
-            found = wheel.placements(readings, self.pieces, most=MOST)
-            fewest = min((len(p.pieces) for p in found), default=0)
-            self._placed[readings] = [p for p in found if len(p.pieces) == fewest]
-        return self._placed[readings]
-
-    def anchor(self, readings: tuple) -> tuple:
-        """The anchor's readings: the a-family unit put back to the wheel's form; where that does not compose, the stem alone."""
-        normal = tuple(dict.fromkeys(tuple(WHEEL_FORM[m.group(2)] if (m := UNIT.match(u)) else u for u in r) for r in readings))
-        if self.placed(normal):
-            return normal
-        stem = tuple(dict.fromkeys(s for r in readings if (s := tuple(u for u in r if not UNIT.match(u)))))
-        return stem if stem and self.placed(stem) else ()
-
-    def pair(self, word: tuple, after: tuple) -> tuple | None:
-        """(delta in clicks, rings of the next word, the two placements) of the smallest step, or None."""
-        anchor = self.anchor(word)
-        key = (anchor, after)
-        if key not in self._pairs:
-            first, second = self.placed(anchor) if anchor else [], self.placed(after)
-            best = None
-            for a, b in itertools.product(first, second):
-                total, dtheta, turns = wheel.step_between(a, b, self.discs)
-                if best is None or total < best[0]:
-                    best = (total, centre_move(a, b, dtheta - (turns[1] if self.discs > 1 else 0.0)), a, b)
-            if best is None:
-                self._pairs[key] = None
-            else:
-                delta = int(max(-CLIP, min(CLIP, round(best[1] / CLICK))))
-                rings = "+".join(str(r) for r in sorted({p.ring for p in best[3].pieces}))
-                self._pairs[key] = (delta, rings, best[2], best[3])
-        return self._pairs[key]
-
-
-def centre_move(a, b, fallback: float) -> float:
-    """
-    The move between two placements from the middles of their arcs, on the inner disc when both use it, else on
-    the outer one; neither shared: the smallest step's own move (fallback).
-    """
-    for disc in (1, 0):
-        x, y = a.arc(disc), b.arc(disc)
-        if x is not None and y is not None:
-            return ((y[0] + y[1]) / 2 - (x[0] + x[1]) / 2 + 180) % 360 - 180
-    return fallback
 
 
 @dataclass(frozen=True)
@@ -453,11 +371,6 @@ def placed(tokens: list[Token], fit: Fit, inner: bool = True, rs_hook: bool = Fa
     )
 
 
-def groups(keys: list) -> np.ndarray:
-    """The stratum of every token as a label."""
-    return codes(keys) if keys else np.zeros(0, dtype=np.int64)
-
-
 def movable(labels: np.ndarray) -> int:
     """Tokens in a stratum with more than one token (the others never move under the null)."""
     n = np.bincount(labels) if len(labels) else np.zeros(0, dtype=np.int64)
@@ -504,19 +417,6 @@ def two_rule(name: str, plant: str, what: str) -> control.Rule:
         show=SHOW2,
         prediction=f"({name}) {what}\n{PREDICTION}",
     )
-
-
-class Shim:
-    """What control.plant.scribe takes from a Book, in the wheel's letters: the hand's units by frequency, a start unit for the third slip."""
-
-    def __init__(self, tokens: list[tuple[str, ...]]) -> None:
-        counts = Counter(u for w in tokens for u in w)
-        self.units = [u for u, _ in counts.most_common()]
-        self.weights = [c for _, c in counts.most_common()]
-        self.seam = self
-
-    def draw_overall(self, rng: random.Random) -> tuple[str, ...]:
-        return (rng.choices(self.units, self.weights)[0],)
 
 
 BATCHES = {ring: machine_spaces.Batch(unit="verbose", shape="thread", piece="whole", step="none", geometry="T34", output=f"r{ring}", ivalue="state") for ring in (1, 3)}
@@ -658,7 +558,7 @@ def main() -> None:
     tokens_rs = {h: tokens_of(t, rs_hook=True) for h, t in texts.items()}
 
     runs = {
-        "E": control.Control("icount_instruction E", e_rule(), esm.measure, SEED, None, __file__),
+        "E": control.Control("icount_instruction E", e_rule(), e_state.measure, SEED, None, __file__),
         "K": control.Control("icount_instruction K", k_rule(), measure_k, SEED + 1, None, __file__),
         "step": control.Control("icount_instruction step", two_rule("S_step", "plant step", "I(number of i; delta to the next word)"), measure_step, SEED + 2, None, __file__),
         "ring": control.Control("icount_instruction ring", two_rule("S_ring", "plant ring", "I(number of i; rings of the next word)"), measure_ring, SEED + 3, None, __file__),
@@ -685,7 +585,7 @@ def main() -> None:
     progress.advance(1, "part 1 manuscript")
     for h in HANDS:
         for k in range(REPLICATES):
-            esm.controls(runs["E"], e_tokens(tokens[h]), f"hand {h} #{k}")
+            e_state.controls(runs["E"], e_tokens(tokens[h]), f"hand {h} #{k}")
     for unit, members in K_UNITS.items():
         for k in range(REPLICATES):
             for candidate in K_CANDIDATES:

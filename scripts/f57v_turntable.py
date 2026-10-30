@@ -63,11 +63,11 @@ import math
 import corpus
 import metrics
 import quickjs
-import label_pages
+from box.sources import labels
 import f57v_drawing
 import f57v_reading as reading
-import wheel_device_trial as trial
-import wheel_device_step2 as device
+from figures import device_text
+from figures import device_tables
 from PIL import Image
 from pathlib import Path
 from PIL import ImageDraw
@@ -715,22 +715,22 @@ def svg(shapes: list[str]) -> str:
 
 def device_data() -> dict:
     text = corpus.paragraphs(metrics.LAYERS["written"], language="B")
-    rests = Counter(device.rest_of(word) for paragraph in text for line in paragraph for word in line if device.rest_of(word))
-    units = trial.units_of(trial.PLAIN["latin"].read_text().split(), "syllable")
-    starts = {f"{end}|{head}": [["".join(start), times] for start, times in cell.most_common()] for (end, head), cell in device.start_table(text).items()}
+    rests = Counter(device_tables.rest_of(word) for paragraph in text for line in paragraph for word in line if device_tables.rest_of(word))
+    units = device_text.units_of(device_text.PLAIN["latin"].read_text().split(), "syllable")
+    starts = {f"{end}|{head}": [["".join(start), times] for start, times in cell.most_common()] for (end, head), cell in device_tables.start_table(text).items()}
     return {
         "ring": ["".join(rest) for rest, _ in rests.most_common(RING_WORDS)],
         "places": {unit: place for place, (unit, _) in enumerate(Counter(units).most_common())},
         "starts": starts,
-        "row": [reading.READ.get(("prstenec2", sign), sign) for sign in trial.ROW],
-        "madeUp": list(trial.MADE_UP),
-        "line": trial.LINE,
+        "row": [reading.READ.get(("prstenec2", sign), sign) for sign in device_text.ROW],
+        "madeUp": list(device_text.MADE_UP),
+        "line": device_text.LINE,
         "samples": samples(),
     }
 
 
 def samples() -> dict[str, str]:
-    pages = label_pages.read()
+    pages = labels.read()
     return {line.locus: " ".join("".join(word) for word in line.words) for name in SAMPLE_PAGES for line in [line for line in pages[name].lines if line.kind.startswith("P")][:SAMPLE_LINES]}
 
 

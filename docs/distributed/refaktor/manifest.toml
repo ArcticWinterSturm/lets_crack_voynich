@@ -4499,6 +4499,14 @@ hranicni = true
 rez = ["machines_appended", "machines_grille", "machines_labels", "machines_synthesis", "cipher_family", "facts", "core_gain", "topic_locality", "unglued_machines"]
 
 [[skript]]
+jmeno = "metrics_machines.py"
+cil = "archive"
+duvod = "část metrics.py, kterou fáze 1b odřízla (řez rez výš): módy tables, machines, verify, languages, compare, summary, markdown a míry ze síta faktů a generátorů strojů; doslova"
+posledni_zmena = "2026-10-30"
+importuji = 0
+fakta = ["C12", "C14", "C15"]
+
+[[skript]]
 jmeno = "substitute.py"
 cil = "box/language"
 duvod = "záměna tvarů; pod variants"

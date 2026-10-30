@@ -34,7 +34,7 @@ from dataclasses import dataclass
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import corpus  # noqa: E402
-import lamac_kolo as kolo  # noqa: E402
+from box.sources import ring_table  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
 
 SEED = 7
@@ -128,13 +128,13 @@ def main() -> None:
 
 def wheel_items() -> list[tuple[Units, int]]:
     """Every item of the four rings in the canon's units with its ring, in RemoteFox's reading of the wheel."""
-    rings = kolo.load_rings()
+    rings = ring_table.load_rings()
     return [(canonical(text), ring) for ring in RINGS for text, _, _ in rings[ring]]
 
 
 def wheel_words() -> list[Key]:
     """The items of rings 1 and 3 as words with every reading, for the check that whole items cover the wheel's own text."""
-    rings = kolo.load_rings()
+    rings = ring_table.load_rings()
     return [word_key(text) for ring in (1, 3) for text, _, _ in rings[ring]]
 
 

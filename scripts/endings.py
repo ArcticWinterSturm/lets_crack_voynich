@@ -15,7 +15,7 @@ import re
 import random
 import statistics
 from pathlib import Path
-from padding import la_ma
+from box.language.padding import la_ma
 from variants import merge
 from q_marker import read_lines
 from collections import Counter

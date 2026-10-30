@@ -28,7 +28,7 @@ import re
 import numpy as np
 import f66r_figure as leaf
 import f57v_reading as reading
-import f66r_wheel_match as match
+from figures import f66r_signs
 import f57v_turntable as turntable
 import f57v_virtual_wheel as virtual
 import theory_page_figures as figures
@@ -80,7 +80,7 @@ def main() -> None:
     rows = leaf.read_rows()["znak"]
     page = Image.open(leaf.SCAN).convert("RGB")
     left, right = leaf.SIGNS_COLUMN
-    chosen = [(place, row) for place, row in enumerate(rows) if match.shown(row.text) in READ]
+    chosen = [(place, row) for place, row in enumerate(rows) if f66r_signs.shown(row.text) in READ]
     tile = ((right - left + 2 * BESIDE) * LEAF_ZOOM, HIGH * LEAF_ZOOM)
     sheet = Image.new("RGB", (len(chosen) * (tile[0] + 8), tile[1] + 44), "white")
     pen = ImageDraw.Draw(sheet)
@@ -89,7 +89,7 @@ def main() -> None:
     for number, (place, row) in enumerate(chosen):
         piece = page.crop((left - BESIDE, row.middle - HIGH // 2, right + BESIDE, row.middle + HIGH // 2)).resize(tile, Image.LANCZOS)
         sheet.paste(piece, (number * (tile[0] + 8), 44))
-        pen.text((number * (tile[0] + 8) + 8, 8), f"{place + 1}. znak, čteno {match.shown(row.text)}", font=small, fill="black")
+        pen.text((number * (tile[0] + 8) + 8, 8), f"{place + 1}. znak, čteno {f66r_signs.shown(row.text)}", font=small, fill="black")
         print(f"| {place + 1}. | {figures.code(row.text)} |")
     sheet.save(figures.FOLDER / "f66r_znaky_s_r.jpg", quality=92)
 

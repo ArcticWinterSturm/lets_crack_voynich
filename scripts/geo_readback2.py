@@ -1207,7 +1207,7 @@ def sieve(args: argparse.Namespace) -> None:
     beak settings, a setting a page of SIEVE_WORDS words of its own Latin; and the edge of I214, I(last unit; first
     unit of the next word) over the first EDGE_PAIRS pairs.
     """
-    import wheel_e_inverse as wei
+    from box.score import sigma_bands
 
     box = control_box()
     print(box.header("sieve: wheel_e_inverse's measure (e_state_mark / i_state_mark / f66r_column_e), beak grid at origin 0"))
@@ -1223,8 +1223,8 @@ def sieve(args: argparse.Namespace) -> None:
 
     progress = report.Progress(report.job_name(path), total=hi - lo, part="sieve", unit="writer", done=len(record["writers"]), checkpoint=checkpoint)
     letters = SIEVE_WORDS * 6
-    stream = wei.latin_stream(NPOS * letters)
-    lengths_all = wei.hand_lengths()
+    stream = sigma_bands.latin_stream(NPOS * letters)
+    lengths_all = sigma_bands.hand_lengths()
     wheel = Wheel(world.real)
     for w in range(lo + len(record["writers"]), hi):
         batch, direction = writers[w]
@@ -1240,7 +1240,7 @@ def sieve(args: argparse.Namespace) -> None:
                 words = write(fixed, wheel, machine, chunk, lengths=lengths_all[at : at + SIEVE_WORDS])
             units[sigma] = words
             pages[sigma] = ["".join(word) for word in words]
-        sigmas = wei.grid_sigmas(pages)
+        sigmas = sigma_bands.grid_sigmas(pages)
         pairs = [(a[-1], b[0]) for words in units.values() for a, b in zip(words, words[1:]) if a and b][:EDGE_PAIRS]
         record["writers"].append({"writer": w, "e": sigmas["e"], "i": sigmas["i"], "e raw": sigmas["e raw"], "i raw": sigmas["i raw"], "edge": gr.pair_information(pairs)})
         progress.advance(1, batch.describe())

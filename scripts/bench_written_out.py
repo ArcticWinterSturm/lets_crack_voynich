@@ -84,6 +84,7 @@ import random
 import argparse
 import bench_neighbours as bn
 import bench_shape_page as bsp
+from box.control import page_value
 
 from box import control
 from box import sources
@@ -226,57 +227,57 @@ def hand_forms(text) -> tuple[list[Form], int, int]:
     return forms, skipped, with_ch
 
 
-def tokens_a(forms: list[Form]) -> list[bsp.Token]:
-    return [bsp.Token(f.page, (*f.stem, f.rest), f.bench, False) for f in forms]
+def tokens_a(forms: list[Form]) -> list[page_value.Token]:
+    return [page_value.Token(f.page, (*f.stem, f.rest), f.bench, False) for f in forms]
 
 
-def tokens_b(forms: list[Form]) -> list[bsp.Token]:
-    return [bsp.Token(f.cls, (*f.stem, f.page), f.bench, False) for f in forms]
+def tokens_b(forms: list[Form]) -> list[page_value.Token]:
+    return [page_value.Token(f.cls, (*f.stem, f.page), f.bench, False) for f in forms]
 
 
-def tokens_b_hand(forms: list[Form]) -> list[bsp.Token]:
-    return [bsp.Token(f.cls, f.stem, f.bench, False) for f in forms]
+def tokens_b_hand(forms: list[Form]) -> list[page_value.Token]:
+    return [page_value.Token(f.cls, f.stem, f.bench, False) for f in forms]
 
 
-def tokens_sign(forms: list[Form]) -> list[bsp.Token]:
-    return [bsp.Token(f.cls, f.sign, f.bench, False) for f in forms]
+def tokens_sign(forms: list[Form]) -> list[page_value.Token]:
+    return [page_value.Token(f.cls, f.sign, f.bench, False) for f in forms]
 
 
-def tokens_prefix(forms: list[Form]) -> list[bsp.Token]:
-    return [bsp.Token(f.prefix, (f.sign, f.n_e, f.rest, f.page), f.bench, False) for f in forms]
+def tokens_prefix(forms: list[Form]) -> list[page_value.Token]:
+    return [page_value.Token(f.prefix, (f.sign, f.n_e, f.rest, f.page), f.bench, False) for f in forms]
 
 
-def measure(tokens: list[bsp.Token], rng: random.Random) -> dict:
+def measure(tokens: list[page_value.Token], rng: random.Random) -> dict:
     """bench_shape_page.measure (I(value; page field | key), page field permuted inside every key), with sd 1 for z-scale power."""
     return {**bsp.measure(tokens, rng), "one": 1.0}
 
 
-def stem_tokens(forms: list[Form]) -> list[bsp.Token]:
-    return [bsp.Token(f.page, f.stem, f.bench, False) for f in forms]
+def stem_tokens(forms: list[Form]) -> list[page_value.Token]:
+    return [page_value.Token(f.page, f.stem, f.bench, False) for f in forms]
 
 
-def with_values(forms: list[Form], tokens: list[bsp.Token]) -> list[Form]:
+def with_values(forms: list[Form], tokens: list[page_value.Token]) -> list[Form]:
     return [replace(f, bench=t.value) for f, t in zip(forms, tokens)]
 
 
 def dealt(forms: list[Form], rng: random.Random) -> list[Form]:
     """The bench flags dealt among the forms of every (prefix, sign, number of e): no page, no continuation left."""
-    return with_values(forms, bsp.deal(stem_tokens(forms), rng))
+    return with_values(forms, page_value.deal(stem_tokens(forms), rng))
 
 
 def page_plant(forms: list[Form], share: float, rng: random.Random) -> list[Form]:
-    return with_values(forms, bsp.page_plant(stem_tokens(forms), share, rng, True))
+    return with_values(forms, page_value.page_plant(stem_tokens(forms), share, rng, True))
 
 
 def cont_plant(forms: list[Form], share: float, rng: random.Random) -> list[Form]:
     """In `share` of the forms whose (prefix, sign, number of e) has both: the bench before y, written out otherwise."""
-    both = {key for key, values in bsp.options(stem_tokens(forms)).items() if len(values) == 2}
+    both = {key for key, values in page_value.options(stem_tokens(forms)).items() if len(values) == 2}
     return [replace(f, bench=int(f.cls == "y")) if f.stem in both and rng.random() < share else f for f in forms]
 
 
 def slips(forms: list[Form], rng: random.Random) -> list[Form]:
     tokens = stem_tokens(forms)
-    allowed = bsp.options(tokens)
+    allowed = page_value.options(tokens)
     return [replace(f, bench=rng.choice(allowed[f.stem])) if rng.random() < ERRORS else f for f in forms]
 
 
@@ -585,17 +586,17 @@ def word_of(f: Form) -> tuple[str, int, str]:
     return f.sign, f.n_e, f.rest
 
 
-def rerun_tokens(key: str, forms: list[Form], classes: dict[str, str]) -> list[bsp.Token]:
+def rerun_tokens(key: str, forms: list[Form], classes: dict[str, str]) -> list[page_value.Token]:
     if key == "P":
         return tokens_prefix_class(forms)
     if key == "B":
         return tokens_between(forms)
     if key == "B any":
-        return [bsp.Token(any_group(f.prefix), cell(f), f.bench, False) for f in forms if f.prefix]
+        return [page_value.Token(any_group(f.prefix), cell(f), f.bench, False) for f in forms if f.prefix]
     if key == "E":
-        return [bsp.Token(stroke_place(f.prefix), cell(f), f.bench, False) for f in forms if stroke_place(f.prefix) in ("end", "earlier")]
+        return [page_value.Token(stroke_place(f.prefix), cell(f), f.bench, False) for f in forms if stroke_place(f.prefix) in ("end", "earlier")]
     group_of, group = {"W bench": (stroke_group, "bench stroke"), "W other": (stroke_group, "other stroke"), "W any": (any_group, "stroke"), "W none": (any_group, "no stroke")}[key]
-    return [bsp.Token(classes[f.prefix], word_of(f), f.bench, False) for f in forms if group_of(f.prefix) == group]
+    return [page_value.Token(classes[f.prefix], word_of(f), f.bench, False) for f in forms if group_of(f.prefix) == group]
 
 
 def describe_places(name: str, forms: list[Form], classes: dict[str, str]) -> None:
@@ -667,22 +668,22 @@ def cell(f: Form) -> tuple[str, int, str, str]:
     return f.sign, f.n_e, f.rest, f.page
 
 
-def tokens_prefix_class(forms: list[Form]) -> list[bsp.Token]:
-    return [bsp.Token(prefix_class(f.prefix), cell(f), f.bench, False) for f in forms]
+def tokens_prefix_class(forms: list[Form]) -> list[page_value.Token]:
+    return [page_value.Token(prefix_class(f.prefix), cell(f), f.bench, False) for f in forms]
 
 
-def tokens_between(forms: list[Form]) -> list[bsp.Token]:
-    return [bsp.Token(stroke_group(f.prefix), cell(f), f.bench, False) for f in forms if f.prefix]
+def tokens_between(forms: list[Form]) -> list[page_value.Token]:
+    return [page_value.Token(stroke_group(f.prefix), cell(f), f.bench, False) for f in forms if f.prefix]
 
 
-def tokens_within(forms: list[Form], group: str, classes: dict[str, str], without_h: bool = False) -> list[bsp.Token]:
+def tokens_within(forms: list[Form], group: str, classes: dict[str, str], without_h: bool = False) -> list[page_value.Token]:
     inside = [f for f in forms if stroke_group(f.prefix) == group and not (without_h and "h" in f.prefix)]
-    return [bsp.Token(classes[f.prefix], cell(f), f.bench, False) for f in inside]
+    return [page_value.Token(classes[f.prefix], cell(f), f.bench, False) for f in inside]
 
 
 def dealt_in_cells(forms: list[Form], rng: random.Random) -> list[Form]:
     """The bench flags permuted inside every cell (sign, number of e, continuation, page): nothing of the prefix left."""
-    return with_values(forms, bsp.deal([bsp.Token(f.page, cell(f), f.bench, False) for f in forms], rng))
+    return with_values(forms, page_value.deal([page_value.Token(f.page, cell(f), f.bench, False) for f in forms], rng))
 
 
 def hand_options(forms: list[Form]) -> dict[tuple[str, int, str], list[int]]:

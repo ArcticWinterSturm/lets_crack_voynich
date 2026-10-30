@@ -59,7 +59,7 @@ import cipher_units as cu
 import core_vocabulary as cv
 import gallows_e_setting as ges
 import cipher_units_slots as cus
-import word_order_operations as wo
+from box.language import word_order
 import page_colour_core_echo as pce
 from pathlib import Path
 from collections import Counter
@@ -151,7 +151,7 @@ def main() -> None:
     pooled = cv.Lines("hands 1-3", pooled_lines, [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = wo.BookWords.of(pooled, rng)
+    book = word_order.BookWords.of(pooled, rng)
     numbers = [ges.count_core_e(w) for line in pooled_lines for w in line if ges.has_high(w)]
     rows: dict[tuple[str, str], list[dict]] = {}
     for shape_name in SHAPES:
@@ -175,7 +175,7 @@ def main() -> None:
         print(f"  {'candidate':12}" + "".join(f"{k:>24}" for k in keys))
         for (s_name, candidate), ms in rows.items():
             if s_name == shape_name:
-                print(f"  {candidate:12}" + "".join(f"{wo.cell([m[k] for m in ms]):>24}" for k in keys))
+                print(f"  {candidate:12}" + "".join(f"{word_order.cell([m[k] for m in ms]):>24}" for k in keys))
     print(f"  [{time.time() - started:.0f} s]")
 
     print("\n" + "=" * 110 + "\nCHECKS AND VERDICT (hand 1 by the checks in its shape, hands 2 and 3 by the checks in the shape of hand 2)")
@@ -234,7 +234,7 @@ def leaf_verdict(r: dict) -> str:
     return "undecided"
 
 
-def leaf(text: wo.Written, variable: str, rng: random.Random) -> dict[str, float]:
+def leaf(text: word_order.Written, variable: str, rng: random.Random) -> dict[str, float]:
     """The leaf measure on the page means: the two sides of a folio, two random pages, a verso and the next recto."""
     means = page_values(text, variable)
     order = [p for p in dict.fromkeys(text.pages) if p in means]
@@ -252,7 +252,7 @@ def leaf(text: wo.Written, variable: str, rng: random.Random) -> dict[str, float
     sd = float(np.std([gamma_arr[nrng.integers(len(gamma_arr), size=len(beta))].mean() for _ in range(NULL_DRAWS)], ddof=1))
     nulls = []
     for _ in range(NULL_DRAWS):
-        m = page_values(wo.shuffled_across(text, rng), variable)
+        m = page_values(word_order.shuffled_across(text, rng), variable)
         ps = list(m)
         nulls.append(float(np.mean([(m[x] - m[y]) ** 2 for i, x in enumerate(ps) for y in ps[i + 1 :]])))
     out["z leaf"] = (out["gamma'"] - out["beta'"]) / sd if sd else math.nan
@@ -261,7 +261,7 @@ def leaf(text: wo.Written, variable: str, rng: random.Random) -> dict[str, float
     return out
 
 
-def page_values(text: wo.Written, variable: str) -> dict[str, float]:
+def page_values(text: word_order.Written, variable: str) -> dict[str, float]:
     by_page: dict[str, list[float]] = {}
     for line, page in zip(text.lines, text.pages):
         by_page.setdefault(page, []).extend(v for w in line if (v := value_of(w, variable)) is not None)
@@ -276,7 +276,7 @@ def print_leaf_row(label: str, r: dict[str, float]) -> None:
     print(f"  {label:14}{r['n leaf']:>7}{r["beta'"]:>9.4f}{r["gamma'"]:>9.4f}{r["delta'"]:>9.4f}{r['n delta']:>8}{r['z leaf']:>+8.1f}{r["z page'"]:>+8.1f}")
 
 
-def whole_hands() -> dict[str, wo.Written]:
+def whole_hands() -> dict[str, word_order.Written]:
     """Hands 1, 2, 3 as word_order_operations.manuscript_hands, without the cut at SIZE tokens."""
     docs = cus.manuscript_docs(rs_hook=False)
     out = {}
@@ -288,17 +288,17 @@ def whole_hands() -> dict[str, wo.Written]:
             k += meta.paragraph_first
             paragraphs.append(f"{meta.page}:{k}")
         lines = [[cut.best[key][0] for key in line] for line in doc.lines]
-        out[doc.name] = wo.Written(doc.name, lines, [m.page for m in doc.meta], paragraphs)
+        out[doc.name] = word_order.Written(doc.name, lines, [m.page for m in doc.meta], paragraphs)
     return out
 
 
-def without_cycle(text: wo.Written) -> wo.Written:
+def without_cycle(text: word_order.Written) -> word_order.Written:
     """The plant's lines of its first pass through the shape only, the page names without the pass number."""
     keep = [i for i, p in enumerate(text.pages) if p.startswith("0:")]
-    return wo.Written(text.name, [text.lines[i] for i in keep], [text.pages[i][2:] for i in keep], [text.paragraphs[i] for i in keep])
+    return word_order.Written(text.name, [text.lines[i] for i in keep], [text.pages[i][2:] for i in keep], [text.paragraphs[i] for i in keep])
 
 
-def drifted(base: wo.Written, share: float, start: float, step: float, rng: random.Random) -> wo.Written:
+def drifted(base: word_order.Written, share: float, start: float, step: float, rng: random.Random) -> word_order.Written:
     """The number of e of a share of the cores from a level walking along the lines in writing order."""
     level = start
     lines = []
@@ -311,7 +311,7 @@ def drifted(base: wo.Written, share: float, start: float, step: float, rng: rand
                 w = ges.with_core_e(w, min(6, max(0, round(level + rng.gauss(0, DRIFT_NOISE)))))
             out.append(w)
         lines.append(out)
-    return wo.Written("drift", lines, base.pages, base.paragraphs)
+    return word_order.Written("drift", lines, base.pages, base.paragraphs)
 
 
 def value_of(w: cu.Units, variable: str) -> float | None:
@@ -326,7 +326,7 @@ def value_of(w: cu.Units, variable: str) -> float | None:
     return {"k": 1.0, "t": 0.0}.get(first)
 
 
-def page_blocks(text: wo.Written, variable: str) -> dict[str, dict[str, float]]:
+def page_blocks(text: word_order.Written, variable: str) -> dict[str, dict[str, float]]:
     """Per page with >= 2 * BLOCK lines: the means of its first, second, penultimate and last block (missing when empty)."""
     lines_of: dict[str, list[list[cu.Units]]] = {}
     for line, page in zip(text.lines, text.pages):
@@ -351,7 +351,7 @@ def folio_pairs(pages: list[str]) -> list[tuple[str, str]]:
     return [(p, p[:-1] + "v") for p in pages if re.fullmatch(r"f\d+r", p) and p[:-1] + "v" in have]
 
 
-def measure(text: wo.Written, variable: str, rng: random.Random) -> dict[str, float]:
+def measure(text: word_order.Written, variable: str, rng: random.Random) -> dict[str, float]:
     blocks = page_blocks(text, variable)
     d = lambda a, b: (a - b) ** 2  # noqa: E731
     alpha = [d(m["first"], m["second"]) for m in blocks.values() if "first" in m and "second" in m]
@@ -393,7 +393,7 @@ def print_row(label: str, r: dict[str, float]) -> None:
     print(f"  {label:14}{r['n alpha']:>8}{r['n beta']:>7}{r['alpha']:>8.4f}{r['beta']:>8.4f}{r['gamma']:>8.4f}{r['J']:>7.2f}{r['z cont']:>+8.1f}{r['z jump']:>+8.1f}{r['z page']:>+8.1f}")
 
 
-def print_examples(name: str, text: wo.Written) -> None:
+def print_examples(name: str, text: word_order.Written) -> None:
     blocks = page_blocks(text, "e")
     pairs = [(r, v) for r, v in folio_pairs(list(blocks)) if "last" in blocks[r] and "first" in blocks[v]]
     lines_of: dict[str, list[list[cu.Units]]] = {}
@@ -414,18 +414,18 @@ def page_mean(lines: list[list[cu.Units]]) -> float:
     return float(np.mean(values)) if values else math.nan
 
 
-def print_discreteness(name: str, text: wo.Written, rng: random.Random) -> None:
+def print_discreteness(name: str, text: word_order.Written, rng: random.Random) -> None:
     real = page_means(text)
     null = Counter()
     for _ in range(NULL_DRAWS):
-        null.update(binned(page_means(wo.shuffled_across(text, rng))))
+        null.update(binned(page_means(word_order.shuffled_across(text, rng))))
     counts = binned(real)
-    print(f"\n  {name}: {len(real)} pages, sd of the page means {np.std(real, ddof=1):.3f} (words dealt across the hand: sd {np.mean([np.std(page_means(wo.shuffled_across(text, rng)), ddof=1) for _ in range(5)]):.3f})")
+    print(f"\n  {name}: {len(real)} pages, sd of the page means {np.std(real, ddof=1):.3f} (words dealt across the hand: sd {np.mean([np.std(page_means(word_order.shuffled_across(text, rng)), ddof=1) for _ in range(5)]):.3f})")
     for b in sorted(set(counts) | set(null)):
         print(f"    {b:4.2f}-{b + 0.25:4.2f} {counts[b]:>3} {'#' * counts[b]:<30} dealt {null[b] / NULL_DRAWS:5.1f}")
 
 
-def page_means(text: wo.Written) -> list[float]:
+def page_means(text: word_order.Written) -> list[float]:
     by_page: dict[str, list[float]] = {}
     for line, page in zip(text.lines, text.pages):
         by_page.setdefault(page, []).extend(v for w in line if (v := value_of(w, "e")) is not None)

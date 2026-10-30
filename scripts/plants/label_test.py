@@ -23,7 +23,7 @@ from variants import merge
 from pages import voynich_pages
 from word_parts import split
 from variants import FREE_VARIANTS
-from burst_structure import edit_distance
+from box.language.edit_distance import edit_distance
 
 PAIRS = (
     ("strong", 5, "f102r2", "koldarod", "f18v", "tag"),

@@ -102,10 +102,10 @@ import numpy as np
 import f57v_reading
 import canon_alphabet
 import cipher_units as cu
-import information_budget
+from box.language import stream_bits
 import core_vocabulary as cv
 import cipher_units_slots as cus
-import word_order_operations as woo
+from box.language import word_order
 import low_entropy_substitution as les
 from pathlib import Path
 from itertools import product
@@ -198,7 +198,7 @@ def main() -> None:
     print(f"\nwheel alphabet ({len(wheel)}): {' '.join(cu.show((u,)) for u in wheel)}")
     print(f"grammar A: front {' '.join(cu.show(f) or '-' for f in FRONT_A)}; core ({' | '.join(SIGNS_A)}) + e x 0..{E_RUN - 1}; back {' '.join(cu.show(b) or '-' for b in BACK_A)}")
 
-    hands = woo.manuscript_hands()
+    hands = word_order.manuscript_hands()
     pooled = cv.Lines("hands 1-3", [line for h in hands.values() for line in h.lines], [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     classes = les.UnitClasses.of(pooled)
@@ -367,15 +367,15 @@ def split_syllable(syllable: str) -> tuple[str, str, str]:
     return syllable[:k], syllable[k:m], syllable[m:]
 
 
-def write(words: list[str], encode: Encoder, shape: woo.Written, starts: Starts, units: list[str], rng: random.Random) -> tuple[woo.Written, woo.Written]:
+def write(words: list[str], encode: Encoder, shape: word_order.Written, starts: Starts, units: list[str], rng: random.Random) -> tuple[word_order.Written, word_order.Written]:
     """The words on the lines of the shape, written in the line-shuffled order and, as information, in the plain order."""
-    layout = woo.lay_out(len(words), shape)
-    shuffled = woo.reorder(len(words), layout, "line", rng)
+    layout = word_order.lay_out(len(words), shape)
+    shuffled = word_order.reorder(len(words), layout, "line", rng)
     cores = [encode(w) for w in words]
     return written(cores, shuffled, layout, starts, units, rng), written(cores, list(range(len(words))), layout, starts, units, rng)
 
 
-def written(cores: list[Units], order: list[int], layout: list[woo.Slot], starts: Starts, units: list[str], rng: random.Random) -> woo.Written:
+def written(cores: list[Units], order: list[int], layout: list[word_order.Slot], starts: Starts, units: list[str], rng: random.Random) -> word_order.Written:
     lines, pages, paragraphs = [], [], []
     for slot in layout:
         previous = cv.START
@@ -388,7 +388,7 @@ def written(cores: list[Units], order: list[int], layout: list[woo.Slot], starts
         lines.append(line)
         pages.append(slot.page)
         paragraphs.append(slot.paragraph)
-    return woo.Written("plant", lines, pages, paragraphs)
+    return word_order.Written("plant", lines, pages, paragraphs)
 
 
 def with_errors(start: Units, core: Units, starts: Starts, units: list[str], rng: random.Random) -> Units:
@@ -406,7 +406,7 @@ def with_errors(start: Units, core: Units, starts: Starts, units: list[str], rng
     return word if word else (rng.choice(units),)
 
 
-def profile(text: woo.Written, plain: woo.Written | None, rng: random.Random) -> dict[str, float]:
+def profile(text: word_order.Written, plain: word_order.Written | None, rng: random.Random) -> dict[str, float]:
     tokens = [w for line in text.lines for w in line]
     m0 = cv.measure(tokens, SIZE)
     if m0 is None:
@@ -415,9 +415,9 @@ def profile(text: woo.Written, plain: woo.Written | None, rng: random.Random) ->
     lines = cv.Lines(text.name, text.lines, text.pages)
     passed = cv.derive(lines, rng, DRAWS).passed
     m1 = cv.measure(cv.merge(lines, passed, "M1")[0].tokens(), SIZE)
-    s_e, c_e = woo.slot_links(tokens, rng)
+    s_e, c_e = word_order.slot_links(tokens, rng)
     spelling = (m0["length mean"] + 1) * m0["H inside"]
-    h_type = information_budget.stream_bits(tokens[:SIZE], 0)[0]
+    h_type = stream_bits.stream_bits(tokens[:SIZE], 0)[0]
     return {
         "H inside": m0["H inside"],
         "length": m0["length mean"],
@@ -427,27 +427,27 @@ def profile(text: woo.Written, plain: woo.Written | None, rng: random.Random) ->
         "bits/tr": (spelling - h_type) / (m0["length mean"] + 1),
         "s-e": s_e,
         "c-e": c_e,
-        "seam": woo.seam_bits(text, rng),
-        "colour": woo.page_colour(text, rng),
-        "F1": woo.f1_gain(text.lines),
+        "seam": word_order.seam_bits(text, rng),
+        "colour": word_order.page_colour(text, rng),
+        "F1": word_order.f1_gain(text.lines),
         "types M0": m0["types"],
         "spelling": spelling,
-        "F1 plain": woo.f1_gain(plain.lines) if plain is not None else math.nan,
+        "F1 plain": word_order.f1_gain(plain.lines) if plain is not None else math.nan,
     }
 
 
 def print_rows(rows: dict[str, dict[str, float]]) -> None:
     print(f"  {'text':28}" + "".join(f"{m:>10}" for m in MEASURES))
     for name, values in rows.items():
-        print(f"  {name[:27]:28}" + "".join(f"{woo.fmt(values[m]):>10}" for m in MEASURES))
+        print(f"  {name[:27]:28}" + "".join(f"{word_order.fmt(values[m]):>10}" for m in MEASURES))
 
 
 def print_summary(group: str, rows: dict[str, list[dict[str, float]]], hands: list[dict[str, float]]) -> None:
     print(f"\n  {group}: median [min max] over the texts")
     print(f"  {'point':24}" + "".join(f"{m:>22}" for m in MEASURES))
     for point, values in rows.items():
-        print(f"  {point:24}" + "".join(f"{woo.cell([r[m] for r in values]):>22}" for m in MEASURES))
-    print(f"  {'hands 1/2/3':24}" + "".join(f"{' / '.join(woo.fmt(h[m]) for h in hands):>22}" for m in MEASURES))
+        print(f"  {point:24}" + "".join(f"{word_order.cell([r[m] for r in values]):>22}" for m in MEASURES))
+    print(f"  {'hands 1/2/3':24}" + "".join(f"{' / '.join(word_order.fmt(h[m]) for h in hands):>22}" for m in MEASURES))
 
 
 def marks(rows: list[dict[str, float]], hands: list[dict[str, float]]) -> list[str]:
@@ -500,10 +500,10 @@ def report_fit(group: str, rows: dict[str, list[dict[str, float]]], hands: list[
 def report_bits(results: dict[str, dict[str, list[dict[str, float]]]], manuscript: dict[str, dict[str, float]]) -> None:
     print(f"  {'row':28}{'bits/tr':>22}{'ratio':>22}{'length':>22}{'H type':>22}{'italianmed bits/tr':>22}")
     for name, values in manuscript.items():
-        print(f"  {name[:27]:28}" + "".join(f"{woo.fmt(values[m]):>22}" for m in ("bits/tr", "ratio", "length", "H type")))
+        print(f"  {name[:27]:28}" + "".join(f"{word_order.fmt(values[m]):>22}" for m in ("bits/tr", "ratio", "length", "H type")))
     for point in results["latin"]:
         latin = results["latin"][point]
-        print(f"  {point:28}" + "".join(f"{woo.cell([r[m] for r in latin]):>22}" for m in ("bits/tr", "ratio", "length", "H type")) + f"{woo.cell([r['bits/tr'] for r in results['italianmed'][point]]):>22}")
+        print(f"  {point:28}" + "".join(f"{word_order.cell([r[m] for r in latin]):>22}" for m in ("bits/tr", "ratio", "length", "H type")) + f"{word_order.cell([r['bits/tr'] for r in results['italianmed'][point]]):>22}")
 
 
 @dataclass

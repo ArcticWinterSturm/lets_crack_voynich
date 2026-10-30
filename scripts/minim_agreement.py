@@ -22,7 +22,7 @@ from __future__ import annotations
 
 import argparse
 import difflib
-import i_state_mark as ism
+from box.language import i_tokens
 
 from box import sources
 from dataclasses import dataclass
@@ -52,7 +52,7 @@ class Unit:
 
     @property
     def family(self) -> bool:
-        return any(ism.FAMILY.search(w) for w in self.zl + self.his)
+        return any(i_tokens.FAMILY.search(w) for w in self.zl + self.his)
 
     @property
     def has_i(self) -> bool:

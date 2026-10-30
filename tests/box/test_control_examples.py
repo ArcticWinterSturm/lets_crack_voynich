@@ -15,7 +15,7 @@ from pathlib import Path
 import pytest
 import numpy as np
 import page_e_given_skeleton as pe
-import word_order_operations as wo
+from box.language import word_order
 
 from box.control.examples import abbreviation_law as al_example
 from box.control.examples import page_e_given_skeleton as pe_example
@@ -79,7 +79,7 @@ def test_page_e_given_skeleton_gives_its_printout():
     for candidate in candidates:
         rows = [r.values for r in run.rows if r.name == candidate]
         assert len(rows) == 25
-        line = f"  {candidate:18}" + "".join(f"{wo.cell([r[k] for r in rows]):>24}" for k in pe.CONTROL_KEYS)
+        line = f"  {candidate:18}" + "".join(f"{word_order.cell([r[k] for r in rows]):>24}" for k in pe.CONTROL_KEYS)
         assert line in printout, line
 
     verdict = run.verdict()

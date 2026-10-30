@@ -69,7 +69,11 @@ import random
 import argparse
 import itertools
 import numpy as np
-import wheel_atlas as atlas
+from box.wheel.atlas import RINGS
+from box.wheel.atlas import PathTable
+from box.wheel.atlas import PieceIndex
+from box.wheel.atlas import load_wheel
+from box.wheel.atlas import word_readings
 import bench_shape_page as shape
 import bench_neighbours as bench
 import neighbour_wheel_steps as steps
@@ -450,8 +454,8 @@ class Angles:
     """The atlas of the wheel with the measured arcs of every unit: the angle cloud of a word, cached."""
 
     def __init__(self) -> None:
-        self.wheel = atlas.load_wheel()
-        self.index = atlas.PieceIndex(self.wheel)
+        self.wheel = load_wheel()
+        self.index = PieceIndex(self.wheel)
         self.arcs = unit_arcs(self.wheel)
         self.cache: dict[tuple[str, bool], WordAngles | None] = {}
         self.unread = 0
@@ -464,7 +468,7 @@ class Angles:
 
     def compute(self, written: str, hook: bool) -> WordAngles | None:
         try:
-            readings = atlas.word_readings((written,), rs_hook=hook)
+            readings = word_readings((written,), rs_hook=hook)
         except ValueError:
             self.unread += 1
             return None
@@ -484,7 +488,7 @@ class Angles:
 
     def best_paths(self, readings: list) -> list:
         """The decompositions with the fewest pieces (fewest missing signs first) and, among them, the least cost."""
-        tables = [table for table in (atlas.PathTable(r, self.index, False, True) for r in readings) if table.reachable]
+        tables = [table for table in (PathTable(r, self.index, False, True) for r in readings) if table.reachable]
         if not tables:
             return []
 
@@ -516,7 +520,7 @@ def unit_arcs(wheel) -> dict[tuple[str, int, int], list[tuple[float, float]]]:
     glyph_items = sources.wheel.glyph_rings()
     out = {}
     for item in wheel.items:
-        if item.ring not in atlas.RINGS:
+        if item.ring not in RINGS:
             continue
 
         measured = glyph_items[int(item.ring)][item.number - 1]

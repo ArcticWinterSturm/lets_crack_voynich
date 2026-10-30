@@ -228,9 +228,9 @@ def unit_spans(text: str) -> tuple[tuple[int, int], ...]:
 
 def device(reading: WheelReading = "remotefox"):
     """The wheel the programs of wheel_programs.py run on (wheel_programs.Wheel), over rings(reading)."""
-    import wheel_programs
+    from box.wheel import programs
 
-    return wheel_programs.Wheel({ring: [(item.text, item.start, item.end) for item in found] for ring, found in rings(reading).items()})
+    return programs.Wheel({ring: [(item.text, item.start, item.end) for item in found] for ring, found in rings(reading).items()})
 
 
 @dataclass(frozen=True, slots=True)

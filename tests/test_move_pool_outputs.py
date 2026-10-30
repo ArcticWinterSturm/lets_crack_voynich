@@ -7,9 +7,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
-import lamac_api
 import pool_outputs
-import verify_collect
 import move_pool_outputs as mpo
 
 TRACKED = ("lamac_sito_plant_run.txt", "lamac_ramstav_check_run.txt", "notes.md")
@@ -97,15 +95,3 @@ def test_find_and_glob_take_the_pool_first_then_the_old_place(tmp_path):
     assert pool_outputs.find("lamac_b_run.txt", tmp_path) == tmp_path / "pool" / "lamac_b_run.txt"
     assert pool_outputs.find("lamac_d_run.txt", tmp_path) == tmp_path / "pool" / "lamac_d_run.txt"
     assert [p.read_text() for p in pool_outputs.glob("lamac_*_run.txt", tmp_path)] == ["old", "new", "new"]
-
-
-def test_collect_output_is_saved_in_the_pool_and_verify_collect_finds_a_bare_name(tmp_path, monkeypatch, capsys):
-    monkeypatch.chdir(tmp_path)
-    path = lamac_api.save_collect_output(["hruba_0of100_x: saved 5 records, acked"])
-    assert path.parent == pool_outputs.POOL and path.name.startswith("collect_")
-    lamac_api.save_collect_output(["try_x: output saved to try/try_x.txt, acked"])
-    assert len(path.read_text().splitlines()) == 2
-
-    monkeypatch.setattr(sys, "argv", ["verify_collect.py", path.name])
-    assert verify_collect.main()
-    assert "skipped (not sieve_pool jobs): 1 ['hruba_0of100_x']" in capsys.readouterr().out

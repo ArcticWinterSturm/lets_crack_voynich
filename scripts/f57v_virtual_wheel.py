@@ -50,7 +50,7 @@ import itertools
 import f66r_figure as leaf
 import f57v_drawing as drawing
 import f57v_reading as reading
-import f66r_wheel_match as match
+from figures import f66r_signs
 import f57v_turntable as turntable
 from dataclasses import dataclass
 
@@ -227,7 +227,7 @@ def settings(wheel: Wheel, word: str) -> list[str]:
                 size, how = spelled(set_wheel, word)
                 tried.append((size, f"{moved[-1]}:{one} na {onto[-1]}:{other} ({at:.0f}°, o {by:+.0f}°): {how}"))
 
-    whole = len(match.glyphs(word))
+    whole = len(f66r_signs.glyphs(word))
     size, how = spelled(wheel, word)
     lines = [f"{word}, znaky {' '.join(group)}; slovo má {whole} glyfů", f"kolo, jak teď stojí: nejdelší kus {size} ({how})", f"nastavení {len(tried)}, celé slovo dá {sum(1 for size, _ in tried if size == whole)}"]
     return lines + [f"  {size}: {said}" for size, said in sorted(tried, key=lambda found: -found[0])[:SHOWN]]
@@ -238,7 +238,7 @@ def spelled(wheel: Wheel, word: str) -> tuple[int, str]:
     The longest part of the word (in glyphs) that items of two or more rings standing on one ray spell when
     read one after another, in any order of the rings; how it is spelled.
     """
-    glyphs = match.glyphs(word)
+    glyphs = f66r_signs.glyphs(word)
     standing = {name: wheel.standing(name) for name in wheel.rings}
     best = (0, "nic")
     for item in itertools.chain.from_iterable(standing.values()):
@@ -247,7 +247,7 @@ def spelled(wheel: Wheel, word: str) -> tuple[int, str]:
         for count in range(2, len(here) + 1):
             for chosen in itertools.permutations(here, count):
                 for texts in itertools.product(*(here[name] for name in chosen)):
-                    read = sum((match.glyphs(text) for text in texts), ())
+                    read = sum((f66r_signs.glyphs(text) for text in texts), ())
                     if best[0] < len(read) <= len(glyphs) and any(glyphs[start : start + len(read)] == read for start in range(len(glyphs) - len(read) + 1)):
                         best = (len(read), f"{item.middle:.0f}°, " + " + ".join(f"{name[-1]}:{text}" for name, text in zip(chosen, texts)))
     return best
@@ -270,7 +270,7 @@ def of_word(wheel: Wheel, word: str) -> list[str]:
 
 def signs_beside(word: str) -> list[str]:
     rows = leaf.read_rows()
-    return {row.text: group for row, group in zip(rows["slovo"], match.groups_of_signs(rows))}[word]
+    return {row.text: group for row, group in zip(rows["slovo"], f66r_signs.groups_of_signs(rows))}[word]
 
 
 def apart(one: float, other: float) -> float:
@@ -292,7 +292,7 @@ class Wheel:
         The items of a ring where they stand now, in the order of the ring as drawn.
         """
         by = self.turned[name]
-        return [Standing(match.shown(text), (start + by) % 360, (end + by) % 360, reading.doubted(name, (text, start, end))) for text, start, end in self.rings[name]]
+        return [Standing(f66r_signs.shown(text), (start + by) % 360, (end + by) % 360, reading.doubted(name, (text, start, end))) for text, start, end in self.rings[name]]
 
     def centre(self, angle: float) -> list[str]:
         """

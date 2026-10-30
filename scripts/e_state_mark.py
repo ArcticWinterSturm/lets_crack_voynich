@@ -57,24 +57,27 @@ import time
 import random
 import argparse
 import numpy as np
-import bench_shape_page as bsp
-import page_e_given_skeleton as pe
 
 from box import control
 from box import sources
 from collections import Counter
-from dataclasses import dataclass, replace
+from box.language.e_state import SHOW
+from box.language.e_state import Token
+from box.language.e_state import measure
+from box.language.e_state import controls
+from box.language.e_state import NULL_DRAWS
+from box.language.e_state import SKELETON_SHARE
+from box.language.e_words import cap
+from box.language.e_words import Word
+from box.language.e_words import token
+from box.language.e_words import Parsed
+from box.language.e_words import words_of
+from box.language.e_words import rs_merged
+from box.language.e_words import tokens_all
 
 SEED = 2627
 HANDS = ("1", "2", "3")
-HIGH = frozenset("ktpf")
-CAP = 4
-NULL_DRAWS = 100
 REPLICATES = 4
-SHARES = (0.2, 0.4)
-LINE_SHARES = (0.4, 0.8)
-SKELETON_SHARE = 0.4
-SHOW = ("tokens", "kept", "h", "excess", "z", "normed", "cross", "cross_z")
 SHOW_CROSS = ("tokens", "kept", "cross", "cross_null", "cross_excess", "cross_z")
 SHOW_NEIGHBOURS = ("pairs", "r", "null mean", "sd", "excess", "z")
 PARTS = {
@@ -112,114 +115,6 @@ Decision (fixed before the run): "state mark" fits when A holds in >= 2 hands, a
   hands) and a page vocabulary of whole types (B not): it qualifies "state mark", it does not overturn it."""
 
 
-@dataclass(frozen=True)
-class Parsed:
-    skeleton: str
-    high: bool
-    e_high: int
-    e_start: int
-    e_inner: int
-    e_sh: int
-
-    @property
-    def total(self) -> int:
-        return self.e_high + self.e_start + self.e_inner + self.e_sh
-
-    @property
-    def frame(self) -> int:
-        return self.e_start + self.e_inner
-
-
-@dataclass(frozen=True)
-class Token:
-    page: str
-    key: object
-    value: int
-    first_line: bool
-    line: tuple
-    pos: int
-    inner: bool
-
-
-def parse(written: str) -> Parsed:
-    """The word as skeleton letters and e units, the e of every run assigned to the high sign, the start or the inner."""
-    units: list[str] = []
-    e_sh, i = 0, 0
-    while i < len(written):
-        if written[i] == "c" and written[i + 1 : i + 2] in HIGH and written[i + 2 : i + 3] == "h":
-            units += ["E", written[i + 1], "E"]
-            i += 3
-        elif written[i : i + 2] == "ch":
-            units += ["E", "E"]
-            i += 2
-        elif written[i : i + 2] == "sh":
-            units.append("S")
-            e_sh += 2
-            i += 2
-        elif written[i] in "ech":
-            units.append("E")
-            i += 1
-        else:
-            units.append(written[i])
-            i += 1
-
-    e_high = e_start = e_inner = 0
-    i = 0
-    while i < len(units):
-        if units[i] != "E":
-            i += 1
-            continue
-        j = i
-        while j < len(units) and units[j] == "E":
-            j += 1
-        before = units[i - 1] if i > 0 else ""
-        after = units[j] if j < len(units) else ""
-        n = j - i
-        if before in HIGH or after in HIGH:
-            e_high += n
-        elif i == 0:
-            e_start += n
-        else:
-            e_inner += n
-        i = j
-    skeleton = "".join(u for u in units if u != "E")
-    return Parsed(skeleton, any(u in HIGH for u in units), e_high, e_start, e_inner, e_sh)
-
-
-@dataclass(frozen=True)
-class Word:
-    page: str
-    first_line: bool
-    line: tuple
-    pos: int
-    inner: bool
-    parsed: Parsed
-
-
-def words_of(text) -> list[Word]:
-    out = []
-    for page in text:
-        for p, paragraph in enumerate(page.paragraphs):
-            for k, line in enumerate(paragraph):
-                for n, w in enumerate(line):
-                    if "?" in w.written:
-                        continue
-                    out.append(Word(page.name, k == 0, (page.name, p, k), n, 0 < n < len(line) - 1, parse(w.written)))
-    return out
-
-
-def cap(n: int) -> int:
-    return min(n, CAP)
-
-
-def token(w: Word, key: object, value: int) -> Token:
-    return Token(w.page, key, cap(value), w.first_line, w.line, w.pos, w.inner)
-
-
-def tokens_all(words: list[Word], skeleton=lambda p: p.skeleton) -> list[Token]:
-    return [token(w, skeleton(w.parsed), w.parsed.total) for w in words]
-
-
 def tokens_part(words: list[Word], part: str) -> list[Token]:
     if part == "C1":
         return [token(w, (w.parsed.skeleton, cap(w.parsed.frame)), w.parsed.e_high) for w in words if w.parsed.high]
@@ -232,52 +127,8 @@ def tokens_part(words: list[Word], part: str) -> list[Token]:
     raise ValueError(f"unknown part {part}")
 
 
-def rs_merged(p: Parsed) -> str:
-    return p.skeleton.replace("r", "s")
-
-
 def sh_as_s(p: Parsed) -> str:
     return p.skeleton.replace("S", "s")
-
-
-def measure(tokens: list[Token], rng: random.Random) -> dict:
-    """I(value; page | key) and the cross-word correlation, both against the pages permuted inside every key."""
-    by_key: dict[object, list[Token]] = {}
-    for t in tokens:
-        by_key.setdefault(t.key, []).append(t)
-    kept = [ts for ts in by_key.values() if len({t.value for t in ts}) >= 2 and len({t.page for t in ts}) >= 2]
-    groups = [([t.value for t in ts], [t.page for t in ts]) for ts in kept]
-    if not groups:
-        return {"tokens": len(tokens), "kept": 0, "h": math.nan, "real": math.nan, "null": math.nan, "sd": math.nan, "excess": math.nan, "z": math.nan, "normed": math.nan, "cross": math.nan, "cross_null": math.nan, "cross_sd": math.nan, "cross_excess": math.nan, "cross_z": math.nan}
-
-    real = pe.conditional_mi(groups)
-    cross = pe.cross_word_correlation(groups, None)
-    nrng = np.random.default_rng(rng.randrange(2**32))
-    nulls, crosses = [], []
-    for _ in range(NULL_DRAWS):
-        shuffled = [(values, list(nrng.permutation(pages))) for values, pages in groups]
-        nulls.append(pe.conditional_mi(shuffled))
-        crosses.append(pe.cross_word_correlation(shuffled, None))
-    mean, sd = float(np.mean(nulls)), float(np.std(nulls, ddof=1))
-    cmean, csd = float(np.nanmean(crosses)), float(np.nanstd(crosses, ddof=1))
-    h = pe.conditional_entropy(groups)
-    excess = real - mean
-    return {
-        "tokens": len(tokens),
-        "kept": sum(len(ts) for ts in kept),
-        "h": h,
-        "real": real,
-        "null": mean,
-        "sd": sd,
-        "excess": excess,
-        "z": excess / sd if sd else math.nan,
-        "normed": excess / h if h else math.nan,
-        "cross": cross,
-        "cross_null": cmean,
-        "cross_sd": csd,
-        "cross_excess": cross - cmean,
-        "cross_z": (cross - cmean) / csd if csd else math.nan,
-    }
 
 
 def neighbour_pairs(tokens: list[Token]) -> list[tuple[int, int]]:
@@ -321,24 +172,6 @@ def neighbours(tokens: list[Token], rng: random.Random) -> dict:
     return {"pairs": len(pairs), "r": real, "null mean": mean, "sd": sd, "excess": real - mean, "z": (real - mean) / sd if sd else math.nan}
 
 
-def skeleton_plant(tokens: list[Token], share: float, rng: random.Random) -> list[Token]:
-    """Every key draws a preferred value among its non-dominant ones and takes it in `share` of its tokens: no page."""
-    prefer = {}
-    for key, idx in bsp.groups_of(tokens).items():
-        counts = Counter(tokens[i].value for i in idx)
-        top = counts.most_common(1)[0][0]
-        rest = sorted(v for v in counts if v != top)
-        prefer[key] = rng.choice(rest) if rest else None
-    return [replace(t, value=prefer[t.key]) if prefer[t.key] is not None and rng.random() < share else t for t in tokens]
-
-
-def line_plant(tokens: list[Token], share: float, rng: random.Random) -> list[Token]:
-    """The minority page plant of bench_shape_page with the line in place of the page."""
-    as_lines = [replace(t, page=t.line) for t in tokens]
-    planted = bsp.page_plant(as_lines, share, rng, minority=True)
-    return [replace(t, value=p.value) for t, p in zip(tokens, planted)]
-
-
 def page_rule(holds: str, effect: str, show: tuple[str, ...], what: str) -> control.Rule:
     key = holds.split()[0]
     return control.Rule(
@@ -366,19 +199,6 @@ def neighbour_rule() -> control.Rule:
         show=SHOW_NEIGHBOURS,
         prediction=f"(d) neighbours beyond the page\n{PREDICTION}",
     )
-
-
-def controls(run: control.Control, tokens: list[Token], text: str, line: bool = False) -> None:
-    base = bsp.deal(tokens, run.rng)
-    run.candidate("0 dealt", text, bsp.slips(base, run.rng))
-    for share in LINE_SHARES if line else SHARES:
-        if line:
-            run.candidate(f"line {share}", text, bsp.slips(line_plant(base, share, run.rng), run.rng))
-        else:
-            run.candidate(f"page {share}", text, bsp.slips(bsp.page_plant(base, share, run.rng, minority=True), run.rng))
-    run.candidate(f"skeleton {SKELETON_SHARE}", text, bsp.slips(skeleton_plant(base, SKELETON_SHARE, run.rng), run.rng))
-    if line:
-        run.candidate("page 0.4", text, bsp.slips(bsp.page_plant(base, 0.4, run.rng, minority=True), run.rng))
 
 
 def describe(name: str, words: list[Word]) -> None:

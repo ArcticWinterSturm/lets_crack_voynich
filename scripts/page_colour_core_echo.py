@@ -51,16 +51,16 @@ import random
 import argparse
 import numpy as np
 import cipher_units as cu
-import lamac_ramstav as rs
+from box.language import reading_units
 import core_vocabulary as cv
 import cipher_units_slots as cus
 import page_colour_slots as pcs
-import word_order_operations as wo
+from box.language import word_order
 from pathlib import Path
 from collections import Counter
 
 SEED = 2611
-SIZE = wo.SIZE
+SIZE = word_order.SIZE
 DEPENDENCE = {"ramstav": 1.0, "units2": 1.0}
 PLANT_SHARE = pcs.PLANT_SHARE
 ECHO_DRAWS = 4
@@ -113,11 +113,11 @@ def main() -> None:
     print(PREDICTION)
     print(TOOL_CHANGES)
 
-    hands = wo.manuscript_hands()
+    hands = word_order.manuscript_hands()
     pooled = cv.Lines("hands 1-3", [line for h in hands.values() for line in h.lines], [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = wo.BookWords.of(pooled, rng)
+    book = word_order.BookWords.of(pooled, rng)
     shape = hands["hand 2"]
     hand_mi = {s: {name: front_core_mi(text, s, rng) for name, text in hands.items()} for s in SPLITS}
     for s in SPLITS:
@@ -135,7 +135,7 @@ def main() -> None:
         print(f"  {'text':10}" + "".join(f"{p:>10}" for p in PARTS))
         for name, text in hands.items():
             real = parts(text, s, rng)
-            draws = [parts(wo.shuffled_across(text, rng), s, rng) for _ in range(NULL_DRAWS)]
+            draws = [parts(word_order.shuffled_across(text, rng), s, rng) for _ in range(NULL_DRAWS)]
             mean = {p: float(np.mean([d[p] for d in draws])) for p in PARTS}
             sd = {p: float(np.std([d[p] for d in draws], ddof=1)) for p in PARTS}
             ok = all(abs(mean[p]) <= 3 * sd[p] for p in PARTS if math.isfinite(mean[p]))
@@ -177,12 +177,12 @@ def main() -> None:
     print("\n  location, split ramstav: median [min max] over the texts")
     print(f"  {'candidate':14}" + "".join(f"{p:>22}" for p in PARTS))
     for candidate, rows in placed.items():
-        print(f"  {candidate:14}" + "".join(f"{wo.cell([r[p] for r in rows]):>22}" for p in PARTS))
+        print(f"  {candidate:14}" + "".join(f"{word_order.cell([r[p] for r in rows]):>22}" for p in PARTS))
     print("\n  echo controls: median [min max] over the texts")
     for (s, candidate), rows in controls_echo.items():
-        print(f"\n  {s}, {candidate}   MI front-core {wo.cell(mis[(s, candidate)])}")
+        print(f"\n  {s}, {candidate}   MI front-core {word_order.cell(mis[(s, candidate)])}")
         for v, key in [("before", p) for p in ECHO_PARTS] + [(v, p) for v in VARIANTS for p in (*ECHO_PARTS, "retained")]:
-            print(f"    {v + ' ' + key:22} {wo.cell([r[v][key] for r in rows])}")
+            print(f"    {v + ' ' + key:22} {word_order.cell([r[v][key] for r in rows])}")
     print(f"  [{time.time() - started:.0f} s]")
 
     print("\n" + "=" * 110 + "\nCHECKS AND VERDICT")
@@ -231,43 +231,43 @@ def split_of(w: cu.Units, split: str) -> tuple[cu.Units, cu.Units, cu.Units]:
     """(front frame, core, back frame) of a word."""
     if split == "units2":
         return cus.slots(cus.Word(w, ()), "units2")[0]
-    span = rs.core_span([kind(u) for u in w], "he", False, "erun")
+    span = reading_units.core_span([kind(u) for u in w], "he", False, "erun")
     if span is None:
         return w, (), ()
     lo, hi = span
     return w[:lo], w[lo:hi], w[hi:]
 
 
-def front_core_mi(text: wo.Written, split: str, rng: random.Random) -> float:
+def front_core_mi(text: word_order.Written, split: str, rng: random.Random) -> float:
     pairs = [(f, c) for line in text.lines for w in line for f, c, _ in [split_of(w, split)] if c]
     return cus.excess_mi(pairs, MI_DRAWS, np.random.default_rng(rng.randrange(2**32))).value
 
 
-def parts(text: wo.Written, split: str, rng: random.Random) -> dict[str, float]:
+def parts(text: word_order.Written, split: str, rng: random.Random) -> dict[str, float]:
     cut = {w: split_of(w, split) for line in text.lines for w in line}
-    out = {"whole": wo.page_colour(text, rng)}
-    out["front"] = wo.page_colour(pcs.mapped(text, lambda w: cut[w][0]), rng)
-    out["core"] = wo.page_colour(pcs.mapped(text, lambda w: cut[w][1]), rng)
-    out["back"] = wo.page_colour(pcs.mapped(text, lambda w: cut[w][2]), rng)
-    out["frame"] = wo.page_colour(pcs.mapped(text, lambda w: cut[w][0] + cut[w][2]), rng)
+    out = {"whole": word_order.page_colour(text, rng)}
+    out["front"] = word_order.page_colour(pcs.mapped(text, lambda w: cut[w][0]), rng)
+    out["core"] = word_order.page_colour(pcs.mapped(text, lambda w: cut[w][1]), rng)
+    out["back"] = word_order.page_colour(pcs.mapped(text, lambda w: cut[w][2]), rng)
+    out["frame"] = word_order.page_colour(pcs.mapped(text, lambda w: cut[w][0] + cut[w][2]), rng)
     rnd_frame = rnd_core = 0.0
     for _ in range(RANDOM_SPLITS):
         f, c = pcs.random_split(text, cut, rng)
-        rnd_frame += wo.page_colour(f, rng) / RANDOM_SPLITS
-        rnd_core += wo.page_colour(c, rng) / RANDOM_SPLITS
+        rnd_frame += word_order.page_colour(f, rng) / RANDOM_SPLITS
+        rnd_core += word_order.page_colour(c, rng) / RANDOM_SPLITS
     out["frame exc"] = out["frame"] - rnd_frame
     out["core exc"] = out["core"] - rnd_core
     return out
 
 
-def echo_parts(text: wo.Written, split: str, rng: random.Random) -> dict[str, float]:
+def echo_parts(text: word_order.Written, split: str, rng: random.Random) -> dict[str, float]:
     cut = {w: split_of(w, split) for line in text.lines for w in line}
-    core = wo.page_colour(pcs.mapped(text, lambda w: cut[w][1]), rng)
-    rnd = sum(wo.page_colour(pcs.random_split(text, cut, rng)[1], rng) for _ in range(RANDOM_SPLITS)) / RANDOM_SPLITS
-    return {"core": core, "core exc": core - rnd, "front": wo.page_colour(pcs.mapped(text, lambda w: cut[w][0]), rng)}
+    core = word_order.page_colour(pcs.mapped(text, lambda w: cut[w][1]), rng)
+    rnd = sum(word_order.page_colour(pcs.random_split(text, cut, rng)[1], rng) for _ in range(RANDOM_SPLITS)) / RANDOM_SPLITS
+    return {"core": core, "core exc": core - rnd, "front": word_order.page_colour(pcs.mapped(text, lambda w: cut[w][0]), rng)}
 
 
-def dealt_within_front(text: wo.Written, split: str, variant: str, rng: random.Random) -> wo.Written:
+def dealt_within_front(text: word_order.Written, split: str, variant: str, rng: random.Random) -> word_order.Written:
     """The cores (or core + back frame) of the words with a core dealt anew among the words of the same front frame."""
     groups: dict[cu.Units, list[tuple[int, int]]] = {}
     for i, line in enumerate(text.lines):
@@ -282,10 +282,10 @@ def dealt_within_front(text: wo.Written, split: str, variant: str, rng: random.R
         order = rng.sample(range(len(places)), len(places))
         for (i, j), (_, _, b), k in zip(places, cut, order):
             lines[i][j] = f + moved[k] + (b if variant == "core" else ())
-    return wo.Written(text.name, lines, text.pages, text.paragraphs)
+    return word_order.Written(text.name, lines, text.pages, text.paragraphs)
 
 
-def echo(text: wo.Written, split: str, rng: random.Random) -> dict[str, dict[str, float]]:
+def echo(text: word_order.Written, split: str, rng: random.Random) -> dict[str, dict[str, float]]:
     before = echo_parts(text, split, rng)
     out = {"before": before}
     for variant in VARIANTS:
@@ -297,14 +297,14 @@ def echo(text: wo.Written, split: str, rng: random.Random) -> dict[str, dict[str
     return out
 
 
-def base_text(path: Path, seam, units, book, shape, rng: random.Random) -> tuple[wo.Written, wo.Cipher, Counter]:
+def base_text(path: Path, seam, units, book, shape, rng: random.Random) -> tuple[word_order.Written, word_order.Cipher, Counter]:
     words = [w.lower() for w in cus.read_words(path, cv.READ_LIMIT)]
-    cipher = wo.Cipher.of([tuple(w) for w in words], seam, units, rng)
-    base = wo.build("0 base", words, [], {"text": cipher}, shape, seam, units, book, rng)
+    cipher = word_order.Cipher.of([tuple(w) for w in words], seam, units, rng)
+    base = word_order.build("0 base", words, [], {"text": cipher}, shape, seam, units, book, rng)
     return base, cipher, Counter(c for w in words[:SIZE] for c in w)
 
 
-def plant(base: wo.Written, split: str, mode: str, cipher: wo.Cipher, frequencies: Counter, rng: random.Random) -> wo.Written:
+def plant(base: word_order.Written, split: str, mode: str, cipher: word_order.Cipher, frequencies: Counter, rng: random.Random) -> word_order.Written:
     """A page setting in PLANT_SHARE of the words with a core: in front of the word (frame) or inside the core (core)."""
     if split == "units2":
         return pcs.planted(base, mode, cipher, frequencies, PLANT_SHARE, rng)
@@ -324,10 +324,10 @@ def plant(base: wo.Written, split: str, mode: str, cipher: wo.Cipher, frequencie
                 w = (unit_of[page],) + w if mode == "frame" else f + c[:1] + (unit_of[page],) + c[1:] + b
             out.append(w)
         lines.append(out)
-    return wo.Written(f"{mode} plant", lines, base.pages, base.paragraphs)
+    return word_order.Written(f"{mode} plant", lines, base.pages, base.paragraphs)
 
 
-def dependent(text: wo.Written, split: str, units: list[str], share: float, rng: random.Random) -> wo.Written:
+def dependent(text: word_order.Written, split: str, units: list[str], share: float, rng: random.Random) -> word_order.Written:
     """In share of the words with a core one core unit replaced by a unit fixed per front frame (a table per text)."""
     table: dict[cu.Units, str] = {}
     pool = [u for u in units if u in HIGH] if split == "ramstav" else units
@@ -343,10 +343,10 @@ def dependent(text: wo.Written, split: str, units: list[str], share: float, rng:
                 w = f + c[:at] + (table[f],) + c[at + 1 :] + b
             out.append(w)
         lines.append(out)
-    return wo.Written(text.name, lines, text.pages, text.paragraphs)
+    return word_order.Written(text.name, lines, text.pages, text.paragraphs)
 
 
-def echo_controls(base: wo.Written, split: str, cipher: wo.Cipher, frequencies: Counter, units: list[str], dependence: float, rng: random.Random) -> dict[str, wo.Written]:
+def echo_controls(base: word_order.Written, split: str, cipher: word_order.Cipher, frequencies: Counter, units: list[str], dependence: float, rng: random.Random) -> dict[str, word_order.Written]:
     frame = dependent(plant(base, split, "frame", cipher, frequencies, rng), split, units, dependence, rng)
     core = plant(dependent(base, split, units, dependence, rng), split, "core", cipher, frequencies, rng)
     return {"frame + dependent core": frame, "core plant": core}
@@ -365,7 +365,7 @@ def calibrate(paths: list[Path], seam, units, book, shape, hand_mi, rng: random.
             print(f"    dependence {share:.2f}: " + "  ".join(f"{c} {np.median(v):.3f}" for c, v in mis.items()))
 
 
-def print_split_shape(hands: dict[str, wo.Written]) -> None:
+def print_split_shape(hands: dict[str, word_order.Written]) -> None:
     print("  mean units per word in the front frame / core / back frame, share of words with an empty core, the commonest cuts")
     for name, text in hands.items():
         cuts = [split_of(w, "ramstav") for line in text.lines for w in line]
@@ -375,11 +375,11 @@ def print_split_shape(hands: dict[str, wo.Written]) -> None:
         print(f"  {name:8} {mean[0]:.2f} / {mean[1]:.2f} / {mean[2]:.2f}  empty core {np.mean([not c[1] for c in cuts]):.2f}   {shown}")
 
 
-def print_examples(name: str, text: wo.Written, rng: random.Random) -> None:
-    rows = [(line[1:-1], page) for line, page in zip(text.lines, text.pages) if len(line) >= wo.MIN_LINE_WORDS]
+def print_examples(name: str, text: word_order.Written, rng: random.Random) -> None:
+    rows = [(line[1:-1], page) for line, page in zip(text.lines, text.pages) if len(line) >= word_order.MIN_LINE_WORDS]
     labels = cus.encode([page for _, page in rows])
     nrng = np.random.default_rng(rng.randrange(2**32))
-    nulls = [nrng.permutation(labels) for _ in range(wo.COLOUR_DRAWS)]
+    nulls = [nrng.permutation(labels) for _ in range(word_order.COLOUR_DRAWS)]
     lines_on = Counter(page for _, page in rows)
     print(f"\n  {name}: {len(rows)} lines, {len(lines_on)} pages")
     for k, slot in enumerate(("front", "core", "back")):
@@ -388,7 +388,7 @@ def print_examples(name: str, text: wo.Written, rng: random.Random) -> None:
         scored = []
         for piece, _ in pieces.most_common(pcs.EXAMPLE_PIECES):
             x = np.array([sum(split_of(w, "ramstav")[k] == piece for w in inner) / len(inner) for inner, _ in rows])
-            excess = wo.r_squared(labels, x) - float(np.mean([wo.r_squared(h, x) for h in nulls]))
+            excess = word_order.r_squared(labels, x) - float(np.mean([word_order.r_squared(h, x) for h in nulls]))
             by_page: dict[str, list[float]] = {}
             for (_, page), v in zip(rows, x):
                 by_page.setdefault(page, []).append(v)

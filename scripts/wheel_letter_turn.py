@@ -100,8 +100,8 @@ from dataclasses import dataclass
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import corpus  # noqa: E402
-import lamac_ramstav as ramstav  # noqa: E402
-import sieve_grammar as sg  # noqa: E402
+from box.language import reading_units  # noqa: E402
+from box.language import unit_stream  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
 
 CLICKS = 68
@@ -211,7 +211,7 @@ def blocks(args: argparse.Namespace) -> None:
     i, n = (int(x) for x in args.part.split("/"))
     book = Book.read()
     shape = first_words(book.hands["2"], args.words)
-    plain = sg.alphabet_words(args.language, "fold")
+    plain = unit_stream.alphabet_words(args.language, "fold")
     with open(args.out, "w") as out:
         for device_name in DEVICES[i - 1::n]:
             device = build_device(device_name, book.inventory)
@@ -348,7 +348,7 @@ def report(args: argparse.Namespace) -> None:
     print()
     print("=" * 110)
     print("D  the first 3 lines of the closest machine of every group")
-    plain = sg.alphabet_words(args.language, "fold")
+    plain = unit_stream.alphabet_words(args.language, "fold")
     for group in sorted({group_of(m)[0] for m, _, _ in rows}):
         best = min(((m, s) for m, s, _ in rows if group_of(m)[0] == group), key=lambda ms: distance(ms[1], target))[0]
         device = build_device(best.device, book.inventory)
@@ -419,19 +419,19 @@ def build_device(name: str, inventory: frozenset[str] | None = None) -> Device:
     every turn, whether that unit is in the book's inventory, and the nearest gallows of the output ring.
     """
     inputs, out_ring = name.split("o")
-    wheel = sg.wheel()
+    wheel = unit_stream.wheel()
     cells: list[str] = []
     cell_of: list[int] = []
     angle: list[float] = []
     for ring in INPUTS[inputs]:
-        stream = sg.unit_stream(wheel, ring)
+        stream = unit_stream.unit_stream(wheel, ring)
         for unit, a in zip(stream.units, stream.angle):
             label = a_merged(ROW_SAME_CELL.get(unit, unit) if ring == 2 else unit)
             if label not in cells:
                 cells.append(label)
             cell_of.append(cells.index(label))
             angle.append(a)
-    out_stream = sg.unit_stream(wheel, int(out_ring))
+    out_stream = unit_stream.unit_stream(wheel, int(out_ring))
     out_units = [a_merged(u) for u in out_stream.units]
     gallows_at = [i for i, u in enumerate(out_units) if u in GALLOWS]
     out = []
@@ -691,8 +691,8 @@ def read_word(written: str) -> Word:
                 slots.append(frozenset(a_merged(r[j]) for r in readings))
             units.extend(a_merged(u) for u in readings[0])
         block_start.append(len(slots))
-        kinds = [ramstav.unit_kind(r) for r in blocks]
-        span = ramstav.core_span(kinds, "he", True, "erun")
+        kinds = [reading_units.unit_kind(r) for r in blocks]
+        span = reading_units.core_span(kinds, "he", True, "erun")
         lo, hi = (block_start[span[0]], block_start[span[1]]) if span else (len(slots), len(slots))
         bearer = next(((block_start[b], block_start[b + 1]) for b, kind in enumerate(kinds) if kind in ("high", "bench")), None)
         first_e = next((i for i, u in enumerate(units) if u == "e"), None)
@@ -836,7 +836,7 @@ class Book:
         references["five pages"] = manuscript(pages=frozenset(PAGES))
         top = top_types([w.units for h in HANDS for w in words_of(hands[h])])
         inventory = frozenset(u for text in references.values() for w in words_of(text) for slot in w.slots for u in slot)
-        wheel_units = {a_merged(u) for ring in (1, 2, 3, 4) for u in sg.unit_stream(sg.wheel(), ring).units}
+        wheel_units = {a_merged(u) for ring in (1, 2, 3, 4) for u in unit_stream.unit_stream(unit_stream.wheel(), ring).units}
         sources = FrameSources.of([line for h in HANDS for line in words_of_lines(hands[h])])
         return cls(hands, references, top, inventory, frozenset(wheel_units - inventory), sources)
 
@@ -862,7 +862,7 @@ class FrameSources:
                 by_place.setdefault(min(place, PLACE_CAP), []).append(w)
                 previous = w.units[-1]
                 units.extend(w.units)
-        ring3 = [(read_word(text), (s + (e - s) % 360 / 2) % 360) for text, s, e in sg.wheel().rings[3]]
+        ring3 = [(read_word(text), (s + (e - s) % 360 / 2) % 360) for text, s, e in unit_stream.wheel().rings[3]]
         return cls(by_seam, by_place, ring3, units)
 
     def pick(self, chooser: str, word: Word, previous: str, place: int, rng: random.Random) -> Word:

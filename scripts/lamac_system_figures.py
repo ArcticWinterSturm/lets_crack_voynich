@@ -33,7 +33,7 @@ import tempfile
 import matplotlib.pyplot as plt
 from pathlib import Path
 from dataclasses import dataclass
-from lamac_view import piece_verdict
+from box.score.piece_verdict import piece_verdict
 from matplotlib.ticker import FuncFormatter
 
 OUT = Path("../images/lamac")

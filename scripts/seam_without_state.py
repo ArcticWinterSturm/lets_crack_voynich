@@ -62,7 +62,7 @@ import time
 import random
 import statistics
 import numpy
-import word_link_bound as wlb
+from box.language import link_bound
 from dataclasses import dataclass
 
 from box import control
@@ -206,8 +206,8 @@ def fold(word: str) -> str:
 def measure(sample: Sample, rng: random.Random) -> dict[str, float]:
     """The edge of word_link_bound: last unit -> first unit of the next word, lines without their edge words, minus the in-line null."""
     np_rng = numpy.random.default_rng(rng.randrange(2**63))
-    lines, pages = wlb.trimmed(sample.lines, sample.pages)
-    inner = wlb.Coded(lines, pages, edges=True)
+    lines, pages = link_bound.trimmed(sample.lines, sample.pages)
+    inner = link_bound.Coded(lines, pages, edges=True)
     maps = dict(left_map=inner.last, right_map=inner.first, size=inner.edge_size)
     excess, sd, z = inner.link(np_rng, DRAWS, **maps)
     return {
@@ -258,7 +258,7 @@ def main() -> control.Control:
         places = [tuple(deal[LETTERS.index(c)] for c in w) for w in folded]
 
         def lines_of(tokens: list) -> Sample:
-            return Sample(wlb.on_lines(tokens, layout), pages)
+            return Sample(link_bound.on_lines(tokens, layout), pages)
 
         run.candidate("latin raw", text.name, lines_of([tuple(w) for w in raw]))
         run.candidate("latin 17 letters", text.name, lines_of([tuple(w) for w in folded]))

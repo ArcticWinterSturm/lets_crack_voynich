@@ -5,6 +5,7 @@ import numpy as np
 import pytest
 
 import icount_instruction as ic
+from box.wheel import icount
 from box.plaintext import latin17
 from box.wheel import machine_spaces
 
@@ -30,19 +31,19 @@ def test_within_moves_values_only_inside_their_label():
     values = np.array([1, 2, 3, 10, 20, 99])
     rng = np.random.default_rng(1)
     for _ in range(20):
-        moved = values[ic.within(labels, rng)]
+        moved = values[icount.within(labels, rng)]
         for label in (0, 1, 2):
             assert sorted(moved[labels == label]) == sorted(values[labels == label])
 
 
 def test_plug_in_mi_one_bit_and_zero():
     x = np.array([0, 0, 1, 1] * 10)
-    assert ic.plug_in_mi(x, x) == pytest.approx(1.0)
-    assert ic.plug_in_mi(x, np.array([0, 1] * 20)) == pytest.approx(0.0)
+    assert icount.plug_in_mi(x, x) == pytest.approx(1.0)
+    assert icount.plug_in_mi(x, np.array([0, 1] * 20)) == pytest.approx(0.0)
 
 
 def test_anchor_puts_the_a_family_back_to_the_wheel_form():
-    fit = ic.Fit()
+    fit = icount.Fit()
     for count in ("ain", "aiin", "aiiin"):
         assert fit.anchor((("d", count),)) == (("d", "aiin"),)
     assert fit.anchor((("d", "air"),)) == (("d", "aiir"),)
@@ -74,7 +75,7 @@ def test_ring_plant_writes_the_next_word_from_the_ring_its_i_says(monkeypatch):
     cells = machine_spaces.real_wheel()
     ring1 = {cells.written(ic.BATCHES[1], 1, s, o)[0] for s in range(68) for o in range(17)}
     ring3 = {cells.written(ic.BATCHES[3], 3, s, o)[0] for s in range(68) for o in range(17)}
-    shim = ic.Shim([("o", "k", "y"), ("d", "aiin")])
+    shim = icount.Shim([("o", "k", "y"), ("d", "aiin")])
     letters = [random.Random(k).randrange(17) for k in range(5000)]
     pages = ic.write_plant(layout(4), "ring", letters, shim, random.Random(2))
     hits = total = 0
@@ -90,8 +91,8 @@ def test_ring_plant_writes_the_next_word_from_the_ring_its_i_says(monkeypatch):
 
 @pytest.mark.integration
 def test_ring_plant_passes_and_the_negative_does_not():
-    fit = ic.Fit()
-    shim = ic.Shim([("o", "k", "y"), ("d", "aiin"), ("e", "e", "d", "y")])
+    fit = icount.Fit()
+    shim = icount.Shim([("o", "k", "y"), ("d", "aiin"), ("e", "e", "d", "y")])
     letters = latin17.LatinModel.letters_of(latin17.PLANT_TEXT, 20_000, skip=2000)
     rng = random.Random(11)
     shape = layout(pages=16, lines=30, words=10)

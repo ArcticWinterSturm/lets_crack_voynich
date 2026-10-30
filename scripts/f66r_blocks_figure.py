@@ -24,7 +24,7 @@ PYTHONPATH=../scripts uv run --project .. --with quickjs --with cairosvg python 
 from __future__ import annotations
 
 import f66r_figure as leaf
-import f66r_wheel_match as match
+from figures import f66r_signs
 from PIL import Image
 from pathlib import Path
 from PIL import ImageDraw
@@ -65,7 +65,7 @@ def main() -> None:
     letters = ImageFont.truetype(MONO, 26)
     small = ImageFont.truetype(MONO, 20)
 
-    by_project = dict(zip((word.text for word in rows["slovo"]), places_of(match.groups_of_signs(rows))))
+    by_project = dict(zip((word.text for word in rows["slovo"]), places_of(f66r_signs.groups_of_signs(rows))))
     by_remotefox = {name: stated_places(rows, name, texts) for name, texts in STATED.items()}
     for reading, blocks in (("projekt", by_project), ("RemoteFox", by_remotefox)):
         pen.text((BARS[reading] - 8, 8), reading, font=letters, fill=INKS[reading], anchor="ra")
@@ -86,7 +86,7 @@ def report(rows: dict[str, list[leaf.Row]], readings: list[tuple[str, list[str]]
     signs, lines = rows["znak"], rows["radek"]
     print("| word | line above | by | line below | by | nearest sign | by | line of that sign | signs by the project | |")
     print("|---|---|---|---|---|---|---|---|---|---|")
-    for word, group in zip(rows["slovo"], match.groups_of_signs(rows)):
+    for word, group in zip(rows["slovo"], f66r_signs.groups_of_signs(rows)):
         above = [place for place, line in enumerate(lines) if line.middle <= word.middle]
         below = [place for place, line in enumerate(lines) if line.middle > word.middle]
         near_line = min(range(len(lines)), key=lambda place: abs(lines[place].middle - word.middle))
@@ -100,7 +100,7 @@ def report(rows: dict[str, list[leaf.Row]], readings: list[tuple[str, list[str]]
             place = found[-1] if last else found[0]
             cells += [readings[place][0], str(abs(lines[place].middle - word.middle))]
         own = line_of.get(near_sign)
-        cells += [match.shown(signs[near_sign].text), str(abs(signs[near_sign].middle - word.middle)), readings[own][0] if own is not None else "-", " ".join(group)]
+        cells += [f66r_signs.shown(signs[near_sign].text), str(abs(signs[near_sign].middle - word.middle)), readings[own][0] if own is not None else "-", " ".join(group)]
         cells.append("the nearest line is " + readings[near_line][0] if own != near_line else "")
         print("| " + " | ".join(cells) + " |")
 
@@ -122,7 +122,7 @@ def stated_places(rows: dict[str, list[leaf.Row]], name: str, texts: list[str]) 
     """
     signs = rows["znak"]
     word = next(row for row in rows["slovo"] if row.text == name)
-    runs = [start for start in range(len(signs) - len(texts) + 1) if [match.shown(sign.text) for sign in signs[start : start + len(texts)]] == texts]
+    runs = [start for start in range(len(signs) - len(texts) + 1) if [f66r_signs.shown(sign.text) for sign in signs[start : start + len(texts)]] == texts]
     start = min(runs, key=lambda place: abs(signs[place].middle - word.middle))
     return list(range(start, start + len(texts)))
 

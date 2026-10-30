@@ -1,14 +1,15 @@
 import random
 import wheel_atlas as wa
+from box.wheel import atlas
 import wheel_atlas_rules as rules
 import wheel_atlas_page_turn as turn
 
 
 def test_delta_mask_is_a_subset_of_the_row_deltas_and_the_same_as_the_rules():
-    wheel = wa.load_wheel()
-    index = wa.PieceIndex(wheel)
+    wheel = atlas.load_wheel()
+    index = atlas.PieceIndex(wheel)
     relations = rules.Relations(wheel)
-    run = wa.decompose(wa.word_readings(("qokal",), False), index, backward=False, letters=True)
+    run = wa.decompose(atlas.word_readings(("qokal",), False), index, backward=False, letters=True)
     deltas = rules.delta_mask(run.kept, index, relations)
     found = dict(rules.rules_of(run.kept, index, relations))
     assert deltas <= set(rules.ROW_DELTAS)

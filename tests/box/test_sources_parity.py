@@ -7,12 +7,11 @@ import pytest
 
 import corpus
 import metrics
-import lamac_kolo
+from box.sources import ring_table
 import f57v_turntable
 import language_model
-import fingerprints as fp
 import f66r_figure as leaf
-import f66r_wheel_match as match
+from figures import f66r_signs
 from box import sources
 from box.sources import paths
 from canon_alphabet import SH_CANON
@@ -47,13 +46,6 @@ def test_zl_labels_are_corpus_lines():
     assert [[w.written for w in line] for line in sources.lines("zl", kind="L")] == old
 
 
-def test_units_and_readings_before_26oct_are_the_old_canon_and_fingerprints():
-    before = sources.Alphabet(sh_letters=sources.alphabet.SH_BEFORE_26OCT)
-    for word in sources.pages("zl", hands="1", alphabet=before).words()[:3000]:
-        assert word.units == tuple(unit_readings(word.written))
-        assert word.readings() == fp.readings(tuple(corpus.glyphs_of(word.written, False)), alphabet="units")
-
-
 def test_the_canon_units_are_canon_alphabet_with_sh_canon():
     for word in sources.pages("zl", hands="1").words()[:3000]:
         assert word.units == tuple(unit_readings(word.written, sh_letters=SH_CANON))
@@ -76,7 +68,7 @@ def test_the_canon_adds_the_bench_with_y_to_sh_and_changes_nothing_else():
 
 def test_the_rings_are_lamac_kolo_and_the_transliteration_the_table():
     with paths.in_data():
-        his, raw = lamac_kolo.load_rings(), f57v_turntable.ring_items()
+        his, raw = ring_table.load_rings(), f57v_turntable.ring_items()
     assert {ring: [(i.text, i.start, i.end) for i in items] for ring, items in sources.wheel.rings().items()} == his
     assert {f"prstenec{ring}": [(i.text, i.start, i.end) for i in items] for ring, items in sources.wheel.rings("transliteration").items()} == raw
 
@@ -84,7 +76,7 @@ def test_the_rings_are_lamac_kolo_and_the_transliteration_the_table():
 def test_the_device_is_wheel_programs_over_the_rings():
     device = sources.wheel.device()
     with paths.in_data():
-        assert device.rings == lamac_kolo.load_rings()
+        assert device.rings == ring_table.load_rings()
 
 
 @pytest.mark.parametrize("tokenizer", ["metrics", "model"])
@@ -108,18 +100,10 @@ def test_corpora_model_lowers_after_the_compatibility_decomposition():
     assert letters == set("abcdefghijklmnopqrstuvxyz")
 
 
-def test_f66r_blocks_are_the_groups_of_f66r_wheel_match():
-    with paths.in_data():
-        rows = leaf.read_rows()
-        on_paper, by_height = match.groups_on_paper(rows), match.groups_of_signs(rows)
-    assert [len(b.signs) for b in sources.f66r.blocks("paper")] == [len(g) for g in on_paper]
-    assert [len(b.signs) for b in sources.f66r.blocks("height")] == [len(g) for g in by_height]
-
-
 def test_f66r_column_is_the_table_of_the_leaf_with_his_texts():
     with paths.in_data():
         rows = leaf.read_rows()
-    table = [match.shown(row.text) for row in rows["slovo"] + rows["znak"]]
+    table = [f66r_signs.shown(row.text) for row in rows["slovo"] + rows["znak"]]
     mine = [sign.word.written.replace("@", "").replace(";", "") for sign in sources.f66r.column()]
     assert mine == table
 

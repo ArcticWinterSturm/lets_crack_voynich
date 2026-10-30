@@ -75,9 +75,9 @@ import random
 import argparse
 import statistics
 import numpy
-import class_search
-import e_state_mark as esm
-import word_link_bound as wlb
+from box.language import word_classes
+from box.language import e_state
+from box.language import link_bound
 
 from box import control
 from box import report
@@ -405,7 +405,7 @@ class Pairs:
     """The inner lines (edge words out) as codes of the written types, with the peel map and the edge classes of the layer."""
 
     def __init__(self, sample: Sample) -> None:
-        inner, pages = wlb.trimmed(sample.lines, sample.pages)
+        inner, pages = link_bound.trimmed(sample.lines, sample.pages)
         self.inner, self.inner_pages = inner, pages
         types: dict[str, int] = {}
         page_codes: dict[str, int] = {}
@@ -505,7 +505,7 @@ def measure(sample: Sample, rng: random.Random) -> dict[str, float]:
     page_null = pairs.excess(pairs.peel_map, np_rng, DRAWS, within="page", by_page=by_page)
     lookup = dict(zip(pairs.types, pairs.peeled_types))
     peeled_lines = [[lookup[w] for w in line] for line in pairs.inner]
-    coded = wlb.Coded(peeled_lines, pairs.inner_pages, edges=True)
+    coded = link_bound.Coded(peeled_lines, pairs.inner_pages, edges=True)
     out = {
         "types raw": len(pairs.types),
         "types": len(pairs.classes),
@@ -535,9 +535,9 @@ def brown(lines: list[list[Symbols]], rng: random.Random, np_rng: numpy.random.G
     blocks = [lines[i : i + BLOCK] for i in range(0, len(lines), BLOCK)]
     train = [ln for i, b in enumerate(blocks) if i % 2 == 0 for ln in b]
     test = [ln for i, b in enumerate(blocks) if i % 2 == 1 for ln in b]
-    partition, _ = class_search.exchange(train, rng)
-    classes = [[partition.get(w, class_search.fallback(w)) for w in ln] for ln in test]
-    coded = wlb.Coded(classes, ["p"] * len(classes))
+    partition, _ = word_classes.exchange(train, rng)
+    classes = [[partition.get(w, word_classes.fallback(w)) for w in ln] for ln in test]
+    coded = link_bound.Coded(classes, ["p"] * len(classes))
     e, _, z = coded.link(np_rng, DRAWS)
     return e, z
 
@@ -612,17 +612,17 @@ def strength(lines: list[list[str]], pages: list[str], rng: random.Random) -> tu
         for w in line:
             s = parse(w)
             n_e = sum(1 for x in s if x == "E") + 2 * sum(1 for x in s if x == "S")
-            e_tokens.append(esm.Token(page, tuple(x for x in s if x != "E"), min(n_e, CAP_E), False, (), 0, False))
+            e_tokens.append(e_state.Token(page, tuple(x for x in s if x != "E"), min(n_e, CAP_E), False, (), 0, False))
             runs = [len(x) for x in s if x.startswith("i")]
             if len(runs) == 1:
-                i_tokens.append(esm.Token(page, one_i(s), min(runs[0], CAP_I), False, (), 0, False))
-    return esm.measure(e_tokens, rng)["normed"], esm.measure(i_tokens, rng)["normed"]
+                i_tokens.append(e_state.Token(page, one_i(s), min(runs[0], CAP_I), False, (), 0, False))
+    return e_state.measure(e_tokens, rng)["normed"], e_state.measure(i_tokens, rng)["normed"]
 
 
 def latin_letters(name: str) -> list[int]:
     words = plain_words(name, "latin", READ)
     raw = [c for c in "".join(words) if "a" <= c <= "z"]
-    return [wlb.LETTERS17.index(c) for c in "".join(wlb.FOLD17.get(c, c) for c in raw)]
+    return [link_bound.LETTERS17.index(c) for c in "".join(link_bound.FOLD17.get(c, c) for c in raw)]
 
 
 def encipher(letters: list[int], layout: list, pools: list, write) -> tuple[list[list[str]], list[str]]:
@@ -691,7 +691,7 @@ def wheel_alphabet(token: Symbols) -> str:
 
 def main(argv: list[str] | None = None) -> None:
     args = parse_args(argv)
-    class_search.K = BROWN_K  # exchange() reads the module's K
+    word_classes.K = BROWN_K  # exchange() reads the module's K
     hands, texts = hand_texts()
     hooked = {f"{name} rs_hook": hand for name, hand in hands.items()}
     shape = hands[SHAPE]
@@ -714,7 +714,7 @@ def main(argv: list[str] | None = None) -> None:
         base_vocabulary = Counter(peel(parse(w), layer) for line in shape.lines for w in line)
         for t, text in enumerate(latin):
             letters = latin_letters(text.name)
-            pools = wlb.deal(base_vocabulary, wlb.ROW_PLACES, "hand", rng)
+            pools = link_bound.deal(base_vocabulary, link_bound.ROW_PLACES, "hand", rng)
             machine = Machine(layer, inventory, SHARE, rng)
             lines, pages = encipher(letters, layout, pools, Writer(rng, machine))
             run.candidate("machine", text.name, Sample(lines, pages, layer, brown=t < BROWN_TEXTS))
@@ -726,7 +726,7 @@ def main(argv: list[str] | None = None) -> None:
             rng.shuffle(shuffled)
             lines_s, _ = encipher(shuffled, layout, pools, Writer(rng, Machine(layer, inventory, SHARE, rng)))
             run.candidate("letters shuffled", text.name, Sample(lines_s, pages, layer))
-            content = wlb.deal(hand_vocabulary, wlb.ROW_PLACES, "hand", rng)
+            content = link_bound.deal(hand_vocabulary, link_bound.ROW_PLACES, "hand", rng)
             lines_c, _ = encipher(letters, layout, content, Writer(rng))
             run.candidate("e content", text.name, Sample(lines_c, pages, layer))
             written = control.Written("machine", lines, pages, pages)
@@ -735,7 +735,7 @@ def main(argv: list[str] | None = None) -> None:
         seed_words = [tuple(w) for line in shape.lines for w in line][:20]
         glyphs = Counter(c for line in shape.lines for w in line for c in w)
         timm = ["".join(w) for w in self_citation_text(seed_words, glyphs, SIZE, rng)]
-        run.candidate("Timm", "self citation", Sample(wlb.on_lines(timm, layout), [s.page for s in layout], layer))
+        run.candidate("Timm", "self citation", Sample(link_bound.on_lines(timm, layout), [s.page for s in layout], layer))
         for name, hand in hands.items():
             run.candidate("null words in line", name, Sample(in_line(hand, rng), hand.pages, layer))
         for name, hand in hands.items():

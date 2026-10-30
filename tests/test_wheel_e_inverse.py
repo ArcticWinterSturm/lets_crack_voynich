@@ -11,6 +11,8 @@ import pytest
 
 from box.wheel import readback
 import wheel_e_inverse as w
+from box.score import sigma_bands
+from box.language import i_tokens
 from box import sources
 
 
@@ -20,10 +22,10 @@ def table():
 
 
 def test_units_counted_as_the_manuscript():
-    assert w.e_value("".join(("e", "e", "e", "d", "aiin")))[1] == w.e_value("chedaiin")[1] == 3
-    assert w.e_value("ete")[1] == w.e_value("cth")[1] == 2
-    assert w.i_raw("eeedaiin") == w.i_raw("chedaiin") == 2
-    assert w.i_value("daiin")[1] == 2 and w.i_value("dar") is None
+    assert sigma_bands.e_value("".join(("e", "e", "e", "d", "aiin")))[1] == sigma_bands.e_value("chedaiin")[1] == 3
+    assert sigma_bands.e_value("ete")[1] == sigma_bands.e_value("cth")[1] == 2
+    assert sigma_bands.i_raw("eeedaiin") == sigma_bands.i_raw("chedaiin") == 2
+    assert sigma_bands.i_value("daiin")[1] == 2 and sigma_bands.i_value("dar") is None
 
 
 def test_ruler_writes_as_thread(table):
@@ -31,18 +33,18 @@ def test_ruler_writes_as_thread(table):
 
 
 def test_every_a_family_item_of_the_wheel_has_two_i():
-    found = {g.text for ring in (1, 2, 3, 4) for g in sources.wheel.glyphs(ring) if w.ism.FAMILY.search(g.text)}
-    assert found and {w.i_raw(t) for t in found} == {2}
+    found = {g.text for ring in (1, 2, 3, 4) for g in sources.wheel.glyphs(ring) if i_tokens.FAMILY.search(g.text)}
+    assert found and {sigma_bands.i_raw(t) for t in found} == {2}
 
 
 def test_sigma_sees_a_page_shift():
     rng = random.Random(3)
-    flat = [w.Token(p, k % 5, rng.choice((0, 1, 2))) for p in range(30) for k in range(200)]
-    assert w.sigma_of(flat, 20) < 0.05
+    flat = [sigma_bands.Token(p, k % 5, rng.choice((0, 1, 2))) for p in range(30) for k in range(200)]
+    assert sigma_bands.sigma_of(flat, 20) < 0.05
     shift = {p: rng.choice((-1, 0, 1)) for p in range(30)}
-    moved = [w.Token(t.page, t.key, t.value + (shift[t.page] if rng.random() < 0.3 else 0)) for t in flat]
-    assert 0.15 < w.sigma_of(moved, 20) < 0.35
-    assert w.sigma_of([w.Token(p, 0, 2) for p in range(5) for _ in range(30)], 20) == 0
+    moved = [sigma_bands.Token(t.page, t.key, t.value + (shift[t.page] if rng.random() < 0.3 else 0)) for t in flat]
+    assert 0.15 < sigma_bands.sigma_of(moved, 20) < 0.35
+    assert sigma_bands.sigma_of([sigma_bands.Token(p, 0, 2) for p in range(5) for _ in range(30)], 20) == 0
 
 
 def test_fixed_page_writes_at_its_setting(table):

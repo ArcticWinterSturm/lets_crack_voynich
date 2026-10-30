@@ -58,7 +58,7 @@ import argparse
 import numpy as np
 import cipher_units as cu
 import core_vocabulary as cv
-import word_order_operations as wo
+from box.language import word_order
 import page_colour_core_echo as pce
 from pathlib import Path
 from collections import Counter
@@ -121,11 +121,11 @@ def main() -> None:
     rng = random.Random(SEED)
     corpus.use_reading("remotefox")
     print(__doc__.split("\n\n")[0].strip())
-    print("\nreading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3, first", wo.SIZE, "tokens each\n")
+    print("\nreading: corpus.use_reading('remotefox') (his readings of the scan replace ZL where he made them), paragraph text, canon units, MDL reading per type; hands 1, 2, 3, first", word_order.SIZE, "tokens each\n")
     print(PREDICTION)
     print(TOOL_CHANGES)
 
-    hands = wo.manuscript_hands()
+    hands = word_order.manuscript_hands()
     print("\n" + "=" * 110 + f"\nMANUSCRIPT: P(same value) over pairs of words with a high sign; nulls {NULL_DRAWS} draws")
     results = {}
     for inner in (False, True):
@@ -146,7 +146,7 @@ def main() -> None:
     pooled = cv.Lines("hands 1-3", pooled_lines, [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = wo.BookWords.of(pooled, rng)
+    book = word_order.BookWords.of(pooled, rng)
     shape = hands["hand 2"]
     numbers = [count_core_e(w) for line in pooled_lines for w in line if has_high(w)]
     print("\n" + "=" * 110 + f"\nCHECKS: Latin, {len(paths)} texts, shape of hand 2, e in the core set per line / page / word in a share {SHARES} of the words with a high sign")
@@ -229,7 +229,7 @@ def feature_of(w: cu.Units, feature: str) -> object:
     raise ValueError(f"unknown feature {feature}")
 
 
-def feature_values(text: wo.Written, features: tuple[str, ...]) -> list[list[tuple | None]]:
+def feature_values(text: word_order.Written, features: tuple[str, ...]) -> list[list[tuple | None]]:
     """Per line, per word: the tuple of feature values and the word itself, None for a word without a high sign."""
     cache: dict[cu.Units, tuple | None] = {}
     out = []
@@ -243,11 +243,11 @@ def feature_values(text: wo.Written, features: tuple[str, ...]) -> list[list[tup
     return out
 
 
-def inner_only(text: wo.Written) -> wo.Written:
-    return wo.Written(f"{text.name}, inner", [line[1:-1] for line in text.lines], text.pages, text.paragraphs)
+def inner_only(text: word_order.Written) -> word_order.Written:
+    return word_order.Written(f"{text.name}, inner", [line[1:-1] for line in text.lines], text.pages, text.paragraphs)
 
 
-def measure(values: list[list[tuple | None]], text: wo.Written, features: tuple[str, ...], draws: int, rng: random.Random) -> dict[str, dict[str, float]]:
+def measure(values: list[list[tuple | None]], text: word_order.Written, features: tuple[str, ...], draws: int, rng: random.Random) -> dict[str, dict[str, float]]:
     """Real pair probabilities and ratios per feature, with the line null (inside the page) and the page null (across the hand)."""
     real = pair_ratios(values, text.pages, text.paragraphs, len(features))
     line_null = [pair_ratios(dealt(values, text.pages, "page", rng), text.pages, text.paragraphs, len(features)) for _ in range(draws)]
@@ -359,7 +359,7 @@ def ratio(pair: list[int]) -> float:
     return pair[0] / pair[1] if pair[1] else math.nan
 
 
-def set_core_e(base: wo.Written, scope: str, share: float, numbers: list[int], rng: random.Random) -> wo.Written:
+def set_core_e(base: word_order.Written, scope: str, share: float, numbers: list[int], rng: random.Random) -> word_order.Written:
     """In share of the words with a high sign the e of the core replaced by a number set per line, page, paragraph, word, or fixed per word type (content)."""
     per_page: dict[str, int] = {}
     per_paragraph: dict[str, int] = {}
@@ -381,7 +381,7 @@ def set_core_e(base: wo.Written, scope: str, share: float, numbers: list[int], r
                 w = with_core_e(w, n)
             out.append(w)
         lines.append(out)
-    return wo.Written(f"{scope} setting", lines, base.pages, base.paragraphs)
+    return word_order.Written(f"{scope} setting", lines, base.pages, base.paragraphs)
 
 
 def without_core_e(w: cu.Units) -> cu.Units:
@@ -409,7 +409,7 @@ def print_measure(name: str, rows: dict[str, dict[str, float]]) -> None:
         print(f"    {'':12}{'':>6}{'different words only':>42}{ne}  (b)/(c) {r['page ne']:.3f} null {r['page ne null']:.3f} sd {r['page ne sd']:.3f} z {r['page ne z']:+.1f}")
 
 
-def print_examples(name: str, text: wo.Written, rng: random.Random) -> None:
+def print_examples(name: str, text: word_order.Written, rng: random.Random) -> None:
     """Lines with at least MIN_EXAMPLE_HIGH words with a high sign: the share whose cores hold one number of e, and examples."""
     on_page: Counter = Counter()
     labelled = []
@@ -450,7 +450,7 @@ def print_controls(rows: dict[str, list[dict]]) -> None:
         print(f"\n  {f}")
         print(f"    {'candidate':16}" + "".join(f"{k:>24}" for k in keys))
         for candidate, ms in rows.items():
-            print(f"    {candidate:16}" + "".join(f"{wo.cell([m[f][k] for m in ms]):>24}" for k in keys))
+            print(f"    {candidate:16}" + "".join(f"{word_order.cell([m[f][k] for m in ms]):>24}" for k in keys))
 
 
 if __name__ == "__main__":

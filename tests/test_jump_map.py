@@ -3,6 +3,7 @@ import random
 import numpy as np
 
 import jump_map as jm
+from box.wheel import icount
 
 
 def tok(units: str, written: str | None = None) -> jm.Tok:
@@ -55,7 +56,7 @@ def test_repeats_see_planted_doubles_and_the_page_null_keeps_the_share():
 def test_plant_jump_writes_the_target_and_moves_the_beak():
     layout = [("p1", [8] * 30), ("p2", [8] * 30)]
     letters = list(range(17)) * 50
-    shim = jm.ic.Shim([("o", "k", "ar"), ("d", "aiin")])
+    shim = icount.Shim([("o", "k", "ar"), ("d", "aiin")])
     target = jm.target_units("q")
     jump = jm.write_plant(layout, letters, target, 0.2, True, 5, shim)
     neg = jm.write_plant(layout, letters, target, 0.2, False, 5, shim)

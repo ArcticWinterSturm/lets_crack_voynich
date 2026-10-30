@@ -9,7 +9,7 @@ from collections import Counter
 
 import pytest
 import core_vocabulary as cv
-import word_order_operations as wo
+from box.language import word_order
 
 from box import control
 from box import sources
@@ -49,11 +49,11 @@ def test_plant_w_is_word_order_operations_bit_for_bit():
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
     rng = random.Random(7)
-    book = wo.BookWords.of(pooled, rng)
+    book = word_order.BookWords.of(pooled, rng)
     name = sources.corpora.texts("latin")[0].name
     words = control.plain_words(name, "latin", READ_LIMIT)
-    cipher = wo.Cipher.of([tuple(w) for w in words], seam, units, rng)
-    old = wo.build("0 base", words, [], {"text": cipher}, hands["hand 2"], seam, units, book, rng)
+    cipher = word_order.Cipher.of([tuple(w) for w in words], seam, units, rng)
+    old = word_order.build("0 base", words, [], {"text": cipher}, hands["hand 2"], seam, units, book, rng)
 
     rng = random.Random(7)
     new_book = control.Book.of(hands, rng)

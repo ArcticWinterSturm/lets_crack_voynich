@@ -95,12 +95,17 @@ import time
 import random
 import argparse
 import numpy as np
-import page_e_given_skeleton as pe
+from box.control import information
 
 from box import control
 from box import sources
 from collections import Counter
 from dataclasses import dataclass, replace
+from box.control.page_value import deal
+from box.control.page_value import Token
+from box.control.page_value import slips
+from box.control.page_value import options
+from box.control.page_value import page_plant
 
 SEED = 2610
 HANDS = ("1", "2", "3")
@@ -112,7 +117,6 @@ CORE_CAP = 4
 NULL_DRAWS = 100
 REPLICATES = 4
 SHARES = (0.1, 0.2, 0.4)
-ERRORS = 0.04
 NOISE_SHARE = 0.2
 MIN_BENCH = 5
 MIN_GALLOWS = 10
@@ -274,14 +278,6 @@ class Gallows:
     blank: str
 
 
-@dataclass(frozen=True)
-class Token:
-    page: str
-    key: object
-    value: object
-    first_line: bool
-
-
 def glyphs(written: str) -> list[tuple[str, str]]:
     """The word as (kind, glyph): B bench (glyph = its sign), C ch, S sh, K bare high sign, E e, x anything else."""
     out, i = [], 0
@@ -372,13 +368,6 @@ def page_shift(found: list[Gallows]) -> dict[str, float]:
     return {p: float(np.mean(v)) for p, v in per_page.items() if len(v) >= MIN_GALLOWS}
 
 
-def groups_of(tokens: list[Token]) -> dict[object, list[int]]:
-    out: dict[object, list[int]] = {}
-    for i, t in enumerate(tokens):
-        out.setdefault(t.key, []).append(i)
-    return out
-
-
 def measure(tokens: list[Token], rng: random.Random) -> dict:
     """I(value; page | key) against the pages permuted inside every key (I202's measure and null)."""
     by_key: dict[object, list[Token]] = {}
@@ -387,18 +376,18 @@ def measure(tokens: list[Token], rng: random.Random) -> dict:
     kept = [ts for ts in by_key.values() if len({t.value for t in ts}) >= 2 and len({t.page for t in ts}) >= 2]
     groups = [([t.value for t in ts], [t.page for t in ts]) for ts in kept]
     numeric = bool(groups) and not isinstance(groups[0][0][0], str)
-    real = pe.conditional_mi(groups) if groups else math.nan
-    cross = pe.cross_word_correlation(groups, None) if numeric else math.nan
+    real = information.conditional_mi(groups) if groups else math.nan
+    cross = information.cross_word_correlation(groups, None) if numeric else math.nan
     nrng = np.random.default_rng(rng.randrange(2**32))
     nulls, crosses = [], []
     for _ in range(NULL_DRAWS if groups else 0):
         shuffled = [(values, list(nrng.permutation(pages))) for values, pages in groups]
-        nulls.append(pe.conditional_mi(shuffled))
+        nulls.append(information.conditional_mi(shuffled))
         if numeric:
-            crosses.append(pe.cross_word_correlation(shuffled, None))
+            crosses.append(information.cross_word_correlation(shuffled, None))
     mean = float(np.mean(nulls)) if nulls else math.nan
     sd = float(np.std(nulls, ddof=1)) if len(nulls) > 1 else math.nan
-    h = pe.conditional_entropy(groups) if groups else math.nan
+    h = information.conditional_entropy(groups) if groups else math.nan
     excess = real - mean
     cmean = float(np.nanmean(crosses)) if crosses else math.nan
     csd = float(np.nanstd(crosses, ddof=1)) if len(crosses) > 1 else math.nan
@@ -445,42 +434,6 @@ def correlation(data: tuple[list[Token], dict[str, float]], rng: random.Random) 
     return {"pages": pages, "r": r, "null mean": mean, "null sd": sd, "excess": r - mean, "z": (r - mean) / sd if sd else math.nan}
 
 
-def deal(tokens: list[Token], rng: random.Random) -> list[Token]:
-    """The values permuted among the tokens of every key (pages stay): nothing of the page left beyond the key."""
-    out = list(tokens)
-    for idx in groups_of(tokens).values():
-        values = [tokens[i].value for i in idx]
-        rng.shuffle(values)
-        for i, v in zip(idx, values):
-            out[i] = replace(tokens[i], value=v)
-    return out
-
-
-def options(tokens: list[Token]) -> dict[object, list]:
-    return {key: sorted({tokens[i].value for i in idx}, key=str) for key, idx in groups_of(tokens).items()}
-
-
-def page_plant(tokens: list[Token], share: float, rng: random.Random, minority: bool = False) -> list[Token]:
-    """
-    Every page prefers a value drawn from the hand's values; in `share` of the tokens whose key has it, the token
-    takes it. minority (the rerun): the value drawn uniformly from the distinct values, and taken only where it is
-    not the dominant value of the token's key.
-    """
-    pool = sorted({t.value for t in tokens}, key=str) if minority else [t.value for t in tokens]
-    prefer: dict[str, object] = {}
-    allowed = options(tokens)
-    dominant = {}
-    if minority:
-        for key, idx in groups_of(tokens).items():
-            dominant[key] = Counter(tokens[i].value for i in idx).most_common(1)[0][0]
-    out = []
-    for t in tokens:
-        want = prefer.setdefault(t.page, rng.choice(pool))
-        take = want in allowed[t.key] and (not minority or want != dominant[t.key])
-        out.append(replace(t, value=want) if take and rng.random() < share else t)
-    return out
-
-
 def word_plant(tokens: list[Token], share: float, rng: random.Random) -> list[Token]:
     allowed = options(tokens)
     return [replace(t, value=rng.choice(allowed[t.key])) if rng.random() < share else t for t in tokens]
@@ -496,12 +449,6 @@ def corr_plant(tokens: list[Token], shifts: dict[str, float], share: float, rng:
             t = replace(t, value=int(shifts[t.page] > middle))
         out.append(t)
     return out
-
-
-def slips(tokens: list[Token], rng: random.Random) -> list[Token]:
-    """Local scribal slips: ERRORS of the tokens take another value of their key at random."""
-    allowed = options(tokens)
-    return [replace(t, value=rng.choice(allowed[t.key])) if rng.random() < ERRORS else t for t in tokens]
 
 
 def describe(name: str, found: list[Gallows], skipped: int) -> None:
@@ -777,7 +724,7 @@ def kept_mi(tokens: list[Token]) -> float:
     for t in tokens:
         by_key.setdefault(t.key, []).append(t)
     groups = [([t.value for t in ts], [t.page for t in ts]) for ts in by_key.values() if len({t.value for t in ts}) >= 2 and len({t.page for t in ts}) >= 2]
-    return pe.conditional_mi(groups) if groups else math.nan
+    return information.conditional_mi(groups) if groups else math.nan
 
 
 def transition_plant(tokens: list[Token], share: float, rng: random.Random) -> list[Token]:
