@@ -7,8 +7,8 @@ from pathlib import Path
 
 import pytest
 from box import job
-import lamac_view
 from box import report
+from pool import lamac_view
 
 
 @pytest.fixture
@@ -77,7 +77,7 @@ def test_job_name(monkeypatch):
     assert report.job_name(Path("checkpoints/sieve_pool_l2_cut_c1n8.json")) == "sieve_pool_l2_cut_c1n8"
     monkeypatch.setattr(sys, "argv", ["/tmp/try_probe_20261026T1640_ab12cd.ab/try_probe_20261026T1640_ab12cd.py"])
     assert report.job_name() == "try_probe_20261026T1640_ab12cd"
-    monkeypatch.setattr(sys, "argv", ["../scripts/geo_readback.py"])
+    monkeypatch.setattr(sys, "argv", ["../scripts/bruteforcers/geo_readback/geo_readback.py"])
     assert report.job_name() is None
 
 

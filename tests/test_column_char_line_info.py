@@ -3,8 +3,8 @@ from collections import Counter
 
 import numpy as np
 
-import column_char_line_info as cc
 from box.sources.alphabet import CANON
+from analysis.f66r import column_char_line_info as cc
 
 
 def line(glyph: str, page: str, first: str, *rest: str) -> cc.Line:

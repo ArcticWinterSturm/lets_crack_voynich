@@ -4,10 +4,10 @@ from types import SimpleNamespace
 import numpy as np
 import pytest
 
-import icount_instruction as ic
 from box.wheel import icount
 from box.plaintext import latin17
 from box.wheel import machine_spaces
+from analysis.slovo import icount_instruction as ic
 
 
 def word(written: str, letters: tuple[str, ...]) -> SimpleNamespace:

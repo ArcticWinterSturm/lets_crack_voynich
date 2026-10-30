@@ -6,15 +6,15 @@ mean of its readings (the word steps per end class), and a plant is drawn with t
 
 import sys
 import math
+import pytest
 import random
 import dataclasses
-import pytest
 import numpy as np
-import geo_readback2 as g2
-import geo_readback3 as g3
-from box.score import search_result
 from box.wheel import readback
+from box.score import search_result
 from box.wheel import machine_spaces
+from bruteforcers.geo_readback import geo_readback2 as g2
+from bruteforcers.geo_readback import geo_readback3 as g3
 
 
 @pytest.fixture(scope="module")
@@ -147,7 +147,7 @@ def test_new_runs_read_every_reading_under_a_registration_of_their_own(monkeypat
 
 def test_the_floor_takes_the_reading_from_the_checkpoints_and_refuses_a_mix(tmp_path):
     import json
-    import geo_readback2_floor as floor
+    from bruteforcers.geo_readback import geo_readback2_floor as floor
 
     paths = []
     for name, record in (("old", {}), ("new", {"readings": "all"})):

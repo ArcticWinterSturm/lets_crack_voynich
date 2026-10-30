@@ -2,8 +2,8 @@ import random
 
 import numpy as np
 
-import jump_map as jm
 from box.wheel import icount
+from analysis.kolo import jump_map as jm
 
 
 def tok(units: str, written: str | None = None) -> jm.Tok:

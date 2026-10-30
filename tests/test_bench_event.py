@@ -1,8 +1,8 @@
 import math
 import random
 import numpy as np
-import bench_event as be
 from box import sources
+from analysis.lavice import bench_event as be
 
 
 def triple(stratum: str, benched: bool, step: float) -> be.Triple:

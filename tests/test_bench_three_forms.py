@@ -2,7 +2,7 @@ import random
 
 import pytest
 
-import bench_three_forms as b3
+from analysis.lavice import bench_three_forms as b3
 
 
 @pytest.mark.parametrize(

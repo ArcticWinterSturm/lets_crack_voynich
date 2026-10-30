@@ -74,7 +74,7 @@ def test_his_reading_changes_the_text_of_the_read_pages_only():
 
 @pytest.mark.integration
 def test_q_origin_pages_do_not_feel_the_other_pages(monkeypatch):
-    import q_origin as q
+    from analysis.q import q_origin as q
 
     monkeypatch.setattr(q, "SEEDS", 2)
     monkeypatch.setattr(q, "PERMS", 20)

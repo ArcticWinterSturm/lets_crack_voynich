@@ -5,10 +5,10 @@ import base64
 import numpy as np
 import pytest
 
-import geo_readback_floor as fl
 from box import sources
 from box.score import floor
 from box.wheel import readback
+from bruteforcers.geo_readback import geo_readback_floor as fl
 
 
 def test_readable_mask_leaves_out_the_glyph_machines():

@@ -10,9 +10,9 @@ from pathlib import Path
 
 import pytest
 
-import lamac_api
-import lamac_api_setup
-import lamac_bootstrap as bootstrap
+from pool import lamac_api
+from pool import lamac_api_setup
+from pool import lamac_bootstrap as bootstrap
 
 
 def make_code_bundle(folder: Path, files: dict[str, str]) -> tuple[bytes, dict]:

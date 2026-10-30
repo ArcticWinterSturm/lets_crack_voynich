@@ -22,7 +22,7 @@ from __future__ import annotations
 import sys
 import argparse
 import core_vocabulary as cv
-import abbreviation_law as al
+from analysis.slovo import abbreviation_law as al
 
 from box import control
 from box import sources

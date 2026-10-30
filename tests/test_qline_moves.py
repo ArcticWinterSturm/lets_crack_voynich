@@ -3,7 +3,7 @@ import random
 import numpy as np
 import pytest
 
-import qline_moves as q
+from analysis.f66r import qline_moves as q
 
 
 @pytest.fixture(scope="module")

@@ -1,11 +1,11 @@
 import gzip
 import json
 import pytest
-import lamac_api
 import threading
-import lamac_view
 from pathlib import Path
-from lamac_view import Row
+from pool import lamac_api
+from pool import lamac_view
+from pool.lamac_view import Row
 
 
 STATUS = (

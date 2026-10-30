@@ -2,17 +2,19 @@ import io
 import os
 import sys
 import json
+import hashlib
 import tarfile
+import tempfile
 import subprocess
 from pathlib import Path
 
 import pytest
 
-import lamac_api
 import lamac_queue as queue
-import lamac_bootstrap as bootstrap
+from pool import lamac_api
+from pool import lamac_bootstrap as bootstrap
 
-SCRIPTS = Path(lamac_api.__file__).resolve().parent
+SCRIPTS = Path(lamac_api.__file__).resolve().parents[1]
 
 
 class BundleApi:
@@ -205,3 +207,45 @@ def test_box_imports_from_an_unpacked_tree(tmp_path):
     done = subprocess.run([sys.executable, "-c", probe], cwd=tree / "data", env=env, capture_output=True, text=True, timeout=60, check=False)
     assert done.returncode == 0, done.stderr
     assert done.stdout.split() == [str(tree.resolve()), "True"]
+
+
+def test_every_program_of_the_runner_is_a_script_the_bundle_carries():
+    carried = {bootstrap.bundle_name(path, SCRIPTS) for path in bootstrap.code_files(SCRIPTS)}
+    assert sorted(set(queue.SCRIPTS.values()) - carried) == []
+
+
+class ScratchApi:
+    def __init__(self, script: bytes):
+        self.script = script
+
+    def fetch_scratch(self, sha: str) -> bytes:
+        return self.script
+
+
+@pytest.fixture(scope="module")
+def installed(tmp_path_factory) -> Path:
+    """The tree of this repo as a runner installs it from the bundle: scripts/ and an empty data/."""
+    tree = tmp_path_factory.mktemp("installed")
+    (tree / "scripts").mkdir()
+    (tree / "data").mkdir()
+    queue.install_bundle(BundleApi({"v9": lamac_api.build_bundle(SCRIPTS, "v9")}), "v9", tree / "scripts")
+    return tree
+
+
+@pytest.mark.parametrize("program", sorted(queue.SCRIPTS))
+def test_a_try_of_a_program_imports_its_packages_from_the_installed_tree(program, installed, tmp_path, monkeypatch):
+    """
+    A try runs the main script alone from a temporary folder (launch_try), so a bruteforcer below the top level
+    finds its own package and the box only through the deployed scripts/ on PYTHONPATH (absolute imports).
+    """
+    script = (SCRIPTS / queue.SCRIPTS[program]).read_bytes()
+    job = queue.Job(["try:", hashlib.sha256(script).hexdigest(), "try_probe_20261030T120000", "120", "any", "--help"])
+    monkeypatch.setattr(queue, "CODE_DIR", installed / "scripts")
+    monkeypatch.setattr(tempfile, "tempdir", str(tmp_path))
+    monkeypatch.chdir(installed / "data")
+
+    process = queue.launch_try(ScratchApi(script), job, sys.executable)
+
+    output = (queue.try_folder(job.name) / "output.txt")
+    assert process.wait(timeout=120) == 0, output.read_text()
+    assert "usage:" in output.read_text()

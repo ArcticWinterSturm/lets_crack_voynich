@@ -8,21 +8,21 @@ the floors keep the two inputs apart, and the job files run under names of their
 import sys
 import json
 import shlex
+import pytest
 import random
 import argparse
 import subprocess
 import dataclasses
-import importlib.util
-import pytest
-import numpy as np
 import lamac_queue
+import numpy as np
+import importlib.util
+from pathlib import Path
+from box.wheel import readback
 from box.plaintext import latin17
 from box.score import search_result
-from box.wheel import readback
-import geo_readback2 as g2
 from box.wheel import machine_spaces
-import geo_readback3 as g3
-from pathlib import Path
+from bruteforcers.geo_readback import geo_readback2 as g2
+from bruteforcers.geo_readback import geo_readback3 as g3
 
 BEFORE = "43eefa1e"
 REPO = Path(__file__).resolve().parent.parent
@@ -51,21 +51,13 @@ def import_at(commit: str, name: str, tmp: Path):
 
 
 @pytest.fixture(scope="module")
-def before(tmp_path_factory, geo_readback_before_1b):
+def before(tmp_path_factory, geo_readback_before_1b, flat_modules):
     """geo_readback2 and geo_readback3 at 43eefa1e (before the axis), the old wave 3 on the old wave 2."""
     tmp = tmp_path_factory.mktemp("before")
-    current_gr = sys.modules["geo_readback"]
-    sys.modules["geo_readback"] = geo_readback_before_1b
-    try:
+    with flat_modules(geo_readback=geo_readback_before_1b):
         old2 = import_at(BEFORE, "geo_readback2", tmp)
-        current = sys.modules["geo_readback2"]
-        sys.modules["geo_readback2"] = old2
-        try:
+        with flat_modules(geo_readback2=old2):
             old3 = import_at(BEFORE, "geo_readback3", tmp)
-        finally:
-            sys.modules["geo_readback2"] = current
-    finally:
-        sys.modules["geo_readback"] = current_gr
     yield old2, old3
     del sys.modules["geo_readback2_before"], sys.modules["geo_readback3_before"]
 
@@ -253,8 +245,8 @@ def test_a_count_plant_of_input_4_reads_back(world, page, entered):
 
 
 def test_the_floors_keep_the_inputs_apart(tmp_path):
-    import geo_readback2_floor as floor2
-    import geo_readback3_floor as floor3
+    from bruteforcers.geo_readback import geo_readback2_floor as floor2
+    from bruteforcers.geo_readback import geo_readback3_floor as floor3
     from box import sources
 
     def record(name, space, mode="run"):
@@ -275,8 +267,8 @@ def test_the_floors_keep_the_inputs_apart(tmp_path):
 
 
 @pytest.mark.parametrize("wave, files, prefix, script", [
-    (2, g2.INPUT4_JOBS, "geo_readback2e_2aq_", "geo_readback2.py"),
-    (3, g3.INPUT4_JOBS, "geo_readback3d_3aq_", "geo_readback3.py"),
+    (2, g2.INPUT4_JOBS, "geo_readback2e_2aq_", "bruteforcers/geo_readback/geo_readback2.py"),
+    (3, g3.INPUT4_JOBS, "geo_readback3d_3aq_", "bruteforcers/geo_readback/geo_readback3.py"),
 ])
 def test_the_job_files_of_input_4_run_under_names_of_their_own(tmp_path, monkeypatch, wave, files, prefix, script):
     names = []

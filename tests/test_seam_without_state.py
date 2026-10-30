@@ -3,7 +3,7 @@ from collections import namedtuple
 
 import pytest
 
-import seam_without_state as s
+from analysis.sev import seam_without_state as s
 
 Slot = namedtuple("Slot", "at length page paragraph")
 

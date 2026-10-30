@@ -9,9 +9,9 @@ there must be the same bytes. When this fails after he has changed papir_prepis.
 import json
 import hashlib
 
-import lamac_bootstrap
 from box.sources import f66r
 from box.sources import paths
+from pool import lamac_bootstrap
 
 
 def test_the_paper_copy_is_the_original_byte_for_byte():

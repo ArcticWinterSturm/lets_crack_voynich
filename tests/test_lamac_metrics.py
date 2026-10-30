@@ -1,15 +1,15 @@
 import re
 import sys
-import zlib
 import time
+import zlib
 import pytest
 import datetime
-import lamac_api
-import lamac_metrics
-import lamac_view
-import lamac_dashboard
-from lamac_metrics import CoreTime
-from lamac_view import StoreView
+from pool import lamac_api
+from pool import lamac_view
+from pool import lamac_metrics
+from pool import lamac_dashboard
+from pool.lamac_view import StoreView
+from pool.lamac_metrics import CoreTime
 
 CORES = "voynich_core_10min"
 TOTAL = "voynich_core_10min_total"

@@ -198,28 +198,28 @@ from dataclasses import field
 from dataclasses import dataclass
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import pool_outputs  # noqa: E402
 from box import memory  # noqa: E402
-from lamac_api import Api  # noqa: E402
-from lamac_api import TRY_TOPIC  # noqa: E402
-from lamac_api import SLOT_CAPS  # noqa: E402
-from lamac_api import topic_of  # noqa: E402
-from lamac_api import git_revision  # noqa: E402
-from lamac_api import TRY_PREFIX  # noqa: E402
-from lamac_api import TRY_ANY_HOST  # noqa: E402
-from lamac_api import NICE_RANGE  # noqa: E402
-from lamac_api import METRIC_CORES  # noqa: E402
-from lamac_api import METRIC_EVERY  # noqa: E402
-from lamac_api import SKIPPED_TOPIC  # noqa: E402
-from lamac_api import METRIC_CORES_TOTAL  # noqa: E402
-from lamac_bootstrap import deployed_record  # noqa: E402
-from lamac_bootstrap import record_deployed  # noqa: E402
-from lamac_bootstrap import code_files  # noqa: E402
-from lamac_bootstrap import bundle_name  # noqa: E402
-from lamac_bootstrap import BUNDLE_SUBDIRS  # noqa: E402
-from lamac_bootstrap import is_bundle_path  # noqa: E402
-from lamac_bootstrap import remove_empty_dirs  # noqa: E402
 from box.job import pid_alive  # noqa: E402
+from pool import pool_outputs  # noqa: E402
+from pool.lamac_api import Api  # noqa: E402
+from pool.lamac_api import topic_of  # noqa: E402
+from pool.lamac_api import SLOT_CAPS  # noqa: E402
+from pool.lamac_api import TRY_TOPIC  # noqa: E402
+from pool.lamac_api import NICE_RANGE  # noqa: E402
+from pool.lamac_api import TRY_PREFIX  # noqa: E402
+from pool.lamac_api import METRIC_CORES  # noqa: E402
+from pool.lamac_api import METRIC_EVERY  # noqa: E402
+from pool.lamac_api import TRY_ANY_HOST  # noqa: E402
+from pool.lamac_api import git_revision  # noqa: E402
+from pool.lamac_api import SKIPPED_TOPIC  # noqa: E402
+from pool.lamac_bootstrap import code_files  # noqa: E402
+from pool.lamac_bootstrap import bundle_name  # noqa: E402
+from pool.lamac_api import METRIC_CORES_TOTAL  # noqa: E402
+from pool.lamac_bootstrap import BUNDLE_SUBDIRS  # noqa: E402
+from pool.lamac_bootstrap import is_bundle_path  # noqa: E402
+from pool.lamac_bootstrap import deployed_record  # noqa: E402
+from pool.lamac_bootstrap import record_deployed  # noqa: E402
+from pool.lamac_bootstrap import remove_empty_dirs  # noqa: E402
 
 POLL_SECONDS = 20
 REAP_EVERY = 300
@@ -247,7 +247,13 @@ CODE_DIR = Path(__file__).resolve().parent
 REEXEC_ENV = "VOYNICH_RUNNER_REEXEC"
 # What a call to the store raises when the store or the way to it fails (lamac_api.Api.request turns http.client's errors into ConnectionError).
 API_ERRORS = (urllib.error.URLError, OSError, ValueError)
-SCRIPTS = {"geo_readback:": "geo_readback.py", "geo_readback2:": "geo_readback2.py", "geo_readback3:": "geo_readback3.py", "label_readback:": "label_readback.py", "wheel_vm_power:": "wheel_vm_power.py"}
+SCRIPTS = {
+    "geo_readback:": "bruteforcers/geo_readback/geo_readback.py",
+    "geo_readback2:": "bruteforcers/geo_readback/geo_readback2.py",
+    "geo_readback3:": "bruteforcers/geo_readback/geo_readback3.py",
+    "label_readback:": "bruteforcers/label_readback/label_readback.py",
+    "wheel_vm_power:": "wheel_vm_power.py",
+}
 PROGRAMS = tuple(prefix.removesuffix(":") for prefix in SCRIPTS)
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))
 # lamac_sito.MEASURE_MARK, not imported: the sieve pulls in every measure module (test_lamac_sito checks they agree)
@@ -1640,7 +1646,7 @@ def unpack_bundle(tarball: bytes) -> dict[str, tuple[bytes, int]]:
     {file: (bytes, mode)} of a bundle, the file named by its path under scripts/ (`box/sources/paths.py`); a
     member is_bundle_path refuses (absolute, `..`, outside the folders of BUNDLE_SUBDIRS, another suffix) refuses the whole bundle before
     anything touches the disk. A runner older than this read every `/` as a refusal: it answers such a bundle
-    `deploy failed` and keeps its tree (the reason for `deploy --flat` first, see lamac_api's Code).
+    `deploy failed` and keeps its tree (the reason the runner went first, see lamac_api's Code).
     """
     files = {}
     with tarfile.open(fileobj=io.BytesIO(tarball), mode="r:gz") as tar:

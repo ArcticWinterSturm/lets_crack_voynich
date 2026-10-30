@@ -5,10 +5,10 @@ reaches ring 1, the piece fit, and the sieve keeps exactly the pointer settings 
 
 import pytest
 import numpy as np
-from box.plaintext import latin17
 from box.wheel import readback
+from box.plaintext import latin17
 from box.wheel import machine_spaces
-import q_anchor_sieve as qs
+from analysis.q import q_anchor_sieve as qs
 
 
 @pytest.fixture(scope="module")

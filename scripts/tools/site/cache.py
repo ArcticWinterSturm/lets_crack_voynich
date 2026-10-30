@@ -31,7 +31,7 @@ def code_version() -> str:
         for file in sorted(PACKAGE.rglob("*"))
         if file.suffix in (".py", ".css", ".js") and "__pycache__" not in file.parts and file not in renderers
     ]
-    files.append(PACKAGE.parents[1] / "label_pages.py")
+    files.append(PACKAGE.parents[1] / "figures" / "label_pages.py")
     files.append(PACKAGE.parent / "refaktor" / "results_readme.py")
     return sha256_of(
         b"".join(file.relative_to(file.parents[1]).as_posix().encode() + file.read_bytes() for file in files)

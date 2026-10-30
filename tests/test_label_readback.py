@@ -4,9 +4,9 @@ import shlex
 import pytest
 import box.job
 import lamac_queue
-import label_readback as lr
 from pathlib import Path
 from collections import Counter
+from bruteforcers.label_readback import label_readback as lr
 
 from box.wheel import readback
 
@@ -24,7 +24,7 @@ def test_every_job_line_runs_label_readback_under_its_own_name():
     searches = Counter()
     for line in lines:
         job = shlex.split(line)
-        assert lamac_queue.SCRIPTS[job[0]] == "label_readback.py" and job[1] == "run"
+        assert lamac_queue.SCRIPTS[job[0]] == "bruteforcers/label_readback/label_readback.py" and job[1] == "run"
         names.append(lamac_queue.job_name(job))
         assert names[-1] == job[job.index("--job") + 1]
         key = (job[job.index("--hands") + 1], job[job.index("--texts") + 1])

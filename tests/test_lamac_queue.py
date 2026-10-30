@@ -14,16 +14,16 @@ from dataclasses import dataclass
 import pytest
 
 import box.job
+import lamac_queue as queue
+from box import memory
+from pool import lamac_api
 from box.job import push_due
 from box.job import PUSH_EVERY
+from lamac_queue import Runner
 from box.job import piece_suffix
 from box.job import TAKEN_ELSEWHERE
 from box.job import pull_checkpoint
 from box.job import push_checkpoint_bytes
-import lamac_api
-import lamac_queue as queue
-from box import memory
-from lamac_queue import Runner
 
 
 ARCHIVED_FAMILIES = ("jadro:", "sito:", "teorie:", "hruba:", "kostra_p1:", "kostra_p2:", "kostra_p3:")
@@ -520,7 +520,7 @@ def test_memory_floor_stops_launching(data_dir, monkeypatch):
 
 
 def test_tagged_brute_force_has_its_own_name_and_topic():
-    import lamac_api
+    from pool import lamac_api
     assert queue.job_name(["hruba:", "--shard", "1", "--shards", "12", "--lang", "ofr", "--tag", "v2", "--tables", "x.jsonl"]) == "hruba_1of12_ofr_v2"
     assert lamac_api.topic_of("hruba: --shard 1 --shards 12 --lang ofr --tag v2 --tables x.jsonl") == "hruba_v2"
     assert lamac_api.topic_of("hruba: --shard 1 --shards 12 --lang ofr") == "hruba"
@@ -536,7 +536,7 @@ def test_table_topics_follow_the_files(tmp_path, monkeypatch):
 
 
 def test_sieve_job_name_and_topic(tmp_path, monkeypatch):
-    import lamac_api
+    from pool import lamac_api
     assert queue.job_name(["sito:", "--shard", "2", "--shards", "12", "--lang", "ofr", "--cuts", "23+12"]) == "sito_2of12_ofr_c23-12_m3"
     assert queue.job_name(["sito:", "--plant", "k2 below proj_below", "--shard", "0", "--shards", "1800", "--lang", "ofr", "--cuts", "23"]) == "sito_plant_0of1800_ofr_c23_m3"
     assert lamac_api.topic_of("sito: --shard 2 --shards 12 --lang ofr --cuts 23+12") == "sito"
@@ -1701,7 +1701,7 @@ def test_command_all_writes_the_order_for_every_host(monkeypatch, capsys):
     monkeypatch.setattr(lamac_api.Api, "from_config", staticmethod(Store))
     monkeypatch.setattr(lamac_api.sys, "argv", ["lamac_api.py", "command", "all", "pause"])
     lamac_api.main()
-    from lamac_api_setup import HOSTS
+    from pool.lamac_api_setup import HOSTS
     assert sent == [(host, "pause") for host in (*HOSTS, "kamos1")]
 
 

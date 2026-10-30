@@ -2,8 +2,8 @@
 
 import random
 import numpy as np
-import rosette_known_text as kt
-import rosette_path_reverse as rp
+from analysis.popisky import rosette_known_text as kt
+from analysis.popisky import rosette_path_reverse as rp
 
 
 def test_units_follow_the_canon():

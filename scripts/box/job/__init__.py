@@ -17,8 +17,8 @@ import json
 import time
 import argparse
 from pathlib import Path
-from lamac_api import machine_name
-from lamac_api import checkpoint_progress
+from pool.lamac_api import machine_name
+from pool.lamac_api import checkpoint_progress
 
 TAKEN_ELSEWHERE = 3
 STOPPED = 4
@@ -50,7 +50,7 @@ def remote_store():
     """The rfox_api client (lamac_api.Api) when this machine has credentials, else None; one per process."""
     global _REMOTE
     if _REMOTE is False:
-        from lamac_api import Api
+        from pool.lamac_api import Api
         _REMOTE = Api.from_config_or_none()
     return _REMOTE
 

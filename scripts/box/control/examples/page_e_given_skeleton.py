@@ -21,8 +21,8 @@ from __future__ import annotations
 
 import sys
 import argparse
-import gallows_e_setting as ges
-import page_e_given_skeleton as pe
+from analysis.stranka import gallows_e_setting as ges
+from analysis.stranka import page_e_given_skeleton as pe
 
 from box import control
 from box import sources

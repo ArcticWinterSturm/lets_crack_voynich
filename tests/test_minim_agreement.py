@@ -1,6 +1,6 @@
 from types import SimpleNamespace
 
-import minim_agreement as ma
+from analysis.stranka import minim_agreement as ma
 
 
 def line(text: str, alts: dict[str, tuple[str, ...]] | None = None) -> list[SimpleNamespace]:

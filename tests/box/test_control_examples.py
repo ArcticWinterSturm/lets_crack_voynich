@@ -14,8 +14,8 @@ from pathlib import Path
 
 import pytest
 import numpy as np
-import page_e_given_skeleton as pe
 from box.language import word_order
+from analysis.stranka import page_e_given_skeleton as pe
 
 from box.control.examples import abbreviation_law as al_example
 from box.control.examples import page_e_given_skeleton as pe_example

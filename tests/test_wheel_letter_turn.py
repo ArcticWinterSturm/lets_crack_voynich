@@ -4,7 +4,7 @@ import dataclasses
 
 import pytest
 
-import wheel_letter_turn as wlt
+from analysis.kolo import wheel_letter_turn as wlt
 
 
 def test_a_family_variants_fold_to_the_wheel_variant_with_the_same_ending():

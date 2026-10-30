@@ -1,5 +1,5 @@
 """
-wheel_e_inverse (scripts/wheel_e_inverse.py): the machine's units are counted as the manuscript's words, the
+wheel_e_inverse (scripts/analysis/stranka/wheel_e_inverse.py): the machine's units are counted as the manuscript's words, the
 ruler writes as the thread, every a-family item of the wheel has two i, page_sigma sees a planted page shift,
 a page without signs writes at its setting, and the inverse finds a planted walk of settings and not a random one.
 """
@@ -9,11 +9,11 @@ import random
 import numpy as np
 import pytest
 
-from box.wheel import readback
-import wheel_e_inverse as w
-from box.score import sigma_bands
-from box.language import i_tokens
 from box import sources
+from box.wheel import readback
+from box.language import i_tokens
+from box.score import sigma_bands
+from analysis.stranka import wheel_e_inverse as w
 
 
 @pytest.fixture(scope="module")

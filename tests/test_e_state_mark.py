@@ -2,10 +2,10 @@ import random
 
 import pytest
 
-from box.control import page_value
-import e_state_mark as esm
-from box.language import e_words
 from box.language import e_state
+from box.language import e_words
+from box.control import page_value
+from analysis.stranka import e_state_mark as esm
 
 
 @pytest.mark.parametrize(

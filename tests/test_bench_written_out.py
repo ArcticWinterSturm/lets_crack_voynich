@@ -2,7 +2,7 @@ import random
 
 import pytest
 
-import bench_written_out as bwo
+from analysis.lavice import bench_written_out as bwo
 
 
 @pytest.mark.parametrize(

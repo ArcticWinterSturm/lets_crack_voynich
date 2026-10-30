@@ -5,14 +5,14 @@ import time
 import shlex
 import pytest
 import tomllib
-import lamac_view
 import lamac_queue
-import lamac_dashboard
-from lamac_view import Row
+from pool import lamac_view
 from collections import Counter
-from lamac_dashboard import FamilyRow
-from lamac_dashboard import Summaries
-from lamac_view import StoreView
+from pool.lamac_view import Row
+from pool import lamac_dashboard
+from pool.lamac_view import StoreView
+from pool.lamac_dashboard import FamilyRow
+from pool.lamac_dashboard import Summaries
 
 ROSETTA_STATUS = "f66r_k2_c23_1of625 @vps  f66r 17/26 words manuscript ykeischem  66%  0.00 tahů/s  zbývá 7 min  běží 10 min  17:00:00\n"
 FINGERPRINT_STATUS = "sitostav_fp1_fs_0of8_ofr @rpi5  sitostav 1/3644 k4 twin below whole  5%  2.448 conf/s  left 68 min  running 4 min  17:16:42\n"
@@ -498,7 +498,7 @@ def job_file_names() -> list[tuple[str, str]]:
     them (lamac_api.name_of): all 1.3 million lines (26 Oct 2026) through shlex take minutes, the shapes a few seconds.
     A variant told apart by one digit only (cap1 / cap2) in the middle of a shape is not looked at.
     """
-    from lamac_api import name_of
+    from pool.lamac_api import name_of
 
     names = []
     for path in sorted(lamac_view.DATA.glob("*jobs*.txt")):

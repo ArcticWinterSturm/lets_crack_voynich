@@ -1,5 +1,4 @@
 import pytest
-import wheel_atlas as atlas
 from box.wheel.atlas import Word
 from box.wheel.atlas import Path_
 from box.wheel.atlas import Place
@@ -9,6 +8,7 @@ from box.wheel.atlas import relation
 from box.wheel.atlas import PieceIndex
 from box.wheel.atlas import RING_ORDER
 from box.wheel.atlas import load_wheel
+from analysis.kolo import wheel_atlas as atlas
 
 
 @pytest.fixture(scope="module")

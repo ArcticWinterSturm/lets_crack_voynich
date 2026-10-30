@@ -52,7 +52,7 @@ class Scans:
     def locate_loci_on_scans(self) -> None:
         """
         Where the text stands on the scans: the lines found and checked by scripts/line_boxes.py (only pages
-        that passed its checks carry lines) and the labels located by eye for scripts/label_images.py, whose
+        that passed its checks carry lines) and the labels located by eye for scripts/figures/label_images.py, whose
         number n is the n-th label of the page that has words, as on the label pages.
         """
         for file in sorted((config.ROOT / LINE_BOXES).glob("*.json")):

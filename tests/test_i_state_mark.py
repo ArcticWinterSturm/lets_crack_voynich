@@ -1,7 +1,7 @@
 from types import SimpleNamespace
 
-import i_state_mark as ism
 from box.language import i_tokens
+from analysis.stranka import i_state_mark as ism
 
 
 def page(name: str, lines: list[str]) -> SimpleNamespace:

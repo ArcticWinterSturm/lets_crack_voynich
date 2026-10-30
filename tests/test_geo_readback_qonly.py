@@ -7,17 +7,17 @@ bit for bit under both values, the job files and the floors of both waves.
 
 import json
 import shlex
-import random
 import pytest
-import numpy as np
+import random
 import lamac_queue
+import numpy as np
+from pathlib import Path
+from box.wheel import readback
 from box.plaintext import latin17
 from box.score import search_result
-from box.wheel import readback
-import geo_readback2 as g2
 from box.wheel import machine_spaces
-import geo_readback3 as g3
-from pathlib import Path
+from bruteforcers.geo_readback import geo_readback2 as g2
+from bruteforcers.geo_readback import geo_readback3 as g3
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 BEFORE = machine_spaces.Batch("letter", "thread", "before", "none", "T34", "r1")
@@ -64,7 +64,7 @@ def test_every_piece_written_under_qonly_is_a_core_of_its_cell(world, batch, qon
 
 def first_change(old_log, new_log, qonly):
     """The first piece where the text under qonly parts from the legacy one: legacy's piece + q / + o (None: nowhere)."""
-    import geo_readback_qonly_probe as probe
+    from bruteforcers.geo_readback import geo_readback_qonly_probe as probe
 
     return probe.first_change(old_log, new_log, qonly)
 
@@ -193,8 +193,8 @@ def test_wave_2_batches_write_under_qonly_bit_for_bit_on_the_wheel_of_wave_3(wor
 
 def test_the_registrations_hold_his_words_of_28_october():
     words = "„mno, nevím. buď opíše q, nebo opíše kus“"
-    import geo_readback2_floor as f2
-    import geo_readback3_floor as f3
+    from bruteforcers.geo_readback import geo_readback2_floor as f2
+    from bruteforcers.geo_readback import geo_readback3_floor as f3
 
     assert words in g2.CHANGES and words in g3.CHANGES
     assert f2.QONLY_CHANGES in f2.RULE.changes and f3.QONLY_CHANGES in f3.RULE.changes
@@ -211,7 +211,7 @@ def test_the_job_files_of_qonly_run_both_values_under_new_names(tmp_path, monkey
     assert len(lines) == 2 * n
     names = [lamac_queue.job_name(shlex.split(line)) for line in lines]
     assert names == [f"{prefix}{tag}_{k:02d}" for tag in ("qq", "qp") for k in range(n)]
-    assert all(lamac_queue.SCRIPTS[shlex.split(line)[0]] == f"geo_readback{wave}.py" for line in lines)
+    assert all(lamac_queue.SCRIPTS[shlex.split(line)[0]] == f"bruteforcers/geo_readback/geo_readback{wave}.py" for line in lines)
     assert all(f"--qonly {'q' if '_qq_' in name else 'piece'} " in line and f"--shards {n} " in line for line, name in zip(lines, names))
     monkeypatch.chdir(tmp_path)
     (g2.jobs4 if wave == 2 else g3.jobs2)(None)
@@ -227,7 +227,7 @@ def power_record(tmp_path, name, space, registration, qonly=None):
 
 
 def test_the_floor_of_wave_2_reads_the_power_under_qonly_as_a_phase_of_its_own(tmp_path):
-    import geo_readback2_floor as floor
+    from bruteforcers.geo_readback import geo_readback2_floor as floor
     from box import sources
 
     run = tmp_path / "run.json"
@@ -241,7 +241,7 @@ def test_the_floor_of_wave_2_reads_the_power_under_qonly_as_a_phase_of_its_own(t
 
 
 def test_the_floor_of_wave_3_takes_the_power_under_its_own_registration_split_by_qonly(tmp_path):
-    import geo_readback3_floor as floor
+    from bruteforcers.geo_readback import geo_readback3_floor as floor
     from box import sources
 
     run = tmp_path / "run.json"

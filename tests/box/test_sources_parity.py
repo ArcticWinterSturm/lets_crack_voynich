@@ -7,16 +7,16 @@ import pytest
 
 import corpus
 import metrics
-from box.sources import ring_table
-import f57v_turntable
 import language_model
-import f66r_figure as leaf
-from figures import f66r_signs
 from box import sources
 from box.sources import paths
+from figures import f66r_signs
+from box.sources import ring_table
+from figures import f57v_turntable
 from canon_alphabet import SH_CANON
 from canon_alphabet import SH_LETTERS
 from canon_alphabet import bench_with
+from figures import f66r_figure as leaf
 from canon_alphabet import unit_readings
 
 SH_NINE = tuple(r for x in SH_LETTERS for r in bench_with(x))

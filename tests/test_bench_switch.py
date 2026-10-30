@@ -3,7 +3,7 @@ from types import SimpleNamespace
 
 import numpy as np
 
-import bench_switch as bs
+from analysis.lavice import bench_switch as bs
 
 
 def slots(*units: str) -> bs.Word:

@@ -3,8 +3,8 @@ import random
 import numpy as np
 import pytest
 
-import qline_moves as qm
-import line_sign_turn as lst
+from analysis.f66r import qline_moves as qm
+from analysis.f66r import line_sign_turn as lst
 
 
 @pytest.fixture(scope="module")

@@ -1,8 +1,8 @@
 import random
-import wheel_atlas as wa
 from box.wheel import atlas
-import wheel_atlas_rules as rules
-import wheel_atlas_page_turn as turn
+from analysis.kolo import wheel_atlas as wa
+from analysis.kolo import wheel_atlas_rules as rules
+from analysis.kolo import wheel_atlas_page_turn as turn
 
 
 def test_delta_mask_is_a_subset_of_the_row_deltas_and_the_same_as_the_rules():

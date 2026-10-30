@@ -13,10 +13,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 import shlex
 import lamac_queue
-import geo_readback as g
+from box.wheel import readback
 from box.plaintext import latin17
 from box.score import search_result
-from box.wheel import readback
+from bruteforcers.geo_readback import geo_readback as g
 
 
 class Flat:
@@ -57,7 +57,7 @@ def test_every_job_line_runs_geo_readback_under_its_own_name():
     names = []
     for line in lines:
         job = shlex.split(line)
-        assert lamac_queue.SCRIPTS[job[0]] == "geo_readback.py"
+        assert lamac_queue.SCRIPTS[job[0]] == "bruteforcers/geo_readback/geo_readback.py"
         assert job[1] in ("run", "beside")
         names.append(lamac_queue.job_name(job))
         assert names[-1] == job[job.index("--job") + 1]

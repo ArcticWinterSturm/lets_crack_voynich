@@ -1,6 +1,6 @@
 import math
 import random
-import bench_neighbours as bn
+from analysis.lavice import bench_neighbours as bn
 
 
 WORDS = ["cthy", "qokaiin", "shol", "sor", "daiin", "ckhey", "kchedy", "chcthol", "dar"]

@@ -6,17 +6,17 @@ plant is found and read back, and every job line runs geo_readback2 under its ow
 
 import json
 import shlex
-import random
 import pytest
-import numpy as np
+import random
 import lamac_queue
-import geo_readback as gr
+import numpy as np
+from pathlib import Path
+from box.wheel import readback
 from box.plaintext import latin17
 from box.score import search_result
-from box.wheel import readback
-import geo_readback2 as g2
 from box.wheel import machine_spaces
-from pathlib import Path
+from bruteforcers.geo_readback import geo_readback as gr
+from bruteforcers.geo_readback import geo_readback2 as g2
 
 
 @pytest.fixture(scope="module")
@@ -126,7 +126,7 @@ def test_every_job_line_runs_geo_readback2_under_its_own_name():
     names = []
     for line in lines:
         job = shlex.split(line)
-        assert lamac_queue.SCRIPTS[job[0]] == "geo_readback2.py"
+        assert lamac_queue.SCRIPTS[job[0]] == "bruteforcers/geo_readback/geo_readback2.py"
         assert job[1] in ("run", "power", "sieve", "beside")
         names.append(lamac_queue.job_name(job))
         assert names[-1] == job[job.index("--job") + 1]
@@ -184,7 +184,7 @@ def write_record(path, registration):
 
 
 def test_the_floor_reads_the_jobs_under_their_registration(tmp_path):
-    import geo_readback2_floor as floor
+    from bruteforcers.geo_readback import geo_readback2_floor as floor
 
     with pytest.raises(ValueError, match="2 registrations"):
         floor.index_files([str(write_record(tmp_path / "a.json", "x")), str(write_record(tmp_path / "b.json", "y"))])
@@ -200,7 +200,7 @@ def write_run(path, registration, found):
 
 
 def test_the_floor_refuses_checkpoints_of_phases_b_c_read_under_other_sources(tmp_path):
-    import geo_readback2_floor as floor
+    from bruteforcers.geo_readback import geo_readback2_floor as floor
     from box import sources
 
     phase_a = str(write_record(tmp_path / "a.json", "x"))
@@ -225,7 +225,7 @@ def floor_measure_with_winner(floor, truth, winner):
 
 def test_the_floor_takes_a_thread_winner_of_a_ruler_plant_but_not_a_beak_winner_of_a_thread_plant():
     import dataclasses
-    import geo_readback2_floor as floor
+    from bruteforcers.geo_readback import geo_readback2_floor as floor
 
     names = [c.name for c in floor.RULE.checks]
     assert floor.UNIT_CHECK not in names and floor.SHAPE_CHECK.name in names and len(names) == len(g2.RULE.checks)
@@ -391,7 +391,7 @@ B2C2_COMMIT = "d4cbfa0d"
 
 
 @pytest.fixture(scope="module")
-def b2c2(tmp_path_factory, geo_readback_before_1b):
+def b2c2(tmp_path_factory, geo_readback_before_1b, flat_modules):
     """geo_readback2 as phases B2 and C2 ran it (d4cbfa0d), imported beside the current one."""
     import sys
     import subprocess
@@ -404,12 +404,8 @@ def b2c2(tmp_path_factory, geo_readback_before_1b):
     spec = importlib.util.spec_from_file_location("geo_readback2_b2c2", path)
     module = importlib.util.module_from_spec(spec)
     sys.modules[spec.name] = module
-    current = sys.modules["geo_readback"]
-    sys.modules["geo_readback"] = geo_readback_before_1b
-    try:
+    with flat_modules(geo_readback=geo_readback_before_1b):
         spec.loader.exec_module(module)
-    finally:
-        sys.modules["geo_readback"] = current
     yield module
     del sys.modules[spec.name]
 
@@ -457,7 +453,7 @@ def test_the_classes_of_2aq_are_dealt_to_the_power_parts_in_turn_and_phase_a_as_
 
 
 def test_the_floor_reads_the_anchored_power_as_a_phase_of_its_own(tmp_path):
-    import geo_readback2_floor as floor
+    from bruteforcers.geo_readback import geo_readback2_floor as floor
     from box import sources
 
     def power_record(name, space, registration):

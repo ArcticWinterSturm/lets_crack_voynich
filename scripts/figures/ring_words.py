@@ -6,7 +6,7 @@ f57v_ring_order.py (archived) in phase 1b of the refactor.
 from __future__ import annotations
 
 from f57v_reading import RED
-from theory_page_figures import single
+from figures.theory_page_figures import single
 
 Item = tuple[str, float, float]
 

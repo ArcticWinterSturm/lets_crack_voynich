@@ -8,10 +8,10 @@ import tempfile
 from pathlib import Path
 from dataclasses import dataclass
 
-import lamac_api
 import lamac_queue as queue
-from test_lamac_queue import FakeApi
+from pool import lamac_api
 from test_lamac_queue import runner
+from test_lamac_queue import FakeApi
 from test_lamac_queue import data_dir  # noqa: F401
 from test_lamac_queue import archived_prefixes_as_data  # noqa: F401
 

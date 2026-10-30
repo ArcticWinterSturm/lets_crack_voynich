@@ -3,7 +3,7 @@ import random
 import pytest
 
 from box.language import e_state
-import e_i_one_knob as knob
+from analysis.stranka import e_i_one_knob as knob
 
 
 def tokens(rng: random.Random, pages: int, values: tuple[int, ...], keys: int = 4, per_page: int = 30) -> list[e_state.Token]:

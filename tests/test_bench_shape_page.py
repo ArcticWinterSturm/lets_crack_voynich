@@ -2,8 +2,8 @@ import random
 
 import pytest
 
-import bench_shape_page as bsp
 from box.control import page_value
+from analysis.lavice import bench_shape_page as bsp
 
 
 @pytest.mark.parametrize(

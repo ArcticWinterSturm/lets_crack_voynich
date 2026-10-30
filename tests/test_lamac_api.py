@@ -1,6 +1,6 @@
 import json
 
-import lamac_api
+from pool import lamac_api
 
 HRUBA = "hruba: --shard 3 --shards 480 --lang ofr"
 SITO_12 = "sito: --shard 7 --shards 600 --lang ofr --cuts 23+12 --tag v2"

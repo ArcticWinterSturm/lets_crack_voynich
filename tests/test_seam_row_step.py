@@ -5,7 +5,7 @@ from collections import Counter
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
-import seam_row_step as srs  # noqa: E402
+from analysis.sev import seam_row_step as srs  # noqa: E402
 
 
 def table_with(words: list[str]) -> tuple[srs.Table, list[int]]:

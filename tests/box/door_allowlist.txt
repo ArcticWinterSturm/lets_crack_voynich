@@ -1,64 +1,73 @@
 # script under scripts/<TAB>raw source it opens itself[<TAB>why, below the top level]; may only shrink (tests/box/test_sources_only_door.py)
-abbreviation_law.py	period
-abeceda_table.py	ZL3b
-alphabet_figure.py	ZL3b
-alphabet_figure.py	f57v_prstence
-alphabet_sheet.py	ZL3b
-alphabet_sheet.py	f57v_prstence
-alphabet_sheet.py	f66r_sloupce
-bench_reading_axis.py	ZL3b
-bench_reading_axis.py	cteni
+analysis/kolo/wheel_atlas.py	alt_prepis	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/kolo/wheel_atlas.py	cteni	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/kolo/wheel_atlas.py	f57v_prstence	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/kolo/wheel_inversion_seam.py	ZL3b	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/kolo/wheel_inversion_seam.py	cteni	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/kolo/wheel_inversion_seam.py	f57v_prstence	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/lavice/bench_reading_axis.py	ZL3b	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/lavice/bench_reading_axis.py	cteni	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/popisky/label_state.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/sev/word_order_operations.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/slovo/abbreviation_law.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/slovo/codeword_grammar.py	f57v_prstence	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/slovo/codeword_grammar.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/slovo/low_entropy_substitution.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/stranka/gallows_e_setting.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/stranka/page_autocorrelation.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/stranka/page_colour_core_echo.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/stranka/page_colour_slots.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/stranka/page_e_given_skeleton.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+analysis/stranka/page_turn_jump.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
 box/language/seam_table.py	f57v_prstence	known debt of the box: the seam table reads the wheel's table itself (phase 1b moved it verbatim); next: box.sources.wheel
 box/language/unit_stream.py	period	known debt of the box: the period corpora read as files (phase 1b moved it verbatim); next: box.sources.corpora
 box/wheel/atlas.py	f57v_prstence	known debt of the box: the atlas reads the wheel's table itself (phase 1b moved it verbatim); next: box.sources.wheel
 cipher_units.py	period
 cipher_units_slots.py	period
-codeword_grammar.py	f57v_prstence
-codeword_grammar.py	period
 core_vocabulary.py	period
 corpus.py	ZL3b
 corpus.py	tokens.tsv
-corpus_table.py	period
 endings.py	ZL3b
-f49v_figure.py	ZL3b
-f57v_contained_words.py	f57v_prstence
 f57v_drawing.py	f57v_prstence
-f57v_quarters.py	f57v_prstence
 f57v_reading.py	f57v_prstence
-f57v_turntable.py	f57v_prstence
-f66r_blocks_figure.py	f66r_sloupce
-f66r_column_words_turned_figure.py	f66r_sloupce
-f66r_figure.py	ZL3b
-f66r_figure.py	alt_prepis
-f66r_figure.py	f66r_sloupce
-f66r_figure.py	papir_prepis
-f66r_paper_diff_figure.py	ZL3b
-f66r_paper_diff_figure.py	alt_prepis
-f66r_paper_diff_figure.py	papir_prepis
-f66r_wheel_parts.py	tokens.tsv
-f76r_figure.py	ZL3b
-f76r_figure.py	papir_prepis
+figures/abeceda_table.py	ZL3b	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/alphabet_figure.py	ZL3b	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/alphabet_figure.py	f57v_prstence	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/alphabet_sheet.py	ZL3b	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/alphabet_sheet.py	f57v_prstence	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/alphabet_sheet.py	f66r_sloupce	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/f49v_figure.py	ZL3b	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/f57v_contained_words.py	f57v_prstence	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/f57v_quarters.py	f57v_prstence	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/f57v_turntable.py	f57v_prstence	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/f66r_blocks_figure.py	f66r_sloupce	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/f66r_column_words_turned_figure.py	f66r_sloupce	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/f66r_figure.py	ZL3b	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/f66r_figure.py	alt_prepis	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/f66r_figure.py	f66r_sloupce	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/f66r_figure.py	papir_prepis	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/f66r_paper_diff_figure.py	ZL3b	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/f66r_paper_diff_figure.py	alt_prepis	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/f66r_paper_diff_figure.py	papir_prepis	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/f66r_wheel_parts.py	tokens.tsv	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/f76r_figure.py	ZL3b	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/f76r_figure.py	papir_prepis	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/ring_strips.py	f57v_prstence	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/theory_page_figures.py	ZL3b	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
+figures/theory_page_figures.py	f57v_prstence	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
 forward.py	ZL3b
-gallows_e_setting.py	period
 glyphs/align.py	ZL3b	scan tool: lays ZL's lines (IVTFF loci) on the scan's lines for the glyph crops; the layout of the transcription, not a reading of the text
 glyphs/eva_text.py	ZL3b	scan tool: ZL's lines of a page by IVTFF locus for the glyph segmentation; the layout, not a reading
 glyphs/segment.py	ZL3b	scan tool: the number of ZL's lines of a folio to cut its scan into lines; the layout, not a reading
 kt_rule.py	ZL3b
-label_state.py	period
 language_model.py	period
 lines.py	ZL3b
 lm_gain.py	period
-low_entropy_substitution.py	period
 markov_match.py	ZL3b
 merge_test.py	ZL3b
 metrics.py	period
-page_autocorrelation.py	period
-page_colour_core_echo.py	period
-page_colour_slots.py	period
-page_e_given_skeleton.py	period
 page_readings.py	ZL3b
 page_readings.py	cteni
-page_turn_jump.py	period
 pages.py	ZL3b
 period_battery.py	ZL3b
 period_battery.py	period
@@ -67,10 +76,8 @@ plants/prereg_test.py	ZL3b	image tool: the herbal folios from ZL's page headers;
 plants/report.py	ZL3b	image tool: the labels of the herbal pages as ZL writes them, shown beside the plant images; to move to box.sources.labels
 reading_templates.py	ZL3b
 reading_templates.py	cteni
-ring_strips.py	f57v_prstence
 self_citation.py	period
-theory_page_figures.py	ZL3b
-theory_page_figures.py	f57v_prstence
+tools/corpus_table.py	period	a reader of the day the ratchet came (26 Oct), moved below the top level by phase 3 of the refactor
 tools/refaktor/data_manifest.py	ZL3b	refactor tool: names the raw files of data/ in the data manifest (what each file is), opens none
 tools/refaktor/data_manifest.py	cteni	refactor tool: names the raw files of data/ in the data manifest, opens none
 tools/refaktor/data_manifest.py	f57v_prstence	refactor tool: names the raw files of data/ in the data manifest, opens none
@@ -79,11 +86,4 @@ tools/refaktor/data_manifest.py	tokens.tsv	refactor tool: names the raw files of
 tools/site/config.py	alt_prepis	site tool: his page remotefox_f66r_alt_prepis.md listed as a page of the site, not read as data
 tools/site/scans.py	ZL3b	site tool: the transliteration shown beside each scan page of the gallery (ZL as such, for the eye), not a reading
 variants.py	ZL3b
-wheel_atlas.py	alt_prepis
-wheel_atlas.py	cteni
-wheel_atlas.py	f57v_prstence
-wheel_inversion_seam.py	ZL3b
-wheel_inversion_seam.py	cteni
-wheel_inversion_seam.py	f57v_prstence
 word_link.py	period
-word_order_operations.py	period

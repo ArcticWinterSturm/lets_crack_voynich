@@ -1,7 +1,7 @@
-import random
 import numpy
 import pytest
-import peel_page_layer as ppl
+import random
+from analysis.stranka import peel_page_layer as ppl
 
 from collections import Counter
 

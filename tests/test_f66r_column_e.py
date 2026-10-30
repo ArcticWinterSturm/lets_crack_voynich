@@ -1,9 +1,9 @@
 import random
 from types import SimpleNamespace
 
-import f66r_column_e as fce
 from box.score import page_sigma
 from box.language import i_tokens
+from analysis.stranka import f66r_column_e as fce
 
 
 def lines_by_sign(values_by_sign: dict[str, list[list[int]]]) -> list[fce.Line]:

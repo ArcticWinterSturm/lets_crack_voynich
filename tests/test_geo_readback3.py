@@ -5,18 +5,18 @@ read and write bit for bit as in geo_readback2, a plant is found and read back, 
 """
 
 import shlex
-import random
 import pytest
-import numpy as np
+import random
 import lamac_queue
+import numpy as np
+from pathlib import Path
+from box.sources import f66r
+from box.wheel import readback
 from box.plaintext import latin17
 from box.score import search_result
-from box.wheel import readback
-from box.sources import f66r
-import geo_readback2 as g2
 from box.wheel import machine_spaces
-import geo_readback3 as g3
-from pathlib import Path
+from bruteforcers.geo_readback import geo_readback2 as g2
+from bruteforcers.geo_readback import geo_readback3 as g3
 
 
 @pytest.fixture(scope="module")
@@ -190,7 +190,7 @@ def test_every_job_line_runs_geo_readback3_under_its_own_name(files, prefix):
     names = []
     for line in lines:
         job = shlex.split(line)
-        assert lamac_queue.SCRIPTS[job[0]] == "geo_readback3.py" and job[1] in ("run", "power")
+        assert lamac_queue.SCRIPTS[job[0]] == "bruteforcers/geo_readback/geo_readback3.py" and job[1] in ("run", "power")
         names.append(lamac_queue.job_name(job))
         assert names[-1] == job[job.index("--job") + 1] and names[-1].startswith(prefix)
     assert len(names) == len(set(names))
@@ -222,7 +222,7 @@ def test_f66r_without_its_sh_words_reads_bit_for_bit_as_under_the_nine_readings(
 
 def test_the_floor_refuses_checkpoints_read_under_other_sources(tmp_path):
     import json
-    import geo_readback3_floor as floor
+    from bruteforcers.geo_readback import geo_readback3_floor as floor
     from box import sources
 
     def written(name, found):

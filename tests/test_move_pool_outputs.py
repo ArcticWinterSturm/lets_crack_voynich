@@ -7,8 +7,8 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
-import pool_outputs
-import move_pool_outputs as mpo
+from pool import pool_outputs
+from pool import move_pool_outputs as mpo
 
 TRACKED = ("lamac_sito_plant_run.txt", "lamac_ramstav_check_run.txt", "notes.md")
 UNTRACKED_POOL = ("lamac_sito_0of4_ofr_run.txt", "lamac_sito_0of4_ofr.err", "lamac_queue_vps.log", "lamac_pull.log", "collect_1027_1006.txt")

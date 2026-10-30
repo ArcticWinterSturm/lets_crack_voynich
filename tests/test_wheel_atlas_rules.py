@@ -1,8 +1,8 @@
 import random
-import wheel_atlas as wa
 from box.wheel import atlas
-import wheel_atlas_rules as rules
 from collections import Counter
+from analysis.kolo import wheel_atlas as wa
+from analysis.kolo import wheel_atlas_rules as rules
 
 
 def test_shuffled_wheel_keeps_the_inventory_and_ring_sizes():
