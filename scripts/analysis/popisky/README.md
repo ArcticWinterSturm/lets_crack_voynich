@@ -1,0 +1,12 @@
+# Popisky a rozeta: `analysis/popisky/`
+
+Stav u popisků, rozeta jako známý text. Spouští se z `data/`: `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/popisky/<skript>.py`; import `from analysis.popisky import <modul>`.
+
+| skript | co dělá |
+|---|---|
+| `label_state.py` | Potřebují popisky šifru se stavem: opakování popisků (na stránce, mezi oddíly, u stejného druhu věci, u znamení na dvou stránkách) v abecedě kola proti strojům bez stavu, se stavem po stránce, po oddílu a po výskytu nad 433 dobovými texty; kontrola zařazením zasazených sad. |
+| `rosette_known_text.py` | Útok se známým textem na popisky mapy růžic (RemoteFox 26. 10.: jeden klíč pro celou mapu; `ddss{sh}x` nejpodezřelejší): stroj z `rosette_path_reverse`, 11 560 nastavení (σ 68 × krok 5 × abeceda 34); registrovaný seznam kandidátů (světové strany, větry latinsky i italsky, tělesa, živly, období, planety, mapa); krok 0 = proveditelnost `ddss{sh}x` (při kterých σ/krok a z kolika otevřených textů); (A) jedno nastavení pro celou mapu = počet popisků trefených kandidátem, maximum přes nastavení, druhá úroveň po skupinách ZL (kruzích); (B) první znak nastavuje otočení; krátké popisky 1–2 písmena vyčerpávajícím seznamem; nuly náhodná latinská slova místo kandidátů a popisky jiných stránek místo mapy (10 tahů); post hoc ciferník v rohu jako σ. Čtení RemoteFoxe fRos.14/112/114 místo ZL. |
+| `rosette_path_reverse.py` | Obrácené hledání nad popisky růžic `ytedar`, `ddss{sh}x`, `daldas` (RemoteFox 26. 10.: cesta tří popisků, písmena ne kusy): každá jednotka popisku = prvek kola (značka prstenců 1, 3, 4, znak řady, celá položka), místo řady pod paprskem při otočení σ (prstence 3–4 se točí, tolerance ±1) je písmeno pod abecedou (počátek × směr), kroky žádný / ±1 / ±čtvrtina / zarovnání; Viterbi přes bigram latiny po 17 třídách řady; režimy volný a „stejný znak = stejný prvek“; nuly náhodné popisky růžic stejné délky a rozdané jednotky. Volný režim: nic nad nulami. |
+| `rosette_roman_read.py` | Mapa přečtená pod nastaveními, kde `ddss{sh}x` dá římské číslo (RemoteFox 26. 10.; přísný stroj z `rosette_known_text`: tolerance 0, znak z řady; 2 ze 340 nastavení, `ccxxxv` a `ccccxv`): každý popisek mapy, levý sloupec s jeho čteními a texty u ciferníku → všechna čtení (písmena řady), vedle toho dvě náhodná nastavení jako šum. Jen pro oči, bez statistiky. |
+
+Popisy jsou ze stránek [scripts/INDEX.md](../../INDEX.md) (psali je agenti z docstringů, řádek po řádku je nikdo neověřil); co dělá skript přesně, říká jeho docstring.

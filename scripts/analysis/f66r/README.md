@@ -1,0 +1,11 @@
+# List f66r: `analysis/f66r/`
+
+Znak u řádku a slova řádku, q-řádky z kusů kola. Spouští se z `data/`: `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/f66r/<skript>.py`; import `from analysis.f66r import <modul>`.
+
+| skript | co dělá |
+|---|---|
+| `column_char_line_info.py` | Nese znak navíc před řádkem (A23, 508 výskytů) informaci o slovech řádku dál než o prvním slově? I(znak; rys slova k) s korekcí Miller–Madow pro rysy první jednotka 2. slova, přední rám, zadní rám, jádro (vysoký znak + počet `e`), S přes slova 2..n a S3 přes 3..n; nuly znaky permutované mezi řádky téže stránky / téže ruky / téže ruky a třídy prvního slova; plant „znak táhne rám nebo jádro slov 2..n“ 0,05 až 0,20; rozpad ruce, rs_hook, sloupec f66r (papír) a f49v. Druhý oddíl: druhá jednotka popisků v `o` proti textu a začátkům řádků (místa řady 1–3, 6, 10), nula = slova v `o` stejné délky téže stránky. Text přes `box.sources`. |
+| `line_sign_turn.py` | Otáčí znak u řádku f66r vnitřní disk (TODO T122; RemoteFox 28. 10.: „jiný písmeno před řádkem otočí kolo jinak“)? Gramatika nit + skok 2 z `qline_moves` (I242), vnitřní disk otočený o δ·360/68 (δ 0–67; rozvržení 12\ |
+| `qline_moves.py` | Gramatika tahů na q-řádcích f66r (RemoteFox 28. 10.: „napříč tady, kus tohohle a skok nad to“; q = vyber qokar): stav = položka prstence 1–4, q-slovo stav na qokar; tahy napříč (nit / pravítko řezy `box.wheel` na úhlech jednotek), skok ±2 (osa ±1), kus = souvislý úsek čtení položky; slovo 1–3 kusy z ≤ 3 tahů; přesně přes všechny řetězce (vektorové DP); skóre 16 − (4·tahy + kusy); zisk pravého qokar nad qokar přesunutým na prstenci 1 (> 30° od něj i od protějšku, 19 kol), nula verdiktu = zisk 20 negativních textů téhož tvaru; plant z latiny v 17 písmenech přes `control.write`; znak u řádku jako start (osy a, b); rozpis kusů ř. f66r.54. Kontrola prošla (plant 10/10, negativní 1/10); q-řádky z +1,9 (z a +1,6), slabé (síla 0,17); vedle nit z +3,2 / +3,1, pravítko +0,5; znak u řádku nic nepřidá. Výstup `data/results/2026-10-28_qline_moves/qline_moves_run.txt` |
+
+Popisy jsou ze stránek [scripts/INDEX.md](../../INDEX.md) (psali je agenti z docstringů, řádek po řádku je nikdo neověřil); co dělá skript přesně, říká jeho docstring.

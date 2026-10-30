@@ -4,6 +4,21 @@ Stav k 21. 10. 2026. 472 scriptů ve `scripts/` (bez podsložek `glyphs/`, `plan
 
 Scripty se pouští z `data/`: `cd data && PYTHONPATH=../scripts uv run --project .. python ../scripts/<script>.py > <script>_run.txt`.
 
+## Struktura (od fáze 3 refaktoringu, 30. 10. 2026)
+
+Importy absolutně z kořene `scripts/` (`from pool.lamac_api import Api`, `from analysis.lavice import bench_shape_page`), pouští se s `PYTHONPATH=../scripts` z `data/` ([plán](../docs/distributed/refaktor/plan.md)). Řádky témat níž jsou starší soupis (i archivu); co je kde dnes, říká README složky.
+
+| složka | co tam je |
+|---|---|
+| `box/` | knihovna (README v každé krabičce, data: [box/sources](box/sources/README.md)): zdroje (`box.sources`), kolo, jazyk, kontrola, průběh, skóre, úloha, nativní kód |
+| [analysis/](analysis/README.md) | živé analýzy po tématech (současný pohled formou kódu na Voynicha) |
+| [bruteforcers/](bruteforcers/README.md) | lamače poolu (`geo_readback`, `label_readback`) |
+| [pool/](pool/README.md) | provoz poolu: klient fronty, nasazení, bootstrap, dashboard |
+| [figures/](figures/README.md) | obrázky a jejich pomocníci |
+| [tools/](tools/README.md) | web (`tools/site`), refaktoring (`tools/refaktor`), údržba |
+| [archive/](archive/README.md) | zamrzlý doklad, nespouští se |
+| toplevel | runner `lamac_queue.py`, vstup webu `build_site.py`, tenké vstupy `lamac_api.py`, `lamac_dashboard.py`, `lamac_pull.py`, VM (`wheel_vm*`, zamčené do VM2) a moduly s cílem v `box/`, které čekají na přesun (`lines`, `corpus`, `canon_alphabet` …) |
+
 ## Témata
 
 | téma | scriptů | co tam je |
