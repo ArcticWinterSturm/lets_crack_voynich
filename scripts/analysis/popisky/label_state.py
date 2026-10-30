@@ -118,7 +118,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="slova přeházená mezi místy popisků (1000 losů; měřítko přizpůsobení)",
         check=result.Check(passed, "zasazená sada každého stroje se musí zařadit ke svému stroji častěji než k jinému" + (": prošla." if passed else ": neprošla.")),
-        verdict=("platí" if nearest == "stateless" else "ne") if passed else "kontrola neprošla",
+        verdict=("ne" if nearest == "stateless" else "platí") if passed else "kontrola neprošla",
         facts=("I161",),
         reads="slova popisků o třech glyfech a víc (box.sources, druh L), druh věci z typu lokusu, oddíl z obrázku stránky",
         banner=found["banner"],

@@ -89,8 +89,16 @@ def run(setting: sources.Sources) -> result.Result:
             result.Number(f"zfall {h}", r["zfall"], "", f"z poklesu r(1) − r(16), ruka {h}"),
         ]
     words = {h: verdict(rows[f"hand {h}"]) for h in HANDS}
+    follows = {"falls (a drift or sections)", "correlated, not falling within 16 pages"}
     kinds = set(words.values())
-    verdict_word_ = "nerozhodnuto" if kinds == {"undecided"} else "platí" if len(kinds) == 1 else "zčásti"
+    if kinds == {"undecided"}:
+        verdict_word_ = "nerozhodnuto"
+    elif kinds <= follows:
+        verdict_word_ = "platí"
+    elif kinds == {"flat (free per page)"}:
+        verdict_word_ = "ne"
+    else:
+        verdict_word_ = "zčásti"
     czech_word = {"falls (a drift or sections)": "klesá (drift nebo oddíly)", "correlated, not falling within 16 pages": "korelovaná, do 16 stránek neklesá", "flat (free per page)": "plochá (volná po stránce)", "undecided": "nerozhodnuto"}
     said = lambda key: " / ".join(result.czech(rows[f"hand {h}"][key]) for h in HANDS)  # noqa: E731
     return result.Result(

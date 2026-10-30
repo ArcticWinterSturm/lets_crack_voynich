@@ -129,7 +129,7 @@ def run(setting: sources.Sources) -> result.Result:
         numbers=tuple(numbers),
         null="stejný počet jednotek z náhodných míst slova (5 losů); slova přeházená přes ruku pro barvu vůbec",
         check=result.Check(passed, "zasazené nastavení stránky do rámu / do jádra latiny se musí ukázat ve své části, latina bez nastavení nikde, přeházená ruka nikde: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in checks.items()) + "."),
-        verdict=("platí" if found["verdict"] != "both" else "zčásti") if passed else "kontrola neprošla",
+        verdict="popis" if passed else "kontrola neprošla",
         facts=("I201",),
         reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky; vedle háček r/s",
         banner=found["banner"],

@@ -131,9 +131,9 @@ def run(setting: sources.Sources) -> result.Result:
     a23, seam, plants, labels = found["a23"], found["seam"], found["plants"], found["labels"]
     passed = all(plants.values())
     page, hand_c = a23["page"], a23["hand x C"]
-    carries = page["S"]["p"] < 0.01 and hand_c["S"]["p"] < 0.01
-    along = carries and page["S3"]["p"] < 0.01 and hand_c["S3"]["p"] < 0.01
-    verdict = "platí" if carries else "ne" if page["S"]["p"] > 0.05 else "slabé"
+    nulls = (page, hand_c, seam)
+    along = all(row["S3"]["p"] < 0.01 for row in nulls)
+    verdict = "platí" if along else "ne" if seam["S"]["p"] > 0.05 else "slabé"
     numbers = []
     for null, row in (("page", page), ("hand x C", hand_c), ("page x last", seam)):
         for stat in ("S", "S3"):
@@ -141,11 +141,11 @@ def run(setting: sources.Sources) -> result.Result:
             numbers.append(result.Number(f"{stat} z {null}", row[stat]["z"], "", f"z {stat} nad nulou {null}"))
     numbers += [result.Number(f"labels {key}", value, "", f"popisky v o, {label}") for key, label, value in labels]
     said = lambda row: f"S +{result.czech(row['S']['excess'])} bitu (z {result.czech(row['S']['z'])}), S3 z {result.czech(row['S3']['z'])}"  # noqa: E731
-    word = {"platí": "znak řekne o slovech řádku víc než o prvním" + (" a drží i od 3. slova" if along else ""), "ne": "znak o dalších slovech řádku nic neřekne", "slabé": "náznak, pod pravidlem"}[verdict]
+    word = {"platí": "znak nese slova řádku i od 3. slova", "ne": "znak o dalších slovech řádku za švem nic neřekne", "slabé": "nadbytek nese 2. slovo (šev), od 3. slova ne"}[verdict]
     return result.Result(
         name="column_char_line_info",
         title="Znak před řádkem a slova řádku",
-        question="Nese znak navíc před řádkem (A23) informaci o slovech řádku za prvním slovem?",
+        question="Nese znak navíc před řádkem (A23) informaci o slovech řádku za prvním slovem (za švem)?",
         sentence=f"Sada A23 ({found['lines']} řádků): proti nule stránky {said(page)}; proti nule ruka × třída prvního slova {said(hand_c)}; proti nule stránka × poslední jednotka prvního slova {said(seam)}: {word}.",
         numbers=tuple(numbers),
         null="znaky permutované mezi řádky téže stránky (1), téže ruky se stejnou třídou prvního slova (3), téže stránky se stejnou poslední jednotkou prvního slova (4); 1000 losů",

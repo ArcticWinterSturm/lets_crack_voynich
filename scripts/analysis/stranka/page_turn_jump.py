@@ -129,11 +129,19 @@ def run(setting: sources.Sources) -> result.Result:
             result.Number(f"z page' {h}", r["z page'"], "", f"z struktury stránek proti přeházení, ruka {h}"),
             result.Number(f"J {h}", blocks[f"hand {h}"]["J"], "", f"poměr skoku v blocích (0 spojitost, 1 skok), ruka {h}"),
         ]
+    jump = "the two sides of a leaf are two random pages (a setting per page)"
     words = {h: leaf_verdict(leaves[f"hand {h}"]) for h in cu.HANDS}
     kinds = set(words.values())
     passed = found["passed"]
-    verdict = "nerozhodnuto" if kinds == {"undecided"} else "platí" if len(kinds) == 1 else "zčásti"
-    czech_word = {"undecided": "nerozhodnuto", "the two sides of a leaf are two random pages (a setting per page)": "skok (nastavení po stránce)"}
+    if kinds == {"undecided"}:
+        verdict = "nerozhodnuto"
+    elif kinds == {jump}:
+        verdict = "platí"
+    elif jump not in kinds and "undecided" not in kinds:
+        verdict = "ne"
+    else:
+        verdict = "zčásti"
+    czech_word = {"undecided": "nerozhodnuto", jump: "skok (nastavení po stránce)"}
     said = "; ".join(f"ruka {h} {czech_word.get(w, 'spojitost přes obrátku')}" for h, w in words.items())
     zs = " / ".join(result.czech(leaves[f"hand {h}"]["z leaf"]) for h in cu.HANDS)
     return result.Result(

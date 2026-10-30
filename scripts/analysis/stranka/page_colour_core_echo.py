@@ -133,7 +133,7 @@ def run(setting: sources.Sources) -> result.Result:
     return result.Result(
         name="page_colour_core_echo",
         title="Barva jádra: ozvěna rámu, nebo stránka",
-        question="Je barva stránky v jádru slova ozvěnou předního rámu, nebo stránka mění jádro sama?",
+        question="Mění stránka jádro slova i mimo cestu přes přední rám (barva jádra není jen ozvěna rámu)?",
         sentence=f"Dělení ramstav: přebytek barvy rámu ruce 1 / 2 / 3 {said_hands(found['frame'])}, jádra {said_hands(found['core'])}; po přeházení jader mezi slovy se stejným předním rámem zůstane z barvy jádra {said_hands(retained)}: {said}.",
         numbers=tuple(numbers),
         null="slova přeházená přes ruku (20 losů) pro barvu; jádra přeházená mezi slovy se stejným předním rámem (4 losy) pro ozvěnu",
