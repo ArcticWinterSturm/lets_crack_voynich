@@ -10,7 +10,7 @@ docs/distributed/system.md (how the pool runs), for a reader who has never seen 
                        -> written up -> put aside, and the ways back into the queue (d2)
   tri_rodiny.svg       the three families of the breaker: the sieve, the wheel breaker, the cores (d2)
   sito_miry.png        the sieve's scale: measures of 36 inside the manuscript's range for the manuscript, the planted
-                       cipher and the best wheel programs, each against its own null (numbers of docs/EXPERIMENTY.md I122)
+                       cipher and the best wheel programs, each against its own null (numbers of FAKTA I122)
   kontrola_oprava.png  the wheel breaker's control before and after the fix of 15 Oct 2026: bits at the end of the
                        annealing against the planted key, and letters of the key given back per seed (before: the log
                        of 15 Oct 14:20; after: the control pieces in data/checkpoints/)
@@ -121,7 +121,7 @@ def render_d2(source: str, target: Path) -> None:
 def draw_sieve(target: Path) -> None:
     """
     The scale of the sieve: how many of the 36 measures fall inside the manuscript's range, for the program and for
-    its own null (the same program on the wheel with the ring texts shuffled). Numbers of docs/EXPERIMENTY.md I122
+    its own null (the same program on the wheel with the ring texts shuffled). Numbers of FAKTA I122
     (first list of programs, 15 Oct 2026).
     """
     rows = [

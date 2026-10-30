@@ -250,3 +250,46 @@ Všechno z adresáře `data/`, před příkazem `PYTHONPATH=../scripts` a Python
 - **Oprava jedné míry.** „Koncovka → další jádro“ se měří proti zamíchání, které nedrží první a poslední slovo řádku; přepočet je v `TODO.md`.
 
 **Soubory:** `scripts/lamac_queue.py` (runner), `scripts/lamac_api.py` (fronta, úložiště, řídicí rovina, `try`, výsledky), `scripts/lamac_api_setup.py`, `scripts/lamac_bootstrap.py` (připojení stroje), `scripts/lamac_dashboard.py` (přehled), `scripts/lamac_view.py` (co přehledy čtou), `scripts/lamac_metrics.py` (jádro-čas a fronta v čase), `scripts/lamac_put_aside.py` (odložení po zápisu), `scripts/lamac_deploy.py` (záložní nasazení, když řídicí rovina leží), `scripts/archive/lamac_hruba_resplit.py` (dělení hrubé síly na hodinové střípky), `scripts/lamac_hruba_read.py` (čtení záznamů hrubé síly), `docs/distributed/rodiny/rodiny.toml` (rodiny úloh); obrázky `scripts/lamac_system_figures.py` → `images/lamac/`.
+
+## Jak pokusy spustit
+
+Skripty jsou ve `scripts/`, každý má v hlavičce, co měří. Pouštějí se ze složky `data/`, protože cesty k datům jsou relativní k ní; výpis jde do vlastní složky `data/results/YYYY-MM-DD_<jmeno>/` (s `README.md` výsledku):
+
+```
+cd data && mkdir -p results/$(date +%F)_<jmeno> && PYTHONPATH=../scripts uv run --project .. python ../scripts/<skript>.py > results/$(date +%F)_<jmeno>/<jmeno>_run.txt
+uv run pytest tests
+```
+
+Závislosti jsou v `pyproject.toml` (`uv sync`). Testy ve `tests/` jsou [síto faktů](../archiv/EXPERIMENTY_do_2026-10-29.md#sito-faktu): 21 změřených vlastností Voynichu B s rozsahy, kterými musí projít obě půlky textu.
+
+Sdílené moduly, na kterých stojí skoro všechno:
+
+- `scripts/q_marker.py`: čtení přepisu (formát IVTFF).
+- `scripts/lines.py`: odstavce, řádky a dělení slova na znaky.
+- `scripts/pages.py`: stránky s oddílem, rukou, složkou a archem.
+- `scripts/word_parts.py`: dělení slova na začátek, jádro a koncovku.
+- `scripts/variants.py`: slučování volných tvarů.
+- `scripts/facts.py`: síto faktů.
+- `scripts/lm_gain.py`: návaznost slov a čtení srovnávacích textů.
+
+Generované stránky: `scripts/archive/part_catalog.py` ([katalog částí slova](../gramatika/KATALOG.md)), `scripts/archive/analysis/parallels.py` ([paralelní místa](../gramatika/PARALELY.md)), `scripts/label_pages.py` ([popisky](../popisky/PREHLED.md)), `scripts/gen_e.py recipe` ([návod pro písaře](../gramatika/navod_pisare.md)), `scripts/corpus_table.py` (přehled srovnávacích textů); [FAKTA](../FAKTA.md) a [TODO](../../TODO.md) z `docs/fakta/fakta.toml` a `docs/todo/todo.toml` (ručně se píše jen do TOML), [Pokusy](../POKUSY.md) z hlaviček README výsledků. Prezentaci staví `uv run python scripts/build_site.py` z kořene projektu; po změně dokumentů se pouští znovu.
+
+## Pasti při měření
+
+- Bootstrap po stránkách s vracením je u měr o opakování slov a dvojic nepoužitelný: opakované stránky samy vyrobí opakovaná slova. Místo něj náhodné půlky stránek bez opakování.
+
+Na čem jsme se spálili a co je dobré vědět, než se něco přeměří:
+
+- Graph matching dvou půlek Voynichu je nestabilní (±10–20 bodů); nic nevyvozovat z menších rozdílů.
+- Vzorek jazyka slepený z více děl kolísá víc než jednotlivý text (dvakrát to už zkreslilo závěr).
+- EVA ≠ glyfy (`ch`, `sh`, `cth`, `iin`); mezera `.` jistá, `,` nejistá; `<->` přerušení obrázkem; odstavec `<%>`; lokus `P` odstavec, `L` popisek, `C` kruh, `R` paprsek; proměnné stránky `$L` jazyk, `$H` ruka, `$I` sekce (H herbář, B lázně, S hvězdy, P farmacie, Z zodiak, C kosmo, A astro, T text), `$Q` složka, `$B` arch, `$F` list.
+- Model s volnými parametry si najde rytmus stavby slova a vydává ho za jazyk (útok `parts_hmm.py`, první běh): útok vždy s kalibrací a s kontrolou na textu bez obsahu.
+- Wikimedia API vrací 429: jen s User-Agentem, po jednom, s pauzami.
+- `.venv` se mezi stroji nepřenáší (Syncthing): `uv run` ho na novém stroji vytvoří znovu.
+- Sloupec `letter` korpusu (znak navíc před řádkem) je prázdný u lokusů o jednom slově, protože pravidlo se počítá jen z delších řádků. Prázdno tam neznamená „znak navíc nemá“ (I48, noc na 7. 10. 2026: „1 z 29“ nebylo měření).
+- Nula pro podmnožinu se rozdává uvnitř té podmnožiny. Rozdat přes celý text a pak vybrat druhá slova řádku dá falešný rozdíl, protože druhé slovo má jiné začátky než zbytek řádku (I59, první běh).
+- „Rozdíl proti textu rozdanému znovu“ není zisk hádání. Stav s mnoha hodnotami (stránka) hádání samo zhorší a číslo jen říká, že stav nese něco, co vyváží řídké počty; a nula, která ruší všechno, připíše stavu i to, co má společného se stránkou nebo rukou (I57).
+- Poměr šancí není poměr četností: „0,10“ u začátku `o` po `-o` je čtyřikrát řidčeji, ne desetkrát (I47).
+- Jeden běh lamače na jednom rozdělení řádků kolísá o desítky procentních bodů (I58); stejně tak jedno rozdání zasazené kontroly o polovinu (I50, I51). Kontrolu aspoň třikrát.
+- Zasazená kontrola se srovnává s náhodnými děleními téhož zasazeného textu, ne jen s pár jmenovanými špatnými (I50, I51).
+- Než se něco změří, přečíst pozorování k témuž listu: mezery značek na kole stály v `docs/pozorovani/f57v_kotouc.md` od 2. 10. (I60).

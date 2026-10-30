@@ -20,7 +20,7 @@ Results `voynich_lamac_vysledky`: every finished job lands here (name, line, hos
        leaves its finished checkpoint in the store; `collect-results` copies that checkpoint into
        data/checkpoints/ here and logs the message into data/results_log.jsonl, and only then acks it (RemoteFox
        15 Oct: the jobs send their data through the API, it is collected here). The assistant then verifies the
-       result and writes it up (FAKTA, EXPERIMENTY, ZMENY); the runner that finished it already took the next job.
+       result and writes it up (result README, FAKTA, ZMENY); the runner that finished it already took the next job.
 DLQ    `voynich_lamac_dlq`: a job that died on a traceback goes here as JSON (job line, name, host, time, exit
        code, tail of its .err) and leaves the main queue, so a bug does not loop through the machines; the
        assistant reads it with `lamac_api.py dlq` now and then, fixes the cause and `dlq-retry <receipt>` sends

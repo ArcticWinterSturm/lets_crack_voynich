@@ -2,7 +2,7 @@
 
 Podklad ke čtecím kapitolám. `VLASTNOSTI.md` říká slovy, co text dělá; tady je ke každému tvrzení řádek s čísly, kontrolou a skriptem. Označení řádku (A1, D14, F18) se používá v celém projektu jako odkaz. Co je tady, je naměřené na přepisu ZL3b (`data/ZL3b-n.txt`) a prošlo kontrolou: test nejdřív ukázal správnou odpověď na textu, kde ji známe, a na zamíchaném textu ukázal nic. Výklad sem nepatří, ten je v `HYPOTEZY.md`. Jak se k číslům došlo, je v `log.md`; seznam pokusů v `EXPERIMENTY.md`.
 
-Jak číst: „mbit“ = tisícina bitu, vždy nad stejným textem zamíchaným. „A“ a „B“ jsou Currierovy „jazyky“ ([dvě podoby textu](../RUKOPIS.md#dve-podoby-textu-a-a-b)). Skripty jsou ve `scripts/`, pouští se z `data/` (viz [konec](archiv/EXPERIMENTY_do_2026-10-29.md#jak-pokusy-spustit) `EXPERIMENTY.md`). Hvězdička * = v sítu faktů (`scripts/facts.py`, [oddíl M](#m-sito-faktu-scripts-facts-py-tests-test-facts-py)).
+Jak číst: „mbit“ = tisícina bitu, vždy nad stejným textem zamíchaným. „A“ a „B“ jsou Currierovy „jazyky“ ([dvě podoby textu](../RUKOPIS.md#dve-podoby-textu-a-a-b)). Skripty jsou ve `scripts/`, pouští se z `data/` (viz [Jak pokusy spustit](distributed/system.md#jak-pokusy-spustit)). Hvězdička * = v sítu faktů (`scripts/facts.py`, [oddíl M](#m-sito-faktu-scripts-facts-py-tests-test-facts-py)).
 
 Stav: ✔ drží · ⚠ drží s výhradou · ✖ ne (výsledek „ne“). Stažené závěry jsou v [oddílu N](#n-stazene-a-opravene-zavery-nevracet-se-k-nim).
 
