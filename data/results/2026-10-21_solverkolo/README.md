@@ -5,7 +5,7 @@
 id = "solverkolo"
 datum = 2026-10-21
 title = "solver kolo · soft wheel HMM"
-description = "soft constraint solver over the wheel: a hidden position on ring 2 under every word, step k a word, the frames bound to the wheel (scripts/solver_kolo.py)"
+description = "soft constraint solver over the wheel: a hidden position on ring 2 under every word, step k a word, the frames bound to the wheel (scripts/archive/solver_kolo.py)"
 zdroj = "docs/distributed/rodiny/rodiny.toml"
 listy = ["2026-10-22_solverkolo_B_summary", "2026-10-22_solverkolo_Bs_summary", "2026-10-22_solverkolo_motion", "2026-10-22_solverkolo_motion_m3"]
 soubory = ["solverkolo_jobs.txt"]

@@ -504,7 +504,7 @@ Jak to čtu (výklad, ne měření): prstence 1 a 3 jsou seznam zápisů „kone
 
 Meze: osmnáct skupin; je to pohled, které čtení sedí, ne test proti náhodě; kolo podle našeho čtení; `f` se bere jako `p`, `sh` jako `ch`, `t` jako `k`. Podrobně: [zápis](remotefox_analyza_kola_pokusy.md#je-skupina-znacek-se-slovem-priklad-pravidla-svu-a-jak-se-skupina-cte), I90.
 
-**Soubory:** `scripts/f57v_mark_readings.py`, `data/results/2026-10-10_f57v_mark_readings/f57v_mark_readings_run.txt`, obrázek `scripts/seam_table_figure.py`, `data/seam_table_figure_run.txt`
+**Soubory:** `scripts/archive/analysis/f57v_mark_readings.py`, `data/results/2026-10-10_f57v_mark_readings/f57v_mark_readings_run.txt`, obrázek `scripts/seam_table_figure.py`, `data/seam_table_figure_run.txt`
 
 #### Sousední položky kola jako šev
 

@@ -2128,7 +2128,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Třídy slov podle čtvrtin kola (`e` bez rodiny `a` → obojí → rodina `a` bez `e`) [jdou po řádku dopředu, ale jen jako místo v řádku, ne jako stav tažený slovy před](../remotefox_analyza_kola_pokusy.md#jde-ctvrtina-kola-po-radku-dopredu)"
 cisla = "dopředu z měnících se kroků 53,4 % proti 50,0 ± 0,3 (z +11; ruce 1/2/3 56/52,5/53 %), i proti nule držící šev (z +13,5); podíl A od místa 1 k předposlednímu 33 → 52 %; s nulou držící místo v řádku z −2,0 až +0,9"
-kontrola = "kontrola (chůze s pětinou šumu) 92 %; `scripts/quarter_walk.py`, `scripts/archive/analysis/quarter_walk_position.py`"
+kontrola = "kontrola (chůze s pětinou šumu) 92 %; `scripts/archive/analysis/quarter_walk.py`, `scripts/archive/analysis/quarter_walk_position.py`"
 
 [[fakt]]
 kod = "I96"
@@ -2288,7 +2288,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Lamač se znakem → 0 až 3 písmena a klíčem po stavech (třída × půlka nebo čtvrtina řádku × znak před, 64 / 144 stavů) [text nečte](archiv/remotefox_bruteforcer_2026-10-18.md#co-vyslo-i115): zisk nad volnou nulou je jen volnost klíče na četnostech znaků"
 cisla = "nad nulou s volně zamíchanými stavy +0,14 až +0,20 bitu (ofr, latin, mhg; rozpětí nul do 0,06), nad nulou míchající stavy jen uvnitř třídy slova −0,03 / +0,03 / +0,07 (64 stavů), +0,06 / +0,06 / +0,05 (144), uvnitř třídy × půlky +0,01; stav = stránka (12 celých stránek) +0,02 / +0,02 / +0,05"
-kontrola = "kontroly se zasazeným klíčem po stavech (základ + 40 % políček jinak): zisk +0,21 až +0,33, písmen správně 20 až 49 % (64), 18 až 28 % (144), stránka 35 až 59 %; homofony (`--cap 6`) kontrolu vrací jen 8 až 23 % písmen, bez ceny; místo ve slově (+0,28 až +0,33 nad volnou nulou) a klíč jiný v každém stavu (+0,09 až +0,19) čekají na třídní nulu; `scripts/lamac.py`, `data/pool/lamac_*_run.txt`"
+kontrola = "kontroly se zasazeným klíčem po stavech (základ + 40 % políček jinak): zisk +0,21 až +0,33, písmen správně 20 až 49 % (64), 18 až 28 % (144), stránka 35 až 59 %; homofony (`--cap 6`) kontrolu vrací jen 8 až 23 % písmen, bez ceny; místo ve slově (+0,28 až +0,33 nad volnou nulou) a klíč jiný v každém stavu (+0,09 až +0,19) čekají na třídní nulu; `scripts/archive/lamac.py`, `data/pool/lamac_*_run.txt`"
 
 [[fakt]]
 kod = "I116"
@@ -2304,7 +2304,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Zbytek rodiny „klíč podle stavu“ proti správné nule a slovo = písmeno [text nečtou](archiv/remotefox_bruteforcer_2026-10-18.md#co-vyslo-i115)"
 cisla = "místo ve slově (248 tabulek) nad nulou držící třídu × část slova ofr −0,02, latin +0,03, oldczech +0,02 (dřívější +0,33 byla nula míchající začátek s koncovkou); klíč jiný v každém stavu nad třídní nulou mhg +0,01 (ofr +0,01 v I116); stav = stránka frm +0,03, oldczech +0,03; slovo = písmeno (7 000 typů, nula zpřeházená slova) latin +0,05, ofr +0,03; rozpětí nul do 0,08"
-kontrola = "kontroly prošly (místo ve slově latin 18 %, oldczech 17 % písmen; slovo = písmeno ofr 79 % písmen, latin vrátilo 1 % písmen, ale bity v pořádku); `scripts/lamac.py`, `scripts/archive/lamac_slovo.py`, `data/pool/lamac_position_*_nullclasspart_*_run.txt`, `data/pool/lamac_slovo_*_run.txt`, `data/pool/lamac_page_*_run.txt`, `data/pool/lamac_states64_mhg_tie0_*_run.txt`"
+kontrola = "kontroly prošly (místo ve slově latin 18 %, oldczech 17 % písmen; slovo = písmeno ofr 79 % písmen, latin vrátilo 1 % písmen, ale bity v pořádku); `scripts/archive/lamac.py`, `scripts/archive/lamac_slovo.py`, `data/pool/lamac_position_*_nullclasspart_*_run.txt`, `data/pool/lamac_slovo_*_run.txt`, `data/pool/lamac_page_*_run.txt`, `data/pool/lamac_states64_mhg_tie0_*_run.txt`"
 
 [[fakt]]
 kod = "I118"
@@ -2320,7 +2320,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Rozpočet informace slova: [slovo nese 10 bitů, velikost slova jazyka, a sousedé z toho neumažou skoro nic](../remotefox/remotefox_teorie.md#co-z-toho-odvozuji-claude-13-10-v-noci)"
 cisla = "ruce 2 a 3, 22 064 slov, odhad na každém pátém slovu (Witten-Bell): H(slovo) 9,99; rám 5,85, jádro | rám 5,07; šev dá rámu 0,17 bitu, místo v řádku 0,11, rám slova před 0,07; jádru nedá kontext nic (jádro | jádro před 6,51 proti 6,30); volný obsah 10,75 bitu na slovo. Jazyky (odložený text): písmeno samo 4,0, v textu 3,0 až 3,3; slabika sama 7,8 až 9,3, v textu 6,1 až 7,7; slovo samo 9,5 až 12,0, v textu 8,2 až 11,2"
-kontrola = "`scripts/information_budget.py`, `data/results/2026-10-14_information_budget/information_budget_run.txt`"
+kontrola = "`scripts/archive/analysis/information_budget.py`, `data/results/2026-10-14_information_budget/information_budget_run.txt`"
 
 [[fakt]]
 kod = "I120"
@@ -2328,7 +2328,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "**Staženo 15. 10. 14:20 do přepočtu:** kontrola lamače (zasazená šifra) nevrací klíč: kvóta zahazování znaků se počítala ze všech položek klíče (opraveno, commit 71548582) a žíhání nenajde zasazený klíč (3,13 bitu) ani po opravě, končí na 3,7 až 4,3 bitu při každé ceně zahození i 300 000 tazích; čísla níž jsou bez výpovědi, dokud kontrola neprojde. Hrubá síla přes postupy na kole (písmeno na kruhu 1/2/3/4, až dva tahy pod/nad/naproti/o čtvrtinu/zrcadlově/vedle/dvojník, opis celé položky/půlky/znaku/průmětu, i dvě cesty sloučené) a stroj podle stránky teorie [nečtou](archiv/remotefox_bruteforcer_2026-10-18.md#hruba-sila-pres-postupy-na-kole-i120): v žádném čtení kolo nečte líp než žádné kolo"
 cisla = "111 859 různých tabulek (384 564 programů), prožíháno 3 909 (všech 1 031 jednoduchých cest a dvojice s krytím ≥ 40 % textu; 114 873 dvojic kryje míň), 6 stránek, 20 000 tahů, nula = program na kole se zpřeházeným textem položek: nad nulou medián −0,02, nejvyšší +1,07; nad čtením bez kola 0 z 3 909 kladných (nejlepší −0,44). Stroj teorie na 6 stránkách: kontrola prošla jen u 2 z 9 variant (prstenec 3, otočení na stránku latin 4 ze 6; stránka + řádek ofr 248 z 248), tam rukopis s kolem 4,69 a 4,14 proti 3,33 a 3,27 bez kola. Řada → řada se stránkou + řádkem (kontroly 484 až 520 z 520): 4,23 až 4,35 proti 3,04 až 3,21 bez kola"
-kontrola = "kalibrace krátkého hledání: francouzština zašifrovaná programem „řada → políčko pod ním → průmět prstence 3“ při týchž 20 000 tazích a 6 stránkách dá kolo 3,92 proti 4,24 bez kola a 4,36 na přeházeném kole, 248 z 248 otočení (`data/results/2026-10-14_lamac_teorie_proj_kalibrace/lamac_teorie_proj_kalibrace_run.txt`); ofr, latin, italianmed; `scripts/wheel_programs.py`, `scripts/lamac_hruba.py`, `scripts/lamac_hruba_rank.py`, `data/checkpoints/zpracovano/hruba_*.json`, `data/pool/lamac_teorie_*_s6_*_run.txt`, `data/pool/lamac_kolo_*_pageline_*_run.txt`"
+kontrola = "kalibrace krátkého hledání: francouzština zašifrovaná programem „řada → políčko pod ním → průmět prstence 3“ při týchž 20 000 tazích a 6 stránkách dá kolo 3,92 proti 4,24 bez kola a 4,36 na přeházeném kole, 248 z 248 otočení (`data/results/2026-10-14_lamac_teorie_proj_kalibrace/lamac_teorie_proj_kalibrace_run.txt`); ofr, latin, italianmed; `scripts/archive/wheel_programs.py`, `scripts/archive/lamac_hruba.py`, `scripts/archive/lamac_hruba_rank.py`, `data/checkpoints/zpracovano/hruba_*.json`, `data/pool/lamac_teorie_*_s6_*_run.txt`, `data/pool/lamac_kolo_*_pageline_*_run.txt`"
 
 [[fakt]]
 kod = "I122"
@@ -2336,7 +2336,7 @@ stav = "✖"
 sekce = "I"
 fakt = "Síto programů kola [šifruj a změř](archiv/EXPERIMENTY_do_2026-10-29.md#sito-programu-kola-sifruj-a-zmer-i122-bezi): první seznam celý (111 859 programů × 3 řezy, každý program jednou), nejlepší zisk +8 / +9 / +9 měr (10/36 proti 2; 11/36 proti 2; 11/36 proti 2), slova knihy nejvýš +26,1 / +32,3 / +28,4 b. nad nulou; zasazená šifra dává 27/36 proti vlastní referenci (`--plant` rukopis nečte), proti rozsahům rukopisu 3 až 5/36 jako její nula (16. 10., `sito_lavice_check.py`); rukopis sám 36/36. Druhý seznam (opisy 1 až 3 znaků, slepení, 631 256 programů, řez 2/3, míry m2): nejlepší +10 měr (13/36 proti 3, `k2 below facing half1 + prev below last2`), slova knihy +38,3 b. (47,9 % proti 9,6 %, `k3 above next proj_below | quarter twin half2`). Platí jako „ne“ pro rodinu písmeno = položka s otočením na stránku a řádek, ne pro kolo obecně (I127)"
 cisla = "nula bez verdiktu u 27 013 / 25 093 / 25 014 (v1), 160 263 (v2); řezy 2/3 + 1/2 a 2/3 + 3/4 pro v2 nepočítány"
-kontrola = "`scripts/lamac_sito.py`, `data/results/2026-10-15_lamac_sito/2026-10-15_lamac_sito_summary/lamac_sito_summary_run.txt`, kalibrace `data/results/2026-10-15_lamac_sito/2026-10-15_lamac_sito_plant/lamac_sito_plant_run.txt`"
+kontrola = "`scripts/archive/lamac_sito.py`, `data/results/2026-10-15_lamac_sito/2026-10-15_lamac_sito_summary/lamac_sito_summary_run.txt`, kalibrace `data/results/2026-10-15_lamac_sito/2026-10-15_lamac_sito_plant/lamac_sito_plant_run.txt`"
 
 [[fakt]]
 kod = "I121"
@@ -2352,7 +2352,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Stroj podle teorie s prošlou kontrolou [text nečte](../docs/distributed/bruteforcer.md#stroj-podle-teorie-prvni-verdikty-s-proslou-kontrolou): čtyři běhy (`o2_v1_page`, `o2_v13_page` ofr i latin, `o2_v13_pageline`; 6 stránek, 75 000 tahů, 8 fází × 4 seedy) — kontrola prošla u všech (zisk +0,39 až +0,50, klíč zpět 13 až 17 ze 17 písmen, otočení 6 z 6 a 248 z 248), rukopis zisk −0,01 / +0,02 / +0,01 / +0,04 nad nulou (pageline s 12 seedy, rozpětí nul 0,02): všechny čtyři ne. 16. 10.: `o2_v13_page` a `pageline` pro mhg, oldczech, frm, enhg, me, castilian, occitan, italianmed (16 běhů) — kontrola prošla u 14 (+0,16 až +0,67, otočení 6 z 6 / 248 z 248), me neprošla v obou (slabé); rukopis 13× ne (−0,02 až +0,04; `page` italianmed s 12 seedy +0,00, rozpětí 0,01), nerozhodnuto `page` frm +0,06 (rozpětí 0,03, 12 seedů), pod prahem 0,10; kolo všude hůř než klíč bez kola ([zápis](archiv/EXPERIMENTY_do_2026-10-29.md#stroj-podle-teorie-s-proslou-kontrolou-i123))"
 cisla = "lamač s opraveným hledáním (commity 71548582, 7abc7bee); verdikt = zisk nad nulou stejného kódu, práh 0,10"
-kontrola = "`scripts/lamac_teorie.py`, `data/pool/lamac_teorie_*_run.txt`, přehled „po kusech“"
+kontrola = "`scripts/archive/lamac_teorie.py`, `data/pool/lamac_teorie_*_run.txt`, přehled „po kusech“"
 
 [[fakt]]
 kod = "I124"
@@ -2360,7 +2360,7 @@ stav = "✖"
 sekce = "I"
 fakt = "Homofonní síto [písmeno → 2 nebo 3 položky startovního kruhu, volba `cycle`/`prev`/`pos`, nepřekoná síto bez homofonů](archiv/EXPERIMENTY_do_2026-10-29.md#homofonni-sito-i124): 29 298 programů v1 nad nulou × 6 variant, řez 2/3, ofr; nejlepší zisk +7 až +8 měr (H2 `cycle` 9/36 proti 1, H2 `pos` 10/36 proti 2), slova knihy +16,4 až +21,6 b. (H3 `pos` 25,4 % proti 3,8 %) proti situ bez homofonů na týchž programech +8 měr / +26,1 b."
 cisla = "pravidlo: varianta vyhrává, když převýší síto bez homofonů na týchž programech a řezu; žádná ani o míru; zasazená homofonní šifra 28 až 31/36 je proti vlastní referenci (`--plant`, viz I122); nula bez verdiktu u 5 773 až 6 324 na variantu; „ne“ platí pro tuhle rodinu, ne pro kolo obecně (I127)"
-kontrola = "`scripts/lamac_sito.py --homophones --choose --tag`, `data/checkpoints/zpracovano/sito_*of30_ofr_c23_h*.json`"
+kontrola = "`scripts/archive/lamac_sito.py --homophones --choose --tag`, `data/checkpoints/zpracovano/sito_*of30_ofr_c23_h*.json`"
 
 [[fakt]]
 kod = "I125"
@@ -2383,7 +2383,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Síto [pozná správný program na neviděném textu, ale šifra francouzštiny kolem do rozsahů rukopisu nepadne](archiv/EXPERIMENTY_do_2026-10-29.md#kontrola-sita-na-nevidenem-textu-a-proti-rukopisu-i127): zasazený `k2 below proj_below` první z 201, 29/36 proti nule 21, o 7 měr před druhým; proti rukopisu 5/36 při nule 9, nejlepší z 200 programů 8/36, zisk ≤ +3; liché stránky B v rozsazích sudých 36/36"
 cisla = "rodina „písmeno = položka, otočení na stránku/řádek“ nevyrobí z ofr text tvaru rukopisu v 36 měrách; I122 a I124 = ne pro tuhle rodinu; jen ofr, 36 měr otáčení nevidí (I128)"
-kontrola = "zamíchaná reference: P třetí, žádný program nad +5; míry m3 v abecedě kola (`canon_alphabet.to_wheel`); `scripts/sito_check.py`, `data/results/2026-10-16_sito/2026-10-16_sito_check/sito_check_run.txt`, `tests/test_sito_check.py`"
+kontrola = "zamíchaná reference: P třetí, žádný program nad +5; míry m3 v abecedě kola (`canon_alphabet.to_wheel`); `scripts/archive/analysis/sito_check.py`, `data/results/2026-10-16_sito/2026-10-16_sito_check/sito_check_run.txt`, `tests/archive/test_sito_check.py`"
 
 [[fakt]]
 kod = "I128"
@@ -2391,7 +2391,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Síto se stavem (145 pravidel otáčení × slovo/slabika/kus × 5 přepisů koncovek) [je slabé](archiv/EXPERIMENTY_do_2026-10-29.md#sito-se-stavem-i128): kontrola neprošla, zasazená `k2 below whole | char+17` 27/36 a její nula 27/36, zasazené pravidlo 126. ze 145 (program první ze 117)"
 cisla = "zasazená šifra proti rukopisu ve 30 kombinacích 1 až 6/36; zkušební střípek 15 konfigurací, nejlepší 10/36 při nule 5 (`quarter/word`, `end_rev`); rukopis 35/36"
-kontrola = "36 měr najdou program, otáčení nevidí; `scripts/sito_stateful.py`, `data/results/2026-10-16_sito_stateful/sito_stateful_run.txt` (commit c84ebd0a, zatím mimo main)"
+kontrola = "36 měr najdou program, otáčení nevidí; `scripts/archive/sito_stateful.py`, `data/results/2026-10-16_sito_stateful/sito_stateful_run.txt` (commit c84ebd0a, zatím mimo main)"
 
 [[fakt]]
 kod = "I129"
@@ -2399,7 +2399,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Stateful Wheel na f66r [Rosetta ne](archiv/EXPERIMENTY_do_2026-10-29.md#stateful-wheel-na-f66r-i129): 370 678 programů (kruh 2 i 4, cesty do 5 tahů) × 77 / 145 pravidel otáčení × 68 startů; Rosetta (`u en mue clef` → `ykeeschem` / `ykeischem`) plný běh 715/715 kusů: rukopis 0 z 3 881 740 016 slitě / 0 z 7 309 770 160 po slovech, zamíchaná kola 0 / 0, náhodné cíle 0 / 0; Parallel Line (13 párů řádků) vzorek 0 / 0; Page Key bez prošlé kontroly"
 cisla = "Rosetta: kontrola našla zasazenou konfiguraci (běh `plant`); Parallel Line: kontrola prošla; jazykový soudce Page Key zasazený klíč nenajde (5,95 bitu proti 3,06)"
-kontrola = "bezstavový model nápis vylučuje analyticky (studie a); `scripts/f66r_stateful_wheel.py`, `data/f66r_stateful_wheel_run.txt`, `scripts/archive/lamac_f66r.py`, `scripts/archive/f66r_rosetta_summary.py`, `data/results/2026-10-17_f66r_rosetta_summary/f66r_rosetta_summary_run.txt`"
+kontrola = "bezstavový model nápis vylučuje analyticky (studie a); `scripts/archive/analysis/f66r_stateful_wheel.py`, `data/f66r_stateful_wheel_run.txt`, `scripts/archive/lamac_f66r.py`, `scripts/archive/f66r_rosetta_summary.py`, `data/results/2026-10-17_f66r_rosetta_summary/f66r_rosetta_summary_run.txt`"
 
 [[fakt]]
 kod = "I130"
@@ -2487,7 +2487,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Měkký solver nad kolem (HMM, poloha na prstenci 2 pod každým slovem, krok k po slově, reset na řádku, emise vázané na kolo): [krok k po slově rukopis nemá](archiv/EXPERIMENTY_do_2026-10-29.md#mekky-solver-nad-kolem-krok-k-po-slove-i147); stopa v ruce 2 nejspíš náhoda"
 cisla = "kontrola najde zasazený krok při F 0,5 (kolo 19/19), při F 0,3 ne; B: ruka 2 nález v 6 z 6 podob ve stupni 1 i 2, zisk 0,028 až 0,048 bitu/slovo ze 2,81 až 2,88, náskok nad zamíchaným kolem 0,003 až 0,010; ruce 1 a 3 bez nálezu; nejlepší k 34 = násobek 17 i u zamíchaných kol; Bs (+ hlava L): no finding 18 z 18, pravé kolo v ruce 2 na 8. až 13. místě z 20"
-kontrola = "pevný model pohybu; F 0,3 kontrolou neprošlo (slabé pro řídkou šifru); 6 podob není nezávislých; `scripts/solver_kolo.py`, `data/results/2026-10-21_solver/2026-10-21_solver_kolo_check/solver_kolo_check_run.txt`, `data/results/2026-10-21_solverkolo/2026-10-22_solverkolo_B_summary/solverkolo_B_summary_run.txt`, `data/results/2026-10-21_solverkolo/2026-10-22_solverkolo_Bs_summary/solverkolo_Bs_summary_run.txt`"
+kontrola = "pevný model pohybu; F 0,3 kontrolou neprošlo (slabé pro řídkou šifru); 6 podob není nezávislých; `scripts/archive/solver_kolo.py`, `data/results/2026-10-21_solver/2026-10-21_solver_kolo_check/solver_kolo_check_run.txt`, `data/results/2026-10-21_solverkolo/2026-10-22_solverkolo_B_summary/solverkolo_B_summary_run.txt`, `data/results/2026-10-21_solverkolo/2026-10-22_solverkolo_Bs_summary/solverkolo_Bs_summary_run.txt`"
 
 [[fakt]]
 kod = "I148"
@@ -2495,7 +2495,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "**Nerozhodnuto** (26. 10., I199: kontrola v režimu rukopisu by od F 0,4 neprošla; „nic nečte“ není informace o kole): Hrubá síla s3b, otočení na stránku (page) a z předchozího slova (prevword k0, k1, km1): [žádný program nečte](archiv/EXPERIMENTY_do_2026-10-29.md#verdikt-s3b-pro-page-a-prevword-nic-necte-i148), ani podle ranku, ani podle zisku"
 cisla = "A (čtení proti zamíchaným slovům): top 20 podle ranku 13 z 540 programů nad prahem, čtou běhy jednotlivých písmen; nových v top 20 podle zisku 0 z 93; B (π-nula, 20 permutací míst): plánty 36 z 36, rukopis 22 ze 180 (ranní výběr) a 27 z 244 (nové podle zisku), 11 až 12 %, jak dá výběr na pravém kole, zisky 0,0005 až 0,014 proti 0,004 až 0,07 u plantů"
-kontrola = "realistický plant A práh čtení A ve většině buněk nepřejde (A je pro řídkou šifru slabé); jen top 20 na rodinu × jazyk; `scripts/archive/analysis/hruba_family_verdict_gain.py`, `scripts/lamac_verdict.py`, `data/results/2026-10-19_hruba_old/2026-10-21_hruba_family_verdict/hruba_family_verdict_run.txt`, `data/results/2026-10-19_hruba_old/2026-10-21_hruba_family_verdict_gain/hruba_family_verdict_gain_run.txt`"
+kontrola = "realistický plant A práh čtení A ve většině buněk nepřejde (A je pro řídkou šifru slabé); jen top 20 na rodinu × jazyk; `scripts/archive/analysis/hruba_family_verdict_gain.py`, `scripts/archive/lamac_verdict.py`, `data/results/2026-10-19_hruba_old/2026-10-21_hruba_family_verdict/hruba_family_verdict_run.txt`, `data/results/2026-10-19_hruba_old/2026-10-21_hruba_family_verdict_gain/hruba_family_verdict_gain_run.txt`"
 
 [[fakt]]
 kod = "I149"
@@ -2503,7 +2503,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Rám je stav, jádro je obsah (lamač jádro → písmeno v abecedě kola, varianta `cap1`): [ne v 9 jazycích](archiv/EXPERIMENTY_do_2026-10-29.md#ram-je-stav-jadro-je-obsah-cap1-i149)"
 cisla = "kontrola: zasazený klíč při 30 % výplně 8 z 8 jazyků, při 50 % 5 z 8, zamíchaný text 0; rukopis zisk −0,019 až +0,011 při rozpětí nul 0,003 až 0,011, ve všech 9 jazycích v rozpětí nul"
-kontrola = "`cap2`, `unit` a `frame` kontrolou neprošly (skóre preferuje klíč zhroucený na častá písmena), o nich nic; `scripts/lamac_ramstav.py`, `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_check/lamac_ramstav_check_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_cap1_latin/lamac_ramstav_cap1_latin_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_cap1_castilian/lamac_ramstav_cap1_castilian_run.txt`, `data/pool/lamac_ramstav_cap1_*_run.txt`, `data/results/2026-10-21_ramstav_check/ramstav_check_0627.txt`"
+kontrola = "`cap2`, `unit` a `frame` kontrolou neprošly (skóre preferuje klíč zhroucený na častá písmena), o nich nic; `scripts/archive/lamac_ramstav.py`, `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_check/lamac_ramstav_check_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_cap1_latin/lamac_ramstav_cap1_latin_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_cap1_castilian/lamac_ramstav_cap1_castilian_run.txt`, `data/pool/lamac_ramstav_cap1_*_run.txt`, `data/results/2026-10-21_ramstav_check/ramstav_check_0627.txt`"
 
 [[fakt]]
 kod = "I150"
@@ -2527,7 +2527,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Síto strojů nad gramatikou (vstup, pohyb, úprava, výstup, pravidlo otočení): [patra 1 a 2 propustí 21,6 %, patro 3 nic](archiv/EXPERIMENTY_do_2026-10-29.md#sito-stroju-patra-1-az-3-i152); gramatika nedosáhne podílu `q` na začátku slova ani podílu hapaxů rukopisu"
 cisla = "patro 1 vyřadí 343 z 1 576 (21,8 %), patro 2 893 z 1 233 (72,4 %, hlavně šev M1); přežije 340 z 1 576; patro 3 nad 150 přeživšími: 150 ze 150 ven, M20q (`q` na začátku slova) padá ve všech; bez M20 60 z 60 ven, M27x (podíl hapaxů) jediný důvod u 30"
-kontrola = "kontrola: zasazené stroje projdou podmínky patra 3 v ≥ 95 % (M3a, M19, M22, M22cv vyřazeny); pilot, jedna gramatika, délka programu 2 a 3; `scripts/sieve_targets.py`, `scripts/sieve_grammar.py`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_check/sieve_check_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_pilot/sieve_pilot_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_check3/sieve_check3_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_pilot3/sieve_pilot3_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_pilot3_noM20/sieve_pilot3_noM20_run.txt`"
+kontrola = "kontrola: zasazené stroje projdou podmínky patra 3 v ≥ 95 % (M3a, M19, M22, M22cv vyřazeny); pilot, jedna gramatika, délka programu 2 a 3; `scripts/archive/analysis/sieve_targets.py`, `scripts/archive/analysis/sieve_grammar.py`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_check/sieve_check_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_pilot/sieve_pilot_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_check3/sieve_check3_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_pilot3/sieve_pilot3_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_pilot3_noM20/sieve_pilot3_noM20_run.txt`"
 
 [[fakt]]
 kod = "I153"
@@ -2535,7 +2535,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Pravidlo otočení prevring (poslední jednotka předchozího slova vyhledaná na prstenci 1, 3, 4 nebo s háčkem `r`/`s`, místa jako alternativy): [skóre s3c ho na rukopisu nezměří](archiv/EXPERIMENTY_do_2026-10-29.md#pravidlo-prevring-v-hrube-sile-i153), nerozhodnuto"
 cisla = "kontrola (latina, insert F 0,8 + 4 % chyb): 3 ze 4 plantů rank 1 (+0,243, +0,112, +0,340), čtvrtý přeskočen filtrem pokrytí (28 %); rukopis (latina, jeden díl): změřeno 4 z 1 119 programů (zisk +0,002 až +0,040), ostatní neměřitelné (překryv nuly > 0,25) nebo pod pokrytím"
-kontrola = "jeden díl, jeden jazyk; dokud skóre rukopis neměří, běh nic neřekne; `scripts/lamac_hruba.py`, `data/results/2026-10-19_hruba_old/2026-10-22_hruba_s3c_prevring/hruba_s3c_prevring_jobs.txt`"
+kontrola = "jeden díl, jeden jazyk; dokud skóre rukopis neměří, běh nic neřekne; `scripts/archive/lamac_hruba.py`, `data/results/2026-10-19_hruba_old/2026-10-22_hruba_s3c_prevring/hruba_s3c_prevring_jobs.txt`"
 
 [[fakt]]
 kod = "I154"
@@ -2575,7 +2575,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Čtení zpět jako podmínka síta (čtenář s kolem, klíčem a nastavením musí text rozsekat jednoznačně): [řeže 13 z 15 přeživších pater 1 až 3](archiv/EXPERIMENTY_do_2026-10-29.md#cteni-zpet-jako-podminka-sita-i158)"
 cisla = "přeživší patra 1: 344 z 381 (90,3 %); aritmetika z pilotu: zbytek 2,42e5 až 3,32e5 strojů, ~18 až 25 dní místo 188"
-kontrola = "kontrola jen dva krajní stroje; z 23 plantů síta projde 1, může řezat i správné stroje s homofony; `scripts/sieve_readback.py`, `data/results/2026-10-22_sieve_readback/2026-10-22_sieve_readback_pilot/sieve_readback_pilot_run.txt`, `data/results/2026-10-22_sieve_readback/2026-10-22_sieve_readback_check/sieve_readback_check_run.txt`"
+kontrola = "kontrola jen dva krajní stroje; z 23 plantů síta projde 1, může řezat i správné stroje s homofony; `scripts/archive/analysis/sieve_readback.py`, `data/results/2026-10-22_sieve_readback/2026-10-22_sieve_readback_pilot/sieve_readback_pilot_run.txt`, `data/results/2026-10-22_sieve_readback/2026-10-22_sieve_readback_check/sieve_readback_check_run.txt`"
 
 [[fakt]]
 kod = "I159"
@@ -2583,7 +2583,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "První znak řádku nese stav pro zbytek řádku: [v rukou 1 a 2 slabě, v ruce 3 ne](archiv/EXPERIMENTY_do_2026-10-29.md#stav-ze-zacatku-radku-i159)"
 cisla = "jednotky slov 3 a dál nad nulou švu: ruka 1 +0,0045 až +0,0056 bitu (z 3,4 až 4,5), ruka 2 +0,0071 až +0,0079 (z 5,3 až 6,6), ruka 3 +0,0005 až +0,0017 (z 0,4 až 1,5); se čteními RemoteFoxe ruka 1 +0,0044 až +0,0056, jinak stejně; nad nulou stránky i oběma zároveň drží; síla pětina až dvě pětiny zasazeného indikátoru (+0,0207)"
-kontrola = "kontrola prošla (latina, F 0,3, chyby písaře i přepisu); `scripts/line_start_state.py`, `data/results/2026-10-22_line_start_state/2026-10-23_line_start_state_seeded/line_start_state_seeded_run.txt`, `data/results/2026-10-22_line_start_state/2026-10-23_line_start_state_seeded_remotefox/line_start_state_seeded_remotefox_run.txt` (pevná náhoda na stránku, I174)"
+kontrola = "kontrola prošla (latina, F 0,3, chyby písaře i přepisu); `scripts/archive/analysis/line_start_state.py`, `data/results/2026-10-22_line_start_state/2026-10-23_line_start_state_seeded/line_start_state_seeded_run.txt`, `data/results/2026-10-22_line_start_state/2026-10-23_line_start_state_seeded_remotefox/line_start_state_seeded_remotefox_run.txt` (pevná náhoda na stránku, I174)"
 
 [[fakt]]
 kod = "I160"
@@ -2631,7 +2631,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Značka nastavení (znak, který kolo nenapíše, jen nastaví): [žádná poloha není pseudonáhodná značka](archiv/EXPERIMENTY_do_2026-10-29.md#znacka-nastaveni-pilot-i165); první a poslední znak slova jsou na pěti stránkách „řízené“ (stav, nebo žádná značka, nerozlišitelné), první znak řádku rozlišitelný až s 30 planty a nese jen zbytek prvního slova (nejspíš stavba slova, nerozhodnuto)"
 cisla = "5 stránek dohromady: word_first a word_last rozlišitelné, `driven` 12 z 12 čtení; line_first s 30 planty rozlišitelné (síla 90 / 91 %), rukopis pseudonáhodně 8 z 12 čtení (ZL) / 7 z 12 (čtení RemoteFoxe), nese jen `rest_w1` (dřív s 20 planty nerozlišitelné, kontrola 78 %); síto (200 strojů, patra 1 až 3): bez značky projde 15, s některou značkou 31 (18 nových), nejvíc line_first pseudonáhodná 23 a stavová 17, word_last stavová 0"
-kontrola = "kontrola v tvaru každé sady stránek, 4 % chyb; jednotlivé stránky většinou nerozlišitelné; `scripts/marker_position.py`, `data/results/2026-10-22_marker_position/2026-10-23_marker_position_seeded/marker_position_seeded_run.txt`, `data/results/2026-10-22_marker_position/2026-10-23_marker_position_five_reps30_seeded/marker_position_five_reps30_seeded_run.txt`, `data/results/2026-10-22_marker_position/2026-10-23_marker_position_five_reps30_seeded_remotefox/marker_position_five_reps30_seeded_remotefox_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-23_sieve_pilot_marker/sieve_pilot_marker_run.txt`"
+kontrola = "kontrola v tvaru každé sady stránek, 4 % chyb; jednotlivé stránky většinou nerozlišitelné; `scripts/archive/analysis/marker_position.py`, `data/results/2026-10-22_marker_position/2026-10-23_marker_position_seeded/marker_position_seeded_run.txt`, `data/results/2026-10-22_marker_position/2026-10-23_marker_position_five_reps30_seeded/marker_position_five_reps30_seeded_run.txt`, `data/results/2026-10-22_marker_position/2026-10-23_marker_position_five_reps30_seeded_remotefox/marker_position_five_reps30_seeded_remotefox_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-23_sieve_pilot_marker/sieve_pilot_marker_run.txt`"
 
 [[fakt]]
 kod = "I166"
@@ -2639,7 +2639,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Střed kola jako automat nad čtyřmi čtvrtinami (f/p jako půlka stavu, HMM 4 čtvrtin, nápisy jako podmínky Mealy, přítok do čtvrtiny 1): [na pěti stránkách ne nebo nerozlišitelné](archiv/EXPERIMENTY_do_2026-10-29.md#automat-ctvrtin-i166); automat zůstává osou síta"
 cisla = "f/p (81 výskytů) nerozlišitelné na všech stránkách; HMM: pravé kolo 7., 8. a 11. z 20 (jednotka, slovo, řádek); Mealy p 0,092 (5 stránek; čtení RemoteFoxe 0,089); vysoký znak K/FP/T v buňce nad švovou nulou z +12,5 (+13,0), pořadí po řádku ne; přítok do 1 (normováno obsazeností) rukopis 20., 18. a 11. z 20"
-kontrola = "přítok do 1 kontrolou neprošel (plant bez návratů 1. až 5., s návraty místy taky); jen 5 stránek (RemoteFox 22. 10.); `scripts/quarter_automaton.py`, `data/results/2026-10-22_quarter_automaton/2026-10-23_quarter_automaton_seeded/quarter_automaton_seeded_run.txt`, `data/results/2026-10-22_quarter_automaton/2026-10-23_quarter_automaton_seeded_remotefox/quarter_automaton_seeded_remotefox_run.txt`, HMM f66r a f49v se čteními RemoteFoxe nerozlišitelné"
+kontrola = "přítok do 1 kontrolou neprošel (plant bez návratů 1. až 5., s návraty místy taky); jen 5 stránek (RemoteFox 22. 10.); `scripts/archive/analysis/quarter_automaton.py`, `data/results/2026-10-22_quarter_automaton/2026-10-23_quarter_automaton_seeded/quarter_automaton_seeded_run.txt`, `data/results/2026-10-22_quarter_automaton/2026-10-23_quarter_automaton_seeded_remotefox/quarter_automaton_seeded_remotefox_run.txt`, HMM f66r a f49v se čteními RemoteFoxe nerozlišitelné"
 
 [[fakt]]
 kod = "I167"
@@ -2655,7 +2655,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Síto strojů v poolu (`sieve_pool`, všechny osy, po rukách): [kontrola prošla, pilot `l2` dá cenu](archiv/EXPERIMENTY_do_2026-10-29.md#sito-stroju-v-poolu-kontrola-a-pilot-l2-i168); čtení zpět jako řez zmenší výpočet ~13×"
 cisla = "kontrola (9 jazyků, 23 plantů): patro 1 všechny, patra 2+3 drží 13 podmínek (M2 M3y M4 M6 M7 M8 M9e M9a M11 M13 M15 M27h M27x), M1 ze společné sady vypadl, čtení zpět 22 z 23; pilot 240 jader: patro 1 −14,6 %, čtení zpět by vyřízlo 91,2 % zbytku, patra 2+3 po rukách 95,1 / 99,5 / 97,1 %; `l2` bez řezu 139,7 jádro-s na jádro, ~50 dní poolu, zbude 5,83 %; s řezem 11,0 jádro-s, ~4 dny, 1,67 %"
-kontrola = "sadu podmínek dnes určuje kontrola měření 2 (I181); čtení zpět je neověřená značka (I158); dolní mez (4 ze 672 nastavení písaře na jádro); `scripts/sieve_pool.py`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_pilot_l2/sieve_pool_pilot_l2_run.txt`"
+kontrola = "sadu podmínek dnes určuje kontrola měření 2 (I181); čtení zpět je neověřená značka (I158); dolní mez (4 ze 672 nastavení písaře na jádro); `scripts/archive/sieve_pool.py`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_pilot_l2/sieve_pool_pilot_l2_run.txt`"
 
 [[fakt]]
 kod = "I169"
@@ -2719,7 +2719,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Síto: [M11 u ruky 2 jen značí, neřeže](archiv/EXPERIMENTY_do_2026-10-29.md#sito-m11-u-ruky-2-jen-znacka-i175) (RemoteFox 23. 10.); ruce 1 a 3 bit po bitu beze změny"
 cisla = "M11 rukopisu: ruka 1 / 2 / 3 1,77 / 2,36 / 2,02 (všechny podoby 1,66–2,51); jako řez vyřízla v prvních dílech `l2x` skoro všechna jádra ruky 2"
-kontrola = "rozhodnutí, ne měření; `scripts/sieve_pool.py` (`MARK_ONLY`), `data/results/2026-10-22_sieve_targets/2026-10-23_sieve_targets_bench_e/sieve_targets_bench_e_run.txt`"
+kontrola = "rozhodnutí, ne měření; `scripts/archive/sieve_pool.py` (`MARK_ONLY`), `data/results/2026-10-22_sieve_targets/2026-10-23_sieve_targets_bench_e/sieve_targets_bench_e_run.txt`"
 
 [[fakt]]
 kod = "I176"
@@ -2735,7 +2735,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Síto zrychlené (třída slepých jader jednou, patra 2+3 do první padlé podmínky, dvojčata programů, jádro v C pro x86_64 i aarch64): [verdikty bit po bitu stejné](archiv/EXPERIMENTY_do_2026-10-29.md#sito-zrychlene-verdikty-bit-po-bitu-i177)"
 cisla = "slepá jádra 28,4 % (6 108 z 21 504 tříd, 76 % jádro-sekund řezu `l2x`); patra 2+3 −58 % (8 jader); dvojčata 42 ze 192 programů; C: patra 2+3 221 → 28 ms na text (×7,9), přehrané úlohy ×5,7 až ×7,1; profil v Pythonu chůze 39 %, M1 27 %, spálení losů 14 %, M14 5 %"
-kontrola = "testy identity (selfcheck, přehrané úlohy poolu, všechny planty); `scripts/native_sieve.py`, `scripts/sieve_pool.py`, `data/sieve_profile*_run.txt`"
+kontrola = "testy identity (selfcheck, přehrané úlohy poolu, všechny planty); `scripts/archive/native_sieve.py`, `scripts/archive/sieve_pool.py`, `data/sieve_profile*_run.txt`"
 
 [[fakt]]
 kod = "I178"
@@ -2767,7 +2767,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Kontrola síta, měření 2: [prošla, 16 podmínek](archiv/EXPERIMENTY_do_2026-10-29.md#kontrola-sita-mereni-2-i181) M1 M2 M4 M6 M7 M8 M9e M9a M11 M13 M15 M16 M21 M27h M27x M28"
 cisla = "29 plantů (11 na novém čitelném programu, 9 ztrátových jen pro patra 2+3); proti měření 1 +M1 +M16 +M21, −M3a −M3y −M14b; čtení zpět × patra 2+3 ≥ 95 % u každého čitelného plantu; rozházený stroj padá (amb2 0,971); nové řidiče zařazeny"
-kontrola = "řez měření 2 (fold) dojel, přeživší ověřeni luštěním (I183, I184); **výhrada (I186, I187):** ztrátovost 9 plantů a „ne“ pro vstupy z řady sedmnácti a ze znaků platí jen pro čtenáře bez jazyka a abecedu 19 písmen: čtenář s jazykem je čte zpět ve 100 % losů (lmcer 0,008 až 0,018 proti amb2 0,124 až 0,210), osa abecedy taky (I185); `scripts/sieve_pool.py`, `scripts/sieve_pool_check.json`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`"
+kontrola = "řez měření 2 (fold) dojel, přeživší ověřeni luštěním (I183, I184); **výhrada (I186, I187):** ztrátovost 9 plantů a „ne“ pro vstupy z řady sedmnácti a ze znaků platí jen pro čtenáře bez jazyka a abecedu 19 písmen: čtenář s jazykem je čte zpět ve 100 % losů (lmcer 0,008 až 0,018 proti amb2 0,124 až 0,210), osa abecedy taky (I185); `scripts/archive/sieve_pool.py`, `scripts/archive/sieve_pool_check.json`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`"
 
 [[fakt]]
 kod = "I182"
@@ -2807,7 +2807,7 @@ stav = "⚠"
 sekce = "I"
 fakt = "Audit čtení zpět síta: [víceznačnost je kola, ale řez měřil čtenáře bez jazyka](archiv/EXPERIMENTY_do_2026-10-29.md#audit-cteni-zpet-sita-i186)"
 cisla = "vzorek 480 vyříznutých jader `l2xd2` (40 na vstup): amb2 ≤ 0,1 0 z 480 (víceznačnost skoro celá z buněk: kusy různých buněk vypadají stejně); čtenář s trigramem písmen (lmcer ≤ 0,1) 147 z 480 = 30,6 %, s navrženým klíčem 166 = 34,6 %; po vstupech lmcer ≤ 0,1: řada sedmnácti `in2item` / `in2sign` / `in2unit` 19 / 14 / 12 ze 40, znaky `in1sign` / `in3sign` 4 / 1 ze 40"
-kontrola = "kontrola: 29 plantů projde, rozházený a slepý stroj padají; vzorek, ne celé síto; `scripts/sieve_readback_audit.py`, `data/sieve_readback_audit_*_run.txt`"
+kontrola = "kontrola: 29 plantů projde, rozházený a slepý stroj padají; vzorek, ne celé síto; `scripts/archive/analysis/sieve_readback_audit.py`, `data/sieve_readback_audit_*_run.txt`"
 
 [[fakt]]
 kod = "I187"
@@ -2815,7 +2815,7 @@ stav = "✔"
 sekce = "I"
 fakt = "Kontrola síta, měření 3 (čtení zpět čtenářem s jazykem, lmcer ≤ 0,10; klíč náhodný / navržený, abeceda fold / merge / drop) a osy výstupu od vstupní jednotky (`l2u`): [obě prošly](archiv/EXPERIMENTY_do_2026-10-29.md#kontrola-sita-mereni-3-i187)"
 cisla = "88 variant 29 plantů: čtení zpět 100 %, s chybným klíčem padá 100 %, 15 podmínek (M1 M4 M6 M7 M8 M9e M9a M11 M13 M15 M16 M21 M27h M27x M28; M2 vypadla, společně pod 95 %); fold s náhodným klíčem = text měření 2 bit po bitu; osa `l2u`: 40 variant 16 plantů, čtení zpět 100 %, čtenář bez osy (celá položka) padá 100 %, patra 2+3 ≥ 95 %"
-kontrola = "rozházený a slepý stroj padají (lmcer 0,389 / 0,932); M2 vyřadil agent (patra 2+3 společně); Python a C bit po bitu; `scripts/sieve_pool.py`, `scripts/sieve_lmreader.py`, `scripts/sieve_pool_check_m3.json`, `scripts/sieve_pool_check_m3u.json`, `data/results/2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3/sieve_pool_check_m3_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3u/sieve_pool_check_m3u_run.txt`"
+kontrola = "rozházený a slepý stroj padají (lmcer 0,389 / 0,932); M2 vyřadil agent (patra 2+3 společně); Python a C bit po bitu; `scripts/archive/sieve_pool.py`, `scripts/archive/analysis/sieve_lmreader.py`, `scripts/archive/sieve_pool_check_m3.json`, `scripts/archive/sieve_pool_check_m3u.json`, `data/results/2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3/sieve_pool_check_m3_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3u/sieve_pool_check_m3u_run.txt`"
 
 [[fakt]]
 kod = "I188"
@@ -2847,7 +2847,7 @@ stav = "✖"
 sekce = "I"
 fakt = "Rám je stav, jádro čte jeden klíč otočený po třídě předního rámu (`lamac_ramstav` shift: jeden klíč + 17 posunů, buňky po řadě / prstenci 3 / mřížce znak × počet `e`): [rukopis nic nečte do 60 % slov výplně, nad tím je test slepý](archiv/EXPERIMENTY_do_2026-10-29.md#ram-je-stav-jadro-cte-klic-otoceny-po-tride-ramu-i191)"
 cisla = "kontrola: shift po řadě čte zasazený text do 60 % slov výplně, zamíchané pořadí buněk 1 ze 16 písmen (pořadí nese); prstenec 3 a mřížka na hraně; rukopis ve všech 29 bězích (ruce 1 až 3, ruce 2+3 v 9 jazycích, pět stránek, stránky zvlášť) v nule; cap1 v téže kostře: nalezený klíč čte zasazený text do 50 % slov výplně (13 ze 16, 88 % písmen, +0,215 nad nulami s rozptylem 0,014), 70 % ne"
-kontrola = "nad 60 % výplně (režim I140) informační limit, rukopis od nuly nerozlišitelný; zasazený klíč je od 40 % výplně pod nulami, protože mapuje i buňky zasypané výplní (`eee`, `k`, `t`, `kee`): „zasazený musí projít“ u částečné šifry přefitování neměří (zamíchaná jádra pod týmž lamačem +0,002); rukopis v rámu cap1 nepuštěn (I149); `scripts/lamac_ramstav.py`, `data/results/2026-10-21_lamac_ramstav/2026-10-26_lamac_ramstav_shift/lamac_ramstav_shift_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-25_lamac_ramstav_shift_control/lamac_ramstav_shift_control_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-26_lamac_ramstav_fixed_control/lamac_ramstav_fixed_control_run.txt`"
+kontrola = "nad 60 % výplně (režim I140) informační limit, rukopis od nuly nerozlišitelný; zasazený klíč je od 40 % výplně pod nulami, protože mapuje i buňky zasypané výplní (`eee`, `k`, `t`, `kee`): „zasazený musí projít“ u částečné šifry přefitování neměří (zamíchaná jádra pod týmž lamačem +0,002); rukopis v rámu cap1 nepuštěn (I149); `scripts/archive/lamac_ramstav.py`, `data/results/2026-10-21_lamac_ramstav/2026-10-26_lamac_ramstav_shift/lamac_ramstav_shift_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-25_lamac_ramstav_shift_control/lamac_ramstav_shift_control_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-26_lamac_ramstav_fixed_control/lamac_ramstav_fixed_control_run.txt`"
 
 [[fakt]]
 kod = "I192"
@@ -2911,7 +2911,7 @@ stav = "✖"
 sekce = "I"
 fakt = "Hrubá síla po programech [na částečnou šifru nestačí](archiv/EXPERIMENTY_do_2026-10-29.md#sila-hrube-sily-na-castecnou-sifru-i199): zasazený program v režimu rukopisu (cizí kusy, jak padnou, lokální chyby) filtry rodiny od F 0,4 nežíhají a protlačený filtry ho rodina pozná jen při F 0,5"
 cisla = "úsek 1/75 rodiny `shbench_open_s3c_cap1_ind_k2_rev_s18`, plant `replace` bez losování mimo tabulku, 4 % lokálních chyb: pokrytí 44 % → 37 % mezi F 0,3 a 0,4, F 0,5 / 0,7 / 0,85 31 / 24 / 20 %; protlačený: latina F 0,5 zisk +0,094 (sd 0,009), rank 1 ze 40, klíč 5 z 19 písmen; stará čeština F 0,5 +0,042, rank 2 z 39, 3 z 19; F 0,7 a 0,85 latina neměřitelné (překryv přesné nuly 0,26 až 0,37 > 0,25); stará čeština F 0,85 +0,015, rank 8 z 33, 0 z 19; nejlepší program úseku na zamíchaném textu +0,023 až +0,066; rukopis pod tímto programem pokrytí 14 %"
-kontrola = "dřívější kontroly procházely díky `insert` a losování cizích kusů mimo tabulku (bez losování 4 až 5 % cizích kusů v pravém otočení); běhy narazily na časový limit 3 600 s (soupeři neúplní, pro plant optimistické); jeden text plantu na jazyk; ruce 2+3, 18 stran, ZL; „ne“ z I143, I148, I184 proto nejsou informace o kole; `scripts/archive/analysis/hruba_replace_strength.py`, `scripts/lamac_hruba.py`, `data/results/2026-10-19_hruba_old/2026-10-26_hruba_replace_strength/hruba_replace_strength_run.txt`"
+kontrola = "dřívější kontroly procházely díky `insert` a losování cizích kusů mimo tabulku (bez losování 4 až 5 % cizích kusů v pravém otočení); běhy narazily na časový limit 3 600 s (soupeři neúplní, pro plant optimistické); jeden text plantu na jazyk; ruce 2+3, 18 stran, ZL; „ne“ z I143, I148, I184 proto nejsou informace o kole; `scripts/archive/analysis/hruba_replace_strength.py`, `scripts/archive/lamac_hruba.py`, `data/results/2026-10-19_hruba_old/2026-10-26_hruba_replace_strength/hruba_replace_strength_run.txt`"
 
 [[fakt]]
 kod = "I200"
@@ -2959,7 +2959,7 @@ stav = "✖"
 sekce = "I"
 fakt = "Síto měření 4 (osa F do režimu rukopisu, mřížka 0,14 / 0,32 / 0,5 / 0,7 / 0,82 / 0,89; pásma ze čtení RemoteFoxe; planty ve tvaru rukopisu): [kontrola neprošla](archiv/EXPERIMENTY_do_2026-10-29.md#sito-mereni-4-osa-f-do-rezimu-rukopisu-i205); kept set je síto písaře, ne mechanismu"
 cisla = "rámec rukopisu prošel (plant projde, rozházený / slepý / substituční stroj a šum padají u všech 3 rukou, rukopis v pásmech); rámec plantů ne: rozházený 9 z 23, substituce 8 z 23, slepý 3 z 23 projdou; cizí planty se stejným písařem 43,5 % dvojic; s vylosovanými písaři projde plant jen 10 z 23"
-kontrola = "kept set 13 podmínek (M1, M3y, M4, M6, M7, M8, M9e, M9a, M13, M14, M15, M16, M27h) vybraný jen podle úspěšnosti plantů téhož modelu písaře (≥ 95 %), specifita neměřena; vypadly rozlišující M21, M27x, M28, M11, M22, M22cv, M20q/y, M3a; M22 (délka slova) jako brána zahozena (plant ji drží jen v 70 až 85 % losů); bez buněk `inside` × F 0,82 / 0,89 (délka slova analyticky mimo pásmo); lék = kept set i podle specifity; `scripts/sieve_pool.py`, `scripts/sieve_grammar.py`, `scripts/sieve_pool_check_m4.json`, `data/results/2026-10-23_sieve_pool/2026-10-26_sieve_pool_check_m4/sieve_pool_check_m4_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-26_sieve_pool_negative_m4/sieve_pool_negative_m4_run.txt`"
+kontrola = "kept set 13 podmínek (M1, M3y, M4, M6, M7, M8, M9e, M9a, M13, M14, M15, M16, M27h) vybraný jen podle úspěšnosti plantů téhož modelu písaře (≥ 95 %), specifita neměřena; vypadly rozlišující M21, M27x, M28, M11, M22, M22cv, M20q/y, M3a; M22 (délka slova) jako brána zahozena (plant ji drží jen v 70 až 85 % losů); bez buněk `inside` × F 0,82 / 0,89 (délka slova analyticky mimo pásmo); lék = kept set i podle specifity; `scripts/archive/sieve_pool.py`, `scripts/archive/analysis/sieve_grammar.py`, `scripts/archive/sieve_pool_check_m4.json`, `data/results/2026-10-23_sieve_pool/2026-10-26_sieve_pool_check_m4/sieve_pool_check_m4_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-26_sieve_pool_negative_m4/sieve_pool_negative_m4_run.txt`"
 
 [[fakt]]
 kod = "I206"

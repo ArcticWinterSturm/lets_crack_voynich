@@ -6,7 +6,7 @@ datum = 2026-10-12
 datum_zdroj = "git: commit e3166345, který přidal nejstarší soubor"
 rodina = ""
 co = "Jde čtvrtina kola po řádku dopředu?"
-otazka = "Place or state: does the forward drift of the classes E -> EA -> A along the line (scripts/quarter_walk.py) survive a null that keeps the place of every word in its line? Words are exchanged between lines of the same hand only at the same position (counted from the start, positions 1..5, the first word left out; separately from the end, positions -6..-2), 100 draws; the measure is the share of forward steps among the steps where the class changes. If the drift vanishes, the class depends on the place in the line and not on the words written before. Lines of seven words and more, hands 1, 2, 3 and all, label_pages as written, e = the glyph `e` only."
+otazka = "Place or state: does the forward drift of the classes E -> EA -> A along the line (scripts/archive/analysis/quarter_walk.py) survive a null that keeps the place of every word in its line? Words are exchanged between lines of the same hand only at the same position (counted from the start, positions 1..5, the first word left out; separately from the end, positions -6..-2), 100 draws; the measure is the share of forward steps among the steps where the class changes. If the drift vanishes, the class depends on the place in the line and not on the words written before. Lines of seven words and more, hands 1, 2, 3 and all, label_pages as written, e = the glyph `e` only."
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"

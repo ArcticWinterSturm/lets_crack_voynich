@@ -18,7 +18,7 @@ Starý log (vyprávění po nocích a záznamy měření do 13. 10. 2026) je dos
 - 250 řádků, 2 M tahů, lavice `e e`; kontrola prošla 7/7 na bity; zisk stavů nad náhodnými +0,06 (latin, oldczech, frm), +0,12 (ofr), +0,13 (mhg); místo ve slově latin +0,15, ofr +0,24; kontroly +0,26 až +1,50
 - slovník 0,22–0,52, slova `sssiii`, `iiii`, `uuen`; i jeden klíč dá 3,06–3,29 bitu (čistý jazyk 3,0–3,3) → I113: ne; lavice jako `e e` je alternativa (RemoteFox)
 
-### 13. 10. 13:35 · Nový lamač `scripts/lamac.py` a start první vlny (voynich-fa)
+### 13. 10. 13:35 · Nový lamač `scripts/archive/lamac.py` a start první vlny (voynich-fa)
 - lavice a rodina `a` jako znaky, políčko 0–3 písmena, cena za popis klíče (MDL) a za políčko lišící se od společného klíče znaku, omezení per stav (různé řetězce, písmeno nejvýš dvěma znakům, vyhozených do čtvrtiny), skóre bity na znak, vyhození stojí entropii písmene bez kontextu
 - smoke 30 řádků: bez cen lamač našel klíče pod čistým textem a špatné (14 %, 7 %, 13 %, 26 % políček); s cenami kontrola bity 3,40 proti 3,35, zisk +0,17; kritérium kontroly: bity do 0,25 a zisk ≥ 0,1
 - běží: states64 a states144 × ofr, latin, mhg (720 tahů/s na kontrole, x86); position × ofr; checkpointy `data/checkpoints/`, stav `data/lamac_status/`

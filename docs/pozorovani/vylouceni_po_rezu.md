@@ -57,7 +57,7 @@ Rozdělený text se opravdu četl: staré čtenáře přepisu vidí v podobě B 
 
 ## 3. Hesla ve zkratce
 
-Míra je táž jako v páté recenzi (`scripts/core_gain.py` nad `scripts/keyword_cipher.py`): kolik říká jádro slova o jádru dalšího slova. 63 textů (první z každé jazykové skupiny), běžná slova psaná osmi značkami. Šifra se zapsala jako dřív (stejné tabulky, stejná semínka) a pak rozřízla stejnou funkcí jako stroje v `scripts/unglued_machines.py`: kusy rukopisu, slova z vlastního výstupu.
+Míra je táž jako v páté recenzi (`scripts/archive/analysis/core_gain.py` nad `scripts/archive/keyword_cipher.py`): kolik říká jádro slova o jádru dalšího slova. 63 textů (první z každé jazykové skupiny), běžná slova psaná osmi značkami. Šifra se zapsala jako dřív (stejné tabulky, stejná semínka) a pak rozřízla stejnou funkcí jako stroje v `scripts/archive/analysis/unglued_machines.py`: kusy rukopisu, slova z vlastního výstupu.
 
 | co se srovnává | rukopis A / B / ruce 1, 2, 3 | šifra, skutečné pořadí: nejméně / medián | šifra, slova před zápisem zamíchaná: nejméně / medián | textů nejvýš na úrovni B |
 |---|---|---|---|---|

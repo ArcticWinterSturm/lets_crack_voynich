@@ -4,9 +4,9 @@
 [rodina]
 id = "line_start_state"
 datum = 2026-10-22
-title = "série skriptu scripts/line_start_state.py"
+title = "série skriptu scripts/archive/analysis/line_start_state.py"
 description = "The setting of a line from its start: can a reader who opens the book anywhere learn the wheel's setting at the start of a line from the text?"
-zdroj = "série běhů téhož skriptu (scripts/line_start_state.py)"
+zdroj = "série běhů téhož skriptu (scripts/archive/analysis/line_start_state.py)"
 listy = ["2026-10-23_line_start_state_remotefox", "2026-10-23_line_start_state_seeded", "2026-10-23_line_start_state_seeded_remotefox"]
 soubory = ["line_start_state_run.txt"]
 verdikt = "slabé"

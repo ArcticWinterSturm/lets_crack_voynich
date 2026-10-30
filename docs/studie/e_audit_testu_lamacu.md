@@ -30,8 +30,8 @@ Třídy: **A** běží, výstup neprázdný · **B** zasazený signál se vrát�
 
 - **Žádný test nespustí lamač na kontrole a nechce klíč zpět.** Výsledek „kontrola vrací 13 až 15 ze 17 písmen“ (skill, commity 71548582, 7abc7bee) existuje jen z běhů fronty, ne jako test. Chyba z 15. 10. (kvóta zahazování ze všech položek, chybějící prohození) by testy prošla.
 - **Žádný test nechce, aby žíhání zlepšilo start.** `test_tiny_anneal_keeps_the_constraints_and_checkpoints` a `test_tiny_wheel_anneal_runs_and_checkpoints` chtějí `bits < 6`; start z náhodného klíče je 5,3 až 5,4 b (`test_lamac_prehled.py` ř. 26, 588) → projde i žíhání, které nic neudělá.
-- **Triviální assert:** `tests/test_lamac.py:115` `assert d_drop * sc.n > 0 or True` — vždy pravda; cena za zahozený znak se netestuje.
-- **Mrtvé testy:** `tests/test_wheel_programs.py` definuje `test_tables_round_trip_through_the_file` a `test_queue_names_brute_jobs` dvakrát (ř. 66/94, 80/108), sebráno 8 z 10 definic; obsah shodný, nic se neztrácí, jen šum.
+- **Triviální assert:** `tests/archive/test_lamac.py:115` `assert d_drop * sc.n > 0 or True` — vždy pravda; cena za zahozený znak se netestuje.
+- **Mrtvé testy:** `tests/archive/test_wheel_programs.py` definuje `test_tables_round_trip_through_the_file` a `test_queue_names_brute_jobs` dvakrát (ř. 66/94, 80/108), sebráno 8 z 10 definic; obsah shodný, nic se neztrácí, jen šum.
 - **Prahy kontroly v kódu ≠ v dokumentech:**
   - `lamac.py:125` `ok = bs <= control_bits + 0.25 and gain >= 0.1`; podíl zasazených políček (`planted_share`) se jen vypíše. Docstring `lamac_prehled.py:18` slibuje „≥ 15 % zasazených políček“, `piece_verdict` (ř. 651–658) bez `units_right`/`turns_right` dá `key_ok = True`.
   - `lamac_slozeny.py:76` `ok` bez vrácených otočení (vypíše je, nevyžaduje).

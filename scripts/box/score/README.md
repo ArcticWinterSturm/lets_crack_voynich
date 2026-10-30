@@ -16,3 +16,6 @@ print(search_result.fmt(0.1234))                               # 0.123; celé č
 | modul | co | odkud |
 |---|---|---|
 | `search_result` | `SearchResult`, `TOL` (tolerance čtení, stupně), `save`, `fmt` | `geo_readback.py`, doslova |
+| `sigma_bands` | pásma sigma počtu `e` a `i` na slovo po stránkách: `HANDS`, `manuscript_tokens`, `manuscript_sigmas`, `hand_lengths`, `grid_sigmas`, `latin_stream`, `in_band` | `wheel_e_inverse.py` |
+| `page_sigma` | `page_sigma`, `i_item`, `MIN_PAGE_ITEMS` | `f66r_column_e.py` |
+| `piece_verdict` | `piece_verdict` (část žíhacího lamače proti nulám) | `lamac_view.py` |

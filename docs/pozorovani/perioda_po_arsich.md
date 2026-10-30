@@ -30,7 +30,7 @@ Mřížka ale nechá stopu. V každém čtverci leží první slovo textu na dru
 
 ## Co test měří
 
-Míru jsem nevymýšlela, je to ta z `scripts/grille_test.py` a její funkce skript volá:
+Míru jsem nevymýšlela, je to ta z `scripts/archive/analysis/grille_test.py` a její funkce skript volá:
 
 1. Pro každou dvojici slov se spočítá, o kolik častěji stojí druhé slovo jedno až 24 míst za prvním, než by odpovídalo jejich četnostem.
 2. Text se rozdělí na bloky po N slovech. Pro každé místo v bloku se sečte, jak moc k sobě patří slovo na tom místě a slova za ním.

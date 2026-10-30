@@ -4,7 +4,7 @@
 
 *Pozorování, 2. 10. 2026. Zadání RemoteFox: [je slovo řada malých kroužků, z nichž každý má pár poloh](../archiv/EXPERIMENTY_do_2026-10-29.md#je-slovo-rada-malych-krouzku-z-nichz-kazdy-ma-par-poloh)? Měřeno na textu odstavců [rukou 1, 2 a 3](../../PISARI.md) v přepisu `data/ZL3b-n.txt`. Skript `scripts/slot_rings.py`, výpisy `data/results/2026-10-02_slot_rings/slot_rings_run.txt` (deset míst, sousední slova, okraje řádku, f49v) a `data/results/2026-10-02_slot_pieces/slot_pieces_run.txt` (přední a zadní kus). Šifra postavená na výsledku je v `docs/hypotezy_agenti/mechanismus.md`, oddíl M7.*
 
-Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/slot_rings.py` (všechno) nebo s argumentem `pieces` (jen přední a zadní kus).
+Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. python ../scripts/archive/analysis/slot_rings.py` (všechno) nebo s argumentem `pieces` (jen přední a zadní kus).
 
 ## Shrnutí
 

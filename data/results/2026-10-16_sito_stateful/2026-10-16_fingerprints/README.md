@@ -10,8 +10,8 @@ otazka = "For the 200 programs of the sito_check sample, every turning rule of t
 mira = "metrics.measured on the stack \"careful\", both sides in the alphabet of the wheel (canon_alphabet.to_wheel), against the ranges of the ODD pages of B (ranges from odd, q1, q3: metrics.HELD_OUT), book words = words of the odd pages. Control: the even pages fall into them."
 nula = "the same program, rule, unit, key and rewrite on the wheel with every ring's text shuffled among its arcs (lamac_sito.shuffled_wheel); the verdict is gain = inside - null_inside, never the bare count."
 kontrola = "(--control) a planted stateful cipher (PLANT_PROGRAM under PLANT_RULE, unit word) of plain window 1 is the reference (ranges from it and its halves, as sito_check); the sieve runs plain window 2 over the plant program under every rule and the 200 programs under the plant rule: the plant must come first, MARGIN measures ahead and MARGIN over its null; printed beside: its rank by book words over the null (lamac_sito.ranking_key), the plant program among the programs under the plant rule, the plant rule among the rules of the plant program. --plant-program / --plant-rule plant another configuration (static = the stateless control: the harness must find that one). Then the same planted cipher a…"
-skript = "scripts/sito_stateful.py"
-skripty = ["scripts/sito_stateful.py"]
+skript = "scripts/archive/sito_stateful.py"
+skripty = ["scripts/archive/sito_stateful.py"]
 commit = "b1a1ac72"
 verdikt = ""
 vysledek = "nezapsáno"

@@ -10,8 +10,8 @@ otazka = "What does the margin glyph of f49v say about its line? (T5 of mechanis
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
-skript = "scripts/column_f49v.py"
-skripty = ["scripts/column_f49v.py"]
+skript = "scripts/archive/analysis/column_f49v.py"
+skripty = ["scripts/archive/analysis/column_f49v.py"]
 commit = "3c3488a4"
 verdikt = ""
 vysledek = "o obsahu řádku nic měřitelného; řada sama je pevná. Profil koncovek pod stejným znakem 0,537 proti 0,463 (p 0,07), jádra p 0,25, první slovo p 0,62. Řádky f49v začínají na `y`, `d`, `s` ve 12 % (medián stránek ruky 38 %). Se sloučením `f` = `p` a `@192;` = `r` je sloupec řada `p o r y e ɔ` třikrát přesně."

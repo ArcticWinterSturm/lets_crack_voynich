@@ -10,8 +10,8 @@ otazka = "Does the sieve (lamac_sito.py, measures v3: both sides in the alphabet
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
-skript = "scripts/sito_check.py"
-skripty = ["scripts/sito_check.py"]
+skript = "scripts/archive/analysis/sito_check.py"
+skripty = ["scripts/archive/analysis/sito_check.py"]
 commit = "8ed53a97"
 verdikt = "platí"
 vysledek = "síto program pozná; francouzština kolem do tvaru rukopisu nepadne. Neviděný text (reference = šifra P z jiného vzorku ofr): P první z 201, 29/36 proti nule 21, o 7 měr před druhým. Zamíchaná reference: P třetí, žádný program o víc než +5. Rukopis: liché stránky B v rozsazích sudých 36/36; P proti rukopisu 5/36 při nule 9, nejlepší z 200 programů 8/36, zisk nejvýš +3. Výklad: rodina „písmeno = položka, kolo otočené jen na stránku a řádek“ z francouzštiny text tvaru rukopisu v 36 měrách nevyrobí; I122 a I124 tím platí jako „ne“ pro tuhle rodinu, ne pro kolo obecně. · I127: Síto pozná správný program na neviděném textu, ale šifra francouzštiny kolem do rozsahů rukopisu nepadne: zasazený `k2 below proj_below` první z 201, 29/36 proti nule 21, o 7 měr před druhým; proti rukopisu 5/36 při nule 9, nejlepší z 200 programů 8/36, zisk ≤ +3; liché stránky B v rozsazích sudých 36/36 (rodina „písmeno = položka, otočení na stránku/řádek“ nevyrobí z ofr text tvaru rukopisu v 36 měrách; I122 a I124 = ne pro tuhle rodinu; jen ofr, 36 měr otáčení nevidí (I128))"

@@ -57,7 +57,7 @@ Texty skupiny čte `language_model.Language(group, "medieval")` a `f66r_column_l
 | `scripts/period_battery.py` → `ending_typology.py`, `parts_hmm.py`, `bruteforce.py` | všech 88 skupin | `SAMPLE` = 30 000, `CHUNK` = 2 000 |
 | `scripts/archive/analysis/lm_scan.py`, `scripts/archive/analysis/burst_scan.py` | každý text z `period/` | `MINIMUM` = 12 000; `CAP` = 24 000 (`lm_scan`), `WORDS` = 8 000 (`burst_scan`) |
 | `scripts/archive/analysis/extreme_corpora.py` (`languages`) | největší text každé skupiny | `SIZE` = 20 000 slov |
-| `scripts/machine_prism.py` | `SOURCE` = `latin_herbarium_egerton747` | |
+| `scripts/archive/machine_prism.py` | `SOURCE` = `latin_herbarium_egerton747` | |
 | `scripts/archive/analysis/hidden_wheel.py` | `letters_of(name)`: jednotlivé soubory `period/<name>.txt` | |
 
 ## Kontroly
@@ -65,9 +65,9 @@ Texty skupiny čte `language_model.Language(group, "medieval")` a `f66r_column_l
 - `data/controls/esperanto_fundamenta_krestomatio.txt`, `esperanto_sorcxisto_de_oz.txt`: 2 soubory (120 120 a 34 721 slov); žádný skript v `scripts/` je dnes nečte, zmiňuje je jen `docs/archiv/EXPERIMENTY_do_2026-10-29.md`.
 - `data/controls/magic/`: 12 textů (`arsnotoria_*`, `enochian_*`, `magicnames_*`, `starnames_*`, `voces_*`), manifest [MANIFEST_magic](data/controls/magic/MANIFEST_magic.md); čte je `scripts/archive/analysis/small_texts.py` (`WORDS` = 2 000, text kratší se vynechá).
 - `data/gibberish/`: 38 textů `Gibberish - D*_NN.txt` (lidský gibberish, Gaskell a Bowern 2022) + `gib.zip`; čte je `scripts/archive/analysis/human_randomness.py`.
-- `data/naibbe/`: 15 souborů z repozitáře šifry Naibbe (kód, šifrované a otevřené příklady, tabulky `references/naibbe_tables.csv`), původ v [ZDROJ](data/naibbe/ZDROJ.md); čte je `scripts/naibbe_tests.py` (`SOURCE` = `naibbe`).
+- `data/naibbe/`: 15 souborů z repozitáře šifry Naibbe (kód, šifrované a otevřené příklady, tabulky `references/naibbe_tables.csv`), původ v [ZDROJ](data/naibbe/ZDROJ.md); čte je `scripts/archive/analysis/naibbe_tests.py` (`SOURCE` = `naibbe`).
 - `data/extreme/`: výstupy `scripts/archive/analysis/extreme_corpora.py` a `scripts/archive/analysis/machines_rerank.py` (`earn.jsonl`, `glued.jsonl`, `selfsync.jsonl`, 3 výpisy), ne vstupní texty; čtyři kontrolní texty z B vznikají v běhu: znaky zamíchané uvnitř slov, znaky rozdané přes text, řetěz řádu 1, řetěz řádu 2.
-- Zamíchané nuly: `language_model.shuffled` a `language_model.threshold`, `Language.control(n, rng)` (výřez z posledního desetiny textu jazyka); vlastní `shuffled` mají mj. `scripts/endings.py`, `scripts/grille_test.py`, `scripts/archive/analysis/fixed_offset.py`, `scripts/archive/f57v_wheel.py`.
+- Zamíchané nuly: `language_model.shuffled` a `language_model.threshold`, `Language.control(n, rng)` (výřez z posledního desetiny textu jazyka); vlastní `shuffled` mají mj. `scripts/endings.py`, `scripts/archive/analysis/grille_test.py`, `scripts/archive/analysis/fixed_offset.py`, `scripts/archive/f57v_wheel.py`.
 
 ## Co v datech chybí nebo je slabé
 

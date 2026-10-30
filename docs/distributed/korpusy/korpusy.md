@@ -118,7 +118,7 @@ Návrh RemoteFox z 6. 10. 2026 ([spis teorie kola](../../pozorovani/bucket_korpu
 
 ## Rozdělený do konce (jen studie)
 
-Horní mez: každé slovo mimo vzorec se rozdělí na slova vzorce, na nejméně kusů, při shodě na ty častější (pravidlo ze `scripts/words_once.py`, test hlídá, že dává do slova totéž).
+Horní mez: každé slovo mimo vzorec se rozdělí na slova vzorce, na nejméně kusů, při shodě na ty častější (pravidlo ze `scripts/archive/analysis/words_once.py`, test hlídá, že dává do slova totéž).
 
 - **Kolik:** 10 668 slov; v textu odstavců všech 8 700 slov mimo vzorec.
 - **Kontrola řezu:** slepená sousední slova vzorce vrátí po dvou správně v 93,7 %, po třech v 88,4 %.

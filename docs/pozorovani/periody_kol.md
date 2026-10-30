@@ -2,13 +2,13 @@
 
 > !! **Kolo v textu vidět není.** V žádné ruce, v žádné části slova (přední kus, počet `e`, zadní kus) a v žádné skupině (slova, první slova řádků, řádky se stejným písmenem, archy) nevyšla perioda od 2 do 40: nejvyšší skóre je 4,1 při prahu 5 a kontroly bez kola dávají až 4,5. Test by přitom našel kolo krokované po slově nebo po řádku, které působí aspoň na polovinu slov, s P = 4, 6, 12 i 17 pokaždé a dvě kola naráz taky; kolo krokované po archu nebo jen na řádcích s jedním písmenem test neuvidí, na to je v rukopisu málo kroků.
 
-*Pozorování, 3. 10. 2026. Otázka RemoteFox: kolo, které se pootočí o krok po každém slově, po řádku nebo po archu, nechá v textu periodu; je v rukopisu vidět? Skript `scripts/wheel_periods.py`, výpis `data/results/2026-10-03_wheel_periods/wheel_periods_run.txt`. Měřeno na textu odstavců [rukou 1, 2 a 3](../../PISARI.md) v přepisu `data/ZL3b-n.txt`; slovo rozdělené na přední kus, počet `e` a zadní kus jako v `docs/pozorovani/krouzky.md`. Test navazuje na [test periody u otočné mřížky](../hypotezy_agenti/mechanismus.md#test-periody-jde-mrizka-poznat) (`docs/hypotezy_agenti/mechanismus.md`, skupina (f)).*
+*Pozorování, 3. 10. 2026. Otázka RemoteFox: kolo, které se pootočí o krok po každém slově, po řádku nebo po archu, nechá v textu periodu; je v rukopisu vidět? Skript `scripts/archive/analysis/wheel_periods.py`, výpis `data/results/2026-10-03_wheel_periods/wheel_periods_run.txt`. Měřeno na textu odstavců [rukou 1, 2 a 3](../../PISARI.md) v přepisu `data/ZL3b-n.txt`; slovo rozdělené na přední kus, počet `e` a zadní kus jako v `docs/pozorovani/krouzky.md`. Test navazuje na [test periody u otočné mřížky](../hypotezy_agenti/mechanismus.md#test-periody-jde-mrizka-poznat) (`docs/hypotezy_agenti/mechanismus.md`, skupina (f)).*
 
 ## Jak se hledá
 
 Kolo s P polohami, které se po každém slově (řádku, archu) pootočí o krok, je po P krocích zpátky. Slovo na místě t a slovo na místě t + P se tedy píšou ze stejné polohy kola. Posčítám, co padne na stejné místo kola: pro každý posun L spočítám, jak často má slovo na místě t stejný kus jako slovo o L dál. Při správném počtu poloh svítí posuny P, 2P, 3P, při ostatních se nic nezvedne.
 
-**Řady.** Pro ruce 1, 2 a 3 zvlášť, z textu odstavců. Slovo se rozdělí na přední kus, počet `e` a zadní kus (`cut` ve `scripts/slot_rings.py`; slova, která do vzorce nepadnou, asi čtvrtina, se vynechají, ale drží místo). Z toho vzniknou řady:
+**Řady.** Pro ruce 1, 2 a 3 zvlášť, z textu odstavců. Slovo se rozdělí na přední kus, počet `e` a zadní kus (`cut` ve `scripts/archive/analysis/slot_rings.py`; slova, která do vzorce nepadnou, asi čtvrtina, se vynechají, ale drží místo). Z toho vzniknou řady:
 
 - **slova:** každé slovo v pořadí čtení (kolo krokované po slově);
 - **řádky:** jen první slovo každého řádku, řádek po řádku (kolo krokované po řádku);
@@ -23,9 +23,9 @@ Kolo s P polohami, které se po každém slově (řádku, archu) pootočí o kro
 2. *Spektrum.* Každá hodnota nad 2 % (nejvýš dvanáct) jako řada 0 a 1, periodogram (`numpy.fft`) po kusech archu do 512 slov, průměr přes hodnoty a kusy, proti zamíchanému textu. Skóre P je výkon na 1/P, 2/P a 3/P. Jen pro řadu slov; řady řádků a písmen jsou na to krátké.
 3. *Kruh.* Jako test T6 v `docs/hypotezy_agenti/mechanismus.md`, jen na sousedních slovech: osm nejčastějších hodnot kusu, všech 5 040 kruhových pořadí, vybrat to, ve kterém sousední slova nejčastěji jdou o jedno nebo dvě místa dál, na každém druhém archu, a změřit na ostatních. Je to na kolo, které se neposouvá pevně, ale podle obsahu.
 
-**Nález** je, když nejvyšší skóre přes P od 2 do 40 stojí na správném P a je aspoň 5. Práh je nad vším, co daly kontroly bez kola (oddíl níž). Je to stejná stavba jako u mřížky (`scripts/grille_test.py`), jen místo vazby sousedů se počítá shoda a P je malé.
+**Nález** je, když nejvyšší skóre přes P od 2 do 40 stojí na správném P a je aspoň 5. Práh je nad vším, co daly kontroly bez kola (oddíl níž). Je to stejná stavba jako u mřížky (`scripts/archive/analysis/grille_test.py`), jen místo vazby sousedů se počítá shoda a P je malé.
 
-**Zasazené kolo.** Do textu ruky (nebo do srovnávacího textu zapsaného šifrou „slabiky, dva kotouče“ z `scripts/cipher_family.py`, řádky po 10 slovech, archy po 300 slovech) se vloží kolo: zadní kus slova se posune o tolik míst po kotouči sedmnácti nejčastějších zadních kusů, kolik ukazuje kolo; kolo má P poloh a pootočí se o krok po každém slově, po řádku, po archu, nebo po řádku začínajícím nejčastějším písmenem ruky. Slabší kolo působí jen na část slov (polovinu, čtvrtinu, desetinu); ostatní zůstanou, jak jsou. Šest srovnávacích textů a tři ruce, každý dvakrát s jinou výchozí polohou kola.
+**Zasazené kolo.** Do textu ruky (nebo do srovnávacího textu zapsaného šifrou „slabiky, dva kotouče“ z `scripts/archive/cipher_family.py`, řádky po 10 slovech, archy po 300 slovech) se vloží kolo: zadní kus slova se posune o tolik míst po kotouči sedmnácti nejčastějších zadních kusů, kolik ukazuje kolo; kolo má P poloh a pootočí se o krok po každém slově, po řádku, po archu, nebo po řádku začínajícím nejčastějším písmenem ruky. Slabší kolo působí jen na část slov (polovinu, čtvrtinu, desetinu); ostatní zůstanou, jak jsou. Šest srovnávacích textů a tři ruce, každý dvakrát s jinou výchozí polohou kola.
 
 ## Kontroly bez kola
 

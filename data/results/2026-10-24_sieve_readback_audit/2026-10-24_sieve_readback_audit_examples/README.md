@@ -10,8 +10,8 @@ otazka = "where does the ambiguity amb2 come from, letter by letter, on real cut
 mira = "amb2 sieve_axes as it is (L = 2 units at the true cut, letters per cell counted). amb2let the same survivors, ambiguous only when they hold more than one LETTER (seg is not). wordamb whole word: every cut of the cipher word into codebook pieces (contexts as amb2: the true context of the n-th piece, generous as amb2); the share of letters in words whose cuts give more than one letter string. lmcer a reader with the language: per line, a beam (BEAM) over the letter strings of every word's cuts, scored by a letter trigram of the text's language (trained on the language's words, the letters run on without spaces, as the plain stream does); the share of letters of the best reading that differ fr…"
 nula = "nezapsáno"
 kontrola = "the plants of sieve_pool.plants() must pass the new measure (all 29, the lossy ones are printed), the garbled machine of sieve_pool (every cell a fixed random string over o, l, d) and a blind machine (every cell writes the same piece at every turn) must fail."
-skript = "scripts/sieve_readback_audit.py"
-skripty = ["scripts/sieve_readback_audit.py"]
+skript = "scripts/archive/analysis/sieve_readback_audit.py"
+skripty = ["scripts/archive/analysis/sieve_readback_audit.py"]
 commit = "9f1e2b8c"
 verdikt = ""
 vysledek = "nezapsáno"

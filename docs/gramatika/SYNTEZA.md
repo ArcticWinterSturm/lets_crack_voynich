@@ -302,7 +302,7 @@ Tři z navržených testů jsou spočítané (`scripts/archive/analysis/grammar_
 - **T3** už v projektu byl: návaznost slov na jádrech bez začátků a koncovek je 0,001 (řádek F2).
 - **Nový test:** kdyby slova s vysokým znakem byla jména, měla by se držet stránek jako obsahová slova. V mediánu se všechny třídy rozkládají stejně (0,93, 0,90, 0,93). Test by ale poznal jen to, kdyby se stránek držela aspoň třetina slov třídy.
 
-- **T4, koncovka a druh slova** (`scripts/grammar_tests2.py`, řádek P12). Slova se stejnou koncovkou mají podobné okolí hlavně vpravo, což je šev; skutečné jazyky to mají obráceně. V podobě B zbývá vlevo malý signál a je to ozvěna téže koncovky u sousedů (`-edy` po `-edy`). Koncovka slovo do třídy neřadí.
+- **T4, koncovka a druh slova** (`scripts/archive/analysis/grammar_tests2.py`, řádek P12). Slova se stejnou koncovkou mají podobné okolí hlavně vpravo, což je šev; skutečné jazyky to mají obráceně. V podobě B zbývá vlevo malý signál a je to ozvěna téže koncovky u sousedů (`-edy` po `-edy`). Koncovka slovo do třídy neřadí.
 - **T5, `d` jako jedna vrstva** (řádek P13). V silné podobě padla. Součet volného `d` a přilepeného `-od…`/`-ed…` na stránce roste od čisté A po čistou B skoro dvakrát, takže `-edy` v B není přilepené `daiin` z A, ale z větší části nová koncovka. Uvnitř A se volné `d` za `-od…` mění při stejném součtu; tam domněnka drží.
 - **T6, slovo jednoho hesla v receptech** (řádek P14). Nepotvrdilo se: slov vázaných na odstavec je stejně jako v zamíchaném textu. Latinský herbář a lékařský spis je mají výrazně. Test by viděl, kdyby vlastní slovo měla čtvrtina odstavců a víc.
 

@@ -45,7 +45,7 @@ Kolo, které se během psaní neotáčí, z jazyka text rukopisu nevyrobí, ani 
 
 ## Soubory a kódy
 
-- Scripty: `scripts/lamac_sito.py` (`--plant`, `--homophones`, `--choose`), `scripts/sito_check.py`, `scripts/canon_alphabet.py`, `scripts/wheel_programs.py`, `scripts/archive/analysis/sito_lavice_check.py`.
+- Scripty: `scripts/archive/lamac_sito.py` (`--plant`, `--homophones`, `--choose`), `scripts/archive/analysis/sito_check.py`, `scripts/canon_alphabet.py`, `scripts/archive/wheel_programs.py`, `scripts/archive/analysis/sito_lavice_check.py`.
 - Výpisy: `data/results/2026-10-15_lamac_sito/2026-10-15_lamac_sito_summary/lamac_sito_summary_run.txt`, `data/results/2026-10-15_lamac_sito/2026-10-15_lamac_sito_plant/lamac_sito_plant_run.txt`, `data/results/2026-10-16_sito/2026-10-16_sito_check/sito_check_run.txt`, `data/results/2026-10-16_sito/2026-10-16_sito_lavice_check/sito_lavice_check_run.txt`.
 - FAKTA: I122, I127 v [tabulkách měření](../../FAKTA.md).
 - Zápisy: [síto programů](../../archiv/EXPERIMENTY_do_2026-10-29.md#sito-programu-kola-sifruj-a-zmer-i122-bezi), [kontrola na neviděném textu](../../archiv/EXPERIMENTY_do_2026-10-29.md#kontrola-sita-na-nevidenem-textu-a-proti-rukopisu-i127), [audit kontrol](../../studie/e_audit_testu_lamacu.md).

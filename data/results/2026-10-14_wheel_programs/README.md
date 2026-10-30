@@ -10,8 +10,8 @@ otazka = "Brute force over PROCEDURES on the wheel of f57v (RemoteFox, 14 Oct 20
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "nezapsáno"
-skript = "scripts/wheel_programs.py"
-skripty = ["scripts/wheel_programs.py"]
+skript = "scripts/archive/wheel_programs.py"
+skripty = ["scripts/archive/wheel_programs.py"]
 commit = "aef81825"
 verdikt = "ne"
 vysledek = "ne. Program = písmeno na kruhu 1 až 4, až dva tahy (pod, nad, naproti, o čtvrtinu, zrcadlově, vedle, dvojník), opis (celá položka, půlka, znak, průmět na sousední prstenec), případně druhá cesta sloučená; 384 564 programů dává 111 859 různých tabulek. Prožíháno 3 909 (všech 1 031 jednoduchých cest, dvojice s krytím aspoň 40 %), nula = tentýž program na kole se zpřeházeným textem položek. Nad čtením bez kola kladných 0 z 3 909; nad nulou medián −0,02. Stroj podle stránky teorie (`lamac_teorie.py`, 6 stránek) a řada → řada se stránkou + řádkem: kde kontrola prošla, čte kolo o 0,9 až 1,4 bitu hůř než bez kola."

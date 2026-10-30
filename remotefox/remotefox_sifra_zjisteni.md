@@ -200,7 +200,7 @@ Nerozhodnuto po testu síly hrubé síly (I199): kolo otočené jednou na strán
 Návrhy zvenku, Kralyk, 3. 10. (`docs/hypotezy_agenti/kralyk.md`):
 
 - **Řídká šifra s pevným odstupem:** řetěz od začátku odstavce najde zasazenou 14 ze 14, rukopis žádný ze sedmi rysů; opis od řádku výš 15 až 16 buněk z 54 proti 0 (`scripts/archive/analysis/kralyk_tests.py`). Otevřený zůstává přeskok podle celého slova.
-- **Naibbe s volbou opisovanou od sousedů:** trefí návaznost, jádra (47 %) a slovník (3 203), ne šev (0,005 proti 0,245) ani slova jednou (41 % proti 65 %). Rukopis čtený Greshkovými tabulkami +0,012 bitu, skutečná šifra +0,588 (`scripts/naibbe_tests.py`).
+- **Naibbe s volbou opisovanou od sousedů:** trefí návaznost, jádra (47 %) a slovník (3 203), ne šev (0,005 proti 0,245) ani slova jednou (41 % proti 65 %). Rukopis čtený Greshkovými tabulkami +0,012 bitu, skutečná šifra +0,588 (`scripts/archive/analysis/naibbe_tests.py`).
 
 ## Slabé, přepočítává se
 

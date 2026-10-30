@@ -15,7 +15,7 @@ Co lamače měří a co vyšlo, je na stránce [Bruteforcer](bruteforcer.md); ta
 
 ## Čtení rukopisu
 
-Kanon je [Abeceda](../../remotefox/remotefox_abeceda.md); kód je jedna sdílená knihovna, `scripts/canon_alphabet.py` (`unit_readings`), a `scripts/fingerprints.py` (`readings`, abeceda jednotek). Rukopis se čte ze souboru `data/ZL3b-n.txt`, jak ho čte `scripts/label_pages.py`, ne přes sloučení v korpusu.
+Kanon je [Abeceda](../../remotefox/remotefox_abeceda.md); kód je jedna sdílená knihovna, `scripts/canon_alphabet.py` (`unit_readings`), a `scripts/archive/fingerprints.py` (`readings`, abeceda jednotek). Rukopis se čte ze souboru `data/ZL3b-n.txt`, jak ho čte `scripts/label_pages.py`, ne přes sloučení v korpusu.
 
 - **Jednotky slova:** rodina `a` (`ain`, `aiin`, `air`, `ar`, `al`, `am` …) je jedna jednotka, jak je psána; jiný běh `i` je `i`.
 - **Lavice:** `ch` = `e e`; znak vepsaný do lavice (`ckh`, `cth`, `cph`, `cfh`) = `e` + znak + `e` ve všech třech pořadích; `sh` = lavice s `s`, `r` nebo `d` (devět čtení).
@@ -27,7 +27,7 @@ Kusy, které píše kolo, jdou týmž převodem. Lamač, síto nebo měření, k
 
 ## Gramatika strojů
 
-Stroj je program kola a pravidlo otočení (`scripts/sieve_grammar.py`, s osami `scripts/sieve_axes.py`):
+Stroj je program kola a pravidlo otočení (`scripts/archive/analysis/sieve_grammar.py`, s osami `scripts/archive/sieve_axes.py`):
 
 | díl | co volí | kolik |
 |---|---|---|
@@ -51,11 +51,11 @@ Osy teorií (A vstup stavu až L směr obcházení a start) a pravidlo „co ře
 
 Rodina = jedna představa o tom, jak se kolem šifruje, s nástrojem a kontrolou. Rejstřík je `docs/distributed/rodiny/rodiny.toml`: vzor jména úlohy, stránka, stav, a pole `remotefox` (co k mechanismu řekl RemoteFox, s datem) a `agent` (co doplnil agent nebo vynutil kód: osa hledání, ne pevná volba). Přehled poolu bere rodinu podle první shody vzoru; úlohu, kterou žádný vzor nezná, ukáže nahoře. Prefix řádku úlohy (`hruba:`, `sieve_pool:`, `kostra_p2v4:` …) určuje script, který úlohu pustí. Stránky a verdikty jsou v [rodinách pokusů](rodiny/README.md). Dnes běží nebo stojí na řadě:
 
-- **[Hrubá síla po programech](rodiny/hruba_sila.md)** (`scripts/lamac_hruba.py`): každý program kola dá tabulku kusů, rukopis se do ní rozseká a klíč (položka → písmeno) se žíhá pod trigramy jazyka, v devíti dobových jazycích; v poolu po střípcích programů. Skóre s3c: zisk na napsaný kus proti nule, která kusy programu přeskupí do buněk se stejným obsazením, průměr přes pět losů; program, u kterého se nula od vlastního rozdělení nedostane dál, je neměřitelný. Skóre s2 částečnou šifru nevidí (I140), s3b má hlučnou nulu z jednoho losu. Každý záznam nese i vazbu slovo → slovo (pole `wl_*`: přebytek vzájemné informace sousedních slov v řádku nad přeházením pro celá slova, vnitřek, jádro, délku a 20 nejčastějších, jeho z, rozmanitost slov a třída `degenerate` / `garbage` / `language` / `none` proti pásmu dobových jazyků téhož tvaru); pořadí programů pole nemění. Při vyzvednutí výsledků se hlídá, jestli se nějaké čtení dostalo mimo `degenerate` (zatím vždy artefakt, ne čtení).
-- **[Síto strojů](rodiny/sito_stroju.md)** (`scripts/sieve_pool.py`): stroje z gramatiky se všemi osami, které nemůžou napsat text s vlastnostmi rukopisu, hrubá síla nemusí zkoušet. Patro 1 bez klíče a textu na programu, čtení zpět (čtenář s kolem, klíčem a nastavením musí text rozsekat jednoznačně, `scripts/sieve_readback.py`), patra 2 a 3 na vygenerovaném textu proti pásmu rukopisu po rukách. Podmínky M1 až M28 měří `scripts/sieve_targets.py` v hrubé abecedě, ve které alternativy kanonu splynou, s tolerancí z rozdílu sudých a lichých stránek; kontrola nechala 13 (I168). V poolu po stovkách jader na úlohu: napřed řez jen nad stroji, které jde přečíst zpět, za ním doplněk nad ostatními. Cíle síta jedou s balíkem kódu jako `scripts/sieve_targets.json`.
+- **[Hrubá síla po programech](rodiny/hruba_sila.md)** (`scripts/archive/lamac_hruba.py`): každý program kola dá tabulku kusů, rukopis se do ní rozseká a klíč (položka → písmeno) se žíhá pod trigramy jazyka, v devíti dobových jazycích; v poolu po střípcích programů. Skóre s3c: zisk na napsaný kus proti nule, která kusy programu přeskupí do buněk se stejným obsazením, průměr přes pět losů; program, u kterého se nula od vlastního rozdělení nedostane dál, je neměřitelný. Skóre s2 částečnou šifru nevidí (I140), s3b má hlučnou nulu z jednoho losu. Každý záznam nese i vazbu slovo → slovo (pole `wl_*`: přebytek vzájemné informace sousedních slov v řádku nad přeházením pro celá slova, vnitřek, jádro, délku a 20 nejčastějších, jeho z, rozmanitost slov a třída `degenerate` / `garbage` / `language` / `none` proti pásmu dobových jazyků téhož tvaru); pořadí programů pole nemění. Při vyzvednutí výsledků se hlídá, jestli se nějaké čtení dostalo mimo `degenerate` (zatím vždy artefakt, ne čtení).
+- **[Síto strojů](rodiny/sito_stroju.md)** (`scripts/archive/sieve_pool.py`): stroje z gramatiky se všemi osami, které nemůžou napsat text s vlastnostmi rukopisu, hrubá síla nemusí zkoušet. Patro 1 bez klíče a textu na programu, čtení zpět (čtenář s kolem, klíčem a nastavením musí text rozsekat jednoznačně, `scripts/archive/analysis/sieve_readback.py`), patra 2 a 3 na vygenerovaném textu proti pásmu rukopisu po rukách. Podmínky M1 až M28 měří `scripts/archive/analysis/sieve_targets.py` v hrubé abecedě, ve které alternativy kanonu splynou, s tolerancí z rozdílu sudých a lichých stránek; kontrola nechala 13 (I168). V poolu po stovkách jader na úlohu: napřed řez jen nad stroji, které jde přečíst zpět, za ním doplněk nad ostatními. Cíle síta jedou s balíkem kódu jako `scripts/archive/sieve_targets.json`.
 - **[Kostra kola se stavem](rodiny/kostra.md)** (`scripts/kostra_*.py`): jeden postup z dílů kola pro celou knihu, mění se jen nastavení; patra od nejlevnějšího, patro 4 je nápis latinkou na f66r (Rosetta).
-- **[Měkký solver](rodiny/solver.md)** (`scripts/solver_kolo.py`, `scripts/archive/solver_kolo_motion.py`): HMM s polohou na kole pod každým slovem a pohybem mezi slovy.
-- **Lamač klíče podle stavu** (`scripts/lamac.py`, ze 13. 10.): klíč znak → písmena pro každý stav zařízení; čte znaky jako glyfy přepisu, ne v kanonu, takže dnes do poolu nejde.
+- **[Měkký solver](rodiny/solver.md)** (`scripts/archive/solver_kolo.py`, `scripts/archive/solver_kolo_motion.py`): HMM s polohou na kole pod každým slovem a pohybem mezi slovy.
+- **Lamač klíče podle stavu** (`scripts/archive/lamac.py`, ze 13. 10.): klíč znak → písmena pro každý stav zařízení; čte znaky jako glyfy přepisu, ne v kanonu, takže dnes do poolu nejde.
 
 Do poolu se rodina dostane přes [`try`](#rychla-zkouska-try) (kontrolní běh a změření času kusu) a job soubor `data/<rodina>_jobs.txt`; zařazuje controller po nasazení kódu.
 
@@ -208,10 +208,10 @@ Všechno z adresáře `data/`, před příkazem `PYTHONPATH=../scripts` a Python
 
 | krok | příkaz | co vznikne |
 |---|---|---|
-| cíle síta (podmínky M1 až M28) | `../scripts/sieve_targets.py` (`--add M28 …` jen nové) | `scripts/sieve_targets.json`, jede s balíkem kódu na stroje |
-| kontrola síta v poolu | `try ../scripts/sieve_pool.py check --plants 0:5`, pak `sieve_pool.py check-summary try/…` | `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`, `scripts/sieve_pool_check.json` |
-| úlohy síta | `../scripts/sieve_pool.py jobs --space l2 --cores-per-job 100` | job soubor; souhrn `sieve_pool.py summary` |
-| kontrola hrubé síly | `try ../scripts/lamac_hruba.py … --plant "<program>" --plant-shape manuscript --plant-foreign 0.8 --plant-foreign-mode insert --plant-errors 0.04` | výpis s FOUND / close / MISSED a rankem plantu |
+| cíle síta (podmínky M1 až M28) | `../scripts/archive/analysis/sieve_targets.py` (`--add M28 …` jen nové) | `scripts/archive/sieve_targets.json`, jede s balíkem kódu na stroje |
+| kontrola síta v poolu | `try ../scripts/archive/sieve_pool.py check --plants 0:5`, pak `sieve_pool.py check-summary try/…` | `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`, `scripts/archive/sieve_pool_check.json` |
+| úlohy síta | `../scripts/archive/sieve_pool.py jobs --space l2 --cores-per-job 100` | job soubor; souhrn `sieve_pool.py summary` |
+| kontrola hrubé síly | `try ../scripts/archive/lamac_hruba.py … --plant "<program>" --plant-shape manuscript --plant-foreign 0.8 --plant-foreign-mode insert --plant-errors 0.04` | výpis s FOUND / close / MISSED a rankem plantu |
 | vazba slovo → slovo | `../scripts/archive/analysis/word_link_check.py` | kontrola, rukopis a zpětné čtení |
 | postavit korpus | `../scripts/corpus.py build` | `data/corpus/tokens.tsv` |
 | slovník po vrstvách | `../scripts/corpus.py table` | `data/corpus/table_run.txt` |
@@ -229,10 +229,10 @@ Všechno z adresáře `data/`, před příkazem `PYTHONPATH=../scripts` a Python
 
 - **Nová rodina úloh:** řádek v `docs/distributed/rodiny/rodiny.toml` s poli `remotefox` (co k mechanismu řekl on, s datem) a `agent` (co doplnil agent nebo kód: osa, ne pevná volba), prefix programu v `lamac_queue.SCRIPTS`, vzorek jména do testu přehledu; čtení přes `canon_alphabet`; kontrola se zasazeným textem; kusy do hodiny; data úlohy jako `scripts/<jméno>.json`, čtená přes `lamac.bundle_file`.
 - **Nová teorie:** řádek v `docs/teorie/teorie.toml` (kdo, stav, verdikt, kódy FAKTA, osy).
-- **Nová podmínka síta:** řádek v `CONDITIONS` ve `scripts/sieve_targets.py`, `--add` ji dopočítá bez změny starých cílů; do síta až po kontrole, kterou projdou zasazené stroje v ≥ 95 %.
+- **Nová podmínka síta:** řádek v `CONDITIONS` ve `scripts/archive/analysis/sieve_targets.py`, `--add` ji dopočítá bez změny starých cílů; do síta až po kontrole, kterou projdou zasazené stroje v ≥ 95 %.
 - **Nová úprava textu:** nový sloupec a vrstva v `scripts/corpus.py`, s kontrolou na textu se známou odpovědí. Pak ji zapsat do `STUDIED` v `scripts/metrics.py`, pustit `tables` a `extreme_corpora.py earn`. Do `STACKS` (a tím ke strojům i k cílům síta) patří, až když v ní míry poznají rukopis od jeho zamíchaných znaků.
 - **Nová míra popisu:** řádek do funkce `measured` v `scripts/metrics.py` a český název do `MEASURES`.
-- **Nový stroj popisu:** zápis do seznamu `MACHINES` v `scripts/unglued_machines.py`; stačí funkce, která vrátí text jako odstavce řádků slov.
+- **Nový stroj popisu:** zápis do seznamu `MACHINES` v `scripts/archive/analysis/unglued_machines.py`; stačí funkce, která vrátí text jako odstavce řádků slov.
 - **Nové srovnání:** `metrics.source_of(název, text, podoba)` pro oba texty a `metrics.similar(reference, text, podoba)`.
 
 ## Co v systému zatím není

@@ -203,7 +203,7 @@ Co je nové, ale slabší, než tu stálo: **slitý tvar není slovo s vlastní 
 
 - `scripts/archive/analysis/grammar_tests.py`, funkce `spread` (T7): podmínka `elif not core` nikdy neplatí, protože `word_parts.parts` vrací pro prázdné jádro `"-"`. Třída „no core“ se nikdy nevypíše a slova bez jádra padají do „the rest“. Verdikt P11 to nemění (tři vypsané třídy vyšly stejně), ale třída D a P v testu chybí.
 - `docs/FAKTA.md` P12 uvádí „vazba koncovka → koncovka předchozího slova B asi 35 tisícin“. Skript dává 278 proti 224, tedy 54 (sloupec „prev ending | start“). Jedno z čísel je z jiného běhu nebo jiného sloupce; stálo by za to srovnat.
-- `scripts/archive/analysis/class_seam.py` a `scripts/unglued.py` (`depth`) volají `order_beyond_seam.respace`, který mezery přepíše podle hlasování okolních znaků. Na rozděleném textu to řez zčásti zruší; `unglued.py` to ví a obchází, `class_seam.py` ne.
+- `scripts/archive/analysis/class_seam.py` a `scripts/archive/unglued.py` (`depth`) volají `order_beyond_seam.respace`, který mezery přepíše podle hlasování okolních znaků. Na rozděleném textu to řez zčásti zruší; `unglued.py` to ví a obchází, `class_seam.py` ne.
 - `scripts/archive/analysis/parallels.py` není chybně, ale je slepý ke slitým slovům (viz výš); věta „opisování s obměnou to není“ v `PARALELY.md` na tom nestojí, stojí na zasazených okopírovaných řadách.
 
 ## Navržené změny vět

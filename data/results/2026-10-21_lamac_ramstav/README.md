@@ -4,9 +4,9 @@
 [rodina]
 id = "lamac_ramstav"
 datum = 2026-10-21
-title = "série skriptu scripts/lamac_ramstav.py"
+title = "série skriptu scripts/archive/lamac_ramstav.py"
 description = "The frame is the state, the core the content (21 Oct 2026)."
-zdroj = "série běhů téhož skriptu (scripts/lamac_ramstav.py)"
+zdroj = "série běhů téhož skriptu (scripts/archive/lamac_ramstav.py)"
 listy = ["2026-10-21_lamac_ramstav_cap1_castilian", "2026-10-21_lamac_ramstav_cap1_latin", "2026-10-21_lamac_ramstav_check", "2026-10-21_lamac_ramstav_tries", "2026-10-25_lamac_ramstav_shift_control", "2026-10-26_lamac_ramstav_fixed_control", "2026-10-26_lamac_ramstav_shift"]
 soubory = ["lamac_ramstav_jobs.txt"]
 verdikt = ""

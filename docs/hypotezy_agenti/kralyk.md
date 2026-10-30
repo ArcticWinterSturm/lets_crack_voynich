@@ -38,7 +38,7 @@ Stav 3. 10. 2026 večer, všech šest navržených testů spočítáno. Podrobn�
 - Nuly ve vzdálenosti slov, návaznosti a lokalitě o řídké šifře s vatou bez opisu nic neříkají: řetěz sám je pro ně neviditelný. V tom měl kralyk pravdu.
 - Zbývá: přeskok podle celého slova (test pevného odstupu na něj nemá sílu), stálý přeskok stejný pro všechna slova, kombinace rysů, řetěz, který nezačíná prvním slovem odstavce.
 
-Skripty a výpisy: `scripts/naibbe_tests.py`, `data/results/2026-10-03_naibbe_tests/naibbe_tests_run.txt`, `scripts/archive/analysis/fixed_offset.py`, `data/results/2026-10-03_fixed_offset/fixed_offset_run.txt`, `scripts/archive/analysis/kralyk_tests.py`, `data/results/2026-10-03_kralyk_tests/kralyk_tests_run.txt`.
+Skripty a výpisy: `scripts/archive/analysis/naibbe_tests.py`, `data/results/2026-10-03_naibbe_tests/naibbe_tests_run.txt`, `scripts/archive/analysis/fixed_offset.py`, `data/results/2026-10-03_fixed_offset/fixed_offset_run.txt`, `scripts/archive/analysis/kralyk_tests.py`, `data/results/2026-10-03_kralyk_tests/kralyk_tests_run.txt`.
 
 ## O čem je zbytek dokumentu
 
@@ -148,7 +148,7 @@ Kde si nejsem čtením jistá: návrh neříká, jestli se volba tabulky u dvoji
 - **Vazba znaků přes hranici slov a kolik jí zmizí zamícháním** (D1, D10, E1).
 - **Návaznost slov nad zamíchaný řádek** (F1) a **opakované řady tří až šesti slov** (F18).
 - **Index opisu po místech slova** (část B, krok 1). Devět dvojic částí slova na vzdálenost 1 až 4: jediná vazba vede z koncovky do začátku dalšího slova, všechno ostatní v šumu (F17); totéž místo slova u sousedů nejvýš 0,040 bitu (A15). Vodorovně tedy žádné místo slova „opisované“ není; výsledek kroku 1 je z větší části znám a je záporný.
-- **Hledání tříd, jejichž sled vypadá jako písmena** (část B, krok 2), několikrát a jinou cestou. Hledání 20 tříd proti nule se zachovaným švem: kontrola neprošla, zasazená písmena test nenajde, o šifře „písmeno na slovo“ neříká nic (`scripts/archive/analysis/class_seam.py`). Čtení 1 256 výběrů a symbolů včetně políčka jádro × koncovka: žádné nevyčnívá, zbylé pořadí je 0,02 až 0,04 bitu a je to barva místa (`scripts/null_readings.py`). Útok „část slova = písmeno“: rukopis vychází jako generátor bez obsahu (oddíl L). Poslední znak slova jako klíč pro čtení dalšího slova: ne (`scripts/archive/analysis/seam_key.py`).
+- **Hledání tříd, jejichž sled vypadá jako písmena** (část B, krok 2), několikrát a jinou cestou. Hledání 20 tříd proti nule se zachovaným švem: kontrola neprošla, zasazená písmena test nenajde, o šifře „písmeno na slovo“ neříká nic (`scripts/archive/analysis/class_seam.py`). Čtení 1 256 výběrů a symbolů včetně políčka jádro × koncovka: žádné nevyčnívá, zbylé pořadí je 0,02 až 0,04 bitu a je to barva místa (`scripts/archive/analysis/null_readings.py`). Útok „část slova = písmeno“: rukopis vychází jako generátor bez obsahu (oddíl L). Poslední znak slova jako klíč pro čtení dalšího slova: ne (`scripts/archive/analysis/seam_key.py`).
 - **Kontrola opisovacím generátorem** (krok 5.7 návrhu): vlastní generátor podle Timma a Schinnera máme (`scripts/self_citation.py`).
 
 ### Co změřené není a muselo by se spočítat
@@ -161,7 +161,7 @@ Kde si nejsem čtením jistá: návrh neříká, jestli se volba tabulky u dvoji
 
 ## Co se spočítalo
 
-Testy K1 a K2 z oddílu „Co by rozhodlo“ a k nim pravidlo S1 z kralykova návrhu (K1b), 3. 10. 2026. Skript `scripts/naibbe_tests.py`, výpis `data/results/2026-10-03_naibbe_tests/naibbe_tests_run.txt`, tabulky a autorův šifrový text v `data/naibbe/` (zdroj a citace v `data/naibbe/ZDROJ.md`). Předpověď je zapsaná v hlavičce skriptu před měřením.
+Testy K1 a K2 z oddílu „Co by rozhodlo“ a k nim pravidlo S1 z kralykova návrhu (K1b), 3. 10. 2026. Skript `scripts/archive/analysis/naibbe_tests.py`, výpis `data/results/2026-10-03_naibbe_tests/naibbe_tests_run.txt`, tabulky a autorův šifrový text v `data/naibbe/` (zdroj a citace v `data/naibbe/ZDROJ.md`). Předpověď je zapsaná v hlavičce skriptu před měřením.
 
 **Čím se šifrovalo.** Vlastní implementací z autorových tabulek, která si u každého slova pamatuje písmeno, tabulku a roli; autorův `naibbe.py` tohle nevrací a pravidlo S1 neumí. Při stejném semínku dává slovo od slova totéž co autorova funkce `encrypt_naibbe` (čtyři texty po 22 až 34 tisících slov, pokaždé shoda). Balíček 52 karet, dělení 17/36, jako v `naibbe.py`. Zašifrováno 50 textů psaných latinkou (jeden z každé jazykové skupiny, stejný výběr jako u strojů S1 až S3), z každého 20 000 slov, řádky po 10 slovech, odstavce po 8 řádcích, archy po 300 slovech; k tomu autorův hotový šifrový text Plinia (prvních 20 000 slov). Písmena mimo 23 písmen tabulek se vynechala, nejvýš 9,7 % textu. Před měřením se slova sloučila stejně jako rukopis v `lines.voynich_paragraphs` (`t→k`, `f→p`, `cth→ckh`, `cfh→cph`, `ii→i`, `sh→ch`), protože na takovém textu je síto kalibrované.
 
@@ -302,8 +302,8 @@ Kde si nejsem čtením jistá: návrh neříká, jak platné slovo vzniká ze sl
 
 ### Co z navrženého pokusu už projekt změřil jinou cestou
 
-- **Vazba slov na vzdálenost 1 až 12** (F16, `scripts/word_distance.py`): na vzdálenosti 2 už 0,001 až 0,004, dál nic. **Do 300 slov** (`scripts/archive/analysis/agent_tests.py`): žádný hrot, nejvýš 0,004; latina rozdaná do 17 sloupců hrot má. Obě míry ale sčítají přes všechna slova v jednom odstupu. Kralykův hrot je u každého slova v jiném odstupu a platných slov je desetina až šestina, takže by se v těch mírách rozředil; že by ho viděly, ověřené není. V tomhle má kralyk pravdu: test podmíněný prvním slovem jsme neměli.
-- **Většina slov jsou nuly, obsah v označených slovech** (16 rysů a sedm značek; slabé), **proud vzácných slov** (F13: zisk 0,000) a **1 256 čtení s nulami poznatelnými od oka** (`scripts/null_readings.py`): žádný výběr podle tvaru slova signál nesoustředí. To se týká platných slov poznatelných podle tvaru; u kralyka se poznají podle místa v řetězu, takže tyhle výsledky jeho hypotézu nezasahují.
+- **Vazba slov na vzdálenost 1 až 12** (F16, `scripts/archive/analysis/word_distance.py`): na vzdálenosti 2 už 0,001 až 0,004, dál nic. **Do 300 slov** (`scripts/archive/analysis/agent_tests.py`): žádný hrot, nejvýš 0,004; latina rozdaná do 17 sloupců hrot má. Obě míry ale sčítají přes všechna slova v jednom odstupu. Kralykův hrot je u každého slova v jiném odstupu a platných slov je desetina až šestina, takže by se v těch mírách rozředil; že by ho viděly, ověřené není. V tomhle má kralyk pravdu: test podmíněný prvním slovem jsme neměli.
+- **Většina slov jsou nuly, obsah v označených slovech** (16 rysů a sedm značek; slabé), **proud vzácných slov** (F13: zisk 0,000) a **1 256 čtení s nulami poznatelnými od oka** (`scripts/archive/analysis/null_readings.py`): žádný výběr podle tvaru slova signál nesoustředí. To se týká platných slov poznatelných podle tvaru; u kralyka se poznají podle místa v řetězu, takže tyhle výsledky jeho hypotézu nezasahují.
 - **Opisování s obměnou** jako zdroj vaty: generátor Timma a Schinnera je v jejich podobě vyloučen (opakování ob slovo 49krát, zarovnaná opakování 4 až 6krát, šev 0,03 až 0,05; F6, F8, D13), opisování uvnitř archu není vidět a paralelních míst je řádově míň než v textech (F21), opis z řádku výš nepotvrzen. Vata „hlavně opisem“ má tedy proti sobě víc měření než signál.
 - **Kontrola délkou řádku** (oddíl 6.2 návrhu) stojí na tom, že se podobná slova hromadí pod sebou; naše měření to nenašlo (E15).
 - **Slova vázaná na odstavec** (P14, P43): rukopis 1,08 až 1,15krát nad rozdání, texty medián 1,5.

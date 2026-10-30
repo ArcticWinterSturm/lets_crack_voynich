@@ -88,7 +88,7 @@ Vyškrtnuto proti textu, jak je psán; po rozdělení slitých slov drží, kde 
 
 Stroje (`docs/hypotezy_agenti/mechanismus.md`; 74, žádný nevyrobí rukopis celý):
 
-- **Úsporné šifry** (`scripts/cipher_family.py`): v pořadí řeči návaznost 0,07 až 0,64 bitu; stav po slově nechá stopu nebo srovná jádra. Rukopis má nerovná jádra a žádné pořadí zároveň.
+- **Úsporné šifry** (`scripts/archive/cipher_family.py`): v pořadí řeči návaznost 0,07 až 0,64 bitu; stav po slově nechá stopu nebo srovná jádra. Rukopis má nerovná jádra a žádné pořadí zároveň.
 - **Dva kotouče po sedmnácti (M7)**: návaznost 0,003, jádra 51 %, ale slov jednou 2 % proti 65 %. Slovník by dalo slovo textu jako jednotka (3 425 slov, 57 %); W1 až W8 padají na délce slova nebo jádrech (23 %).
 - **Podíl slov jednou** (A45): nevylučuje stroj skládající slova z dílů, proti celým slovům platí.
 - **Samosrovnávací šifra**: šev vznikne sám (0,34 až 0,36 bitu), pořadí řeči zůstává (1,19 bitu). **S1 až S8** ○: S1 šev nesplní (0,105 proti 0,24 až 0,26).

@@ -30,4 +30,4 @@ Licence je upravená MIT (text v `README.md` a v hlavičce `naibbe.py`) s povinn
 
 `figure_utils/` (106 MB, podklady k obrázkům článku včetně cizích korpusů), `decrypted/`, `references/voynichesque_*` (ladění jiné šifry téhož autora), šifrový a rozdělený text Božské komedie (jde znovu vyrobit z `naibbe.py`), sešity `.ipynb`.
 
-Soubory jsou data. Používá je `scripts/naibbe_tests.py`.
+Soubory jsou data. Používá je `scripts/archive/analysis/naibbe_tests.py`.

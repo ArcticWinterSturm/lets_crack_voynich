@@ -37,7 +37,7 @@ for word in text.words():
 | kolo f57v, prstence 1 až 4 | `sources.wheel.rings()`, `items(2)` | `data/f57v_prstence.tsv` + `f57v_reading.joined` | jeho čtení kola |
 | řada sedmnácti (68 položek) | `sources.wheel.row()` | totéž | totéž |
 | geometrie, střed | `sources.wheel.geometry()`, `sources.wheel.centre()` | totéž, slova středu z `f57v_drawing` | totéž |
-| stroj pro programy | `sources.wheel.device()` | `wheel_programs.Wheel` nad `rings()` | totéž |
+| stroj pro programy | `sources.wheel.device()` | `box.wheel.programs.Wheel` nad `rings()` | totéž |
 | úhel každého glyfu a jednotky v položce (prstence 1–4, střed = 0, `dairal` = 5) | `sources.wheel.glyphs(1)`, `glyph_rings()` | `scripts/box/sources/data/f57v_glyph_angles.tsv` (změřeno na skenu, `scripts/f57v_glyph_angles.py`) | jeho čtení kola |
 | pravítko, nit, otáčení disků | `box.wheel` (`scripts/box/wheel/README.md`) | nad `glyphs()` | disky `12\|34` |
 | f66r řádky | `sources.f66r.lines()`; `"paper"`, `"zl"` | `remotefox/cteni/f66r.txt`; `papir_prepis.txt`; ZL | `cteni` |
@@ -111,3 +111,14 @@ Seznam programů (`wheel_programs_list`) rohatka zatím nehlídá, protože ho b
 | `data/` | data, která datový balík poolu nenese: `f57v_glyph_angles.tsv` (jediná kopie), `papir_prepis.json` (kopie originálu z kořene repa) |
 
 Testy: `tests/box/test_sources_*.py` (výchozí čtení, alternativy, shoda se starými moduly, zdroje a příkazová řádka, rohatka, data v balíku kódu).
+
+## Vytaženo ve fázi 1b refaktoringu (30. 10. 2026)
+
+| modul | co | odkud |
+|---|---|---|
+| `labels` | popisky: `read()` (stránky → řádky → slova ze ZL), `SCANS`, `MINIMUM` | `label_pages.py` |
+| `glue` | slepená slova: `Cutter`, `manuscript_cutter`, `cut_by`, `fits`, `glue`, `glue_rates` | `unglued.py` (archiv) |
+| `ring_table` | `load_rings` (prstence s oblouky z `f57v_prstence.tsv`), `middle`, `CLICK`, `TURNS` | `lamac_kolo.py` (archiv) |
+| `slot_cut` | `cut` slova do míst (`PATTERN`) | `slot_rings.py` (archiv) |
+
+Nová čtení dat mají jít přes `sources.wheel`, `sources.pages` atd.; tyhle moduly drží staré čtečky doslova, dokud je jejich uživatelé nepřepíšou.

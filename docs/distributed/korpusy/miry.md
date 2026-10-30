@@ -2,7 +2,7 @@
 
 Třetí box [systému měření](../system.md). Jedna funkce (`measured` ve `scripts/metrics.py`) vezme text jako odstavce řádků slov a vrátí 38 čísel. Stejná funkce měří rukopis i výstup stroje. Hodnoty pro rukopis jsou v [tabulkách](tabulky.md).
 
-Prvních 21 měr je síto faktů (`scripts/facts.py`), zbylých 17 pochází ze souhrnu strojů (`scripts/unglued_machines.py`). Kde míra odečítá náhodu, je řečeno jak.
+Prvních 21 měr je síto faktů (`scripts/archive/facts.py`), zbylých 17 pochází ze souhrnu strojů (`scripts/archive/analysis/unglued_machines.py`). Kde míra odečítá náhodu, je řečeno jak.
 
 ## Znaky a slovo
 

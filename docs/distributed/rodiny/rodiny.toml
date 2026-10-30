@@ -1242,7 +1242,7 @@ status = "control"
 id = "solverkolo"
 pattern = '^solverkolo_'
 title = "solver kolo · soft wheel HMM"
-description = "soft constraint solver over the wheel: a hidden position on ring 2 under every word, step k a word, the frames bound to the wheel (scripts/solver_kolo.py)"
+description = "soft constraint solver over the wheel: a hidden position on ring 2 under every word, step k a word, the frames bound to the wheel (scripts/archive/solver_kolo.py)"
 writeup = "solver"
 status = "reads"
 remotefox = "Popsat, co je v textu, jako omezení, pustit to nad kolem a nechat vypadnout konfiguraci (21. 10.); constraint má zúžit hrubou sílu z let na dny, pohyb se má najít, ne předepsat (22. 10.)."
@@ -1263,7 +1263,7 @@ id = "ramstav_check"
 # verify_plant50: ruční běh shift --check --check-part plant50 z noci 25./26. 10. (data/lamac_ramstav_shift_parts/ctl_plant50.txt)
 pattern = '^(ramstav_(check|ctl)_|verify_plant50$)'
 title = "ramstav · controls"
-description = "frame = state, core = content: the real lines and frames, the cores a fixed key of the language (shift: one key turned per frame class), F 0.3 / 0.5 filler (shift: 0.5 / 0.85), and the manuscript's cores shuffled (scripts/lamac_ramstav.py --check)"
+description = "frame = state, core = content: the real lines and frames, the cores a fixed key of the language (shift: one key turned per frame class), F 0.3 / 0.5 filler (shift: 0.5 / 0.85), and the manuscript's cores shuffled (scripts/archive/lamac_ramstav.py --check)"
 writeup = "ram_stav"
 status = "control"
 note = "Each part must PASS (plant: gain > max(0.05, 3 x null spread) and 12 of 16 letters; shuffled: gain within the spread) before the language's manuscript job is read."
@@ -1273,7 +1273,7 @@ id = "ramstav"
 # ramstav_<stránka>_…: ruční běh shift na jedné stránce, např. ramstav_f85r1_d20 (f85r1, --draws 20; data/results/2026-10-21_lamac_ramstav/2026-10-26_lamac_ramstav_shift/lamac_ramstav_shift_run.txt)
 pattern = '^ramstav_(cap1|cap2|unit|frame|shift|ms|f\d+[rv]\d*)_'
 title = "ramstav · frame state, core content"
-description = "the cores of the words (a high sign with its runs of e) read by one key, the front frame the state; gain over the cores shuffled within hand x front frame x place in the line (scripts/lamac_ramstav.py)"
+description = "the cores of the words (a high sign with its runs of e) read by one key, the front frame the state; gain over the cores shuffled within hand x front frame x place in the line (scripts/archive/lamac_ramstav.py)"
 writeup = "ram_stav"
 status = "reads"
 note = "Verdict = gain over the null by the same code and draws; read the key and the decoded lines in data/lamac_ramstav_<variant>_<lang>_run.txt."
@@ -1282,7 +1282,7 @@ note = "Verdict = gain over the null by the same code and draws; read the key an
 id = "verdictg_check"
 pattern = '^verdictg_[AB]_.+_plant'
 title = "verdict by gain · controls"
-description = "the plants (msh ins80) of the verdict on the s3b programs new in the top 20 by gain, for the families the morning verdict did not read: B the true row places over 20 permutations (scripts/lamac_verdict.py)"
+description = "the plants (msh ins80) of the verdict on the s3b programs new in the top 20 by gain, for the families the morning verdict did not read: B the true row places over 20 permutations (scripts/archive/lamac_verdict.py)"
 writeup = "hruba_sila"
 status = "control"
 note = "The plant must beat all 20 permutations (scripts/archive/analysis/hruba_family_verdict_gain.py report); page, prevword_k0 and prevword_k1 use the morning's verdict_* plants."
@@ -1291,7 +1291,7 @@ note = "The plant must beat all 20 permutations (scripts/archive/analysis/hruba_
 id = "verdictg"
 pattern = '^verdictg_[AB]_'
 title = "verdict by gain · new s3b programs"
-description = "the s3b programs that enter the top 20 by gain alone and not by min(gain, gain - gain_shuffled): page A reading over the shuffled words, prevword B bits at the true row places over 20 permutations (scripts/lamac_verdict.py)"
+description = "the s3b programs that enter the top 20 by gain alone and not by min(gain, gain - gain_shuffled): page A reading over the shuffled words, prevword B bits at the true row places over 20 permutations (scripts/archive/lamac_verdict.py)"
 writeup = "hruba_sila"
 status = "reads"
 note = "Read with scripts/archive/analysis/hruba_family_verdict_gain.py report > data/results/2026-10-19_hruba_old/2026-10-21_hruba_family_verdict_gain/hruba_family_verdict_gain_run.txt once the controls pass."
@@ -1300,25 +1300,25 @@ note = "Read with scripts/archive/analysis/hruba_family_verdict_gain.py report >
 id = "verdict_check"
 pattern = '^verdict_[AB]_.+_plant'
 title = "verdict · controls"
-description = "the plants (msh ins80) of the verdict without the s3b null: A read over the shuffled words, B the true row places over 20 permutations (scripts/lamac_verdict.py)"
+description = "the plants (msh ins80) of the verdict without the s3b null: A read over the shuffled words, B the true row places over 20 permutations (scripts/archive/lamac_verdict.py)"
 writeup = "hruba_sila"
 status = "control"
-note = "A: the plant's lexicon gain over its shuffled words must clear the family x language threshold; B: the plant must beat all 20 permutations (scripts/hruba_family_verdict.py report)."
+note = "A: the plant's lexicon gain over its shuffled words must clear the family x language threshold; B: the plant must beat all 20 permutations (scripts/archive/analysis/hruba_family_verdict.py report)."
 
 [[family]]
 id = "verdict"
 pattern = '^verdict_[AB]_'
 title = "verdict · s3b families without null"
-description = "the top programs of the finished s3b families: A second-stage reading, lexicon on the text against its words shuffled across lines; B prevword bits at the true row places against 20 permutations (scripts/lamac_verdict.py)"
+description = "the top programs of the finished s3b families: A second-stage reading, lexicon on the text against its words shuffled across lines; B prevword bits at the true row places against 20 permutations (scripts/archive/lamac_verdict.py)"
 writeup = "hruba_sila"
 status = "reads"
-note = "Read with scripts/hruba_family_verdict.py report > data/results/2026-10-19_hruba_old/2026-10-21_hruba_family_verdict/hruba_family_verdict_run.txt once the controls pass."
+note = "Read with scripts/archive/analysis/hruba_family_verdict.py report > data/results/2026-10-19_hruba_old/2026-10-21_hruba_family_verdict/hruba_family_verdict_run.txt once the controls pass."
 
 [[family]]
 id = "sieve_pool_cut"
 pattern = '^sieve_pool_l2_cut_'
 title = "sieve pool · l2 · readback cut"
-description = "the sieve of machines over l2 (programs of length 2, every rule, cell rule and quarter automaton): floors 2+3 per hand only for the cores that read back (scripts/sieve_pool.py run --readback cut)"
+description = "the sieve of machines over l2 (programs of length 2, every rule, cell rule and quarter automaton): floors 2+3 per hand only for the cores that read back (scripts/archive/sieve_pool.py run --readback cut)"
 writeup = "sito_stroju"
 status = "reads"
 note = "Variant 2 of the pilot (data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_pilot_l2/sieve_pool_pilot_l2_run.txt): ~11 core-s a core, ~4 days of the pool, 1.7 % of the cores left for some hand; read with sieve_pool.py summary together with the complement."
@@ -1329,7 +1329,7 @@ agent = "Čtení zpět (TAU 0,10, výhled 2 jednotky, 3 klíče) není ověřen�
 id = "sieve_pool_compl"
 pattern = '^sieve_pool_l2_compl_'
 title = "sieve pool · l2 · cut complement"
-description = "the cores of l2 the readback cuts, through floors 2+3 per hand (scripts/sieve_pool.py run --readback complement); cut + complement = the sieve without the readback, no core run twice"
+description = "the cores of l2 the readback cuts, through floors 2+3 per hand (scripts/archive/sieve_pool.py run --readback complement); cut + complement = the sieve without the readback, no core run twice"
 writeup = "sito_stroju"
 status = "reads"
 note = "~129 core-s a core, ~47 days of the pool for l2; runs after the cut family; summary merges both by core."
@@ -1340,7 +1340,7 @@ agent = "Stejné osy a meze jako sieve_pool_cut; úloha 13 jader (~28 min v prů
 id = "sieve_pool_l2x_cut"
 pattern = '^sieve_pool_l2x_cut_'
 title = "sieve pool · l2x · readback cut"
-description = "the sieve of machines over l2 with the turn drivers of 23 Oct 2026 (autokey, prevfirst, a skip at every word boundary) and M28 among the conditions: floors 2+3 per hand only for the cores that read back (scripts/sieve_pool.py run --space l2x --readback cut)"
+description = "the sieve of machines over l2 with the turn drivers of 23 Oct 2026 (autokey, prevfirst, a skip at every word boundary) and M28 among the conditions: floors 2+3 per hand only for the cores that read back (scripts/archive/sieve_pool.py run --space l2x --readback cut)"
 writeup = "sito_stroju"
 status = "reads"
 note = "Replaces sieve_pool_l2_cut (l2 is a subset of l2x: 87 of its 181 rules). 36 040 jobs of 108 cores, ~10 days of the pool (l2 cut ~4 days x 181/87, + ~20 % for M28). Runs only after the check with the new plants passed."
@@ -1351,7 +1351,7 @@ agent = "Autoklíč = místo buňky předchozího zapsaného písmene + k, na za
 id = "sieve_pool_l2x_compl"
 pattern = '^sieve_pool_l2x_compl_'
 title = "sieve pool · l2x · cut complement"
-description = "the cores of l2x the readback cuts, through floors 2+3 per hand (scripts/sieve_pool.py run --space l2x --readback complement); cut + complement = the sieve without the readback"
+description = "the cores of l2x the readback cuts, through floors 2+3 per hand (scripts/archive/sieve_pool.py run --space l2x --readback complement); cut + complement = the sieve without the readback"
 writeup = "sito_stroju"
 status = "reads"
 note = "Replaces sieve_pool_l2_compl. 299 402 jobs of 13 cores, ~115 days of the pool (l2 compl ~47 days x 181/87, + M28); runs after the cut family."
@@ -1362,7 +1362,7 @@ agent = "Stejné osy a meze jako sieve_pool_l2x_cut; 13 jader na úlohu jako sie
 id = "sieve_pool_l2xd_cut"
 pattern = '^sieve_pool_l2xd_cut_'
 title = "sieve pool · l2xd · readback cut"
-description = "l2x cut with every rule-blind core (the turn cannot show in its text but through a state marker; 6 108 of 21 504 classes program x cell x automaton) run once per class and rule block, the seeing cores of the untaken l2x shards one by one (scripts/sieve_pool.py run --space l2xd --readback cut; jobs from sieve_pool.py l2xd-jobs)"
+description = "l2x cut with every rule-blind core (the turn cannot show in its text but through a state marker; 6 108 of 21 504 classes program x cell x automaton) run once per class and rule block, the seeing cores of the untaken l2x shards one by one (scripts/archive/sieve_pool.py run --space l2xd --readback cut; jobs from sieve_pool.py l2xd-jobs)"
 writeup = "sito_stroju"
 status = "old"
 note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Replaces the untaken jobs of sieve_pool_l2x_cut; the same cores under the same index, summary expands the class records into one record a core. Jobs ...s<shard>n<k> = seeing cores of k l2x shards, ...c<p>_<a>_<lo> = one rule block of a class, ...f<p>_<a>n<k> = k classes that fail floor 1."
@@ -1373,7 +1373,7 @@ agent = "Slepota = Device.write a Device.options nezávisí na otočení (sieve_
 id = "sieve_pool_l2xd_compl"
 pattern = '^sieve_pool_l2xd_compl_'
 title = "sieve pool · l2xd · cut complement"
-description = "the complement of l2xd cut (floors 2+3 for the cores that do not read back), rule-blind classes once per rule block (scripts/sieve_pool.py run --space l2xd --readback complement)"
+description = "the complement of l2xd cut (floors 2+3 for the cores that do not read back), rule-blind classes once per rule block (scripts/archive/sieve_pool.py run --space l2xd --readback complement)"
 writeup = "sito_stroju"
 status = "old"
 note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Replaces the untaken jobs of sieve_pool_l2x_compl; runs after the cut family."
@@ -1384,7 +1384,7 @@ agent = "Stejné jako sieve_pool_l2xd_cut; jednotlivá jádra po 1 shardu l2x co
 id = "sieve_pool_l2xd2_cut"
 pattern = '^sieve_pool_l2xd2_cut_'
 title = "sieve pool · l2xd2 · readback cut"
-description = "l2xd cut under measure 2 (sieve_axes.MEASURE): the readback on letters (two letters of the key on one cell are ambiguous) and neutral nulls (pieces the wheel writes, never words of the manuscript); every l2x shard and class again, records carry mv 2 and never merge with measure 1 (scripts/sieve_pool.py l2xd-jobs --readback cut)"
+description = "l2xd cut under measure 2 (sieve_axes.MEASURE): the readback on letters (two letters of the key on one cell are ambiguous) and neutral nulls (pieces the wheel writes, never words of the manuscript); every l2x shard and class again, records carry mv 2 and never merge with measure 1 (scripts/archive/sieve_pool.py l2xd-jobs --readback cut)"
 writeup = "sito_stroju"
 status = "old"
 note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Replaces sieve_pool_l2xd_cut (measure 1: readback on cells read a lossy key back with 0.0, nulls copied the manuscript into the text). Jobs ...s<shard>n<k> = seeing cores of k l2x shards, ...c<p>_<a>_<lo>n<k> = k rule blocks of classes, ...f<p>_<a>n<k> = k classes that fail floor 1."
@@ -1395,7 +1395,7 @@ agent = "Výplň = kus, který píše buňka náhodného písmene za daného oto
 id = "sieve_pool_l2xd2_compl"
 pattern = '^sieve_pool_l2xd2_compl_'
 title = "sieve pool · l2xd2 · cut complement"
-description = "the complement of l2xd2 cut (floors 2+3 for the cores that do not read back on letters), measure 2 (scripts/sieve_pool.py l2xd-jobs --readback complement)"
+description = "the complement of l2xd2 cut (floors 2+3 for the cores that do not read back on letters), measure 2 (scripts/archive/sieve_pool.py l2xd-jobs --readback complement)"
 writeup = "sito_stroju"
 status = "old"
 note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Replaces sieve_pool_l2xd_compl and sieve_pool_l2x_compl; runs after the cut family."
@@ -1406,10 +1406,10 @@ agent = "Stejné jako sieve_pool_l2xd2_cut (agent 24. 10.)."
 id = "sieve_pool_l2xd3_cut"
 pattern = '^sieve_pool_l2xd3_cut_'
 title = "sieve pool · l2xd3 · language reader"
-description = "l2xd under measure 3: the readback by a reader who knows the key, the setting and the language (sieve_lmreader: every cut of a cipher word into codebook pieces read as letter strings, per line a beam scored by a letter trigram of the language; lmcer = share of letters read wrong <= 0.10), in C (native_sieve.c sn_lmcer); floors 2+3 only for the cores that read back; records carry mv 3, lm (least lmcer of the 3 keys), lmk (per key) and rb (amb2) and never merge with measure 2 (scripts/sieve_pool.py l2xd-jobs --measure 3 --readback cut)"
+description = "l2xd under measure 3: the readback by a reader who knows the key, the setting and the language (sieve_lmreader: every cut of a cipher word into codebook pieces read as letter strings, per line a beam scored by a letter trigram of the language; lmcer = share of letters read wrong <= 0.10), in C (native_sieve.c sn_lmcer); floors 2+3 only for the cores that read back; records carry mv 3, lm (least lmcer of the 3 keys), lmk (per key) and rb (amb2) and never merge with measure 2 (scripts/archive/sieve_pool.py l2xd-jobs --measure 3 --readback cut)"
 writeup = "sito_stroju"
 status = "old"
-note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Every job line says --measure 3 (a line without it is measure 2, so the queued jobs of measure 2 run as before after the deploy); check scripts/sieve_pool_check_m3.json (sieve_pool.py check --measure 3, data/results/2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3/sieve_pool_check_m3_run.txt). Jobs ...s<shard>n<k> = seeing cores of k l2x shards, ...c<p>_<a>_<lo>n<k> = k rule blocks of classes, ...f<p>_<a>n<k> = k classes that fail floor 1; summary --measure 3 [--lm-tau x]."
+note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Every job line says --measure 3 (a line without it is measure 2, so the queued jobs of measure 2 run as before after the deploy); check scripts/archive/sieve_pool_check_m3.json (sieve_pool.py check --measure 3, data/results/2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3/sieve_pool_check_m3_run.txt). Jobs ...s<shard>n<k> = seeing cores of k l2x shards, ...c<p>_<a>_<lo>n<k> = k rule blocks of classes, ...f<p>_<a>n<k> = k classes that fail floor 1; summary --measure 3 [--lm-tau x]."
 remotefox = "Čtenář s klíčem smí číst podle jazyka: řez čtením zpět = lmcer, hodnota lmcer do záznamu, aby šel práh později změnit bez přepočtu; patra 2+3 pro jádra, která novým čtením projdou (RemoteFox 24. 10. 2026, „asi to udělej“)."
 agent = "Práh 0,10 (jako amb2), trigram písmen s add-one, paprsek 12 přes řádek, nejvýš 400 řezů / řetězců na slovo (víc = slovo nepřečtené), editační vzdálenost po slovech, čtou se vždy všechny 3 klíče (ne první, který projde), výsledek = nejmenší lmcer; nula kontroly = týž text čtený se špatným klíčem (agent 24. 10., audit 9f1e2b8c)."
 
@@ -1417,10 +1417,10 @@ agent = "Práh 0,10 (jako amb2), trigram písmen s add-one, paprsek 12 přes ř�
 id = "sieve_pool_l2xd4_cut"
 pattern = '^sieve_pool_l2xd4_cut_'
 title = "sieve pool · l2xd4 · F to 0.89"
-description = "l2xd under measure 4: measure 3 (the language reader's readback as a cut) with the F grid of 25 Oct 2026 (0.14, 0.32, 0.5, 0.7, 0.82, 0.89; F = share of foreign pieces, the manuscript's 0.82 to 0.89 by I140), the cells inside nulls x F 0.82 / 0.89 left out (no word of the manuscript's length there), the manuscript's bands from RemoteFox's reading of his pages (ZL elsewhere), and the 4 scribe settings of a core one per unit C; records carry mv 4 and never merge with measure 3 (scripts/sieve_pool.py l2xd-jobs --measure 4 --readback cut)"
+description = "l2xd under measure 4: measure 3 (the language reader's readback as a cut) with the F grid of 25 Oct 2026 (0.14, 0.32, 0.5, 0.7, 0.82, 0.89; F = share of foreign pieces, the manuscript's 0.82 to 0.89 by I140), the cells inside nulls x F 0.82 / 0.89 left out (no word of the manuscript's length there), the manuscript's bands from RemoteFox's reading of his pages (ZL elsewhere), and the 4 scribe settings of a core one per unit C; records carry mv 4 and never merge with measure 3 (scripts/archive/sieve_pool.py l2xd-jobs --measure 4 --readback cut)"
 writeup = "sito_stroju"
 status = "reads"
-note = "Check failed (FAKTA I205): the kept set is a sieve of the scribe, not of the mechanism; do not queue. Every job line says --measure 4; check scripts/sieve_pool_check_m4.json (check --measure 4 + negative --measure 4: the planted machine passes, machines that plainly do not write the manuscript fail; data/results/2026-10-23_sieve_pool/2026-10-26_sieve_pool_check_m4/sieve_pool_check_m4_run.txt, data/results/2026-10-23_sieve_pool/2026-10-26_sieve_pool_negative_m4/sieve_pool_negative_m4_run.txt); the json carries f_grid, skip and reading and a run refuses a mismatch with the code. Jobs as sieve_pool_l2xd3_cut (...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>, ...f<p>_<a>n<k>); summary --measure 4."
+note = "Check failed (FAKTA I205): the kept set is a sieve of the scribe, not of the mechanism; do not queue. Every job line says --measure 4; check scripts/archive/sieve_pool_check_m4.json (check --measure 4 + negative --measure 4: the planted machine passes, machines that plainly do not write the manuscript fail; data/results/2026-10-23_sieve_pool/2026-10-26_sieve_pool_check_m4/sieve_pool_check_m4_run.txt, data/results/2026-10-23_sieve_pool/2026-10-26_sieve_pool_negative_m4/sieve_pool_negative_m4_run.txt); the json carries f_grid, skip and reading and a run refuses a mismatch with the code. Jobs as sieve_pool_l2xd3_cut (...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>, ...f<p>_<a>n<k>); summary --measure 4."
 remotefox = "Částečná šifra F jako osa (z I140: kolo píše 0,11 až 0,18 kusů, tedy cizích 0,82 až 0,89; audit 25. 10. a jeho schválení); čtenář s jazykem (24. 10.)."
 agent = "Mřížka F (controller 25. 10., 743fdb6b); vyřazené buňky inside × F 0,82 a 0,89 (agent 26. 10.: M22 >= 1/(1-F) nad pásmem každé ruky, ve vzorku 2 z 960 v pásmu; F 0,7 zůstává, 39 z 480; brána M22 zkoušena a zahozena, planty ji drží jen v 70 až 85 % losů klíče); planty ve tvaru rukopisu (fit_plant: vlastní text má délku slova rukopisu, jinak plant vypadne); pásma z jeho čtení (controller 26. 10.); písaři jádra po jednom z každé jednotky C; negativní stroje garbled / blind / substitution / noise (agent 26. 10.)."
 
@@ -1428,7 +1428,7 @@ agent = "Mřížka F (controller 25. 10., 743fdb6b); vyřazené buňky inside ×
 id = "sieve_pool_l2xd3des_cut"
 pattern = '^sieve_pool_l2xd3des_cut_'
 title = "sieve pool · l2xd3 · designed key"
-description = "l2xd3 cut with the designed key (sieve_lmreader.designed_key, Core.key): only inputs with at least as many cells as the 19 folded letters (in1item, in1unit, in3item, in4item), the other cores are na placeholders; records carry ky designed and never merge with the drawn key (scripts/sieve_pool.py l2xd-jobs --measure 3 --readback cut --key designed)"
+description = "l2xd3 cut with the designed key (sieve_lmreader.designed_key, Core.key): only inputs with at least as many cells as the 19 folded letters (in1item, in1unit, in3item, in4item), the other cores are na placeholders; records carry ky designed and never merge with the drawn key (scripts/archive/sieve_pool.py l2xd-jobs --measure 3 --readback cut --key designed)"
 writeup = "sito_stroju"
 status = "old"
 note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Klíč navržený. Jobs as sieve_pool_l2xd3_cut (...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>), no floor-1 classes; summary --measure 3 --key designed."
@@ -1439,7 +1439,7 @@ agent = "Navržený klíč = heuristika auditu (agent 24. 10.): vyhazovat buňku
 id = "sieve_pool_l2xd3merge_cut"
 pattern = '^sieve_pool_l2xd3merge_cut_'
 title = "sieve pool · l2xd3 · merge alphabet"
-description = "l2xd3 cut with the plain alphabet merged to the input's cells (as sieve_pool_l2xd2merge_cut, measure 3, drawn key): only inputs under 19 cells (scripts/sieve_pool.py l2xd-jobs --measure 3 --readback cut --alphabet merge)"
+description = "l2xd3 cut with the plain alphabet merged to the input's cells (as sieve_pool_l2xd2merge_cut, measure 3, drawn key): only inputs under 19 cells (scripts/archive/sieve_pool.py l2xd-jobs --measure 3 --readback cut --alphabet merge)"
 writeup = "sito_stroju"
 status = "old"
 note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Jobs as sieve_pool_l2xd3_cut, no floor-1 classes; summary --measure 3 --alphabet merge."
@@ -1450,7 +1450,7 @@ agent = "Sloučení a pořadí podle sieve_pool_l2xd2merge_cut (agent 24. 10.); 
 id = "sieve_pool_l2xd3mergedes_cut"
 pattern = '^sieve_pool_l2xd3mergedes_cut_'
 title = "sieve pool · l2xd3 · merge, designed"
-description = "l2xd3 cut with the merged alphabet and the designed key: inputs under 19 cells, the key fitted to as many cells as letters (scripts/sieve_pool.py l2xd-jobs --measure 3 --readback cut --alphabet merge --key designed)"
+description = "l2xd3 cut with the merged alphabet and the designed key: inputs under 19 cells, the key fitted to as many cells as letters (scripts/archive/sieve_pool.py l2xd-jobs --measure 3 --readback cut --alphabet merge --key designed)"
 writeup = "sito_stroju"
 status = "old"
 note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Jobs as sieve_pool_l2xd3_cut, no floor-1 classes; summary --measure 3 --alphabet merge --key designed."
@@ -1461,7 +1461,7 @@ agent = "Jako sieve_pool_l2xd3merge_cut a sieve_pool_l2xd3des_cut (agent 24. 10.
 id = "sieve_pool_l2xd3drop_cut"
 pattern = '^sieve_pool_l2xd3drop_cut_'
 title = "sieve pool · l2xd3 · drop alphabet"
-description = "l2xd3 cut with the rarest letters dropped to the input's cells (as sieve_pool_l2xd2drop_cut, measure 3, drawn key): only inputs under 19 cells (scripts/sieve_pool.py l2xd-jobs --measure 3 --readback cut --alphabet drop)"
+description = "l2xd3 cut with the rarest letters dropped to the input's cells (as sieve_pool_l2xd2drop_cut, measure 3, drawn key): only inputs under 19 cells (scripts/archive/sieve_pool.py l2xd-jobs --measure 3 --readback cut --alphabet drop)"
 writeup = "sito_stroju"
 status = "old"
 note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Jobs as sieve_pool_l2xd3_cut, no floor-1 classes; summary --measure 3 --alphabet drop."
@@ -1472,7 +1472,7 @@ agent = "Vynechání podle sieve_pool_l2xd2drop_cut (agent 24. 10.); měření 3
 id = "sieve_pool_l2xd3dropdes_cut"
 pattern = '^sieve_pool_l2xd3dropdes_cut_'
 title = "sieve pool · l2xd3 · drop, designed"
-description = "l2xd3 cut with the dropped alphabet and the designed key: inputs under 19 cells (scripts/sieve_pool.py l2xd-jobs --measure 3 --readback cut --alphabet drop --key designed)"
+description = "l2xd3 cut with the dropped alphabet and the designed key: inputs under 19 cells (scripts/archive/sieve_pool.py l2xd-jobs --measure 3 --readback cut --alphabet drop --key designed)"
 writeup = "sito_stroju"
 status = "old"
 note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Jobs as sieve_pool_l2xd3_cut, no floor-1 classes; summary --measure 3 --alphabet drop --key designed."
@@ -1483,10 +1483,10 @@ agent = "Jako sieve_pool_l2xd3drop_cut a sieve_pool_l2xd3des_cut (agent 24. 10.)
 id = "sieve_pool_l2u3_cut"
 pattern = '^sieve_pool_l2u3_cut_'
 title = "sieve pool · l2u3 · from the entry unit"
-description = "l2u under measure 3: the output measured from the unit the scribe entered by, on the input ring (sieve_grammar Span: direction x length x end of the item, 60 programs), drawn key, fold alphabet; readback cut as sieve_pool_l2xd3_cut (scripts/sieve_pool.py l2xd-jobs --space l2u --measure 3 --readback cut)"
+description = "l2u under measure 3: the output measured from the unit the scribe entered by, on the input ring (sieve_grammar Span: direction x length x end of the item, 60 programs), drawn key, fold alphabet; readback cut as sieve_pool_l2xd3_cut (scripts/archive/sieve_pool.py l2xd-jobs --space l2u --measure 3 --readback cut)"
 writeup = "sito_stroju"
 status = "reads"
-note = "Measure 3 only; check scripts/sieve_pool_check_m3u.json (data/results/2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3u/sieve_pool_check_m3u_run.txt), cost data/results/2026-10-23_sieve_pool/2026-10-24_sieve_pool_span_cost/sieve_pool_span_cost_run.txt (4 666 jobs, ~1 386 core-h). Jobs ...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>, ...f<p>_<a>n<k> as sieve_pool_l2xd3_cut; records carry sp; summary --space l2u --measure 3."
+note = "Measure 3 only; check scripts/archive/sieve_pool_check_m3u.json (data/results/2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3u/sieve_pool_check_m3u_run.txt), cost data/results/2026-10-23_sieve_pool/2026-10-24_sieve_pool_span_cost/sieve_pool_span_cost_run.txt (4 666 jobs, ~1 386 core-h). Jobs ...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>, ...f<p>_<a>n<k> as sieve_pool_l2xd3_cut; records carry sp; summary --space l2u --measure 3."
 remotefox = "Výstup vztažený k jednotce, kterou se vstoupilo: „napiš od `aiin` dál“ (RemoteFox 24. 10. 2026); pustit před měřením 3 (25. 10., „ok, asi jo“)."
 agent = "Směr, délka, konec položky a výstup na jiném prstenci podle úhlu (l2uo) jsou osy agenta (24. 10.); l2u = výstup na prstenci vstupu."
 
@@ -1494,7 +1494,7 @@ agent = "Směr, délka, konec položky a výstup na jiném prstenci podle úhlu 
 id = "sieve_pool_l2u3merge_cut"
 pattern = '^sieve_pool_l2u3merge_cut_'
 title = "sieve pool · l2u3 · merge alphabet"
-description = "l2u3 cut with the plain alphabet merged to the input's cells (as sieve_pool_l2xd3merge_cut, drawn key): only inputs under 19 cells (scripts/sieve_pool.py l2xd-jobs --space l2u --measure 3 --readback cut --alphabet merge)"
+description = "l2u3 cut with the plain alphabet merged to the input's cells (as sieve_pool_l2xd3merge_cut, drawn key): only inputs under 19 cells (scripts/archive/sieve_pool.py l2xd-jobs --space l2u --measure 3 --readback cut --alphabet merge)"
 writeup = "sito_stroju"
 status = "reads"
 note = "Jobs as sieve_pool_l2u3_cut, no floor-1 classes (3 660 jobs, ~893 core-h); summary --space l2u --measure 3 --alphabet merge."
@@ -1505,7 +1505,7 @@ agent = "Jako sieve_pool_l2u3_cut a sieve_pool_l2xd3merge_cut (agent 24. 10.)."
 id = "sieve_pool_l2xd2merge_cut"
 pattern = '^sieve_pool_l2xd2merge_cut_'
 title = "sieve pool · l2xd2 · merge alphabet"
-description = "l2xd2 cut with the plain alphabet shrunk to the input's cells by merge (sieve_grammar Alphabet, sieve_axes Core.alphabet): only inputs with fewer cells than the 19 folded letters, records carry ab and never merge with fold (scripts/sieve_pool.py l2xd-jobs --readback cut --alphabet merge)"
+description = "l2xd2 cut with the plain alphabet shrunk to the input's cells by merge (sieve_grammar Alphabet, sieve_axes Core.alphabet): only inputs with fewer cells than the 19 folded letters, records carry ab and never merge with fold (scripts/archive/sieve_pool.py l2xd-jobs --readback cut --alphabet merge)"
 writeup = "sito_stroju"
 status = "old"
 note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Abeceda zvukové slučování. Jobs as sieve_pool_l2xd2_cut (...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>), no floor-1 classes; summary --alphabet merge. Check: data/results/2026-10-24_sieve_alphabet/2026-10-24_sieve_alphabet_check/sieve_alphabet_check_run.txt."
@@ -1516,7 +1516,7 @@ agent = "Konkrétní sloučení doplnil agent (24. 10.), je to osa, ne pevná vo
 id = "sieve_pool_l2xd2drop_cut"
 pattern = '^sieve_pool_l2xd2drop_cut_'
 title = "sieve pool · l2xd2 · drop alphabet"
-description = "l2xd2 cut with the plain alphabet shrunk to the input's cells by drop (sieve_grammar Alphabet, sieve_axes Core.alphabet): only inputs with fewer cells than the 19 folded letters, records carry ab and never merge with fold (scripts/sieve_pool.py l2xd-jobs --readback cut --alphabet drop)"
+description = "l2xd2 cut with the plain alphabet shrunk to the input's cells by drop (sieve_grammar Alphabet, sieve_axes Core.alphabet): only inputs with fewer cells than the 19 folded letters, records carry ab and never merge with fold (scripts/archive/sieve_pool.py l2xd-jobs --readback cut --alphabet drop)"
 writeup = "sito_stroju"
 status = "old"
 note = "Closed 26 Oct 2026 (FAKTA I199, I205): measures 1 to 3 took the share of foreign pieces F only to 0.5, the manuscript has 0.82 to 0.89 (I140), so 'does not read' is undecided; measure 4 with F to 0.89 failed its check. Abeceda vynechání nejvzácnějších písmen. Jobs as sieve_pool_l2xd2_cut (...s<shard>n<k>, ...c<p>_<a>_<lo>n<k>), no floor-1 classes; summary --alphabet drop. Check: data/results/2026-10-24_sieve_alphabet/2026-10-24_sieve_alphabet_check/sieve_alphabet_check_run.txt."
@@ -1571,7 +1571,7 @@ agent = "Nástroj hand2_survivor_read.py beze změny (trigram, žíhání, sudé
 id = "sieve_pool"
 pattern = '^sieve_pool_'
 title = "sieve pool · every axis, per hand"
-description = "machines of the grammar (program x rule x cell rule x quarter automaton) through floor 1, the readback and floors 2+3 per hand 1, 2, 3, with scribe settings drawn per core (scripts/sieve_pool.py, scripts/sieve_axes.py)"
+description = "machines of the grammar (program x rule x cell rule x quarter automaton) through floor 1, the readback and floors 2+3 per hand 1, 2, 3, with scribe settings drawn per core (scripts/archive/sieve_pool.py, scripts/archive/sieve_axes.py)"
 writeup = "sito_stroju"
 status = "reads"
 note = "Output is which axis values survive per hand (sieve_pool.py summary); a lower bound, 4 of 672 scribe settings a core. Runs only after the planted-machine check passed (data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt)."

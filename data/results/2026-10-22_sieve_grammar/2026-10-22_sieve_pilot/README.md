@@ -10,8 +10,8 @@ otazka = "The sieve of machines, floors 1 and 2 (catalog of conditions 22 Oct 20
 mira = "nezapsáno"
 nula = "nezapsáno"
 kontrola = "(before the pilot) planted machines from the grammar, RemoteFox's examples among them: one text of the machine is the \"manuscript\" (its own key, language, F), its values the centre, tol of sieve_targets.json around it; then DRAWS draws of a new key and language, each written at every F of F_GRID. Two readings of F: literal (one F of the grid per draw, F drawn) and axis (the draw passes when the text at ANY F passes: F is an axis the sieve scans, not a nuisance). A condition stays in floor 2 when every planted machine passes it in >= 95 % of the draws under the axis reading, else it is dropped (printed why); the literal reading is printed beside it. Then the conditions kept, jointly at one F…"
-skript = "scripts/sieve_grammar.py"
-skripty = ["scripts/sieve_grammar.py"]
+skript = "scripts/archive/analysis/sieve_grammar.py"
+skripty = ["scripts/archive/analysis/sieve_grammar.py"]
 commit = "83f07bf8"
 verdikt = "platí"
 vysledek = "gramatika strojů nedosáhne podílu `q` na začátku slova ani podílu hapaxů rukopisu. Patro 1 vyřadí 21,8 %, patro 2 72,4 % zbytku (hlavně šev M1), přežije 340 z 1 576 (21,6 %). Patro 3 nad 150 přeživšími vyřadí 150 ze 150: M20q (podíl `q` na začátku slova) padá ve všech; bez M20 60 z 60, M27x (podíl hapaxů) padá v 65 % a je jediný důvod u 30. Zjištění je o mechanismu: písař musí psát `q-` jen na začátek slova a slovník uzavřenější, než gramatika dá. · I152: Síto strojů nad gramatikou (vstup, pohyb, úprava, výstup, pravidlo otočení): patra 1 a 2 propustí 21,6 %, patro 3 nic; gramatika nedosáhne podílu `q` na začátku slova ani podílu hapaxů rukopisu (patro 1 vyřadí 343 z 1 576 (21,8 %), patro 2 893 z 1 233 (72,4 %, hlavně šev M1); přežije 340 z 1 576; patro 3 nad 150 přeživšími: 150 ze 150 ven, M20q (`q` na začátku slova) padá ve všech; bez M20 60 z 60 ven, M27x (podíl hapaxů) jediný důvod u 30)"

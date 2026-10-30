@@ -110,3 +110,14 @@ Dodatečně (vedlejší proud, mimo pravidlo): u zákona zkratky mají zákon i 
 | `examples/` | dvě noční měření přes krabičku |
 
 Testy: `tests/box/test_control_rule.py` (pravidlo předem nejde přepsat, síla, verdikty), `test_control_plant.py` (jen lokální chyby, plant W bit po bitu jako `word_order_operations`, nuly drží tvar, negativní v rámci plantu), `test_control_standard.py` (plant projde, negativní padnou, slepá míra = `control failed`, oba rámce u míry s cílem), `test_control_examples.py` (integration: obě ukázky na číslech výpisů).
+
+## Vytaženo ve fázi 1b refaktoringu (30. 10. 2026)
+
+| modul | co | odkud |
+|---|---|---|
+| `information` | `conditional_mi` (I(hodnota; stránka \| slovo)), `conditional_entropy`, `cross_word_correlation` | `page_e_given_skeleton.py` |
+| `page_value` | hodnota tokenu jako vlastnost stránky: `Token`, `groups_of`, `options`, nula `deal`, plant `page_plant`, písařské `slips` (`ERRORS`) | `bench_shape_page.py` |
+| `null_readings` | nula `permuted` (slova míchaná uvnitř stránky mezi slovy se stejnými okraji), kterou předepisuje skill | `null_readings.py` (archiv) |
+| `seam_shuffle` | nula `seam_shuffle` (drží šev: slova míchaná uvnitř stránky se stejným prvním a posledním glyfem) | `order_beyond_seam.py` (archiv) |
+
+Příklad: `from box.control.seam_shuffle import seam_shuffle; null = seam_shuffle(pages, random.Random(seed))`.

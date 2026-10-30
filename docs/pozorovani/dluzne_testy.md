@@ -10,7 +10,7 @@ Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. pyt
 - **[Písmeno navíc](../archiv/EXPERIMENTY_do_2026-10-29.md#ma-prvni-slovo-radku-znak-navic) na začátku řádku se jako konec předchozího slova chová jen u `s` a `o`.** U `y` a `d`, která dělají 51 až 65 % případů, to neplatí: po slově na `-y` přijde `q-` (33 %), za písmenem `y` stojí `k`, `t`, `ch` a `q` nikdy.
 - **[Šev](../../VLASTNOSTI.md#sev-mezi-slovy) přes konec řádku je opravdu přerušený a písmeno navíc ho nenahrazuje.** Poslední znak řádku říká o začátku dalšího řádku 0 ± 0,01 bitu ve všech podobách cíle; uvnitř řádku 0,09 až 0,26 bitu.
 - **Směr ve střídání prvního znaku řádku je skutečný, ale cyklus to není.** Přežije kontrolu, která drží složení podle polohy v odstavci (131 proti 74 ± 10), je u rukou 1 a 2 a hluboko v odstavci. O dva řádky níž ale krok nepokračuje, žádná délka cyklu nevyčnívá a směr nepatří zvlášť základu ani písmenu navíc, jen tomu, co je na začátku řádku vidět.
-- **Kontroly T2 a T4 selhaly kvůli šifře, ne kvůli testům.** Šifra M2 v `scripts/keyword_cipher.py` nemá pevné značky (jedna značka má průměrně 9,6 podoby) ani vzácná jádra (14 a 41 kusů). Po opravě: T4 pozná třídy tam, kde vzácné jádro je jedno heslo (shoda 0,57 a 0,87), a závěr T4 se zužuje: vyloučená je jen tahle podoba M2. T2 najde jen 13 ze 48 pevných značek, takže zůstává nerozhodnutý.
+- **Kontroly T2 a T4 selhaly kvůli šifře, ne kvůli testům.** Šifra M2 v `scripts/archive/keyword_cipher.py` nemá pevné značky (jedna značka má průměrně 9,6 podoby) ani vzácná jádra (14 a 41 kusů). Po opravě: T4 pozná třídy tam, kde vzácné jádro je jedno heslo (shoda 0,57 a 0,87), a závěr T4 se zužuje: vyloučená je jen tahle podoba M2. T2 najde jen 13 ze 48 pevných značek, takže zůstává nerozhodnutý.
 - **Sousední řádky se neliší hlavně v jedné části slova.** Liší se málo a tam, kde se liší, se části mění spolu, ne jedna na úkor druhých. Nejvíc se mezi řádky mění vysoký znak (ruce 2 a 3), nejmíň začátek slova.
 - **Jednotlivý znak mezi slovy není šev napsaný zvlášť.** Většinou je to odtržený první znak dalšího slova (`s aiin` = `saiin`, `l chedy` = `lchedy`). Po osamělém `y` přijde `q-` ve 12 až 13 %, po slově na `-y` ve 32 až 34 %. Znak `n`, druhý nejčastější konec slova, samostatně nestojí nikde: 3 z 1086 v textu a 0 ze 197 ve sloupcích a prstencích.
 - **Pro pomůcku z toho plyne:** nic z testovaného neukazuje stav, který by se přenášel z konce řádku, z okraje nebo z osamělého znaku na další slovo. Přenáší se jen uvnitř řádku, ze slova na slovo. Začátek řádku se řídí tím, co je vidět nad ním, a písmeno před slovem je odnímatelný přední kus slova, ne nastavení.
@@ -21,7 +21,7 @@ Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. pyt
 
 **Bity z řádku tabulky.** O kolik líp řádek tabulky předpoví daný začátek než rozložení všech začátků dohromady (dvojkový logaritmus poměru, řádek přitažený ke společnému rozložení). Kladné číslo znamená, že řádek sedí, záporné, že sedí hůř než nevědět nic.
 
-**Písmeno navíc.** Kritérium ze `scripts/extra_letter.py`: první slovo řádku se čte jako písmeno a základ, když je základ uvnitř řádků častější než celé slovo a stojí tam aspoň třikrát. Tady jen písmena `y`, `d`, `s`, `o`.
+**Písmeno navíc.** Kritérium ze `scripts/archive/analysis/extra_letter.py`: první slovo řádku se čte jako písmeno a základ, když je základ uvnitř řádků častější než celé slovo a stojí tam aspoň třikrát. Tady jen písmena `y`, `d`, `s`, `o`.
 
 **Zamíchání a zasazený signál.** U každého testu je vedle rukopisu kontrola, kde má vyjít nula (zamíchané značky, písmena nebo řádky), a text se zasazeným signálem, kde má vyjít jasně. Bez druhého se nedá říct, jestli nula znamená „není“, nebo „test by to neviděl“.
 
@@ -29,7 +29,7 @@ Spuštění z adresáře `data/`: `PYTHONPATH=../scripts uv run --project .. pyt
 
 **Otázka.** Nastavuje značka před řádkem začátek prvního slova řádku tak, jak by ho nastavil poslední znak slova před ním?
 
-**Jak se měřilo.** Sloupec a řádky čte `scripts/column_f49v.py`. Tabulka švu je z odstavcového textu [ruky 1](../../PISARI.md#kdo-co-napsal) a podruhé z celé [podoby A](../../RUKOPIS.md#dve-podoby-textu-a-a-b), pokaždé bez stránky f49v. Pro každý řádek pod značkou, která má v tabulce řádek, se spočítají bity z řádku vlastní značky a sečtou se. Kontroly: značky zamíchané mezi řádky (5000krát) a každá značka čtená řádkem náhodné jiné značky (5000krát). Síla: do řádků se zasadí začátky vylosované z řádku tabulky pro jejich značku a spočítá se, v kolika z 300 běhů vyjde p pod 0,05. Na f76r stojí značka před blokem řádků, bere se řádek hned pod ní a podruhé celý blok; tabulka z ruky 2 a z podoby B. Na f66r přepis značky s řádky nepáruje (34 značek, 32 řádků), hledá se tedy nejlepší párování, které drží pořadí, a stejné hledání běží i na zamíchaných značkách.
+**Jak se měřilo.** Sloupec a řádky čte `scripts/archive/analysis/column_f49v.py`. Tabulka švu je z odstavcového textu [ruky 1](../../PISARI.md#kdo-co-napsal) a podruhé z celé [podoby A](../../RUKOPIS.md#dve-podoby-textu-a-a-b), pokaždé bez stránky f49v. Pro každý řádek pod značkou, která má v tabulce řádek, se spočítají bity z řádku vlastní značky a sečtou se. Kontroly: značky zamíchané mezi řádky (5000krát) a každá značka čtená řádkem náhodné jiné značky (5000krát). Síla: do řádků se zasadí začátky vylosované z řádku tabulky pro jejich značku a spočítá se, v kolika z 300 běhů vyjde p pod 0,05. Na f76r stojí značka před blokem řádků, bere se řádek hned pod ní a podruhé celý blok; tabulka z ruky 2 a z podoby B. Na f66r přepis značky s řádky nepáruje (34 značek, 32 řádků), hledá se tedy nejlepší párování, které drží pořadí, a stejné hledání běží i na zamíchaných značkách.
 
 ![f76r, sloupec značek vlevo od řádků](../../images/cisla/f76r_okraj.jpg)
 
@@ -223,7 +223,7 @@ V závorce je, kolikrát kontrola dala aspoň tolik co rukopis. Ostatní oddíly
 
 **Otázka.** Proč testy T2 a T4 nenašly zasazené značky a třídy ve zkratce M2, a mění se po opravě kontroly jejich závěr?
 
-**Jak se měřilo.** Jádro `write` ze `scripts/keyword_cipher.py` je v `scripts/archive/analysis/owed_tests.py` okopírované tak, aby u každého napsaného slova vracelo, z čeho vzniklo (slovo vstupu, zvolené jádro, zvolená koncovka, třída, jestli je to značka). Kopie píše stejný text jako originál, slovo od slova (ověřeno u latiny i italštiny). Funkce testů (`uneven`, `class_test`, `kappa`) jsou importované ze `scripts/todo_mechanism.py` beze změny.
+**Jak se měřilo.** Jádro `write` ze `scripts/archive/keyword_cipher.py` je v `scripts/archive/analysis/owed_tests.py` okopírované tak, aby u každého napsaného slova vracelo, z čeho vzniklo (slovo vstupu, zvolené jádro, zvolená koncovka, třída, jestli je to značka). Kopie píše stejný text jako originál, slovo od slova (ověřeno u latiny i italštiny). Funkce testů (`uneven`, `class_test`, `kappa`) jsou importované ze `scripts/archive/analysis/todo_mechanism.py` beze změny.
 
 ### T4: třídy koncovek
 
@@ -244,7 +244,7 @@ V závorce je, kolikrát kontrola dala aspoň tolik co rukopis. Ostatní oddíly
 
 Hledání samo funguje: když se mu místo jádra dá slovo vstupu, vrátí třídy šifry přesně až na dvě sloučené (šifra jich má pět a koncovku `n` nepíše nikdy, takže hledání pěti tříd jednu spotřebuje na `n`).
 
-**Opravená kontrola.** Tři šifry, ve kterých vzácné jádro vzniká poctivě, bez značek, a napsané slovo se řeže znovu stejně jako u rukopisu: „mixed“ a „skeleton+vowel“ z `scripts/keyword_cipher.py` (jádro ze souhlásek slova, třída z poslední samohlásky) a nová „keyword“ (každé slovo vstupu má vlastní jádro, třída z posledního písmene). Čteno v režimu (b) jako v původním T4: 12 plných koncovek, třídy aspoň po dvou, čtyři třídy.
+**Opravená kontrola.** Tři šifry, ve kterých vzácné jádro vzniká poctivě, bez značek, a napsané slovo se řeže znovu stejně jako u rukopisu: „mixed“ a „skeleton+vowel“ z `scripts/archive/keyword_cipher.py` (jádro ze souhlásek slova, třída z poslední samohlásky) a nová „keyword“ (každé slovo vstupu má vlastní jádro, třída z posledního písmene). Čteno v režimu (b) jako v původním T4: 12 plných koncovek, třídy aspoň po dvou, čtyři třídy.
 
 | | dvojic | bez slučování | 4 třídy, odložená polovina | 95 % náhodných rozdělení | známé třídy | nalezené proti známým |
 |---|---|---|---|---|---|---|
@@ -269,7 +269,7 @@ Poslední sloupec je upravený Randův index (1 = stejné rozdělení). V režim
 
 ### T2: značky za běžná slova
 
-**Proč kontrola selhala.** T2 hledá slova, která se neřídí módou své koncovky. Značky v `scripts/keyword_cipher.py` ale nejsou pevná slova: značka projde šifrou jako každé jiné slovo a koncovku jí vybere móda archu a šev.
+**Proč kontrola selhala.** T2 hledá slova, která se neřídí módou své koncovky. Značky v `scripts/archive/keyword_cipher.py` ale nejsou pevná slova: značka projde šifrou jako každé jiné slovo a koncovku jí vybere móda archu a šev.
 
 | | latina | italština |
 |---|---|---|
@@ -298,7 +298,7 @@ Dohromady test najde 13 ze 48 pevných značek (27 %). Rovnoměrných je z nich 
 
 - Test má malou sílu i pro značky v té nejpříznivější podobě: pevné slovo najde v jednom případě ze čtyř. Že ruka 2 nemá žádné označené slovo, tedy proti značkám nemluví.
 - Falešně test skoro neoznačuje: 0 slov v deseti šifrových textech. Pět označených slov v ruce 3 (`chedy`, `ol`, `chckhy`, `air`, `okair`) je počet, jaký dá text se čtyřmi až osmi pevnými značkami (0 až 3 nalezené). Proti tomu stojí původní zjištění, že `gen_d` bez obsahu označí dvě slova, z toho `ol` a `chckhy`.
-- Značky, které se píšou s proměnnou koncovkou jako v `scripts/keyword_cipher.py`, T2 nevidí vůbec. Tahle podoba M2 zůstává tímhle testem neověřitelná.
+- Značky, které se píšou s proměnnou koncovkou jako v `scripts/archive/keyword_cipher.py`, T2 nevidí vůbec. Tahle podoba M2 zůstává tímhle testem neověřitelná.
 
 **Co to říká o pomůcce.** T4: pomůcka, kde jádro slova je celé heslo a koncovka jeho třída, je vyloučená; pomůcka, která z hesla bere začátek a z konce třídu, vyloučená není. T2: otázku, jestli `chedy` a `ol` v ruce 3 jsou značky za běžná slova, tenhle test neumí zavřít. Potřebovala by míru, která pevné značky najde aspoň ve třech případech ze čtyř.
 
@@ -467,6 +467,6 @@ Po znacích (ruka 1): `o` před `rkedam` a `lkeeol` +6,29; `s` před `aiin` +2,1
 - **Test 4, kontrola podle polohy.** Míchá mezi řádky téže ruky, ne téže stránky. Obliba určitého začátku na stránce nebo v odstavci v ní není držená; proto je návrat stejné hodnoty o dva až šest řádků níž nad kontrolou.
 - **Test 5, T4.** Šifra „keyword“ je moje, ne z projektu, a její jádra se po slepení dvou kusů občas shodnou u různých slov (proto známé třídy dávají u latiny 0,57, ne 1). Jako strop pro „jádro = heslo“ je tedy spíš nízká. Šifry nad ohýbaným textem jsem zkoušel jen dvě a jen nad dvěma texty.
 - **Test 5, T2.** Síla 13 ze 48 je z osmi textů. Značky jsem vzal jako nejčastější slova šablony; s jinými pevnými slovy může vyjít jinak.
-- **Test 6.** Části jsou odečtené jednoduchým pravidlem u každého slova, ne řezem ze `scripts/slot_rings.py`, který na část slov nesedí. V první verzi skriptu s tím řezem vyšlo totéž (vysoký znak v ruce 3 nejvíc), jen na méně dvojicích; ta verze ve výpisu není. Slabou změnu jedné části (v polovině slov řádku) test spolehlivě nevidí.
+- **Test 6.** Části jsou odečtené jednoduchým pravidlem u každého slova, ne řezem ze `scripts/archive/analysis/slot_rings.py`, který na část slov nesedí. V první verzi skriptu s tím řezem vyšlo totéž (vysoký znak v ruce 3 nejvíc), jen na méně dvojicích; ta verze ve výpisu není. Slabou změnu jedné části (v polovině slov řádku) test spolehlivě nevidí.
 - **Test 7 (a).** Čtení „první znak“ a „poslední znak“ si u `r` a `l` v ruce 1 půjčují stejný doklad (slovo před končí na `o`). U `s` čtení neoddělím vůbec. Mezery beru jisté i nejisté stejně; velká část osamělých znaků stojí právě u nejistých mezer, a tam je „odtržený kus slova“ skoro totéž co „přepisovatel si nebyl jistý mezerou“.
 - **Test 7 (c), (d).** Dvacet položek a osm dvojic. Výsledek (c) je průkazný, jeho výklad jako „znak a slovo je jedno slovo“ stojí na pěti položkách.

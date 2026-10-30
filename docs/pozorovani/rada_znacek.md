@@ -2,7 +2,7 @@
 
 > !! **Vysoká priorita.** Tři stránky mají vedle textu nebo v kresbě řadu jednotlivých značek a berou je ze společné zásoby tvarů, včetně vzácných. Kruh na f57v rozlišuje dva různé tvary, které přepis oba píše `r`, a sloupec na f49v dělá týž rozdíl. Na f66r stojí dva vzácné znaky kruhu hned za sebou ve stejném pořadí jako v kruhu. Je to společná abeceda značek, kandidát na stupnici pomůcky. Že by sloupec na f49v šel v pořadí kruhu, se [po kontrole tvarů na skenech](../../remotefox_analyza_kola_pokusy.md#je-sloupec-na-f49v-taz-rada-jako-kruh-na-f57v-a-sloupec-na-f66r) nepotvrdilo.
 
-Stav 3. 10. 2026. Skripty: `scripts/archive/analysis/column_f66r.py` (pořadí proti kruhu, obě stránky), `scripts/column_f49v.py` a `scripts/archive/analysis/margin_key.py` (co značka říká o svém řádku). Výpisy: `data/results/2026-10-02_column_f66r/column_f66r_run.txt`, `data/results/2026-10-02_column_f49v/column_f49v_run.txt`, `data/results/2026-10-02_margin_key/margin_key_run.txt`. Tvary znaků na skenech jsou srovnané v `docs/pozorovani/cisla.md`; otázky, které tam zůstaly otevřené (`e` proti 16. místu kruhu, oblouček, číslice 1 až 5, polohy slov na f66r, stupnice v kresbách), jsou rozhodnuté na skenu f49v ve dvojnásobném rozlišení v `docs/pozorovani/skeny_dluhy.md`.
+Stav 3. 10. 2026. Skripty: `scripts/archive/analysis/column_f66r.py` (pořadí proti kruhu, obě stránky), `scripts/archive/analysis/column_f49v.py` a `scripts/archive/analysis/margin_key.py` (co značka říká o svém řádku). Výpisy: `data/results/2026-10-02_column_f66r/column_f66r_run.txt`, `data/results/2026-10-02_column_f49v/column_f49v_run.txt`, `data/results/2026-10-02_margin_key/margin_key_run.txt`. Tvary znaků na skenech jsou srovnané v `docs/pozorovani/cisla.md`; otázky, které tam zůstaly otevřené (`e` proti 16. místu kruhu, oblouček, číslice 1 až 5, polohy slov na f66r, stupnice v kresbách), jsou rozhodnuté na skenu f49v ve dvojnásobném rozlišení v `docs/pozorovani/skeny_dluhy.md`.
 
 ## Tři místa
 
@@ -74,7 +74,7 @@ y | o y | d | o p @169 | x | d y | p | p y | o d p c @172 | x t | o l r t | o x 
 
 Druhá půlka vypadá jako průchody začínající na `o`, ale proti zamíchání to neobstojí: kroků zpět 12 proti 14,5 (stejně dobré v 9 % zamíchání), nejdelší průchod 5 znaků (7 %). Společná je tedy zásoba znaků, ne prokazatelně pořadí.
 
-Značka o obsahu svého řádku neříká nic měřitelného ani tady, ani na f49v (`docs/pozorovani/ocima_kontroly.md`, `scripts/column_f49v.py`).
+Značka o obsahu svého řádku neříká nic měřitelného ani tady, ani na f49v (`docs/pozorovani/ocima_kontroly.md`, `scripts/archive/analysis/column_f49v.py`).
 
 ## Sloupec slov na f66r
 

@@ -821,7 +821,7 @@ fakta = []
 id = "T077"
 oddil = "3. Stroje a šifry"
 nazev = "Mřížka mimo test periody"
-co = "(`scripts/grille_test.py`): přední proti přednímu kusu, nad znaky, políčko = kus, velikost po arších."
+co = "(`scripts/archive/analysis/grille_test.py`): přední proti přednímu kusu, nad znaky, políčko = kus, velikost po arších."
 fakta = []
 
 [[ukol]]

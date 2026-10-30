@@ -39,7 +39,7 @@ Všechno níže je spočítané v `scripts/archive/analysis/todo_parallels.py` (
 
 1. **Vracející se fráze jazyka to nejsou.** Skutečný text jakéhokoli druhu jich má desetkrát až stokrát víc a opakuje je doslova.
 2. **Opisování s obměnou to není.** Když jsem do zamíchaného textu vložila šedesát okopírovaných řad s jedním až dvěma změněnými slovy, hledání je našlo a každá vážila přes 30. Takových míst má rukopis deset (zamíchaný text jedno až tři), takže okopírovaných řad je v celé knize nejvýš kolem deseti.
-3. **Vyrobí je malá zásoba slov sama.** Text bez obsahu z generátoru (`scripts/gen_e.py`) má paralel stejně jako rukopis, stejně málo doslovných a stejně dlouhé řady. Paralely tedy rukopis od postupu bez obsahu neodliší.
+3. **Vyrobí je malá zásoba slov sama.** Text bez obsahu z generátoru (`scripts/archive/gen_e.py`) má paralel stejně jako rukopis, stejně málo doslovných a stejně dlouhé řady. Paralely tedy rukopis od postupu bez obsahu neodliší.
 
 Stránka je materiál k prohlížení. Nejvýš prvních deset míst může být něco víc než náhoda a zásoba slov.
 

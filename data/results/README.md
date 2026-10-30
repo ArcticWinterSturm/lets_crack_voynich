@@ -55,12 +55,12 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
 | [hruba_replace_strength](2026-10-19_hruba_old/2026-10-26_hruba_replace_strength/README.md) | hruba_old | ne | I199 | `scripts/archive/analysis/hruba_replace_strength.py` |
-| [lamac_ramstav_fixed_control](2026-10-21_lamac_ramstav/2026-10-26_lamac_ramstav_fixed_control/README.md) | lamac_ramstav | ne | I191 | `scripts/lamac_ramstav.py` |
-| [lamac_ramstav_shift](2026-10-21_lamac_ramstav/2026-10-26_lamac_ramstav_shift/README.md) | lamac_ramstav | ne | I191 | `scripts/lamac_ramstav.py` |
-| [sieve_targets_remotefox](2026-10-22_sieve_targets/2026-10-26_sieve_targets_remotefox/README.md) | sieve_targets | — | — | `scripts/sieve_targets.py` |
-| [sieve_pool_check_m4](2026-10-23_sieve_pool/2026-10-26_sieve_pool_check_m4/README.md) | sieve_pool | kontrola neprošla / ne | I205 | `scripts/sieve_pool.py` |
-| [sieve_pool_check_m4_zl](2026-10-23_sieve_pool/2026-10-26_sieve_pool_check_m4_zl/README.md) | sieve_pool | — | — | `scripts/sieve_pool.py` |
-| [sieve_pool_negative_m4](2026-10-23_sieve_pool/2026-10-26_sieve_pool_negative_m4/README.md) | sieve_pool | kontrola neprošla / ne | I205 | `scripts/sieve_pool.py` |
+| [lamac_ramstav_fixed_control](2026-10-21_lamac_ramstav/2026-10-26_lamac_ramstav_fixed_control/README.md) | lamac_ramstav | ne | I191 | `scripts/archive/lamac_ramstav.py` |
+| [lamac_ramstav_shift](2026-10-21_lamac_ramstav/2026-10-26_lamac_ramstav_shift/README.md) | lamac_ramstav | ne | I191 | `scripts/archive/lamac_ramstav.py` |
+| [sieve_targets_remotefox](2026-10-22_sieve_targets/2026-10-26_sieve_targets_remotefox/README.md) | sieve_targets | — | — | `scripts/archive/analysis/sieve_targets.py` |
+| [sieve_pool_check_m4](2026-10-23_sieve_pool/2026-10-26_sieve_pool_check_m4/README.md) | sieve_pool | kontrola neprošla / ne | I205 | `scripts/archive/sieve_pool.py` |
+| [sieve_pool_check_m4_zl](2026-10-23_sieve_pool/2026-10-26_sieve_pool_check_m4_zl/README.md) | sieve_pool | — | — | `scripts/archive/sieve_pool.py` |
+| [sieve_pool_negative_m4](2026-10-23_sieve_pool/2026-10-26_sieve_pool_negative_m4/README.md) | sieve_pool | kontrola neprošla / ne | I205 | `scripts/archive/sieve_pool.py` |
 | [abbreviation_law_a_glyphs](2026-10-26_abbreviation_law_a_glyphs/README.md) | — | platí | I207 | `scripts/abbreviation_law.py` |
 | [beak_window_items](2026-10-26_beak_window_words/2026-10-26_beak_window_items/README.md) | beak_window_words | nerozhodnuto / s výhradou | I231 | `scripts/beak_window_words.py` |
 | [beak_window_words_look1](2026-10-26_beak_window_words/2026-10-26_beak_window_words_look1/README.md) | beak_window_words | nerozhodnuto | — | `scripts/beak_window_words.py` |
@@ -129,11 +129,11 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [lamac_ramstav_shift_control](2026-10-21_lamac_ramstav/2026-10-25_lamac_ramstav_shift_control/README.md) | lamac_ramstav | ne | I191 | `scripts/lamac_ramstav.py` |
+| [lamac_ramstav_shift_control](2026-10-21_lamac_ramstav/2026-10-25_lamac_ramstav_shift_control/README.md) | lamac_ramstav | ne | I191 | `scripts/archive/lamac_ramstav.py` |
 | [sieve_survivor_read2](2026-10-24_sieve_survivor_read/2026-10-25_sieve_survivor_read2/README.md) | sieve_survivor_read | ne / s výhradou | I184 | `scripts/archive/sieve_survivor_read.py` |
 | [cipher_units_slots](2026-10-25_cipher_units_slots/README.md) | — | zčásti / s výhradou | I190 | `scripts/cipher_units_slots.py` |
 | [cipher_units_slots_band](2026-10-25_cipher_units_slots_band/README.md) | — | zčásti / s výhradou | I190 | `scripts/cipher_units_slots.py` |
-| [sieve_f_regime_check](2026-10-25_sieve_f_regime_check/README.md) | — | — | — | `scripts/sieve_f_regime_check.py` |
+| [sieve_f_regime_check](2026-10-25_sieve_f_regime_check/README.md) | — | — | — | `scripts/archive/sieve_f_regime_check.py` |
 | [wheel_coverage_bound](2026-10-25_wheel_coverage_bound/README.md) | — | platí | I188 | `scripts/wheel_coverage_bound.py` |
 | [wheel_letter_turn_blocks](2026-10-25_wheel_letter_turn/2026-10-25_wheel_letter_turn_blocks/README.md) | wheel_letter_turn | ne | I189 | `scripts/wheel_letter_turn.py` |
 | [wheel_letter_turn_counter](2026-10-25_wheel_letter_turn/2026-10-25_wheel_letter_turn_counter/README.md) | wheel_letter_turn | ne | I189 | `scripts/wheel_letter_turn.py` |
@@ -146,9 +146,9 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [sieve_pool_check_m3](2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3/README.md) | sieve_pool | kontrola prošla / platí | I187 | `scripts/sieve_pool.py` |
-| [sieve_pool_check_m3u](2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3u/README.md) | sieve_pool | kontrola prošla / platí | I187 | `scripts/sieve_pool.py` |
-| [sieve_pool_span_cost](2026-10-23_sieve_pool/2026-10-24_sieve_pool_span_cost/README.md) | sieve_pool | — | — | `scripts/sieve_pool.py` |
+| [sieve_pool_check_m3](2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3/README.md) | sieve_pool | kontrola prošla / platí | I187 | `scripts/archive/sieve_pool.py` |
+| [sieve_pool_check_m3u](2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3u/README.md) | sieve_pool | kontrola prošla / platí | I187 | `scripts/archive/sieve_pool.py` |
+| [sieve_pool_span_cost](2026-10-23_sieve_pool/2026-10-24_sieve_pool_span_cost/README.md) | sieve_pool | — | — | `scripts/archive/sieve_pool.py` |
 | [cipher_units](2026-10-24_cipher_units/README.md) | — | ne | I182 | `scripts/cipher_units.py` |
 | [cipher_units_rs](2026-10-24_cipher_units_rs/README.md) | — | ne | I182 | `scripts/cipher_units.py` |
 | [hand2_survivor_read](2026-10-24_hand2_survivor_read/README.md) | — | žádný ruku 2 nečte / s výhradou | I179 | `scripts/archive/analysis/hand2_survivor_read.py` |
@@ -158,8 +158,8 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [inverse_sieve_check_small](2026-10-24_inverse_sieve/2026-10-24_inverse_sieve_check_small/README.md) | inverse_sieve | kontrola neprošla | — | `scripts/archive/analysis/inverse_sieve.py` |
 | [inverse_sieve_manuscript](2026-10-24_inverse_sieve/2026-10-24_inverse_sieve_manuscript/README.md) | inverse_sieve | kontrola neprošla / ne | I178 | `scripts/archive/analysis/inverse_sieve.py` |
 | [l2xd2_compl](2026-10-24_l2xd2_compl/README.md) | — | — | — | nezapsáno |
-| [native_sieve_selfcheck_span_aarch64](2026-10-24_native_sieve/2026-10-24_native_sieve_selfcheck_span_aarch64/README.md) | native_sieve | — | — | `scripts/native_sieve.py` |
-| [native_sieve_selfcheck_span_x86](2026-10-24_native_sieve/2026-10-24_native_sieve_selfcheck_span_x86/README.md) | native_sieve | — | — | `scripts/native_sieve.py` |
+| [native_sieve_selfcheck_span_aarch64](2026-10-24_native_sieve/2026-10-24_native_sieve_selfcheck_span_aarch64/README.md) | native_sieve | — | — | `scripts/archive/native_sieve.py` |
+| [native_sieve_selfcheck_span_x86](2026-10-24_native_sieve/2026-10-24_native_sieve_selfcheck_span_x86/README.md) | native_sieve | — | — | `scripts/archive/native_sieve.py` |
 | [sieve_alphabet_check](2026-10-24_sieve_alphabet/2026-10-24_sieve_alphabet_check/README.md) | sieve_alphabet | platí | I185 | `scripts/archive/analysis/sieve_alphabet.py` |
 | [sieve_alphabet_letters](2026-10-24_sieve_alphabet/2026-10-24_sieve_alphabet_letters/README.md) | sieve_alphabet | platí | I185 | `scripts/archive/analysis/sieve_alphabet.py` |
 | [sieve_alphabet_regress](2026-10-24_sieve_alphabet/2026-10-24_sieve_alphabet_regress/README.md) | sieve_alphabet | platí | I185 | `scripts/archive/analysis/sieve_alphabet.py` |
@@ -167,12 +167,12 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [sieve_fix_impact_cost](2026-10-24_sieve_fix_impact_cost/README.md) | — | platí | I180 | `scripts/archive/analysis/sieve_fix_impact.py` |
 | [sieve_profile_native](2026-10-24_sieve_profile/2026-10-24_sieve_profile_native/README.md) | sieve_profile | platí | — | `scripts/archive/sieve_profile.py` |
 | [sieve_profile_python](2026-10-24_sieve_profile/2026-10-24_sieve_profile_python/README.md) | sieve_profile | — | — | `scripts/archive/sieve_profile.py` |
-| [sieve_readback_audit_control](2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_control/README.md) | sieve_readback_audit | zčásti | — | `scripts/sieve_readback_audit.py` |
-| [sieve_readback_audit_control_designed](2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_control_designed/README.md) | sieve_readback_audit | zčásti | — | `scripts/sieve_readback_audit.py` |
-| [sieve_readback_audit_examples](2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_examples/README.md) | sieve_readback_audit | — | — | `scripts/sieve_readback_audit.py` |
-| [sieve_readback_audit_measure](2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_measure/README.md) | sieve_readback_audit | zčásti | — | `scripts/sieve_readback_audit.py` |
-| [sieve_readback_audit_measure_designed](2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_measure_designed/README.md) | sieve_readback_audit | zčásti | — | `scripts/sieve_readback_audit.py` |
-| [sieve_readback_audit_sample](2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_sample/README.md) | sieve_readback_audit | zčásti | — | `scripts/sieve_readback_audit.py` |
+| [sieve_readback_audit_control](2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_control/README.md) | sieve_readback_audit | zčásti | — | `scripts/archive/analysis/sieve_readback_audit.py` |
+| [sieve_readback_audit_control_designed](2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_control_designed/README.md) | sieve_readback_audit | zčásti | — | `scripts/archive/analysis/sieve_readback_audit.py` |
+| [sieve_readback_audit_examples](2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_examples/README.md) | sieve_readback_audit | — | — | `scripts/archive/analysis/sieve_readback_audit.py` |
+| [sieve_readback_audit_measure](2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_measure/README.md) | sieve_readback_audit | zčásti | — | `scripts/archive/analysis/sieve_readback_audit.py` |
+| [sieve_readback_audit_measure_designed](2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_measure_designed/README.md) | sieve_readback_audit | zčásti | — | `scripts/archive/analysis/sieve_readback_audit.py` |
+| [sieve_readback_audit_sample](2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_sample/README.md) | sieve_readback_audit | zčásti | — | `scripts/archive/analysis/sieve_readback_audit.py` |
 | [sieve_survivor_read2_check](2026-10-24_sieve_survivor_read/2026-10-24_sieve_survivor_read2_check/README.md) | sieve_survivor_read | ne / s výhradou | I184 | `scripts/archive/sieve_survivor_read.py` |
 | [sieve_survivor_read2_jobs](2026-10-24_sieve_survivor_read/2026-10-24_sieve_survivor_read2_jobs/README.md) | sieve_survivor_read | — | — | `scripts/archive/sieve_survivor_read.py` |
 | [sieve_survivor_read_groups](2026-10-24_sieve_survivor_read/2026-10-24_sieve_survivor_read_groups/README.md) | sieve_survivor_read | — | — | `scripts/archive/sieve_survivor_read.py` |
@@ -194,29 +194,29 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [kostra_p4c_skip_readback_control](2026-10-22_kostra_p4c/2026-10-23_kostra_p4c_skip_readback_control/README.md) | kostra_p4c | nerozhodnuto | — | `scripts/archive/analysis/kostra_p4c_skip_readback.py` |
 | [kostra_p4c_skip_readback_control_seeded](2026-10-22_kostra_p4c/2026-10-23_kostra_p4c_skip_readback_control_seeded/README.md) | kostra_p4c | nerozhodnuto | — | `scripts/archive/analysis/kostra_p4c_skip_readback.py` |
 | [kostra_p4c_skip_readback_control_seeded_remotefox](2026-10-22_kostra_p4c/2026-10-23_kostra_p4c_skip_readback_control_seeded_remotefox/README.md) | kostra_p4c | nerozhodnuto | — | `scripts/archive/analysis/kostra_p4c_skip_readback.py` |
-| [line_start_state_remotefox](2026-10-22_line_start_state/2026-10-23_line_start_state_remotefox/README.md) | line_start_state | — | — | `scripts/line_start_state.py` |
-| [line_start_state_seeded](2026-10-22_line_start_state/2026-10-23_line_start_state_seeded/README.md) | line_start_state | s výhradou | I159 | `scripts/line_start_state.py` |
-| [line_start_state_seeded_remotefox](2026-10-22_line_start_state/2026-10-23_line_start_state_seeded_remotefox/README.md) | line_start_state | s výhradou | I159 | `scripts/line_start_state.py` |
-| [marker_position_five_reps30_seeded](2026-10-22_marker_position/2026-10-23_marker_position_five_reps30_seeded/README.md) | marker_position | žádný verdikt fakta se neobrátil / s výhradou | I165 | `scripts/marker_position.py` |
-| [marker_position_five_reps30_seeded_remotefox](2026-10-22_marker_position/2026-10-23_marker_position_five_reps30_seeded_remotefox/README.md) | marker_position | žádný verdikt fakta se neobrátil / s výhradou | I165 | `scripts/marker_position.py` |
-| [marker_position_remotefox](2026-10-22_marker_position/2026-10-23_marker_position_remotefox/README.md) | marker_position | — | — | `scripts/marker_position.py` |
-| [marker_position_seeded](2026-10-22_marker_position/2026-10-23_marker_position_seeded/README.md) | marker_position | s výhradou | I165 | `scripts/marker_position.py` |
-| [marker_position_seeded_remotefox](2026-10-22_marker_position/2026-10-23_marker_position_seeded_remotefox/README.md) | marker_position | — | — | `scripts/marker_position.py` |
+| [line_start_state_remotefox](2026-10-22_line_start_state/2026-10-23_line_start_state_remotefox/README.md) | line_start_state | — | — | `scripts/archive/analysis/line_start_state.py` |
+| [line_start_state_seeded](2026-10-22_line_start_state/2026-10-23_line_start_state_seeded/README.md) | line_start_state | s výhradou | I159 | `scripts/archive/analysis/line_start_state.py` |
+| [line_start_state_seeded_remotefox](2026-10-22_line_start_state/2026-10-23_line_start_state_seeded_remotefox/README.md) | line_start_state | s výhradou | I159 | `scripts/archive/analysis/line_start_state.py` |
+| [marker_position_five_reps30_seeded](2026-10-22_marker_position/2026-10-23_marker_position_five_reps30_seeded/README.md) | marker_position | žádný verdikt fakta se neobrátil / s výhradou | I165 | `scripts/archive/analysis/marker_position.py` |
+| [marker_position_five_reps30_seeded_remotefox](2026-10-22_marker_position/2026-10-23_marker_position_five_reps30_seeded_remotefox/README.md) | marker_position | žádný verdikt fakta se neobrátil / s výhradou | I165 | `scripts/archive/analysis/marker_position.py` |
+| [marker_position_remotefox](2026-10-22_marker_position/2026-10-23_marker_position_remotefox/README.md) | marker_position | — | — | `scripts/archive/analysis/marker_position.py` |
+| [marker_position_seeded](2026-10-22_marker_position/2026-10-23_marker_position_seeded/README.md) | marker_position | s výhradou | I165 | `scripts/archive/analysis/marker_position.py` |
+| [marker_position_seeded_remotefox](2026-10-22_marker_position/2026-10-23_marker_position_seeded_remotefox/README.md) | marker_position | — | — | `scripts/archive/analysis/marker_position.py` |
 | [q_origin_remotefox](2026-10-22_q_origin/2026-10-23_q_origin_remotefox/README.md) | q_origin | — | — | `scripts/q_origin.py` |
 | [q_origin_seeded](2026-10-22_q_origin/2026-10-23_q_origin_seeded/README.md) | q_origin | — | — | `scripts/q_origin.py` |
 | [q_origin_seeded_remotefox](2026-10-22_q_origin/2026-10-23_q_origin_seeded_remotefox/README.md) | q_origin | — | — | `scripts/q_origin.py` |
-| [quarter_automaton_hmm_f49v_remotefox](2026-10-22_quarter_automaton/2026-10-23_quarter_automaton_hmm_f49v_remotefox/README.md) | quarter_automaton | — | — | `scripts/quarter_automaton.py` |
-| [quarter_automaton_hmm_f66r_seeded_remotefox](2026-10-22_quarter_automaton/2026-10-23_quarter_automaton_hmm_f66r_seeded_remotefox/README.md) | quarter_automaton | — | — | `scripts/quarter_automaton.py` |
-| [quarter_automaton_remotefox](2026-10-22_quarter_automaton/2026-10-23_quarter_automaton_remotefox/README.md) | quarter_automaton | — | — | `scripts/quarter_automaton.py` |
-| [quarter_automaton_seeded](2026-10-22_quarter_automaton/2026-10-23_quarter_automaton_seeded/README.md) | quarter_automaton | s výhradou | I166 | `scripts/quarter_automaton.py` |
-| [quarter_automaton_seeded_remotefox](2026-10-22_quarter_automaton/2026-10-23_quarter_automaton_seeded_remotefox/README.md) | quarter_automaton | s výhradou | I166 | `scripts/quarter_automaton.py` |
+| [quarter_automaton_hmm_f49v_remotefox](2026-10-22_quarter_automaton/2026-10-23_quarter_automaton_hmm_f49v_remotefox/README.md) | quarter_automaton | — | — | `scripts/archive/analysis/quarter_automaton.py` |
+| [quarter_automaton_hmm_f66r_seeded_remotefox](2026-10-22_quarter_automaton/2026-10-23_quarter_automaton_hmm_f66r_seeded_remotefox/README.md) | quarter_automaton | — | — | `scripts/archive/analysis/quarter_automaton.py` |
+| [quarter_automaton_remotefox](2026-10-22_quarter_automaton/2026-10-23_quarter_automaton_remotefox/README.md) | quarter_automaton | — | — | `scripts/archive/analysis/quarter_automaton.py` |
+| [quarter_automaton_seeded](2026-10-22_quarter_automaton/2026-10-23_quarter_automaton_seeded/README.md) | quarter_automaton | s výhradou | I166 | `scripts/archive/analysis/quarter_automaton.py` |
+| [quarter_automaton_seeded_remotefox](2026-10-22_quarter_automaton/2026-10-23_quarter_automaton_seeded_remotefox/README.md) | quarter_automaton | s výhradou | I166 | `scripts/archive/analysis/quarter_automaton.py` |
 | [seam_physics_remotefox](2026-10-22_seam_physics/2026-10-23_seam_physics_remotefox/README.md) | seam_physics | — | — | `scripts/archive/analysis/seam_physics.py` |
 | [seam_physics_seeded_remotefox](2026-10-22_seam_physics/2026-10-23_seam_physics_seeded_remotefox/README.md) | seam_physics | — | — | `scripts/archive/analysis/seam_physics.py` |
 | [seam_ring_place_remotefox](2026-10-22_seam_ring_place/2026-10-23_seam_ring_place_remotefox/README.md) | seam_ring_place | — | — | `scripts/archive/analysis/seam_ring_place.py` |
 | [seam_ring_place_seeded_remotefox](2026-10-22_seam_ring_place/2026-10-23_seam_ring_place_seeded_remotefox/README.md) | seam_ring_place | — | — | `scripts/archive/analysis/seam_ring_place.py` |
-| [sieve_pilot_marker](2026-10-22_sieve_grammar/2026-10-23_sieve_pilot_marker/README.md) | sieve_grammar | žádná poloha není pseudonáhodná značka / s výhradou | I165 | `scripts/sieve_grammar.py` |
-| [sieve_targets_bench_e](2026-10-22_sieve_targets/2026-10-23_sieve_targets_bench_e/README.md) | sieve_targets | rozhodnutí remotefoxe 23. 10 / s výhradou / platí | I173, I175 | `scripts/sieve_targets.py` |
-| [sieve_targets_m28](2026-10-22_sieve_targets/2026-10-23_sieve_targets_m28/README.md) | sieve_targets | — | — | `scripts/sieve_targets.py` |
+| [sieve_pilot_marker](2026-10-22_sieve_grammar/2026-10-23_sieve_pilot_marker/README.md) | sieve_grammar | žádná poloha není pseudonáhodná značka / s výhradou | I165 | `scripts/archive/analysis/sieve_grammar.py` |
+| [sieve_targets_bench_e](2026-10-22_sieve_targets/2026-10-23_sieve_targets_bench_e/README.md) | sieve_targets | rozhodnutí remotefoxe 23. 10 / s výhradou / platí | I173, I175 | `scripts/archive/analysis/sieve_targets.py` |
+| [sieve_targets_m28](2026-10-22_sieve_targets/2026-10-23_sieve_targets_m28/README.md) | sieve_targets | — | — | `scripts/archive/analysis/sieve_targets.py` |
 | [bench_reading_axis_seeded](2026-10-23_bench_reading_axis/2026-10-23_bench_reading_axis_seeded/README.md) | bench_reading_axis | — | — | `scripts/bench_reading_axis.py` |
 | [bench_reading_axis_seeded_zl](2026-10-23_bench_reading_axis/2026-10-23_bench_reading_axis_seeded_zl/README.md) | bench_reading_axis | — | — | `scripts/bench_reading_axis.py` |
 | [bench_reading_axis_zl](2026-10-23_bench_reading_axis/2026-10-23_bench_reading_axis_zl/README.md) | bench_reading_axis | — | — | `scripts/bench_reading_axis.py` |
@@ -224,11 +224,11 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [l2xd_cut](2026-10-23_l2xd_cut/README.md) | — | — | — | nezapsáno |
 | [l2xd_cut_cost](2026-10-23_l2xd_cut_cost/README.md) | — | — | — | nezapsáno |
 | [page_readings](2026-10-23_page_readings/README.md) | — | — | — | `scripts/page_readings.py` |
-| [sieve_pool_check](2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/README.md) | sieve_pool | kontrola prošla, cena je známá / rozhodnutí remotefoxe 23. 10 / kontrola prošla / platí | I168, I181 | `scripts/sieve_pool.py` |
-| [sieve_pool_check_3lang](2026-10-23_sieve_pool/2026-10-23_sieve_pool_check_3lang/README.md) | sieve_pool | — | — | `scripts/sieve_pool.py` |
-| [sieve_pool_pilot_l2](2026-10-23_sieve_pool/2026-10-23_sieve_pool_pilot_l2/README.md) | sieve_pool | kontrola prošla, cena je známá / platí | I168 | `scripts/sieve_pool.py` |
-| [sieve_pool_pilot_l2_m1](2026-10-23_sieve_pool/2026-10-23_sieve_pool_pilot_l2_m1/README.md) | sieve_pool | kontrola prošla, cena je známá | — | `scripts/sieve_pool.py` |
-| [sieve_pool_skip_pilot](2026-10-23_sieve_pool/2026-10-23_sieve_pool_skip_pilot/README.md) | sieve_pool | nerozhodnuto / s výhradou | I172 | `scripts/sieve_pool.py` |
+| [sieve_pool_check](2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/README.md) | sieve_pool | kontrola prošla, cena je známá / rozhodnutí remotefoxe 23. 10 / kontrola prošla / platí | I168, I181 | `scripts/archive/sieve_pool.py` |
+| [sieve_pool_check_3lang](2026-10-23_sieve_pool/2026-10-23_sieve_pool_check_3lang/README.md) | sieve_pool | — | — | `scripts/archive/sieve_pool.py` |
+| [sieve_pool_pilot_l2](2026-10-23_sieve_pool/2026-10-23_sieve_pool_pilot_l2/README.md) | sieve_pool | kontrola prošla, cena je známá / platí | I168 | `scripts/archive/sieve_pool.py` |
+| [sieve_pool_pilot_l2_m1](2026-10-23_sieve_pool/2026-10-23_sieve_pool_pilot_l2_m1/README.md) | sieve_pool | kontrola prošla, cena je známá | — | `scripts/archive/sieve_pool.py` |
+| [sieve_pool_skip_pilot](2026-10-23_sieve_pool/2026-10-23_sieve_pool_skip_pilot/README.md) | sieve_pool | nerozhodnuto / s výhradou | I172 | `scripts/archive/sieve_pool.py` |
 | [word_link_check_machines](2026-10-23_word_link_check/2026-10-23_word_link_check_machines/README.md) | word_link_check | platí | I162 | `scripts/archive/analysis/word_link_check.py` |
 | [word_link_check_remotefox](2026-10-23_word_link_check/2026-10-23_word_link_check_remotefox/README.md) | word_link_check | — | — | `scripts/archive/analysis/word_link_check.py` |
 | [word_link_check_seeded_remotefox](2026-10-23_word_link_check/2026-10-23_word_link_check_seeded_remotefox/README.md) | word_link_check | — | — | `scripts/archive/analysis/word_link_check.py` |
@@ -254,21 +254,21 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [label_state](2026-10-22_label_state/README.md) | — | popisky stav nepotřebují / platí | I161 | `scripts/label_state.py` |
 | [navrh_sev_jako_podminka_2026-10-22](2026-10-22_navrh_sev_jako_podminka_2026-10-22/README.md) | — | ne / s výhradou | I151 | nezapsáno |
 | [row_shift_geometry](2026-10-22_row_shift_geometry/README.md) | — | vlastnost kola, ne textu / platí | I157 | `scripts/archive/analysis/row_shift_geometry.py` |
-| [sieve_axes_survivors](2026-10-22_sieve_grammar/2026-10-22_sieve_axes_survivors/README.md) | sieve_grammar | — | — | `scripts/sieve_grammar.py` |
-| [sieve_check](2026-10-22_sieve_grammar/2026-10-22_sieve_check/README.md) | sieve_grammar | platí | I152 | `scripts/sieve_grammar.py` |
-| [sieve_check3](2026-10-22_sieve_grammar/2026-10-22_sieve_check3/README.md) | sieve_grammar | platí | I152 | `scripts/sieve_grammar.py` |
-| [sieve_check3_axes](2026-10-22_sieve_grammar/2026-10-22_sieve_check3_axes/README.md) | sieve_grammar | — | — | `scripts/sieve_grammar.py` |
-| [sieve_check3_marker](2026-10-22_sieve_grammar/2026-10-22_sieve_check3_marker/README.md) | sieve_grammar | — | — | `scripts/sieve_grammar.py` |
-| [sieve_check3_seam](2026-10-22_sieve_grammar/2026-10-22_sieve_check3_seam/README.md) | sieve_grammar | — | — | `scripts/sieve_grammar.py` |
-| [sieve_pilot](2026-10-22_sieve_grammar/2026-10-22_sieve_pilot/README.md) | sieve_grammar | platí | I152 | `scripts/sieve_grammar.py` |
-| [sieve_pilot3](2026-10-22_sieve_grammar/2026-10-22_sieve_pilot3/README.md) | sieve_grammar | platí | I152 | `scripts/sieve_grammar.py` |
-| [sieve_pilot3_noM20](2026-10-22_sieve_grammar/2026-10-22_sieve_pilot3_noM20/README.md) | sieve_grammar | platí | I152 | `scripts/sieve_grammar.py` |
-| [sieve_pilot3_survivors](2026-10-22_sieve_grammar/2026-10-22_sieve_pilot3_survivors/README.md) | sieve_grammar | — | — | `scripts/sieve_grammar.py` |
-| [sieve_pilot_axes](2026-10-22_sieve_grammar/2026-10-22_sieve_pilot_axes/README.md) | sieve_grammar | — | — | `scripts/sieve_grammar.py` |
-| [sieve_pilot_seam](2026-10-22_sieve_grammar/2026-10-22_sieve_pilot_seam/README.md) | sieve_grammar | — | — | `scripts/sieve_grammar.py` |
-| [sieve_readback_check](2026-10-22_sieve_readback/2026-10-22_sieve_readback_check/README.md) | sieve_readback | řeže silně / s výhradou | I158 | `scripts/sieve_readback.py` |
-| [sieve_readback_pilot](2026-10-22_sieve_readback/2026-10-22_sieve_readback_pilot/README.md) | sieve_readback | řeže silně / s výhradou | I158 | `scripts/sieve_readback.py` |
-| [sieve_readback_survivors](2026-10-22_sieve_readback/2026-10-22_sieve_readback_survivors/README.md) | sieve_readback | — | — | `scripts/sieve_readback.py` |
+| [sieve_axes_survivors](2026-10-22_sieve_grammar/2026-10-22_sieve_axes_survivors/README.md) | sieve_grammar | — | — | `scripts/archive/analysis/sieve_grammar.py` |
+| [sieve_check](2026-10-22_sieve_grammar/2026-10-22_sieve_check/README.md) | sieve_grammar | platí | I152 | `scripts/archive/analysis/sieve_grammar.py` |
+| [sieve_check3](2026-10-22_sieve_grammar/2026-10-22_sieve_check3/README.md) | sieve_grammar | platí | I152 | `scripts/archive/analysis/sieve_grammar.py` |
+| [sieve_check3_axes](2026-10-22_sieve_grammar/2026-10-22_sieve_check3_axes/README.md) | sieve_grammar | — | — | `scripts/archive/analysis/sieve_grammar.py` |
+| [sieve_check3_marker](2026-10-22_sieve_grammar/2026-10-22_sieve_check3_marker/README.md) | sieve_grammar | — | — | `scripts/archive/analysis/sieve_grammar.py` |
+| [sieve_check3_seam](2026-10-22_sieve_grammar/2026-10-22_sieve_check3_seam/README.md) | sieve_grammar | — | — | `scripts/archive/analysis/sieve_grammar.py` |
+| [sieve_pilot](2026-10-22_sieve_grammar/2026-10-22_sieve_pilot/README.md) | sieve_grammar | platí | I152 | `scripts/archive/analysis/sieve_grammar.py` |
+| [sieve_pilot3](2026-10-22_sieve_grammar/2026-10-22_sieve_pilot3/README.md) | sieve_grammar | platí | I152 | `scripts/archive/analysis/sieve_grammar.py` |
+| [sieve_pilot3_noM20](2026-10-22_sieve_grammar/2026-10-22_sieve_pilot3_noM20/README.md) | sieve_grammar | platí | I152 | `scripts/archive/analysis/sieve_grammar.py` |
+| [sieve_pilot3_survivors](2026-10-22_sieve_grammar/2026-10-22_sieve_pilot3_survivors/README.md) | sieve_grammar | — | — | `scripts/archive/analysis/sieve_grammar.py` |
+| [sieve_pilot_axes](2026-10-22_sieve_grammar/2026-10-22_sieve_pilot_axes/README.md) | sieve_grammar | — | — | `scripts/archive/analysis/sieve_grammar.py` |
+| [sieve_pilot_seam](2026-10-22_sieve_grammar/2026-10-22_sieve_pilot_seam/README.md) | sieve_grammar | — | — | `scripts/archive/analysis/sieve_grammar.py` |
+| [sieve_readback_check](2026-10-22_sieve_readback/2026-10-22_sieve_readback_check/README.md) | sieve_readback | řeže silně / s výhradou | I158 | `scripts/archive/analysis/sieve_readback.py` |
+| [sieve_readback_pilot](2026-10-22_sieve_readback/2026-10-22_sieve_readback_pilot/README.md) | sieve_readback | řeže silně / s výhradou | I158 | `scripts/archive/analysis/sieve_readback.py` |
+| [sieve_readback_survivors](2026-10-22_sieve_readback/2026-10-22_sieve_readback_survivors/README.md) | sieve_readback | — | — | `scripts/archive/analysis/sieve_readback.py` |
 
 ## 2026-10-21
 
@@ -279,7 +279,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [kostra_p2v4_tries](2026-10-16_kostra/2026-10-21_kostra_p2v4_tries/README.md) | kostra | — | — | `scripts/archive/kostra.py` |
 | [kostra_p2v4_tries2](2026-10-16_kostra/2026-10-21_kostra_p2v4_tries2/README.md) | kostra | — | — | `scripts/archive/kostra.py` |
 | [kostra_p3v4](2026-10-16_kostra_alphabet/2026-10-21_kostra_p3v4/README.md) | kostra_alphabet | — | — | `scripts/archive/kostra_alphabet.py` |
-| [hruba_family_verdict](2026-10-19_hruba_old/2026-10-21_hruba_family_verdict/README.md) | hruba_old | ne / s výhradou | I148 | `scripts/hruba_family_verdict.py` |
+| [hruba_family_verdict](2026-10-19_hruba_old/2026-10-21_hruba_family_verdict/README.md) | hruba_old | ne / s výhradou | I148 | `scripts/archive/analysis/hruba_family_verdict.py` |
 | [hruba_family_verdict_gain](2026-10-19_hruba_old/2026-10-21_hruba_family_verdict_gain/README.md) | hruba_old | ne / s výhradou | I148 | `scripts/archive/analysis/hruba_family_verdict_gain.py` |
 | [hruba_s3b_candidate_prevword_k0](2026-10-19_hruba_old/2026-10-21_hruba_s3b_candidate_prevword_k0/README.md) | hruba_old | — | — | nezapsáno |
 | [hruba_s3b_candidate_prevword_k1](2026-10-19_hruba_old/2026-10-21_hruba_s3b_candidate_prevword_k1/README.md) | hruba_old | — | — | nezapsáno |
@@ -302,10 +302,10 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [kostra_p2v3_s8_g24](2026-10-21_kostra_p2v3_s8_g24/README.md) | — | — | — | `scripts/archive/kostra_unwind.py` |
 | [kostra_p2v4](2026-10-21_kostra_p2v4/README.md) | — | — | — | `scripts/archive/kostra_sieve.py` |
 | [kostra_page_setting_check](2026-10-21_kostra_page_setting_check/README.md) | — | — | — | `scripts/archive/kostra_page_setting_check.py` |
-| [lamac_ramstav_cap1_castilian](2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_cap1_castilian/README.md) | lamac_ramstav | ne / platí | I149 | `scripts/lamac_ramstav.py` |
-| [lamac_ramstav_cap1_latin](2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_cap1_latin/README.md) | lamac_ramstav | ne / platí | I149 | `scripts/lamac_ramstav.py` |
-| [lamac_ramstav_check](2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_check/README.md) | lamac_ramstav | ne / platí | I149 | `scripts/lamac_ramstav.py` |
-| [lamac_ramstav_tries](2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_tries/README.md) | lamac_ramstav | — | — | `scripts/lamac_ramstav.py` |
+| [lamac_ramstav_cap1_castilian](2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_cap1_castilian/README.md) | lamac_ramstav | ne / platí | I149 | `scripts/archive/lamac_ramstav.py` |
+| [lamac_ramstav_cap1_latin](2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_cap1_latin/README.md) | lamac_ramstav | ne / platí | I149 | `scripts/archive/lamac_ramstav.py` |
+| [lamac_ramstav_check](2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_check/README.md) | lamac_ramstav | ne / platí | I149 | `scripts/archive/lamac_ramstav.py` |
+| [lamac_ramstav_tries](2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_tries/README.md) | lamac_ramstav | — | — | `scripts/archive/lamac_ramstav.py` |
 | [ramstav_check](2026-10-21_ramstav_check/README.md) | — | ne / platí | I149 | nezapsáno |
 | [remeasure_audit_2026-10-21](2026-10-21_remeasure_audit_2026-10-21/README.md) | — | — | — | nezapsáno |
 | [s3b_cands](2026-10-21_s3b_cands/README.md) | — | — | — | nezapsáno |
@@ -313,11 +313,11 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [seam_row_step](2026-10-21_seam_row_step/README.md) | — | ne / s výhradou | I146 | `scripts/seam_row_step.py` |
 | [seam_row_step_hmm_hook](2026-10-21_seam_row_step_hmm_hook/README.md) | — | ne / s výhradou | I146 | `scripts/seam_row_step.py` |
 | [seam_table_canon](2026-10-21_seam_table_canon/README.md) | — | platí / s výhradou | I145 | `scripts/seam_table_canon.py` |
-| [solver_kolo_check](2026-10-21_solver/2026-10-21_solver_kolo_check/README.md) | solver | ne / s výhradou | I147 | `scripts/solver_kolo.py` |
-| [solver_kolo_check_frame_tries](2026-10-21_solver/2026-10-21_solver_kolo_check_frame_tries/README.md) | solver | — | — | `scripts/solver_kolo.py` |
-| [solver_kolo_check_sieve_tries](2026-10-21_solver/2026-10-21_solver_kolo_check_sieve_tries/README.md) | solver | — | — | `scripts/solver_kolo.py` |
-| [solver_kolo_check_tries](2026-10-21_solver/2026-10-21_solver_kolo_check_tries/README.md) | solver | — | — | `scripts/solver_kolo.py` |
-| [solver_kolo_narrow17](2026-10-21_solver/2026-10-21_solver_kolo_narrow17/README.md) | solver | — | — | `scripts/solver_kolo.py` |
+| [solver_kolo_check](2026-10-21_solver/2026-10-21_solver_kolo_check/README.md) | solver | ne / s výhradou | I147 | `scripts/archive/solver_kolo.py` |
+| [solver_kolo_check_frame_tries](2026-10-21_solver/2026-10-21_solver_kolo_check_frame_tries/README.md) | solver | — | — | `scripts/archive/solver_kolo.py` |
+| [solver_kolo_check_sieve_tries](2026-10-21_solver/2026-10-21_solver_kolo_check_sieve_tries/README.md) | solver | — | — | `scripts/archive/solver_kolo.py` |
+| [solver_kolo_check_tries](2026-10-21_solver/2026-10-21_solver_kolo_check_tries/README.md) | solver | — | — | `scripts/archive/solver_kolo.py` |
+| [solver_kolo_narrow17](2026-10-21_solver/2026-10-21_solver_kolo_narrow17/README.md) | solver | — | — | `scripts/archive/solver_kolo.py` |
 
 ## 2026-10-20
 
@@ -337,7 +337,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [hruba_units_s2](2026-10-19_hruba_old/2026-10-20_hruba_units_s2/README.md) | hruba_old | — | — | nezapsáno |
 | [hruba_units_s2_cap1](2026-10-19_hruba_old/2026-10-20_hruba_units_s2_cap1/README.md) | hruba_old | — | — | nezapsáno |
 | [hruba_units_s2_cap2](2026-10-19_hruba_old/2026-10-20_hruba_units_s2_cap2/README.md) | hruba_old | — | — | nezapsáno |
-| [lamac_hruba_plant_strong_try](2026-10-19_lamac_hruba/2026-10-20_lamac_hruba_plant_strong_try/README.md) | lamac_hruba | — | — | `scripts/lamac_hruba.py` |
+| [lamac_hruba_plant_strong_try](2026-10-19_lamac_hruba/2026-10-20_lamac_hruba_plant_strong_try/README.md) | lamac_hruba | — | — | `scripts/archive/lamac_hruba.py` |
 | [line_initial_units](2026-10-20_line_initial_units/README.md) | — | — | — | `scripts/archive/analysis/line_initial_units.py` |
 
 ## 2026-10-19
@@ -375,11 +375,11 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [kostra_gate](2026-10-19_kostra_gate/README.md) | — | ne | — | `scripts/archive/kostra_gate.py` |
 | [kostra_gate_summary](2026-10-19_kostra_gate_summary/README.md) | — | ne | — | `scripts/archive/kostra_gate_summary.py` |
 | [kostra_gate_word](2026-10-19_kostra_gate_word/README.md) | — | — | — | `scripts/archive/kostra_gate.py` |
-| [lamac_hruba_cost_m2e4_try](2026-10-19_lamac_hruba/2026-10-19_lamac_hruba_cost_m2e4_try/README.md) | lamac_hruba | — | — | `scripts/lamac_hruba.py` |
-| [lamac_hruba_plant_canon_m1e6_try](2026-10-19_lamac_hruba/2026-10-19_lamac_hruba_plant_canon_m1e6_try/README.md) | lamac_hruba | — | — | `scripts/lamac_hruba.py` |
-| [lamac_hruba_plant_canon_m2e4_try](2026-10-19_lamac_hruba/2026-10-19_lamac_hruba_plant_canon_m2e4_try/README.md) | lamac_hruba | — | — | `scripts/lamac_hruba.py` |
-| [lamac_hruba_plant_m1e6_try](2026-10-19_lamac_hruba/2026-10-19_lamac_hruba_plant_m1e6_try/README.md) | lamac_hruba | — | — | `scripts/lamac_hruba.py` |
-| [lamac_hruba_plant_m2e4_try](2026-10-19_lamac_hruba/2026-10-19_lamac_hruba_plant_m2e4_try/README.md) | lamac_hruba | — | — | `scripts/lamac_hruba.py` |
+| [lamac_hruba_cost_m2e4_try](2026-10-19_lamac_hruba/2026-10-19_lamac_hruba_cost_m2e4_try/README.md) | lamac_hruba | — | — | `scripts/archive/lamac_hruba.py` |
+| [lamac_hruba_plant_canon_m1e6_try](2026-10-19_lamac_hruba/2026-10-19_lamac_hruba_plant_canon_m1e6_try/README.md) | lamac_hruba | — | — | `scripts/archive/lamac_hruba.py` |
+| [lamac_hruba_plant_canon_m2e4_try](2026-10-19_lamac_hruba/2026-10-19_lamac_hruba_plant_canon_m2e4_try/README.md) | lamac_hruba | — | — | `scripts/archive/lamac_hruba.py` |
+| [lamac_hruba_plant_m1e6_try](2026-10-19_lamac_hruba/2026-10-19_lamac_hruba_plant_m1e6_try/README.md) | lamac_hruba | — | — | `scripts/archive/lamac_hruba.py` |
+| [lamac_hruba_plant_m2e4_try](2026-10-19_lamac_hruba/2026-10-19_lamac_hruba_plant_m2e4_try/README.md) | lamac_hruba | — | — | `scripts/archive/lamac_hruba.py` |
 | [wheel_assembly_canon](2026-10-19_wheel_assembly/2026-10-19_wheel_assembly_canon/README.md) | wheel_assembly | — | — | `scripts/archive/wheel_assembly.py` |
 | [wheel_assembly_canon_summary](2026-10-19_wheel_assembly/2026-10-19_wheel_assembly_canon_summary/README.md) | wheel_assembly | — | — | `scripts/archive/wheel_assembly.py` |
 | [wheel_assembly_summary](2026-10-19_wheel_assembly_summary/README.md) | — | ne | — | `scripts/archive/wheel_assembly_summary.py` |
@@ -437,26 +437,26 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [reverzni_solver](2026-10-16_reverzni_solver/README.md) | — | — | — | `scripts/archive/reverzni_solver.py` |
 | [reverzni_solver_ladder](2026-10-16_reverzni_solver_ladder/README.md) | — | — | — | `scripts/archive/reverzni_solver.py` |
 | [seam_constraints](2026-10-16_seam_constraints/README.md) | — | — | — | `scripts/archive/seam_constraints.py` |
-| [sito_check](2026-10-16_sito/2026-10-16_sito_check/README.md) | sito | platí | I127 | `scripts/sito_check.py` |
+| [sito_check](2026-10-16_sito/2026-10-16_sito_check/README.md) | sito | platí | I127 | `scripts/archive/analysis/sito_check.py` |
 | [sito_lavice_check](2026-10-16_sito/2026-10-16_sito_lavice_check/README.md) | sito | — | — | `scripts/archive/analysis/sito_lavice_check.py` |
-| [fingerprint](2026-10-16_sito_stateful/2026-10-16_fingerprint/README.md) | sito_stateful | — | — | `scripts/sito_stateful.py` |
-| [fingerprints](2026-10-16_sito_stateful/2026-10-16_fingerprints/README.md) | sito_stateful | — | — | `scripts/sito_stateful.py` |
+| [fingerprint](2026-10-16_sito_stateful/2026-10-16_fingerprint/README.md) | sito_stateful | — | — | `scripts/archive/sito_stateful.py` |
+| [fingerprints](2026-10-16_sito_stateful/2026-10-16_fingerprints/README.md) | sito_stateful | — | — | `scripts/archive/sito_stateful.py` |
 
 ## 2026-10-15
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [lamac_sito_plant](2026-10-15_lamac_sito/2026-10-15_lamac_sito_plant/README.md) | lamac_sito | ne | I122 | `scripts/lamac_sito.py` |
-| [lamac_sito_summary](2026-10-15_lamac_sito/2026-10-15_lamac_sito_summary/README.md) | lamac_sito | ne | I122 | `scripts/lamac_sito.py` |
+| [lamac_sito_plant](2026-10-15_lamac_sito/2026-10-15_lamac_sito_plant/README.md) | lamac_sito | ne | I122 | `scripts/archive/lamac_sito.py` |
+| [lamac_sito_summary](2026-10-15_lamac_sito/2026-10-15_lamac_sito_summary/README.md) | lamac_sito | ne | I122 | `scripts/archive/lamac_sito.py` |
 | [lamac_system_figures](2026-10-15_lamac_system_figures/README.md) | — | — | — | `scripts/lamac_system_figures.py` |
 
 ## 2026-10-14
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [information_budget](2026-10-14_information_budget/README.md) | — | platí | I119 | `scripts/information_budget.py` |
-| [lamac_teorie_proj_kalibrace](2026-10-14_lamac_teorie_proj_kalibrace/README.md) | — | s výhradou | I120 | `scripts/lamac_teorie.py` |
-| [wheel_programs](2026-10-14_wheel_programs/README.md) | — | ne | — | `scripts/wheel_programs.py` |
+| [information_budget](2026-10-14_information_budget/README.md) | — | platí | I119 | `scripts/archive/analysis/information_budget.py` |
+| [lamac_teorie_proj_kalibrace](2026-10-14_lamac_teorie_proj_kalibrace/README.md) | — | s výhradou | I120 | `scripts/archive/lamac_teorie.py` |
+| [wheel_programs](2026-10-14_wheel_programs/README.md) | — | ne | — | `scripts/archive/wheel_programs.py` |
 
 ## 2026-10-13
 
@@ -520,7 +520,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [mark_pairs_inverse](2026-10-12_mark_pairs_inverse/README.md) | — | — | — | `scripts/archive/analysis/mark_pairs_inverse.py` |
 | [normalized_transliteration](2026-10-12_normalized_transliteration/README.md) | — | — | — | `scripts/archive/normalized_transliteration.py` |
 | [quarter_graph_walk](2026-10-12_quarter_graph_walk/README.md) | — | ne | — | `scripts/archive/analysis/quarter_graph_walk.py` |
-| [quarter_walk](2026-10-12_quarter_walk/README.md) | — | slabě ano | — | `scripts/quarter_walk.py` |
+| [quarter_walk](2026-10-12_quarter_walk/README.md) | — | slabě ano | — | `scripts/archive/analysis/quarter_walk.py` |
 | [quarter_walk_position](2026-10-12_quarter_walk_position/README.md) | — | slabě ano | — | `scripts/archive/analysis/quarter_walk_position.py` |
 | [state_key_content](2026-10-12_state_key_content/README.md) | — | — | — | `scripts/archive/analysis/state_key_content.py` |
 | [state_key_content_normalized](2026-10-12_state_key_content_normalized/README.md) | — | — | — | `scripts/archive/analysis/state_key_content.py` |
@@ -556,7 +556,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [f57v_empty_bands](2026-10-10_f57v_empty_bands/README.md) | — | — | — | `scripts/archive/analysis/f57v_empty_bands.py` |
 | [f57v_empty_bands_figure](2026-10-10_f57v_empty_bands_figure/README.md) | — | — | — | `scripts/archive/f57v_empty_bands_figure.py` |
 | [f57v_join_four_times_figure](2026-10-10_f57v_join_four_times_figure/README.md) | — | — | — | `scripts/archive/f57v_join_four_times_figure.py` |
-| [f57v_mark_readings](2026-10-10_f57v_mark_readings/README.md) | — | slabé | — | `scripts/f57v_mark_readings.py` |
+| [f57v_mark_readings](2026-10-10_f57v_mark_readings/README.md) | — | slabé | — | `scripts/archive/analysis/f57v_mark_readings.py` |
 | [f57v_pair_shapes_figure](2026-10-10_f57v_pair_shapes_figure/README.md) | — | — | — | `scripts/archive/f57v_pair_shapes_figure.py` |
 | [f57v_row_folded_figure](2026-10-10_f57v_row_folded_figure/README.md) | — | — | — | `scripts/archive/f57v_row_folded_figure.py` |
 | [f57v_two_wheels](2026-10-10_f57v_two_wheels/README.md) | — | — | — | `scripts/archive/analysis/f57v_two_wheels.py` |
@@ -616,7 +616,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [f57v_rewrite_rule](2026-10-08_f57v_rewrite_rule/README.md) | — | slabé / s výhradou | I68 | `scripts/archive/analysis/f57v_rewrite_rule.py` |
 | [f57v_ring1_gaps](2026-10-08_f57v_ring1_gaps/README.md) | — | — | — | `scripts/archive/analysis/f57v_ring1_gaps.py` |
 | [f57v_ring1_start](2026-10-08_f57v_ring1_start/README.md) | — | — | — | `scripts/archive/analysis/f57v_ring1_start.py` |
-| [f57v_ring_order](2026-10-08_f57v_ring_order/README.md) | — | s výhradou | I67 | `scripts/f57v_ring_order.py` |
+| [f57v_ring_order](2026-10-08_f57v_ring_order/README.md) | — | s výhradou | I67 | `scripts/archive/analysis/f57v_ring_order.py` |
 | [f57v_row_two_r_figure](2026-10-08_f57v_row_two_r_figure/README.md) | — | — | — | `scripts/f57v_row_two_r_figure.py` |
 | [f57v_seam_figure](2026-10-08_f57v_seam_figure/README.md) | — | — | — | `scripts/archive/f57v_seam_figure.py` |
 | [f57v_seam_on_wheel](2026-10-08_f57v_seam_on_wheel/README.md) | — | — | — | `scripts/archive/analysis/f57v_seam_on_wheel.py` |
@@ -635,7 +635,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [f66r_paragraphs](2026-10-08_f66r_paragraphs/README.md) | — | slabé / s výhradou | I82 | `scripts/archive/analysis/f66r_paragraphs.py` |
 | [f66r_rewrite_rules](2026-10-08_f66r_rewrite_rules/README.md) | — | — | — | `scripts/archive/analysis/f66r_rewrite_rules.py` |
 | [f66r_wheel_lines](2026-10-08_f66r_wheel_lines/README.md) | — | — | — | `scripts/f66r_wheel_lines.py` |
-| [f66r_wheel_match](2026-10-08_f66r_wheel_match/README.md) | — | — | — | `scripts/f66r_wheel_match.py` |
+| [f66r_wheel_match](2026-10-08_f66r_wheel_match/README.md) | — | — | — | `scripts/archive/analysis/f66r_wheel_match.py` |
 | [f66r_wheel_parts](2026-10-08_f66r_wheel_parts/README.md) | — | — | — | `scripts/f66r_wheel_parts.py` |
 | [f66r_words_from_circles](2026-10-08_f66r_words_from_circles/README.md) | — | s výhradou | I85 | `scripts/archive/analysis/f66r_words_from_circles.py` |
 | [f66r_words_from_wheel](2026-10-08_f66r_words_from_wheel/README.md) | — | platí / s výhradou | I84 | `scripts/archive/analysis/f66r_words_from_wheel.py` |
@@ -717,8 +717,8 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [variant_code](2026-10-06_variant_code/README.md) | — | — | B9 | `scripts/archive/analysis/variant_code.py` |
 | [wheel_alphabet](2026-10-06_wheel_alphabet/README.md) | — | platí | I44 | `scripts/archive/analysis/wheel_alphabet.py` |
 | [wheel_device_solver](2026-10-06_wheel_device_solver/README.md) | — | nerozlouskl | I41 | `scripts/archive/wheel_device_solver.py` |
-| [wheel_device_step2](2026-10-06_wheel_device_step2/README.md) | — | — | I40 | `scripts/wheel_device_step2.py` |
-| [wheel_device_trial](2026-10-06_wheel_device_trial/README.md) | — | — | I39 | `scripts/wheel_device_trial.py` |
+| [wheel_device_step2](2026-10-06_wheel_device_step2/README.md) | — | — | I40 | `scripts/archive/wheel_device_step2.py` |
+| [wheel_device_trial](2026-10-06_wheel_device_trial/README.md) | — | — | I39 | `scripts/archive/wheel_device_trial.py` |
 | [wheel_skeleton](2026-10-06_wheel_skeleton/README.md) | — | — | I35 | `scripts/archive/analysis/wheel_skeleton.py` |
 | [word_bits](2026-10-06_word_bits/README.md) | — | šest desetin | A49 | `scripts/archive/analysis/word_bits.py` |
 
@@ -751,7 +751,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [readers](2026-10-05_readers/README.md) | — | — | — | `scripts/archive/analysis/readers_1450.py` |
 | [readers_f57v](2026-10-05_readers_f57v/README.md) | — | — | — | `scripts/archive/analysis/readers_f57v.py` |
 | [seam_languages](2026-10-05_seam_languages/README.md) | — | — | — | `scripts/archive/analysis/seam_languages.py` |
-| [words_once](2026-10-05_words_once/README.md) | — | oprava po recenzi: platí užší věta | — | `scripts/words_once.py` |
+| [words_once](2026-10-05_words_once/README.md) | — | oprava po recenzi: platí užší věta | — | `scripts/archive/analysis/words_once.py` |
 
 ## 2026-10-04
 
@@ -770,41 +770,41 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [cipher_marks](2026-10-03_cipher_marks/README.md) | — | padá | — | `scripts/cipher_marks.py` |
+| [cipher_marks](2026-10-03_cipher_marks/README.md) | — | padá | — | `scripts/archive/cipher_marks.py` |
 | [class_seam](2026-10-03_class_seam/README.md) | — | slabé | — | `scripts/archive/analysis/class_seam.py` |
-| [f57v_device](2026-10-03_f57v_device/README.md) | — | neplatí jako pomůcka na text | — | `scripts/f57v_device.py` |
+| [f57v_device](2026-10-03_f57v_device/README.md) | — | neplatí jako pomůcka na text | — | `scripts/archive/analysis/f57v_device.py` |
 | [fixed_offset](2026-10-03_fixed_offset/README.md) | — | slabé | — | `scripts/archive/analysis/fixed_offset.py` |
 | [glued_words](2026-10-03_glued_words/README.md) | — | — | A17 | `scripts/archive/analysis/glued_words.py` |
-| [grille_test](2026-10-03_grille_test/README.md) | — | mřížka pevné velikosti v rukopisu není | — | `scripts/grille_test.py` |
+| [grille_test](2026-10-03_grille_test/README.md) | — | mřížka pevné velikosti v rukopisu není | — | `scripts/archive/analysis/grille_test.py` |
 | [group_keys](2026-10-03_group_keys/README.md) | — | platí | H17 | `scripts/archive/analysis/group_keys.py` |
 | [kralyk_tests](2026-10-03_kralyk_tests/README.md) | — | platí | — | `scripts/archive/analysis/kralyk_tests.py` |
 | [line_groups](2026-10-03_line_groups/README.md) | — | platí | — | `scripts/archive/analysis/line_groups.py` |
 | [line_key_relations](2026-10-03_line_key_relations/README.md) | — | platí | — | `scripts/archive/analysis/line_key_relations.py` |
 | [line_letter](2026-10-03_line_letter/README.md) | — | platí | — | `scripts/archive/analysis/line_letter.py` |
 | [long_discs](2026-10-03_long_discs/README.md) | — | platí | A16 | `scripts/archive/analysis/long_discs.py` |
-| [machine_prism](2026-10-03_machine_prism/README.md) | — | padá | — | `scripts/machine_prism.py` |
-| [machines_appended](2026-10-03_machines_appended/README.md) | — | — | — | `scripts/machines_appended.py` |
-| [machines_edges](2026-10-03_machines_edges/README.md) | — | padá na slovníku; kostra řetězu sedí | — | `scripts/machines_edges.py` |
-| [machines_grille](2026-10-03_machines_grille/README.md) | — | — | — | `scripts/machines_grille.py` |
-| [machines_labels](2026-10-03_machines_labels/README.md) | — | padá jako šifra; dva obstojí jako popis | — | `scripts/machines_labels.py` |
-| [machines_words](2026-10-03_machines_words/README.md) | — | padá na délce slova | — | `scripts/machines_words.py` |
-| [naibbe_tests](2026-10-03_naibbe_tests/README.md) | — | — | — | `scripts/naibbe_tests.py` |
-| [null_readings](2026-10-03_null_readings/README.md) | — | platí | — | `scripts/null_readings.py` |
+| [machine_prism](2026-10-03_machine_prism/README.md) | — | padá | — | `scripts/archive/machine_prism.py` |
+| [machines_appended](2026-10-03_machines_appended/README.md) | — | — | — | `scripts/archive/machines_appended.py` |
+| [machines_edges](2026-10-03_machines_edges/README.md) | — | padá na slovníku; kostra řetězu sedí | — | `scripts/archive/machines_edges.py` |
+| [machines_grille](2026-10-03_machines_grille/README.md) | — | — | — | `scripts/archive/machines_grille.py` |
+| [machines_labels](2026-10-03_machines_labels/README.md) | — | padá jako šifra; dva obstojí jako popis | — | `scripts/archive/machines_labels.py` |
+| [machines_words](2026-10-03_machines_words/README.md) | — | padá na délce slova | — | `scripts/archive/machines_words.py` |
+| [naibbe_tests](2026-10-03_naibbe_tests/README.md) | — | — | — | `scripts/archive/analysis/naibbe_tests.py` |
+| [null_readings](2026-10-03_null_readings/README.md) | — | platí | — | `scripts/archive/analysis/null_readings.py` |
 | [owed_tests](2026-10-03_owed_tests/README.md) | — | platí | — | `scripts/archive/analysis/owed_tests.py` |
-| [seam_depth](2026-10-03_seam_depth/README.md) | — | platí | — | `scripts/seam_depth.py` |
+| [seam_depth](2026-10-03_seam_depth/README.md) | — | platí | — | `scripts/archive/analysis/seam_depth.py` |
 | [seam_key](2026-10-03_seam_key/README.md) | — | platí | — | `scripts/archive/analysis/seam_key.py` |
-| [topic_locality](2026-10-03_topic_locality/README.md) | — | slabé | P43 | `scripts/topic_locality.py` |
+| [topic_locality](2026-10-03_topic_locality/README.md) | — | slabé | P43 | `scripts/archive/analysis/topic_locality.py` |
 | [vocabulary_of_discs](2026-10-03_vocabulary_of_discs/README.md) | — | — | — | `scripts/archive/analysis/vocabulary_of_discs.py` |
-| [wheel_periods](2026-10-03_wheel_periods/README.md) | — | platí | — | `scripts/wheel_periods.py` |
-| [wheel_periods_curves](2026-10-03_wheel_periods_curves/README.md) | — | — | — | `scripts/wheel_periods.py` |
+| [wheel_periods](2026-10-03_wheel_periods/README.md) | — | platí | — | `scripts/archive/analysis/wheel_periods.py` |
+| [wheel_periods_curves](2026-10-03_wheel_periods_curves/README.md) | — | — | — | `scripts/archive/analysis/wheel_periods.py` |
 
 ## 2026-10-02
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
 | [agent_grammar](2026-10-02_agent_grammar/README.md) | — | platí | — | `scripts/archive/agent_samples.py` |
-| [cipher_family](2026-10-02_cipher_family/README.md) | — | padá / sedí ve čtyřech mírách, padá na slovníku | — | `scripts/cipher_family.py` |
-| [column_f49v](2026-10-02_column_f49v/README.md) | — | — | — | `scripts/column_f49v.py` |
+| [cipher_family](2026-10-02_cipher_family/README.md) | — | padá / sedí ve čtyřech mírách, padá na slovníku | — | `scripts/archive/cipher_family.py` |
+| [column_f49v](2026-10-02_column_f49v/README.md) | — | — | — | `scripts/archive/analysis/column_f49v.py` |
 | [column_f66r](2026-10-02_column_f66r/README.md) | — | — | — | `scripts/archive/analysis/column_f66r.py` |
 | [crib_read](2026-10-02_crib_read/README.md) | — | — | — | `scripts/archive/label_crib.py` |
 | [disc_cipher](2026-10-02_disc_cipher/README.md) | — | padá | — | `scripts/archive/disc_cipher.py` |
@@ -818,12 +818,12 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [seam_script_sieve](2026-10-02_seam_script_sieve/README.md) | — | otevřené | — | `scripts/archive/analysis/seam_script_sieve.py` |
 | [setting_marks](2026-10-02_setting_marks/README.md) | — | platí | E19 | `scripts/archive/analysis/setting_marks.py` |
 | [slot_pieces](2026-10-02_slot_pieces/README.md) | — | platí | A14 | nezapsáno |
-| [slot_rings](2026-10-02_slot_rings/README.md) | — | platí | A13 | `scripts/slot_rings.py` |
+| [slot_rings](2026-10-02_slot_rings/README.md) | — | platí | A13 | `scripts/archive/analysis/slot_rings.py` |
 | [substitution_read](2026-10-02_substitution_read/README.md) | — | platí | — | `scripts/archive/read_samples_strict.py` |
-| [substitution_solver](2026-10-02_substitution_solver/README.md) | — | platí | — | `scripts/substitution_solver.py` |
-| [todo_anchors](2026-10-02_todo_anchors/README.md) | — | platí | P41 | `scripts/todo_anchors.py` |
+| [substitution_solver](2026-10-02_substitution_solver/README.md) | — | platí | — | `scripts/archive/substitution_solver.py` |
+| [todo_anchors](2026-10-02_todo_anchors/README.md) | — | platí | P41 | `scripts/archive/analysis/todo_anchors.py` |
 | [todo_debts](2026-10-02_todo_debts/README.md) | — | — | — | `scripts/archive/analysis/todo_debts.py` |
-| [todo_mechanism](2026-10-02_todo_mechanism/README.md) | — | otevřené; čistý kotouč se nepotvrdil / neplatí | E21 | `scripts/todo_mechanism.py` |
+| [todo_mechanism](2026-10-02_todo_mechanism/README.md) | — | otevřené; čistý kotouč se nepotvrdil / neplatí | E21 | `scripts/archive/analysis/todo_mechanism.py` |
 | [todo_scripts](2026-10-02_todo_scripts/README.md) | — | — | — | `scripts/archive/analysis/todo_scripts.py` |
 | [turing](2026-10-02_turing/README.md) | — | platí | — | nezapsáno |
 | [variant_script_sieve](2026-10-02_variant_script_sieve/README.md) | — | slabé | — | `scripts/archive/analysis/variant_script_sieve.py` |
@@ -838,13 +838,13 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [parts_hmm](2026-10-01_parts_hmm/README.md) | — | platí | — | `scripts/archive/parts_hmm.py` |
 | [rare_stream](2026-10-01_rare_stream/README.md) | — | platí | F13 | `scripts/archive/analysis/rare_stream.py` |
 | [sieve_scan](2026-10-01_sieve_scan/README.md) | — | platí | — | `scripts/archive/sieve_scan.py` |
-| [space_info](2026-10-01_space_info/README.md) | — | platí | E11 | `scripts/space_info.py` |
+| [space_info](2026-10-01_space_info/README.md) | — | platí | E11 | `scripts/archive/analysis/space_info.py` |
 
 ## 2026-09-30
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
-| [bruteforce](2026-09-30_bruteforce/README.md) | — | platí | — | `scripts/bruteforce.py` |
+| [bruteforce](2026-09-30_bruteforce/README.md) | — | platí | — | `scripts/archive/bruteforce.py` |
 | [bruteforce2](2026-09-30_bruteforce2/README.md) | — | platí | — | nezapsáno |
 
 ## 2026-09-29

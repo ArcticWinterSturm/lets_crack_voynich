@@ -10,8 +10,8 @@ otazka = "for each position P (line_first: the first unit of a line; word_first:
 mira = "mutual information in bits over the pooled pairs (line_start_state.mi), minus the mean of NULL_DRAWS nulls (excess), z against the nulls' spread."
 nula = "permute X among positions of the same stratum, every context left in place: page = within (page, place: line_first first line of a paragraph or not, words the place in the line 1, 2, 3, 4+); holds the page (topic, a page's setting, a hand's habits) and the place in the line. For (b) also both = within (page, class of the symbol before the following context: line_first the last symbol of word 1 as line_start_state's null both, word_first the last symbol of the word before, i.e. the seam into X held); word_last's next context starts with the seam itself, so it has only the page null. The seam is NOT held in (a): for word_first (a) IS the seam (the seam is strong in the manuscript; read it as…"
 kontrola = "planted texts of sieve_grammar.generate in the SHAPE OF EACH PAGE SET (its lines and words per line), latin, nulls F 0.3 inside words, the generator's 4 % scribe errors, program in2sign twin out4spoke, drivers line k1, word k1, prevword k1, each without a marker and with every marker x mode (sieve_grammar Setting), PLANT_REPS texts each, then transcription errors 3 % and r <-> s, i n <-> n swaps at 25 % (line_start_state.garble). Must read pseudorandom: a pseudorandom plant at P. Must not: a state plant at P where the driver carries the state from unit to unit (line_first: line; word_first, word_last: word, prevword), and a plant without a marker at word_first or word_last. A position of a…"
-skript = "scripts/marker_position.py"
-skripty = ["scripts/marker_position.py"]
+skript = "scripts/archive/analysis/marker_position.py"
+skripty = ["scripts/archive/analysis/marker_position.py"]
 commit = "a686b759"
 verdikt = ""
 vysledek = "nezapsáno"

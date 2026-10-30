@@ -1,6 +1,6 @@
 # Co jsou slova psaná jednou
 
-*5. 10. 2026. Otázka RemoteFox: slova, která rukopis napíše jen jednou, jsou hlavní důvod, proč projekt odmítá stroje s konečnou zásobou slov. Jsou ta slova tím, čím vypadají? Skript `scripts/words_once.py`, výpis `data/results/2026-10-05_words_once/words_once_run.txt`, seznam všech 1 215 slov s místem a rozkladem `data/results/2026-10-05_words_once/words_once.tsv`, výřezy ze skenů `images/jednou/`.*
+*5. 10. 2026. Otázka RemoteFox: slova, která rukopis napíše jen jednou, jsou hlavní důvod, proč projekt odmítá stroje s konečnou zásobou slov. Jsou ta slova tím, čím vypadají? Skript `scripts/archive/analysis/words_once.py`, výpis `data/results/2026-10-05_words_once/words_once_run.txt`, seznam všech 1 215 slov s místem a rozkladem `data/results/2026-10-05_words_once/words_once.tsv`, výřezy ze skenů `images/jednou/`.*
 
 > !! **Opraveno po nezávislé recenzi ([recenze](recenze_2026-10-06_b.md)).** Hlavní věta tohoto dokumentu, „většina slov psaných jednou vzniká psaním mezer, ne slovníkem“, neplatí tak, jak byla napsána, a číslo „41 až 42 % po rozdělení do konce“ není vlastnost rukopisu ani cíl pro stroj. (1) Stejné číslo dá text, ve kterém jsou znaky každého slova zamíchané (38,0 a 41,3 %), i samotná slova vzorce bez jakéhokoli dělení (42,8 %). (2) Že čtyři korpusy vyjdou stejně, plyne z konstrukce řezu. (3) Řez bere každé slovo mimo vzorec za slité, takže úbytek je jeho předpoklad, ne výsledek: obdobný řez srazí podíl i v textech jazyků, kde žádné slovo jednou z mezer nevzniklo (z 52 až 64 % na 37 až 49 %). (4) Zásoba 574 kusů nejsou slova seznamu, ale díly slov; seznam celých psaných slov dá 0 % slov jednou, takže důvod proti strojům s celými slovy nepadá. Co stojí: 83 % slov psaných jednou nesedí do vzorce jednoho slova (2 696 z 3 262); konečná sada dílů se slepováním dá v psaném textu 70 až 80 % slov jednou (rukopis 66 %), takže ten podíl nevylučuje stroj, který psaná slova skládá z dílů. Kolik z podílu dělá psaní mezer, rozhodnuté není: 41 až 63 % podle řezu. Body „Krátce“ jsou opravené; u každého oddílu níž stojí, jestli jeho závěr po recenzi platí.
 
@@ -238,7 +238,7 @@ Co z téhle tabulky plyne po recenzi. První dva řádky jsou z konstrukce: zás
 ## Co data neřeknou
 
 - **Jestli je slité slovo jedno slovo, nebo tři.** Skeny říkají, že mezera není; neříkají, co písař myslel.
-- **Kde končí vzorec.** Čísla „do konce“ stojí na vzorci z `scripts/slot_rings.py`. Slova na `l-` a slova s `e` před vysokým znakem (`cheky`) bere jako slitá.
+- **Kde končí vzorec.** Čísla „do konce“ stojí na vzorci z `scripts/archive/analysis/slot_rings.py`. Slova na `l-` a slova s `e` před vysokým znakem (`cheky`) bere jako slitá.
 - **Jestli jsou slova v popiscích a na začátku odstavce jména.** Jsou jedinečnější, víc data neřeknou.
 - **Kolik je chyb.** Pár procent chyb se schová.
 - **Proč řetízky stojí na konci řádku.** Stlačení u okraje, výplň řádku, nebo jiný text na konci: nerozlišeno.

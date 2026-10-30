@@ -10,8 +10,8 @@ otazka = "The centre of the wheel as an automaton over the four quarters of the 
 mira = "nezapsáno"
 nula = "label permutations, the text kept: seam = within (page, word length 1-3/4-5/6+ units, gallows at the word's start or not, class of the last unit of the word before: y, n, l, r/s, other, line start) - holds the seam and the length of the word; place = within (page, first line or not, place bin, last word or not, place in the word, bench or bare) - holds the place in the line and the page. Tests 1 and 3 use place (a change of f / p beyond what the place gives); test 4 uses seam for MI and both for S. A finding = p < 0.01 (DRAWS). Control everything on the same pages first, the text of the page itself, labels rewritten (same length and shape): test 1 the gaze automaton (each line starts in 1,…"
 kontrola = "nezapsáno"
-skript = "scripts/quarter_automaton.py"
-skripty = ["scripts/quarter_automaton.py"]
+skript = "scripts/archive/analysis/quarter_automaton.py"
+skripty = ["scripts/archive/analysis/quarter_automaton.py"]
 commit = "a686b759"
 verdikt = ""
 vysledek = "nezapsáno"

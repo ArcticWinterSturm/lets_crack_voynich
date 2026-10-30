@@ -4,9 +4,9 @@
 [rodina]
 id = "sieve_grammar"
 datum = 2026-10-22
-title = "série skriptu scripts/sieve_grammar.py"
+title = "série skriptu scripts/archive/analysis/sieve_grammar.py"
 description = "The sieve of machines, floors 1 and 2 (catalog of conditions 22 Oct 2026, section 7b; RemoteFox: all fixed findings as conditions at once, machines from a grammar of human operations, the ones that c…"
-zdroj = "série běhů téhož skriptu (scripts/sieve_grammar.py)"
+zdroj = "série běhů téhož skriptu (scripts/archive/analysis/sieve_grammar.py)"
 listy = ["2026-10-22_sieve_axes_survivors", "2026-10-22_sieve_check", "2026-10-22_sieve_check3", "2026-10-22_sieve_check3_axes", "2026-10-22_sieve_check3_marker", "2026-10-22_sieve_check3_seam", "2026-10-22_sieve_pilot", "2026-10-22_sieve_pilot3", "2026-10-22_sieve_pilot3_noM20", "2026-10-22_sieve_pilot3_survivors", "2026-10-22_sieve_pilot_axes", "2026-10-22_sieve_pilot_seam", "2026-10-23_sieve_pilot_marker"]
 soubory = []
 vyplneno = "auto"

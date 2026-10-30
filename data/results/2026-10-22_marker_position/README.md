@@ -4,9 +4,9 @@
 [rodina]
 id = "marker_position"
 datum = 2026-10-22
-title = "série skriptu scripts/marker_position.py"
+title = "série skriptu scripts/archive/analysis/marker_position.py"
 description = "Setting markers in the manuscript: is a unit at a fixed place of the line or word written by the scribe as a mark of the wheel's setting rather than by the wheel?"
-zdroj = "série běhů téhož skriptu (scripts/marker_position.py)"
+zdroj = "série běhů téhož skriptu (scripts/archive/analysis/marker_position.py)"
 listy = ["2026-10-23_marker_position_five_reps30_seeded", "2026-10-23_marker_position_five_reps30_seeded_remotefox", "2026-10-23_marker_position_remotefox", "2026-10-23_marker_position_seeded", "2026-10-23_marker_position_seeded_remotefox"]
 soubory = ["marker_position_run.txt"]
 verdikt = "žádná poloha není pseudonáhodná značka"

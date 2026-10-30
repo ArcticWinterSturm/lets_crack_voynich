@@ -32,7 +32,7 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 
 ### Výplň typu „la/ma“: které části slova nesou informaci?
 **Výsledek:** **platí.** Kontrola: výplň 0,00 bitu, obsah 0,70. Po odstranění `qo-` a `-ey` stoupne informace na znak jen z 1,95 na 2,08 (čistá výplň by dala asi 2,24), takže to čistá výplň není.
-**Soubory:** `scripts/padding.py`, `scripts/archive/analysis/slot_info.py`, FAKTA A10
+**Soubory:** `scripts/archive/analysis/padding.py`, `scripts/archive/analysis/slot_info.py`, FAKTA A10
 
 ### Má slovo stavbu předpona + jádro + koncovka?
 **Výsledek:** **platí.** 7 předpon, 16 koncovek; rozklad informace slova (B): předpona 1,41 + jádro 5,26 + koncovka 2,24 bitu.
@@ -84,7 +84,7 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 
 ### Je slovo řada malých kroužků, z nichž každý má pár poloh?
 **Výsledek:** **kroužky neplatí, tři části platí jako popis tvaru, ne jako doklad pomůcky.** Deset míst by dalo 12,5 až 13,1 bitu na slovo, text má 7,8 až 8,5; přední a zadní kus sdílejí 0,56 až 0,74 bitu; počty `e` a `i` nekrokují. [Značka na okraji](docs/pozorovani/rada_znacek.md) f49v místo slova neurčuje (−0,038).
-**Soubory:** `scripts/slot_rings.py`, `data/results/2026-10-02_slot_rings/slot_rings_run.txt`, `data/results/2026-10-02_slot_pieces/slot_pieces_run.txt`, `docs/pozorovani/krouzky.md`, `images/mechanismus/m7_krouzky.svg`, FAKTA A13–A15
+**Soubory:** `scripts/archive/analysis/slot_rings.py`, `data/results/2026-10-02_slot_rings/slot_rings_run.txt`, `data/results/2026-10-02_slot_pieces/slot_pieces_run.txt`, `docs/pozorovani/krouzky.md`, `images/mechanismus/m7_krouzky.svg`, FAKTA A13–A15
 
 ## 2. Volné varianty (dva tvary, jedno písmeno)
 
@@ -124,7 +124,7 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 
 ### Závisí začátek slova na konci předchozího?
 **Výsledek:** **platí.** B 0,24 bitu (245 mbit), A 0,13; jazyky kolem 0,10. Po `-y` přijde `qo-` v 31 %, jinak v 5–9 %. Jev je publikovaný.
-**Soubory:** `scripts/lines.py`, `scripts/padding.py`, FAKTA D1
+**Soubory:** `scripts/lines.py`, `scripts/archive/analysis/padding.py`, FAKTA D1
 
 ### Je to jen mezera na špatném místě u „…y qo…“?
 **Výsledek:** **platí** (není). Vazba klesne jen z 0,24 na 0,20, rozptyl délky slov vyskočí z 1,54 na 3,27; u slov s jediným výskytem `qo` po `-y` 14 % proti 7 %.
@@ -172,7 +172,7 @@ Pokusy od 28. 9. do 3. 10. 2026. Stav: **platí**, **slabé**, **staženo**, **o
 
 ### Kolik švu vysvětlí pravidlo předpon?
 **Výsledek:** **platí.** Pravidlo předpon vrátí asi čtvrtinu vazby (245 → 60 mbit); zbytek je volba druhu slova: po `…n` slovo na `ch…` 1,61×, po `…y` 0,66×.
-**Soubory:** `scripts/order_null.py`, FAKTA D11
+**Soubory:** `scripts/archive/analysis/order_null.py`, FAKTA D11
 
 ### Odříznutí spuštěných předpon
 **Výsledek:** **slabé.** Test je kruhový: odříznutí podle předchozího slova samo vyrobí vazbu.
@@ -238,7 +238,7 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Meze:** pevný model pohybu (krok k po slově, reset na řádku); kontrolou prošlo jen F 0,5, pro řídkou šifru (F 0,3) je výsledek slabé. Šest podob je čtení téhož rukopisu, ne nezávislé opakování, a ruce jsou tři, takže 6 z 6 v jedné ruce je jeden nález s malým náskokem. Kolo i prstence v našem čtení.
 
-**Soubory:** `scripts/solver_kolo.py`, `data/results/2026-10-21_solver/2026-10-21_solver_kolo_check/solver_kolo_check_run.txt`, `data/results/2026-10-21_solverkolo/2026-10-22_solverkolo_B_summary/solverkolo_B_summary_run.txt`, `data/results/2026-10-21_solverkolo/2026-10-22_solverkolo_Bs_summary/solverkolo_Bs_summary_run.txt`, FAKTA I147.
+**Soubory:** `scripts/archive/solver_kolo.py`, `data/results/2026-10-21_solver/2026-10-21_solver_kolo_check/solver_kolo_check_run.txt`, `data/results/2026-10-21_solverkolo/2026-10-22_solverkolo_B_summary/solverkolo_B_summary_run.txt`, `data/results/2026-10-21_solverkolo/2026-10-22_solverkolo_Bs_summary/solverkolo_Bs_summary_run.txt`, FAKTA I147.
 
 ### Verdikt s3b pro page a prevword: nic nečte (I148)
 
@@ -246,7 +246,7 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Meze:** realistický plant A práh čtení A ve většině buněk nepřejde, takže A je pro řídkou šifru slabé; jen top 20 na buňku; nula s3b z jednoho losu (I141 a dál s3c).
 
-**Soubory:** `scripts/archive/analysis/hruba_family_verdict_gain.py`, `scripts/lamac_verdict.py`, `data/results/2026-10-19_hruba_old/2026-10-21_hruba_family_verdict/hruba_family_verdict_run.txt`, `data/results/2026-10-19_hruba_old/2026-10-21_hruba_family_verdict_gain/hruba_family_verdict_gain_run.txt`, FAKTA I148.
+**Soubory:** `scripts/archive/analysis/hruba_family_verdict_gain.py`, `scripts/archive/lamac_verdict.py`, `data/results/2026-10-19_hruba_old/2026-10-21_hruba_family_verdict/hruba_family_verdict_run.txt`, `data/results/2026-10-19_hruba_old/2026-10-21_hruba_family_verdict_gain/hruba_family_verdict_gain_run.txt`, FAKTA I148.
 
 ### Rám je stav, jádro je obsah, cap1 (I149)
 
@@ -254,7 +254,7 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Meze:** jen varianta `cap1`; `cap2`, `unit` a `frame` kontrolou neprošly (skóre preferuje klíč zhroucený na častá písmena). Jedna ruka (2+3).
 
-**Soubory:** `scripts/lamac_ramstav.py`, `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_check/lamac_ramstav_check_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_cap1_latin/lamac_ramstav_cap1_latin_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_cap1_castilian/lamac_ramstav_cap1_castilian_run.txt`, `data/pool/lamac_ramstav_cap1_*_run.txt`, `data/results/2026-10-21_ramstav_check/ramstav_check_0627.txt`, [rodina](distributed/rodiny/ram_stav.md), FAKTA I149.
+**Soubory:** `scripts/archive/lamac_ramstav.py`, `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_check/lamac_ramstav_check_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_cap1_latin/lamac_ramstav_cap1_latin_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-21_lamac_ramstav_cap1_castilian/lamac_ramstav_cap1_castilian_run.txt`, `data/pool/lamac_ramstav_cap1_*_run.txt`, `data/results/2026-10-21_ramstav_check/ramstav_check_0627.txt`, [rodina](distributed/rodiny/ram_stav.md), FAKTA I149.
 
 ### Rosetta f66r se substituční tabulkou, staré čtení (I150)
 
@@ -278,7 +278,7 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Meze:** pilot nad jednou gramatikou, programy délky 2 a 3; kontrola: zasazené stroje projdou podmínky patra 3 v ≥ 95 % (M3a, M19, M22, M22cv vyřazeny).
 
-**Soubory:** `scripts/sieve_targets.py`, `scripts/sieve_grammar.py`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_check/sieve_check_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_pilot/sieve_pilot_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_check3/sieve_check3_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_pilot3/sieve_pilot3_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_pilot3_noM20/sieve_pilot3_noM20_run.txt`, FAKTA I152.
+**Soubory:** `scripts/archive/analysis/sieve_targets.py`, `scripts/archive/analysis/sieve_grammar.py`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_check/sieve_check_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_pilot/sieve_pilot_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_check3/sieve_check3_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_pilot3/sieve_pilot3_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-22_sieve_pilot3_noM20/sieve_pilot3_noM20_run.txt`, FAKTA I152.
 
 ### Pravidlo prevring v hrubé síle (I153)
 
@@ -286,7 +286,7 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Meze:** jeden díl, jeden jazyk; dokud skóre rukopis neměří, celý běh nic neřekne. Zaparkováno.
 
-**Soubory:** `scripts/lamac_hruba.py`, `data/results/2026-10-19_hruba_old/2026-10-22_hruba_s3c_prevring/hruba_s3c_prevring_jobs.txt`, FAKTA I153.
+**Soubory:** `scripts/archive/lamac_hruba.py`, `data/results/2026-10-19_hruba_old/2026-10-22_hruba_s3c_prevring/hruba_s3c_prevring_jobs.txt`, FAKTA I153.
 
 ### I75 a I81 v abecedě kola: místo poslední jednotky na prstenci (I154)
 
@@ -326,7 +326,7 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Meze:** kontrola jen dva krajní stroje (vlastní znak řady projde, náhodný řetězec padne); ze 23 zasazených strojů kontroly síta, včetně příkladů RemoteFoxe, projde 1, takže podmínka může řezat i správné stroje s homofony; odhad dní je aritmetika, ne měření.
 
-**Soubory:** `scripts/sieve_readback.py`, `data/results/2026-10-22_sieve_readback/2026-10-22_sieve_readback_check/sieve_readback_check_run.txt`, `data/results/2026-10-22_sieve_readback/2026-10-22_sieve_readback_pilot/sieve_readback_pilot_run.txt`, FAKTA I158.
+**Soubory:** `scripts/archive/analysis/sieve_readback.py`, `data/results/2026-10-22_sieve_readback/2026-10-22_sieve_readback_check/sieve_readback_check_run.txt`, `data/results/2026-10-22_sieve_readback/2026-10-22_sieve_readback_pilot/sieve_readback_pilot_run.txt`, FAKTA I158.
 
 ### Stav ze začátku řádku (I159)
 
@@ -334,7 +334,7 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Meze:** kontrola prošla (indikátor nalezen, zamíchaný a stroj bez nastavení ne); indikátor sázený při F 0,3 je jedna síla, ne rozsah; znak navíc (I99) nese hlavně druhé slovo.
 
-**Soubory:** `scripts/line_start_state.py`, `data/results/2026-10-22_line_start_state/line_start_state_run.txt`, FAKTA I159.
+**Soubory:** `scripts/archive/analysis/line_start_state.py`, `data/results/2026-10-22_line_start_state/line_start_state_run.txt`, FAKTA I159.
 
 ### Odkud `q` na začátku slova (I160)
 
@@ -378,11 +378,11 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 ### Značka nastavení, pilot (I165)
 
-**Výsledek: žádná poloha není pseudonáhodná značka.** Značka = znak, který kolo nenapíše, jen jím písař kolo nastaví (stavová: opíše znak řady u otočení; pseudonáhodná: vybere znak a kolo podle něj nastaví). Na pěti stránkách dohromady jsou první i poslední znak slova rozlišitelné a čtou se `driven` ve 12 z 12 čtení (stav, nebo žádná značka; to se rozlišit nedá); první znak řádku kontrola nerozliší. Na jednotlivých stránkách je skoro všechno nerozlišitelné. V sítu (200 strojů, patra 1 až 3) projde bez značky 15, s některou značkou 31 (18 nových), nejvíc s pseudonáhodnou (23) a stavovou (17) značkou na začátku řádku; stavová na konci slova 0. Přeživší jdou do `scripts/sieve_marker_survivors.json`.
+**Výsledek: žádná poloha není pseudonáhodná značka.** Značka = znak, který kolo nenapíše, jen jím písař kolo nastaví (stavová: opíše znak řady u otočení; pseudonáhodná: vybere znak a kolo podle něj nastaví). Na pěti stránkách dohromady jsou první i poslední znak slova rozlišitelné a čtou se `driven` ve 12 z 12 čtení (stav, nebo žádná značka; to se rozlišit nedá); první znak řádku kontrola nerozliší. Na jednotlivých stránkách je skoro všechno nerozlišitelné. V sítu (200 strojů, patra 1 až 3) projde bez značky 15, s některou značkou 31 (18 nových), nejvíc s pseudonáhodnou (23) a stavovou (17) značkou na začátku řádku; stavová na konci slova 0. Přeživší jdou do `scripts/archive/sieve_marker_survivors.json`.
 
 **Meze:** jen 5 stránek (RemoteFox 22. 10.); kontrola v tvaru každé sady stránek (latina, F 0,3, 4 % chyb).
 
-**Soubory:** `scripts/marker_position.py`, `scripts/sieve_grammar.py`, `data/results/2026-10-22_marker_position/marker_position_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-23_sieve_pilot_marker/sieve_pilot_marker_run.txt`, FAKTA I165.
+**Soubory:** `scripts/archive/analysis/marker_position.py`, `scripts/archive/analysis/sieve_grammar.py`, `data/results/2026-10-22_marker_position/marker_position_run.txt`, `data/results/2026-10-22_sieve_grammar/2026-10-23_sieve_pilot_marker/sieve_pilot_marker_run.txt`, FAKTA I165.
 
 ### Automat čtvrtin (I166)
 
@@ -390,7 +390,7 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Meze:** jen 5 stránek; testy vidí čtvrtinu jen přes to, co kolo píše, čtvrtina, která volí jen vstup otevřeného textu, je jim neviditelná.
 
-**Soubory:** `scripts/quarter_automaton.py`, `data/results/2026-10-22_quarter_automaton/quarter_automaton_run.txt`, FAKTA I166.
+**Soubory:** `scripts/archive/analysis/quarter_automaton.py`, `data/results/2026-10-22_quarter_automaton/quarter_automaton_run.txt`, FAKTA I166.
 
 ### Fyzický šev z geometrie kola (I167)
 
@@ -406,7 +406,7 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Meze:** čtení zpět je neověřená podmínka (I158), řez může vyhodit správný stroj s homofony, proto doplněk; 4 ze 672 nastavení písaře na jádro = dolní mez; indikátor jako řidič otočení v pilotu nepřežil v žádném jádře.
 
-**Soubory:** `scripts/sieve_pool.py`, `scripts/sieve_axes.py`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_pilot_l2/sieve_pool_pilot_l2_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_pilot_l2_m1/sieve_pool_pilot_l2_m1_run.txt`, FAKTA I168.
+**Soubory:** `scripts/archive/sieve_pool.py`, `scripts/archive/sieve_axes.py`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_pilot_l2/sieve_pool_pilot_l2_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_pilot_l2_m1/sieve_pool_pilot_l2_m1_run.txt`, FAKTA I168.
 
 ### Přepočet DIVNE, PÍSAŘŮ a SIFRA v abecedě kola (I169 až I171)
 
@@ -446,7 +446,7 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Meze:** u ruky 3 M11 řeže dál; jestli je vysoké shlukování ruky 2 vlastnost textu, nebo obsahu stránek, neměřeno.
 
-**Soubory:** `scripts/sieve_pool.py` (`MARK_ONLY`), `data/results/2026-10-22_sieve_targets/2026-10-23_sieve_targets_bench_e/sieve_targets_bench_e_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`, FAKTA I175.
+**Soubory:** `scripts/archive/sieve_pool.py` (`MARK_ONLY`), `data/results/2026-10-22_sieve_targets/2026-10-23_sieve_targets_bench_e/sieve_targets_bench_e_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`, FAKTA I175.
 
 ### Dvoufázové síto (I176)
 
@@ -462,7 +462,7 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Meze:** čistá optimalizace, výsledky se nemění; aarch64 běží v C až po prošlém selfchecku na stroji.
 
-**Soubory:** `scripts/sieve_pool.py`, `scripts/sieve_axes.py`, `scripts/sieve_targets.py`, `scripts/native_sieve.py`, `scripts/native_sieve.c`, `scripts/archive/build_native_sieve.py`, `scripts/archive/sieve_profile.py`, `data/results/2026-10-24_sieve_profile/sieve_profile_run.txt`, `data/results/2026-10-24_sieve_profile/2026-10-24_sieve_profile_native/sieve_profile_native_run.txt`, `tests/test_sieve_twins.py`, `tests/test_native_sieve.py`, FAKTA I177.
+**Soubory:** `scripts/archive/sieve_pool.py`, `scripts/archive/sieve_axes.py`, `scripts/archive/analysis/sieve_targets.py`, `scripts/archive/native_sieve.py`, `scripts/archive/native_sieve.c`, `scripts/archive/build_native_sieve.py`, `scripts/archive/sieve_profile.py`, `data/results/2026-10-24_sieve_profile/sieve_profile_run.txt`, `data/results/2026-10-24_sieve_profile/2026-10-24_sieve_profile_native/sieve_profile_native_run.txt`, `tests/archive/test_sieve_twins.py`, `tests/archive/test_native_sieve.py`, FAKTA I177.
 
 ### Inverzní síto bez klíče (I178)
 
@@ -486,7 +486,7 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Meze:** vzorek 60 + 60 jader pro neutrální výplně; obě vady opraveny v Pythonu i v C bit po bitu, záznamy nesou verzi měření a měření se nemíchají.
 
-**Soubory:** `scripts/sieve_axes.py`, `scripts/sieve_pool.py`, `scripts/native_sieve.c`, `scripts/archive/analysis/sieve_fix_impact.py`, `data/results/2026-10-24_sieve_fix_impact/sieve_fix_impact_run.txt`, `data/results/2026-10-24_sieve_fix_impact_cost/sieve_fix_impact_cost_run.txt`, FAKTA I180.
+**Soubory:** `scripts/archive/sieve_axes.py`, `scripts/archive/sieve_pool.py`, `scripts/archive/native_sieve.c`, `scripts/archive/analysis/sieve_fix_impact.py`, `data/results/2026-10-24_sieve_fix_impact/sieve_fix_impact_run.txt`, `data/results/2026-10-24_sieve_fix_impact_cost/sieve_fix_impact_cost_run.txt`, FAKTA I180.
 
 ### Kontrola síta, měření 2 (I181)
 
@@ -494,7 +494,7 @@ Otázka (RemoteFox 21. 10.: co je v textu, popsat jako omezení nad kolem a nech
 
 **Meze:** ztrátové planty kontrolují jen patra 2+3. **Výhrada:** „ztrátové“ a „ne“ pro vstupy z řady sedmnácti a ze znaků platí jen pro čtenáře bez jazyka (amb2) a abecedu 19 písmen; čtenář s trigramem jazyka tytéž planty čte zpět ve 100 % losů (lmcer 0,008 až 0,018 proti amb2 0,124 až 0,210, [I187](#kontrola-sita-mereni-3-i187)), osa abecedy pod merge a drop taky ([I185](#osa-abecedy-sita-i185)). Řez měření 2 (fold) dojel, 2 595 z 2 595 úloh; přeživší ruka 1 263, ruka 2 891 (s M11 jen jako značkou), ruka 3 9 jader, ověření luštěním: nikdo nečte svou ruku ([I184](#overeni-prezivsich-sita-lustenim-verze-2-i184)).
 
-**Soubory:** `scripts/sieve_pool.py`, `scripts/sieve_pool_check.json`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`, FAKTA I181.
+**Soubory:** `scripts/archive/sieve_pool.py`, `scripts/archive/sieve_pool_check.json`, `data/results/2026-10-23_sieve_pool/2026-10-23_sieve_pool_check/sieve_pool_check_run.txt`, FAKTA I181.
 
 ### Stavební kameny šifrového textu (I182)
 
@@ -530,7 +530,7 @@ Otázka RemoteFoxe (24. 10.): klíč s 19 písmeny na kole s méně buňkami vy�
 
 **Meze:** sloučení a pořadí vynechání doplnil agent (osa, ne pevná volba); merge vynechá 0,6 až 5,5 % písmen podle jazyka (9 jazyků), drop při 10 buňkách 17,2 až 21,6 %. Merge měření 2 nedojel celý, pokryje ho měření 3.
 
-**Soubory:** `scripts/archive/analysis/sieve_alphabet.py`, `scripts/sieve_grammar.py`, `data/results/2026-10-24_sieve_alphabet/2026-10-24_sieve_alphabet_check/sieve_alphabet_check_run.txt`, `data/results/2026-10-24_sieve_alphabet/2026-10-24_sieve_alphabet_letters/sieve_alphabet_letters_run.txt`, `data/results/2026-10-24_sieve_alphabet/2026-10-24_sieve_alphabet_regress/sieve_alphabet_regress_run.txt`, FAKTA I185.
+**Soubory:** `scripts/archive/analysis/sieve_alphabet.py`, `scripts/archive/analysis/sieve_grammar.py`, `data/results/2026-10-24_sieve_alphabet/2026-10-24_sieve_alphabet_check/sieve_alphabet_check_run.txt`, `data/results/2026-10-24_sieve_alphabet/2026-10-24_sieve_alphabet_letters/sieve_alphabet_letters_run.txt`, `data/results/2026-10-24_sieve_alphabet/2026-10-24_sieve_alphabet_regress/sieve_alphabet_regress_run.txt`, FAKTA I185.
 
 ### Audit čtení zpět síta (I186)
 
@@ -538,7 +538,7 @@ Otázka RemoteFoxe (24. 10.): klíč s 19 písmeny na kole s méně buňkami vy�
 
 **Meze:** vzorek, ne celé síto; kontrola: 29 plantů projde, rozházený a slepý stroj padají. Z auditu vzniklo měření 3 (I187).
 
-**Soubory:** `scripts/sieve_readback_audit.py`, `data/results/2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_sample/sieve_readback_audit_sample_run.txt`, `data/results/2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_measure/sieve_readback_audit_measure_run.txt`, `data/results/2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_measure_designed/sieve_readback_audit_measure_designed_run.txt`, `data/results/2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_control/sieve_readback_audit_control_run.txt`, `data/results/2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_control_designed/sieve_readback_audit_control_designed_run.txt`, FAKTA I186.
+**Soubory:** `scripts/archive/analysis/sieve_readback_audit.py`, `data/results/2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_sample/sieve_readback_audit_sample_run.txt`, `data/results/2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_measure/sieve_readback_audit_measure_run.txt`, `data/results/2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_measure_designed/sieve_readback_audit_measure_designed_run.txt`, `data/results/2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_control/sieve_readback_audit_control_run.txt`, `data/results/2026-10-24_sieve_readback_audit/2026-10-24_sieve_readback_audit_control_designed/sieve_readback_audit_control_designed_run.txt`, FAKTA I186.
 
 ### Kontrola síta, měření 3 (I187)
 
@@ -546,7 +546,7 @@ Otázka RemoteFoxe (24. 10.): klíč s 19 písmeny na kole s méně buňkami vy�
 
 **Meze:** M2 vyřadil agent; směr, délka a konec položky jsou osy agenta; prostor `l2uo` (výstup na jiném prstenci) a zbytek `l2u` (navržený klíč, drop) čekají na rozhodnutí o ceně. Řez `l2u3` běží (průběžná čísla v [rodině](distributed/rodiny/sito_stroju.md)).
 
-**Soubory:** `scripts/sieve_pool.py`, `scripts/sieve_lmreader.py`, `scripts/sieve_grammar.py`, `scripts/sieve_pool_check_m3.json`, `scripts/sieve_pool_check_m3u.json`, `data/results/2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3/sieve_pool_check_m3_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3u/sieve_pool_check_m3u_run.txt`, FAKTA I187.
+**Soubory:** `scripts/archive/sieve_pool.py`, `scripts/archive/analysis/sieve_lmreader.py`, `scripts/archive/analysis/sieve_grammar.py`, `scripts/archive/sieve_pool_check_m3.json`, `scripts/archive/sieve_pool_check_m3u.json`, `data/results/2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3/sieve_pool_check_m3_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-24_sieve_pool_check_m3u/sieve_pool_check_m3u_run.txt`, FAKTA I187.
 
 ### Horní mez pokrytí rukopisu kolem (I188)
 
@@ -588,7 +588,7 @@ Varianta I149: jeden klíč písmeno → buňka, buňky seřazené po řadě, po
 
 **Meze:** nad 60 % výplně (režim I140) informační limit, rukopis je od nuly nerozlišitelný. Zasazený klíč je pod směsovým skóre od 40 % výplně pod nulami, protože mapuje i buňky zasypané výplní (`eee`, `k`, `t`, `kee`): podmínka „zasazený klíč musí projít“ u částečné šifry přefitování neměří (zamíchaná jádra pod týmž lamačem +0,002) a směsová brána ho nevidí ze strukturálního důvodu. Rukopis v rámu pevného klíče nepuštěn (cap1 do 50 % v 9 jazycích „ne“, I149).
 
-**Soubory:** `scripts/lamac_ramstav.py`, `data/results/2026-10-21_lamac_ramstav/2026-10-26_lamac_ramstav_shift/lamac_ramstav_shift_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-25_lamac_ramstav_shift_control/lamac_ramstav_shift_control_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-26_lamac_ramstav_fixed_control/lamac_ramstav_fixed_control_run.txt`, FAKTA I191.
+**Soubory:** `scripts/archive/lamac_ramstav.py`, `data/results/2026-10-21_lamac_ramstav/2026-10-26_lamac_ramstav_shift/lamac_ramstav_shift_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-25_lamac_ramstav_shift_control/lamac_ramstav_shift_control_run.txt`, `data/results/2026-10-21_lamac_ramstav/2026-10-26_lamac_ramstav_fixed_control/lamac_ramstav_fixed_control_run.txt`, FAKTA I191.
 
 ### Inverze substitucí a tabulka švu na kole (I90, I192 až I195)
 
@@ -644,7 +644,7 @@ Audit 25. 10., bod 3: kontroly hrubé síly procházely, protože zasazené ciz�
 
 **Meze:** běhy narazily na časový limit 3 600 s (soupeři neúplní, pro plant optimistické); jeden text plantu na jazyk; text ZL.
 
-**Soubory:** `scripts/archive/analysis/hruba_replace_strength.py`, `scripts/lamac_hruba.py` (volby `--plant-foreign-draw any`, `--plant-error-kind local`, `--plant-unfiltered`), `data/results/2026-10-19_hruba_old/2026-10-26_hruba_replace_strength/hruba_replace_strength_run.txt`, FAKTA I199.
+**Soubory:** `scripts/archive/analysis/hruba_replace_strength.py`, `scripts/archive/lamac_hruba.py` (volby `--plant-foreign-draw any`, `--plant-error-kind local`, `--plant-unfiltered`), `data/results/2026-10-19_hruba_old/2026-10-26_hruba_replace_strength/hruba_replace_strength_run.txt`, FAKTA I199.
 
 ### Kudy mizí návaznost slov (I200)
 
@@ -694,7 +694,7 @@ Audit 25. 10.: síto bralo podíl cizích kusů F jen do 0,5, rukopis jich má p
 
 **Meze:** lék je kept set vybraný i podle specifity (nová práce). M22 (délka slova) jako pevná brána zahozena; buňky `inside` × F 0,82 / 0,89 vynechané (délka slova analyticky mimo pásmo). Rodiny `lamac_sito` čtou mimo kanon (`t` → `k`, `f` → `p`, `sh` jako glyf, ZL).
 
-**Soubory:** `scripts/sieve_pool.py`, `scripts/sieve_grammar.py`, `scripts/sieve_axes.py`, `scripts/native_sieve.py`, `scripts/sieve_targets.py`, `scripts/sieve_pool_check_m4.json`, `data/results/2026-10-23_sieve_pool/2026-10-26_sieve_pool_check_m4/sieve_pool_check_m4_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-26_sieve_pool_negative_m4/sieve_pool_negative_m4_run.txt`, `data/results/2026-10-26_sieve_word_length_gate/sieve_word_length_gate_run.txt`, FAKTA I205.
+**Soubory:** `scripts/archive/sieve_pool.py`, `scripts/archive/analysis/sieve_grammar.py`, `scripts/archive/sieve_axes.py`, `scripts/archive/native_sieve.py`, `scripts/archive/analysis/sieve_targets.py`, `scripts/archive/sieve_pool_check_m4.json`, `data/results/2026-10-23_sieve_pool/2026-10-26_sieve_pool_check_m4/sieve_pool_check_m4_run.txt`, `data/results/2026-10-23_sieve_pool/2026-10-26_sieve_pool_negative_m4/sieve_pool_negative_m4_run.txt`, `data/results/2026-10-26_sieve_word_length_gate/sieve_word_length_gate_run.txt`, FAKTA I205.
 
 ### Kódová slova z poziční gramatiky: kódový plant (I206)
 
@@ -1046,7 +1046,7 @@ RemoteFox 28. 10. (TODO T122): „u jiných řádků to možná nevychází, pro
 
 ### Je mezera daná okolními znaky?
 **Výsledek:** **platí.** Přesnost 94–96 %; texty medián 58 %, víc než Voynich B jen čínština v pinyinu (88–89 %) a kastilské tabulky (83 %). [V literatuře známé](docs/reserse/literatura_2026-10-01.md#5-predvidatelnost-mezer-z-okolnich-glyfu).
-**Soubory:** `scripts/space_info.py`, `data/results/2026-10-01_space_info/space_info.tsv`, FAKTA E11
+**Soubory:** `scripts/archive/analysis/space_info.py`, `data/results/2026-10-01_space_info/space_info.tsv`, FAKTA E11
 
 ### Je vysoký znak skutečný oddělovač slov?
 **Výsledek:** **platí** (není). Zisk kusu B 0,000, A 0,001; řez před `ch` nebo `d` vyjde stejně.
@@ -1081,7 +1081,7 @@ RemoteFox 28. 10. (TODO T122): „u jiných řádků to možná nevychází, pro
 
 ### Podle čeho se vybírá písmeno navíc?
 **Výsledek:** **platí.** Před `t` je to `y` v 93 %, před `k` `y` 75 %, před `l` `o` 84 %, před `a` `s` 50 %; řádek nad ním nejvýš 0,09 bitu.
-**Soubory:** `scripts/extra_letter.py`, FAKTA E14
+**Soubory:** `scripts/archive/analysis/extra_letter.py`, FAKTA E14
 
 ### `-am` a `g` na konci řádku
 **Výsledek:** **platí.** Slova na `-m` na konci řádku A 11 %, B 20 %; uprostřed 1,8 a 0,6 %. Publikováno.
@@ -1126,7 +1126,7 @@ RemoteFox 28. 10. (TODO T122): „u jiných řádků to možná nevychází, pro
 
 ### První písmena řádků: abeceda nebo číslování?
 **Výsledek:** **platí.** Abeceda ani číslování to není; stejný znak pod sebou A 5,5 % (zamíchané 14,2 %), po `o` chodí `q` 2,1×.
-**Soubory:** `scripts/line_initials.py`, FAKTA E12, E13
+**Soubory:** `scripts/archive/analysis/line_initials.py`, FAKTA E12, E13
 
 ### Akrostich: zpráva v prvních znacích řádků
 **Výsledek:** **slabé.** Sloupec má fakticky 8 znaků; zprávu se slitými písmeny test zachytí jen u 70 % jazyků (A) a 85 % (B). Dvě dřívější „uzavření“ **staženo**.
@@ -1169,7 +1169,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Jdou začátky řádků pod sebou po kruhu? (T6)
 **Výsledek:** **kruh se nepotvrdil, pouhé vyhýbání ale nestačí.** Krok po kruhu +0,100 (A) a +0,064 (B), zamíchání nejvíc +0,076 a +0,051; stejný krok dají náhodné obliby dvojic bez kruhu (+0,097 a +0,087).
-**Soubory:** `scripts/todo_mechanism.py t6`, `data/results/2026-10-02_todo_mechanism/todo_mechanism_run.txt`, FAKTA E21
+**Soubory:** `scripts/archive/analysis/todo_mechanism.py t6`, `data/results/2026-10-02_todo_mechanism/todo_mechanism_run.txt`, FAKTA E21
 
 ### Jdou znaky navíc před řádky pod sebou v pevném pořadí?
 **Výsledek:** **řada to není.** Znak navíc se neřídí znakem o řádek výš; stejný znak pod sebou 29 % (zamíchané stejně). Zčásti jde za slovem, před kterým stojí (0,447 bitu proti 0,039 zamíchaných), zbývá kolem 1,6 bitu z 2,16 nevysvětleno.
@@ -1229,11 +1229,11 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Co nulový zisk slova nevylučuje
 **Výsledek:** **platí.** Šifra „písmeno na slovo“ 0,011, generátor Timm–Schinner 0,000; nulový zisk neříká „nesmysl“, jen že slovo Voynichu není slovo otevřeného textu.
-**Soubory:** `scripts/class_search.py`, `scripts/lm_gain.py`, FAKTA F3
+**Soubory:** `scripts/archive/analysis/class_search.py`, `scripts/lm_gain.py`, FAKTA F3
 
 ### Kolik vazby sousedů je slovní a kolik hraniční?
 **Výsledek:** **platí.** B: hraniční část 245 z 249 mbit; slovní 14–21 mbit, texty 43–376.
-**Soubory:** `scripts/lexical_share.py`, FAKTA F4
+**Soubory:** `scripts/archive/analysis/lexical_share.py`, FAKTA F4
 
 ### Chybějí Voynichu funkční slova?
 **Výsledek:** **platí** (nechybějí). Deset nejčastějších slov pokryje 20–23 %; bez funkčních slov by to bylo 4–7 %.
@@ -1257,7 +1257,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Opakování slova ob jedno (ABA)
 **Výsledek:** **platí.** ABA: B 2,6×, A 1,9×; jazyky 0,5–1,15; Timm–Schinner 49×.
-**Soubory:** `scripts/facts.py`, FAKTA F6, F8
+**Soubory:** `scripts/archive/facts.py`, FAKTA F6, F8
 
 ### Zbytková vazba sousedů bez slučování
 **Výsledek:** **otevřené.** B má asi 0,09 bitu, které held-out model nevidí; stejně vypadá simulovaná šifra.
@@ -1265,7 +1265,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Sahá syntax tříd slov za souseda?
 **Výsledek:** **slabé.** Přebytek B 28, A 13 mbit; jazyky 12–51.
-**Soubory:** `scripts/order_null.py`, FAKTA F10
+**Soubory:** `scripts/archive/analysis/order_null.py`, FAKTA F10
 
 ### Slovosled: hledí častá slova dopředu, nebo dozadu?
 **Výsledek:** **staženo.** Že B má nerománský slovosled (0,48 proti 0,54–0,63), míra na jádrech nerozlišuje.
@@ -1301,7 +1301,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Přeskakování slov: je vazba ob jedno nebo dál?
 **Výsledek:** **platí.** Ruce 1–3: 0,021–0,047 na vzdálenosti 1, na vzdálenosti 2 už 0,001–0,004; texty medián 0,201 / 0,070 / 0,030.
-**Soubory:** `scripts/word_distance.py`, FAKTA F16, N17
+**Soubory:** `scripts/archive/analysis/word_distance.py`, FAKTA F16, N17
 
 ### Je pořadí rozbité pevným pravidlem na dálku?
 **Výsledek:** **platí** (není). Žádný hrot, nejvýš 0,004.
@@ -1309,15 +1309,15 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Která část slova říká něco které části dalšího slova?
 **Výsledek:** **platí.** Jediná vazba vede z koncovky do začátku hned dalšího slova (0,03–0,11); na vzdálenostech 2–4 je všech 81 políček v šumu.
-**Soubory:** `scripts/part_attention.py`, FAKTA F17, G10, N17
+**Soubory:** `scripts/archive/analysis/part_attention.py`, FAKTA F17, G10, N17
 
 ### Opakované řady tří až šesti slov
 **Výsledek:** **platí** jen pro ruce 1 a 3. Čtveřic z tisíce: syrový přepis 0,0–0,8, texty 5 % 13,8; ruka 2 po srovnání 29,3, tedy v rozsahu textů. „V textu chybějí“ **staženo**.
-**Soubory:** `scripts/repeats.py`, `scripts/order_beyond_seam.py`, FAKTA F18, N13
+**Soubory:** `scripts/archive/analysis/repeats.py`, `scripts/archive/analysis/order_beyond_seam.py`, FAKTA F18, N13
 
 ### Kolik pořadí zbývá nad rámec švu?
 **Výsledek:** **platí.** Zisk nad šev 0,021 / 0,042 / 0,023 (ruce 1–3); texty nejméně 0,031, medián 0,111.
-**Soubory:** `scripts/order_beyond_seam.py`
+**Soubory:** `scripts/archive/analysis/order_beyond_seam.py`
 
 ### Ozvěna: vrací se stejné jádro?
 **Výsledek:** **platí.** Jediná vazba mezi jádry je opakování téhož jádra do tří čtyř slov (`kch` po `kch` 2,3–3,2×, `pch` po `pch` 4–5×).
@@ -1337,11 +1337,11 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Existuje skutečný text se shluky jako rukopis a bez návaznosti slov?
 **Výsledek:** **neplatí** (takový text v korpusu není). Nejbližší text má zisk patnáctkrát až dvacetkrát vyšší než rukopis.
-**Soubory:** `scripts/todo_anchors.py bursts`, FAKTA P40
+**Soubory:** `scripts/archive/analysis/todo_anchors.py bursts`, FAKTA P40
 
 ### Opakované řady slov ruky 2: co to je
 **Výsledek:** **platí, že je jich víc.** Čtveřic 29 z tisíce proti 18 ze švu a 3–4 z generátoru, na dolním okraji skutečných textů; návraty několika slov, ne formule.
-**Soubory:** `scripts/todo_anchors.py runs`, `data/results/2026-10-02_todo_anchors/todo_anchors.tsv`, FAKTA P41
+**Soubory:** `scripts/archive/analysis/todo_anchors.py runs`, `data/results/2026-10-02_todo_anchors/todo_anchors.tsv`, FAKTA P41
 
 ## 7. Koncovky
 
@@ -1358,11 +1358,11 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Řídí předchozí slovo koncovku dalšího?
 **Výsledek:** **platí** (neřídí). Voynich 0,6 % nejistoty konce; jazyky 0,8–14 %.
-**Soubory:** `scripts/ending_government.py`, FAKTA G2
+**Soubory:** `scripts/archive/analysis/ending_government.py`, FAKTA G2
 
 ### Krátká slova přilepená dopředu (hebrejský pravopis)
 **Výsledek:** **platí** (nepomáhá). Vzdálenost otisku od Voynichu se zhorší (italština 0,334 → 0,392 až 0,487).
-**Soubory:** `scripts/glued.py`
+**Soubory:** `scripts/archive/analysis/glued.py`
 
 ### Nese koncovka něco o druhu slova?
 **Výsledek:** **platí.** Koncovka nese 2,24 z 8,9 bitu slova; podobnost okolí při stejné koncovce 1,29× (italština 1,33×); sousedy se neřídí.
@@ -1385,7 +1385,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Typologie koncovek: kolik je konců a kolik jich bere jeden kmen
 **Výsledek:** **platí.** Konců na 90 % slov 11–24; do rozsahu se dostane jen čínština v pinyinu (19–21). Konců na kmen A 3,03, hvězdy 2,47, lázně 1,95; texty nejvýš 2,39.
-**Soubory:** `scripts/ending_typology.py`, FAKTA G5, G6
+**Soubory:** `scripts/archive/analysis/ending_typology.py`, FAKTA G5, G6
 
 ### Mění se koncovky s místem v textu? („počasí“)
 **Výsledek:** **slabé.** 91–143 mbit; texty medián 62, maximum 280. Voynich je nahoře mezi heslovitými texty, ne mimo. Tvrzení „1,5–4× víc než v herbářích“ **staženo**.
@@ -1393,11 +1393,11 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Jak volná je koncovka při známém zbytku slova?
 **Výsledek:** **platí.** Voynich 23–33 %; texty medián 8,5 %, nejvíc 22 %; římské číslice 49 %.
-**Soubory:** `scripts/ending_typology.py`, FAKTA G8
+**Soubory:** `scripts/archive/analysis/ending_typology.py`, FAKTA G8
 
 ### Je zpráva v proudu koncovek?
 **Výsledek:** **platí** (není). Asi 0,03 bitu nad zamíchaný řádek; místo v koncovce je (3,4–3,7 bitu na slovo), ale nemá pořadí.
-**Soubory:** `scripts/ending_channel.py`, FAKTA G9
+**Soubory:** `scripts/archive/analysis/ending_channel.py`, FAKTA G9
 
 ### Drží si kmen svou koncovku a začátek na jiném archu?
 **Výsledek:** **platí** po opravě. Konec 0,28 / 0,35 / 0,34 (ruce 1–3), začátek 0,32 / 0,51 / 0,50; texty 5 % 0,48 a 0,68. Dřívější „3× proti 7×“ **staženo**.
@@ -1406,13 +1406,13 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 ### Mají koncovky třídy? (T4)
 **Výsledek:** **skok, který čeká M2, nepřišel; slabé třídy jsou.** Plné koncovky se 4 třídami: 0,47 / 0,34 / 0,40 (ruce 1–3) proti 0,30 / 0,23 / 0,23 bez slučování; `gen_e` 0,29; skutečné texty 5 % 0,65. Společné skupiny jsou koncovky se stejným začátkem.
 **Meze:** kontrola na zkratce se známými třídami nevyšla.
-**Soubory:** `scripts/todo_mechanism.py t4`, `data/results/2026-10-02_todo_mechanism/todo_mechanism_run.txt`, FAKTA oddíl L
+**Soubory:** `scripts/archive/analysis/todo_mechanism.py t4`, `data/results/2026-10-02_todo_mechanism/todo_mechanism_run.txt`, FAKTA oddíl L
 
 ## 8. Slovník
 
 ### Kolik informace nese slovo?
 **Výsledek:** **platí.** B 8,91, A 9,11 bitu (jazyky 8,3–11,3); pravidlo „který znak po kterém“ slovo skoro popíše (poměr 1,14–1,17; jazyky 1,6–2,0). „Slovo nese polovinu informace“ **staženo**.
-**Soubory:** `scripts/facts.py`, FAKTA C1, A5, N1
+**Soubory:** `scripts/archive/facts.py`, FAKTA C1, A5, N1
 
 ### Je slovo slabika?
 **Výsledek:** **platí** (není). Jednorázových slov 0,66 (slabiky 0,33); typů na token 0,19 (slabiky 0,08).
@@ -1420,7 +1420,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Proč je tolik jednorázových slov?
 **Výsledek:** **platí.** Jsou delší (6,0 proti 4,9 glyfu) a méně pravděpodobná; krátké jsou zčásti šum přepisu.
-**Soubory:** `scripts/gen_a.py`, FAKTA C7
+**Soubory:** `scripts/archive/gen_a.py`, FAKTA C7
 
 ### Je slovník otevřený? (šifra „písmeno → slovo z tabulky“)
 **Výsledek:** **platí.** Heapsův exponent A 0,69, B 0,65 (jazyky 0,75–0,84), tabulková šifra 0,24; šifra s konečnými tabulkami vyloučena.
@@ -1436,7 +1436,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Jsou mezi častými slovy rovnoměrně rozložené značky? (T2)
 **Výsledek:** **předpověď M2 se nepotvrdila, test ale nerozhodl.** Značek: ruka 1 žádná, ruka 2 žádná, ruka 3 pět (`chedy`, `ol`, `chckhy`, `air`, `okair`). Vložená pevná slova test najde ve 26 případech ze 40, na zkratce M2 označí jen 3 z 55 a 3 z 59.
-**Soubory:** `scripts/todo_mechanism.py t2`, `data/results/2026-10-02_todo_mechanism/todo_mechanism_run.txt`, FAKTA oddíl L
+**Soubory:** `scripts/archive/analysis/todo_mechanism.py t2`, `data/results/2026-10-02_todo_mechanism/todo_mechanism_run.txt`, FAKTA oddíl L
 
 ### Je slovo slabika, když se slitá slova rozdělí?
 **Výsledek:** **slabika to není, ale z jiného důvodu než dřív.** Velikostí slovníku (995 / 834 různých v 10 000 proti 545–1 362 u slabik) rozdělený rukopis mezi slabiky patří; nepatří tam otevřeností (62 / 55 % jednou proti 26–47 %; růst 1,72 / 1,58krát proti nejvýš 1,47) ani pořadím (opakované dvojice 1,13 / 1,15krát proti nejméně 1,57).
@@ -1455,7 +1455,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Co se shlukuje: slova, nebo rodiny tvarů?
 **Výsledek:** **platí.** „Společníci“ mají stejný konec v 91 % (náhodné dvojice 26 %); 11 společníků proti 1 rivalovi (hvězdy), 8 : 0 (herbář A).
-**Soubory:** `scripts/burst_structure.py`, FAKTA H4
+**Soubory:** `scripts/archive/analysis/burst_structure.py`, FAKTA H4
 
 ### Která část slova nese stránku?
 **Výsledek:** **platí** zčásti. Žádná část slova není rozprostřená rovnoměrně; odhad informace u veličin s tisíci hodnot je nespolehlivý.
@@ -1516,7 +1516,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Je obliba koncovek archu poloha na kruhu? (T1)
 **Výsledek:** **otevřené; čistý kotouč se nepotvrdil.** Ruka 1: prstenec 0,35 jako zasazený kotouč, ale oblouk 0,09 proti 0,24. Ruka 2 si odporuje podle jednotky (stránky 0,50, archy 0,13). U ruky 3 test nemá sílu. Proti nezávislým zvykům mluví ruce 1 a 2 (sousedé 0,20 a 0,14 až 0,29 proti 0,00 až 0,03).
-**Soubory:** `scripts/todo_mechanism.py t1`, `data/results/2026-10-02_todo_mechanism/todo_mechanism_run.txt`, FAKTA oddíl L
+**Soubory:** `scripts/archive/analysis/todo_mechanism.py t1`, `data/results/2026-10-02_todo_mechanism/todo_mechanism_run.txt`, FAKTA oddíl L
 
 ### Jsou za skupinami textu klíče nebo pootočené rotory? (počasí jako klíč)
 **Výsledek:** **platí (klíč ani rotor to není), s jednou výjimkou u počtu čárek.** Uvnitř ruky se nepřejmenuje nic (0 koncovek, 0 jader); zasazený rotor test najde. Počasí je obliba: index koincidence koncovek po arších o 12 až 16 % vyšší, celých slov o 27 až 36 %. Přejmenování jen `ain` ↔ `aiin` na archu T3 ruky 3 (f105, f114): `aiin` 17,7 % proti 10,7 %, `ain` 3,1 % proti 7,1 %.
@@ -1601,11 +1601,11 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 ### Šifry na dvou slotech slova (zkratka „začátek + třída konce“)
 **Výsledek:** **otevřené.** Nad souvislým textem 8–13 z 21; nejlepší „první dvě písmena + poslední“ nad italským seznamem 16 z 21.
 **Meze:** tabulky jsou vzaté z Voynichu, tvar slov sedí zadarmo.
-**Soubory:** `scripts/head_ciphers.py`, FAKTA L
+**Soubory:** `scripts/archive/head_ciphers.py`, FAKTA L
 
 ### Hrubá síla přes 912 mechanismů
 **Výsledek:** **platí.** „Písmeno na slovo + 4 zápisy podle hranice + 50 % nul“ prošlo 18 z 19 na starém sítu; na shlucích a počasí koncovek padá ([síto](#sito-faktu)).
-**Soubory:** `scripts/bruteforce.py`, `data/results/2026-09-30_bruteforce/bruteforce.tsv`, `data/results/2026-09-30_bruteforce2/bruteforce2.tsv`, FAKTA L
+**Soubory:** `scripts/archive/bruteforce.py`, `data/results/2026-09-30_bruteforce/bruteforce.tsv`, `data/results/2026-09-30_bruteforce2/bruteforce2.tsv`, FAKTA L
 
 ### Text z čísel psaných římskými číslicemi
 **Výsledek:** **platí.** 5–7 z 18; trefí 1,8–2,0 bitu na znak, 8–10 konců na 90 % slov, zisk slova 0,000; netrefí pevnost pozic (0,52–0,61) ani [šev](VLASTNOSTI.md#sev-mezi-slovy) (0,00).
@@ -1646,7 +1646,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Náhodné střídání dvou až čtyř zápisů každého písmene
 **Výsledek:** **otevřené.** Rovnoměrné střídání smaže opakování, která B má; verze se dvěma zápisy jen u samohlásek (80:20) dává opakování jako Voynich, takže vyloučená není.
-**Soubory:** `scripts/repeats.py`, FAKTA L
+**Soubory:** `scripts/archive/analysis/repeats.py`, FAKTA L
 
 ### Skutečné texty přepsané písmem s více tvary na písmeno
 **Výsledek:** **slabé.** Nejvýš 10 z 18 (Voynich 18); nulová návaznost se slovníkem Voynichu nevyšla v žádném z 18 písem. Z 18 faktů jich pro přepsaný text platí 17, pevnost pozic vychází z konstrukce.
@@ -1658,19 +1658,19 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Zkratka nad hesly: jde opravit tam, kde padá?
 **Výsledek:** **platí.** Pomůže jen konec řádku (medián 16, nejvýš 17 z 21); slepence rozbijí rozptyl délky slov, hesla bez funkčních slov shluky nevyrobí. Strop 16–17 z 21.
-**Soubory:** `scripts/keyword_cipher.py`, `scripts/head_ciphers.py`, FAKTA L
+**Soubory:** `scripts/archive/keyword_cipher.py`, `scripts/archive/head_ciphers.py`, FAKTA L
 
 ### Zkratka nad podkladem, který má oblibu po arších sám
 **Výsledek:** **otevřené.** Nejvýš 19 z 21, medián 14,5–16; shluky zkratku přežijí u čtvrtiny až poloviny textů. Tři nejlepší texty vybrané z dvaceti, tabulky z Voynichu; neprošlo recenzí ([zkratka nad hesly](#zkratka-nad-hesly-shluky-a-pokryti-castymi-slovy)).
-**Soubory:** `scripts/keyword_cipher.py`, `data/burst_scan.tsv`, FAKTA L
+**Soubory:** `scripts/archive/keyword_cipher.py`, `data/burst_scan.tsv`, FAKTA L
 
 ### Hesla ve zkratce bez míchání: stačí vynechávat běžná slova?
 **Výsledek:** **otevřené**, pro hesla příznivé. Návaznost slov spadne do Voynichova rozsahu u 44 ze 62 textů (bez 200 slov) a u 42 ze 47 (bez 500); se všemi slovy jen u 5 ze 63. Faktů medián 15, nejvýš 19; pořadí prosakuje do opakovaných dvojic.
-**Soubory:** `scripts/keyword_cipher.py`, FAKTA L
+**Soubory:** `scripts/archive/keyword_cipher.py`, FAKTA L
 
 ### Zachová zkratka nad hesly opakované řady slov?
 **Výsledek:** **platí** (nezachová). Čtveřice: prosté texty 106 pozic z tisíce, zkratka 0,8, Voynich 0,5–4,8. Zkratka má méně opakovaných dvojic než Voynich (102 proti 357–493).
-**Soubory:** `scripts/keyword_cipher.py`, FAKTA L, F18
+**Soubory:** `scripts/archive/keyword_cipher.py`, FAKTA L, F18
 
 ### Slova jako indexy do stromového slovníku
 **Výsledek:** **platí** (pravidlo neplatí). Stejné tvary se na řádku opakují víc než náhodou, ne míň; předponu řídí poslední znak předchozího slova, ne historie řádku. Stavba slova jako cesty sedí, předpona není patro slovníku ([tři písaři](PISARI.md)).
@@ -1678,7 +1678,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Hesla ve zkratce, běžná slova psaná značkami
 **Výsledek:** **otevřené**, dosud nejlepší zápis obsahu. S osmi značkami medián 17 z 21, nejvýš 20; nulová návaznost u 46–52 textů z 63. Padá podíl jednorázových slov a shluky častých slov. Neprošlo recenzí.
-**Soubory:** `scripts/keyword_cipher.py`, FAKTA L
+**Soubory:** `scripts/archive/keyword_cipher.py`, FAKTA L
 
 ### Návrhy tří nezávislých agentů: historik, typolog, kodér
 **Výsledek:** **platí** jako rozbor. Pevný zápis držící pořadí řeči návaznost zachová; zbývají čtyři cesty (zdroj bez pořadí, řídká zpráva, pořadí rozbité na dálku, mezera neodděluje jednotky).
@@ -1686,11 +1686,11 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Síť nebo čtverec, který se otáčí podle koncovek
 **Výsledek:** **nerozhodnuto touhle mírou, padá jinde.** Rukopis 0,03–0,05 bitu, síť stejně; síť umí jen pár desítek slov, rukopis tisíce.
-**Soubory:** `scripts/rotating_web.py`, `docs/hypotezy_agenti/mechanismus.md` (M5)
+**Soubory:** `scripts/archive/analysis/rotating_web.py`, `docs/hypotezy_agenti/mechanismus.md` (M5)
 
 ### Může rukopis vyrobit úsporná šifra na třech částech slova?
 **Výsledek:** **padá, v rozsahu vyzkoušených devíti šifer.** Šifry v pořadí řeči nechají návaznost slov 0,07 až 0,64 bitu (rukopis 0,005). Šifry se stavem pořadí schovají ve třech případech z pěti, ale stav je vidět (0,2 bitu proti 0,03 až 0,08), nebo se jádra srovnají naplocho (čtyři nejčastější 9–34 % proti 45–53 %). Kontrola se zamíchanými písmeny splní 14 z 21 faktů, šifry 7 až 13.
-**Soubory:** `scripts/cipher_family.py`, `data/results/2026-10-02_cipher_family/cipher_family_run1.txt`, `docs/hypotezy_agenti/mechanismus.md` (M6), FAKTA oddíl L
+**Soubory:** `scripts/archive/cipher_family.py`, `data/results/2026-10-02_cipher_family/cipher_family_run1.txt`, `docs/hypotezy_agenti/mechanismus.md` (M6), FAKTA oddíl L
 
 ### Nechá kotouč po dvojicích písmen stopu v jádrech?
 **Výsledek:** **padá.** Kotouč M1 na 574 textech: medián 0,088 bitu, nejméně 0,008, do 0,005 žádný; rukopis 0,000 (A) a 0,003 (B); zamíchaná písmena medián 0,000.
@@ -1698,11 +1698,11 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Jde zachovat nerovné četnosti jader a přitom schovat pořadí řeči? (druhá dávka úsporných šifer)
 **Výsledek:** **padá.** Čím víc slov klíč zakryje, tím plošší jádra: čtvrtina 0,198 bitu a 21 %, polovina 0,032 a 17 %, tři čtvrtiny 0,000 a 9 % (rukopis 0,005 a 45–53 %). Nejblíž indikátor (14 z 21 faktů, návaznost 0,042), ale zápis je 3,3krát delší než vstup.
-**Soubory:** `scripts/cipher_family.py`, `data/results/2026-10-02_cipher_family/cipher_family_run2.txt`, FAKTA oddíl L
+**Soubory:** `scripts/archive/cipher_family.py`, `data/results/2026-10-02_cipher_family/cipher_family_run2.txt`, FAKTA oddíl L
 
 ### Vyrobí rukopis dva kotouče po sedmnácti a počítadlo e? (M7, třetí dávka)
 **Výsledek:** **sedí ve čtyřech mírách, padá na slovníku.** Podoba B: návaznost slov 0,003 (rukopis 0,005), čtyři jádra 51 % (45–53 %). Umí nejvýš 867 slov, napíše 855, jen 2 % jednou; [rukopis B](RUKOPIS.md#dve-podoby-textu-a-a-b) 3 290 a 65 %. Podoba A píše v pořadí řeči (0,277). Splní 10 a 9 z 21 faktů ([jednou za arch](#je-jednotkou-arch-pergamenu)).
-**Soubory:** `scripts/cipher_family.py`, `data/results/2026-10-02_cipher_family/cipher_family_run3.txt`, `docs/hypotezy_agenti/mechanismus.md` (M7), FAKTA oddíl L
+**Soubory:** `scripts/archive/cipher_family.py`, `data/results/2026-10-02_cipher_family/cipher_family_run3.txt`, `docs/hypotezy_agenti/mechanismus.md` (M7), FAKTA oddíl L
 
 ### Jak by dva malé kotouče daly slovník rukopisu?
 **Výsledek:** **slovník rukopisu odpovídá slovu za slovo textu, ne slabice.** Rukopis B 3 290 různých, 65 % jednou; jedno nastavení na slabiku 794 a 13 %; psané slovo za slovo textu 3 425 a 57 %, s volnými tvary 5 396 a 65 %. Počítá se jen velikost a tvar slovníku.
@@ -1714,7 +1714,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Je šev klíč? (T3)
 **Výsledek:** **neplatí.** Rukopis 0,037 proti 0,054 (ruka 2) a 0,032 proti 0,024 (ruka 3); ruka 1 +0,002. Přeznačení zasazenému klíči zisk zvedá třikrát až šestkrát, v rukopisu ho snižuje; test zasazený klíč najde z 81 až 94 %.
-**Soubory:** `scripts/todo_mechanism.py t3`, `data/results/2026-10-02_todo_mechanism/todo_mechanism_run.txt`, FAKTA oddíl L
+**Soubory:** `scripts/archive/analysis/todo_mechanism.py t3`, `data/results/2026-10-02_todo_mechanism/todo_mechanism_run.txt`, FAKTA oddíl L
 
 ### Společné kreslicí díly pro obrázky strojů
 **Výsledek:** hotovo, ukázka všech dílů na jednom obrázku.
@@ -1728,11 +1728,11 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Hranol s navlečenými kroužky (M7b)
 **Výsledek:** **padá.** Návaznost slov 0,86 až 0,94 bitu, nejsilnější vazba míst slova 0,04 až 0,14 (rukopis 0,59 až 0,66).
-**Soubory:** `scripts/machine_prism.py`, `data/results/2026-10-03_machine_prism/machine_prism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (M7b)
+**Soubory:** `scripts/archive/machine_prism.py`, `data/results/2026-10-03_machine_prism/machine_prism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (M7b)
 
 ### Stroje z okrajů řádku a řetězu slov (O1 až O10)
 **Výsledek:** **padá na slovníku; kostra řetězu sedí.** Nastavuje se jednou za arch; řádek ani odstavec nic nenastavují; okraje řádku jsou zvyk písaře. O2 a O10: návaznost 0,007 a 0,010, čtyři jádra 45 a 46 %, ale 987 a 1 359 různých slov (rukopis 3 290).
-**Soubory:** `scripts/machines_edges.py`, `data/results/2026-10-03_machines_edges/machines_edges_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (skupina (c))
+**Soubory:** `scripts/archive/machines_edges.py`, `data/results/2026-10-03_machines_edges/machines_edges_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (skupina (c))
 
 ### Nesou řádky se stejným prvním písmenem jiná slova?
 **Výsledek:** **platí** (nenesou). Liší se jen řádky začínající vysokým znakem; řádky na `y`, `d`, `s`, `o` se neliší (náhoda 25 až 70 %).
@@ -1744,20 +1744,20 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 ### Stroje z popisků, archu a gramatiky slova (P1 až P10)
 **Výsledek:** **padá jako šifra; dva obstojí jako popis.** (klidová poloha P2, zarážky P6). První písmeno popisku o druhu věci neříká nic (+0,005 bitu); pořadí oblíbenosti koncovek mezi archy drží (0,68–0,75). Tři zarážky vysvětlí 78 % chybějících kombinací; návaznost slov 0,113 až 0,820.
-**Soubory:** `scripts/machines_labels.py`, `data/results/2026-10-03_machines_labels/machines_labels_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (skupina (d))
+**Soubory:** `scripts/archive/machines_labels.py`, `data/results/2026-10-03_machines_labels/machines_labels_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (skupina (d))
 
 ### Stroje, kde psané slovo je celé slovo textu (W1 až W8)
 **Výsledek:** **padá na délce slova.** Slovo ze slabik má rozptyl délky 3,7, rukopis 1,6. Nejblíž W8: návaznost 0,001, čtyři jádra 42 %, 4 705 různých slov, rozptyl 2,68.
-**Soubory:** `scripts/machines_words.py`, `data/results/2026-10-03_machines_words/machines_words_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (skupina (e))
+**Soubory:** `scripts/archive/machines_words.py`, `data/results/2026-10-03_machines_words/machines_words_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (skupina (e))
 
 ### Otočná mřížka a test periody (G1 až G4)
 **Výsledek:** **mřížka pevné velikosti v rukopisu není.** Mřížka srazí návaznost z 0,60 na 0,016; test ji najde v 95 až 100 % případů, v rukopisu u žádné ruky nic.
 **Meze:** oslepne, když se velikost mění po arších.
-**Soubory:** `scripts/machines_grille.py`, `scripts/grille_test.py`, `data/results/2026-10-03_grille_test/grille_test_run.txt`
+**Soubory:** `scripts/archive/machines_grille.py`, `scripts/archive/analysis/grille_test.py`, `data/results/2026-10-03_grille_test/grille_test_run.txt`
 
 ### Je v textu vidět kolo s periodou?
 **Výsledek:** **platí** (není) pro kolo po slově a po řádku, **slabé** pro arch. Žádná perioda 2 až 40 nepřešla práh (nejvýš 4,1 při prahu 5). Kolo po archu test nevidí.
-**Soubory:** `scripts/wheel_periods.py`, `data/results/2026-10-03_wheel_periods/wheel_periods_run.txt`, `docs/pozorovani/periody_kol.md`
+**Soubory:** `scripts/archive/analysis/wheel_periods.py`, `data/results/2026-10-03_wheel_periods/wheel_periods_run.txt`, `docs/pozorovani/periody_kol.md`
 
 ### Je v rukopisu mřížka, jejíž velikost se mění po arších? (test periody skládaný od začátku archu)
 **Výsledek:** **nerozhodnuto, a tímhle testem rozhodnout nejde. Na rukopisu nic není, ale test v podmínkách rukopisu nevidí ani mřížku, kterou tam sama zasadím.** Rukopis: mediány +0,1 / +0,5 / 0,0 odchylky; zasazená mřížka nalezena v 1–6 ze 6 textů, bez mřížky 1–3. Slabě vyloučena u ruky 3 nad přesným počtem slov (zasazená 4,4–21,0 odchylky, rukopis nejvýš 2,0).
@@ -1767,11 +1767,11 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 ### Syntéza strojů (S1 až S3)
 **Výsledek:** **S1 nejbližší celek, nerozhodnuto; S2 a S3 padají.** S1: návaznost 0,000, čtyři jádra 41 %, 2 108 různých slov, šev 0,105; padá na slovech stojících jednou (34 % proti 65 %) a na oblibě archu (0,042 proti 0,11–0,15). S2 0,177, S3 stopa 0,366.
 **Meze:** tabulka, šev a pravidla zlomu jsou odečtené z rukopisu; neprošlo nezávislou recenzí.
-**Soubory:** `scripts/machines_synthesis.py`, `data/machines_synthesis/`, `docs/hypotezy_agenti/mechanismus.md` (skupina (h))
+**Soubory:** `scripts/archive/machines_synthesis.py`, `data/machines_synthesis/`, `docs/hypotezy_agenti/mechanismus.md` (skupina (h))
 
 ### Schová stroj, který přehází slova, i to, o čem text je? (lokalita slov)
 **Výsledek:** **slabé; předpověď u vlastních slov nevyšla.** S1 vlastní slova smaže (Egerton 0,60 → 0,00), rukopis nerozliší. Vázaná slova: holý text medián 1,5, po S1 1,3, rukopis 1,13 / 1,15 / 1,08; leží pod 43 z 50 textů, ne mimo. Návod pro písaře má 0,31–0,37 vlastního slova a poměr 1,49–1,54 (podoba B 0,02 a 1,11), takže na téhle míře padá ([návod](#navod-pro-pisare-z-vyslovnych-pravidel)).
-**Soubory:** `scripts/topic_locality.py`, `data/results/2026-10-03_topic_locality/topic_locality_run.txt`, FAKTA P43
+**Soubory:** `scripts/archive/analysis/topic_locality.py`, `data/results/2026-10-03_topic_locality/topic_locality_run.txt`, FAKTA P43
 
 ### Je za slovy skrytý proud symbolů, když se odečte šev?
 **Výsledek:** **slabé: kontrola neprošla, o šifře „písmeno na slovo“ test nic neříká.** Zasazená písmena vyšla pod nulou (ruka 2: 0,054–0,075 proti 0,080 ± 0,010). Vedlejší výsledek platí: rukopis leží nad nulou se zachovaným švem (0,011 / 0,123 / 0,082 proti 0,002 / 0,080 / 0,061; +4,0 / +4,2 / +5,0 odchylky).
@@ -1780,12 +1780,12 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 ### Jak hluboko do dalšího slova šev sahá?
 **Výsledek:** **platí: konec slova řídí i to, jestli další slovo dostane vysoký znak.** Další slovo na `ch`: po `-l` 18 / 14 / 16 % proti 22 / 25 / 27 %, po `-n` 33 / 39 / 37 % proti 29 / 30 / 31 % (ruce 1–3). Dvojice `ol chedy` 100krát proti 73, `qokain chckhy` 23 proti 9.
 **Meze:** nezměřeno, co je slovo psané s mezerou; srovnávací texty bez kontroly.
-**Soubory:** `scripts/seam_depth.py`, `data/results/2026-10-03_seam_depth/seam_depth_run.txt`, FAKTA D18
+**Soubory:** `scripts/archive/analysis/seam_depth.py`, `data/results/2026-10-03_seam_depth/seam_depth_run.txt`, FAKTA D18
 
 ### Špatná dobová šifra: nuly poznatelné od oka a symbol z části slova
 **Výsledek:** **platí (žádné čtení nevyčnívá), v rozsahu zkoušených čtení.** Z 1 256 čtení zasazené obsadí špičku (+1,9 / +8,5 / +4,7); v rukopisu nejlepší +5,0, ale „všechna slova“ +3,8 / +4,4 / +6,9, medián přes čtení +1,4 až +1,9. Pořadí nad nulou je malé (políčko 0,024 / 0,028 / 0,040 bitu), dělá ho barva místa.
 **Meze:** nezkoušen výběr podle slova před, symbol ze tří rysů, kódová slova.
-**Soubory:** `scripts/null_readings.py`, `data/results/2026-10-03_null_readings/null_readings_run.txt`
+**Soubory:** `scripts/archive/analysis/null_readings.py`, `data/results/2026-10-03_null_readings/null_readings_run.txt`
 
 ### Je poslední znak slova klíč, kterým se čte další slovo?
 **Výsledek:** **platí (klíč, který přepíná abecedy, to není).** Zasazený klíč najdou všechny tři pohledy (zostření +24–34 %, +40 až +60 odchylek). Rukopis: zostření +1,5 / +3,1 / +4,2 %, desetina až pětina toho; konec prvního slova o třetím +1,7 / +2,1 / +1,7 odchylky (0,012–0,013 bitu proti 0,083 u klíče).
@@ -1803,12 +1803,12 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 ### Obstojí šifra Naibbe v mírách projektu a pomůže jí opisování tabulek od sousedů?
 **Výsledek:** **základní Naibbe padá na švu a slovníku, ne na pořadí; opis šev nevyrobí (platí pro pravidlo S1; S2 a S3 neměřeno).** Medián 50 textů proti B: fakta 12 z 21; návaznost slov 0,006 (0,005); šev 0,005 (0,245); psaných jednou 41 % (65 %); koncovka → další jádro 0,029 (0,082). Opis p = 0,5 a 0,9: šev 0,005 a 0,007.
 **Meze:** tabulky laděné na slova podoby B; zápis třikrát delší než vstup.
-**Soubory:** `scripts/naibbe_tests.py`, `data/results/2026-10-03_naibbe_tests/naibbe_tests_run.txt`, `docs/hypotezy_agenti/kralyk_naibbe_c.md`
+**Soubory:** `scripts/archive/analysis/naibbe_tests.py`, `data/results/2026-10-03_naibbe_tests/naibbe_tests_run.txt`, `docs/hypotezy_agenti/kralyk_naibbe_c.md`
 
 ### Nese rukopis rozložený tabulkami Naibbe sled písmen a opisuje se v něm tabulka?
 **Výsledek:** **s Greshkovými tabulkami sled písmen v rukopisu není a tabulka se v síle p ≥ 0,5 neopisuje (platí; kontrola prošla).** Sled písmen nad nulou: B +0,012 bitu, ruka 1 +0,002; šifra +0,588, text Plinia +0,452. Tabulka → tabulka: B +0,006, ruka 1 +0,012; šifra s opisem p = 0,5 +0,175.
 **Meze:** platí jen pro Greshkovy tabulky; slabší opis (p = 0,25) neměřen.
-**Soubory:** `scripts/naibbe_tests.py`, `data/results/2026-10-03_naibbe_tests/naibbe_tests_run.txt`, `docs/hypotezy_agenti/kralyk.md`
+**Soubory:** `scripts/archive/analysis/naibbe_tests.py`, `data/results/2026-10-03_naibbe_tests/naibbe_tests_run.txt`, `docs/hypotezy_agenti/kralyk.md`
 
 ### Opisuje se část slova od slova na řádku výš? (K3)
 **Výsledek:** **platí pro opis v síle 0,30 a víc, slabé pro slabší.** Rukopis 0 z 54 buněk nad 3 odchylky; zasazený opis 0,30 dá 15 / 16 / 15 buněk, 0,10 jen 4 / 0 / 3. Jedna nevysvětlená buňka: ruka 3, začátek proti začátku vpravo nad, −5,2.
@@ -1842,25 +1842,25 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 **Výsledek:** **díru nezavře žádný ze strojů S4 až S8 (slabé pro oblibu archu z volby písaře, zkoušena jedna síla).** Nejlepší je S5a: 3 064 různých slov, 42 % jednou (S1 2 108 a 34 %, rukopis 65 až 68 %). Slova jednou spraví jen glosář S8 (64 %), ale padá na lokalitě (vlastní opakované slovo 0,28 na dokument proti 0,01 až 0,07).
 **Meze:** políčka, přívěsky, šev a pravidla řádku jsou odečtené z rukopisu, takže nejsou zkouška; dávka neprošla nezávislou recenzí.
-**Soubory:** `scripts/machines_appended.py`, `data/results/2026-10-03_machines_appended/summary_run.txt`, `data/results/2026-10-03_machines_appended/tables_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (stroje S4 až S8)
+**Soubory:** `scripts/archive/machines_appended.py`, `data/results/2026-10-03_machines_appended/summary_run.txt`, `data/results/2026-10-03_machines_appended/tables_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (stroje S4 až S8)
 
 ### Jak rozdělit slitá slova zpět a kolik jich je? (odlitý korpus)
 
 **Výsledek:** **platí pro opatrnou podobu s chybou kolem desetiny hranic; volná řeže vedle.** Opatrná rozřízne 17,9 % slov (ruce 1 / 2 / 3: 13,0 / 17,8 / 21,1 %), volná 24,0 %. Kusů prošlo 102 ze 158 (vpředu `l`, `ol`, `r`, `al`, `or`, `ar`; vzadu `aiin`, `ar`, `al`); neprošly `o`, koncové `y`, `cho`, `d`, `qo`. Kontrola na známých hranicích: opatrná 90,2 % správně, volná 81,7 %.
 **Meze:** prahy 0,1 % a 5 % jsou volba.
-**Soubory:** `scripts/unglued.py`, `data/unglued/corpus_run.txt`, `data/unglued/check_run.txt`, `data/unglued/careful.txt`, `docs/pozorovani/odlity_korpus.md`, FAKTA A18
+**Soubory:** `scripts/archive/unglued.py`, `data/unglued/corpus_run.txt`, `data/unglued/check_run.txt`, `data/unglued/careful.txt`, `docs/pozorovani/odlity_korpus.md`, FAKTA A18
 
 ### Které vlastnosti textu byly věc slitých slov?
 
 **Výsledek:** **platí: slití dělalo velikost slovníku, délku slova, čtyři jádra, vazbu kusů a nulovou návaznost slov v B; slova psaná jednou, arch, okraje řádku a lokalita drží.** Opatrný řez, B: různých slov na 20 000 z 3 290 na 1 894, slova jednou 65 → 63 %, čtyři nejčastější jádra 53 → 69 %. Návaznost slov v B 0,005 → 0,033 (v A 0,003 → 0,007), celý vzrůst dělají odříznuté kusy (bez nich 0,006 a 0,004). Dosah švu na vysoký znak (D18) drží.
 **Meze:** čísla platí pro tenhle řez; kde se opatrný a volný liší (slova jednou 63 a 55 %), leží pravda mezi nimi nebo u opatrného.
-**Soubory:** `scripts/unglued.py`, `data/unglued/properties_run.txt`, `docs/pozorovani/odlity_korpus.md`, FAKTA A19
+**Soubory:** `scripts/archive/unglued.py`, `data/unglued/properties_run.txt`, `docs/pozorovani/odlity_korpus.md`, FAKTA A19
 
 ### Sedí některý stroj nebo šifra na rukopis s rozdělenými slitými slovy?
 
 **Výsledek:** **nesedí nic; pořadí se přeskládalo (slabé: pásma jsou hrubá a o pořadí rozhodují čtyři jádra).** List se seznamem slov vypadl z pásma čtyř jader (S1 48 %, S4 46 %, S5a 45 %, S8 48 % proti 55 % a 69 %); slova jednou 33 až 42 % proti 63 %. Zamíchaná písmena splní 16 faktů, víc než každý stroj nad textem.
 **Meze:** pásmo návaznosti nevyřadí stroj, který měl dřív nulu; tabulky strojů jsou odečtené ze slitého rukopisu; souhrn strojů neprošel recenzí.
-**Soubory:** `scripts/unglued_machines.py`, `data/unglued/machines_summary_run.txt`, `data/unglued/machines_table_run.txt`, `data/unglued/machines_runs.jsonl`, `docs/pozorovani/odlity_korpus.md`, `docs/hypotezy_agenti/mechanismus.md` (souhrnná tabulka proti odlitému rukopisu)
+**Soubory:** `scripts/archive/analysis/unglued_machines.py`, `data/unglued/machines_summary_run.txt`, `data/unglued/machines_table_run.txt`, `data/unglued/machines_runs.jsonl`, `docs/pozorovani/odlity_korpus.md`, `docs/hypotezy_agenti/mechanismus.md` (souhrnná tabulka proti odlitému rukopisu)
 
 ### Jsou slova psaná jednou překlepy, slitá slova, nebo výjimky?
 
@@ -1872,7 +1872,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 **Výsledek:** **oprava po recenzi: platí užší věta.** 83 % slov psaných jednou nesedí do vzorce jednoho slova a konečná sada dílů slov se slepováním dá v psaném textu tolik slov jednou co rukopis (70 až 80 % proti 66 %); podíl tedy nevylučuje stroj skládající psaná slova z dílů, seznam celých slov dá 0 %. Kolik z podílu dělá psaní mezer, není rozhodnuto (41 až 63 %). Chyby nestačí (nejvýš 325 z 619).
 **Meze:** řez „do konce“ stojí na jednom vzorci slova a dá 41 až 42 % i z textu se zamíchanými znaky; nezávislá recenze neproběhla.
-**Soubory:** `scripts/words_once.py`, `data/results/2026-10-05_words_once/words_once_run.txt`, `data/results/2026-10-05_words_once/words_once.tsv`, [dokument s výřezy](docs/pozorovani/slova_jednou.md), FAKTA A36 až A44
+**Soubory:** `scripts/archive/analysis/words_once.py`, `data/results/2026-10-05_words_once/words_once_run.txt`, `data/results/2026-10-05_words_once/words_once.tsv`, [dokument s výřezy](docs/pozorovani/slova_jednou.md), FAKTA A36 až A44
 
 ### Normalizovaný korpus: co udělají vrstvy se slovníkem?
 
@@ -1984,7 +1984,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 ### Útok na „písmeno na slovo“
 **Výsledek:** **slabé.** Voynich B nejvýš +0,07 (simulovaná šifra z italštiny +0,28). S 30–50 % prázdných slov je útok slepý. „Silně oslabena“ staženo; šifru s pevným klíčem vyloučily až shluky častých slov.
 
-**Soubory:** `scripts/letter_hmm.py`, `scripts/archive/null_hmm.py`, FAKTA L, N6
+**Soubory:** `scripts/archive/letter_hmm.py`, `scripts/archive/null_hmm.py`, FAKTA L, N6
 
 ### Útok na „slabika na slovo“
 **Výsledek:** **slabé.** Metoda nemá sílu: simulace i Voynich +0,02 až +0,07.
@@ -2004,7 +2004,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 ### Lamač přísné záměny proti 463 textům
 **Výsledek:** **platí** jen pro přísnou záměnu 1:1 se slovními mezerami. Lamač rozlomí každý text (nejhůř 96,5 % písmen), Voynich pod žádným (nejníž 3,77–3,88; jiná kniha téhož jazyka 2,8–3,7). Latina s [volnými tvary](#2-volne-varianty-dva-tvary-jedno-pismeno) a ligaturami dá 3,4–5,9, takže takové písmo vyloučené není.
 
-**Soubory:** `scripts/substitution_solver.py`, `data/results/2026-10-02_substitution_solver/substitution_solver.tsv`, `tests/test_night.py`, FAKTA L, N12
+**Soubory:** `scripts/archive/substitution_solver.py`, `data/results/2026-10-02_substitution_solver/substitution_solver.tsv`, `tests/archive/test_night.py`, FAKTA L, N12
 
 ### Lamač ve čtyřech rozkladech textu na znaky
 **Výsledek:** **platí** (žádný zásah). Nejmenší odstup 0,41–0,68 při sloučených volných tvarech, proti 74 jazykovým skupinám.
@@ -2050,7 +2050,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 **Meze:** homofony kontrolu nevrací (8 až 23 % písmen); místo ve slově a klíč jiný v každém stavu mají zatím jen volnou nulu; kontrola vrací 20 až 49 % písmen, přesný klíč z tří až osmi výskytů na políčko nejde.
 
-**Soubory:** `scripts/lamac.py`, `scripts/lamac_queue.py`, `scripts/lamac_prehled.py`, `data/pool/lamac_*_run.txt`, FAKTA I115, [stránka lamače](distributed/bruteforcer.md)
+**Soubory:** `scripts/archive/lamac.py`, `scripts/lamac_queue.py`, `scripts/lamac_prehled.py`, `data/pool/lamac_*_run.txt`, FAKTA I115, [stránka lamače](distributed/bruteforcer.md)
 
 ### Kolo jako tabulka pravidel po úhlu, osm hypotéz
 **Výsledek:** **ne.** Položka prstence proti místům řady nad ní jako přepisovací pravidlo oběma směry (prstenec 3, 1, 4, dohromady, střídavě po slovech / třídě / čtvrtině řádku) nedělá text pod jedním klíčem jazyku bližší než zpřeházená tabulka: −0,07 až +0,09 bitu, v rozpětí nul.
@@ -2064,7 +2064,7 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 **Meze:** kontrola slovo = písmeno u latiny vrátila jen 1 % písmen (bity v pořádku); u místa ve slově vrací 17 až 18 % písmen.
 
-**Soubory:** `scripts/lamac.py`, `scripts/archive/lamac_slovo.py`, `data/pool/lamac_position_*_nullclasspart_*_run.txt`, `data/pool/lamac_slovo_*_run.txt`, `data/pool/lamac_page_*_run.txt`, FAKTA I117
+**Soubory:** `scripts/archive/lamac.py`, `scripts/archive/lamac_slovo.py`, `data/pool/lamac_position_*_nullclasspart_*_run.txt`, `data/pool/lamac_slovo_*_run.txt`, `data/pool/lamac_page_*_run.txt`, FAKTA I117
 
 ### Rám a jádro slova: je rám nezávislá značka nastavení a obchází se po slovech?
 **Výsledek:** **ne** obojí. I(rám; jádro) = 2,29 bitu proti 0,97 se zpřeházenými jádry (`k` bere `qo·`, `t` bere `o·`, `ch`/`sh` holý rám). Stejný rám ve vzdálenosti 4 slov jako náhodou (z +0,7), ve vzdálenosti 2 častěji (z +5), v 7 a 8 řidčeji (drift po řádku). Rám × pořadí řádku na stránce z +3, hlavně první řádek odstavce.
@@ -2078,14 +2078,14 @@ Zápisy (k 8. 10. jich je 64) jsou od 5. 10. 2026 v `remotefox_analyza_kola_poku
 
 **Meze:** rám podle `word_parts`; kontext jen šev, místo v řádku, slovo před; slabiky jazyků hrubě (samohláskové běhy).
 
-**Soubory:** `scripts/information_budget.py`, `data/results/2026-10-14_information_budget/information_budget_run.txt`, FAKTA I119
+**Soubory:** `scripts/archive/analysis/information_budget.py`, `data/results/2026-10-14_information_budget/information_budget_run.txt`, FAKTA I119
 
 ### Hrubá síla přes postupy na kole: čte některý postup rukopis líp než žádné kolo?
 **Výsledek:** **ne.** Program = písmeno na kruhu 1 až 4, až dva tahy (pod, nad, naproti, o čtvrtinu, zrcadlově, vedle, dvojník), opis (celá položka, půlka, znak, průmět na sousední prstenec), případně druhá cesta sloučená; 384 564 programů dává 111 859 různých tabulek. Prožíháno 3 909 (všech 1 031 jednoduchých cest, dvojice s krytím aspoň 40 %), nula = tentýž program na kole se zpřeházeným textem položek. Nad čtením bez kola kladných 0 z 3 909; nad nulou medián −0,02. Stroj podle stránky teorie (`lamac_teorie.py`, 6 stránek) a řada → řada se stránkou + řádkem: kde kontrola prošla, čte kolo o 0,9 až 1,4 bitu hůř než bez kola.
 
 **Meze:** 6 stránek, 20 000 tahů, jedna nula na program; dvojice s krytím pod 40 % neprožíhané; kontrola jen u stroje teorie; kalibrace krátkého hledání na zasazeném programu prošla (kolo +0,32 nad bez kola při 20 000 tazích). Jen tři jazyky.
 
-**Soubory:** `scripts/wheel_programs.py`, `scripts/lamac_hruba.py`, `scripts/lamac_hruba_rank.py`, `data/results/2026-10-14_wheel_programs/wheel_programs_run.txt`, FAKTA I120
+**Soubory:** `scripts/archive/wheel_programs.py`, `scripts/archive/lamac_hruba.py`, `scripts/archive/lamac_hruba_rank.py`, `data/results/2026-10-14_wheel_programs/wheel_programs_run.txt`, FAKTA I120
 
 **Stav 15. 10. 14:20, staženo do přepočtu:** kontrola lamače (zasazená šifra) nevrací klíč: kvóta zahazování znaků se počítala ze všech položek klíče (opraveno, commit 71548582) a žíhání nenajde zasazený klíč (3,13 bitu) ani po opravě, končí na 3,7 až 4,3 bitu při každé ceně zahození i 300 000 tazích; čísla níž jsou bez výpovědi, dokud kontrola neprojde. Totéž platí pro všechny běhy lamače teorie a `lamac_slozeny` (všechny přes `kolo.WheelJob`); jádra (I121) a síto (I122) žíhají jinak nebo nežíhají a platí. Oprava hledání (tah prohození dvou písmen, start podle četností) se měří; po ní se I120 a teorie pustí znovu po kusech.
 
@@ -2126,7 +2126,7 @@ Otázka (RemoteFox 14. 10.: „buď slabiky nebo písmena“): je posloupnost ja
 
 Otázka (RemoteFox 14. 10.: „generovat tím šifry a podívat se na statistické properties“): který z 111 859 postupů na kole f57v (I120) dá ze staré francouzštiny text, který se chová jako rukopis? Každý program × řezy kola (2/3; 2/3 + 1/2; 2/3 + 3/4): 3 000 slov zašifrovat, počty druhů koncovek a rámů proti rukopisu (víc než 2× = ven; méně než ×0,2 = zdegenerovaný, jeden glyf dokola, ven), 36 měr v rozpětí podoby B, podíl slov knihy. Nula = totéž se zamíchanými texty prstenců, přes stejnou bránu. Verdikt programu = odstup od vlastní nuly (zisk měr, slova knihy nad nulou), nikdy holé číslo.
 
-**Kalibrace (15. 10.):** síto zasazenou šifru najde. Reference místo rukopisu = vlastní text zašifrovaný známým programem `k2 below proj_below` (jiný vzorek jazyka, klíč podle užití); síto přes 60 náhodných programů plus ten zasazený ho dalo na 1. místo ze 44 posouzených (zisk +11 měr: 27/36 proti nule 16; slova knihy 37,1 % proti 11,2 %), druhý v pořadí +0. Brána ×0,2 známý program nevyhodí: nejnižší poměr druhů přes 5 seedů × 3 klíče ×0,25 (`tests/test_lamac_sito.py`). Na rukopisu: rukopis sám 36/36, prostá substituce 5/36, známý program 2 až 4/36 = jeho nula.
+**Kalibrace (15. 10.):** síto zasazenou šifru najde. Reference místo rukopisu = vlastní text zašifrovaný známým programem `k2 below proj_below` (jiný vzorek jazyka, klíč podle užití); síto přes 60 náhodných programů plus ten zasazený ho dalo na 1. místo ze 44 posouzených (zisk +11 měr: 27/36 proti nule 16; slova knihy 37,1 % proti 11,2 %), druhý v pořadí +0. Brána ×0,2 známý program nevyhodí: nejnižší poměr druhů přes 5 seedů × 3 klíče ×0,25 (`tests/archive/test_lamac_sito.py`). Na rukopisu: rukopis sám 36/36, prostá substituce 5/36, známý program 2 až 4/36 = jeho nula.
 
 **Výsledek (15. 10., 19:25): ne.** Celý první seznam, 111 859 programů × 3 řezy (řez 2/3; 2/3 + 1/2; 2/3 + 3/4), každý program jednou. S mírami 58 866 / 70 774 / 70 575, zdegenerovaných 52 993 / 41 032 / 41 284, nula neprošla branou u 27 013 / 25 093 / 25 014. Z posouzených je nad nulou 9 499 z 31 853 / 14 511 z 45 681 / 14 026 z 45 561, ale nejlepší zisk je +8 / +9 / +9 měr (10/36 proti 2; 11/36 proti 2; 11/36 proti 2): žádný program nedá text, který by držel rozpětí rukopisu, když zasazená šifra dala 27/36 a rukopis sám 36/36. Slova knihy nejvýš +26,1 / +32,3 / +28,4 b. nad nulou (`k4 next facing whole`; `k3 above next proj_below`; `k4 above opposite half1 + above next half2`): programy opisující celé položky nebo průmět dávají slova knihy, ne její statistiku (měr 4 až 9 z 36). → `data/results/2026-10-15_lamac_sito/2026-10-15_lamac_sito_summary/lamac_sito_summary_run.txt`.
 
@@ -2134,7 +2134,7 @@ Otázka (RemoteFox 14. 10.: „generovat tím šifry a podívat se na statistick
 
 **Meze:** první seznam bez opisů 1 až 3 znaků a bez slepení „z kruhu 3 nebo 1“; druhý seznam jen řez 2/3 a v mírách m2 (před abecedou kola). Nula neprojde branou u čtvrtiny programů, ty jsou bez verdiktu. První verze (14. 10.) nulu branou neprohnala a zdegenerované programy pouštěla; u 8 457 z 29 487 záznamů měla nula 0 % slov knihy a program „vyhrával proti ničemu“ (`k4 above quarter sign` +39 b. byl artefakt). Od 15. 10. 00:10 záznamy verze 2, staré se zahodily a všech 39 střípků přepočítává; i tak nula neprojde branou u asi čtvrtiny programů (16 z 61 ve vzorku).
 
-**Soubory:** `scripts/lamac_sito.py` (`--plant`, `--calibrate`), `data/results/2026-10-15_lamac_sito/2026-10-15_lamac_sito_plant/lamac_sito_plant_run.txt`, `scripts/lamac_prehled.py` (žebříček).
+**Soubory:** `scripts/archive/lamac_sito.py` (`--plant`, `--calibrate`), `data/results/2026-10-15_lamac_sito/2026-10-15_lamac_sito_plant/lamac_sito_plant_run.txt`, `scripts/lamac_prehled.py` (žebříček).
 
 ### Stroj podle teorie s prošlou kontrolou (I123)
 
@@ -2165,7 +2165,7 @@ Stroj ze [stránky teorie](../remotefox/remotefox_teorie.md#latinka-na-rade-post
 
 **Meze:** kontrola me neprošla (stavy 3,36 nad dnem zasazeného klíče 3,08 + 0,25). Nerozhodnuto = zisk nad rozpětím nul, ale pod 0,10, které dává zasazený klíč. Kolo čte ve všech 16 bězích hůř než jeden klíč bez kola (3,23 až 3,54 proti 3,03 až 3,40). Jen 6 stránek, jen otevřená strana `o2`.
 
-**Soubory:** `scripts/lamac_teorie.py`, `scripts/lamac_prehled.py` (oddíl po kusech), `data/checkpoints/zpracovano/teorie_*`, FAKTA I123.
+**Soubory:** `scripts/archive/lamac_teorie.py`, `scripts/lamac_prehled.py` (oddíl po kusech), `data/checkpoints/zpracovano/teorie_*`, FAKTA I123.
 
 ### Homofonní síto (I124)
 
@@ -2187,7 +2187,7 @@ Pravidlo: varianta vyhrává, když nejlepší zisk měr nebo slov knihy převý
 
 **Meze:** jen řez 2/3, jen ofr, jen programy v1 nad nulou; homofony jen pro písmena s opakovaným textem na startovním kruhu. Zasazená šifra s homofony dala 28 až 31/36, ale `--plant` měří proti vlastní referenci, ne proti rukopisu (poznámka u FAKTA I122), takže kontrola říká jen, že síto homofonní šifru pozná, ne že by mohla padnout do rozsahu rukopisu. Nula neprojde branou u 5 773 až 6 324 programů na variantu, ty jsou bez verdiktu.
 
-**Soubory:** `scripts/lamac_sito.py` (`--homophones`, `--choose`, `--tag`), `data/wheel_programs_list_v1_nad_nulou.jsonl`, `data/pool/lamac_sito_*of30_ofr_c23_h*_run.txt`, `data/checkpoints/zpracovano/sito_*of30_ofr_c23_h*.json`, `scripts/lamac_prehled.py` (žebříček), FAKTA I124.
+**Soubory:** `scripts/archive/lamac_sito.py` (`--homophones`, `--choose`, `--tag`), `data/wheel_programs_list_v1_nad_nulou.jsonl`, `data/pool/lamac_sito_*of30_ofr_c23_h*_run.txt`, `data/checkpoints/zpracovano/sito_*of30_ofr_c23_h*.json`, `scripts/lamac_prehled.py` (žebříček), FAKTA I124.
 
 ### Reverzní solver: slova rozsekaná na položky kola, otočení sdílené na řádku (I125, brána)
 
@@ -2230,7 +2230,7 @@ Otázka (test 2 auditu, [studie e](studie/e_audit_testu_lamacu.md)): pozná sít
 
 **Meze:** jednotka písmeno → položka, jen ofr; 36 měr měří tvar textu (jazyk, dělení na slova), otáčení kola nevidí ([síto se stavem](#sito-se-stavem-i128)).
 
-**Soubory:** `scripts/sito_check.py`, `data/results/2026-10-16_sito/2026-10-16_sito_check/sito_check_run.txt`, `tests/test_sito_check.py`, `scripts/canon_alphabet.py`, FAKTA I127.
+**Soubory:** `scripts/archive/analysis/sito_check.py`, `data/results/2026-10-16_sito/2026-10-16_sito_check/sito_check_run.txt`, `tests/archive/test_sito_check.py`, `scripts/canon_alphabet.py`, FAKTA I127.
 
 ### Síto se stavem (I128)
 
@@ -2240,7 +2240,7 @@ Otázka: síto, ve kterém se kolo otáčí během psaní (145 pravidel otáčen
 
 **Meze:** bez prošlé kontroly; potřebuje míru, která otáčení vidí (otisky mechanismu, `TODO.md`). Kód zatím mimo hlavní větev.
 
-**Soubory:** `scripts/sito_stateful.py`, `data/results/2026-10-16_sito_stateful/sito_stateful_run.txt`, `tests/test_sito_stateful.py` (commit c84ebd0a, zatím mimo main), FAKTA I128.
+**Soubory:** `scripts/archive/sito_stateful.py`, `data/results/2026-10-16_sito_stateful/sito_stateful_run.txt`, `tests/archive/test_sito_stateful.py` (commit c84ebd0a, zatím mimo main), FAKTA I128.
 
 ### Stateful Wheel na f66r (I129)
 
@@ -2250,7 +2250,7 @@ Otázka ([studie a](studie/f66r_a_latinsky_napis.md); bezstavový model nápis v
 
 **Meze:** kontrola je zasazená konfigurace v běhu `plant` (kusy plného běhu kontrolu nenesou); jen čtení `u en mue clef`, jedna cesta po kole, klíč písmeno → jedna položka, jen řez 2/3; Parallel Line jen vzorek; dvouvětvové programy (~1,4·10¹¹) nevyčísleny; homofonní soudce nedoběhl.
 
-**Soubory:** `scripts/f66r_stateful_wheel.py`, `data/f66r_stateful_wheel_run.txt`, `tests/test_f66r_stateful_wheel.py`, `scripts/archive/lamac_f66r.py` (plný běh po střípcích), `scripts/archive/f66r_rosetta_summary.py`, `data/results/2026-10-17_f66r_rosetta_summary/f66r_rosetta_summary_run.txt` (součet plného běhu), FAKTA I129.
+**Soubory:** `scripts/archive/analysis/f66r_stateful_wheel.py`, `data/f66r_stateful_wheel_run.txt`, `tests/archive/test_f66r_stateful_wheel.py`, `scripts/archive/lamac_f66r.py` (plný běh po střípcích), `scripts/archive/f66r_rosetta_summary.py`, `data/results/2026-10-17_f66r_rosetta_summary/f66r_rosetta_summary_run.txt` (součet plného běhu), FAKTA I129.
 
 ### Nápis latinkou na f66r kostrou kola se stavem (I130)
 
@@ -2290,7 +2290,7 @@ Otázka: najdou patra kostry zasazenou šifru i po přechodu na čtení znaků p
 
 **Meze:** jedno zařízení v kontrole; pokrytí zasazeného textu je 1,0, o pokrytí rukopisu to neříká nic; síla patra 1 je malá jako dřív. Patro 2 jen zužuje, čte až patro 3.
 
-**Soubory:** `scripts/archive/kostra.py`, `scripts/archive/kostra_fingerprints.py`, `scripts/archive/kostra_unwind.py`, `scripts/archive/kostra_alphabet.py`, `scripts/fingerprints.py`, `tests/test_fingerprints_units.py`, `tests/archive/test_kostra_unwind.py`, `data/results/2026-10-16_kostra/2026-10-20_kostra_checks_units/kostra_checks_units_run.txt`, `data/results/2026-10-16_kostra_p1/kostra_p1_jobs.txt`, `data/results/2026-10-18_kostra_p2v2/kostra_p2v2_jobs.txt`, `data/kostra_p3v2_jobs.txt`, FAKTA I139.
+**Soubory:** `scripts/archive/kostra.py`, `scripts/archive/kostra_fingerprints.py`, `scripts/archive/kostra_unwind.py`, `scripts/archive/kostra_alphabet.py`, `scripts/archive/fingerprints.py`, `tests/archive/test_fingerprints_units.py`, `tests/archive/test_kostra_unwind.py`, `data/results/2026-10-16_kostra/2026-10-20_kostra_checks_units/kostra_checks_units_run.txt`, `data/results/2026-10-16_kostra_p1/kostra_p1_jobs.txt`, `data/results/2026-10-18_kostra_p2v2/kostra_p2v2_jobs.txt`, `data/kostra_p3v2_jobs.txt`, FAKTA I139.
 
 ### Skóre s2 hrubé síly nevidí částečnou šifru (I140)
 
@@ -2302,7 +2302,7 @@ Otázka: najde stupeň 1 hrubé síly se skórem s2 (bity na kus včetně ceny z
 
 **Meze:** jeden zasazený program, latina, 6 stránek, jeden střípek; F = podíl cizích kusů je model písaře, ne měření; dva běhy insert useknuté (pořadí spočítané z řádků, které stihly).
 
-**Soubory:** `scripts/lamac_hruba.py`, `scripts/archive/hruba_score_summary.py`, `scripts/archive/hruba_s2_family_best.py`, `data/hruba_s2_controls_run.txt`, `data/results/2026-10-19_hruba_old/2026-10-20_hruba_s2_diag/hruba_s2_diag_run.txt` (rozbor bitů, tvar plantu, pokrytí podle F, řídké žíhání; skripty diagnostiky nejsou v repu), `data/results/2026-10-19_hruba_old/2026-10-20_hruba_score_summary/hruba_score_summary_run.txt`, `data/results/2026-10-19_hruba_old/2026-10-20_hruba_s2_family_best/hruba_s2_family_best_run.txt`, [rodina hrubá síla](distributed/rodiny/hruba_sila.md), FAKTA I140.
+**Soubory:** `scripts/archive/lamac_hruba.py`, `scripts/archive/hruba_score_summary.py`, `scripts/archive/hruba_s2_family_best.py`, `data/hruba_s2_controls_run.txt`, `data/results/2026-10-19_hruba_old/2026-10-20_hruba_s2_diag/hruba_s2_diag_run.txt` (rozbor bitů, tvar plantu, pokrytí podle F, řídké žíhání; skripty diagnostiky nejsou v repu), `data/results/2026-10-19_hruba_old/2026-10-20_hruba_score_summary/hruba_score_summary_run.txt`, `data/results/2026-10-19_hruba_old/2026-10-20_hruba_s2_family_best/hruba_s2_family_best_run.txt`, [rodina hrubá síla](distributed/rodiny/hruba_sila.md), FAKTA I140.
 
 ### Skóre s3b proti zamíchanému textu najde částečnou šifru (I141)
 
@@ -2323,7 +2323,7 @@ Medián ostatních programů −0,003 až −0,009. π-nula (místa kola permuto
 
 **Meze:** dva zasazené programy, latina, jeden střípek; klíč se při F 0,8 vrací jen zčásti (12 ze 16); program A by na rukopisu zapsal jen 638 kusů (6 stránek), proto 18 stránek; nsh šev mezi slovy ničí, šev kontroluje až π-nula; nula je slepá k otočení (typ kusu jde do jedné buňky při všech otočeních); programy jiných startovních prstenců kontrolu nemají; hlavní běh žíhá jen programy s pokrytím ≥ 0,4.
 
-**Soubory:** `scripts/lamac_hruba.py` (`--score s3`, `--null-text shuffled`, `--plant-shape manuscript`, `--max-cover`), `scripts/archive/hruba_score_summary.py`, `data/results/2026-10-19_hruba_old/2026-10-21_hruba_s3b_controls/hruba_s3b_controls_run.txt`, [rodina hrubá síla](distributed/rodiny/hruba_sila.md), FAKTA I141, N26.
+**Soubory:** `scripts/archive/lamac_hruba.py` (`--score s3`, `--null-text shuffled`, `--plant-shape manuscript`, `--max-cover`), `scripts/archive/hruba_score_summary.py`, `data/results/2026-10-19_hruba_old/2026-10-21_hruba_s3b_controls/hruba_s3b_controls_run.txt`, [rodina hrubá síla](distributed/rodiny/hruba_sila.md), FAKTA I141, N26.
 
 ### Patro 2 kostry na malé mřížce, skupina 2 až 4 (I142)
 
@@ -2452,7 +2452,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### Síto faktů
 **Výsledek:** **platí.** Obě půlky Voynichu B projdou 21 z 21 faktů, prostá italština 2.
 
-**Soubory:** `scripts/facts.py`, `tests/test_facts.py`, FAKTA M
+**Soubory:** `scripts/archive/facts.py`, `tests/archive/test_facts.py`, FAKTA M
 
 ### Složený generátor ze všeho naměřeného (H18)
 **Výsledek:** **platí** (nepomohl). Hranice slov a řádků napodobí, slovník ne: na nepoužitých rysech 0,41–0,50, stejně jako prostá italština bez samohlásek.
@@ -2482,7 +2482,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### Generátor bez obsahu `gen_a`
 **Výsledek:** **platí.** 18 z 21 faktů; padá podíl jednorázových slov (0,52), shluky (asi 1,1) a počasí koncovek (asi 20).
 
-**Soubory:** `scripts/gen_a.py`, FAKTA L
+**Soubory:** `scripts/archive/gen_a.py`, FAKTA L
 
 ### Generátor s opisováním z vlastního archu
 **Výsledek:** **platí** (nestačí). Nejvýš 18 z 21; stav [archu](EXPERIMENTY_do_2026-10-29.md#je-jednotkou-arch-pergamenu) opisováním nevznikne.
@@ -2492,12 +2492,12 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### Generátor s nastavením po arších
 **Výsledek:** **platí** s výhradou. 19–21 z 21 podle semínka, šest z devíti neladěných měr. Laděno ve třech kolech proti sítu, takže síto už není nezávislý test.
 
-**Soubory:** `scripts/gen_d.py`, FAKTA L
+**Soubory:** `scripts/archive/gen_d.py`, FAKTA L
 
 ### Návod pro písaře z výslovných pravidel
 **Výsledek:** **slabé** jako důkaz. 19–21 z 21 faktů, ale z větší části kruh: tabulky jsou spočítané na měřeném textu (pytel slov B 13, tabulky bez voleb 15). Na A 13 z 21.
 
-**Soubory:** `scripts/gen_e.py`, `docs/gramatika/navod_pisare.md`, FAKTA L, N16
+**Soubory:** `scripts/archive/gen_e.py`, `docs/gramatika/navod_pisare.md`, FAKTA L, N16
 
 ### Míra návaznosti slov, která neoslepne u volných tvarů
 **Výsledek:** **platí** (nula u rukopisu není slepota míry). Skutečný text v písmu s tvary 50:50: stará míra 0,002, nová 0,357, při velikosti jedné ruky nejméně 0,049 u všech 35 jazyků. Rukopis 0,001–0,002.
@@ -2519,7 +2519,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### Návod pro písaře na podobě A
 **Výsledek:** **platí** (tentýž postup s jinými tabulkami). S větší zásobou jader 16 z 21 faktů do ± 20 %, stejně jako půlka A proti celé A. Nesedí šev (slabší) a návraty ob slovo (silnější).
 
-**Soubory:** `scripts/todo_anchors.py recipe`, FAKTA P42
+**Soubory:** `scripts/archive/analysis/todo_anchors.py recipe`, FAKTA P42
 
 ## 14. Čtení očima a pokusy s agenty
 
@@ -2558,7 +2558,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### Slepé srovnání rukopis × návod
 **Výsledek:** **platí.** Devět čtenářů ve třech kolech: osm poznalo rukopis (jistota 65–88 %), devátý označil za rukopis text návodu.
 
-**Soubory:** `data/results/2026-10-02_turing/`, `data/results/2026-10-02_turing/turing_key.txt`, `scripts/gen_e.py`
+**Soubory:** `data/results/2026-10-02_turing/`, `data/results/2026-10-02_turing/turing_key.txt`, `scripts/archive/gen_e.py`
 
 ### Tři recenze noční práce
 **Výsledek:** **platí.** Každá našla přehnaná tvrzení: lamač vylučuje jen přísnou záměnu, [opakované řady nechybějí u ruky 2](EXPERIMENTY_do_2026-10-29.md#opakovane-rady-slov-ruky-2-co-to-je), [akrostich je vyloučen jen slabě](EXPERIMENTY_do_2026-10-29.md#akrostich-zprava-v-prvnich-znacich-radku), [návod je z větší části kruh](EXPERIMENTY_do_2026-10-29.md#navod-pro-pisare-z-vyslovnych-pravidel), [míra návaznosti podhodnocuje pětkrát](EXPERIMENTY_do_2026-10-29.md#mira-navaznosti-slov-ktera-neoslepne-u-volnych-tvaru).
@@ -2590,19 +2590,19 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### Řadí koncovka slovo do nějaké třídy?
 **Výsledek:** **platí** (neřadí). Podobnost okolí je ve Voynichu hlavně vpravo (B 1,47 proti 1,10 vlevo), tedy šev; jazyky to mají obráceně. Zbývající malý signál vlevo je ozvěna téže koncovky u sousedů.
 
-**Soubory:** `scripts/grammar_tests2.py`, FAKTA P12
+**Soubory:** `scripts/archive/analysis/grammar_tests2.py`, FAKTA P12
 
 ### Je `-edy` v B přilepené `d`, které v A stojí volně?
 **Výsledek:** **platí** (není). Součet volného a přilepeného `d` roste od čisté A po čistou B skoro dvakrát (14,5 → 27,8 na 100 slov); `-edy` je z větší části nová koncovka. Uvnitř A součet drží.
 
-**Soubory:** `scripts/grammar_tests2.py`, FAKTA P13
+**Soubory:** `scripts/archive/analysis/grammar_tests2.py`, FAKTA P13
 
 ### Drží se v receptech slovo jednoho odstavce?
 **Výsledek:** **platí** (nedrží). Slov vázaných na odstavec je stejně jako v zamíchaném textu (391 proti 384); skutečný herbář je má 17 směrodatných odchylek nad zamícháním.
 
 **Meze:** test by viděl, kdyby vlastní slovo měla čtvrtina odstavců a víc.
 
-**Soubory:** `scripts/grammar_tests2.py`, FAKTA P14
+**Soubory:** `scripts/archive/analysis/grammar_tests2.py`, FAKTA P14
 
 ### Začne text dávat smysl, když se popisková slova nahradí věcmi?
 **Výsledek:** **platí** (nezačne), čtení bez počítání dvou čtenářů nad osmi stránkami lázní. Popisková slova jsou z velké části nejběžnější slova oddílu a totéž slovo stojí u ženy i u trubky; text u kresby o kresbě nemluví. Dojem, že [popisky jedné kresby jsou obměny jednoho jádra](EXPERIMENTY_do_2026-10-29.md#jsou-popisky-jedne-kresby-sourozenci-vic-nez-da-mala-zasoba-t7), se počtem nepotvrdil.
@@ -2622,12 +2622,12 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### Pátá recenze: hesla ve zkratce, strom, zodiak, názvy
 **Výsledek:** **neprošla** (hesla ve zkratce). Šum bez jazyka dá přes tutéž zkratku 18 z 21; na jádrech zůstává pořadí hesel (0,03–0,06 bitu, rukopis 0,003); čtvrtina až třetina napsaných slov v rukopisu existuje. Zodiak a názvy: závěry drží v užší podobě; strom: drží.
 
-**Soubory:** `HYPOTEZY.md`, `docs/FAKTA.md` oddíl L, I18, I20; `scripts/core_gain.py`
+**Soubory:** `HYPOTEZY.md`, `docs/FAKTA.md` oddíl L, I18, I20; `scripts/archive/analysis/core_gain.py`
 
 ### Zůstává po zkratce nad hesly pořadí hesel v jádrech?
 **Výsledek:** **platí** (zůstává, a rukopis ho nemá). Se značkami medián 0,047 bitu, nejméně 0,009; zamíchané 0,000–0,002; rukopis 0,000–0,003. S vynechanými běžnými slovy je rozdíl menší (sedm textů z 62 pod 0,010).
 
-**Soubory:** `scripts/core_gain.py`, FAKTA oddíl L
+**Soubory:** `scripts/archive/analysis/core_gain.py`, FAKTA oddíl L
 
 ### Drží „tvarosloví ano, skladba ne“ i po rozdělení slitých slov?
 **Výsledek:** Slévání pořadí řeči neschová: jazyky si ho po řezu udrží, rukopis ho nemá (pořadí tříd nad šev v tisícinách bitu: rukopis 58 / 93 / 112 psaný, opatrný a volný řez, ale jen 49 až 58 mezi celými psanými slovy; osm jazyků 334 až 759, po slití a rozdělení 380 až 703). Koncovka ani začátek slovo do třídy neřadí (začátek vpravo 1,00 až 1,02; jazyky 1,24 až 1,94). Slévání je zvyk v psaní mezer, ne dlouhá slova.
@@ -2712,7 +2712,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### Jsou popisky zodiaku číselná řada (stupně, dny)?
 **Výsledek:** **platí** (nejsou). Všechny míry leží do 1,6 směrodatné odchylky od zamíchaných popisků; na kontrolách (římské a latinské číslovky s pětinou chyb) vychází 11 až 83 odchylek. `ok` a `ot` nejsou desítky, střídají se náhodně. Jen 9 % popisků je na víc než jedné stránce.
 
-**Soubory:** `scripts/zodiac_order.py`, FAKTA I18, `docs/reserse/anchors.md`
+**Soubory:** `scripts/archive/analysis/zodiac_order.py`, FAKTA I18, `docs/reserse/anchors.md`
 
 ### Stojí slovo popisku na druhé straně listu, kde je podobná rostlina?
 **Výsledek:** **slabé.** Na 28 párech vychází pořadí na druhé straně listu 0,39–0,42 místo 0,5 (p 0,008–0,039), ale bez dvou párů, ze kterých domněnka vznikla, 0,41–0,45 (p 0,035–0,14), a testů bylo osmnáct. Spolehlivý vztah tam není.
@@ -2731,7 +2731,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 
 **Meze:** u postav v lázních samotných test nemá sílu.
 
-**Soubory:** `scripts/todo_labels.py`, FAKTA P17–P20
+**Soubory:** `scripts/archive/analysis/todo_labels.py`, FAKTA P17–P20
 
 ### Co je nakresleno na stránkách lázní
 **Výsledek:** **popis, ne test.** Asi 231 postav na 20 stránkách; dva typy stránek (plné bazény bez předmětů; málo postav s trubkami a předměty); tři opakovaná uspořádání; f78r a f84v skoro zrcadlové. Popis, ne test.
@@ -2763,7 +2763,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### Má herbářová stránka slovo, které je jen na ní?
 **Výsledek:** **neplatí.** V celém herbáři pět takových slov, skutečný herbář jich má šestkrát až desetkrát víc na heslo. Stránky s jistějším určením rostliny se neliší; stránky se stejným rodem vzácná slova nesdílejí.
 
-**Soubory:** `scripts/todo_anchors.py plants`, FAKTA P39
+**Soubory:** `scripts/archive/analysis/todo_anchors.py plants`, FAKTA P39
 
 ### Počítají stupnice uvnitř kreseb?
 **Výsledek:** **nepočítají.** f67r2: 12 hřebenů po 4 až 8 zoubcích a nejméně 23 skupin po 2 až 4 čárkách, bez pravidla; f67v: 24 rámečků, v každém čtyři značky do kříže; rozety 8 skupin po třech čárkách; f70r1 9 kroužků; f69r 6 znaků v 6 polích. Žádná řada počtů neroste po jedné a sedmnáctka se neobjevuje nikde.
@@ -2775,7 +2775,7 @@ Otázka (navazuje na I137, bez lámání): které začátky, jádra a koncovky d
 ### Jsou popisky jedné kresby sourozenci víc, než dá malá zásoba? (T7)
 **Výsledek:** **neplatí:** popisky nejsou řada ani jména po jednom, jsou to slova ve stavu stránky. Proti popiskům oddílu jsou si popisky jedné kresby o něco bližší (vzdálenost 0,68 proti 0,70; doslova stejných dvojic 22 proti 10,2). Proti slovům textu téže stránky stejné délky je vzdálenost stejná (0,67 proti 0,66) a stejných jader míň (3,65 % proti 4,89 %). Kontrola se jmény 0 stejných dvojic, počítání od jedné −15,2 odchylky, třídy +8,4. 62 skupin, 3 117 dvojic.
 
-**Soubory:** `scripts/todo_mechanism.py t7`, `data/results/2026-10-02_todo_mechanism/todo_mechanism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (T7), FAKTA I27
+**Soubory:** `scripts/archive/analysis/todo_mechanism.py t7`, `data/results/2026-10-02_todo_mechanism/todo_mechanism_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (T7), FAKTA I27
 
 ### Stojí stejný popisek u stejné věci? (všech 121 opakovaných popisků očima)
 **Výsledek:** Stejné slovo stojí u úplně jiných věcí u 75 slov ze 121 (62 %), u slov s aspoň třemi výskyty u 39 z 45; u žádného celého slova stejná věc. Na jedné stránce stojí stejné slovo u dvou různých věcí (`oky` na f99r, `okeody` na f102v1, `daldy` a `dal` na f75v).
@@ -2867,10 +2867,10 @@ Sdílené moduly, na kterých stojí skoro všechno:
 - `scripts/pages.py`: stránky s oddílem, rukou, složkou a archem.
 - `scripts/word_parts.py`: dělení slova na začátek, jádro a koncovku.
 - `scripts/variants.py`: slučování volných tvarů.
-- `scripts/facts.py`: síto faktů.
+- `scripts/archive/facts.py`: síto faktů.
 - `scripts/lm_gain.py`: návaznost slov a čtení srovnávacích textů.
 
-Generované stránky: `scripts/archive/part_catalog.py` ([katalog částí slova](docs/gramatika/KATALOG.md)), `scripts/archive/analysis/parallels.py` ([paralelní místa](docs/gramatika/PARALELY.md)), `scripts/label_pages.py` ([popisky](docs/popisky/PREHLED.md)), `scripts/gen_e.py recipe` ([návod pro písaře](docs/gramatika/navod_pisare.md)), `scripts/corpus_table.py` (přehled srovnávacích textů). Prezentaci staví `uv run python scripts/build_site.py` z kořene projektu; po změně dokumentů se pouští znovu.
+Generované stránky: `scripts/archive/part_catalog.py` ([katalog částí slova](docs/gramatika/KATALOG.md)), `scripts/archive/analysis/parallels.py` ([paralelní místa](docs/gramatika/PARALELY.md)), `scripts/label_pages.py` ([popisky](docs/popisky/PREHLED.md)), `scripts/archive/gen_e.py recipe` ([návod pro písaře](docs/gramatika/navod_pisare.md)), `scripts/corpus_table.py` (přehled srovnávacích textů). Prezentaci staví `uv run python scripts/build_site.py` z kořene projektu; po změně dokumentů se pouští znovu.
 
 ## Pasti při měření
 

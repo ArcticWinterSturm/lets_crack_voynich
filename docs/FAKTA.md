@@ -167,7 +167,7 @@ sekce = "I"
 | [slova řádku přeházená bez pevného vzoru](archiv/EXPERIMENTY_do_2026-10-29.md#je-poradi-slov-v-radku-necim-vic-nez-svem) (šev vzniká až při psaní); čtení středu kola jako návodu k přeskládání, RemoteFox 6. 10. | otevřené: u ruky 3 se skutečné pořadí vnitřních slov od přeházeného neliší víc, než test rozliší (0,9 odchylky z padesáti přeházení), ruka 2 má opakování u souseda a o slovo dál, ruka 1 slabou vazbu jen u souseda. Od postupu, který slova řádku losuje bez paměti, to test neodliší. Stará námitka (E7) stála na švu | `tie_by_distance.py`, FAKTA F25 |
 | [slova přeskládaná pevným vzorem](archiv/EXPERIMENTY_do_2026-10-29.md#je-poradi-slov-v-radku-necim-vic-nez-svem): trasa přes mřížku 4 × 17 nebo 17 × 4 (řada sedmnácti čtyřikrát), prohazování po dvou a po čtyřech | trasy padají: tabulka psaná trasou má vrchol 46 až 73 tisícin bitu na vzdálenosti 4 nebo 17 (se 30 % nul 24 až 43), rukopis do vzdálenosti 24 nejvýš 16,4. Prohazování po dvou a po čtyřech jen slabě (kontrola 2,5 až 3,8 odchylky). Vzor, který se mění řádek od řádku, test nevidí | `tie_by_distance.py`, FAKTA F26 |
 
-## M. Síto faktů (`scripts/facts.py`, `tests/test_facts.py`)
+## M. Síto faktů (`scripts/archive/facts.py`, `tests/archive/test_facts.py`)
 
 21 faktů o Voynichu B s rozsahy; obě půlky B musí projít všemi, prostá italština projde 2. Spuštění: `uv run pytest tests`.
 

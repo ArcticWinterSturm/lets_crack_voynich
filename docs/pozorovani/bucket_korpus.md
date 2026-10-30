@@ -88,7 +88,7 @@ Na f50r.4 je vidět i slabina: řez na samostatná slova rozdělil `keodaiin` na
 
 ## Kontrola 1: text se známými hranicemi
 
-Postavená stejně jako první kontrola `scripts/unglued.py check`: z textu odstavců rukou 2 a 3 zůstanou jen slova vzorce (každé je jedno slovo) a slijí se se sousedy s podíly, jaké má pro každé slovo rukopis. Pravý kus je slovo bez jádra slité dopředu ve víc než 50 %; pravá jednotka je slovo s kusy před sebou. Vrstva se učí jen ze slitého textu: slova stojící samostatně, kusy i řez.
+Postavená stejně jako první kontrola `scripts/archive/unglued.py check`: z textu odstavců rukou 2 a 3 zůstanou jen slova vzorce (každé je jedno slovo) a slijí se se sousedy s podíly, jaké má pro každé slovo rukopis. Pravý kus je slovo bez jádra slité dopředu ve víc než 50 %; pravá jednotka je slovo s kusy před sebou. Vrstva se učí jen ze slitého textu: slova stojící samostatně, kusy i řez.
 
 | | počet | správně |
 |---|---|---|

@@ -65,3 +65,18 @@ PYTHONPATH=scripts ~/voynich_venv/bin/python3 -m box.sources wheel ruler 202.3  
 | `__main__.py` | příkazová řádka `ruler`, `thread`, `word` |
 
 Testy: `tests/box/test_wheel_ruler.py` (úhly rostou uvnitř položky, pravítko na 202,3° protne `okeey` a na 22,3° `okey`, `dairal` nad `v`, otáčení a skládání proti pravítku).
+
+## Vytaženo ve fázi 1b refaktoringu (30. 10. 2026)
+
+Moduly s jmény, která živý kód bral z lamačů a analýz; těla doslova, importuje se `from box.wheel import readback` apod. (balík je nere-exportuje, `box.wheel.Wheel` zůstává disk po úhlech).
+
+| modul | co | odkud |
+|---|---|---|
+| `readback` | svět vlny 1: `World`, `Page`, `WheelTable`, `PieceTable`, `Batch`, `Member`, `Machine` (`BATCHES`, `MEMBERS`, `MACHINES`), `make_text`, `forward`, `word_move`, `Reader`, `decode`, `measure`, `null_draw`, `reading_report`, `top_table`, jazykové modely čtení | `geo_readback.py` |
+| `machine_spaces` | stroje vlny 2: `SPACES`, `space_batches`, `space_members`, `Batch`, `Member`, `Machine`, `Wheel`, `real_wheel`, `r1beak_angles`, `events`, `write` | `geo_readback2.py` |
+| `atlas` | atlas kola: `load_wheel`, `RINGS`, `word_readings`, `PieceIndex`, `PathTable` (čte tabulku prstenců a čtení sám, ne přes `box.sources`) | `wheel_atlas.py` |
+| `icount` | počet `i` jako instrukce: `DISCS`, `codes`, `groups`, `Fit`, `Shim`, `within`, `plug_in_mi` | `icount_instruction.py` |
+| `programs` | `Wheel` programů hrubé síly (`Program`, `cut_turn`) | `wheel_programs.py` (archiv) |
+| `device_letters` | `fold` textu do písmen řady (`FOLD`, `LETTERS`) | `f57v_device.py` (archiv) |
+
+Příklad: `from box.wheel import readback; world = readback.World.build(); page = readback.Page.of_f66r()`.

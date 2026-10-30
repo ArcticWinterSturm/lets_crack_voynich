@@ -105,7 +105,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Meze:** jeden list a jeden spoj; dvojic na spoji jsem si všimla před počítáním. Bez recenze.
 
-**Soubory:** `scripts/f57v_ring_order.py`, `data/results/2026-10-08_f57v_ring_order/f57v_ring_order_run.txt`, `images/teorie/f57v_kolo_prstence_1_3.jpg`, FAKTA I67
+**Soubory:** `scripts/archive/analysis/f57v_ring_order.py`, `data/results/2026-10-08_f57v_ring_order/f57v_ring_order_run.txt`, `images/teorie/f57v_kolo_prstence_1_3.jpg`, FAKTA I67
 
 ### Jdou sloupce listu f66r po některém prstenci kola?
 
@@ -118,7 +118,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Meze:** jeden list, patnáct slov, 388 porovnání; nula mění jen pořadí slov.
 
-**Soubory:** `scripts/f66r_wheel_match.py`, `scripts/archive/analysis/f66r_match_calibration.py`, `data/results/2026-10-08_f66r_wheel_match/f66r_wheel_match_run.txt`, `data/results/2026-10-08_f66r_match_calibration/f66r_match_calibration_run.txt`, [kalibrace](docs/pozorovani/spojeni_kalibrace.md), FAKTA I70
+**Soubory:** `scripts/archive/analysis/f66r_wheel_match.py`, `scripts/archive/analysis/f66r_match_calibration.py`, `data/results/2026-10-08_f66r_wheel_match/f66r_wheel_match_run.txt`, `data/results/2026-10-08_f66r_match_calibration/f66r_match_calibration_run.txt`, [kalibrace](docs/pozorovani/spojeni_kalibrace.md), FAKTA I70
 
 ### Co stojí ve sloupci znaků f66r a odkud z kola to je?
 
@@ -144,7 +144,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Výsledek:** o obsahu řádku nic měřitelného; řada sama je pevná. Profil koncovek pod stejným znakem 0,537 proti 0,463 (p 0,07), jádra p 0,25, první slovo p 0,62. Řádky f49v začínají na `y`, `d`, `s` ve 12 % (medián stránek ruky 38 %). Se sloučením `f` = `p` a `@192;` = `r` je sloupec řada `p o r y e ɔ` třikrát přesně.
 
-**Soubory:** `scripts/column_f49v.py`, `data/results/2026-10-02_column_f49v/column_f49v_run.txt`, FAKTA E18
+**Soubory:** `scripts/archive/analysis/column_f49v.py`, `data/results/2026-10-02_column_f49v/column_f49v_run.txt`, FAKTA E18
 
 ### Je f57v nákres kotouče, na kterém se proti značce čte slovo?
 
@@ -190,7 +190,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Meze:** osmnáct skupin, bez nuly a kontroly; nejčastější začátek „nic“ sedí snadno.
 
-**Soubory:** `scripts/f57v_mark_readings.py`, `data/results/2026-10-10_f57v_mark_readings/f57v_mark_readings_run.txt`, `scripts/seam_table_figure.py`, FAKTA I90
+**Soubory:** `scripts/archive/analysis/f57v_mark_readings.py`, `data/results/2026-10-10_f57v_mark_readings/f57v_mark_readings_run.txt`, `scripts/seam_table_figure.py`, FAKTA I90
 
 ### Stojí osamělé znaky v běžném textu zvlášť jako značky na kole?
 
@@ -340,7 +340,7 @@ Zápisy pokusů o kole na f57v, o sloupcích znaků na f49v a f66r a o testech t
 
 **Výsledek:** **slabě ano,** ale je to místo v řádku, ne stav: z kroků, kde se třída mění, jde dopředu 53,4 % (nula 50,0 ± 0,3 %, z +11; ruka 1 56 %, ruka 2 52,5 %, ruka 3 53 %), proti nule držící šev z +13,5, kontrola 92 %. S nulou držící místo v řádku náklon zmizí (z −2,0 až +0,9), třída slova závisí na jeho místě v řádku, ne na slovech před ním.
 **Meze:** třídy jsou hrubé; od zvyku ruky při plnění řádku to míra nerozliší.
-**Soubory:** `scripts/quarter_walk.py`, `data/results/2026-10-12_quarter_walk/quarter_walk_run.txt`, `scripts/archive/analysis/quarter_walk_position.py`, `data/results/2026-10-12_quarter_walk_position/quarter_walk_position_run.txt`, FAKTA I95
+**Soubory:** `scripts/archive/analysis/quarter_walk.py`, `data/results/2026-10-12_quarter_walk/quarter_walk_run.txt`, `scripts/archive/analysis/quarter_walk_position.py`, `data/results/2026-10-12_quarter_walk_position/quarter_walk_position_run.txt`, FAKTA I95
 
 ### Jde s místem v řádku i počet `e` a smyčka vysokého znaku?
 
@@ -529,13 +529,13 @@ Pomůcky postavené podle f57v a sloupců a to, co napíšou.
 
 **Výsledek:** **padá.** Čtyři šifry (kolo se čtyřmi zastávkami, posuvný pásek, kolo s ukazatelem, tabulka 17 × 17) píšou v pořadí řeči (návaznost slov 0,42 až 0,92), slovo ze dvou písmen dá nejvýš 1 156 různých slov a zápis vyjde přes dvojnásobek vstupu. Napůl sedí jen pásek u prvního znaku řádku.
 
-**Soubory:** `scripts/cipher_marks.py`, `scripts/mark_figures.py`, `data/results/2026-10-03_cipher_marks/cipher_marks_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (M8 až M11)
+**Soubory:** `scripts/archive/cipher_marks.py`, `scripts/archive/mark_figures.py`, `data/results/2026-10-03_cipher_marks/cipher_marks_run.txt`, `docs/hypotezy_agenti/mechanismus.md` (M8 až M11)
 
 ### Je f57v doslovný nákres kotoučů? (F1 až F3)
 
 **Výsledek:** **neplatí jako pomůcka na text.** Položky „značky + slovo“ nemají žádné pravidlo, sedm ze šestnácti značek řady se v textu skoro nevyskytuje, prázdné pásy jsou holý pergamen a F1 přečte jen 55 % znaků, F2 není jednoznačná, F3 pokryje šest dvojic. Pro nákres mluví kružnice z jednoho vpichu po stejném kroku (stejně pravidelné je 1 % náhodných sad poloměrů) a řada čtyřikrát, každé opakování nad jednou postavou.
 
-**Soubory:** `scripts/f57v_device.py`, `data/results/2026-10-03_f57v_device/f57v_device_run.txt`, `docs/pozorovani/f57v_nakres_kotoucu.md`, `docs/hypotezy_agenti/mechanismus.md` (F1 až F3)
+**Soubory:** `scripts/archive/analysis/f57v_device.py`, `data/results/2026-10-03_f57v_device/f57v_device_run.txt`, `docs/pozorovani/f57v_nakres_kotoucu.md`, `docs/hypotezy_agenti/mechanismus.md` (F1 až F3)
 
 ### Kolo postavené přesně podle f57v a rodina strojů nad ním (zkušební běh)
 
@@ -560,7 +560,7 @@ ven:     dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 
 **Meze:** jedna stavba kola z mnoha možných, dělení na slabiky je hrubé a u 3 500 slov drží i kus rukopisu jen 18 až 27 měr z 36.
 
-**Soubory:** `scripts/wheel_device_trial.py`, `data/results/2026-10-06_wheel_device_trial/wheel_device_trial_run.txt`, I39
+**Soubory:** `scripts/archive/wheel_device_trial.py`, `data/results/2026-10-06_wheel_device_trial/wheel_device_trial_run.txt`, I39
 
 ### Pomůcka s krokem 2: začátek slova podle nastavení
 
@@ -568,7 +568,7 @@ ven:     dtam lo sar qo sain qol ain dar daiiin ypchedy okar lkeey tedy yteedy
 
 **Meze:** jedna stavba z mnoha; tabulka vidí jen první znak zbytku. Bez recenze.
 
-**Soubory:** `scripts/wheel_device_step2.py`, `data/results/2026-10-06_wheel_device_step2/wheel_device_step2_run.txt`, I40
+**Soubory:** `scripts/archive/wheel_device_step2.py`, `data/results/2026-10-06_wheel_device_step2/wheel_device_step2_run.txt`, I40
 
 ### Jde pomůcka rozlousknout z vlastního výstupu? (první lamač)
 

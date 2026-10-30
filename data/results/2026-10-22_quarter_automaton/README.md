@@ -4,9 +4,9 @@
 [rodina]
 id = "quarter_automaton"
 datum = 2026-10-22
-title = "série skriptu scripts/quarter_automaton.py"
+title = "série skriptu scripts/archive/analysis/quarter_automaton.py"
 description = "The centre of the wheel as an automaton over the four quarters of the row (RemoteFox, 22 Oct 2026): the state is the quarter the scribe writes from (input, output or both: open)."
-zdroj = "série běhů téhož skriptu (scripts/quarter_automaton.py)"
+zdroj = "série běhů téhož skriptu (scripts/archive/analysis/quarter_automaton.py)"
 listy = ["2026-10-23_quarter_automaton_hmm_f49v_remotefox", "2026-10-23_quarter_automaton_hmm_f66r_seeded_remotefox", "2026-10-23_quarter_automaton_remotefox", "2026-10-23_quarter_automaton_seeded", "2026-10-23_quarter_automaton_seeded_remotefox"]
 soubory = ["quarter_automaton_run.txt"]
 verdikt = "ne"
