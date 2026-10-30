@@ -9,7 +9,7 @@ The collector of the battery: the Results of one run into one folder of data/res
         <analysis>_run.txt      the printout of every analysis (written by the battery while it runs)
 
 The previous run is, in this order: the analysis_results.toml already in the folder (a rerun the same day), the
-latest earlier folder of the same transcription and alphabet, the latest earlier battery folder of any.
+latest run of the same transcription and alphabet, the latest battery run of any (by run.started, not by name).
 """
 
 from __future__ import annotations
@@ -45,14 +45,16 @@ def previous_run(results: Path, folder: Path) -> Path | None:
         return folder / TOML
 
     setting = folder.name.split(PREFIX, 1)[1]
-    earlier = sorted(
-        (path for path in results.glob(f"*{PREFIX}*/{TOML}") if path.parent.name < folder.name),
-        key=lambda path: path.parent.name,
-    )
+    earlier = sorted((path for path in results.glob(f"*{PREFIX}*/{TOML}") if path.parent != folder), key=started)
     same = [path for path in earlier if path.parent.name.split(PREFIX, 1)[1] == setting]
     if same:
         return same[-1]
     return earlier[-1] if earlier else None
+
+
+def started(path: Path) -> str:
+    """When the run of an analysis_results.toml started (its run.started, sortable as written)."""
+    return tomllib.loads(path.read_text(encoding="utf-8"))["run"]["started"]
 
 
 def load(path: Path) -> tuple[dict, list[Result]]:

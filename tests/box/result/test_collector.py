@@ -93,8 +93,8 @@ def test_markdown_puts_what_moved_on_top(tmp_path):
 
 
 def test_previous_prefers_the_same_setting_then_any(tmp_path):
-    for name in ("2026-10-28_analysis_remotefox_canon", "2026-10-29_analysis_zl_canon"):
-        collector.write(tmp_path / name, RUN, [a_result("q_origin", 0.1)], None)
+    for k, name in enumerate(("2026-10-28_analysis_remotefox_canon", "2026-10-29_analysis_zl_canon")):
+        collector.write(tmp_path / name, dict(RUN, started=f"2026-10-2{8 + k} 18:00 UTC"), [a_result("q_origin", 0.1)], None)
     assert (
         collector.previous_run(tmp_path, tmp_path / "2026-10-30_analysis_remotefox_canon").parent.name
         == "2026-10-28_analysis_remotefox_canon"
@@ -115,3 +115,9 @@ def test_numpy_values_write_valid_toml(tmp_path):
     found = a_result("seam_table_canon", np.float64(0.19))
     collector.write(tmp_path / "2026-10-30_analysis_zl_canon", RUN, [found], None)
     assert result.load(tmp_path / "2026-10-30_analysis_zl_canon" / collector.TOML)[1][0].numbers[0].value == 0.19
+
+
+def test_previous_goes_by_the_time_of_the_run_not_by_the_name(tmp_path):
+    collector.write(tmp_path / "2026-10-30_analysis_zl_canon", dict(RUN, started="2026-10-30 18:00 UTC"), [a_result("q_origin", 0.1)], None)
+    found = collector.previous_run(tmp_path, tmp_path / "2026-10-30_analysis_remotefox_canon")
+    assert found.parent.name == "2026-10-30_analysis_zl_canon"

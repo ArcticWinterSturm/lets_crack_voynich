@@ -68,7 +68,7 @@ def run(setting: sources.Sources) -> result.Result:
         title="Strop: kolik rukopisu kolo vůbec napíše",
         question="Kolik rukopisu napíše kolo f57v, když smí vzít jakoukoli souvislou část jakékoli položky pro každý kus slova znovu?",
         sentence=(
-            f"I s úplnou volností napíše kolo z pěti dlouhých stránek {result.czech(any_five)} jednotek a z ruky 2 {result.czech(any_2)}, celých slov {result.czech(found['words any five pages'][0])} a {result.czech(found['words any hand 2'][0])}; "
+            f"I s úplnou volností napíše kolo z pěti dlouhých stránek podíl jednotek {result.czech(any_five)} a z ruky 2 {result.czech(any_2)}, podíl celých slov {result.czech(found['words any five pages'][0])} a {result.czech(found['words any hand 2'][0])}; "
             f"kusů na celé slovo {result.czech(found['pieces any hand 2'][0])} v ruce 2 proti {result.czech(found['null book pieces any hand 2'][0])} u kola ze slov knihy (z {result.czech(found['null book z any hand 2'][0])}): je to strop, ne důkaz, že kolo text píše."
         ),
         numbers=tuple(numbers),
