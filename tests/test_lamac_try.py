@@ -13,6 +13,7 @@ import lamac_queue as queue
 from test_lamac_queue import FakeApi
 from test_lamac_queue import runner
 from test_lamac_queue import data_dir  # noqa: F401
+from test_lamac_queue import archived_prefixes_as_data  # noqa: F401
 
 PROBE = b"import sys\nimport deployed_marker\nprint('hello', sys.argv[1:])\nprint('deployed', deployed_marker.VERSION)\n"
 
@@ -78,7 +79,7 @@ def test_a_try_runs_from_the_store_and_posts_its_output_and_removes_its_folder(d
     api = TryApi()
     sha = hashlib.sha256(PROBE).hexdigest()
     api.kv[f"voynich/scratch/{sha}"] = PROBE
-    api.add("--variant states64 --lang ofr")
+    api.add("jadro: --unit states64 --lang ofr")
     api.visible.append(("t0", try_line(sha), "urgent"))
     r, procs = runner(api, slots=1)
     r.python = sys.executable
@@ -158,23 +159,23 @@ def test_rpi5_does_not_take_a_try_and_a_try_for_other_hosts_stays_in_the_queue(d
         api = TryApi(host=host)
         api.kv[f"voynich/scratch/{sha}"] = PROBE
         api.visible.append(("t0", try_line(sha, hosts=hosts), "urgent"))
-        api.add("--variant states64 --lang ofr")
+        api.add("jadro: --unit states64 --lang ofr")
         r, procs = runner(api, slots=1)
         r.round()
-        assert r.running.keys() == {"states64_ofr"} and [t for _, _, t in api.visible] == ["urgent"], (host, hosts)
+        assert r.running.keys() == {"jadro_states64_ofr"} and [t for _, _, t in api.visible] == ["urgent"], (host, hosts)
 
 
 def test_a_waiting_try_makes_room_but_not_for_another_host(data_dir):  # noqa: F811
     sha = hashlib.sha256(PROBE).hexdigest()
     for hosts, yields in (("any", True), ("rfoxstaging", False)):
         api = TryApi(host="vps")
-        api.add("--variant states64 --lang ofr")
+        api.add("jadro: --unit states64 --lang ofr")
         r, procs = runner(api, slots=1)
         r.kill = lambda pid, signum: None
         r.round()
         api.visible.append(("t0", try_line(sha, hosts=hosts), "urgent"))
         r.round()
-        assert r.running["states64_ofr"].stopping is yields and [t for _, _, t in api.visible] == ["urgent"]
+        assert r.running["jadro_states64_ofr"].stopping is yields and [t for _, _, t in api.visible] == ["urgent"]
 
 
 def test_collect_results_saves_a_try_output_without_a_checkpoint(tmp_path):
