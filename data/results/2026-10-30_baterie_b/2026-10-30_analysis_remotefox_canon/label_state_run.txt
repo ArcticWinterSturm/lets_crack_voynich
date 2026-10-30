@@ -1,0 +1,80 @@
+battery: label_state, transcription remotefox, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 20:28:43 UTC
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+# Labels and a cipher with state
+
+Prediction, written before the numbers:
+- control: stateless and page planted sets come out as themselves; section is close to stateless (labels
+  rarely repeat across sections anyway) and may be confused with it; occurrence is the easiest to tell
+  (no page clustering, no sign sharing).
+- manuscript: page clustering above the shuffle (I29: 35 against 17,6) speaks against occurrence; equal
+  words at different kinds speak for collisions or generic words, which every machine has; I expect the
+  manuscript to sit between stateless and page and the measures not to decide between them.
+
+## Manuscript labels (units alphabet of the canon)
+
+r and s apart: tokens 1046, types 806, within_share 0.084, cross_section 0.759, kind_same 0.441, multi_kind 53, sign_excess 0.125
+  pairs of equal words: within page 43, across pages 468
+  within_share   manuscript 0.084  shuffled 0.038 +- 0.010  z +4.6
+  cross_section  manuscript 0.759  shuffled 0.820 +- 0.020  z -3.1
+  kind_same      manuscript 0.441  shuffled 0.337 +- 0.035  z +2.9
+  multi_kind     manuscript 53  shuffled 61.670 +- 4.585  z -1.9
+  sign_excess    manuscript 0.125  shuffled -0.288 +- 0.447  z +0.9
+
+rs_hook: tokens 1046, types 796, within_share 0.084, cross_section 0.763, kind_same 0.438, multi_kind 54, sign_excess 0.125
+  pairs of equal words: within page 45, across pages 489
+  within_share   manuscript 0.084  shuffled 0.038 +- 0.010  z +4.8
+  cross_section  manuscript 0.763  shuffled 0.820 +- 0.019  z -3.0
+  kind_same      manuscript 0.438  shuffled 0.337 +- 0.035  z +2.9
+  multi_kind     manuscript 54  shuffled 64.060 +- 4.614  z -2.2
+  sign_excess    manuscript 0.125  shuffled -0.301 +- 0.453  z +0.9
+
+repeated words 124; by number of concrete kinds they stand at: {0: 12, 1: 59, 2: 45, 3: 8}
+most repeated (wheel alphabet: page kind):
+  otedy      10x  f73r figure, f73v figure, f75v water, f77r water, f82v figure, f84r figure, fRos other, fRos other, fRos other, fRos other
+  otaly       9x  f70v2 figure, f70v1 figure, f72v3 figure, f72v3 figure, f73r figure, f73r figure, f84r water, f88r plant, f99v plant
+  oky         8x  f68r3 star, f70v2 figure, f72v3 figure, f73r figure, f73v figure, fRos other, f99r plant, f99r plant
+  okal        7x  f67r2 other, f67v1 other, f72r2 figure, f72r2 figure, f72v1 figure, f73v figure, f82r figure
+  okol        7x  f67v1 other, f73v figure, f82v figure, f88r plant, f89r2 plant, f101v plant, f102v2 plant
+  otal        7x  f70v2 figure, f70v1 figure, f70v1 figure, f72r2 figure, f73r figure, f75v water, f99v plant
+  otar        6x  f67r2 star, f70v2 figure, f70v2 figure, f71v figure, f71v figure, f88v plant
+  oteedy      6x  f67v2 other, f68r1 star, f77r figure, fRos other, fRos other, fRos other
+  ary         6x  f67v1 other, f72r1 figure, f72r1 figure, f72r2 figure, fRos other, f99v plant
+  okeey       6x  f69r other, f72r1 figure, f72r2 figure, f72v1 figure, f73r figure, f75v water
+  air         5x  f66r other, f67r2 other, f69r other, f69r other, f72v2 figure
+  daiin       5x  f66r other, f67r2 star, f69r other, f72r3 figure, f72v3 figure
+
+one sign on two pages (the only identity of a drawn object in the transcription):
+  Aries: f70v1 22 words, f71r 17 words, shared 0: 
+  Taurus: f71v 18 words, f72r1 20 words, shared 2: eear otaiin
+  pages of different signs: shared 0.88 on average, max 4, over 64 pairs
+
+## Simulation: 433 period texts of 677 (the rest under 9000 words)
+
+fitted settings (window, generic share, flattening of the cipher word distribution) over texts:
+  stateless  2500/0.0/0.0 x58, 1000/0.0/0.0 x46, 2500/0.0/0.25 x43, 1000/0.0/0.25 x40, 1000/0.25/0.25 x38
+  page       2500/0.25/0.75 x177, 2500/0.0/0.75 x89, 1000/0.25/0.75 x85, 1000/0.0/0.75 x20, 400/0.25/0.75 x16
+  section    2500/0.25/0.75 x127, 1000/0.25/0.75 x104, 400/0.25/0.75 x50, 2500/0.0/0.75 x33, 1000/0.0/0.75 x33
+  occurrence 60/0.0/0.75 x46, 1000/0.25/0.75 x40, 60/0.25/0.75 x40, 1000/0.0/0.75 x39, 150/0.25/0.75 x35
+
+measures, machines (mean +- sd over texts and repeats) against the manuscript (r and s apart):
+  measure        manuscript               stateless                    page                 section              occurrence
+  types                 806  652.325 +- 94.637 z +1.6  764.797 +- 66.095 z +0.6  674.467 +- 87.670 z +1.5  818.222 +- 13.025 z -0.9
+  within_share        0.084   0.065 +- 0.021 z +0.9   0.151 +- 0.049 z -1.4   0.107 +- 0.033 z -0.7   0.038 +- 0.010 z +4.7
+  cross_section       0.759   0.777 +- 0.037 z -0.5   0.820 +- 0.022 z -2.7   0.561 +- 0.096 z +2.1   0.820 +- 0.021 z -2.9
+  kind_same           0.441   0.405 +- 0.061 z +0.6   0.335 +- 0.038 z +2.8   0.574 +- 0.082 z -1.6   0.335 +- 0.037 z +2.9
+  multi_kind             53  72.443 +- 12.662 z -1.5  62.733 +- 7.694 z -1.3  58.514 +- 7.421 z -0.7  62.305 +- 5.846 z -1.6
+  sign_excess         0.125  -0.316 +- 0.857 z +0.5  -0.280 +- 0.427 z +0.9  -0.593 +- 0.887 z +0.8  -0.264 +- 0.395 z +1.0
+
+control: planted set of every text classified against the sets of all other texts (rows planted, columns chosen):
+  planted     stateless       page    section occurrence
+  stateless         389          9         34          1   right 0.90
+  page               38        389          5          1   right 0.90
+  section            26          0        407          0   right 0.94
+  occurrence         49         31          0        353   right 0.82
+
+manuscript, distance to every machine (sum of squared z over the measures; lower is nearer):
+  stateless         6.7
+  page             19.9
+  section          10.9
+  occurrence       43.2
+  nearest: stateless

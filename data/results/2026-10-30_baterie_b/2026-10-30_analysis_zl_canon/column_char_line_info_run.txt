@@ -1,0 +1,175 @@
+battery: column_char_line_info, transcription zl, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 20:11:23 UTC
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+glyphs in front of lines: box.sources Word.sign (corpus's letters layer 'L:' on ZL, the same locus on his pages), as marks_order.py loads them for A23
+
+Prediction, written before the measurement:
+  Fable: glyph = setting of the wheel for the line -> S above null (1) and (3), and S3 (words 3..n) above too;
+         glyph = word of the text / seam -> S and S3 ~ null.
+  author (Claude): ~ null beyond the first word. A23 ties the glyph to the word behind it, the five glyphs
+         (y d t s p) are common word beginnings, and F1 has no tie between words of a line.
+  Rule: 'carries' = S p < 0.01 against null (1) page and (3) hand x C; 'holds along the line' = also S3
+        p < 0.01 against both; 'no' = S p > 0.05 against (1) with the control passed; else 'weak'.
+  Control passes when both plants at strength 0.10 give S p < 0.01 against null (1) and (3).
+  Measure: I(glyph; X) against the nulls; 'given the first word' = null (3) (see the docstring).
+
+== Book ==
+  set                                  lines  pairs stat     real  null          mean sd        excess      z       p   per feature (real bits: first front back core)
+  A23 set, hands 1 2 3                   508   3665 S      0.5025  page        0.4092 ±0.0177  +0.0933   +5.3  0.0010   0.2609 0.1058 0.0782 0.0577
+                                                    S3     0.2542  page        0.2440 ±0.0089  +0.0102   +1.1  0.1399
+                                                    S      0.5025  hand        0.3740 ±0.0180  +0.1285   +7.1  0.0010
+                                                    S3     0.2542  hand        0.2185 ±0.0087  +0.0357   +4.1  0.0010
+                                                    S      0.5025  hand x C    0.4294 ±0.0191  +0.0732   +3.8  0.0020
+                                                    S3     0.2542  hand x C    0.2327 ±0.0087  +0.0215   +2.5  0.0130
+  all L: marks, every hand               801   5961 S      0.3405  page        0.2930 ±0.0120  +0.0475   +3.9  0.0010   0.1545 0.0830 0.0611 0.0418
+                                                    S3     0.1968  page        0.1889 ±0.0061  +0.0080   +1.3  0.0949
+                                                    S      0.3405  hand        0.2683 ±0.0119  +0.0721   +6.1  0.0010
+                                                    S3     0.1968  hand        0.1683 ±0.0059  +0.0286   +4.9  0.0010
+                                                    S      0.3405  hand x C    0.2974 ±0.0126  +0.0430   +3.4  0.0020
+                                                    S3     0.1968  hand x C    0.1755 ±0.0056  +0.0213   +3.8  0.0010
+  A23 set, hand 1                        187   1057 S      0.6337  page        0.5848 ±0.0360  +0.0490   +1.4  0.0969   0.3447 0.1109 0.0896 0.0886
+                                                    S3     0.3014  page        0.3367 ±0.0253  -0.0352   -1.4  0.9321
+                                                    S      0.6337  hand x C    0.5767 ±0.0344  +0.0570   +1.7  0.0539
+                                                    S3     0.3014  hand x C    0.3376 ±0.0205  -0.0361   -1.8  0.9630
+  A23 set, hand 2                        230   1811 S      0.6068  page        0.5179 ±0.0285  +0.0889   +3.1  0.0050   0.3315 0.1132 0.0721 0.0899
+                                                    S3     0.2879  page        0.2945 ±0.0139  -0.0065   -0.5  0.6823
+                                                    S      0.6068  hand x C    0.5419 ±0.0319  +0.0649   +2.0  0.0200
+                                                    S3     0.2879  hand x C    0.2727 ±0.0131  +0.0152   +1.2  0.1249
+  A23 set, hand 3                         91    797 S      0.7402  page        0.7305 ±0.0494  +0.0097   +0.2  0.4086   0.3407 0.1164 0.1411 0.1420
+                                                    S3     0.4428  page        0.4373 ±0.0206  +0.0055   +0.3  0.3836
+                                                    S      0.7402  hand x C    0.7217 ±0.0570  +0.0185   +0.3  0.3686
+                                                    S3     0.4428  hand x C    0.4172 ±0.0250  +0.0257   +1.0  0.1538
+  A23 set, rs_hook                       508   3665 S      0.4870  page        0.3990 ±0.0175  +0.0880   +5.0  0.0010   0.2481 0.1063 0.0750 0.0577
+                                                    S3     0.2511  page        0.2422 ±0.0091  +0.0089   +1.0  0.1628
+                                                    S      0.4870  hand x C    0.4232 ±0.0199  +0.0638   +3.2  0.0030
+                                                    S3     0.2511  hand x C    0.2318 ±0.0088  +0.0193   +2.2  0.0200
+  A23 set, I(glyph; X | C) (not used)    508   3665 S      1.5553  page        1.9836 ±0.0468  -0.4282   -9.2  1.0000   0.6080 0.3496 0.2908 0.3069
+                                                    S3     0.9959  page        1.2943 ±0.0342  -0.2984   -8.7  1.0000
+
+  A23 set, by the place of the word: excess over null page / hand x C in bits, z in brackets
+    feature                              k=2                             k=3                            k=4+                            k=3+
+    front    +0.0557 (+3.4) / +0.0385 (+2.4) +0.0198 (+1.2) / +0.0240 (+1.5) -0.0014 (-0.3) / +0.0046 (+0.9) +0.0008 (+0.2) / +0.0056 (+1.2)
+    back     +0.0138 (+1.0) / +0.0261 (+1.9) +0.0366 (+2.4) / +0.0261 (+1.6) +0.0098 (+1.9) / +0.0096 (+2.0) +0.0078 (+1.8) / +0.0087 (+2.0)
+    core     +0.0266 (+1.6) / +0.0203 (+1.2) +0.0357 (+2.2) / +0.0381 (+2.4) +0.0048 (+1.1) / +0.0083 (+2.0) +0.0020 (+0.5) / +0.0071 (+1.9)
+    first    +0.0781 (+5.2) / +0.0448 (+2.6)   (first unit of word 2, k=2 only)
+
+== Book: null (4) page x last unit of the first word (holds the seam and the page) ==
+  last unit of the first word: y 209 l 75 r 67 aiin 48 ar 33 o 27 s 15 ain 10 other 10 al 9 n 5
+  307 cells (page x last unit); lines in cells of two lines or more with two glyphs or more (the lines the null can move): 257 of 508
+  set                                  lines  pairs stat     real  null          mean sd        excess      z       p   per feature (real bits: first front back core)
+  A23 set, hands 1 2 3                   508   3665 S      0.5025  page x last  0.4480 ±0.0153  +0.0546   +3.6  0.0010   0.2609 0.1058 0.0782 0.0577
+                                                    S3     0.2542  page x last  0.2446 ±0.0071  +0.0096   +1.4  0.0949
+
+  A23 set, by the place of the word: excess over null page x last in bits, z in brackets
+    feature                              k=2                             k=3                            k=4+                            k=3+
+    front                     +0.0175 (+1.3)                  +0.0138 (+1.0)                  +0.0028 (+0.6)                  +0.0040 (+1.0)
+    back                      +0.0055 (+0.4)                  +0.0147 (+1.0)                  +0.0064 (+1.6)                  +0.0052 (+1.6)
+    core                      -0.0035 (-0.2)                  +0.0207 (+1.5)                  +0.0028 (+0.8)                  +0.0003 (+0.1)
+    first                     +0.0424 (+3.3)   (first unit of word 2, k=2 only)
+
+  control against null (4):
+  plant front, strength 0.05             508   3665 S      0.4811  page x last  0.4240 ±0.0142  +0.0571   +4.0  0.0010   0.2419 0.1096 0.0745 0.0550
+                                                    S3     0.2545  page x last  0.2406 ±0.0067  +0.0138   +2.1  0.0230
+  plant front, strength 0.10             508   3665 S      0.5176  page x last  0.4503 ±0.0167  +0.0673   +4.0  0.0010   0.2636 0.1205 0.0783 0.0552
+                                                    S3     0.2673  page x last  0.2423 ±0.0067  +0.0250   +3.7  0.0020
+  plant front, strength 0.20             508   3665 S      0.5407  page x last  0.4181 ±0.0183  +0.1226   +6.7  0.0010   0.2672 0.1404 0.0682 0.0649
+                                                    S3     0.2885  page x last  0.2435 ±0.0081  +0.0450   +5.5  0.0010
+  plant core, strength 0.05              508   3665 S      0.5200  page x last  0.4498 ±0.0159  +0.0702   +4.4  0.0010   0.2693 0.1076 0.0799 0.0632
+                                                    S3     0.2586  page x last  0.2424 ±0.0069  +0.0161   +2.3  0.0090
+  plant core, strength 0.10              508   3665 S      0.5174  page x last  0.4465 ±0.0168  +0.0709   +4.2  0.0010   0.2421 0.1134 0.0814 0.0805
+                                                    S3     0.2910  page x last  0.2552 ±0.0074  +0.0358   +4.8  0.0010
+  plant core, strength 0.20              508   3665 S      0.5917  page x last  0.4784 ±0.0166  +0.1133   +6.8  0.0010   0.2509 0.1200 0.0863 0.1345
+                                                    S3     0.3479  page x last  0.2800 ±0.0098  +0.0679   +6.9  0.0010
+
+== Control: planted setting in the A23 set ==
+  set                                  lines  pairs stat     real  null          mean sd        excess      z       p   per feature (real bits: first front back core)
+  plant front, strength 0.05             508   3665 S      0.4879  page        0.3982 ±0.0174  +0.0897   +5.2  0.0010   0.2485 0.1062 0.0744 0.0589
+                                                    S3     0.2548  page        0.2389 ±0.0087  +0.0159   +1.8  0.0340
+                                                    S      0.4879  hand x C    0.4108 ±0.0182  +0.0771   +4.2  0.0010
+                                                    S3     0.2548  hand x C    0.2270 ±0.0089  +0.0277   +3.1  0.0030
+  plant front, strength 0.10             508   3665 S      0.5444  page        0.4031 ±0.0185  +0.1413   +7.6  0.0010   0.2750 0.1232 0.0779 0.0683
+                                                    S3     0.2799  page        0.2360 ±0.0088  +0.0439   +5.0  0.0010
+                                                    S      0.5444  hand x C    0.4175 ±0.0201  +0.1269   +6.3  0.0010
+                                                    S3     0.2799  hand x C    0.2295 ±0.0093  +0.0504   +5.4  0.0010
+  plant front, strength 0.20             508   3665 S      0.6389  page        0.3939 ±0.0195  +0.2450  +12.6  0.0010   0.2960 0.1934 0.0864 0.0631
+                                                    S3     0.3621  page        0.2301 ±0.0097  +0.1320  +13.6  0.0010
+                                                    S      0.6389  hand x C    0.4170 ±0.0205  +0.2219  +10.8  0.0010
+                                                    S3     0.3621  hand x C    0.2264 ±0.0093  +0.1357  +14.6  0.0010
+  plant core, strength 0.05              508   3665 S      0.4882  page        0.3964 ±0.0182  +0.0917   +5.0  0.0010   0.2576 0.1024 0.0729 0.0552
+                                                    S3     0.2473  page        0.2355 ±0.0086  +0.0118   +1.4  0.0869
+                                                    S      0.4882  hand x C    0.4179 ±0.0192  +0.0703   +3.7  0.0010
+                                                    S3     0.2473  hand x C    0.2265 ±0.0084  +0.0208   +2.5  0.0100
+  plant core, strength 0.10              508   3665 S      0.4995  page        0.4000 ±0.0184  +0.0995   +5.4  0.0010   0.2347 0.1005 0.0847 0.0797
+                                                    S3     0.2806  page        0.2391 ±0.0097  +0.0415   +4.3  0.0010
+                                                    S      0.4995  hand x C    0.4111 ±0.0185  +0.0885   +4.8  0.0010
+                                                    S3     0.2806  hand x C    0.2316 ±0.0092  +0.0489   +5.3  0.0010
+  plant core, strength 0.20              508   3665 S      0.5529  page        0.3775 ±0.0173  +0.1755  +10.1  0.0010   0.2689 0.1190 0.0711 0.0939
+                                                    S3     0.3003  page        0.2251 ±0.0078  +0.0752   +9.6  0.0010
+                                                    S      0.5529  hand x C    0.4059 ±0.0184  +0.1471   +8.0  0.0010
+                                                    S3     0.3003  hand x C    0.2196 ±0.0080  +0.0807  +10.1  0.0010
+
+== f66r: the column signs of his paper reading and their lines (descriptive) ==
+box.sources: papir_prepis.txt 1fe8abc64aaf (remotefox-paper; 11 Oct 2026, read into the notation of remotefox/cteni)
+32 lines with a sign and text; signs: y 4 d 4 f 4 o 3 x 3 s 2 (sh) 2 t 2 169 1 air 1 c 1 172 1 195 1 l 1 r 1 p 1
+  set                                  lines  pairs stat     real  null          mean sd        excess      z       p
+  f66r, I(sign; X)                        32    255 S      3.2877  page        3.3648 ±0.1023  -0.0771   -0.8  0.7766
+                                                    S3     2.2647  page        2.2756 ±0.0799  -0.0109   -0.1  0.5512
+  f66r plant front 0.20                   32    255 S      3.4829  page        3.4807 ±0.1136  +0.0021   +0.0  0.4833
+  f66r plant front 0.50                   32    255 S      3.9334  page        3.5190 ±0.1396  +0.4144   +3.0  0.0015
+  f66r plant core 0.20                    32    255 S      3.6698  page        3.5252 ±0.1109  +0.1446   +1.3  0.1024
+  f66r plant core 0.50                    32    255 S      3.9529  page        3.6991 ±0.1247  +0.2538   +2.0  0.0215
+
+== f49v: the column signs and the line under each (his reading, descriptive) ==
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+26 lines with a sign; signs: ? 6 y 5 e 4 o 3 k 2 p 2 f 1 r 1 s 1 d 1
+  set                                  lines  pairs stat     real  null          mean sd        excess      z       p
+  f49v, I(sign; X)                        26    117 S      2.2516  page        2.1064 ±0.1289  +0.1453   +1.1  0.1324
+                                                    S3     1.7800  page        1.6734 ±0.1277  +0.1066   +0.8  0.2044
+  f49v plant front 0.20                   26    117 S      2.4698  page        2.4364 ±0.1276  +0.0335   +0.3  0.3918
+  f49v plant front 0.50                   26    117 S      3.1516  page        2.4308 ±0.1750  +0.7208   +4.1  0.0005
+  f49v plant core 0.20                    26    117 S      2.2469  page        2.0430 ±0.1336  +0.2039   +1.5  0.0745
+  f49v plant core 0.50                    26    117 S      2.4360  page        2.1966 ±0.1348  +0.2394   +1.8  0.0480
+
+== Labels: what follows o in a label (copying from the start line of the wheel?) ==
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+label loci 1029, of one word 894, of one word with two units or more 812, of those beginning with o 515
+hands of the labels in o: 4 333 1 119 2 63
+Prediction, written before the measurement:
+  controller (thesis 'copying starts on the start line'): share of l d r k t after o in labels above text
+         inside lines and above line beginnings, and above the null; v x never.
+  author (Claude): labels in o look like the o-words of the text of their pages (ot ok ol or); no excess
+         over the null; v x ~0 everywhere because v x are rare in the whole text.
+  Rule: 'holds' = share of l d r k t above the null with p < 0.01 (all hands) and above both references.
+
+  hand all: 515 labels in o
+    labels, second unit:          k 32% t 31% p 9% l 6% r 4% f 4% e 3% d 3%
+    (a) inside lines, after o     k 30% t 22% l 15% p 7% r 6% e 6% f 4% d 3%
+    (b) first unit of lines       o 18% y 17% d 17% t 11% s 10% q 8% ee 5% dee|eer|ees|eey 4%
+    share l d r k t: labels 0.765; (a) 0.767; (b) 0.327; null mean 0.838 sd 0.015, p 1.0000
+    share v x:       labels 0.000; (a) 0.000; (b) 0.000; null mean 0.000, p(low) 1.0000
+    per unit, labels/null: l 0.064/0.114  d 0.025/0.024  r 0.043/0.033  k 0.324/0.316  t 0.309/0.351; null fallbacks Counter({'page+length': 503, 'page': 12})
+
+  hand 1: 119 labels in o
+    labels, second unit:          t 31% k 30% p 11% l 8% r 8% s 3% f 3% d 3%
+    (a) inside lines, after o     k 33% t 24% l 15% r 9% d 5% p 5% i 2% e 1%
+    (b) first unit of lines       o 18% d 15% y 15% q 14% t 8% s 6% dee|eer|ees|eey 6% p 5%
+    share l d r k t: labels 0.798; (a) 0.860; (b) 0.281; null mean 0.854 sd 0.027, p 0.9820
+    share v x:       labels 0.000; (a) 0.000; (b) 0.000; null mean 0.000, p(low) 1.0000
+    per unit, labels/null: l 0.084/0.142  d 0.025/0.035  r 0.076/0.062  k 0.303/0.387  t 0.311/0.227; null fallbacks Counter({'page+length': 109, 'page': 10})
+
+  hand 2: 63 labels in o
+    labels, second unit:          k 41% t 29% l 22% r 5% ? 2% p 2%
+    (a) inside lines, after o     l 32% k 26% t 22% r 10% p 4% d 2% i 1% f 1%
+    (b) first unit of lines       q 19% s 14% d 14% y 12% p 10% t 10% o 9% l 3%
+    share l d r k t: labels 0.968; (a) 0.921; (b) 0.292; null mean 0.921 sd 0.029, p 0.0735
+    share v x:       labels 0.000; (a) 0.000; (b) 0.001; null mean 0.000, p(low) 1.0000
+    per unit, labels/null: l 0.222/0.385  d 0.000/0.002  r 0.048/0.043  k 0.413/0.214  t 0.286/0.278; null fallbacks Counter({'page+length': 63})
+
+  hand 4: 333 labels in o
+    labels, second unit:          k 32% t 31% p 9% f 6% e 5% r 3% d 3% l 3%
+    (a) inside lines, after o     k 30% t 21% l 11% e 8% p 8% f 5% r 5% s 3%
+    (b) first unit of lines       o 20% y 19% d 18% t 13% s 11% ee 6% q 4% dee|eer|ees|eey 4%
+    share l d r k t: labels 0.715; (a) 0.705; (b) 0.350; null mean 0.817 sd 0.019, p 1.0000
+    share v x:       labels 0.000; (a) 0.000; (b) 0.000; null mean 0.000, p(low) 1.0000
+    per unit, labels/null: l 0.027/0.052  d 0.030/0.025  r 0.030/0.020  k 0.315/0.312  t 0.312/0.408; null fallbacks Counter({'page+length': 331, 'page': 2})
+
+time 111 s

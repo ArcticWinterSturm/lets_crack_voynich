@@ -1,0 +1,216 @@
+battery: page_colour_core_echo, transcription remotefox, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 20:15:37 UTC
+Where does the page colour live when the word is cut by its frame (lamac_ramstav), and is the colour of the core an
+echo of the front frame (the page picks the frame, the core follows it) or does the page change the core itself?
+
+reading: box.sources, transcription remotefox, alphabet canon (sha256 61acb5910ca0), paragraph text, MDL reading per type; hands 1, 2, 3, first 10000 tokens each
+
+Prediction (written before the run; page_colour_slots' numbers and the review's predictions known, nothing of the
+ramstav split or of the deal):
+  location, ramstav   (the review) against units2 the core excess rises and the front frame's colour falls, the back
+                      frame (dy, ey, aiin) stays coloured; mine: core exc > 0 in all hands, frame exc <= 0 in hands
+                      2 and 3; the frame plant frame exc > 0 > core exc, the core plant the opposite, the base none.
+  K4' page null       passes in every hand and part (the old fixed band failed on one draw).
+  echo, ramstav       (the review) the core colour falls partly, not to 0; mine: retained 0.3 to 0.7 in variant core,
+                      core+back a little lower. units2 the same direction.
+  echo controls       frame + dependent core retained >= 0.7; core plant <= 0.3; both variants, both splits.
+Checks (pass rules, fixed before the run):
+  K1r frame plant (ramstav): median frame exc > 0 > median core exc.  K2r core plant: median core exc > 0 > median
+      frame exc.  K3r base: median whole, frame and core colour <= 0.03.
+  K4' page null: the null mean within 3 standard deviations of the draws around 0, every hand and part (ramstav,
+      units2). (page_colour_slots' K4, the fixed band +-0.01, stays as it was: failed at 0.014.)
+  K5 frame + dependent core: median retained >= 0.67, both variants (per split).
+  K6 core plant: median retained <= 0.33, both variants (per split).
+  K8 dependence: the controls' median MI front-core within 0.5 to 2 times the hands' mean (per split).
+Verdict rules (fixed before the run, only on passed checks of the split):
+  location (ramstav): frame when frame exc > 0 > core exc in all three hands, core when the opposite, else both.
+  echo (variant core): per hand retained >= 0.67 echo of the front frame; <= 0.33 the page sets the core; between:
+      mixed, the retained share is the echo's part.
+Changes of the tool after a test run:
+  1. DEPENDENCE picked on a calibration run (--calibrate: MI front-core of the hands and of the controls on every 5th
+     Latin text, no colour measured) among 0 / 0.25 / 0.5 / 0.75 / 1, per split the one nearest the hands' mean
+     (ramstav 0.185, units2 0.237): the MI of frame + dependent core / core plant at 1.0 is 0.171 / 0.189 (ramstav)
+     and 0.146 / 0.121 (units2; 0.08 to 0.12 below 1.0). The MI rises little: one unit of a core is replaced.
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+MI front-core (ramstav, excess normed by the smaller entropy, words with a core): hand 1 0.150  hand 2 0.203  hand 3 0.168
+MI front-core (units2, excess normed by the smaller entropy, words with a core): hand 1 0.231  hand 2 0.273  hand 3 0.227
+
+==============================================================================================================
+MANUSCRIPT: the ramstav split
+  mean units per word in the front frame / core / back frame, share of words with an empty core, the commonest cuts
+  hand 1   1.23 / 1.77 / 1.32  empty core 0.27   daiin||  |ee|ol  s||  |ee|or  d|ee|ol  |tee|y
+  hand 2   1.42 / 1.80 / 1.27  empty core 0.27   d|eee|dy  ol||  |eee|dy  qo|ke|dy  qo|kee|dy  qo|k|ain
+  hand 3   1.25 / 1.90 / 1.33  empty core 0.22   aiin||  |eee|dy  qo|kee|y  ar||  qo|kee|dy  al||
+
+  page colour of the parts, split ramstav; the null: the words dealt across the hand (20 draws)
+  text           whole     front      core      back     frame frame exc  core exc
+  hand 1         0.189     0.123     0.131     0.104     0.150     0.035     0.049   real
+               -0.0006   -0.0008   -0.0010   +0.0004   -0.0002   +0.0016   -0.0020   null mean  (K4' pass)
+                0.0069    0.0079    0.0073    0.0069    0.0077    0.0054    0.0070   null sd
+                 +27.5     +15.8     +18.1     +15.1     +19.5      +6.1      +7.3   z of the excess over the null
+  hand 2         0.123     0.123     0.119     0.098     0.100     0.020     0.047   real
+               -0.0015   -0.0008   -0.0002   -0.0015   -0.0007   -0.0001   +0.0012   null mean  (K4' pass)
+                0.0048    0.0072    0.0043    0.0049    0.0050    0.0045    0.0056   null sd
+                 +26.2     +17.2     +27.9     +20.2     +20.2      +4.3      +8.3   z of the excess over the null
+  hand 3         0.146     0.061     0.112     0.161     0.141     0.054     0.018   real
+               +0.0000   +0.0006   +0.0013   -0.0010   -0.0004   -0.0012   +0.0012   null mean  (K4' pass)
+                0.0041    0.0050    0.0052    0.0037    0.0048    0.0037    0.0046   null sd
+                 +35.2     +12.2     +21.4     +43.8     +29.6     +15.0      +3.7   z of the excess over the null
+
+  page colour of the parts, split units2; the null: the words dealt across the hand (20 draws)
+  text           whole     front      core      back     frame frame exc  core exc
+  hand 1         0.187     0.190     0.131     0.091     0.191     0.035     0.048   real
+               -0.0024   -0.0032   -0.0032   -0.0045   -0.0023   -0.0003   -0.0024   null mean  (K4' pass)
+                0.0065    0.0087    0.0065    0.0071    0.0072    0.0048    0.0063   null sd
+                 +29.2     +22.3     +20.5     +13.5     +26.8      +7.3      +8.0   z of the excess over the null
+  hand 2         0.123     0.142     0.075     0.100     0.104     0.004     0.016   real
+               -0.0019   -0.0029   -0.0013   -0.0007   -0.0022   -0.0008   +0.0001   null mean  (K4' pass)
+                0.0054    0.0061    0.0056    0.0062    0.0056    0.0039    0.0041   null sd
+                 +23.2     +23.9     +13.7     +16.2     +19.1      +1.2      +3.9   z of the excess over the null
+  hand 3         0.144     0.079     0.118     0.173     0.117    -0.010     0.057   real
+               +0.0004   +0.0003   +0.0001   +0.0013   +0.0006   -0.0003   -0.0003   null mean  (K4' pass)
+                0.0034    0.0045    0.0044    0.0045    0.0041    0.0036    0.0045   null sd
+                 +42.6     +17.5     +26.6     +38.6     +28.2      -2.6     +12.7   z of the excess over the null
+  [72 s]
+
+==============================================================================================================
+EXAMPLES (ramstav): front frames, cores and back frames whose share in a line the page explains best (R2 page - null)
+
+  hand 1: 1146 lines, 111 pages
+    front qo 0.143 (mean 0.08, f18v 0.28, f1r 0.00); o 0.104 (mean 0.11, f99v 0.32, f2r 0.02); eeo 0.101 (mean 0.03, f49v 0.17, f3r 0.00); daiin 0.091 (mean 0.04, f19v 0.14, f1v 0.00); y 0.083 (mean 0.06, f45r 0.20, f4v 0.00)
+    core  ee 0.151 (mean 0.21, f47r 0.46, f51r 0.03); ke 0.121 (mean 0.03, f100v 0.19, f1r 0.00); eee 0.108 (mean 0.08, f30r 0.26, f10r 0.00); tee 0.084 (mean 0.09, f22v 0.29, f51r 0.00); t 0.077 (mean 0.06, f19v 0.18, f17r 0.00)
+    back  ody 0.144 (mean 0.03, f88v 0.22, f1r 0.00); aiin 0.120 (mean 0.03, f35r 0.15, f1v 0.00); y 0.102 (mean 0.22, f44r 0.51, f3r 0.03); om 0.081 (mean 0.01, f3r 0.08, f1r 0.00); or 0.072 (mean 0.09, f52v 0.23, f7v 0.00)
+
+  hand 2: 1060 lines, 44 pages
+    front qo 0.148 (mean 0.19, f77r 0.32, f33v 0.01); o 0.137 (mean 0.13, f31v 0.32, f77v 0.02); ol 0.105 (mean 0.06, f81r 0.15, f26v 0.00); l 0.070 (mean 0.03, f82r 0.11, f26r 0.00); ar 0.069 (mean 0.01, f33v 0.06, f26r 0.00)
+    core  k 0.155 (mean 0.14, f40r 0.36, f31r 0.01); eee 0.124 (mean 0.16, f83v 0.29, f55r 0.02); ke 0.087 (mean 0.06, f84v 0.16, f79r 0.01); t 0.076 (mean 0.05, f46v 0.12, f26r 0.00); ee 0.073 (mean 0.07, f46r 0.22, f40v 0.00)
+    back  ain 0.152 (mean 0.04, f80r 0.15, f26r 0.00); dy 0.130 (mean 0.26, f84v 0.43, f55v 0.09); ody 0.120 (mean 0.01, f43v 0.06, f34v 0.00); ar 0.086 (mean 0.04, f50r 0.12, f26r 0.00); aiin 0.076 (mean 0.03, f50v 0.11, f26r 0.00)
+
+  hand 3: 978 lines, 28 pages
+    front d 0.115 (mean 0.02, f103r 0.09, f94v 0.00); l 0.114 (mean 0.06, f111r 0.13, f58r 0.00); y 0.109 (mean 0.04, f58v 0.09, f113v 0.01); eed 0.087 (mean 0.01, f103r 0.04, f58r 0.00); dal 0.068 (mean 0.00, f58r 0.04, f94v 0.00)
+    core  k 0.150 (mean 0.14, f94r 0.36, f111r 0.05); ke 0.146 (mean 0.05, f108r 0.16, f95r2 0.00); kee 0.143 (mean 0.11, f111r 0.21, f58r 0.02); eee 0.091 (mean 0.12, f103v 0.19, f94v 0.03); t 0.074 (mean 0.07, f95v1 0.15, f111r 0.02)
+    back  dy 0.185 (mean 0.17, f108r 0.34, f58v 0.01); ain 0.178 (mean 0.04, f111v 0.18, f94v 0.00); y 0.177 (mean 0.18, f103r 0.37, f114r 0.04); aiin 0.109 (mean 0.06, f95r1 0.13, f95r2 0.01); al 0.099 (mean 0.04, f58v 0.14, f95r1 0.00)
+
+==============================================================================================================
+ECHO OF THE FRONT FRAME in the manuscript (cores dealt among the words of the same front frame / start)
+
+  split ramstav
+  text       before: core  core exc   front       core: core     sd  core exc   front  retained  core+back: core     sd  core exc   front  retained
+  hand 1            0.131     0.047   0.124            0.042  0.008    -0.018   0.124     0.320            0.029  0.002     0.004   0.124     0.223
+  hand 2            0.119     0.047   0.123            0.025  0.009    -0.008   0.123     0.209            0.027  0.007     0.009   0.122     0.227
+  hand 3            0.113     0.018   0.061            0.020  0.003    -0.028   0.060     0.180            0.019  0.004     0.007   0.061     0.168
+
+  split units2
+  text       before: core  core exc   front       core: core     sd  core exc   front  retained  core+back: core     sd  core exc   front  retained
+  hand 1            0.131     0.048   0.191            0.060  0.010     0.010   0.190     0.462            0.053  0.011     0.016   0.189     0.405
+  hand 2            0.075     0.020   0.142            0.046  0.002     0.005   0.142     0.609            0.043  0.005     0.007   0.142     0.565
+  hand 3            0.118     0.064   0.079            0.049  0.006     0.003   0.078     0.414            0.042  0.009     0.010   0.078     0.358
+  [94 s]
+
+==============================================================================================================
+LATIN: 25 texts, plant share 0.5, dependence {'ramstav': 1.0, 'units2': 1.0}
+  1/25 latin_aegidius_corboliensis_medicaminum  [114 s]
+  2/25 latin_alphita  [133 s]
+  3/25 latin_bacon_secretum_secretorum  [150 s]
+  4/25 latin_baldo_novus_esopus  [165 s]
+  5/25 latin_bernard_gordon_de_crisi  [183 s]
+  6/25 latin_carpini_historia_mongalorum  [202 s]
+  7/25 latin_de_bury_philobiblon  [221 s]
+  8/25 latin_de_mirabilibus_mundi  [236 s]
+  9/25 latin_gesta_romanorum  [254 s]
+  10/25 latin_herbarium_egerton747  [273 s]
+  11/25 latin_kalila_et_dimna  [291 s]
+  12/25 latin_kempis_imitatio_christi  [309 s]
+  13/25 latin_legenda_aurea  [327 s]
+  14/25 latin_libellus_de_ingenio_bonae_nativitatis  [346 s]
+  15/25 latin_macer_floridus  [364 s]
+  16/25 latin_michael_scot_liber_introductorius  [381 s]
+  17/25 latin_oresme_de_monetis  [399 s]
+  18/25 latin_petrarch_contra_medicum  [416 s]
+  19/25 latin_platearius_practica  [435 s]
+  20/25 latin_poggio_facetiae  [457 s]
+  21/25 latin_septem_sapientum  [474 s]
+  22/25 latin_torrella_imaginibus_astrologicis  [495 s]
+  23/25 latin_trotula  [517 s]
+  24/25 latin_vita_caroli_iv  [535 s]
+  25/25 latin_viterbo_de_balneis  [545 s]
+
+  location, split ramstav: median [min max] over the texts
+  candidate                      whole                 front                  core                  back                 frame             frame exc              core exc
+  0 base          0.019 [-0.001 0.053]  0.012 [-0.005 0.051]  0.018 [-0.005 0.052]  0.017 [-0.002 0.030]   0.016 [0.000 0.041]  0.002 [-0.010 0.015]  0.009 [-0.005 0.039]
+  frame plant      0.108 [0.042 0.203]   0.168 [0.067 0.451]  0.017 [-0.003 0.052]  0.017 [-0.001 0.028]   0.122 [0.042 0.354]  0.061 [-0.006 0.172] -0.008 [-0.037 0.016]
+  core plant       0.073 [0.003 0.205]  0.011 [-0.006 0.052]   0.250 [0.122 0.325]  0.017 [-0.003 0.028]  0.016 [-0.001 0.039]  0.000 [-0.060 0.005]   0.185 [0.080 0.301]
+
+  echo controls: median [min max] over the texts
+
+  ramstav, frame + dependent core   MI front-core 0.179 [0.085 0.279]
+    before core            0.028 [0.013 0.075]
+    before core exc        -0.000 [-0.019 0.052]
+    before front           0.174 [0.048 0.421]
+    core core              0.025 [0.013 0.072]
+    core core exc          -0.004 [-0.024 0.030]
+    core front             0.174 [0.048 0.421]
+    core retained          0.936 [0.457 1.430]
+    core+back core         0.024 [0.010 0.071]
+    core+back core exc     0.000 [-0.020 0.049]
+    core+back front        0.174 [0.048 0.421]
+    core+back retained     0.905 [0.294 1.304]
+
+  ramstav, core plant   MI front-core 0.159 [0.108 0.244]
+    before core            0.251 [0.092 0.345]
+    before core exc        0.147 [0.060 0.251]
+    before front           0.011 [-0.006 0.052]
+    core core              0.018 [0.004 0.040]
+    core core exc          0.014 [0.001 0.024]
+    core front             0.012 [-0.005 0.052]
+    core retained          0.068 [0.014 0.223]
+    core+back core         0.018 [0.003 0.040]
+    core+back core exc     0.013 [0.003 0.024]
+    core+back front        0.011 [-0.005 0.052]
+    core+back retained     0.075 [0.011 0.203]
+
+  units2, frame + dependent core   MI front-core 0.151 [0.087 0.198]
+    before core            0.028 [0.006 0.062]
+    before core exc        -0.046 [-0.074 -0.002]
+    before front           0.320 [0.218 0.444]
+    core core              0.018 [0.003 0.040]
+    core core exc          -0.059 [-0.081 -0.021]
+    core front             0.320 [0.219 0.444]
+    core retained          0.572 [0.092 1.464]
+    core+back core         0.018 [0.005 0.039]
+    core+back core exc     -0.058 [-0.084 -0.013]
+    core+back front        0.320 [0.218 0.445]
+    core+back retained     0.536 [0.149 1.102]
+
+  units2, core plant   MI front-core 0.124 [0.073 0.160]
+    before core            0.255 [0.183 0.420]
+    before core exc        0.179 [0.124 0.323]
+    before front           0.004 [-0.006 0.034]
+    core core              0.007 [-0.004 0.015]
+    core core exc          -0.000 [-0.006 0.007]
+    core front             0.004 [-0.007 0.034]
+    core retained          0.025 [-0.016 0.069]
+    core+back core         0.005 [0.000 0.018]
+    core+back core exc     0.000 [-0.007 0.010]
+    core+back front        0.004 [-0.006 0.034]
+    core+back retained     0.018 [0.000 0.084]
+  [545 s]
+
+==============================================================================================================
+CHECKS AND VERDICT
+  K1r frame plant: frame exc +0.0606, core exc -0.0080  -> pass
+  K2r core plant: core exc +0.1852, frame exc +0.0001  -> FAIL
+  K3r base: whole +0.0189, frame +0.0158, core +0.0180  -> pass
+  K4' page null, every hand and part of both splits  -> pass
+  location (ramstav, excess over the page null): hand 1 frame exc +0.0331 core exc +0.0509  hand 2 frame exc +0.0196 core exc +0.0462  hand 3 frame exc +0.0553 core exc +0.0172  -> both  (checks failed: no verdict)
+
+  ramstav: K5 frame + dependent core keeps (0.936 / 0.905)  -> pass;  K6 core plant loses (0.068 / 0.075)  -> pass;  K8 dependence (hands 0.174)  -> pass
+  ramstav hand 1: retained 0.320 (core+back 0.223)  -> the page sets the core
+  ramstav hand 2: retained 0.209 (core+back 0.227)  -> the page sets the core
+  ramstav hand 3: retained 0.180 (core+back 0.168)  -> the page sets the core
+
+  units2: K5 frame + dependent core keeps (0.572 / 0.536)  -> FAIL;  K6 core plant loses (0.025 / 0.018)  -> pass;  K8 dependence (hands 0.243)  -> pass
+  units2 hand 1: retained 0.462 (core+back 0.405)  -> mixed (echo part 0.46)  (checks failed: no verdict)
+  units2 hand 2: retained 0.609 (core+back 0.565)  -> mixed (echo part 0.61)  (checks failed: no verdict)
+  units2 hand 3: retained 0.414 (core+back 0.358)  -> mixed (echo part 0.41)  (checks failed: no verdict)
+
+[done in 545 s]

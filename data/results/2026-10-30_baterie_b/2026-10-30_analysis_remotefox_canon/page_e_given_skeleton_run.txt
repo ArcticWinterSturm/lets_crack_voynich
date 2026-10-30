@@ -1,0 +1,140 @@
+battery: page_e_given_skeleton, transcription remotefox, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 20:08:31 UTC
+Setting or the page's vocabulary: does the page tell the number of e at the gallows beyond the word the e sit in?
+
+reading: box.sources, transcription remotefox, alphabet canon (sha256 61acb5910ca0), paragraph text, MDL reading per type; hands 1, 2, 3, first 10000 tokens each
+
+Prediction (written before the run; gallows_e_setting's numbers known, nothing of this measure):
+  voynich-24   hands 2 and 3 above the null (z >= 3) but a fraction of plant (ii); hand 1 weak or none; k/t given the
+               word lower on the page than the number of e. None in every hand -> the number of e is vocabulary.
+  mine         hands 2 and 3 z >= 3, normed excess 0.01 to 0.05 (10 to 40 % of plant (ii) at 0.5); hand 1 z under 3
+               or just above; k/t normed excess below the number of e's in every hand; agreement across words
+               positive in hands 2 and 3 (r 0.1 to 0.3, z >= 3), so a setting rather than a vocabulary of types.
+               Words without e with >= 2 numbers: about a quarter of the types, more than half the tokens.
+Checks (pass rules, fixed before the run; medians over the Latin texts, variable e):
+  K1 (ii) per page 0.5: z >= 3.   K2 (iii) per word 0.5 (negative): z < 2.   K3 (iv) per paragraph 0.5: z >= 3.
+  K4 agreement across words: (ii) 0.5 z >= 3, (iii) 0.5 z < 2.
+  Done wrong when K2 gives an excess or K1 none.
+Verdict rules (fixed before the run, only on passed checks), per hand, variable e:
+  z >= 3: the page tells the number of e beyond the word (setting, or a vocabulary of whole types; the agreement
+  across words tells which: z >= 3 a setting of the page); z < 3: no page beyond the word. None in every hand: the
+  number of e is the page's vocabulary.
+Changes of the tool after looking at the manuscript (one test run, every 12th Latin text):
+  1. The agreement of the halves has little power in hands 2 and 3 (r 0.49 / 0.58, z 2.3 / 2.1: few pages with
+     >= 3 tokens in both halves, the null's sd about 0.2). Added beside it (the rule of the header stays on the
+     halves): the cross-word correlation, the mean product of the shifts (value - its word's mean) of two tokens of
+     the same page with different words without e, over the mean square shift, on every token; the same null. It
+     asks the same question (do different words of a page shift alike?) with all pairs.
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+
+==============================================================================================================
+MANUSCRIPT: I(variable; page | word without it), null: pages permuted inside every word without it (20 draws)
+  text              types  kept  share  tokens  kept  share  H|word  I real    null      sd   excess      z  normed  agree r   null      z  cross r    null      z
+  hand 1, e          1032   238  0.231    4532  3544  0.782   1.519  1.1173  1.0931  0.0085  +0.0242   +2.8  0.0159   +0.416 +0.007   +4.9  +0.0439 +0.0008   +9.3
+  hand 2, e           890   159  0.179    4977  3308  0.665   1.290  0.6282  0.5904  0.0095  +0.0378   +4.0  0.0293   +0.492 +0.015   +3.4  +0.0298 +0.0002  +12.1
+  hand 3, e          1218   254  0.209    5513  4047  0.734   1.265  0.6409  0.5953  0.0092  +0.0456   +4.9  0.0360   +0.586 -0.013   +3.8  +0.0296 +0.0005  +10.8
+  hand 1, k/t        1006   248  0.247    4068  3160  0.777   0.931  0.7125  0.6899  0.0076  +0.0227   +3.0  0.0243   +0.478 -0.032   +5.8  +0.0829 -0.0015  +17.5
+  hand 2, k/t         777   186  0.239    4531  3697  0.816   0.789  0.3850  0.3663  0.0087  +0.0187   +2.1  0.0237   +0.610 +0.038   +5.7  +0.0393 +0.0011  +19.2
+  hand 3, k/t        1097   220  0.201    4893  3621  0.740   0.841  0.3634  0.3467  0.0096  +0.0167   +1.7  0.0198   +0.365 -0.086   +2.6  +0.0180 -0.0004  +14.3
+  [11 s]
+
+==============================================================================================================
+EXAMPLES in the wheel alphabet: the same word without e on the page with the most e and the page with the fewest
+
+  hand 1
+    [t]y            244 tokens, e 0:12 1:7 2:129 3:51 4:45; 43 pages with >= 3
+      f87r    mean e 3.50: [eeet]y x1  [eetee]y x1  [eeetee]y x1  [teee]y x1
+      f14v    mean e 1.60: [tee]y x2  [t]y x2  [eetee]y x1
+    [k]y            213 tokens, e 0:17 1:6 2:79 3:53 4:58; 33 pages with >= 3
+      f17v    mean e 3.60: [eekee]y x2  [kee]y x1  [eeekee]y x1  [eeeek]y x1
+      f21r    mean e 0.67: [k]y x2  [kee]y x1
+    qo[k]y          149 tokens, e 0:29 1:13 2:84 3:22 4:1; 16 pages with >= 3
+      f54v    mean e 2.33: qo[kee]y x2  qo[keee]y x1
+      f52r    mean e 0.67: qo[k]y x2  qo[kee]y x1
+    o[k]y           119 tokens, e 0:40 1:9 2:45 3:24 4:1; 13 pages with >= 3
+      f99v    mean e 3.00: o[keee]y x3
+      f22r    mean e 0.67: o[k]y x2  o[kee]y x1
+
+  hand 2
+    qo[k]dy         412 tokens, e 0:2 1:199 2:197 3:11 4:3; 31 pages with >= 3
+      f86v6   mean e 2.00: qo[kee]dy x5
+      f26v    mean e 1.00: qo[ke]dy x3
+    qo[k]y          240 tokens, e 0:69 1:47 2:107 3:15 4:2; 23 pages with >= 3
+      f82r    mean e 1.87: qo[kee]y x9  qo[keee]y x3  qo[k]y x2  qo[ke]y x1
+      f81v    mean e 0.50: qo[k]y x4  qo[kee]y x1  qo[ke]y x1
+    [k]y            197 tokens, e 0:4 1:2 2:19 3:33 4:139; 32 pages with >= 3
+      f50v    mean e 4.00: [eekee]y x3  [eeekee]y x2
+      f75v    mean e 2.50: [eekee]y x2  [kee]y x2  [k]y x1  [ke]y x1  [keee]y x1  [eeekee]y x1
+    o[k]dy          137 tokens, e 1:64 2:62 3:11; 18 pages with >= 3
+      f31v    mean e 2.00: o[ke]dy x1  o[keee]dy x1  o[kee]dy x1
+      f84r    mean e 1.25: o[ke]dy x6  o[kee]dy x2
+
+  hand 3
+    qo[k]y          286 tokens, e 0:32 1:36 2:171 3:37 4:10; 19 pages with >= 3
+      f104v   mean e 2.35: qo[kee]y x9  qo[keeee]y x3  qo[keee]y x3  qo[ek]y x1  qo[k]y x1
+      f95r1   mean e 0.00: qo[k]y x3
+    qo[k]dy         222 tokens, e 0:1 1:55 2:139 3:23 4:4; 19 pages with >= 3
+      f114r   mean e 2.50: qo[kee]dy x2  qo[keee]dy x2
+      f105r   mean e 1.44: qo[ke]dy x4  qo[kee]dy x3  qo[k]dy x1  qo[keee]dy x1
+    o[k]y           161 tokens, e 0:12 1:18 2:93 3:30 4:8; 17 pages with >= 3
+      f104v   mean e 3.00: o[keee]y x3  o[keeee]y x2  o[kee]y x2
+      f106r   mean e 1.33: o[kee]y x2  o[k]y x1
+    [k]y            150 tokens, e 0:7 1:4 2:24 3:24 4:91; 21 pages with >= 3
+      f95r2   mean e 4.00: [eekee]y x2  [eeekee]y x1
+      f105v   mean e 2.25: [eekee]y x1  [k]y x1  [keee]y x1  [kee]y x1
+
+==============================================================================================================
+CHECKS: Latin, 25 texts, shape of hand 2, e in the core set per page / word / paragraph in a share (0.5, 0.2) of the words with a high sign; variable e
+/home/bystrousak/.cache/voynich_worktrees/baterieB/scripts/analysis/stranka/page_e_given_skeleton.py:274: RuntimeWarning: Mean of empty slice
+  amean, asd = float(np.nanmean(agrees)), float(np.nanstd(agrees, ddof=1))
+/home/bystrousak/voynich_venv/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py:1997: RuntimeWarning: Degrees of freedom <= 0 for slice.
+  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/bystrousak/.cache/voynich_worktrees/baterieB/scripts/analysis/stranka/page_e_given_skeleton.py:275: RuntimeWarning: Mean of empty slice
+  cmean, csd = float(np.nanmean(crosses)), float(np.nanstd(crosses, ddof=1))
+  1/25 latin_aegidius_corboliensis_medicaminum  [15 s]
+  2/25 latin_alphita  [18 s]
+  3/25 latin_bacon_secretum_secretorum  [21 s]
+  4/25 latin_baldo_novus_esopus  [25 s]
+  5/25 latin_bernard_gordon_de_crisi  [27 s]
+  6/25 latin_carpini_historia_mongalorum  [33 s]
+  7/25 latin_de_bury_philobiblon  [37 s]
+  8/25 latin_de_mirabilibus_mundi  [41 s]
+  9/25 latin_gesta_romanorum  [47 s]
+  10/25 latin_herbarium_egerton747  [56 s]
+  11/25 latin_kalila_et_dimna  [62 s]
+  12/25 latin_kempis_imitatio_christi  [67 s]
+  13/25 latin_legenda_aurea  [72 s]
+  14/25 latin_libellus_de_ingenio_bonae_nativitatis  [76 s]
+  15/25 latin_macer_floridus  [82 s]
+  16/25 latin_michael_scot_liber_introductorius  [89 s]
+  17/25 latin_oresme_de_monetis  [97 s]
+  18/25 latin_petrarch_contra_medicum  [102 s]
+  19/25 latin_platearius_practica  [108 s]
+  20/25 latin_poggio_facetiae  [111 s]
+  21/25 latin_septem_sapientum  [116 s]
+  22/25 latin_torrella_imaginibus_astrologicis  [119 s]
+  23/25 latin_trotula  [125 s]
+  24/25 latin_vita_caroli_iv  [133 s]
+  25/25 latin_viterbo_de_balneis  [137 s]
+  median [min max] over the texts
+  candidate                      kept_tokens                  excess                       z                  normed                   agree                 agree_z                   cross                 cross_z
+  0 base                  20.000 [0.000 519]    0.009 [-0.057 0.114]    0.596 [-0.957 2.409]    0.021 [-0.119 0.175]   -0.003 [-0.428 0.297]    0.319 [-1.055 1.053]    0.028 [-2.202 0.533]    0.235 [-2.158 2.494]
+  (ii) page 0.5             2737 [1092 4696]     0.119 [0.070 0.205]   11.817 [8.164 36.692]     0.102 [0.058 0.163]     0.918 [0.799 0.952]    6.705 [4.944 10.533]     0.293 [0.190 0.466]     92.781 [23.175 185]
+  (iii) word 0.5            2774 [1182 4725]   -0.003 [-0.013 0.009]   -0.402 [-1.664 1.704]   -0.002 [-0.011 0.008]   -0.046 [-0.255 0.346]   -0.321 [-2.934 2.660]   -0.001 [-0.009 0.004]   -0.300 [-1.767 2.265]
+  (iv) paragraph 0.5        2792 [1179 4698]     0.050 [0.015 0.097]    5.571 [1.673 16.670]     0.041 [0.013 0.076]     0.753 [0.475 0.928]     5.971 [3.498 8.530]     0.085 [0.034 0.149]   26.777 [3.435 91.303]
+  (ii) page 0.2              1853 [773 3523]    0.030 [-0.001 0.062]    3.231 [-0.079 9.305]    0.037 [-0.001 0.087]     0.743 [0.497 0.853]    5.511 [2.654 14.324]     0.120 [0.059 0.213]  26.937 [10.086 66.270]
+  (iii) word 0.2             1953 [720 3709]   -0.001 [-0.013 0.013]   -0.046 [-2.544 1.753]   -0.001 [-0.017 0.020]    0.001 [-0.279 0.325]    0.023 [-1.554 1.966]   -0.001 [-0.015 0.018]   -0.319 [-1.942 1.625]
+  (iv) paragraph 0.2         1927 [803 3605]    0.009 [-0.011 0.036]    1.489 [-1.132 5.317]    0.011 [-0.015 0.051]     0.566 [0.140 0.773]     4.315 [0.870 7.014]     0.041 [0.008 0.078]   10.754 [0.873 23.055]
+  [137 s]
+
+==============================================================================================================
+CHECKS AND VERDICT
+  K1 (ii) per page: z +11.8  -> pass
+  K2 (iii) per word: z -0.4  -> pass
+  K3 (iv) per paragraph: z +5.6  -> pass
+  K4 agreement across words: (ii) z +6.7, (iii) z -0.3  -> pass
+  (added after the test run, no rule) cross-word correlation: (ii) +0.2929 z +92.8, (iii) -0.0007 z -0.3, (iv) +0.0853 z +26.8
+  hand 1: excess +0.0242 bits (z +2.8), normed 0.0159 = 0.16 of plant (ii) 0.5; agreement r +0.416 (z +4.9), cross-word +0.0439 (z +9.3); k/t normed 0.0243 (z +3.0), cross-word +0.0829 (z +17.5)  -> no page beyond the word
+  hand 2: excess +0.0378 bits (z +4.0), normed 0.0293 = 0.29 of plant (ii) 0.5; agreement r +0.492 (z +3.4), cross-word +0.0298 (z +12.1); k/t normed 0.0237 (z +2.1), cross-word +0.0393 (z +19.2)  -> the page tells the number of e beyond the word: a setting of the page
+  hand 3: excess +0.0456 bits (z +4.9), normed 0.0360 = 0.35 of plant (ii) 0.5; agreement r +0.586 (z +3.8), cross-word +0.0296 (z +10.8); k/t normed 0.0198 (z +1.7), cross-word +0.0180 (z +14.3)  -> the page tells the number of e beyond the word: a setting of the page
+
+[done in 137 s]

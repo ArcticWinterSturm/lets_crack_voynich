@@ -1,0 +1,145 @@
+battery: page_autocorrelation, transcription remotefox, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 20:15:02 UTC
+Does the page's number of e at the gallows follow the order of the pages (a drift or sections) or is it free per page?
+
+reading: box.sources, transcription remotefox, alphabet canon (sha256 61acb5910ca0), paragraph text, MDL reading per type; hands 1, 2, 3 whole
+
+Prediction (written before the run; page_turn_jump's numbers known, nothing of this measure):
+  voynich-24   falls in every hand.
+  mine         e falls in hand 1 (r(1) 0.2 to 0.4); hands 2 and 3 r(1) 0.2 to 0.5 but the rule decides at most one of
+               them (few pages); bare as e; k/t weaker. No hand flat.
+Power (fixed before the run): the null sd of r(1) is about 1 / sqrt(n - 1): with about 110 / 45 / 31 pages the rule
+  sees r(1) above about 0.29 / 0.45 / 0.55 (3 sd); at L = 16 there are about 94 / 29 / 15 pairs. The exact null sd is
+  printed per hand and feature; the smallest r(1) the rule sees is 3 times it.
+Checks (pass rules, fixed before the run; medians over the Latin texts, variable e, per shape):
+  K1 (ii) free per page: |z(1)| < 2 (flat).   K2 drift: z(1) >= 3 and z(1 - 16) >= 2 (falls).
+  K3 (iii) per word: |z(1)| < 2.   Done wrong when K1 falls or K2 is flat.
+Verdict rules (fixed before the run, only on passed checks of the hand's shape), per hand and feature:
+  falls: z(1) >= 3 and z(1 - 16) >= 2 (a drift or sections: an incremented setting or a habit);
+  correlated, not falling: z(1) >= 3, z(1 - 16) < 2 (sections longer than 16 pages, or a level of the whole hand);
+  flat: |z(1)| < 2 and |z(2)| < 2 (free per page);  else undecided.
+Changes of the tool after looking at the manuscript: none.
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+
+==============================================================================================================
+MANUSCRIPT: autocorrelation of the pages' means over the distance in the order (pages with >= 20 values), null 20 draws
+  text                   pages    r(1)     z    r(2)     z    r(4)     z    r(8)     z   r(16)     z  z(1-16) pairs at 16
+  hand 1, e                110  +0.312  +5.8  +0.094  +1.3  -0.092  -0.9  -0.017  +0.0  -0.049  -0.2     +2.6          94
+  hand 1, bare             110  +0.345  +3.4  +0.175  +2.0  -0.024  -0.0  +0.105  +1.3  +0.070  +0.7     +2.0          94
+  hand 1, k/t              107  +0.375  +4.6  +0.330  +3.4  +0.029  +0.3  +0.188  +2.0  +0.215  +2.3     +1.1          91
+  hand 2, e                 45  +0.377  +2.9  +0.060  +0.6  -0.052  -0.4  -0.054  +0.1  -0.152  -0.5     +2.1          29
+  hand 2, bare              45  +0.448  +3.0  +0.047  +0.3  -0.254  -1.4  -0.260  -2.0  -0.242  -1.2     +2.9          29
+  hand 2, k/t               45  +0.435  +3.2  +0.152  +1.2  -0.142  -1.4  +0.164  +1.8  +0.139  +1.0     +1.2          29
+  hand 3, e                 31  +0.367  +2.2  +0.126  +0.8  +0.130  +0.7  +0.213  +0.9  +0.168  +1.0     +0.9          15
+  hand 3, bare              31  +0.322  +2.0  +0.141  +1.0  +0.136  +0.8  +0.165  +1.0  -0.137  -0.0     +1.1          15
+  hand 3, k/t               31  +0.028  +0.5  +0.278  +1.4  +0.279  +2.1  -0.190  -1.0  +0.167  +0.6     -0.4          15
+  hand 1 1/25 latin_aegidius_corboliensis_medicaminum  [8 s]
+  hand 1 2/25 latin_alphita  [8 s]
+  hand 1 3/25 latin_bacon_secretum_secretorum  [9 s]
+  hand 1 4/25 latin_baldo_novus_esopus  [9 s]
+  hand 1 5/25 latin_bernard_gordon_de_crisi  [9 s]
+  hand 1 6/25 latin_carpini_historia_mongalorum  [10 s]
+  hand 1 7/25 latin_de_bury_philobiblon  [10 s]
+  hand 1 8/25 latin_de_mirabilibus_mundi  [11 s]
+  hand 1 9/25 latin_gesta_romanorum  [11 s]
+  hand 1 10/25 latin_herbarium_egerton747  [11 s]
+  hand 1 11/25 latin_kalila_et_dimna  [12 s]
+  hand 1 12/25 latin_kempis_imitatio_christi  [12 s]
+  hand 1 13/25 latin_legenda_aurea  [12 s]
+  hand 1 14/25 latin_libellus_de_ingenio_bonae_nativitatis  [13 s]
+  hand 1 15/25 latin_macer_floridus  [13 s]
+  hand 1 16/25 latin_michael_scot_liber_introductorius  [14 s]
+  hand 1 17/25 latin_oresme_de_monetis  [14 s]
+  hand 1 18/25 latin_petrarch_contra_medicum  [14 s]
+  hand 1 19/25 latin_platearius_practica  [15 s]
+  hand 1 20/25 latin_poggio_facetiae  [15 s]
+  hand 1 21/25 latin_septem_sapientum  [15 s]
+  hand 1 22/25 latin_torrella_imaginibus_astrologicis  [16 s]
+  hand 1 23/25 latin_trotula  [16 s]
+  hand 1 24/25 latin_vita_caroli_iv  [17 s]
+  hand 1 25/25 latin_viterbo_de_balneis  [17 s]
+  hand 2 1/25 latin_aegidius_corboliensis_medicaminum  [17 s]
+  hand 2 2/25 latin_alphita  [18 s]
+  hand 2 3/25 latin_bacon_secretum_secretorum  [18 s]
+  hand 2 4/25 latin_baldo_novus_esopus  [18 s]
+  hand 2 5/25 latin_bernard_gordon_de_crisi  [19 s]
+  hand 2 6/25 latin_carpini_historia_mongalorum  [19 s]
+  hand 2 7/25 latin_de_bury_philobiblon  [20 s]
+  hand 2 8/25 latin_de_mirabilibus_mundi  [20 s]
+  hand 2 9/25 latin_gesta_romanorum  [20 s]
+  hand 2 10/25 latin_herbarium_egerton747  [21 s]
+  hand 2 11/25 latin_kalila_et_dimna  [21 s]
+  hand 2 12/25 latin_kempis_imitatio_christi  [21 s]
+  hand 2 13/25 latin_legenda_aurea  [22 s]
+  hand 2 14/25 latin_libellus_de_ingenio_bonae_nativitatis  [22 s]
+  hand 2 15/25 latin_macer_floridus  [23 s]
+  hand 2 16/25 latin_michael_scot_liber_introductorius  [23 s]
+  hand 2 17/25 latin_oresme_de_monetis  [23 s]
+  hand 2 18/25 latin_petrarch_contra_medicum  [24 s]
+  hand 2 19/25 latin_platearius_practica  [24 s]
+  hand 2 20/25 latin_poggio_facetiae  [24 s]
+  hand 2 21/25 latin_septem_sapientum  [25 s]
+  hand 2 22/25 latin_torrella_imaginibus_astrologicis  [25 s]
+/home/bystrousak/.cache/voynich_worktrees/baterieB/scripts/analysis/stranka/page_autocorrelation.py:227: RuntimeWarning: Mean of empty slice
+  d = m - m.mean()
+/home/bystrousak/voynich_venv/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/bystrousak/.cache/voynich_worktrees/baterieB/scripts/analysis/stranka/page_autocorrelation.py:228: RuntimeWarning: Mean of empty slice
+  var = float((d**2).mean())
+  hand 2 23/25 latin_trotula  [25 s]
+  hand 2 24/25 latin_vita_caroli_iv  [26 s]
+  hand 2 25/25 latin_viterbo_de_balneis  [26 s]
+  hand 3 1/25 latin_aegidius_corboliensis_medicaminum  [26 s]
+  hand 3 2/25 latin_alphita  [27 s]
+  hand 3 3/25 latin_bacon_secretum_secretorum  [27 s]
+  hand 3 4/25 latin_baldo_novus_esopus  [28 s]
+  hand 3 5/25 latin_bernard_gordon_de_crisi  [28 s]
+  hand 3 6/25 latin_carpini_historia_mongalorum  [28 s]
+  hand 3 7/25 latin_de_bury_philobiblon  [29 s]
+  hand 3 8/25 latin_de_mirabilibus_mundi  [29 s]
+  hand 3 9/25 latin_gesta_romanorum  [29 s]
+  hand 3 10/25 latin_herbarium_egerton747  [30 s]
+  hand 3 11/25 latin_kalila_et_dimna  [30 s]
+  hand 3 12/25 latin_kempis_imitatio_christi  [31 s]
+  hand 3 13/25 latin_legenda_aurea  [31 s]
+  hand 3 14/25 latin_libellus_de_ingenio_bonae_nativitatis  [31 s]
+  hand 3 15/25 latin_macer_floridus  [32 s]
+  hand 3 16/25 latin_michael_scot_liber_introductorius  [32 s]
+  hand 3 17/25 latin_oresme_de_monetis  [32 s]
+  hand 3 18/25 latin_petrarch_contra_medicum  [33 s]
+  hand 3 19/25 latin_platearius_practica  [33 s]
+  hand 3 20/25 latin_poggio_facetiae  [34 s]
+  hand 3 21/25 latin_septem_sapientum  [34 s]
+  hand 3 22/25 latin_torrella_imaginibus_astrologicis  [34 s]
+  hand 3 23/25 latin_trotula  [35 s]
+  hand 3 24/25 latin_vita_caroli_iv  [35 s]
+  hand 3 25/25 latin_viterbo_de_balneis  [35 s]
+
+==============================================================================================================
+CHECKS: Latin, 25 texts per shape, share 0.5, variable e; median over the texts
+  text                   pages    r(1)     z    r(2)     z    r(4)     z    r(8)     z   r(16)     z  z(1-16) pairs at 16
+  hand 1, (ii) page        109  +0.014  +0.2  +0.025  +0.7  +0.016  +0.2  -0.016  +0.1  -0.005  -0.0     +0.5          93
+  hand 1, drift            109  +0.829  +7.9  +0.777  +7.8  +0.652  +6.7  +0.487  +4.2  +0.171  +1.7     +3.7          93
+  hand 1, (iii) word       109  -0.035  -0.3  -0.047  -0.3  +0.003  +0.2  +0.015  +0.4  -0.036  -0.3     +0.1          93
+  hand 2, (ii) page         44  +0.025  +0.4  +0.051  +0.5  -0.003  +0.2  -0.067  -0.2  -0.013  -0.0     +0.1          28
+  hand 2, drift             44  +0.768  +5.6  +0.590  +4.1  +0.344  +2.4  +0.085  +0.8  -0.221  -0.9     +4.1          28
+  hand 2, (iii) word        44  +0.086  +0.6  -0.051  -0.3  +0.008  +0.1  -0.036  -0.2  -0.038  -0.1     +0.2          28
+  hand 3, (ii) page         28  -0.029  +0.1  -0.016  +0.1  +0.010  +0.2  -0.018  -0.0  -0.066  +0.0     +0.2          12
+  hand 3, drift             28  +0.693  +3.8  +0.490  +2.6  +0.199  +1.2  -0.080  -0.2  -0.637  -1.9     +3.4          12
+  hand 3, (iii) word        28  -0.076  -0.3  +0.026  +0.2  -0.071  -0.2  -0.101  -0.3  -0.083  -0.0     -0.0          12
+
+==============================================================================================================
+CHECKS AND VERDICT
+  shape of hand 1: K1 (ii) z(1) +0.2 -> pass;  K2 drift z(1) +7.9, z(1 - 16) +3.7 -> pass;  K3 (iii) z(1) -0.3 -> pass
+  shape of hand 2: K1 (ii) z(1) +0.4 -> pass;  K2 drift z(1) +5.6, z(1 - 16) +4.1 -> pass;  K3 (iii) z(1) +0.6 -> pass
+  shape of hand 3: K1 (ii) z(1) +0.1 -> pass;  K2 drift z(1) +3.8, z(1 - 16) +3.4 -> pass;  K3 (iii) z(1) -0.3 -> pass
+  hand 1, e: 110 pages, r(1) +0.312 (z +5.8, the rule sees r(1) >= 0.17), r(16) -0.049, z(1 - 16) +2.6  -> falls (a drift or sections)
+  hand 1, bare: 110 pages, r(1) +0.345 (z +3.4, the rule sees r(1) >= 0.32), r(16) +0.070, z(1 - 16) +2.0  -> falls (a drift or sections)
+  hand 1, k/t: 107 pages, r(1) +0.375 (z +4.6, the rule sees r(1) >= 0.25), r(16) +0.215, z(1 - 16) +1.1  -> correlated, not falling within 16 pages
+  hand 2, e: 45 pages, r(1) +0.377 (z +2.9, the rule sees r(1) >= 0.41), r(16) -0.152, z(1 - 16) +2.1  -> undecided
+  hand 2, bare: 45 pages, r(1) +0.448 (z +3.0, the rule sees r(1) >= 0.53), r(16) -0.242, z(1 - 16) +2.9  -> falls (a drift or sections)
+  hand 2, k/t: 45 pages, r(1) +0.435 (z +3.2, the rule sees r(1) >= 0.44), r(16) +0.139, z(1 - 16) +1.2  -> correlated, not falling within 16 pages
+  hand 3, e: 31 pages, r(1) +0.367 (z +2.2, the rule sees r(1) >= 0.60), r(16) +0.168, z(1 - 16) +0.9  -> undecided
+  hand 3, bare: 31 pages, r(1) +0.322 (z +2.0, the rule sees r(1) >= 0.48), r(16) -0.137, z(1 - 16) +1.1  -> undecided
+  hand 3, k/t: 31 pages, r(1) +0.028 (z +0.5, the rule sees r(1) >= 0.48), r(16) +0.167, z(1 - 16) -0.4  -> flat (free per page)
+
+[done in 35 s]
