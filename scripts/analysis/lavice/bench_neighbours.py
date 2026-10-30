@@ -199,7 +199,7 @@ def statistics_of(high: list[Occurrence], plume: list[Occurrence]) -> dict[str, 
 def dealt(items: list[Occurrence], rng: random.Random) -> list[Occurrence]:
     """The bench flags dealt anew among the occurrences of the same sign (counts kept)."""
     out = list(items)
-    for sign in {o.sign for o in items}:
+    for sign in sorted({o.sign for o in items}):
         at = [k for k, o in enumerate(items) if o.sign == sign]
         flags = [items[k].benched for k in at]
         rng.shuffle(flags)
