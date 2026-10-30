@@ -26,7 +26,10 @@ Round      every POLL_SECONDS: (1) children that ended: a finished checkpoint in
 Store      the job's status and checkpoint go into the store, not onto the disk (RemoteFox 14 Oct); a job of this
            machine the store lists with a live pid takes a slot even outside this runner, and a job that finds
            another live holder named in the store's in-flight record gives up (exit 3). The job's name (checkpoint,
-           output) is derived from its arguments as lamac.py does.
+           output) is derived from its arguments (job_name, as the job's own piece_suffix in box.job).
+Scripts    a job line starts with a prefix of SCRIPTS (`geo_readback3: …`), which names the script under scripts/; a
+           line with no known prefix is no job: into the DLQ at once, never run (no default script since phase 1b
+           of the refactor, 30 Oct 2026: the old default lamac.py and the families of the other prefixes are archived).
 Stop       every machine runs exactly one runner, the unit voynich-lamac-queue, and the unit stays running: the
            pool is operated through the control plane below, ssh is for debugging and bootstrapping (RemoteFox
            15 Oct 2026: "systemd service zůstane běžet, akorát při stopu prostě nic nedělá"). `systemctl stop`
@@ -241,7 +244,7 @@ CODE_DIR = Path(__file__).resolve().parent
 REEXEC_ENV = "VOYNICH_RUNNER_REEXEC"
 # What a call to the store raises when the store or the way to it fails (lamac_api.Api.request turns http.client's errors into ConnectionError).
 API_ERRORS = (urllib.error.URLError, OSError, ValueError)
-SCRIPTS = {"kolo:": "lamac_kolo.py", "slovo:": "lamac_slovo.py", "prstenec3:": "lamac_prstenec3.py", "teorie:": "lamac_teorie.py", "jednotky:": "lamac_jednotky.py", "jadro:": "lamac_jadro.py", "ramstav:": "lamac_ramstav.py", "hruba:": "lamac_hruba.py", "sito:": "lamac_sito.py", "solver:": "lamac_solver.py", "f66r_stateful:": "lamac_f66r.py", "sito_stateful:": "sito_stateful.py", "seam_constraints:": "seam_constraints.py", "kostra_p1:": "kostra_fingerprints.py", "kostra_p2:": "kostra_unwind.py", "kostra_p2v4:": "kostra_sieve.py", "kostra_p3:": "kostra_alphabet.py", "kostra_p4:": "kostra_inscription.py", "kostra_p4v:": "kostra_inscription_variants.py", "kostra_p4s:": "kostra_inscription_subst.py", "kostra_p4c:": "kostra_inscription_subst.py", "kostra_p5:": "kostra_anneal.py", "solverkolo:": "solver_kolo.py", "solvermotion:": "solver_kolo_motion.py", "verdict:": "lamac_verdict.py", "sieve_pool:": "sieve_pool.py", "survread:": "sieve_survivor_read.py", "survdl:": "sieve_survivor_read.py", "geo_readback:": "geo_readback.py", "geo_readback2:": "geo_readback2.py", "geo_readback3:": "geo_readback3.py", "label_readback:": "label_readback.py", "wheel_vm_power:": "wheel_vm_power.py"}
+SCRIPTS = {"geo_readback:": "geo_readback.py", "geo_readback2:": "geo_readback2.py", "geo_readback3:": "geo_readback3.py", "label_readback:": "label_readback.py", "wheel_vm_power:": "wheel_vm_power.py"}
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))
 # lamac_sito.MEASURE_MARK, not imported: the sieve pulls in every measure module (test_lamac_sito checks they agree)
 SIEVE_MEASURE_MARK = "_m3"
@@ -1126,14 +1129,14 @@ class Runner:
         self.failed_at[name] = time.time()
         log(f"{name} killed (SIGKILL, {count} of {KILL_LIMIT}), put back into the queue; not taken here for an hour")
 
-    def reject(self, receipt: str, line: str) -> None:
+    def reject(self, receipt: str, line: str, why: str = "no job in the message") -> None:
         """
-        A message no job can be launched from (no words, or quoting shlex cannot split) into the DLQ, not taken
-        again: on 24 Oct 2026 seventeen such messages in `cpu` took down every runner that reached them.
+        A message no job can be launched from (no words, quoting shlex cannot split, no known prefix) into the DLQ,
+        not taken again: on 24 Oct 2026 seventeen such messages in `cpu` took down every runner that reached them.
         """
-        stored = self.api.dead_letter("unrunnable", line, UNRUNNABLE, f"no job in the message: {line[:200]!r}")
+        stored = self.api.dead_letter("unrunnable", line, UNRUNNABLE, f"{why}: {line[:200]!r}")
         self.api.ack(receipt)
-        log(f"a message with no job in it ({line[:80]!r}), stored in the DLQ as {stored}")
+        log(f"a message with no job in it ({why}; {line[:80]!r}), stored in the DLQ as {stored}")
 
     def defer(self, name: str, r: Running) -> None:
         """A job whose lower floor is missing: back into the queue after DEFER_SECONDS, into the DLQ after DEFER_LIMIT deferrals."""
@@ -1344,6 +1347,10 @@ class Runner:
                 took_any = True
                 if job is None:
                     self.reject(receipt, line)
+                    unsettled = None
+                    continue
+                if not job.is_try and job.args[0] not in SCRIPTS:
+                    self.reject(receipt, line, f"no script for {job.args[0]!r}: a job line starts with one of {', '.join(SCRIPTS)}")
                     unsettled = None
                     continue
                 if job.is_try and not job.may_run_on(self.api.host):
@@ -1840,9 +1847,8 @@ def launch(job: Job, python: str) -> subprocess.Popen:
     out = open(pool_outputs.run_file(job.name), "a")
     err = open(pool_outputs.err_file(job.name), "w")
     env = job_env("../scripts")
-    script = "../scripts/" + SCRIPTS.get(job.args[0], "lamac.py")
-    args = job.args[1:] if job.args[0] in SCRIPTS else job.args
-    return subprocess.Popen([python, script, *args, "--checkpoint", f"checkpoints/{job.name}.json"], stdout=out, stderr=err, env=env, preexec_fn=prefer_for_oom_kill)
+    script = "../scripts/" + SCRIPTS[job.args[0]]
+    return subprocess.Popen([python, script, *job.args[1:], "--checkpoint", f"checkpoints/{job.name}.json"], stdout=out, stderr=err, env=env, preexec_fn=prefer_for_oom_kill)
 
 
 def job_env(pythonpath: str) -> dict[str, str]:

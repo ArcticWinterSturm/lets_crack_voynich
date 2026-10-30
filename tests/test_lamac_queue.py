@@ -25,12 +25,37 @@ import lamac_queue as queue
 from lamac_queue import Runner
 
 
+ARCHIVED_FAMILIES = ("jadro:", "sito:", "teorie:", "hruba:", "kostra_p1:", "kostra_p2:", "kostra_p3:")
+
+
+@pytest.fixture(autouse=True)
+def archived_prefixes_as_data(monkeypatch):
+    """
+    The runner's mechanics are tested on job lines of families archived in phase 1b of the refactor (their names,
+    topics and memory); the runner itself launches only the prefixes of SCRIPTS, so these tests register them.
+    """
+    for prefix in ARCHIVED_FAMILIES:
+        monkeypatch.setitem(queue.SCRIPTS, prefix, f"{prefix.rstrip(':')}_archived.py")
+
+
+def test_a_line_without_a_known_prefix_goes_to_the_dlq_and_is_never_launched(data_dir):
+    api = FakeApi()
+    api.add("verdict: --job verdict_A_page_latin_00 --lang latin")
+    api.add("--variant states64 --lang latin")
+    api.add("jadro: --unit letter --lang ofr")
+    r, procs = runner(api, slots=3)
+    r.round()
+    assert [d["code"] for d in api.dlq] == [queue.UNRUNNABLE, queue.UNRUNNABLE]
+    assert all("no script for" in d["traceback"] for d in api.dlq)
+    assert [j.name for j, _ in procs] == ["jadro_letter_ofr"]
+
+
 def test_job_name_families():
     assert queue.job_name(["teorie:", "--open", "2", "--out", "13", "--state", "pageline", "--lang", "ofr", "--sample", "6"]) == "teorie_o2_v13_pageline_s6_ofr"
     assert queue.job_name(["hruba:", "--shard", "3", "--shards", "8", "--lang", "italianmed"]) == "hruba_3of8_italianmed"
     assert queue.job_name(["jadro:", "--unit", "syllable", "--lang", "ofr"]) == "jadro_syllable_ofr"
     assert queue.job_name(["verdict:", "--test", "read", "--program", "k3 prev whole + next next proj_above", "--job", "verdict_A_page_latin_00", "--lang", "latin"]) == "verdict_A_page_latin_00"
-    assert queue.SCRIPTS["verdict:"] == "lamac_verdict.py"
+    assert "verdict:" not in queue.SCRIPTS
     assert queue.job_name(["--variant", "states64", "--lang", "latin", "--part", "kontrola"]) == "states64_latin_kontrola"
 
 
@@ -354,10 +379,6 @@ def test_heartbeat_and_machine_record(data_dir):
     assert api.kv["voynich/machine/here"]["running"] == 1 and api.kv["voynich/machine/here"]["slots"] == 2
 
 
-
-
-
-
 def finish_locally(data_dir, api, state):
     """One job launched, its checkpoint written only onto this disk, the child ended with exit code 0."""
     receipt = api.add("jadro: --unit letter --lang ofr")
@@ -586,20 +607,20 @@ def test_finished_in_the_store_counts(data_dir):
 
 def test_stop_order_signals_the_job_and_is_answered(data_dir):
     api = FakeApi()
-    api.add("--variant states64 --lang ofr")
+    api.add("jadro: --unit states64 --lang ofr")
     r, procs = runner(api, slots=1)
     sent = []
     r.kill = lambda pid, sig: sent.append((pid, sig))
     r.round()
-    api.send_command("here", "stop", "states64_ofr")
+    api.send_command("here", "stop", "jadro_states64_ofr")
     assert r.obey() is None
     assert sent == [(1000, queue.signal.SIGTERM)]
-    assert api.kv["voynich/command_ack/here"]["text"].startswith("SIGTERM sent to states64_ofr")
-    assert "states64_ofr" in r.failed_at
+    assert api.kv["voynich/command_ack/here"]["text"].startswith("SIGTERM sent to jadro_states64_ofr")
+    assert "jadro_states64_ofr" in r.failed_at
     assert "voynich/command/here" not in api.kv
     procs[0][1].returncode = queue.STOPPED
     r.round()
-    assert [line for _, line, _ in api.visible] == ["--variant states64 --lang ofr"]
+    assert [line for _, line, _ in api.visible] == ["jadro: --unit states64 --lang ofr"]
 
 
 def test_stop_order_for_a_job_not_here_is_refused(data_dir):
@@ -613,7 +634,7 @@ def test_stop_order_for_a_job_not_here_is_refused(data_dir):
 def test_restart_order_asks_for_an_exec_and_drain_for_an_exit(data_dir, monkeypatch):
     monkeypatch.setattr(queue, "DRAIN_SECONDS", 0)
     api = FakeApi()
-    api.add("--variant states64 --lang ofr")
+    api.add("jadro: --unit states64 --lang ofr")
     r, procs = runner(api, slots=1)
     r.kill = lambda pid, sig: None
     r.round()
@@ -625,7 +646,7 @@ def test_restart_order_asks_for_an_exec_and_drain_for_an_exit(data_dir, monkeypa
     monkeypatch.setattr(queue.os, "kill", lambda pid, sig: None)
     assert r.obey() == "exit"
     assert r.running == {}
-    assert [line for _, line, _ in api.visible] == ["--variant states64 --lang ofr"]
+    assert [line for _, line, _ in api.visible] == ["jadro: --unit states64 --lang ofr"]
 
 
 def test_order_for_another_machine_is_ignored(data_dir):
@@ -638,7 +659,7 @@ def test_order_for_another_machine_is_ignored(data_dir):
 
 def test_test_topic_is_offered_everywhere_and_taken_first_when_the_priority_says_so(data_dir):
     api = FakeApi()
-    api.add("--variant states64 --lang ofr")
+    api.add("jadro: --unit states64 --lang ofr")
     api.visible.append(("t1", "sito: --plant k2 --shard 0 --shards 1800 --lang ofr --cuts 23", "test"))
     api.prio = {"topics": ["test", "sito", "cpu", "pomalu"], "pomalu": []}
     r, procs = runner(api, slots=1)
@@ -666,15 +687,15 @@ def test_adopted_stranger_is_watched_by_pid(monkeypatch):
 
 def test_adopt_settles_a_job_that_ended_meanwhile(monkeypatch):
     api = FakeApi()
-    api.add("--variant states64 --lang ofr")
+    api.add("jadro: --unit states64 --lang ofr")
     receipt, line = api.take_job("cpu")
-    api.mark_inflight("states64_ofr", receipt, 4242, "t")
+    api.mark_inflight("jadro_states64_ofr", receipt, 4242, "t")
     monkeypatch.setattr(queue.os, "waitpid", lambda pid, flags: (pid, queue.STOPPED << 8))
     r, _ = runner(api, slots=1)
     r.adopt_running()
-    assert "states64_ofr" in r.running
+    assert "jadro_states64_ofr" in r.running
     r.settle_ended()
-    assert r.running == {} and [l for _, l, _ in api.visible] == [line] and "voynich/inflight/states64_ofr" not in api.kv
+    assert r.running == {} and [l for _, l, _ in api.visible] == [line] and "voynich/inflight/jadro_states64_ofr" not in api.kv
 
 
 def test_a_job_of_test_adopted_after_a_re_exec_keeps_its_topic_and_its_line(data_dir, monkeypatch):
@@ -1138,39 +1159,22 @@ def test_job_name_tail_is_the_same_in_the_runner_and_in_the_job():
     assert queue.job_name(["teorie:", "--open", "2", "--out", "1", "--state", "page", "--lang", "ofr", "--sample", "6", "--phase", "kontrola:null0", "--seed", "0"]) == "teorie_o2_v1_page_s6_ofr_kontrola-null0_s0"
 
 
-def test_hruba_status_is_the_shards_progress_not_the_programs(tmp_path, monkeypatch):
-    import argparse
-    import lamac_view
-    import lamac_hruba
-    monkeypatch.setenv("VOYNICH_OFFLINE", "1")
-    args = argparse.Namespace(checkpoint=tmp_path / "hruba_0of4_latin.json", status_dir=tmp_path)
-    records = [{"program": "k1 below sign", "gain": -0.5, "vs_single": -1.2}, {"program": "k2 next whole", "skipped": "málo kusů"}]
-    lamac_hruba.write_status(args, 7000, 27964, "k1 above half1", time.time() - 600, 10, records)
-    text = (tmp_path / "hruba_0of4_latin.txt").read_text()
-    row = lamac_view.Row("hruba_0of4_latin")
-    lamac_view.read_progress(row, text)
-    assert row.phase_text == "hruba 7001/27964 · k1 above half1"
-    assert row.pct == 25.0
-    assert 20000 < row.left < 22000
-    assert "best so far k1 below sign" in text and row.sieve_meaning.startswith("best so far k1 below sign")
-
-
 def test_only_an_unasked_death_or_the_runners_own_stop_cools_a_job_down(data_dir):
     """SIGTERM from outside (drain, deploy) and a process found gone at adoption: back into the queue, taken again
     at once. SIGKILL (the OOM killer): an hour elsewhere."""
     api = FakeApi()
-    api.add("--variant states64 --lang ofr")
-    api.add("--variant states64 --lang latin")
-    api.add("--variant states64 --lang italianmed")
+    api.add("jadro: --unit states64 --lang ofr")
+    api.add("jadro: --unit states64 --lang latin")
+    api.add("jadro: --unit states64 --lang italianmed")
     r, procs = runner(api, slots=3)
     r.round()
     procs[0][1].returncode = -queue.signal.SIGTERM
     procs[1][1].returncode = queue.VANISHED
     procs[2][1].returncode = -queue.signal.SIGKILL
     r.round()
-    assert "states64_ofr" not in r.failed_at
-    assert "states64_latin" not in r.failed_at
-    assert "states64_italianmed" in r.failed_at
+    assert "jadro_states64_ofr" not in r.failed_at
+    assert "jadro_states64_latin" not in r.failed_at
+    assert "jadro_states64_italianmed" in r.failed_at
 
 
 def test_a_job_in_cooldown_does_not_block_the_jobs_behind_it(data_dir):
@@ -2348,15 +2352,15 @@ def crashing_start(api: FakeApi, monkeypatch, error: BaseException) -> list:
 def test_a_round_that_fails_unexpectedly_re_executes_the_runner_and_keeps_the_jobs(data_dir, monkeypatch):
     """The runner's end would let systemd (KillMode=mixed) SIGKILL every job; a re-exec keeps them as its children."""
     api = FakeApi()
-    api.add("--variant states64 --lang ofr")
+    api.add("jadro: --unit states64 --lang ofr")
     receipt, _ = api.take_job("cpu")
-    api.mark_inflight("states64_ofr", receipt, os.getpid(), "t")
+    api.mark_inflight("jadro_states64_ofr", receipt, os.getpid(), "t")
     killed = []
     monkeypatch.setattr(queue.os, "kill", lambda pid, sig: sig and killed.append((pid, sig)))
     monkeypatch.setattr(queue, "breaker_processes", dict)
     execs = crashing_start(api, monkeypatch, KeyError("boom"))
     assert execs == ["1"] and killed == []
-    assert "voynich/inflight/states64_ofr" in api.kv and api.in_flight
+    assert "voynich/inflight/jadro_states64_ofr" in api.kv and api.in_flight
     sent = api.kv[f"voynich/log/{api.host}"]
     assert "runner failed, re-executing it so its jobs go on" in sent and "KeyError: 'boom'" in sent and "restarting:" in sent
 
