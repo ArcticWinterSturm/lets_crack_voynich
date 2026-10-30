@@ -32,6 +32,9 @@ What is merged   nothing beyond the key: the rest of the word as written (e mate
 --k1-04 (the rerun after the look, asked by the controller): A's K1 on "page 0.4" only; the row "page 0.2" stays in
          the table and stays the reference of the power (the limit of strength); B and D as registered.
 
+Changes  30 Oct 2026 (battery, phase 3a): every row, its null and the plants of e_state.controls from their own stream
+         (box.control streams="row"; before, one stream per registration through the hands and replicates in order).
+
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/i_state_mark.py > i_state_mark_run.txt
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/i_state_mark.py --k1-04 > i_state_mark_k1_run.txt
@@ -55,6 +58,7 @@ from box.language.i_tokens import tokens_of
 COST = "light"
 ALPHABET_AWARE = False
 SEED = 2628
+STREAMS_CHANGES = "30 Oct 2026 (battery): every row, its null and the plants of e_state.controls from their own stream (streams=row); before, one stream per registration through the hands and replicates in order."
 K1_04_CHANGES = "K1 moved to the plant 0.4 after the look (the plant of the row calibrated on the dealt text, K1 at 0.2 may be the limit of the plant, not of the measure)."
 
 HANDS = esm.HANDS
@@ -80,15 +84,18 @@ Decision (fixed before the run): "by the page" fits when A holds in >= 2 hands a
 def rules(k1_04: bool = False) -> dict[str, control.Rule]:
     a = replace(esm.page_rule("z >= 3", "excess", e_state.SHOW, ""), prediction=f"(a) number of i | word without it\n{PREDICTION}")
     if k1_04:
-        a = replace(a, checks=tuple(c for c in a.checks if c.name != "K1"), changes=K1_04_CHANGES)
+        a = replace(a, checks=tuple(c for c in a.checks if c.name != "K1"), changes=f"{K1_04_CHANGES}\n{STREAMS_CHANGES}")
+    else:
+        a = replace(a, changes=STREAMS_CHANGES)
     return {
         "A": a,
-        "B": replace(esm.page_rule("cross_z >= 3", "cross_excess", esm.SHOW_CROSS, ""), prediction=f"(b) cross-word correlation of the page\n{PREDICTION}"),
+        "B": replace(esm.page_rule("cross_z >= 3", "cross_excess", esm.SHOW_CROSS, ""), prediction=f"(b) cross-word correlation of the page\n{PREDICTION}", changes=STREAMS_CHANGES),
         "D": replace(
             esm.neighbour_rule(),
             checks=tuple(c for c in esm.neighbour_rule().checks if c.name != "K1"),
             power=control.Power(effect="excess", sd="sd", reference="line 0.8", share=0.5),
             prediction=f"(d) the next word of the family in the line, beyond the page\n{PREDICTION}",
+            changes=STREAMS_CHANGES,
         ),
     }
 
@@ -141,7 +148,7 @@ def measure_all(setting: sources.Sources, k1_04: bool) -> tuple[dict[str, contro
     texts = {f"hand {h}": setting.pages(hands=h) for h in HANDS}
     measures = {"A": e_state.measure, "B": e_state.measure, "D": esm.neighbours}
     tag = " (K1 0.4)" if k1_04 else ""
-    runs = {key: control.Control(f"i_state_mark {key}{tag if key == 'A' else ''}", rule, measures[key], SEED + k, None, __file__, alphabet=setting.alphabet) for k, (key, rule) in enumerate(rules(k1_04).items())}
+    runs = {key: control.Control(f"i_state_mark {key}{tag if key == 'A' else ''}", rule, measures[key], SEED + k, None, __file__, alphabet=setting.alphabet, streams="row") for k, (key, rule) in enumerate(rules(k1_04).items())}
     banner = sources.banner(*texts.values())
     print(runs["A"].header(banner))
     for key in ("B", "D"):

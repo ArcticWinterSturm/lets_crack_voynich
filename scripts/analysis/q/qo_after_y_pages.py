@@ -20,6 +20,8 @@ Control   plant: hand 2 with the words of every second page dealt inside the pag
 Prediction (written before the run) the plant as the control says. Hands 2 and 3: the spread inside the sampling
           null (|z| < 2): the bond is a property of the writing (-y and qo- are the seam's commonest pair) and not of
           the page's setting; hand 1 fewer qo words, the same. f66r: too few pairs for a word.
+Changes   30 Oct 2026 (battery, phase 3a): every row, its null and the plant from their own stream (box.control
+          streams="row"; before, one stream through the rows in their order).
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/q/qo_after_y_pages.py > qo_after_y_pages_run.txt
@@ -47,7 +49,8 @@ RULE = control.Rule(
     checks=(control.Check("plant's spread above sampling", "plant", HOLDS, "every"),),
     power=control.Power(effect="excess", sd="null sd", reference="plant", share=0.25),
     show=("value", "R", "pages", "pairs on y", "null mean", "null sd", "excess", "z"),
-    prediction=__doc__.split("Prediction (written before the run) ")[1].split("\n\nRun from")[0],
+    prediction=__doc__.split("Prediction (written before the run) ")[1].split("\nChanges")[0],
+    changes=__doc__.split("Changes   ")[1].split("\n\nRun from")[0],
 )
 
 
@@ -107,24 +110,30 @@ def run(setting: sources.Sources) -> result.Result:
 
 def measure_all(setting: sources.Sources, draws: int) -> tuple[control.Control, control.Verdict, str]:
     hands = {hand: setting.pages(hands=hand) for hand in HANDS}
-    run = control.Control("qo_after_y_pages", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet)
+    run = control.Control("qo_after_y_pages", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet, streams="row")
     banner = sources.banner(*(text.provenance for text in hands.values()))
     print(run.header(banner))
     pages = {hand: [page_lines(page) for page in text] for hand, text in hands.items()}
     print("\n".join(f"  hand {hand}: {len(found)} pages, {sum(len(lines) for lines in found)} lines" for hand, found in pages.items()))
 
-    plant = [dealt(lines, run.rng) if i % 2 else lines for i, lines in enumerate(pages["2"])]
+    plant_rng = run.stream("plant")
+    plant = [dealt(lines, plant_rng) if i % 2 else lines for i, lines in enumerate(pages["2"])]
     row = run.candidate("plant", "hand 2, the bond gone on every second page", counts_of(plant))
-    run.null(row, (sampled(counts_of(plant), run.rng) for _ in range(draws)), "value")
+    null_rng = run.stream("sampled", row.name)
+    run.null(row, (sampled(counts_of(plant), null_rng) for _ in range(draws)), "value")
     for hand, found in pages.items():
         counts = counts_of(found)
         row = run.manuscript(f"pages | hand {hand}", counts)
-        run.null(row, (sampled(counts, run.rng) for _ in range(draws)), "value")
+        null_rng = run.stream("sampled", row.name)
+        run.null(row, (sampled(counts, null_rng) for _ in range(draws)), "value")
         blocks = blocks_of(counts)
         row = run.manuscript(f"blocks of >= {BLOCK} pairs on y | hand {hand}", blocks, verdict=False)
-        run.null(row, (sampled(blocks, run.rng) for _ in range(draws)), "value")
-        row = run.manuscript(f"the bond gone (words dealt inside pages) | hand {hand}", counts_of([dealt(lines, run.rng) for lines in found]), verdict=False)
-        run.null(row, (sampled(counts_of([dealt(lines, run.rng) for lines in found]), run.rng) for _ in range(draws)), "value")
+        null_rng = run.stream("sampled", row.name)
+        run.null(row, (sampled(blocks, null_rng) for _ in range(draws)), "value")
+        gone_rng = run.stream("bond gone", hand)
+        row = run.manuscript(f"the bond gone (words dealt inside pages) | hand {hand}", counts_of([dealt(lines, gone_rng) for lines in found]), verdict=False)
+        null_rng = run.stream("sampled", row.name)
+        run.null(row, (sampled(counts_of([dealt(lines, null_rng) for lines in found]), null_rng) for _ in range(draws)), "value")
         print(f"  hand {hand} measured", file=sys.stderr, flush=True)
     verdict = run.verdict()
     print(run.report(verdict))

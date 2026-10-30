@@ -22,6 +22,8 @@ Text       the five pages f66r, f49v, f58r, f85r1, f85r2 and hands 1, 2, 3 of th
            default; the battery passes its own), every word the units of its main spelling with every reading of a
            unit as an alternative; k and t apart, p and f apart, no rs hook. Up to 29 Oct through corpus.py with sh
            in nine readings.
+Changes    30 Oct 2026 (battery, phase 3a): every null (kind, cap, text) and the shuffled hand 2 from their own stream
+           (box.control.streams); before, one stream through them in their order.
 Run from data/: PYTHONPATH=../scripts python ../scripts/analysis/kolo/wheel_coverage_bound.py > wheel_coverage_bound_run.txt
 """
 
@@ -34,6 +36,7 @@ import itertools
 import canon_alphabet as canon
 from box import result
 from box import sources
+from box.control import streams
 from collections import Counter
 from dataclasses import dataclass
 from box.sources import ring_table
@@ -84,7 +87,6 @@ def run(setting: sources.Sources) -> result.Result:
 
 def measure_all(setting: sources.Sources) -> dict[str, tuple[float, str, str]]:
     """The whole printout; the numbers the battery reports, by name: (value, unit, Czech label)."""
-    rng = random.Random(SEED)
     found: dict[str, tuple[float, str, str]] = {}
     print(__doc__.strip())
     print()
@@ -92,7 +94,7 @@ def measure_all(setting: sources.Sources) -> dict[str, tuple[float, str, str]]:
 
     items = wheel_items(setting.alphabet)
     texts = manuscript_texts(setting)
-    texts["hand 2, units shuffled in words"] = shuffled_in_words(texts["hand 2"], rng)
+    texts["hand 2, units shuffled in words"] = shuffled_in_words(texts["hand 2"], streams.rng(SEED, "shuffled in words"))
     inventories = inventories_of(items)
 
     print("=" * 110)
@@ -138,6 +140,7 @@ def measure_all(setting: sources.Sources) -> dict[str, tuple[float, str, str]]:
             real = results[label, name]
             for kind in ("dealt", "book words"):
                 nulls = []
+                rng = streams.rng(SEED, kind, label, name)
                 for _ in range(DRAWS):
                     null_items = dealt_items(items, rng) if kind == "dealt" else book_word_items(items, book, rng)
                     nulls.append(cover_text(texts[name], substring_inventory(null_items, label, cap, RINGS)))

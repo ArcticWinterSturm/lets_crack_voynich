@@ -33,4 +33,4 @@ def test_k1_04_moves_a_only_and_keeps_the_power_on_02():
     assert moved["A"].power.reference == "page 0.2"
     assert moved["A"].changes.startswith("K1 moved to the plant 0.4 after the look")
     assert moved["B"] == plain["B"] and moved["D"] == plain["D"]
-    assert plain["A"].changes == "none"
+    assert plain["A"].changes == ism.STREAMS_CHANGES and moved["A"].changes.endswith(ism.STREAMS_CHANGES)

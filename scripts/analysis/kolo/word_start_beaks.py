@@ -18,6 +18,8 @@ Control   none of its own (the plant of word_start_likelihood stands for the mea
 Prediction (written before the run) (iii-a) above ring 1 by 0.2 to 0.5 bits per word (the windows hold ok, da,
           qo, sa, so and drop ring 1's rare starts), but inside the random windows of ring 1 that hold `ok` (|z| < 2);
           (iii-b) near (iii-a), `ot` added; U3 under ring 1.
+Changes   30 Oct 2026 (battery, phase 3a): every row and its null from their own stream (box.control streams="row";
+          before, one stream through the rows in their order).
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/word_start_beaks.py > word_start_beaks_run.txt
@@ -50,7 +52,8 @@ RULE = control.Rule(
     checks=(),
     power=None,
     show=("bits 1", "bits U3", "bits beaks 1", "bits beaks 134", "value", "null mean", "null sd", "excess", "z"),
-    prediction=__doc__.split("Prediction (written before the run) ")[1].split("\n\nRun from")[0],
+    prediction=__doc__.split("Prediction (written before the run) ")[1].split("\nChanges")[0],
+    changes=__doc__.split("Changes   ")[1].split("\n\nRun from")[0],
 )
 
 
@@ -90,7 +93,7 @@ def run(setting: sources.Sources) -> result.Result:
 
 def measure_all(setting: sources.Sources, draws: int) -> tuple[control.Control, control.Verdict, str]:
     hands = {hand: setting.pages(hands=hand) for hand in wsr.HANDS}
-    run = control.Control("word_start_beaks", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet)
+    run = control.Control("word_start_beaks", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet, streams="row")
     banner = sources.banner(*(text.provenance for text in hands.values()))
     print(run.header(banner))
     items = {ring: [item for item in wheel.glyphs(ring) if len(item.units) >= wsr.START] for ring in RINGS}
@@ -107,9 +110,11 @@ def measure_all(setting: sources.Sources, draws: int) -> tuple[control.Control, 
         for label, drop in (("q as a sign", True), ("q as a piece", False)):
             heads = [wsr.head(word, drop) for word in found]
             row = run.manuscript(f"{label}, beaks on ring 1 | hand {hand}", (heads, real, types[hand], "beaks 1"))
-            run.null(row, ((heads, real | {"beaks 1": starts_of(random_items(items[1], run.rng))}, types[hand], "beaks 1") for _ in range(draws)), "value")
+            null_rng = run.stream("random items", row.name)
+            run.null(row, ((heads, real | {"beaks 1": starts_of(random_items(items[1], null_rng))}, types[hand], "beaks 1") for _ in range(draws)), "value")
             row = run.manuscript(f"{label}, beaks on rings 1, 3, 4 | hand {hand}", (heads, real, types[hand], "beaks 134"))
-            run.null(row, ((heads, real | {"beaks 134": starts_of(random_arcs(items, run.rng))}, types[hand], "beaks 134") for _ in range(draws)), "value")
+            null_rng = run.stream("random arcs", row.name)
+            run.null(row, ((heads, real | {"beaks 134": starts_of(random_arcs(items, null_rng))}, types[hand], "beaks 134") for _ in range(draws)), "value")
         print(f"  hand {hand} measured", file=sys.stderr, flush=True)
     verdict = run.verdict()
     print(run.report(verdict))

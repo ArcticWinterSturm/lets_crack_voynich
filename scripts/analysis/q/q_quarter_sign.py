@@ -24,6 +24,8 @@ Prediction (written before the run) the plant as the control says. (a): no diffe
           both letters and units (a step of one place per letter would make 17 the period of the whole text, and
           nobody has seen it); (c): -y 1.7 x as D4 says, z >= 3 in hands 2 and 3; -e under 1.2 x: the letter, not
           the quarter.
+Changes   30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription and alphabet), every
+          row's null from its own stream (box.control streams="row"; before, one stream through the rows in order).
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/q/q_quarter_sign.py > q_quarter_sign_run.txt
@@ -38,9 +40,11 @@ import argparse
 import statistics
 from collections import Counter
 
+from box import result
 from box import control
 from box import sources
 
+COST = "light"
 SEED = 2610
 DRAWS = 200
 HANDS = ("1", "2", "3")
@@ -57,39 +61,90 @@ RULE = control.Rule(
     ),
     power=control.Power(effect="excess", sd="null sd", reference="plant (b) letters", share=0.25),
     show=("value", "n", "null mean", "null sd", "excess", "z"),
-    prediction=__doc__.split("Prediction (written before the run) ")[1].split("\n\nRun from")[0],
+    prediction=__doc__.split("Prediction (written before the run) ")[1].split("\nChanges")[0],
+    changes=__doc__.split("Changes   ")[1].split("\n\nRun from")[0],
 )
 
 Line = list[tuple[str, ...]]
 
 
 def main() -> None:
-    args = parse_args()
-    hands = {hand: sources.pages(hands=hand) for hand in HANDS}
-    run = control.Control("q_quarter_sign", RULE, measure_forward, SEED, None, __file__)
-    print(run.header(sources.banner(*(text.provenance for text in hands.values()))))
+    measure_all(sources.using(), parse_args().draws)
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: (a), (b) in letters and units, (c) per hand as value and z; the plant of (b)."""
+    control_run, verdict, banner = measure_all(setting, DRAWS)
+    rows = {
+        "forward": ("(a) forward after qo, against o", "(a) dopředu po `qo` minus po `o`"),
+        "phase letters": (f"(b) R of q distances mod {PERIOD} in letters", "(b) R vzdáleností `q` mod 17 v písmenech"),
+        "phase units": (f"(b) R of q distances mod {PERIOD} in units", "(b) R vzdáleností `q` mod 17 v jednotkách"),
+        "after y": ("(c) qo- after -y", "(c) `qo-` po `-y`, poměr"),
+        "after e": ("(c) qo- after -e", "(c) `qo-` po `-e`, poměr"),
+        "e against y": ("(c) -e against -y", "(c) `-e` minus `-y`"),
+    }
+    numbers = []
+    for key, (row, label) in rows.items():
+        for hand in HANDS:
+            numbers += [
+                result.Number(f"{key} {hand}", result.row_value(control_run, f"{row} | hand {hand}", "value"), "", f"{label}, ruka {hand}"),
+                result.Number(f"{key} z {hand}", result.row_value(control_run, f"{row} | hand {hand}", "z"), "", f"z, {label}, ruka {hand}"),
+            ]
+
+    def said(key: str, what: str) -> str:
+        return " / ".join(result.czech(result.row_value(control_run, f"{rows[key][0]} | hand {h}", what)) for h in HANDS)
+
+    plant_r, plant_z = result.row_value(control_run, "plant (b) letters", "value"), result.row_value(control_run, "plant (b) letters", "z")
+    passed = result.control_passed(verdict)
+    return result.Result(
+        name="q_quarter_sign",
+        title="Je `q` značka přechodu do další čtvrtiny řady?",
+        question="Píše se `q`, když zobáček přejde z jedné čtvrtiny řady do další?",
+        sentence=f"(a) po `qo` jdou jednotky po řadě dopředu proti `o` o {said('forward', 'value')} (z {said('forward', 'z')}); (b) R vzdáleností mezi `q`-slovy mod 17 v písmenech z {said('phase letters', 'z')}, v jednotkách z {said('phase units', 'z')}; (c) `qo-` po `-y` {said('after y', 'value')}× (z {said('after y', 'z')}), po `-e` {said('after e', 'value')}× (ruce 1 / 2 / 3).",
+        numbers=tuple(numbers),
+        null=f"(a) jednotky po `qo` / `o` zamíchané ve slově, (b) a (c) slova zamíchaná v řádku ({DRAWS} losů)",
+        check=result.Check(passed, f"ruka 2 s `q` vždy po 17 písmenech má mít R ≥ 0,5 a z ≥ 3 (R {result.czech(plant_r)}, z {result.czech(plant_z)})" + (", prošla." if passed else ", neprošla.") + " (a) a (c) zasazený text nemají.", (result.Number("plant R", plant_r, "", "R zasazeného textu"), result.Number("plant z", plant_z, "", "z zasazeného textu"))),
+        verdict=result.from_control(verdict.word),
+        facts=("I232",),
+        reads="první čtení jednotek abecedy kola, text odstavců po rukou",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources, draws: int) -> tuple[control.Control, control.Verdict, str]:
+    hands = {hand: setting.pages(hands=hand) for hand in HANDS}
+    run = control.Control("q_quarter_sign", RULE, measure_forward, SEED, None, __file__, alphabet=setting.alphabet, streams="row")
+    banner = sources.banner(*(text.provenance for text in hands.values()))
+    print(run.header(banner))
     lines = {hand: unit_lines(text) for hand, text in hands.items()}
     print("\n".join(f"  hand {hand}: {len(found)} lines, {sum(len(line) for line in found)} words, {sum(word[0] == 'q' for line in found for word in line)} q words" for hand, found in lines.items()))
 
-    plant = plant_lines(lines["2"], run.rng)
+    plant = plant_lines(lines["2"])
     row = run.candidate("plant (b) letters", "hand 2, q at every 17th letter", (plant, "letters"), measure_phase)
-    run.null(row, ((dealt_lines(plant, run.rng), "letters") for _ in range(args.draws)), "value", measure_phase)
+    null_rng = run.stream("null", row.name)
+    run.null(row, ((dealt_lines(plant, null_rng), "letters") for _ in range(draws)), "value", measure_phase)
     for hand, found in lines.items():
         row = run.manuscript(f"(a) forward after qo, against o | hand {hand}", found)
-        run.null(row, (dealt_units(found, run.rng) for _ in range(args.draws)), "value")
+        null_rng = run.stream("null", row.name)
+        run.null(row, (dealt_units(found, null_rng) for _ in range(draws)), "value")
         for scale in ("letters", "units"):
             row = run.manuscript(f"(b) R of q distances mod {PERIOD} in {scale} | hand {hand}", (found, scale), measure_phase)
-            run.null(row, ((dealt_lines(found, run.rng), scale) for _ in range(args.draws)), "value", measure_phase)
+            null_rng = run.stream("null", row.name)
+            run.null(row, ((dealt_lines(found, null_rng), scale) for _ in range(draws)), "value", measure_phase)
         for label, last in (("-y", ("y",)), ("-e", ("e",)), ("-y or -e", END_OF_QUARTER)):
             row = run.manuscript(f"(c) qo- after {label} | hand {hand}", (found, last), measure_after)
-            run.null(row, ((dealt_lines(found, run.rng), last) for _ in range(args.draws)), "value", measure_after)
+            null_rng = run.stream("null", row.name)
+            run.null(row, ((dealt_lines(found, null_rng), last) for _ in range(draws)), "value", measure_after)
         row = run.manuscript(f"(c) -e against -y | hand {hand}", found, measure_end_against_y)
-        run.null(row, (dealt_lines(found, run.rng) for _ in range(args.draws)), "value", measure_end_against_y)
+        null_rng = run.stream("null", row.name)
+        run.null(row, (dealt_lines(found, null_rng) for _ in range(draws)), "value", measure_end_against_y)
         print(f"  hand {hand} measured", file=sys.stderr, flush=True)
 
-    print(run.report())
+    verdict = run.verdict()
+    print(run.report(verdict))
     for hand, found in lines.items():
         print(for_the_eyes(found, hand))
+    return run, verdict, banner
 
 
 def measure_forward(data, rng) -> dict[str, float]:
@@ -157,7 +212,7 @@ def unit_lines(text: sources.Text) -> list[Line]:
     return [line for line in out if line]
 
 
-def plant_lines(lines: list[Line], rng: random.Random) -> list[Line]:
+def plant_lines(lines: list[Line]) -> list[Line]:
     """Hand 2 with every q dropped and a q put before the word in which the letter count crosses a multiple of 17."""
     out: list[Line] = []
     at = 0

@@ -94,13 +94,19 @@ def line_plant(tokens: list[Token], share: float, rng: random.Random) -> list[To
 
 
 def controls(run: control.Control, tokens: list[Token], text: str, line: bool = False) -> None:
-    base = page_value.deal(tokens, run.rng)
-    run.candidate("0 dealt", text, page_value.slips(base, run.rng))
+    """
+    The plants and the dealt text of one text (a hand and its replicate). Under streams="row" they draw from their
+    own stream of the text (run.stream("controls", text)), so a replicate does not hang on the ones before it;
+    under "run" from run.rng as they always did.
+    """
+    rng = run.stream("controls", text) if run.streams == "row" else run.rng
+    base = page_value.deal(tokens, rng)
+    run.candidate("0 dealt", text, page_value.slips(base, rng))
     for share in LINE_SHARES if line else SHARES:
         if line:
-            run.candidate(f"line {share}", text, page_value.slips(line_plant(base, share, run.rng), run.rng))
+            run.candidate(f"line {share}", text, page_value.slips(line_plant(base, share, rng), rng))
         else:
-            run.candidate(f"page {share}", text, page_value.slips(page_value.page_plant(base, share, run.rng, minority=True), run.rng))
-    run.candidate(f"skeleton {SKELETON_SHARE}", text, page_value.slips(skeleton_plant(base, SKELETON_SHARE, run.rng), run.rng))
+            run.candidate(f"page {share}", text, page_value.slips(page_value.page_plant(base, share, rng, minority=True), rng))
+    run.candidate(f"skeleton {SKELETON_SHARE}", text, page_value.slips(skeleton_plant(base, SKELETON_SHARE, rng), rng))
     if line:
-        run.candidate("page 0.4", text, page_value.slips(page_value.page_plant(base, 0.4, run.rng, minority=True), run.rng))
+        run.candidate("page 0.4", text, page_value.slips(page_value.page_plant(base, 0.4, rng, minority=True), rng))

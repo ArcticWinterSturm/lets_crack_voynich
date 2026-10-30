@@ -22,6 +22,9 @@ Prediction (written before the run) the plant as the control says. value near 0 
           items, so per item ring 4 is as dense in the book's starts as ring 1; the inside-items null will sit at
           the same place. The stretches: U3 under ring 1 (it has `ok` twice but loses `ot`, `so`, `sa`, `d`
           starts), U2 near ring 1.
+Changes   30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription and alphabet), every row,
+          its null and the plant from their own stream (box.control streams="row"; before, one stream through the
+          rows in their order).
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/word_start_likelihood.py > word_start_likelihood_run.txt
@@ -35,12 +38,14 @@ import random
 import argparse
 import statistics
 
+from box import result
 from box import control
 from box import sources
 from box.sources import wheel
 
 from analysis.kolo import word_start_ring as wsr
 
+COST = "heavy"
 SEED = 2610
 DRAWS = 200
 ALPHA = 0.5
@@ -52,17 +57,54 @@ RULE = control.Rule(
     checks=(control.Check("plant above the dealt rings", "plant", HOLDS, "every"),),
     power=control.Power(effect="excess", sd="null sd", reference="plant", share=0.25),
     show=("bits 1", "bits 3", "bits 4", "bits U3", "bits U2", "value", "null mean", "null sd", "excess", "z"),
-    prediction=__doc__.split("Prediction (written before the run) ")[1].split("\n\nRun from")[0],
+    prediction=__doc__.split("Prediction (written before the run) ")[1].split("\nChanges")[0],
+    changes=__doc__.split("Changes   ")[1].split("\n\nRun from")[0],
 )
 
 Sources = dict[str, list[frozenset[str]]]
 
 
 def main() -> None:
-    args = parse_args()
-    hands = {hand: sources.pages(hands=hand) for hand in wsr.HANDS}
-    run = control.Control("word_start_likelihood", RULE, measure, SEED, None, __file__)
-    print(run.header(sources.banner(*(text.provenance for text in hands.values()))))
+    measure_all(sources.using(), parse_args().draws)
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: per hand the bits of ring 1, 3, 4 and the value with its z (q as a sign: the verdict; as a piece), the plant."""
+    control_run, verdict, banner = measure_all(setting, DRAWS)
+    numbers = []
+    for label, short in (("q as a sign", "sign"), ("q as a piece", "piece")):
+        words = "`q` jako značka" if short == "sign" else "`q` jako kus"
+        for hand in wsr.HANDS:
+            row = f"{label} | hand {hand}"
+            numbers += [result.Number(f"bits {ring} {short} {hand}", result.row_value(control_run, row, f"bits {ring}"), "bitu na slovo", f"prstenec {ring}, {words}, ruka {hand}") for ring in RINGS]
+            numbers += [
+                result.Number(f"value {short} {hand}", result.row_value(control_run, row, "value"), "bitu na slovo", f"prstenec 1 nad lepším z 3 a 4, {words}, ruka {hand}"),
+                result.Number(f"z {short} {hand}", result.row_value(control_run, row, "z"), "", f"z, {words}, ruka {hand}"),
+            ]
+    values = " / ".join(result.czech(result.row_value(control_run, f"q as a sign | hand {h}", "value")) for h in wsr.HANDS)
+    zs = " / ".join(result.czech(result.row_value(control_run, f"q as a sign | hand {h}", "z")) for h in wsr.HANDS)
+    bits = "; ".join(f"ruka {h} " + " / ".join(result.czech(result.row_value(control_run, f"q as a sign | hand {h}", f"bits {ring}")) for ring in RINGS) for h in wsr.HANDS)
+    plant_z = result.row_value(control_run, "plant", "z")
+    passed = result.control_passed(verdict)
+    return result.Result(
+        name="word_start_likelihood",
+        title="Který prstenec nejlíp rodí začátky slov",
+        question="Když ukazatel padá na položky prstence náhodně, vysvětlí prstenec 1 začátky slov (první dvě jednotky) lépe než prstence 3 a 4?",
+        sentence=f"Prstenec 1 nad lepším z prstenců 3 a 4 o {values} bitu na slovo (ruce 1 / 2 / 3, `q` jako značka; z {zs} proti prstencům rozdaným náhodně); bity na slovo prstenců 1 / 3 / 4: {bits}.",
+        numbers=tuple(numbers),
+        null=f"položky rozdané mezi prstence 1, 3, 4 při stejných počtech ({DRAWS} losů)",
+        check=result.Check(passed, f"ruka 2 s 30 % slov se začátkem položky prstence 1 má vyjít se z ≥ 3 (z {result.czech(plant_z)})" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "z zasazeného textu"),)),
+        verdict=result.from_control(verdict.word),
+        reads="jednotky abecedy kola se všemi čteními (prvních 64 čtení začátku), text odstavců po rukou; kolo f57v jeho čtením",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources, draws: int) -> tuple[control.Control, control.Verdict, str]:
+    hands = {hand: setting.pages(hands=hand) for hand in wsr.HANDS}
+    run = control.Control("word_start_likelihood", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet, streams="row")
+    banner = sources.banner(*(text.provenance for text in hands.values()))
+    print(run.header(banner))
     items = {ring: [item for item in wheel.glyphs(ring) if len(item.units) >= wsr.START] for ring in RINGS}
     stretches = {name: [item for item in items[1] if in_stretch(item, lo, hi)] for name, (lo, hi) in STRETCHES.items()}
     fixed = {name: [wsr.item_starts([item], 0) for item in found] for name, found in stretches.items()}
@@ -71,21 +113,27 @@ def main() -> None:
 
     words = {hand: [wsr.word_units(word) for word in text.words() if len(word.units) >= wsr.START + 1 or (len(word.units) == wsr.START and word.units[0][0] != ("q",))] for hand, text in hands.items()}
     types = {hand: len({min(wsr.head(word, True)) for word in found}) for hand, found in words.items()}
-    plant = [wsr.head(word, True) for word in wsr.plant_words(words["2"], items[1], run.rng)]
+    plant = [wsr.head(word, True) for word in wsr.plant_words(words["2"], items[1], run.stream("plant"))]
     row = run.candidate("plant", "hand 2, 30 % starts of ring 1", (plant, real, types["2"]))
-    run.null(row, ((plant, ring_sources(dealt(items, run.rng)) | fixed, types["2"]) for _ in range(args.draws)), "value")
+    null_rng = run.stream("dealt", row.name)
+    run.null(row, ((plant, ring_sources(dealt(items, null_rng)) | fixed, types["2"]) for _ in range(draws)), "value")
     for hand, found in words.items():
         for label, drop in (("q as a sign", True), ("q as a piece", False)):
             heads = [wsr.head(word, drop) for word in found]
             row = run.manuscript(f"{label} | hand {hand}", (heads, real, types[hand]))
-            run.null(row, ((heads, ring_sources(dealt(items, run.rng)) | fixed, types[hand]) for _ in range(args.draws)), "value")
+            null_rng = run.stream("dealt", row.name)
+            run.null(row, ((heads, ring_sources(dealt(items, null_rng)) | fixed, types[hand]) for _ in range(draws)), "value")
             row = run.manuscript(f"{label}, starts from inside the items | hand {hand}", (heads, real, types[hand]), verdict=False)
-            run.null(row, ((heads, inside_starts(items, run.rng) | fixed, types[hand]) for _ in range(args.draws)), "value")
+            null_rng = run.stream("inside", row.name)
+            run.null(row, ((heads, inside_starts(items, null_rng) | fixed, types[hand]) for _ in range(draws)), "value")
             for name in STRETCHES:
                 row = run.manuscript(f"{label}, {name} over ring 1 | hand {hand}", (heads, real, types[hand]), verdict=False)
-                run.null(row, ((heads, ring_sources(dealt(items, run.rng)) | fixed, types[hand]) for _ in range(args.draws)), f"{name} over 1")
+                null_rng = run.stream("dealt", row.name)
+                run.null(row, ((heads, ring_sources(dealt(items, null_rng)) | fixed, types[hand]) for _ in range(draws)), f"{name} over 1")
         print(f"  hand {hand} measured", file=sys.stderr, flush=True)
-    print(run.report())
+    verdict = run.verdict()
+    print(run.report(verdict))
+    return run, verdict, banner
 
 
 def measure(data, rng) -> dict[str, float]:

@@ -50,6 +50,9 @@ Control  box.control: the rule registered in the header before any measurement. 
 Merges   Latin letters to 17: i/j/y, u/v/w, c/k/q, f/p, s/x/z; h kept (a b c d e f g h i l m n o r s t u). The
          wheel's units are the first reading of every unit of an item (box.sources.wheel), the manuscript's the MDL
          reading of its type. Words of one unit count (first = last unit) on every side alike.
+Changes  30 Oct 2026 (battery, phase 3a): every row and the machines, the deal of the letters and the permuted
+         nulls of a text from their own stream (box.control streams="row"; before, one stream through the texts and
+         hands in their order).
 
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/sev/seam_without_state.py > seam_without_state_run.txt
 """
@@ -113,6 +116,7 @@ RULE = control.Rule(
         "(0.11) under the ceiling: weak or no. Answer: the seam of hands 2 and 3 is stronger than Latin passes\n"
         "without state; hand 1 is not decided by this ceiling."
     ),
+    changes=__doc__.split("Changes  ")[1].split("\n\nRun from")[0],
 )
 
 
@@ -270,7 +274,7 @@ def run(setting: sources.Sources) -> result.Result:
 def measure_all(setting: sources.Sources) -> tuple[control.Control, str]:
     hands = control.hands(SIZE, alphabet=setting.alphabet, reading=setting.transcription)
     hooked = control.hands(SIZE, alphabet=setting.hooked().alphabet, reading=setting.transcription)
-    run = control.Control("seam_without_state", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet)
+    run = control.Control("seam_without_state", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet, streams="row")
     banner = sources.banner(*hands.values())
     print(run.header(banner))
     machines = Machines()
@@ -291,7 +295,7 @@ def measure_all(setting: sources.Sources) -> tuple[control.Control, str]:
         kept += 1
         folded = [fold(w) for w in raw]
         deal = list(range(PLACES))
-        run.rng.shuffle(deal)
+        run.stream("deal", text.name).shuffle(deal)
         places = [tuple(deal[LETTERS.index(c)] for c in w) for w in folded]
 
         def lines_of(tokens: list) -> Sample:
@@ -300,10 +304,10 @@ def measure_all(setting: sources.Sources) -> tuple[control.Control, str]:
         run.candidate("latin raw", text.name, lines_of([tuple(w) for w in raw]))
         run.candidate("latin 17 letters", text.name, lines_of([tuple(w) for w in folded]))
         for name, machine in MACHINES:
-            sample = Sample(machines.encipher(places, layout, machine, run.rng), pages)
+            sample = Sample(machines.encipher(places, layout, machine, run.stream("machine", name, text.name)), pages)
             run.candidate(name, text.name, sample)
             if name == CARRIED:
-                run.candidate(NULL_CARRIED, text.name, permuted(sample, run.rng))
+                run.candidate(NULL_CARRIED, text.name, permuted(sample, run.stream("permuted", text.name)))
         for size in (2, 3):
             run.candidate(f"latin ends {size}", text.name, lines_of([ends(w, size) for w in folded]))
         print(f"  {k}/{len(texts)} {text.name}  [{time.time() - run.started:.0f} s]", file=sys.stderr, flush=True)
@@ -312,7 +316,7 @@ def measure_all(setting: sources.Sources) -> tuple[control.Control, str]:
     for name, hand in hands.items():
         run.manuscript(name, Sample(hand.lines, hand.pages))
     for name, hand in hands.items():
-        run.manuscript(f"null {name} words in line", permuted(Sample(hand.lines, hand.pages), run.rng), verdict=False)
+        run.manuscript(f"null {name} words in line", permuted(Sample(hand.lines, hand.pages), run.stream("permuted", name)), verdict=False)
     for name, hand in hooked.items():
         run.manuscript(f"{name} rs_hook", Sample(hand.lines, hand.pages), verdict=False)
 
