@@ -97,16 +97,23 @@ class Site(Documents, Links, LinkCheck, Scans, Gallery, Previews, Pages):
         """
         Find every file of the project and what its link leads to: a document to its page, a picture to its page in
         the gallery, a small text file to its page, another file to itself. Files under `DATA_DIR` other than
-        pictures get no page; a link to them leads to GitHub.
+        pictures and the files of `config.GIT_ONLY_FILES` get no page; a link to them leads to GitHub.
+
+        Raises:
+            ValueError: `config.GIT_ONLY_FILES` names a file that does not exist.
         """
         sources = find_project_files()
-        in_data = [path for path in sources if is_data(path) and suffix_of(path) not in IMAGE_SUFFIXES]
-        if in_data:
-            self.link_data_to_github(in_data)
+        missing_git_only = sorted(set(config.GIT_ONLY_FILES) - set(sources))
+        if missing_git_only:
+            raise ValueError(f"config.GIT_ONLY_FILES names files that do not exist: {', '.join(missing_git_only)}")
+
+        off_site = [path for path in sources if is_off_site(path)]
+        if off_site:
+            self.link_to_github(off_site)
 
         for path in sources:
             suffix = suffix_of(path)
-            if is_data(path) and suffix not in IMAGE_SUFFIXES:
+            if is_off_site(path):
                 continue
 
             self.paths_by_name.setdefault(posixpath.basename(path), []).append(path)
@@ -170,18 +177,22 @@ class Site(Documents, Links, LinkCheck, Scans, Gallery, Previews, Pages):
         now = datetime.now().astimezone()
         return {source: self.next_cache.created.get(source, now) for source in sources}
 
-    def link_data_to_github(self, in_data: list[str]) -> None:
+    def link_to_github(self, off_site: list[str]) -> None:
         """
-        A file under `DATA_DIR` that git would show on GitHub, and every folder above it, leads there; a file git
-        would not show (ignored, a cache or a big output) leads nowhere, so a link to it is a link to a missing target.
+        A file off the site that git would show on GitHub leads there, and so does every folder above it under
+        `DATA_DIR`; a file git would not show (ignored, a cache or a big output) leads nowhere, so a link to it is
+        a link to a missing target.
         """
-        shown = find_repository_files(DATA_DIR)
-        for path in in_data:
+        shown = find_repository_files(DATA_DIR, *sorted(config.GIT_ONLY_FILES))
+        for path in off_site:
             if path not in shown:
                 continue
 
             self.github_targets[path] = GITHUB_FILE + path
             self.paths_by_name.setdefault(posixpath.basename(path), []).append(path)
+            if not is_data(path):
+                continue
+
             folder = parent_of(path)
             while folder != "." and folder not in self.github_targets:
                 self.github_targets[folder] = GITHUB_FOLDER + folder
@@ -192,6 +203,10 @@ class Site(Documents, Links, LinkCheck, Scans, Gallery, Previews, Pages):
 
     def save_cache(self) -> None:
         self.next_cache.save(config.ROOT / CACHE_FILE)
+
+
+def is_off_site(path: str) -> bool:
+    return path in config.GIT_ONLY_FILES or (is_data(path) and suffix_of(path) not in IMAGE_SUFFIXES)
 
 
 def is_data(path: str) -> bool:

@@ -87,3 +87,29 @@ def test_link_to_data_git_would_not_show_is_a_missing_target(project: Path) -> N
     site = cli.build(jobs=1)
 
     assert site.missing_references == [("docs/c.md", "../data/big.jsonl"), ("docs/c.md", "../data/gone.txt")]
+
+
+def test_git_only_file_has_no_page_and_its_link_leads_to_github(project: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(config, "GIT_ONLY_FILES", {"docs/notes/README.md"})
+    (project / "docs" / "notes").mkdir()
+    (project / "docs" / "notes" / "README.md").write_text("# Notes\n\n## Fields\n", encoding="utf-8")
+    (project / "docs" / "c.md").write_text(
+        "# Page C\n\n[notes](notes/README.md#fields) [docs](../docs/) `docs/notes/README.md`\n", encoding="utf-8"
+    )
+
+    site = cli.build(jobs=1)
+
+    assert "docs/notes/README.md" not in {document.source for document in site.documents}
+    assert not (project / "site" / "d" / "docs" / "notes").exists()
+    page = (project / "site" / "d" / "docs" / "c.html").read_text(encoding="utf-8")
+    github = "https://github.com/Bystroushaak/lets_crack_voynich"
+    assert f'href="{github}/blob/main/docs/notes/README.md#fields"' in page
+    assert f'<a class="path" href="{github}/blob/main/docs/notes/README.md"><code>' in page
+    assert f"{github}/tree/main/docs" not in page
+
+
+def test_git_only_file_that_does_not_exist_fails(project: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(config, "GIT_ONLY_FILES", {"docs/gone.md"})
+
+    with pytest.raises(ValueError, match="docs/gone.md"):
+        cli.build(jobs=1)

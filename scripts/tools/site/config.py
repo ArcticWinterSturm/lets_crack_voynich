@@ -42,6 +42,8 @@ TOC_MAX_LEVEL = 3
 DATA_DIR = "data"
 GITHUB_FILE = "https://github.com/Bystroushaak/lets_crack_voynich/blob/main/"
 GITHUB_FOLDER = "https://github.com/Bystroushaak/lets_crack_voynich/tree/main/"
+# Files in git but not on the site: no page, and a link to one leads to GitHub the way a link to data does.
+GIT_ONLY_FILES = {"docs/teorie/README.md"}
 
 
 # The menu is a tree of the folders that hold documents, each folder inside the nearest folder above it that is in
@@ -77,7 +79,7 @@ OVERVIEW_LABEL = "přehled"
 NEWEST_FIRST_FOLDERS = {"docs/distributed/rodiny"}
 # A document shown in the menu of another folder, right after a document there, and no longer in its own. The file
 # stays where it is (relative links lead from there).
-MENU_PLACEMENTS = {"docs/FAKTA.md": (".", "VLASTNOSTI.md")}
+MENU_PLACEMENTS = {"docs/FAKTA.md": (".", "VLASTNOSTI.md"), "docs/smer.md": (".", "TODO.md")}
 PINNED_DOCUMENTS = [
     "UVOD.md",
     "RUKOPIS.md",

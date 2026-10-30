@@ -55,13 +55,13 @@ def find_project_files() -> list[str]:
     return sorted(found, key=natural_key)
 
 
-def find_repository_files(folder: str) -> set[str]:
+def find_repository_files(*paths: str) -> set[str]:
     """
-    Files under the folder that GitHub shows once the work is committed: tracked, or new and not ignored. Fails when
-    the project is not a git checkout.
+    The files and the files under the folders given that GitHub shows once the work is committed: tracked, or new
+    and not ignored. Fails when the project is not a git checkout.
     """
     git = sh.git.bake("--no-pager", "-C", str(config.ROOT), _tty_out=False)
-    listed = str(git("ls-files", "-z", "--cached", "--others", "--exclude-standard", "--", folder))
+    listed = str(git("ls-files", "-z", "--cached", "--others", "--exclude-standard", "--", *paths))
     return {path for path in listed.split("\0") if path}
 
 
