@@ -12,8 +12,9 @@ Question  The atlas (wheel_atlas.py) and the shared rules over it (wheel_atlas_r
 Measure   Per page: best share = max over k of (tokens whose word admits k) / (tokens whose word admits any k).
           Token-weighted mean over the pages of a hand and of the book, the distribution of the pages' best k, the
           mean number of deltas a word admits (the permissiveness of the test). Words: the 200 commonest written
-          words of the book (wheel_atlas.top_words, RemoteFox's reading where he has read the page), their tokens
-          in the paragraph text (corpus.tokens, kind P, not unreadable); pages with MIN_TOKENS such tokens or more.
+          words of the book (wheel_atlas.top_words over box.sources, every kind of locus), their tokens in the
+          paragraph text (box.sources, layer unreadable); the transcription and alphabet as set (his reading where
+          he has read the page by default; the battery passes its own; up to 29 Oct through corpus.py); pages with MIN_TOKENS such tokens or more.
           Two passes: single letters allowed (every sign stands on the wheel 5 times and more, so a word admits most
           deltas and a common k is cheap) and pieces of two units and more only (the sharp pass).
 Null      Two. A: the tokens dealt to the pages anew within each hand (page sizes and the hand's word counts kept,
@@ -38,15 +39,17 @@ Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/anal
 
 from __future__ import annotations
 
-import corpus
 import random
 import argparse
+from box import result
+from box import sources
 from box.wheel import atlas
 from collections import Counter
 from collections import defaultdict
 from analysis.kolo import wheel_atlas as wa
 from analysis.kolo import wheel_atlas_rules as rules
 
+COST = "light"
 DRAWS = 20
 SEED = 26102026
 MIN_TOKENS = 15
@@ -58,15 +61,55 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--draws", type=int, default=DRAWS)
     args = parser.parse_args()
+    measure_all(sources.using(), args.draws)
 
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: both passes; the z of the book against both nulls and the plant's as numbers."""
+    passes, banner = measure_all(setting, DRAWS)
+    numbers = []
+    for letters, (words, share, zs) in passes.items():
+        tag = "letters" if letters else "pieces"
+        said = "s písmeny" if letters else "jen kusy"
+        numbers += [
+            result.Number(f"words {tag}", words, "", f"slov připouští krok ({said})"),
+            result.Number(f"best share {tag}", share, "", f"nejlepší podíl stránky ({said})"),
+            result.Number(f"z A {tag}", zs["A"][0], "", f"z proti nule A ({said})"),
+            result.Number(f"z B {tag}", zs["B"][0], "", f"z proti nule B ({said})"),
+            result.Number(f"plant z A {tag}", zs["A"][1], "", f"z plantu proti A ({said})"),
+            result.Number(f"plant z B {tag}", zs["B"][1], "", f"z plantu proti B ({said})"),
+        ]
+    sharp = passes[False][2]
+    passed = all(z[1] > 3 for words, share, zs in passes.values() for z in zs.values())
+    above = all(z[0] > 3 for z in sharp.values())
+    return result.Result(
+        name="wheel_atlas_page_turn",
+        title="Jedno otočení kola na stránku",
+        question="Skládají se slova jedné stránky z kusů kola, které leží o stejný počet míst řady od sebe, víc než slova rozdaná stránkám náhodně?",
+        sentence=f"Bez samotných písmen sdílí stránka jeden krok řady s nejlepším podílem {result.czech(passes[False][1])}, proti tokenům rozdaným v ruce z {result.czech(sharp['A'][0])} a proti krokům permutovaným mezi slovy z {result.czech(sharp['B'][0])}; verdikt chce obě nad 3, jeden krok na stránku se tedy {'potvrdil' if above else 'nepotvrdil'}.",
+        numbers=tuple(numbers),
+        null=f"A tokeny rozdané stránkám znovu v ruce, B množiny kroků permutované mezi slovy ({DRAWS} losů)",
+        check=result.Check(passed, "plant (polovina tokenů stránky přelosovaná na slova jednoho kroku) má být nad oběma nulami se z > 3 v obou průchodech" + (", prošla." if passed else ", neprošla.")),
+        verdict=("platí" if above else "ne") if passed else "kontrola neprošla",
+        facts=("I198",),
+        reads="200 nejčastějších zapsaných slov knihy, jejich čtení skládá box.wheel.atlas (`sh` v devíti čteních, profil abecedy se neuplatní); tokeny v textu odstavců",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources, draws: int) -> tuple[dict[bool, tuple[int, float, dict]], str]:
     wheel = atlas.load_wheel()
     index = atlas.PieceIndex(wheel)
     relations = rules.Relations(wheel)
-    words = wa.top_words()
-    pages = page_tokens({word.eva for word in words})
+    book = wa.book_text(setting)
+    words = wa.top_words(book)
+    pages, banner = page_tokens({word.eva for word in words}, setting)
+    print(banner)
+    print(f"text: {setting.describe()}")
     print("wheel_atlas_page_turn: one row delta per page over the 200 commonest words; real pages against tokens dealt to pages anew")
     print("prediction (written before the run): nothing above the null in either pass; with letters the best share is near 1 for real and null alike")
     print(f"tokens of the 200 words in the paragraph text: {sum(len(t) for t in pages.values())} on {len(pages)} pages; pages with >= {MIN_TOKENS} tokens admitting a delta are measured")
+    passes = {}
     for letters in (True, False):
         admits = {}
         for word in words:
@@ -80,19 +123,27 @@ def main() -> None:
         print(f"\n-- {'single letters allowed' if letters else 'pieces of two units and more only (no single letters)'}: {len(admits)} words of 200 admit a delta; deltas per word mean {sum(sizes) / len(sizes):.1f} of {len(rules.ROW_DELTAS)}, all {len(rules.ROW_DELTAS)} for {sum(1 for n in sizes if n == len(rules.ROW_DELTAS))} words")
         rng = random.Random(SEED)
         real = score_pages(pages, admits)
-        draws = {"A tokens dealt within the hand": [score_pages(dealt(pages, rng), admits) for _ in range(args.draws)], "B deltas permuted among the words": [score_pages(pages, permuted(admits, rng)) for _ in range(args.draws)]}
+        draws_of = {"A tokens dealt within the hand": [score_pages(dealt(pages, rng), admits) for _ in range(draws)], "B deltas permuted among the words": [score_pages(pages, permuted(admits, rng)) for _ in range(draws)]}
         plant = score_pages(planted(pages, admits, rng, PLANT_SHARE), admits)
-        report(real, draws, plant)
+        zs = report(real, draws_of, plant)
+        passes[letters] = (len(admits), weighted_share(real), zs)
+    return passes, banner
 
 
-def page_tokens(kept: set[str]) -> dict[tuple[str, str], list[str]]:
-    """The tokens of the kept words in the paragraph text, by (hand, page)."""
-    corpus.use_reading("remotefox")
+def page_tokens(kept: set[str], setting: sources.Sources) -> tuple[dict[tuple[str, str], list[str]], str]:
+    """The tokens of the kept words in the paragraph text, by (hand, page), and the banner of the text."""
+    text = setting.pages(layers=("unreadable",))
     out: dict[tuple[str, str], list[str]] = defaultdict(list)
-    for token in corpus.tokens():
-        if token.kind == "P" and token.noise != "unreadable" and token.written in kept:
-            out[(token.hand, token.page)].append(token.written)
-    return dict(out)
+    for word in text.words():
+        if word.written in kept:
+            out[(word.hand, word.page)].append(word.written)
+    return dict(out), sources.banner(text)
+
+
+def weighted_share(scores: dict) -> float:
+    """The best share of the pages weighted by their tokens."""
+    total = sum(n for n, _, _ in scores.values())
+    return sum(n * share for n, share, _ in scores.values()) / total if total else float("nan")
 
 
 def score_pages(pages: dict[tuple[str, str], list[str]], admits: dict[str, frozenset[int]]) -> dict[tuple[str, str], tuple[int, float, int]]:
@@ -142,7 +193,7 @@ def planted(pages: dict[tuple[str, str], list[str]], admits: dict[str, frozenset
     return out
 
 
-def report(real: dict, nulls: dict[str, list[dict]], plant: dict) -> None:
+def report(real: dict, nulls: dict[str, list[dict]], plant: dict) -> dict[str, tuple[float, float]]:
     def weighted(scores: dict, hand: str | None) -> float:
         rows = [(n, share) for (h, _), (n, share, _) in scores.items() if hand is None or h == hand]
         total = sum(n for n, _ in rows)
@@ -177,6 +228,7 @@ def report(real: dict, nulls: dict[str, list[dict]], plant: dict) -> None:
     verdict = "above both nulls" if all(z[0] > 3 for z in zs.values()) else "within a null"
     plant_ok = "passes" if all(z[1] > 3 for z in zs.values()) else "FAILS"
     print(f"   verdict: real pages {verdict} (z A {zs['A'][0]:+.1f}, B {zs['B'][0]:+.1f}); plant {plant_ok} (z A {zs['A'][1]:+.1f}, B {zs['B'][1]:+.1f})")
+    return zs
 
 
 if __name__ == "__main__":

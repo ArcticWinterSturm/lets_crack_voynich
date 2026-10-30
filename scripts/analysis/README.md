@@ -1,8 +1,8 @@
 # Analýzy: `analysis/`
 
-Současný pohled formou kódu na Voynicha (RemoteFox 29. 10.): živé analýzy nad kanonem a jeho čteními, jedna složka na téma. Baterie, která je pustí všechny a sebere výsledky ([plán, fáze 3a](../../docs/distributed/refaktor/plan.md#baterie-analyz-cil-faze-3a)), ještě není; dnes se každá pouští sama.
+Současný pohled formou kódu na Voynicha (RemoteFox 29. 10.): živé analýzy nad kanonem a jeho čteními, jedna složka na téma. Baterie `run_all.py` pustí každou analýzu, která má `run(sources)` a `COST` (smlouva: [box/result](../box/result/README.md)), pod jedním přepisem a profilem abecedy a sebere výsledky do `data/results/YYYY-MM-DD_analysis_<přepis>_<abeceda>/` (`analysis.md` pro RemoteFoxe, `analysis_results.toml` pro agenty; [plán, fáze 3a](../../docs/distributed/refaktor/plan.md#baterie-analyz-cil-faze-3a)). Ve smlouvě je zatím 10 z 55 (pilot 30. 10.); ostatní se pouštějí samy.
 
-Spouští se z `data/`: `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/<téma>/<skript>.py`. Import z jiného kódu absolutně z kořene `scripts/`: `from analysis.lavice import bench_shape_page`.
+Spouští se z `data/`: `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/<téma>/<skript>.py`; baterie `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/run_all.py --transcription remotefox --alphabet canon [--fast] [--only a,b]`. Import z jiného kódu absolutně z kořene `scripts/`: `from analysis.lavice import bench_shape_page`.
 
 | téma | skriptů | co tam je |
 |---|---|---|

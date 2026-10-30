@@ -17,26 +17,28 @@ Check      of the measure, not of the wheel: the wheel's own text (rings 1 and 3
            hand 2 with the units of every word shuffled must need more pieces than hand 2 as written.
 Caveat     a ceiling: the unit level is covered by any inventory that holds the alphabet; what it tells is where the
            11 to 18 % of I140 come from (the turn and emit model of the programs), not that the wheel writes the text.
-Text       the five pages f66r, f49v, f58r, f85r1, f85r2 in RemoteFox's readings where he read them (--reading
-           remotefox), and hands 1, 2, 3 of the paragraphs (stack noise), all in the canon's units alphabet with every
-           reading of a word as an alternative; k and t apart, p and f apart, no rs hook.
+Text       the five pages f66r, f49v, f58r, f85r1, f85r2 and hands 1, 2, 3 of the paragraphs (layer noise) through
+           box.sources set by --transcription and --alphabet (his reading where he read the page and the canon by
+           default; the battery passes its own), every word the units of its main spelling with every reading of a
+           unit as an alternative; k and t apart, p and f apart, no rs hook. Up to 29 Oct through corpus.py with sh
+           in nine readings.
 Run from data/: PYTHONPATH=../scripts python ../scripts/analysis/kolo/wheel_coverage_bound.py > wheel_coverage_bound_run.txt
 """
 
 from __future__ import annotations
 
-import sys
+import math
 import random
+import argparse
 import itertools
-from pathlib import Path
+import canon_alphabet as canon
+from box import result
+from box import sources
 from collections import Counter
 from dataclasses import dataclass
+from box.sources import ring_table
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-import corpus  # noqa: E402
-from box.sources import ring_table  # noqa: E402
-import canon_alphabet as canon  # noqa: E402
-
+COST = "light"
 SEED = 7
 DRAWS = 20
 MOST_READINGS = 24
@@ -51,13 +53,44 @@ Key = tuple[tuple[Units, ...], ...]
 
 
 def main() -> None:
+    args = parse_args()
+    measure_all(sources.using(args.transcription, args.alphabet))
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the whole run; the ceiling under substrings of any length and the nulls of the five pages and hand 2."""
+    found = measure_all(setting)
+    numbers = [result.Number(name, value, unit, label) for name, (value, unit, label) in found.items()]
+    passed = found["check own text"][0] == 1.0 and found["check shuffled pieces"][0] > found["check written pieces"][0]
+    any_five, any_2 = found["units any five pages"][0], found["units any hand 2"][0]
+    return result.Result(
+        name="wheel_coverage_bound",
+        title="Strop: kolik rukopisu kolo vůbec napíše",
+        question="Kolik rukopisu napíše kolo f57v, když smí vzít jakoukoli souvislou část jakékoli položky pro každý kus slova znovu?",
+        sentence=(
+            f"I s úplnou volností napíše kolo z pěti dlouhých stránek {result.czech(any_five)} jednotek a z ruky 2 {result.czech(any_2)}, celých slov {result.czech(found['words any five pages'][0])} a {result.czech(found['words any hand 2'][0])}; "
+            f"kusů na celé slovo {result.czech(found['pieces any hand 2'][0])} v ruce 2 proti {result.czech(found['null book pieces any hand 2'][0])} u kola ze slov knihy (z {result.czech(found['null book z any hand 2'][0])}): je to strop, ne důkaz, že kolo text píše."
+        ),
+        numbers=tuple(numbers),
+        null=f"položky kola rozdané znovu po jednotkách a položky nahrazené náhodnými slovy knihy téže délky ({DRAWS} losů)",
+        check=result.Check(passed, f"vlastní text kola pod celými položkami {result.czech(found['check own text'][0])} (má být 1), ruka 2 s jednotkami zamíchanými ve slově {result.czech(found['check shuffled pieces'][0])} kusů na slovo proti {result.czech(found['check written pieces'][0])} (má být víc)" + (", prošla." if passed else ", neprošla.")),
+        verdict="popis",
+        facts=("I188",),
+        banner=sources.banner(setting.pages(only=frozenset(PAGES), layers=STACK)),
+        reads="jednotky abecedy kola se všemi čteními jako alternativami (hlavní podoba slova), pět stránek a ruce 1, 2, 3 (vrstva noise); kolo jeho čtením",
+    )
+
+
+def measure_all(setting: sources.Sources) -> dict[str, tuple[float, str, str]]:
+    """The whole printout; the numbers the battery reports, by name: (value, unit, Czech label)."""
     rng = random.Random(SEED)
-    corpus.reading_from_argv(["--reading", "remotefox"])
+    found: dict[str, tuple[float, str, str]] = {}
     print(__doc__.strip())
     print()
+    print(f"text: {setting.describe()}")
 
-    items = wheel_items()
-    texts = manuscript_texts()
+    items = wheel_items(setting.alphabet)
+    texts = manuscript_texts(setting)
     texts["hand 2, units shuffled in words"] = shuffled_in_words(texts["hand 2"], rng)
     inventories = inventories_of(items)
 
@@ -79,6 +112,9 @@ def main() -> None:
     print("B  what the wheel cannot write (units left uncovered under substrings of any length, any ring)")
     for name in ("five pages", "hand 1", "hand 2", "hand 3"):
         coverage = results["substrings, any", name]
+        found[f"units any {name}"] = (coverage.units_share, "", f"podíl jednotek, {name}")
+        found[f"words any {name}"] = (coverage.words_share, "", f"celá slova, {name}")
+        found[f"pieces any {name}"] = (coverage.pieces_per_word, "", f"kusů na slovo, {name}")
         total = sum(coverage.uncovered.values())
         shown = ", ".join(f"{show(unit)} {count}" for unit, count in coverage.uncovered.most_common(SHOWN))
         a_family = sum(count for unit, count in coverage.uncovered.items() if canon.A_FAMILY.fullmatch(unit))
@@ -105,6 +141,10 @@ def main() -> None:
                     null_items = dealt_items(items, rng) if kind == "dealt" else book_word_items(items, book, rng)
                     nulls.append(cover_text(texts[name], substring_inventory(null_items, label, cap, RINGS)))
                 pieces_mean, pieces_sd = mean_sd([n.pieces_per_word for n in nulls])
+                if cap is None:
+                    short = "book" if kind == "book words" else "dealt"
+                    found[f"null {short} pieces any {name}"] = (pieces_mean, "", f"kusů na slovo v nule {kind}, {name}")
+                    found[f"null {short} z any {name}"] = ((real.pieces_per_word - pieces_mean) / pieces_sd if pieces_sd else math.nan, "", f"z kusů na slovo proti nule {kind}, {name}")
                 longest_mean, longest_sd = mean_sd([n.mean_longest for n in nulls])
                 print(f"   {label:<18} {name:<12} {kind:<11} pieces per word {real.pieces_per_word:5.2f} vs null {pieces_mean:5.2f} +- {pieces_sd:4.2f} ({z(real.pieces_per_word, pieces_mean, pieces_sd)});"
                       f" longest piece {real.mean_longest:5.2f} vs null {longest_mean:5.2f} +- {longest_sd:4.2f} ({z(real.mean_longest, longest_mean, longest_sd)})")
@@ -115,50 +155,49 @@ def main() -> None:
     for label in ("substrings, <= 2", "substrings, <= 3", "substrings, any", "whole items"):
         real = results[label, "hand 2"]
         shuffled = results[label, "hand 2, units shuffled in words"]
+        if label == "substrings, any":
+            found["check written pieces"] = (real.pieces_per_word, "", "kusů na slovo, ruka 2")
+            found["check shuffled pieces"] = (shuffled.pieces_per_word, "", "kusů na slovo, ruka 2 zamíchaná")
         print(f"   {label:<18} whole words {real.words_share:6.1%} vs shuffled {shuffled.words_share:6.1%};"
               f" pieces per word {real.pieces_per_word:5.2f} vs {shuffled.pieces_per_word:5.2f}; longest piece {real.mean_longest:5.2f} vs {shuffled.mean_longest:5.2f}")
 
     print()
     print("=" * 110)
     print("E  the wheel's own text (rings 1 and 3 as words) under whole items: must be 100 %")
-    own = Text("wheel", [wheel_words()])
+    own = Text("wheel", [wheel_words(setting.alphabet)])
     coverage = cover_text(own, inventories[3])
     print(f"   units {coverage.units_share:.1%}, whole words {coverage.words_share:.1%}")
+    found["check own text"] = (coverage.units_share, "", "vlastní text kola pod celými položkami")
+    return found
 
 
-def wheel_items() -> list[tuple[Units, int]]:
-    """Every item of the four rings in the canon's units with its ring, in RemoteFox's reading of the wheel."""
+def wheel_items(alphabet: sources.Alphabet) -> list[tuple[Units, int]]:
+    """Every item of the four rings in the alphabet's units (first readings) with its ring, in RemoteFox's reading of the wheel."""
     rings = ring_table.load_rings()
-    return [(canonical(text), ring) for ring in RINGS for text, _, _ in rings[ring]]
+    return [(tuple(unit for position in alphabet.units(text) for unit in position[0]), ring) for ring in RINGS for text, _, _ in rings[ring]]
 
 
-def wheel_words() -> list[Key]:
+def wheel_words(alphabet: sources.Alphabet) -> list[Key]:
     """The items of rings 1 and 3 as words with every reading, for the check that whole items cover the wheel's own text."""
     rings = ring_table.load_rings()
-    return [word_key(text) for ring in (1, 3) for text, _, _ in rings[ring]]
+    return [alphabet.units(text) for ring in (1, 3) for text, _, _ in rings[ring]]
 
 
-def canonical(written: str) -> Units:
-    return tuple(unit for position in canon.unit_readings(written) for unit in position[0])
-
-
-def word_key(written: str) -> Key:
-    return tuple(canon.unit_readings(written))
-
-
-def manuscript_texts() -> dict[str, Text]:
-    out = {}
-    pages = frozenset(PAGES)
-    lines = []
-    for paragraph in corpus.paragraph_tokens(pages=pages):
-        for line in paragraph:
-            words = [word_key("".join(w)) for token in line for w in corpus.words_of(token, STACK)]
-            if words:
-                lines.append(words)
-    out["five pages"] = Text("five pages", lines)
+def manuscript_texts(setting: sources.Sources) -> dict[str, Text]:
+    """The five pages and the hands, every word the units of its main spelling with all their readings."""
+    five = setting.pages(only=frozenset(PAGES), layers=STACK)
+    print(sources.banner(five))
+    out = {"five pages": Text("five pages", [[word.units for word in line] for line in five.lines() if line])}
     for hand in HANDS:
-        out[f"hand {hand}"] = Text(f"hand {hand}", [[word_key("".join(w)) for w in line] for paragraph in corpus.paragraphs(STACK, hands=hand) for line in paragraph])
+        out[f"hand {hand}"] = Text(f"hand {hand}", [[word.units for word in line] for line in setting.pages(hands=hand, layers=STACK).lines()])
     return out
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--transcription", choices=sources.TRANSCRIPTIONS, default="remotefox")
+    parser.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
+    return parser.parse_args()
 
 
 def shuffled_in_words(text: Text, rng: random.Random) -> Text:

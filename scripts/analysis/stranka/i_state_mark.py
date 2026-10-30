@@ -45,12 +45,14 @@ import argparse
 from box.language import e_state
 from analysis.stranka import e_state_mark as esm
 
+from box import result
 from box import control
 from box import sources
 from collections import Counter
 from dataclasses import replace
 from box.language.i_tokens import tokens_of
 
+COST = "light"
 SEED = 2628
 K1_04_CHANGES = "K1 moved to the plant 0.4 after the look (the plant of the row calibrated on the dealt text, K1 at 0.2 may be the limit of the plant, not of the measure)."
 
@@ -104,11 +106,43 @@ def describe(name: str, tokens: list[e_state.Token]) -> None:
 
 def main() -> None:
     args = parse_args()
-    texts = {f"hand {h}": sources.pages(hands=h) for h in HANDS}
+    measure_all(sources.using(), args.k1_04)
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the rerun after the look (--k1-04, the run of I220); A, B, D per hand as numbers."""
+    runs, verdicts, banner = measure_all(setting, k1_04=True)
+    numbers = []
+    for key, value, label in (("A", "z", "z počtu `i` podle stránky (A)"), ("B", "cross_z", "z korelace stránky přes slova (B)"), ("D", "z", "z souseda v řádku (D)")):
+        for row in runs[key].rows:
+            if row.kind == "manuscript":
+                numbers.append(result.Number(f"{key} {value} {row.name}", float(row.values[value]), "", f"{label}, {row.name}"))
+    by_page = esm.count(verdicts["A"], "holds") >= 2 and esm.count(verdicts["D"], "holds") == 0 and not verdicts["D"].failed
+    failed = [key for key, verdict in verdicts.items() if verdict.failed]
+    said = {key: " / ".join(result.czech(n.value) for n in numbers if n.name.startswith(f"{key} ")) for key in runs}
+    verdict = "kontrola neprošla" if failed else "platí" if by_page else "ne" if esm.count(verdicts["A"], "no") >= 2 else "nerozhodnuto"
+    return result.Result(
+        name="i_state_mark",
+        title="Počet `i` v rodině `a` jako vlastnost stránky",
+        question="Je počet `i` v `ain` / `aiin` / `aiiin` vlastností stránky (konfigurace kola), nebo slova?",
+        sentence=f"Počet `i` v rodině `a` při stejném zbytku slova závisí na stránce se z {said['A']} (ruce 1 / 2 / 3), stránka koreluje přes slova se z {said['B']} a soused z rodiny v řádku se z {said['D']}: {'jde se stránkou (konfigurace kola)' if by_page else 'se stránkou to nerozhodne'}.",
+        numbers=tuple(numbers),
+        null="stránky permutované mezi tokeny téhož klíče v ruce; u souseda hodnoty permutované v buňce klíč × stránka × první řádek odstavce",
+        check=result.Check(not failed, "zasazená stránka 0,4 (A, B) a řádek 0,8 (D) musí vyjít, rozdané hodnoty a vazba na slovo ne" + (f"; neprošla v {', '.join(failed)}." if failed else "; prošla.")),
+        verdict=verdict,
+        facts=("I220",),
+        reads="zapsané EVA hlavní podoby slova (běh `i` uvnitř jednotky rodiny `a`; profil abecedy se neuplatní), text odstavců po rukou, slova s ? vynechaná",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources, k1_04: bool) -> tuple[dict[str, control.Control], dict[str, control.Verdict], str]:
+    texts = {f"hand {h}": setting.pages(hands=h) for h in HANDS}
     measures = {"A": e_state.measure, "B": e_state.measure, "D": esm.neighbours}
-    tag = " (K1 0.4)" if args.k1_04 else ""
-    runs = {key: control.Control(f"i_state_mark {key}{tag if key == 'A' else ''}", rule, measures[key], SEED + k, None, __file__) for k, (key, rule) in enumerate(rules(args.k1_04).items())}
-    print(runs["A"].header(sources.banner(*texts.values())))
+    tag = " (K1 0.4)" if k1_04 else ""
+    runs = {key: control.Control(f"i_state_mark {key}{tag if key == 'A' else ''}", rule, measures[key], SEED + k, None, __file__, alphabet=setting.alphabet) for k, (key, rule) in enumerate(rules(k1_04).items())}
+    banner = sources.banner(*texts.values())
+    print(runs["A"].header(banner))
     for key in ("B", "D"):
         print("\n" + runs[key].header())
 
@@ -137,6 +171,7 @@ def main() -> None:
     print("\n" + "=" * 110 + "\nDECISION (the rule of the header)")
     for line in decide(verdicts):
         print("  " + line)
+    return runs, verdicts, banner
 
 
 def decide(verdicts: dict) -> list[str]:

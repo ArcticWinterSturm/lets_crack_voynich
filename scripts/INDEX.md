@@ -10,8 +10,8 @@ Importy absolutně z kořene `scripts/` (`from pool.lamac_api import Api`, `from
 
 | složka | co tam je |
 |---|---|
-| `box/` | knihovna (README v každé krabičce, data: [box/sources](box/sources/README.md)): zdroje (`box.sources`), kolo, jazyk, kontrola, průběh, skóre, úloha, nativní kód |
-| [analysis/](analysis/README.md) | živé analýzy po tématech (současný pohled formou kódu na Voynicha) |
+| `box/` | knihovna (README v každé krabičce, data: [box/sources](box/sources/README.md)): zdroje (`box.sources`), kolo, jazyk, kontrola, průběh, výsledek analýzy (`box.result`), skóre, úloha, nativní kód |
+| [analysis/](analysis/README.md) | živé analýzy po tématech (současný pohled formou kódu na Voynicha); baterie `analysis/run_all.py` je pustí pod jedním přepisem a abecedou a sebere výsledky ([box/result](box/result/README.md)) |
 | [bruteforcers/](bruteforcers/README.md) | lamače poolu (`geo_readback`, `label_readback`) |
 | [pool/](pool/README.md) | provoz poolu: klient fronty, nasazení, bootstrap, dashboard |
 | [figures/](figures/README.md) | obrázky a jejich pomocníci |

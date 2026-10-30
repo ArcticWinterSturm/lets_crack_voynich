@@ -14,7 +14,7 @@ side, none chosen (RemoteFox 22 Oct 2026: test them all):
 Scope     (RemoteFox 22 Oct 2026: not the whole text, the long pages) f66r, f49v, f58r, f85r1, f85r2, each alone and
           the five together; the running text (loci P and the circle text C of f85r2), labels left out. One page is
           one hand here (f66r 5, f49v 1, f58r 3, f85r1 and f85r2 2), so hand is page in the pooled scope.
-Reading   ZL through canon_alphabet.unit_readings (the canon): a word is its units, each unit kept as a CLASS of its
+Reading   box.sources in the canon (see Source below): a word is its units, each unit kept as a CLASS of its
           readings and named by the first (ch -> ee, a bench with k -> kee standing for kee/eke/eek, sh -> see
           standing for its nine readings, the a family one unit: ar, aiin ...). Identity of words and of units is the
           identity of these classes, so the alternatives do not change any count here. RemoteFox's own readings of
@@ -55,8 +55,10 @@ Check     planted texts of the size of each scope: the scope's text with every l
             c = okar;  d = place or page;  e = prev_end.  c is a special case of b (its plant fires b as well).
 Merged    nothing beyond the canon; words with an unreadable glyph stay in the line (they hold the seam and the place).
 
-Source of the text: default ZL; --reading remotefox puts RemoteFox's readings of the pages he has read from the scan
-(page_readings.READ_BY_REMOTEFOX) in place of ZL (corpus.use_reading).
+Source of the text: box.sources set by --transcription (zl by default, as the runs of 22 and 23 Oct; remotefox puts
+his readings of f49v and f66r in place of ZL, his main spelling of a word) and --alphabet (a profile name); the
+battery (run_all.py) passes its own. Up to 29 Oct the text came from corpus.tokens with sh in nine readings; the
+names of the classes do not change with the twelve (a word is named by the first reading of every unit).
 Randomness (page_seed): every scope (page, the five) draws its nulls and plants from its own streams, so a page's
 numbers do not move when another page's text changes.
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/q/q_origin.py > q_origin_run.txt
@@ -65,16 +67,16 @@ Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/anal
 from __future__ import annotations
 
 import random
-from collections import Counter
-from collections import defaultdict
-from dataclasses import dataclass
-
-import numpy as np
-
-import corpus
+import argparse
 import page_seed
-from canon_alphabet import unit_readings
+import numpy as np
+from box import result
+from box import sources
+from collections import Counter
+from dataclasses import dataclass
+from collections import defaultdict
 
+COST = "light"
 PAGES = ("f66r", "f49v", "f58r", "f85r1", "f85r2")
 KINDS = "PC"
 PERMS = 400
@@ -99,20 +101,15 @@ class Line:
     words: list[Word]
 
 
-def units(written: str) -> Word:
-    return tuple("".join(readings[0]) for readings in unit_readings(written))
-
-
 def show(word: Word) -> str:
     return ".".join(word)
 
 
-def load() -> list[Line]:
-    lines: dict[tuple[str, str], Line] = {}
-    for token in corpus.tokens():
-        if token.page in PAGES and token.kind in KINDS:
-            lines.setdefault((token.page, token.locus), Line(token.page, [])).words.append(units(token.written))
-    return [line for line in lines.values() if line.words]
+def load(setting: sources.Sources) -> tuple[list[Line], str]:
+    """The lines of the five pages (paragraphs and circle text), every word its units named by their first readings."""
+    text = setting.pages(kind=KINDS, only=frozenset(PAGES))
+    lines = [Line(page.name, [tuple("".join(unit[0]) for unit in word.units) for word in line]) for page in text for line in page.lines()]
+    return [line for line in lines if line.words], sources.banner(text)
 
 
 def core_of(word: Word) -> Word:
@@ -407,7 +404,46 @@ OWN = {"a": "free", "b": "marker", "c": "qokar", "d": "rule", "e": "seam"}
 
 
 def main() -> None:
-    corpus.reading_from_argv()
+    args = parse_args()
+    measure_all(sources.using(args.transcription, args.alphabet))
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the whole run; the pooled five pages as numbers, every scope's signatures in the printout."""
+    results, pooled, banner = measure_all(setting)
+    verdicts = dict(results)["all five"]
+    perm, a, rate, size = pooled
+    numbers = [result.Number("population", size, "", "slov na `o` (jádro)"), result.Number("q rate", rate, "", "podíl `q`")]
+    for test in (*MI_TESTS, "okar"):
+        obs, p = perm[test]
+        numbers += [result.Number(f"{test}", obs, "bitu" if test != "okar" else "jednotek", test), result.Number(f"{test} p", p, "", f"p {test}")]
+    numbers += [result.Number(f"{test} z", a[test][2], "", f"z {test}") for test in a]
+    fires = [h for h, v in verdicts.items() if v == "FIRES"]
+    hidden = [h for h, v in verdicts.items() if v == "indistinguishable"]
+    silent = [h for h, v in verdicts.items() if v == "silent"]
+    numbers.append(result.Number("fires", len(fires), "", "podpisů, které na pěti stránkách spustí"))
+    said = {"a": "volná předpona", "b": "značka nastavení", "c": "z položky `qokar`", "d": "přepis podle místa nebo stránky", "e": "šev přes `q`"}
+    sentence = (
+        f"Na pěti dlouhých stránkách ({size} slov na `o`, `q` u {result.czech(rate)}) závisí `q` na konci předchozího slova "
+        f"({result.czech(perm['prev_end'][0])} bitu, p {result.czech(perm['prev_end'][1])}) a na jednotce za `o` ({result.czech(perm['next_unit'][0])} bitu, p {result.czech(perm['next_unit'][1])}); "
+        f"podpis spustí {', '.join(said[h] for h in fires) or 'žádná hypotéza'}; mlčí {', '.join(said[h] for h in silent) or 'žádná'}; nerozlišitelné zůstávají {', '.join(said[h] for h in hidden) or 'žádné'}."
+    )
+    return result.Result(
+        name="q_origin",
+        title="Odkud je `q` na začátku slova",
+        question="Je `q` volná předpona, značka nastavení, stopa položky `qokar`, přepis podle místa, nebo šev přes `q`?",
+        sentence=sentence,
+        numbers=tuple(numbers),
+        null=f"příznak `q` permutovaný uvnitř stránky ({PERMS} permutací), p jednostranné, hranice {ALPHA}",
+        check=result.Check(len(hidden) < len(said), f"šest zasazených textů velikosti každého rozsahu ({SEEDS} na hypotézu, chyby písaře {result.czech(ERRORS)}); hypotéza se počítá, jen když její podpis najde vlastní plant v ≥ {result.czech(POWER)} textů a cizí v ≤ {result.czech(FALSE)}; nerozlišitelné: {len(hidden)} z 5."),
+        verdict="zčásti" if fires else "slabé",
+        facts=("I160",),
+        reads="jednotky abecedy kola pojmenované prvním čtením (třída čtení), text odstavců a kruhu pěti stránek",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources) -> tuple[list, tuple, str]:
     print(__doc__.split("Run from")[0])
     print("PREDICTION (written before the numbers):")
     print("  real: q depends on the end of the word before (y before q o, the known -y | q o seam) -> e fires on the pooled")
@@ -417,12 +453,16 @@ def main() -> None:
     print("  single page (11 to 44 q words) most are indistinguishable, f49v (11 q words) all.")
     print("  (second run: the first showed a_drop cannot tell the free plant from the lexical one, a is now the absence")
     print("  signature; the prediction for a stays: silent wherever any context fires.)")
-    lines_all = load()
+    lines_all, banner = load(setting)
+    print(banner)
+    print(f"text: {setting.describe()}")
     scopes = [(p, [line for line in lines_all if line.page == p], False) for p in PAGES] + [("all five", lines_all, True)]
     results = []
     for name, lines, pooled in scopes:
         scope = "five" if pooled else name
         perm, a, sig, rate = report_real(name, lines, pooled, page_seed.np_rng(SEED, scope, "manuscript null"))
+        if pooled:
+            whole = (perm, a, rate, len(population(lines)))
         table = check(lines, rate, pooled, scope)
         print(f"  check ({SEEDS} planted texts per plant, rate {rate:.2f}, odds {ODDS:g}, errors {ERRORS:.0%}): share of texts each signature fires")
         print("    plant      " + "  ".join(f"  {h}  " for h in "abcde"))
@@ -439,6 +479,14 @@ def main() -> None:
     print("  scope       " + "  ".join(f"{h:18s}" for h in "abcde"))
     for name, verdicts in results:
         print(f"  {name:10s}  " + "  ".join(f"{verdicts[h]:18s}" for h in "abcde"))
+    return results, whole, banner
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--transcription", choices=sources.TRANSCRIPTIONS, default="zl")
+    parser.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
+    return parser.parse_args()
 
 
 if __name__ == "__main__":

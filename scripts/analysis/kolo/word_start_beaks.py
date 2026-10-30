@@ -30,6 +30,7 @@ import random
 import argparse
 import statistics
 
+from box import result
 from box import control
 from box import sources
 from box.sources import wheel
@@ -37,6 +38,7 @@ from box.sources import wheel
 from analysis.kolo import word_start_ring as wsr
 from analysis.kolo import word_start_likelihood as wsl
 
+COST = "heavy"
 SEED = 2610
 DRAWS = 200
 K = 3
@@ -54,9 +56,43 @@ RULE = control.Rule(
 
 def main() -> None:
     args = parse_args()
-    hands = {hand: sources.pages(hands=hand) for hand in wsr.HANDS}
-    run = control.Control("word_start_beaks", RULE, measure, SEED, None, __file__)
-    print(run.header(sources.banner(*(text.provenance for text in hands.values()))))
+    measure_all(sources.using(), args.draws)
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the whole run; q as a sign, both windows, per hand as numbers."""
+    control_run, verdict, banner = measure_all(setting, DRAWS)
+    numbers = []
+    for hand in wsr.HANDS:
+        for label, window in (("ring 1", "beaks on ring 1"), ("rings 134", "beaks on rings 1, 3, 4")):
+            row = f"q as a sign, {window} | hand {hand}"
+            numbers += [
+                result.Number(f"value {label} {hand}", result.row_value(control_run, row, "value"), "bitu", f"zisk oken za zobáčky ({label}) proti prstenci 1, ruka {hand}"),
+                result.Number(f"z {label} {hand}", result.row_value(control_run, row, "z"), "", f"z oken za zobáčky ({label}), ruka {hand}"),
+            ]
+    zs = [row.values["z"] for row in control_run.rows if row.kind == "manuscript"]
+    numbers.append(result.Number("max z", max(zs), "", "nejvyšší z ze všech řádků"))
+    ring1 = " / ".join(result.czech(result.row_value(control_run, f"q as a sign, beaks on ring 1 | hand {hand}", "z")) for hand in wsr.HANDS)
+    arcs = " / ".join(result.czech(result.row_value(control_run, f"q as a sign, beaks on rings 1, 3, 4 | hand {hand}", "z")) for hand in wsr.HANDS)
+    return result.Result(
+        name="word_start_beaks",
+        title="Zobáčky jako teleporty: začátky slov za zobáčky",
+        question="Berou se začátky slov z položek hned za třemi zobáčky prstence 1 víc než z náhodných míst kola?",
+        sentence=f"Začátky slov z oken za zobáčky {'nepopisují slova líp než' if max(zs) < 3 else 'aspoň v jednom řádku popisují slova líp než'} náhodná okna téže velikosti: na prstenci 1 z {ring1}, v oblouku přes prstence 1, 3, 4 z {arcs} (ruce 1 / 2 / 3; `q` jako značka), nejvýš z {result.czech(max(zs))} ze všech {len(zs)} řádků.",
+        numbers=tuple(numbers),
+        null=f"tři okna po {K} položkách na náhodných místech prstence 1, tři oblouky po {WIDTH:.0f}° přes prstence 1, 3, 4 ({DRAWS} losů)",
+        check=result.Check(None, "vlastní zasazený text nemá (míru kontroluje word_start_likelihood); řádky dají jen platí nebo slabé, nikdy ne."),
+        verdict=result.from_control(verdict.word),
+        reads="jednotky abecedy kola, text odstavců po rukou; kolo f57v jeho čtením",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources, draws: int) -> tuple[control.Control, control.Verdict, str]:
+    hands = {hand: setting.pages(hands=hand) for hand in wsr.HANDS}
+    run = control.Control("word_start_beaks", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet)
+    banner = sources.banner(*(text.provenance for text in hands.values()))
+    print(run.header(banner))
     items = {ring: [item for item in wheel.glyphs(ring) if len(item.units) >= wsr.START] for ring in RINGS}
     beaks = [item.start for item in wheel.rings()[1] if item.text.startswith("v")]
     windows_1 = after_beaks_items(items[1], beaks)
@@ -71,11 +107,13 @@ def main() -> None:
         for label, drop in (("q as a sign", True), ("q as a piece", False)):
             heads = [wsr.head(word, drop) for word in found]
             row = run.manuscript(f"{label}, beaks on ring 1 | hand {hand}", (heads, real, types[hand], "beaks 1"))
-            run.null(row, ((heads, real | {"beaks 1": starts_of(random_items(items[1], run.rng))}, types[hand], "beaks 1") for _ in range(args.draws)), "value")
+            run.null(row, ((heads, real | {"beaks 1": starts_of(random_items(items[1], run.rng))}, types[hand], "beaks 1") for _ in range(draws)), "value")
             row = run.manuscript(f"{label}, beaks on rings 1, 3, 4 | hand {hand}", (heads, real, types[hand], "beaks 134"))
-            run.null(row, ((heads, real | {"beaks 134": starts_of(random_arcs(items, run.rng))}, types[hand], "beaks 134") for _ in range(args.draws)), "value")
+            run.null(row, ((heads, real | {"beaks 134": starts_of(random_arcs(items, run.rng))}, types[hand], "beaks 134") for _ in range(draws)), "value")
         print(f"  hand {hand} measured", file=sys.stderr, flush=True)
-    print(run.report())
+    verdict = run.verdict()
+    print(run.report(verdict))
+    return run, verdict, banner
 
 
 def measure(data, rng) -> dict[str, float]:

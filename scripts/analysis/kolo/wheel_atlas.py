@@ -53,7 +53,7 @@ Words     f66r in RemoteFox's reading (remotefox/cteni/f66r.txt through page_rea
           the thirty-two lines of text and the label under the drawing; the column of thirty-four single signs is
           left out (each is one sign of the wheel). Every alternative of his ({r|s}, {o|a} ...) is a variant of the
           word; two words across an uncertain space (",") are also tried joined. The 200 commonest words of the whole
-          book: corpus.tokens() with corpus.use_reading("remotefox") (his reading where he has read the page, f49v
+          book: box.sources, every kind of locus (book_text; his reading where he has read the page, f49v
           and f66r, ZL elsewhere), every locus kind, words with an unreadable glyph left out.
 
 Output    data/wheel_atlas_run.txt (every word: up to five decompositions with the fewest pieces with their count,
@@ -71,12 +71,12 @@ PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/wheel_
 from __future__ import annotations
 
 import json
-import corpus
 import itertools
 import page_readings
 from pathlib import Path
 from collections import Counter
 from dataclasses import dataclass
+from box import sources
 from box.wheel.atlas import Word
 from box.wheel.atlas import Path_
 from box.wheel.atlas import Place
@@ -93,6 +93,7 @@ from box.wheel.atlas import load_wheel
 from box.wheel.atlas import word_readings
 
 TOP = 200
+KINDS = "PCLR"
 SHOWN = 5
 PATHS_KEPT = 40
 ENUMERATED = 20000
@@ -112,11 +113,11 @@ RS_HOOK = "rs_hook"
 def main() -> None:
     wheel = load_wheel()
     index = PieceIndex(wheel)
-    words = {"f66r": f66r_words(), "top200": top_words()}
+    words = {"f66r": f66r_words(), "top200": top_words(book_text(sources.using()))}
     records: list[dict] = [{**item.record(), **{k: v for k, v in wheel.geometry(item).items() if not k.endswith("_text")}} for item in wheel.items]
     used_pieces: set[Units] = set()
     print(f"wheel: {len(wheel.items)} items ({', '.join(f'{ring} {n}' for ring, n in Counter(i.ring for i in wheel.items).items())}); piece strings forward {index.size(False)}, with backwards {index.size(True)}")
-    print(f"words: f66r {len(words['f66r'])} distinct (RemoteFox's reading, remotefox/cteni/f66r.txt), top {TOP} of the book ({corpus.READING} reading through corpus.py)")
+    print(f"words: f66r {len(words['f66r'])} distinct (RemoteFox's reading, remotefox/cteni/f66r.txt), top {TOP} of the book (box.sources: {sources.using().describe()})")
     for source, found in words.items():
         atlases = [atlas_of(word, index) for word in found]
         print_run(source, atlases)
@@ -177,10 +178,14 @@ def add_word(found: dict[tuple[str, ...], Word], variants: tuple[str, ...], writ
     word.loci.append(locus)
 
 
-def top_words() -> list[Word]:
-    """The TOP commonest written words of the whole book, RemoteFox's reading where he has read the page."""
-    corpus.use_reading("remotefox")
-    counts = Counter(token.written for token in corpus.tokens() if token.noise != "unreadable")
+def book_text(setting: sources.Sources) -> sources.Text:
+    """The whole book, every kind of locus, words with an unreadable glyph left out."""
+    return setting.pages(kind=KINDS, layers=("unreadable",))
+
+
+def top_words(text: sources.Text) -> list[Word]:
+    """The TOP commonest written words (main spellings) of a text, book_text by the callers."""
+    counts = Counter(word.written for word in text.words())
     top = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[:TOP]
     out = []
     for written, count in top:
@@ -253,7 +258,7 @@ def markdown(source: str, atlases: list[Atlas], wheel: Wheel) -> str:
     title = {"f66r": "f66r v čtení RemoteFoxe", "top200": f"{TOP} nejčastějších slov knihy"}[source]
     origin = {
         "f66r": "Text: `remotefox/cteni/f66r.txt` (čtení RemoteFoxe ze skenu, ne ZL), sloupec slov, 32 řádků textu a popisek pod kresbou; sloupec 34 samostatných znaků vynechaný (každý je jeden znak kola). Jeho alternativy (`{r|s}`, `{o|a}` …) jsou varianty slova; dvě slova přes nejistou mezeru (`,`) jsou zkoušená i spojená.",
-        "top200": f"Text: celá kniha přes `corpus.py` (`use_reading(\"remotefox\")`: f49v a f66r v čtení RemoteFoxe, jinde ZL), všechny druhy lokusů, slova s nečitelným znakem vynechaná; {TOP} nejčastějších zapsaných tvarů.",
+        "top200": f"Text: celá kniha přes `box.sources` (f49v a f66r v čtení RemoteFoxe, jinde ZL), všechny druhy lokusů, slova s nečitelným znakem vynechaná; {TOP} nejčastějších zapsaných tvarů.",
     }[source]
     lines = [f"# Atlas kola: {title}", "", "Každé slovo složené z kusů kola f57v, od nejmenšího počtu kusů. Kus je celá položka prstence, její začátek nebo konec, kus uvnitř položky, nebo jeden znak (značka nebo znak řady sedmnácti). Žádná statistika, žádná nula: atlas na čtení. Skript `scripts/analysis/kolo/wheel_atlas.py`, plný výpis `data/wheel_atlas_run.txt` (až pět rozkladů na slovo a jejich počet), pro program `data/wheel_atlas_paths.jsonl`.", "", origin, "", "Abeceda kola podle kanonu, čtení po výskytu: `ch` = `ee`, lavice s vysokým znakem `kee` / `eke` / `eek`, `sh` = lavice se `s`, `r` nebo `d` (9 čtení), rodina `a` jeden znak (`aiin`, `ar`, `al` …), `k` ≠ `t`, `f` ≠ `p`, `r` ≠ `s`. Slovo bere čtení, které kolo složí nejmíň kusy; které to bylo, je v poznámce. Kusy jen dopředu; pozpátku a `r`/`s` prohozené zvlášť v poznámce, když dají míň kusů.", ""]
     lines += summary(atlases)

@@ -42,9 +42,11 @@ import random
 import statistics
 from dataclasses import dataclass
 
+from box import result
 from box import control
 from box import sources
 
+COST = "light"
 SEED = 26102026
 SIZE = 10000
 HANDS = ("1", "2", "3")
@@ -73,9 +75,43 @@ RULE = control.Rule(
 
 
 def main() -> None:
-    texts = {f"hand {h}": written_words(h) for h in HANDS}
-    run = control.Control("bench_neighbours", RULE, measure, SEED, None, __file__)
-    print(run.header(sources.banner(*(t for t, _ in texts.values()))))
+    measure_all(sources.using())
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the whole run; per hand the four values and their z as numbers."""
+    control_run, verdict, banner = measure_all(setting)
+    numbers = []
+    for h in HANDS:
+        row = f"hand {h}"
+        for key, z, label in (("value", "z", "jen znaky řady po lavici minus po holém"), ("first", "first z", "první znak na konci řady"), ("step4", "step4 z", "krok +4"), ("plume", "plume z", "jen znaky řady po `sh` minus po holém s r d")):
+            numbers += [result.Number(f"{key} {h}", result.row_value(control_run, row, key), "", f"{label}, ruka {h}"), result.Number(f"{z} {h}", result.row_value(control_run, row, z), "", f"z ({label}), ruka {h}")]
+    plant_z, random_z = result.row_value(control_run, "plant 0.2", "z"), result.row_value(control_run, "random", "z")
+    passed = result.control_passed(verdict)
+    values = " / ".join(result.czech(result.row_value(control_run, f"hand {h}", "value")) for h in HANDS)
+    zs = " / ".join(result.czech(result.row_value(control_run, f"hand {h}", "z")) for h in HANDS)
+    plumes = " / ".join(result.czech(result.row_value(control_run, f"hand {h}", "plume z")) for h in HANDS)
+    steps = " / ".join(result.czech(result.row_value(control_run, f"hand {h}", "step4 z")) for h in HANDS)
+    return result.Result(
+        name="bench_neighbours",
+        title="Lavice a její sousedé",
+        question="Stojí vysoký znak v lavici tam, kde slovo přechází z kusu na samotné znaky řady, a je `sh` totéž zařízení?",
+        sentence=f"Podíl výskytů, po kterých jdou ve slově už jen znaky řady, je po vysokém znaku v lavici o {values} vyšší než po holém (ruce 1 / 2 / 3, z {zs}); totéž u `sh` proti holému s r d z {plumes}; krok +4 po řadě z {steps}.",
+        numbers=tuple(numbers),
+        null=f"příznak lavice rozdaný mezi výskyty téhož znaku v ruce ({DRAWS} losů)",
+        check=result.Check(passed, f"zasazená lavice o síle 0,2 má vyjít se z ≥ 3 (medián z {result.czech(plant_z)}), náhodně vrácené lavice pod |z| < 2 (medián z {result.czech(random_z)})" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "z zasazené lavice 0,2"), result.Number("random z", random_z, "", "z náhodných lavic"))),
+        verdict=result.from_control(verdict.word),
+        facts=("I215",),
+        reads="zapsané EVA slova (lavice čtená jako e + znak + e jen pro test řady; profil abecedy se neuplatní), prvních 10 000 slov ruky",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources) -> tuple[control.Control, control.Verdict, str]:
+    texts = {f"hand {h}": written_words(h, setting) for h in HANDS}
+    run = control.Control("bench_neighbours", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet)
+    banner = sources.banner(*(t for t, _ in texts.values()))
+    print(run.header(banner))
     print(f"tokens per hand: {', '.join(f'{name} {len(words)}' for name, (_, words) in texts.items())}; null draws {DRAWS}; the written EVA words of box.sources (his reading where he read the page)")
 
     for name, (_, words) in texts.items():
@@ -90,11 +126,12 @@ def main() -> None:
         if row.kind == "manuscript":
             v = row.values
             print(f"  {row.name}: after a benched high sign the first sign is y in {v['after y']:.0%}, e in {v['after e']:.0%}; benched high signs {v['benched']}")
+    return run, verdict, banner
 
 
-def written_words(hand: str) -> tuple[sources.Text, list[str]]:
+def written_words(hand: str, setting: sources.Sources) -> tuple[sources.Text, list[str]]:
     """The written EVA words of a hand's paragraph text, the first SIZE tokens."""
-    text = sources.pages("remotefox", hands=hand, layers=("noise",))
+    text = setting.pages(hands=hand, layers=("noise",))
     words = [w.written for w in text.words()][:SIZE]
     return text, words
 

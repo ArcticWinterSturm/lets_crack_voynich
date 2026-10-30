@@ -65,10 +65,12 @@ import numpy
 from box.language import link_bound
 from dataclasses import dataclass
 
+from box import result
 from box import control
 from box import sources
 from box.control.plant import plain_words
 
+COST = "light"
 SEED = 2611
 SIZE = 10_000
 DRAWS = 20
@@ -232,10 +234,45 @@ def ends(word: str, k: int) -> tuple[str, str, str]:
 
 
 def main() -> control.Control:
-    hands = control.hands(SIZE)
-    hooked = control.hands(SIZE, alphabet=sources.RS_HOOK)
-    run = control.Control("seam_without_state", RULE, measure, SEED, None, __file__)
-    print(run.header(sources.banner(*hands.values())))
+    return measure_all(sources.using())[0]
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the whole run; the hands' edge and its z over the ceiling, the checks, as numbers."""
+    control_run, banner = measure_all(setting)
+    verdict = control_run.verdict()
+    hands = [row for row in control_run.rows if row.kind == "manuscript"]
+    numbers = []
+    for row in hands:
+        hand = row.name.split()[-1]
+        numbers += [result.Number(f"edge {hand}", float(row.values["edge"]), "bitu", f"šev ruky {hand}"), result.Number(f"ceiling z {hand}", float(row.values["ceiling z"]), "", f"z nad stropem, ruka {hand}")]
+    carried = result.row_value(control_run, CARRIED, "edge")
+    latin = max(float(row.values["edge"]) for row in control_run.rows if row.name == "latin raw")
+    numbers += [result.Number("carried edge", carried, "bitu", "stroj s polohou přes slovo"), result.Number("latin raw max", latin, "bitu", "latina syrová, nejvýš")]
+    passed = result.control_passed(verdict)
+    edges = " / ".join(result.czech(float(row.values["edge"])) for row in hands)
+    zs = " / ".join(result.czech(float(row.values["ceiling z"])) for row in hands)
+    return result.Result(
+        name="seam_without_state",
+        title="Šev bez stavu",
+        question="Je šev rukopisu silnější, než co latina pronese šifrou bez stavu?",
+        sentence=f"Šev rukou 1 / 2 / 3 je {edges} bitu, proti stropu šifer bez stavu {result.czech(CEILING)} bitu z {zs}; stroj s polohou přenesenou přes slovo dá {result.czech(carried)} bitu, nejsilnější latina syrová {result.czech(latin)}.",
+        numbers=tuple(numbers),
+        null=f"slova permutovaná v řádku, stejný kód ({DRAWS} losů nuly v řádku)",
+        check=result.Check(passed, "stroj se stavem musí strop přeskočit, každý stroj bez stavu a latina pod ním, permutovaný text nad ním ne" + (": prošla." if passed else ": neprošla.")),
+        verdict=result.from_control(verdict.word),
+        facts=("I214",),
+        reads="jedno čtení typu slova (MDL, box.control.hands), 10 000 tokenů na ruku; vedle háček r/s",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources) -> tuple[control.Control, str]:
+    hands = control.hands(SIZE, alphabet=setting.alphabet, reading=setting.transcription)
+    hooked = control.hands(SIZE, alphabet=setting.hooked().alphabet, reading=setting.transcription)
+    run = control.Control("seam_without_state", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet)
+    banner = sources.banner(*hands.values())
+    print(run.header(banner))
     machines = Machines()
     print(f"letters: 17 {' '.join(LETTERS)}; " + ", ".join(f"{a}->{b}" for a, b in FOLD.items()) + "; other signs dropped")
     print(f"tokens per row {SIZE:,}; shape {SHAPE}; in-line null draws {DRAWS}; ceiling {CEILING} bit (registered)")
@@ -282,7 +319,7 @@ def main() -> control.Control:
     verdict = run.verdict()
     print(run.report(verdict))
     print(side_by_side(run))
-    return run
+    return run, banner
 
 
 def side_by_side(run: control.Control) -> str:

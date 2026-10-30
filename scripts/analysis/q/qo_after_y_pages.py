@@ -30,12 +30,13 @@ from __future__ import annotations
 import sys
 import random
 import argparse
-import statistics
 from dataclasses import dataclass
 
+from box import result
 from box import control
 from box import sources
 
+COST = "light"
 SEED = 2610
 DRAWS = 200
 BLOCK = 40
@@ -71,30 +72,67 @@ class Counts:
 
 def main() -> None:
     args = parse_args()
-    hands = {hand: sources.pages(hands=hand) for hand in HANDS}
-    run = control.Control("qo_after_y_pages", RULE, measure, SEED, None, __file__)
-    print(run.header(sources.banner(*(text.provenance for text in hands.values()))))
+    measure_all(sources.using(), args.draws)
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the whole run under the sources it is given, the hands' spread and the plant as numbers."""
+    control_run, verdict, banner = measure_all(setting, DRAWS)
+    numbers = []
+    for hand in HANDS:
+        row = f"pages | hand {hand}"
+        numbers += [
+            result.Number(f"R {hand}", result.row_value(control_run, row, "R"), "×", f"poměr ruky {hand}"),
+            result.Number(f"spread z {hand}", result.row_value(control_run, row, "z"), "", f"z rozptylu stránek, ruka {hand}"),
+            result.Number(f"pages {hand}", result.row_value(control_run, row, "pages"), "", f"stránek, ruka {hand}"),
+        ]
+    plant_z = result.row_value(control_run, "plant", "z")
+    ratios = " / ".join(result.czech(result.row_value(control_run, f"pages | hand {hand}", "R")) for hand in HANDS)
+    spreads = " / ".join(result.czech(result.row_value(control_run, f"pages | hand {hand}", "z")) for hand in HANDS)
+    passed = result.control_passed(verdict)
+    return result.Result(
+        name="qo_after_y_pages",
+        title="Vazba `-y` → `qo-` po stránkách",
+        question="Mění se síla vazby `-y` → `qo-` od stránky ke stránce víc, než udělá samo vzorkování?",
+        sentence=f"Slovo na `qo-` stojí po slově na `-y` {ratios}× častěji než jinde (ruce 1 / 2 / 3) a rozptyl té vazby mezi stránkami je proti vzorkování z {spreads}" + (": stránky se v ní neliší víc, než dá náhoda." if passed else "."),
+        numbers=tuple(numbers),
+        null=f"vazba stejná na každé stránce, k ~ Binomial(n_y, R × base), {DRAWS} losů",
+        check=result.Check(passed, f"zasazený text (ruka 2, každá druhá stránka bez vazby) má vyjít nad nulou se z ≥ 3, vyšel se z {result.czech(plant_z)}" + (" (prošla)." if passed else "."), (result.Number("plant z", plant_z, "", "z zasazeného textu"),)),
+        verdict=result.from_control(verdict.word),
+        facts=("I234",),
+        reads="kanonická (první) čtení jednotek, text odstavců po rukou",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources, draws: int) -> tuple[control.Control, control.Verdict, str]:
+    hands = {hand: setting.pages(hands=hand) for hand in HANDS}
+    run = control.Control("qo_after_y_pages", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet)
+    banner = sources.banner(*(text.provenance for text in hands.values()))
+    print(run.header(banner))
     pages = {hand: [page_lines(page) for page in text] for hand, text in hands.items()}
     print("\n".join(f"  hand {hand}: {len(found)} pages, {sum(len(lines) for lines in found)} lines" for hand, found in pages.items()))
 
     plant = [dealt(lines, run.rng) if i % 2 else lines for i, lines in enumerate(pages["2"])]
     row = run.candidate("plant", "hand 2, the bond gone on every second page", counts_of(plant))
-    run.null(row, (sampled(counts_of(plant), run.rng) for _ in range(args.draws)), "value")
+    run.null(row, (sampled(counts_of(plant), run.rng) for _ in range(draws)), "value")
     for hand, found in pages.items():
         counts = counts_of(found)
         row = run.manuscript(f"pages | hand {hand}", counts)
-        run.null(row, (sampled(counts, run.rng) for _ in range(args.draws)), "value")
+        run.null(row, (sampled(counts, run.rng) for _ in range(draws)), "value")
         blocks = blocks_of(counts)
         row = run.manuscript(f"blocks of >= {BLOCK} pairs on y | hand {hand}", blocks, verdict=False)
-        run.null(row, (sampled(blocks, run.rng) for _ in range(args.draws)), "value")
+        run.null(row, (sampled(blocks, run.rng) for _ in range(draws)), "value")
         row = run.manuscript(f"the bond gone (words dealt inside pages) | hand {hand}", counts_of([dealt(lines, run.rng) for lines in found]), verdict=False)
-        run.null(row, (sampled(counts_of([dealt(lines, run.rng) for lines in found]), run.rng) for _ in range(args.draws)), "value")
+        run.null(row, (sampled(counts_of([dealt(lines, run.rng) for lines in found]), run.rng) for _ in range(draws)), "value")
         print(f"  hand {hand} measured", file=sys.stderr, flush=True)
-    print(run.report())
+    verdict = run.verdict()
+    print(run.report(verdict))
     for hand, found in pages.items():
         print(table(counts_of(found), f"hand {hand}, pages"))
         print(table(blocks_of(counts_of(found)), f"hand {hand}, blocks"))
-    print(f66r_blocks())
+    print(f66r_blocks(setting))
+    return run, verdict, banner
 
 
 def measure(data, rng) -> dict[str, float]:
@@ -173,13 +211,13 @@ def table(counts: list[Counts], label: str) -> str:
     return "\n".join(lines)
 
 
-def f66r_blocks() -> str:
+def f66r_blocks(setting: sources.Sources) -> str:
     """f66r by its paper blocks (his reading): the same counts per block, n given; a word on it needs pairs it does not have."""
-    by_locus = {line[0].locus: line for line in sources.f66r.lines("remotefox") if line}
+    by_locus = {line[0].locus: line for line in sources.f66r.lines(setting.transcription, alphabet=setting.alphabet) if line}
     blocks = sources.f66r.blocks(by="paper")
     lines = [[[tuple("".join(unit[0]) for unit in word.units) for word in by_locus[locus] if word.units] for locus in block.lines if locus in by_locus] for block in blocks]
     names = [block.word.word.written for block in blocks]
-    return table(counts_of(lines, names), "f66r, paper blocks (his reading; block = the column's word)")
+    return table(counts_of(lines, names), f"f66r, paper blocks ({setting.transcription}; block = the column's word)")
 
 
 def parse_args() -> argparse.Namespace:

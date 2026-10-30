@@ -24,9 +24,11 @@ import argparse
 import difflib
 from box.language import i_tokens
 
+from box import result
 from box import sources
 from dataclasses import dataclass
 
+COST = "light"
 PAGES = ("f49v", "f66r")
 LOW, HIGH = 0.05, 0.10
 
@@ -82,8 +84,8 @@ def align(zl_line, his_line) -> tuple[list[Unit], list[tuple[str, str, str]]]:
     return units, alone
 
 
-def page_units(name: str) -> tuple[list[Unit], list[tuple[str, str, str]]]:
-    zl_lines, his_lines = sources.page(name, "zl").lines(), sources.page(name).lines()
+def page_units(name: str, setting: sources.Sources) -> tuple[list[Unit], list[tuple[str, str, str]]]:
+    zl_lines, his_lines = sources.page(name, "zl").lines(), setting.page(name).lines()
     if [line[0].locus for line in zl_lines] != [line[0].locus for line in his_lines]:
         raise ValueError(f"{name}: the lines of ZL and his reading do not pair by locus")
 
@@ -124,15 +126,52 @@ def verdict(units: list[Unit]) -> str:
 
 def main() -> None:
     parse_args()
-    print(sources.banner(*(sources.page(p) for p in PAGES), *(sources.page(p, "zl") for p in PAGES)))
+    compare(sources.using())
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the transcription it is given against ZL on f49v and f66r (under zl the comparison is empty)."""
+    pages, every = compare(setting)
+    differ = sum(u.differs for u in every)
+    share_of = differ / len(every) if every else float("nan")
+    numbers = [result.Number("units", len(every), "", "dvojic slov"), result.Number("differ", differ, "", "s jiným počtem `i`"), result.Number("share", share_of, "", "podíl")]
+    for name, units in pages.items():
+        numbers.append(result.Number(f"share {name}", sum(u.differs for u in units) / len(units), "", f"podíl na {name}"))
+    with_i = sum(u.has_i for u in every)
+    word = "ZL počítá tahy `i` spolehlivě" if share_of < LOW else "je to k ověření na skenu" if share_of > HIGH else "mezi prahy, bez závěru"
+    sentence = (
+        f"Na f49v a f66r má {differ} z {len(every)} dvojic slov ({result.czech(share_of)}; ze slov s `i` {differ} z {with_i}) jiný počet `i` v přepisu "
+        f"{setting.transcription} než v ZL: {word} (prahy {result.czech(LOW)} a {result.czech(HIGH)})."
+    )
+    if setting.transcription == "zl":
+        sentence = "Pod přepisem ZL se ZL srovnává samo se sebou: 0 rozdílů, bez výpovědi; měření má smysl jen nad jeho čtením."
+    return result.Result(
+        name="minim_agreement",
+        title="Počítá ZL tahy `i` jako jeho čtení?",
+        question="Liší se počet `i` ve slovech jeho čtení f49v a f66r od ZL natolik, že by efekt stránky v počtu `i` (I220) mohl být přepisovatelův?",
+        sentence=sentence,
+        numbers=tuple(numbers),
+        null="žádná, popis (prahy 5 % a 10 % stanovené předem)",
+        check=result.Check(None, "žádná, popis dvou přepisů slovo po slově."),
+        verdict="popis",
+        facts=("I220",),
+        reads="zapsané EVA hlavní podoby slova (abeceda se neuplatní), text odstavců f49v a f66r",
+        banner=sources.banner(*(setting.page(p) for p in PAGES), *(sources.page(p, "zl") for p in PAGES)),
+    )
+
+
+def compare(setting: sources.Sources) -> tuple[dict[str, list[Unit]], list[Unit]]:
+    print(sources.banner(*(setting.page(p) for p in PAGES), *(sources.page(p, "zl") for p in PAGES)))
     print(__doc__.split("\n\n")[1])
-    every = []
+    pages, every = {}, []
     for name in PAGES:
-        units, alone = page_units(name)
+        units, alone = page_units(name, setting)
         report(name, units, alone)
+        pages[name] = units
         every += units
     print(f"\nBOTH PAGES: {verdict(every)}")
     print(f"  units with an i: {share(sum(u.differs for u in every), sum(u.has_i for u in every))}; units with a + i + n: {share(sum(u.differs for u in every if u.family), sum(u.family for u in every))}")
+    return pages, every
 
 
 def parse_args() -> argparse.Namespace:

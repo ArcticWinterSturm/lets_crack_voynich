@@ -54,6 +54,7 @@ from box.wheel import atlas
 from collections import Counter
 from dataclasses import dataclass
 from collections import defaultdict
+from box import sources as box_sources
 from analysis.kolo import wheel_atlas as wa
 
 DRAWS = 20
@@ -70,7 +71,7 @@ def main() -> None:
     args = parser.parse_args()
 
     wheel = atlas.load_wheel()
-    sources = {name: loader() for name, loader in (("f66r", wa.f66r_words), ("top200", wa.top_words)) if name in args.sources.split(",")}
+    sources = {name: loader() for name, loader in (("f66r", wa.f66r_words), ("top200", lambda: wa.top_words(wa.book_text(box_sources.using())))) if name in args.sources.split(",")}
     print("wheel_atlas_rules: shared rules over the atlas of the wheel, real wheel against DRAWS shuffled wheels")
     print("prediction (written before the run): pieces from items carry nothing over the shuffled wheel (I182, I188), the coverage of the relation rules on the real wheel lies inside the draws; if anything stands out it is the frame rule or a fixed row delta, and on f66r rather than the book")
     check(wheel)

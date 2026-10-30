@@ -7,15 +7,18 @@ D18) was counted in EVA with free variants merged (t as k, sh as ch). The seam i
 state of the wheel at the end of the word before), so its table is a table of the wheel's transitions and has to
 be read in the wheel's units.
 
-Reading  only through canon_alphabet.unit_readings (the canon, remotefox/remotefox_abeceda.md): the a family
-         (aiin, ain, air, ar, al, am ...) is one unit; ch = e e; a glyph written into a bench is e + X + e in
-         the orders tee, ete, eet; sh is the bench with s, r or d (nine readings); a bare c before a gallows is
-         also the begun bench; k and t apart, f and p apart; g = m, bare h = e, j = d, b = i n, u = an.
-         A word's readings are every combination of the readings of its units; each combination weighs
-         1 / (number of combinations), so a word counts once and its alternatives share that one count (words
-         with more than MOST combinations keep the first MOST, uniformly; the run says how many). Every cell
-         of a table is a sum of such weights. Two variants: without and with rs_hook (a bare r or s read as
-         either, the written one first; RemoteFox 21 Oct 2026: the transcription mixes r and s up).
+Reading  box.sources set to a transcription and an alphabet profile (--transcription, --alphabet; the battery
+         passes its own): by default his reading where he read the page (f49v is the only one in hands 1 to 3),
+         ZL elsewhere, in the canon (remotefox/remotefox_abeceda.md): the a family (aiin, ain, air, ar, al, am ...)
+         is one unit; ch = e e; a glyph written into a bench is e + X + e in the orders tee, ete, eet; sh is the
+         bench with s, r, d or y (twelve readings, since 26 Oct; the run of 21 Oct had nine, without y); a bare c
+         before a gallows is also the begun bench; k and t apart, f and p apart; g = m, bare h = e, j = d, b = i n,
+         u = an. Every spelling of a word ({a|b} on his pages) is an equal share of the word, every combination of
+         the readings of its units an equal share of the spelling, so a word counts once (spellings with more than
+         MOST combinations keep the first MOST, uniformly; the run says how many). Every cell of a table is a sum
+         of such weights. Beside the alphabet the same with rs_hook (a bare r or s read as either, the written one
+         first; RemoteFox 21 Oct 2026: the transcription mixes r and s up). The layers of corpus.py that repair
+         ZL's word division apply to the ZL pages; his pages keep his own division (box.sources.setting).
 Table    neighbouring words inside a line, both of more than one glyph as written (the population of the old
          table). Row = the last unit of the first word; column = the first unit of the second word, its
          beginning (PREFIXES of word_parts, in the wheel's units) and its ending (ENDINGS below; an a-family
@@ -35,39 +38,47 @@ I90      the items of rings 1 and 3 from f57v_reading.joined, cut into units the
          1; places with fewer than FLOOR_I90 weighted pairs left out). With alternatives (a sh mark, a sh word,
          rs_hook) the fit is the weighted share of the combinations that fit; the group fits at 0.5 or more.
 
+Battery  run(sources): the last word division only, hands 1 to 3, 1 and 2 with 3, both readers, no figure
+         (scripts/analysis/run_all.py).
+
 Run from data/:
-PYTHONPATH=../scripts uv run --project .. python ../scripts/analysis/sev/seam_table_canon.py > seam_table_canon_run.txt
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/sev/seam_table_canon.py --transcription zl > seam_table_canon_run.txt
 """
 
 from __future__ import annotations
 
 import re
+import sys
 import math
 import random
-import corpus
+import argparse
 import metrics
 import canon_alphabet as canon
 import f57v_reading as reading
 import matplotlib.pyplot as plt
 from pathlib import Path
 from matplotlib.colors import LinearSegmentedColormap
+from box import result
+from box import sources
 from box.language.seam_table import fit
 from box.language.seam_table import MOST
 from box.language.seam_table import Text
 from box.language.seam_table import show
 from box.language.seam_table import SHOWN
 from box.language.seam_table import Table
-from box.language.seam_table import lifts
 from box.language.seam_table import Reader
 from box.language.seam_table import groups
 from box.language.seam_table import NOTHING
 from box.language.seam_table import STRONG_MIN
 from box.language.seam_table import ring_items
+from box.language.seam_table import text_lines
 
+COST = "light"
 TARGETS = {False: Path("../images/teorie/sev_jako_tabulka_kanon.png"), True: Path("../images/teorie/sev_jako_tabulka_kanon_rs.png")}
 OLD_RUN = Path("seam_table_figure_run.txt")
 FIGURE_STACK = "bucket"
 HANDS = ("123", "1", "2", "3", "23")
+BATTERY_HANDS = ("123", "1", "23")
 FIGURE_HANDS = {"123": "ruce 1 až 3", "1": "ruka 1", "2": "ruka 2", "3": "ruka 3"}
 DEALS = 100
 DEALS_OTHER = 20
@@ -75,6 +86,8 @@ TOP = 15
 KEPT = 1.5
 SEED = 1
 TABLE_NAMES = {"start": "začátek dalšího slova", "first": "první jednotka dalšího slova", "ending": "koncovka dalšího slova"}
+CELLS = (("s", "aiin"), ("air", "al"), ("ar", "am"), ("e", "k"), ("o", "r"), ("o", "l"))
+HOOK_CELLS = (("s", "aiin"), ("r", "aiin"))
 CUT = 2.0
 DPI = 150
 SURFACE = "#fcfcfb"
@@ -86,34 +99,29 @@ OFTENER = "#e34948"
 
 
 def main() -> None:
+    args = parse_args()
+    setting = sources.using(args.transcription, args.alphabet)
     plt.rcParams["font.family"] = "DejaVu Sans"
     old = old_first_tables()
-    print("Seam table in the wheel's alphabet (canon_alphabet.unit_readings); weights 1/combinations of unit readings per word")
-    for hook in (False, True):
+    print(sources.banner(setting.pages(hands="123", layers=metrics.LAYERS[FIGURE_STACK])))
+    print("Seam table in the wheel's alphabet (box.sources: " + setting.describe() + "); weights 1/combinations of unit readings per spelling, the spellings of a word an equal share")
+    for hook, reader in readers(setting):
         print(f"\n\n################################ rs_hook {hook} ################################")
-        reader = Reader(hook)
         results = {}
         for stack in metrics.STACKS:
             deals = DEALS if stack == FIGURE_STACK else DEALS_OTHER
             print(f"\n##### stack {stack}")
             for hands in HANDS:
-                text = Text(corpus.paragraphs(metrics.LAYERS[stack], hands=hands), reader)
+                text = seam_text(setting, stack, hands, reader)
                 tables = {name: text.table(name, deals, random.Random(SEED)) for name in TABLE_NAMES}
                 results[stack, hands] = (text, tables)
                 print(f"  hands {hands:3}: {text.pairs:6.0f} pairs;  " + ";  ".join(f"{name} {t.bits:.3f} bits, null {t.null_bits:.3f}, above {t.bits - t.null_bits:.3f}" for name, t in tables.items()))
                 if stack != FIGURE_STACK:
-                    print(f"     strongest (first unit): " + "  ".join(f"-{show(r)}>{show(c)} {lift:.2f}" for r, c, lift, _, _ in tables["first"].strongest()[:8]))
+                    print("     strongest (first unit): " + "  ".join(f"-{show(r)}>{show(c)} {lift:.2f}" for r, c, lift, _, _ in tables["first"].strongest()[:8]))
             if stack == FIGURE_STACK:
                 print(f"  words capped at {MOST} combinations: {len(reader.capped)} types ({', '.join(sorted(reader.capped)[:8])})")
         for hands in HANDS:
-            text, tables = results[FIGURE_STACK, hands]
-            print(f"\n##### {FIGURE_STACK}, hands {hands}, rs_hook {hook}: {text.pairs:.0f} pairs")
-            for name, table in tables.items():
-                print(f"\n  == {name}: lift (z against the null)")
-                table.print()
-            print(f"\n  == strongest {TOP} cells, first unit (observed >= {STRONG_MIN:.0f}): row > column  lift  z  observed")
-            for r, c, lift, z, n in tables["first"].strongest()[:TOP]:
-                print(f"     -{show(r):6} > {show(c):6} {lift:5.2f}  z {z:6.1f}  {n:7.1f}")
+            print_tables(results[FIGURE_STACK, hands], hands, hook)
         for hands in ("23", "1"):
             compare(old.get(hands, {}), results[FIGURE_STACK, hands][1]["first"], hands)
         figure({hands: results[FIGURE_STACK, hands][1] for hands in FIGURE_HANDS}, hook)
@@ -123,6 +131,117 @@ def main() -> None:
             hook_changes(base, results)
         else:
             base = results
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the last word division only (bucket), hands 1 to 3, 1 and 2 with 3, without and with rs_hook; no figure."""
+    print(sources.banner(setting.pages(hands="123", layers=metrics.LAYERS[FIGURE_STACK])))
+    old = old_first_tables() if OLD_RUN.exists() else {}
+    measured: dict[bool, dict] = {}
+    for hook, reader in readers(setting):
+        found = {hands: seam_tables(setting, hands, reader) for hands in BATTERY_HANDS}
+        for hands, both in found.items():
+            print_tables(both, hands, hook)
+        if old and not hook:
+            for hands in ("23", "1"):
+                compare(old.get(hands, {}), found[hands][1]["first"], hands)
+        fits = {hands: groups_i90(found[hands][0], reader, hands) for hands in ("123", "1")}
+        measured[hook] = (found, fits)
+    if True in measured and False in measured:
+        hook_changes({(FIGURE_STACK, "123"): measured[False][0]["123"]}, {(FIGURE_STACK, "123"): measured[True][0]["123"]})
+    return seam_result(measured)
+
+
+def readers(setting: sources.Sources) -> list[tuple[bool, Reader]]:
+    """The reader of the alphabet, and beside it the same with rs_hook (canon point 6); one reader when it is hooked already."""
+    if setting.alphabet.rs_hook:
+        return [(True, Reader(setting.alphabet))]
+    return [(False, Reader(setting.alphabet)), (True, Reader(setting.hooked().alphabet))]
+
+
+def seam_text(setting: sources.Sources, stack: str, hands: str, reader: Reader) -> Text:
+    return Text(text_lines(setting.pages(hands=hands, layers=metrics.LAYERS[stack])), reader)
+
+
+def seam_tables(setting: sources.Sources, hands: str, reader: Reader) -> tuple[Text, dict[str, Table]]:
+    text = seam_text(setting, FIGURE_STACK, hands, reader)
+    return text, {name: text.table(name, DEALS, random.Random(SEED)) for name in TABLE_NAMES}
+
+
+def print_tables(found: tuple[Text, dict[str, Table]], hands: str, hook: bool) -> None:
+    text, tables = found
+    print(f"\n##### {FIGURE_STACK}, hands {hands}, rs_hook {hook}: {text.pairs:.0f} pairs;  " + ";  ".join(f"{name} {t.bits:.3f} bits, null {t.null_bits:.3f}, above {t.bits - t.null_bits:.3f}" for name, t in tables.items()))
+    for name, table in tables.items():
+        print(f"\n  == {name}: lift (z against the null)")
+        table.print()
+    print(f"\n  == strongest {TOP} cells, first unit (observed >= {STRONG_MIN:.0f}): row > column  lift  z  observed")
+    for r, c, lift, z, n in tables["first"].strongest()[:TOP]:
+        print(f"     -{show(r):6} > {show(c):6} {lift:5.2f}  z {z:6.1f}  {n:7.1f}")
+
+
+def seam_result(measured: dict[bool, tuple[dict, dict]]) -> result.Result:
+    plain = measured.get(False) or measured[True]
+    text, tables = plain[0]["123"]
+    first = tables["first"]
+    top = first.strongest()[0]
+    numbers = [
+        result.Number("pairs 123", text.pairs, "", "dvojic slov (ruce 1 až 3)"),
+        result.Number("first bits 123", first.bits, "bitu", "první jednotka nese"),
+        result.Number("first null bits 123", first.null_bits, "bitu", "nula"),
+        result.Number("first above null 123", first.bits - first.null_bits, "bitu", "první jednotka nad nulou"),
+        result.Number("start above null 123", tables["start"].bits - tables["start"].null_bits, "bitu", "začátek slova nad nulou"),
+        result.Number("ending above null 123", tables["ending"].bits - tables["ending"].null_bits, "bitu", "koncovka nad nulou"),
+        result.Number("top lift 123", top[2], "×", f"nejsilnější šev (-{show(top[0])}>{show(top[1])})"),
+    ]
+    numbers += cell_numbers(first, CELLS, "")
+    fits, judged = plain[1]["123"]
+    fits1, judged1 = plain[1]["1"]
+    numbers += [result.Number("I90 fits 123", fits, "", "skupin značek sedí"), result.Number("I90 judged 123", judged, "", "skupin posouzeno"), result.Number("I90 fits 1", fits1, "", "skupin sedí, ruka 1"), result.Number("I90 judged 1", judged1, "", "skupin posouzeno, ruka 1")]
+    hooked = ""
+    if False in measured and True in measured:
+        found, hook_fits = measured[True]
+        numbers += cell_numbers(found["123"][1]["first"], HOOK_CELLS, " hook")
+        numbers += [result.Number("I90 fits 123 hook", hook_fits["123"][0], "", "skupin sedí s háčkem r/s"), result.Number("I90 judged 123 hook", hook_fits["123"][1], "", "skupin posouzeno s háčkem r/s")]
+        hooked = f", s háčkem `r`/`s` {hook_fits['123'][0]} z {hook_fits['123'][1]}"
+    strongest = f"nejsilnější šev `-{show(top[0])}`>`{show(top[1])}` {result.czech(top[2])}× (z {result.czech(top[3])})"
+    if (top[0], top[1]) != ("s", "aiin") and first.cell("s", "aiin"):
+        lift_s, z_s = first.cell("s", "aiin")[:2]
+        strongest += f", `-s`>`aiin` {result.czech(lift_s)}× (z {result.czech(z_s)})"
+    sentence = (
+        f"Poslední jednotka slova říká o první jednotce dalšího slova {result.czech(first.bits - first.null_bits)} bitu nad nulou "
+        f"({result.czech(first.bits)} proti {result.czech(first.null_bits)}; ruce 1 až 3, poslední rozdělení, {result.czech(int(text.pairs))} dvojic); "
+        f"{strongest}; "
+        f"skupiny značek prstenců 1 a 3 (I90) sedí {fits} z {judged} (ruka 1 {fits1} z {judged1}{hooked})."
+    )
+    return result.Result(
+        name="seam_table_canon",
+        title="Tabulka švu v abecedě kola",
+        question="Co říká poslední jednotka slova o první jednotce, začátku a koncovce dalšího slova, čtené v abecedě kola, a sedí na tu tabulku skupiny značek prstenců 1 a 3?",
+        sentence=sentence,
+        numbers=tuple(numbers),
+        null=f"slova přeházená uvnitř řádku ({DEALS} losů), stejný kód a filtr; z buňky na liftu",
+        check=result.Check(None, "žádná zasazená, tabulka je popis textu; proti náhodě stojí z buněk vůči přeházení slov v řádku."),
+        verdict="popis",
+        facts=("I145", "I90"),
+        reads="jednotky abecedy kola, každé čtení každé varianty slova váhou; poslední rozdělení slov (bucket) na stránkách ZL, jeho dělení na jeho stránkách",
+    )
+
+
+def cell_numbers(table: Table, cells: tuple[tuple[str, str], ...], suffix: str) -> list[result.Number]:
+    out = []
+    for row, column in cells:
+        found = table.cell(row, column)
+        lift, z = found[:2] if found else (math.nan, math.nan)
+        name = f"-{row}>{column}{suffix}"
+        out += [result.Number(f"lift {name}", lift, "×", f"`{name.strip()}`"), result.Number(f"z {name}", z, "", f"z `{name.strip()}`")]
+    return out
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser.add_argument("--transcription", choices=sources.TRANSCRIPTIONS, default="remotefox")
+    parser.add_argument("--alphabet", default="canon", help="an alphabet profile name (box.sources.alphabet.named)")
+    return parser.parse_args()
 
 
 def old_first_tables() -> dict[str, dict[tuple[str, str], float]]:
@@ -189,7 +308,7 @@ def hook_changes(base: dict, hooked: dict) -> None:
         print(f"     -{show(row):6} > {show(column):6} {before[0]:5.2f} (z {before[1]:5.1f}) -> {after[0]:5.2f} (z {after[1]:5.1f})")
 
 
-def groups_i90(text: Text, reader: Reader, hands: str) -> None:
+def groups_i90(text: Text, reader: Reader, hands: str) -> tuple[int, int]:
     starts = text.starts()
     rings = reading.joined(ring_items())
     print(f"\n##### I90 in the wheel's units, {FIGURE_STACK}, hands {hands}, rs_hook {reader.rs_hook}: the last mark as the end, the start of the word after")
@@ -203,6 +322,7 @@ def groups_i90(text: Text, reader: Reader, hands: str) -> None:
                 fits += score >= 0.5
             print(f"     ring {ring[-1]}  [{' '.join(marks):8}] {after:10} (before it {before:9}) {told:9} text: {top}")
     print(f"     fits {fits} of {judged}")
+    return fits, judged
 
 
 def figure(tables: dict[str, dict], hook: bool) -> None:
@@ -254,4 +374,8 @@ def czech(value: float, places: int) -> str:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except ValueError as error:
+        print(f"error: {error}", file=sys.stderr)
+        sys.exit(1)
