@@ -1,0 +1,374 @@
+[run]
+date = 2026-10-30
+started = "2026-10-30 18:53 UTC"
+transcription = "remotefox"
+alphabet = "canon"
+alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+commit = "de96339b"
+fast = false
+only = "bench_neighbours"
+seconds = 12.538336515426636
+previous = "2026-10-30_analysis_zl_canon"
+
+[[result]]
+name = "wheel_atlas_page_turn"
+title = "Jedno otočení kola na stránku"
+question = "Skládají se slova jedné stránky z kusů kola, které leží o stejný počet míst řady od sebe, víc než slova rozdaná stránkám náhodně?"
+sentence = "Bez samotných písmen sdílí stránka jeden krok řady s nejlepším podílem 0,631, proti tokenům rozdaným v ruce z 9,95 a proti krokům permutovaným mezi slovy z 2,46; verdikt chce obě nad 3, jeden krok na stránku se tedy nepotvrdil."
+null = "A tokeny rozdané stránkám znovu v ruce, B množiny kroků permutované mezi slovy (20 losů)"
+verdict = "ne"
+facts = ["I198"]
+reads = "200 nejčastějších zapsaných slov knihy, jejich čtení skládá box.wheel.atlas (`sh` v devíti čteních, profil abecedy se neuplatní); tokeny v textu odstavců"
+banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
+script = "scripts/analysis/kolo/wheel_atlas_page_turn.py"
+transcription = "remotefox"
+alphabet = "canon"
+alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+started = "2026-10-30 18:39:44 UTC"
+seconds = 3.6043434143066406
+log = "wheel_atlas_page_turn_run.txt"
+check = { passed = true, what = "plant (polovina tokenů stránky přelosovaná na slova jednoho kroku) má být nad oběma nulami se z > 3 v obou průchodech, prošla.", numbers = [] }
+numbers = [
+  { name = "words letters", value = 117, unit = "", label = "slov připouští krok (s písmeny)" },
+  { name = "best share letters", value = 0.8119346733668342, unit = "", label = "nejlepší podíl stránky (s písmeny)" },
+  { name = "z A letters", value = 9.907105617767813, unit = "", label = "z proti nule A (s písmeny)" },
+  { name = "z B letters", value = 1.1529718678956646, unit = "", label = "z proti nule B (s písmeny)" },
+  { name = "plant z A letters", value = 49.821533332430015, unit = "", label = "z plantu proti A (s písmeny)" },
+  { name = "plant z B letters", value = 4.690563400536368, unit = "", label = "z plantu proti B (s písmeny)" },
+  { name = "words pieces", value = 86, unit = "", label = "slov připouští krok (jen kusy)" },
+  { name = "best share pieces", value = 0.6307641085400366, unit = "", label = "nejlepší podíl stránky (jen kusy)" },
+  { name = "z A pieces", value = 9.950049864112325, unit = "", label = "z proti nule A (jen kusy)" },
+  { name = "z B pieces", value = 2.4616262384757484, unit = "", label = "z proti nule B (jen kusy)" },
+  { name = "plant z A pieces", value = 84.8797733415091, unit = "", label = "z plantu proti A (jen kusy)" },
+  { name = "plant z B pieces", value = 13.662052726989875, unit = "", label = "z plantu proti B (jen kusy)" },
+]
+
+[[result]]
+name = "wheel_coverage_bound"
+title = "Strop: kolik rukopisu kolo vůbec napíše"
+question = "Kolik rukopisu napíše kolo f57v, když smí vzít jakoukoli souvislou část jakékoli položky pro každý kus slova znovu?"
+sentence = "I s úplnou volností napíše kolo z pěti dlouhých stránek podíl jednotek 0,989 a z ruky 2 0,981, podíl celých slov 0,951 a 0,921; kusů na celé slovo 1,92 v ruce 2 proti 1,77 u kola ze slov knihy (z 4,96): je to strop, ne důkaz, že kolo text píše."
+null = "položky kola rozdané znovu po jednotkách a položky nahrazené náhodnými slovy knihy téže délky (20 losů)"
+verdict = "popis"
+facts = ["I188"]
+reads = "jednotky abecedy kola se všemi čteními jako alternativami (hlavní podoba slova), pět stránek a ruce 1, 2, 3 (vrstva noise); kolo jeho čtením"
+banner = "box.sources: remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
+script = "scripts/analysis/kolo/wheel_coverage_bound.py"
+transcription = "remotefox"
+alphabet = "canon"
+alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+started = "2026-10-30 18:50:34 UTC"
+seconds = 25.79300355911255
+log = "wheel_coverage_bound_run.txt"
+check = { passed = true, what = "vlastní text kola pod celými položkami 1,00 (má být 1), ruka 2 s jednotkami zamíchanými ve slově 2,80 kusů na slovo proti 1,92 (má být víc), prošla.", numbers = [] }
+numbers = [
+  { name = "units any five pages", value = 0.9887445887445887, unit = "", label = "podíl jednotek, pět stránek" },
+  { name = "words any five pages", value = 0.9514955537590946, unit = "", label = "celá slova, pět stránek" },
+  { name = "pieces any five pages", value = 2.0203908241291417, unit = "", label = "kusů na slovo, pět stránek" },
+  { name = "units any hand 1", value = 0.982622825032159, unit = "", label = "podíl jednotek, ruka 1" },
+  { name = "words any hand 1", value = 0.93896484375, unit = "", label = "celá slova, ruka 1" },
+  { name = "pieces any hand 1", value = 1.8203848153926157, unit = "", label = "kusů na slovo, ruka 1" },
+  { name = "units any hand 2", value = 0.981229489350139, unit = "", label = "podíl jednotek, ruka 2" },
+  { name = "words any hand 2", value = 0.9210157781719728, unit = "", label = "celá slova, ruka 2" },
+  { name = "pieces any hand 2", value = 1.9249873289406993, unit = "", label = "kusů na slovo, ruka 2" },
+  { name = "units any hand 3", value = 0.9740566944882495, unit = "", label = "podíl jednotek, ruka 3" },
+  { name = "words any hand 3", value = 0.8890518505737209, unit = "", label = "celá slova, ruka 3" },
+  { name = "pieces any hand 3", value = 1.9584667637069384, unit = "", label = "kusů na slovo, ruka 3" },
+  { name = "null dealt pieces any five pages", value = 2.837000849617672, unit = "", label = "kusů na slovo v nule rozdané jednotky, pět stránek" },
+  { name = "null dealt z any five pages", value = -7.043759350102401, unit = "", label = "z kusů na slovo proti nule rozdané jednotky, pět stránek" },
+  { name = "null book pieces any five pages", value = 1.9858488208628973, unit = "", label = "kusů na slovo v nule slova knihy, pět stránek" },
+  { name = "null book z any five pages", value = 0.709240710344425, unit = "", label = "z kusů na slovo proti nule slova knihy, pět stránek" },
+  { name = "null dealt pieces any hand 2", value = 2.7353522554485554, unit = "", label = "kusů na slovo v nule rozdané jednotky, ruka 2" },
+  { name = "null dealt z any hand 2", value = -5.5039486657504, unit = "", label = "z kusů na slovo proti nule rozdané jednotky, ruka 2" },
+  { name = "null book pieces any hand 2", value = 1.7725829208528492, unit = "", label = "kusů na slovo v nule slova knihy, ruka 2" },
+  { name = "null book z any hand 2", value = 4.96215019493007, unit = "", label = "z kusů na slovo proti nule slova knihy, ruka 2" },
+  { name = "check written pieces", value = 1.9249873289406993, unit = "", label = "kusů na slovo, ruka 2" },
+  { name = "check shuffled pieces", value = 2.799493157627978, unit = "", label = "kusů na slovo, ruka 2 zamíchaná" },
+  { name = "check own text", value = 1.0, unit = "", label = "vlastní text kola pod celými položkami" },
+]
+
+[[result]]
+name = "word_start_beaks"
+title = "Zobáčky jako teleporty: začátky slov za zobáčky"
+question = "Berou se začátky slov z položek hned za třemi zobáčky prstence 1 víc než z náhodných míst kola?"
+sentence = "Začátky slov z oken za zobáčky nepopisují slova líp než náhodná okna téže velikosti: na prstenci 1 z 0,007 / 0,135 / −0,242, v oblouku přes prstence 1, 3, 4 z 1,17 / 1,51 / 1,36 (ruce 1 / 2 / 3; `q` jako značka), nejvýš z 1,51 ze všech 12 řádků."
+null = "tři okna po 3 položkách na náhodných místech prstence 1, tři oblouky po 30° přes prstence 1, 3, 4 (200 losů)"
+verdict = "slabé"
+facts = []
+reads = "jednotky abecedy kola, text odstavců po rukou; kolo f57v jeho čtením"
+banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL))"
+script = "scripts/analysis/kolo/word_start_beaks.py"
+transcription = "remotefox"
+alphabet = "canon"
+alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+started = "2026-10-30 18:40:15 UTC"
+seconds = 276.0357439517975
+log = "word_start_beaks_run.txt"
+check = { what = "vlastní zasazený text nemá (míru kontroluje word_start_likelihood); řádky dají jen platí nebo slabé, nikdy ne.", numbers = [] }
+numbers = [
+  { name = "value ring 1 1", value = -0.2520537460897785, unit = "bitu", label = "zisk oken za zobáčky (ring 1) proti prstenci 1, ruka 1" },
+  { name = "z ring 1 1", value = 0.007084006767850754, unit = "", label = "z oken za zobáčky (ring 1), ruka 1" },
+  { name = "value rings 134 1", value = -0.05295433298136043, unit = "bitu", label = "zisk oken za zobáčky (rings 134) proti prstenci 1, ruka 1" },
+  { name = "z rings 134 1", value = 1.1699508072416165, unit = "", label = "z oken za zobáčky (rings 134), ruka 1" },
+  { name = "value ring 1 2", value = -0.4858616585020368, unit = "bitu", label = "zisk oken za zobáčky (ring 1) proti prstenci 1, ruka 2" },
+  { name = "z ring 1 2", value = 0.13452610482156163, unit = "", label = "z oken za zobáčky (ring 1), ruka 2" },
+  { name = "value rings 134 2", value = -0.17285984308073754, unit = "bitu", label = "zisk oken za zobáčky (rings 134) proti prstenci 1, ruka 2" },
+  { name = "z rings 134 2", value = 1.5081475604122743, unit = "", label = "z oken za zobáčky (rings 134), ruka 2" },
+  { name = "value ring 1 3", value = -0.515593726415049, unit = "bitu", label = "zisk oken za zobáčky (ring 1) proti prstenci 1, ruka 3" },
+  { name = "z ring 1 3", value = -0.24218306833086595, unit = "", label = "z oken za zobáčky (ring 1), ruka 3" },
+  { name = "value rings 134 3", value = -0.14535413540871644, unit = "bitu", label = "zisk oken za zobáčky (rings 134) proti prstenci 1, ruka 3" },
+  { name = "z rings 134 3", value = 1.3633182732184748, unit = "", label = "z oken za zobáčky (rings 134), ruka 3" },
+  { name = "max z", value = 1.5081475604122743, unit = "", label = "nejvyšší z ze všech řádků" },
+]
+
+[[result]]
+name = "bench_neighbours"
+title = "Lavice a její sousedé"
+question = "Stojí vysoký znak v lavici tam, kde slovo přechází z kusu na samotné znaky řady, a je `sh` totéž zařízení?"
+sentence = "Podíl výskytů, po kterých jdou ve slově už jen znaky řady, je po vysokém znaku v lavici o 0,099 / 0,345 / 0,375 vyšší než po holém (ruce 1 / 2 / 3, z 8,21 / 15,6 / 10,6); totéž u `sh` proti holému s r d z 33,5 / 33,8 / 31,9; krok +4 po řadě z 4,16 / 0,826 / 3,14."
+null = "příznak lavice rozdaný mezi výskyty téhož znaku v ruce (20 losů)"
+verdict = "platí"
+facts = ["I215"]
+reads = "zapsané EVA slova (lavice čtená jako e + znak + e jen pro test řady; profil abecedy se neuplatní), prvních 10 000 slov ruky"
+banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
+script = "scripts/analysis/lavice/bench_neighbours.py"
+transcription = "remotefox"
+alphabet = "canon"
+alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+started = "2026-10-30 18:53:31 UTC"
+seconds = 12.538336515426636
+log = "bench_neighbours_run.txt"
+check = { passed = true, what = "zasazená lavice o síle 0,2 má vyjít se z ≥ 3 (medián z 16,0), náhodně vrácené lavice pod |z| < 2 (medián z −0,732), prošla.", numbers = [{ name = "plant z", value = 16.017255457254734, unit = "", label = "z zasazené lavice 0,2" }, { name = "random z", value = -0.7315312735941535, unit = "", label = "z náhodných lavic" }] }
+numbers = [
+  { name = "value 1", value = 0.09897668692775263, unit = "", label = "jen znaky řady po lavici minus po holém, ruka 1" },
+  { name = "z 1", value = 8.213395107408868, unit = "", label = "z (jen znaky řady po lavici minus po holém), ruka 1" },
+  { name = "first 1", value = 0.3758773392150325, unit = "", label = "první znak na konci řady, ruka 1" },
+  { name = "first z 1", value = 34.76489230481224, unit = "", label = "z (první znak na konci řady), ruka 1" },
+  { name = "step4 1", value = 0.05706075635308363, unit = "", label = "krok +4, ruka 1" },
+  { name = "step4 z 1", value = 4.157633842859238, unit = "", label = "z (krok +4), ruka 1" },
+  { name = "plume 1", value = 0.5907164361998549, unit = "", label = "jen znaky řady po `sh` minus po holém s r d, ruka 1" },
+  { name = "plume z 1", value = 33.45123926793014, unit = "", label = "z (jen znaky řady po `sh` minus po holém s r d), ruka 1" },
+  { name = "value 2", value = 0.34480838091114907, unit = "", label = "jen znaky řady po lavici minus po holém, ruka 2" },
+  { name = "z 2", value = 15.611195854535849, unit = "", label = "z (jen znaky řady po lavici minus po holém), ruka 2" },
+  { name = "first 2", value = 0.369633628270693, unit = "", label = "první znak na konci řady, ruka 2" },
+  { name = "first z 2", value = 16.285885908165014, unit = "", label = "z (první znak na konci řady), ruka 2" },
+  { name = "step4 2", value = 0.01599436499803608, unit = "", label = "krok +4, ruka 2" },
+  { name = "step4 z 2", value = 0.8262557302605545, unit = "", label = "z (krok +4), ruka 2" },
+  { name = "plume 2", value = 0.37823766947209025, unit = "", label = "jen znaky řady po `sh` minus po holém s r d, ruka 2" },
+  { name = "plume z 2", value = 33.78639379598744, unit = "", label = "z (jen znaky řady po `sh` minus po holém s r d), ruka 2" },
+  { name = "value 3", value = 0.374566841031839, unit = "", label = "jen znaky řady po lavici minus po holém, ruka 3" },
+  { name = "z 3", value = 10.593007026310575, unit = "", label = "z (jen znaky řady po lavici minus po holém), ruka 3" },
+  { name = "first 3", value = 0.42586195093855045, unit = "", label = "první znak na konci řady, ruka 3" },
+  { name = "first z 3", value = 13.66884970217195, unit = "", label = "z (první znak na konci řady), ruka 3" },
+  { name = "step4 3", value = 0.03940948132447719, unit = "", label = "krok +4, ruka 3" },
+  { name = "step4 z 3", value = 3.1413951830639197, unit = "", label = "z (krok +4), ruka 3" },
+  { name = "plume 3", value = 0.3813329458490749, unit = "", label = "jen znaky řady po `sh` minus po holém s r d, ruka 3" },
+  { name = "plume z 3", value = 31.920358254811156, unit = "", label = "z (jen znaky řady po `sh` minus po holém s r d), ruka 3" },
+]
+
+[[result]]
+name = "q_origin"
+title = "Odkud je `q` na začátku slova"
+question = "Je `q` volná předpona, značka nastavení, stopa položky `qokar`, přepis podle místa, nebo šev přes `q`?"
+sentence = "Na pěti dlouhých stránkách (438 slov na `o`, `q` u 0,336) závisí `q` na konci předchozího slova (0,109 bitu, p 0,002) a na jednotce za `o` (0,203 bitu, p 0,002); podpis spustí z položky `qokar`, šev přes `q`; mlčí volná předpona; nerozlišitelné zůstávají značka nastavení, přepis podle místa nebo stránky."
+null = "příznak `q` permutovaný uvnitř stránky (400 permutací), p jednostranné, hranice 0.01"
+verdict = "zčásti"
+facts = ["I160"]
+reads = "jednotky abecedy kola pojmenované prvním čtením (třída čtení), text odstavců a kruhu pěti stránek"
+banner = "box.sources: remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
+script = "scripts/analysis/q/q_origin.py"
+transcription = "remotefox"
+alphabet = "canon"
+alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+started = "2026-10-30 18:45:03 UTC"
+seconds = 10.498865127563477
+log = "q_origin_run.txt"
+check = { passed = true, what = "šest zasazených textů velikosti každého rozsahu (30 na hypotézu, chyby písaře 0,030); hypotéza se počítá, jen když její podpis najde vlastní plant v ≥ 0,500 textů a cizí v ≤ 0,200; nerozlišitelné: 2 z 5.", numbers = [] }
+numbers = [
+  { name = "population", value = 438, unit = "", label = "slov na `o` (jádro)" },
+  { name = "q rate", value = 0.3356164383561644, unit = "", label = "podíl `q`" },
+  { name = "prev_end", value = 0.10924587894149362, unit = "bitu", label = "prev_end" },
+  { name = "prev_end p", value = 0.0024937655860349127, unit = "", label = "p prev_end" },
+  { name = "prev_end_rs", value = 0.10690176321951415, unit = "bitu", label = "prev_end_rs" },
+  { name = "prev_end_rs p", value = 0.0024937655860349127, unit = "", label = "p prev_end_rs" },
+  { name = "place", value = 0.016734353677451352, unit = "bitu", label = "place" },
+  { name = "place p", value = 0.017456359102244388, unit = "", label = "p place" },
+  { name = "page", value = 0.04026018314018961, unit = "bitu", label = "page" },
+  { name = "page p", value = 0.0024937655860349127, unit = "", label = "p page" },
+  { name = "next_unit", value = 0.20319762514354175, unit = "bitu", label = "next_unit" },
+  { name = "next_unit p", value = 0.0024937655860349127, unit = "", label = "p next_unit" },
+  { name = "next_word", value = 0.07502713933946044, unit = "bitu", label = "next_word" },
+  { name = "next_word p", value = 0.00997506234413965, unit = "", label = "p next_word" },
+  { name = "core", value = 0.5541434859936135, unit = "bitu", label = "core" },
+  { name = "core p", value = 0.0024937655860349127, unit = "", label = "p core" },
+  { name = "okar", value = 0.36867943053510066, unit = "jednotek", label = "okar" },
+  { name = "okar p", value = 0.0024937655860349127, unit = "", label = "p okar" },
+  { name = "a_drop z", value = -1.3011834499234514, unit = "", label = "z a_drop" },
+  { name = "a_y z", value = 3.220424068293702, unit = "", label = "z a_y" },
+  { name = "fires", value = 2, unit = "", label = "podpisů, které na pěti stránkách spustí" },
+]
+
+[[result]]
+name = "qo_after_y_pages"
+title = "Vazba `-y` → `qo-` po stránkách"
+question = "Mění se síla vazby `-y` → `qo-` od stránky ke stránce víc, než udělá samo vzorkování?"
+sentence = "Slovo na `qo-` stojí po slově na `-y` 1,58 / 1,68 / 1,78× častěji než jinde (ruce 1 / 2 / 3) a rozptyl té vazby mezi stránkami je proti vzorkování z −2,18 / −0,458 / −0,281."
+null = "vazba stejná na každé stránce, k ~ Binomial(n_y, R × base), 200 losů"
+verdict = "kontrola neprošla"
+facts = ["I234"]
+reads = "kanonická (první) čtení jednotek, text odstavců po rukou"
+banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL))"
+script = "scripts/analysis/q/qo_after_y_pages.py"
+transcription = "remotefox"
+alphabet = "canon"
+alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+started = "2026-10-30 18:45:13 UTC"
+seconds = 6.461465120315552
+log = "qo_after_y_pages_run.txt"
+check = { passed = false, what = "zasazený text (ruka 2, každá druhá stránka bez vazby) má vyjít nad nulou se z ≥ 3, vyšel se z 0,982.", numbers = [{ name = "plant z", value = 0.9821416976528629, unit = "", label = "z zasazeného textu" }] }
+numbers = [
+  { name = "R 1", value = 1.5790755527061286, unit = "×", label = "poměr ruky 1" },
+  { name = "spread z 1", value = -2.1750692263719977, unit = "", label = "z rozptylu stránek, ruka 1" },
+  { name = "pages 1", value = 105.0, unit = "", label = "stránek, ruka 1" },
+  { name = "R 2", value = 1.684063303912205, unit = "×", label = "poměr ruky 2" },
+  { name = "spread z 2", value = -0.45838168664216, unit = "", label = "z rozptylu stránek, ruka 2" },
+  { name = "pages 2", value = 46.0, unit = "", label = "stránek, ruka 2" },
+  { name = "R 3", value = 1.7785296463264555, unit = "×", label = "poměr ruky 3" },
+  { name = "spread z 3", value = -0.2811674505548776, unit = "", label = "z rozptylu stránek, ruka 3" },
+  { name = "pages 3", value = 31.0, unit = "", label = "stránek, ruka 3" },
+]
+
+[[result]]
+name = "seam_table_canon"
+title = "Tabulka švu v abecedě kola"
+question = "Co říká poslední jednotka slova o první jednotce, začátku a koncovce dalšího slova, čtené v abecedě kola, a sedí na tu tabulku skupiny značek prstenců 1 a 3?"
+sentence = "Poslední jednotka slova říká o první jednotce dalšího slova 0,191 bitu nad nulou (0,213 proti 0,022; ruce 1 až 3, poslední rozdělení, 28 381 dvojic); nejsilnější šev `-s`>`aiin` 7,50× (z 17,0); skupiny značek prstenců 1 a 3 (I90) sedí 12 z 14 (ruka 1 12 z 13, s háčkem `r`/`s` 13 z 15)."
+null = "slova přeházená uvnitř řádku (100 losů), stejný kód a filtr; z buňky na liftu"
+verdict = "popis"
+facts = ["I145", "I90"]
+reads = "jednotky abecedy kola, každé čtení každé varianty slova váhou; poslední rozdělení slov (bucket) na stránkách ZL, jeho dělení na jeho stránkách"
+banner = ""
+script = "scripts/analysis/sev/seam_table_canon.py"
+transcription = "remotefox"
+alphabet = "canon"
+alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+started = "2026-10-30 18:45:20 UTC"
+seconds = 16.863430738449097
+log = "seam_table_canon_run.txt"
+check = { what = "žádná zasazená, tabulka je popis textu; proti náhodě stojí z buněk vůči přeházení slov v řádku.", numbers = [] }
+numbers = [
+  { name = "pairs 123", value = 28381.0, unit = "", label = "dvojic slov (ruce 1 až 3)" },
+  { name = "first bits 123", value = 0.21284897230021882, unit = "bitu", label = "první jednotka nese" },
+  { name = "first null bits 123", value = 0.02155745843564419, unit = "bitu", label = "nula" },
+  { name = "first above null 123", value = 0.19129151386457463, unit = "bitu", label = "první jednotka nad nulou" },
+  { name = "start above null 123", value = 0.08538520096712214, unit = "bitu", label = "začátek slova nad nulou" },
+  { name = "ending above null 123", value = 0.028357033454429914, unit = "bitu", label = "koncovka nad nulou" },
+  { name = "top lift 123", value = 7.497998387947029, unit = "×", label = "nejsilnější šev (-s>aiin)" },
+  { name = "lift -s>aiin", value = 7.497998387947029, unit = "×", label = "`-s>aiin`" },
+  { name = "z -s>aiin", value = 17.02532566660097, unit = "", label = "z `-s>aiin`" },
+  { name = "lift -air>al", value = 5.878265372168284, unit = "×", label = "`-air>al`" },
+  { name = "z -air>al", value = 5.945762084551721, unit = "", label = "z `-air>al`" },
+  { name = "lift -ar>am", value = 5.276942742832478, unit = "×", label = "`-ar>am`" },
+  { name = "z -ar>am", value = 7.952099083274469, unit = "", label = "z `-ar>am`" },
+  { name = "lift -e>k", value = 4.900434063166983, unit = "×", label = "`-e>k`" },
+  { name = "z -e>k", value = 10.35152637792214, unit = "", label = "z `-e>k`" },
+  { name = "lift -o>r", value = 4.051328925070642, unit = "×", label = "`-o>r`" },
+  { name = "z -o>r", value = 14.185115310988389, unit = "", label = "z `-o>r`" },
+  { name = "lift -o>l", value = 2.9945517155381616, unit = "×", label = "`-o>l`" },
+  { name = "z -o>l", value = 13.32043943081101, unit = "", label = "z `-o>l`" },
+  { name = "I90 fits 123", value = 12, unit = "", label = "skupin značek sedí" },
+  { name = "I90 judged 123", value = 14, unit = "", label = "skupin posouzeno" },
+  { name = "I90 fits 1", value = 12, unit = "", label = "skupin sedí, ruka 1" },
+  { name = "I90 judged 1", value = 13, unit = "", label = "skupin posouzeno, ruka 1" },
+  { name = "lift -s>aiin hook", value = 4.986658020042406, unit = "×", label = "`-s>aiin hook`" },
+  { name = "z -s>aiin hook", value = 21.28595722027561, unit = "", label = "z `-s>aiin hook`" },
+  { name = "lift -r>aiin hook", value = 4.986658020042406, unit = "×", label = "`-r>aiin hook`" },
+  { name = "z -r>aiin hook", value = 21.28595722027561, unit = "", label = "z `-r>aiin hook`" },
+  { name = "I90 fits 123 hook", value = 13, unit = "", label = "skupin sedí s háčkem r/s" },
+  { name = "I90 judged 123 hook", value = 15, unit = "", label = "skupin posouzeno s háčkem r/s" },
+]
+
+[[result]]
+name = "seam_without_state"
+title = "Šev bez stavu"
+question = "Je šev rukopisu silnější, než co latina pronese šifrou bez stavu?"
+sentence = "Šev rukou 1 / 2 / 3 je 0,111 / 0,225 / 0,243 bitu, proti stropu šifer bez stavu 0,150 bitu z −13,6 / 23,8 / 39,3; stroj s polohou přenesenou přes slovo dá 0,282 bitu, nejsilnější latina syrová 0,145."
+null = "slova permutovaná v řádku, stejný kód (20 losů nuly v řádku)"
+verdict = "nerozhodnuto"
+facts = ["I214"]
+reads = "jedno čtení typu slova (MDL, box.control.hands), 10 000 tokenů na ruku; vedle háček r/s"
+banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
+script = "scripts/analysis/sev/seam_without_state.py"
+transcription = "remotefox"
+alphabet = "canon"
+alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+started = "2026-10-30 18:45:37 UTC"
+seconds = 25.87932252883911
+log = "seam_without_state_run.txt"
+check = { passed = true, what = "stroj se stavem musí strop přeskočit, každý stroj bez stavu a latina pod ním, permutovaný text nad ním ne: prošla.", numbers = [] }
+numbers = [
+  { name = "edge 1", value = 0.11087065818923929, unit = "bitu", label = "šev ruky 1" },
+  { name = "ceiling z 1", value = -13.61998894665871, unit = "", label = "z nad stropem, ruka 1" },
+  { name = "edge 2", value = 0.22508249778984668, unit = "bitu", label = "šev ruky 2" },
+  { name = "ceiling z 2", value = 23.832085199023428, unit = "", label = "z nad stropem, ruka 2" },
+  { name = "edge 3", value = 0.24250649437000346, unit = "bitu", label = "šev ruky 3" },
+  { name = "ceiling z 3", value = 39.29782115471913, unit = "", label = "z nad stropem, ruka 3" },
+  { name = "carried edge", value = 0.2823769502059448, unit = "bitu", label = "stroj s polohou přes slovo" },
+  { name = "latin raw max", value = 0.14496021331724146, unit = "bitu", label = "latina syrová, nejvýš" },
+]
+
+[[result]]
+name = "i_state_mark"
+title = "Počet `i` v rodině `a` jako vlastnost stránky"
+question = "Je počet `i` v `ain` / `aiin` / `aiiin` vlastností stránky (konfigurace kola), nebo slova?"
+sentence = "Počet `i` v rodině `a` při stejném zbytku slova závisí na stránce se z 1,84 / 11,8 / 12,8 (ruce 1 / 2 / 3), stránka koreluje přes slova se z 3,09 / 31,8 / 49,1 a soused z rodiny v řádku se z 0,094 / 0,425 / 2,26: jde se stránkou (konfigurace kola)."
+null = "stránky permutované mezi tokeny téhož klíče v ruce; u souseda hodnoty permutované v buňce klíč × stránka × první řádek odstavce"
+verdict = "platí"
+facts = ["I220"]
+reads = "zapsané EVA hlavní podoby slova (běh `i` uvnitř jednotky rodiny `a`; profil abecedy se neuplatní), text odstavců po rukou, slova s ? vynechaná"
+banner = "box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
+script = "scripts/analysis/stranka/i_state_mark.py"
+transcription = "remotefox"
+alphabet = "canon"
+alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+started = "2026-10-30 18:51:00 UTC"
+seconds = 58.890592098236084
+log = "i_state_mark_run.txt"
+check = { passed = true, what = "zasazená stránka 0,4 (A, B) a řádek 0,8 (D) musí vyjít, rozdané hodnoty a vazba na slovo ne; prošla.", numbers = [] }
+numbers = [
+  { name = "A z hand 1", value = 1.839928448372737, unit = "", label = "z počtu `i` podle stránky (A), ruka 1" },
+  { name = "A z hand 2", value = 11.796537282481191, unit = "", label = "z počtu `i` podle stránky (A), ruka 2" },
+  { name = "A z hand 3", value = 12.781469553621058, unit = "", label = "z počtu `i` podle stránky (A), ruka 3" },
+  { name = "B cross_z hand 1", value = 3.092282813912742, unit = "", label = "z korelace stránky přes slova (B), ruka 1" },
+  { name = "B cross_z hand 2", value = 31.792547743605283, unit = "", label = "z korelace stránky přes slova (B), ruka 2" },
+  { name = "B cross_z hand 3", value = 49.09051344104598, unit = "", label = "z korelace stránky přes slova (B), ruka 3" },
+  { name = "D z hand 1", value = 0.09368483680149299, unit = "", label = "z souseda v řádku (D), ruka 1" },
+  { name = "D z hand 2", value = 0.4252162678798067, unit = "", label = "z souseda v řádku (D), ruka 2" },
+  { name = "D z hand 3", value = 2.261239107083088, unit = "", label = "z souseda v řádku (D), ruka 3" },
+]
+
+[[result]]
+name = "minim_agreement"
+title = "Počítá ZL tahy `i` jako jeho čtení?"
+question = "Liší se počet `i` ve slovech jeho čtení f49v a f66r od ZL natolik, že by efekt stránky v počtu `i` (I220) mohl být přepisovatelův?"
+sentence = "Na f49v a f66r má 2 z 415 dvojic slov (0,005; ze slov s `i` 2 z 59) jiný počet `i` v přepisu remotefox než v ZL: ZL počítá tahy `i` spolehlivě (prahy 0,050 a 0,100)."
+null = "žádná, popis (prahy 5 % a 10 % stanovené předem)"
+verdict = "popis"
+facts = ["I220"]
+reads = "zapsané EVA hlavní podoby slova (abeceda se neuplatní), text odstavců f49v a f66r"
+banner = "box.sources: remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y"
+script = "scripts/analysis/stranka/minim_agreement.py"
+transcription = "remotefox"
+alphabet = "canon"
+alphabet_sha = "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+started = "2026-10-30 18:47:01 UTC"
+seconds = 0.1423017978668213
+log = "minim_agreement_run.txt"
+check = { what = "žádná, popis dvou přepisů slovo po slově.", numbers = [] }
+numbers = [
+  { name = "units", value = 415, unit = "", label = "dvojic slov" },
+  { name = "differ", value = 2, unit = "", label = "s jiným počtem `i`" },
+  { name = "share", value = 0.004819277108433735, unit = "", label = "podíl" },
+  { name = "share f49v", value = 0.007692307692307693, unit = "", label = "podíl na f49v" },
+  { name = "share f66r", value = 0.0035087719298245615, unit = "", label = "podíl na f66r" },
+]

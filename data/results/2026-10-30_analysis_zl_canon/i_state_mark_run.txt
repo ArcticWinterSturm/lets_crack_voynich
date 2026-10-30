@@ -1,0 +1,379 @@
+battery: i_state_mark, transcription zl, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 18:49:35 UTC
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: i_state_mark A (K1 0.4)
+registered 2026-10-30T18:49:36Z before any measurement; rule sha256 2397ca63db068f866bdd4f11b2227aa1f152b70cf95af7289eb8300202cc6756
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "box.language.e_state.measure",
+ "measure sha256": "2b2be4af8a657ace6adb638660d7ce3ba3133eeeef7e38fa09387b5433cea79d",
+ "name": "i_state_mark A (K1 0.4)",
+ "plant": null,
+ "rule": {
+  "changes": "K1 moved to the plant 0.4 after the look (the plant of the row calibrated on the dealt text, K1 at 0.2 may be the limit of the plant, not of the measure).",
+  "checks": [
+   {
+    "candidates": "page 0.4",
+    "condition": "z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "skeleton 0.4"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "page 0.2",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "(a) number of i | word without it\nRemoteFox (26 Oct): by the page (\"nastavení / skok\"): A holds, B holds (a setting of the page), D does not hold.\nFable: \"nevím, pro i nikdo neměřil\" (no prediction).\nMine (the agent's, before the run; only the counts of ain / aiin / aiiin per hand seen: 229 / 1235 / 24, 594 / 915 /\n  45, 774 / 1384 / 41): A holds in hands 2 and 3, hand 1 under 3 (hardly any ain against aiin); B under 3 in at\n  least two hands (whole words like dain / daiin preferred by pages, not a setting); D under 3 everywhere.\nRules (fixed before the run, the rules of e_state_mark A, B, D with this prediction): A holds z >= 3, K1 \"page 0.2\"\n  and \"page 0.4\" median z >= 3, K2 \"0 dealt\" and \"skeleton 0.4\" z >= 3 in at most 0.1, power 0.5 x the median excess\n  of \"page 0.2\"; B the same on cross_z; D holds z >= 3, K1 \"line 0.8\" median z >= 3, K2 \"0 dealt\", \"skeleton 0.4\",\n  \"page 0.4\" z >= 3 in at most 0.1, power 0.5 x the median excess of \"line 0.8\". A failed check: under resolution,\n  no word.\nCalibration before the run (dealt hands, plants only, no manuscript number): line 0.4 / 0.8 z 2.2 / 6.5, 3.5 / 5.9,\n  2.6 / 11.1 in hands 1 / 2 / 3 (292 / 457 / 874 pairs), page 0.4 -1.1 / -0.2 / 1.5; so D's K1 is on line 0.8 only\n  (e_state_mark had line 0.4 and 0.8) and its power on half of that plant.\nDecision (fixed before the run): \"by the page\" fits when A holds in >= 2 hands and D holds in no hand (B holds in >= 2\n  hands: a setting of the page; else not told from a page vocabulary of whole words). \"Not by the page\" when A is\n  \"no\" in >= 2 hands. Otherwise undecided.",
+  "show": [
+   "tokens",
+   "kept",
+   "h",
+   "excess",
+   "z",
+   "normed",
+   "cross",
+   "cross_z"
+  ]
+ },
+ "script": "i_state_mark.py",
+ "script sha256": "4b44e8824b89edde499bf5fd95186154c67243fd505df73968325cece6dc3c3f",
+ "seed": 2628,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "f42ea8aa302a262e70b5c9e61ef5e05a41b58943717253329a84dccf87b4d80e"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  (a) number of i | word without it
+  RemoteFox (26 Oct): by the page ("nastavení / skok"): A holds, B holds (a setting of the page), D does not hold.
+  Fable: "nevím, pro i nikdo neměřil" (no prediction).
+  Mine (the agent's, before the run; only the counts of ain / aiin / aiiin per hand seen: 229 / 1235 / 24, 594 / 915 /
+    45, 774 / 1384 / 41): A holds in hands 2 and 3, hand 1 under 3 (hardly any ain against aiin); B under 3 in at
+    least two hands (whole words like dain / daiin preferred by pages, not a setting); D under 3 everywhere.
+  Rules (fixed before the run, the rules of e_state_mark A, B, D with this prediction): A holds z >= 3, K1 "page 0.2"
+    and "page 0.4" median z >= 3, K2 "0 dealt" and "skeleton 0.4" z >= 3 in at most 0.1, power 0.5 x the median excess
+    of "page 0.2"; B the same on cross_z; D holds z >= 3, K1 "line 0.8" median z >= 3, K2 "0 dealt", "skeleton 0.4",
+    "page 0.4" z >= 3 in at most 0.1, power 0.5 x the median excess of "line 0.8". A failed check: under resolution,
+    no word.
+  Calibration before the run (dealt hands, plants only, no manuscript number): line 0.4 / 0.8 z 2.2 / 6.5, 3.5 / 5.9,
+    2.6 / 11.1 in hands 1 / 2 / 3 (292 / 457 / 874 pairs), page 0.4 -1.1 / -0.2 / 1.5; so D's K1 is on line 0.8 only
+    (e_state_mark had line 0.4 and 0.8) and its power on half of that plant.
+  Decision (fixed before the run): "by the page" fits when A holds in >= 2 hands and D holds in no hand (B holds in >= 2
+    hands: a setting of the page; else not told from a page vocabulary of whole words). "Not by the page" when A is
+    "no" in >= 2 hands. Otherwise undecided.
+changes of the tool after an earlier look (known before this run):
+  K1 moved to the plant 0.4 after the look (the plant of the row calibrated on the dealt text, K1 at 0.2 may be the limit of the plant, not of the measure).
+
+CONTROL box.control 0.1: i_state_mark B
+registered 2026-10-30T18:49:36Z before any measurement; rule sha256 438e506518c47060e2ceecab731a6c8118f712064a446711a5de79f97a03cce6
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "box.language.e_state.measure",
+ "measure sha256": "2b2be4af8a657ace6adb638660d7ce3ba3133eeeef7e38fa09387b5433cea79d",
+ "name": "i_state_mark B",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "page 0.2",
+    "condition": "cross_z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "page 0.4",
+    "condition": "cross_z >= 3",
+    "name": "K1 0.4",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "skeleton 0.4"
+    ],
+    "condition": "cross_z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "cross_z >= 3",
+  "power": {
+   "effect": "cross_excess",
+   "power": 0.8,
+   "reference": "page 0.2",
+   "sd": "cross_sd",
+   "share": 0.5
+  },
+  "prediction": "(b) cross-word correlation of the page\nRemoteFox (26 Oct): by the page (\"nastavení / skok\"): A holds, B holds (a setting of the page), D does not hold.\nFable: \"nevím, pro i nikdo neměřil\" (no prediction).\nMine (the agent's, before the run; only the counts of ain / aiin / aiiin per hand seen: 229 / 1235 / 24, 594 / 915 /\n  45, 774 / 1384 / 41): A holds in hands 2 and 3, hand 1 under 3 (hardly any ain against aiin); B under 3 in at\n  least two hands (whole words like dain / daiin preferred by pages, not a setting); D under 3 everywhere.\nRules (fixed before the run, the rules of e_state_mark A, B, D with this prediction): A holds z >= 3, K1 \"page 0.2\"\n  and \"page 0.4\" median z >= 3, K2 \"0 dealt\" and \"skeleton 0.4\" z >= 3 in at most 0.1, power 0.5 x the median excess\n  of \"page 0.2\"; B the same on cross_z; D holds z >= 3, K1 \"line 0.8\" median z >= 3, K2 \"0 dealt\", \"skeleton 0.4\",\n  \"page 0.4\" z >= 3 in at most 0.1, power 0.5 x the median excess of \"line 0.8\". A failed check: under resolution,\n  no word.\nCalibration before the run (dealt hands, plants only, no manuscript number): line 0.4 / 0.8 z 2.2 / 6.5, 3.5 / 5.9,\n  2.6 / 11.1 in hands 1 / 2 / 3 (292 / 457 / 874 pairs), page 0.4 -1.1 / -0.2 / 1.5; so D's K1 is on line 0.8 only\n  (e_state_mark had line 0.4 and 0.8) and its power on half of that plant.\nDecision (fixed before the run): \"by the page\" fits when A holds in >= 2 hands and D holds in no hand (B holds in >= 2\n  hands: a setting of the page; else not told from a page vocabulary of whole words). \"Not by the page\" when A is\n  \"no\" in >= 2 hands. Otherwise undecided.",
+  "show": [
+   "tokens",
+   "kept",
+   "cross",
+   "cross_null",
+   "cross_excess",
+   "cross_z"
+  ]
+ },
+ "script": "i_state_mark.py",
+ "script sha256": "4b44e8824b89edde499bf5fd95186154c67243fd505df73968325cece6dc3c3f",
+ "seed": 2629,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "f42ea8aa302a262e70b5c9e61ef5e05a41b58943717253329a84dccf87b4d80e"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  (b) cross-word correlation of the page
+  RemoteFox (26 Oct): by the page ("nastavení / skok"): A holds, B holds (a setting of the page), D does not hold.
+  Fable: "nevím, pro i nikdo neměřil" (no prediction).
+  Mine (the agent's, before the run; only the counts of ain / aiin / aiiin per hand seen: 229 / 1235 / 24, 594 / 915 /
+    45, 774 / 1384 / 41): A holds in hands 2 and 3, hand 1 under 3 (hardly any ain against aiin); B under 3 in at
+    least two hands (whole words like dain / daiin preferred by pages, not a setting); D under 3 everywhere.
+  Rules (fixed before the run, the rules of e_state_mark A, B, D with this prediction): A holds z >= 3, K1 "page 0.2"
+    and "page 0.4" median z >= 3, K2 "0 dealt" and "skeleton 0.4" z >= 3 in at most 0.1, power 0.5 x the median excess
+    of "page 0.2"; B the same on cross_z; D holds z >= 3, K1 "line 0.8" median z >= 3, K2 "0 dealt", "skeleton 0.4",
+    "page 0.4" z >= 3 in at most 0.1, power 0.5 x the median excess of "line 0.8". A failed check: under resolution,
+    no word.
+  Calibration before the run (dealt hands, plants only, no manuscript number): line 0.4 / 0.8 z 2.2 / 6.5, 3.5 / 5.9,
+    2.6 / 11.1 in hands 1 / 2 / 3 (292 / 457 / 874 pairs), page 0.4 -1.1 / -0.2 / 1.5; so D's K1 is on line 0.8 only
+    (e_state_mark had line 0.4 and 0.8) and its power on half of that plant.
+  Decision (fixed before the run): "by the page" fits when A holds in >= 2 hands and D holds in no hand (B holds in >= 2
+    hands: a setting of the page; else not told from a page vocabulary of whole words). "Not by the page" when A is
+    "no" in >= 2 hands. Otherwise undecided.
+changes of the tool after an earlier look (known before this run):
+  none
+
+CONTROL box.control 0.1: i_state_mark D
+registered 2026-10-30T18:49:36Z before any measurement; rule sha256 9421f045f682d3ee16596dff8ecbff778021c111b7d051614214d6495e453bcb
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.stranka.e_state_mark.neighbours",
+ "measure sha256": "c7f9865e1a05b604a2fa8e11c8eb506b40b767d46ed8d88c3a745c211e453597",
+ "name": "i_state_mark D",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "line 0.8",
+    "condition": "z >= 3",
+    "name": "K1 0.8",
+    "summary": "median"
+   },
+   {
+    "candidates": [
+     "0 dealt",
+     "skeleton 0.4",
+     "page 0.4"
+    ],
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "line 0.8",
+   "sd": "sd",
+   "share": 0.5
+  },
+  "prediction": "(d) the next word of the family in the line, beyond the page\nRemoteFox (26 Oct): by the page (\"nastavení / skok\"): A holds, B holds (a setting of the page), D does not hold.\nFable: \"nevím, pro i nikdo neměřil\" (no prediction).\nMine (the agent's, before the run; only the counts of ain / aiin / aiiin per hand seen: 229 / 1235 / 24, 594 / 915 /\n  45, 774 / 1384 / 41): A holds in hands 2 and 3, hand 1 under 3 (hardly any ain against aiin); B under 3 in at\n  least two hands (whole words like dain / daiin preferred by pages, not a setting); D under 3 everywhere.\nRules (fixed before the run, the rules of e_state_mark A, B, D with this prediction): A holds z >= 3, K1 \"page 0.2\"\n  and \"page 0.4\" median z >= 3, K2 \"0 dealt\" and \"skeleton 0.4\" z >= 3 in at most 0.1, power 0.5 x the median excess\n  of \"page 0.2\"; B the same on cross_z; D holds z >= 3, K1 \"line 0.8\" median z >= 3, K2 \"0 dealt\", \"skeleton 0.4\",\n  \"page 0.4\" z >= 3 in at most 0.1, power 0.5 x the median excess of \"line 0.8\". A failed check: under resolution,\n  no word.\nCalibration before the run (dealt hands, plants only, no manuscript number): line 0.4 / 0.8 z 2.2 / 6.5, 3.5 / 5.9,\n  2.6 / 11.1 in hands 1 / 2 / 3 (292 / 457 / 874 pairs), page 0.4 -1.1 / -0.2 / 1.5; so D's K1 is on line 0.8 only\n  (e_state_mark had line 0.4 and 0.8) and its power on half of that plant.\nDecision (fixed before the run): \"by the page\" fits when A holds in >= 2 hands and D holds in no hand (B holds in >= 2\n  hands: a setting of the page; else not told from a page vocabulary of whole words). \"Not by the page\" when A is\n  \"no\" in >= 2 hands. Otherwise undecided.",
+  "show": [
+   "pairs",
+   "r",
+   "null mean",
+   "sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "i_state_mark.py",
+ "script sha256": "4b44e8824b89edde499bf5fd95186154c67243fd505df73968325cece6dc3c3f",
+ "seed": 2630,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "f42ea8aa302a262e70b5c9e61ef5e05a41b58943717253329a84dccf87b4d80e"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  (d) the next word of the family in the line, beyond the page
+  RemoteFox (26 Oct): by the page ("nastavení / skok"): A holds, B holds (a setting of the page), D does not hold.
+  Fable: "nevím, pro i nikdo neměřil" (no prediction).
+  Mine (the agent's, before the run; only the counts of ain / aiin / aiiin per hand seen: 229 / 1235 / 24, 594 / 915 /
+    45, 774 / 1384 / 41): A holds in hands 2 and 3, hand 1 under 3 (hardly any ain against aiin); B under 3 in at
+    least two hands (whole words like dain / daiin preferred by pages, not a setting); D under 3 everywhere.
+  Rules (fixed before the run, the rules of e_state_mark A, B, D with this prediction): A holds z >= 3, K1 "page 0.2"
+    and "page 0.4" median z >= 3, K2 "0 dealt" and "skeleton 0.4" z >= 3 in at most 0.1, power 0.5 x the median excess
+    of "page 0.2"; B the same on cross_z; D holds z >= 3, K1 "line 0.8" median z >= 3, K2 "0 dealt", "skeleton 0.4",
+    "page 0.4" z >= 3 in at most 0.1, power 0.5 x the median excess of "line 0.8". A failed check: under resolution,
+    no word.
+  Calibration before the run (dealt hands, plants only, no manuscript number): line 0.4 / 0.8 z 2.2 / 6.5, 3.5 / 5.9,
+    2.6 / 11.1 in hands 1 / 2 / 3 (292 / 457 / 874 pairs), page 0.4 -1.1 / -0.2 / 1.5; so D's K1 is on line 0.8 only
+    (e_state_mark had line 0.4 and 0.8) and its power on half of that plant.
+  Decision (fixed before the run): "by the page" fits when A holds in >= 2 hands and D holds in no hand (B holds in >= 2
+    hands: a setting of the page; else not told from a page vocabulary of whole words). "Not by the page" when A is
+    "no" in >= 2 hands. Otherwise undecided.
+changes of the tool after an earlier look (known before this run):
+  none
+
+==============================================================================================================
+THE WORDS OF THE a FAMILY (descriptive, no null)
+
+  hand 1: 1488 words of the family on 111 pages; i: 1:229  2:1235  3:24
+    keys with >= 2 numbers of i: 44 of 254, tokens 1195; the largest:
+      da·n       i1:99  i2:490  i3:12
+      a·n        i1:9  i2:73  i3:4
+      cha·n      i1:11  i2:37
+      sa·n       i1:6  i2:34  i3:1
+      oka·n      i1:5  i2:33  i3:1
+      choda·n    i1:4  i2:29
+    pairs for (d): 292
+
+  hand 2: 1554 words of the family on 46 pages; i: 1:594  2:915  3:45
+    keys with >= 2 numbers of i: 51 of 177, tokens 1405; the largest:
+      qoka·n     i1:172  i2:116
+      da·n       i1:57  i2:160  i3:5
+      a·n        i1:38  i2:150  i3:20
+      oka·n      i1:53  i2:64  i3:2
+      sa·n       i1:31  i2:48  i3:1
+      ota·n      i1:33  i2:28  i3:1
+    pairs for (d): 457
+
+  hand 3: 2199 words of the family on 31 pages; i: 1:774  2:1384  3:41
+    keys with >= 2 numbers of i: 79 of 339, tokens 1886; the largest:
+      a·n        i1:57  i2:217  i3:19
+      qoka·n     i1:100  i2:131  i3:1
+      da·n       i1:51  i2:133  i3:3
+      oka·n      i1:76  i2:102  i3:3
+      ota·n      i1:58  i2:81
+      qota·n     i1:34  i2:42  i3:1
+    pairs for (d): 874
+  controls hand 1 #0 [7 s]
+  controls hand 1 #1 [11 s]
+  controls hand 1 #2 [14 s]
+  controls hand 1 #3 [18 s]
+  controls hand 2 #0 [22 s]
+  controls hand 2 #1 [27 s]
+  controls hand 2 #2 [31 s]
+  controls hand 2 #3 [35 s]
+  controls hand 3 #0 [40 s]
+  controls hand 3 #1 [46 s]
+  controls hand 3 #2 [52 s]
+  controls hand 3 #3 [58 s]
+
+==============================================================================================================
+CONTROL TABLE (i_state_mark A (K1 0.4)): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                          h                     excess                          z                     normed                      cross                    cross_z
+  0 dealt                         12           1554 [1488 2199]           1399 [1189 1876]       1.036 [0.7907 1.061]   -0.0088 [-0.0196 0.0258]     -0.7774 [-1.897 1.984]   -0.0093 [-0.0188 0.0251]    0.0016 [-0.0083 0.0219]     0.3311 [-0.7044 2.003]
+  page 0.2                        12           1554 [1488 2199]           1394 [1191 1877]        1.168 [1.017 1.217]     0.0266 [0.0068 0.0530]       2.223 [0.6162 3.874]     0.0227 [0.0058 0.0505]     0.0284 [0.0128 0.0843]        5.171 [1.492 9.227]
+  page 0.4                        12           1554 [1488 2199]           1398 [1186 1875]        1.254 [1.190 1.279]     0.1094 [0.0810 0.1255]       8.080 [5.617 11.103]     0.0888 [0.0638 0.1037]     0.1367 [0.0853 0.1637]     18.703 [11.847 43.776]
+  skeleton 0.4                    12           1554 [1488 2199]           1384 [1181 1869]        1.135 [1.080 1.201]    0.0028 [-0.0222 0.0261]      0.2262 [-1.764 2.108]    0.0026 [-0.0201 0.0236]    0.0014 [-0.0129 0.0286]      0.2931 [-1.074 2.065]
+  hand 1                           1                       1488                       1195                     0.7378                     0.0195                      1.968                     0.0264                     0.0348                      2.522
+  hand 2                           1                       1554                       1401                      1.015                     0.1389                     11.797                     0.1369                     0.1891                     28.940
+  hand 3                           1                       2199                       1879                      1.002                     0.1190                     12.781                     0.1188                     0.1828                     54.206
+
+CHECKS (fixed in the registration)
+  K1 0.4     z >= 3 over page 0.4 (median): median +8.08 of 12  -> pass
+  K2         z >= 3 over 0 dealt, skeleton 0.4 (at most 0.1): 0 of 24 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'page 0.2', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +1.968  power 0.05, effect seen at power 0.03809 = 1.43 of the reference  -> weak (power 0.05 under 0.8)
+  hand 2               value +11.8  power 0.03, effect seen at power 0.04523 = 1.70 of the reference  -> holds (z >= 3)
+  hand 3               value +12.78  power 0.06, effect seen at power 0.03577 = 1.34 of the reference  -> holds (z >= 3)
+  VERDICT: undecided
+  rule sha256 2397ca63db068f866bdd4f11b2227aa1f152b70cf95af7289eb8300202cc6756, registered 2026-10-30T18:49:36Z; 51 rows, 58 s
+
+==============================================================================================================
+CONTROL TABLE (i_state_mark B): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                     tokens                       kept                      cross                 cross_null               cross_excess                    cross_z
+  0 dealt                         12           1554 [1488 2199]           1400 [1191 1879]    0.0007 [-0.0154 0.0357]    0.0003 [-0.0016 0.0027]    0.0005 [-0.0157 0.0374]      0.1270 [-1.210 3.018]
+  page 0.2                        12           1554 [1488 2199]           1394 [1186 1879]     0.0327 [0.0166 0.0625]   -0.0001 [-0.0012 0.0020]     0.0335 [0.0165 0.0614]       4.733 [2.465 10.247]
+  page 0.4                        12           1554 [1488 2199]           1398 [1184 1872]     0.1182 [0.0703 0.1711]   -0.0001 [-0.0011 0.0008]     0.1178 [0.0706 0.1721]      15.344 [8.140 38.313]
+  skeleton 0.4                    12           1554 [1488 2199]           1384 [1179 1873]   -0.0000 [-0.0224 0.0124]    0.0001 [-0.0011 0.0009]    0.0001 [-0.0228 0.0128]      0.0156 [-1.728 2.094]
+  hand 1                           1                       1488                       1195                     0.0348                     0.0002                     0.0346                      2.511
+  hand 2                           1                       1554                       1401                     0.1891                     0.0014                     0.1877                     31.793
+  hand 3                           1                       2199                       1879                     0.1828                     0.0001                     0.1827                     49.091
+
+CHECKS (fixed in the registration)
+  K1         cross_z >= 3 over page 0.2 (median): median +4.733 of 12  -> pass
+  K1 0.4     cross_z >= 3 over page 0.4 (median): median +15.34 of 12  -> pass
+  K2         cross_z >= 3 over 0 dealt, skeleton 0.4 (at most 0.1): 1 of 24 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median cross_excess of 'page 0.2', at power 0.8, against each unit's null sd (cross_sd)
+
+VERDICT (rule: cross_z >= 3 per unit)
+  hand 1               value +2.511  power 0.04, effect seen at power 0.053 = 1.58 of the reference  -> weak (power 0.04 under 0.8)
+  hand 2               value +31.79  power 0.44, effect seen at power 0.02268 = 0.68 of the reference  -> holds (cross_z >= 3)
+  hand 3               value +49.09  power 0.93, effect seen at power 0.0143 = 0.43 of the reference  -> holds (cross_z >= 3)
+  VERDICT: undecided
+  rule sha256 438e506518c47060e2ceecab731a6c8118f712064a446711a5de79f97a03cce6, registered 2026-10-30T18:49:36Z; 51 rows, 58 s
+
+==============================================================================================================
+CONTROL TABLE (i_state_mark D): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      pairs                          r                  null mean                         sd                     excess                          z
+  0 dealt                         12              457 [292 874]   -0.0179 [-0.0780 0.0429]   -0.0089 [-0.0407 0.0260]     0.0436 [0.0285 0.0541]   -0.0150 [-0.0495 0.0361]     -0.3214 [-1.108 1.269]
+  line 0.4                        12              457 [292 874]     0.1015 [0.0173 0.2044]    0.0188 [-0.0156 0.0612]     0.0405 [0.0312 0.0541]    0.0875 [-0.0110 0.1432]      2.086 [-0.2777 4.042]
+  line 0.8                        12              457 [292 874]     0.3566 [0.2472 0.4962]     0.0606 [0.0335 0.1733]     0.0405 [0.0296 0.0643]     0.3067 [0.1833 0.3874]       6.205 [4.566 11.259]
+  skeleton 0.4                    12              457 [292 874]    0.0090 [-0.0291 0.0773]   -0.0007 [-0.0325 0.0302]     0.0422 [0.0286 0.0553]    0.0248 [-0.0593 0.0474]      0.6373 [-1.289 1.106]
+  page 0.4                        12              457 [292 874]     0.1225 [0.0341 0.2196]     0.1129 [0.0467 0.2080]     0.0401 [0.0273 0.0471]    0.0070 [-0.0205 0.0579]     0.1850 [-0.5398 1.432]
+  hand 1                           1                        292                     0.0431                     0.0266                     0.0634                     0.0165                     0.2597
+  hand 2                           1                        457                     0.1706                     0.1551                     0.0365                     0.0155                     0.4252
+  hand 3                           1                        874                     0.2361                     0.1714                     0.0286                     0.0647                      2.261
+
+CHECKS (fixed in the registration)
+  K1 0.8     z >= 3 over line 0.8 (median): median +6.205 of 12  -> pass
+  K2         z >= 3 over 0 dealt, skeleton 0.4, page 0.4 (at most 0.1): 0 of 36 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'line 0.8', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +0.2597  power 0.28, effect seen at power 0.2435 = 0.79 of the reference  -> weak (power 0.28 under 0.8)
+  hand 2               value +0.4252  power 0.88, effect seen at power 0.1403 = 0.46 of the reference  -> no (not z >= 3, power 0.88)
+  hand 3               value +2.261  power 0.99, effect seen at power 0.11 = 0.36 of the reference  -> no (not z >= 3, power 0.99)
+  VERDICT: undecided
+  rule sha256 9421f045f682d3ee16596dff8ecbff778021c111b7d051614214d6495e453bcb, registered 2026-10-30T18:49:36Z; 63 rows, 58 s
+
+==============================================================================================================
+DECISION (the rule of the header)
+  A: undecided  hand 1: weak  hand 2: holds  hand 3: holds
+  B: undecided  hand 1: weak  hand 2: holds  hand 3: holds
+  D: undecided  hand 1: weak  hand 2: no  hand 3: no
+  -> 'by the page' fits; B: a setting of the page

@@ -1,0 +1,186 @@
+battery: seam_without_state, transcription remotefox, alphabet canon (sha256 61acb5910ca0), started 2026-10-30 18:45:37 UTC
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: seam_without_state
+registered 2026-10-30T18:45:47Z before any measurement; rule sha256 4829f9d64880dc1a4b39042ba497d7aac8ce2d56747b69a58568ff323c1117cb
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.sev.seam_without_state.measure",
+ "measure sha256": "3778d2a7e60e3f6303d56bbecb34ce0e7cec200ccf8b0cdbc209e562e49aa99e",
+ "name": "seam_without_state",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [
+   {
+    "candidates": "(d) stepping row, carried",
+    "condition": "ceiling z >= 3",
+    "name": "K d",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "latin raw",
+     "latin 17 letters",
+     "(a) row",
+     "(a) row, page setting",
+     "(b) places rings 1-4",
+     "(b') 5 private homophones",
+     "(c) items rings 1,3,4",
+     "(d0) stepping row, reset"
+    ],
+    "condition": "edge <= 0.15",
+    "name": "K ceiling",
+    "summary": "every"
+   },
+   {
+    "candidates": "null (d) words in line",
+    "condition": "edge z >= 3",
+    "name": "K null",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "ceiling z >= 3",
+  "power": {
+   "effect": "ceiling excess",
+   "power": 0.8,
+   "reference": "(d) stepping row, carried",
+   "sd": "edge null sd",
+   "share": 0.25
+  },
+  "prediction": "Written after reading word_link_bound_run.txt (I208: edge of Latin words, raw letters, median 0.036, range\n0.007 to 0.145; hands 0.106 / 0.220 / 0.241) and before any measurement of this run:\nlatin 17 letters median 0.02 to 0.05, every text under 0.15; latin raw a little above it; (a) as latin 17\nletters or a hair under (r twice on the row); (b) as (a) (the places of a sign write the same unit, only f/p\ndiffer); (b') and (c) under (a), about half; (a page) under (a); (d0) about 0; (d) 0.4 to 0.6 (log2 17\nminus the entropy of the first letter); the nulls about 0; latin ends 2 and 3 over latin 17 letters, 0.05 to\n0.2. Hands 2 and 3 hold (0.22 and 0.24, about 5 times the median stateless and over every text); hand 1\n(0.11) under the ceiling: weak or no. Answer: the seam of hands 2 and 3 is stronger than Latin passes\nwithout state; hand 1 is not decided by this ceiling.",
+  "show": [
+   "edge",
+   "edge null sd",
+   "edge z",
+   "ceiling z",
+   "plug-in",
+   "lasts",
+   "firsts"
+  ]
+ },
+ "script": "seam_without_state.py",
+ "script sha256": "51cecfc36a057dd11016a37295d33ff4f2a53b9d3185e23f656200c48ef184d0",
+ "seed": 2611,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "f42ea8aa302a262e70b5c9e61ef5e05a41b58943717253329a84dccf87b4d80e"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Written after reading word_link_bound_run.txt (I208: edge of Latin words, raw letters, median 0.036, range
+  0.007 to 0.145; hands 0.106 / 0.220 / 0.241) and before any measurement of this run:
+  latin 17 letters median 0.02 to 0.05, every text under 0.15; latin raw a little above it; (a) as latin 17
+  letters or a hair under (r twice on the row); (b) as (a) (the places of a sign write the same unit, only f/p
+  differ); (b') and (c) under (a), about half; (a page) under (a); (d0) about 0; (d) 0.4 to 0.6 (log2 17
+  minus the entropy of the first letter); the nulls about 0; latin ends 2 and 3 over latin 17 letters, 0.05 to
+  0.2. Hands 2 and 3 hold (0.22 and 0.24, about 5 times the median stateless and over every text); hand 1
+  (0.11) under the ceiling: weak or no. Answer: the seam of hands 2 and 3 is stronger than Latin passes
+  without state; hand 1 is not decided by this ceiling.
+changes of the tool after an earlier look (known before this run):
+  none
+letters: 17 a b c d e f g h i l m n o r s t u; j->i, y->i, v->u, w->u, k->c, q->c, p->f, x->s, z->s; other signs dropped
+tokens per row 10,000; shape hand 2; in-line null draws 20; ceiling 0.15 bit (registered)
+the wheel's outputs per row place (units of the first reading):
+   0 o        (b) 12 places: o;  (c) v daiin v rkedam lkeeol k dkals eeety s daram dal otodal
+   1 l        (b) 12 places: l;  (c) saly daiin l rkedam dkedar x dkals eeety s qokar dal otodal
+   2 d        (b)  9 places: d;  (c) saly otey l see dkedar x oty x d qokar dal seeeky
+   3 r        (b)  9 places: r;  (c) soeos otey r ofol dkedar l peeeey x y qokar @172; seeeky
+   4 v        (b)  8 places: v;  (c) soeos ofeeey m ofol yf l peeeey deeodal y okal @172; seeeky
+   5 x        (b)  7 places: x;  (c) vs ofeeey m sar yf r a deeodal dar okal @172; seeeky
+   6 k        (b)  7 places: k;  (c) ar ofeeey aiin sar yf @171; r deeodal dar okal daiin seeeky
+   7 m        (b)  6 places: m;  (c) okees seees aiin ddal aros @171; opaiin vo dar d daiin oteeody
+   8 f        (b)  6 places: f p;  (c) okees seees d ddal aros @171; dal vo teodar l aiin oteeody
+   9 @169;v   (b)  4 places: @169;v;  (c) d o d yty s ar dal vo teodar seekeal aiin oteeody
+  10 t        (b)  5 places: t;  (c) soefeeees d @170; s y o karody teeor teodar seekeal otal oteeody
+  11 r        (b)  9 places: r;  (c) l okeeod e y y o karody teeor teodar dydas otal x
+  12 @170;    (b)  4 places: @170;;  (c) sos okeeod f daiir eeedaiin r v teeor teodar dydas otal s
+  13 @171;    (b)  4 places: @171;;  (c) okey l s otey eeedaiin y r see otodal k daro l
+  14 y        (b)  9 places: y;  (c) defo o y otey k t okeey see otodal seeer v l
+  15 e        (b)  5 places: e;  (c) defo lkeeol l dseedy k l daram kedar otodal seeer v o
+  16 @172;    (b)  4 places: @172;;  (c) o lkeeol l dseedy eeety l daram kedar otodal saiin v o
+  1/25 latin_aegidius_corboliensis_medicaminum  [1 s]
+  2/25 latin_alphita  [2 s]
+  3/25 latin_bacon_secretum_secretorum  [2 s]
+  4/25 latin_baldo_novus_esopus: 9058 words, left out
+  5/25 latin_bernard_gordon_de_crisi  [3 s]
+  6/25 latin_carpini_historia_mongalorum  [4 s]
+  7/25 latin_de_bury_philobiblon  [5 s]
+  8/25 latin_de_mirabilibus_mundi: 9277 words, left out
+  9/25 latin_gesta_romanorum  [5 s]
+  10/25 latin_herbarium_egerton747  [6 s]
+  11/25 latin_kalila_et_dimna  [7 s]
+  12/25 latin_kempis_imitatio_christi  [8 s]
+  13/25 latin_legenda_aurea  [8 s]
+  14/25 latin_libellus_de_ingenio_bonae_nativitatis  [9 s]
+  15/25 latin_macer_floridus  [10 s]
+  16/25 latin_michael_scot_liber_introductorius  [11 s]
+  17/25 latin_oresme_de_monetis: 9768 words, left out
+  18/25 latin_petrarch_contra_medicum  [11 s]
+  19/25 latin_platearius_practica  [12 s]
+  20/25 latin_poggio_facetiae  [13 s]
+  21/25 latin_septem_sapientum: 7976 words, left out
+  22/25 latin_torrella_imaginibus_astrologicis  [14 s]
+  23/25 latin_trotula  [15 s]
+  24/25 latin_vita_caroli_iv  [15 s]
+  25/25 latin_viterbo_de_balneis: 4815 words, left out
+Latin texts with at least 10,000 words: 20 of 25
+
+==============================================================================================================
+CONTROL TABLE (seam_without_state): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                       edge               edge null sd                     edge z                  ceiling z                    plug-in                      lasts                     firsts
+  latin raw                       20     0.0363 [0.0075 0.1450]     0.0029 [0.0020 0.0038]      11.811 [2.997 53.795]   -39.999 [-57.089 -1.870]     0.0769 [0.0426 0.1850]     17.500 [15.000 23.000]     23.000 [21.000 25.000]
+  latin 17 letters                20     0.0309 [0.0076 0.1103]     0.0026 [0.0016 0.0033]      13.455 [2.932 40.706]  -47.099 [-73.980 -13.487]     0.0593 [0.0334 0.1377]     15.000 [14.000 17.000]     17.000 [17.000 17.000]
+  (a) row                         20     0.0239 [0.0078 0.1091]     0.0021 [0.0015 0.0036]      10.831 [3.960 51.397]  -59.057 [-83.685 -14.760]     0.0464 [0.0300 0.1338]     14.000 [12.000 15.000]     16.000 [16.000 16.000]
+  (a) row, page setting           20    0.0077 [-0.0050 0.0190]     0.0034 [0.0021 0.0051]       1.909 [-1.709 4.948]  -43.019 [-67.975 -28.118]     0.0559 [0.0398 0.0803]     15.000 [15.000 15.000]     16.000 [16.000 16.000]
+  (b) places rings 1-4            20     0.0244 [0.0081 0.1099]     0.0023 [0.0018 0.0035]      10.104 [3.619 52.510]  -51.051 [-74.024 -19.172]     0.0492 [0.0333 0.1366]     14.500 [13.000 16.000]     17.000 [17.000 17.000]
+  (b') 5 private homophones       20     0.0217 [0.0028 0.0986]     0.0088 [0.0060 0.0112]      2.471 [0.3858 10.804]   -14.028 [-23.555 -5.029]     0.5785 [0.5308 0.6359]     72.500 [69.000 78.000]     85.000 [85.000 85.000]
+  (c) items rings 1,3,4           20    0.0019 [-0.0029 0.0081]     0.0028 [0.0020 0.0038]     0.6565 [-0.9423 2.988]  -52.243 [-73.912 -40.432]     0.0467 [0.0414 0.0513]     22.000 [20.000 22.000]     21.000 [21.000 21.000]
+  (d0) stepping row, reset        20    0.0113 [-0.0030 0.0678]     0.0025 [0.0015 0.0031]      4.701 [-1.320 31.524]  -55.636 [-97.491 -38.174]     0.0370 [0.0214 0.0950]     15.000 [15.000 15.000]     16.000 [16.000 16.000]
+  (d) stepping row, carried       20     0.2824 [0.2244 0.3917]     0.0025 [0.0019 0.0032]           110 [71.130 175]        52.634 [23.575 103]     0.3121 [0.2524 0.4225]     15.000 [15.000 15.000]     16.000 [16.000 16.000]
+  null (d) words in line          20    0.0012 [-0.0045 0.0035]     0.0026 [0.0020 0.0035]      0.4537 [-2.143 1.368]  -56.420 [-74.101 -42.641]     0.0274 [0.0214 0.0301]     15.000 [15.000 15.000]     16.000 [16.000 16.000]
+  latin ends 2                    20     0.1520 [0.0608 0.3821]     0.0094 [0.0076 0.0120]      17.043 [5.743 41.005]     0.2249 [-8.428 24.907]      0.9804 [0.9248 1.275]              118 [105 133]              144 [133 161]
+  latin ends 3                    20     0.2306 [0.0397 0.4586]     0.0119 [0.0098 0.0175]      19.680 [3.254 33.474]      5.813 [-9.036 22.366]        3.617 [2.953 4.190]              587 [471 647]              652 [518 822]
+  hand 1                           1                     0.1109                     0.0029                     38.591                    -13.620                     0.1624                     24.000                     23.000
+  hand 2                           1                     0.2251                     0.0032                     71.444                     23.832                     0.2761                     24.000                     23.000
+  hand 3                           1                     0.2425                     0.0024                        103                     39.298                     0.2926                     24.000                     23.000
+  null hand 1 words in line (beside)     1                    -0.0013                     0.0028                    -0.4545                    -53.231                     0.0494                     24.000                     23.000
+  null hand 2 words in line (beside)     1                     0.0055                     0.0040                      1.393                    -36.422                     0.0545                     24.000                     23.000
+  null hand 3 words in line (beside)     1                    -0.0023                     0.0030                    -0.7600                    -49.992                     0.0488                     24.000                     24.000
+  hand 1 rs_hook (beside)          1                     0.1056                     0.0022                     48.698                    -20.460                     0.1547                     24.000                     23.000
+  hand 2 rs_hook (beside)          1                     0.2241                     0.0025                     87.911                     29.056                     0.2751                     24.000                     23.000
+  hand 3 rs_hook (beside)          1                     0.2426                     0.0028                     85.396                     32.606                     0.2916                     24.000                     23.000
+
+CHECKS (fixed in the registration)
+  K d        ceiling z >= 3 over (d) stepping row, carried (at least 0.9): 20 of 20 satisfy it  -> pass
+  K ceiling  edge <= 0.15 over latin raw, latin 17 letters, (a) row, (a) row, page setting, (b) places rings 1-4, (b') 5 private homophones, (c) items rings 1,3,4, (d0) stepping row, reset (every): worst +0.145 of 160  -> pass
+  K null     edge z >= 3 over null (d) words in line (at most 0.1): 0 of 20 satisfy it  -> pass
+
+POWER: the effect to see = 0.25 x the median ceiling excess of '(d) stepping row, carried', at power 0.8, against each unit's null sd (edge null sd)
+
+VERDICT (rule: ceiling z >= 3 per unit)
+  hand 1               value -13.62  power 1.00, effect seen at power 0.01104 = 0.08 of the reference  -> no (not ceiling z >= 3, power 1.00)
+  hand 2               value +23.83  power 1.00, effect seen at power 0.0121 = 0.09 of the reference  -> holds (ceiling z >= 3)
+  hand 3               value +39.3  power 1.00, effect seen at power 0.009043 = 0.07 of the reference  -> holds (ceiling z >= 3)
+  VERDICT: undecided
+  rule sha256 4829f9d64880dc1a4b39042ba497d7aac8ce2d56747b69a58568ff323c1117cb, registered 2026-10-30T18:45:47Z; 249 rows, 16 s
+
+THE HANDS AGAINST EACH ROW (edge bits; row as median [max] over texts; hand: texts under it, ratio to the median / to the max)
+  row                           median     max                    hand 1                    hand 2                    hand 3            hand 1 rs_hook            hand 2 rs_hook            hand 3 rs_hook
+  latin raw                      0.036   0.145       19/20   3.1x  0.76x       20/20   6.2x  1.55x       20/20   6.7x  1.67x       19/20   2.9x  0.73x       20/20   6.2x  1.55x       20/20   6.7x  1.67x
+  latin 17 letters               0.031   0.110       20/20   3.6x  1.00x       20/20   7.3x  2.04x       20/20   7.9x  2.20x       19/20   3.4x  0.96x       20/20   7.3x  2.03x       20/20   7.9x  2.20x
+  (a) row                        0.024   0.109       20/20   4.6x  1.02x       20/20   9.4x  2.06x       20/20  10.2x  2.22x       19/20   4.4x  0.97x       20/20   9.4x  2.05x       20/20  10.2x  2.22x
+  (a) row, page setting          0.008   0.019       20/20  14.4x  5.84x       20/20  29.2x 11.86x       20/20  31.4x 12.78x       20/20  13.7x  5.56x       20/20  29.0x 11.80x       20/20  31.4x 12.78x
+  (b) places rings 1-4           0.024   0.110       20/20   4.6x  1.01x       20/20   9.2x  2.05x       20/20  10.0x  2.21x       19/20   4.3x  0.96x       20/20   9.2x  2.04x       20/20  10.0x  2.21x
+  (b') 5 private homophones      0.022   0.099       20/20   5.1x  1.12x       20/20  10.4x  2.28x       20/20  11.2x  2.46x       20/20   4.9x  1.07x       20/20  10.3x  2.27x       20/20  11.2x  2.46x
+  (c) items rings 1,3,4          0.002   0.008       20/20  58.7x 13.63x       20/20 119.2x 27.67x       20/20 128.4x 29.81x       20/20  55.9x 12.98x       20/20 118.6x 27.54x       20/20 128.5x 29.82x
+  (d0) stepping row, reset       0.011   0.068       20/20   9.8x  1.63x       20/20  19.8x  3.32x       20/20  21.4x  3.57x       20/20   9.3x  1.56x       20/20  19.8x  3.30x       20/20  21.4x  3.58x
+  latin ends 2                   0.152   0.382        4/20   0.7x  0.29x       18/20   1.5x  0.59x       19/20   1.6x  0.63x        4/20   0.7x  0.28x       18/20   1.5x  0.59x       19/20   1.6x  0.64x
+  latin ends 3                   0.231   0.459        2/20   0.5x  0.24x       10/20   1.0x  0.49x       10/20   1.1x  0.53x        2/20   0.5x  0.23x       10/20   1.0x  0.49x       10/20   1.1x  0.53x
+  (d) stepping row, carried      0.282   0.392        0/20   0.4x  0.28x        1/20   0.8x  0.57x        3/20   0.9x  0.62x        0/20   0.4x  0.27x        0/20   0.8x  0.57x        3/20   0.9x  0.62x
