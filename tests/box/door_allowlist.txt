@@ -1,4 +1,4 @@
-# script<TAB>raw source it opens itself; may only shrink (tests/box/test_sources_only_door.py)
+# script under scripts/<TAB>raw source it opens itself[<TAB>why, below the top level]; may only shrink (tests/box/test_sources_only_door.py)
 abbreviation_law.py	period
 abeceda_table.py	ZL3b
 alphabet_figure.py	ZL3b
@@ -8,6 +8,9 @@ alphabet_sheet.py	f57v_prstence
 alphabet_sheet.py	f66r_sloupce
 bench_reading_axis.py	ZL3b
 bench_reading_axis.py	cteni
+box/language/seam_table.py	f57v_prstence	known debt of the box: the seam table reads the wheel's table itself (phase 1b moved it verbatim); next: box.sources.wheel
+box/language/unit_stream.py	period	known debt of the box: the period corpora read as files (phase 1b moved it verbatim); next: box.sources.corpora
+box/wheel/atlas.py	f57v_prstence	known debt of the box: the atlas reads the wheel's table itself (phase 1b moved it verbatim); next: box.sources.wheel
 cipher_units.py	period
 cipher_units_slots.py	period
 codeword_grammar.py	f57v_prstence
@@ -37,6 +40,9 @@ f76r_figure.py	ZL3b
 f76r_figure.py	papir_prepis
 forward.py	ZL3b
 gallows_e_setting.py	period
+glyphs/align.py	ZL3b	scan tool: lays ZL's lines (IVTFF loci) on the scan's lines for the glyph crops; the layout of the transcription, not a reading of the text
+glyphs/eva_text.py	ZL3b	scan tool: ZL's lines of a page by IVTFF locus for the glyph segmentation; the layout, not a reading
+glyphs/segment.py	ZL3b	scan tool: the number of ZL's lines of a folio to cut its scan into lines; the layout, not a reading
 kt_rule.py	ZL3b
 label_state.py	period
 language_model.py	period
@@ -56,12 +62,22 @@ page_turn_jump.py	period
 pages.py	ZL3b
 period_battery.py	ZL3b
 period_battery.py	period
+plants/fetch.py	ZL3b	image tool: which folios ZL marks as herbal ($I=H) to fetch their scans; page headers, not a reading
+plants/prereg_test.py	ZL3b	image tool: the herbal folios from ZL's page headers; page headers, not a reading
+plants/report.py	ZL3b	image tool: the labels of the herbal pages as ZL writes them, shown beside the plant images; to move to box.sources.labels
 reading_templates.py	ZL3b
 reading_templates.py	cteni
 ring_strips.py	f57v_prstence
 self_citation.py	period
 theory_page_figures.py	ZL3b
 theory_page_figures.py	f57v_prstence
+tools/refaktor/data_manifest.py	ZL3b	refactor tool: names the raw files of data/ in the data manifest (what each file is), opens none
+tools/refaktor/data_manifest.py	cteni	refactor tool: names the raw files of data/ in the data manifest, opens none
+tools/refaktor/data_manifest.py	f57v_prstence	refactor tool: names the raw files of data/ in the data manifest, opens none
+tools/refaktor/data_manifest.py	f66r_sloupce	refactor tool: names the raw files of data/ in the data manifest, opens none
+tools/refaktor/data_manifest.py	tokens.tsv	refactor tool: names the raw files of data/ in the data manifest, opens none
+tools/site/config.py	alt_prepis	site tool: his page remotefox_f66r_alt_prepis.md listed as a page of the site, not read as data
+tools/site/scans.py	ZL3b	site tool: the transliteration shown beside each scan page of the gallery (ZL as such, for the eye), not a reading
 variants.py	ZL3b
 wheel_atlas.py	alt_prepis
 wheel_atlas.py	cteni
