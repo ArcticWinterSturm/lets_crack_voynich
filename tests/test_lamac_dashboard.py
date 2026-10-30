@@ -340,6 +340,8 @@ FAMILY_SAMPLES = {
     "geo_readback": ["geo_readback_f66r_manuscript", "geo_readback_f66r_beside"],
     "geo_readback2": ["geo_readback2b_2a_plantA1_real_00", "geo_readback2b_2b_manuscript_signs7_01", "geo_readback2b_2a_power_07", "geo_readback2b_beside", "geo_readback2_2a_timm_wheel3_05", "geo_readback2b2_2aq_plantA1_wheel4_02", "geo_readback2b2_beside_q", "geo_readback2c_2aq_power_07", "geo_readback2c_2aq_timm3_wheel10_03", "geo_readback2c_beside_q", "geo_readback2d_2aq_power_qq_00", "geo_readback2d_2aq_power_qp_53"],
     "geo_readback2e": ["geo_readback2e_2aq_plantA1_real_00", "geo_readback2e_2aq_manuscript_signs7_01", "geo_readback2e_2aq_timm3_wheel10_03", "geo_readback2e_2aq_power_qq_00", "geo_readback2e_2aq_power_qp_58"],
+    "geo_readback2f": ["geo_readback2f_2aq_plantA1_real_00", "geo_readback2f_2aq4_manuscript_signs7_01", "geo_readback2f_2aq_timm3_wheel10_03", "geo_readback2f_2aq4_power_qp_00"],
+    "geo_readback3e": ["geo_readback3e_3aq_plantC1_real_00", "geo_readback3e_3aq4_manuscript_lines17_02", "geo_readback3e_3aq_power_qq_00"],
     "geo_readback3d": ["geo_readback3d_3aq_plantC1_real_00", "geo_readback3d_3aq_manuscript_lines17_02", "geo_readback3d_3aq_timm3_wheel10_03", "geo_readback3d_3aq_power_qq_00", "geo_readback3d_3aq_power_qp_52"],
     "geo_readback3": ["geo_readback3_3aq_plantC1_real_00", "geo_readback3_3aq_manuscript_lines17_02", "geo_readback3_3aq_power_41", "geo_readback3_3aq_timm3_wheel10_03", "geo_readback3b_3aq_plantC1_real_00", "geo_readback3b_3aq_power_63", "geo_readback3c_3aq_power_qq_00", "geo_readback3c_3aq_power_qp_63"],
     "label_readback": ["label_readback_1_plant_00", "label_readback_4_manuscript_13"],

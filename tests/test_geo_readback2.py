@@ -434,11 +434,12 @@ def test_a_run_of_b2_and_c2_writes_the_checkpoint_of_d4cbfa0d_but_for_the_regist
     records = []
     for module, name in ((b2c2, "old.json"), (g2, "new.json")):
         monkeypatch.setattr(module, "language_top", lambda *args, **kwargs: [])
-        args = argparse.Namespace(space="2aq", text="plantA1", searches=["wheel:1"], shard=0, shards=1, limit=1, tol=search_result.TOL, checkpoint=str(tmp_path / name), job=None)
+        args = argparse.Namespace(space="2aq", text="plantA1", searches=["wheel:1"], shard=0, shards=1, limit=1, tol=search_result.TOL, checkpoint=str(tmp_path / name), job=None, readings="legacy")
         module.run(args)
         records.append(json.loads((tmp_path / name).read_text()))
     old, new = records
-    assert old["registration"] != new["registration"]
+    assert old["registration"] != new["registration"] and new.pop("readings") == "legacy" and "sources" not in old
+    new.pop("sources")
     for record in records:
         del record["registration"]
         for search in record["searches"].values():
@@ -492,7 +493,7 @@ def test_the_job_file_of_the_anchored_power_runs_every_class_of_2aq_under_new_na
 def test_a_power_plant_of_2aq_is_written_and_read_under_the_anchor(tmp_path):
     import argparse
 
-    args = argparse.Namespace(space="2aq", shard=1, shards=g2.power_parts("2aq"), limit=1, tol=search_result.TOL, checkpoint=str(tmp_path / "p.json"), job=None)
+    args = argparse.Namespace(space="2aq", shard=1, shards=g2.power_parts("2aq"), limit=1, tol=search_result.TOL, checkpoint=str(tmp_path / "p.json"), job=None, readings="legacy")
     g2.power(args)
     record = json.loads((tmp_path / "p.json").read_text())
     plant = record["plants"][0]

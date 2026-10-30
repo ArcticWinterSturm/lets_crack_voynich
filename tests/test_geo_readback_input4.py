@@ -118,11 +118,11 @@ def test_a_power_plant_of_input_2_writes_the_record_of_before_the_axis_but_for_t
     old2, _ = before
     records = []
     for module, name in ((old2, "old.json"), (g2, "new.json")):
-        args = argparse.Namespace(space="2aq", qonly="q", shard=1, shards=module.power_parts("2aq"), limit=1, tol=search_result.TOL, checkpoint=str(tmp_path / name), job=None)
+        args = argparse.Namespace(space="2aq", qonly="q", shard=1, shards=module.power_parts("2aq"), limit=1, tol=search_result.TOL, checkpoint=str(tmp_path / name), job=None, readings="legacy")
         module.power(args)
         records.append(json.loads((tmp_path / name).read_text()))
     old, new = records
-    assert old["registration"] != new["registration"]
+    assert old["registration"] != new["registration"] and new.pop("readings") == "legacy"
     for record in records:
         del record["registration"]
         for plant in record["plants"]:

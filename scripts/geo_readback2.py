@@ -105,6 +105,8 @@ Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2_floor.py checkpoints/geo_readback2_*.json > geo_readback2_run.txt   (the verdict: geo_readback2_floor.py)
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py jobs5   (2aq4, the letter on ring 4: controls, f66r, power under qonly)
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py run --space 2aq4 --text plantA1 --searches real --shard 0 --shards 12 --checkpoint x.json
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/geo_readback2.py jobs6   (T135: 2aq and 2aq4 again under --readings all, the default of
+  run and power since; --readings legacy reads a word by its first canonical reading, as the waves ran)
 """
 
 from __future__ import annotations
@@ -846,13 +848,17 @@ COST_ROWS = 216
 TEXT_COST = {"manuscript": 1.0, "plant": 1.5, "timm": 1.5}
 PART_SECONDS = 1800.0
 PART_OVERHEAD = 90.0
+READINGS_COST = {"letter": 2.0, "verbose": 1.05}
+READINGS_POWER_COST = 2.8
 
 
-def batch_cost(space: str, batch: Batch) -> float:
+def batch_cost(space: str, batch: Batch, readings: str = "legacy") -> float:
     """
     Seconds of one batch on f66r at one thread (x86), from blocks timed on 27 Oct (f66r and plantA1, every unit x
     shape x output, the steps, the mechanisms of 2b): the step's seconds at 216 keys, scaled to the batch's keys
-    (0.06 + 0.94 x keys / 216: a pass has a fixed part), x shape, alternation and the arrow / pass mechanisms.
+    (0.06 + 0.94 x keys / 216: a pass has a fixed part), x shape, alternation and the arrow / pass mechanisms;
+    readings all x READINGS_COST of its unit (timed 30 Oct on f66r, x86 one thread: 10 letter batches of 2aq 1.98 x,
+    6 of 3aq 1.94 x, 4 verbose 1.04 x; the plants, fewer words with readings, ~1.8 x).
     """
     keys = len(space_members(space, batch.geometry))
     seconds = COST_STEP[batch.unit][batch.step] * (0.06 + 0.94 * keys / COST_ROWS) * COST_SHAPE[batch.unit][batch.shape]
@@ -860,48 +866,48 @@ def batch_cost(space: str, batch: Batch) -> float:
         seconds *= COST_ALTERNATING[batch.unit]
     if batch.e16 == "arrow" or batch.trigger == "pass":
         seconds *= COST_MECHANISM[batch.unit]
-    return seconds
+    return seconds * (READINGS_COST[batch.unit] if readings == "all" else 1.0)
 
 
-def block_cost(space: str, block: tuple[int, ...]) -> float:
+def block_cost(space: str, block: tuple[int, ...], readings: str = "legacy") -> float:
     """A block's batches and its reading tables, built once (twice when the output alternates)."""
     batches = space_batches(space)
     first = batches[block[0]]
-    return COST_BUILD[first.unit] * (2 if first.alternating else 1) + sum(batch_cost(space, batches[k]) for k in block)
+    return COST_BUILD[first.unit] * (2 if first.alternating else 1) + sum(batch_cost(space, batches[k], readings) for k in block)
 
 
-def search_cost(space: str, limit: int = 0) -> float:
+def search_cost(space: str, limit: int = 0, readings: str = "legacy") -> float:
     """Seconds of one search (a text on one wheel) over the whole space on f66r at one thread."""
-    return sum(block_cost(space, block) for block in blocks(space, limit))
+    return sum(block_cost(space, block, readings) for block in blocks(space, limit))
 
 
 def text_kind(text: str) -> str:
     return "manuscript" if text == "manuscript" else "timm" if text in TIMMS else "plant"
 
 
-def parts_for(space: str, text: str) -> int:
+def parts_for(space: str, text: str, readings: str = "legacy") -> int:
     """How many parts a search of this text is cut into: ~PART_SECONDS of one core each, its overhead included."""
-    seconds = search_cost(space) * TEXT_COST[text_kind(text)]
+    seconds = search_cost(space, readings=readings) * TEXT_COST[text_kind(text)]
     return max(1, math.ceil(seconds / (PART_SECONDS - PART_OVERHEAD)))
 
 
 @functools.cache
-def assignment(space: str, shards: int, limit: int = 0) -> tuple[tuple[int, ...], ...]:
+def assignment(space: str, shards: int, limit: int = 0, readings: str = "legacy") -> tuple[tuple[int, ...], ...]:
     """
     The blocks dealt to `shards` parts by the longest-processing-time rule on their measured cost (the costliest
     block first, always to the lightest part): parts of equal work, not of equal count. Every part: its batches.
     """
     loads = [0.0] * shards
     parts: list[list[int]] = [[] for _ in range(shards)]
-    for block in sorted(blocks(space, limit), key=lambda b: (-block_cost(space, b), b)):
+    for block in sorted(blocks(space, limit), key=lambda b: (-block_cost(space, b, readings), b)):
         k = min(range(shards), key=lambda i: (loads[i], i))
-        loads[k] += block_cost(space, block)
+        loads[k] += block_cost(space, block, readings)
         parts[k] += block
     return tuple(tuple(sorted(part)) for part in parts)
 
 
-def shard_batches(space: str, shard: int, shards: int, limit: int = 0) -> tuple[int, ...]:
-    return assignment(space, shards, limit)[shard]
+def shard_batches(space: str, shard: int, shards: int, limit: int = 0, readings: str = "legacy") -> tuple[int, ...]:
+    return assignment(space, shards, limit, readings)[shard]
 
 
 def shard_machines(space: str, batches: tuple[int, ...]) -> np.ndarray:
@@ -1049,7 +1055,7 @@ def run(args: argparse.Namespace) -> None:
     print(box.header(sources.banner(*page.provenance)))
     world = readback.World.build()
     text, _ = make_text(args.text, args.space, page, world, args.readings)
-    batches = shard_batches(args.space, args.shard, args.shards, args.limit)
+    batches = shard_batches(args.space, args.shard, args.shards, args.limit, args.readings)
     machines = shard_machines(args.space, batches)
     size = len(machines)
     path = Path(args.checkpoint) if args.checkpoint else None
@@ -1606,10 +1612,18 @@ SIEVE_WRITER_SECONDS = 1.2
 POWER_INPUT4_SECONDS = 40.0
 
 
-def power_parts(space: str) -> int:
-    """Parts of ~PART_SECONDS: a plant under the anchor ~23 s (phase A3, x86), with input 4's distinction ~1.5 x (local probe 28 Oct)."""
+def power_parts(space: str, readings: str = "legacy") -> int:
+    """
+    Parts of ~PART_SECONDS: a plant under the anchor ~23 s (phase A3, x86), with input 4's distinction ~1.5 x (local
+    probe 28 Oct); readings all x READINGS_POWER_COST (timed 30 Oct, one letter plant of 2aq4 and of 3aq4 on one host:
+    113 s against ~40 s, 158 s against 59 s; decode and the distinctions walk the lattice in Python; verbose less).
+    """
+    return max(1, math.ceil(power_seconds(space, readings) / (PART_SECONDS - PART_OVERHEAD)))
+
+
+def power_seconds(space: str, readings: str = "legacy") -> float:
     seconds = POWER_INPUT4_SECONDS if space in SPACE_INPUT else POWER_ANCHOR_SECONDS if space in SUBSPACES else POWER_PLANT_SECONDS
-    return max(1, math.ceil(len(power_classes(space)) * POWER_REPLICATES * seconds / (PART_SECONDS - PART_OVERHEAD)))
+    return len(power_classes(space)) * POWER_REPLICATES * seconds * (READINGS_POWER_COST if readings == "all" else 1.0)
 
 
 def sieve_parts(space: str) -> int:
@@ -1729,9 +1743,54 @@ def jobs5(args: argparse.Namespace) -> None:
         print(f"{space}: {len(space_batches(space))} batches, {space_size(space)} machines, {len(power_classes(space))} power classes; search cost {search_cost(space) / 3600:.2f} core-hours a text (f66r; plants and Timm x {TEXT_COST['plant']})")
 
 
+READINGS_PREFIX = "geo_readback2f"
+READINGS_JOBS = {"controls": "geo_readback2f_controls_jobs.txt", "manuscript": "geo_readback2f_manuscript_jobs.txt", "power": "geo_readback2f_power_jobs.txt"}
+
+
+def jobs6(args: argparse.Namespace) -> None:
+    """
+    The job files of wave 2 again under --readings all (T135; not queued, the rerun is RemoteFox's decision; names
+    geo_readback2f_<space>_*, the registration of READINGS_CHANGES), input 2 (2aq) and input 4 (2aq4) alike: the
+    controls (Timm's five seeds and the full plants against their 10 conditioned dealt wheels), f66r against its three
+    null families x 20, the power for both values of qonly; the parts cut and dealt by READINGS_COST.
+    """
+    files: dict[str, list[str]] = {kind: [] for kind in READINGS_JOBS}
+    for space in (*VERDICT_SPACES, *INPUT_VERDICT_SPACES):
+        for text in texts_of(space):
+            searches = ["real"] + [f"{family}:{k}" for family, draws in draws_of(text) for k in range(1, draws + 1)]
+            parts = parts_for(space, text, "all")
+            for search in searches:
+                for shard in range(parts):
+                    line = f"geo_readback2: run --readings all --space {space} --text {text} --searches {search} --shard {shard} --shards {parts} --job {READINGS_PREFIX}_{space}_{text}_{search.replace(':', '')}_{shard:02d}"
+                    files["manuscript" if text == "manuscript" else "controls"].append(line)
+        parts = power_parts(space, "all")
+        for qonly in QONLY:
+            files["power"] += [f"geo_readback2: power --readings all --space {space} --qonly {qonly} --shard {shard} --shards {parts} --job {READINGS_PREFIX}_{space}_power_{QONLY_TAGS[qonly]}_{shard:02d}" for shard in range(parts)]
+    for kind, lines in files.items():
+        Path(READINGS_JOBS[kind]).write_text("\n".join(lines) + "\n")
+        print(f"{len(lines)} jobs -> {READINGS_JOBS[kind]}")
+    for space in (*VERDICT_SPACES, *INPUT_VERDICT_SPACES):
+        print(rerun_cost(space))
+
+
+def rerun_cost(space: str) -> str:
+    """The model's core-hours of a space's rerun (controls, f66r, the power for both qonly), legacy beside all (x86 one thread)."""
+    out = []
+    for readings in readback.READINGS:
+        searches = {kind: 0.0 for kind in ("controls", "manuscript")}
+        for text in texts_of(space):
+            count = 1 + sum(n for _, n in draws_of(text))
+            seconds = search_cost(space, readings=readings) * TEXT_COST[text_kind(text)] + parts_for(space, text, readings) * PART_OVERHEAD
+            searches["manuscript" if text == "manuscript" else "controls"] += count * seconds
+        power = len(QONLY) * (power_seconds(space, readings) + power_parts(space, readings) * PART_OVERHEAD)
+        total = sum(searches.values()) + power
+        out.append(f"{readings} {total / 3600:.0f} (controls {searches['controls'] / 3600:.0f}, f66r {searches['manuscript'] / 3600:.0f}, power {power / 3600:.0f})")
+    return f"{space}: core-hours " + "; ".join(out)
+
+
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("mode", choices=("run", "power", "sieve", "beside", "jobs", "jobs2", "jobs3", "jobs4", "jobs5"))
+    p.add_argument("mode", choices=("run", "power", "sieve", "beside", "jobs", "jobs2", "jobs3", "jobs4", "jobs5", "jobs6"))
     p.add_argument("--space", choices=ALL_SPACES, default="2a")
     p.add_argument("--text", default="manuscript")
     p.add_argument("--searches", nargs="+", default=["real"], help="run: real, signs:K, wheel:K, lines:K")
@@ -1754,7 +1813,7 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
-    {"run": run, "power": power, "sieve": sieve, "beside": beside, "jobs": jobs, "jobs2": jobs2, "jobs3": jobs3, "jobs4": jobs4, "jobs5": jobs5}[args.mode](args)
+    {"run": run, "power": power, "sieve": sieve, "beside": beside, "jobs": jobs, "jobs2": jobs2, "jobs3": jobs3, "jobs4": jobs4, "jobs5": jobs5, "jobs6": jobs6}[args.mode](args)
 
 
 if __name__ == "__main__":

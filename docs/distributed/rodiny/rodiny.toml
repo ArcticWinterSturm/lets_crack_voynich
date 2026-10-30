@@ -1601,6 +1601,17 @@ remotefox = "Vstup latinkou na řadě prstence 2 („4× se opakuje a možná, j
 agent = "Agentka 28. 10. (osy): abeceda prstence 4 = jeho jednoznakové položky (30 z 35; slova dar, teodar, otodal, sheky, oteeody nejsou znaky; aiin a ar jeden znak podle kanonu) jako 17 znaků v pořadí prvního výskytu po směru od nulové položky řady; homofony = všechny položky znaku (kanon 5); klíč druhu vlny 2 (počátek 17 / ze druhého znaku bloku v abecedě prstence 4, oba směry); stav dál otočení v položkách řady (68), pravidla znaků beze změny; zrcadlo: položka znaku pod ukazatelem prstence 2 (nulová položka řady) nebo první za ním, čára přes ni, u zobáčku disk otočený, až položka stojí pod ukazatelem; protiznak vpředu z řady; ven statické dávky (prstenec 4 i výstupní stojí proti řadě, nebo zobáček se stojícím prstencem 4: 1134 z 4482); plantA3 na T34 (T3 pod vstupem 4 qokar nevybere); odlišení od vstupu 2 (tentýž klíč na řadě, 3 tažená kola) vedle síly."
 
 [[family]]
+id = "geo_readback2f"
+pattern = '^geo_readback2f_'
+title = "geo readback · f66r · wave 2, all read."
+description = "wave 2 of the geometric search on f66r again with every reading of a word (T135: --readings all), input 2 (2aq) and input 4 (2aq4): the letter unit walks the word's readings folded into one lattice, every path weighted by its readings' book units (the likelihood summed over the readings: the order inside a bench and the sign of sh are not seen), verbose their weighted mean, a word step per end class; plants and Timm drawn as the manuscript shows benches (e + X + e together a bench with probability 0.5, read in every order); Timm x 5 under the anchor as the floor + 50 bits, the full plants, f66r against three nulls x 20, power under qonly q / piece"
+writeup = "geometricke_hledani"
+status = "control"
+note = "scripts/geo_readback2.py jobs6; jobs data/geo_readback2f_controls_jobs.txt (1056), data/geo_readback2f_manuscript_jobs.txt (488), data/geo_readback2f_power_jobs.txt (634); names geo_readback2f_2aq_* and geo_readback2f_2aq4_*; controls first; not queued (the rerun is RemoteFox's decision), model 533 + 519 core-hours. Control: data/results/2026-10-30_geo_readback_readings_control. Merge: geo_readback2_floor.py checkpoints/geo_readback2f_2aq_*.json and geo_readback2_floor.py --space 2aq4 checkpoints/geo_readback2f_2aq4_*.json (the floor takes the reading from the checkpoints and refuses a mix)."
+remotefox = "Kanon (19. 10.): alternativy po výskytu, slovo bere čtení, které kolo složí, ne jedno pevné čtení na celou knihu; pevné čtení jen jako dočasná mez, výslovně zapsaná. Lavice tee / ete / eet jako alternativy, sh = lavice s s, r, d nebo y (26. 10.). Ostatní jako vlna 2 (2aq, 2aq4)."
+agent = "Agentka 30. 10. (T135): čtení slova jako minimální automat jeho čtení, cesty vážené knižními jednotkami (P(slovo | stroj) / P(slovo | kniha) se součtem přes čtení na obou stranách), verbose vážený průměr místo maxima, krok po slově po třídách konce čtení, Viterbi nejlepší čtení; planty a Timm kreslené jako rukopis (e + X + e pohromadě lavicí s pravděpodobností 0,5, podle f66r 134 lavic ze 240 takových běhů); násobek ceny 2,0 letter / 1,05 verbose / 2,8 síla (měřeno 30. 10.)."
+
+[[family]]
 id = "geo_readback2"
 pattern = '^geo_readback2(b|b2|c|d)?_'
 title = "geo readback · f66r · wave 2"
@@ -1621,6 +1632,17 @@ status = "control"
 note = "scripts/geo_readback3.py --space 3aq4 (jobs3); jobs data/geo_readback3d_controls_jobs.txt (396), data/geo_readback3d_manuscript_jobs.txt (183), data/geo_readback3d_power_jobs.txt (106: 2 x 53 parts); names geo_readback3d_3aq_*; controls first. Merge: geo_readback3_floor.py --space 3aq4 checkpoints/geo_readback3d_3aq_*.json > data/geo_readback3d_run.txt (its own registration)."
 remotefox = "Vstup latinkou na řadě prstence 2 („4× se opakuje a možná, jak přepisuješ slovo, jdeš do dalších kvadrantů“) nebo 4 („taky má abecedu“) (26. 10.); „nemusí to být latinka na 2, možná je na 4, ale spíš na 2“ (28. 10.). Ostatní jako vlna 3: otočení o počet i, „nevím jestli vztáhnout to samý i na počet e“ (27. 10.); kus jen q: „mno, nevím. buď opíše q, nebo opíše kus“ (28. 10.)."
 agent = "Osa vstupu jako geo_readback2e (agentka 28. 10.); 3aq4 = bloky 2aq4 × 16 kroků o počet, kept() jako 3aq na čarách vstupu 4; zdroj počtu place = místo písmene v abecedě prstence 4; plantC1 na T4, plantC2 (zobáček) na T34, plantC3 na T234 (T3 a zobáček T234 jsou pod vstupem 4 statické nebo qokar nevyberou), plantC4 jako ve 3aq; odlišení od vstupu 2 vedle odlišení od kroku bez počtu."
+
+[[family]]
+id = "geo_readback3e"
+pattern = '^geo_readback3e_'
+title = "geo readback · f66r · wave 3, all read."
+description = "wave 3 of the geometric search on f66r (the count step) again with every reading of a word (T135: --readings all), input 2 (3aq) and input 4 (3aq4): the letter unit walks the word's readings folded into one lattice, every path weighted by its readings' book units (the likelihood summed over the readings: the order inside a bench and the sign of sh are not seen), verbose their weighted mean, a word step and the count turn per end class; plants and Timm drawn as the manuscript shows benches (e + X + e together a bench with probability 0.5, read in every order); Timm x 5 under the anchor as the floor + 50 bits, the full plants, f66r against three nulls x 20, power under qonly q / piece"
+writeup = "geometricke_hledani"
+status = "control"
+note = "scripts/geo_readback3.py jobs4; jobs data/geo_readback3e_controls_jobs.txt (1188), data/geo_readback3e_manuscript_jobs.txt (488), data/geo_readback3e_power_jobs.txt (652); names geo_readback3e_3aq_* and geo_readback3e_3aq4_*; controls first; not queued (the rerun is RemoteFox's decision), model 579 + 562 core-hours. Control: data/results/2026-10-30_geo_readback_readings_control. Merge: geo_readback3_floor.py checkpoints/geo_readback3e_3aq_*.json and geo_readback3_floor.py --space 3aq4 checkpoints/geo_readback3e_3aq4_*.json (the floor takes the reading from the checkpoints and refuses a mix)."
+remotefox = "Kanon (19. 10.): alternativy po výskytu, slovo bere čtení, které kolo složí, ne jedno pevné čtení na celou knihu; pevné čtení jen jako dočasná mez, výslovně zapsaná. Lavice tee / ete / eet jako alternativy, sh = lavice s s, r, d nebo y (26. 10.). Ostatní jako vlna 3 (3aq, 3aq4)."
+agent = "Agentka 30. 10. (T135): čtení slova jako minimální automat jeho čtení, cesty vážené knižními jednotkami (P(slovo | stroj) / P(slovo | kniha) se součtem přes čtení na obou stranách), verbose vážený průměr místo maxima, krok po slově po třídách konce čtení, Viterbi nejlepší čtení; planty a Timm kreslené jako rukopis (e + X + e pohromadě lavicí s pravděpodobností 0,5, podle f66r 134 lavic ze 240 takových běhů); násobek ceny 2,0 letter / 1,05 verbose / 2,8 síla (měřeno 30. 10.)."
 
 [[family]]
 id = "geo_readback3"
