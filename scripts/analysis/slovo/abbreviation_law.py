@@ -111,7 +111,7 @@ def run(setting: sources.Sources) -> result.Result:
         name="abbreviation_law",
         title="Zákon zkratky",
         question="Kupuje četnost slova krátkost (zákon zkratky), jako v jazyce, nebo ne, jako u kódu s pevným tvarem slov?",
-        sentence=f"Spearman log četnosti typu × délka v jednotkách ruce 1 / 2 / 3 {said('rho')} (z {said('z')}), latina v písmenech {cell([r['rho'] for r in latin])}; sd / průměr délky ruce {said('cv')}, latina {cell([r['cv'] for r in latin])}.",
+        sentence=f"Spearman log četnosti typu × délka v jednotkách ruce 1 / 2 / 3 {said('rho')} (z {said('z')}), latina v písmenech {band([r['rho'] for r in latin])}; sd / průměr délky ruce {said('cv')}, latina {band([r['cv'] for r in latin])}.",
         numbers=tuple(numbers),
         null="délky permutované mezi typy (200 losů)",
         check=result.Check(found["passed"], f"POS: každý latinský text v písmenech pod nulou (nejvyšší z {result.czech(found['pos'])}); NEG: průměr nuly do 0,01 od nuly (nejvíc {result.czech(found['neg'])})" + (": prošla." if found["passed"] else ": neprošla.")),
@@ -120,6 +120,11 @@ def run(setting: sources.Sources) -> result.Result:
         reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky, délka v jednotkách kanonu; vedle háček r/s",
         banner=found["banner"],
     )
+
+
+def band(values: list[float]) -> str:
+    """Median and range in the words of the documents: −0,277 (−0,366 až −0,175)."""
+    return f"{result.czech(float(np.median(values)))} ({result.czech(min(values))} až {result.czech(max(values))})"
 
 
 def main() -> None:
