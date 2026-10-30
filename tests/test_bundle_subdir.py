@@ -71,8 +71,29 @@ SOURCE = {
     "box/sources/__pycache__/paths.cpython-314.pyc": "pyc",
     "box/sources/paths.sync-conflict-20261026-1.py": "conflict",
     "plants/view.py": "not box",
+    "archive/old.py": "not carried",
+    "pool/__init__.py": "",
+    "pool/lamac_api.py": "API = 1",
+    "bruteforcers/__init__.py": "",
+    "bruteforcers/geo_readback/geo_readback2.py": "g2",
+    "analysis/kolo/README.md": "readme",
+    "figures/f66r_figure.py": "stays home",
+    "tools/refaktor/moves.tsv": "stays home",
 }
-CARRIED = ["box/__init__.py", "box/sources/README.md", "box/sources/__init__.py", "box/sources/paths.py", "box/sources/small.tsv", "data.json", "lamac.py"]
+CARRIED = [
+    "analysis/kolo/README.md",
+    "box/__init__.py",
+    "box/sources/README.md",
+    "box/sources/__init__.py",
+    "box/sources/paths.py",
+    "box/sources/small.tsv",
+    "bruteforcers/__init__.py",
+    "bruteforcers/geo_readback/geo_readback2.py",
+    "data.json",
+    "lamac.py",
+    "pool/__init__.py",
+    "pool/lamac_api.py",
+]
 
 
 def test_bundle_carries_the_box_tree_with_its_folders(tmp_path):
@@ -89,8 +110,30 @@ def test_flat_bundle_is_the_one_an_old_runner_installs(tmp_path):
     old_runner_unpack(flat)
 
     full, _ = lamac_api.build_bundle(source, "v2")
-    with pytest.raises(ValueError, match="box/"):
+    with pytest.raises(ValueError, match="not a flat"):
         old_runner_unpack(full)
+
+
+def box_runner_unpack(tarball: bytes) -> None:
+    """The rule of every runner from box/ to phase 3 of the refactor (lamac_bootstrap.is_bundle_path, 26-30 Oct 2026), frozen here."""
+    with tarfile.open(fileobj=io.BytesIO(tarball), mode="r:gz") as tar:
+        for member in tar.getmembers():
+            parts = member.name.split("/")
+            if len(parts) > 1 and parts[0] != "box":
+                raise ValueError(f"the tarball holds {member.name!r}, not a top-level .py or .json file nor a file under box/")
+
+
+def test_a_runner_of_box_alone_refuses_the_package_folders_so_the_runner_goes_first(tmp_path):
+    """
+    Phase 3's deploy comes in two steps: this runner (it knows BUNDLE_SUBDIRS) from a tree whose only package folder
+    of BUNDLE_SUBDIRS is box/ (figures/ and tools/ are not carried, so main before the move is such a tree), then
+    the tree with pool/, bruteforcers/ and analysis/.
+    """
+    box_only = make_tree(tmp_path / "box_only", {name: text for name, text in SOURCE.items() if name.split("/")[0] in ("box", name)})
+    box_runner_unpack(lamac_api.build_bundle(box_only, "v1")[0])
+
+    with pytest.raises(ValueError, match="nor a file under box/"):
+        box_runner_unpack(lamac_api.build_bundle(make_tree(tmp_path / "src", SOURCE), "v2")[0])
 
 
 def test_new_runner_installs_the_box_tree_and_verifies_it(tmp_path):
@@ -116,7 +159,7 @@ def test_new_runner_takes_an_old_flat_bundle_and_drops_box(tmp_path):
     queue.install_bundle(api, "v1", scripts)
 
     assert tree_snapshot(scripts) == {"data.json": b"{}", "lamac.py": b"lamac"}
-    assert not (scripts / "box").exists()
+    assert not any((scripts / folder).exists() for folder in bootstrap.BUNDLE_SUBDIRS)
     assert queue.running_version(scripts) == ("v1", "v1")
 
 
@@ -136,7 +179,7 @@ def test_bootstrap_installs_the_box_tree_and_removes_stale_box_files(tmp_path):
     assert queue.running_version(scripts) == ("v2", "v3")
 
 
-@pytest.mark.parametrize("name", ["../evil.py", "/etc/evil.py", "box/../../evil.py", "box/./x.py", "box//x.py", "box\\..\\x.py", "plants/x.py", "box/x.png", "box/__pycache__/x.py", "INDEX.md"])
+@pytest.mark.parametrize("name", ["../evil.py", "/etc/evil.py", "box/../../evil.py", "box/./x.py", "box//x.py", "box\\..\\x.py", "plants/x.py", "archive/x.py", "figures/x.py", "tools/x.py", "pool/../../evil.py", "box/x.png", "box/__pycache__/x.py", "INDEX.md"])
 def test_unpack_refuses_a_path_outside_scripts_or_box(name):
     with pytest.raises(ValueError, match="not a top-level"):
         queue.unpack_bundle(tarball_of(["lamac.py", name]))

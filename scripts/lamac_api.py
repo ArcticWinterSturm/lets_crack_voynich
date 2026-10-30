@@ -87,6 +87,8 @@ Code   `lamac_api.py deploy` packs scripts/*.py, scripts/*.json and the tree und
        removes the older ones; the TTL is the fallback. A runner older than box/ refuses every bundle with a
        `/` in a name (`deploy failed`, the old tree stays, the hourly catch-up fails the same way), so box/ came
        in two phases: `deploy --flat` (the new runner, no box/) until every machine beats it, then `deploy`.
+       The package folders of phase 3 of the refactor (pool/, bruteforcers/, analysis/ ...; BUNDLE_SUBDIRS of
+       lamac_bootstrap) came the same way: a runner that knows them first, then the tree that has them.
 Metrics compute accounting in rfox_api's metrics (claim METRICS_ALL, `lamac_api_setup.py claims --add
        METRICS_ALL`): every METRIC_EVERY seconds each runner increments `voynich_core_10min` (tag `host`) and
        `voynich_core_10min_total` (no tag) by the jobs it runs at that moment, so one core busy for ten minutes
@@ -520,7 +522,7 @@ def deploy(api: Api, hosts: list[str], flat: bool = False) -> None:
     tarball, manifest = build_bundle(SCRIPTS_DIR, version, seq, subdirs=not flat)
     api.put_bundle(version, tarball, manifest)
     nested = sum("/" in name for name in manifest["sha256"])
-    print(f"v{seq} {version}: {len(manifest['sha256'])} files ({nested} under box/{', --flat' if flat else ''}), {len(tarball) // 1024} kB in the store", flush=True)
+    print(f"v{seq} {version}: {len(manifest['sha256'])} files ({nested} in package folders{', --flat' if flat else ''}), {len(tarball) // 1024} kB in the store", flush=True)
 
     alive = api.machines()
     orders = {host: api.send_command(host, "deploy", version) for host in hosts}
