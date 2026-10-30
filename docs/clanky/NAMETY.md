@@ -96,7 +96,7 @@ K otázce „mění, nebo vybírá“ je i jeden nepřímý doklad ze stavby str
 
 ## 4. Zkratka „začátek slova + třída konce“ jako test, ne jako domněnka
 
-**Co jsme viděli.** [Zkratkový zápis](../archiv/EXPERIMENTY_do_2026-10-29.md#sifry-na-dvou-slotech-slova-zkratka-zacatek-trida-konce) (první dvě písmena → jádro, poslední písmeno → třída koncovky) nad souvislým textem neprojde: návaznost slov zůstane. Nad seznamem v náhodném pořadí projde 16 z 21 vlastností. (`docs/FAKTA.md` oddíl L, `scripts/head_ciphers.py`.)
+**Co jsme viděli.** [Zkratkový zápis](../archiv/EXPERIMENTY_do_2026-10-29.md#sifry-na-dvou-slotech-slova-zkratka-zacatek-trida-konce) (první dvě písmena → jádro, poslední písmeno → třída koncovky) nad souvislým textem neprojde: návaznost slov zůstane. Nad seznamem v náhodném pořadí projde 16 z 21 vlastností. (`docs/FAKTA.md` oddíl L, `scripts/archive/head_ciphers.py`.)
 
 **Co je známé.** Hypotéza zkratek je stará (Feely 1943, Gibbs 2017, Davis 2022). Publikované testy měří jen entropii znaků skutečných písařských zkratek.
 

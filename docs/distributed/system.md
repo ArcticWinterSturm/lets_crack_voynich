@@ -249,7 +249,7 @@ Všechno z adresáře `data/`, před příkazem `PYTHONPATH=../scripts` a Python
 - **Kus psaní jako řádek.** Vzorky přerušeného textu berou řádek, jak je v přepisu; část řádku po jedné straně kresby se jako samostatný řádek neměří.
 - **Oprava jedné míry.** „Koncovka → další jádro“ se měří proti zamíchání, které nedrží první a poslední slovo řádku; přepočet je v `TODO.md`.
 
-**Soubory:** `scripts/lamac_queue.py` (runner), `scripts/lamac_api.py` (fronta, úložiště, řídicí rovina, `try`, výsledky), `scripts/lamac_api_setup.py`, `scripts/lamac_bootstrap.py` (připojení stroje), `scripts/lamac_dashboard.py` (přehled), `scripts/lamac_view.py` (co přehledy čtou), `scripts/lamac_metrics.py` (jádro-čas a fronta v čase), `scripts/lamac_put_aside.py` (odložení po zápisu), `scripts/lamac_deploy.py` (záložní nasazení, když řídicí rovina leží), `scripts/archive/lamac_hruba_resplit.py` (dělení hrubé síly na hodinové střípky), `scripts/lamac_hruba_read.py` (čtení záznamů hrubé síly), `docs/distributed/rodiny/rodiny.toml` (rodiny úloh); obrázky `scripts/lamac_system_figures.py` → `images/lamac/`.
+**Soubory:** `scripts/lamac_queue.py` (runner), `scripts/lamac_api.py` (fronta, úložiště, řídicí rovina, `try`, výsledky), `scripts/lamac_api_setup.py`, `scripts/lamac_bootstrap.py` (připojení stroje), `scripts/lamac_dashboard.py` (přehled), `scripts/lamac_view.py` (co přehledy čtou), `scripts/lamac_metrics.py` (jádro-čas a fronta v čase), `scripts/lamac_put_aside.py` (odložení po zápisu), `scripts/lamac_deploy.py` (záložní nasazení, když řídicí rovina leží), `scripts/archive/lamac_hruba_resplit.py` (dělení hrubé síly na hodinové střípky), `scripts/archive/lamac_hruba_read.py` (čtení záznamů hrubé síly), `docs/distributed/rodiny/rodiny.toml` (rodiny úloh); obrázky `scripts/lamac_system_figures.py` → `images/lamac/`.
 
 ## Jak pokusy spustit
 
@@ -269,10 +269,10 @@ Sdílené moduly, na kterých stojí skoro všechno:
 - `scripts/pages.py`: stránky s oddílem, rukou, složkou a archem.
 - `scripts/word_parts.py`: dělení slova na začátek, jádro a koncovku.
 - `scripts/variants.py`: slučování volných tvarů.
-- `scripts/facts.py`: síto faktů.
+- `scripts/archive/facts.py`: síto faktů.
 - `scripts/lm_gain.py`: návaznost slov a čtení srovnávacích textů.
 
-Generované stránky: `scripts/archive/part_catalog.py` ([katalog částí slova](../gramatika/KATALOG.md)), `scripts/archive/analysis/parallels.py` ([paralelní místa](../gramatika/PARALELY.md)), `scripts/label_pages.py` ([popisky](../popisky/PREHLED.md)), `scripts/gen_e.py recipe` ([návod pro písaře](../gramatika/navod_pisare.md)), `scripts/corpus_table.py` (přehled srovnávacích textů); [FAKTA](../FAKTA.md) a [TODO](../../TODO.md) z `docs/fakta/fakta.toml` a `docs/todo/todo.toml` (ručně se píše jen do TOML), [Pokusy](../POKUSY.md) z hlaviček README výsledků. Prezentaci staví `uv run python scripts/build_site.py` z kořene projektu; po změně dokumentů se pouští znovu.
+Generované stránky: `scripts/archive/part_catalog.py` ([katalog částí slova](../gramatika/KATALOG.md)), `scripts/archive/analysis/parallels.py` ([paralelní místa](../gramatika/PARALELY.md)), `scripts/label_pages.py` ([popisky](../popisky/PREHLED.md)), `scripts/archive/gen_e.py recipe` ([návod pro písaře](../gramatika/navod_pisare.md)), `scripts/corpus_table.py` (přehled srovnávacích textů); [FAKTA](../FAKTA.md) a [TODO](../../TODO.md) z `docs/fakta/fakta.toml` a `docs/todo/todo.toml` (ručně se píše jen do TOML), [Pokusy](../POKUSY.md) z hlaviček README výsledků. Prezentaci staví `uv run python scripts/build_site.py` z kořene projektu; po změně dokumentů se pouští znovu.
 
 ## Pasti při měření
 
