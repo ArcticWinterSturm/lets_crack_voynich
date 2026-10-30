@@ -58,7 +58,10 @@ blocks(by="paper")) as the setting before the first word; axis (a) the line star
 the sign (else the items holding it); axis (b) a sign y = a jump to qokar, other signs a free start. Rows
 beside (post hoc), the same negatives as nulls with the same signs; per line: the deficit of a start on qokar
 against the free start, for lines with y and without.
-Text: RemoteFox's reading of f66r from paper (his file of 11 Oct) through box.sources.f66r.blocks(by="paper").
+Text: RemoteFox's reading of f66r from paper (his file of 11 Oct) through box.sources.f66r.blocks(by="paper"),
+under every transcription of the battery (the blocks and the signs beside the lines exist only on his paper).
+Battery (30 Oct 2026, phase 3a): run(sources) reads the paper lines in the setting's alphabet, the book of the
+plants' seam from the setting's hands; every stream was already its own (SEED + k per plant, negative, null).
 
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/f66r/qline_moves.py > qline_moves_run.txt
 """
@@ -78,6 +81,7 @@ from dataclasses import dataclass
 import numpy as np
 
 from box import report
+from box import result
 from box import control
 from box import sources
 from box.wheel.device_letters import fold
@@ -87,6 +91,7 @@ from box.wheel.disc import cuts_on_ring
 from box.sources import f66r
 from box.sources import wheel
 
+COST = "heavy"
 ANCHOR = (1, 39)
 RINGS = (1, 2, 3, 4)
 MAX_MOVES = 3
@@ -147,7 +152,8 @@ RULE = control.Rule(
         "   line start, axes (a) and (b), and where each piece of f66r.54 comes from; the rule, the registered rows,\n"
         "   the nulls and the control unchanged (their numbers must equal the first run's);\n"
         "8. third run, display only: a word left out of the best path of f66r.54 is shown with its own best chain,\n"
-        "   '=N' counts distinct chains of items (not the readings of sh); every number as in the second run."
+        "   '=N' counts distinct chains of items (not the readings of sh); every number as in the second run;\n"
+        "9. 30 Oct 2026 (battery, phase 3a): the paper lines in the battery's alphabet, the book from its hands."
     ),
 )
 
@@ -158,13 +164,51 @@ def main() -> None:
     parser.add_argument("--negatives", type=int, default=NEGATIVE_NULLS)
     parser.add_argument("--probe", action="store_true", help="plants and negatives only, no manuscript")
     args = parser.parse_args()
+    measure_all(sources.using(), args.plants, args.negatives, args.probe)
 
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the gain of the real qokar on the q-lines for the main grammar (the verdict) and the five beside."""
+    control_run, verdict, banner = measure_all(setting, PLANTS, NEGATIVE_NULLS, False)
+    numbers = [
+        result.Number("gain", result.row_value(control_run, "q-lines", "value"), "bodu", "zisk pravého `qokar` (obojí, skok 2)"),
+        result.Number("z", result.row_value(control_run, "q-lines", "z"), "", "z proti negativům (obojí, skok 2)"),
+        result.Number("z a", result.row_value(control_run, "q-lines", "z a"), "", "z proti přesunutému `qokar`"),
+        result.Number("explained", result.row_value(control_run, "q-lines", "explained"), "", "vysvětlených slov"),
+        result.Number("words", result.row_value(control_run, "q-lines", "words"), "", "slov q-řádků"),
+    ]
+    for name in GRAMMARS:
+        if name != MAIN:
+            numbers.append(result.Number(f"z {name}", result.row_value(control_run, f"q-lines {name}", "z"), "", f"z, gramatika {name}"))
+    plants = [row for row in control_run.rows if row.name == "plant"]
+    negatives = [row for row in control_run.rows if row.name == "negative plant"]
+    plant_hits = sum(float(row.values["z"]) >= 3 for row in plants)
+    negative_hits = sum(float(row.values["z"]) >= 3 for row in negatives)
+    passed = result.control_passed(verdict)
+    beside = ", ".join(f"{name} {result.czech(result.row_value(control_run, f'q-lines {name}', 'z'))}" for name in GRAMMARS if name != MAIN)
+    return result.Result(
+        name="qline_moves",
+        title="Gramatika tahů z `qokar` na q-řádcích f66r",
+        question="Skládají se q-řádky f66r (3 a víc slov s `q`) z kusů kola f57v malou gramatikou tahů (napříč, kus, skok; každé `q` = skok na `qokar`) víc než s `qokar` přesunutým jinam?",
+        sentence=f"Zisk pravého `qokar` na q-řádcích {result.czech(numbers[0].value)} bodu, z {result.czech(numbers[1].value)} proti negativním textům (z a {result.czech(numbers[2].value)}; vysvětleno {int(numbers[3].value)} z {int(numbers[4].value)} slov); vedle gramatiky: {beside}.",
+        numbers=tuple(numbers),
+        null=f"zisk {NEGATIVE_NULLS} negativních textů téhož tvaru (náhodná slova s písmeny f66r a `q` na týchž místech)",
+        check=result.Check(passed, f"zasazená latina (17 písmen, 4 % chyb) má mít z ≥ 3 v ≥ 90 % ({plant_hits} z {len(plants)}), negativy nejvýš v 10 % ({negative_hits} z {len(negatives)})" + (", prošla." if passed else ", neprošla.")),
+        verdict=result.from_control(verdict.word),
+        facts=("I242",),
+        reads="jeho přepis f66r z papíru po blocích (i pod ZL: bloky a znaky u řádků jsou jen na papíře), všechna čtení slov v abecedě běhu",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources, plant_count: int, negative_count: int, probe: bool) -> tuple[control.Control, control.Verdict, str]:
     geometry = load_geometry()
     real = real_board(geometry)
-    book = control.Book.of(control.hands(), random.Random(SEED + 1))
-    qlines, plain_lines, labels, signs, all_lines = load_lines()
-    run = control.Control("qline_moves", RULE, measure, seed=SEED, spec=None, script=__file__)
-    print(run.header(sources.banner(f66r.lines("paper")[0][0], wheel.items(1), wheel.glyphs(1))))
+    book = control.Book.of(control.hands(reading=setting.transcription, alphabet=setting.alphabet), random.Random(SEED + 1))
+    qlines, plain_lines, labels, signs, all_lines = load_lines(setting.alphabet)
+    run = control.Control("qline_moves", RULE, measure, seed=SEED, spec=None, script=__file__, alphabet=setting.alphabet, streams="row")
+    banner = sources.banner(f66r.lines("paper", setting.alphabet)[0][0], wheel.items(1), wheel.glyphs(1))
+    print(run.header(banner))
     print(f"wheel: {len(geometry.slots)} items on rings 1-4 (box.sources.wheel.rings), anchor qokar = ring 1 place 39")
     print(f"q-lines (>= {MIN_Q} q-words) of f66r by paper: {len(qlines)}; lines without q: {len(plain_lines)}")
     if len(qlines) != 7:
@@ -176,19 +220,20 @@ def main() -> None:
     boards = [real, *null_boards(real, geometry)]
     print("null a: qokar swapped with " + ", ".join(f"r{geometry.slots[b.anchor].ring}.{geometry.slots[b.anchor].place} {real.texts[b.anchor]}" for b in boards[1:]))
     STATE.update(geometry=geometry, boards=boards)
-    plants = [plant_text(geometry, real, MAIN, qlines, book, k) for k in range(args.plants)]
+    plants = [plant_text(geometry, real, MAIN, qlines, book, k) for k in range(plant_count)]
     negatives = [negative_text(plant.lines, qlines, random.Random(SEED + 500 + k)) for k, plant in enumerate(plants)]
-    STATE.update(qlines=qlines, negative_nulls=args.negatives)
-    progress = report.Progress(report.job_name(), total=(2 * args.plants + 3 + len(GRAMMARS)) * (1 + args.negatives), part="rows")
+    STATE.update(qlines=qlines, negative_nulls=negative_count)
+    progress = report.Progress(report.job_name(), total=(2 * plant_count + 3 + len(GRAMMARS)) * (1 + negative_count), part="rows")
 
     for plant in plants:
         row_with_null(run, "candidate", "plant", MAIN, plant.lines, progress)
     for k, lines in enumerate(negatives):
         row_with_null(run, "candidate", "negative plant", MAIN, lines, progress)
     print_plant_recovery(geometry, real, plants)
-    if args.probe:
-        print(run.report())
-        return
+    if probe:
+        verdict = run.verdict()
+        print(run.report(verdict))
+        return run, verdict, banner
 
     selfcit = self_citation_lines(qlines, plain_lines, random.Random(SEED + 900))
     row_with_null(run, "post hoc", "self-citation", MAIN, selfcit, progress)
@@ -210,7 +255,9 @@ def main() -> None:
         if line[0].locus == "f66r.54":
             print_pieces(geometry, real, line, labels[line_key(line)])
     print_axes(run)
-    print(run.report())
+    verdict = run.verdict()
+    print(run.report(verdict))
+    return run, verdict, banner
 
 
 def measure(data: tuple, rng: random.Random) -> dict:
@@ -557,13 +604,13 @@ def null_boards(real: Board, geometry: Geometry) -> list[Board]:
     return [real.swapped(k) for k in elsewhere]
 
 
-def load_lines() -> tuple[list, list, dict, dict, list]:
+def load_lines(alphabet: sources.Alphabet = sources.CANON) -> tuple[list, list, dict, dict, list]:
     """
     The q-lines, the lines without q, a label per line (block word, line of the block), the sign beside every
     line (text, readings: the k-th row of a block on paper carries the block's k-th sign) and all lines.
     """
-    by_locus = {line[0].locus: line for line in f66r.lines("paper")}
-    blocks = f66r.blocks(by="paper")
+    by_locus = {line[0].locus: line for line in f66r.lines("paper", alphabet)}
+    blocks = f66r.blocks(by="paper", alphabet=alphabet)
     sign_of: dict[str, tuple[str, tuple]] = {}
     block, row, text = -1, 0, 0
     for paper in f66r.paper_rows():

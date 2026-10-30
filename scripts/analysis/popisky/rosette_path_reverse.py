@@ -33,6 +33,10 @@ Limits    one disc setting (rings 1 and 2 fixed); the quarter of the row is not 
 Prediction (written before the run) the path inside the nulls in both modes; single words too (six letters
           against 68 x 34 x 6 settings give any six-letter word a Latin-looking reading); if anything is above, it
           is the path under one setting in mode "same", not a word in mode "free".
+Changes   30 Oct 2026 (battery, phase 3a): the null labels from the battery's setting (the transcription; the three
+          words are fixed EVA cut here, so the alphabet profile does not reach them); the nulls of every word and
+          mode from their own stream (box.control streams="row"; before, one stream through all of them). The
+          battery runs both modes, the words and the path.
 
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/popisky/rosette_path_reverse.py > rosette_path_reverse_run.txt
 """
@@ -50,10 +54,13 @@ from dataclasses import dataclass
 from collections import Counter
 
 from box import report
+from box import result
 from box import control
 from box import sources
 from box.sources import wheel as W
 
+COST = "heavy"
+ALPHABET_AWARE = False
 SEED = 2611
 TOL = 1
 TOP = 20
@@ -73,41 +80,77 @@ RULE = control.Rule(
     power=None,
     show=("value", "null max", "excess", "z", "plain", "setting"),
     prediction=__doc__.split("Prediction (written before the run) ")[1].split("\n\nRun from")[0],
-    changes="none",
+    changes=__doc__.split("Changes   ")[1].split("\n\nRun from")[0],
 )
 
 
 def main() -> None:
     args = parse_args()
+    measure_all(sources.using(), args.modes, [name for name in WORDS if not args.words or name in args.words], args.path, args.nulls)
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: both modes, the three words and the path; per row the best score, the null maximum and z."""
+    control_run, verdict, banner = measure_all(setting, list(MODES), list(WORDS), True, NULL_LABELS)
+    numbers = []
+    said = []
+    for mode in MODES:
+        for name in (*WORDS, "path"):
+            row = f"{name} [{mode}]"
+            excess, z = result.row_value(control_run, row, "excess"), result.row_value(control_run, row, "z")
+            numbers += [
+                result.Number(f"best {name} {mode}", result.row_value(control_run, row, "value"), "bitu", f"nejlepší latinský text, `{name}`, {mode}"),
+                result.Number(f"excess {name} {mode}", excess, "bitu", f"nad maximem nuly, `{name}`, {mode}"),
+                result.Number(f"z {name} {mode}", z, "", f"z, `{name}`, {mode}"),
+            ]
+            said.append(f"`{name}` {mode} {result.czech(excess)} (z {result.czech(z)})")
+    return result.Result(
+        name="rosette_path_reverse",
+        title="Obrácené hledání: tři popisky na jedné cestě růžic",
+        question="Dá kolo f57v popiskům `ytedar`, `ddss{sh}x`, `daldas` (jedna cesta mapy růžic) pod jedním nastavením a lidským krokem latinský otevřený text líp než náhodným popiskům?",
+        sentence="Nejlepší latinský text (bigram, bity) minus maximum nul: " + "; ".join(said) + ".",
+        numbers=tuple(numbers),
+        null=f"(a) {NULL_LABELS} náhodných popisků růžic stejné délky, (b) {NULL_SHUFFLES} zamíchání jednotek slova; stejné hledání",
+        check=result.Check(None, "žádná zasazená cesta; bez síly, verdikt nanejvýš slabé."),
+        verdict=result.from_control(verdict.word),
+        reads="tři slova pevně v EVA (jeho čtení ze skenu), jednotky EVA se `sh` jako jednou jednotkou (profil abecedy se neuplatní); nula z popisků fRos",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources, modes: list[str], chosen: list[str], with_path: bool, nulls: int) -> tuple[control.Control, control.Verdict, str]:
     wheel = Wheel.load()
     lm = latin17.LatinModel.trained(latin17.PLANT_TEXT)
-    rng = random.Random(SEED)
-    labels = rosette_labels()
-    run = control.Control("rosette_path_reverse", RULE, measure, SEED, None, __file__)
-    print(run.header(sources.banner(labels[0])))
-    print(f"wheel elements {len(wheel.elements)} (marks and items of rings 1, 3, 4; row signs), settings sigma 68 x alphabet 34 x steps {len(STEPS)}, modes {args.modes}; rosette labels {len(labels)}; nulls {args.nulls} labels + {args.nulls} deals; words {args.words or 'all'}{' + path' if args.path else ''}")
-    chosen = [name for name in WORDS if not args.words or name in args.words]
-    progress = report.Progress(report.job_name(), total=len(args.modes) * (len(chosen) + int(args.path)) * (2 + 2 * args.nulls), part="search", unit="search")
-    for mode in args.modes:
+    labels = rosette_labels(setting)
+    run = control.Control("rosette_path_reverse", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet, streams="row")
+    banner = sources.banner(labels[0])
+    print(run.header(banner))
+    print(f"wheel elements {len(wheel.elements)} (marks and items of rings 1, 3, 4; row signs), settings sigma 68 x alphabet 34 x steps {len(STEPS)}, modes {modes}; rosette labels {len(labels)}; nulls {nulls} labels + {nulls} deals; words {chosen}{' + path' if with_path else ''}")
+    progress = report.Progress(report.job_name(), total=len(modes) * (len(chosen) + int(with_path)) * (2 + 2 * nulls), part="search", unit="search")
+    for mode in modes:
         for name in chosen:
             units = WORDS[name]
             row = run.manuscript(f"{name} [{mode}]", (wheel, lm, [units], mode))
             progress.advance(1, f"{name} {mode}")
-            texts = [(wheel, lm, [random_units(labels, len(units), rng, wheel)], mode) for _ in range(args.nulls)] + [(wheel, lm, [dealt(units, rng)], mode) for _ in range(args.nulls)]
+            rng = run.stream("null", row.name)
+            texts = [(wheel, lm, [random_units(labels, len(units), rng, wheel)], mode) for _ in range(nulls)] + [(wheel, lm, [dealt(units, rng)], mode) for _ in range(nulls)]
             null(run, row, texts, progress, f"{name} {mode} null")
             print(table(f"{name} [{mode}]", row, wheel, lm, [units], mode), flush=True)
             progress.advance(1, f"{name} {mode} eyes")
-        if args.path:
+        if with_path:
             path = [WORDS[w] for w in PATH]
             row = run.manuscript(f"path [{mode}]", (wheel, lm, path, mode))
             progress.advance(1, f"path {mode}")
-            texts = [(wheel, lm, [random_units(labels, len(u), rng, wheel) for u in path], mode) for _ in range(args.nulls)] + [(wheel, lm, [dealt(u, rng) for u in path], mode) for _ in range(args.nulls)]
+            rng = run.stream("null", row.name)
+            texts = [(wheel, lm, [random_units(labels, len(u), rng, wheel) for u in path], mode) for _ in range(nulls)] + [(wheel, lm, [dealt(u, rng) for u in path], mode) for _ in range(nulls)]
             null(run, row, texts, progress, f"path {mode} null")
             print(table(f"path {' > '.join(PATH)} [{mode}]", row, wheel, lm, path, mode), flush=True)
             progress.advance(1, f"path {mode} eyes")
     print(roman_note())
-    print(run.report())
+    verdict = run.verdict()
+    print(run.report(verdict))
     progress.finish()
+    return run, verdict, banner
 
 
 def parse_args():
@@ -125,7 +168,7 @@ def null(run: control.Control, row, texts: list, progress: report.Progress, what
     """The box's null (mean, sd, z) and the largest null score, each null text searched once."""
     scores = []
     for data in texts:
-        scores.append(float(measure(data, run.rng)["value"]))
+        scores.append(float(measure(data, None)["value"]))
         progress.advance(1, what)
     row.values.update({"null mean": sum(scores) / len(scores), "null sd": float(np.std(scores, ddof=1)), "null draws": len(scores)})
     row.values["z"] = (float(row.values["value"]) - row.values["null mean"]) / row.values["null sd"] if row.values["null sd"] else float("nan")
@@ -330,8 +373,8 @@ def best_align(wheel: Wheel, lm: latin17.LatinModel, seg: tuple, sigma: int, fix
     return out
 
 
-def rosette_labels() -> list:
-    text = sources.pages("remotefox", kind="L", layers=("noise",))
+def rosette_labels(setting: sources.Sources) -> list:
+    text = setting.pages(kind="L", layers=("noise",))
     return [w for w in text.words() if w.page == "fRos"]
 
 

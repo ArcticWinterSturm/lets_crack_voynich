@@ -63,6 +63,11 @@ per page, the output alternating 1-3 or 3-1 by the word's order in its line).
 What is merged: nothing beyond the canon (all alternatives, `sh` with y); `p` / `f` apart; the a family one unit;
 `r` and `s` apart (rs_hook not run: the groups do not stand on r / s except sh's bench letter, which takes all four).
 
+Changes   30 Oct 2026 (battery, phase 3a): the hands from the battery's setting (transcription and alphabet); f66r
+          beside stays his paper reading (the blocks of papir_prepis pair with his loci); the nulls of 1 and 3 from a
+          stream per hand and part, every row of 2 from its own stream (box.control streams="row"; before, one numpy
+          stream through the hands and one stream per run through its rows in order).
+
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/jump_map.py > jump_map_run.txt
 """
 
@@ -79,12 +84,15 @@ from box.wheel import machine_spaces
 from box.wheel import icount
 
 from box import report
+from box import result
 from box import control
 from box import sources
+from box.control import streams
 from collections import Counter
 from dataclasses import dataclass
 from box.control.plant import scribe
 
+COST = "heavy"
 SEED = 2851
 HANDS = ("1", "2", "3")
 GROUPS = {
@@ -331,6 +339,7 @@ def jump_rule(group: str) -> control.Rule:
         power=control.Power(effect="excess", sd="sd", reference="plant", share=0.5),
         show=SHOW,
         prediction=f"(jump {group}) words beginning {'.'.join(prefix)}: the next word within {WINDOW:.0f} degrees of {item.text} (ring 1 place {place}, {lo:.2f}-{hi:.2f}, middle {mid:.1f})\n{PREDICTION}",
+        changes=__doc__.split("Changes   ")[1].split("\n\nRun from")[0],
     )
 
 
@@ -472,16 +481,48 @@ def main() -> None:
     if args.probe:
         probe()
         return
+    measure_all(sources.using())
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: 2 jump per group and hand (z), the verdict per group; parts 1 and 3 stay in the printout."""
+    runs, verdicts, banner = measure_all(setting)
+    numbers = []
+    for group, control_run in runs.items():
+        for h in HANDS:
+            numbers.append(result.Number(f"jump z {group} {h}", result.row_value(control_run, f"hand {h}", "z"), "", f"z skoku, další slovo u cíle `{group}`, ruka {h}"))
+        numbers.append(result.Number(f"plant z {group}", result.row_value(control_run, "plant", "z"), "", f"z zasazeného skoku `{group}` (medián)"))
+    passed = {group: not v.failed for group, v in verdicts.items()}
+    words = {result.from_control(verdicts[group].word) for group in GROUPS if passed[group]}
+    verdict = "kontrola neprošla" if not words else words.pop() if len(words) == 1 else "nerozhodnuto"
+    said = "; ".join(f"`{g}` z " + " / ".join(result.czech(result.row_value(runs[g], f"hand {h}", "z")) for h in HANDS) for g in ("q", "sh"))
+    under = ", ".join(f"`{g}`" for g in GROUPS if not passed[g])
+    return result.Result(
+        name="jump_map",
+        title="Střed kola jako mapa skoků",
+        question="Je nápis středu f57v pojmenovaný skok, jehož paprsek míří na cíl na kole, a chovají se slova začínající cílem skoku (`sh`, `so`, `dk`, `ot`, `pch`) jako slova s `q`?",
+        sentence=f"Další slovo po slově skupiny blíž cíli skoku (okno 45°) než nula stránky a švu: {said} (ruce 1 / 2 / 3); pod rozlišením (zasazený skok neprošel): {under or 'žádná'}.",
+        numbers=tuple(numbers),
+        null=f"podíl dalších slov u cíle rozdaný mezi dvojice téže stránky a třídy švu ({NULL_DRAWS} losů)",
+        check=result.Check(any(passed.values()), "zasazený skok (stroj vlny 2) má mít medián z ≥ 3, bez skoku z ≥ 3 nejvýš v 10 % textů; prošla u " + (", ".join(f"`{g}`" for g in GROUPS if passed[g]) or "žádné skupiny") + ".", tuple(n for n in numbers if n.name.startswith("plant z"))),
+        verdict=verdict,
+        facts=("I243",),
+        reads="všechna čtení slov v abecedě kola (první čtení určuje skupinu), text odstavců po rukou; f66r vedle jeho čtením po blocích papíru",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources) -> tuple[dict[str, control.Control], dict[str, control.Verdict], str]:
     started = time.time()
-    raw = {h: sources.pages(hands=h) for h in HANDS}
-    runs = {g: control.Control(f"jump_map {g}", jump_rule(g), measure_jump, SEED + 10 * k, None, __file__) for k, g in enumerate(GROUPS)}
+    raw = {h: setting.pages(hands=h) for h in HANDS}
+    runs = {g: control.Control(f"jump_map {g}", jump_rule(g), measure_jump, SEED + 10 * k, None, __file__, alphabet=setting.alphabet, streams="row") for k, g in enumerate(GROUPS)}
+    banner = sources.banner(*raw.values())
     first = True
     for run in runs.values():
-        print(("" if first else "\n") + run.header(*([sources.banner(*raw.values())] if first else [])))
+        print(("" if first else "\n") + run.header(*([banner] if first else [])))
         first = False
     sys.stdout.flush()
     progress = report.Progress(report.job_name(), total=len(HANDS) * (3 + REPLICATES * len(GROUPS) * 2) + 2, part="jump_map")
-    nrng = np.random.default_rng(SEED)
     placer = Placer()
     hands = {h: manuscript_text(t) for h, t in raw.items()}
     pairs = {h: Pairs.of(hands[h]) for h in HANDS}
@@ -500,7 +541,7 @@ def main() -> None:
     for h in HANDS:
         print(f"  hand {h}")
         for group in list(GROUPS) + ["other"]:
-            r = repeat_rows(pairs[h], group, nrng)
+            r = repeat_rows(pairs[h], group, streams.np_rng(SEED, "repeats", h, group))
             if r["pairs"] == 0:
                 print(f"    {group:5} pairs 0")
                 continue
@@ -513,7 +554,7 @@ def main() -> None:
     print("\n" + "=" * 110 + "\n3 TRIGGER (descriptive): P(G | seam class of the word before) and the lift over P(G)")
     for h in HANDS:
         print(f"  hand {h}")
-        lines, lifts = trigger_rows(pairs[h], nrng)
+        lines, lifts = trigger_rows(pairs[h], streams.np_rng(SEED, "trigger", h))
         for line in lines:
             print(line)
         classes = list(lifts["q"])
@@ -600,6 +641,7 @@ def main() -> None:
         print(f"  {group}: {'under resolution (checks failed: ' + ', '.join(v.failed) + ')' if v.failed else v.word}  {words}")
     print(f"  [{time.time() - started:.0f} s]")
     progress.finish()
+    return runs, verdicts, banner
 
 
 def parse_args() -> argparse.Namespace:

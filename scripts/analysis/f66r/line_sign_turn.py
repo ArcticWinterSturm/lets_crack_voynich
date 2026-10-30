@@ -35,7 +35,8 @@ q (about a fifth of the words), moves and pieces (qline_moves.plant_word). Negat
 drawn anew for every line. Plants must give z >= 3 in >= 90 %, negative plants in <= 10 %.
 Merges: nothing; every reading of every word and item is an alternative (sh twelve ways, ZL r/s kept apart).
 Text: RemoteFox's reading of f66r from paper (box.sources.f66r.blocks(by="paper"), the sign of every line from
-paper_rows), as qline_moves.load_lines.
+paper_rows), as qline_moves.load_lines; under every transcription of the battery (the blocks and the signs exist
+only on his paper).
 
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/f66r/line_sign_turn.py [--cache DIR] > line_sign_turn_run.txt
 """
@@ -56,6 +57,7 @@ from pathlib import Path
 import numpy as np
 
 from box import report
+from box import result
 from box import control
 from box import sources
 from box.wheel import BACK
@@ -66,6 +68,7 @@ from box.wheel.disc import cuts_on_ring
 from box.wheel.device_letters import fold
 from analysis.f66r import qline_moves as qm
 
+COST = "heavy"
 STEPS = 68
 STEP_DEG = 360.0 / STEPS
 QUARTER = 17
@@ -108,6 +111,9 @@ RULE = control.Rule(
         '   z 5.5 and 5.7 with negatives at 0.07 and 0.66;\n'
         '2. so the verdict became the position model (z), C stays beside (z cons); 10 plants and 10 negatives (the probe\n'
         '   took 62 s for 4 texts)\n'
+        "3. 30 Oct 2026 (battery, phase 3a): the paper lines in the battery's alphabet, the book of the plants from its\n"
+        "   hands; the consistency C sums its sign groups in sorted order (a set walked in hash order moved its last\n"
+        "   bits from process to process); the battery scores on one worker.\n"
     ),
 )
 
@@ -120,11 +126,46 @@ def main() -> None:
     parser.add_argument("--probe", action="store_true", help="plants and negative plants only, no manuscript")
     parser.add_argument("--cache", type=Path, default=None, help="directory for the score matrices (reused between runs)")
     args = parser.parse_args()
+    measure_all(sources.using(), args.plants, args.negatives, args.boards, args.probe, args.cache, PROCESSES)
 
-    setup()
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: z of the position model on f66r for the three layouts (12|34 the verdict), z cons, the y lines' turn."""
+    control_run, verdict, banner = measure_all(setting, PLANTS, NEGATIVES, BOARDS, False, None, 1)
+    numbers = []
+    for layout in LAYOUTS:
+        row = f"f66r {layout}"
+        numbers += [
+            result.Number(f"z {layout}", result.row_value(control_run, row, "z"), "", f"z modelu polohy znaku, rozložení {layout}"),
+            result.Number(f"z cons {layout}", result.row_value(control_run, row, "z cons"), "", f"z shody otočení ve skupině znaku, rozložení {layout}"),
+        ]
+    numbers.append(result.Number("delta y", result.row_value(control_run, f"f66r {MAIN}", "delta y"), "", "nejlepší společné otočení řádků se znakem `y`"))
+    plants = [row for row in control_run.rows if row.name == "plant"]
+    negatives = [row for row in control_run.rows if row.name == "negative plant"]
+    plant_z = statistics.median(float(row.values["z"]) for row in plants)
+    passed = result.control_passed(verdict)
+    said = " / ".join(result.czech(result.row_value(control_run, f"f66r {layout}", "z")) for layout in LAYOUTS)
+    return result.Result(
+        name="line_sign_turn",
+        title="Znak u řádku f66r jako otočení vnitřního disku",
+        question="Nastavuje znak vedle řádku f66r, o kolik je vnitřní disk kola f57v otočený proti vnějšímu, když se řádek píše?",
+        sentence=f"Model polohy znaku na řadě (δ = ±(místo − místo `y`) + 17k) proti znakům permutovaným mezi řádky: z {said} (rozložení 12|34 / 1|234 / 123|4; 12|34 verdikt); nejlepší společné otočení řádků s `y` {int(numbers[-1].value)}.",
+        numbers=tuple(numbers),
+        null=f"znaky permutované mezi 32 řádky ({PERMUTATIONS} losů), týž kód",
+        check=result.Check(passed, f"zasazená latina s otočením podle znaku má mít z ≥ 3 v ≥ 90 % ({sum(float(r.values['z']) >= 3 for r in plants)} z {len(plants)}, medián z {result.czech(plant_z)}), otočení losované znovu na řádek nejvýš v 10 % ({sum(float(r.values['z']) >= 3 for r in negatives)} z {len(negatives)})" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "medián z zasazeného textu"),)),
+        verdict=result.from_control(verdict.word),
+        facts=("I245",),
+        reads="jeho přepis f66r z papíru po blocích se znakem u řádku (i pod ZL), všechna čtení slov v abecedě běhu; gramatika nit + skok 2 z qline_moves",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources, plant_count: int, negative_count: int, board_count: int, probe: bool, cache: Path | None, processes: int) -> tuple[control.Control, control.Verdict, str]:
+    setup(setting)
     lines, labels, signs = STATE["lines"], STATE["labels"], STATE["signs"]
-    run = control.Control("line_sign_turn", RULE, measure, seed=SEED, spec=PLANT_SPEC, script=__file__)
-    print(run.header(sources.banner(f66r.lines("paper")[0][0], wheel.items(1), wheel.glyphs(1))))
+    run = control.Control("line_sign_turn", RULE, measure, seed=SEED, spec=PLANT_SPEC, script=__file__, alphabet=setting.alphabet, streams="row")
+    banner = sources.banner(f66r.lines("paper", setting.alphabet)[0][0], wheel.items(1), wheel.glyphs(1))
+    print(run.header(banner))
     print(f"f66r by paper: {len(lines)} lines, {sum(len(x) for x in lines)} words; signs {dict(Counter(signs))}")
     print(f"turn: delta in 0..{STEPS - 1}, {STEP_DEG:.3f} degrees each, clockwise; grammar thread, skip {SKIPS}; layouts {LAYOUTS} (main {MAIN})")
     print("place of each sign on the row (1-based, first quarter): " + ", ".join(f"{s} {[p + 1 for p in row_places(s)] or '-'}" for s in sorted(set(signs))))
@@ -132,24 +173,25 @@ def main() -> None:
 
     boards = STATE["boards"]
     texts = []
-    for k in range(args.plants):
+    for k in range(plant_count):
         texts.append(("plant", k, plant_lines(k, negative=False)))
-    for k in range(args.negatives):
+    for k in range(negative_count):
         texts.append(("negative plant", k, plant_lines(k, negative=True)))
     jobs = [(MAIN, 0, t[2]) for t in texts]
-    if not args.probe:
+    if not probe:
         jobs += [(layout, 0, lines) for layout in LAYOUTS]
-        jobs += [(MAIN, b, lines) for b in range(1, 1 + args.boards)]
+        jobs += [(MAIN, b, lines) for b in range(1, 1 + board_count)]
     progress = report.Progress(report.job_name(), total=len(jobs) * STEPS, part="deltas")
-    matrices = score_matrices(jobs, progress, args.cache)
+    matrices = score_matrices(jobs, progress, cache, processes)
     progress.finish()
 
     for (name, k, plines), matrix in zip(texts, matrices):
         run.candidate(name, f"{name} {k}", (matrix, signs))
     print_plants(texts, matrices[: len(texts)], signs)
-    if args.probe:
-        print(run.report())
-        return
+    if probe:
+        verdict = run.verdict()
+        print(run.report(verdict))
+        return run, verdict, banner
 
     at = len(texts)
     by_layout = dict(zip(LAYOUTS, matrices[at : at + len(LAYOUTS)]))
@@ -166,20 +208,22 @@ def main() -> None:
         print_lines(by_layout[layout], layout, lines, labels, signs)
     print_groups(by_layout[MAIN], signs)
     print_pieces(by_layout[MAIN], lines, labels, signs)
-    print(run.report())
+    verdict = run.verdict()
+    print(run.report(verdict))
+    return run, verdict, banner
 
 
 STATE: dict = {}
 
 
-def setup() -> None:
+def setup(setting: sources.Sources) -> None:
     """The geometry, the wheels (real and dealt), the lines of f66r with their signs: loaded once, before the workers fork."""
     geometry = qm.load_geometry()
     real = qm.real_board(geometry)
     dealt = qm.null_boards(real, geometry)
     boards = [real, *dealt[:: max(1, len(dealt) // BOARDS)][:BOARDS]]
-    _, _, labels, sign_of, everything = qm.load_lines()
-    STATE.update(geometry=geometry, boards=boards, lines=everything)
+    _, _, labels, sign_of, everything = qm.load_lines(setting.alphabet)
+    STATE.update(geometry=geometry, boards=boards, lines=everything, hands=control.hands(reading=setting.transcription, alphabet=setting.alphabet))
     STATE["labels"] = [labels[qm.line_key(line)] for line in everything]
     STATE["signs"] = [sign_of[qm.line_key(line)][0] for line in everything]
 
@@ -228,7 +272,7 @@ def line_scores(task: tuple) -> list[int]:
     return [qm.line_value(engine, line)[0] // qm.SCALE for line in lines]
 
 
-def score_matrices(jobs: list, progress: report.Progress, cache: Path | None) -> list[np.ndarray]:
+def score_matrices(jobs: list, progress: report.Progress, cache: Path | None, processes: int) -> list[np.ndarray]:
     """For every job (layout, board, lines): the matrix lines x STEPS of scores; computed on PROCESSES workers, cached by content."""
     out: list[np.ndarray | None] = []
     todo = []
@@ -243,7 +287,7 @@ def score_matrices(jobs: list, progress: report.Progress, cache: Path | None) ->
             todo.append((len(out) - 1, path, layout, board, lines))
     tasks = [(j, delta, (layout, board, delta, lines)) for j, _, layout, board, lines in todo for delta in range(STEPS)]
     results: dict[int, dict[int, list[int]]] = {j: {} for j, *_ in todo}
-    with multiprocessing.get_context("fork").Pool(PROCESSES) as pool:
+    with multiprocessing.get_context("fork").Pool(processes) as pool:
         for (j, delta, _), scores in zip(tasks, pool.imap(line_scores, [t for _, _, t in tasks], chunksize=1)):
             results[j][delta] = scores
             progress.advance(1, f"job {j} delta {delta}")
@@ -324,7 +368,7 @@ def measure(data: tuple, rng: random.Random) -> dict:
 
 
 def consistency(g: np.ndarray, labels: np.ndarray) -> float:
-    return float(sum(g[labels == s].sum(axis=0).max() for s in set(labels.tolist())))
+    return float(sum(g[labels == s].sum(axis=0).max() for s in sorted(set(labels.tolist()))))
 
 
 def position(g: np.ndarray, labels: np.ndarray) -> float:
@@ -377,7 +421,7 @@ def plant_lines(k: int, negative: bool) -> list:
         return truth.letters
 
     shape = control.Written("f66r", [[w.readings[0] for w in line] for line in lines], [str(j) for j in range(len(lines))], [str(j) for j in range(len(lines))])
-    book = control.Book.of(control.hands(), random.Random(SEED + 1))
+    book = control.Book.of(STATE["hands"], random.Random(SEED + 1))
     written = control.write(plain, control.lay_out(len(plain), shape), encode, control.Cipher.of(plain, book, rng), book, PLANT_SPEC, rng)
     return [[qm.WordForm("".join(u), "plant", u[0] == "q", (tuple(u),)) for u in units] for units in written.lines]
 

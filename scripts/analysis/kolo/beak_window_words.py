@@ -35,6 +35,9 @@ Changes   after a look (data/beak_window_words_look1_run.txt, 26 Oct 22:00 UTC):
           (beak_window_items_run.txt), the same rule, prediction written before it ran: the plant passes (whole
           items are rare, so 15 % of the tokens made of them stand out), the baths first at U3 among the sections
           with z between 1.5 and 3 (not a verdict), carried by the qo- words, herbal B next; nothing at U1, U2.
+          30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription and alphabet); the
+          plant and the deals of null (b) from their own streams (box.control streams="row"; before, one stream
+          through the rows in their order). The battery runs the pieces as runs (the first registration).
 Prediction (written before the run) the plant as the control says; RemoteFox: the baths draw from U3. Mine: the
           shares follow the width of the stretch and the letters of the row, which every stretch offers, so no
           section stands out at any stretch under null (a); if one does, it is the baths at U3 by the qo- words, and
@@ -54,10 +57,12 @@ import itertools
 import statistics
 from dataclasses import dataclass
 
+from box import result
 from box import control
 from box import sources
 from box.sources import wheel
 
+COST = "light"
 SEED = 2610
 STEP = 5.0
 RINGS = (1, 3, 4)
@@ -108,33 +113,75 @@ class Stretch:
 
 def main() -> None:
     args = parse_args()
+    measure_all(sources.using(), args.pieces, args.step)
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: pieces as runs (the first registration); per section and stretch the value, z and z deal."""
+    global PIECES
+    PIECES = "runs"
+    control_run, verdict, banner = measure_all(setting, "runs", STEP)
+    numbers = []
+    for name in SECTIONS:
+        for stretch in ("U1", "U2", "U3"):
+            row = f"{name} | {stretch}"
+            numbers += [
+                result.Number(f"value {name} {stretch}", result.row_value(control_run, row, "value"), "", f"podíl složených slov minus ostatní sekce, {name}, {stretch}"),
+                result.Number(f"z {name} {stretch}", result.row_value(control_run, row, "z"), "", f"z proti posunům, {name}, {stretch}"),
+                result.Number(f"z deal {name} {stretch}", result.row_value(control_run, row, "z deal"), "", f"z proti slovům rozdaným mezi sekce, {name}, {stretch}"),
+            ]
+    at_u3 = ", ".join(f"{name} {result.czech(result.row_value(control_run, f'{name} | U3', 'z'))}" for name in SECTIONS)
+    best = max(((name, stretch) for name in SECTIONS for stretch in ("U1", "U2", "U3")), key=lambda key: result.row_value(control_run, f"{key[0]} | {key[1]}", "z"))
+    best_z = result.row_value(control_run, f"{best[0]} | {best[1]}", "z")
+    plant_z = result.row_value(control_run, f"plant | {PLANT_STRETCH}", "z")
+    plant_rank = result.row_value(control_run, f"plant | {PLANT_STRETCH}", "rank")
+    passed = result.control_passed(verdict)
+    return result.Result(
+        name="beak_window_words",
+        title="Dělí zobáčky prstence 1 kolo na výstupní úseky sekcí knihy?",
+        question="Bere každá sekce knihy kusy slov hlavně z jednoho úseku kola mezi dvěma zobáčky (`v`) prstence 1?",
+        sentence=f"Na úseku U3 (od 195,5°, s `qokar`) z sekcí proti posunům oblouku: {at_u3}; nejvýš {best[0]} na {best[1]} se z {result.czech(best_z)} (kusy = běhy ≥ 2 jednotek položky).",
+        numbers=tuple(numbers),
+        null=f"tentýž oblouk posunutý po {result.czech(STEP)}° dokola (z a pořadí); vedle slova rozdaná mezi sekce ({DEALS} losů)",
+        check=result.Check(passed, f"bylinář B s 15 % slov z kusů U3 má být na U3 první mezi posuny se z ≥ 3 a na U1, U2 pod z 2 (z {result.czech(plant_z)}, pořadí {result.czech(plant_rank)})" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "z zasazeného textu na U3"), result.Number("plant rank", plant_rank, "", "pořadí zasazeného textu mezi posuny"))),
+        verdict=result.from_control(verdict.word),
+        facts=("I231",),
+        reads="jednotky abecedy kola se všemi čteními (q na začátku vynechané), slova ≥ 3 jednotek, sekce knihy podle rukou a obrázků; kolo f57v jeho čtením",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources, pieces: str, step: float) -> tuple[control.Control, control.Verdict, str]:
     stretches = beak_stretches()
-    sections = {name: sources.pages(**where) for name, where in SECTIONS.items()}
-    run = control.Control(f"beak_window_words {args.pieces}", rule(args.pieces), measure, SEED, None, __file__)
-    print(run.header(sources.banner(*(text.provenance for text in sections.values()))))
-    print(describe(sections, stretches, args))
+    sections = {name: setting.pages(**where) for name, where in SECTIONS.items()}
+    run = control.Control(f"beak_window_words {pieces}", rule(pieces), measure, SEED, None, __file__, alphabet=setting.alphabet, streams="row")
+    banner = sources.banner(*(text.provenance for text in sections.values()))
+    print(run.header(banner))
+    print(describe(sections, stretches, pieces, step))
 
     readings = {name: section_readings(text) for name, text in sections.items()}
     plant_pieces = window_pieces(*[(s.start, s.width) for s in stretches if s.name == PLANT_STRETCH][0])
-    readings["plant"] = plant_words(readings["herbal B"], plant_pieces, run.rng)
+    readings["plant"] = plant_words(readings["herbal B"], plant_pieces, run.stream("plant"))
     for stretch in stretches:
         flags = flags_at(readings, window_pieces(stretch.start, stretch.width))
-        shifted = [flags_at(readings, window_pieces(shift, stretch.width)) for shift in shifts(args.step) if shift != stretch.start]
+        shifted = [flags_at(readings, window_pieces(shift, stretch.width)) for shift in shifts(step) if shift != stretch.start]
         for name in readings:
             base = "herbal B" if name == "plant" else name
             data = (flags[name], rest_of(flags, base), stretch.width)
             row = run.candidate(f"plant | {stretch.name}", "herbal B with U3 words", data) if name == "plant" else run.manuscript(f"{name} | {stretch.name}", data)
             others = [(other[name], rest_of(other, base), stretch.width) for other in shifted]
             run.null(row, others, "value")
-            row.values["rank"] = 1 + sum(measure(other, run.rng)["value"] > row.values["value"] for other in others)
-        deal_z(run.rows, {name: flags[name] for name in SECTIONS}, stretch.name, run.side_rng)
+            row.values["rank"] = 1 + sum(measure(other, None)["value"] > row.values["value"] for other in others)
+        deal_z(run.rows, {name: flags[name] for name in SECTIONS}, stretch.name, run.stream("deal", stretch.name))
         print(f"  {stretch.name} done", file=sys.stderr, flush=True)
 
-    print(run.report())
+    verdict = run.verdict()
+    print(run.report(verdict))
     u3 = [s for s in stretches if s.name == "U3"][0]
-    pieces = window_pieces(u3.start, u3.width)
-    print(qo_words(sections["baths"], readings["baths"], pieces, [window_pieces(shift, u3.width) for shift in shifts(args.step)]))
-    print(for_the_eyes(sections["baths"], readings["baths"], pieces, "baths at U3"))
+    at_u3 = window_pieces(u3.start, u3.width)
+    print(qo_words(sections["baths"], readings["baths"], at_u3, [window_pieces(shift, u3.width) for shift in shifts(step)]))
+    print(for_the_eyes(sections["baths"], readings["baths"], at_u3, "baths at U3"))
+    return run, verdict, banner
 
 
 def measure(data, rng) -> dict[str, float]:
@@ -170,9 +217,9 @@ def beak_stretches() -> list[Stretch]:
     return out
 
 
-def describe(sections: dict[str, sources.Text], stretches: list[Stretch], args: argparse.Namespace) -> str:
-    pieces = "whole items" if args.pieces == "whole" else f"runs of >= {MIN_RUN} units of an item"
-    lines = [f"rings {RINGS}; pieces: {pieces} inside the arc; words of >= {MIN_UNITS} units, a leading q dropped; shifts every {args.step} degrees"]
+def describe(sections: dict[str, sources.Text], stretches: list[Stretch], mode: str, step: float) -> str:
+    pieces = "whole items" if mode == "whole" else f"runs of >= {MIN_RUN} units of an item"
+    lines = [f"rings {RINGS}; pieces: {pieces} inside the arc; words of >= {MIN_UNITS} units, a leading q dropped; shifts every {step} degrees"]
     for s in stretches:
         lines.append(f"  {s.name}: from {s.start:.2f} degrees, width {s.width:.2f}, {len(window_pieces(s.start, s.width))} readings of pieces: {s.text}")
     for name, text in sections.items():

@@ -17,6 +17,8 @@ Step      box.wheel.step_between: |change of theta| + sum over discs of |change 
 Picture   data/f57v_ruler.png: the scan with the transliteration (images/teorie/f57v_kolo_sken_s_prepisem.jpg) with
           the ruler of two placements drawn over it; where the inner disc is turned, the line over rings 3, 4 and
           the centre is drawn at theta - turn, where it falls on the disc as the scan shows it.
+Changes   30 Oct 2026 (battery, phase 3a): run(sources) for the battery, the line from the battery's setting
+          (transcription and alphabet); the battery draws no picture, main() does.
 
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/f76r_ruler_line.py > f76r_ruler_line_run.txt
 """
@@ -28,11 +30,13 @@ from PIL import Image
 from PIL import ImageDraw
 from PIL import ImageFont
 from box import wheel
+from box import result
 from box import sources
 from box.sources import paths
 from box.wheel import compose
 from box.sources.wheel import INK_BANDS
 
+COST = "light"
 PAGE = "f76r"
 LOCUS = "f76r.3"
 WORDS = ("qokeey", "qokey", "qokeed", "okedy")
@@ -51,10 +55,43 @@ PALETTE = 256
 
 
 def main() -> None:
-    line = next(found for found in sources.page(PAGE).lines() if found[0].locus == LOCUS)
+    state, found, _, _ = placed(sources.using())
+    drawn(state, found)
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: per word the placements of at most two pieces, per pair of neighbours the smallest step."""
+    state, found, words, banner = placed(setting)
+    discs = len(state.groups)
+    numbers = [result.Number(f"placements {word.written}", len(found[word.written]), "", f"postavení pravítka pro `{word.written}` (nejvýš {MOST} kusy)") for word in words]
+    steps = []
+    for a, b in zip(words, words[1:]):
+        totals = [compose.step_between(x, y, discs)[0] for x in found[a.written] for y in found[b.written]]
+        smallest = min(totals) if totals else float("nan")
+        steps.append(f"`{a.written}` → `{b.written}` {result.czech(smallest)}°")
+        numbers.append(result.Number(f"step {a.written} {b.written}", smallest, "°", f"nejmenší krok `{a.written}` → `{b.written}`"))
+    counts = " / ".join(str(len(found[word.written])) for word in words)
+    return result.Result(
+        name="f76r_ruler_line",
+        title="Pravítko kola na řádku f76r.3",
+        question="Kde musí stát pravítko kola f57v, aby vyřízlo slova `qokeey qokey qokeed okedy` (f76r.3), a jak daleko se pohne mezi sousedními slovy?",
+        sentence=f"Postavení pravítka (rozložení disků {LAYOUT}, nejvýš {MOST} kusy různých položek) na slova {', '.join(f'`{w}`' for w in WORDS)}: {counts}; nejmenší kroky mezi sousedy: {'; '.join(steps)} (cvaknutí řady {result.czech(CLICK)}°).",
+        numbers=tuple(numbers),
+        null="žádná; test proti zamíchanému kolu je popsaný ve výpisu, nepočítá se",
+        check=result.Check(None, "žádná, popis jednoho řádku."),
+        verdict="popis",
+        reads="všechna čtení slov řádku f76r.3 v abecedě kola, oblouky jednotek kola box.sources.wheel",
+        banner=banner,
+    )
+
+
+def placed(setting: sources.Sources) -> tuple[wheel.Wheel, dict[str, list[compose.Placement]], list[sources.Word], str]:
+    """The line's words, the placements of every word with at most MOST pieces and the printout of the steps."""
+    line = next(found for found in setting.page(PAGE).lines() if found[0].locus == LOCUS)
     words = [word for word in line if word.written in WORDS]
     glyphs = sources.wheel.glyph_rings()
-    print(sources.banner(line[0], *[item for found in glyphs.values() for item in found]))
+    banner = sources.banner(line[0], *[item for found in glyphs.values() for item in found])
+    print(banner)
     print(f"{LOCUS} (hand {line[0].hand}, reading {line[0].source.reading}): " + " ".join(f"[{word.written}]" if word in words else word.written for word in line))
 
     state = wheel.Wheel(LAYOUT)
@@ -82,7 +119,7 @@ def main() -> None:
     print_steps(words, found, more, len(state.groups))
     print_layouts(words)
     print_null()
-    drawn(state, found)
+    return state, found, words, banner
 
 
 def print_steps(words: list[sources.Word], found: dict[str, list[compose.Placement]], more: dict[str, list[compose.Placement]], discs: int) -> None:

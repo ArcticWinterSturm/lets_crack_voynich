@@ -42,6 +42,11 @@ the plain text, ~1 bit per pair of q words); the reading back (the forward pass 
 geo_readback.Reader / wheel_vm's decode) takes it as a mask on the hidden state at every q word: zero extra cost per
 machine, the state at q words cut from 68 to 17-19.
 
+Changes (30 Oct 2026, battery, phase 3a): run(sources) for the battery is step 2 (kinematic) on the battery's setting
+(transcription and alphabet); the null of every text and level draws from its own stream (box.control.streams;
+before, one stream through the plants and the texts in order); a failed control returns its verdict instead of
+exiting (main still exits 1). Step 1 (writers) stays with main.
+
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/q/q_anchor_sieve.py writers > q_anchor_sieve_run.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/q/q_anchor_sieve.py kinematic >> q_anchor_sieve_run.txt   (--probe: the plants only)
@@ -65,9 +70,12 @@ from box.wheel import readback
 from box.wheel import machine_spaces
 
 from box import report
+from box import result
 from box import control
 from box import sources
+from box.control import streams
 
+COST = "heavy"
 NPOS = readback.NPOS
 NPLACE = latin17.NPLACE
 QOKAR = "qokar"
@@ -602,8 +610,8 @@ def sieve_lines(sieve: Sieve, lines: list[list[tuple]], level: int, progress: re
     return tally
 
 
-def manuscript_lines() -> tuple[dict[str, list[list[tuple]]], str]:
-    text = sources.pages()
+def manuscript_lines(setting: sources.Sources) -> tuple[dict[str, list[list[tuple]]], str]:
+    text = setting.pages()
     by: dict[str, list[list[tuple]]] = defaultdict(list)
     for page in text:
         for line in page.lines():
@@ -698,10 +706,45 @@ def true_setting_kept(sieve: Sieve, kin: int, lines: list[list[tuple]], beaks: l
 
 
 def kinematic(args: argparse.Namespace) -> None:
-    rng = random.Random(SEED)
+    passed, _, _, _ = measure_kinematic(sources.using(), args.probe)
+    if not passed:
+        sys.exit(1)
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: step 2; per text at L1 the classes that keep a line start on every q line, the largest z."""
+    passed, rows, classes, banner = measure_kinematic(setting, False)
+    passed = bool(passed)
+    numbers = []
+    if passed:
+        for (name, level), (real, null_dead, z, strict, tolerant) in rows.items():
+            if level != 1:
+                continue
+            numbers += [
+                result.Number(f"strict {name}", strict, "", f"tříd, které přežijí každý q-řádek, {name}"),
+                result.Number(f"tolerant {name}", tolerant, "", f"tříd do 5 % mrtvých q-řádků, {name}"),
+                result.Number(f"z max {name}", float(z.max()), "", f"největší z proti zamíchaným slovům, {name}"),
+            ]
+    hands = " / ".join(str(int(n.value)) for n in numbers if n.name in ("strict hand 1", "strict hand 2", "strict hand 3"))
+    return result.Result(
+        name="q_anchor_sieve",
+        title="Slova s `q` jako kotvy stavu stroje",
+        question="Kterým třídám strojů, jejichž ukazatel na slovo nezávisí na otevřeném textu, zůstane na každém q-řádku nějaký začátek řádku, když každé `q` musí být opsané z `qokar`?",
+        sentence=(f"Z {classes} tříd přežije každý q-řádek ruky 1 / 2 / 3 (úroveň L1: kus s `q` leží ve slově na jeho `q`) {hands}; ostatní texty v číslech." if passed else "Kontrola neprošla, rukopis se neměřil."),
+        numbers=tuple(numbers),
+        null=f"slova každého řádku zamíchaná ({NULL_DRAWS} losů)",
+        check=result.Check(passed, "zasazené texty (lidský program s krokem +1 a +17 na slovo, stroj vlny 2) musí na L1 udržet pravé B na ≥ 95 % q-řádků a pravá třída umřít nejvýš na 5 %; +17 navíc z ≥ 3 proti nule" + (", prošla." if passed else ", neprošla.")),
+        verdict="popis" if passed else "kontrola neprošla",
+        reads="všechna čtení slov v abecedě běhu, řádky textu po rukou a pět dlouhých stránek; kolo přes geo_readback a wheel_vm",
+        banner=banner,
+    )
+
+
+def measure_kinematic(setting: sources.Sources, probe: bool) -> tuple[bool, dict, int, str]:
+    """Step 2: the plants (the control), then the manuscript; whether the control passed, the rows per (text, level), the classes, the banner."""
     table = readback.WheelTable.real()
     wheel = machine_spaces.Wheel(table)
-    texts, banner = manuscript_lines()
+    texts, banner = manuscript_lines(setting)
     print(banner)
     print("q_anchor_sieve kinematic: q words as anchors of the pointer, machines whose pointer per word is free of the plain text (step 2)")
     w2, cov2 = wave2_kins(wheel)
@@ -718,8 +761,8 @@ def kinematic(args: argparse.Namespace) -> None:
         plants[name] = (*human_plant(world, shape, axes, random.Random(SEED + k), foreign), kin_of_axes(kins, axes))
     w2_kin = next(a for a, k in enumerate(kins) if k.family == "wave 2" and k.signature == wave2_kin(wheel, PLANT_W2, 0).signature)
     plants["plantW2"] = (*wave2_plant(world, wheel, shape, PLANT_W2, random.Random(SEED + 7), 0.0), w2_kin)
-    draws = 5 if args.probe else NULL_DRAWS
-    units = (0 if args.probe else sum(len(v) for v in texts.values()) * 2 * (1 + draws)) + len(plants) * 2 * PLANT_LINES * (1 + draws)
+    draws = 5 if probe else NULL_DRAWS
+    units = (0 if probe else sum(len(v) for v in texts.values()) * 2 * (1 + draws)) + len(plants) * 2 * PLANT_LINES * (1 + draws)
     progress = report.Progress(report.job_name(), total=units, part="sieve", unit="line")
     print()
     print(f"Prediction (before the manuscript): plants written by wheel_vm's forward with the human program 'letter thread before")
@@ -736,6 +779,7 @@ def kinematic(args: argparse.Namespace) -> None:
     for name, (lines, beaks, made, kin) in plants.items():
         for level in (0, 1):
             real = sieve_lines(sieve, lines, level, progress, name)
+            rng = streams.rng(SEED, "null", name, level)
             nulls = [sieve_lines(sieve, shuffled(lines, rng), level, progress, name + " null") for _ in range(draws)]
             kept, total, kept_made, total_made = true_setting_kept(sieve, kin, lines, beaks, made, level)
             null_dead = np.array([n.dead for n in nulls])[:, kin]
@@ -749,11 +793,9 @@ def kinematic(args: argparse.Namespace) -> None:
                 ok = kept >= 0.95 * total and real.dead[kin] <= TOLERANCE * real.q_lines and (name != "plant17" or z >= 3)
                 passed &= ok
     print(f"check (plant1, plant17, plantW2 at L1): {'pass' if passed else 'FAIL'}")
-    if args.probe or not passed:
+    if probe or not passed:
         progress.finish()
-        if not passed:
-            sys.exit(1)
-        return
+        return passed, {}, len(kins), banner
     print()
     print("Manuscript (box.sources; his readings where he read the page, ZL elsewhere; every reading of a word):")
     print("  per text and level: q lines; classes surviving every q line strictly / within 5 %; machines (programs) so; among the")
@@ -765,13 +807,14 @@ def kinematic(args: argparse.Namespace) -> None:
         lines = texts[name]
         for level in (0, 1):
             real = sieve_lines(sieve, lines, level, progress, name)
+            rng = streams.rng(SEED, "null", name, level)
             nulls = [sieve_lines(sieve, shuffled(lines, rng), level, progress, name + " null") for _ in range(NULL_DRAWS)]
             q = max(real.q_lines, 1)
             strict = real.dead == 0
             tolerant = real.dead <= TOLERANCE * q
             null_dead = np.array([n.dead for n in nulls])
             z = (null_dead.mean(0) - real.dead) / np.maximum(null_dead.std(0), 0.5)
-            rows[(name, level)] = (real, null_dead, z)
+            rows[(name, level)] = (real, null_dead, z, int(strict.sum()), int(tolerant.sum()))
             kept = f"{NPOS * (real.share[strict] / q).mean():.1f}" if strict.any() else "-"
             bits = f"{(real.bits[strict] / q).mean():.2f}" if strict.any() else "-"
             print(f"  {name} L{level}: q lines {real.q_lines}; classes {int(strict.sum())} / {int(tolerant.sum())} of {len(kins)}; machines {int(weights[strict].sum())} / {int(weights[tolerant].sum())} of {int(weights.sum())}; "
@@ -793,7 +836,7 @@ def kinematic(args: argparse.Namespace) -> None:
         print("  " + name + ": " + ", ".join(f"{w} {at[(w, 'q')] / max(at[(w, 'all')], 1):.1%} of words have q" for w in ("first", "inside", "last")) + f" (all {q_all / n_all:.1%})")
     print()
     for hand in ("hand 2", "hand 3"):
-        real, null_dead, z = rows[(hand, 1)]
+        real, null_dead, z, _, _ = rows[(hand, 1)]
         print(f"{hand} at L1, the strict survivors (dead q lines real | null mean | z), then the 10 largest z:")
         strict = np.flatnonzero(real.dead == 0)
         top = [a for a in np.argsort(-z, kind="stable")[:10]]
@@ -806,6 +849,7 @@ def kinematic(args: argparse.Namespace) -> None:
                     pieces[" ".join(piece)] += 1
         print("  q pieces the strict survivors can write (class x pointer settings): " + ", ".join(f"{k} {v}" for k, v in pieces.most_common()))
     progress.finish()
+    return passed, rows, len(kins), banner
 
 
 def main() -> None:

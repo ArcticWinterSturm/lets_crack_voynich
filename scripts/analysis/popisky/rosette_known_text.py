@@ -42,6 +42,10 @@ Changes   After the first run (registered machine: the best setting writes 67 la
           segmentation had its exhaustive 1-2 letter "candidates" counted as hits on both sides) are code fixes.
           After the merge (controller, RemoteFox's older idea): ddss{sh}x as a Roman numeral under the strict
           machine, post hoc, against random six-unit labels (roman()).
+          30 Oct 2026 (battery, phase 3a): the labels from the battery's setting (the transcription; the labels are
+          cut into units from the written EVA by BENCHES here, the alphabet profile does not reach them); step 0,
+          every campaign (machine and mode) and the Roman post hoc row draw from their own stream (box.control
+          streams="row"; before, one stream through all of them in order).
 Prediction (written before the run) the maximum over 11 560 settings is a few labels (3 to 6) for the map and
           the same for both nulls: excess around 0; ddss{sh}x feasible at a few dozen (sigma, step) like any
           doubled label. If the map stands 3+ labels above both nulls under one setting, that setting is the
@@ -64,10 +68,13 @@ from collections import defaultdict
 from analysis.popisky import rosette_path_reverse as rp
 
 from box import report
+from box import result
 from box import control
 from box import sources
 from box.sources import corpora
 
+COST = "heavy"
+ALPHABET_AWARE = False
 SEED = 2612
 NULL_DRAWS = 10
 MAX_UNITS = 10
@@ -98,16 +105,50 @@ SHORT_WORDS = {1: [latin17.LETTERS17[i] for i in range(17)], 2: ["".join(p) for 
 
 
 def main() -> None:
-    rng = random.Random(SEED)
+    measure_all(sources.using())
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: per machine and mode the labels one setting writes against the larger null maximum."""
+    control_run, verdict, banner = measure_all(setting)
+    numbers = []
+    said = []
+    for k, (name, _, _, _) in enumerate(MACHINES):
+        for mode in MODES:
+            row = next(r for r in control_run.rows if (r.kind, r.name, r.text) == (("manuscript", f"fRos {mode}", f"fRos {mode}") if k == 0 else ("post hoc", f"{name} machine", f"fRos {mode}")))
+            v = row.values
+            key = f"m{k} {mode}"
+            numbers += [
+                result.Number(f"hit {key}", v["labels hit"], "", f"popisků z kandidátů pod nejlepším nastavením, stroj {k + 1}, {mode}"),
+                result.Number(f"null {key}", max(v["null a max"], v["null b max"]), "", f"větší maximum nul, stroj {k + 1}, {mode}"),
+                result.Number(f"excess {key}", v["excess"], "", f"nad nulou, stroj {k + 1}, {mode}"),
+            ]
+            said.append(f"stroj {k + 1} {mode} {v['labels hit']} proti {max(v['null a max'], v['null b max'])}")
+    return result.Result(
+        name="rosette_known_text",
+        title="Útok známým textem na popisky mapy růžic",
+        question="Napíše jedno nastavení kola f57v mnoho popisků mapy růžic (fRos) ze slovníku středověké mapy (větry, světové strany, tělesa, hrady) najednou?",
+        sentence="Popisky mapy psané z kandidátů pod nejlepším z 11 560 nastavení proti většímu maximu nul (náhodná latinská slova; popisky jiných stránek): " + "; ".join(said) + " (stroj 1 registrovaný, tolerance 1; 2 tolerance 0; 3 tolerance 0 a znak řady napřed).",
+        numbers=tuple(numbers),
+        null=f"(a) náhodná latinská slova místo kandidátů, (b) popisky jiných stránek stejných délek ({NULL_DRAWS} losů u registrovaného stroje, 5 u přísných)",
+        check=result.Check(None, "žádná zasazená mapa; registrovaný stroj podle výpisu sílu nemá (každé nastavení napíše 4 a víc popisků), přísné stroje jsou dodatečné řádky."),
+        verdict=result.from_control(verdict.word),
+        reads="popisky (lokusy L) jako zapsané EVA rozřezané na jednotky tady (BENCHES; profil abecedy se neuplatní), jeho čtení fRos.14, fRos.112, fRos.114 pevně ze skriptu",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources) -> tuple[control.Control, control.Verdict, str]:
     wheel = rp.Wheel.load()
-    text = sources.pages("remotefox", kind="L")
+    text = setting.pages(kind="L")
     groups = zl_groups()
     labels = [Label.of(w, wheel, groups) for w in text.words() if w.page == "fRos" and w.locus not in HIS_READINGS]
     labels += [Label.his(locus, variants, wheel, groups) for locus, words in HIS_READINGS.items() for variants in words]
     others = [Label.of(w, wheel, {}) for w in text.words() if w.page != "fRos"]
     latin = latin_words()
-    run = control.Control("rosette_known_text", RULE, measure, SEED, None, __file__)
-    print(run.header(sources.banner(text), f"wheel: {len(wheel.elements)} elements, {len(wheel.by_text)} texts; settings {68 * len(STEP_LIST) * 34}"))
+    run = control.Control("rosette_known_text", RULE, measure, SEED, None, __file__, alphabet=setting.alphabet, streams="row")
+    banner = sources.banner(text)
+    print(run.header(banner, f"wheel: {len(wheel.elements)} elements, {len(wheel.by_text)} texts; settings {68 * len(STEP_LIST) * 34}"))
     cut = [l for l in labels if l.segs]
     print(f"map labels {len(labels)}, the wheel cuts {len(cut)} (out: {' '.join(sorted({l.written for l in labels if not l.segs}))})")
     print(f"candidates {len(CANDIDATES)} ({len(set(map(fold, CANDIDATES)))} distinct folded); Latin null words {sum(len(v) for v in latin.values())}; other pages' labels {len(others)}, cut {sum(1 for l in others if l.segs)}")
@@ -117,24 +158,26 @@ def main() -> None:
         used = machine(wheel, tolerance, row_first)
         bits = place_bits(used)
         print(f"\n\n######## machine: {name}")
-        feasible = feasibility(used, bits, labels, others, rng)
+        feasible = feasibility(used, bits, labels, others, run.stream("feasibility", name))
         for mode in MODES:
             print(f"\n==== {name}, mode {mode}: " + ("one setting for the whole map" if mode == "same" else "the first sign sets the turn, the rest is the body"))
-            real, nulls_a, nulls_b = campaign(bits, used, labels, others, latin, mode, draws, rng, progress, f"{name} {mode}")
+            real, nulls_a, nulls_b = campaign(bits, used, labels, others, latin, mode, draws, run.stream("campaign", name, mode), progress, f"{name} {mode}")
             data = (real, nulls_a, nulls_b, feasible)
             row = run.manuscript(f"fRos {mode}", data) if name == MACHINES[0][0] else run.post_hoc(f"{name} machine", f"fRos {mode}", data)
             print(f"\nfRos {mode} ({name}): " + ", ".join(f"{k} {v}" for k, v in row.values.items()))
             print(real.eyes("map x candidates", used, short=name != MACHINES[0][0]))
             if mode == MODES[0] and row_first:
-                print(roman(used, bits, labels, others, rng))
+                print(roman(used, bits, labels, others, run.stream("roman", name)))
             print(f"\n  projection through ddss{{sh}}x ({SUSPECT}): {len(feasible)} feasible (sigma, step) of 340; best setting among them writes {real.best(feasible)[0] if feasible else 0} labels (all settings {real.best()[0]})")
             print(clock(real, nulls_a + nulls_b))
             best_a = max(nulls_a, key=lambda r: r.best()[0])
             print(best_a.eyes("null a (best draw): map x random Latin words", used, short=True))
             best_b = max(nulls_b, key=lambda r: r.best()[0])
             print(best_b.eyes("null b (best draw): other pages' labels x candidates", used, short=True))
-    print(run.report())
+    verdict = run.verdict()
+    print(run.report(verdict))
     progress.finish()
+    return run, verdict, banner
 
 
 def machine(wheel: rp.Wheel, tolerance: int, row_first: bool) -> rp.Wheel:

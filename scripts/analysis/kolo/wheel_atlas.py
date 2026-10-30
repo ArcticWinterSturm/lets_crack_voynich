@@ -64,6 +64,11 @@ Output    data/wheel_atlas_run.txt (every word: up to five decompositions with t
           with the fewest pieces and one more, at most PATHS_KEPT per word and run, with the relations between
           consecutive pieces). relation() computes the relation of any two places.
 
+Changes   30 Oct 2026 (battery, phase 3a): run(sources) for the battery takes only the 200 commonest words of the
+          book from the battery's setting (the transcription; the atlas reads every word in the canon's fixed
+          readings, so the alphabet profile does not reach it) and writes no file; f66r (his reading through
+          page_readings, outside box.sources) and the files stay with main().
+
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/wheel_atlas.py > wheel_atlas_run.txt
 """
@@ -76,6 +81,7 @@ import page_readings
 from pathlib import Path
 from collections import Counter
 from dataclasses import dataclass
+from box import result
 from box import sources
 from box.wheel.atlas import Word
 from box.wheel.atlas import Path_
@@ -92,6 +98,8 @@ from box.wheel.atlas import fmt_signed
 from box.wheel.atlas import load_wheel
 from box.wheel.atlas import word_readings
 
+COST = "light"
+ALPHABET_AWARE = False
 TOP = 200
 KINDS = "PCLR"
 SHOWN = 5
@@ -130,6 +138,39 @@ def main() -> None:
         for record in records:
             out.write(json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\n")
     print(f"\nwritten: {OUT_MD['f66r']}, {OUT_MD['top200']}, {OUT_JSONL} ({len(records)} records)")
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: the 200 commonest words of the book, how many pieces the fewest decomposition takes."""
+    index = PieceIndex(load_wheel())
+    text = book_text(setting)
+    words = top_words(text)
+    atlases = [atlas_of(word, index) for word in words]
+    print_run("top200", atlases)
+    fewest = [atlas.runs[FORWARD].best for atlas in atlases]
+    tokens = sum(word.count for word in words)
+    numbers = [result.Number("words", len(words), "", "slov"), result.Number("tokens", tokens, "", "výskytů")]
+    shares = []
+    for pieces, label in ((1, "jedním kusem"), (2, "dvěma kusy"), (3, "třemi kusy")):
+        chosen = [word for word, best in zip(words, fewest) if best is not None and best[0] == 0 and best[1] == pieces]
+        share = sum(word.count for word in chosen) / tokens
+        shares.append(f"{label} {result.czech(share)}")
+        numbers += [result.Number(f"types {pieces}", len(chosen), "", f"slov složených {label}"), result.Number(f"tokens {pieces}", share, "", f"podíl výskytů složených {label}")]
+    more = sum(word.count for word, best in zip(words, fewest) if best is not None and (best[0] > 0 or best[1] > 3)) / tokens
+    missing = sum(1 for best in fewest if best is not None and best[0] > 0)
+    numbers += [result.Number("tokens more", more, "", "podíl výskytů se 4 a více kusy nebo s chybějícím znakem"), result.Number("missing", missing, "", "slov, kterým na kole chybí znak")]
+    return result.Result(
+        name="wheel_atlas",
+        title="Atlas kola: z kolika kusů se skládají běžná slova",
+        question="Z kolika kusů položek kola f57v (nejmenší rozklad) se skládá 200 nejčastějších slov knihy?",
+        sentence=f"Ze {len(words)} nejčastějších slov knihy ({tokens} výskytů) se podle výskytů skládá {', '.join(shares)}; 4 a více kusy nebo s chybějícím znakem {result.czech(more)} ({missing} slov má znak, který kolo nemá).",
+        numbers=tuple(numbers),
+        null="žádná: atlas ke čtení, ne míra (každý znak stojí na kole pětkrát a víc, složit jde skoro cokoli)",
+        check=result.Check(None, "žádná, popis; rozklady ručně ověřené v tests/test_wheel_atlas.py."),
+        verdict="popis",
+        reads="200 nejčastějších zapsaných slov knihy (všechny druhy lokusů), čtení skládá box.wheel.atlas v pevných čteních kanonu (profil abecedy se neuplatní)",
+        banner=sources.banner(text),
+    )
 
 
 def f66r_words() -> list[Word]:

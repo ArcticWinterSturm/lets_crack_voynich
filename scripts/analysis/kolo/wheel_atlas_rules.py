@@ -37,6 +37,11 @@ Check     The words of the wheel's own rings (ring 3's words taken as a text) mu
 Prediction (written before the run) Pieces from items carry nothing over the shuffled wheel (I182, I188): the
           coverage of the relation rules on the real wheel lies inside the draws. If anything stands out it is on
           the frame rule or a fixed row delta, and on f66r rather than the book.
+Changes   30 Oct 2026 (battery, phase 3a): run(sources) for the battery takes the 200 commonest words of the book
+          from the battery's setting (the transcription; the atlas reads in the canon's fixed readings, the alphabet
+          profile does not reach it), f66r (his reading through page_readings, outside box.sources) stays with
+          main(); the z of a rule is computed by one function for the printout and the battery. The draws as they
+          were: a fresh stream of SEED for every pass.
 Not here  Turns (what stands under what after turning the inner disk, T6, "one turn per line"): the atlas has no
           turn, so neither has this; the hands of the figures and the beaks' directions are not in the data.
 
@@ -50,6 +55,7 @@ import time
 import random
 import argparse
 import itertools
+from box import result
 from box.wheel import atlas
 from collections import Counter
 from dataclasses import dataclass
@@ -57,6 +63,8 @@ from collections import defaultdict
 from box import sources as box_sources
 from analysis.kolo import wheel_atlas as wa
 
+COST = "light"
+ALPHABET_AWARE = False
 DRAWS = 20
 SEED = 26102026
 ROW_DELTAS = tuple(k for k in range(-8, 9) if k)
@@ -76,18 +84,86 @@ def main() -> None:
     print("prediction (written before the run): pieces from items carry nothing over the shuffled wheel (I182, I188), the coverage of the relation rules on the real wheel lies inside the draws; if anything stands out it is the frame rule or a fixed row delta, and on f66r rather than the book")
     check(wheel)
     for name, words in sources.items():
-        print(f"\n{'=' * 110}\n{name}: {len(words)} distinct words, {sum(w.count for w in words)} occurrences")
-        for produced, letters in ((False, True), (False, False), (True, True), (True, False)):
-            rng = random.Random(SEED)
-            started = time.time()
-            real = measure(wheel, words, produced, letters)
-            print(f"\n-- {'produced signs removed (every e, initial q)' if produced else 'words as read'}; {'single letters allowed' if letters else 'pieces of two units and more only (no single letters)'}; real wheel measured in {time.time() - started:.0f} s", flush=True)
-            nulls = {"a": [], "b": []}
-            for k in range(args.draws):
-                nulls["a"].append(measure(shuffled(wheel, rng, row=False), words, produced, letters))
-                nulls["b"].append(measure(shuffled(wheel, rng, row=True), words, produced, letters))
-                print(f"   draw {k + 1}/{args.draws} done ({time.time() - started:.0f} s)", file=sys.stderr, flush=True)
-            report(real, nulls, words)
+        measure_source(wheel, name, words, args.draws)
+
+
+PASSES = {"read letters": (False, True), "read pieces": (False, False), "produced letters": (True, True), "produced pieces": (True, False)}
+
+
+def run(setting: box_sources.Sources) -> result.Result:
+    """The battery: the 200 commonest words of the book; per pass the best z of a rule in each null and the rules over 3 in both."""
+    wheel = atlas.load_wheel()
+    text = wa.book_text(setting)
+    words = wa.top_words(text)
+    check(wheel)
+    passes = measure_source(wheel, "top200", words, DRAWS)
+    numbers = []
+    said = []
+    for label, (real, nulls) in passes.items():
+        zs = {rule: {name: rule_z(real, nulls[name], rule)[2] for name in nulls} for rule in tested_rules(real, nulls)}
+        best = {name: max((z[name] for z in zs.values() if z[name] == z[name]), default=float("nan")) for name in nulls}
+        both = sum(1 for z in zs.values() if z["a"] >= 3 and z["b"] >= 3)
+        frame = real.tokens(FRAME) if FRAME in real.covered else 0
+        words_cz = PASS_WORDS[label]
+        numbers += [
+            result.Number(f"best z a {label}", best["a"], "", f"nejvyšší z pravidla proti položkám rozdaným v prstenci, {words_cz}"),
+            result.Number(f"best z b {label}", best["b"], "", f"nejvyšší z pravidla proti položkám a řadě rozdaným, {words_cz}"),
+            result.Number(f"rules over 3 {label}", both, "", f"pravidel nad z 3 v obou nulách, {words_cz}"),
+            result.Number(f"frame tokens {label}", frame, "", f"výskytů s rámem z dvojice značek, {words_cz}"),
+        ]
+        said.append(f"{words_cz} nejvýš z {result.czech(best['a'])} / {result.czech(best['b'])}, v obou nad 3: {both}")
+    tests = sum(len(tested_rules(real, nulls)) * 2 for real, nulls in passes.values())
+    return result.Result(
+        name="wheel_atlas_rules",
+        title="Sdílené pravidlo skládání slov z kusů kola",
+        question="Opakuje se mezi slovy knihy jeden způsob, jak brát kusy z kola f57v (sousední položky, paprsek, posun po řadě, rám z dvojice značek), víc než na kole s položkami rozdanými náhodně?",
+        sentence=f"200 nejčastějších slov knihy, {tests} testů pravidel (nula a: položky rozdané v prstenci, b: navíc řada v náhodném pořadí, {DRAWS} losů): " + "; ".join(said) + ".",
+        numbers=tuple(numbers),
+        null=f"položky kola rozdané znovu v prstenci, a navíc řada v náhodném pořadí ({DRAWS} losů každá)",
+        check=result.Check(True, "vlastní slova prstence 3 vyjdou jako celé položky a rám najde `okeeod` po `o d` a `lkeeol` po `l o` (jinak by skript spadl), prošla."),
+        verdict="ne" if all(n.value == 0 for n in numbers if n.name.startswith("rules over 3")) else "nerozhodnuto",
+        facts=("I197",),
+        reads="200 nejčastějších zapsaných slov knihy (všechny druhy lokusů), čtení skládá box.wheel.atlas v pevných čteních kanonu (profil abecedy se neuplatní)",
+        banner=box_sources.banner(text),
+    )
+
+
+PASS_WORDS = {"read letters": "slova jak čtená, s jednotlivými písmeny", "read pieces": "slova jak čtená, jen kusy ≥ 2 jednotek", "produced letters": "bez vyrobených znaků (`e`, počáteční `q`), s písmeny", "produced pieces": "bez vyrobených znaků, jen kusy ≥ 2 jednotek"}
+FRAME = "frame from a pair of marks"
+
+
+def measure_source(wheel: atlas.Wheel, name: str, words: list[atlas.Word], draws: int) -> dict[str, tuple[Measured, dict[str, list[Measured]]]]:
+    """Every pass over one word list: the real wheel and the draws of both nulls (a fresh stream of SEED per pass), printed."""
+    print(f"\n{'=' * 110}\n{name}: {len(words)} distinct words, {sum(w.count for w in words)} occurrences")
+    out = {}
+    for label, (produced, letters) in PASSES.items():
+        rng = random.Random(SEED)
+        started = time.time()
+        real = measure(wheel, words, produced, letters)
+        print(f"\n-- {'produced signs removed (every e, initial q)' if produced else 'words as read'}; {'single letters allowed' if letters else 'pieces of two units and more only (no single letters)'}; real wheel measured in {time.time() - started:.0f} s", flush=True)
+        nulls = {"a": [], "b": []}
+        for k in range(draws):
+            nulls["a"].append(measure(shuffled(wheel, rng, row=False), words, produced, letters))
+            nulls["b"].append(measure(shuffled(wheel, rng, row=True), words, produced, letters))
+            print(f"   draw {k + 1}/{draws} done ({time.time() - started:.0f} s)", file=sys.stderr, flush=True)
+        report(real, nulls, words)
+        out[label] = (real, nulls)
+    return out
+
+
+def tested_rules(real: Measured, nulls: dict[str, list[Measured]]) -> list[str]:
+    """Every rule the real wheel or a draw covers, the real wheel's commonest first (ties by name)."""
+    found = set(real.covered) | {r for draws in nulls.values() for d in draws for r in d.covered}
+    return sorted(found, key=lambda r: (-real.tokens(r) if r in real.covered else 0, r))
+
+
+def rule_z(real: Measured, draws: list[Measured], rule: str) -> tuple[float, float, float, int]:
+    """The tokens a rule covers on the draws: mean, sd (of the draws themselves), the real wheel's z and the best draw."""
+    values = [d.tokens(rule) if rule in d.covered else 0 for d in draws]
+    mean = sum(values) / len(values)
+    sd = (sum((v - mean) ** 2 for v in values) / len(values)) ** 0.5
+    value = real.tokens(rule) if rule in real.covered else 0
+    return mean, sd, (value - mean) / sd if sd else float("nan"), max(values)
 
 
 @dataclass
@@ -328,21 +404,16 @@ def report(real: Measured, nulls: dict[str, list[Measured]], words: list[atlas.W
         if draws:
             means = [sum(d.pieces.values()) / max(1, len(d.pieces)) for d in draws]
             print(f"   null {name}: mean pieces {sum(means) / len(means):.2f} ({min(means):.2f} to {max(means):.2f}), single-piece words {min(d.single for d in draws)} to {max(d.single for d in draws)}")
-    rules = sorted(set(real.covered) | {r for draws in nulls.values() for d in draws for r in d.covered}, key=lambda r: -real.tokens(r) if r in real.covered else 0)
+    rules = tested_rules(real, nulls)
     print(f"\n   {'rule':38} {'real types':>10} {'tokens':>7} | {'null a tokens':>22} {'z':>6} {'best':>5} | {'null b tokens':>22} {'z':>6} {'best':>5}")
     for rule in rules:
         line = f"   {rule:38} {real.types(rule) if rule in real.covered else 0:10d} {real.tokens(rule) if rule in real.covered else 0:7d}"
         for name in ("a", "b"):
-            draws = nulls[name]
-            values = [d.tokens(rule) if rule in d.covered else 0 for d in draws]
-            if not values:
+            if not nulls[name]:
                 line += " | " + " " * 37
                 continue
-            mean = sum(values) / len(values)
-            sd = (sum((v - mean) ** 2 for v in values) / len(values)) ** 0.5
-            value = real.tokens(rule) if rule in real.covered else 0
-            z = (value - mean) / sd if sd else float("nan")
-            line += f" | {mean:9.1f} +- {sd:7.1f} {z:6.1f} {max(values):5d}"
+            mean, sd, z, best = rule_z(real, nulls[name], rule)
+            line += f" | {mean:9.1f} +- {sd:7.1f} {z:6.1f} {best:5d}"
         print(line)
     print("\n   greedy cover of the occurrences with two pieces or more (rules needed for 50 / 80 / 95 %):")
     print(f"   real wheel: {greedy(real, multi_tokens)}")

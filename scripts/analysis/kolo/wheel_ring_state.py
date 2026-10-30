@@ -71,6 +71,7 @@ from collections import Counter
 from dataclasses import field
 from dataclasses import dataclass
 
+from box import result
 from box import control
 from box import sources
 from box.control.plant import write
@@ -80,6 +81,7 @@ from box.control.plant import PlantSpec
 from box.control.negatives import negative
 from box.control.negatives import null_text
 
+COST = "heavy"
 SEED = 26102026
 KINDS = ("whole", "half", "inside", "letter")
 KIND_WEIGHTS = {"strong": (0.6, 0.2, 0.05, 0.15), "medium": (0.4, 0.25, 0.1, 0.25), "flat": (0.25, 0.25, 0.25, 0.25)}
@@ -106,44 +108,82 @@ CHANGES = (
     "random-ring negatives have z_wheel >= 3 (a wrong prediction: with the state drawn at random every word the\n"
     "mixture over the rings barely changes when the items are dealt anew); acc is measured on the component that\n"
     "walks the graph (D's input ring is not identifiable: whole-state accuracy 0.26 on a plant of 6000); graph_pct\n"
-    "added beside z_graph (the shuffled null also rewards any sequence, not only the graph's)."
+    "added beside z_graph (the shuffled null also rewards any sequence, not only the graph's).\n"
+    "30 Oct 2026 (battery, phase 3a): the text and the shape hands from the battery's setting (transcription and\n"
+    "alphabet; f66r rs_hook beside = the setting hooked); the book, the plants, every plant's writing, its shuffle and\n"
+    "plant W from their own streams (box.control streams=\"row\"; before, one stream through them in order)."
 )
 HOLDS_EMISSION = "z_wheel >= 3"
 HOLDS_GRAPH = "z_graph >= 3"
 
 
 def main() -> None:
+    measure_all(sources.using())
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: z_wheel (EMISSION) and z_graph (GRAPH) per hand and on f66r, the verdict of both registrations."""
+    emission, graph, verdicts, banner = measure_all(setting)
+    texts = ("hand 1", "hand 2", "hand 3", "f66r")
+    numbers = []
+    for name in texts:
+        numbers += [
+            result.Number(f"z_wheel {name}", result.row_value(emission, name, "z_wheel"), "", f"z emise proti kolu s rozdanými položkami, {name}"),
+            result.Number(f"z_graph {name}", result.row_value(graph, name, "z_graph"), "", f"z grafu postav proti zamíchaným slovům, {name}"),
+        ]
+    words = {result.from_control(verdicts[0].word), result.from_control(verdicts[1].word)}
+    verdict = words.pop() if len(words) == 1 else "zčásti" if "platí" in words else "nerozhodnuto"
+    best = {name: next(row.values["best"] for row in emission.rows if row.name == name) for name in texts}
+    said_wheel = " / ".join(result.czech(result.row_value(emission, n, "z_wheel")) for n in texts)
+    said_graph = " / ".join(result.czech(result.row_value(graph, n, "z_graph")) for n in texts)
+    passed = [result.control_passed(v) for v in verdicts]
+    return result.Result(
+        name="wheel_ring_state",
+        title="Výstupní prstenec jako skrytý stav",
+        question="Vysvětlí skrytý stav „ze které části kola písař opisuje“ slova líp než kolo s položkami rozdanými mezi prstence, a jdou přechody mezi stavy sousedních slov po grafu postav středu?",
+        sentence=f"Emise z jednoho prstence z {said_wheel} (ruce 1 / 2 / 3, f66r; nejlepší varianta {' / '.join(best[n] for n in texts)}); graf postav z {said_graph}; emise {result.from_control(verdicts[0].word)}, graf {result.from_control(verdicts[1].word)}.",
+        numbers=tuple(numbers),
+        null=f"položky prstenců 1 až 4 rozdané znovu ({WHEEL_NULLS} losů) a slova zamíchaná v řádku ({SHUFFLES} losů)",
+        check=result.Check(None if None in passed else all(passed), f"zasazený text stroje s kolem (latina, 4 varianty stavu) a negativy v rámci plantu; EMISE {'prošla' if passed[0] else 'neprošla'}, GRAF {'prošla' if passed[1] else 'neprošla'}."),
+        verdict=verdict,
+        facts=("I211", "I212"),
+        reads="všechna čtení slov v abecedě kola, text odstavců po rukou (vrstva noise) a f66r; vedle f66r s háčkem r/s",
+        banner=banner,
+    )
+
+
+def measure_all(setting: sources.Sources) -> tuple[control.Control, control.Control, tuple[control.Verdict, control.Verdict], str]:
+    RESULTS.clear()
     wheel = load_wheel()
     print(f"wheel: {len(wheel.slots)} places (rings 1-4 {sum(s.ring in (1, 2, 3, 4) for s in wheel.slots)}, centre and outside {sum(s.ring == 0 for s in wheel.slots)}); "
           f"quarters of the ring places {dict(sorted(Counter((s.ring, s.quarter) for s in wheel.slots if s.ring).items()))}")
 
-    units = {f"hand {h}": sources.pages(hands=h, layers=("noise",)) for h in "123"}
-    units["f66r"] = sources.page("f66r")
-    beside = {"f66r rs_hook": sources.page("f66r", alphabet=sources.RS_HOOK)}
-    shape_hands = control.hands()
+    units = {f"hand {h}": setting.pages(hands=h, layers=("noise",)) for h in "123"}
+    units["f66r"] = setting.page("f66r")
+    beside = {"f66r rs_hook": setting.hooked().page("f66r")}
+    shape_hands = control.hands(reading=setting.transcription, alphabet=setting.alphabet)
     spec = PlantSpec(language="latin", shape="hand 2", size=PLANT_WORDS, stride=6)
     banner = sources.banner(*units.values(), *shape_hands.values())
 
-    emission = control.Control("wheel_ring_state EMISSION", emission_rule(), measure_emission, seed=SEED, spec=spec, script=__file__)
-    graph = control.Control("wheel_ring_state GRAPH", graph_rule(), measure_graph, seed=SEED + 1, spec=spec, script=__file__)
+    emission = control.Control("wheel_ring_state EMISSION", emission_rule(), measure_emission, seed=SEED, spec=spec, script=__file__, alphabet=setting.alphabet, streams="row")
+    graph = control.Control("wheel_ring_state GRAPH", graph_rule(), measure_graph, seed=SEED + 1, spec=spec, script=__file__, alphabet=setting.alphabet, streams="row")
     print(emission.header(banner))
     print(graph.header())
     sys.stdout.flush()
 
-    book = control.Book.of(shape_hands, emission.rng)
-    plant_list = list(itertools.islice(plants(spec, book, shape_hands, emission.rng), len(VARIANTS)))
-    rng = random.Random(SEED)
+    book = control.Book.of(shape_hands, emission.stream("book"))
+    plant_list = list(itertools.islice(plants(spec, book, shape_hands, emission.stream("plants")), len(VARIANTS)))
     for variant, plant in zip(VARIANTS, plant_list):
         for mode in ("plant", "random"):
-            written, truth = write_wheel_plant(plant, variant, mode, wheel, book, spec, shape_hands[spec.shape], rng)
+            written, truth = write_wheel_plant(plant, variant, mode, wheel, book, spec, shape_hands[spec.shape], emission.stream("write", mode, variant))
             data = Data(f"{mode} {variant}", corpus_of_written(written), wheel, PLANT_WHEEL_NULLS, PLANT_SHUFFLES, variant, truth)
             emission.candidate(f"{mode} {variant}", plant.name, data)
             graph.candidate(f"{mode} {variant}", plant.name, data)
             if mode == "plant":
-                shuffled = null_text(written, "words in line", rng)
+                shuffled = null_text(written, "words in line", emission.stream("shuffle", variant))
                 data = Data(f"shuffled {variant}", corpus_of_written(shuffled), wheel, PLANT_WHEEL_NULLS, PLANT_SHUFFLES, None, None)
                 graph.candidate(f"shuffled {variant}", plant.name, data)
-    base = negative("base", plant_list[0], book, spec, rng)
+    base = negative("base", plant_list[0], book, spec, emission.stream("base"))
     data = Data("plant W", corpus_of_written(base), wheel, PLANT_WHEEL_NULLS, PLANT_SHUFFLES, None, None)
     emission.candidate("plant W", plant_list[0].name, data)
 
@@ -157,9 +197,11 @@ def main() -> None:
         graph.manuscript(name, data, verdict=False)
 
     print_details()
-    print(emission.report())
-    print(graph.report())
+    verdicts = (emission.verdict(), graph.verdict())
+    print(emission.report(verdicts[0]))
+    print(graph.report(verdicts[1]))
     print_f66r_lines(wheel)
+    return emission, graph, verdicts, banner
 
 
 def emission_rule() -> control.Rule:
