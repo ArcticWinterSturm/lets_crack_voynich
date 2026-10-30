@@ -36,17 +36,16 @@ from __future__ import annotations
 import sys
 import json
 import argparse
-import numpy as np
-from box.score import search_result
-from box.wheel import readback
 from pathlib import Path
+from box.wheel import readback
+from box.score import search_result
 
 from box import control
+from box.score import floor
 
 MARGIN = 50.0
 TIMM_SHARE = 0.01
 TEXTS = ("plant", "plant2", "plantF5", "timm", "manuscript")
-UNREADABLE = "glyph"
 TRUE_MACHINES = {
     "plant": readback.Machine(readback.Batch("letter", "thread", "after", "none"), readback.Member("12|34", "line", "place", "next", 1)),
     "plantF5": readback.Machine(readback.Batch("letter", "thread", "after", "none"), readback.Member("12|34", "line", "place", "next", 1)),
@@ -73,113 +72,28 @@ def main() -> None:
     registrations = {r.get("registration") for r in records}
     if len(registrations) != 1:
         raise ValueError(f"checkpoints of {len(registrations)} registrations: {registrations}")
-    found = gather(records)
+
+    found = floor.gather(records)
     units = sorted({unit for unit, _ in found})
-    run = control.Control("geo_readback_floor", RULE, measure, seed=readback.SEED, script=__file__)
-    print(run.header(f"geo_readback-style checkpoints, registration {registrations.pop()}, {len(records)} files; units {units}; machines {len(readback.MACHINES)}, readable {int(readable().sum())}; floor margin {args.margin} bits"))
+    run = control.Control("geo_readback_floor", RULE, floor.measure_readable, seed=readback.SEED, script=__file__)
+    print(run.header(f"geo_readback-style checkpoints, registration {registrations.pop()}, {len(records)} files; units {units}; machines {len(readback.MACHINES)}, readable {int(floor.readable().sum())}; floor margin {args.margin} bits"))
     for unit in units:
-        floor = float("nan")
+        timm_floor = float("nan")
         if (unit, "timm") in found:
-            row = run.candidate("timm", unit, (found[(unit, "timm")], None, 0.0, args.margin))
-            floor = float(row.values["excess"])
-            print(f"\n{unit}: floor = Timm's excess over the dealt wheels: {floor:+.1f} bits (one text, one point: weak)")
+            row = run.candidate("timm", unit, (found[(unit, "timm")], None, 0.0, args.margin, args.one_word_lines))
+            timm_floor = float(row.values["excess"])
+            print(f"\n{unit}: floor = Timm's excess over the dealt wheels: {timm_floor:+.1f} bits (one text, one point: weak)")
         for name in ("plant", "plant2", "plantF5", "manuscript"):
             if (unit, name) not in found:
                 continue
-            data = (found[(unit, name)], TRUE_MACHINES.get(name), floor, args.margin)
+            data = (found[(unit, name)], TRUE_MACHINES.get(name), timm_floor, args.margin, args.one_word_lines)
             row = run.manuscript(unit, data) if name == "manuscript" else run.candidate(name, unit, data)
             print(f"\n{unit} {name}: " + ", ".join(f"{k} {search_result.fmt(v) if isinstance(v, float) else v}" for k, v in row.values.items()))
-            print(top_table(found[(unit, name)], TRUE_MACHINES.get(name)))
+            print(floor.readable_top_table(found[(unit, name)], TRUE_MACHINES.get(name)))
         for name in ("plant", "manuscript"):
             if (unit, name) in found:
-                run.post_hoc(f"{name}, unreadable machines", unit, (found[(unit, name)], None, 0.0, 0.0), measure=measure_unreadable)
+                run.post_hoc(f"{name}, unreadable machines", unit, (found[(unit, name)], None, 0.0, 0.0, args.one_word_lines), measure=floor.measure_unreadable)
     print(run.report())
-
-
-def gather(records: list[dict]) -> dict[tuple[str, str], dict]:
-    """Per (unit, text): real scores and the draws of every family; the unit is the record's hand (labels) or f66r."""
-    found: dict[tuple[str, str], dict] = {}
-    for record in records:
-        unit = f"hand {record['hand']}" if "hand" in record else "f66r"
-        slot = found.setdefault((unit, record["text"]), {})
-        for search, got in record["searches"].items():
-            family, _, _ = search.partition(":")
-            scores = readback.decode_array(got["scores"])
-            if family == "real":
-                slot["real"] = scores
-            else:
-                slot.setdefault(family, []).append(scores)
-    for name, slot in found.items():
-        if "real" not in slot:
-            raise ValueError(f"{name}: no real search among the checkpoints")
-        for family in list(slot):
-            if family != "real":
-                slot[family] = np.array(slot[family])
-    return found
-
-
-def readable() -> np.ndarray:
-    return np.array([m.batch.piece != UNREADABLE for m in readback.MACHINES])
-
-
-def measure(data, rng) -> dict[str, object]:
-    found, truth, floor, margin = data
-    mask = readable()
-    real = found["real"][mask]
-    machines = [m for m, keep in zip(readback.MACHINES, mask) if keep]
-    out: dict[str, object] = {}
-    margins = []
-    for family in [f for f in readback.FAMILIES if f in found]:
-        stats = readback.statistic(real, found[family][:, mask])
-        out[f"G {family}"] = stats["G"]
-        out[f"null G max {family}"] = stats["null G max"]
-        margins.append(stats["margin"])
-    wheel = real - found["wheel"][:, mask].mean(0)
-    best = int(wheel.argmax())
-    excess = float(min(margins))
-    out |= {"G": float(wheel.max()), "excess": excess, "above floor": excess - max(floor, 0.0) - margin if not np.isnan(floor) else float("nan"), "rank": int(sum(1 for m in margins if m <= 0)) + 1, "best": machines[best].describe(), "margin share": float(excess / wheel.max()) if wheel.max() else float("nan")}
-    if truth is not None:
-        k = machines.index(truth)
-        unit = [i for i, m in enumerate(machines) if m.batch.unit == truth.batch.unit and not equivalent_step(machines[i], truth)]
-        out["true rank"] = int((wheel > wheel[k]).sum()) + 1
-        out["first in unit"] = int(all(wheel[i] <= wheel[k] for i in unit))
-        out["same but unit"] = int(same_but_unit(machines[best], truth))
-    return out
-
-
-ONE_WORD_LINES = False
-WORD_CLASS = frozenset(("none", *readback.WORD_STEPS))
-
-
-def equivalent_step(a: readback.Machine, b: readback.Machine) -> bool:
-    """On texts of one word per line (labels) a step taken after every word cannot act: those steps are one class."""
-    same_rest = (a.batch.unit, a.batch.shape, a.batch.piece, a.member.discs, a.member.setting, a.member.rule, a.member.direction) == (b.batch.unit, b.batch.shape, b.batch.piece, b.member.discs, b.member.setting, b.member.rule, b.member.direction)
-    return ONE_WORD_LINES and a != b and a.batch.step in WORD_CLASS and b.batch.step in WORD_CLASS and same_rest
-
-
-def measure_unreadable(data, rng) -> dict[str, object]:
-    found, _, _, _ = data
-    mask = ~readable()
-    wheel = found["real"][mask] - found["wheel"][:, mask].mean(0)
-    stats = readback.statistic(found["real"][mask], found["wheel"][:, mask])
-    machines = [m for m, keep in zip(readback.MACHINES, mask) if keep]
-    return {"G": stats["G"], "excess": stats["margin"], "best": machines[int(wheel.argmax())].describe()}
-
-
-def same_but_unit(a: readback.Machine, b: readback.Machine) -> bool:
-    steps_agree = a.batch.step == b.batch.step or (ONE_WORD_LINES and a.batch.step in WORD_CLASS and b.batch.step in WORD_CLASS)
-    return steps_agree and (a.batch.shape, a.batch.piece, a.member) == (b.batch.shape, b.batch.piece, b.member)
-
-
-def top_table(found: dict, truth: readback.Machine | None, n: int = 8) -> str:
-    mask = readable()
-    machines = [m for m, keep in zip(readback.MACHINES, mask) if keep]
-    wheel = found["real"][mask] - found["wheel"][:, mask].mean(0)
-    order = np.argsort(-wheel)[:n]
-    lines = ["  excess over the mean of the dealt wheels, readable machines:", f"  {'bits':>8}  machine"]
-    for i in order:
-        lines.append(f"  {wheel[i]:8.1f}  {machines[i].describe()}" + ("  <- true" if truth is not None and machines[i] == truth else ""))
-    return "\n".join(lines)
 
 
 def parse_args() -> argparse.Namespace:
@@ -187,10 +101,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("checkpoints", nargs="+")
     parser.add_argument("--margin", type=float, default=MARGIN, help="bits the page must clear above Timm's floor")
     parser.add_argument("--one-word-lines", action="store_true", help="labels: a step taken after every word cannot act, such machines are one class in the plant's checks")
-    args = parser.parse_args()
-    global ONE_WORD_LINES
-    ONE_WORD_LINES = args.one_word_lines
-    return args
+    return parser.parse_args()
 
 
 if __name__ == "__main__":

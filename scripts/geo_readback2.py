@@ -130,6 +130,7 @@ from dataclasses import dataclass
 from box import control
 from box import report
 from box import sources
+from box.score.floor import statistic
 from box.wheel.machine_spaces import NPOS
 from box.wheel.machine_spaces import Batch
 from box.wheel.machine_spaces import Cells
@@ -1507,21 +1508,6 @@ RULE = control.Rule(
     prediction=MEANING + "\n" + PREDICTION + f"\nPer class (registered here): power = the share of its {POWER_REPLICATES} power plants whose own machine's excess over\n  10 dealt wheels less that machine's Timm floor clears T + {MARGIN:.0f} bits, T = the largest null G of the manuscript's\n  three families, the space's full plants and Timm's seeds; a class is 'no' when f66r is not (a) and its power >=\n  {POWER_LINE}, else 'below resolution'.",
     changes=CHANGES,
 )
-
-
-def statistic(real: np.ndarray, nulls: np.ndarray, floor: np.ndarray | float = 0.0) -> dict[str, float]:
-    """
-    gr.statistic with sums instead of copies: every machine's excess over the draws' mean less its floor, G = the
-    largest; the leave-one-out null G of every draw (a dealt draw carries no floor of the real wheel).
-    """
-    n = len(nulls)
-    total = nulls.sum(0, dtype=np.float64)
-    excess = real - total / n - floor
-    out = {"G": float(excess.max()), "best": int(excess.argmax())}
-    if n < 3:
-        return out | {"null G max": math.nan, "margin": math.nan, "rank": math.nan, "null G": []}
-    null_g = np.array([float((nulls[i] - (total - nulls[i]) / (n - 1)).max()) for i in range(n)])
-    return out | {"null G max": float(null_g.max()), "margin": float(out["G"] - null_g.max()), "rank": int((null_g >= out["G"]).sum()) + 1, "null G": null_g.tolist()}
 
 
 def measure(data, rng: random.Random) -> dict[str, object]:

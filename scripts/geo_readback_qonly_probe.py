@@ -38,6 +38,7 @@ import geo_readback2_floor as f2
 from pathlib import Path
 
 from box import report
+from box.score import floor as box_floor
 
 VALUES = (None, *g2.QONLY)
 THRESHOLD_2AQ = 2122.0
@@ -212,7 +213,7 @@ def anchored_floor() -> np.ndarray:
     searches, _, _, _ = f2.index_files(paths)
     floor = None
     for name in g2.TIMMS:
-        found = f2.assemble("2aq", name, searches[("2aq", name)], 0)
+        found = box_floor.assemble(f2.space_of("2aq"), name, searches[("2aq", name)], 0)
         excess = found["real"] - found["wheel"].mean(0)
         floor = excess if floor is None else np.maximum(floor, excess)
     return floor
