@@ -121,3 +121,9 @@ def test_previous_goes_by_the_time_of_the_run_not_by_the_name(tmp_path):
     collector.write(tmp_path / "2026-10-30_analysis_zl_canon", dict(RUN, started="2026-10-30 18:00 UTC"), [a_result("q_origin", 0.1)], None)
     found = collector.previous_run(tmp_path, tmp_path / "2026-10-30_analysis_remotefox_canon")
     assert found.parent.name == "2026-10-30_analysis_zl_canon"
+
+
+def test_a_long_list_of_moved_numbers_is_cut(tmp_path):
+    many = lambda value: result.Result("q_origin", "q", "?", "", tuple(result.Number(f"n{k}", value) for k in range(7)), "", result.Check(None, ""), "popis")  # noqa: E731
+    lines = collector.changes([many(1.0)], [many(2.0)])
+    assert lines[0].count("→") == collector.SHOWN_MOVES and "a 3 dalších čísel" in lines[0]

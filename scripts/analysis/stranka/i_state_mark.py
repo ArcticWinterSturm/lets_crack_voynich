@@ -116,7 +116,7 @@ def run(setting: sources.Sources) -> result.Result:
     for key, value, label in (("A", "z", "z počtu `i` podle stránky (A)"), ("B", "cross_z", "z korelace stránky přes slova (B)"), ("D", "z", "z souseda v řádku (D)")):
         for row in runs[key].rows:
             if row.kind == "manuscript":
-                numbers.append(result.Number(f"{key} {value} {row.name}", float(row.values[value]), "", f"{label}, {row.name}"))
+                numbers.append(result.Number(f"{key} {value} {row.name}", float(row.values[value]), "", f"{label}, {row.name.replace('hand', 'ruka')}"))
     by_page = esm.count(verdicts["A"], "holds") >= 2 and esm.count(verdicts["D"], "holds") == 0 and not verdicts["D"].failed
     failed = [key for key, verdict in verdicts.items() if verdict.failed]
     said = {key: " / ".join(result.czech(n.value) for n in numbers if n.name.startswith(f"{key} ")) for key in runs}

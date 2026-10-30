@@ -30,6 +30,7 @@ TOML = "analysis_results.toml"
 MARKDOWN = "analysis.md"
 README = "README.md"
 PREFIX = "_analysis_"
+SHOWN_MOVES = 4
 TRANSCRIPTION_WORDS = {"remotefox": "jeho čtení tam, kde stránku přečetl (f49v, f66r), jinde ZL", "zl": "ZL všude"}
 
 
@@ -119,6 +120,8 @@ def changes(old: list[Result], new: list[Result]) -> list[str]:
             continue
 
         moved = moved_numbers(was, result)
+        if len(moved) > SHOWN_MOVES:
+            moved = moved[:SHOWN_MOVES] + [f"a {len(moved) - SHOWN_MOVES} dalších čísel (v {TOML})"]
         if was.verdict != result.verdict:
             moved.append(f"verdikt {was.verdict} → {result.verdict}")
         if was.check.passed != result.check.passed:

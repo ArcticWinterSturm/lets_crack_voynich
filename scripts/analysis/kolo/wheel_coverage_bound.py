@@ -46,6 +46,7 @@ SHOWN = 15
 HANDS = ("1", "2", "3")
 PAGES = ("f66r", "f49v", "f58r", "f85r1", "f85r2")
 STACK = ("noise",)
+CZECH = {"five pages": "pět stránek", "hand 1": "ruka 1", "hand 2": "ruka 2", "hand 3": "ruka 3", "dealt": "rozdané jednotky", "book words": "slova knihy"}
 RINGS = (1, 2, 3, 4)
 
 Units = tuple[str, ...]
@@ -112,9 +113,9 @@ def measure_all(setting: sources.Sources) -> dict[str, tuple[float, str, str]]:
     print("B  what the wheel cannot write (units left uncovered under substrings of any length, any ring)")
     for name in ("five pages", "hand 1", "hand 2", "hand 3"):
         coverage = results["substrings, any", name]
-        found[f"units any {name}"] = (coverage.units_share, "", f"podíl jednotek, {name}")
-        found[f"words any {name}"] = (coverage.words_share, "", f"celá slova, {name}")
-        found[f"pieces any {name}"] = (coverage.pieces_per_word, "", f"kusů na slovo, {name}")
+        found[f"units any {name}"] = (coverage.units_share, "", f"podíl jednotek, {CZECH[name]}")
+        found[f"words any {name}"] = (coverage.words_share, "", f"celá slova, {CZECH[name]}")
+        found[f"pieces any {name}"] = (coverage.pieces_per_word, "", f"kusů na slovo, {CZECH[name]}")
         total = sum(coverage.uncovered.values())
         shown = ", ".join(f"{show(unit)} {count}" for unit, count in coverage.uncovered.most_common(SHOWN))
         a_family = sum(count for unit, count in coverage.uncovered.items() if canon.A_FAMILY.fullmatch(unit))
@@ -143,8 +144,8 @@ def measure_all(setting: sources.Sources) -> dict[str, tuple[float, str, str]]:
                 pieces_mean, pieces_sd = mean_sd([n.pieces_per_word for n in nulls])
                 if cap is None:
                     short = "book" if kind == "book words" else "dealt"
-                    found[f"null {short} pieces any {name}"] = (pieces_mean, "", f"kusů na slovo v nule {kind}, {name}")
-                    found[f"null {short} z any {name}"] = ((real.pieces_per_word - pieces_mean) / pieces_sd if pieces_sd else math.nan, "", f"z kusů na slovo proti nule {kind}, {name}")
+                    found[f"null {short} pieces any {name}"] = (pieces_mean, "", f"kusů na slovo v nule {CZECH[kind]}, {CZECH[name]}")
+                    found[f"null {short} z any {name}"] = ((real.pieces_per_word - pieces_mean) / pieces_sd if pieces_sd else math.nan, "", f"z kusů na slovo proti nule {CZECH[kind]}, {CZECH[name]}")
                 longest_mean, longest_sd = mean_sd([n.mean_longest for n in nulls])
                 print(f"   {label:<18} {name:<12} {kind:<11} pieces per word {real.pieces_per_word:5.2f} vs null {pieces_mean:5.2f} +- {pieces_sd:4.2f} ({z(real.pieces_per_word, pieces_mean, pieces_sd)});"
                       f" longest piece {real.mean_longest:5.2f} vs null {longest_mean:5.2f} +- {longest_sd:4.2f} ({z(real.mean_longest, longest_mean, longest_sd)})")
