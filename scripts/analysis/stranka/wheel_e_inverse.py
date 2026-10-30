@@ -47,6 +47,13 @@ Control   box.control, registered before anything is measured: plant walk = hand
           recovery (mean distance of the estimated to the true setting against the truth permuted) median rz >= 3.
 What is merged   bench orders and s / r / d of sh (e_state_mark.parse counts the e of every reading alike); the
           plain letters into the 17 classes of the row (geo_readback).
+Changes   30 Oct 2026 (battery, phase 3a): the hands, their word lengths and the language baseline of f66r from the
+          battery's setting (transcription; e and i are counted on the written EVA form, so the battery leaves the
+          analysis out under another alphabet profile); every row, its null, the pair settings, the choice of the
+          plant machines, every plant (per machine and replicate) and the gate and f66r readouts from their own
+          stream (box.control streams="row"; before, one stream for the plants and side_rng). The battery runs step 1
+          with one worker (two would take both slots of the machine); step 1 draws nothing, pool.map keeps the
+          order, so the numbers do not depend on the number of workers.
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/wheel_e_inverse.py > wheel_e_inverse_run.txt
@@ -68,6 +75,7 @@ from box.language import i_tokens
 from box.plaintext import latin17
 from analysis.stranka import f66r_column_e as fce
 
+from box import result
 from box import control
 from box import sources
 from dataclasses import dataclass
@@ -84,6 +92,8 @@ from box.score.sigma_bands import tokens_of_pages
 from box.score.sigma_bands import manuscript_sigmas
 from box.score.sigma_bands import manuscript_tokens
 
+COST = "heavy"
+ALPHABET_AWARE = False
 SEED = 2641
 WORDS = 400
 PAIR_SETTINGS = 68
@@ -128,6 +138,7 @@ RULE = control.Rule(
     power=control.Power(effect="excess", sd="null sd", reference="plant walk", share=1.0),
     show=("pages", "step", "null mean", "null sd", "excess", "z", "rec", "rz"),
     prediction=PREDICTION,
+    changes=__doc__.split("Changes   ")[1].split("\n\nRun from")[0],
 )
 
 
@@ -310,10 +321,10 @@ def walk_of(n: int, rng: random.Random) -> list[int]:
     return out
 
 
-def f66r_step(mu: np.ndarray, table: readback.WheelTable, rng: random.Random) -> dict:
+def f66r_step(mu: np.ndarray, table: readback.WheelTable, rng: random.Random, setting: sources.Sources = sources.using()) -> dict:
     """(b): the setting of every sign group of f66r from its e excess against the sign's place (17 places)."""
     signed = fce.f66r_signed_lines()
-    base = fce.baseline(sources.pages(language=fce.language_of("f66r")), fce.VARIABLES["e"])
+    base = fce.baseline(setting.pages(language=fce.language_of("f66r", setting)), fce.VARIABLES["e"])
     lines = fce.lines_of(signed, fce.VARIABLES["e"])
     groups: dict[str, list[float]] = {}
     for line in lines:
@@ -340,14 +351,65 @@ def fmt(x: float) -> str:
 
 def main() -> None:
     argparse.ArgumentParser(description=__doc__.split("\n\n")[0]).parse_args()
+    measure_all(sources.using(), WORKERS)
+
+
+def run(setting: sources.Sources) -> result.Result:
+    """The battery: step 1 (the sieve: machines under / in / over the band) and step 2 (z per hand over the gate machines)."""
+    found = measure_all(setting, 1)
+    results, ms, gate = found["results"], found["ms"], found["gate"]
+    band = {var: {word: sum(all(in_band(r["beak"][var], ms[h][var]) == word for h in HANDS) for r in results) for word in ("under", "in", "over")} for var in ("e", "i")}
+    both = sum(all(in_band(r["beak"][v], ms[h][v]) == "in" for h in HANDS for v in ("e", "i")) for r in results)
+    numbers = [result.Number("machines", len(results), "", "strojů vlny 1")]
+    for var in ("e", "i"):
+        numbers += [result.Number(f"sigma {var} {h}", ms[h][var], "", f"σ_{var} rukopisu, ruka {h}") for h in HANDS]
+        numbers += [result.Number(f"{var} {word}", n, "", f"strojů s σ_{var} {label} pásma v obou rukou") for word, n, label in ((w, band[var][w], {"under": "pod", "in": "v", "over": "nad"}[w]) for w in ("under", "in", "over"))]
+    numbers += [result.Number("e and i in", both, "", "strojů v pásmu v `e` i `i`"), result.Number("gate", len(gate), "", "strojů v kroku 2")]
+    control_run, verdict = found["run"], found["verdict"]
+    sigmas = f"rukopis σ_e {' / '.join(result.czech(ms[h]['e']) for h in HANDS)}, σ_i {' / '.join(result.czech(ms[h]['i']) for h in HANDS)} (ruce {' / '.join(HANDS)})"
+    sentence = f"Ze {len(results)} strojů vlny 1 má σ_i pod pásmem {band['i']['under']}, v pásmu {band['i']['in']}; σ_e pod {band['e']['under']}, v {band['e']['in']}, nad {band['e']['over']}; v `e` i `i` zároveň {both}; {sigmas}."
+    if verdict is None:
+        return result.Result(
+            name="wheel_e_inverse",
+            title="Které použití kola vyrobí stránkový počet `e` a `i`",
+            question="Které nastavení kola píše kolik `e` (a `i`) na slovo, a sedí to na stránky rukopisu?",
+            sentence=sentence + " Krok 2 neběžel: žádný stroj neprošel branou.",
+            numbers=tuple(numbers),
+            null="krok 2 neběžel",
+            check=result.Check(None, "krok 2 neběžel, kontrola se nedělala."),
+            verdict="ne" if both == 0 else "nerozhodnuto",
+            facts=("I224",),
+            reads="zapsané EVA hlavní podoby slova (počet `e` vůči kostře, počet `i` v rodině `a`; profil abecedy se neuplatní), délky slov rukou pro tvar plantu; latina z box.sources.corpora",
+            banner=found["banner"],
+        )
+
+    numbers += [result.Number(f"step z {h}", result.row_value(control_run, f"hand {h}", "z"), "", f"z kroku nastavení mezi sousedními stránkami, ruka {h}") for h in HANDS]
+    walk_z, walk_rz = result.row_value(control_run, "plant walk", "z"), result.row_value(control_run, "plant walk", "rz")
+    passed = result.control_passed(verdict)
+    return result.Result(
+        name="wheel_e_inverse",
+        title="Které použití kola vyrobí stránkový počet `e` a `i`",
+        question="Které nastavení kola píše kolik `e` (a `i`) na slovo, a sedí to na stránky rukopisu?",
+        sentence=sentence + f" Krok 2 ({len(gate)} strojů): z kroku nastavení mezi sousedními stránkami {' / '.join(result.czech(result.row_value(control_run, f'hand {h}', 'z')) for h in HANDS)}.",
+        numbers=tuple(numbers),
+        null=f"přebytky stránek zamíchané mezi stránkami ruky ({NULL_DRAWS} losů)",
+        check=result.Check(passed, f"stroj s nastavením, které jde po stránkách o ±2, má vyjít z ≥ 3 (medián z {result.czech(walk_z)}) a obrácení má najít pravá nastavení (rz {result.czech(walk_rz)}), náhodná nastavení ne" + (", prošla." if passed else ", neprošla: obrácení je pod rozlišením."), (result.Number("plant walk z", walk_z, "", "z zasazené chůze"), result.Number("plant walk rz", walk_rz, "", "rz nalezení pravých nastavení"))),
+        verdict=result.from_control(verdict.word),
+        facts=("I224",),
+        reads="zapsané EVA hlavní podoby slova (počet `e` vůči kostře, počet `i` v rodině `a`; profil abecedy se neuplatní), délky slov rukou pro tvar plantu; latina z box.sources.corpora",
+        banner=found["banner"],
+    )
+
+
+def measure_all(setting: sources.Sources, workers: int) -> dict:
     global SHARED
-    rng = random.Random(SEED)
-    hand_texts = {h: sources.pages(hands=h) for h in (*HANDS, *BESIDE_HANDS)}
-    run = control.Control("wheel_e_inverse", RULE, step_measure, SEED, None, __file__)
-    print(run.header(sources.banner(*hand_texts.values())))
+    hand_texts = {h: setting.pages(hands=h) for h in (*HANDS, *BESIDE_HANDS)}
+    run = control.Control("wheel_e_inverse", RULE, step_measure, SEED, None, __file__, alphabet=setting.alphabet, streams="row")
+    banner = sources.banner(*hand_texts.values())
+    print(run.header(banner))
 
     print("\n" + "=" * 110 + "\nTHE MANUSCRIPT (sigma: sd of the true page means of the excess per word; raw = without a key)")
-    ms = {h: manuscript_sigmas(manuscript_tokens(h)) for h in (*HANDS, *BESIDE_HANDS)}
+    ms = {h: manuscript_sigmas(manuscript_tokens(h, setting)) for h in (*HANDS, *BESIDE_HANDS)}
     for h, s in ms.items():
         print(f"  hand {h}: " + "  ".join(f"{k} {fmt(v)}" for k, v in s.items()) + ("  (beside)" if h in BESIDE_HANDS else ""))
 
@@ -358,8 +420,8 @@ def main() -> None:
 
     table = readback.WheelTable.real()
     assert np.array_equal(table.lines("ruler")[0], table.lines("thread")[0]), "ruler writes as thread"
-    beak, pair = settings(rng)
-    lengths_all = hand_lengths()
+    beak, pair = settings(run.stream("pair settings"))
+    lengths_all = hand_lengths(setting)
     need, lengths, at = [], [], 0
     for _ in range(len(beak) + len(pair)):
         chunk = [lengths_all[(at + k) % len(lengths_all)] for k in range(WORDS)]
@@ -377,7 +439,7 @@ def main() -> None:
 
     results = []
     started = time.time()
-    with ProcessPoolExecutor(max_workers=WORKERS, mp_context=multiprocessing.get_context("fork")) as pool:
+    with ProcessPoolExecutor(max_workers=workers, mp_context=multiprocessing.get_context("fork")) as pool:
         for k, result in enumerate(pool.map(measure_writer, machines, chunksize=4), 1):
             results.append(result)
             if k % 20 == 0 or k == len(machines):
@@ -389,10 +451,12 @@ def main() -> None:
     print(f"\nGATE (fixed in the registration): sigma_e on the beak grid within {BAND[0]} to {BAND[1]} x hands 2 and 3: {len(gate)} machines")
     for r in gate:
         print(f"  {r['writer'].describe():42} sigma_e {fmt(r['beak']['e'])}  sigma_i {fmt(r['beak']['i'])}")
+    found = {"run": run, "verdict": None, "banner": banner, "results": results, "ms": ms, "gate": gate}
     if not gate:
         print("\nSTEP 2 not run: no machine passed the gate.")
-        return
-    step2(run, gate, ms, table, stream[pos:], lengths_all)
+        return found
+    found["verdict"] = step2(run, gate, ms, table, stream[pos:], lengths_all, setting)
+    return found
 
 
 def report_step1(results: list[dict], ms: dict) -> None:
@@ -430,16 +494,16 @@ def report_step1(results: list[dict], ms: dict) -> None:
     print(f"  machines within the band in e AND i for hands 2 and 3 (beak grid): {len(both)} of {len(results)}")
 
 
-def step2(run: control.Control, gate: list[dict], ms: dict, table: readback.WheelTable, stream: list[int], lengths_all: list[int]) -> None:
+def step2(run: control.Control, gate: list[dict], ms: dict, table: readback.WheelTable, stream: list[int], lengths_all: list[int], setting: sources.Sources) -> control.Verdict:
     print("\n" + "=" * 110 + "\nSTEP 2: THE INVERSE (e alone)")
-    hands = {h: hand_pages(manuscript_tokens(h)["e"]) for h in HANDS}
+    hands = {h: hand_pages(manuscript_tokens(h, setting)["e"]) for h in HANDS}
     for h, (pages, xs) in hands.items():
         print(f"  hand {h}: {len(pages)} pages with >= {MIN_STEP2_E} e tokens, excess sd {xs.std(ddof=1):.3f}")
-    plant_rng = random.Random(SEED + 7)
-    chosen = gate if len(gate) <= PLANT_MACHINES else plant_rng.sample(gate, PLANT_MACHINES)
-    sizes = hand_sizes(manuscript_tokens("3")["e"], hands["3"][0])
+    chosen = gate if len(gate) <= PLANT_MACHINES else run.stream("plant machines").sample(gate, PLANT_MACHINES)
+    sizes = hand_sizes(manuscript_tokens("3", setting)["e"], hands["3"][0])
     for r in chosen:
         for rep in range(PLANT_REPLICATES):
+            plant_rng = run.stream("plant", r["writer"].describe(), rep)
             walk = walk_of(len(sizes), plant_rng)
             xs = plant_pages(r["writer"], table, walk, sizes, stream, lengths_all, plant_rng)
             run.candidate("plant walk", f"{r['writer'].describe()} #{rep}", (xs, r["mu"], walk))
@@ -449,7 +513,8 @@ def step2(run: control.Control, gate: list[dict], ms: dict, table: readback.Whee
         print(f"  plants of {r['writer'].describe()} done", file=sys.stderr)
 
     for h, (pages, xs) in hands.items():
-        zs = [step_measure((xs, r["mu"], None), run.side_rng)["z"] for r in gate]
+        gate_rng = run.stream("gate", h)
+        zs = [step_measure((xs, r["mu"], None), gate_rng)["z"] for r in gate]
         print(f"  hand {h}: z over the {len(gate)} gate machines median {statistics.median(zs):+.2f} [{min(zs):+.2f} {max(zs):+.2f}]")
         best = gate[int(np.argmax(zs))]
         print(f"    settings of the machine with the largest z ({best['writer'].describe()}), page:sigma")
@@ -459,13 +524,16 @@ def step2(run: control.Control, gate: list[dict], ms: dict, table: readback.Whee
         run.manuscript(f"hand {h}", (xs, median["mu"], None))
 
     print("\n  (b) f66r: the setting of every sign group from its e excess against the sign's place (descriptive)")
-    f66 = [f66r_step(r["mu"], table, run.side_rng) for r in gate]
+    f66_rng = run.stream("f66r")
+    f66 = [f66r_step(r["mu"], table, f66_rng, setting) for r in gate]
     zs = [row["z"] for row in f66 if not math.isnan(row["z"])]
     if zs:
         print(f"    {f66[0]['signs']} signs with >= {fce.MIN_LINES} lines; z over the gate machines median {statistics.median(zs):+.2f} [{min(zs):+.2f} {max(zs):+.2f}]")
     else:
         print("    fewer than 3 signs on the row with enough lines")
-    print(run.report())
+    verdict = run.verdict()
+    print(run.report(verdict))
+    return verdict
 
 
 if __name__ == "__main__":

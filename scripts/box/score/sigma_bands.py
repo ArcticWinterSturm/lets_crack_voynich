@@ -43,8 +43,13 @@ def canonical_length(word) -> int:
     return len(min(word.readings(), key=lambda r: (len(r), r)))
 
 
-def hand_lengths() -> list[int]:
-    return [canonical_length(w) for h in HANDS for page in sources.pages(hands=h) for para in page.paragraphs for line in para for w in line if "?" not in w.written]
+def hand_lengths(setting: sources.Sources | None = None) -> list[int]:
+    """The canonical lengths of the words of hands 1 to 3; setting = the battery's sources (None: sources.pages as always)."""
+    return [canonical_length(w) for h in HANDS for page in hand_text(h, setting) for para in page.paragraphs for line in para for w in line if "?" not in w.written]
+
+
+def hand_text(hand: str, setting: sources.Sources | None) -> sources.Text:
+    return sources.pages(hands=hand) if setting is None else setting.pages(hands=hand)
 
 
 def e_value(written: str) -> tuple[object, int]:
@@ -91,8 +96,8 @@ def grid_sigmas(pages: dict[object, list[str]]) -> dict[str, float]:
     return {"e": sigma_of(e_tok, MIN_PAGE_E), "e raw": sigma_of(e_raw, MIN_PAGE_E), "i": sigma_of(i_tok, MIN_PAGE_I), "i raw": sigma_of(i_all, MIN_PAGE_E)}
 
 
-def manuscript_tokens(hand: str) -> dict[str, list]:
-    text = sources.pages(hands=hand)
+def manuscript_tokens(hand: str, setting: sources.Sources | None = None) -> dict[str, list]:
+    text = hand_text(hand, setting)
     e = e_words.tokens_all(e_words.words_of(text))
     i = i_tokens.tokens_of(text)
     raw_i = [Token(w.page, 0, i_raw(w.written)) for page in text for para in page.paragraphs for line in para for w in line if "?" not in w.written]
