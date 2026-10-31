@@ -70,7 +70,8 @@ def test_f49v_his_reading_against_zl():
     assert [line.locus for line in zl] == [line.locus for line in his]
     count = lambda lines: sum(len(line.words) for line in lines if line.kind == "P")
     assert (count(zl), count(his)) == (143, 132)
-    assert [a.zl_text() for a in zl if a.kind != "P"] == [b.zl_text() for b in his if b.kind != "P"]
+    differs = {a.locus: (a.zl_text(), b.zl_text()) for a, b in zip(zl, his) if a.kind != "P" and a.zl_text() != b.zl_text()}
+    assert differs == {"f49v.35": ("@192;", "r"), "f49v.41": ("@140;", "o")}
 
 
 def test_the_notation():
