@@ -3920,3 +3920,12 @@ sekce = "N"
 stazeno = true
 fakt = "„Skóre s3: rukopis s18 diff medián +0,006, p90 +0,064, max +0,108; nula s6 zisk −0,038 ± 0,108; kontroly F 0,7 až 0,85 rank 1“ (I141 ve znění s3, 20. 10.)"
 proc = "nula s3 plnila buňky od té s největším deficitem a nedržela jejich obsazení (nejvyšší outlier: 2 225 kusů ve 3 buňkách místo 16, nula 3,90 bitu, falešný zisk +0,30); zisky s3 neplatí, platí počty zapsaných kusů, pokrytí a písmena programu; přeměřeno skórem s3b (I141)"
+
+[[fakt]]
+kod = "I249"
+stav = "✖"
+sekce = "I"
+fakt = "[Podobní sousedé v řádku nejsou totéž slovo pod kolem pootočeným o pevný krok](../data/results/2026-10-31_neighbour_swap_steps/README.md): záměny jednotek mezi nimi nesedí na jeden posun po řadě f57v, sousedé jsou po řadě dokonce méně koherentní než podobné nesousední dvojice téže stránky. Podobnost sousedů je věc řádku (opis s obměnou, nastavení držené řádkem), ne kroku mezi slovy."
+cisla = "koherence κ (podíl nejčastějšího posunu na řadě f57v minus průměr na 200 přeházených řadách) 0,028 proti 0,046 v nule podobných nesousedů stránky, z −2,12 (soli −1,41 až −2,05; rs_hook −2,03, bench=unit −2,61, ZL −2,17); nejčastější posun +4 s podílem 0,165 proti 0,188; t → k 71 proti 88,6; podobných sousedů 1 899 proti 1 609 pod seam_shuffle (z +10,1), ale 1 849 po zamíchání v řádku (z +1,7)"
+kontrola = "plant POS (soused = totéž slovo, 1–2 jednotky posunuté o +4, písařské chyby 4 %, 204 dvojic) posun 4, z κ +11,4 (soli +10,5 až +13,0; čtvrtinová síla +4,9), NEG (náhodná záměna, Timm) z κ −1,93; obě s rezervou; nula = podobné nesousední dvojice téže stránky se švem; κ a pravidlo verdiktu stanoveny po prvním pohledu na rukopis starou mírou (zapsáno ve výpisu), rukopis jde na opačnou stranu; podnět RemoteFox 31. 10. („za t je prostě k slovo v jiném tvaru, ale divně podobné“); `scripts/analysis/slovo/neighbour_swap_steps.py`, `data/results/2026-10-31_neighbour_swap_steps/`"
+

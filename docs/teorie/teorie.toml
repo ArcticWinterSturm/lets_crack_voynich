@@ -939,3 +939,15 @@ osa = "A, D"
 remotefox = "28. 10.: „tak tohle určitě do todo na ověření“ (k výkladu jeho čtení paprsků nápisů, `remotefox/remotefox_analyza_kola.md`, „Čáry ze středu skrz nápisy“)."
 agent = "Výklad paprsků jako skoků a předpověď „cíl se chová jako `q`“ jsou controllera; skupiny podle začátku kanonického čtení, `so` a `dk` rozšířené na první dvě jednotky cíle (agentka)."
 poznamka = "Souvisí `postup_napisy_stredu`, `q_jen_z_qokar`; `q` zůstává kotvou výběru kusu, ne posunem stavu pro další slovo."
+
+[[teorie]]
+id = "soused_pootocene_kolo"
+text = "Podobní sousedé v řádku (`okar otar`, `otedy qokedy`) jsou tentýž kus otevřeného textu pod kolem pootočeným o pevný krok; záměna `t`↔`k` = krok 4 po řadě."
+kdo = "oba"
+stav = "zkouseno"
+verdikt = "ne (I249): záměny nesedí na pevný krok po řadě, κ pod nulou; podobnost sousedů drží řádek"
+fakta = "I249"
+osa = "I"
+remotefox = "31. 10.: „když je nějaké slovo ala otchedy tak za tím je qokchdy, jakože za t je prostě k slovo v jiném tvaru, ale divně podobné“; „neříkám že vždy, ale jako jen tak okem mám pocit že to vidím nějak moc často“."
+agent = "Výklad jako pootočení kola mezi slovy a test přes posuny po řadě doplnila controllerka; míru κ a nuly agentka."
+
