@@ -57,6 +57,7 @@ import canon_alphabet as canon
 import f57v_reading as reading
 import matplotlib.pyplot as plt
 from pathlib import Path
+from box.control import streams
 from matplotlib.colors import LinearSegmentedColormap
 from box import result
 from box import sources
@@ -113,7 +114,7 @@ def main() -> None:
             print(f"\n##### stack {stack}")
             for hands in HANDS:
                 text = seam_text(setting, stack, hands, reader)
-                tables = {name: text.table(name, deals, random.Random(SEED)) for name in TABLE_NAMES}
+                tables = {name: text.table(name, deals, random.Random(streams.salted_seed(SEED))) for name in TABLE_NAMES}
                 results[stack, hands] = (text, tables)
                 print(f"  hands {hands:3}: {text.pairs:6.0f} pairs;  " + ";  ".join(f"{name} {t.bits:.3f} bits, null {t.null_bits:.3f}, above {t.bits - t.null_bits:.3f}" for name, t in tables.items()))
                 if stack != FIGURE_STACK:
@@ -165,7 +166,7 @@ def seam_text(setting: sources.Sources, stack: str, hands: str, reader: Reader) 
 
 def seam_tables(setting: sources.Sources, hands: str, reader: Reader) -> tuple[Text, dict[str, Table]]:
     text = seam_text(setting, FIGURE_STACK, hands, reader)
-    return text, {name: text.table(name, DEALS, random.Random(SEED)) for name in TABLE_NAMES}
+    return text, {name: text.table(name, DEALS, random.Random(streams.salted_seed(SEED))) for name in TABLE_NAMES}
 
 
 def print_tables(found: tuple[Text, dict[str, Table]], hands: str, hook: bool) -> None:

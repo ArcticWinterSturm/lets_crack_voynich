@@ -75,7 +75,7 @@ Checks   written before the run, printed with the result: the base must show the
          page shuffle must keep the base's page colour and the null must lose it (else the shuffle is wrong).
 Fit      a candidate fits a measure when the range of its texts (min to max) overlaps the range of hands 1 to 3.
 
-Draws    one random stream per unit (a hand, a period text; box.result.draws).
+Draws    one random stream per unit (a hand, a period text; box.control.streams).
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/sev/word_order_operations.py [--transcription zl] [--alphabet rs_hook] > word_order_operations_run.txt
@@ -97,7 +97,7 @@ from box import sources
 from pathlib import Path
 from collections import Counter
 from language_model import WORD
-from box.result.draws import stream
+from box.control import streams
 from box.language.word_order import fmt
 from box.language.word_order import SIZE
 from box.language.word_order import build
@@ -182,7 +182,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Vazba F1 latiny {result.czech(median('0 base', 'F1'))}, po přeházení v řádku {result.czech(median('a line', 'F1'))}, ruce 1 / 2 / 3 {said('F1')}; entropie uvnitř slova latina {result.czech(median('0 base', 'H inside'))}, ruce {said('H inside')}; barva stránky latina {result.czech(median('0 base', 'colour'))}, ruce {said('colour')}.",
         numbers=tuple(numbers),
         null="latina přeházená přes celý text (null text) a ruce přeházené přes ruku, stejný kód",
-        check=result.Check(found["passed"], "C1 latina ukáže vazbu, C2 slovník, jména a přeházený text žádnou, C3 přeházení po stránce drží barvu: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + "."),
+        check=result.Check(found["passed"], "C1 latina ukáže vazbu, C2 slovník, jména a přeházený text žádnou, C3 přeházení po stránce drží barvu: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + ".", bounds=found["bounds"]),
         verdict="popis" if found["passed"] else "kontrola neprošla",
         facts=("I200",),
         reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky",
@@ -209,15 +209,15 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
     pooled = cv.Lines("hands 1-3", [line for h in hands.values() for line in h.lines], [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = BookWords.of(pooled, stream(SEED, "book"))
+    book = BookWords.of(pooled, streams.rng(SEED, "book"))
     shape = hands["hand 2"]
     print(f"\nshape of the plants: hand 2, {len(shape.lines)} lines, {len(set(shape.paragraphs))} paragraphs, {len(set(shape.pages))} pages; substitution targets: " + " ".join(cu.show((u,)) for u in units))
 
     print("\n" + "=" * 110 + "\nMANUSCRIPT (same code)")
     manuscript: dict[str, dict[str, float]] = {}
     for name, text in hands.items():
-        manuscript[name] = measure_text(text, stream(SEED, name))
-        rng = stream(SEED, name, "shuffled")
+        manuscript[name] = measure_text(text, streams.rng(SEED, name))
+        rng = streams.rng(SEED, name, "shuffled")
         manuscript[f"{name}, shuffled across the hand"] = measure_text(shuffled_across(text, rng), rng)
     print_rows(manuscript)
     print(f"  [{time.time() - started:.0f} s]")
@@ -229,7 +229,7 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
         results[group] = {c: [] for c in CANDIDATES}
         print("\n" + "=" * 110 + f"\n{group.upper()}: {len(paths)} texts")
         for k, path in enumerate(paths, 1):
-            rng = stream(SEED, path.stem)
+            rng = streams.rng(SEED, path.stem)
             words = [w.lower() for w in cus.read_words(path, cv.READ_LIMIT)]
             ciphers = {"text": Cipher.of([tuple(w) for w in words], seam, units, rng), "names": Cipher.of(names, seam, units, rng)}
             for candidate in CANDIDATES:
@@ -240,12 +240,12 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
         print(f"  [{time.time() - started:.0f} s]")
 
     print("\n" + "=" * 110 + "\nCHECKS (Latin)")
-    checks = report_checks(results["latin"], manuscript)
+    checks, bounds = report_checks(results["latin"], manuscript)
     print("\n" + "=" * 110 + "\nFIT: the range of the texts (min - max) overlaps the range of hands 1 to 3")
     for group in results:
         report_fit(group, results[group], manuscript)
     print(f"\n[done in {time.time() - started:.0f} s]")
-    return {"hands": manuscript, "latin": results["latin"], "checks": checks, "passed": all(checks.values()), "banner": banner}
+    return {"hands": manuscript, "latin": results["latin"], "checks": checks, "passed": all(checks.values()), "bounds": bounds, "banner": banner}
 
 
 def parse_args() -> argparse.Namespace:
@@ -274,7 +274,7 @@ def print_rows(rows: dict[str, dict[str, float]]) -> None:
         print()
 
 
-def report_checks(latin: dict[str, list[dict[str, float]]], manuscript: dict[str, dict[str, float]]) -> dict[str, bool]:
+def report_checks(latin: dict[str, list[dict[str, float]]], manuscript: dict[str, dict[str, float]]) -> tuple[dict[str, bool], tuple[result.Bound, ...]]:
     def median(candidate: str, m: str) -> float:
         return float(np.nanmedian([r[m] for r in latin[candidate]]))
 
@@ -283,10 +283,17 @@ def report_checks(latin: dict[str, list[dict[str, float]]], manuscript: dict[str
     c1 = median("0 base", "F1") >= 0.05 and median("0 base", "g1") >= 0.05 and lowest > top_hand
     print(f"  C1 base shows the link: median F1 {median('0 base', 'F1'):.3f}, g1 {median('0 base', 'g1'):.3f}; lowest Latin F1 {lowest:.3f} against the highest hand {top_hand:.3f}  -> {'pass' if c1 else 'FAIL'}")
     checks = {"C1": c1}
+    texts = lambda candidate, m: [r[m] for r in latin[candidate]]  # noqa: E731
+    bounds = [
+        result.bound("C1 F1", texts("0 base", "F1"), ">= 0.05", label="C1 latina, medián F1"),
+        result.bound("C1 g1", texts("0 base", "g1"), ">= 0.05", label="C1 latina, medián g1"),
+        result.bound("C1 lowest", texts("0 base", "F1"), f"> {top_hand}", label="C1 nejnižší F1 latiny nad nejvyšší rukou", summary="every"),
+    ]
     for candidate in ("d dictionary", "d names", "null text"):
         f1, g1 = median(candidate, "F1"), median(candidate, "g1")
         ok = abs(f1) <= 0.01 and abs(g1) <= 0.01
         checks[f"C2 {candidate}"] = ok
+        bounds += [result.bound(f"C2 {candidate} {m}", texts(candidate, m), "<= 0.01", label=f"C2 {candidate}, |medián {m}|", absolute=True) for m in ("F1", "g1")]
         print(f"  C2 {candidate:13} no link: median F1 {f1:+.4f}, g1 {g1:+.4f}  -> {'pass' if ok else 'FAIL'}")
     base, page, null = median("0 base", "colour"), median("a page", "colour"), median("null text", "colour")
     if base < 0.01:
@@ -294,11 +301,15 @@ def report_checks(latin: dict[str, list[dict[str, float]]], manuscript: dict[str
     else:
         ok = page >= 0.5 * base and null <= 0.5 * base
         checks["C3"] = ok
+        bounds += [
+            result.bound("C3 page", [x / base for x in texts("a page", "colour")], ">= 0.5", label="C3 barva po přeházení po stránce / barva latiny"),
+            result.bound("C3 null", [x / base for x in texts("null text", "colour")], "<= 0.5", label="C3 barva přeházeného textu / barva latiny"),
+        ]
         print(f"  C3 page colour: base {base:.4f}, a page {page:.4f}, null text {null:.4f}  -> {'pass' if ok else 'FAIL'}")
     for hand in cu.HANDS:
         row = manuscript[f"hand {hand}, shuffled across the hand"]
         print(f"  hand {hand} shuffled across the hand: F1 {row['F1']:+.4f}, g1 {row['g1']:+.4f}, colour {row['colour']:+.4f}, seam {row['seam']:+.4f}")
-    return checks
+    return checks, tuple(bounds)
 
 
 if __name__ == "__main__":

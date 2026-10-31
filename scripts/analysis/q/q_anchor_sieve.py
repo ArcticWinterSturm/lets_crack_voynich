@@ -296,7 +296,7 @@ def summary(name: str, classes: list[Klass]) -> str:
 
 
 def writers(args: argparse.Namespace) -> None:
-    rng = random.Random(SEED)
+    rng = random.Random(streams.salted_seed(SEED))
     table = readback.WheelTable.real()
     wheel = machine_spaces.Wheel(table)
     words, with_q, hands, first = q_share()
@@ -706,14 +706,14 @@ def true_setting_kept(sieve: Sieve, kin: int, lines: list[list[tuple]], beaks: l
 
 
 def kinematic(args: argparse.Namespace) -> None:
-    passed, _, _, _ = measure_kinematic(sources.using(), args.probe)
+    passed, _, _, _, _ = measure_kinematic(sources.using(), args.probe)
     if not passed:
         sys.exit(1)
 
 
 def run(setting: sources.Sources) -> result.Result:
     """The battery: step 2; per text at L1 the classes that keep a line start on every q line, the largest z."""
-    passed, rows, classes, banner = measure_kinematic(setting, False)
+    passed, rows, classes, banner, bounds = measure_kinematic(setting, False)
     passed = bool(passed)
     numbers = []
     if passed:
@@ -733,14 +733,14 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=(f"Z {classes} tříd přežije každý q-řádek ruky 1 / 2 / 3 (úroveň L1: kus s `q` leží ve slově na jeho `q`) {hands}; ostatní texty v číslech." if passed else "Kontrola neprošla, rukopis se neměřil."),
         numbers=tuple(numbers),
         null=f"slova každého řádku zamíchaná ({NULL_DRAWS} losů)",
-        check=result.Check(passed, "zasazené texty (lidský program s krokem +1 a +17 na slovo, stroj vlny 2) musí na L1 udržet pravé B na ≥ 95 % q-řádků a pravá třída umřít nejvýš na 5 %; +17 navíc z ≥ 3 proti nule" + (", prošla." if passed else ", neprošla.")),
+        check=result.Check(passed, "zasazené texty (lidský program s krokem +1 a +17 na slovo, stroj vlny 2) musí na L1 udržet pravé B na ≥ 95 % q-řádků a pravá třída umřít nejvýš na 5 %; +17 navíc z ≥ 3 proti nule" + (", prošla." if passed else ", neprošla."), bounds=bounds),
         verdict="popis" if passed else "kontrola neprošla",
         reads="všechna čtení slov v abecedě běhu, řádky textu po rukou a pět dlouhých stránek; kolo přes geo_readback a wheel_vm",
         banner=banner,
     )
 
 
-def measure_kinematic(setting: sources.Sources, probe: bool) -> tuple[bool, dict, int, str]:
+def measure_kinematic(setting: sources.Sources, probe: bool) -> tuple[bool, dict, int, str, tuple[result.Bound, ...]]:
     """Step 2: the plants (the control), then the manuscript; whether the control passed, the rows per (text, level), the classes, the banner."""
     table = readback.WheelTable.real()
     wheel = machine_spaces.Wheel(table)
@@ -758,9 +758,9 @@ def measure_kinematic(setting: sources.Sources, probe: bool) -> tuple[bool, dict
     plants = {}
     for k, (name, step, foreign) in enumerate(PLANTS):
         axes = {**PLANT_AXES, "step": step}
-        plants[name] = (*human_plant(world, shape, axes, random.Random(SEED + k), foreign), kin_of_axes(kins, axes))
+        plants[name] = (*human_plant(world, shape, axes, random.Random(streams.salted_seed(SEED + k)), foreign), kin_of_axes(kins, axes))
     w2_kin = next(a for a, k in enumerate(kins) if k.family == "wave 2" and k.signature == wave2_kin(wheel, PLANT_W2, 0).signature)
-    plants["plantW2"] = (*wave2_plant(world, wheel, shape, PLANT_W2, random.Random(SEED + 7), 0.0), w2_kin)
+    plants["plantW2"] = (*wave2_plant(world, wheel, shape, PLANT_W2, random.Random(streams.salted_seed(SEED + 7)), 0.0), w2_kin)
     draws = 5 if probe else NULL_DRAWS
     units = (0 if probe else sum(len(v) for v in texts.values()) * 2 * (1 + draws)) + len(plants) * 2 * PLANT_LINES * (1 + draws)
     progress = report.Progress(report.job_name(), total=units, part="sieve", unit="line")
@@ -776,6 +776,7 @@ def measure_kinematic(setting: sources.Sources, probe: bool) -> tuple[bool, dict
     print("  pointer driven by the cipher word's last unit; its true class keeps its line start on >= 95 % of q lines at L1.")
     print()
     passed = True
+    bounds: list[result.Bound] = []
     for name, (lines, beaks, made, kin) in plants.items():
         for level in (0, 1):
             real = sieve_lines(sieve, lines, level, progress, name)
@@ -792,10 +793,11 @@ def measure_kinematic(setting: sources.Sources, probe: bool) -> tuple[bool, dict
             if level == 1 and not name.endswith("F"):
                 ok = kept >= 0.95 * total and real.dead[kin] <= TOLERANCE * real.q_lines and (name != "plant17" or z >= 3)
                 passed &= ok
+                bounds += control_bounds(name, kept, total, int(real.dead[kin]), real.q_lines, z)
     print(f"check (plant1, plant17, plantW2 at L1): {'pass' if passed else 'FAIL'}")
     if probe or not passed:
         progress.finish()
-        return passed, {}, len(kins), banner
+        return passed, {}, len(kins), banner, tuple(bounds)
     print()
     print("Manuscript (box.sources; his readings where he read the page, ZL elsewhere; every reading of a word):")
     print("  per text and level: q lines; classes surviving every q line strictly / within 5 %; machines (programs) so; among the")
@@ -849,7 +851,18 @@ def measure_kinematic(setting: sources.Sources, probe: bool) -> tuple[bool, dict
                     pieces[" ".join(piece)] += 1
         print("  q pieces the strict survivors can write (class x pointer settings): " + ", ".join(f"{k} {v}" for k, v in pieces.most_common()))
     progress.finish()
-    return passed, rows, len(kins), banner
+    return passed, rows, len(kins), banner, tuple(bounds)
+
+
+def control_bounds(name: str, kept: int, total: int, dead: int, q_lines: int, z: float) -> list[result.Bound]:
+    """The deciding numbers of one plant at L1: true B kept on >= 95 % of q lines, the true class dead on <= 5 %, plant17 z >= 3."""
+    out = [
+        result.bound(f"{name} kept", kept / max(total, 1), ">= 0.95", label=f"{name}: podíl q-řádků s pravým B", sigma=result.share_sigma(kept / max(total, 1), max(total, 1))),
+        result.bound(f"{name} dead", dead / max(q_lines, 1), f"<= {TOLERANCE}", label=f"{name}: podíl q-řádků, kde pravá třída umřela", sigma=result.share_sigma(dead / max(q_lines, 1), max(q_lines, 1))),
+    ]
+    if name == "plant17":
+        out.append(result.bound(f"{name} z", z, ">= 3", label=f"{name}: z proti nule", z=True))
+    return out
 
 
 def main() -> None:

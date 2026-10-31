@@ -64,6 +64,7 @@ from box.wheel import BACK
 from box.wheel import FRONT
 from box.sources import f66r
 from box.sources import wheel
+from box.control import streams
 from box.wheel.disc import cuts_on_ring
 from box.wheel.device_letters import fold
 from analysis.f66r import qline_moves as qm
@@ -152,7 +153,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Model polohy znaku na řadě (δ = ±(místo − místo `y`) + 17k) proti znakům permutovaným mezi řádky: z {said} (rozložení 12|34 / 1|234 / 123|4; 12|34 verdikt); nejlepší společné otočení řádků s `y` {int(numbers[-1].value)}.",
         numbers=tuple(numbers),
         null=f"znaky permutované mezi 32 řádky ({PERMUTATIONS} losů), týž kód",
-        check=result.Check(passed, f"zasazená latina s otočením podle znaku má mít z ≥ 3 v ≥ 90 % ({sum(float(r.values['z']) >= 3 for r in plants)} z {len(plants)}, medián z {result.czech(plant_z)}), otočení losované znovu na řádek nejvýš v 10 % ({sum(float(r.values['z']) >= 3 for r in negatives)} z {len(negatives)})" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "medián z zasazeného textu"),)),
+        check=result.Check(passed, f"zasazená latina s otočením podle znaku má mít z ≥ 3 v ≥ 90 % ({sum(float(r.values['z']) >= 3 for r in plants)} z {len(plants)}, medián z {result.czech(plant_z)}), otočení losované znovu na řádek nejvýš v 10 % ({sum(float(r.values['z']) >= 3 for r in negatives)} z {len(negatives)})" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "medián z zasazeného textu"),), bounds=result.control_bounds(control_run)),
         verdict=result.from_control(verdict.word),
         facts=("I245",),
         reads="jeho přepis f66r z papíru po blocích se znakem u řádku (i pod ZL), všechna čtení slov v abecedě běhu; gramatika nit + skok 2 z qline_moves",
@@ -391,7 +392,7 @@ def plant_lines(k: int, negative: bool) -> list:
     """
     lines, signs = STATE["lines"], STATE["signs"]
     real = STATE["boards"][0]
-    rng = random.Random(SEED + (5000 if negative else 100) + k)
+    rng = random.Random(streams.salted_seed(SEED + (5000 if negative else 100) + k))
     for s in set(signs):
         PLACES.setdefault(s, row_places(s))
     if negative:
@@ -421,7 +422,7 @@ def plant_lines(k: int, negative: bool) -> list:
         return truth.letters
 
     shape = control.Written("f66r", [[w.readings[0] for w in line] for line in lines], [str(j) for j in range(len(lines))], [str(j) for j in range(len(lines))])
-    book = control.Book.of(STATE["hands"], random.Random(SEED + 1))
+    book = control.Book.of(STATE["hands"], random.Random(streams.salted_seed(SEED + 1)))
     written = control.write(plain, control.lay_out(len(plain), shape), encode, control.Cipher.of(plain, book, rng), book, PLANT_SPEC, rng)
     return [[qm.WordForm("".join(u), "plant", u[0] == "q", (tuple(u),)) for u in units] for units in written.lines]
 

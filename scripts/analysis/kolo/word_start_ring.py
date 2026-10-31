@@ -98,7 +98,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Podíl slov, jejichž začátek je začátkem položky prstence 1, minus totéž pro prstence 3 a 4: {values} (ruce 1 / 2 / 3, `q` jako značka; z {zs} proti prstencům rozdaným náhodně); se začátky braných zevnitř položek {inside}.",
         numbers=tuple(numbers),
         null=f"položky rozdané mezi prstence 1, 3, 4 při stejných počtech ({DRAWS} losů)",
-        check=result.Check(passed, f"ruka 2 s 30 % slov se začátkem položky prstence 1 má vyjít se z ≥ 3 (z {result.czech(plant_z)})" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "z zasazeného textu"),)),
+        check=result.Check(passed, f"ruka 2 s 30 % slov se začátkem položky prstence 1 má vyjít se z ≥ 3 (z {result.czech(plant_z)})" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "z zasazeného textu"),), bounds=result.control_bounds(control_run)),
         verdict=result.from_control(verdict.word),
         reads="jednotky abecedy kola se všemi čteními (prvních 64 čtení začátku), text odstavců po rukou; kolo f57v jeho čtením",
         banner=banner,

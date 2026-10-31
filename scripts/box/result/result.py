@@ -15,7 +15,14 @@ import statistics
 import dataclasses
 from dataclasses import dataclass
 
-VERDICTS = ("platí", "ne", "slabé", "zčásti", "nerozhodnuto", "popis", "kontrola neprošla", "spadla")
+from box.result.margin import Bound
+from box.result.margin import MARGIN
+
+BORDERLINE = "hraniční"
+UNREPEATED = "hraniční (neopakováno)"
+VERDICTS = ("platí", "ne", "slabé", "zčásti", "nerozhodnuto", "popis", "kontrola neprošla", BORDERLINE, UNREPEATED, "spadla")
+STANDINGS = ("", "s rezervou", BORDERLINE, UNREPEATED, "na hranici, neprošla", "bez rozhodujícího čísla")
+REPEATS = 5
 CONTROL_VERDICTS = {
     "holds": "platí",
     "no": "ne",
@@ -48,12 +55,57 @@ class Number:
 class Check:
     """
     The control of the analysis. passed is None when the analysis has none (a description: its numbers stand
-    against the null only); what says in Czech what the control was and what it gave.
+    against the null only); what says in Czech what the control was and what it gave. bounds: the deciding numbers
+    against their thresholds (box.result.margin; with one group passed exactly when every one holds, with several
+    the analysis says how the groups make passed); the analysis gives them.
+    The battery fills the rest: repeats and repeat_margins (passed and the margin in each of the REPEATS draws of
+    other salts, when the control was near its threshold) and standing (STANDINGS, the borderline rule).
     """
 
     passed: bool | None
     what: str
     numbers: tuple[Number, ...] = ()
+    bounds: tuple[Bound, ...] = ()
+    repeats: tuple[bool, ...] = ()
+    repeat_margins: tuple[float, ...] = ()
+    standing: str = ""
+
+    def __post_init__(self) -> None:
+        if self.standing not in STANDINGS:
+            raise ValueError(f"standing {self.standing!r} is not one of {STANDINGS}")
+        if len(self.groups()) == 1 and self.passed is not None and all(b.holds() for b in self.bounds) != self.passed:
+            said = ", ".join(f"{b.name} {b.value:.4g} {b.op} {b.threshold:g}" for b in self.bounds)
+            raise ValueError(f"the check says passed={self.passed} but its bounds say otherwise: {said}")
+
+    def groups(self) -> dict[str, list[Bound]]:
+        out: dict[str, list[Bound]] = {}
+        for found in self.bounds:
+            out.setdefault(found.group, []).append(found)
+        return out
+
+    def margin(self) -> float:
+        """
+        The margin of the group nearest to its threshold, in sigma (NaN without bounds): a group's margin is its
+        nearest bound's signed distance (positive: the group passes).
+        """
+        margins = [min(b.distance() for b in group) for group in self.groups().values()]
+        return min(margins, key=abs, default=math.nan)
+
+    def nearest(self) -> Bound:
+        """
+        The bound that stands on the margin.
+
+        Raises:
+            ValueError: A check without bounds.
+        """
+        if not self.bounds:
+            raise ValueError("a check without bounds has no nearest bound")
+        group = min(self.groups().values(), key=lambda bounds: abs(min(b.distance() for b in bounds)))
+        return min(group, key=lambda b: b.distance())
+
+    def near(self) -> bool:
+        """Whether the control is near its threshold: it has bounds and its margin is under MARGIN either way."""
+        return bool(self.bounds) and abs(self.margin()) < MARGIN
 
 
 @dataclass(frozen=True, slots=True)
@@ -82,6 +134,7 @@ class Result:
     started: str = ""
     seconds: float = 0.0
     log: str = ""
+    analysis_verdict: str = ""
 
     def __post_init__(self) -> None:
         if self.verdict not in VERDICTS:
@@ -109,7 +162,11 @@ class Result:
         values["numbers"] = tuple(Number(**number) for number in values.get("numbers", ()))
         check = dict(values["check"])
         check.setdefault("passed", None)
+        check.pop("margin", None)
         check["numbers"] = tuple(Number(**number) for number in check.get("numbers", ()))
+        check["bounds"] = tuple(Bound(**found) for found in check.get("bounds", ()))
+        check["repeats"] = tuple(check.get("repeats", ()))
+        check["repeat_margins"] = tuple(check.get("repeat_margins", ()))
         values["check"] = Check(**check)
         values["facts"] = tuple(values.get("facts", ()))
         return cls(**values)
@@ -178,3 +235,35 @@ def row_value(run, name: str, key: str) -> float:
     if not values:
         raise KeyError(f"{run.name}: no row {name!r}")
     return statistics.median(values)
+
+
+def borderline(found: Result, repeats: list[Result] | None) -> Result:
+    """
+    The battery's rule for a control near its threshold (RemoteFox 30 Oct 2026: a control holds only when it passes
+    with a margin or in the majority of several independent draws; a borderline result is marked so, not as a fact).
+    With a margin (or no control, or a crash) the verdict stays. Near the threshold: repeats are the same analysis in
+    the draws of salts 1 to REPEATS; passed in their majority -> "hraniční", else "kontrola neprošla"; repeats None
+    (a heavy analysis, not repeated) -> "hraniční (neopakováno)". analysis_verdict keeps the analysis's own word.
+
+    Raises:
+        ValueError: Repeats whose deciding numbers are all the original's (the salt reached no draw of the control).
+    """
+    kept = dataclasses.replace(found, analysis_verdict=found.verdict)
+    check = found.check
+    if found.verdict == "spadla" or check.passed is None:
+        return kept
+    if not check.bounds:
+        return dataclasses.replace(kept, check=dataclasses.replace(check, standing="bez rozhodujícího čísla"))
+    if not check.near():
+        return dataclasses.replace(kept, check=dataclasses.replace(check, standing="s rezervou"))
+    if repeats is None:
+        return dataclasses.replace(kept, verdict=UNREPEATED, check=dataclasses.replace(check, standing=UNREPEATED))
+
+    values = [tuple(b.value for b in again.check.bounds) for again in repeats]
+    if all(v == tuple(b.value for b in check.bounds) for v in values):
+        raise ValueError(f"{found.name}: the {len(repeats)} draws of other salts gave the very numbers of the control: the salt reached none of its draws")
+    passes = tuple(bool(again.check.passed) for again in repeats)
+    majority = sum(passes) * 2 > len(passes)
+    standing = BORDERLINE if majority else "na hranici, neprošla"
+    repeated = dataclasses.replace(check, repeats=passes, repeat_margins=tuple(again.check.margin() for again in repeats), standing=standing)
+    return dataclasses.replace(kept, verdict=BORDERLINE if majority else "kontrola neprošla", check=repeated)

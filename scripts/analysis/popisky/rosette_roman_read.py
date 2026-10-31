@@ -21,6 +21,7 @@ from __future__ import annotations
 import sys
 import random
 import statistics
+from box.control import streams
 from box.plaintext import latin17
 from analysis.popisky import rosette_known_text as kt
 from analysis.popisky import rosette_path_reverse as rp
@@ -77,7 +78,7 @@ def run(setting: sources.Sources) -> result.Result:
 
 def read_map(setting: sources.Sources) -> tuple[list[kt.Label], list[tuple[int, int, int, int, str]], list[tuple[str, list[int]]], str]:
     """The labels, the settings that make ddss{sh}x a numeral, every reading printed; per setting the plaintexts per cut label."""
-    rng = random.Random(SEED)
+    rng = random.Random(streams.salted_seed(SEED))
     wheel = kt.machine(rp.Wheel.load(), 0, True)
     bits = kt.place_bits(wheel)
     text = setting.pages(kind="L")

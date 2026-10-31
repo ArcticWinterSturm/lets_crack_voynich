@@ -57,3 +57,39 @@ def test_the_pilot_analyses_that_read_eva_say_so():
     found = {run_all.name_of(module): module for module in run_all.analyses(None, fast=False)}
     assert not result.alphabet_aware(found["bench_neighbours"]) and not result.alphabet_aware(found["minim_agreement"])
     assert result.alphabet_aware(found["seam_table_canon"])
+
+
+def borderline_module(cost: str) -> types.ModuleType:
+    """A fake analysis whose control stands near its threshold and moves with the salt of the streams."""
+    from box.control import streams
+
+    module = types.ModuleType("analysis.x.edge")
+    module.COST = cost
+
+    def run(setting) -> result.Result:
+        z = 1.5 + streams.rng(26, "random").gauss(0, 0.3)
+        bound = result.bound("K2 random", z, "< 2", z=True)
+        return result.Result("edge", "Hrana", "?", "Věta.", (), "nula", result.Check(bound.holds(), "kontrola", bounds=(bound,)), "platí" if bound.holds() else "kontrola neprošla")
+
+    module.run = run
+    return module
+
+
+class Setting:
+    transcription = "zl"
+    profile = {"name": "canon", "sha": "0" * 64}
+
+    def describe(self) -> str:
+        return "zl, canon"
+
+
+def test_a_light_analysis_near_its_threshold_runs_again_in_five_salts(tmp_path):
+    found = run_all.run_one(borderline_module("light"), Setting(), tmp_path)
+    assert found.check.near() and len(found.check.repeats) == result.REPEATS
+    assert found.verdict in ("hraniční", "kontrola neprošla")
+    assert (tmp_path / f"edge{run_all.DRAWS_LOG}").read_text(encoding="utf-8").count("battery: edge again, salt") == result.REPEATS
+
+
+def test_a_heavy_analysis_near_its_threshold_is_not_run_again(tmp_path):
+    found = run_all.run_one(borderline_module("heavy"), Setting(), tmp_path)
+    assert found.verdict == "hraniční (neopakováno)" and not (tmp_path / f"edge{run_all.DRAWS_LOG}").exists()

@@ -38,7 +38,7 @@ Echo controls (per split)  the core made dependent on the front frame: in DEPEND
 What is merged   nothing.
 Reading  box.sources under the battery's transcription and alphabet (his readings where he made them, ZL elsewhere,
          by default), box.language.word_order.manuscript_hands (MDL reading per type, first 10 000 tokens a hand).
-         Draws: one random stream per unit (a hand and split, a Latin text; box.result.draws).
+         Draws: one random stream per unit (a hand and split, a Latin text; box.control.streams).
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/page_colour_core_echo.py [--transcription zl] [--alphabet rs_hook] > page_colour_core_echo_run.txt
@@ -60,7 +60,7 @@ from box import result
 from box import sources
 from pathlib import Path
 from collections import Counter
-from box.result.draws import stream
+from box.control import streams
 from box.language import word_order
 from box.language import reading_units
 from analysis.stranka import page_colour_slots as pcs
@@ -137,7 +137,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Dělení ramstav: přebytek barvy rámu ruce 1 / 2 / 3 {said_hands(found['frame'])}, jádra {said_hands(found['core'])}; po přeházení jader mezi slovy se stejným předním rámem zůstane z barvy jádra {said_hands(retained)}: {said}.",
         numbers=tuple(numbers),
         null="slova přeházená přes ruku (20 losů) pro barvu; jádra přeházená mezi slovy se stejným předním rámem (4 losy) pro ozvěnu",
-        check=result.Check(passed, "zasazené nastavení v rámu / v jádru latiny se musí ukázat ve své části, rám se závislým jádrem barvu jádra podržet, nastavení jádra ji ztratit: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in checks.items()) + "."),
+        check=result.Check(passed, "zasazené nastavení v rámu / v jádru latiny se musí ukázat ve své části, rám se závislým jádrem barvu jádra podržet, nastavení jádra ji ztratit: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in checks.items()) + ".", bounds=tuple(found_bound for found_bound in found["bounds"] if "units2" not in found_bound.name)),
         verdict=verdict if passed else "kontrola neprošla",
         facts=("I201",),
         reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky",
@@ -164,30 +164,31 @@ def analyse(setting: sources.Sources, stride: int = 1, calibrating: bool = False
     pooled = cv.Lines("hands 1-3", [line for h in hands.values() for line in h.lines], [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = word_order.BookWords.of(pooled, stream(SEED, "book"))
+    book = word_order.BookWords.of(pooled, streams.rng(SEED, "book"))
     shape = hands["hand 2"]
-    hand_mi = {s: {name: front_core_mi(text, s, stream(SEED, "mi", s, name)) for name, text in hands.items()} for s in SPLITS}
+    hand_mi = {s: {name: front_core_mi(text, s, streams.rng(SEED, "mi", s, name)) for name, text in hands.items()} for s in SPLITS}
     for s in SPLITS:
         print(f"MI front-core ({s}, excess normed by the smaller entropy, words with a core): " + "  ".join(f"{n} {v:.3f}" for n, v in hand_mi[s].items()))
     paths = sorted(PERIOD.glob("latin_*.txt"))[::stride]
     if calibrating:
-        calibrate(paths[::5], seam, units, book, shape, hand_mi, stream(SEED, "calibrate"))
+        calibrate(paths[::5], seam, units, book, shape, hand_mi, streams.rng(SEED, "calibrate"))
         return {}
 
     print("\n" + "=" * 110 + "\nMANUSCRIPT: the ramstav split")
     print_split_shape(hands)
-    location, k4 = {}, True
+    location, k4, null_means = {}, True, []
     for s in SPLITS:
         print(f"\n  page colour of the parts, split {s}; the null: the words dealt across the hand ({NULL_DRAWS} draws)")
         print(f"  {'text':10}" + "".join(f"{p:>10}" for p in PARTS))
         for name, text in hands.items():
-            rng = stream(SEED, "location", s, name)
+            rng = streams.rng(SEED, "location", s, name)
             real = parts(text, s, rng)
             draws = [parts(word_order.shuffled_across(text, rng), s, rng) for _ in range(NULL_DRAWS)]
             mean = {p: float(np.mean([d[p] for d in draws])) for p in PARTS}
             sd = {p: float(np.std([d[p] for d in draws], ddof=1)) for p in PARTS}
             ok = all(abs(mean[p]) <= 3 * sd[p] for p in PARTS if math.isfinite(mean[p]))
             k4 &= ok
+            null_means += [abs(mean[p]) / sd[p] if sd[p] else 0.0 if mean[p] == 0 else math.inf for p in PARTS if math.isfinite(mean[p])]
             location[(s, name)] = {p: real[p] - mean[p] for p in PARTS}
             print(f"  {name:10}" + "".join(f"{real[p]:>10.3f}" for p in PARTS) + "   real")
             print(f"  {'':10}" + "".join(f"{mean[p]:>+10.4f}" for p in PARTS) + f"   null mean  (K4' {'pass' if ok else 'FAIL'})")
@@ -197,14 +198,14 @@ def analyse(setting: sources.Sources, stride: int = 1, calibrating: bool = False
 
     print("\n" + "=" * 110 + "\nEXAMPLES (ramstav): front frames, cores and back frames whose share in a line the page explains best (R2 page - null)")
     for name, text in hands.items():
-        print_examples(name, text, stream(SEED, "examples", name))
+        print_examples(name, text, streams.rng(SEED, "examples", name))
 
     print("\n" + "=" * 110 + "\nECHO OF THE FRONT FRAME in the manuscript (cores dealt among the words of the same front frame / start)")
     echoes = {}
     for s in SPLITS:
         print(f"\n  split {s}")
         for name, text in hands.items():
-            echoes[(s, name)] = echo(text, s, stream(SEED, "echo", s, name))
+            echoes[(s, name)] = echo(text, s, streams.rng(SEED, "echo", s, name))
         print_echo({name: echoes[(s, name)] for name in hands})
     print(f"  [{time.time() - started:.0f} s]")
 
@@ -213,7 +214,7 @@ def analyse(setting: sources.Sources, stride: int = 1, calibrating: bool = False
     controls_echo: dict[tuple[str, str], list[dict]] = {}
     mis: dict[tuple[str, str], list[float]] = {}
     for k, path in enumerate(paths, 1):
-        rng = stream(SEED, path.stem)
+        rng = streams.rng(SEED, path.stem)
         base, cipher, frequencies = base_text(path, seam, units, book, shape, rng)
         placed["0 base"].append(parts(base, "ramstav", rng))
         placed["frame plant"].append(parts(plant(base, "ramstav", "frame", cipher, frequencies, rng), "ramstav", rng))
@@ -248,6 +249,15 @@ def analyse(setting: sources.Sources, stride: int = 1, calibrating: bool = False
     where = "frame" if all(frame[h] > 0 > core[h] for h in cu.HANDS) else "core" if all(core[h] > 0 > frame[h] for h in cu.HANDS) else "both"
     print("  location (ramstav, excess over the page null): " + "  ".join(f"hand {h} frame exc {frame[h]:+.4f} core exc {core[h]:+.4f}" for h in cu.HANDS) + f"  -> {where}{'' if k1 and k2 and k3 and k4 else '  (checks failed: no verdict)'}")
     checks = {"K1r": k1, "K2r": k2, "K3r": k3, "K4'": k4}
+    texts = lambda c, p: [r[p] for r in placed[c]]  # noqa: E731
+    bounds = [
+        result.bound("K1r frame", texts("frame plant", "frame exc"), "> 0", label="K1r zasazení do rámu, přebytek rámu"),
+        result.bound("K1r core", texts("frame plant", "core exc"), "< 0", label="K1r zasazení do rámu, přebytek jádra"),
+        result.bound("K2r core", texts("core plant", "core exc"), "> 0", label="K2r zasazení do jádra, přebytek jádra"),
+        result.bound("K2r frame", texts("core plant", "frame exc"), "< 0", label="K2r zasazení do jádra, přebytek rámu"),
+        *(result.bound(f"K3r {p}", texts("0 base", p), "<= 0.03", label=f"K3r latina bez nastavení, barva {p}") for p in ("whole", "frame", "core")),
+        result.bound("K4'", null_means, "<= 3", label="K4' |průměr nuly| v sd nuly, nejhorší ruka a část", summary="every", sigma=1 / math.sqrt(NULL_DRAWS)),
+    ]
     for s in SPLITS:
         retained = lambda c, v: float(np.median([r[v]["retained"] for r in controls_echo[(s, c)]]))  # noqa: E731
         k5 = all(retained("frame + dependent core", v) >= 0.67 for v in VARIANTS)
@@ -255,6 +265,12 @@ def analyse(setting: sources.Sources, stride: int = 1, calibrating: bool = False
         mean_mi = float(np.mean(list(hand_mi[s].values())))
         k8 = all(0.5 * mean_mi <= np.median(mis[(s, c)]) <= 2 * mean_mi for c in ("frame + dependent core", "core plant"))
         checks.update({f"K5 {s}": k5, f"K6 {s}": k6, f"K8 {s}": k8})
+        kept = lambda c, v: [r[v]["retained"] for r in controls_echo[(s, c)]]  # noqa: E731
+        bounds += [result.bound(f"K5 {s} {v}", kept("frame + dependent core", v), ">= 0.67", label=f"K5 rám se závislým jádrem podrží barvu ({s}, {v})") for v in VARIANTS]
+        bounds += [result.bound(f"K6 {s} {v}", kept("core plant", v), "<= 0.33", label=f"K6 nastavení jádra barvu ztratí ({s}, {v})") for v in VARIANTS]
+        for c in ("frame + dependent core", "core plant"):
+            ratios = [m / mean_mi for m in mis[(s, c)]]
+            bounds += [result.bound(f"K8 {s} {c} low", ratios, ">= 0.5", label=f"K8 MI rámu a jádra / rukou ({s}, {c})"), result.bound(f"K8 {s} {c} high", ratios, "<= 2", label=f"K8 MI rámu a jádra / rukou ({s}, {c})")]
         print(f"\n  {s}: K5 frame + dependent core keeps ({' / '.join(f'{retained("frame + dependent core", v):.3f}' for v in VARIANTS)})  -> {verdict_word(k5)};  K6 core plant loses ({' / '.join(f'{retained("core plant", v):.3f}' for v in VARIANTS)})  -> {verdict_word(k6)};  K8 dependence (hands {mean_mi:.3f})  -> {verdict_word(k8)}")
         for name in hands:
             share = echoes[(s, name)]["core"]["retained"]
@@ -262,7 +278,7 @@ def analyse(setting: sources.Sources, stride: int = 1, calibrating: bool = False
             print(f"  {s} {name}: retained {share:.3f} (core+back {echoes[(s, name)]['core+back']['retained']:.3f})  -> {verdict}{'' if k5 and k6 and k8 and k4 else '  (checks failed: no verdict)'}")
     print(f"\n[done in {time.time() - started:.0f} s]")
     retained_core = {h: echoes[("ramstav", f"hand {h}")]["core"]["retained"] for h in cu.HANDS}
-    return {"checks": checks, "frame": frame, "core": core, "retained": retained_core, "banner": banner}
+    return {"checks": checks, "bounds": tuple(bounds), "frame": frame, "core": core, "retained": retained_core, "banner": banner}
 
 
 def parse_args() -> argparse.Namespace:

@@ -75,6 +75,7 @@ import random
 import argparse
 import statistics
 import numpy
+from box.control import streams
 from box.language import word_classes
 from box.language import e_state
 from box.language import link_bound
@@ -716,7 +717,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence="z skoku vazby po sloupnutí (ruce 1 / 2 / 3): " + "; ".join(f"{layer} {zs(layer)}" for layer in LAYERS) + f". Registrované rozhodnutí: první sloupnutá vrstva {peeled or 'žádná'}.",
         numbers=tuple(numbers),
         null=f"slova zamíchaná v řádku ({DRAWS} losů)",
-        check=result.Check(len(failed) < len(LAYERS), f"latina šifrovaná s pevným stavem a oblečená vrstvou musí skok ukázat, zamíchaná písmena, obsah `e`, Timm a zamíchaná slova ne; kontrola neprošla u {', '.join(failed) or 'žádné'} z {len(LAYERS)} vrstev", tuple(result.Number(f"{layer} control", float(not verdicts[layer].failed), "", f"kontrola vrstvy {layer} prošla") for layer in LAYERS)),
+        check=result.Check(len(failed) < len(LAYERS), f"latina šifrovaná s pevným stavem a oblečená vrstvou musí skok ukázat, zamíchaná písmena, obsah `e`, Timm a zamíchaná slova ne; kontrola neprošla u {', '.join(failed) or 'žádné'} z {len(LAYERS)} vrstev", tuple(result.Number(f"{layer} control", float(not verdicts[layer].failed), "", f"kontrola vrstvy {layer} prošla") for layer in LAYERS), bounds=tuple(found for layer, registered in runs.items() for found in result.control_bounds(registered, layer, grouped=True))),
         verdict=result.from_control(word),
         facts=("I226",),
         reads="zapsané EVA hlavní podoby slova, 10 000 tokenů na ruku, vrstva noise (profil abecedy se neuplatní); latina z box.sources.corpora",
@@ -780,7 +781,7 @@ def measure_all(setting: sources.Sources, stride: int) -> tuple[dict, dict, str]
         print(f"  {layer} done [{progress_time(run)}]", file=sys.stderr, flush=True)
     progress.finish()
 
-    side = random.Random(SEED - 1)
+    side = random.Random(streams.salted_seed(SEED - 1))
     print("\nLAYER STRENGTH of the machines against the hands (normed I(count; page | rest of the word), e_state_mark.measure; printed, not a check)")
     for name, hand in hands.items():
         e, i = strength(hand.lines, hand.pages, side)
@@ -826,7 +827,7 @@ def decide(runs: dict, verdicts: dict, hands: dict) -> str:
 
     layer, holding = first
     out.append(f"  first peeled layer: {layer}")
-    rng = random.Random(SEED + 99)
+    rng = random.Random(streams.salted_seed(SEED + 99))
     for name in holding:
         hand = hands[name]
         out.append(f"  {name}: the {PAIRS} strongest pairs (observed, expected, excess) in the wheel's alphabet")

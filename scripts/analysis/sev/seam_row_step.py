@@ -62,7 +62,7 @@ Reading   only in the alphabet of the wheel: box.sources under the battery's tra
           never the merged layer. The piece of writing and the extra sign in front of the line are box.sources
           Word.part and Word.sign. Until 30 Oct 2026 the words came from corpus.tokens() and canon_alphabet with sh
           as s, r or d; under ZL with that alphabet the pieces are the same (tests/test_seam_row_step.py).
-Draws     one numpy generator per unit (a form, hand and plant share; a reading, form and hand; box.result.draws).
+Draws     one numpy generator per unit (a form, hand and plant share; a reading, form and hand; box.control.streams).
 
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/sev/seam_row_step.py [--transcription zl] [--alphabet rs_hook] > seam_row_step_run.txt
 In the battery: run(sources), the direct part only (the verdict of I146); the hidden position is a run of its own.
@@ -89,7 +89,7 @@ import metrics  # noqa: E402
 import canon_alphabet as canon  # noqa: E402
 from box import result  # noqa: E402
 from box import sources  # noqa: E402
-from box.result.draws import generator  # noqa: E402
+from box.control import streams  # noqa: E402
 
 COST = "heavy"
 PLACES = 17
@@ -156,7 +156,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Krok d = 1 nad nulou se švem ({LAST_CUT}) z ruce 1 / 2 / 3 {said}; d = 1 nad (b) i (c) v {len(hits)} podobách a rukou; zasazený krok s F {result.czech(CHECK_F)} nejslabší z {result.czech(edge)}.",
         numbers=tuple(numbers),
         null="slova rozdaná v kusu psaní (a), mezi místy stránky se stejnou poslední jednotkou slova před i vlastní (b, drží šev), mezi místy se stejným místem v kusu (c); 200 losů",
-        check=result.Check(passed, f"zasazený krok +1 v {result.czech(CHECK_F * 100)} % slov musí vyjít nad nulou se švem (z ≥ 3) v každé podobě a ruce (pravidlo baterie z čísel běhu 21. 10.)" + (": prošla." if passed else ": neprošla.")),
+        check=result.Check(passed, f"zasazený krok +1 v {result.czech(CHECK_F * 100)} % slov musí vyjít nad nulou se švem (z ≥ 3) v každé podobě a ruce (pravidlo baterie z čísel běhu 21. 10.)" + (": prošla." if passed else ": neprošla."), bounds=(result.bound("plant z b min", [z for (form, hand, f), z in plants.items() if f == CHECK_F], f">= {FINDING_Z}", label=f"nejslabší z zasazeného kroku (F {result.czech(CHECK_F)}) nad (b) přes podoby a ruce", summary="every", z=True),)),
         verdict=("ne" if not hits else "zčásti") if passed else "kontrola neprošla",
         facts=("I146",),
         reads="jednotky hlavní podoby slova, šest podob korpusu (metrics.STACKS), kusy řádku a znak navíc z box.sources; přímá míra, bez skryté polohy",
@@ -190,7 +190,7 @@ def analyse(setting: sources.Sources, args: argparse.Namespace) -> dict:
     plants = {}
     for (form, hand), pieces in texts.items():
         for f in PLANT_F:
-            rng = generator(args.seed, "plant", form, hand, f)
+            rng = streams.np_rng(args.seed, "plant", form, hand, f)
             planted = table.plant(pieces, f, rng)
             res = direct(table, Slots(planted, table), args.nulls, rng)
             z = res["z"]
@@ -205,7 +205,7 @@ def analyse(setting: sources.Sources, args: argparse.Namespace) -> dict:
         hooked = texts if t is table else {(form, hand): t.pieces(form, hand) for form in args.forms for hand in args.hands}
         say(f"\n== Manuscript (direct, {label}): share of every step d among neighbouring pairs on the row; null mean and z")
         for (form, hand), pieces in hooked.items():
-            res = direct(t, Slots(pieces, t), args.nulls, generator(args.seed, "manuscript", label, form, hand))
+            res = direct(t, Slots(pieces, t), args.nulls, streams.np_rng(args.seed, "manuscript", label, form, hand))
             found[label, form, hand] = res
             print_direct(form, hand, res)
 
@@ -213,13 +213,13 @@ def analyse(setting: sources.Sources, args: argparse.Namespace) -> dict:
         say("   null: the extra signs dealt among the lines of the same page that have one")
         for (form, hand), pieces in hooked.items():
             if "letters" in metrics.STACKS[form]:
-                print_line_start(form, hand, line_start(t, Slots(pieces, t), args.nulls, generator(args.seed, "line start", label, form, hand)))
+                print_line_start(form, hand, line_start(t, Slots(pieces, t), args.nulls, streams.np_rng(args.seed, "line start", label, form, hand)))
 
     if not args.q_strip:
         say(f"\n== Supplement: q stripped (the unit after q is the first unit), form {LAST_CUT}, {table.label()}")
         stripped = Table(Reading(True, args.canonical, args.r_twelve), table.setting)
         for hand in args.hands:
-            print_direct(LAST_CUT, hand, direct(stripped, Slots(stripped.pieces(LAST_CUT, hand), stripped), args.nulls, generator(args.seed, "q stripped", hand)))
+            print_direct(LAST_CUT, hand, direct(stripped, Slots(stripped.pieces(LAST_CUT, hand), stripped), args.nulls, streams.np_rng(args.seed, "q stripped", hand)))
 
     if not args.no_hmm:
         hidden_position(table, args)
@@ -522,7 +522,7 @@ def hidden_position(table: Table, args: argparse.Namespace) -> None:
     for hand in [h for h in args.hands if h != "1" and not args.no_hmm_plant]:
         pieces = table.pieces(LAST_CUT, hand)
         for f in HMM_PLANT_F:
-            rng = generator(args.seed, "hidden plant", hand, f)
+            rng = streams.np_rng(args.seed, "hidden plant", hand, f)
             slots = Slots(table.plant(pieces, f, rng), table)
             gains, eps, nulls = hmm_with_nulls(table, slots, kinds, args.hmm_nulls, rng)
             best = int(np.argmax(gains))
@@ -532,7 +532,7 @@ def hidden_position(table: Table, args: argparse.Namespace) -> None:
     for form in args.hmm_forms:
         for hand in args.hands:
             slots = Slots(table.pieces(form, hand), table)
-            gains, eps, nulls = hmm_with_nulls(table, slots, kinds, args.hmm_nulls, generator(args.seed, "hidden", table.label(), form, hand))
+            gains, eps, nulls = hmm_with_nulls(table, slots, kinds, args.hmm_nulls, streams.np_rng(args.seed, "hidden", table.label(), form, hand))
             z = {n: zscore(gains, v) for n, v in nulls.items()}
             say(f"\n-- {form}, hand {hand}: {len(slots.word)} words, {len(slots.pieces)} pieces; best k {int(np.argmax(gains))}")
             say(f"   {'k':>3} {'gain':>8} {'eps':>5}" + "".join(f"   {'(' + n + ')':>8} {'z':>6}" for n in nulls))

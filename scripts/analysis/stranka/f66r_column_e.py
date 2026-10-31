@@ -352,7 +352,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"F přebytku `e` v řádku mezi znaky sloupce f66r z {said('e', 'f66r')}, `i` z {said('i', 'f66r')}; na f49v (vedle) `e` z {said('e', 'f49v')}; zasazený sloupec v síle stránkového efektu měřidlo najde " + (f"od {result.czech(found)} × σ." if not math.isnan(found) else f"až nad {result.czech(STRENGTHS[-1])} × σ."),
         numbers=tuple(numbers),
         null=f"znaky sloupce zamíchané mezi řádky ({PERMUTATIONS} losů)",
-        check=result.Check(not failed, f"zasazený sloupec v síle stránkového efektu (1 × σ) má vyjít z ≥ 3 (medián z `e` {result.czech(plant_z)}), rozdané hodnoty ne" + (f"; neprošla u {', '.join(failed)}: pod rozlišením." if failed else "; prošla."), (result.Number("e plant 1.0 z", plant_z, "", "z zasazeného sloupce 1 × σ (`e`)"),)),
+        check=result.Check(not failed, f"zasazený sloupec v síle stránkového efektu (1 × σ) má vyjít z ≥ 3 (medián z `e` {result.czech(plant_z)}), rozdané hodnoty ne" + (f"; neprošla u {', '.join(failed)}: pod rozlišením." if failed else "; prošla."), (result.Number("e plant 1.0 z", plant_z, "", "z zasazeného sloupce 1 × σ (`e`)"),), bounds=tuple(found for v, registered in runs.items() if v in verdicts for found in result.control_bounds(registered, v))),
         verdict=result.from_control("control failed" if verdicts["e"].failed else verdicts["e"].word),
         reads="f66r jeho čtení z papíru (pravda pro f66r, přepis baterie se ho netýká); f49v, srovnávací jazyk a ruce pro σ z přepisu baterie; zapsané EVA hlavní podoby slova (profil abecedy se neuplatní)",
         banner=banner,

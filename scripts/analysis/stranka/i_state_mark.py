@@ -136,7 +136,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Počet `i` v rodině `a` při stejném zbytku slova závisí na stránce se z {said['A']} (ruce 1 / 2 / 3), stránka koreluje přes slova se z {said['B']} a soused z rodiny v řádku se z {said['D']}: {'jde se stránkou (konfigurace kola)' if by_page else 'se stránkou to nerozhodne'}.",
         numbers=tuple(numbers),
         null="stránky permutované mezi tokeny téhož klíče v ruce; u souseda hodnoty permutované v buňce klíč × stránka × první řádek odstavce",
-        check=result.Check(not failed, "zasazená stránka 0,4 (A, B) a řádek 0,8 (D) musí vyjít, rozdané hodnoty a vazba na slovo ne" + (f"; neprošla v {', '.join(failed)}." if failed else "; prošla.")),
+        check=result.Check(not failed, "zasazená stránka 0,4 (A, B) a řádek 0,8 (D) musí vyjít, rozdané hodnoty a vazba na slovo ne" + (f"; neprošla v {', '.join(failed)}." if failed else "; prošla."), bounds=tuple(found for key, registered in runs.items() if key in verdicts for found in result.control_bounds(registered, key))),
         verdict=verdict,
         facts=("I220",),
         reads="zapsané EVA hlavní podoby slova (běh `i` uvnitř jednotky rodiny `a`; profil abecedy se neuplatní), text odstavců po rukou, slova s ? vynechaná",

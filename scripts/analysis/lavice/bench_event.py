@@ -77,6 +77,7 @@ import numpy as np
 from box import result
 from box import control
 from box import sources
+from box.control import streams
 from box.wheel.atlas import RINGS
 from dataclasses import dataclass
 from box.wheel.atlas import PathTable
@@ -175,7 +176,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Ruce spojené, lavice minus holý znak proti nule: skok o čtvrtinu z {z('quarter')}, přes střed z {z('half')}, otočení o znak z {z('step')}, otočení vůbec (same) z {z('same')}, jiný prstenec z {z('ring')}, podobnost sousedů z {z('alike')}.",
         numbers=tuple(numbers),
         null=f"příznak lavice rozdaný uvnitř vrstev (stránka, jádro), {DRAWS} losů",
-        check=result.Check(len(failed) < len(verdicts), f"každá hodnota má svůj zasazený stroj; kontrola neprošla u {', '.join(failed) or 'žádné'} ze {len(verdicts)} (ty jsou pod rozlišením a do verdiktu nejdou)", tuple(result.Number(f"{stat} control", float(not verdicts[stat].failed), "", f"kontrola {stat} prošla") for stat in verdicts)),
+        check=result.Check(len(failed) < len(verdicts), f"každá hodnota má svůj zasazený stroj; kontrola neprošla u {', '.join(failed) or 'žádné'} ze {len(verdicts)} (ty jsou pod rozlišením a do verdiktu nejdou)", tuple(result.Number(f"{stat} control", float(not verdicts[stat].failed), "", f"kontrola {stat} prošla") for stat in verdicts), bounds=tuple(found for stat, registered in runs.items() for found in result.control_bounds(registered, stat, grouped=True))),
         verdict=result.from_control(word),
         facts=("I217",),
         reads="zapsané EVA pro lavici a jádro, úhly z atlasu kola v pevném čtení zapsaného slova (profil abecedy se neuplatní), jednotky abecedy kola pro podobnost sousedů; 10 000 tokenů na ruku (vrstva noise)",
@@ -207,7 +208,7 @@ def measure_all(setting: sources.Sources, develop: bool) -> tuple[dict, dict]:
                 misses.append(f"{missed:.1%}")
             print(f"  {plant_name} #{r + 1}: no covering word in {' / '.join(misses)} of the slots", file=sys.stderr)
             if develop:
-                plant_rows[plant_name].append(measure(triples, random.Random(r)))
+                plant_rows[plant_name].append(measure(triples, random.Random(streams.salted_seed(r))))
                 continue
             for run in runs.values():
                 run.candidate(plant_name, f"hands pooled #{r + 1}", triples)

@@ -139,3 +139,26 @@ def test_differences_ignore_the_time_and_see_any_other_bit(tmp_path):
     collector.write(tmp_path / "2026-10-30_analysis_c", RUN, [a_result("seam_table_canon", 0.19 + 1e-15)], None)
     moved = collector.differences(tmp_path / "2026-10-30_analysis_a" / collector.TOML, tmp_path / "2026-10-30_analysis_c" / collector.TOML)
     assert len(moved) == 2 and all(line.startswith("seam_table_canon.") for line in moved)
+
+
+def borderline_result(repeats: list[float] | None, cost_light: bool = True) -> result.Result:
+    def drawn(z: float) -> result.Result:
+        bound = result.bound("K2 random", z, "< 2", label="nejhorší |z| náhodných lavic", z=True)
+        return dataclasses.replace(a_result("bench_neighbours", 0.4, bound.holds(), "platí" if bound.holds() else "kontrola neprošla"), check=result.Check(bound.holds(), "kontrola", bounds=(bound,)))
+
+    return result.borderline(drawn(1.24), [drawn(z) for z in repeats] if repeats is not None else None)
+
+
+def test_a_borderline_result_reads_as_not_a_fact_and_round_trips(tmp_path):
+    folder = tmp_path / "2026-10-31_analysis_zl_canon"
+    results = [borderline_result([0.3, 2.1, 1.0, 1.5, 2.4]), dataclasses.replace(borderline_result(None), name="bench_heavy")]
+    collector.write(folder, RUN, results, None)
+    run, back = result.load(folder / collector.TOML)
+    assert back == results
+    data = tomllib.loads((folder / collector.TOML).read_text(encoding="utf-8"))
+    assert [r["check"]["standing"] for r in data["result"]] == ["hraniční", "hraniční (neopakováno)"]
+    assert data["result"][0]["check"]["margin"] == results[0].check.margin()
+    text = (folder / collector.MARKDOWN).read_text(encoding="utf-8")
+    assert "◐ **bench neighbours** (I145), hraniční, ne fakt:" in text
+    assert "prošla 3×: hraniční, ne fakt" in text and "losy se neopakovaly: hraniční, ne fakt" in text
+    assert "Hraničních 2" in text

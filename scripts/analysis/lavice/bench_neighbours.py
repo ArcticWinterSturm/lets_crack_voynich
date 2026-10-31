@@ -107,7 +107,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Podíl výskytů, po kterých jdou ve slově už jen znaky řady, je po vysokém znaku v lavici o {values} vyšší než po holém (ruce 1 / 2 / 3, z {zs}); totéž u `sh` proti holému s r d z {plumes}; krok +4 po řadě z {steps}.",
         numbers=tuple(numbers),
         null=f"příznak lavice rozdaný mezi výskyty téhož znaku v ruce ({DRAWS} losů)",
-        check=result.Check(passed, f"zasazená lavice o síle 0,2 má vyjít se z ≥ 3 (medián z {result.czech(plant_z)}), náhodně vrácené lavice v každé ruce pod |z| < 2 (medián z {result.czech(random_z)}, nejhorší |z| {result.czech(random_worst)}; nula {DRAWS} losů)" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "z zasazené lavice 0,2"), result.Number("random z", random_z, "", "z náhodných lavic"), result.Number("random worst z", random_worst, "", "nejhorší |z| náhodných lavic"))),
+        check=result.Check(passed, f"zasazená lavice o síle 0,2 má vyjít se z ≥ 3 (medián z {result.czech(plant_z)}), náhodně vrácené lavice v každé ruce pod |z| < 2 (medián z {result.czech(random_z)}, nejhorší |z| {result.czech(random_worst)}; nula {DRAWS} losů)" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "z zasazené lavice 0,2"), result.Number("random z", random_z, "", "z náhodných lavic"), result.Number("random worst z", random_worst, "", "nejhorší |z| náhodných lavic")), bounds=result.control_bounds(control_run)),
         verdict=result.from_control(verdict.word),
         facts=("I215",),
         reads="zapsané EVA slova (lavice čtená jako e + znak + e jen pro test řady; profil abecedy se neuplatní), prvních 10 000 slov ruky",

@@ -31,7 +31,7 @@ Checks   Latin from every latin_* text of data/period in the fixed substitution 
 What is merged   the words with the same word without e; the numbers of e from 4 up.
 Reading  box.sources under the battery's transcription and alphabet (his readings where he made them, ZL elsewhere,
          by default), box.language.word_order.manuscript_hands (MDL reading per type, first 10 000 tokens a hand).
-         Draws: one random stream per unit (a hand and variable, a Latin text; box.result.draws).
+         Draws: one random stream per unit (a hand and variable, a Latin text; box.control.streams).
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/page_e_given_skeleton.py [--transcription zl] [--alphabet rs_hook] > page_e_given_skeleton_run.txt
@@ -53,7 +53,7 @@ from box import sources
 from pathlib import Path
 from collections import Counter
 from dataclasses import dataclass
-from box.result.draws import stream
+from box.control import streams
 from box.language import word_order
 from box.control.information import as_numbers
 from box.control.information import conditional_mi
@@ -124,7 +124,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"I(počet e; stránka | slovo bez e) nad nulou, normované, ruce 1 / 2 / 3 {said('normed')} (z {said('z')}); posun různých slov stránky spolu {said('cross')} (z {said('cross_z')}).",
         numbers=tuple(numbers),
         null="stránky permutované mezi tokeny každého slova bez e (20 losů)",
-        check=result.Check(found["passed"], "latina s e nastaveným po stránce / odstavci musí dát přebytek, po slově ne: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + "."),
+        check=result.Check(found["passed"], "latina s e nastaveným po stránce / odstavci musí dát přebytek, po slově ne: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + ".", bounds=found["bounds"]),
         verdict=verdict if found["passed"] else "kontrola neprošla",
         facts=(),
         reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky; jen slova s vysokým znakem",
@@ -154,7 +154,7 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
     for variable in VARIABLES:
         for name, text in hands.items():
             tokens = tokens_of(text, variable)
-            results[(variable, name)] = measure(tokens, stream(SEED, variable, name))
+            results[(variable, name)] = measure(tokens, streams.rng(SEED, variable, name))
             print_row(f"{name}, {variable}", results[(variable, name)])
     print(f"  [{time.time() - started:.0f} s]")
 
@@ -167,13 +167,13 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
     pooled = cv.Lines("hands 1-3", pooled_lines, [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = word_order.BookWords.of(pooled, stream(SEED, "book"))
+    book = word_order.BookWords.of(pooled, streams.rng(SEED, "book"))
     shape = hands["hand 2"]
     numbers = [ges.count_core_e(w) for line in pooled_lines for w in line if ges.has_high(w)]
     print("\n" + "=" * 110 + f"\nCHECKS: Latin, {len(paths)} texts, shape of hand 2, e in the core set per page / word / paragraph in a share {SHARES} of the words with a high sign; variable e")
     rows: dict[str, list[Result]] = {}
     for k, path in enumerate(paths, 1):
-        rng = stream(SEED, path.stem)
+        rng = streams.rng(SEED, path.stem)
         base, _, _ = pce.base_text(path, seam, units, book, shape, rng)
         texts = {"0 base": base}
         for share in SHARES:
@@ -201,6 +201,12 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
     print(f"  K4 agreement across words: (ii) z {med(f'(ii) page {top}', 'agree_z'):+.1f}, (iii) z {med(f'(iii) word {top}', 'agree_z'):+.1f}  -> {verdict_word(k4)}")
     print(f"  (added after the test run, no rule) cross-word correlation: (ii) {med(f'(ii) page {top}', 'cross'):+.4f} z {med(f'(ii) page {top}', 'cross_z'):+.1f}, (iii) {med(f'(iii) word {top}', 'cross'):+.4f} z {med(f'(iii) word {top}', 'cross_z'):+.1f}, (iv) {med(f'(iv) paragraph {top}', 'cross'):+.4f} z {med(f'(iv) paragraph {top}', 'cross_z'):+.1f}")
     checks = k1 and k2 and k3
+    texts = lambda c, key: [getattr(r, key) for r in rows[c]]  # noqa: E731
+    bounds = (
+        result.bound("K1", texts(f"(ii) page {top}", "z"), ">= 3", label="K1 po stránce, z", z=True),
+        result.bound("K2", texts(f"(iii) word {top}", "z"), "< 2", label="K2 po slově, z", z=True),
+        result.bound("K3", texts(f"(iv) paragraph {top}", "z"), ">= 3", label="K3 po odstavci, z", z=True),
+    )
     plant = med(f"(ii) page {top}", "normed")
     for name in hands:
         r, kt = results[("e", name)], results[("k/t", name)]
@@ -218,6 +224,7 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
         "hands": {name: results[("e", name)] for name in hands},
         "checks": {"K1": k1, "K2": k2, "K3": k3},
         "passed": checks,
+        "bounds": bounds,
         "banner": banner,
     }
 

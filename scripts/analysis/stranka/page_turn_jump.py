@@ -42,7 +42,7 @@ Hands    1, 2, 3, whole (the loader of word_order_operations.manuscript_hands wi
 What is merged   the numbers of e from 4 up.
 Reading  box.sources under the battery's transcription and alphabet (his readings where he made them, ZL elsewhere,
          by default), cipher_units_slots.manuscript_docs (MDL reading per type). Draws: one random stream per unit
-         (a hand and variable, a Latin text and shape; box.result.draws).
+         (a hand and variable, a Latin text and shape; box.control.streams).
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/page_turn_jump.py [--transcription zl] [--alphabet rs_hook] > page_turn_jump_run.txt
@@ -65,7 +65,7 @@ from box import result
 from box import sources
 from pathlib import Path
 from collections import Counter
-from box.result.draws import stream
+from box.control import streams
 from box.language import word_order
 from analysis.stranka import gallows_e_setting as ges
 from analysis.stranka import page_colour_core_echo as pce
@@ -151,7 +151,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Líc a rub jednoho listu proti dvěma stránkám ruky: z listu ruce 1 / 2 / 3 {zs}; {said}.",
         numbers=tuple(numbers),
         null="dvojice náhodných stránek ruky (20 losů) a slova přeházená přes ruku",
-        check=result.Check(passed, "latina s e nastaveným po stránce musí dát skok, se driftem spojitost, po slově nic (list, tvary rukou 1 a 2): " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + "."),
+        check=result.Check(passed, "latina s e nastaveným po stránce musí dát skok, se driftem spojitost, po slově nic (list, tvary rukou 1 a 2): " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + ".", bounds=found["bounds"]),
         verdict=verdict if passed else "kontrola neprošla",
         facts=(),
         reads="jedno čtení typu slova (MDL), celé ruce; jen slova s vysokým znakem",
@@ -180,7 +180,7 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
     results = {}
     for name, text in hands.items():
         for variable in VARIABLES:
-            results[(name, variable)] = measure(text, variable, stream(SEED, "blocks", name, variable))
+            results[(name, variable)] = measure(text, variable, streams.rng(SEED, "blocks", name, variable))
             print_row(f"{name}, {variable}", results[(name, variable)])
     print(f"  [{time.time() - started:.0f} s]")
 
@@ -189,7 +189,7 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
     leaves = {}
     for name, text in hands.items():
         for variable in VARIABLES:
-            leaves[(name, variable)] = leaf(text, variable, stream(SEED, "leaf", name, variable))
+            leaves[(name, variable)] = leaf(text, variable, streams.rng(SEED, "leaf", name, variable))
             print_leaf_row(f"{name}, {variable}", leaves[(name, variable)])
 
     print("\n" + "=" * 110 + "\nEXAMPLES in the wheel alphabet: the last line of a recto and the first line of its verso, e (block means)")
@@ -198,21 +198,21 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
 
     print("\n" + "=" * 110 + f"\nSIDE (descriptive): the pages' mean e (pages with >= {MIN_PAGE_TOKENS} words with a high sign), bins of 0.25")
     for name, text in hands.items():
-        print_discreteness(name, text, stream(SEED, "side", name))
+        print_discreteness(name, text, streams.rng(SEED, "side", name))
 
     paths = sorted(PERIOD.glob("latin_*.txt"))[::stride]
     pooled_lines = [line for h in hands.values() for line in h.lines]
     pooled = cv.Lines("hands 1-3", pooled_lines, [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = word_order.BookWords.of(pooled, stream(SEED, "book"))
+    book = word_order.BookWords.of(pooled, streams.rng(SEED, "book"))
     numbers = [ges.count_core_e(w) for line in pooled_lines for w in line if ges.has_high(w)]
     rows: dict[tuple[str, str], list[dict]] = {}
     for shape_name in SHAPES:
         shape = hands[shape_name]
         print("\n" + "=" * 110 + f"\nCHECKS: Latin, {len(paths)} texts, shape of {shape_name}, share {SHARE}; variable e")
         for k, path in enumerate(paths, 1):
-            rng = stream(SEED, shape_name, path.stem)
+            rng = streams.rng(SEED, shape_name, path.stem)
             base, _, _ = pce.base_text(path, seam, units, book, shape, rng)
             base = without_cycle(base)
             texts = {
@@ -234,7 +234,7 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
     print(f"  [{time.time() - started:.0f} s]")
 
     print("\n" + "=" * 110 + "\nCHECKS AND VERDICT (hand 1 by the checks in its shape, hands 2 and 3 by the checks in the shape of hand 2)")
-    passed, checks = {}, {}
+    passed, checks, bounds = {}, {}, []
     for shape_name in SHAPES:
         med = lambda c, key: float(np.nanmedian([m[key] for m in rows[(shape_name, c)]]))  # noqa: E731
         k0 = med("0 base", "z page") < 2
@@ -252,6 +252,12 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
         print(f"    K5 drift, leaf: z leaf {med('drift', 'z leaf'):+.1f}  -> {verdict_word(k5)}   (drift x2, no rule: z leaf {med('drift x2', 'z leaf'):+.1f})")
         passed[shape_name] = {"blocks": k0 and k1 and k2 and k3, "leaf": k3 and k4 and k5}
         checks.update({f"{key} {shape_name}": value for key, value in (("K3", k3), ("K4", k4), ("K5", k5))})
+        texts = lambda c, key: [m[key] for m in rows[(shape_name, c)]]  # noqa: E731
+        bounds += [
+            result.bound(f"K3 {shape_name}", texts("(iii) word", "z page"), "< 2", label=f"K3 po slově, z stránky (tvar {shape_name})", z=True),
+            result.bound(f"K4 {shape_name}", texts("(ii) page", "z leaf"), "< 2", label=f"K4 po stránce, z listu (tvar {shape_name})", z=True),
+            result.bound(f"K5 {shape_name}", texts("drift", "z leaf"), ">= 3", label=f"K5 drift, z listu (tvar {shape_name})", z=True),
+        ]
     for (name, variable), r in leaves.items():
         ok = passed[name if name in passed else "hand 2"]["leaf"]
         print(f"  leaf {name}, {variable}: {r['n leaf']} folios, beta' {r["beta'"]:.4f}, gamma' {r["gamma'"]:.4f}, delta' {r["delta'"]:.4f} ({r['n delta']}), z leaf {r['z leaf']:+.1f}, z page' {r["z page'"]:+.1f}  -> {leaf_verdict(r)}{'' if ok else '  (checks failed: no verdict)'}")
@@ -264,6 +270,7 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
         "blocks": {name: results[(name, "e")] for name in hands},
         "checks": checks,
         "passed": all(checks.values()),
+        "bounds": tuple(bounds),
         "banner": banner,
     }
 

@@ -74,6 +74,7 @@ from dataclasses import dataclass
 from box import result
 from box import control
 from box import sources
+from box.control import streams
 from box.control.plant import write
 from box.control.plant import Cipher
 from box.control.plant import plants
@@ -144,7 +145,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Emise z jednoho prstence z {said_wheel} (ruce 1 / 2 / 3, f66r; nejlepší varianta {' / '.join(best[n] for n in texts)}); graf postav z {said_graph}; emise {result.from_control(verdicts[0].word)}, graf {result.from_control(verdicts[1].word)}.",
         numbers=tuple(numbers),
         null=f"položky prstenců 1 až 4 rozdané znovu ({WHEEL_NULLS} losů) a slova zamíchaná v řádku ({SHUFFLES} losů)",
-        check=result.Check(None if None in passed else all(passed), f"zasazený text stroje s kolem (latina, 4 varianty stavu) a negativy v rámci plantu; EMISE {'prošla' if passed[0] else 'neprošla'}, GRAF {'prošla' if passed[1] else 'neprošla'}."),
+        check=result.Check(None if None in passed else all(passed), f"zasazený text stroje s kolem (latina, 4 varianty stavu) a negativy v rámci plantu; EMISE {'prošla' if passed[0] else 'neprošla'}, GRAF {'prošla' if passed[1] else 'neprošla'}.", bounds=result.control_bounds(emission, 'EMISE') + result.control_bounds(graph, 'GRAF')),
         verdict=verdict,
         facts=("I211", "I212"),
         reads="všechna čtení slov v abecedě kola, text odstavců po rukou (vrstva noise) a f66r; vedle f66r s háčkem r/s",
@@ -288,7 +289,7 @@ def analyse(data: Data) -> dict:
         return RESULTS[data.name]
 
     started = time.time()
-    rng = np.random.default_rng(zlib.crc32(data.name.encode("utf-8")))
+    rng = np.random.default_rng(streams.salted_seed(zlib.crc32(data.name.encode("utf-8"))))
     corpus = data.corpus
     real = fit_variants(corpus, data.wheel, rng, full=True)
     best = max(VARIANTS, key=lambda v: real[v].ll)
@@ -570,7 +571,7 @@ def graph_mass(counts: np.ndarray, graph: dict[int, tuple[int, ...]], perm: tupl
 
 def graph_percentile(counts: np.ndarray, graph: dict[int, tuple[int, ...]], mass: float, perms: list[tuple[int, ...]]) -> float:
     """The share of random loopless graphs with the graph's out-degrees whose best-mapped mass on the same matrix is under the graph's."""
-    rng = random.Random(SEED)
+    rng = random.Random(streams.salted_seed(SEED))
     under = 0
     for _ in range(RANDOM_GRAPHS):
         other = {a: tuple(rng.sample([b for b in range(4) if b != a], len(targets))) for a, targets in graph.items()}

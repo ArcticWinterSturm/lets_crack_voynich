@@ -143,7 +143,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Na úseku U3 (od 195,5°, s `qokar`) z sekcí proti posunům oblouku: {at_u3}; nejvýš {best[0]} na {best[1]} se z {result.czech(best_z)} (kusy = běhy ≥ 2 jednotek položky).",
         numbers=tuple(numbers),
         null=f"tentýž oblouk posunutý po {result.czech(STEP)}° dokola (z a pořadí); vedle slova rozdaná mezi sekce ({DEALS} losů)",
-        check=result.Check(passed, f"bylinář B s 15 % slov z kusů U3 má být na U3 první mezi posuny se z ≥ 3 a na U1, U2 pod z 2 (z {result.czech(plant_z)}, pořadí {result.czech(plant_rank)})" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "z zasazeného textu na U3"), result.Number("plant rank", plant_rank, "", "pořadí zasazeného textu mezi posuny"))),
+        check=result.Check(passed, f"bylinář B s 15 % slov z kusů U3 má být na U3 první mezi posuny se z ≥ 3 a na U1, U2 pod z 2 (z {result.czech(plant_z)}, pořadí {result.czech(plant_rank)})" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "z zasazeného textu na U3"), result.Number("plant rank", plant_rank, "", "pořadí zasazeného textu mezi posuny")), bounds=result.control_bounds(control_run)),
         verdict=result.from_control(verdict.word),
         facts=("I231",),
         reads="jednotky abecedy kola se všemi čteními (q na začátku vynechané), slova ≥ 3 jednotek, sekce knihy podle rukou a obrázků; kolo f57v jeho čtením",

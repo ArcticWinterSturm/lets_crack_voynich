@@ -61,6 +61,7 @@ from lines import GLYPHS
 from box import result
 from box import sources
 from pathlib import Path
+from box.control import streams
 from itertools import combinations
 from dataclasses import dataclass
 from collections import Counter
@@ -117,7 +118,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Rukopis je nejblíž stroji {CZECH[nearest]}: vzdálenost " + ", ".join(f"{CZECH[m]} {result.czech(distances[m])}" for m in MACHINES) + f" ({found['texts']} dobových textů); kontrola poznala zasazené stroje " + " / ".join(result.czech(right[m]) for m in MACHINES) + ".",
         numbers=tuple(numbers),
         null="slova přeházená mezi místy popisků (1000 losů; měřítko přizpůsobení)",
-        check=result.Check(passed, "zasazená sada každého stroje se musí zařadit ke svému stroji častěji než k jinému" + (": prošla." if passed else ": neprošla.")),
+        check=result.Check(passed, "zasazená sada každého stroje se musí zařadit ke svému stroji častěji než k jinému" + (": prošla." if passed else ": neprošla."), bounds=tuple(result.bound(f"{m} right over other", right[m] - max(found["confusion"][m][other] / found["texts"] for other in MACHINES if other != m), "> 0", label=f"zasazený stroj {CZECH[m]}: podíl poznání minus nejčastější záměna", sigma=math.hypot(result.share_sigma(right[m], found["texts"]), result.share_sigma(max(found["confusion"][m][other] / found["texts"] for other in MACHINES if other != m), found["texts"]))) for m in MACHINES)),
         verdict=("ne" if nearest == "stateless" else "platí") if passed else "kontrola neprošla",
         facts=("I161",),
         reads="slova popisků o třech glyfech a víc (box.sources, druh L), druh věci z typu lokusu, oddíl z obrázku stránky",
@@ -222,7 +223,7 @@ def describe_manuscript(labels: list[Label], labels_rs: list[Label]) -> None:
 
 
 def compare_with_shuffle(labels: list[Label], observed: dict) -> None:
-    rng = random.Random(1)
+    rng = random.Random(streams.salted_seed(1))
     keys = [label.key for label in labels]
     rows = []
     for _ in range(SHUFFLES):
@@ -367,16 +368,16 @@ def simulate_text(path: Path) -> dict | None:
             for generic in GENERICS:
                 for flattening in FLATTENINGS:
                     setting = (window, generic, flattening)
-                    distance = fit_distance(measure(simulate(plain, machine, setting, random.Random(seed + 1))))
+                    distance = fit_distance(measure(simulate(plain, machine, setting, random.Random(streams.salted_seed(seed + 1)))))
                     if best is None or distance < best[0]:
                         best = (distance, setting)
 
         setting = best[1]
         simulated["fits"][machine] = setting
         simulated["sets"][machine] = [
-            measure(simulate(plain, machine, setting, random.Random(seed * 7 + r))) for r in range(REPEATS)
+            measure(simulate(plain, machine, setting, random.Random(streams.salted_seed(seed * 7 + r)))) for r in range(REPEATS)
         ]
-        simulated["planted"][machine] = measure(simulate(plain, machine, setting, random.Random(seed * 13 + 999)))
+        simulated["planted"][machine] = measure(simulate(plain, machine, setting, random.Random(streams.salted_seed(seed * 13 + 999))))
     return simulated
 
 

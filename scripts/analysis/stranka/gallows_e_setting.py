@@ -44,7 +44,7 @@ Checks   Latin from every latin_* text of data/period in the fixed substitution 
 What is merged   nothing; the numbers of e at the top are capped (4 in the core, 6 in the word).
 Reading  box.sources under the battery's transcription and alphabet (his readings where he made them, ZL elsewhere,
          by default), box.language.word_order.manuscript_hands (MDL reading per type, first 10 000 tokens a hand).
-         Draws: one random stream per unit (a hand, a Latin text; box.result.draws).
+         Draws: one random stream per unit (a hand, a Latin text; box.control.streams).
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/gallows_e_setting.py [--transcription zl] [--alphabet rs_hook] > gallows_e_setting_run.txt
@@ -65,7 +65,7 @@ from box import result
 from box import sources
 from pathlib import Path
 from collections import Counter
-from box.result.draws import stream
+from box.control import streams
 from box.language import word_order
 from analysis.stranka import page_colour_core_echo as pce
 
@@ -147,7 +147,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Počet e v jádru: přebytek sousedů v řádku nad nulou ruce 1 / 2 / 3 ×{said('line x')} (z {said('line z')}), přebytek stránky {said('page')} (z {said('page z')}); {'vlastnost stránky, ne řádku' if page and not line else 'řádek nese nastavení' if line else 'stránka nic nenese'}.",
         numbers=tuple(numbers),
         null="slova přeházená uvnitř stránky (řádek) a přes ruku (stránka), 20 losů",
-        check=result.Check(passed, "latina s počtem e nastaveným po řádku / stránce / slově musí ukázat svůj rozsah, základ a nastavení po slově nic: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + "."),
+        check=result.Check(passed, "latina s počtem e nastaveným po řádku / stránce / slově musí ukázat svůj rozsah, základ a nastavení po slově nic: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + ".", bounds=found["bounds"]),
         verdict=verdict if passed else "kontrola neprošla",
         facts=(),
         reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky; jen slova s vysokým znakem",
@@ -178,27 +178,27 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
         for name, text in hands.items():
             text = inner_only(text) if inner else text
             values = feature_values(text, FEATURES)
-            results[(inner, name)] = measure(values, text, FEATURES, NULL_DRAWS, stream(SEED, "manuscript", inner, name))
+            results[(inner, name)] = measure(values, text, FEATURES, NULL_DRAWS, streams.rng(SEED, "manuscript", inner, name))
             print_measure(name, results[(inner, name)])
     print(f"  [{time.time() - started:.0f} s]")
 
     print("\n" + "=" * 110 + "\nEXAMPLES in the wheel alphabet (core in brackets, its number of e after the line)")
     for name, text in hands.items():
-        print_examples(name, text, stream(SEED, "examples", name))
+        print_examples(name, text, streams.rng(SEED, "examples", name))
 
     paths = sorted(PERIOD.glob("latin_*.txt"))[::stride]
     pooled_lines = [line for h in hands.values() for line in h.lines]
     pooled = cv.Lines("hands 1-3", pooled_lines, [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = word_order.BookWords.of(pooled, stream(SEED, "book"))
+    book = word_order.BookWords.of(pooled, streams.rng(SEED, "book"))
     shape = hands["hand 2"]
     numbers = [count_core_e(w) for line in pooled_lines for w in line if has_high(w)]
     print("\n" + "=" * 110 + f"\nCHECKS: Latin, {len(paths)} texts, shape of hand 2, e in the core set per line / page / word in a share {SHARES} of the words with a high sign")
     print("  the numbers of e set, drawn from the hands' cores: " + "  ".join(f"{k}: {v / len(numbers):.3f}" for k, v in sorted(Counter(numbers).items())))
     rows: dict[str, list[dict]] = {}
     for k, path in enumerate(paths, 1):
-        rng = stream(SEED, path.stem)
+        rng = streams.rng(SEED, path.stem)
         base, _, _ = pce.base_text(path, seam, units, book, shape, rng)
         texts = {"0 base": base}
         for share in SHARES:
@@ -229,6 +229,17 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
     print(f"  K2 (ii) per page: line excess / null {med(f'(ii) page {top}', 'line x'):.3f}; page lift {med(f'(ii) page {top}', 'page lift'):.3f}, page z {med(f'(ii) page {top}', 'page z'):+.1f}  -> {verdict_word(k2)}")
     print(f"  K3 (iii) per word: line excess / null {med(f'(iii) word {top}', 'line x'):.3f}; page lift {med(f'(iii) word {top}', 'page lift'):.3f}  -> {verdict_word(k3)}")
     checks = k0 and k1 and k2 and k3
+    texts = lambda c, key: [r["e in core"][key] for r in rows[c]]  # noqa: E731
+    bounds = (
+        result.bound("K0 line x", texts("0 base", "line x"), f"< {LINE_BAR}", label="K0 základ, přebytek řádku / nula"),
+        result.bound("K1 line x", texts(f"(i) line {top}", "line x"), f">= {LINE_BAR}", label="K1 po řádku, přebytek řádku / nula"),
+        result.bound("K1 line z", texts(f"(i) line {top}", "line z"), f">= {Z_BAR}", label="K1 po řádku, z řádku", z=True),
+        result.bound("K2 line x", texts(f"(ii) page {top}", "line x"), f"< {LINE_BAR}", label="K2 po stránce, přebytek řádku / nula"),
+        result.bound("K2 page lift", texts(f"(ii) page {top}", "page lift"), f">= {PAGE_LIFT}", label="K2 po stránce, zdvih stránky"),
+        result.bound("K2 page z", texts(f"(ii) page {top}", "page z"), f">= {Z_BAR}", label="K2 po stránce, z stránky", z=True),
+        result.bound("K3 line x", texts(f"(iii) word {top}", "line x"), f"< {LINE_BAR}", label="K3 po slově, přebytek řádku / nula"),
+        result.bound("K3 page lift", texts(f"(iii) word {top}", "page lift"), "< 1.05", label="K3 po slově, zdvih stránky"),
+    )
     for inner in (False, True):
         for name in hands:
             r = results[(inner, name)]["e in core"]
@@ -242,6 +253,7 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
         "hands": {name: results[(False, name)]["e in core"] for name in hands},
         "checks": {"K0": k0, "K1": k1, "K2": k2, "K3": k3},
         "passed": checks,
+        "bounds": bounds,
         "banner": banner,
     }
 

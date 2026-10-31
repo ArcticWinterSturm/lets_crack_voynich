@@ -44,6 +44,7 @@ import time
 import random
 import argparse
 import numpy as np
+from box.control import streams
 from box.language.i_tokens import FAMILY
 from box.language.i_tokens import tokens_of
 from box.language import e_words
@@ -192,7 +193,7 @@ def load(setting: sources.Sources) -> tuple[dict, dict, dict]:
 
 
 def calibrate(hands: dict) -> None:
-    rng = random.Random(SEED + 100)
+    rng = random.Random(streams.salted_seed(SEED + 100))
     print("CALIBRATION: plants on the dealt hands (no manuscript number); median z [min max] over 4 texts")
     for unit, members in UNITS.items():
         cells = []
@@ -233,7 +234,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Pearsonovo r posunu počtu `e` a posunu počtu `i` po stránkách: ruce 2+3 / ruka 2 / ruka 3 / ruka 1 {rs} (ruce 2+3 z {result.czech(result.row_value(control_run, 'hands 2+3', 'z'))}); rozhoduje ruce 2+3.",
         numbers=tuple(numbers),
         null=f"posuny `i` zamíchané mezi stránkami ruky ({NULL_DRAWS} losů)",
-        check=result.Check(passed, f"zasazený jeden stav 0,4 má vyjít |z| ≥ 3 (medián z {result.czech(one_z)}), rozdané hodnoty a dva stavy 0,4 nanejvýš v desetině textů (medián z rozdaných {result.czech(dealt_z)})" + (", prošla." if passed else ", neprošla."), (result.Number("one state z", one_z, "", "z zasazeného jednoho stavu 0,4"), result.Number("dealt z", dealt_z, "", "z rozdaných hodnot"))),
+        check=result.Check(passed, f"zasazený jeden stav 0,4 má vyjít |z| ≥ 3 (medián z {result.czech(one_z)}), rozdané hodnoty a dva stavy 0,4 nanejvýš v desetině textů (medián z rozdaných {result.czech(dealt_z)})" + (", prošla." if passed else ", neprošla."), (result.Number("one state z", one_z, "", "z zasazeného jednoho stavu 0,4"), result.Number("dealt z", dealt_z, "", "z rozdaných hodnot")), bounds=result.control_bounds(control_run)),
         verdict=result.from_control(word),
         facts=("I222",),
         reads="zapsané EVA hlavní podoby slova (počet `e` mimo rodinu `a`, počet `i` v rodině `a`; profil abecedy se neuplatní), text odstavců po rukou, slova s ? vynechaná",

@@ -86,7 +86,7 @@ Checks   N0 (letter -> unit, low_entropy_substitution) through this writer and t
 Fit      a measure fits when the range of the texts (min to max) overlaps the range of hands 1 to 3; a candidate
          fits only when every column of COLUMNS fits at one point of the grid (Latin, 25 texts); italianmed beside.
 
-Draws    one random stream per unit (a hand, a period text; box.result.draws).
+Draws    one random stream per unit (a hand, a period text; box.control.streams).
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/codeword_grammar.py [--transcription zl] [--alphabet rs_hook] > codeword_grammar_run.txt
@@ -111,7 +111,7 @@ from pathlib import Path
 from itertools import product
 from collections import Counter
 from dataclasses import dataclass
-from box.result.draws import stream
+from box.control import streams
 from box.language import word_order
 from box.language import stream_bits
 from collections.abc import Callable
@@ -211,7 +211,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Ruce 1 / 2 / 3: H uvnitř {said('H inside')} bitu, délka {said('length')}, bity nad H typu na přechod {said('bits/tr')}, s-e {said('s-e')}; nejbližší bod mřížky {best} trefí {hits} z {len(COLUMNS)} sloupců.",
         numbers=tuple(numbers),
         null="gramatika B (tytéž sloty, náhodné řetězce abecedy kola); ruce se srovnávají s body mřížky",
-        check=result.Check(found["passed"], "N0 (písmeno → jednotka) nesmí sedět, slova z bigramu jednotek rukou musí mít bity na přechod u rukou: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + "."),
+        check=result.Check(found["passed"], "N0 (písmeno → jednotka) nesmí sedět, slova z bigramu jednotek rukou musí mít bity na přechod u rukou: " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + ".", bounds=found["bounds"]),
         verdict=("platí" if hits == len(COLUMNS) else "ne") if found["passed"] else "kontrola neprošla",
         facts=("I206",),
         reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky; vedle háček r/s; abeceda kola z box.sources.wheel",
@@ -245,10 +245,10 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
     shape = hands["hand 2"]
 
     print("\n" + "=" * 120 + "\nMANUSCRIPT (same code)")
-    manuscript = {name: profile(text, None, stream(SEED, name)) for name, text in hands.items()}
+    manuscript = {name: profile(text, None, streams.rng(SEED, name)) for name, text in hands.items()}
     for name, text in les.manuscript_hands_rs_hook(setting).items():
-        manuscript[f"{name}, rs_hook"] = profile(text, None, stream(SEED, name, "rs_hook"))
-    rng = stream(SEED, "bigram words")
+        manuscript[f"{name}, rs_hook"] = profile(text, None, streams.rng(SEED, name, "rs_hook"))
+    rng = streams.rng(SEED, "bigram words")
     manuscript["check: hands' unit bigram"] = profile(les.bigram_words(pooled, shape, rng), None, rng)
     print_rows(manuscript)
     hand_rows = [manuscript[f"hand {h}"] for h in cu.HANDS]
@@ -262,7 +262,7 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
         results[group] = {p: [] for p in [*points, *REFERENCES]}
         print("\n" + "=" * 120 + f"\n{group.upper()}: {len(paths)} texts")
         for k, path in enumerate(paths, 1):
-            rng = stream(SEED, path.stem)
+            rng = streams.rng(SEED, path.stem)
             words = [w.lower() for w in cus.read_words(path, cv.READ_LIMIT)][:SIZE]
             grammars = {"A": Grammar.wheel(), "B": Grammar.random_like(Grammar.wheel(), wheel, rng)}
             for point in points:
@@ -283,7 +283,7 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
         print(f"  [{time.time() - started:.0f} s]")
 
     print("\n" + "=" * 120 + "\nCHECKS")
-    checks = report_checks(results["latin"], manuscript, hand_rows)
+    checks, bounds = report_checks(results["latin"], manuscript, hand_rows)
     print("\n" + "=" * 120 + "\nFIT: the range of the texts (min - max) overlaps the range of hands 1 to 3 (Y), or lies below (lo) / above (hi)")
     fitted = {group: report_fit(group, results[group], hand_rows) for group in results}
     best = {group: point for group, (point, _) in fitted.items()}
@@ -296,7 +296,7 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
     print(f"  {'hands 1-3':24}written: " + " ".join(cu.show(w) for w, _ in Counter(pooled.tokens()).most_common(SAMPLE)))
     print(f"\nnearest to the hands (most columns fitting, then the distance of the medians): latin {best['latin']}, italianmed {best['italianmed']}")
     print(f"\n[done in {time.time() - started:.0f} s]")
-    return {"hands": manuscript, "best": best["latin"], "hits": fitted["latin"][1], "checks": checks, "passed": all(checks.values()), "banner": banner}
+    return {"hands": manuscript, "best": best["latin"], "hits": fitted["latin"][1], "checks": checks, "passed": all(checks.values()), "bounds": bounds, "banner": banner}
 
 
 def parse_args() -> argparse.Namespace:
@@ -501,7 +501,7 @@ def marks(rows: list[dict[str, float]], hands: list[dict[str, float]]) -> list[s
     return out
 
 
-def report_checks(latin: dict[str, list[dict[str, float]]], manuscript: dict[str, dict[str, float]], hands: list[dict[str, float]]) -> dict[str, bool]:
+def report_checks(latin: dict[str, list[dict[str, float]]], manuscript: dict[str, dict[str, float]], hands: list[dict[str, float]]) -> tuple[dict[str, bool], tuple[result.Bound, ...]]:
     n0 = marks(latin["N0 letter"], hands)
     failing = [m for m, x in zip(COLUMNS, n0) if x != "Y" and m != "colour"]
     print(f"  N0     columns N0 fails besides colour: {', '.join(failing) or 'none'}  -> {'pass' if failing else 'FAIL'}")
@@ -515,7 +515,12 @@ def report_checks(latin: dict[str, list[dict[str, float]]], manuscript: dict[str
         same = [m for m, x, y in zip(COLUMNS, marks(latin[p], hands), marks(latin[b], hands)) if x == y]
         medians = "  ".join(f"{m} {np.nanmedian([r[m] for r in latin[p]]):.3f}/{np.nanmedian([r[m] for r in latin[b]]):.3f}" for m in ("H inside", "bits/tr", "s-e", "c-e"))
         print(f"  GEOM   {p[4:]:18} A against B: same mark in {len(same)}/{len(COLUMNS)} columns; medians A/B  {medians}")
-    return {"N0": bool(failing), "RATIO": near}
+    bounds = (
+        result.bound("N0", len(failing), "> 0", label="N0 sloupců, ve kterých N0 nesedí (mimo barvu)", sigma=1.0),
+        result.bound("RATIO low", check, f">= {low - NEAR}", label="RATIO bitů na přechod slov z bigramu jednotek rukou nad rozsahem rukou"),
+        result.bound("RATIO high", check, f"<= {high + NEAR}", label="RATIO bitů na přechod slov z bigramu jednotek rukou pod rozsahem rukou"),
+    )
+    return {"N0": bool(failing), "RATIO": near}, bounds
 
 
 def report_fit(group: str, rows: dict[str, list[dict[str, float]]], hands: list[dict[str, float]]) -> tuple[str, int]:

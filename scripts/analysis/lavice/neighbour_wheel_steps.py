@@ -716,7 +716,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Blízké sousední dvojice (editační vzdálenost 1 až 2) ruce 1 / 2 / 3 / f66r {said('near')}; podíl změn po geometrii kola {said('geo')} (z proti přeházenému kolu {said('z')}); `e` ±1 {said('E')}, záměna šibenic {said('G')}; H-naproti z {said('z', 'opposite')}, H-qo ve čtvrtině `qokar` z {said('z', 'sector')}.",
         numbers=tuple(numbers),
         null=f"kolo s položkami rozdanými znovu ({NULL_WHEELS} kol, u pojmenovaných hypotéz {ITEM_DRAWS})",
-        check=result.Check(passed, f"latina s rámem, který jde po kole krok za krokem, má vyjít se z ≥ 3 aspoň v 0,9 textů (vyšla v {result.czech(plant_share)}), Timm, substituce, šum a rozdaná slova ne" + (", prošla." if passed else ", neprošla."), (result.Number("plant share", plant_share, "", "podíl textů plantu se z ≥ 3"),)),
+        check=result.Check(passed, f"latina s rámem, který jde po kole krok za krokem, má vyjít se z ≥ 3 aspoň v 0,9 textů (vyšla v {result.czech(plant_share)}), Timm, substituce, šum a rozdaná slova ne" + (", prošla." if passed else ", neprošla."), (result.Number("plant share", plant_share, "", "podíl textů plantu se z ≥ 3"),), bounds=result.control_bounds(main_run)),
         verdict=result.from_control(verdicts["main"].word),
         facts=("I213",),
         reads="jednotky abecedy kola se všemi čteními po výskytu, ruce 1, 2, 3 (10 000 tokenů, vrstva noise) a f66r; vedle háček r/s; kniha plantu přes box.control.hands (MDL)",

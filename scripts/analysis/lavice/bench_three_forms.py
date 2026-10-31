@@ -674,7 +674,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Korelace stránky podob vysokého znaku z {zs('high', "a'", '', 'cross_z')} (ruce 1 / 2 / 3), `ch` proti `ee` {zs('high', "a'", ' ch | ee', 'cross_z')}, lavice proti `ee` {zs('high', "a'", ' bench | ee', 'cross_z')}, reference počet `e` {zs('high', "a'", ' e count (reference)', 'cross_z')}; týž soused z {zs('high', 'b same', '', 'same z')}; `sh` z {zs('plume', "a'", '', 'cross_z')}.",
         numbers=tuple(numbers),
         null=f"stránky zamíchané mezi tokeny téhož slova ({PAGE_DRAWS} losů), sousedé zamíchaní uvnitř stránky ({NEIGHBOUR_DRAWS} losů)",
-        check=result.Check(not verdicts[("high", "a'")].failed, f"zasazená stránka 0,2 a 0,4 musí vyjít, pokračování ne; sousedé zasazení 0,4; kontrola neprošla u {', '.join(failed) or 'žádné'} z {len(verdicts)} registrací (rozhoduje registrované čtení: různá slova {words['high']}, `sh` {words['plume']})", (result.Number("failed registrations", len(failed), "", "registrací s neprošlou kontrolou"),)),
+        check=result.Check(not verdicts[("high", "a'")].failed, f"zasazená stránka 0,2 a 0,4 musí vyjít, pokračování ne; sousedé zasazení 0,4; kontrola neprošla u {', '.join(failed) or 'žádné'} z {len(verdicts)} registrací (rozhoduje registrované čtení: různá slova {words['high']}, `sh` {words['plume']})", (result.Number("failed registrations", len(failed), "", "registrací s neprošlou kontrolou"),), bounds=result.control_bounds(runs[('high', "a'")], "high a'")),
         verdict=result.from_control(words["high"]),
         facts=("I221",),
         reads="zapsané EVA hlavní podoby slova (podoba lavice / `ch` / `ee`; profil abecedy se neuplatní), čtení jednotek jen pro vzdálenost sousedů; text odstavců po rukou",

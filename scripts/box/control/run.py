@@ -33,7 +33,7 @@ from collections.abc import Callable
 from collections.abc import Iterable
 
 from box import sources
-from box.control.streams import seed_of
+from box.control import streams as derived
 from box.control.rule import END
 from box.control.rule import Rule
 from box.control.plant import Book
@@ -108,8 +108,8 @@ class Control:
         self._rule = rule
         self.measure = measure
         self.seed = seed
-        self.rng = random.Random(seed)
-        self.side_rng = random.Random(seed + SIDE_SEED)
+        self.rng = random.Random(derived.salted_seed(seed))
+        self.side_rng = random.Random(derived.salted_seed(seed + SIDE_SEED))
         self.rows: list[Row] = []
         self.registration = {
             "box.control": VERSION,
@@ -125,6 +125,8 @@ class Control:
         }
         if streams != "run":
             self.registration["streams"] = streams
+        if derived.SALT:
+            self.registration["salt"] = derived.SALT
         self.sha = rules.registration_sha(self.registration)
         self.registered_at: str | None = None
         self.started = time.time()
@@ -165,7 +167,7 @@ class Control:
 
     def stream(self, *parts: object) -> random.Random:
         """A stream of its own for the family's draws (a plant of a hand ...): box.control.streams of the seed and the parts."""
-        return random.Random(seed_of(self.seed, *parts))
+        return derived.rng(self.seed, *parts)
 
     def row_rng(self, kind: str, name: str, text: str) -> random.Random:
         return self.rng if self.streams == "run" else self.stream(kind, name, text)

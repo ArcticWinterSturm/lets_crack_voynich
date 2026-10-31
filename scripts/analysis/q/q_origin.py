@@ -410,7 +410,7 @@ def main() -> None:
 
 def run(setting: sources.Sources) -> result.Result:
     """The battery: the whole run; the pooled five pages as numbers, every scope's signatures in the printout."""
-    results, pooled, banner = measure_all(setting)
+    results, pooled, banner, tables = measure_all(setting)
     verdicts = dict(results)["all five"]
     perm, a, rate, size = pooled
     numbers = [result.Number("population", size, "", "slov na `o` (jádro)"), result.Number("q rate", rate, "", "podíl `q`")]
@@ -435,7 +435,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=sentence,
         numbers=tuple(numbers),
         null=f"příznak `q` permutovaný uvnitř stránky ({PERMS} permutací), p jednostranné, hranice {ALPHA}",
-        check=result.Check(len(hidden) < len(said), f"šest zasazených textů velikosti každého rozsahu ({SEEDS} na hypotézu, chyby písaře {result.czech(ERRORS)}); hypotéza se počítá, jen když její podpis najde vlastní plant v ≥ {result.czech(POWER)} textů a cizí v ≤ {result.czech(FALSE)}; nerozlišitelné: {len(hidden)} z 5."),
+        check=result.Check(len(hidden) < len(said), f"šest zasazených textů velikosti každého rozsahu ({SEEDS} na hypotézu, chyby písaře {result.czech(ERRORS)}); hypotéza se počítá, jen když její podpis najde vlastní plant v ≥ {result.czech(POWER)} textů a cizí v ≤ {result.czech(FALSE)}; nerozlišitelné: {len(hidden)} z 5.", bounds=check_bounds(tables["all five"])),
         verdict="zčásti" if fires else "slabé",
         facts=("I160",),
         reads="jednotky abecedy kola pojmenované prvním čtením (třída čtení), text odstavců a kruhu pěti stránek",
@@ -443,7 +443,20 @@ def run(setting: sources.Sources) -> result.Result:
     )
 
 
-def measure_all(setting: sources.Sources) -> tuple[list, tuple, str]:
+def check_bounds(table: dict[str, dict[str, float]]) -> tuple[result.Bound, ...]:
+    """Per hypothesis (a group of its own): its own plant found in >= POWER of the texts, every other in <= FALSE."""
+    out = []
+    for h, kind in OWN.items():
+        own = table[kind][h]
+        worst = max(table[k][h] for k in table if k != kind and not (h == "b" and k == "qokar"))
+        out += [
+            result.bound(f"{h} own plant", own, f">= {POWER}", label=f"podpis {h} na vlastním plantu (podíl textů)", sigma=result.share_sigma(own, SEEDS), group=h),
+            result.bound(f"{h} other plants", worst, f"<= {FALSE}", label=f"podpis {h} na nejhorším cizím plantu (podíl textů)", sigma=result.share_sigma(worst, SEEDS), group=h),
+        ]
+    return tuple(out)
+
+
+def measure_all(setting: sources.Sources) -> tuple[list, tuple, str, dict]:
     print(__doc__.split("Run from")[0])
     print("PREDICTION (written before the numbers):")
     print("  real: q depends on the end of the word before (y before q o, the known -y | q o seam) -> e fires on the pooled")
@@ -457,13 +470,14 @@ def measure_all(setting: sources.Sources) -> tuple[list, tuple, str]:
     print(banner)
     print(f"text: {setting.describe()}")
     scopes = [(p, [line for line in lines_all if line.page == p], False) for p in PAGES] + [("all five", lines_all, True)]
-    results = []
+    results, tables = [], {}
     for name, lines, pooled in scopes:
         scope = "five" if pooled else name
         perm, a, sig, rate = report_real(name, lines, pooled, page_seed.np_rng(SEED, scope, "manuscript null"))
         if pooled:
             whole = (perm, a, rate, len(population(lines)))
         table = check(lines, rate, pooled, scope)
+        tables[name] = table
         print(f"  check ({SEEDS} planted texts per plant, rate {rate:.2f}, odds {ODDS:g}, errors {ERRORS:.0%}): share of texts each signature fires")
         print("    plant      " + "  ".join(f"  {h}  " for h in "abcde"))
         for kind, row in table.items():
@@ -479,7 +493,7 @@ def measure_all(setting: sources.Sources) -> tuple[list, tuple, str]:
     print("  scope       " + "  ".join(f"{h:18s}" for h in "abcde"))
     for name, verdicts in results:
         print(f"  {name:10s}  " + "  ".join(f"{verdicts[h]:18s}" for h in "abcde"))
-    return results, whole, banner
+    return results, whole, banner, tables
 
 
 def parse_args() -> argparse.Namespace:

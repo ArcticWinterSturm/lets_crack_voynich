@@ -68,6 +68,7 @@ import random
 import argparse
 import itertools
 import numpy as np
+from box.control import streams
 from box.plaintext import latin17
 from box.wheel import machine_spaces
 from box.wheel import icount
@@ -505,7 +506,7 @@ def benched(units: tuple[str, ...], marks: set[int], flavour: str) -> tuple[str,
 
 def plant_texts(bases: list[Base], rule: str, flavour: str, per_word: float, shim: icount.Shim, seed: int) -> tuple[Text, Text, int]:
     """The plant and the plant neg (as many benches at random sites), the same slips; and the number of benches."""
-    rng = random.Random(seed)
+    rng = random.Random(streams.salted_seed(seed))
     places = [(w, k) for w, base in enumerate(bases) for k in eligible(base, rule, flavour)]
     want = len(places) if flavour == "draw" else min(len(places), round(per_word * len(bases)))
     chosen = set(rng.sample(places, want))
@@ -514,7 +515,7 @@ def plant_texts(bases: list[Base], rule: str, flavour: str, per_word: float, shi
     spec = control.PlantSpec(phi=0.0, errors=SLIPS, foreign=FOREIGN)
     texts = []
     for marks in (chosen, random_marks):
-        srng = random.Random(seed + 1)
+        srng = random.Random(streams.salted_seed(seed + 1))
         by_word: dict[int, set[int]] = {}
         for w, k in marks:
             by_word.setdefault(w, set()).add(k)
@@ -603,14 +604,14 @@ def probe() -> None:
     print(f"  hand 2 benches per word {hand.benches_per_word():.3f}", flush=True)
     shim = icount.Shim([w.readings()[0] for w in sources.pages(hands="2").words() if w.readings()])
     letters = latin17.LatinModel.letters_of(latin17.PLANT_TEXT, 40_000, skip=2000)
-    bases = write_base(layout_of(hand), letters, random.Random(SEED + 999))
+    bases = write_base(layout_of(hand), letters, random.Random(streams.salted_seed(SEED + 999)))
     print(f"  base words {len(bases)}, with a ring 4 glyph {sum(len(b.starts) == 2 for b in bases)}  [{time.time() - started:.0f} s]", flush=True)
     for reading, flavour in (("mark", "mark"), ("canon", "draw")):
         for rule in RULES:
             pos, neg, n = plant_texts(bases, rule, flavour, hand.benches_per_word(), shim, SEED + 7)
             for name, text in (("plant", pos), ("plant neg", neg)):
                 data = sites_table(text, reading, chain)
-                m = measure_for(rule)(data, random.Random(1))
+                m = measure_for(rule)(data, random.Random(streams.salted_seed(1)))
                 print(f"  {reading:5} {rule:3} {name:9} benches written {n}  words {data.words} placed {data.placed}  " + "  ".join(f"{k} {m[k]:.3f}" if isinstance(m[k], float) else f"{k} {m[k]}" for k in SHOW) + f"  [{time.time() - started:.0f} s]", flush=True)
 
 
@@ -648,7 +649,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Přesná varianta (mark 24) z {zs(MAIN)} (ruce 1 / 2 / 3), obecná (mark any) z {zs(('mark', 'any'))}; podíl lavic na přepnutí {zs(('mark', 'any'), 'rate')} proti nule {zs(('mark', 'any'), 'null mean')}; kanonické čtení any z {zs(('canon', 'any'))}.",
         numbers=tuple(numbers),
         null=f"lavice rozdané mezi místa téže stránky a třídy ({NULL_DRAWS} losů)",
-        check=result.Check(not verdicts[MAIN].failed, f"zasazené lavice na přepnutí mají vyjít z ≥ 3 (mark 24 medián z {result.czech(plant_z)}), lavice na náhodných místech a rozdané ne; neprošla u {', '.join(failed) or 'žádné'} ze {len(verdicts)} registrací", (result.Number("mark 24 plant z", plant_z, "", "z zasazeného textu (mark 24)"),)),
+        check=result.Check(not verdicts[MAIN].failed, f"zasazené lavice na přepnutí mají vyjít z ≥ 3 (mark 24 medián z {result.czech(plant_z)}), lavice na náhodných místech a rozdané ne; neprošla u {', '.join(failed) or 'žádné'} ze {len(verdicts)} registrací", (result.Number("mark 24 plant z", plant_z, "", "z zasazeného textu (mark 24)"),), bounds=result.control_bounds(runs[MAIN], ' '.join(MAIN))),
         verdict=result.from_control("control failed" if verdicts[MAIN].failed else verdicts[MAIN].word),
         facts=("I241",),
         reads="jednotky abecedy kola se všemi čteními (lavice jako znak nebo e X e), text odstavců po rukou; f66r v blocích jeho papírového čtení vedle; vedle háček r/s",
@@ -703,7 +704,7 @@ def measure_all(setting: sources.Sources) -> tuple[dict, dict, str]:
         shim = icount.Shim([w.readings()[0] for w in raw[h].words() if w.readings()])
         per_word = hands[h].benches_per_word()
         for k in range(REPLICATES):
-            prng = random.Random(SEED * 10 + 100 * int(h) + k)
+            prng = random.Random(streams.salted_seed(SEED * 10 + 100 * int(h) + k))
             start = prng.randrange(len(letters))
             bases = write_base(layout_of(hands[h]), letters[start:] + letters[:start], prng)
             for reading, flavour in (("mark", "mark"), ("canon", "draw")):
@@ -712,7 +713,7 @@ def measure_all(setting: sources.Sources) -> tuple[dict, dict, str]:
                     runs[(reading, rule)].candidate("plant", f"hand {h} #{k} ({n} benches)", sites_table(pos, reading, chain) if n else EMPTY)
                     runs[(reading, rule)].candidate("plant neg", f"hand {h} #{k}", sites_table(neg, reading, chain) if n else EMPTY)
                     progress.advance(2, f"plants {reading} {rule} hand {h} #{k}")
-                deal = sites_table(dealt(hands[h], reading, random.Random(SEED + 500 + 10 * int(h) + k)), reading, chain)
+                deal = sites_table(dealt(hands[h], reading, random.Random(streams.salted_seed(SEED + 500 + 10 * int(h) + k))), reading, chain)
                 for rule in RULES:
                     runs[(reading, rule)].candidate("dealt", f"hand {h} #{k}", deal)
                 progress.advance(2, f"dealt {reading} hand {h} #{k}")

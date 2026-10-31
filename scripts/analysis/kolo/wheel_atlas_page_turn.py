@@ -94,7 +94,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Bez samotných písmen sdílí stránka jeden krok řady s nejlepším podílem {result.czech(passes[False][1])}, proti tokenům rozdaným v ruce z {result.czech(sharp['A'][0])} a proti krokům permutovaným mezi slovy z {result.czech(sharp['B'][0])}; verdikt chce obě nad 3, jeden krok na stránku se tedy {'potvrdil' if above else 'nepotvrdil'}.",
         numbers=tuple(numbers),
         null=f"A tokeny rozdané stránkám znovu v ruce, B množiny kroků permutované mezi slovy ({DRAWS} losů)",
-        check=result.Check(passed, "plant (polovina tokenů stránky přelosovaná na slova jednoho kroku) má být nad oběma nulami se z > 3 v obou průchodech" + (", prošla." if passed else ", neprošla.")),
+        check=result.Check(passed, "plant (polovina tokenů stránky přelosovaná na slova jednoho kroku) má být nad oběma nulami se z > 3 v obou průchodech" + (", prošla." if passed else ", neprošla."), bounds=tuple(result.bound(f"plant z {null} {'letters' if letters else 'pieces'}", z[1], "> 3", label=f"z plantu proti nule {null} ({'s písmeny' if letters else 'jen kusy'})", z=True) for letters, (words, share, zs) in passes.items() for null, z in zs.items())),
         verdict=("platí" if above else "ne") if passed else "kontrola neprošla",
         facts=("I198",),
         reads="200 nejčastějších zapsaných slov knihy, jejich čtení skládá box.wheel.atlas (`sh` v devíti čteních, profil abecedy se neuplatní); tokeny v textu odstavců",

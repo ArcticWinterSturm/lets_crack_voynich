@@ -57,6 +57,7 @@ import argparse
 import itertools
 from box import result
 from box.wheel import atlas
+from box.control import streams
 from collections import Counter
 from dataclasses import dataclass
 from collections import defaultdict
@@ -120,7 +121,7 @@ def run(setting: box_sources.Sources) -> result.Result:
         sentence=f"200 nejčastějších slov knihy, {tests} testů pravidel (nula a: položky rozdané v prstenci, b: navíc řada v náhodném pořadí, {DRAWS} losů): " + "; ".join(said) + ".",
         numbers=tuple(numbers),
         null=f"položky kola rozdané znovu v prstenci, a navíc řada v náhodném pořadí ({DRAWS} losů každá)",
-        check=result.Check(True, "vlastní slova prstence 3 vyjdou jako celé položky a rám najde `okeeod` po `o d` a `lkeeol` po `l o` (jinak by skript spadl), prošla."),
+        check=result.Check(True, "vlastní slova prstence 3 vyjdou jako celé položky a rám najde `okeeod` po `o d` a `lkeeol` po `l o` (jinak by skript spadl), prošla.", bounds=(result.bound('own words whole', 1.0, '>= 1', label='vlastní slova prstence 3 celými položkami (bez losu)', sigma=0.0),)),
         verdict="ne" if all(n.value == 0 for n in numbers if n.name.startswith("rules over 3")) else "nerozhodnuto",
         facts=("I197",),
         reads="200 nejčastějších zapsaných slov knihy (všechny druhy lokusů), čtení skládá box.wheel.atlas v pevných čteních kanonu (profil abecedy se neuplatní)",
@@ -137,7 +138,7 @@ def measure_source(wheel: atlas.Wheel, name: str, words: list[atlas.Word], draws
     print(f"\n{'=' * 110}\n{name}: {len(words)} distinct words, {sum(w.count for w in words)} occurrences")
     out = {}
     for label, (produced, letters) in PASSES.items():
-        rng = random.Random(SEED)
+        rng = random.Random(streams.salted_seed(SEED))
         started = time.time()
         real = measure(wheel, words, produced, letters)
         print(f"\n-- {'produced signs removed (every e, initial q)' if produced else 'words as read'}; {'single letters allowed' if letters else 'pieces of two units and more only (no single letters)'}; real wheel measured in {time.time() - started:.0f} s", flush=True)

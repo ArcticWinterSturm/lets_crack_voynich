@@ -93,7 +93,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Prstenec 1 nad lepším z prstenců 3 a 4 o {values} bitu na slovo (ruce 1 / 2 / 3, `q` jako značka; z {zs} proti prstencům rozdaným náhodně); bity na slovo prstenců 1 / 3 / 4: {bits}.",
         numbers=tuple(numbers),
         null=f"položky rozdané mezi prstence 1, 3, 4 při stejných počtech ({DRAWS} losů)",
-        check=result.Check(passed, f"ruka 2 s 30 % slov se začátkem položky prstence 1 má vyjít se z ≥ 3 (z {result.czech(plant_z)})" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "z zasazeného textu"),)),
+        check=result.Check(passed, f"ruka 2 s 30 % slov se začátkem položky prstence 1 má vyjít se z ≥ 3 (z {result.czech(plant_z)})" + (", prošla." if passed else ", neprošla."), (result.Number("plant z", plant_z, "", "z zasazeného textu"),), bounds=result.control_bounds(control_run)),
         verdict=result.from_control(verdict.word),
         reads="jednotky abecedy kola se všemi čteními (prvních 64 čtení začátku), text odstavců po rukou; kolo f57v jeho čtením",
         banner=banner,

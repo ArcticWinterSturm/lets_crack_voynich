@@ -39,7 +39,7 @@ Option   --a-glyphs (a check of robustness asked by the review of voynich-24 aft
          are short by it: rho staying near -0.25 says the law is the text's, falling towards 0 says half of it is
          the canon's. Latin and italianmed are the same either way.
 
-Draws    one random stream per unit (a hand, a period text; box.result.draws).
+Draws    one random stream per unit (a hand, a period text; box.control.streams).
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/abbreviation_law.py [--transcription zl] [--alphabet rs_hook] > abbreviation_law_run.txt
@@ -63,7 +63,7 @@ from box import sources
 from pathlib import Path
 from collections import Counter
 from scipy.stats import spearmanr
-from box.result.draws import stream
+from box.control import streams
 from box.language import reading_units
 
 COST = "light"
@@ -114,7 +114,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Spearman log četnosti typu × délka v jednotkách ruce 1 / 2 / 3 {said('rho')} (z {said('z')}), latina v písmenech {band([r['rho'] for r in latin])}; sd / průměr délky ruce {said('cv')}, latina {band([r['cv'] for r in latin])}.",
         numbers=tuple(numbers),
         null="délky permutované mezi typy (200 losů)",
-        check=result.Check(found["passed"], f"POS: každý latinský text v písmenech pod nulou (nejvyšší z {result.czech(found['pos'])}); NEG: průměr nuly do 0,01 od nuly (nejvíc {result.czech(found['neg'])})" + (": prošla." if found["passed"] else ": neprošla.")),
+        check=result.Check(found["passed"], f"POS: každý latinský text v písmenech pod nulou (nejvyšší z {result.czech(found['pos'])}); NEG: průměr nuly do 0,01 od nuly (nejvíc {result.czech(found['neg'])})" + (": prošla." if found["passed"] else ": neprošla."), bounds=found["bounds"]),
         verdict=("platí" if law else "ne") if found["passed"] else "kontrola neprošla",
         facts=("I207",),
         reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky, délka v jednotkách kanonu; vedle háček r/s",
@@ -145,9 +145,9 @@ def analyse(setting: sources.Sources, a_glyphs: bool = False) -> dict:
 
     print("\n" + "=" * 110 + "\nMANUSCRIPT")
     hands = manuscript(setting)
-    rows = {name: measure([(units, size(units)) for units, _ in tokens], stream(SEED, name)) for name, tokens in hands.items()}
+    rows = {name: measure([(units, size(units)) for units, _ in tokens], streams.rng(SEED, name)) for name, tokens in hands.items()}
     for name, tokens in manuscript(setting.hooked()).items():
-        rows[f"{name}, rs_hook"] = measure([(units, size(units)) for units, _ in tokens], stream(SEED, name, "rs_hook"))
+        rows[f"{name}, rs_hook"] = measure([(units, size(units)) for units, _ in tokens], streams.rng(SEED, name, "rs_hook"))
     print_rows(rows)
     for name, tokens in hands.items():
         print_deciles(name, [(units, size(units)) for units, _ in tokens], frames=[frame for _, frame in tokens])
@@ -160,7 +160,7 @@ def analyse(setting: sources.Sources, a_glyphs: bool = False) -> dict:
         results[group] = {"letters": [], "syllables": []}
         print("\n" + "=" * 110 + f"\n{group.upper()}: {len(paths)} texts")
         for path in paths:
-            rng = stream(SEED, path.stem)
+            rng = streams.rng(SEED, path.stem)
             words = [w.lower() for w in cus.read_words(path, cv.READ_LIMIT)][:SIZE]
             if len(words) < SIZE:
                 print(f"  {path.stem}: {len(words)} words, left out (under {SIZE})")
@@ -205,7 +205,11 @@ def analyse(setting: sources.Sources, a_glyphs: bool = False) -> dict:
         print(f"  {stem} (letters / syllables):")
         print("    " + "  ".join(f"{w} {c}x {n}l {s}s" for w, c, n, s in words))
     print(f"\n[done in {time.time() - started:.0f} s]")
-    return {"hands": rows, "latin": latin, "pos": worst, "neg": drift, "passed": worst < -3 and drift <= 0.01, "banner": banner}
+    bounds = (
+        result.bound("POS", [r["z"] for r in latin], "< -3", label="nejvyšší z latinského textu v písmenech", summary="every", z=True),
+        result.bound("NEG", [abs(r["null mean"]) for r in every], "<= 0.01", label="největší |průměr rho nuly| přes texty", summary="every"),
+    )
+    return {"hands": rows, "latin": latin, "pos": worst, "neg": drift, "passed": worst < -3 and drift <= 0.01, "bounds": bounds, "banner": banner}
 
 
 def parse_args() -> argparse.Namespace:

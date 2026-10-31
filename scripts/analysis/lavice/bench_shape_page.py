@@ -196,7 +196,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"I(tvar; stránka | jádro, počet `e`) z {zs(b)} (ruce 1 / 2 / 3); `ch` u znaku z {zs(b, ' ch')}; lavice ano / ne z {zs(b, ' bench')}; `sh` z {zs(b, ' sh')}; k–t / p–f z {zs(runs['c'])}; podíl p–f proti posunu `e` z {zs(runs['c2'])}.",
         numbers=tuple(numbers),
         null=f"stránky zamíchané mezi tokeny téhož jádra ({NULL_DRAWS} losů)",
-        check=result.Check(not failed, f"zasazený preferovaný tvar stránky 0,2 a 0,4 má vyjít z ≥ 3 (T1b medián z {result.czech(page_z[0.2])} a {result.czech(page_z[0.4])}), rozdané hodnoty a vazba na slovo ne" + (f"; neprošla v {', '.join(failed)}." if failed else "; prošla."), tuple(result.Number(f"T1b page {share} z", z, "", f"z zasazené stránky {result.czech(share)} (T1b)") for share, z in page_z.items())),
+        check=result.Check(not failed, f"zasazený preferovaný tvar stránky 0,2 a 0,4 má vyjít z ≥ 3 (T1b medián z {result.czech(page_z[0.2])} a {result.czech(page_z[0.4])}), rozdané hodnoty a vazba na slovo ne" + (f"; neprošla v {', '.join(failed)}." if failed else "; prošla."), tuple(result.Number(f"T1b page {share} z", z, "", f"z zasazené stránky {result.czech(share)} (T1b)") for share, z in page_z.items()), bounds=tuple(found for key, registered in runs.items() if key in words for found in result.control_bounds(registered, key))),
         verdict=result.from_control("control failed" if words["b"].failed else words["b"].word),
         facts=("I216",),
         reads="zapsané EVA hlavní podoby slova, první vysoký znak slova (profil abecedy se neuplatní), text odstavců po rukou",

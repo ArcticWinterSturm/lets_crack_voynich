@@ -393,7 +393,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=sentence + f" Krok 2 ({len(gate)} strojů): z kroku nastavení mezi sousedními stránkami {' / '.join(result.czech(result.row_value(control_run, f'hand {h}', 'z')) for h in HANDS)}.",
         numbers=tuple(numbers),
         null=f"přebytky stránek zamíchané mezi stránkami ruky ({NULL_DRAWS} losů)",
-        check=result.Check(passed, f"stroj s nastavením, které jde po stránkách o ±2, má vyjít z ≥ 3 (medián z {result.czech(walk_z)}) a obrácení má najít pravá nastavení (rz {result.czech(walk_rz)}), náhodná nastavení ne" + (", prošla." if passed else ", neprošla: obrácení je pod rozlišením."), (result.Number("plant walk z", walk_z, "", "z zasazené chůze"), result.Number("plant walk rz", walk_rz, "", "rz nalezení pravých nastavení"))),
+        check=result.Check(passed, f"stroj s nastavením, které jde po stránkách o ±2, má vyjít z ≥ 3 (medián z {result.czech(walk_z)}) a obrácení má najít pravá nastavení (rz {result.czech(walk_rz)}), náhodná nastavení ne" + (", prošla." if passed else ", neprošla: obrácení je pod rozlišením."), (result.Number("plant walk z", walk_z, "", "z zasazené chůze"), result.Number("plant walk rz", walk_rz, "", "rz nalezení pravých nastavení")), bounds=result.control_bounds(control_run)),
         verdict=result.from_control(verdict.word),
         facts=("I224",),
         reads="zapsané EVA hlavní podoby slova (počet `e` vůči kostře, počet `i` v rodině `a`; profil abecedy se neuplatní), délky slov rukou pro tvar plantu; latina z box.sources.corpora",

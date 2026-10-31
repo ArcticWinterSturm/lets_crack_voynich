@@ -61,7 +61,7 @@ Labels    Second part (RemoteFox, 26 Oct 2026: "maybe the first letter is not a 
           labels included; where none, the same page any length, then the same hand), LABEL_DRAWS times;
           p = share of draws at least as high (l d r k t) / as low (v x). By hand.
 
-Draws     one random stream per set (box.result.draws).
+Draws     one random stream per set (box.control.streams).
 
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/f66r/column_char_line_info.py [--transcription zl] [--alphabet rs_hook] > column_char_line_info_run.txt
 In the battery: run(sources) (scripts/analysis/run_all.py).
@@ -81,7 +81,7 @@ from box.language import reading_units
 from box import result
 from box import sources
 from box.sources import f66r
-from box.result.draws import stream
+from box.control import streams
 from box.sources.alphabet import Alphabet
 
 COST = "heavy"
@@ -149,7 +149,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Sada A23 ({found['lines']} řádků): proti nule stránky {said(page)}; proti nule ruka × třída prvního slova {said(hand_c)}; proti nule stránka × poslední jednotka prvního slova {said(seam)}: {word}.",
         numbers=tuple(numbers),
         null="znaky permutované mezi řádky téže stránky (1), téže ruky se stejnou třídou prvního slova (3), téže stránky se stejnou poslední jednotkou prvního slova (4); 1000 losů",
-        check=result.Check(passed, "zasazené nastavení síly 0,10 (přední rám / jádro) musí dát S s p < 0,01 proti nulám (1) a (3): " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in plants.items()) + "."),
+        check=result.Check(passed, "zasazené nastavení síly 0,10 (přední rám / jádro) musí dát S s p < 0,01 proti nulám (1) a (3): " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in plants.items()) + ".", bounds=found["bounds"]),
         verdict=verdict if passed else "kontrola neprošla",
         facts=("I210", "A23"),
         reads="znak před řádkem a slova řádku z box.sources (Word.sign), jednotky hlavní podoby; f66r a f49v popisně; popisky v o",
@@ -185,42 +185,43 @@ def analyse(setting: sources.Sources) -> dict:
     started = time.time()
     print("\n== Book ==")
     print(header())
-    rows = report("A23 set, hands 1 2 3", a23, ("page", "hand", "hand x C"), stream(SEED, "A23"))
-    report("all L: marks, every hand", book_lines(text, "", False, alphabet), ("page", "hand", "hand x C"), stream(SEED, "all marks"))
+    rows = report("A23 set, hands 1 2 3", a23, ("page", "hand", "hand x C"), streams.rng(SEED, "A23"))
+    report("all L: marks, every hand", book_lines(text, "", False, alphabet), ("page", "hand", "hand x C"), streams.rng(SEED, "all marks"))
     for hand in "123":
-        report(f"A23 set, hand {hand}", [line for line in a23 if line.hand == hand], ("page", "hand x C"), stream(SEED, "A23", hand))
-    report("A23 set, rs_hook", book_lines(text, A23_HANDS, True, hooked), ("page", "hand x C"), stream(SEED, "A23 rs_hook"))
-    report("A23 set, I(glyph; X | C) (not used)", a23, ("page",), stream(SEED, "A23 conditional"), conditional=True)
-    bands("A23 set, by the place of the word", a23, stream(SEED, "bands"))
+        report(f"A23 set, hand {hand}", [line for line in a23 if line.hand == hand], ("page", "hand x C"), streams.rng(SEED, "A23", hand))
+    report("A23 set, rs_hook", book_lines(text, A23_HANDS, True, hooked), ("page", "hand x C"), streams.rng(SEED, "A23 rs_hook"))
+    report("A23 set, I(glyph; X | C) (not used)", a23, ("page",), streams.rng(SEED, "A23 conditional"), conditional=True)
+    bands("A23 set, by the place of the word", a23, streams.rng(SEED, "bands"))
 
     seam = seam_page_null(a23)
 
     print("\n== Control: planted setting in the A23 set ==")
     print(header())
-    plants = {}
+    plants, bounds = {}, []
     for kind in ("front", "core"):
         for strength in STRENGTHS:
-            rng = stream(SEED, "plant", kind, strength)
+            rng = streams.rng(SEED, "plant", kind, strength)
             found = report(f"plant {kind}, strength {strength:.2f}", planted(a23, kind, strength, rng), ("page", "hand x C"), rng, PLANT_DRAWS)
             if strength == 0.10:
                 plants[f"plant {kind}"] = found["page"]["S"]["p"] < 0.01 and found["hand x C"]["S"]["p"] < 0.01
+                bounds += [result.bound(f"plant {kind} {null}", found[null]["S"]["p"], "< 0.01", label=f"p zasazeného nastavení {kind} proti nule {null}", sigma=result.share_sigma(found[null]["S"]["p"], PLANT_DRAWS)) for null in ("page", "hand x C")]
 
     print("\n== f66r: the column signs of his paper reading and their lines (descriptive) ==")
     paper = f66r_lines()
     print(sources.banner(f66r.paper_text()[1]))
     print(f"{len(paper)} lines with a sign and text; signs: " + " ".join(f"{g} {n}" for g, n in Counter(line.glyph for line in paper).most_common()))
-    small_page("f66r", paper, stream(SEED, "f66r"))
+    small_page("f66r", paper, streams.rng(SEED, "f66r"))
 
     print("\n== f49v: the column signs and the line under each (his reading, descriptive) ==")
     page = setting.page("f49v", kind="LP")
     print(sources.banner(page))
     column = f49v_lines(page)
     print(f"{len(column)} lines with a sign; signs: " + " ".join(f"{g} {n}" for g, n in Counter(line.glyph for line in column).most_common()))
-    small_page("f49v", column, stream(SEED, "f49v"))
+    small_page("f49v", column, streams.rng(SEED, "f49v"))
 
-    labels = labels_section(setting, text, stream(SEED, "labels"))
+    labels = labels_section(setting, text, streams.rng(SEED, "labels"))
     print(f"\ntime {time.time() - started:.0f} s")
-    return {"a23": rows, "seam": seam, "plants": plants, "labels": labels, "lines": len(a23), "banner": banner}
+    return {"a23": rows, "seam": seam, "plants": plants, "bounds": tuple(bounds), "labels": labels, "lines": len(a23), "banner": banner}
 
 
 def print_prediction() -> None:
@@ -487,7 +488,7 @@ def seam_page_null(a23: list[Line]) -> dict[str, dict[str, float]]:
     page at once, which null (1) and null (3) each hold only half of. Its own random generator, so that the
     numbers of the other sections stay as they were.
     """
-    rng = stream(SEED, "page x last")
+    rng = streams.rng(SEED, "page x last")
     lasts = last_units(a23)
     groups = Counter(f"{line.page}/{last}" for line, last in zip(a23, lasts))
     glyphs: dict[str, set[str]] = {}

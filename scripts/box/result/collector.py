@@ -22,9 +22,13 @@ import dataclasses
 from pathlib import Path
 
 from box.result.result import Check
+from box.result.margin import Bound
+from box.result.margin import MARGIN
 from box.result.result import czech
 from box.result.result import Number
 from box.result.result import Result
+from box.result.result import BORDERLINE
+from box.result.result import UNREPEATED
 
 TOML = "analysis_results.toml"
 MARKDOWN = "analysis.md"
@@ -127,7 +131,7 @@ def markdown(run: dict, results: list[Result], old: tuple[dict, list[Result]] | 
 
 def header_sentence(run: dict, results: list[Result]) -> str:
     seconds = sum(r.seconds for r in results if not math.isnan(r.seconds))
-    failed = sum(1 for r in results if r.check.passed is False)
+    failed = sum(1 for r in results if control_failed(r))
     broken = sum(1 for r in results if r.verdict == "spadla")
     sentence = (
         f"Běh {run['started']} (commit `{run['commit']}`), {len(results)} analýz za {duration(seconds)}"
@@ -136,6 +140,10 @@ def header_sentence(run: dict, results: list[Result]) -> str:
     )
     if failed or broken:
         sentence += f" Kontrola neprošla u {failed}, spadlo {broken}: jejich čísla nejsou fakt."
+    borderline = sum(1 for r in results if r.verdict in (BORDERLINE, UNREPEATED))
+    if borderline:
+        sentence += f" Hraničních {borderline}: kontrola stojí blízko svého prahu, jejich výsledek není fakt."
+    sentence += f" Kontrola platí, jen když projde s rezervou (rozhodující číslo aspoň {czech(MARGIN)} σ od prahu), nebo na hranici ve většině z 5 nezávislých losů; to druhé je „hraniční“, ne fakt."
     return sentence + f" Celý výpis každé analýzy leží vedle jako `<jméno>_run.txt`, čísla pro agenty v `{TOML}`."
 
 
@@ -183,10 +191,40 @@ def said(result: Result) -> str:
     codes = f" ({', '.join(result.facts)})" if result.facts else ""
     if result.verdict == "spadla":
         return f"- ✖ **{result.title}**{codes}: spadla, výsledek není; chyba ve `{result.log}`."
-    mark = "⚠ " if result.check.passed is False else ""
-    flag = " Kontrola neprošla, čísla nejsou fakt." if result.check.passed is False else ""
-    control = f" Kontrola: {result.check.what}" if result.check.what else ""
-    return f"- {mark}**{result.title}**{codes}, {result.verdict}: {result.sentence}{control}{flag}"
+    check = result.check
+    failed = control_failed(result)
+    borderline = result.verdict in (BORDERLINE, UNREPEATED)
+    mark = "⚠ " if failed else "◐ " if borderline else ""
+    word = f"{result.verdict}, ne fakt" if borderline else result.verdict
+    control = f" Kontrola: {check.what}" if check.what else ""
+    flag = " Kontrola neprošla, čísla nejsou fakt." if failed else ""
+    return f"- {mark}**{result.title}**{codes}, {word}: {result.sentence}{control}{margin_said(result)}{flag}"
+
+
+def control_failed(result: Result) -> bool:
+    """The control failed: by the borderline rule, or plainly (not near the threshold, or no margin measured)."""
+    if result.verdict in (BORDERLINE, UNREPEATED):
+        return False
+    return result.verdict == "kontrola neprošla" or result.check.passed is False
+
+
+def margin_said(result: Result) -> str:
+    """What the battery's borderline rule found, in Czech; empty for a control with a margin or none."""
+    check = result.check
+    if check.standing == "bez rozhodujícího čísla":
+        return " Rezerva kontroly se neměří (analýza neudává rozhodující číslo)."
+    if check.standing in ("", "s rezervou"):
+        return ""
+
+    nearest = check.nearest()
+    where = f" Kontrola je na hranici: {nearest.label or nearest.name} {czech(nearest.value)} proti prahu {nearest.op} {czech(nearest.threshold)}, rezerva {czech(check.margin())} σ (s rezervou až od {czech(MARGIN)} σ)"
+    own = f"; v registrovaném losu analýza řekla „{result.analysis_verdict}“"
+    if check.standing == UNREPEATED:
+        return f"{where}; drahá analýza, losy se neopakovaly: hraniční, ne fakt{own}."
+    times = sum(check.repeats)
+    if check.standing == BORDERLINE:
+        return f"{where}; v {len(check.repeats)} nezávislých losech prošla {times}×: hraniční, ne fakt{own}."
+    return f"{where}; v {len(check.repeats)} nezávislých losech prošla jen {times}×{own}."
 
 
 def readme(folder: Path, run: dict, results: list[Result]) -> str:
@@ -200,7 +238,7 @@ def readme(folder: Path, run: dict, results: list[Result]) -> str:
         "otazka": "Současný pohled analýzami na rukopis: každá analýza jednou větou s kontrolou, změny proti minulému běhu.",
         "mira": "každá analýza svou (analysis_results.toml)",
         "nula": "každá analýza svou",
-        "kontrola": f"u každé analýzy zvlášť; neprošla u {sum(1 for r in results if r.check.passed is False)} z {len(results)}",
+        "kontrola": f"u každé analýzy zvlášť; neprošla u {sum(1 for r in results if control_failed(r))} z {len(results)}, hraniční u {sum(1 for r in results if r.verdict in (BORDERLINE, UNREPEATED))}",
         "skript": "scripts/analysis/run_all.py",
         "skripty": ["scripts/analysis/run_all.py", *sorted({result.script for result in results if result.script})],
         "commit": run["commit"],
@@ -227,19 +265,21 @@ def to_toml(run: dict, results: list[Result]) -> str:
             lines.append(f"{key} = {toml_value(value)}")
         lines.append(f"check = {inline_check(result.check)}")
         lines.append("numbers = [")
-        lines += [f"  {inline_number(number)}," for number in result.numbers]
+        lines += [f"  {inline_table(number)}," for number in result.numbers]
         lines.append("]")
     return "\n".join(lines) + "\n"
 
 
 def inline_check(check: Check) -> str:
     passed = "" if check.passed is None else f"passed = {toml_value(check.passed)}, "
-    numbers = ", ".join(inline_number(number) for number in check.numbers)
-    return f"{{ {passed}what = {toml_value(check.what)}, numbers = [{numbers}] }}"
+    numbers = ", ".join(inline_table(number) for number in check.numbers)
+    bounds = ", ".join(inline_table(found) for found in check.bounds)
+    rest = f"standing = {toml_value(check.standing)}, margin = {toml_value(check.margin())}, bounds = [{bounds}], repeats = {toml_value(check.repeats)}, repeat_margins = {toml_value(check.repeat_margins)}"
+    return f"{{ {passed}what = {toml_value(check.what)}, numbers = [{numbers}], {rest} }}"
 
 
-def inline_number(number: Number) -> str:
-    return "{ " + ", ".join(f"{key} = {toml_value(value)}" for key, value in dataclasses.asdict(number).items()) + " }"
+def inline_table(record: Number | Bound) -> str:
+    return "{ " + ", ".join(f"{key} = {toml_value(value)}" for key, value in dataclasses.asdict(record).items()) + " }"
 
 
 def toml_value(value) -> str:

@@ -22,7 +22,7 @@ Checks   Latin from every latin_* text of data/period in the fixed substitution 
 What is merged   the numbers of e from 4 up.
 Reading  box.sources under the battery's transcription and alphabet (his readings where he made them, ZL elsewhere,
          by default), page_turn_jump.whole_hands (MDL reading per type, whole hands). Draws: one random stream per
-         unit (a hand and variable, a shape and Latin text; box.result.draws).
+         unit (a hand and variable, a shape and Latin text; box.control.streams).
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/stranka/page_autocorrelation.py [--transcription zl] [--alphabet rs_hook] > page_autocorrelation_run.txt
@@ -42,7 +42,7 @@ from box import result
 from box import sources
 from pathlib import Path
 from collections import Counter
-from box.result.draws import stream
+from box.control import streams
 from box.language import word_order
 from analysis.stranka import page_turn_jump as ptj
 from analysis.stranka import gallows_e_setting as ges
@@ -108,7 +108,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Autokorelace středního počtu e stránek na vzdálenost 1 ruce 1 / 2 / 3 {said('r1')} (z {said('z1')}), pokles do 16 stránek z {said('zfall')}: " + "; ".join(f"ruka {h} {czech_word[w]}" for h, w in words.items()) + ".",
         numbers=tuple(numbers),
         null="středy stránek permutované uvnitř ruky (20 losů)",
-        check=result.Check(found["passed"], "latina s e volným po stránce plochá, s driftem klesá, po slově plochá (tvar každé ruky): " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + "."),
+        check=result.Check(found["passed"], "latina s e volným po stránce plochá, s driftem klesá, po slově plochá (tvar každé ruky): " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + ".", bounds=found["bounds"]),
         verdict=verdict_word_ if found["passed"] else "kontrola neprošla",
         facts=(),
         reads="jedno čtení typu slova (MDL), celé ruce; jen slova s vysokým znakem, stránky s ≥ 20 hodnotami",
@@ -137,7 +137,7 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
     results = {}
     for name, text in hands.items():
         for variable in VARIABLES:
-            results[(name, variable)] = measure(text, variable, stream(SEED, name, variable))
+            results[(name, variable)] = measure(text, variable, streams.rng(SEED, name, variable))
             print_row(f"{name}, {variable}", results[(name, variable)])
 
     paths = sorted(PERIOD.glob("latin_*.txt"))[::stride]
@@ -145,12 +145,12 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
     pooled = cv.Lines("hands 1-3", pooled_lines, [p for h in hands.values() for p in h.pages])
     seam = cv.SeamTable.of(pooled)
     units = [u for u, _ in Counter(u for w in pooled.tokens() for u in w).most_common(30)]
-    book = word_order.BookWords.of(pooled, stream(SEED, "book"))
+    book = word_order.BookWords.of(pooled, streams.rng(SEED, "book"))
     numbers = [ges.count_core_e(w) for line in pooled_lines for w in line if ges.has_high(w)]
     rows: dict[tuple[str, str], list[dict]] = {}
     for shape_name, shape in hands.items():
         for k, path in enumerate(paths, 1):
-            rng = stream(SEED, shape_name, path.stem)
+            rng = streams.rng(SEED, shape_name, path.stem)
             base, _, _ = pce.base_text(path, seam, units, book, shape, rng)
             base = ptj.without_cycle(base)
             texts = {
@@ -167,7 +167,7 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
         print_row(f"{shape_name}, {candidate}", {k: float(np.nanmedian([m[k] for m in ms])) for k in ms[0]})
 
     print("\n" + "=" * 110 + "\nCHECKS AND VERDICT")
-    passed, checks = {}, {}
+    passed, checks, bounds = {}, {}, []
     for shape_name in hands:
         med = lambda c, key: float(np.nanmedian([m[key] for m in rows[(shape_name, c)]]))  # noqa: E731
         k1 = abs(med("(ii) page", "z1")) < 2
@@ -175,11 +175,18 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
         k3 = abs(med("(iii) word", "z1")) < 2
         passed[shape_name] = k1 and k2 and k3
         checks.update({f"K1 {shape_name}": k1, f"K2 {shape_name}": k2, f"K3 {shape_name}": k3})
+        texts = lambda c, key: [m[key] for m in rows[(shape_name, c)]]  # noqa: E731
+        bounds += [
+            result.bound(f"K1 {shape_name}", texts("(ii) page", "z1"), "< 2", label=f"K1 po stránce, |z(1)| (tvar {shape_name})", z=True, absolute=True),
+            result.bound(f"K2 z1 {shape_name}", texts("drift", "z1"), ">= 3", label=f"K2 drift, z(1) (tvar {shape_name})", z=True),
+            result.bound(f"K2 zfall {shape_name}", texts("drift", "zfall"), ">= 2", label=f"K2 drift, z(1 − 16) (tvar {shape_name})", z=True),
+            result.bound(f"K3 {shape_name}", texts("(iii) word", "z1"), "< 2", label=f"K3 po slově, |z(1)| (tvar {shape_name})", z=True, absolute=True),
+        ]
         print(f"  shape of {shape_name}: K1 (ii) z(1) {med('(ii) page', 'z1'):+.1f} -> {verdict_word(k1)};  K2 drift z(1) {med('drift', 'z1'):+.1f}, z(1 - 16) {med('drift', 'zfall'):+.1f} -> {verdict_word(k2)};  K3 (iii) z(1) {med('(iii) word', 'z1'):+.1f} -> {verdict_word(k3)}")
     for (name, variable), r in results.items():
         print(f"  {name}, {variable}: {r['pages']} pages, r(1) {r['r1']:+.3f} (z {r['z1']:+.1f}, the rule sees r(1) >= {3 * r['sd1']:.2f}), r(16) {r['r16']:+.3f}, z(1 - 16) {r['zfall']:+.1f}  -> {verdict(r)}{'' if passed[name] else '  (checks failed: no verdict)'}")
     print(f"\n[done in {time.time() - started:.0f} s]")
-    return {"hands": {name: results[(name, "e")] for name in hands}, "checks": checks, "passed": all(checks.values()), "banner": banner}
+    return {"hands": {name: results[(name, "e")] for name in hands}, "checks": checks, "passed": all(checks.values()), "bounds": tuple(bounds), "banner": banner}
 
 
 def parse_args() -> argparse.Namespace:

@@ -103,7 +103,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"(a) po `qo` jdou jednotky po řadě dopředu proti `o` o {said('forward', 'value')} (z {said('forward', 'z')}); (b) R vzdáleností mezi `q`-slovy mod 17 v písmenech z {said('phase letters', 'z')}, v jednotkách z {said('phase units', 'z')}; (c) `qo-` po `-y` {said('after y', 'value')}× (z {said('after y', 'z')}), po `-e` {said('after e', 'value')}× (ruce 1 / 2 / 3).",
         numbers=tuple(numbers),
         null=f"(a) jednotky po `qo` / `o` zamíchané ve slově, (b) a (c) slova zamíchaná v řádku ({DRAWS} losů)",
-        check=result.Check(passed, f"ruka 2 s `q` vždy po 17 písmenech má mít R ≥ 0,5 a z ≥ 3 (R {result.czech(plant_r)}, z {result.czech(plant_z)})" + (", prošla." if passed else ", neprošla.") + " (a) a (c) zasazený text nemají.", (result.Number("plant R", plant_r, "", "R zasazeného textu"), result.Number("plant z", plant_z, "", "z zasazeného textu"))),
+        check=result.Check(passed, f"ruka 2 s `q` vždy po 17 písmenech má mít R ≥ 0,5 a z ≥ 3 (R {result.czech(plant_r)}, z {result.czech(plant_z)})" + (", prošla." if passed else ", neprošla.") + " (a) a (c) zasazený text nemají.", (result.Number("plant R", plant_r, "", "R zasazeného textu"), result.Number("plant z", plant_z, "", "z zasazeného textu")), bounds=result.control_bounds(control_run)),
         verdict=result.from_control(verdict.word),
         facts=("I232",),
         reads="první čtení jednotek abecedy kola, text odstavců po rukou",

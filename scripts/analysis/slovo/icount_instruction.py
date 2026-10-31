@@ -92,6 +92,7 @@ import time
 import random
 import argparse
 import numpy as np
+from box.control import streams
 from box.language import e_state
 from box.plaintext import latin17
 from box.wheel import machine_spaces
@@ -546,7 +547,7 @@ def probe() -> None:
     fit = Fit()
     letters = latin17.LatinModel.letters_of(latin17.PLANT_TEXT, 40_000, skip=2000)
     shim = Shim([w.readings()[0] for w in text.words() if w.readings()])
-    rng = random.Random(SEED + 999)
+    rng = random.Random(streams.salted_seed(SEED + 999))
     rows = {kind: placed(plant_tokens(write_plant(layout_of(text), kind, letters, shim, rng)), fit) for kind in ("step", "ring", "neg")}
     rows["shuffled"] = placed(shuffled(text, rng), fit)
     for name, data in rows.items():
@@ -590,7 +591,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Koncovka po stránkách z {zs('E')} (ruce 1 / 2 / 3); počet `i` a koncovka spolu ruce 2+3 r {result.czech(result.row_value(runs['K'], 'hands 2+3', 'r'))} (z {result.czech(result.row_value(runs['K'], 'hands 2+3', 'z'))}); prstenec dalšího slova z {zs('ring')}; posun mod 17 z {zs('step')}.",
         numbers=tuple(numbers),
         null="stránky zamíchané uvnitř kmene a počtu `i` (E), posuny zamíchané mezi stránkami (K), počty `i` zamíchané uvnitř vrstev (step, ring)",
-        check=result.Check(not verdicts["E"].failed, f"každá registrace má svůj zasazený text; neprošla u {', '.join(failed) or 'žádné'} ze {len(verdicts)} (verdikt je E)", tuple(result.Number(f"{key} control", float(not v.failed), "", f"kontrola {key} prošla") for key, v in verdicts.items())),
+        check=result.Check(not verdicts["E"].failed, f"každá registrace má svůj zasazený text; neprošla u {', '.join(failed) or 'žádné'} ze {len(verdicts)} (verdikt je E)", tuple(result.Number(f"{key} control", float(not v.failed), "", f"kontrola {key} prošla") for key, v in verdicts.items()), bounds=result.control_bounds(runs['E'], 'E')),
         verdict=result.from_control("control failed" if verdicts["E"].failed else verdicts["E"].word),
         facts=("I239", "I240"),
         reads="zapsané EVA pro rodinu `a` (počet `i`, koncovka), jednotky abecedy kola se všemi čteními pro umístění na kole; text odstavců po rukou; vedle háček r/s",
@@ -666,14 +667,14 @@ def measure_all(setting: sources.Sources) -> tuple[dict, dict, str]:
         layout = layout_of(texts[h])
         for k in range(REPLICATES):
             for kind in ("step", "ring", "neg"):
-                prng = random.Random(SEED * 10 + 100 * int(h) + 10 * k + ("step", "ring", "neg").index(kind))
+                prng = random.Random(streams.salted_seed(SEED * 10 + 100 * int(h) + 10 * k + ("step", "ring", "neg").index(kind)))
                 start = prng.randrange(len(letters))
                 ptokens = plant_tokens(write_plant(layout, kind, letters[start:] + letters[:start], shim, prng))
                 pdata = placed(ptokens, fit)
                 for key in ("step", "ring"):
                     runs[key].candidate(f"plant {kind}", f"hand {h} #{k}", pdata)
                 progress.advance(1, f"plant {kind} hand {h} #{k}")
-            sdata = placed(shuffled(texts[h], random.Random(SEED + 500 + 10 * int(h) + k)), fit)
+            sdata = placed(shuffled(texts[h], random.Random(streams.salted_seed(SEED + 500 + 10 * int(h) + k))), fit)
             for key in ("step", "ring"):
                 runs[key].candidate("shuffled", f"hand {h} #{k}", sdata)
             progress.advance(1, f"shuffled hand {h} #{k}")
@@ -689,7 +690,7 @@ def measure_all(setting: sources.Sources) -> tuple[dict, dict, str]:
     for h in HANDS:
         for line in examples(f"hand {h}", data[h]):
             print(line)
-    pdemo = placed(plant_tokens(write_plant(layout_of(texts["2"]), "ring", letters, Shim([w.readings()[0] for w in texts["2"].words() if w.readings()]), random.Random(SEED + 77))), fit)
+    pdemo = placed(plant_tokens(write_plant(layout_of(texts["2"]), "ring", letters, Shim([w.readings()[0] for w in texts["2"].words() if w.readings()]), random.Random(streams.salted_seed(SEED + 77)))), fit)
     for line in examples("plant ring (hand 2's layout)", pdemo):
         print(line)
 

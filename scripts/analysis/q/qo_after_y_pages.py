@@ -100,7 +100,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Slovo na `qo-` stojí po slově na `-y` {ratios}× častěji než jinde (ruce 1 / 2 / 3) a rozptyl té vazby mezi stránkami je proti vzorkování z {spreads}" + (": stránky se v ní neliší víc, než dá náhoda." if passed else "."),
         numbers=tuple(numbers),
         null=f"vazba stejná na každé stránce, k ~ Binomial(n_y, R × base), {DRAWS} losů",
-        check=result.Check(passed, f"zasazený text (ruka 2, každá druhá stránka bez vazby) má vyjít nad nulou se z ≥ 3, vyšel se z {result.czech(plant_z)}" + (" (prošla)." if passed else "."), (result.Number("plant z", plant_z, "", "z zasazeného textu"),)),
+        check=result.Check(passed, f"zasazený text (ruka 2, každá druhá stránka bez vazby) má vyjít nad nulou se z ≥ 3, vyšel se z {result.czech(plant_z)}" + (" (prošla)." if passed else "."), (result.Number("plant z", plant_z, "", "z zasazeného textu"),), bounds=result.control_bounds(control_run)),
         verdict=result.from_control(verdict.word),
         facts=("I234",),
         reads="kanonická (první) čtení jednotek, text odstavců po rukou",

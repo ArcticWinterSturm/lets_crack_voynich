@@ -263,7 +263,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Šev rukou 1 / 2 / 3 je {edges} bitu, proti stropu šifer bez stavu {result.czech(CEILING)} bitu z {zs}; stroj s polohou přenesenou přes slovo dá {result.czech(carried)} bitu, nejsilnější latina syrová {result.czech(latin)}.",
         numbers=tuple(numbers),
         null=f"slova permutovaná v řádku, stejný kód ({DRAWS} losů nuly v řádku)",
-        check=result.Check(passed, "stroj se stavem musí strop přeskočit, každý stroj bez stavu a latina pod ním, permutovaný text nad ním ne" + (": prošla." if passed else ": neprošla.")),
+        check=result.Check(passed, "stroj se stavem musí strop přeskočit, každý stroj bez stavu a latina pod ním, permutovaný text nad ním ne" + (": prošla." if passed else ": neprošla."), bounds=result.control_bounds(control_run)),
         verdict=result.from_control(verdict.word),
         facts=("I214",),
         reads="jedno čtení typu slova (MDL, box.control.hands), 10 000 tokenů na ruku; vedle háček r/s",

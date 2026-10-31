@@ -54,7 +54,7 @@ Null     the negative check N0 (a fixed letter substitution must lie above the h
          are not compared with a null, only with the candidates.
 Fit      a candidate fits a measure when the range of its texts (min to max) overlaps the range of hands 1 to 3.
 
-Draws    one random stream per unit (a hand, a period text and candidate; box.result.draws).
+Draws    one random stream per unit (a hand, a period text and candidate; box.control.streams).
 
 Run from data/:
 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/slovo/low_entropy_substitution.py [--transcription zl] [--alphabet rs_hook] > low_entropy_substitution_run.txt
@@ -76,7 +76,7 @@ from box import result
 from box import sources
 from pathlib import Path
 from collections import Counter
-from box.result.draws import stream
+from box.control import streams
 from box.language import word_order
 from box.language import stream_bits
 from collections.abc import Callable
@@ -165,7 +165,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Ruce 1 / 2 / 3: H uvnitř {said('H inside')} bitu, délka {said('length')}, typy {said('types M1')}, cena hláskování / H typu {said('ratio')}; nejlepší kandidát latiny {best} trefí {hits} ze {len(TARGETS)} cílů.",
         numbers=tuple(numbers),
         null="negativní kontrola N0 (pevná záměna písmen musí ležet nad rukama v H uvnitř); ruce se srovnávají s kandidáty",
-        check=result.Check(found["passed"], "NEG, POS, MOVE a slova z bigramu jednotek rukou (poměr u rukou): " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + "."),
+        check=result.Check(found["passed"], "NEG, POS, MOVE a slova z bigramu jednotek rukou (poměr u rukou): " + ", ".join(f"{k} {'prošla' if v else 'neprošla'}" for k, v in found["checks"].items()) + ".", bounds=found["bounds"]),
         verdict=("platí" if hits == len(TARGETS) else "ne") if found["passed"] else "kontrola neprošla",
         facts=("I203", "I204"),
         reads="jedno čtení typu slova (MDL), prvních 10 000 tokenů ruky; vedle háček r/s",
@@ -197,10 +197,10 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
     print(f"ending signs: {' '.join(cu.show((u,)) for u in classes.endings)};  body: {' '.join(cu.show((u,)) for u in classes.body)}")
 
     print("\n" + "=" * 110 + "\nMANUSCRIPT (same code)")
-    manuscript = {name: measure_text(text, stream(SEED, name)) for name, text in hands.items()}
+    manuscript = {name: measure_text(text, streams.rng(SEED, name)) for name, text in hands.items()}
     for name, text in manuscript_hands_rs_hook(setting).items():
-        manuscript[f"{name}, rs_hook"] = measure_text(text, stream(SEED, name, "rs_hook"))
-    rng = stream(SEED, "bigram words")
+        manuscript[f"{name}, rs_hook"] = measure_text(text, streams.rng(SEED, name, "rs_hook"))
+    rng = streams.rng(SEED, "bigram words")
     manuscript["check: hands' unit bigram"] = measure_text(bigram_words(pooled, shape, rng), rng)
     print_rows(manuscript)
     hand_rows = [manuscript[f"hand {h}"] for h in cu.HANDS]
@@ -218,7 +218,7 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
             words = [w.lower() for w in cus.read_words(path, cv.READ_LIMIT)]
             shared = []
             for candidate in CANDIDATES:
-                rng = stream(SEED, path.stem, candidate)
+                rng = streams.rng(SEED, path.stem, candidate)
                 encode, lost = make_encoder(candidate, words, classes, rng)
                 shared.append(f"{candidate.split()[0]} {lost}")
                 text = write(words[:SIZE], encode, shape, seam, classes.units, rng)
@@ -232,12 +232,16 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
         print(f"  [{time.time() - started:.0f} s]")
 
     print("\n" + "=" * 110 + "\nCHECKS (Latin)")
-    checks = report_checks(results["latin"], hand_rows)
+    checks, bounds = report_checks(results["latin"], hand_rows)
     check = manuscript["check: hands' unit bigram"]["ratio"]
     low, high = min(h["ratio"] for h in hand_rows), max(h["ratio"] for h in hand_rows)
     near = low - RATIO_NEAR <= check <= high + RATIO_NEAR
     print(f"  RATIO words of the hands' unit bigram: ratio {check:.3f} against the hands {low:.3f} to {high:.3f} (within {RATIO_NEAR})  -> {'pass' if near else 'FAIL'}")
     checks["RATIO"] = near
+    bounds += (
+        result.bound("RATIO low", check, f">= {low - RATIO_NEAR}", label="RATIO slova z bigramu jednotek rukou: poměr nad rozsahem rukou"),
+        result.bound("RATIO high", check, f"<= {high + RATIO_NEAR}", label="RATIO slova z bigramu jednotek rukou: poměr pod rozsahem rukou"),
+    )
     print("\n" + "=" * 110 + "\nFIT: the range of the texts (min - max) overlaps the range of hands 1 to 3")
     fitted = {group: report_fit(group, results[group], hand_rows) for group in results}
     best = {group: candidate for group, (candidate, _) in fitted.items()}
@@ -250,7 +254,7 @@ def analyse(setting: sources.Sources, stride: int = 1) -> dict:
     print(f"  {'hands 1-3':22}" + " ".join(cu.show(w) for w, _ in Counter(pooled.tokens()).most_common(20)))
     print(f"\nbest by the three targets: latin {best['latin']}, italianmed {best['italianmed']}")
     print(f"\n[done in {time.time() - started:.0f} s]")
-    return {"hands": manuscript, "best": best["latin"], "hits": fitted["latin"][1], "checks": checks, "passed": all(checks.values()), "banner": banner}
+    return {"hands": manuscript, "best": best["latin"], "hits": fitted["latin"][1], "checks": checks, "passed": all(checks.values()), "bounds": bounds, "banner": banner}
 
 
 def parse_args() -> argparse.Namespace:
@@ -435,7 +439,7 @@ def print_summary(group: str, by_candidate: dict[str, list[dict[str, float]]], h
     print(f"  {'hands 1/2/3':22}" + "".join(f"{' / '.join(word_order.fmt(h[m]) for h in hands):>22}" for m in MEASURES))
 
 
-def report_checks(latin: dict[str, list[dict[str, float]]], hands: list[dict[str, float]]) -> dict[str, bool]:
+def report_checks(latin: dict[str, list[dict[str, float]]], hands: list[dict[str, float]]) -> tuple[dict[str, bool], tuple[result.Bound, ...]]:
     def median(candidate: str) -> float:
         return float(np.nanmedian([r["H inside"] for r in latin[candidate]]))
 
@@ -447,7 +451,14 @@ def report_checks(latin: dict[str, list[dict[str, float]]], hands: list[dict[str
     medians = [median(c) for c in CANDIDATES]
     spread = max(medians) - min(medians)
     print(f"  MOVE medians of H inside over the candidates {min(medians):.3f} to {max(medians):.3f}, spread {spread:.3f} (needs >= 0.5)  -> {'pass' if spread >= 0.5 else 'FAIL'}")
-    return {"NEG": lowest > top, "POS": drop >= 1.0, "MOVE": spread >= 0.5}
+    values = {c: [r["H inside"] for r in latin[c]] for c in CANDIDATES}
+    low, high = min(CANDIDATES, key=median), max(CANDIDATES, key=median)
+    bounds = (
+        result.bound("NEG", values["N0 letter"], f"> {top}", label="NEG nejnižší H uvnitř latiny N0 nad nejvyšší rukou", summary="every"),
+        result.bound("POS", drop, ">= 1.0", label="POS pokles H uvnitř N0 → P+", sigma=math.hypot(result.median_sigma(values["N0 letter"]), result.median_sigma(values["P+ letter + e"]))),
+        result.bound("MOVE", spread, ">= 0.5", label="MOVE rozpětí mediánů H uvnitř přes kandidáty", sigma=math.hypot(result.median_sigma(values[low]), result.median_sigma(values[high]))),
+    )
+    return {"NEG": lowest > top, "POS": drop >= 1.0, "MOVE": spread >= 0.5}, bounds
 
 
 def report_fit(group: str, by_candidate: dict[str, list[dict[str, float]]], hands: list[dict[str, float]]) -> tuple[str, int]:

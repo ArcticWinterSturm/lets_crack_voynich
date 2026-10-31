@@ -197,7 +197,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Vazba slov bez okrajových slov řádku ruce {said('wl in')} bitu (z {said('wl in z')}), latina šifrovaná s pevným stavem a homofony ze slovníku ruky {result.czech(result.row_value(control_run, FIXED[0], 'wl in'))} (pravda {result.czech(result.row_value(control_run, FIXED[0], 'true'))}); F1 rukou {said('lm F1')}; okraje slov {said('edge')}.",
         numbers=tuple(numbers),
         null=f"slova zamíchaná v řádku ({DRAWS} losů, lm_gain {LM_DRAWS})",
-        check=result.Check(passed, f"šifra s pevným stavem má z ≥ 3 aspoň v 0,9 textů (řada {result.czech(shares[FIXED[0]])}, 68 míst {result.czech(shares[FIXED[1]])}), nula slov v řádku nanejvýš v 0,1 ({result.czech(shares['null words in line'])})" + (", prošla." if passed else ", neprošla."), tuple(result.Number(f"share {name}", value, "", f"podíl textů se z ≥ 3, {name}") for name, value in shares.items())),
+        check=result.Check(passed, f"šifra s pevným stavem má z ≥ 3 aspoň v 0,9 textů (řada {result.czech(shares[FIXED[0]])}, 68 míst {result.czech(shares[FIXED[1]])}), nula slov v řádku nanejvýš v 0,1 ({result.czech(shares['null words in line'])})" + (", prošla." if passed else ", neprošla."), tuple(result.Number(f"share {name}", value, "", f"podíl textů se z ≥ 3, {name}") for name, value in shares.items()), bounds=result.control_bounds(control_run)),
         verdict=result.from_control(verdict.word),
         facts=("I208",),
         reads="jedno čtení typu slova (MDL, box.control.hands), 10 000 tokenů na ruku; vedle háček r/s; latina z box.sources.corpora",

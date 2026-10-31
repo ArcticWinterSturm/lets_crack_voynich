@@ -391,7 +391,7 @@ def write_plant(layout: list[tuple[str, list[int]]], letters: list[int], target:
     """Wave 2's writer over the hand's layout; in a share of words the target item, the beak moved to it (jump) or not."""
     cells = machine_spaces.real_wheel()
     reachable = reach(cells, target)
-    rng, srng = random.Random(seed), random.Random(seed + 1)
+    rng, srng = random.Random(streams.salted_seed(seed)), random.Random(streams.salted_seed(seed + 1))
     spec = control.PlantSpec(phi=0.0, errors=SLIPS, foreign=FOREIGN)
     at, out = 0, []
     for page, lengths in layout:
@@ -472,7 +472,7 @@ def probe() -> None:
         target = target_units(group)
         for jump in (True, False):
             text = write_plant(layout_of(hand), letters, target, share, jump, SEED + 5, shim)
-            m = measure_jump(jump_data(Pairs.of(text), placer, group), random.Random(1))
+            m = measure_jump(jump_data(Pairs.of(text), placer, group), random.Random(streams.salted_seed(1)))
             print(f"  {group:3} share {share:.3f} target {'.'.join(target)} {'plant    ' if jump else 'plant neg'} " + "  ".join(f"{k} {m[k]:.3f}" if isinstance(m[k], float) else f"{k} {m[k]}" for k in SHOW) + f"  [{time.time() - started:.0f} s]", flush=True)
 
 
@@ -504,7 +504,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Další slovo po slově skupiny blíž cíli skoku (okno 45°) než nula stránky a švu: {said} (ruce 1 / 2 / 3); pod rozlišením (zasazený skok neprošel): {under or 'žádná'}.",
         numbers=tuple(numbers),
         null=f"podíl dalších slov u cíle rozdaný mezi dvojice téže stránky a třídy švu ({NULL_DRAWS} losů)",
-        check=result.Check(any(passed.values()), "zasazený skok (stroj vlny 2) má mít medián z ≥ 3, bez skoku z ≥ 3 nejvýš v 10 % textů; prošla u " + (", ".join(f"`{g}`" for g in GROUPS if passed[g]) or "žádné skupiny") + ".", tuple(n for n in numbers if n.name.startswith("plant z"))),
+        check=result.Check(any(passed.values()), "zasazený skok (stroj vlny 2) má mít medián z ≥ 3, bez skoku z ≥ 3 nejvýš v 10 % textů; prošla u " + (", ".join(f"`{g}`" for g in GROUPS if passed[g]) or "žádné skupiny") + ".", tuple(n for n in numbers if n.name.startswith("plant z")), bounds=tuple(found for name, registered in runs.items() for found in result.control_bounds(registered, name, grouped=True))),
         verdict=verdict,
         facts=("I243",),
         reads="všechna čtení slov v abecedě kola (první čtení určuje skupinu), text odstavců po rukou; f66r vedle jeho čtením po blocích papíru",
@@ -597,7 +597,7 @@ def measure_all(setting: sources.Sources) -> tuple[dict[str, control.Control], d
     for h in HANDS:
         shim = icount.Shim([t.canon for _, lines in hands[h] for line in lines for t in line if t])
         for k in range(REPLICATES):
-            prng = random.Random(SEED * 10 + 100 * int(h) + k)
+            prng = random.Random(streams.salted_seed(SEED * 10 + 100 * int(h) + k))
             start = prng.randrange(len(letters))
             rotated = letters[start:] + letters[:start]
             for group in GROUPS:

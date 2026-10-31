@@ -84,6 +84,7 @@ from box import report
 from box import result
 from box import control
 from box import sources
+from box.control import streams
 from box.wheel.device_letters import fold
 from box.wheel import BACK
 from box.wheel import FRONT
@@ -193,7 +194,7 @@ def run(setting: sources.Sources) -> result.Result:
         sentence=f"Zisk pravého `qokar` na q-řádcích {result.czech(numbers[0].value)} bodu, z {result.czech(numbers[1].value)} proti negativním textům (z a {result.czech(numbers[2].value)}; vysvětleno {int(numbers[3].value)} z {int(numbers[4].value)} slov); vedle gramatiky: {beside}.",
         numbers=tuple(numbers),
         null=f"zisk {NEGATIVE_NULLS} negativních textů téhož tvaru (náhodná slova s písmeny f66r a `q` na týchž místech)",
-        check=result.Check(passed, f"zasazená latina (17 písmen, 4 % chyb) má mít z ≥ 3 v ≥ 90 % ({plant_hits} z {len(plants)}), negativy nejvýš v 10 % ({negative_hits} z {len(negatives)})" + (", prošla." if passed else ", neprošla.")),
+        check=result.Check(passed, f"zasazená latina (17 písmen, 4 % chyb) má mít z ≥ 3 v ≥ 90 % ({plant_hits} z {len(plants)}), negativy nejvýš v 10 % ({negative_hits} z {len(negatives)})" + (", prošla." if passed else ", neprošla."), bounds=result.control_bounds(control_run)),
         verdict=result.from_control(verdict.word),
         facts=("I242",),
         reads="jeho přepis f66r z papíru po blocích (i pod ZL: bloky a znaky u řádků jsou jen na papíře), všechna čtení slov v abecedě běhu",
@@ -204,7 +205,7 @@ def run(setting: sources.Sources) -> result.Result:
 def measure_all(setting: sources.Sources, plant_count: int, negative_count: int, probe: bool) -> tuple[control.Control, control.Verdict, str]:
     geometry = load_geometry()
     real = real_board(geometry)
-    book = control.Book.of(control.hands(reading=setting.transcription, alphabet=setting.alphabet), random.Random(SEED + 1))
+    book = control.Book.of(control.hands(reading=setting.transcription, alphabet=setting.alphabet), random.Random(streams.salted_seed(SEED + 1)))
     qlines, plain_lines, labels, signs, all_lines = load_lines(setting.alphabet)
     run = control.Control("qline_moves", RULE, measure, seed=SEED, spec=None, script=__file__, alphabet=setting.alphabet, streams="row")
     banner = sources.banner(f66r.lines("paper", setting.alphabet)[0][0], wheel.items(1), wheel.glyphs(1))
@@ -221,7 +222,7 @@ def measure_all(setting: sources.Sources, plant_count: int, negative_count: int,
     print("null a: qokar swapped with " + ", ".join(f"r{geometry.slots[b.anchor].ring}.{geometry.slots[b.anchor].place} {real.texts[b.anchor]}" for b in boards[1:]))
     STATE.update(geometry=geometry, boards=boards)
     plants = [plant_text(geometry, real, MAIN, qlines, book, k) for k in range(plant_count)]
-    negatives = [negative_text(plant.lines, qlines, random.Random(SEED + 500 + k)) for k, plant in enumerate(plants)]
+    negatives = [negative_text(plant.lines, qlines, random.Random(streams.salted_seed(SEED + 500 + k))) for k, plant in enumerate(plants)]
     STATE.update(qlines=qlines, negative_nulls=negative_count)
     progress = report.Progress(report.job_name(), total=(2 * plant_count + 3 + len(GRAMMARS)) * (1 + negative_count), part="rows")
 
@@ -235,7 +236,7 @@ def measure_all(setting: sources.Sources, plant_count: int, negative_count: int,
         print(run.report(verdict))
         return run, verdict, banner
 
-    selfcit = self_citation_lines(qlines, plain_lines, random.Random(SEED + 900))
+    selfcit = self_citation_lines(qlines, plain_lines, random.Random(streams.salted_seed(SEED + 900)))
     row_with_null(run, "post hoc", "self-citation", MAIN, selfcit, progress)
     row_with_null(run, "manuscript", "q-lines", MAIN, qlines, progress)
     for name in GRAMMARS:
@@ -249,7 +250,7 @@ def measure_all(setting: sources.Sources, plant_count: int, negative_count: int,
 
     print_signs(geometry, real, qlines, all_lines, signs, labels)
 
-    print_null_b(geometry, real, qlines, plain_lines, random.Random(SEED + 700))
+    print_null_b(geometry, real, qlines, plain_lines, random.Random(streams.salted_seed(SEED + 700)))
     print_explanations(geometry, real, qlines, labels)
     for line in qlines:
         if line[0].locus == "f66r.54":
@@ -298,7 +299,7 @@ def row_with_null(run: control.Control, kind: str, name: str, grammar: str, line
         row = run.manuscript(name, data, verdict=kind == "manuscript")
     progress.advance(1, name)
     count = STATE["negative_nulls"]
-    negatives = [(grammar, negative_text(lines, STATE["qlines"], random.Random(SEED + 1000 + j))) + ((starts,) if starts is not None else ()) for j in range(count)]
+    negatives = [(grammar, negative_text(lines, STATE["qlines"], random.Random(streams.salted_seed(SEED + 1000 + j)))) + ((starts,) if starts is not None else ()) for j in range(count)]
     run.null(row, negatives, "value")
     progress.advance(count, name)
 
@@ -647,7 +648,7 @@ def plant_text(geometry: Geometry, real: Board, grammar: str, qlines: list, book
     the number of moves and pieces, each move and each piece; control.write lays the words on the lines of the
     q-lines (cycled) and adds the box's local errors; lines with >= MIN_Q q-words are kept.
     """
-    rng = random.Random(SEED + 100 + k)
+    rng = random.Random(streams.salted_seed(SEED + 100 + k))
     texts = sources.corpora.texts("latin")
     plain = [tuple(w) for w in fold(control.plain_words(texts[k % len(texts)].name, "latin", PLAIN_WORDS))]
     moves = moves_for(geometry, grammar)

@@ -9,6 +9,12 @@ The result box: what an analysis of the battery returns (Result) and the collect
 """
 
 from box.result.result import Check
+from box.result.margin import Bound
+from box.result.margin import bound
+from box.result.margin import MARGIN
+from box.result.margin import share_sigma
+from box.result.margin import median_sigma
+from box.result.result import REPEATS
 from box.result.result import COSTS
 from box.result.result import czech
 from box.result.result import Number
@@ -24,12 +30,19 @@ from box.result.result import row_value
 from box.result.result import from_control
 from box.result.result import control_passed
 from box.result.collector import previous_run
+from box.result.result import borderline
+from box.result.margin import control_bounds
 
 __all__ = [
+    "MARGIN",
+    "REPEATS",
     "COSTS",
     "VERDICTS",
     "alphabet_aware",
     "differences",
+    "borderline",
+    "bound",
+    "Bound",
     "Check",
     "Number",
     "Result",
@@ -38,7 +51,10 @@ __all__ = [
     "from_control",
     "load",
     "previous_run",
+    "median_sigma",
     "row_value",
+    "share_sigma",
+    "control_bounds",
     "control_passed",
     "stamped",
     "write",

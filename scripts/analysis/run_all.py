@@ -11,7 +11,13 @@ An analysis joins the battery by two names at its module level: run(sources) and
 leaves the heavy out). An analysis that reads the written EVA or the atlas in a fixed reading, so that the alphabet
 profile does not reach it, says ALPHABET_AWARE = False; under any profile but the canon the battery leaves it out
 and names it in the run (its canon numbers under another profile's name would be a silent lie). An analysis that raises is recorded as "spadla" with its traceback in its printout, the others
-run on, and the battery exits 1 at the end. --only into a folder that already has results replaces those analyses
+run on, and the battery exits 1 at the end.
+
+Borderline controls (box.result.borderline; RemoteFox 30 Oct 2026): a control whose deciding number stands less than
+box.result.MARGIN sigma from its threshold is run again, the whole analysis, in the draws of salts 1 to 5
+(box.control.streams.salted; printout <name>_draws_run.txt); passed in the majority -> verdict "hraniční", else
+"kontrola neprošla"; the numbers stay those of the registered draw (salt 0). A heavy analysis is not repeated (five
+times its hours) and is marked "hraniční (neopakováno)". --only into a folder that already has results replaces those analyses
 and keeps the rest (run.only says which were run again).
 
 Run from data/:
@@ -35,10 +41,12 @@ import sh
 from box import report
 from box import result
 from box import sources
+from box.control import streams
 
 ANALYSIS = Path(__file__).resolve().parent
 CANON = "canon"
 RUN = "\ndef run("
+DRAWS_LOG = "_draws_run.txt"
 
 
 def main() -> int:
@@ -132,10 +140,24 @@ def run_one(module, setting: sources.Sources, folder: Path) -> result.Result:
         print(f"battery: {name}, {setting.describe()}, started {started}")
         try:
             found = module.run(setting)
+            repeats = repeated(module, setting, folder / f"{name}{DRAWS_LOG}") if found.check.near() and module.COST == "light" else None
+            found = result.borderline(found, repeats)
         except Exception:
             traceback.print_exc()
             found = result.Result(name, name, "", "", (), "", result.Check(None, ""), "spadla")
     return result.stamped(found, script, setting.transcription, setting.profile, started, time.time() - began, log)
+
+
+def repeated(module, setting: sources.Sources, log: Path) -> list[result.Result]:
+    """The analysis again in the draws of salts 1 to REPEATS (its control was near the threshold), printed into log."""
+    out = []
+    with log.open("w", encoding="utf-8") as printout, contextlib.redirect_stdout(printout), contextlib.redirect_stderr(printout):
+        for salt in range(1, result.REPEATS + 1):
+            print(f"\n{'=' * 110}\nbattery: {name_of(module)} again, salt {salt} of {result.REPEATS} (the control was near its threshold)\n{'=' * 110}", flush=True)
+            with streams.salted(salt):
+                out.append(module.run(setting))
+            print(f"salt {salt}: control {'passed' if out[-1].check.passed else 'failed'}, margin {out[-1].check.margin():+.2f} sigma", flush=True)
+    return out
 
 
 def merged(earlier: list[result.Result], fresh: list[result.Result]) -> list[result.Result]:
