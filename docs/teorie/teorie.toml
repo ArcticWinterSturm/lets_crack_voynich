@@ -824,7 +824,7 @@ stav = "zkouseno_blbe"
 verdikt = "kolo nerozliší: kontrola míry kola neprošla (pravé čtení navrch v 9 až 11 z 18 plantů); lavice stojí na začátku běhu `e` (kniha 63 : 1, pět stránek 82 : 1), volbu lavice proti `e e` předpovídá znak před během; síto čte po slově `ee` i `e` (obal), kontrola s tím prošla (16 podmínek)"
 fakta = "I173"
 osa = "I"
-poznamka = "Kanon `ch` = `ee` je jeho (19. 10.), šablony čtení ho od 23. 10. značí jako hypotézu; levnou variantu do síta (`ee` | `e` jako alternativa po slově, ne osa) schválil 23. 10. Čtení `e` a vlastní jednotku jako osu měření, pravidlo „po vysokém znaku zvlášť, jinde lavicí“ jako kandidát doplnil agent."
+poznamka = "Kanon `ch` = `ee` je jeho (19. 10.), šablony čtení ho od 23. 10. značí jako hypotézu; levnou variantu do síta (`ee` | `e` jako alternativa po slově, ne osa) schválil 23. 10. Čtení `e` a vlastní jednotku jako osu měření, pravidlo „po vysokém znaku zvlášť, jinde lavicí“ jako kandidát doplnil agent. RemoteFox 31. 10.: na f49v.2 je `e` za lavicí s `f` kreslené jako pokračování lavice („trojlavice“, ZL `cfhh`) — podpora, že dvě `e` za sebou jsou lavice; ZL má takových prodloužených lavic 86 (T136, `data/remotefox_scan_observations.tsv`)."
 
 [[teorie]]
 id = "ain_aiin"

@@ -18,6 +18,17 @@ stav = "připomenout jemu; nikdo na tom nedělá."
 fakta = []
 
 [[ukol]]
+id = "T136"
+priorita = "P1"
+oddil = "Od RemoteFoxe"
+nazev = "Prodloužená lavice: `e` za lavicí kreslené jako její pokračování (trojlavice)"
+remotefox = true
+co = "(RemoteFox 31. 10. u f49v.2 `{ch}{cfh}ey`: „to e je tam zapsané jako lavice. je to jako trojlavice - podpora myšlenky že dvě e za sebou jsou lavice“; „jen tohle chce nezapomenout. ať to nezapadne“.) ZL totéž místo píše `ch{cfhh}y`; prodloužených lavic s `hh` je v ZL 86 (`cthh` 28, `ckhh` 28, `cphh` 11, `cfhh` 7, `chh` 7, `ckhhh` 3, `cthhh` 2), na jeho stránkách f58r.33, f85r1.17. Dál: projít je na skenech (je `e` vždy kreslené jako pokračování lavice?), ověřit, jak je čte kanon (`hh` → lavice + `e`?), a co z toho plyne pro `ch` = `ee` (teorie `lavice_ee_e`). Záznam: `data/remotefox_scan_observations.tsv`."
+pohled = "31. 10."
+stav = "zapsáno; nikdo na tom nedělá."
+fakta = []
+
+[[ukol]]
 id = "T125"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
