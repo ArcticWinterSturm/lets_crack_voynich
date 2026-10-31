@@ -4,7 +4,7 @@ reading_templates.py and corrected by him) loaded into the units of the canon, w
 
 Question: none; this is the loader. The pages he has read are a gold standard and replace the ZL transcription of
 those pages; every other page (and every unfilled template) stays ZL. Which pages are read is an explicit list,
-READ_BY_REMOTEFOX (RemoteFox 23 Oct 2026: f49v read, "ten zbytek udělám někdy jindy"; 31 Oct: f58r read); a test holds every other
+READ_BY_REMOTEFOX (RemoteFox 23 Oct 2026: f49v read, "ten zbytek udělám někdy jindy"; 31 Oct: f58r and f85r1 read); a test holds every other
 template equal to a fresh one from ZL, so a page he fills fails loud until it is added here.
 
 The notation (header of every file, docstring of reading_templates.py), and what it is loaded as:
@@ -60,7 +60,7 @@ from q_marker import tokenize
 from q_marker import PAGE_HEADER
 from canon_alphabet import unit_readings
 
-READ_BY_REMOTEFOX = ("f49v", "f66r", "f58r")
+READ_BY_REMOTEFOX = ("f49v", "f66r", "f58r", "f85r1")
 FIVE_PAGES = ("f66r", "f49v", "f58r", "f85r1", "f85r2")
 READINGS_DIR = Path("../remotefox/cteni")
 ZL = Path("ZL3b-n.txt")
