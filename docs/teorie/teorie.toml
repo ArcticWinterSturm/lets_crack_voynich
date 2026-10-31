@@ -951,3 +951,14 @@ osa = "I"
 remotefox = "31. 10.: „když je nějaké slovo ala otchedy tak za tím je qokchdy, jakože za t je prostě k slovo v jiném tvaru, ale divně podobné“; „neříkám že vždy, ale jako jen tak okem mám pocit že to vidím nějak moc často“."
 agent = "Výklad jako pootočení kola mezi slovy a test přes posuny po řadě doplnila controllerka; míru κ a nuly agentka."
 
+[[teorie]]
+id = "rym_stridani_prstencu"
+text = "Rým sousedů (`otar okar`, kus `o`+`t`/`k`+X) dělá pevný krok s přepnutím prstence: záměna `t`↔`k` je tentýž úhel kola čtený z jiného prstence."
+kdo = "oba"
+stav = "nezkouseno"
+verdikt = "otevřené; I249 je k tomu slepé (posun jen po řadě prstence 2). Na kole leží `t` a `k` nad sebou: 184° `karody` (p1, k) / místo 11 `t` (p2) / `tchor` (p3, t) / `teodar` (p4, t); 208° `kedar` (p3, k) nad `otodal` (p4, t), 0,2°; 137° `dkals` (p1) / `chety` (p3), 1,5°. Test: berou rýmující se sousedé kusy z položek nad sebou na kole víc než při kole s přeházenými úhly?"
+fakta = "I249, I213"
+osa = "I"
+remotefox = "31. 10.: „na mě jako na člověka to působí skoro jak když se to rýmuje, je to trochu zase to žvatlání šifry. zase reusuje nějak kusy“; „možná je to pevný krok a tohle dělá střídání prstenců nebo tak něco. nevím.“"
+agent = "Polohy `t`/`k` nad sebou z `box.sources.wheel.glyphs` a pásu `f57v_strips_q3.jpg` dohledala controllerka; návrh testu taky."
+
