@@ -18,6 +18,17 @@ stav = "připomenout jemu; nikdo na tom nedělá."
 fakta = []
 
 [[ukol]]
+id = "T137"
+priorita = "P2"
+oddil = "Od RemoteFoxe"
+nazev = "Divná slova: jak by je kolo složilo"
+remotefox = true
+co = "(RemoteFox 31. 10.: „ytaipom je fakt extremně divné slovo, přidej ho na seznam slov kde je dobré se podívat na to jak by je kolo složilo“.) Seznam `data/words_to_compose_on_wheel.tsv` (zatím `ytaipom`, f58r.34, v ZL jen jednou, `aip` pětkrát v knize). Pro každé slovo: složit ho z kroků kola podle kanonu (alternativy po výskytu), ukázat na položkách kola, kolik cest a kolik kroků to stojí, proti běžným slovům stejné délky."
+pohled = "31. 10."
+stav = "seznam založen; nikdo na tom nedělá."
+fakta = []
+
+[[ukol]]
 id = "T136"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
