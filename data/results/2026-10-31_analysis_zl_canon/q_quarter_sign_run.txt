@@ -1,0 +1,141 @@
+battery: q_quarter_sign, transcription zl, alphabet canon (sha256 61acb5910ca0), started 2026-10-31 01:00:45 UTC
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)
+CONTROL box.control 0.1: q_quarter_sign
+registered 2026-10-31T01:00:46Z before any measurement; rule sha256 5a4b848887c462b8bac4d3dfd41dc0c99f98bc86bd9364aaa7f19c00c51839cd
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.q.q_quarter_sign.measure_forward",
+ "measure sha256": "20eeca8e0a22f400e4ab7eea9c768f963e5f848a3f0fb69d5f1ebc089aca3d2f",
+ "name": "q_quarter_sign",
+ "plant": null,
+ "rule": {
+  "changes": "30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription and alphabet), every\n          row's null from its own stream (box.control streams=\"row\"; before, one stream through the rows in order).",
+  "checks": [
+   {
+    "candidates": "plant (b) letters",
+    "condition": "value >= 0.5",
+    "name": "plant's q on a phase",
+    "summary": "every"
+   },
+   {
+    "candidates": "plant (b) letters",
+    "condition": "z >= 3",
+    "name": "plant above the dealt lines",
+    "summary": "every"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant (b) letters",
+   "sd": "null sd",
+   "share": 0.25
+  },
+  "prediction": "the plant as the control says. (a): no difference, |z| < 2 (the row's order\n          is not visible in the words, I145 found the seam, not the order); (b): R inside the nulls, |z| < 2, in\n          both letters and units (a step of one place per letter would make 17 the period of the whole text, and\n          nobody has seen it); (c): -y 1.7 x as D4 says, z >= 3 in hands 2 and 3; -e under 1.2 x: the letter, not\n          the quarter.",
+  "show": [
+   "value",
+   "n",
+   "null mean",
+   "null sd",
+   "excess",
+   "z"
+  ]
+ },
+ "script": "q_quarter_sign.py",
+ "script sha256": "43aca74d48b14ee6c5f23c02433c7737e26542d4dfb47372d43d0d278081bc2b",
+ "seed": 2610,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "238444fd5bc3d1abc2902a603dbb85590fe50a43b5af8b490a677e0cab749a48"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  the plant as the control says. (a): no difference, |z| < 2 (the row's order
+            is not visible in the words, I145 found the seam, not the order); (b): R inside the nulls, |z| < 2, in
+            both letters and units (a step of one place per letter would make 17 the period of the whole text, and
+            nobody has seen it); (c): -y 1.7 x as D4 says, z >= 3 in hands 2 and 3; -e under 1.2 x: the letter, not
+            the quarter.
+changes of the tool after an earlier look (known before this run):
+  30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription and alphabet), every
+            row's null from its own stream (box.control streams="row"; before, one stream through the rows in order).
+  hand 1: 1477 lines, 10584 words, 1018 q words
+  hand 2: 1228 lines, 10847 words, 2119 q words
+  hand 3: 1186 lines, 11765 words, 1938 q words
+  hand 1 measured
+  hand 2 measured
+  hand 3 measured
+
+==============================================================================================================
+CONTROL TABLE (q_quarter_sign): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                          n                  null mean                    null sd                     excess                          z
+  plant (b) letters                1                     0.6435                       1896                     0.1971                     0.0154                     0.4464                     29.002
+  (a) forward after qo, against o | hand 1     1                    -0.0182                       3010                     0.0081                     0.0172                    -0.0262                     -1.530
+  (b) R of q distances mod 17 in letters | hand 1     1                     0.2722                        332                     0.2213                     0.0370                     0.0509                      1.378
+  (b) R of q distances mod 17 in units | hand 1     1                     0.3392                        332                     0.2917                     0.0347                     0.0474                      1.369
+  (c) qo- after -y | hand 1        1                      1.587                       2873                      1.070                     0.0443                     0.5174                     11.679
+  (c) qo- after -e | hand 1        1                     0.7196                     32.000                     0.6354                     0.4609                     0.0842                     0.1826
+  (c) qo- after -y or -e | hand 1     1                      1.577                       2905                      1.070                     0.0432                     0.5074                     11.747
+  (c) -e against -y | hand 1       1                    -0.8674                       2905                    -0.3817                     0.4874                    -0.4857                    -0.9965
+  (a) forward after qo, against o | hand 2     1                    -0.0880                       5915                    -0.0008                     0.0133                    -0.0873                     -6.546
+  (b) R of q distances mod 17 in letters | hand 2     1                     0.2708                       1160                     0.2613                     0.0190                     0.0095                     0.5025
+  (b) R of q distances mod 17 in units | hand 2     1                     0.4068                       1160                     0.3150                     0.0186                     0.0918                      4.930
+  (c) qo- after -y | hand 2        1                      1.684                       4732                      1.111                     0.0204                     0.5729                     28.051
+  (c) qo- after -e | hand 2        1                     0.4957                     21.000                     0.6725                     0.3610                    -0.1767                    -0.4895
+  (c) qo- after -y or -e | hand 2     1                      1.679                       4753                      1.108                     0.0202                     0.5710                     28.327
+  (c) -e against -y | hand 2       1                     -1.188                       4753                    -0.4635                     0.3680                    -0.7248                     -1.970
+  (a) forward after qo, against o | hand 3     1                    -0.1066                       6520                    -0.0042                     0.0121                    -0.1024                     -8.459
+  (b) R of q distances mod 17 in letters | hand 3     1                     0.2305                       1017                     0.2172                     0.0208                     0.0134                     0.6433
+  (b) R of q distances mod 17 in units | hand 3     1                     0.3488                       1017                     0.2656                     0.0217                     0.0832                      3.833
+  (c) qo- after -y | hand 3        1                      1.779                       4293                      1.116                     0.0259                     0.6625                     25.561
+  (c) qo- after -e | hand 3        1                     0.4645                     25.000                     0.8756                     0.4454                    -0.4111                    -0.9229
+  (c) qo- after -y or -e | hand 3     1                      1.771                       4318                      1.114                     0.0240                     0.6565                     27.314
+  (c) -e against -y | hand 3       1                     -1.314                       4318                    -0.2383                     0.4470                     -1.076                     -2.406
+
+CHECKS (fixed in the registration)
+  plant's q on a phase value >= 0.5 over plant (b) letters (every): worst +0.6435 of 1  -> pass
+  plant above the dealt lines z >= 3 over plant (b) letters (every): worst +29 of 1  -> pass
+
+POWER: the effect to see = 0.25 x the median excess of 'plant (b) letters', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  (a) forward after qo, against o | hand 1 value -1.53  power 1.00, effect seen at power 0.0659 = 0.15 of the reference  -> no (not z >= 3, power 1.00)
+  (b) R of q distances mod 17 in letters | hand 1 value +1.378  power 0.51, effect seen at power 0.142 = 0.32 of the reference  -> weak (power 0.51 under 0.8)
+  (b) R of q distances mod 17 in units | hand 1 value +1.369  power 0.59, effect seen at power 0.1331 = 0.30 of the reference  -> weak (power 0.59 under 0.8)
+  (c) qo- after -y | hand 1 value +11.68  power 0.32, effect seen at power 0.1702 = 0.38 of the reference  -> holds (z >= 3)
+  (c) qo- after -e | hand 1 value +0.1826  power 0.00, effect seen at power 1.771 = 3.97 of the reference  -> weak (power 0.00 under 0.8)
+  (c) qo- after -y or -e | hand 1 value +11.75  power 0.34, effect seen at power 0.1659 = 0.37 of the reference  -> holds (z >= 3)
+  (c) -e against -y | hand 1 value -0.9965  power 0.00, effect seen at power 1.872 = 4.19 of the reference  -> weak (power 0.00 under 0.8)
+  (a) forward after qo, against o | hand 2 value -6.546  power 1.00, effect seen at power 0.05121 = 0.11 of the reference  -> no (not z >= 3, power 1.00)
+  (b) R of q distances mod 17 in letters | hand 2 value +0.5025  power 1.00, effect seen at power 0.07281 = 0.16 of the reference  -> no (not z >= 3, power 1.00)
+  (b) R of q distances mod 17 in units | hand 2 value +4.93  power 1.00, effect seen at power 0.07155 = 0.16 of the reference  -> holds (z >= 3)
+  (c) qo- after -y | hand 2 value +28.05  power 0.99, effect seen at power 0.07846 = 0.18 of the reference  -> holds (z >= 3)
+  (c) qo- after -e | hand 2 value -0.4895  power 0.00, effect seen at power 1.387 = 3.11 of the reference  -> weak (power 0.00 under 0.8)
+  (c) qo- after -y or -e | hand 2 value +28.33  power 0.99, effect seen at power 0.07744 = 0.17 of the reference  -> holds (z >= 3)
+  (c) -e against -y | hand 2 value -1.97  power 0.00, effect seen at power 1.414 = 3.17 of the reference  -> weak (power 0.00 under 0.8)
+  (a) forward after qo, against o | hand 3 value -8.459  power 1.00, effect seen at power 0.04651 = 0.10 of the reference  -> no (not z >= 3, power 1.00)
+  (b) R of q distances mod 17 in letters | hand 3 value +0.6433  power 0.99, effect seen at power 0.07998 = 0.18 of the reference  -> no (not z >= 3, power 0.99)
+  (b) R of q distances mod 17 in units | hand 3 value +3.833  power 0.98, effect seen at power 0.0834 = 0.19 of the reference  -> holds (z >= 3)
+  (c) qo- after -y | hand 3 value +25.56  power 0.90, effect seen at power 0.09957 = 0.22 of the reference  -> holds (z >= 3)
+  (c) qo- after -e | hand 3 value -0.9229  power 0.00, effect seen at power 1.711 = 3.83 of the reference  -> weak (power 0.00 under 0.8)
+  (c) qo- after -y or -e | hand 3 value +27.31  power 0.95, effect seen at power 0.09233 = 0.21 of the reference  -> holds (z >= 3)
+  (c) -e against -y | hand 3 value -2.406  power 0.00, effect seen at power 1.717 = 3.85 of the reference  -> weak (power 0.00 under 0.8)
+  VERDICT: undecided
+  rule sha256 5a4b848887c462b8bac4d3dfd41dc0c99f98bc86bd9364aaa7f19c00c51839cd, registered 2026-10-31T01:00:46Z; 22 rows, 43 s
+
+for the eyes, hand 1: q distances in letters mod 17: 0:0.027 1:0.018 2:0.027 3:0.027 4:0.063 5:0.048 6:0.205 7:0.136 8:0.042 9:0.030 10:0.045 11:0.078 12:0.072 13:0.048 14:0.051 15:0.048 16:0.033
+  qo- after the last letter, ratio over 0.087 (pairs): -y 1.59 (2873), -l 0.78 (1542), -r 0.54 (1126), -aiin 1.18 (994), -o 0.81 (597), -s 0.21 (441), -ar 0.65 (357), -al 0.63 (237), -ain 0.46 (176), -d 0.95 (146)
+
+for the eyes, hand 2: q distances in letters mod 17: 0:0.026 1:0.032 2:0.030 3:0.027 4:0.036 5:0.062 6:0.140 7:0.150 8:0.055 9:0.057 10:0.050 11:0.073 12:0.084 13:0.055 14:0.053 15:0.039 16:0.032
+  qo- after the last letter, ratio over 0.192 (pairs): -y 1.68 (4732), -l 0.44 (927), -aiin 0.28 (836), -ar 0.27 (786), -ain 0.24 (544), -al 0.39 (520), -r 0.21 (469), -s 0.16 (226), -d 1.32 (126), -o 0.48 (109)
+
+for the eyes, hand 3: q distances in letters mod 17: 0:0.029 1:0.031 2:0.029 3:0.028 4:0.026 5:0.069 6:0.151 7:0.131 8:0.063 9:0.051 10:0.043 11:0.074 12:0.066 13:0.060 14:0.048 15:0.054 16:0.047
+  qo- after the last letter, ratio over 0.172 (pairs): -y 1.78 (4293), -aiin 0.43 (1306), -ar 0.34 (955), -l 0.58 (807), -al 0.56 (724), -ain 0.54 (706), -r 0.28 (451), -o 0.45 (339), -s 0.33 (249), -air 0.31 (224)

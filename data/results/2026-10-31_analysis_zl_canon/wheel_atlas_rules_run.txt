@@ -1,0 +1,999 @@
+battery: wheel_atlas_rules, transcription zl, alphabet canon (sha256 61acb5910ca0), started 2026-10-31 00:26:48 UTC
+check: ring 3 words whole items 18 of 18; frame rule on okeeod / lkeeol: 2 of 2 (P1 #7-8 `o d`: o + kee + od; P3 #8-9 `l o`: l + kee + ol)
+
+==============================================================================================================
+top200: 200 distinct words, 20922 occurrences
+
+-- words as read; single letters allowed; real wheel measured in 1 s
+   draw 1/20 done (2 s)
+   draw 2/20 done (3 s)
+   draw 3/20 done (5 s)
+   draw 4/20 done (6 s)
+   draw 5/20 done (7 s)
+   draw 6/20 done (9 s)
+   draw 7/20 done (10 s)
+   draw 8/20 done (11 s)
+   draw 9/20 done (13 s)
+   draw 10/20 done (14 s)
+   draw 11/20 done (15 s)
+   draw 12/20 done (17 s)
+   draw 13/20 done (18 s)
+   draw 14/20 done (19 s)
+   draw 15/20 done (21 s)
+   draw 16/20 done (22 s)
+   draw 17/20 done (23 s)
+   draw 18/20 done (25 s)
+   draw 19/20 done (26 s)
+   draw 20/20 done (27 s)
+   words composed 188 of 200 (missing a sign: 12); one piece 60; two pieces or more 128 words, 10166 occurrences; mean pieces 1.76
+   null a: mean pieces 1.76 (1.76 to 1.76), single-piece words 60 to 60
+   null b: mean pieces 1.76 (1.76 to 1.76), single-piece words 60 to 60
+
+   rule                                   real types  tokens |          null a tokens      z  best |          null b tokens      z  best
+   same row place, other quarter                 160   15969 |   14721.5 +-   770.5    1.6 15890 |   14533.5 +-   692.7    2.1 15765
+   same ray                                      160   15959 |   14279.0 +-   697.2    2.4 15269 |   14573.5 +-  1054.5    1.3 16242
+   row delta -5                                  133   13591 |   12213.9 +-   735.0    1.9 13645 |   12069.8 +-   640.2    2.4 14123
+   row delta +7                                  130   13574 |   11941.0 +-   904.7    1.8 13799 |   12059.6 +-   807.7    1.9 13562
+   row delta +5                                  123   12849 |   12608.0 +-   890.0    0.3 14697 |   12431.5 +-   778.5    0.5 14263
+   row delta -8                                  126   12669 |   12333.0 +-   631.2    0.5 13191 |   12309.3 +-   576.5    0.6 13834
+   row delta -7                                  118   12413 |   12245.4 +-   817.7    0.2 13370 |   12108.2 +-   939.3    0.3 13632
+   neighbouring items                            116   12400 |   11884.4 +-   708.5    0.7 13134 |   11843.0 +-   750.1    0.7 13548
+   row delta -2                                  117   12022 |   11947.1 +-   793.7    0.1 13078 |   11976.8 +-  1243.8    0.0 14141
+   row delta -4                                  117   11990 |   11763.6 +-   942.9    0.2 13098 |   11973.1 +-   806.8    0.0 13485
+   row delta +8                                  111   11963 |   12065.0 +-   868.9   -0.1 13942 |   11828.0 +-   671.5    0.2 13150
+   row delta +3                                  118   11853 |   12167.1 +-   755.0   -0.4 13766 |   12599.8 +-   907.6   -0.8 14584
+   row delta -3                                  110   11830 |   12297.1 +-   611.7   -0.8 13185 |   12218.6 +-   648.2   -0.6 13515
+   row delta +2                                  109   11702 |   11838.6 +-   587.3   -0.2 12873 |   11824.9 +-   760.8   -0.2 13337
+   row delta +6                                  114   11700 |   12196.5 +-   758.6   -0.7 13461 |   12260.3 +-   836.4   -0.7 14102
+   row delta -1                                  104   11622 |   11767.4 +-   731.0   -0.2 13671 |   11966.8 +-   832.8   -0.4 13814
+   row delta +1                                  104   11354 |   11754.5 +-   634.4   -0.6 13029 |   11624.1 +-   871.8   -0.3 13521
+   same item                                     106   11316 |   11316.0 +-     0.0    nan 11316 |   11316.0 +-     0.0    nan 11316
+   row delta +4                                  101   10761 |   11720.7 +-   878.1   -1.1 13286 |   12070.5 +-   622.3   -2.1 13083
+   row delta -6                                  101   10629 |   11897.5 +-   755.5   -1.7 13755 |   12330.5 +-   791.3   -2.2 14141
+   all pieces from ring 1                         14    1740 |    1740.0 +-     0.0    nan  1740 |    1740.0 +-     0.0    nan  1740
+   frame from a pair of marks                      5     299 |     119.3 +-   185.2    1.0   698 |     141.7 +-   191.5    0.8   841
+   all pieces from ring 3                          1      56 |      56.0 +-     0.0    nan    56 |      56.0 +-     0.0    nan    56
+
+   greedy cover of the occurrences with two pieces or more (rules needed for 50 / 80 / 95 %):
+   real wheel: (1, 1, 1)
+   null a: 50 %: 1 to 1 rules; 80 %: 1 to 1 rules; 95 %: 1 to 1 rules
+   null b: 50 %: 1 to 1 rules; 80 %: 1 to 1 rules; 95 %: 1 to 1 rules
+
+   examples on the real wheel (word: pieces ← places), per rule:
+   same row place, other quarter:
+      daiin: d ← P1 #8 (353,9°) d [celá] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P4 #20 (97,6°) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      chedy: ee ← S (196,0°) olkeedal [uvnitř 4–5 z 7] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dededy]
+      shedy: de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena ddeedy]
+      chol: ee ← P4 #31 (228,8°) sheky [uvnitř 3–4 z 6, položka čtena edeeky] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+      or: o ← P4 #20 (97,6°) o [celá] + r ← P2 #12 (8,8°, řada 12/1) r [celá]
+      chey: ee ← P1 #50 (289,0°) sher [uvnitř 3–4 z 5, položka čtena edeer] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      dar: d ← P1 #8 (353,9°) d [celá] + ar ← P4 #19 (85,9°) ar [celá]
+   same ray:
+      daiin: d ← P1 #46 (258,7°) shkeal [uvnitř 3 z 6, položka čtena eedkeal] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P3 #7 (8,1°) okeeod [uvnitř 5 z 6] + l ← P1 #10 (9,4°) l [celá]
+      chedy: eee ← P3 #3 (329,3°) ofchey [uvnitř 3–5 z 6] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      chol: ee ← P1 #38 (202,3°) okeey [uvnitř 3–4 z 5] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+      or: o ← P3 #2 (316,6°) otey [začátek 1 z 4] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      chey: ee ← S (196,0°) olkeedal [uvnitř 4–5 z 7] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      dar: d ← P2 #54 (225,3°, řada 3/4) d [celá] + ar ← P1 #40 (222,3°) qokar [konec 4 z 4]
+      qokeedy: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + eed ← S (196,0°) olkeedal [uvnitř 4–6 z 7] + y ← P2 #49 (206,2°, řada 15/3) y [celá]
+   row delta -5:
+      daiin: d ← P1 #50 (289,0°) sher [uvnitř 3 z 5, položka čtena eeder] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P1 #16 (40,4°) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      chedy: ee ← P1 #30 (148,3°) pchchy [uvnitř 4–5 z 6] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dededy]
+      shedy: deee ← P1 #50 (289,0°) sher [začátek 1–4 z 5, položka čtena deeer] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: eeo ← P3 #10 (32,1°) lkeeol [uvnitř 3–5 z 6] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← P1 #7 (351,2°) o [celá] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      chey: ee ← P1 #6 (343,6°) okees [uvnitř 3–4 z 5] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      dar: d ← P3 #6 (1,4°) d [celá] + ar ← S (334,0°) arkaldy [začátek 1 z 5]
+   row delta +7:
+      daiin: d ← P2 #54 (225,3°, řada 3/4) d [celá] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← S (224,0°) ocfhor [uvnitř 5 z 6, položka čtena oeefor] + l ← P1 #45 (254,6°) l [celá]
+      chedy: eee ← P1 #30 (148,3°) pchchy [uvnitř 3–5 z 6] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+      shedy: deee ← P4 #31 (228,8°) sheky [začátek 1–4 z 6, položka čtena deeeky] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+      chol: eeo ← P3 #22 (181,9°) tchor [uvnitř 2–4 z 5] + l ← P2 #53 (222,3°, řada 2/4) l [celá]
+      or: o ← P1 #48 (281,6°) o [celá] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      chey: ee ← P3 #16 (102,4°) chedaiin [uvnitř 2–3 z 5] + ey ← P1 #30 (148,3°) pchchy [konec 5–6 z 6]
+      dar: d ← P2 #20 (55,9°, řada 3/2) d [celá] + ar ← P4 #19 (85,9°) ar [celá]
+   row delta +5:
+      daiin: d ← P4 #31 (228,8°) sheky [uvnitř 3 z 6, položka čtena eedeky] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P1 #48 (281,6°) o [celá] + l ← P2 #2 (312,9°, řada 2/1) l [celá]
+      chedy: eee ← P4 #31 (228,8°) sheky [uvnitř 2–4 z 6, položka čtena deeeky] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      shedy: deee ← P4 #31 (228,8°) sheky [začátek 1–4 z 6, položka čtena deeeky] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: ee ← P3 #10 (32,1°) lkeeol [uvnitř 3–4 z 6] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+      or: o ← P1 #3 (323,5°) soeos [uvnitř 4 z 5] + r ← P3 #4 (344,1°) shes [uvnitř 3 z 5, položka čtena eeres]
+      chey: ee ← P1 #50 (289,0°) sher [uvnitř 3–4 z 5, položka čtena edeer] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      dar: d ← P3 #1 (305,6°) daiin [začátek 1 z 2] + ar ← S (334,0°) arkaldy [začátek 1 z 5]
+   row delta -8:
+      daiin: d ← P3 #1 (305,6°) daiin [začátek 1 z 2] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← S (43,0°) otodaram [uvnitř 3 z 6] + l ← P1 #10 (9,4°) l [celá]
+      chedy: eeed ← P3 #16 (102,4°) chedaiin [začátek 1–4 z 5] + y ← P3 #12 (66,7°) yf [začátek 1 z 2]
+      chol: eeo ← P4 #32 (248,8°) oteeody [uvnitř 3–5 z 7] + l ← P2 #53 (222,3°, řada 2/4) l [celá]
+      or: o ← S (43,0°) otodaram [uvnitř 3 z 6] + r ← P2 #12 (8,8°, řada 12/1) r [celá]
+      chey: ee ← P1 #9 (357,8°) soefchees [uvnitř 7–8 z 9] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      dar: d ← P1 #28 (133,3°) dkals [začátek 1 z 4] + ar ← P4 #19 (85,9°) ar [celá]
+      qokeey: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + e ← P3 #22 (181,9°) tchor [uvnitř 3 z 5] + ey ← P1 #30 (148,3°) pchchy [konec 5–6 z 6]
+   row delta -7:
+      daiin: d ← P1 #50 (289,0°) sher [uvnitř 3 z 5, položka čtena eeder] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      ol: o ← P1 #7 (351,2°) o [celá] + l ← P2 #2 (312,9°, řada 2/1) l [celá]
+      chedy: ee ← P3 #20 (154,3°) deeodal [uvnitř 2–3 z 6] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dededy]
+      shedy: de ← P3 #20 (154,3°) deeodal [začátek 1–2 z 6] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena ddeedy]
+      chol: eeo ← P3 #20 (154,3°) deeodal [uvnitř 2–4 z 6] + l ← P4 #24 (127,0°) l [celá]
+      or: o ← P1 #9 (357,8°) soefchees [uvnitř 2 z 9] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      chey: ee ← P4 #31 (228,8°) sheky [uvnitř 3–4 z 6, položka čtena edeeky] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      dar: d ← P3 #7 (8,1°) okeeod [konec 6 z 6] + ar ← S (334,0°) arkaldy [začátek 1 z 5]
+   neighbouring items:
+      daiin: d ← P3 #27 (242,2°) daiin [začátek 1 z 2] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P1 #9 (357,8°) soefchees [uvnitř 2 z 9] + l ← P1 #10 (9,4°) l [celá]
+      chedy: eee ← P4 #31 (228,8°) sheky [uvnitř 2–4 z 6, položka čtena deeeky] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      shedy: deee ← P4 #31 (228,8°) sheky [začátek 1–4 z 6, položka čtena deeeky] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: ee ← P1 #18 (55,4°) sh [začátek 1–2 z 3, položka čtena eed] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+      or: o ← P3 #5 (355,6°) o [celá] + r ← P3 #4 (344,1°) shes [uvnitř 3 z 5, položka čtena eeres]
+      chey: ee ← P3 #3 (329,3°) ofchey [uvnitř 4–5 z 6] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      dar: d ← P1 #39 (211,6°) daram [začátek 1 z 3] + ar ← P1 #40 (222,3°) qokar [konec 4 z 4]
+   row delta -2:
+      daiin: d ← P1 #47 (269,9°) dydas [uvnitř 3 z 5] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P1 #13 (21,8°) okey [začátek 1 z 4] + l ← P1 #10 (9,4°) l [celá]
+      chedy: ee ← P3 #18 (130,9°) chety [uvnitř 2–3 z 5] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dededy]
+      shedy: ee ← P3 #18 (130,9°) chety [uvnitř 2–3 z 5] + dedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dededy]
+      or: o ← P3 #3 (329,3°) ofchey [začátek 1 z 6] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      chey: ee ← P1 #6 (343,6°) okees [uvnitř 3–4 z 5] + ey ← P3 #3 (329,3°) ofchey [konec 5–6 z 6]
+      dar: d ← P3 #4 (344,1°) shes [uvnitř 3 z 5, položka čtena eedes] + ar ← P1 #5 (338,0°) ar [celá]
+      shey: de ← P3 #20 (154,3°) deeodal [začátek 1–2 z 6] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+   row delta -4:
+      daiin: d ← P3 #30 (280,2°) daro [začátek 1 z 3] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P1 #14 (30,2°) defo [konec 4 z 4] + l ← P1 #10 (9,4°) l [celá]
+      chedy: eeed ← P3 #16 (102,4°) chedaiin [začátek 1–4 z 5] + y ← P1 #22 (89,5°) yty [konec 3 z 3]
+      chol: eeo ← P3 #20 (154,3°) deeodal [uvnitř 2–4 z 6] + l ← P2 #36 (139,2°, řada 2/3) l [celá]
+      or: o ← P1 #6 (343,6°) okees [začátek 1 z 5] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      chey: ee ← S (224,0°) ocfhor [uvnitř 2–3 z 6, položka čtena oeefor] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      dar: d ← P3 #16 (102,4°) chedaiin [uvnitř 4 z 5] + ar ← P4 #19 (85,9°) ar [celá]
+      dy: d ← S (334,0°) arkaldy [uvnitř 4 z 5] + y ← P1 #2 (311,6°) saly [konec 3 z 3]
+   row delta +8:
+      daiin: d ← P1 #39 (211,6°) daram [začátek 1 z 3] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      ol: o ← P1 #3 (323,5°) soeos [uvnitř 4 z 5] + l ← P1 #10 (9,4°) l [celá]
+      chedy: eee ← P1 #50 (289,0°) sher [uvnitř 2–4 z 5, položka čtena deeer] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      shedy: deee ← P1 #50 (289,0°) sher [začátek 1–4 z 5, položka čtena deeer] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      chol: ee ← P3 #4 (344,1°) shes [uvnitř 3–4 z 5, položka čtena edees] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+      or: o ← S (255,0°) otardaly [začátek 1 z 6] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      chey: ee ← P1 #50 (289,0°) sher [uvnitř 3–4 z 5, položka čtena edeer] + ey ← P3 #3 (329,3°) ofchey [konec 5–6 z 6]
+      dar: d ← P1 #50 (289,0°) sher [uvnitř 3 z 5, položka čtena eeder] + ar ← S (334,0°) arkaldy [začátek 1 z 5]
+   row delta +3:
+      daiin: d ← P4 #31 (228,8°) sheky [uvnitř 3 z 6, položka čtena eedeky] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      ol: o ← P1 #7 (351,2°) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      chedy: ee ← P3 #10 (32,1°) lkeeol [uvnitř 3–4 z 6] + ed ← P3 #11 (49,0°) dkedar [uvnitř 3–4 z 5] + y ← P3 #12 (66,7°) yf [začátek 1 z 2]
+      chol: e ← P1 #13 (21,8°) okey [uvnitř 3 z 4] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+      or: o ← P2 #1 (308,6°, řada 1/1) o [celá] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      chey: ee ← P3 #22 (181,9°) tchor [uvnitř 2–3 z 5] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      dar: d ← P2 #3 (318,1°, řada 3/1) d [celá] + ar ← S (334,0°) arkaldy [začátek 1 z 5]
+      shey: ees ← P1 #9 (357,8°) soefchees [konec 7–9 z 9] + ey ← P1 #13 (21,8°) okey [konec 3–4 z 4]
+   row delta -3:
+      daiin: d ← S (255,0°) otardaly [uvnitř 4 z 6] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P3 #9 (26,4°) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      chedy: eee ← P3 #4 (344,1°) shes [uvnitř 2–4 z 5, položka čtena deees] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      shedy: deee ← P1 #50 (289,0°) sher [začátek 1–4 z 5, položka čtena deeer] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+      chol: ee ← P1 #18 (55,4°) sh [začátek 1–2 z 3, položka čtena eed] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+      or: o ← P3 #9 (26,4°) o [celá] + r ← P2 #12 (8,8°, řada 12/1) r [celá]
+      chey: ee ← P3 #3 (329,3°) ofchey [uvnitř 4–5 z 6] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      dar: d ← P1 #25 (104,5°) daiir [začátek 1 z 2] + ar ← P4 #19 (85,9°) ar [celá]
+   row delta +2:
+      daiin: d ← P1 #43 (248,2°) d [celá] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P3 #5 (355,6°) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      chedy: ee ← P3 #16 (102,4°) chedaiin [uvnitř 2–3 z 5] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dededy]
+      shedy: ed ← P3 #16 (102,4°) chedaiin [uvnitř 3–4 z 5] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena ddeedy]
+      chol: ee ← P1 #18 (55,4°) sh [začátek 1–2 z 3, položka čtena eed] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+      or: o ← P3 #5 (355,6°) o [celá] + r ← P2 #12 (8,8°, řada 12/1) r [celá]
+      chey: e ← P1 #3 (323,5°) soeos [uvnitř 3 z 5] + eey ← P3 #3 (329,3°) ofchey [konec 4–6 z 6]
+      dar: d ← P1 #21 (78,2°) ddal [uvnitř 2 z 3] + ar ← P4 #19 (85,9°) ar [celá]
+   row delta +6:
+      daiin: d ← P3 #1 (305,6°) daiin [začátek 1 z 2] + aiin ← P4 #6 (337,1°) aiin [celá]
+      ol: o ← P3 #3 (329,3°) ofchey [začátek 1 z 6] + l ← P1 #10 (9,4°) l [celá]
+      chedy: eeed ← P3 #16 (102,4°) chedaiin [začátek 1–4 z 5] + y ← P1 #29 (143,8°) oty [konec 3 z 3]
+      chol: ee ← P1 #9 (357,8°) soefchees [uvnitř 7–8 z 9] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+      or: o ← P3 #3 (329,3°) ofchey [začátek 1 z 6] + r ← P2 #12 (8,8°, řada 12/1) r [celá]
+      chey: ee ← P1 #6 (343,6°) okees [uvnitř 3–4 z 5] + ey ← P1 #13 (21,8°) okey [konec 3–4 z 4]
+      dar: d ← P3 #1 (305,6°) daiin [začátek 1 z 2] + ar ← P1 #5 (338,0°) ar [celá]
+      shey: ees ← P1 #6 (343,6°) okees [konec 3–5 z 5] + ey ← P1 #13 (21,8°) okey [konec 3–4 z 4]
+   row delta -1:
+      daiin: d ← P3 #1 (305,6°) daiin [začátek 1 z 2] + aiin ← P1 #51 (297,6°) saiin [konec 2 z 2]
+      ol: o ← P3 #7 (8,1°) okeeod [uvnitř 5 z 6] + l ← P1 #10 (9,4°) l [celá]
+      chedy: eee ← P1 #30 (148,3°) pchchy [uvnitř 3–5 z 6] + d ← P2 #37 (145,2°, řada 3/3) d [celá] + y ← S (124,0°) oparairdly [konec 7 z 7]
+      chol: e ← P1 #17 (43,8°) rkedam [uvnitř 3 z 5] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+      or: o ← P3 #7 (8,1°) okeeod [uvnitř 5 z 6] + r ← P2 #12 (8,8°, řada 12/1) r [celá]
+      chey: ee ← S (196,0°) olkeedal [uvnitř 4–5 z 7] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      dar: d ← P2 #54 (225,3°, řada 3/4) d [celá] + ar ← S (224,0°) okear [konec 4 z 4]
+      shey: ed ← P3 #24 (207,2°) kedar [uvnitř 2–3 z 4] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+   row delta +1:
+      daiin: d ← S (334,0°) arkaldy [uvnitř 4 z 5] + aiin ← P4 #6 (337,1°) aiin [celá]
+      ol: o ← P1 #9 (357,8°) soefchees [uvnitř 2 z 9] + l ← P1 #10 (9,4°) l [celá]
+      chedy: eeed ← P3 #16 (102,4°) chedaiin [začátek 1–4 z 5] + y ← P2 #32 (119,9°, řada 15/2) y [celá]
+      chol: ee ← P1 #38 (202,3°) okeey [uvnitř 3–4 z 5] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+      or: o ← P3 #2 (316,6°) otey [začátek 1 z 4] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      chey: ee ← P3 #23 (198,9°) sh [začátek 1–2 z 3, položka čtena eed] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      dar: d ← S (334,0°) arkaldy [uvnitř 4 z 5] + ar ← P1 #5 (338,0°) ar [celá]
+      shey: de ← P3 #23 (198,9°) sh [konec 2–3 z 3, položka čtena ede] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+   same item:
+      daiin: d ← P3 #27 (242,2°) daiin [začátek 1 z 2] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      ol: o ← P3 #10 (32,1°) lkeeol [uvnitř 5 z 6] + l ← P3 #10 (32,1°) lkeeol [konec 6 z 6]
+      chedy: ee ← P1 #27 (123,0°) dshdy [uvnitř 2–3 z 6, položka čtena deeddy] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dededy]
+      shedy: de ← P1 #27 (123,0°) dshdy [uvnitř 3–4 z 6, položka čtena dededy] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena ddeedy]
+      chol: ee ← P3 #10 (32,1°) lkeeol [uvnitř 3–4 z 6] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+      or: o ← S (224,0°) ocfhor [uvnitř 5 z 6, položka čtena oeefor] + r ← S (224,0°) ocfhor [konec 6 z 6, položka čtena oeefor]
+      chey: ee ← P1 #38 (202,3°) okeey [uvnitř 3–4 z 5] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      dar: d ← S (334,0°) arkaldy [uvnitř 4 z 5] + ar ← S (334,0°) arkaldy [začátek 1 z 5]
+   row delta +4:
+      daiin: d ← P2 #3 (318,1°, řada 3/1) d [celá] + aiin ← P4 #6 (337,1°) aiin [celá]
+      ol: o ← P1 #6 (343,6°) okees [začátek 1 z 5] + l ← P1 #10 (9,4°) l [celá]
+      chedy: eeed ← P3 #16 (102,4°) chedaiin [začátek 1–4 z 5] + y ← P3 #18 (130,9°) chety [konec 5 z 5]
+      chol: ee ← P3 #7 (8,1°) okeeod [uvnitř 3–4 z 6] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+      or: o ← P4 #1 (298,9°) o [celá] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      chey: e ← P4 #29 (175,2°) teodar [uvnitř 2 z 5] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+      dar: d ← P2 #3 (318,1°, řada 3/1) d [celá] + ar ← P1 #5 (338,0°) ar [celá]
+      dy: d ← P3 #6 (1,4°) d [celá] + y ← P2 #15 (28,4°, řada 15/1) y [celá]
+   row delta -6:
+      daiin: d ← P3 #7 (8,1°) okeeod [konec 6 z 6] + aiin ← P4 #6 (337,1°) aiin [celá]
+      ol: o ← P2 #18 (46,2°, řada 1/2) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      chol: ee ← P4 #31 (228,8°) sheky [uvnitř 3–4 z 6, položka čtena edeeky] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+      or: o ← P3 #5 (355,6°) o [celá] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      chey: ee ← P3 #4 (344,1°) shes [uvnitř 3–4 z 5, položka čtena edees] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      dar: d ← P1 #27 (123,0°) dshdy [uvnitř 5 z 6, položka čtena deeddy] + ar ← P4 #19 (85,9°) ar [celá]
+      shey: dee ← P3 #4 (344,1°) shes [uvnitř 2–4 z 5, položka čtena edees] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      dy: d ← P2 #20 (55,9°, řada 3/2) d [celá] + y ← P1 #13 (21,8°) okey [konec 4 z 4]
+   all pieces from ring 1:
+      qokeedy: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+      qokeey: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+      qokedy: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+      qokal: q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + okal ← P1 #41 (233,3°) okal [celá]
+      qokar: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + kar ← P1 #35 (182,7°) karody [začátek 1–2 z 5]
+      qokey: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + key ← P1 #13 (21,8°) okey [konec 2–4 z 4]
+      qoty: q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + oty ← P1 #29 (143,8°) oty [celá]
+      qokchy: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+   frame from a pair of marks:
+      otol: P1 #44-45 `o l`: o + t + ol
+      okol: P1 #44-45 `o l`: o + k + ol
+      okeol: P1 #44-45 `o l`: o + ke + ol
+      lol: P3 #8-9 `l o`: l + ∅ + ol
+      oteol: P1 #44-45 `o l`: o + te + ol
+   all pieces from ring 3:
+      cthol: et ← P3 #18 (130,9°) chety [uvnitř 3–4 z 5] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+
+-- words as read; pieces of two units and more only (no single letters); real wheel measured in 0 s
+   draw 1/20 done (1 s)
+   draw 2/20 done (1 s)
+   draw 3/20 done (2 s)
+   draw 4/20 done (2 s)
+   draw 5/20 done (3 s)
+   draw 6/20 done (3 s)
+   draw 7/20 done (4 s)
+   draw 8/20 done (4 s)
+   draw 9/20 done (5 s)
+   draw 10/20 done (5 s)
+   draw 11/20 done (6 s)
+   draw 12/20 done (6 s)
+   draw 13/20 done (7 s)
+   draw 14/20 done (8 s)
+   draw 15/20 done (8 s)
+   draw 16/20 done (9 s)
+   draw 17/20 done (9 s)
+   draw 18/20 done (10 s)
+   draw 19/20 done (10 s)
+   draw 20/20 done (11 s)
+   words composed 152 of 200 (missing a sign: 48); one piece 51; two pieces or more 101 words, 8550 occurrences; mean pieces 1.72
+   null a: mean pieces 1.72 (1.72 to 1.72), single-piece words 51 to 51
+   null b: mean pieces 1.72 (1.72 to 1.72), single-piece words 51 to 51
+
+   rule                                   real types  tokens |          null a tokens      z  best |          null b tokens      z  best
+   same row place, other quarter                  78    7668 |    7664.5 +-   560.4    0.0  8682 |    7535.1 +-   608.0    0.2  9268
+   same ray                                       81    7445 |    6632.9 +-   673.7    1.2  8177 |    7243.6 +-   853.9    0.2  8467
+   neighbouring items                             57    6403 |    4791.4 +-   890.7    1.8  6113 |    4784.6 +-   799.1    2.0  6041
+   row delta +8                                   52    5991 |    4870.2 +-   944.6    1.2  6649 |    4493.6 +-   844.7    1.8  6462
+   same item                                      56    5893 |    5893.0 +-     0.0    nan  5893 |    5893.0 +-     0.0    nan  5893
+   row delta -5                                   64    5781 |    4735.2 +-  1047.3    1.0  6802 |    4537.8 +-  1098.8    1.1  7634
+   row delta -3                                   51    5761 |    5296.8 +-   734.3    0.6  6480 |    5129.9 +-   885.3    0.7  6275
+   row delta +7                                   53    5701 |    4229.1 +-  1153.0    1.3  6885 |    4632.8 +-  1024.7    1.0  6917
+   row delta -7                                   57    5668 |    4595.7 +-  1093.3    1.0  6464 |    4508.4 +-   824.2    1.4  5956
+   row delta +5                                   45    5533 |    4810.5 +-  1027.2    0.7  6489 |    4897.6 +-   751.4    0.8  6368
+   row delta -8                                   60    4961 |    4939.9 +-   814.9    0.0  6462 |    4766.1 +-   945.0    0.2  6875
+   row delta -2                                   48    4917 |    4476.1 +-   975.9    0.5  5991 |    4811.4 +-  1112.1    0.1  6626
+   row delta -4                                   53    4712 |    4318.1 +-  1016.4    0.4  6029 |    4512.3 +-  1026.6    0.2  6539
+   row delta +6                                   43    4289 |    4878.8 +-   776.1   -0.8  6450 |    4844.5 +-   670.1   -0.8  6450
+   row delta +2                                   39    4180 |    4367.8 +-   849.5   -0.2  5654 |    4556.1 +-   837.3   -0.4  6099
+   row delta +3                                   49    4148 |    4837.6 +-   949.6   -0.7  6609 |    5013.1 +-   955.5   -0.9  7164
+   row delta +1                                   37    3901 |    3993.9 +-   702.9   -0.1  5256 |    3864.7 +-  1170.4    0.0  5567
+   row delta -1                                   38    3766 |    4280.4 +-   858.3   -0.6  6031 |    4494.7 +-   803.8   -0.9  7192
+   row delta -6                                   33    3763 |    4885.0 +-   980.3   -1.1  6590 |    4819.8 +-  1086.3   -1.0  6743
+   row delta +4                                   30    2732 |    4309.3 +-  1064.3   -1.5  6021 |    4689.4 +-  1051.6   -1.9  6230
+   all pieces from ring 1                         12    1455 |    1455.0 +-     0.0    nan  1455 |    1455.0 +-     0.0    nan  1455
+   frame from a pair of marks                      4     261 |     112.3 +-   185.5    0.8   698 |     132.5 +-   195.4    0.7   841
+   all pieces from ring 3                          1      56 |      56.0 +-     0.0    nan    56 |      56.0 +-     0.0    nan    56
+
+   greedy cover of the occurrences with two pieces or more (rules needed for 50 / 80 / 95 %):
+   real wheel: (1, 1, 2)
+   null a: 50 %: 1 to 1 rules; 80 %: 1 to 1 rules; 95 %: 1 to 2 rules
+   null b: 50 %: 1 to 1 rules; 80 %: 1 to 1 rules; 95 %: 1 to 2 rules
+
+   examples on the real wheel (word: pieces ← places), per rule:
+   same row place, other quarter:
+      chedy: ee ← S (196,0°) olkeedal [uvnitř 4–5 z 7] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dededy]
+      shedy: de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena ddeedy]
+      chol: ee ← P4 #31 (228,8°) sheky [uvnitř 3–4 z 6, položka čtena edeeky] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+      chey: ee ← P1 #50 (289,0°) sher [uvnitř 3–4 z 5, položka čtena edeer] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      qokeey: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + ke ← P3 #11 (49,0°) dkedar [uvnitř 2–3 z 5] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      shey: de ← P1 #50 (289,0°) sher [uvnitř 3–4 z 5, položka čtena eeder] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+      okaiin: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + aiin ← P4 #6 (337,1°) aiin [celá]
+      shol: dee ← P1 #27 (123,0°) dshdy [uvnitř 2–4 z 6, položka čtena ddeedy] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+   same ray:
+      chedy: eee ← P3 #3 (329,3°) ofchey [uvnitř 3–5 z 6] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      chol: ee ← P1 #38 (202,3°) okeey [uvnitř 3–4 z 5] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+      chey: ee ← S (196,0°) olkeedal [uvnitř 4–5 z 7] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      qokeey: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + ke ← S (196,0°) olkeedal [uvnitř 3–4 z 7] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      shey: de ← P3 #20 (154,3°) deeodal [začátek 1–2 z 6] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+      okaiin: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + aiin ← P4 #6 (337,1°) aiin [celá]
+      chor: ee ← S (196,0°) olkeedal [uvnitř 4–5 z 7] + or ← P3 #22 (181,9°) tchor [konec 4–5 z 5]
+      shol: de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+   neighbouring items:
+      chedy: eee ← P4 #31 (228,8°) sheky [uvnitř 2–4 z 6, položka čtena deeeky] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      shedy: deee ← P4 #31 (228,8°) sheky [začátek 1–4 z 6, položka čtena deeeky] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: ee ← P1 #18 (55,4°) sh [začátek 1–2 z 3, položka čtena eed] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+      chey: ee ← P3 #3 (329,3°) ofchey [uvnitř 4–5 z 6] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      shey: de ← P3 #4 (344,1°) shes [uvnitř 3–4 z 5, položka čtena eedes] + eey ← P3 #3 (329,3°) ofchey [konec 4–6 z 6]
+      chor: ee ← P3 #23 (198,9°) sh [začátek 1–2 z 3, položka čtena eed] + or ← P3 #22 (181,9°) tchor [konec 4–5 z 5]
+      qokal: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + kal ← P1 #41 (233,3°) okal [konec 2–3 z 3]
+      shol: dee ← P1 #18 (55,4°) sh [celá, položka čtena dee] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+   row delta +8:
+      chedy: eee ← P1 #50 (289,0°) sher [uvnitř 2–4 z 5, položka čtena deeer] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      shedy: deee ← P1 #50 (289,0°) sher [začátek 1–4 z 5, položka čtena deeer] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      chol: ee ← P3 #4 (344,1°) shes [uvnitř 3–4 z 5, položka čtena edees] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+      chey: ee ← P1 #50 (289,0°) sher [uvnitř 3–4 z 5, položka čtena edeer] + ey ← P3 #3 (329,3°) ofchey [konec 5–6 z 6]
+      shey: de ← P1 #50 (289,0°) sher [uvnitř 3–4 z 5, položka čtena eeder] + eey ← P3 #3 (329,3°) ofchey [konec 4–6 z 6]
+      okaiin: ok ← S (224,0°) okear [začátek 1–2 z 4] + aiin ← P3 #28 (256,1°) aiin [celá]
+      chor: ee ← P1 #30 (148,3°) pchchy [uvnitř 4–5 z 6] + or ← P3 #22 (181,9°) tchor [konec 4–5 z 5]
+      shol: de ← P3 #4 (344,1°) shes [uvnitř 3–4 z 5, položka čtena eedes] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+   same item:
+      chedy: ee ← P1 #27 (123,0°) dshdy [uvnitř 2–3 z 6, položka čtena deeddy] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dededy]
+      shedy: de ← P1 #27 (123,0°) dshdy [uvnitř 3–4 z 6, položka čtena dededy] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena ddeedy]
+      chol: ee ← P3 #10 (32,1°) lkeeol [uvnitř 3–4 z 6] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+      chey: ee ← P1 #38 (202,3°) okeey [uvnitř 3–4 z 5] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      chor: ee ← S (224,0°) ocfhor [uvnitř 2–3 z 6, položka čtena oeefor] + or ← S (224,0°) ocfhor [konec 5–6 z 6, položka čtena oeefor]
+      shol: eed ← S (196,0°) olkeedal [uvnitř 4–6 z 7] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+      cheey: ee ← P1 #38 (202,3°) okeey [uvnitř 3–4 z 5] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+      okeey: ok ← P1 #38 (202,3°) okeey [začátek 1–2 z 5] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+   row delta -5:
+      chedy: ee ← P1 #30 (148,3°) pchchy [uvnitř 4–5 z 6] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dededy]
+      shedy: deee ← P1 #50 (289,0°) sher [začátek 1–4 z 5, položka čtena deeer] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chey: ee ← P1 #6 (343,6°) okees [uvnitř 3–4 z 5] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      qokeey: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+      shey: ees ← P1 #6 (343,6°) okees [konec 3–5 z 5] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      cheey: ee ← P1 #9 (357,8°) soefchees [uvnitř 7–8 z 9] + eey ← P3 #3 (329,3°) ofchey [konec 4–6 z 6]
+      okeey: ok ← P1 #40 (222,3°) qokar [uvnitř 2–3 z 4] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+      otaiin: ot ← S (255,0°) otardaly [začátek 1–2 z 6] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+   row delta -3:
+      chedy: eee ← P3 #4 (344,1°) shes [uvnitř 2–4 z 5, položka čtena deees] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      shedy: deee ← P1 #50 (289,0°) sher [začátek 1–4 z 5, položka čtena deeer] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+      chol: ee ← P1 #18 (55,4°) sh [začátek 1–2 z 3, položka čtena eed] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+      chey: ee ← P3 #3 (329,3°) ofchey [uvnitř 4–5 z 6] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      shey: de ← P3 #4 (344,1°) shes [uvnitř 3–4 z 5, položka čtena eedes] + eey ← P3 #3 (329,3°) ofchey [konec 4–6 z 6]
+      chor: ee ← P4 #31 (228,8°) sheky [uvnitř 3–4 z 6, položka čtena edeeky] + or ← S (224,0°) ocfhor [konec 5–6 z 6, položka čtena oeefor]
+      shol: de ← P1 #18 (55,4°) sh [konec 2–3 z 3, položka čtena ede] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+      cheey: ee ← P3 #4 (344,1°) shes [uvnitř 3–4 z 5, položka čtena edees] + eey ← P3 #3 (329,3°) ofchey [konec 4–6 z 6]
+   row delta +7:
+      chedy: eee ← P1 #30 (148,3°) pchchy [uvnitř 3–5 z 6] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+      shedy: deee ← P4 #31 (228,8°) sheky [začátek 1–4 z 6, položka čtena deeeky] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+      chey: ee ← P3 #16 (102,4°) chedaiin [uvnitř 2–3 z 5] + ey ← P1 #30 (148,3°) pchchy [konec 5–6 z 6]
+      shey: ed ← P3 #16 (102,4°) chedaiin [uvnitř 3–4 z 5] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+      qokaiin: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + aiin ← P3 #28 (256,1°) aiin [celá]
+      okaiin: ok ← S (135,0°) okeely [začátek 1–2 z 6] + aiin ← P1 #33 (166,1°) opaiin [konec 3 z 3]
+      chor: ee ← P3 #22 (181,9°) tchor [uvnitř 2–3 z 5] + or ← S (224,0°) ocfhor [konec 5–6 z 6, položka čtena oeefor]
+      cheey: ee ← P3 #16 (102,4°) chedaiin [uvnitř 2–3 z 5] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+   row delta -7:
+      chedy: ee ← P3 #20 (154,3°) deeodal [uvnitř 2–3 z 6] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dededy]
+      shedy: de ← P3 #20 (154,3°) deeodal [začátek 1–2 z 6] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena ddeedy]
+      chey: ee ← P4 #31 (228,8°) sheky [uvnitř 3–4 z 6, položka čtena edeeky] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      shey: de ← P4 #31 (228,8°) sheky [uvnitř 3–4 z 6, položka čtena eedeky] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+      okaiin: ok ← P1 #13 (21,8°) okey [začátek 1–2 z 4] + aiin ← P4 #6 (337,1°) aiin [celá]
+      chor: ee ← S (224,0°) ocfhor [uvnitř 2–3 z 6, položka čtena oeefor] + or ← P3 #22 (181,9°) tchor [konec 4–5 z 5]
+      cheey: ee ← P4 #31 (228,8°) sheky [uvnitř 3–4 z 6, položka čtena edeeky] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+      okeey: ok ← P3 #7 (8,1°) okeeod [začátek 1–2 z 6] + eey ← P3 #3 (329,3°) ofchey [konec 4–6 z 6]
+   row delta +5:
+      chedy: eee ← P4 #31 (228,8°) sheky [uvnitř 2–4 z 6, položka čtena deeeky] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      shedy: deee ← P4 #31 (228,8°) sheky [začátek 1–4 z 6, položka čtena deeeky] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: ee ← P3 #10 (32,1°) lkeeol [uvnitř 3–4 z 6] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+      chey: ee ← P1 #50 (289,0°) sher [uvnitř 3–4 z 5, položka čtena edeer] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      shey: de ← P1 #27 (123,0°) dshdy [uvnitř 3–4 z 6, položka čtena dededy] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+      qokaiin: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      okaiin: ok ← P1 #40 (222,3°) qokar [uvnitř 2–3 z 4] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      chor: ee ← P3 #23 (198,9°) sh [začátek 1–2 z 3, položka čtena eed] + or ← S (224,0°) ocfhor [konec 5–6 z 6, položka čtena oeefor]
+   row delta -8:
+      chey: ee ← P1 #9 (357,8°) soefchees [uvnitř 7–8 z 9] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      shey: ees ← P1 #9 (357,8°) soefchees [konec 7–9 z 9] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      okaiin: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + aiin ← P1 #51 (297,6°) saiin [konec 2 z 2]
+      chor: ee ← P1 #46 (258,7°) shkeal [uvnitř 2–3 z 6, položka čtena deekeal] + or ← S (224,0°) ocfhor [konec 5–6 z 6, položka čtena oeefor]
+      cheey: ee ← P3 #22 (181,9°) tchor [uvnitř 2–3 z 5] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+      okeey: ok ← P1 #13 (21,8°) okey [začátek 1–2 z 4] + eey ← P3 #3 (329,3°) ofchey [konec 4–6 z 6]
+      otedy: ote ← P3 #2 (316,6°) otey [začátek 1–3 z 4] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+      otaiin: ot ← P4 #30 (202,7°) otodal [začátek 1–2 z 5] + aiin ← P1 #33 (166,1°) opaiin [konec 3 z 3]
+   row delta -2:
+      chedy: ee ← P3 #18 (130,9°) chety [uvnitř 2–3 z 5] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dededy]
+      shedy: ee ← P3 #18 (130,9°) chety [uvnitř 2–3 z 5] + dedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dededy]
+      chey: ee ← P1 #6 (343,6°) okees [uvnitř 3–4 z 5] + ey ← P3 #3 (329,3°) ofchey [konec 5–6 z 6]
+      shey: de ← P3 #20 (154,3°) deeodal [začátek 1–2 z 6] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+      chor: ee ← P3 #23 (198,9°) sh [začátek 1–2 z 3, položka čtena eed] + or ← P3 #22 (181,9°) tchor [konec 4–5 z 5]
+      cheey: ee ← P1 #6 (343,6°) okees [uvnitř 3–4 z 5] + eey ← P3 #3 (329,3°) ofchey [konec 4–6 z 6]
+      okeey: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + eey ← P3 #3 (329,3°) ofchey [konec 4–6 z 6]
+      otaiin: ot ← P3 #2 (316,6°) otey [začátek 1–2 z 4] + aiin ← P3 #1 (305,6°) daiin [konec 2 z 2]
+   row delta -4:
+      chey: ee ← S (224,0°) ocfhor [uvnitř 2–3 z 6, položka čtena oeefor] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      okaiin: ok ← S (135,0°) okeely [začátek 1–2 z 6] + aiin ← P3 #16 (102,4°) chedaiin [konec 5 z 5]
+      chor: ee ← S (196,0°) olkeedal [uvnitř 4–5 z 7] + or ← P3 #22 (181,9°) tchor [konec 4–5 z 5]
+      cheey: ee ← S (224,0°) ocfhor [uvnitř 2–3 z 6, položka čtena oeefor] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+      okeey: ok ← S (224,0°) okear [začátek 1–2 z 4] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+      otedy: ot ← P1 #29 (143,8°) oty [začátek 1–2 z 3] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dededy]
+      qokar: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + ar ← P3 #24 (207,2°) kedar [konec 4 z 4]
+      otaiin: ot ← P3 #29 (267,7°) otal [začátek 1–2 z 3] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+   row delta +6:
+      chol: ee ← P1 #9 (357,8°) soefchees [uvnitř 7–8 z 9] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+      chey: ee ← P1 #6 (343,6°) okees [uvnitř 3–4 z 5] + ey ← P1 #13 (21,8°) okey [konec 3–4 z 4]
+      shey: ees ← P1 #6 (343,6°) okees [konec 3–5 z 5] + ey ← P1 #13 (21,8°) okey [konec 3–4 z 4]
+      okaiin: ok ← S (224,0°) okear [začátek 1–2 z 4] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      chor: ee ← P3 #20 (154,3°) deeodal [uvnitř 2–3 z 6] + or ← P3 #22 (181,9°) tchor [konec 4–5 z 5]
+      shol: ees ← P1 #9 (357,8°) soefchees [konec 7–9 z 9] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+      okeey: oke ← P1 #6 (343,6°) okees [začátek 1–3 z 5] + ey ← P1 #13 (21,8°) okey [konec 3–4 z 4]
+      cheol: ee ← P1 #9 (357,8°) soefchees [uvnitř 7–8 z 9] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+   row delta +2:
+      chedy: ee ← P3 #16 (102,4°) chedaiin [uvnitř 2–3 z 5] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dededy]
+      shedy: ed ← P3 #16 (102,4°) chedaiin [uvnitř 3–4 z 5] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena ddeedy]
+      chol: ee ← P1 #18 (55,4°) sh [začátek 1–2 z 3, položka čtena eed] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+      qokal: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + kal ← P1 #41 (233,3°) okal [konec 2–3 z 3]
+      shol: dee ← P3 #23 (198,9°) sh [celá, položka čtena dee] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+      otedy: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dededy]
+      otar: ot ← P3 #29 (267,7°) otal [začátek 1–2 z 3] + ar ← P3 #30 (280,2°) daro [uvnitř 2 z 3]
+      chdy: ee ← P1 #46 (258,7°) shkeal [uvnitř 2–3 z 6, položka čtena deekeal] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+   row delta +3:
+      chey: ee ← P3 #22 (181,9°) tchor [uvnitř 2–3 z 5] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      shey: ees ← P1 #9 (357,8°) soefchees [konec 7–9 z 9] + ey ← P1 #13 (21,8°) okey [konec 3–4 z 4]
+      okaiin: ok ← P1 #41 (233,3°) okal [začátek 1–2 z 3] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      chor: ee ← S (196,0°) olkeedal [uvnitř 4–5 z 7] + or ← S (224,0°) ocfhor [konec 5–6 z 6, položka čtena oeefor]
+      cheey: ee ← P3 #22 (181,9°) tchor [uvnitř 2–3 z 5] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+      okeey: ok ← S (135,0°) okeely [začátek 1–2 z 6] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+      otedy: ote ← P3 #2 (316,6°) otey [začátek 1–3 z 4] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      otar: ot ← S (43,0°) otodaram [začátek 1–2 z 6] + ar ← P1 #20 (69,5°) sar [konec 2 z 2]
+   row delta +1:
+      chol: ee ← P1 #38 (202,3°) okeey [uvnitř 3–4 z 5] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+      chey: ee ← P3 #23 (198,9°) sh [začátek 1–2 z 3, položka čtena eed] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      shey: de ← P3 #23 (198,9°) sh [konec 2–3 z 3, položka čtena ede] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+      okaiin: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      shol: de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+      cheey: ee ← P3 #23 (198,9°) sh [začátek 1–2 z 3, položka čtena eed] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+      okeey: oke ← P3 #7 (8,1°) okeeod [začátek 1–3 z 6] + ey ← P1 #13 (21,8°) okey [konec 3–4 z 4]
+      otar: ot ← S (255,0°) otardaly [začátek 1–2 z 6] + ar ← P3 #30 (280,2°) daro [uvnitř 2 z 3]
+   row delta -1:
+      chey: ee ← S (196,0°) olkeedal [uvnitř 4–5 z 7] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+      shey: ed ← P3 #24 (207,2°) kedar [uvnitř 2–3 z 4] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+      okaiin: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + aiin ← P4 #6 (337,1°) aiin [celá]
+      shol: ed ← P1 #17 (43,8°) rkedam [uvnitř 3–4 z 5] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+      cheey: ee ← S (196,0°) olkeedal [uvnitř 4–5 z 7] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+      qokar: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + ar ← S (224,0°) okear [konec 4 z 4]
+      otar: ot ← P1 #29 (143,8°) oty [začátek 1–2 z 3] + ar ← S (124,0°) oparairdly [uvnitř 3 z 7]
+      sheey: eed ← S (196,0°) olkeedal [uvnitř 4–6 z 7] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+   row delta -6:
+      chol: ee ← P4 #31 (228,8°) sheky [uvnitř 3–4 z 6, položka čtena edeeky] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+      chey: ee ← P3 #4 (344,1°) shes [uvnitř 3–4 z 5, položka čtena edees] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      shey: dee ← P3 #4 (344,1°) shes [uvnitř 2–4 z 5, položka čtena edees] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      okaiin: ok ← P3 #7 (8,1°) okeeod [začátek 1–2 z 6] + aiin ← P4 #6 (337,1°) aiin [celá]
+      shol: dee ← P4 #31 (228,8°) sheky [uvnitř 2–4 z 6, položka čtena edeeky] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+      cheey: eee ← P3 #4 (344,1°) shes [uvnitř 2–4 z 5, položka čtena deees] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4]
+      cheol: eee ← P4 #31 (228,8°) sheky [uvnitř 2–4 z 6, položka čtena deeeky] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+      otaiin: ot ← P1 #29 (143,8°) oty [začátek 1–2 z 3] + aiin ← P3 #16 (102,4°) chedaiin [konec 5 z 5]
+   row delta +4:
+      chol: ee ← P3 #7 (8,1°) okeeod [uvnitř 3–4 z 6] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+      chor: ee ← P1 #38 (202,3°) okeey [uvnitř 3–4 z 5] + or ← S (224,0°) ocfhor [konec 5–6 z 6, položka čtena oeefor]
+      qokal: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + kal ← P1 #42 (240,4°) okal [konec 2–3 z 3]
+      cheol: ee ← P3 #7 (8,1°) okeeod [uvnitř 3–4 z 6] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+      otaiin: ot ← P3 #2 (316,6°) otey [začátek 1–2 z 4] + aiin ← P4 #6 (337,1°) aiin [celá]
+      otar: ot ← P4 #32 (248,8°) oteeody [začátek 1–2 z 7] + ar ← P3 #30 (280,2°) daro [uvnitř 2 z 3]
+      okar: ok ← P1 #38 (202,3°) okeey [začátek 1–2 z 5] + ar ← S (224,0°) okear [konec 4 z 4]
+      sho: ee ← P3 #4 (344,1°) shes [uvnitř 3–4 z 5, položka čtena edees] + so ← P1 #12 (16,1°) sos [začátek 1–2 z 3]
+   all pieces from ring 1:
+      qokeedy: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+      qokeey: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+      qokedy: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+      qokar: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + kar ← P1 #35 (182,7°) karody [začátek 1–2 z 5]
+      qokey: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + key ← P1 #13 (21,8°) okey [konec 2–4 z 4]
+      qokchy: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+      qokchdy: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+      checkhy: eeee ← P1 #9 (357,8°) soefchees [uvnitř 5–8 z 9] + key ← P1 #13 (21,8°) okey [konec 2–4 z 4]
+   frame from a pair of marks:
+      otol: P1 #44-45 `o l`: o + t + ol
+      okol: P1 #44-45 `o l`: o + k + ol
+      okeol: P1 #44-45 `o l`: o + ke + ol
+      oteol: P1 #44-45 `o l`: o + te + ol
+   all pieces from ring 3:
+      cthol: et ← P3 #18 (130,9°) chety [uvnitř 3–4 z 5] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+
+-- produced signs removed (every e, initial q); single letters allowed; real wheel measured in 1 s
+   draw 1/20 done (2 s)
+   draw 2/20 done (3 s)
+   draw 3/20 done (4 s)
+   draw 4/20 done (5 s)
+   draw 5/20 done (6 s)
+   draw 6/20 done (7 s)
+   draw 7/20 done (8 s)
+   draw 8/20 done (9 s)
+   draw 9/20 done (10 s)
+   draw 10/20 done (11 s)
+   draw 11/20 done (12 s)
+   draw 12/20 done (14 s)
+   draw 13/20 done (15 s)
+   draw 14/20 done (16 s)
+   draw 15/20 done (17 s)
+   draw 16/20 done (18 s)
+   draw 17/20 done (19 s)
+   draw 18/20 done (20 s)
+   draw 19/20 done (21 s)
+   draw 20/20 done (22 s)
+   words composed 188 of 200 (missing a sign: 12); one piece 94; two pieces or more 94 words, 6749 occurrences; mean pieces 1.51
+   null a: mean pieces 1.51 (1.51 to 1.51), single-piece words 94 to 94
+   null b: mean pieces 1.51 (1.51 to 1.51), single-piece words 94 to 94
+
+   rule                                   real types  tokens |          null a tokens      z  best |          null b tokens      z  best
+   same ray                                      162   15813 |   15833.0 +-    57.3   -0.3 15892 |   15779.4 +-    80.6    0.4 15892
+   same row place, other quarter                 161   15775 |   15831.5 +-   101.1   -0.6 15892 |   15839.8 +-    43.1   -1.5 15892
+   row delta -8                                  158   15655 |   15187.4 +-   334.0    1.4 15773 |   15150.1 +-   362.6    1.4 15735
+   row delta +8                                  155   15548 |   15122.1 +-   474.8    0.9 15743 |   15148.0 +-   429.8    0.9 15729
+   row delta +5                                  155   15531 |   15107.8 +-   432.9    1.0 15623 |   15290.0 +-   220.2    1.1 15616
+   row delta +3                                  156   15397 |   15048.0 +-   251.0    1.4 15414 |   15306.5 +-   268.3    0.3 15765
+   row delta -2                                  154   15313 |   14871.9 +-   527.4    0.8 15538 |   14697.8 +-   626.7    1.0 15588
+   row delta -5                                  152   15288 |   15089.0 +-   487.5    0.4 15693 |   15345.4 +-   327.9   -0.2 15816
+   row delta -1                                  150   15273 |   14943.7 +-   425.8    0.8 15627 |   14734.6 +-   560.7    1.0 15597
+   row delta +4                                  150   15264 |   14739.2 +-   417.1    1.3 15622 |   14832.4 +-   469.4    0.9 15658
+   row delta -4                                  152   15245 |   14987.3 +-   448.5    0.6 15654 |   14950.5 +-   423.6    0.7 15591
+   row delta +6                                  147   15164 |   15011.8 +-   392.6    0.4 15504 |   15010.2 +-   525.0    0.3 15652
+   row delta -7                                  148   15097 |   15100.6 +-   421.0   -0.0 15652 |   15028.1 +-   493.5    0.1 15690
+   row delta +1                                  146   15021 |   14939.5 +-   391.5    0.2 15553 |   14796.3 +-   506.2    0.4 15562
+   row delta +7                                  149   14953 |   15035.2 +-   395.3   -0.2 15587 |   14908.0 +-   512.5    0.1 15624
+   neighbouring items                            146   14609 |   14627.8 +-   509.4   -0.0 15286 |   14561.5 +-   323.9    0.1 15235
+   row delta -6                                  146   14479 |   14949.8 +-   424.1   -1.1 15641 |   15061.1 +-   378.2   -1.5 15711
+   row delta +2                                  141   14362 |   14834.7 +-   625.8   -0.8 15575 |   14942.8 +-   553.0   -1.1 15591
+   same item                                     130   13765 |   13765.0 +-     0.0    nan 13765 |   13765.0 +-     0.0    nan 13765
+   row delta -3                                  140   13728 |   15073.9 +-   510.8   -2.6 15575 |   15241.0 +-   348.2   -4.3 15624
+   frame from a pair of marks                      8     491 |     162.2 +-   237.9    1.4   698 |     202.7 +-   231.2    1.2   841
+
+   greedy cover of the occurrences with two pieces or more (rules needed for 50 / 80 / 95 %):
+   real wheel: (1, 1, 1)
+   null a: 50 %: 1 to 1 rules; 80 %: 1 to 1 rules; 95 %: 1 to 1 rules
+   null b: 50 %: 1 to 1 rules; 80 %: 1 to 1 rules; 95 %: 1 to 1 rules
+
+   examples on the real wheel (word: pieces ← places), per rule:
+   same ray:
+      daiin: d ← P1 #46 (258,7°) shkeal [uvnitř 3 z 6, položka čtena eedkeal] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P3 #7 (8,1°) okeeod [uvnitř 5 z 6] + l ← P1 #10 (9,4°) l [celá]
+      chedy: d ← P1 #14 (30,2°) defo [začátek 1 z 4] + y ← P2 #15 (28,4°, řada 15/1) y [celá]
+      shedy: d ← P1 #43 (248,2°) d [celá] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: o ← P3 #7 (8,1°) okeeod [uvnitř 5 z 6] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← P3 #2 (316,6°) otey [začátek 1 z 4] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      dar: d ← P2 #54 (225,3°, řada 3/4) d [celá] + ar ← P1 #40 (222,3°) qokar [konec 4 z 4]
+      qokeedy: o ← P3 #29 (267,7°) otal [začátek 1 z 3] + k ← P1 #46 (258,7°) shkeal [uvnitř 4 z 6, položka čtena eedkeal] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+   same row place, other quarter:
+      daiin: d ← P1 #8 (353,9°) d [celá] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P4 #20 (97,6°) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      chedy: d ← P1 #50 (289,0°) sher [uvnitř 3 z 5, položka čtena eeder] + y ← P2 #15 (28,4°, řada 15/1) y [celá]
+      shedy: d ← P1 #8 (353,9°) d [celá] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: o ← P4 #20 (97,6°) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← P4 #20 (97,6°) o [celá] + r ← P2 #12 (8,8°, řada 12/1) r [celá]
+      dar: d ← P1 #8 (353,9°) d [celá] + ar ← P4 #19 (85,9°) ar [celá]
+      qokeedy: o ← P1 #14 (30,2°) defo [konec 4 z 4] + k ← P3 #24 (207,2°) kedar [začátek 1 z 4] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena deeddy]
+   row delta -8:
+      daiin: d ← P3 #1 (305,6°) daiin [začátek 1 z 2] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← S (43,0°) otodaram [uvnitř 3 z 6] + l ← P1 #10 (9,4°) l [celá]
+      chedy: d ← P1 #8 (353,9°) d [celá] + y ← P1 #2 (311,6°) saly [konec 3 z 3]
+      shedy: d ← P3 #1 (305,6°) daiin [začátek 1 z 2] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: o ← S (43,0°) otodaram [uvnitř 3 z 6] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← S (43,0°) otodaram [uvnitř 3 z 6] + r ← P2 #12 (8,8°, řada 12/1) r [celá]
+      dar: d ← P1 #28 (133,3°) dkals [začátek 1 z 4] + ar ← P4 #19 (85,9°) ar [celá]
+      qokeedy: ok ← P1 #13 (21,8°) okey [začátek 1–2 z 4] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+   row delta +8:
+      daiin: d ← P1 #39 (211,6°) daram [začátek 1 z 3] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      ol: o ← P1 #3 (323,5°) soeos [uvnitř 4 z 5] + l ← P1 #10 (9,4°) l [celá]
+      chedy: d ← S (334,0°) arkaldy [uvnitř 4 z 5] + y ← P1 #13 (21,8°) okey [konec 4 z 4]
+      shedy: d ← P1 #50 (289,0°) sher [uvnitř 3 z 5, položka čtena eeder] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      chol: o ← P1 #3 (323,5°) soeos [uvnitř 4 z 5] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← S (255,0°) otardaly [začátek 1 z 6] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      dar: d ← P1 #50 (289,0°) sher [uvnitř 3 z 5, položka čtena eeder] + ar ← S (334,0°) arkaldy [začátek 1 z 5]
+      qokeedy: ok ← S (224,0°) okear [začátek 1–2 z 4] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+   row delta +5:
+      daiin: d ← P4 #31 (228,8°) sheky [uvnitř 3 z 6, položka čtena eedeky] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P1 #48 (281,6°) o [celá] + l ← P2 #2 (312,9°, řada 2/1) l [celá]
+      chedy: d ← P1 #8 (353,9°) d [celá] + y ← P2 #15 (28,4°, řada 15/1) y [celá]
+      shedy: d ← P4 #31 (228,8°) sheky [uvnitř 3 z 6, položka čtena eedeky] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: o ← P1 #48 (281,6°) o [celá] + l ← P2 #2 (312,9°, řada 2/1) l [celá]
+      or: o ← P1 #3 (323,5°) soeos [uvnitř 4 z 5] + r ← P3 #4 (344,1°) shes [uvnitř 3 z 5, položka čtena eeres]
+      dar: d ← P3 #1 (305,6°) daiin [začátek 1 z 2] + ar ← S (334,0°) arkaldy [začátek 1 z 5]
+      qokeedy: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+   row delta +3:
+      daiin: d ← P4 #31 (228,8°) sheky [uvnitř 3 z 6, položka čtena eedeky] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      ol: o ← P1 #7 (351,2°) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      chedy: d ← P3 #6 (1,4°) d [celá] + y ← P1 #13 (21,8°) okey [konec 4 z 4]
+      shedy: d ← P2 #3 (318,1°, řada 3/1) d [celá] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      chol: o ← P1 #7 (351,2°) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← P2 #1 (308,6°, řada 1/1) o [celá] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      dar: d ← P2 #3 (318,1°, řada 3/1) d [celá] + ar ← S (334,0°) arkaldy [začátek 1 z 5]
+      qokeedy: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+   row delta -2:
+      daiin: d ← P1 #47 (269,9°) dydas [uvnitř 3 z 5] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P1 #13 (21,8°) okey [začátek 1 z 4] + l ← P1 #10 (9,4°) l [celá]
+      chedy: d ← P1 #14 (30,2°) defo [začátek 1 z 4] + y ← P1 #13 (21,8°) okey [konec 4 z 4]
+      shedy: d ← P1 #47 (269,9°) dydas [uvnitř 3 z 5] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: o ← P1 #13 (21,8°) okey [začátek 1 z 4] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← P3 #3 (329,3°) ofchey [začátek 1 z 6] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      dar: d ← P3 #4 (344,1°) shes [uvnitř 3 z 5, položka čtena eedes] + ar ← P1 #5 (338,0°) ar [celá]
+      qokeedy: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+   row delta -5:
+      daiin: d ← P1 #50 (289,0°) sher [uvnitř 3 z 5, položka čtena eeder] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P1 #16 (40,4°) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      chedy: d ← P2 #20 (55,9°, řada 3/2) d [celá] + y ← P2 #15 (28,4°, řada 15/1) y [celá]
+      shedy: d ← P1 #50 (289,0°) sher [uvnitř 3 z 5, položka čtena eeder] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: o ← P1 #16 (40,4°) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← P1 #7 (351,2°) o [celá] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      dar: d ← P3 #6 (1,4°) d [celá] + ar ← S (334,0°) arkaldy [začátek 1 z 5]
+      qokeedy: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + d ← P2 #3 (318,1°, řada 3/1) d [celá] + y ← P2 #66 (289,9°, řada 15/4) y [celá]
+   row delta -1:
+      daiin: d ← P3 #1 (305,6°) daiin [začátek 1 z 2] + aiin ← P1 #51 (297,6°) saiin [konec 2 z 2]
+      ol: o ← P3 #7 (8,1°) okeeod [uvnitř 5 z 6] + l ← P1 #10 (9,4°) l [celá]
+      chedy: d ← P1 #14 (30,2°) defo [začátek 1 z 4] + y ← P2 #15 (28,4°, řada 15/1) y [celá]
+      shedy: d ← S (255,0°) otardaly [uvnitř 4 z 6] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+      chol: o ← P3 #7 (8,1°) okeeod [uvnitř 5 z 6] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← P3 #7 (8,1°) okeeod [uvnitř 5 z 6] + r ← P2 #12 (8,8°, řada 12/1) r [celá]
+      dar: d ← P2 #54 (225,3°, řada 3/4) d [celá] + ar ← S (224,0°) okear [konec 4 z 4]
+      qokeedy: o ← P1 #6 (343,6°) okees [začátek 1 z 5] + k ← P2 #7 (339,6°, řada 7/1) k [celá] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+   row delta +4:
+      daiin: d ← P2 #3 (318,1°, řada 3/1) d [celá] + aiin ← P4 #6 (337,1°) aiin [celá]
+      ol: o ← P1 #6 (343,6°) okees [začátek 1 z 5] + l ← P1 #10 (9,4°) l [celá]
+      chedy: d ← P3 #6 (1,4°) d [celá] + y ← P2 #15 (28,4°, řada 15/1) y [celá]
+      shedy: d ← P1 #43 (248,2°) d [celá] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+      chol: o ← P1 #6 (343,6°) okees [začátek 1 z 5] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← P4 #1 (298,9°) o [celá] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      dar: d ← P2 #3 (318,1°, řada 3/1) d [celá] + ar ← P1 #5 (338,0°) ar [celá]
+      qokeedy: o ← P1 #29 (143,8°) oty [začátek 1 z 3] + k ← P2 #41 (164,3°, řada 7/3) k [celá] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+   row delta -4:
+      daiin: d ← P3 #30 (280,2°) daro [začátek 1 z 3] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P1 #14 (30,2°) defo [konec 4 z 4] + l ← P1 #10 (9,4°) l [celá]
+      chedy: d ← S (334,0°) arkaldy [uvnitř 4 z 5] + y ← P1 #2 (311,6°) saly [konec 3 z 3]
+      shedy: d ← P3 #30 (280,2°) daro [začátek 1 z 3] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: o ← P1 #14 (30,2°) defo [konec 4 z 4] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← P1 #6 (343,6°) okees [začátek 1 z 5] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      dar: d ← P3 #16 (102,4°) chedaiin [uvnitř 4 z 5] + ar ← P4 #19 (85,9°) ar [celá]
+      qokeedy: ok ← P1 #38 (202,3°) okeey [začátek 1–2 z 5] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+   row delta +6:
+      daiin: d ← P3 #1 (305,6°) daiin [začátek 1 z 2] + aiin ← P4 #6 (337,1°) aiin [celá]
+      ol: o ← P3 #3 (329,3°) ofchey [začátek 1 z 6] + l ← P1 #10 (9,4°) l [celá]
+      chedy: d ← P3 #4 (344,1°) shes [uvnitř 3 z 5, položka čtena eedes] + y ← P2 #15 (28,4°, řada 15/1) y [celá]
+      shedy: dd ← P1 #21 (78,2°) ddal [začátek 1–2 z 3] + y ← P4 #22 (111,4°) y [celá]
+      chol: o ← P3 #3 (329,3°) ofchey [začátek 1 z 6] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← P3 #3 (329,3°) ofchey [začátek 1 z 6] + r ← P2 #12 (8,8°, řada 12/1) r [celá]
+      dar: d ← P3 #1 (305,6°) daiin [začátek 1 z 2] + ar ← P1 #5 (338,0°) ar [celá]
+      qokeedy: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + d ← S (255,0°) otardaly [uvnitř 4 z 6] + y ← P1 #2 (311,6°) saly [konec 3 z 3]
+   row delta -7:
+      daiin: d ← P1 #50 (289,0°) sher [uvnitř 3 z 5, položka čtena eeder] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      ol: o ← P1 #7 (351,2°) o [celá] + l ← P2 #2 (312,9°, řada 2/1) l [celá]
+      chedy: d ← P3 #4 (344,1°) shes [uvnitř 3 z 5, položka čtena eedes] + y ← P1 #2 (311,6°) saly [konec 3 z 3]
+      shedy: d ← P3 #7 (8,1°) okeeod [konec 6 z 6] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      chol: o ← P1 #7 (351,2°) o [celá] + l ← P2 #2 (312,9°, řada 2/1) l [celá]
+      or: o ← P1 #9 (357,8°) soefchees [uvnitř 2 z 9] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      dar: d ← P3 #7 (8,1°) okeeod [konec 6 z 6] + ar ← S (334,0°) arkaldy [začátek 1 z 5]
+      qokeedy: ok ← P3 #7 (8,1°) okeeod [začátek 1–2 z 6] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+   row delta +1:
+      daiin: d ← S (334,0°) arkaldy [uvnitř 4 z 5] + aiin ← P4 #6 (337,1°) aiin [celá]
+      ol: o ← P1 #9 (357,8°) soefchees [uvnitř 2 z 9] + l ← P1 #10 (9,4°) l [celá]
+      chedy: d ← P3 #1 (305,6°) daiin [začátek 1 z 2] + y ← P1 #2 (311,6°) saly [konec 3 z 3]
+      shedy: d ← P1 #34 (176,6°) dal [začátek 1 z 2] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+      chol: o ← P1 #9 (357,8°) soefchees [uvnitř 2 z 9] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← P3 #2 (316,6°) otey [začátek 1 z 4] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      dar: d ← S (334,0°) arkaldy [uvnitř 4 z 5] + ar ← P1 #5 (338,0°) ar [celá]
+      qokeedy: ok ← S (135,0°) okeely [začátek 1–2 z 6] + d ← S (124,0°) oparairdly [uvnitř 5 z 7] + y ← P1 #29 (143,8°) oty [konec 3 z 3]
+   row delta +7:
+      daiin: d ← P2 #54 (225,3°, řada 3/4) d [celá] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← S (224,0°) ocfhor [uvnitř 5 z 6, položka čtena oeefor] + l ← P1 #45 (254,6°) l [celá]
+      chedy: d ← P1 #47 (269,9°) dydas [uvnitř 3 z 5] + y ← P1 #2 (311,6°) saly [konec 3 z 3]
+      shedy: d ← P2 #54 (225,3°, řada 3/4) d [celá] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: o ← S (224,0°) ocfhor [uvnitř 5 z 6, položka čtena oeefor] + l ← P1 #45 (254,6°) l [celá]
+      or: o ← P1 #48 (281,6°) o [celá] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      dar: d ← P2 #20 (55,9°, řada 3/2) d [celá] + ar ← P4 #19 (85,9°) ar [celá]
+      qokeedy: ok ← P1 #41 (233,3°) okal [začátek 1–2 z 3] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+   neighbouring items:
+      daiin: d ← P3 #27 (242,2°) daiin [začátek 1 z 2] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P1 #9 (357,8°) soefchees [uvnitř 2 z 9] + l ← P1 #10 (9,4°) l [celá]
+      chedy: d ← P1 #14 (30,2°) defo [začátek 1 z 4] + y ← P1 #13 (21,8°) okey [konec 4 z 4]
+      shedy: d ← P4 #31 (228,8°) sheky [uvnitř 3 z 6, položka čtena eedeky] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: o ← P1 #9 (357,8°) soefchees [uvnitř 2 z 9] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← P3 #5 (355,6°) o [celá] + r ← P3 #4 (344,1°) shes [uvnitř 3 z 5, položka čtena eeres]
+      dar: d ← P1 #39 (211,6°) daram [začátek 1 z 3] + ar ← P1 #40 (222,3°) qokar [konec 4 z 4]
+      qokeedy: o ← P4 #30 (202,7°) otodal [uvnitř 3 z 5] + k ← P4 #31 (228,8°) sheky [uvnitř 5 z 6, položka čtena eedeky] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+   row delta -6:
+      daiin: d ← P3 #7 (8,1°) okeeod [konec 6 z 6] + aiin ← P4 #6 (337,1°) aiin [celá]
+      ol: o ← P2 #18 (46,2°, řada 1/2) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      chedy: d ← P2 #20 (55,9°, řada 3/2) d [celá] + y ← P1 #13 (21,8°) okey [konec 4 z 4]
+      shedy: d ← P3 #1 (305,6°) daiin [začátek 1 z 2] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+      chol: o ← P2 #18 (46,2°, řada 1/2) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← P3 #5 (355,6°) o [celá] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+      dar: d ← P1 #27 (123,0°) dshdy [uvnitř 5 z 6, položka čtena deeddy] + ar ← P4 #19 (85,9°) ar [celá]
+      qokeey: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + y ← P1 #2 (311,6°) saly [konec 3 z 3]
+   row delta +2:
+      daiin: d ← P1 #43 (248,2°) d [celá] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P3 #5 (355,6°) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      chedy: d ← P3 #7 (8,1°) okeeod [konec 6 z 6] + y ← P2 #15 (28,4°, řada 15/1) y [celá]
+      shedy: d ← P1 #43 (248,2°) d [celá] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: o ← P3 #5 (355,6°) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← P3 #5 (355,6°) o [celá] + r ← P2 #12 (8,8°, řada 12/1) r [celá]
+      dar: d ← P1 #21 (78,2°) ddal [uvnitř 2 z 3] + ar ← P4 #19 (85,9°) ar [celá]
+      qokeedy: ok ← S (135,0°) okeely [začátek 1–2 z 6] + d ← P2 #37 (145,2°, řada 3/3) d [celá] + y ← P4 #27 (151,9°) y [celá]
+   same item:
+      daiin: d ← P3 #27 (242,2°) daiin [začátek 1 z 2] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      ol: o ← P3 #10 (32,1°) lkeeol [uvnitř 5 z 6] + l ← P3 #10 (32,1°) lkeeol [konec 6 z 6]
+      chedy: d ← P4 #32 (248,8°) oteeody [uvnitř 6 z 7] + y ← P4 #32 (248,8°) oteeody [konec 7 z 7]
+      shedy: d ← P4 #32 (248,8°) oteeody [uvnitř 6 z 7] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: o ← P3 #10 (32,1°) lkeeol [uvnitř 5 z 6] + l ← P3 #10 (32,1°) lkeeol [konec 6 z 6]
+      or: o ← S (224,0°) ocfhor [uvnitř 5 z 6, položka čtena oeefor] + r ← S (224,0°) ocfhor [konec 6 z 6, položka čtena oeefor]
+      dar: d ← S (334,0°) arkaldy [uvnitř 4 z 5] + ar ← S (334,0°) arkaldy [začátek 1 z 5]
+      qokeedy: o ← P1 #35 (182,7°) karody [uvnitř 3 z 5] + k ← P1 #35 (182,7°) karody [začátek 1 z 5] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+   row delta -3:
+      daiin: d ← S (255,0°) otardaly [uvnitř 4 z 6] + aiin ← P3 #28 (256,1°) aiin [celá]
+      ol: o ← P3 #9 (26,4°) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      chedy: d ← P1 #17 (43,8°) rkedam [uvnitř 4 z 5] + y ← P2 #15 (28,4°, řada 15/1) y [celá]
+      shedy: d ← S (255,0°) otardaly [uvnitř 4 z 6] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      chol: o ← P3 #9 (26,4°) o [celá] + l ← P1 #10 (9,4°) l [celá]
+      or: o ← P3 #9 (26,4°) o [celá] + r ← P2 #12 (8,8°, řada 12/1) r [celá]
+      dar: d ← P1 #25 (104,5°) daiir [začátek 1 z 2] + ar ← P4 #19 (85,9°) ar [celá]
+      qokeey: ok ← S (135,0°) okeely [začátek 1–2 z 6] + y ← P2 #32 (119,9°, řada 15/2) y [celá]
+   frame from a pair of marks:
+      qokol: P1 #44-45 `o l`: o + k + ol
+      otol: P1 #44-45 `o l`: o + t + ol
+      okol: P1 #44-45 `o l`: o + k + ol
+      okeol: P1 #44-45 `o l`: o + k + ol
+      qokeol: P1 #44-45 `o l`: o + k + ol
+      qotol: P1 #44-45 `o l`: o + t + ol
+      lol: P3 #8-9 `l o`: l + ∅ + ol
+      oteol: P1 #44-45 `o l`: o + t + ol
+
+-- produced signs removed (every e, initial q); pieces of two units and more only (no single letters); real wheel measured in 0 s
+   draw 1/20 done (0 s)
+   draw 2/20 done (0 s)
+   draw 3/20 done (1 s)
+   draw 4/20 done (1 s)
+   draw 5/20 done (1 s)
+   draw 6/20 done (1 s)
+   draw 7/20 done (2 s)
+   draw 8/20 done (2 s)
+   draw 9/20 done (2 s)
+   draw 10/20 done (2 s)
+   draw 11/20 done (2 s)
+   draw 12/20 done (3 s)
+   draw 13/20 done (3 s)
+   draw 14/20 done (3 s)
+   draw 15/20 done (3 s)
+   draw 16/20 done (3 s)
+   draw 17/20 done (4 s)
+   draw 18/20 done (4 s)
+   draw 19/20 done (4 s)
+   draw 20/20 done (4 s)
+   words composed 122 of 200 (missing a sign: 78); one piece 75; two pieces or more 47 words, 3562 occurrences; mean pieces 1.39
+   null a: mean pieces 1.39 (1.39 to 1.39), single-piece words 75 to 75
+   null b: mean pieces 1.39 (1.39 to 1.39), single-piece words 75 to 75
+
+   rule                                   real types  tokens |          null a tokens      z  best |          null b tokens      z  best
+   row delta -8                                   35    3393 |    1947.3 +-   507.7    2.8  2807 |    1857.3 +-   685.0    2.2  3028
+   row delta +8                                   32    3264 |    1948.2 +-   755.6    1.7  3390 |    2171.2 +-   801.0    1.4  3214
+   row delta -4                                   28    3074 |    1712.5 +-   626.5    2.2  2904 |    1804.3 +-   527.3    2.4  3107
+   row delta +3                                   26    2619 |    1868.5 +-   622.0    1.2  3296 |    2270.8 +-   627.6    0.6  3323
+   same ray                                       31    2603 |    2867.4 +-   538.0   -0.5  3763 |    2893.8 +-   544.3   -0.5  3671
+   row delta +7                                   19    2360 |    1941.1 +-   601.9    0.7  3037 |    1805.8 +-   647.8    0.9  2593
+   same row place, other quarter                  28    2303 |    3238.6 +-   367.6   -2.5  3709 |    3251.8 +-   405.3   -2.3  3802
+   row delta +5                                   16    2205 |    1741.5 +-   704.0    0.7  2999 |    1931.2 +-   547.0    0.5  2811
+   row delta -2                                   20    2139 |    1835.4 +-   739.9    0.4  3408 |    1908.4 +-   579.3    0.4  2776
+   row delta -7                                   16    2070 |    1805.2 +-   530.9    0.5  2604 |    1839.2 +-   722.9    0.3  3210
+   row delta -3                                   25    1835 |    2078.6 +-   725.4   -0.3  3088 |    2188.4 +-   531.9   -0.7  3042
+   row delta -6                                   15    1675 |    1909.0 +-   627.9   -0.4  2999 |    1853.3 +-   695.1   -0.3  3250
+   row delta -5                                   21    1616 |    1717.0 +-   608.0   -0.2  3004 |    2089.0 +-   606.7   -0.8  3408
+   row delta -1                                   14    1568 |    1948.2 +-   464.5   -0.8  2825 |    1486.3 +-   487.7    0.2  2380
+   row delta +2                                   18    1440 |    1860.0 +-   637.5   -0.7  2893 |    1657.5 +-   687.7   -0.3  3232
+   row delta +6                                   11    1333 |    1896.7 +-   664.7   -0.8  3202 |    1927.6 +-   766.2   -0.8  3292
+   row delta +1                                   11    1317 |    2151.9 +-   486.1   -1.7  3257 |    1696.7 +-   601.9   -0.6  2752
+   neighbouring items                             13    1285 |    2026.0 +-   637.8   -1.2  3027 |    1884.3 +-   659.0   -0.9  2962
+   row delta +4                                   14    1176 |    1792.5 +-   564.7   -1.1  2828 |    1908.3 +-   583.0   -1.3  2732
+   same item                                      12    1095 |    1095.0 +-     0.0    nan  1095 |    1095.0 +-     0.0    nan  1095
+   frame from a pair of marks                      7     453 |     130.8 +-   231.7    1.4   698 |     153.5 +-   229.5    1.3   698
+
+   greedy cover of the occurrences with two pieces or more (rules needed for 50 / 80 / 95 %):
+   real wheel: (1, 1, 1)
+   null a: 50 %: 1 to 1 rules; 80 %: 1 to 1 rules; 95 %: 1 to 2 rules
+   null b: 50 %: 1 to 1 rules; 80 %: 1 to 1 rules; 95 %: 1 to 2 rules
+
+   examples on the real wheel (word: pieces ← places), per rule:
+   row delta -8:
+      qokeedy: ok ← P1 #13 (21,8°) okey [začátek 1–2 z 4] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      qokedy: ok ← P1 #13 (21,8°) okey [začátek 1–2 z 4] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      qokaiin: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + aiin ← P1 #51 (297,6°) saiin [konec 2 z 2]
+      okaiin: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + aiin ← P1 #51 (297,6°) saiin [konec 2 z 2]
+      otedy: ot ← P3 #2 (316,6°) otey [začátek 1–2 z 4] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+      qokar: ok ← P1 #13 (21,8°) okey [začátek 1–2 z 4] + ar ← S (334,0°) arkaldy [začátek 1 z 5]
+      otaiin: ot ← P4 #30 (202,7°) otodal [začátek 1–2 z 5] + aiin ← P1 #33 (166,1°) opaiin [konec 3 z 3]
+      otar: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + ar ← P1 #20 (69,5°) sar [konec 2 z 2]
+   row delta +8:
+      qokeedy: ok ← S (224,0°) okear [začátek 1–2 z 4] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      qokedy: ok ← S (224,0°) okear [začátek 1–2 z 4] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      qokaiin: ok ← S (224,0°) okear [začátek 1–2 z 4] + aiin ← P3 #28 (256,1°) aiin [celá]
+      okaiin: ok ← S (224,0°) okear [začátek 1–2 z 4] + aiin ← P3 #28 (256,1°) aiin [celá]
+      otedy: ot ← P1 #29 (143,8°) oty [začátek 1–2 z 3] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+      qokar: ok ← P1 #41 (233,3°) okal [začátek 1–2 z 3] + ar ← S (255,0°) otardaly [uvnitř 3 z 6]
+      otaiin: ot ← P4 #32 (248,8°) oteeody [začátek 1–2 z 7] + aiin ← P3 #1 (305,6°) daiin [konec 2 z 2]
+      otar: ot ← P1 #29 (143,8°) oty [začátek 1–2 z 3] + ar ← P4 #29 (175,2°) teodar [konec 5 z 5]
+   row delta -4:
+      qokeedy: ok ← P1 #38 (202,3°) okeey [začátek 1–2 z 5] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+      qokedy: ok ← P1 #38 (202,3°) okeey [začátek 1–2 z 5] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+      qokaiin: ok ← S (135,0°) okeely [začátek 1–2 z 6] + aiin ← P3 #16 (102,4°) chedaiin [konec 5 z 5]
+      okaiin: ok ← S (135,0°) okeely [začátek 1–2 z 6] + aiin ← P3 #16 (102,4°) chedaiin [konec 5 z 5]
+      otedy: ot ← P1 #29 (143,8°) oty [začátek 1–2 z 3] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena deeddy]
+      qokar: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + ar ← P1 #40 (222,3°) qokar [konec 4 z 4]
+      otaiin: ot ← P3 #29 (267,7°) otal [začátek 1–2 z 3] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      otar: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + ar ← P4 #19 (85,9°) ar [celá]
+   row delta +3:
+      qokeedy: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      qokedy: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      qokaiin: ok ← P1 #41 (233,3°) okal [začátek 1–2 z 3] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      okaiin: ok ← P1 #41 (233,3°) okal [začátek 1–2 z 3] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      otedy: ot ← P3 #2 (316,6°) otey [začátek 1–2 z 4] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      otar: ot ← S (43,0°) otodaram [začátek 1–2 z 6] + ar ← P1 #20 (69,5°) sar [konec 2 z 2]
+      okedy: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      okeedy: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+   same ray:
+      qokaiin: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + aiin ← P4 #6 (337,1°) aiin [celá]
+      okaiin: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + aiin ← P4 #6 (337,1°) aiin [celá]
+      otedy: ot ← P3 #29 (267,7°) otal [začátek 1–2 z 3] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+      qokar: ok ← S (224,0°) okear [začátek 1–2 z 4] + ar ← P1 #40 (222,3°) qokar [konec 4 z 4]
+      otaiin: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + aiin ← P3 #16 (102,4°) chedaiin [konec 5 z 5]
+      otar: ot ← S (43,0°) otodaram [začátek 1–2 z 6] + ar ← P1 #20 (69,5°) sar [konec 2 z 2]
+      okar: ok ← S (224,0°) okear [začátek 1–2 z 4] + ar ← P1 #40 (222,3°) qokar [konec 4 z 4]
+      oteedy: ot ← P3 #29 (267,7°) otal [začátek 1–2 z 3] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+   row delta +7:
+      qokeedy: ok ← P1 #41 (233,3°) okal [začátek 1–2 z 3] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+      qokedy: ok ← P1 #41 (233,3°) okal [začátek 1–2 z 3] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+      qokaiin: ok ← S (135,0°) okeely [začátek 1–2 z 6] + aiin ← P1 #33 (166,1°) opaiin [konec 3 z 3]
+      okaiin: ok ← S (135,0°) okeely [začátek 1–2 z 6] + aiin ← P1 #33 (166,1°) opaiin [konec 3 z 3]
+      qokar: ok ← P3 #7 (8,1°) okeeod [začátek 1–2 z 6] + ar ← P3 #11 (49,0°) dkedar [konec 5 z 5]
+      otaiin: ot ← P4 #32 (248,8°) oteeody [začátek 1–2 z 7] + aiin ← P1 #51 (297,6°) saiin [konec 2 z 2]
+      otar: ot ← S (43,0°) otodaram [začátek 1–2 z 6] + ar ← P4 #19 (85,9°) ar [celá]
+      okar: ok ← P3 #7 (8,1°) okeeod [začátek 1–2 z 6] + ar ← P3 #11 (49,0°) dkedar [konec 5 z 5]
+   same row place, other quarter:
+      qokaiin: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + aiin ← P4 #6 (337,1°) aiin [celá]
+      okaiin: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + aiin ← P4 #6 (337,1°) aiin [celá]
+      otedy: ot ← P4 #30 (202,7°) otodal [začátek 1–2 z 5] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena deeddy]
+      qokar: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + ar ← P1 #5 (338,0°) ar [celá]
+      otar: ot ← P4 #32 (248,8°) oteeody [začátek 1–2 z 7] + ar ← P4 #19 (85,9°) ar [celá]
+      okar: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + ar ← P1 #5 (338,0°) ar [celá]
+      oteedy: ot ← P4 #30 (202,7°) otodal [začátek 1–2 z 5] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena deeddy]
+      qokol: ok ← P1 #41 (233,3°) okal [začátek 1–2 z 3] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+   row delta +5:
+      qokeedy: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+      qokedy: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+      qokaiin: ok ← P1 #40 (222,3°) qokar [uvnitř 2–3 z 4] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      okaiin: ok ← P1 #40 (222,3°) qokar [uvnitř 2–3 z 4] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      qokar: ok ← P1 #38 (202,3°) okeey [začátek 1–2 z 5] + ar ← P1 #40 (222,3°) qokar [konec 4 z 4]
+      otaiin: ot ← P1 #29 (143,8°) oty [začátek 1–2 z 3] + aiin ← P1 #33 (166,1°) opaiin [konec 3 z 3]
+      otar: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + ar ← S (124,0°) oparairdly [uvnitř 3 z 7]
+      okar: ok ← P1 #38 (202,3°) okeey [začátek 1–2 z 5] + ar ← P1 #40 (222,3°) qokar [konec 4 z 4]
+   row delta -2:
+      qokeedy: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      qokedy: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      otedy: ot ← P3 #29 (267,7°) otal [začátek 1–2 z 3] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      qokar: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + ar ← S (334,0°) arkaldy [začátek 1 z 5]
+      otaiin: ot ← P3 #2 (316,6°) otey [začátek 1–2 z 4] + aiin ← P3 #1 (305,6°) daiin [konec 2 z 2]
+      okar: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + ar ← S (334,0°) arkaldy [začátek 1 z 5]
+      okedy: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      okeedy: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+   row delta -7:
+      qokeedy: ok ← P3 #7 (8,1°) okeeod [začátek 1–2 z 6] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      qokedy: ok ← P3 #7 (8,1°) okeeod [začátek 1–2 z 6] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+      qokaiin: ok ← P1 #13 (21,8°) okey [začátek 1–2 z 4] + aiin ← P4 #6 (337,1°) aiin [celá]
+      okaiin: ok ← P1 #13 (21,8°) okey [začátek 1–2 z 4] + aiin ← P4 #6 (337,1°) aiin [celá]
+      qokar: ok ← P1 #13 (21,8°) okey [začátek 1–2 z 4] + ar ← P1 #5 (338,0°) ar [celá]
+      otar: ot ← P4 #32 (248,8°) oteeody [začátek 1–2 z 7] + ar ← P1 #40 (222,3°) qokar [konec 4 z 4]
+      okar: ok ← P1 #13 (21,8°) okey [začátek 1–2 z 4] + ar ← P1 #5 (338,0°) ar [celá]
+      okedy: ok ← P3 #7 (8,1°) okeeod [začátek 1–2 z 6] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+   row delta -3:
+      otedy: ot ← S (255,0°) otardaly [začátek 1–2 z 6] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      qokar: ok ← S (224,0°) okear [začátek 1–2 z 4] + ar ← P3 #24 (207,2°) kedar [konec 4 z 4]
+      otaiin: ot ← P3 #2 (316,6°) otey [začátek 1–2 z 4] + aiin ← P1 #51 (297,6°) saiin [konec 2 z 2]
+      okar: ok ← S (224,0°) okear [začátek 1–2 z 4] + ar ← P3 #24 (207,2°) kedar [konec 4 z 4]
+      oteedy: ot ← S (255,0°) otardaly [začátek 1–2 z 6] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      qokol: ok ← S (224,0°) okear [začátek 1–2 z 4] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+      qotedy: ot ← S (255,0°) otardaly [začátek 1–2 z 6] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      otol: ot ← S (43,0°) otodaram [začátek 1–2 z 6] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+   row delta -6:
+      qokaiin: ok ← P3 #7 (8,1°) okeeod [začátek 1–2 z 6] + aiin ← P4 #6 (337,1°) aiin [celá]
+      okaiin: ok ← P3 #7 (8,1°) okeeod [začátek 1–2 z 6] + aiin ← P4 #6 (337,1°) aiin [celá]
+      qokar: ok ← P3 #7 (8,1°) okeeod [začátek 1–2 z 6] + ar ← P1 #5 (338,0°) ar [celá]
+      otaiin: ot ← P1 #29 (143,8°) oty [začátek 1–2 z 3] + aiin ← P3 #16 (102,4°) chedaiin [konec 5 z 5]
+      otar: ot ← P3 #2 (316,6°) otey [začátek 1–2 z 4] + ar ← P3 #30 (280,2°) daro [uvnitř 2 z 3]
+      okar: ok ← P3 #7 (8,1°) okeeod [začátek 1–2 z 6] + ar ← P1 #5 (338,0°) ar [celá]
+      qokol: ok ← P1 #41 (233,3°) okal [začátek 1–2 z 3] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+      qotaiin: ot ← P1 #29 (143,8°) oty [začátek 1–2 z 3] + aiin ← P3 #16 (102,4°) chedaiin [konec 5 z 5]
+   row delta -5:
+      otedy: ot ← P4 #30 (202,7°) otodal [začátek 1–2 z 5] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+      qokar: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + ar ← S (224,0°) okear [konec 4 z 4]
+      otaiin: ot ← S (255,0°) otardaly [začátek 1–2 z 6] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      otar: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + ar ← P3 #13 (77,5°) aros [začátek 1 z 3]
+      okar: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + ar ← S (224,0°) okear [konec 4 z 4]
+      oteedy: ot ← P4 #30 (202,7°) otodal [začátek 1–2 z 5] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+      qotedy: ot ← P4 #30 (202,7°) otodal [začátek 1–2 z 5] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+      qotaiin: ot ← S (255,0°) otardaly [začátek 1–2 z 6] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+   row delta -1:
+      qokaiin: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + aiin ← P4 #6 (337,1°) aiin [celá]
+      okaiin: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + aiin ← P4 #6 (337,1°) aiin [celá]
+      otedy: ot ← S (255,0°) otardaly [začátek 1–2 z 6] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+      qokar: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + ar ← P1 #5 (338,0°) ar [celá]
+      otar: ot ← P1 #29 (143,8°) oty [začátek 1–2 z 3] + ar ← S (124,0°) oparairdly [uvnitř 3 z 7]
+      okar: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + ar ← P1 #5 (338,0°) ar [celá]
+      oteedy: ot ← S (255,0°) otardaly [začátek 1–2 z 6] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+      qotedy: ot ← S (255,0°) otardaly [začátek 1–2 z 6] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5]
+   row delta +2:
+      otedy: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena deeddy]
+      qokar: ok ← P1 #38 (202,3°) okeey [začátek 1–2 z 5] + ar ← P1 #39 (211,6°) daram [uvnitř 2 z 3]
+      otar: ot ← P3 #29 (267,7°) otal [začátek 1–2 z 3] + ar ← P3 #30 (280,2°) daro [uvnitř 2 z 3]
+      okar: ok ← P1 #38 (202,3°) okeey [začátek 1–2 z 5] + ar ← P1 #39 (211,6°) daram [uvnitř 2 z 3]
+      oteedy: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena deeddy]
+      qotedy: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena deeddy]
+      otol: ot ← S (43,0°) otodaram [začátek 1–2 z 6] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+      qoteedy: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena deeddy]
+   row delta +6:
+      qokaiin: ok ← S (224,0°) okear [začátek 1–2 z 4] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      okaiin: ok ← S (224,0°) okear [začátek 1–2 z 4] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      qokar: ok ← P1 #13 (21,8°) okey [začátek 1–2 z 4] + ar ← P3 #11 (49,0°) dkedar [konec 5 z 5]
+      otaiin: ot ← P3 #29 (267,7°) otal [začátek 1–2 z 3] + aiin ← P3 #1 (305,6°) daiin [konec 2 z 2]
+      otar: ot ← S (43,0°) otodaram [začátek 1–2 z 6] + ar ← P3 #13 (77,5°) aros [začátek 1 z 3]
+      okar: ok ← P1 #13 (21,8°) okey [začátek 1–2 z 4] + ar ← P3 #11 (49,0°) dkedar [konec 5 z 5]
+      qotaiin: ot ← P3 #29 (267,7°) otal [začátek 1–2 z 3] + aiin ← P3 #1 (305,6°) daiin [konec 2 z 2]
+      qotar: ot ← S (43,0°) otodaram [začátek 1–2 z 6] + ar ← P3 #13 (77,5°) aros [začátek 1 z 3]
+   row delta +1:
+      qokaiin: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      okaiin: ok ← P1 #42 (240,4°) okal [začátek 1–2 z 3] + aiin ← P3 #27 (242,2°) daiin [konec 2 z 2]
+      qokar: ok ← S (224,0°) okear [začátek 1–2 z 4] + ar ← P1 #40 (222,3°) qokar [konec 4 z 4]
+      otar: ot ← S (255,0°) otardaly [začátek 1–2 z 6] + ar ← P3 #30 (280,2°) daro [uvnitř 2 z 3]
+      okar: ok ← S (224,0°) okear [začátek 1–2 z 4] + ar ← P1 #40 (222,3°) qokar [konec 4 z 4]
+      qokol: ok ← P1 #38 (202,3°) okeey [začátek 1–2 z 5] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+      okol: ok ← P1 #38 (202,3°) okeey [začátek 1–2 z 5] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+      okeol: ok ← P1 #38 (202,3°) okeey [začátek 1–2 z 5] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+   neighbouring items:
+      otedy: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena deeddy]
+      qokar: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + ar ← P1 #5 (338,0°) ar [celá]
+      otaiin: ot ← P3 #2 (316,6°) otey [začátek 1–2 z 4] + aiin ← P3 #1 (305,6°) daiin [konec 2 z 2]
+      otar: ot ← P3 #29 (267,7°) otal [začátek 1–2 z 3] + ar ← P3 #30 (280,2°) daro [uvnitř 2 z 3]
+      okar: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + ar ← P1 #5 (338,0°) ar [celá]
+      oteedy: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena deeddy]
+      qotedy: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena deeddy]
+      qotaiin: ot ← P3 #2 (316,6°) otey [začátek 1–2 z 4] + aiin ← P3 #1 (305,6°) daiin [konec 2 z 2]
+   row delta +4:
+      qokar: ok ← P1 #38 (202,3°) okeey [začátek 1–2 z 5] + ar ← S (224,0°) okear [konec 4 z 4]
+      otaiin: ot ← P3 #2 (316,6°) otey [začátek 1–2 z 4] + aiin ← P4 #6 (337,1°) aiin [celá]
+      otar: ot ← P4 #32 (248,8°) oteeody [začátek 1–2 z 7] + ar ← P3 #30 (280,2°) daro [uvnitř 2 z 3]
+      okar: ok ← P1 #38 (202,3°) okeey [začátek 1–2 z 5] + ar ← S (224,0°) okear [konec 4 z 4]
+      qokol: ok ← P3 #7 (8,1°) okeeod [začátek 1–2 z 6] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+      qotaiin: ot ← P3 #2 (316,6°) otey [začátek 1–2 z 4] + aiin ← P4 #6 (337,1°) aiin [celá]
+      okol: ok ← P3 #7 (8,1°) okeeod [začátek 1–2 z 6] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+      okeol: ok ← P3 #7 (8,1°) okeeod [začátek 1–2 z 6] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+   same item:
+      otedy: ot ← P4 #32 (248,8°) oteeody [začátek 1–2 z 7] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      qokar: ok ← P1 #40 (222,3°) qokar [uvnitř 2–3 z 4] + ar ← P1 #40 (222,3°) qokar [konec 4 z 4]
+      otar: ot ← S (43,0°) otodaram [začátek 1–2 z 6] + ar ← S (43,0°) otodaram [uvnitř 5 z 6]
+      okar: ok ← P1 #40 (222,3°) qokar [uvnitř 2–3 z 4] + ar ← P1 #40 (222,3°) qokar [konec 4 z 4]
+      oteedy: ot ← P4 #32 (248,8°) oteeody [začátek 1–2 z 7] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      qotedy: ot ← P4 #32 (248,8°) oteeody [začátek 1–2 z 7] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      qoteedy: ot ← P4 #32 (248,8°) oteeody [začátek 1–2 z 7] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+      qotar: ot ← S (43,0°) otodaram [začátek 1–2 z 6] + ar ← S (43,0°) otodaram [uvnitř 5 z 6]
+   frame from a pair of marks:
+      qokol: P1 #44-45 `o l`: o + k + ol
+      otol: P1 #44-45 `o l`: o + t + ol
+      okol: P1 #44-45 `o l`: o + k + ol
+      okeol: P1 #44-45 `o l`: o + k + ol
+      qokeol: P1 #44-45 `o l`: o + k + ol
+      qotol: P1 #44-45 `o l`: o + t + ol
+      oteol: P1 #44-45 `o l`: o + t + ol

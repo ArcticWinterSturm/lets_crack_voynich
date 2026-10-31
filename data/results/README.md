@@ -2,7 +2,14 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-701 běhů, 45 obalů rodin; výsledek zapsaný u 393, „nezapsáno“ u 308.
+703 běhů, 45 obalů rodin; výsledek zapsaný u 395, „nezapsáno“ u 308.
+
+## 2026-10-31
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [analysis_remotefox_canon](2026-10-31_analysis_remotefox_canon/README.md) | — | popis | I231, I198, I197, I188, I217, I215, I216, I160, I232, I234, I145, I90, I214, I207, I222, I220 | `scripts/analysis/run_all.py` |
+| [analysis_zl_canon](2026-10-31_analysis_zl_canon/README.md) | — | popis | I231, I198, I197, I188, I217, I215, I216, I160, I232, I234, I145, I90, I214, I207, I222, I220 | `scripts/analysis/run_all.py` |
 
 ## 2026-10-30
 

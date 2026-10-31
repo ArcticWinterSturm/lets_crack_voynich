@@ -1,0 +1,560 @@
+
+==============================================================================================================
+battery: bench_neighbours again, salt 1 of 5 (the control was near its threshold)
+==============================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: bench_neighbours
+registered 2026-10-31T00:47:37Z before any measurement; rule sha256 bbef4668bd36b5554f10e8add25970a57cfc5a1c368de5c947cc5ffa22e34013
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.lavice.bench_neighbours.measure",
+ "measure sha256": "0aa24f84a0900a88c19647e78f177280f884d2ea90e02cb14e74e35c8a6bc579",
+ "name": "bench_neighbours",
+ "plant": null,
+ "rule": {
+  "changes": "The first registered run (7b99b823) read the continuation in EVA with ch as a piece (value 0.41 / 0.48 /\n          0.53, 86 % against 42 % pooled); a side reader pointed out that the canon reads ch as ee, two row signs.\n          Re-registered with the canon's reading after that look; the plants and nulls unchanged.\n          30 Oct 2026 (battery, phase 3a): the null 20 -> 200 draws. With 20 the sd of the null was an estimate from\n          20 values and K2 (the random benches |z| < 2 in every hand) failed under ZL on one hand at z -2.08; 200\n          draws first, under the old single stream: K2 worst |z| 1.03 under ZL, 1.96 under his reading, the hands\n          z 7.1 / 14.3 / 12.2 (ZL). Then every row, its null and its plant from their own stream (box.control\n          streams=\"row\"), so a hand's numbers do not hang on the hands drawn before it. K2 is \"every hand of three\n          under |z| < 2\": a faultless null fails it about once in seven runs (0.95^3); its margin is printed.",
+  "checks": [
+   {
+    "candidates": "plant 0.2",
+    "condition": "z >= 3",
+    "name": "K1 plant",
+    "summary": "every"
+   },
+   {
+    "candidates": "random",
+    "condition": "|z| < 2",
+    "name": "K2 random",
+    "summary": "every"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant 0.2",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "from the probes of 26 Oct with ch = ee: pooled hands 87 % after a benched\n          sign against 63 % after a plain one, first strongly positive, step4 nothing, 86 % after sh against\n          21 / 11 / 63 % after plain s / r / d): every hand value >= 0.15 and z >= 3; first z >= 3; step4 z under 3\n          (the +4 of t -> y is k -> y, +8, for ckh); plume z >= 3; plant 0.2 z >= 3, random |z| < 2.",
+  "show": [
+   "value",
+   "z",
+   "first",
+   "first z",
+   "step4",
+   "step4 z",
+   "plume",
+   "plume z",
+   "benched",
+   "after y",
+   "after e"
+  ]
+ },
+ "salt": 1,
+ "script": "bench_neighbours.py",
+ "script sha256": "5736fe878a4f24fe8cbfea202bdf58af0ca2a647b90cd862058e581ee24558f6",
+ "seed": 26102026,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "238444fd5bc3d1abc2902a603dbb85590fe50a43b5af8b490a677e0cab749a48"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  from the probes of 26 Oct with ch = ee: pooled hands 87 % after a benched
+            sign against 63 % after a plain one, first strongly positive, step4 nothing, 86 % after sh against
+            21 / 11 / 63 % after plain s / r / d): every hand value >= 0.15 and z >= 3; first z >= 3; step4 z under 3
+            (the +4 of t -> y is k -> y, +8, for ckh); plume z >= 3; plant 0.2 z >= 3, random |z| < 2.
+changes of the tool after an earlier look (known before this run):
+  The first registered run (7b99b823) read the continuation in EVA with ch as a piece (value 0.41 / 0.48 /
+            0.53, 86 % against 42 % pooled); a side reader pointed out that the canon reads ch as ee, two row signs.
+            Re-registered with the canon's reading after that look; the plants and nulls unchanged.
+            30 Oct 2026 (battery, phase 3a): the null 20 -> 200 draws. With 20 the sd of the null was an estimate from
+            20 values and K2 (the random benches |z| < 2 in every hand) failed under ZL on one hand at z -2.08; 200
+            draws first, under the old single stream: K2 worst |z| 1.03 under ZL, 1.96 under his reading, the hands
+            z 7.1 / 14.3 / 12.2 (ZL). Then every row, its null and its plant from their own stream (box.control
+            streams="row"), so a hand's numbers do not hang on the hands drawn before it. K2 is "every hand of three
+            under |z| < 2": a faultless null fails it about once in seven runs (0.95^3); its margin is printed.
+tokens per hand: hand 1 10000, hand 2 10000, hand 3 10000; null draws 200; the written EVA words of box.sources (his reading where he read the page)
+
+==============================================================================================================
+CONTROL TABLE (bench_neighbours): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                          z                      first                    first z                      step4                    step4 z                      plume                    plume z                    benched                    after y                    after e
+  plant 0.2                        3     0.3904 [0.2035 0.4576]     15.984 [13.986 18.211]     0.2784 [0.1061 0.3029]      10.585 [5.644 13.573]    0.0004 [-0.0043 0.0254]    -0.0877 [-0.2797 1.746]     0.3210 [0.3144 0.3600]      12.491 [5.405 13.194]              485 [319 951]     0.1945 [0.1223 0.2186]     0.4887 [0.2482 0.5768]
+  plant 0.4                        3     0.3904 [0.2669 0.4576]     16.954 [15.908 18.201]     0.3096 [0.1299 0.3263]      10.462 [6.957 14.203]   -0.0076 [-0.0086 0.0008]   -0.3455 [-0.9557 0.3997]     0.6188 [0.4774 0.6373]     27.990 [21.521 28.155]              485 [319 951]     0.2062 [0.1567 0.2177]     0.5258 [0.2419 0.5611]
+  random                           3    0.0051 [-0.0009 0.0141]    0.3546 [-0.1032 0.6735]    0.0105 [-0.0158 0.0188]     0.4384 [-0.4667 1.016]    0.0009 [-0.0049 0.0016]    0.1468 [-0.8221 0.2896]    0.0089 [-0.0328 0.0218]    -7.354 [-10.710 -6.503]              485 [319 951]     0.1072 [0.0690 0.1535]     0.3542 [0.2093 0.3546]
+  hand 1                           1                     0.0990                      7.172                     0.3759                     23.502                     0.0571                      3.891                     0.5907                     28.849                        951                     0.3260                     0.2334
+  hand 2                           1                     0.3448                     15.379                     0.3696                     15.474                     0.0160                     0.8930                     0.3782                     30.291                        485                     0.5856                     0.2619
+  hand 3                           1                     0.3746                     13.027                     0.4259                     16.678                     0.0394                      3.067                     0.3813                     23.501                        319                     0.5298                     0.3009
+
+CHECKS (fixed in the registration)
+  K1 plant   z >= 3 over plant 0.2 (every): worst +13.99 of 3  -> pass
+  K2 random  |z| < 2 over random (every): worst +0.6735 of 3  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant 0.2', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +7.172  power 1.00, effect seen at power 0.05512 = 0.14 of the reference  -> holds (z >= 3)
+  hand 2               value +15.38  power 1.00, effect seen at power 0.08535 = 0.22 of the reference  -> holds (z >= 3)
+  hand 3               value +13.03  power 1.00, effect seen at power 0.1102 = 0.28 of the reference  -> holds (z >= 3)
+  VERDICT: holds
+  rule sha256 bbef4668bd36b5554f10e8add25970a57cfc5a1c368de5c947cc5ffa22e34013, registered 2026-10-31T00:47:37Z; 12 rows, 114 s
+  hand 1: after a benched high sign the first sign is y in 33%, e in 23%; benched high signs 951
+  hand 2: after a benched high sign the first sign is y in 59%, e in 26%; benched high signs 485
+  hand 3: after a benched high sign the first sign is y in 53%, e in 30%; benched high signs 319
+salt 1: control passed, margin +1.33 sigma
+
+==============================================================================================================
+battery: bench_neighbours again, salt 2 of 5 (the control was near its threshold)
+==============================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: bench_neighbours
+registered 2026-10-31T00:49:32Z before any measurement; rule sha256 d4bc7e2112ed3081f4803762c9865062f8c85c0ee39c155cdf0bc9dfd6e99e16
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.lavice.bench_neighbours.measure",
+ "measure sha256": "0aa24f84a0900a88c19647e78f177280f884d2ea90e02cb14e74e35c8a6bc579",
+ "name": "bench_neighbours",
+ "plant": null,
+ "rule": {
+  "changes": "The first registered run (7b99b823) read the continuation in EVA with ch as a piece (value 0.41 / 0.48 /\n          0.53, 86 % against 42 % pooled); a side reader pointed out that the canon reads ch as ee, two row signs.\n          Re-registered with the canon's reading after that look; the plants and nulls unchanged.\n          30 Oct 2026 (battery, phase 3a): the null 20 -> 200 draws. With 20 the sd of the null was an estimate from\n          20 values and K2 (the random benches |z| < 2 in every hand) failed under ZL on one hand at z -2.08; 200\n          draws first, under the old single stream: K2 worst |z| 1.03 under ZL, 1.96 under his reading, the hands\n          z 7.1 / 14.3 / 12.2 (ZL). Then every row, its null and its plant from their own stream (box.control\n          streams=\"row\"), so a hand's numbers do not hang on the hands drawn before it. K2 is \"every hand of three\n          under |z| < 2\": a faultless null fails it about once in seven runs (0.95^3); its margin is printed.",
+  "checks": [
+   {
+    "candidates": "plant 0.2",
+    "condition": "z >= 3",
+    "name": "K1 plant",
+    "summary": "every"
+   },
+   {
+    "candidates": "random",
+    "condition": "|z| < 2",
+    "name": "K2 random",
+    "summary": "every"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant 0.2",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "from the probes of 26 Oct with ch = ee: pooled hands 87 % after a benched\n          sign against 63 % after a plain one, first strongly positive, step4 nothing, 86 % after sh against\n          21 / 11 / 63 % after plain s / r / d): every hand value >= 0.15 and z >= 3; first z >= 3; step4 z under 3\n          (the +4 of t -> y is k -> y, +8, for ckh); plume z >= 3; plant 0.2 z >= 3, random |z| < 2.",
+  "show": [
+   "value",
+   "z",
+   "first",
+   "first z",
+   "step4",
+   "step4 z",
+   "plume",
+   "plume z",
+   "benched",
+   "after y",
+   "after e"
+  ]
+ },
+ "salt": 2,
+ "script": "bench_neighbours.py",
+ "script sha256": "5736fe878a4f24fe8cbfea202bdf58af0ca2a647b90cd862058e581ee24558f6",
+ "seed": 26102026,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "238444fd5bc3d1abc2902a603dbb85590fe50a43b5af8b490a677e0cab749a48"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  from the probes of 26 Oct with ch = ee: pooled hands 87 % after a benched
+            sign against 63 % after a plain one, first strongly positive, step4 nothing, 86 % after sh against
+            21 / 11 / 63 % after plain s / r / d): every hand value >= 0.15 and z >= 3; first z >= 3; step4 z under 3
+            (the +4 of t -> y is k -> y, +8, for ckh); plume z >= 3; plant 0.2 z >= 3, random |z| < 2.
+changes of the tool after an earlier look (known before this run):
+  The first registered run (7b99b823) read the continuation in EVA with ch as a piece (value 0.41 / 0.48 /
+            0.53, 86 % against 42 % pooled); a side reader pointed out that the canon reads ch as ee, two row signs.
+            Re-registered with the canon's reading after that look; the plants and nulls unchanged.
+            30 Oct 2026 (battery, phase 3a): the null 20 -> 200 draws. With 20 the sd of the null was an estimate from
+            20 values and K2 (the random benches |z| < 2 in every hand) failed under ZL on one hand at z -2.08; 200
+            draws first, under the old single stream: K2 worst |z| 1.03 under ZL, 1.96 under his reading, the hands
+            z 7.1 / 14.3 / 12.2 (ZL). Then every row, its null and its plant from their own stream (box.control
+            streams="row"), so a hand's numbers do not hang on the hands drawn before it. K2 is "every hand of three
+            under |z| < 2": a faultless null fails it about once in seven runs (0.95^3); its margin is printed.
+tokens per hand: hand 1 10000, hand 2 10000, hand 3 10000; null draws 200; the written EVA words of box.sources (his reading where he read the page)
+
+==============================================================================================================
+CONTROL TABLE (bench_neighbours): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                          z                      first                    first z                      step4                    step4 z                      plume                    plume z                    benched                    after y                    after e
+  plant 0.2                        3     0.3904 [0.1959 0.4576]     16.368 [12.412 17.432]     0.2647 [0.0716 0.2863]       9.933 [3.639 12.621]     0.0049 [0.0020 0.0129]      0.4874 [0.2168 2.189]     0.3465 [0.3158 0.3791]      12.504 [7.505 14.165]              485 [319 912]     0.1765 [0.1411 0.2000]     0.5052 [0.2555 0.5298]
+  plant 0.4                        3     0.3904 [0.2669 0.4576]     15.548 [15.480 18.208]     0.2464 [0.1510 0.2647]       8.745 [8.136 10.784]    0.0018 [-0.0029 0.0037]    0.0841 [-0.9300 0.6019]     0.6188 [0.4774 0.6439]     25.274 [24.874 27.607]              485 [319 951]     0.1856 [0.1442 0.1945]     0.5235 [0.2408 0.5237]
+  random                           3    0.0130 [-0.0178 0.0356]     0.8267 [-0.5889 1.187]     0.0230 [0.0003 0.0504]      0.5773 [0.1378 1.445]   -0.0094 [-0.0225 0.0070]     -1.012 [-1.831 0.6996]    0.0019 [-0.0057 0.0358]    -7.624 [-11.653 -4.494]              485 [319 951]     0.1346 [0.0784 0.1361]     0.3649 [0.2156 0.4169]
+  hand 1                           1                     0.0990                      7.254                     0.3759                     21.691                     0.0571                      3.614                     0.5907                     30.039                        951                     0.3260                     0.2334
+  hand 2                           1                     0.3448                     14.299                     0.3696                     14.629                     0.0160                     0.9267                     0.3782                     29.895                        485                     0.5856                     0.2619
+  hand 3                           1                     0.3746                     13.170                     0.4259                     15.717                     0.0394                      2.816                     0.3813                     24.682                        319                     0.5298                     0.3009
+
+CHECKS (fixed in the registration)
+  K1 plant   z >= 3 over plant 0.2 (every): worst +12.41 of 3  -> pass
+  K2 random  |z| < 2 over random (every): worst +1.187 of 3  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant 0.2', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +7.254  power 1.00, effect seen at power 0.05364 = 0.14 of the reference  -> holds (z >= 3)
+  hand 2               value +14.3  power 1.00, effect seen at power 0.09134 = 0.23 of the reference  -> holds (z >= 3)
+  hand 3               value +13.17  power 1.00, effect seen at power 0.109 = 0.28 of the reference  -> holds (z >= 3)
+  VERDICT: holds
+  rule sha256 d4bc7e2112ed3081f4803762c9865062f8c85c0ee39c155cdf0bc9dfd6e99e16, registered 2026-10-31T00:49:32Z; 12 rows, 115 s
+  hand 1: after a benched high sign the first sign is y in 33%, e in 23%; benched high signs 951
+  hand 2: after a benched high sign the first sign is y in 59%, e in 26%; benched high signs 485
+  hand 3: after a benched high sign the first sign is y in 53%, e in 30%; benched high signs 319
+salt 2: control passed, margin +0.81 sigma
+
+==============================================================================================================
+battery: bench_neighbours again, salt 3 of 5 (the control was near its threshold)
+==============================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: bench_neighbours
+registered 2026-10-31T00:51:28Z before any measurement; rule sha256 fc7481f0a72a7776373be943bc69e1ca9d3758c323786ed85e108f826a334717
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.lavice.bench_neighbours.measure",
+ "measure sha256": "0aa24f84a0900a88c19647e78f177280f884d2ea90e02cb14e74e35c8a6bc579",
+ "name": "bench_neighbours",
+ "plant": null,
+ "rule": {
+  "changes": "The first registered run (7b99b823) read the continuation in EVA with ch as a piece (value 0.41 / 0.48 /\n          0.53, 86 % against 42 % pooled); a side reader pointed out that the canon reads ch as ee, two row signs.\n          Re-registered with the canon's reading after that look; the plants and nulls unchanged.\n          30 Oct 2026 (battery, phase 3a): the null 20 -> 200 draws. With 20 the sd of the null was an estimate from\n          20 values and K2 (the random benches |z| < 2 in every hand) failed under ZL on one hand at z -2.08; 200\n          draws first, under the old single stream: K2 worst |z| 1.03 under ZL, 1.96 under his reading, the hands\n          z 7.1 / 14.3 / 12.2 (ZL). Then every row, its null and its plant from their own stream (box.control\n          streams=\"row\"), so a hand's numbers do not hang on the hands drawn before it. K2 is \"every hand of three\n          under |z| < 2\": a faultless null fails it about once in seven runs (0.95^3); its margin is printed.",
+  "checks": [
+   {
+    "candidates": "plant 0.2",
+    "condition": "z >= 3",
+    "name": "K1 plant",
+    "summary": "every"
+   },
+   {
+    "candidates": "random",
+    "condition": "|z| < 2",
+    "name": "K2 random",
+    "summary": "every"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant 0.2",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "from the probes of 26 Oct with ch = ee: pooled hands 87 % after a benched\n          sign against 63 % after a plain one, first strongly positive, step4 nothing, 86 % after sh against\n          21 / 11 / 63 % after plain s / r / d): every hand value >= 0.15 and z >= 3; first z >= 3; step4 z under 3\n          (the +4 of t -> y is k -> y, +8, for ckh); plume z >= 3; plant 0.2 z >= 3, random |z| < 2.",
+  "show": [
+   "value",
+   "z",
+   "first",
+   "first z",
+   "step4",
+   "step4 z",
+   "plume",
+   "plume z",
+   "benched",
+   "after y",
+   "after e"
+  ]
+ },
+ "salt": 3,
+ "script": "bench_neighbours.py",
+ "script sha256": "5736fe878a4f24fe8cbfea202bdf58af0ca2a647b90cd862058e581ee24558f6",
+ "seed": 26102026,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "238444fd5bc3d1abc2902a603dbb85590fe50a43b5af8b490a677e0cab749a48"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  from the probes of 26 Oct with ch = ee: pooled hands 87 % after a benched
+            sign against 63 % after a plain one, first strongly positive, step4 nothing, 86 % after sh against
+            21 / 11 / 63 % after plain s / r / d): every hand value >= 0.15 and z >= 3; first z >= 3; step4 z under 3
+            (the +4 of t -> y is k -> y, +8, for ckh); plume z >= 3; plant 0.2 z >= 3, random |z| < 2.
+changes of the tool after an earlier look (known before this run):
+  The first registered run (7b99b823) read the continuation in EVA with ch as a piece (value 0.41 / 0.48 /
+            0.53, 86 % against 42 % pooled); a side reader pointed out that the canon reads ch as ee, two row signs.
+            Re-registered with the canon's reading after that look; the plants and nulls unchanged.
+            30 Oct 2026 (battery, phase 3a): the null 20 -> 200 draws. With 20 the sd of the null was an estimate from
+            20 values and K2 (the random benches |z| < 2 in every hand) failed under ZL on one hand at z -2.08; 200
+            draws first, under the old single stream: K2 worst |z| 1.03 under ZL, 1.96 under his reading, the hands
+            z 7.1 / 14.3 / 12.2 (ZL). Then every row, its null and its plant from their own stream (box.control
+            streams="row"), so a hand's numbers do not hang on the hands drawn before it. K2 is "every hand of three
+            under |z| < 2": a faultless null fails it about once in seven runs (0.95^3); its margin is printed.
+tokens per hand: hand 1 10000, hand 2 10000, hand 3 10000; null draws 200; the written EVA words of box.sources (his reading where he read the page)
+
+==============================================================================================================
+CONTROL TABLE (bench_neighbours): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                          z                      first                    first z                      step4                    step4 z                      plume                    plume z                    benched                    after y                    after e
+  plant 0.2                        3     0.3904 [0.2008 0.4576]     16.304 [13.511 16.453]     0.2761 [0.1286 0.3328]      11.462 [7.094 12.061]   -0.0013 [-0.0016 0.0011]   -0.0392 [-0.1564 0.3389]     0.3435 [0.3158 0.3842]      12.344 [7.057 13.101]              485 [319 951]     0.1956 [0.1254 0.2289]     0.4887 [0.2355 0.6207]
+  plant 0.4                        3     0.3904 [0.2669 0.4576]     16.912 [16.421 17.901]     0.2863 [0.1484 0.2921]       9.877 [9.637 11.301]   -0.0080 [-0.0177 0.0035]   -0.8383 [-1.240 -0.2789]     0.6188 [0.4774 0.6543]     24.222 [24.042 27.963]              485 [319 951]     0.1897 [0.1254 0.1945]     0.5402 [0.2524 0.5799]
+  random                           3    0.0008 [-0.0254 0.0183]     -0.0376 [-1.173 1.477]    0.0017 [-0.0276 0.0056]   -0.0963 [-0.9543 0.4997]  -0.0069 [-0.0094 -0.0036]  -0.4551 [-0.5993 -0.0646]   -0.0081 [-0.0170 0.0029]    -6.375 [-13.308 -5.773]              468 [304 951]     0.1303 [0.0625 0.1588]     0.3205 [0.1998 0.3816]
+  hand 1                           1                     0.0990                      6.403                     0.3759                     21.812                     0.0571                      3.152                     0.5907                     34.001                        951                     0.3260                     0.2334
+  hand 2                           1                     0.3448                     16.240                     0.3696                     15.827                     0.0160                     0.7622                     0.3782                     31.119                        485                     0.5856                     0.2619
+  hand 3                           1                     0.3746                     13.262                     0.4259                     14.377                     0.0394                      3.148                     0.3813                     22.620                        319                     0.5298                     0.3009
+
+CHECKS (fixed in the registration)
+  K1 plant   z >= 3 over plant 0.2 (every): worst +13.51 of 3  -> pass
+  K2 random  |z| < 2 over random (every): worst +1.477 of 3  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant 0.2', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +6.403  power 1.00, effect seen at power 0.06256 = 0.16 of the reference  -> holds (z >= 3)
+  hand 2               value +16.24  power 1.00, effect seen at power 0.08149 = 0.21 of the reference  -> holds (z >= 3)
+  hand 3               value +13.26  power 1.00, effect seen at power 0.1083 = 0.28 of the reference  -> holds (z >= 3)
+  VERDICT: holds
+  rule sha256 fc7481f0a72a7776373be943bc69e1ca9d3758c323786ed85e108f826a334717, registered 2026-10-31T00:51:28Z; 12 rows, 120 s
+  hand 1: after a benched high sign the first sign is y in 33%, e in 23%; benched high signs 951
+  hand 2: after a benched high sign the first sign is y in 59%, e in 26%; benched high signs 485
+  hand 3: after a benched high sign the first sign is y in 53%, e in 30%; benched high signs 319
+salt 3: control passed, margin +0.52 sigma
+
+==============================================================================================================
+battery: bench_neighbours again, salt 4 of 5 (the control was near its threshold)
+==============================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: bench_neighbours
+registered 2026-10-31T00:53:29Z before any measurement; rule sha256 47e30794082fc675523b2afd6df74eb749b4e2308a267e34adb186e00b346944
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.lavice.bench_neighbours.measure",
+ "measure sha256": "0aa24f84a0900a88c19647e78f177280f884d2ea90e02cb14e74e35c8a6bc579",
+ "name": "bench_neighbours",
+ "plant": null,
+ "rule": {
+  "changes": "The first registered run (7b99b823) read the continuation in EVA with ch as a piece (value 0.41 / 0.48 /\n          0.53, 86 % against 42 % pooled); a side reader pointed out that the canon reads ch as ee, two row signs.\n          Re-registered with the canon's reading after that look; the plants and nulls unchanged.\n          30 Oct 2026 (battery, phase 3a): the null 20 -> 200 draws. With 20 the sd of the null was an estimate from\n          20 values and K2 (the random benches |z| < 2 in every hand) failed under ZL on one hand at z -2.08; 200\n          draws first, under the old single stream: K2 worst |z| 1.03 under ZL, 1.96 under his reading, the hands\n          z 7.1 / 14.3 / 12.2 (ZL). Then every row, its null and its plant from their own stream (box.control\n          streams=\"row\"), so a hand's numbers do not hang on the hands drawn before it. K2 is \"every hand of three\n          under |z| < 2\": a faultless null fails it about once in seven runs (0.95^3); its margin is printed.",
+  "checks": [
+   {
+    "candidates": "plant 0.2",
+    "condition": "z >= 3",
+    "name": "K1 plant",
+    "summary": "every"
+   },
+   {
+    "candidates": "random",
+    "condition": "|z| < 2",
+    "name": "K2 random",
+    "summary": "every"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant 0.2",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "from the probes of 26 Oct with ch = ee: pooled hands 87 % after a benched\n          sign against 63 % after a plain one, first strongly positive, step4 nothing, 86 % after sh against\n          21 / 11 / 63 % after plain s / r / d): every hand value >= 0.15 and z >= 3; first z >= 3; step4 z under 3\n          (the +4 of t -> y is k -> y, +8, for ckh); plume z >= 3; plant 0.2 z >= 3, random |z| < 2.",
+  "show": [
+   "value",
+   "z",
+   "first",
+   "first z",
+   "step4",
+   "step4 z",
+   "plume",
+   "plume z",
+   "benched",
+   "after y",
+   "after e"
+  ]
+ },
+ "salt": 4,
+ "script": "bench_neighbours.py",
+ "script sha256": "5736fe878a4f24fe8cbfea202bdf58af0ca2a647b90cd862058e581ee24558f6",
+ "seed": 26102026,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "238444fd5bc3d1abc2902a603dbb85590fe50a43b5af8b490a677e0cab749a48"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  from the probes of 26 Oct with ch = ee: pooled hands 87 % after a benched
+            sign against 63 % after a plain one, first strongly positive, step4 nothing, 86 % after sh against
+            21 / 11 / 63 % after plain s / r / d): every hand value >= 0.15 and z >= 3; first z >= 3; step4 z under 3
+            (the +4 of t -> y is k -> y, +8, for ckh); plume z >= 3; plant 0.2 z >= 3, random |z| < 2.
+changes of the tool after an earlier look (known before this run):
+  The first registered run (7b99b823) read the continuation in EVA with ch as a piece (value 0.41 / 0.48 /
+            0.53, 86 % against 42 % pooled); a side reader pointed out that the canon reads ch as ee, two row signs.
+            Re-registered with the canon's reading after that look; the plants and nulls unchanged.
+            30 Oct 2026 (battery, phase 3a): the null 20 -> 200 draws. With 20 the sd of the null was an estimate from
+            20 values and K2 (the random benches |z| < 2 in every hand) failed under ZL on one hand at z -2.08; 200
+            draws first, under the old single stream: K2 worst |z| 1.03 under ZL, 1.96 under his reading, the hands
+            z 7.1 / 14.3 / 12.2 (ZL). Then every row, its null and its plant from their own stream (box.control
+            streams="row"), so a hand's numbers do not hang on the hands drawn before it. K2 is "every hand of three
+            under |z| < 2": a faultless null fails it about once in seven runs (0.95^3); its margin is printed.
+tokens per hand: hand 1 10000, hand 2 10000, hand 3 10000; null draws 200; the written EVA words of box.sources (his reading where he read the page)
+
+==============================================================================================================
+CONTROL TABLE (bench_neighbours): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                          z                      first                    first z                      step4                    step4 z                      plume                    plume z                    benched                    after y                    after e
+  plant 0.2                        3     0.3904 [0.1902 0.4576]     16.203 [12.808 16.733]     0.2898 [0.0730 0.3129]      11.562 [4.452 12.233]   -0.0071 [-0.0152 0.0050]    -0.9454 [-2.232 0.2359]     0.3286 [0.3235 0.3498]      10.613 [5.624 12.115]              485 [319 951]     0.1756 [0.1254 0.2062]     0.5155 [0.2313 0.5674]
+  plant 0.4                        3     0.3904 [0.2669 0.4576]     17.358 [16.085 18.353]     0.2579 [0.1193 0.2763]       9.745 [6.559 11.293]    0.0129 [-0.0057 0.0129]      1.220 [-0.7437 1.276]     0.6188 [0.4774 0.6394]     27.362 [23.240 28.559]              485 [319 951]     0.1861 [0.1473 0.1897]     0.5072 [0.2461 0.5361]
+  random                           3    0.0038 [-0.0176 0.0055]    0.2191 [-0.4753 0.2988]     0.0079 [0.0072 0.0135]     0.2491 [0.0474 0.9190]    0.0001 [-0.0133 0.0023]   -0.3546 [-1.088 -0.0295]    0.0082 [-0.0169 0.0166]    -6.053 [-12.375 -5.416]              477 [319 951]     0.1279 [0.0752 0.1493]     0.3511 [0.2156 0.3690]
+  hand 1                           1                     0.0990                      6.476                     0.3759                     22.932                     0.0571                      3.875                     0.5907                     28.573                        951                     0.3260                     0.2334
+  hand 2                           1                     0.3448                     14.967                     0.3696                     15.442                     0.0160                      1.029                     0.3782                     30.101                        485                     0.5856                     0.2619
+  hand 3                           1                     0.3746                     12.492                     0.4259                     15.654                     0.0394                      2.975                     0.3813                     25.079                        319                     0.5298                     0.3009
+
+CHECKS (fixed in the registration)
+  K1 plant   z >= 3 over plant 0.2 (every): worst +12.81 of 3  -> pass
+  K2 random  |z| < 2 over random (every): worst +0.4753 of 3  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant 0.2', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +6.476  power 1.00, effect seen at power 0.06104 = 0.16 of the reference  -> holds (z >= 3)
+  hand 2               value +14.97  power 1.00, effect seen at power 0.08824 = 0.23 of the reference  -> holds (z >= 3)
+  hand 3               value +12.49  power 1.00, effect seen at power 0.1148 = 0.29 of the reference  -> holds (z >= 3)
+  VERDICT: holds
+  rule sha256 47e30794082fc675523b2afd6df74eb749b4e2308a267e34adb186e00b346944, registered 2026-10-31T00:53:29Z; 12 rows, 121 s
+  hand 1: after a benched high sign the first sign is y in 33%, e in 23%; benched high signs 951
+  hand 2: after a benched high sign the first sign is y in 59%, e in 26%; benched high signs 485
+  hand 3: after a benched high sign the first sign is y in 53%, e in 30%; benched high signs 319
+salt 4: control passed, margin +1.52 sigma
+
+==============================================================================================================
+battery: bench_neighbours again, salt 5 of 5 (the control was near its threshold)
+==============================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: bench_neighbours
+registered 2026-10-31T00:55:30Z before any measurement; rule sha256 38aad7b95176c297850a320633f41ef7078388b6a846144b3e1519b12fdf1fba
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.lavice.bench_neighbours.measure",
+ "measure sha256": "0aa24f84a0900a88c19647e78f177280f884d2ea90e02cb14e74e35c8a6bc579",
+ "name": "bench_neighbours",
+ "plant": null,
+ "rule": {
+  "changes": "The first registered run (7b99b823) read the continuation in EVA with ch as a piece (value 0.41 / 0.48 /\n          0.53, 86 % against 42 % pooled); a side reader pointed out that the canon reads ch as ee, two row signs.\n          Re-registered with the canon's reading after that look; the plants and nulls unchanged.\n          30 Oct 2026 (battery, phase 3a): the null 20 -> 200 draws. With 20 the sd of the null was an estimate from\n          20 values and K2 (the random benches |z| < 2 in every hand) failed under ZL on one hand at z -2.08; 200\n          draws first, under the old single stream: K2 worst |z| 1.03 under ZL, 1.96 under his reading, the hands\n          z 7.1 / 14.3 / 12.2 (ZL). Then every row, its null and its plant from their own stream (box.control\n          streams=\"row\"), so a hand's numbers do not hang on the hands drawn before it. K2 is \"every hand of three\n          under |z| < 2\": a faultless null fails it about once in seven runs (0.95^3); its margin is printed.",
+  "checks": [
+   {
+    "candidates": "plant 0.2",
+    "condition": "z >= 3",
+    "name": "K1 plant",
+    "summary": "every"
+   },
+   {
+    "candidates": "random",
+    "condition": "|z| < 2",
+    "name": "K2 random",
+    "summary": "every"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant 0.2",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "from the probes of 26 Oct with ch = ee: pooled hands 87 % after a benched\n          sign against 63 % after a plain one, first strongly positive, step4 nothing, 86 % after sh against\n          21 / 11 / 63 % after plain s / r / d): every hand value >= 0.15 and z >= 3; first z >= 3; step4 z under 3\n          (the +4 of t -> y is k -> y, +8, for ckh); plume z >= 3; plant 0.2 z >= 3, random |z| < 2.",
+  "show": [
+   "value",
+   "z",
+   "first",
+   "first z",
+   "step4",
+   "step4 z",
+   "plume",
+   "plume z",
+   "benched",
+   "after y",
+   "after e"
+  ]
+ },
+ "salt": 5,
+ "script": "bench_neighbours.py",
+ "script sha256": "5736fe878a4f24fe8cbfea202bdf58af0ca2a647b90cd862058e581ee24558f6",
+ "seed": 26102026,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "238444fd5bc3d1abc2902a603dbb85590fe50a43b5af8b490a677e0cab749a48"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  from the probes of 26 Oct with ch = ee: pooled hands 87 % after a benched
+            sign against 63 % after a plain one, first strongly positive, step4 nothing, 86 % after sh against
+            21 / 11 / 63 % after plain s / r / d): every hand value >= 0.15 and z >= 3; first z >= 3; step4 z under 3
+            (the +4 of t -> y is k -> y, +8, for ckh); plume z >= 3; plant 0.2 z >= 3, random |z| < 2.
+changes of the tool after an earlier look (known before this run):
+  The first registered run (7b99b823) read the continuation in EVA with ch as a piece (value 0.41 / 0.48 /
+            0.53, 86 % against 42 % pooled); a side reader pointed out that the canon reads ch as ee, two row signs.
+            Re-registered with the canon's reading after that look; the plants and nulls unchanged.
+            30 Oct 2026 (battery, phase 3a): the null 20 -> 200 draws. With 20 the sd of the null was an estimate from
+            20 values and K2 (the random benches |z| < 2 in every hand) failed under ZL on one hand at z -2.08; 200
+            draws first, under the old single stream: K2 worst |z| 1.03 under ZL, 1.96 under his reading, the hands
+            z 7.1 / 14.3 / 12.2 (ZL). Then every row, its null and its plant from their own stream (box.control
+            streams="row"), so a hand's numbers do not hang on the hands drawn before it. K2 is "every hand of three
+            under |z| < 2": a faultless null fails it about once in seven runs (0.95^3); its margin is printed.
+tokens per hand: hand 1 10000, hand 2 10000, hand 3 10000; null draws 200; the written EVA words of box.sources (his reading where he read the page)
+
+==============================================================================================================
+CONTROL TABLE (bench_neighbours): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                          z                      first                    first z                      step4                    step4 z                      plume                    plume z                    benched                    after y                    after e
+  plant 0.2                        3     0.3904 [0.2167 0.4576]     17.234 [13.850 17.690]     0.2761 [0.1114 0.3228]      11.184 [6.402 11.906]     0.0029 [0.0025 0.0045]     0.2539 [0.2160 0.2810]     0.3097 [0.2879 0.3746]      11.691 [3.547 13.045]              485 [319 951]     0.1840 [0.1317 0.2165]     0.4990 [0.2419 0.5987]
+  plant 0.4                        3     0.3904 [0.2669 0.4576]     16.914 [15.882 17.485]     0.2853 [0.1127 0.3195]      11.492 [6.484 12.394]    0.0092 [-0.0072 0.0112]       1.028 [-1.028 1.098]     0.6188 [0.4774 0.6423]     25.779 [23.394 26.214]              485 [319 951]     0.1851 [0.1285 0.1959]     0.5340 [0.2408 0.5674]
+  random                           3   -0.0096 [-0.0282 0.0043]    -0.4599 [-1.437 0.2410]  -0.0079 [-0.0223 -0.0014]    -0.2636 [-1.003 0.0160]    0.0046 [-0.0029 0.0118]      1.008 [-0.1988 1.176]  -0.0058 [-0.0249 -0.0022]    -6.670 [-14.353 -6.283]              433 [318 891]     0.1201 [0.0943 0.1605]     0.3326 [0.2256 0.3333]
+  hand 1                           1                     0.0990                      7.291                     0.3759                     20.788                     0.0571                      3.620                     0.5907                     27.772                        951                     0.3260                     0.2334
+  hand 2                           1                     0.3448                     14.785                     0.3696                     15.134                     0.0160                     0.9133                     0.3782                     28.425                        485                     0.5856                     0.2619
+  hand 3                           1                     0.3746                     12.986                     0.4259                     15.294                     0.0394                      3.060                     0.3813                     25.300                        319                     0.5298                     0.3009
+
+CHECKS (fixed in the registration)
+  K1 plant   z >= 3 over plant 0.2 (every): worst +13.85 of 3  -> pass
+  K2 random  |z| < 2 over random (every): worst +1.437 of 3  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant 0.2', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  hand 1               value +7.291  power 1.00, effect seen at power 0.05342 = 0.14 of the reference  -> holds (z >= 3)
+  hand 2               value +14.79  power 1.00, effect seen at power 0.08881 = 0.23 of the reference  -> holds (z >= 3)
+  hand 3               value +12.99  power 1.00, effect seen at power 0.1107 = 0.28 of the reference  -> holds (z >= 3)
+  VERDICT: holds
+  rule sha256 38aad7b95176c297850a320633f41ef7078388b6a846144b3e1519b12fdf1fba, registered 2026-10-31T00:55:30Z; 12 rows, 114 s
+  hand 1: after a benched high sign the first sign is y in 33%, e in 23%; benched high signs 951
+  hand 2: after a benched high sign the first sign is y in 59%, e in 26%; benched high signs 485
+  hand 3: after a benched high sign the first sign is y in 53%, e in 30%; benched high signs 319
+salt 5: control passed, margin +0.56 sigma

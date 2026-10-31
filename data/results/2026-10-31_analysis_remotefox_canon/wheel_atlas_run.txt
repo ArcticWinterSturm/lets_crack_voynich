@@ -1,0 +1,1242 @@
+battery: wheel_atlas, transcription remotefox, alphabet canon (sha256 61acb5910ca0), started 2026-10-31 00:26:26 UTC
+
+==============================================================================================================
+top200: 200 words
+
+daiin  (848x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 1
+   1. daiin ← P3 #1 (305,6°) daiin [celá]
+   without single letters: daiin ← P3 #1 (305,6°) daiin [celá]
+
+ol  (559x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 1
+   1. ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+   without single letters: ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+
+chedy  (507x)
+   fewest pieces 2 (missing signs 0): 4 decompositions, with one piece more 6
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   2. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena dseedy]
+   3. e ← P2 #16 (33,6°, řada 16/1) e [celá] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   4. eeed ← P3 #16 (102,4°) chedaiin [začátek 1–4 z 5] + y ← P4 #22 (111,4°) y [celá]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+
+aiin  (504x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 0
+   1. aiin ← P3 #28 (256,1°) aiin [celá]
+   without single letters: aiin ← P3 #28 (256,1°) aiin [celá]
+
+shedy  (433x)
+   fewest pieces 2 (missing signs 0): 33 decompositions, with one piece more 90
+   1. de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy] [čtení sh→dee]
+   2. dee ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena deesdy] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy] [čtení sh→dee]
+   3. deee ← P1 #50 (289,0°) sher [začátek 1–4 z 5, položka čtena deeer] + dy ← P1 #47 (269,9°) dydas [začátek 1–2 z 5] [čtení sh→dee]
+   4. ed ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena edekeal] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy] [čtení sh→ede]
+   5. ede ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena edekeal] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy] [čtení sh→ede]
+   without single letters: de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy] [čtení sh→dee]
+
+ar  (402x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 0
+   1. ar ← P4 #19 (85,9°) ar [celá]
+   without single letters: ar ← P4 #19 (85,9°) ar [celá]
+
+chol  (393x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 3
+   1. eeol ← P3 #10 (32,1°) lkeeol [konec 3–6 z 6]
+   without single letters: eeol ← P3 #10 (32,1°) lkeeol [konec 3–6 z 6]
+
+or  (390x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 1
+   1. or ← P3 #22 (181,9°) tchor [konec 4–5 z 5]
+   without single letters: or ← P3 #22 (181,9°) tchor [konec 4–5 z 5]
+
+chey  (352x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 3
+   1. eeey ← P1 #30 (148,3°) pchchy [konec 3–6 z 6]
+   without single letters: eeey ← P1 #30 (148,3°) pchchy [konec 3–6 z 6]
+
+s  (348x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 0
+   1. s ← P1 #23 (96,2°) s [celá]
+   without single letters: none
+
+dar  (323x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 1
+   1. dar ← P4 #28 (160,6°) dar [celá]
+   without single letters: dar ← P4 #28 (160,6°) dar [celá]
+
+qokeedy  (307x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 10
+   1. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   without single letters: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+
+qokeey  (307x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 9
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+   2. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+   3. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + okeey ← P1 #38 (202,3°) okeey [celá]
+   without single letters: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+
+y  (306x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 0
+   1. y ← P1 #24 (100,2°) y [celá]
+   without single letters: none
+
+qokain  (279x)
+   fewest pieces 2 (missing signs 1): 1 decompositions, with one piece more 2
+   1. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + ain ← není na kole
+   without single letters: none
+
+shey  (278x)
+   fewest pieces 2 (missing signs 0): 27 decompositions, with one piece more 51
+   1. de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eey ← P3 #3 (329,3°) ofchey [konec 4–6 z 6] [čtení sh→dee]
+   2. dee ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena deesdy] + ey ← P1 #26 (114,1°) otey [konec 3–4 z 4] [čtení sh→dee]
+   3. ed ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena edekeal] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5] [čtení sh→ede]
+   4. ede ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena edekeal] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5] [čtení sh→ede]
+   5. eed ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena eedkeal] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5] [čtení sh→eed]
+   without single letters: de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eey ← P3 #3 (329,3°) ofchey [konec 4–6 z 6] [čtení sh→dee]
+
+qokedy  (276x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 7
+   1. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   without single letters: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+
+dy  (274x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 1
+   1. dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena dseedy]
+   without single letters: dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena dseedy]
+
+qokaiin  (265x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 2
+   1. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + aiin ← P3 #28 (256,1°) aiin [celá]
+   without single letters: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + aiin ← P3 #28 (256,1°) aiin [celá]
+
+al  (261x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 0
+   1. al ← V (317,0°) dairal [konec 3 z 3]
+   without single letters: none
+
+dal  (240x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 1
+   1. dal ← P1 #34 (176,6°) dal [celá]
+   without single letters: dal ← P1 #34 (176,6°) dal [celá]
+
+okaiin  (216x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 1
+   1. ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + aiin ← P4 #6 (337,1°) aiin [celá]
+   without single letters: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + aiin ← P4 #6 (337,1°) aiin [celá]
+
+dain  (214x)
+   fewest pieces 2 (missing signs 1): 1 decompositions, with one piece more 0
+   1. d ← P1 #8 (353,9°) d [celá] + ain ← není na kole
+   without single letters: none
+
+chor  (209x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 3
+   1. eeor ← P3 #22 (181,9°) tchor [konec 2–5 z 5]
+   without single letters: eeor ← P3 #22 (181,9°) tchor [konec 2–5 z 5]
+
+o  (200x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 0
+   1. o ← P1 #7 (351,2°) o [celá]
+   without single letters: none
+
+qokal  (197x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 3
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + kal ← P1 #41 (233,3°) okal [konec 2–3 z 3]
+   2. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + okal ← P1 #41 (233,3°) okal [celá]
+   3. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + al ← P3 #25 (223,3°) dal [konec 2 z 2]
+   without single letters: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + kal ← P1 #41 (233,3°) okal [konec 2–3 z 3]
+
+l  (188x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 0
+   1. l ← P1 #10 (9,4°) l [celá]
+   without single letters: none
+
+shol  (186x)
+   fewest pieces 2 (missing signs 0): 19 decompositions, with one piece more 43
+   1. de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6] [čtení sh→dee]
+   2. dee ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena deesdy] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4] [čtení sh→dee]
+   3. ed ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena edekeal] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6] [čtení sh→ede]
+   4. ede ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena edekeal] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7] [čtení sh→ede]
+   5. eed ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena eedkeal] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7] [čtení sh→eed]
+   without single letters: de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6] [čtení sh→dee]
+
+cheey  (185x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 4
+   1. eeeey ← P1 #30 (148,3°) pchchy [konec 2–6 z 6]
+   without single letters: eeeey ← P1 #30 (148,3°) pchchy [konec 2–6 z 6]
+
+okeey  (184x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 4
+   1. okeey ← P1 #38 (202,3°) okeey [celá]
+   without single letters: okeey ← P1 #38 (202,3°) okeey [celá]
+
+cheol  (172x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 6
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+   2. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+   3. e ← P2 #16 (33,6°, řada 16/1) e [celá] + eeol ← P3 #10 (32,1°) lkeeol [konec 3–6 z 6]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+
+r  (168x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 0
+   1. r ← P1 #32 (162,7°) r [celá]
+   without single letters: none
+
+otedy  (165x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 5
+   1. ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   2. ote ← P1 #26 (114,1°) otey [začátek 1–3 z 4] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena dseedy]
+   without single letters: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+
+chy  (164x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 2
+   1. eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+   without single letters: eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+
+qokar  (159x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 3
+   1. qokar ← P1 #40 (222,3°) qokar [celá]
+   without single letters: qokar ← P1 #40 (222,3°) qokar [celá]
+
+okal  (156x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 2
+   1. okal ← P1 #41 (233,3°) okal [celá]
+   without single letters: okal ← P1 #41 (233,3°) okal [celá]
+
+otaiin  (155x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 1
+   1. ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + aiin ← P4 #6 (337,1°) aiin [celá]
+   without single letters: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + aiin ← P4 #6 (337,1°) aiin [celá]
+
+otar  (152x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 2
+   1. otar ← S (255,0°) otardaly [začátek 1–3 z 6]
+   without single letters: otar ← S (255,0°) otardaly [začátek 1–3 z 6]
+
+sheey  (149x)
+   fewest pieces 2 (missing signs 0): 27 decompositions, with one piece more 87
+   1. de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eeey ← P3 #3 (329,3°) ofchey [konec 3–6 z 6] [čtení sh→dee]
+   2. dee ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena deesdy] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6] [čtení sh→dee]
+   3. deee ← P1 #50 (289,0°) sher [začátek 1–4 z 5, položka čtena deeer] + ey ← P3 #2 (316,6°) otey [konec 3–4 z 4] [čtení sh→dee]
+   4. ed ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena edekeal] + eeey ← P3 #3 (329,3°) ofchey [konec 3–6 z 6] [čtení sh→ede]
+   5. ede ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena edekeal] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5] [čtení sh→ede]
+   without single letters: de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eeey ← P3 #3 (329,3°) ofchey [konec 3–6 z 6] [čtení sh→dee]
+
+chdy  (146x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 3
+   1. eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   without single letters: eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+
+qoky  (146x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 3
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + ky ← P4 #31 (228,8°) sheky [konec 5–6 z 6, položka čtena seeeky]
+   2. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + y ← P2 #49 (206,2°, řada 15/3) y [celá]
+   without single letters: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + ky ← P4 #31 (228,8°) sheky [konec 5–6 z 6, položka čtena seeeky]
+
+oteey  (145x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 6
+   1. ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+   2. ote ← P1 #26 (114,1°) otey [začátek 1–3 z 4] + ey ← P1 #26 (114,1°) otey [konec 3–4 z 4]
+   3. otee ← P4 #32 (248,8°) oteeody [začátek 1–4 z 7] + y ← P2 #66 (289,9°, řada 15/4) y [celá]
+   without single letters: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+
+qol  (142x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 1
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + l ← P2 #53 (222,3°, řada 2/4) l [celá]
+   2. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+   without single letters: none
+
+chckhy  (141x)
+   fewest pieces 2 (missing signs 0): 9 decompositions, with one piece more 28
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eeky ← P4 #31 (228,8°) sheky [konec 3–6 z 6, položka čtena seeeky] [čtení ckh→eek]
+   2. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + eky ← P4 #31 (228,8°) sheky [konec 4–6 z 6, položka čtena seeeky] [čtení ckh→eek]
+   3. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + key ← P1 #13 (21,8°) okey [konec 2–4 z 4] [čtení ckh→eke]
+   4. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5] [čtení ckh→kee]
+   5. eeee ← P1 #9 (357,8°) soefchees [uvnitř 5–8 z 9] + ky ← P4 #31 (228,8°) sheky [konec 5–6 z 6, položka čtena seeeky] [čtení ckh→eek]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eeky ← P4 #31 (228,8°) sheky [konec 3–6 z 6, položka čtena seeeky] [čtení ckh→eek]
+
+okain  (141x)
+   fewest pieces 2 (missing signs 1): 1 decompositions, with one piece more 1
+   1. ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + ain ← není na kole
+   without single letters: none
+
+okar  (140x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 2
+   1. okar ← P1 #40 (222,3°) qokar [konec 2–4 z 4]
+   without single letters: okar ← P1 #40 (222,3°) qokar [konec 2–4 z 4]
+
+otal  (137x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 2
+   1. otal ← P3 #29 (267,7°) otal [celá]
+   without single letters: otal ← P3 #29 (267,7°) otal [celá]
+
+saiin  (127x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 1
+   1. saiin ← P1 #51 (297,6°) saiin [celá]
+   without single letters: saiin ← P1 #51 (297,6°) saiin [celá]
+
+sho  (125x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 19
+   1. deeo ← P3 #20 (154,3°) deeodal [začátek 1–4 z 6] [čtení sh→dee]
+   without single letters: deeo ← P3 #20 (154,3°) deeodal [začátek 1–4 z 6] [čtení sh→dee]
+
+okedy  (120x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 6
+   1. ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   2. oke ← P1 #6 (343,6°) okees [začátek 1–3 z 5] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+   without single letters: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+
+oty  (118x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 2
+   1. oty ← P1 #29 (143,8°) oty [celá]
+   without single letters: oty ← P1 #29 (143,8°) oty [celá]
+
+lchedy  (116x)
+   fewest pieces 3 (missing signs 0): 4 decompositions, with one piece more 6
+   1. l ← P1 #10 (9,4°) l [celá] + ee ← P3 #4 (344,1°) shes [začátek 1–2 z 5, položka čtena eeses] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   2. l ← P1 #10 (9,4°) l [celá] + eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena dseedy]
+   3. l ← P1 #10 (9,4°) l [celá] + e ← P4 #9 (7,7°) e [celá] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   4. l ← P1 #10 (9,4°) l [celá] + eeed ← P3 #16 (102,4°) chedaiin [začátek 1–4 z 5] + y ← P4 #22 (111,4°) y [celá]
+   without single letters: none
+   with backwards: 2 pieces: le ← S (135,0°) okeely [pozpátku, uvnitř 4–5 z 6] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+
+ain  (113x)
+   fewest pieces 1 (missing signs 1): 1 decompositions, with one piece more 0
+   1. ain ← není na kole
+   without single letters: none
+
+dair  (111x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 1
+   1. dair ← V (317,0°) dairal [začátek 1–2 z 3]
+   without single letters: dair ← V (317,0°) dairal [začátek 1–2 z 3]
+
+okeedy  (111x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 10
+   1. ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   2. oke ← P1 #6 (343,6°) okees [začátek 1–3 z 5] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   3. okee ← P1 #6 (343,6°) okees [začátek 1–4 z 5] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+   without single letters: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+
+dol  (109x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 1
+   1. d ← P1 #8 (353,9°) d [celá] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+   without single letters: none
+
+qokey  (108x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 6
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + key ← P1 #13 (21,8°) okey [konec 2–4 z 4]
+   2. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+   3. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + okey ← P1 #13 (21,8°) okey [celá]
+   without single letters: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + key ← P1 #13 (21,8°) okey [konec 2–4 z 4]
+
+sheol  (108x)
+   fewest pieces 2 (missing signs 0): 24 decompositions, with one piece more 76
+   1. de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eeol ← P3 #10 (32,1°) lkeeol [konec 3–6 z 6] [čtení sh→dee]
+   2. dee ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena deesdy] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6] [čtení sh→dee]
+   3. deee ← P1 #50 (289,0°) sher [začátek 1–4 z 5, položka čtena deeer] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7] [čtení sh→dee]
+   4. ed ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena edekeal] + eeol ← P3 #10 (32,1°) lkeeol [konec 3–6 z 6] [čtení sh→ede]
+   5. ede ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena edekeal] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6] [čtení sh→ede]
+   without single letters: de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eeol ← P3 #10 (32,1°) lkeeol [konec 3–6 z 6] [čtení sh→dee]
+
+oteedy  (106x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 9
+   1. ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   2. ote ← P1 #26 (114,1°) otey [začátek 1–3 z 4] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   3. otee ← P4 #32 (248,8°) oteeody [začátek 1–4 z 7] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+   without single letters: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+
+cthy  (104x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 8
+   1. eety ← P3 #18 (130,9°) chety [konec 2–5 z 5] [čtení cth→eet]
+   without single letters: eety ← P3 #18 (130,9°) chety [konec 2–5 z 5] [čtení cth→eet]
+
+oky  (104x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 1
+   1. o ← P1 #7 (351,2°) o [celá] + ky ← P4 #31 (228,8°) sheky [konec 5–6 z 6, položka čtena seeeky]
+   2. ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + y ← P2 #15 (28,4°, řada 15/1) y [celá]
+   without single letters: none
+
+qokol  (98x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 3
+   1. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+   without single letters: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+
+shy  (98x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 20
+   1. eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy] [čtení sh→eed]
+   without single letters: eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy] [čtení sh→eed]
+
+otain  (96x)
+   fewest pieces 2 (missing signs 1): 1 decompositions, with one piece more 1
+   1. ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + ain ← není na kole
+   without single letters: none
+
+shor  (96x)
+   fewest pieces 2 (missing signs 0): 19 decompositions, with one piece more 43
+   1. de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eor ← P3 #22 (181,9°) tchor [konec 3–5 z 5] [čtení sh→dee]
+   2. dee ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena deesdy] + or ← P3 #22 (181,9°) tchor [konec 4–5 z 5] [čtení sh→dee]
+   3. ed ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena edekeal] + eor ← S (224,0°) ocfhor [konec 4–6 z 6, položka čtena ofeeor] [čtení sh→ede]
+   4. ede ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena edekeal] + or ← S (224,0°) ocfhor [konec 5–6 z 6, položka čtena ofeeor] [čtení sh→ede]
+   5. eed ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena eedkeal] + or ← S (224,0°) ocfhor [konec 5–6 z 6, položka čtena ofeeor] [čtení sh→eed]
+   without single letters: de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eor ← P3 #22 (181,9°) tchor [konec 3–5 z 5] [čtení sh→dee]
+
+cheor  (94x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 6
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eor ← S (224,0°) ocfhor [konec 4–6 z 6, položka čtena ofeeor]
+   2. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + or ← P3 #22 (181,9°) tchor [konec 4–5 z 5]
+   3. e ← P2 #16 (33,6°, řada 16/1) e [celá] + eeor ← P3 #22 (181,9°) tchor [konec 2–5 z 5]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eor ← S (224,0°) ocfhor [konec 4–6 z 6, položka čtena ofeeor]
+
+chody  (92x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 4
+   1. eeody ← P4 #32 (248,8°) oteeody [konec 3–7 z 7]
+   without single letters: eeody ← P4 #32 (248,8°) oteeody [konec 3–7 z 7]
+
+cheody  (91x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 9
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eody ← P4 #32 (248,8°) oteeody [konec 4–7 z 7]
+   2. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + ody ← P1 #35 (182,7°) karody [konec 3–5 z 5]
+   3. e ← P2 #16 (33,6°, řada 16/1) e [celá] + eeody ← P4 #32 (248,8°) oteeody [konec 3–7 z 7]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eody ← P4 #32 (248,8°) oteeody [konec 4–7 z 7]
+
+qotedy  (89x)
+   fewest pieces 3 (missing signs 0): 4 decompositions, with one piece more 8
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + te ← P3 #22 (181,9°) tchor [začátek 1–2 z 5] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+   2. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + t ← P2 #62 (264,4°, řada 11/4) t [celá] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   3. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + ot ← P4 #30 (202,7°) otodal [začátek 1–2 z 5] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   4. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + ote ← P4 #32 (248,8°) oteeody [začátek 1–3 z 7] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+   without single letters: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + te ← P3 #22 (181,9°) tchor [začátek 1–2 z 5] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+
+dam  (88x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 1
+   1. dam ← P1 #17 (43,8°) rkedam [konec 4–5 z 5]
+   without single letters: dam ← P1 #17 (43,8°) rkedam [konec 4–5 z 5]
+
+qoty  (88x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 3
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + ty ← P1 #29 (143,8°) oty [konec 2–3 z 3]
+   2. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + oty ← P1 #29 (143,8°) oty [celá]
+   without single letters: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + ty ← P1 #29 (143,8°) oty [konec 2–3 z 3]
+
+am  (86x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 0
+   1. am ← P1 #17 (43,8°) rkedam [konec 5 z 5]
+   without single letters: none
+
+air  (84x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 0
+   1. air ← V (317,0°) dairal [uvnitř 2 z 3]
+   without single letters: none
+
+char  (84x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 1
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + ar ← P4 #19 (85,9°) ar [celá]
+   2. e ← P2 #16 (33,6°, řada 16/1) e [celá] + ear ← S (224,0°) okear [konec 3–4 z 4]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + ar ← P4 #19 (85,9°) ar [celá]
+
+sheedy  (83x)
+   fewest pieces 2 (missing signs 0): 21 decompositions, with one piece more 111
+   1. dee ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena deesdy] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy] [čtení sh→dee]
+   2. deee ← P1 #50 (289,0°) sher [začátek 1–4 z 5, položka čtena deeer] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy] [čtení sh→dee]
+   3. ede ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena edekeal] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy] [čtení sh→ede]
+   4. edee ← P1 #50 (289,0°) sher [začátek 1–4 z 5, položka čtena edeer] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy] [čtení sh→ede]
+   5. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + deedy ← P1 #27 (123,0°) dshdy [konec 2–6 z 6, položka čtena ddeedy] [čtení sh→eed]
+   without single letters: dee ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena deesdy] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy] [čtení sh→dee]
+
+otol  (82x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 3
+   1. ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+   2. oto ← P4 #30 (202,7°) otodal [začátek 1–3 z 5] + l ← P2 #53 (222,3°, řada 2/4) l [celá]
+   without single letters: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+
+chcthy  (81x)
+   fewest pieces 2 (missing signs 0): 7 decompositions, with one piece more 23
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eety ← P3 #18 (130,9°) chety [konec 2–5 z 5] [čtení cth→eet]
+   2. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + ety ← P3 #18 (130,9°) chety [konec 3–5 z 5] [čtení cth→eet]
+   3. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + tey ← P1 #26 (114,1°) otey [konec 2–4 z 4] [čtení cth→ete]
+   4. eeet ← P3 #18 (130,9°) chety [začátek 1–4 z 5] + ey ← P1 #30 (148,3°) pchchy [konec 5–6 z 6] [čtení cth→ete]
+   5. eeee ← P1 #9 (357,8°) soefchees [uvnitř 5–8 z 9] + ty ← P1 #22 (89,5°) yty [konec 2–3 z 3] [čtení cth→eet]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eety ← P3 #18 (130,9°) chety [konec 2–5 z 5] [čtení cth→eet]
+
+sar  (81x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 1
+   1. sar ← P1 #20 (69,5°) sar [celá]
+   without single letters: sar ← P1 #20 (69,5°) sar [celá]
+
+kaiin  (79x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 0
+   1. k ← P1 #49 (284,6°) k [celá] + aiin ← P3 #28 (256,1°) aiin [celá]
+   without single letters: none
+
+qotaiin  (79x)
+   fewest pieces 3 (missing signs 0): 2 decompositions, with one piece more 1
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + t ← P2 #62 (264,4°, řada 11/4) t [celá] + aiin ← P3 #28 (256,1°) aiin [celá]
+   2. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + ot ← P4 #30 (202,7°) otodal [začátek 1–2 z 5] + aiin ← P3 #28 (256,1°) aiin [celá]
+   without single letters: none
+
+cho  (78x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 2
+   1. eeo ← P3 #7 (8,1°) okeeod [uvnitř 3–5 z 6]
+   without single letters: eeo ← P3 #7 (8,1°) okeeod [uvnitř 3–5 z 6]
+
+okol  (78x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 2
+   1. ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+   without single letters: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+
+qoteedy  (77x)
+   fewest pieces 3 (missing signs 0): 6 decompositions, with one piece more 15
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + te ← P3 #22 (181,9°) tchor [začátek 1–2 z 5] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   2. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + tee ← P3 #22 (181,9°) tchor [začátek 1–3 z 5] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+   3. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + t ← P2 #62 (264,4°, řada 11/4) t [celá] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   4. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + ot ← P4 #30 (202,7°) otodal [začátek 1–2 z 5] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   5. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + ote ← P4 #32 (248,8°) oteeody [začátek 1–3 z 7] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   without single letters: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + te ← P3 #22 (181,9°) tchor [začátek 1–2 z 5] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+
+cheo  (76x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 3
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eo ← P4 #32 (248,8°) oteeody [uvnitř 4–5 z 7]
+   2. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + o ← P4 #20 (97,6°) o [celá]
+   3. e ← P2 #16 (33,6°, řada 16/1) e [celá] + eeo ← P3 #10 (32,1°) lkeeol [uvnitř 3–5 z 6]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eo ← P4 #32 (248,8°) oteeody [uvnitř 4–5 z 7]
+
+qokchy  (68x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 9
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+   2. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+   3. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + okeey ← P1 #38 (202,3°) okeey [celá]
+   without single letters: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+
+sol  (67x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 1
+   1. s ← P1 #23 (96,2°) s [celá] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+   2. so ← P1 #3 (323,5°) soeos [začátek 1–2 z 5] + l ← P4 #3 (313,8°) l [celá]
+   without single letters: none
+
+dor  (66x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 1
+   1. d ← P1 #8 (353,9°) d [celá] + or ← S (224,0°) ocfhor [konec 5–6 z 6, položka čtena ofeeor]
+   without single letters: none
+
+odaiin  (66x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 1
+   1. od ← P3 #7 (8,1°) okeeod [konec 5–6 z 6] + aiin ← P4 #6 (337,1°) aiin [celá]
+   2. o ← P1 #7 (351,2°) o [celá] + daiin ← P3 #1 (305,6°) daiin [celá]
+   without single letters: od ← P3 #7 (8,1°) okeeod [konec 5–6 z 6] + aiin ← P4 #6 (337,1°) aiin [celá]
+
+cheky  (65x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 4
+   1. eeeky ← P4 #31 (228,8°) sheky [konec 2–6 z 6, položka čtena seeeky]
+   without single letters: eeeky ← P4 #31 (228,8°) sheky [konec 2–6 z 6, položka čtena seeeky]
+
+d  (65x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 0
+   1. d ← P1 #8 (353,9°) d [celá]
+   without single letters: none
+
+okey  (65x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 3
+   1. okey ← P1 #13 (21,8°) okey [celá]
+   without single letters: okey ← P1 #13 (21,8°) okey [celá]
+
+okeol  (64x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 5
+   1. ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+   2. oke ← P1 #6 (343,6°) okees [začátek 1–3 z 5] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+   without single letters: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+
+qotar  (64x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 3
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + tar ← S (255,0°) otardaly [uvnitř 2–3 z 6]
+   2. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + otar ← S (255,0°) otardaly [začátek 1–3 z 6]
+   without single letters: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + tar ← S (255,0°) otardaly [uvnitř 2–3 z 6]
+
+raiin  (64x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 0
+   1. r ← P1 #32 (162,7°) r [celá] + aiin ← P3 #28 (256,1°) aiin [celá]
+   without single letters: none
+   with r/s as either: 1 pieces: saiin ← P1 #51 (297,6°) saiin [celá] [čtení r→s]
+
+sain  (64x)
+   fewest pieces 2 (missing signs 1): 1 decompositions, with one piece more 0
+   1. s ← P1 #23 (96,2°) s [celá] + ain ← není na kole
+   without single letters: none
+
+keedy  (62x)
+   fewest pieces 2 (missing signs 0): 4 decompositions, with one piece more 6
+   1. ke ← P3 #24 (207,2°) kedar [začátek 1–2 z 4] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   2. kee ← P1 #6 (343,6°) okees [uvnitř 2–4 z 5] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+   3. k ← P1 #49 (284,6°) k [celá] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   4. keed ← S (196,0°) olkeedal [uvnitř 3–6 z 7] + y ← P2 #49 (206,2°, řada 15/3) y [celá]
+   without single letters: ke ← P3 #24 (207,2°) kedar [začátek 1–2 z 4] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+
+qotchy  (62x)
+   fewest pieces 3 (missing signs 0): 6 decompositions, with one piece more 9
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + te ← P3 #22 (181,9°) tchor [začátek 1–2 z 5] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+   2. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + t ← P2 #62 (264,4°, řada 11/4) t [celá] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+   3. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + tee ← P3 #22 (181,9°) tchor [začátek 1–3 z 5] + y ← P2 #49 (206,2°, řada 15/3) y [celá]
+   4. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + ot ← P4 #30 (202,7°) otodal [začátek 1–2 z 5] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+   5. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + ote ← P4 #32 (248,8°) oteeody [začátek 1–3 z 7] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+   without single letters: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + te ← P3 #22 (181,9°) tchor [začátek 1–2 z 5] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+
+oly  (61x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 1
+   1. o ← P1 #7 (351,2°) o [celá] + ly ← S (135,0°) okeely [konec 5–6 z 6]
+   2. ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4] + y ← P4 #12 (30,2°) y [celá]
+   without single letters: none
+
+otey  (60x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 3
+   1. otey ← P1 #26 (114,1°) otey [celá]
+   without single letters: otey ← P1 #26 (114,1°) otey [celá]
+
+qotain  (60x)
+   fewest pieces 3 (missing signs 1): 2 decompositions, with one piece more 1
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + t ← P2 #62 (264,4°, řada 11/4) t [celá] + ain ← není na kole
+   2. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + ot ← P4 #30 (202,7°) otodal [začátek 1–2 z 5] + ain ← není na kole
+   without single letters: none
+
+shckhy  (60x)
+   fewest pieces 2 (missing signs 0): 78 decompositions, with one piece more 336
+   1. de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eeeky ← P4 #31 (228,8°) sheky [konec 2–6 z 6, položka čtena seeeky] [čtení sh→dee, ckh→eek]
+   2. dee ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena deesdy] + eeky ← P4 #31 (228,8°) sheky [konec 3–6 z 6, položka čtena seeeky] [čtení sh→dee, ckh→eek]
+   3. deee ← P1 #50 (289,0°) sher [začátek 1–4 z 5, položka čtena deeer] + eky ← P4 #31 (228,8°) sheky [konec 4–6 z 6, položka čtena seeeky] [čtení sh→dee, ckh→eek]
+   4. deee ← P1 #50 (289,0°) sher [začátek 1–4 z 5, položka čtena deeer] + key ← P1 #13 (21,8°) okey [konec 2–4 z 4] [čtení sh→dee, ckh→eke]
+   5. deeek ← P4 #31 (228,8°) sheky [začátek 1–5 z 6, položka čtena deeeky] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5] [čtení sh→dee, ckh→eke]
+   without single letters: de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eeeky ← P4 #31 (228,8°) sheky [konec 2–6 z 6, položka čtena seeeky] [čtení sh→dee, ckh→eek]
+
+cheedy  (59x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 10
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   2. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   3. eeee ← P1 #9 (357,8°) soefchees [uvnitř 5–8 z 9] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+
+kar  (59x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 1
+   1. kar ← P1 #35 (182,7°) karody [začátek 1–2 z 5]
+   without single letters: kar ← P1 #35 (182,7°) karody [začátek 1–2 z 5]
+
+qotal  (59x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 3
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + tal ← P3 #29 (267,7°) otal [konec 2–3 z 3]
+   2. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + otal ← P3 #29 (267,7°) otal [celá]
+   without single letters: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + tal ← P3 #29 (267,7°) otal [konec 2–3 z 3]
+
+ykeey  (57x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 3
+   1. y ← P1 #24 (100,2°) y [celá] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+   without single letters: none
+
+cthol  (56x)
+   fewest pieces 2 (missing signs 0): 6 decompositions, with one piece more 15
+   1. te ← P3 #22 (181,9°) tchor [začátek 1–2 z 5] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6] [čtení cth→tee]
+   2. tee ← P3 #22 (181,9°) tchor [začátek 1–3 z 5] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7] [čtení cth→tee]
+   3. eet ← P3 #18 (130,9°) chety [uvnitř 2–4 z 5] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4] [čtení cth→eet]
+   4. et ← P3 #18 (130,9°) chety [uvnitř 3–4 z 5] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6] [čtení cth→ete]
+   5. t ← P2 #11 (1,7°, řada 11/1) t [celá] + eeol ← P3 #10 (32,1°) lkeeol [konec 3–6 z 6] [čtení cth→tee]
+   without single letters: te ← P3 #22 (181,9°) tchor [začátek 1–2 z 5] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6] [čtení cth→tee]
+
+keey  (56x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 3
+   1. keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+   without single letters: keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+
+shody  (53x)
+   fewest pieces 2 (missing signs 0): 20 decompositions, with one piece more 62
+   1. de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eody ← P4 #32 (248,8°) oteeody [konec 4–7 z 7] [čtení sh→dee]
+   2. dee ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena deesdy] + ody ← P1 #35 (182,7°) karody [konec 3–5 z 5] [čtení sh→dee]
+   3. deeo ← P3 #20 (154,3°) deeodal [začátek 1–4 z 6] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5] [čtení sh→dee]
+   4. ed ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena edekeal] + eody ← P4 #32 (248,8°) oteeody [konec 4–7 z 7] [čtení sh→ede]
+   5. ede ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena edekeal] + ody ← P4 #32 (248,8°) oteeody [konec 5–7 z 7] [čtení sh→ede]
+   without single letters: de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eody ← P4 #32 (248,8°) oteeody [konec 4–7 z 7] [čtení sh→dee]
+
+olaiin  (52x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 1
+   1. ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4] + aiin ← P4 #6 (337,1°) aiin [celá]
+   without single letters: ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4] + aiin ← P4 #6 (337,1°) aiin [celá]
+
+chear  (51x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 3
+   1. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + ar ← P4 #19 (85,9°) ar [celá]
+   2. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + ear ← S (224,0°) okear [konec 3–4 z 4]
+   without single letters: eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + ar ← P4 #19 (85,9°) ar [celá]
+
+qo  (51x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 1
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4]
+   without single letters: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4]
+
+qokchdy  (51x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 10
+   1. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   without single letters: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+
+sor  (51x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 1
+   1. s ← P1 #23 (96,2°) s [celá] + or ← P3 #22 (181,9°) tchor [konec 4–5 z 5]
+   2. so ← P1 #3 (323,5°) soeos [začátek 1–2 z 5] + r ← P2 #4 (323,8°, řada 4/1) r [celá]
+   without single letters: none
+   with r/s as either: 1 pieces: sos ← P1 #12 (16,1°) sos [celá] [čtení s→s, r→s]
+
+cthey  (50x)
+   fewest pieces 2 (missing signs 0): 6 decompositions, with one piece more 16
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + tey ← P3 #2 (316,6°) otey [konec 2–4 z 4] [čtení cth→eet]
+   2. te ← P3 #22 (181,9°) tchor [začátek 1–2 z 5] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5] [čtení cth→tee]
+   3. tee ← P3 #22 (181,9°) tchor [začátek 1–3 z 5] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5] [čtení cth→tee]
+   4. eet ← P3 #18 (130,9°) chety [uvnitř 2–4 z 5] + ey ← P1 #30 (148,3°) pchchy [konec 5–6 z 6] [čtení cth→eet]
+   5. et ← P3 #18 (130,9°) chety [uvnitř 3–4 z 5] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6] [čtení cth→ete]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + tey ← P3 #2 (316,6°) otey [konec 2–4 z 4] [čtení cth→eet]
+
+opchedy  (50x)
+   fewest pieces 3 (missing signs 0): 7 decompositions, with one piece more 16
+   1. op ← P1 #33 (166,1°) opaiin [začátek 1–2 z 3] + ee ← P3 #18 (130,9°) chety [začátek 1–2 z 5] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   2. op ← P1 #33 (166,1°) opaiin [začátek 1–2 z 3] + eee ← P3 #18 (130,9°) chety [začátek 1–3 z 5] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena dseedy]
+   3. o ← P1 #7 (351,2°) o [celá] + pe ← P1 #30 (148,3°) pchchy [začátek 1–2 z 6] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   4. o ← P1 #7 (351,2°) o [celá] + pee ← P1 #30 (148,3°) pchchy [začátek 1–3 z 6] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   5. o ← P1 #7 (351,2°) o [celá] + peee ← P1 #30 (148,3°) pchchy [začátek 1–4 z 6] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena dseedy]
+   without single letters: op ← P1 #33 (166,1°) opaiin [začátek 1–2 z 3] + ee ← P3 #18 (130,9°) chety [začátek 1–2 z 5] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+
+qokeol  (50x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 6
+   1. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+   without single letters: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+
+chal  (49x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 1
+   1. e ← P2 #16 (33,6°, řada 16/1) e [celá] + eal ← P1 #46 (258,7°) shkeal [konec 5–6 z 6, položka čtena seekeal]
+   2. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + al ← P1 #46 (258,7°) shkeal [konec 6 z 6, položka čtena seekeal]
+   without single letters: none
+
+lchey  (49x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 3
+   1. l ← P1 #10 (9,4°) l [celá] + eeey ← P3 #3 (329,3°) ofchey [konec 3–6 z 6]
+   without single letters: none
+
+sal  (49x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 1
+   1. sal ← P1 #2 (311,6°) saly [začátek 1–2 z 3]
+   without single letters: sal ← P1 #2 (311,6°) saly [začátek 1–2 z 3]
+
+sheody  (49x)
+   fewest pieces 2 (missing signs 0): 24 decompositions, with one piece more 101
+   1. de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eeody ← P4 #32 (248,8°) oteeody [konec 3–7 z 7] [čtení sh→dee]
+   2. dee ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena deesdy] + eody ← P4 #32 (248,8°) oteeody [konec 4–7 z 7] [čtení sh→dee]
+   3. deee ← P1 #50 (289,0°) sher [začátek 1–4 z 5, položka čtena deeer] + ody ← P4 #32 (248,8°) oteeody [konec 5–7 z 7] [čtení sh→dee]
+   4. ed ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena edekeal] + eeody ← P4 #32 (248,8°) oteeody [konec 3–7 z 7] [čtení sh→ede]
+   5. ede ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena edekeal] + eody ← P4 #32 (248,8°) oteeody [konec 4–7 z 7] [čtení sh→ede]
+   without single letters: de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eeody ← P4 #32 (248,8°) oteeody [konec 3–7 z 7] [čtení sh→dee]
+
+checkhy  (48x)
+   fewest pieces 2 (missing signs 0): 6 decompositions, with one piece more 34
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eeeky ← P4 #31 (228,8°) sheky [konec 2–6 z 6, položka čtena seeeky] [čtení ckh→eek]
+   2. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + eeky ← P4 #31 (228,8°) sheky [konec 3–6 z 6, položka čtena seeeky] [čtení ckh→eek]
+   3. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5] [čtení ckh→kee]
+   4. eeee ← P1 #9 (357,8°) soefchees [uvnitř 5–8 z 9] + eky ← P4 #31 (228,8°) sheky [konec 4–6 z 6, položka čtena seeeky] [čtení ckh→eek]
+   5. eeee ← P1 #9 (357,8°) soefchees [uvnitř 5–8 z 9] + key ← P1 #13 (21,8°) okey [konec 2–4 z 4] [čtení ckh→eke]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eeeky ← P4 #31 (228,8°) sheky [konec 2–6 z 6, položka čtena seeeky] [čtení ckh→eek]
+
+lkaiin  (48x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 1
+   1. lk ← P3 #10 (32,1°) lkeeol [začátek 1–2 z 6] + aiin ← P4 #6 (337,1°) aiin [celá]
+   without single letters: lk ← P3 #10 (32,1°) lkeeol [začátek 1–2 z 6] + aiin ← P4 #6 (337,1°) aiin [celá]
+
+otam  (48x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 1
+   1. ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + am ← S (43,0°) otodaram [konec 6 z 6]
+   without single letters: none
+
+sheo  (48x)
+   fewest pieces 2 (missing signs 0): 25 decompositions, with one piece more 51
+   1. de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eeo ← P3 #10 (32,1°) lkeeol [uvnitř 3–5 z 6] [čtení sh→dee]
+   2. dee ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena deesdy] + eo ← P3 #20 (154,3°) deeodal [uvnitř 3–4 z 6] [čtení sh→dee]
+   3. ed ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena edekeal] + eeo ← P4 #32 (248,8°) oteeody [uvnitř 3–5 z 7] [čtení sh→ede]
+   4. ede ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena edekeal] + eo ← P4 #32 (248,8°) oteeody [uvnitř 4–5 z 7] [čtení sh→ede]
+   5. eed ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena eedkeal] + eo ← P4 #32 (248,8°) oteeody [uvnitř 4–5 z 7] [čtení sh→eed]
+   without single letters: de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eeo ← P3 #10 (32,1°) lkeeol [uvnitř 3–5 z 6] [čtení sh→dee]
+
+aiiin  (47x)
+   fewest pieces 1 (missing signs 1): 1 decompositions, with one piece more 0
+   1. aiiin ← není na kole
+   without single letters: none
+
+chaiin  (47x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 1
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + aiin ← P3 #28 (256,1°) aiin [celá]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + aiin ← P3 #28 (256,1°) aiin [celá]
+
+kedy  (47x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 3
+   1. ke ← P3 #24 (207,2°) kedar [začátek 1–2 z 4] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+   2. k ← P1 #49 (284,6°) k [celá] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   3. ked ← P3 #24 (207,2°) kedar [začátek 1–3 z 4] + y ← P2 #49 (206,2°, řada 15/3) y [celá]
+   without single letters: ke ← P3 #24 (207,2°) kedar [začátek 1–2 z 4] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+
+ody  (47x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 2
+   1. ody ← P1 #35 (182,7°) karody [konec 3–5 z 5]
+   without single letters: ody ← P1 #35 (182,7°) karody [konec 3–5 z 5]
+
+sheor  (47x)
+   fewest pieces 2 (missing signs 0): 24 decompositions, with one piece more 76
+   1. de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eeor ← P3 #22 (181,9°) tchor [konec 2–5 z 5] [čtení sh→dee]
+   2. dee ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena deesdy] + eor ← P3 #22 (181,9°) tchor [konec 3–5 z 5] [čtení sh→dee]
+   3. deee ← P1 #50 (289,0°) sher [začátek 1–4 z 5, položka čtena deeer] + or ← S (224,0°) ocfhor [konec 5–6 z 6, položka čtena ofeeor] [čtení sh→dee]
+   4. ed ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena edekeal] + eeor ← S (224,0°) ocfhor [konec 3–6 z 6, položka čtena ofeeor] [čtení sh→ede]
+   5. ede ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena edekeal] + eor ← S (224,0°) ocfhor [konec 4–6 z 6, položka čtena ofeeor] [čtení sh→ede]
+   without single letters: de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eeor ← P3 #22 (181,9°) tchor [konec 2–5 z 5] [čtení sh→dee]
+
+chodaiin  (46x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 5
+   1. eeod ← P3 #7 (8,1°) okeeod [konec 3–6 z 6] + aiin ← P4 #6 (337,1°) aiin [celá]
+   2. eeo ← P3 #7 (8,1°) okeeod [uvnitř 3–5 z 6] + daiin ← P3 #1 (305,6°) daiin [celá]
+   without single letters: eeod ← P3 #7 (8,1°) okeeod [konec 3–6 z 6] + aiin ← P4 #6 (337,1°) aiin [celá]
+
+ykaiin  (46x)
+   fewest pieces 3 (missing signs 0): 1 decompositions, with one piece more 0
+   1. y ← P1 #24 (100,2°) y [celá] + k ← P2 #24 (74,8°, řada 7/2) k [celá] + aiin ← P4 #6 (337,1°) aiin [celá]
+   without single letters: none
+   with backwards: 2 pieces: yk ← P4 #31 (228,8°) sheky [pozpátku, konec 5–6 z 6, položka čtena seeeky] + aiin ← P3 #28 (256,1°) aiin [celá]
+
+olkeedy  (45x)
+   fewest pieces 2 (missing signs 0): 4 decompositions, with one piece more 14
+   1. olk ← S (196,0°) olkeedal [začátek 1–3 z 7] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   2. olke ← S (196,0°) olkeedal [začátek 1–4 z 7] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   3. olkee ← S (196,0°) olkeedal [začátek 1–5 z 7] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+   4. olkeed ← S (196,0°) olkeedal [začátek 1–6 z 7] + y ← P2 #49 (206,2°, řada 15/3) y [celá]
+   without single letters: olk ← S (196,0°) olkeedal [začátek 1–3 z 7] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+
+shdy  (45x)
+   fewest pieces 1 (missing signs 0): 9 decompositions, with one piece more 36
+   1. deedy ← P1 #27 (123,0°) dshdy [konec 2–6 z 6, položka čtena ddeedy] [čtení sh→dee]
+   2. ededy ← P1 #27 (123,0°) dshdy [konec 2–6 z 6, položka čtena dededy] [čtení sh→ede]
+   3. eeddy ← P1 #27 (123,0°) dshdy [konec 2–6 z 6, položka čtena deeddy] [čtení sh→eed]
+   4. eerdy ← P1 #27 (123,0°) dshdy [konec 2–6 z 6, položka čtena deerdy] [čtení sh→eer]
+   5. eesdy ← P1 #27 (123,0°) dshdy [konec 2–6 z 6, položka čtena deesdy] [čtení sh→ees]
+   without single letters: deedy ← P1 #27 (123,0°) dshdy [konec 2–6 z 6, položka čtena ddeedy] [čtení sh→dee]
+
+taiin  (45x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 0
+   1. t ← P2 #11 (1,7°, řada 11/1) t [celá] + aiin ← P4 #6 (337,1°) aiin [celá]
+   without single letters: none
+
+tol  (45x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 1
+   1. t ← P2 #11 (1,7°, řada 11/1) t [celá] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+   2. to ← P4 #30 (202,7°) otodal [uvnitř 2–3 z 5] + l ← P2 #53 (222,3°, řada 2/4) l [celá]
+   without single letters: none
+
+otchy  (44x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 6
+   1. ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+   2. ote ← P1 #26 (114,1°) otey [začátek 1–3 z 4] + ey ← P1 #26 (114,1°) otey [konec 3–4 z 4]
+   3. otee ← P4 #32 (248,8°) oteeody [začátek 1–4 z 7] + y ← P2 #66 (289,9°, řada 15/4) y [celá]
+   without single letters: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+
+qotol  (44x)
+   fewest pieces 3 (missing signs 0): 4 decompositions, with one piece more 4
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + t ← P2 #62 (264,4°, řada 11/4) t [celá] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+   2. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + to ← P4 #30 (202,7°) otodal [uvnitř 2–3 z 5] + l ← P2 #53 (222,3°, řada 2/4) l [celá]
+   3. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + ot ← P4 #30 (202,7°) otodal [začátek 1–2 z 5] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+   4. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + oto ← P4 #30 (202,7°) otodal [začátek 1–3 z 5] + l ← P2 #53 (222,3°, řada 2/4) l [celá]
+   without single letters: none
+
+cthor  (43x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 6
+   1. teeor ← P3 #22 (181,9°) tchor [celá] [čtení cth→tee]
+   without single letters: teeor ← P3 #22 (181,9°) tchor [celá] [čtení cth→tee]
+
+kain  (43x)
+   fewest pieces 2 (missing signs 1): 1 decompositions, with one piece more 0
+   1. k ← P1 #49 (284,6°) k [celá] + ain ← není na kole
+   without single letters: none
+
+qodaiin  (43x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 3
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + daiin ← P3 #27 (242,2°) daiin [celá]
+   without single letters: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + daiin ← P3 #27 (242,2°) daiin [celá]
+
+ches  (42x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 3
+   1. eees ← P1 #9 (357,8°) soefchees [konec 6–9 z 9]
+   without single letters: eees ← P1 #9 (357,8°) soefchees [konec 6–9 z 9]
+
+qoteey  (42x)
+   fewest pieces 3 (missing signs 0): 6 decompositions, with one piece more 9
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + te ← P3 #22 (181,9°) tchor [začátek 1–2 z 5] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+   2. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + t ← P2 #62 (264,4°, řada 11/4) t [celá] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+   3. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + tee ← P3 #22 (181,9°) tchor [začátek 1–3 z 5] + y ← P2 #49 (206,2°, řada 15/3) y [celá]
+   4. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + ot ← P4 #30 (202,7°) otodal [začátek 1–2 z 5] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+   5. q ← P1 #40 (222,3°) qokar [začátek 1 z 4] + ote ← P4 #32 (248,8°) oteeody [začátek 1–3 z 7] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+   without single letters: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + te ← P3 #22 (181,9°) tchor [začátek 1–2 z 5] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+
+tar  (42x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 1
+   1. tar ← S (255,0°) otardaly [uvnitř 2–3 z 6]
+   without single letters: tar ← S (255,0°) otardaly [uvnitř 2–3 z 6]
+
+oteody  (41x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 9
+   1. ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + eody ← P4 #32 (248,8°) oteeody [konec 4–7 z 7]
+   2. ote ← P1 #26 (114,1°) otey [začátek 1–3 z 4] + ody ← P1 #35 (182,7°) karody [konec 3–5 z 5]
+   without single letters: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + eody ← P4 #32 (248,8°) oteeody [konec 4–7 z 7]
+
+choky  (40x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 4
+   1. eeo ← P3 #7 (8,1°) okeeod [uvnitř 3–5 z 6] + ky ← P4 #31 (228,8°) sheky [konec 5–6 z 6, položka čtena seeeky]
+   without single letters: eeo ← P3 #7 (8,1°) okeeod [uvnitř 3–5 z 6] + ky ← P4 #31 (228,8°) sheky [konec 5–6 z 6, položka čtena seeeky]
+
+lshedy  (40x)
+   fewest pieces 3 (missing signs 0): 33 decompositions, with one piece more 90
+   1. l ← P1 #10 (9,4°) l [celá] + de ← P3 #4 (344,1°) shes [začátek 1–2 z 5, položka čtena deees] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy] [čtení sh→dee]
+   2. l ← P1 #10 (9,4°) l [celá] + dee ← P3 #4 (344,1°) shes [začátek 1–3 z 5, položka čtena deees] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy] [čtení sh→dee]
+   3. l ← P1 #10 (9,4°) l [celá] + deee ← P3 #4 (344,1°) shes [začátek 1–4 z 5, položka čtena deees] + dy ← S (334,0°) arkaldy [konec 4–5 z 5] [čtení sh→dee]
+   4. l ← P1 #10 (9,4°) l [celá] + ed ← P3 #4 (344,1°) shes [začátek 1–2 z 5, položka čtena edees] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy] [čtení sh→ede]
+   5. l ← P1 #10 (9,4°) l [celá] + ede ← P3 #4 (344,1°) shes [začátek 1–3 z 5, položka čtena edees] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy] [čtení sh→ede]
+   without single letters: none
+   with backwards: 2 pieces: le ← S (135,0°) okeely [pozpátku, uvnitř 4–5 z 6] + deedy ← P1 #27 (123,0°) dshdy [konec 2–6 z 6, položka čtena ddeedy] [čtení sh→ede]
+
+otor  (40x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 3
+   1. ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + or ← P3 #22 (181,9°) tchor [konec 4–5 z 5]
+   2. oto ← P4 #30 (202,7°) otodal [začátek 1–3 z 5] + r ← P1 #37 (198,4°) r [celá]
+   without single letters: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + or ← P3 #22 (181,9°) tchor [konec 4–5 z 5]
+
+qokchedy  (40x)
+   fewest pieces 3 (missing signs 0): 8 decompositions, with one piece more 26
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + ke ← P3 #24 (207,2°) kedar [začátek 1–2 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   2. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + ee ← P4 #31 (228,8°) sheky [začátek 1–2 z 6, položka čtena eeseky] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   3. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + eee ← P3 #18 (130,9°) chety [začátek 1–3 z 5] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena dseedy]
+   4. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + kee ← S (196,0°) olkeedal [uvnitř 3–5 z 7] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   5. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + e ← P2 #50 (209,6°, řada 16/3) e [celá] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   without single letters: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + ke ← P3 #24 (207,2°) kedar [začátek 1–2 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+
+tedy  (40x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 3
+   1. te ← P3 #22 (181,9°) tchor [začátek 1–2 z 5] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+   2. t ← P2 #11 (1,7°, řada 11/1) t [celá] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   without single letters: te ← P3 #22 (181,9°) tchor [začátek 1–2 z 5] + dy ← P1 #35 (182,7°) karody [konec 4–5 z 5]
+
+chedaiin  (39x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 4
+   1. eeedaiin ← P3 #16 (102,4°) chedaiin [celá]
+   without single letters: eeedaiin ← P3 #16 (102,4°) chedaiin [celá]
+
+chos  (39x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 3
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + os ← P1 #3 (323,5°) soeos [konec 4–5 z 5]
+   2. e ← P2 #16 (33,6°, řada 16/1) e [celá] + eos ← P1 #3 (323,5°) soeos [konec 3–5 z 5]
+   3. eeo ← P3 #7 (8,1°) okeeod [uvnitř 3–5 z 6] + s ← P4 #11 (22,4°) s [celá]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + os ← P1 #3 (323,5°) soeos [konec 4–5 z 5]
+   with r/s as either: 1 pieces: eeor ← P3 #22 (181,9°) tchor [konec 2–5 z 5] [čtení s→r]
+
+choty  (39x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 5
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + oty ← P1 #29 (143,8°) oty [celá]
+   2. eeo ← P3 #7 (8,1°) okeeod [uvnitř 3–5 z 6] + ty ← P1 #22 (89,5°) yty [konec 2–3 z 3]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + oty ← P1 #29 (143,8°) oty [celá]
+
+lkeey  (39x)
+   fewest pieces 2 (missing signs 0): 4 decompositions, with one piece more 6
+   1. lk ← P3 #10 (32,1°) lkeeol [začátek 1–2 z 6] + eey ← P3 #3 (329,3°) ofchey [konec 4–6 z 6]
+   2. lke ← P3 #10 (32,1°) lkeeol [začátek 1–3 z 6] + ey ← P1 #13 (21,8°) okey [konec 3–4 z 4]
+   3. l ← P1 #10 (9,4°) l [celá] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+   4. lkee ← P3 #10 (32,1°) lkeeol [začátek 1–4 z 6] + y ← P4 #12 (30,2°) y [celá]
+   without single letters: lk ← P3 #10 (32,1°) lkeeol [začátek 1–2 z 6] + eey ← P3 #3 (329,3°) ofchey [konec 4–6 z 6]
+
+lor  (39x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 1
+   1. l ← P1 #10 (9,4°) l [celá] + or ← S (224,0°) ocfhor [konec 5–6 z 6, položka čtena ofeeor]
+   without single letters: none
+
+olchedy  (39x)
+   fewest pieces 3 (missing signs 0): 4 decompositions, with one piece more 10
+   1. ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4] + ee ← P3 #16 (102,4°) chedaiin [začátek 1–2 z 5] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   2. ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4] + eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena dseedy]
+   3. ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4] + e ← P2 #16 (33,6°, řada 16/1) e [celá] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   4. ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4] + eeed ← P3 #16 (102,4°) chedaiin [začátek 1–4 z 5] + y ← P4 #22 (111,4°) y [celá]
+   without single letters: ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4] + ee ← P3 #16 (102,4°) chedaiin [začátek 1–2 z 5] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+
+ytaiin  (39x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 1
+   1. yt ← P1 #22 (89,5°) yty [začátek 1–2 z 3] + aiin ← P4 #6 (337,1°) aiin [celá]
+   without single letters: yt ← P1 #22 (89,5°) yty [začátek 1–2 z 3] + aiin ← P4 #6 (337,1°) aiin [celá]
+
+chees  (38x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 4
+   1. eeees ← P1 #9 (357,8°) soefchees [konec 5–9 z 9]
+   without single letters: eeees ← P1 #9 (357,8°) soefchees [konec 5–9 z 9]
+
+lol  (38x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 1
+   1. l ← P1 #10 (9,4°) l [celá] + ol ← P3 #10 (32,1°) lkeeol [konec 5–6 z 6]
+   without single letters: none
+
+olkeey  (38x)
+   fewest pieces 2 (missing signs 0): 4 decompositions, with one piece more 10
+   1. ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+   2. olk ← S (196,0°) olkeedal [začátek 1–3 z 7] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5]
+   3. olke ← S (196,0°) olkeedal [začátek 1–4 z 7] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+   4. olkee ← S (196,0°) olkeedal [začátek 1–5 z 7] + y ← P2 #49 (206,2°, řada 15/3) y [celá]
+   without single letters: ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+
+cheos  (37x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 6
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eos ← P1 #3 (323,5°) soeos [konec 3–5 z 5]
+   2. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + os ← P3 #13 (77,5°) aros [konec 2–3 z 3]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eos ← P1 #3 (323,5°) soeos [konec 3–5 z 5]
+
+kol  (37x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 1
+   1. k ← P1 #49 (284,6°) k [celá] + ol ← S (196,0°) olkeedal [začátek 1–2 z 7]
+   without single letters: none
+
+lkeedy  (37x)
+   fewest pieces 2 (missing signs 0): 4 decompositions, with one piece more 10
+   1. lk ← P3 #10 (32,1°) lkeeol [začátek 1–2 z 6] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   2. lke ← P3 #10 (32,1°) lkeeol [začátek 1–3 z 6] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   3. lkee ← P3 #10 (32,1°) lkeeol [začátek 1–4 z 6] + dy ← S (334,0°) arkaldy [konec 4–5 z 5]
+   4. lkeed ← S (196,0°) olkeedal [uvnitř 2–6 z 7] + y ← P2 #49 (206,2°, řada 15/3) y [celá]
+   without single letters: lk ← P3 #10 (32,1°) lkeeol [začátek 1–2 z 6] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+
+okeody  (37x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 7
+   1. ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + eody ← P4 #32 (248,8°) oteeody [konec 4–7 z 7]
+   2. oke ← P1 #6 (343,6°) okees [začátek 1–3 z 5] + ody ← P4 #32 (248,8°) oteeody [konec 5–7 z 7]
+   without single letters: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + eody ← P4 #32 (248,8°) oteeody [konec 4–7 z 7]
+
+oteol  (37x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 6
+   1. ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+   2. ote ← P1 #26 (114,1°) otey [začátek 1–3 z 4] + ol ← P1 #19 (61,8°) ofol [konec 3–4 z 4]
+   without single letters: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + eol ← P3 #10 (32,1°) lkeeol [konec 4–6 z 6]
+
+sy  (37x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 0
+   1. s ← P1 #23 (96,2°) s [celá] + y ← P3 #15 (96,3°) y [celá]
+   without single letters: none
+
+kchy  (36x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 3
+   1. keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+   without single letters: keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5]
+
+oiin  (36x)
+   fewest pieces 3 (missing signs 2): 1 decompositions, with one piece more 0
+   1. o ← P1 #7 (351,2°) o [celá] + i ← není na kole + n ← není na kole
+   without single letters: none
+
+pchedy  (36x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 10
+   1. pe ← P1 #30 (148,3°) pchchy [začátek 1–2 z 6] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   2. pee ← P1 #30 (148,3°) pchchy [začátek 1–3 z 6] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   3. peee ← P1 #30 (148,3°) pchchy [začátek 1–4 z 6] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena dseedy]
+   without single letters: pe ← P1 #30 (148,3°) pchchy [začátek 1–2 z 6] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+
+ykar  (36x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 1
+   1. y ← P1 #24 (100,2°) y [celá] + kar ← P1 #35 (182,7°) karody [začátek 1–2 z 5]
+   without single letters: none
+
+ckhy  (35x)
+   fewest pieces 1 (missing signs 0): 2 decompositions, with one piece more 9
+   1. eeky ← P4 #31 (228,8°) sheky [konec 3–6 z 6, položka čtena seeeky] [čtení ckh→eek]
+   2. keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5] [čtení ckh→kee]
+   without single letters: eeky ← P4 #31 (228,8°) sheky [konec 3–6 z 6, položka čtena seeeky] [čtení ckh→eek]
+
+okor  (35x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 2
+   1. ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + or ← S (224,0°) ocfhor [konec 5–6 z 6, položka čtena ofeeor]
+   without single letters: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + or ← S (224,0°) ocfhor [konec 5–6 z 6, položka čtena ofeeor]
+
+otchedy  (35x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 11
+   1. ote ← P1 #26 (114,1°) otey [začátek 1–3 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   2. otee ← P4 #32 (248,8°) oteeody [začátek 1–4 z 7] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   without single letters: ote ← P1 #26 (114,1°) otey [začátek 1–3 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+
+chedar  (34x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 6
+   1. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + dar ← P4 #28 (160,6°) dar [celá]
+   2. eeed ← P3 #16 (102,4°) chedaiin [začátek 1–4 z 5] + ar ← P4 #19 (85,9°) ar [celá]
+   3. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + edar ← P3 #24 (207,2°) kedar [konec 2–4 z 4]
+   without single letters: eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + dar ← P4 #28 (160,6°) dar [celá]
+
+dshedy  (34x)
+   fewest pieces 2 (missing signs 0): 24 decompositions, with one piece more 114
+   1. dde ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena ddeedy] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy] [čtení sh→dee]
+   2. ddee ← P1 #27 (123,0°) dshdy [začátek 1–4 z 6, položka čtena ddeedy] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy] [čtení sh→dee]
+   3. de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + deedy ← P1 #27 (123,0°) dshdy [konec 2–6 z 6, položka čtena ddeedy] [čtení sh→ede]
+   4. ded ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena dededy] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy] [čtení sh→ede]
+   5. dede ← P1 #27 (123,0°) dshdy [začátek 1–4 z 6, položka čtena dededy] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy] [čtení sh→ede]
+   without single letters: dde ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena ddeedy] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy] [čtení sh→dee]
+
+lkain  (34x)
+   fewest pieces 2 (missing signs 1): 1 decompositions, with one piece more 1
+   1. lk ← P3 #10 (32,1°) lkeeol [začátek 1–2 z 6] + ain ← není na kole
+   without single letters: none
+
+olkain  (34x)
+   fewest pieces 2 (missing signs 1): 1 decompositions, with one piece more 2
+   1. olk ← S (196,0°) olkeedal [začátek 1–3 z 7] + ain ← není na kole
+   without single letters: none
+
+oraiin  (34x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 1
+   1. or ← P3 #22 (181,9°) tchor [konec 4–5 z 5] + aiin ← P3 #28 (256,1°) aiin [celá]
+   without single letters: or ← P3 #22 (181,9°) tchor [konec 4–5 z 5] + aiin ← P3 #28 (256,1°) aiin [celá]
+
+shar  (34x)
+   fewest pieces 2 (missing signs 0): 18 decompositions, with one piece more 26
+   1. dee ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena deesdy] + ar ← P4 #19 (85,9°) ar [celá] [čtení sh→dee]
+   2. ede ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena edekeal] + ar ← P4 #19 (85,9°) ar [celá] [čtení sh→ede]
+   3. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + dar ← P4 #28 (160,6°) dar [celá] [čtení sh→eed]
+   4. eed ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena eedkeal] + ar ← P4 #19 (85,9°) ar [celá] [čtení sh→eed]
+   5. eer ← P1 #46 (258,7°) shkeal [začátek 1–3 z 6, položka čtena eerkeal] + ar ← P4 #19 (85,9°) ar [celá] [čtení sh→eer]
+   without single letters: dee ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena deesdy] + ar ← P4 #19 (85,9°) ar [celá] [čtení sh→dee]
+
+sheky  (34x)
+   fewest pieces 1 (missing signs 0): 9 decompositions, with one piece more 45
+   1. deeeky ← P4 #31 (228,8°) sheky [celá, položka čtena deeeky] [čtení sh→dee]
+   2. edeeky ← P4 #31 (228,8°) sheky [celá, položka čtena edeeky] [čtení sh→ede]
+   3. eedeky ← P4 #31 (228,8°) sheky [celá, položka čtena eedeky] [čtení sh→eed]
+   4. eereky ← P4 #31 (228,8°) sheky [celá, položka čtena eereky] [čtení sh→eer]
+   5. eeseky ← P4 #31 (228,8°) sheky [celá, položka čtena eeseky] [čtení sh→ees]
+   without single letters: deeeky ← P4 #31 (228,8°) sheky [celá, položka čtena deeeky] [čtení sh→dee]
+
+tchedy  (34x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 9
+   1. te ← P3 #22 (181,9°) tchor [začátek 1–2 z 5] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   2. tee ← P3 #22 (181,9°) tchor [začátek 1–3 z 5] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   without single letters: te ← P3 #22 (181,9°) tchor [začátek 1–2 z 5] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+
+okam  (33x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 1
+   1. ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + am ← P1 #17 (43,8°) rkedam [konec 5 z 5]
+   without single letters: none
+
+os  (33x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 1
+   1. os ← P1 #3 (323,5°) soeos [konec 4–5 z 5]
+   without single letters: os ← P1 #3 (323,5°) soeos [konec 4–5 z 5]
+
+otchdy  (33x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 9
+   1. ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   2. ote ← P1 #26 (114,1°) otey [začátek 1–3 z 4] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   3. otee ← P4 #32 (248,8°) oteeody [začátek 1–4 z 7] + dy ← P4 #32 (248,8°) oteeody [konec 6–7 z 7]
+   without single letters: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+
+otchey  (33x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 9
+   1. ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + eeey ← P1 #30 (148,3°) pchchy [konec 3–6 z 6]
+   2. ote ← P1 #26 (114,1°) otey [začátek 1–3 z 4] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+   3. otee ← P4 #32 (248,8°) oteeody [začátek 1–4 z 7] + ey ← P1 #38 (202,3°) okeey [konec 4–5 z 5]
+   without single letters: ot ← P1 #26 (114,1°) otey [začátek 1–2 z 4] + eeey ← P1 #30 (148,3°) pchchy [konec 3–6 z 6]
+
+qokeody  (33x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 7
+   1. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + eody ← P4 #32 (248,8°) oteeody [konec 4–7 z 7]
+   without single letters: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + eody ← P4 #32 (248,8°) oteeody [konec 4–7 z 7]
+
+sheckhy  (33x)
+   fewest pieces 2 (missing signs 0): 39 decompositions, with one piece more 345
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + deeeky ← P4 #31 (228,8°) sheky [celá, položka čtena deeeky] [čtení sh→eed, ckh→eek]
+   2. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + reeeky ← P4 #31 (228,8°) sheky [celá, položka čtena reeeky] [čtení sh→eer, ckh→eek]
+   3. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + seeeky ← P4 #31 (228,8°) sheky [celá, položka čtena seeeky] [čtení sh→ees, ckh→eek]
+   4. dee ← P1 #27 (123,0°) dshdy [začátek 1–3 z 6, položka čtena deesdy] + eeeky ← P4 #31 (228,8°) sheky [konec 2–6 z 6, položka čtena seeeky] [čtení sh→dee, ckh→eek]
+   5. deee ← P1 #50 (289,0°) sher [začátek 1–4 z 5, položka čtena deeer] + eeky ← P4 #31 (228,8°) sheky [konec 3–6 z 6, položka čtena seeeky] [čtení sh→dee, ckh→eek]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + deeeky ← P4 #31 (228,8°) sheky [celá, položka čtena deeeky] [čtení sh→eed, ckh→eek]
+
+okchey  (32x)
+   fewest pieces 2 (missing signs 0): 3 decompositions, with one piece more 9
+   1. ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + eeey ← P3 #3 (329,3°) ofchey [konec 3–6 z 6]
+   2. oke ← P1 #6 (343,6°) okees [začátek 1–3 z 5] + eey ← P3 #3 (329,3°) ofchey [konec 4–6 z 6]
+   3. okee ← P1 #6 (343,6°) okees [začátek 1–4 z 5] + ey ← P3 #3 (329,3°) ofchey [konec 5–6 z 6]
+   without single letters: ok ← P1 #6 (343,6°) okees [začátek 1–2 z 5] + eeey ← P3 #3 (329,3°) ofchey [konec 3–6 z 6]
+
+qokor  (32x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 3
+   1. qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + or ← S (224,0°) ocfhor [konec 5–6 z 6, položka čtena ofeeor]
+   without single letters: qok ← P1 #40 (222,3°) qokar [začátek 1–3 z 4] + or ← S (224,0°) ocfhor [konec 5–6 z 6, položka čtena ofeeor]
+
+shcthy  (32x)
+   fewest pieces 2 (missing signs 0): 33 decompositions, with one piece more 210
+   1. de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eeety ← P3 #18 (130,9°) chety [celá] [čtení sh→dee, cth→eet]
+   2. ed ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena edekeal] + eeety ← P3 #18 (130,9°) chety [celá] [čtení sh→ede, cth→eet]
+   3. er ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena erekeal] + eeety ← P3 #18 (130,9°) chety [celá] [čtení sh→ere, cth→eet]
+   4. es ← P1 #6 (343,6°) okees [konec 4–5 z 5] + eeety ← P3 #18 (130,9°) chety [celá] [čtení sh→ese, cth→eet]
+   5. re ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena reekeal] + eeety ← P3 #18 (130,9°) chety [celá] [čtení sh→ree, cth→eet]
+   without single letters: de ← P1 #14 (30,2°) defo [začátek 1–2 z 4] + eeety ← P3 #18 (130,9°) chety [celá] [čtení sh→dee, cth→eet]
+
+ykeedy  (32x)
+   fewest pieces 3 (missing signs 0): 4 decompositions, with one piece more 6
+   1. y ← P1 #24 (100,2°) y [celá] + ke ← P3 #24 (207,2°) kedar [začátek 1–2 z 4] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   2. y ← P1 #24 (100,2°) y [celá] + kee ← S (135,0°) okeely [uvnitř 2–4 z 6] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena dseedy]
+   3. y ← P1 #24 (100,2°) y [celá] + k ← P2 #24 (74,8°, řada 7/2) k [celá] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   4. y ← P1 #24 (100,2°) y [celá] + keed ← S (196,0°) olkeedal [uvnitř 3–6 z 7] + y ← P2 #49 (206,2°, řada 15/3) y [celá]
+   without single letters: none
+   with backwards: 2 pieces: yk ← P4 #31 (228,8°) sheky [pozpátku, konec 5–6 z 6, položka čtena seeeky] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+
+chckhey  (31x)
+   fewest pieces 2 (missing signs 0): 5 decompositions, with one piece more 31
+   1. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5] [čtení ckh→eke]
+   2. eeee ← P1 #9 (357,8°) soefchees [uvnitř 5–8 z 9] + key ← P1 #13 (21,8°) okey [konec 2–4 z 4] [čtení ckh→eek]
+   3. eeek ← P4 #31 (228,8°) sheky [uvnitř 2–5 z 6, položka čtena seeeky] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5] [čtení ckh→eke]
+   4. eek ← P1 #46 (258,7°) shkeal [uvnitř 2–4 z 6, položka čtena seekeal] + eeey ← P3 #3 (329,3°) ofchey [konec 3–6 z 6] [čtení ckh→kee]
+   5. eeke ← P1 #46 (258,7°) shkeal [uvnitř 2–5 z 6, položka čtena seekeal] + eey ← P1 #38 (202,3°) okeey [konec 3–5 z 5] [čtení ckh→kee]
+   without single letters: eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + keey ← P1 #38 (202,3°) okeey [konec 2–5 z 5] [čtení ckh→eke]
+
+daly  (31x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 2
+   1. daly ← S (255,0°) otardaly [konec 4–6 z 6]
+   without single letters: daly ← S (255,0°) otardaly [konec 4–6 z 6]
+
+ky  (31x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 1
+   1. ky ← P4 #31 (228,8°) sheky [konec 5–6 z 6, položka čtena seeeky]
+   without single letters: ky ← P4 #31 (228,8°) sheky [konec 5–6 z 6, položka čtena seeeky]
+
+okchy  (31x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 4
+   1. okeey ← P1 #38 (202,3°) okeey [celá]
+   without single letters: okeey ← P1 #38 (202,3°) okeey [celá]
+
+olkaiin  (31x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 2
+   1. olk ← S (196,0°) olkeedal [začátek 1–3 z 7] + aiin ← P3 #28 (256,1°) aiin [celá]
+   without single letters: olk ← S (196,0°) olkeedal [začátek 1–3 z 7] + aiin ← P3 #28 (256,1°) aiin [celá]
+
+qopchedy  (31x)
+   fewest pieces 3 (missing signs 0): 3 decompositions, with one piece more 17
+   1. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + pe ← P1 #30 (148,3°) pchchy [začátek 1–2 z 6] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+   2. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + pee ← P1 #30 (148,3°) pchchy [začátek 1–3 z 6] + edy ← P1 #27 (123,0°) dshdy [konec 4–6 z 6, položka čtena dseedy]
+   3. qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + peee ← P1 #30 (148,3°) pchchy [začátek 1–4 z 6] + dy ← P1 #27 (123,0°) dshdy [konec 5–6 z 6, položka čtena dseedy]
+   without single letters: qo ← P1 #40 (222,3°) qokar [začátek 1–2 z 4] + pe ← P1 #30 (148,3°) pchchy [začátek 1–2 z 6] + eedy ← P1 #27 (123,0°) dshdy [konec 3–6 z 6, položka čtena dseedy]
+
+yteey  (31x)
+   fewest pieces 2 (missing signs 0): 1 decompositions, with one piece more 5
+   1. yt ← P1 #22 (89,5°) yty [začátek 1–2 z 3] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+   without single letters: yt ← P1 #22 (89,5°) yty [začátek 1–2 z 3] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6]
+
+cheal  (30x)
+   fewest pieces 2 (missing signs 0): 2 decompositions, with one piece more 3
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eal ← P1 #46 (258,7°) shkeal [konec 5–6 z 6, položka čtena seekeal]
+   2. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + al ← P1 #21 (78,2°) ddal [konec 3 z 3]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eal ← P1 #46 (258,7°) shkeal [konec 5–6 z 6, položka čtena seekeal]
+
+checthy  (30x)
+   fewest pieces 2 (missing signs 0): 5 decompositions, with one piece more 28
+   1. ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eeety ← P3 #18 (130,9°) chety [celá] [čtení cth→eet]
+   2. eee ← P3 #16 (102,4°) chedaiin [začátek 1–3 z 5] + eety ← P3 #18 (130,9°) chety [konec 2–5 z 5] [čtení cth→eet]
+   3. eeet ← P3 #18 (130,9°) chety [začátek 1–4 z 5] + eey ← P1 #30 (148,3°) pchchy [konec 4–6 z 6] [čtení cth→tee]
+   4. eeee ← P1 #9 (357,8°) soefchees [uvnitř 5–8 z 9] + ety ← P3 #18 (130,9°) chety [konec 3–5 z 5] [čtení cth→eet]
+   5. eeee ← P1 #9 (357,8°) soefchees [uvnitř 5–8 z 9] + tey ← P3 #2 (316,6°) otey [konec 2–4 z 4] [čtení cth→ete]
+   without single letters: ee ← P1 #46 (258,7°) shkeal [začátek 1–2 z 6, položka čtena eeskeal] + eeety ← P3 #18 (130,9°) chety [celá] [čtení cth→eet]
+
+chl  (30x)
+   fewest pieces 1 (missing signs 0): 1 decompositions, with one piece more 2
+   1. eel ← S (135,0°) okeely [uvnitř 3–5 z 6]
+   without single letters: eel ← S (135,0°) okeely [uvnitř 3–5 z 6]

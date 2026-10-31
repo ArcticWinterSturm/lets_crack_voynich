@@ -1,0 +1,19 @@
+battery: minim_agreement, transcription zl, alphabet canon (sha256 61acb5910ca0), started 2026-10-31 01:15:09 UTC
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+Asked after I220 (the number of i in the a family goes by the page in hands 2 and 3): if ZL miscounted the i strokes,
+a page effect in the number of i could be the transcriber's, not the scribe's. A description, no null: under 5 % of the
+words with a different number of i = ZL counts the strokes reliably and the page effect is not the transcription; over
+10 % = to be checked on the scan.
+
+f49v: 143 units (0 joined or split), 0 words on one side only
+  number of i differs: all units 0 / 143 = 0.000; units with an i 0 / 25 = 0.000; units with a + i + n 0 / 23 = 0.000
+  i strokes: ZL 47, his 47; of the differing units one of his alternatives has ZL's count: 0
+  the differing units (locus, ZL -> his, i ZL -> his):
+
+f66r: 294 units (0 joined or split), 0 words on one side only
+  number of i differs: all units 0 / 294 = 0.000; units with an i 0 / 34 = 0.000; units with a + i + n 0 / 18 = 0.000
+  i strokes: ZL 58, his 58; of the differing units one of his alternatives has ZL's count: 0
+  the differing units (locus, ZL -> his, i ZL -> his):
+
+BOTH PAGES: 0.000 under 0.05: ZL counts the strokes reliably on these pages; the page effect is not the transcription
+  units with an i: 0 / 59 = 0.000; units with a + i + n: 0 / 41 = 0.000

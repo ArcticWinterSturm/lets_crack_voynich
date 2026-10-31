@@ -1,0 +1,820 @@
+
+==============================================================================================================
+battery: word_start_ring again, salt 1 of 5 (the control was near its threshold)
+==============================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)
+CONTROL box.control 0.1: word_start_ring
+registered 2026-10-31T00:29:25Z before any measurement; rule sha256 f6225bb8a1fabceff643b47a68e33ecc9783c773021be82f510077260dbdf4fc
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.kolo.word_start_ring.measure",
+ "measure sha256": "8915170f3b50dcc7642847cf21d38ed6019d450ca0036e3fa68d5b043a1669c6",
+ "name": "word_start_ring",
+ "plant": null,
+ "rule": {
+  "changes": "30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription and alphabet), every row,\n          its null, the plant and the distances of (2) from their own stream (box.control streams=\"row\"; before,\n          one stream through the rows in their order).",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "plant above the dealt rings",
+    "summary": "every"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "null sd",
+   "share": 0.25
+  },
+  "prediction": "the plant as the control says. (1) ring 1 above rings 3 and 4 in every hand\n          (z >= 3): ring 1 carries `ok`, `ot`, `da`, `sa`, `so` starts, the book's commonest; but the beside row\n          (starts from inside the items) will show the same, so it is ring 1's letters, not its item starts. q as a\n          piece: shares near 0 (only qokar). (2) the distance does not depend on the last unit of the word before\n          (|z| < 2 for every last unit); the share at distance 0 at its null.",
+  "show": [
+   "share 1",
+   "share 34",
+   "value",
+   "n",
+   "null mean",
+   "null sd",
+   "excess",
+   "z"
+  ]
+ },
+ "salt": 1,
+ "script": "word_start_ring.py",
+ "script sha256": "c16287a4fdfef304e19853b1fb844b91390bd25a1882119e381de8a4e0ded318",
+ "seed": 2610,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "238444fd5bc3d1abc2902a603dbb85590fe50a43b5af8b490a677e0cab749a48"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  the plant as the control says. (1) ring 1 above rings 3 and 4 in every hand
+            (z >= 3): ring 1 carries `ok`, `ot`, `da`, `sa`, `so` starts, the book's commonest; but the beside row
+            (starts from inside the items) will show the same, so it is ring 1's letters, not its item starts. q as a
+            piece: shares near 0 (only qokar). (2) the distance does not depend on the last unit of the word before
+            (|z| < 2 for every last unit); the share at distance 0 at its null.
+changes of the tool after an earlier look (known before this run):
+  30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription and alphabet), every row,
+            its null, the plant and the distances of (2) from their own stream (box.control streams="row"; before,
+            one stream through the rows in their order).
+start = the first 2 units; items of >= 2 units: ring 1 31 items, 57 readings of starts, ring 3 19 items, 27 readings of starts, ring 4 5 items, 15 readings of starts
+  ring 1 item starts: daiir dal dar dd de dk dsh dy kar of ok op ot pch qo rk saiin sal sar she shk so vs yt
+  ring 3 item starts: aro che daiin dal dar de dk ke lk of ok ot she tch vo yf
+  ring 4 item starts: dar ot she te
+  hand 1: 10584 words
+  hand 2: 10847 words
+  hand 3: 11765 words
+plant: hand 2 with 30% of its words given the start of a random item of ring 1; seed 2610
+  hand 1 (1) measured
+  hand 2 (1) measured
+  hand 3 (1) measured
+
+==============================================================================================================
+CONTROL TABLE (word_start_ring): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                    share 1                   share 34                      value                          n                  null mean                    null sd                     excess                          z
+  plant                            1                     0.6234                     0.4883                     0.1352                      10150                     0.0560                     0.0585                     0.0791                      1.354
+  (1) q as a sign | hand 1         1                     0.3021                     0.3531                    -0.0509                       9913                     0.0298                     0.0536                    -0.0807                     -1.507
+  (1) q as a piece | hand 1        1                     0.3235                     0.2785                     0.0450                       9913                     0.0495                     0.1075                    -0.0045                    -0.0422
+  (1) q as a sign | hand 2         1                     0.4733                     0.5201                    -0.0468                      10150                     0.0446                     0.0694                    -0.0914                     -1.317
+  (1) q as a piece | hand 2        1                     0.5030                     0.3520                     0.1509                      10150                     0.0473                     0.2064                     0.1036                     0.5020
+  (1) q as a sign | hand 3         1                     0.4451                     0.5484                    -0.1034                      10738                     0.0421                     0.0835                    -0.1455                     -1.743
+  (1) q as a piece | hand 3        1                     0.4655                     0.4011                     0.0644                      10738                     0.0634                     0.1829                     0.0010                     0.0056
+  (1) q as a sign, starts from inside the items | hand 1 (beside)     1                     0.3021                     0.3531                    -0.0509                       9913                    -0.0258                     0.0742                    -0.0252                    -0.3391
+  (1) q as a piece, starts from inside the items | hand 1 (beside)     1                     0.3235                     0.2785                     0.0450                       9913                    -0.0459                     0.0693                     0.0909                      1.312
+  (1) q as a sign, starts from inside the items | hand 2 (beside)     1                     0.4733                     0.5201                    -0.0468                      10150                     0.1054                     0.1220                    -0.1522                     -1.248
+  (1) q as a piece, starts from inside the items | hand 2 (beside)     1                     0.5030                     0.3520                     0.1509                      10150                     0.0154                     0.0770                     0.1356                      1.760
+  (1) q as a sign, starts from inside the items | hand 3 (beside)     1                     0.4451                     0.5484                    -0.1034                      10738                     0.0666                     0.1103                    -0.1699                     -1.540
+  (1) q as a piece, starts from inside the items | hand 3 (beside)     1                     0.4655                     0.4011                     0.0644                      10738                     0.0171                     0.0756                     0.0473                     0.6258
+
+CHECKS (fixed in the registration)
+  plant above the dealt rings z >= 3 over plant (every): worst +1.354 of 1  -> FAIL
+
+POWER: the effect to see = 0.25 x the median excess of 'plant', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  (1) q as a sign | hand 1 value -1.507  power 0.00, effect seen at power 0.2057 = 2.60 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a piece | hand 1 value -0.04215  power 0.00, effect seen at power 0.4128 = 5.22 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a sign | hand 2 value -1.317  power 0.00, effect seen at power 0.2665 = 3.37 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a piece | hand 2 value +0.502  power 0.00, effect seen at power 0.7928 = 10.02 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a sign | hand 3 value -1.743  power 0.00, effect seen at power 0.3206 = 4.05 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a piece | hand 3 value +0.005602  power 0.00, effect seen at power 0.7028 = 8.88 of the reference  -> weak (power 0.00 under 0.8)
+  VERDICT: control failed (checks failed: plant above the dealt rings; the units' words are not a verdict)
+  rule sha256 f6225bb8a1fabceff643b47a68e33ecc9783c773021be82f510077260dbdf4fc, registered 2026-10-31T00:29:25Z; 13 rows, 56 s
+
+(2) hand 1: consecutive words both starting as ring 1 items, the distance in items of ring 1 by the last unit of the word before (31 items of ring 1 of >= 2 units)
+  last unit   pairs  same item    null      z   mean dist    null      z
+  y             367      0.294   0.266   1.35        6.72    7.18  -1.23
+  d              16   under 20 pairs
+  l             142      0.317   0.332  -0.39        6.48    5.81   1.22
+  o              30      0.233   0.293  -0.89        8.40    7.01   1.09
+  a family      163      0.178   0.200  -0.87        9.06    8.49   1.06
+  r / s         108      0.306   0.282   0.62        7.22    6.97   0.37
+  other          51      0.294   0.248   0.87        6.69    6.32   0.38
+  hand 1 (2) measured
+
+(2) hand 2: consecutive words both starting as ring 1 items, the distance in items of ring 1 by the last unit of the word before (31 items of ring 1 of >= 2 units)
+  last unit   pairs  same item    null      z   mean dist    null      z
+  y            1330      0.274   0.267   0.59        6.15    6.32  -0.94
+  d              22      0.500   0.271   2.44        5.68    6.20  -0.34
+  l              98      0.153   0.200  -1.31        8.66    6.86   2.93
+  o               6   under 20 pairs
+  a family      641      0.248   0.275  -1.81        6.44    6.17   0.99
+  r / s          64      0.188   0.214  -0.61        8.91    7.40   1.91
+  other          27      0.148   0.208  -0.90        9.89    9.29   0.38
+  hand 2 (2) measured
+
+(2) hand 3: consecutive words both starting as ring 1 items, the distance in items of ring 1 by the last unit of the word before (31 items of ring 1 of >= 2 units)
+  last unit   pairs  same item    null      z   mean dist    null      z
+  y            1206      0.374   0.326   3.67        5.47    5.87  -2.13
+  d              49      0.347   0.269   1.17        5.73    6.46  -0.68
+  l              84      0.321   0.315   0.14        6.67    6.01   0.92
+  o              25      0.320   0.338  -0.27        7.56    6.24   1.34
+  a family      744      0.339   0.332   0.56        5.94    5.80   0.66
+  r / s          83      0.217   0.267  -1.15        6.19    7.14  -1.21
+  other          35      0.257   0.217   0.69        6.54    7.59  -1.04
+  hand 3 (2) measured
+
+for the eyes, hand 2: the commonest starts of words (first reading), and the rings whose items begin so
+  ok       x1919  rings 1 3
+  ol       x997   rings -
+  eee      x867   rings 3
+  ot       x860   rings 1 3 4
+  deee     x794   rings 1 3 4
+  or       x249   rings -
+  yk       x164   rings -
+  daiin    x162   rings 3
+  dar      x158   rings 1 3 4
+  yt       x155   rings 1
+  dal      x143   rings 1 3
+  lee      x143   rings -
+  op       x129   rings 1
+  so       x124   rings 1
+  dy       x120   rings 1
+salt 1: control failed, margin -1.65 sigma
+
+==============================================================================================================
+battery: word_start_ring again, salt 2 of 5 (the control was near its threshold)
+==============================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)
+CONTROL box.control 0.1: word_start_ring
+registered 2026-10-31T00:30:29Z before any measurement; rule sha256 bbd0f350c0c45e8fdb03c213c593b0bbed1fc545dbf3c9e927fcbadae08971d0
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.kolo.word_start_ring.measure",
+ "measure sha256": "8915170f3b50dcc7642847cf21d38ed6019d450ca0036e3fa68d5b043a1669c6",
+ "name": "word_start_ring",
+ "plant": null,
+ "rule": {
+  "changes": "30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription and alphabet), every row,\n          its null, the plant and the distances of (2) from their own stream (box.control streams=\"row\"; before,\n          one stream through the rows in their order).",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "plant above the dealt rings",
+    "summary": "every"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "null sd",
+   "share": 0.25
+  },
+  "prediction": "the plant as the control says. (1) ring 1 above rings 3 and 4 in every hand\n          (z >= 3): ring 1 carries `ok`, `ot`, `da`, `sa`, `so` starts, the book's commonest; but the beside row\n          (starts from inside the items) will show the same, so it is ring 1's letters, not its item starts. q as a\n          piece: shares near 0 (only qokar). (2) the distance does not depend on the last unit of the word before\n          (|z| < 2 for every last unit); the share at distance 0 at its null.",
+  "show": [
+   "share 1",
+   "share 34",
+   "value",
+   "n",
+   "null mean",
+   "null sd",
+   "excess",
+   "z"
+  ]
+ },
+ "salt": 2,
+ "script": "word_start_ring.py",
+ "script sha256": "c16287a4fdfef304e19853b1fb844b91390bd25a1882119e381de8a4e0ded318",
+ "seed": 2610,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "238444fd5bc3d1abc2902a603dbb85590fe50a43b5af8b490a677e0cab749a48"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  the plant as the control says. (1) ring 1 above rings 3 and 4 in every hand
+            (z >= 3): ring 1 carries `ok`, `ot`, `da`, `sa`, `so` starts, the book's commonest; but the beside row
+            (starts from inside the items) will show the same, so it is ring 1's letters, not its item starts. q as a
+            piece: shares near 0 (only qokar). (2) the distance does not depend on the last unit of the word before
+            (|z| < 2 for every last unit); the share at distance 0 at its null.
+changes of the tool after an earlier look (known before this run):
+  30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription and alphabet), every row,
+            its null, the plant and the distances of (2) from their own stream (box.control streams="row"; before,
+            one stream through the rows in their order).
+start = the first 2 units; items of >= 2 units: ring 1 31 items, 57 readings of starts, ring 3 19 items, 27 readings of starts, ring 4 5 items, 15 readings of starts
+  ring 1 item starts: daiir dal dar dd de dk dsh dy kar of ok op ot pch qo rk saiin sal sar she shk so vs yt
+  ring 3 item starts: aro che daiin dal dar de dk ke lk of ok ot she tch vo yf
+  ring 4 item starts: dar ot she te
+  hand 1: 10584 words
+  hand 2: 10847 words
+  hand 3: 11765 words
+plant: hand 2 with 30% of its words given the start of a random item of ring 1; seed 2610
+  hand 1 (1) measured
+  hand 2 (1) measured
+  hand 3 (1) measured
+
+==============================================================================================================
+CONTROL TABLE (word_start_ring): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                    share 1                   share 34                      value                          n                  null mean                    null sd                     excess                          z
+  plant                            1                     0.6245                     0.4928                     0.1317                      10150                     0.0549                     0.0642                     0.0769                      1.197
+  (1) q as a sign | hand 1         1                     0.3021                     0.3531                    -0.0509                       9913                     0.0391                     0.0500                    -0.0901                     -1.801
+  (1) q as a piece | hand 1        1                     0.3235                     0.2785                     0.0450                       9913                     0.0530                     0.1078                    -0.0080                    -0.0739
+  (1) q as a sign | hand 2         1                     0.4733                     0.5201                    -0.0468                      10150                     0.0376                     0.0772                    -0.0844                     -1.094
+  (1) q as a piece | hand 2        1                     0.5030                     0.3520                     0.1509                      10150                     0.0740                     0.2095                     0.0769                     0.3671
+  (1) q as a sign | hand 3         1                     0.4451                     0.5484                    -0.1034                      10738                     0.0416                     0.0823                    -0.1450                     -1.762
+  (1) q as a piece | hand 3        1                     0.4655                     0.4011                     0.0644                      10738                     0.0774                     0.1855                    -0.0129                    -0.0697
+  (1) q as a sign, starts from inside the items | hand 1 (beside)     1                     0.3021                     0.3531                    -0.0509                       9913                    -0.0173                     0.0821                    -0.0337                    -0.4102
+  (1) q as a piece, starts from inside the items | hand 1 (beside)     1                     0.3235                     0.2785                     0.0450                       9913                    -0.0467                     0.0655                     0.0917                      1.399
+  (1) q as a sign, starts from inside the items | hand 2 (beside)     1                     0.4733                     0.5201                    -0.0468                      10150                     0.0784                     0.1210                    -0.1252                     -1.035
+  (1) q as a piece, starts from inside the items | hand 2 (beside)     1                     0.5030                     0.3520                     0.1509                      10150                     0.0219                     0.0814                     0.1290                      1.585
+  (1) q as a sign, starts from inside the items | hand 3 (beside)     1                     0.4451                     0.5484                    -0.1034                      10738                     0.0585                     0.1117                    -0.1618                     -1.449
+  (1) q as a piece, starts from inside the items | hand 3 (beside)     1                     0.4655                     0.4011                     0.0644                      10738                     0.0099                     0.0717                     0.0545                     0.7605
+
+CHECKS (fixed in the registration)
+  plant above the dealt rings z >= 3 over plant (every): worst +1.197 of 1  -> FAIL
+
+POWER: the effect to see = 0.25 x the median excess of 'plant', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  (1) q as a sign | hand 1 value -1.801  power 0.00, effect seen at power 0.1921 = 2.50 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a piece | hand 1 value -0.07389  power 0.00, effect seen at power 0.4141 = 5.39 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a sign | hand 2 value -1.094  power 0.00, effect seen at power 0.2964 = 3.86 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a piece | hand 2 value +0.3671  power 0.00, effect seen at power 0.8048 = 10.47 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a sign | hand 3 value -1.762  power 0.00, effect seen at power 0.3161 = 4.11 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a piece | hand 3 value -0.06971  power 0.00, effect seen at power 0.7124 = 9.27 of the reference  -> weak (power 0.00 under 0.8)
+  VERDICT: control failed (checks failed: plant above the dealt rings; the units' words are not a verdict)
+  rule sha256 bbd0f350c0c45e8fdb03c213c593b0bbed1fc545dbf3c9e927fcbadae08971d0, registered 2026-10-31T00:30:29Z; 13 rows, 59 s
+
+(2) hand 1: consecutive words both starting as ring 1 items, the distance in items of ring 1 by the last unit of the word before (31 items of ring 1 of >= 2 units)
+  last unit   pairs  same item    null      z   mean dist    null      z
+  y             367      0.294   0.265   1.50        6.72    7.16  -1.22
+  d              16   under 20 pairs
+  l             142      0.317   0.325  -0.23        6.48    5.85   1.25
+  o              30      0.233   0.302  -1.01        8.40    6.83   1.28
+  a family      163      0.178   0.201  -0.89        9.06    8.52   0.93
+  r / s         108      0.306   0.283   0.57        7.22    6.91   0.42
+  other          51      0.294   0.252   0.75        6.69    6.27   0.48
+  hand 1 (2) measured
+
+(2) hand 2: consecutive words both starting as ring 1 items, the distance in items of ring 1 by the last unit of the word before (31 items of ring 1 of >= 2 units)
+  last unit   pairs  same item    null      z   mean dist    null      z
+  y            1330      0.274   0.267   0.61        6.15    6.32  -0.83
+  d              22      0.500   0.264   2.72        5.68    6.15  -0.33
+  l              98      0.153   0.204  -1.48        8.66    6.83   2.70
+  o               6   under 20 pairs
+  a family      641      0.248   0.276  -1.76        6.44    6.18   0.99
+  r / s          64      0.188   0.205  -0.42        8.91    7.56   1.55
+  other          27      0.148   0.208  -0.91        9.89    9.25   0.42
+  hand 2 (2) measured
+
+(2) hand 3: consecutive words both starting as ring 1 items, the distance in items of ring 1 by the last unit of the word before (31 items of ring 1 of >= 2 units)
+  last unit   pairs  same item    null      z   mean dist    null      z
+  y            1206      0.374   0.326   3.58        5.47    5.89  -2.18
+  d              49      0.347   0.270   1.09        5.73    6.43  -0.60
+  l              84      0.321   0.318   0.08        6.67    5.97   0.92
+  o              25      0.320   0.337  -0.24        7.56    6.37   1.07
+  a family      744      0.339   0.330   0.59        5.94    5.83   0.48
+  r / s          83      0.217   0.269  -1.20        6.19    7.18  -1.39
+  other          35      0.257   0.222   0.63        6.54    7.42  -0.86
+  hand 3 (2) measured
+
+for the eyes, hand 2: the commonest starts of words (first reading), and the rings whose items begin so
+  ok       x1919  rings 1 3
+  ol       x997   rings -
+  eee      x867   rings 3
+  ot       x860   rings 1 3 4
+  deee     x794   rings 1 3 4
+  or       x249   rings -
+  yk       x164   rings -
+  daiin    x162   rings 3
+  dar      x158   rings 1 3 4
+  yt       x155   rings 1
+  dal      x143   rings 1 3
+  lee      x143   rings -
+  op       x129   rings 1
+  so       x124   rings 1
+  dy       x120   rings 1
+salt 2: control failed, margin -1.80 sigma
+
+==============================================================================================================
+battery: word_start_ring again, salt 3 of 5 (the control was near its threshold)
+==============================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)
+CONTROL box.control 0.1: word_start_ring
+registered 2026-10-31T00:31:36Z before any measurement; rule sha256 740b81d590f9a7868b139fe61beef2c70760ae361b05a7eaf1609932674cffba
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.kolo.word_start_ring.measure",
+ "measure sha256": "8915170f3b50dcc7642847cf21d38ed6019d450ca0036e3fa68d5b043a1669c6",
+ "name": "word_start_ring",
+ "plant": null,
+ "rule": {
+  "changes": "30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription and alphabet), every row,\n          its null, the plant and the distances of (2) from their own stream (box.control streams=\"row\"; before,\n          one stream through the rows in their order).",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "plant above the dealt rings",
+    "summary": "every"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "null sd",
+   "share": 0.25
+  },
+  "prediction": "the plant as the control says. (1) ring 1 above rings 3 and 4 in every hand\n          (z >= 3): ring 1 carries `ok`, `ot`, `da`, `sa`, `so` starts, the book's commonest; but the beside row\n          (starts from inside the items) will show the same, so it is ring 1's letters, not its item starts. q as a\n          piece: shares near 0 (only qokar). (2) the distance does not depend on the last unit of the word before\n          (|z| < 2 for every last unit); the share at distance 0 at its null.",
+  "show": [
+   "share 1",
+   "share 34",
+   "value",
+   "n",
+   "null mean",
+   "null sd",
+   "excess",
+   "z"
+  ]
+ },
+ "salt": 3,
+ "script": "word_start_ring.py",
+ "script sha256": "c16287a4fdfef304e19853b1fb844b91390bd25a1882119e381de8a4e0ded318",
+ "seed": 2610,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "238444fd5bc3d1abc2902a603dbb85590fe50a43b5af8b490a677e0cab749a48"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  the plant as the control says. (1) ring 1 above rings 3 and 4 in every hand
+            (z >= 3): ring 1 carries `ok`, `ot`, `da`, `sa`, `so` starts, the book's commonest; but the beside row
+            (starts from inside the items) will show the same, so it is ring 1's letters, not its item starts. q as a
+            piece: shares near 0 (only qokar). (2) the distance does not depend on the last unit of the word before
+            (|z| < 2 for every last unit); the share at distance 0 at its null.
+changes of the tool after an earlier look (known before this run):
+  30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription and alphabet), every row,
+            its null, the plant and the distances of (2) from their own stream (box.control streams="row"; before,
+            one stream through the rows in their order).
+start = the first 2 units; items of >= 2 units: ring 1 31 items, 57 readings of starts, ring 3 19 items, 27 readings of starts, ring 4 5 items, 15 readings of starts
+  ring 1 item starts: daiir dal dar dd de dk dsh dy kar of ok op ot pch qo rk saiin sal sar she shk so vs yt
+  ring 3 item starts: aro che daiin dal dar de dk ke lk of ok ot she tch vo yf
+  ring 4 item starts: dar ot she te
+  hand 1: 10584 words
+  hand 2: 10847 words
+  hand 3: 11765 words
+plant: hand 2 with 30% of its words given the start of a random item of ring 1; seed 2610
+  hand 1 (1) measured
+  hand 2 (1) measured
+  hand 3 (1) measured
+
+==============================================================================================================
+CONTROL TABLE (word_start_ring): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                    share 1                   share 34                      value                          n                  null mean                    null sd                     excess                          z
+  plant                            1                     0.6259                     0.4861                     0.1398                      10150                     0.0623                     0.0571                     0.0775                      1.356
+  (1) q as a sign | hand 1         1                     0.3021                     0.3531                    -0.0509                       9913                     0.0368                     0.0555                    -0.0878                     -1.581
+  (1) q as a piece | hand 1        1                     0.3235                     0.2785                     0.0450                       9913                     0.0329                     0.1006                     0.0121                     0.1207
+  (1) q as a sign | hand 2         1                     0.4733                     0.5201                    -0.0468                      10150                     0.0487                     0.0764                    -0.0955                     -1.249
+  (1) q as a piece | hand 2        1                     0.5030                     0.3520                     0.1509                      10150                     0.0709                     0.2083                     0.0801                     0.3843
+  (1) q as a sign | hand 3         1                     0.4451                     0.5484                    -0.1034                      10738                     0.0377                     0.0940                    -0.1411                     -1.501
+  (1) q as a piece | hand 3        1                     0.4655                     0.4011                     0.0644                      10738                     0.0474                     0.1772                     0.0170                     0.0962
+  (1) q as a sign, starts from inside the items | hand 1 (beside)     1                     0.3021                     0.3531                    -0.0509                       9913                    -0.0339                     0.0845                    -0.0170                    -0.2015
+  (1) q as a piece, starts from inside the items | hand 1 (beside)     1                     0.3235                     0.2785                     0.0450                       9913                    -0.0490                     0.0685                     0.0940                      1.372
+  (1) q as a sign, starts from inside the items | hand 2 (beside)     1                     0.4733                     0.5201                    -0.0468                      10150                     0.0979                     0.1166                    -0.1447                     -1.240
+  (1) q as a piece, starts from inside the items | hand 2 (beside)     1                     0.5030                     0.3520                     0.1509                      10150                     0.0260                     0.0745                     0.1249                      1.676
+  (1) q as a sign, starts from inside the items | hand 3 (beside)     1                     0.4451                     0.5484                    -0.1034                      10738                     0.0664                     0.1083                    -0.1698                     -1.569
+  (1) q as a piece, starts from inside the items | hand 3 (beside)     1                     0.4655                     0.4011                     0.0644                      10738                     0.0186                     0.0710                     0.0459                     0.6455
+
+CHECKS (fixed in the registration)
+  plant above the dealt rings z >= 3 over plant (every): worst +1.356 of 1  -> FAIL
+
+POWER: the effect to see = 0.25 x the median excess of 'plant', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  (1) q as a sign | hand 1 value -1.581  power 0.00, effect seen at power 0.2132 = 2.75 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a piece | hand 1 value +0.1207  power 0.00, effect seen at power 0.3865 = 4.99 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a sign | hand 2 value -1.249  power 0.00, effect seen at power 0.2936 = 3.79 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a piece | hand 2 value +0.3843  power 0.00, effect seen at power 0.8003 = 10.33 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a sign | hand 3 value -1.501  power 0.00, effect seen at power 0.361 = 4.66 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a piece | hand 3 value +0.09624  power 0.00, effect seen at power 0.6806 = 8.78 of the reference  -> weak (power 0.00 under 0.8)
+  VERDICT: control failed (checks failed: plant above the dealt rings; the units' words are not a verdict)
+  rule sha256 740b81d590f9a7868b139fe61beef2c70760ae361b05a7eaf1609932674cffba, registered 2026-10-31T00:31:36Z; 13 rows, 56 s
+
+(2) hand 1: consecutive words both starting as ring 1 items, the distance in items of ring 1 by the last unit of the word before (31 items of ring 1 of >= 2 units)
+  last unit   pairs  same item    null      z   mean dist    null      z
+  y             367      0.294   0.264   1.57        6.72    7.20  -1.36
+  d              16   under 20 pairs
+  l             142      0.317   0.331  -0.37        6.48    5.78   1.30
+  o              30      0.233   0.297  -1.04        8.40    7.00   1.13
+  a family      163      0.178   0.202  -0.80        9.06    8.43   1.05
+  r / s         108      0.306   0.288   0.45        7.22    6.96   0.39
+  other          51      0.294   0.254   0.73        6.69    6.32   0.41
+  hand 1 (2) measured
+
+(2) hand 2: consecutive words both starting as ring 1 items, the distance in items of ring 1 by the last unit of the word before (31 items of ring 1 of >= 2 units)
+  last unit   pairs  same item    null      z   mean dist    null      z
+  y            1330      0.274   0.267   0.60        6.15    6.31  -0.93
+  d              22      0.500   0.273   2.77        5.68    6.07  -0.28
+  l              98      0.153   0.198  -1.30        8.66    6.83   2.72
+  o               6   under 20 pairs
+  a family      641      0.248   0.278  -1.87        6.44    6.17   1.10
+  r / s          64      0.188   0.207  -0.49        8.91    7.59   1.56
+  other          27      0.148   0.202  -0.80        9.89    9.42   0.32
+  hand 2 (2) measured
+
+(2) hand 3: consecutive words both starting as ring 1 items, the distance in items of ring 1 by the last unit of the word before (31 items of ring 1 of >= 2 units)
+  last unit   pairs  same item    null      z   mean dist    null      z
+  y            1206      0.374   0.327   3.37        5.47    5.87  -2.15
+  d              49      0.347   0.268   1.13        5.73    6.49  -0.71
+  l              84      0.321   0.318   0.07        6.67    5.87   1.03
+  o              25      0.320   0.339  -0.27        7.56    6.34   1.15
+  a family      744      0.339   0.331   0.47        5.94    5.79   0.68
+  r / s          83      0.217   0.267  -1.17        6.19    7.12  -1.32
+  other          35      0.257   0.219   0.69        6.54    7.48  -0.91
+  hand 3 (2) measured
+
+for the eyes, hand 2: the commonest starts of words (first reading), and the rings whose items begin so
+  ok       x1919  rings 1 3
+  ol       x997   rings -
+  eee      x867   rings 3
+  ot       x860   rings 1 3 4
+  deee     x794   rings 1 3 4
+  or       x249   rings -
+  yk       x164   rings -
+  daiin    x162   rings 3
+  dar      x158   rings 1 3 4
+  yt       x155   rings 1
+  dal      x143   rings 1 3
+  lee      x143   rings -
+  op       x129   rings 1
+  so       x124   rings 1
+  dy       x120   rings 1
+salt 3: control failed, margin -1.64 sigma
+
+==============================================================================================================
+battery: word_start_ring again, salt 4 of 5 (the control was near its threshold)
+==============================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)
+CONTROL box.control 0.1: word_start_ring
+registered 2026-10-31T00:32:40Z before any measurement; rule sha256 f0e4a076d0473bed5c67d06ea4a0d42ea4cd56066f8d73d805662217de64a2c3
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.kolo.word_start_ring.measure",
+ "measure sha256": "8915170f3b50dcc7642847cf21d38ed6019d450ca0036e3fa68d5b043a1669c6",
+ "name": "word_start_ring",
+ "plant": null,
+ "rule": {
+  "changes": "30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription and alphabet), every row,\n          its null, the plant and the distances of (2) from their own stream (box.control streams=\"row\"; before,\n          one stream through the rows in their order).",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "plant above the dealt rings",
+    "summary": "every"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "null sd",
+   "share": 0.25
+  },
+  "prediction": "the plant as the control says. (1) ring 1 above rings 3 and 4 in every hand\n          (z >= 3): ring 1 carries `ok`, `ot`, `da`, `sa`, `so` starts, the book's commonest; but the beside row\n          (starts from inside the items) will show the same, so it is ring 1's letters, not its item starts. q as a\n          piece: shares near 0 (only qokar). (2) the distance does not depend on the last unit of the word before\n          (|z| < 2 for every last unit); the share at distance 0 at its null.",
+  "show": [
+   "share 1",
+   "share 34",
+   "value",
+   "n",
+   "null mean",
+   "null sd",
+   "excess",
+   "z"
+  ]
+ },
+ "salt": 4,
+ "script": "word_start_ring.py",
+ "script sha256": "c16287a4fdfef304e19853b1fb844b91390bd25a1882119e381de8a4e0ded318",
+ "seed": 2610,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "238444fd5bc3d1abc2902a603dbb85590fe50a43b5af8b490a677e0cab749a48"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  the plant as the control says. (1) ring 1 above rings 3 and 4 in every hand
+            (z >= 3): ring 1 carries `ok`, `ot`, `da`, `sa`, `so` starts, the book's commonest; but the beside row
+            (starts from inside the items) will show the same, so it is ring 1's letters, not its item starts. q as a
+            piece: shares near 0 (only qokar). (2) the distance does not depend on the last unit of the word before
+            (|z| < 2 for every last unit); the share at distance 0 at its null.
+changes of the tool after an earlier look (known before this run):
+  30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription and alphabet), every row,
+            its null, the plant and the distances of (2) from their own stream (box.control streams="row"; before,
+            one stream through the rows in their order).
+start = the first 2 units; items of >= 2 units: ring 1 31 items, 57 readings of starts, ring 3 19 items, 27 readings of starts, ring 4 5 items, 15 readings of starts
+  ring 1 item starts: daiir dal dar dd de dk dsh dy kar of ok op ot pch qo rk saiin sal sar she shk so vs yt
+  ring 3 item starts: aro che daiin dal dar de dk ke lk of ok ot she tch vo yf
+  ring 4 item starts: dar ot she te
+  hand 1: 10584 words
+  hand 2: 10847 words
+  hand 3: 11765 words
+plant: hand 2 with 30% of its words given the start of a random item of ring 1; seed 2610
+  hand 1 (1) measured
+  hand 2 (1) measured
+  hand 3 (1) measured
+
+==============================================================================================================
+CONTROL TABLE (word_start_ring): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                    share 1                   share 34                      value                          n                  null mean                    null sd                     excess                          z
+  plant                            1                     0.6259                     0.4922                     0.1337                      10150                     0.0602                     0.0597                     0.0735                      1.231
+  (1) q as a sign | hand 1         1                     0.3021                     0.3531                    -0.0509                       9913                     0.0326                     0.0562                    -0.0835                     -1.486
+  (1) q as a piece | hand 1        1                     0.3235                     0.2785                     0.0450                       9913                     0.0554                     0.1084                    -0.0104                    -0.0963
+  (1) q as a sign | hand 2         1                     0.4733                     0.5201                    -0.0468                      10150                     0.0492                     0.0722                    -0.0960                     -1.329
+  (1) q as a piece | hand 2        1                     0.5030                     0.3520                     0.1509                      10150                     0.0720                     0.2032                     0.0789                     0.3882
+  (1) q as a sign | hand 3         1                     0.4451                     0.5484                    -0.1034                      10738                     0.0522                     0.0847                    -0.1555                     -1.836
+  (1) q as a piece | hand 3        1                     0.4655                     0.4011                     0.0644                      10738                     0.0677                     0.1852                    -0.0032                    -0.0175
+  (1) q as a sign, starts from inside the items | hand 1 (beside)     1                     0.3021                     0.3531                    -0.0509                       9913                    -0.0145                     0.0733                    -0.0365                    -0.4976
+  (1) q as a piece, starts from inside the items | hand 1 (beside)     1                     0.3235                     0.2785                     0.0450                       9913                    -0.0425                     0.0658                     0.0874                      1.329
+  (1) q as a sign, starts from inside the items | hand 2 (beside)     1                     0.4733                     0.5201                    -0.0468                      10150                     0.0837                     0.1280                    -0.1305                     -1.019
+  (1) q as a piece, starts from inside the items | hand 2 (beside)     1                     0.5030                     0.3520                     0.1509                      10150                     0.0216                     0.0841                     0.1293                      1.538
+  (1) q as a sign, starts from inside the items | hand 3 (beside)     1                     0.4451                     0.5484                    -0.1034                      10738                     0.0720                     0.1121                    -0.1754                     -1.564
+  (1) q as a piece, starts from inside the items | hand 3 (beside)     1                     0.4655                     0.4011                     0.0644                      10738                     0.0238                     0.0770                     0.0406                     0.5272
+
+CHECKS (fixed in the registration)
+  plant above the dealt rings z >= 3 over plant (every): worst +1.231 of 1  -> FAIL
+
+POWER: the effect to see = 0.25 x the median excess of 'plant', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  (1) q as a sign | hand 1 value -1.486  power 0.00, effect seen at power 0.216 = 2.94 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a piece | hand 1 value -0.09633  power 0.00, effect seen at power 0.4166 = 5.67 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a sign | hand 2 value -1.329  power 0.00, effect seen at power 0.2775 = 3.78 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a piece | hand 2 value +0.3882  power 0.00, effect seen at power 0.7808 = 10.62 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a sign | hand 3 value -1.836  power 0.00, effect seen at power 0.3255 = 4.43 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a piece | hand 3 value -0.01745  power 0.00, effect seen at power 0.7116 = 9.68 of the reference  -> weak (power 0.00 under 0.8)
+  VERDICT: control failed (checks failed: plant above the dealt rings; the units' words are not a verdict)
+  rule sha256 f0e4a076d0473bed5c67d06ea4a0d42ea4cd56066f8d73d805662217de64a2c3, registered 2026-10-31T00:32:40Z; 13 rows, 65 s
+
+(2) hand 1: consecutive words both starting as ring 1 items, the distance in items of ring 1 by the last unit of the word before (31 items of ring 1 of >= 2 units)
+  last unit   pairs  same item    null      z   mean dist    null      z
+  y             367      0.294   0.263   1.40        6.72    7.22  -1.35
+  d              16   under 20 pairs
+  l             142      0.317   0.329  -0.35        6.48    5.73   1.40
+  o              30      0.233   0.304  -1.04        8.40    6.88   1.20
+  a family      163      0.178   0.202  -0.82        9.06    8.59   0.83
+  r / s         108      0.306   0.288   0.43        7.22    6.97   0.34
+  other          51      0.294   0.253   0.79        6.69    6.29   0.45
+  hand 1 (2) measured
+
+(2) hand 2: consecutive words both starting as ring 1 items, the distance in items of ring 1 by the last unit of the word before (31 items of ring 1 of >= 2 units)
+  last unit   pairs  same item    null      z   mean dist    null      z
+  y            1330      0.274   0.267   0.63        6.15    6.34  -1.12
+  d              22      0.500   0.276   2.61        5.68    6.09  -0.29
+  l              98      0.153   0.208  -1.39        8.66    6.83   2.66
+  o               6   under 20 pairs
+  a family      641      0.248   0.277  -1.99        6.44    6.17   1.05
+  r / s          64      0.188   0.210  -0.51        8.91    7.53   1.61
+  other          27      0.148   0.213  -0.89        9.89    9.37   0.32
+  hand 2 (2) measured
+
+(2) hand 3: consecutive words both starting as ring 1 items, the distance in items of ring 1 by the last unit of the word before (31 items of ring 1 of >= 2 units)
+  last unit   pairs  same item    null      z   mean dist    null      z
+  y            1206      0.374   0.328   3.94        5.47    5.87  -2.25
+  d              49      0.347   0.274   1.14        5.73    6.31  -0.58
+  l              84      0.321   0.321   0.02        6.67    5.97   0.97
+  o              25      0.320   0.341  -0.32        7.56    6.36   1.13
+  a family      744      0.339   0.331   0.57        5.94    5.83   0.49
+  r / s          83      0.217   0.264  -1.12        6.19    7.17  -1.36
+  other          35      0.257   0.221   0.64        6.54    7.51  -0.92
+  hand 3 (2) measured
+
+for the eyes, hand 2: the commonest starts of words (first reading), and the rings whose items begin so
+  ok       x1919  rings 1 3
+  ol       x997   rings -
+  eee      x867   rings 3
+  ot       x860   rings 1 3 4
+  deee     x794   rings 1 3 4
+  or       x249   rings -
+  yk       x164   rings -
+  daiin    x162   rings 3
+  dar      x158   rings 1 3 4
+  yt       x155   rings 1
+  dal      x143   rings 1 3
+  lee      x143   rings -
+  op       x129   rings 1
+  so       x124   rings 1
+  dy       x120   rings 1
+salt 4: control failed, margin -1.77 sigma
+
+==============================================================================================================
+battery: word_start_ring again, salt 5 of 5 (the control was near its threshold)
+==============================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py)
+CONTROL box.control 0.1: word_start_ring
+registered 2026-10-31T00:33:53Z before any measurement; rule sha256 8a614256412c68c6eabed7a509c681dbeb0ff5f7cb357ef20250de2ae90f9bfb
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.kolo.word_start_ring.measure",
+ "measure sha256": "8915170f3b50dcc7642847cf21d38ed6019d450ca0036e3fa68d5b043a1669c6",
+ "name": "word_start_ring",
+ "plant": null,
+ "rule": {
+  "changes": "30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription and alphabet), every row,\n          its null, the plant and the distances of (2) from their own stream (box.control streams=\"row\"; before,\n          one stream through the rows in their order).",
+  "checks": [
+   {
+    "candidates": "plant",
+    "condition": "z >= 3",
+    "name": "plant above the dealt rings",
+    "summary": "every"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant",
+   "sd": "null sd",
+   "share": 0.25
+  },
+  "prediction": "the plant as the control says. (1) ring 1 above rings 3 and 4 in every hand\n          (z >= 3): ring 1 carries `ok`, `ot`, `da`, `sa`, `so` starts, the book's commonest; but the beside row\n          (starts from inside the items) will show the same, so it is ring 1's letters, not its item starts. q as a\n          piece: shares near 0 (only qokar). (2) the distance does not depend on the last unit of the word before\n          (|z| < 2 for every last unit); the share at distance 0 at its null.",
+  "show": [
+   "share 1",
+   "share 34",
+   "value",
+   "n",
+   "null mean",
+   "null sd",
+   "excess",
+   "z"
+  ]
+ },
+ "salt": 5,
+ "script": "word_start_ring.py",
+ "script sha256": "c16287a4fdfef304e19853b1fb844b91390bd25a1882119e381de8a4e0ded318",
+ "seed": 2610,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "238444fd5bc3d1abc2902a603dbb85590fe50a43b5af8b490a677e0cab749a48"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  the plant as the control says. (1) ring 1 above rings 3 and 4 in every hand
+            (z >= 3): ring 1 carries `ok`, `ot`, `da`, `sa`, `so` starts, the book's commonest; but the beside row
+            (starts from inside the items) will show the same, so it is ring 1's letters, not its item starts. q as a
+            piece: shares near 0 (only qokar). (2) the distance does not depend on the last unit of the word before
+            (|z| < 2 for every last unit); the share at distance 0 at its null.
+changes of the tool after an earlier look (known before this run):
+  30 Oct 2026 (battery, phase 3a): the text from the battery's setting (transcription and alphabet), every row,
+            its null, the plant and the distances of (2) from their own stream (box.control streams="row"; before,
+            one stream through the rows in their order).
+start = the first 2 units; items of >= 2 units: ring 1 31 items, 57 readings of starts, ring 3 19 items, 27 readings of starts, ring 4 5 items, 15 readings of starts
+  ring 1 item starts: daiir dal dar dd de dk dsh dy kar of ok op ot pch qo rk saiin sal sar she shk so vs yt
+  ring 3 item starts: aro che daiin dal dar de dk ke lk of ok ot she tch vo yf
+  ring 4 item starts: dar ot she te
+  hand 1: 10584 words
+  hand 2: 10847 words
+  hand 3: 11765 words
+plant: hand 2 with 30% of its words given the start of a random item of ring 1; seed 2610
+  hand 1 (1) measured
+  hand 2 (1) measured
+  hand 3 (1) measured
+
+==============================================================================================================
+CONTROL TABLE (word_start_ring): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                    share 1                   share 34                      value                          n                  null mean                    null sd                     excess                          z
+  plant                            1                     0.6247                     0.4932                     0.1315                      10150                     0.0520                     0.0534                     0.0795                      1.488
+  (1) q as a sign | hand 1         1                     0.3021                     0.3531                    -0.0509                       9913                     0.0405                     0.0537                    -0.0914                     -1.703
+  (1) q as a piece | hand 1        1                     0.3235                     0.2785                     0.0450                       9913                     0.0534                     0.1037                    -0.0084                    -0.0806
+  (1) q as a sign | hand 2         1                     0.4733                     0.5201                    -0.0468                      10150                     0.0458                     0.0684                    -0.0926                     -1.355
+  (1) q as a piece | hand 2        1                     0.5030                     0.3520                     0.1509                      10150                     0.0655                     0.2083                     0.0855                     0.4102
+  (1) q as a sign | hand 3         1                     0.4451                     0.5484                    -0.1034                      10738                     0.0466                     0.0820                    -0.1500                     -1.829
+  (1) q as a piece | hand 3        1                     0.4655                     0.4011                     0.0644                      10738                     0.0586                     0.1851                     0.0058                     0.0315
+  (1) q as a sign, starts from inside the items | hand 1 (beside)     1                     0.3021                     0.3531                    -0.0509                       9913                    -0.0199                     0.0805                    -0.0311                    -0.3863
+  (1) q as a piece, starts from inside the items | hand 1 (beside)     1                     0.3235                     0.2785                     0.0450                       9913                    -0.0404                     0.0655                     0.0854                      1.304
+  (1) q as a sign, starts from inside the items | hand 2 (beside)     1                     0.4733                     0.5201                    -0.0468                      10150                     0.1013                     0.1241                    -0.1481                     -1.194
+  (1) q as a piece, starts from inside the items | hand 2 (beside)     1                     0.5030                     0.3520                     0.1509                      10150                     0.0204                     0.0780                     0.1305                      1.674
+  (1) q as a sign, starts from inside the items | hand 3 (beside)     1                     0.4451                     0.5484                    -0.1034                      10738                     0.0714                     0.1159                    -0.1748                     -1.507
+  (1) q as a piece, starts from inside the items | hand 3 (beside)     1                     0.4655                     0.4011                     0.0644                      10738                     0.0144                     0.0715                     0.0501                     0.7001
+
+CHECKS (fixed in the registration)
+  plant above the dealt rings z >= 3 over plant (every): worst +1.488 of 1  -> FAIL
+
+POWER: the effect to see = 0.25 x the median excess of 'plant', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z >= 3 per unit)
+  (1) q as a sign | hand 1 value -1.703  power 0.00, effect seen at power 0.2063 = 2.59 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a piece | hand 1 value -0.08065  power 0.00, effect seen at power 0.3985 = 5.01 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a sign | hand 2 value -1.355  power 0.00, effect seen at power 0.2626 = 3.30 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a piece | hand 2 value +0.4102  power 0.00, effect seen at power 0.8004 = 10.07 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a sign | hand 3 value -1.829  power 0.00, effect seen at power 0.315 = 3.96 of the reference  -> weak (power 0.00 under 0.8)
+  (1) q as a piece | hand 3 value +0.03147  power 0.00, effect seen at power 0.7111 = 8.94 of the reference  -> weak (power 0.00 under 0.8)
+  VERDICT: control failed (checks failed: plant above the dealt rings; the units' words are not a verdict)
+  rule sha256 8a614256412c68c6eabed7a509c681dbeb0ff5f7cb357ef20250de2ae90f9bfb, registered 2026-10-31T00:33:53Z; 13 rows, 55 s
+
+(2) hand 1: consecutive words both starting as ring 1 items, the distance in items of ring 1 by the last unit of the word before (31 items of ring 1 of >= 2 units)
+  last unit   pairs  same item    null      z   mean dist    null      z
+  y             367      0.294   0.263   1.48        6.72    7.22  -1.32
+  d              16   under 20 pairs
+  l             142      0.317   0.330  -0.36        6.48    5.79   1.28
+  o              30      0.233   0.295  -0.88        8.40    6.95   1.12
+  a family      163      0.178   0.200  -0.84        9.06    8.44   1.08
+  r / s         108      0.306   0.288   0.44        7.22    6.89   0.45
+  other          51      0.294   0.256   0.72        6.69    6.29   0.50
+  hand 1 (2) measured
+
+(2) hand 2: consecutive words both starting as ring 1 items, the distance in items of ring 1 by the last unit of the word before (31 items of ring 1 of >= 2 units)
+  last unit   pairs  same item    null      z   mean dist    null      z
+  y            1330      0.274   0.267   0.63        6.15    6.31  -0.84
+  d              22      0.500   0.277   2.28        5.68    6.09  -0.28
+  l              98      0.153   0.203  -1.35        8.66    6.82   2.76
+  o               6   under 20 pairs
+  a family      641      0.248   0.277  -2.20        6.44    6.15   1.23
+  r / s          64      0.188   0.209  -0.54        8.91    7.54   1.67
+  other          27      0.148   0.209  -0.88        9.89    9.26   0.42
+  hand 2 (2) measured
+
+(2) hand 3: consecutive words both starting as ring 1 items, the distance in items of ring 1 by the last unit of the word before (31 items of ring 1 of >= 2 units)
+  last unit   pairs  same item    null      z   mean dist    null      z
+  y            1206      0.374   0.326   3.76        5.47    5.87  -2.00
+  d              49      0.347   0.266   1.15        5.73    6.32  -0.56
+  l              84      0.321   0.320   0.03        6.67    6.02   0.88
+  o              25      0.320   0.336  -0.22        7.56    6.41   1.12
+  a family      744      0.339   0.331   0.57        5.94    5.79   0.65
+  r / s          83      0.217   0.272  -1.28        6.19    7.03  -1.10
+  other          35      0.257   0.222   0.57        6.54    7.36  -0.79
+  hand 3 (2) measured
+
+for the eyes, hand 2: the commonest starts of words (first reading), and the rings whose items begin so
+  ok       x1919  rings 1 3
+  ol       x997   rings -
+  eee      x867   rings 3
+  ot       x860   rings 1 3 4
+  deee     x794   rings 1 3 4
+  or       x249   rings -
+  yk       x164   rings -
+  daiin    x162   rings 3
+  dar      x158   rings 1 3 4
+  yt       x155   rings 1
+  dal      x143   rings 1 3
+  lee      x143   rings -
+  op       x129   rings 1
+  so       x124   rings 1
+  dy       x120   rings 1
+salt 5: control failed, margin -1.51 sigma

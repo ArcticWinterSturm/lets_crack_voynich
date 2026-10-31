@@ -1,0 +1,230 @@
+
+==============================================================================================================
+battery: wheel_atlas_page_turn again, salt 1 of 5 (the control was near its threshold)
+==============================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+text: transcription zl, alphabet canon (sha256 61acb5910ca0)
+wheel_atlas_page_turn: one row delta per page over the 200 commonest words; real pages against tokens dealt to pages anew
+prediction (written before the run): nothing above the null in either pass; with letters the best share is near 1 for real and null alike
+tokens of the 200 words in the paragraph text: 19466 on 207 pages; pages with >= 15 tokens admitting a delta are measured
+
+-- single letters allowed: 118 words of 200 admit a delta; deltas per word mean 9.7 of 16, all 16 for 21 words
+   null A tokens dealt within the hand
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         59   1419  0.841 |     0.821  0.006    3.2  0.835 |  0.926   16.3
+   2         43   3260  0.792 |     0.779  0.003    4.8  0.786 |  0.886   39.9
+   3         29   2979  0.818 |     0.790  0.002   12.2  0.795 |  0.877   38.1
+   all      140   7997  0.811 |     0.792  0.002    9.0  0.796 |  0.895   48.7
+   null B deltas permuted among the words
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         59   1419  0.841 |     0.812  0.027    1.1  0.872 |  0.926    4.2
+   2         43   3260  0.792 |     0.777  0.035    0.4  0.842 |  0.886    3.2
+   3         29   2979  0.818 |     0.768  0.031    1.6  0.831 |  0.877    3.5
+   all      140   7997  0.811 |     0.780  0.028    1.1  0.841 |  0.895    4.2
+   best k of the pages, real: -8:13, -7:3, -6:1, -5:35, -4:1, -3:21, -2:4, -1:2, +1:2, +2:1, +5:21, +6:2, +7:32, +8:2
+   best k of the pages, null A (per draw): -8:16.9, -7:0.1, -6:1.4, -5:50.0, -4:0.9, -3:20.1, -2:5.0, -1:5.2, +1:2.5, +2:0.9, +4:0.1, +5:14.1, +6:1.4, +7:31.1, +8:1.9
+   best k of the pages, null B (per draw): -8:14.8, -7:3.4, -6:0.2, -5:38.0, -4:4.8, -3:4.5, -2:8.5, -1:1.0, +1:0.4, +2:1.2, +3:5.2, +4:0.2, +5:14.9, +6:3.0, +7:36.5, +8:3.3
+   verdict: real pages within a null (z A +9.0, B +1.1); plant passes (z A +48.7, B +4.2)
+
+-- pieces of two units and more only (no single letters): 87 words of 200 admit a delta; deltas per word mean 5.7 of 16, all 16 for 3 words
+   null A tokens dealt within the hand
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         40    909  0.658 |     0.623  0.009    3.7  0.638 |  0.871   26.4
+   2         38   2437  0.625 |     0.608  0.003    4.8  0.616 |  0.824   61.9
+   3         29   2466  0.626 |     0.589  0.004    9.9  0.597 |  0.814   60.5
+   all      113   6041  0.630 |     0.603  0.003    9.0  0.608 |  0.834   76.5
+   null B deltas permuted among the words
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         40    909  0.658 |     0.604  0.043    1.2  0.695 |  0.871    6.2
+   2         38   2437  0.625 |     0.579  0.047    1.0  0.691 |  0.824    5.2
+   3         29   2466  0.626 |     0.557  0.037    1.8  0.642 |  0.814    6.9
+   all      113   6041  0.630 |     0.574  0.033    1.7  0.650 |  0.834    7.9
+   best k of the pages, real: -8:3, -7:13, -6:1, -5:29, -4:1, -3:24, +1:1, +2:4, +3:1, +5:7, +6:1, +7:18, +8:10
+   best k of the pages, null A (per draw): -8:2.2, -7:9.3, -6:0.2, -5:34.5, -4:0.5, -3:31.2, -2:1.2, -1:0.5, +1:0.6, +2:4.5, +3:1.5, +4:0.6, +5:7.0, +6:1.1, +7:17.6, +8:10.3
+   best k of the pages, null B (per draw): -8:21.4, -7:6.5, -5:33.6, -4:4.0, -3:14.9, -2:2.0, -1:0.5, +1:0.1, +2:4.2, +3:4.8, +4:0.5, +5:4.0, +6:0.5, +7:10.6, +8:5.3
+   verdict: real pages within a null (z A +9.0, B +1.7); plant passes (z A +76.5, B +7.9)
+salt 1: control passed, margin +1.18 sigma
+
+==============================================================================================================
+battery: wheel_atlas_page_turn again, salt 2 of 5 (the control was near its threshold)
+==============================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+text: transcription zl, alphabet canon (sha256 61acb5910ca0)
+wheel_atlas_page_turn: one row delta per page over the 200 commonest words; real pages against tokens dealt to pages anew
+prediction (written before the run): nothing above the null in either pass; with letters the best share is near 1 for real and null alike
+tokens of the 200 words in the paragraph text: 19466 on 207 pages; pages with >= 15 tokens admitting a delta are measured
+
+-- single letters allowed: 118 words of 200 admit a delta; deltas per word mean 9.7 of 16, all 16 for 21 words
+   null A tokens dealt within the hand
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         59   1419  0.841 |     0.822  0.005    3.7  0.831 |  0.921   19.2
+   2         43   3260  0.792 |     0.780  0.002    5.7  0.784 |  0.876   43.7
+   3         29   2979  0.818 |     0.791  0.003   10.2  0.799 |  0.897   40.0
+   all      140   7997  0.811 |     0.792  0.002   11.1  0.795 |  0.896   61.7
+   null B deltas permuted among the words
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         59   1419  0.841 |     0.819  0.030    0.8  0.889 |  0.921    3.4
+   2         43   3260  0.792 |     0.784  0.035    0.2  0.835 |  0.876    2.6
+   3         29   2979  0.818 |     0.772  0.027    1.7  0.815 |  0.897    4.7
+   all      140   7997  0.811 |     0.786  0.024    1.1  0.826 |  0.896    4.7
+   best k of the pages, real: -8:13, -7:3, -6:1, -5:35, -4:1, -3:21, -2:4, -1:2, +1:2, +2:1, +5:21, +6:2, +7:32, +8:2
+   best k of the pages, null A (per draw): -8:16.3, -7:0.3, -6:1.5, -5:48.7, -4:1.0, -3:18.7, -2:5.3, -1:4.5, +1:2.4, +2:0.6, +3:0.3, +5:13.1, +6:1.1, +7:32.5, +8:2.2
+   best k of the pages, null B (per draw): -8:16.2, -7:2.5, -6:0.1, -5:48.5, -4:5.0, -3:2.5, -2:9.4, -1:0.6, +1:0.3, +2:0.8, +3:2.6, +4:0.2, +5:16.9, +6:2.4, +7:29.9, +8:1.8
+   verdict: real pages within a null (z A +11.1, B +1.1); plant passes (z A +61.7, B +4.7)
+
+-- pieces of two units and more only (no single letters): 87 words of 200 admit a delta; deltas per word mean 5.7 of 16, all 16 for 3 words
+   null A tokens dealt within the hand
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         40    909  0.658 |     0.626  0.009    3.3  0.645 |  0.873   26.0
+   2         38   2437  0.625 |     0.607  0.003    5.5  0.613 |  0.848   76.5
+   3         29   2466  0.626 |     0.588  0.003   11.8  0.594 |  0.820   72.6
+   all      113   6041  0.630 |     0.603  0.002   11.0  0.608 |  0.846   98.6
+   null B deltas permuted among the words
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         40    909  0.658 |     0.610  0.034    1.4  0.659 |  0.873    7.7
+   2         38   2437  0.625 |     0.584  0.057    0.7  0.698 |  0.848    4.6
+   3         29   2466  0.626 |     0.573  0.038    1.4  0.676 |  0.820    6.5
+   all      113   6041  0.630 |     0.583  0.039    1.2  0.681 |  0.846    6.7
+   best k of the pages, real: -8:3, -7:13, -6:1, -5:29, -4:1, -3:24, +1:1, +2:4, +3:1, +5:7, +6:1, +7:18, +8:10
+   best k of the pages, null A (per draw): -8:2.5, -7:9.4, -6:0.1, -5:34.9, -4:0.7, -3:29.6, -2:1.4, -1:0.3, +1:0.8, +2:3.4, +3:1.2, +4:0.8, +5:7.3, +6:1.4, +7:18.8, +8:10.3
+   best k of the pages, null B (per draw): -8:15.9, -7:7.1, -6:0.1, -5:37.5, -4:4.8, -3:11.8, -2:2.0, -1:1.1, +1:0.3, +2:2.8, +3:3.5, +4:1.6, +5:5.7, +6:0.8, +7:11.8, +8:6.2
+   verdict: real pages within a null (z A +11.0, B +1.2); plant passes (z A +98.6, B +6.7)
+salt 2: control passed, margin +1.67 sigma
+
+==============================================================================================================
+battery: wheel_atlas_page_turn again, salt 3 of 5 (the control was near its threshold)
+==============================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+text: transcription zl, alphabet canon (sha256 61acb5910ca0)
+wheel_atlas_page_turn: one row delta per page over the 200 commonest words; real pages against tokens dealt to pages anew
+prediction (written before the run): nothing above the null in either pass; with letters the best share is near 1 for real and null alike
+tokens of the 200 words in the paragraph text: 19466 on 207 pages; pages with >= 15 tokens admitting a delta are measured
+
+-- single letters allowed: 118 words of 200 admit a delta; deltas per word mean 9.7 of 16, all 16 for 21 words
+   null A tokens dealt within the hand
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         59   1419  0.841 |     0.823  0.007    2.6  0.837 |  0.918   13.4
+   2         43   3260  0.792 |     0.780  0.002    5.8  0.783 |  0.872   42.7
+   3         29   2979  0.818 |     0.792  0.004    7.0  0.800 |  0.885   25.2
+   all      140   7997  0.811 |     0.793  0.002    9.1  0.797 |  0.889   48.7
+   null B deltas permuted among the words
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         59   1419  0.841 |     0.811  0.033    0.9  0.859 |  0.918    3.3
+   2         43   3260  0.792 |     0.785  0.037    0.2  0.840 |  0.872    2.3
+   3         29   2979  0.818 |     0.777  0.038    1.1  0.841 |  0.885    2.9
+   all      140   7997  0.811 |     0.787  0.029    0.8  0.835 |  0.889    3.5
+   best k of the pages, real: -8:13, -7:3, -6:1, -5:35, -4:1, -3:21, -2:4, -1:2, +1:2, +2:1, +5:21, +6:2, +7:32, +8:2
+   best k of the pages, null A (per draw): -8:16.8, -7:0.3, -6:1.4, -5:50.0, -4:1.2, -3:19.1, -2:4.3, -1:4.8, +1:1.9, +2:0.9, +3:0.2, +4:0.1, +5:13.2, +6:1.6, +7:33.0, +8:2.0
+   best k of the pages, null B (per draw): -8:13.6, -7:2.9, -6:0.2, -5:43.9, -4:5.2, -3:4.8, -2:8.5, -1:0.5, +1:0.4, +2:0.8, +3:4.2, +4:0.2, +5:14.7, +6:3.6, +7:33.4, +8:3.0
+   verdict: real pages within a null (z A +9.1, B +0.8); plant passes (z A +48.7, B +3.5)
+
+-- pieces of two units and more only (no single letters): 87 words of 200 admit a delta; deltas per word mean 5.7 of 16, all 16 for 3 words
+   null A tokens dealt within the hand
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         40    909  0.658 |     0.619  0.010    3.9  0.633 |  0.867   24.7
+   2         38   2437  0.625 |     0.606  0.003    6.6  0.611 |  0.826   79.2
+   3         29   2466  0.626 |     0.589  0.003   10.8  0.596 |  0.832   72.1
+   all      113   6041  0.630 |     0.602  0.003   11.1  0.606 |  0.838   92.9
+   null B deltas permuted among the words
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         40    909  0.658 |     0.616  0.038    1.1  0.668 |  0.867    6.6
+   2         38   2437  0.625 |     0.608  0.055    0.3  0.705 |  0.826    4.0
+   3         29   2466  0.626 |     0.576  0.039    1.3  0.651 |  0.832    6.6
+   all      113   6041  0.630 |     0.595  0.036    1.0  0.663 |  0.838    6.7
+   best k of the pages, real: -8:3, -7:13, -6:1, -5:29, -4:1, -3:24, +1:1, +2:4, +3:1, +5:7, +6:1, +7:18, +8:10
+   best k of the pages, null A (per draw): -8:2.5, -7:8.7, -6:0.2, -5:35.6, -4:0.8, -3:30.6, -2:1.1, -1:0.3, +1:0.3, +2:3.5, +3:1.8, +4:0.6, +5:5.8, +6:1.5, +7:19.4, +8:9.8
+   best k of the pages, null B (per draw): -8:19.1, -7:7.2, -5:42.5, -4:4.0, -3:12.1, -2:1.2, -1:0.3, +1:0.1, +2:1.6, +3:4.0, +4:0.8, +5:5.3, +6:0.2, +7:7.5, +8:7.0
+   verdict: real pages within a null (z A +11.1, B +1.0); plant passes (z A +92.9, B +6.7)
+salt 3: control passed, margin +0.50 sigma
+
+==============================================================================================================
+battery: wheel_atlas_page_turn again, salt 4 of 5 (the control was near its threshold)
+==============================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+text: transcription zl, alphabet canon (sha256 61acb5910ca0)
+wheel_atlas_page_turn: one row delta per page over the 200 commonest words; real pages against tokens dealt to pages anew
+prediction (written before the run): nothing above the null in either pass; with letters the best share is near 1 for real and null alike
+tokens of the 200 words in the paragraph text: 19466 on 207 pages; pages with >= 15 tokens admitting a delta are measured
+
+-- single letters allowed: 118 words of 200 admit a delta; deltas per word mean 9.7 of 16, all 16 for 21 words
+   null A tokens dealt within the hand
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         59   1419  0.841 |     0.820  0.006    3.7  0.830 |  0.919   16.9
+   2         43   3260  0.792 |     0.779  0.002    5.4  0.786 |  0.884   44.4
+   3         29   2979  0.818 |     0.792  0.003    8.4  0.798 |  0.875   26.9
+   all      140   7997  0.811 |     0.792  0.002   11.0  0.795 |  0.891   57.6
+   null B deltas permuted among the words
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         59   1419  0.841 |     0.803  0.020    1.9  0.832 |  0.919    5.7
+   2         43   3260  0.792 |     0.804  0.030   -0.4  0.849 |  0.884    2.7
+   3         29   2979  0.818 |     0.783  0.030    1.2  0.835 |  0.875    3.1
+   all      140   7997  0.811 |     0.795  0.021    0.7  0.834 |  0.891    4.4
+   best k of the pages, real: -8:13, -7:3, -6:1, -5:35, -4:1, -3:21, -2:4, -1:2, +1:2, +2:1, +5:21, +6:2, +7:32, +8:2
+   best k of the pages, null A (per draw): -8:16.9, -7:0.3, -6:1.5, -5:50.0, -4:1.4, -3:19.4, -2:4.7, -1:5.0, +1:1.6, +2:0.9, +3:0.2, +4:0.2, +5:12.8, +6:0.9, +7:32.7, +8:1.4
+   best k of the pages, null B (per draw): -8:15.7, -7:1.4, -6:0.1, -5:49.4, -4:5.0, -3:3.0, -2:7.2, -1:0.7, +1:0.2, +2:1.1, +3:3.6, +4:0.2, +5:17.2, +6:1.9, +7:30.6, +8:2.5
+   verdict: real pages within a null (z A +11.0, B +0.7); plant passes (z A +57.6, B +4.4)
+
+-- pieces of two units and more only (no single letters): 87 words of 200 admit a delta; deltas per word mean 5.7 of 16, all 16 for 3 words
+   null A tokens dealt within the hand
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         40    909  0.658 |     0.623  0.010    3.6  0.646 |  0.871   25.3
+   2         38   2437  0.625 |     0.607  0.003    5.3  0.616 |  0.835   69.7
+   3         29   2466  0.626 |     0.588  0.003   12.1  0.593 |  0.826   76.2
+   all      113   6041  0.630 |     0.602  0.002   11.7  0.609 |  0.840  100.8
+   null B deltas permuted among the words
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         40    909  0.658 |     0.609  0.039    1.3  0.701 |  0.871    6.8
+   2         38   2437  0.625 |     0.579  0.049    0.9  0.691 |  0.835    5.2
+   3         29   2466  0.626 |     0.562  0.039    1.6  0.619 |  0.826    6.7
+   all      113   6041  0.630 |     0.576  0.033    1.6  0.643 |  0.840    8.1
+   best k of the pages, real: -8:3, -7:13, -6:1, -5:29, -4:1, -3:24, +1:1, +2:4, +3:1, +5:7, +6:1, +7:18, +8:10
+   best k of the pages, null A (per draw): -8:2.1, -7:9.2, -6:0.5, -5:36.2, -4:0.7, -3:30.3, -2:1.1, -1:0.7, +1:0.4, +2:3.9, +3:1.4, +4:0.3, +5:6.2, +6:1.4, +7:19.1, +8:9.2
+   best k of the pages, null B (per draw): -8:15.7, -7:6.0, -5:38.0, -4:5.7, -3:14.3, -2:2.4, -1:1.3, +1:0.1, +2:2.5, +3:5.0, +4:0.8, +5:4.6, +6:0.7, +7:11.2, +8:4.8
+   verdict: real pages within a null (z A +11.7, B +1.6); plant passes (z A +100.8, B +8.1)
+salt 4: control passed, margin +1.44 sigma
+
+==============================================================================================================
+battery: wheel_atlas_page_turn again, salt 5 of 5 (the control was near its threshold)
+==============================================================================================================
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+text: transcription zl, alphabet canon (sha256 61acb5910ca0)
+wheel_atlas_page_turn: one row delta per page over the 200 commonest words; real pages against tokens dealt to pages anew
+prediction (written before the run): nothing above the null in either pass; with letters the best share is near 1 for real and null alike
+tokens of the 200 words in the paragraph text: 19466 on 207 pages; pages with >= 15 tokens admitting a delta are measured
+
+-- single letters allowed: 118 words of 200 admit a delta; deltas per word mean 9.7 of 16, all 16 for 21 words
+   null A tokens dealt within the hand
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         59   1419  0.841 |     0.821  0.006    3.5  0.838 |  0.917   16.6
+   2         43   3260  0.792 |     0.779  0.003    4.3  0.785 |  0.872   30.9
+   3         29   2979  0.818 |     0.792  0.003    9.5  0.797 |  0.885   33.9
+   all      140   7997  0.811 |     0.792  0.002    9.0  0.796 |  0.888   46.2
+   null B deltas permuted among the words
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         59   1419  0.841 |     0.817  0.028    0.8  0.872 |  0.917    3.5
+   2         43   3260  0.792 |     0.797  0.031   -0.1  0.859 |  0.872    2.4
+   3         29   2979  0.818 |     0.774  0.026    1.7  0.812 |  0.885    4.3
+   all      140   7997  0.811 |     0.792  0.021    0.9  0.831 |  0.888    4.6
+   best k of the pages, real: -8:13, -7:3, -6:1, -5:35, -4:1, -3:21, -2:4, -1:2, +1:2, +2:1, +5:21, +6:2, +7:32, +8:2
+   best k of the pages, null A (per draw): -8:17.3, -7:0.1, -6:1.4, -5:49.1, -4:1.2, -3:19.1, -2:5.2, -1:5.4, +1:1.6, +2:0.3, +3:0.3, +4:0.1, +5:12.9, +6:1.2, +7:32.1, +8:2.2
+   best k of the pages, null B (per draw): -8:17.2, -7:2.6, -6:0.1, -5:39.6, -4:5.9, -3:3.6, -2:6.8, -1:0.7, +1:0.4, +2:0.8, +3:4.4, +4:0.1, +5:15.2, +6:2.1, +7:38.4, +8:2.2
+   verdict: real pages within a null (z A +9.0, B +0.9); plant passes (z A +46.2, B +4.6)
+
+-- pieces of two units and more only (no single letters): 87 words of 200 admit a delta; deltas per word mean 5.7 of 16, all 16 for 3 words
+   null A tokens dealt within the hand
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         40    909  0.658 |     0.623  0.012    3.0  0.634 |  0.863   20.3
+   2         38   2437  0.625 |     0.609  0.004    4.1  0.618 |  0.838   59.2
+   3         29   2466  0.626 |     0.589  0.004    8.5  0.596 |  0.821   53.2
+   all      113   6041  0.630 |     0.603  0.003    8.4  0.610 |  0.839   73.8
+   null B deltas permuted among the words
+   hand   pages tokens   real | null mean     sd      z   best |  plant      z
+   1         40    909  0.658 |     0.604  0.042    1.3  0.672 |  0.863    6.2
+   2         38   2437  0.625 |     0.586  0.063    0.6  0.689 |  0.838    4.0
+   3         29   2466  0.626 |     0.577  0.035    1.4  0.641 |  0.821    6.9
+   all      113   6041  0.630 |     0.585  0.039    1.2  0.655 |  0.839    6.5
+   best k of the pages, real: -8:3, -7:13, -6:1, -5:29, -4:1, -3:24, +1:1, +2:4, +3:1, +5:7, +6:1, +7:18, +8:10
+   best k of the pages, null A (per draw): -8:2.2, -7:9.2, -6:0.1, -5:35.9, -4:0.7, -3:29.4, -2:1.3, -1:0.4, +1:0.6, +2:3.6, +3:1.6, +4:0.8, +5:6.0, +6:2.0, +7:18.6, +8:10.3
+   best k of the pages, null B (per draw): -8:19.3, -7:5.2, -5:39.6, -4:4.8, -3:13.9, -2:1.4, -1:0.6, +1:0.2, +2:4.0, +3:4.0, +4:1.5, +5:3.6, +6:0.5, +7:9.5, +8:4.8
+   verdict: real pages within a null (z A +8.4, B +1.2); plant passes (z A +73.8, B +6.5)
+salt 5: control passed, margin +1.64 sigma

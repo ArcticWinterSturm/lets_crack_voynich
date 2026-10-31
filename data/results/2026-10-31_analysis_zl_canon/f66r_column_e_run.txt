@@ -1,0 +1,332 @@
+battery: f66r_column_e, transcription zl, alphabet canon (sha256 61acb5910ca0), started 2026-10-31 01:07:59 UTC
+box.sources: papir_prepis.txt 1fe8abc64aaf (remotefox-paper; 11 Oct 2026, read into the notation of remotefox/cteni), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: f66r_column_e e
+registered 2026-10-31T01:08:00Z before any measurement; rule sha256 ddea009e6fc067d69e536c0c251cf1d361af099e69ea5b12b2eb45a330408b47
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.stranka.f66r_column_e.measure",
+ "measure sha256": "4f57163b8f94d53e124d1521cc2f41465513afb518572798bf45a0dd0bd2ee3b",
+ "name": "f66r_column_e e",
+ "plant": null,
+ "rule": {
+  "changes": "After the first run (26 Oct, 15:55 UTC; same rule, same seeds): no plant up to 4 x sigma was found in >= 0.8 of its\n  replicates (f66r e: 4 x sigma median z 3.1, 0.50 found; K1 failed, f66r z -0.41), so the strengths 6 and 8 x sigma\n  were added to say from which strength it finds the column. Nothing else changed; the verdict rule is the same.\n30 Oct 2026 (battery, phase 3a): f49v, the language baseline and the hands of sigma from the battery's setting\n  (transcription; f66r stays his reading from paper, the truth for f66r; the written EVA form, so the alphabet profile\n  does not reach it); every row, its null and every plant from their own stream (box.control streams=\"row\"; before,\n  one stream through the rows in their order); the languages in sorted order.",
+  "checks": [
+   {
+    "candidates": "plant 1.0",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "0 dealt",
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant 1.0",
+   "sd": "sd",
+   "share": 1.0
+  },
+  "prediction": "number of e in the line by the sign of the column\nRemoteFox (the column is the setting of the wheel): the binding is there: holds for e, holds for i.\nMine (the agent's, before the run; seen: the signs and the number of lines beside each, 287 words and 18 words of the\n  a family on f66r, nothing of e or i by line or by sign, no sigma): e on f66r under resolution: \"plant 1.0\" median\n  z under 3 (24 lines in 8 signs, a line's mean of ~9 words is noisy against a page effect of a fraction of an e per\n  word), found from about 3 x sigma; f66r z under 3 too. i on f66r under resolution (18 words of the family in ~14\n  lines). f49v (beside, more lines per sign): e found from about 2 x sigma, its z under 3.\nRules (fixed before the run; one box.control per variable, the verdict on f66r):\n  holds z >= 3; K1 \"plant 1.0\" median z >= 3; K2 \"0 dealt\" z >= 3 in at most 0.1 of its replicates; power 1.0 x the\n  median excess of \"plant 1.0\".\n  A failed check: \"under resolution\" (not \"no\"); the strength from which the measure finds the plant = the smallest\n  k whose plant has z >= 3 in >= 0.8 of its replicates (descriptive).",
+  "show": [
+   "lines",
+   "signs",
+   "F",
+   "null mean",
+   "sd",
+   "excess",
+   "z",
+   "p",
+   "eta2"
+  ]
+ },
+ "script": "f66r_column_e.py",
+ "script sha256": "9b067d079b07199f3d10c77c7e039dd79d63ccdc3b998d84d9fb50420bb13b86",
+ "seed": 2630,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "238444fd5bc3d1abc2902a603dbb85590fe50a43b5af8b490a677e0cab749a48"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  number of e in the line by the sign of the column
+  RemoteFox (the column is the setting of the wheel): the binding is there: holds for e, holds for i.
+  Mine (the agent's, before the run; seen: the signs and the number of lines beside each, 287 words and 18 words of the
+    a family on f66r, nothing of e or i by line or by sign, no sigma): e on f66r under resolution: "plant 1.0" median
+    z under 3 (24 lines in 8 signs, a line's mean of ~9 words is noisy against a page effect of a fraction of an e per
+    word), found from about 3 x sigma; f66r z under 3 too. i on f66r under resolution (18 words of the family in ~14
+    lines). f49v (beside, more lines per sign): e found from about 2 x sigma, its z under 3.
+  Rules (fixed before the run; one box.control per variable, the verdict on f66r):
+    holds z >= 3; K1 "plant 1.0" median z >= 3; K2 "0 dealt" z >= 3 in at most 0.1 of its replicates; power 1.0 x the
+    median excess of "plant 1.0".
+    A failed check: "under resolution" (not "no"); the strength from which the measure finds the plant = the smallest
+    k whose plant has z >= 3 in >= 0.8 of its replicates (descriptive).
+changes of the tool after an earlier look (known before this run):
+  After the first run (26 Oct, 15:55 UTC; same rule, same seeds): no plant up to 4 x sigma was found in >= 0.8 of its
+    replicates (f66r e: 4 x sigma median z 3.1, 0.50 found; K1 failed, f66r z -0.41), so the strengths 6 and 8 x sigma
+    were added to say from which strength it finds the column. Nothing else changed; the verdict rule is the same.
+  30 Oct 2026 (battery, phase 3a): f49v, the language baseline and the hands of sigma from the battery's setting
+    (transcription; f66r stays his reading from paper, the truth for f66r; the written EVA form, so the alphabet profile
+    does not reach it); every row, its null and every plant from their own stream (box.control streams="row"; before,
+    one stream through the rows in their order); the languages in sorted order.
+f66r: his reading from paper through box.sources.f66r (paper_rows + lines('paper')), language B; f49v: his reading, language A
+
+CONTROL box.control 0.1: f66r_column_e i
+registered 2026-10-31T01:08:00Z before any measurement; rule sha256 07f029a901b00a1ed15affefafbf8c76b1f8858d39271fd68e7789be5cc88179
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "analysis.stranka.f66r_column_e.measure",
+ "measure sha256": "4f57163b8f94d53e124d1521cc2f41465513afb518572798bf45a0dd0bd2ee3b",
+ "name": "f66r_column_e i",
+ "plant": null,
+ "rule": {
+  "changes": "After the first run (26 Oct, 15:55 UTC; same rule, same seeds): no plant up to 4 x sigma was found in >= 0.8 of its\n  replicates (f66r e: 4 x sigma median z 3.1, 0.50 found; K1 failed, f66r z -0.41), so the strengths 6 and 8 x sigma\n  were added to say from which strength it finds the column. Nothing else changed; the verdict rule is the same.\n30 Oct 2026 (battery, phase 3a): f49v, the language baseline and the hands of sigma from the battery's setting\n  (transcription; f66r stays his reading from paper, the truth for f66r; the written EVA form, so the alphabet profile\n  does not reach it); every row, its null and every plant from their own stream (box.control streams=\"row\"; before,\n  one stream through the rows in their order); the languages in sorted order.",
+  "checks": [
+   {
+    "candidates": "plant 1.0",
+    "condition": "z >= 3",
+    "name": "K1",
+    "summary": "median"
+   },
+   {
+    "candidates": "0 dealt",
+    "condition": "z >= 3",
+    "name": "K2",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant 1.0",
+   "sd": "sd",
+   "share": 1.0
+  },
+  "prediction": "number of i in the line by the sign of the column\nRemoteFox (the column is the setting of the wheel): the binding is there: holds for e, holds for i.\nMine (the agent's, before the run; seen: the signs and the number of lines beside each, 287 words and 18 words of the\n  a family on f66r, nothing of e or i by line or by sign, no sigma): e on f66r under resolution: \"plant 1.0\" median\n  z under 3 (24 lines in 8 signs, a line's mean of ~9 words is noisy against a page effect of a fraction of an e per\n  word), found from about 3 x sigma; f66r z under 3 too. i on f66r under resolution (18 words of the family in ~14\n  lines). f49v (beside, more lines per sign): e found from about 2 x sigma, its z under 3.\nRules (fixed before the run; one box.control per variable, the verdict on f66r):\n  holds z >= 3; K1 \"plant 1.0\" median z >= 3; K2 \"0 dealt\" z >= 3 in at most 0.1 of its replicates; power 1.0 x the\n  median excess of \"plant 1.0\".\n  A failed check: \"under resolution\" (not \"no\"); the strength from which the measure finds the plant = the smallest\n  k whose plant has z >= 3 in >= 0.8 of its replicates (descriptive).",
+  "show": [
+   "lines",
+   "signs",
+   "F",
+   "null mean",
+   "sd",
+   "excess",
+   "z",
+   "p",
+   "eta2"
+  ]
+ },
+ "script": "f66r_column_e.py",
+ "script sha256": "9b067d079b07199f3d10c77c7e039dd79d63ccdc3b998d84d9fb50420bb13b86",
+ "seed": 2631,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "238444fd5bc3d1abc2902a603dbb85590fe50a43b5af8b490a677e0cab749a48"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  number of i in the line by the sign of the column
+  RemoteFox (the column is the setting of the wheel): the binding is there: holds for e, holds for i.
+  Mine (the agent's, before the run; seen: the signs and the number of lines beside each, 287 words and 18 words of the
+    a family on f66r, nothing of e or i by line or by sign, no sigma): e on f66r under resolution: "plant 1.0" median
+    z under 3 (24 lines in 8 signs, a line's mean of ~9 words is noisy against a page effect of a fraction of an e per
+    word), found from about 3 x sigma; f66r z under 3 too. i on f66r under resolution (18 words of the family in ~14
+    lines). f49v (beside, more lines per sign): e found from about 2 x sigma, its z under 3.
+  Rules (fixed before the run; one box.control per variable, the verdict on f66r):
+    holds z >= 3; K1 "plant 1.0" median z >= 3; K2 "0 dealt" z >= 3 in at most 0.1 of its replicates; power 1.0 x the
+    median excess of "plant 1.0".
+    A failed check: "under resolution" (not "no"); the strength from which the measure finds the plant = the smallest
+    k whose plant has z >= 3 in >= 0.8 of its replicates (descriptive).
+changes of the tool after an earlier look (known before this run):
+  After the first run (26 Oct, 15:55 UTC; same rule, same seeds): no plant up to 4 x sigma was found in >= 0.8 of its
+    replicates (f66r e: 4 x sigma median z 3.1, 0.50 found; K1 failed, f66r z -0.41), so the strengths 6 and 8 x sigma
+    were added to say from which strength it finds the column. Nothing else changed; the verdict rule is the same.
+  30 Oct 2026 (battery, phase 3a): f49v, the language baseline and the hands of sigma from the battery's setting
+    (transcription; f66r stays his reading from paper, the truth for f66r; the written EVA form, so the alphabet profile
+    does not reach it); every row, its null and every plant from their own stream (box.control streams="row"; before,
+    one stream through the rows in their order); the languages in sorted order.
+
+==============================================================================================================
+THE COLUMNS (descriptive, no null)
+
+  f66r: 32 lines, 16 signs, 8 of them beside >= 2 lines
+    sign     lines  words  mean e  e excess  a fam.  mean i  i excess  loci
+    d            4     31    1.90     +0.13       2    2.00     +0.12  55 61 67 81
+    f            4     39    1.41     -0.17       1    2.00     +0.00  57 64 65 69
+    y            4     33    1.61     -0.18       2    2.00     +0.00  50 54 63 66
+    o            3     21    1.67     +0.14       4    2.00     +0.13  51 56 78
+    x            3     27    2.37     +0.15       1    2.00     +0.00  59 72 79
+    (sh)         2     19    1.16     -0.38       1    2.00     +0.24  53 62
+    s            2     19    1.63     +0.06       2    2.00     +0.24  52 68
+    t            2     20    1.70     -0.08       0       -         -  73 77
+    169          1     10    1.30     -0.72       0       -         -  58
+    172          1     10    1.80     +0.21       0       -         -  71
+    195          1      9    1.78     -0.01       2    2.00     +0.29  74
+    air          1      9    2.11     +0.45       0       -         -  60
+    c            1     11    2.00     -0.36       0       -         -  70
+    l            1     11    1.73     -0.12       0       -         -  75
+    p            1      9    1.44     -0.06       2    2.00     +0.24  80
+    r            1      9    1.78     +0.10       1    2.00     +0.24  76
+    e excess / i excess: the mean over the sign's lines of the line's mean excess over the key's mean in the language
+
+  f49v: 26 lines, 10 signs, 6 of them beside >= 2 lines
+    sign     lines  words  mean e  e excess  a fam.  mean i  i excess  loci
+    ?            6     36    2.28     +0.69       4    1.75     -0.10  12 22 28 30 36 42
+    y            5     29    1.79     +0.26       6    1.83     +0.03  8 24 38 46 52
+    e            4     25    1.64     +0.36       6    2.00     +0.18  10 26 40 48
+    o            3     12    1.92     +0.10       2    2.00     +0.17  4 20 34
+    k            2      9    2.56     +0.79       1    2.00     +0.12  14 50
+    p            2     10    2.70     +0.66       0       -         -  18 32
+    d            1      9    1.33     +0.36       3    1.67     -0.14  44
+    f            1      4    3.00     +0.27       0       -         -  2
+    r            1      4    2.75     +1.00       0       -         -  6
+    s            1      4    1.50     +0.38       1    2.00     +0.14  16
+    e excess / i excess: the mean over the sign's lines of the line's mean excess over the key's mean in the language
+
+==============================================================================================================
+THE SIZE OF THE PAGE EFFECT (sigma: sd of the true page means of the excess per word, hands 1 2 3 and beside)
+  e: hand 1 0.176 (112 pages)  hand 2 0.143 (46 pages)  hand 3 0.164 (31 pages)  hand 5 0.057 (7 pages)  -> sigma 0.164 per word (median of hands 1, 2, 3)
+  i: hand 1 0.038 (91 pages)  hand 2 0.155 (44 pages)  hand 3 0.149 (30 pages)  hand 5 0.127 (5 pages)  -> sigma 0.149 per word (median of hands 1, 2, 3)
+  controls e f66r done
+  controls e f49v done
+  controls i f66r done
+  controls i f49v done
+
+==============================================================================================================
+CONTROL TABLE (f66r_column_e e): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      lines                      signs                          F                  null mean                         sd                     excess                          z                          p                       eta2
+  0 dealt                         40     24.000 [24.000 24.000]        8.000 [8.000 8.000]      0.8521 [0.2646 5.526]        1.140 [1.093 1.177]     0.8040 [0.7172 0.9957]    -0.2865 [-0.9097 4.366]     -0.3528 [-1.084 5.326]     0.5580 [0.0030 0.9535]     0.2714 [0.1037 0.7074]
+  plant 0.5                       40     24.000 [24.000 24.000]        8.000 [8.000 8.000]       1.185 [0.0898 6.104]        1.150 [1.109 1.174]     0.8056 [0.7491 0.9069]      0.0299 [-1.062 4.971]      0.0415 [-1.327 6.057]      0.3868 [0.0020 1.000]     0.3400 [0.0378 0.7275]
+  plant 1.0                       40     24.000 [24.000 24.000]        8.000 [8.000 8.000]       1.320 [0.1116 5.013]        1.142 [1.108 1.184]     0.7955 [0.7073 0.9150]      0.1798 [-1.008 3.844]      0.2260 [-1.320 4.781]     0.3093 [0.0035 0.9965]     0.3660 [0.0465 0.6868]
+  plant 2.0                       40     24.000 [24.000 24.000]        8.000 [8.000 8.000]       2.570 [0.5439 5.745]        1.148 [1.114 1.206]      0.8100 [0.7354 1.053]      1.415 [-0.5768 4.599]      1.686 [-0.7395 5.006]     0.0625 [0.0055 0.7761]     0.5293 [0.1922 0.7154]
+  plant 3.0                       40     24.000 [24.000 24.000]        8.000 [8.000 8.000]       2.929 [0.5020 8.683]        1.145 [1.111 1.198]     0.8101 [0.7453 0.9127]      1.806 [-0.6247 7.530]      2.250 [-0.7944 9.183]     0.0375 [0.0005 0.8341]     0.5617 [0.1801 0.7916]
+  plant 4.0                       40     24.000 [24.000 24.000]        8.000 [8.000 8.000]      6.620 [0.9657 12.763]        1.143 [1.115 1.176]     0.8094 [0.7275 0.9025]     5.482 [-0.1748 11.633]     6.462 [-0.2122 14.307]     0.0020 [0.0005 0.4928]     0.7433 [0.2970 0.8481]
+  plant 6.0                       40     24.000 [24.000 24.000]        8.000 [8.000 8.000]       9.094 [1.385 24.753]        1.148 [1.112 1.189]     0.8178 [0.7448 0.9264]      7.971 [0.2600 23.579]      9.949 [0.3478 28.698]     0.0005 [0.0005 0.2609]     0.7991 [0.3774 0.9155]
+  plant 8.0                       40     24.000 [24.000 24.000]        8.000 [8.000 8.000]      12.431 [2.860 42.437]        1.146 [1.118 1.179]     0.8297 [0.7670 0.9337]      11.280 [1.726 41.303]      13.784 [2.164 49.001]     0.0005 [0.0005 0.0385]     0.8446 [0.5558 0.9489]
+  f49v 0 dealt                    40     22.000 [22.000 22.000]        6.000 [6.000 6.000]       1.105 [0.1509 5.558]        1.147 [1.110 1.189]      0.9029 [0.8309 1.056]     -0.0528 [-1.010 4.417]     -0.0571 [-1.087 4.816]     0.4005 [0.0040 0.9765]     0.2566 [0.0450 0.6346]
+  f49v plant 0.5                  40     22.000 [22.000 22.000]        6.000 [6.000 6.000]      0.9724 [0.0729 3.358]        1.138 [1.103 1.197]      0.8972 [0.8166 1.103]     -0.1525 [-1.084 2.232]     -0.1809 [-1.143 2.497]     0.4730 [0.0245 0.9970]     0.2330 [0.0223 0.5121]
+  f49v plant 1.0                  40     22.000 [22.000 22.000]        6.000 [6.000 6.000]       1.201 [0.1156 8.449]        1.144 [1.090 1.182]      0.9058 [0.8499 1.013]      0.0537 [-1.023 7.318]      0.0610 [-1.133 8.370]     0.3628 [0.0005 0.9885]     0.2729 [0.0349 0.7253]
+  f49v plant 2.0                  40     22.000 [22.000 22.000]        6.000 [6.000 6.000]       1.268 [0.3607 5.602]        1.142 [1.108 1.182]      0.8996 [0.8456 1.275]     0.1218 [-0.7790 4.439]     0.1366 [-0.8674 4.626]     0.3258 [0.0050 0.8751]     0.2837 [0.1013 0.6365]
+  f49v plant 3.0                  40     22.000 [22.000 22.000]        6.000 [6.000 6.000]       2.218 [0.6997 8.245]        1.149 [1.102 1.210]      0.9260 [0.8298 1.030]      1.083 [-0.4043 7.090]      1.196 [-0.4872 7.627]     0.1029 [0.0010 0.6377]     0.4094 [0.1794 0.7204]
+  f49v plant 4.0                  40     22.000 [22.000 22.000]        6.000 [6.000 6.000]      2.865 [0.3441 10.732]        1.148 [1.112 1.180]      0.9123 [0.8479 1.055]      1.705 [-0.7695 9.614]     1.805 [-0.8850 11.206]     0.0510 [0.0005 0.8751]     0.4723 [0.0971 0.7703]
+  f49v plant 6.0                  40     22.000 [22.000 22.000]        6.000 [6.000 6.000]      6.696 [0.6586 27.610]        1.145 [1.109 1.192]      0.9226 [0.8584 1.086]     5.578 [-0.4761 26.471]     5.962 [-0.5456 28.663]     0.0032 [0.0005 0.6677]     0.6762 [0.1707 0.8961]
+  f49v plant 8.0                  40     22.000 [22.000 22.000]        6.000 [6.000 6.000]       8.237 [2.448 33.455]        1.149 [1.095 1.183]      0.9111 [0.8343 1.150]       7.100 [1.313 32.361]       7.716 [1.432 36.832]     0.0010 [0.0005 0.0790]     0.7202 [0.4335 0.9127]
+  f66r                             1                     24.000                      8.000                     0.7970                      1.102                     0.7618                    -0.3048                    -0.4001                     0.5832                     0.2585
+  f66r all signs (beside)          1                     32.000                     16.000                     0.8472                      1.137                     0.6345                    -0.2897                    -0.4566                     0.6172                     0.4427
+  f66r rs (beside)                 1                     24.000                      8.000                     0.8193                      1.135                     0.8022                    -0.3160                    -0.3939                     0.5867                     0.2639
+  f49v (beside)                    1                     22.000                      6.000                      4.491                      1.132                     0.8637                      3.358                      3.888                     0.0090                     0.5839
+  f49v all signs (beside)          1                     26.000                     10.000                      3.178                      1.132                     0.7063                      2.047                      2.898                     0.0195                     0.6413
+  f49v rs (beside)                 1                     22.000                      6.000                      4.484                      1.137                     0.9285                      3.347                      3.604                     0.0115                     0.5836
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over plant 1.0 (median): median +0.226 of 40  -> FAIL
+  K2         z >= 3 over 0 dealt (at most 0.1): 1 of 40 satisfy it  -> pass
+
+POWER: the effect to see = 1.0 x the median excess of 'plant 1.0', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  f66r                 value -0.4001  power 0.00, effect seen at power 2.926 = 16.28 of the reference  -> weak (power 0.00 under 0.8)
+  VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
+  rule sha256 ddea009e6fc067d69e536c0c251cf1d361af099e69ea5b12b2eb45a330408b47, registered 2026-10-31T01:08:00Z; 646 rows, 48 s
+
+STRENGTH (descriptive: from which shift the measure finds the column, sigma = the page effect)
+  candidate              replicates  median z   z >= 3
+  0 dealt                        40     -0.35     0.03
+  plant 0.5                      40      0.04     0.03
+  plant 1.0                      40      0.23     0.05
+  plant 2.0                      40      1.69     0.20
+  plant 3.0                      40      2.25     0.38
+  plant 4.0                      40      6.46     0.78
+  plant 6.0                      40      9.95     0.90
+  plant 8.0                      40     13.78     0.95
+  f49v 0 dealt                   40     -0.06     0.05
+  f49v plant 0.5                 40     -0.18     0.00
+  f49v plant 1.0                 40      0.06     0.10
+  f49v plant 2.0                 40      0.14     0.12
+  f49v plant 3.0                 40      1.20     0.17
+  f49v plant 4.0                 40      1.81     0.30
+  f49v plant 6.0                 40      5.96     0.72
+  f49v plant 8.0                 40      7.72     0.93
+  plant: found (z >= 3 in >= 0.8 of the replicates) from 6.0 x sigma
+  f49v plant: found (z >= 3 in >= 0.8 of the replicates) from 8.0 x sigma
+
+DECISION e: under resolution (checks failed: K1)
+
+==============================================================================================================
+CONTROL TABLE (f66r_column_e i): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      lines                      signs                          F                  null mean                         sd                     excess                          z                          p                       eta2
+  0 dealt                         40        4.000 [4.000 4.000]        2.000 [2.000 2.000]     0.5865 [0.0004 11.921]       1.578 [1.072 11.848]      1.674 [0.5091 16.358]    -0.7326 [-11.844 7.856]    -0.6533 [-0.9310 1.419]      0.6797 [0.3138 1.000]     0.2266 [0.0002 0.8563]
+  plant 0.5                       40        4.000 [4.000 4.000]        2.000 [2.000 2.000]     0.6174 [0.0004 11.921]       1.864 [1.071 11.865]      2.119 [0.5096 16.363]    -0.4615 [-11.862 7.877]    -0.6631 [-0.9076 1.424]      0.6684 [0.3178 1.000]     0.2359 [0.0002 0.8563]
+  plant 1.0                       40        4.000 [4.000 4.000]        2.000 [2.000 2.000]     0.5505 [0.0002 11.921]       1.697 [1.101 11.816]      1.807 [0.5491 16.344]     -1.033 [-11.812 7.999]    -0.6364 [-0.9423 1.459]      0.6739 [0.3153 1.000]     0.2158 [0.0001 0.8563]
+  plant 2.0                       40        4.000 [4.000 4.000]        2.000 [2.000 2.000]     0.4859 [0.0005 11.921]       1.576 [1.102 12.124]      1.679 [0.5450 16.447]     -1.081 [-12.120 7.949]    -0.6440 [-0.9399 1.444]      0.6694 [0.3243 1.000]     0.1955 [0.0002 0.8563]
+  plant 3.0                       40        4.000 [4.000 4.000]        2.000 [2.000 2.000]      1.203 [0.0004 12.747]       1.734 [1.082 12.175]      1.818 [0.5434 16.463]    -0.1847 [-12.172 8.586]    -0.1640 [-0.9567 1.481]      0.6652 [0.3078 1.000]     0.3751 [0.0002 0.8644]
+  plant 4.0                       40        4.000 [4.000 4.000]        2.000 [2.000 2.000]      1.203 [0.0002 12.747]       1.479 [1.070 11.538]      1.355 [0.5116 16.250]    -0.1720 [-11.535 8.381]    -0.1513 [-0.9351 1.418]      0.6672 [0.3153 1.000]     0.3751 [0.0001 0.8644]
+  plant 6.0                       40        4.000 [4.000 4.000]        2.000 [2.000 2.000]      1.286 [0.0002 12.747]       1.745 [1.054 11.831]      1.917 [0.4975 16.351]    -0.1074 [-11.828 8.475]     -0.0933 [-1.104 1.439]      0.6639 [0.3173 1.000]     0.3914 [0.0001 0.8644]
+  plant 8.0                       40        4.000 [4.000 4.000]        2.000 [2.000 2.000]     0.5865 [0.0002 12.747]       1.776 [1.073 11.881]      1.921 [0.5148 16.370]     -1.052 [-11.878 8.368]     -0.6539 [-1.112 1.447]      0.6714 [0.3223 1.000]     0.2266 [0.0001 0.8644]
+  f49v 0 dealt                    40     13.000 [13.000 13.000]        4.000 [4.000 4.000]      0.7966 [0.1107 7.303]        1.322 [1.062 3.389]      2.104 [0.7060 20.626]     -0.4923 [-2.479 5.869]     -0.1838 [-1.151 1.534]     0.5450 [0.0125 0.9745]     0.2098 [0.0356 0.7088]
+  f49v plant 0.5                  40     13.000 [13.000 13.000]        4.000 [4.000 4.000]      0.6505 [0.1840 2.904]        1.304 [1.117 3.241]      1.807 [0.6991 19.232]     -0.6544 [-2.375 1.765]    -0.3278 [-0.8539 2.427]     0.6369 [0.0300 0.9850]     0.1782 [0.0578 0.4918]
+  f49v plant 1.0                  40     13.000 [13.000 13.000]        4.000 [4.000 4.000]      0.8024 [0.0653 4.118]        1.291 [1.124 3.227]      1.758 [0.7219 20.016]     -0.4513 [-2.820 2.711]     -0.2137 [-1.185 1.568]     0.5507 [0.0305 0.9880]     0.2110 [0.0213 0.5785]
+  f49v plant 2.0                  40     13.000 [13.000 13.000]        4.000 [4.000 4.000]       1.246 [0.2892 4.216]        1.285 [1.113 2.593]      1.800 [0.8784 21.452]     -0.1123 [-2.079 2.804]    -0.0803 [-0.5812 1.431]     0.3471 [0.0465 0.8956]     0.2934 [0.0879 0.5843]
+  f49v plant 3.0                  40     13.000 [13.000 13.000]        4.000 [4.000 4.000]      1.990 [0.0361 47.604]        1.294 [1.081 2.989]      1.502 [0.6974 18.222]     0.6390 [-2.730 45.845]      0.3766 [-1.256 7.472]     0.1427 [0.0020 0.9870]     0.3988 [0.0119 0.9407]
+  f49v plant 4.0                  40     13.000 [13.000 13.000]        4.000 [4.000 4.000]       1.894 [0.1256 7.103]        1.282 [1.127 2.219]      1.425 [0.7592 15.774]      0.5935 [-1.216 5.834]     0.2904 [-0.7632 4.283]     0.1884 [0.0050 0.9440]     0.3870 [0.0402 0.7031]
+  f49v plant 6.0                  40     13.000 [13.000 13.000]        4.000 [4.000 4.000]      5.996 [0.7152 28.242]        1.315 [1.217 1.478]        1.574 [1.067 6.220]     4.698 [-0.6679 26.989]     2.928 [-0.3064 19.897]     0.0157 [0.0005 0.5807]     0.6664 [0.1925 0.9040]
+  f49v plant 8.0                  40     13.000 [13.000 13.000]        4.000 [4.000 4.000]      4.621 [0.4101 29.299]        1.309 [1.222 2.137]       1.625 [1.185 15.832]     3.164 [-0.9676 27.969]     1.734 [-0.5309 17.233]     0.0380 [0.0005 0.7601]     0.6063 [0.1202 0.9071]
+  f66r                             1                      4.000                      2.000                     0.0035                     11.900                     16.374                    -11.897                    -0.7266                      1.000                     0.0017
+  f66r all signs (beside)          1                     12.000                     10.000                     0.6764                        410                       2347                       -410                    -0.1745                     0.6442                     0.7527
+  f49v (beside)                    1                     13.000                      4.000                      1.218                      1.745                      5.997                    -0.5271                    -0.0879                     0.3013                     0.2887
+  f49v all signs (beside)          1                     16.000                      7.000                     0.8154                      1.675                      3.933                    -0.8596                    -0.2185                     0.5407                     0.3522
+
+CHECKS (fixed in the registration)
+  K1         z >= 3 over plant 1.0 (median): median -0.6364 of 40  -> FAIL
+  K2         z >= 3 over 0 dealt (at most 0.1): 0 of 40 satisfy it  -> pass
+
+POWER: the effect to see = 1.0 x the median excess of 'plant 1.0', at power 0.8, against each unit's null sd (sd)
+
+VERDICT (rule: z >= 3 per unit)
+  f66r                 value -0.7266  power 0.00, effect seen at power 62.9 = 60.89 of the reference  -> weak (power 0.00 under 0.8)
+  VERDICT: control failed (checks failed: K1; the units' words are not a verdict)
+  rule sha256 07f029a901b00a1ed15affefafbf8c76b1f8858d39271fd68e7789be5cc88179, registered 2026-10-31T01:08:00Z; 644 rows, 48 s
+
+STRENGTH (descriptive: from which shift the measure finds the column, sigma = the page effect)
+  candidate              replicates  median z   z >= 3
+  0 dealt                        40     -0.65     0.00
+  plant 0.5                      40     -0.66     0.00
+  plant 1.0                      40     -0.64     0.00
+  plant 2.0                      40     -0.64     0.00
+  plant 3.0                      40     -0.16     0.00
+  plant 4.0                      40     -0.15     0.00
+  plant 6.0                      40     -0.09     0.00
+  plant 8.0                      40     -0.65     0.00
+  f49v 0 dealt                   40     -0.18     0.00
+  f49v plant 0.5                 40     -0.33     0.00
+  f49v plant 1.0                 40     -0.21     0.00
+  f49v plant 2.0                 40     -0.08     0.00
+  f49v plant 3.0                 40      0.38     0.15
+  f49v plant 4.0                 40      0.29     0.03
+  f49v plant 6.0                 40      2.93     0.47
+  f49v plant 8.0                 40      1.73     0.40
+  plant: found (z >= 3 in >= 0.8 of the replicates) from none up to 8.0 x sigma
+  f49v plant: found (z >= 3 in >= 0.8 of the replicates) from none up to 8.0 x sigma
+
+DECISION i: under resolution (checks failed: K1)

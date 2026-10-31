@@ -1,0 +1,86 @@
+battery: wheel_coverage_bound, transcription remotefox, alphabet canon (sha256 61acb5910ca0), started 2026-10-31 00:27:53 UTC
+Upper bound of how much of the manuscript the wheel of f57v can write at all.
+
+Question   I140 says the best brute-force programs write 0.11 to 0.18 of the manuscript's pieces at one turn. Is that
+           the turn model (one turn per page or word, one emit per program), or the wheel's inventory itself? Here
+           every freedom is granted: any item, any turn, any contiguous substring of an item's text, chosen anew for
+           every piece. What is left uncovered no program of the wheel can write; what is covered is only a ceiling.
+Measure    share of units covered (a word takes the reading of the canon that leaves the fewest units uncovered, then
+           the fewest pieces), share of words written whole, pieces per written word, the uncovered units by count.
+           Inventories: single-sign items of ring 4 / of any ring, the row of 17, whole items, substrings of items up
+           to length 1 / 2 / 3 / any, substrings per ring.
+Null       two kinds, 20 draws each: 'dealt' = the items' units dealt anew over items of the same lengths (breaks the
+           word shape of the items, so it only shows that the items are words of the book, I88); 'book words' = every
+           item replaced by a random word of hands 1 to 3 of the same length in units (keeps the shape, loses the
+           wheel's own words): the fair null for "does the wheel carry the text's longer pieces".
+Check      of the measure, not of the wheel: the wheel's own text (rings 1 and 3) under whole items must be 100 %;
+           hand 2 with the units of every word shuffled must need more pieces than hand 2 as written.
+Caveat     a ceiling: the unit level is covered by any inventory that holds the alphabet; what it tells is where the
+           11 to 18 % of I140 come from (the turn and emit model of the programs), not that the wheel writes the text.
+Text       the five pages f66r, f49v, f58r, f85r1, f85r2 and hands 1, 2, 3 of the paragraphs (layer noise) through
+           box.sources set by --transcription and --alphabet (his reading where he read the page and the canon by
+           default; the battery passes its own), every word the units of its main spelling with every reading of a
+           unit as an alternative; k and t apart, p and f apart, no rs hook. Up to 29 Oct through corpus.py with sh
+           in nine readings.
+Changes    30 Oct 2026 (battery, phase 3a): every null (kind, cap, text) and the shuffled hand 2 from their own stream
+           (box.control.streams); before, one stream through them in their order.
+Run from data/: PYTHONPATH=../scripts python ../scripts/analysis/kolo/wheel_coverage_bound.py > wheel_coverage_bound_run.txt
+
+text: transcription remotefox, alphabet canon (sha256 61acb5910ca0)
+box.sources: remotefox/cteni/f49v.txt 70e02a5e81e4 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f58r.txt not filled yet (= ZL)), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r1.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+==============================================================================================================
+A  coverage by inventory (share of units the wheel can write; words written whole; pieces per whole word)
+inventory                     pieces              five pages                  hand 1                  hand 2                  hand 3  hand 2, units shuffled in words
+ring 4 single signs               17      90.8%  63.5%  4.65      93.5%  75.6%  4.21      90.5%  63.8%  4.39      89.2%  59.4%  4.46      90.5%  63.8%  4.39
+single signs, any ring            20      92.2%  67.9%  4.74      94.7%  79.1%  4.27      91.5%  67.0%  4.46      90.7%  63.2%  4.54      91.5%  67.0%  4.46
+row of 17 (ring 2)                17      85.5%  44.3%  5.36      88.4%  56.8%  4.65      86.1%  49.3%  4.94      84.3%  42.8%  5.13      82.9%  37.6%  4.48
+whole items                       73      94.3%  75.3%  3.90      95.2%  81.3%  3.62      92.8%  71.0%  3.72      91.8%  67.1%  3.87      91.8%  68.0%  4.27
+substrings, <= 1                  25      98.9%  95.1%  4.73      98.3%  93.9%  4.37      98.1%  92.1%  4.56      97.4%  88.9%  4.60      98.1%  92.1%  4.56
+substrings, <= 2                  86      98.9%  95.1%  2.74      98.3%  93.9%  2.52      98.1%  92.1%  2.62      97.4%  88.9%  2.70      98.1%  92.1%  3.12
+substrings, <= 3                 156      98.9%  95.1%  2.24      98.3%  93.9%  2.08      98.1%  92.1%  2.12      97.4%  88.9%  2.17      98.1%  92.1%  2.88
+substrings, any                  271      98.9%  95.1%  2.02      98.3%  93.9%  1.82      98.1%  92.1%  1.92      97.4%  88.9%  1.96      98.1%  92.1%  2.81
+substrings, ring 1               183      98.9%  95.1%  2.30      98.3%  93.9%  2.26      98.1%  92.1%  2.08      97.4%  88.9%  2.16      98.1%  92.1%  2.96
+substrings, ring 2                18      85.5%  44.3%  5.36      88.4%  56.8%  4.65      86.1%  49.3%  4.94      84.3%  42.8%  5.13      82.9%  37.6%  4.48
+substrings, ring 3               110      93.9%  74.6%  2.31      94.1%  78.0%  1.94      92.2%  69.3%  2.23      91.4%  67.0%  2.19      92.2%  69.3%  2.81
+substrings, ring 4                66      94.1%  75.3%  2.69      94.4%  78.9%  2.51      92.3%  69.4%  2.56      91.5%  67.3%  2.61      92.3%  69.4%  3.31
+  cell: units covered, words whole, pieces per whole word
+
+==============================================================================================================
+B  what the wheel cannot write (units left uncovered under substrings of any length, any ring)
+five pages: 65 of 5775 units uncovered (1.1%), 52 of them a-family variants (with the a family one sign 0.2% uncovered); air 32, ain 14, i 9, n 4, an 3, aiiin 3
+hand 1: 770 of 44311 units uncovered (1.7%), 397 of them a-family variants (with the a family one sign 0.8% uncovered); ain 228, i 226, n 147, air 85, an 60, aiiin 24
+hand 2: 898 of 47841 units uncovered (1.9%), 757 of them a-family variants (with the a family one sign 0.3% uncovered); ain 594, air 103, i 88, n 53, aiiin 45, an 15
+hand 3: 1349 of 51998 units uncovered (2.6%), 1124 of them a-family variants (with the a family one sign 0.4% uncovered); ain 773, air 281, i 167, n 58, aiiin 41, an 28, aiiir 1
+
+   words of hand 2 written whole only as single units (no substring of length >= 2 used), share of whole words:
+   five pages: 9.0% of whole words use only single-unit pieces; mean longest piece 3.06 units
+   hand 1: 8.2% of whole words use only single-unit pieces; mean longest piece 3.12 units
+   hand 2: 8.6% of whole words use only single-unit pieces; mean longest piece 3.07 units
+   hand 3: 12.3% of whole words use only single-unit pieces; mean longest piece 3.09 units
+
+==============================================================================================================
+C  nulls, 20 draws each: 'dealt' = the items' units dealt anew over items of the same lengths (breaks the word shape of the items);
+   'book words' = every item replaced by a random word of hands 1 to 3 of the same length in units (keeps the shape, loses the wheel's own words)
+   substrings, <= 2   five pages   dealt       pieces per word  2.74 vs null  3.09 +- 0.08 (z -4.3); longest piece  1.91 vs null  1.80 +- 0.03 (z +3.8)
+   substrings, <= 2   five pages   book words  pieces per word  2.74 vs null  2.75 +- 0.04 (z -0.4); longest piece  1.91 vs null  1.88 +- 0.01 (z +2.8)
+   substrings, <= 2   hand 2       dealt       pieces per word  2.62 vs null  2.96 +- 0.09 (z -3.6); longest piece  1.91 vs null  1.82 +- 0.04 (z +2.2)
+   substrings, <= 2   hand 2       book words  pieces per word  2.62 vs null  2.60 +- 0.04 (z +0.7); longest piece  1.91 vs null  1.89 +- 0.01 (z +1.9)
+   substrings, <= 3   five pages   dealt       pieces per word  2.24 vs null  2.80 +- 0.13 (z -4.4); longest piece  2.54 vs null  2.12 +- 0.11 (z +3.7)
+   substrings, <= 3   five pages   book words  pieces per word  2.24 vs null  2.28 +- 0.05 (z -0.8); longest piece  2.54 vs null  2.48 +- 0.03 (z +2.2)
+   substrings, <= 3   hand 2       dealt       pieces per word  2.12 vs null  2.75 +- 0.12 (z -5.3); longest piece  2.55 vs null  2.07 +- 0.12 (z +4.1)
+   substrings, <= 3   hand 2       book words  pieces per word  2.12 vs null  2.10 +- 0.03 (z +0.7); longest piece  2.55 vs null  2.53 +- 0.02 (z +1.5)
+   substrings, any    five pages   dealt       pieces per word  2.02 vs null  2.83 +- 0.12 (z -6.8); longest piece  3.06 vs null  2.12 +- 0.13 (z +7.0)
+   substrings, any    five pages   book words  pieces per word  2.02 vs null  1.98 +- 0.04 (z +1.1); longest piece  3.06 vs null  3.11 +- 0.05 (z -1.1)
+   substrings, any    hand 2       dealt       pieces per word  1.92 vs null  2.73 +- 0.13 (z -6.2); longest piece  3.07 vs null  2.11 +- 0.15 (z +6.5)
+   substrings, any    hand 2       book words  pieces per word  1.92 vs null  1.79 +- 0.05 (z +2.6); longest piece  3.07 vs null  3.25 +- 0.09 (z -1.9)
+
+==============================================================================================================
+D  check of the measure: hand 2 as written against hand 2 with the units of every word shuffled
+   substrings, <= 2   whole words  92.1% vs shuffled  92.1%; pieces per word  2.62 vs  3.12; longest piece  1.91 vs  1.78
+   substrings, <= 3   whole words  92.1% vs shuffled  92.1%; pieces per word  2.12 vs  2.88; longest piece  2.55 vs  2.13
+   substrings, any    whole words  92.1% vs shuffled  92.1%; pieces per word  1.92 vs  2.81; longest piece  3.07 vs  2.25
+   whole items        whole words  71.0% vs shuffled  68.0%; pieces per word  3.72 vs  4.27; longest piece  1.69 vs  1.18
+
+==============================================================================================================
+E  the wheel's own text (rings 1 and 3 as words) under whole items: must be 100 %
+   units 100.0%, whole words 100.0%

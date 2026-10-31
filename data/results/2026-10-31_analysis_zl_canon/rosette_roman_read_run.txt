@@ -1,0 +1,732 @@
+battery: rosette_roman_read, transcription zl, alphabet canon (sha256 61acb5910ca0), started 2026-10-31 00:58:59 UTC
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+strict machine (tolerance 0, row element first); labels 163, the wheel cuts 145
+ddssshx (fRos.14) is a Roman numeral under 2 settings (sigma, step, alphabet): sigma 6 step none origin e ccw = ccsssu; sigma 59 step +quarter origin e ccw = ccccsu
+
+== sigma 6 step none alphabet origin e ccw (ddss{sh}x = ccsssu)
+  left column and the clock first, then the map by ZL group; a label -> its plaintexts (count, the first ones)
+  -- column/clock
+    ofain          (fRos.3): the wheel does not cut it
+    ain            (fRos.3): the wheel does not cut it
+    ych            (fRos.4):    1 readings: hgg
+    ?ais           (fRos.4): the wheel does not cut it
+    ydekam         (fRos.5):    1 readings: hcgtus
+    darshedy       (fRos.6):   15 readings: cubcgch cubsgch cumcgch cumsgch cccgch ccsgch cfcgch cfsgch fcgch fsgch cubgggch cumgggch ...
+    otochedy       (fRos.7):    1 readings: enegggch
+    sy             (fRos.7):    5 readings: bh sh nh lh fh
+    doy            (fRos.8):    7 readings: ceh cuh beggceh seggceh neggceh leggceh feggceh
+    olal           (fRos.8):    1 readings: edud
+    dchor          (fRos.9):    2 readings: cggeb cggem
+    orasy          (fRos.9):   15 readings: ebubh ebush ebunh ebulh ebufh emubh emush emunh emulh emufh emumh ebch ...
+    sairodam       (fRos.10): the wheel does not cut it
+    opashefchdy    (fRos.112):    2 readings: erucgrggch erusgrggch
+    sar            (fRos.113):   21 readings: bub bum sub sum nub num lub lum fub fum bc bf ...
+    odaiin         (fRos.113):    4 readings: ecc ecf el ef
+    or             (fRos.113):    2 readings: eb em
+    o              (fRos.114):    1 readings: e
+    dar            (fRos.114):    5 readings: cub cum cc cf f
+    aiind          (fRos.114):    2 readings: cc fc
+    oteoly         (fRos.115):    1 readings: engedh
+  -- group 1
+    saeeasa?       (fRos.1):    5 readings: buggubu suggusu nuggunu luggulu fuggufu
+    okchdarar      (fRos.11):   16 readings: etggcubub etggcumum etggcubc etggcubf etggcumc etggcumf etggccub etggccum etggcfub etggcfum etggccc etggcff ...
+    orarol         (fRos.17):    6 readings: ebubed emumed ebced ebfed emced emfed
+  -- group 2
+    soiindy        (fRos.12): the wheel does not cut it
+    ytedar         (fRos.13):    5 readings: hngcub hngcum hngcc hngcf hngf
+    ddssshx        (fRos.14):   10 readings: ccbbcu ccbbsu ccsscu ccsssu ccnncu ccnnsu ccllcu ccllsu ccffcu ccffsu
+    daldar         (fRos.15):   15 readings: cudcub cudcum cudcc cudcf cudf ocub ocum lcub lcum occ ocf lcc ...
+    ofardy         (fRos.16):    4 readings: erubch erumch ercch erfch
+    otedal         (fRos.48):    3 readings: engcud engo engl
+    opaiin         (fRos.49):    3 readings: erc erf s
+    o              (fRos.49):    1 readings: e
+    otchdy         (fRos.50):    1 readings: enggch
+    okchy          (fRos.51):    2 readings: etggh i
+    chkeedy        (fRos.52):    1 readings: ggtggch
+    opairar        (fRos.53): the wheel does not cut it
+    odee?y         (fRos.54):    1 readings: ecggh
+    okody          (fRos.55):    1 readings: etech
+  -- group 3
+    depcheky       (fRos.56):    1 readings: cgrgggth
+    otch           (fRos.57):    1 readings: engg
+    osy            (fRos.58):    5 readings: ebh esh enh elh efh
+    odl            (fRos.59):    1 readings: ecd
+    d              (fRos.60):    1 readings: c
+    dy             (fRos.60):    1 readings: ch
+    oteey          (fRos.61):    1 readings: enggh
+    okaramal       (fRos.95):    4 readings: etubusud etumusud etcusud etfusud
+    opchdy         (fRos.96):    1 readings: erggch
+    ofdoram        (fRos.97):    2 readings: ercebus ercemus
+    oda            (fRos.98):    1 readings: ecu
+    ofchdar        (fRos.99):    5 readings: erggcub erggcum erggcc erggcf erggf
+    otedam         (fRos.100):    1 readings: engcus
+    lokedshs       (fRos.101):   10 readings: detgccb detgccs detgccn detgccl detgccf detgcsb detgcss detgcsn detgcsl detgcsf
+    otodar         (fRos.102):    5 readings: enecub enecum enecc enecf enef
+    otedaiin       (fRos.103):    4 readings: engcc engcf engl engf
+    okedy          (fRos.104):    1 readings: etgch
+    xoltedy        (fRos.105):    1 readings: uedngch
+    opchdam        (fRos.106):    1 readings: erggcus
+    otedy          (fRos.107):    1 readings: engch
+    oporam         (fRos.107):    2 readings: erebus eremus
+    otchdy         (fRos.108):    1 readings: enggch
+    otody          (fRos.109):    1 readings: enech
+    chdain         (fRos.110): the wheel does not cut it
+    otedy          (fRos.111):    1 readings: engch
+    ofodady        (fRos.116):    1 readings: erecuch
+    opdady         (fRos.117):    1 readings: ercuch
+    otodey         (fRos.118):    1 readings: enecgh
+    otodedy        (fRos.119):    1 readings: enecgch
+  -- group 4
+    daldal         (fRos.18):    7 readings: cudcud cudo cudl ocud lcud oo ll
+    daraldy        (fRos.19):    5 readings: cubudch cumudch ccudch cfudch fudch
+    oko            (fRos.21):    1 readings: ete
+    daiiny         (fRos.22):    4 readings: cch cfh lh fh
+    docfhhy        (fRos.23): the wheel does not cut it
+    okedy          (fRos.24):    1 readings: etgch
+    okary          (fRos.25):    4 readings: etubh etumh etch etfh
+    opain          (fRos.26): the wheel does not cut it
+    opar           (fRos.27):    4 readings: erub erum erc erf
+    adairy         (fRos.28): the wheel does not cut it
+    dxar           (fRos.29):    4 readings: cuub cuum cuc cuf
+    okory          (fRos.30):    2 readings: etebh etemh
+    opokchosody    (fRos.31): the wheel does not cut it
+  -- group 5
+    oteedy         (fRos.63):    1 readings: enggch
+    opy            (fRos.64):    1 readings: erh
+    odal           (fRos.65):    3 readings: ecud eo el
+    shdy           (fRos.66):    2 readings: cch sch
+    opchees        (fRos.67):    5 readings: erggggb erggggs erggggn erggggl erggggf
+    opar           (fRos.68):    4 readings: erub erum erc erf
+    daral          (fRos.69):    5 readings: cubud cumud ccud cfud fud
+    otdodar        (fRos.70):    5 readings: encecub encecum encecc encecf encef
+    oedy           (fRos.70):    1 readings: egch
+    soshxor        (fRos.71):   20 readings: becueb becuem besueb besuem secueb secuem sesueb sesuem necueb necuem nesueb nesuem ...
+    arar           (fRos.71):   12 readings: ubub umum ubc ubf umc umf cub cum fub fum cc ff
+    otedain        (fRos.72): the wheel does not cut it
+    otedy          (fRos.72):    1 readings: engch
+    ytedar         (fRos.73):    5 readings: hngcub hngcum hngcc hngcf hngf
+    ary            (fRos.73):    4 readings: ubh umh ch fh
+    opchedaiin     (fRos.74):    4 readings: ergggcc ergggcf ergggl ergggf
+    ols            (fRos.75):    5 readings: edb eds edn edl edf
+    ypal           (fRos.76):    1 readings: hrud
+    opydsh         (fRos.77):    2 readings: erhcc erhcs
+    rshy           (fRos.78):    4 readings: bch bsh mch msh
+    olz            (fRos.79): the wheel does not cut it
+    dtedg          (fRos.80):    1 readings: cngcs
+    opy            (fRos.81):    1 readings: erh
+    ofdaj          (fRos.82):    1 readings: ercuc
+    ddary          (fRos.83):    5 readings: ccubh ccumh ccch ccfh cfh
+    otody          (fRos.84):    1 readings: enech
+    dairdy         (fRos.85): the wheel does not cut it
+    rody           (fRos.86):    2 readings: bech mech
+  -- group 6
+    opchdain       (fRos.120): the wheel does not cut it
+    otdar          (fRos.121):    5 readings: encub encum encc encf enf
+    shed           (fRos.121):    2 readings: cgc sgc
+    ofaraiin       (fRos.123):    8 readings: erubc erubf erumc erumf ercc ercf erfc erff
+    okolar         (fRos.124):    4 readings: etedub etedum etedc etedf
+    okchdy         (fRos.125):    1 readings: etggch
+    ykedy          (fRos.126):    1 readings: htgch
+    oteedy         (fRos.127):    1 readings: enggch
+    otosaiin       (fRos.128):   11 readings: enebc enebf enesc enesf enenc enenf enelc enelf enefc eneff enef
+    otchdam        (fRos.129):    1 readings: enggcus
+    otedy          (fRos.130):    1 readings: engch
+    okar           (fRos.131):    4 readings: etub etum etc etf
+    lashalg        (fRos.132):    2 readings: ducuds dusuds
+  -- group 7
+    adashgasain    (fRos.32): the wheel does not cut it
+    cfair          (fRos.33): the wheel does not cut it
+    o?olc?hy       (fRos.33):    1 readings: eedggh
+    okody          (fRos.34):    1 readings: etech
+    opoor          (fRos.37):    2 readings: ereeb ereem
+    daly           (fRos.37):    3 readings: cudh oh lh
+    okas           (fRos.38):    5 readings: etub etus etun etul etuf
+    oedady         (fRos.38):    1 readings: egcuch
+    osal           (fRos.41):    5 readings: ebud esud enud elud efud
+    cpeey          (fRos.42):    1 readings: grggh
+    okor           (fRos.43):    2 readings: eteb etem
+    sarchcphdy     (fRos.44):   21 readings: bubgggrgch bumgggrgch subgggrgch sumgggrgch nubgggrgch numgggrgch lubgggrgch lumgggrgch fubgggrgch fumgggrgch bcgggrgch bfgggrgch ...
+    otchdy         (fRos.45):    1 readings: enggch
+    otoldy         (fRos.45):    1 readings: enedch
+    ofchedaiin     (fRos.46):    4 readings: ergggcc ergggcf ergggl ergggf
+  -- group 8
+    ofary          (fRos.88):    4 readings: erubh erumh erch erfh
+    okady          (fRos.89):    1 readings: etuch
+    okchdy         (fRos.90):    1 readings: etggch
+    kary           (fRos.90):    4 readings: tubh tumh tch tfh
+    oraiin         (fRos.91):    4 readings: ebc ebf emc emf
+    eey            (fRos.91):    1 readings: ggh
+  -- group 9
+    opodchdal      (fRos.92):    3 readings: erecggcud erecggo erecggl
+    darchdy        (fRos.93):    5 readings: cubggch cumggch ccggch cfggch fggch
+    o?alda         (fRos.134):    1 readings: eudcu
+    osaram         (fRos.135):   21 readings: ebubus ebumus esubus esumus enubus enumus elubus elumus efubus efumus ebcus ebfus ...
+    oparodam       (fRos.136):    4 readings: erubecus erumecus ercecus erfecus
+  -- group ?
+    oky            (fRos.147):    1 readings: eth
+    roo            (fRos.148):    2 readings: bee mee
+    ardas          (fRos.150):   20 readings: ubcub ubcus ubcun ubcul ubcuf umcub umcus umcun umcul umcuf ccub ccus ...
+    l              (fRos.151):    1 readings: d
+    chdy           (fRos.151):    1 readings: ggch
+    shckhdy        (fRos.153):    2 readings: cgtgch sgtgch
+    tshda          (fRos.154):    2 readings: nccu nscu
+    opchdy         (fRos.156):    1 readings: erggch
+    qokal          (fRos.157): the wheel does not cut it
+    opchsy         (fRos.159):    5 readings: erggbh erggsh erggnh ergglh erggfh
+    che?ky         (fRos.160):    1 readings: gggth
+  -- group I
+    dor            (fRos.146):    2 readings: ceb cem
+  -- group II
+    otol           (fRos.149):    1 readings: ened
+  -- group III
+    oparod         (fRos.152):    4 readings: erubec erumec ercec erfec
+  -- group IV
+    opchd          (fRos.155):    1 readings: erggc
+  -- group V
+    shet?          (fRos.158):    2 readings: cgn sgn
+
+== sigma 59 step +quarter alphabet origin e ccw (ddss{sh}x = ccccsu)
+  left column and the clock first, then the map by ZL group; a label -> its plaintexts (count, the first ones)
+  -- column/clock
+    ofain          (fRos.3): the wheel does not cut it
+    ain            (fRos.3): the wheel does not cut it
+    ych            (fRos.4):    1 readings: hgg
+    ?ais           (fRos.4): the wheel does not cut it
+    ydekam         (fRos.5):    1 readings: hcgtus
+    darshedy       (fRos.6):   15 readings: cubcgch cubfgch cumcgch cumfgch cecgch ceagch cfcgch cfagch gcgch gugch cubgggch cumgggch ...
+    otochedy       (fRos.7):    1 readings: enegggch
+    sy             (fRos.7):    4 readings: dh uh nh fh
+    doy            (fRos.8):    6 readings: ceh cuh deggceh ueggceh neggceh feggceh
+    olal           (fRos.8):    1 readings: edud
+    dchor          (fRos.9):    2 readings: cggeb cggem
+    orasy          (fRos.9):   12 readings: ebuch ebubh ebuuh ebunh ebumh emuch emubh emuuh emunh emumh ebfh emfh
+    sairodam       (fRos.10): the wheel does not cut it
+    opashefchdy    (fRos.112):    2 readings: erucgrggch erufgrggch
+    sar            (fRos.113):   17 readings: dub dum uub uum nub num fub fum de df ue uf ...
+    odaiin         (fRos.113):    3 readings: ecg en ei
+    or             (fRos.113):    2 readings: eb em
+    o              (fRos.114):    1 readings: e
+    dar            (fRos.114):    5 readings: cub cum ce cf g
+    aiind          (fRos.114):    2 readings: hc fc
+    oteoly         (fRos.115):    1 readings: engedh
+  -- group 1
+    saeeasa?       (fRos.1):    4 readings: duggueu uuggufu nuggunu fugguuu
+    okchdarar      (fRos.11):   16 readings: etggcubub etggcumum etggcubc etggcubf etggcumc etggcumf etggceub etggceum etggcfub etggcfum etggcef etggcff ...
+    orarol         (fRos.17):    4 readings: ebubed emumed ebfed emfed
+  -- group 2
+    soiindy        (fRos.12): the wheel does not cut it
+    ytedar         (fRos.13):    5 readings: hngcub hngcum hngce hngcf hngf
+    ddssshx        (fRos.14):   10 readings: cccccu ccccsu ccrucu ccrusu ccnncu ccnnsu ccnmcu ccnmsu ccfbcu ccfbsu
+    daldar         (fRos.15):   13 readings: cudcub cudcum cudce cudcf cudf ocub ocum mcub mcum ocf mcf oh ...
+    ofardy         (fRos.16):    3 readings: erubch erumch erfch
+    otedal         (fRos.48):    3 readings: engcud engo engn
+    opaiin         (fRos.49):    2 readings: erg s
+    o              (fRos.49):    1 readings: e
+    otchdy         (fRos.50):    1 readings: enggch
+    okchy          (fRos.51):    2 readings: etggh i
+    chkeedy        (fRos.52):    1 readings: ggtggch
+    opairar        (fRos.53): the wheel does not cut it
+    odee?y         (fRos.54):    1 readings: ecggh
+    okody          (fRos.55):    1 readings: etech
+  -- group 3
+    depcheky       (fRos.56):    1 readings: cgrgggth
+    otch           (fRos.57):    1 readings: engg
+    osy            (fRos.58):    4 readings: eeh euh enh efh
+    odl            (fRos.59):    1 readings: ecd
+    d              (fRos.60):    1 readings: c
+    dy             (fRos.60):    1 readings: ch
+    oteey          (fRos.61):    1 readings: enggh
+    okaramal       (fRos.95):    3 readings: etubusud etumusud etfusud
+    opchdy         (fRos.96):    1 readings: erggch
+    ofdoram        (fRos.97):    2 readings: ercebus ercemus
+    oda            (fRos.98):    1 readings: ecu
+    ofchdar        (fRos.99):    5 readings: erggcub erggcum erggce erggcf erggg
+    otedam         (fRos.100):    1 readings: engcus
+    lokedshs       (fRos.101):    8 readings: detgccc detgccr detgccn detgccf detgcuc detgcur detgcun detgcuf
+    otodar         (fRos.102):    5 readings: enecub enecum enece enecf enef
+    otedaiin       (fRos.103):    4 readings: engch engcf engr engi
+    okedy          (fRos.104):    1 readings: etgch
+    xoltedy        (fRos.105):    1 readings: uedngch
+    opchdam        (fRos.106):    1 readings: erggcus
+    otedy          (fRos.107):    1 readings: engch
+    oporam         (fRos.107):    2 readings: erebus eremus
+    otchdy         (fRos.108):    1 readings: enggch
+    otody          (fRos.109):    1 readings: enech
+    chdain         (fRos.110): the wheel does not cut it
+    otedy          (fRos.111):    1 readings: engch
+    ofodady        (fRos.116):    1 readings: erecuch
+    opdady         (fRos.117):    1 readings: ercuch
+    otodey         (fRos.118):    1 readings: enecgh
+    otodedy        (fRos.119):    1 readings: enecgch
+  -- group 4
+    daldal         (fRos.18):    7 readings: cudcud cudo cudn ocud mcud oo mn
+    daraldy        (fRos.19):    5 readings: cubudch cumudch ceudch cfudch gudch
+    oko            (fRos.21):    1 readings: ete
+    daiiny         (fRos.22):    3 readings: cfh gh fh
+    docfhhy        (fRos.23): the wheel does not cut it
+    okedy          (fRos.24):    1 readings: etgch
+    okary          (fRos.25):    3 readings: etubh etumh etfh
+    opain          (fRos.26): the wheel does not cut it
+    opar           (fRos.27):    3 readings: erub erum erf
+    adairy         (fRos.28): the wheel does not cut it
+    dxar           (fRos.29):    3 readings: cuub cuum cuf
+    okory          (fRos.30):    2 readings: etebh etemh
+    opokchosody    (fRos.31): the wheel does not cut it
+  -- group 5
+    oteedy         (fRos.63):    1 readings: enggch
+    opy            (fRos.64):    1 readings: erh
+    odal           (fRos.65):    3 readings: ecud eo en
+    shdy           (fRos.66):    2 readings: cch sch
+    opchees        (fRos.67):    4 readings: erggggc erggggr erggggn erggggf
+    opar           (fRos.68):    3 readings: erub erum erf
+    daral          (fRos.69):    5 readings: cubud cumud ceud cfud gud
+    otdodar        (fRos.70):    5 readings: encecub encecum encece encecf enceg
+    oedy           (fRos.70):    1 readings: egch
+    soshxor        (fRos.71):   16 readings: decueb decuem deaueb deauem uecueb uecuem ueaueb ueauem necueb necuem neaueb neauem ...
+    arar           (fRos.71):   10 readings: ubub umum ubf umf eub eum fub fum ee ff
+    otedain        (fRos.72): the wheel does not cut it
+    otedy          (fRos.72):    1 readings: engch
+    ytedar         (fRos.73):    5 readings: hngcub hngcum hngce hngcf hngf
+    ary            (fRos.73):    4 readings: ubh umh eh fh
+    opchedaiin     (fRos.74):    3 readings: ergggcg ergggn ergggi
+    ols            (fRos.75):    4 readings: edc edr edn edf
+    ypal           (fRos.76):    1 readings: hrud
+    opydsh         (fRos.77):    2 readings: erhcc erhcs
+    rshy           (fRos.78):    4 readings: bch buh mch muh
+    olz            (fRos.79): the wheel does not cut it
+    dtedg          (fRos.80):    1 readings: cngcs
+    opy            (fRos.81):    1 readings: erh
+    ofdaj          (fRos.82):    1 readings: ercuc
+    ddary          (fRos.83):    4 readings: ccubh ccumh ccfh chh
+    otody          (fRos.84):    1 readings: enech
+    dairdy         (fRos.85): the wheel does not cut it
+    rody           (fRos.86):    2 readings: bech mech
+  -- group 6
+    opchdain       (fRos.120): the wheel does not cut it
+    otdar          (fRos.121):    5 readings: encub encum encc encf eng
+    shed           (fRos.121):    2 readings: cgc sgc
+    ofaraiin       (fRos.123):    6 readings: erubh erubf erumh erumf erfh erfg
+    okolar         (fRos.124):    4 readings: etedub etedum etede etedf
+    okchdy         (fRos.125):    1 readings: etggch
+    ykedy          (fRos.126):    1 readings: htgch
+    oteedy         (fRos.127):    1 readings: enggch
+    otosaiin       (fRos.128):   11 readings: enech enecf enebh enebf eneuh eneuf enenh enenf enemh enemf enef
+    otchdam        (fRos.129):    1 readings: enggcus
+    otedy          (fRos.130):    1 readings: engch
+    okar           (fRos.131):    3 readings: etub etum etf
+    lashalg        (fRos.132):    2 readings: ducuds duauds
+  -- group 7
+    adashgasain    (fRos.32): the wheel does not cut it
+    cfair          (fRos.33): the wheel does not cut it
+    o?olc?hy       (fRos.33):    1 readings: eedggh
+    okody          (fRos.34):    1 readings: etech
+    opoor          (fRos.37):    2 readings: ereeb ereem
+    daly           (fRos.37):    3 readings: cudh oh mh
+    okas           (fRos.38):    5 readings: etuc etub etuu etun etum
+    oedady         (fRos.38):    1 readings: egcuch
+    osal           (fRos.41):    4 readings: eeud euud enud efud
+    cpeey          (fRos.42):    1 readings: grggh
+    okor           (fRos.43):    2 readings: eteb etem
+    sarchcphdy     (fRos.44):   17 readings: dubgggrgch dumgggrgch uubgggrgch uumgggrgch nubgggrgch numgggrgch fubgggrgch fumgggrgch degggrgch dfgggrgch uegggrgch ufgggrgch ...
+    otchdy         (fRos.45):    1 readings: enggch
+    otoldy         (fRos.45):    1 readings: enedch
+    ofchedaiin     (fRos.46):    3 readings: ergggcg ergggn ergggi
+  -- group 8
+    ofary          (fRos.88):    3 readings: erubh erumh erfh
+    okady          (fRos.89):    1 readings: etuch
+    okchdy         (fRos.90):    1 readings: etggch
+    kary           (fRos.90):    4 readings: tubh tumh teh tfh
+    oraiin         (fRos.91):    2 readings: ebg emg
+    eey            (fRos.91):    1 readings: ggh
+  -- group 9
+    opodchdal      (fRos.92):    3 readings: erecggcud erecggo erecggn
+    darchdy        (fRos.93):    5 readings: cubggch cumggch ceggch cfggch gggch
+    o?alda         (fRos.134):    1 readings: eudcu
+    osaram         (fRos.135):   13 readings: eeubus eeumus euubus euumus enubus enumus efubus efumus eefus eufus enfus effus ...
+    oparodam       (fRos.136):    3 readings: erubecus erumecus erfecus
+  -- group ?
+    oky            (fRos.147):    1 readings: eth
+    roo            (fRos.148):    2 readings: bee mee
+    ardas          (fRos.150):   18 readings: ubcud ubcuu ubcun ubcuf umcud umcuu umcun umcuf ecuc ecub ecuu ecun ...
+    l              (fRos.151):    1 readings: d
+    chdy           (fRos.151):    1 readings: ggch
+    shckhdy        (fRos.153):    2 readings: cgtgch sgtgch
+    tshda          (fRos.154):    2 readings: nccu nucu
+    opchdy         (fRos.156):    1 readings: erggch
+    qokal          (fRos.157): the wheel does not cut it
+    opchsy         (fRos.159):    4 readings: erggdh ergguh erggnh erggfh
+    che?ky         (fRos.160):    1 readings: gggth
+  -- group I
+    dor            (fRos.146):    2 readings: ceb cem
+  -- group II
+    otol           (fRos.149):    1 readings: ened
+  -- group III
+    oparod         (fRos.152):    3 readings: erubec erumec erfec
+  -- group IV
+    opchd          (fRos.155):    1 readings: erggc
+  -- group V
+    shet?          (fRos.158):    2 readings: cgn sgn
+
+== sigma 35 step +quarter alphabet origin t cw (random setting 1 for comparison)
+  left column and the clock first, then the map by ZL group; a label -> its plaintexts (count, the first ones)
+  -- column/clock
+    ofain          (fRos.3): the wheel does not cut it
+    ain            (fRos.3): the wheel does not cut it
+    ych            (fRos.4):    1 readings: uaa
+    ?ais           (fRos.4): the wheel does not cut it
+    ydekam         (fRos.5):    1 readings: ueaihl
+    darshedy       (fRos.6):   15 readings: ehfeaeu ehfsaeu ehreaeu ehrsaeu emeaeu emsaeu ebeaeu ebsaeu beaeu btaeu ehfaaaeu ehraaaeu ...
+    otochedy       (fRos.7):    1 readings: cocaaaeu
+    sy             (fRos.7):    3 readings: ou tu bu
+    doy            (fRos.8):    5 readings: ecu ehu ocaaecu tcaaecu bcaaecu
+    olal           (fRos.8):    1 readings: cdhd
+    dchor          (fRos.9):    2 readings: eaacf eaacr
+    orasy          (fRos.9):   12 readings: cfhou cfhtu cfhbu crhou crhtu crhbu cfhfu crhru cfmu cfbu crmu crbu
+    sairodam       (fRos.10): the wheel does not cut it
+    opashefchdy    (fRos.112):    2 readings: cmheamaaeu cmhsamaaeu
+    sar            (fRos.113):   13 readings: ohf ohr thf thr bhf bhr om ob tm tb bm bb ...
+    odaiin         (fRos.113):    4 readings: cem ceb ca cb
+    or             (fRos.113):    2 readings: cf cr
+    o              (fRos.114):    1 readings: c
+    dar            (fRos.114):    5 readings: ehf ehr em eb b
+    aiind          (fRos.114):    2 readings: ge ie
+    oteoly         (fRos.115):    1 readings: coacdu
+  -- group 1
+    saeeasa?       (fRos.1):    4 readings: ohaahmh ohaahoh thaahsh bhaahch
+    okchdarar      (fRos.11):   14 readings: ciaaehfhf ciaaehrhr ciaaehfb ciaaehrb ciaaemhf ciaaemhr ciaaebhf ciaaebhr ciaaemm ciaaebb ciaabhf ciaabhr ...
+    orarol         (fRos.17):    6 readings: cfhfcd crhrcd cfmcd cfbcd crmcd crbcd
+  -- group 2
+    soiindy        (fRos.12): the wheel does not cut it
+    ytedar         (fRos.13):    5 readings: uoaehf uoaehr uoaen uoaeb uoah
+    ddssshx        (fRos.14):   10 readings: eembeh eembsh eeooeh eeoosh eeroeh eerosh eesteh eestsh eebbeh eebbsh
+    daldar         (fRos.15):   15 readings: ehdehf ehdehr ehden ehdeb ehdh nehf nehr behf behr nem neb bem ...
+    ofardy         (fRos.16):    4 readings: cmhfeu cmhreu cmmeu cmbeu
+    otedal         (fRos.48):    3 readings: coaehd coan coab
+    opaiin         (fRos.49):    3 readings: cmm cmb l
+    o              (fRos.49):    1 readings: c
+    otchdy         (fRos.50):    1 readings: coaaeu
+    okchy          (fRos.51):    2 readings: ciaau t
+    chkeedy        (fRos.52):    1 readings: aaiaaeu
+    opairar        (fRos.53): the wheel does not cut it
+    odee?y         (fRos.54):    1 readings: ceaau
+    okody          (fRos.55):    1 readings: ciceu
+  -- group 3
+    depcheky       (fRos.56):    1 readings: eamaaaiu
+    otch           (fRos.57):    1 readings: coaa
+    osy            (fRos.58):    4 readings: ccu cmu cou csu
+    odl            (fRos.59):    1 readings: ced
+    d              (fRos.60):    1 readings: e
+    dy             (fRos.60):    1 readings: eu
+    oteey          (fRos.61):    1 readings: coaau
+    okaramal       (fRos.95):    4 readings: cihfhlhd cihrhlhd cimhlhd cibhlhd
+    opchdy         (fRos.96):    1 readings: cmaaeu
+    ofdoram        (fRos.97):    2 readings: cmecfhl cmecrhl
+    oda            (fRos.98):    1 readings: ceh
+    ofchdar        (fRos.99):    5 readings: cmaaehf cmaaehr cmaaem cmaaeb cmaab
+    otedam         (fRos.100):    1 readings: coaehl
+    lokedshs       (fRos.101):   10 readings: dciaeem dciaeeo dciaeer dciaees dciaeeb dciaetm dciaeto dciaetr dciaets dciaetb
+    otodar         (fRos.102):    5 readings: cocehf cocehr cocen coceb coch
+    otedaiin       (fRos.103):    4 readings: coaeg coaei coaf coaa
+    okedy          (fRos.104):    1 readings: ciaeu
+    xoltedy        (fRos.105):    1 readings: hcdoaeu
+    opchdam        (fRos.106):    1 readings: cmaaehl
+    otedy          (fRos.107):    1 readings: coaeu
+    oporam         (fRos.107):    2 readings: cmcfhl cmcrhl
+    otchdy         (fRos.108):    1 readings: coaaeu
+    otody          (fRos.109):    1 readings: coceu
+    chdain         (fRos.110): the wheel does not cut it
+    otedy          (fRos.111):    1 readings: coaeu
+    ofodady        (fRos.116):    1 readings: cmceheu
+    opdady         (fRos.117):    1 readings: cmeheu
+    otodey         (fRos.118):    1 readings: coceau
+    otodedy        (fRos.119):    1 readings: coceaeu
+  -- group 4
+    daldal         (fRos.18):    7 readings: ehdehd ehdn ehdb nehd behd nn bb
+    daraldy        (fRos.19):    5 readings: ehfhdeu ehrhdeu emhdeu ebhdeu bhdeu
+    oko            (fRos.21):    1 readings: cic
+    daiiny         (fRos.22):    4 readings: egu ebu fu uu
+    docfhhy        (fRos.23): the wheel does not cut it
+    okedy          (fRos.24):    1 readings: ciaeu
+    okary          (fRos.25):    4 readings: cihfu cihru cimu cibu
+    opain          (fRos.26): the wheel does not cut it
+    opar           (fRos.27):    4 readings: cmhf cmhr cmm cmb
+    adairy         (fRos.28): the wheel does not cut it
+    dxar           (fRos.29):    4 readings: ehhf ehhr ehm ehb
+    okory          (fRos.30):    2 readings: cicfu cicru
+    opokchosody    (fRos.31): the wheel does not cut it
+  -- group 5
+    oteedy         (fRos.63):    1 readings: coaaeu
+    opy            (fRos.64):    1 readings: cmu
+    odal           (fRos.65):    3 readings: cehd cn cb
+    shdy           (fRos.66):    2 readings: eeu seu
+    opchees        (fRos.67):    5 readings: cmaaaam cmaaaao cmaaaar cmaaaas cmaaaab
+    opar           (fRos.68):    4 readings: cmhf cmhr cmm cmb
+    daral          (fRos.69):    5 readings: ehfhd ehrhd emhd ebhd bhd
+    otdodar        (fRos.70):    5 readings: coecehf coecehr coecem coeceb coecb
+    oedy           (fRos.70):    1 readings: caeu
+    soshxor        (fRos.71):   12 readings: ocehcf ocehcr ocshcf ocshcr tcehcf tcehcr tcshcf tcshcr bcehcf bcehcr bcshcf bcshcr
+    arar           (fRos.71):   12 readings: hfhf hrhr hfm hfb hrm hrb nhf nhr bhf bhr nm bb
+    otedain        (fRos.72): the wheel does not cut it
+    otedy          (fRos.72):    1 readings: coaeu
+    ytedar         (fRos.73):    5 readings: uoaehf uoaehr uoaen uoaeb uoah
+    ary            (fRos.73):    4 readings: hfu hru nu bu
+    opchedaiin     (fRos.74):    4 readings: cmaaaem cmaaaeb cmaaaa cmaaab
+    ols            (fRos.75):    5 readings: cdm cdo cdr cds cdb
+    ypal           (fRos.76):    1 readings: umhd
+    opydsh         (fRos.77):    2 readings: cmuee cmues
+    rshy           (fRos.78):    4 readings: feu ftu reu rtu
+    olz            (fRos.79): the wheel does not cut it
+    dtedg          (fRos.80):    1 readings: eoael
+    opy            (fRos.81):    1 readings: cmu
+    ofdaj          (fRos.82):    1 readings: cmehe
+    ddary          (fRos.83):    5 readings: eehfu eehru eemu eebu elu
+    otody          (fRos.84):    1 readings: coceu
+    dairdy         (fRos.85): the wheel does not cut it
+    rody           (fRos.86):    2 readings: fceu rceu
+  -- group 6
+    opchdain       (fRos.120): the wheel does not cut it
+    otdar          (fRos.121):    4 readings: coehf coehr coeb coh
+    shed           (fRos.121):    2 readings: eae sae
+    ofaraiin       (fRos.123):    8 readings: cmhfg cmhfi cmhrg cmhri cmmi cmml cmbi cmbl
+    okolar         (fRos.124):    4 readings: cicdhf cicdhr cicdn cicdb
+    okchdy         (fRos.125):    1 readings: ciaaeu
+    ykedy          (fRos.126):    1 readings: uiaeu
+    oteedy         (fRos.127):    1 readings: coaaeu
+    otosaiin       (fRos.128):    7 readings: cocog cocoi coctg cocti cocbg cocbi cocb
+    otchdam        (fRos.129):    1 readings: coaaehl
+    otedy          (fRos.130):    1 readings: coaeu
+    okar           (fRos.131):    4 readings: cihf cihr cim cib
+    lashalg        (fRos.132):    2 readings: dhehdl dhshdl
+  -- group 7
+    adashgasain    (fRos.32): the wheel does not cut it
+    cfair          (fRos.33): the wheel does not cut it
+    o?olc?hy       (fRos.33):    1 readings: ccdaau
+    okody          (fRos.34):    1 readings: ciceu
+    opoor          (fRos.37):    2 readings: cmccf cmccr
+    daly           (fRos.37):    3 readings: ehdu nu bu
+    okas           (fRos.38):    3 readings: ciho ciht cihb
+    oedady         (fRos.38):    1 readings: caeheu
+    osal           (fRos.41):    4 readings: cchd cmhd cohd cshd
+    cpeey          (fRos.42):    1 readings: amaau
+    okor           (fRos.43):    2 readings: cicf cicr
+    sarchcphdy     (fRos.44):   13 readings: ohfaaamaeu ohraaamaeu thfaaamaeu thraaamaeu bhfaaamaeu bhraaamaeu omaaamaeu obaaamaeu tmaaamaeu tbaaamaeu bmaaamaeu bbaaamaeu ...
+    otchdy         (fRos.45):    1 readings: coaaeu
+    otoldy         (fRos.45):    1 readings: cocdeu
+    ofchedaiin     (fRos.46):    4 readings: cmaaaem cmaaaeb cmaaaa cmaaab
+  -- group 8
+    ofary          (fRos.88):    4 readings: cmhfu cmhru cmmu cmbu
+    okady          (fRos.89):    1 readings: ciheu
+    okchdy         (fRos.90):    1 readings: ciaaeu
+    kary           (fRos.90):    4 readings: ihfu ihru imu ibu
+    oraiin         (fRos.91):    4 readings: cfm cfb crm crb
+    eey            (fRos.91):    1 readings: aau
+  -- group 9
+    opodchdal      (fRos.92):    3 readings: cmceaaehd cmceaac cmceaan
+    darchdy        (fRos.93):    5 readings: ehfaaeu ehraaeu emaaeu ebaaeu baaeu
+    o?alda         (fRos.134):    1 readings: chdeh
+    osaram         (fRos.135):   17 readings: cchfhl cchrhl cmhfhl cmhrhl cohfhl cohrhl cshfhl cshrhl ccmhl ccbhl cmmhl cmbhl ...
+    oparodam       (fRos.136):    4 readings: cmhfcehl cmhrcehl cmmcehl cmbcehl
+  -- group ?
+    oky            (fRos.147):    1 readings: ciu
+    roo            (fRos.148):    2 readings: fcc rcc
+    ardas          (fRos.150):   12 readings: hfeho hfeht hfehb hreho hreht hrehb neho neht nehb beho beht behb
+    l              (fRos.151):    1 readings: d
+    chdy           (fRos.151):    1 readings: aaeu
+    shckhdy        (fRos.153):    2 readings: eaiaeu saiaeu
+    tshda          (fRos.154):    2 readings: oeeh oteh
+    opchdy         (fRos.156):    1 readings: cmaaeu
+    qokal          (fRos.157): the wheel does not cut it
+    opchsy         (fRos.159):    3 readings: cmaaou cmaatu cmaabu
+    che?ky         (fRos.160):    1 readings: aaaiu
+  -- group I
+    dor            (fRos.146):    2 readings: ecf ecr
+  -- group II
+    otol           (fRos.149):    1 readings: cocd
+  -- group III
+    oparod         (fRos.152):    4 readings: cmhfce cmhrce cmmce cmbce
+  -- group IV
+    opchd          (fRos.155):    1 readings: cmaae
+  -- group V
+    shet?          (fRos.158):    2 readings: eao sao
+
+== sigma 42 step none alphabet origin d ccw (random setting 2 for comparison)
+  left column and the clock first, then the map by ZL group; a label -> its plaintexts (count, the first ones)
+  -- column/clock
+    ofain          (fRos.3): the wheel does not cut it
+    ain            (fRos.3): the wheel does not cut it
+    ych            (fRos.4):    1 readings: gff
+    ?ais           (fRos.4): the wheel does not cut it
+    ydekam         (fRos.5):    1 readings: gbfstr
+    darshedy       (fRos.6):   15 readings: btabfbg btaefbg btlbfbg btlefbg bbbfbg bbefbg bebfbg beefbg ebfbg eefbg btafffbg btlfffbg ...
+    otochedy       (fRos.7):    1 readings: dmdfffbg
+    sy             (fRos.7):    5 readings: bg ag tg mg lg
+    doy            (fRos.8):    7 readings: bdg btg bdffbdg adffbdg tdffbdg mdffbdg ldffbdg
+    olal           (fRos.8):    1 readings: dctc
+    dchor          (fRos.9):    2 readings: bffda bffdl
+    orasy          (fRos.9):   14 readings: datbg datag dattg datmg datlg dltbg dltag dlttg dltmg dltlg dabg daeg ...
+    sairodam       (fRos.10): the wheel does not cut it
+    opashefchdy    (fRos.112):    2 readings: dotbfoffbg dotefoffbg
+    sar            (fRos.113):   21 readings: bta btl ata atl tta ttl mta mtl lta ltl bb be ...
+    odaiin         (fRos.113):    4 readings: dbg dbf do dh
+    or             (fRos.113):    2 readings: da dl
+    o              (fRos.114):    1 readings: d
+    dar            (fRos.114):    5 readings: bta btl bb be e
+    aiind          (fRos.114):    2 readings: gb fb
+    oteoly         (fRos.115):    1 readings: dmfdcg
+  -- group 1
+    saeeasa?       (fRos.1):    5 readings: btfftbt atfftat ttffttt mtfftmt ltfftlt
+    okchdarar      (fRos.11):   16 readings: dsffbtata dsffbtltl dsffbtab dsffbtae dsffbtlb dsffbtle dsffbbta dsffbbtl dsffbeta dsffbetl dsffbbb dsffbee ...
+    orarol         (fRos.17):    6 readings: datadc dltldc dabdc daedc dlbdc dledc
+  -- group 2
+    soiindy        (fRos.12): the wheel does not cut it
+    ytedar         (fRos.13):    5 readings: gmfbta gmfbtl gmfbb gmfbe gmfe
+    ddssshx        (fRos.14):   10 readings: bbbbbt bbbbet bbaabt bbaaet bbttbt bbttet bbmmbt bbmmet bbllbt bbllet
+    daldar         (fRos.15):   15 readings: btcbta btcbtl btcbb btcbe btce nbta nbtl mbta mbtl nbb nbe mbb ...
+    ofardy         (fRos.16):    4 readings: dotabg dotlbg dobbg doebg
+    otedal         (fRos.48):    3 readings: dmfbtc dmfn dmfm
+    opaiin         (fRos.49):    3 readings: dog dof r
+    o              (fRos.49):    1 readings: d
+    otchdy         (fRos.50):    1 readings: dmffbg
+    okchy          (fRos.51):    2 readings: dsffg h
+    chkeedy        (fRos.52):    1 readings: ffsffbg
+    opairar        (fRos.53): the wheel does not cut it
+    odee?y         (fRos.54):    1 readings: dbffg
+    okody          (fRos.55):    1 readings: dsdbg
+  -- group 3
+    depcheky       (fRos.56):    1 readings: bfofffsg
+    otch           (fRos.57):    1 readings: dmff
+    osy            (fRos.58):    5 readings: dbg dag dtg dmg dlg
+    odl            (fRos.59):    1 readings: dbc
+    d              (fRos.60):    1 readings: b
+    dy             (fRos.60):    1 readings: bg
+    oteey          (fRos.61):    1 readings: dmffg
+    okaramal       (fRos.95):    4 readings: dstatrtc dstltrtc dsbtrtc dsetrtc
+    opchdy         (fRos.96):    1 readings: doffbg
+    ofdoram        (fRos.97):    2 readings: dobdatr dobdltr
+    oda            (fRos.98):    1 readings: dbt
+    ofchdar        (fRos.99):    5 readings: doffbta doffbtl doffbb doffbe doffe
+    otedam         (fRos.100):    1 readings: dmfbtr
+    lokedshs       (fRos.101):   10 readings: cdsfbbb cdsfbba cdsfbbt cdsfbbm cdsfbbl cdsfbeb cdsfbea cdsfbet cdsfbem cdsfbel
+    otodar         (fRos.102):    5 readings: dmdbta dmdbtl dmdbb dmdbe dmde
+    otedaiin       (fRos.103):    4 readings: dmfbg dmfbf dmfo dmfh
+    okedy          (fRos.104):    1 readings: dsfbg
+    xoltedy        (fRos.105):    1 readings: tdcmfbg
+    opchdam        (fRos.106):    1 readings: doffbtr
+    otedy          (fRos.107):    1 readings: dmfbg
+    oporam         (fRos.107):    2 readings: dodatr dodltr
+    otchdy         (fRos.108):    1 readings: dmffbg
+    otody          (fRos.109):    1 readings: dmdbg
+    chdain         (fRos.110): the wheel does not cut it
+    otedy          (fRos.111):    1 readings: dmfbg
+    ofodady        (fRos.116):    1 readings: dodbtbg
+    opdady         (fRos.117):    1 readings: dobtbg
+    otodey         (fRos.118):    1 readings: dmdbfg
+    otodedy        (fRos.119):    1 readings: dmdbfbg
+  -- group 4
+    daldal         (fRos.18):    7 readings: btcbtc btcn btcm nbtc mbtc nn mm
+    daraldy        (fRos.19):    5 readings: btatcbg btltcbg bbtcbg betcbg etcbg
+    oko            (fRos.21):    1 readings: dsd
+    daiiny         (fRos.22):    4 readings: bgg bfg og hg
+    docfhhy        (fRos.23): the wheel does not cut it
+    okedy          (fRos.24):    1 readings: dsfbg
+    okary          (fRos.25):    4 readings: dstag dstlg dsbg dseg
+    opain          (fRos.26): the wheel does not cut it
+    opar           (fRos.27):    4 readings: dota dotl dob doe
+    adairy         (fRos.28): the wheel does not cut it
+    dxar           (fRos.29):    4 readings: btta bttl btb bte
+    okory          (fRos.30):    2 readings: dsdag dsdlg
+    opokchosody    (fRos.31): the wheel does not cut it
+  -- group 5
+    oteedy         (fRos.63):    1 readings: dmffbg
+    opy            (fRos.64):    1 readings: dog
+    odal           (fRos.65):    3 readings: dbtc dn dm
+    shdy           (fRos.66):    2 readings: bbg ebg
+    opchees        (fRos.67):    5 readings: doffffb doffffa dofffft doffffm doffffl
+    opar           (fRos.68):    4 readings: dota dotl dob doe
+    daral          (fRos.69):    5 readings: btatc btltc bbtc betc etc
+    otdodar        (fRos.70):    5 readings: dmbdbta dmbdbtl dmbdbb dmbdbe dmbde
+    oedy           (fRos.70):    1 readings: dfbg
+    soshxor        (fRos.71):   20 readings: bdbtda bdbtdl bdetda bdetdl adbtda adbtdl adetda adetdl tdbtda tdbtdl tdetda tdetdl ...
+    arar           (fRos.71):   12 readings: tata tltl tab tae tlb tle bta btl eta etl bb ee
+    otedain        (fRos.72): the wheel does not cut it
+    otedy          (fRos.72):    1 readings: dmfbg
+    ytedar         (fRos.73):    5 readings: gmfbta gmfbtl gmfbb gmfbe gmfe
+    ary            (fRos.73):    4 readings: tag tlg bg eg
+    opchedaiin     (fRos.74):    4 readings: dofffbg dofffbf dofffo dofffh
+    ols            (fRos.75):    5 readings: dcb dca dct dcm dcl
+    ypal           (fRos.76):    1 readings: gotc
+    opydsh         (fRos.77):    2 readings: dogbb dogbe
+    rshy           (fRos.78):    4 readings: abg aeg lbg leg
+    olz            (fRos.79): the wheel does not cut it
+    dtedg          (fRos.80):    1 readings: bmfbr
+    opy            (fRos.81):    1 readings: dog
+    ofdaj          (fRos.82):    1 readings: dobtb
+    ddary          (fRos.83):    5 readings: bbtag bbtlg bbbg bbeg beg
+    otody          (fRos.84):    1 readings: dmdbg
+    dairdy         (fRos.85): the wheel does not cut it
+    rody           (fRos.86):    2 readings: adbg ldbg
+  -- group 6
+    opchdain       (fRos.120): the wheel does not cut it
+    otdar          (fRos.121):    5 readings: dmbta dmbtl dmbb dmbe dme
+    shed           (fRos.121):    2 readings: bfb efb
+    ofaraiin       (fRos.123):    8 readings: dotag dotaf dotlg dotlf dobg dobf doeg doef
+    okolar         (fRos.124):    4 readings: dsdcta dsdctl dsdcb dsdce
+    okchdy         (fRos.125):    1 readings: dsffbg
+    ykedy          (fRos.126):    1 readings: gsfbg
+    oteedy         (fRos.127):    1 readings: dmffbg
+    otosaiin       (fRos.128):   11 readings: dmdbg dmdbf dmdag dmdaf dmdtg dmdtf dmdmg dmdmf dmdlg dmdlf dmde
+    otchdam        (fRos.129):    1 readings: dmffbtr
+    otedy          (fRos.130):    1 readings: dmfbg
+    okar           (fRos.131):    4 readings: dsta dstl dsb dse
+    lashalg        (fRos.132):    2 readings: ctbtcr ctetcr
+  -- group 7
+    adashgasain    (fRos.32): the wheel does not cut it
+    cfair          (fRos.33): the wheel does not cut it
+    o?olc?hy       (fRos.33):    1 readings: ddcffg
+    okody          (fRos.34):    1 readings: dsdbg
+    opoor          (fRos.37):    2 readings: dodda doddl
+    daly           (fRos.37):    3 readings: btcg ng mg
+    okas           (fRos.38):    5 readings: dstb dsta dstt dstm dstl
+    oedady         (fRos.38):    1 readings: dfbtbg
+    osal           (fRos.41):    5 readings: dbtc datc dttc dmtc dltc
+    cpeey          (fRos.42):    1 readings: foffg
+    okor           (fRos.43):    2 readings: dsda dsdl
+    sarchcphdy     (fRos.44):   21 readings: btafffofbg btlfffofbg atafffofbg atlfffofbg ttafffofbg ttlfffofbg mtafffofbg mtlfffofbg ltafffofbg ltlfffofbg bbfffofbg befffofbg ...
+    otchdy         (fRos.45):    1 readings: dmffbg
+    otoldy         (fRos.45):    1 readings: dmdcbg
+    ofchedaiin     (fRos.46):    4 readings: dofffbg dofffbf dofffo dofffh
+  -- group 8
+    ofary          (fRos.88):    4 readings: dotag dotlg dobg doeg
+    okady          (fRos.89):    1 readings: dstbg
+    okchdy         (fRos.90):    1 readings: dsffbg
+    kary           (fRos.90):    4 readings: stag stlg sbg seg
+    oraiin         (fRos.91):    4 readings: dag daf dlg dlf
+    eey            (fRos.91):    1 readings: ffg
+  -- group 9
+    opodchdal      (fRos.92):    3 readings: dodbffbtc dodbffn dodbffm
+    darchdy        (fRos.93):    5 readings: btaffbg btlffbg bbffbg beffbg effbg
+    o?alda         (fRos.134):    1 readings: dtcbt
+    osaram         (fRos.135):   21 readings: dbtatr dbtltr datatr datltr dttatr dttltr dmtatr dmtltr dltatr dltltr dbbtr dbetr ...
+    oparodam       (fRos.136):    4 readings: dotadbtr dotldbtr dobdbtr doedbtr
+  -- group ?
+    oky            (fRos.147):    1 readings: dsg
+    roo            (fRos.148):    2 readings: add ldd
+    ardas          (fRos.150):   20 readings: tabtb tabta tabtt tabtm tabtl tlbtb tlbta tlbtt tlbtm tlbtl bbtb bbta ...
+    l              (fRos.151):    1 readings: c
+    chdy           (fRos.151):    1 readings: ffbg
+    shckhdy        (fRos.153):    2 readings: bfsfbg efsfbg
+    tshda          (fRos.154):    2 readings: mbbt mebt
+    opchdy         (fRos.156):    1 readings: doffbg
+    qokal          (fRos.157): the wheel does not cut it
+    opchsy         (fRos.159):    5 readings: doffbg doffag dofftg doffmg dofflg
+    che?ky         (fRos.160):    1 readings: fffsg
+  -- group I
+    dor            (fRos.146):    2 readings: bda bdl
+  -- group II
+    otol           (fRos.149):    1 readings: dmdc
+  -- group III
+    oparod         (fRos.152):    4 readings: dotadb dotldb dobdb doedb
+  -- group IV
+    opchd          (fRos.155):    1 readings: doffb
+  -- group V
+    shet?          (fRos.158):    2 readings: bfm efm
