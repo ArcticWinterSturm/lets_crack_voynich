@@ -814,7 +814,7 @@ stav = "zkouseno_blbe"
 verdikt = "měřeno zčásti; zúžení na 2 až 5 čtení nikdo nezkusil. Kanon od 27. 10. (`box.sources`, 32c3bd06) drží `sh` jako lavici s s/r/d/y, 12 čtení jako alternativy (RemoteFox 26. 10.)"
 fakta = "I106, I107"
 osa = "I"
-poznamka = "RemoteFox 20. 10.: `eye` skoro jistě ne, nejlíp `see`/`dee`."
+poznamka = "RemoteFox 20. 10.: `eye` skoro jistě ne, nejlíp `see`/`dee`. RemoteFox 31. 10. na f58r.36 (`ykee{sh}y`): lavice je nakreslená jako `s` a vedle něj `h` (= `e`), „jak kdyby někdo zapsal s, a pak z toho udělal sh … možná je sh cosi jako se“ — pořadí `s` napřed (`see` / `ese`), `data/remotefox_scan_observations.tsv`."
 
 [[teorie]]
 id = "lavice_ee_e"
