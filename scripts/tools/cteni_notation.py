@@ -119,3 +119,58 @@ class ReadingFile:
 
     def render(self) -> str:
         return "".join(part if isinstance(part, str) else part.render() for part in self.parts)
+
+    def text_box(self) -> tuple[str, str]:
+        """
+        The file as the editor's plain text view shows it: the header (everything above the first locus) as found,
+        and the body as one text, a line per line of the file, locus<TAB>EVA[<TAB># note], blank lines in place.
+        """
+        start = self.body_start()
+        header = "".join(self.parts[:start])
+        body = "\n".join(line_in_text_box(part) for part in self.parts[start:])
+        return header, body
+
+    def edited_from_text_box(self, text: str) -> dict[str, dict[str, str]]:
+        """
+        The text and the note of every locus as typed in the plain text view, in the form the editor saves.
+
+        Raises:
+            ValueError: When a locus is missing, moved or renamed, or a blank or comment line is not in its place;
+                the message names the line of the text view.
+        """
+        expected = self.parts[self.body_start() :]
+        typed = text.replace("\r\n", "\n").split("\n")
+        while len(typed) > len(expected) and not typed[-1].strip():
+            typed.pop()
+
+        edited = {}
+        for number, (part, line) in enumerate(zip(expected, typed), 1):
+            if isinstance(part, str):
+                if line.strip() != part.strip():
+                    kind = "a blank line (paragraph bound)" if not part.strip() else f"the comment {part.strip()!r}"
+                    raise ValueError(f"line {number}: expected {kind}, found {line.strip()!r}")
+                continue
+
+            locus, rest = (line.split(maxsplit=1) + ["", ""])[:2]
+            if locus != part.locus:
+                raise ValueError(f"line {number}: expected the locus {part.locus}, found {locus!r}")
+
+            body, _, note = rest.partition("#")
+            edited[part.locus] = {"text": body.strip(), "note": note.strip()}
+
+        if len(typed) != len(expected):
+            number = min(len(typed), len(expected)) + 1
+            raise ValueError(f"line {number}: the text has {len(typed)} lines, the file {len(expected)}")
+
+        return edited
+
+    def body_start(self) -> int:
+        return next(index for index, part in enumerate(self.parts) if isinstance(part, ReadingLine))
+
+
+def line_in_text_box(part: str | ReadingLine) -> str:
+    if isinstance(part, str):
+        return part.rstrip("\r\n")
+
+    note = f"\t# {part.note}" if part.note else ""
+    return f"{part.locus}\t{to_display(part.body)}{note}"

@@ -11,6 +11,9 @@ shown and taken back through tools.cteni_notation (the bench forms as EVA in bra
 page_readings.parse_line and the page by page_readings.parse_page before anything is written, and a file is
 written (atomically) only when its text changes. The lines stand where scripts/line_boxes.py found them on the
 scan (data/line_boxes), as in the gallery; a locus without a place on the scan is edited in the list beside it.
+The "text" view instead keeps the scan bare and edits the whole body of the file in one text box beside it; the
+server takes the text back only with the same loci in the same order and the blank lines in place
+(ReadingFile.edited_from_text_box).
 """
 
 from __future__ import annotations
@@ -45,8 +48,8 @@ SCANS = DATA / "scans"
 LINE_BOXES = DATA / "line_boxes"
 READ_ONLY = {
     "f66r": (
-        "f66r jen ke čtení: pravda je přepis tvého papíru (box.sources.f66r čte papír); tenhle soubor je jen "
-        "strojový převod papíru do rozložení ZL, úprava tady by se do měření nepromítla."
+        "f66r is read only: the truth is the transcript of your paper (box.sources.f66r reads the paper); this file "
+        "is only a machine conversion of the paper into the ZL layout, an edit here would not reach any measurement."
     ),
 }
 
@@ -105,6 +108,7 @@ class Editor:
         kinds = page_readings.zl_kinds(page)
         place = self.places.get(page)
         polygons = place["polygons"] if place else {}
+        header, body = reading.text_box()
 
         lines = []
         after_blank = False
@@ -135,13 +139,18 @@ class Editor:
             "file": page_readings.READINGS_DIR.as_posix().removeprefix("../") + f"/{page}.txt",
             "read_only": READ_ONLY.get(page, ""),
             "hash": sha256(text),
+            "header": header,
+            "body": body,
             "scan": scan,
             "lines": lines,
         }
 
-    def save(self, page: str, base_hash: str, edited: dict[str, dict[str, str]]) -> tuple[int, dict]:
+    def save(
+        self, page: str, base_hash: str, edited: dict[str, dict[str, str]] | None, text_box: str | None = None
+    ) -> tuple[int, dict]:
         """
-        Write the edited lines into the file of the page; nothing is written when a line does not parse, when the
+        Write the edited lines (or the whole body as typed in the plain text view) into the file of the page; nothing
+        is written when a line does not parse, when the text view lost or moved a locus or a blank line, when the
         file changed on disk since it was loaded, or when the text stays the same.
         """
         if page in READ_ONLY:
@@ -152,10 +161,12 @@ class Editor:
             current = path.read_text(encoding="utf-8")
             if sha256(current) != base_hash:
                 return 409, {
-                    "error": "soubor se mezitím změnil na disku (Syncthing, jiné okno?); nic nezapsáno, načti stránku znovu"
+                    "error": "the file changed on disk meanwhile (Syncthing, another window?); nothing written, reload the page"
                 }
 
             reading = ReadingFile.parse(current)
+            if text_box is not None:
+                edited = reading.edited_from_text_box(text_box)
             errors = {}
             for locus, fields in edited.items():
                 line = reading.line(locus)
@@ -170,7 +181,7 @@ class Editor:
                 line.body, line.note = body, note
 
             if errors:
-                return 400, {"error": f"chyba zápisu v {len(errors)} řádcích, nic nezapsáno", "loci": errors}
+                return 400, {"error": f"{len(errors)} lines out of the notation, nothing written", "loci": errors}
 
             text = reading.render()
             if text == current:
@@ -248,9 +259,9 @@ def make_handler(editor: Editor) -> type[BaseHTTPRequestHandler]:
 
             request = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
             try:
-                status, answer = editor.save(page, request["hash"], request["lines"])
+                status, answer = editor.save(page, request["hash"], request.get("lines"), request.get("body"))
             except (ValueError, KeyError) as error:
-                status, answer = 400, {"error": f"nic nezapsáno: {error}"}
+                status, answer = 400, {"error": f"nothing written: {error}"}
             self.send_json(status, answer)
 
         def send_json(self, status: int, data: dict) -> None:

@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="cs">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Čtení stránky</title>
+<title>Page reading</title>
 <style>
 :root {
   --bg: #1d1f21; --panel: #26292c; --ink: #e8e6e3; --muted: #9a9a96; --line: #3a3e42;
@@ -59,37 +59,60 @@ svg .text tspan.changed { fill: var(--overlay-diff); font-weight: bold; }
 .zl .changed, .mine .changed { color: var(--diff); font-weight: 700; }
 .error-text { color: var(--bad); font-size: 12px; }
 .hint { color: var(--muted); font-size: 12px; }
+#plain { display: none; }
+.text-only { display: none; }
+body.text-mode .text-only { display: block; }
+body.text-mode .cards-only, body.text-mode #toolbar .cards-only, body.text-mode #rows { display: none; }
+body.text-mode #side { display: flex; flex-direction: column; overflow: hidden; width: 680px; max-width: 50vw; }
+body.text-mode #plain { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+#plain-header { margin: 0; padding: 6px 12px; max-height: 9em; overflow: auto; white-space: pre-wrap; color: var(--muted); font: 11px/1.3 "DejaVu Sans Mono", ui-monospace, monospace; border-bottom: 1px solid var(--line); }
+#plain-text { flex: 1; min-height: 0; margin: 0; border: 0; padding: 8px 12px; resize: none; outline: none; background: #15171a; color: var(--ink); font: 15px/1.5 "DejaVu Sans Mono", ui-monospace, monospace; tab-size: 10; -moz-tab-size: 10; white-space: pre; overflow: auto; }
+#plain-text[readonly] { opacity: .75; }
+#plain-zl { padding: 6px 12px 10px; border-top: 1px solid var(--line); min-height: 4.6em; font-size: 12px; color: var(--muted); }
+#plain-zl .locus { color: var(--ink); font-weight: 600; }
+#plain-zl .unplaced { color: #c9a227; }
+body.text-mode svg .text { display: none; }
+body.text-mode svg .locus polygon.outline { stroke: transparent; fill: transparent; }
+body.text-mode svg .locus.active polygon.outline { stroke: #00d8ff; stroke-width: 1.5; fill: transparent; }
 </style>
 </head>
 <body>
 <div id="viewer">
   <div id="stage"><img id="scan" alt=""><svg id="layer"></svg></div>
   <div id="toolbar">
-    <select id="page-select" title="stránka"></select>
-    <button id="zoom-in" title="přiblížit (+)">+</button>
-    <button id="zoom-out" title="oddálit (−)">−</button>
-    <button id="fit-height" title="celá výška">výška</button>
-    <button id="fit-width" title="celá šířka">šířka</button>
-    <label class="box" title="F2"><input type="checkbox" id="overlay-on" checked> text přes sken</label>
-    <label class="box">krytí textu <input type="range" id="overlay-opacity" min="0" max="100" value="85"></label>
-    <button id="save" title="Ctrl+S">Uložit</button>
-    <span id="status" class="saved">uloženo</span>
+    <select id="page-select" title="page"></select>
+    <label class="box" title="cards: a field per line, the text over the scan; text: the whole file in one text box beside the scan"><input type="radio" name="mode" value="cards"> cards <input type="radio" name="mode" value="text"> text</label>
+    <button id="zoom-in" title="zoom in (+)">+</button>
+    <button id="zoom-out" title="zoom out (−)">−</button>
+    <button id="fit-height" title="fit the height">height</button>
+    <button id="fit-width" title="fit the width">width</button>
+    <label class="box cards-only" title="F2"><input type="checkbox" id="overlay-on" checked> text over the scan</label>
+    <label class="box cards-only">text opacity <input type="range" id="overlay-opacity" min="0" max="100" value="85"></label>
+    <button id="save" title="Ctrl+S">Save</button>
+    <span id="status" class="saved">saved</span>
   </div>
   <div id="float" hidden>
-    <div class="head"><span id="float-locus"></span><span>Enter / Tab další · Shift+Tab předchozí · Esc zavřít</span></div>
+    <div class="head"><span id="float-locus"></span><span>Enter / Tab next · Shift+Tab previous · Esc close</span></div>
     <textarea class="text-input" id="float-text" rows="1" spellcheck="false" autocomplete="off"></textarea>
     <div class="zl" id="float-zl"></div>
-    <input class="note-input" id="float-note" placeholder="poznámka (# …)" spellcheck="false" autocomplete="off">
+    <input class="note-input" id="float-note" placeholder="note (# …)" spellcheck="false" autocomplete="off">
   </div>
   <div id="banner" hidden></div>
 </div>
 <aside id="side">
   <header>
     <div><b id="page-title"></b> <span class="file" id="file-name"></span></div>
-    <div class="legend">Píšeš EVA: <code>{ch}</code> <code>{sh}</code> <code>{ckh}</code> <code>{cth}</code> <code>{cph}</code> <code>{cfh}</code> (nebo holé <code>ch</code>, <code>sh</code> …) se uloží jako lavice kola (<code>{ee}</code>, <code>{e[s|r|d]e}</code>, <code>{kee|eke|eek}</code> …); <code>ee</code> bez závorek jsou dvě <code>e</code>. Oranžový okraj = řádek se liší od převodu ZL. Ukládá se samo 1,5 s po poslední změně.</div>
+    <div class="legend">You type EVA: <code>{ch}</code> <code>{sh}</code> <code>{ckh}</code> <code>{cth}</code> <code>{cph}</code> <code>{cfh}</code> (or bare <code>ch</code>, <code>sh</code> …) are saved as the benches of the wheel (<code>{ee}</code>, <code>{e[s|r|d]e}</code>, <code>{kee|eke|eek}</code> …); <code>ee</code> without braces is two <code>e</code>. Saved by itself 1.5 s after the last change.</div>
+    <div class="legend cards-only">Orange edge = the line differs from the ZL conversion.</div>
+    <div class="legend text-only">One line of the text = one line of the file: <code>locus⇥text⇥# note</code>. Keep the loci, their order and the blank lines (paragraph bounds) in place; Tab types a tab. The cursor line is outlined on the scan; a click on the scan puts the cursor on that line.</div>
     <div class="legend" id="read-only-note"></div>
   </header>
   <div id="rows"></div>
+  <section id="plain">
+    <pre id="plain-header" title="the header of the file (read only)"></pre>
+    <textarea id="plain-text" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" wrap="off"></textarea>
+    <div id="plain-zl"></div>
+  </section>
 </aside>
 <script>
 "use strict";
@@ -111,11 +134,11 @@ function banner(text, info) { const b = $("banner"); b.hidden = !text; b.textCon
 async function loadPage(page) {
   const answer = await fetch(`/api/page/${encodeURIComponent(page)}`);
   const body = await answer.json();
-  if (!answer.ok) { banner(`Stránku ${page} nejde načíst: ${body.error}`); setStatus("error", "chyba"); return; }
+  if (!answer.ok) { banner(`Cannot load the page ${page}: ${body.error}`); setStatus("error", "error"); return; }
   data = body;
   state = {}; byLocus = {}; order = [];
   for (const line of data.lines) { state[line.locus] = { text: line.text, note: line.note }; byLocus[line.locus] = line; order.push(line.locus); }
-  document.title = `Čtení ${data.page}`;
+  document.title = `Reading ${data.page}`;
   $("page-title").textContent = data.page;
   $("file-name").textContent = data.file;
   $("read-only-note").textContent = data.read_only;
@@ -123,6 +146,11 @@ async function loadPage(page) {
   const select = $("page-select");
   select.innerHTML = data.pages.map((p) => `<option${p === data.page ? " selected" : ""}>${p}</option>`).join("");
   renderRows();
+  $("plain-header").textContent = data.header.replace(/\n+$/, "");
+  plain.value = data.body;
+  plain.readOnly = !!data.read_only;
+  caretLocus = null;
+  refreshPlainZl();
   if (data.scan) {
     img.onload = () => { fitHeight(); };
     img.src = data.scan.url;
@@ -132,8 +160,8 @@ async function loadPage(page) {
     renderLayer();
   }
   const placed = data.lines.filter((l) => l.polygons.length).length;
-  banner(data.read_only || (placed ? "" : "Tahle stránka nemá na skenu nalezené řádky; edituj v seznamu vpravo."), true);
-  setStatus("saved", data.read_only ? "jen ke čtení" : "uloženo");
+  banner(data.read_only || (placed ? "" : "This page has no lines found on the scan; edit in the panel on the right."), true);
+  setStatus("saved", data.read_only ? "read only" : "saved");
 }
 
 /* ---------- words and differences ---------- */
@@ -164,12 +192,12 @@ function renderRows() {
     const row = document.createElement("div");
     row.className = "row" + (line.paragraph ? " paragraph" : "");
     row.dataset.locus = locus;
-    const where = line.polygons.length ? "" : `<span class="unplaced">bez polohy na skenu</span>`;
-    const kind = line.kind === "L" ? "popisek" : "";
-    row.innerHTML = `<div class="meta"><span class="locus" title="ukázat na skenu">${locus}</span><span>${kind}</span>${where}</div>
+    const where = line.polygons.length ? "" : `<span class="unplaced">no position on the scan</span>`;
+    const kind = line.kind === "L" ? "label" : "";
+    row.innerHTML = `<div class="meta"><span class="locus" title="show on the scan">${locus}</span><span>${kind}</span>${where}</div>
       <textarea class="text-input" rows="1" spellcheck="false" autocomplete="off"></textarea>
       <div class="zl"></div>
-      <input class="note-input" placeholder="poznámka (# …)" spellcheck="false" autocomplete="off">
+      <input class="note-input" placeholder="note (# …)" spellcheck="false" autocomplete="off">
       <div class="error-text"></div>`;
     const text = row.querySelector(".text-input"), note = row.querySelector(".note-input");
     text.value = state[locus].text; note.value = state[locus].note;
@@ -218,7 +246,12 @@ function renderLayer() {
       p.setAttribute("points", poly.map(([x, y]) => `${x},${y}`).join(" "));
       g.appendChild(p);
     }
-    g.addEventListener("click", (e) => { if (!moved) { e.stopPropagation(); activate(locus, false); openFloat(locus); } });
+    g.addEventListener("click", (e) => {
+      if (moved) return;
+      e.stopPropagation();
+      if (mode === "text") caretToLocus(locus);
+      else { activate(locus, false); openFloat(locus); }
+    });
     layer.appendChild(g);
     refreshOverlay(locus);
   }
@@ -240,7 +273,7 @@ function refreshOverlay(locus) {
   const line = byLocus[locus], text = state[locus].text, d = differs(locus);
   g.classList.toggle("diff", d);
   g.classList.toggle("bad", !!lineErrors[locus]);
-  g.querySelector("title").textContent = `${locus}\nty: ${text}\nZL: ${line.zl}`;
+  g.querySelector("title").textContent = `${locus}\nyou: ${text}\nZL: ${line.zl}`;
   const t = g.querySelector("g.text");
   t.innerHTML = "";
   for (const poly of line.polygons) {
@@ -319,7 +352,7 @@ function openFloat(locus) {
   showOnScan(locus);
   const f = $("float");
   f.hidden = false;
-  $("float-locus").textContent = locus + (byLocus[locus].kind === "L" ? " · popisek" : "");
+  $("float-locus").textContent = locus + (byLocus[locus].kind === "L" ? " · label" : "");
   $("float-text").value = state[locus].text; $("float-note").value = state[locus].note;
   $("float-text").readOnly = $("float-note").readOnly = !!data.read_only;
   fitHeightOf($("float-text"));
@@ -361,37 +394,40 @@ for (const id of ["float-text", "float-note"]) $(id).addEventListener("keydown",
 
 /* ---------- saving ---------- */
 function markDirty() {
-  dirty = true; setStatus("dirty", "neuloženo");
+  dirty = true; setStatus("dirty", "unsaved");
   clearTimeout(timer); timer = setTimeout(save, AUTOSAVE_MS);
 }
 async function save() {
   clearTimeout(timer);
   if (!data || data.read_only || !dirty) return;
   if (saving) { again = true; return; }
-  saving = true; dirty = false; setStatus("saving", "ukládám…");
+  saving = true; dirty = false; setStatus("saving", "saving…");
   let answer, body;
   try {
     answer = await fetch(`/api/page/${encodeURIComponent(data.page)}`, {
-      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ hash: data.hash, lines: state }),
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(mode === "text" ? { hash: data.hash, body: plain.value } : { hash: data.hash, lines: state }),
     });
     body = await answer.json();
   } catch (error) {
-    answer = { ok: false }; body = { error: `server neodpovídá (${error})` };
+    answer = { ok: false }; body = { error: `the server does not answer (${error})` };
   }
   saving = false;
   const before = lineErrors; lineErrors = {};
   if (answer.ok) {
     data.hash = body.hash;
     banner("");
-    setStatus(dirty ? "dirty" : "saved", dirty ? "neuloženo" : (body.written ? "uloženo" : "uloženo (beze změny)"));
+    setStatus(dirty ? "dirty" : "saved", dirty ? "unsaved" : (body.written ? "saved" : "saved (no change)"));
   } else {
     dirty = true;
     lineErrors = body.loci || {};
-    const detail = Object.entries(lineErrors).map(([l, m]) => `${l}: ${m}`).join("\n");
+    const where = (l) => (mode === "text" ? `line ${plainLineOf(l)} (${l})` : l);
+    const detail = Object.entries(lineErrors).map(([l, m]) => `${where(l)}: ${m}`).join("\n");
     banner(`${body.error}${detail ? "\n" + detail : ""}`);
-    setStatus("error", "chyba – neuloženo");
+    setStatus("error", "error – not saved");
   }
   for (const locus of new Set([...Object.keys(before), ...Object.keys(lineErrors)])) { refreshRow(locus); refreshOverlay(locus); }
+  refreshPlainZl();
   if (again) { again = false; if (dirty) save(); }
 }
 $("save").addEventListener("click", () => { dirty = dirty || !!data; save(); });
@@ -401,6 +437,111 @@ $("page-select").addEventListener("change", async (e) => {
   if (dirty) { e.target.value = data.page; return; }
   location.search = `?page=${encodeURIComponent(e.target.value)}`;
 });
+
+/* ---------- plain text view ---------- */
+const MODE_KEY = "cteni-editor-mode";
+const plain = $("plain-text");
+let mode = "cards", caretLocus = null;
+try { if (localStorage.getItem(MODE_KEY) === "text") mode = "text"; } catch (error) { /* no storage: cards */ }
+
+function applyMode() {
+  document.body.classList.toggle("text-mode", mode === "text");
+  for (const radio of document.querySelectorAll('input[name="mode"]')) radio.checked = radio.value === mode;
+}
+async function setMode(next) {
+  if (next === mode || !data) return;
+  if (saving) { applyMode(); banner("Saving, switch again in a moment."); return; }
+  if (dirty) await save();
+  if (dirty) { applyMode(); return; }
+  mode = next;
+  try { localStorage.setItem(MODE_KEY, mode); } catch (error) { /* the choice is only not remembered */ }
+  closeFloat(); deactivate(); caretLocus = null;
+  if (mode === "text") buildPlain();
+  else for (const locus of order) refreshCard(locus);
+  applyMode();
+  refreshPlainZl();
+}
+for (const radio of document.querySelectorAll('input[name="mode"]')) radio.addEventListener("change", () => setMode(radio.value));
+function refreshCard(locus) {
+  const row = rowOf(locus), text = row.querySelector(".text-input");
+  text.value = state[locus].text; row.querySelector(".note-input").value = state[locus].note;
+  fitHeightOf(text); refreshRow(locus); refreshOverlay(locus);
+}
+
+function plainLine(locus) { const s = state[locus]; return `${locus}\t${s.text.trim()}${s.note.trim() ? "\t# " + s.note.trim() : ""}`; }
+function buildPlain() {
+  plain.value = data.body.split("\n").map((line) => { const p = parsePlainLine(line); return p ? plainLine(p.locus) : line; }).join("\n");
+}
+function parsePlainLine(line) {
+  // as the server reads it: the locus up to the first white space, the text up to the first #, the note after it
+  const m = /^\s*(\S+)\s*([\s\S]*)$/.exec(line);
+  if (!m || !Object.hasOwn(byLocus, m[1])) return null;
+  const hash = m[2].indexOf("#");
+  return { locus: m[1], text: (hash < 0 ? m[2] : m[2].slice(0, hash)).trim(), note: hash < 0 ? "" : m[2].slice(hash + 1).trim() };
+}
+function syncFromPlain() {
+  for (const line of plain.value.split("\n")) { const p = parsePlainLine(line); if (p) state[p.locus] = { text: p.text, note: p.note }; }
+}
+function plainLineOf(locus) { return plain.value.split("\n").findIndex((line) => parsePlainLine(line)?.locus === locus) + 1; }
+function caretLineText() {
+  const v = plain.value, p = plain.selectionStart, start = v.lastIndexOf("\n", p - 1) + 1;
+  const end = v.indexOf("\n", p);
+  return v.slice(start, end < 0 ? v.length : end);
+}
+function deactivate() {
+  if (!active) return;
+  rowOf(active)?.classList.remove("active");
+  layer.querySelector(`g.locus[data-locus="${CSS.escape(active)}"]`)?.classList.remove("active");
+  active = null;
+}
+function followCaret() {
+  if (mode !== "text") return;
+  const locus = parsePlainLine(caretLineText())?.locus ?? null;
+  if (locus !== caretLocus) {
+    caretLocus = locus;
+    if (locus) activate(locus, true); else deactivate();
+  }
+  refreshPlainZl();
+}
+function refreshPlainZl() {
+  const z = $("plain-zl");
+  if (!caretLocus || !byLocus[caretLocus]) { z.innerHTML = `<span class="hint">ZL of the cursor line</span>`; return; }
+  const line = byLocus[caretLocus], d = differs(caretLocus);
+  const where = line.polygons.length ? "" : ` · <span class="unplaced">no position on the scan</span>`;
+  const error = lineErrors[caretLocus] ? `<div class="error-text">${esc(lineErrors[caretLocus])}</div>` : "";
+  z.innerHTML = `<span class="locus">${esc(caretLocus)}</span>${line.kind === "L" ? " · label" : ""}${where}`
+    + `<div class="zl">${d ? markedHtml(line.zl, state[caretLocus].text) : esc(line.zl)}</div>${error}`;
+}
+function caretToLocus(locus) {
+  const lines = plain.value.split("\n");
+  let offset = 0;
+  for (let index = 0; index < lines.length; index++) {
+    const m = /^\s*(\S+)\s*/.exec(lines[index]);
+    if (m && m[1] === locus) {
+      const at = offset + m[0].length;
+      plain.focus({ preventScroll: true });
+      plain.setSelectionRange(at, at);
+      scrollPlainTo(index);
+      followCaret();
+      return;
+    }
+    offset += lines[index].length + 1;
+  }
+}
+function scrollPlainTo(index) {
+  const style = getComputedStyle(plain), height = parseFloat(style.lineHeight), top = index * height + parseFloat(style.paddingTop);
+  if (top < plain.scrollTop || top + height > plain.scrollTop + plain.clientHeight) plain.scrollTop = top - plain.clientHeight / 3;
+  plain.scrollLeft = 0;
+}
+plain.addEventListener("input", () => { if (data.read_only) return; syncFromPlain(); markDirty(); followCaret(); });
+for (const kind of ["keyup", "mouseup", "focus"]) plain.addEventListener(kind, followCaret);
+plain.addEventListener("keydown", (e) => {
+  if (e.key !== "Tab" || e.ctrlKey || e.altKey || e.metaKey) return;
+  e.preventDefault();
+  if (plain.readOnly || e.shiftKey) return;
+  if (!document.execCommand("insertText", false, "\t")) { plain.setRangeText("\t", plain.selectionStart, plain.selectionEnd, "end"); plain.dispatchEvent(new Event("input")); }
+});
+applyMode();
 
 /* ---------- zoom and pan ---------- */
 function applyView() { stage.style.transform = `translate(${view.x}px, ${view.y}px) scale(${view.s})`; placeFloat(); }

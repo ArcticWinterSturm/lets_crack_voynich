@@ -31,6 +31,35 @@ def test_a_file_comes_back_byte_for_byte_through_the_editor(page):
     assert all(to_file(to_display(line.body)) == line.found_body for line in reading.lines)
 
 
+@pytest.mark.parametrize("page", PAGES)
+def test_a_file_comes_back_byte_for_byte_through_the_text_view(page):
+    raw = (READINGS / f"{page}.txt").read_bytes()
+    reading = ReadingFile.parse(raw.decode("utf-8"))
+    header, body = reading.text_box()
+    assert header.startswith("# ") and not body.startswith("#")
+    for locus, fields in reading.edited_from_text_box(body).items():
+        line = reading.line(locus)
+        line.body, line.note = to_file(fields["text"]), fields["note"]
+
+    assert reading.render().encode("utf-8") == raw
+
+
+def body_lines(page):
+    return ReadingFile.parse((READINGS / f"{page}.txt").read_text(encoding="utf-8")).text_box()[1].split("\n")
+
+
+def test_a_text_view_with_a_lost_or_moved_locus_or_blank_line_is_refused():
+    reading = ReadingFile.parse((READINGS / "f49v.txt").read_text(encoding="utf-8"))
+    lines = body_lines("f49v")
+    blank = lines.index("")
+    deleted = lines[:3] + lines[4:]
+    swapped = lines[:3] + [lines[4], lines[3]] + lines[5:]
+    no_blank = lines[:blank] + lines[blank + 1 :]
+    for broken, number in ((deleted, 4), (swapped, 4), (no_blank, blank + 1)):
+        with pytest.raises(ValueError, match=f"^line {number}:"):
+            reading.edited_from_text_box("\n".join(broken))
+
+
 def test_bench_forms_show_as_eva_and_go_back():
     body = "k{e[s|r|d]e}or {pee|epe|eep}ok{ee}ol {ee}{fee|efe|eef}ey {kee|eke|eek}y {tee|ete|eet}ol"
     shown = to_display(body)
@@ -158,3 +187,38 @@ def test_f66r_is_read_only(server):
     status, _ = call(f"{url}/api/page/f66r", {"hash": page["hash"], "lines": lines_of(page)})
     assert status == 403
     assert (readings / "f66r.txt").read_bytes() == original
+
+
+def test_saving_the_text_view_without_an_edit_writes_nothing(server):
+    url, readings = server
+    before = (readings / "f49v.txt").stat().st_mtime_ns
+    _, page = call(f"{url}/api/page/f49v")
+    status, answer = call(f"{url}/api/page/f49v", {"hash": page["hash"], "body": page["body"]})
+    assert (status, answer["written"]) == (200, False)
+    assert (readings / "f49v.txt").stat().st_mtime_ns == before
+
+
+def test_saving_an_edit_in_the_text_view_changes_only_that_line(server):
+    url, readings = server
+    original = (readings / "f49v.txt").read_text(encoding="utf-8")
+    _, page = call(f"{url}/api/page/f49v")
+    lines = page["body"].split("\n")
+    number = next(i for i, line in enumerate(lines) if line.startswith("f49v.4\t"))
+    lines[number] = "f49v.4\t{ch}ol daiin\t# mine"
+    status, answer = call(f"{url}/api/page/f49v", {"hash": page["hash"], "body": "\n".join(lines) + "\n"})
+    assert (status, answer["written"]) == (200, True)
+
+    written = (readings / "f49v.txt").read_text(encoding="utf-8")
+    changed = [(a, b) for a, b in zip(original.splitlines(), written.splitlines()) if a != b]
+    assert len(written.splitlines()) == len(original.splitlines())
+    assert changed and len(changed) == 1 and changed[0][1] == "f49v.4\t{ee}ol daiin\t# mine"
+
+
+def test_a_text_view_without_a_locus_writes_nothing(server):
+    url, readings = server
+    original = (readings / "f49v.txt").read_bytes()
+    _, page = call(f"{url}/api/page/f49v")
+    lines = page["body"].split("\n")
+    status, answer = call(f"{url}/api/page/f49v", {"hash": page["hash"], "body": "\n".join(lines[:2] + lines[3:])})
+    assert status == 400 and "line 3:" in answer["error"]
+    assert (readings / "f49v.txt").read_bytes() == original
