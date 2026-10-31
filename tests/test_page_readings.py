@@ -10,7 +10,7 @@ import reading_templates as rt
 from q_marker import tokenize
 from canon_alphabet import unit_readings
 
-UNREAD = [p for p in pr.FIVE_PAGES if not pr.is_read(p)]
+UNREAD = [p for p in pr.TEMPLATE_PAGES if not pr.is_read(p)]
 
 
 @pytest.fixture
@@ -35,7 +35,7 @@ def test_a_page_he_has_not_read_is_still_the_fresh_template(page):
     assert (pr.READINGS_DIR / f"{page}.txt").read_text(encoding="utf-8") == fresh
 
 
-@pytest.mark.parametrize("page", pr.FIVE_PAGES)
+@pytest.mark.parametrize("page", pr.TEMPLATE_PAGES)
 def test_the_zl_rendering_reads_back_to_the_units_of_zl_word_by_word(page):
     words = zl_words(page)
     for line in pr.load(page, "zl"):
@@ -54,7 +54,7 @@ def flat(units):
     return "".join(g for unit in units for g in unit[0])
 
 
-@pytest.mark.parametrize("page", pr.FIVE_PAGES)
+@pytest.mark.parametrize("page", pr.TEMPLATE_PAGES)
 def test_no_word_is_lost_between_the_file_and_the_loader(page):
     for raw in (pr.READINGS_DIR / f"{page}.txt").read_text(encoding="utf-8").splitlines():
         if not raw.strip() or raw.startswith("#"):

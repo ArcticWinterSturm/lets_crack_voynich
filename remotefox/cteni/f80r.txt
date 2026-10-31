@@ -1,0 +1,65 @@
+# Čtení f80r ze skenu: tvoje čtení, zlatý standard. Výchozí text je strojový převod přepisu ZL do abecedy kola, ne pravda. Nic se odsud nepřepisuje automaticky; soubor se načte, až to řekneš.
+# Sken: http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f80r.jpg.html
+# Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {kee|eke|eek} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
+# Zápis: {ee} = v ZL ch, čteno jako lavice ee (HYPOTÉZA: ch = ee, ne jisté); ee bez závorek = dvě samostatná e; {e[s|r|d]e} = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {kee|eke|eek} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
+# Dál: běh čárek mimo rodinu a = i; m místo g, d místo j, in místo b, an místo u, e místo holého h a c; r a s, f a p drženo zvlášť, jak píše ZL (r/s ověř podle skenu).
+# Mezera = mezera mezi slovy, čárka = nejistá mezera (jako v ZL), / = přerušení kresbou, _ = znak, který ZL nepřečetl, (169) = očíslovaný znak jako na kole.
+
+f80r.1	toroly	# popisek (v ZL mimo odstavec)
+f80r.2	ol{ee}dy
+f80r.3	okaly
+f80r.4	okolo
+f80r.5	okary
+f80r.6	opor
+f80r.7	olky
+f80r.8	otal{e[s|r|d]e}edy
+f80r.9	okar
+f80r.10	okan
+
+f80r.11	pdol f{e[s|r|d]e}edy q(207)polkain o{tee|ete|eet}or ok{ee}dy qokeedy qop{ee}eol / olkoin y,dar{e[s|r|d]e}ey	# slovo 3: v ZL spojené tahy
+f80r.12	dyk{e[s|r|d]e}y ol,ot{ee}edy qokain qotain {ee}{kee|eke|eek}ey qokain okal qotain okedy qo,l,r
+f80r.13	t{ee}edy qotair {ee}eol qokal qokal {ee}eety qokaiin qokar qokain {ee}edy qokam
+f80r.14	solkain {e[s|r|d]e}l lky {ee}{tee|ete|eet}y qokain qot{ee}y qotal dy {ee}{kee|eke|eek}y l{ee}ey qotar otal
+f80r.15	qokedy qokeedy {ee}e{kee|eke|eek}y ol{ee}edy qokain {ee}ey qoke{ee}{kee|eke|eek}y otar {ee}eoltain sy
+f80r.16	sol{ee}edy qokeedy qokar ol {ee}edy qokain {e[s|r|d]e}e{tee|ete|eet}y qokeedy saltar {ee}kain oty
+f80r.17	solky {e[s|r|d]e}e{kee|eke|eek}y {e[s|r|d]e}eky {e[s|r|d]e}keol qokar {e[s|r|d]e}eky {ee}etain ol olkar okain {e[s|r|d]e}eky qokal da{_|y}	# slovo 13: ZL váhá
+f80r.18	paiin {e[s|r|d]e}eol qokain {ee}ety qokeedy qokar {e[s|r|d]e}{tee|ete|eet}y qotol {e[s|r|d]e}e{tee|ete|eet}y qokain olkam
+f80r.19	d{ee}eol {e[s|r|d]e}edy qok{eel|al} qotaiin {ee}tal s{ee}{tee|ete|eet}y qokal {ee}{tee|ete|eet}y qokain okain oloky	# slovo 3: ZL váhá
+f80r.20	qoteedy,keey qokain {ee}{kee|eke|eek}y qoty dal{ee}ed otain {e[s|r|d]e}edy qokair {e[s|r|d]e}ey dalom
+f80r.21	{e[s|r|d]e}edy qokey {e[s|r|d]e}{kee|eke|eek}ey qotar {ee}{kee|eke|eek}y otol teol {e[s|r|d]e}eol qotal oltain {ee}{tee|ete|eet}y
+f80r.22	qokeedy qol {e[s|r|d]e}e{tee|ete|eet}y qokalkeol qoky qokal {e[s|r|d]e}edy sal olkain {e[s|r|d]e}ey qokl
+f80r.23	y{e[s|r|d]e}ey l {e[s|r|d]e}ey,kaiin lor aiiin {e[s|r|d]e}{tee|ete|eet}y p{ee}ey,ty ol keedy,tar oky lar
+f80r.24	lol {ee}ey {r|_}{ee}y r,ol dain oty qoty otalor {e[s|r|d]e}e{kee|eke|eek}y olkeey ral {ee}edy{or|ar}	# slovo 3: ZL váhá; slovo 13: ZL váhá
+f80r.25	dar {e[s|r|d]e}eal {ee}eeky okain sol l{e[s|r|d]e}edy dol {ee}e{tee|ete|eet}y orol eeesal olo teol ory
+f80r.26	l{ee}ol dar {e[s|r|d]e}e{tee|ete|eet}y otedy qol ol{ee}eedy op{ee}eeky qot{ee}y qokaiin otair olky
+f80r.27	lol {e[s|r|d]e}ar otaiin olkaiin ol olkain oraiin olor {ee}e{tee|ete|eet}y olor
+
+f80r.28	p{ee}eolkal dal kor{ee}y qotey qoty r{ee}edy qokal olkol{e[s|r|d]e}edy {ee}ty
+f80r.29	ok{ee}ey qoky {ee}edy qokain {e[s|r|d]e}edy qol {e[s|r|d]e}eey qokal dar,ary
+f80r.30	d{e[s|r|d]e}edy qokal {ee}{tee|ete|eet}y qokain {e[s|r|d]e}edy okaiin {e[s|r|d]e}ey dainol
+f80r.31	qokal {ee}e{tee|ete|eet}y sol {ee}ey okalol okaly qokeedy oly
+f80r.32	sol{ee}ey qoky r {ee}eykain {e[s|r|d]e}e{kee|eke|eek}y qokain okain ol
+f80r.33	sol{ee}ey qokeey lkar otal olkeey okain {e[s|r|d]e}e{tee|ete|eet}y ol
+
+f80r.34	e(132)ee(133)eey r{ee}eky {e[s|r|d]e}ep{ee}edy qokar ol qo{kee|eke|eek}ey ol{ee}ey qokedy koroin y	# slovo 1: v ZL spojené tahy
+f80r.35	olkeey l,{e[s|r|d]e}eol qokeey {e[s|r|d]e}edy qol {e[s|r|d]e}edy qokain {e[s|r|d]e}ey qoty qokain qokady
+f80r.36	qokeey r{ee}ey tain oteey qokain {e[s|r|d]e}ekaiin {e[s|r|d]e}e{kee|eke|eek}y qol{e[s|r|d]e}ey qokain ol lom
+f80r.37	sol olkeeey otar or{ee}ey qokeey ltalor olor qokaiin ol {e[s|r|d]e}ey qotor,alom
+f80r.38	sor olky qoty,ty,tor {e[s|r|d]e}eyky t,otol op{ee}edy qokain {e[s|r|d]e}eky qokain ol
+f80r.39	qokeedy qokail oteey otain {e[s|r|d]e}edy ykeey rar {al|ol}{e[s|r|d]e}ees	# slovo 8: ZL váhá
+
+f80r.40	torol{e[s|r|d]e}sdy op{ee}ey {e[s|r|d]e}ep{ee}y qotain {e[s|r|d]e}{tee|ete|eet}y qokedy daly
+f80r.41	tolkain otal {ee}edy qokar ol {e[s|r|d]e}edy {ee}e{kee|eke|eek}y or,oly
+f80r.42	y,{ee}eeytal {ee}e{tee|ete|eet}y qokain qokain {ee}e{tee|ete|eet}y qokain ol
+f80r.43	sor {e[s|r|d]e}e{kee|eke|eek}y qokar {ee}e{kee|eke|eek}y okain {e[s|r|d]e}e{kee|eke|eek}y qokeey ly
+f80r.44	qokain {e[s|r|d]e}{kee|eke|eek}y qokolkain {ee}edy qokain {ee}e{tee|ete|eet}y lor
+f80r.45	okain {e[s|r|d]e}edy qokan {ee}edy qotain {ee}eky lteey lolom
+f80r.46	qokain {ee}eey olkain {e[s|r|d]e}edy qokain orol s
+
+f80r.47	pol{ee}y efaloir okain okaiin {ee}eey,kaiin ylor olkeey qokal
+f80r.48	sal {e[s|r|d]e}y loin {ee}eey qotl {e[s|r|d]e}ety {e[s|r|d]e}eoky qokaiin {ee}eey ram
+f80r.49	t{in|ain} {ee}ey ral,k{ar|ir} {ee}ey lkl ol {e[s|r|d]e}ees okaiin olky,oklor	# slovo 1: ZL váhá; slovo 4: ZL váhá
+f80r.50	lol {ee}ey saiin {e[s|r|d]e}ety okaiiin {e[s|r|d]e}eor t{ee}ey lkaiin okainy
+f80r.51	talkl ol s,al {ee}eoly daiin otaly otain {ee}ey lkain olom
+f80r.52	sol,tl {e[s|r|d]e}ey qokl{ee}eey lkaiin ol olor aiin,y,daiin {ee}eol,kain
+f80r.53	lol eey l{ee}ey qokal {ee}eol l{ee}or otlol

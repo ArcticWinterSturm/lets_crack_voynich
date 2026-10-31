@@ -60,6 +60,9 @@ SCANS = {
     "f66r": ["f66r.jpg", "f66r_full.jpg"],
     "f85r1": ["c_85r_part_part_of_85_86_foldout.jpg"],
     "f85r2": ["c_85r_part_86v_part_part_of_85_86_foldout.jpg"],
+    "f111r": ["f111r.jpg"],
+    "f76r": ["f76r.jpg"],
+    "f80r": ["f80r.jpg"],
 }
 
 HEADER = """\

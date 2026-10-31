@@ -16,7 +16,7 @@ from tools.cteni_notation import to_display
 from tools.cteni_notation import ReadingFile
 
 READINGS = Path(page_readings.READINGS_DIR)
-PAGES = ("f49v", "f58r", "f66r", "f85r1", "f85r2")
+PAGES = page_readings.TEMPLATE_PAGES
 
 
 @pytest.mark.parametrize("page", PAGES)

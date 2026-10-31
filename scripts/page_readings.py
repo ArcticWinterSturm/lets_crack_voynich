@@ -61,7 +61,7 @@ from q_marker import PAGE_HEADER
 from canon_alphabet import unit_readings
 
 READ_BY_REMOTEFOX = ("f49v", "f66r", "f58r", "f85r1")
-FIVE_PAGES = ("f66r", "f49v", "f58r", "f85r1", "f85r2")
+TEMPLATE_PAGES = ("f66r", "f49v", "f58r", "f85r1", "f85r2", "f111r", "f76r", "f80r")
 READINGS_DIR = Path("../remotefox/cteni")
 ZL = Path("ZL3b-n.txt")
 BUNDLE = "page_readings.json"
@@ -336,7 +336,7 @@ def main() -> None:
         write_bundle()
         return
     print("RemoteFox's readings against ZL, word by word (units of the canon, main variants; page_readings.py)")
-    print(f"read by him: {', '.join(READ_BY_REMOTEFOX)}; still ZL: {', '.join(p for p in FIVE_PAGES if not is_read(p))}")
+    print(f"read by him: {', '.join(READ_BY_REMOTEFOX)}; still ZL: {', '.join(p for p in TEMPLATE_PAGES if not is_read(p))}")
     for page in READ_BY_REMOTEFOX:
         report(page)
 

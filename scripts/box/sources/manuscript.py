@@ -204,7 +204,7 @@ def page_source(page: str, by_him: bool, reading: str) -> Source:
         note = "" if local.exists() else f"from the bundle {paths.relative(paths.READINGS_BUNDLE)}"
         return text_source(paths.relative(local), page_readings.read_text(page), "remotefox", note)
 
-    if reading == "remotefox" and page in page_readings.FIVE_PAGES:
+    if reading == "remotefox" and page in page_readings.TEMPLATE_PAGES:
         return file_source(paths.TOKENS, "zl", f"{ZL_NOTE}; remotefox/cteni/{page}.txt not filled yet (= ZL)")
     return file_source(paths.TOKENS, "zl", ZL_NOTE)
 

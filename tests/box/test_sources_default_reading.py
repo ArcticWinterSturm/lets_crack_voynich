@@ -23,11 +23,11 @@ def test_the_default_text_of_a_read_page_is_his_file_word_for_word():
 
 def test_the_read_pages_are_the_files_he_has_filled():
     with paths.in_data():
-        filled = {name for name in pr.FIVE_PAGES if (pr.READINGS_DIR / f"{name}.txt").read_text(encoding="utf-8") != rt.HEADER.format(page=name, scan=rt.scan_line(name)) + "\n" + pr.zl_template(name)}
+        filled = {name for name in pr.TEMPLATE_PAGES if (pr.READINGS_DIR / f"{name}.txt").read_text(encoding="utf-8") != rt.HEADER.format(page=name, scan=rt.scan_line(name)) + "\n" + pr.zl_template(name)}
     assert set(sources.read_pages()) == filled
 
 
-@pytest.mark.parametrize("name", [p for p in pr.FIVE_PAGES if p not in pr.READ_BY_REMOTEFOX])
+@pytest.mark.parametrize("name", [p for p in pr.TEMPLATE_PAGES if p not in pr.READ_BY_REMOTEFOX])
 def test_a_template_he_has_not_filled_is_zl_and_says_so(name):
     (source,) = sources.page(name).provenance
     assert source.reading == "zl" and "not filled" in source.note
