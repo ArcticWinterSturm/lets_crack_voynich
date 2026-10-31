@@ -9,6 +9,8 @@ Web, údržba a refaktoring. Import `from tools.site.cli import main`; z kořene
 
 | skript | co dělá |
 |---|---|
+| `cteni_editor.py` | Editor jeho čtení v prohlížeči: sken stránky s textem řádků přes polohy z `data/line_boxes`, text v EVA (`{ch}`, `{sh}`, `{ckh}` …), u řádku převod ZL a zvýrazněné rozdíly, autosave zpět do souboru čtení v zápisu kola (převod `cteni_notation.py`). Jen stdlib: `python3 scripts/tools/cteni_editor.py [stránka]` z kořene repa. |
+| `cteni_notation.py` | Převod zápisu souborů čtení na EVA v závorkách a zpět (bijektivní na lavicích kola) a soubor čtení jako editovatelné řádky, které se bez úpravy vrátí bajt po bajtu. |
 | `clean_sync.py` | Maže konfliktní kopie Syncthingu, jejichž obsah už je v živém souboru nebo v gitu; ostatní vypíše. |
 | `corpus_table.py` | Píše docs/distributed/korpusy/jazyky_skupiny.md: každá jazyková skupina z data/period s velikostí, písmem a odkazem na manifest zdroje. |
 

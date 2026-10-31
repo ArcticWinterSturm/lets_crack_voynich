@@ -15,7 +15,7 @@ Importy absolutně z kořene `scripts/` (`from pool.lamac_api import Api`, `from
 | [bruteforcers/](bruteforcers/README.md) | lamače poolu (`geo_readback`, `label_readback`) |
 | [pool/](pool/README.md) | provoz poolu: klient fronty, nasazení, bootstrap, dashboard |
 | [figures/](figures/README.md) | obrázky a jejich pomocníci |
-| [tools/](tools/README.md) | web (`tools/site`), refaktoring (`tools/refaktor`), údržba |
+| [tools/](tools/README.md) | web (`tools/site`), refaktoring (`tools/refaktor`), editor jeho čtení (`tools/cteni_editor.py`), údržba |
 | [archive/](archive/README.md) | zamrzlý doklad, nespouští se |
 | toplevel | runner `lamac_queue.py`, vstup webu `build_site.py`, tenké vstupy `lamac_api.py`, `lamac_dashboard.py`, `lamac_pull.py`, VM (`wheel_vm*`, zamčené do VM2) a moduly s cílem v `box/`, které čekají na přesun (`lines`, `corpus`, `canon_alphabet` …) |
 

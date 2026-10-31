@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Čtení stránky</title>
+<style>
+:root {
+  --bg: #1d1f21; --panel: #26292c; --ink: #e8e6e3; --muted: #9a9a96; --line: #3a3e42;
+  --accent: #5fb3f9; --diff: #ff9f43; --bad: #ff5c5c; --ok: #4cd07d;
+  --overlay-bg: rgba(255, 252, 235, 0.88); --overlay-opacity: 0.85; --overlay-ink: #10233f; --overlay-diff: #c0392b;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font: 14px/1.35 system-ui, sans-serif; }
+body { display: flex; overflow: hidden; }
+#viewer { position: relative; flex: 1; overflow: hidden; background: #111; cursor: grab; }
+#viewer.dragging { cursor: grabbing; }
+#stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+#stage img, #stage svg { position: absolute; left: 0; top: 0; display: block; }
+#stage img { user-select: none; -webkit-user-drag: none; }
+svg .locus polygon.outline { fill: transparent; stroke: rgba(95, 179, 249, 0.55); stroke-width: 2; vector-effect: non-scaling-stroke; cursor: text; }
+svg .locus.diff polygon.outline { stroke: var(--diff); }
+svg .locus.active polygon.outline { stroke: #fff; stroke-width: 3; fill: rgba(95, 179, 249, 0.12); }
+svg .locus.bad polygon.outline { stroke: var(--bad); stroke-width: 3; }
+svg .text { pointer-events: none; opacity: var(--overlay-opacity); }
+svg .text polygon.back { fill: var(--overlay-bg); stroke: none; }
+svg .text text { fill: var(--overlay-ink); font-family: "DejaVu Sans Mono", ui-monospace, monospace; }
+svg .text tspan.changed { fill: var(--overlay-diff); font-weight: bold; }
+#viewer.no-overlay svg .text, svg .locus.active .text { display: none; }
+#toolbar { position: absolute; top: 8px; left: 8px; right: 8px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; z-index: 5; pointer-events: none; }
+#toolbar > * { pointer-events: auto; }
+#toolbar button, #toolbar select, #toolbar label.box { background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 5px 9px; font: inherit; cursor: pointer; }
+#toolbar label.box { display: inline-flex; gap: 6px; align-items: center; }
+#status { padding: 5px 10px; border-radius: 6px; background: var(--panel); border: 1px solid var(--line); font-weight: 600; }
+#status.saved { color: var(--ok); } #status.dirty { color: var(--diff); } #status.saving { color: var(--accent); } #status.error { color: #fff; background: var(--bad); }
+#banner { position: absolute; left: 8px; right: 8px; bottom: 8px; z-index: 6; padding: 8px 12px; border-radius: 6px; background: var(--bad); color: #fff; white-space: pre-wrap; }
+#banner.info { background: #3d4a5c; }
+#float { position: absolute; z-index: 7; background: var(--panel); border: 1px solid var(--accent); border-radius: 8px; padding: 8px; box-shadow: 0 6px 24px rgba(0,0,0,.5); min-width: 520px; cursor: default; }
+#float .head { display: flex; justify-content: space-between; color: var(--muted); font-size: 12px; margin-bottom: 4px; }
+#side { width: 600px; max-width: 45vw; overflow-y: auto; border-left: 1px solid var(--line); background: var(--panel); }
+#side header { position: sticky; top: 0; background: var(--panel); padding: 10px 12px; border-bottom: 1px solid var(--line); z-index: 2; }
+#side header .file { color: var(--muted); font-size: 12px; }
+#side header .legend { color: var(--muted); font-size: 12px; margin-top: 4px; }
+.row { padding: 6px 12px 7px; border-bottom: 1px solid #2e3236; border-left: 4px solid transparent; }
+.row.paragraph { margin-top: 14px; border-top: 1px solid var(--line); }
+.row.diff { border-left-color: var(--diff); }
+.row.active { background: #2f3a46; }
+.row.bad { border-left-color: var(--bad); }
+.row .meta { display: flex; gap: 8px; align-items: baseline; color: var(--muted); font-size: 12px; }
+.row .meta .locus { color: var(--ink); font-weight: 600; cursor: pointer; }
+.row .meta .unplaced { color: #c9a227; }
+.text-input, .note-input { width: 100%; background: #15171a; color: var(--ink); border: 1px solid var(--line); border-radius: 5px; padding: 4px 6px; }
+.text-input { font: 16px/1.3 "DejaVu Sans Mono", ui-monospace, monospace; resize: none; overflow: hidden; display: block; }
+.note-input { font: 12px/1.3 system-ui, sans-serif; color: #c8c4b8; margin-top: 3px; }
+.text-input:focus, .note-input:focus { outline: 2px solid var(--accent); border-color: transparent; }
+.text-input[readonly] { opacity: .75; }
+.zl { font: 14px/1.3 "DejaVu Sans Mono", ui-monospace, monospace; color: var(--muted); padding: 2px 7px 0; white-space: pre-wrap; }
+.zl::before { content: "ZL  "; color: #6c6c68; font-family: system-ui, sans-serif; font-size: 11px; }
+.zl .changed, .mine .changed { color: var(--diff); font-weight: 700; }
+.error-text { color: var(--bad); font-size: 12px; }
+.hint { color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+<div id="viewer">
+  <div id="stage"><img id="scan" alt=""><svg id="layer"></svg></div>
+  <div id="toolbar">
+    <select id="page-select" title="stránka"></select>
+    <button id="zoom-in" title="přiblížit (+)">+</button>
+    <button id="zoom-out" title="oddálit (−)">−</button>
+    <button id="fit-height" title="celá výška">výška</button>
+    <button id="fit-width" title="celá šířka">šířka</button>
+    <label class="box" title="F2"><input type="checkbox" id="overlay-on" checked> text přes sken</label>
+    <label class="box">krytí textu <input type="range" id="overlay-opacity" min="0" max="100" value="85"></label>
+    <button id="save" title="Ctrl+S">Uložit</button>
+    <span id="status" class="saved">uloženo</span>
+  </div>
+  <div id="float" hidden>
+    <div class="head"><span id="float-locus"></span><span>Enter / Tab další · Shift+Tab předchozí · Esc zavřít</span></div>
+    <textarea class="text-input" id="float-text" rows="1" spellcheck="false" autocomplete="off"></textarea>
+    <div class="zl" id="float-zl"></div>
+    <input class="note-input" id="float-note" placeholder="poznámka (# …)" spellcheck="false" autocomplete="off">
+  </div>
+  <div id="banner" hidden></div>
+</div>
+<aside id="side">
+  <header>
+    <div><b id="page-title"></b> <span class="file" id="file-name"></span></div>
+    <div class="legend">Píšeš EVA: <code>{ch}</code> <code>{sh}</code> <code>{ckh}</code> <code>{cth}</code> <code>{cph}</code> <code>{cfh}</code> (nebo holé <code>ch</code>, <code>sh</code> …) se uloží jako lavice kola (<code>{ee}</code>, <code>{e[s|r|d]e}</code>, <code>{kee|eke|eek}</code> …); <code>ee</code> bez závorek jsou dvě <code>e</code>. Oranžový okraj = řádek se liší od převodu ZL. Ukládá se samo 1,5 s po poslední změně.</div>
+    <div class="legend" id="read-only-note"></div>
+  </header>
+  <div id="rows"></div>
+</aside>
+<script>
+"use strict";
+const SVG = "http://www.w3.org/2000/svg";
+const AUTOSAVE_MS = 1500;
+const $ = (id) => document.getElementById(id);
+const viewer = $("viewer"), stage = $("stage"), layer = $("layer"), img = $("scan");
+let data = null;            // the page as the server sent it
+let state = {};             // locus -> {text, note}
+let order = [];             // loci in file order
+let byLocus = {};           // locus -> line of the page
+let view = { s: 1, x: 0, y: 0 };
+let active = null;
+let dirty = false, saving = false, again = false, timer = null, lineErrors = {};
+
+function setStatus(kind, text) { const s = $("status"); s.className = kind; s.textContent = text; }
+function banner(text, info) { const b = $("banner"); b.hidden = !text; b.textContent = text || ""; b.className = info ? "info" : ""; }
+
+async function loadPage(page) {
+  const answer = await fetch(`/api/page/${encodeURIComponent(page)}`);
+  const body = await answer.json();
+  if (!answer.ok) { banner(`Stránku ${page} nejde načíst: ${body.error}`); setStatus("error", "chyba"); return; }
+  data = body;
+  state = {}; byLocus = {}; order = [];
+  for (const line of data.lines) { state[line.locus] = { text: line.text, note: line.note }; byLocus[line.locus] = line; order.push(line.locus); }
+  document.title = `Čtení ${data.page}`;
+  $("page-title").textContent = data.page;
+  $("file-name").textContent = data.file;
+  $("read-only-note").textContent = data.read_only;
+  $("save").disabled = !!data.read_only;
+  const select = $("page-select");
+  select.innerHTML = data.pages.map((p) => `<option${p === data.page ? " selected" : ""}>${p}</option>`).join("");
+  renderRows();
+  if (data.scan) {
+    img.onload = () => { fitHeight(); };
+    img.src = data.scan.url;
+    img.width = data.scan.width; img.height = data.scan.height;
+    layer.setAttribute("viewBox", `0 0 ${data.scan.width} ${data.scan.height}`);
+    layer.setAttribute("width", data.scan.width); layer.setAttribute("height", data.scan.height);
+    renderLayer();
+  }
+  const placed = data.lines.filter((l) => l.polygons.length).length;
+  banner(data.read_only || (placed ? "" : "Tahle stránka nemá na skenu nalezené řádky; edituj v seznamu vpravo."), true);
+  setStatus("saved", data.read_only ? "jen ke čtení" : "uloženo");
+}
+
+/* ---------- words and differences ---------- */
+function splitWords(text) { return text.split(/(\s*\/\s*|\s*,\s*|\s+)/); }
+function changedFlags(a, b) {
+  // which words of a are not in a longest common subsequence with b (words at even indices of splitWords)
+  const wa = a.filter((_, i) => i % 2 === 0), wb = b.filter((_, i) => i % 2 === 0);
+  const n = wa.length, m = wb.length, t = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) t[i][j] = wa[i] === wb[j] ? t[i + 1][j + 1] + 1 : Math.max(t[i + 1][j], t[i][j + 1]);
+  const flags = new Array(n).fill(true);
+  let i = 0, j = 0;
+  while (i < n && j < m) { if (wa[i] === wb[j]) { flags[i] = false; i++; j++; } else if (t[i + 1][j] >= t[i][j + 1]) i++; else j++; }
+  return flags;
+}
+function markedHtml(text, other) {
+  const pieces = splitWords(text), flags = changedFlags(pieces, splitWords(other));
+  return pieces.map((p, i) => i % 2 ? esc(p) : (flags[i / 2] ? `<span class="changed">${esc(p)}</span>` : esc(p))).join("");
+}
+function esc(s) { return s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function differs(locus) { return state[locus].text.trim() !== byLocus[locus].zl; }
+
+/* ---------- list beside the scan ---------- */
+function renderRows() {
+  const rows = $("rows");
+  rows.innerHTML = "";
+  for (const locus of order) {
+    const line = byLocus[locus];
+    const row = document.createElement("div");
+    row.className = "row" + (line.paragraph ? " paragraph" : "");
+    row.dataset.locus = locus;
+    const where = line.polygons.length ? "" : `<span class="unplaced">bez polohy na skenu</span>`;
+    const kind = line.kind === "L" ? "popisek" : "";
+    row.innerHTML = `<div class="meta"><span class="locus" title="ukázat na skenu">${locus}</span><span>${kind}</span>${where}</div>
+      <textarea class="text-input" rows="1" spellcheck="false" autocomplete="off"></textarea>
+      <div class="zl"></div>
+      <input class="note-input" placeholder="poznámka (# …)" spellcheck="false" autocomplete="off">
+      <div class="error-text"></div>`;
+    const text = row.querySelector(".text-input"), note = row.querySelector(".note-input");
+    text.value = state[locus].text; note.value = state[locus].note;
+    text.readOnly = note.readOnly = !!data.read_only;
+    text.addEventListener("input", () => edit(locus, "text", text.value, text));
+    note.addEventListener("input", () => edit(locus, "note", note.value, note));
+    text.addEventListener("focus", () => activate(locus, true));
+    note.addEventListener("focus", () => activate(locus, true));
+    for (const input of [text, note]) input.addEventListener("keydown", (e) => navigate(e, locus));
+    row.querySelector(".locus").addEventListener("click", () => activate(locus, true));
+    rows.appendChild(row);
+    fitHeightOf(text);
+    refreshRow(locus);
+  }
+}
+function rowOf(locus) { return document.querySelector(`.row[data-locus="${CSS.escape(locus)}"]`); }
+function refreshRow(locus) {
+  const row = rowOf(locus), d = differs(locus);
+  row.classList.toggle("diff", d);
+  row.classList.toggle("bad", !!lineErrors[locus]);
+  row.querySelector(".zl").innerHTML = d ? markedHtml(byLocus[locus].zl, state[locus].text) : esc(byLocus[locus].zl);
+  row.querySelector(".error-text").textContent = lineErrors[locus] || "";
+}
+
+/* ---------- the layer over the scan ---------- */
+function bbox(polygons) {
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  for (const poly of polygons) for (const [x, y] of poly) { x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y); }
+  return { x0, y0, x1, y1 };
+}
+function renderLayer() {
+  layer.innerHTML = "";
+  for (const locus of order) {
+    const line = byLocus[locus];
+    if (!line.polygons.length) continue;
+    const g = document.createElementNS(SVG, "g");
+    g.setAttribute("class", "locus"); g.dataset.locus = locus;
+    const title = document.createElementNS(SVG, "title");
+    g.appendChild(title);
+    const t = document.createElementNS(SVG, "g");
+    t.setAttribute("class", "text");
+    g.appendChild(t);
+    for (const poly of line.polygons) {
+      const p = document.createElementNS(SVG, "polygon");
+      p.setAttribute("class", "outline");
+      p.setAttribute("points", poly.map(([x, y]) => `${x},${y}`).join(" "));
+      g.appendChild(p);
+    }
+    g.addEventListener("click", (e) => { if (!moved) { e.stopPropagation(); activate(locus, false); openFloat(locus); } });
+    layer.appendChild(g);
+    refreshOverlay(locus);
+  }
+}
+function baselines(polygons) {
+  // a polygon of line_boxes is the top edge left to right, then the bottom edge back; the baseline runs at 3/4 of the band
+  return polygons.map((poly) => {
+    const half = poly.length / 2, top = poly.slice(0, half), bottom = poly.slice(half).reverse();
+    const points = top.map((t, i) => [(t[0] + bottom[i][0]) / 2, t[1] + 0.74 * (bottom[i][1] - t[1])]);
+    const thick = top.map((t, i) => bottom[i][1] - t[1]).sort((a, b) => a - b)[Math.floor(half / 2)];
+    let length = 0;
+    for (let i = 1; i < points.length; i++) length += Math.hypot(points[i][0] - points[i - 1][0], points[i][1] - points[i - 1][1]);
+    return { points, thick, length };
+  });
+}
+function refreshOverlay(locus) {
+  const g = layer.querySelector(`g.locus[data-locus="${CSS.escape(locus)}"]`);
+  if (!g) return;
+  const line = byLocus[locus], text = state[locus].text, d = differs(locus);
+  g.classList.toggle("diff", d);
+  g.classList.toggle("bad", !!lineErrors[locus]);
+  g.querySelector("title").textContent = `${locus}\nty: ${text}\nZL: ${line.zl}`;
+  const t = g.querySelector("g.text");
+  t.innerHTML = "";
+  for (const poly of line.polygons) {
+    const back = document.createElementNS(SVG, "polygon");
+    back.setAttribute("class", "back");
+    back.setAttribute("points", poly.map(([x, y]) => `${x},${y}`).join(" "));
+    t.appendChild(back);
+  }
+  if (!text.trim()) return;
+  const bands = baselines(line.polygons);
+  const path = document.createElementNS(SVG, "path");
+  path.setAttribute("id", `base-${locus}`);
+  path.setAttribute("fill", "none");
+  path.setAttribute("d", bands.map((b) => "M" + b.points.map((q) => q.join(",")).join(" L")).join(" "));
+  t.appendChild(path);
+  const thick = Math.max(...bands.map((b) => b.thick)), length = bands.reduce((a, b) => a + b.length, 0);
+  const el = document.createElementNS(SVG, "text");
+  el.setAttribute("font-size", thick * 0.62);
+  // stretch or squeeze the text to the length of the written line, so words stand roughly over their words
+  el.setAttribute("textLength", Math.max(length - thick * 0.2, 1)); el.setAttribute("lengthAdjust", "spacingAndGlyphs");
+  const along = document.createElementNS(SVG, "textPath");
+  along.setAttribute("href", `#base-${locus}`);
+  const pieces = splitWords(text), flags = changedFlags(pieces, splitWords(line.zl));
+  pieces.forEach((piece, i) => {
+    const span = document.createElementNS(SVG, "tspan");
+    span.textContent = piece;
+    if (i % 2 === 0 && flags[i / 2]) span.setAttribute("class", "changed");
+    along.appendChild(span);
+  });
+  el.appendChild(along);
+  t.appendChild(el);
+}
+
+/* ---------- editing ---------- */
+function fitHeightOf(area) { if (area.tagName !== "TEXTAREA") return; area.style.height = "auto"; area.style.height = `${area.scrollHeight + 2}px`; }
+function edit(locus, field, value, source) {
+  if (data.read_only) return;
+  if (/[\r\n\t]/.test(value)) { value = value.replace(/[\r\n\t]+/g, " "); source.value = value; }
+  state[locus][field] = value;
+  for (const input of inputsOf(locus, field)) { if (input !== source) input.value = value; fitHeightOf(input); }
+  delete lineErrors[locus];
+  refreshRow(locus); refreshOverlay(locus); refreshFloat();
+  markDirty();
+}
+function inputsOf(locus, field) {
+  const row = rowOf(locus), out = [row.querySelector(field === "text" ? ".text-input" : ".note-input")];
+  if (active === locus && !$("float").hidden) out.push($(field === "text" ? "float-text" : "float-note"));
+  return out;
+}
+function activate(locus, show) {
+  if (active && active !== locus) {
+    rowOf(active)?.classList.remove("active");
+    layer.querySelector(`g.locus[data-locus="${CSS.escape(active)}"]`)?.classList.remove("active");
+    if (!$("float").hidden && !$("float").contains(document.activeElement)) closeFloat();
+  }
+  active = locus;
+  const row = rowOf(locus);
+  row.classList.add("active");
+  row.scrollIntoView({ block: "nearest" });
+  const g = layer.querySelector(`g.locus[data-locus="${CSS.escape(locus)}"]`);
+  if (g) { g.classList.add("active"); if (show) showOnScan(locus); }
+}
+function showOnScan(locus) {
+  const b = bbox(byLocus[locus].polygons);
+  const r = viewer.getBoundingClientRect();
+  const sx = view.x + b.x0 * view.s, sy = view.y + b.y0 * view.s, ex = view.x + b.x1 * view.s, ey = view.y + b.y1 * view.s;
+  if (sx < 0 || ex > r.width || sy < 60 || ey > r.height - 160) {
+    view.x = r.width / 2 - ((b.x0 + b.x1) / 2) * view.s;
+    view.y = r.height * 0.35 - ((b.y0 + b.y1) / 2) * view.s;
+    applyView();
+  }
+}
+function openFloat(locus) {
+  if (!byLocus[locus].polygons.length) { closeFloat(); rowOf(locus).querySelector(".text-input").focus(); return; }
+  active = locus;
+  showOnScan(locus);
+  const f = $("float");
+  f.hidden = false;
+  $("float-locus").textContent = locus + (byLocus[locus].kind === "L" ? " · popisek" : "");
+  $("float-text").value = state[locus].text; $("float-note").value = state[locus].note;
+  $("float-text").readOnly = $("float-note").readOnly = !!data.read_only;
+  fitHeightOf($("float-text"));
+  refreshFloat(); placeFloat();
+  $("float-text").focus();
+}
+function closeFloat() { $("float").hidden = true; }
+function refreshFloat() {
+  if ($("float").hidden || !active) return;
+  const d = differs(active);
+  $("float-zl").innerHTML = d ? markedHtml(byLocus[active].zl, state[active].text) : esc(byLocus[active].zl);
+}
+function placeFloat() {
+  if ($("float").hidden || !active || !byLocus[active].polygons.length) return;
+  const b = bbox(byLocus[active].polygons), f = $("float"), r = viewer.getBoundingClientRect();
+  const width = Math.max(520, Math.min((b.x1 - b.x0) * view.s, r.width - 16));
+  f.style.width = `${width}px`;
+  let left = view.x + b.x0 * view.s, top = view.y + b.y1 * view.s + 6;
+  left = Math.max(8, Math.min(left, r.width - width - 8));
+  if (top + f.offsetHeight > r.height - 8) top = view.y + b.y0 * view.s - f.offsetHeight - 6;
+  f.style.left = `${left}px`; f.style.top = `${Math.max(48, top)}px`;
+}
+function navigate(e, locus) {
+  if (e.key === "Enter" || (e.key === "Tab" && !e.shiftKey)) { e.preventDefault(); step(locus, 1); }
+  else if (e.key === "Tab" && e.shiftKey) { e.preventDefault(); step(locus, -1); }
+  else if (e.key === "Escape") { closeFloat(); e.target.blur(); }
+}
+function step(locus, by) {
+  const k = order.indexOf(locus) + by;
+  if (k < 0 || k >= order.length) return;
+  const next = order[k];
+  activate(next, true);
+  if (byLocus[next].polygons.length) openFloat(next);
+  else { closeFloat(); rowOf(next).querySelector(".text-input").focus(); }
+}
+$("float-text").addEventListener("input", (e) => edit(active, "text", e.target.value, e.target));
+$("float-note").addEventListener("input", (e) => edit(active, "note", e.target.value, e.target));
+for (const id of ["float-text", "float-note"]) $(id).addEventListener("keydown", (e) => navigate(e, active));
+
+/* ---------- saving ---------- */
+function markDirty() {
+  dirty = true; setStatus("dirty", "neuloženo");
+  clearTimeout(timer); timer = setTimeout(save, AUTOSAVE_MS);
+}
+async function save() {
+  clearTimeout(timer);
+  if (!data || data.read_only || !dirty) return;
+  if (saving) { again = true; return; }
+  saving = true; dirty = false; setStatus("saving", "ukládám…");
+  let answer, body;
+  try {
+    answer = await fetch(`/api/page/${encodeURIComponent(data.page)}`, {
+      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ hash: data.hash, lines: state }),
+    });
+    body = await answer.json();
+  } catch (error) {
+    answer = { ok: false }; body = { error: `server neodpovídá (${error})` };
+  }
+  saving = false;
+  const before = lineErrors; lineErrors = {};
+  if (answer.ok) {
+    data.hash = body.hash;
+    banner("");
+    setStatus(dirty ? "dirty" : "saved", dirty ? "neuloženo" : (body.written ? "uloženo" : "uloženo (beze změny)"));
+  } else {
+    dirty = true;
+    lineErrors = body.loci || {};
+    const detail = Object.entries(lineErrors).map(([l, m]) => `${l}: ${m}`).join("\n");
+    banner(`${body.error}${detail ? "\n" + detail : ""}`);
+    setStatus("error", "chyba – neuloženo");
+  }
+  for (const locus of new Set([...Object.keys(before), ...Object.keys(lineErrors)])) { refreshRow(locus); refreshOverlay(locus); }
+  if (again) { again = false; if (dirty) save(); }
+}
+$("save").addEventListener("click", () => { dirty = dirty || !!data; save(); });
+window.addEventListener("beforeunload", (e) => { if (dirty || saving) { e.preventDefault(); e.returnValue = ""; } });
+$("page-select").addEventListener("change", async (e) => {
+  if (dirty) await save();
+  if (dirty) { e.target.value = data.page; return; }
+  location.search = `?page=${encodeURIComponent(e.target.value)}`;
+});
+
+/* ---------- zoom and pan ---------- */
+function applyView() { stage.style.transform = `translate(${view.x}px, ${view.y}px) scale(${view.s})`; placeFloat(); }
+function fitHeight() { if (!data?.scan) return; const r = viewer.getBoundingClientRect(); view.s = r.height / data.scan.height; view.x = (r.width - data.scan.width * view.s) / 2; view.y = 0; applyView(); }
+function fitWidth() { if (!data?.scan) return; const r = viewer.getBoundingClientRect(); view.s = r.width / data.scan.width; view.x = 0; view.y = 0; applyView(); }
+function zoomAt(factor, cx, cy) { view.x = cx - (cx - view.x) * factor; view.y = cy - (cy - view.y) * factor; view.s *= factor; applyView(); }
+viewer.addEventListener("wheel", (e) => {
+  if ($("float").contains(e.target)) return;
+  e.preventDefault();
+  const r = viewer.getBoundingClientRect();
+  zoomAt(Math.pow(1.0015, -e.deltaY), e.clientX - r.left, e.clientY - r.top);
+}, { passive: false });
+let drag = null, moved = false;
+viewer.addEventListener("mousedown", (e) => {
+  if (e.button !== 0 || e.target.closest("#toolbar, #float, #banner")) return;
+  drag = { x: e.clientX, y: e.clientY, vx: view.x, vy: view.y }; moved = false;
+});
+window.addEventListener("mousemove", (e) => {
+  if (!drag) return;
+  const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+  if (!moved && Math.hypot(dx, dy) < 4) return;
+  moved = true; viewer.classList.add("dragging");
+  view.x = drag.vx + dx; view.y = drag.vy + dy; applyView();
+});
+window.addEventListener("mouseup", () => { drag = null; viewer.classList.remove("dragging"); setTimeout(() => { moved = false; }, 0); });
+viewer.addEventListener("click", (e) => { if (!moved && !e.target.closest("#toolbar, #float, #banner, g.locus")) closeFloat(); });
+const center = () => { const r = viewer.getBoundingClientRect(); return [r.width / 2, r.height / 2]; };
+$("zoom-in").addEventListener("click", () => zoomAt(1.25, ...center()));
+$("zoom-out").addEventListener("click", () => zoomAt(0.8, ...center()));
+$("fit-height").addEventListener("click", fitHeight);
+$("fit-width").addEventListener("click", fitWidth);
+function setOverlayOpacity() { document.documentElement.style.setProperty("--overlay-opacity", $("overlay-opacity").value / 100); }
+$("overlay-opacity").addEventListener("input", setOverlayOpacity);
+$("overlay-on").addEventListener("change", (e) => viewer.classList.toggle("no-overlay", !e.target.checked));
+window.addEventListener("resize", placeFloat);
+window.addEventListener("keydown", (e) => {
+  if ((e.ctrlKey || e.metaKey) && e.key === "s") { e.preventDefault(); dirty = dirty || !!data; save(); return; }
+  if (e.key === "F2") { e.preventDefault(); const c = $("overlay-on"); c.checked = !c.checked; c.dispatchEvent(new Event("change")); return; }
+  if (e.target.tagName === "TEXTAREA" || (e.target.tagName === "INPUT" && e.target.type !== "checkbox" && e.target.type !== "range")) return;
+  if (e.key === "+" || e.key === "=") zoomAt(1.25, ...center());
+  else if (e.key === "-") zoomAt(0.8, ...center());
+});
+
+loadPage(new URLSearchParams(location.search).get("page") || "f49v");
+</script>
+</body>
+</html>
