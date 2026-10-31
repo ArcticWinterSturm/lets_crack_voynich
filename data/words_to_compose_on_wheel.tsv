@@ -2,3 +2,9 @@
 # Columns: date; locus; word (ZL, EVA); word as in his reading (remotefox/cteni notation); why it is odd (counts from ZL, 37 970 words); his words; status.
 date	locus	zl	his_reading	why	his_words	status
 2026-10-31	f58r.34	ytaipom	ytaipom	only occurrence in ZL; `aip` (a, a stroke, then p) 5 times in the book (taipar, ytaipom, o[k:t]aipchy, ykaipy, kaipy), `aipo` only here; last word of the line	"ytaipom je fakt extremně divné slovo, přidej ho na seznam slov kde je dobré se podívat na to jak by je kolo složilo"	not composed yet
+2026-10-26	f85r1.26	shshdar	{sh}{sh}dar	two benches with s, r or d in a row	"f85r. {sh}{sh}dar tohle je divné slovo ne? jak se tohle na kole stane? 2x vytáhnout "sh""	not composed yet
+2026-10-26	fRos.13	ytedar	ytedar	first of the path of three map labels he asked to read as letters, not pieces	(26 Oct, said not to quote verbatim: map words with an odd feel of entropy; maybe good for reversing the wheel's setting)	path tried in I229 (one-glyph substitution by the laid wheel, no steps): inside nulls; not composed step by step
+2026-10-26	fRos.14	[d:?]dsschx	ddss{sh}x	second of the path; doubled d and s, bench, x; he: possibly a Roman number in letters	"nejsou to kusy slova, jsou to písmena" (to Fable, fRos readings); his 31 Oct recall "ddmm" is this word	tried in I229 as a Roman number and as a projection: inside nulls; not composed step by step
+2026-10-26	fRos.15	daldar	daldas	third of the path; final s, not r (his reading)	(26 Oct, see ytedar)	path tried in I229: inside nulls; not composed step by step
+2026-10-26	fRos.2	olkeeodaiin	olkeeodaiin	on the map, in the circles	(26 Oct, see ytedar)	not composed yet
+2026-10-26	f95v1.7	otardy	otardy	named with the map words	(26 Oct, see ytedar)	not composed yet
