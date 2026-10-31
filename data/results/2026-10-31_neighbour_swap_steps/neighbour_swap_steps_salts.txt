@@ -1,0 +1,10 @@
+The checks and the manuscript under salts 1 to 5 of box.control.streams (the battery's repeat of a control near its
+threshold), canon alphabet, transcription remotefox. Columns: salt; POS: commonest-excess shift and z step (the first
+deciding number, given up); NEG: the same; then z kappa of POS, NEG and the manuscript (the deciding number); the
+manuscript's z step; the manuscript's z of the H deficit. Registered draw (salt 0): neighbour_swap_steps_run.txt.
+
+1 POS step 4 z 20.32 NEG step 14 z 8.37 POS kappa 12.87 NEG kappa -1.78 book kappa -1.71 book step z 1.6 zH -3.05
+2 POS step 4 z 16.89 NEG step 14 z 2.72 POS kappa 12.98 NEG kappa -1.53 book kappa -1.41 book step z 2.2 zH -2.92
+3 POS step 4 z 23.35 NEG step 16 z 2.15 POS kappa 11.94 NEG kappa -3.11 book kappa -2.05 book step z 1.92 zH -3.31
+4 POS step 4 z 20.58 NEG step 11 z 2.71 POS kappa 10.52 NEG kappa -2.78 book kappa -1.71 book step z 2.05 zH -3.23
+5 POS step 4 z 22.03 NEG step 2 z 2.99 POS kappa 12.61 NEG kappa -1.98 book kappa -1.52 book step z 2.03 zH -3.26
