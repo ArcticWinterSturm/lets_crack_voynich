@@ -253,6 +253,7 @@ SCRIPTS = {
     "geo_readback3:": "bruteforcers/geo_readback/geo_readback3.py",
     "label_readback:": "bruteforcers/label_readback/label_readback.py",
     "wheel_vm_power:": "wheel_vm_power.py",
+    "f58r_blind:": "bruteforcers/f58r_blind/f58r_blind.py",
 }
 PROGRAMS = tuple(prefix.removesuffix(":") for prefix in SCRIPTS)
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))
@@ -1756,7 +1757,7 @@ def job_name(job: list[str]) -> str:
         return "sitostav_" + version + ("control" if "--control" in job else f"{values.get('--shard', '0')}of{values.get('--shards', '600')}") + f"_{values.get('--lang', 'ofr')}"
     if job and (job[0].startswith("kostra_p") or job[0] == "ramstav:"):
         return values["--job"]
-    if job and job[0] in ("solverkolo:", "solvermotion:", "verdict:", "sieve_pool:", "survread:", "survdl:", "geo_readback:", "geo_readback2:", "geo_readback3:", "label_readback:", "wheel_vm_power:"):
+    if job and job[0] in ("solverkolo:", "solvermotion:", "verdict:", "sieve_pool:", "survread:", "survdl:", "geo_readback:", "geo_readback2:", "geo_readback3:", "label_readback:", "wheel_vm_power:", "f58r_blind:"):
         return values["--job"]
     if job and job[0] == "seam_constraints:":
         langs = job[job.index("--languages") + 1 : next((i for i in range(job.index("--languages") + 1, len(job)) if job[i].startswith("--")), len(job))] if "--languages" in job else ["all"]

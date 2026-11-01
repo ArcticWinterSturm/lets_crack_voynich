@@ -346,6 +346,7 @@ FAMILY_SAMPLES = {
     "geo_readback3": ["geo_readback3_3aq_plantC1_real_00", "geo_readback3_3aq_manuscript_lines17_02", "geo_readback3_3aq_power_41", "geo_readback3_3aq_timm3_wheel10_03", "geo_readback3b_3aq_plantC1_real_00", "geo_readback3b_3aq_power_63", "geo_readback3c_3aq_power_qq_00", "geo_readback3c_3aq_power_qp_63"],
     "label_readback": ["label_readback_1_plant_00", "label_readback_4_manuscript_13"],
     "wheel_vm_power": ["wheel_vm_power_A_01_0of4", "wheel_vm_power_C_20_7of8"],
+    "f58r_blind": ["f58r_blind_w1_0000", "f58r_blind_w1_0211"],
     "survread_null": ["survread_null_h2_0of9", "survread_null_h3_0of1"],
     "survdl": ["survdl_h2_0of150", "survdl_h1_44of45"],
     "survdl_null": ["survdl_null_h2_0of9", "survdl_null_h3_0of1"],
