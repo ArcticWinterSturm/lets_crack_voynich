@@ -36,7 +36,7 @@ nazev = "Obálka: katalog rozkladů tokenů na kusy kola, pak pravidla rozkladu 
 remotefox = true
 co = "(RemoteFox 1. 11.: tokeny jsou „obálka cleartextu“; „převést těch pár přepsaných stránek … na všechny-varianty-katalog“; „a) zkusit v tom nějak najít ty pravidla podle kterých se to fakt rozkládá. b) jako vstupy pro vm“; b) „ber zatím jako plán na vm 2. tohle by měl být další mód vstupu“.) Krabička `box.wheel.envelope` + katalog f49v, f58r, f85r1 (jeho čtení) a text f66r (papír): všechny varianty čtení × všechny rozklady na kusy kola s polohami (prstenec, místo, úhel, čtvrtina), řez rodiny `a` označený, žádné seskupení prstenců do kotoučů. Pak (a) pravidla rozkladu nad TSV, kotouče a posuny jako neznámé; (b) VM2 mód vstupu. Stránka [obálka](remotefox/remotefox_analyza_obalka.md)."
 pohled = "1. 11."
-stav = "katalog hotový (1. 11. 02:49, `data/results/2026-11-01_envelope_catalog/`); (a) pravidla rozkladu: nikdo na tom nedělá, čeká na RemoteFoxe (kus přes hranici lavice: cena?); (b) plán VM2."
+stav = "katalog hotový (1. 11. 02:49, `data/results/2026-11-01_envelope_catalog/`); katalog má mód kola (`sh`, `ch` znaky kola, výchozí) a lavicový v datech; test lavice hotový (I250: ligatura ne, otvírák nerozhodnuto); (a) pravidla rozkladu: nikdo na tom nedělá; (b) plán VM2."
 fakta = ["I197", "I198"]
 
 [[ukol]]

@@ -971,5 +971,5 @@ verdikt = "otevřené; katalog se staví (T138). Dnešní VM generuje kus dopře
 fakta = "I197, I198"
 osa = "B"
 remotefox = "1. 11.: „pokud bereme text jako ciphertext, tak ty tokeny které ho tvoří jsou obálka cleartextu -> latin dovnitř, nějaké operace, něco z kola co tvoří obálku“; „jak to děláš naopak?“; k rodině `a`: „buď je to počítadlo/příznak, nebo to kolo nějak divně uřízlo“; kotouče: „můžou to být tři“."
-agent = "Inverzní cestu (rozklad na kusy kola jako první vrstva, cena pro člověka jako váha, ne filtr) navrhla controllerka; RemoteFox ji přijal. Stránka `remotefox/remotefox_analyza_obalka.md`."
+agent = "Lavice s vysokým znakem (1. 11.): (1) otvírák `c` z místa 16 řady (nebo prstenec 4 místo 8) + vysoký znak, (2) ligatura vysokého znaku s `ch`/`ee` v jedné položce; ligatura na čtyřech stránkách ne (I250), otvírák nerozhodnuto (kontrola proti kolu neprošla, rukopis knihy jde proti pokračování z X). Inverzní cestu (rozklad na kusy kola jako první vrstva, cena pro člověka jako váha, ne filtr) navrhla controllerka; RemoteFox ji přijal. Stránka `remotefox/remotefox_analyza_obalka.md`."
 

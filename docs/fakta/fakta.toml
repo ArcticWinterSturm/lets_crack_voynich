@@ -3929,3 +3929,11 @@ fakt = "[Podobní sousedé v řádku nejsou totéž slovo se zachovaným pořad�
 cisla = "koherence κ (podíl nejčastějšího posunu na řadě f57v minus průměr na 200 přeházených řadách) 0,028 proti 0,046 v nule podobných nesousedů stránky, z −2,12 (soli −1,41 až −2,05; rs_hook −2,03, bench=unit −2,61, ZL −2,17); nejčastější posun +4 s podílem 0,165 proti 0,188; t → k 71 proti 88,6; podobných sousedů 1 899 proti 1 609 pod seam_shuffle (z +10,1), ale 1 849 po zamíchání v řádku (z +1,7)"
 kontrola = "plant POS (soused = totéž slovo, 1–2 jednotky posunuté o +4, písařské chyby 4 %, 204 dvojic) posun 4, z κ +11,4 (soli +10,5 až +13,0; čtvrtinová síla +4,9), NEG (náhodná záměna, Timm) z κ −1,93; obě s rezervou; nula = podobné nesousední dvojice téže stránky se švem; κ a pravidlo verdiktu stanoveny po prvním pohledu na rukopis starou mírou (zapsáno ve výpisu), rukopis jde na opačnou stranu; podnět RemoteFox 31. 10. („za t je prostě k slovo v jiném tvaru, ale divně podobné“); `scripts/analysis/slovo/neighbour_swap_steps.py`, `data/results/2026-10-31_neighbour_swap_steps/`"
 
+
+[[fakt]]
+kod = "I250"
+stav = "✖"
+sekce = "I"
+fakt = "[Lavice s vysokým znakem nepokračuje do písmen, která na kole stojí kolem ligatury vysokého znaku s `ch`/`ee`](../data/results/2026-11-01_bench_ligature_opener/README.md) (`okees`, `okeeod`, `lkeeol`, `oteeody`, `tchor`, `pchchy`, `ofchey`): na f49v, f58r, f85r1 a f66r ne; otvírák `c` z místa 16 řady nerozhodnuto"
+cisla = "čtyři stránky, 53 lavic: J2 0,377 proti nule šibenic 0,382 (p 0,64), proti rozdanému kolu E2 −0,005 (p 0,46); kniha 2 017 lavic: E2 +0,023 proti šibenicím (z 3,8), proti kolu p 0,28; otvírák v knize E1x −0,022 (z −3,5); prstenec 2 jen jako vstup verdikty nemění"
+kontrola = "zasazená ligatura na čtyřech stránkách viděna 38 a 39 ze 40 (síla 0,91 / 0,97), otvírák a kanon nanejvýš 1 ze 40; v knize kontrola proti kolu neprošla (strop: 9 ligatur, 18 míst kolem), otvírák proti kolu nepoznatelný ani zasazený; holá ligatura a osamělé X jsou písmeny neviditelné; `scripts/analysis/kolo/bench_ligature_opener.py`, `sh` a `ch` jako znaky kola"

@@ -74,4 +74,27 @@ tabulka = ["stranky", "kusy", "nerozlozena", "q", "nejvic"]
 - **S řezy se rozloží každé slovo.** Informace tedy není v tom, jestli slovo jde složit, ale v ceně (počet kusů, řezů, řezů rodiny `a`) a v tom, která místa se opakují.
 - `q` na kole je, jednou, v `qokar` (prstenec 1, místo 39, 222°); slova s `q` jdou přes řez.
 - Atlas kola (I197, I198) měl rodinu `a` jako jeden nedělitelný znak, vztahy v nakresleném postavení kola a jen nejlevnější rozklady. Obě jeho pravidla vyšla „ne“; katalog tyhle meze nemá.
-- `sh` a `ch` jsou znaky kola (RemoteFox 1. 11.: na kole jsou, řešit je nebudeme). Vysvětlit je potřeba jen lavice s vysokým znakem, které na kole nejsou; dvě vysvětlení (otvírák `c`, ligatura vysokého znaku s `ch`) se testují.
+- `sh` a `ch` jsou znaky kola (RemoteFox 1. 11.: na kole jsou, řešit je nebudeme). Vysvětlit je potřeba jen lavice s vysokým znakem, které na kole nejsou.
+
+```{obalka}
+tabulka = ["mody", "prstenec2"]
+```
+
+### Příklad: řádek f66r.56 ve všech rozkladech
+
+```{obalka}
+tabulka = "radek"
+lokus = "f66r.56"
+```
+
+### Lavice s vysokým znakem: otvírák, nebo ligatura (I250)
+
+> !! (RemoteFox) „Taky je na kole divné c/e. Myslím si, že by to mohlo nějak mít relevanci k lavici. Vypadá to fakt jako začátek lavice.“ K prstenci 2: „myslím, že kolo 2 je vstup, ale samozřejmě si tím jistý nejsem.“
+
+Dvě vysvětlení, proč na kole lavice se znakem uvnitř nejsou: (1) **otvírák**, `c` z místa 16 řady (na pásu čtvrtiny 1 při 34° otevřené `c` s tahem; bez prstence 2 jen prstenec 4, místo 8) a vysoký znak odkudkoli; (2) **ligatura**, vysoký znak stojí na kole hned před `ch`/`ee` (`okees`, `okeeod`, `lkeeol`, `oteeody`, `tchor`, `pchchy`, `ofchey`) a v rukopisu se napíšou přes sebe.
+
+```{obalka}
+tabulka = "lavice"
+```
+
+**Výsledek:** ligatura na čtyřech stránkách **ne**: lavice nepokračuje do písmen, která na kole stojí kolem ligatury, víc než náhoda; kontrola prošla (zasazená ligatura viděna 38 a 39 ze 40). Otvírák **nerozhodnuto**: proti rozdanému kolu se nedá poznat ani zasazený (vysoké znaky na kole pokračují do nejčastějších písmen); rukopis knihy jde proti tomu, že by lavice pokračovala zbytkem položky od vysokého znaku. Prstenec 2 jako výstup verdikty nemění. **Meze:** holou ligaturu a osamělý vysoký znak písmena nepoznají vůbec; proti kolu má test strop (9 ligatur). Čísla: [výsledek](../data/results/2026-11-01_bench_ligature_opener/README.md), FAKTA I250.
