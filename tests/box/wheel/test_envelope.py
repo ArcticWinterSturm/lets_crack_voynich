@@ -1,6 +1,7 @@
 import ast
 import dataclasses
 from pathlib import Path
+from collections import Counter
 
 import pytest
 from box import sources
@@ -143,3 +144,89 @@ def test_no_grouping_of_rings_into_discs() -> None:
     assert not [
         field.name for field in dataclasses.fields(envelope.Location) if "disc" in field.name or "turn" in field.name
     ]
+
+
+def bench_tokens(page: str, gallows: str) -> list[envelope.Envelope]:
+    return [word for word in envelope.catalog(page).words() if f"c{gallows}h" in word.written]
+
+
+def test_wheel_mode_takes_sh_and_ch_as_signs_of_the_wheel() -> None:
+    variants = envelope.decompose_spellings(("shshdar",))
+    chedy = envelope.decompose_spellings(("chedy",))
+
+    assert [variant.letters for variant in variants] == [("sh", "sh", "d", "a", "r")]
+    cheapest = variants[0].decompositions()[0]
+    assert (cheapest.text, cheapest.size, cheapest.wholes) == ("sh+sh+dar", 3, 3)
+    assert {(1, 17), (3, 22)} <= places(location for location in cheapest.pieces[0].locations if location.whole)
+    assert [variant.letters for variant in chedy] == [("ch", "e", "d", "y")]
+    ch_items = {location.item for location in envelope.index().locations(("ch",))}
+    assert ch_items == {"pchchy", "ofchey", "soefchees", "chedaiin", "chety", "tchor"}
+
+
+def test_a_cth_token_has_a_ligature_decomposition_through_tchor_or_oteeody() -> None:
+    tokens = [word for page in envelope.PAGES for word in bench_tokens(page, "t")]
+
+    assert len(tokens) == 23
+    for word in tokens:
+        ligatures = [
+            (variant, decomposition)
+            for variant, decomposition in word.decompositions()
+            if variant.readings == (envelope.LIGATURE_FIRST,)
+        ]
+        assert ligatures, word.written
+        for variant, decomposition in ligatures:
+            ((start, end),) = variant.joined
+            holder = next(piece for piece in decomposition.pieces if piece.start <= start and end <= piece.end)
+            assert {location.item for location in holder.locations} <= {"tchor", "oteeody"}
+    cthor = envelope.decompose_spellings(("cthor",))
+    whole = [variant for variant in cthor if variant.readings == (envelope.LIGATURE_FIRST,) and variant.fewest() == 1]
+    assert [variant.text for variant in whole] == ["tchor"]
+    assert places(whole[0].decompositions()[0].pieces[0].locations) == {(3, 21)}
+
+
+def test_the_opener_is_row_place_16_and_ring_4_place_8_a_variant() -> None:
+    variant = next(variant for variant in envelope.decompose_spellings(("ckhy",)) if variant.readings == ("opener",))
+
+    opener = variant.decompositions()[0].pieces[0]
+
+    assert opener.text == "c"
+    assert [(location.ring, location.place, location.opener) for location in opener.locations] == [
+        (2, 15, envelope.ROW_OPENER),
+        (2, 32, envelope.ROW_OPENER),
+        (2, 49, envelope.ROW_OPENER),
+        (2, 66, envelope.ROW_OPENER),
+        (4, 8, f"{envelope.RING_4_OPENER}, variant"),
+    ]
+    assert all(location.item == "e" for location in opener.locations)
+    assert 30 < opener.locations[0].angle_start < 38
+
+
+def test_without_ring_2_ring_4_place_8_is_the_opener_and_p_stands_whole_nowhere() -> None:
+    pieces = envelope.index(envelope.MODE, (1, 3, 4))
+
+    assert all(location.ring != 2 for found in pieces.values() for location in found)
+    assert [(location.ring, location.place, location.opener) for location in pieces.locations(("c",))] == [
+        (4, 8, envelope.RING_4_OPENER)
+    ]
+    assert not any(location.whole for location in pieces.locations(("p",)))
+    assert any(location.whole for location in envelope.index().locations(("p",)))
+
+
+def test_no_gallows_stands_after_ch_or_e_e_so_a_ligature_is_always_x_first() -> None:
+    for gallows in "ktpf":
+        assert not envelope.index().locations(("e", "e", gallows))
+        assert not envelope.index().locations(("ch", gallows))
+    assert envelope.index().locations(("k", "e", "e"))
+    assert envelope.index().locations(("f", "ch"))
+
+
+def test_bench_mode_reproduces_the_catalogue_of_1_november() -> None:
+    pieces = envelope.index("bench")
+    words = [word for page in envelope.PAGES for word in envelope.catalog(page, "bench").words()]
+
+    assert (len(pieces), sum(map(len, pieces.values()))) == (598, 1482)
+    assert len(words) == 1135
+    assert sum(len(word.variants) for word in words) == 4300
+    assert sum(word.count() for word in words) == 408258
+    fewest = Counter(word.fewest() for word in words)
+    assert fewest == {1: 270, 2: 583, 3: 244, 4: 31, 5: 6, 6: 1}

@@ -1,4 +1,41 @@
 box.sources: scripts/box/sources/data/f57v_glyph_angles.tsv 52f33db4b07a (remotefox; measured on the scan by f57v_glyph_angles.py)
+
+MODE wheel -> results/2026-11-01_envelope_catalog
+wheel: rings 1, 2, 3, 4, 306 pieces at 896 places
+f49v: remotefox/cteni/f49v.txt 17db0a3f0fd3 (remotefox)
+  26 lines, 132 words, 207 variants, 2,253 decompositions, 132 words decomposed
+  fewest pieces per word: {'1': 26, '2': 49, '3': 43, '4': 8, '5': 5, '6': 1}
+  words with q: {'words': 11, 'fewest_pieces': {'2': 4, '3': 6, '6': 1}}
+  most decompositions: qsakshodaiin (f49v.20) 168 over 3 variants, chokchodaiin (f49v.30) 132 over 1 variants, chochcthey (f49v.36) 124 over 8 variants, chokeeoky (f49v.50) 120 over 2 variants, chokeeodol (f49v.32) 96 over 1 variants
+f58r: remotefox/cteni/f58r.txt 470f1744f345 (remotefox)
+  41 lines, 373 words, 466 variants, 4,736 decompositions, 373 words decomposed
+  fewest pieces per word: {'1': 85, '2': 157, '3': 94, '4': 32, '5': 5}
+  words with q: {'words': 29, 'fewest_pieces': {'1': 1, '2': 15, '3': 9, '4': 4}}
+  1 of 2 variants without a decomposition: f58r.4 #8 sholalaim: letters not on the wheel: ?
+  1 of 4 variants without a decomposition: f58r.24 #0 ta?ain: letters not on the wheel: ?
+  most decompositions: yteodaiin (f58r.9) 168 over 1 variants, sheoctham (f58r.35) 143 over 8 variants, schocthey (f58r.33) 109 over 8 variants, qocphody (f58r.11) 108 over 8 variants, ysheockhy (f58r.20) 108 over 8 variants
+f85r1: remotefox/cteni/f85r1.txt 7ed4e348782d (remotefox)
+  35 lines, 343 words, 484 variants, 5,440 decompositions, 343 words decomposed
+  fewest pieces per word: {'1': 77, '2': 128, '3': 117, '4': 17, '5': 3, '6': 1}
+  words with q: {'words': 44, 'fewest_pieces': {'1': 4, '2': 10, '3': 24, '4': 6}}
+  1 of 2 variants without a decomposition: f85r1.12 #10 aim: letters not on the wheel: ?
+  most decompositions: qokeeodain (f85r1.15) 302 over 1 variants, qocthy (f85r1.13) 182 over 24 variants, cheolkeedy (f85r1.10) 180 over 2 variants, cheocthey (f85r1.21) 177 over 8 variants, olkedaiin (f85r1.17) 168 over 1 variants
+f66r: papir_prepis.txt 1fe8abc64aaf (remotefox-paper; 11 Oct 2026, read into the notation of remotefox/cteni)
+  32 lines, 287 words, 422 variants, 5,040 decompositions, 287 words decomposed
+  fewest pieces per word: {'1': 42, '2': 158, '3': 74, '4': 10, '5': 2, '6': 1}
+  words with q: {'words': 44, 'fewest_pieces': {'1': 1, '2': 27, '3': 14, '4': 2}}
+  most decompositions: shckheody (f66r.66) 254 over 8 variants, qocthedy (f66r.76) 147 over 8 variants, dsholdaiir (f66r.58) 128 over 2 variants, qokeeody (f66r.54) 109 over 1 variants, qokeeody (f66r.54) 109 over 1 variants
+a family (ZL paragraphs / every locus / the four pages; whole items; cheapest):
+  daiin: 817 / 849 / 25; r3:0 [daiin]@306, r3:26 [daiin]@242; daiin (w, 0 a-cuts), without an a-cut 1 pieces
+  dain: 211 / 214 / 3; not a whole item; da+in (c+a, 2 a-cuts), without an a-cut None pieces
+  raiin: 63 / 64 / 2; not a whole item; r+aiin (w+w, 0 a-cuts), without an a-cut 2 pieces
+  rain: 22 / 22 / 0; not a whole item; ra+in (a+a, 3 a-cuts), without an a-cut None pieces
+  aiin: 459 / 504 / 14; r3:27 [aiin]@256, r4:5 [aiin]@337; aiin (w, 0 a-cuts), without an a-cut 1 pieces
+  ain: 108 / 113 / 1; not a whole item; a+in (w+a, 2 a-cuts), without an a-cut None pieces
+  aiiin: 45 / 47 / 0; not a whole item; ai+iin (a+a, 3 a-cuts), without an a-cut None pieces
+  daiiin: 20 / 21 / 0; not a whole item; dai+iin (a+a, 3 a-cuts), without an a-cut None pieces
+
+MODE bench -> results/2026-11-01_envelope_catalog/bench
 wheel: rings 1, 2, 3, 4, 598 pieces at 1482 places
 f49v: remotefox/cteni/f49v.txt 17db0a3f0fd3 (remotefox)
   26 lines, 132 words, 388 variants, 35,010 decompositions, 132 words decomposed
@@ -32,14 +69,61 @@ a family (ZL paragraphs / every locus / the four pages; whole items; cheapest):
   ain: 108 / 113 / 1; not a whole item; a+in (w+a, 2 a-cuts), without an a-cut None pieces
   aiiin: 45 / 47 / 0; not a whole item; ai+iin (a+a, 3 a-cuts), without an a-cut None pieces
   daiiin: 20 / 21 / 0; not a whole item; dai+iin (a+a, 3 a-cuts), without an a-cut None pieces
+
+MODES (the four pages):
+  wheel (default): 1135 words, 1579 variants, 17,469 decompositions, 1135 decomposed, fewest pieces {'1': 230, '2': 492, '3': 328, '4': 67, '5': 15, '6': 3}
+  bench: 1135 words, 4300 variants, 408,258 decompositions, 1135 decomposed, fewest pieces {'1': 270, '2': 583, '3': 244, '4': 31, '5': 6, '6': 1}
+
+RING 2 AN INPUT ONLY (wheel mode, output rings [1, 3, 4]):
+  f49v: decomposed 132 -> 132 of 132, decompositions 2,253 -> 2,253, cheapest: mean pieces 2.394 -> 2.394, cuts 1.356 -> 1.356, whole items 1.038 -> 1.038; 0 words dearer
+  f58r: decomposed 373 -> 373 of 373, decompositions 4,736 -> 4,736, cheapest: mean pieces 2.236 -> 2.236, cuts 1.239 -> 1.257, whole items 0.997 -> 0.979; 7 words dearer
+    f58r.10 #4 chepchey: 3p 2c 0a 1w -> 3p 3c 0a 0w
+    f58r.11 #0 qocphody: 3p 2c 0a 1w -> 3p 3c 0a 0w
+    f58r.16 #0 typchey: 3p 2c 0a 1w -> 3p 3c 0a 0w
+    f58r.16 #7 pydaly: 3p 2c 0a 1w -> 3p 3c 0a 0w
+    f58r.26 #6 podaiir: 3p 0c 0a 3w -> 3p 1c 0a 2w
+  f85r1: decomposed 343 -> 343 of 343, decompositions 5,440 -> 5,440, cheapest: mean pieces 2.254 -> 2.254, cuts 1.306 -> 1.347, whole items 0.948 -> 0.907; 14 words dearer
+    f85r1.1 #0 pdsheody: 3p 2c 0a 1w -> 3p 3c 0a 0w
+    f85r1.6 #2 pchey: 2p 1c 0a 1w -> 2p 2c 0a 0w
+    f85r1.7 #0 pchedy: 3p 1c 0a 2w -> 3p 2c 0a 1w
+    f85r1.7 #3 qopar: 3p 1c 0a 2w -> 3p 2c 0a 1w
+    f85r1.11 #0 pdar: 2p 0c 0a 2w -> 2p 1c 0a 1w
+  f66r: decomposed 287 -> 287 of 287, decompositions 5,040 -> 5,040, cheapest: mean pieces 2.216 -> 2.216, cuts 1.359 -> 1.38, whole items 0.857 -> 0.836; 6 words dearer
+    f66r.50 #0 pdaiin: 2p 0c 0a 2w -> 2p 1c 0a 1w
+    f66r.50 #3 chap: 3p 1c 0a 2w -> 3p 2c 0a 1w
+    f66r.53 #5 chcpheor: 4p 2c 0a 2w -> 4p 3c 0a 1w
+    f66r.67 #0 psheody: 3p 1c 0a 2w -> 3p 2c 0a 1w
+    f66r.75 #3 lpchees: 3p 1c 0a 2w -> 3p 2c 0a 1w
+
+BENCH GALLOWS (wheel mode, words with ckh cth cph cfh):
+  with ring 2 (output rings [1, 2, 3, 4]), 53 words:
+    canon              decomposed  53, reaches the word's fewest  46, mean fewest 2.698, mean cuts 1.943, fewest pieces {'1': 3, '2': 21, '3': 19, '4': 9, '5': 1}
+    opener             decomposed  53, reaches the word's fewest   7, mean fewest 3.528, mean cuts 1.698, fewest pieces {'2': 5, '3': 20, '4': 23, '5': 5}
+    ligature X-first   decomposed  53, reaches the word's fewest  42, mean fewest 2.774, mean cuts 2.17, fewest pieces {'1': 3, '2': 14, '3': 28, '4': 8}
+    ligature X-last    decomposed   0, reaches the word's fewest   0, mean fewest None, mean cuts None, fewest pieces {'None': 53}
+  ring 2 input only (output rings [1, 3, 4]), 53 words:
+    canon              decomposed  53, reaches the word's fewest  46, mean fewest 2.698, mean cuts 2.151, fewest pieces {'1': 3, '2': 21, '3': 19, '4': 9, '5': 1}
+    opener             decomposed  53, reaches the word's fewest   7, mean fewest 3.528, mean cuts 1.925, fewest pieces {'2': 5, '3': 20, '4': 23, '5': 5}
+    ligature X-first   decomposed  53, reaches the word's fewest  42, mean fewest 2.774, mean cuts 2.17, fewest pieces {'1': 3, '2': 14, '3': 28, '4': 8}
+    ligature X-last    decomposed   0, reaches the word's fewest   0, mean fewest None, mean cuts None, fewest pieces {'None': 53}
 files:
-  f49v_envelope.tsv: 3,505,239 bytes
-  f49v_envelope.txt: 414,053 bytes
-  f58r_envelope.tsv: 5,975,377 bytes
-  f58r_envelope.txt: 900,019 bytes
-  f66r_envelope.tsv: 7,707,240 bytes
-  f66r_envelope.txt: 714,350 bytes
-  f85r1_envelope.tsv: 20,562,207 bytes
-  f85r1_envelope.txt: 819,131 bytes
-  envelope_locations.tsv: 79,598 bytes
-  envelope_summary.json: 11,693 bytes
+  f49v_envelope.tsv: 188,441 bytes
+  f49v_envelope.txt: 171,930 bytes
+  f58r_envelope.tsv: 365,504 bytes
+  f58r_envelope.txt: 485,808 bytes
+  f66r_envelope.tsv: 396,666 bytes
+  f66r_envelope.txt: 393,156 bytes
+  f85r1_envelope.tsv: 437,047 bytes
+  f85r1_envelope.txt: 475,940 bytes
+  envelope_locations.tsv: 45,137 bytes
+  envelope_summary.json: 20,614 bytes
+  bench/f49v_envelope.tsv: 3,540,258 bytes
+  bench/f49v_envelope.txt: 414,053 bytes
+  bench/f58r_envelope.tsv: 6,043,177 bytes
+  bench/f58r_envelope.txt: 900,019 bytes
+  bench/f66r_envelope.tsv: 7,795,065 bytes
+  bench/f66r_envelope.txt: 714,350 bytes
+  bench/f85r1_envelope.tsv: 20,779,871 bytes
+  bench/f85r1_envelope.txt: 819,131 bytes
+  bench/envelope_locations.tsv: 81,087 bytes
+  bench/envelope_summary.json: 11,711 bytes

@@ -1,0 +1,634 @@
+{
+ "mode": "bench",
+ "wheel": {
+  "rings": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "pieces": 598,
+  "places": 1482,
+  "q": [
+   "r1:39 [q]okar@222"
+  ],
+  "a_family_signs": [
+   {
+    "sign": "aiin",
+    "items": [
+     "r1:32 opaiin",
+     "r1:50 saiin",
+     "r3:0 daiin",
+     "r3:15 chedaiin",
+     "r3:26 daiin",
+     "r3:27 aiin",
+     "r4:5 aiin"
+    ]
+   },
+   {
+    "sign": "aiir",
+    "items": [
+     "r1:24 daiir"
+    ]
+   },
+   {
+    "sign": "al",
+    "items": [
+     "r1:1 saly",
+     "r1:20 ddal",
+     "r1:27 dkals",
+     "r1:33 dal",
+     "r1:40 okal",
+     "r1:41 okal",
+     "r1:45 shkeal",
+     "r3:19 deeodal",
+     "r3:24 dal",
+     "r3:28 otal",
+     "r4:29 otodal"
+    ]
+   },
+   {
+    "sign": "am",
+    "items": [
+     "r1:16 rkedam",
+     "r1:38 daram"
+    ]
+   },
+   {
+    "sign": "ar",
+    "items": [
+     "r1:4 ar",
+     "r1:19 sar",
+     "r1:34 karody",
+     "r1:38 daram",
+     "r1:39 qokar",
+     "r3:10 dkedar",
+     "r3:12 aros",
+     "r3:23 kedar",
+     "r3:29 daro",
+     "r4:18 ar",
+     "r4:27 dar",
+     "r4:28 teodar"
+    ]
+   }
+  ]
+ },
+ "pages": [
+  {
+   "page": "f49v",
+   "source": "remotefox/cteni/f49v.txt",
+   "sha256": "17db0a3f0fd33a98b2189a462521091aeec760b9b0cc29c8daf8d5d8efff6cfa",
+   "reading": "remotefox",
+   "lines": 26,
+   "words": 132,
+   "variants": 388,
+   "decompositions": 35010,
+   "decomposable": 132,
+   "fewest_pieces": {
+    "1": 35,
+    "2": 56,
+    "3": 38,
+    "4": 1,
+    "5": 2
+   },
+   "q_words": {
+    "words": 11,
+    "fewest_pieces": {
+     "2": 5,
+     "3": 5,
+     "5": 1
+    }
+   },
+   "undecomposable": [],
+   "variants_without": [],
+   "largest": [
+    {
+     "locus": "f49v.20",
+     "word": 0,
+     "written": "qsakshodaiin",
+     "variants": 36,
+     "decompositions": 18096
+    },
+    {
+     "locus": "f49v.20",
+     "word": 1,
+     "written": "shckhy",
+     "variants": 36,
+     "decompositions": 2040
+    },
+    {
+     "locus": "f49v.10",
+     "word": 1,
+     "written": "shodaiin",
+     "variants": 12,
+     "decompositions": 2012
+    },
+    {
+     "locus": "f49v.8",
+     "word": 0,
+     "written": "okeodsho",
+     "variants": 12,
+     "decompositions": 1332
+    },
+    {
+     "locus": "f49v.30",
+     "word": 1,
+     "written": "chokchodaiin",
+     "variants": 1,
+     "decompositions": 1320
+    },
+    {
+     "locus": "f49v.40",
+     "word": 5,
+     "written": "kshardy",
+     "variants": 24,
+     "decompositions": 1264
+    },
+    {
+     "locus": "f49v.8",
+     "word": 1,
+     "written": "chotshol",
+     "variants": 12,
+     "decompositions": 1230
+    },
+    {
+     "locus": "f49v.36",
+     "word": 3,
+     "written": "chochcthey",
+     "variants": 3,
+     "decompositions": 672
+    },
+    {
+     "locus": "f49v.18",
+     "word": 1,
+     "written": "sheeod",
+     "variants": 12,
+     "decompositions": 652
+    },
+    {
+     "locus": "f49v.18",
+     "word": 2,
+     "written": "ksheodl",
+     "variants": 12,
+     "decompositions": 490
+    }
+   ]
+  },
+  {
+   "page": "f58r",
+   "source": "remotefox/cteni/f58r.txt",
+   "sha256": "470f1744f345e6afc83b027990c4ea359764b630886bff163aa4356708fd1ba3",
+   "reading": "remotefox",
+   "lines": 41,
+   "words": 373,
+   "variants": 1169,
+   "decompositions": 67778,
+   "decomposable": 373,
+   "fewest_pieces": {
+    "1": 94,
+    "2": 172,
+    "3": 86,
+    "4": 19,
+    "5": 2
+   },
+   "q_words": {
+    "words": 29,
+    "fewest_pieces": {
+     "1": 1,
+     "2": 15,
+     "3": 9,
+     "4": 4
+    }
+   },
+   "undecomposable": [],
+   "variants_without": [
+    {
+     "locus": "f58r.4",
+     "word": 8,
+     "written": "sholalaim",
+     "variants": 12,
+     "of": 24,
+     "why": "letters not on the wheel: ?"
+    },
+    {
+     "locus": "f58r.24",
+     "word": 0,
+     "written": "ta?ain",
+     "variants": 1,
+     "of": 4,
+     "why": "letters not on the wheel: ?"
+    }
+   ],
+   "largest": [
+    {
+     "locus": "f58r.17",
+     "word": 1,
+     "written": "sholshy",
+     "variants": 144,
+     "decompositions": 11018
+    },
+    {
+     "locus": "f58r.20",
+     "word": 0,
+     "written": "ysheockhy",
+     "variants": 36,
+     "decompositions": 8157
+    },
+    {
+     "locus": "f58r.35",
+     "word": 8,
+     "written": "sheoctham",
+     "variants": 36,
+     "decompositions": 6428
+    },
+    {
+     "locus": "f58r.26",
+     "word": 4,
+     "written": "opsheolaiin",
+     "variants": 12,
+     "decompositions": 6168
+    },
+    {
+     "locus": "f58r.27",
+     "word": 4,
+     "written": "sheeetchy",
+     "variants": 24,
+     "decompositions": 4614
+    },
+    {
+     "locus": "f58r.28",
+     "word": 0,
+     "written": "yshealkair",
+     "variants": 12,
+     "decompositions": 2925
+    },
+    {
+     "locus": "f58r.31",
+     "word": 0,
+     "written": "odshchol",
+     "variants": 12,
+     "decompositions": 1930
+    },
+    {
+     "locus": "f58r.8",
+     "word": 0,
+     "written": "toleeshal",
+     "variants": 12,
+     "decompositions": 1617
+    },
+    {
+     "locus": "f58r.16",
+     "word": 4,
+     "written": "qotyshey",
+     "variants": 12,
+     "decompositions": 1281
+    },
+    {
+     "locus": "f58r.2",
+     "word": 0,
+     "written": "dshodal",
+     "variants": 12,
+     "decompositions": 1136
+    }
+   ]
+  },
+  {
+   "page": "f85r1",
+   "source": "remotefox/cteni/f85r1.txt",
+   "sha256": "7ed4e348782d331f00274229c994e788f6ec9fdcc180f62837d60e1e265b655e",
+   "reading": "remotefox",
+   "lines": 35,
+   "words": 343,
+   "variants": 1510,
+   "decompositions": 217654,
+   "decomposable": 343,
+   "fewest_pieces": {
+    "1": 89,
+    "2": 177,
+    "3": 69,
+    "4": 7,
+    "6": 1
+   },
+   "q_words": {
+    "words": 44,
+    "fewest_pieces": {
+     "1": 4,
+     "2": 19,
+     "3": 20,
+     "4": 1
+    }
+   },
+   "undecomposable": [],
+   "variants_without": [
+    {
+     "locus": "f85r1.12",
+     "word": 10,
+     "written": "aim",
+     "variants": 1,
+     "of": 2,
+     "why": "letters not on the wheel: ?"
+    }
+   ],
+   "largest": [
+    {
+     "locus": "f85r1.23",
+     "word": 2,
+     "written": "shofshedy",
+     "variants": 144,
+     "decompositions": 62436
+    },
+    {
+     "locus": "f85r1.11",
+     "word": 7,
+     "written": "shefshoro",
+     "variants": 144,
+     "decompositions": 42764
+    },
+    {
+     "locus": "f85r1.27",
+     "word": 1,
+     "written": "shetshdy",
+     "variants": 144,
+     "decompositions": 40864
+    },
+    {
+     "locus": "f85r1.26",
+     "word": 2,
+     "written": "shshdar",
+     "variants": 144,
+     "decompositions": 26954
+    },
+    {
+     "locus": "f85r1.24",
+     "word": 7,
+     "written": "sheekeey",
+     "variants": 24,
+     "decompositions": 4348
+    },
+    {
+     "locus": "f85r1.12",
+     "word": 6,
+     "written": "shedaiin",
+     "variants": 12,
+     "decompositions": 2752
+    },
+    {
+     "locus": "f85r1.7",
+     "word": 2,
+     "written": "shefchdy",
+     "variants": 12,
+     "decompositions": 2032
+    },
+    {
+     "locus": "f85r1.23",
+     "word": 1,
+     "written": "shodaiin",
+     "variants": 12,
+     "decompositions": 2012
+    },
+    {
+     "locus": "f85r1.13",
+     "word": 0,
+     "written": "rsheodar",
+     "variants": 12,
+     "decompositions": 1982
+    },
+    {
+     "locus": "f85r1.17",
+     "word": 6,
+     "written": "shcphey",
+     "variants": 36,
+     "decompositions": 1932
+    }
+   ]
+  },
+  {
+   "page": "f66r",
+   "source": "papir_prepis.txt",
+   "sha256": "1fe8abc64aaf952797bc0c7b0753c838a2bb808a3bae0f38a89d16bb9383be38",
+   "reading": "remotefox-paper",
+   "lines": 32,
+   "words": 287,
+   "variants": 1233,
+   "decompositions": 87816,
+   "decomposable": 287,
+   "fewest_pieces": {
+    "1": 52,
+    "2": 178,
+    "3": 51,
+    "4": 4,
+    "5": 2
+   },
+   "q_words": {
+    "words": 44,
+    "fewest_pieces": {
+     "1": 1,
+     "2": 31,
+     "3": 12
+    }
+   },
+   "undecomposable": [],
+   "variants_without": [],
+   "largest": [
+    {
+     "locus": "f66r.66",
+     "word": 1,
+     "written": "shckheody",
+     "variants": 36,
+     "decompositions": 13936
+    },
+    {
+     "locus": "f66r.63",
+     "word": 1,
+     "written": "sholfosdaiin",
+     "variants": 12,
+     "decompositions": 9024
+    },
+    {
+     "locus": "f66r.58",
+     "word": 0,
+     "written": "dsholdaiir",
+     "variants": 24,
+     "decompositions": 8992
+    },
+    {
+     "locus": "f66r.72",
+     "word": 3,
+     "written": "sheocthy",
+     "variants": 36,
+     "decompositions": 4821
+    },
+    {
+     "locus": "f66r.56",
+     "word": 2,
+     "written": "sheodaiin",
+     "variants": 12,
+     "decompositions": 4508
+    },
+    {
+     "locus": "f66r.75",
+     "word": 9,
+     "written": "shecthy",
+     "variants": 36,
+     "decompositions": 3328
+    },
+    {
+     "locus": "f66r.81",
+     "word": 4,
+     "written": "shckhar",
+     "variants": 36,
+     "decompositions": 3040
+    },
+    {
+     "locus": "f66r.59",
+     "word": 1,
+     "written": "shcthy",
+     "variants": 36,
+     "decompositions": 1624
+    },
+    {
+     "locus": "f66r.76",
+     "word": 6,
+     "written": "shcthy",
+     "variants": 36,
+     "decompositions": 1624
+    },
+    {
+     "locus": "f66r.80",
+     "word": 5,
+     "written": "shcthy",
+     "variants": 36,
+     "decompositions": 1624
+    }
+   ]
+  }
+ ],
+ "total": {
+  "lines": 134,
+  "words": 1135,
+  "variants": 4300,
+  "decompositions": 408258,
+  "decomposable": 1135,
+  "fewest_pieces": {
+   "1": 270,
+   "2": 583,
+   "3": 244,
+   "4": 31,
+   "5": 6,
+   "6": 1
+  },
+  "undecomposable": 0
+ },
+ "a_family": [
+  {
+   "form": "daiin",
+   "zl_paragraphs": 817,
+   "zl_every_locus": 849,
+   "catalog_pages": 25,
+   "whole_items": [
+    "r3:0 [daiin]@306",
+    "r3:26 [daiin]@242"
+   ],
+   "decompositions": 16,
+   "fewest_pieces": 1,
+   "cheapest": "daiin",
+   "cheapest_kinds": "w",
+   "cheapest_a_cuts": 0,
+   "fewest_pieces_without_a_cut": 1
+  },
+  {
+   "form": "dain",
+   "zl_paragraphs": 211,
+   "zl_every_locus": 214,
+   "catalog_pages": 3,
+   "whole_items": [],
+   "decompositions": 6,
+   "fewest_pieces": 2,
+   "cheapest": "da+in",
+   "cheapest_kinds": "c+a",
+   "cheapest_a_cuts": 2,
+   "fewest_pieces_without_a_cut": null
+  },
+  {
+   "form": "raiin",
+   "zl_paragraphs": 63,
+   "zl_every_locus": 64,
+   "catalog_pages": 2,
+   "whole_items": [],
+   "decompositions": 12,
+   "fewest_pieces": 2,
+   "cheapest": "r+aiin",
+   "cheapest_kinds": "w+w",
+   "cheapest_a_cuts": 0,
+   "fewest_pieces_without_a_cut": 2
+  },
+  {
+   "form": "rain",
+   "zl_paragraphs": 22,
+   "zl_every_locus": 22,
+   "catalog_pages": 0,
+   "whole_items": [],
+   "decompositions": 5,
+   "fewest_pieces": 2,
+   "cheapest": "ra+in",
+   "cheapest_kinds": "a+a",
+   "cheapest_a_cuts": 3,
+   "fewest_pieces_without_a_cut": null
+  },
+  {
+   "form": "aiin",
+   "zl_paragraphs": 459,
+   "zl_every_locus": 504,
+   "catalog_pages": 14,
+   "whole_items": [
+    "r3:27 [aiin]@256",
+    "r4:5 [aiin]@337"
+   ],
+   "decompositions": 8,
+   "fewest_pieces": 1,
+   "cheapest": "aiin",
+   "cheapest_kinds": "w",
+   "cheapest_a_cuts": 0,
+   "fewest_pieces_without_a_cut": 1
+  },
+  {
+   "form": "ain",
+   "zl_paragraphs": 108,
+   "zl_every_locus": 113,
+   "catalog_pages": 1,
+   "whole_items": [],
+   "decompositions": 3,
+   "fewest_pieces": 2,
+   "cheapest": "a+in",
+   "cheapest_kinds": "w+a",
+   "cheapest_a_cuts": 2,
+   "fewest_pieces_without_a_cut": null
+  },
+  {
+   "form": "aiiin",
+   "zl_paragraphs": 45,
+   "zl_every_locus": 47,
+   "catalog_pages": 0,
+   "whole_items": [],
+   "decompositions": 12,
+   "fewest_pieces": 2,
+   "cheapest": "ai+iin",
+   "cheapest_kinds": "a+a",
+   "cheapest_a_cuts": 3,
+   "fewest_pieces_without_a_cut": null
+  },
+  {
+   "form": "daiiin",
+   "zl_paragraphs": 20,
+   "zl_every_locus": 21,
+   "catalog_pages": 0,
+   "whole_items": [],
+   "decompositions": 24,
+   "fewest_pieces": 2,
+   "cheapest": "dai+iin",
+   "cheapest_kinds": "a+a",
+   "cheapest_a_cuts": 3,
+   "fewest_pieces_without_a_cut": null
+  }
+ ]
+}

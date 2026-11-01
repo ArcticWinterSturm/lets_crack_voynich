@@ -440,3 +440,143 @@ def test_envelope_renders_the_summary_of_the_generator() -> None:
 
     assert "| **celkem** |" in text
     assert "`daiin`" in text
+
+
+WHEEL_MODE = {
+    "modes": [
+        {
+            "mode": "wheel",
+            "default": True,
+            "words": 1135,
+            "variants": 1579,
+            "decompositions": 17469,
+            "decomposable": 1135,
+            "fewest_pieces": {"1": 230, "2": 905},
+        },
+        {
+            "mode": "bench",
+            "default": False,
+            "words": 1135,
+            "variants": 4300,
+            "decompositions": 408258,
+            "decomposable": 1135,
+            "fewest_pieces": {"1": 270, "2": 865},
+        },
+    ],
+    "ring2_excluded": {
+        "rings": [1, 3, 4],
+        "pages": [
+            {
+                "page": "f58r",
+                "words": 373,
+                "decomposable": {"with": 373, "without": 373},
+                "decompositions": {"with": 4736, "without": 4736},
+                "mean_fewest": {"with": 2.236, "without": 2.236},
+                "mean_cuts": {"with": 1.239, "without": 1.257},
+                "mean_wholes": {"with": 0.997, "without": 0.979},
+                "dearer": 7,
+            }
+        ],
+    },
+    "benches": {
+        "with ring 2": {
+            "rings": [1, 2, 3, 4],
+            "words": 53,
+            "readings": [
+                {"reading": "opener", "decomposable": 53, "cheapest": 7, "mean_fewest": 3.528, "mean_cuts": 1.698},
+                {
+                    "reading": "ligature X-last",
+                    "decomposable": 0,
+                    "cheapest": 0,
+                    "mean_fewest": None,
+                    "mean_cuts": None,
+                },
+            ],
+        },
+        "ring 2 input only": {
+            "rings": [1, 3, 4],
+            "words": 53,
+            "readings": [
+                {"reading": "opener", "decomposable": 53, "cheapest": 7, "mean_fewest": 3.528, "mean_cuts": 1.925},
+                {
+                    "reading": "ligature X-last",
+                    "decomposable": 0,
+                    "cheapest": 0,
+                    "mean_fewest": None,
+                    "mean_cuts": None,
+                },
+            ],
+        },
+    },
+}
+LINE_TEXT = """# Envelope catalogue f66r: every word decomposed into pieces of rings 1-4 of f57v
+
+Legend: every place of every single letter (whole item = rN:P@angle, else the item with the letter in brackets)
+  d: r1:7@354  r3:5@1
+  e: r2:15@34  r4:8@8
+  sh: r1:17@55  r3:22@199
+
+f66r.55
+  okaiin  1 variant, 1 decomposition, fewest 1 pieces (by pieces 1:1)
+    1p 0c 0a 1w  okaiin(r1:1 [okaiin]@1)
+
+f66r.56
+  dsheol  1 variant, 10 decompositions, fewest 2 pieces (by pieces 2:1 3:4 4:4 5:1)
+    2p 2c 0a 0w  dsh(r1:26 [dsh]dy@123) + eol(r3:9 lke[eol]@39)
+    3p 1c 0a 2w  d + sh + eol(r3:9 lke[eol]@39)
+    3p 2c 0a 1w  dsh(r1:26 [dsh]dy@123) + e + ol(r1:18 of[ol]@64)   x2 readings   {canon tee | ligature X-first}
+    ... 7 more decompositions in 7 more lines: f66r_envelope.tsv
+"""
+
+
+def line_render(shown: int | None = None) -> str:
+    args = {"tabulka": "radek", "lokus": "f66r.56"} | ({} if shown is None else {"rozkladu": shown})
+    paths = obalka.depends(args)
+    return obalka.render(args, {paths[0]: json.dumps(ENVELOPE | WHEEL_MODE), paths[1]: LINE_TEXT})
+
+
+def test_envelope_compares_the_modes_ring_2_and_the_readings_of_benches(registers: Path) -> None:
+    write_envelope(registers)
+    summary = registers / "data" / "results" / "2026-11-01_envelope_catalog" / "envelope_summary.json"
+    summary.write_text(json.dumps(ENVELOPE | WHEEL_MODE), encoding="utf-8")
+    write_page(registers, '```{obalka}\ntabulka = ["mody", "prstenec2", "lavice"]\n```')
+
+    cli.build(jobs=1)
+
+    page = rendered(registers)
+    assert ">kolo (výchozí)</td>" in page
+    assert ">408 258</td>" in page
+    assert ">1,24 / 1,26</td>" in page
+    assert ">7 z 373</td>" in page
+    assert ">1,70 / 1,93</td>" in page
+    assert ">nejde / nejde</td>" in page
+    assert page.index("kolo (výchozí)") < page.index("7 z 373") < page.index("1,70 / 1,93")
+
+
+def test_envelope_line_shows_its_words_capped_with_the_rest_counted() -> None:
+    text = line_render(2)
+
+    assert "```text\nf66r.56\n  dsheol" in text
+    assert "d + sh + eol" in text
+    assert "dsh(r1:26 [dsh]dy@123) + e + ol" not in text
+    assert "    … 8 more decompositions: f66r_envelope.tsv" in text
+    assert "okaiin" not in text
+    assert "  d: r1:7@354  r3:5@1\n  sh: r1:17@55  r3:22@199\n```" in text
+
+
+def test_envelope_line_counts_collapsed_readings_and_adds_their_letters_to_the_legend() -> None:
+    text = line_render()
+
+    assert "x2 readings   {canon tee | ligature X-first}" in text
+    assert "    … 6 more decompositions: f66r_envelope.tsv" in text
+    assert "  e: r2:15@34  r4:8@8" in text
+    assert "nejvýš 6 rozkladů na slovo" in text
+
+
+def test_envelope_line_needs_a_locus_the_catalogue_has() -> None:
+    with pytest.raises(ValueError, match="needs the argument lokus"):
+        obalka.depends({"tabulka": "radek"})
+    args = {"tabulka": "radek", "lokus": "f66r.99"}
+    paths = obalka.depends(args)
+    with pytest.raises(ValueError, match="no line 'f66r.99'"):
+        obalka.render(args, {paths[0]: json.dumps(ENVELOPE), paths[1]: LINE_TEXT})
