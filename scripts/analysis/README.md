@@ -7,7 +7,7 @@ Spouští se z `data/`: `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scr
 | téma | skriptů | co tam je |
 |---|---|---|
 | [List f66r](f66r/README.md) | 3 | znak u řádku a slova řádku, q-řádky z kusů kola |
-| [Kolo f57v](kolo/README.md) | 13 | atlas kola, zobáčky, začátek slova na prstenci, otočení po písmenu, inverze a šev |
+| [Kolo f57v](kolo/README.md) | 15 | atlas kola, zobáčky, začátek slova na prstenci, otočení po písmenu, inverze a šev |
 | [Lavice](lavice/README.md) | 8 | lavice (`ch`, `sh`, `ckh`, `cth`) jako událost, tvar a čtení lavice, sousedé na kole |
 | [Popisky a rozeta](popisky/README.md) | 4 | stav u popisků, rozeta jako známý text |
 | [Slova s q](q/README.md) | 4 | kde se bere `q`, kotva q, `qo` po `-y` po stránkách |
