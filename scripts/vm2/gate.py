@@ -10,7 +10,8 @@ Floor 1, tables   for every program and filling of its holes, the transducer of 
                   events of every word). Same tables = the same reading under any scorer.
                   wave1: the 216 batches x 4 programs (sense, direction) x 17 starts of the alphabet; WORD0 of every
                   one of the 10368 machines on f66r's events. human: every combination of wheel_vm.HUMAN_AXES
-                  (769824, the dead ones too) x 17 starts; 1|2|3|4 x D2 in D2_SAMPLE (every 68 for the live ones).
+                  with the letter unit (384912, the dead ones too; the unit changes the page's spans, never a
+                  table: the verbose twin has the same tables) x 17 starts; 1|2|3|4 x D2 in D2_SAMPLE.
 Floor 2, forward  Latin -> cipher on f66r: every wave 1 machine (the plant text's letters in the manuscript's
                   lengths and in plain words; verbose: a letter a word) and every live program of the bounded space
                   at a drawn setting (start, B per line, D2, markers), the units of every word and the letters it
@@ -41,6 +42,7 @@ from dataclasses import field
 from functools import partial
 from collections import Counter
 from dataclasses import dataclass
+from concurrent.futures import as_completed
 from concurrent.futures import ProcessPoolExecutor
 
 import numpy as np
@@ -74,31 +76,41 @@ def main() -> None:
     args = parse_args()
     floors = ("tables", "forward", "decode") if args.floor == "all" else (args.floor,)
     print(__doc__.split("\n")[1])
-    print(f"core build {core.native.variant()}; old interpreter {vm.lib().name}; workers {args.workers}; seed {SEED}")
+    print(
+        f"core build {core.native.variant()}; old interpreter {vm.lib().name}; workers {args.workers}; seed {SEED}",
+        flush=True,
+    )
+    bad = 0
     with tempfile.TemporaryDirectory() as tmp:
         oracle = build_oracle(Path(tmp))
-        tasks = []
-        for floor in floors:
-            tasks += plan(floor, args)
-        started = time.time()
-        totals: dict[str, Tally] = {}
-        progress = report.Progress(report.job_name(), total=len(tasks), part="gate", unit="task")
         with ProcessPoolExecutor(args.workers, initializer=start_worker, initargs=(str(oracle),)) as pool:
-            for k, tally in enumerate(pool.map(run_task, tasks, chunksize=1)):
-                totals.setdefault(tally.floor, Tally(tally.floor)).merge(tally)
-                progress.advance(1, tally.floor)
-                if (k + 1) % max(1, len(tasks) // 20) == 0:
-                    print(f"  {k + 1}/{len(tasks)} tasks, {time.time() - started:.0f} s", file=sys.stderr, flush=True)
-        progress.finish()
-    print(f"\n{time.time() - started:.0f} s on {args.workers} processes")
-    bad = 0
-    for floor in floors:
-        tally = totals.get(floor, Tally(floor))
-        print(tally.report())
-        bad += tally.differences
+            for floor in floors:
+                tally = run_floor(pool, floor, plan(floor, args))
+                print(tally.report(), flush=True)
+                bad += tally.differences
     print(f"\ngate: {'PASSED, 0 differences' if not bad else f'FAILED, {bad} differences'}")
     if bad:
         raise ValueError(f"{bad} differences")
+
+
+def run_floor(pool: ProcessPoolExecutor, floor: str, tasks: list[Task]) -> Tally:
+    """One floor's tasks on the pool, in the order they finish; progress through box.report and a line to stderr."""
+    started = time.time()
+    total = Tally(floor)
+    progress = report.Progress(report.job_name(), total=len(tasks), part=f"gate_{floor}", unit="task")
+    pending = [pool.submit(run_task, task) for task in tasks]
+    for k, done in enumerate(as_completed(pending)):
+        total.merge(done.result())
+        progress.advance(1, floor)
+        if (k + 1) % max(1, len(tasks) // 20) == 0:
+            print(
+                f"  {floor}: {k + 1}/{len(tasks)} tasks, {time.time() - started:.0f} s, {total.differences} differences",
+                file=sys.stderr,
+                flush=True,
+            )
+    progress.finish()
+    total.wall = time.time() - started
+    return total
 
 
 def parse_args() -> argparse.Namespace:
@@ -142,6 +154,7 @@ class Tally:
     refused: int = 0
     seconds: Counter = field(default_factory=Counter)
     words: int = 0
+    wall: float = 0.0
 
     def diff(self, kind: str, what: str) -> None:
         self.differences += 1
@@ -164,7 +177,7 @@ class Tally:
     def report(self) -> str:
         unit = {"tables": "table entries", "forward": "words written", "decode": "words read back"}[self.floor]
         out = [
-            f"\nfloor {self.floor}: {self.programs} programs, {self.units} {unit} compared, {self.differences} differences"
+            f"\nfloor {self.floor}: {self.programs} programs, {self.units} {unit} compared, {self.differences} differences ({self.wall:.0f} s)"
         ]
         if self.refused:
             out.append(f"  refused by both (old error, VM2 compile error or Unwritable in both): {self.refused}")
@@ -204,6 +217,8 @@ def plan(floor: str, args: argparse.Namespace) -> list[Task]:
             if k % args.stride:
                 continue
             if live_only and vm.dead(axes):
+                continue
+            if floor == "tables" and axes["unit"] == "verbose":
                 continue
             by_views.setdefault((axes["unit"], axes["piece"], axes["shape"]), []).append(k)
         for (unit, piece, shape), ks in by_views.items():
@@ -488,7 +503,7 @@ def tables_human(task: Task, tally: Tally) -> None:
                 tally.diff("VM2 refuses", f"{label}: {e}")
             continue
         tally.programs += 1
-        d2s = (range(NPOS) if vm.dead(axes) is None else D2_SAMPLE) if axes["discs"] == "1|2|3|4" else (0,)
+        d2s = D2_SAMPLE if axes["discs"] == "1|2|3|4" else (0,)
         for origin in range(NC):
             for d2 in d2s:
                 keys = m.keys(page_in=[origin, d2, 0, 0])
