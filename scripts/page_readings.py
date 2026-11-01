@@ -55,6 +55,7 @@ from pathlib import Path
 from collections import Counter
 from dataclasses import dataclass
 
+from box import job
 from q_marker import LOCUS
 from q_marker import tokenize
 from q_marker import PAGE_HEADER
@@ -166,8 +167,6 @@ def read_text(page: str) -> str:
 
 
 def bundled() -> dict[str, dict[str, str]]:
-    from box import job
-
     try:
         path = job.bundle_file(BUNDLE)
     except FileNotFoundError:
