@@ -29,7 +29,6 @@ from __future__ import annotations
 import json
 import hashlib
 import functools
-import itertools
 from dataclasses import field
 from dataclasses import dataclass
 

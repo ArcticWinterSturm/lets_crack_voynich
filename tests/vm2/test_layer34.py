@@ -17,9 +17,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 
 from vm2 import core
 from vm2 import check
-from vm2 import program0 as p0
 from vm2 import lattices
 from vm2 import segments
+from vm2 import program0 as p0
 from box.wheel import geometry_vm
 
 FLOOR = 0.6

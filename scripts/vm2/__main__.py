@@ -8,11 +8,17 @@ VM2 from the command line (README.md beside this file).
                                 f66r read back by the program (profile legacy); words/s of the native call
   forward (--human K | --wave1 K) [--origin O] [--seed N] [--trace FILE] [--no-ops]
                                 the plant text (box.plaintext.latin17.PLANT_TEXT) written in f66r's word lengths
+  program0 [--pages f66r,f58r] [--sections SPEC] [--view V] [--origin O] [--side S] [--rotation T]
+           [--gap fail|next|bench+next|shift ...] [--ops] [--hit] [--errors] [--piece hole|choose] [--cost]
+           [--first-sign] [--search] [--trace FILE] [--no-ops]
+                                Program 0 (layers 3 and 4) on his reading: every section's best path and sum, the
+                                null of the same code on the words shuffled inside every section, the reading
 
 --human K is the K-th combination of wheel_vm.HUMAN_AXES (wheel_vm.human_space order), --wave1 K the K-th machine of
 geo_readback's wave 1 (readback.MACHINES). The trace is JSONL, one step a line (trace.py).
 
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 -m vm2 decode --human 1234 --trace vm2_trace.jsonl
+                PYTHONPATH=../scripts ~/voynich_venv/bin/python3 -m vm2 program0 --pages f66r,f58r --trace program0.jsonl
 """
 
 from __future__ import annotations
@@ -35,6 +41,11 @@ def main() -> None:
         for name, sha in native.build(core.LIBRARY).items():
             print(f"{name}: sha256 {sha[:12]}")
         return
+    if args.command == "program0":
+        from vm2 import run0
+
+        run0.main(args)
+        return
     if args.command == "show" and args.file:
         from vm2 import asm
 
@@ -48,16 +59,31 @@ def main() -> None:
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    p.add_argument("command", choices=("build", "show", "decode", "forward"))
+    p.add_argument("command", choices=("build", "show", "decode", "forward", "program0"))
     which = p.add_mutually_exclusive_group()
     which.add_argument("--human", type=int, help="the K-th combination of the bounded space")
     which.add_argument("--wave1", type=int, help="the K-th machine of wave 1")
     which.add_argument("--file", help="show: a program in VM2's text form")
-    p.add_argument("--origin", type=int, default=None, help="start of the alphabet (default: drawn)")
+    p.add_argument("--origin", type=int, default=None, help="start of the alphabet (default: drawn; program0: 0)")
     p.add_argument("--seed", type=int, default=1101, help="draws the start, B per line, D2 and the markers")
     p.add_argument("--trace", help="write the trace (JSONL) here")
     p.add_argument("--no-ops", action="store_true", help="trace without the instruction lines")
     p.add_argument("--budget", type=int, default=None, help="state budget (default: asm.DEFAULT_STATE_BUDGET)")
+    zero = p.add_argument_group("program0 (layers 3 and 4)")
+    zero.add_argument("--pages", default="f66r,f58r", help="pages in his reading (box.sources), comma-separated")
+    zero.add_argument("--sections", default=None, help="sections: paragraph, line, page, page=place+place (default paragraph,f66r=line)")
+    zero.add_argument("--view", default="r3.whole", help="the output view (ring and piece, layer 1)")
+    zero.add_argument("--side", type=int, default=0, help="0 the thread, 1 across the centre (the ruler)")
+    zero.add_argument("--rotation", type=int, default=0, help="an index of layer 1's rotations, 0 = as drawn")
+    zero.add_argument("--gap", default="fail", help="fail, or a chain of next / bench / shift joined by +")
+    zero.add_argument("--ops", action="store_true", help="the row signs v 169v 170 171 172 as operations (his variants)")
+    zero.add_argument("--hit", action="store_true", help="a beak under the line: what stands outward of it")
+    zero.add_argument("--errors", action="store_true", help="the scribe's errors: CHOOSE (pointer slip) and one letter off")
+    zero.add_argument("--piece", default="hole", choices=("hole", "choose"), help="the piece a hole, or the scribe's choice")
+    zero.add_argument("--bench-signs", default="any", choices=("any", "gallows"), help="what a bench may hold")
+    zero.add_argument("--cost", action="store_true", help="the human cost as a weight (cut dear, sign cheap)")
+    zero.add_argument("--first-sign", action="store_true", help="every section's first sign aims the beak (the rotation)")
+    zero.add_argument("--search", action="store_true", help="the start of the alphabet x output view x side at the rotation, by the sum, against the null")
     return p.parse_args()
 
 

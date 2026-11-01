@@ -11,7 +11,8 @@ State Q (the quarter of the last letter, 4); holes ORIGIN (17, where the alphabe
 view: ring and piece), SIDE (0 the thread, 1 across the centre, the ruler), T (the rotation: an index of the ring's
 table of layer 1, 0 = as drawn; ring 1 turns with ring 2, so it is always read at 0).
 
-Switches (Options; who said what: RemoteFox = his words, doplněk = the agent's, an axis):
+Off, the program is PROGRAM0, the text of examples/program0.vm2 (a test keeps them equal; the pool carries .py, not
+.vm2). Switches (Options; who said what: RemoteFox = his words, doplněk = the agent's, an axis):
   gap      what the scribe does where the line meets a gap (28 % of the lines on rings 1, 3, 4 at the drawing):
            A chain of steps joined by + (bench+next: the bench, then the next quarter), tried in turn:
            fail     the path does not exist (Program 0 as he said it)
@@ -52,6 +53,26 @@ from vm2 import lattices
 from box.wheel import geometry_vm
 
 EXAMPLE = Path(__file__).resolve().parent / "examples" / "program0.vm2"
+PROGRAM0 = """; Program 0 of the brief (RemoteFox 1 Nov), the plain skeleton without the glyph operations: the letter's place on
+; row 2, the same letter in the next quarter, the thread (or the ruler's other side) over it, the item crossed on
+; the output ring copied whole. Views from layer 1 (vm2.views.geometry_world: r1/r3/r4 x whole/before/after, and
+; .joined where a run of neighbouring marks reads as one word).
+program program0
+reg Q state 4          ; the quarter the last letter was found in
+reg ORIGIN hole 17     ; where the alphabet starts in a quarter of the row
+reg V hole 18          ; the output view (ring and piece, layer 1's 18 views)
+reg SIDE hole 2        ; 0 the thread's side, 1 across the centre (the ruler)
+reg T hole 896         ; the rotation (an index of the ring's table, 0 = as drawn)
+reg pl aux
+reg at aux
+reg q aux
+letter:
+  ADD pl, ORIGIN, letter, #1, 17
+  ADD Q, Q, ONE, #1, 4
+  ADD at, pl, Q, #17, 68
+  ADD q, SIDE, at, #2, 0
+  READ V, T, q
+"""
 GAPS = ("fail", "next", "bench", "shift")
 BENCH_SIGNS = ("any", "gallows")
 PIECE_MODES = ("hole", "choose")
@@ -126,8 +147,7 @@ def program(world_: core.World, tabs: dict, options: Options = Options(), tables
         ValueError: A world without the views the switches need.
     """
     if options.plain:
-        p = asm.parse(EXAMPLE.read_text())
-        return p
+        return asm.parse(PROGRAM0)
     return Builder(world_, tabs, options, tables).build()
 
 

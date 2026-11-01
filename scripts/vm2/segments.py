@@ -7,7 +7,7 @@ jiných asi ne". A section is a page, a paragraph, a line, or a list of places (
 word of a line, from 0), chosen per page (Spec). At the start of a section the state goes back to 0 and the first
 letter is weighed by log_start (core.Text.seg_start).
 
-Text      box.sources: his reading where he read the page (f49v, f58r, f85r1 ... remotefox/cteni), ZL elsewhere;
+Text      box.sources: his reading where he read the page (f49v, f58r, f85r1 ...), ZL elsewhere;
           f66r is the paper (box.sources.f66r.lines("paper"), the truth of the canon), its paragraphs from the
           page's paragraphs (box.sources.page) by line locus. The paragraphs of box.sources are the paragraphs of ZL's
           loci; on f49v, f58r, f85r1, f85r2 and f66r they are the blank lines of his reading (checked 1 Nov 2026 for

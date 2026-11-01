@@ -598,24 +598,34 @@ EXPORT int32_t vm2_decode(const Prog *p, const Lattice *L, const Plan *P, DWork 
 #define LOG2E 1.44269504088896340736
 #define SQRT2 1.41421356237309504880
 
-/* 2^x for x in [-64, 0] (no libc: the core is freestanding) */
-static double ex2(double x) {
+/* 2^x for x <= 0 (no libc: the core is freestanding); 0 below 2^-1022 */
+static inline double ex2(double x) {
+    if (x < -1022.0) return 0.0;
     double fl = (double)(int64_t)x;
     if (fl > x) fl -= 1.0;
-    double f = (x - fl) * LN2, term = 1.0, sum = 1.0;
-    for (int k = 1; k < 19; k++) { term *= f / k; sum += term; }
+    double f = (x - fl) * LN2, sum = 1.0;
+    for (int k = 17; k >= 1; k--) sum = 1.0 + sum * f / k;
     union { double d; uint64_t u; } s;
     s.u = (uint64_t)((int64_t)fl + 1023) << 52;
     return sum * s.d;
 }
 
 /* log2 m for m in [1, 2] */
-static double lg2(double m) {
+static inline double lg2(double m) {
     double e = 0.0;
     if (m > SQRT2) { m *= 0.5; e = 1.0; }
-    double z = (m - 1.0) / (m + 1.0), z2 = z * z, term = z, sum = z;
-    for (int k = 3; k < 26; k += 2) { term *= z2; sum += term / k; }
-    return e + 2.0 * sum * LOG2E;
+    double z = (m - 1.0) / (m + 1.0), z2 = z * z, sum = 1.0 / 25;
+    for (int k = 23; k >= 1; k -= 2) sum = 1.0 / k + z2 * sum;
+    return e + 2.0 * z * sum * LOG2E;
+}
+
+/* log2 x for a normal x > 0 */
+static inline double lgx(double x) {
+    union { double d; uint64_t u; } v;
+    v.d = x;
+    int64_t e = (int64_t)((v.u >> 52) & 0x7ff) - 1023;
+    v.u = (v.u & ((1ULL << 52) - 1)) | (1023ULL << 52);
+    return (double)e + lg2(v.d);
 }
 
 /* log2 (2^a + 2^b) */
@@ -627,10 +637,15 @@ static inline double lse2(double a, double b) {
     return m + lg2(1.0 + ex2(d));
 }
 
+/* a linear sum back to log2 over its shift: M + log2 lin, -inf for nothing */
+static inline double unshift(double lin, double M) { return lin > 2.2250738585072014e-308 ? M + lgx(lin) : NEG_INF; }
+
 #define ALWAYS static inline __attribute__((always_inline))
 
 typedef struct {
     double *score, *best, *tmp, *gain, *alt, *slipd, *wdist;
+    double *pbig;                /* nl x nl: the bigram as probabilities (the sum, filled once a call) */
+    double *wmax;                /* per row of W: its best weight over the views (the sum's shift, filled once a call) */
     int32_t *trail;              /* (max nodes + 1) x SZ x 4: span start, source state, previous letter, choice */
     int32_t *orig;               /* (max nodes + 1) x SZ: the q at node 0 of the best path to (node, q) */
     int32_t *came, *src, *srcch, *from, *cur, *spare, *sfrom, *wfrom, *wway;
@@ -638,73 +653,103 @@ typedef struct {
     int8_t *how;                 /* longest section x SZ: -1 the slip, else the way it ended */
     int32_t *chosen;             /* longest section: the q after every word on the best path */
     uint8_t *alive;              /* S */
+    int32_t *trails;             /* or NULL: per word of the longest section its trail, best, wfrom, wway kept (one pass) */
+    double *bests, *tops;        /* tops: per word its distribution after it (the values on the best path) */
+    int32_t *wfroms, *wways;
 } GWork;
 
 /* gain[s, l] = best (or sum) over the previous letter k of row[s, k] + bigram[k, l]; came = the best k */
 ALWAYS void ggain(const Lattice *L, const double *score, double *gain, int32_t *came, uint8_t *alive, int32_t S,
-                  int sum) {
+                  const double *pbig, int sum) {
     int32_t nl = L->nl;
+    double e[256];
     for (int32_t s = 0; s < S; s++) {
         const double *row = score + (long)s * nl;
         int any = 0;
-        for (int32_t l = 0; l < nl; l++) if (row[l] > NEG_INF) { any = 1; break; }
+        double M = NEG_INF;
+        for (int32_t l = 0; l < nl; l++) if (row[l] > M) M = row[l];
+        any = M > NEG_INF;
         alive[s] = (uint8_t)any;
+        if (sum) {
+            if (any)
+                for (int32_t k = 0; k < nl; k++) e[k] = row[k] > NEG_INF ? ex2(row[k] - M) : 0.0;
+            for (int32_t l = 0; l < nl; l++) {
+                double lin = 0.0;
+                if (any)
+                    for (int32_t k = 0; k < nl; k++) lin += e[k] * pbig[k * nl + l];
+                gain[(long)s * nl + l] = any ? unshift(lin, M) : NEG_INF;
+            }
+            continue;
+        }
         for (int32_t l = 0; l < nl; l++) {
             double best = row[0] + L->log_bigram[l];
             int32_t arg = 0;
             if (any)
                 for (int32_t k = 1; k < nl; k++) {
                     double v = row[k] + L->log_bigram[k * nl + l];
-                    if (sum) best = lse2(best, v);
-                    else if (v > best) { best = v; arg = k; }
+                    if (v > best) { best = v; arg = k; }
                 }
             gain[(long)s * nl + l] = any ? best : NEG_INF;
-            if (!sum) came[(long)s * nl + l] = arg;
+            came[(long)s * nl + l] = arg;
         }
     }
+}
+
+static double top_of(const double *x, long n) {
+    double M = NEG_INF;
+    for (long q = 0; q < n; q++) if (x[q] > M) M = x[q];
+    return M;
 }
 
 #define ANY_TAIL (-1)
 
 /* dst[next, l] = best (or sum) over (s, l, c) moving there that put `tail` (ntail ANY_TAIL: whatever they put);
-   from = the source q (best only) */
+   from = the source q (best only); the sum adds linearly under the shift of the source's best value */
 ALWAYS void gmove(const double *src, const Move *T, int32_t nch, const int16_t *tail, int32_t ntail, double *dst,
                   int32_t *from, int32_t S, int32_t nl, int sum) {
     long SZ = (long)S * nl;
-    for (long q = 0; q < SZ; q++) { dst[q] = NEG_INF; if (!sum) from[q] = 0; }
+    double M = sum ? top_of(src, SZ) : 0.0;
+    for (long q = 0; q < SZ; q++) { dst[q] = sum ? 0.0 : NEG_INF; if (!sum) from[q] = 0; }
     for (int32_t s = 0; s < S; s++)
         for (int32_t l = 0; l < nl; l++) {
             long at = (long)s * nl + l;
             double v = src[at];
             if (!(v > NEG_INF)) continue;
+            double lin = sum ? ex2(v - M) : 0.0;
             for (int32_t ch = 0; ch < nch; ch++) {
                 const Move *e = T + at * nch + ch;
                 if (e->next < 0 || (ntail != ANY_TAIL && !same_tail(e, tail, ntail))) continue;
                 long to = (long)e->next * nl + l;
-                if (sum) dst[to] = lse2(dst[to], v);
+                if (sum) dst[to] += lin;
                 else if (v > dst[to]) { dst[to] = v; from[to] = (int32_t)at; }
             }
         }
+    if (sum)
+        for (long q = 0; q < SZ; q++) dst[q] = unshift(dst[q], M);
 }
 
 /* the same through the letter table's next states (an unseen letter of a slip) */
 ALWAYS void glmove(const double *src, const Step *T, int32_t nch, double *dst, int32_t *from, int32_t S, int32_t nl,
                    int sum) {
     long SZ = (long)S * nl;
-    for (long q = 0; q < SZ; q++) { dst[q] = NEG_INF; if (!sum) from[q] = 0; }
+    double M = sum ? top_of(src, SZ) : 0.0;
+    for (long q = 0; q < SZ; q++) { dst[q] = sum ? 0.0 : NEG_INF; if (!sum) from[q] = 0; }
     for (int32_t s = 0; s < S; s++)
         for (int32_t l = 0; l < nl; l++) {
             long at = (long)s * nl + l;
             double v = src[at];
             if (!(v > NEG_INF)) continue;
+            double lin = sum ? ex2(v - M) : 0.0;
             for (int32_t ch = 0; ch < nch; ch++) {
                 const Step *e = T + at * nch + ch;
                 if (e->next == DEAD) continue;
                 long to = (long)e->next * nl + l;
-                if (sum) dst[to] = lse2(dst[to], v);
+                if (sum) dst[to] += lin;
                 else if (v > dst[to]) { dst[to] = v; from[to] = (int32_t)at; }
             }
         }
+    if (sum)
+        for (long q = 0; q < SZ; q++) dst[q] = unshift(dst[q], M);
 }
 
 /* map[q] = map[via[q]] where dist[q] is finite (composes the source q of the best path through one more move) */
@@ -740,10 +785,9 @@ ALWAYS int32_t gword(const Prog *p, const Lattice *L, const Plan *P, GWork *wk, 
     double *B = wk->best;
     int32_t *trail = wk->trail, *orig = wk->orig, *came = wk->came;
     for (long q = 0; q < (long)(n + 1) * SZ; q++) B[q] = NEG_INF;
-    if (!sum) {
-        for (long q = 0; q < (long)(n + 1) * SZ * 4; q++) trail[q] = 0;
+    /* the trail and orig are read only where B was raised, which writes them: no clearing */
+    if (!sum)
         for (long q = 0; q < SZ; q++) orig[q] = (int32_t)q;
-    }
     copy(B, score, SZ);
     for (int32_t sp = L->span_off[ty]; sp < L->span_off[ty + 1];) {
         int32_t a = L->span_a[sp], end = sp, any = 0;
@@ -754,12 +798,13 @@ ALWAYS int32_t gword(const Prog *p, const Lattice *L, const Plan *P, GWork *wk, 
         int finite = 0;
         for (long q = 0; q < SZ; q++) if (B[a * SZ + q] > NEG_INF) { finite = 1; break; }
         if (!any || !finite) { sp = end; continue; }
-        ggain(L, B + a * SZ, gain, came, wk->alive, S, sum);
+        ggain(L, B + a * SZ, gain, came, wk->alive, S, wk->pbig, sum);
         for (; sp < end; sp++) {
             int32_t row = L->span_row[sp], b = L->span_b[sp];
             if (!(L->row_views[row] & P->views)) continue;
             double *Bb = B + b * SZ;
-            for (long q = 0; q < SZ; q++) { tmpd[q] = NEG_INF; if (!sum) { wk->src[q] = 0; wk->srcch[q] = 0; } }
+            double M = sum ? top_of(gain, SZ) + wk->wmax[row] : 0.0;
+            for (long q = 0; q < SZ; q++) { tmpd[q] = sum ? 0.0 : NEG_INF; if (!sum) { wk->src[q] = 0; wk->srcch[q] = 0; } }
             for (int32_t s = 0; s < S; s++) {
                 if (!wk->alive[s]) continue;
                 for (int32_t l = 0; l < nl; l++)
@@ -768,12 +813,12 @@ ALWAYS int32_t gword(const Prog *p, const Lattice *L, const Plan *P, GWork *wk, 
                         if (e->next == DEAD) continue;
                         double val = gain[(long)s * nl + l] + (double)L->logW[L->view_w_off[e->view] + (long)row * L->view_ncols[e->view] + e->col];
                         long to = (long)e->next * nl + l;
-                        if (sum) tmpd[to] = lse2(tmpd[to], val);
+                        if (sum) { if (val > NEG_INF) tmpd[to] += ex2(val - M); }
                         else if (val > tmpd[to]) { tmpd[to] = val; wk->src[to] = s; wk->srcch[to] = ch; }
                     }
             }
             if (sum) {
-                for (long q = 0; q < SZ; q++) Bb[q] = lse2(Bb[q], tmpd[q]);
+                for (long q = 0; q < SZ; q++) Bb[q] = lse2(Bb[q], unshift(tmpd[q], M));
                 continue;
             }
             int32_t *tb = trail + (long)b * SZ * 4;
@@ -818,7 +863,7 @@ ALWAYS int32_t gword(const Prog *p, const Lattice *L, const Plan *P, GWork *wk, 
     int32_t *sf = wk->sfrom;
     int slipped = P->slip[t] != -2;
     if (slipped) {
-        ggain(L, score, gain, came, wk->alive, S, sum);
+        ggain(L, score, gain, came, wk->alive, S, wk->pbig, sum);
         if (!sum) for (long q = 0; q < SZ; q++) sf[q] = (int32_t)((q / nl) * nl + came[q]);
         if (P->slip[t] >= 0) {
             int32_t id = P->slip[t];
@@ -829,7 +874,7 @@ ALWAYS int32_t gword(const Prog *p, const Lattice *L, const Plan *P, GWork *wk, 
             for (int32_t j = 1; j < L->slip_k[ty]; j++) {
                 glmove(tmpd, T, nch, sd, wk->from, S, nl, sum);
                 if (!sum) compose(sf, wk->from, sd, wk->spare, SZ);
-                ggain(L, sd, tmpd, came, wk->alive, S, sum);
+                ggain(L, sd, tmpd, came, wk->alive, S, wk->pbig, sum);
                 if (!sum) {
                     for (long q = 0; q < SZ; q++) wk->src[q] = (int32_t)((q / nl) * nl + came[q]);
                     compose(sf, wk->src, tmpd, wk->spare, SZ);
@@ -907,9 +952,31 @@ static void section_start(const Lattice *L, double *score, long SZ) {
     for (int32_t l = 0; l < L->nl; l++) score[l] = L->log_start[l];
 }
 
+/* the sum's tables, once a call: the bigram as probabilities, every row's best weight over the views of the plan */
+static void sum_tables(const Lattice *L, const Plan *P, GWork *wk) {
+    int32_t nl = L->nl, rows = 0;
+    for (int32_t q = 0; q < nl * nl; q++) {
+        double x = L->log_bigram[q];
+        wk->pbig[q] = x <= 0 ? ex2(x) : 1.0 / ex2(-x);
+    }
+    int32_t n_types = 0;
+    for (int32_t t = 0; t < L->n_words; t++) if (L->word_type[t] + 1 > n_types) n_types = L->word_type[t] + 1;
+    for (int32_t sp = 0; sp < L->span_off[n_types]; sp++) if (L->span_row[sp] + 1 > rows) rows = L->span_row[sp] + 1;
+    for (int32_t r = 0; r < rows; r++) {
+        double M = NEG_INF;
+        for (int32_t v = 0; v < 64; v++) {
+            if (!((L->row_views[r] & P->views) >> v & 1)) continue;
+            const float *w = L->logW + L->view_w_off[v] + (long)r * L->view_ncols[v];
+            for (int32_t c = 0; c < L->view_ncols[v]; c++) if ((double)w[c] > M) M = (double)w[c];
+        }
+        wk->wmax[r] = M > NEG_INF ? M : 0.0;
+    }
+}
+
 static int32_t sections_sum(const Prog *p, const Lattice *L, const Plan *P, GWork *wk, double *top, double *seg_value) {
     long SZ = (long)p->S * L->nl;
     int32_t t0 = 0;
+    sum_tables(L, P, wk);
     for (int32_t t = 0; t < L->n_words; t++) {
         if (t == 0 || P->seg_start[t]) { section_start(L, wk->score, SZ); t0 = t; }
         int32_t code = gword(p, L, P, wk, t, NULL, NULL, 1);
@@ -926,16 +993,28 @@ static int32_t sections_sum(const Prog *p, const Lattice *L, const Plan *P, GWor
 static int32_t sections_best(const Prog *p, const Lattice *L, const Plan *P, GWork *wk, int32_t *letters,
                              int32_t *count, int32_t *state, double *top, int32_t *way_out, int32_t *path,
                              double *path_value, double *seg_value) {
-    int32_t S = p->S, nl = L->nl;
+    int32_t S = p->S, nl = L->nl, maxn = 0;
     long SZ = (long)S * nl;
+    for (int32_t t = 0; t < L->n_words; t++) if (L->type_len[L->word_type[t]] > maxn) maxn = L->type_len[L->word_type[t]];
     for (int32_t t0 = 0; t0 < L->n_words;) {
         int32_t t1 = t0 + 1;
         while (t1 < L->n_words && !P->seg_start[t1]) t1++;
+        int32_t *trail0 = wk->trail, *wfrom0 = wk->wfrom, *wway0 = wk->wway;
+        double *best0 = wk->best;
+        long nodes = (long)(maxn + 1) * SZ;
         section_start(L, wk->score, SZ);
         for (int32_t t = t0; t < t1; t++) {
+            if (wk->trails) {
+                wk->trail = wk->trails + (long)(t - t0) * nodes * 4;
+                wk->best = wk->bests + (long)(t - t0) * nodes;
+                wk->wfrom = wk->wfroms + (long)(t - t0) * SZ;
+                wk->wway = wk->wways + (long)(t - t0) * SZ;
+            }
             int32_t code = gword(p, L, P, wk, t, wk->pred + (long)(t - t0) * SZ, wk->how + (long)(t - t0) * SZ, 0);
             if (code) return code;
+            if (wk->trails) copy(wk->tops + (long)(t - t0) * SZ, wk->score, SZ);
         }
+        wk->trail = trail0, wk->best = best0, wk->wfrom = wfrom0, wk->wway = wway0;
         double best = NEG_INF;
         long q = 0;
         for (long r = 0; r < SZ; r++) if (wk->score[r] > best) { best = wk->score[r]; q = r; }
@@ -954,14 +1033,21 @@ static int32_t sections_best(const Prog *p, const Lattice *L, const Plan *P, GWo
             wk->chosen[t - t0] = (int32_t)q;
             q = wk->pred[(long)(t - t0) * SZ + q];
         }
-        /* the second pass: the same words again, every one backtracked from its known end */
+        /* every word backtracked from its known end: from the kept trails, or in a second pass over the same words */
         section_start(L, wk->score, SZ);
         for (int32_t t = t0; t < t1; t++) {
             int8_t *how = wk->how + (long)(t - t0) * SZ;
-            int32_t code = gword(p, L, P, wk, t, wk->pred + (long)(t - t0) * SZ, how, 0);
+            int32_t code = 0;
+            if (wk->trails) {
+                wk->trail = wk->trails + (long)(t - t0) * nodes * 4;
+                wk->best = wk->bests + (long)(t - t0) * nodes;
+                wk->wfrom = wk->wfroms + (long)(t - t0) * SZ;
+                wk->wway = wk->wways + (long)(t - t0) * SZ;
+            } else
+                code = gword(p, L, P, wk, t, wk->pred + (long)(t - t0) * SZ, how, 0);
             if (code) return code;
             int32_t end = wk->chosen[t - t0];
-            top[t] = wk->score[end];
+            top[t] = wk->trails ? wk->tops[(long)(t - t0) * SZ + end] : wk->score[end];
             state[2 * t + 1] = end / nl;
             way_out[t] = how[end];
             if (how[end] < 0) {
@@ -972,6 +1058,7 @@ static int32_t sections_best(const Prog *p, const Lattice *L, const Plan *P, GWo
             code = backtrack(L, wk, t, end, S, letters, count, state, path, path_value);
             if (code) return code;
         }
+        wk->trail = trail0, wk->best = best0, wk->wfrom = wfrom0, wk->wway = wway0;
         t0 = t1;
     }
     return 0;

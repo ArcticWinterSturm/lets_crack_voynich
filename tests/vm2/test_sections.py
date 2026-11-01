@@ -188,3 +188,17 @@ def test_best_path_values_climb_along_the_section():
         for s0, s1, a, b, ch in best.path[t]:
             assert 0 <= a < b
     assert best.top[-1] == pytest.approx(best.section_value[0])
+
+
+def test_kept_trails_and_the_second_pass_agree(monkeypatch):
+    """The best path from the trails kept in one pass and from a second pass over the section are the same."""
+    rng = random.Random(11)
+    m = core.Machine(asm.compile_program(asm.parse(PROGRAM), nl=NL), world())
+    lat = lattice(rng, 8, slip=True)
+    text = core.Text(np.zeros(8, dtype=np.int32), np.array([True, False, False, True, False, False, False, False]), np.array([[1]]))
+    kept = core.sections(m, lat, text, "best")
+    monkeypatch.setattr(core, "KEEP_BYTES", 0)
+    twice = core.sections(m, lat, text, "best")
+    assert kept.letters == twice.letters and kept.path == twice.path
+    assert np.array_equal(kept.states, twice.states) and np.allclose(kept.top, twice.top)
+    assert np.allclose(kept.section_value, twice.section_value)

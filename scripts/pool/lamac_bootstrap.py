@@ -57,9 +57,10 @@ PYTHONS = ("3.14", "3.13")
 HOST_NAME = re.compile(r"[a-z0-9][a-z0-9-]*")
 DATA_MARKER = ".data_bundle_sha256"
 BUNDLE_SUFFIXES = (".py", ".json")
-# The package folders of scripts/ a code bundle carries (refactor phase 3): what the runner and its jobs import. figures/
-# and tools/ (the web, the refactor) stay home, as do archive/, glyphs/, plants/.
-BUNDLE_SUBDIRS = ("box", "analysis", "bruteforcers", "pool")
+# The package folders of scripts/ a code bundle carries (refactor phase 3): what the runner and its jobs import; vm2/ the
+# wheel machine VM2 (its native core rides in vm2_lib.py; vm2.c and examples/*.vm2 stay home). figures/ and tools/ (the
+# web, the refactor) stay home, as do archive/, glyphs/, plants/.
+BUNDLE_SUBDIRS = ("box", "analysis", "bruteforcers", "pool", "vm2")
 SUBDIR_SUFFIXES = (".py", ".json", ".md", ".tsv")
 TOP_LEVEL_DATA = ("pyproject.toml", "uv.lock")
 REQUEST_TIMEOUT = 120

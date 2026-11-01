@@ -176,6 +176,8 @@ class CGWork(ctypes.Structure):
         ("alt", f64p),
         ("slipd", f64p),
         ("wdist", f64p),
+        ("pbig", f64p),
+        ("wmax", f64p),
         ("trail", i32p),
         ("orig", i32p),
         ("came", i32p),
@@ -191,6 +193,11 @@ class CGWork(ctypes.Structure):
         ("how", ctypes.POINTER(ctypes.c_int8)),
         ("chosen", i32p),
         ("alive", u8p),
+        ("trails", i32p),
+        ("bests", f64p),
+        ("tops", f64p),
+        ("wfroms", i32p),
+        ("wways", i32p),
     ]
 
 
@@ -688,6 +695,7 @@ def decode(m: Machine, lattice: Lattice, text: Text) -> Decoded:
 
 
 MODES = ("best", "sum")
+KEEP_BYTES = 64 << 20
 
 
 def sections(m: Machine, lattice: Lattice, text: Text, mode: str = "best") -> Decoded:
@@ -697,7 +705,8 @@ def sections(m: Machine, lattice: Lattice, text: Text, mode: str = "best") -> De
     whole section, per word its letters (None: a slip, or the section has no path: way -2), states, the best path's
     value at its end (log2, cumulative), per letter the path; section_value = the best path's value. mode "sum": the
     sum over every path (forward algorithm, log2): top = the sum up to every word's end, section_value = the
-    section's sum (letters empty).
+    section's sum (letters empty). The best path keeps every word's trail of a section when the longest section's
+    trails fit in KEEP_BYTES (one pass), else reads every section twice (the second pass backtracks).
 
     Raises:
         VmError: An error of the program, a word over 255 nodes or 40 letters, an unknown mode.
@@ -729,6 +738,8 @@ def sections(m: Machine, lattice: Lattice, text: Text, mode: str = "best") -> De
         "alt": f(SZ),
         "slipd": f(SZ),
         "wdist": f(SZ),
+        "pbig": f(nl * nl),
+        "wmax": f(int(lattice.span_row.max()) + 1 if len(lattice.span_row) else 1),
         "trail": g((maxn + 1) * SZ * 4 if best else 1),
         "orig": g((maxn + 1) * SZ if best else 1),
         **{k: g(SZ) for k in ("came", "src", "srcch", "frm", "cur", "spare", "sfrom", "wfrom", "wway")},
@@ -737,8 +748,17 @@ def sections(m: Machine, lattice: Lattice, text: Text, mode: str = "best") -> De
         "chosen": g(longest),
         "alive": np.zeros(S, dtype=np.uint8),
     }
+    kept = best and longest * ((maxn + 1) * SZ * 24 + SZ * 16) <= KEEP_BYTES
+    if kept:
+        work |= {
+            "trails": g(longest * (maxn + 1) * SZ * 4),
+            "bests": f(longest * (maxn + 1) * SZ),
+            "tops": f(longest * SZ),
+            "wfroms": g(longest * SZ),
+            "wways": g(longest * SZ),
+        }
     kinds = dict(CGWork._fields_)
-    cw = CGWork(**{k: ptr(v, kinds[k]) for k, v in work.items()})
+    cw = CGWork(**{k: ptr(work.get(k), kinds[k]) for k in kinds})
     letters = g(n_words * MAXLEN)
     count = g(n_words)
     state = g(2 * n_words)
