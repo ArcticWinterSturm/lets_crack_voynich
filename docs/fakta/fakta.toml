@@ -3953,3 +3953,27 @@ sekce = "I"
 fakt = "[Přes lavici s vysokým znakem je vazba jednotky před a za mnohem slabší než přes holou šibenici](../data/results/2026-11-01_bench_flag/README.md) téže stránky, místa ve slově a téhož X: lavice přerušuje běh jednotek"
 cisla = "kniha: z 25,7, p 0,001; přebytek 0,42 proti 0,14 u zasazených písařů s příznakem"
 kontrola = "zasazení písaři s příznakem (jiný kruh, cleartext, přenastavení, čtvrtina) z ≈ 15, kanon 0 ze 4; nerozliší příznak 1–4 mezi sebou ani od kanonu `e` X `e` (ten plant nemodeluje); `scripts/analysis/kolo/bench_flag.py`"
+
+[[fakt]]
+kod = "I253"
+stav = "✖"
+sekce = "I"
+fakt = "[`q` na začátku slova není pravidlo z položky `qokar`](../data/results/2026-11-01_wheel_rules/README.md) („před `ok`/`ot` vždy“): jednotka za `o` určí `q` jen zčásti, zbylou nejistotu nese i konec předchozího slova a slabě místo v řádku"
+cisla = "slova na `o`: s vysokým znakem za `o` `q` 50,8 % (4 486 z 8 837), s ostatním 20,2 %; `qok` 3 079 z 5 123, `qot` 1 099 z 2 959, `qol` 246 z 1 747, `qor` 29 z 570; I(Q;U) 0,114 bitu (nula 0,003), po U zbývá 88 % nejistoty (pravidlo by dalo 0,241); I(Q;konec předchozího | U) 0,099 (nula 0,021); Bonferroni přes 4 testy"
+kontrola = "zasazené pravidlo i částečné pravidlo viděno 20 z 20, náhodné `q` neviděno 19 z 20; jeho čtení f49v, f58r, f66r, f85r1, jinde ZL; `scripts/analysis/kolo/wheel_rules.py`"
+
+[[fakt]]
+kod = "I254"
+stav = "⚠"
+sekce = "I"
+fakt = "[Dvojice samostatných znaků prstence 1 (`a r`, `o d`, `f o`, `o k`, `l m`, `l o`, `s y`) se mezi slovy v řádku zaměňují víc než jiné dvojice písmen](../data/results/2026-11-01_wheel_rules/README.md), ale jen díky jednopísmenným tokenům (`ol o l`, `s os y`); bez nich nic: slabé"
+cisla = "T 1,13 proti nule 0,05 ± 0,41 (p 0,0035, Holm 0,007); bez jednopísmenných slov T 0,37 (p 0,22), bez nejčastější dvojice slov 0,15 (p 0,40); `l`~`o` 26 proti 6,9, `s`~`y` 14 proti 9,1; `vs ar`, `v r` netestovatelné (`v` pod 100×)"
+kontrola = "zasazená dvojčata ve 3 % řádků viděna 20 z 20 (síla 0,97), zamíchaný text neviděn; nula falešná kola (písmena permutovaná v pásmech četnosti); řez bez jednopísmenných slov post hoc; `scripts/analysis/kolo/wheel_rules.py`"
+
+[[fakt]]
+kod = "I255"
+stav = "✔"
+sekce = "E"
+fakt = "[`p`/`f` nese celý první řádek odstavce, ne jen první znak](../data/results/2026-11-01_wheel_rules/README.md) (rozšíření E5): v knize ve všech sekcích, na jeho čtyřech stránkách stejný obraz bez síly"
+cisla = "na tisíc jednotek bez prvního slova řádku: kniha 39,5 v prvním řádku proti 3,0 jinde (R 13, Holm 0,002), recepty 33,1 proti 2,2, všech 7 sekcí p ≤ 0,004; jeho 4 stránky 60,4 proti 5,2 (ZL totéž)"
+kontrola = "plant 1,5× viděn v knize 20 z 20, rozházený neviděn 18 z 20; na jeho stránkách kontrola neprošla (1 z 20); `scripts/analysis/kolo/wheel_rules.py`"
