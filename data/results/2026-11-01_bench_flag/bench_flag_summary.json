@@ -1,0 +1,2518 @@
+{
+ "banner": "box.sources: remotefox/cteni/f49v.txt 17db0a3f0fd3 (remotefox), remotefox/cteni/f58r.txt 470f1744f345 (remotefox), remotefox/cteni/f85r1.txt 7ed4e348782d (remotefox), papir_prepis.txt 1fe8abc64aaf (remotefox-paper; 11 Oct 2026, read into the notation of remotefox/cteni), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y",
+ "runs": {
+  "four pages | ring 2 input | paragraph | jump 4": {
+   "verdict": "control failed",
+   "control passed": false,
+   "checks": [
+    {
+     "name": "plant quarter",
+     "passed": false,
+     "said": "11 of 20 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "19 of 20 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant quarter | gallows null": {
+     "texts": 20,
+     "seen": 11,
+     "median z": 2.475406282106545,
+     "median p": 0.009950248756218905,
+     "median excess": 0.04381133447518398
+    },
+    "plant quarter | random null": {
+     "texts": 20,
+     "seen": 12,
+     "median z": 2.834291405141509,
+     "median p": 0.009950248756218905,
+     "median excess": 0.04978403828761277
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.6935796727632032,
+     "median p": 0.7437810945273632,
+     "median excess": -0.011609465081738712
+    },
+    "plant ring 2 | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.5671756461362271,
+     "median p": 0.7064676616915423,
+     "median excess": -0.009658165567310598
+    },
+    "plant cleartext | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.3196086044007183,
+     "median p": 0.3805970149253731,
+     "median excess": 0.00494837367505703
+    },
+    "plant cleartext | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.1394049962174722,
+     "median p": 0.417910447761194,
+     "median excess": 0.0023424706725413136
+    },
+    "plant canon | gallows null": {
+     "texts": 20,
+     "seen": 1,
+     "median z": -0.26341256485069087,
+     "median p": 0.5970149253731343,
+     "median excess": -0.00442432872251089
+    },
+    "plant canon | random null": {
+     "texts": 20,
+     "seen": 1,
+     "median z": -0.12491134277905558,
+     "median p": 0.572139303482587,
+     "median excess": -0.002113277362424823
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 53,
+     "D": 0.20239345860403465,
+     "Fq": 0.005625312565357843,
+     "H": -0.005625312565357843,
+     "points": 31,
+     "regularity": -1.0117825954738784,
+     "gaps": 49,
+     "break": 0.22635490327722346,
+     "pairs": 40,
+     "null mean": 0.21246259465993,
+     "null sd": 0.01725712714536334,
+     "excess": -0.01006913605589535,
+     "z": -0.5834769583070919,
+     "p": 0.7102897102897103,
+     "z rank": -0.5542312715517975,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "four pages | gallows null": {
+     "word": "weak",
+     "power": 0.14527160587066723,
+     "seen": 0.05466921951426405,
+     "seen share": 1.2478327850348931
+    }
+   }
+  },
+  "four pages | ring 2 input | paragraph | jump 3": {
+   "verdict": "control failed",
+   "control passed": false,
+   "checks": [
+    {
+     "name": "plant reset",
+     "passed": false,
+     "said": "7 of 20 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "19 of 20 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant reset | gallows null": {
+     "texts": 20,
+     "seen": 7,
+     "median z": 2.1793644411879676,
+     "median p": 0.024875621890547265,
+     "median excess": 0.03620661367892668
+    },
+    "plant reset | random null": {
+     "texts": 20,
+     "seen": 9,
+     "median z": 2.552800762230357,
+     "median p": 0.014925373134328358,
+     "median excess": 0.043349320797566177
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.6935796727632032,
+     "median p": 0.7437810945273632,
+     "median excess": -0.011609465081738712
+    },
+    "plant ring 2 | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.5671756461362271,
+     "median p": 0.7064676616915423,
+     "median excess": -0.009658165567310598
+    },
+    "plant cleartext | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.3196086044007183,
+     "median p": 0.3805970149253731,
+     "median excess": 0.00494837367505703
+    },
+    "plant cleartext | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.1394049962174722,
+     "median p": 0.417910447761194,
+     "median excess": 0.0023424706725413136
+    },
+    "plant canon | gallows null": {
+     "texts": 20,
+     "seen": 1,
+     "median z": -0.26341256485069087,
+     "median p": 0.5970149253731343,
+     "median excess": -0.00442432872251089
+    },
+    "plant canon | random null": {
+     "texts": 20,
+     "seen": 1,
+     "median z": -0.12491134277905558,
+     "median p": 0.572139303482587,
+     "median excess": -0.002113277362424823
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 53,
+     "D": 0.20239345860403465,
+     "Fq": 0.005625312565357843,
+     "H": -0.005625312565357843,
+     "points": 31,
+     "regularity": -1.0117825954738784,
+     "gaps": 49,
+     "break": 0.22635490327722346,
+     "pairs": 40,
+     "null mean": 0.21246259465993,
+     "null sd": 0.01725712714536334,
+     "excess": -0.01006913605589535,
+     "z": -0.5834769583070919,
+     "p": 0.7102897102897103,
+     "z rank": -0.5542312715517975,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "four pages | gallows null": {
+     "word": "weak",
+     "power": 0.10075411223778541,
+     "seen": 0.05466921951426405,
+     "seen share": 1.5099235736061989
+    }
+   }
+  },
+  "four pages | ring 2 input | paragraph | half turn": {
+   "verdict": "control failed",
+   "control passed": false,
+   "checks": [
+    {
+     "name": "plant reset",
+     "passed": false,
+     "said": "1 of 20 satisfy it"
+    },
+    {
+     "name": "plant quarter",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "19 of 20 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "19 of 20 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant quarter | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.5968522481826561,
+     "median p": 0.7338308457711442,
+     "median excess": -0.003680721683118943
+    },
+    "plant quarter | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.8508583877090318,
+     "median p": 0.818407960199005,
+     "median excess": -0.005838957706886189
+    },
+    "plant reset | gallows null": {
+     "texts": 20,
+     "seen": 1,
+     "median z": 0.8881051116025513,
+     "median p": 0.1890547263681592,
+     "median excess": 0.0063206735386655034
+    },
+    "plant reset | random null": {
+     "texts": 20,
+     "seen": 2,
+     "median z": 1.1735962243481108,
+     "median p": 0.13432835820895522,
+     "median excess": 0.008279795450412554
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 20,
+     "seen": 1,
+     "median z": -0.2261563585660199,
+     "median p": 0.5895522388059702,
+     "median excess": -0.0015664408284750747
+    },
+    "plant ring 2 | random null": {
+     "texts": 20,
+     "seen": 1,
+     "median z": -0.016494061686431007,
+     "median p": 0.5124378109452736,
+     "median excess": -3.01925866097192e-05
+    },
+    "plant cleartext | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.10657839652340094,
+     "median p": 0.5298507462686568,
+     "median excess": -0.0006259663343941826
+    },
+    "plant cleartext | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.12964157041628457,
+     "median p": 0.5472636815920398,
+     "median excess": -0.000819940729829991
+    },
+    "plant canon | gallows null": {
+     "texts": 20,
+     "seen": 1,
+     "median z": 0.001975641202114936,
+     "median p": 0.5074626865671642,
+     "median excess": -2.1959105926503894e-05
+    },
+    "plant canon | random null": {
+     "texts": 20,
+     "seen": 1,
+     "median z": -0.1547022267660862,
+     "median p": 0.5572139303482587,
+     "median excess": -0.0012646179899734322
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 53,
+     "D": 0.20239345860403465,
+     "Fq": 0.005625312565357843,
+     "H": -0.005625312565357843,
+     "points": 31,
+     "regularity": -1.0117825954738784,
+     "gaps": 49,
+     "break": 0.22635490327722346,
+     "pairs": 40,
+     "null mean": 0.00136968178042128,
+     "null sd": 0.006594985637176673,
+     "excess": -0.006994994345779123,
+     "z": -1.0606534616766345,
+     "p": 0.8551448551448552,
+     "z rank": -1.0587573768737608,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "four pages | gallows null": {
+     "word": "weak",
+     "power": 0.032366540148274614,
+     "seen": 0.020892395035120376,
+     "seen share": 3.305406442417121
+    }
+   }
+  },
+  "four pages | ring 2 input | paragraph | spacing": {
+   "verdict": "no",
+   "control passed": true,
+   "checks": [
+    {
+     "name": "plant periodic",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant random places",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant periodic | gallows null": {
+     "texts": 20,
+     "seen": 20,
+     "median z": 7.712560191047926,
+     "median p": 0.004975124378109453,
+     "median excess": 0.8148543619634806
+    },
+    "plant random places | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.19418126326575058,
+     "median p": 0.4527363184079602,
+     "median excess": 0.0216792593634621
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 53,
+     "D": 0.20239345860403465,
+     "Fq": 0.005625312565357843,
+     "H": -0.005625312565357843,
+     "points": 31,
+     "regularity": -1.0117825954738784,
+     "gaps": 49,
+     "break": 0.22635490327722346,
+     "pairs": 40,
+     "null mean": -0.9381739010578908,
+     "null sd": 0.10981596074324149,
+     "excess": -0.07360869441598761,
+     "z": -0.6702914031603351,
+     "p": 0.7552447552447552,
+     "z rank": -0.6910876044591342,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "four pages | gallows null": {
+     "word": "no",
+     "power": 0.9167887330501236,
+     "seen": 0.34788831382372426,
+     "seen share": 0.42693311843535986
+    }
+   }
+  },
+  "four pages | ring 2 input | paragraph | coupling": {
+   "verdict": "control failed",
+   "control passed": false,
+   "checks": [
+    {
+     "name": "plant quarter",
+     "passed": false,
+     "said": "3 of 20 satisfy it"
+    },
+    {
+     "name": "plant reset",
+     "passed": false,
+     "said": "3 of 20 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": false,
+     "said": "3 of 20 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": false,
+     "said": "0 of 20 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant quarter | gallows null": {
+     "texts": 20,
+     "seen": 3,
+     "median z": 0.928480849253612,
+     "median p": 0.17661691542288557,
+     "median excess": 0.06215135566116914
+    },
+    "plant reset | gallows null": {
+     "texts": 20,
+     "seen": 3,
+     "median z": 1.0322552052786174,
+     "median p": 0.15422885572139303,
+     "median excess": 0.0757066127434658
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 20,
+     "seen": 3,
+     "median z": 1.6024859918370027,
+     "median p": 0.06467661691542288,
+     "median excess": 0.11092194309301268
+    },
+    "plant cleartext | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 1.190394331044076,
+     "median p": 0.1044776119402985,
+     "median excess": 0.08179912774570486
+    },
+    "plant canon | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.5382853011674971,
+     "median p": 0.29850746268656714,
+     "median excess": 0.03531479963248583
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 53,
+     "D": 0.20239345860403465,
+     "Fq": 0.005625312565357843,
+     "H": -0.005625312565357843,
+     "points": 31,
+     "regularity": -1.0117825954738784,
+     "gaps": 49,
+     "break": 0.22635490327722346,
+     "pairs": 40,
+     "null mean": -0.3797122045441269,
+     "null sd": 0.09081704838184776,
+     "excess": 0.6060671078213504,
+     "z": 6.673494884716924,
+     "p": 0.000999000999000999,
+     "z rank": 3.0905291379252784,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "four pages | gallows null": {
+     "word": "holds",
+     "power": 0.023621170795231183,
+     "seen": 0.2877012559392742,
+     "seen share": 4.629042325443979
+    }
+   }
+  },
+  "four pages | ring 2 input | line | jump 4": {
+   "verdict": "control failed",
+   "control passed": false,
+   "checks": [
+    {
+     "name": "plant quarter",
+     "passed": false,
+     "said": "1 of 20 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant quarter | gallows null": {
+     "texts": 20,
+     "seen": 1,
+     "median z": 1.2295337684040502,
+     "median p": 0.12686567164179105,
+     "median excess": 0.04587354149630918
+    },
+    "plant quarter | random null": {
+     "texts": 20,
+     "seen": 2,
+     "median z": 1.3827805801956348,
+     "median p": 0.0845771144278607,
+     "median excess": 0.05290015996478643
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.6368224072270947,
+     "median p": 0.7313432835820896,
+     "median excess": -0.022835694990451322
+    },
+    "plant ring 2 | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.6429441629780801,
+     "median p": 0.7313432835820896,
+     "median excess": -0.022372861024678656
+    },
+    "plant cleartext | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.4432431523698165,
+     "median p": 0.291044776119403,
+     "median excess": 0.015276059374993642
+    },
+    "plant cleartext | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.23402108164096957,
+     "median p": 0.3955223880597015,
+     "median excess": 0.008763700994972215
+    },
+    "plant canon | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.22706985487929734,
+     "median p": 0.5970149253731343,
+     "median excess": -0.008211316342067163
+    },
+    "plant canon | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.24755008488624083,
+     "median p": 0.6144278606965174,
+     "median excess": -0.008327321928017578
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 53,
+     "D": 0.19977356883537617,
+     "Fq": 0.005320152543158465,
+     "H": -0.005320152543158465,
+     "points": 7,
+     "null mean": 0.21062754744630854,
+     "null sd": 0.02932805991790306,
+     "excess": -0.010853978610932374,
+     "z": -0.37008853096029914,
+     "p": 0.6483516483516484,
+     "z rank": -0.3808740575160381,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "four pages | gallows null": {
+     "word": "weak",
+     "power": 0.06126703401096789,
+     "seen": 0.0929089837534238,
+     "seen share": 2.025328342284167
+    }
+   }
+  },
+  "four pages | ring 2 input | line | jump 3": {
+   "verdict": "control failed",
+   "control passed": false,
+   "checks": [
+    {
+     "name": "plant reset",
+     "passed": false,
+     "said": "3 of 20 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant reset | gallows null": {
+     "texts": 20,
+     "seen": 3,
+     "median z": 0.3725489477875361,
+     "median p": 0.34328358208955223,
+     "median excess": 0.014587480938836314
+    },
+    "plant reset | random null": {
+     "texts": 20,
+     "seen": 1,
+     "median z": 0.7267952048758762,
+     "median p": 0.25870646766169153,
+     "median excess": 0.026866131894561746
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.6368224072270947,
+     "median p": 0.7313432835820896,
+     "median excess": -0.022835694990451322
+    },
+    "plant ring 2 | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.6429441629780801,
+     "median p": 0.7313432835820896,
+     "median excess": -0.022372861024678656
+    },
+    "plant cleartext | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.4432431523698165,
+     "median p": 0.291044776119403,
+     "median excess": 0.015276059374993642
+    },
+    "plant cleartext | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.23402108164096957,
+     "median p": 0.3955223880597015,
+     "median excess": 0.008763700994972215
+    },
+    "plant canon | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.22706985487929734,
+     "median p": 0.5970149253731343,
+     "median excess": -0.008211316342067163
+    },
+    "plant canon | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.24755008488624083,
+     "median p": 0.6144278606965174,
+     "median excess": -0.008327321928017578
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 53,
+     "D": 0.19977356883537617,
+     "Fq": 0.005320152543158465,
+     "H": -0.005320152543158465,
+     "points": 7,
+     "null mean": 0.21062754744630854,
+     "null sd": 0.02932805991790306,
+     "excess": -0.010853978610932374,
+     "z": -0.37008853096029914,
+     "p": 0.6483516483516484,
+     "z rank": -0.3808740575160381,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "four pages | gallows null": {
+     "word": "weak",
+     "power": 0.01887287545740035,
+     "seen": 0.0929089837534238,
+     "seen share": 6.3690903277255915
+    }
+   }
+  },
+  "four pages | ring 2 input | line | half turn": {
+   "verdict": "control failed",
+   "control passed": false,
+   "checks": [
+    {
+     "name": "plant reset",
+     "passed": false,
+     "said": "0 of 20 satisfy it"
+    },
+    {
+     "name": "plant quarter",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant quarter | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.5940514458903327,
+     "median p": 0.7338308457711442,
+     "median excess": -0.007782614208207843
+    },
+    "plant quarter | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.599809063114781,
+     "median p": 0.7089552238805971,
+     "median excess": -0.010445265820609898
+    },
+    "plant reset | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.15706952913492384,
+     "median p": 0.3781094527363184,
+     "median excess": 0.002739725033735696
+    },
+    "plant reset | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.4290371935803324,
+     "median p": 0.31343283582089554,
+     "median excess": 0.006332569172199166
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.16093623903564858,
+     "median p": 0.5373134328358209,
+     "median excess": -0.0026431977227044105
+    },
+    "plant ring 2 | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.00822069974968745,
+     "median p": 0.4925373134328358,
+     "median excess": -0.00013283032867420982
+    },
+    "plant cleartext | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.23905824326362182,
+     "median p": 0.5895522388059702,
+     "median excess": -0.0029093226286497804
+    },
+    "plant cleartext | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.12857037404195115,
+     "median p": 0.5572139303482587,
+     "median excess": -0.0020110294733309817
+    },
+    "plant canon | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.2567455251532949,
+     "median p": 0.582089552238806,
+     "median excess": -0.0038154445485695946
+    },
+    "plant canon | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.17956433854991746,
+     "median p": 0.5746268656716418,
+     "median excess": -0.002500232728911936
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 53,
+     "D": 0.19977356883537617,
+     "Fq": 0.005320152543158465,
+     "H": -0.005320152543158465,
+     "points": 7,
+     "null mean": -0.005110528105384127,
+     "null sd": 0.010051218232622443,
+     "excess": -0.00020962443777433788,
+     "z": -0.020855624952403923,
+     "p": 0.5074925074925075,
+     "z rank": -0.018782035343826057,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "four pages | gallows null": {
+     "word": "weak",
+     "power": 0.014261690800815963,
+     "seen": 0.031841467662399855,
+     "seen share": 11.622139911968858
+    }
+   }
+  },
+  "four pages | ring 2 output | paragraph | jump 4": {
+   "verdict": "control failed",
+   "control passed": false,
+   "checks": [
+    {
+     "name": "plant quarter",
+     "passed": false,
+     "said": "11 of 20 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "19 of 20 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant quarter | gallows null": {
+     "texts": 20,
+     "seen": 11,
+     "median z": 2.684918445287331,
+     "median p": 0.009950248756218905,
+     "median excess": 0.04704358041579383
+    },
+    "plant quarter | random null": {
+     "texts": 20,
+     "seen": 13,
+     "median z": 2.963790381953894,
+     "median p": 0.004975124378109453,
+     "median excess": 0.052089963027703315
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.6855218282572981,
+     "median p": 0.7412935323383084,
+     "median excess": -0.010629675650178388
+    },
+    "plant ring 2 | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.47985403370694774,
+     "median p": 0.6865671641791045,
+     "median excess": -0.007668624195088236
+    },
+    "plant cleartext | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.26616650607069114,
+     "median p": 0.3955223880597015,
+     "median excess": 0.004116152126326142
+    },
+    "plant cleartext | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.08802196504651927,
+     "median p": 0.4577114427860697,
+     "median excess": 0.0015972650702727742
+    },
+    "plant canon | gallows null": {
+     "texts": 20,
+     "seen": 1,
+     "median z": -0.11947867722934126,
+     "median p": 0.5497512437810945,
+     "median excess": -0.0019833864087664688
+    },
+    "plant canon | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.03963695708903676,
+     "median p": 0.47263681592039797,
+     "median excess": 0.000686895697809331
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 53,
+     "D": 0.2077735260144212,
+     "Fq": 0.005501366366268099,
+     "H": -0.005501366366268099,
+     "points": 31,
+     "null mean": 0.21669698745309382,
+     "null sd": 0.016676904078346506,
+     "excess": -0.00892346143867262,
+     "z": -0.5350790168697408,
+     "p": 0.7062937062937062,
+     "z rank": -0.5425893294957588,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "four pages | gallows null": {
+     "word": "weak",
+     "power": 0.17987044156598891,
+     "seen": 0.052831118540052624,
+     "seen share": 1.1230250349379394
+    }
+   }
+  },
+  "four pages | ring 2 output | paragraph | jump 3": {
+   "verdict": "control failed",
+   "control passed": false,
+   "checks": [
+    {
+     "name": "plant reset",
+     "passed": false,
+     "said": "8 of 20 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "19 of 20 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant reset | gallows null": {
+     "texts": 20,
+     "seen": 8,
+     "median z": 2.1843876003042704,
+     "median p": 0.02238805970149254,
+     "median excess": 0.037778905799547124
+    },
+    "plant reset | random null": {
+     "texts": 20,
+     "seen": 12,
+     "median z": 2.6101074995622717,
+     "median p": 0.009950248756218905,
+     "median excess": 0.04726289194038831
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.6855218282572981,
+     "median p": 0.7412935323383084,
+     "median excess": -0.010629675650178388
+    },
+    "plant ring 2 | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.47985403370694774,
+     "median p": 0.6865671641791045,
+     "median excess": -0.007668624195088236
+    },
+    "plant cleartext | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.26616650607069114,
+     "median p": 0.3955223880597015,
+     "median excess": 0.004116152126326142
+    },
+    "plant cleartext | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.08802196504651927,
+     "median p": 0.4577114427860697,
+     "median excess": 0.0015972650702727742
+    },
+    "plant canon | gallows null": {
+     "texts": 20,
+     "seen": 1,
+     "median z": -0.11947867722934126,
+     "median p": 0.5497512437810945,
+     "median excess": -0.0019833864087664688
+    },
+    "plant canon | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.03963695708903676,
+     "median p": 0.47263681592039797,
+     "median excess": 0.000686895697809331
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 53,
+     "D": 0.2077735260144212,
+     "Fq": 0.005501366366268099,
+     "H": -0.005501366366268099,
+     "points": 31,
+     "null mean": 0.21669698745309382,
+     "null sd": 0.016676904078346506,
+     "excess": -0.00892346143867262,
+     "z": -0.5350790168697408,
+     "p": 0.7062937062937062,
+     "z rank": -0.5425893294957588,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "four pages | gallows null": {
+     "word": "weak",
+     "power": 0.11631164782335224,
+     "seen": 0.052831118540052624,
+     "seen share": 1.3984290286323204
+    }
+   }
+  },
+  "four pages | ring 2 output | paragraph | half turn": {
+   "verdict": "control failed",
+   "control passed": false,
+   "checks": [
+    {
+     "name": "plant reset",
+     "passed": false,
+     "said": "2 of 20 satisfy it"
+    },
+    {
+     "name": "plant quarter",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "19 of 20 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "20 of 20 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant quarter | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.58315542006394,
+     "median p": 0.7238805970149254,
+     "median excess": -0.004149180754756968
+    },
+    "plant quarter | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.858425910540969,
+     "median p": 0.8009950248756219,
+     "median excess": -0.005971478035399446
+    },
+    "plant reset | gallows null": {
+     "texts": 20,
+     "seen": 2,
+     "median z": 0.9383221213376038,
+     "median p": 0.1890547263681592,
+     "median excess": 0.007001791991880035
+    },
+    "plant reset | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 1.293404054501353,
+     "median p": 0.11442786069651742,
+     "median excess": 0.009140882080832427
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 20,
+     "seen": 1,
+     "median z": -0.037676449228852646,
+     "median p": 0.527363184079602,
+     "median excess": -0.0002580321576472304
+    },
+    "plant ring 2 | random null": {
+     "texts": 20,
+     "seen": 1,
+     "median z": 0.009905403365428413,
+     "median p": 0.5,
+     "median excess": 6.546502447594971e-05
+    },
+    "plant cleartext | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.2211700310015639,
+     "median p": 0.5920398009950248,
+     "median excess": -0.001468114856304967
+    },
+    "plant cleartext | random null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": -0.15181485537149403,
+     "median p": 0.5547263681592041,
+     "median excess": -0.0010717571015345997
+    },
+    "plant canon | gallows null": {
+     "texts": 20,
+     "seen": 0,
+     "median z": 0.07760261102297872,
+     "median p": 0.4502487562189055,
+     "median excess": 0.00045488946875436734
+    },
+    "plant canon | random null": {
+     "texts": 20,
+     "seen": 1,
+     "median z": -0.11456976019494429,
+     "median p": 0.5373134328358209,
+     "median excess": -0.0008204119603028377
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 53,
+     "D": 0.2077735260144212,
+     "Fq": 0.005501366366268099,
+     "H": -0.005501366366268099,
+     "points": 31,
+     "null mean": 0.0018117077743459932,
+     "null sd": 0.0070199291404993095,
+     "excess": -0.0073130741406140926,
+     "z": -1.04175896853767,
+     "p": 0.8561438561438561,
+     "z rank": -1.063153628263482,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "four pages | gallows null": {
+     "word": "weak",
+     "power": 0.033805416228164964,
+     "seen": 0.02223858258236502,
+     "seen share": 3.1761272840088743
+    }
+   }
+  },
+  "book | ring 2 input | paragraph | jump 4": {
+   "verdict": "control failed",
+   "control passed": false,
+   "checks": [
+    {
+     "name": "plant quarter",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": false,
+     "said": "2 of 4 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant quarter | gallows null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 18.42244257112664,
+     "median p": 0.004975124378109453,
+     "median excess": 0.05264415210868721
+    },
+    "plant quarter | random null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 20.070202585201706,
+     "median p": 0.004975124378109453,
+     "median excess": 0.06335071286578371
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 1.0851608722712989,
+     "median p": 0.14676616915422885,
+     "median excess": 0.0029718299227259604
+    },
+    "plant ring 2 | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 1.0127642111144417,
+     "median p": 0.19154228855721395,
+     "median excess": 0.0029545100068436303
+    },
+    "plant cleartext | gallows null": {
+     "texts": 4,
+     "seen": 2,
+     "median z": 2.2453005801486303,
+     "median p": 0.03482587064676617,
+     "median excess": 0.006119692810443986
+    },
+    "plant cleartext | random null": {
+     "texts": 4,
+     "seen": 2,
+     "median z": 2.218225579861978,
+     "median p": 0.02238805970149254,
+     "median excess": 0.006723971732799552
+    },
+    "plant canon | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.13191065319255962,
+     "median p": 0.4601990049751244,
+     "median excess": 0.00037496703276808374
+    },
+    "plant canon | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.23513654319176755,
+     "median p": 0.599502487562189,
+     "median excess": -0.0006613751772058668
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 2017,
+     "D": 0.20614267006285505,
+     "Fq": 0.0033290692649365645,
+     "H": -0.0033290692649365645,
+     "points": 967,
+     "regularity": -0.9413280704524852,
+     "gaps": 1801,
+     "break": 0.07470405464311917,
+     "pairs": 1205,
+     "null mean": 0.20695691505003147,
+     "null sd": 0.0026279877670169344,
+     "excess": -0.0008142449871764157,
+     "z": -0.30983591225033613,
+     "p": 0.6093906093906094,
+     "z rank": -0.2777311050287044,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "book | gallows null": {
+     "word": "no",
+     "power": 0.9999999999999927,
+     "seen": 0.008325258248702816,
+     "seen share": 0.15814212814207337
+    }
+   }
+  },
+  "book | ring 2 input | paragraph | jump 3": {
+   "verdict": "control failed",
+   "control passed": false,
+   "checks": [
+    {
+     "name": "plant reset",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": false,
+     "said": "2 of 4 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant reset | gallows null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 11.958675012267879,
+     "median p": 0.004975124378109453,
+     "median excess": 0.03423156447103318
+    },
+    "plant reset | random null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 12.381174820999334,
+     "median p": 0.004975124378109453,
+     "median excess": 0.0400511376064934
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 1.0851608722712989,
+     "median p": 0.14676616915422885,
+     "median excess": 0.0029718299227259604
+    },
+    "plant ring 2 | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 1.0127642111144417,
+     "median p": 0.19154228855721395,
+     "median excess": 0.0029545100068436303
+    },
+    "plant cleartext | gallows null": {
+     "texts": 4,
+     "seen": 2,
+     "median z": 2.2453005801486303,
+     "median p": 0.03482587064676617,
+     "median excess": 0.006119692810443986
+    },
+    "plant cleartext | random null": {
+     "texts": 4,
+     "seen": 2,
+     "median z": 2.218225579861978,
+     "median p": 0.02238805970149254,
+     "median excess": 0.006723971732799552
+    },
+    "plant canon | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.13191065319255962,
+     "median p": 0.4601990049751244,
+     "median excess": 0.00037496703276808374
+    },
+    "plant canon | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.23513654319176755,
+     "median p": 0.599502487562189,
+     "median excess": -0.0006613751772058668
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 2017,
+     "D": 0.20614267006285505,
+     "Fq": 0.0033290692649365645,
+     "H": -0.0033290692649365645,
+     "points": 967,
+     "regularity": -0.9413280704524852,
+     "gaps": 1801,
+     "break": 0.07470405464311917,
+     "pairs": 1205,
+     "null mean": 0.20695691505003147,
+     "null sd": 0.0026279877670169344,
+     "excess": -0.0008142449871764157,
+     "z": -0.30983591225033613,
+     "p": 0.6093906093906094,
+     "z rank": -0.2777311050287044,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "book | gallows null": {
+     "word": "no",
+     "power": 0.9999858408573714,
+     "seen": 0.008325258248702816,
+     "seen share": 0.24320414148023142
+    }
+   }
+  },
+  "book | ring 2 input | paragraph | half turn": {
+   "verdict": "control failed",
+   "control passed": false,
+   "checks": [
+    {
+     "name": "plant reset",
+     "passed": false,
+     "said": "3 of 4 satisfy it"
+    },
+    {
+     "name": "plant quarter",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant quarter | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -3.240387404554977,
+     "median p": 1.0,
+     "median excess": -0.003575961864106693
+    },
+    "plant quarter | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -2.780361887871535,
+     "median p": 0.9900497512437811,
+     "median excess": -0.0033357166822030565
+    },
+    "plant reset | gallows null": {
+     "texts": 4,
+     "seen": 3,
+     "median z": 5.602382461194914,
+     "median p": 0.004975124378109453,
+     "median excess": 0.0058472665521875225
+    },
+    "plant reset | random null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 6.620175432504402,
+     "median p": 0.004975124378109453,
+     "median excess": 0.007649921614782578
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.14018435589449685,
+     "median p": 0.5621890547263682,
+     "median excess": -0.00014243340242345802
+    },
+    "plant ring 2 | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.23551953808807508,
+     "median p": 0.4104477611940298,
+     "median excess": 0.0002657610187253791
+    },
+    "plant cleartext | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -1.9942228170236151,
+     "median p": 0.9626865671641791,
+     "median excess": -0.002067158007009518
+    },
+    "plant cleartext | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -1.4796444845702779,
+     "median p": 0.9203980099502487,
+     "median excess": -0.001829895045004014
+    },
+    "plant canon | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.8373095642101719,
+     "median p": 0.7462686567164178,
+     "median excess": -0.0009645285358040583
+    },
+    "plant canon | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.3305572367013264,
+     "median p": 0.5970149253731343,
+     "median excess": -0.0004546215186025974
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 2017,
+     "D": 0.20614267006285505,
+     "Fq": 0.0033290692649365645,
+     "H": -0.0033290692649365645,
+     "points": 967,
+     "regularity": -0.9413280704524852,
+     "gaps": 1801,
+     "break": 0.07470405464311917,
+     "pairs": 1205,
+     "null mean": -0.001700599182140886,
+     "null sd": 0.0009729444340894726,
+     "excess": -0.0016284700827956784,
+     "z": -1.6737544568202167,
+     "p": 0.9530469530469531,
+     "z rank": -1.6751434284433124,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "book | gallows null": {
+     "word": "weak",
+     "power": 0.7513149289251686,
+     "seen": 0.003082211331838623,
+     "seen share": 0.5271200319550229
+    }
+   }
+  },
+  "book | ring 2 input | paragraph | spacing": {
+   "verdict": "no",
+   "control passed": true,
+   "checks": [
+    {
+     "name": "plant periodic",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant random places",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant periodic | gallows null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 39.69832366699108,
+     "median p": 0.004975124378109453,
+     "median excess": 0.7011575806132431
+    },
+    "plant random places | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.5642900091122045,
+     "median p": 0.7139303482587065,
+     "median excess": -0.010191452127759904
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 2017,
+     "D": 0.20614267006285505,
+     "Fq": 0.0033290692649365645,
+     "H": -0.0033290692649365645,
+     "points": 967,
+     "regularity": -0.9413280704524852,
+     "gaps": 1801,
+     "break": 0.07470405464311917,
+     "pairs": 1205,
+     "null mean": -0.8626989358025856,
+     "null sd": 0.0174935817757072,
+     "excess": -0.07862913464989962,
+     "z": -4.494741880653023,
+     "p": 1.0,
+     "z rank": -3.290807923446887,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "book | gallows null": {
+     "word": "no",
+     "power": 1.0,
+     "seen": 0.05541828915850701,
+     "seen share": 0.07903827996844494
+    }
+   }
+  },
+  "book | ring 2 input | paragraph | coupling": {
+   "verdict": "holds",
+   "control passed": true,
+   "checks": [
+    {
+     "name": "plant quarter",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant reset",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant quarter | gallows null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 16.049758615038673,
+     "median p": 0.004975124378109453,
+     "median excess": 0.15941755965968493
+    },
+    "plant reset | gallows null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 15.221161975847641,
+     "median p": 0.004975124378109453,
+     "median excess": 0.14400273645664866
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 14.66466735845156,
+     "median p": 0.004975124378109453,
+     "median excess": 0.13762930702307583
+    },
+    "plant cleartext | gallows null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 14.105274612345099,
+     "median p": 0.004975124378109453,
+     "median excess": 0.13619058234745207
+    },
+    "plant canon | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.8350038675081541,
+     "median p": 0.7686567164179104,
+     "median excess": -0.008089057556787842
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 2017,
+     "D": 0.20614267006285505,
+     "Fq": 0.0033290692649365645,
+     "H": -0.0033290692649365645,
+     "points": 967,
+     "regularity": -0.9413280704524852,
+     "gaps": 1801,
+     "break": 0.07470405464311917,
+     "pairs": 1205,
+     "null mean": -0.348481585638848,
+     "null sd": 0.016436962983440072,
+     "excess": 0.4231856402819672,
+     "z": 25.745975135937137,
+     "p": 0.000999000999000999,
+     "z rank": 3.0905291379252784,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "book | gallows null": {
+     "word": "holds",
+     "power": 0.9941831017443038,
+     "seen": 0.0520710040506918,
+     "seen share": 0.32663280106564085
+    }
+   }
+  },
+  "book | ring 2 input | line | jump 4": {
+   "verdict": "no",
+   "control passed": true,
+   "checks": [
+    {
+     "name": "plant quarter",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant quarter | gallows null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 10.27850002942557,
+     "median p": 0.004975124378109453,
+     "median excess": 0.06114821328580165
+    },
+    "plant quarter | random null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 11.01234631943775,
+     "median p": 0.004975124378109453,
+     "median excess": 0.0683594820109888
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.49532349434252676,
+     "median p": 0.3084577114427861,
+     "median excess": 0.0028054807575777635
+    },
+    "plant ring 2 | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.042473128304409954,
+     "median p": 0.49004975124378114,
+     "median excess": 0.00026318006363640345
+    },
+    "plant cleartext | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 1.2037549613965766,
+     "median p": 0.19402985074626866,
+     "median excess": 0.007122208914966649
+    },
+    "plant cleartext | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.9160097620580501,
+     "median p": 0.2263681592039801,
+     "median excess": 0.005790732686933461
+    },
+    "plant canon | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.1953890077856846,
+     "median p": 0.46019900497512434,
+     "median excess": 0.0012550679759097405
+    },
+    "plant canon | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.40575289697350203,
+     "median p": 0.6119402985074627,
+     "median excess": -0.002414583092965411
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 2017,
+     "D": 0.2005184382471413,
+     "Fq": 0.002407126612769162,
+     "H": -0.002407126612769162,
+     "points": 262,
+     "null mean": 0.20858203866236885,
+     "null sd": 0.005112024359600158,
+     "excess": -0.008063600415227551,
+     "z": -1.5773791062017264,
+     "p": 0.9410589410589411,
+     "z rank": -1.5637251965111516,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "book | gallows null": {
+     "word": "no",
+     "power": 0.9998711691058463,
+     "seen": 0.01619449051531932,
+     "seen share": 0.26483996252887426
+    }
+   }
+  },
+  "book | ring 2 input | line | jump 3": {
+   "verdict": "no",
+   "control passed": true,
+   "checks": [
+    {
+     "name": "plant reset",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant reset | gallows null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 6.023018036025762,
+     "median p": 0.004975124378109453,
+     "median excess": 0.036725223887705785
+    },
+    "plant reset | random null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 5.841474930363665,
+     "median p": 0.004975124378109453,
+     "median excess": 0.03808923157053759
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.49532349434252676,
+     "median p": 0.3084577114427861,
+     "median excess": 0.0028054807575777635
+    },
+    "plant ring 2 | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.042473128304409954,
+     "median p": 0.49004975124378114,
+     "median excess": 0.00026318006363640345
+    },
+    "plant cleartext | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 1.2037549613965766,
+     "median p": 0.19402985074626866,
+     "median excess": 0.007122208914966649
+    },
+    "plant cleartext | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.9160097620580501,
+     "median p": 0.2263681592039801,
+     "median excess": 0.005790732686933461
+    },
+    "plant canon | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.1953890077856846,
+     "median p": 0.46019900497512434,
+     "median excess": 0.0012550679759097405
+    },
+    "plant canon | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.40575289697350203,
+     "median p": 0.6119402985074627,
+     "median excess": -0.002414583092965411
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 2017,
+     "D": 0.2005184382471413,
+     "Fq": 0.002407126612769162,
+     "H": -0.002407126612769162,
+     "points": 262,
+     "null mean": 0.20858203866236885,
+     "null sd": 0.005112024359600158,
+     "excess": -0.008063600415227551,
+     "z": -1.5773791062017264,
+     "p": 0.9410589410589411,
+     "z rank": -1.5637251965111516,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "book | gallows null": {
+     "word": "no",
+     "power": 0.8971974679201644,
+     "seen": 0.01619449051531932,
+     "seen share": 0.4409636974531998
+    }
+   }
+  },
+  "book | ring 2 input | line | half turn": {
+   "verdict": "weak",
+   "control passed": true,
+   "checks": [
+    {
+     "name": "plant reset",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant quarter",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant quarter | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -1.1993245545059077,
+     "median p": 0.8756218905472637,
+     "median excess": -0.00269579648023859
+    },
+    "plant quarter | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.7600770381694655,
+     "median p": 0.7935323383084577,
+     "median excess": -0.0019302400591055683
+    },
+    "plant reset | gallows null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 4.669378524946433,
+     "median p": 0.004975124378109453,
+     "median excess": 0.009814372642634624
+    },
+    "plant reset | random null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 4.65757678453593,
+     "median p": 0.004975124378109453,
+     "median excess": 0.011446099388028822
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.25687490762067205,
+     "median p": 0.582089552238806,
+     "median excess": -0.0005817834151723845
+    },
+    "plant ring 2 | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.3156821017721913,
+     "median p": 0.6194029850746269,
+     "median excess": -0.0007601786013728567
+    },
+    "plant cleartext | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.9680202276013541,
+     "median p": 0.8457711442786069,
+     "median excess": -0.002136315831732897
+    },
+    "plant cleartext | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.48227575324277205,
+     "median p": 0.681592039800995,
+     "median excess": -0.0013601142893967942
+    },
+    "plant canon | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.10823925811660995,
+     "median p": 0.527363184079602,
+     "median excess": -0.00028918235434218214
+    },
+    "plant canon | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.24846382888083862,
+     "median p": 0.41044776119402987,
+     "median excess": 0.0006039084513447717
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 2017,
+     "D": 0.2005184382471413,
+     "Fq": 0.002407126612769162,
+     "H": -0.002407126612769162,
+     "points": 262,
+     "null mean": -0.003032121415974279,
+     "null sd": 0.0019352624743617485,
+     "excess": 0.0006249948032051168,
+     "z": 0.3229509234457929,
+     "p": 0.36563436563436563,
+     "z rank": 0.34343832551414816,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "book | gallows null": {
+     "word": "weak",
+     "power": 0.5829201583086369,
+     "seen": 0.0061307590850674405,
+     "seen share": 0.6246715208708099
+    }
+   }
+  },
+  "book | ring 2 output | paragraph | jump 4": {
+   "verdict": "control failed",
+   "control passed": false,
+   "checks": [
+    {
+     "name": "plant quarter",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": false,
+     "said": "2 of 4 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant quarter | gallows null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 17.74164370775224,
+     "median p": 0.004975124378109453,
+     "median excess": 0.055138064820380556
+    },
+    "plant quarter | random null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 20.07867303390395,
+     "median p": 0.004975124378109453,
+     "median excess": 0.06675547591285173
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 1.0410546579178779,
+     "median p": 0.14925373134328357,
+     "median excess": 0.002957437091151302
+    },
+    "plant ring 2 | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.9903193071801442,
+     "median p": 0.2064676616915423,
+     "median excess": 0.0027984055106279604
+    },
+    "plant cleartext | gallows null": {
+     "texts": 4,
+     "seen": 2,
+     "median z": 1.9901063318415273,
+     "median p": 0.0572139303482587,
+     "median excess": 0.0055887050161267104
+    },
+    "plant cleartext | random null": {
+     "texts": 4,
+     "seen": 1,
+     "median z": 1.9675085546681712,
+     "median p": 0.0472636815920398,
+     "median excess": 0.006206842349724392
+    },
+    "plant canon | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.18197316266108948,
+     "median p": 0.42786069651741293,
+     "median excess": 0.000549623716149833
+    },
+    "plant canon | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.12231366622248202,
+     "median p": 0.5398009950248757,
+     "median excess": -0.00033742110680104465
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 2017,
+     "D": 0.21129145046279404,
+     "Fq": 0.00356023819264633,
+     "H": -0.00356023819264633,
+     "points": 967,
+     "null mean": 0.21218789244393338,
+     "null sd": 0.0027568878809530154,
+     "excess": -0.0008964419811393343,
+     "z": -0.32516446799767845,
+     "p": 0.6323676323676324,
+     "z rank": -0.3381306484020304,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "book | gallows null": {
+     "word": "no",
+     "power": 0.9999999999999917,
+     "seen": 0.008733603656650893,
+     "seen share": 0.15839517917615983
+    }
+   }
+  },
+  "book | ring 2 output | paragraph | jump 3": {
+   "verdict": "control failed",
+   "control passed": false,
+   "checks": [
+    {
+     "name": "plant reset",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": false,
+     "said": "2 of 4 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant reset | gallows null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 11.575470731182813,
+     "median p": 0.004975124378109453,
+     "median excess": 0.03652793019321447
+    },
+    "plant reset | random null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 13.154369460643426,
+     "median p": 0.004975124378109453,
+     "median excess": 0.0425319119567755
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 1.0410546579178779,
+     "median p": 0.14925373134328357,
+     "median excess": 0.002957437091151302
+    },
+    "plant ring 2 | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.9903193071801442,
+     "median p": 0.2064676616915423,
+     "median excess": 0.0027984055106279604
+    },
+    "plant cleartext | gallows null": {
+     "texts": 4,
+     "seen": 2,
+     "median z": 1.9901063318415273,
+     "median p": 0.0572139303482587,
+     "median excess": 0.0055887050161267104
+    },
+    "plant cleartext | random null": {
+     "texts": 4,
+     "seen": 1,
+     "median z": 1.9675085546681712,
+     "median p": 0.0472636815920398,
+     "median excess": 0.006206842349724392
+    },
+    "plant canon | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.18197316266108948,
+     "median p": 0.42786069651741293,
+     "median excess": 0.000549623716149833
+    },
+    "plant canon | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.12231366622248202,
+     "median p": 0.5398009950248757,
+     "median excess": -0.00033742110680104465
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 2017,
+     "D": 0.21129145046279404,
+     "Fq": 0.00356023819264633,
+     "H": -0.00356023819264633,
+     "points": 967,
+     "null mean": 0.21218789244393338,
+     "null sd": 0.0027568878809530154,
+     "excess": -0.0008964419811393343,
+     "z": -0.32516446799767845,
+     "p": 0.6323676323676324,
+     "z rank": -0.3381306484020304,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "book | gallows null": {
+     "word": "no",
+     "power": 0.9999914039935822,
+     "seen": 0.008733603656650893,
+     "seen share": 0.23909385531713678
+    }
+   }
+  },
+  "book | ring 2 output | paragraph | half turn": {
+   "verdict": "weak",
+   "control passed": true,
+   "checks": [
+    {
+     "name": "plant reset",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant quarter",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant ring 2",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant cleartext",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    },
+    {
+     "name": "plant canon",
+     "passed": true,
+     "said": "4 of 4 satisfy it"
+    }
+   ],
+   "plants": {
+    "plant quarter | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -2.96675746261399,
+     "median p": 1.0,
+     "median excess": -0.003825154598626146
+    },
+    "plant quarter | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -2.499648089704972,
+     "median p": 0.9925373134328358,
+     "median excess": -0.0035523731424966934
+    },
+    "plant reset | gallows null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 5.852515014158122,
+     "median p": 0.004975124378109453,
+     "median excess": 0.006513130227489644
+    },
+    "plant reset | random null": {
+     "texts": 4,
+     "seen": 4,
+     "median z": 6.540489443619539,
+     "median p": 0.004975124378109453,
+     "median excess": 0.008586278981636827
+    },
+    "plant ring 2 | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.1640870134589917,
+     "median p": 0.5796019900497513,
+     "median excess": -0.00019724920729488138
+    },
+    "plant ring 2 | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": 0.0071528379937616515,
+     "median p": 0.49751243781094523,
+     "median excess": -1.113635863862674e-05
+    },
+    "plant cleartext | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -1.9245336018064303,
+     "median p": 0.9577114427860696,
+     "median excess": -0.0022390791371538444
+    },
+    "plant cleartext | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -1.2897221272331256,
+     "median p": 0.8930348258706469,
+     "median excess": -0.0016524702592710808
+    },
+    "plant canon | gallows null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.9103741469484969,
+     "median p": 0.8009950248756219,
+     "median excess": -0.001097322554264223
+    },
+    "plant canon | random null": {
+     "texts": 4,
+     "seen": 0,
+     "median z": -0.46768413139132536,
+     "median p": 0.6666666666666667,
+     "median excess": -0.000660865327487244
+    }
+   },
+   "manuscript": {
+    "gallows null": {
+     "flags": 2017,
+     "D": 0.21129145046279404,
+     "Fq": 0.00356023819264633,
+     "H": -0.00356023819264633,
+     "points": 967,
+     "null mean": -0.0018320368614851445,
+     "null sd": 0.0010339534577160612,
+     "excess": -0.0017282013311611857,
+     "z": -1.6714498300326541,
+     "p": 0.9460539460539461,
+     "z rank": -1.607740119668368,
+     "null draws": 1000
+    }
+   },
+   "units": {
+    "book | gallows null": {
+     "word": "weak",
+     "power": 0.7948382497472537,
+     "seen": 0.0032754831132248445,
+     "seen share": 0.5029045940767738
+    }
+   }
+  }
+ },
+ "post hoc": {
+  "book": {
+   "half 1": {
+    "points": 474,
+    "D": 0.20421916297450055,
+    "D gallows null mean": 0.20713099890461237,
+    "D gallows null p": 0.7810945273631841,
+    "D random null mean": 0.20968859158807138,
+    "D random null p": 0.9203980099502488,
+    "H": -0.005303087189135791,
+    "H gallows null mean": -0.0018137725616502807,
+    "H gallows null p": 1.0,
+    "H random null mean": -0.001829524604777502,
+    "H random null p": 0.9950248756218906
+   },
+   "half 2": {
+    "points": 493,
+    "D": 0.20799204604638455,
+    "D gallows null mean": 0.20719234612646975,
+    "D gallows null p": 0.4626865671641791,
+    "D random null mean": 0.20507892880319425,
+    "D random null p": 0.23383084577114427,
+    "H": -0.001431129110635483,
+    "H gallows null mean": -0.0015495689975339355,
+    "H gallows null p": 0.42786069651741293,
+    "H random null mean": -0.0024045353127059997,
+    "H random null p": 0.21393034825870647
+   },
+   "without the commonest bench word": {
+    "points": 911,
+    "D": 0.20605475824357228,
+    "D gallows null mean": 0.2069665966165938,
+    "D gallows null p": 0.6417910447761194,
+    "D random null mean": 0.20775377402399847,
+    "D random null p": 0.7213930348258707,
+    "H": -0.0025612225996341585,
+    "H gallows null mean": -0.001446014400561302,
+    "H gallows null p": 0.8855721393034826,
+    "H random null mean": -0.0019021156365092433,
+    "H random null p": 0.746268656716418
+   }
+  },
+  "locality": {
+   "book manuscript": {
+    "points": 3000,
+    "adjacent": 0.20928777583952324,
+    "apart": 0.230793140183674
+   },
+   "book canon": {
+    "points": 3000,
+    "adjacent": 0.2031836945717324,
+    "apart": 0.26847641776983894
+   },
+   "book quarter": {
+    "points": 3000,
+    "adjacent": 0.22011838602891767,
+    "apart": 0.27005654682996066
+   },
+   "four pages manuscript": {
+    "points": 3000,
+    "adjacent": 0.21120361419323733,
+    "apart": 0.22603170018101623
+   }
+  },
+  "four pages": {
+   "page f49v": {
+    "points": 3,
+    "D": 0.09668850852912282,
+    "D gallows null mean": NaN,
+    "D gallows null p": 0.9701492537313433,
+    "D random null mean": 0.19115267648781148,
+    "D random null p": 0.9900497512437811,
+    "H": 0.06105841298167854,
+    "H gallows null mean": NaN,
+    "H gallows null p": 0.1791044776119403,
+    "H random null mean": 0.025232873966925723,
+    "H random null p": 0.08955223880597014
+   },
+   "page f58r": {
+    "points": 5,
+    "D": 0.1502620770069349,
+    "D gallows null mean": 0.2089452227461336,
+    "D gallows null p": 0.9502487562189055,
+    "D random null mean": 0.20441723647699792,
+    "D random null p": 0.945273631840796,
+    "H": -0.016791957526686985,
+    "H gallows null mean": -0.007327269292630763,
+    "H gallows null p": 0.8308457711442786,
+    "H random null mean": -0.009703659465480822,
+    "H random null p": 0.8208955223880597
+   },
+   "page f85r1": {
+    "points": 8,
+    "D": 0.186442522181348,
+    "D gallows null mean": 0.19511258328956288,
+    "D gallows null p": 0.6019900497512438,
+    "D random null mean": 0.19900708143296172,
+    "D random null p": 0.6517412935323383,
+    "H": -0.0002692066114306467,
+    "H gallows null mean": -0.0023462984953050475,
+    "H gallows null p": 0.373134328358209,
+    "H random null mean": -0.003281530410325741,
+    "H random null p": 0.36318407960199006
+   },
+   "page f66r": {
+    "points": 15,
+    "D": 0.24941874191014984,
+    "D gallows null mean": 0.23335655354686075,
+    "D gallows null p": 0.3283582089552239,
+    "D random null mean": 0.2327665257912548,
+    "D random null p": 0.3034825870646766,
+    "H": -0.018096432529749913,
+    "H gallows null mean": -0.002892057980255172,
+    "H gallows null p": 0.9502487562189055,
+    "H random null mean": -0.007709141758298166,
+    "H random null p": 0.8407960199004975
+   }
+  }
+ }
+}
