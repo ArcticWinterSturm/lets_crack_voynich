@@ -10,6 +10,11 @@ Stav k 29. 10. 2026, 19:00.
 
 - Od pátku 30. 10.: nová VM kola, zpětný chod (TODO T129, [zadání](docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md)).
 - Zaparkováno: pravidlo prevring, dokud skóre na rukopisu neměří (I153).
+- Od 1. 11. 02:25: katalog obálky, rozklad slov f49v, f58r, f85r1 a f66r na kusy kola se všemi polohami (T138).
+
+## 1. 11. 2026
+
+- 02:28 · **Obálka: token jako vnější vrstva z kusů kola, dešifrovat obráceně.** RemoteFox: tokeny jsou „obálka cleartextu“. Dnešní VM hádá program a kus generuje dopředu; obráceně se token napřed rozloží na kusy, které na kole stojí, a klíč se hledá nad polohami. `ain` na kole není (jen `aiin`), kniha píše `dain` 190×: počítadlo, nebo řez; řez rodiny `a` je dovolený (RemoteFox: `il` se někde vzít musí). Kolik je kotoučů, se nezapéká (dva nebo tři). Nic se neměřilo. → [obálka](remotefox/remotefox_analyza_obalka.md), teorie `obalka_inverze`, TODO T138
 
 ## 31. 10. 2026
 

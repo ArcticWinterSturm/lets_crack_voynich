@@ -962,3 +962,14 @@ osa = "I"
 remotefox = "31. 10.: „na mě jako na člověka to působí skoro jak když se to rýmuje, je to trochu zase to žvatlání šifry. zase reusuje nějak kusy“; „možná je to pevný krok a tohle dělá střídání prstenců nebo tak něco. nevím.“"
 agent = "Polohy `t`/`k` nad sebou z `box.sources.wheel.glyphs` a pásu `f57v_strips_q3.jpg` dohledala controllerka; návrh testu taky."
 
+[[teorie]]
+id = "obalka_inverze"
+text = "Token je obálka otevřeného textu z kusů kola; dešifrovat se má obráceně: napřed rozložit token na kusy, které na kole stojí (svaz poloh), teprve nad polohami hledat program a klíč."
+kdo = "oba"
+stav = "nezkouseno"
+verdikt = "otevřené; katalog se staví (T138). Dnešní VM generuje kus dopředu pro každý stav a obal jinde než značka na konci slova (`ot-`/`ok-`, rám, `dy`/`m` na konci řádku) musí vysvětlit jako písmeno nebo chybu písaře. `ain` na kole není (jen `aiin`), kniha `dain` 190×: počítadlo, nebo řez."
+fakta = "I197, I198"
+osa = "B"
+remotefox = "1. 11.: „pokud bereme text jako ciphertext, tak ty tokeny které ho tvoří jsou obálka cleartextu -> latin dovnitř, nějaké operace, něco z kola co tvoří obálku“; „jak to děláš naopak?“; k rodině `a`: „buď je to počítadlo/příznak, nebo to kolo nějak divně uřízlo“; kotouče: „můžou to být tři“."
+agent = "Inverzní cestu (rozklad na kusy kola jako první vrstva, cena pro člověka jako váha, ne filtr) navrhla controllerka; RemoteFox ji přijal. Stránka `remotefox/remotefox_analyza_obalka.md`."
+
