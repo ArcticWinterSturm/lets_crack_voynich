@@ -108,6 +108,7 @@ Platí přednostně před oddíly výš. Ke každému bodu, čí je: „RemoteFo
 - **Rodina `a`:** počítadlo i řez (označený), obojí.
 - **Prstenec 2** je vstup, výjimečně i výstup (RemoteFox: „nikde to neříká, že nemůže být použito i jako výstup“): přepínač.
 - **Cena pro člověka** je váha, ne filtr (RemoteFox: „musíme brát v úvahu, že to používali lidi“).
+- **Řez je drahý, znak levný** (RemoteFox: „pro nás lidi je relativně drahé matchovat random části slov … doslova mám kolo vytištěné a během půl minuty čumění nevidím vůbec kde je dsh. kde je sh vidím hned“): váhy řez ≫ kus navíc; rozpoznatelný znak (`sh`, samostatný glyf) nejlevnější, celá položka levná, řez uprostřed položky drahý. Příklad: `dsheol` = `d` + `sh` + `eol` (3 kusy, 1 řez) před `dsh` + `eol` (2 kusy, 2 řezy). Řazení katalogu obálky (dnes „nejméně kusů napřed“) upravit stejně.
 
 ### Způsob práce (slib z 30. 10.)
 

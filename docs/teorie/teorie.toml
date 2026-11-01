@@ -959,7 +959,7 @@ stav = "nezkouseno"
 verdikt = "otevřené; I249 je k tomu slepé (posun jen po řadě prstence 2). Na kole leží `t` a `k` nad sebou: 184° `karody` (p1, k) / místo 11 `t` (p2) / `tchor` (p3, t) / `teodar` (p4, t); 208° `kedar` (p3, k) nad `otodal` (p4, t), 0,2°; 137° `dkals` (p1) / `chety` (p3), 1,5°. Test: berou rýmující se sousedé kusy z položek nad sebou na kole víc než při kole s přeházenými úhly?"
 fakta = "I249, I213"
 osa = "I"
-remotefox = "31. 10.: „na mě jako na člověka to působí skoro jak když se to rýmuje, je to trochu zase to žvatlání šifry. zase reusuje nějak kusy“; „možná je to pevný krok a tohle dělá střídání prstenců nebo tak něco. nevím.“"
+remotefox = "31. 10.: „na mě jako na člověka to působí skoro jak když se to rýmuje, je to trochu zase to žvatlání šifry. zase reusuje nějak kusy“; „možná je to pevný krok a tohle dělá střídání prstenců nebo tak něco. nevím.“; 1. 11.: „na řadě 4 je k -> t cca o 90°. jen k té včerejší teorii že slova co mají t mají často následující slovo co má v sobě k“ (na kole: prstenec 4 `k` 44°, `t` 118°, tedy 74°; v řadě `k`→`t` 4 místa, ~22°)"
 agent = "Polohy `t`/`k` nad sebou z `box.sources.wheel.glyphs` a pásu `f57v_strips_q3.jpg` dohledala controllerka; návrh testu taky."
 
 [[teorie]]
