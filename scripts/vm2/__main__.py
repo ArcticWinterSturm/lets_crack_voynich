@@ -50,7 +50,7 @@ def main() -> None:
         from vm2 import asm
 
         program = asm.parse(Path(args.file).read_text())
-        compiled = asm.compile_program(program, budget=args.budget)
+        compiled = asm.compile_program(program, budget=args.budget or asm.DEFAULT_STATE_BUDGET)
         print(program.text())
         print(compiled.describe())
         return
