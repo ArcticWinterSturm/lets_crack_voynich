@@ -35,7 +35,11 @@ Blízko tomu je atlas kola z 26. 10. (I197, I198, [pokusy v2](remotefox_analyza_
 
 `daiin` má na kole tři čtení: celá položka (prstenec 3, místa 0 a 26), `d` + `aiin` (`aiin` na prstenci 3 hned vedle, místo 27, a na prstenci 4, místo 5), nebo `d` + znak rodiny `a` s počtem dvě (značka `a + c × i + n`).
 
-`ain` na kole není, je tam jen `aiin`. Kniha přitom píše `dain` 190×, `rain` 21× (`daiin` 798, `raiin` 62, `aiin` 501, `ain` 109).
+`ain` na kole není, je tam jen `aiin`; kniha přitom `dain`, `rain` a `ain` píše. Počty v ZL a které tvary stojí na kole celou položkou (počítá generátor katalogu):
+
+```{obalka}
+tabulka = ["rodina_a", "znaky_a"]
+```
 
 > !! (RemoteFox) „Buď je to počítadlo / příznak, nebo to kolo nějak divně uřízlo.“ K `aiiin`: „by z řezu vylezl tak, že se řeže víckrát jen `i`.“ A k pravidlu „rodina `a` je jeden znak“: „řez to určitě může být, to pravidlo vzniklo předtím, než jsem zjistil, že je tam třeba `il`. To se někde vzít musí.“
 
@@ -59,6 +63,15 @@ Pravidla se proto hledají od nejlevnějších pro člověka (málo opisů, mál
 1. **Pravidla rozkladu:** v katalogu hledat, podle čeho se slova opravdu rozkládají, jedno vysvětlení pohybů, které sedí všude. RemoteFox: „rotace kol jsou v tomhle fucky“; proto polohy v souřadnicích prstence a posuny kotoučů jako neznámé.
 2. **VM2:** katalog jako další mód vstupu („tohle by měl být další mód vstupu“). VM by dostal předpočítaný svaz poloh místo generování kusů dopředu; zásah do `wheel_vm.c`, plán, ne úkol.
 
-## Stav
+## Katalog (1. 11.)
 
-Katalog se staví (1. 11.).
+Krabička `scripts/box/wheel/envelope.py` (`decompose(word)`, `catalog(page)`), generátor `scripts/analysis/kolo/envelope_catalog.py`, výsledky v `data/results/2026-11-01_envelope_catalog/`: čitelný soubor na stránku (`f49v_envelope.txt`, `f58r_envelope.txt`, `f85r1_envelope.txt`, `f66r_envelope.txt`), TSV rozkladů a míst. Čísla níž jdou z dat; po změně pravidel se přepočítají samy.
+
+```{obalka}
+tabulka = ["stranky", "kusy", "nerozlozena", "q", "nejvic"]
+```
+
+- **S řezy se rozloží každé slovo.** Informace tedy není v tom, jestli slovo jde složit, ale v ceně (počet kusů, řezů, řezů rodiny `a`) a v tom, která místa se opakují.
+- `q` na kole je, jednou, v `qokar` (prstenec 1, místo 39, 222°); slova s `q` jdou přes řez.
+- Atlas kola (I197, I198) měl rodinu `a` jako jeden nedělitelný znak, `sh` v 9 čteních (bez `y`), vztahy v nakresleném postavení kola a jen nejlevnější rozklady. Obě jeho pravidla vyšla „ne“; katalog tyhle meze nemá.
+- **Otevřené:** kus smí přejít hranici lavice (`{sh}{sh}dar` vychází nejlevněji jako `seees` z `shes` + `edar` z `kedar`, ne jako tři celé položky `see` + `see` + `dar`). Má to stát cenu?
