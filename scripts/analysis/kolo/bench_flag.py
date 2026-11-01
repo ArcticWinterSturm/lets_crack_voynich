@@ -98,6 +98,7 @@ PLANT_DRAWS = 200
 PLANT_TEXTS = {"four pages": 20, "book": 4}
 JOBS = 12
 WINDOW = 15
+LOCALITY = 3000
 MARGIN = 1
 MIN_MASS = 2.0
 PIECE_COST = math.log(4)
@@ -163,7 +164,9 @@ the number of pairs: now the mean skip-pair PMI; (e) the fill of the plants put 
 manuscript has them; (f) coupling checks a flag (1 to 4) against canon, since every flag scribe breaks the run.
 The random null moved beside the verdict (it cannot hold X). No manuscript row was measured against a null before this
 registration; two timing checks printed the raw manuscript values of an earlier setting (four pages, window 30, line:
-D 0.234 on 41 points; book, paragraph: D 0.206 on 967 points), never beside a null."""
+D 0.234 on 41 points; book, paragraph: D 0.206 on 967 points), never beside a null. This run repeats the full run of
+the same rule once more after the post hoc locality rows were added (they are no check and no verdict); the
+registered rows are drawn from the same streams."""
 
 
 def main() -> None:
@@ -378,6 +381,8 @@ def measure_everything(texts: dict[str, Text], runs: dict, args, plant_texts: di
             for text in texts
             for part in post_hoc_parts(texts[text])
         ]
+        tasks += [("locality", text, "manuscript", 0, 0, MAIN) for text in texts]
+        tasks += [("locality", BOOK, mechanism, 0, 0, MAIN) for mechanism in ("canon", "quarter")]
     tasks.sort(key=lambda task: task[1] != BOOK)
     for rings in SETTINGS.values():
         profiler_of(rings)
@@ -389,6 +394,9 @@ def measure_everything(texts: dict[str, Text], runs: dict, args, plant_texts: di
     for (kind, text, name, k, _, (setting_name, scope)), found in done.items():
         if kind == "post hoc":
             post_hoc.setdefault(text, {})[name] = found
+            continue
+        if kind == "locality":
+            post_hoc.setdefault("locality", {})[f"{text} {name}"] = found
             continue
         for hypothesis, (statistic, seen, unseen, beside) in HYPOTHESES.items():
             run = runs.get((text, setting_name, scope, hypothesis))
@@ -419,6 +427,12 @@ def run_task(task: tuple) -> dict:
     """One plant text, the manuscript or a post hoc part: values and nulls under every setting and scope it needs."""
     kind, name, mechanism, k, draws, combo = task
     text = TEXTS[name]
+    if kind == "locality" and mechanism != "manuscript":
+        text = prepare(
+            name, plant_text(text, mechanism, plant_wheel(), control.streams.rng(SEED, "plant", name, mechanism, k))
+        )
+    if kind == "locality":
+        return locality(text, combo, control.streams.rng(SEED, "locality", name, mechanism))
     if kind == "plant" and mechanism in PLACED:
         flags = placed_flags(text, mechanism, control.streams.rng(SEED, "placed", name, mechanism, k))
         return measured(text, flags, combo, draws, ("spacing",), (GALLOWS_NULL,), (name, mechanism, k))
@@ -805,9 +819,48 @@ def item_on_ray(items: list[PlantItem], angle: float) -> PlantItem:
     )
 
 
+def locality(text: Text, combo: tuple[str, str], rng: random.Random) -> dict[str, float]:
+    """
+    Does the text keep its quarter profile locally at all (the premise of D)? D of the two windows around LOCALITY
+    random units against D of the window before one of them and the window after another on a different page.
+    """
+    setting_name, scope = combo
+    profiler = profiler_of(SETTINGS[setting_name])
+    keys = sorted(key for key, unit in text.units.items() if unit.kind == PLAIN)
+    sides = []
+    for key in rng.sample(keys, len(keys)):
+        s, at = text.where[scope][key]
+        stream = text.streams[scope][s]
+        before = side_sum(text, scope, s, stream, at, -1, -1, profiler)
+        after = side_sum(text, scope, s, stream, at, len(stream.keys), 1, profiler)
+        if point_change(before, after) is None:
+            continue
+        sides.append((key[0], before / before.sum(), after / after.sum()))
+        if len(sides) == LOCALITY:
+            break
+    adjacent = [0.5 * float(np.abs(before - after).sum()) for _, before, after in sides]
+    apart = []
+    for page, before, _ in sides:
+        other = sides[rng.randrange(len(sides))]
+        if other[0] != page:
+            apart.append(0.5 * float(np.abs(before - other[2]).sum()))
+    return {"points": len(sides), "adjacent": statistics.fmean(adjacent), "apart": statistics.fmean(apart)}
+
+
 def print_post_hoc(found: dict) -> None:
-    print(f"\n{'#' * 110}\nPOST HOC ({MAIN[0]}, {MAIN[1]}; not in a check or the verdict): D and H by part")
+    print(f"\n{'#' * 110}\nPOST HOC ({MAIN[0]}, {MAIN[1]}; not in a check or the verdict)")
+    print(
+        f"  locality: D of the windows around {LOCALITY} random units (adjacent) against windows of different pages (apart)"
+    )
+    for name, values in found.get("locality", {}).items():
+        print(
+            f"    {name:24} points {values['points']:5}  adjacent {values['adjacent']:.4f}  apart {values['apart']:.4f}  "
+            f"apart - adjacent {values['apart'] - values['adjacent']:+.4f}"
+        )
+    print("  D and H by part")
     for text, parts in found.items():
+        if text == "locality":
+            continue
         for part, values in parts.items():
             print(
                 f"  {text:10} {part:34} points {values['points']:5}  D {values['D']:.4f} (gallows null "
