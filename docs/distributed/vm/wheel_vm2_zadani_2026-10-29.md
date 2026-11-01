@@ -116,3 +116,11 @@ Platí přednostně před oddíly výš. Ke každému bodu, čí je: „RemoteFo
 ### Způsob práce (slib z 30. 10.)
 
 Před každou vrstvou VM jedna věta „takhle jsem tě pochopila“ a jeden příklad na skutečném kole (slovo, program, pár kroků); u každého pravidla vidět, čí je; jeho tvrzení o datech napřed rychle změřit, pokud nejsou známá.
+
+### Program 0: první, co se na VM2 pustí (RemoteFox 1. 11.)
+
+> „Vem písmeno na řádku 2. Najdi to samé písmeno na řádku 2 v dalším kvadrantu (pozor, může ovlivňovat nějak přechodový graf). Najeď nad něj nití / pravítkem. Opíš co je pod / nad ním. Pokud je to písmeno piktogram ala 169v, děje se nějaké speciální věci. Pokud je to zobáček, děje se nad tím. Pokud je to 170, jsem si jistý, že se něco slučuje nebo rozděluje. Pokud je to 172, tak kurva fakt nevím :D“
+
+- Stav: kvadrant (4), případně uzel grafu středu; krok +17 po písmenu (nebo podle grafu).
+- Díry: výstupní prstenec (1 / 3 / 4), pod / nad, nit / pravítko, řez / celá položka podle niti, význam `v` (místo 5), 169v (10), 170 (13), 171 (14), 172 (17) z tabulky operací.
+- Příklad při natočení 0: `d` v kvadrantu 1 (r2:2) → `d` v kvadrantu 2 (r2:19, 56°) → nit: r1 `sh`, r3 `dkedar`, r4 `x`; pravítko navíc naproti r1 `okal`, r3 172, r4 `sheky`.
