@@ -124,7 +124,7 @@ nazev = "Nová VM kola: přepis `scripts/wheel_vm.c`, zpětný chod"
 remotefox = true
 co = "([zadání](docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md), předávka z jiné session; RemoteFox 29. 10.: „má to jít do todo k mým dalším bodům, pustíme se do toho v pátek, až bude reset tokenu“): loupat pozpátku — hypotéza = program s dírami, zkompilovaný do konečného převodníku, Viterbi pozpátku přes text; obecná instrukční sada (dnešní FIND/MARK jako makra), rozpočet stavu, skórování mimo VM, trace jako data. První sezení: přečíst wheel_vm.c/.py a sepsat opcody a skryté díry, navrhnout minimální sadu."
 pohled = "1. 11."
-stav = "požadavky s RemoteFoxem sepsané 1. 11. (oddíl „Požadavky 1. 11.“ v zadání; rozbor VM1 hotový 30. 10.); další krok: první vrstva VM2 podle způsobu práce (věta + příklad na kole)."
+stav = "vrstva 1 (geometrie kola, `box.wheel.geometry_vm`) a vrstva 2 (jádro `scripts/vm2/`, brána 0 rozdílů) hotové 1. 11.; zbývá vrstva 3 (úseky, obálka jako vstup, profil sh/ch, globální nejlepší cesta) a 4 (tabulka operací, lavice, nastavení odstavce, chyby písaře, slovo = krok); pool: přidat `scripts/vm2/` do deploye."
 fakta = []
 
 [[ukol]]
