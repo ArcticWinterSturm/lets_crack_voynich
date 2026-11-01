@@ -76,6 +76,7 @@ Platí přednostně před oddíly výš. Ke každému bodu, čí je: „RemoteFo
 - **Rozpočet stavu** (RemoteFox k otázce 5: „vm2 aby byla malá a vešla se do cache procesoru … pokud se tam vejde i se vstupními daty“): nastavitelný, výchozí takový, aby se přechodová tabulka i se vstupem vešla do L2; kompilátor vypíše velikost programu. Váhy jazyka (bigram 17 × 17) dostane VM zvenku jako tabulku (doplněk).
 - **Profil abecedy:** jeden pro text i kolo; místo 16 řady (`c`) jako volitelná osa `e` / začátek lavice / vlastní znak (RemoteFox: „jo. volitelné“). Mřížka přes všechna čtení slova, pevné čtení jen jako profil legacy (RemoteFox: „souhlasím s doporučením“). `sh` a `ch` jsou znaky kola (T139).
 - **Chyby písaře:** odloženo (RemoteFox: „na tohle bych se teď vysral“), zůstává dnešní tolerance ve skórování.
+- **Vzácný čistě zapsaný tvar není chyba** (RemoteFox: „nepočítej chyby v logice. je to zapsané velmi čistě, počítejme že to není chyba. chyba je naše teorie.“): tvar jako `dait` (f21v.5, sken potvrzený) musí program vyrobit; tolerance chyb ve skórování ho nesmí pohltit. Chyba písaře jen tam, kde je zápis na skenu nejistý nebo opravovaný.
 
 ### Model písaře (RemoteFox 1. 11.)
 
