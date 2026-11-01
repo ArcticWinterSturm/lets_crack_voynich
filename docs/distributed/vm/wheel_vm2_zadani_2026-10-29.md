@@ -64,3 +64,51 @@ Cíl je samostatná, malá a rychlá binárka, kterou si kdokoli pustí na vlast
 - „vm musi umet teda prepinat + vsechny sources podle toho jak interpretujeme abecedu, specificky ee / ch, a jestli je na kole ‚e‘ nebo je to ‚c‘ z ch co znaci ze znak jde do lavice“.
 - Co písař s lavicí na kole dělá, „je zatim otevrena otazka … jen tam ma byt option na to ze az to zjistime, neco tam zapadne. pripadne option na to testovat ruzny hypotezy“ (TODO T128).
 - Z toho pro VM (controller): abeceda je profil se jménem a sha (`box.sources.alphabet.Alphabet` dnes umí text i položky kola: `ee`/`ch`, pořadí lavice, `sh`, `r`/`s`, holé `c` před vysokým znakem jako `e` nebo načatá lavice). C písmena nevidí, tabulky staví kompilátor z profilu. Dnes do instrukcí prosakuje na třech místech (`MARK` a běh `e`, `markrun`, view `.bench`); ve VM2 brát z profilu. Trace nese jméno profilu.
+
+## Požadavky 1. 11. 2026 (rozhovor s RemoteFoxem)
+
+Platí přednostně před oddíly výš. Ke každému bodu, čí je: „RemoteFox“ = jeho slova, „doplněk“ = návrh Claude, hypotéza k potvrzení při práci. Otázky z [rozboru VM1](vm1_rozbor.md#7-otazky-pro-remotefoxe) jsou tím zodpovězené.
+
+### Úsek, stav, rozpočet
+
+- **Úsek** (RemoteFox: „mělo by to být nějak specifikovatelné. pro celou stránku, nebo něco co ti dává rozdělení. třeba po odstavcích“; na f66r po řádku, na textových stránkách ne): na hranici úseku se stav vynuluje / přenastaví. Rozdělení je data: stránka, odstavec, řádek, nebo seznam míst. Výchozí: f66r po řádku, f49v, f58r, f85r1 po stránce nebo odstavci. Ověřit, že jeho čtení (`remotefox/cteni/`) nesou hranice odstavců.
+- **Stav** je jen to, co se uvnitř úseku mění: kam míří zobáček (index položky na druhém kotouči; dva kotouče ~31–35 hodnot, tři ~1 100), uzel grafu středu, počitadlo. Pevné na úsek jsou díry.
+- **Rozpočet stavu** (RemoteFox k otázce 5: „vm2 aby byla malá a vešla se do cache procesoru … pokud se tam vejde i se vstupními daty“): nastavitelný, výchozí takový, aby se přechodová tabulka i se vstupem vešla do L2; kompilátor vypíše velikost programu. Váhy jazyka (bigram 17 × 17) dostane VM zvenku jako tabulku (doplněk).
+- **Profil abecedy:** jeden pro text i kolo; místo 16 řady (`c`) jako volitelná osa `e` / začátek lavice / vlastní znak (RemoteFox: „jo. volitelné“). Mřížka přes všechna čtení slova, pevné čtení jen jako profil legacy (RemoteFox: „souhlasím s doporučením“). `sh` a `ch` jsou znaky kola (T139).
+- **Chyby písaře:** odloženo (RemoteFox: „na tohle bych se teď vysral“), zůstává dnešní tolerance ve skórování.
+
+### Model písaře (RemoteFox 1. 11.)
+
+> „Písař na to čumí geometricky. Možná otočí kolo. Skočí nějak mezi prstenci. Vybere slovo pod tím, nebo naproti přes střed, nebo skočí pod to a o dva doprava … vem písmeno na 2, najdi stejné písmeno na 4, opiš slovo nad tím odříznuté doprava, nebo: vem písmeno na 2, pravítkem najdi, co je naproti na 4 přes střed … když z 2, tak s lavicí … Co bych vynechal, jsou kroky na stejném vstupním prstenci. Žádné rot1 … Co naopak musíme umět počítat, jsou rotace kola v různých řezech. Max. 3 kola rotující, by default jen řez na dvě. Mělo by to počítat i s nulovým řezem, prostě jen tak, jak je to kolo nakresleno.“
+
+- **Vstup:** písmeno → znak na prstenci 2 (čtyři homofony, skok na další kvadrant povolený), nebo na prstenci 4 („musíme taky počítat s tím, že se vstupuje na kole 4“); vstupní prstenec je díra.
+- **Jeden geometrický tah na výstupní prstenec** 1 / 3 / 4, výjimečně 2: pod tím, nad tím, naproti přes střed, pod tím a o k doprava, najdi týž znak na prstenci 4. Žádný krok po vstupním prstenci (dnešní `shift` vypadá; skok na týž znak v jiné čtvrtině zůstává, je to homofon).
+- **Opis:** celá položka, řez, nebo jen znak (RemoteFox: „možná opíšeš to celé pod tím. možná uřízneš půlku slova … existují slova jako ‚il‘, tak se to někde musí vzít“; „možná spíš bereš pořád jen kus slova, takže ze soefchees dostaneš jen e“). Volba písaře s cenou pro člověka; celá položka nejlevnější.
+- **Rotace** (RemoteFox: „skoro určitě se otáčí zobáčky, 100 % ne nějakým přesným krokem, není to hodinový stroj, je to nakreslené rukou … vezmeš zobáček na 2 a nasměruješ ho na další písmeno na 3. Není to tabulka, nikdy to nebyla tabulka. Je to kolo.“): natočení = zobáček na jednom kotouči míří na položku druhého; úhly z kresby, žádná mřížka 68 kroků. Řez 0 (kolo jak je nakreslené), výchozí dva kotouče, nejvýš tři. Co pravítko vidí při kterém namíření, se jednou spočítá z nakreslených úhlů (jen mezipaměť kola).
+- **Graf středu** zůstává jako registr.
+- **Zobáčky** (RemoteFox: „zobáčky jsou něco fucky … na kole 1 nechápu, k čemu jsou. Ale jsou u nich další znaky, třeba vr, vs“): co je kotva namíření, je seznam položek v konfiguraci. Na kole: holé `v` u nuly (r1 308°, r4 305°, r3 292°), `v` se společníkem (`vs` r1 332° nad `v` řady, `v`+`r` r1 195° nad 170 řady, `vo` r3 173° pod `p` řady).
+
+### Znaky jako operace (RemoteFox 1. 11., „teď si cucám z prstu grafické významy“)
+
+- Tabulka *znak → operace*, výchozí „žádná“; platí pro vstup (písmeno padne na znak) i pro zásah na výstupu (pravítko narazí na znak). Znak řady nese písmeno a k tomu volitelně operaci; proto se v textu neobjeví (RemoteFox: „pokud třeba 169v znamená vem slovo pod nebo nad, tak to vysvětlí, proč tam tenhle znak nikdy nebude“).
+- Data: 169v, 170, 171, 172 jsou v textu odstavců 0× (jen kolo a sloupec f66r: 169 u ř. 24, 172 u ř. 38); `v` jednou (f3r `vor`, nejspíš překlep).
+- Jeho varianty: `v` na prstenci 2 = vem nad tím; 169v („spodek krabičky, ve které je kolečko a zobáček přilepený napravo“) = doprava nahoru (v čtvrtině 1 `soefchees`); 171 = vem zprava, shora, zespodu, pak skoč naproti; 170 = slouč nebo rozděl; zobáček = ?
+- Doplněk: operace jsou z týchž geometrických tahů jako tahy písaře, takže instrukční sada dostane geometrickou vrstvu (pod, nad, naproti, další položka vpravo/vlevo, namiř zobáček, najdi znak na prstenci) nad osmi instrukcemi rozboru; kompiluje se do tabulek z nakreslených úhlů.
+
+### Lavice s vysokým znakem a první znak odstavce
+
+- **Osa `mark`** pro lavici (RemoteFox): (1) znak z jiného kruhu („normálně bere z 4, když ho vezme z 2, tak dá znak do lavice“), (2) nešifrovaný znak z otevřeného textu, (3) přenastavení kola, (4) další kvadrant prstence 2, (5) „lavice ti říká, kam posunout zobáček … posunul jsem zobáček na t“. Doplněk: (6) vysoký znak v lavici je kód operace, ne písmeno.
+- **Lavice jako signál výjimky** (RemoteFox: „vždycky opisuj z 1, pak z 2, pak z 3, pak 4, nebo naopak. Jen když to nejde, třeba by ti vyšlo moc dlouhé slovo, nebo se to alignuje na mezeru … opíšeš znak z dalšího kruhu a zapíšeš ho do lavice, aby bylo tomu, kdo to bude dešifrovat, jasné, že jsi najednou přeskočil jinak“): výchozí pravidlo je díra, náhradní krok osa, podmínka selhání (mezera pod paprskem / délka slova / nic nesedí) osa. Lavice pak není volba, ale je vynucená kolem: program musí selhat právě u lavic (2 017 v knize). Jeho námitka: „lavice se používá jen pro pár písmen. Proč?“ (odpovídá variantám 5 a 6).
+- **První znak odstavce = nastavení kola** (RemoteFox: „mám podezření, že první znak odstavce je ve skutečnosti nastavení kola“; E5, I44; na f66r to dnešní VM dělá sloupcem znaků). Hledá se převod znak → natočení (malá tabulka), ne natočení na každý řádek. Doplněk: začátek odstavce a lavice jsou táž operace „posuň zobáček na X“, uprostřed textu označená lavicí.
+- Co je změřené: I250 (lavice nepokračuje do sousedů ligatury), I251 (u lavice kolo neskočí, jen pro písaře s velkými kusy), I252 (lavice přerušuje vazbu jednotek). Holé `k` : `t` v textu 9 221 : 5 163 = 1,8, na prstencích 1, 3, 4 je 18 : 11 = 1,6; v lavici 864 : 888 = 1,0, v řadě 4 : 4. `p`/`f` do toho nesedí (`p` uvnitř položek jen `pchchy`, `opaiin`), nejspíš kvůli začátkům odstavců. Počty ze ZL, odstavce.
+
+### Vstup a kolo
+
+- **Obálka jako mód vstupu** (T138 b, RemoteFox: „tohle by měl být další mód vstupu“): svaz poloh kusů z katalogu; doplněk: je to obrácená tabulka `READ`, zapadá do zpětného chodu.
+- **Rodina `a`:** počítadlo i řez (označený), obojí.
+- **Prstenec 2** je vstup, výjimečně i výstup (RemoteFox: „nikde to neříká, že nemůže být použito i jako výstup“): přepínač.
+- **Cena pro člověka** je váha, ne filtr (RemoteFox: „musíme brát v úvahu, že to používali lidi“).
+
+### Způsob práce (slib z 30. 10.)
+
+Před každou vrstvou VM jedna věta „takhle jsem tě pochopila“ a jeden příklad na skutečném kole (slovo, program, pár kroků); u každého pravidla vidět, čí je; jeho tvrzení o datech napřed rychle změřit, pokud nejsou známá.

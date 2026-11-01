@@ -984,3 +984,14 @@ osa = "B"
 remotefox = "1. 11.: „možná je to prostě .. posun o kruh … normálně bere z 4 kruhu, a když ho vezme z 2, tak dá znak do lavice. nebo možná použije znak z cleartextu … nebo přenastaví kolo na jiný znak … nebo jde na další kvadrant na kole 2“; „mělo by jít vidět že najednou dostáváme dkalas a jindy otal“"
 agent = "Měřeno profilem čtvrtin prstenců 1/3/4 (obálka) 15 písmen před a za lavicí proti holé šibenici téže stránky, místa a X; plant: stav písaře = místo na řadě, kus z paprsku; první čtení jednotky."
 
+[[teorie]]
+id = "odstavec_nastaveni"
+text = "První znak odstavce není opis z kola, ale nastavení kola pro odstavec; doplněk: lavice s vysokým znakem je tatáž operace (posuň zobáček na X) uprostřed textu."
+kdo = "oba"
+stav = "nezkouseno"
+verdikt = "otevřené; podporují E5 (`p/f` na začátku odstavce 59 %, jinde 1 %) a I44 (znaky kola = znaky na okrajích, nastavení vs písmena nerozlišeno); jako osa do VM2"
+fakta = "E5, I44, I252"
+osa = "B"
+remotefox = "1. 11.: „mám podezření že první znak odstavce je ve skutečnosti nastavení kola“; k lavici: „lavice ti říká kam posunout zobáček. a není to teda ‚opisuji t‘, ale ‚posunul jsem zobáček na t‘“"
+agent = "Začátek odstavce a lavice jako jedna operace; holé k : t v textu 1,8 jako na prstencích 1/3/4 (1,6), v lavici 1,0 jako v řadě (4 : 4); p/f nesedí, protože stojí hlavně na začátku odstavce (ověřit podíl v prvním řádku v jeho čtení)."
+
