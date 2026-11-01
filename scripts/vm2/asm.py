@@ -326,11 +326,22 @@ class Compiled:
                 out[f"{block} table bytes"] = self.table_bytes(block)
         return out
 
+    def table_total(self) -> int:
+        """The bytes of one table of every block that is not empty (one filling of the holes, one input vector)."""
+        return sum(v for k, v in self.sizes().items() if k.endswith("table bytes"))
+
+    def over_l2(self) -> bool:
+        """The tables of one filling do not fit in L2 (L2_BYTES): the budget covers the letter table only."""
+        return self.table_total() > L2_BYTES
+
     def describe(self) -> str:
         s = self.sizes()
         tables = ", ".join(f"{k.split()[0]} {v:,} B" for k, v in s.items() if k.endswith("table bytes"))
         shape = " x ".join(f"{n} {int(size)}" for n, size in zip(self.states, self.state_size)) or "none"
-        return f"{self.program.name}: {self.S} states ({shape}; budget {self.budget}), tables: {tables}; code {s['code bytes']} B"
+        out = f"{self.program.name}: {self.S} states ({shape}; budget {self.budget}), tables: {tables}; code {s['code bytes']} B"
+        if self.over_l2():
+            out += f"; OVER L2: {self.table_total():,} B of tables > {L2_BYTES:,} B"
+        return out
 
     def key(self, block: str, holes) -> tuple[int, ...]:
         """The holes this block reads, the key of its table among the fillings."""
@@ -514,6 +525,8 @@ def check_paths(bname: str, rows: list[tuple]) -> None:
             out = {(0, 0)}
         elif OPS[op] == "FAIL":
             out = set()
+        elif OPS[op] == "BR" and rows[pc][0] & F_IMM and rows[pc][2] == FIXED.index("ZERO"):
+            out = ends(rows[pc][5]) if compare(0, CMPS[rows[pc][1]], rows[pc][4]) else ends(pc + 1)
         elif OPS[op] == "BR":
             out = ends(pc + 1) | ends(rows[pc][5])
         else:
@@ -528,3 +541,8 @@ def check_paths(bname: str, rows: list[tuple]) -> None:
             raise AsmError(f"letter: a path reads the wheel {r} times (exactly once on every path)")
         if p > MAXPUT:
             raise AsmError(f"{bname}: a path puts more than {MAXPUT} symbols")
+
+
+def compare(a: int, cmp: str, b: int) -> bool:
+    """A branch on constants, decided when the program is checked (BR ZERO == #0 is a jump, not a fork)."""
+    return {"==": a == b, "!=": a != b, "<": a < b, ">=": a >= b}[cmp]

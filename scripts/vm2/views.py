@@ -21,15 +21,36 @@ from box.wheel import geometry_vm
 PIECES = ("whole", "before", "after")
 SIDES = 2
 PLACES = 68
+GALLOWS = ("k", "t", "f", "p")
+SHIFT_PLACES = (("k", 6), ("f", 8), ("t", 10))
+QUARTER = 17
 
 
 def geometry_world(
-    tables: geometry_vm.Tables, rings: tuple[int, ...] = (1, 3, 4), pieces: tuple[str, ...] = PIECES
+    tables: geometry_vm.Tables,
+    rings: tuple[int, ...] = (1, 3, 4),
+    pieces: tuple[str, ...] = PIECES,
+    neighbours: bool = False,
+    bench: bool | str = False,
+    shift: bool = False,
+    twins: bool = False,
 ) -> tuple[core.World, dict[str, np.ndarray]]:
     """
     The world of the views `r{k}.{piece}` (every item on its own) and, where the tables carry runs (mode joined or
     both), `r{k}.{piece}.joined` (a line on a run of neighbouring marks reads the run, cut at `run_cut`; elsewhere
     the item); the TAB tables of their fields (ITEM, CUT, THROUGH, and RUN, RUNCUT, RUNTHROUGH where there are runs).
+
+    Layer 4, every family off by default (the world is then the one above, view for view):
+      neighbours  `r{k}.right`, `r{k}.left`: the whole item right (clockwise) or left of the line; from a gap the
+                  item on that side (layer 1's right / left)
+      bench       `r{k}.bench`: the sign the line passes through on ring k in a bench, a unit `[X]` (the bench as
+                  the exception when the main ring fails, RemoteFox 1 Nov: "opíšeš znak z dalšího kruhu a zapíšeš
+                  ho do lavice"); bench="any" (his words) any sign, "gallows" (doplněk: the book benches only k t
+                  f p) only a gallows, any other sign or a gap no cell; the cells also as TAB tables BENCH{k}
+      shift       `r{k}.shift.{X}`: the beak moved on by the place of the gallows X of the row (k 7, f/p 9, t 11 from
+                  place 1), the whole item there after a bench `[X]` (f or p by the row's quarter there)
+      twins       `{view}.err` for every main view (r{k}.{piece}[.joined]): the same cells, so the lattice can weigh a
+                  scribe's error (a row's views are a 64-bit mask: 18 main + 18 extra + 18 twins)
 
     Raises:
         ValueError: Tables of another format.
@@ -72,6 +93,71 @@ def geometry_world(
                 cols.append(lookup)
                 picks.append(np.maximum(lookup, 0))
                 offs.append(offs[-1] + len(lookup))
+    main = len(names)
+    extra: list[tuple[str, np.ndarray]] = []
+    for k in rings:
+        if f"ring{k}_item" not in tables.arrays:
+            continue
+        ring = tables.meta["rings"][str(k)]
+        item = tables.arrays[f"ring{k}_item"].astype(np.int64)
+        signs = [tuple(s[0] for s in it["signs"]) for it in ring["items"]]
+        n_items = len(signs)
+        if neighbours:
+            for side, field in (("right", 1), ("left", -1)):
+                beside = tables.arrays[f"ring{k}_{side}"].astype(np.int64)
+                which = np.where(item >= 0, (item + field) % n_items, beside).reshape(-1)
+                extra.append((f"r{k}.{side}", pieces_of(which, np.zeros_like(which), signs, "whole", units, cores)))
+        if bench:
+            if bench not in (True, "any", "gallows"):
+                raise ValueError(f"bench is any or gallows, not {bench!r}")
+            through = tables.arrays[f"ring{k}_through"].astype(np.int64).reshape(-1)
+            flat = item.reshape(-1)
+            lookup = np.full(len(flat), -1, dtype=np.int32)
+            for at in np.flatnonzero((flat >= 0) & (through >= 0)).tolist():
+                sign = signs[flat[at]][through[at]]
+                if bench == "gallows" and sign not in GALLOWS:
+                    continue
+                lookup[at] = cores.setdefault((units.setdefault(f"[{sign}]", len(units)),), len(cores))
+            extra.append((f"r{k}.bench", lookup))
+            tabs[f"BENCH{k}"] = lookup.astype(np.int32)
+        if shift:
+            row = [it["text"] for it in tables.meta["rings"][str(geometry_vm.POINTER_RING)]["items"]] if str(geometry_vm.POINTER_RING) in tables.meta["rings"] else None
+            rotations, places, sides = item.shape
+            for label, offset in SHIFT_PLACES:
+                moved = (np.arange(places) + offset) % places
+                marks = [label if label != "f" else row_sign(row, int(target)) for target in moved]
+                mark_id = np.array([0 if x == label else 1 for x in marks])
+                there = item[:, moved, :]
+                key = np.where(there >= 0, there * 2 + mark_id[None, :, None], -1)
+                ids = {}
+                for value in np.unique(key[key >= 0]).tolist():
+                    it, which = divmod(value, 2)
+                    mark = label if which == 0 else "p"
+                    piece = (f"[{mark}]",) + signs[it]
+                    ids[value] = cores.setdefault(tuple(units.setdefault(u, len(units)) for u in piece), len(cores))
+                table = np.full(int(key.max()) + 2 if key.size else 1, -1, dtype=np.int32)
+                for value, core_id in ids.items():
+                    table[value] = core_id
+                lookup = np.where(key >= 0, table[np.maximum(key, 0)], -1).astype(np.int32)
+                extra.append((f"r{k}.shift.{label}", lookup.reshape(-1)))
+    for name, lookup in extra:
+        rotations = int(len(lookup) // (PLACES * SIDES))
+        names.append(name)
+        kinds.append(1)
+        a.append(rotations)
+        b.append(PLACES * SIDES)
+        cols.append(lookup)
+        picks.append(np.maximum(lookup, 0))
+        offs.append(offs[-1] + len(lookup))
+    if twins:
+        for v in range(main):
+            names.append(names[v] + ".err")
+            kinds.append(kinds[v])
+            a.append(a[v])
+            b.append(b[v])
+            cols.append(cols[v])
+            picks.append(picks[v])
+            offs.append(offs[-1] + len(cols[v]))
     core_off = np.zeros(len(cores) + 1, dtype=np.int32)
     core_units: list[int] = []
     for piece, k in sorted(cores.items(), key=lambda x: x[1]):
@@ -108,6 +194,14 @@ def pieces_of(
         if part:
             ids[value] = cores.setdefault(tuple(units.setdefault(u, len(units)) for u in part), len(cores))
     return np.array([ids.get(v, -1) for v in key.tolist()], dtype=np.int32)
+
+
+def row_sign(row: list[str] | None, place: int) -> str:
+    """f or p in the quarter of a place of the row: the sign at place 9 of that quarter (f in quarters 1, 2, p in 3, 4)."""
+    at = (place // QUARTER) * QUARTER + dict(SHIFT_PLACES)["f"]
+    if row is None:
+        return "f" if place < 2 * QUARTER else "p"
+    return "p" if row[at] == "p" else "f"
 
 
 def cell(rotation: int, place: int, side: int = 0) -> tuple[int, int]:

@@ -664,7 +664,10 @@ ALWAYS void ggain(const Lattice *L, const double *score, double *gain, int32_t *
     }
 }
 
-/* dst[next, l] = best (or sum) over (s, l, c) moving there; from = the source q (best only) */
+#define ANY_TAIL (-1)
+
+/* dst[next, l] = best (or sum) over (s, l, c) moving there that put `tail` (ntail ANY_TAIL: whatever they put);
+   from = the source q (best only) */
 ALWAYS void gmove(const double *src, const Move *T, int32_t nch, const int16_t *tail, int32_t ntail, double *dst,
                   int32_t *from, int32_t S, int32_t nl, int sum) {
     long SZ = (long)S * nl;
@@ -676,7 +679,7 @@ ALWAYS void gmove(const double *src, const Move *T, int32_t nch, const int16_t *
             if (!(v > NEG_INF)) continue;
             for (int32_t ch = 0; ch < nch; ch++) {
                 const Move *e = T + at * nch + ch;
-                if (e->next < 0 || !same_tail(e, tail, ntail)) continue;
+                if (e->next < 0 || (ntail != ANY_TAIL && !same_tail(e, tail, ntail))) continue;
                 long to = (long)e->next * nl + l;
                 if (sum) dst[to] = lse2(dst[to], v);
                 else if (v > dst[to]) { dst[to] = v; from[to] = (int32_t)at; }
@@ -837,7 +840,8 @@ ALWAYS int32_t gword(const Prog *p, const Lattice *L, const Plan *P, GWork *wk, 
         }
         for (long q = 0; q < SZ; q++) sd[q] += L->slip_cost;
         if (plain_id >= 0) {
-            gmove(sd, (const Move *)P->table[plain_id], P->table_nch[plain_id], NULL, 0, tmpd, wk->from, S, nl, sum);
+            /* nobody read the slipped word's end: every choice of WORD, whatever it puts */
+            gmove(sd, (const Move *)P->table[plain_id], P->table_nch[plain_id], NULL, ANY_TAIL, tmpd, wk->from, S, nl, sum);
             copy(sd, tmpd, SZ);
             if (!sum) compose(sf, wk->from, sd, wk->spare, SZ);
         }
@@ -975,6 +979,8 @@ static int32_t sections_best(const Prog *p, const Lattice *L, const Plan *P, GWo
 
 /*
  * Layer 3: every section (seg_start) read as one path over its words, the state carried across the word boundaries.
+ * A slip is the word read as k unseen letters and then any choice of the WORD block (its end unread, so whatever it
+ * puts; vm2_decode lets only a WORD move without puts through).
  * mode 0: the best path (Viterbi): per word its letters (count -1: read as a slip; -2: the section has no path),
  * the state at its letters' start and after it, the value of the best path at its end (log2, cumulative over the
  * section), the way it ended (-1 the slip), per letter its path and value; seg_value = the best path's value, on

@@ -90,8 +90,14 @@ def decode_records(
     letters: str,
     word_units: Callable[[int], tuple[str, ...]] | None = None,
     ops: bool = True,
+    span_units: Callable[[int, int, int, int, int], tuple[str, ...]] | None = None,
+    word_text: Callable[[int], str] | None = None,
 ) -> Iterator[dict]:
-    """The best path of a decode, step by step."""
+    """
+    The best path of a decode (core.decode, or core.sections in mode best), step by step. word_units(t): the units
+    of word t, a span [a, b) is units[a:b]; span_units(t, a, b, view, column): the units a span of a graph lattice
+    stands for (lattices.Built.span_letters); word_text(t): the word as written, on its word line.
+    """
     names = Names(m, letters)
     segment = np.cumsum(text.seg_start) - 1
     for t, read in enumerate(got.letters):
@@ -108,6 +114,9 @@ def decode_records(
                 line = {"step": "letter", **where, "piece": k, "letter": names.letter(read[k]), "span": [a, b]}
                 if units is not None:
                     line["units"] = " ".join(units[a:b])
+                if span_units is not None and info[0] >= 0:
+                    col = int(m.world.cell_col[int(m.world.view_cell_off[info[0]]) + info[1]])
+                    line["units"] = " ".join(span_units(t, a, b, info[0], col))
                 line |= names.cell(info[0], info[1])
                 line |= {
                     "place": place_of(records, names),
@@ -122,7 +131,7 @@ def decode_records(
                 yield line
                 if ops:
                     yield from names.ops("letter", records, where | {"piece": k})
-        yield {
+        line = {
             "step": "word",
             **where,
             "read": None if read is None else "".join(names.letter(x) for x in read),
@@ -131,6 +140,11 @@ def decode_records(
             "state_before": names.state(before),
             "state_after": names.state(got.states[t][1]),
         }
+        if word_text is not None:
+            line["written"] = word_text(t)
+        if got.section_value is not None:
+            line["section_value"] = round(float(got.section_value[t]), 6)
+        yield line
 
 
 def forward_records(
@@ -193,11 +207,14 @@ def forward_records(
         base += len(units)
 
 
-def header(m: core.Machine, what: str) -> dict:
-    """The first line: the run, the program, its alphabet profile (name, sha) and the size of its tables."""
+def header(m: core.Machine, what: str, extra: dict | None = None) -> dict:
+    """
+    The first line: the run, the program, its alphabet profile (name, sha) and the size of its tables; extra: what
+    else the run says of itself (the switches of layer 4, the sections, the holes).
+    """
     c = m.compiled
     name, sha = c.program.profile
-    return {
+    out = {
         "step": "run",
         "run": what,
         "program": c.program.name,
@@ -206,6 +223,7 @@ def header(m: core.Machine, what: str) -> dict:
         "sizes": c.sizes(),
         "views": m.world.names,
     }
+    return out | {k: v for k, v in (extra or {}).items() if k not in out}
 
 
 def write(records: Iterator[dict], out: IO) -> int:
