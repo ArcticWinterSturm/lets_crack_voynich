@@ -2,12 +2,13 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-706 běhů, 45 obalů rodin; výsledek zapsaný u 398, „nezapsáno“ u 308.
+707 běhů, 45 obalů rodin; výsledek zapsaný u 399, „nezapsáno“ u 308.
 
 ## 2026-11-01
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
+| [bench_flag](2026-11-01_bench_flag/README.md) | — | ne | I251, I252 | `scripts/analysis/kolo/bench_flag.py` |
 | [bench_ligature_opener](2026-11-01_bench_ligature_opener/README.md) | — | ne | I250 | `scripts/analysis/kolo/bench_ligature_opener.py` |
 | [envelope_catalog](2026-11-01_envelope_catalog/README.md) | — | popis | — | `scripts/analysis/kolo/envelope_catalog.py` |
 

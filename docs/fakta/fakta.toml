@@ -3937,3 +3937,19 @@ sekce = "I"
 fakt = "[Lavice s vysokým znakem nepokračuje do písmen, která na kole stojí kolem ligatury vysokého znaku s `ch`/`ee`](../data/results/2026-11-01_bench_ligature_opener/README.md) (`okees`, `okeeod`, `lkeeol`, `oteeody`, `tchor`, `pchchy`, `ofchey`): na f49v, f58r, f85r1 a f66r ne; otvírák `c` z místa 16 řady nerozhodnuto"
 cisla = "čtyři stránky, 53 lavic: J2 0,377 proti nule šibenic 0,382 (p 0,64), proti rozdanému kolu E2 −0,005 (p 0,46); kniha 2 017 lavic: E2 +0,023 proti šibenicím (z 3,8), proti kolu p 0,28; otvírák v knize E1x −0,022 (z −3,5); prstenec 2 jen jako vstup verdikty nemění"
 kontrola = "zasazená ligatura na čtyřech stránkách viděna 38 a 39 ze 40 (síla 0,91 / 0,97), otvírák a kanon nanejvýš 1 ze 40; v knize kontrola proti kolu neprošla (strop: 9 ligatur, 18 míst kolem), otvírák proti kolu nepoznatelný ani zasazený; holá ligatura a osamělé X jsou písmeny neviditelné; `scripts/analysis/kolo/bench_ligature_opener.py`, `sh` a `ch` jako znaky kola"
+
+[[fakt]]
+kod = "I251"
+stav = "✖"
+sekce = "I"
+fakt = "[U lavice s vysokým znakem kolo neskočí](../data/results/2026-11-01_bench_flag/README.md): kusy za lavicí nejsou z jiné čtvrtiny prstenců 1/3/4 víc než kolem holé šibenice téže stránky, místa ve slově a téhož X; lavice jako „další kvadrant“ ani „přenastavení“ ne, „jiný kruh“ a „cleartext“ otevřené"
+cisla = "kniha, řádek: D 0,2005 proti nule 0,2086 (p 0,94); odstavec: D 0,2061 proti 0,2070 (p 0,61, 967 bodů); čtyři stránky 0,2024 proti 0,2125, nerozhodnuto; lavice se shlukují, ne pravidelně (z −4,5)"
+kontrola = "zasazený skok o čtvrtinu síla 1,00, přenastavení 0,90 (kniha, řádek; test by viděl 0,26 / 0,44 zasazeného skoku); v odstavci kontrola formálně neprošla (cleartext bez skoku viděn 2 ze 4, přebytek 0,006), rukopis pod tím; čtyři stránky kontrola neprošla; první čtení jednotky; platí jen pro písaře, který opisuje celé položky nebo jejich velké kusy (čtvrtinu nese jen kus, který stojí na kole na jednom místě); písař, který bere jednotlivá písmena nebo krátké řezy (`e` ze `soefchees`), vyzkoušený není a skok by test neviděl; `scripts/analysis/kolo/bench_flag.py`, `sh` a `ch` jako znaky kola"
+
+[[fakt]]
+kod = "I252"
+stav = "✔"
+sekce = "I"
+fakt = "[Přes lavici s vysokým znakem je vazba jednotky před a za mnohem slabší než přes holou šibenici](../data/results/2026-11-01_bench_flag/README.md) téže stránky, místa ve slově a téhož X: lavice přerušuje běh jednotek"
+cisla = "kniha: z 25,7, p 0,001; přebytek 0,42 proti 0,14 u zasazených písařů s příznakem"
+kontrola = "zasazení písaři s příznakem (jiný kruh, cleartext, přenastavení, čtvrtina) z ≈ 15, kanon 0 ze 4; nerozliší příznak 1–4 mezi sebou ani od kanonu `e` X `e` (ten plant nemodeluje); `scripts/analysis/kolo/bench_flag.py`"

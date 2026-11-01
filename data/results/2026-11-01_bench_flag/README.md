@@ -14,7 +14,7 @@ skripty = ["scripts/analysis/kolo/bench_flag.py", "scripts/box/wheel/envelope.py
 commit = "f51a452c"
 verdikt = "ne"
 vysledek = "Skok u lavice ne: v knize se profil čtvrtin u lavice mění stejně jako u holé šibenice téže stránky, místa a X (odstavec D 0,2061 proti 0,2070, p 0,61; řádek 0,2005 proti 0,2086, p 0,94, kontrola prošla, síla 1,00 pro čtvrtinu a 0,90 pro přenastavení, test by viděl 0,26 / 0,44 zasazeného skoku). Přenastavení proti čtvrtině (H) slabé, bez skoku bezpředmětné. Lavice nejsou pravidelnější než šibenice, naopak se shlukují (z −4,5, p 1,00). Přes lavici je vazba jednotek mnohem slabší než přes holou šibenici (z 25,7, p 0,001; kontrola prošla, vidí příznak 1 až 4, ne kanon): lavice přerušuje běh kusu, ale kolo za ní nebere odjinud. Čtyři stránky: nerozhodnuto (síla)."
-fakta = []
+fakta = ["I251", "I252"]
 soubory = ["bench_flag_run.txt", "bench_flag_summary.json"]
 data_v_gitu = true
 vyplneno = "ručně (agentka bench_flag, 1. 11. 2026)"
@@ -59,6 +59,7 @@ Takové skoky jako u f66r.3 jsou kolem holých šibenic stejně časté: průmě
 
 **Meze.**
 
+- Plant opisuje celé položky nebo jejich řezy. Čtvrtinu nese jen kus, který stojí na kole na jednom místě (`dkals`, `otal`); jednotlivé písmeno nebo krátký řez (`e` ze `soefchees`) stojí v každé čtvrtině. Písař, který bere jen písmena nebo krátké kusy, vyzkoušený není a skok by test neviděl: „ne“ platí jen pro písaře s celými položkami nebo velkými kusy (doplněno controllerem 1. 11.).
 - Plant zná jen kolo, které bere kusy z paprsku místa řady v nakreslené poloze (70 % kusů), 30 % odkudkoli a 10 % z řady. Stav se mění jen u lavice a přes konec řádku jde dál. Písař, jehož kusy nejsou místně vázané (bere z celého kola bez ohledu na stav), skok nemá čím ukázat. Lokalita rukopisu je ale třetinová, ne nulová.
 - V hlavním běhu kontrola formálně neprošla: písař s osamělým X bez skoku ukáže v knize malý přebytek D (0,003 až 0,006), protože lavice přeruší kus, kdežto holá šibenice leží uvnitř kusu. Rukopis leží pod nulou (−0,0008), tedy i pod tímto přebytkem. Čistě prošlý verdikt „ne“ dává rozsah řádek.
 - H (3 proti 4) bere čtvrtiny v nakreslené poloze. Zasazenou čtvrtinu nevidí (Fq 0 z 20, 1 ze 4 v sondě), proto se 3 a 4 odlišují jen přes zasazené přenastavení. Na čtyřech stránkách to nejde vůbec.

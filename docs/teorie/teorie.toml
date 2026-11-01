@@ -973,3 +973,14 @@ osa = "B"
 remotefox = "1. 11.: „pokud bereme text jako ciphertext, tak ty tokeny které ho tvoří jsou obálka cleartextu -> latin dovnitř, nějaké operace, něco z kola co tvoří obálku“; „jak to děláš naopak?“; k rodině `a`: „buď je to počítadlo/příznak, nebo to kolo nějak divně uřízlo“; kotouče: „můžou to být tři“."
 agent = "Lavice s vysokým znakem (1. 11.): (1) otvírák `c` z místa 16 řady (nebo prstenec 4 místo 8) + vysoký znak, (2) ligatura vysokého znaku s `ch`/`ee` v jedné položce; ligatura na čtyřech stránkách ne (I250), otvírák nerozhodnuto (kontrola proti kolu neprošla, rukopis knihy jde proti pokračování z X). Inverzní cestu (rozklad na kusy kola jako první vrstva, cena pro člověka jako váha, ne filtr) navrhla controllerka; RemoteFox ji přijal. Stránka `remotefox/remotefox_analyza_obalka.md`."
 
+[[teorie]]
+id = "lavice_priznak"
+text = "Lavice s vysokým znakem je příznak na vysokém znaku, ne kus kola: znak vzatý z jiného kruhu (prstenec 2 místo obvyklého), nešifrovaný znak z otevřeného textu, přenastavení kola na jiný znak, nebo přechod na další kvadrant prstence 2."
+kdo = "remotefox"
+stav = "zkouseno"
+verdikt = "zčásti: skok stavu u lavice (přenastavení, další kvadrant) v knize ne pro písaře, který opisuje celé položky nebo velké kusy (I251); pro písaře s jednotlivými písmeny nebo krátkými řezy nezkoušeno; lavice přerušuje vazbu jednotek (I252); všechny čtyři varianty zůstávají osou `mark` ve VM2"
+fakta = "I250, I251, I252"
+osa = "B"
+remotefox = "1. 11.: „možná je to prostě .. posun o kruh … normálně bere z 4 kruhu, a když ho vezme z 2, tak dá znak do lavice. nebo možná použije znak z cleartextu … nebo přenastaví kolo na jiný znak … nebo jde na další kvadrant na kole 2“; „mělo by jít vidět že najednou dostáváme dkalas a jindy otal“"
+agent = "Měřeno profilem čtvrtin prstenců 1/3/4 (obálka) 15 písmen před a za lavicí proti holé šibenici téže stránky, místa a X; plant: stav písaře = místo na řadě, kus z paprsku; první čtení jednotky."
+
