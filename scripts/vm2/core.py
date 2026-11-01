@@ -27,7 +27,7 @@ NIN = asm.NIN
 SOURCE = Path(__file__).resolve().with_name("vm2.c")
 EXPORTS = frozenset({"vm2_abi", "vm2_sizes", "vm2_table", "vm2_exec_trace", "vm2_decode", "vm2_forward"})
 LIBRARY = native.Library(SOURCE, EXPORTS)
-STEP = np.dtype([("next", "<u2"), ("cell", "<u2"), ("col", "<u2"), ("view", "u1"), ("flags", "u1")])
+STEP = np.dtype([("cell", "<u4"), ("next", "<u2"), ("col", "<u2"), ("view", "u1"), ("flags", "u1"), ("pad", "<u2")])
 MOVE = np.dtype([("next", "<i4"), ("put", "<i2", (asm.MAXPUT,)), ("nput", "u1"), ("pad", "u1")])
 TRACE = np.dtype([("pc", "<i4"), ("op", "<i4"), ("reg", "<i4"), ("value", "<i4"), ("view", "<i4"), ("cell", "<i4")])
 DEAD = 0xFFFF
@@ -44,6 +44,7 @@ ERRORS = {
     -10: "output buffer full",
     -11: "READ rho out of the view",
     -12: "a choice out of range",
+    -13: "a column of W over 65534 or a view over 255",
 }
 
 i32p = ctypes.POINTER(ctypes.c_int32)

@@ -86,8 +86,8 @@ def test_more_than_three_puts_refused():
 
 def test_budget_refuses_and_says_the_size():
     big = TOY.replace("reg P state 4", "reg P state 68\nreg R state 40")
-    with pytest.raises(asm.AsmError, match=r"2720 states over the budget of 1927 \(letter table 369,920 B"):
+    with pytest.raises(asm.AsmError, match=r"2720 states over the budget of 1285 \(letter table 554,880 B"):
         asm.compile_program(asm.parse(big))
     compiled = asm.compile_program(asm.parse(big), budget=4000)
-    assert compiled.sizes()["letter table bytes"] == 2720 * 17 * 8
-    assert "letter 369,920 B" in compiled.describe()
+    assert compiled.sizes()["letter table bytes"] == 2720 * 17 * 12
+    assert "letter 554,880 B" in compiled.describe()

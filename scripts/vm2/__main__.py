@@ -20,6 +20,7 @@ from __future__ import annotations
 import sys
 import random
 import argparse
+import itertools
 from pathlib import Path
 
 import numpy as np
@@ -114,7 +115,13 @@ def run_legacy(args: argparse.Namespace) -> None:
         if args.trace:
             units = lambda t: readback.Page.canonical(page.types[page.type_of[t]])
             with open(args.trace, "w") as out:
-                n = trace.write(trace.decode_records(run.vm, vtext, got, letters, units, ops=not args.no_ops), out)
+                n = trace.write(
+                    itertools.chain(
+                        [trace.header(run.vm, "decode " + label)],
+                        trace.decode_records(run.vm, vtext, got, letters, units, ops=not args.no_ops),
+                    ),
+                    out,
+                )
             print(f"trace: {n} lines in {args.trace}")
         return
 
@@ -130,7 +137,13 @@ def run_legacy(args: argparse.Namespace) -> None:
         at += len(line)
     if args.trace:
         with open(args.trace, "w") as out:
-            n = trace.write(trace.forward_records(run.vm, vtext, plain, written, letters, ops=not args.no_ops), out)
+            n = trace.write(
+                itertools.chain(
+                    [trace.header(run.vm, "forward " + label)],
+                    trace.forward_records(run.vm, vtext, plain, written, letters, ops=not args.no_ops),
+                ),
+                out,
+            )
         print(f"trace: {n} lines in {args.trace}")
 
 

@@ -193,6 +193,21 @@ def forward_records(
         base += len(units)
 
 
+def header(m: core.Machine, what: str) -> dict:
+    """The first line: the run, the program, its alphabet profile (name, sha) and the size of its tables."""
+    c = m.compiled
+    name, sha = c.program.profile
+    return {
+        "step": "run",
+        "run": what,
+        "program": c.program.name,
+        "profile": {"name": name, "sha": sha},
+        "states": c.states,
+        "sizes": c.sizes(),
+        "views": m.world.names,
+    }
+
+
 def write(records: Iterator[dict], out: IO) -> int:
     n = 0
     for r in records:

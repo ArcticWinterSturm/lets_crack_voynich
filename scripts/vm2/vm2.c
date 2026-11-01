@@ -41,7 +41,7 @@ enum { OP_END, OP_MOV, OP_ADD, OP_TAB, OP_BR, OP_CHOOSE, OP_FAIL, OP_READ, OP_PU
 enum { CMP_EQ, CMP_NE, CMP_LT, CMP_GE };
 enum { R_ZERO, R_ONE, R_IN };
 enum { E_PROGRAM = -1, E_TAB = -2, E_STATE = -3, E_READS = -4, E_PUTS = -5, E_LETTER = -6, E_WORD = -7, E_EVENT = -8,
-       E_LONG = -9, E_CAP = -10, E_RHO = -11, E_CHOICE = -12 };
+       E_LONG = -9, E_CAP = -10, E_RHO = -11, E_CHOICE = -12, E_WIDE = -13 };
 #define F_IMM 0x10
 #define F_KREG 0x20
 #define OPMASK 0x0f
@@ -77,7 +77,7 @@ typedef struct {
     const int32_t *unit_feat;    /* n_ufeat x n_units: the WORD inputs 2.. from the last unit written (forward) */
 } World;
 
-typedef struct { uint16_t next, cell, col; uint8_t view, flags; } Step;
+typedef struct { uint32_t cell; uint16_t next, col; uint8_t view, flags; uint16_t pad; } Step;
 typedef struct { int32_t next; int16_t put[MAXPUT]; uint8_t nput, pad; } Move;
 typedef struct { int32_t pc, op, reg, value, view, cell; } TraceRec;
 
@@ -257,11 +257,14 @@ EXPORT int32_t vm2_table(const Prog *p, const World *w, int32_t block, const int
                 if (next < -1) return next;
                 if (block == B_LETTER) {
                     Step *e = (Step *)out + at;
+                    int32_t col = next < 0 ? 0 : w->cell_col[w->view_cell_off[x.view] + x.cell];
+                    if (col >= DEAD || x.view > 255) return E_WIDE;
                     e->next = next < 0 ? DEAD : (uint16_t)next;
-                    e->cell = next < 0 ? 0 : (uint16_t)x.cell;
+                    e->cell = next < 0 ? 0 : (uint32_t)x.cell;
                     e->view = next < 0 ? 0 : (uint8_t)x.view;
                     e->flags = next < 0 ? 0 : (uint8_t)x.rflags;
-                    e->col = next < 0 ? 0 : (uint16_t)w->cell_col[w->view_cell_off[x.view] + x.cell];
+                    e->col = (uint16_t)col;
+                    e->pad = 0;
                 } else {
                     Move *e = (Move *)out + at;
                     e->next = next;

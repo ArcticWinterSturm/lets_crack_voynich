@@ -31,7 +31,7 @@ F_KREG = 0x20
 READ_GLYPH = 1
 L2_BYTES = 512 * 1024
 LETTERS = 17
-STEP_BYTES = 8
+STEP_BYTES = 12
 MOVE_BYTES = 12
 DEFAULT_STATE_BUDGET = (L2_BYTES // 2) // (LETTERS * STEP_BYTES)
 INS = np.dtype([("op", "u1"), ("d", "u1"), ("a", "u1"), ("b", "u1"), ("k", "<i2"), ("m", "<i2")])
@@ -146,6 +146,7 @@ class Program:
     tables: dict[str, list[int]] = field(default_factory=dict)
     blocks: dict[str, Block] = field(default_factory=dict)
     slip: str = "exact"
+    profile: tuple[str, str] = ("none", "")
     labels: int = 0
 
     def __post_init__(self) -> None:
@@ -193,6 +194,8 @@ class Program:
         out += [f"input {name} {slot}" for name, slot in self.inputs.items() if slot]
         out += [f"table {name} " + " ".join(map(str, values)) for name, values in self.tables.items()]
         out.append(f"slip {self.slip}")
+        if self.profile[0] != "none":
+            out.append(f"profile {self.profile[0]} {self.profile[1]}")
         for name, block in self.blocks.items():
             if block.code:
                 out.append(f"{name}:")
@@ -235,6 +238,9 @@ def parse(text: str) -> Program:
         elif head == "table":
             parts = rest.split()
             program.table(parts[0], parts[1:])
+        elif head == "profile":
+            name, _, sha = rest.strip().partition(" ")
+            program.profile = (name, sha.strip())
         elif head == "slip":
             if rest.strip() not in ("exact", "block"):
                 raise AsmError(f"slip exact|block, not {rest!r}")

@@ -14,6 +14,8 @@ What moves where:
 
 from __future__ import annotations
 
+import hashlib
+
 import numpy as np
 
 import wheel_vm as vm
@@ -30,6 +32,12 @@ DEAD_STATIC = ("E", "I", "KT")
 STEPS = vm.STEPS
 SRC = vm.SOURCES
 FEAT = 16
+PROFILE = (
+    "legacy",
+    hashlib.sha256(
+        b"wheel_vm 1: Page.canonical (one reading a word), the first reading of a piece, the old views"
+    ).hexdigest(),
+)
 
 
 def header(image: np.ndarray, name: str, width: int = 1) -> list[int]:
@@ -84,7 +92,7 @@ def translate(image: np.ndarray, machine: vm.Machine, name: str = "legacy") -> t
         x.alias["G"] = "ZERO"
     if nC == 1:
         x.alias["C"] = "ZERO"
-    p = asm.Program(name=name)
+    p = asm.Program(name=name, profile=PROFILE)
     p.reg("P", "state", macros.NPOS)
     for reg, size in (("R", nR), ("G", nG), ("C", nC)):
         if size > 1:
