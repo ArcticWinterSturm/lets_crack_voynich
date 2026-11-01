@@ -18,6 +18,17 @@ stav = "připomenout jemu; nikdo na tom nedělá."
 fakta = []
 
 [[ukol]]
+id = "T139"
+priorita = "P1"
+oddil = "Od RemoteFoxe"
+nazev = "Kanon: `sh` a `ch` jako znaky kola i v kódu (s VM2)"
+remotefox = true
+co = "(RemoteFox 1. 11.: „bral bych to teď chvíli jakože na kole jsou tak je řešit nebudeme a nebudou to ee a tak“; „ne jen tady ale i pro bruteforce a tak“.) `canon_alphabet` a `box.sources` čtou `ch` = `ee` a `sh` jako lavici (12 čtení); přepnout výchozí čtení na `sh` a `ch` jako znaky (staré jako mód), u VM2 rovnou takhle. Dosavadní výsledky platí jako „při starém čtení“; co z baterie přepočítat, rozhodnout s ním. Jeho stránka abecedy `remotefox/remotefox_abeceda.md` to zatím neříká."
+pohled = "1. 11."
+stav = "čeká na VM2 (od 1. 11.); katalog obálky to už umí jako mód (agentka bench)."
+fakta = []
+
+[[ukol]]
 id = "T138"
 priorita = "P1"
 oddil = "Od RemoteFoxe"
