@@ -62,6 +62,7 @@ PYTHONPATH=scripts ~/voynich_venv/bin/python3 -m box.sources wheel ruler 202.3  
 |---|---|
 | `disc.py` | `Wheel` (rozvržení, `stacked`, `rotate`, `turn`, `at`, `ruler`, `thread`), `Cut`, `Ruler`, `LAYOUTS` |
 | `compose.py` | `pieces`, `placements`, `step_between`; `Piece`, `Placement` |
+| `envelope.py` | obálka (RemoteFox 1. 11.): `index()` každý souvislý běh písmen každého čtení každé položky prstenců 1–4 → `Location` (prstenec, místo prstence od 0, položka, písmena a glyfy v položce, celá / řez, řez rodiny `a`, číslovaný znak, úhel a čtvrtina jen jako pomůcka); `decompose(word)`, `decompose_spellings(...)` → `Envelope` s `Variant` (svaz kusů, `count()`, `fewest()`, `decompositions()` od nejlevnější pro člověka); `catalog(page)` pro f49v, f58r, f85r1, f66r (papír). Slovo i položka týmž kanonem (`Alphabet.units`), rodina `a` jeden znak, ale řez uvnitř dovolený a počítaný; žádné kotouče ani otočení. Testy `tests/box/wheel/test_envelope.py` |
 | `__main__.py` | příkazová řádka `ruler`, `thread`, `word` |
 
 Testy: `tests/box/test_wheel_ruler.py` (úhly rostou uvnitř položky, pravítko na 202,3° protne `okeey` a na 22,3° `okey`, `dairal` nad `v`, otáčení a skládání proti pravítku).

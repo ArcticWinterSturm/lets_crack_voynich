@@ -20,6 +20,7 @@ from tools.site import config
 from tools.site.directives import todo
 from tools.site.paths import sha256_of
 from tools.site.directives import fakta
+from tools.site.directives import obalka
 from tools.site.directives import teorie
 from tools.site.markdown import MARKDOWN
 from tools.site.directives import include
@@ -33,8 +34,16 @@ RENDERERS: dict[tuple[str, str], ModuleType] = {
     ("todo", "seznam"): todo,
     ("teorie", "tabulka"): teorie,
     ("results", "vety"): results,
+    ("obalka", "tabulky"): obalka,
 }
-DEFAULT_VIEWS = {"include": "oddil", "fakta": "tabulka", "todo": "seznam", "teorie": "tabulka", "results": "vety"}
+DEFAULT_VIEWS = {
+    "include": "oddil",
+    "fakta": "tabulka",
+    "todo": "seznam",
+    "teorie": "tabulka",
+    "results": "vety",
+    "obalka": "tabulky",
+}
 OPENING_FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})\s*\{([^}]*)\}\s*$")
 INFO = re.compile(r"^\{([^}]*)\}$")
 

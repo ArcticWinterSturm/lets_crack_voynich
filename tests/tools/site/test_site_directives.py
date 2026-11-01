@@ -1,3 +1,4 @@
+import json
 import importlib.util
 from pathlib import Path
 
@@ -5,6 +6,7 @@ import pytest
 from tools.site import cli
 from tools.site import directives
 from tools.site.directives import todo
+from tools.site.directives import obalka
 from tools.site.directives import rows
 
 FACTS = """
@@ -318,3 +320,123 @@ def test_brief_cuts_at_a_word_and_never_inside_code() -> None:
     assert directives.results.brief("short `code`") == "short `code`"
     assert directives.results.brief("one two three four", 9) == "one two …"
     assert directives.results.brief("one `two three` four", 12) == "one …"
+
+
+ENVELOPE = {
+    "wheel": {
+        "rings": [1, 2, 3, 4],
+        "pieces": 598,
+        "places": 1482,
+        "q": ["r1:39 [q]okar@222"],
+        "a_family_signs": [{"sign": "aiin", "items": ["r3:27 aiin", "r4:5 aiin"]}],
+    },
+    "pages": [
+        {
+            "page": "f58r",
+            "source": "remotefox/cteni/f58r.txt",
+            "sha256": "0" * 64,
+            "reading": "remotefox",
+            "lines": 41,
+            "words": 373,
+            "variants": 1169,
+            "decompositions": 67778,
+            "decomposable": 372,
+            "fewest_pieces": {"1": 94, "2": 278, "None": 1},
+            "q_words": {"words": 29, "fewest_pieces": {"2": 29}},
+            "undecomposable": [
+                {"locus": "f58r.4", "word": 8, "written": "shola?m", "q": False, "why": "letters not on the wheel: ?"}
+            ],
+            "variants_without": [
+                {
+                    "locus": "f58r.24",
+                    "word": 0,
+                    "written": "ta?ain",
+                    "variants": 1,
+                    "of": 4,
+                    "why": "letters not on the wheel: ?",
+                }
+            ],
+            "largest": [
+                {"locus": "f58r.17", "word": 1, "written": "sholshy", "variants": 144, "decompositions": 11018}
+            ],
+        }
+    ],
+    "total": {
+        "lines": 41,
+        "words": 373,
+        "variants": 1169,
+        "decompositions": 67778,
+        "decomposable": 372,
+        "fewest_pieces": {"1": 94, "2": 278, "None": 1},
+        "undecomposable": 1,
+    },
+    "a_family": [
+        {
+            "form": "ain",
+            "zl_paragraphs": 108,
+            "zl_every_locus": 113,
+            "catalog_pages": 1,
+            "whole_items": [],
+            "decompositions": 3,
+            "fewest_pieces": 2,
+            "cheapest": "a+in",
+            "cheapest_kinds": "w+a",
+            "cheapest_a_cuts": 2,
+            "fewest_pieces_without_a_cut": None,
+        },
+        {
+            "form": "aiin",
+            "zl_paragraphs": 459,
+            "zl_every_locus": 504,
+            "catalog_pages": 14,
+            "whole_items": ["r3:27 [aiin]@256"],
+            "decompositions": 9,
+            "fewest_pieces": 1,
+            "cheapest": "aiin",
+            "cheapest_kinds": "w",
+            "cheapest_a_cuts": 0,
+            "fewest_pieces_without_a_cut": 1,
+        },
+    ],
+}
+
+
+def write_envelope(project: Path) -> None:
+    folder = project / "data" / "results" / "2026-11-01_envelope_catalog"
+    folder.mkdir(parents=True)
+    (folder / "envelope_summary.json").write_text(json.dumps(ENVELOPE), encoding="utf-8")
+
+
+def test_envelope_summary_becomes_tables(registers: Path) -> None:
+    write_envelope(registers)
+    write_page(registers, '```{obalka}\ntabulka = ["stranky", "kusy", "nerozlozena", "rodina_a", "q"]\n```')
+
+    cli.build(jobs=1)
+
+    page = rendered(registers)
+    assert ">67 778</td>" in page
+    assert ">nejde</td>" in page
+    assert "<code>shola?m</code>" in page
+    assert ">1 z 4</td>" in page
+    assert "<code>a+in</code> (w+a)" in page
+    assert "<code>r1:39 [q]okar@222</code>" in page
+    assert page.index("67 778") < page.index("shola?m") < page.index("a+in")
+
+
+def test_envelope_with_an_unknown_table_fails_the_build(registers: Path) -> None:
+    write_envelope(registers)
+    write_page(registers, '```{obalka}\ntabulka = "grafy"\n```')
+
+    with pytest.raises(ValueError, match="has no table 'grafy'"):
+        cli.build(jobs=1)
+
+
+def test_envelope_renders_the_summary_of_the_generator() -> None:
+    summary = Path(__file__).resolve().parents[3] / obalka.SUMMARY
+    if not summary.is_file():
+        pytest.skip("the catalogue has not been generated here")
+
+    text = obalka.render({}, {obalka.SUMMARY: summary.read_text(encoding="utf-8")})
+
+    assert "| **celkem** |" in text
+    assert "`daiin`" in text
