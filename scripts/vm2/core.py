@@ -12,6 +12,7 @@ neither the alphabet nor Latin.
 from __future__ import annotations
 
 import ctypes
+import itertools
 from pathlib import Path
 from dataclasses import field
 from dataclasses import dataclass
@@ -21,11 +22,12 @@ import numpy as np
 from vm2 import asm
 from box import native
 
-ABI = 1
+ABI = 2
 MAXLEN = 40
+MAXNODE = 255
 NIN = asm.NIN
 SOURCE = Path(__file__).resolve().with_name("vm2.c")
-EXPORTS = frozenset({"vm2_abi", "vm2_sizes", "vm2_table", "vm2_exec_trace", "vm2_decode", "vm2_forward"})
+EXPORTS = frozenset({"vm2_abi", "vm2_sizes", "vm2_table", "vm2_exec_trace", "vm2_decode", "vm2_forward", "vm2_segments"})
 LIBRARY = native.Library(SOURCE, EXPORTS)
 STEP = np.dtype([("cell", "<u4"), ("next", "<u2"), ("col", "<u2"), ("view", "u1"), ("flags", "u1"), ("pad", "<u2")])
 MOVE = np.dtype([("next", "<i4"), ("put", "<i2", (asm.MAXPUT,)), ("nput", "u1"), ("pad", "u1")])
@@ -165,6 +167,33 @@ class CDWork(ctypes.Structure):
     ]
 
 
+class CGWork(ctypes.Structure):
+    _fields_ = [
+        ("score", f64p),
+        ("best", f64p),
+        ("tmp", f64p),
+        ("gain", f64p),
+        ("alt", f64p),
+        ("slipd", f64p),
+        ("wdist", f64p),
+        ("trail", i32p),
+        ("orig", i32p),
+        ("came", i32p),
+        ("src", i32p),
+        ("srcch", i32p),
+        ("frm", i32p),
+        ("cur", i32p),
+        ("spare", i32p),
+        ("sfrom", i32p),
+        ("wfrom", i32p),
+        ("wway", i32p),
+        ("pred", i32p),
+        ("how", ctypes.POINTER(ctypes.c_int8)),
+        ("chosen", i32p),
+        ("alive", u8p),
+    ]
+
+
 class CForward(ctypes.Structure):
     _fields_ = [
         ("nl", ctypes.c_int32),
@@ -205,11 +234,13 @@ def lib() -> ctypes.CDLL:
     sizes = [Prog, CWorld, CLattice, CPlan, CDWork, CForward]
     if so.vm2_abi() != ABI or any(so.vm2_sizes(k) != ctypes.sizeof(s) for k, s in enumerate(sizes)):
         raise VmError("vm2: the native ABI does not match core.py")
-    if (so.vm2_sizes(6), so.vm2_sizes(7), so.vm2_sizes(8), so.vm2_sizes(9)) != (
+    if (so.vm2_sizes(6), so.vm2_sizes(7), so.vm2_sizes(8), so.vm2_sizes(9), so.vm2_sizes(12), so.vm2_sizes(13)) != (
         STEP.itemsize,
         MOVE.itemsize,
         TRACE.itemsize,
         MAXLEN,
+        ctypes.sizeof(CGWork),
+        MAXNODE,
     ):
         raise VmError("vm2: table entry sizes do not match core.py")
     so.vm2_table.restype = ctypes.c_int32
@@ -262,6 +293,22 @@ def lib() -> ctypes.CDLL:
         i32p,
         i32p,
         i32p,
+    ]
+    so.vm2_segments.restype = ctypes.c_int32
+    so.vm2_segments.argtypes = [
+        ctypes.POINTER(Prog),
+        ctypes.POINTER(CLattice),
+        ctypes.POINTER(CPlan),
+        ctypes.POINTER(CGWork),
+        ctypes.c_int32,
+        i32p,
+        i32p,
+        i32p,
+        f64p,
+        i32p,
+        i32p,
+        f64p,
+        f64p,
     ]
     _LIB = so
     return so
@@ -527,17 +574,11 @@ class Decoded:
     path: list[list[tuple[int, int, int, int, int]]]
     value: list[list[float]]
     seconds: float = 0.0
+    section_value: np.ndarray | None = None
 
 
-def decode(m: Machine, lattice: Lattice, text: Text) -> Decoded:
-    """
-    The best path (Viterbi) of the program over the text under its holes.
-
-    Raises:
-        VmError: An error of the program or a word over 40 units.
-    """
-    import time
-
+def plan_of(m: Machine, lattice: Lattice, text: Text) -> tuple[CPlan, list]:
+    """The plan of a run over the text: per word its event, letter, WORD and slip tables (built once), the views alive."""
     c = m.compiled
     n_words = len(lattice.word_type)
     ev_off, ev_table, letter, word_off, word_table, slip = [0], [], [], [], [], []
@@ -574,6 +615,21 @@ def decode(m: Machine, lattice: Lattice, text: Text) -> Decoded:
     keep = [i32(x) for x in (ev_off, ev_table or [0], letter, word_off + [len(word_table)], word_table or [0], slip)]
     seg = np.ascontiguousarray(text.seg_start, dtype=np.uint8)
     plan = CPlan(ctypes.cast(tables, vpp), ptr(nch), ptr(seg, u8p), *(ptr(a) for a in keep), int(c.puts), views)
+    return plan, [keep, seg, tables, nch]
+
+
+def decode(m: Machine, lattice: Lattice, text: Text) -> Decoded:
+    """
+    The best path (Viterbi) of the program over the text under its holes.
+
+    Raises:
+        VmError: An error of the program or a word over 40 units.
+    """
+    import time
+
+    c = m.compiled
+    n_words = len(lattice.word_type)
+    plan, keep = plan_of(m, lattice, text)
     S, nl = c.S, c.nl
     SZ = S * nl
     maxn = int(lattice.type_len.max()) if len(lattice.type_len) else 1
@@ -629,6 +685,97 @@ def decode(m: Machine, lattice: Lattice, text: Text) -> Decoded:
         paths.append([tuple(int(x) for x in r) for r in rows])
         values.append([float(x) for x in value[t * MAXLEN : t * MAXLEN + max(k, 0)]])
     return Decoded(out, state.reshape(-1, 2), top, way, paths, values, seconds)
+
+
+MODES = ("best", "sum")
+
+
+def sections(m: Machine, lattice: Lattice, text: Text, mode: str = "best") -> Decoded:
+    """
+    Layer 3: every section of the text (Text.seg_start: a page, a paragraph, a line or a list of places) read as
+    one path over its words, the state carried across word boundaries. mode "best": the best path (Viterbi) over the
+    whole section, per word its letters (None: a slip, or the section has no path: way -2), states, the best path's
+    value at its end (log2, cumulative), per letter the path; section_value = the best path's value. mode "sum": the
+    sum over every path (forward algorithm, log2): top = the sum up to every word's end, section_value = the
+    section's sum (letters empty).
+
+    Raises:
+        VmError: An error of the program, a word over 255 nodes or 40 letters, an unknown mode.
+    """
+    import time
+
+    if mode not in MODES:
+        raise VmError(f"mode {mode!r}: one of {MODES}")
+
+    c = m.compiled
+    n_words = len(lattice.word_type)
+    plan, keep = plan_of(m, lattice, text)
+    S, nl = c.S, c.nl
+    SZ = S * nl
+    maxn = int(lattice.type_len.max()) if len(lattice.type_len) else 1
+    if maxn > MAXNODE:
+        raise VmError(f"a word of {maxn} nodes, at most {MAXNODE}")
+    starts = np.flatnonzero(np.asarray(text.seg_start[:n_words], dtype=bool)).tolist()
+    bounds = sorted(set([0] + starts + [n_words]))
+    longest = max(b - a for a, b in itertools.pairwise(bounds)) if n_words else 1
+    f = lambda n: np.zeros(n, dtype=np.float64)
+    g = lambda n: np.zeros(n, dtype=np.int32)
+    best = mode == "best"
+    work = {
+        "score": f(SZ),
+        "best": f((maxn + 1) * SZ),
+        "tmp": f(SZ),
+        "gain": f(SZ),
+        "alt": f(SZ),
+        "slipd": f(SZ),
+        "wdist": f(SZ),
+        "trail": g((maxn + 1) * SZ * 4 if best else 1),
+        "orig": g((maxn + 1) * SZ if best else 1),
+        **{k: g(SZ) for k in ("came", "src", "srcch", "frm", "cur", "spare", "sfrom", "wfrom", "wway")},
+        "pred": g(longest * SZ if best else 1),
+        "how": np.zeros(longest * SZ if best else 1, dtype=np.int8),
+        "chosen": g(longest),
+        "alive": np.zeros(S, dtype=np.uint8),
+    }
+    kinds = dict(CGWork._fields_)
+    cw = CGWork(**{k: ptr(v, kinds[k]) for k, v in work.items()})
+    letters = g(n_words * MAXLEN)
+    count = g(n_words)
+    state = g(2 * n_words)
+    top = f(n_words)
+    way = g(n_words)
+    path = g(n_words * MAXLEN * 5)
+    value = f(n_words * MAXLEN)
+    section = f(n_words)
+    started = time.perf_counter()
+    code = lib().vm2_segments(
+        ctypes.byref(m.prog),
+        ctypes.byref(lattice.c),
+        ctypes.byref(plan),
+        ctypes.byref(cw),
+        MODES.index(mode),
+        ptr(letters),
+        ptr(count),
+        ptr(state),
+        ptr(top, f64p),
+        ptr(way),
+        ptr(path),
+        ptr(value, f64p),
+        ptr(section, f64p),
+    )
+    seconds = time.perf_counter() - started
+    if code:
+        raise VmError(f"vm2_segments: {ERRORS.get(code, code)}")
+    if not best:
+        return Decoded([None] * n_words, np.full((n_words, 2), -1), top, np.zeros(n_words, dtype=np.int32), [[]] * n_words, [[]] * n_words, seconds, section)
+    out, paths, values = [], [], []
+    for t in range(n_words):
+        k = int(count[t])
+        out.append(None if k < 0 else tuple(int(x) for x in letters[t * MAXLEN : t * MAXLEN + k]))
+        rows = path[t * MAXLEN * 5 : (t * MAXLEN + max(k, 0)) * 5].reshape(-1, 5)
+        paths.append([tuple(int(x) for x in r) for r in rows])
+        values.append([float(x) for x in value[t * MAXLEN : t * MAXLEN + max(k, 0)]])
+    return Decoded(out, state.reshape(-1, 2), top, way, paths, values, seconds, section)
 
 
 @dataclass
