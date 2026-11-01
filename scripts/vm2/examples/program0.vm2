@@ -1,12 +1,13 @@
 ; Program 0 of the brief (RemoteFox 1 Nov), the plain skeleton without the glyph operations: the letter's place on
 ; row 2, the same letter in the next quarter, the thread (or the ruler's other side) over it, the item crossed on
-; the output ring copied whole. Views from layer 1 (vm2.views.geometry_world: r1/r3/r4 x whole/before/after).
+; the output ring copied whole. Views from layer 1 (vm2.views.geometry_world: r1/r3/r4 x whole/before/after, and
+; .joined where a run of neighbouring marks reads as one word).
 program program0
 reg Q state 4          ; the quarter the last letter was found in
 reg ORIGIN hole 17     ; where the alphabet starts in a quarter of the row
 reg V hole 9           ; the output view (ring and piece)
 reg SIDE hole 2        ; 0 the thread's side, 1 across the centre (the ruler)
-reg T hole 820         ; the rotation (an index of the ring's table, 0 = as drawn)
+reg T hole 896         ; the rotation (an index of the ring's table, 0 = as drawn)
 reg pl aux
 reg at aux
 reg q aux
