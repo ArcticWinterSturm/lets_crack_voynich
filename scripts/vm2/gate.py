@@ -23,8 +23,8 @@ Floor 3, decode   the reading back: letters of every word and the state before a
                   wheel_vm_known (its seed, three phases, the true program's space) at the drawn settings.
 Prediction: 0 differences on every floor (written before the first full run, after one probe program agreed).
 
-Run from data/ (the wheel_vm build must be current; gcc on the host builds the oracle):
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/vm2/gate.py all --workers 12 > results/2026-11-01_vm2_gate/vm2_gate_run.txt
+Run from data/ (the wheel_vm build must be current; gcc on the host builds the oracle), floor 1 in two parts:
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/vm2/gate.py tables --part 0/2 --workers 12 > results/2026-11-01_vm2_gate/vm2_gate_tables_0_run.txt
 """
 
 from __future__ import annotations
@@ -85,7 +85,13 @@ def main() -> None:
         oracle = build_oracle(Path(tmp))
         with ProcessPoolExecutor(args.workers, initializer=start_worker, initargs=(str(oracle),)) as pool:
             for floor in floors:
-                tally = run_floor(pool, floor, plan(floor, args))
+                tasks = plan(floor, args)
+                part, parts = (int(x) for x in args.part.split("/"))
+                tally = run_floor(pool, floor, tasks[part::parts])
+                if parts > 1:
+                    print(
+                        f"\npart {part} of {parts} (every {parts}-th task from the {part}-th, {len(tasks[part::parts])} of {len(tasks)})"
+                    )
                 print(tally.report(), flush=True)
                 bad += tally.differences
     print(f"\ngate: {'PASSED, 0 differences' if not bad else f'FAILED, {bad} differences'}")
@@ -120,6 +126,9 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--only", choices=("wave1", "human", "plants"), default=None, help="one family of programs")
     p.add_argument("--limit", type=int, default=0, help="the first N programs of every family (0: all)")
     p.add_argument("--stride", type=int, default=1, help="every k-th program of the bounded space")
+    p.add_argument(
+        "--part", default="0/1", help="i/n: every n-th task from the i-th (a floor split into runs of its own)"
+    )
     return p.parse_args()
 
 
