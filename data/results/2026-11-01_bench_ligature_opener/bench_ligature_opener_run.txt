@@ -1,0 +1,1251 @@
+box.sources: remotefox/cteni/f49v.txt 17db0a3f0fd3 (remotefox), remotefox/cteni/f58r.txt 470f1744f345 (remotefox), remotefox/cteni/f85r1.txt 7ed4e348782d (remotefox), papir_prepis.txt 1fe8abc64aaf (remotefox-paper; 11 Oct 2026, read into the notation of remotefox/cteni), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+four pages: 1135 words, 53 bench tokens (ckh 15, cth 23, cph 12, cfh 3); with a letter before 40, after 53
+book: 35048 words, 2017 bench tokens (ckh 864, cth 889, cph 198, cfh 66); with a letter before 1211, after 2006
+
+##############################################################################################################
+TEXT four pages, ring 2 output (output rings 1, 2, 3, 4)
+wheel: 185 items, 103 runs of 2-4 letters with a gallows; item order shuffled in 50 draws changes them in 0
+four pages, ring 2 output: 53 bench tokens
+CONTROL box.control 0.1: bench_ligature
+registered 2026-11-01T03:34:10Z before any measurement; rule sha256 100eeaa7ae60244fc42ed9217dad60424870357861167048344bb3b419011855
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "a55690e6cdf0afa56587768ce7c12c1c09cc1ea141eb6e03a7fcf6546ea43bbb",
+ "name": "bench_ligature",
+ "plant": null,
+ "rule": {
+  "changes": "1 Nov 2026, two power probes on plants only (no manuscript row measured): (a) the wheel null on J itself had a\nceiling (planted ligature z 2.4 to 3.6, the level of J swings with every dealt wheel), so the wheel null takes the\nexcess E over a deal of the gallows; (b) on E the planted ligature still gave z 2 to 3.3 but lay above all 400\ndealt wheels (p 0.002), so the verdict takes the rank (p <= 0.01, z rank) for both nulls instead of z >= 3.",
+  "checks": [
+   {
+    "candidates": [
+     "plant ligature | wheel null",
+     "plant ligature | X null"
+    ],
+    "condition": "z rank >= 2.3263",
+    "name": "plant ligature",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "plant opener | wheel null",
+     "plant opener | X null"
+    ],
+    "condition": "z rank < 2.3263",
+    "name": "plant opener",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "plant canon | wheel null",
+     "plant canon | X null"
+    ],
+    "condition": "z rank < 2.3263",
+    "name": "plant canon",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "z rank >= 2.3263",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant ligature | X null",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "(2) ligature: the planted ligature texts are seen (p <= 0.01) against both nulls in >= 90 % of\n    them, the planted opener and canon in <= 10 %. On the manuscript the ligature holds when J2 is seen against\n    both nulls: the benches run on into the letters that stand around X e e / X ch in okees okeey okeeod lkeeol\n    oteeody tchor pchchy soefchees ofchey more than dealt gallows and dealt wheels allow.\n(1) opener: the planted opener texts seen against both nulls, the ligature and canon plants not. The probe found\n    the planted opener not seen against the wheel null even at ten times the four pages (p 0.02 to 0.12): a\n    gallows on any dealt wheel runs on into the common letters too. So the opener's control is expected to fail:\n    then (1) is undecided by this test (the shuffled wheel cannot tell it from chance), not false. Against the X\n    null alone the planted opener is seen from the size of the book.\n(0) canon: neither J2 nor J1x seen.\nNeither explanation can be seen where its scribe takes no more than the bench (ligature bare, opener lone X).\nFour pages: 53 benches; the planted ligature is seen at that size in the probe; the book is the second run.\nRing 2 has single glyphs only, so the runs of 2 to 4 letters J reads never stand on it: the manuscript's values\nand its X null must not change between ring 2 output and input; plants and the wheel null may move a little.\nExpectation of the agent (not part of the rule): J2 seen against the X null on the book (cth before o, ckh before\ny as in tchor, oteeody, okeey), the wheel null open.",
+  "show": [
+   "J2",
+   "E2",
+   "null mean",
+   "null sd",
+   "excess",
+   "z",
+   "p",
+   "tokens"
+  ]
+ },
+ "script": "bench_ligature_opener.py",
+ "script sha256": "ef83164889b8e566e660bc4d8237377f0066896bb19e51ac31db652cea830534",
+ "seed": 1101,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "d55d2fc240ae12d4bcfe283ae06b89e0f0574ba2df911d470bc21c5bf51665ea"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  (2) ligature: the planted ligature texts are seen (p <= 0.01) against both nulls in >= 90 % of
+      them, the planted opener and canon in <= 10 %. On the manuscript the ligature holds when J2 is seen against
+      both nulls: the benches run on into the letters that stand around X e e / X ch in okees okeey okeeod lkeeol
+      oteeody tchor pchchy soefchees ofchey more than dealt gallows and dealt wheels allow.
+  (1) opener: the planted opener texts seen against both nulls, the ligature and canon plants not. The probe found
+      the planted opener not seen against the wheel null even at ten times the four pages (p 0.02 to 0.12): a
+      gallows on any dealt wheel runs on into the common letters too. So the opener's control is expected to fail:
+      then (1) is undecided by this test (the shuffled wheel cannot tell it from chance), not false. Against the X
+      null alone the planted opener is seen from the size of the book.
+  (0) canon: neither J2 nor J1x seen.
+  Neither explanation can be seen where its scribe takes no more than the bench (ligature bare, opener lone X).
+  Four pages: 53 benches; the planted ligature is seen at that size in the probe; the book is the second run.
+  Ring 2 has single glyphs only, so the runs of 2 to 4 letters J reads never stand on it: the manuscript's values
+  and its X null must not change between ring 2 output and input; plants and the wheel null may move a little.
+  Expectation of the agent (not part of the rule): J2 seen against the X null on the book (cth before o, ckh before
+  y as in tchor, oteeody, okeey), the wheel null open.
+changes of the tool after an earlier look (known before this run):
+  1 Nov 2026, two power probes on plants only (no manuscript row measured): (a) the wheel null on J itself had a
+  ceiling (planted ligature z 2.4 to 3.6, the level of J swings with every dealt wheel), so the wheel null takes the
+  excess E over a deal of the gallows; (b) on E the planted ligature still gave z 2 to 3.3 but lay above all 400
+  dealt wheels (p 0.002), so the verdict takes the rank (p <= 0.01, z rank) for both nulls instead of z >= 3.
+
+==============================================================================================================
+CONTROL TABLE (bench_ligature): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                         J2                         E2                  null mean                    null sd                     excess                          z                          p                     tokens
+  plant ligature | wheel null     20     0.8823 [0.8200 0.9231]     0.3448 [0.2745 0.4013]     0.0381 [0.0313 0.0546]     0.0973 [0.0753 0.1302]     0.3030 [0.2376 0.3540]        3.321 [2.054 4.026]     0.0050 [0.0050 0.0199]     50.500 [45.000 53.000]
+  plant ligature | X null         20     0.8823 [0.8200 0.9231]     0.3448 [0.2745 0.4013]     0.5355 [0.4754 0.5751]     0.0484 [0.0418 0.0565]     0.3442 [0.2740 0.4060]        7.071 [5.535 8.303]     0.0050 [0.0050 0.0050]     50.500 [45.000 53.000]
+  plant opener | wheel null       20     0.2500 [0.1176 0.3469]    0.0106 [-0.0469 0.1161]    0.0079 [-0.0052 0.0212]     0.0520 [0.0364 0.0732]    0.0078 [-0.0489 0.1068]     0.1374 [-0.8554 1.855]     0.4254 [0.0348 0.7960]     51.500 [48.000 53.000]
+  plant opener | X null           20     0.2500 [0.1176 0.3469]    0.0106 [-0.0469 0.1161]     0.2354 [0.1630 0.2809]     0.0413 [0.0348 0.0471]    0.0077 [-0.0454 0.1187]      0.1717 [-1.257 2.819]     0.5124 [0.0050 0.9254]     51.500 [48.000 53.000]
+  plant canon | wheel null        20     0.2232 [0.1200 0.3462]    0.0134 [-0.0446 0.0721]    0.0010 [-0.0139 0.0206]     0.0422 [0.0330 0.0527]    0.0097 [-0.0410 0.0516]      0.2544 [-1.126 1.209]     0.4129 [0.1294 0.8607]     51.000 [47.000 53.000]
+  plant canon | X null            20     0.2232 [0.1200 0.3462]    0.0134 [-0.0446 0.0721]     0.2194 [0.1460 0.2944]     0.0333 [0.0292 0.0393]    0.0143 [-0.0432 0.0703]      0.4143 [-1.342 2.229]     0.4303 [0.0249 0.9552]     51.000 [47.000 53.000]
+  plant ligature bare | wheel null    20     0.2116 [0.1000 0.2885]    0.0004 [-0.0752 0.0561]   -0.0008 [-0.0127 0.0160]     0.0439 [0.0334 0.0545]    0.0007 [-0.0781 0.0526]      0.0275 [-1.573 1.218]     0.4950 [0.1194 0.9602]     51.000 [50.000 53.000]
+  plant ligature bare | X null    20     0.2116 [0.1000 0.2885]    0.0004 [-0.0752 0.0561]     0.2071 [0.1198 0.2687]     0.0348 [0.0298 0.0373]    0.0010 [-0.0762 0.0541]      0.0272 [-2.526 1.521]      0.6095 [0.0995 1.000]     51.000 [50.000 53.000]
+  plant opener lone X | wheel null    20     0.2308 [0.0769 0.2830]    0.0028 [-0.0629 0.0640]    0.0023 [-0.0106 0.0201]     0.0447 [0.0332 0.0508]    0.0023 [-0.0830 0.0614]      0.0670 [-1.870 1.417]     0.4851 [0.0697 0.9751]     52.000 [48.000 53.000]
+  plant opener lone X | X null    20     0.2308 [0.0769 0.2830]    0.0028 [-0.0629 0.0640]     0.2175 [0.1368 0.2598]     0.0347 [0.0274 0.0397]    0.0031 [-0.0620 0.0608]      0.0933 [-1.931 2.079]     0.5896 [0.0199 0.9851]     52.000 [48.000 53.000]
+  four pages | wheel null          1                     0.3774                    -0.0050                    -0.0100                     0.0472                     0.0050                     0.1062                     0.4565                     53.000
+  four pages | X null              1                     0.3774                    -0.0050                     0.3816                     0.0408                    -0.0042                    -0.1040                     0.6404                     53.000
+
+CHECKS (fixed in the registration)
+  plant ligature z rank >= 2.3263 over plant ligature | wheel null, plant ligature | X null (at least 0.9): 38 of 40 satisfy it  -> pass
+  plant opener z rank < 2.3263 over plant opener | wheel null, plant opener | X null (at least 0.9): 39 of 40 satisfy it  -> pass
+  plant canon z rank < 2.3263 over plant canon | wheel null, plant canon | X null (at least 0.9): 40 of 40 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant ligature | X null', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z rank >= 2.3263 per unit)
+  four pages | wheel null value +0.1091  power 0.91, effect seen at power 0.1497 = 0.43 of the reference  -> no (not z rank >= 2.3263, power 0.91)
+  four pages | X null  value -0.3594  power 0.97, effect seen at power 0.1293 = 0.38 of the reference  -> no (not z rank >= 2.3263, power 0.97)
+  VERDICT: no
+  rule sha256 100eeaa7ae60244fc42ed9217dad60424870357861167048344bb3b419011855, registered 2026-11-01T03:34:10Z; 202 rows, 34 s
+four pages, ring 2 output: 53 bench tokens
+CONTROL box.control 0.1: bench_opener
+registered 2026-11-01T03:34:44Z before any measurement; rule sha256 8eb3bdb6c5541c3c1cb55e2b89a30f4110f3b66ad2eef8eb5db47004d237bee2
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "a55690e6cdf0afa56587768ce7c12c1c09cc1ea141eb6e03a7fcf6546ea43bbb",
+ "name": "bench_opener",
+ "plant": null,
+ "rule": {
+  "changes": "1 Nov 2026, two power probes on plants only (no manuscript row measured): (a) the wheel null on J itself had a\nceiling (planted ligature z 2.4 to 3.6, the level of J swings with every dealt wheel), so the wheel null takes the\nexcess E over a deal of the gallows; (b) on E the planted ligature still gave z 2 to 3.3 but lay above all 400\ndealt wheels (p 0.002), so the verdict takes the rank (p <= 0.01, z rank) for both nulls instead of z >= 3.",
+  "checks": [
+   {
+    "candidates": [
+     "plant opener | wheel null",
+     "plant opener | X null"
+    ],
+    "condition": "z rank >= 2.3263",
+    "name": "plant opener",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "plant ligature | wheel null",
+     "plant ligature | X null"
+    ],
+    "condition": "z rank < 2.3263",
+    "name": "plant ligature",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "plant canon | wheel null",
+     "plant canon | X null"
+    ],
+    "condition": "z rank < 2.3263",
+    "name": "plant canon",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "z rank >= 2.3263",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant opener | X null",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "(2) ligature: the planted ligature texts are seen (p <= 0.01) against both nulls in >= 90 % of\n    them, the planted opener and canon in <= 10 %. On the manuscript the ligature holds when J2 is seen against\n    both nulls: the benches run on into the letters that stand around X e e / X ch in okees okeey okeeod lkeeol\n    oteeody tchor pchchy soefchees ofchey more than dealt gallows and dealt wheels allow.\n(1) opener: the planted opener texts seen against both nulls, the ligature and canon plants not. The probe found\n    the planted opener not seen against the wheel null even at ten times the four pages (p 0.02 to 0.12): a\n    gallows on any dealt wheel runs on into the common letters too. So the opener's control is expected to fail:\n    then (1) is undecided by this test (the shuffled wheel cannot tell it from chance), not false. Against the X\n    null alone the planted opener is seen from the size of the book.\n(0) canon: neither J2 nor J1x seen.\nNeither explanation can be seen where its scribe takes no more than the bench (ligature bare, opener lone X).\nFour pages: 53 benches; the planted ligature is seen at that size in the probe; the book is the second run.\nRing 2 has single glyphs only, so the runs of 2 to 4 letters J reads never stand on it: the manuscript's values\nand its X null must not change between ring 2 output and input; plants and the wheel null may move a little.\nExpectation of the agent (not part of the rule): J2 seen against the X null on the book (cth before o, ckh before\ny as in tchor, oteeody, okeey), the wheel null open.",
+  "show": [
+   "J1x",
+   "E1x",
+   "null mean",
+   "null sd",
+   "excess",
+   "z",
+   "p",
+   "tokens"
+  ]
+ },
+ "script": "bench_ligature_opener.py",
+ "script sha256": "ef83164889b8e566e660bc4d8237377f0066896bb19e51ac31db652cea830534",
+ "seed": 1101,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "d55d2fc240ae12d4bcfe283ae06b89e0f0574ba2df911d470bc21c5bf51665ea"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  (2) ligature: the planted ligature texts are seen (p <= 0.01) against both nulls in >= 90 % of
+      them, the planted opener and canon in <= 10 %. On the manuscript the ligature holds when J2 is seen against
+      both nulls: the benches run on into the letters that stand around X e e / X ch in okees okeey okeeod lkeeol
+      oteeody tchor pchchy soefchees ofchey more than dealt gallows and dealt wheels allow.
+  (1) opener: the planted opener texts seen against both nulls, the ligature and canon plants not. The probe found
+      the planted opener not seen against the wheel null even at ten times the four pages (p 0.02 to 0.12): a
+      gallows on any dealt wheel runs on into the common letters too. So the opener's control is expected to fail:
+      then (1) is undecided by this test (the shuffled wheel cannot tell it from chance), not false. Against the X
+      null alone the planted opener is seen from the size of the book.
+  (0) canon: neither J2 nor J1x seen.
+  Neither explanation can be seen where its scribe takes no more than the bench (ligature bare, opener lone X).
+  Four pages: 53 benches; the planted ligature is seen at that size in the probe; the book is the second run.
+  Ring 2 has single glyphs only, so the runs of 2 to 4 letters J reads never stand on it: the manuscript's values
+  and its X null must not change between ring 2 output and input; plants and the wheel null may move a little.
+  Expectation of the agent (not part of the rule): J2 seen against the X null on the book (cth before o, ckh before
+  y as in tchor, oteeody, okeey), the wheel null open.
+changes of the tool after an earlier look (known before this run):
+  1 Nov 2026, two power probes on plants only (no manuscript row measured): (a) the wheel null on J itself had a
+  ceiling (planted ligature z 2.4 to 3.6, the level of J swings with every dealt wheel), so the wheel null takes the
+  excess E over a deal of the gallows; (b) on E the planted ligature still gave z 2 to 3.3 but lay above all 400
+  dealt wheels (p 0.002), so the verdict takes the rank (p <= 0.01, z rank) for both nulls instead of z >= 3.
+
+==============================================================================================================
+CONTROL TABLE (bench_opener): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                        J1x                        E1x                  null mean                    null sd                     excess                          z                          p                     tokens
+  plant ligature | wheel null     20     0.0194 [0.0000 0.0577]  -0.1762 [-0.2193 -0.1292]     0.0833 [0.0563 0.0965]     0.1001 [0.0685 0.1295]  -0.2595 [-0.3112 -0.2152]     -2.751 [-3.235 -1.778]       1.000 [0.9801 1.000]     50.500 [45.000 53.000]
+  plant ligature | X null         20     0.0194 [0.0000 0.0577]  -0.1762 [-0.2193 -0.1292]     0.1899 [0.1543 0.2342]     0.0377 [0.0326 0.0399]  -0.1758 [-0.2150 -0.1321]     -4.623 [-5.557 -3.966]        1.000 [1.000 1.000]     50.500 [45.000 53.000]
+  plant opener | wheel null       20     0.4547 [0.3774 0.5660]     0.0764 [0.0299 0.1380]     0.0539 [0.0035 0.0968]     0.0512 [0.0340 0.0710]    0.0278 [-0.0472 0.0880]     0.6556 [-0.8648 1.470]     0.2687 [0.0448 0.8159]     51.500 [48.000 53.000]
+  plant opener | X null           20     0.4547 [0.3774 0.5660]     0.0764 [0.0299 0.1380]     0.3747 [0.3041 0.4765]     0.0377 [0.0331 0.0427]     0.0733 [0.0292 0.1384]       1.918 [0.7594 3.438]     0.0423 [0.0050 0.2637]     51.500 [48.000 53.000]
+  plant canon | wheel null        20     0.1428 [0.0577 0.2400]   -0.0004 [-0.0825 0.0620]   -0.0019 [-0.0233 0.0190]     0.0372 [0.0266 0.0450]   -0.0045 [-0.0592 0.0517]     -0.1217 [-1.382 1.296]     0.5572 [0.0995 0.9154]     51.000 [47.000 53.000]
+  plant canon | X null            20     0.1428 [0.0577 0.2400]   -0.0004 [-0.0825 0.0620]     0.1368 [0.0350 0.2119]     0.0268 [0.0182 0.0312]    0.0009 [-0.0811 0.0627]      0.0439 [-2.660 2.295]      0.6343 [0.0249 1.000]     51.000 [47.000 53.000]
+  plant ligature bare | wheel null    20     0.1457 [0.0600 0.2000]    0.0136 [-0.0360 0.0529]    0.0003 [-0.0202 0.0142]     0.0367 [0.0280 0.0493]    0.0052 [-0.0231 0.0403]    0.1284 [-0.6187 0.9769]     0.4378 [0.1592 0.7214]     51.000 [50.000 53.000]
+  plant ligature bare | X null    20     0.1457 [0.0600 0.2000]    0.0136 [-0.0360 0.0529]     0.1297 [0.0596 0.1753]     0.0260 [0.0195 0.0306]    0.0145 [-0.0346 0.0545]      0.5951 [-1.197 1.916]     0.4303 [0.0597 0.9453]     51.000 [50.000 53.000]
+  plant opener lone X | wheel null    20     0.1056 [0.0385 0.1923]   -0.0038 [-0.0484 0.0321]   -0.0008 [-0.0255 0.0135]     0.0394 [0.0258 0.0453]   -0.0059 [-0.0474 0.0297]    -0.1368 [-1.047 0.6666]     0.5647 [0.2687 0.8607]     52.000 [48.000 53.000]
+  plant opener lone X | X null    20     0.1056 [0.0385 0.1923]   -0.0038 [-0.0484 0.0321]     0.1213 [0.0527 0.1798]     0.0239 [0.0178 0.0313]   -0.0050 [-0.0529 0.0319]     -0.1897 [-1.920 1.093]     0.7164 [0.2388 0.9851]     52.000 [48.000 53.000]
+  four pages | wheel null          1                     0.4340                     0.0032                    -0.0222                     0.0426                     0.0254                     0.5952                     0.2448                     53.000
+  four pages | X null              1                     0.4340                     0.0032                     0.4315                     0.0413                     0.0025                     0.0604                     0.5674                     53.000
+
+CHECKS (fixed in the registration)
+  plant opener z rank >= 2.3263 over plant opener | wheel null, plant opener | X null (at least 0.9): 5 of 40 satisfy it  -> FAIL
+  plant ligature z rank < 2.3263 over plant ligature | wheel null, plant ligature | X null (at least 0.9): 40 of 40 satisfy it  -> pass
+  plant canon z rank < 2.3263 over plant canon | wheel null, plant canon | X null (at least 0.9): 40 of 40 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant opener | X null', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z rank >= 2.3263 per unit)
+  four pages | wheel null value +0.6911  power 0.07, effect seen at power 0.135 = 1.84 of the reference  -> weak (power 0.07 under 0.8)
+  four pages | X null  value -0.1698  power 0.08, effect seen at power 0.1307 = 1.78 of the reference  -> weak (power 0.08 under 0.8)
+  VERDICT: control failed (checks failed: plant opener; the units' words are not a verdict)
+  rule sha256 8eb3bdb6c5541c3c1cb55e2b89a30f4110f3b66ad2eef8eb5db47004d237bee2, registered 2026-11-01T03:34:44Z; 202 rows, 34 s
+
+##############################################################################################################
+TEXT four pages, ring 2 input (output rings 1, 3, 4)
+wheel: 117 items, 103 runs of 2-4 letters with a gallows; item order shuffled in 50 draws changes them in 0
+four pages, ring 2 input: 53 bench tokens
+CONTROL box.control 0.1: bench_ligature
+registered 2026-11-01T03:35:19Z before any measurement; rule sha256 100eeaa7ae60244fc42ed9217dad60424870357861167048344bb3b419011855
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "a55690e6cdf0afa56587768ce7c12c1c09cc1ea141eb6e03a7fcf6546ea43bbb",
+ "name": "bench_ligature",
+ "plant": null,
+ "rule": {
+  "changes": "1 Nov 2026, two power probes on plants only (no manuscript row measured): (a) the wheel null on J itself had a\nceiling (planted ligature z 2.4 to 3.6, the level of J swings with every dealt wheel), so the wheel null takes the\nexcess E over a deal of the gallows; (b) on E the planted ligature still gave z 2 to 3.3 but lay above all 400\ndealt wheels (p 0.002), so the verdict takes the rank (p <= 0.01, z rank) for both nulls instead of z >= 3.",
+  "checks": [
+   {
+    "candidates": [
+     "plant ligature | wheel null",
+     "plant ligature | X null"
+    ],
+    "condition": "z rank >= 2.3263",
+    "name": "plant ligature",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "plant opener | wheel null",
+     "plant opener | X null"
+    ],
+    "condition": "z rank < 2.3263",
+    "name": "plant opener",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "plant canon | wheel null",
+     "plant canon | X null"
+    ],
+    "condition": "z rank < 2.3263",
+    "name": "plant canon",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "z rank >= 2.3263",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant ligature | X null",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "(2) ligature: the planted ligature texts are seen (p <= 0.01) against both nulls in >= 90 % of\n    them, the planted opener and canon in <= 10 %. On the manuscript the ligature holds when J2 is seen against\n    both nulls: the benches run on into the letters that stand around X e e / X ch in okees okeey okeeod lkeeol\n    oteeody tchor pchchy soefchees ofchey more than dealt gallows and dealt wheels allow.\n(1) opener: the planted opener texts seen against both nulls, the ligature and canon plants not. The probe found\n    the planted opener not seen against the wheel null even at ten times the four pages (p 0.02 to 0.12): a\n    gallows on any dealt wheel runs on into the common letters too. So the opener's control is expected to fail:\n    then (1) is undecided by this test (the shuffled wheel cannot tell it from chance), not false. Against the X\n    null alone the planted opener is seen from the size of the book.\n(0) canon: neither J2 nor J1x seen.\nNeither explanation can be seen where its scribe takes no more than the bench (ligature bare, opener lone X).\nFour pages: 53 benches; the planted ligature is seen at that size in the probe; the book is the second run.\nRing 2 has single glyphs only, so the runs of 2 to 4 letters J reads never stand on it: the manuscript's values\nand its X null must not change between ring 2 output and input; plants and the wheel null may move a little.\nExpectation of the agent (not part of the rule): J2 seen against the X null on the book (cth before o, ckh before\ny as in tchor, oteeody, okeey), the wheel null open.",
+  "show": [
+   "J2",
+   "E2",
+   "null mean",
+   "null sd",
+   "excess",
+   "z",
+   "p",
+   "tokens"
+  ]
+ },
+ "script": "bench_ligature_opener.py",
+ "script sha256": "ef83164889b8e566e660bc4d8237377f0066896bb19e51ac31db652cea830534",
+ "seed": 1101,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "d55d2fc240ae12d4bcfe283ae06b89e0f0574ba2df911d470bc21c5bf51665ea"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  (2) ligature: the planted ligature texts are seen (p <= 0.01) against both nulls in >= 90 % of
+      them, the planted opener and canon in <= 10 %. On the manuscript the ligature holds when J2 is seen against
+      both nulls: the benches run on into the letters that stand around X e e / X ch in okees okeey okeeod lkeeol
+      oteeody tchor pchchy soefchees ofchey more than dealt gallows and dealt wheels allow.
+  (1) opener: the planted opener texts seen against both nulls, the ligature and canon plants not. The probe found
+      the planted opener not seen against the wheel null even at ten times the four pages (p 0.02 to 0.12): a
+      gallows on any dealt wheel runs on into the common letters too. So the opener's control is expected to fail:
+      then (1) is undecided by this test (the shuffled wheel cannot tell it from chance), not false. Against the X
+      null alone the planted opener is seen from the size of the book.
+  (0) canon: neither J2 nor J1x seen.
+  Neither explanation can be seen where its scribe takes no more than the bench (ligature bare, opener lone X).
+  Four pages: 53 benches; the planted ligature is seen at that size in the probe; the book is the second run.
+  Ring 2 has single glyphs only, so the runs of 2 to 4 letters J reads never stand on it: the manuscript's values
+  and its X null must not change between ring 2 output and input; plants and the wheel null may move a little.
+  Expectation of the agent (not part of the rule): J2 seen against the X null on the book (cth before o, ckh before
+  y as in tchor, oteeody, okeey), the wheel null open.
+changes of the tool after an earlier look (known before this run):
+  1 Nov 2026, two power probes on plants only (no manuscript row measured): (a) the wheel null on J itself had a
+  ceiling (planted ligature z 2.4 to 3.6, the level of J swings with every dealt wheel), so the wheel null takes the
+  excess E over a deal of the gallows; (b) on E the planted ligature still gave z 2 to 3.3 but lay above all 400
+  dealt wheels (p 0.002), so the verdict takes the rank (p <= 0.01, z rank) for both nulls instead of z >= 3.
+
+==============================================================================================================
+CONTROL TABLE (bench_ligature): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                         J2                         E2                  null mean                    null sd                     excess                          z                          p                     tokens
+  plant ligature | wheel null     20     0.9019 [0.7917 0.9615]     0.3225 [0.2782 0.4112]     0.0244 [0.0147 0.0379]     0.0958 [0.0767 0.1291]     0.2980 [0.2536 0.3757]        3.160 [2.422 4.173]     0.0050 [0.0050 0.0149]     51.000 [47.000 53.000]
+  plant ligature | X null         20     0.9019 [0.7917 0.9615]     0.3225 [0.2782 0.4112]     0.5517 [0.5029 0.6342]     0.0489 [0.0426 0.0553]     0.3194 [0.2748 0.4150]        6.670 [5.748 8.183]     0.0050 [0.0050 0.0050]     51.000 [47.000 53.000]
+  plant opener | wheel null       20     0.3040 [0.1923 0.4038]    0.0539 [-0.0447 0.1173]     0.0132 [0.0039 0.0284]     0.0591 [0.0446 0.0717]    0.0358 [-0.0593 0.0888]      0.5335 [-1.140 1.654]     0.3184 [0.0697 0.8657]     51.000 [48.000 53.000]
+  plant opener | X null           20     0.3040 [0.1923 0.4038]    0.0539 [-0.0447 0.1173]     0.2411 [0.1862 0.3142]     0.0429 [0.0372 0.0495]    0.0502 [-0.0489 0.1175]       1.187 [-1.215 2.376]     0.1841 [0.0249 0.9055]     51.000 [48.000 53.000]
+  plant canon | wheel null        20     0.2746 [0.1887 0.3725]   -0.0080 [-0.0940 0.0877]    0.0008 [-0.0144 0.0180]     0.0426 [0.0311 0.0512]   -0.0106 [-0.0920 0.0721]     -0.2569 [-1.857 1.903]     0.5821 [0.0348 0.9602]     51.000 [49.000 53.000]
+  plant canon | X null            20     0.2746 [0.1887 0.3725]   -0.0080 [-0.0940 0.0877]     0.2785 [0.2079 0.3453]     0.0360 [0.0336 0.0408]   -0.0091 [-0.0944 0.0936]     -0.2534 [-2.619 2.505]      0.7040 [0.0100 1.000]     51.000 [49.000 53.000]
+  plant ligature bare | wheel null    20     0.2499 [0.1765 0.3878]   -0.0020 [-0.0810 0.0562]    0.0035 [-0.0203 0.0171]     0.0459 [0.0403 0.0578]   -0.0069 [-0.0842 0.0479]     -0.1385 [-1.457 1.059]     0.5348 [0.1592 0.9204]     50.000 [46.000 53.000]
+  plant ligature bare | X null    20     0.2499 [0.1765 0.3878]   -0.0020 [-0.0810 0.0562]     0.2563 [0.1806 0.3630]     0.0369 [0.0322 0.0409]   -0.0013 [-0.0804 0.0601]     -0.0323 [-2.211 1.470]     0.6393 [0.1095 0.9950]     50.000 [46.000 53.000]
+  plant opener lone X | wheel null    20     0.2400 [0.1698 0.5000]    0.0026 [-0.0681 0.0940]   -0.0002 [-0.0153 0.0266]     0.0466 [0.0378 0.0567]   -0.0020 [-0.0646 0.0809]     -0.0469 [-1.319 1.800]     0.5199 [0.0348 0.8955]     51.000 [49.000 53.000]
+  plant opener lone X | X null    20     0.2400 [0.1698 0.5000]    0.0026 [-0.0681 0.0940]     0.2432 [0.1735 0.4149]     0.0374 [0.0296 0.0426]    0.0011 [-0.0706 0.1000]      0.0268 [-1.776 2.855]     0.6045 [0.0050 0.9851]     51.000 [49.000 53.000]
+  four pages | wheel null          1                     0.3774                    -0.0050                    -0.0089                     0.0476                     0.0039                     0.0817                     0.4795                     53.000
+  four pages | X null              1                     0.3774                    -0.0050                     0.3816                     0.0408                    -0.0042                    -0.1040                     0.6404                     53.000
+
+CHECKS (fixed in the registration)
+  plant ligature z rank >= 2.3263 over plant ligature | wheel null, plant ligature | X null (at least 0.9): 39 of 40 satisfy it  -> pass
+  plant opener z rank < 2.3263 over plant opener | wheel null, plant opener | X null (at least 0.9): 40 of 40 satisfy it  -> pass
+  plant canon z rank < 2.3263 over plant canon | wheel null, plant canon | X null (at least 0.9): 39 of 40 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant ligature | X null', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z rank >= 2.3263 per unit)
+  four pages | wheel null value +0.05136  power 0.85, effect seen at power 0.1509 = 0.47 of the reference  -> no (not z rank >= 2.3263, power 0.85)
+  four pages | X null  value -0.3594  power 0.94, effect seen at power 0.1293 = 0.40 of the reference  -> no (not z rank >= 2.3263, power 0.94)
+  VERDICT: no
+  rule sha256 100eeaa7ae60244fc42ed9217dad60424870357861167048344bb3b419011855, registered 2026-11-01T03:35:19Z; 202 rows, 32 s
+four pages, ring 2 input: 53 bench tokens
+CONTROL box.control 0.1: bench_opener
+registered 2026-11-01T03:35:51Z before any measurement; rule sha256 8eb3bdb6c5541c3c1cb55e2b89a30f4110f3b66ad2eef8eb5db47004d237bee2
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "a55690e6cdf0afa56587768ce7c12c1c09cc1ea141eb6e03a7fcf6546ea43bbb",
+ "name": "bench_opener",
+ "plant": null,
+ "rule": {
+  "changes": "1 Nov 2026, two power probes on plants only (no manuscript row measured): (a) the wheel null on J itself had a\nceiling (planted ligature z 2.4 to 3.6, the level of J swings with every dealt wheel), so the wheel null takes the\nexcess E over a deal of the gallows; (b) on E the planted ligature still gave z 2 to 3.3 but lay above all 400\ndealt wheels (p 0.002), so the verdict takes the rank (p <= 0.01, z rank) for both nulls instead of z >= 3.",
+  "checks": [
+   {
+    "candidates": [
+     "plant opener | wheel null",
+     "plant opener | X null"
+    ],
+    "condition": "z rank >= 2.3263",
+    "name": "plant opener",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "plant ligature | wheel null",
+     "plant ligature | X null"
+    ],
+    "condition": "z rank < 2.3263",
+    "name": "plant ligature",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "plant canon | wheel null",
+     "plant canon | X null"
+    ],
+    "condition": "z rank < 2.3263",
+    "name": "plant canon",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "z rank >= 2.3263",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant opener | X null",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "(2) ligature: the planted ligature texts are seen (p <= 0.01) against both nulls in >= 90 % of\n    them, the planted opener and canon in <= 10 %. On the manuscript the ligature holds when J2 is seen against\n    both nulls: the benches run on into the letters that stand around X e e / X ch in okees okeey okeeod lkeeol\n    oteeody tchor pchchy soefchees ofchey more than dealt gallows and dealt wheels allow.\n(1) opener: the planted opener texts seen against both nulls, the ligature and canon plants not. The probe found\n    the planted opener not seen against the wheel null even at ten times the four pages (p 0.02 to 0.12): a\n    gallows on any dealt wheel runs on into the common letters too. So the opener's control is expected to fail:\n    then (1) is undecided by this test (the shuffled wheel cannot tell it from chance), not false. Against the X\n    null alone the planted opener is seen from the size of the book.\n(0) canon: neither J2 nor J1x seen.\nNeither explanation can be seen where its scribe takes no more than the bench (ligature bare, opener lone X).\nFour pages: 53 benches; the planted ligature is seen at that size in the probe; the book is the second run.\nRing 2 has single glyphs only, so the runs of 2 to 4 letters J reads never stand on it: the manuscript's values\nand its X null must not change between ring 2 output and input; plants and the wheel null may move a little.\nExpectation of the agent (not part of the rule): J2 seen against the X null on the book (cth before o, ckh before\ny as in tchor, oteeody, okeey), the wheel null open.",
+  "show": [
+   "J1x",
+   "E1x",
+   "null mean",
+   "null sd",
+   "excess",
+   "z",
+   "p",
+   "tokens"
+  ]
+ },
+ "script": "bench_ligature_opener.py",
+ "script sha256": "ef83164889b8e566e660bc4d8237377f0066896bb19e51ac31db652cea830534",
+ "seed": 1101,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "d55d2fc240ae12d4bcfe283ae06b89e0f0574ba2df911d470bc21c5bf51665ea"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  (2) ligature: the planted ligature texts are seen (p <= 0.01) against both nulls in >= 90 % of
+      them, the planted opener and canon in <= 10 %. On the manuscript the ligature holds when J2 is seen against
+      both nulls: the benches run on into the letters that stand around X e e / X ch in okees okeey okeeod lkeeol
+      oteeody tchor pchchy soefchees ofchey more than dealt gallows and dealt wheels allow.
+  (1) opener: the planted opener texts seen against both nulls, the ligature and canon plants not. The probe found
+      the planted opener not seen against the wheel null even at ten times the four pages (p 0.02 to 0.12): a
+      gallows on any dealt wheel runs on into the common letters too. So the opener's control is expected to fail:
+      then (1) is undecided by this test (the shuffled wheel cannot tell it from chance), not false. Against the X
+      null alone the planted opener is seen from the size of the book.
+  (0) canon: neither J2 nor J1x seen.
+  Neither explanation can be seen where its scribe takes no more than the bench (ligature bare, opener lone X).
+  Four pages: 53 benches; the planted ligature is seen at that size in the probe; the book is the second run.
+  Ring 2 has single glyphs only, so the runs of 2 to 4 letters J reads never stand on it: the manuscript's values
+  and its X null must not change between ring 2 output and input; plants and the wheel null may move a little.
+  Expectation of the agent (not part of the rule): J2 seen against the X null on the book (cth before o, ckh before
+  y as in tchor, oteeody, okeey), the wheel null open.
+changes of the tool after an earlier look (known before this run):
+  1 Nov 2026, two power probes on plants only (no manuscript row measured): (a) the wheel null on J itself had a
+  ceiling (planted ligature z 2.4 to 3.6, the level of J swings with every dealt wheel), so the wheel null takes the
+  excess E over a deal of the gallows; (b) on E the planted ligature still gave z 2 to 3.3 but lay above all 400
+  dealt wheels (p 0.002), so the verdict takes the rank (p <= 0.01, z rank) for both nulls instead of z >= 3.
+
+==============================================================================================================
+CONTROL TABLE (bench_opener): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                        J1x                        E1x                  null mean                    null sd                     excess                          z                          p                     tokens
+  plant ligature | wheel null     20     0.0385 [0.0000 0.0833]  -0.1654 [-0.2184 -0.1320]     0.0801 [0.0412 0.1042]     0.0907 [0.0707 0.1232]  -0.2454 [-0.3216 -0.1797]     -2.598 [-3.390 -2.072]       1.000 [0.9851 1.000]     51.000 [47.000 53.000]
+  plant ligature | X null         20     0.0385 [0.0000 0.0833]  -0.1654 [-0.2184 -0.1320]     0.2021 [0.1480 0.2500]     0.0362 [0.0319 0.0420]  -0.1647 [-0.2197 -0.1314]     -4.580 [-5.384 -3.559]        1.000 [1.000 1.000]     51.000 [47.000 53.000]
+  plant opener | wheel null       20     0.6020 [0.5294 0.7451]     0.1176 [0.0211 0.1665]     0.0662 [0.0249 0.1113]     0.0581 [0.0420 0.0737]    0.0504 [-0.0657 0.1108]      0.7977 [-1.522 1.586]     0.2338 [0.0697 0.9303]     51.000 [48.000 53.000]
+  plant opener | X null           20     0.6020 [0.5294 0.7451]     0.1176 [0.0211 0.1665]     0.5019 [0.4209 0.5961]     0.0422 [0.0365 0.0445]     0.1173 [0.0179 0.1648]       2.843 [0.4126 4.087]     0.0100 [0.0050 0.4129]     51.000 [48.000 53.000]
+  plant canon | wheel null        20     0.1400 [0.0769 0.2642]    0.0078 [-0.0288 0.0538]    0.0007 [-0.0254 0.0174]     0.0364 [0.0265 0.0508]    0.0087 [-0.0439 0.0658]      0.2606 [-1.184 1.419]     0.3856 [0.0846 0.8806]     51.000 [49.000 53.000]
+  plant canon | X null            20     0.1400 [0.0769 0.2642]    0.0078 [-0.0288 0.0538]     0.1289 [0.0844 0.2256]     0.0275 [0.0185 0.0305]    0.0085 [-0.0301 0.0542]      0.3795 [-1.010 2.034]     0.5199 [0.0448 0.9204]     51.000 [49.000 53.000]
+  plant ligature bare | wheel null    20     0.1682 [0.0612 0.2653]   -0.0035 [-0.0466 0.0419]   -0.0044 [-0.0281 0.0208]     0.0412 [0.0317 0.0550]    0.0028 [-0.0390 0.0547]      0.0640 [-1.026 1.065]     0.4652 [0.1493 0.8109]     50.000 [46.000 53.000]
+  plant ligature bare | X null    20     0.1682 [0.0612 0.2653]   -0.0035 [-0.0466 0.0419]     0.1830 [0.0965 0.2554]     0.0300 [0.0238 0.0371]   -0.0026 [-0.0488 0.0408]     -0.0928 [-1.803 1.644]     0.6443 [0.1194 0.9851]     50.000 [46.000 53.000]
+  plant opener lone X | wheel null    20     0.1827 [0.1000 0.2549]    0.0025 [-0.0548 0.0579]    0.0017 [-0.0162 0.0202]     0.0396 [0.0297 0.0612]    0.0038 [-0.0444 0.0570]      0.1082 [-1.454 1.299]     0.4527 [0.1194 0.9204]     51.000 [49.000 53.000]
+  plant opener lone X | X null    20     0.1827 [0.1000 0.2549]    0.0025 [-0.0548 0.0579]     0.1798 [0.1112 0.2246]     0.0270 [0.0218 0.0321]    0.0033 [-0.0520 0.0611]      0.1375 [-2.029 2.148]     0.6144 [0.0398 0.9950]     51.000 [49.000 53.000]
+  four pages | wheel null          1                     0.4340                     0.0032                    -0.0248                     0.0424                     0.0280                     0.6606                     0.2448                     53.000
+  four pages | X null              1                     0.4340                     0.0032                     0.4315                     0.0413                     0.0025                     0.0604                     0.5674                     53.000
+
+CHECKS (fixed in the registration)
+  plant opener z rank >= 2.3263 over plant opener | wheel null, plant opener | X null (at least 0.9): 12 of 40 satisfy it  -> FAIL
+  plant ligature z rank < 2.3263 over plant ligature | wheel null, plant ligature | X null (at least 0.9): 40 of 40 satisfy it  -> pass
+  plant canon z rank < 2.3263 over plant canon | wheel null, plant canon | X null (at least 0.9): 40 of 40 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant opener | X null', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z rank >= 2.3263 per unit)
+  four pages | wheel null value +0.6911  power 0.17, effect seen at power 0.1342 = 1.14 of the reference  -> weak (power 0.17 under 0.8)
+  four pages | X null  value -0.1698  power 0.18, effect seen at power 0.1307 = 1.11 of the reference  -> weak (power 0.18 under 0.8)
+  VERDICT: control failed (checks failed: plant opener; the units' words are not a verdict)
+  rule sha256 8eb3bdb6c5541c3c1cb55e2b89a30f4110f3b66ad2eef8eb5db47004d237bee2, registered 2026-11-01T03:35:51Z; 202 rows, 32 s
+
+##############################################################################################################
+TEXT book, ring 2 output (output rings 1, 2, 3, 4)
+wheel: 185 items, 103 runs of 2-4 letters with a gallows; item order shuffled in 50 draws changes them in 0
+book, ring 2 output: 2017 bench tokens
+CONTROL box.control 0.1: bench_ligature
+registered 2026-11-01T03:36:25Z before any measurement; rule sha256 100eeaa7ae60244fc42ed9217dad60424870357861167048344bb3b419011855
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "a55690e6cdf0afa56587768ce7c12c1c09cc1ea141eb6e03a7fcf6546ea43bbb",
+ "name": "bench_ligature",
+ "plant": null,
+ "rule": {
+  "changes": "1 Nov 2026, two power probes on plants only (no manuscript row measured): (a) the wheel null on J itself had a\nceiling (planted ligature z 2.4 to 3.6, the level of J swings with every dealt wheel), so the wheel null takes the\nexcess E over a deal of the gallows; (b) on E the planted ligature still gave z 2 to 3.3 but lay above all 400\ndealt wheels (p 0.002), so the verdict takes the rank (p <= 0.01, z rank) for both nulls instead of z >= 3.",
+  "checks": [
+   {
+    "candidates": [
+     "plant ligature | wheel null",
+     "plant ligature | X null"
+    ],
+    "condition": "z rank >= 2.3263",
+    "name": "plant ligature",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "plant opener | wheel null",
+     "plant opener | X null"
+    ],
+    "condition": "z rank < 2.3263",
+    "name": "plant opener",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "plant canon | wheel null",
+     "plant canon | X null"
+    ],
+    "condition": "z rank < 2.3263",
+    "name": "plant canon",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "z rank >= 2.3263",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant ligature | X null",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "(2) ligature: the planted ligature texts are seen (p <= 0.01) against both nulls in >= 90 % of\n    them, the planted opener and canon in <= 10 %. On the manuscript the ligature holds when J2 is seen against\n    both nulls: the benches run on into the letters that stand around X e e / X ch in okees okeey okeeod lkeeol\n    oteeody tchor pchchy soefchees ofchey more than dealt gallows and dealt wheels allow.\n(1) opener: the planted opener texts seen against both nulls, the ligature and canon plants not. The probe found\n    the planted opener not seen against the wheel null even at ten times the four pages (p 0.02 to 0.12): a\n    gallows on any dealt wheel runs on into the common letters too. So the opener's control is expected to fail:\n    then (1) is undecided by this test (the shuffled wheel cannot tell it from chance), not false. Against the X\n    null alone the planted opener is seen from the size of the book.\n(0) canon: neither J2 nor J1x seen.\nNeither explanation can be seen where its scribe takes no more than the bench (ligature bare, opener lone X).\nFour pages: 53 benches; the planted ligature is seen at that size in the probe; the book is the second run.\nRing 2 has single glyphs only, so the runs of 2 to 4 letters J reads never stand on it: the manuscript's values\nand its X null must not change between ring 2 output and input; plants and the wheel null may move a little.\nExpectation of the agent (not part of the rule): J2 seen against the X null on the book (cth before o, ckh before\ny as in tchor, oteeody, okeey), the wheel null open.",
+  "show": [
+   "J2",
+   "E2",
+   "null mean",
+   "null sd",
+   "excess",
+   "z",
+   "p",
+   "tokens"
+  ]
+ },
+ "script": "bench_ligature_opener.py",
+ "script sha256": "ef83164889b8e566e660bc4d8237377f0066896bb19e51ac31db652cea830534",
+ "seed": 1101,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "d55d2fc240ae12d4bcfe283ae06b89e0f0574ba2df911d470bc21c5bf51665ea"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  (2) ligature: the planted ligature texts are seen (p <= 0.01) against both nulls in >= 90 % of
+      them, the planted opener and canon in <= 10 %. On the manuscript the ligature holds when J2 is seen against
+      both nulls: the benches run on into the letters that stand around X e e / X ch in okees okeey okeeod lkeeol
+      oteeody tchor pchchy soefchees ofchey more than dealt gallows and dealt wheels allow.
+  (1) opener: the planted opener texts seen against both nulls, the ligature and canon plants not. The probe found
+      the planted opener not seen against the wheel null even at ten times the four pages (p 0.02 to 0.12): a
+      gallows on any dealt wheel runs on into the common letters too. So the opener's control is expected to fail:
+      then (1) is undecided by this test (the shuffled wheel cannot tell it from chance), not false. Against the X
+      null alone the planted opener is seen from the size of the book.
+  (0) canon: neither J2 nor J1x seen.
+  Neither explanation can be seen where its scribe takes no more than the bench (ligature bare, opener lone X).
+  Four pages: 53 benches; the planted ligature is seen at that size in the probe; the book is the second run.
+  Ring 2 has single glyphs only, so the runs of 2 to 4 letters J reads never stand on it: the manuscript's values
+  and its X null must not change between ring 2 output and input; plants and the wheel null may move a little.
+  Expectation of the agent (not part of the rule): J2 seen against the X null on the book (cth before o, ckh before
+  y as in tchor, oteeody, okeey), the wheel null open.
+changes of the tool after an earlier look (known before this run):
+  1 Nov 2026, two power probes on plants only (no manuscript row measured): (a) the wheel null on J itself had a
+  ceiling (planted ligature z 2.4 to 3.6, the level of J swings with every dealt wheel), so the wheel null takes the
+  excess E over a deal of the gallows; (b) on E the planted ligature still gave z 2 to 3.3 but lay above all 400
+  dealt wheels (p 0.002), so the verdict takes the rank (p <= 0.01, z rank) for both nulls instead of z >= 3.
+
+==============================================================================================================
+CONTROL TABLE (bench_ligature): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                         J2                         E2                  null mean                    null sd                     excess                          z                          p                     tokens
+  plant ligature | wheel null      6     0.8733 [0.8663 0.8798]     0.1978 [0.1905 0.2066]     0.0373 [0.0361 0.0385]     0.0809 [0.0774 0.0855]     0.1613 [0.1531 0.1689]        2.002 [1.912 2.084]     0.0299 [0.0249 0.0348]           1936 [1930 1960]
+  plant ligature | X null          6     0.8733 [0.8663 0.8798]     0.1978 [0.1905 0.2066]     0.6743 [0.6679 0.6781]     0.0056 [0.0050 0.0059]     0.1977 [0.1908 0.2068]     36.021 [34.563 39.611]     0.0050 [0.0050 0.0050]           1936 [1930 1960]
+  plant opener | wheel null        6     0.2205 [0.2106 0.2343]   -0.0032 [-0.0122 0.0068]     0.0190 [0.0178 0.0200]     0.0305 [0.0257 0.0334]  -0.0220 [-0.0310 -0.0132]   -0.8114 [-1.009 -0.3950]     0.7786 [0.6766 0.8308]           1935 [1929 1948]
+  plant opener | X null            6     0.2205 [0.2106 0.2343]   -0.0032 [-0.0122 0.0068]     0.2247 [0.2216 0.2369]     0.0053 [0.0050 0.0061]   -0.0034 [-0.0125 0.0070]     -0.6520 [-2.173 1.396]     0.7587 [0.0796 0.9851]           1935 [1929 1948]
+  plant canon | wheel null         6     0.2404 [0.2362 0.2558]     0.0083 [0.0002 0.0145]     0.0105 [0.0086 0.0121]     0.0080 [0.0074 0.0099]   -0.0028 [-0.0092 0.0040]    -0.3519 [-1.238 0.5401]     0.6443 [0.2985 0.9154]           1928 [1918 1944]
+  plant canon | X null             6     0.2404 [0.2362 0.2558]     0.0083 [0.0002 0.0145]     0.2388 [0.2282 0.2461]     0.0049 [0.0045 0.0055]     0.0079 [0.0002 0.0145]       1.544 [0.0318 2.987]     0.0572 [0.0050 0.5224]           1928 [1918 1944]
+  plant ligature bare | wheel null     6     0.2429 [0.2365 0.2505]     0.0044 [0.0012 0.0157]     0.0115 [0.0101 0.0126]     0.0083 [0.0078 0.0091]   -0.0062 [-0.0097 0.0036]    -0.7331 [-1.234 0.3965]     0.7388 [0.3831 0.8756]           1934 [1928 1939]
+  plant ligature bare | X null     6     0.2429 [0.2365 0.2505]     0.0044 [0.0012 0.0157]     0.2369 [0.2285 0.2436]     0.0050 [0.0047 0.0051]     0.0040 [0.0011 0.0155]      0.8082 [0.2205 3.068]     0.2488 [0.0050 0.4627]           1934 [1928 1939]
+  plant opener lone X | wheel null     6     0.2440 [0.2194 0.2641]    0.0023 [-0.0095 0.0143]     0.0108 [0.0088 0.0137]     0.0088 [0.0066 0.0106]   -0.0079 [-0.0183 0.0028]    -0.9431 [-1.987 0.3507]     0.8134 [0.3980 0.9900]           1939 [1923 1947]
+  plant opener lone X | X null     6     0.2440 [0.2194 0.2641]    0.0023 [-0.0095 0.0143]     0.2410 [0.2290 0.2496]     0.0050 [0.0048 0.0051]    0.0022 [-0.0095 0.0145]      0.4332 [-1.918 2.833]     0.3433 [0.0100 0.9851]           1939 [1923 1947]
+  book | wheel null                1                     0.4829                     0.0230                     0.0041                     0.0312                     0.0188                     0.6034                     0.2847                       2017
+  book | X null                    1                     0.4829                     0.0230                     0.4597                     0.0061                     0.0232                      3.822                     0.0010                       2017
+
+CHECKS (fixed in the registration)
+  plant ligature z rank >= 2.3263 over plant ligature | wheel null, plant ligature | X null (at least 0.9): 6 of 12 satisfy it  -> FAIL
+  plant opener z rank < 2.3263 over plant opener | wheel null, plant opener | X null (at least 0.9): 12 of 12 satisfy it  -> pass
+  plant canon z rank < 2.3263 over plant canon | wheel null, plant canon | X null (at least 0.9): 11 of 12 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant ligature | X null', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z rank >= 2.3263 per unit)
+  book | wheel null    value +0.5689  power 0.80, effect seen at power 0.09873 = 0.50 of the reference  -> no (not z rank >= 2.3263, power 0.80)
+  book | X null        value +3.091  power 1.00, effect seen at power 0.01925 = 0.10 of the reference  -> holds (z rank >= 2.3263)
+  VERDICT: control failed (checks failed: plant ligature; the units' words are not a verdict)
+  rule sha256 100eeaa7ae60244fc42ed9217dad60424870357861167048344bb3b419011855, registered 2026-11-01T03:36:25Z; 62 rows, 122 s
+book, ring 2 output: 2017 bench tokens
+CONTROL box.control 0.1: bench_opener
+registered 2026-11-01T03:38:26Z before any measurement; rule sha256 8eb3bdb6c5541c3c1cb55e2b89a30f4110f3b66ad2eef8eb5db47004d237bee2
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "a55690e6cdf0afa56587768ce7c12c1c09cc1ea141eb6e03a7fcf6546ea43bbb",
+ "name": "bench_opener",
+ "plant": null,
+ "rule": {
+  "changes": "1 Nov 2026, two power probes on plants only (no manuscript row measured): (a) the wheel null on J itself had a\nceiling (planted ligature z 2.4 to 3.6, the level of J swings with every dealt wheel), so the wheel null takes the\nexcess E over a deal of the gallows; (b) on E the planted ligature still gave z 2 to 3.3 but lay above all 400\ndealt wheels (p 0.002), so the verdict takes the rank (p <= 0.01, z rank) for both nulls instead of z >= 3.",
+  "checks": [
+   {
+    "candidates": [
+     "plant opener | wheel null",
+     "plant opener | X null"
+    ],
+    "condition": "z rank >= 2.3263",
+    "name": "plant opener",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "plant ligature | wheel null",
+     "plant ligature | X null"
+    ],
+    "condition": "z rank < 2.3263",
+    "name": "plant ligature",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "plant canon | wheel null",
+     "plant canon | X null"
+    ],
+    "condition": "z rank < 2.3263",
+    "name": "plant canon",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "z rank >= 2.3263",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant opener | X null",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "(2) ligature: the planted ligature texts are seen (p <= 0.01) against both nulls in >= 90 % of\n    them, the planted opener and canon in <= 10 %. On the manuscript the ligature holds when J2 is seen against\n    both nulls: the benches run on into the letters that stand around X e e / X ch in okees okeey okeeod lkeeol\n    oteeody tchor pchchy soefchees ofchey more than dealt gallows and dealt wheels allow.\n(1) opener: the planted opener texts seen against both nulls, the ligature and canon plants not. The probe found\n    the planted opener not seen against the wheel null even at ten times the four pages (p 0.02 to 0.12): a\n    gallows on any dealt wheel runs on into the common letters too. So the opener's control is expected to fail:\n    then (1) is undecided by this test (the shuffled wheel cannot tell it from chance), not false. Against the X\n    null alone the planted opener is seen from the size of the book.\n(0) canon: neither J2 nor J1x seen.\nNeither explanation can be seen where its scribe takes no more than the bench (ligature bare, opener lone X).\nFour pages: 53 benches; the planted ligature is seen at that size in the probe; the book is the second run.\nRing 2 has single glyphs only, so the runs of 2 to 4 letters J reads never stand on it: the manuscript's values\nand its X null must not change between ring 2 output and input; plants and the wheel null may move a little.\nExpectation of the agent (not part of the rule): J2 seen against the X null on the book (cth before o, ckh before\ny as in tchor, oteeody, okeey), the wheel null open.",
+  "show": [
+   "J1x",
+   "E1x",
+   "null mean",
+   "null sd",
+   "excess",
+   "z",
+   "p",
+   "tokens"
+  ]
+ },
+ "script": "bench_ligature_opener.py",
+ "script sha256": "ef83164889b8e566e660bc4d8237377f0066896bb19e51ac31db652cea830534",
+ "seed": 1101,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "d55d2fc240ae12d4bcfe283ae06b89e0f0574ba2df911d470bc21c5bf51665ea"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  (2) ligature: the planted ligature texts are seen (p <= 0.01) against both nulls in >= 90 % of
+      them, the planted opener and canon in <= 10 %. On the manuscript the ligature holds when J2 is seen against
+      both nulls: the benches run on into the letters that stand around X e e / X ch in okees okeey okeeod lkeeol
+      oteeody tchor pchchy soefchees ofchey more than dealt gallows and dealt wheels allow.
+  (1) opener: the planted opener texts seen against both nulls, the ligature and canon plants not. The probe found
+      the planted opener not seen against the wheel null even at ten times the four pages (p 0.02 to 0.12): a
+      gallows on any dealt wheel runs on into the common letters too. So the opener's control is expected to fail:
+      then (1) is undecided by this test (the shuffled wheel cannot tell it from chance), not false. Against the X
+      null alone the planted opener is seen from the size of the book.
+  (0) canon: neither J2 nor J1x seen.
+  Neither explanation can be seen where its scribe takes no more than the bench (ligature bare, opener lone X).
+  Four pages: 53 benches; the planted ligature is seen at that size in the probe; the book is the second run.
+  Ring 2 has single glyphs only, so the runs of 2 to 4 letters J reads never stand on it: the manuscript's values
+  and its X null must not change between ring 2 output and input; plants and the wheel null may move a little.
+  Expectation of the agent (not part of the rule): J2 seen against the X null on the book (cth before o, ckh before
+  y as in tchor, oteeody, okeey), the wheel null open.
+changes of the tool after an earlier look (known before this run):
+  1 Nov 2026, two power probes on plants only (no manuscript row measured): (a) the wheel null on J itself had a
+  ceiling (planted ligature z 2.4 to 3.6, the level of J swings with every dealt wheel), so the wheel null takes the
+  excess E over a deal of the gallows; (b) on E the planted ligature still gave z 2 to 3.3 but lay above all 400
+  dealt wheels (p 0.002), so the verdict takes the rank (p <= 0.01, z rank) for both nulls instead of z >= 3.
+
+==============================================================================================================
+CONTROL TABLE (bench_opener): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                        J1x                        E1x                  null mean                    null sd                     excess                          z                          p                     tokens
+  plant ligature | wheel null      6     0.0261 [0.0221 0.0296]  -0.1122 [-0.1164 -0.1100]     0.0496 [0.0464 0.0522]     0.0820 [0.0764 0.0893]  -0.1618 [-0.1686 -0.1564]     -1.989 [-2.062 -1.888]      0.9950 [0.9851 1.000]           1936 [1930 1960]
+  plant ligature | X null          6     0.0261 [0.0221 0.0296]  -0.1122 [-0.1164 -0.1100]     0.1389 [0.1337 0.1456]     0.0051 [0.0044 0.0053]  -0.1120 [-0.1162 -0.1098]  -22.016 [-25.288 -20.640]        1.000 [1.000 1.000]           1936 [1930 1960]
+  plant opener | wheel null        6     0.5240 [0.5126 0.5345]     0.0753 [0.0699 0.0818]     0.0334 [0.0303 0.0347]     0.0369 [0.0307 0.0396]     0.0417 [0.0376 0.0508]       1.214 [0.9496 1.317]     0.1294 [0.1095 0.1791]           1935 [1929 1948]
+  plant opener | X null            6     0.5240 [0.5126 0.5345]     0.0753 [0.0699 0.0818]     0.4492 [0.4348 0.4525]     0.0054 [0.0051 0.0056]     0.0759 [0.0696 0.0820]     14.526 [12.588 15.962]     0.0050 [0.0050 0.0050]           1935 [1929 1948]
+  plant canon | wheel null         6     0.1329 [0.1257 0.1396]   -0.0023 [-0.0053 0.0013]   -0.0004 [-0.0018 0.0024]     0.0061 [0.0053 0.0078]   -0.0023 [-0.0042 0.0020]   -0.3634 [-0.8012 0.2711]     0.6493 [0.3881 0.7811]           1928 [1918 1944]
+  plant canon | X null             6     0.1329 [0.1257 0.1396]   -0.0023 [-0.0053 0.0013]     0.1351 [0.1288 0.1392]     0.0039 [0.0035 0.0040]   -0.0024 [-0.0052 0.0011]    -0.6175 [-1.420 0.3212]     0.7662 [0.3881 0.9303]           1928 [1918 1944]
+  plant ligature bare | wheel null     6     0.1321 [0.1317 0.1447]    0.0000 [-0.0030 0.0040]    0.0003 [-0.0008 0.0018]     0.0064 [0.0049 0.0077]   -0.0002 [-0.0031 0.0035]   -0.0182 [-0.3997 0.5889]     0.5075 [0.2587 0.6716]           1934 [1928 1939]
+  plant ligature bare | X null     6     0.1321 [0.1317 0.1447]    0.0000 [-0.0030 0.0040]     0.1340 [0.1288 0.1438]     0.0037 [0.0035 0.0041]   -0.0002 [-0.0027 0.0042]    -0.0242 [-0.7050 1.127]     0.5348 [0.1244 0.7811]           1934 [1928 1939]
+  plant opener lone X | wheel null     6     0.1402 [0.1253 0.1445]    0.0015 [-0.0008 0.0134]    0.0002 [-0.0033 0.0020]     0.0058 [0.0047 0.0096]    0.0022 [-0.0017 0.0140]     0.3893 [-0.3644 1.457]     0.3632 [0.0796 0.6368]           1939 [1923 1947]
+  plant opener lone X | X null     6     0.1402 [0.1253 0.1445]    0.0015 [-0.0008 0.0134]     0.1351 [0.1255 0.1435]     0.0038 [0.0034 0.0040]    0.0013 [-0.0009 0.0131]     0.3634 [-0.2116 3.596]     0.4005 [0.0050 0.5771]           1939 [1923 1947]
+  book | wheel null                1                     0.4769                    -0.0217                    -0.0043                     0.0304                    -0.0173                    -0.5697                     0.7073                       2017
+  book | X null                    1                     0.4769                    -0.0217                     0.4988                     0.0062                    -0.0218                     -3.514                     0.9990                       2017
+
+CHECKS (fixed in the registration)
+  plant opener z rank >= 2.3263 over plant opener | wheel null, plant opener | X null (at least 0.9): 6 of 12 satisfy it  -> FAIL
+  plant ligature z rank < 2.3263 over plant ligature | wheel null, plant ligature | X null (at least 0.9): 12 of 12 satisfy it  -> pass
+  plant canon z rank < 2.3263 over plant canon | wheel null, plant canon | X null (at least 0.9): 12 of 12 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant opener | X null', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z rank >= 2.3263 per unit)
+  book | wheel null    value -0.5455  power 0.14, effect seen at power 0.09644 = 1.27 of the reference  -> weak (power 0.14 under 0.8)
+  book | X null        value -3.091  power 1.00, effect seen at power 0.0197 = 0.26 of the reference  -> no (not z rank >= 2.3263, power 1.00)
+  VERDICT: control failed (checks failed: plant opener; the units' words are not a verdict)
+  rule sha256 8eb3bdb6c5541c3c1cb55e2b89a30f4110f3b66ad2eef8eb5db47004d237bee2, registered 2026-11-01T03:38:26Z; 62 rows, 122 s
+
+##############################################################################################################
+TEXT book, ring 2 input (output rings 1, 3, 4)
+wheel: 117 items, 103 runs of 2-4 letters with a gallows; item order shuffled in 50 draws changes them in 0
+book, ring 2 input: 2017 bench tokens
+CONTROL box.control 0.1: bench_ligature
+registered 2026-11-01T03:40:29Z before any measurement; rule sha256 100eeaa7ae60244fc42ed9217dad60424870357861167048344bb3b419011855
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "a55690e6cdf0afa56587768ce7c12c1c09cc1ea141eb6e03a7fcf6546ea43bbb",
+ "name": "bench_ligature",
+ "plant": null,
+ "rule": {
+  "changes": "1 Nov 2026, two power probes on plants only (no manuscript row measured): (a) the wheel null on J itself had a\nceiling (planted ligature z 2.4 to 3.6, the level of J swings with every dealt wheel), so the wheel null takes the\nexcess E over a deal of the gallows; (b) on E the planted ligature still gave z 2 to 3.3 but lay above all 400\ndealt wheels (p 0.002), so the verdict takes the rank (p <= 0.01, z rank) for both nulls instead of z >= 3.",
+  "checks": [
+   {
+    "candidates": [
+     "plant ligature | wheel null",
+     "plant ligature | X null"
+    ],
+    "condition": "z rank >= 2.3263",
+    "name": "plant ligature",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "plant opener | wheel null",
+     "plant opener | X null"
+    ],
+    "condition": "z rank < 2.3263",
+    "name": "plant opener",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "plant canon | wheel null",
+     "plant canon | X null"
+    ],
+    "condition": "z rank < 2.3263",
+    "name": "plant canon",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "z rank >= 2.3263",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant ligature | X null",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "(2) ligature: the planted ligature texts are seen (p <= 0.01) against both nulls in >= 90 % of\n    them, the planted opener and canon in <= 10 %. On the manuscript the ligature holds when J2 is seen against\n    both nulls: the benches run on into the letters that stand around X e e / X ch in okees okeey okeeod lkeeol\n    oteeody tchor pchchy soefchees ofchey more than dealt gallows and dealt wheels allow.\n(1) opener: the planted opener texts seen against both nulls, the ligature and canon plants not. The probe found\n    the planted opener not seen against the wheel null even at ten times the four pages (p 0.02 to 0.12): a\n    gallows on any dealt wheel runs on into the common letters too. So the opener's control is expected to fail:\n    then (1) is undecided by this test (the shuffled wheel cannot tell it from chance), not false. Against the X\n    null alone the planted opener is seen from the size of the book.\n(0) canon: neither J2 nor J1x seen.\nNeither explanation can be seen where its scribe takes no more than the bench (ligature bare, opener lone X).\nFour pages: 53 benches; the planted ligature is seen at that size in the probe; the book is the second run.\nRing 2 has single glyphs only, so the runs of 2 to 4 letters J reads never stand on it: the manuscript's values\nand its X null must not change between ring 2 output and input; plants and the wheel null may move a little.\nExpectation of the agent (not part of the rule): J2 seen against the X null on the book (cth before o, ckh before\ny as in tchor, oteeody, okeey), the wheel null open.",
+  "show": [
+   "J2",
+   "E2",
+   "null mean",
+   "null sd",
+   "excess",
+   "z",
+   "p",
+   "tokens"
+  ]
+ },
+ "script": "bench_ligature_opener.py",
+ "script sha256": "ef83164889b8e566e660bc4d8237377f0066896bb19e51ac31db652cea830534",
+ "seed": 1101,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "d55d2fc240ae12d4bcfe283ae06b89e0f0574ba2df911d470bc21c5bf51665ea"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  (2) ligature: the planted ligature texts are seen (p <= 0.01) against both nulls in >= 90 % of
+      them, the planted opener and canon in <= 10 %. On the manuscript the ligature holds when J2 is seen against
+      both nulls: the benches run on into the letters that stand around X e e / X ch in okees okeey okeeod lkeeol
+      oteeody tchor pchchy soefchees ofchey more than dealt gallows and dealt wheels allow.
+  (1) opener: the planted opener texts seen against both nulls, the ligature and canon plants not. The probe found
+      the planted opener not seen against the wheel null even at ten times the four pages (p 0.02 to 0.12): a
+      gallows on any dealt wheel runs on into the common letters too. So the opener's control is expected to fail:
+      then (1) is undecided by this test (the shuffled wheel cannot tell it from chance), not false. Against the X
+      null alone the planted opener is seen from the size of the book.
+  (0) canon: neither J2 nor J1x seen.
+  Neither explanation can be seen where its scribe takes no more than the bench (ligature bare, opener lone X).
+  Four pages: 53 benches; the planted ligature is seen at that size in the probe; the book is the second run.
+  Ring 2 has single glyphs only, so the runs of 2 to 4 letters J reads never stand on it: the manuscript's values
+  and its X null must not change between ring 2 output and input; plants and the wheel null may move a little.
+  Expectation of the agent (not part of the rule): J2 seen against the X null on the book (cth before o, ckh before
+  y as in tchor, oteeody, okeey), the wheel null open.
+changes of the tool after an earlier look (known before this run):
+  1 Nov 2026, two power probes on plants only (no manuscript row measured): (a) the wheel null on J itself had a
+  ceiling (planted ligature z 2.4 to 3.6, the level of J swings with every dealt wheel), so the wheel null takes the
+  excess E over a deal of the gallows; (b) on E the planted ligature still gave z 2 to 3.3 but lay above all 400
+  dealt wheels (p 0.002), so the verdict takes the rank (p <= 0.01, z rank) for both nulls instead of z >= 3.
+
+==============================================================================================================
+CONTROL TABLE (bench_ligature): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                         J2                         E2                  null mean                    null sd                     excess                          z                          p                     tokens
+  plant ligature | wheel null      6     0.8875 [0.8797 0.8957]     0.2004 [0.1994 0.2035]     0.0271 [0.0251 0.0285]     0.0835 [0.0796 0.0865]     0.1743 [0.1710 0.1764]        2.072 [2.028 2.170]     0.0224 [0.0199 0.0299]           1934 [1918 1954]
+  plant ligature | X null          6     0.8875 [0.8797 0.8957]     0.2004 [0.1994 0.2035]     0.6869 [0.6775 0.6920]     0.0054 [0.0051 0.0058]     0.2006 [0.1995 0.2037]     37.441 [35.160 39.157]     0.0050 [0.0050 0.0050]           1934 [1918 1954]
+  plant opener | wheel null        6     0.2597 [0.2413 0.2771]     0.0114 [0.0035 0.0238]     0.0177 [0.0175 0.0195]     0.0357 [0.0332 0.0402]   -0.0063 [-0.0139 0.0058]   -0.1725 [-0.3756 0.1667]     0.5647 [0.4577 0.6468]           1930 [1919 1938]
+  plant opener | X null            6     0.2597 [0.2413 0.2771]     0.0114 [0.0035 0.0238]     0.2502 [0.2297 0.2612]     0.0060 [0.0059 0.0062]     0.0112 [0.0038 0.0236]       1.826 [0.6429 3.986]     0.0697 [0.0050 0.2786]           1930 [1919 1938]
+  plant canon | wheel null         6     0.3041 [0.2896 0.3178]    0.0059 [-0.0022 0.0139]     0.0136 [0.0108 0.0158]     0.0097 [0.0079 0.0107]  -0.0063 [-0.0180 -0.0006]   -0.6854 [-1.900 -0.0567]     0.7438 [0.5025 0.9701]           1934 [1930 1944]
+  plant canon | X null             6     0.3041 [0.2896 0.3178]    0.0059 [-0.0022 0.0139]     0.3011 [0.2859 0.3042]     0.0051 [0.0044 0.0056]    0.0057 [-0.0017 0.0136]      1.144 [-0.3883 2.413]     0.1692 [0.0149 0.6766]           1934 [1930 1944]
+  plant ligature bare | wheel null     6     0.2991 [0.2659 0.3139]    0.0066 [-0.0087 0.0131]     0.0123 [0.0099 0.0140]     0.0080 [0.0073 0.0094]   -0.0052 [-0.0206 0.0013]    -0.7037 [-2.777 0.1517]      0.7463 [0.4428 1.000]           1933 [1922 1947]
+  plant ligature bare | X null     6     0.2991 [0.2659 0.3139]    0.0066 [-0.0087 0.0131]     0.2885 [0.2748 0.3027]     0.0054 [0.0052 0.0055]    0.0071 [-0.0088 0.0137]       1.340 [-1.604 2.481]     0.1965 [0.0050 0.9502]           1933 [1922 1947]
+  plant opener lone X | wheel null     6     0.3039 [0.3012 0.3079]     0.0058 [0.0017 0.0099]     0.0132 [0.0095 0.0144]     0.0092 [0.0074 0.0099]  -0.0064 [-0.0092 -0.0028]   -0.7550 [-1.029 -0.2845]     0.7512 [0.6070 0.8458]           1938 [1916 1952]
+  plant opener lone X | X null     6     0.3039 [0.3012 0.3079]     0.0058 [0.0017 0.0099]     0.2983 [0.2915 0.3027]     0.0052 [0.0050 0.0054]     0.0060 [0.0019 0.0103]       1.163 [0.3678 1.918]     0.1418 [0.0149 0.4129]           1938 [1916 1952]
+  book | wheel null                1                     0.4829                     0.0230                     0.0051                     0.0309                     0.0179                     0.5781                     0.2747                       2017
+  book | X null                    1                     0.4829                     0.0230                     0.4597                     0.0061                     0.0232                      3.822                     0.0010                       2017
+
+CHECKS (fixed in the registration)
+  plant ligature z rank >= 2.3263 over plant ligature | wheel null, plant ligature | X null (at least 0.9): 6 of 12 satisfy it  -> FAIL
+  plant opener z rank < 2.3263 over plant opener | wheel null, plant opener | X null (at least 0.9): 9 of 12 satisfy it  -> FAIL
+  plant canon z rank < 2.3263 over plant canon | wheel null, plant canon | X null (at least 0.9): 12 of 12 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant ligature | X null', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z rank >= 2.3263 per unit)
+  book | wheel null    value +0.5986  power 0.82, effect seen at power 0.09786 = 0.49 of the reference  -> no (not z rank >= 2.3263, power 0.82)
+  book | X null        value +3.091  power 1.00, effect seen at power 0.01925 = 0.10 of the reference  -> holds (z rank >= 2.3263)
+  VERDICT: control failed (checks failed: plant ligature, plant opener; the units' words are not a verdict)
+  rule sha256 100eeaa7ae60244fc42ed9217dad60424870357861167048344bb3b419011855, registered 2026-11-01T03:40:29Z; 62 rows, 105 s
+book, ring 2 input: 2017 bench tokens
+CONTROL box.control 0.1: bench_opener
+registered 2026-11-01T03:42:14Z before any measurement; rule sha256 8eb3bdb6c5541c3c1cb55e2b89a30f4110f3b66ad2eef8eb5db47004d237bee2
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "a55690e6cdf0afa56587768ce7c12c1c09cc1ea141eb6e03a7fcf6546ea43bbb",
+ "name": "bench_opener",
+ "plant": null,
+ "rule": {
+  "changes": "1 Nov 2026, two power probes on plants only (no manuscript row measured): (a) the wheel null on J itself had a\nceiling (planted ligature z 2.4 to 3.6, the level of J swings with every dealt wheel), so the wheel null takes the\nexcess E over a deal of the gallows; (b) on E the planted ligature still gave z 2 to 3.3 but lay above all 400\ndealt wheels (p 0.002), so the verdict takes the rank (p <= 0.01, z rank) for both nulls instead of z >= 3.",
+  "checks": [
+   {
+    "candidates": [
+     "plant opener | wheel null",
+     "plant opener | X null"
+    ],
+    "condition": "z rank >= 2.3263",
+    "name": "plant opener",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "plant ligature | wheel null",
+     "plant ligature | X null"
+    ],
+    "condition": "z rank < 2.3263",
+    "name": "plant ligature",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "plant canon | wheel null",
+     "plant canon | X null"
+    ],
+    "condition": "z rank < 2.3263",
+    "name": "plant canon",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "z rank >= 2.3263",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant opener | X null",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "(2) ligature: the planted ligature texts are seen (p <= 0.01) against both nulls in >= 90 % of\n    them, the planted opener and canon in <= 10 %. On the manuscript the ligature holds when J2 is seen against\n    both nulls: the benches run on into the letters that stand around X e e / X ch in okees okeey okeeod lkeeol\n    oteeody tchor pchchy soefchees ofchey more than dealt gallows and dealt wheels allow.\n(1) opener: the planted opener texts seen against both nulls, the ligature and canon plants not. The probe found\n    the planted opener not seen against the wheel null even at ten times the four pages (p 0.02 to 0.12): a\n    gallows on any dealt wheel runs on into the common letters too. So the opener's control is expected to fail:\n    then (1) is undecided by this test (the shuffled wheel cannot tell it from chance), not false. Against the X\n    null alone the planted opener is seen from the size of the book.\n(0) canon: neither J2 nor J1x seen.\nNeither explanation can be seen where its scribe takes no more than the bench (ligature bare, opener lone X).\nFour pages: 53 benches; the planted ligature is seen at that size in the probe; the book is the second run.\nRing 2 has single glyphs only, so the runs of 2 to 4 letters J reads never stand on it: the manuscript's values\nand its X null must not change between ring 2 output and input; plants and the wheel null may move a little.\nExpectation of the agent (not part of the rule): J2 seen against the X null on the book (cth before o, ckh before\ny as in tchor, oteeody, okeey), the wheel null open.",
+  "show": [
+   "J1x",
+   "E1x",
+   "null mean",
+   "null sd",
+   "excess",
+   "z",
+   "p",
+   "tokens"
+  ]
+ },
+ "script": "bench_ligature_opener.py",
+ "script sha256": "ef83164889b8e566e660bc4d8237377f0066896bb19e51ac31db652cea830534",
+ "seed": 1101,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "d55d2fc240ae12d4bcfe283ae06b89e0f0574ba2df911d470bc21c5bf51665ea"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  (2) ligature: the planted ligature texts are seen (p <= 0.01) against both nulls in >= 90 % of
+      them, the planted opener and canon in <= 10 %. On the manuscript the ligature holds when J2 is seen against
+      both nulls: the benches run on into the letters that stand around X e e / X ch in okees okeey okeeod lkeeol
+      oteeody tchor pchchy soefchees ofchey more than dealt gallows and dealt wheels allow.
+  (1) opener: the planted opener texts seen against both nulls, the ligature and canon plants not. The probe found
+      the planted opener not seen against the wheel null even at ten times the four pages (p 0.02 to 0.12): a
+      gallows on any dealt wheel runs on into the common letters too. So the opener's control is expected to fail:
+      then (1) is undecided by this test (the shuffled wheel cannot tell it from chance), not false. Against the X
+      null alone the planted opener is seen from the size of the book.
+  (0) canon: neither J2 nor J1x seen.
+  Neither explanation can be seen where its scribe takes no more than the bench (ligature bare, opener lone X).
+  Four pages: 53 benches; the planted ligature is seen at that size in the probe; the book is the second run.
+  Ring 2 has single glyphs only, so the runs of 2 to 4 letters J reads never stand on it: the manuscript's values
+  and its X null must not change between ring 2 output and input; plants and the wheel null may move a little.
+  Expectation of the agent (not part of the rule): J2 seen against the X null on the book (cth before o, ckh before
+  y as in tchor, oteeody, okeey), the wheel null open.
+changes of the tool after an earlier look (known before this run):
+  1 Nov 2026, two power probes on plants only (no manuscript row measured): (a) the wheel null on J itself had a
+  ceiling (planted ligature z 2.4 to 3.6, the level of J swings with every dealt wheel), so the wheel null takes the
+  excess E over a deal of the gallows; (b) on E the planted ligature still gave z 2 to 3.3 but lay above all 400
+  dealt wheels (p 0.002), so the verdict takes the rank (p <= 0.01, z rank) for both nulls instead of z >= 3.
+
+==============================================================================================================
+CONTROL TABLE (bench_opener): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                        J1x                        E1x                  null mean                    null sd                     excess                          z                          p                     tokens
+  plant ligature | wheel null      6     0.0356 [0.0264 0.0418]  -0.1116 [-0.1173 -0.1100]     0.0524 [0.0510 0.0550]     0.0764 [0.0728 0.0803]  -0.1649 [-0.1708 -0.1613]     -2.150 [-2.216 -2.105]     0.9950 [0.9950 0.9950]           1934 [1918 1954]
+  plant ligature | X null          6     0.0356 [0.0264 0.0418]  -0.1116 [-0.1173 -0.1100]     0.1509 [0.1373 0.1535]     0.0052 [0.0048 0.0055]  -0.1112 [-0.1170 -0.1095]  -21.610 [-22.989 -20.026]        1.000 [1.000 1.000]           1934 [1918 1954]
+  plant opener | wheel null        6     0.6518 [0.6409 0.6653]     0.0956 [0.0824 0.0994]     0.0490 [0.0459 0.0569]     0.0399 [0.0384 0.0444]     0.0455 [0.0276 0.0505]       1.096 [0.7139 1.294]     0.1269 [0.1045 0.2239]           1930 [1919 1938]
+  plant opener | X null            6     0.6518 [0.6409 0.6653]     0.0956 [0.0824 0.0994]     0.5571 [0.5432 0.5708]     0.0060 [0.0053 0.0063]     0.0955 [0.0833 0.1002]     15.703 [15.011 16.865]     0.0050 [0.0050 0.0050]           1930 [1919 1938]
+  plant canon | wheel null         6     0.1626 [0.1537 0.1751]   -0.0010 [-0.0035 0.0021]    0.0001 [-0.0033 0.0019]     0.0066 [0.0041 0.0095]   -0.0019 [-0.0034 0.0040]   -0.3130 [-0.5152 0.6015]     0.6493 [0.3035 0.7363]           1934 [1930 1944]
+  plant canon | X null             6     0.1626 [0.1537 0.1751]   -0.0010 [-0.0035 0.0021]     0.1634 [0.1541 0.1778]     0.0040 [0.0037 0.0043]   -0.0009 [-0.0033 0.0018]   -0.2296 [-0.8398 0.4615]     0.5920 [0.3682 0.8308]           1934 [1930 1944]
+  plant ligature bare | wheel null     6     0.1648 [0.1588 0.1710]   -0.0016 [-0.0065 0.0013]   -0.0010 [-0.0032 0.0014]     0.0059 [0.0032 0.0076]    0.0005 [-0.0079 0.0022]     0.0745 [-1.242 0.6702]     0.4751 [0.2836 0.8955]           1933 [1922 1947]
+  plant ligature bare | X null     6     0.1648 [0.1588 0.1710]   -0.0016 [-0.0065 0.0013]     0.1682 [0.1577 0.1767]     0.0041 [0.0040 0.0042]   -0.0016 [-0.0060 0.0012]    -0.3840 [-1.522 0.2913]     0.6741 [0.4229 0.9502]           1933 [1922 1947]
+  plant opener lone X | wheel null     6     0.1616 [0.1550 0.1675]   -0.0013 [-0.0047 0.0070]    0.0004 [-0.0040 0.0040]     0.0057 [0.0043 0.0073]    0.0010 [-0.0058 0.0045]    0.1777 [-0.9022 0.6129]     0.4254 [0.2388 0.8159]           1938 [1916 1952]
+  plant opener lone X | X null     6     0.1616 [0.1550 0.1675]   -0.0013 [-0.0047 0.0070]     0.1638 [0.1486 0.1673]     0.0039 [0.0037 0.0044]   -0.0011 [-0.0047 0.0071]     -0.2611 [-1.223 1.736]     0.5920 [0.0348 0.8905]           1938 [1916 1952]
+  book | wheel null                1                     0.4769                    -0.0217                    -0.0057                     0.0292                    -0.0159                    -0.5468                     0.7153                       2017
+  book | X null                    1                     0.4769                    -0.0217                     0.4988                     0.0062                    -0.0218                     -3.514                     0.9990                       2017
+
+CHECKS (fixed in the registration)
+  plant opener z rank >= 2.3263 over plant opener | wheel null, plant opener | X null (at least 0.9): 6 of 12 satisfy it  -> FAIL
+  plant ligature z rank < 2.3263 over plant ligature | wheel null, plant ligature | X null (at least 0.9): 12 of 12 satisfy it  -> pass
+  plant canon z rank < 2.3263 over plant canon | wheel null, plant canon | X null (at least 0.9): 12 of 12 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant opener | X null', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z rank >= 2.3263 per unit)
+  book | wheel null    value -0.5689  power 0.25, effect seen at power 0.09235 = 0.97 of the reference  -> weak (power 0.25 under 0.8)
+  book | X null        value -3.091  power 1.00, effect seen at power 0.0197 = 0.21 of the reference  -> no (not z rank >= 2.3263, power 1.00)
+  VERDICT: control failed (checks failed: plant opener; the units' words are not a verdict)
+  rule sha256 8eb3bdb6c5541c3c1cb55e2b89a30f4110f3b66ad2eef8eb5db47004d237bee2, registered 2026-11-01T03:42:14Z; 62 rows, 105 s
+
+BENCH TOKENS OF THE FOUR PAGES (letters of the wheel alphabet; J on the real wheel, rings 1-4)
+  cph  before -   after o    J2 0 (left 0, right 0)  J1 0  J1x 0
+  cfh  before ch  after e    J2 1 (left 0, right 1)  J1 0  J1x 0
+  ckh  before -   after y    J2 1 (left 0, right 1)  J1 1  J1x 0
+  cth  before ch  after y    J2 0 (left 0, right 0)  J1 1  J1x 1
+  cth  before -   after y    J2 0 (left 0, right 0)  J1 1  J1x 1
+  ckh  before sh  after y    J2 1 (left 0, right 1)  J1 1  J1x 0
+  cth  before -   after o    J2 1 (left 0, right 1)  J1 1  J1x 0
+  ckh  before -   after e    J2 0 (left 0, right 0)  J1 1  J1x 1
+  cth  before ch  after e    J2 0 (left 0, right 0)  J1 1  J1x 1
+  cth  before ch  after o    J2 1 (left 0, right 1)  J1 1  J1x 0
+  ckh  before -   after y    J2 1 (left 0, right 1)  J1 1  J1x 0
+  cph  before o   after o    J2 0 (left 0, right 0)  J1 0  J1x 0
+  ckh  before o   after y    J2 1 (left 1, right 1)  J1 1  J1x 0
+  cth  before o   after e    J2 1 (left 1, right 0)  J1 1  J1x 1
+  ckh  before -   after o    J2 1 (left 0, right 1)  J1 0  J1x 0
+  cth  before o   after a    J2 1 (left 1, right 0)  J1 1  J1x 1
+  ckh  before o   after y    J2 1 (left 1, right 1)  J1 1  J1x 0
+  cth  before ch  after y    J2 0 (left 0, right 0)  J1 1  J1x 1
+  cfh  before o   after y    J2 1 (left 1, right 0)  J1 0  J1x 0
+  cph  before -   after o    J2 0 (left 0, right 0)  J1 0  J1x 0
+  ckh  before o   after y    J2 1 (left 1, right 1)  J1 1  J1x 0
+  cth  before o   after d    J2 1 (left 1, right 0)  J1 0  J1x 0
+  ckh  before ch  after d    J2 0 (left 0, right 0)  J1 0  J1x 0
+  ckh  before ch  after d    J2 0 (left 0, right 0)  J1 0  J1x 0
+  cth  before o   after y    J2 1 (left 1, right 0)  J1 1  J1x 1
+  cph  before -   after e    J2 0 (left 0, right 0)  J1 0  J1x 0
+  cph  before sh  after e    J2 0 (left 0, right 0)  J1 0  J1x 0
+  cth  before ch  after ch   J2 0 (left 0, right 0)  J1 1  J1x 1
+  cph  before e   after e    J2 0 (left 0, right 0)  J1 0  J1x 0
+  cph  before o   after d    J2 0 (left 0, right 0)  J1 0  J1x 0
+  cth  before o   after e    J2 1 (left 1, right 0)  J1 1  J1x 1
+  cth  before ch  after d    J2 0 (left 0, right 0)  J1 0  J1x 0
+  cph  before ch  after d    J2 0 (left 0, right 0)  J1 0  J1x 0
+  cph  before -   after e    J2 0 (left 0, right 0)  J1 0  J1x 0
+  cth  before ch  after y    J2 0 (left 0, right 0)  J1 1  J1x 1
+  cth  before -   after d    J2 0 (left 0, right 0)  J1 0  J1x 0
+  ckh  before ch  after y    J2 1 (left 0, right 1)  J1 1  J1x 0
+  cph  before ch  after e    J2 0 (left 0, right 0)  J1 0  J1x 0
+  cth  before ch  after o    J2 1 (left 0, right 1)  J1 1  J1x 0
+  cph  before o   after e    J2 0 (left 0, right 0)  J1 0  J1x 0
+  cth  before sh  after y    J2 0 (left 0, right 0)  J1 1  J1x 1
+  ckh  before ch  after e    J2 0 (left 0, right 0)  J1 1  J1x 1
+  ckh  before sh  after e    J2 0 (left 0, right 0)  J1 1  J1x 1
+  cfh  before -   after o    J2 0 (left 0, right 0)  J1 1  J1x 1
+  cth  before ch  after e    J2 0 (left 0, right 0)  J1 1  J1x 1
+  cth  before o   after y    J2 1 (left 1, right 0)  J1 1  J1x 1
+  ckh  before ch  after e    J2 0 (left 0, right 0)  J1 1  J1x 1
+  cth  before e   after y    J2 0 (left 0, right 0)  J1 1  J1x 1
+  cth  before o   after e    J2 1 (left 1, right 0)  J1 1  J1x 1
+  cth  before sh  after y    J2 0 (left 0, right 0)  J1 1  J1x 1
+  cph  before -   after e    J2 0 (left 0, right 0)  J1 0  J1x 0
+  cth  before sh  after y    J2 0 (left 0, right 0)  J1 1  J1x 1
+  ckh  before sh  after a    J2 0 (left 0, right 0)  J1 1  J1x 1
+
+BENCH WORDS OF THE FOUR PAGES, CHEAPEST AS THE OPENER AND AS THE LIGATURE (wheel mode, rings 1-4)
+  f49v.2 cphokchol
+    opener            5p 2c  [cpokchol] c + p + ok + cho(r3:21 t[cho]r@184) + l
+    ligature X-first  4p 3c  [pchokchol] pch(r1:29 [pch]chy@148) + ok + cho(r3:21 t[cho]r@184) + l
+  f49v.2 chcfhey
+    opener            4p 2c  [chcfey] ch + c + f + ey
+    ligature X-first  2p 2c  [chfchey] ch + fchey(r3:2 o[fchey]@332)
+  f49v.4 ckhy
+    opener            2p 1c  [cky] c + ky(r4:30 she[ky]@237)
+    ligature X-first  1p 1c  [keey] keey(r1:37 o[keey]@204)
+  f49v.6 chcthy
+    opener            3p 2c  [chcty] ch + c + ty(r1:21 y[ty]@91; r1:28 o[ty]@145; r3:17 che[ty]@136)
+    ligature X-first  3p 2c  [chteey] ch + tee(r4:31 o[tee]ody@251) + y
+  f49v.6 cthy
+    opener            2p 1c  [cty] c + ty(r1:21 y[ty]@91; r1:28 o[ty]@145; r3:17 che[ty]@136)
+    ligature X-first  2p 1c  [teey] tee(r4:31 o[tee]ody@251) + y
+  f49v.20 shckhy
+    opener            3p 1c  [shcky] sh + c + ky(r4:30 she[ky]@237)
+    ligature X-first  2p 1c  [shkeey] sh + keey(r1:37 o[keey]@204)
+  f49v.22 cthol
+    opener            3p 1c  [ctol] c + t + ol(r1:18 of[ol]@64; r3:9 lkee[ol]@41)
+    ligature X-first  2p 1c  [teeol] teeo(r4:31 o[teeo]dy@251) + l
+  f49v.24 ckhey
+    opener            2p 1c  [ckey] c + key(r1:12 o[key]@23)
+    ligature X-first  2p 2c  [keeey] kee + ey
+  f49v.36 chochcthey
+    opener            4p 3c  [chochctey] cho(r3:21 t[cho]r@184) + ch + c + tey(r1:25 o[tey]@116; r3:1 o[tey]@319)
+    ligature X-first  4p 4c  [chochteeey] cho(r3:21 t[cho]r@184) + ch + tee(r4:31 o[tee]ody@251) + ey
+  f49v.46 chctho
+    opener            3p 2c  [chcto] ch + c + to(r4:29 o[to]dal@206)
+    ligature X-first  2p 2c  [chteeo] ch + teeo(r4:31 o[teeo]dy@251)
+  f58r.2 ckhy
+    opener            2p 1c  [cky] c + ky(r4:30 she[ky]@237)
+    ligature X-first  1p 1c  [keey] keey(r1:37 o[keey]@204)
+  f58r.11 qocphody
+    opener            4p 2c  [qocpody] qo(r1:39 [qo]kar@222) + c + p + ody(r1:34 kar[ody]@187; r4:31 otee[ody]@260)
+    ligature X-first  3p 3c  [qopchody] qo(r1:39 [qo]kar@222) + pch(r1:29 [pch]chy@148) + ody(r1:34 kar[ody]@187; r4:31 otee[ody]@260)
+  f58r.20 ysheockhy
+    opener            5p 2c  [ysheocky] y + sh + eo + c + ky(r4:30 she[ky]@237)
+    ligature X-first  3p 1c  [ysheokeey] y + she(r1:49 [she]r@289; r3:3 [she]s@344; r4:30 [she]ky@229) + okeey(r1:37 [okeey]@202)
+  f58r.33 schocthey
+    opener            4p 2c  [schoctey] s + cho(r3:21 t[cho]r@184) + c + tey(r1:25 o[tey]@116; r3:1 o[tey]@319)
+    ligature X-first  4p 3c  [schoteeey] s + ch + otee(r4:31 [otee]ody@249) + ey
+  f58r.35 ckhol
+    opener            3p 1c  [ckol] c + k + ol(r1:18 of[ol]@64; r3:9 lkee[ol]@41)
+    ligature X-first  1p 1c  [keeol] keeol(r3:9 l[keeol]@35)
+  f58r.35 sheoctham
+    opener            5p 2c  [sheoctam] sh + eo + c + t + am(r1:16 rked[am]@49; r1:38 dar[am]@216)
+    ligature X-first  3p 3c  [sheoteeam] she(r1:49 [she]r@289; r3:3 [she]s@344; r4:30 [she]ky@229) + otee(r4:31 [otee]ody@249) + am(r1:16 rked[am]@49; r1:38 dar[am]@216)
+  f58r.36 chockhy
+    opener            3p 2c  [chocky] cho(r3:21 t[cho]r@184) + c + ky(r4:30 she[ky]@237)
+    ligature X-first  2p 1c  [chokeey] ch + okeey(r1:37 [okeey]@202)
+  f58r.36 chcthy
+    opener            3p 2c  [chcty] ch + c + ty(r1:21 y[ty]@91; r1:28 o[ty]@145; r3:17 che[ty]@136)
+    ligature X-first  3p 2c  [chteey] ch + tee(r4:31 o[tee]ody@251) + y
+  f58r.37 olchocfhy
+    opener            5p 2c  [olchocfy] ol(r1:18 of[ol]@64; r3:9 lkee[ol]@41) + cho(r3:21 t[cho]r@184) + c + f + y
+    ligature X-first  4p 3c  [olchofchy] ol(r1:18 of[ol]@64; r3:9 lkee[ol]@41) + ch + ofch(r3:2 [ofch]ey@329) + y
+  f58r.37 cphol
+    opener            3p 1c  [cpol] c + p + ol(r1:18 of[ol]@64; r3:9 lkee[ol]@41)
+    ligature X-first  2p 2c  [pchol] pch(r1:29 [pch]chy@148) + ol(r1:18 of[ol]@64; r3:9 lkee[ol]@41)
+  f58r.39 qockhy
+    opener            3p 2c  [qocky] qo(r1:39 [qo]kar@222) + c + ky(r4:30 she[ky]@237)
+    ligature X-first  2p 1c  [qokeey] q(r1:39 [q]okar@222) + okeey(r1:37 [okeey]@202)
+  f85r1.2 qocthdy
+    opener            4p 2c  [qoctdy] qo(r1:39 [qo]kar@222) + c + t + dy
+    ligature X-first  3p 3c  [qoteedy] q(r1:39 [q]okar@222) + otee(r4:31 [otee]ody@249) + dy
+  f85r1.2 chckhdy
+    opener            4p 2c  [chckdy] ch + c + k + dy
+    ligature X-first  3p 3c  [chkeedy] ch + kee + dy
+  f85r1.8 chckhdy
+    opener            4p 2c  [chckdy] ch + c + k + dy
+    ligature X-first  3p 3c  [chkeedy] ch + kee + dy
+  f85r1.13 qocthy
+    opener            3p 2c  [qocty] qo(r1:39 [qo]kar@222) + c + ty(r1:21 y[ty]@91; r1:28 o[ty]@145; r3:17 che[ty]@136)
+    ligature X-first  2p 2c  [qoteeo] q(r1:39 [q]okar@222) + oteeo(r4:31 [oteeo]dy@249)
+  f85r1.17 cphedy
+    opener            4p 1c  [cpedy] c + p + e + dy
+    ligature X-first  3p 2c  [pchedy] pch(r1:29 [pch]chy@148) + e + dy
+  f85r1.17 shcphey
+    opener            4p 1c  [shcpey] sh + c + p + ey
+    ligature X-first  3p 2c  [shpchey] sh + pch(r1:29 [pch]chy@148) + ey
+  f85r1.18 chcthchy
+    opener            4p 2c  [chctchy] ch + c + t + chy(r1:29 pch[chy]@152)
+    ligature X-first  3p 3c  [chteechy] ch + tee(r4:31 o[tee]ody@251) + chy(r1:29 pch[chy]@152)
+  f85r1.18 checphey
+    opener            4p 2c  [checpey] che + c + p + ey
+    ligature X-first  3p 3c  [chepchey] che + pch(r1:29 [pch]chy@148) + ey
+  f85r1.20 qocphdy
+    opener            4p 2c  [qocpdy] qo(r1:39 [qo]kar@222) + c + p + dy
+    ligature X-first  3p 3c  [qopchdy] qo(r1:39 [qo]kar@222) + pch(r1:29 [pch]chy@148) + dy
+  f85r1.21 cheocthey
+    opener            4p 2c  [cheoctey] che + o + c + tey(r1:25 o[tey]@116; r3:1 o[tey]@319)
+    ligature X-first  3p 3c  [cheoteeey] che + otee(r4:31 [otee]ody@249) + ey
+  f85r1.25 chcthdy
+    opener            4p 2c  [chctdy] ch + c + t + dy
+    ligature X-first  3p 3c  [chteedy] ch + tee(r4:31 o[tee]ody@251) + dy
+  f85r1.26 chcphdy
+    opener            4p 2c  [chcpdy] ch + c + p + dy
+    ligature X-first  3p 3c  [chpchdy] ch + pch(r1:29 [pch]chy@148) + dy
+  f85r1.28 cphedy
+    opener            4p 1c  [cpedy] c + p + e + dy
+    ligature X-first  3p 2c  [pchedy] pch(r1:29 [pch]chy@148) + e + dy
+  f85r1.30 chcthy
+    opener            3p 2c  [chcty] ch + c + ty(r1:21 y[ty]@91; r1:28 o[ty]@145; r3:17 che[ty]@136)
+    ligature X-first  3p 2c  [chteey] ch + tee(r4:31 o[tee]ody@251) + y
+  f66r.52 cthdy
+    opener            3p 1c  [ctdy] c + t + dy
+    ligature X-first  2p 2c  [teedy] tee(r4:31 o[tee]ody@251) + dy
+  f66r.52 chckhy
+    opener            3p 2c  [chcky] ch + c + ky(r4:30 she[ky]@237)
+    ligature X-first  2p 2c  [chkeey] ch + keey(r1:37 o[keey]@204)
+  f66r.53 chcpheor
+    opener            5p 2c  [chcpeor] ch + c + p + e + or(r3:21 tch[or]@190)
+    ligature X-first  4p 3c  [chpcheor] ch + pch(r1:29 [pch]chy@148) + e + or(r3:21 tch[or]@190)
+  f66r.55 chctho
+    opener            3p 2c  [chcto] ch + c + to(r4:29 o[to]dal@206)
+    ligature X-first  2p 2c  [chteeo] ch + teeo(r4:31 o[teeo]dy@251)
+  f66r.57 tocpheey
+    opener            4p 2c  [tocpeey] to(r4:29 o[to]dal@206) + c + p + eey(r1:37 ok[eey]@205)
+    ligature X-first  3p 3c  [topcheey] to(r4:29 o[to]dal@206) + pch(r1:29 [pch]chy@148) + eey(r1:37 ok[eey]@205)
+  f66r.59 shcthy
+    opener            3p 1c  [shcty] sh + c + ty(r1:21 y[ty]@91; r1:28 o[ty]@145; r3:17 che[ty]@136)
+    ligature X-first  3p 1c  [shteey] sh + tee(r4:31 o[tee]ody@251) + y
+  f66r.59 chckhey
+    opener            3p 2c  [chckey] ch + c + key(r1:12 o[key]@23)
+    ligature X-first  3p 3c  [chkeeey] ch + kee + ey
+  f66r.66 shckheody
+    opener            4p 1c  [shckeody] sh + c + k + eody(r4:31 ote[eody]@257)
+    ligature X-first  3p 2c  [shkeeeody] sh + kee + eody(r4:31 ote[eody]@257)
+  f66r.67 cfhol
+    opener            2p 1c  [cfol] c + fol(r1:18 o[fol]@63)
+    ligature X-first  2p 2c  [fchol] fch(r1:8 soe[fch]ees@2; r3:2 o[fch]ey@332) + ol(r1:18 of[ol]@64; r3:9 lkee[ol]@41)
+  f66r.71 chcthedy
+    opener            4p 3c  [chctedy] ch + c + te + dy
+    ligature X-first  4p 3c  [chteeedy] ch + tee(r4:31 o[tee]ody@251) + e + dy
+  f66r.72 sheocthy
+    opener            4p 2c  [sheocty] sh + eo + c + ty(r1:21 y[ty]@91; r1:28 o[ty]@145; r3:17 che[ty]@136)
+    ligature X-first  3p 2c  [sheoteey] she(r1:49 [she]r@289; r3:3 [she]s@344; r4:30 [she]ky@229) + otee(r4:31 [otee]ody@249) + y
+  f66r.73 chckhedy
+    opener            4p 2c  [chckedy] ch + c + ked(r1:16 r[ked]am@46; r3:10 d[ked]ar@52; r3:23 [ked]ar@207) + y
+    ligature X-first  4p 3c  [chkeeedy] ch + kee + e + dy
+  f66r.75 shecthy
+    opener            3p 2c  [shecty] she(r1:49 [she]r@289; r3:3 [she]s@344; r4:30 [she]ky@229) + c + ty(r1:21 y[ty]@91; r1:28 o[ty]@145; r3:17 che[ty]@136)
+    ligature X-first  3p 2c  [sheteey] she(r1:49 [she]r@289; r3:3 [she]s@344; r4:30 [she]ky@229) + tee(r4:31 o[tee]ody@251) + y
+  f66r.76 qocthedy
+    opener            4p 3c  [qoctedy] qo(r1:39 [qo]kar@222) + c + te + dy
+    ligature X-first  4p 3c  [qoteeedy] q(r1:39 [q]okar@222) + otee(r4:31 [otee]ody@249) + e + dy
+  f66r.76 shcthy
+    opener            3p 1c  [shcty] sh + c + ty(r1:21 y[ty]@91; r1:28 o[ty]@145; r3:17 che[ty]@136)
+    ligature X-first  3p 1c  [shteey] sh + tee(r4:31 o[tee]ody@251) + y
+  f66r.79 cphedy
+    opener            4p 1c  [cpedy] c + p + e + dy
+    ligature X-first  3p 2c  [pchedy] pch(r1:29 [pch]chy@148) + e + dy
+  f66r.80 shcthy
+    opener            3p 1c  [shcty] sh + c + ty(r1:21 y[ty]@91; r1:28 o[ty]@145; r3:17 che[ty]@136)
+    ligature X-first  3p 1c  [shteey] sh + tee(r4:31 o[tee]ody@251) + y
+  f66r.81 shckhar
+    opener            3p 1c  [shckar] sh + c + kar(r1:34 [kar]ody@183; r1:39 qo[kar]@225)
+    ligature X-first  3p 1c  [shkeear] sh + kee + ar

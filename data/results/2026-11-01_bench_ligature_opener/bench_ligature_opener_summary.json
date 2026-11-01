@@ -1,0 +1,1249 @@
+{
+ "banner": "box.sources: remotefox/cteni/f49v.txt 17db0a3f0fd3 (remotefox), remotefox/cteni/f58r.txt 470f1744f345 (remotefox), remotefox/cteni/f85r1.txt 7ed4e348782d (remotefox), papir_prepis.txt 1fe8abc64aaf (remotefox-paper; 11 Oct 2026, read into the notation of remotefox/cteni), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y",
+ "runs": {
+  "four pages": {
+   "ring 2 output": {
+    "ligature": {
+     "statistic": "J2",
+     "verdict": "no",
+     "control passed": true,
+     "checks": [
+      {
+       "name": "plant ligature",
+       "passed": true,
+       "said": "38 of 40 satisfy it"
+      },
+      {
+       "name": "plant opener",
+       "passed": true,
+       "said": "39 of 40 satisfy it"
+      },
+      {
+       "name": "plant canon",
+       "passed": true,
+       "said": "40 of 40 satisfy it"
+      }
+     ],
+     "plants": {
+      "plant ligature | wheel null": {
+       "texts": 20,
+       "seen": 18,
+       "median z": 3.3237190975147946,
+       "median p": 0.004975124378109453,
+       "median value": 0.8846153846153846,
+       "median null mean": 0.03842114631541463
+      },
+      "plant ligature | X null": {
+       "texts": 20,
+       "seen": 20,
+       "median z": 7.074130572874242,
+       "median p": 0.004975124378109453,
+       "median value": 0.8846153846153846,
+       "median null mean": 0.5361
+      },
+      "plant opener | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.1926795323283089,
+       "median p": 0.42786069651741293,
+       "median value": 0.25,
+       "median null mean": 0.008235294117647014
+      },
+      "plant opener | X null": {
+       "texts": 20,
+       "seen": 1,
+       "median z": 0.22109803213905505,
+       "median p": 0.5223880597014925,
+       "median value": 0.25,
+       "median null mean": 0.23862745098039218
+      },
+      "plant canon | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.4164596855722222,
+       "median p": 0.48756218905472637,
+       "median value": 0.22641509433962265,
+       "median null mean": 0.0026297577854671127
+      },
+      "plant canon | X null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.4630702186689113,
+       "median p": 0.44776119402985076,
+       "median value": 0.22641509433962265,
+       "median null mean": 0.2333333333333333
+      },
+      "plant ligature bare | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.09491595938037253,
+       "median p": 0.5223880597014925,
+       "median value": 0.21568627450980393,
+       "median null mean": -0.00024399999999998026
+      },
+      "plant ligature bare | X null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.03868773404455534,
+       "median p": 0.6169154228855721,
+       "median value": 0.21568627450980393,
+       "median null mean": 0.21558823529411764
+      },
+      "plant opener lone X | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.12458507626509596,
+       "median p": 0.4975124378109453,
+       "median value": 0.23076923076923078,
+       "median null mean": 0.002578000000000038
+      },
+      "plant opener lone X | X null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.19283903595981544,
+       "median p": 0.6169154228855721,
+       "median value": 0.23076923076923078,
+       "median null mean": 0.22201923076923077
+      }
+     },
+     "manuscript": {
+      "wheel null": {
+       "J2": 0.37735849056603776,
+       "J2 left": 0.20754716981132076,
+       "J2 right": 0.22641509433962265,
+       "J1": 0.6226415094339622,
+       "J1x": 0.4339622641509434,
+       "E2": -0.0049839800640798515,
+       "E1x": 0.003203987184051349,
+       "tokens": 53,
+       "null mean": -0.009998932004272033,
+       "null sd": 0.04724163233145586,
+       "excess": 0.005014951940192181,
+       "z": 0.10615534842247551,
+       "p": 0.4565434565434565,
+       "z rank": 0.10914571882751954,
+       "null draws": 1000
+      },
+      "X null": {
+       "J2": 0.37735849056603776,
+       "J2 left": 0.20754716981132076,
+       "J2 right": 0.22641509433962265,
+       "J1": 0.6226415094339622,
+       "J1x": 0.4339622641509434,
+       "E2": -0.0049839800640798515,
+       "E1x": 0.003203987184051349,
+       "tokens": 53,
+       "null mean": 0.38160377358490566,
+       "null sd": 0.040830895165556554,
+       "excess": -0.004245283018867896,
+       "z": -0.10397232295923457,
+       "p": 0.6403596403596403,
+       "z rank": -0.35942026183475634,
+       "null draws": 1000
+      }
+     },
+     "units": {
+      "four pages | wheel null": {
+       "word": "no",
+       "power": 0.9061146024031658,
+       "seen": 0.14965777017146373,
+       "seen share": 0.4347357158212455
+      },
+      "four pages | X null": {
+       "word": "no",
+       "power": 0.9705713557161499,
+       "seen": 0.12934905978075625,
+       "seen share": 0.37574164061221865
+      }
+     }
+    },
+    "opener": {
+     "statistic": "J1x",
+     "verdict": "control failed",
+     "control passed": false,
+     "checks": [
+      {
+       "name": "plant opener",
+       "passed": false,
+       "said": "5 of 40 satisfy it"
+      },
+      {
+       "name": "plant ligature",
+       "passed": true,
+       "said": "40 of 40 satisfy it"
+      },
+      {
+       "name": "plant canon",
+       "passed": true,
+       "said": "40 of 40 satisfy it"
+      }
+     ],
+     "plants": {
+      "plant ligature | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": -2.743724893653826,
+       "median p": 1.0,
+       "median value": 0.0196078431372549,
+       "median null mean": 0.08594873620505514
+      },
+      "plant ligature | X null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": -4.511726457753149,
+       "median p": 1.0,
+       "median value": 0.0196078431372549,
+       "median null mean": 0.19067307692307695
+      },
+      "plant opener | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.6730252185694152,
+       "median p": 0.2935323383084577,
+       "median value": 0.4583333333333333,
+       "median null mean": 0.0556897189349112
+      },
+      "plant opener | X null": {
+       "texts": 20,
+       "seen": 5,
+       "median z": 1.964288015580718,
+       "median p": 0.04477611940298507,
+       "median value": 0.4583333333333333,
+       "median null mean": 0.3822641509433962
+      },
+      "plant canon | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": -0.03091429488064141,
+       "median p": 0.5970149253731343,
+       "median value": 0.1509433962264151,
+       "median null mean": 0.0007248520710059205
+      },
+      "plant canon | X null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.0836462856469214,
+       "median p": 0.6467661691542289,
+       "median value": 0.1509433962264151,
+       "median null mean": 0.13797872340425532
+      },
+      "plant ligature bare | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.15047509718840732,
+       "median p": 0.44776119402985076,
+       "median value": 0.1568627450980392,
+       "median null mean": 0.0005440000000000067
+      },
+      "plant ligature bare | X null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.6083327594279696,
+       "median p": 0.4427860696517413,
+       "median value": 0.1568627450980392,
+       "median null mean": 0.13823529411764707
+      },
+      "plant opener lone X | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": -0.13258762321557427,
+       "median p": 0.5671641791044776,
+       "median value": 0.11320754716981132,
+       "median null mean": -0.0005399408284023327
+      },
+      "plant opener lone X | X null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": -0.1595458852318012,
+       "median p": 0.7313432835820896,
+       "median value": 0.11320754716981132,
+       "median null mean": 0.1227450980392157
+      }
+     },
+     "manuscript": {
+      "wheel null": {
+       "J2": 0.37735849056603776,
+       "J2 left": 0.20754716981132076,
+       "J2 right": 0.22641509433962265,
+       "J1": 0.6226415094339622,
+       "J1x": 0.4339622641509434,
+       "E2": -0.0049839800640798515,
+       "E1x": 0.003203987184051349,
+       "tokens": 53,
+       "null mean": -0.022160555357778597,
+       "null sd": 0.042613623601105446,
+       "excess": 0.025364542541829946,
+       "z": 0.5952214432468953,
+       "p": 0.24475524475524477,
+       "z rank": 0.6910876044591342,
+       "null draws": 1000
+      },
+      "X null": {
+       "J2": 0.37735849056603776,
+       "J2 left": 0.20754716981132076,
+       "J2 right": 0.22641509433962265,
+       "J1": 0.6226415094339622,
+       "J1x": 0.4339622641509434,
+       "E2": -0.0049839800640798515,
+       "E1x": 0.003203987184051349,
+       "tokens": 53,
+       "null mean": 0.4314716981132075,
+       "null sd": 0.041265834784424874,
+       "excess": 0.0024905660377358974,
+       "z": 0.060354190112638206,
+       "p": 0.5674325674325674,
+       "z rank": -0.16984140288312924,
+       "null draws": 1000
+      }
+     },
+     "units": {
+      "four pages | wheel null": {
+       "word": "weak",
+       "power": 0.07126100936386881,
+       "seen": 0.13499660304542582,
+       "seen share": 1.8421652046076855
+      },
+      "four pages | X null": {
+       "word": "weak",
+       "power": 0.07516307303172726,
+       "seen": 0.13072691423469132,
+       "seen share": 1.7839009817739364
+      }
+     }
+    }
+   },
+   "ring 2 input": {
+    "ligature": {
+     "statistic": "J2",
+     "verdict": "no",
+     "control passed": true,
+     "checks": [
+      {
+       "name": "plant ligature",
+       "passed": true,
+       "said": "39 of 40 satisfy it"
+      },
+      {
+       "name": "plant opener",
+       "passed": true,
+       "said": "40 of 40 satisfy it"
+      },
+      {
+       "name": "plant canon",
+       "passed": true,
+       "said": "39 of 40 satisfy it"
+      }
+     ],
+     "plants": {
+      "plant ligature | wheel null": {
+       "texts": 20,
+       "seen": 19,
+       "median z": 3.1825810744118335,
+       "median p": 0.004975124378109453,
+       "median value": 0.9038461538461539,
+       "median null mean": 0.024568142361111097
+      },
+      "plant ligature | X null": {
+       "texts": 20,
+       "seen": 20,
+       "median z": 6.712650296622065,
+       "median p": 0.004975124378109453,
+       "median value": 0.9038461538461539,
+       "median null mean": 0.5522
+      },
+      "plant opener | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.5619028183052289,
+       "median p": 0.3383084577114428,
+       "median value": 0.30612244897959184,
+       "median null mean": 0.013712033833141107
+      },
+      "plant opener | X null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 1.2554802322868839,
+       "median p": 0.208955223880597,
+       "median value": 0.30612244897959184,
+       "median null mean": 0.24125
+      },
+      "plant canon | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": -0.23970673045711188,
+       "median p": 0.5920398009950248,
+       "median value": 0.28,
+       "median null mean": 0.0008793164827339121
+      },
+      "plant canon | X null": {
+       "texts": 20,
+       "seen": 1,
+       "median z": -0.25261425595922826,
+       "median p": 0.7064676616915423,
+       "median value": 0.28,
+       "median null mean": 0.27865384615384614
+      },
+      "plant ligature bare | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": -0.10717216583597262,
+       "median p": 0.5422885572139303,
+       "median value": 0.2549019607843137,
+       "median null mean": 0.00374086889657818
+      },
+      "plant ligature bare | X null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": -0.02832332670479563,
+       "median p": 0.6417910447761194,
+       "median value": 0.2549019607843137,
+       "median null mean": 0.26098039215686275
+      },
+      "plant opener lone X | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.08826091383079711,
+       "median p": 0.572139303482587,
+       "median value": 0.24,
+       "median null mean": -7.705122865482618e-05
+      },
+      "plant opener lone X | X null": {
+       "texts": 20,
+       "seen": 1,
+       "median z": 0.1653931722178191,
+       "median p": 0.6666666666666666,
+       "median value": 0.24,
+       "median null mean": 0.24365384615384617
+      }
+     },
+     "manuscript": {
+      "wheel null": {
+       "J2": 0.37735849056603776,
+       "J2 left": 0.20754716981132076,
+       "J2 right": 0.22641509433962265,
+       "J1": 0.6226415094339622,
+       "J1x": 0.4339622641509434,
+       "E2": -0.0049839800640798515,
+       "E1x": 0.003203987184051349,
+       "tokens": 53,
+       "null mean": -0.008874688501246047,
+       "null sd": 0.04764773004711976,
+       "excess": 0.0038907084371661953,
+       "z": 0.08165569342586937,
+       "p": 0.47952047952047955,
+       "z rank": 0.051357112339955956,
+       "null draws": 1000
+      },
+      "X null": {
+       "J2": 0.37735849056603776,
+       "J2 left": 0.20754716981132076,
+       "J2 right": 0.22641509433962265,
+       "J1": 0.6226415094339622,
+       "J1x": 0.4339622641509434,
+       "E2": -0.0049839800640798515,
+       "E1x": 0.003203987184051349,
+       "tokens": 53,
+       "null mean": 0.38160377358490566,
+       "null sd": 0.040830895165556554,
+       "excess": -0.004245283018867896,
+       "z": -0.10397232295923457,
+       "p": 0.6403596403596403,
+       "z rank": -0.35942026183475634,
+       "null draws": 1000
+      }
+     },
+     "units": {
+      "four pages | wheel null": {
+       "word": "no",
+       "power": 0.8475096793639842,
+       "seen": 0.15094425574782083,
+       "seen share": 0.47252629101152743
+      },
+      "four pages | X null": {
+       "word": "no",
+       "power": 0.9435685745319893,
+       "seen": 0.12934905978075625,
+       "seen share": 0.4049232026831302
+      }
+     }
+    },
+    "opener": {
+     "statistic": "J1x",
+     "verdict": "control failed",
+     "control passed": false,
+     "checks": [
+      {
+       "name": "plant opener",
+       "passed": false,
+       "said": "12 of 40 satisfy it"
+      },
+      {
+       "name": "plant ligature",
+       "passed": true,
+       "said": "40 of 40 satisfy it"
+      },
+      {
+       "name": "plant canon",
+       "passed": true,
+       "said": "40 of 40 satisfy it"
+      }
+     ],
+     "plants": {
+      "plant ligature | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": -2.585567328734014,
+       "median p": 1.0,
+       "median value": 0.0392156862745098,
+       "median null mean": 0.08033463866144532
+      },
+      "plant ligature | X null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": -4.549492502561261,
+       "median p": 1.0,
+       "median value": 0.0392156862745098,
+       "median null mean": 0.20234693877551022
+      },
+      "plant opener | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.9087060690534947,
+       "median p": 0.24875621890547264,
+       "median value": 0.6078431372549019,
+       "median null mean": 0.06650770512286548
+      },
+      "plant opener | X null": {
+       "texts": 20,
+       "seen": 12,
+       "median z": 2.8670638561374737,
+       "median p": 0.009950248756218905,
+       "median value": 0.6078431372549019,
+       "median null mean": 0.5072115384615384
+      },
+      "plant canon | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.3723616374103893,
+       "median p": 0.4129353233830846,
+       "median value": 0.14,
+       "median null mean": 0.002578092461474382
+      },
+      "plant canon | X null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.4754712728191864,
+       "median p": 0.5522388059701493,
+       "median value": 0.14,
+       "median null mean": 0.13140000000000002
+      },
+      "plant ligature bare | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.09258675838497027,
+       "median p": 0.47761194029850745,
+       "median value": 0.17307692307692307,
+       "median null mean": -0.002570165321030412
+      },
+      "plant ligature bare | X null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": -0.027946461485779457,
+       "median p": 0.6616915422885572,
+       "median value": 0.17307692307692307,
+       "median null mean": 0.18343137254901962
+      },
+      "plant opener lone X | wheel null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.11655502473788208,
+       "median p": 0.4577114427860697,
+       "median value": 0.19230769230769232,
+       "median null mean": 0.0038200000000000052
+      },
+      "plant opener lone X | X null": {
+       "texts": 20,
+       "seen": 0,
+       "median z": 0.14793625869374621,
+       "median p": 0.6417910447761194,
+       "median value": 0.19230769230769232,
+       "median null mean": 0.1832
+      }
+     },
+     "manuscript": {
+      "wheel null": {
+       "J2": 0.37735849056603776,
+       "J2 left": 0.20754716981132076,
+       "J2 right": 0.22641509433962265,
+       "J1": 0.6226415094339622,
+       "J1x": 0.4339622641509434,
+       "E2": -0.0049839800640798515,
+       "E1x": 0.003203987184051349,
+       "tokens": 53,
+       "null mean": -0.02477180491278038,
+       "null sd": 0.04235023588432629,
+       "excess": 0.02797579209683173,
+       "z": 0.660581730246879,
+       "p": 0.24475524475524477,
+       "z rank": 0.6910876044591342,
+       "null draws": 1000
+      },
+      "X null": {
+       "J2": 0.37735849056603776,
+       "J2 left": 0.20754716981132076,
+       "J2 right": 0.22641509433962265,
+       "J1": 0.6226415094339622,
+       "J1x": 0.4339622641509434,
+       "E2": -0.0049839800640798515,
+       "E1x": 0.003203987184051349,
+       "tokens": 53,
+       "null mean": 0.4314716981132075,
+       "null sd": 0.041265834784424874,
+       "excess": 0.0024905660377358974,
+       "z": 0.060354190112638206,
+       "p": 0.5674325674325674,
+       "z rank": -0.16984140288312924,
+       "null draws": 1000
+      }
+     },
+     "units": {
+      "four pages | wheel null": {
+       "word": "weak",
+       "power": 0.17314649940100718,
+       "seen": 0.13416221150477883,
+       "seen share": 1.1440701977565961
+      },
+      "four pages | X null": {
+       "word": "weak",
+       "power": 0.18262103225286502,
+       "seen": 0.13072691423469132,
+       "seen share": 1.114775650632932
+      }
+     }
+    }
+   }
+  },
+  "book": {
+   "ring 2 output": {
+    "ligature": {
+     "statistic": "J2",
+     "verdict": "control failed",
+     "control passed": false,
+     "checks": [
+      {
+       "name": "plant ligature",
+       "passed": false,
+       "said": "6 of 12 satisfy it"
+      },
+      {
+       "name": "plant opener",
+       "passed": true,
+       "said": "12 of 12 satisfy it"
+      },
+      {
+       "name": "plant canon",
+       "passed": true,
+       "said": "11 of 12 satisfy it"
+      }
+     ],
+     "plants": {
+      "plant ligature | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": 2.0279201022693703,
+       "median p": 0.029850746268656716,
+       "median value": 0.8744834710743802,
+       "median null mean": 0.03740433933777519
+      },
+      "plant ligature | X null": {
+       "texts": 6,
+       "seen": 6,
+       "median z": 36.37689297080979,
+       "median p": 0.004975124378109453,
+       "median value": 0.8744834710743802,
+       "median null mean": 0.6744984567901234
+      },
+      "plant opener | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -0.7508928336210143,
+       "median p": 0.8009950248756219,
+       "median value": 0.22073921971252566,
+       "median null mean": 0.01899730782690892
+      },
+      "plant opener | X null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -0.4799550865060482,
+       "median p": 0.8208955223880597,
+       "median value": 0.22073921971252566,
+       "median null mean": 0.22552454780361755
+      },
+      "plant canon | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -0.288870478821814,
+       "median p": 0.6467661691542289,
+       "median value": 0.2419855222337125,
+       "median null mean": 0.010489957656175629
+      },
+      "plant canon | X null": {
+       "texts": 6,
+       "seen": 1,
+       "median z": 1.624901431023563,
+       "median p": 0.07960199004975124,
+       "median value": 0.2419855222337125,
+       "median null mean": 0.2390253360910031
+      },
+      "plant ligature bare | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -0.7079819671692216,
+       "median p": 0.7611940298507462,
+       "median value": 0.24598653547384774,
+       "median null mean": 0.011998995108562989
+      },
+      "plant ligature bare | X null": {
+       "texts": 6,
+       "seen": 1,
+       "median z": 0.9403513745007086,
+       "median p": 0.2935323383084577,
+       "median value": 0.24598653547384774,
+       "median null mean": 0.23872868217054266
+      },
+      "plant opener lone X | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -0.7314063146731569,
+       "median p": 0.8656716417910447,
+       "median value": 0.24447868515665125,
+       "median null mean": 0.010866471024888745
+      },
+      "plant opener lone X | X null": {
+       "texts": 6,
+       "seen": 1,
+       "median z": 0.9183915472647862,
+       "median p": 0.5074626865671642,
+       "median value": 0.24447868515665125,
+       "median null mean": 0.24225232198142416
+      }
+     },
+     "manuscript": {
+      "wheel null": {
+       "J2": 0.48289538919186914,
+       "J2 left": 0.1670798215171046,
+       "J2 right": 0.37977193852255825,
+       "J1": 0.7997025285076846,
+       "J1x": 0.4769459593455627,
+       "E2": 0.022955596320713978,
+       "E1x": -0.021667831365962287,
+       "tokens": 2017,
+       "null mean": 0.004149695117529894,
+       "null sd": 0.03116423899634365,
+       "excess": 0.018805901203184084,
+       "z": 0.6034449038011321,
+       "p": 0.28471528471528473,
+       "z rank": 0.5688903281366701,
+       "null draws": 1000
+      },
+      "X null": {
+       "J2": 0.48289538919186914,
+       "J2 left": 0.1670798215171046,
+       "J2 right": 0.37977193852255825,
+       "J1": 0.7997025285076846,
+       "J1x": 0.4769459593455627,
+       "E2": 0.022955596320713978,
+       "E1x": -0.021667831365962287,
+       "tokens": 2017,
+       "null mean": 0.45967079821517104,
+       "null sd": 0.006076114887745681,
+       "excess": 0.0232245909766981,
+       "z": 3.8222764720162705,
+       "p": 0.000999000999000999,
+       "z rank": 3.0905291379252784,
+       "null draws": 1000
+      }
+     },
+     "units": {
+      "book | wheel null": {
+       "word": "no",
+       "power": 0.8011321648273931,
+       "seen": 0.09872585444465809,
+       "seen share": 0.49936145333997956
+      },
+      "book | X null": {
+       "word": "holds",
+       "power": 1.0,
+       "seen": 0.019248653370518048,
+       "seen share": 0.09736087447414826
+      }
+     }
+    },
+    "opener": {
+     "statistic": "J1x",
+     "verdict": "control failed",
+     "control passed": false,
+     "checks": [
+      {
+       "name": "plant opener",
+       "passed": false,
+       "said": "6 of 12 satisfy it"
+      },
+      {
+       "name": "plant ligature",
+       "passed": true,
+       "said": "12 of 12 satisfy it"
+      },
+      {
+       "name": "plant canon",
+       "passed": true,
+       "said": "12 of 12 satisfy it"
+      }
+     ],
+     "plants": {
+      "plant ligature | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -1.9811725433332574,
+       "median p": 0.9950248756218906,
+       "median value": 0.02635658914728682,
+       "median null mean": 0.04967621964385506
+      },
+      "plant ligature | X null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -21.91951733354243,
+       "median p": 1.0,
+       "median value": 0.02635658914728682,
+       "median null mean": 0.13939030612244896
+      },
+      "plant opener | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": 1.2213215450976178,
+       "median p": 0.12935323383084577,
+       "median value": 0.524031007751938,
+       "median null mean": 0.03383312242535976
+      },
+      "plant opener | X null": {
+       "texts": 6,
+       "seen": 6,
+       "median z": 14.532004972422719,
+       "median p": 0.004975124378109453,
+       "median value": 0.524031007751938,
+       "median null mean": 0.4500516795865633
+      },
+      "plant canon | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -0.24084769655433783,
+       "median p": 0.6915422885572139,
+       "median value": 0.13340227507755947,
+       "median null mean": -6.110915645429884e-05
+      },
+      "plant canon | X null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -0.4951777122930151,
+       "median p": 0.7910447761194029,
+       "median value": 0.13340227507755947,
+       "median null mean": 0.13632885211995863
+      },
+      "plant ligature bare | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": 0.03537223746065303,
+       "median p": 0.5174129353233831,
+       "median value": 0.13209494324045407,
+       "median null mean": 0.0005609383384990183
+      },
+      "plant ligature bare | X null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": 0.26186864709183494,
+       "median p": 0.6318407960199005,
+       "median value": 0.13209494324045407,
+       "median null mean": 0.1346687370600414
+      },
+      "plant opener lone X | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": 0.44502910379777794,
+       "median p": 0.3781094527363184,
+       "median value": 0.14175654853620956,
+       "median null mean": 0.00019549389061787478
+      },
+      "plant opener lone X | X null": {
+       "texts": 6,
+       "seen": 1,
+       "median z": 0.4707787024830585,
+       "median p": 0.4427860696517413,
+       "median value": 0.14175654853620956,
+       "median null mean": 0.13941100155682407
+      }
+     },
+     "manuscript": {
+      "wheel null": {
+       "J2": 0.48289538919186914,
+       "J2 left": 0.1670798215171046,
+       "J2 right": 0.37977193852255825,
+       "J1": 0.7997025285076846,
+       "J1x": 0.4769459593455627,
+       "E2": 0.022955596320713978,
+       "E1x": -0.021667831365962287,
+       "tokens": 2017,
+       "null mean": -0.004325238447907596,
+       "null sd": 0.030441915453515482,
+       "excess": -0.01734259291805469,
+       "z": -0.5696945366179953,
+       "p": 0.7072927072927073,
+       "z rank": -0.5454928664647779,
+       "null draws": 1000
+      },
+      "X null": {
+       "J2": 0.48289538919186914,
+       "J2 left": 0.1670798215171046,
+       "J2 right": 0.37977193852255825,
+       "J1": 0.7997025285076846,
+       "J1x": 0.4769459593455627,
+       "E2": 0.022955596320713978,
+       "E1x": -0.021667831365962287,
+       "tokens": 2017,
+       "null mean": 0.4987937530986614,
+       "null sd": 0.006217236558217766,
+       "excess": -0.0218477937530987,
+       "z": -3.514068275916075,
+       "p": 0.999000999000999,
+       "z rank": -3.0905291379252784,
+       "null draws": 1000
+      }
+     },
+     "units": {
+      "book | wheel null": {
+       "word": "weak",
+       "power": 0.14003625746370324,
+       "seen": 0.09643759035582312,
+       "seen share": 1.2710900160261251
+      },
+      "book | X null": {
+       "word": "no",
+       "power": 0.99992008753958,
+       "seen": 0.019695715706923845,
+       "seen share": 0.25959822825506923
+      }
+     }
+    }
+   },
+   "ring 2 input": {
+    "ligature": {
+     "statistic": "J2",
+     "verdict": "control failed",
+     "control passed": false,
+     "checks": [
+      {
+       "name": "plant ligature",
+       "passed": false,
+       "said": "6 of 12 satisfy it"
+      },
+      {
+       "name": "plant opener",
+       "passed": false,
+       "said": "9 of 12 satisfy it"
+      },
+      {
+       "name": "plant canon",
+       "passed": true,
+       "said": "12 of 12 satisfy it"
+      }
+     ],
+     "plants": {
+      "plant ligature | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": 2.108696466751666,
+       "median p": 0.024875621890547265,
+       "median value": 0.8884254431699687,
+       "median null mean": 0.027155639860711202
+      },
+      "plant ligature | X null": {
+       "texts": 6,
+       "seen": 6,
+       "median z": 37.72586769932136,
+       "median p": 0.004975124378109453,
+       "median value": 0.8884254431699687,
+       "median null mean": 0.6870750782064651
+      },
+      "plant opener | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -0.043846300186254364,
+       "median p": 0.6169154228855721,
+       "median value": 0.26003126628452317,
+       "median null mean": 0.017897364637587367
+      },
+      "plant opener | X null": {
+       "texts": 6,
+       "seen": 3,
+       "median z": 2.5815835179107567,
+       "median p": 0.13432835820895522,
+       "median value": 0.26003126628452317,
+       "median null mean": 0.2530078125
+      },
+      "plant canon | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -0.40499402696229353,
+       "median p": 0.8208955223880597,
+       "median value": 0.3043254376930999,
+       "median null mean": 0.01360591369503002
+      },
+      "plant canon | X null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": 1.5383204944517812,
+       "median p": 0.25870646766169153,
+       "median value": 0.3043254376930999,
+       "median null mean": 0.30117875647668396
+      },
+      "plant ligature bare | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -0.33665071575894606,
+       "median p": 0.8557213930348259,
+       "median value": 0.3035439137134052,
+       "median null mean": 0.0127049977986231
+      },
+      "plant ligature bare | X null": {
+       "texts": 6,
+       "seen": 1,
+       "median z": 2.236680069993393,
+       "median p": 0.373134328358209,
+       "median value": 0.3035439137134052,
+       "median null mean": 0.2941883454734651
+      },
+      "plant opener lone X | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -0.6611952347377389,
+       "median p": 0.7711442786069652,
+       "median value": 0.30392156862745096,
+       "median null mean": 0.013785445990661784
+      },
+      "plant opener lone X | X null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": 1.27915106077773,
+       "median p": 0.15422885572139303,
+       "median value": 0.30392156862745096,
+       "median null mean": 0.2992805569881382
+      }
+     },
+     "manuscript": {
+      "wheel null": {
+       "J2": 0.48289538919186914,
+       "J2 left": 0.1670798215171046,
+       "J2 right": 0.37977193852255825,
+       "J1": 0.7997025285076846,
+       "J1x": 0.4769459593455627,
+       "E2": 0.022955596320713978,
+       "E1x": -0.021667831365962287,
+       "tokens": 2017,
+       "null mean": 0.00509612099828713,
+       "null sd": 0.030892259049866776,
+       "excess": 0.01785947532242685,
+       "z": 0.5781213764133533,
+       "p": 0.27472527472527475,
+       "z rank": 0.598583668378363,
+       "null draws": 1000
+      },
+      "X null": {
+       "J2": 0.48289538919186914,
+       "J2 left": 0.1670798215171046,
+       "J2 right": 0.37977193852255825,
+       "J1": 0.7997025285076846,
+       "J1x": 0.4769459593455627,
+       "E2": 0.022955596320713978,
+       "E1x": -0.021667831365962287,
+       "tokens": 2017,
+       "null mean": 0.45967079821517104,
+       "null sd": 0.006076114887745681,
+       "excess": 0.0232245909766981,
+       "z": 3.8222764720162705,
+       "p": 0.000999000999000999,
+       "z rank": 3.0905291379252784,
+       "null draws": 1000
+      }
+     },
+     "units": {
+      "book | wheel null": {
+       "word": "no",
+       "power": 0.8213105146433145,
+       "seen": 0.09786424339710798,
+       "seen share": 0.487872243947077
+      },
+      "book | X null": {
+       "word": "holds",
+       "power": 1.0,
+       "seen": 0.019248653370518048,
+       "seen share": 0.0959582722642458
+      }
+     }
+    },
+    "opener": {
+     "statistic": "J1x",
+     "verdict": "control failed",
+     "control passed": false,
+     "checks": [
+      {
+       "name": "plant opener",
+       "passed": false,
+       "said": "6 of 12 satisfy it"
+      },
+      {
+       "name": "plant ligature",
+       "passed": true,
+       "said": "12 of 12 satisfy it"
+      },
+      {
+       "name": "plant canon",
+       "passed": true,
+       "said": "12 of 12 satisfy it"
+      }
+     ],
+     "plants": {
+      "plant ligature | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -2.1299987454507576,
+       "median p": 0.9950248756218906,
+       "median value": 0.0364963503649635,
+       "median null mean": 0.053054520227000586
+      },
+      "plant ligature | X null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -21.165433536124343,
+       "median p": 1.0,
+       "median value": 0.0364963503649635,
+       "median null mean": 0.15125515463917527
+      },
+      "plant opener | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": 1.132063394109993,
+       "median p": 0.13432835820895522,
+       "median value": 0.6540847983453981,
+       "median null mean": 0.04909721034683365
+      },
+      "plant opener | X null": {
+       "texts": 6,
+       "seen": 6,
+       "median z": 15.739623194184977,
+       "median p": 0.004975124378109453,
+       "median value": 0.6540847983453981,
+       "median null mean": 0.5592001042209485
+      },
+      "plant canon | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -0.30471889173507133,
+       "median p": 0.6616915422885572,
+       "median value": 0.16511387163561075,
+       "median null mean": 0.0007311900990629169
+      },
+      "plant canon | X null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -0.08317560950709649,
+       "median p": 0.6616915422885572,
+       "median value": 0.16511387163561075,
+       "median null mean": 0.168398033126294
+      },
+      "plant ligature bare | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": 0.20415848377726134,
+       "median p": 0.5124378109452736,
+       "median value": 0.16640746500777606,
+       "median null mean": -0.0008568175670482479
+      },
+      "plant ligature bare | X null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": -0.36190229756062753,
+       "median p": 0.7064676616915423,
+       "median value": 0.16640746500777606,
+       "median null mean": 0.16830665978316986
+      },
+      "plant opener lone X | wheel null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": 0.23098219996831698,
+       "median p": 0.44776119402985076,
+       "median value": 0.16253869969040247,
+       "median null mean": 0.0018792206664929392
+      },
+      "plant opener lone X | X null": {
+       "texts": 6,
+       "seen": 0,
+       "median z": 0.026427128860504367,
+       "median p": 0.7114427860696517,
+       "median value": 0.16253869969040247,
+       "median null mean": 0.1638294057377049
+      }
+     },
+     "manuscript": {
+      "wheel null": {
+       "J2": 0.48289538919186914,
+       "J2 left": 0.1670798215171046,
+       "J2 right": 0.37977193852255825,
+       "J1": 0.7997025285076846,
+       "J1x": 0.4769459593455627,
+       "E2": 0.022955596320713978,
+       "E1x": -0.021667831365962287,
+       "tokens": 2017,
+       "null mean": -0.005727479783269961,
+       "null sd": 0.02915225800160415,
+       "excess": -0.015940351582692327,
+       "z": -0.5467964636500947,
+       "p": 0.7152847152847153,
+       "z rank": -0.5688903281366701,
+       "null draws": 1000
+      },
+      "X null": {
+       "J2": 0.48289538919186914,
+       "J2 left": 0.1670798215171046,
+       "J2 right": 0.37977193852255825,
+       "J1": 0.7997025285076846,
+       "J1x": 0.4769459593455627,
+       "E2": 0.022955596320713978,
+       "E1x": -0.021667831365962287,
+       "tokens": 2017,
+       "null mean": 0.4987937530986614,
+       "null sd": 0.006217236558217766,
+       "excess": -0.0218477937530987,
+       "z": -3.514068275916075,
+       "p": 0.999000999000999,
+       "z rank": -3.0905291379252784,
+       "null draws": 1000
+      }
+     },
+     "units": {
+      "book | wheel null": {
+       "word": "weak",
+       "power": 0.24563301424387352,
+       "seen": 0.09235205712987768,
+       "seen share": 0.9670069105974202
+      },
+      "book | X null": {
+       "word": "no",
+       "power": 0.9999999570325985,
+       "seen": 0.019695715706923845,
+       "seen share": 0.20623139093667026
+      }
+     }
+    }
+   }
+  }
+ }
+}

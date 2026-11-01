@@ -11,7 +11,7 @@ nula = "Žádná, záměrně (katalog ke čtení, bez verdiktu)."
 kontrola = "tests/box/wheel/test_envelope.py na skutečných položkách kola: ytaipom = yt z yty (r1:21) + ai jen jako řez rodiny a + p + o + m; daiin celá položka r3:0 a r3:26 i d + aiin; ain na kole není; v módu kola sh + sh + dar tři celé položky a ch jen z pchchy, ofchey, soefchees, chedaiin, chety, tchor; každá lavice cth čtyř stránek má rozklad ligaturou přes tchor nebo oteeody, cthor = celá položka tchor (r3:21); otvírák = místo 16 řady (r2:15, 32, 49, 66) a místo 8 prstence 4 jako varianta, bez prstence 2 jediný otvírák; žádná šibenice nestojí za ch / ee; mód lavice dá přesně katalog z 1. 11. (598 kusů na 1 482 místech, 4 300 variant, 408 258 rozkladů, nejméně kusů 270 / 583 / 244 / 31 / 6 / 1); f jen ve čtvrtinách 1–2, p jen 3–4; kusy skládají variantu; každé slovo čtyř stránek rozložené nebo vypsané; žádné kotouče."
 skript = "scripts/analysis/kolo/envelope_catalog.py"
 skripty = ["scripts/analysis/kolo/envelope_catalog.py", "scripts/box/wheel/envelope.py"]
-commit = "a3078226"
+commit = "032ad8db"
 verdikt = "popis"
 vysledek = "Mód kola (výchozí): všech 1 135 slov se rozloží (1 579 variant, 17 469 rozkladů), nejméně kusů na slovo 1 / 2 / 3 / 4 / 5 / 6 u 230 / 492 / 328 / 67 / 15 / 3 slov; mód lavice (kanon) 4 300 variant, 408 258 rozkladů, 270 / 583 / 244 / 31 / 6 / 1. Bez prstence 2 se rozloží pořád všechna slova a počet kusů ani rozkladů se nezmění; dražší (řez místo celé položky) je jen 27 slov s p (celé p stojí jen na řadě). Z 53 slov s lavicí s vysokým znakem dosáhne nejlevnějšího rozkladu kanon u 46, ligatura (X před ch / ee) u 42, otvírák u 7; ligatura s X za ch / ee nejde nikde."
 fakta = []
