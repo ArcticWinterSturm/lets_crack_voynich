@@ -49,7 +49,7 @@ Samostatné `i` na kole není (jen uvnitř `aiin`, `daiir`, `saiin`, `opaiin`, `
 
 - **Stránky:** f49v, f58r, f85r1 v jeho čtení, textové řádky f66r z papíru (bez sloupce znaků).
 - **Řez rodiny `a`:** ano, označený.
-- **Alternativy čtení** (lavice, `{r|s}` a další z jeho zápisu): rozvinout, každá varianta má vlastní rozklady.
+- **Alternativy čtení** (`{r|s}` a další z jeho zápisu): rozvinout, každá varianta má vlastní rozklady.
 - **Kotouče:** žádné seskupení prstenců se nezapéká. RemoteFox: „ten řez jsme jen zkoušeli na dvě kola, ale můžou to být tři.“ Každý prstenec drží vlastní místa (na otočení nezávislé rozdíly uvnitř kotouče), úhel v nakresleném postavení je jen pomůcka; kolik je kotoučů a jaké mají posuny, je parametr hledání.
 - **Formát:** TSV jako zdroj (řádek, slovo, varianta, rozklad, kus, prstenec, místo, položka, řez, úhel, čtvrtina, ceny) a čitelný soubor na stránku: řádky rukopisu oddělené prázdným řádkem, pod slovem všechny rozklady, kusy s víc znaky s polohou u sebe, samostatné znaky v legendě nahoře.
 - **Kde:** krabička v `scripts/box/` připravená pro analýzy.
@@ -73,5 +73,5 @@ tabulka = ["stranky", "kusy", "nerozlozena", "q", "nejvic"]
 
 - **S řezy se rozloží každé slovo.** Informace tedy není v tom, jestli slovo jde složit, ale v ceně (počet kusů, řezů, řezů rodiny `a`) a v tom, která místa se opakují.
 - `q` na kole je, jednou, v `qokar` (prstenec 1, místo 39, 222°); slova s `q` jdou přes řez.
-- Atlas kola (I197, I198) měl rodinu `a` jako jeden nedělitelný znak, `sh` v 9 čteních (bez `y`), vztahy v nakresleném postavení kola a jen nejlevnější rozklady. Obě jeho pravidla vyšla „ne“; katalog tyhle meze nemá.
-- **Otevřené:** kus smí přejít hranici lavice (`{sh}{sh}dar` vychází nejlevněji jako `seees` z `shes` + `edar` z `kedar`, ne jako tři celé položky `see` + `see` + `dar`). Má to stát cenu?
+- Atlas kola (I197, I198) měl rodinu `a` jako jeden nedělitelný znak, vztahy v nakresleném postavení kola a jen nejlevnější rozklady. Obě jeho pravidla vyšla „ne“; katalog tyhle meze nemá.
+- `sh` a `ch` jsou znaky kola (RemoteFox 1. 11.: na kole jsou, řešit je nebudeme). Vysvětlit je potřeba jen lavice s vysokým znakem, které na kole nejsou; dvě vysvětlení (otvírák `c`, ligatura vysokého znaku s `ch`) se testují.
