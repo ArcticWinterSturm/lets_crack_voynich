@@ -92,7 +92,7 @@ Platí přednostně před oddíly výš. Ke každému bodu, čí je: „RemoteFo
 
 - Tabulka *znak → operace*, výchozí „žádná“; platí pro vstup (písmeno padne na znak) i pro zásah na výstupu (pravítko narazí na znak). Znak řady nese písmeno a k tomu volitelně operaci; proto se v textu neobjeví (RemoteFox: „pokud třeba 169v znamená vem slovo pod nebo nad, tak to vysvětlí, proč tam tenhle znak nikdy nebude“).
 - Data: 169v, 170, 171, 172 jsou v textu odstavců 0× (jen kolo a sloupec f66r: 169 u ř. 24, 172 u ř. 38); `v` jednou (f3r `vor`, nejspíš překlep).
-- Jeho varianty: `v` na prstenci 2 = vem nad tím; 169v („spodek krabičky, ve které je kolečko a zobáček přilepený napravo“) = doprava nahoru (v čtvrtině 1 `soefchees`); 171 = vem zprava, shora, zespodu, pak skoč naproti; 170 = slouč nebo rozděl; zobáček = ?
+- Jeho varianty: `v` na prstenci 2 = vem nad tím; 169v („spodek krabičky, ve které je kolečko a zobáček přilepený napravo“) = doprava nahoru (v čtvrtině 1 `soefchees`); nebo (RemoteFox: „teorie, nepotvrzená, jen fakt random“) „usekni půlku slova a dej tam to, co je nad tím“, odtud samostatné značky prstence 1 (nad 169v při rotaci 0: čtvrtina 1 `o d`, 4 `o l`, 3 `dal`, 2 mezera); 171 = vem zprava, shora, zespodu, pak skoč naproti; 170 = slouč nebo rozděl; zobáček = ?
 - Doplněk: operace jsou z týchž geometrických tahů jako tahy písaře, takže instrukční sada dostane geometrickou vrstvu (pod, nad, naproti, další položka vpravo/vlevo, namiř zobáček, najdi znak na prstenci) nad osmi instrukcemi rozboru; kompiluje se do tabulek z nakreslených úhlů.
 
 ### Lavice s vysokým znakem a první znak odstavce
