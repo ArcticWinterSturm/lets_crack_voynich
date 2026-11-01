@@ -1,0 +1,743 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 17db0a3f0fd3 (remotefox), remotefox/cteni/f58r.txt 470f1744f345 (remotefox), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 7ed4e348782d (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+
+TEXTS (wheel alphabet; text of paragraphs)
+  book              207 pages  750 paragraphs  4130 lines  35048 words  156199 units
+  his pages           4 pages   20 paragraphs   134 lines   1135 words    5348 units
+  his pages in ZL     4 pages   20 paragraphs   134 lines   1162 words    5351 units
+  ZL                207 pages  750 paragraphs  4130 lines  35075 words  156202 units
+
+TEST 2 SETUP: 22 letters with >= 100 occurrences, 231 pairs; ring 1 mark pairs ar/vs, d/o, l/m, f/o, s/y, a/r, r/v, l/o, k/o; untestable (a letter under 100 or a mark of two letters): ar/vs, r/v
+  ring pairs with M: a/r (M 1001), d/o (M 27175), f/o (M 315), k/o (M 6383), l/m (M 20748), l/o (M 57707), s/y (M 67240); testable (M >= 200): a/r, d/o, f/o, k/o, l/m, l/o, s/y; comparison pool 169 pairs with M >= 200
+
+test 1 q dependence
+CONTROL box.control 0.1: wheel_rules 1 q dependence
+registered 2026-11-01T18:56:55Z before any measurement; rule sha256 012934686997241e6e5926f22084921b05596b25052140f29474dc4cd778bf68
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.given",
+ "measure sha256": "e4436f7c73698fb34083e70d32f63720116ed3476e0f35adb41decd0e39de425",
+ "name": "wheel_rules 1 q dependence",
+ "plant": null,
+ "rule": {
+  "changes": "1 Nov 2026, two probes of the plants only (no manuscript row), before this registration. Test 2: (a) the null of\n    random sets of comparison pairs let 1 of 5 page-shuffled texts through (the ring pairs share letters, four of them o,\n    and their z's move together): now fake rings (letters permuted inside frequency bands, the same shape); (b) twins in\n    10 % of the lines gave T about 4 against a null sd 0.4: now 3 %; (c) the plants stood on the manuscript and so\n    carried its own line signal (blind twins T 0.64, not seen): now on the manuscript shuffled inside every page. Test 1:\n    the rule null had draws/4 rule plants, too few for a rank p under 0.0125: now as many as the draws.",
+  "checks": [
+   {
+    "candidates": "plant rule",
+    "condition": "z rank >= 2.2414",
+    "name": "plant rule",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant partial",
+    "condition": "z rank >= 2.2414",
+    "name": "plant partial",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant random",
+    "condition": "z rank < 2.2414",
+    "name": "plant random",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "z rank >= 2.2414",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant partial",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "I(Q;U) against Q shuffled in the page. dependence I(Q;U): rule and partial plants seen in >= 90 %, random not seen in >= 90 %; the book seen (I160\n    found 0.214 bits on 5 pages). Not a rule (H(Q|U) above the rule plants): partial and random plants seen, rule plants\n    (a fresh set) not seen; the book seen, so q is NOT a rule of the unit after o (qok 79 and ok 62 words on I160's 5\n    pages already say so). Previous word end I(Q;E|U): partial seen, rule and random not; the book seen (I160 0.111 bits).",
+  "show": [
+   "value",
+   "null mean",
+   "null sd",
+   "excess",
+   "z",
+   "p",
+   "z rank"
+  ]
+ },
+ "script": "wheel_rules.py",
+ "script sha256": "46055f87e2d6acf67eff8caa37ae655e156b9f213fd25cc0688a9b2e468b78da",
+ "seed": 20261101,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "cf5c3a415ceb60a647863b64b787691ea4987ae06b0a796221bf33dcc364ae77"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  I(Q;U) against Q shuffled in the page. dependence I(Q;U): rule and partial plants seen in >= 90 %, random not seen in >= 90 %; the book seen (I160
+      found 0.214 bits on 5 pages). Not a rule (H(Q|U) above the rule plants): partial and random plants seen, rule plants
+      (a fresh set) not seen; the book seen, so q is NOT a rule of the unit after o (qok 79 and ok 62 words on I160's 5
+      pages already say so). Previous word end I(Q;E|U): partial seen, rule and random not; the book seen (I160 0.111 bits).
+changes of the tool after an earlier look (known before this run):
+  1 Nov 2026, two probes of the plants only (no manuscript row), before this registration. Test 2: (a) the null of
+      random sets of comparison pairs let 1 of 5 page-shuffled texts through (the ring pairs share letters, four of them o,
+      and their z's move together): now fake rings (letters permuted inside frequency bands, the same shape); (b) twins in
+      10 % of the lines gave T about 4 against a null sd 0.4: now 3 %; (c) the plants stood on the manuscript and so
+      carried its own line signal (blind twins T 0.64, not seen): now on the manuscript shuffled inside every page. Test 1:
+      the rule null had draws/4 rule plants, too few for a rank p under 0.0125: now as many as the draws.
+
+test 1 q not a rule
+CONTROL box.control 0.1: wheel_rules 1 q not a rule
+registered 2026-11-01T18:56:55Z before any measurement; rule sha256 1b35d07cdfdb7d3866559d8b9ebc4d70e889966fae27837d179cbe35f477c753
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.given",
+ "measure sha256": "e4436f7c73698fb34083e70d32f63720116ed3476e0f35adb41decd0e39de425",
+ "name": "wheel_rules 1 q not a rule",
+ "plant": null,
+ "rule": {
+  "changes": "1 Nov 2026, two probes of the plants only (no manuscript row), before this registration. Test 2: (a) the null of\n    random sets of comparison pairs let 1 of 5 page-shuffled texts through (the ring pairs share letters, four of them o,\n    and their z's move together): now fake rings (letters permuted inside frequency bands, the same shape); (b) twins in\n    10 % of the lines gave T about 4 against a null sd 0.4: now 3 %; (c) the plants stood on the manuscript and so\n    carried its own line signal (blind twins T 0.64, not seen): now on the manuscript shuffled inside every page. Test 1:\n    the rule null had draws/4 rule plants, too few for a rank p under 0.0125: now as many as the draws.",
+  "checks": [
+   {
+    "candidates": "plant partial",
+    "condition": "z rank >= 2.2414",
+    "name": "plant partial",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant random",
+    "condition": "z rank >= 2.2414",
+    "name": "plant random",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant rule",
+    "condition": "z rank < 2.2414",
+    "name": "plant rule",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "z rank >= 2.2414",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant partial",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "H(Q|U) against rule plants. dependence I(Q;U): rule and partial plants seen in >= 90 %, random not seen in >= 90 %; the book seen (I160\n    found 0.214 bits on 5 pages). Not a rule (H(Q|U) above the rule plants): partial and random plants seen, rule plants\n    (a fresh set) not seen; the book seen, so q is NOT a rule of the unit after o (qok 79 and ok 62 words on I160's 5\n    pages already say so). Previous word end I(Q;E|U): partial seen, rule and random not; the book seen (I160 0.111 bits).",
+  "show": [
+   "value",
+   "null mean",
+   "null sd",
+   "excess",
+   "z",
+   "p",
+   "z rank"
+  ]
+ },
+ "script": "wheel_rules.py",
+ "script sha256": "46055f87e2d6acf67eff8caa37ae655e156b9f213fd25cc0688a9b2e468b78da",
+ "seed": 20261101,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "cf5c3a415ceb60a647863b64b787691ea4987ae06b0a796221bf33dcc364ae77"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  H(Q|U) against rule plants. dependence I(Q;U): rule and partial plants seen in >= 90 %, random not seen in >= 90 %; the book seen (I160
+      found 0.214 bits on 5 pages). Not a rule (H(Q|U) above the rule plants): partial and random plants seen, rule plants
+      (a fresh set) not seen; the book seen, so q is NOT a rule of the unit after o (qok 79 and ok 62 words on I160's 5
+      pages already say so). Previous word end I(Q;E|U): partial seen, rule and random not; the book seen (I160 0.111 bits).
+changes of the tool after an earlier look (known before this run):
+  1 Nov 2026, two probes of the plants only (no manuscript row), before this registration. Test 2: (a) the null of
+      random sets of comparison pairs let 1 of 5 page-shuffled texts through (the ring pairs share letters, four of them o,
+      and their z's move together): now fake rings (letters permuted inside frequency bands, the same shape); (b) twins in
+      10 % of the lines gave T about 4 against a null sd 0.4: now 3 %; (c) the plants stood on the manuscript and so
+      carried its own line signal (blind twins T 0.64, not seen): now on the manuscript shuffled inside every page. Test 1:
+      the rule null had draws/4 rule plants, too few for a rank p under 0.0125: now as many as the draws.
+
+test 1 q previous end
+CONTROL box.control 0.1: wheel_rules 1 q previous end
+registered 2026-11-01T18:56:55Z before any measurement; rule sha256 6e15c08bb07c68cd7afcfc8e6efd7e102c4a1a4945940f71f534a15f34f82489
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.given",
+ "measure sha256": "e4436f7c73698fb34083e70d32f63720116ed3476e0f35adb41decd0e39de425",
+ "name": "wheel_rules 1 q previous end",
+ "plant": null,
+ "rule": {
+  "changes": "1 Nov 2026, two probes of the plants only (no manuscript row), before this registration. Test 2: (a) the null of\n    random sets of comparison pairs let 1 of 5 page-shuffled texts through (the ring pairs share letters, four of them o,\n    and their z's move together): now fake rings (letters permuted inside frequency bands, the same shape); (b) twins in\n    10 % of the lines gave T about 4 against a null sd 0.4: now 3 %; (c) the plants stood on the manuscript and so\n    carried its own line signal (blind twins T 0.64, not seen): now on the manuscript shuffled inside every page. Test 1:\n    the rule null had draws/4 rule plants, too few for a rank p under 0.0125: now as many as the draws.",
+  "checks": [
+   {
+    "candidates": "plant partial",
+    "condition": "z rank >= 2.2414",
+    "name": "plant partial",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant rule",
+    "condition": "z rank < 2.2414",
+    "name": "plant rule",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant random",
+    "condition": "z rank < 2.2414",
+    "name": "plant random",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "z rank >= 2.2414",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant partial",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "I(Q;E|U) against Q shuffled in page and U. dependence I(Q;U): rule and partial plants seen in >= 90 %, random not seen in >= 90 %; the book seen (I160\n    found 0.214 bits on 5 pages). Not a rule (H(Q|U) above the rule plants): partial and random plants seen, rule plants\n    (a fresh set) not seen; the book seen, so q is NOT a rule of the unit after o (qok 79 and ok 62 words on I160's 5\n    pages already say so). Previous word end I(Q;E|U): partial seen, rule and random not; the book seen (I160 0.111 bits).",
+  "show": [
+   "value",
+   "null mean",
+   "null sd",
+   "excess",
+   "z",
+   "p",
+   "z rank"
+  ]
+ },
+ "script": "wheel_rules.py",
+ "script sha256": "46055f87e2d6acf67eff8caa37ae655e156b9f213fd25cc0688a9b2e468b78da",
+ "seed": 20261101,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "cf5c3a415ceb60a647863b64b787691ea4987ae06b0a796221bf33dcc364ae77"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  I(Q;E|U) against Q shuffled in page and U. dependence I(Q;U): rule and partial plants seen in >= 90 %, random not seen in >= 90 %; the book seen (I160
+      found 0.214 bits on 5 pages). Not a rule (H(Q|U) above the rule plants): partial and random plants seen, rule plants
+      (a fresh set) not seen; the book seen, so q is NOT a rule of the unit after o (qok 79 and ok 62 words on I160's 5
+      pages already say so). Previous word end I(Q;E|U): partial seen, rule and random not; the book seen (I160 0.111 bits).
+changes of the tool after an earlier look (known before this run):
+  1 Nov 2026, two probes of the plants only (no manuscript row), before this registration. Test 2: (a) the null of
+      random sets of comparison pairs let 1 of 5 page-shuffled texts through (the ring pairs share letters, four of them o,
+      and their z's move together): now fake rings (letters permuted inside frequency bands, the same shape); (b) twins in
+      10 % of the lines gave T about 4 against a null sd 0.4: now 3 %; (c) the plants stood on the manuscript and so
+      carried its own line signal (blind twins T 0.64, not seen): now on the manuscript shuffled inside every page. Test 1:
+      the rule null had draws/4 rule plants, too few for a rank p under 0.0125: now as many as the draws.
+
+test 2 pairs; ring pairs a/r, d/o, f/o, k/o, l/m, l/o, s/y, comparison pool 169
+CONTROL box.control 0.1: wheel_rules 2 pairs
+registered 2026-11-01T18:56:55Z before any measurement; rule sha256 0ec4b94e2f2fbc02c244fb2b69832504509edc610da575f78f93a66ae2a5c456
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.given",
+ "measure sha256": "e4436f7c73698fb34083e70d32f63720116ed3476e0f35adb41decd0e39de425",
+ "name": "wheel_rules 2 pairs",
+ "plant": null,
+ "rule": {
+  "changes": "1 Nov 2026, two probes of the plants only (no manuscript row), before this registration. Test 2: (a) the null of\n    random sets of comparison pairs let 1 of 5 page-shuffled texts through (the ring pairs share letters, four of them o,\n    and their z's move together): now fake rings (letters permuted inside frequency bands, the same shape); (b) twins in\n    10 % of the lines gave T about 4 against a null sd 0.4: now 3 %; (c) the plants stood on the manuscript and so\n    carried its own line signal (blind twins T 0.64, not seen): now on the manuscript shuffled inside every page. Test 1:\n    the rule null had draws/4 rule plants, too few for a rank p under 0.0125: now as many as the draws.",
+  "checks": [
+   {
+    "candidates": "plant twins",
+    "condition": "z rank >= 2.2414",
+    "name": "plant twins",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant blind",
+    "condition": "z rank < 2.2414",
+    "name": "plant blind",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant shuffled",
+    "condition": "z rank < 2.2414",
+    "name": "plant shuffled",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "z rank >= 2.2414",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant twins",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "T against random comparison pair sets. twins planted for the ring pairs seen in >= 90 %, blind twins (frequency neighbours) and the shuffled text not\n    seen in >= 90 %. The book: agentka expects not seen (I37, I76, I213: swaps of ring marks are no commoner than others\n    among similar words); similar words cluster on a line for every pair, the frequency-matched comparison removes that.",
+  "show": [
+   "value",
+   "null mean",
+   "null sd",
+   "excess",
+   "z",
+   "p",
+   "z rank"
+  ]
+ },
+ "script": "wheel_rules.py",
+ "script sha256": "46055f87e2d6acf67eff8caa37ae655e156b9f213fd25cc0688a9b2e468b78da",
+ "seed": 20261101,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "cf5c3a415ceb60a647863b64b787691ea4987ae06b0a796221bf33dcc364ae77"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  T against random comparison pair sets. twins planted for the ring pairs seen in >= 90 %, blind twins (frequency neighbours) and the shuffled text not
+      seen in >= 90 %. The book: agentka expects not seen (I37, I76, I213: swaps of ring marks are no commoner than others
+      among similar words); similar words cluster on a line for every pair, the frequency-matched comparison removes that.
+changes of the tool after an earlier look (known before this run):
+  1 Nov 2026, two probes of the plants only (no manuscript row), before this registration. Test 2: (a) the null of
+      random sets of comparison pairs let 1 of 5 page-shuffled texts through (the ring pairs share letters, four of them o,
+      and their z's move together): now fake rings (letters permuted inside frequency bands, the same shape); (b) twins in
+      10 % of the lines gave T about 4 against a null sd 0.4: now 3 %; (c) the plants stood on the manuscript and so
+      carried its own line signal (blind twins T 0.64, not seen): now on the manuscript shuffled inside every page. Test 1:
+      the rule null had draws/4 rule plants, too few for a rank p under 0.0125: now as many as the draws.
+
+test 4 first line book
+CONTROL box.control 0.1: wheel_rules 4 first line book
+registered 2026-11-01T18:56:55Z before any measurement; rule sha256 0a94d438b06c998825c95eecb910f14cdd04ef13832326e359794a2702a07fe1
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.given",
+ "measure sha256": "e4436f7c73698fb34083e70d32f63720116ed3476e0f35adb41decd0e39de425",
+ "name": "wheel_rules 4 first line book",
+ "plant": null,
+ "rule": {
+  "changes": "1 Nov 2026, two probes of the plants only (no manuscript row), before this registration. Test 2: (a) the null of\n    random sets of comparison pairs let 1 of 5 page-shuffled texts through (the ring pairs share letters, four of them o,\n    and their z's move together): now fake rings (letters permuted inside frequency bands, the same shape); (b) twins in\n    10 % of the lines gave T about 4 against a null sd 0.4: now 3 %; (c) the plants stood on the manuscript and so\n    carried its own line signal (blind twins T 0.64, not seen): now on the manuscript shuffled inside every page. Test 1:\n    the rule null had draws/4 rule plants, too few for a rank p under 0.0125: now as many as the draws.",
+  "checks": [
+   {
+    "candidates": "plant first lines",
+    "condition": "z rank >= 2.2414",
+    "name": "plant first lines",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant spread",
+    "condition": "z rank < 2.2414",
+    "name": "plant spread",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "z rank >= 2.2414",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant first lines",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "log R against the first line dealt. first lines planted seen in >= 90 %, spread not seen in >= 90 %. The book seen (P1, E13: p and f gather in the first\n    line of a paragraph beyond its first word); his four pages (20 paragraphs) probably without power.",
+  "show": [
+   "value",
+   "null mean",
+   "null sd",
+   "excess",
+   "z",
+   "p",
+   "z rank"
+  ]
+ },
+ "script": "wheel_rules.py",
+ "script sha256": "46055f87e2d6acf67eff8caa37ae655e156b9f213fd25cc0688a9b2e468b78da",
+ "seed": 20261101,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "cf5c3a415ceb60a647863b64b787691ea4987ae06b0a796221bf33dcc364ae77"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  log R against the first line dealt. first lines planted seen in >= 90 %, spread not seen in >= 90 %. The book seen (P1, E13: p and f gather in the first
+      line of a paragraph beyond its first word); his four pages (20 paragraphs) probably without power.
+changes of the tool after an earlier look (known before this run):
+  1 Nov 2026, two probes of the plants only (no manuscript row), before this registration. Test 2: (a) the null of
+      random sets of comparison pairs let 1 of 5 page-shuffled texts through (the ring pairs share letters, four of them o,
+      and their z's move together): now fake rings (letters permuted inside frequency bands, the same shape); (b) twins in
+      10 % of the lines gave T about 4 against a null sd 0.4: now 3 %; (c) the plants stood on the manuscript and so
+      carried its own line signal (blind twins T 0.64, not seen): now on the manuscript shuffled inside every page. Test 1:
+      the rule null had draws/4 rule plants, too few for a rank p under 0.0125: now as many as the draws.
+
+test 4 first line his pages
+CONTROL box.control 0.1: wheel_rules 4 first line his pages
+registered 2026-11-01T18:56:55Z before any measurement; rule sha256 28355834a8efd7cf6d659e0217061e2a00863f3eeb1dfd5aa1afc5ca95270197
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.given",
+ "measure sha256": "e4436f7c73698fb34083e70d32f63720116ed3476e0f35adb41decd0e39de425",
+ "name": "wheel_rules 4 first line his pages",
+ "plant": null,
+ "rule": {
+  "changes": "1 Nov 2026, two probes of the plants only (no manuscript row), before this registration. Test 2: (a) the null of\n    random sets of comparison pairs let 1 of 5 page-shuffled texts through (the ring pairs share letters, four of them o,\n    and their z's move together): now fake rings (letters permuted inside frequency bands, the same shape); (b) twins in\n    10 % of the lines gave T about 4 against a null sd 0.4: now 3 %; (c) the plants stood on the manuscript and so\n    carried its own line signal (blind twins T 0.64, not seen): now on the manuscript shuffled inside every page. Test 1:\n    the rule null had draws/4 rule plants, too few for a rank p under 0.0125: now as many as the draws.",
+  "checks": [
+   {
+    "candidates": "plant first lines",
+    "condition": "z rank >= 2.2414",
+    "name": "plant first lines",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": "plant spread",
+    "condition": "z rank < 2.2414",
+    "name": "plant spread",
+    "summary": "at least 0.9"
+   }
+  ],
+  "holds": "z rank >= 2.2414",
+  "power": {
+   "effect": "excess",
+   "power": 0.8,
+   "reference": "plant first lines",
+   "sd": "null sd",
+   "share": 0.5
+  },
+  "prediction": "log R against the first line dealt. first lines planted seen in >= 90 %, spread not seen in >= 90 %. The book seen (P1, E13: p and f gather in the first\n    line of a paragraph beyond its first word); his four pages (20 paragraphs) probably without power.",
+  "show": [
+   "value",
+   "null mean",
+   "null sd",
+   "excess",
+   "z",
+   "p",
+   "z rank"
+  ]
+ },
+ "script": "wheel_rules.py",
+ "script sha256": "46055f87e2d6acf67eff8caa37ae655e156b9f213fd25cc0688a9b2e468b78da",
+ "seed": 20261101,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "cf5c3a415ceb60a647863b64b787691ea4987ae06b0a796221bf33dcc364ae77"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  log R against the first line dealt. first lines planted seen in >= 90 %, spread not seen in >= 90 %. The book seen (P1, E13: p and f gather in the first
+      line of a paragraph beyond its first word); his four pages (20 paragraphs) probably without power.
+changes of the tool after an earlier look (known before this run):
+  1 Nov 2026, two probes of the plants only (no manuscript row), before this registration. Test 2: (a) the null of
+      random sets of comparison pairs let 1 of 5 page-shuffled texts through (the ring pairs share letters, four of them o,
+      and their z's move together): now fake rings (letters permuted inside frequency bands, the same shape); (b) twins in
+      10 % of the lines gave T about 4 against a null sd 0.4: now 3 %; (c) the plants stood on the manuscript and so
+      carried its own line signal (blind twins T 0.64, not seen): now on the manuscript shuffled inside every page. Test 1:
+      the rule null had draws/4 rule plants, too few for a rank p under 0.0125: now as many as the draws.
+
+##############################################################################################################
+TEST 1: q as a rule of qokar (r1:39)
+
+(a) WHAT q STANDS BEFORE (high = k t p f and the benches)
+  all  q words  5326: before o + high  84.2%, o + other  13.5%, not before o  2.3% | q among o-words: o + high  50.8% (4486/8837), o + other  20.2% (717/3556)
+  -    q words   114: before o + high  80.7%, o + other  17.5%, not before o  1.8% | q among o-words: o + high  79.3% (92/116), o + other  42.6% (20/47)
+  1    q words  1018: before o + high  80.0%, o + other  17.2%, not before o  2.8% | q among o-words: o + high  44.6% (814/1825), o + other  20.1% (175/871)
+  2    q words  2119: before o + high  83.7%, o + other  14.2%, not before o  2.1% | q among o-words: o + high  59.5% (1774/2980), o + other  20.0% (301/1506)
+  3    q words  1938: before o + high  87.0%, o + other  10.9%, not before o  2.1% | q among o-words: o + high  46.8% (1686/3604), o + other  20.2% (211/1042)
+  4    q words    36: before o + high  72.2%, o + other  16.7%, not before o 11.1% | q among o-words: o + high  26.5% (26/98), o + other  12.0% (6/50)
+  5    q words   101: before o + high  93.1%, o + other   4.0%, not before o  3.0% | q among o-words: o + high  43.9% (94/214), o + other  10.0% (4/40)
+  book, q-words / o-words by the unit after o: k 3079/5123, t 1099/2959, l 246/1747, r 29/570, p 164/473, d 122/343, e 124/227, # 51/197, a 49/113, f 40/103, ckh 69/101, i 12/87, ch 25/81, cth 27/61, s 9/49, o 30/36
+
+(b) INFORMATION (book, 12393 o-words, q in 42.0%): H(Q) 0.981 bits, I(Q;U) 0.114, H(Q|U) 0.867 (88% of the uncertainty left), I(Q;E|U) 0.099, I(Q;L|U) 0.015; a rule with 4% slips leaves about 0.242
+
+==============================================================================================================
+CONTROL TABLE (wheel_rules 1 q dependence): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                  null mean                    null sd                     excess                          z                          p                     z rank
+  plant rule                      20     0.7024 [0.6847 0.7200]     0.0036 [0.0034 0.0038]     0.0008 [0.0007 0.0009]     0.6987 [0.6812 0.7163]              893 [794 970]     0.0050 [0.0050 0.0050]        2.576 [2.576 2.576]
+  plant partial                   20     0.2598 [0.2479 0.2743]     0.0026 [0.0024 0.0028]     0.0006 [0.0005 0.0007]     0.2572 [0.2452 0.2715]              396 [357 461]     0.0050 [0.0050 0.0050]        2.576 [2.576 2.576]
+  plant random                    20     0.0022 [0.0014 0.0045]     0.0026 [0.0024 0.0029]     0.0006 [0.0005 0.0008]   -0.0003 [-0.0011 0.0017]     -0.5025 [-1.859 2.641]     0.6750 [0.0100 0.9800]     -0.4538 [-2.054 2.326]
+  book                             1                     0.1144                     0.0026                     0.0006                     0.1118                        180                     0.0005                      3.291
+  place in line I(Q;L|U) (beside)     1                     0.0150                     0.0064                     0.0006                     0.0086                     14.865                     0.0005                      3.291
+  hand 1 (beside)                  1                     0.1117                     0.0077                     0.0020                     0.1040                     53.305                     0.0050                      2.576
+  hand 2 (beside)                  1                     0.1644                     0.0068                     0.0016                     0.1576                     96.051                     0.0050                      2.576
+  hand 3 (beside)                  1                     0.1068                     0.0039                     0.0012                     0.1029                     86.016                     0.0050                      2.576
+  hand 5 (beside)                  1                     0.1463                     0.0432                     0.0159                     0.1031                      6.491                     0.0050                      2.576
+
+CHECKS (fixed in the registration)
+  plant rule z rank >= 2.2414 over plant rule (at least 0.9): 20 of 20 satisfy it  -> pass
+  plant partial z rank >= 2.2414 over plant partial (at least 0.9): 20 of 20 satisfy it  -> pass
+  plant random z rank < 2.2414 over plant random (at least 0.9): 19 of 20 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant partial', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z rank >= 2.2414 per unit)
+  book                 value +3.291  power 1.00, effect seen at power 0.001911 = 0.01 of the reference  -> holds (z rank >= 2.2414)
+  VERDICT: holds
+  rule sha256 012934686997241e6e5926f22084921b05596b25052140f29474dc4cd778bf68, registered 2026-11-01T18:56:55Z; 66 rows, 90 s
+
+==============================================================================================================
+CONTROL TABLE (wheel_rules 1 q not a rule): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                  null mean                    null sd                     excess                          z                          p                     z rank
+  plant rule                      20     0.2408 [0.2225 0.2579]     0.2408 [0.2408 0.2408]     0.0081 [0.0081 0.0081]   -0.0000 [-0.0184 0.0170]     -0.0048 [-2.257 2.090]     0.5052 [0.0190 0.9840]     -0.0132 [-2.144 2.075]
+  plant partial                   20     0.7335 [0.7203 0.7462]     0.2408 [0.2408 0.2408]     0.0081 [0.0081 0.0081]     0.4926 [0.4794 0.5053]     60.500 [58.880 62.063]     0.0005 [0.0005 0.0005]        3.291 [3.291 3.291]
+  plant random                    20     0.9781 [0.9758 0.9821]     0.2408 [0.2408 0.2408]     0.0081 [0.0081 0.0081]     0.7372 [0.7350 0.7413]     90.542 [90.270 91.038]     0.0005 [0.0005 0.0005]        3.291 [3.291 3.291]
+  book                             1                     0.8670                     0.2408                     0.0081                     0.6261                     76.899                     0.0005                      3.291
+
+CHECKS (fixed in the registration)
+  plant partial z rank >= 2.2414 over plant partial (at least 0.9): 20 of 20 satisfy it  -> pass
+  plant random z rank >= 2.2414 over plant random (at least 0.9): 20 of 20 satisfy it  -> pass
+  plant rule z rank < 2.2414 over plant rule (at least 0.9): 20 of 20 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant partial', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z rank >= 2.2414 per unit)
+  book                 value +3.291  power 1.00, effect seen at power 0.0251 = 0.05 of the reference  -> holds (z rank >= 2.2414)
+  VERDICT: holds
+  rule sha256 1b35d07cdfdb7d3866559d8b9ebc4d70e889966fae27837d179cbe35f477c753, registered 2026-11-01T18:56:55Z; 61 rows, 90 s
+
+==============================================================================================================
+CONTROL TABLE (wheel_rules 1 q previous end): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                  null mean                    null sd                     excess                          z                          p                     z rank
+  plant rule                      20     0.0076 [0.0067 0.0104]     0.0079 [0.0070 0.0095]     0.0007 [0.0006 0.0008]   -0.0001 [-0.0012 0.0010]     -0.1763 [-1.548 1.409]     0.5725 [0.0850 0.9500]     -0.1834 [-1.645 1.372]
+  plant partial                   20     0.0458 [0.0415 0.0515]     0.0134 [0.0117 0.0151]     0.0009 [0.0008 0.0010]     0.0322 [0.0281 0.0370]     34.883 [30.821 41.236]     0.0050 [0.0050 0.0050]        2.576 [2.576 2.576]
+  plant random                    20     0.0154 [0.0135 0.0184]     0.0156 [0.0147 0.0171]     0.0010 [0.0009 0.0012]   -0.0004 [-0.0023 0.0016]     -0.3440 [-2.077 1.734]     0.6250 [0.0550 0.9950]     -0.3196 [-2.576 1.598]
+  book                             1                     0.0990                     0.0213                     0.0013                     0.0777                     60.014                     0.0005                      3.291
+
+CHECKS (fixed in the registration)
+  plant partial z rank >= 2.2414 over plant partial (at least 0.9): 20 of 20 satisfy it  -> pass
+  plant rule z rank < 2.2414 over plant rule (at least 0.9): 20 of 20 satisfy it  -> pass
+  plant random z rank < 2.2414 over plant random (at least 0.9): 20 of 20 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant partial', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z rank >= 2.2414 per unit)
+  book                 value +3.291  power 1.00, effect seen at power 0.003993 = 0.12 of the reference  -> holds (z rank >= 2.2414)
+  VERDICT: holds
+  rule sha256 6e15c08bb07c68cd7afcfc8e6efd7e102c4a1a4945940f71f534a15f34f82489, registered 2026-11-01T18:56:55Z; 61 rows, 90 s
+
+##############################################################################################################
+TEST 2: the pairs of marks of ring 1 as rewrite rules
+  blind pairs (a frequency neighbour of each ring pair): ckh/r, sh/t, ckh/y, cth/s, k/r, k/sh, l/y
+
+RING PAIRS (book, interior words): O / E / rho / frequency-matched z per scale
+  a/r    M     1001  line       3 /     0.3 / +1.478 / z +2.84 | adjacent       3 /     0.9 / +0.926 / z +1.57 | page      15 /    12.6 / +0.169 / z +0.23
+  d/o    M    27175  line      14 /     8.7 / +0.457 / z +0.68 | adjacent      34 /    26.4 / +0.250 / z +0.46 | page     248 /   196.7 / +0.231 / z +0.58
+  f/o    M      315  line       0 /     0.0 / +0.000 / z -0.23 | adjacent       0 /     0.0 / +0.000 / z -0.10 | page       0 /     3.2 / -1.989 / z -2.21
+  k/o    M     6383  line       4 /     1.7 / +0.714 / z +1.63 | adjacent       7 /     5.1 / +0.296 / z +0.62 | page      58 /    68.2 / -0.160 / z -1.07
+  l/m    M    20748  line      15 /    10.3 / +0.364 / z +0.20 | adjacent      40 /    31.5 / +0.234 / z +0.21 | page     253 /   173.2 / +0.378 / z +1.27
+  l/o    M    57707  line      51 /    27.2 / +0.621 / z +2.38 | adjacent     105 /    82.6 / +0.238 / z +0.85 | page    1216 /   776.9 / +0.448 / z +2.90
+  s/y    M    67240  line      22 /    17.5 / +0.221 / z +0.42 | adjacent      70 /    52.9 / +0.277 / z +0.95 | page     464 /   480.0 / -0.034 / z -1.28
+  comparison pool, line: rho median +0.126 [-1.282 +1.464], corr(rho, log M) +0.14
+
+EXAMPLES (interior words on one line): minimal pair, O on a line, E, a line
+  a/r             a ~ r          O    3 E   0.2  f108v.14: qokeey lo r aiin chey keear a ral olaiin chedy
+  a/r            al ~ rl         O    0 E   0.1  
+  d/o             d ~ o          O    4 E   1.3  f13v.8: otchy daiin y dain ykol okchy o kald d y taiin
+  d/o         daiin ~ oaiin      O    3 E   2.5  f101r.7: cphoar oaiin ypcholy daiin otaiin otaiin yfolaiin ?cheolain ypchey ypeody shotey odarin sheoor sheor ckheey ykeey qokchey cholp cheol dy
+  d/o            dl ~ ol         O    2 E   1.6  f81v.17: sshkchdy chedy ol shedy qolchedy qokain chckhy dl ral
+  k/o             k ~ o          O    1 E   0.3  f24v.1: tchodar chocfhey opom shod chcphy opshody ocphoraiin o k o?am
+  k/o          shek ~ sheo       O    1 E   0.1  f46r.2: sodaiin sheeoly qoor sheo teoly chckhy daiin shek sheet shedy xor aiin sheckhy
+  k/o          keey ~ oeey       O    1 E   0.1  f112r.7: taiin olkeedy qoteo l oeey keey qokeey oteedyram
+  l/m           dal ~ dam        O    5 E   2.7  f24r.16: sham okeal dal dam dal
+  l/m          chal ~ cham       O    2 E   0.2  f3r.4: schey chor chal cham cham cho
+  l/m          otal ~ otam       O    2 E   1.1  f33v.2: kchdy dam dy oky otal dain chdy ytam otam cham
+  l/o             l ~ o          O   26 E   6.9  f1v.1: kchsy chydaiin ol o l tchey char cfhar am
+  l/o        lkaiin ~ okaiin     O    6 E   4.5  f105v.37: yshey ckhy sheo qoeeo lkaiin chs okol tchdy sheeey okaiin ar aildy
+  l/o         lkeey ~ okeey      O    5 E   3.3  f79v.37: pol ol shal kain okeey lkeey qokal otchsdy okeshdy
+  s/y             s ~ y          O   14 E   9.1  f6v.4: y shckhy ytchoy s os y dady dchy dey okody ytody
+  s/y          ches ~ chey       O    5 E   3.3  f30r.1: okeeesy chey shorchey fcheody shey tchy ches d o shey
+  s/y           ees ~ eey        O    1 E   0.1  f3v.4: qodar ees eey kcheol okal do r chear een
+
+==============================================================================================================
+CONTROL TABLE (wheel_rules 2 pairs): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                  null mean                    null sd                     excess                          z                          p                     z rank
+  plant twins                     20        3.438 [2.153 4.786]    0.0047 [-0.1733 0.1776]     0.4128 [0.3401 0.4832]        3.412 [2.130 4.716]       8.055 [5.385 10.353]     0.0005 [0.0005 0.0005]        3.291 [3.291 3.291]
+  plant blind                     20   -0.2888 [-0.6385 0.3123]    0.0639 [-0.1665 0.3372]     0.5027 [0.4476 0.9219]   -0.3968 [-0.6703 0.4788]     -0.6274 [-1.331 1.070]     0.7452 [0.1220 0.9415]     -0.6611 [-1.567 1.165]
+  plant shuffled                  20   -0.0657 [-0.8195 0.7635]   -0.0421 [-0.2696 0.1668]     0.4182 [0.3366 0.5345]   -0.0145 [-0.7999 0.7982]     -0.0413 [-1.806 1.926]     0.5323 [0.0230 0.9685]     -0.0818 [-1.859 1.995]
+  book, line                       1                      1.131                     0.0493                     0.4105                      1.082                      2.635                     0.0035                      2.697
+  book, adjacent (beside)          1                     0.6515                     0.0026                     0.3991                     0.6488                      1.626                     0.0480                      1.665
+  book, page (beside)              1                     0.0591                    -0.0230                     0.3575                     0.0821                     0.2296                     0.4170                     0.2096
+  book, line, edge words in (beside)     1                      1.117                     0.0728                     0.3870                      1.045                      2.699                     0.0005                      3.291
+  without the commonest minimal pair of each (post hoc)     1                     0.1476                     0.0336                     0.4073                     0.1140                     0.2798                     0.3995                     0.2546
+  without page f102v2 (post hoc)     1                      1.049                     0.0124                     0.4201                      1.037                      2.467                     0.0025                      2.807
+  without one-letter words (post hoc)     1                     0.3707                     0.0059                     0.4494                     0.3648                     0.8118                     0.2160                     0.7858
+  half 1 (pages alternately) (post hoc)     1                     0.8052                     0.1785                     0.4728                     0.6266                      1.325                     0.0975                      1.296
+  half 2 (pages alternately) (post hoc)     1                     0.9733                    -0.0687                     0.3921                      1.042                      2.658                     0.0125                      2.241
+
+CHECKS (fixed in the registration)
+  plant twins z rank >= 2.2414 over plant twins (at least 0.9): 20 of 20 satisfy it  -> pass
+  plant blind z rank < 2.2414 over plant blind (at least 0.9): 20 of 20 satisfy it  -> pass
+  plant shuffled z rank < 2.2414 over plant shuffled (at least 0.9): 20 of 20 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant twins', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z rank >= 2.2414 per unit)
+  book, line           value +2.697  power 0.97, effect seen at power 1.266 = 0.37 of the reference  -> holds (z rank >= 2.2414)
+  VERDICT: holds
+  rule sha256 0ec4b94e2f2fbc02c244fb2b69832504509edc610da575f78f93a66ae2a5c456, registered 2026-11-01T18:56:55Z; 69 rows, 168 s
+
+##############################################################################################################
+TEST 4: p and f in the first line of a paragraph
+
+RATES (p/f per 1000 units, first word of every line left out): first line / other lines
+  book               39.5 /    3.0  (pf 1469, units 135938)
+  his pages          60.4 /    5.2  (pf 69, units 4631)
+  his pages in ZL    60.3 /    5.2  (pf 69, units 4643)
+  ZL                 39.5 /    3.0  (pf 1469, units 135950)
+  section A          26.7 /    2.9  (18 paragraphs)
+  section B          30.9 /    2.0  (94 paragraphs)
+  section C          35.3 /    5.3  (24 paragraphs)
+  section H          51.3 /    3.9  (247 paragraphs)
+  section P          36.7 /    0.8  (44 paragraphs)
+  section S          33.1 /    2.2  (292 paragraphs)
+  section T          70.4 /    6.4  (31 paragraphs)
+
+==============================================================================================================
+CONTROL TABLE (wheel_rules 4 first line book): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                  null mean                    null sd                     excess                          z                          p                     z rank
+  plant first lines               20     0.4902 [0.3354 0.6423]     0.0989 [0.0787 0.1297]     0.0624 [0.0567 0.0697]     0.3876 [0.2567 0.5126]        6.196 [4.296 9.042]     0.0050 [0.0050 0.0050]        2.576 [2.576 2.576]
+  plant spread                    20    0.1263 [-0.0208 0.2698]     0.0831 [0.0640 0.1114]     0.0615 [0.0578 0.0666]    0.0430 [-0.1088 0.1803]      0.6964 [-1.814 3.035]     0.2475 [0.0100 0.9750]      0.6826 [-1.960 2.326]
+  book                             1                      2.588                     0.1943                     0.0922                      2.394                     25.978                     0.0005                      3.291
+  ZL (beside)                      1                      2.588                     0.1897                     0.0906                      2.399                     26.469                     0.0005                      3.291
+  book, first words in (beside)     1                      2.729                     0.2170                     0.0857                      2.512                     29.313                     0.0005                      3.291
+  section A (beside)               1                      2.208                     -1.544                      4.839                      3.752                     0.7753                     0.0040                      2.652
+  section B (beside)               1                      2.752                     0.1677                     0.2934                      2.584                      8.806                     0.0005                      3.291
+  section C (beside)               1                      1.890                     0.3679                     0.4723                      1.522                      3.222                     0.0005                      3.291
+  section H (beside)               1                      2.568                     0.1257                     0.1685                      2.443                     14.496                     0.0005                      3.291
+  section P (beside)               1                      3.793                     0.0063                     0.4659                      3.787                      8.127                     0.0005                      3.291
+  section S (beside)               1                      2.694                     0.2125                     0.1445                      2.482                     17.173                     0.0005                      3.291
+  section T (beside)               1                      2.399                     0.1815                     0.3652                      2.218                      6.073                     0.0005                      3.291
+
+CHECKS (fixed in the registration)
+  plant first lines z rank >= 2.2414 over plant first lines (at least 0.9): 20 of 20 satisfy it  -> pass
+  plant spread z rank < 2.2414 over plant spread (at least 0.9): 18 of 20 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant first lines', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z rank >= 2.2414 per unit)
+  book                 value +3.291  power 0.44, effect seen at power 0.2841 = 0.73 of the reference  -> holds (z rank >= 2.2414)
+  VERDICT: holds
+  rule sha256 0a94d438b06c998825c95eecb910f14cdd04ef13832326e359794a2702a07fe1, registered 2026-11-01T18:56:55Z; 50 rows, 173 s
+
+==============================================================================================================
+CONTROL TABLE (wheel_rules 4 first line his pages): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      value                  null mean                    null sd                     excess                          z                          p                     z rank
+  plant first lines               20     0.5083 [0.0893 0.9211]    0.1339 [-0.0582 0.3765]     0.3301 [0.2451 0.4095]    0.4603 [-0.0807 0.6953]      1.335 [-0.2429 2.120]     0.0850 [0.0050 0.5750]      1.379 [-0.1891 2.576]
+  plant spread                    20    0.0893 [-0.3474 0.6536]     0.1058 [0.0081 0.2238]     0.3234 [0.2653 0.3749]    0.0324 [-0.5041 0.4717]      0.1004 [-1.900 1.531]     0.4925 [0.0600 0.9700]      0.0188 [-1.881 1.555]
+  his pages                        1                      2.446                     0.1887                     0.4773                      2.257                      4.729                     0.0005                      3.291
+  his pages in ZL (beside)         1                      2.447                     0.1914                     0.5981                      2.256                      3.772                     0.0005                      3.291
+  his pages, first words in (beside)     1                      2.640                     0.2523                     0.4991                      2.388                      4.785                     0.0005                      3.291
+
+CHECKS (fixed in the registration)
+  plant first lines z rank >= 2.2414 over plant first lines (at least 0.9): 1 of 20 satisfy it  -> FAIL
+  plant spread z rank < 2.2414 over plant spread (at least 0.9): 20 of 20 satisfy it  -> pass
+
+POWER: the effect to see = 0.5 x the median excess of 'plant first lines', at power 0.8, against each unit's null sd (null sd)
+
+VERDICT (rule: z rank >= 2.2414 per unit)
+  his pages            value +3.291  power 0.04, effect seen at power 1.472 = 3.20 of the reference  -> holds (z rank >= 2.2414)
+  VERDICT: control failed (checks failed: plant first lines; the units' words are not a verdict)
+  rule sha256 28355834a8efd7cf6d659e0217061e2a00863f3eeb1dfd5aa1afc5ca95270197, registered 2026-11-01T18:56:55Z; 43 rows, 174 s
+
+##############################################################################################################
+TEST 3: where the leg of 172 points (description, no verdict)
+
+  quarter 1: 172 = row place 16 (from 0) at 40.20 to 43.10 degrees; RemoteFox: sh or ofol
+    leg        centre (2336, 784) r 908 at 42.02 deg; tilt +70.7 deg from the ray (+ clockwise), spread +-10.8 deg
+      ring 1 inner  at   60.20 deg: gap sh | ofol
+      ring 1 middle at   63.28 deg: ofol
+      ring 1 outer  at   65.94 deg: ofol
+      tilt -5: ring 1 middle ['60.5 gap sh | ofol']
+      tilt +5: ring 1 middle ['66.5 ofol']
+
+  quarter 2: 172 = row place 33 (from 0) at 129.85 to 133.00 degrees; RemoteFox: dkals (drawn, then bent away from oty)
+    leg        centre (2414, 2083) r 927 at 132.27 deg; tilt +37.2 deg from the ray (+ clockwise), spread +-9.8 deg
+      ring 1 inner  at  138.20 deg: dkals
+      ring 1 middle at  139.67 deg: dkals
+      ring 1 outer  at  141.00 deg: dkals
+      ring 3 inner  at  115.07 deg: chedaiin
+      ring 3 middle at  119.63 deg: chedaiin
+      ring 3 outer  at  123.33 deg: gap chedaiin | k
+      tilt -5: ring 1 middle ['138.5 dkals']
+      tilt +5: ring 1 middle ['141.0 dkals']
+    upper part centre (2410, 2071) r 917 at 131.90 deg; tilt +64.3 deg from the ray (+ clockwise), spread +-16.4 deg
+      ring 1 inner  at  146.31 deg: oty
+      ring 1 middle at  149.12 deg: pchchy
+      ring 1 outer  at  151.57 deg: pchchy
+      tilt -5: ring 1 middle ['146.9 oty']
+      tilt +5: ring 1 middle ['151.7 pchchy']
+    lower part centre (2415, 2094) r 935 at 132.73 deg; tilt +13.8 deg from the ray (+ clockwise), spread +-19.1 deg
+      ring 1 inner  at  134.61 deg: dkals
+      ring 1 middle at  135.12 deg: dkals
+      ring 1 outer  at  135.60 deg: dkals
+      ring 3 inner  at  127.66 deg: k
+      ring 3 middle at  128.83 deg: gap k | chety
+      ring 3 outer  at  129.86 deg: gap k | chety
+      tilt -5: ring 1 middle ['134.2 dkals']
+      tilt +5: ring 1 middle ['136.0 dkals']
+
+  quarter 3: 172 = row place 50 (from 0) at 215.20 to 218.40 degrees; RemoteFox: qokar
+    leg        centre (1174, 2191) r 918 at 217.10 deg; tilt +53.0 deg from the ray (+ clockwise), spread +-9.0 deg
+      ring 1 inner  at  227.34 deg: qokar
+      ring 1 middle at  229.56 deg: qokar
+      ring 1 outer  at  231.53 deg: gap qokar | okal
+      ring 3 middle at  183.09 deg: tchor
+      ring 3 outer  at  199.67 deg: sh
+      tilt -5: ring 1 middle ['227.9 qokar']
+      tilt +5: ring 1 middle ['231.5 gap qokar | okal']
+
+  quarter 4: 172 = row place 67 (from 0) at 297.30 to 300.00 degrees; RemoteFox: (not named)
+    leg        centre (918, 1006) r 928 at 299.21 deg; tilt +58.6 deg from the ray (+ clockwise), spread +-10.6 deg
+      ring 1 inner  at  310.64 deg: gap v | saly
+      ring 1 middle at  313.20 deg: saly
+      ring 1 outer  at  315.46 deg: saly
+      tilt -5: ring 1 middle ['311.3 gap v | saly']
+      tilt +5: ring 1 middle ['315.3 saly']
+
+USAGE OF THE ITEMS HIT ON RING 1 (35048 tokens): whole words, words holding it as a run, pieces of the cheapest decompositions (rank among all items of the ring / among its word items; 1 = most used)
+  quarter 1: r1:18 ofol     whole       0 rank 44.5/51 25.0/30 | runs       7 rank 34.5/51 16.5/30 | pieces    1734 rank  7.0/51  7.0/30
+  quarter 2: r1:27 dkals    whole       0 rank 44.5/51 25.0/30 | runs       0 rank 46.5/51 26.0/30 | pieces     498 rank 25.0/51 25.0/30
+  quarter 3: r1:39 qokar    whole     157 rank  8.0/51  3.0/30 | runs     160 rank 25.0/51  7.0/30 | pieces    6135 rank  1.0/51  1.0/30
+  quarter 4: r1:1 saly     whole       2 rank 35.0/51 18.0/30 | runs       5 rank 36.0/51 18.0/30 | pieces     764 rank 21.0/51 21.0/30
+  every item of ring 1 and ring 3: ring:place text whole runs pieces
+    1:0 v 0 1 0; 1:1 saly 2 5 764; 1:2 soeos 0 0 504; 1:3 vs 0 0 49; 1:4 ar 329 2830 184; 1:5 okees 9 19 754; 1:6 o 146 19780 50; 1:7 d 45 11499 32; 1:8 soefchees 0 0 1962; 1:9 l 165 9043 115; 1:10 m 18 1050 117; 1:11 sos 3 7 261; 1:12 okey 55 184 1041; 1:13 defo 0 0 149; 1:14 f 1 354 16; 1:15 o 146 19780 50; 1:16 rkedam 0 0 858; 1:17 sh 19 4233 346; 1:18 ofol 0 7 1734; 1:19 sar 69 108 356; 1:20 ddal 0 1 408; 1:21 yty 20 40 947; 1:22 s 308 2230 49; 1:23 y 257 15293 241; 1:24 daiir 16 29 568; 1:25 otey 42 77 866; 1:26 dshdy 3 3 1849; 1:27 dkals 0 0 498; 1:28 oty 103 274 778; 1:29 pchchy 0 0 2442; 1:30 a 6 12407 16; 1:31 r 138 6346 48; 1:32 opaiin 9 18 1352; 1:33 dal 212 652 366; 1:34 karody 1 1 1944; 1:35 v 0 1 0; 1:36 r 138 6346 48; 1:37 okeey 159 502 2665; 1:38 daram 7 10 765; 1:39 qokar 157 160 6135; 1:40 okal 133 443 807; 1:41 okal 133 443 807; 1:42 d 45 11499 32; 1:43 o 146 19780 50; 1:44 l 165 9043 115; 1:45 shkeal 0 0 809; 1:46 dydas 0 0 1442; 1:47 o 146 19780 50; 1:48 k 5 9146 70; 1:49 sher 0 0 894; 1:50 saiin 121 150 984
+    3:0 daiin 817 1346 1206; 3:1 otey 42 77 866; 3:2 ofchey 3 4 1969; 3:3 shes 5 18 913; 3:4 o 146 19780 50; 3:5 d 45 11499 32; 3:6 okeeod 0 40 925; 3:7 l 165 9043 115; 3:8 o 146 19780 50; 3:9 lkeeol 2 7 3387; 3:10 dkedar 0 0 669; 3:11 yf 0 22 272; 3:12 aros 0 1 352; 3:13 s 308 2230 49; 3:14 y 257 15293 241; 3:15 chedaiin 33 50 3281; 3:16 k 5 9146 70; 3:17 chety 22 28 1260; 3:18 x 0 22 7; 3:19 deeodal 0 0 738; 3:20 vo 0 1 51; 3:21 tchor 21 66 4629; 3:22 sh 19 4233 346; 3:23 kedar 3 20 629; 3:24 dal 212 652 366; 3:25 @172; 0 0 0; 3:26 daiin 817 1346 1206; 3:27 aiin 459 3684 679; 3:28 otal 124 254 1071; 3:29 daro 0 18 413; 3:30 v 0 1 0
+
+  pointers needed, target and measure fixed in advance, z rank >= 2.24: mean percentile 0.6: 42, mean percentile 0.65: 19, mean percentile 0.75: 7, mean percentile 0.9: 3
+
+FAMILY: 4 tests, alpha 0.05 -> per test 0.0125 (z rank >= 2.2414); Holm-adjusted p:
+  1 q dependence (book)          p 0.0005  Holm 0.0020  seen
+  4 p/f first line (book)        p 0.0005  Holm 0.0020  seen
+  2 ring pairs (book, line)      p 0.0035  Holm 0.0070  seen
+  3 leg of 172                   p 1.0000  Holm 1.0000  not seen
