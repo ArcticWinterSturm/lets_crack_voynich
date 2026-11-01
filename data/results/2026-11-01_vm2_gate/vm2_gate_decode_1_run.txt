@@ -1,0 +1,10 @@
+VM2's gate: does the profile legacy (an old program as macros of the eight instructions, legacy.py) do exactly what
+core build x86_64_fma; old interpreter x86_64_fma; workers 12; seed 1101
+
+part 1 of 2 (every 2-th task from the 1-th, 317 of 635)
+
+floor decode: 36250 programs, 10403750 words read back compared, 0 differences (1576 s)
+  old: 1059 words/s in the native call (one core)
+  vm2: 3331 words/s in the native call (one core)
+
+gate: PASSED, 0 differences
