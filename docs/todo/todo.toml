@@ -7,6 +7,17 @@
 # „Pohled …“ oddílu), fakta (kódy FAKTA zmíněné v položce). Pořadí položek = pořadí na stránce.
 
 [[ukol]]
+id = "T141"
+priorita = "P2"
+oddil = "Od RemoteFoxe"
+nazev = "Popisky mapy růžic: volná záměna znaků řady pod každým nastavením kola"
+remotefox = true
+co = "(RemoteFox 26. 10.: pod nastaveními kola vycházejí popisky mapy jako náhodné řetězce, `oteoly` -> `engedh`, `ydekam` -> `hcgtus`, ale stroj předpokládá místo -> písmeno jako abecedu v pořadí od jednoho ze 17 startů.) Pro každé nastavení vyřešit volnou záměnu 17 tříd řady nad všemi popisky fRos naráz a podívat se, jestli se čtou jako jazyk. Stroj nejpřísnější z `rosette_known_text`: prstence 3 a 4 otočené o sigma kliků a krok po každém kusu (340 nastavení), všechna rozřezání popisku na kusy kola. Skript `rosette_subst_after_wheel.py` z 26. 10. běžel jen kouřově (FAKTA I229, zastaveno) a větev `subst_wheel` je 2. 11. smazaná; jde o nový skript nad VM2, až bude unittest záměny procházet."
+pohled = "2. 11."
+stav = "2. 11.: nikdo na tom nedělá; přesunuto sem z větve subst_wheel (RemoteFox: „to asi vyhoď úplně a přesuň do todo“)."
+fakta = ["I229"]
+
+[[ukol]]
 id = "T140"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
