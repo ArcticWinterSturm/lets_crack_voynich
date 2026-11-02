@@ -12,6 +12,9 @@ Input    the letter's sign on ring 2 (the row of 17, place k of a quarter = lett
          RemoteFox's example: the first) or in any of the four, the scribe's choice (`any`: four homophones).
 Steps    from the line through the middle of the sign (the thread from the centre):
            below / above   what the thread crosses on the next ring inward / outward ("pod / nad")
+           thread1..4      what the thread crosses on that ring, whatever lies between ("opiš znak ze 4 pod tím"
+                           from the row: one step across a gap of ring 3; two `below` stay in the space as well, the
+                           same code book when both write, so they merge)
            opposite        what the line crosses across the centre on the same ring ("naproti")
            next2 / prev2   the same sign on ring 2 in the next / previous quarter, the thread now through it
            next4 / prev4   on ring 4 the item of the same text nearest a quarter turn on / back
@@ -23,9 +26,11 @@ Steps    from the line through the middle of the sign (the thread from the centr
                            has no bench items, so a bench can only be what the scribe writes)
 Output   the hit copied: the whole item (`item`), the sign the thread passes through (`sign`), or the run of
          neighbouring marks the item is in (`run`, the item where it is in none). A gap is no output: the letter
-         cannot be written under that setting; a setting where some letter cannot be written is not a setting of
-         the program, a program with no setting is dropped. A program whose output is the input sign itself is
-         dropped (it writes the plain text).
+         cannot be written under that setting. Rule of the gap, a parameter: `setting` (his words read strictly, "pokud
+         je pod tím mezera, můžeme to celé zahodit": a setting where some letter cannot be written is not a setting of
+         the program) or `letter` (an extension by the agent: only that letter cannot be written under that setting, a
+         setting stands while at least MIN_LETTERS letters can). A program with no setting is dropped. A program whose
+         output is the input sign itself is dropped (it writes the plain text).
 
 The wheel is box.wheel.angle_rings: per ring an array by angle (0.1 degree), built once from the scan; a setting
 is one shift per disc (cells). A program's table is the composition of the steps over every (setting, letter,
@@ -52,7 +57,8 @@ QUARTER = 17
 NP = 17
 CUTS = (("1234", 0), ("12|34", 2), ("123|4", 3))
 TURNING = {"12|34": (3, 4), "123|4": (4,)}
-STEPS = ("below", "above", "opposite", "next2", "prev2", "next4", "prev4", "find1", "find3", "find4", "bench2")
+THREADS = ("thread1", "thread2", "thread3", "thread4")
+STEPS = ("below", "above", "opposite", *THREADS, "next2", "prev2", "next4", "prev4", "find1", "find3", "find4", "bench2")
 OUTPUTS = ("item", "sign", "run")
 INPUTS = ("q1", "q2", "q3", "q4", "any")
 GALLOWS = ("k", "t", "f", "p")
@@ -63,6 +69,10 @@ COST = {
     "below": 1,
     "above": 1,
     "opposite": 1,
+    "thread1": 1,
+    "thread2": 1,
+    "thread3": 1,
+    "thread4": 1,
     "next2": 1,
     "prev2": 1,
     "next4": 2,
@@ -124,6 +134,10 @@ class Program:
             "below": "pod tím (prstenec dovnitř)",
             "above": "nad tím (prstenec ven)",
             "opposite": "naproti přes střed",
+            "thread1": "niť rovnou na 1",
+            "thread2": "niť rovnou na 2",
+            "thread3": "niť rovnou na 3",
+            "thread4": "niť rovnou na 4",
             "next2": "týž znak na 2 v dalším kvadrantu",
             "prev2": "týž znak na 2 v předchozím kvadrantu",
             "next4": "na 4 týž znak o kvadrant dál",
@@ -176,10 +190,8 @@ class Wheel:
         self.row = list(self.rings[ROW_RING].texts[:QUARTER])
         self.universe: dict[tuple[str, ...], int] = {}
         scale = angle_rings.CELLS / 360
-        self.shift = np.array(
-            [[[round(s.rotation.relative(a, b) * scale) if a and b else 0 for b in range(5)] for a in range(5)] for s in self.settings],
-            dtype=np.int64,
-        )
+        turn = np.array([[round(s.rotation.relative(k, 1) * scale) if k else 0 for k in range(5)] for s in self.settings], dtype=np.int64)
+        self.shift = turn[:, :, None] - turn[:, None, :]
         self.item_id = {k: np.array([self.piece(signs) for signs in r.signs]) for k, r in self.rings.items()}
         width = max(len(signs) for r in self.rings.values() for signs in r.signs)
         self.sign_id = {}
@@ -252,6 +264,13 @@ def apply(wheel: Wheel, pos: Position, step: str) -> Position:
                 continue
             back = half if step == "opposite" else 0
             cross(wheel, out, m, target, pos.cell[m] - wheel.shift[pos.setting[m], target, ring] + back)
+        return out
+    if step in THREADS:
+        target = int(step[-1])
+        out.alive &= pos.ring != target
+        for ring in np.unique(pos.ring[out.alive]).tolist():
+            m = out.alive & (pos.ring == ring)
+            cross(wheel, out, m, target, pos.cell[m] - wheel.shift[pos.setting[m], target, ring])
         return out
     if step in ("next2", "prev2"):
         m = pos.alive & (pos.ring == ROW_RING)
@@ -359,8 +378,8 @@ class Composer:
     def codebook(self, program: Program, gap: str = "letter") -> np.ndarray:
         """
         [settings, 17, choices] piece ids, -1 where nothing is written. gap "setting" (his rule read strictly): a
-        setting where some letter has no piece in any choice is no setting (all -1); "letter": only that letter
-        cannot be written under that setting (a reading never gives it there).
+        setting where some letter has no piece in any choice is no setting (all -1); "letter" (the extension): only
+        that letter cannot be written under that setting, a setting with fewer than MIN_LETTERS letters is no setting.
 
         Raises:
             ValueError: An unknown gap rule.
@@ -369,9 +388,8 @@ class Composer:
             raise ValueError(f"gap is one of {GAPS}, not {gap!r}")
         ids = finish(self.wheel, self.position(program.input, program.steps), program.output)
         book = ids.reshape(len(self.wheel.settings), NP, program.choices)
-        if gap == "setting":
-            writable = (book >= 0).any(2).all(1)
-            book[~writable] = -1
+        writable = (book >= 0).any(2).sum(1)
+        book[writable < (NP if gap == "setting" else MIN_LETTERS)] = -1
         return book
 
 

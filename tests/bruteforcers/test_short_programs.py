@@ -41,3 +41,25 @@ def test_counts_merges_and_the_identity():
     assert a.shape == (len(wheel.settings), 17, 1)
     assert st.fingerprint(a) != st.fingerprint(composer.codebook(st.Program("q2", ("below",), "item")))
     assert (a >= 0).any() and (b >= 0).any()
+
+
+def test_a_thread_across_the_gap_is_two_steps_below_where_both_write():
+    wheel = st.Wheel()
+    composer = st.Composer(wheel)
+    one = composer.position("q1", ("thread4",))
+    two = composer.position("q1", ("below", "below"))
+    assert (one.item == two.item).all() and (one.cell == two.cell).all()
+    across = composer.position("q1", ("below",))
+    assert (across.item < 0).any()
+
+
+def test_the_gap_rule_is_a_parameter_and_the_letter_rule_extends_the_strict_one():
+    composer = st.Composer(st.Wheel())
+    program = st.Program("any", ("thread4",), "item")
+    strict = composer.codebook(program, "setting")
+    wide = composer.codebook(program, "letter")
+    alive_strict = (strict >= 0).any((1, 2))
+    alive_wide = (wide >= 0).any((1, 2))
+    assert alive_strict.sum() < alive_wide.sum()
+    assert not (alive_strict & ~alive_wide).any()
+    assert (wide[alive_wide] >= 0).any(2).sum(1).min() >= st.MIN_LETTERS
