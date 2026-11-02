@@ -85,6 +85,8 @@ Začínají, kde se opakuje řada: místa 1, 18, 35, 52 (`box.sources.wheel`; ú
 
 ## Meze
 
+- Brána po opravě (`gate_run_after_repair.txt`) neprošla stejně jako před ní na témž kole (`gate_run_wheel_s*.txt`), ale v jiných kontrolách: slepé čtení 0,927 prošlo, pořadí v prostoru ne. Program brány je 4. podle `gain_order` (610), nad ním dvojčata `q2+thread4+sign` (660), `q2+thread4+bench2+sign` (652) a `any+next2+thread4+item` (648). Pořadí mezi dvojčaty bylo rozptyl už před opravou (1. při 5802, 2. při 5803).
+- `any` má po opravě nafouklý `gain_order` (648 proti 94, s chybami písaře 1 274 při 0,20 písmen zpět): klíč jen přes `pairs` čte text i nulu jinak. Kandidáta `any` nedává (floor), ale jeho zisk se nedá číst.
 - `any` nemá na vlastním plantu zisk (−30 bitů, 0,15 písmen): kandidáta nedává, proto vlastní job soubor.
 - Přísné pravidlo: z 218 programů je 135 `any`, tedy bez prokázané síly, a 83 s jedním kvadrantem; program brány pod přísným pravidlem nemá žádné nastavení.
 - Program, který píše každé slovo zvlášť a přes slova nic nenese, nemá `gain_words`; kandidátem tu být nemůže. Čte se z tabulky podle `gain_order`.
