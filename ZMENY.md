@@ -6,10 +6,14 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## Právě se dělá
 
-Stav k 29. 10. 2026, 19:00.
+Stav k 2. 11. 2026, 01:05.
 
-- Od pátku 30. 10.: nová VM kola, zpětný chod (TODO T129, [zadání](docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md)).
+- Od 1. 11. 23:27: slepé čtení f58r, první odstavec, všemi programy VM2 a jazyky z `data/period` (RemoteFox 1. 11.: „komletní pokus o dekódování, prvně první odstavec“).
 - Zaparkováno: pravidlo prevring, dokud skóre na rukopisu neměří (I153).
+
+## 2. 11. 2026
+
+- 01:04 · **VM2, vrstvy 3 a 4 hotové; Program 0 při kresbě rukopis nečte (ne).** Úseky (stránka / odstavec / řádek podle jeho prázdných řádků), obálka jako vstup, profil `wheel` (`sh`, `ch` znaky kola), nejlepší cesta přes úsek a součet přes cesty; přepínače operací znaků (`v`, 169v, 170–172), lavice jako výjimka, posun zobáčku, první znak úseku jako natočení, chyby písaře, cena pro člověka, slovo = krok. Každá funkce vrací svůj plant 0,61 až 0,82 písmen, bez ní 0,00 až 0,50; vzorek brány vrstvy 2 0 rozdílů. Program 0 na f66r a f58r: zisk proti nule −0,02 bitu na slovo, hledání 170 nastavení nahoře jen vlastnost pohledu r4. → `scripts/vm2/`, [výsledek](data/results/2026-11-02_vm2_l34/README.md), FAKTA I256, TODO T129
 
 ## 1. 11. 2026
 

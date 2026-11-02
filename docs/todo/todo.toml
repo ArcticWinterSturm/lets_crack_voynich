@@ -25,7 +25,7 @@ nazev = "Kanon: `sh` a `ch` jako znaky kola i v kódu (s VM2)"
 remotefox = true
 co = "(RemoteFox 1. 11.: „bral bych to teď chvíli jakože na kole jsou tak je řešit nebudeme a nebudou to ee a tak“; „ne jen tady ale i pro bruteforce a tak“.) `canon_alphabet` a `box.sources` čtou `ch` = `ee` a `sh` jako lavici (12 čtení); přepnout výchozí čtení na `sh` a `ch` jako znaky (staré jako mód), u VM2 rovnou takhle. Dosavadní výsledky platí jako „při starém čtení“; co z baterie přepočítat, rozhodnout s ním. Jeho stránka abecedy `remotefox/remotefox_abeceda.md` to zatím neříká."
 pohled = "1. 11."
-stav = "čeká na VM2 (od 1. 11.); katalog obálky to už umí jako mód (agentka bench)."
+stav = "VM2 to umí jako profil `wheel` (2. 11., vrstva 3); katalog obálky jako mód; `canon_alphabet` a `box.sources` čtou zatím postaru, přepnutí výchozího čtení nikdo nedělá."
 fakta = []
 
 [[ukol]]
@@ -36,7 +36,7 @@ nazev = "Obálka: katalog rozkladů tokenů na kusy kola, pak pravidla rozkladu 
 remotefox = true
 co = "(RemoteFox 1. 11.: tokeny jsou „obálka cleartextu“; „převést těch pár přepsaných stránek … na všechny-varianty-katalog“; „a) zkusit v tom nějak najít ty pravidla podle kterých se to fakt rozkládá. b) jako vstupy pro vm“; b) „ber zatím jako plán na vm 2. tohle by měl být další mód vstupu“.) Krabička `box.wheel.envelope` + katalog f49v, f58r, f85r1 (jeho čtení) a text f66r (papír): všechny varianty čtení × všechny rozklady na kusy kola s polohami (prstenec, místo, úhel, čtvrtina), řez rodiny `a` označený, žádné seskupení prstenců do kotoučů. Pak (a) pravidla rozkladu nad TSV, kotouče a posuny jako neznámé; (b) VM2 mód vstupu. Stránka [obálka](remotefox/remotefox_analyza_obalka.md)."
 pohled = "1. 11."
-stav = "katalog hotový (1. 11. 02:49, `data/results/2026-11-01_envelope_catalog/`); katalog má mód kola (`sh`, `ch` znaky kola, výchozí) a lavicový v datech; test lavice hotový (I250: ligatura ne, otvírák nerozhodnuto); lavice jako příznak (I251, I252: skok kola ne, přerušení vazby platí; jiný kruh / cleartext jako osa `mark` do VM2); (a) pravidla rozkladu: nikdo na tom nedělá; (b) plán VM2."
+stav = "katalog hotový (1. 11. 02:49, `data/results/2026-11-01_envelope_catalog/`); katalog má mód kola (`sh`, `ch` znaky kola, výchozí) a lavicový v datech; test lavice hotový (I250: ligatura ne, otvírák nerozhodnuto); lavice jako příznak (I251, I252: skok kola ne, přerušení vazby platí; jiný kruh / cleartext jako osa `mark` do VM2); (a) pravidla rozkladu: nikdo na tom nedělá; (b) hotové: obálka jako mód vstupu VM2 (2. 11.)."
 fakta = ["I197", "I198"]
 
 [[ukol]]
@@ -124,7 +124,7 @@ nazev = "Nová VM kola: přepis `scripts/wheel_vm.c`, zpětný chod"
 remotefox = true
 co = "([zadání](docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md), předávka z jiné session; RemoteFox 29. 10.: „má to jít do todo k mým dalším bodům, pustíme se do toho v pátek, až bude reset tokenu“): loupat pozpátku — hypotéza = program s dírami, zkompilovaný do konečného převodníku, Viterbi pozpátku přes text; obecná instrukční sada (dnešní FIND/MARK jako makra), rozpočet stavu, skórování mimo VM, trace jako data. První sezení: přečíst wheel_vm.c/.py a sepsat opcody a skryté díry, navrhnout minimální sadu."
 pohled = "1. 11."
-stav = "vrstva 1 (geometrie kola, `box.wheel.geometry_vm`) a vrstva 2 (jádro `scripts/vm2/`, brána 0 rozdílů) hotové 1. 11.; zbývá vrstva 3 (úseky, obálka jako vstup, profil sh/ch, globální nejlepší cesta) a 4 (tabulka operací, lavice, nastavení odstavce, chyby písaře, slovo = krok); pool: přidat `scripts/vm2/` do deploye."
+stav = "vrstvy 1–4 hotové (1.–2. 11.; vrstvy 3 a 4: planty každé funkce vráceny, vzorek brány 0 rozdílů, `data/results/2026-11-02_vm2_l34/`); `scripts/vm2/` v balíku poolu; plná brána přes try po deployi; Program 0 při kresbě nečte (I256). Chybí: 169v jako uřízni a vlož, první řádek odstavce jako nastavení, prstenec 2 jako výstup, rodina a jako počitadlo, řídké W, hledání děr jako rodina pro pool."
 fakta = []
 
 [[ukol]]

@@ -3977,3 +3977,12 @@ sekce = "E"
 fakt = "[`p`/`f` nese celý první řádek odstavce, ne jen první znak](../data/results/2026-11-01_wheel_rules/README.md) (rozšíření E5): v knize ve všech sekcích, na jeho čtyřech stránkách stejný obraz bez síly"
 cisla = "na tisíc jednotek bez prvního slova řádku: kniha 39,5 v prvním řádku proti 3,0 jinde (R 13, Holm 0,002), recepty 33,1 proti 2,2, všech 7 sekcí p ≤ 0,004; jeho 4 stránky 60,4 proti 5,2 (ZL totéž)"
 kontrola = "plant 1,5× viděn v knize 20 z 20, rozházený neviděn 18 z 20; na jeho stránkách kontrola neprošla (1 z 20); `scripts/analysis/kolo/wheel_rules.py`"
+
+[[fakt]]
+kod = "I256"
+stav = "✖"
+sekce = "E"
+fakt = "[Program 0 na VM2 při kresbě rukopis nečte](../data/results/2026-11-02_vm2_l34/README.md): f66r po řádku a f58r po odstavcích, skoro každé slovo skluz; hledání 170 nastavení dá nahoře jen vlastnost pohledu r4, ne klíč"
+cisla = "660 slov, 35 úseků; zisk proti nule −0,02 bitu na slovo; hledání nahoře 0,14 bitu na slovo (z 3,4), osm nejvyšších vše r4 / strana 1 při různém ORIGIN"
+kontrola = "planty funkcí vrstev 3 a 4 vráceny 0,61 až 0,82 písmen, bez funkce 0,00 až 0,50; nula = slova zamíchaná uvnitř úseků, stejný kód; `scripts/vm2/run0.py`"
+
