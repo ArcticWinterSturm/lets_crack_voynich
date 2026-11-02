@@ -55,7 +55,7 @@ DROPPING = frozenset({"unreadable", "noise"})
 ZL_NOTE = "built from data/ZL3b-n.txt by corpus.py"
 
 
-def pages(reading: Reading = "remotefox", *, hands: str | None = None, language: str | None = None, kind: str = "P", alphabet: Alphabet = CANON, layers: tuple[str, ...] = (), only: frozenset[str] | None = None, broken: bool | None = None, pictures: str | None = None) -> Text:
+def pages(reading: Reading = "remotefox", *, hands: str | None = None, language: str | None = None, kind: str = "P", alphabet: Alphabet = CANON, layers: tuple[str, ...] = (), only: frozenset[str] | None = None, broken: bool | None = None, pictures: str | None = None, unsure: str = "defined") -> Text:
     """
     The manuscript as pages of paragraphs of lines of words.
 
@@ -69,6 +69,8 @@ def pages(reading: Reading = "remotefox", *, hands: str | None = None, language:
         only: the pages to keep.
         broken: only the lines broken by a drawing (True) or only the others (False); text of paragraphs only.
         pictures: only the pages of these kinds of picture ($I of the page, "STB"); text of paragraphs only.
+        unsure: his `_` in braces (page_readings.UNSURE): "defined" drops those alternatives where there is another,
+            "wildcard" reads every such `_` as one unknown unit `?` or nothing.
 
     Raises:
         ValueError: An unknown reading, or a layer that is learned on the text asked for on a page he has read.
@@ -80,12 +82,12 @@ def pages(reading: Reading = "remotefox", *, hands: str | None = None, language:
     with paths.in_data(), zl_corpus():
         found = token_paragraphs(kind, hands, language, only, broken, pictures)
         present = {paragraph[0][0].page for paragraph in found}
-        his = {page: {line.locus: line for line in page_readings.load(page, "remotefox")} for page in read_pages() if reading == "remotefox" and page in present}
+        his = {page: {line.locus: line for line in page_readings.load(page, "remotefox", unsure)} for page in read_pages() if reading == "remotefox" and page in present}
         learned = set(layers) - DROPPING
         if his and learned:
             raise ValueError(f"layers {sorted(learned)} are learned on the text and would drop his alternatives on {', '.join(sorted(his))}: take reading='zl' or only {sorted(DROPPING)}")
 
-        sources = {page: page_source(page, page in his, reading) for page in present}
+        sources = {page: page_source(page, page in his, reading, unsure) for page in present}
         for paragraph in found:
             lines = []
             for tokens in paragraph:
@@ -106,14 +108,14 @@ def pages(reading: Reading = "remotefox", *, hands: str | None = None, language:
     return Text(out.values(), reading, alphabet, tuple(layers))
 
 
-def page(name: str, reading: Reading = "remotefox", *, kind: str = "P", alphabet: Alphabet = CANON, layers: tuple[str, ...] = ()) -> Text:
+def page(name: str, reading: Reading = "remotefox", *, kind: str = "P", alphabet: Alphabet = CANON, layers: tuple[str, ...] = (), unsure: str = "defined") -> Text:
     """
     One page (see pages).
 
     Raises:
         ValueError: When the page has no locus of the kind.
     """
-    text = pages(reading, kind=kind, alphabet=alphabet, layers=layers, only=frozenset({name}))
+    text = pages(reading, kind=kind, alphabet=alphabet, layers=layers, only=frozenset({name}), unsure=unsure)
     if not text:
         raise ValueError(f"page {name} has no locus of kind {kind}")
     return text
@@ -198,10 +200,12 @@ def token_paragraphs(kind: str, hands: str | None, language: str | None, only: f
     return [[tokens] for tokens in out.values()]
 
 
-def page_source(page: str, by_him: bool, reading: str) -> Source:
+def page_source(page: str, by_him: bool, reading: str, unsure: str = "defined") -> Source:
     if by_him:
         local = paths.READINGS / f"{page}.txt"
         note = "" if local.exists() else f"from the bundle {paths.relative(paths.READINGS_BUNDLE)}"
+        if unsure != "defined":
+            note = "; ".join(x for x in (note, f"his _ in braces read as {unsure}") if x)
         return text_source(paths.relative(local), page_readings.read_text(page), "remotefox", note)
 
     if reading == "remotefox" and page in page_readings.TEMPLATE_PAGES:
