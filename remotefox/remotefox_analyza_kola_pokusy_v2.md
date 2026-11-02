@@ -2,6 +2,8 @@
 
 Pokusy s kolem f57v a listem f66r od 26. 10. 2026, kdy RemoteFoxova teorie stojí jako jeden dokument: [RemoteFoxova teorie](remotefox_teorie.md). Starší pokusy jsou v [pokusech do 25. 10.](remotefox_analyza_kola_pokusy.md). Každý zápis: otázka, výsledek s čísly a verdiktem, meze, soubory; kódy jsou řádky `docs/FAKTA.md`. Slova a položky v abecedě kola.
 
+Od 2. 11. 2026 se kolo čte jinak na dvou místech ([tabulka čtení](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis), řádky 12 a 14): dvanácté místo řady a znak čtvrtého prstence za `ar` `o` zkusmo `s?` místo `r?`, `dar` čtvrtého prstence jako `d` `as` (36 položek místo 35). Zápisy do 1. 11. včetně jsou měřené na čtení do té doby a přepočítané nejsou (např. 195 položek kola je teď 196).
+
 ### Atlas kola a dvě pravidla nad ním (I197, I198)
 
 Odkud na kole musí písař vzít kusy každého slova f66r a 200 nejčastějších slov knihy? A sdílejí ty kusy jedno pravidlo, nebo jeden posun řady na stránku?

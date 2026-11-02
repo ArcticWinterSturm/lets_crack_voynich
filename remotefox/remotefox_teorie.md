@@ -10,6 +10,8 @@ Tahle stránka říká teorii celou a tak, aby se podle ní dalo měřit: co Rem
 
 ![Kolo na f57v, sken s latinkou nad každým slovem](images/teorie/f57v_kolo_sken_s_prepisem.jpg)
 
+(Od 2. 11. 2026 se kolo čte jinak na dvou místech ([tabulka čtení](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis), řádky 12 a 14): dvanácté místo řady a znak čtvrtého prstence za `ar` `o` zkusmo `s?` místo `r?`, `dar` čtvrtého prstence jako `d` `as` (36 položek místo 35).)
+
 Čtyři prstence kolem středu se čtyřmi postavami, čte se po směru hodinových ručiček. Prstenec 2 je řada sedmnácti znaků čtyřikrát dokola (68 míst), prstenec 4 má tytéž znaky jednou v jiném pořadí, prstence 1 a 3 jsou slova a skupiny značek. Zobáček `v` stojí na každém prstenci, na řadě čtyřikrát (místo 5). Vně kruhu vlevo nahoře je `dairal`, začíná přímo nad zobáčkem prstence 1 (309,5°). Zobáček prstence 1 (308,25°), zobáček prstence 4 (305 až 309°) a začátek čtvrtiny 1 (308,55°) leží na jednom paprsku: **nakreslená poloha je nulová**, ukazatele vnitřního a vnějšího disku na sebe míří. Čtvrtiny nejsou stejné (97,7 / 89,0 / 84,7 / 88,7°), hranice tří ze čtyř procházejí slovem prstence 1; počítá se tedy po místech řady, ne po stupních, s tolerancí jednoho místa (5,3°).
 
 Pro agenty je kanonický pohled na kolo sken rozvinutý po úhlu, po čtvrtinách: všech pět pásů nad sebou (`dairal`, prstence 1 až 4), co stojí na jednom paprsku, stojí v jednom sloupci; dílky jsou naměřené začátky položek řady číslované 1 až 17, červeně začátky čtvrtin, pod pásy čtení (`scripts/figures/f57v_strips.py`). Každá úvaha o kole začíná pohledem sem, ne přepisem.

@@ -4,6 +4,8 @@ Zápisy jsou zkrácené na data (výsledek, čísla, meze, soubory). Plné zněn
 
 Kolo na f57v a list f66r jsou jeden kus pergamenu a list používá znaky, které jinde než na kole nejsou. Stránka zkouší teorie o tom, jak k sobě patří. Čísla a meze jsou ve spisu [remotefox_analyza_kola_pokusy.md](remotefox_analyza_kola_pokusy.md) a v `docs/pozorovani/`.
 
+Od 2. 11. 2026 se kolo čte jinak na dvou místech ([tabulka čtení](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis), řádky 12 a 14): dvanácté místo řady a znak čtvrtého prstence za `ar` `o` zkusmo `s?` místo `r?`, `dar` čtvrtého prstence jako `d` `as` (36 položek místo 35). Pokusy a teorie tady jsou z října a stojí na tehdejším čtení; nejvíc se to týká „`s` v řadě není“ (pokus 27) a `dary` jako `y` `dar` (teorie 22: `y` `d` `as` slovo `dary` nedá, celá slova sloupce na kole jsou od té doby dvě, `saiin` a `saly`).
+
 ## Kolo je dešifrovací pomůcka: jak ji použít
 
 Axiom stránky podle RemoteFox: kolo je šifrovací stroj, hledá se, jak se obsluhuje.

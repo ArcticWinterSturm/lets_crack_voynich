@@ -109,6 +109,8 @@ Velikost (výchozí kotvy, všechny cíle, režim `both`, bod 0,5; v paměti vš
 | `1\|23\|4` | 667 × 337 | 224 779 | r1 [667, …], r4 [337, …] | 3,8 MB | 0,76 MB |
 | `12\|3\|4` | 495 × 113 | 55 935 | r3 [495, …], r4 [55 935, …] (přes oba páry) | 215 MB | 46 MB |
 
+Tabulka je z 1. 11. 2026, na kole před změnou čtení z 2. 11. (prstenec 4 má teď 36 položek, `dar` je `d` `as`), přeměřená není.
+
 Režim `separate` má volby bez běhů (`12|34` 820, `12|3|4` 456 × 102 = 46 512 natočení, 103 MB v paměti, 23 MB soubor) a pole běhů nemá. Jedna kotva (holé `v` r1:0) na prstenec 3 u `12|34` v `separate`: 32 natočení (31 + kresba). Stavba tabulek pod 1 s, `12|3|4` v `both` 8 s a ~340 MB špičky (po kusech po 2 048 natočeních).
 
 ## Co tu zatím není
