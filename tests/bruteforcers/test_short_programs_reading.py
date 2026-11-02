@@ -106,3 +106,14 @@ def test_a_candidate_needs_the_gain_over_both_nulls_and_enough_letters():
         again = rows_with(gains, **kwargs)
         floor.judge(again)
         assert not again[-1].candidate
+
+
+def test_the_family_without_power_gives_no_candidate_and_nothing_found_is_weak():
+    gains = list(np.random.default_rng(0).normal(0, 20, 60)) + [500.0]
+    rows = rows_with(gains)
+    for r in rows:
+        r.family = "any"
+    floor.judge(rows)
+    assert rows[-1].z > 3 and not rows[-1].candidate
+    assert floor.verdict(rows, True).startswith("verdict: weak")
+    assert floor.verdict(rows, False).startswith("verdict: control failed")

@@ -9,7 +9,10 @@ Measure   gain_order (scoring.py) and its z over the family (median / MAD over t
           the 17 classes (A: text minus the pieces out of order, z per language over the family, the largest z).
 Candidate gain_order > 0, a gain per letter over BOTH nulls, at least MIN_LETTERS letters read, z >= HOLDS_Z. A z without a
           gain over the null is no candidate however far it stands out of a dull family.
-Null      scoring.py. Control: gate.py (the floor prints no verdict on a gate it was not told passed: --gate).
+Null      scoring.py. Control: gate.py (the floor prints no verdict on a gate it was not told passed: --gate). The gate
+          found its program under a favourable draw only: under random settings the straightener returns 0.19 to 0.34 of
+          the letters, and input `any` had no gain at all on its own plant (-30 bits, 0.15 letters). So "nothing" here is
+          weak, never no, and the family `any` gives no candidate: it is printed, it decides nothing.
 Filter    every number is printed for the wave's rule of the gap (`letter`, the agent's extension) and for his strict
           rule (`setting`: pokud je pod tím mezera, můžeme to celé zahodit): `strict` = the program has a strict setting,
           `chosen` = the settings its best reading took are strict.
@@ -171,7 +174,7 @@ def band_z(values: np.ndarray) -> np.ndarray:
 
 
 def is_candidate(r: Row) -> bool:
-    return bool(r.z >= HOLDS_Z and r.gain_order > 0 and r.gain_c_dealt > 0 and r.gain_c_atoms > 0 and r.letters >= MIN_LETTERS)
+    return bool(r.family != "any" and r.z >= HOLDS_Z and r.gain_order > 0 and r.gain_c_dealt > 0 and r.gain_c_atoms > 0 and r.letters >= MIN_LETTERS)
 
 
 def print_families(rows: list[Row], names: list[str]) -> None:
@@ -242,7 +245,7 @@ def verdict(rows: list[Row], gate: bool) -> str:
     if not gate:
         return "verdict: control failed or not told (--gate): the numbers above say nothing yet"
     if not candidates:
-        return f"verdict: no (no program of these {len(rows)} has z >= {HOLDS_Z} with a gain over both nulls; for these programs, this page, this reading of the settings)"
+        return f"verdict: weak (no program of these {len(rows)} has z >= {HOLDS_Z} with a gain over both nulls; the gate has power only on a favourable draw and none on input any, so this is no no)"
     names = ", ".join(r.program for r in candidates[:5])
     return f"verdict: undecided ({len(candidates)} candidates, first {names}: a candidate must read a second page before it holds)"
 
