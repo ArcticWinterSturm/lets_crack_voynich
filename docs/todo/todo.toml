@@ -135,7 +135,7 @@ nazev = "Nová VM kola: přepis `scripts/wheel_vm.c`, zpětný chod"
 remotefox = true
 co = "([zadání](docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md), předávka z jiné session; RemoteFox 29. 10.: „má to jít do todo k mým dalším bodům, pustíme se do toho v pátek, až bude reset tokenu“): loupat pozpátku — hypotéza = program s dírami, zkompilovaný do konečného převodníku, Viterbi pozpátku přes text; obecná instrukční sada (dnešní FIND/MARK jako makra), rozpočet stavu, skórování mimo VM, trace jako data. První sezení: přečíst wheel_vm.c/.py a sepsat opcody a skryté díry, navrhnout minimální sadu."
 pohled = "1. 11."
-stav = "vrstvy 1–4 hotové (1.–2. 11.; vrstvy 3 a 4: planty každé funkce vráceny, vzorek brány 0 rozdílů, `data/results/2026-11-02_vm2_l34/`); `scripts/vm2/` v balíku poolu; plná brána přes try po deployi; Program 0 při kresbě nečte (I256). Chybí: 169v jako uřízni a vlož, první řádek odstavce jako nastavení, prstenec 2 jako výstup, rodina a jako počitadlo, řídké W, hledání děr jako rodina pro pool."
+stav = "vrstvy 1–4 hotové (1.–2. 11.; vrstvy 3 a 4: planty každé funkce vráceny, vzorek brány 0 rozdílů, `data/results/2026-11-02_vm2_l34/`); `scripts/vm2/` v balíku poolu; plná brána přes try po deployi; Program 0 při kresbě nečte (I256). Chybí: čtení s otevřeným textem na kole 4 (RemoteFox 2. 11.: „výstup přes kolo 4 je něco co chci, mělo to být afaik v designu, pokud není tak dodělat, ale teď to nepotřebujeme“), 169v jako uřízni a vlož, první řádek odstavce jako nastavení, prstenec 2 jako výstup, rodina a jako počitadlo, řídké W, hledání děr jako rodina pro pool."
 fakta = []
 
 [[ukol]]
