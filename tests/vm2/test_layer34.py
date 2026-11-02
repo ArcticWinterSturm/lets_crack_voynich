@@ -88,6 +88,20 @@ def test_switches_off_are_program_0_as_drawn(tables):
     assert np.array_equal(full.cell_col[: len(world.cell_col)], world.cell_col)
 
 
+def test_the_jump_of_the_quarter_is_a_switch(tables):
+    """Program 0's next quarter, or the previous or opposite one: only the step of Q differs."""
+    world, tabs = p0.world(p0.Options(), tables)
+    built = {jump: p0.program(world, tabs, p0.Options(jump=jump)).text() for jump in p0.JUMPS}
+    for jump, step in p0.JUMPS.items():
+        assert f"ADD Q, Q, ONE, #{step}, 4" in built[jump]
+    body = {jump: text.split("\n", 1)[1] for jump, text in built.items()}
+    assert body["prev"].replace("Q, ONE, #3, 4", "Q, ONE, #2, 4") == body["opposite"]
+    p0.asm.compile_program(p0.program(world, tabs, p0.Options(jump="opposite")))
+    assert p0.Options(jump="next").plain and not p0.Options(jump="prev").plain
+    with pytest.raises(ValueError):
+        p0.Options(jump="sideways")
+
+
 @pytest.mark.parametrize(
     "name, on, view, origin, rotation",
     [

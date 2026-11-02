@@ -34,6 +34,9 @@ Off, the program is PROGRAM0, the text of examples/program0.vm2 (a test keeps th
   errors   the scribe's local error as CHOOSE: the pointer slips one sign of the row for one letter (place +1 or
            -1), read in the twin view `.err`, which the lattice weighs by Errors.slip (layer 4, voynich: "chyby jen
            lokální")
+  jump     RemoteFox 2 Nov: "operace na skok na další / předchozí / protější kvadrant": where Q moves at every
+           letter, next (+1, as he said Program 0), prev (+3), opposite (+2); the `next` of gap stays the following
+           quarter
   piece    hole: V says the piece (whole / before / after the line); choose: the scribe chooses the piece of V's
            ring for every letter (CHOOSE 3), the lattice weighs it by the human cost (cut dear, whole cheap)
 """
@@ -85,6 +88,7 @@ QUARTER = 17
 ROW = 136
 RINGS = (1, 3, 4)
 BEAKS = ("v", "vs", "vo")
+JUMPS = {"next": 1, "prev": 3, "opposite": 2}
 
 
 @dataclass(frozen=True)
@@ -97,9 +101,12 @@ class Options:
     errors: bool = False
     piece: str = "hole"
     bench_signs: str = "any"
+    jump: str = "next"
 
     def __post_init__(self) -> None:
         chain = self.chain
+        if self.jump not in JUMPS:
+            raise ValueError(f"jump is one of {tuple(JUMPS)}, not {self.jump!r}")
         if self.gap != "fail" and (not chain or any(step not in GAPS[1:] for step in chain) or len(set(chain)) < len(chain)):
             raise ValueError(f"gap is fail or a chain of {GAPS[1:]} joined by +, not {self.gap!r}")
         if "shift" in chain[:-1]:
@@ -121,6 +128,8 @@ class Options:
         out = {"gap": self.gap, "ops": self.ops, "hit": self.hit, "errors": self.errors, "piece": self.piece}
         if "bench" in self.chain:
             out["bench_signs"] = self.bench_signs
+        if self.jump != "next":
+            out["jump"] = self.jump
         return out
 
     def worldly(self) -> dict:
@@ -190,7 +199,7 @@ class Builder:
         self.tables_()
         b = p["letter"]
         b.add(b.aux("pl"), "ORIGIN", "letter", 1, QUARTER)
-        b.add("Q", "Q", "ONE", 1, 4)
+        b.add("Q", "Q", "ONE", JUMPS[o.jump], 4)
         view = "V"
         if o.piece == "choose":
             b.choose(b.aux("pc"), 3)

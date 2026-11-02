@@ -17,6 +17,10 @@ Steps    from the line through the middle of the sign (the thread from the centr
                            same code book when both write, so they merge)
            opposite        what the line crosses across the centre on the same ring ("naproti")
            next2 / prev2   the same sign on ring 2 in the next / previous quarter, the thread now through it
+           opposite2       the same sign on ring 2 two quarters on (place + 34 of 68; RemoteFox 2 Nov 2026: "skok na další
+                           / předchozí / protější kvadrant"). The quarters start where the row repeats, places 1, 18, 35,
+                           52 (box.sources.wheel) and they are not equal: place + 34 lies 186.65 or 173.6 degrees away,
+                           so this is not `opposite`, which goes across the centre by angle
            next4 / prev4   on ring 4 the item of the same text nearest a quarter turn on / back
            find1/3/4       the letter's sign on ring 1, 3 or 4: the item that has it nearest the thread (doplněk:
                            "nearest"; RemoteFox said "najdi"), the thread now through that sign
@@ -58,7 +62,8 @@ NP = 17
 CUTS = (("1234", 0), ("12|34", 2), ("123|4", 3))
 TURNING = {"12|34": (3, 4), "123|4": (4,)}
 THREADS = ("thread1", "thread2", "thread3", "thread4")
-STEPS = ("below", "above", "opposite", *THREADS, "next2", "prev2", "next4", "prev4", "find1", "find3", "find4", "bench2")
+QUARTER_JUMPS = {"next2": QUARTER, "prev2": -QUARTER, "opposite2": 2 * QUARTER}
+STEPS = ("below", "above", "opposite", *THREADS, *QUARTER_JUMPS, "next4", "prev4", "find1", "find3", "find4", "bench2")
 OUTPUTS = ("item", "sign", "run")
 INPUTS = ("q1", "q2", "q3", "q4", "any")
 GALLOWS = ("k", "t", "f", "p")
@@ -75,6 +80,7 @@ COST = {
     "thread4": 1,
     "next2": 1,
     "prev2": 1,
+    "opposite2": 1,
     "next4": 2,
     "prev4": 2,
     "find1": 2,
@@ -140,6 +146,7 @@ class Program:
             "thread4": "niť rovnou na 4",
             "next2": "týž znak na 2 v dalším kvadrantu",
             "prev2": "týž znak na 2 v předchozím kvadrantu",
+            "opposite2": "týž znak na 2 v protějším kvadrantu",
             "next4": "na 4 týž znak o kvadrant dál",
             "prev4": "na 4 týž znak o kvadrant zpět",
             "find1": "najdi znak na 1",
@@ -272,10 +279,10 @@ def apply(wheel: Wheel, pos: Position, step: str) -> Position:
             m = out.alive & (pos.ring == ring)
             cross(wheel, out, m, target, pos.cell[m] - wheel.shift[pos.setting[m], target, ring])
         return out
-    if step in ("next2", "prev2"):
+    if step in QUARTER_JUMPS:
         m = pos.alive & (pos.ring == ROW_RING)
         out.alive &= pos.ring == ROW_RING
-        place = (pos.item[m] + (QUARTER if step == "next2" else -QUARTER)) % PLACES
+        place = (pos.item[m] + QUARTER_JUMPS[step]) % PLACES
         out.item[m] = place
         out.sign[m] = 0
         out.cell[m] = wheel.row_cells[place]
