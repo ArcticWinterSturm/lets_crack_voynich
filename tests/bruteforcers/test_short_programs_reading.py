@@ -7,6 +7,7 @@ from vm2 import lattices
 from bruteforcers.short_programs import plant as pl
 from bruteforcers.short_programs import steps as st
 from bruteforcers.short_programs import reading as rd
+from bruteforcers.short_programs import short_programs_floor as floor
 
 GATE = st.Program("q1", ("next2", "thread4"), "item")
 
@@ -70,7 +71,38 @@ def test_a_written_text_comes_back_up_to_the_homophones(universe, composer, sect
     settings = [int(x) for x in np.flatnonzero((book >= 0).any((1, 2)))[:3]]
     made = pl.write(universe, book, settings, pl.lengths_of(sections), list(np.random.default_rng(0).integers(0, 17, 6000)), 0)
     page = rd.page_of(universe, made.sections)
-    by = rd.all_settings(universe, book, page)
-    read = rd.Read(rd.decrypt.Reading([by.words[p][settings[p]] for p in range(3)]), settings, [], [])
+    sections_read = [rd.read(universe, book[t : t + 1], page).reading.sections[p] for p, t in enumerate(settings)]
+    read = rd.Read(rd.decrypt.Reading(sections_read), settings, [], [])
     assert pl.round_trip(read, made, book)["up_to_homophones"] == 1.0
     assert made.left_out > 0
+
+
+def rows_with(gains, c_dealt=0.2, c_atoms=0.2, letters=1000):
+    return [
+        floor.Row(f"q1+below+item{k}", "quarter", letters, 1.0, g, c_dealt, c_atoms, -5000.0, False, False, [0, 0, 0], [0] * 17, np.zeros(3, dtype=np.float32))
+        for k, g in enumerate(gains)
+    ]
+
+
+def test_a_page_as_good_as_its_null_gives_no_candidate():
+    rows = rows_with([0.0] * 50)
+    floor.judge(rows)
+    assert not any(r.candidate for r in rows)
+
+
+def test_a_z_without_a_gain_over_the_null_is_no_candidate():
+    gains = list(np.random.default_rng(0).normal(-300, 20, 60)) + [-50.0]
+    rows = rows_with(gains)
+    floor.judge(rows)
+    assert rows[-1].z > 3 and not rows[-1].candidate
+
+
+def test_a_candidate_needs_the_gain_over_both_nulls_and_enough_letters():
+    gains = list(np.random.default_rng(0).normal(0, 20, 60)) + [500.0]
+    rows = rows_with(gains)
+    floor.judge(rows)
+    assert rows[-1].candidate and sum(r.candidate for r in rows) == 1
+    for kwargs in ({"c_atoms": -0.1}, {"c_dealt": -0.1}, {"letters": 50}):
+        again = rows_with(gains, **kwargs)
+        floor.judge(again)
+        assert not again[-1].candidate

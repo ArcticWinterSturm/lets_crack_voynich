@@ -12,6 +12,8 @@ Null      the same paragraph's atoms dealt among its words (dealt_words; the ide
           an atom is one unit of a word with its readings, a word with several spellings is one atom of all its
           readings; every word keeps its number of atoms, so the units, their freedom and the lengths stay and what the
           order says goes. Read by the same code under the same program.
+Dealt     dealt_pieces: the pieces a program read, dealt among the words it read (the words it slipped on stay): the same
+          fit to the wheel, the same letters, without the order: the null that measures the language alone.
 Ties      where two signs of the row write the same piece under a setting the flat model has no opinion and the order
           of the letters decides (the choice is arbitrary): `order` reverses that order, ties() counts the words it
           changes.
@@ -22,6 +24,7 @@ from __future__ import annotations
 import math
 import random
 import functools
+import dataclasses
 import itertools
 from dataclasses import dataclass
 
@@ -122,6 +125,11 @@ class Page:
     text: core.Text
     first_word: list[int]
 
+    def under(self, model: FlatModel) -> Page:
+        """The same words under other weights of the letters."""
+        lattice = dataclasses.replace(self.built.lattice, log_start=model.unigram, log_bigram=model.bigram.reshape(-1))
+        return dataclasses.replace(self, built=dataclasses.replace(self.built, lattice=lattice))
+
 
 def page_of(universe: Universe, sections: list[list[list[lattices.Chain]]], slip_cost: float = SLIP_COST) -> Page:
     """The lattice (flat model, pieces of the universe) and the core's text of words per section."""
@@ -179,6 +187,24 @@ def dealt_words(section: list[list[lattices.Chain]], rng: random.Random) -> list
     raise ValueError(f"no deal of {len(pool)} atoms fits {core.MAXNODE} nodes a word in {DEAL_TRIES} tries")
 
 
+def dealt_pieces(sections: list[list[list[lattices.Chain]]], pieces: list[list[list[tuple[str, ...]] | None]], rng: random.Random) -> list[list[list[lattices.Chain]]]:
+    """The null dealt_pieces of the module: per paragraph the pieces read, a word keeps how many it has."""
+    out = []
+    for words, read_words in zip(sections, pieces):
+        pool = [piece for word in read_words if word is not None for piece in word]
+        rng.shuffle(pool)
+        at, row = 0, []
+        for chains, word in zip(words, read_words):
+            if word is None:
+                row.append(chains)
+                continue
+            units = tuple(x for piece in pool[at : at + len(word)] for x in piece)
+            at += len(word)
+            row.append([lattices.chain_of_units(units)])
+        out.append(row)
+    return out
+
+
 @dataclass
 class Read:
     """A program's best reading of a page: the places per section and word, the settings it chose, the path's bits."""
@@ -230,30 +256,6 @@ def read(universe: Universe, book: np.ndarray, page: Page, order: tuple[int, ...
         sections.append(row)
         pieces.append(shown)
     return Read(decrypt.Reading(sections), settings, values, pieces)
-
-
-@dataclass
-class AllSettings:
-    """Per paragraph and setting (alive ones only) the words as the flat model read them, and the path's bits."""
-
-    words: list[dict[int, list[decrypt.Word]]]
-    values: list[dict[int, float]]
-
-
-def all_settings(universe: Universe, book: np.ndarray, page: Page) -> AllSettings:
-    """
-    The page read under every setting of the book, one setting at a time: one pass per setting, no language, nothing
-    kept but the places and the bits.
-    """
-    n = len(page.words)
-    words: list[dict[int, list[decrypt.Word]]] = [{} for _ in range(n)]
-    values: list[dict[int, float]] = [{} for _ in range(n)]
-    for t in np.flatnonzero((book >= 0).any((1, 2))).tolist():
-        got = read(universe, book[t : t + 1], page)
-        for p in range(n):
-            words[p][t] = got.reading.sections[p]
-            values[p][t] = got.values[p]
-    return AllSettings(words, values)
 
 
 def ties(universe: Universe, book: np.ndarray, page: Page, first: Read | None = None) -> dict:

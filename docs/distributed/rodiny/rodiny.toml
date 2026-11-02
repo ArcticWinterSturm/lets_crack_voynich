@@ -1678,6 +1678,17 @@ remotefox = "Program z jeho omezeného prostoru (fáze A bez kroku, B krok, C za
 agent = "Úspěch = vítěz přečte ≥ 0,3 písmen a ≥ 2× náhoda (náhoda = čtení proti textu posunutému o 7 slov), ne pravý program první (controller 27. 10.); prostor hledání = pravý + všichni sousedé o osu + náhodný výběr fáze (A 120, B 60, C 60 programů), ne celá fáze; jednotka písmeno a bez 1|2|3|4 (počátek D2 by hledání znásobil 17×); písař přes box.control.scribe 4 % + F 0,1 (controller); text = latina, kterou latinský model neviděl (agent 27. 10.)."
 
 [[family]]
+id = "short_programs"
+pattern = '^short_programs_'
+title = "short programs · f58r · 1-3 steps"
+description = "the decryption of f58r by programs of one to three steps of a scribe over the wheel (input a sign of ring 2, steps by the wheel as arrays by angle, output a piece), read back by VM2 without any alphabet (a flat model of the letters), the straightener finding one substitution sign -> Latin letter for the page, a setting per paragraph and the reading together; gain over the same pieces out of order, z over the family"
+writeup = "wheel_vm"
+status = "control"
+note = "scripts/bruteforcers/short_programs/short_programs.py (list / run / jobs; `--text plant`), gate gate.py (round trip, output data/results/2026-11-02_short_programs/gate_run.txt), verdict short_programs_floor.py; jobs data/short_programs_w1_jobs.txt, names short_programs_w1_NNNN, each a list of programs by position in scripts/short_programs_w1.json. Needs scripts/vm2/, scripts/box/battery, scripts/box/wheel/angle_rings on the pool (deploy)."
+remotefox = "„zkusit prostě programy délky 1-3 co nejsou úplně retardované. nastav kolo do nějaké pozice … vraž písmeno nebo jednotku někam na kolo. udělej operaci ala najdi znak/část na 1/3/4/2 opiš znak ze 4 pod tím, opiš ho. pokud je pod tím mezera, můžeme to celé zahodit“ (2. 11. 2026); „chci jednu stránku a pustit to na ní“: f58r, klíč po odstavcích, program společný; „prvně bych to zkoušel na definovaných“; každému znaku hledat latinku volně („rozhodně nenapsali abecedu prostě jen tak abcdef“); kola jako pole podle úhlu; brána kulatou cestou."
+agent = "Pravidlo mezery `letter` (nastavení platí při ≥ 12 písmenech) je rozšíření agentky a controlleru 2. 11.; jeho přísné `setting` je příznak u každého programu. Doplněk agentky: „najdi znak“ = nejbližší k niti; niť po pod / nad / naproti drží přímku; `next4` = týž text o kvadrant, `thread` = niť rovnou přes mezeru (controller: „opiš ze 4“); výstup `sign` a `run` vedle `item`; `bench2` = výjimka mezery; 68 míst na zobáček. Rovnák vybírá nastavení a o kolizích kusů rozhoduje jazyk naučený z výstupu (agentka 2. 11., měření v README: plochý model nastavení neurčí a volba pořadím láme cíl řešiče); `--ties order` je přepínač. Nula a zisk: kusy rozdané mezi přečtená slova, vedle atomy odstavce."
+
+[[family]]
 id = "f58r_blind"
 pattern = '^f58r_blind_'
 title = "f58r blind · VM2 · paragraph 1"

@@ -347,6 +347,7 @@ FAMILY_SAMPLES = {
     "label_readback": ["label_readback_1_plant_00", "label_readback_4_manuscript_13"],
     "wheel_vm_power": ["wheel_vm_power_A_01_0of4", "wheel_vm_power_C_20_7of8"],
     "f58r_blind": ["f58r_blind_w1_0000", "f58r_blind_w1_0211"],
+    "short_programs": ["short_programs_w1_0000", "short_programs_w1_0131"],
     "survread_null": ["survread_null_h2_0of9", "survread_null_h3_0of1"],
     "survdl": ["survdl_h2_0of150", "survdl_h1_44of45"],
     "survdl_null": ["survdl_null_h2_0of9", "survdl_null_h3_0of1"],

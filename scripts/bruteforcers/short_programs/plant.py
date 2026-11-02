@@ -4,7 +4,9 @@ the page's paragraphs. Only here does a plain letter meet a sign of the row: a p
 17 places, which the straightener must find.
 
 A letter whose sign falls into a gap under the paragraph's setting is left out of the text (the controller's choice for
-the gate, 2 Nov 2026), and counted. The plain letters run across the words; a cipher word closes where it reaches the
+the gate, 2 Nov 2026), and counted. Draws: `random` (any settings, any permutation) and `favourable` (three settings of
+really different turns, the Latin classes that are rarest laid on the places they lose or merge): the best draw the wheel
+allows for the machinery, not a claim about any cipher. The plain letters run across the words; a cipher word closes where it reaches the
 length in units of the page's word in its place, never inside a piece. Scribe's slips by box.control.plant.scribe (a
 wrong unit, a unit left out, a start drawn, foreign units), drawn from the units of the page in the wheel's profile.
 """
@@ -13,6 +15,7 @@ from __future__ import annotations
 
 import random
 import difflib
+import itertools
 from collections import Counter
 from dataclasses import dataclass
 
@@ -28,6 +31,8 @@ from bruteforcers.short_programs import reading as rd
 
 SKIP = 2000
 ALPHABET = 17
+MIN_TABLE_DISTANCE = 8
+FAVOURABLE_POOL = 60
 
 
 @dataclass
@@ -96,15 +101,17 @@ def write(
     errors: float = 0.0,
     foreign: float = 0.0,
     units: UnitsOfPage | None = None,
+    permutation: np.ndarray | None = None,
 ) -> Plant:
     """
-    The plain letters written through the code book under one setting per paragraph.
+    The plain letters written through the code book under one setting per paragraph; the permutation class -> place
+    drawn from the seed unless given.
 
     Raises:
         ValueError: The plain text ran out, or a setting of the book that writes nothing.
     """
     rng = random.Random(seed)
-    permutation = np.random.default_rng(seed).permutation(ALPHABET)
+    permutation = np.random.default_rng(seed).permutation(ALPHABET) if permutation is None else permutation
     spec = control.PlantSpec(phi=0.0, errors=errors, foreign=foreign)
     source = iter(plain)
     sections, truth, letters_out = [], [], []
@@ -135,6 +142,72 @@ def write(
         sections.append(words)
         truth.append(plains)
     return Plant(sections, truth, list(settings), permutation, left_out, written, letters_out)
+
+
+def damaged_places(book: np.ndarray, setting: int) -> frozenset[int]:
+    """The places a setting cannot write or writes with the same piece as another place."""
+    table = book[setting]
+    lost = ~(table >= 0).any(1)
+    label = collisions(book, setting)
+    share = Counter(label[~lost].tolist())
+    return frozenset(int(p) for p in range(ALPHABET) if lost[p] or share[label[p]] > 1)
+
+
+def damage_text(book: np.ndarray, setting: int) -> str:
+    """What a setting does to the row, for people."""
+    table = book[setting]
+    lost = int((~(table >= 0).any(1)).sum())
+    return f"{lost} places fall into a gap, {len(damaged_places(book, setting)) - lost} share a piece"
+
+
+def table_distance(book: np.ndarray, a: int, b: int) -> int:
+    """The places two settings write with a different piece: settings of one turn have 0 and tell no paragraph apart."""
+    return int((book[a] != book[b]).any(1).sum())
+
+
+def favourable_draw(book: np.ndarray, plain: list[int], seed: int) -> tuple[list[int], np.ndarray]:
+    """
+    Three settings of different turns (tables at least MIN_TABLE_DISTANCE places apart) that damage the fewest places
+    together, the rarest Latin classes laid on those places, the others at random.
+
+    Raises:
+        ValueError: The book has no three settings that far apart.
+    """
+    alive = np.flatnonzero((book >= 0).any((1, 2))).tolist()
+    damaged = {t: damaged_places(book, t) for t in alive}
+    distinct: list[int] = []
+    for t in sorted(alive, key=lambda t: len(damaged[t])):
+        if all(table_distance(book, t, other) for other in distinct):
+            distinct.append(t)
+    best: tuple[int, tuple[int, int, int]] | None = None
+    for trio in itertools.combinations(distinct[:FAVOURABLE_POOL], 3):
+        if min(table_distance(book, a, b) for a, b in itertools.combinations(trio, 2)) < MIN_TABLE_DISTANCE:
+            continue
+        size = len(damaged[trio[0]] | damaged[trio[1]] | damaged[trio[2]])
+        if best is None or size < best[0]:
+            best = (size, trio)
+    if best is None:
+        raise ValueError(f"no three settings at least {MIN_TABLE_DISTANCE} places apart")
+
+    trio = best[1]
+    bad = sorted(damaged[trio[0]] | damaged[trio[1]] | damaged[trio[2]])
+    rest = [p for p in range(ALPHABET) if p not in bad]
+    random.Random(seed).shuffle(rest)
+    classes = np.argsort(np.bincount(plain, minlength=ALPHABET), kind="stable")
+    permutation = np.zeros(ALPHABET, dtype=np.int64)
+    permutation[classes] = bad + rest
+    return list(trio), permutation
+
+
+def random_draw(book: np.ndarray, seed: int) -> list[int]:
+    """Three settings of the book at random, tables apart as favourable_draw asks when the book has them."""
+    rng = random.Random(seed)
+    alive = np.flatnonzero((book >= 0).any((1, 2))).tolist()
+    for _ in range(200):
+        trio = rng.sample(alive, 3)
+        if min(table_distance(book, a, b) for a, b in itertools.combinations(trio, 2)) >= MIN_TABLE_DISTANCE:
+            return trio
+    return rng.sample(alive, 3)
 
 
 def collisions(book: np.ndarray, setting: int) -> np.ndarray:

@@ -1,0 +1,226 @@
+"""
+The first wave of short programs over f58r (RemoteFox 2 Nov 2026: "zkusit prostě programy délky 1-3 co nejsou úplně
+retardované", "chci jednu stránku a pustit to na ní"; README.md beside this file, the VM2 brief,
+docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md, "Požadavky 2. 11. 2026").
+
+Question  Does a program of 1 to 3 scribe's steps, one per page, with a setting of the wheel per paragraph, read f58r
+          into Latin better than the same pieces out of order?
+Text      his reading of f58r through box.sources, unsure "defined" (no alternative with his _), three paragraphs, words
+          as chains of the wheel's units (vm2.lattices, profile wheel): never bare EVA.
+Measure   scoring.py: flat reading, then the straightener (substitution, settings, reading together); gain_order = the
+          path's bits over the page minus the same on the pieces dealt among the read words. Family z in the floor.
+Null      scoring.py: `dealt` (the pieces out of order) and `atoms` (the units out of order), same program, same code.
+Control   gate.py on plants (the round trip); `--text plant` runs this very job on one.
+Merges    programs with the same code book are read once; the alias count stands in the list (`list`). The Latin of the
+          straightener in 23 letters, the reference languages in the 17 classes of the row.
+
+Gap rule  the wave runs under `letter` (the agent's extension, a superset) and every record says whether the program also
+          stands under his strict `setting` (strict_settings > 0) and whether the settings it chose do (strict_chosen).
+
+Run from data/:
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/short_programs.py list
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/short_programs.py run --first 0 --count 3 --checkpoint x.json
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/short_programs.py run --programs q2+thread4+item
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/short_programs.py jobs > short_programs_w1_jobs.txt
+"""
+
+from __future__ import annotations
+
+import sys
+import json
+import argparse
+from pathlib import Path
+
+from box import job
+from box import report
+from box import control
+from box import sources
+from box.score import search_result
+from bruteforcers.short_programs import plant as pl
+from bruteforcers.short_programs import steps as st
+from bruteforcers.short_programs import reading as rd
+from bruteforcers.short_programs import scoring as sc
+
+SEED = 5802
+WAVE_FILE = "short_programs_w1.json"
+WAVE_NAME = "w1"
+PREDICTION = """\
+Plants (gate.py, before this job goes to the pool): the true program first by gain_order, its step switched off and other
+  programs clearly below, the same pieces out of order no gain.
+f58r: no program with z >= 3 and a gain over both nulls is the expected answer for a first wave of 1 to 3 steps; a
+  candidate must then read a second page."""
+RULE = control.Rule(
+    holds="z >= 3",
+    checks=(),
+    power=None,
+    show=("gain_order", "gain_c_dealt", "gain_c_atoms", "z"),
+    prediction=PREDICTION,
+)
+SECONDS_X86 = {"q": 100.0, "any": 260.0}
+PLANT_SEED = 1
+
+
+def main() -> None:
+    args = parse_args()
+    {"run": run, "list": write_list, "jobs": jobs}[args.command](args)
+
+
+def parse_args() -> argparse.Namespace:
+    p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
+    p.add_argument("command", choices=("run", "list", "jobs"))
+    p.add_argument("--first", type=int, default=0, help="run: the first program of the list")
+    p.add_argument("--count", type=int, default=0, help="run: how many programs of the list")
+    p.add_argument("--programs", default="", help="run: programs by name, comma separated (a probe)")
+    p.add_argument("--text", choices=("manuscript", "plant"), default="manuscript")
+    p.add_argument("--plant-program", default="q2+thread4+item", help="the plant's program")
+    p.add_argument("--plant-seed", type=int, default=PLANT_SEED)
+    p.add_argument("--unsure", default="defined", help="his _ in braces (box.sources): defined, or wildcard for wave 2")
+    p.add_argument("--ties", default="language", help="straighten.TIES: who decides where signs write one piece")
+    p.add_argument("--gap", choices=st.GAPS, default="letter", help="the gap rule of the list")
+    p.add_argument("--hours", type=float, default=0.5, help="jobs: core-hours on x86 a job")
+    p.add_argument("--job", default=None)
+    p.add_argument("--checkpoint", default=None)
+    return p.parse_args()
+
+
+def control_box() -> control.Control:
+    return control.Control("short_programs", RULE, sc.score_program, seed=SEED, script=__file__)
+
+
+def program_named(name: str) -> st.Program:
+    parts = name.split("+")
+    return st.Program(parts[0], tuple(parts[1:-1]), parts[-1])
+
+
+def wave_programs() -> list[dict]:
+    """The bundled list of the wave (`list`)."""
+    return json.loads(job.bundle_file(WAVE_FILE).read_text())["programs"]
+
+
+def write_list(args: argparse.Namespace) -> None:
+    """The distinct programs under the gap rule, cheapest first: scripts/short_programs_w1.json."""
+    wheel = st.Wheel()
+    composer = st.Composer(wheel)
+    seen: dict[str, dict] = {}
+    counts = {"no setting": 0, "identity": 0, "same": 0}
+    for program in st.programs():
+        book = composer.codebook(program, args.gap)
+        if not (book >= 0).any():
+            counts["no setting"] += 1
+            continue
+        if st.identity(wheel, book):
+            counts["identity"] += 1
+            continue
+        print_of = st.fingerprint(book)
+        if print_of in seen:
+            counts["same"] += 1
+            seen[print_of]["aliases"] += 1
+            continue
+        seen[print_of] = {
+            "name": program.name,
+            "cost": program.cost,
+            "choices": program.choices,
+            "settings": int((book >= 0).any((1, 2)).sum()),
+            "strict_settings": int((book >= 0).any(2).all(1).sum()),
+            "aliases": 1,
+        }
+    programs = list(seen.values())
+    data = {"gap": args.gap, "angle_rings": st.angle_rings.fingerprint(), "counts": counts, "programs": programs}
+    path = Path(__file__).resolve().parents[2] / WAVE_FILE
+    path.write_text(json.dumps(data, separators=(",", ":")) + "\n")
+    strict = sum(p["strict_settings"] > 0 for p in programs)
+    print(f"{path.name}: {len(programs)} programs ({strict} also under the strict rule), left out {counts}")
+
+
+def chosen_programs(args: argparse.Namespace) -> list[st.Program]:
+    if args.programs:
+        return [program_named(name) for name in args.programs.split(",")]
+    wave = wave_programs()
+    end = args.first + args.count if args.count else len(wave)
+    return [program_named(p["name"]) for p in wave[args.first : end]]
+
+
+def plant_sections(ctx: sc.Context, args: argparse.Namespace) -> list:
+    """The words of the job's plant: the gate's favourable draw of the plant's program."""
+    book = ctx.composer.codebook(program_named(args.plant_program), args.gap)
+    plain = pl.latin_letters(8000)
+    settings, permutation = pl.favourable_draw(book, plain, args.plant_seed)
+    return pl.write(ctx.universe, book, settings, pl.lengths_of(ctx.sections), plain, args.plant_seed, permutation=permutation).sections
+
+
+def run(args: argparse.Namespace) -> None:
+    box = control_box()
+    text = sources.page(rd.PAGE, unsure=args.unsure)
+    print(box.header(sources.banner(text)), flush=True)
+    ctx = sc.Context.of(rd.manuscript_sections(rd.PAGE, args.unsure), ties=args.ties)
+    if args.text == "plant":
+        ctx = ctx.with_page(plant_sections(ctx, args))
+    programs = chosen_programs(args)
+    path = Path(args.checkpoint) if args.checkpoint else None
+    record = load(path, box.sha, args.job) or {
+        "registration": box.sha,
+        "sources": box.registration["sources"],
+        "text": args.text,
+        "unsure": args.unsure,
+        "gap": args.gap,
+        "ties": args.ties,
+        "languages": ctx.languages.names,
+        "programs": [p.name for p in programs],
+        "records": [],
+    }
+
+    def checkpoint() -> None:
+        if path is not None:
+            search_result.save(path, record, push=args.job is not None)
+
+    done = len(record["records"])
+    progress = report.Progress(report.job_name(path), total=len(programs), part=WAVE_NAME, unit="prog", done=done, checkpoint=checkpoint)
+    for program in programs[done:]:
+        got, _ = sc.score_program(ctx, program, ctx.composer.codebook(program, args.gap))
+        record["records"].append(got)
+        print(summary_line(got), flush=True)
+        progress.advance(1, program.name)
+    record["finished"] = True
+    progress.finish()
+    checkpoint()
+
+
+def summary_line(got: dict) -> str:
+    text = got["text"]
+    seconds = sum(got["seconds"].values())
+    return f"{got['program']:34s} letters {text['letters']:5d} V {text['V']} C {text['C']} gain_order {got['gain_order']} gain_c dealt {got['gain_c_dealt']} atoms {got['gain_c_atoms']} strict {got['strict_settings']} {seconds:.0f}s"
+
+
+def load(path: Path | None, registration: str, name: str | None) -> dict | None:
+    """A checkpoint this job already wrote, only under the same registration."""
+    if path is not None and name is not None:
+        job.pull_checkpoint(path)
+    if path is None or not path.exists():
+        return None
+    record = json.loads(path.read_text())
+    if record.get("registration") != registration:
+        print(f"{path}: registration {str(record.get('registration'))[:12]}, not {registration[:12]}: starts afresh", file=sys.stderr, flush=True)
+        return None
+    return record
+
+
+def jobs(args: argparse.Namespace) -> None:
+    """The job lines: lists of programs from the wave, about `--hours` core-hours on x86 each, cheapest programs first."""
+    limit = args.hours * 3600
+    first, spent, number = 0, 0.0, 0
+    wave = wave_programs()
+    for k, p in enumerate(wave):
+        cost = SECONDS_X86["any" if p["choices"] > 1 else "q"]
+        if spent and spent + cost > limit:
+            print(f"short_programs: run --first {first} --count {k - first} --job short_programs_{WAVE_NAME}_{number:04d}")
+            first, spent, number = k, 0.0, number + 1
+        spent += cost
+    print(f"short_programs: run --first {first} --count {len(wave) - first} --job short_programs_{WAVE_NAME}_{number:04d}")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except ValueError as e:
+        print(f"ERROR: {e}")
+        sys.exit(1)

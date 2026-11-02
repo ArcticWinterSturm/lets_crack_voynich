@@ -1,15 +1,19 @@
 """
-The decryption scorer of a short program over a page (the cascade of box.battery, each stage with its time): stage 0
-the reading under the flat model, A the 27 period languages in the 17 classes (reference, the alphabet laid from a
-start outside the search), d1 isomorphs, B the straightener (free substitution place -> Latin letter), C its bits per
-letter, d2 alphagrams, E the split into Latin forms.
+The decryption scorer of a short program over a page (the cascade of box.battery, each stage with its time).
 
-Null     two by the same code. `atoms`: the paragraphs' atoms dealt among their words (reading.dealt_words) and read
-         anew under the same program, every stage again: is a page in this order read better than its own units out of
-         order? `dealt`: the places of the text's own reading dealt among its read words (decrypt.Reading.dealt): the
-         same letters and the same word lengths, so the same freedom per letter for the straightener: is the order
-         Latin? C over few letters is inflated by the 17 free places, and a null that reads fewer letters than the
-         text flatters itself, so a gain counts only over the higher of the two: gain = C - max(C atoms, C dealt).
+Stages   0 the flat reading (reading.read; what the program can write at all, no language); straighten (straighten.py):
+         substitution, settings and reading together; C its Latin bits per letter and V the path's bits over the whole
+         page; A the 27 period languages in the 17 classes (a reference, the alphabet laid from a start outside the
+         search); d1 isomorphs; d2 alphagrams; E the split into Latin forms.
+Nulls    by the same code, the same program. `dealt`: the pieces it read dealt among the words it read
+         (reading.dealt_pieces): the same fit to the wheel and the same letters, only the order gone. `atoms`: the
+         paragraph's atoms dealt among its words (reading.dealt_words): also the fit gone.
+Gains    gain_order = V - V(dealt), bits over the page, the main one: zero when the program's words are in no language's
+         order however many of them it reads, and growing with how much text it reads as language. A gain per letter
+         alone is not enough: a wrong program that reads a sign here and there keeps a stretch of the true stream
+         (q1+below+sign on a plant of q1+next2+thread4: +0.79 bits a letter over the atoms null, 0.12 letters back).
+         gain_atoms = C - C(atoms), beside it. Both nulls are drawn from the program's name, so a job moved to
+         another machine repeats them.
 """
 
 from __future__ import annotations
@@ -25,6 +29,7 @@ from box.battery import decrypt
 from box.control import streams
 from bruteforcers.short_programs import steps as st
 from bruteforcers.short_programs import reading as rd
+from bruteforcers.short_programs import straighten as sg
 
 SEED = 5802
 MIN_LETTERS_READ = 50
@@ -33,7 +38,7 @@ ROUND = 4
 
 @dataclass
 class Context:
-    """What every program of a run shares: the wheel, the composer, the universe, the page."""
+    """What every program of a run shares: the wheel, the composer, the universe, the page's words and lattice."""
 
     wheel: st.Wheel
     composer: st.Composer
@@ -41,96 +46,89 @@ class Context:
     sections: list
     page: rd.Page
     languages: models.Languages17
-    restarts: int = decrypt.RESTARTS
-    kicks: int = decrypt.KICKS
+    restarts: int = sg.RESTARTS
+    ties: str = "language"
 
     @classmethod
-    def of(cls, sections: list, restarts: int = decrypt.RESTARTS, kicks: int = decrypt.KICKS, wheel: st.Wheel | None = None) -> Context:
+    def of(cls, sections: list, wheel: st.Wheel | None = None, restarts: int = sg.RESTARTS, ties: str = "language") -> Context:
         wheel = wheel or st.Wheel()
         universe = rd.Universe.of(wheel)
-        return cls(wheel, st.Composer(wheel), universe, sections, rd.page_of(universe, sections), models.languages17(), restarts, kicks)
+        return cls(wheel, st.Composer(wheel), universe, sections, rd.page_of(universe, sections), models.languages17(), restarts, ties)
 
-    def null_page(self, name: str, draw: int = 0) -> rd.Page:
-        """The null page of a program, its draw fixed by the program's name (so a job moved to a machine repeats it)."""
-        rng = streams.rng(SEED, "atoms", name, draw)
-        return rd.page_of(self.universe, [rd.dealt_words(section, rng) for section in self.sections])
+    def with_page(self, sections: list) -> Context:
+        """The same wheel over other words (a plant)."""
+        return Context(self.wheel, self.composer, self.universe, sections, rd.page_of(self.universe, sections), self.languages, self.restarts, self.ties)
 
 
 @dataclass
 class Stage:
-    """One text under the program: reading, solution, every number (None when too little was read to solve)."""
+    """One page under the program: the straightened reading and the numbers of its record."""
 
-    read: rd.Read
-    solution: decrypt.Solution | None
+    got: sg.Straightened | None
     numbers: dict
 
 
-def score_text(ctx: Context, reading: decrypt.Reading, seed: int, seconds: dict, read: rd.Read | None = None, language: bool = True) -> Stage:
-    """The stages after the reading on one reading."""
-    numbers: dict = {"letters": reading.letters()}
-    if language:
-        started = time.perf_counter()
-        numbers["A"] = np.round(decrypt.languages(reading, "trigram", ctx.languages)[0].sum(0), 2).tolist()
-        seconds["A"] = seconds.get("A", 0.0) + time.perf_counter() - started
-        numbers["d1"] = round(decrypt.d1_isomorphs(reading)[0], ROUND)
-    if reading.letters() < MIN_LETTERS_READ:
-        return Stage(read, None, numbers | {"C": None})
+def score_page(ctx: Context, book: np.ndarray, page: rd.Page, seed: int, seconds: dict) -> Stage:
+    """Straighten the page, then the stages over its reading."""
+    started = time.perf_counter()
+    got = sg.straighten(ctx.universe, book, page, seed, restarts=ctx.restarts, ties=ctx.ties)
+    seconds["straighten"] = seconds.get("straighten", 0.0) + time.perf_counter() - started
+    if got is None or got.reading.letters() < MIN_LETTERS_READ:
+        return Stage(None, {"letters": 0 if got is None else got.reading.letters(), "V": None, "C": None})
 
+    reading = got.reading
     started = time.perf_counter()
-    solution = decrypt.solve(reading, ctx.restarts, ctx.kicks, seed)
-    seconds["B"] = seconds.get("B", 0.0) + time.perf_counter() - started
-    started = time.perf_counter()
-    numbers["C"] = round(solution.per_letter, ROUND)
-    numbers["d2"] = round(decrypt.d2_alphagrams(reading, solution), ROUND)
-    numbers["E"] = round(decrypt.segment(solution, reading).covered, ROUND)
-    seconds["E"] = seconds.get("E", 0.0) + time.perf_counter() - started
-    return Stage(read, solution, numbers)
+    numbers = {
+        "letters": reading.letters(),
+        "words_read": round(got.read.words_read, ROUND),
+        "settings": got.settings,
+        "V": round(got.value, 2),
+        "C": round(got.solution.per_letter, ROUND),
+        "A": np.round(decrypt.languages(reading, "trigram", ctx.languages)[0].sum(0), 2).tolist(),
+        "d1": round(decrypt.d1_isomorphs(reading)[0], ROUND),
+        "d2": round(decrypt.d2_alphagrams(reading, got.solution), ROUND),
+        "E": round(decrypt.segment(got.solution, reading).covered, ROUND),
+    }
+    seconds["battery"] = seconds.get("battery", 0.0) + time.perf_counter() - started
+    return Stage(got, numbers)
 
 
 def score_program(ctx: Context, program: st.Program, book: np.ndarray | None = None) -> tuple[dict, Stage]:
-    """
-    A program over the page and its nulls: the record of a job. The Stage of the text beside it (not in the record).
-    """
+    """A program over the page and its two nulls: the record of a job, and the Stage of the text (not in the record)."""
     book = ctx.composer.codebook(program) if book is None else book
     seconds: dict = {}
-    seed = streams.seed_of(SEED, "solve", program.name)
-    rng = streams.np_rng(SEED, "dealt", program.name)
+    seed = streams.seed_of(SEED, "straighten", program.name)
+    rng = streams.rng(SEED, "nulls", program.name)
 
-    started = time.perf_counter()
-    text_read = rd.read(ctx.universe, book, ctx.page)
-    seconds["read"] = time.perf_counter() - started
-    text = score_text(ctx, text_read.reading, seed, seconds, text_read)
-
-    started = time.perf_counter()
-    null_read = rd.read(ctx.universe, book, ctx.null_page(program.name))
-    seconds["read"] += time.perf_counter() - started
-    atoms = score_text(ctx, null_read.reading, seed + 1, seconds)
-    dealt = score_text(ctx, text_read.reading.dealt(rng), seed + 2, seconds, language=False)
-
-    strict = (book >= 0).any(2).all(1)
+    text = score_page(ctx, book, ctx.page, seed, seconds)
+    atoms = score_page(ctx, book, rd.page_of(ctx.universe, [rd.dealt_words(s, rng) for s in ctx.sections]), seed + 1, seconds)
     record = {
         "program": program.name,
         "cost": program.cost,
         "steps": len(program.steps),
-        "settings": text_read.settings,
-        "values": [round(v, 2) for v in text_read.values],
-        "words_read": round(text_read.words_read, ROUND),
-        "strict_settings": int(strict.sum()),
-        "strict_chosen": bool(all(s >= 0 and strict[s] for s in text_read.settings)),
+        "strict_settings": int((book >= 0).any(2).all(1).sum()),
         "text": text.numbers,
-        "atoms": atoms.numbers | {"words_read": round(null_read.words_read, ROUND)},
-        "dealt": dealt.numbers,
-        "mapping": None if text.solution is None else text.solution.mapping.tolist(),
-        "shifts": None if text.solution is None else text.solution.shifts.tolist(),
-        "seconds": {k: round(v, 3) for k, v in seconds.items()},
+        "atoms": atoms.numbers,
+        "dealt": {"V": None, "C": None},
+        "mapping": None,
+        "seconds": seconds,
     }
-    record["gain"] = gain_of(record)
+    if text.got is not None:
+        dealt_page = rd.page_of(ctx.universe, rd.dealt_pieces(ctx.sections, text.got.read.pieces, rng))
+        dealt = score_page(ctx, book, dealt_page, seed + 2, seconds)
+        record["dealt"] = dealt.numbers
+        record["mapping"] = text.got.solution.mapping.tolist()
+        record["strict_chosen"] = bool(all(s >= 0 and (book[s] >= 0).any(1).all() for s in text.got.settings))
+    record["seconds"] = {k: round(v, 2) for k, v in seconds.items()}
+    record |= gains_of(record)
     return record, text
 
 
-def gain_of(record: dict) -> float | None:
-    """C of the text over the higher of its two nulls (module); None when one of them read too little to solve."""
-    values = (record["text"].get("C"), record["atoms"].get("C"), record["dealt"].get("C"))
-    if any(v is None for v in values):
-        return None
-    return round(values[0] - max(values[1:]), ROUND)
+def gains_of(record: dict) -> dict:
+    """gain_order and the per-letter gains of the module; None where a page read too little to straighten."""
+    text, dealt, atoms = record["text"], record["dealt"], record["atoms"]
+    return {
+        "gain_order": None if text["V"] is None or dealt["V"] is None else round(text["V"] - dealt["V"], 2),
+        "gain_c_dealt": None if text["C"] is None or dealt["C"] is None else round(text["C"] - dealt["C"], ROUND),
+        "gain_c_atoms": None if text["C"] is None or atoms["C"] is None else round(text["C"] - atoms["C"], ROUND),
+    }
