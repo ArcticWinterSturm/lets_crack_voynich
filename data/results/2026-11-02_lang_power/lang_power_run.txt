@@ -1,0 +1,345 @@
+lang_power: the language measure of f58r_blind on held-out plain text, 17 classes
+N (200, 500, 1000, 2000, 5000, 10000, 20000), q (1.0, 0.8, 0.6, 0.4), K (34, 10000), windows <= 20, null pairs 300, floor = 95% quantile
+replaced letters: uniform over the 17 (the blind reading has no letter distribution of its slips)
+
+check: the loop rebuilds all 75 bundle models, worst difference 5.0e-07 (rounding)
+
+held-out text per language (letters in 17 classes; model = letters the model of the truth is trained on)
+  albanian         held  40000  model  300093  texts after the cut
+  aljamiado        held  40000  model  300039  after the cut (0 in whole texts)
+  aragonese        held  40000  model  300011  texts after the cut
+  basque           held  40000  model  300125  texts after the cut
+  berber           held  40000  model  300884  texts after the cut
+  breton           held  40000  model  300451  after the cut (0 in whole texts)
+  castilian        held  40000  model  300025  texts after the cut
+  catalan          held  40000  model  300983  texts after the cut
+  chinese          held  40000  model  300219  texts after the cut
+  cornish          held  17094  model   20000  after the cut (0 in whole texts)  RETRAINED without its last letters
+  croatian         held  21581  model  300225  after the cut (0 in whole texts)
+  cuman            held   1252  model   20002  after the cut (0 in whole texts)  RETRAINED without its last letters
+  enhg             held  40000  model  300013  text enhg_bergrecht_johann_von_gelnhausen_ubersetzer
+  estonian         held  40000  model  300065  after the cut (0 in whole texts)
+  finnish          held  40000  model  300009  after the cut (0 in whole texts)
+  francoitalian    held  16944  model  300031  after the cut (0 in whole texts)
+  friulian         held  39962  model   37541  after the cut (0 in whole texts)  RETRAINED without its last letters
+  frm              held  40000  model  300153  texts after the cut
+  gaelic           held  39990  model   24370  after the cut (0 in whole texts)  RETRAINED without its last letters
+  gothic           held  39918  model  236089  after the cut (0 in whole texts)  RETRAINED without its last letters
+  hausa            held  40000  model  300030  after the cut (0 in whole texts)
+  hawaiian         held  40000  model  300028  after the cut (0 in whole texts)
+  hungarian        held  40000  model  300073  texts after the cut
+  irish            held  40000  model  300306  texts after the cut
+  italian          held  40000  model  301247  texts after the cut
+  italianmed       held  40000  model  300032  texts after the cut
+  judeocastilian   held  40000  model  300020  texts after the cut
+  kannada          held  40000  model  300015  after the cut (0 in whole texts)
+  korean           held  40000  model  300009  after the cut (0 in whole texts)
+  latin            held  40000  model  300042  text latin_bacon_secretum_secretorum
+  leonese          held  40000  model  300018  after the cut (0 in whole texts)
+  ligurianapoc     held  39981  model  183480  after the cut (0 in whole texts)  RETRAINED without its last letters
+  lithuanian       held  40000  model  300047  after the cut (0 in whole texts)
+  lombard          held  40000  model  300133  texts after the cut
+  lombardapoc      held  17692  model   20004  after the cut (0 in whole texts)  RETRAINED without its last letters
+  malay            held  39998  model  188720  after the cut (0 in whole texts)  RETRAINED without its last letters
+  maltese          held  40000  model  300033  texts after the cut
+  manchu           held  39825  model   36707  after the cut (0 in whole texts)  RETRAINED without its last letters
+  manx             held  40000  model  300029  after the cut (0 in whole texts)
+  maori            held  40000  model  300000  after the cut (0 in whole texts)
+  mdu              held  40000  model  300103  texts after the cut
+  me               held  40000  model  300266  texts after the cut
+  mhg              held  40000  model  300011  texts after the cut
+  mnd              held  38993  model  152022  after the cut (0 in whole texts)  RETRAINED without its last letters
+  mongolian        held  39964  model  151530  after the cut (0 in whole texts)  RETRAINED without its last letters
+  nahuatl          held  40000  model  300055  texts after the cut
+  navarro          held  40000  model  300009  texts after the cut
+  northitalian     held  40000  model  300066  texts after the cut
+  occitan          held  40000  model  300159  texts after the cut
+  ofr              held  40000  model  300002  texts after the cut
+  oldczech         held  40000  model  301198  texts after the cut
+  oldenglish       held  40000  model   68945  after the cut (0 in whole texts)  RETRAINED without its last letters
+  oldnorse         held  40000  model  300006  after the cut (0 in whole texts)
+  pali             held  40000  model  300022  texts after the cut
+  piedmontese      held      0  model   20244  after the cut (0 in whole texts)  RETRAINED without its last letters
+  polish           held  40000  model  300028  after the cut (9473 in whole texts)
+  portuguese       held  40000  model  300028  texts after the cut
+  quechua          held  40000  model  300039  after the cut (0 in whole texts)
+  romani           held  40000  model  300010  after the cut (0 in whole texts)
+  romansh          held  40000  model  300011  texts after the cut
+  sanskrit         held  40000  model  300646  texts after the cut
+  sardinian        held  39940  model  113082  after the cut (0 in whole texts)  RETRAINED without its last letters
+  sicilian         held  39659  model  176183  after the cut (0 in whole texts)  RETRAINED without its last letters
+  swahili          held  40000  model  300034  after the cut (0 in whole texts)
+  tagalog          held  40000  model  300003  after the cut (0 in whole texts)
+  tamil            held  40000  model  300045  texts after the cut
+  telugu           held  40000  model  300046  after the cut (0 in whole texts)
+  tibetan          held  40000  model  300271  texts after the cut
+  turkish          held  39986  model  244415  after the cut (25553 in whole texts)  RETRAINED without its last letters
+  venetian         held  40000  model  300014  texts after the cut
+  vietnamese       held  40000  model  300081  texts after the cut
+  welsh            held  40000  model  300014  texts after the cut
+  xhosa            held  40000  model  300002  after the cut (0 in whole texts)
+  yoruba           held  40000  model  300080  after the cut (0 in whole texts)
+  zulu             held  40000  model  300066  after the cut (0 in whole texts)
+retrained (16): cornish, cuman, friulian, gaelic, gothic, ligurianapoc, lombardapoc, malay, manchu, mnd, mongolian, oldenglish, piedmontese, sardinian, sicilian, turkish
+
+check: gain a letter of the true language, 5000 trained letters minus 5000 held-out letters, 73 languages:
+  median -0.003, range -0.295 to +0.314 bits a letter
+  latin: trained +0.209, held out +0.178
+
+nearest the pooled model (KL rate of the language from the pooled bigram, bits a letter):
+  lombardapoc 0.169, lombard 0.170, friulian 0.177, occitan 0.179, italianmed 0.182, piedmontese 0.200
+  latin 0.216 (9. of 75); farthest yoruba 1.091
+
+the Latin plant's 193 letters: latin gain +3.0 bits, rank 1; over 100 windows of 193 from it:
+  median +31.9, 10 to 90 % +14.2 to +49.8, rank 1 in 99%
+
+===== bigram, gain =====
+latin: median gain / floor K=34 / floor K=1e4 (bits); share of windows first, detected at K=34, at K=1e4; columns q (1.0, 0.8, 0.6, 0.4)
+  N    200     +34.2/   18.1/   62.4 1.00 0.80 0.05 |    -14.6/   28.7/   81.1 0.60 0.00 0.00 |    -35.6/   30.5/   78.8 0.25 0.00 0.00 |    -80.4/   54.3/  116.1 0.00 0.00 0.00   first at q 1: latin 20
+  N    500     +96.4/   -7.9/   69.3 1.00 1.00 0.80 |     +1.6/   10.7/   94.0 0.75 0.35 0.00 |   -116.4/   36.3/  131.0 0.00 0.00 0.00 |   -219.0/   52.1/  146.5 0.00 0.00 0.00   first at q 1: latin 20
+  N   1000    +169.7/  -72.2/   43.1 1.00 1.00 1.00 |    -26.5/  -23.2/  117.3 1.00 0.45 0.00 |   -222.5/   15.4/  165.9 0.00 0.00 0.00 |   -418.2/   29.2/  157.2 0.00 0.00 0.00   first at q 1: latin 20
+  N   2000    +340.8/ -164.0/   55.2 1.00 1.00 1.00 |    -48.9/ -126.8/   82.8 0.95 0.85 0.00 |   -486.9/ -107.0/   70.4 0.00 0.00 0.00 |   -904.4/  -29.9/  150.5 0.00 0.00 0.00   first at q 1: latin 20
+  N   5000    +882.8/ -582.1/ -162.5 1.00 1.00 1.00 |   -129.9/ -549.8/ -208.8 1.00 1.00 0.88 |  -1272.0/ -411.9/  -73.3 0.00 0.00 0.00 |  -2092.1/ -260.3/   78.8 0.00 0.00 0.00   first at q 1: latin 8
+  N  10000   +1737.8/-1462.8/ -872.6 1.00 1.00 1.00 |   -294.5/-1471.0/-1108.2 1.00 1.00 1.00 |  -2164.5/-1234.5/ -894.6 0.00 0.00 0.00 |  -4290.9/ -833.9/ -408.3 0.00 0.00 0.00   first at q 1: latin 4
+  N  20000   +3476.1/-3411.6/-2645.9 1.00 1.00 1.00 |   -489.8/-3066.0/-2451.2 1.00 1.00 1.00 |  -4666.2/-2380.4/-1643.3 0.00 0.00 0.00 |  -8906.3/-1695.1/ -927.1 0.00 0.00 0.00   first at q 1: latin 2
+
+lombardapoc: median gain / floor K=34 / floor K=1e4 (bits); share of windows first, detected at K=34, at K=1e4; columns q (1.0, 0.8, 0.6, 0.4)
+  N    200     +32.7/   15.7/   59.6 0.90 0.90 0.00 |     -7.6/   24.2/   76.3 0.75 0.15 0.00 |    -45.6/   24.7/   73.0 0.10 0.00 0.00 |    -80.4/   39.4/   98.0 0.00 0.00 0.00   first at q 1: lombardapoc 18, venetian 2
+  N    500     +78.7/  -24.7/   42.4 1.00 1.00 1.00 |     -3.4/   -7.9/   71.5 0.80 0.45 0.00 |   -101.0/   29.9/  132.1 0.25 0.00 0.00 |   -218.6/   41.2/  140.1 0.00 0.00 0.00   first at q 1: lombardapoc 20
+  N   1000    +158.2/ -101.5/   -6.3 1.00 1.00 1.00 |    -33.7/  -49.9/   81.8 0.94 0.59 0.00 |   -209.4/   -3.4/  148.6 0.12 0.00 0.00 |   -416.9/   12.6/  151.5 0.00 0.00 0.00   first at q 1: lombardapoc 17
+  N   2000    +320.1/ -271.8/ -135.2 1.00 1.00 1.00 |    -74.8/ -177.5/   18.5 1.00 0.88 0.00 |   -398.2/ -111.6/  106.4 0.00 0.00 0.00 |   -822.2/  -46.4/  171.9 0.00 0.00 0.00   first at q 1: lombardapoc 8
+  N   5000    +818.3/ -776.2/ -494.8 1.00 1.00 1.00 |   -128.0/ -557.3/ -201.4 1.00 1.00 0.67 |  -1176.3/ -448.8/  -91.8 0.00 0.00 0.00 |  -1981.9/ -340.2/   35.2 0.00 0.00 0.00   first at q 1: lombardapoc 3
+  N  10000   +1586.9/-1952.4/-1698.8 1.00 1.00 1.00 |   -356.6/-1496.9/-1082.3 1.00 1.00 1.00 |  -2254.7/-1257.2/ -861.8 0.00 0.00 0.00 |  -4063.2/ -935.2/ -488.3 0.00 0.00 0.00   first at q 1: lombardapoc 1
+  N  20000                                            |                                           |                                           |                                             first at q 1: 
+
+all languages: share of windows (over languages) first / detected at K=34 / at K=1e4; columns q (1.0, 0.8, 0.6, 0.4); truth first on its null by gain (q 1)
+  N    200 (74 languages)  0.89 0.79 0.30 | 0.64 0.25 0.03 | 0.28 0.03 0.00 | 0.10 0.00 0.00   null first 0.13
+  N    500 (74 languages)  0.92 0.89 0.67 | 0.70 0.45 0.11 | 0.28 0.08 0.00 | 0.11 0.01 0.00   null first 0.17
+  N   1000 (74 languages)  0.93 0.91 0.81 | 0.73 0.55 0.26 | 0.25 0.13 0.02 | 0.11 0.02 0.00   null first 0.17
+  N   2000 (73 languages)  0.93 0.92 0.86 | 0.73 0.62 0.36 | 0.25 0.16 0.06 | 0.11 0.04 0.00   null first 0.16
+  N   5000 (73 languages)  0.94 0.93 0.92 | 0.75 0.68 0.54 | 0.25 0.18 0.13 | 0.11 0.06 0.03   null first 0.17
+  N  10000 (73 languages)  0.94 0.94 0.93 | 0.74 0.71 0.62 | 0.24 0.19 0.17 | 0.12 0.08 0.04   null first 0.18
+  N  20000 (70 languages)  0.95 0.95 0.95 | 0.75 0.73 0.67 | 0.23 0.21 0.20 | 0.13 0.10 0.08   null first 0.16
+
+fewest letters N with at least 90% of windows detected (first and above the floor):
+  K    34 q 1.0: latin    500, lombardapoc    200, median language    200 (70 of 74 reach it by 20000)
+  K    34 q 0.8: latin   5000, lombardapoc   5000, median language   2000 (55 of 74 reach it by 20000)
+  K    34 q 0.6: latin >20000, lombardapoc >20000, median language >20000 (15 of 74 reach it by 20000)
+  K    34 q 0.4: latin >20000, lombardapoc >20000, median language >20000 (7 of 74 reach it by 20000)
+  K 10000 q 1.0: latin   1000, lombardapoc    500, median language    500 (70 of 74 reach it by 20000)
+  K 10000 q 0.8: latin  10000, lombardapoc  10000, median language   5000 (50 of 74 reach it by 20000)
+  K 10000 q 0.6: latin >20000, lombardapoc >20000, median language >20000 (15 of 74 reach it by 20000)
+  K 10000 q 0.4: latin >20000, lombardapoc >20000, median language >20000 (5 of 74 reach it by 20000)
+
+===== bigram, lift =====
+latin: median lift / floor K=34 / floor K=1e4 (bits); share of windows first, detected at K=34, at K=1e4; columns q (1.0, 0.8, 0.6, 0.4)
+  N    200    +117.2/  209.3/  333.8 0.00 0.00 0.00 |    +88.4/  209.0/  329.5 0.00 0.00 0.00 |    +61.6/  208.0/  327.7 0.00 0.00 0.00 |    +43.0/  216.7/  340.1 0.05 0.00 0.00   first at q 1: tibetan 6, zulu 4, pali 3
+  N    500    +280.7/  319.3/  504.9 0.00 0.00 0.00 |   +220.5/  334.8/  534.9 0.00 0.00 0.00 |   +157.1/  350.7/  555.2 0.00 0.00 0.00 |   +100.0/  329.7/  513.0 0.00 0.00 0.00   first at q 1: tibetan 6, swahili 5, zulu 5
+  N   1000    +549.6/  495.5/  792.9 0.00 0.00 0.00 |   +449.0/  492.2/  783.1 0.00 0.00 0.00 |   +312.7/  453.7/  709.2 0.00 0.00 0.00 |   +177.2/  473.3/  744.1 0.00 0.00 0.00   first at q 1: zulu 7, tibetan 6, chinese 3
+  N   2000   +1121.7/  672.3/ 1061.1 0.00 0.00 0.00 |   +823.1/  646.6/ 1020.2 0.00 0.00 0.00 |   +617.1/  716.0/ 1141.1 0.00 0.00 0.00 |   +347.8/  711.4/ 1123.4 0.00 0.00 0.00   first at q 1: zulu 11, swahili 3, tibetan 3
+  N   5000   +2779.5/ 1035.7/ 1654.8 0.00 0.00 0.00 |  +2166.1/ 1092.4/ 1732.8 0.00 0.00 0.00 |  +1455.4/ 1083.3/ 1709.0 0.00 0.00 0.00 |  +1027.3/ 1027.7/ 1609.1 0.00 0.00 0.00   first at q 1: zulu 4, tibetan 2, chinese 1
+  N  10000   +5477.6/ 1488.6/ 2367.9 0.00 0.00 0.00 |  +4190.3/ 1398.8/ 2182.5 0.00 0.00 0.00 |  +3078.0/ 1543.4/ 2444.0 0.00 0.00 0.00 |  +1810.2/ 1501.6/ 2366.2 0.00 0.00 0.00   first at q 1: zulu 3, swahili 1
+  N  20000  +11120.3/ 1998.1/ 3140.3 0.00 0.00 0.00 |  +8817.9/ 2068.7/ 3259.2 0.00 0.00 0.00 |  +6263.2/ 2097.8/ 3314.2 0.00 0.00 0.00 |  +3733.3/ 2167.0/ 3401.3 0.00 0.00 0.00   first at q 1: zulu 2
+
+lombardapoc: median lift / floor K=34 / floor K=1e4 (bits); share of windows first, detected at K=34, at K=1e4; columns q (1.0, 0.8, 0.6, 0.4)
+  N    200     +83.0/  207.5/  328.5 0.00 0.00 0.00 |    +75.3/  203.4/  318.8 0.00 0.00 0.00 |    +57.5/  227.0/  364.5 0.00 0.00 0.00 |    +31.2/  228.1/  360.1 0.00 0.00 0.00   first at q 1: zulu 5, pali 3, swahili 2
+  N    500    +243.2/  323.6/  510.7 0.00 0.00 0.00 |   +179.8/  340.5/  541.8 0.00 0.00 0.00 |   +137.1/  332.8/  524.8 0.00 0.00 0.00 |    +58.8/  353.1/  558.4 0.00 0.00 0.00   first at q 1: chinese 7, zulu 6, swahili 3
+  N   1000    +490.5/  489.0/  782.5 0.00 0.00 0.00 |   +377.3/  474.7/  753.5 0.00 0.00 0.00 |   +280.2/  459.3/  720.5 0.00 0.00 0.00 |   +166.8/  514.7/  817.1 0.00 0.00 0.00   first at q 1: chinese 7, zulu 3, pali 2
+  N   2000    +965.1/  650.8/ 1033.5 0.00 0.00 0.00 |   +660.4/  667.3/ 1061.0 0.00 0.00 0.00 |   +501.1/  687.0/ 1086.5 0.00 0.00 0.00 |   +281.7/  673.2/ 1054.6 0.00 0.00 0.00   first at q 1: chinese 5, ligurianapoc 1, swahili 1
+  N   5000   +2376.7/  990.7/ 1552.2 0.00 0.00 0.00 |  +1826.7/ 1106.9/ 1773.6 0.00 0.00 0.00 |  +1162.4/ 1085.9/ 1719.4 0.00 0.00 0.00 |   +835.7/ 1085.4/ 1705.5 0.00 0.00 0.00   first at q 1: chinese 2, swahili 1
+  N  10000   +4818.7/ 1483.5/ 2363.4 0.00 0.00 0.00 |  +3512.8/ 1488.5/ 2360.8 0.00 0.00 0.00 |  +2572.4/ 1522.9/ 2402.3 0.00 0.00 0.00 |  +1765.1/ 1547.3/ 2444.9 0.00 0.00 0.00   first at q 1: swahili 1
+  N  20000                                            |                                           |                                           |                                             first at q 1: 
+
+all languages: share of windows (over languages) first / detected at K=34 / at K=1e4; columns q (1.0, 0.8, 0.6, 0.4); truth first on its null by gain (q 1)
+  N    200 (74 languages)  0.29 0.24 0.09 | 0.26 0.14 0.03 | 0.22 0.06 0.01 | 0.14 0.02 0.00   null first 0.13
+  N    500 (74 languages)  0.31 0.30 0.24 | 0.30 0.26 0.16 | 0.28 0.19 0.07 | 0.21 0.07 0.01   null first 0.17
+  N   1000 (74 languages)  0.33 0.33 0.31 | 0.34 0.32 0.26 | 0.31 0.27 0.17 | 0.28 0.16 0.06   null first 0.17
+  N   2000 (73 languages)  0.35 0.35 0.35 | 0.36 0.36 0.33 | 0.35 0.33 0.27 | 0.32 0.26 0.13   null first 0.16
+  N   5000 (73 languages)  0.37 0.37 0.37 | 0.39 0.39 0.39 | 0.37 0.37 0.35 | 0.36 0.34 0.27   null first 0.17
+  N  10000 (73 languages)  0.40 0.40 0.40 | 0.40 0.40 0.40 | 0.41 0.41 0.41 | 0.39 0.39 0.34   null first 0.18
+  N  20000 (70 languages)  0.43 0.43 0.43 | 0.41 0.41 0.41 | 0.41 0.41 0.41 | 0.43 0.43 0.42   null first 0.16
+
+fewest letters N with at least 90% of windows detected (first and above the floor):
+  K    34 q 1.0: latin >20000, lombardapoc >20000, median language >20000 (28 of 74 reach it by 20000)
+  K    34 q 0.8: latin >20000, lombardapoc >20000, median language >20000 (27 of 74 reach it by 20000)
+  K    34 q 0.6: latin >20000, lombardapoc >20000, median language >20000 (27 of 74 reach it by 20000)
+  K    34 q 0.4: latin >20000, lombardapoc >20000, median language >20000 (28 of 74 reach it by 20000)
+  K 10000 q 1.0: latin >20000, lombardapoc >20000, median language >20000 (28 of 74 reach it by 20000)
+  K 10000 q 0.8: latin >20000, lombardapoc >20000, median language >20000 (27 of 74 reach it by 20000)
+  K 10000 q 0.6: latin >20000, lombardapoc >20000, median language >20000 (27 of 74 reach it by 20000)
+  K 10000 q 0.4: latin >20000, lombardapoc >20000, median language >20000 (26 of 74 reach it by 20000)
+
+===== bigram, z =====
+latin: median z / floor K=34 / floor K=1e4 (bits); share of windows first, detected at K=34, at K=1e4; columns q (1.0, 0.8, 0.6, 0.4)
+  N    200      +5.7/    4.9/    7.5 0.80 0.65 0.05 |     +3.9/    4.8/    7.2 0.25 0.15 0.00 |     +2.4/    4.7/    7.1 0.10 0.05 0.00 |     +1.7/    4.7/    7.1 0.05 0.00 0.00   first at q 1: latin 16, leonese 1, ligurianapoc 1
+  N    500      +8.4/    4.7/    7.0 1.00 1.00 1.00 |     +6.2/    4.8/    7.2 0.60 0.55 0.15 |     +4.1/    4.8/    7.2 0.35 0.20 0.00 |     +2.6/    4.7/    7.0 0.05 0.00 0.00   first at q 1: latin 20
+  N   1000     +11.3/    5.2/    8.0 0.60 0.60 0.60 |     +9.0/    4.8/    7.2 0.60 0.60 0.55 |     +4.8/    4.8/    7.1 0.15 0.15 0.00 |     +3.1/    4.7/    7.0 0.30 0.10 0.00   first at q 1: latin 12, italian 8
+  N   2000     +17.7/    4.7/    7.0 1.00 1.00 1.00 |    +11.1/    4.8/    7.3 1.00 1.00 1.00 |     +7.7/    4.9/    7.3 0.45 0.45 0.45 |     +3.8/    4.7/    7.1 0.05 0.05 0.00   first at q 1: latin 20
+  N   5000     +26.5/    4.8/    7.2 1.00 1.00 1.00 |    +19.2/    4.7/    7.1 1.00 1.00 1.00 |    +12.3/    4.8/    7.3 1.00 1.00 1.00 |     +7.8/    4.5/    6.7 0.75 0.75 0.62   first at q 1: latin 8
+  N  10000     +32.1/    4.7/    7.1 1.00 1.00 1.00 |    +25.3/    4.8/    7.3 1.00 1.00 1.00 |    +18.3/    4.7/    7.1 1.00 1.00 1.00 |     +9.9/    4.8/    7.2 0.25 0.25 0.25   first at q 1: latin 4
+  N  20000     +55.3/    4.8/    7.2 1.00 1.00 1.00 |    +35.9/    4.6/    7.0 1.00 1.00 1.00 |    +25.1/    5.0/    7.6 1.00 1.00 1.00 |    +15.4/    4.7/    7.1 1.00 1.00 1.00   first at q 1: latin 2
+
+lombardapoc: median z / floor K=34 / floor K=1e4 (bits); share of windows first, detected at K=34, at K=1e4; columns q (1.0, 0.8, 0.6, 0.4)
+  N    200      +4.7/    5.1/    7.7 0.20 0.15 0.00 |     +3.9/    4.7/    7.0 0.40 0.05 0.00 |     +3.2/    4.8/    7.3 0.20 0.00 0.00 |     +1.5/    4.7/    7.1 0.15 0.00 0.00   first at q 1: italian 4, lombardapoc 4, sicilian 3
+  N    500      +8.4/    5.1/    7.9 0.70 0.70 0.60 |     +6.0/    4.6/    6.9 0.45 0.45 0.20 |     +4.4/    5.0/    7.5 0.25 0.00 0.00 |     +1.8/    5.1/    7.7 0.05 0.00 0.00   first at q 1: lombardapoc 14, sardinian 2, navarro 1
+  N   1000     +11.0/    4.8/    7.2 0.12 0.12 0.12 |     +8.6/    4.6/    6.9 0.65 0.65 0.65 |     +5.3/    4.9/    7.4 0.12 0.06 0.00 |     +3.6/    4.8/    7.3 0.29 0.00 0.00   first at q 1: venetian 11, italianmed 2, lombardapoc 2
+  N   2000     +17.3/    4.8/    7.2 1.00 1.00 1.00 |    +10.5/    4.7/    7.2 0.62 0.62 0.62 |     +8.7/    4.9/    7.5 0.88 0.88 0.88 |     +4.5/    4.7/    7.0 0.75 0.25 0.00   first at q 1: lombardapoc 8
+  N   5000     +27.8/    4.6/    6.9 1.00 1.00 1.00 |    +18.0/    4.9/    7.5 1.00 1.00 1.00 |    +10.7/    4.7/    7.0 0.33 0.33 0.33 |     +7.8/    4.7/    7.1 0.33 0.33 0.33   first at q 1: lombardapoc 3
+  N  10000     +34.2/    4.5/    6.7 0.00 0.00 0.00 |    +24.3/    4.7/    7.1 1.00 1.00 1.00 |    +15.4/    4.8/    7.3 1.00 1.00 1.00 |    +12.2/    4.7/    7.1 1.00 1.00 1.00   first at q 1: venetian 1
+  N  20000                                            |                                           |                                           |                                             first at q 1: 
+
+all languages: share of windows (over languages) first / detected at K=34 / at K=1e4; columns q (1.0, 0.8, 0.6, 0.4); truth first on its null by gain (q 1)
+  N    200 (74 languages)  0.56 0.50 0.16 | 0.48 0.26 0.03 | 0.34 0.08 0.00 | 0.20 0.01 0.00   null first 0.13
+  N    500 (74 languages)  0.72 0.72 0.65 | 0.60 0.57 0.32 | 0.50 0.36 0.09 | 0.36 0.10 0.00   null first 0.17
+  N   1000 (74 languages)  0.72 0.72 0.72 | 0.67 0.67 0.61 | 0.60 0.57 0.32 | 0.47 0.27 0.05   null first 0.17
+  N   2000 (73 languages)  0.77 0.77 0.77 | 0.71 0.71 0.71 | 0.69 0.69 0.63 | 0.60 0.54 0.24   null first 0.16
+  N   5000 (73 languages)  0.75 0.75 0.75 | 0.75 0.75 0.75 | 0.71 0.71 0.71 | 0.66 0.66 0.61   null first 0.17
+  N  10000 (73 languages)  0.77 0.77 0.77 | 0.75 0.75 0.75 | 0.71 0.71 0.71 | 0.66 0.66 0.65   null first 0.18
+  N  20000 (70 languages)  0.72 0.72 0.72 | 0.80 0.80 0.80 | 0.73 0.73 0.73 | 0.72 0.72 0.72   null first 0.16
+
+fewest letters N with at least 90% of windows detected (first and above the floor):
+  K    34 q 1.0: latin    500, lombardapoc   2000, median language    500 (61 of 74 reach it by 20000)
+  K    34 q 0.8: latin   2000, lombardapoc   5000, median language   1000 (61 of 74 reach it by 20000)
+  K    34 q 0.6: latin   5000, lombardapoc  10000, median language   2000 (58 of 74 reach it by 20000)
+  K    34 q 0.4: latin  20000, lombardapoc  10000, median language   5000 (53 of 74 reach it by 20000)
+  K 10000 q 1.0: latin    500, lombardapoc   2000, median language   1000 (61 of 74 reach it by 20000)
+  K 10000 q 0.8: latin   2000, lombardapoc   5000, median language   2000 (60 of 74 reach it by 20000)
+  K 10000 q 0.6: latin   5000, lombardapoc  10000, median language   5000 (57 of 74 reach it by 20000)
+  K 10000 q 0.4: latin  20000, lombardapoc  10000, median language   5000 (53 of 74 reach it by 20000)
+
+===== trigram, gain =====
+latin: median gain / floor K=34 / floor K=1e4 (bits); share of windows first, detected at K=34, at K=1e4; columns q (1.0, 0.8, 0.6, 0.4)
+  N    200     +71.6/  -11.6/   44.9 1.00 1.00 0.80 |     -7.3/   -7.3/   53.6 0.85 0.50 0.05 |    -55.8/   -7.7/   50.2 0.30 0.10 0.05 |   -152.8/    8.7/   74.5 0.00 0.00 0.00   first at q 1: latin 20
+  N    500    +179.9/  -95.4/   -3.8 1.00 1.00 1.00 |     +4.2/  -87.1/    7.8 0.85 0.80 0.45 |   -158.0/  -73.8/   28.1 0.05 0.05 0.00 |   -312.3/  -53.3/   52.5 0.00 0.00 0.00   first at q 1: latin 20
+  N   1000    +330.7/ -259.7/ -126.9 1.00 1.00 1.00 |    +14.2/ -238.4/  -95.2 0.95 0.95 0.95 |   -299.2/ -219.9/  -76.7 0.00 0.00 0.00 |   -618.6/ -172.7/  -10.1 0.00 0.00 0.00   first at q 1: latin 20
+  N   2000    +665.2/ -584.3/ -373.7 1.00 1.00 1.00 |    +26.8/ -576.1/ -370.3 1.00 1.00 1.00 |   -629.1/ -549.0/ -350.9 0.05 0.05 0.05 |  -1336.1/ -475.0/ -259.6 0.00 0.00 0.00   first at q 1: latin 20
+  N   5000   +1668.1/-1746.5/-1447.3 1.00 1.00 1.00 |    +18.8/-1679.1/-1357.7 1.00 1.00 1.00 |  -1680.2/-1568.2/-1232.6 0.00 0.00 0.00 |  -3186.9/-1451.2/-1127.7 0.00 0.00 0.00   first at q 1: latin 8
+  N  10000   +3261.3/-3678.0/-3231.6 1.00 1.00 1.00 |     -1.3/-3513.9/-3011.2 1.00 1.00 1.00 |  -3151.7/-3414.4/-2978.9 0.00 0.00 0.00 |  -6189.8/-3183.1/-2749.8 0.00 0.00 0.00   first at q 1: latin 4
+  N  20000   +6584.0/-7546.8/-6808.7 1.00 1.00 1.00 |    -70.9/-7334.9/-6598.8 1.00 1.00 1.00 |  -6317.1/-7078.5/-6436.9 0.00 0.00 0.00 | -12521.7/-6544.7/-5862.8 0.00 0.00 0.00   first at q 1: latin 2
+
+lombardapoc: median gain / floor K=34 / floor K=1e4 (bits); share of windows first, detected at K=34, at K=1e4; columns q (1.0, 0.8, 0.6, 0.4)
+  N    200     +53.7/   -3.7/   55.2 1.00 1.00 0.50 |    +27.2/   -3.2/   55.0 1.00 0.80 0.10 |    +13.8/    2.0/   62.2 0.95 0.65 0.00 |    -19.9/    6.6/   68.5 1.00 0.15 0.00   first at q 1: lombardapoc 20
+  N    500    +113.9/  -70.5/   29.1 1.00 1.00 1.00 |    +54.3/  -71.9/   22.7 1.00 1.00 0.90 |     -4.9/  -59.9/   40.8 1.00 1.00 0.00 |    -57.2/  -45.6/   56.9 1.00 0.40 0.00   first at q 1: lombardapoc 20
+  N   1000    +227.3/ -201.1/  -49.6 1.00 1.00 1.00 |    +88.7/ -207.4/  -63.9 1.00 1.00 1.00 |    -14.0/ -191.2/  -42.7 1.00 1.00 0.65 |   -125.2/ -156.1/   -1.2 1.00 0.76 0.00   first at q 1: lombardapoc 17
+  N   2000    +454.3/ -481.1/ -257.4 1.00 1.00 1.00 |   +190.9/ -489.9/ -276.6 1.00 1.00 1.00 |    -42.9/ -456.2/ -234.1 1.00 1.00 1.00 |   -268.9/ -389.2/ -154.6 1.00 1.00 0.00   first at q 1: lombardapoc 8
+  N   5000   +1275.8/-1438.1/-1097.1 1.00 1.00 1.00 |   +519.3/-1401.3/-1048.1 1.00 1.00 1.00 |    +47.5/-1367.9/-1035.4 1.00 1.00 1.00 |   -623.2/-1237.9/ -861.9 1.00 1.00 1.00   first at q 1: lombardapoc 3
+  N  10000   +2317.6/-3070.0/-2582.8 1.00 1.00 1.00 |   +950.8/-3054.2/-2580.4 1.00 1.00 1.00 |   -431.8/-2917.2/-2457.7 1.00 1.00 1.00 |  -1228.0/-2735.9/-2286.0 1.00 1.00 1.00   first at q 1: lombardapoc 1
+  N  20000                                            |                                           |                                           |                                             first at q 1: 
+
+all languages: share of windows (over languages) first / detected at K=34 / at K=1e4; columns q (1.0, 0.8, 0.6, 0.4); truth first on its null by gain (q 1)
+  N    200 (74 languages)  0.92 0.90 0.79 | 0.85 0.72 0.35 | 0.61 0.26 0.05 | 0.20 0.02 0.00   null first 0.05
+  N    500 (74 languages)  0.94 0.93 0.90 | 0.88 0.84 0.63 | 0.62 0.40 0.13 | 0.21 0.04 0.01   null first 0.06
+  N   1000 (74 languages)  0.94 0.93 0.91 | 0.89 0.87 0.78 | 0.64 0.49 0.25 | 0.19 0.06 0.01   null first 0.06
+  N   2000 (73 languages)  0.94 0.93 0.93 | 0.89 0.88 0.85 | 0.64 0.56 0.39 | 0.16 0.05 0.03   null first 0.05
+  N   5000 (73 languages)  0.94 0.93 0.93 | 0.90 0.89 0.88 | 0.65 0.60 0.53 | 0.13 0.06 0.04   null first 0.05
+  N  10000 (73 languages)  0.94 0.93 0.93 | 0.91 0.90 0.89 | 0.63 0.60 0.56 | 0.11 0.06 0.05   null first 0.05
+  N  20000 (70 languages)  0.94 0.92 0.92 | 0.89 0.89 0.88 | 0.62 0.59 0.58 | 0.11 0.06 0.05   null first 0.03
+
+fewest letters N with at least 90% of windows detected (first and above the floor):
+  K    34 q 1.0: latin    200, lombardapoc    200, median language    200 (69 of 74 reach it by 20000)
+  K    34 q 0.8: latin   1000, lombardapoc    500, median language    200 (66 of 74 reach it by 20000)
+  K    34 q 0.6: latin >20000, lombardapoc    500, median language   1000 (46 of 74 reach it by 20000)
+  K    34 q 0.4: latin >20000, lombardapoc   2000, median language >20000 (8 of 74 reach it by 20000)
+  K 10000 q 1.0: latin    500, lombardapoc    500, median language    200 (69 of 74 reach it by 20000)
+  K 10000 q 0.8: latin   1000, lombardapoc    500, median language    500 (65 of 74 reach it by 20000)
+  K 10000 q 0.6: latin >20000, lombardapoc   2000, median language   5000 (45 of 74 reach it by 20000)
+  K 10000 q 0.4: latin >20000, lombardapoc   5000, median language >20000 (6 of 74 reach it by 20000)
+
+===== trigram, lift =====
+latin: median lift / floor K=34 / floor K=1e4 (bits); share of windows first, detected at K=34, at K=1e4; columns q (1.0, 0.8, 0.6, 0.4)
+  N    200    +254.7/  189.5/  286.9 1.00 1.00 0.25 |   +194.6/  177.5/  266.7 0.80 0.65 0.00 |   +148.1/  169.6/  250.0 0.75 0.40 0.05 |    +70.5/  175.0/  261.4 0.20 0.00 0.00   first at q 1: latin 20
+  N    500    +638.5/  301.1/  455.1 1.00 1.00 1.00 |   +497.8/  293.2/  441.4 0.95 0.95 0.75 |   +354.9/  284.2/  425.1 0.90 0.90 0.15 |   +244.0/  263.7/  389.1 0.90 0.35 0.00   first at q 1: latin 20
+  N   1000   +1229.6/  415.4/  626.8 1.00 1.00 1.00 |  +1007.8/  402.8/  607.5 1.00 1.00 1.00 |   +760.8/  425.4/  643.9 1.00 1.00 0.90 |   +488.5/  407.6/  609.1 0.85 0.75 0.05   first at q 1: latin 20
+  N   2000   +2539.3/  579.4/  869.0 1.00 1.00 1.00 |  +1982.0/  582.1/  871.0 1.00 1.00 1.00 |  +1457.2/  555.9/  827.6 1.00 1.00 1.00 |   +971.4/  547.2/  814.7 0.95 0.95 0.80   first at q 1: latin 20
+  N   5000   +6211.4/  875.0/ 1296.0 1.00 1.00 1.00 |  +4945.2/  881.3/ 1304.3 1.00 1.00 1.00 |  +3461.0/  860.5/ 1271.3 1.00 1.00 1.00 |  +2434.7/  904.8/ 1354.8 1.00 1.00 1.00   first at q 1: latin 8
+  N  10000  +12505.3/ 1282.8/ 1924.9 1.00 1.00 1.00 |  +9909.5/ 1243.5/ 1846.6 1.00 1.00 1.00 |  +7220.9/ 1267.6/ 1905.9 1.00 1.00 1.00 |  +4766.6/ 1324.3/ 2004.8 1.00 1.00 1.00   first at q 1: latin 4
+  N  20000  +25055.5/ 1802.0/ 2688.6 1.00 1.00 1.00 | +20038.6/ 1776.1/ 2650.9 1.00 1.00 1.00 | +14813.9/ 1824.5/ 2728.8 1.00 1.00 1.00 |  +9850.7/ 1867.4/ 2838.1 1.00 1.00 1.00   first at q 1: latin 2
+
+lombardapoc: median lift / floor K=34 / floor K=1e4 (bits); share of windows first, detected at K=34, at K=1e4; columns q (1.0, 0.8, 0.6, 0.4)
+  N    200    +121.1/  186.4/  280.8 0.00 0.00 0.00 |    +96.3/  176.8/  263.2 0.00 0.00 0.00 |    +67.4/  184.1/  275.9 0.00 0.00 0.00 |    +32.8/  177.6/  264.7 0.00 0.00 0.00   first at q 1: venetian 8, judeocastilian 4, navarro 4
+  N    500    +291.2/  292.5/  439.7 0.00 0.00 0.00 |   +237.4/  297.0/  445.8 0.00 0.00 0.00 |   +163.7/  280.4/  417.2 0.00 0.00 0.00 |   +104.8/  275.0/  408.0 0.00 0.00 0.00   first at q 1: venetian 13, judeocastilian 3, castilian 2
+  N   1000    +597.5/  427.0/  645.0 0.00 0.00 0.00 |   +437.3/  425.8/  645.1 0.00 0.00 0.00 |   +349.6/  398.5/  595.0 0.00 0.00 0.00 |   +183.1/  401.5/  600.8 0.00 0.00 0.00   first at q 1: venetian 14, judeocastilian 3
+  N   2000   +1178.0/  581.7/  872.2 0.00 0.00 0.00 |   +910.1/  569.8/  857.4 0.00 0.00 0.00 |   +649.2/  563.7/  841.3 0.00 0.00 0.00 |   +348.2/  554.9/  828.0 0.00 0.00 0.00   first at q 1: venetian 6, castilian 1, judeocastilian 1
+  N   5000   +3079.2/  953.7/ 1448.3 0.00 0.00 0.00 |  +2399.3/  896.2/ 1341.1 0.00 0.00 0.00 |  +1742.7/  874.0/ 1286.3 0.00 0.00 0.00 |   +959.2/  922.6/ 1389.5 0.00 0.00 0.00   first at q 1: venetian 3
+  N  10000   +5911.0/ 1312.4/ 1969.9 0.00 0.00 0.00 |  +4510.9/ 1251.8/ 1867.2 0.00 0.00 0.00 |  +2895.9/ 1247.4/ 1857.0 0.00 0.00 0.00 |  +1885.8/ 1275.7/ 1911.1 0.00 0.00 0.00   first at q 1: venetian 1
+  N  20000                                            |                                           |                                           |                                             first at q 1: 
+
+all languages: share of windows (over languages) first / detected at K=34 / at K=1e4; columns q (1.0, 0.8, 0.6, 0.4); truth first on its null by gain (q 1)
+  N    200 (74 languages)  0.77 0.74 0.47 | 0.73 0.59 0.27 | 0.64 0.36 0.11 | 0.45 0.11 0.01   null first 0.05
+  N    500 (74 languages)  0.82 0.81 0.77 | 0.80 0.78 0.64 | 0.75 0.67 0.42 | 0.65 0.39 0.12   null first 0.06
+  N   1000 (74 languages)  0.83 0.83 0.82 | 0.82 0.81 0.79 | 0.80 0.79 0.68 | 0.73 0.64 0.33   null first 0.06
+  N   2000 (73 languages)  0.84 0.84 0.84 | 0.84 0.84 0.83 | 0.83 0.83 0.81 | 0.80 0.78 0.64   null first 0.05
+  N   5000 (73 languages)  0.85 0.85 0.85 | 0.87 0.87 0.86 | 0.86 0.86 0.85 | 0.84 0.83 0.81   null first 0.05
+  N  10000 (73 languages)  0.86 0.86 0.86 | 0.86 0.86 0.86 | 0.86 0.86 0.86 | 0.84 0.84 0.83   null first 0.05
+  N  20000 (70 languages)  0.88 0.88 0.88 | 0.89 0.89 0.89 | 0.86 0.86 0.86 | 0.86 0.86 0.86   null first 0.03
+
+fewest letters N with at least 90% of windows detected (first and above the floor):
+  K    34 q 1.0: latin    200, lombardapoc >20000, median language    200 (63 of 74 reach it by 20000)
+  K    34 q 0.8: latin    500, lombardapoc >20000, median language    500 (64 of 74 reach it by 20000)
+  K    34 q 0.6: latin    500, lombardapoc >20000, median language    500 (62 of 74 reach it by 20000)
+  K    34 q 0.4: latin   2000, lombardapoc >20000, median language   1500 (60 of 74 reach it by 20000)
+  K 10000 q 1.0: latin    500, lombardapoc >20000, median language    500 (63 of 74 reach it by 20000)
+  K 10000 q 0.8: latin   1000, lombardapoc >20000, median language    500 (63 of 74 reach it by 20000)
+  K 10000 q 0.6: latin   1000, lombardapoc >20000, median language   1000 (62 of 74 reach it by 20000)
+  K 10000 q 0.4: latin   5000, lombardapoc >20000, median language   2000 (60 of 74 reach it by 20000)
+
+===== trigram, z =====
+latin: median z / floor K=34 / floor K=1e4 (bits); share of windows first, detected at K=34, at K=1e4; columns q (1.0, 0.8, 0.6, 0.4)
+  N    200      +7.8/    4.7/    6.9 1.00 1.00 0.90 |     +6.0/    4.7/    7.0 0.85 0.85 0.15 |     +4.2/    4.4/    6.4 0.75 0.35 0.05 |     +2.0/    4.7/    6.9 0.15 0.00 0.00   first at q 1: latin 20
+  N    500     +10.7/    5.0/    7.4 1.00 1.00 1.00 |     +9.0/    4.7/    7.0 0.80 0.80 0.80 |     +6.5/    4.6/    6.8 0.85 0.85 0.40 |     +4.9/    4.7/    7.0 0.90 0.60 0.00   first at q 1: latin 20
+  N   1000     +15.1/    4.7/    6.9 1.00 1.00 1.00 |    +12.1/    4.7/    7.0 1.00 1.00 1.00 |     +9.3/    4.9/    7.3 0.95 0.95 0.90 |     +5.8/    4.7/    6.9 0.85 0.80 0.20   first at q 1: latin 20
+  N   2000     +19.9/    4.7/    6.9 1.00 1.00 1.00 |    +16.4/    4.8/    7.1 1.00 1.00 1.00 |    +12.7/    4.6/    6.7 1.00 1.00 1.00 |    +10.0/    4.7/    6.9 1.00 1.00 1.00   first at q 1: latin 20
+  N   5000     +38.5/    4.7/    7.0 1.00 1.00 1.00 |    +27.2/    4.5/    6.6 1.00 1.00 1.00 |    +20.5/    4.4/    6.4 1.00 1.00 1.00 |    +13.5/    4.6/    6.8 1.00 1.00 1.00   first at q 1: latin 8
+  N  10000     +48.1/    4.5/    6.5 1.00 1.00 1.00 |    +42.1/    4.6/    6.7 1.00 1.00 1.00 |    +27.2/    4.6/    6.8 1.00 1.00 1.00 |    +18.9/    5.0/    7.5 1.00 1.00 1.00   first at q 1: latin 4
+  N  20000     +81.2/    4.8/    7.3 1.00 1.00 1.00 |    +56.6/    4.7/    7.1 1.00 1.00 1.00 |    +43.1/    5.0/    7.5 1.00 1.00 1.00 |    +27.9/    4.7/    7.0 1.00 1.00 1.00   first at q 1: latin 2
+
+lombardapoc: median z / floor K=34 / floor K=1e4 (bits); share of windows first, detected at K=34, at K=1e4; columns q (1.0, 0.8, 0.6, 0.4)
+  N    200      +5.9/    4.9/    7.3 0.65 0.60 0.10 |     +4.5/    4.6/    6.7 0.20 0.15 0.00 |     +2.8/    4.6/    6.8 0.10 0.00 0.00 |     +1.9/    4.7/    6.9 0.25 0.05 0.00   first at q 1: lombardapoc 13, venetian 4, lombard 1
+  N    500      +8.1/    4.8/    7.1 0.05 0.05 0.05 |     +7.0/    4.7/    7.0 0.40 0.40 0.35 |     +5.4/    4.8/    7.2 0.35 0.35 0.05 |     +3.4/    4.6/    6.8 0.30 0.10 0.00   first at q 1: northitalian 6, lombard 5, venetian 5
+  N   1000     +13.1/    4.9/    7.4 0.35 0.35 0.35 |     +9.9/    4.6/    6.9 0.12 0.12 0.12 |     +8.6/    4.8/    7.2 0.59 0.59 0.53 |     +3.3/    4.7/    7.0 0.00 0.00 0.00   first at q 1: lombard 11, lombardapoc 6
+  N   2000     +15.8/    4.6/    6.8 0.00 0.00 0.00 |    +12.7/    4.6/    6.9 0.00 0.00 0.00 |     +8.9/    4.6/    6.7 0.00 0.00 0.00 |     +4.7/    4.7/    6.9 0.00 0.00 0.00   first at q 1: ligurianapoc 5, venetian 3
+  N   5000     +31.1/    4.8/    7.2 0.67 0.67 0.67 |    +21.7/    4.7/    6.9 0.00 0.00 0.00 |    +18.7/    4.7/    6.9 0.67 0.67 0.67 |     +8.6/    4.6/    6.8 0.00 0.00 0.00   first at q 1: lombardapoc 2, ligurianapoc 1
+  N  10000     +37.2/    4.7/    6.9 0.00 0.00 0.00 |    +32.6/    4.6/    6.8 0.00 0.00 0.00 |    +18.3/    4.6/    6.8 0.00 0.00 0.00 |    +11.4/    4.9/    7.3 0.00 0.00 0.00   first at q 1: venetian 1
+  N  20000                                            |                                           |                                           |                                             first at q 1: 
+
+all languages: share of windows (over languages) first / detected at K=34 / at K=1e4; columns q (1.0, 0.8, 0.6, 0.4); truth first on its null by gain (q 1)
+  N    200 (74 languages)  0.85 0.83 0.63 | 0.77 0.68 0.30 | 0.66 0.40 0.08 | 0.45 0.10 0.00   null first 0.05
+  N    500 (74 languages)  0.85 0.84 0.83 | 0.85 0.84 0.79 | 0.81 0.77 0.48 | 0.69 0.46 0.11   null first 0.06
+  N   1000 (74 languages)  0.89 0.89 0.88 | 0.86 0.86 0.85 | 0.84 0.83 0.78 | 0.76 0.70 0.39   null first 0.06
+  N   2000 (73 languages)  0.86 0.86 0.86 | 0.89 0.89 0.88 | 0.88 0.88 0.87 | 0.84 0.84 0.75   null first 0.05
+  N   5000 (73 languages)  0.87 0.87 0.87 | 0.89 0.89 0.89 | 0.88 0.88 0.88 | 0.83 0.83 0.82   null first 0.05
+  N  10000 (73 languages)  0.87 0.87 0.87 | 0.89 0.89 0.89 | 0.90 0.90 0.90 | 0.91 0.91 0.90   null first 0.05
+  N  20000 (70 languages)  0.90 0.90 0.90 | 0.84 0.84 0.84 | 0.88 0.88 0.88 | 0.89 0.89 0.89   null first 0.03
+
+fewest letters N with at least 90% of windows detected (first and above the floor):
+  K    34 q 1.0: latin    200, lombardapoc >20000, median language    200 (69 of 74 reach it by 20000)
+  K    34 q 0.8: latin   1000, lombardapoc >20000, median language    500 (68 of 74 reach it by 20000)
+  K    34 q 0.6: latin   1000, lombardapoc >20000, median language    500 (65 of 74 reach it by 20000)
+  K    34 q 0.4: latin   2000, lombardapoc >20000, median language   1000 (67 of 74 reach it by 20000)
+  K 10000 q 1.0: latin    200, lombardapoc >20000, median language    500 (69 of 74 reach it by 20000)
+  K 10000 q 0.8: latin   1000, lombardapoc >20000, median language    500 (67 of 74 reach it by 20000)
+  K 10000 q 0.6: latin   1000, lombardapoc >20000, median language   1000 (64 of 74 reach it by 20000)
+  K 10000 q 0.4: latin   2000, lombardapoc >20000, median language   2000 (66 of 74 reach it by 20000)
+
+floor winners (bigram, gain): oldenglish 0.351 (68945), romansh 0.259 (300000), maltese 0.111 (300000), enhg 0.078 (300000), polish 0.030 (300000), manx 0.030 (300000)
+  Spearman of the share of wins against the model's letters -0.10; uniform share 0.013
+floor winners (bigram, lift): maori 0.126 (300000), tamil 0.084 (300000), tibetan 0.062 (300000), vietnamese 0.059 (300000), pali 0.051 (300000), chinese 0.044 (300000)
+  Spearman of the share of wins against the model's letters +0.35; uniform share 0.013
+floor winners (bigram, z): romansh 0.027 (300000), tamil 0.026 (300000), manx 0.025 (300000), maori 0.024 (300000), berber 0.023 (300000), vietnamese 0.023 (300000)
+  Spearman of the share of wins against the model's letters +0.02; uniform share 0.013
+floor winners (trigram, gain): piedmontese 0.455 (20244), cuman 0.426 (20002), friulian 0.043 (37541), lombardapoc 0.031 (20004), cornish 0.021 (20000), polish 0.014 (300000)
+  Spearman of the share of wins against the model's letters -0.27; uniform share 0.013
+floor winners (trigram, lift): tibetan 0.047 (300000), vietnamese 0.046 (300000), chinese 0.036 (300000), korean 0.036 (300000), hawaiian 0.034 (300000), oldnorse 0.032 (300000)
+  Spearman of the share of wins against the model's letters +0.39; uniform share 0.013
+floor winners (trigram, z): oldnorse 0.020 (300000), romansh 0.019 (300000), tibetan 0.019 (300000), vietnamese 0.019 (300000), korean 0.019 (300000), maori 0.017 (300000)
+  Spearman of the share of wins against the model's letters +0.00; uniform share 0.013
+
+how much text there is (text of paragraphs; plain letters estimated at 1.19 to 1.43 a word, the two f58r.1 plants)
+  f49v   (his reading) 3 paragraphs, words [49, 20, 63], 132 words, ~157 to 189 letters
+  f66r   (his reading) 5 paragraphs, words [56, 56, 36, 28, 111], 287 words, ~342 to 410 letters
+  f58r   (his reading) 3 paragraphs, words [135, 94, 144], 373 words, ~445 to 533 letters
+  f85r1  (his reading) 9 paragraphs, words [61, 35, 64, 25, 28, 26, 22, 34, 48], 343 words, ~409 to 490 letters
+  f85r2  (ZL, not his reading yet) 4 paragraphs, words [19, 27, 26, 36], 108 words
+  his read pages together: 1135 words, ~1354 to 1623 letters
+  the whole book (remotefox): 207 pages, 750 paragraphs, 35048 words (~41798 to 50106 letters), median paragraph 39 words
+  the whole book (zl): 207 pages, 750 paragraphs, 35075 words (~41830 to 50144 letters), median paragraph 39 words
