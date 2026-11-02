@@ -127,3 +127,48 @@ Před každou vrstvou VM jedna věta „takhle jsem tě pochopila“ a jeden př
 - Díry: výstupní prstenec (1 / 3 / 4), pod / nad, nit / pravítko, řez / celá položka podle niti, význam `v` (místo 5), 169v (10), 170 (13), 171 (14), 172 (17) z tabulky operací.
 - Příklad při natočení 0: `d` v kvadrantu 1 (r2:2) → `d` v kvadrantu 2 (r2:19, 56°) → nit: r1 `sh`, r3 `dkedar`, r4 `x`; pravítko navíc naproti r1 `okal`, r3 172, r4 `sheky`.
 - **Varianta „slovo = krok“** (RemoteFox: „něco nám uniká … jsem si jistý, že když se to dešifrovalo, člověk si byl jistý tím, co má udělat“; „víme, že slova jsou buckety po třech. předpona, prostředek, konec“): mezera je řez, slovo je jeden krok čtenáře. Doplněk Claude (hypotéza): předpona = kde (kvadrant / prstenec / operace, A49 2,06 bitu ≈ 4 volby), jádro = písmeno (4,26 bitu ≈ 19 voleb; řada 17 = 4,09 bitu), koncovka = o kolik dál (posun ukazatele, počítadlo `a` + k × `i`; 2,25 bitu). Ruce se liší (jádro 22 / 14 / 25 voleb). Jednotka VM: slovo (bucket korpus `box.sources`, A4, A14, A49).
+
+## Požadavky 2. 11. 2026: lamač a hodnotiče (rozhovor s RemoteFoxem)
+
+Core požadavky na lamač nad VM2. Pořadí: všechno níž postavit → testy → až testy fungují, pool.
+
+### Dva hodnotiče
+
+> „hodnotiče chceme dva; jeden když šifrujeme, ten hodnotí voynichštinu. používá se na dopředný chod, kdy krmíme vm / bruteforcer latinkou nebo francouzštinou nebo whatever a čumíme jestli algoritmus generuje něco jako voynichštinu. pokud jo, je to kandidátní algoritmus. pak dešifrovací hodnotič; zkusíme dešifrovat reálný text voynicha, testujeme jestli to co z toho vypadne je nějaký evropský jazyk. … pokud něco vyleze z šifrovače a má to dobré score, chceme to zkusit dešifrovačem.“
+
+- **Šifrovací hodnotič:** otevřený text (latina, francouzština, …) → program dopředu → jak moc výstup vypadá jako voynichština (proti rukopisu ve stejném tvaru, s latinou a zamíchaným rukopisem jako referencemi). Dobré skóre = kandidátní algoritmus → zkusit dešifrovačem.
+- **Dešifrovací hodnotič:** skutečný text Voynicha → program pozpátku → je výstup středověký evropský jazyk? Jazyky: „ne jeden, ideálně všechny, ale reálně stačí prostě itálie a okolí, francie, němčina a tak dál. středověká“ (latina, italské varianty, okcitánština, katalánština, francouzština, středo- a raně novohornoněmčina, kastilština … z `data/period`).
+- **Rychlost:** „pokud ta baterie testů scoruje výsledek moc dlouho, tak na bruteforce je to nepoužitelné“. Hodnotič = kaskáda: levný stupeň na všech kandidátech (skóre jazyka ve 17 třídách přímo ve čtení VM), dražší jen na top-k; u každého stupně změřený čas na kandidáta. Smysl: „něco co ten text nějak ohodnotí, ideálně rychle, ať víme jestli se na to dívat podrobněji“.
+- Komponenty ve `scripts/box/battery/` (README s tabulkou test / vstup / míra / nula / cena). Není to `scripts/analysis/` (to jsou analýzy rukopisu).
+
+### Dešifrovací hodnotič: co v něm je
+
+1. Skóre jazyka ve 17 třídách řady (z po jazycích proti rodině, ne holý lift; I258), bigram i trigram.
+2. **Latinka ke znakům:** „rozhodně nenapsali abecedu prostě jen tak abcdef, na to je to moc fucky … nějaká ta blbovina co dělá nějaký ten hill climbing … a umí přeházet abecedu zpět“. Každému ze 17 znaků kola 2 hledat písmeno volně (řešič záměny, žíhání / hill climbing, restarty); abeceda položená od startu je jen reference. Nula stejným řešičem. Nový kód, archiv jen pro inspiraci („pokud je to v archive tak prostě ne“).
+3. **Slova jsou přeházená latinská:** „latinské slovo nebude nic. bude to nějak přeházené latinské slovo“. Slovník bez doslovné shody: tvar opakování písmen (izomorf, `ille` = ABBC; odolný proti záměně), abecedně seřazená písmena (alfagram; proti přeskládání ve slově), počty opakování (proti obojímu).
+4. **Mezery:** „asi to nebude mít mezery že? takže jak v tom chceš poznat slova“. Mezery výstupu jsou mezery Voynicha, ne nutně otevřeného textu: n-gramy bez mezer, dělení souvislého textu na slova přes slovník (word-break), predikce slova slovem („jestli slovo a predikuje slovo b“) jen jako poslední kontrola nad finalisty (na jedné stránce řídká).
+
+### Program = 1 až 3 kroky písaře nad kolem
+
+> „zkusit prostě programy délky 1-3 co nejsou úplně retardované. nastav kolo do nějaké pozice, ala srovnej kolo při řezu 2/3 tak že 3 míří zobáčkem třeba na y na 2. vraž písmeno nebo jednotku někam na kolo. udělej operaci ala najdi znak/část na 1/3/4/2 opiš znak ze 4 pod tím, opiš ho. pokud je pod tím mezera, můžeme to celé zahodit. … najdi na 4 znak. pokud je v lavici, tak ho vem z 2. najdi stejný znak na 2/4 v předchozím kvadrantu. opiš znak.“
+
+- Ne kombinace surových instrukcí VM, ale kroky písaře (makra nad geometrií vrstvy 1), popsané směrem šifrování; VM je zkompiluje a čte pozpátku.
+- **Nastavení** (na odstavec): řez 0 / 2 / 3 kotouče, natočení zobáčkem (zobáček prstence X míří na znak S na prstenci 2).
+- **Vstup:** znak písmena na prstenci 2 (jednotka na kole 4 jako vstup: chce, teď ne; T129).
+- **Kroky:** pod / nad (niť středem znaku), naproti, týž znak na 2 / 4 v dalším / předchozím kvadrantu, najdi znak na 1 / 3 / 4, podmínka „když v lavici, vezmi z 2“.
+- **Výstup:** opiš zásah; zásah do mezery = program neplatný. **Kolo 2 i jako výstup:** „dost možná to funguje taky tak že vstup na 2. třeba najdi další stejný znak na 2, ale v jiném kvadrantu. opiš něco. nevím, musíme umět“.
+- Programy se stejnou přechodovou tabulkou se slučují.
+
+### Text: jedna stránka
+
+„nechci teď sjíždět víc stránek. chci jednu stránku a pustit to na ní“: f58r, tři odstavce, jeho čtení, klíč (nastavení) po odstavcích, program společný. „prvně bych to zkoušel na definovaných“: první vlna jen na čteních bez `_`. Jeho `_` v závorkách = „nevím, co tam je“ (zesraný znak, typo, dva slité znaky; editor nebere `?`) = žolík na žádnou až dvě jednotky kola, až ve druhé vlně.
+
+### Brána před poolem: kulatá cesta
+
+> „až budou fungovat testy a budeme vědět že umíme najít nějaký jednoduchý algoritmus ala najdi na 2, první kvadrant, skoč na stejný znak v dalším kvadrantu, opiš ze 4, což je fakt primitivní algoritmus co ignoruje všechny ostatní kola a ověříme že když ten program dáme reverzně, leze z toho původní text, tak do poolu.“
+
+Test: primitivní program (znak na 2 v kvadrantu 1 → týž znak v dalším kvadrantu → opiš ze 4) zašifruje známý text; tentýž program pozpátku musí vrátit původní text; a lamač ho v prostoru programů musí najít (dešifrovací hodnotič ho dá nahoru). Teprve pak pool.
+
+### Pool
+
+„rozsekané na hodiny, ty odstavce reálné stránky a nějak musíme každé úloze hodit úlohy co má dělat, vlastně seznam programů. a pak je dělá“: úloha ≈ hodina, nese seznam programů (ne jeden program) nad odstavci f58r; výsledek úlohy = top-k kandidátů s čtením a skóre hodnotiče.
