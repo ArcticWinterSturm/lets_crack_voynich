@@ -179,4 +179,5 @@ Test: primitivní program (znak na 2 v kvadrantu 1 → týž znak v dalším kva
 
 - Měřit propustnost: programů × nastavení za sekundu na jádro nad stránkou, zvlášť VM a každý stupeň hodnotiče; podíl stavby tabulky proti čtení.
 - Stav 2. 11. (hlášení vrstev 3 a 4): Program 0 ~240 000 slov/s na jádro, vlna 1 ~2 400; f58r (373 slov) ≈ 1,6 ms na čtení; vnější hledání natočení (17 × 68 na odstavec) ≈ 2 s na program.
-- Zrychlení: tabulka programu jednou pro všechna nastavení a odstavce; natočení jako volný počáteční stav Viterbi místo vnější smyčky; krátké programy v L1/L2. Hodnotič: stupeň 0 zadarmo ve čtení, dražší jen na top-k.
+- **Cíl** (RemoteFox 2. 11.: „nemusí to být miliony programů za vteřinu. 5-6 h poolu je naprosto ok“): vlna do ~6 h poolu (~600 jádro-hodin).
+- Zrychlení, jen když vlna přes cíl nevejde: tabulka programu jednou pro všechna nastavení a odstavce; natočení jako volný počáteční stav Viterbi místo vnější smyčky; krátké programy v L1/L2. Hodnotič: stupeň 0 zadarmo ve čtení, dražší jen na top-k.
