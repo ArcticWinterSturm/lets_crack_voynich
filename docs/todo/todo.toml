@@ -14,7 +14,7 @@ nazev = "Slepé čtení f58r přes VM2 (klíč po odstavcích, všechny programy
 remotefox = true
 co = "(RemoteFox 1. 11.: „změna klíče po odstavcích. a zbruteforcil jí že nebude vědět jak se jmenuje. prostě komletní pokus o dekódování, prvně první odstavec, všechny možné algoritmy, posuny whatever, langdetect + pool“.) Lamač `scripts/bruteforcers/f58r_blind/`: prostor 62 820 programů × nastavení odstavce, 75 jazyků ve 17 třídách, planty, job soubor první vlny `data/f58r_blind_w1_jobs.txt` (862 úloh)."
 pohled = "2. 11."
-stav = "kontrola neprošla (I257): jeden odstavec nemá rozlišení jazyka; I258: řadit z po jazycích (ne holý lift), trigram, program společný přes jeho 20 odstavců stačí jen při q ≥ 0,6; čeká na rozhodnutí RemoteFoxe o dalším kroku (program společný přes odstavce a stránky, součet přes cesty, silnější model jazyka, nebo odložit)."
+stav = "2. 11.: obrat na hrubou sílu krátkých programů (1–3 kroky písaře) na f58r; požadavky v zadání VM2, oddíly „Požadavky 2. 11. 2026“ a „Reprezentace kola a programu“; staví agentka blind_v2 (pole kola, mapy kroků, rovnák, dešifrovací hodnotič), pak testy (kulatá cesta), pak pool. I257 (jeden odstavec bez rozlišení), I258 (kolik písmen)."
 fakta = ["I257"]
 
 [[ukol]]

@@ -181,3 +181,27 @@ Test: primitivní program (znak na 2 v kvadrantu 1 → týž znak v dalším kva
 - Stav 2. 11. (hlášení vrstev 3 a 4): Program 0 ~240 000 slov/s na jádro, vlna 1 ~2 400; f58r (373 slov) ≈ 1,6 ms na čtení; vnější hledání natočení (17 × 68 na odstavec) ≈ 2 s na program.
 - **Cíl** (RemoteFox 2. 11.: „nemusí to být miliony programů za vteřinu. 5-6 h poolu je naprosto ok“): vlna do ~6 h poolu (~600 jádro-hodin).
 - Zrychlení, jen když vlna přes cíl nevejde: tabulka programu jednou pro všechna nastavení a odstavce; natočení jako volný počáteční stav Viterbi místo vnější smyčky; krátké programy v L1/L2. Hodnotič: stupeň 0 zadarmo ve čtení, dražší jen na top-k.
+
+### Reprezentace kola a programu (RemoteFox 2. 11.)
+
+> „klidně alokuj prostě na každý prouh pole o 360 buňkách a skákej po ní po uhlech … skoky do ní jsou nějaké 2*pi*r … sinus kosinus … modulo 360 podle registru posunů“; „360 je málo, to byl jen příklad“; „tohle uděláš jednou a nemusíš to nikdy znova počítat ne? … že všechny programy to reusujou“.
+
+- **Kolo = pole podle úhlu:** každý prstenec (1–4) a pás řady jako pole úhel → položka / znak / mezera, ~3600 buněk (0,1°; víc nemá smysl za přesností skenu). Goniometrie jednou ze skenu, pak jen indexy. Postaví se jednou, uloží s otiskem geometrie (při změně kola spadne nahlas), sdílí ho všechny programy.
+- **Registr posunů:** jeden posun na kotouč (řez 0 / 2 / 3); lookup `ring[k][(a + off[disc(k)]) mod N]`. Natočení není konstanta programu.
+- **Mapy kroků** (pod / nad, naproti, týž znak v jiném kvadrantu, najdi na 1 / 3 / 4, „v lavici → z 2“, mezera = neplatné) se počítají jednou nad polem a sdílí je všechny programy.
+- **Program** = 1–3 kroky; jeho malá tabulka (vstup = znak řady × kvadrant) je jen složení map, ~50 lookupů, žádná kompilace. Programy se stejnou tabulkou se čtou jednou. Obecný kompilátor `asm.py` jen jako kontrola, že složení dá totéž.
+- **Výstup VM = proud glyfů řady** (17 znaků kola 2, jak je nakreslené). Žádná abeceda uvnitř hledání. Teprve nad výstupem **rovnák** (řešič záměny glyf → latinka) a hodnotič.
+
+### Co nedělat (poučení ze staré VM)
+
+RemoteFox: „ta dělala očividně spoustu úplně neefektivních kokotin“.
+- Jazyk zapečený do hledání: abeceda položená na řadu od jednoho ze 17 startů → každý start celé čtení znovu (17×) a jen jedno pevné pořadí abecedy („rozhodně nenapsali abecedu prostě jen tak abcdef“). Abeceda od startu zůstává jen jako reference rovnáku.
+- Stavba plánu a tabulky při každém volání (~10⁴× na program) a natočení jako vnější smyčka místo posunu indexu.
+
+### Pořadí stavby a nasazení
+
+„až budeme mít všechno tohle, testy. až budou fungovat testy … tak do poolu“:
+1. Pole kola, mapy kroků, skládání programů, proud glyfů, rovnák a dešifrovací hodnotič (kaskáda s cenou).
+2. Testy, z nich hlavní kulatá cesta: primitivní program zašifruje známý text, pozpátku ho vrátí a lamač ho v prostoru najde.
+3. Job soubor: úlohy po ~hodině, každá se seznamem programů nad odstavci f58r; vlna do ~6 h poolu.
+4. Deploy, `try`, zařazení.
