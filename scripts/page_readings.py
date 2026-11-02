@@ -17,8 +17,12 @@ The notation (header of every file, docstring of reading_templates.py), and what
     {et|tee|ete|eet}     a bare c before a gallows (ZL ct), the canon's begun bench
     {a|b} {sa|so|a}      alternatives (his doubt or ZL's): every alternative kept, the first is the main one
                          ("nic" = nothing); an alternative may hold braces of its own
+    {i|_} {__|k}         on a page he read, every `_` inside an alternative of braces is his "?" (RemoteFox 2 Nov
+                         2026: "já bych dal _ jako něco nebo nic"): one unknown unit or nothing, loaded as the
+                         spellings "?" and "" (a reader takes `?` as a wildcard of one unit of the wheel), so `__`
+                         is nothing to two; in a ZL template it is ZL's unread glyph, one "?"
     (169)                a numbered sign, one unit
-    _                    a glyph ZL could not read
+    _                    a glyph ZL could not read (outside braces)
     word?                an uncertain word (kept, marked)
     , / ' / ' and space  an uncertain space, a break by a drawing, a space (kept as the separators of the line)
     # ...                a note (comment lines and the tail of a line)
@@ -71,6 +75,8 @@ GALLOWS = "ktpf"
 SH_BRACE = "e[s|r|d]e"
 DRAWING = "<->"
 NOTHING = "nic"
+UNSURE_HIS = ("?", "")
+UNSURE_ZL = ("?",)
 PLAIN = re.compile(r"[a-z]")
 NOT_PLAIN = set("chgjbu")
 
@@ -136,7 +142,7 @@ def load(page: str, reading: str = "remotefox") -> list[ReadLine]:
     otherwise; "zl" always the ZL rendering (the template as reading_templates writes it, made here in memory);
     "file" his file whatever its state (for tests).
     """
-    return parse_page(page, page_text(page, reading), zl_kinds(page))
+    return parse_page(page, page_text(page, reading), zl_kinds(page), his=is_read(page) and reading != "zl")
 
 
 def page_text(page: str, reading: str = "remotefox") -> str:
@@ -183,7 +189,7 @@ def write_bundle() -> None:
     pages = {}
     for page in READ_BY_REMOTEFOX:
         text = (READINGS_DIR / f"{page}.txt").read_text(encoding="utf-8")
-        parse_page(page, text, zl_kinds(page))
+        parse_page(page, text, zl_kinds(page), his=True)
         pages[page] = {"sha256": sha256(text), "text": text}
     path = Path(__file__).resolve().parent / BUNDLE
     path.write_text(json.dumps({"source": "remotefox/cteni", "pages": pages}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -212,7 +218,7 @@ def zl_kinds(page: str) -> dict[str, str]:
     return out
 
 
-def parse_page(page: str, text: str, kinds: dict[str, str]) -> list[ReadLine]:
+def parse_page(page: str, text: str, kinds: dict[str, str], his: bool) -> list[ReadLine]:
     lines = []
     for number, raw in enumerate(text.splitlines(), 1):
         if not raw.strip() or raw.startswith("#"):
@@ -224,7 +230,7 @@ def parse_page(page: str, text: str, kinds: dict[str, str]) -> list[ReadLine]:
             raise ValueError(f"{page} line {number}: locus {locus} is not a ZL locus of the page")
         body, _, note = rest.partition("#")
         try:
-            words, spaces = parse_line(body)
+            words, spaces = parse_line(body, UNSURE_HIS if his else UNSURE_ZL)
         except ValueError as error:
             raise ValueError(f"{locus}: {error}") from None
         lines.append(ReadLine(locus, kinds[locus], words, spaces, note.strip()))
@@ -236,7 +242,7 @@ def parse_page(page: str, text: str, kinds: dict[str, str]) -> list[ReadLine]:
     return lines
 
 
-def parse_line(body: str) -> tuple[tuple[ReadWord, ...], tuple[str, ...]]:
+def parse_line(body: str, unsure: tuple[str, ...] = UNSURE_ZL) -> tuple[tuple[ReadWord, ...], tuple[str, ...]]:
     """The words of a line and its separators: | at both edges, then " ", "," or "/" between words."""
     body = body.strip()
     pieces = re.split(r"( */ *| *, *| +)", body)
@@ -246,31 +252,31 @@ def parse_line(body: str) -> tuple[tuple[ReadWord, ...], tuple[str, ...]]:
         if k % 2:
             spaces.append("/" if "/" in piece else "," if "," in piece else " ")
         elif piece:
-            words.append(parse_word(piece))
+            words.append(parse_word(piece, unsure))
         else:
             raise ValueError(f"an empty word in {body!r}")
     spaces.append("|")
     return tuple(words), tuple(spaces)
 
 
-def parse_word(written: str) -> ReadWord:
+def parse_word(written: str, unsure: tuple[str, ...] = UNSURE_ZL) -> ReadWord:
     uncertain = written.endswith("?")
     core = written[:-1] if uncertain else written
     if not core:
         raise ValueError(f"an empty word {written!r}")
-    variants = tuple(dict.fromkeys(eva_variants(core)))
+    variants = tuple(dict.fromkeys(eva_variants(core, unsure)))
     return ReadWord(written, variants, uncertain)
 
 
-def eva_variants(text: str) -> list[str]:
-    """Every EVA spelling of a stretch of his notation, the main one first."""
+def eva_variants(text: str, unsure: tuple[str, ...] = UNSURE_ZL, braced: bool = False) -> list[str]:
+    """Every EVA spelling of a stretch of his notation, the main one first; unsure = the spellings of `_` in braces."""
     parts: list[list[str]] = []
     k = 0
     while k < len(text):
         c = text[k]
         if c == "{":
             end = closing(text, k)
-            parts.append(brace(text[k + 1 : end]))
+            parts.append(brace(text[k + 1 : end], unsure))
             k = end + 1
         elif c == "(":
             end = text.index(")", k)
@@ -280,7 +286,7 @@ def eva_variants(text: str) -> list[str]:
             parts.append([f"@{number};"])
             k = end + 1
         elif c == "_":
-            parts.append(["?"])
+            parts.append(list(unsure) if braced else ["?"])
             k += 1
         elif PLAIN.fullmatch(c) and c not in NOT_PLAIN:
             parts.append([c])
@@ -299,7 +305,7 @@ def closing(text: str, start: int) -> int:
     raise ValueError(f"an unclosed brace in {text!r}")
 
 
-def brace(inside: str) -> list[str]:
+def brace(inside: str, unsure: tuple[str, ...] = UNSURE_ZL) -> list[str]:
     """A braced unit as EVA: the bench forms of the canon, otherwise alternatives (each parsed again)."""
     if inside == "ee":
         return ["ch"]
@@ -314,7 +320,10 @@ def brace(inside: str) -> list[str]:
             return [f"c{g}"]
     out: list[str] = []
     for alternative in alternatives:
-        out += [""] if alternative == NOTHING else eva_variants(alternative)
+        if alternative == NOTHING:
+            out.append("")
+        else:
+            out += eva_variants(alternative, unsure, braced=True)
     return out
 
 

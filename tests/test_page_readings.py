@@ -94,6 +94,24 @@ def test_the_notation():
         word("{ee")
 
 
+def test_an_underscore_in_braces_on_his_page_is_one_unknown_unit_or_nothing():
+    """
+    RemoteFox 2 Nov 2026: "já bych dal _ jako něco nebo nic": every `_` inside an alternative of braces is `?` or
+    nothing, `__` nothing to two; outside braces, and in a ZL template, `_` is ZL's one unread glyph.
+    """
+    assert pr.parse_word("x{i|_}m").variants == ("xim", "x?m")
+    assert pr.parse_word("x{i|_}m", pr.UNSURE_HIS).variants == ("xim", "x?m", "xm")
+    assert pr.parse_word("_o", pr.UNSURE_HIS).variants == ("?o",)
+
+    def word(page, locus, part):
+        line = next(x for x in pr.load(page, "remotefox") if x.locus == locus)
+        return next(w for w in line.words if part in w.written)
+
+    assert word("f58r", "f58r.4", "olala{i|_}m").variants == ("sholalaim", "sholala?m", "sholalam")
+    assert word("f58r", "f58r.24", "ta{__|k|el|ol}ain").variants == ("ta??ain", "ta?ain", "taain", "takain", "taelain", "taolain")
+    assert word("f85r1", "f85r1.12", "a{i|_}m").variants == ("aim", "a?m", "am")
+
+
 def test_separators_of_a_line():
     words, spaces = pr.parse_line("qokeol,{ee}okeeody otol / dy")
     assert [w.eva for w in words] == ["qokeol", "chokeeody", "otol", "dy"]
