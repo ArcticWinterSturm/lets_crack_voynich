@@ -4,6 +4,18 @@ Stav práce agentky blind_v2. Zadání se nepřepisuje: platí oddíly „Požad
 
 Worktree `/home/bystrousak/.cache/voynich_worktrees/blind_v2`, větev `blind_v2` (přenesená na main 3be46283, pak jen moje commity). Nic nepushnuto, nic nezařazeno.
 
+## Stav dál (druhá agentka, 2. 11. ráno)
+
+Kód: `scripts/bruteforcers/short_programs/` `steps.py` (+ krok `thread`, posuny přes disk), `reading.py` (plochý model, svět z kódové knihy, nuly), `straighten.py` (rovnák + nastavení + čtení střídavě), `scoring.py` (záznam úlohy, nuly `dealt` a `atoms`, `gain_order`), `plant.py`, `gate.py` (brána, výpis `data/results/2026-11-02_short_programs/gate_run.txt`), `short_programs.py` (`list` / `run` / `jobs`), `short_programs_floor.py`; `scripts/short_programs_w1.json` = 1 388 programů (218 i přísně).
+
+Co se ukázalo a mění návrh:
+- **Plochý model nastavení neurčí.** Jiné nastavení je jen jiná záměna kus → znak, rovnák ji pohltí; rozhoduje jen společná záměna přes odstavce. Proto nastavení vybírá až rovnák (Viterbi pod `φ`, nastavení jako volný stav).
+- **Volba pořadím láme cíl řešiče** (syntetika, 3 kolize: pravý klíč −4,05, nalezený −3,82 bitu na písmeno). Výchozí čtení je proto `--ties language`, `order` zůstává přepínač (ot. 7).
+- Zisk po písmenu proti nule z atomů nestačí (špatný program +0,79). Hlavní míra `gain_order` = bity cesty přes stránku proti **týmž kusům rozdaným mezi přečtená slova**.
+- Plant musí mít různá natočení (`table_distance`); tři zobáčky na totéž natočení jsou jedna záměna a brána by prošla i s vypnutým krokem.
+
+Zbývá: výsledek brány, `run` na stránce přes job cestu, job soubor, README výsledku, hlášení.
+
 ## Hotové a otestované
 
 | co | soubory | commit | testy | čísla |
