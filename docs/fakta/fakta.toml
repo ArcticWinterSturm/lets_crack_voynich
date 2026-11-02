@@ -3986,3 +3986,11 @@ fakt = "[Program 0 na VM2 při kresbě rukopis nečte](../data/results/2026-11-0
 cisla = "660 slov, 35 úseků; zisk proti nule −0,02 bitu na slovo; hledání nahoře 0,14 bitu na slovo (z 3,4), osm nejvyšších vše r4 / strana 1 při různém ORIGIN"
 kontrola = "planty funkcí vrstev 3 a 4 vráceny 0,61 až 0,82 písmen, bez funkce 0,00 až 0,50; nula = slova zamíchaná uvnitř úseků, stejný kód; `scripts/vm2/run0.py`"
 
+[[fakt]]
+kod = "I257"
+stav = "⚠"
+sekce = "E"
+fakt = "[Slepé čtení jednoho odstavce přes VM2 a jazyky ve 17 třídách nemá rozlišení](../data/results/2026-11-02_f58r_blind/README.md): zasazený text se nenajde ani jazykem, ani pořadím programu; rukopis f58r.1–15 nečten"
+cisla = "latinský plant: pravý program 3. ze 6, vítěz manx, 0,00 písmen; ENHG 1. ze 6, vítěz maorština; samotný otevřený text latiny (193 písmen) +3,0 bitu nad společným modelem 75 jazyků, ENHG +61,6; holý zisk nad nulou +2 300 až +3 300 bitů u každého programu se stejnými pohledy, i bez čtení; pravý program na pravém nastavení vrátí 0,38 (latina) a 0,59 (ENHG) písmen"
+kontrola = "planty ve tvaru odstavce, 4 % lokálních chyb, negativ krokem +3 prošel; míra měněna dvakrát po pohledu na planty (zapsáno); `scripts/bruteforcers/f58r_blind/f58r_blind_power.py`"
+
