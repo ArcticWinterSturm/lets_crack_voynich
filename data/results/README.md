@@ -2,13 +2,14 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-711 běhů, 45 obalů rodin; výsledek zapsaný u 403, „nezapsáno“ u 308.
+712 běhů, 45 obalů rodin; výsledek zapsaný u 404, „nezapsáno“ u 308.
 
 ## 2026-11-02
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
 | [f58r_blind](2026-11-02_f58r_blind/README.md) | f58r_blind | nerozhodnuto | — | `scripts/bruteforcers/f58r_blind/f58r_blind.py` |
+| [lang_power](2026-11-02_lang_power/README.md) | — | platí | — | `scripts/analysis/lang_power.py` |
 | [vm2_l34](2026-11-02_vm2_l34/README.md) | — | platí | — | `scripts/vm2/run0.py` |
 
 ## 2026-11-01

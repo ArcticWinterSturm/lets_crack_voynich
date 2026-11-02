@@ -3991,6 +3991,14 @@ kod = "I257"
 stav = "⚠"
 sekce = "E"
 fakt = "[Slepé čtení jednoho odstavce přes VM2 a jazyky ve 17 třídách nemá rozlišení](../data/results/2026-11-02_f58r_blind/README.md): zasazený text se nenajde ani jazykem, ani pořadím programu; rukopis f58r.1–15 nečten"
-cisla = "latinský plant: pravý program 3. ze 6, vítěz manx, 0,00 písmen; ENHG 1. ze 6, vítěz maorština; samotný otevřený text latiny (193 písmen) +3,0 bitu nad společným modelem 75 jazyků, ENHG +61,6; holý zisk nad nulou +2 300 až +3 300 bitů u každého programu se stejnými pohledy, i bez čtení; pravý program na pravém nastavení vrátí 0,38 (latina) a 0,59 (ENHG) písmen"
+cisla = "latinský plant: pravý program 3. ze 6, vítěz manx, 0,00 písmen; ENHG 1. ze 6, vítěz maorština; samotný otevřený text latiny po 193 písmenech medián +31,9 bitu nad společným modelem 75 jazyků (10. až 90. percentil +14,2 až +49,8; okno plantu +3,0), dno pro 10⁴ kandidátů +62 (I258); ENHG +61,6; holý zisk nad nulou +2 300 až +3 300 bitů u každého programu se stejnými pohledy, i bez čtení; pravý program na pravém nastavení vrátí 0,38 (latina) a 0,59 (ENHG) písmen"
 kontrola = "planty ve tvaru odstavce, 4 % lokálních chyb, negativ krokem +3 prošel; míra měněna dvakrát po pohledu na planty (zapsáno); `scripts/bruteforcers/f58r_blind/f58r_blind_power.py`"
+
+[[fakt]]
+kod = "I258"
+stav = "✔"
+sekce = "E"
+fakt = "[Kolik písmen potřebuje slepé rozpoznání jazyka ve 17 třídách](../data/results/2026-11-02_lang_power/README.md): holý lift lamače jazyk neurčí nikdy; z po jazycích ano, s trigramem stačí jeho přečtené stránky jen při q ≥ 0,6, s bigramem až kniha"
+cisla = "latina, pravý jazyk první a nad dnem K = 10⁴ v ≥ 90 % oken, q 1,0 / 0,8 / 0,6 / 0,4: z bigram 500 / 2 000 / 5 000 / 20 000 písmen, z trigram 200 / 1 000 / 1 000 / 2 000; holý lift nikdy (latina první v 0 až 5 % oken); text: f58r ~450 až 530 písmen, jeho stránky 20 odstavců ~1 350 až 1 620, kniha ~42 000 až 50 000; italorománský shluk se ve 17 třídách mezi sebou nerozliší"
+kontrola = "held-out texty mimo model (rozdíl −0,003 bitu na písmeno), nula = rozdaný text (pravý jazyk vede v 3 až 18 % oken), dno z nezávislé na velikosti korpusu (Spearman +0,02); nahrazená písmena rovnoměrně (optimistické proti VM); `scripts/analysis/lang_power.py`"
 
