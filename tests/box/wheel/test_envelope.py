@@ -226,7 +226,7 @@ def test_bench_mode_reproduces_the_catalogue_of_1_november() -> None:
 
     assert (len(pieces), sum(map(len, pieces.values()))) == (598, 1482)
     assert len(words) == 1135
-    assert sum(len(word.variants) for word in words) == 4300
+    assert sum(len(word.variants) for word in words) == 4286  # 4300 before his `_` in braces read as "defined" (2 Nov)
     assert sum(word.count() for word in words) == 408258
     fewest = Counter(word.fewest() for word in words)
     assert fewest == {1: 270, 2: 583, 3: 244, 4: 31, 5: 6, 6: 1}
