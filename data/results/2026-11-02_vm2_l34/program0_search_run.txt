@@ -1,0 +1,129 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+switches: {'gap': 'bench+next', 'ops': False, 'hit': False, 'errors': False, 'piece': 'hole', 'bench_signs': 'any'}; human cost off; first sign off
+program0+gap=bench+next+bench_signs=any: 4 states (Q 4; budget 1285), tables: letter 816 B; code 1056 B
+layout: 660 words, 73 lines, 35 sections (paragraph,f66r=line) on f66r, f58r
+lattice: 660 words, 477 types, 151 rows, at most 23 nodes a word; W 3,526,152 B; profile wheel 74e85044cb4f
+speed (one core, the native call): best path 131,859 words/s, sum 24,460 words/s, layer 2's word by word 250,046 words/s
+
+section                      words  slips  best/word  sum/word  | null: slips  best/word  sum/word
+f66r f66r.50-50                  9      9     -38.09    -30.09  |            9     -38.09    -30.09
+f66r f66r.51-51                  9      9     -35.96    -30.07  |            9     -35.96    -30.07
+f66r f66r.52-52                  9      9     -36.49    -30.07  |            9     -36.49    -30.07
+f66r f66r.53-53                 10     10     -36.54    -30.07  |           10     -36.54    -30.07
+f66r f66r.54-54                  8      8     -34.91    -30.05  |            8     -34.91    -30.05
+f66r f66r.55-55                  8      8     -36.71    -30.07  |            8     -36.71    -30.07
+f66r f66r.56-56                  3      3     -36.70    -30.04  |            3     -36.70    -30.04
+f66r f66r.57-57                 10     10     -36.32    -30.07  |           10     -36.32    -30.07
+f66r f66r.58-58                 10     10     -35.36    -30.06  |           10     -35.36    -30.06
+f66r f66r.59-59                  9      9     -35.96    -30.07  |            9     -35.96    -30.07
+f66r f66r.60-60                  9      9     -35.96    -30.07  |            9     -35.96    -30.07
+f66r f66r.61-61                  9      8     -32.45    -28.12  |            8     -32.25    -27.26
+f66r f66r.62-62                  9      7     -27.92    -24.53  |            7     -27.96    -24.56
+f66r f66r.63-63                  9      9     -37.27    -30.08  |            9     -37.27    -30.08
+f66r f66r.64-64                 10      9     -33.39    -27.67  |           10     -36.32    -30.07
+f66r f66r.65-65                 10     10     -35.84    -30.06  |           10     -35.84    -30.06
+f66r f66r.66-66                  7      6     -30.11    -26.58  |            5     -26.36    -24.31
+f66r f66r.67-67                  9      9     -35.67    -30.07  |            9     -35.67    -30.07
+f66r f66r.68-68                 10      8     -30.07    -25.72  |            7     -27.35    -23.94
+f66r f66r.69-69                  9      9     -35.67    -30.07  |            9     -35.67    -30.07
+f66r f66r.70-70                 11     11     -35.95    -30.07  |           11     -35.95    -30.07
+f66r f66r.71-71                 10      9     -32.76    -28.05  |            9     -32.78    -28.31
+f66r f66r.72-72                 10     10     -35.84    -30.06  |           10     -35.84    -30.06
+f66r f66r.73-73                 10     10     -36.32    -30.07  |           10     -36.32    -30.07
+f66r f66r.74-74                  9      8     -32.95    -27.14  |            8     -33.11    -27.27
+f66r f66r.75-75                 11     10     -33.33    -27.67  |           10     -33.41    -28.28
+f66r f66r.76-76                  9      9     -35.96    -30.07  |            8     -32.99    -28.12
+f66r f66r.77-77                 10     10     -35.84    -30.06  |           10     -35.84    -30.06
+f66r f66r.78-78                  9      8     -32.53    -27.28  |            8     -32.53    -27.30
+f66r f66r.79-79                  8      8     -37.30    -30.08  |            8     -37.30    -30.08
+f66r f66r.80-80                  9      9     -35.67    -30.07  |            8     -32.39    -27.14
+f66r f66r.81-81                  5      4     -29.65    -24.73  |            5     -35.42    -30.05
+f58r f58r.1-15                 135    125     -33.65    -28.48  |          125     -33.63    -28.45
+f58r f58r.16-25                 94     87     -33.71    -28.46  |           88     -34.02    -28.64
+f58r f58r.26-41                144    139     -34.75    -29.26  |          138     -34.58    -29.25
+sum over the sections, per word: -28.908; null -28.889; gain -0.019 bits a word
+
+reading (word in the wheel's letters = the letters read back, ~ a slip):
+  f66r.50   pdaiin=~ oteedy=~ opchedy=~ chap=~ chefchy=~ shddy=~ ypches=~ cholpchd=~ okedals=~
+  f66r.51   sair=~ shekey=~ qokeedar=~ okal=~ okedy=~ qokeedy=~ qokal=~ okedy=~ qokshd=~
+  f66r.52   ykshedy=~ chady=~ teedy=~ qokees=~ cheeo=~ okchody=~ chekeey=~ chedy=~ chkeey=~
+  f66r.53   shdy=~ qotedy=~ chdy=~ chedy=~ qotedal=~ chpeeeor=~ ykady=~ dar=~ qotey=~ kolar=~
+  f66r.54   qokeeody=~ qokeody=~ qokeody=~ qokar=~ sheky=~ qokeeody=~ okedy=~ kodary=~
+  f66r.55   ykeeody=~ choekeey=~ okeody=~ chekeody=~ qokeey=~ dyky=~ chteeo=~ rotaiin=~
+  f66r.56   dsheol=~ okaiin=~ sheodaiin=~
+  f66r.57   topeeeey=~ dol=~ kaody=~ qokeody=~ qokshy=~ qopaiin=~ dair=~ yko=~ das=~ okyd=~
+  f66r.58   dsholdaiir=~ dalky=~ shky=~ qoky=~ shekair=~ choty=~ dar=~ okeey=~ shdy=~ ykol=~
+  f66r.59   qocheky=~ shteey=~ dalal=~ shedy=~ chetar=~ sheod=~ shokaiir=~ chkeeey=~ dard=~
+  f66r.60   shor=~ sheodal=~ sholdy=~ qokchedy=~ qopchy=~ qoty=~ chedaiir=~ chees=~ kardy=~
+  f66r.61   qokchey=~ qokaiir=~ cheky=~ daly=~ daiin=a dalshedy=~ chedy=~ lkarol=~ okedy=~
+  f66r.62   ol=~ cheeky=~ daiir=~ chky=~ axor=~ akar=~ sh=r y=~ daiin=a
+  f66r.63   pchof=~ sholfosdaiin=~ qotar=~ otalor=~ fchedys=~ chedy=~ dar=~ odair=~ ofaram=~
+  f66r.64   dalcheeeky=~ sheol=~ dairody=~ chekchy=~ shed=~ ykesho=~ l=r lor=~ sheor=~ cheal=~
+  f66r.65   dorshedy=~ okar=~ shedy=~ kcheody=~ chxar=~ daly=~ fchdar=~ cheor=~ aly=~ ry=~
+  f66r.66   shor=~ shkeeeody=~ dal=~ shedy=~ qokor=~ al=~ shes=i
+  f66r.67   psheody=~ feeol=~ shofol=~ okeody=~ qokaldy=~ ytarody=~ shedy=~ shedy=~ dair=~
+  f66r.68   sair=~ ol=~ daiin=h daiin=a dal=~ dol=~ cheody=~ dairaly=~ dairal=~ dolarshydor=~
+  f66r.69   tosheo=~ qokaldy=~ oky=~ ol=~ kcheeky=~ qoky=~ dary=~ okees=~ oly=~
+  f66r.70   todeeey=~ keody=~ chdy=~ keody=~ shedy=~ shekeefy=~ chdy=~ sheol=~ shol=~ kedy=~ daly=~
+  f66r.71   raiir=~ cheol=~ kal=~ sheody=~ chteeedy=~ dal=c shol=~ qokeody=~ chody=~ kechody=~
+  f66r.72   sshedy=~ oteedy=~ ykeeody=~ sheoteey=~ ol=~ ld=~ lshedy=~ chokeey=~ chekey=~ chey=~
+  f66r.73   ysheeod=~ qoteeod=~ qotol=~ qoky=~ chkeeedy=~ shey=~ dcheol=~ cheky=~ cheo=~ dor=~
+  f66r.74   ydaiin=~ shedy=~ otchedy=~ oteochey=~ tolchedy=~ lsheody=~ qoky=~ daiin=a otam=~
+  f66r.75   tcheo=~ sheor=~ oteody=~ lpchees=~ ol=~ ar=~ alkey=~ otey=c ltsholy=~ sheteey=~ rol=~
+  f66r.76   daiin=~ sheol=~ qoteeedy=~ qokedy=~ lchey=~ qokaly=~ shteey=~ qotal=~ otchdy=~
+  f66r.77   qokey=~ ar=~ olkeol=~ qokal=~ cheoky=~ ykchdy=~ chody=~ sheody=~ qoky=~ ldy=~
+  f66r.78   dor=~ aiin=l sheeol=~ lshedy=~ lchedy=~ cheedy=~ shekol=~ dalol=~ lodaiin=~
+  f66r.79   sheol=~ oteey=~ ldaiin=~ okalchedy=~ pchedy=~ kody=~ qotchedy=~ peeedy=~
+  f66r.80   daiin=~ shey=~ qoteoly=~ raiin=~ sheedy=~ shteey=~ lkeol=~ qokol=~ dkar=~
+  f66r.81   lchey=~ lkeedy=~ chety=u shekaly=~ shkeear=~
+  f58r.1    kor=~ cholfy=~ shofchy=~ otoralchy=~ chofchol=~ sholy=~ otaly=~ dal=c m=~
+  f58r.2    dshodal=~ or=~ keey=~ olchear=~ char=~ tal=~ ytal=~ ytar=~ olchokal=~
+  f58r.3    ykechod=~ dalaldam=~ ytam=~ choty=~ otchy=~ otaly=~ shoty=~ s=~
+  f58r.4    dshor=~ sholar=~ aiin=l shalom=~ shaly=~ dalchy=~ oteom=~ dal=c sholalaim=~
+  f58r.5    qor=~ dchairam=~ otar=~ otar=~ char=~ ar=~ al=~ char=~ ar=~ ary=~ ytalar=~ cham=~
+  f58r.6    torchey=~ otaiin=~ chary=~ oteory=~ otal=n dalchor=~ ykeey=~ choltam=~
+  f58r.7    saiin=~ cholkeey=~ dal=c shom=~ sholteol=~ ytalody=~ otey=c cheoly=~ o=l tchy=~
+  f58r.8    toleeshal=~ oleeam=~ dalor=~ chy=~ oteodchy=~ yteochy=~ oteykaldy=~ alam=~
+  f58r.9    sholaiin=~ cheey=~ yteodaiin=~ qoar=~ aiin=l arary=~ sheey=~ daiin=h e=~ alam=~
+  f58r.10   tal=~ ar=~ am=~ shar=~ chepchey=~ otar=~ aldy=~ otalcheam=~ qokaiin=~ ote=~ sy=~
+  f58r.11   qopeeody=~ qokalam=~ chairal=~ qoetaiin=~ otalal=~ dalor=~ orar=~
+  f58r.12   shoar=~ ar=~ choldal=~ otalchal=~ dal=c choldy=~ okalys=~ airaldy=~ shar=~
+  f58r.13   ytar=~ sheear=~ cheoldy=~ ykeol=~ cheal=~ cheody=~ chal=~ chaiin=~ ol=~ oly=~
+  f58r.14   sharam=~ okair=~ chekaiin=~ ytchaly=~ dalchal=~ ykal=~ okalal=~ oly=~ chal=~
+  f58r.15   daiir=~ shal=~ qopaim=~ cholaly=~ dy=~ shedy=~
+  f58r.16   typchey=~ ar=~ air=~ ytashy=~ qotyshey=~ pchdy=~ dshaly=~ pydaly=~ choky=~ opy=~
+  f58r.17   y=~ sholshy=~ qotoly=~ daiin=a ykal=~ dalchdy=~ qoky=~ dal=c ytchody=~ s=~ olaraly=~
+  f58r.18   darar=~ shol=~ cholraly=~ cholaiin=~ odaiin=~ chaly=~ dalar=~ aiin=l okal=~ otal=~
+  f58r.19   todal=~ qotey=~ chaly=~ dal=c qokaldy=~ otary=~ okalal=~ shees=~ chal=~ ochaly=~
+  f58r.20   ysheokeey=~ olchey=~ oleesey=~ alaiin=~ olkeal=~ daldy=~ otalar=~ ar=~ arodaom=~
+  f58r.21   tcheos=~ ycheor=~ sheain=~ okey=~ qotaily=~ daiin=a chy=~ cholkor=~ olkeol=~ oty=~
+  f58r.22   dcholy=~ ytar=~ chol=~ dal=c qoaiir=~ chalolky=~ osal=~ chotam=~ chal=~ olseem=~
+  f58r.23   shol=~ aleedy=~ chotar=~ okeal=~ sheody=~ qokalchar=~ otal=n choky=~ sar=~
+  f58r.24   ta?ain=~ oteeos=~ okeal=~ ar=~ otalor=~ cheoekar=~ cheky=~ otakar=~
+  f58r.25   oar=~ cheekey=~ oteeoaly=~ otar=~ alkar=~ or=~ aldar=~
+  f58r.26   kshar=~ shoky=~ opcheear=~ ofadain=~ opsheolaiin=~ opydaiin=~ podaiir=~
+  f58r.27   yteor=~ oty=~ chaltar=~ ar=~ sheeetchy=~ tal=~ al=~ chear=~ chear=~ chor=~ aram=~
+  f58r.28   yshealkair=~ odalaly=~ dalal=~ chy=~ s=~ ais=~ shokar=~ olaldy=~ okalody=~
+  f58r.29   odalar=~ cheor=~ sar=~ alol=~ daly=~ cheom=~ chor=~ ar=~ aldam=~ chal=~ cheal=~ r=~ omy=~
+  f58r.30   ytor=~ ar=~ alom=~ qokalor=~ chdy=~ dair=~ chody=~ cheol=~ okolchy=~ otaldy=~
+  f58r.31   odshchol=~ taiin=~ okal=~ or=~ chol=~ ol=~ ekar=~ otarchol=~ chol=~ kam=~ qokal=~
+  f58r.32   oqotaly=~ qokaiin=~ chtaldy=~ qoky=~ dar=~ al=~ chol=~ taly=~ qokaldy=~
+  f58r.33   schoteeey=~ dalols=~ qokalos=~ cheor=~ oekeody=~ qokaly=~ qokar=~ dy=~
+  f58r.34   yssheol=~ chokey=~ dalol=~ shokalol=~ qokaly=~ kaldy=~ ytaipom=~
+  f58r.35   dtos=~ sheol=~ qokor=~ sharal=~ keeol=~ shol=~ ar=~ aiin=l sheoteeam=~
+  f58r.36   skaiin=~ shokal=~ chokeey=~ qoky=~ chteey=~ ykeeshy=~ shoekar=~
+  f58r.37   opolkeor=~ olchofeey=~ peeol=~ chykaldy=~ cholols=~ chkaiin=~ olfcham=~
+  f58r.38   s=~ ysheos=~ okaly=~ cheos=~ otey=c ykar=~ ls=~ aiin=l okaiin=~ ytolkal=~
+  f58r.39   dtshol=~ dytal=~ okar=~ olol=~ sheol=~ qokeey=~ qokaly=~ salol=~ dalam=~
+  f58r.40   yroleeey=~ ar=~ airaly=~ pchody=~ tshaly=~ alols=~ ykaly=~ kar=~ aram=~
+  f58r.41   d=m chol=~ chokal=~ s=~ aiin=~ dal=c okals=~ alchey=~
+
+search at rotation 0: 170 settings in 10.3 s; gain = (sum - null sum) per word; median -0.040, MAD 0.036
+  origin  1 r4.whole         side 1  gain   0.142 (z  3.41)  sum  -28.148  null  -28.290
+  origin  0 r4.whole         side 1  gain   0.138 (z  3.34)  sum  -28.059  null  -28.197
+  origin  6 r4.whole         side 1  gain   0.135 (z  3.28)  sum  -28.280  null  -28.415
+  origin  3 r4.whole         side 1  gain   0.133 (z  3.24)  sum  -28.141  null  -28.274
+  origin  7 r4.whole         side 1  gain   0.117 (z  2.93)  sum  -28.493  null  -28.609
+  origin  9 r4.whole         side 1  gain   0.113 (z  2.86)  sum  -28.058  null  -28.171
+  origin  5 r4.whole         side 1  gain   0.113 (z  2.86)  sum  -28.068  null  -28.181
+  origin 12 r4.whole         side 1  gain   0.112 (z  2.85)  sum  -28.259  null  -28.371

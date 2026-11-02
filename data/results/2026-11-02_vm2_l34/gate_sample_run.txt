@@ -1,0 +1,6 @@
+VM2's gate: does the profile legacy (an old program as macros of the eight instructions, legacy.py) do exactly what
+core build x86_64_fma; old interpreter x86_64_fma; workers 2; seed 1101
+
+floor tables: 11140 programs, 1093326304 table entries compared, 0 differences (135 s)
+
+floor forward: 10492 programs, 3322244 words written compared, 0 differences (59 s)
