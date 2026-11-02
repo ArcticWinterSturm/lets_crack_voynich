@@ -199,9 +199,9 @@ def test_an_aim_within_one_disc_is_refused():
 
 
 def test_counts_of_turns():
-    separate = 1 + 7 * (31 + 35) + 3 * (51 + 68)
-    joined = 1 + 7 * ((31 - 6 + 3) + (35 - 25 + 4)) + 3 * ((51 - 19 + 9) + 68)
-    both = 1 + 7 * ((31 + 3) + (35 + 4)) + 3 * ((51 + 9) + 68)
+    separate = 1 + 7 * (31 + 36) + 3 * (51 + 68)
+    joined = 1 + 7 * ((31 - 6 + 3) + (36 - 26 + 4)) + 3 * ((51 - 19 + 9) + 68)
+    both = 1 + 7 * ((31 + 3) + (36 + 4)) + 3 * ((51 + 9) + 68)
 
     assert geometry.rotation_count("1234") == 1
     assert geometry.rotation_count("12|34", mode=geometry.SEPARATE) == separate
@@ -216,7 +216,7 @@ def test_runs_of_neighbouring_marks():
     assert texts[1] == ["vsar", "od", "lm", "fo", "sy", "ar", "vr", "dol", "ok"]
     assert texts[2] == []
     assert texts[3] == ["od", "lo", "sy"]
-    assert texts[4] == ["ovlrm", "efsylkxlr", "orytlsdy", "xsl"]
+    assert texts[4] == ["ovlrm", "efsylkxlr", "osytlsdyd", "xsl"]
     assert geometry.runs(1)[7].places == (42, 43, 44)
     assert (geometry.ANCHORS[4].ring, geometry.ANCHORS[4].place) == (1, 35) and geometry.runs(1)[6].places == (35, 36)
 
@@ -225,11 +225,11 @@ def test_a_wider_rule_joins_the_seam_of_ring_4_into_one_run_across_place_0():
     wide = geometry.RunRule(gap=2.0)
     across = geometry.runs(4, wide)[-1]
 
-    assert across.text == "xslovlrm" and across.places == (32, 33, 34, 0, 1, 2, 3, 4)
+    assert across.text == "xslovlrm" and across.places == (33, 34, 35, 0, 1, 2, 3, 4)
     found = geometry.crossing_at(4, 293.0, rule=wide)
     assert found.item == geometry.GAP and found.joined.text() == "xslovlrm" and found.joined.halves() == ("xsl", "ovlrm")
     assert geometry.step(found, 1, joined=True, rule=wide) == 5
-    assert geometry.step(found, -1, joined=True, rule=wide) == 31
+    assert geometry.step(found, -1, joined=True, rule=wide) == 32
 
 
 def test_a_line_between_two_marks_of_a_run_reads_the_gap_or_the_run():

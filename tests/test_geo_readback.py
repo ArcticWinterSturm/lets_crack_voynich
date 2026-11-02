@@ -40,8 +40,9 @@ def test_signs_set_their_own_line_by_place():
     assert reset[0] == real.place_of("y") == 14
     assert reset[page.line_start[1]] == 0
     assert (turn == 0).all() and (origin == 0).all()
-    unknown = page.line_row.index(2)
-    assert page.row_sign[2] == "s" and reset[page.line_start[unknown]] == -1
+    assert page.row_sign[2] == "s" and reset[page.line_start[page.line_row.index(2)]] == real.place_of("s") == 11
+    unknown = page.line_row.index(3)
+    assert page.row_sign[3] == "sh" and reset[page.line_start[unknown]] == -1
 
 
 def test_shift_moves_the_beak_by_the_step_in_the_sense_of_the_discs():

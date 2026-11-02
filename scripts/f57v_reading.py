@@ -25,10 +25,14 @@ Read      READ: the sixteenth place of the row (`I` in the first quarter, a slip
           `g` of ring 1 (11.60 to 13.90 degrees, after `soefchees` and `l`) is read `m` (RemoteFox, 9 Oct
           2026: "there is no g, it is m"): `g` and `m` are one closing stroke, on a curved and on a straight
           stroke (sign_b.py). The centre already reads `otodaram` where the transliteration has `otodara[g:m]`.
+Split     SPLIT: `dar` of ring 4 is read `d` and `as` (RemoteFox, 2 Nov 2026: "počítejme že to dar -> d as", "to d stojí
+          dost před tím"): on the scan the ink of d ends at 163.8 degrees, a starts at 165.2 and is faded, the last
+          sign is no plain r.
 Doubted   DOUBTED: single signs the transliteration reads r that RemoteFox does not ("neither s nor r,
           something like a 2 turned round"): the twelfth place of the row in each quarter and the sign of
-          ring 4 after `ar` and `o`. The reading r is kept for now (his decision, 8 Oct 2026) and a green
-          question mark is drawn beside it (DOUBT); doubted() tells them, by ring and angle of start.
+          ring 4 after `ar` and `o`. Read r till 2 Nov 2026 (his decision of 8 Oct), now tried as s, DOUBTED_AS
+          (RemoteFox, 2 Nov 2026: "možná zkus že r? = s"; the last sign of `as`, SPLIT, has its shape). Still doubted:
+          a green question mark is drawn beside it (DOUBT); doubted() tells them, by ring and angle of start.
 Marks     RED: items of two glyphs read as marks, not words (`vs` and `ar` at the start of ring 1, `yf` and
           `vo` in ring 3); they are drawn as the single marks are, in MARKED.
 Signs     A rare sign of the transliteration with no letter of its own is shown by its number (169v, 170,
@@ -44,6 +48,8 @@ PIECES = {("prstenec1", "saly"): (("sa", 311.60, 315.35), ("l", 316.20, 318.20),
 READ = {("prstenec3", "ch'"): "sh", ("prstenec3", "eeety"): "chety", ("prstenec2", "I"): "e", ("prstenec2", "c"): "e", ("prstenec4", "c"): "e", ("prstenec4", "a"): "y", ("prstenec1", "g"): "m"}
 DOUBT = "#00a651"
 DOUBTED = {("prstenec2", 8.85), ("prstenec2", 98.70), ("prstenec2", 189.50), ("prstenec2", 272.20), ("prstenec4", 103.95)}
+DOUBTED_AS = "s"
+SPLIT = {("prstenec4", 160.60): (("d", 160.60, 163.90), ("as", 165.15, 172.40))}
 CENTRE = {"ara?arar": "aralarar"}
 RED = {("prstenec1", "vs"), ("prstenec1", "ar"), ("prstenec3", "yf"), ("prstenec3", "vo")}
 
@@ -53,16 +59,18 @@ Item = tuple[str, float, float]
 def joined(items: dict[str, list[Item]]) -> dict[str, list[Item]]:
     """
     The items of the rings as RemoteFox reads them: the neighbours of JOINED made one item each, the signs of
-    READ replaced.
+    READ replaced, the places of DOUBTED read DOUBTED_AS, the items of SPLIT cut in two.
     """
     out = {}
     for name, found in items.items():
         made: list[Item] = []
         for item in found:
-            if made and (made[-1][0], item[0]) in JOINED.get(name, []):
+            if (name, item[1]) in SPLIT:
+                made.extend(SPLIT[(name, item[1])])
+            elif made and (made[-1][0], item[0]) in JOINED.get(name, []):
                 made[-1] = (made[-1][0] + item[0], made[-1][1], item[2])
             else:
-                made.append((READ.get((name, item[0]), item[0]), item[1], item[2]))
+                made.append((DOUBTED_AS if (name, item[1]) in DOUBTED else READ.get((name, item[0]), item[0]), item[1], item[2]))
         out[name] = made
     return out
 

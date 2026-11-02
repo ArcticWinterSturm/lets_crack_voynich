@@ -41,5 +41,4 @@ short_programs: run --inputs quarter --first 780 --count 20 --job short_programs
 short_programs: run --inputs quarter --first 800 --count 20 --job short_programs_w1_0040
 short_programs: run --inputs quarter --first 820 --count 20 --job short_programs_w1_0041
 short_programs: run --inputs quarter --first 840 --count 20 --job short_programs_w1_0042
-short_programs: run --inputs quarter --first 860 --count 20 --job short_programs_w1_0043
-short_programs: run --inputs quarter --first 880 --count 6 --job short_programs_w1_0044
+short_programs: run --inputs quarter --first 860 --count 6 --job short_programs_w1_0043

@@ -23,7 +23,7 @@ def test_over_the_limit_is_not_similar():
 def test_places_of_the_row_and_the_step_of_t_and_k():
     places, letters = nss.row_places()
     assert {u: places[u] for u in "oldrktfpye"} == {"o": 1, "l": 2, "d": 3, "r": 4, "k": 7, "t": 11, "f": 9, "p": 9, "y": 15, "e": 16}
-    assert 12 not in letters and letters[4] == "r"
+    assert letters[12] == "s" and letters[4] == "r"
     alignment = nss.Alignment(1, ("o", "t", "ar"), ("o", "k", "ar"), (("t", "k"),))
     assert nss.pair_shifts(alignment, places) == [13]
     assert nss.pair_shifts(alignment.reversed(), places) == [4]

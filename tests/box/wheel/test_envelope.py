@@ -66,18 +66,19 @@ def test_ain_is_no_item_and_rain_comes_only_through_a_cut() -> None:
     assert all(decomposition.cuts > 0 and decomposition.a_cuts > 0 for decomposition in found)
 
 
-def test_two_sh_and_dar_are_three_whole_items() -> None:
+def test_two_sh_d_and_ar_are_four_whole_items() -> None:
     word = word_at("f85r1", "f85r1.26", "shshdar")
 
     whole = [
         decomposition
         for _, decomposition in word.decompositions()
-        if decomposition.size == 3 and decomposition.wholes == 3
+        if decomposition.size == 4 and decomposition.wholes == 4
     ]
 
     assert any(
-        decomposition.pieces[2].text == "dar"
+        decomposition.pieces[2].text == "d"
         and (4, 27) in places(location for location in decomposition.pieces[2].locations if location.whole)
+        and decomposition.pieces[3].text == "ar"
         for decomposition in whole
     )
     sh_items = {(1, 17), (3, 22)}
@@ -156,7 +157,7 @@ def test_wheel_mode_takes_sh_and_ch_as_signs_of_the_wheel() -> None:
 
     assert [variant.letters for variant in variants] == [("sh", "sh", "d", "a", "r")]
     cheapest = variants[0].decompositions()[0]
-    assert (cheapest.text, cheapest.size, cheapest.wholes) == ("sh+sh+dar", 3, 3)
+    assert (cheapest.text, cheapest.size, cheapest.wholes) == ("sh+sh+dar", 3, 2)
     assert {(1, 17), (3, 22)} <= places(location for location in cheapest.pieces[0].locations if location.whole)
     assert [variant.letters for variant in chedy] == [("ch", "e", "d", "y")]
     ch_items = {location.item for location in envelope.index().locations(("ch",))}
@@ -224,7 +225,7 @@ def test_bench_mode_reproduces_the_catalogue_of_1_november() -> None:
     pieces = envelope.index("bench")
     words = [word for page in envelope.PAGES for word in envelope.catalog(page, "bench").words()]
 
-    assert (len(pieces), sum(map(len, pieces.values()))) == (598, 1482)
+    assert (len(pieces), sum(map(len, pieces.values()))) == (598, 1480)
     assert len(words) == 1135
     assert sum(len(word.variants) for word in words) == 4286  # 4300 before his `_` in braces read as "defined" (2 Nov)
     assert sum(word.count() for word in words) == 408258

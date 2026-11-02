@@ -213,6 +213,11 @@ def cheap_stages(pool, wave: list[st.Program], stages: str, started: float) -> l
     return by_value
 
 
+def shown(gain: float | None) -> str:
+    """A gain of the table; None where a null of a program writing few letters has no solution."""
+    return f"{gain:8.3f}" if gain is not None else f"{'-':>8s}"
+
+
 def report_space(rung: Rung, rows: list[dict], book: np.ndarray, base: sc.Context) -> bool:
     rows = sorted((r for r in rows if r["gain_order"] is not None), key=lambda r: -r["gain_order"])
     gate_print = st.fingerprint(book)
@@ -223,7 +228,7 @@ def report_space(rung: Rung, rows: list[dict], book: np.ndarray, base: sc.Contex
         first = k if first is None and same else first
         if k < 15 or same or lamac.program_named(r["program"]) in SWITCHED_OFF:
             mark = " <- the gate program's code book" if same else " <- step switched off or other output" if lamac.program_named(r["program"]) in SWITCHED_OFF else ""
-            print(f"{k + 1:4d} {r['program']:34s} {r['gain_order']:10.1f} {r['text']['V']:9.1f} {r['text']['C']:7.3f} {r['gain_c_dealt']:8.3f} {r['gain_c_atoms']:8.3f} {r['text']['letters']}{mark}")
+            print(f"{k + 1:4d} {r['program']:34s} {r['gain_order']:10.1f} {r['text']['V']:9.1f} {r['text']['C']:7.3f} {shown(r['gain_c_dealt'])} {shown(r['gain_c_atoms'])} {r['text']['letters']}{mark}")
     values = np.array([r["gain_order"] for r in rows])
     if first is not None and len(rows) > 1:
         rival = values[0 if first else 1]
