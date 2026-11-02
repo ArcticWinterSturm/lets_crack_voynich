@@ -29,7 +29,7 @@ f58r.20	y{e[s|r|d]e}eo{kee|eke|eek}y ol{{ee}|ee}ey oleesey {a|o}laiin olkeal dal
 f58r.21	t{ee}eos y{ee}eor {e[s|r|d]e}eain okey qotaily daiin {ee}y {ee}olkor olkeol oty
 f58r.22	d{ee}oly ytar {ee}ol dal qoaiir {ee}alolky osal {ee}otam,{ee}al olseem
 f58r.23	{e[s|r|d]e}ol {a|o}leedy {ee}otar okeal {e[s|r|d]e}eody qokal{ee}ar otal {ee}oky sar	# slovo 2: ZL váhá
-f58r.24	ta{_|k|el|ol}ain oteeos okeal ar otalor {ee}eoekar {ee}eky otakar	# slovo 8: ZL váhá
+f58r.24	ta{__|k|el|ol}ain oteeos okeal ar otalor {ee}eoekar {ee}eky otakar	# slovo 8: ZL váhá
 f58r.25	oar {ee}eekey oteeoaly otar alkar or,aldar
 
 f58r.26	k{e[s|r|d]e}ar {e[s|r|d]e}oky op{ee}eear ofadain op{e[s|r|d]e}eolaiin opydaiin podaiir
