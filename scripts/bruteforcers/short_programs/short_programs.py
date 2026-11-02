@@ -8,8 +8,10 @@ Question  Does a program of 1 to 3 scribe's steps, one per page, with a setting 
 Text      his reading of f58r through box.sources, unsure "defined" (no alternative with his _), three paragraphs, words
           as chains of the wheel's units (vm2.lattices, profile wheel): never bare EVA.
 Measure   scoring.py: flat reading, then the straightener (substitution, settings, reading together); gain_order = the
-          path's bits over the page minus the same on the pieces dealt among the read words. Family z in the floor.
-Null      scoring.py: `dealt` (the pieces out of order) and `atoms` (the units out of order), same program, same code.
+          path's bits over the page minus the same on the pieces dealt among the read words, gain_words the same on the
+          words dealt whole. Family z in the floor.
+Null      scoring.py: `dealt` (the pieces out of order), `words` (the words out of order), `atoms` (the units out of
+          order), same program, same code.
 Control   gate.py on plants (the round trip); `--text plant` runs this very job on one.
 Merges    programs with the same code book are read once; the alias count stands in the list (`list`). The Latin of the
           straightener in 23 letters, the reference languages in the 17 classes of the row.
@@ -19,9 +21,9 @@ Gap rule  the wave runs under `letter` (the agent's extension, a superset) and e
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/short_programs.py list
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/short_programs.py run --first 0 --count 3 --checkpoint x.json
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/short_programs.py run --inputs quarter --first 0 --count 3 --checkpoint x.json
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/short_programs.py run --programs q2+thread4+item
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/short_programs.py jobs > short_programs_w1_jobs.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/short_programs.py jobs --inputs quarter > short_programs_w1_jobs.txt
 """
 
 from __future__ import annotations
@@ -47,16 +49,19 @@ WAVE_NAME = "w1"
 PREDICTION = """\
 Plants (gate.py, before this job goes to the pool): the true program first by gain_order, its step switched off and other
   programs clearly below, the same pieces out of order no gain.
-f58r: no program with z >= 3 and a gain over both nulls is the expected answer for a first wave of 1 to 3 steps; a
-  candidate must then read a second page."""
+f58r: gain_order grows with the letters read for any program (the inner order of the manuscript's words, measured
+  beforehand: +548 bits on q1+below+sign, +2 bits over the words dealt whole), so programs that output single signs top
+  that table for that reason alone. No program with z >= 3 on both gains is the expected answer for a first wave of 1 to
+  3 steps; a candidate must then read a second page."""
 RULE = control.Rule(
     holds="z >= 3",
     checks=(),
     power=None,
-    show=("gain_order", "gain_c_dealt", "gain_c_atoms", "z"),
+    show=("gain_order", "gain_words", "gain_c_dealt", "gain_c_atoms", "z"),
     prediction=PREDICTION,
 )
-SECONDS_X86 = {"q": 100.0, "any": 260.0}
+SECONDS_X86 = {"quarter": 90.0, "any": 210.0}
+JOB_NAMES = {"quarter": "w1", "any": "w1any"}
 PLANT_SEED = 1
 
 
@@ -68,8 +73,9 @@ def main() -> None:
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     p.add_argument("command", choices=("run", "list", "jobs"))
-    p.add_argument("--first", type=int, default=0, help="run: the first program of the list")
-    p.add_argument("--count", type=int, default=0, help="run: how many programs of the list")
+    p.add_argument("--inputs", choices=("quarter", "any", "all"), default="all", help="which programs of the list: one quarter, or any (the gate found no power on any)")
+    p.add_argument("--first", type=int, default=0, help="run: the first program of those")
+    p.add_argument("--count", type=int, default=0, help="run: how many programs of those")
     p.add_argument("--programs", default="", help="run: programs by name, comma separated (a probe)")
     p.add_argument("--text", choices=("manuscript", "plant"), default="manuscript")
     p.add_argument("--plant-program", default="q2+thread4+item", help="the plant's program")
@@ -92,9 +98,14 @@ def program_named(name: str) -> st.Program:
     return st.Program(parts[0], tuple(parts[1:-1]), parts[-1])
 
 
-def wave_programs() -> list[dict]:
-    """The bundled list of the wave (`list`)."""
-    return json.loads(job.bundle_file(WAVE_FILE).read_text())["programs"]
+def wave_programs(inputs: str = "all") -> list[dict]:
+    """The bundled list of the wave (`list`), all or the programs of one kind of input."""
+    programs = json.loads(job.bundle_file(WAVE_FILE).read_text())["programs"]
+    return [p for p in programs if inputs == "all" or input_kind(p) == inputs]
+
+
+def input_kind(program: dict) -> str:
+    return "any" if program["choices"] > 1 else "quarter"
 
 
 def write_list(args: argparse.Namespace) -> None:
@@ -135,7 +146,7 @@ def write_list(args: argparse.Namespace) -> None:
 def chosen_programs(args: argparse.Namespace) -> list[st.Program]:
     if args.programs:
         return [program_named(name) for name in args.programs.split(",")]
-    wave = wave_programs()
+    wave = wave_programs(args.inputs)
     end = args.first + args.count if args.count else len(wave)
     return [program_named(p["name"]) for p in wave[args.first : end]]
 
@@ -188,7 +199,7 @@ def run(args: argparse.Namespace) -> None:
 def summary_line(got: dict) -> str:
     text = got["text"]
     seconds = sum(got["seconds"].values())
-    return f"{got['program']:34s} letters {text['letters']:5d} V {text['V']} C {text['C']} gain_order {got['gain_order']} gain_c dealt {got['gain_c_dealt']} atoms {got['gain_c_atoms']} strict {got['strict_settings']} {seconds:.0f}s"
+    return f"{got['program']:34s} letters {text['letters']:5d} V {text['V']} C {text['C']} gain_order {got['gain_order']} gain_words {got['gain_words']} gain_c dealt {got['gain_c_dealt']} atoms {got['gain_c_atoms']} strict {got['strict_settings']} {seconds:.0f}s"
 
 
 def load(path: Path | None, registration: str, name: str | None) -> dict | None:
@@ -205,17 +216,15 @@ def load(path: Path | None, registration: str, name: str | None) -> dict | None:
 
 
 def jobs(args: argparse.Namespace) -> None:
-    """The job lines: lists of programs from the wave, about `--hours` core-hours on x86 each, cheapest programs first."""
-    limit = args.hours * 3600
-    first, spent, number = 0, 0.0, 0
-    wave = wave_programs()
-    for k, p in enumerate(wave):
-        cost = SECONDS_X86["any" if p["choices"] > 1 else "q"]
-        if spent and spent + cost > limit:
-            print(f"short_programs: run --first {first} --count {k - first} --job short_programs_{WAVE_NAME}_{number:04d}")
-            first, spent, number = k, 0.0, number + 1
-        spent += cost
-    print(f"short_programs: run --first {first} --count {len(wave) - first} --job short_programs_{WAVE_NAME}_{number:04d}")
+    """The job lines of one kind of input: lists of programs, about `--hours` core-hours on x86 each, cheapest first."""
+    if args.inputs == "all":
+        raise ValueError("jobs are written per kind of input: --inputs quarter or --inputs any")
+
+    wave = wave_programs(args.inputs)
+    per_job = max(1, round(args.hours * 3600 / SECONDS_X86[args.inputs]))
+    for number, first in enumerate(range(0, len(wave), per_job)):
+        count = min(per_job, len(wave) - first)
+        print(f"short_programs: run --inputs {args.inputs} --first {first} --count {count} --job short_programs_{JOB_NAMES[args.inputs]}_{number:04d}")
 
 
 if __name__ == "__main__":

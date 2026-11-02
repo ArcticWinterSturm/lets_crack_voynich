@@ -77,9 +77,9 @@ def test_a_written_text_comes_back_up_to_the_homophones(universe, composer, sect
     assert made.left_out > 0
 
 
-def rows_with(gains, c_dealt=0.2, c_atoms=0.2, letters=1000):
+def rows_with(gains, c_dealt=0.2, c_atoms=0.2, letters=1000, w=None):
     return [
-        floor.Row(f"q1+below+item{k}", "quarter", letters, 1.0, g, c_dealt, c_atoms, -5000.0, False, False, [0, 0, 0], [0] * 17, np.zeros(3, dtype=np.float32))
+        floor.Row(f"q1+below+item{k}", "quarter", letters, 1.0, g, w if w is not None else g, c_dealt, c_atoms, -5000.0, False, False, [0, 0, 0], [0] * 17, np.zeros(3, dtype=np.float32))
         for k, g in enumerate(gains)
     ]
 
@@ -102,7 +102,7 @@ def test_a_candidate_needs_the_gain_over_both_nulls_and_enough_letters():
     rows = rows_with(gains)
     floor.judge(rows)
     assert rows[-1].candidate and sum(r.candidate for r in rows) == 1
-    for kwargs in ({"c_atoms": -0.1}, {"c_dealt": -0.1}, {"letters": 50}):
+    for kwargs in ({"c_atoms": -0.1}, {"c_dealt": -0.1}, {"letters": 50}, {"w": 0.0}):
         again = rows_with(gains, **kwargs)
         floor.judge(again)
         assert not again[-1].candidate
@@ -117,3 +117,14 @@ def test_the_family_without_power_gives_no_candidate_and_nothing_found_is_weak()
     assert rows[-1].z > 3 and not rows[-1].candidate
     assert floor.verdict(rows, True).startswith("verdict: weak")
     assert floor.verdict(rows, False).startswith("verdict: control failed")
+
+
+def test_the_words_null_keeps_the_read_words_whole(universe, composer, sections, page):
+    book = composer.codebook(st.Program("q1", ("below",), "sign"))
+    got = rd.read(universe, book, page)
+    dealt = rd.dealt_read_words(sections, got.pieces, random.Random(4))
+    for words, read_words, out in zip(sections, got.pieces, dealt):
+        wanted = sorted(tuple(x for piece in w for x in piece) for w in read_words if w is not None)
+        found = sorted(tuple(unit[0][0][0] for unit in chains[0]) for chains, w in zip(out, read_words) if w is not None)
+        assert wanted == found
+        assert all(chains is original for chains, original, w in zip(out, words, read_words) if w is None)

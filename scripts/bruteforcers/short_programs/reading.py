@@ -14,6 +14,8 @@ Null      the same paragraph's atoms dealt among its words (dealt_words; the ide
           order says goes. Read by the same code under the same program.
 Dealt     dealt_pieces: the pieces a program read, dealt among the words it read (the words it slipped on stay): the same
           fit to the wheel, the same letters, without the order: the null that measures the language alone.
+Words     dealt_read_words: the words it read, whole, dealt among the places of the words it read: the order inside a word
+          stays, only what runs across words goes.
 Ties      where two signs of the row write the same piece under a setting the flat model has no opinion and the order
           of the letters decides (the choice is arbitrary): `order` reverses that order, ties() counts the words it
           changes.
@@ -202,6 +204,17 @@ def dealt_pieces(sections: list[list[list[lattices.Chain]]], pieces: list[list[l
             at += len(word)
             row.append([lattices.chain_of_units(units)])
         out.append(row)
+    return out
+
+
+def dealt_read_words(sections: list[list[list[lattices.Chain]]], pieces: list[list[list[tuple[str, ...]] | None]], rng: random.Random) -> list[list[list[lattices.Chain]]]:
+    """The null dealt_read_words of the module, per paragraph."""
+    out = []
+    for words, read_words in zip(sections, pieces):
+        pool = [word for word in read_words if word is not None]
+        rng.shuffle(pool)
+        dealt = iter(pool)
+        out.append([chains if word is None else [lattices.chain_of_units(tuple(x for piece in next(dealt) for x in piece))] for chains, word in zip(words, read_words)])
     return out
 
 

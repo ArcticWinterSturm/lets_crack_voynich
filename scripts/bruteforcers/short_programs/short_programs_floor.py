@@ -4,11 +4,14 @@ podrobněji"): the ~50 best programs with their code, the assignment sign -> let
 words of f58r in the wheel's alphabet.
 
 Question  as short_programs.py: is there a program whose reading of f58r has a gain the same pieces out of order have not?
-Measure   gain_order (scoring.py) and its z over the family (median / MAD over the family's programs; families: input in
-          one quarter, input in any). Beside it the gains per letter over both nulls and, as a reference, the language in
+Measure   gain_order and gain_words (scoring.py), each with its z over the family (median / MAD over the family's programs;
+          families: input in one quarter, input in any). Beside them the gains per letter over both nulls and, as a reference, the language in
           the 17 classes (A: text minus the pieces out of order, z per language over the family, the largest z).
-Candidate gain_order > 0, a gain per letter over BOTH nulls, at least MIN_LETTERS letters read, z >= HOLDS_Z. A z without a
-          gain over the null is no candidate however far it stands out of a dull family.
+Candidate gain_order > 0, gain_words > 0, a gain per letter over the pieces and the atoms, at least MIN_LETTERS letters read,
+          z >= HOLDS_Z on both gains. A z without a gain over the null is no candidate however far it stands out of a dull
+          family; a gain over the pieces alone is the inner order of the manuscript's words (scoring.py). A program that
+          wrote each word by itself, with nothing running across words, has no gain_words and is no candidate here: read
+          the table by gain_order for that.
 Null      scoring.py. Control: gate.py (the floor prints no verdict on a gate it was not told passed: --gate). The gate
           found its program under a favourable draw only: under random settings the straightener returns 0.19 to 0.34 of
           the letters, and input `any` had no gain at all on its own plant (-30 bits, 0.15 letters). So "nothing" here is
@@ -59,6 +62,7 @@ class Row:
     letters: int
     words_read: float
     gain_order: float
+    gain_words: float
     gain_c_dealt: float
     gain_c_atoms: float
     value: float
@@ -68,6 +72,7 @@ class Row:
     mapping: list[int]
     language: np.ndarray
     z: float = float("nan")
+    z_words: float = float("nan")
     best_language: int = -1
     language_z: float = float("nan")
     candidate: bool = False
@@ -82,7 +87,7 @@ class Table:
     unread: int = 0
 
     def add(self, record: dict) -> None:
-        if record["gain_order"] is None or record["gain_c_atoms"] is None:
+        if record["gain_order"] is None or record["gain_words"] is None or record["gain_c_atoms"] is None:
             self.unread += 1
             return
         program = lamac.program_named(record["program"])
@@ -94,6 +99,7 @@ class Table:
                 record["text"]["letters"],
                 record["text"]["words_read"],
                 record["gain_order"],
+                record["gain_words"],
                 record["gain_c_dealt"],
                 record["gain_c_atoms"],
                 record["text"]["V"],
@@ -122,6 +128,10 @@ def main() -> None:
     print_families(table.rows, names)
     best = sorted(table.rows, key=lambda r: -np.nan_to_num(r.z, nan=-np.inf))[: args.top]
     print_table(best, names)
+    across = sorted(table.rows, key=lambda r: -np.nan_to_num(r.z_words, nan=-np.inf))[: args.top_words]
+    print("\nby gain_words:")
+    print_table(across, names)
+    best += [r for r in across if r not in best]
     print_readings(best, args.read)
     print(verdict(table.rows, args.gate))
 
@@ -130,7 +140,8 @@ def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     p.add_argument("checkpoints", nargs="+")
     p.add_argument("--top", type=int, default=50)
-    p.add_argument("--read", type=int, default=50, help="of the top, how many read out on paragraph 1")
+    p.add_argument("--top-words", type=int, default=10)
+    p.add_argument("--read", type=int, default=60, help="of the top, how many read out on paragraph 1")
     p.add_argument("--gate", action="store_true", help="the gate passed for this registration (gate.py)")
     return p.parse_args()
 
@@ -158,9 +169,11 @@ def judge(rows: list[Row]) -> None:
         gains = np.array([r.gain_order for r in members], dtype=float)
         lifts = np.stack([r.language for r in members]).astype(float)
         z = band_z(gains) if len(members) >= MIN_FAMILY else np.full(len(members), np.nan)
+        z_words = band_z(np.array([r.gain_words for r in members], dtype=float)) if len(members) >= MIN_FAMILY else np.full(len(members), np.nan)
         language_z = np.apply_along_axis(band_z, 0, lifts) if len(members) >= MIN_FAMILY else np.full(lifts.shape, np.nan)
         for k, r in enumerate(members):
             r.z = float(z[k])
+            r.z_words = float(z_words[k])
             scores = language_z[k]
             r.best_language = int(np.nanargmax(scores)) if np.isfinite(scores).any() else -1
             r.language_z = float(scores[r.best_language]) if r.best_language >= 0 else float("nan")
@@ -174,7 +187,7 @@ def band_z(values: np.ndarray) -> np.ndarray:
 
 
 def is_candidate(r: Row) -> bool:
-    return bool(r.family != "any" and r.z >= HOLDS_Z and r.gain_order > 0 and r.gain_c_dealt > 0 and r.gain_c_atoms > 0 and r.letters >= MIN_LETTERS)
+    return bool(r.family != "any" and r.z >= HOLDS_Z and r.z_words >= HOLDS_Z and r.gain_order > 0 and r.gain_words > 0 and r.gain_c_dealt > 0 and r.gain_c_atoms > 0 and r.letters >= MIN_LETTERS)
 
 
 def print_families(rows: list[Row], names: list[str]) -> None:
@@ -188,10 +201,10 @@ def print_families(rows: list[Row], names: list[str]) -> None:
 
 
 def print_table(best: list[Row], names: list[str]) -> None:
-    print(f"\n{'rank':>4s} {'program':34s} {'z':>6s} {'gain V':>8s} {'gC dealt':>8s} {'gC atoms':>8s} {'letters':>7s} {'read':>5s} {'strict':>6s} {'chosen':>6s} {'merged':>6s} language z  cand")
+    print(f"\n{'rank':>4s} {'program':34s} {'z':>6s} {'gain V':>8s} {'z words':>7s} {'gain w':>8s} {'gC dealt':>8s} {'gC atoms':>8s} {'letters':>7s} {'read':>5s} {'strict':>6s} {'chosen':>6s} {'merged':>6s} language z  cand")
     for k, r in enumerate(best):
         name = names[r.best_language] if r.best_language >= 0 else "-"
-        print(f"{k + 1:4d} {r.program:34s} {r.z:6.2f} {r.gain_order:8.1f} {r.gain_c_dealt:8.3f} {r.gain_c_atoms:8.3f} {r.letters:7d} {r.words_read:5.2f} {str(r.strict):>6s} {str(r.chosen):>6s} {r.aliases:6d} {name} {r.language_z:.2f} {'YES' if r.candidate else ''}")
+        print(f"{k + 1:4d} {r.program:34s} {r.z:6.2f} {r.gain_order:8.1f} {r.z_words:7.2f} {r.gain_words:8.1f} {r.gain_c_dealt:8.3f} {r.gain_c_atoms:8.3f} {r.letters:7d} {r.words_read:5.2f} {str(r.strict):>6s} {str(r.chosen):>6s} {r.aliases:6d} {name} {r.language_z:.2f} {'YES' if r.candidate else ''}")
 
 
 def print_readings(best: list[Row], count: int) -> None:

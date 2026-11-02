@@ -7,12 +7,16 @@ Stages   0 the flat reading (reading.read; what the program can write at all, no
          search); d1 isomorphs; d2 alphagrams; E the split into Latin forms.
 Nulls    by the same code, the same program. `dealt`: the pieces it read dealt among the words it read
          (reading.dealt_pieces): the same fit to the wheel and the same letters, only the order gone. `atoms`: the
-         paragraph's atoms dealt among its words (reading.dealt_words): also the fit gone.
+         paragraph's atoms dealt among its words (reading.dealt_words): also the fit gone. `words`: the words it read,
+         whole, dealt among the places of its read words (reading.dealt_read_words): only what runs across words gone.
 Gains    gain_order = V - V(dealt), bits over the page, the main one: zero when the program's words are in no language's
          order however many of them it reads, and growing with how much text it reads as language. A gain per letter
          alone is not enough: a wrong program that reads a sign here and there keeps a stretch of the true stream
          (q1+below+sign on a plant of q1+next2+thread4: +0.79 bits a letter over the atoms null, 0.12 letters back).
-         gain_atoms = C - C(atoms), beside it. Both nulls are drawn from the program's name, so a job moved to
+         gain_words = V - V(words): the manuscript's words have a rigid inner order, which `dealt` destroys and a free
+         substitution likes, so on f58r gain_order grows with the letters read whatever the program (q1+below+sign, not
+         Latin to the eye: +548 bits over `dealt`, +2 bits over `words`). A candidate needs both. gain_c_atoms = C -
+         C(atoms) beside them. The nulls are drawn from the program's name, so a job moved to
          another machine repeats them.
 """
 
@@ -110,6 +114,7 @@ def score_program(ctx: Context, program: st.Program, book: np.ndarray | None = N
         "text": text.numbers,
         "atoms": atoms.numbers,
         "dealt": {"V": None, "C": None},
+        "words": {"V": None, "C": None},
         "mapping": None,
         "seconds": seconds,
     }
@@ -117,6 +122,8 @@ def score_program(ctx: Context, program: st.Program, book: np.ndarray | None = N
         dealt_page = rd.page_of(ctx.universe, rd.dealt_pieces(ctx.sections, text.got.read.pieces, rng))
         dealt = score_page(ctx, book, dealt_page, seed + 2, seconds)
         record["dealt"] = dealt.numbers
+        words_page = rd.page_of(ctx.universe, rd.dealt_read_words(ctx.sections, text.got.read.pieces, rng))
+        record["words"] = score_page(ctx, book, words_page, seed + 3, seconds).numbers
         record["mapping"] = text.got.solution.mapping.tolist()
         record["strict_chosen"] = bool(all(s >= 0 and (book[s] >= 0).any(1).all() for s in text.got.settings))
     record["seconds"] = {k: round(v, 2) for k, v in seconds.items()}
@@ -125,9 +132,10 @@ def score_program(ctx: Context, program: st.Program, book: np.ndarray | None = N
 
 
 def gains_of(record: dict) -> dict:
-    """gain_order and the per-letter gains of the module; None where a page read too little to straighten."""
-    text, dealt, atoms = record["text"], record["dealt"], record["atoms"]
+    """gain_order, gain_words and the per-letter gains of the module; None where a page read too little to straighten."""
+    text, dealt, atoms, words = record["text"], record["dealt"], record["atoms"], record["words"]
     return {
+        "gain_words": None if text["V"] is None or words["V"] is None else round(text["V"] - words["V"], 2),
         "gain_order": None if text["V"] is None or dealt["V"] is None else round(text["V"] - dealt["V"], 2),
         "gain_c_dealt": None if text["C"] is None or dealt["C"] is None else round(text["C"] - dealt["C"], ROUND),
         "gain_c_atoms": None if text["C"] is None or atoms["C"] is None else round(text["C"] - atoms["C"], ROUND),

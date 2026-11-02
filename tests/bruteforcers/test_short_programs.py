@@ -70,7 +70,7 @@ def test_a_job_line_goes_through_the_queue_under_its_own_name():
 
     import lamac_queue as queue
 
-    line = shlex.split("short_programs: run --first 0 --count 18 --job short_programs_w1_0000")
+    line = shlex.split("short_programs: run --inputs quarter --first 0 --count 18 --job short_programs_w1_0000")
     assert queue.job_name(line) == "short_programs_w1_0000"
     assert queue.SCRIPTS[line[0]] == "bruteforcers/short_programs/short_programs.py"
 
