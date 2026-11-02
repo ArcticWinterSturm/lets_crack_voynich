@@ -1,0 +1,51 @@
+# Dešifrovací baterie: `box.battery`
+
+RemoteFox 2. 11. 2026: „hodnotiče chceme dva … pak dešifrovací hodnotič; zkusíme dešifrovat reálný text voynicha, testujeme jestli to co z toho vypadne je nějaký evropský jazyk“; „pokud ta baterie testů scoruje výsledek moc dlouho, tak na bruteforce je to nepoužitelné“. Zadání: [wheel_vm2_zadani_2026-10-29.md](../../../docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md), oddíl „Požadavky 2. 11. 2026“. Šifrovací hodnotič (výstup VM dopředu proti rukopisu) sem nepatří, staví ho jiná agentka.
+
+**Takhle jsem to pochopila:** čtení VM pozpátku dá na každé slovo rukopisu posloupnost míst řady (17 znaků kola 2); baterie se ptá, jestli je za tím středověký evropský jazyk, nejdřív levně (jazyky ve 17 třídách s abecedou položenou od startu), pak dráž (volná záměna znak → latinka, slovník, rozdělení na slova). Každý stupeň má nulu tím samým kódem a čas na kandidáta; další stupeň běží jen na top-k předchozího.
+
+```python
+from box.battery import decrypt
+reading = decrypt.Reading(sections)        # odstavec -> slovo -> místa řady 0..16, None = skluz (slovo nepřečtené)
+values, ways = decrypt.languages(reading)  # A: [odstavce, jazyky] log-poměr proti společnému modelu, nejlepší z 34 abeced
+solution = decrypt.solve(reading)          # B: záměna místo -> písmeno latinky + start řady na odstavec
+battery = decrypt.measure(reading)         # všechno proti nulám; decrypt.run(reading) = box.result.Result
+```
+
+## Testy
+
+Vstup všech: místa řady (0 = `o`, místo 1 řady, …, 16) po slovech a odstavcích. Nula všech: **místa odstavce rozdaná mezi jeho přečtená slova** (`Reading.dealt`: délky slov, skluzy a odstavce drží), týž kód. z = (hodnota − medián nul) / (1,4826 × MAD rozdílů párů nul), jako `lang_power`.
+
+| test | vstup | míra | nula | invariantní proti | čas na kandidáta (f58r ~500 písmen, jedno jádro x86) | k pro první vlnu |
+|---|---|---|---|---|---|---|
+| 0 (ve VM) | slova rukopisu | Viterbi VM2 s váhami 17 tříd (společný bigram vybraných jazyků) | rozdané jednotky stejným kódem | | viz lamač | všechna nastavení |
+| A bigram | místa | log₂ P_L / P_společný ve 17 třídách, abeceda od startu ve 34 polohách (start × směr), nejlepší na odstavec, součet | rozdaná místa | startu a směru abecedy na odstavec | 1,3 ms | všichni kandidáti stupně 0 |
+| A trigram | místa | totéž s trigramem (start unigram, první dvojice bigram, dál trigram) | rozdaná místa (`LANGUAGE_NULLS` = 40) | dtto | 2,2 ms | všichni kandidáti stupně 0 |
+| B řešič | místa | volná záměna místo → písmeno latinky (23 písmen, písmena se smí opakovat) + start řady na odstavec; skóre log₂ P(latinka) + log₂ P(místo \| písmeno) (kanál homofonů 1/n), trigram plné abecedy bez mezer; souřadnicový výstup přes všech 23 písmen naráz, 20 poruch po 3 místech, 4 restarty | týž řešič na rozdaných místech | záměně (to je jeho smysl) | 2,2 s | 50 |
+| C latinka | výstup B | bity na písmeno latinského textu | C nuly B | | 0 (součást B) | 50 |
+| d1 izomorfy | místa | podíl slov (≥ 3 místa), jejichž tvar opakování (`ille` = 0 1 1 2) má latinský tvar slovníku (složený do 17 tříd); průměrný log₁₀ počtu tvarů | rozdaná místa | záměně | 1,4 ms (s d3) | všichni kandidáti A, jako síto před B |
+| d2 alfagramy | výstup B | podíl slov, jejichž seřazená písmena (17 tříd) jsou alfagram latinského tvaru | B na nulách | přeskládání písmen ve slově | 0,3 ms | 50 |
+| d3 počty opakování | místa | podíl slov, jejichž seřazené počty opakování (`ille` = 2 1 1) má latinský tvar | rozdaná místa | záměně i přeskládání | (s d1) | jen ve výpisu: na f58r i na šumu 1,00, nerozlišuje |
+| E slova | výstup B slitý na odstavec | rozdělení souvislé latinky na tvary slovníku dynamickým programováním (log₂ podílu tvaru, písmeno mimo tvar −10 bitů): podíl písmen v tvarech ≥ 3 písmena, bity na písmeno | B na nulách | mezerám rukopisu | 3 až 8 ms | 50 |
+| F dvojice slov | rozdělení E | podíl sousedních tvarů (oba ≥ 3 písmena), které korpus má jako dvojici | E na nulách | | 0,3 ms (+ 1,7 s jednou načtení korpusu; jen lokálně) | finalisté; na ~100 slovech f58r řídké |
+
+Čísla času z `python -m box.battery time` (2. 11. 2026, x86): plant A bigram 1,29 ms, A trigram 2,16 ms, B 2 183 ms, d1 + d3 1,41 ms, d2 0,30 ms, E 8,32 ms, F 0,29 ms; šum stejně. Levnější řešič vrací méně (zasazená latina 500 písmen, 4 semena): 4 × 20 poruch 2,2 s 1,00 / 1,00 / 1,00 / 1,00; 2 × 8 0,53 s 0,09 až 0,85; 1 × 4 0,15 s 0,07 až 0,40. Proto B jen na top-k a d1 jako levné síto před ním.
+
+## Kontrola (testy `tests/box/battery/test_decrypt.py`)
+
+- Zasazená latina (text plantu mimo modely, 500 písmen, 17 tříd, náhodná permutace na místa, tři odstavce v poměru slov f58r se startem řady 0 / 5 / 11): řešič vrací 1,00 písmen; C z > 5, d2 a E nad nulou; šum stejného tvaru ne.
+- Latina položená na řadu od místa 4: test A najde start 4 a jazyk podle z proti nulám je latina (holý poměr vyhraje malý ostrý model, piedmontština; I258).
+- Bez kanálu homofonů řešič slil všech 17 míst do `e t s r a` a skóre bylo vyšší než u pravého klíče (−3,14 proti −3,41 bitu na písmeno): samotné P(latinka) slévání odmění, P(místo | písmeno) ho trestá.
+
+## Modely (`models.py`, balík `data/`)
+
+- `languages17.json`: 75 jazyků z `data/period` ve 17 třídách řady, unigram, bigram, trigram (smyčka `f58r_blind.languages.train` + trigram jako `lang_power`, počty + 0,5), uložené jako log₂; při načtení se vybere podmnožina a spočte se proti jejímu společnému modelu. Výchozí `MEDIEVAL` (27): latin, italian, italianmed, northitalian, venetian, lombard, lombardapoc, ligurianapoc, piedmontese, sicilian, sardinian, friulian, romansh, francoitalian, occitan, catalan, castilian, aragonese, leonese, navarro, portuguese, ofr, frm, mhg, enhg, mnd, mdu.
+- `latin.json`: latina plné abecedy `abcdefghiklmnopqrstuxyz` (j → i, v w → u), písmena přes hranice slov (bez mezer), unigram, bigram, trigram ze 3 000 000 písmen; slovník tvarů s výskytem ≥ 2 (29 847).
+- Vynechané texty: `latin_bacon_secretum_secretorum` (plant) a `enhg_bergrecht_johann_von_gelnhausen_ubersetzer`, jako modely `f58r_blind`.
+- Stavba: `cd data && PYTHONPATH=../scripts ~/voynich_venv/bin/python3 -m box.battery build` (~2 min).
+
+## Meze
+
+- Slovník a řešič jsou jen latina; ostatní jazyky vidí jen test A.
+- d3 nerozlišuje nic (všechny tvary počtů opakování krátkých slov latina má).
+- Nulové rozdání drží složení míst odstavce, takže co nese jen složení (frekvence znaků), nula odečte.
