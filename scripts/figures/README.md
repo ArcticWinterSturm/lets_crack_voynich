@@ -24,7 +24,7 @@ Spouští se z `data/`: `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scr
 | `bare_c_figure.py` | Vystřihuje ze skenů deset náhodných výskytů holého `c` v odstavcovém textu i se sousedními slovy a skládá je do jednoho obrázku pro oko. |
 | `f49v_figure.py` | Kreslí sken listu f49v s přepisem sloupce značek před řádky (červeně) a slovy řádků (modře) pro stránku analýzy kola. |
 | `f57v_beaks_figure.py` | Vyřezává z skenu každé v kola f57v (prstence 1 až 4) rozbalené a zvětšené, aby šlo posoudit, kam ukazuje zobáček; nic se neměří. |
-| `f57v_contained_words.py` | Kreslí na sken kola s přepisem místa, kde slovo stojící samostatně leží uvnitř delšího slova kola; slova ar a dar mají vlastní obrázek. |
+| `f57v_contained_words.py` | Kreslí na sken kola s přepisem místa, kde slovo stojící samostatně leží uvnitř delšího slova kola; slovo ar má vlastní obrázek (dar do 2. 11. 2026, kdy se čte d as). |
 | `f57v_frames_figure.py` | Kreslí dva obrázky k hypotéze, že prstence 1 a 3 ukazují rámce kolem jednoho jádra: úsek prstence 3 rozbalený z skenu s lavicí psanou jako e a závorky nad symetrickými slovy prstence 1. |
 | `f57v_odd_signs_figure.py` | Vyřezává ze skenů znaky kola f57v, které přepis čte r, s nebo a a RemoteFox ne: úsek 4. prstence rozbalený a zvětšený a znaky druhého sloupce f66r čtené s, r nebo sh. |
 | `f57v_quarters.py` | Kreslí čtvrtiny kola f57v: sken s hranicemi čtvrtin, začátek prstenců s čarami písaře, každou čtvrtinu narovnanou do řádků, paprsky přes řadu sedmnácti a čáry ze středových nápisů ven k okraji, s tabulkami, co protínají. |

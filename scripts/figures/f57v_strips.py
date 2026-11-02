@@ -9,7 +9,7 @@ Layout   Clockwise from twelve o'clock runs left to right. Bands from the top: o
 Marks    Red line: the start of every quarter (quarter 1 at 308.55 degrees is the zero line: the beak of ring 1, the
          beak of ring 4 and the start of dairal on one ray). Blue ticks: the measured start of every item of the row
          (the quarters are not equal: 97.7 / 89.0 / 84.7 / 88.7 degrees), numbered 1 to 17 inside its quarter
-         (place 1 is o, 2 l, 3 d, 4 r, 5 v, 6 x, 7 k, 8 m, 9 f/p, 10 169v, 11 t, 12 r/s, 13 170, 14 171, 15 y,
+         (place 1 is o, 2 l, 3 d, 4 r, 5 v, 6 x, 7 k, 8 m, 9 f/p, 10 169v, 11 t, 12 s?, 13 170, 14 171, 15 y,
          16 e, 17 172), the same numbering as box.sources.wheel.row() (places of the row from 1).
 Tags     Under every band the reading of each item (box.sources.wheel.rings, his reading) at the item's start angle;
          marks and numbered signs in the alphabet of the transliteration.
@@ -42,7 +42,7 @@ ZERO = wheel.geometry().quarters[0]
 OUTSIDE_BAND = (1180, 1250)
 BANDS = (("outside", OUTSIDE_BAND), *((str(r), wheel.INK_BANDS[r]) for r in (1, 2, 3, 4)))
 OUT_DIR = Path("images/teorie")
-PLACE_SIGNS = "o l d r v x k m f 169v t r 170 171 y e 172".split()
+PLACE_SIGNS = "o l d r v x k m f 169v t s? 170 171 y e 172".split()
 
 
 def main() -> None:
@@ -118,7 +118,7 @@ def draw_places(out: Image.Image, start: float, stop: float, step: float) -> Non
 
 def item_tags() -> dict[str, list[tuple[float, str]]]:
     rings = wheel.rings()
-    tags = {str(r): [(item.start, item.text) for item in rings[r]] for r in (1, 2, 3, 4)}
+    tags = {str(r): [(item.start, item.text + ("?" if item.doubted else "")) for item in rings[r]] for r in (1, 2, 3, 4)}
     tags["outside"] = [(glyph.start, glyph.text) for glyph in wheel.glyphs(wheel.OUTSIDE_RING)]
     return tags
 

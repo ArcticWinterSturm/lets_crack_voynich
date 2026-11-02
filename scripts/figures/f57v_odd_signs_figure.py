@@ -8,7 +8,8 @@ is r, and it is not s either")
 
 Strip     Ring 4 between FIRST and LAST degrees unrolled (the outer edge at the top, the angle running to
           the right) and enlarged ZOOM times, with our reading of every item written over it (a reading
-          that is doubted in green with a question mark).
+          that is doubted in green with a question mark; the r after `ar` `o` of the file name is read s? since
+          2 Nov 2026).
 Leaf      The signs of the second column of f66r read s, r or sh, cut from the scan of the leaf and
           enlarged, each with its place in the column and its reading.
 

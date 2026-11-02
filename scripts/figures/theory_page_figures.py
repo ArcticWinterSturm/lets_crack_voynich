@@ -62,6 +62,7 @@ from f57v_reading import Item
 from collections import Counter
 from f57v_reading import CENTRE
 from f57v_reading import joined
+from f57v_reading import DOUBT
 from f57v_reading import doubted
 from f57v_reading import NUMBERED
 from figures.f57v_turntable import at
@@ -245,7 +246,8 @@ def unrolled(scan: Image.Image, items: dict[str, list[Item]], quarter: int) -> I
                 continue
 
             colour = NUMBERED if "@" in text else MARKED_INK if single(text) or (name, text) in RED else WORD_INK
-            pen.text((where / span * STRIP, top + strip.height + WRITTEN / 2), code(text).strip("`"), fill=colour, font=letters, anchor="mm")
+            said = code(text).strip("`") + ("?" if doubted(name, (text, start, end)) else "")
+            pen.text((where / span * STRIP, top + strip.height + WRITTEN / 2), said, fill=DOUBT if doubted(name, (text, start, end)) else colour, font=letters, anchor="mm")
         top += strip.height + WRITTEN
 
     for place in range(ROW):
@@ -295,7 +297,8 @@ def ring_by_quarters(scan: Image.Image, items: dict[str, list[Item]], name: str,
         sheet.paste(strip, (0, top + PLACES))
         for item in found:
             colour = NUMBERED if "@" in item[0] else MARKED_INK if single(item[0]) or (name, item[0]) in RED else WORD_INK
-            pen.text(((middle(item) - first) % 360 / span * STRIP, top + PLACES + strip.height + WRITTEN / 2), code(item[0]).strip("`"), fill=colour, font=letters, anchor="mm")
+            said = code(item[0]).strip("`") + ("?" if doubted(name, item) else "")
+            pen.text(((middle(item) - first) % 360 / span * STRIP, top + PLACES + strip.height + WRITTEN / 2), said, fill=DOUBT if doubted(name, item) else colour, font=letters, anchor="mm")
         top += PLACES + strip.height + WRITTEN
 
     return sheet
