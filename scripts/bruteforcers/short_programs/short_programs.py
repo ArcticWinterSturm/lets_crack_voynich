@@ -74,7 +74,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--text", choices=("manuscript", "plant"), default="manuscript")
     p.add_argument("--plant-program", default="q2+thread4+item", help="the plant's program")
     p.add_argument("--plant-seed", type=int, default=PLANT_SEED)
-    p.add_argument("--unsure", default="defined", help="his _ in braces (box.sources): defined, or wildcard for wave 2")
+    p.add_argument("--unsure", choices=("defined",), default="defined", help="his _ in braces (box.sources); the wildcard is wave 2, the lattice has no unit for it yet")
     p.add_argument("--ties", default="language", help="straighten.TIES: who decides where signs write one piece")
     p.add_argument("--gap", choices=st.GAPS, default="letter", help="the gap rule of the list")
     p.add_argument("--hours", type=float, default=0.5, help="jobs: core-hours on x86 a job")

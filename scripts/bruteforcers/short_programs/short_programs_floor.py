@@ -204,8 +204,7 @@ def print_readings(best: list[Row], count: int) -> None:
         program = lamac.program_named(r.program)
         book = composer.codebook(program)
         mapping = np.array(r.mapping)
-        flat = rd.read(universe, book, page)
-        got = sg.read_under(universe, book, page, mapping, latin, "language", flat)
+        got = sg.read_under(universe, book, page, mapping, latin, "language")
         if abs(got.value - r.value) > VALUE_TOLERANCE:
             raise ValueError(f"{r.program}: the value read here {got.value:.2f} is not the job's {r.value:.2f}")
         print(f"\n#{rank + 1} {r.program}: {program.describe()}")

@@ -63,3 +63,27 @@ def test_the_gap_rule_is_a_parameter_and_the_letter_rule_extends_the_strict_one(
     assert alive_strict.sum() < alive_wide.sum()
     assert not (alive_strict & ~alive_wide).any()
     assert (wide[alive_wide] >= 0).any(2).sum(1).min() >= st.MIN_LETTERS
+
+
+def test_a_job_line_goes_through_the_queue_under_its_own_name():
+    import shlex
+
+    import lamac_queue as queue
+
+    line = shlex.split("short_programs: run --first 0 --count 18 --job short_programs_w1_0000")
+    assert queue.job_name(line) == "short_programs_w1_0000"
+    assert queue.SCRIPTS[line[0]] == "bruteforcers/short_programs/short_programs.py"
+
+
+def test_the_list_merges_the_gate_program_and_keeps_the_strict_flag():
+    import json
+    from pathlib import Path
+
+    from box import job
+
+    data = json.loads(Path(job.bundle_file("short_programs_w1.json")).read_text())
+    assert data["gap"] == "letter" and data["angle_rings"] == angle_rings.fingerprint()
+    names = {p["name"]: p for p in data["programs"]}
+    assert "q2+thread4+item" in names and "q1+next2+thread4+item" not in names
+    assert names["q2+thread4+item"]["strict_settings"] == 0
+    assert sum(p["strict_settings"] > 0 for p in data["programs"]) < len(data["programs"])

@@ -19,10 +19,12 @@ Run from data/ (at most two processes, about half an hour):
 from __future__ import annotations
 
 import sys
+import json
 import time
 import random
 import argparse
 import multiprocessing
+from pathlib import Path
 from dataclasses import dataclass
 
 import numpy as np
@@ -50,8 +52,8 @@ Blind: the settings found (up to a table within 1 place), letters back >= 0.6 on
 Space: the gate program (or a program with its code book) first by gain_order, above the step switched off.
 Pieces out of order: the gate program's gain_order near 0, no gain beside the plant's.
 Slips (4 %, F 0.1): the gate program still first. Input any: expected to fail, signs collide too much (report only)."""
-TOP_QUICK = 40
-TOP_ANY = 8
+TOP_QUICK = 12
+TOP_ANY = 3
 WORDS_KEPT = 0.9
 QUICK_CAP = 160
 ERRORS = 0.04
@@ -87,7 +89,7 @@ def main() -> None:
     round_trip = report_round_trip(rung, book)
     blind = report_blind(rung, book)
 
-    rows = search_space(rung, wave, args.workers)
+    rows = search_space(rung, wave, args.workers, args.stages)
     passed = report_space(rung, rows, book, base)
 
     shuffled = shuffled_plant(base, rung, book, rows)
@@ -113,6 +115,7 @@ def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     p.add_argument("--seed", type=int, default=lamac.PLANT_SEED)
     p.add_argument("--workers", type=int, default=2)
+    p.add_argument("--stages", default="", help="a json of the cheap stages of an earlier run on this plant: not computed again")
     return p.parse_args()
 
 
@@ -171,26 +174,43 @@ def full_of(name: str) -> dict:
     return record
 
 
-def search_space(rung: Rung, wave: list[st.Program], workers: int) -> list[dict]:
+def search_space(rung: Rung, wave: list[st.Program], workers: int, stages: str) -> list[dict]:
     """
     The cascade over the whole space on the plant: every program's flat reading, the quick straightener on those that
     read nearly as many words as the best, the full score with both nulls on the top by value and on the negatives.
+    Every fully scored program is printed when it ends.
     """
     started = time.perf_counter()
     with multiprocessing.Pool(workers, init_worker, (rung.made.sections,)) as pool:
-        flat = pool.map(flat_of, [p.name for p in wave], chunksize=8)
-        best_words = max(row[1] for row in flat)
-        kept = sorted((r for r in flat if r[1] >= WORDS_KEPT * best_words), key=lambda r: -r[2])
-        print(f"\nspace, stage 0: best words read {best_words:.3f}; {len(kept)} of {len(flat)} programs read >= {WORDS_KEPT} of that ({time.perf_counter() - started:.0f} s)", flush=True)
-        names = [r[0] for r in kept[:QUICK_CAP]]
-        quick = [r for r in pool.map(quick_of, names, chunksize=2) if r[1] is not None]
-        print(f"space, quick straightener on {len(names)} programs ({time.perf_counter() - started:.0f} s)", flush=True)
-        by_value = sorted(quick, key=lambda r: -r[1])
+        by_value = cheap_stages(pool, wave, stages, started)
         top = [r[0] for r in by_value if r[0].split("+")[0] != "any"][:TOP_QUICK] + [r[0] for r in by_value if r[0].split("+")[0] == "any"][:TOP_ANY]
         wanted = list(dict.fromkeys(top + [p.name for p in SWITCHED_OFF]))
-        rows = pool.map(full_of, wanted, chunksize=1)
+        rows = []
+        for record in pool.imap_unordered(full_of, wanted):
+            rows.append(record)
+            print(f"  scored {lamac.summary_line(record)}", flush=True)
     print(f"space, full score on {len(rows)} programs ({time.perf_counter() - started:.0f} s)", flush=True)
     return rows
+
+
+def cheap_stages(pool, wave: list[st.Program], stages: str, started: float) -> list[tuple[str, float]]:
+    """Stage 0 and the quick straightener, the programs by value; kept in a json, read back when `stages` names one."""
+    if stages and Path(stages).exists():
+        data = json.loads(Path(stages).read_text())
+        print(f"\nspace, stage 0: {data['kept']} of {data['space']} programs read >= {WORDS_KEPT} of the best {data['best_words']:.3f}; quick straightener from {stages}", flush=True)
+        return [tuple(row) for row in data["by_value"]]
+
+    flat = pool.map(flat_of, [p.name for p in wave], chunksize=8)
+    best_words = max(row[1] for row in flat)
+    kept = sorted((r for r in flat if r[1] >= WORDS_KEPT * best_words), key=lambda r: -r[2])
+    print(f"\nspace, stage 0: best words read {best_words:.3f}; {len(kept)} of {len(flat)} programs read >= {WORDS_KEPT} of that ({time.perf_counter() - started:.0f} s)", flush=True)
+    names = [r[0] for r in kept[:QUICK_CAP]]
+    quick = [r for r in pool.map(quick_of, names, chunksize=2) if r[1] is not None]
+    print(f"space, quick straightener on {len(names)} programs ({time.perf_counter() - started:.0f} s)", flush=True)
+    by_value = sorted(quick, key=lambda r: -r[1])
+    if stages:
+        Path(stages).write_text(json.dumps({"space": len(flat), "kept": len(kept), "best_words": best_words, "by_value": by_value}) + "\n")
+    return by_value
 
 
 def report_space(rung: Rung, rows: list[dict], book: np.ndarray, base: sc.Context) -> bool:

@@ -100,19 +100,19 @@ def straighten(
         done = None
         seen = None
         for count in range(1, rounds + 1):
-            done = read_under(universe, book, page, mapping, latin, ties, flat)
+            done = read_under(universe, book, page, mapping, latin, ties)
             key = (done.settings, done.reading.sections)
             if key == seen:
                 break
             seen = key
             mapping = solve_warm(done.reading, mapping, round_kicks, rng, latin)
-        done = read_under(universe, book, page, mapping, latin, ties, flat)
+        done = read_under(universe, book, page, mapping, latin, ties)
         if best is None or done.value > best.value:
             best = Straightened(done, solution_of(done.reading, mapping, latin), done.value, count)
     return best
 
 
-def read_under(universe: rd.Universe, book: np.ndarray, page: rd.Page, mapping: np.ndarray, latin: models.Latin, ties: str, flat: rd.Read) -> rd.Read:
+def read_under(universe: rd.Universe, book: np.ndarray, page: rd.Page, mapping: np.ndarray, latin: models.Latin, ties: str) -> rd.Read:
     """The page under the substitution's model: every setting free; ties "order": the letters as the flat model takes them."""
     got = rd.read(universe, book, page.under(model_of(mapping, latin)))
     if ties == "language":

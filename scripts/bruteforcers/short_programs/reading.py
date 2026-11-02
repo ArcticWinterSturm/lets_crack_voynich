@@ -24,8 +24,8 @@ from __future__ import annotations
 import math
 import random
 import functools
-import dataclasses
 import itertools
+import dataclasses
 from dataclasses import dataclass
 
 import numpy as np
