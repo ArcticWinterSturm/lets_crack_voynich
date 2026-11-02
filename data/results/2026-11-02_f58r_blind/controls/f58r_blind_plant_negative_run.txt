@@ -1,0 +1,63 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: f58r_blind
+registered 2026-11-02T00:06:57Z before any measurement; rule sha256 8717f178659aedad9b25a693d19d1ceba5fd10b43e657e1440472535b45f6cd1
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.f58r_blind.search.search_program",
+ "measure sha256": "37e009c0e2b28558b90d5a755c8e8e144a8299a709dcb5051a6351ebf85a5ede",
+ "name": "f58r_blind",
+ "plant": null,
+ "rule": {
+  "changes": "After a probe of 20 settings (1 Nov): the raw gain over the null is mostly the pieces' fit (+1534 bits for the negative\n  plant's neighbour), so the measure is the language's gain over the null. After the first full plants (2 Nov, both\n  failed: the true program first by raw gain +2665 bits, its Latin below its null): the language is no longer a best\n  path under each language (a sharp model wins the slips' free letters on any text) but the log-likelihood ratio of\n  the letters read under the pooled model; stage 2 = the 2 best beaks under all 17 starts (the pooled model found the\n  beak, not the start). The plants were drawn again with a seed of their own (enhg had Latin's program).",
+  "checks": [],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "Measure: the language's gain over the null (lift, bits: log-likelihood ratio against the pooled model of the letters\n  read, paragraph minus null), z over the family by language.\nPlants (chunk of the wave around the plant's program, programs with the plant's views): plant_latin's program first by\n  its best language's lift, the language latin or a Romance one, letters back >= 0.4 at the setting found;\n  plant_enhg's program first, its language a German one (enhg, mhg, mnd, mdu), letters back >= 0.3; plant_negative\n  (step +3, not in the space): no program reads it, letters back of the best < 0.15. The raw gain of plant_negative's\n  neighbour stays large (the pieces' fit), its lift near 0.\nNull: a program with no signal has a lift near 0 under every language, the sharpest model included.\nf58r.1-15 (first wave, cheap programs): no program with z >= 3 under its best language (previous waves read nothing\n  on f66r); a candidate, if any, must read f58r.16-25 under a new setting above its own nulls.",
+  "show": [
+   "lift",
+   "gain",
+   "z",
+   "language",
+   "letters back"
+  ]
+ },
+ "script": "f58r_blind.py",
+ "script sha256": "030398ad3021638556a10f1cee93d23743d7ae1447ac33c93b1bbeb3de52136f",
+ "seed": 5801,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "cf5c3a415ceb60a647863b64b787691ea4987ae06b0a796221bf33dcc364ae77"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Measure: the language's gain over the null (lift, bits: log-likelihood ratio against the pooled model of the letters
+    read, paragraph minus null), z over the family by language.
+  Plants (chunk of the wave around the plant's program, programs with the plant's views): plant_latin's program first by
+    its best language's lift, the language latin or a Romance one, letters back >= 0.4 at the setting found;
+    plant_enhg's program first, its language a German one (enhg, mhg, mnd, mdu), letters back >= 0.3; plant_negative
+    (step +3, not in the space): no program reads it, letters back of the best < 0.15. The raw gain of plant_negative's
+    neighbour stays large (the pieces' fit), its lift near 0.
+  Null: a program with no signal has a lift near 0 under every language, the sharpest model included.
+  f58r.1-15 (first wave, cheap programs): no program with z >= 3 under its best language (previous waves read nothing
+    on f66r); a candidate, if any, must read f58r.16-25 under a new setting above its own nulls.
+changes of the tool after an earlier look (known before this run):
+  After a probe of 20 settings (1 Nov): the raw gain over the null is mostly the pieces' fit (+1534 bits for the negative
+    plant's neighbour), so the measure is the language's gain over the null. After the first full plants (2 Nov, both
+    failed: the true program first by raw gain +2665 bits, its Latin below its null): the language is no longer a best
+    path under each language (a sharp model wins the slips' free letters on any text) but the log-likelihood ratio of
+    the letters read under the pooled model; stage 2 = the 2 best beaks under all 17 starts (the pooled model found the
+    beak, not the start). The plants were drawn again with a seed of their own (enhg had Latin's program).
+f58r paragraph 1: 15 lines, 135 words, 26 of them with more than one reading; text plant_negative; 6 programs; 75 languages
+human:5970 (136 s): reset manx lift +35.0 (raw gain +1644.1); flow latin lift +11.4 (raw gain +1643.3)
+human:5972 (20 s): reset maori lift +22.5 (raw gain -142.2)
+human:5974 (42 s): reset maori lift +22.9 (raw gain -176.2); flow maori lift +27.2 (raw gain -173.9)
+human:5978 (48 s): reset castilian lift +11.3 (raw gain +2111.7); flow hungarian lift -5.6 (raw gain +1285.8)
+human:5980 (57 s): reset lombard lift -9.6 (raw gain +3385.4); flow maltese lift -9.6 (raw gain +2146.7)
+human:5982 (177 s): reset cornish lift -24.2 (raw gain +1657.4); flow italianmed lift -4.6 (raw gain +1568.3)

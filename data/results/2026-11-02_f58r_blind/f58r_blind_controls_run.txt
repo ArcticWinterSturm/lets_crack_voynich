@@ -1,0 +1,140 @@
+/home/bystrousak/.cache/voynich_worktrees/f58r_blind/data/../scripts/bruteforcers/f58r_blind/f58r_blind_floor.py:187: RuntimeWarning: All-NaN slice encountered
+  line_z = (lines - np.nanmedian(lines)) / (MAD * np.nanmedian(np.abs(lines - np.nanmedian(lines))) or np.nan)
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: f58r_blind_floor
+registered 2026-11-02T00:15:49Z before any measurement; rule sha256 b61599c6defea21bce0679dca115aabfc7b68e733f1c688331577282e90a97e3
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.gains_of",
+ "measure sha256": "6bce3a3735ff344e1f1e36ae9eb85f6c688d98b98910266227a8eb8d4fda4e19",
+ "name": "f58r_blind_floor",
+ "plant": null,
+ "rule": {
+  "changes": "After a probe of 20 settings (1 Nov): the raw gain over the null is mostly the pieces' fit (+1534 bits for the negative\n  plant's neighbour), so the measure is the language's gain over the null. After the first full plants (2 Nov, both\n  failed: the true program first by raw gain +2665 bits, its Latin below its null): the language is no longer a best\n  path under each language (a sharp model wins the slips' free letters on any text) but the log-likelihood ratio of\n  the letters read under the pooled model; stage 2 = the 2 best beaks under all 17 starts (the pooled model found the\n  beak, not the start). The plants were drawn again with a seed of their own (enhg had Latin's program).",
+  "checks": [],
+  "holds": "z >= 3.0",
+  "power": null,
+  "prediction": "Measure: the language's gain over the null (lift, bits: log-likelihood ratio against the pooled model of the letters\n  read, paragraph minus null), z over the family by language.\nPlants (chunk of the wave around the plant's program, programs with the plant's views): plant_latin's program first by\n  its best language's lift, the language latin or a Romance one, letters back >= 0.4 at the setting found;\n  plant_enhg's program first, its language a German one (enhg, mhg, mnd, mdu), letters back >= 0.3; plant_negative\n  (step +3, not in the space): no program reads it, letters back of the best < 0.15. The raw gain of plant_negative's\n  neighbour stays large (the pieces' fit), its lift near 0.\nNull: a program with no signal has a lift near 0 under every language, the sharpest model included.\nf58r.1-15 (first wave, cheap programs): no program with z >= 3 under its best language (previous waves read nothing\n  on f66r); a candidate, if any, must read f58r.16-25 under a new setting above its own nulls.",
+  "show": [
+   "lift",
+   "gain",
+   "z",
+   "language",
+   "second z"
+  ]
+ },
+ "script": "f58r_blind_floor.py",
+ "script sha256": "1e59196a6c525b2b07c779c6942a440caa757ab958c89500afe1382963540011",
+ "seed": 5801,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "cf5c3a415ceb60a647863b64b787691ea4987ae06b0a796221bf33dcc364ae77"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Measure: the language's gain over the null (lift, bits: log-likelihood ratio against the pooled model of the letters
+    read, paragraph minus null), z over the family by language.
+  Plants (chunk of the wave around the plant's program, programs with the plant's views): plant_latin's program first by
+    its best language's lift, the language latin or a Romance one, letters back >= 0.4 at the setting found;
+    plant_enhg's program first, its language a German one (enhg, mhg, mnd, mdu), letters back >= 0.3; plant_negative
+    (step +3, not in the space): no program reads it, letters back of the best < 0.15. The raw gain of plant_negative's
+    neighbour stays large (the pieces' fit), its lift near 0.
+  Null: a program with no signal has a lift near 0 under every language, the sharpest model included.
+  f58r.1-15 (first wave, cheap programs): no program with z >= 3 under its best language (previous waves read nothing
+    on f66r); a candidate, if any, must read f58r.16-25 under a new setting above its own nulls.
+changes of the tool after an earlier look (known before this run):
+  After a probe of 20 settings (1 Nov): the raw gain over the null is mostly the pieces' fit (+1534 bits for the negative
+    plant's neighbour), so the measure is the language's gain over the null. After the first full plants (2 Nov, both
+    failed: the true program first by raw gain +2665 bits, its Latin below its null): the language is no longer a best
+    path under each language (a sharp model wins the slips' free letters on any text) but the log-likelihood ratio of
+    the letters read under the pooled model; stage 2 = the 2 best beaks under all 17 starts (the pooled model found the
+    beak, not the start). The plants were drawn again with a seed of their own (enhg had Latin's program).
+
+plant_enhg: discs 12|34, input row, quarters per letter, direction -1, counter glyph, output ring1, piece whole, shape thread, step none, place16 beak, count none, unit letter, start 7 beak 3, enhg_bergrecht_johann_von_gelnhausen_ubersetzer; lengths 779 units against the paragraph's 579
+  rank program          language           lift own lang.  raw gain  letters back
+     1 human:121200     maori             +34.6     -32.7   +2972.4  0.00 <- plant
+     2 human:121186     hawaiian          +32.4      -7.7    -301.8  0.00
+     3 human:121188     oldnorse           +5.3      -8.9   +3154.3  0.01
+     4 human:121212     gothic             +4.5      +0.8   +3267.0  0.01
+     5 human:121248     gothic             +4.5      +0.8   +3267.0  0.01
+     6 human:121184     telugu             +0.4      -7.0    -222.4  0.00
+  check: rank 1 of 6, language maori, letters back 0.00 (>= 0.3): FAIL
+
+plant_latin: discs 12|34, input row, quarters none, direction 1, counter same, output ring1, piece whole, shape beak, step +17 word, place16 beak, count e state, unit letter, start 14 beak 34, latin_bacon_secretum_secretorum; lengths 943 units against the paragraph's 579
+  rank program          language           lift own lang.  raw gain  letters back
+     1 human:4636       nahuatl            -0.6      -2.4     -33.9  0.00
+     2 human:4638       nahuatl            -0.6      -2.4     -33.9  0.00
+     3 human:4640       manx               -0.7     -16.6   +2766.2  0.00 <- plant
+     4 human:4634       occitan            -0.9      -1.5     -21.1  0.00
+     5 human:4658       croatian           -1.0      -1.5     -21.1  0.00
+     6 human:4642       cornish            -2.3     -12.2   +2304.9  0.03
+  check: rank 3 of 6, language manx, letters back 0.00 (>= 0.4): FAIL
+
+plant_negative: discs 12|34, input row, quarters none, direction 1, counter same, output ring1, piece after, shape thread, step +1 letter, place16 copy, count i state, unit letter | step +1 letter written as +3, start 3 beak 49, latin_bacon_secretum_secretorum; lengths 785 units against the paragraph's 579
+  rank program          language           lift own lang.  raw gain  letters back
+     1 human:5970       manx              +35.0     -16.1   +1644.1  0.03
+     2 human:5974       maori             +22.9      -2.6    -176.2  0.00
+     3 human:5972       maori             +22.5      -1.5    -142.2  0.00
+     4 human:5978       castilian         +11.3      -4.9   +2111.7  0.16 <- plant
+     5 human:5980       lombard            -9.6     -47.4   +3385.4  0.24
+     6 human:5982       cornish           -24.2     -63.5   +1657.4  0.03
+  check: the best program reads back 0.03 < 0.15: pass
+
+manuscript: 1 files, 3 programs, registrations 499417693ddc
+
+human / flow: 1 programs
+  best language of the programs (count): tibetan 1
+  under 5 programs: no band, no z (lift only)
+  language band (median lift, MAD) of the 5 most chosen: tibetan +3.8 / 0.0; albanian +1.8 / 0.0; aragonese -0.2 / 0.0; aljamiado -1.2 / 0.0; berber +1.2 / 0.0
+  program          language           lift      z  raw gain  z line  what
+  human:2778       tibetan            +3.8    nan      -5.8     nan  discs 12|34, input row, quarters none, direction 1, counter same, output ring3, piece after, shape ruler, step none, place16 copy, count i ring, unit letter
+
+human / reset: 3 programs
+  best language of the programs (count): oldnorse 1, tagalog 1, tibetan 1
+  under 5 programs: no band, no z (lift only)
+  language band (median lift, MAD) of the 5 most chosen: oldnorse +3.3 / 2.2; tagalog -0.5 / 122.1; tibetan +3.7 / 30.8; albanian -27.9 / 5.1; berber +1.7 / 7.3
+  program          language           lift      z  raw gain  z line  what
+  human:38412      tagalog           +85.1    nan    +409.7    0.00  discs 12|34, input row, quarters none, direction -1, counter same, output ring1, piece after, shape ruler, step none, place16 copy, count none, unit letter
+  human:6336       oldnorse          +10.0    nan    +409.8    0.67  discs 12|34, input row, quarters none, direction 1, counter same, output ring1, piece after, shape ruler, step none, place16 copy, count none, unit letter
+  human:2778       tibetan            +3.7    nan      -6.1  -69.63  discs 12|34, input row, quarters none, direction 1, counter same, output ring3, piece after, shape ruler, step none, place16 copy, count i ring, unit letter
+
+human:38412 reset (discs 12|34, input row, quarters none, direction -1, counter same, output ring1, piece after, shape ruler, step none, place16 copy, count none, unit letter), start 15 beak 55, tagalog: lift +85.1, z nan of 3
+  f58r.1   k.o.r eeol.fy dee.o.feey o.to.r.al.eey eeofeeol ees.ol.y otaly dal ~m
+           cha   la      nin        icuin         i        nia      r     g   ~ 
+  f58r.2   dee.r.o.dal o.r eeky ol.eeear eear tal y.tal y.tar ol.eeokal
+           nach        ia  n    li       i    n   an    di    in       
+  f58r.3   ykeee.o.d dal.al.d.am y.tam eeoty oteey otaly dee.oty s
+           ndi       giin        an    o     u     r     no      s
+  f58r.4   dee.r.o.r dee.ol.ar aiin ~deealom dee.aly d.al.eey ~oteom dal ~deeolala?m
+           nacu      nii       a    ~        nt      hin      ~      g   ~          
+  f58r.5   qo.r dee.ais.am o.tas o.tar eear ar al eear ar ar.y y.tal.ar eeam
+           ha   nen        de    ch    i    i  n  i    i  ia   ani      n   
+  f58r.6   to.ree.ey o.taiin eeary oteory o.tal dal.eeor y.keey eeol.tam
+           ina       cu      n     a      in    gn       an     in      
+  f58r.7   saiin eeo.lk.eey dal ~deeom dee.ol.teol y.tal.o.dy otey eeeoly o teey
+           a     icu        g   ~      nii         ando       a    n      i a   
+  f58r.8   tol.eeeey.al ol.eeam dal.o.r eey o.teode.ey yteoeey otey.kal.dy al.am
+           lon          in      gia     n   ina        a       ant         in   
+  f58r.9   dee.ol.aiin eeeey y.teo.d.aiin qo.ar aiin ar.ar.y deeeey d.aiin ~e al.am
+           nia         o     scha         ch    a    iia     o      la     ~  in   
+  f58r.10  tal ar am dee.ar eeepeeey o.tar al.dy o.tal.eeeam qo.k.aiin ~ote s.y
+           n   i  n  ni     o        ch    it    hin         icu       ~    de 
+  f58r.11  qo.eepod.y qokal.am eeairal qo.etaiin o.tal.al dal.o.r o.rar
+           ina        in       g       ia        ini      gia     di   
+  f58r.12  dee.o.ar ar eeol.dal o.tal.eeal dal eeol.dy okal.y.s airal.dy dee.ar
+           ndi      i  ig       ing        h   it      nde      nt       ni    
+  f58r.13  y.tar deeee.ar eeeol.dy y.k.eol eeeal eeeod.y eeal eeaiin ol ol.y
+           si    ni       lo       aci     f     na      f    a      i  la  
+  f58r.14  dee.ar.am ~okair eeek.aiin ytee.aly d.al.eeal y.kal okal.al ol.y eeal
+           nin       ~      cu        nt       ing       an    in      ia   f   
+  f58r.15  daiir dee.al ~qopaim eeo.laly dy seeedy
+           a     ni     ~       is       t  t     
+
+verdict: control failed (a plant check failed; the manuscript's numbers say nothing)

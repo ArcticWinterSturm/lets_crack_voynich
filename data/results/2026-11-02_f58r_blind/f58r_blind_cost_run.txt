@@ -1,0 +1,26 @@
+family    cost  programs      settings  core-hours
+human        0         4          4624           0
+human        1        98        113288           3
+human        2       890       1028840          26
+human        3      4034       4973112         129
+human        4     10480      18156136         470
+human        5     16586      58209224        1489
+human        6     16162     138269160        3433
+human        7      9482     201338208        4715
+human        8      3300     157169760        3297
+human        9       696      54711168         912
+human       10        80       6288640          84
+wave1        0         4          4624           0
+wave1        1        54         62424           1
+wave1        2       214        247384           6
+wave1        3       330        381480           8
+wave1        4       214        247384           4
+wave1        5        48         55488           1
+program0     0         3         30481           0
+program0     1        18        176868           1
+program0     2        42        396644           2
+program0     3        48        433534           2
+program0     4        27        232203           1
+program0     5         6         48926           0
+whole space: 14581 core-hours = 6.1 days of 100 cores
+wave 1 (cost <= 4, discs 12|34 or 1|2|34, unit letter (human); every wave1 and program0 program of cost <= 3): 13409 programs, 431 core-hours = 4.3 h of 100 cores

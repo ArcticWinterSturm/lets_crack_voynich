@@ -1,0 +1,29 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+
+plant_latin: discs 12|34, input row, quarters none, direction 1, counter same, output ring1, piece whole, shape beak, step +17 word, place16 beak, count e state, unit letter, start 14 beak 34; 193 plain letters in 135 words
+  (a) the plain itself: latin +3.0 bits against the pooled model over 193 letters, rank 1 of 75; best latin +3.0
+  (b) with the scribe  read under pooled  : letters back 0.378, 40 slips, 145 letters; latin -45.2 bits, rank 28
+  (b) with the scribe  read under latin   : letters back 0.295, 40 slips, 145 letters; latin +17.4 bits, rank 1
+  (b) without a scribe read under pooled  : letters back 0.642, 0 slips, 193 letters; latin -80.3 bits, rank 34
+  (b) without a scribe read under latin   : letters back 0.560, 0 slips, 193 letters; latin +23.5 bits, rank 1
+  (c) bits a letter above flat at the best pooled setting (paragraph / null, letters):
+      human:4634     +nan (0) / +0.777 (2), raw gain -21
+      human:4636     +nan (0) / +1.145 (5), raw gain -34
+      human:4638     +nan (0) / +1.145 (5), raw gain -34
+      human:4640     +0.695 (145) / +0.697 (44), raw gain +2766  <- plant
+      human:4642     +0.568 (145) / +0.643 (54), raw gain +2305
+      human:4658     +nan (0) / +0.777 (2), raw gain -21
+
+plant_enhg: discs 12|34, input row, quarters per letter, direction -1, counter glyph, output ring1, piece whole, shape thread, step none, place16 beak, count none, unit letter, start 7 beak 3; 161 plain letters in 135 words
+  (a) the plain itself: enhg +61.6 bits against the pooled model over 161 letters, rank 2 of 75; best mhg +65.5
+  (b) with the scribe  read under pooled  : letters back 0.590, 11 slips, 150 letters; enhg -16.5 bits, rank 2
+  (b) with the scribe  read under enhg    : letters back 0.658, 11 slips, 149 letters; enhg +42.2 bits, rank 1
+  (b) without a scribe read under pooled  : letters back 0.696, 0 slips, 160 letters; enhg -20.5 bits, rank 4
+  (b) without a scribe read under enhg    : letters back 0.758, 0 slips, 160 letters; enhg +45.8 bits, rank 1
+  (c) bits a letter above flat at the best pooled setting (paragraph / null, letters):
+      human:121184   +nan (0) / +0.604 (24), raw gain -222
+      human:121186   +nan (0) / +0.609 (33), raw gain -302
+      human:121188   +0.601 (149) / +0.501 (102), raw gain +3154
+      human:121200   +0.598 (159) / +0.552 (184), raw gain +2972  <- plant
+      human:121212   +0.608 (149) / +0.640 (92), raw gain +3267
+      human:121248   +0.608 (149) / +0.640 (92), raw gain +3267

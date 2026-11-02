@@ -1,0 +1,58 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: f58r_blind
+registered 2026-11-01T23:05:35Z before any measurement; rule sha256 3a068f4c06f2f3eefd22949f4a89286805122b9395c5a379a6bb490e4b76eaa9
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.f58r_blind.search.search_program",
+ "measure sha256": "37e009c0e2b28558b90d5a755c8e8e144a8299a709dcb5051a6351ebf85a5ede",
+ "name": "f58r_blind",
+ "plant": null,
+ "rule": {
+  "changes": "after a probe of 20 settings (1 Nov): the measure is the lift (search.lift), not the raw gain; distinct settings in the second stage",
+  "checks": [],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "Measure: the language's gain over the null (lift, bits), z over the family by language.\nPlants (chunk of the wave around the plant's program, programs with the plant's views): plant_latin's program first by\n  its best language's lift, the language latin or a Romance one, letters back >= 0.4 at the setting found;\n  plant_enhg's program first, its language a German one (enhg, mhg, mnd, mdu), letters back >= 0.3; plant_negative\n  (step +3, not in the space): no program reads it, letters back of the best < 0.15. The raw gain of plant_negative's\n  neighbour stays large (the pieces' fit), its lift near 0.\nNull: a program with no signal has a lift near 0 under every language, the loosest model (vietnamese wins the raw\n  score on the nulls of the probe) included.\nf58r.1-15 (first wave, cheap programs): no program with z >= 3 under its best language (previous waves read nothing\n  on f66r); a candidate, if any, must read f58r.16-25 under a new setting above its own nulls.",
+  "show": [
+   "lift",
+   "gain",
+   "z",
+   "language",
+   "letters back"
+  ]
+ },
+ "script": "f58r_blind.py",
+ "script sha256": "d7a3badfc03544e1a981f4bd3b4a3591b53f75e0341b7591f5c8b314443b5714",
+ "seed": 5801,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "cf5c3a415ceb60a647863b64b787691ea4987ae06b0a796221bf33dcc364ae77"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Measure: the language's gain over the null (lift, bits), z over the family by language.
+  Plants (chunk of the wave around the plant's program, programs with the plant's views): plant_latin's program first by
+    its best language's lift, the language latin or a Romance one, letters back >= 0.4 at the setting found;
+    plant_enhg's program first, its language a German one (enhg, mhg, mnd, mdu), letters back >= 0.3; plant_negative
+    (step +3, not in the space): no program reads it, letters back of the best < 0.15. The raw gain of plant_negative's
+    neighbour stays large (the pieces' fit), its lift near 0.
+  Null: a program with no signal has a lift near 0 under every language, the loosest model (vietnamese wins the raw
+    score on the nulls of the probe) included.
+  f58r.1-15 (first wave, cheap programs): no program with z >= 3 under its best language (previous waves read nothing
+    on f66r); a candidate, if any, must read f58r.16-25 under a new setting above its own nulls.
+changes of the tool after an earlier look (known before this run):
+  after a probe of 20 settings (1 Nov): the measure is the lift (search.lift), not the raw gain; distinct settings in the second stage
+f58r paragraph 1: 15 lines, 135 words, 26 of them with more than one reading; text plant_latin; 6 programs; 75 languages
+human:4634 (53 s): reset vietnamese lift +9.8 (gain -11.3); flow vietnamese lift +9.8 (gain -11.3)
+human:4636 (49 s): reset vietnamese lift +18.4 (gain -15.5); flow telugu lift +21.5 (gain -14.5)
+human:4638 (146 s): reset vietnamese lift +18.4 (gain -15.5); flow telugu lift +21.5 (gain -14.5)
+human:4640 (56 s): reset croatian lift -100.7 (gain +2665.5); flow croatian lift -100.6 (gain +2276.1)
+human:4642 (63 s): reset croatian lift -77.9 (gain +2227.0); flow croatian lift -93.9 (gain +2001.8)
+human:4658 (50 s): reset telugu lift +10.0 (gain -11.2); flow vietnamese lift +22.6 (gain -7.3)
