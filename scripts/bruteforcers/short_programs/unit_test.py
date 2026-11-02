@@ -41,7 +41,7 @@ from bruteforcers.short_programs import scoring as sc
 from bruteforcers.short_programs import straighten as sg
 
 GATE_PROGRAM = "q1+next2+thread4+item"
-OTHER_PROGRAMS = ("q1+find4+item", "q3+below+sign")
+OTHER_PROGRAMS = ("q2+find4+item", "q3+below+sign")
 STRICT_PROGRAM = "q1+below+bench2+item"
 FAVOURABLE_SEEDS = (1, 2, 3, 4, 5)
 VALID_SEEDS = tuple(range(11, 21))

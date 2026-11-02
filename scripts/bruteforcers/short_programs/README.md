@@ -40,7 +40,11 @@ RemoteFox 2. 11.: „pokud nefunguje tahle jednoduchá záměna jako unittest, t
 3. Podmínění krok po kroku (přečíslovat přes zapisovatelné) naopak osvobodí falešný klíč od placení za častá písmena v mezeře: rezerva pravdy spadla ze stovek bitů na ~35. Proto nepodmíněný součet plus člen se stropem `GAP_SHARE`.
 4. `pairs` falešné klíče přebíjejí pravý, `triples` o desítky bitů, Viterbi taky (přeučí remízy): rozhoduje `exact`, součet přes všechny cesty.
 
-**Mez.** Kolo samo: u 48 ze 132 živých nastavení programu brány je 4 nebo 5 různých kusů. Kde je takových nastavení víc, nese text málo. Číslo mezi hledáním a informací je sloupec `near` a verdikt `limit` (nalezený klíč má vyšší `exact` než klíč vedle pravdy, a čte méně).
+5. Jeden běh občas uvízne na špatných nastaveních (0,48 proti 0,99 na témž plantu). `exact` to pozná: běží dva nezávislé pokusy, vyhrává vyšší.
+
+**Výsledek** (`unit_test_run.txt`, před opravou `unit_test_run_before_repair.txt`, 3 starty na plant, stabilní = nejhorší start ≥ 0,9): stabilních 15 z 22 plantů, před opravou 2 z 22. Příznivé 5 z 5, přísné 2 z 2, jiné programy 3 z 3, platné programu brány 5 z 10.
+
+**Mez.** Kolo samo: u 48 ze 132 živých nastavení programu brány je 4 nebo 5 různých kusů. Co neprošlo: `near` < 0,9 (`ceiling`: i klíč vedle pravdy čte 0,78; s chybami písaře pravý klíč 0,76 až 0,78, protože slova s cizími kusy se nepřečtou), `limit` (nalezený klíč má vyšší `exact` než klíč vedle pravdy a čte méně: losy s 4 až 7 kusy, 0,74 až 0,89 proti 0,91 až 0,93) a `search` (nalezený klíč je pod ním: dva losy s kusy [5, 5, 8] a [5, 6, 9]: 0,27 až 0,91, start tam dál rozhoduje). Jeden los programu `q2+find4+item` nemá platnou trojici nastavení.
 
 ## Filtr
 
@@ -75,8 +79,8 @@ Začínají, kde se opakuje řada: místa 1, 18, 35, 52 (`box.sources.wheel`; ú
 | složení kódové knihy | 1,6 ms |
 | stupeň 0, plochý model, volné nastavení | ~0,6 s; `any` ~1,2 s |
 | filtr (ploché čtení) | ~0,7 s |
-| rovnák na jedné stránce | ~33 s na plantu, 13 až 24 s na f58r; `any` ~6 s (bez `exact`) |
-| program, který projde filtrem (text + 3 nuly, 4 programy) | 53 a 98 s; `any` 19 s |
+| rovnák na jedné stránce (2 pokusy) | ~68 s na plantu, nejvýš 90 s; `any` ~6 s na pokus (bez `exact`) |
+| program, který projde filtrem (text + 3 nuly, odhad 2× změřený jeden pokus, 2 programy) | ~110 a ~200 s; `any` ~40 s |
 | špička paměti | 127 MB (sestavení seznamu 530 MB) |
 
 ## Meze

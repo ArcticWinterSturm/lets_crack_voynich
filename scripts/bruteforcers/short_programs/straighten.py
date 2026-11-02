@@ -18,6 +18,8 @@ Stages   1  per paragraph in turn, per its leading tables: a key from that parag
          2  under the best two sets of settings: restarts over the whole text from the places' frequencies, stopped when
             the same optimum comes twice: more starts.
          3  annealing K chains on exact() in rounds, the settings chosen again by exact() after each.
+         All of it in ATTEMPTS independent runs, the best by exact(): a run that settled on false settings (the worst
+         start of a plant, 0.48 against 0.99) loses on exact() to the one that did not.
          The Viterbi reading under the key and settings comes last, with its path's bits (`value`, the same measure as
          before, what the gains of scoring.py subtract); `fit` is what the search chose by.
 ties     "language": the reading under the key's Latin; "order" keeps the flat reading of the letters (Ot. 7's first
@@ -52,7 +54,8 @@ STEPS = 1200
 HOT = 25.0
 COLD = 1.5
 ROUNDS = 3
-QUICK = {"restarts": 3, "whole": 2, "chains": 8, "steps": 300}
+ATTEMPTS = 2
+QUICK = {"restarts": 3, "whole": 2, "chains": 8, "steps": 300, "attempts": 1}
 SEED = 5803
 TIES = ("language", "order")
 
@@ -66,6 +69,7 @@ def straighten(
     whole: int = WHOLE,
     chains: int = CHAINS,
     steps: int = STEPS,
+    attempts: int = ATTEMPTS,
     ties: str = "language",
 ) -> Straightened | None:
     """
@@ -85,12 +89,16 @@ def straighten(
     objective = pc.Objective(latin)
     score = objective.triples if tables.trigrams else objective.pairs
     rng = streams.np_rng(SEED, "straighten", seed)
-
-    found = settings_from_paragraphs(tables, objective, score, restarts, latin, rng)
-    found += keys_over_the_whole_text(tables, objective, score, found, whole, latin, rng)
-    fit, key, chosen = max(found, key=lambda row: row[0])
-    if tables.trigrams:
-        fit, key, chosen = anneal_over_settings(tables, objective, found, chains, steps, latin, rng)
+    best = None
+    for _ in range(attempts):
+        found = settings_from_paragraphs(tables, objective, score, restarts, latin, rng)
+        found += keys_over_the_whole_text(tables, objective, score, found, whole, latin, rng)
+        got = max(found, key=lambda row: row[0])
+        if tables.trigrams:
+            got = anneal_over_settings(tables, objective, found, chains, steps, latin, rng)
+        if best is None or got[0] > best[0]:
+            best = got
+    fit, key, chosen = best
     done = tables.read(key, chosen, latin, ties)
     return Straightened(done, solution_of(done.reading, key, latin), done.value, fit)
 

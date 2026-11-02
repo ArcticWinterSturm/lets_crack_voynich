@@ -60,7 +60,7 @@ RULE = control.Rule(
     show=("gain_order", "gain_words", "gain_c_dealt", "gain_c_atoms", "z"),
     prediction=PREDICTION,
 )
-SECONDS_X86 = {"quarter": 40.0, "any": 25.0}
+SECONDS_X86 = {"quarter": 50.0, "any": 25.0}
 JOB_NAMES = {"quarter": "w1", "any": "w1any"}
 PLANT_SEED = 1
 

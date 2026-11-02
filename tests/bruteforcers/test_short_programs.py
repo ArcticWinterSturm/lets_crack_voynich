@@ -218,7 +218,7 @@ def test_the_blind_straightener_returns_the_text_up_to_duplicates(ctx, plain):
     settings, permutation = pl.favourable_draw(book, plain, 1)
     made = pl.write(ctx.universe, book, settings, pl.lengths_of(ctx.sections), plain, 1, permutation=permutation)
     plant = ctx.with_page(made.sections)
-    got = sg.straighten(plant.universe, book, plant.page, 1, restarts=3, whole=1, chains=8, steps=500)
+    got = sg.straighten(plant.universe, book, plant.page, 1, restarts=3, whole=1, chains=8, steps=500, attempts=1)
     assert pl.up_to_duplicates(got.solution.mapping, got.read, made, book)["up_to_duplicates"] >= ut.STABLE
     assert all(pl.table_distance(book, a, b) == 0 for a, b in zip(got.settings, settings))
 
