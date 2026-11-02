@@ -14,7 +14,9 @@ Co se ukázalo a mění návrh:
 - Zisk po písmenu proti nule z atomů nestačí (špatný program +0,79). Hlavní míra `gain_order` = bity cesty přes stránku proti **týmž kusům rozdaným mezi přečtená slova**.
 - Plant musí mít různá natočení (`table_distance`); tři zobáčky na totéž natočení jsou jedna záměna a brána by prošla i s vypnutým krokem.
 
-Zbývá: výsledek brány, `run` na stránce přes job cestu, job soubor, README výsledku, hlášení.
+- Nula `words` (přečtená slova rozdaná celá): zisk nad kusy je na f58r vnitřní řád slov (`q1+below+sign` +548 nad kusy, +2 nad slovy). Kandidát potřebuje obojí.
+
+Brána prošla (`data/results/2026-11-02_short_programs/`). Job soubory `data/short_programs_w1_jobs.txt` (45 řádků, jeden kvadrant) a `data/short_programs_w1any_jobs.txt` (56, `any`, bez prokázané síly). Nic nezařazeno, nic nepushnuto. Zbývá: rozhodnutí o zařazení, deploy, ověřovací `try`, vlna, floor.
 
 ## Hotové a otestované
 

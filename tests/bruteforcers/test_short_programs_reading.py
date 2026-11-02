@@ -7,6 +7,7 @@ from vm2 import lattices
 from bruteforcers.short_programs import plant as pl
 from bruteforcers.short_programs import steps as st
 from bruteforcers.short_programs import reading as rd
+from bruteforcers.short_programs import straighten as sg
 from bruteforcers.short_programs import short_programs_floor as floor
 
 GATE = st.Program("q1", ("next2", "thread4"), "item")
@@ -128,3 +129,33 @@ def test_the_words_null_keeps_the_read_words_whole(universe, composer, sections,
         found = sorted(tuple(unit[0][0][0] for unit in chains[0]) for chains, w in zip(out, read_words) if w is not None)
         assert wanted == found
         assert all(chains is original for chains, original, w in zip(out, words, read_words) if w is None)
+
+
+def test_the_round_trip_on_a_clean_book_finds_settings_and_letters(universe, sections):
+    """A book without gaps or collisions, other tables per setting: everything comes back, the settings blind."""
+    rng = np.random.default_rng(0)
+    singles = [k for k, p in enumerate(universe.pieces) if len(p) == 1 and not p[0].startswith("[")][:20]
+    book = np.stack([rng.permutation(singles)[:17] for _ in range(30)])[:, :, None]
+    settings = [3, 17, 29]
+    made = pl.write(universe, book, settings, pl.lengths_of(sections), pl.latin_letters(4000), 1)
+    got = sg.straighten(universe, book, rd.page_of(universe, made.sections), 1, **sg.QUICK)
+    assert got.settings == settings
+    assert pl.letters_back(got.solution, got.read, made) > 0.95
+
+
+@pytest.mark.integration
+def test_the_gate_program_comes_back_and_its_step_switched_off_does_not(universe, composer, sections):
+    plain = pl.latin_letters(8000)
+    book = composer.codebook(GATE)
+    settings, permutation = pl.favourable_draw(book, plain, 1)
+    assert min(pl.table_distance(book, a, b) for a, b in ((settings[0], settings[1]), (settings[0], settings[2]), (settings[1], settings[2]))) >= pl.MIN_TABLE_DISTANCE
+    made = pl.write(universe, book, settings, pl.lengths_of(sections), plain, 1, permutation=permutation)
+    assert made.left_out > 0
+    page = rd.page_of(universe, made.sections)
+    flat = [rd.read(universe, book[t : t + 1], page).reading.sections[p] for p, t in enumerate(settings)]
+    assert pl.round_trip(rd.Read(rd.decrypt.Reading(flat), settings, [], []), made, book)["up_to_homophones"] == 1.0
+    true = sg.straighten(universe, book, page, 1)
+    off = sg.straighten(universe, composer.codebook(st.Program("q1", ("thread4",), "item")), page, 1)
+    assert pl.letters_back(true.solution, true.read, made) >= 0.6
+    assert pl.letters_back(off.solution, off.read, made) < 0.3
+    assert true.value > off.value + 200
