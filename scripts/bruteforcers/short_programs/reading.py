@@ -141,14 +141,18 @@ def page_of(universe: Universe, sections: list[list[list[lattices.Chain]]], slip
     for section in sections:
         first.append(len(seg))
         seg += [1] + [0] * (len(section) - 1)
-    text = core.Text(np.zeros(len(flat), dtype=np.int32), np.array(seg, dtype=np.uint8), np.zeros((1, 0), dtype=np.int32))
+    text = core.Text(
+        np.zeros(len(flat), dtype=np.int32), np.array(seg, dtype=np.uint8), np.zeros((1, 0), dtype=np.int32)
+    )
     return Page(sections, built, text, first)
 
 
 def manuscript_sections(page: str = PAGE, unsure: str = "defined") -> list[list[list[lattices.Chain]]]:
     """Per paragraph its words (lines run together) as chains of the wheel's units (bench units too)."""
     text = sources.page(page, unsure=unsure)[0]
-    return [[lattices.chains_of(w, bench_units=True) for line in paragraph for w in line] for paragraph in text.paragraphs]
+    return [
+        [lattices.chains_of(w, bench_units=True) for line in paragraph for w in line] for paragraph in text.paragraphs
+    ]
 
 
 def manuscript_words(page: str = PAGE, unsure: str = "defined") -> list[list[sources.Word]]:
@@ -189,7 +193,9 @@ def dealt_words(section: list[list[lattices.Chain]], rng: random.Random) -> list
     raise ValueError(f"no deal of {len(pool)} atoms fits {core.MAXNODE} nodes a word in {DEAL_TRIES} tries")
 
 
-def dealt_pieces(sections: list[list[list[lattices.Chain]]], pieces: list[list[list[tuple[str, ...]] | None]], rng: random.Random) -> list[list[list[lattices.Chain]]]:
+def dealt_pieces(
+    sections: list[list[list[lattices.Chain]]], pieces: list[list[list[tuple[str, ...]] | None]], rng: random.Random
+) -> list[list[list[lattices.Chain]]]:
     """The null dealt_pieces of the module: per paragraph the pieces read, a word keeps how many it has."""
     out = []
     for words, read_words in zip(sections, pieces):
@@ -207,14 +213,21 @@ def dealt_pieces(sections: list[list[list[lattices.Chain]]], pieces: list[list[l
     return out
 
 
-def dealt_read_words(sections: list[list[list[lattices.Chain]]], pieces: list[list[list[tuple[str, ...]] | None]], rng: random.Random) -> list[list[list[lattices.Chain]]]:
+def dealt_read_words(
+    sections: list[list[list[lattices.Chain]]], pieces: list[list[list[tuple[str, ...]] | None]], rng: random.Random
+) -> list[list[list[lattices.Chain]]]:
     """The null dealt_read_words of the module, per paragraph."""
     out = []
     for words, read_words in zip(sections, pieces):
         pool = [word for word in read_words if word is not None]
         rng.shuffle(pool)
         dealt = iter(pool)
-        out.append([chains if word is None else [lattices.chain_of_units(tuple(x for piece in next(dealt) for x in piece))] for chains, word in zip(words, read_words)])
+        out.append(
+            [
+                chains if word is None else [lattices.chain_of_units(tuple(x for piece in next(dealt) for x in piece))]
+                for chains, word in zip(words, read_words)
+            ]
+        )
     return out
 
 

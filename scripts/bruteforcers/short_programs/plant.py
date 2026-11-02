@@ -286,7 +286,12 @@ def round_trip(read: rd.Read, made: Plant, book: np.ndarray) -> dict:
         exact += matched(got, true)
         same += matched([int(label[x]) for x in got], [int(label[x]) for x in true])
         total += len(true)
-    return {"letters": total, "exact": exact / max(1, total), "up_to_homophones": same / max(1, total), "words_read": read.words_read}
+    return {
+        "letters": total,
+        "exact": exact / max(1, total),
+        "up_to_homophones": same / max(1, total),
+        "words_read": read.words_read,
+    }
 
 
 def up_to_duplicates(key: np.ndarray, read: rd.Read, made: Plant, book: np.ndarray) -> dict:

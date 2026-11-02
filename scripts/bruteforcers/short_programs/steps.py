@@ -154,7 +154,11 @@ class Program:
             "find4": "najdi znak na 4",
             "bench2": "když mezera: znak řady do lavice",
         }
-        start = "znak písmena na 2, kvadrant volí písař" if self.input == "any" else f"znak písmena na 2, kvadrant {self.input[1]}"
+        start = (
+            "znak písmena na 2, kvadrant volí písař"
+            if self.input == "any"
+            else f"znak písmena na 2, kvadrant {self.input[1]}"
+        )
         end = {"item": "opiš položku", "sign": "opiš znak pod nití", "run": "opiš běh značek"}[self.output]
         return " → ".join([start] + [words[s] for s in self.steps] + [end])
 
@@ -197,7 +201,10 @@ class Wheel:
         self.row = list(self.rings[ROW_RING].texts[:QUARTER])
         self.universe: dict[tuple[str, ...], int] = {}
         scale = angle_rings.CELLS / 360
-        turn = np.array([[round(s.rotation.relative(k, 1) * scale) if k else 0 for k in range(5)] for s in self.settings], dtype=np.int64)
+        turn = np.array(
+            [[round(s.rotation.relative(k, 1) * scale) if k else 0 for k in range(5)] for s in self.settings],
+            dtype=np.int64,
+        )
         self.shift = turn[:, :, None] - turn[:, None, :]
         self.item_id = {k: np.array([self.piece(signs) for signs in r.signs]) for k, r in self.rings.items()}
         width = max(len(signs) for r in self.rings.values() for signs in r.signs)
@@ -218,7 +225,9 @@ class Wheel:
         self.bench_id = {x: self.piece((f"[{x}]",)) for x in GALLOWS}
         self.row_cells = np.array([self.rings[ROW_RING].middles[p][0] for p in range(PLACES)], dtype=np.int64)
         self.occurrences = {k: self.sign_places(k) for k in (1, 3, 4)}
-        self.item_middle = {k: np.array([m[len(m) // 2] for m in r.middles], dtype=np.int64) for k, r in self.rings.items()}
+        self.item_middle = {
+            k: np.array([m[len(m) // 2] for m in r.middles], dtype=np.int64) for k, r in self.rings.items()
+        }
 
     def piece(self, letters: tuple[str, ...]) -> int:
         return self.universe.setdefault(tuple(letters), len(self.universe))
@@ -228,7 +237,9 @@ class Wheel:
         r = self.rings[ring]
         out = []
         for letter in self.row:
-            found = [(p, i, r.middles[p][i]) for p, signs in enumerate(r.signs) for i, s in enumerate(signs) if s == letter]
+            found = [
+                (p, i, r.middles[p][i]) for p, signs in enumerate(r.signs) for i, s in enumerate(signs) if s == letter
+            ]
             out.append(tuple(np.array([f[j] for f in found], dtype=np.int64) for j in range(3)))
         return out
 
@@ -256,7 +267,16 @@ def start(wheel: Wheel, inp: str) -> Position:
     s, letter, q = (x.reshape(-1) for x in (s, letter, q))
     place = letter + QUARTER * q
     n = len(s)
-    return Position(s, letter, np.full(n, ROW_RING), wheel.row_cells[place], place, np.zeros(n, np.int64), np.full(n, -1), np.ones(n, dtype=bool))
+    return Position(
+        s,
+        letter,
+        np.full(n, ROW_RING),
+        wheel.row_cells[place],
+        place,
+        np.zeros(n, np.int64),
+        np.full(n, -1),
+        np.ones(n, dtype=bool),
+    )
 
 
 def apply(wheel: Wheel, pos: Position, step: str) -> Position:

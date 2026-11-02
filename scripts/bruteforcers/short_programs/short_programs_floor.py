@@ -117,7 +117,9 @@ def main() -> None:
     box = lamac.control_box()
     print(box.header(sources.banner(sources.page(rd.PAGE))), flush=True)
     table, names = read_checkpoints(args.checkpoints, box.sha)
-    print(f"programs: {len(table.rows)} straightened, {table.unread} read under {sc.MIN_LETTERS_READ} letters", flush=True)
+    print(
+        f"programs: {len(table.rows)} straightened, {table.unread} read under {sc.MIN_LETTERS_READ} letters", flush=True
+    )
     if not table.rows:
         print("verdict: undecided (no checkpoints of this registration)")
         return
@@ -169,8 +171,14 @@ def judge(rows: list[Row]) -> None:
         gains = np.array([r.gain_order for r in members], dtype=float)
         lifts = np.stack([r.language for r in members]).astype(float)
         z = band_z(gains) if len(members) >= MIN_FAMILY else np.full(len(members), np.nan)
-        z_words = band_z(np.array([r.gain_words for r in members], dtype=float)) if len(members) >= MIN_FAMILY else np.full(len(members), np.nan)
-        language_z = np.apply_along_axis(band_z, 0, lifts) if len(members) >= MIN_FAMILY else np.full(lifts.shape, np.nan)
+        z_words = (
+            band_z(np.array([r.gain_words for r in members], dtype=float))
+            if len(members) >= MIN_FAMILY
+            else np.full(len(members), np.nan)
+        )
+        language_z = (
+            np.apply_along_axis(band_z, 0, lifts) if len(members) >= MIN_FAMILY else np.full(lifts.shape, np.nan)
+        )
         for k, r in enumerate(members):
             r.z = float(z[k])
             r.z_words = float(z_words[k])
@@ -187,7 +195,16 @@ def band_z(values: np.ndarray) -> np.ndarray:
 
 
 def is_candidate(r: Row) -> bool:
-    return bool(r.family != "any" and r.z >= HOLDS_Z and r.z_words >= HOLDS_Z and r.gain_order > 0 and r.gain_words > 0 and r.gain_c_dealt > 0 and r.gain_c_atoms > 0 and r.letters >= MIN_LETTERS)
+    return bool(
+        r.family != "any"
+        and r.z >= HOLDS_Z
+        and r.z_words >= HOLDS_Z
+        and r.gain_order > 0
+        and r.gain_words > 0
+        and r.gain_c_dealt > 0
+        and r.gain_c_atoms > 0
+        and r.letters >= MIN_LETTERS
+    )
 
 
 def print_families(rows: list[Row], names: list[str]) -> None:
@@ -201,10 +218,14 @@ def print_families(rows: list[Row], names: list[str]) -> None:
 
 
 def print_table(best: list[Row], names: list[str]) -> None:
-    print(f"\n{'rank':>4s} {'program':34s} {'z':>6s} {'gain V':>8s} {'z words':>7s} {'gain w':>8s} {'gC dealt':>8s} {'gC atoms':>8s} {'letters':>7s} {'read':>5s} {'strict':>6s} {'chosen':>6s} {'merged':>6s} language z  cand")
+    print(
+        f"\n{'rank':>4s} {'program':34s} {'z':>6s} {'gain V':>8s} {'z words':>7s} {'gain w':>8s} {'gC dealt':>8s} {'gC atoms':>8s} {'letters':>7s} {'read':>5s} {'strict':>6s} {'chosen':>6s} {'merged':>6s} language z  cand"
+    )
     for k, r in enumerate(best):
         name = names[r.best_language] if r.best_language >= 0 else "-"
-        print(f"{k + 1:4d} {r.program:34s} {r.z:6.2f} {r.gain_order:8.1f} {r.z_words:7.2f} {r.gain_words:8.1f} {r.gain_c_dealt:8.3f} {r.gain_c_atoms:8.3f} {r.letters:7d} {r.words_read:5.2f} {str(r.strict):>6s} {str(r.chosen):>6s} {r.aliases:6d} {name} {r.language_z:.2f} {'YES' if r.candidate else ''}")
+        print(
+            f"{k + 1:4d} {r.program:34s} {r.z:6.2f} {r.gain_order:8.1f} {r.z_words:7.2f} {r.gain_words:8.1f} {r.gain_c_dealt:8.3f} {r.gain_c_atoms:8.3f} {r.letters:7d} {r.words_read:5.2f} {str(r.strict):>6s} {str(r.chosen):>6s} {r.aliases:6d} {name} {r.language_z:.2f} {'YES' if r.candidate else ''}"
+        )
 
 
 def print_readings(best: list[Row], count: int) -> None:

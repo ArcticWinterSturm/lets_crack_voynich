@@ -73,14 +73,24 @@ def main() -> None:
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     p.add_argument("command", choices=("run", "list", "jobs"))
-    p.add_argument("--inputs", choices=("quarter", "any", "all"), default="all", help="which programs of the list: one quarter, or any (the gate found no power on any)")
+    p.add_argument(
+        "--inputs",
+        choices=("quarter", "any", "all"),
+        default="all",
+        help="which programs of the list: one quarter, or any (the gate found no power on any)",
+    )
     p.add_argument("--first", type=int, default=0, help="run: the first program of those")
     p.add_argument("--count", type=int, default=0, help="run: how many programs of those")
     p.add_argument("--programs", default="", help="run: programs by name, comma separated (a probe)")
     p.add_argument("--text", choices=("manuscript", "plant"), default="manuscript")
     p.add_argument("--plant-program", default="q2+thread4+item", help="the plant's program")
     p.add_argument("--plant-seed", type=int, default=PLANT_SEED)
-    p.add_argument("--unsure", choices=("defined",), default="defined", help="his _ in braces (box.sources); the wildcard is wave 2, the lattice has no unit for it yet")
+    p.add_argument(
+        "--unsure",
+        choices=("defined",),
+        default="defined",
+        help="his _ in braces (box.sources); the wildcard is wave 2, the lattice has no unit for it yet",
+    )
     p.add_argument("--ties", default="language", help="straighten.TIES: who decides where signs write one piece")
     p.add_argument("--gap", choices=st.GAPS, default="letter", help="the gap rule of the list")
     p.add_argument("--hours", type=float, default=0.5, help="jobs: core-hours on x86 a job")
@@ -156,7 +166,9 @@ def plant_sections(ctx: sc.Context, args: argparse.Namespace) -> list:
     book = ctx.composer.codebook(program_named(args.plant_program), args.gap)
     plain = pl.latin_letters(8000)
     settings, permutation = pl.favourable_draw(book, plain, args.plant_seed)
-    return pl.write(ctx.universe, book, settings, pl.lengths_of(ctx.sections), plain, args.plant_seed, permutation=permutation).sections
+    return pl.write(
+        ctx.universe, book, settings, pl.lengths_of(ctx.sections), plain, args.plant_seed, permutation=permutation
+    ).sections
 
 
 def run(args: argparse.Namespace) -> None:
@@ -185,7 +197,9 @@ def run(args: argparse.Namespace) -> None:
             search_result.save(path, record, push=args.job is not None)
 
     done = len(record["records"])
-    progress = report.Progress(report.job_name(path), total=len(programs), part=WAVE_NAME, unit="prog", done=done, checkpoint=checkpoint)
+    progress = report.Progress(
+        report.job_name(path), total=len(programs), part=WAVE_NAME, unit="prog", done=done, checkpoint=checkpoint
+    )
     for program in programs[done:]:
         got, _ = sc.score_program(ctx, program, ctx.composer.codebook(program, args.gap))
         record["records"].append(got)
@@ -223,7 +237,11 @@ def load(path: Path | None, registration: str, name: str | None) -> dict | None:
         return None
     record = json.loads(path.read_text())
     if record.get("registration") != registration:
-        print(f"{path}: registration {str(record.get('registration'))[:12]}, not {registration[:12]}: starts afresh", file=sys.stderr, flush=True)
+        print(
+            f"{path}: registration {str(record.get('registration'))[:12]}, not {registration[:12]}: starts afresh",
+            file=sys.stderr,
+            flush=True,
+        )
         return None
     return record
 
@@ -237,7 +255,9 @@ def jobs(args: argparse.Namespace) -> None:
     per_job = max(1, round(args.hours * 3600 / SECONDS_X86[args.inputs]))
     for number, first in enumerate(range(0, len(wave), per_job)):
         count = min(per_job, len(wave) - first)
-        print(f"short_programs: run --inputs {args.inputs} --first {first} --count {count} --job short_programs_{JOB_NAMES[args.inputs]}_{number:04d}")
+        print(
+            f"short_programs: run --inputs {args.inputs} --first {first} --count {count} --job short_programs_{JOB_NAMES[args.inputs]}_{number:04d}"
+        )
 
 
 if __name__ == "__main__":

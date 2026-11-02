@@ -73,7 +73,13 @@ class Rung:
 
 def main() -> None:
     args = parse_args()
-    box = control.Control("short_programs_gate", control.Rule(holds="gate_checks_failed <= 0", checks=(), power=None, show=(), prediction=PREDICTION), measure_label, seed=lamac.SEED, script=__file__)
+    box = control.Control(
+        "short_programs_gate",
+        control.Rule(holds="gate_checks_failed <= 0", checks=(), power=None, show=(), prediction=PREDICTION),
+        measure_label,
+        seed=lamac.SEED,
+        script=__file__,
+    )
     print(box.header(sources.banner(sources.page(rd.PAGE))), flush=True)
     base = sc.Context.of(rd.manuscript_sections())
     plain = pl.latin_letters(8000)
@@ -115,7 +121,9 @@ def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     p.add_argument("--seed", type=int, default=lamac.PLANT_SEED)
     p.add_argument("--workers", type=int, default=2)
-    p.add_argument("--stages", default="", help="a json of the cheap stages of an earlier run on this plant: not computed again")
+    p.add_argument(
+        "--stages", default="", help="a json of the cheap stages of an earlier run on this plant: not computed again"
+    )
     return p.parse_args()
 
 
@@ -128,15 +136,26 @@ def describe_plant(rung: Rung, base: sc.Context, book: np.ndarray) -> None:
     print(f"\nplant ({rung.label}): {GATE_PROGRAM.name}: {GATE_PROGRAM.describe()}")
     for s in made.settings:
         print(f"  setting {s}: {base.wheel.settings[s].describe()}; {pl.damage_text(book, s)}")
-    print(f"  tables apart: {[pl.table_distance(book, a, b) for a, b in ((made.settings[0], made.settings[1]), (made.settings[0], made.settings[2]), (made.settings[1], made.settings[2]))]} places")
-    print(f"  letters written {made.written}, left out because their sign falls into a gap {made.left_out} ({made.left_out / (made.left_out + made.written):.3f}); places out per paragraph {made.letters_out}", flush=True)
+    print(
+        f"  tables apart: {[pl.table_distance(book, a, b) for a, b in ((made.settings[0], made.settings[1]), (made.settings[0], made.settings[2]), (made.settings[1], made.settings[2]))]} places"
+    )
+    print(
+        f"  letters written {made.written}, left out because their sign falls into a gap {made.left_out} ({made.left_out / (made.left_out + made.written):.3f}); places out per paragraph {made.letters_out}",
+        flush=True,
+    )
 
 
 def report_round_trip(rung: Rung, book: np.ndarray) -> dict:
     """The program backwards under the true settings, the flat model: what the machinery alone gives back."""
-    sections = [rd.read(rung.ctx.universe, book[t : t + 1], rung.ctx.page).reading.sections[p] for p, t in enumerate(rung.made.settings)]
+    sections = [
+        rd.read(rung.ctx.universe, book[t : t + 1], rung.ctx.page).reading.sections[p]
+        for p, t in enumerate(rung.made.settings)
+    ]
     got = pl.round_trip(rd.Read(rd.decrypt.Reading(sections), rung.made.settings, [], []), rung.made, book)
-    print(f"\nround trip, true settings, flat model: letters {got['letters']}; exactly back {got['exact']:.3f}; up to signs that write one piece {got['up_to_homophones']:.3f}; words read {got['words_read']:.3f}", flush=True)
+    print(
+        f"\nround trip, true settings, flat model: letters {got['letters']}; exactly back {got['exact']:.3f}; up to signs that write one piece {got['up_to_homophones']:.3f}; words read {got['words_read']:.3f}",
+        flush=True,
+    )
     return got
 
 
@@ -146,7 +165,10 @@ def report_blind(rung: Rung, book: np.ndarray) -> float:
     got = sg.straighten(rung.ctx.universe, book, rung.ctx.page, 1)
     back = pl.letters_back(got.solution, got.read, rung.made)
     near = [pl.table_distance(book, a, b) for a, b in zip(got.settings, rung.made.settings)]
-    print(f"blind, program given: settings found {got.settings} against {rung.made.settings} (tables apart {near} places); C {got.solution.per_letter:.3f}; letters back {back:.3f} ({time.perf_counter() - started:.0f} s)", flush=True)
+    print(
+        f"blind, program given: settings found {got.settings} against {rung.made.settings} (tables apart {near} places); C {got.solution.per_letter:.3f}; letters back {back:.3f} ({time.perf_counter() - started:.0f} s)",
+        flush=True,
+    )
     return back
 
 
@@ -183,7 +205,9 @@ def search_space(rung: Rung, wave: list[st.Program], workers: int, stages: str) 
     started = time.perf_counter()
     with multiprocessing.Pool(workers, init_worker, (rung.made.sections,)) as pool:
         by_value = cheap_stages(pool, wave, stages, started)
-        top = [r[0] for r in by_value if r[0].split("+")[0] != "any"][:TOP_QUICK] + [r[0] for r in by_value if r[0].split("+")[0] == "any"][:TOP_ANY]
+        top = [r[0] for r in by_value if r[0].split("+")[0] != "any"][:TOP_QUICK] + [
+            r[0] for r in by_value if r[0].split("+")[0] == "any"
+        ][:TOP_ANY]
         wanted = list(dict.fromkeys(top + [p.name for p in SWITCHED_OFF]))
         rows = []
         for record in pool.imap_unordered(full_of, wanted):
@@ -197,19 +221,27 @@ def cheap_stages(pool, wave: list[st.Program], stages: str, started: float) -> l
     """Stage 0 and the quick straightener, the programs by value; kept in a json, read back when `stages` names one."""
     if stages and Path(stages).exists():
         data = json.loads(Path(stages).read_text())
-        print(f"\nspace, stage 0: {data['kept']} of {data['space']} programs read >= {WORDS_KEPT} of the best {data['best_words']:.3f}; quick straightener from {stages}", flush=True)
+        print(
+            f"\nspace, stage 0: {data['kept']} of {data['space']} programs read >= {WORDS_KEPT} of the best {data['best_words']:.3f}; quick straightener from {stages}",
+            flush=True,
+        )
         return [tuple(row) for row in data["by_value"]]
 
     flat = pool.map(flat_of, [p.name for p in wave], chunksize=8)
     best_words = max(row[1] for row in flat)
     kept = sorted((r for r in flat if r[1] >= WORDS_KEPT * best_words), key=lambda r: -r[2])
-    print(f"\nspace, stage 0: best words read {best_words:.3f}; {len(kept)} of {len(flat)} programs read >= {WORDS_KEPT} of that ({time.perf_counter() - started:.0f} s)", flush=True)
+    print(
+        f"\nspace, stage 0: best words read {best_words:.3f}; {len(kept)} of {len(flat)} programs read >= {WORDS_KEPT} of that ({time.perf_counter() - started:.0f} s)",
+        flush=True,
+    )
     names = [r[0] for r in kept[:QUICK_CAP]]
     quick = [r for r in pool.map(quick_of, names, chunksize=2) if r[1] is not None]
     print(f"space, quick straightener on {len(names)} programs ({time.perf_counter() - started:.0f} s)", flush=True)
     by_value = sorted(quick, key=lambda r: -r[1])
     if stages:
-        Path(stages).write_text(json.dumps({"space": len(flat), "kept": len(kept), "best_words": best_words, "by_value": by_value}) + "\n")
+        Path(stages).write_text(
+            json.dumps({"space": len(flat), "kept": len(kept), "best_words": best_words, "by_value": by_value}) + "\n"
+        )
     return by_value
 
 
@@ -221,18 +253,31 @@ def shown(gain: float | None) -> str:
 def report_space(rung: Rung, rows: list[dict], book: np.ndarray, base: sc.Context) -> bool:
     rows = sorted((r for r in rows if r["gain_order"] is not None), key=lambda r: -r["gain_order"])
     gate_print = st.fingerprint(book)
-    print(f"\n{'rank':>4s} {'program':34s} {'gain_order':>10s} {'V':>9s} {'C':>7s} {'gC dealt':>8s} {'gC atoms':>8s} letters")
+    print(
+        f"\n{'rank':>4s} {'program':34s} {'gain_order':>10s} {'V':>9s} {'C':>7s} {'gC dealt':>8s} {'gC atoms':>8s} letters"
+    )
     first = None
     for k, r in enumerate(rows):
         same = st.fingerprint(base.composer.codebook(lamac.program_named(r["program"]))) == gate_print
         first = k if first is None and same else first
         if k < 15 or same or lamac.program_named(r["program"]) in SWITCHED_OFF:
-            mark = " <- the gate program's code book" if same else " <- step switched off or other output" if lamac.program_named(r["program"]) in SWITCHED_OFF else ""
-            print(f"{k + 1:4d} {r['program']:34s} {r['gain_order']:10.1f} {r['text']['V']:9.1f} {r['text']['C']:7.3f} {shown(r['gain_c_dealt'])} {shown(r['gain_c_atoms'])} {r['text']['letters']}{mark}")
+            mark = (
+                " <- the gate program's code book"
+                if same
+                else (
+                    " <- step switched off or other output" if lamac.program_named(r["program"]) in SWITCHED_OFF else ""
+                )
+            )
+            print(
+                f"{k + 1:4d} {r['program']:34s} {r['gain_order']:10.1f} {r['text']['V']:9.1f} {r['text']['C']:7.3f} {shown(r['gain_c_dealt'])} {shown(r['gain_c_atoms'])} {r['text']['letters']}{mark}"
+            )
     values = np.array([r["gain_order"] for r in rows])
     if first is not None and len(rows) > 1:
         rival = values[0 if first else 1]
-        print(f"gate program at rank {first + 1} of {len(rows)} fully scored; gain {values[first]:.1f} against the best rival {rival:.1f}", flush=True)
+        print(
+            f"gate program at rank {first + 1} of {len(rows)} fully scored; gain {values[first]:.1f} against the best rival {rival:.1f}",
+            flush=True,
+        )
     return first == 0
 
 
@@ -243,20 +288,55 @@ def shuffled_plant(base: sc.Context, rung: Rung, book: np.ndarray, rows: list[di
     ctx = base.with_page(dealt)
     record, _ = sc.score_program(ctx, GATE_PROGRAM, book)
     gate_print = st.fingerprint(book)
-    reference = next((r["gain_order"] for r in rows if st.fingerprint(base.composer.codebook(lamac.program_named(r["program"]))) == gate_print), None)
+    reference = next(
+        (
+            r["gain_order"]
+            for r in rows
+            if st.fingerprint(base.composer.codebook(lamac.program_named(r["program"]))) == gate_print
+        ),
+        None,
+    )
     if reference is None:
         reference = sc.score_program(rung.ctx, GATE_PROGRAM, book)[0]["gain_order"]
-    print(f"\npieces out of order, gate program: gain_order {record['gain_order']} against {reference:.1f} on the plant; C {record['text']['C']}", flush=True)
+    print(
+        f"\npieces out of order, gate program: gain_order {record['gain_order']} against {reference:.1f} on the plant; C {record['text']['C']}",
+        flush=True,
+    )
     return record["gain_order"] is not None and record["gain_order"] < reference / 4
 
 
-def report_slips(base: sc.Context, plain: list[int], shape: list[list[int]], book: np.ndarray, settings: list[int], permutation: np.ndarray, seed: int, rows: list[dict]) -> bool:
+def report_slips(
+    base: sc.Context,
+    plain: list[int],
+    shape: list[list[int]],
+    book: np.ndarray,
+    settings: list[int],
+    permutation: np.ndarray,
+    seed: int,
+    rows: list[dict],
+) -> bool:
     """The same draw with 4 % local slips and F 0.1: the gate program against the top rivals of the clean plant."""
     units = pl.UnitsOfPage.of(base.sections)
-    made = pl.write(base.universe, book, settings, pl.lengths_of(base.sections, FOREIGN), plain, seed, ERRORS, FOREIGN, units, permutation)
+    made = pl.write(
+        base.universe,
+        book,
+        settings,
+        pl.lengths_of(base.sections, FOREIGN),
+        plain,
+        seed,
+        ERRORS,
+        FOREIGN,
+        units,
+        permutation,
+    )
     ctx = base.with_page(made.sections)
     gate_print = st.fingerprint(book)
-    others = (r for r in rows if r["gain_order"] is not None and st.fingerprint(base.composer.codebook(lamac.program_named(r["program"]))) != gate_print)
+    others = (
+        r
+        for r in rows
+        if r["gain_order"] is not None
+        and st.fingerprint(base.composer.codebook(lamac.program_named(r["program"]))) != gate_print
+    )
     rivals = sorted(others, key=lambda r: -r["gain_order"])[:4]
     print(f"\nslips: errors {ERRORS}, foreign {FOREIGN}; letters {made.written}, left out {made.left_out}")
     values = {}
@@ -264,7 +344,10 @@ def report_slips(base: sc.Context, plain: list[int], shape: list[list[int]], boo
         record, stage = sc.score_program(ctx, program, ctx.composer.codebook(program))
         back = pl.letters_back(stage.got.solution, stage.got.read, made) if stage.got else 0.0
         values[program.name] = record["gain_order"]
-        print(f"  {program.name:34s} gain_order {record['gain_order']} words read {record['text'].get('words_read')} letters back {back:.3f}", flush=True)
+        print(
+            f"  {program.name:34s} gain_order {record['gain_order']} words read {record['text'].get('words_read')} letters back {back:.3f}",
+            flush=True,
+        )
     return max(values, key=lambda k: -np.inf if values[k] is None else values[k]) == GATE_PROGRAM.name
 
 
@@ -272,14 +355,19 @@ def report_negative_draws(base: sc.Context, plain: list[int], shape: list[list[i
     """Not a gate check (unit_test.py is): valid draws, random settings and permutation with the plant's bound on the gaps."""
     program = GATE_PROGRAM
     book = base.composer.codebook(program)
-    print(f"\nvalid draws of settings and permutation (no gate check; at most {pl.LEFT_OUT_MAX} of a paragraph's letters in gaps):")
+    print(
+        f"\nvalid draws of settings and permutation (no gate check; at most {pl.LEFT_OUT_MAX} of a paragraph's letters in gaps):"
+    )
     for k in range(3):
         settings, permutation = pl.valid_draw(book, plain, seed + 10 + k)
         made = pl.write(base.universe, book, settings, shape, plain, seed + 10 + k, permutation=permutation)
         ctx = base.with_page(made.sections)
         got = sg.straighten(ctx.universe, book, ctx.page, 1)
         back = pl.up_to_duplicates(got.solution.mapping, got.read, made, book)
-        print(f"  settings {settings}: written {made.written}, left out {made.left_out}; found {got.settings}; exactly back {back['exact']:.3f}; up to duplicates {back['up_to_duplicates']:.3f}", flush=True)
+        print(
+            f"  settings {settings}: written {made.written}, left out {made.left_out}; found {got.settings}; exactly back {back['exact']:.3f}; up to duplicates {back['up_to_duplicates']:.3f}",
+            flush=True,
+        )
 
 
 def report_any(base: sc.Context, plain: list[int], shape: list[list[int]], seed: int) -> None:
@@ -288,24 +376,36 @@ def report_any(base: sc.Context, plain: list[int], shape: list[list[int]], seed:
     settings, permutation = pl.favourable_draw(book, plain, seed)
     made = pl.write(base.universe, book, settings, shape, plain, seed, permutation=permutation)
     ctx = base.with_page(made.sections)
-    print(f"\ninput any: {ANY_PROGRAM.name}, settings {settings}, written {made.written}, left out {made.left_out}; {pl.damage_text(book, settings[0])}")
+    print(
+        f"\ninput any: {ANY_PROGRAM.name}, settings {settings}, written {made.written}, left out {made.left_out}; {pl.damage_text(book, settings[0])}"
+    )
     sections = [rd.read(ctx.universe, book[t : t + 1], ctx.page).reading.sections[p] for p, t in enumerate(settings)]
     rt = pl.round_trip(rd.Read(rd.decrypt.Reading(sections), settings, [], []), made, book)
     record, stage = sc.score_program(ctx, ANY_PROGRAM, book)
     back = pl.letters_back(stage.got.solution, stage.got.read, made) if stage.got else 0.0
-    print(f"  true settings, flat: exactly back {rt['exact']:.3f}, up to one piece {rt['up_to_homophones']:.3f}; blind: settings {record['text'].get('settings')}, gain_order {record['gain_order']}, letters back {back:.3f}", flush=True)
+    print(
+        f"  true settings, flat: exactly back {rt['exact']:.3f}, up to one piece {rt['up_to_homophones']:.3f}; blind: settings {record['text'].get('settings')}, gain_order {record['gain_order']}, letters back {back:.3f}",
+        flush=True,
+    )
 
 
 def report_ties(base: sc.Context, rung: Rung, book: np.ndarray) -> None:
     """Question 7: what the order of the letters decides under the flat model, and whether the straightener minds."""
     print("\nquestion 7, ties under the flat model:")
     plant_ties = rd.ties(rung.ctx.universe, book, rung.ctx.page)
-    print(f"  plant, free setting: {plant_ties['changed']} of {plant_ties['words']} words change when the letters' order is reversed; same value {abs(plant_ties['value'] - plant_ties['value_reversed']) < 1e-6}")
+    print(
+        f"  plant, free setting: {plant_ties['changed']} of {plant_ties['words']} words change when the letters' order is reversed; same value {abs(plant_ties['value'] - plant_ties['value_reversed']) < 1e-6}"
+    )
     page_ties = rd.ties(base.universe, book, base.page)
-    print(f"  f58r, this program: {page_ties['changed']} of {page_ties['words']} words change; same value {abs(page_ties['value'] - page_ties['value_reversed']) < 1e-6}")
+    print(
+        f"  f58r, this program: {page_ties['changed']} of {page_ties['words']} words change; same value {abs(page_ties['value'] - page_ties['value_reversed']) < 1e-6}"
+    )
     for ties in sg.TIES:
         got = sg.straighten(rung.ctx.universe, book, rung.ctx.page, 1, ties=ties)
-        print(f"  plant, ties by {ties}: settings {got.settings}, C {got.solution.per_letter:.3f}, letters back {pl.letters_back(got.solution, got.read, rung.made):.3f}", flush=True)
+        print(
+            f"  plant, ties by {ties}: settings {got.settings}, C {got.solution.per_letter:.3f}, letters back {pl.letters_back(got.solution, got.read, rung.made):.3f}",
+            flush=True,
+        )
 
 
 if __name__ == "__main__":

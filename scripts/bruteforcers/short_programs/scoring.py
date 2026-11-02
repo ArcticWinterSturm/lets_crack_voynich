@@ -59,14 +59,34 @@ class Context:
     ties: str = "language"
 
     @classmethod
-    def of(cls, sections: list, wheel: st.Wheel | None = None, restarts: int = sg.RESTARTS, ties: str = "language") -> Context:
+    def of(
+        cls, sections: list, wheel: st.Wheel | None = None, restarts: int = sg.RESTARTS, ties: str = "language"
+    ) -> Context:
         wheel = wheel or st.Wheel()
         universe = rd.Universe.of(wheel)
-        return cls(wheel, st.Composer(wheel), universe, sections, rd.page_of(universe, sections), models.languages17(), restarts, ties)
+        return cls(
+            wheel,
+            st.Composer(wheel),
+            universe,
+            sections,
+            rd.page_of(universe, sections),
+            models.languages17(),
+            restarts,
+            ties,
+        )
 
     def with_page(self, sections: list) -> Context:
         """The same wheel over other words (a plant)."""
-        return Context(self.wheel, self.composer, self.universe, sections, rd.page_of(self.universe, sections), self.languages, self.restarts, self.ties)
+        return Context(
+            self.wheel,
+            self.composer,
+            self.universe,
+            sections,
+            rd.page_of(self.universe, sections),
+            self.languages,
+            self.restarts,
+            self.ties,
+        )
 
 
 @dataclass
@@ -157,7 +177,9 @@ def score_program(ctx: Context, program: st.Program, book: np.ndarray | None = N
         return dropped_record(program, book, shape, dropped, seconds), Stage(None, {})
 
     text = score_page(ctx, book, ctx.page, seed, seconds)
-    atoms = score_page(ctx, book, rd.page_of(ctx.universe, [rd.dealt_words(s, rng) for s in ctx.sections]), seed + 1, seconds)
+    atoms = score_page(
+        ctx, book, rd.page_of(ctx.universe, [rd.dealt_words(s, rng) for s in ctx.sections]), seed + 1, seconds
+    )
     record = {
         "program": program.name,
         "cost": program.cost,
