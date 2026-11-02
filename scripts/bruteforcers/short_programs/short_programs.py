@@ -60,7 +60,7 @@ RULE = control.Rule(
     show=("gain_order", "gain_words", "gain_c_dealt", "gain_c_atoms", "z"),
     prediction=PREDICTION,
 )
-SECONDS_X86 = {"quarter": 90.0, "any": 210.0}
+SECONDS_X86 = {"quarter": 40.0, "any": 25.0}
 JOB_NAMES = {"quarter": "w1", "any": "w1any"}
 PLANT_SEED = 1
 
@@ -192,6 +192,8 @@ def run(args: argparse.Namespace) -> None:
         print(summary_line(got), flush=True)
         progress.advance(1, program.name)
     record["finished"] = True
+    record["dropped"] = dropped_counts(record["records"])
+    print(f"cheap stage: {record['dropped']} of {len(record['records'])} programs", flush=True)
     progress.finish()
     checkpoint()
 
@@ -199,7 +201,18 @@ def run(args: argparse.Namespace) -> None:
 def summary_line(got: dict) -> str:
     text = got["text"]
     seconds = sum(got["seconds"].values())
+    if got["dropped"]:
+        return f"{got['program']:34s} letters {text['letters']:5d} DROPPED {got['dropped']} shape {got['shape']} {seconds:.1f}s"
     return f"{got['program']:34s} letters {text['letters']:5d} V {text['V']} C {text['C']} gain_order {got['gain_order']} gain_words {got['gain_words']} gain_c dealt {got['gain_c_dealt']} atoms {got['gain_c_atoms']} strict {got['strict_settings']} {seconds:.0f}s"
+
+
+def dropped_counts(records: list[dict]) -> dict[str, int]:
+    """How many programs the cheap stage stopped, per reason."""
+    counts: dict[str, int] = {}
+    for got in records:
+        if got["dropped"]:
+            counts[got["dropped"]] = counts.get(got["dropped"], 0) + 1
+    return counts
 
 
 def load(path: Path | None, registration: str, name: str | None) -> dict | None:

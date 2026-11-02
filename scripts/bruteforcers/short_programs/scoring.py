@@ -1,7 +1,10 @@
 """
 The decryption scorer of a short program over a page (the cascade of box.battery, each stage with its time).
 
-Stages   0 the flat reading (reading.read; what the program can write at all, no language); straighten (straighten.py):
+Stages   0 the flat reading (reading.read; what the program can write at all, no language), and on it the cheap stage:
+         a program whose output reads too little or is obvious nonsense (RemoteFox 2 Nov 2026: "aiaiaiaiiiiiaiaaiai ... to
+         ani nemá smysl porovnávat s tím jestli je to jazyk") goes no further; its record says why (`dropped`, `shape`), nothing
+         leaves without one. Cuts: below every plant measured (README, "Filtr"); straighten (straighten.py):
          substitution, settings and reading together; C its Latin bits per letter and V the path's bits over the whole
          page; A the 27 period languages in the 17 classes (a reference, the alphabet laid from a start outside the
          search); d1 isomorphs; d2 alphagrams; E the split into Latin forms.
@@ -23,7 +26,6 @@ Gains    gain_order = V - V(dealt), bits over the page, the main one: zero when 
 from __future__ import annotations
 
 import time
-import random
 from dataclasses import dataclass
 
 import numpy as np
@@ -37,6 +39,9 @@ from bruteforcers.short_programs import straighten as sg
 
 SEED = 5802
 MIN_LETTERS_READ = 50
+MIN_H1 = 1.2
+MIN_H2 = 1.0
+MAX_TOP2 = 0.9
 ROUND = 4
 
 
@@ -72,6 +77,46 @@ class Stage:
     numbers: dict
 
 
+def output_shape(reading: decrypt.Reading) -> dict:
+    """
+    The shape of what a program writes, before any language: over the places of the read words (a word not read breaks
+    the run) the entropy per letter `h1`, the entropy of a letter given the one before `h2`, the share of the two
+    commonest places `top2`, the share of letters repeating the letter two before `again2` (aiaiai, iiiii).
+    """
+    chains = [chain for s in range(len(reading.sections)) for chain in reading.chains(s)]
+    if not chains:
+        return {"letters": 0, "h1": 0.0, "h2": 0.0, "top2": 1.0, "again2": 1.0}
+
+    counts = np.bincount(np.concatenate(chains), minlength=decrypt.NP).astype(float)
+    pairs = np.zeros((decrypt.NP, decrypt.NP))
+    again = two_back = 0
+    for chain in chains:
+        np.add.at(pairs, (chain[:-1], chain[1:]), 1)
+        again += int((chain[2:] == chain[:-2]).sum())
+        two_back += max(0, len(chain) - 2)
+    return {
+        "letters": int(counts.sum()),
+        "h1": round(entropy(counts), ROUND),
+        "h2": round(entropy(pairs.reshape(-1)) - entropy(pairs.sum(1)), ROUND),
+        "top2": round(float(np.sort(counts)[-2:].sum() / counts.sum()), ROUND),
+        "again2": round(again / max(1, two_back), ROUND),
+    }
+
+
+def why_dropped(shape: dict) -> str | None:
+    """Why a program's output needs no language to be thrown away: `reads_too_little`, `degenerate`, or None."""
+    if shape["letters"] < MIN_LETTERS_READ:
+        return "reads_too_little"
+    if shape["h1"] < MIN_H1 or shape["h2"] < MIN_H2 or shape["top2"] > MAX_TOP2:
+        return "degenerate"
+    return None
+
+
+def entropy(counts: np.ndarray) -> float:
+    shares = counts[counts > 0] / counts.sum() if counts.sum() else np.ones(1)
+    return float(-(shares * np.log2(shares)).sum())
+
+
 def score_page(ctx: Context, book: np.ndarray, page: rd.Page, seed: int, seconds: dict) -> Stage:
     """Straighten the page, then the stages over its reading."""
     started = time.perf_counter()
@@ -104,6 +149,13 @@ def score_program(ctx: Context, program: st.Program, book: np.ndarray | None = N
     seed = streams.seed_of(SEED, "straighten", program.name)
     rng = streams.rng(SEED, "nulls", program.name)
 
+    started = time.perf_counter()
+    shape = output_shape(rd.read(ctx.universe, book, ctx.page).reading)
+    seconds["shape"] = time.perf_counter() - started
+    dropped = why_dropped(shape)
+    if dropped is not None:
+        return dropped_record(program, book, shape, dropped, seconds), Stage(None, {})
+
     text = score_page(ctx, book, ctx.page, seed, seconds)
     atoms = score_page(ctx, book, rd.page_of(ctx.universe, [rd.dealt_words(s, rng) for s in ctx.sections]), seed + 1, seconds)
     record = {
@@ -111,6 +163,8 @@ def score_program(ctx: Context, program: st.Program, book: np.ndarray | None = N
         "cost": program.cost,
         "steps": len(program.steps),
         "strict_settings": int((book >= 0).any(2).all(1).sum()),
+        "dropped": None,
+        "shape": shape,
         "text": text.numbers,
         "atoms": atoms.numbers,
         "dealt": {"V": None, "C": None},
@@ -129,6 +183,26 @@ def score_program(ctx: Context, program: st.Program, book: np.ndarray | None = N
     record["seconds"] = {k: round(v, 2) for k, v in seconds.items()}
     record |= gains_of(record)
     return record, text
+
+
+def dropped_record(program: st.Program, book: np.ndarray, shape: dict, dropped: str, seconds: dict) -> dict:
+    """The record of a program the cheap stage stopped: the same fields, nothing scored."""
+    empty = {"letters": shape["letters"], "V": None, "C": None}
+    record = {
+        "program": program.name,
+        "cost": program.cost,
+        "steps": len(program.steps),
+        "strict_settings": int((book >= 0).any(2).all(1).sum()),
+        "dropped": dropped,
+        "shape": shape,
+        "text": dict(empty),
+        "atoms": dict(empty),
+        "dealt": {"V": None, "C": None},
+        "words": {"V": None, "C": None},
+        "mapping": None,
+        "seconds": {k: round(v, 2) for k, v in seconds.items()},
+    }
+    return record | gains_of(record)
 
 
 def gains_of(record: dict) -> dict:
