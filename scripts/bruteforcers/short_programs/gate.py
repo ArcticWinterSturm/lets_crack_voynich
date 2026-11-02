@@ -269,17 +269,17 @@ def report_slips(base: sc.Context, plain: list[int], shape: list[list[int]], boo
 
 
 def report_negative_draws(base: sc.Context, plain: list[int], shape: list[list[int]], seed: int) -> None:
-    """Not a gate check: the same program under random draws (how much a careless setting costs on this wheel)."""
+    """Not a gate check (unit_test.py is): valid draws, random settings and permutation with the plant's bound on the gaps."""
     program = GATE_PROGRAM
     book = base.composer.codebook(program)
-    print("\nrandom draws of settings and permutation (no gate check; what the wheel does to this program at large):")
+    print(f"\nvalid draws of settings and permutation (no gate check; at most {pl.LEFT_OUT_MAX} of a paragraph's letters in gaps):")
     for k in range(3):
-        settings = pl.random_draw(book, seed + 10 + k)
-        made = pl.write(base.universe, book, settings, shape, plain, seed + 10 + k)
+        settings, permutation = pl.valid_draw(book, plain, seed + 10 + k)
+        made = pl.write(base.universe, book, settings, shape, plain, seed + 10 + k, permutation=permutation)
         ctx = base.with_page(made.sections)
         got = sg.straighten(ctx.universe, book, ctx.page, 1)
-        rt = pl.round_trip(got.read, made, book)
-        print(f"  settings {settings}: written {made.written}, left out {made.left_out}; found {got.settings}; exactly back {rt['exact']:.3f}; letters back {pl.letters_back(got.solution, got.read, made):.3f}", flush=True)
+        back = pl.up_to_duplicates(got.solution.mapping, got.read, made, book)
+        print(f"  settings {settings}: written {made.written}, left out {made.left_out}; found {got.settings}; exactly back {back['exact']:.3f}; up to duplicates {back['up_to_duplicates']:.3f}", flush=True)
 
 
 def report_any(base: sc.Context, plain: list[int], shape: list[list[int]], seed: int) -> None:

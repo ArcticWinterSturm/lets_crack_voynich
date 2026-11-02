@@ -4,9 +4,19 @@ the page's paragraphs. Only here does a plain letter meet a sign of the row: a p
 17 places, which the straightener must find.
 
 A letter whose sign falls into a gap under the paragraph's setting is left out of the text (the controller's choice for
-the gate, 2 Nov 2026), and counted. Draws: `random` (any settings, any permutation) and `favourable` (three settings of
-really different turns, the Latin classes that are rarest laid on the places they lose or merge): the best draw the wheel
-allows for the machinery, not a claim about any cipher. The plain letters run across the words; a cipher word closes where it reaches the
+the gate, 2 Nov 2026), and counted: what it costs is a text without those letters, so the amount decides whether a draw
+tests the machinery or only destroys the text. Draws:
+  `favourable`  three settings of really different turns, the rarest Latin classes laid on the places they lose or merge:
+                the best draw the wheel allows for the machinery, not a claim about any cipher.
+  `valid`       the test's draw: any three settings apart, any permutation, duplicates wherever they fall (also on the
+                frequent letters), but no paragraph loses more than LEFT_OUT_MAX of its letters to gaps. Set before the
+                solver was run on it, from the exact characters: above ~0.2 lost a false key outscores the true one even
+                when every character is known (found minus true up to +317 bits, 0.09 letters back at 0.31), which
+                is the text gone, not the solver. That bound is on the plant only; the aim stays the same.
+  `random`      no bound: 17 to 36 % of the letters lost; reported, not tested.
+His strict rule ("pokud je pod tím mezera, můžeme to celé zahodit") has no draw to bend here: a setting that keeps it loses
+nothing and always passes the bound; the gate program has no such setting at all, which is why the bound exists.
+The plain letters run across the words; a cipher word closes where it reaches the
 length in units of the page's word in its place, never inside a piece. Scribe's slips by box.control.plant.scribe (a
 wrong unit, a unit left out, a start drawn, foreign units), drawn from the units of the page in the wheel's profile.
 """
@@ -24,6 +34,7 @@ import numpy as np
 from vm2 import lattices
 from box import control
 from box import sources
+from box.battery import models
 from box.battery import decrypt
 from box.plaintext import latin17
 from box.control import plant as control_plant
@@ -33,6 +44,10 @@ SKIP = 2000
 ALPHABET = 17
 MIN_TABLE_DISTANCE = 8
 FAVOURABLE_POOL = 60
+LEFT_OUT_MAX = 0.2
+PAGE_LETTERS = 1800
+DRAW_TRIES = 4000
+PERMUTATION_TRIES = 300
 
 
 @dataclass
@@ -199,6 +214,33 @@ def favourable_draw(book: np.ndarray, plain: list[int], seed: int) -> tuple[list
     return list(trio), permutation
 
 
+def valid_draw(book: np.ndarray, plain: list[int], seed: int) -> tuple[list[int], np.ndarray]:
+    """
+    Three settings apart (MIN_TABLE_DISTANCE) and a permutation, both at random, no paragraph losing more than
+    LEFT_OUT_MAX of the letters of the text to its gaps.
+
+    Raises:
+        ValueError: No such draw in DRAW_TRIES settings.
+    """
+    rng = random.Random(seed)
+    permutations = np.random.default_rng(seed)
+    shares = np.bincount(plain[:PAGE_LETTERS], minlength=ALPHABET) / PAGE_LETTERS
+    alive = np.flatnonzero((book >= 0).any((1, 2))).tolist()
+    if len(alive) < 3:
+        raise ValueError(f"{len(alive)} settings write anything, 3 needed")
+    for _ in range(DRAW_TRIES):
+        trio = rng.sample(alive, 3)
+        if min(table_distance(book, a, b) for a, b in itertools.combinations(trio, 2)) < MIN_TABLE_DISTANCE:
+            continue
+        gaps = [np.flatnonzero(~(book[t] >= 0).any(1)) for t in trio]
+        for _ in range(PERMUTATION_TRIES):
+            permutation = permutations.permutation(ALPHABET)
+            inverse = np.argsort(permutation)
+            if all(shares[inverse[gap]].sum() <= LEFT_OUT_MAX for gap in gaps):
+                return trio, permutation
+    raise ValueError(f"no valid draw in {DRAW_TRIES} settings")
+
+
 def random_draw(book: np.ndarray, seed: int) -> list[int]:
     """Three settings of the book at random, tables apart as favourable_draw asks when the book has them."""
     rng = random.Random(seed)
@@ -245,6 +287,54 @@ def round_trip(read: rd.Read, made: Plant, book: np.ndarray) -> dict:
         same += matched([int(label[x]) for x in got], [int(label[x]) for x in true])
         total += len(true)
     return {"letters": total, "exact": exact / max(1, total), "up_to_homophones": same / max(1, total), "words_read": read.words_read}
+
+
+def up_to_duplicates(key: np.ndarray, read: rd.Read, made: Plant, book: np.ndarray) -> dict:
+    """
+    The plain letters given back by the key and the reading, word by word of the plant, in order (longest common
+    subsequence, words of the plant cannot run across: they close on a whole piece). `exact`: the letter is the plain
+    letter. `up_to_duplicates`: the letter is one of the letters that write the SAME PIECE under the TRUE setting of the
+    paragraph, so the piece on the page cannot tell them apart; this asks nothing of the setting found, only of the text.
+    Denominator: the letters written (those in a gap are not on the page). A letter not read counts as wrong.
+    """
+    inverse = np.argsort(made.permutation)
+    fold = [latin17.fold(letter)[0] for letter in models.LATIN]
+    exact = same = total = 0
+    for section, truth, setting in zip(read.reading.sections, made.truth, made.settings):
+        label = collisions(book, setting)
+        writers = {int(c): {int(inverse[p]) for p in np.flatnonzero(label == c)} for c in np.unique(label)}
+        for word, true_places in zip(section, truth):
+            total += len(true_places)
+            if word is None:
+                continue
+            got = [fold[int(key[x])] for x in word]
+            true = [int(inverse[x]) for x in true_places]
+            allowed = [writers[int(label[x])] for x in true_places]
+            exact += common_subsequence(got, [{t} for t in true])
+            same += common_subsequence(got, allowed)
+    return {"letters": total, "exact": exact / max(1, total), "up_to_duplicates": same / max(1, total)}
+
+
+def common_subsequence(got: list[int], allowed: list[set[int]]) -> int:
+    """The longest common subsequence where an element of `got` matches when it is in the set at that place."""
+    before = [0] * (len(allowed) + 1)
+    for x in got:
+        now = [0] * (len(allowed) + 1)
+        for j, options in enumerate(allowed):
+            now[j + 1] = before[j] + 1 if x in options else max(before[j + 1], now[j])
+        before = now
+    return before[-1]
+
+
+def true_key(made: Plant) -> np.ndarray:
+    """The substitution the plant was written with: per place the commonest Latin letter of its class."""
+    inverse = np.argsort(made.permutation)
+    uni = models.latin().uni
+    key = np.zeros(ALPHABET, dtype=np.int64)
+    for place in range(ALPHABET):
+        letters = [k for k, letter in enumerate(models.LATIN) if latin17.fold(letter) == [int(inverse[place])]]
+        key[place] = max(letters, key=lambda k: uni[k])
+    return key
 
 
 def letters_back(solution: decrypt.Solution, read: rd.Read, made: Plant) -> float:
