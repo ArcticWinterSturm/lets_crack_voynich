@@ -2,12 +2,13 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-716 běhů, 45 obalů rodin; výsledek zapsaný u 408, „nezapsáno“ u 308.
+717 běhů, 45 obalů rodin; výsledek zapsaný u 409, „nezapsáno“ u 308.
 
 ## 2026-11-03
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
+| [ei_wave2](2026-11-03_ei_wave2/README.md) | — | platí | I267 | `scripts/bruteforcers/short_programs/short_programs_ei.py` |
 | [ei_wheel](2026-11-03_ei_wheel/README.md) | — | zčásti | I265, I266 | `scripts/bruteforcers/short_programs/ei_wheel.py` |
 | [short_programs_cuts](2026-11-03_short_programs_cuts/README.md) | — | platí jako počet; zčásti jako čtení | I263, I264 | `scripts/bruteforcers/short_programs/cut_families.py` |
 | [short_programs_walks](2026-11-03_short_programs_walks/README.md) | — | zčásti | I259, I260, I261, I262 | `scripts/bruteforcers/short_programs/practical.py` |
