@@ -87,11 +87,16 @@ class Errors:
     """
     Layer 4: the scribe's local errors at a cost in bits: a piece written one letter off (substitution, W's
     tolerance; off when Errors is not given), and a piece read in an error twin view `.err` (the program's CHOOSE:
-    the pointer slipped one sign; a twin view always costs `slip`, Errors given or not).
+    the pointer slipped one sign; a twin view always costs `slip`, Errors given or not). indels: also a piece with
+    one letter more or one letter less (a unit written in or left out) at the cost of a substitution. protected: letters
+    whose count the tolerance never takes for an error (no substitution from or to them, no unit of them in or out;
+    RemoteFox 3 Nov 2026: the count of e and i is the cipher's, not the scribe's slip).
     """
 
     substitution: float = 8.0
     slip: float = 6.0
+    indels: bool = False
+    protected: tuple[str, ...] = ()
 
 
 @dataclass
@@ -230,7 +235,11 @@ def build(
     if pieces == "envelope":
         runs = {piece_of[c] for v, name in enumerate(world.names) if ".joined" in name for c in cores_of(world, v)}
         allowed = (envelope_pieces(rings) | runs) & allowed
-    near = {p: q for p, q in substitutions(piece_of).items() if p in allowed} if errors else {}
+    near = (
+        {p: q for p, q in substitutions(piece_of, errors.indels, frozenset(errors.protected)).items() if p in allowed}
+        if errors
+        else {}
+    )
     spans_allowed = frozenset(allowed | {q for found in near.values() for q in found})
     prefixes = frozenset(p[:k] for p in spans_allowed for k in range(1, len(p) + 1))
     unit_id = {u: k for k, u in enumerate(world.units)}
@@ -253,7 +262,9 @@ def build(
         g = Graph.of(chains)
         if g.end > core.MAXNODE:
             raise ValueError(f"word {t}: {g.end} nodes, at most {core.MAXNODE}")
-        ways = [(g.end, ())] + [(start, tuple(unit_id[u] for u in tail)) for tail in tails for start in g.tail_starts(tail)[:1]]
+        ways = [(g.end, ())] + [
+            (start, tuple(unit_id[u] for u in tail)) for tail in tails for start in g.tail_starts(tail)[:1]
+        ]
         spans = g.spans(spans_allowed, prefixes)
         if one_piece:
             ends = {end for end, _ in ways}
@@ -414,15 +425,30 @@ class Graph:
         return dist.get(self.end, 2)
 
 
-def substitutions(pieces: list[Letters]) -> dict[Letters, set[Letters]]:
-    """Per piece of the world the pieces one letter off (same length, one letter replaced by a letter of the world)."""
-    alphabet = sorted({u for p in pieces for u in p})
+def substitutions(
+    pieces: list[Letters], indels: bool = False, protected: frozenset[str] = frozenset()
+) -> dict[Letters, set[Letters]]:
+    """
+    Per piece of the world the pieces one letter off (same length, one letter replaced by a letter of the world); indels:
+    also one letter of the world put in anywhere or one letter left out (never all of them). No letter of `protected`
+    is replaced, put in or left out.
+    """
+    alphabet = sorted({u for p in pieces for u in p} - protected)
     out: dict[Letters, set[Letters]] = {}
     for p in set(pieces):
         found = set()
         for i, x in enumerate(p):
+            if x in protected:
+                continue
             for y in alphabet:
                 if y != x:
                     found.add(p[:i] + (y,) + p[i + 1 :])
+            if indels and len(p) > 1:
+                found.add(p[:i] + p[i + 1 :])
+        if indels:
+            for i in range(len(p) + 1):
+                for y in alphabet:
+                    found.add(p[:i] + (y,) + p[i:])
+        found.discard(p)
         out[p] = found
     return out

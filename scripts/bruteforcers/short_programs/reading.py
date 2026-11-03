@@ -46,6 +46,8 @@ from bruteforcers.short_programs import steps as st
 
 LETTERS = st.NP
 SLIP_COST = -30.0
+SCRIBE_TOLERANCE = lattices.Errors(substitution=8.0, indels=True, protected=("e", "i"))
+TOLERANCE: lattices.Errors | None = None
 PAGE = "f58r"
 BUDGET = 4096
 DEAL_TRIES = 50
@@ -214,11 +216,19 @@ def page_of(
     sections: list[list[list[lattices.Chain]]],
     slip_cost: float = SLIP_COST,
     lines: list[list[int]] | None = None,
+    tolerance: lattices.Errors | None = None,
 ) -> Page:
-    """The lattice (flat model, pieces of the universe) and the core's text of words per section, with their lines."""
+    """
+    The lattice (flat model, pieces of the universe) and the core's text of words per section, with their lines.
+    tolerance: a piece read one unit off at a cost (the switch of the scribe's slips, SCRIBE_TOLERANCE); None takes the
+    module's TOLERANCE, which is None, the exact reading, unless a run sets it.
+    """
     flat = [word for section in sections for word in section]
     lines = lines or [[0] * len(section) for section in sections]
-    built = lattices.build(flat, universe.template(), pieces="world", model=flat_model(), slip_cost=slip_cost)
+    errors = tolerance if tolerance is not None else TOLERANCE
+    built = lattices.build(
+        flat, universe.template(), pieces="world", model=flat_model(), slip_cost=slip_cost, errors=errors
+    )
     seg, first = [], []
     for section in sections:
         first.append(len(seg))
