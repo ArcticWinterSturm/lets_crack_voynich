@@ -35,7 +35,9 @@ Output   the hit copied: the whole item (`item`), the sign the thread passes thr
          je pod tím mezera, můžeme to celé zahodit": a setting where some letter cannot be written is not a setting of
          the program) or `letter` (an extension by the agent: only that letter cannot be written under that setting, a
          setting stands while at least MIN_LETTERS letters can). A program with no setting is dropped. A program whose
-         output is the input sign itself is dropped (it writes the plain text).
+         output is the input sign itself is dropped (it writes the plain text). A fixed cut (FIXED_CUTS, fixed_cut) is
+         an output too: the item hit always cut by one rule (by where the thread falls, a window around it, a length
+         from the item's edge), a family of its own; the wheel needs its table (Wheel(fixed_cuts=True)).
 
 The wheel is box.wheel.angle_rings: per ring an array by angle (0.1 degree), built once from the scan; a setting
 is one shift per disc (cells). A program's table is the composition of the steps over every (setting, letter,
@@ -75,7 +77,13 @@ DELTAS = {"next": 1, "prev": 3, "opp": 2}
 DRIVES = ("place", "placeset", "gallowsplace", "len", "gallows")
 PLACE_DRIVES = ("place", "placeset", "gallowsplace")
 MAX_PERIOD = 4
-CUT_RULES = ("thread", "free", "before", "after")
+EDGE_N = 6
+BY_THREAD = ("before", "after", "beforex", "afterx", "unit", "unitbefore", "unitafter")
+WINDOWS = ("next2", "prev2", "around3")
+BY_EDGE = tuple(f"{kind}{n}" for kind in ("first", "last", "dropfirst", "droplast") for n in range(1, EDGE_N + 1))
+FIXED_CUTS = BY_THREAD + tuple(f"w{w}" for w in WINDOWS) + BY_EDGE
+CUT_RULES = ("thread", "free") + FIXED_CUTS
+A_FAMILY_TAILS = frozenset(("n", "r", "l", "m"))
 AIMS = ("middle", "start", "end", "nearest")
 GALLOWS = ("k", "t", "f", "p")
 MAX_STEPS = 3
@@ -106,6 +114,23 @@ COST = {
     "q3": 0,
     "q4": 0,
     "any": 1,
+    **{rule: 1 for rule in FIXED_CUTS},
+}
+CUT_WORDS = {
+    "before": "od začátku položky po niť včetně",
+    "after": "od niti do konce položky",
+    "beforex": "od začátku položky po niť, bez znaku pod nití",
+    "afterx": "za nití do konce položky",
+    "unit": "jednotka pod nití (rodina a celá)",
+    "unitbefore": "od začátku položky do konce jednotky pod nití",
+    "unitafter": "od začátku jednotky pod nití do konce položky",
+    "wnext2": "znak pod nití a další",
+    "wprev2": "předchozí a znak pod nití",
+    "waround3": "předchozí, znak pod nití a další",
+    **{f"first{n}": f"prvních {n} znaků" for n in range(1, EDGE_N + 1)},
+    **{f"last{n}": f"posledních {n} znaků" for n in range(1, EDGE_N + 1)},
+    **{f"dropfirst{n}": f"bez prvních {n} znaků" for n in range(1, EDGE_N + 1)},
+    **{f"droplast{n}": f"bez posledních {n} znaků" for n in range(1, EDGE_N + 1)},
 }
 
 
@@ -175,7 +200,9 @@ class Program:
             start = "znak písmena na 2, kvadrant volí písař"
         else:
             start = f"znak písmena na 2, kvadrant {self.input[1]}"
-        end = {"item": "opiš položku", "sign": "opiš znak pod nití", "run": "opiš běh značek"}[self.output]
+        end = {"item": "opiš položku", "sign": "opiš znak pod nití", "run": "opiš běh značek"}.get(
+            self.output, f"opiš {CUT_WORDS.get(self.output, self.output)}"
+        )
         return " → ".join([start] + [words[s] for s in self.steps] + [end])
 
 
@@ -367,10 +394,10 @@ def finds_the_same_sign(steps: tuple[str, ...]) -> bool:
     return any(step.startswith("find") for step in steps)
 
 
-def programs(max_steps: int = MAX_STEPS, on_the_row: bool = False) -> list[Program]:
+def programs(max_steps: int = MAX_STEPS, on_the_row: bool = False, outputs: tuple[str, ...] = OUTPUTS) -> list[Program]:
     """
     Every program of 1 to max_steps steps that is well formed (bench2 only last) and obeys P-A, cheapest first.
-    on_the_row: also those that never leave the row, to count them.
+    on_the_row: also those that never leave the row, to count them. outputs: OUTPUTS, or the fixed cuts as outputs.
     """
     out = []
     for n in range(1, max_steps + 1):
@@ -380,7 +407,7 @@ def programs(max_steps: int = MAX_STEPS, on_the_row: bool = False) -> list[Progr
             if not on_the_row and not goes_through_another_ring(steps):
                 continue
             for inp in INPUTS:
-                for output in OUTPUTS:
+                for output in outputs:
                     out.append(Program(inp, steps, output))
     return sorted(out, key=lambda p: (p.cost, len(p.steps), p.name))
 
@@ -394,7 +421,7 @@ class Wheel:
     drop half the programs for where a thread happens to fall).
     """
 
-    def __init__(self, aim: str = "middle") -> None:
+    def __init__(self, aim: str = "middle", fixed_cuts: bool = False) -> None:
         if aim not in AIMS:
             raise ValueError(f"aim is one of {AIMS}, not {aim!r}")
         self.aim = aim
@@ -432,6 +459,8 @@ class Wheel:
             k: np.array([m[len(m) // 2] for m in r.middles], dtype=np.int64) for k, r in self.rings.items()
         }
         self.cut_tables: dict[str, dict] = {}
+        if fixed_cuts:
+            self.add_cuts(FIXED_CUTS)
 
     def add_cuts(self, rules: tuple[str, ...] = CUT_RULES) -> None:
         """Every run of signs of every item and joined run as pieces of the universe; call before Universe.of."""
@@ -592,10 +621,9 @@ def cuts_at(signs: tuple[str, ...], at: int, rule: str) -> list[tuple[str, ...]]
     "uřízneš nití qo- nebo qok- z qokaru"). Signs are the measured glyphs, so a cut may fall inside the a family.
     """
     n = len(signs)
-    if rule == "before":
-        return [signs[: at + 1]]
-    if rule == "after":
-        return [signs[at:]]
+    if rule in FIXED_CUTS:
+        piece = fixed_cut(signs, at, rule)
+        return [piece] if piece else []
     if rule == "thread":
         spans = [(a, b) for a in range(at + 1) for b in range(at + 1, n + 1)]
     elif rule == "free":
@@ -603,6 +631,58 @@ def cuts_at(signs: tuple[str, ...], at: int, rule: str) -> list[tuple[str, ...]]
     else:
         raise ValueError(f"cut rule is one of {CUT_RULES}, not {rule!r}")
     return [signs[a:b] for a, b in sorted(spans, key=lambda ab: (ab[0] - ab[1], ab[0]))]
+
+
+def fixed_cut(signs: tuple[str, ...], at: int, rule: str) -> tuple[str, ...]:
+    """
+    One cut the scribe makes the same way every time (RemoteFox 3 Nov 2026: "souhlasím že bysme měli používat pevný řez,
+    akorát nevím který"), empty where it leaves nothing. By the thread: where it falls decides the length, so one rule
+    copies almost a whole item once and one sign another time. Windows: a fixed length around the thread. By the edge: a
+    fixed length from the item's start or end (shorter items whole), or the item without it.
+    """
+    n = len(signs)
+    if rule == "before":
+        return signs[: at + 1]
+    if rule == "after":
+        return signs[at:]
+    if rule == "beforex":
+        return signs[:at]
+    if rule == "afterx":
+        return signs[at + 1 :]
+    if rule.startswith("unit"):
+        a, b = next((a, b) for a, b in item_units(signs) if a <= at < b)
+        return {"unit": signs[a:b], "unitbefore": signs[:b], "unitafter": signs[a:]}[rule]
+    if rule == "wnext2":
+        return signs[at : at + 2]
+    if rule == "wprev2":
+        return signs[max(0, at - 1) : at + 1]
+    if rule == "waround3":
+        return signs[max(0, at - 1) : at + 2]
+    for kind in ("dropfirst", "droplast", "first", "last"):
+        if rule.startswith(kind):
+            k = int(rule[len(kind) :])
+            return {
+                "first": signs[:k],
+                "last": signs[max(0, n - k) :],
+                "dropfirst": signs[k:],
+                "droplast": signs[: max(0, n - k)],
+            }[kind]
+    raise ValueError(f"cut rule is one of {CUT_RULES}, not {rule!r}")
+
+
+def item_units(signs: tuple[str, ...]) -> list[tuple[int, int]]:
+    """The units of an item as the canon spells words (rule 2): the a family (a, its i, one of n r l m) one unit."""
+    out, at = [], 0
+    while at < len(signs):
+        end = at + 1
+        if signs[at] == "a":
+            while end < len(signs) and signs[end] == "i":
+                end += 1
+            if end < len(signs) and signs[end] in A_FAMILY_TAILS:
+                end += 1
+        out.append((at, end))
+        at = end
+    return out
 
 
 def sign_under_thread(wheel: Wheel, pos: Position, m: np.ndarray, ring: int) -> np.ndarray:
@@ -701,6 +781,12 @@ class Composer:
         """
         if gap not in GAPS:
             raise ValueError(f"gap is one of {GAPS}, not {gap!r}")
+        if program.output in FIXED_CUTS:
+            if program.output not in self.wheel.cut_tables:
+                raise ValueError(
+                    f"the wheel has no table of the cut {program.output!r}: Wheel.add_cuts before Universe.of"
+                )
+            return self.cut_book(Program(program.input, program.steps, "item"), program.output, gap)
         ids = finish(self.wheel, self.position(program.input, program.steps), program.output)
         book = ids.reshape(len(self.wheel.settings), NP, program.choices)
         return with_gap_rule(book, gap, program.walk is not None)
@@ -710,7 +796,10 @@ class Composer:
         As codebook, with every cut the rule allows of the item hit: [settings, 17, choices x cuts], whole item first,
         -1 pads. `run`: cuts of the joined run; `item` and `sign` are one such book. A bench stays what it is.
         """
-        pos = self.position(program.input, program.steps)
+        return self.cut_book_at(self.position(program.input, program.steps), program, rule, gap)
+
+    def cut_book_at(self, pos: Position, program: Program, rule: str, gap: str = "letter") -> np.ndarray:
+        """cut_book from the position after the program's steps (computed once for many rules)."""
         tables = self.wheel.cut_tables[rule]
         width = max(max(t[0].shape[2], t[1].shape[2]) for t in tables.values())
         cells = np.full((len(pos.ring), width), -1, dtype=np.int64)

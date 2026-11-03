@@ -19,6 +19,7 @@ RemoteFox 2. 11. 2026: „zkusit prostě programy délky 1-3 co nejsou úplně r
 | `practical.py` | praktický test (brána před poolem): je zasazený text čitelně v tom, co lamač ukáže? |
 | `reserve.py` | rezerva pravdy proti falešnému klíči podle čtení (celé položky, pevný řez, řezy přes niť, volné řezy); falešné programy celého prostoru na vzorku |
 | `wave_cost.py` | cena vlny po rodinách (vzorek, jedno jádro x86) |
+| `cut_families.py` | pevné řezy jako rodiny: kontrolní čísla f58r, řezy řízené stavem, seznam `short_programs_w1cut.json`, cena, praktický test; sousední slova lišící se jen e/i |
 
 ## Co měření změnilo proti návrhu
 
@@ -143,3 +144,9 @@ Niť vychází ze středu znaku řady; zásah do mezery písmeno ztratí. Osa `-
 | celkem | | 5 369,6 | 14 742,9 |
 
 Úloha = hodina jádra; paměť pod 230 MB. Plné čtení jednoho programu 28 až 270 s. Pod řezy přes niť projde filtrem 65 až 100 % programů (celé položky 15 až 55 %).
+
+## Pevné řezy jako rodiny (3. 11.)
+
+RemoteFox: „souhlasím že bysme měli používat pevný řez, akorát nevím který“, „v textu pak kolem toho budou okainy ... kde to zase používá skoro celá slova“. Pevný řez je výstup programu (`steps.FIXED_CUTS`, `fixed_cut`): položka pod nití se v celém programu řeže jedním pravidlem, každé pravidlo samostatná rodina. Napřed pravidla, kde délku dává místo niti (`before`, `after`, `beforex`, `afterx`, `unit` = jednotka pod nití s rodinou `a` celou, `unitbefore`, `unitafter`), pak okna kolem niti (`wnext2`, `wprev2`, `waround3`), pak pevná délka od okraje (`first1..6`, `last1..6`, `dropfirst1..6`, `droplast1..6`). Kolo potřebuje jejich tabulku před vesmírem kusů (`Wheel(fixed_cuts=True)`); kniha pevného řezu je obyčejná kniha s jedním kusem v buňce. Volné řezy (`thread`, `free`) zůstávají jen jako srovnání.
+
+Kontrolní čísla f58r, seznam (12 029 programů, 2 629 základů cest), cena (pevný kvadrant a `any` 86 jádro-hodin, cesty 30 000+) a praktický test (10 z 12 plantů čitelně) jsou v [data/results/2026-11-03_short_programs_cuts](../../../data/results/2026-11-03_short_programs_cuts/README.md). Jedno pevné pravidlo nenapíše `oil` vedle `okain` kromě znaku pod nití; řez řízený stavem „první kus slova od začátku položky po niť, zbytek znak pod nití“ ano. Čtení řezů řízených stavem ve VM není postavené.
