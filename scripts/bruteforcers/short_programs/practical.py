@@ -105,6 +105,15 @@ def main() -> None:
     print(box.header(sources.banner(sources.page(rd.PAGE))), flush=True)
     print(THRESHOLD, flush=True)
     cases = cases_of_the_test(args.kinds.split(","), args.seeds)
+    if args.only:
+        cases = [
+            c
+            for c in cases
+            if any(
+                case_name(c).startswith(f"{label}|") and case_name(c).endswith(f"|{seed}")
+                for label, seed in only_of(args.only)
+            )
+        ]
     print(f"plants: {len(cases)}; spaces: fixed, walks, any", flush=True)
     done = load_done(args.results)
     todo = [c for c in cases if case_name(c) not in done]
@@ -126,8 +135,13 @@ def parse_args() -> argparse.Namespace:
     p.add_argument(
         "--results", default="practical_rows.jsonl", help="one line per finished plant: a rerun goes on from it"
     )
+    p.add_argument("--only", default="", help="plants by label:seed, comma separated (a control run)")
     p.add_argument("--summary", action="store_true", help="only the summary of the rows in --results (a run cut off)")
     return p.parse_args()
+
+
+def only_of(text: str) -> list[tuple[str, str]]:
+    return [tuple(item.rsplit(":", 1)) for item in text.split(",")]
 
 
 def measure_label(data, rng):
@@ -449,21 +463,40 @@ def print_case(row: dict) -> None:
 
 
 def print_summary(rows: list[dict]) -> None:
+    """
+    Per kind of plant, on the space the plant belongs to. `screen`: what this test's cascade showed (a full reading on only
+    FULL programs). `full`: the true program read in full like the real wave reads everything: readable or not, and how many
+    of the shown programs have more bits than it (those shown were read less hard, so this is an estimate).
+    """
     print(
-        "\nsummary per kind of plant (plants with a readable text on the screen of its own space / plants drawn; worst first readable place):"
+        f"\nsummary, readable = up to duplicates >= {READABLE_UP_TO_DUPLICATES} and exactly >= {READABLE_EXACT}; own space of the plant:"
     )
     kinds: dict[str, list[dict]] = {}
     for row in rows:
         kinds.setdefault(row["label"], []).append(row)
     for label, group in sorted(kinds.items()):
         drawn = [r for r in group if not r.get("no_draw")]
-        for name in ("fixed", "walks"):
-            places = [r["spaces"][name]["first_readable"] for r in drawn]
-            hits = [p for p in places if p is not None]
-            print(
-                f"  {label:18s} {name:6s} {len(hits)}/{len(drawn)} (no draw {len(group) - len(drawn)}), places {sorted(hits)}",
-                flush=True,
-            )
+        name = "walks" if label.startswith("walk") else "fixed"
+        places = [r["spaces"][name]["first_readable"] for r in drawn]
+        hits = sorted(p for p in places if p is not None)
+        full = [full_reading(r, name) for r in drawn]
+        readable = sorted(place for ok, place, _ in full if ok)
+        mean_read = np.mean([r["ceiling"]["of_read"] for r in drawn]) if drawn else 0.0
+        share = np.mean([r["ceiling"]["share_read"] for r in drawn]) if drawn else 0.0
+        print(
+            f"  {label:18s} screen {len(hits)}/{len(drawn)} places {hits} | full reading readable {len(readable)}/{len(drawn)} places {readable} | "
+            f"true key readable {sum(c for _, _, c in full)}/{len(drawn)} | of words read {mean_read:.3f}, words' letters read {share:.2f} | no draw {len(group) - len(drawn)}",
+            flush=True,
+        )
+
+
+def full_reading(row: dict, space: str) -> tuple[bool, int, bool]:
+    """Whether the true program read in full is readable, its place by bits among what is stored, the true key's readability."""
+    c = row["ceiling"]
+    ok = c["up"] >= READABLE_UP_TO_DUPLICATES and c["exact"] >= READABLE_EXACT
+    place = 1 + sum(r.get("value", -1e12) > c["value"] + 0.5 for r in row["spaces"][space]["screen"])
+    true_ok = c["true_up"] >= READABLE_UP_TO_DUPLICATES and c["true_exact"] >= READABLE_EXACT
+    return ok, place, true_ok
 
 
 if __name__ == "__main__":

@@ -14,7 +14,11 @@ RemoteFox 2. 11. 2026: „zkusit prostě programy délky 1-3 co nejsou úplně r
 | `plant.py`, `gate.py` | plant ve tvaru f58r a brána (kulatá cesta) |
 | `unit_test.py` | unittest lamače: program pozpátku, neznámá záměna i nastavení, až na duplikáty, po losech a startech |
 | `short_programs.py` | `list` (seznam → `scripts/short_programs_w1.json`), `run` (úloha), `jobs` |
-| `short_programs_floor.py` | výstup na koukání: nejlepší programy, přiřazení znak → písmeno, odstavec 1 v latince vedle slov v abecedě kola |
+| `short_programs_floor.py` | výstup na koukání: programy podle V (bity nejlepší cesty), `any` ve vlastní tabulce, staré pořadí `gain_order` vedle, přiřazení znak → písmeno, odstavec 1 v latince, slova na `q-` |
+| `cascade.py` | co lamač ukáže v testu na plantu: pokrytí slov, síto cest, ploché čtení, rychlý a plný rovnák, pořadí podle V |
+| `practical.py` | praktický test (brána před poolem): je zasazený text čitelně v tom, co lamač ukáže? |
+| `reserve.py` | rezerva pravdy proti falešnému klíči podle čtení (celé položky, pevný řez, řezy přes niť, volné řezy); falešné programy celého prostoru na vzorku |
+| `wave_cost.py` | cena vlny po rodinách (vzorek, jedno jádro x86) |
 
 ## Co měření změnilo proti návrhu
 
@@ -90,3 +94,52 @@ Začínají, kde se opakuje řada: místa 1, 18, 35, 52 (`box.sources.wheel`; ú
 - `any` nemá na vlastním plantu zisk (−30 bitů, 0,15 písmen): kandidáta nedává, proto vlastní job soubor.
 - Přísné pravidlo: z 218 programů je 135 `any`, tedy bez prokázané síly, a 83 s jedním kvadrantem; program brány pod přísným pravidlem nemá žádné nastavení.
 - Program, který píše každé slovo zvlášť a přes slova nic nenese, nemá `gain_words`; kandidátem tu být nemůže. Čte se z tabulky podle `gain_order`.
+
+## Stav po kvadrantech (3. 11.)
+
+RemoteFox 3. 11.: „stav = posouváš se po kvadrantech. tzn třeba první písmeno vezmeš z kvadrantu 1. pak pokračuješ na kvadrantu 2.“ Vstup programu je pak cesta po kvadrantech (`steps.Walk`), zbytek programu (kroky, výstup) stejný. Klíč je jeden: znak řady je písmeno ve všech kvadrantech, protože místo k v kvadrantu = písmeno k.
+
+**Co je ve výčtu** (`steps.walks`, vše jako samostatné programy, nic se nevybírá):
+
+| rodina | co | cest (perioda ≤ 4) |
+|---|---|---|
+| `para` | jeden kvadrant na odstavec, volný | 1 |
+| `next`, `prev`, `opp` × `letter`, `word`, `line` | +1, −1, +2 po písmeni, slově, řádku, start volný | 9 |
+| `p…` × hodiny | každý pevný cyklus kvadrantů do periody 4, start volný | 246 |
+| `p….letter.word`, `p….letter.line`, `p….word.line` | každá posloupnost od začátku slova nebo řádku (sem patří +1, −1, +2 se započítaným startem) | 936 |
+| `*.driven` | posun podle místa řady, nastavení podle místa, šibenice na řadě, délky kusu, šibenice v kusu | 5 |
+
+Programů = 327 základů (kroky a výstup; knihy `any` různé i po otočení o kvadrant, `next2` jen přejmenuje kvadranty) × 1 197 cest = 391 419. Perioda 5: 1 592 163, 6: 6 193 053, 8: 96 602 013. **Nevyjmenováno:** posun libovolnou funkcí znaku nebo kusu (4^17, 4^25 funkcí); krok po odstavci s vázaným startem (pohlcený `para`); písmeno v mezeře, které stav posune nebo přeskočí do dalšího kvadrantu (čtení ho nevidí, chtělo by `CHOOSE` přes skryté písmeno; ×2, další vlna).
+
+**Čtení.** VM2 drží fázi v registru vedle nastavení (`reading.compiled_walk`); po slově, které se nepřečte, se fáze u hodin po písmeni zvolí znovu (slovo skrylo, kolik mělo písmen). Kulatá cesta (plant dopředu, VM2 pozpátku) sedí pro všech 17 tvarů rodin (`tests/bruteforcers/test_short_programs_walks.py`). Jiná cesta pod stejným nastavením přečte z odstavce 70 % slov, pravá 100 %.
+
+**Klíč nad kusy** (`pieces.py`): token je kus v kvadrantu, ve kterém stál (u posunu podle místa i s kvadrantem po něm), takže jedna záměna přes víc tokenů. Kvadrant tokenu dává čtení (Viterbi), ne součet: kvadrant je slovy skoro určený. Jmenovatele trigramů se sčítají jen přes kvadrant třetího tokenu a jen přes to, co text má; u pevných programů vychází skóre stejně jako dřív na 1e-12. `straighten.Tables` čte pod cestou každé různé nastavení: pokrytí slov sjednocené přes kvadranty má na plantu ve shodě 8 až 20 základů a pravé nastavení u prvního stavového plantu mezi vybranými 24 nebylo.
+
+## Řezy (3. 11.)
+
+RemoteFox: „dostaneš z obálky různé varianty a počítáš to pro všechny“. Čtení přes řezy: kniha programu nese u písmene každý úsek zasažené položky, který vede přes niť (`thread`), každý úsek položky (`free`), nebo jeden pevný řez (`before` = po niť včetně, `after` = od niti), celá položka první (`steps.cuts_at`). Mříž je tatáž `lattices.build(..., pieces="world")` nad vesmírem se všemi úseky: 390 kusů místo 94, 11,2 úseku na typ slova místo 6,4. Rozklad slova na kusy dává čtení, ne součet; součet přes všechny rozklady a místa je `straighten.path_sum` (režim `sum` stroje).
+
+**Kontrolní číslo:** slov f58r napsatelných jen z celých položek 61,4 %, s řezy 100 % (obálka: 373 tokenů, všechny rozložitelné, 4 736 rozkladů, medián 8, nejvýš 168). Slov na `q-` je na f58r 29 z 373 (7,8 %); `q` stojí jen v `qokar`.
+
+## Praktický test (3. 11., nahrazuje „program musí být první“)
+
+`practical.py`: lamač dostane plant, nezná program, klíč ani nastavení; čitelně = až na duplikáty ≥ 0,85 a přesně ≥ 0,70 písmen (práh v hlavičce výpisu před během, s příklady latinkou). Pořadí na obrazovce podle V. Test běží kaskádou (`cascade.py`: plné čtení jen na 2 nejlepších podle rychlého), aby se vešel do stroje; skutečná vlna (`short_programs run`) dává plné čtení každému programu, který projde filtrem nesmyslů. Souhrn proto ukazuje vedle obrazovky i „plné čtení pravého programu“. Výpis `data/results/2026-11-03_short_programs_walks/`.
+
+## Míření niti a P-A (3. 11.)
+
+Niť vychází ze středu znaku řady; zásah do mezery písmeno ztratí. Osa `--aim`: `middle` (dosud), `start`, `end`, `nearest` (v mezeře vezme nejbližší položku). Přes 40 800 programů (bez `any`): živých 12 079 / 12 205 / 12 223 / 14 342, různých knih 913 / 908 / 909 / 3 077, písmen v mezeře 0,217 / 0,219 / 0,225 / 0,147. Pravidlo P-A (`docs/smer.md`; RemoteFox 3. 11.): program musí aspoň jednou z řady na jiný prstenec; ven 6 840 tvarů, v seznamu 1 480 programů místo 1 519, základů 327 místo 336. P-B (`find` na prstenci) jen sloupec `same_sign`.
+
+## Cena první vlny (3. 11., `wave_cost_run.txt`, vzorek: filtr na 20, plné čtení na 2 programech na rodinu)
+
+| rodina | programů | jádro-hodin, celé položky | jádro-hodin, řezy přes niť |
+|---|---|---|---|
+| pevný kvadrant | 907 | 3,9 | 35,7 |
+| `any` (vlastní tabulka) | 573 | 1,4 | 24,9 |
+| `para` | 327 | 2,4 | 7,9 |
+| +1, −1, +2 (písmeno, slovo, řádek) | 2 943 | 28,0 | 85,6 |
+| cykly do periody 4 | 80 442 | 949,6 | 3 242,8 |
+| posloupnosti od začátku slova nebo řádku | 306 072 | 4 358,6 | 11 305,7 |
+| řízené | 1 635 | 25,7 | 40,3 |
+| celkem | | 5 369,6 | 14 742,9 |
+
+Úloha = hodina jádra; paměť pod 230 MB. Plné čtení jednoho programu 28 až 270 s. Pod řezy přes niť projde filtrem 65 až 100 % programů (celé položky 15 až 55 %).

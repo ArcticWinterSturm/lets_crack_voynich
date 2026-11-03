@@ -26,8 +26,8 @@ from bruteforcers.short_programs import reading as rd
 from bruteforcers.short_programs import scoring as sc
 from bruteforcers.short_programs import short_programs as lamac
 
-FILTER_SAMPLE = 30
-SCORE_SAMPLE = 4
+FILTER_SAMPLE = 20
+SCORE_SAMPLE = 2
 SEED = 5
 READERS = (None, "thread")
 

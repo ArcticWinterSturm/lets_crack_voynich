@@ -5,5 +5,4 @@ short_programs: run --inputs any --first 216 --count 72 --job short_programs_w1a
 short_programs: run --inputs any --first 288 --count 72 --job short_programs_w1any_0004
 short_programs: run --inputs any --first 360 --count 72 --job short_programs_w1any_0005
 short_programs: run --inputs any --first 432 --count 72 --job short_programs_w1any_0006
-short_programs: run --inputs any --first 504 --count 72 --job short_programs_w1any_0007
-short_programs: run --inputs any --first 576 --count 21 --job short_programs_w1any_0008
+short_programs: run --inputs any --first 504 --count 69 --job short_programs_w1any_0007

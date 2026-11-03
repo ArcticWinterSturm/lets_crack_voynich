@@ -1,0 +1,5 @@
+aim | programs with a setting | distinct books | settings alive, mean | letters in a gap, mean over live settings
+middle   | 12079 of 40800 | 913 | 202.8 | 0.217
+start    | 12205 of 40800 | 908 | 204.7 | 0.219
+end      | 12223 of 40800 | 909 | 203.4 | 0.225
+nearest  | 14342 of 40800 | 3077 | 261.1 | 0.147
