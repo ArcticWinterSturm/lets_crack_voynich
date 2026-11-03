@@ -191,9 +191,13 @@ def para_book(wheel: st.Wheel, program: ParaProgram, base: np.ndarray, opposite:
 
 
 def varies(book: np.ndarray) -> bool:
-    """Whether the varied half of a para_book differs from the copy anywhere (else it is the program itself)."""
+    """
+    Whether some setting of the varied half of a para_book writes and differs from the copy; else the program with the
+    step is the program itself (a varied half all in the gaps, as the opposite of ring 4, reads nothing more).
+    """
     half = len(book) // 2
-    return bool((book[:half] != book[half:]).any())
+    alive = (book[half:] >= 0).any((1, 2))
+    return bool(((book[:half] != book[half:]).any((1, 2)) & alive).any())
 
 
 def draw(
