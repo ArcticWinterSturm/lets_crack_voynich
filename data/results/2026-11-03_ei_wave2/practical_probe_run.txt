@@ -1,0 +1,83 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_practical
+registered 2026-11-03T11:03:10Z before any measurement; rule sha256 c70c29a846b0fe213154c74c8b40ba9ac6fcbd2fe9cd16df99adb23a7768e9e6
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_label",
+ "measure sha256": "86b3e39e95e5e4a52667c8121f7862037799adc0456bc11e88c65136d306bc91",
+ "name": "short_programs_practical",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "plants_not_readable <= 0",
+  "power": null,
+  "prediction": "Fixed quarter, whole items: favourable draws readable within the first few of the screen; valid draws as the unit test, some fail\n  on the wheel's collisions; with slips the ceiling itself is under the threshold on many plants.\nWalks: reads as well or better than fixed on what the text allows: a wrong walk cannot write the words at all, so false programs\n  should be fewer; on bases with many gaps a walk loses more letters, and the draw decides.\nCuts: the reading through thread cuts reads many more words for every program, so more false programs before the truth.\nAny: not recognised (its numbers are inflated).",
+  "show": []
+ },
+ "script": "practical.py",
+ "script sha256": "d6bc01d4ee59eacc9085e63e687f3189653d461779965c94fe98dc11053b7383",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Fixed quarter, whole items: favourable draws readable within the first few of the screen; valid draws as the unit test, some fail
+    on the wheel's collisions; with slips the ceiling itself is under the threshold on many plants.
+  Walks: reads as well or better than fixed on what the text allows: a wrong walk cannot write the words at all, so false programs
+    should be fewer; on bases with many gaps a walk loses more letters, and the draw decides.
+  Cuts: the reading through thread cuts reads many more words for every program, so more false programs before the truth.
+  Any: not recognised (its numbers are inflated).
+changes of the tool after an earlier look (known before this run):
+  none
+READABLE: up to duplicates >= 0.85 and exactly >= 0.7 of the letters written, words in order.
+Fixed before the first run from readings of old plants set beside the truth, in Latin (first words of paragraph 1):
+  1.00 / 0.93  truth to etple salii depecet popte cod alic ad e hocl   read  to etmpe salii demecet polte cod alic ad e hocl    readable
+  1.00 / 0.78  truth ine coici ecees isticne csecu ricu eomn ie c uo   read  ise coici ecees inticse csecu ricu eoms ie c uo     readable
+  0.92 / 0.76  truth u p p icia nsu a e ri a un e u na u e u a p a     read  u m d icia nsu m e ri d un d u nd u m u m a m       the edge
+  0.74 / 0.63  truth umd c run ttran s rn doi n m ultoc i am mai s     read  usu n dan teden c un dui n s artac i es sti c       not readable
+  0.69 / 0.48  truth i u ng it d i c e n hc i e nc i c u t u o r d     read  c u ni ci c i t e n fa d e nt i t u i u m a t       not readable
+(chance, a random key on the true settings: 0.17 to 0.33 up to duplicates).
+
+wave 2, variations searched: opposite, i+1, i-1, e+1, e-1
+With a step: readable where the same plant without the step would be (the true program's book holds the copy and the
+  variant), on the screen of all families at place 1 or near it; --search none reads the varied paragraphs badly or not at all.
+Without a step: as --search none, the same first readable place or a twin of the true program with a variation that reads
+  the same text above it; false programs with a variation may come before the truth where the draw is valid.
+plants: 1; spaces: fixed, walks, cuts, all
+ei i+1 fixed val    11 q1+opposite+next2+below+item~i+1@para left 0.162 pieces [6, 7, 5] written 606 | true key 1.000/0.558 program given 0.883/0.474 (of the words read 0.883, read 1.00) | fixed: first readable None, true at 1 | walks: first readable None, true at None | cuts: first readable None, true at None | all: first readable None, true at 1 | 1240 s
+    truth e s ho in e s s e c nt r c o p
+    read  r i do ra r e r e r at i c o r
+      fixed #1 q1+opposite+next2+below+item~i+1@para V   -1796.3 back 0.965/0.530 words 1.00
+      fixed #2 q1+opposite+next2+below+run~i+1@para V   -1796.3 back 0.965/0.530 words 1.00
+      fixed #3 q1+opposite+prev2+below+item~i+1@para V   -2552.2 back 0.408/0.163 words 0.93
+      fixed #4 q1+opposite+prev2+below+run~i+1@para V   -2552.2 back 0.408/0.163 words 0.93
+      fixed asked {'coverage': 4655, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 36.2, 'flat': 47.2, 'quick': 130.4, 'full': 138.5}; true program: coverage 1/4655, flat 1/60
+      walks #1 placeset.driven+below+item~i+1@para V   -3862.9 back 0.309/0.068 words 0.79
+      walks #2 placeset.driven+below+bench2+item~i+1@para V   -3869.6 back 0.233/0.071 words 0.79
+      walks #3 place.driven+below+bench2+item~i+1@para V   -4081.1 back 0.218/0.045 words 0.76
+      walks #4 placeset.driven+below+run~i+1@para V   -4083.6 back 0.193/0.053 words 0.77
+      walks asked {'coverage': 1674, 'screen': 168, 'flat': 20, 'dropped': 3, 'quick': 16, 'full': 2} seconds {'coverage': 23.6, 'screen': 96.2, 'flat': 89.1, 'quick': 130.2, 'full': 69.0}; true program: coverage 34/1674, screen out/168, flat out/17
+      cuts #1 q1+opposite+next2+below+unitafter~i+1@para V   -2894.7 back 0.345/0.116 words 0.90
+      cuts #2 q1+opposite+next2+below+after~i+1@para V   -3787.3 back 0.569/0.219 words 0.81
+      cuts #3 q1+opposite+next2+below+unitbefore~i+1@para V   -3815.7 back 0.371/0.114 words 0.81
+      cuts #4 q1+opposite+opposite2+below+unitbefore~i+1@para V   -4151.1 back 0.315/0.099 words 0.79
+      cuts asked {'coverage': 8832, 'flat': 60, 'dropped': 12, 'quick': 16, 'full': 2} seconds {'coverage': 80.7, 'flat': 52.8, 'quick': 118.0, 'full': 116.0}; true program: coverage out/8832, flat out/48
+      all #1 q1+opposite+next2+below+item~i+1@para V   -1796.3 back 0.965/0.530 words 1.00
+      all #2 q1+opposite+next2+below+run~i+1@para V   -1796.3 back 0.965/0.530 words 1.00
+      all #3 q1+opposite+prev2+below+item~i+1@para V   -2552.2 back 0.408/0.163 words 0.93
+      all #4 q1+opposite+prev2+below+run~i+1@para V   -2552.2 back 0.408/0.163 words 0.93
+      all asked {} seconds {'fixed': 352.4, 'walks': 408.1, 'cuts': 367.5}; true program: 
+
+summary, readable = up to duplicates >= 0.85 and exactly >= 0.7; own space of the plant:
+  ei i+1 fixed val   screen 0/1 places [] | full reading readable 0/1 places [] | true key readable 0/1 | of words read 0.883, words' letters read 1.00 | no draw 0
+                     first readable per family: fixed [], walks [], cuts []

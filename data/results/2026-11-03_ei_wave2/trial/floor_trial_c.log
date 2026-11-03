@@ -1,0 +1,50 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_ei
+registered 2026-11-03T17:39:51Z before any measurement; rule sha256 795b9410de1e9eef417e2a6c918a90539fd0d85bf7f9ba600bbea5b7b6b667f8
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.short_programs.scoring.score_program",
+ "measure sha256": "abab8413706d3a9aa7c4e00ba3a26ee87e4d64a1dbe57927870b32521c3c5b90",
+ "name": "short_programs_ei",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "Plants (practical.py --wave 2, before this job goes to the pool): the true program with its step first on the screen of\n  every family in 10 of 10, readable; the same program without the step under it.\nf58r: as wave 1, gain_order grows with the letters read whatever the program; a program with the step reads at least what\n  its copy reads (the copy's settings are half of its book), so the step alone lifts V by a little on many programs. No\n  program with z >= 3 on both gains over its family is the expected answer; a candidate must then read a second page.",
+  "show": [
+   "gain_order",
+   "gain_words",
+   "gain_c_dealt",
+   "gain_c_atoms",
+   "z"
+  ]
+ },
+ "script": "short_programs_ei.py",
+ "script sha256": "dd357ae4686cc48da48457281cf673ce75eb92a39577bf98e824f903407890cc",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants (practical.py --wave 2, before this job goes to the pool): the true program with its step first on the screen of
+    every family in 10 of 10, readable; the same program without the step under it.
+  f58r: as wave 1, gain_order grows with the letters read whatever the program; a program with the step reads at least what
+    its copy reads (the copy's settings are half of its book), so the step alone lifts V by a little on many programs. No
+    program with z >= 3 on both gains over its family is the expected answer; a candidate must then read a second page.
+changes of the tool after an earlier look (known before this run):
+  none
+place.driven+above+item~i-1@para   letters    65 DROPPED degenerate shape {'letters': 65, 'h1': 2.8869, 'h2': 0.1148, 'top2': 0.4462, 'again2': 0.0} 0.1s
+gallowsplace.driven+below+opposite+bench2+run~i-1@para letters    23 DROPPED reads_too_little shape {'letters': 23, 'h1': 2.3053, 'h2': 0.0, 'top2': 0.6087, 'again2': 0.0} 4.8s
+gallows.driven+find3+find4+thread1+item~i-1@para letters    49 DROPPED reads_too_little shape {'letters': 49, 'h1': 2.8475, 'h2': 0.6141, 'top2': 0.4286, 'again2': 0.0} 2.0s
+cheap stage: {'degenerate': 1, 'reads_too_little': 2} of 3 programs

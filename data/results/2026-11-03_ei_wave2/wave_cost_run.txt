@@ -1,0 +1,44 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+# opposite fixed: cheap 10, live 2, full [64]
+# opposite cuts: cheap 10, live 8, full [73]
+# opposite walks: cheap 10, live 2, full [60]
+# opposite driven: cheap 10, live 3, full [61]
+# i+1 fixed: cheap 10, live 0, full []
+# i+1 cuts: cheap 10, live 8, full [42]
+# i+1 walks: cheap 10, live 1, full [78]
+# i+1 driven: cheap 10, live 1, full [86]
+# i-1 fixed: cheap 10, live 0, full []
+# i-1 cuts: cheap 10, live 7, full [47]
+# i-1 walks: cheap 10, live 2, full [83]
+# i-1 driven: cheap 10, live 1, full [74]
+# e+1 fixed: cheap 10, live 3, full [68]
+# e+1 cuts: cheap 10, live 6, full [74]
+# e+1 walks: cheap 10, live 0, full []
+# e+1 driven: cheap 10, live 3, full [87]
+# e-1 fixed: cheap 10, live 4, full [187]
+# e-1 cuts: cheap 10, live 6, full [47]
+# e-1 walks: cheap 10, live 3, full [271]
+# e-1 driven: cheap 10, live 5, full [338]
+full record pooled per kind: cuts 57 s, driven 129 s, fixed 107 s, walks 123 s
+opposite fixed                     programs     422 | cheap  0.80 s, passes 0.20 | full    107 s pooled, peak 225 MB |      2.6 core-hours
+opposite cuts                      programs     697 | cheap  0.92 s, passes 0.80 | full     57 s pooled, peak 225 MB |      9.0 core-hours
+opposite walks                     programs    2394 | cheap  1.77 s, passes 0.20 | full    123 s pooled, peak 231 MB |     17.5 core-hours
+opposite driven                    programs    1330 | cheap  1.62 s, passes 0.30 | full    129 s pooled, peak 225 MB |     14.9 core-hours
+i+1 fixed                          programs     642 | cheap  0.95 s, passes 0.00 | full    107 s pooled, peak 0 MB |      0.2 core-hours
+i+1 cuts                           programs    1522 | cheap  0.96 s, passes 0.80 | full     57 s pooled, peak 234 MB |     19.6 core-hours
+i+1 walks                          programs    1926 | cheap  1.36 s, passes 0.10 | full    123 s pooled, peak 231 MB |      7.3 core-hours
+i+1 driven                         programs    1070 | cheap  1.05 s, passes 0.10 | full    129 s pooled, peak 234 MB |      4.1 core-hours
+i-1 fixed                          programs     445 | cheap  0.88 s, passes 0.00 | full    107 s pooled, peak 0 MB |      0.1 core-hours
+i-1 cuts                           programs     984 | cheap  0.95 s, passes 0.70 | full     57 s pooled, peak 235 MB |     11.1 core-hours
+i-1 walks                          programs    1494 | cheap  3.41 s, passes 0.20 | full    123 s pooled, peak 235 MB |     11.6 core-hours
+i-1 driven                         programs     830 | cheap  2.25 s, passes 0.10 | full    129 s pooled, peak 231 MB |      3.5 core-hours
+e+1 fixed                          programs     877 | cheap  1.11 s, passes 0.30 | full    107 s pooled, peak 231 MB |      8.1 core-hours
+e+1 cuts                           programs    1560 | cheap  1.45 s, passes 0.60 | full     57 s pooled, peak 235 MB |     15.4 core-hours
+e+1 walks                          programs    2880 | cheap  1.70 s, passes 0.00 | full    123 s pooled, peak 0 MB |      1.4 core-hours
+e+1 driven                         programs    1600 | cheap  2.57 s, passes 0.30 | full    129 s pooled, peak 238 MB |     18.4 core-hours
+e-1 fixed                          programs     790 | cheap  1.20 s, passes 0.40 | full    107 s pooled, peak 238 MB |      9.6 core-hours
+e-1 cuts                           programs    1420 | cheap  1.12 s, passes 0.60 | full     57 s pooled, peak 238 MB |     13.9 core-hours
+e-1 walks                          programs    2826 | cheap  2.44 s, passes 0.30 | full    123 s pooled, peak 241 MB |     30.9 core-hours
+e-1 driven                         programs    1570 | cheap  2.65 s, passes 0.50 | full    129 s pooled, peak 238 MB |     29.3 core-hours
+per variation: opposite 44, i+1 31, i-1 26, e+1 43, e-1 84 core-hours
+everything above: 228 core-hours

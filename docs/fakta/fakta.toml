@@ -4066,3 +4066,10 @@ fakt = "[Po slově na `-y` začíná slovo na `q` 1,81× častěji než jinde](.
 cisla = "po `-y` začíná `q` 3 483 z 12 652 slov (0,275) proti 0,152 v knize; `o` 0,91×, `s` 0,87×, `sh` 0,67×; sousedé w / `q`+w 94 proti 64,1 (z +4,3), `sh` 5 proti 13,7 (z −3,0); P + celá položka nad nulou jen na f76r (z +2,99 / +3,44), f58r a f66r z +0,8; `y` → `okeey` → `qokar`: rozdané kolo totéž v 8,5 % losů, přes posuny k = −3 až +3 nic nad oběma nulami"
 kontrola = "nuly: slova zamíchaná v řádku, posunuté hranice kvadrantů, náhodné položky, rozdané položky a otočený prstenec; jeho čtení, kde je, jinde ZL; `scripts/bruteforcers/short_programs/quarter_prefix.py`, `y_seam.py`"
 
+[[fakt]]
+kod = "I267"
+stav = "✔"
+sekce = "I"
+fakt = "[Krok e/i se stavem po odstavci je zapojený do lamače krátkých programů](../data/results/2026-11-03_ei_wave2/README.md): zasazený program s krokem je na obrazovce lamače první a čitelný, bez zapojení kroku jen zřídka; stav odstavce se volí na jeho začátku jako nastavení (kniha = nastavení dvakrát, opsaná a variovaná), program bez kroku tím nic neztratí"
+cisla = "praktický test (`opposite`, `i+1`, `i-1`, `e+1`; pevný kvadrant, cesta, pevný řez): čitelně na 1. místě 10 z 10, před zapojením 3 z 10; planty bez kroku 5 z 6 na 1. místě před i po; rezerva na 8 plantech s krokem: nalezený klíč čitelný při čtení bez kroku 2 z 8, s variantami jako volnou volbou 7 z 8, se stavem po odstavci 8 z 8; na plantech bez kroku dává stav totéž co čtení bez něj"
+kontrola = "planty `practical.py --wave 2` (10 s krokem, 1 bez losu, 6 bez kroku) a `reserve.py ei`, čistě bez chyb písaře, latina vynechaná z modelů, tvar f58r; test nástroje, o rukopisu neříká nic; tolerance chyb písaře v lamači zapojená není (I261)"

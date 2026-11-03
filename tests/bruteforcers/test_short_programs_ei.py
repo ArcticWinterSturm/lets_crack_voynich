@@ -191,3 +191,10 @@ def test_the_doubled_book_reads_as_the_machine_of_the_state(para_ctx, plain):
     machine = ei.read(para_ctx.universe, step_book[setting : setting + 1], page, None, program.step)
     assert doubled.words_read == machine.read.words_read == 1.0
     assert doubled.value == pytest.approx(machine.read.value)
+
+
+def test_a_varied_half_in_the_gaps_is_no_program_of_its_own(para_ctx):
+    """The opposite of ring 4 after find4 falls into gaps under every setting: nothing to read beyond the copy."""
+    book = para_ctx.book(ei.program_named("q1+find4+item~opposite@para"))
+    assert not (book[len(book) // 2 :] >= 0).any()
+    assert not ei.varies(book)
