@@ -1,0 +1,25 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+(before the run): the tolerance reads the slips' words that one unit spoils but not those with two or more
+          foreign units, and narrows the reserve on clean text; the free variants narrow it too; a step plant read without
+          its step loses the varied words.
+plant | reader | seed | true key: up/exact, words, V | found: up/exact, words, V | reserve V | gain over dealt | s
+q1+next2+thread4+item | exact | 1 | 1.000/0.927, 1.00, -4460.0 | 1.000/0.927, 1.00, -4460.0 | +0.0 | +544.9 | 90
+q1+next2+thread4+item | tolerance | 1 | 0.995/0.922, 1.00, -4456.6 | 0.285/0.253, 0.98, -5924.9 | +1468.4 | -744.4 | 77
+q1+next2+thread4+item | free opposite@para:01 | 1 | 0.950/0.879, 1.00, -4393.7 | 0.888/0.833, 1.00, -4368.8 | -24.9 | +366.8 | 115
+q1+next2+thread4+item | free e+1@para:01 | 1 | 0.998/0.925, 1.00, -4442.1 | 0.998/0.925, 1.00, -4442.1 | +0.0 | +637.8 | 94
+q1+next2+thread4+item + slips | exact | 1 | 0.757/0.707, 0.76, -6780.2 | 0.747/0.691, 0.76, -6785.2 | +5.0 | +487.1 | 73
+q1+next2+thread4+item + slips | tolerance | 1 | 0.951/0.884, 0.95, -5335.3 | 0.199/0.187, 0.90, -7322.7 | +1987.4 | -2263.3 | 75
+q1+find4+thread1+item + opposite@word:01 | exact | 1 | 0.538/0.538, 0.57, -6587.0 | 0.045/0.045, 0.57, -6599.2 | +12.3 | -36.8 | 27
+q1+find4+thread1+item + opposite@word:01 | free opposite@word:01 | 1 | 0.978/0.976, 1.00, -1899.3 | 0.970/0.968, 1.00, -1889.9 | -9.3 | +404.7 | 64 | state reading under the true settings: words [1.0, 1.0, 1.0]
+q1+find4+thread1+item + e+1@letter:01 | exact | 1 | 0.774/0.774, 0.83, -3770.8 | 0.771/0.771, 0.83, -3771.7 | +0.9 | +287.5 | 40
+q1+find4+thread1+item + e+1@letter:01 | free e+1@letter:01 | 1 | 1.000/1.000, 1.00, -2016.7 | 1.000/1.000, 1.00, -2016.7 | +0.0 | +517.3 | 56 | state reading under the true settings: words [1.0, 1.0, 1.0]
+q1+next2+thread4+item | exact | 2 | 1.000/0.938, 1.00, -4575.2 | 1.000/0.938, 1.00, -4575.2 | +0.0 | +690.2 | 89
+q1+next2+thread4+item | tolerance | 2 | 0.998/0.935, 1.00, -4569.5 | 0.185/0.168, 0.96, -6743.7 | +2174.2 | -1656.1 | 69
+q1+next2+thread4+item | free opposite@para:01 | 2 | 0.954/0.889, 1.00, -4498.4 | 0.941/0.876, 1.00, -4487.2 | -11.2 | +367.7 | 107
+q1+next2+thread4+item | free e+1@para:01 | 2 | 1.000/0.938, 1.00, -4575.2 | 1.000/0.938, 1.00, -4575.2 | +0.0 | +532.6 | 93
+q1+next2+thread4+item + slips | exact | 2 | 0.751/0.696, 0.78, -6706.4 | 0.711/0.670, 0.78, -6726.3 | +19.8 | +329.4 | 71
+q1+next2+thread4+item + slips | tolerance | 2 | 0.950/0.883, 0.96, -5467.8 | 0.224/0.195, 0.93, -7329.4 | +1861.5 | -2324.4 | 75
+q1+find4+thread1+item + opposite@word:01 | exact | 2 | 0.552/0.552, 0.54, -6866.2 | 0.200/0.200, 0.54, -6835.4 | -30.8 | +79.7 | 26
+q1+find4+thread1+item + opposite@word:01 | free opposite@word:01 | 2 | 0.961/0.959, 1.00, -1953.4 | 0.948/0.946, 1.00, -1943.3 | -10.1 | +341.2 | 64 | state reading under the true settings: words [1.0, 1.0, 1.0]
+q1+find4+thread1+item + e+1@letter:01 | exact | 2 | 0.782/0.782, 0.83, -3800.4 | 0.770/0.770, 0.83, -3788.9 | -11.5 | +398.3 | 38
+q1+find4+thread1+item + e+1@letter:01 | free e+1@letter:01 | 2 | 1.000/1.000, 1.00, -2078.0 | 0.988/0.988, 1.00, -2068.6 | -9.4 | +462.9 | 50 | state reading under the true settings: words [1.0, 1.0, 1.0]

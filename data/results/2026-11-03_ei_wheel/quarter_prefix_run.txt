@@ -1,0 +1,57 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 17db0a3f0fd3 (remotefox), remotefox/cteni/f58r.txt 470f1744f345 (remotefox), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 7ed4e348782d (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+profile wheel, draws 500, seed 20261103
+Prediction (written before the run): ring 1's quarter-first letters are s, sh, o, q; o and s start many words anyway, so P + item will cover more than null 2 only if q, sh, s are special; the shifted borders draw the same kind of letters, so z near 0 means the borders do not matter.
+## A) The first item lying whole inside each row quarter
+| quarter | border | ring 1 (every setting) | first letter | item before it (over the border) |
+|---|---|---|---|---|
+| 1 | 308.55 | r1:1 `saly` 311.60-321.00 | `s` | r1:0 `v` 308.25-310.05 |
+| 2 | 46.25 | r1:17 `sh` 55.40-58.45 | `sh` | r1:16 `rkedam` 43.80-52.45 |
+| 3 | 135.2 | r1:28 `oty` 143.80-147.70 | `o` | r1:27 `dkals` 133.35-141.90 |
+| 4 | 219.85 | r1:39 `qokar` 222.30-231.45 | `q` | r1:38 `daram` 211.55-220.10 |
+
+ring 3 over 273 settings: first letters of the quarter-first items (settings with it)
+- quarter 1: drawn r3:1 `otey`; `o` 106, `d` 46, `sh` 19, `v` 17, `k` 15, `a` 14, `y` 14, `l` 11, `x` 7, `ch` 7, `s` 7, `` 5, `t` 5
+- quarter 2: drawn r3:10 `dkedar`; `d` 112, `o` 30, `sh` 19, `v` 19, `k` 19, `y` 14, `a` 13, `l` 12, `x` 10, `ch` 8, `s` 7, `` 5, `t` 5
+- quarter 3: drawn r3:18 `x`; `x` 77, `d` 47, `o` 33, `k` 18, `sh` 17, `v` 17, `y` 13, `a` 13, `l` 11, `s` 9, `ch` 7, `t` 6, `` 5
+- quarter 4: drawn r3:24 `dal`; `d` 114, `o` 33, `sh` 20, `v` 19, `k` 16, `a` 15, `y` 13, `l` 10, `x` 8, `ch` 8, `s` 7, `t` 5, `` 5
+
+ring 4 over 273 settings: first letters of the quarter-first items (settings with it)
+- quarter 1: drawn r4:2 `l`; `o` 57, `l` 31, `s` 24, `x` 24, `d` 24, `sh` 19, `y` 18, `a` 18, `t` 12, `r` 10, `e` 7, `k` 6, `m` 6, `` 5, `v` 4, `` 4, `f` 4
+- quarter 2: drawn r4:14 `x`; `o` 54, `l` 31, `x` 25, `d` 24, `s` 23, `a` 22, `y` 19, `sh` 19, `t` 13, `r` 11, `f` 6, `e` 6, `` 5, `k` 4, `v` 4, `` 4, `m` 3
+- quarter 3: drawn r4:24 `s`; `o` 56, `s` 29, `l` 29, `sh` 25, `d` 22, `a` 21, `x` 21, `y` 16, `t` 12, `r` 9, `e` 6, `k` 5, `f` 5, `` 5, `` 4, `m` 4, `v` 4
+- quarter 4: drawn r4:31 `sheky`; `o` 60, `l` 28, `d` 24, `a` 23, `s` 22, `x` 21, `sh` 19, `y` 15, `r` 13, `t` 11, `e` 7, `v` 7, `k` 6, `` 6, `` 5, `f` 4, `m` 2
+
+## B) Words as P + whole item, P = ['o', 'q', 's', 'sh'] (ring 1's quarter-first letters)
+| page | words | P+item | P+item+x | P+item, x inside | item alone | item+x | null 1 shifted borders P+item (+x): mean, z | null 2 random items: mean, z | P = any letter: P+item (+x) |
+|---|---|---|---|---|---|---|---|---|---|
+| f58r | 373 | 18 | 20 | 36 | 55 | 31 | 25.8, +0.81 | 24.8, +0.91 | 99 |
+  f58r written by the rule: `or` (P+item), `shoty` (P+item), `qor` (+x), `saiin` (P+item), `shom` (+x), `shar` (P+item), `ote` (+x), `sy` (P+item), `shar` (P+item), `ol` (P+item), `oly` (+x), `oly` (+x), `shal` (+x), `shol` (+x), `odaiin` (P+item), `qotey` (P+item), `oty` (+x), `shol` (+x), `sar` (P+item), `oar` (P+item), `or` (P+item), `oty` (+x), `sar` (P+item), `omy` (+x), `or` (P+item), `ol` (P+item), `qokal` (P+item), `qokaly` (+x), `qokaly` (+x), `shol` (+x), `shokal` (P+item), `qockhy` (P+item), `qokaly` (+x)
+| f76r | 561 | 59 | 40 | 80 | 57 | 41 | 46.3, +2.99 | 44.4, +3.44 | 168 |
+  f76r written by the rule: `qol` (+x), `qokeey` (P+item), `qokeey` (P+item), `qokey` (P+item), `shky` (+x), `shol` (+x), `qoty` (P+item), `ol` (P+item), `qokeey` (P+item), `or` (P+item), `or` (P+item), `or` (P+item), `qokal` (P+item), `qokeey` (P+item), `shed` (+x), `ol` (P+item), `sal` (+x), `oty` (+x), `shdy` (+x), `qa` (P+item), `ol` (P+item), `saiin` (P+item), `sar` (P+item), `qokeey` (P+item), `qotey` (P+item), `shey` (+x), `qokeey` (P+item), `qokeey` (P+item), `qo` (P+item), `qokey` (P+item), `qo` (P+item), `ot` (P+item), `qotaly` (+x), `qokey` (P+item), `qol` (+x), `qokey` (P+item), `qokeey` (P+item), `shey` (+x), `qokey` (P+item), `oly` (+x), `ol` (P+item), `shey` (+x), `qo` (P+item), `qokey` (P+item), `shy` (P+item), `shy` (P+item), `qo` (P+item), `shey` (+x), `ol` (P+item), `shey` (+x), `shey` (+x), `oly` (+x), `qokal` (P+item), `qol` (+x), `qokal` (P+item), `ol` (P+item), `oly` (+x), `qokal` (P+item), `oty` (+x), `qokey` (P+item), `shdy` (+x), `sor` (+x), `oty` (+x), `qokey` (P+item), `qokal` (P+item), `shey` (+x), `qotal` (P+item), `sor` (+x), `shey` (+x), `qokey` (P+item), `oly` (+x), `qoty` (P+item), `ol` (P+item), `qo` (P+item), `or` (P+item), `shey` (+x), `or` (P+item), `oky` (+x), `saiin` (P+item), `qokal` (P+item), `saiin` (P+item), `oky` (+x), `shol` (+x), `oky` (+x), `sal` (+x), `shdy` (+x), `shey` (+x), `sal` (+x), `saiin` (P+item), `qol` (+x), `ol` (P+item), `shed` (+x), `or` (P+item), `or` (P+item), `ol` (P+item), `qokeey` (P+item), `or` (P+item), `shdy` (+x)
+| f66r | 287 | 15 | 16 | 26 | 25 | 13 | 23.1, +0.81 | 23.1, +0.79 | 75 |
+  f66r written by the rule: `qokal` (P+item), `qokees` (P+item), `shdy` (+x), `qotey` (P+item), `qokeeody` (+x), `qokeeody` (+x), `qokeey` (P+item), `qopaiin` (P+item), `shky` (+x), `shdy` (+x), `shor` (+x), `qoty` (P+item), `ol` (P+item), `shed` (+x), `shor` (+x), `shes` (+x), `shofol` (P+item), `ol` (P+item), `oky` (+x), `ol` (P+item), `oly` (+x), `shol` (+x), `shol` (+x), `ol` (P+item), `shey` (+x), `ol` (P+item), `qokaly` (+x), `qotal` (P+item), `qokey` (P+item), `qokal` (P+item), `shey` (+x)
+
+The example qokeey qokey qokeed okedy (f76r.3):
+- `qokeey`: ['P+item', 'P+item, x inside']; without P: -
+- `qokey`: ['P+item']; without P: -
+- `qokeed`: not by the rule; without P: -
+- `okedy`: not by the rule; without P: -
+
+## C) First letters as q (whole manuscript, 35048 words, 12652 words after a word ending in y)
+| first letter | words | share | after -y | ratio after -y | neighbours w / P+w | shuffled in line mean | z |
+|---|---|---|---|---|---|---|---|
+| `o` (ring 1 quarter-first) | 7190 | 0.205 | 2349 | 0.91 | 42 | 31.1 | +2.4 |
+| `ch` | 5631 | 0.161 | 1608 | 0.79 | 48 | 39.0 | +1.7 |
+| `q` (ring 1 quarter-first) | 5326 | 0.152 | 3483 | 1.81 | 94 | 64.1 | +4.3 |
+| `d` | 3290 | 0.094 | 1231 | 1.04 | 34 | 44.3 | -1.9 |
+| `sh` (ring 1 quarter-first) | 3065 | 0.087 | 739 | 0.67 | 5 | 13.7 | -3.0 |
+| `a` | 1806 | 0.052 | 110 | 0.17 | 8 | 5.6 | +1.1 |
+| `y` | 1743 | 0.050 | 351 | 0.56 | 15 | 11.2 | +1.2 |
+| `t` | 1435 | 0.041 | 508 | 0.98 | 19 | 15.7 | +1.0 |
+| `l` | 1408 | 0.040 | 799 | 1.57 | 21 | 20.4 | +0.1 |
+| `k` | 1387 | 0.040 | 576 | 1.15 | 26 | 17.4 | +2.4 |
+| `s` (ring 1 quarter-first) | 1190 | 0.034 | 373 | 0.87 | 9 | 12.4 | -1.1 |
+| `p` | 649 | 0.019 | 145 | 0.62 | 6 | 4.2 | +0.9 |
+| `r` | 486 | 0.014 | 258 | 1.47 | 3 | 4.7 | -0.9 |
+| `e` | 181 | 0.005 | 47 | 0.72 | 0 | 0.0 | +nan |
+| `f` | 140 | 0.004 | 47 | 0.93 | 0 | 0.5 | -0.9 |

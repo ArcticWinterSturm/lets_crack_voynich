@@ -1,0 +1,75 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 17db0a3f0fd3 (remotefox), remotefox/cteni/f58r.txt 470f1744f345 (remotefox), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 7ed4e348782d (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+profile wheel, draws 1000, seed 20261103
+Prediction (written before the run): one place (y under okeey, qokar two on) is likely chance; over all last letters and offsets the hits will sit near the null; if the seam came from this step, one offset k would stand out above both nulls.
+
+## 1) The row's y and ring 1
+- row place 15 y at 29.57: over it r1:13 `defo` 30.20-35.15; -3 r1:10 `m`, -2 r1:11 `sos`, -1 r1:12 `okey`, +0 r1:13 `defo`, +1 r1:14 `f`, +2 r1:15 `o`, +3 r1:16 `rkedam`
+- row place 32 y at 120.95: over it r1:26 `dshdy` 123.00-130.30; -3 r1:23 `y`, -2 r1:24 `daiir`, -1 r1:25 `otey`, +0 r1:26 `dshdy`, +1 r1:27 `dkals`, +2 r1:28 `oty`, +3 r1:29 `pchchy`
+- row place 49 y at 207.12: over it r1:37 `okeey` 202.30-209.30; -3 r1:34 `karody`, -2 r1:35 `v`, -1 r1:36 `r`, +0 r1:37 `okeey`, +1 r1:38 `daram`, +2 r1:39 `qokar`, +3 r1:40 `okal`
+- row place 66 y at 290.95: over it r1:49 `sher` 289.00-295.85; -3 r1:46 `dydas`, -2 r1:47 `o`, -1 r1:48 `k`, +0 r1:49 `sher`, +1 r1:50 `saiin`, +2 r1:0 `v`, +3 r1:1 `saly`
+
+## 2) Next word's first letter from ring 1, k items on (25615 pairs; 5303 pairs whose first word ends off the row)
+| k | hits | expected (independence) | dealt items: mean, z | turned ring: mean, z |
+|---|---|---|---|---|
+| -3 | 5914 | 5473 | 6924, -0.67 | 6565, -0.49 |
+| -2 | 7310 | 7598 | 6975, +0.23 | 6874, +0.30 |
+| -1 | 7478 | 7458 | 6923, +0.37 | 6979, +0.33 |
+| +0 | 7975 | 9110 | 6905, +0.71 | 6967, +0.63 |
+| +1 | 6299 | 5362 | 6928, -0.42 | 7140, -0.54 |
+| +2 | 9846 | 8308 | 6957, +1.92 | 6845, +2.07 |
+| +3 | 6493 | 6376 | 7000, -0.34 | 6789, -0.25 |
+
+-y pairs: 12652; next word starts with q: 3483 (0.275), q overall 0.172
+| k | predicted after y | hits after y | dealt mean, z | turned mean, z |
+|---|---|---|---|---|
+| -3 | d, k, m, y | 2163 | 3336, -0.90 | 3149, -0.89 |
+| -2 | d, o, s, v | 3953 | 3360, +0.47 | 3362, +0.47 |
+| -1 | k, o, r | 3183 | 3329, -0.11 | 3349, -0.12 |
+| +0 | d, o, sh | 4319 | 3274, +0.82 | 3383, +0.75 |
+| +1 | d, f, s | 1651 | 3350, -1.30 | 3526, -1.47 |
+| +2 | o, q, v | 5832 | 3316, +1.93 | 3312, +1.92 |
+| +3 | o, p, r, s | 3125 | 3405, -0.22 | 3165, -0.04 |
+
+q predicted after y at k = +2 on the wheel: True; on dealt wheels 0.085 of draws (ring 1 has one item starting with q)
+
+## Axis: ring 1 turned against the row by clicks (68 positions, 0 = as drawn)
+| k | all pairs: hits as drawn, rank of drawn among 68 (1 = most), best click | -y -> q: hits as drawn, rank, clicks with q predicted after y |
+|---|---|---|
+| -3 | 5914, 46/68, click 26 (11011) | 0, 4/68, 3 clicks |
+| -2 | 7310, 25/68, click 44 (10250) | 0, 6/68, 5 clicks |
+| -1 | 7478, 24/68, click 46 (11591) | 0, 7/68, 6 clicks |
+| +0 | 7975, 19/68, click 11 (10557) | 0, 8/68, 7 clicks |
+| +1 | 6299, 47/68, click 51 (12258) | 0, 9/68, 8 clicks |
+| +2 | 9846, 3/68, click 53 (11105) | 3483, 1/68, 7 clicks |
+| +3 | 6493, 40/68, click 16 (10629) | 0, 5/68, 4 clicks |
+
+## Every y of the wheel (26) to qokar r1:39: fewest steps (thread / opposite one, each item along ring 1 one)
+| y | item | angle | fewest steps | share of settings with <= 2 |
+|---|---|---|---|---|
+| r1:1 | `saly` | 319.8 | 13 | 0.00 |
+| r1:12 | `okey` | 26.2 | 3 | 0.00 |
+| r1:21 | `yty` | 90.2 | 8 | 0.00 |
+| r1:21 | `yty` | 94.1 | 8 | 0.00 |
+| r1:23 | `y` | 101.1 | 9 | 0.00 |
+| r1:25 | `otey` | 119.5 | 12 | 0.00 |
+| r1:26 | `dshdy` | 129.2 | 13 | 0.00 |
+| r1:28 | `oty` | 147.2 | 11 | 0.00 |
+| r1:29 | `pchchy` | 155.7 | 10 | 0.00 |
+| r1:34 | `karody` | 191.5 | 5 | 0.00 |
+| r1:37 | `okeey` | 208.5 | 2 | 1.00 |
+| r1:46 | `dydas` | 272.8 | 7 | 0.00 |
+| r2:14 | `y` | 29.6 | 26 | 0.00 |
+| r2:31 | `y` | 121.0 | 14 | 0.00 |
+| r2:48 | `y` | 207.1 | 3 | 0.00 |
+| r2:65 | `y` | 290.9 | 11 | 0.00 |
+| r3:1 | `otey` | 324.8 | 1 | 0.07 |
+| r3:2 | `ofchey` | 340.7 | 1 | 0.06 |
+| r3:11 | `yf` | 68.3 | 1 | 0.06 |
+| r3:14 | `y` | 97.7 | 1 | 0.06 |
+| r3:17 | `chety` | 140.7 | 1 | 0.05 |
+| r4:11 | `y` | 31.8 | 1 | 0.08 |
+| r4:21 | `y` | 113.0 | 1 | 0.08 |
+| r4:26 | `y` | 153.1 | 1 | 0.08 |
+| r4:31 | `sheky` | 242.3 | 1 | 0.07 |
+| r4:32 | `oteeody` | 267.9 | 1 | 0.07 |
+y places within 2 steps of qokar: 11 of 26; qokar at a random place of ring 1: mean 12.0, z -0.64

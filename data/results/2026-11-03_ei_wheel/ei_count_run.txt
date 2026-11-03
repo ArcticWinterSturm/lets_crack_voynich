@@ -1,0 +1,19 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 17db0a3f0fd3 (remotefox), remotefox/cteni/f58r.txt 470f1744f345 (remotefox), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 7ed4e348782d (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+pieces the wave writes: 94 whole, 390 through thread cuts; 669 (piece, opposite) cells
+| text | pairs | e/i step over whole pieces | over thread cuts | opposite | any of them | none |
+|---|---|---|---|---|---|---|
+| f58r | 2 of 332 | 1 | 2 | 0 | 2 | 0 |
+| f76r | 4 of 514 | 4 | 4 | 1 | 4 | 0 |
+| f66r | 4 of 255 | 2 | 4 | 0 | 4 | 0 |
+| whole manuscript | 234 of 30918 | 147 | 197 | 12 | 197 | 37 |
+
+- f58r.16 `ar` `air` (i): ['e/i', 'e/i cuts']
+- f58r.29 `chal` `cheal` (e): ['e/i cuts']
+- f76r.3 `qokeey` `qokey` (e): ['e/i', 'e/i cuts', 'opposite']
+- f76r.26 `qokaiin` `okain` (i+q): ['e/i', 'e/i cuts']
+- f76r.52 `qokedy` `qokeedy` (e): ['e/i', 'e/i cuts']
+- f76r.52 `qokeedy` `qokedy` (e): ['e/i', 'e/i cuts']
+- f66r.51 `okedy` `qokeedy` (e+q): ['e/i', 'e/i cuts']
+- f66r.53 `chdy` `chedy` (e): ['e/i cuts']
+- f66r.54 `qokeeody` `qokeody` (e): ['e/i', 'e/i cuts']
+- f66r.70 `sheol` `shol` (e): ['e/i cuts']
