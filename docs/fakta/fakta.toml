@@ -4073,3 +4073,11 @@ sekce = "I"
 fakt = "[Krok e/i se stavem po odstavci je zapojený do lamače krátkých programů](../data/results/2026-11-03_ei_wave2/README.md): zasazený program s krokem je na obrazovce lamače první a čitelný, bez zapojení kroku jen zřídka; stav odstavce se volí na jeho začátku jako nastavení (kniha = nastavení dvakrát, opsaná a variovaná), program bez kroku tím nic neztratí"
 cisla = "praktický test (`opposite`, `i+1`, `i-1`, `e+1`; pevný kvadrant, cesta, pevný řez): čitelně na 1. místě 10 z 10, před zapojením 3 z 10; planty bez kroku 5 z 6 na 1. místě před i po; rezerva na 8 plantech s krokem: nalezený klíč čitelný při čtení bez kroku 2 z 8, s variantami jako volnou volbou 7 z 8, se stavem po odstavci 8 z 8; na plantech bez kroku dává stav totéž co čtení bez něj"
 kontrola = "planty `practical.py --wave 2` (10 s krokem, 1 bez losu, 6 bez kroku) a `reserve.py ei`, čistě bez chyb písaře, latina vynechaná z modelů, tvar f58r; test nástroje, o rukopisu neříká nic; tolerance chyb písaře v lamači zapojená není (I261)"
+
+[[fakt]]
+kod = "I268"
+stav = "⚠"
+sekce = "I"
+fakt = "[Vlna 1 krátkých programů na f58r nic čitelného nepřečetla](../data/results/2026-11-03_short_programs_w1/README.md) (slabé): tři kandidáti podle čísel i nejlepší podle V čtou latinsky nesmysl; slova na `q-` nejlepší programy nečtou, kdo je čte, píše je toutéž položkou (`q` je na kole jednou, I235)"
+cisla = "11 498 programů o 1 až 3 krocích, přečteno 5 637, pod 50 písmen 353, shozeno filtrem 5 508; kandidáti 3 (`q4+thread4+sign` `latu ametu set`, `q1+below+bench2+sign` `dena erina tin`, `para+find4+thread1+bench2+sign` `ndat dical ica`), 1. podle V `place.driven+below+opposite+bench2+sign` `biti odati cet`; slova na `q-` (28): 59 z 60 vypsaných nečte žádné, ve vlně aspoň jedno 345 z 5 637, 14 a víc 55 (50 `any`), všechna týmž místem řady 277"
+kontrola = "praktický test lamače I260, I263 (síla jen v příznivém losu, bez chyb písaře, I261), floor s `--gate`; meze: jedna stránka, jeho čtení s `sh` jako lavicí, bez kroku e/i, pevné řezy jen podle niti a okna, nastavení po odstavci; `scripts/bruteforcers/short_programs/short_programs_floor.py`"

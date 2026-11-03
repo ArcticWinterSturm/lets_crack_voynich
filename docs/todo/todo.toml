@@ -25,8 +25,8 @@ nazev = "Hrubá síla krátkých programů na f58r (vlna 1: celé položky, kvad
 remotefox = true
 co = "(RemoteFox 2. 11.: „zkusit prostě programy délky 1-3 co nejsou úplně retardované“, „chci jednu stránku a pustit to na ní“; 3. 11.: „stav = posouváš se po kvadrantech“, „souhlasím že bysme měli používat pevný řez, akorát nevím který“, „opiš dva nebo tři znaky pod nití, v podstatě odřízni nití doprava nebo doleva“; vlna 1: „jo, pusť. zkusíme“.) Lamač `scripts/bruteforcers/short_programs/`: 1 až 3 kroky písaře nad polem kola, VM2 pozpátku, rovnák (záměna znak → latinka pro stránku, nastavení po odstavcích), praktický test místo brány (I260). Vlna 1: celé položky v jednom kvadrantu a `any`, cesty jeden kvadrant na odstavec, +1 / −1 / +2 a řízené; pevné řezy podle niti a okna (10 pravidel) v jednom kvadrantu a `any`; jeden kvadrant na odstavec nad základy s řezem; P-A, filtr nesmyslů; job soubory `data/short_programs_w1*_jobs.txt`. Bez pravidel od okraje položky, cyklů a posloupností kvadrantů, řezů řízených stavem, kroku e/i (vlna 2), volných řezů (I262) a tolerance při hledání (I261)."
 pohled = "3. 11."
-stav = "vlna 1 připravená ve větvi `blind_v2` (203 úloh, ~200 jádro-hodin), čeká na slití, deploy a zařazení; pak floor a ~50 nejlepších na koukání. Slepé čtení jednoho odstavce jazyky ve 17 třídách (`f58r_blind`) rozlišení nemá (I257, I258)."
-fakta = ["I257", "I258", "I259", "I260", "I261", "I262", "I263", "I264"]
+stav = "vlna 1 doběhla (203 úloh): na f58r nic čitelného, slabé (I268); 5 637 programů přečteno, 3 kandidáti podle čísel i nejlepší podle V čtou latinsky nesmysl; slova na `q-` nejlepší programy nečtou. Dál vlna 2 (krok e/i po odstavci, I267). Slepé čtení jednoho odstavce jazyky ve 17 třídách (`f58r_blind`) rozlišení nemá (I257, I258)."
+fakta = ["I257", "I258", "I259", "I260", "I261", "I262", "I263", "I264", "I268"]
 
 [[ukol]]
 id = "T124"

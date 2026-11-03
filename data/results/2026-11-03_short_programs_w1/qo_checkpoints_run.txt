@@ -1,0 +1,35 @@
+words on q- over every program the floor straightened (field qo of the checkpoint records, scoring.qo_repeats)
+input | straightened | read >= 1 q- word | read >= 14 of 28 | most read | all read through one place of the row
+any | 1651 | 235 | 50 | 25 | 181
+driven | 545 | 14 | 0 | 12 | 13
+free per paragraph | 724 | 33 | 2 | 16 | 28
+quarter | 1883 | 45 | 3 | 16 | 37
+walk (letter / word / line) | 834 | 18 | 0 | 10 | 18
+total | 5637 | 345 | 55 | 25 | 277
+
+best per input (q- words read, program, places of the row (0 = o), gain_order, letters read):
+  any: (25, 'any+prev2+above+bench2+unit', [1], 689.9, 1211)
+  any: (25, 'any+opposite2+above+bench2+unit', [1], 432.6, 1205)
+  any: (25, 'any+next2+above+bench2+unit', [1], 746.3, 1205)
+  any: (25, 'any+above+bench2+unit', [1], -815.5, 1205)
+  any: (24, 'any+prev2+above+unit', [1], -363.6, 1212)
+  driven: (12, 'placeset.driven+find3+opposite+thread1+sign', [15], 567.9, 666)
+  driven: (11, 'placeset.driven+find3+thread1+sign', [11], 386.3, 532)
+  driven: (11, 'placeset.driven+find3+thread1+bench2+sign', [10, 11], 243.1, 559)
+  driven: (11, 'placeset.driven+above+bench2+sign', [1], 291.6, 517)
+  driven: (10, 'placeset.driven+above+sign', [1], 438.7, 514)
+  free per paragraph: (16, 'para+find3+thread1+sign', [0], 162.3, 563)
+  free per paragraph: (16, 'para+find3+thread1+bench2+sign', [0], 190.6, 563)
+  free per paragraph: (13, 'para+opposite+find3+thread1+unit', [6], 159.5, 383)
+  free per paragraph: (12, 'para+find3+thread1+unit', [0], 171.5, 416)
+  free per paragraph: (12, 'para+find3+thread1+bench2+unit', [0], 275.4, 416)
+  quarter: (16, 'q4+find3+thread1+sign', [0], 522.6, 563)
+  quarter: (16, 'q4+find3+thread1+bench2+sign', [0], 340.0, 563)
+  quarter: (15, 'q2+opposite+find3+thread1+sign', [0], 198.8, 407)
+  quarter: (12, 'q4+find3+thread1+unit', [0], 346.9, 409)
+  quarter: (12, 'q4+find3+thread1+bench2+unit', [0], 155.0, 409)
+  walk (letter / word / line): (10, 'opp.letter+find3+opposite+thread1+sign', [15], 124.3, 491)
+  walk (letter / word / line): (9, 'opp.line+find4+thread1+sign', [15], 69.7, 431)
+  walk (letter / word / line): (9, 'opp.line+find3+thread1+sign', [0], 294.6, 342)
+  walk (letter / word / line): (9, 'opp.line+find3+thread1+bench2+sign', [0], -290.5, 346)
+  walk (letter / word / line): (8, 'opp.letter+find3+thread1+sign', [1], 119.0, 472)
