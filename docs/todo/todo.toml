@@ -21,12 +21,12 @@ fakta = ["I229"]
 id = "T140"
 priorita = "P0"
 oddil = "Od RemoteFoxe"
-nazev = "Slepé čtení f58r přes VM2 (klíč po odstavcích, všechny programy, jazyky, pool)"
+nazev = "Hrubá síla krátkých programů na f58r (vlna 1: celé položky, kvadranty, pevné řezy)"
 remotefox = true
-co = "(RemoteFox 1. 11.: „změna klíče po odstavcích. a zbruteforcil jí že nebude vědět jak se jmenuje. prostě komletní pokus o dekódování, prvně první odstavec, všechny možné algoritmy, posuny whatever, langdetect + pool“.) Lamač `scripts/bruteforcers/f58r_blind/`: prostor 62 820 programů × nastavení odstavce, 75 jazyků ve 17 třídách, planty, job soubor první vlny `data/f58r_blind_w1_jobs.txt` (862 úloh)."
-pohled = "2. 11."
-stav = "2. 11.: obrat na hrubou sílu krátkých programů (1–3 kroky písaře) na f58r; požadavky v zadání VM2, oddíly „Požadavky 2. 11. 2026“ a „Reprezentace kola a programu“; staví agentka blind_v2 (pole kola, mapy kroků, rovnák, dešifrovací hodnotič), pak testy (kulatá cesta), pak pool. I257 (jeden odstavec bez rozlišení), I258 (kolik písmen)."
-fakta = ["I257"]
+co = "(RemoteFox 2. 11.: „zkusit prostě programy délky 1-3 co nejsou úplně retardované“, „chci jednu stránku a pustit to na ní“; 3. 11.: „stav = posouváš se po kvadrantech“, „souhlasím že bysme měli používat pevný řez, akorát nevím který“, „opiš dva nebo tři znaky pod nití, v podstatě odřízni nití doprava nebo doleva“; vlna 1: „jo, pusť. zkusíme“.) Lamač `scripts/bruteforcers/short_programs/`: 1 až 3 kroky písaře nad polem kola, VM2 pozpátku, rovnák (záměna znak → latinka pro stránku, nastavení po odstavcích), praktický test místo brány (I260). Vlna 1: celé položky v jednom kvadrantu a `any`, cesty jeden kvadrant na odstavec, +1 / −1 / +2 a řízené; pevné řezy podle niti a okna (10 pravidel) v jednom kvadrantu a `any`; jeden kvadrant na odstavec nad základy s řezem; P-A, filtr nesmyslů; job soubory `data/short_programs_w1*_jobs.txt`. Bez pravidel od okraje položky, cyklů a posloupností kvadrantů, řezů řízených stavem, kroku e/i (vlna 2), volných řezů (I262) a tolerance při hledání (I261)."
+pohled = "3. 11."
+stav = "vlna 1 připravená ve větvi `blind_v2` (203 úloh, ~200 jádro-hodin), čeká na slití, deploy a zařazení; pak floor a ~50 nejlepších na koukání. Slepé čtení jednoho odstavce jazyky ve 17 třídách (`f58r_blind`) rozlišení nemá (I257, I258)."
+fakta = ["I257", "I258", "I259", "I260", "I261", "I262", "I263", "I264"]
 
 [[ukol]]
 id = "T124"
@@ -90,8 +90,8 @@ oddil = "Od RemoteFoxe"
 nazev = "Uklidit skripty: struktura `scripts/`, knihovna `box`, archiv"
 remotefox = true
 co = "(RemoteFox 28. 10.: „uklidit scripty“; 29. 10.: „ve scripts je nablito na toplevelu stovky scriptu“, „aby se v tom i ja vyznal a aby to i pro subagenty bylo jasne strukturovany“, „zadny agent nemusel vymyslet standardni komponenty a mohl je proste importovat“, „to ze archiv prestane jit spustit je ok“, „chci aby agenti mohli pridat kod a spustit jen relativne maly subset testu co skonci pod pet minut“) — plán `docs/distributed/refaktor/`: fáze 0 manifest (každý skript → cíl), 1 `archive/` + `archive/analysis/` s README, 2 `box` (language, plaintext, score, memory, job, native, profil abecedy) s README a testy po částech (agent pouští jen testy svého nového kódu, pod 5 min; RemoteFox: „nema smysl pri pridani bruteforceru testovat znova nacitace abecedy … uz odladeny komponenty“, celý framework smí běžet déle), 3 `analysis/`, `bruteforcers/`, `pool/`, `figures/`, `tools/`, 4 šablona lamače a skilly; `wheel_vm*` se nedotýká (VM2)."
-pohled = "29. 10."
-stav = "běží fáze 0 (manifest); fáze 1 až po jeho pohledu na souhrn."
+pohled = "3. 11."
+stav = "fáze 0, 1a, 1b, přesun dat D1, 2 a 3 hotové a slité (29. a 30. 10.); zbývá 3a (analýzy přes `box.sources`: na výjimkách rohatky `tests/box/door_allowlist.txt` stojí 87 čtení mimo box, pak všech 55 znovu a čísla do dokumentů; T135 podle jeho pořadí refaktor, VM2, analýzy, hypotézy) a 4 (šablona lamače, README, skilly)."
 fakta = []
 
 [[ukol]]

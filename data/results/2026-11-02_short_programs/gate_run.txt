@@ -1,0 +1,123 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_gate
+registered 2026-11-02T03:54:20Z before any measurement; rule sha256 c9a25232d2bca2ec995ae61c6c428b3100e71f8d401a16b861a0cfc0cce19c89
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure_label",
+ "measure sha256": "859d1ac0a2ea64828d7ae9f5547c9d3330d9f6a4f02fce09b116df4687a0d2b5",
+ "name": "short_programs_gate",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "gate_checks_failed <= 0",
+  "power": null,
+  "prediction": "Round trip under the true settings: up to homophones 1.00.\nBlind: the settings found (up to a table within 1 place), letters back >= 0.6 on the favourable draw.\nSpace: the gate program (or a program with its code book) first by gain_order, above the step switched off.\nPieces out of order: the gate program's gain_order near 0, no gain beside the plant's.\nSlips (4 %, F 0.1): the gate program still first. Input any: expected to fail, signs collide too much (report only).",
+  "show": []
+ },
+ "script": "gate.py",
+ "script sha256": "a004d208f5bfda8b962a3984041169839a915d25796912203d0e623e7227c5e0",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "f6cb5095c86c5de800779fc4657f4e19010845049df9bf26ca5a06ddbf1c9e36"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Round trip under the true settings: up to homophones 1.00.
+  Blind: the settings found (up to a table within 1 place), letters back >= 0.6 on the favourable draw.
+  Space: the gate program (or a program with its code book) first by gain_order, above the step switched off.
+  Pieces out of order: the gate program's gain_order near 0, no gain beside the plant's.
+  Slips (4 %, F 0.1): the gate program still first. Input any: expected to fail, signs collide too much (report only).
+changes of the tool after an earlier look (known before this run):
+  none
+space: 1388 programs (rule letter); page shape [135, 94, 144] words
+
+plant (favourable): q1+next2+thread4+item: znak písmena na 2, kvadrant 1 → týž znak na 2 v dalším kvadrantu → niť rovnou na 4 → opiš položku
+  setting 13: cut 2 (12|34), beak v r4:1 on @170; r2:12; 4 places fall into a gap, 5 share a piece
+  setting 14: cut 2 (12|34), beak v r4:1 on @171; r2:13; 5 places fall into a gap, 4 share a piece
+  setting 75: cut 2 (12|34), beak v r3:30 on k r2:6; 4 places fall into a gap, 5 share a piece
+  tables apart: [15, 15, 14] places
+  letters written 1330, left out because their sign falls into a gap 269 (0.168); places out per paragraph [[3, 6, 9, 14], [1, 4, 6, 12, 15], [1, 6, 9, 12]]
+
+round trip, true settings, flat model: letters 1330; exactly back 0.863; up to signs that write one piece 1.000; words read 1.000
+blind, program given: settings found [13, 80, 75] against [13, 14, 75] (tables apart [0, 1, 0] places); C -3.696; letters back 0.735 (34 s)
+
+space, stage 0: best words read 1.000; 66 of 1388 programs read >= 0.9 of that (421 s)
+space, quick straightener on 66 programs (963 s)
+  scored q2+thread4+item                    letters  1330 V -4674.74 C -3.6506 gain_order 585.24 gain_c dealt 0.7206 atoms 0.5383 strict 0 86s
+  scored q2+thread4+bench2+item             letters  1330 V -4687.08 C -3.6445 gain_order 515.09 gain_c dealt 0.7186 atoms 0.5142 strict 0 110s
+  scored q1+opposite+thread4+item           letters  1330 V -5004.41 C -4.1436 gain_order 244.34 gain_c dealt 0.3421 atoms 0.089 strict 0 91s
+  scored q1+opposite+thread4+bench2+item    letters  1330 V -5089.85 C -4.1315 gain_order 255.06 gain_c dealt 0.3821 atoms 0.0352 strict 0 105s
+  scored q3+thread4+bench2+item             letters  1252 V -5225.99 C -4.0231 gain_order 255.54 gain_c dealt 0.4025 atoms 0.2713 strict 0 96s
+  scored q3+opposite+thread4+item           letters  1330 V -5345.92 C -4.3671 gain_order 60.52 gain_c dealt 0.1749 atoms 0.1004 strict 0 80s
+  scored q3+opposite+thread4+bench2+item    letters  1287 V -5332.33 C -4.2216 gain_order 226.83 gain_c dealt 0.4446 atoms 0.1668 strict 0 93s
+  scored q3+thread4+item                    letters  1252 V -5246.1 C -4.0266 gain_order 228.48 gain_c dealt 0.5039 atoms 0.0878 strict 0 79s
+  scored q4+thread4+item                    letters  1295 V -5183.23 C -4.0535 gain_order 257.44 gain_c dealt 0.4478 atoms 0.0989 strict 0 85s
+  scored q4+thread4+bench2+item             letters  1295 V -5256.49 C -4.101 gain_order 308.58 gain_c dealt 0.4055 atoms 0.1493 strict 3 100s
+  scored q4+opposite+thread4+item           letters  1295 V -5188.08 C -4.1361 gain_order 230.15 gain_c dealt 0.2159 atoms 0.0424 strict 0 91s
+  scored q4+opposite+thread4+bench2+item    letters  1295 V -5356.42 C -4.3125 gain_order 23.68 gain_c dealt -0.1244 atoms -0.1456 strict 0 97s
+  scored any+opposite+thread4+item          letters  1330 V -4372.62 C -3.5291 gain_order 95.16 gain_c dealt 0.178 atoms 0.0428 strict 226 148s
+  scored any+next2+opposite+thread4+item    letters  1330 V -4368.75 C -3.4899 gain_order 81.36 gain_c dealt 0.202 atoms -0.0339 strict 226 184s
+  scored any+opposite+thread4+bench2+item   letters  1330 V -4376.04 C -3.5948 gain_order 141.48 gain_c dealt 0.1639 atoms 0.0075 strict 237 154s
+  scored q1+thread4+item                    letters  1257 V -5350.05 C -4.1303 gain_order 362.74 gain_c dealt 0.3703 atoms 0.184 strict 1 89s
+  scored q1+next2+thread3+item              letters    48 V None C None gain_order None gain_c dealt None atoms None strict 0 29s
+  scored q1+prev2+thread4+item              letters  1295 V -5335.16 C -4.2961 gain_order 135.8 gain_c dealt 0.2258 atoms -0.0336 strict 0 86s
+space, full score on 18 programs (1894 s)
+
+rank program                            gain_order         V       C gC dealt gC atoms letters
+   1 q2+thread4+item                         585.2   -4674.7  -3.651    0.721    0.538 1330 <- the gate program's code book
+   2 q2+thread4+bench2+item                  515.1   -4687.1  -3.644    0.719    0.514 1330
+   3 q1+thread4+item                         362.7   -5350.1  -4.130    0.370    0.184 1257 <- step switched off or other output
+   4 q4+thread4+bench2+item                  308.6   -5256.5  -4.101    0.406    0.149 1295
+   5 q4+thread4+item                         257.4   -5183.2  -4.053    0.448    0.099 1295
+   6 q3+thread4+bench2+item                  255.5   -5226.0  -4.023    0.403    0.271 1252
+   7 q1+opposite+thread4+bench2+item         255.1   -5089.9  -4.131    0.382    0.035 1330
+   8 q1+opposite+thread4+item                244.3   -5004.4  -4.144    0.342    0.089 1330 <- step switched off or other output
+   9 q4+opposite+thread4+item                230.2   -5188.1  -4.136    0.216    0.042 1295
+  10 q3+thread4+item                         228.5   -5246.1  -4.027    0.504    0.088 1252
+  11 q3+opposite+thread4+bench2+item         226.8   -5332.3  -4.222    0.445    0.167 1287
+  12 any+opposite+thread4+bench2+item        141.5   -4376.0  -3.595    0.164    0.007 1330
+  13 q1+prev2+thread4+item                   135.8   -5335.2  -4.296    0.226   -0.034 1295 <- step switched off or other output
+  14 any+opposite+thread4+item                95.2   -4372.6  -3.529    0.178    0.043 1330
+  15 any+next2+opposite+thread4+item          81.4   -4368.8  -3.490    0.202   -0.034 1330
+gate program at rank 1 of 17 fully scored; gain 585.2 against the best rival 515.1
+
+pieces out of order, gate program: gain_order -80.01 against 585.2 on the plant; C -4.4249
+
+slips: errors 0.04, foreign 0.1; letters 1223, left out 240
+  q1+next2+thread4+item              gain_order 455.96 words read 0.8204 letters back 0.633
+  q2+thread4+bench2+item             gain_order 438.85 words read 0.8204 letters back 0.617
+  q1+thread4+item                    gain_order 250.26 words read 0.815 letters back 0.167
+  q4+thread4+bench2+item             gain_order 188.23 words read 0.807 letters back 0.178
+  q4+thread4+item                    gain_order 75.84 words read 0.807 letters back 0.231
+  q1+thread4+item                    gain_order 250.26 words read 0.815 letters back 0.167
+
+random draws of settings and permutation (no gate check; what the wheel does to this program at large):
+  settings [242, 246, 259]: written 505, left out 119; found [38, 108, 55]; exactly back 0.471; letters back 0.341
+  settings [248, 128, 182]: written 898, left out 299; found [43, 128, 1]; exactly back 0.259; letters back 0.237
+  settings [122, 146, 83]: written 860, left out 371; found [58, 146, 15]; exactly back 0.141; letters back 0.193
+
+input any: any+next2+thread4+item, settings [115, 27, 63], written 836, left out 0; 0 places fall into a gap, 15 share a piece
+  true settings, flat: exactly back 0.359, up to one piece 1.000; blind: settings [9, 98, 1], gain_order -30.36, letters back 0.150
+
+question 7, ties under the flat model:
+  plant, free setting: 239 of 373 words change when the letters' order is reversed; same value True
+  f58r, this program: 35 of 373 words change; same value True
+  plant, ties by language: settings [13, 80, 75], C -3.696, letters back 0.735
+  plant, ties by order: settings [13, 80, 75], C -4.249, letters back 0.574
+
+gate:
+  pass  round trip up to homophones is 1.00
+  pass  blind letters back >= 0.6
+  pass  gate program first in the space
+  pass  pieces out of order: gain under a quarter of the plant's
+  pass  slips: gate program first
+verdict: gate passed

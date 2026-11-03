@@ -3,7 +3,7 @@ VM2 layers 3 and 4 on plants (voynich-dev, "Kontrola"): Latin (the plant text, h
 written by Program 0 with a switch on, with the scribe's local errors (4 % of the words), read back. Every switch:
 the plant comes back with it (letters given back over a floor); with it off it does not, or much worse; the same
 code on the words shuffled inside every section scores lower. Settings (view, start of the alphabet, rotation) are
-ones where the switch changes most of what the plant writes (calibrated 1 Nov 2026, scripts/vm2/README.md).
+ones where the switch changes most of what the plant writes (calibrated 1 Nov 2026, again 2 Nov on his wheel with s and `d as`; scripts/vm2/README.md).
 """
 
 import sys
@@ -88,13 +88,27 @@ def test_switches_off_are_program_0_as_drawn(tables):
     assert np.array_equal(full.cell_col[: len(world.cell_col)], world.cell_col)
 
 
+def test_the_jump_of_the_quarter_is_a_switch(tables):
+    """Program 0's next quarter, or the previous or opposite one: only the step of Q differs."""
+    world, tabs = p0.world(p0.Options(), tables)
+    built = {jump: p0.program(world, tabs, p0.Options(jump=jump)).text() for jump in p0.JUMPS}
+    for jump, step in p0.JUMPS.items():
+        assert f"ADD Q, Q, ONE, #{step}, 4" in built[jump]
+    body = {jump: text.split("\n", 1)[1] for jump, text in built.items()}
+    assert body["prev"].replace("Q, ONE, #3, 4", "Q, ONE, #2, 4") == body["opposite"]
+    p0.asm.compile_program(p0.program(world, tabs, p0.Options(jump="opposite")))
+    assert p0.Options(jump="next").plain and not p0.Options(jump="prev").plain
+    with pytest.raises(ValueError):
+        p0.Options(jump="sideways")
+
+
 @pytest.mark.parametrize(
     "name, on, view, origin, rotation",
     [
-        ("ops", p0.Options(gap="next", ops=True), "r4.whole", 0, 300),
-        ("hit", p0.Options(gap="next", hit=True), "r3.whole", 10, 200),
+        ("ops", p0.Options(gap="next", ops=True), "r4.whole", 0, 60),
+        ("hit", p0.Options(gap="next", hit=True), "r3.whole", 10, 340),
         ("bench", p0.Options(gap="bench+next"), "r4.whole", 8, 300),
-        ("shift", p0.Options(gap="shift"), "r4.whole", 0, 100),
+        ("shift", p0.Options(gap="shift"), "r4.whole", 0, 340),
     ],
 )
 def test_switch_reads_its_plant_back(machines, plain, name, on, view, origin, rotation):
@@ -114,7 +128,7 @@ def test_gap_next_against_program_0_as_said(machines, plain):
 def test_sections_reset_where_the_plant_resets(machines, plain):
     """A plant with the state reset on every line (the beak's shift persists), read by line and by page."""
     m = machines(p0.Options(gap="shift"))
-    plant = plant_of(m, plain, "r4.whole", 0, 100, lines=1)
+    plant = plant_of(m, plain, "r4.whole", 0, 340, lines=1)
     d, _ = check.read(m, plant)
     page = core.Text(plant.text.line_of_word, np.r_[True, np.zeros(len(plain) - 1, dtype=bool)], plant.text.holes)
     dp, _ = check.read(m, plant, text=page)

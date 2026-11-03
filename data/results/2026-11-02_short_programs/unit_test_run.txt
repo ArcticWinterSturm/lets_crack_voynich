@@ -1,0 +1,27 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+up to duplicates; stable: the lowest of 3 starts >= 0.9. Left out of a paragraph at most 0.2 on valid draws.
+favourable           1 q1+next2+thread4+item      pieces [10, 11, 10] left 0.170 chance 0.220 | true 1.000 near 1.000 | starts, up to duplicates (exact; settings off): 1.000 (0.927; 0) 1.000 (0.927; 0) 1.000 (0.927; 0) | stable
+favourable           2 q1+next2+thread4+item      pieces [10, 11, 10] left 0.165 chance 0.192 | true 1.000 near 1.000 | starts, up to duplicates (exact; settings off): 1.000 (0.938; 0) 1.000 (0.938; 0) 1.000 (0.938; 0) | stable
+favourable           3 q1+next2+thread4+item      pieces [10, 11, 10] left 0.158 chance 0.212 | true 1.000 near 0.996 | starts, up to duplicates (exact; settings off): 0.996 (0.921; 0) 0.996 (0.921; 0) 0.996 (0.921; 0) | stable
+favourable           4 q1+next2+thread4+item      pieces [10, 11, 10] left 0.170 chance 0.195 | true 1.000 near 0.991 | starts, up to duplicates (exact; settings off): 0.991 (0.918; 0) 0.988 (0.915; 0) 0.991 (0.918; 0) | stable
+favourable           5 q1+next2+thread4+item      pieces [10, 11, 10] left 0.175 chance 0.182 | true 1.000 near 0.997 | starts, up to duplicates (exact; settings off): 0.971 (0.905; 0) 0.971 (0.905; 0) 0.971 (0.905; 0) | stable
+valid               11 q1+next2+thread4+item      pieces [5, 5, 8]    left 0.195 chance 0.263 | true 1.000 near 0.926 | starts, up to duplicates (exact; settings off): 0.914 (0.643; 6) 0.357 (0.232; 15) 0.815 (0.582; 8) | search
+valid               12 q1+next2+thread4+item      pieces [7, 10, 10]  left 0.172 chance 0.194 | true 1.000 near 0.926 | starts, up to duplicates (exact; settings off): 0.817 (0.690; 0) 0.737 (0.628; 0) 0.817 (0.690; 0) | limit
+valid               13 q1+next2+thread4+item      pieces [8, 5, 10]   left 0.167 chance 0.206 | true 1.000 near 0.955 | starts, up to duplicates (exact; settings off): 0.955 (0.792; 0) 0.955 (0.792; 0) 0.955 (0.792; 0) | stable
+valid               14 q1+next2+thread4+item      pieces [5, 6, 9]    left 0.165 chance 0.245 | true 1.000 near 0.971 | starts, up to duplicates (exact; settings off): 0.268 (0.160; 6) 0.685 (0.477; 0) 0.668 (0.460; 0) | search
+valid               15 q1+next2+thread4+item      pieces [5, 10, 9]   left 0.181 chance 0.213 | true 1.000 near 0.991 | starts, up to duplicates (exact; settings off): 0.991 (0.822; 0) 0.991 (0.822; 0) 0.991 (0.822; 0) | stable
+valid               16 q1+next2+thread4+item      pieces [10, 5, 5]   left 0.185 chance 0.290 | true 1.000 near 0.783 | starts, up to duplicates (exact; settings off): 0.729 (0.510; 0) 0.357 (0.204; 8) 0.359 (0.206; 3) | ceiling
+valid               17 q1+next2+thread4+item      pieces [7, 4, 10]   left 0.138 chance 0.248 | true 1.000 near 0.908 | starts, up to duplicates (exact; settings off): 0.870 (0.744; 6) 0.890 (0.754; 1) 0.894 (0.755; 5) | limit
+valid               18 q1+next2+thread4+item      pieces [10, 5, 5]   left 0.160 chance 0.215 | true 1.000 near 1.000 | starts, up to duplicates (exact; settings off): 1.000 (0.776; 0) 1.000 (0.776; 0) 1.000 (0.776; 0) | stable
+valid               19 q1+next2+thread4+item      pieces [9, 6, 8]    left 0.175 chance 0.234 | true 1.000 near 0.948 | starts, up to duplicates (exact; settings off): 0.913 (0.759; 0) 0.916 (0.757; 0) 0.916 (0.757; 0) | stable
+valid               20 q1+next2+thread4+item      pieces [8, 8, 4]    left 0.154 chance 0.251 | true 1.000 near 0.978 | starts, up to duplicates (exact; settings off): 0.957 (0.719; 4) 0.971 (0.732; 0) 0.958 (0.711; 4) | stable
+valid               31 q2+find4+item              pieces [12, 15, 12] left 0.084 chance 0.167 | true 1.000 near 0.990 | starts, up to duplicates (exact; settings off): 0.990 (0.956; 0) 0.990 (0.956; 0) 0.990 (0.956; 0) | stable
+valid               32 q2+find4+item              no valid draw: no valid draw in 4000 settings
+valid               31 q3+below+sign              pieces [11, 8, 10]  left 0.153 chance 0.330 | true 1.000 near 0.999 | starts, up to duplicates (exact; settings off): 0.999 (0.863; 0) 0.999 (0.863; 0) 0.999 (0.863; 0) | stable
+valid               32 q3+below+sign              pieces [9, 11, 9]   left 0.180 chance 0.258 | true 1.000 near 0.996 | starts, up to duplicates (exact; settings off): 0.957 (0.830; 0) 0.957 (0.830; 0) 0.957 (0.830; 0) | stable
+valid+strict        41 q1+below+bench2+item       pieces [10, 10, 11] left 0.000 chance 0.193 | true 1.000 near 1.000 | starts, up to duplicates (exact; settings off): 1.000 (0.740; 0) 1.000 (0.740; 0) 1.000 (0.740; 0) | stable
+valid+strict        42 q1+below+bench2+item       pieces [10, 11, 10] left 0.000 chance 0.172 | true 1.000 near 0.995 | starts, up to duplicates (exact; settings off): 0.995 (0.857; 0) 0.995 (0.857; 0) 0.995 (0.857; 0) | stable
+favourable+slips    51 q1+next2+thread4+item      pieces [10, 11, 10] left 0.172 chance 0.178 | true 0.779 near 0.774 | starts, up to duplicates (exact; settings off): 0.774 (0.721; 0) 0.774 (0.721; 0) 0.774 (0.721; 0) | ceiling
+favourable+slips    52 q1+next2+thread4+item      pieces [10, 11, 10] left 0.174 chance 0.140 | true 0.756 near 0.669 | starts, up to duplicates (exact; settings off): 0.698 (0.658; 0) 0.624 (0.605; 0) 0.634 (0.614; 0) | ceiling
+
+verdicts: {'stable': 15, 'search': 2, 'limit': 2, 'ceiling': 3}; no valid draw: 1; a straightening 68 s mean, 90 s at most (one x86 core)

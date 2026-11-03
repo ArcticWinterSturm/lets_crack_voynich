@@ -1,0 +1,11 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+sample of 240 programs of the whole space per plant; near: flat words >= 0.9 of the true program's
+q1+next2+thread4+item seed 1: true words 1.000, V quick -4460.0; near 0 of 240; of 1 straightened with V >= true: 0
+  whole space 391419 programs: about 0 near, about 0 above the truth by V
+  
+next.letter+find4+item seed 11: true words 1.000, V quick -3139.0; near 0 of 240; of 1 straightened with V >= true: 0
+  whole space 391419 programs: about 0 near, about 0 above the truth by V
+  
+next.word+find4+item seed 13: true words 1.000, V quick -3799.4; near 0 of 240; of 1 straightened with V >= true: 0
+  whole space 391419 programs: about 0 near, about 0 above the truth by V
+  

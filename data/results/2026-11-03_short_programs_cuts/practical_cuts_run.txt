@@ -1,0 +1,128 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+READABLE: up to duplicates >= 0.85 and exactly >= 0.7 of the letters written, words in order.
+Fixed before the first run from readings of old plants set beside the truth, in Latin (first words of paragraph 1):
+  1.00 / 0.93  truth to etple salii depecet popte cod alic ad e hocl   read  to etmpe salii demecet polte cod alic ad e hocl    readable
+  1.00 / 0.78  truth ine coici ecees isticne csecu ricu eomn ie c uo   read  ise coici ecees inticse csecu ricu eoms ie c uo     readable
+  0.92 / 0.76  truth u p p icia nsu a e ri a un e u na u e u a p a     read  u m d icia nsu m e ri d un d u nd u m u m a m       the edge
+  0.74 / 0.63  truth umd c run ttran s rn doi n m ultoc i am mai s     read  usu n dan teden c un dui n s artac i es sti c       not readable
+  0.69 / 0.48  truth i u ng it d i c e n hc i e nc i c u t u o r d     read  c u ni ci c i t e n fa d e nt i t u i u m a t       not readable
+(chance, a random key on the true settings: 0.17 to 0.33 up to duplicates).
+
+prediction: as practical.py's fixed cuts (before, after: 3/3 readable at place 1 on favourable draws); valid draws as the whole items', some fail on collisions
+plants: 12, to do 12
+cut unit fav         1 q1+next2+thread4+item          left 0.184 pieces [12, 11, 10] written 1346 | true key 1.000/0.934 program given 0.970/0.904 (of the words read 0.970, read 1.00) | fixed: first readable 1, true at 1 | walks: first readable None, true at None | any None/None | 438 s
+    truth tre tpu resai iepecer unt prpt ercu ai c ua eh ci bru cu
+    read  tre tou resai ieoener unt orot ercu ai c ua ep ni bru nu
+      fixed #1 q2+thread4+item                    V   -4733.1 back 0.970/0.904 words 1.00
+      fixed #2 q2+thread4+sign                    V   -4733.1 back 0.970/0.904 words 1.00
+      fixed #3 q2+thread4+run                     V   -4823.9 back 0.951/0.888 words 1.00
+      fixed #4 q2+thread4+bench2+item             V   -4866.3 back 0.947/0.880 words 1.00
+      fixed asked {'coverage': 907, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 7.0, 'flat': 32.9, 'quick': 197.6, 'full': 132.3}; true program: coverage out/907, flat out/60
+      walks asked {} seconds {}; true program: not run
+cut unit fav         2 q1+next2+thread4+item          left 0.184 pieces [12, 11, 10] written 1333 | true key 1.000/0.942 program given 0.988/0.929 (of the words read 0.988, read 1.00) | fixed: first readable 1, true at 1 | walks: first readable None, true at None | any None/None | 441 s
+    truth eri iu icatr esicu ntu rath eati ci a athes ie ia pru ct
+    read  eri iu icatr esicu ntu rath eati ni a athes ie ia pru nt
+      fixed #1 q2+thread4+item                    V   -4672.9 back 0.988/0.929 words 1.00
+      fixed #2 q2+thread4+sign                    V   -4672.9 back 0.988/0.929 words 1.00
+      fixed #3 q2+thread4+run                     V   -4672.9 back 0.988/0.929 words 1.00
+      fixed #4 q2+thread4+bench2+item             V   -4672.9 back 0.988/0.929 words 1.00
+      fixed asked {'coverage': 907, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 7.1, 'flat': 30.7, 'quick': 202.5, 'full': 133.1}; true program: coverage out/907, flat out/60
+      walks asked {} seconds {}; true program: not run
+cut unit val        11 q1+next2+thread4+item          left 0.184 pieces [9, 9, 8] written 1280 | true key 1.000/0.823 program given 0.924/0.765 (of the words read 0.924, read 1.00) | fixed: first readable 1, true at 1 | walks: first readable None, true at None | any None/None | 528 s
+    truth eso iness ecun urcope siones suas naur ai e ruuid eu ss icue sp
+    read  esp isess ecus urcope siones suis siur id e ruuil eu ss icue sp
+      fixed #1 q2+thread4+item                    V   -4248.0 back 0.924/0.765 words 1.00
+      fixed #2 q2+thread4+sign                    V   -4248.0 back 0.924/0.765 words 1.00
+      fixed #3 q2+thread4+run                     V   -4248.0 back 0.924/0.765 words 1.00
+      fixed #4 q1+opposite+thread4+item           V   -4750.3 back 0.397/0.284 words 1.00
+      fixed asked {'coverage': 907, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 6.8, 'flat': 36.6, 'quick': 250.8, 'full': 160.1}; true program: coverage out/907, flat out/60
+      walks asked {} seconds {}; true program: not run
+cut unit val        12 q1+next2+thread4+item          left 0.173 pieces [7, 10, 10] written 1312 | true key 1.000/0.809 program given 0.838/0.706 (of the words read 0.838, read 1.00) | fixed: first readable 1, true at 4 | walks: first readable None, true at None | any None/None | 562 s
+    truth umd crunt trans rndoinm ultoci amma isd cr u ntcui s ai nciam ar
+    read  nad eront erens loduina urenti taat isd er o nteni s ti ntita tr
+      fixed #1 q2+thread4+bench2+item             V   -4443.1 back 0.851/0.722 words 1.00
+      fixed #2 q2+thread4+bench2+sign             V   -4443.1 back 0.851/0.722 words 1.00
+      fixed #3 q2+thread4+bench2+run              V   -4443.1 back 0.851/0.722 words 1.00
+      fixed #4 q2+thread4+item                    V   -4520.3 back 0.591/0.496 words 1.00
+      fixed asked {'coverage': 907, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 6.3, 'flat': 35.5, 'quick': 271.0, 'full': 172.1}; true program: coverage out/907, flat out/60
+      walks asked {} seconds {}; true program: not run
+cut afterx fav       1 q1+next2+thread4+item          left 0.209 pieces [12, 12, 12] written 616 | true key 1.000/1.000 program given 0.955/0.955 (of the words read 0.955, read 1.00) | fixed: first readable 1, true at 1 | walks: first readable None, true at None | any None/None | 208 s
+    truth tr etp lu res al i i d e pe ce r ut p
+    read  tr etp lu res al i i n e pe ce r ut p
+      fixed #1 q2+thread4+item                    V   -2263.2 back 0.955/0.955 words 1.00
+      fixed #2 q2+thread4+sign                    V   -2263.2 back 0.955/0.955 words 1.00
+      fixed #3 q2+thread4+run                     V   -2293.8 back 0.907/0.907 words 1.00
+      fixed #4 q2+thread4+bench2+item             V   -2333.7 back 0.362/0.362 words 1.00
+      fixed asked {'coverage': 907, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 8.0, 'flat': 6.0, 'quick': 93.2, 'full': 66.7}; true program: coverage out/907, flat out/60
+      walks asked {} seconds {}; true program: not run
+cut afterx fav       2 q1+next2+thread4+item          left 0.216 pieces [12, 12, 12] written 628 | true key 1.000/1.000 program given 0.987/0.987 (of the words read 0.987, read 1.00) | fixed: first readable 1, true at 1 | walks: first readable None, true at None | any None/None | 222 s
+    truth e ri iu di cat re sd i c ut u r at e
+    read  e ri iu di cat re sd i c ut u r at e
+      fixed #1 q2+thread4+item                    V   -2331.6 back 0.987/0.987 words 1.00
+      fixed #2 q2+thread4+sign                    V   -2331.6 back 0.987/0.987 words 1.00
+      fixed #3 q2+thread4+run                     V   -2331.6 back 0.987/0.987 words 1.00
+      fixed #4 q2+thread4+bench2+item             V   -2347.0 back 0.987/0.987 words 1.00
+      fixed asked {'coverage': 907, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 8.1, 'flat': 6.1, 'quick': 103.7, 'full': 70.3}; true program: coverage out/907, flat out/60
+      walks asked {} seconds {}; true program: not run
+cut afterx val      11 q1+next2+thread4+item          left 0.171 pieces [10, 12, 11] written 669 | true key 1.000/0.975 program given 0.951/0.937 (of the words read 0.951, read 1.00) | fixed: first readable 1, true at 4 | walks: first readable None, true at None | any None/None | 275 s
+    truth esm in essec unt urc mes in es s usn t u rit er
+    read  esm in essea unt ura mes in es s usn t u rit er
+      fixed #1 q2+thread4+bench2+item             V   -2343.4 back 0.988/0.967 words 1.00
+      fixed #2 q2+thread4+bench2+sign             V   -2343.4 back 0.988/0.967 words 1.00
+      fixed #3 q2+thread4+bench2+run              V   -2352.3 back 0.996/0.975 words 1.00
+      fixed #4 q2+thread4+item                    V   -2374.9 back 0.979/0.961 words 1.00
+      fixed asked {'coverage': 907, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 7.5, 'flat': 5.8, 'quick': 112.4, 'full': 105.8}; true program: coverage out/907, flat out/60
+      walks asked {} seconds {}; true program: not run
+cut afterx val      12 q1+next2+thread4+item          left 0.196 pieces [12, 11, 12] written 649 | true key 1.000/0.972 program given 0.963/0.934 (of the words read 0.963, read 1.00) | fixed: first readable 1, true at 1 | walks: first readable None, true at None | any None/None | 268 s
+    truth u dep eeru ntt ra ns pe re n doi nu t oei a
+    read  u dep eeru ntt ra ns pe re n doi nu t oei a
+      fixed #1 q2+thread4+item                    V   -2414.7 back 0.963/0.934 words 1.00
+      fixed #2 q2+thread4+sign                    V   -2414.7 back 0.963/0.934 words 1.00
+      fixed #3 q2+thread4+run                     V   -2414.7 back 0.963/0.934 words 1.00
+      fixed #4 q2+thread4+bench2+item             V   -2414.7 back 0.963/0.934 words 1.00
+      fixed asked {'coverage': 907, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 7.8, 'flat': 5.4, 'quick': 124.3, 'full': 93.0}; true program: coverage out/907, flat out/60
+      walks asked {} seconds {}; true program: not run
+cut last2 fav        1 q1+next2+thread4+item          left 0.169 pieces [10, 11, 10] written 1315 | true key 1.000/0.927 program given 1.000/0.927 (of the words read 1.000, read 1.00) | fixed: first readable 1, true at 1 | walks: first readable None, true at None | any None/None | 510 s
+    truth to etple salii depecet popte cod alic ad e hocl io o loci sd
+    read  to etmpe salii demecet polte cod alic ad e hocl io o poci sd
+      fixed #1 q2+thread4+item                    V   -4665.9 back 1.000/0.927 words 1.00
+      fixed #2 q2+thread4+sign                    V   -4665.9 back 1.000/0.927 words 1.00
+      fixed #3 q2+thread4+bench2+item             V   -4718.2 back 0.907/0.830 words 1.00
+      fixed #4 q2+thread4+bench2+sign             V   -4718.2 back 0.907/0.830 words 1.00
+      fixed asked {'coverage': 907, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 6.8, 'flat': 31.3, 'quick': 226.6, 'full': 151.3}; true program: coverage out/907, flat out/60
+      walks asked {} seconds {}; true program: not run
+cut last2 fav        2 q1+next2+thread4+item          left 0.164 pieces [10, 11, 10] written 1326 | true key 1.000/0.938 program given 1.000/0.938 (of the words read 1.000, read 1.00) | fixed: first readable 1, true at 1 | walks: first readable None, true at None | any None/None | 508 s
+    truth eii dicat oesd ictmath ematic iama thes im e diapo dc ta ceeti am
+    read  eii dicat oesd ictpath ematic iama thes im e diamo dc ta ceeti am
+      fixed #1 q2+thread4+item                    V   -4686.5 back 1.000/0.938 words 1.00
+      fixed #2 q2+thread4+sign                    V   -4686.5 back 1.000/0.938 words 1.00
+      fixed #3 q2+thread4+bench2+item             V   -4709.5 back 0.968/0.913 words 1.00
+      fixed #4 q2+thread4+bench2+sign             V   -4709.5 back 0.968/0.913 words 1.00
+      fixed asked {'coverage': 907, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 7.0, 'flat': 32.4, 'quick': 228.7, 'full': 155.5}; true program: coverage out/907, flat out/60
+      walks asked {} seconds {}; true program: not run
+cut last2 val       11 q1+next2+thread4+item          left 0.182 pieces [5, 5, 8] written 1022 | true key 1.000/0.707 program given 0.900/0.620 (of the words read 0.900, read 1.00) | fixed: first readable None, true at 1 | walks: first readable None, true at None | any None/None | 544 s
+    truth es oin ess ecun urc op esi o n ess u a sna u
+    read  es cin ess enin uin od esi o n esq u o plo r
+      fixed #1 q2+thread4+item                    V   -3181.3 back 0.926/0.644 words 1.00
+      fixed #2 q2+thread4+sign                    V   -3181.3 back 0.926/0.644 words 1.00
+      fixed #3 q1+thread4+bench2+item             V   -3309.5 back 0.471/0.334 words 1.00
+      fixed #4 q1+thread4+bench2+sign             V   -3309.5 back 0.471/0.334 words 1.00
+      fixed asked {'coverage': 907, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 6.7, 'flat': 30.0, 'quick': 269.6, 'full': 162.2}; true program: coverage out/907, flat out/60
+      walks asked {} seconds {}; true program: not run
+cut last2 val       12 q1+next2+thread4+item          left 0.171 pieces [7, 10, 10] written 1201 | true key 1.000/0.810 program given 0.848/0.691 (of the words read 0.848, read 1.00) | fixed: first readable None, true at 3 | walks: first readable None, true at None | any None/None | 573 s
+    truth umd cru nttr ansr ndoi nmu ltoc i a mmai s d cru n
+    read  uma ndo nted esca ndui smo ltus i e mmei c a ndo n
+      fixed #1 q2+thread4+bench2+item             V   -4158.9 back 0.848/0.691 words 1.00
+      fixed #2 q2+thread4+bench2+sign             V   -4158.9 back 0.848/0.691 words 1.00
+      fixed #3 q2+thread4+item                    V   -4199.2 back 0.799/0.660 words 1.00
+      fixed #4 q2+thread4+sign                    V   -4199.2 back 0.799/0.660 words 1.00
+      fixed asked {'coverage': 907, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 7.0, 'flat': 29.5, 'quick': 281.9, 'full': 170.9}; true program: coverage out/907, flat out/60
+      walks asked {} seconds {}; true program: not run
+
+summary, readable = up to duplicates >= 0.85 and exactly >= 0.7; own space of the plant:
+  cut afterx fav     screen 2/2 places [1, 1] | full reading readable 2/2 places [1, 1] | true key readable 2/2 | of words read 0.971, words' letters read 1.00 | no draw 0
+  cut afterx val     screen 2/2 places [1, 1] | full reading readable 2/2 places [1, 5] | true key readable 2/2 | of words read 0.957, words' letters read 1.00 | no draw 0
+  cut last2 fav      screen 2/2 places [1, 1] | full reading readable 2/2 places [1, 1] | true key readable 2/2 | of words read 1.000, words' letters read 1.00 | no draw 0
+  cut last2 val      screen 0/2 places [] | full reading readable 0/2 places [] | true key readable 2/2 | of words read 0.874, words' letters read 1.00 | no draw 0
+  cut unit fav       screen 2/2 places [1, 1] | full reading readable 2/2 places [1, 1] | true key readable 2/2 | of words read 0.979, words' letters read 1.00 | no draw 0
+  cut unit val       screen 2/2 places [1, 1] | full reading readable 1/2 places [1] | true key readable 2/2 | of words read 0.881, words' letters read 1.00 | no draw 0

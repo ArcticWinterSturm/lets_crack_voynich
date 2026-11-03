@@ -94,6 +94,33 @@ def test_the_notation():
         word("{ee")
 
 
+def test_an_underscore_in_braces_on_his_page_defined_or_wildcard():
+    """
+    RemoteFox 2 Nov 2026: "jeden zesraný znak, nebo typo, nebo dva slité znaky", "prvně bych to zkoušel na
+    definovaných": defined (the default) drops the alternatives with `_` where the braces hold another; wildcard
+    reads every `_` in braces as nothing to two unknown units. Outside braces, and in a ZL template, `_` is ZL's one
+    unread glyph.
+    """
+    assert pr.parse_word("x{i|_}m").variants == ("xim", "x?m")
+    assert pr.parse_word("x{i|_}m", "defined").variants == ("xim",)
+    assert pr.parse_word("x{i|_}m", "wildcard").variants == ("xim", "x?m", "xm", "x??m")
+    assert pr.parse_word("x{_|__}m", "defined").variants == ("x?m", "x??m")
+    assert pr.parse_word("_o", "wildcard").variants == ("?o",)
+
+    def word(page, locus, part, unsure):
+        line = next(x for x in pr.load(page, "remotefox", unsure) if x.locus == locus)
+        return next(w for w in line.words if part in w.written)
+
+    assert word("f58r", "f58r.4", "olala{i|_}m", "defined").variants == ("sholalaim",)
+    assert word("f58r", "f58r.24", "{_|k|el|ol}", "defined").variants == ("takain", "taelain", "taolain")
+    assert word("f85r1", "f85r1.12", "a{i|_}m", "defined").variants == ("aim",)
+    assert word("f58r", "f58r.4", "olala{i|_}m", "wildcard").variants == ("sholalaim", "sholala?m", "sholalam", "sholala??m")
+    assert word("f58r", "f58r.24", "{_|k|el|ol}", "wildcard").variants == ("ta?ain", "taain", "ta??ain", "takain", "taelain", "taolain")
+    assert word("f85r1", "f85r1.12", "a{i|_}m", "wildcard").variants == ("aim", "a?m", "am", "a??m")
+    with pytest.raises(ValueError):
+        pr.load("f58r", "remotefox", "joker")
+
+
 def test_separators_of_a_line():
     words, spaces = pr.parse_line("qokeol,{ee}okeeody otol / dy")
     assert [w.eva for w in words] == ["qokeol", "chokeeody", "otol", "dy"]

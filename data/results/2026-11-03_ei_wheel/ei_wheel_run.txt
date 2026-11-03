@@ -1,0 +1,103 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 17db0a3f0fd3 (remotefox), remotefox/cteni/f58r.txt 470f1744f345 (remotefox), remotefox/cteni/f66r.txt e8faa65debd1 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 7ed4e348782d (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+profile wheel, rings (1, 2, 3, 4), draws 2000, seed 20261103
+Prediction (written before the run): the wheel has one whole-item e pair (okey r1:12 / okeey r1:37, opposite); with so few siblings the wheel test cannot be strong. Among word pairs, opposite / neighbour will be reachable for many pairs on the real wheel AND under the null, because short pieces (e, ee, ey) stand in many places: the hypothesis is only informative where z is clearly above 0, likeliest for whole items.
+
+## 1) Siblings on the wheel (rings 1, 3, 4)
+whole items that differ only in e / i: 3
+- okey / okeey (e): r1:12 okey 21.8-26.9 / r1:37 okeey 202.3-209.3, opposite
+- otey / oty (e): r1:25 otey 114.1-119.9 / r1:28 oty 143.8-147.7, other
+- oty / otey (e): r1:28 oty 143.8-147.7 / r3:1 otey 316.6-325.9, other
+runs inside items that differ only in e / i (changed gap inside the run): 24 piece pairs, 39 item pairs
+- oefche / ofche (e): other 1; r1:8 soefchees 357.8-8.4 / r3:2 ofchey 329.3-341.9
+- daiir / dar (i): other 5; r1:24 daiir 104.5-111.6 / r1:38 daram 211.6-220.1; r1:24 daiir 104.5-111.6 / r3:10 dkedar 49.0-63.8; r1:24 daiir 104.5-111.6 / r3:23 kedar 207.2-220.3; r1:24 daiir 104.5-111.6 / r3:29 daro 280.2-289.1
+- oefch / ofch (e): other 1; r1:8 soefchees 357.8-8.4 / r3:2 ofchey 329.3-341.9
+- teoda / toda (e): neighbour 1; r4:29 teodar 175.2-197.8 / r4:30 otodal 202.7-224.1
+- keey / ky (e): other 1; r1:37 okeey 202.3-209.3 / r4:31 sheky 228.8-243.8
+- okey / okeey (e): opposite 1; r1:12 okey 21.8-26.9 / r1:37 okeey 202.3-209.3
+- otey / oty (e): other 2; r1:25 otey 114.1-119.9 / r1:28 oty 143.8-147.7; r3:1 otey 316.6-325.9 / r1:28 oty 143.8-147.7
+- otod / oteeod (e): other 1; r4:30 otodal 202.7-224.1 / r4:32 oteeody 248.8-269.0
+- teod / teeod (e): other 1; r4:29 teodar 175.2-197.8 / r4:32 oteeody 248.8-269.0
+- teod / tod (e): neighbour 1; r4:29 teodar 175.2-197.8 / r4:30 otodal 202.7-224.1
+- chy / chey (e): other 1; r1:29 pchchy 148.3-156.2 / r3:2 ofchey 329.3-341.9
+- kal / keal (e): other 3; r1:27 dkals 133.3-141.9 / r1:45 shkeal 258.7-268.1; r1:40 okal 233.3-239.1 / r1:45 shkeal 258.7-268.1; r1:41 okal 240.4-247.1 / r1:45 shkeal 258.7-268.1
+- key / keey (e): opposite 1; r1:12 okey 21.8-26.9 / r1:37 okeey 202.3-209.3
+- key / ky (e): other 1; r1:12 okey 21.8-26.9 / r4:31 sheky 228.8-243.8
+- oef / of (e): other 2; r1:8 soefchees 357.8-8.4 / r1:18 ofol 61.8-67.2; r1:8 soefchees 357.8-8.4 / r3:2 ofchey 329.3-341.9
+- oto / oteeo (e): other 1; r4:30 otodal 202.7-224.1 / r4:32 oteeody 248.8-269.0
+- shk / shek (e): other 1; r1:45 shkeal 258.7-268.1 / r4:31 sheky 228.8-243.8
+- teo / teeo (e): other 1; r4:29 teodar 175.2-197.8 / r4:32 oteeody 248.8-269.0
+- teo / to (e): neighbour 1; r4:29 teodar 175.2-197.8 / r4:30 otodal 202.7-224.1
+- tod / teeod (e): other 1; r4:30 otodal 202.7-224.1 / r4:32 oteeody 248.8-269.0
+- ar / aiir (i): other 11; r1:4 ar 338.0-341.1 / r1:24 daiir 104.5-111.6; r1:19 sar 69.5-74.7 / r1:24 daiir 104.5-111.6; r1:34 karody 182.7-192.2 / r1:24 daiir 104.5-111.6; r1:38 daram 211.6-220.1 / r1:24 daiir 104.5-111.6
+- ka / kea (e): other 5; r1:27 dkals 133.3-141.9 / r1:45 shkeal 258.7-268.1; r1:34 karody 182.7-192.2 / r1:45 shkeal 258.7-268.1; r1:39 qokar 222.3-231.4 / r1:45 shkeal 258.7-268.1; r1:40 okal 233.3-239.1 / r1:45 shkeal 258.7-268.1
+- to / teeo (e): other 1; r4:30 otodal 202.7-224.1 / r4:32 oteeody 248.8-269.0
+- ty / tey (e): other 5, opposite 1; r1:21 yty 89.5-94.3 / r1:25 otey 114.1-119.9; r1:21 yty 89.5-94.3 / r3:1 otey 316.6-325.9; r1:28 oty 143.8-147.7 / r1:25 otey 114.1-119.9; r1:28 oty 143.8-147.7 / r3:1 otey 316.6-325.9
+| item pairs in relation | wheel | null mean | z | p (one-sided) |
+|---|---|---|---|---|
+| whole opposite | 1 | 0.04 | +4.93 | 0.040 |
+| whole neighbour | 0 | 0.08 | -0.28 | 1.000 |
+| whole radial | 0 | 0.00 | +nan | 1.000 |
+| runs opposite | 2 | 0.42 | +2.30 | 0.083 |
+| runs neighbour | 1 | 0.86 | +0.15 | 0.560 |
+| runs radial | 0 | 0.00 | +nan | 1.000 |
+
+source f76r: Source(name='data/corpus/tokens.tsv', sha256='1dc178227db77ef21521a3d0036718d6514cefe1c0439a2aa05cc7507799817f', reading='zl', note='built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)')
+
+## f76r: 4 pairs among 514 neighbouring word pairs (0.008)
+kinds: e 3, i+q 1
+| relation reachable | pairs | null mean | z | p (one-sided) | whole items only | null mean | z |
+|---|---|---|---|---|---|---|---|
+| same | 4 | 4.0 | +nan | 1.000 | 0 | 0.0 | +nan |
+| opposite | 4 | 3.7 | +0.39 | 0.829 | 1 | 0.0 | +7.19 |
+| neighbour | 4 | 4.0 | +0.06 | 0.996 | 0 | 0.0 | -0.20 |
+| radial | 3 | 3.7 | -1.16 | 0.977 | 0 | 0.0 | +nan |
+| hypothesis | 4 | 4.0 | +0.03 | 0.999 | 1 | 0.1 | +4.07 |
+no one-piece split at all: 0
+
+Explained by opposite or neighbour (a split each):
+- f76r.3 `qokeey` `qokey` (e): same: okee / oke at r1:5 okees 343.6-350.1 / r1:5 okees 343.6-350.1; opposite: okeey / okey at r1:37 okeey 202.3-209.3 / r1:12 okey 21.8-26.9; neighbour: kee / ke at r3:9 lkeeol 32.1-45.9 / r3:10 dkedar 49.0-63.8; radial: ke / k at r3:9 lkeeol 32.1-45.9 / r4:13 k 44.0-49.2; other: okee / oke at r1:5 okees 343.6-350.1 / r1:12 okey 21.8-26.9
+- f76r.26 `qokaiin` `okain` (i+q): same: aii / ai at r1:24 daiir 104.5-111.6 / r1:24 daiir 104.5-111.6; opposite: ai / a at r3:27 aiin 256.1-264.7 / r3:12 aros 77.5-88.0; neighbour: aii / ai at r3:26 daiin 242.2-253.3 / r3:27 aiin 256.1-264.7; other: aii / ai at r1:24 daiir 104.5-111.6 / r1:32 opaiin 166.1-174.7
+- f76r.52 `qokedy` `qokeedy` (e): same: oke / okee at r1:5 okees 343.6-350.1 / r1:5 okees 343.6-350.1; opposite: oke / okee at r1:12 okey 21.8-26.9 / r1:37 okeey 202.3-209.3; neighbour: ke / kee at r3:10 dkedar 49.0-63.8 / r3:9 lkeeol 32.1-45.9; radial: k / ke at r4:13 k 44.0-49.2 / r3:9 lkeeol 32.1-45.9; other: oke / okee at r1:5 okees 343.6-350.1 / r1:37 okeey 202.3-209.3
+- f76r.52 `qokeedy` `qokedy` (e): same: okee / oke at r1:5 okees 343.6-350.1 / r1:5 okees 343.6-350.1; opposite: okee / oke at r1:37 okeey 202.3-209.3 / r1:12 okey 21.8-26.9; neighbour: kee / ke at r3:9 lkeeol 32.1-45.9 / r3:10 dkedar 49.0-63.8; radial: ke / k at r3:9 lkeeol 32.1-45.9 / r4:13 k 44.0-49.2; other: okee / oke at r1:5 okees 343.6-350.1 / r1:12 okey 21.8-26.9
+
+Not explained by opposite or neighbour:
+
+source f66r: Source(name='remotefox/cteni/f66r.txt', sha256='e8faa65debd1659ba74b82bd47e68a80ddedf7ae6aaee463bf91eea20aa60849', reading='remotefox', note='')
+
+## f66r: 4 pairs among 255 neighbouring word pairs (0.016)
+kinds: e 3, e+q 1
+| relation reachable | pairs | null mean | z | p (one-sided) | whole items only | null mean | z |
+|---|---|---|---|---|---|---|---|
+| same | 4 | 4.0 | +nan | 1.000 | 0 | 0.0 | +nan |
+| opposite | 3 | 3.4 | -0.57 | 0.902 | 0 | 0.0 | +nan |
+| neighbour | 4 | 3.9 | +0.27 | 0.932 | 0 | 0.0 | +nan |
+| radial | 4 | 3.6 | +0.64 | 0.664 | 0 | 0.0 | +nan |
+| hypothesis | 4 | 4.0 | +0.12 | 0.986 | 0 | 0.0 | +nan |
+no one-piece split at all: 0
+
+Explained by opposite or neighbour (a split each):
+- f66r.51 `okedy` `qokeedy` (e+q): same: okee / oke at r1:5 okees 343.6-350.1 / r1:5 okees 343.6-350.1; opposite: okee / oke at r1:37 okeey 202.3-209.3 / r1:12 okey 21.8-26.9; neighbour: kee / ke at r3:9 lkeeol 32.1-45.9 / r3:10 dkedar 49.0-63.8; radial: ke / k at r3:9 lkeeol 32.1-45.9 / r4:13 k 44.0-49.2; other: okee / oke at r1:5 okees 343.6-350.1 / r1:12 okey 21.8-26.9
+- f66r.53 `chdy` `chedy` (e): same: ch / che at r1:8 soefchees 357.8-8.4 / r1:8 soefchees 357.8-8.4; neighbour: d / ed at r3:24 dal 223.3-230.8 / r3:23 kedar 207.2-220.3; radial: d / ed at r2:19 d 55.9-57.8 / r3:10 dkedar 49.0-63.8; other: ch / che at r1:8 soefchees 357.8-8.4 / r3:2 ofchey 329.3-341.9
+- f66r.54 `qokeeody` `qokeody` (e): same: eeody / eody at r4:32 oteeody 248.8-269.0 / r4:32 oteeody 248.8-269.0; opposite: okee / oke at r1:37 okeey 202.3-209.3 / r1:12 okey 21.8-26.9; neighbour: kee / ke at r3:9 lkeeol 32.1-45.9 / r3:10 dkedar 49.0-63.8; radial: ke / k at r3:9 lkeeol 32.1-45.9 / r4:13 k 44.0-49.2; other: okee / oke at r1:5 okees 343.6-350.1 / r1:12 okey 21.8-26.9
+- f66r.70 `sheol` `shol` (e): same: eol / ol at r3:9 lkeeol 32.1-45.9 / r3:9 lkeeol 32.1-45.9; opposite: eo / o at r1:2 soeos 323.5-330.8 / r1:28 oty 143.8-147.7; neighbour: eo / o at r3:9 lkeeol 32.1-45.9 / r3:8 o 26.4-28.9; radial: eo / o at r4:29 teodar 175.2-197.8 / r3:20 vo 173.2-179.4; other: eol / ol at r3:9 lkeeol 32.1-45.9 / r1:18 ofol 61.8-67.2
+
+Not explained by opposite or neighbour:
+
+source f58r: Source(name='remotefox/cteni/f58r.txt', sha256='470f1744f345e6afc83b027990c4ea359764b630886bff163aa4356708fd1ba3', reading='remotefox', note='')
+
+## f58r: 2 pairs among 332 neighbouring word pairs (0.006)
+kinds: e 1, i 1
+| relation reachable | pairs | null mean | z | p (one-sided) | whole items only | null mean | z |
+|---|---|---|---|---|---|---|---|
+| same | 2 | 2.0 | +nan | 1.000 | 0 | 0.0 | +nan |
+| opposite | 2 | 1.3 | +1.15 | 0.391 | 0 | 0.0 | +nan |
+| neighbour | 2 | 1.7 | +0.62 | 0.722 | 0 | 0.0 | +nan |
+| radial | 0 | 0.7 | -1.71 | 1.000 | 0 | 0.0 | +nan |
+| hypothesis | 2 | 1.9 | +0.42 | 0.852 | 0 | 0.0 | +nan |
+no one-piece split at all: 0
+
+Explained by opposite or neighbour (a split each):
+- f58r.16 `ar` `air` (i): same: a / ai at r1:24 daiir 104.5-111.6 / r1:24 daiir 104.5-111.6; opposite: a / ai at r3:12 aros 77.5-88.0 / r3:27 aiin 256.1-264.7; neighbour: a / ai at r1:33 dal 176.6-180.7 / r1:32 opaiin 166.1-174.7; other: a / ai at r1:1 saly 311.6-321.0 / r1:24 daiir 104.5-111.6
+- f58r.29 `chal` `cheal` (e): same: al / eal at r1:45 shkeal 258.7-268.1 / r1:45 shkeal 258.7-268.1; opposite: al / eal at r1:20 ddal 78.2-85.1 / r1:45 shkeal 258.7-268.1; neighbour: a / ea at r1:46 dydas 269.9-279.4 / r1:45 shkeal 258.7-268.1; other: al / eal at r1:1 saly 311.6-321.0 / r1:45 shkeal 258.7-268.1
+
+Not explained by opposite or neighbour:

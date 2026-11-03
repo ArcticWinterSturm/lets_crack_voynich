@@ -33,8 +33,8 @@ RING is 1, 2, 3 or 4 (2 is the row of seventeen), or s for the centre in turn an
 the ring from its start as drawn (from 1). In the row 169 is 169v, and for word the sign 195 is looked for
 as 172 and f as f or p (guesses of the chapter, not readings).
 
-A single sign whose reading is kept but doubted (f57v_reading.DOUBTED: the twelfth place of the row and the
-sign of ring 4 after ar and o, both read r) is printed with a question mark, r?; it is still found and
+A single sign whose reading is doubted (f57v_reading.DOUBTED: the twelfth place of the row and the
+sign of ring 4 after ar and o, read r till 2 Nov 2026, now tried as s) is printed with a question mark, s?; it is still found and
 lined up as r.
 
 Nothing is counted and nothing is tested: a thing to play with.

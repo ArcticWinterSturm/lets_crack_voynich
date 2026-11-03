@@ -1,0 +1,28 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+reader None    fixed quarter                            programs     907 | cheap  0.40 s, passes 0.20 | full     76 s (n=2), peak 116 MB |       3.9 core-hours, about       4 jobs of an hour
+reader None    any (own table)                          programs     573 | cheap  0.77 s, passes 0.30 | full     28 s (n=2), peak 132 MB |       1.4 core-hours, about       1 jobs of an hour
+reader None    free per paragraph                       programs     327 | cheap  1.12 s, passes 0.30 | full     83 s (n=2), peak 127 MB |       2.4 core-hours, about       2 jobs of an hour
+reader None    walk by letter                           programs     981 | cheap  0.98 s, passes 0.45 | full    104 s (n=2), peak 132 MB |      13.0 core-hours, about      13 jobs of an hour
+reader None    walk by word                             programs     981 | cheap  1.09 s, passes 0.15 | full    120 s (n=2), peak 145 MB |       5.2 core-hours, about       5 jobs of an hour
+reader None    walk by line                             programs     981 | cheap  1.28 s, passes 0.35 | full     99 s (n=2), peak 143 MB |       9.8 core-hours, about      10 jobs of an hour
+reader None    pattern by letter                        programs   26814 | cheap  0.91 s, passes 0.25 | full    200 s (n=2), peak 169 MB |     378.5 core-hours, about     379 jobs of an hour
+reader None    pattern by word                          programs   26814 | cheap  0.94 s, passes 0.25 | full     87 s (n=2), peak 165 MB |     169.9 core-hours, about     170 jobs of an hour
+reader None    pattern by line                          programs   26814 | cheap  0.63 s, passes 0.45 | full    118 s (n=2), peak 165 MB |     401.2 core-hours, about     401 jobs of an hour
+reader None    pattern from word start, by letter       programs  102024 | cheap  0.96 s, passes 0.25 | full    126 s (n=2), peak 166 MB |     920.2 core-hours, about     920 jobs of an hour
+reader None    pattern from line start, by letter       programs  102024 | cheap  0.85 s, passes 0.55 | full    182 s (n=2), peak 169 MB |    2856.0 core-hours, about    2856 jobs of an hour
+reader None    pattern from line start, by word         programs  102024 | cheap  0.78 s, passes 0.25 | full     79 s (n=2), peak 169 MB |     582.4 core-hours, about     582 jobs of an hour
+reader None    driven                                   programs    1635 | cheap  0.79 s, passes 0.45 | full    124 s (n=2), peak 165 MB |      25.7 core-hours, about      26 jobs of an hour
+reader thread  fixed quarter                            programs     907 | cheap  0.51 s, passes 1.00 | full    141 s (n=2), peak 177 MB |      35.7 core-hours, about      36 jobs of an hour
+reader thread  any (own table)                          programs     573 | cheap  1.24 s, passes 0.90 | full    172 s (n=2), peak 221 MB |      24.9 core-hours, about      25 jobs of an hour
+reader thread  free per paragraph                       programs     327 | cheap  1.80 s, passes 0.95 | full     89 s (n=2), peak 221 MB |       7.9 core-hours, about       8 jobs of an hour
+reader thread  walk by letter                           programs     981 | cheap  1.31 s, passes 0.90 | full    143 s (n=2), peak 221 MB |      35.4 core-hours, about      35 jobs of an hour
+reader thread  walk by word                             programs     981 | cheap  1.63 s, passes 0.70 | full    148 s (n=2), peak 221 MB |      28.7 core-hours, about      29 jobs of an hour
+reader thread  walk by line                             programs     981 | cheap  2.25 s, passes 0.85 | full     90 s (n=2), peak 180 MB |      21.5 core-hours, about      22 jobs of an hour
+reader thread  pattern by letter                        programs   26814 | cheap  1.52 s, passes 0.90 | full    267 s (n=2), peak 221 MB |    1801.8 core-hours, about    1802 jobs of an hour
+reader thread  pattern by word                          programs   26814 | cheap  1.54 s, passes 0.80 | full    111 s (n=2), peak 180 MB |     672.1 core-hours, about     672 jobs of an hour
+reader thread  pattern by line                          programs   26814 | cheap  1.05 s, passes 0.65 | full    157 s (n=2), peak 221 MB |     768.9 core-hours, about     769 jobs of an hour
+reader thread  pattern from word start, by letter       programs  102024 | cheap  1.25 s, passes 0.85 | full    116 s (n=2), peak 180 MB |    2837.2 core-hours, about    2837 jobs of an hour
+reader thread  pattern from line start, by letter       programs  102024 | cheap  1.39 s, passes 0.90 | full    238 s (n=2), peak 204 MB |    6112.3 core-hours, about    6112 jobs of an hour
+reader thread  pattern from line start, by word         programs  102024 | cheap  1.03 s, passes 0.80 | full    103 s (n=2), peak 221 MB |    2356.2 core-hours, about    2356 jobs of an hour
+reader thread  driven                                   programs    1635 | cheap  1.40 s, passes 0.90 | full     97 s (n=2), peak 221 MB |      40.3 core-hours, about      40 jobs of an hour
+everything above: 20113 core-hours

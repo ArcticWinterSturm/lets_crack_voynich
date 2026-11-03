@@ -1,0 +1,4 @@
+short_programs: run --inputs walk --walks para --part 0 --parts 4 --job short_programs_w1para_0000
+short_programs: run --inputs walk --walks para --part 1 --parts 4 --job short_programs_w1para_0001
+short_programs: run --inputs walk --walks para --part 2 --parts 4 --job short_programs_w1para_0002
+short_programs: run --inputs walk --walks para --part 3 --parts 4 --job short_programs_w1para_0003

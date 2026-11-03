@@ -1,0 +1,6 @@
+short_programs: run --inputs quarter --part 0 --parts 6 --job short_programs_w1_0000
+short_programs: run --inputs quarter --part 1 --parts 6 --job short_programs_w1_0001
+short_programs: run --inputs quarter --part 2 --parts 6 --job short_programs_w1_0002
+short_programs: run --inputs quarter --part 3 --parts 6 --job short_programs_w1_0003
+short_programs: run --inputs quarter --part 4 --parts 6 --job short_programs_w1_0004
+short_programs: run --inputs quarter --part 5 --parts 6 --job short_programs_w1_0005

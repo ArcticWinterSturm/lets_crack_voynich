@@ -12,8 +12,10 @@ of CENTRE_INK in the centre, in proportion to the glyph, the space between two w
 as one), so it is approximate: glyphs are not equally wide.
 
 To keep the picture readable every longer word is joined by one line to the nearest (by angle) place where the
-short word stands by itself, never to the others. The words `ar`, which lies inside sixteen words, and `dar`,
-which lies inside six, have a picture of their own each (SEPARATE); the first picture shows the other words.
+short word stands by itself, never to the others. The word `ar`, which lies inside the most words, has a picture
+of its own (SEPARATE); the first picture shows the other words. `dar` had one too till 2 Nov 2026, when RemoteFox read
+the `dar` of ring 4 as `d` and `as`: it no longer stands by itself, and images/teorie/f57v_kolo_slova_v_slovech_dar.jpg
+is kept as drawn on the reading before.
 
 Angles    From data/f57v_prstence.tsv through joined() of f57v_reading.py (the reading of RemoteFox: words joined
           and split, signs read otherwise); 0 degrees at the top, clockwise. The inscriptions of the centre and
@@ -49,7 +51,7 @@ from figures.theory_page_figures import OUTSIDE_ANGLE
 
 Point = tuple[float, float]
 
-SEPARATE = ("ar", "dar")
+SEPARATE = ("ar",)
 COLOURS = ("#e6007e", "#00a651", "#ff8c00", "#00a0c6", "#ffd400", "#111111", "#7b2cbf", "#8b4513")
 CENTRE_WIDTH = 46
 OPACITY = 0.4

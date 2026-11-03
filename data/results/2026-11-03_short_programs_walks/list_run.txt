@@ -1,0 +1,6 @@
+short_programs_w1.json: 1480 programs (242 also under the strict rule), left out {'on the row (rule P-A)': 6840, 'no setting': 35306, 'identity': 3396, 'same': 10818}
+bases of the walks: 327; walks to period 4: 1197
+  period up to 4: {'free per paragraph': 1, 'walk +1, -1, +2': 9, 'cycle from a free start': 246, 'sequence from the start of a word or line': 936, 'driven': 5}, programs 391419
+  period up to 5: {'free per paragraph': 1, 'walk +1, -1, +2': 9, 'cycle from a free start': 858, 'sequence from the start of a word or line': 3996, 'driven': 5}, programs 1592163
+  period up to 6: {'free per paragraph': 1, 'walk +1, -1, +2': 9, 'cycle from a free start': 2868, 'sequence from the start of a word or line': 16056, 'driven': 5}, programs 6193053
+  period up to 8: {'free per paragraph': 1, 'walk +1, -1, +2': 9, 'cycle from a free start': 34368, 'sequence from the start of a word or line': 261036, 'driven': 5}, programs 96602013

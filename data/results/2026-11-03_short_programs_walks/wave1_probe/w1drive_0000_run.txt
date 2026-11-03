@@ -1,0 +1,113 @@
+# run --inputs walk --walks driven --first 0 --count 63 (threads 1)
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs
+registered 2026-11-03T11:30:59Z before any measurement; rule sha256 edbc9f4ea05262e61e2869726d2495ce932801c3cef89df92cc2d1dd082c22db
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.short_programs.scoring.score_program",
+ "measure sha256": "abab8413706d3a9aa7c4e00ba3a26ee87e4d64a1dbe57927870b32521c3c5b90",
+ "name": "short_programs",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "Plants (gate.py, before this job goes to the pool): the true program first by gain_order, its step switched off and other\n  programs clearly below, the same pieces out of order no gain.\nf58r: gain_order grows with the letters read for any program (the inner order of the manuscript's words, measured\n  beforehand: +548 bits on q1+below+sign, +2 bits over the words dealt whole), so programs that output single signs top\n  that table for that reason alone. No program with z >= 3 on both gains is the expected answer for a first wave of 1 to\n  3 steps; a candidate must then read a second page.",
+  "show": [
+   "gain_order",
+   "gain_words",
+   "gain_c_dealt",
+   "gain_c_atoms",
+   "z"
+  ]
+ },
+ "script": "short_programs.py",
+ "script sha256": "573857c29fee46f1407f02427405dd3d501a4d521ad87712d2bc780f36446a1c",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants (gate.py, before this job goes to the pool): the true program first by gain_order, its step switched off and other
+    programs clearly below, the same pieces out of order no gain.
+  f58r: gain_order grows with the letters read for any program (the inner order of the manuscript's words, measured
+    beforehand: +548 bits on q1+below+sign, +2 bits over the words dealt whole), so programs that output single signs top
+    that table for that reason alone. No program with z >= 3 on both gains is the expected answer for a first wave of 1 to
+    3 steps; a candidate must then read a second page.
+changes of the tool after an earlier look (known before this run):
+  none
+place.driven+above+item            letters    64 DROPPED degenerate shape {'letters': 64, 'h1': 2.8467, 'h2': 0.1148, 'top2': 0.4531, 'again2': 0.0} 0.0s
+placeset.driven+above+item         letters    34 DROPPED reads_too_little shape {'letters': 34, 'h1': 2.7795, 'h2': 0.6887, 'top2': 0.5294, 'again2': 0.0} 0.0s
+gallowsplace.driven+above+item     letters    36 DROPPED reads_too_little shape {'letters': 36, 'h1': 2.5308, 'h2': 0.6016, 'top2': 0.6111, 'again2': 1.0} 0.0s
+len.driven+above+item              letters    36 DROPPED reads_too_little shape {'letters': 36, 'h1': 2.8581, 'h2': 0.0, 'top2': 0.5, 'again2': 0.0} 0.0s
+gallows.driven+above+item          letters    36 DROPPED reads_too_little shape {'letters': 36, 'h1': 2.7668, 'h2': 0.6016, 'top2': 0.5556, 'again2': 1.0} 0.0s
+place.driven+above+sign            letters   520 V -9121.02 C -3.5588 gain_order 835.8 gain_words -27.86 gain_c dealt 0.3034 atoms 0.4452 strict 273 130s
+placeset.driven+above+sign         letters   514 V -9238.42 C -3.5701 gain_order 438.68 gain_words 20.56 gain_c dealt 0.3027 atoms 0.3176 strict 273 148s
+gallowsplace.driven+above+sign     letters   313 V -9767.83 C -3.3307 gain_order 405.5 gain_words 107.23 gain_c dealt 0.3887 atoms 0.4381 strict 273 122s
+len.driven+above+sign              letters   474 V -9236.15 C -3.5043 gain_order 622.19 gain_words -100.23 gain_c dealt 0.1979 atoms 0.1974 strict 273 136s
+gallows.driven+above+sign          letters   319 V -9652.4 C -3.2546 gain_order 319.21 gain_words 10.58 gain_c dealt 0.2806 atoms 0.4771 strict 273 121s
+place.driven+below+item            letters    55 DROPPED degenerate shape {'letters': 55, 'h1': 3.5796, 'h2': 0.4418, 'top2': 0.3273, 'again2': 0.0} 1.8s
+placeset.driven+below+item         letters    60 DROPPED degenerate shape {'letters': 60, 'h1': 3.5023, 'h2': 0.6316, 'top2': 0.3, 'again2': 0.0} 1.7s
+gallowsplace.driven+below+item     letters    49 DROPPED reads_too_little shape {'letters': 49, 'h1': 3.6986, 'h2': 0.2504, 'top2': 0.2653, 'again2': 0.6667} 1.7s
+len.driven+below+item              letters    61 DROPPED degenerate shape {'letters': 61, 'h1': 3.399, 'h2': 0.4935, 'top2': 0.3115, 'again2': 0.0} 1.8s
+gallows.driven+below+item          letters    53 DROPPED degenerate shape {'letters': 53, 'h1': 3.467, 'h2': 0.1837, 'top2': 0.3019, 'again2': 0.5714} 1.7s
+place.driven+below+sign            letters   849 V -8250.55 C -3.8237 gain_order 556.54 gain_words -14.2 gain_c dealt 0.2686 atoms 0.3053 strict 179 251s
+placeset.driven+below+sign         letters   664 V -8683.1 C -3.7243 gain_order 233.21 gain_words -117.45 gain_c dealt 0.2301 atoms 0.2515 strict 179 240s
+gallowsplace.driven+below+sign     letters   812 V -8186.84 C -3.5178 gain_order 547.17 gain_words 89.34 gain_c dealt 0.6035 atoms 0.3127 strict 179 328s
+len.driven+below+sign              letters   619 V -8767.73 C -3.6572 gain_order 407.5 gain_words 137.62 gain_c dealt 0.1872 atoms 0.1588 strict 179 248s
+gallows.driven+below+sign          letters   727 V -8574.48 C -3.5193 gain_order 280.48 gain_words 143.96 gain_c dealt 0.5241 atoms 0.4382 strict 179 258s
+place.driven+thread4+item          letters   116 V -10478.22 C -3.5165 gain_order 124.66 gain_words -2.7 gain_c dealt 0.0662 atoms 0.4933 strict 209 95s
+placeset.driven+thread4+item       letters   112 V -10549.22 C -3.3742 gain_order 26.99 gain_words 3.77 gain_c dealt 0.2599 atoms 0.3169 strict 209 103s
+gallowsplace.driven+thread4+item   letters   151 V -10314.39 C -3.529 gain_order 85.47 gain_words 4.88 gain_c dealt 0.1289 atoms 0.3914 strict 209 108s
+len.driven+thread4+item            letters    77 V -10758.07 C -3.4491 gain_order 62.34 gain_words 38.1 gain_c dealt 0.0293 atoms 0.095 strict 209 87s
+gallows.driven+thread4+item        letters   102 V -10547.64 C -3.475 gain_order 124.69 gain_words -8.74 gain_c dealt 0.0242 atoms 0.3428 strict 209 96s
+place.driven+thread4+sign          letters   542 V -9157.3 C -3.4153 gain_order 471.42 gain_words -12.61 gain_c dealt 0.5278 atoms 0.2731 strict 208 180s
+placeset.driven+thread4+sign       letters   483 V -9369.15 C -3.3487 gain_order 175.11 gain_words -19.63 gain_c dealt 0.4089 atoms 0.4463 strict 208 172s
+gallowsplace.driven+thread4+sign   letters   615 V -8938.9 C -3.36 gain_order 404.26 gain_words 37.48 gain_c dealt 0.4891 atoms 0.3149 strict 208 195s
+len.driven+thread4+sign            letters   460 V -9348.21 C -3.2753 gain_order 313.79 gain_words 96.49 gain_c dealt 0.4159 atoms 0.7169 strict 208 174s
+gallows.driven+thread4+sign        letters   550 V -9224.18 C -3.6514 gain_order 257.7 gain_words -71.67 gain_c dealt 0.4031 atoms 0.1438 strict 208 200s
+place.driven+above+run             letters    26 DROPPED reads_too_little shape {'letters': 26, 'h1': 2.1017, 'h2': 0.0, 'top2': 0.6538, 'again2': 0.0} 0.0s
+placeset.driven+above+run          letters    30 DROPPED reads_too_little shape {'letters': 30, 'h1': 2.0314, 'h2': 0.9183, 'top2': 0.7333, 'again2': 0.0} 0.0s
+gallowsplace.driven+above+run      letters    24 DROPPED reads_too_little shape {'letters': 24, 'h1': 1.9992, 'h2': 0.0, 'top2': 0.7083, 'again2': 0.0} 0.0s
+len.driven+above+run               letters    30 DROPPED reads_too_little shape {'letters': 30, 'h1': 2.0314, 'h2': 0.9183, 'top2': 0.7333, 'again2': 0.0} 0.0s
+gallows.driven+above+run           letters    24 DROPPED reads_too_little shape {'letters': 24, 'h1': 1.9992, 'h2': 0.0, 'top2': 0.7083, 'again2': 0.0} 0.0s
+place.driven+below+run             letters    25 DROPPED reads_too_little shape {'letters': 25, 'h1': 3.2889, 'h2': 0.0, 'top2': 0.32, 'again2': 0.0} 1.9s
+placeset.driven+below+run          letters    25 DROPPED reads_too_little shape {'letters': 25, 'h1': 2.8547, 'h2': 1.0, 'top2': 0.4, 'again2': 0.0} 1.9s
+gallowsplace.driven+below+run      letters    25 DROPPED reads_too_little shape {'letters': 25, 'h1': 2.5788, 'h2': 0.0, 'top2': 0.48, 'again2': 0.0} 2.2s
+len.driven+below+run               letters    25 DROPPED reads_too_little shape {'letters': 25, 'h1': 2.6578, 'h2': 0.0, 'top2': 0.6, 'again2': 0.0} 2.2s
+gallows.driven+below+run           letters    25 DROPPED reads_too_little shape {'letters': 25, 'h1': 2.4815, 'h2': 0.0, 'top2': 0.56, 'again2': 0.0} 3.3s
+place.driven+find1+item            letters    33 DROPPED reads_too_little shape {'letters': 33, 'h1': 2.4912, 'h2': 0.0, 'top2': 0.6667, 'again2': 0.0} 0.0s
+placeset.driven+find1+item         letters    35 DROPPED reads_too_little shape {'letters': 35, 'h1': 2.2088, 'h2': 0.0, 'top2': 0.6286, 'again2': 0.0} 0.0s
+gallowsplace.driven+find1+item     letters    36 DROPPED reads_too_little shape {'letters': 36, 'h1': 2.3781, 'h2': 0.0, 'top2': 0.6389, 'again2': 0.0} 0.0s
+len.driven+find1+item              letters    35 DROPPED reads_too_little shape {'letters': 35, 'h1': 2.2214, 'h2': 0.0, 'top2': 0.6286, 'again2': 0.0} 0.0s
+gallows.driven+find1+item          letters    36 DROPPED reads_too_little shape {'letters': 36, 'h1': 2.3781, 'h2': 0.0, 'top2': 0.6389, 'again2': 0.0} 0.0s
+place.driven+find3+item            letters    44 DROPPED reads_too_little shape {'letters': 44, 'h1': 2.137, 'h2': 0.7925, 'top2': 0.6591, 'again2': 0.75} 1.3s
+placeset.driven+find3+item         letters    31 DROPPED reads_too_little shape {'letters': 31, 'h1': 2.2004, 'h2': 0.6667, 'top2': 0.6452, 'again2': 0.0} 1.1s
+gallowsplace.driven+find3+item     letters    39 DROPPED reads_too_little shape {'letters': 39, 'h1': 2.0993, 'h2': 0.4, 'top2': 0.6154, 'again2': 0.6667} 1.2s
+len.driven+find3+item              letters    27 DROPPED reads_too_little shape {'letters': 27, 'h1': 2.0634, 'h2': 0.0, 'top2': 0.7037, 'again2': 0.0} 1.4s
+gallows.driven+find3+item          letters    41 DROPPED reads_too_little shape {'letters': 41, 'h1': 2.3972, 'h2': 0.4413, 'top2': 0.5366, 'again2': 0.6667} 1.3s
+place.driven+find4+item            letters    82 V -10858.23 C -3.3462 gain_order 99.2 gain_words -8.12 gain_c dealt 0.1634 atoms 0.3421 strict 0 74s
+placeset.driven+find4+item         letters    88 V -10953.27 C -3.5339 gain_order -38.59 gain_words -15.86 gain_c dealt -0.2781 atoms 0.0801 strict 0 79s
+gallowsplace.driven+find4+item     letters   168 V -10481.49 C -3.4478 gain_order 184.89 gain_words 42.51 gain_c dealt 0.3368 atoms 0.4329 strict 0 91s
+len.driven+find4+item              letters   107 V -10692.71 C -3.276 gain_order 228.54 gain_words -50.06 gain_c dealt 0.2146 atoms 0.3841 strict 0 77s
+gallows.driven+find4+item          letters   168 V -10483.62 C -3.4452 gain_order 182.02 gain_words 56.88 gain_c dealt 0.0913 atoms 0.3056 strict 0 89s
+place.driven+thread4+run           letters    27 DROPPED reads_too_little shape {'letters': 27, 'h1': 2.4519, 'h2': 0.0, 'top2': 0.4815, 'again2': 0.0} 1.9s
+placeset.driven+thread4+run        letters    27 DROPPED reads_too_little shape {'letters': 27, 'h1': 2.5539, 'h2': 0.0, 'top2': 0.4815, 'again2': 0.0} 1.8s
+gallowsplace.driven+thread4+run    letters    29 DROPPED reads_too_little shape {'letters': 29, 'h1': 1.6865, 'h2': 0.4591, 'top2': 0.7241, 'again2': 0.0} 1.8s
+len.driven+thread4+run             letters    21 DROPPED reads_too_little shape {'letters': 21, 'h1': 2.1699, 'h2': 0.0, 'top2': 0.619, 'again2': 0.0} 2.0s
+gallows.driven+thread4+run         letters    26 DROPPED reads_too_little shape {'letters': 26, 'h1': 2.0759, 'h2': 0.0, 'top2': 0.6154, 'again2': 0.0} 1.9s
+place.driven+above+bench2+item     letters    67 DROPPED degenerate shape {'letters': 67, 'h1': 2.8728, 'h2': 0.2017, 'top2': 0.4478, 'again2': 0.0} 0.0s
+placeset.driven+above+bench2+item  letters    37 DROPPED reads_too_little shape {'letters': 37, 'h1': 2.9088, 'h2': 0.5409, 'top2': 0.5135, 'again2': 0.0} 0.0s
+gallowsplace.driven+above+bench2+item letters    36 DROPPED reads_too_little shape {'letters': 36, 'h1': 2.5308, 'h2': 0.6016, 'top2': 0.6111, 'again2': 1.0} 0.0s
+cheap stage: {'degenerate': 6, 'reads_too_little': 32} of 63 programs
+# wall 3843 s, cpu 3786 s, peak 148 MB, exit 0

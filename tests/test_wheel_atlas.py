@@ -31,7 +31,7 @@ def first(eva: str, index, run: str = atlas.FORWARD) -> Path_:
 
 def test_wheel_items_in_remotefox_reading(wheel):
     rings = {ring: [i.text for i in wheel.items if i.ring == ring] for ring in RING_ORDER}
-    assert [len(rings[r]) for r in RINGS] == [51, 68, 31, 35]
+    assert [len(rings[r]) for r in RINGS] == [51, 68, 31, 36]
     assert rings["1"][1] == "saly" and rings["1"][-1] == "saiin" and "dydas" in rings["1"]
     assert rings["2"][15] == "e" and rings["3"][22] == "sh" and "aralarar" in rings["střed"]
     assert {"ocfhor", "okear"} <= set(rings["střed"]) and rings["vně"] == ["dairal"]

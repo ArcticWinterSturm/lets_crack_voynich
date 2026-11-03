@@ -13,7 +13,8 @@ Blocks    One block per row of the table, numbered as the rows are. A block is t
           f66r_compound_signs_figure), the sign 22 of the column of f66r (read_rows of f66r_figure), and
           three words of the lines of f66r for the eye to compare: oteedy (two e), opchedy (a bench),
           cthdy (a gallows in a bench), found as f66r_compound_signs_figure finds words.
-          The centre (ara?arar) is not cut here; its picture is on the page.
+          The centre (ara?arar) is not cut here; its picture is on the page. Where the item in question was split
+          (f57v_reading.SPLIT) all its pieces are red.
 
 No null: a picture for the eye. Nothing is merged.
 
@@ -58,10 +59,11 @@ BLOCKS = (
     ("6. třetí prstenec: `vo`", "prstenec3", "vo", 1, 1),
     ("7. třetí prstenec: přepis `{ch'}`; čteme `sh`", "prstenec3", "sh", 1, 1),
     ("11. čtvrtý prstenec, 111° až 115°: přepis `[a:?]`; čteme `y`", "prstenec4", ("y", 111.0), 3, 2),
-    ("12. čtvrtý prstenec, 104° až 108°: přepis `r`; čteme `r?`", "prstenec4", ("r", 106.0), 3, 2),
+    ("12. čtvrtý prstenec, 104° až 108°: přepis `r`; od 2. 11. zkoušíme `s?`, dřív `r?`", "prstenec4", ("s", 106.0), 3, 2),
     ("13. třetí prstenec, 131° až 142°: přepis `eeety`; čteme `chety`", "prstenec3", "chety", 1, 1),
+    ("14. čtvrtý prstenec, 160,6° až 172,4°: přepis `dar`; od 2. 11. čteme `d` a `as`", "prstenec4", ("d", 161.0), 2, 2),
 )
-ROW_PLACES = ((9, "9 a 10. šestnácté místo řady ve čtyřech kopiích a e čtvrtého prstence: přepis `I` a `c`, čteme `e`", 16), (12, "12. dvanácté místo řady ve čtyřech kopiích: přepis `r`, čteme `r?`", 12))
+ROW_PLACES = ((9, "9 a 10. šestnácté místo řady ve čtyřech kopiích a e čtvrtého prstence: přepis `I` a `c`, čteme `e`", 16), (12, "12. dvanácté místo řady ve čtyřech kopiích: přepis `r`, od 2. 11. zkoušíme `s?`, dřív `r?`", 12))
 LEAF_WORDS = (("f66r.50", "oteedy"), ("f66r.50", "opchedy"), ("f66r.52", "cthdy"))
 COLUMN_SIGN = 22
 COLUMN_CUT = (25, 70, 40)
@@ -95,6 +97,7 @@ def strip_block(pixels: np.ndarray, items: dict, title: str, name: str, wanted, 
     ring = items[name]
     place = find(ring, wanted)
     shown = ring[max(0, place - before) : place + after + 1]
+    asked = reading.SPLIT.get((name, ring[place][1]), (ring[place],))
     first = shown[0][1] - SPARE
     span = (shown[-1][2] + SPARE - first) % 360
     outer, inner = BANDS[name]
@@ -109,7 +112,7 @@ def strip_block(pixels: np.ndarray, items: dict, title: str, name: str, wanted, 
     block.paste(strip, (0, TITLE))
     for item in shown:
         across = (figures.middle(item) - first) % 360 / span * strip.width
-        pen.text((across, TITLE + STRIP_HIGH + LABEL / 2), shown_text(name, item), font=ImageFont.truetype(figures.MONO, LETTERS), fill=RED if item is ring[place] else "black", anchor="mm")
+        pen.text((across, TITLE + STRIP_HIGH + LABEL / 2), shown_text(name, item), font=ImageFont.truetype(figures.MONO, LETTERS), fill=RED if item in asked else "black", anchor="mm")
     return block
 
 

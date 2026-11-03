@@ -1,0 +1,2 @@
+short_programs: run --inputs any --part 0 --parts 2 --job short_programs_w1any_0000
+short_programs: run --inputs any --part 1 --parts 2 --job short_programs_w1any_0001

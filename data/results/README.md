@@ -2,7 +2,15 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-712 běhů, 45 obalů rodin; výsledek zapsaný u 404, „nezapsáno“ u 308.
+716 běhů, 45 obalů rodin; výsledek zapsaný u 408, „nezapsáno“ u 308.
+
+## 2026-11-03
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [ei_wheel](2026-11-03_ei_wheel/README.md) | — | zčásti | I265, I266 | `scripts/bruteforcers/short_programs/ei_wheel.py` |
+| [short_programs_cuts](2026-11-03_short_programs_cuts/README.md) | — | platí jako počet; zčásti jako čtení | I263, I264 | `scripts/bruteforcers/short_programs/cut_families.py` |
+| [short_programs_walks](2026-11-03_short_programs_walks/README.md) | — | zčásti | I259, I260, I261, I262 | `scripts/bruteforcers/short_programs/practical.py` |
 
 ## 2026-11-02
 
@@ -10,6 +18,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 |---|---|---|---|---|
 | [f58r_blind](2026-11-02_f58r_blind/README.md) | f58r_blind | nerozhodnuto | — | `scripts/bruteforcers/f58r_blind/f58r_blind.py` |
 | [lang_power](2026-11-02_lang_power/README.md) | — | platí | — | `scripts/analysis/lang_power.py` |
+| [short_programs](2026-11-02_short_programs/README.md) | — | ne (brána FAILED; nahrazena praktickým testem) | I260 | `scripts/bruteforcers/short_programs/gate.py` |
 | [vm2_l34](2026-11-02_vm2_l34/README.md) | — | platí | — | `scripts/vm2/run0.py` |
 
 ## 2026-11-01

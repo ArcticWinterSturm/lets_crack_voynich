@@ -122,11 +122,11 @@ def test_a_power_plant_of_input_2_writes_the_record_of_before_the_axis_but_for_t
     assert old == new
 
 
-def test_ring_4s_alphabet_is_17_signs_on_30_items_in_the_order_from_the_rows_zero(world):
+def test_ring_4s_alphabet_is_17_signs_on_31_items_in_the_order_from_the_rows_zero(world):
     alphabet = machine_spaces.ring4_alphabet(world.real)
     assert [sign for sign, _ in alphabet] == ["l", "r", "m", "aiin", "d", "@170;", "e", "f", "s", "y", "k", "x", "@171;", "ar", "o", "t", "v"]
-    assert sum(len(items) for _, items in alphabet) == 30
-    assert {sign: len(items) for sign, items in alphabet if len(items) > 1} == {"l": 5, "r": 3, "s": 3, "y": 3, "d": 2, "x": 2, "o": 2}
+    assert sum(len(items) for _, items in alphabet) == 31
+    assert {sign: len(items) for sign, items in alphabet if len(items) > 1} == {"l": 5, "r": 2, "s": 4, "y": 3, "d": 3, "x": 2, "o": 2}
     dealt = readback.null_draw("wheel", None, world.real, 1)[1]
     assert sorted(sign for sign, _ in machine_spaces.ring4_alphabet(dealt)) == sorted(sign for sign, _ in alphabet)
 

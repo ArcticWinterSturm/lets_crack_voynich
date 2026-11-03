@@ -8,7 +8,9 @@ Drawn     The fourth and the twelfth place of the row in each of the four quarte
           the signs of rings 4 and 3 that stand by themselves and are read s or r (BESIDE: the ring, the
           reading and the angle of the middle of the item).
 
-Nothing is measured; a sheet to look at. Whether the two are one sign or two is for the eye to say.
+Nothing is measured; a sheet to look at. Whether the two are one sign or two is for the eye to say. The sheet is
+the history of that question and names the places, not their reading: since 2 Nov 2026 the twelfth place is tried
+as s (f57v_reading.DOUBTED_AS), the table printed by the script shows that.
 
 Run from data/ (the picture is written to images/teorie/f57v_rada_dve_r.jpg):
 PYTHONPATH=../scripts uv run --project .. --with quickjs --with cairosvg python ../scripts/figures/f57v_row_two_r_figure.py > f57v_row_two_r_figure_run.txt

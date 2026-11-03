@@ -9,7 +9,9 @@ Links     LINKS, to be edited by hand: for every word of the column how near the
           order of the ring. A word with no place gets no line. The table is that of theory 22 of
           remotefox_analyza_spojeni_dokumentu.md (measured by f66r_words_from_wheel.py, FAKTA I84) with the
           start of ring 1 read `saly`; nothing is measured here. A place named must stand on its ring just
-          once, otherwise the script stops.
+          once, otherwise the script stops. Kind "before": the place was near only on the reading till 2 Nov 2026
+          (`y` `dar` is now `y` `d` `as`, `o` `r?` is now `o` `s?`, f57v_reading.SPLIT and DOUBTED_AS); the line
+          stays, in its own drawing, so that the picture does not claim the nearness and does not lose it.
 Colours   Words joined with the same place share a colour, and all the places of a word have its colour
           (COLOURS, in the order the words come up in LINKS). The ink of the place on the wheel and the ink
           of the word on the leaf are marked over in it; a word with no place is marked grey.
@@ -43,16 +45,17 @@ KINDS = {
     "whole": ("celé slovo", 10, None),
     "letter": ("o písmeno vedle", 6, None),
     "part": ("ze dvou třetin", 6, (26, 16)),
+    "before": ("jen při čtení do 2. 11. (y dar, o r)", 4, (8, 14)),
 }
 LINKS = (
-    ("rary", "letter", (("prstenec4", ("y", "dar")),)),
+    ("rary", "before", (("prstenec4", ("y", "d", "as")),)),
     ("sals", "letter", (("prstenec1", ("saly",)),)),
-    ("qor", "part", (("prstenec4", ("o", "r")),)),
-    ("dary", "whole", (("prstenec4", ("y", "dar")),)),
+    ("qor", "before", (("prstenec4", ("o", "s")),)),
+    ("dary", "before", (("prstenec4", ("y", "d", "as")),)),
     ("ykeol", "part", (("prstenec3", ("lkeeol",)),)),
     ("saly", "whole", (("prstenec1", ("saly",)),)),
     ("salf", "letter", (("prstenec1", ("saly",)),)),
-    ("fary", "letter", (("prstenec4", ("y", "dar")),)),
+    ("fary", "before", (("prstenec4", ("y", "d", "as")),)),
     ("qotesy", "part", (("prstenec1", ("otey",)), ("prstenec3", ("otey",)))),
     ("ykaly", None, ()),
     ("doly", "letter", (("prstenec1", ("d", "o", "l")),)),

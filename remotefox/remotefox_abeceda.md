@@ -52,6 +52,8 @@ Samotné `h` v tabulce není: přepis ho píše 231krát a na skenu je to pokaž
 
 Skript `scripts/figures/abeceda_table.py`, výpis `data/results/2026-10-11_abeceda_table/abeceda_table_run.txt`.
 
+Od 2. 11. 2026 se kolo čte jinak na dvou místech ([tabulka čtení](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis), řádky 12 a 14) a tabulka výš je ještě ze starého čtení; přepočítaná není. Na novém čtení je `r` v řadě jen na místě 4 a ve 4. prstenci značka 2× (bez `dar`), `s` v řadě zkusmo na místě 12 (`s?`) a ve 4. prstenci značka 4× a v `as`, `d` ve 4. prstenci značka 3× a `a` v `as`.
+
 **Přepis bez těch znaků** je `data/ZL3b-n_normalized.txt`: kopie přepisu ve stejném formátu, kde stojí `m` místo `g` (168krát), `e` místo holého `h` (295krát), holého `c` (192krát) a `I` (jednou), `in` místo `b` (15krát), `an` místo `u` (9krát), `d` místo `j` (23krát) a `?` místo `z` (9krát). Každé `j` je v něm `d`; která z nich jsou `l`, označené není. → `scripts/archive/normalized_transliteration.py`, `data/results/2026-10-12_normalized_transliteration/normalized_transliteration_run.txt`
 
 ## `a`
@@ -186,11 +188,13 @@ Jen uvnitř `aiin` a `daiin`; samo na kole ani ve sloupci f66r nestojí. Patří
 ## `r`
 
 - Čtvrté a dvanácté místo řady (dvanácté je `r?`, čtení nejisté; [řádek 12](remotefox_analyza_kola.md#kde-cteme-kolo-jinak-nez-prepis)). Dvakrát značka v prvním prstenci (`a r`, `v r`), třikrát ve čtvrtém; ve sloupci f66r jednou.
+- Od 2. 11. 2026: dvanácté místo se zkusmo čte `s?`, v řadě je `r` jen na čtvrtém místě; značka ve čtvrtém prstenci dvakrát.
 - Rám `r…dam` (`rkedam`); `ar` jako jeden znak rodiny `a`.
 
 ## `s`
 
 - V řadě není. Jednou značka v každém prstenci (`s y` v obou, `s` ve čtvrtém třikrát); ve sloupci f66r dvakrát.
+- Od 2. 11. 2026: zkusmo dvanácté místo řady (`s?`, otazník zůstává) a ve čtvrtém prstenci značka čtyřikrát; navíc konec `as` (dřív `dar`).
 - Rám `s…s` v prvním prstenci (`soeos`, `sos`, `okees`, `soefchees`). `saly`, `saiin` čteme jako slova, ne `s` a zbytek.
 
 ## `v`
@@ -232,7 +236,7 @@ Jen uvnitř `aiin` a `daiin`; samo na kole ani ve sloupci f66r nestojí. Patří
 ## `171`
 
 - Čtrnácté místo řady, jednou značka ve čtvrtém prstenci (pod `m`); ve sloupci f66r není. Nejširší znak řady, jediný z číslovaných, který vypadá jako slovo, ne jako značka. Pod čtyřmi 171 řady se scházejí znaky obou sloupců před řádky (pokus 7, „hlouček pod 171“).
-- Co platí pro 169 až 172 naráz: **každý znak, který kniha nepíše, stojí v řadě hned za psaným:** `v` za `r` (4, 5), 169 za `f`/`p` (9, 10), 170 a 171 za `r?` (12, 13, 14), 172 za `e` (16, 17). Pokyny přivázané ke znaku před sebou, nebo náhoda; neměřeno.
+- Co platí pro 169 až 172 naráz: **každý znak, který kniha nepíše, stojí v řadě hned za psaným:** `v` za `r` (4, 5), 169 za `f`/`p` (9, 10), 170 a 171 za `r?` (12, 13, 14; od 2. 11. 2026 zkusmo `s?`), 172 za `e` (16, 17). Pokyny přivázané ke znaku před sebou, nebo náhoda; neměřeno.
 
 ## `172`
 
@@ -287,7 +291,7 @@ Nahoře všech osmnáct slov z řádků listu f66r, která takový znak mají, v
 
 > !! **RemoteFox (11. 10. 2026 večer): co mě přesvědčuje, že `ain`/`air` je jeden znak, je, že stojí v tabulce po jednom znaku na f66r. Totéž platí pro 169 bez `v`.** Sloupec znaků na listu má 34 řádků a 16 různých znaků: `o` `y` `d` `s` `sh` `f` 169 `x` `air` `e` 172 `t` `l` `r` `p` (a 195, které čteš jako 172). Je to tabulka po jednom znaku, pokud `sh` a `air` jsou jeden znak; jinak by to byla tabulka 31 znaků a tří slov. Co z toho plyne: `air` je jeden znak, a s ním celá rodina (`ain`, `aiin`, `aiir`, `ar`); `sh` je jeden znak (stojí tam dvakrát, sedí s tvým čtením `ee` s háčkem); 169 je jeden znak sám a `v` je druhý, protože na listu stojí 169 bez `v` a ve třetím prstenci stojí oba díly v obráceném pořadí, a jeden znak se po kusech neotáčí ([výřezy](remotefox_analyza_kola.md#cislovane-znaky-na-listu-a-na-kole)). Co ve sloupci není: z řady sedmnácti chybí právě `v`, `k`, `m`, 170 a 171, tedy znak, u kterého váháme, a dva, kterým nerozumíme; `a`, `ch`, `q`, `n` a čárky `i` ve sloupci nestojí vůbec. Co to znamená, nevíme.
 
-- **`aiin` stojí na kole mezi jednotlivými znaky.** Čtvrtý prstenec začíná 27 položkami, z nichž 25 je jeden znak a zbylé dvě jsou `aiin` a `ar`: `o` `v` `l` `r` `m` `aiin` `d` 170 `e` `f` … `l` `r` 171 `ar` `o` `r?` `y` … S `aiin` a `ar` jako jedním znakem nemá ten úsek výjimku; první slovo (`dar`) přijde až po něm.
+- **`aiin` stojí na kole mezi jednotlivými znaky.** Čtvrtý prstenec začíná 27 položkami, z nichž 25 je jeden znak a zbylé dvě jsou `aiin` a `ar`: `o` `v` `l` `r` `m` `aiin` `d` 170 `e` `f` … `l` `r` 171 `ar` `o` `r?` `y` … S `aiin` a `ar` jako jedním znakem nemá ten úsek výjimku; první slovo (`dar`) přijde až po něm. Od 2. 11. 2026 je tam `s?` místo `r?` a za 27 položkami ještě značka `d`; první slovo je `as`, a to do rodiny `a` nepatří.
 - **Na listu f66r je to stejné s `air`.** Stojí ve sloupci jednotlivých znaků, jedenáctý shora, mezi `x` a `d`. Je to jediná položka toho sloupce, která podle přepisu není jeden znak; s `air` jako jedním znakem je jich 34 z 34.
 - **Ve třetím prstenci stojí `aiin` samo,** hned za `daiin`.
 - **V knize** stojí jako slovo samo `aiin` 504krát, `ar` 403krát, `ain` 113krát, `air` 84krát a `aiir` 29krát. Některý z tvarů `ain`, `air`, `aiin`, `aiir` má 6374 slov z 39 026, každé šesté.
