@@ -92,6 +92,9 @@ class Case:
 
 def main() -> None:
     args = parse_args()
+    if args.summary:
+        print_summary(list(load_done(args.results).values()))
+        return
     box = control.Control(
         "short_programs_practical",
         control.Rule(holds="plants_not_readable <= 0", checks=(), power=None, show=(), prediction=PREDICTION),
@@ -123,6 +126,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument(
         "--results", default="practical_rows.jsonl", help="one line per finished plant: a rerun goes on from it"
     )
+    p.add_argument("--summary", action="store_true", help="only the summary of the rows in --results (a run cut off)")
     return p.parse_args()
 
 
@@ -256,10 +260,10 @@ def run_case(case: Case) -> dict:
     }
     bases = _WORKER["bases"] if not case.reader else [b for b in _WORKER["bases"] if not b.endswith("+sign")]
     walks = walks_of_the_test()
-    row["spaces"]["fixed"] = space_row(cs.show_fixed(ctx, _WORKER["fixed"], case.seed), made, program)
+    row["spaces"]["fixed"] = space_row(cs.show_fixed(ctx, _WORKER["fixed"], case.seed), made, program, ctx)
     if case.reader in (None, "before", "after"):
         row["spaces"]["walks"] = space_row(
-            cs.show_walks(ctx, bases, walks, case.seed, lamac.walk_program), made, program
+            cs.show_walks(ctx, bases, walks, case.seed, lamac.walk_program), made, program, ctx
         )
     else:
         row["spaces"]["walks"] = empty_space()
@@ -352,13 +356,18 @@ def lost_at(result: cs.Result, program: st.Program) -> str:
     return ", ".join(places)
 
 
-def space_row(result: cs.Result, made: pl.Plant, true_program: st.Program) -> dict:
-    """The screen of a space against the plant: the first readable place, the true program's place, the leading rows."""
+def space_row(result: cs.Result, made: pl.Plant, true_program: st.Program, ctx: sc.Context) -> dict:
+    """
+    The screen of a space against the plant: the first readable place, the true program's place (or a program of its very
+    code book, which the list holds under one name), the leading rows.
+    """
     rows = []
     first_readable = None
     true_rank = None
+    true_print = st.fingerprint(ctx.book(true_program))
     for rank, shown in enumerate(result.shown[:SHOW]):
-        if shown.program.name == true_program.name:
+        same_book = st.fingerprint(ctx.book(shown.program)) == true_print
+        if true_rank is None and same_book and shown.program.walk == true_program.walk:
             true_rank = rank + 1
         if shown.got is None:
             rows.append({"program": shown.program.name, "stage": shown.stage})

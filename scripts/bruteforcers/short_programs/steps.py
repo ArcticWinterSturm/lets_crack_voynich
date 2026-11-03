@@ -76,6 +76,7 @@ DRIVES = ("place", "placeset", "gallowsplace", "len", "gallows")
 PLACE_DRIVES = ("place", "placeset", "gallowsplace")
 MAX_PERIOD = 4
 CUT_RULES = ("thread", "free", "before", "after")
+AIMS = ("middle", "start", "end", "nearest")
 GALLOWS = ("k", "t", "f", "p")
 MAX_STEPS = 3
 GAPS = ("letter", "setting")
@@ -343,12 +344,40 @@ def settings() -> tuple[Setting, ...]:
     return tuple(out)
 
 
-def programs(max_steps: int = MAX_STEPS) -> list[Program]:
-    """Every program of 1 to max_steps steps that is well formed (bench2 only last), cheapest first."""
+def goes_through_another_ring(steps: tuple[str, ...]) -> bool:
+    """
+    Rule P-A (docs/smer.md; RemoteFox 3 Nov 2026: "najdi na prstenci 2 písmeno, jdi o krok vedle ... je jen posunutá
+    voynichština vstupu"): between input and output at least one step off the row.
+    """
+    ring = ROW_RING
+    for step in steps:
+        if step in THREADS or step.startswith("find"):
+            ring = int(step[-1])
+        elif step == "below":
+            ring += 1
+        elif step == "above":
+            ring -= 1
+        if ring != ROW_RING:
+            return True
+    return False
+
+
+def finds_the_same_sign(steps: tuple[str, ...]) -> bool:
+    """Rule P-B (docs/smer.md), only marked: `find` on a ring, which has not all 17 signs of the row (I236)."""
+    return any(step.startswith("find") for step in steps)
+
+
+def programs(max_steps: int = MAX_STEPS, on_the_row: bool = False) -> list[Program]:
+    """
+    Every program of 1 to max_steps steps that is well formed (bench2 only last) and obeys P-A, cheapest first.
+    on_the_row: also those that never leave the row, to count them.
+    """
     out = []
     for n in range(1, max_steps + 1):
         for steps in itertools.product(STEPS, repeat=n):
             if "bench2" in steps[:-1]:
+                continue
+            if not on_the_row and not goes_through_another_ring(steps):
                 continue
             for inp in INPUTS:
                 for output in OUTPUTS:
@@ -359,10 +388,16 @@ def programs(max_steps: int = MAX_STEPS) -> list[Program]:
 class Wheel:
     """
     The wheel as arrays by angle (box.wheel.angle_rings, built once, shared), the shift of every ring against every
-    other under every setting (cells), the universe of pieces the programs write (ids).
+    other under every setting (cells), the universe of pieces the programs write (ids). aim: where the scribe lays the
+    thread on the row's sign: its `middle` (the first version), `start` or `end`, or `nearest`: the middle, and where
+    that falls into a gap the nearest item of the ring instead of giving up (RemoteFox 3 Nov 2026: a human would not
+    drop half the programs for where a thread happens to fall).
     """
 
-    def __init__(self) -> None:
+    def __init__(self, aim: str = "middle") -> None:
+        if aim not in AIMS:
+            raise ValueError(f"aim is one of {AIMS}, not {aim!r}")
+        self.aim = aim
         self.settings = settings()
         self.rings = angle_rings.load()
         self.row = list(self.rings[ROW_RING].texts[:QUARTER])
@@ -390,7 +425,8 @@ class Wheel:
                     ids[p] = self.piece(r.run_signs[run])
             self.run_id[k] = ids
         self.bench_id = {x: self.piece((f"[{x}]",)) for x in GALLOWS}
-        self.row_cells = np.array([self.rings[ROW_RING].middles[p][0] for p in range(PLACES)], dtype=np.int64)
+        self.row_cells = row_cells_of(self.rings[ROW_RING], aim)
+        self.nearest = {k: nearest_by_cell(r) for k, r in self.rings.items()} if aim == "nearest" else None
         self.occurrences = {k: self.sign_places(k) for k in (1, 3, 4)}
         self.item_middle = {
             k: np.array([m[len(m) // 2] for m in r.middles], dtype=np.int64) for k, r in self.rings.items()
@@ -585,9 +621,33 @@ def circular(cells: np.ndarray) -> np.ndarray:
     return np.abs((cells + half) % angle_rings.CELLS - half)
 
 
+def row_cells_of(row: angle_rings.Ring, aim: str) -> np.ndarray:
+    """Where the thread lies on each place of the row: the sign's middle, or the first or last cell of its arc."""
+    if aim not in ("start", "end"):
+        return np.array([row.middles[p][0] for p in range(PLACES)], dtype=np.int64)
+    cells = []
+    for p in range(PLACES):
+        arc = np.flatnonzero(row.item == p)
+        middle = row.middles[p][0]
+        offsets = circular(arc - middle) * np.sign(
+            (arc - middle + angle_rings.CELLS // 2) % angle_rings.CELLS - angle_rings.CELLS // 2
+        )
+        cells.append(int(arc[np.argmin(offsets) if aim == "start" else np.argmax(offsets)]))
+    return np.array(cells, dtype=np.int64)
+
+
+def nearest_by_cell(ring: angle_rings.Ring) -> np.ndarray:
+    """Per cell the cell of the nearest item: itself on an item, otherwise the closest edge around the ring."""
+    on = np.flatnonzero(ring.item >= 0)
+    distance = circular(np.arange(angle_rings.CELLS)[:, None] - on[None, :])
+    return on[np.argmin(distance, axis=1)]
+
+
 def cross(wheel: Wheel, out: Position, m: np.ndarray, ring: int, cells: np.ndarray) -> None:
     """The thread at `cells` of `ring` for the elements m: the item it crosses (-1 a gap) and the sign it passes."""
     cells = cells % angle_rings.CELLS
+    if wheel.nearest is not None:
+        cells = wheel.nearest[ring][cells]
     out.ring[m] = ring
     out.cell[m] = cells
     out.item[m] = wheel.rings[ring].item[cells]

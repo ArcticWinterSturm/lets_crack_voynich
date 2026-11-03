@@ -243,6 +243,7 @@ def score_program(ctx: Context, program: st.Program, book: np.ndarray | None = N
         )
         record["words"] = score_page(ctx, book, words_page, seed + 3, seconds, reader).numbers
         record["mapping"] = text.got.solution.mapping.tolist()
+        record["qo"] = qo_repeats(ctx.sections, text.got.read)
         record["strict_chosen"] = bool(all(s >= 0 and (book[s] >= 0).any(1).all() for s in text.got.settings))
     record["seconds"] = {k: round(v, 2) for k, v in seconds.items()}
     record |= gains_of(record)
@@ -258,6 +259,41 @@ def flat_reading(ctx: Context, book: np.ndarray, program: st.Program, reader: rd
         tables.flat[k][leading[0]].reading.sections[0] for k, leading in enumerate(tables.candidates) if leading
     ]
     return rd.decrypt.Reading(sections or [[]])
+
+
+def word_starts_with_q(word: list) -> bool:
+    return any(option[0][:1] == ("q",) for chain in word for option in chain[0])
+
+
+def qo_repeats(sections: list, read: rd.Read) -> dict:
+    """
+    RemoteFox 3 Nov 2026: `q` stands once on the wheel (qokar), so "buď teda při tom textu musí často za sebou padnout ten
+    samý výstup nebo je naše teorie ... blbě". A fact beside the output, no filter: the words on q- of the page and of
+    them read; which letters and how many different places of the wheel they wanted; the longest run of q- words next to
+    each other; the share of consecutive q- words (of those read) on the same letter.
+    """
+    letters: list[int] = []
+    words = read_words = run = longest = 0
+    for section, row in zip(sections, read.reading.sections):
+        run = 0
+        for word, places in zip(section, row):
+            if not word_starts_with_q(word):
+                run = 0
+                continue
+            words += 1
+            run += 1
+            longest = max(longest, run)
+            if places:
+                read_words += 1
+                letters.append(int(places[0]))
+    same = sum(a == b for a, b in zip(letters, letters[1:]))
+    return {
+        "words": words,
+        "read": read_words,
+        "letters": sorted(set(letters)),
+        "longest_run_next_to_each_other": longest,
+        "same_letter_as_previous": round(same / max(1, len(letters) - 1), 3),
+    }
 
 
 def dropped_record(program: st.Program, book: np.ndarray, shape: dict, dropped: str, seconds: dict) -> dict:

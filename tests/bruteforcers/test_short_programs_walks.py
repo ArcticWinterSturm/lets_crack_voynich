@@ -148,3 +148,31 @@ def test_a_cut_plant_reads_through_the_book_of_cuts(ctx, plain):
     for k, setting in enumerate(alive):
         got = rd.read(plant_ctx.universe, read_book[setting : setting + 1], plant_ctx.paragraph_pages()[k], packed=True)
         assert got.words_read == 1.0
+
+
+def test_the_aim_of_the_thread_is_an_axis():
+    middle = st.Wheel("middle")
+    assert (middle.row_cells == st.Wheel().row_cells).all()
+    start, end = st.Wheel("start").row_cells, st.Wheel("end").row_cells
+    assert (start != middle.row_cells).any() and (end != middle.row_cells).any()
+    program = st.Program("q1", ("thread4",), "item")
+    gaps = (st.Composer(middle).codebook(program) < 0).mean()
+    nearest = st.Composer(st.Wheel("nearest")).codebook(program)
+    assert (nearest >= 0).all() and gaps > 0
+
+
+def test_qo_counts_the_words_on_q_whatever_is_read(ctx):
+    empty = rd.Read(rd.decrypt.Reading([[None] * len(s) for s in ctx.sections]), [], [], [])
+    qo = sc.qo_repeats(ctx.sections, empty)
+    assert qo["words"] > 0 and qo["read"] == 0
+
+
+def test_a_program_must_leave_the_row():
+    assert not st.goes_through_another_ring(("next2",))
+    assert not st.goes_through_another_ring(("opposite", "prev2"))
+    assert not st.goes_through_another_ring(("thread2",))
+    assert st.goes_through_another_ring(("next2", "thread4"))
+    assert st.goes_through_another_ring(("find4",))
+    assert st.goes_through_another_ring(("below", "above"))
+    assert st.finds_the_same_sign(("find4", "above")) and not st.finds_the_same_sign(("thread4",))
+    assert all(st.goes_through_another_ring(p.steps) for p in st.programs(2))

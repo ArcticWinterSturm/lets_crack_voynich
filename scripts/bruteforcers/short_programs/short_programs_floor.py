@@ -7,6 +7,9 @@ Question  as short_programs.py: is there a program whose reading of f58r has a g
 Measure   gain_order and gain_words (scoring.py), each with its z over the family (median / MAD over the family's programs;
           families: input in one quarter, input in any). Beside them the gains per letter over both nulls and, as a reference, the language in
           the 17 classes (A: text minus the pieces out of order, z per language over the family, the largest z).
+Order     by V, the bits of the page's best path (practical.py: what puts a planted text on the screen; gain_order did not),
+          `any` in its own table because its gains are inflated, gain_order and gain_words beside it. --top programs are shown;
+          how many are needed: README, "Praktický test".
 Candidate gain_order > 0, gain_words > 0, a gain per letter over the pieces and the atoms, at least MIN_LETTERS letters read,
           z >= HOLDS_Z on both gains. A z without a gain over the null is no candidate however far it stands out of a dull
           family; a gain over the pieces alone is the inner order of the manuscript's words (scoring.py). A program that
@@ -95,7 +98,7 @@ class Table:
         self.rows.append(
             Row(
                 record["program"],
-                "any" if program.choices > 1 else "quarter",
+                family_of(program),
                 record["text"]["letters"],
                 record["text"]["words_read"],
                 record["gain_order"],
@@ -110,6 +113,12 @@ class Table:
                 lift,
             )
         )
+
+
+def family_of(program: st.Program) -> str:
+    if program.walk is not None:
+        return "walk"
+    return "any" if program.choices > 1 else "quarter"
 
 
 def main() -> None:
@@ -128,8 +137,12 @@ def main() -> None:
     for row in table.rows:
         row.aliases = aliases.get(row.program, 1)
     print_families(table.rows, names)
-    best = sorted(table.rows, key=lambda r: -np.nan_to_num(r.z, nan=-np.inf))[: args.top]
+    best = sorted((r for r in table.rows if r.family != "any"), key=lambda r: -r.value)[: args.top]
     print_table(best, names)
+    print("\nby the old order, gain_order:")
+    print_table(sorted(table.rows, key=lambda r: -np.nan_to_num(r.z, nan=-np.inf))[: args.top_words], names)
+    print("\ninput any, its own table, inflated numbers (no candidates):")
+    print_table(sorted((r for r in table.rows if r.family == "any"), key=lambda r: -r.value)[: args.top_words], names)
     across = sorted(table.rows, key=lambda r: -np.nan_to_num(r.z_words, nan=-np.inf))[: args.top_words]
     print("\nby gain_words:")
     print_table(across, names)
@@ -234,14 +247,14 @@ def print_readings(best: list[Row], count: int) -> None:
     composer = st.Composer(wheel)
     universe = rd.Universe.of(wheel)
     sections = rd.manuscript_sections()
-    page = rd.page_of(universe, sections)
+    page = rd.page_of(universe, sections, lines=rd.manuscript_lines())
     latin = models.latin()
     progress = report.Progress(report.job_name(), total=count, part="floor", unit="prog")
     for rank, r in enumerate(best[:count]):
         program = lamac.program_named(r.program)
         book = composer.codebook(program)
         mapping = np.array(r.mapping)
-        got = sg.read_under(universe, book, page, mapping, latin, "language")
+        got = sg.read_under(universe, book, page, mapping, latin, "language", rd.reader_of(program))
         if abs(got.value - r.value) > VALUE_TOLERANCE:
             raise ValueError(f"{r.program}: the value read here {got.value:.2f} is not the job's {r.value:.2f}")
         print(f"\n#{rank + 1} {r.program}: {program.describe()}")
@@ -249,6 +262,7 @@ def print_readings(best: list[Row], count: int) -> None:
             print(f"  paragraph {p + 1}: setting {t}: {wheel.settings[t].describe() if t >= 0 else 'nothing read'}")
         print("  sign -> letter: " + " ".join(f"{wheel.row[k]}:{models.LATIN[x]}" for k, x in enumerate(mapping)))
         print_paragraph(sections[0], got, mapping)
+        print(f"  words on q-: {sc.qo_repeats(sections, got)}")
         progress.advance(1, r.program)
     progress.finish()
 

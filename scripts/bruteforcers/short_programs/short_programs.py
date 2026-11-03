@@ -69,12 +69,12 @@ PLANT_SEED = 1
 
 def main() -> None:
     args = parse_args()
-    {"run": run, "list": write_list, "jobs": jobs}[args.command](args)
+    {"run": run, "list": write_list, "jobs": jobs, "aims": count_aims}[args.command](args)
 
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    p.add_argument("command", choices=("run", "list", "jobs"))
+    p.add_argument("command", choices=("run", "list", "jobs", "aims"))
     p.add_argument(
         "--inputs",
         choices=("quarter", "any", "walk", "all"),
@@ -95,6 +95,8 @@ def parse_args() -> argparse.Namespace:
     )
     p.add_argument("--ties", default="language", help="straighten.TIES: who decides where signs write one piece")
     p.add_argument("--gap", choices=st.GAPS, default="letter", help="the gap rule of the list")
+    p.add_argument("--cuts", choices=st.CUT_RULES, default=None, help="run: read through the cuts of this rule")
+    p.add_argument("--aim", choices=st.AIMS, default="middle", help="run: where the thread lies on the row's sign")
     p.add_argument("--hours", type=float, default=0.5, help="jobs: core-hours on x86 a job")
     p.add_argument("--job", default=None)
     p.add_argument("--checkpoint", default=None)
@@ -154,8 +156,11 @@ def write_list(args: argparse.Namespace) -> None:
     wheel = st.Wheel()
     composer = st.Composer(wheel)
     seen: dict[str, dict] = {}
-    counts = {"no setting": 0, "identity": 0, "same": 0}
-    for program in st.programs():
+    counts = {"on the row (rule P-A)": 0, "no setting": 0, "identity": 0, "same": 0}
+    for program in st.programs(on_the_row=True):
+        if not st.goes_through_another_ring(program.steps):
+            counts["on the row (rule P-A)"] += 1
+            continue
         book = composer.codebook(program, args.gap)
         if not (book >= 0).any():
             counts["no setting"] += 1
@@ -174,6 +179,7 @@ def write_list(args: argparse.Namespace) -> None:
             "choices": program.choices,
             "settings": int((book >= 0).any((1, 2)).sum()),
             "strict_settings": int((book >= 0).any(2).all(1).sum()),
+            "same_sign": st.finds_the_same_sign(program.steps),
             "aliases": 1,
         }
     programs = list(seen.values())
@@ -197,6 +203,36 @@ def write_list(args: argparse.Namespace) -> None:
     for period in (st.MAX_PERIOD, 5, 6, 8):
         print(
             f"  period up to {period}: {st.walk_counts(period)}, programs {len(bases) * sum(st.walk_counts(period).values())}"
+        )
+
+
+def count_aims(args: argparse.Namespace) -> None:
+    """What the aim of the thread costs: over every program of 1 to 3 steps per aim, what lives and how many letters fall out."""
+    print(
+        "aim | programs with a setting | distinct books | settings alive, mean | letters in a gap, mean over live settings"
+    )
+    for aim in st.AIMS:
+        wheel = st.Wheel(aim)
+        composer = st.Composer(wheel)
+        alive = settings_alive = 0
+        gap_share = 0.0
+        prints: set[str] = set()
+        total = 0
+        for program in st.programs():
+            if program.input == "any":
+                continue
+            total += 1
+            book = composer.codebook(program, args.gap)
+            live = (book >= 0).any((1, 2))
+            if not live.any():
+                continue
+            alive += 1
+            settings_alive += int(live.sum())
+            gap_share += float((book[live] < 0).all(2).mean())
+            prints.add(st.fingerprint(book))
+        print(
+            f"{aim:8s} | {alive} of {total} | {len(prints)} | {settings_alive / max(1, alive):.1f} | {gap_share / max(1, alive):.3f}",
+            flush=True,
         )
 
 
@@ -224,7 +260,13 @@ def run(args: argparse.Namespace) -> None:
     box = control_box()
     text = sources.page(rd.PAGE, unsure=args.unsure)
     print(box.header(sources.banner(text)), flush=True)
-    ctx = sc.Context.of(rd.manuscript_sections(rd.PAGE, args.unsure), ties=args.ties)
+    ctx = sc.Context.of(
+        rd.manuscript_sections(rd.PAGE, args.unsure),
+        wheel=st.Wheel(args.aim),
+        ties=args.ties,
+        cuts=args.cuts,
+        lines=rd.manuscript_lines(rd.PAGE, args.unsure),
+    )
     if args.text == "plant":
         ctx = ctx.with_page(plant_sections(ctx, args))
     programs = chosen_programs(args)
@@ -236,6 +278,8 @@ def run(args: argparse.Namespace) -> None:
         "unsure": args.unsure,
         "gap": args.gap,
         "ties": args.ties,
+        "cuts": args.cuts,
+        "aim": args.aim,
         "languages": ctx.languages.names,
         "programs": [p.name for p in programs],
         "records": [],
@@ -250,7 +294,12 @@ def run(args: argparse.Namespace) -> None:
         report.job_name(path), total=len(programs), part=WAVE_NAME, unit="prog", done=done, checkpoint=checkpoint
     )
     for program in programs[done:]:
-        got, _ = sc.score_program(ctx, program, ctx.composer.codebook(program, args.gap))
+        book = (
+            ctx.composer.cut_book(program, args.cuts, args.gap)
+            if args.cuts
+            else ctx.composer.codebook(program, args.gap)
+        )
+        got, _ = sc.score_program(ctx, program, book)
         record["records"].append(got)
         print(summary_line(got), flush=True)
         progress.advance(1, program.name)
