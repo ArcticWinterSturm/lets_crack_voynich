@@ -12,10 +12,16 @@ Measure   `reserve`: V (best path) and the sum over all paths (straighten.path_s
           those the quick straightener: the share with V at or above the true program's.
 Null      the pieces dealt, same reader. Control: whole items through every reader must still read (unit test of the path).
 Merges    nothing beyond latin17's classes.
+ei        the same reserve for the e / i step by paragraph (ei_step.ParaProgram), on plants with a step and without one, by
+          three readers of the same program and variation: `copy` the program without the step (what the search read
+          before), `free` the variants as free choices of a place in every cell (a book of cuts, ei_practical.py), `para`
+          the state by paragraph wired into the search (the settings twice). The true key is read under the plant's
+          settings as each reader can hold them (`copy` and `free`: the copy's setting).
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/reserve.py reserve > results/2026-11-03_short_programs_walks/reserve_run.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/reserve.py false > results/2026-11-03_short_programs_walks/false_programs_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/reserve.py ei --workers 3 > results/2026-11-03_ei_wave2/reserve_ei_run.txt
 """
 
 from __future__ import annotations
@@ -30,6 +36,7 @@ from box import sources
 from box.battery import models
 from bruteforcers.short_programs import plant as pl
 from bruteforcers.short_programs import steps as st
+from bruteforcers.short_programs import ei_step as ei
 from bruteforcers.short_programs import reading as rd
 from bruteforcers.short_programs import scoring as sc
 from bruteforcers.short_programs import straighten as sg
@@ -45,6 +52,16 @@ WORDS_NEAR = 0.9
 SAMPLE = 240
 QUICK_NEAR = 16
 FALSE_PLANTS = (("q1+next2+thread4+item", 1), ("next.letter+find4+item", 11), ("next.word+find4+item", 13))
+EI_PROGRAMS = {
+    "opposite": "q1+find4+thread1+item",
+    "i+1": "q1+opposite+find4+thread1+item",
+    "i-1": "q2+find4+above+opposite+item",
+    "e+1": "q2+find4+thread1+item",
+}
+EI_PLANTS = tuple((f"{program}~{v}@para", v, seed) for v, program in EI_PROGRAMS.items() for seed in (11, 12)) + tuple(
+    (program, v, seed) for v, program in EI_PROGRAMS.items() for seed in (1, 11)
+)
+EI_READERS = ("copy", "free", "para")
 
 _WORKER: dict = {}
 
@@ -54,13 +71,15 @@ def main() -> None:
     print(sources.banner(sources.page(rd.PAGE)), flush=True)
     if args.command == "reserve":
         run_reserve(args.workers)
+    elif args.command == "ei":
+        run_ei(args.workers)
     else:
         run_false(args.workers)
 
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    p.add_argument("command", choices=("reserve", "false"))
+    p.add_argument("command", choices=("reserve", "false", "ei"))
     p.add_argument("--workers", type=int, default=4)
     return p.parse_args()
 
@@ -130,6 +149,92 @@ def reserve_of(job: tuple) -> str:
     return (
         f"{str(cut):7s} | {str(reader):7s} | {seed} | {true_back['up_to_duplicates']:.3f}/{true_back['exact']:.3f} V {true_read.value:8.1f} sum {true_sum:8.1f} | "
         f"{found_back['up_to_duplicates']:.3f}/{found_back['exact']:.3f} V {got.value:8.1f} sum {found_sum:8.1f} | "
+        f"{true_read.value - got.value:+7.1f} {true_sum - found_sum:+7.1f} | {gain:+7.1f} | {seconds:.0f}"
+    )
+
+
+def init_ei_worker() -> None:
+    lines = rd.manuscript_lines()
+    ctx = sc.Context.of(rd.manuscript_sections(), lines=lines, all_cuts=True, ei=True)
+    _WORKER.update(ctx=ctx, plain=pl.latin_letters(8000), latin=models.latin(), lines=lines)
+
+
+def run_ei(workers: int) -> None:
+    jobs = [(name, variation, seed, reader) for name, variation, seed in EI_PLANTS for reader in EI_READERS]
+    print(
+        "plant | variation read | seed | reader | true key back (up to dup/exact), words, V, sum | found back, words, V, sum | reserve V, sum | gain over dealt | seconds",
+        flush=True,
+    )
+    with multiprocessing.Pool(workers, init_ei_worker) as pool:
+        for row in pool.imap(ei_reserve_of, jobs):
+            print(row, flush=True)
+
+
+def ei_reserve_of(job: tuple) -> str:
+    name, variation, seed, reader = job
+    ctx = _WORKER["ctx"]
+    latin = _WORKER["latin"]
+    planted = ei.program_named(name)
+    write_book = ctx.book(planted)
+    text = _WORKER["plain"][(seed * TEXT_STEP) % TEXT_ROOM :]
+    favourable = seed < 10
+    try:
+        if isinstance(planted, ei.ParaProgram):
+            settings, permutation = ei.draw(write_book, text, seed, planted.walk, favourable)
+        else:
+            choose = pl.favourable_draw if favourable else pl.valid_draw
+            settings, permutation = choose(write_book, text, seed, planted.walk)
+    except ValueError as e:
+        return f"{name} | {variation} | {seed} | {reader} | no draw: {e}"
+    made = pl.write(
+        ctx.universe,
+        write_book,
+        settings,
+        pl.lengths_of(ctx.sections),
+        text,
+        seed,
+        permutation=permutation,
+        walk=planted.walk,
+        lines=_WORKER["lines"],
+    )
+    plant = ctx.with_page(made.sections)
+    program = planted.program if isinstance(planted, ei.ParaProgram) else planted
+    para = ei.ParaProgram(program, variation)
+    half = len(plant.book(program))
+    if reader == "para":
+        book, rd_reader, held = plant.book(para), plant.reader(program), settings
+    elif reader == "copy":
+        book, rd_reader, held = plant.book(program), plant.reader(program), [s % half for s in settings]
+    else:
+        book = ei.book_of(plant.wheel, plant.composer, program, para.step)
+        rd_reader, held = rd.Reader(program.walk, cuts=True), [s % half for s in settings]
+    tables = sg.Tables.of(plant.universe, book, plant.page, rd_reader)
+    key = pl.true_key(made)
+    chosen = []
+    for k, s in enumerate(held):
+        same = next((t for t in tables.flat[k] if (book[t] == book[s]).all()), None)
+        if same is None:
+            tables.flat[k][s] = tables.read_one(s, tables.pages[k])
+            same = s
+        chosen.append(same)
+    true_read = tables.read(key, chosen, latin, "language")
+    true_back = pl.up_to_duplicates(key, true_read, made)
+    true_sum = sg.path_sum(tables, key, chosen, latin)
+
+    started = time.perf_counter()
+    got = sg.straighten(plant.universe, book, plant.page, seed, reader=rd_reader)
+    seconds = time.perf_counter() - started
+    found_back = pl.up_to_duplicates(got.solution.mapping, got.read, made)
+    found_sum = sg.path_sum(tables, got.solution.mapping, got.settings, latin)
+    dealt = rd.page_of(
+        plant.universe, rd.dealt_pieces(plant.sections, got.read.pieces, random.Random(seed)), lines=_WORKER["lines"]
+    )
+    null = sg.straighten(plant.universe, book, dealt, seed + 1, reader=rd_reader, **sg.QUICK)
+    gain = got.value - null.value
+    step = "step" if isinstance(planted, ei.ParaProgram) else "no step"
+    return (
+        f"{step:7s} | {variation:8s} | {seed:2d} | {reader:4s} | {true_back['up_to_duplicates']:.3f}/{true_back['exact']:.3f}, {true_read.words_read:.2f}, V {true_read.value:8.1f} sum {true_sum:8.1f} | "
+        f"{found_back['up_to_duplicates']:.3f}/{found_back['exact']:.3f}, {got.read.words_read:.2f}, V {got.value:8.1f} sum {found_sum:8.1f} | "
         f"{true_read.value - got.value:+7.1f} {true_sum - found_sum:+7.1f} | {gain:+7.1f} | {seconds:.0f}"
     )
 

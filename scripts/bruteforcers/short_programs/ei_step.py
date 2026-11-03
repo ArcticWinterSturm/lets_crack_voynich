@@ -30,6 +30,10 @@ Book         [settings, 17, quarters x 2 x choices]: inside a quarter the as-cop
 Reading      VM2: a state register E beside T (setting) and W (phase of a walk); the letter block picks the column by
              TAB v, PAT, E (or PAT of the quarter). compiled(), read(), read_sum().
 Plant        write(): plant.write with the state, the same rules (a letter in a gap is left out and moves no counter).
+By paragraph ParaProgram (wave 2): the clock `para` only, wired into the search. A paragraph's state is chosen at its start
+             like its setting, so the book is the program's settings twice, as copied and then varied (para_book), and
+             every reader, the straightener, the cascade and plant.write take it as an ordinary book: the reading of
+             compiled() for `para` without a machine of its own (tests: the same value). Name `<program>~<variation>@para`.
 
 Run from data/ (the space and its size): PYTHONPATH=../scripts python3 ../scripts/bruteforcers/short_programs/ei_step.py
 """
@@ -60,6 +64,8 @@ PERIODS = (2, 3, 4)
 V = 2
 BUDGET = 8192
 A_TAILS_WITHOUT_I = ("r", "n")
+PARA_MARK = "~"
+DRAW_ATTEMPTS = 20
 
 
 @dataclass(frozen=True)
@@ -86,6 +92,149 @@ class EiStep:
     @property
     def family(self) -> str:
         return f"{self.variation} by {self.clock}"
+
+
+@dataclass(frozen=True)
+class ParaProgram:
+    """A program whose paragraphs the scribe writes as copied or varied, by a state chosen per paragraph."""
+
+    program: st.Program
+    variation: str
+
+    def __post_init__(self) -> None:
+        if self.variation not in VARIATIONS:
+            raise ValueError(f"variation is one of {VARIATIONS}, not {self.variation!r}")
+
+    @property
+    def step(self) -> EiStep:
+        return EiStep(self.variation, "para", (0, 1))
+
+    @property
+    def name(self) -> str:
+        return f"{self.program.name}{PARA_MARK}{self.variation}@para"
+
+    @property
+    def input(self) -> str:
+        return self.program.input
+
+    @property
+    def steps(self) -> tuple[str, ...]:
+        return self.program.steps
+
+    @property
+    def output(self) -> str:
+        return self.program.output
+
+    @property
+    def walk(self) -> st.Walk | None:
+        return self.program.walk
+
+    @property
+    def choices(self) -> int:
+        return self.program.choices
+
+    @property
+    def cost(self) -> int:
+        return self.program.cost + self.step.cost
+
+
+def program_named(name: str) -> st.Program | ParaProgram:
+    """A program of the list, with or without its e / i variation by paragraph (`...~i+1@para`)."""
+    head, mark, rest = name.partition(PARA_MARK)
+    parts = head.split("+")
+    program = st.Program(parts[0], tuple(parts[1:-1]), parts[-1])
+    if not mark:
+        return program
+    variation, clock = rest.split("@")
+    if clock != "para":
+        raise ValueError(f"only the clock `para` is wired into the search, not {clock!r}")
+    return ParaProgram(program, variation)
+
+
+def with_opposite(program: st.Program) -> st.Program:
+    """The program with the step across the centre after its own steps (the varied copy of `opposite`)."""
+    return st.Program(program.input, program.steps + ("opposite",), program.output)
+
+
+def mapped(wheel: st.Wheel, base: np.ndarray, variation: str) -> np.ndarray:
+    """
+    The book with every piece under an e / i variation, -1 where nothing is written.
+
+    Raises:
+        ValueError: A varied piece not in the universe (add_variants before Universe.of).
+    """
+    pieces = list(wheel.universe)
+    ids = np.unique(base[base >= 0])
+    table = np.full(int(ids.max(initial=-1)) + 1, -1, dtype=np.int64)
+    for pid in ids.tolist():
+        got = varied(pieces[pid], variation)
+        if got is None:
+            continue
+        if got not in wheel.universe:
+            raise ValueError(
+                f"{''.join(got)} ({variation} of {''.join(pieces[pid])}) is not a piece: add_variants first"
+            )
+        table[pid] = wheel.universe[got]
+    return np.where(base >= 0, table[np.maximum(base, 0)], -1)
+
+
+def para_book(wheel: st.Wheel, program: ParaProgram, base: np.ndarray, opposite: np.ndarray | None) -> np.ndarray:
+    """
+    [2 x settings, 17, choices]: the program's book, then the same settings varied (opposite: the book of the program with
+    `opposite` after its steps, given). A varied cell only where the copy writes; the gap rule `letter` over the varied
+    settings as over any.
+    """
+    other = opposite.copy() if program.variation == "opposite" else mapped(wheel, base, program.variation)
+    other[base < 0] = -1
+    st.with_gap_rule(other, "letter", program.walk is not None)
+    return np.concatenate([base, other])
+
+
+def varies(book: np.ndarray) -> bool:
+    """Whether the varied half of a para_book differs from the copy anywhere (else it is the program itself)."""
+    half = len(book) // 2
+    return bool((book[:half] != book[half:]).any())
+
+
+def draw(
+    book: np.ndarray, plain: list[int], seed: int, walk: st.Walk | None, favourable: bool
+) -> tuple[list[int], np.ndarray]:
+    """
+    A plant's draw for a para_book, both states among the three paragraphs (settings of the varied half are numbered
+    after the copy's). Valid: plant.valid_draw over the whole book until both halves are in it. Favourable:
+    plant.favourable_draw over the whole book; when its three are of one half, the copy's favourable three with a state
+    per paragraph, a varied paragraph losing no more than LEFT_OUT_MAX of the text to its gaps.
+
+    Raises:
+        ValueError: No such draw in DRAW_ATTEMPTS.
+    """
+    half = len(book) // 2
+
+    def mixed(settings: list[int]) -> bool:
+        return min(settings) < half <= max(settings)
+
+    if not favourable:
+        for attempt in range(DRAW_ATTEMPTS):
+            settings, permutation = pl.valid_draw(book, plain, seed + 1000 * attempt, walk)
+            if mixed(settings):
+                return settings, permutation
+        raise ValueError(f"no valid draw with both states in {DRAW_ATTEMPTS} attempts")
+
+    settings, permutation = pl.favourable_draw(book, plain, seed, walk)
+    if mixed(settings):
+        return settings, permutation
+    shares = np.bincount(plain[: pl.PAGE_LETTERS], minlength=pl.ALPHABET) / pl.PAGE_LETTERS
+    for attempt in range(DRAW_ATTEMPTS):
+        trio, permutation = pl.favourable_draw(book[:half], plain, seed + 1000 * attempt, walk)
+        settings = [t + ((seed + attempt + k) % 2) * half for k, t in enumerate(trio)]
+        by_place = shares[np.argsort(permutation)]
+        if all(
+            (book[s] >= 0).any() and pl.lost_share(book, s, by_place, walk) <= pl.LEFT_OUT_MAX
+            for s in settings
+            if s >= half
+        ):
+            return settings, permutation
+    raise ValueError(f"no favourable draw with both states in {DRAW_ATTEMPTS} attempts")
 
 
 def step_named(name: str) -> EiStep:

@@ -34,6 +34,7 @@ from box.battery import models
 from box.battery import decrypt
 from box.control import streams
 from bruteforcers.short_programs import steps as st
+from bruteforcers.short_programs import ei_step
 from bruteforcers.short_programs import reading as rd
 from bruteforcers.short_programs import straighten as sg
 
@@ -71,10 +72,14 @@ class Context:
         cuts: str | None = None,
         lines: list | None = None,
         all_cuts: bool = False,
+        ei: bool = False,
     ) -> Context:
+        """ei: every e / i variation of every piece in the universe too, for the programs with an e / i step (ei_step)."""
         wheel = wheel or st.Wheel()
         if cuts or all_cuts:
             wheel.add_cuts()
+        if ei:
+            ei_step.add_variants(wheel)
         universe = rd.Universe.of(wheel)
         return cls(
             wheel,
@@ -104,11 +109,15 @@ class Context:
             self.lines,
         )
 
-    def book(self, program: st.Program) -> np.ndarray:
-        """The code book this context reads a program with."""
+    def book(self, program: st.Program | ei_step.ParaProgram) -> np.ndarray:
+        """The code book this context reads a program with; an e / i step by paragraph doubles its settings."""
+        if isinstance(program, ei_step.ParaProgram):
+            base = self.book(program.program)
+            opposite = self.book(ei_step.with_opposite(program.program)) if program.variation == "opposite" else None
+            return ei_step.para_book(self.wheel, program, base, opposite)
         return self.composer.cut_book(program, self.cuts) if self.cuts else self.composer.codebook(program)
 
-    def reader(self, program: st.Program) -> rd.Reader:
+    def reader(self, program: st.Program | ei_step.ParaProgram) -> rd.Reader:
         return rd.reader_of(program, self.cuts is not None)
 
     def paragraph_pages(self) -> list[rd.Page]:

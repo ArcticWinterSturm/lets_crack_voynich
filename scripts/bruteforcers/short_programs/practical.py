@@ -13,8 +13,15 @@ Control   this is the control: plants without a state, with a walk, cutting, eac
           with scribe's slips, on the space of fixed quarters, the space of walks and `any` in its own table.
 Merges    nothing beyond the 17 classes of the plain text (latin17); programs with one code book are one in the list.
 
+Wave 2    (--wave 2) the e / i step by paragraph (ei_step.ParaProgram) over the cheap families: the fixed quarter, the walks
+          +1 / -1 / +2 by letter, word, line and the driven walks, the fixed cuts by the thread (fixed quarter); each family
+          with every program also under every variation of --search that changes its book. One screen over all of them by
+          V beside each family's own. Before / after: the same plants and code with --search none and with the variations.
+          Plants with a step (a paragraph written varied, another as copied) and without one.
+
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/practical.py --workers 4 > results/2026-11-03_short_programs_walks/practical_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/practical.py --wave 2 --search none --results wave2_before_rows.jsonl --workers 3 > results/2026-11-03_ei_wave2/practical_before_run.txt
 """
 
 from __future__ import annotations
@@ -35,6 +42,8 @@ from box.battery import models
 from box.plaintext import latin17
 from bruteforcers.short_programs import plant as pl
 from bruteforcers.short_programs import steps as st
+from bruteforcers.short_programs import ei_step as ei
+from bruteforcers.short_programs import ei_wave
 from bruteforcers.short_programs import cascade as cs
 from bruteforcers.short_programs import reading as rd
 from bruteforcers.short_programs import scoring as sc
@@ -69,6 +78,11 @@ LEADING_ROWS = 4
 CUT_SEEDS = 3
 FAVOURABLE_SEEDS = (1, 2, 3, 4, 5)
 VALID_SEEDS = (11, 12, 13, 14, 15)
+WAVE2_PREDICTION = """\
+With a step: readable where the same plant without the step would be (the true program's book holds the copy and the
+  variant), on the screen of all families at place 1 or near it; --search none reads the varied paragraphs badly or not at all.
+Without a step: as --search none, the same first readable place or a twin of the true program with a variation that reads
+  the same text above it; false programs with a variation may come before the truth where the draw is valid."""
 
 _WORKER: dict = {}
 
@@ -84,10 +98,12 @@ class Case:
     slips: bool = False
     cut: str | None = None
     reader: str | None = None
+    wave: int = 1
+    search: tuple[str, ...] = ()
 
     @property
     def walk(self) -> st.Walk | None:
-        return lamac.program_named(self.program).walk
+        return ei.program_named(self.program).walk
 
 
 def main() -> None:
@@ -104,7 +120,12 @@ def main() -> None:
     )
     print(box.header(sources.banner(sources.page(rd.PAGE))), flush=True)
     print(THRESHOLD, flush=True)
-    cases = cases_of_the_test(args.kinds.split(","), args.seeds)
+    search = () if args.search == "none" else tuple(args.search.split(","))
+    if args.wave == 2:
+        print(f"wave 2, variations searched: {', '.join(search) or 'none'}\n{WAVE2_PREDICTION}", flush=True)
+        cases = cases_of_wave2(search)
+    else:
+        cases = cases_of_the_test(args.kinds.split(","), args.seeds)
     if args.only:
         cases = [
             c
@@ -114,11 +135,15 @@ def main() -> None:
                 for label, seed in only_of(args.only)
             )
         ]
-    print(f"plants: {len(cases)}; spaces: fixed, walks, any", flush=True)
+    spaces = "fixed, walks, cuts, all" if args.wave == 2 else "fixed, walks, any"
+    print(f"plants: {len(cases)}; spaces: {spaces}", flush=True)
     done = load_done(args.results)
     todo = [c for c in cases if case_name(c) not in done]
     rows = list(done.values())
-    with multiprocessing.Pool(args.workers, init_worker, maxtasksperchild=4) as pool, open(args.results, "a") as out:
+    with (
+        multiprocessing.Pool(args.workers, init_worker, (args.wave,), maxtasksperchild=4) as pool,
+        open(args.results, "a") as out,
+    ):
         for row in pool.imap_unordered(run_case, todo):
             rows.append(row)
             out.write(json.dumps(row) + "\n")
@@ -137,6 +162,12 @@ def parse_args() -> argparse.Namespace:
     )
     p.add_argument("--only", default="", help="plants by label:seed, comma separated (a control run)")
     p.add_argument("--summary", action="store_true", help="only the summary of the rows in --results (a run cut off)")
+    p.add_argument("--wave", type=int, choices=(1, 2), default=1, help="2: the e / i step by paragraph (module)")
+    p.add_argument(
+        "--search",
+        default=",".join(ei_wave.VARIATIONS),
+        help="wave 2: the variations searched, comma separated, or none",
+    )
     return p.parse_args()
 
 
@@ -197,6 +228,53 @@ def cases_of_the_test(kinds: list[str], seeds: int) -> list[Case]:
     return out
 
 
+WAVE2_STEP_PLANTS = {
+    "opposite": (
+        ("fixed fav", "favourable", "q1+opposite+opposite2+below+item", 1),
+        ("fixed val", "valid", "q1+find4+thread1+item", 11),
+        ("walk val", "valid", "next.word+find4+thread1+item", 11),
+        ("cut fav", "favourable", "q1+opposite+opposite2+below+unit", 1),
+    ),
+    "i+1": (
+        ("fixed fav", "favourable", "q1+opposite+find4+thread1+item", 1),
+        ("fixed val", "valid", "q1+opposite+find4+thread1+item", 11),
+        ("walk val", "valid", "next.letter+opposite+find4+thread1+item", 11),
+        ("cut fav", "favourable", "q1+opposite+find4+thread1+unit", 1),
+    ),
+    "i-1": (
+        ("fixed fav", "favourable", "q2+find4+above+opposite+item", 1),
+        ("fixed val", "valid", "q2+find4+above+opposite+item", 11),
+    ),
+    "e+1": (("fixed val", "valid", "q2+find4+thread1+item", 11),),
+}
+WAVE2_PLAIN_PLANTS = (
+    ("plain fixed fav", "favourable", FIXED_PLANT, 1),
+    ("plain fixed val", "valid", FIXED_PLANT, 11),
+    ("plain fixed fav", "favourable", "q1+opposite+find4+thread1+item", 1),
+    ("plain fixed val", "valid", "q1+opposite+find4+thread1+item", 11),
+    ("plain walk val", "valid", "next.letter+opposite+find4+thread1+item", 11),
+    ("plain cut fav", "favourable", "q1+opposite+find4+thread1+unit", 1),
+)
+
+
+def cases_of_wave2(search: tuple[str, ...]) -> list[Case]:
+    """
+    Plants with a step by paragraph (opposite, i+1, i-1; e+1 on one) on a fixed quarter (favourable and valid), a walk
+    and a fixed cut, and programs without one. The program of a plant is one where the variation changes many cells, the
+    tables collide little and the draw exists (the gate's program changes 52 of 1 715 cells under i-1 and its opposite falls into the gaps of
+    ring 4; under q1+opposite+next2+below+item even the true key reads 0.53 exactly on a valid draw).
+    """
+    out = [
+        Case(f"ei {variation} {label}", draw, f"{program}{ei.PARA_MARK}{variation}@para", seed, wave=2, search=search)
+        for variation, plants in WAVE2_STEP_PLANTS.items()
+        for label, draw, program, seed in plants
+    ]
+    out += [
+        Case(label, draw, program, seed, wave=2, search=search) for label, draw, program, seed in WAVE2_PLAIN_PLANTS
+    ]
+    return out
+
+
 def case_name(case: Case) -> str:
     return f"{case.label}|{case.program}|{case.seed}"
 
@@ -208,9 +286,9 @@ def load_done(path: str) -> dict[str, dict]:
     return {row["name"]: row for row in rows}
 
 
-def init_worker() -> None:
+def init_worker(wave: int = 1) -> None:
     lines = rd.manuscript_lines()
-    ctx = sc.Context.of(rd.manuscript_sections(), lines=lines, all_cuts=True)
+    ctx = sc.Context.of(rd.manuscript_sections(), lines=lines, all_cuts=True, ei=wave == 2)
     _WORKER.update(
         ctx=ctx,
         plain=pl.latin_letters(8000),
@@ -224,13 +302,16 @@ def init_worker() -> None:
 
 
 def make_plant(case: Case) -> tuple[np.ndarray, pl.Plant]:
-    """The plant of a case, the text from its own place of the held-out Latin."""
+    """The plant of a case, the text from its own place of the held-out Latin; a step by paragraph varies one or two."""
     ctx = _WORKER["ctx"]
-    program = lamac.program_named(case.program)
-    book = ctx.composer.cut_book(program, case.cut) if case.cut else ctx.composer.codebook(program)
+    program = ei.program_named(case.program)
+    book = ctx.composer.cut_book(program, case.cut) if case.cut else ctx.book(program)
     text = _WORKER["plain"][(case.seed * TEXT_STEP) % TEXT_ROOM :]
-    choose = pl.favourable_draw if case.draw == "favourable" else pl.valid_draw
-    settings, permutation = choose(book, text, case.seed, case.walk)
+    if isinstance(program, ei.ParaProgram):
+        settings, permutation = ei.draw(book, text, case.seed, case.walk, case.draw == "favourable")
+    else:
+        choose = pl.favourable_draw if case.draw == "favourable" else pl.valid_draw
+        settings, permutation = choose(book, text, case.seed, case.walk)
     foreign = FOREIGN if case.slips else 0.0
     return book, pl.write(
         ctx.universe,
@@ -250,6 +331,8 @@ def make_plant(case: Case) -> tuple[np.ndarray, pl.Plant]:
 
 def run_case(case: Case) -> dict:
     """One plant: the true program given (what the text allows), then blind over each space."""
+    if case.wave == 2:
+        return run_wave2(case)
     started = time.perf_counter()
     row: dict = {
         "name": case_name(case),
@@ -284,6 +367,58 @@ def run_case(case: Case) -> dict:
     row["spaces"]["any"] = any_row(ctx, made, case.seed) if case.reader is None else {"up": None, "exact": None}
     row["seconds"] = round(time.perf_counter() - started)
     return row
+
+
+def run_wave2(case: Case) -> dict:
+    """One plant over the families of wave 2, each with the variations searched, and one screen of them all by V."""
+    started = time.perf_counter()
+    row: dict = {"name": case_name(case), "label": case.label, "program": case.program, "seed": case.seed, "own": "all"}
+    try:
+        book, made = make_plant(case)
+    except ValueError as e:
+        return row | {"no_draw": str(e)}
+
+    ctx = _WORKER["ctx"].with_page(made.sections)
+    program = ei.program_named(case.program)
+    lists = wave2_lists(case.search)
+    row |= {
+        "written": made.written,
+        "left": round(made.left_out / max(1, made.left_out + made.written), 3),
+        "settings": made.settings,
+        "pieces": [len(set(book[t].reshape(-1).tolist()) - {-1}) for t in made.settings],
+        "ceiling": ceiling(ctx, program, made),
+        "sizes": {name: len(programs) for name, programs in lists.items()},
+        "spaces": {},
+    }
+    results = {
+        "fixed": cs.show_fixed(ctx, lists["fixed"], case.seed),
+        "walks": cs.show_walks(ctx, lists["bases"], ei_wave.walks(), case.seed, ei_wave.walk_of_base),
+        "cuts": cs.show_fixed(ctx, lists["cuts"], case.seed),
+    }
+    for name, result in results.items():
+        row["spaces"][name] = space_row(result, made, program, ctx)
+    merged = cs.Result(
+        shown=sorted((s for r in results.values() for s in r.shown if s.value is not None), key=lambda s: -s.value),
+        seconds={name: sum(r.seconds.values()) for name, r in results.items()},
+    )
+    row["spaces"]["all"] = space_row(merged, made, program, ctx)
+    row["seconds"] = round(time.perf_counter() - started)
+    return row
+
+
+def wave2_lists(search: tuple[str, ...]) -> dict[str, list]:
+    """The programs of wave 2 (ei_wave.lists) in this worker, built once."""
+    key = ("wave2", search)
+    if key not in _WORKER:
+        _WORKER[key] = ei_wave.lists(_WORKER["ctx"], search)
+    return _WORKER[key]
+
+
+def base_name(program: st.Program | ei.ParaProgram) -> str:
+    """A walk's base: the steps and output, with the e / i variation."""
+    if isinstance(program, ei.ParaProgram):
+        return f"{lamac.base_of(program.program)}{ei.PARA_MARK}{program.variation}@para"
+    return lamac.base_of(program)
 
 
 def walks_of_the_test() -> list[st.Walk]:
@@ -362,7 +497,7 @@ def empty_space() -> dict:
 
 def lost_at(result: cs.Result, program: st.Program) -> str:
     """Where the true program left the cascade: its place at every stage it was ranked in."""
-    base = lamac.base_of(program)
+    base = base_name(program)
     places = []
     for stage, names in result.order.items():
         wanted = base if stage == "coverage" and result.asked.get("screen") else program.name
@@ -438,17 +573,19 @@ def print_case(row: dict) -> None:
         print(f"{head} no draw: {row['no_draw']}", flush=True)
         return
     c = row["ceiling"]
+    names = [name for name in ("fixed", "walks", "cuts", "all") if name in row["spaces"]]
     spaces = " | ".join(
         f"{name}: first readable {row['spaces'][name]['first_readable']}, true at {row['spaces'][name]['true_rank']}"
-        for name in ("fixed", "walks")
+        for name in names
     )
+    other = f" | any {row['spaces']['any']['up']}/{row['spaces']['any']['exact']}" if "any" in row["spaces"] else ""
     print(
         f"{head} left {row['left']:.3f} pieces {row['pieces']} written {row['written']} | true key {c['true_up']:.3f}/{c['true_exact']:.3f} "
-        f"program given {c['up']:.3f}/{c['exact']:.3f} (of the words read {c['of_read']:.3f}, read {c['share_read']:.2f}) | {spaces} | any {row['spaces']['any']['up']}/{row['spaces']['any']['exact']} | {row['seconds']} s",
+        f"program given {c['up']:.3f}/{c['exact']:.3f} (of the words read {c['of_read']:.3f}, read {c['share_read']:.2f}) | {spaces}{other} | {row['seconds']} s",
         flush=True,
     )
     print(f"    truth {c['truth']}\n    read  {c['latin']}", flush=True)
-    for name in ("fixed", "walks"):
+    for name in names:
         for k, r in enumerate(row["spaces"][name]["screen"][:LEADING_ROWS]):
             if "value" in r:
                 print(
@@ -476,7 +613,7 @@ def print_summary(rows: list[dict]) -> None:
         kinds.setdefault(row["label"], []).append(row)
     for label, group in sorted(kinds.items()):
         drawn = [r for r in group if not r.get("no_draw")]
-        name = "walks" if label.startswith("walk") else "fixed"
+        name = group[0].get("own") or ("walks" if label.startswith("walk") else "fixed")
         places = [r["spaces"][name]["first_readable"] for r in drawn]
         hits = sorted(p for p in places if p is not None)
         full = [full_reading(r, name) for r in drawn]
@@ -488,6 +625,12 @@ def print_summary(rows: list[dict]) -> None:
             f"true key readable {sum(c for _, _, c in full)}/{len(drawn)} | of words read {mean_read:.3f}, words' letters read {share:.2f} | no draw {len(group) - len(drawn)}",
             flush=True,
         )
+        if name == "all":
+            families = ", ".join(
+                f"{family} {sorted(p for p in (r['spaces'][family]['first_readable'] for r in drawn) if p is not None)}"
+                for family in ("fixed", "walks", "cuts")
+            )
+            print(f"  {'':18s} first readable per family: {families}", flush=True)
 
 
 def full_reading(row: dict, space: str) -> tuple[bool, int, bool]:

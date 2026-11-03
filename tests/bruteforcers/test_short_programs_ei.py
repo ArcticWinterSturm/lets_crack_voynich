@@ -104,3 +104,90 @@ def test_pairs_of_the_babble():
     assert ei_wheel.pair_kind(("d", "a", "i", "i", "n"), ("d", "a", "i", "n")) == "i"
     assert ei_wheel.pair_kind(tuple("qokeey"), tuple("qokal")) is None
     assert ei_wheel.pair_kind(tuple("okeey"), tuple("okeey")) is None
+
+
+@pytest.fixture(scope="module")
+def para_ctx():
+    from bruteforcers.short_programs import scoring as sc
+
+    return sc.Context.of(rd.manuscript_sections(), lines=rd.manuscript_lines(), all_cuts=True, ei=True)
+
+
+def test_a_program_with_a_step_by_paragraph_is_named_back():
+    program = ei.program_named("next.word+opposite+next2+below+item~i+1@para")
+    assert isinstance(program, ei.ParaProgram)
+    assert program.walk.name == "next.word"
+    assert program.cost == program.program.cost + 1
+    assert ei.program_named(program.name) == program
+    assert ei.program_named("q1+find4+item") == lamac.program_named("q1+find4+item")
+    with pytest.raises(ValueError):
+        ei.program_named("q1+find4+item~e+1@word")
+
+
+@pytest.mark.parametrize(
+    "name", ("q1+opposite+next2+below+item~i+1@para", "next.word+opposite+next2+below+item~opposite@para")
+)
+def test_the_book_by_paragraph_is_the_copy_then_the_variant(para_ctx, name):
+    program = ei.program_named(name)
+    book = para_ctx.book(program)
+    plain_book = para_ctx.book(program.program)
+    half = len(plain_book)
+    assert book.shape == (2 * half, *plain_book.shape[1:])
+    assert (book[:half] == plain_book).all()
+    assert ei.varies(book)
+    assert not (book[half:][plain_book < 0] >= 0).any()
+
+
+@pytest.mark.parametrize(
+    "name", ("q1+opposite+next2+below+item~i+1@para", "next.word+opposite+next2+below+item~opposite@para")
+)
+def test_the_state_by_paragraph_is_read_as_a_setting(para_ctx, plain, name):
+    """A plant with a varied and a copied paragraph: the plain reader over the doubled book reads every word, in the state."""
+    program = ei.program_named(name)
+    book = para_ctx.book(program)
+    half = len(book) // 2
+    settings, permutation = ei.draw(book, plain, 11, program.walk, False)
+    assert min(settings) < half <= max(settings)
+    made = pl.write(
+        para_ctx.universe,
+        book,
+        settings,
+        pl.lengths_of(para_ctx.sections),
+        plain,
+        11,
+        permutation=permutation,
+        walk=program.walk,
+        lines=para_ctx.lines,
+    )
+    plant_ctx = para_ctx.with_page(made.sections)
+    for k, setting in enumerate(settings):
+        page = plant_ctx.paragraph_pages()[k]
+        alone = rd.read(plant_ctx.universe, book[setting : setting + 1], page, walk=program.walk)
+        assert alone.words_read == 1.0
+        if setting >= half:
+            copied = rd.read(plant_ctx.universe, book[setting - half : setting - half + 1], page, walk=program.walk)
+            assert copied.value < alone.value
+
+
+def test_the_doubled_book_reads_as_the_machine_of_the_state(para_ctx, plain):
+    """para_book read by the plain reader = ei_step.read with the clock `para` (its own machine): the same bits."""
+    program = ei.program_named("q1+opposite+next2+below+item~e+1@para")
+    book = para_ctx.book(program)
+    half = len(book) // 2
+    step_book = ei.book_of(para_ctx.wheel, para_ctx.composer, program.program, program.step)
+    setting = int(np.flatnonzero((book[half:] >= 0).any((1, 2)) & (book[:half] != book[half:]).any((1, 2)))[0])
+    pair = np.ascontiguousarray(book[[setting, setting + half]])
+    made = pl.write(
+        para_ctx.universe,
+        book,
+        [setting + half],
+        [pl.lengths_of(para_ctx.sections)[0]],
+        plain,
+        3,
+        permutation=np.random.default_rng(3).permutation(17),
+    )
+    page = rd.page_of(para_ctx.universe, made.sections)
+    doubled = rd.read(para_ctx.universe, pair, page)
+    machine = ei.read(para_ctx.universe, step_book[setting : setting + 1], page, None, program.step)
+    assert doubled.words_read == machine.read.words_read == 1.0
+    assert doubled.value == pytest.approx(machine.read.value)
