@@ -1,8 +1,2 @@
-short_programs: run --inputs any --first 0 --count 72 --job short_programs_w1any_0000
-short_programs: run --inputs any --first 72 --count 72 --job short_programs_w1any_0001
-short_programs: run --inputs any --first 144 --count 72 --job short_programs_w1any_0002
-short_programs: run --inputs any --first 216 --count 72 --job short_programs_w1any_0003
-short_programs: run --inputs any --first 288 --count 72 --job short_programs_w1any_0004
-short_programs: run --inputs any --first 360 --count 72 --job short_programs_w1any_0005
-short_programs: run --inputs any --first 432 --count 72 --job short_programs_w1any_0006
-short_programs: run --inputs any --first 504 --count 69 --job short_programs_w1any_0007
+short_programs: run --inputs any --part 0 --parts 2 --job short_programs_w1any_0000
+short_programs: run --inputs any --part 1 --parts 2 --job short_programs_w1any_0001

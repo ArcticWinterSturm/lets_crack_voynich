@@ -104,6 +104,32 @@ def test_a_job_line_goes_through_the_queue_under_its_own_name():
     assert queue.SCRIPTS[line[0]] == "bruteforcers/short_programs/short_programs.py"
 
 
+def test_wave_one_picks_its_walks_and_cuts_and_names_its_jobs_by_family():
+    from bruteforcers.short_programs import short_programs as sp
+    from bruteforcers.short_programs import short_programs_floor as floor
+
+    assert [len(sp.wave_walks(w)) for w in ("para", "step", "driven")] == [1, 9, 5]
+    assert sp.rules_of("wave1") == list(st.BY_THREAD) + ["wnext2", "wprev2", "waround3"]
+    assert sp.job_prefix("walk", "para", "unit") == "w1cutpara_unit"
+    assert sp.job_prefix("any", "all", "wnext2") == "w1cutany_wnext2"
+    assert sp.job_prefix("walk", "driven", None) == "w1drive"
+    paragraph = sp.walk_programs(0, 3, "para", "unit")
+    assert all(p.input == "para" and p.output == "unit" for p in paragraph)
+    assert sp.has_fixed_cuts(paragraph) and not sp.has_fixed_cuts(sp.walk_programs(0, 3, "step"))
+    assert floor.family_of(paragraph[0]) == "free per paragraph · unit"
+    assert floor.family_of(sp.program_named("any+thread4+item")) == "any"
+    with pytest.raises(ValueError):
+        sp.rules_of("first2,thread")
+    import argparse
+
+    for inputs, walks in (("walk", "para"), ("any", "all")):
+        base = dict(programs="", rule="unit", inputs=inputs, walks=walks, parts=3, first=0, count=0)
+        parts = [sp.chosen_programs(argparse.Namespace(**base, part=k)) for k in range(3)]
+        names = [p.name for part in parts for p in part]
+        whole = sp.chosen_programs(argparse.Namespace(**base | {"parts": None}, part=None))
+        assert sorted(names) == sorted(p.name for p in whole) and len(set(names)) == len(names)
+
+
 def test_the_list_merges_the_gate_program_and_keeps_the_strict_flag():
     import json
     from pathlib import Path

@@ -13,8 +13,8 @@ RemoteFox 2. 11. 2026: „zkusit prostě programy délky 1-3 co nejsou úplně r
 | `scoring.py` | záznam programu: levný stupeň (filtr), čtení, rovnák, baterie, tři nuly, `gain_order`, `gain_words` |
 | `plant.py`, `gate.py` | plant ve tvaru f58r a brána (kulatá cesta) |
 | `unit_test.py` | unittest lamače: program pozpátku, neznámá záměna i nastavení, až na duplikáty, po losech a startech |
-| `short_programs.py` | `list` (seznam → `scripts/short_programs_w1.json`), `run` (úloha), `jobs` |
-| `short_programs_floor.py` | výstup na koukání: programy podle V (bity nejlepší cesty), `any` ve vlastní tabulce, staré pořadí `gain_order` vedle, přiřazení znak → písmeno, odstavec 1 v latince, slova na `q-` |
+| `short_programs.py` | `list` (seznam → `scripts/short_programs_w1.json`), `run` (úloha; `--walks para|step|driven` vybere cesty, `--rule` pevný řez ze `scripts/short_programs_w1cut.json`), `jobs` (jména po rodinách: `w1`, `w1any`, `w1para`, `w1step`, `w1drive`, `w1cut_<pravidlo>`, `w1cutany_<pravidlo>`, `w1cutpara_<pravidlo>`; úloha bere prokládaně každý N-tý program, `--part k --parts N`, protože programy se cenou liší desetinásobně a seznam je seřazený) |
+| `short_programs_floor.py` | výstup na koukání: programy podle V (bity nejlepší cesty), `any` ve vlastní tabulce, staré pořadí `gain_order` vedle, přiřazení znak → písmeno, odstavec 1 v latince, slova na `q-`; rodiny podle vstupu, cesty a pevného řezu, nejlepší program každé rodiny; shozené programy po rodinách a důvodech (`--dropped-names` jménem) |
 | `cascade.py` | co lamač ukáže v testu na plantu: pokrytí slov, síto cest, ploché čtení, rychlý a plný rovnák, pořadí podle V |
 | `practical.py` | praktický test (brána před poolem): je zasazený text čitelně v tom, co lamač ukáže? |
 | `reserve.py` | rezerva pravdy proti falešnému klíči podle čtení (celé položky, pevný řez, řezy přes niť, volné řezy); falešné programy celého prostoru na vzorku |

@@ -5,8 +5,11 @@ words of f58r in the wheel's alphabet.
 
 Question  as short_programs.py: is there a program whose reading of f58r has a gain the same pieces out of order have not?
 Measure   gain_order and gain_words (scoring.py), each with its z over the family (median / MAD over the family's programs;
-          families: input in one quarter, input in any). Beside them the gains per letter over both nulls and, as a reference, the language in
-          the 17 classes (A: text minus the pieces out of order, z per language over the family, the largest z).
+          families: the input, one quarter, any or the walk's family (para, walk by letter / word / line, driven ...),
+          and the fixed cut of the output, `quarter · unit`). Beside them the gains per letter over both nulls and, as a
+          reference, the language in the 17 classes (A: text minus the pieces out of order, z per language over the
+          family, the largest z). The programs the cheap stage dropped are counted by family and reason (by name with
+          --dropped-names); the words on q- are printed under every program read out (scoring.qo_repeats).
 Order     by V, the bits of the page's best path (practical.py: what puts a planted text on the screen; gain_order did not),
           `any` in its own table because its gains are inflated, gain_order and gain_words beside it. --top programs are shown;
           how many are needed: README, "Praktický test".
@@ -24,7 +27,7 @@ Filter    every number is printed for the wave's rule of the gap (`letter`, the 
           `chosen` = the settings its best reading took are strict.
 
 Run from data/:
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/short_programs_floor.py checkpoints/short_programs_w1_*.json --gate > results/2026-11-02_short_programs/floor_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/short_programs_floor.py 'checkpoints/short_programs_w1*.json' --dropped-names > results/<date>_short_programs_wave1/floor_run.txt
 """
 
 from __future__ import annotations
@@ -84,16 +87,23 @@ class Row:
 
 @dataclass
 class Table:
-    """The rows of the programs that read enough to be straightened, and the count of those that did not."""
+    """
+    The rows of the programs that read enough to be straightened, the count of those that did not, and the programs the
+    cheap stage dropped, by family and reason.
+    """
 
     rows: list[Row] = field(default_factory=list)
     unread: int = 0
+    dropped: dict[tuple[str, str], list[str]] = field(default_factory=dict)
 
     def add(self, record: dict) -> None:
+        program = lamac.program_named(record["program"])
+        if record.get("dropped"):
+            self.dropped.setdefault((family_of(program), record["dropped"]), []).append(record["program"])
+            return
         if record["gain_order"] is None or record["gain_words"] is None or record["gain_c_atoms"] is None:
             self.unread += 1
             return
-        program = lamac.program_named(record["program"])
         lift = np.array(record["text"]["A"], dtype=np.float32) - np.array(record["dealt"]["A"], dtype=np.float32)
         self.rows.append(
             Row(
@@ -116,9 +126,16 @@ class Table:
 
 
 def family_of(program: st.Program) -> str:
+    """The input (quarter, any, or the walk's family: para, walk by letter, driven ...), and the fixed cut if any."""
     if program.walk is not None:
-        return "walk"
-    return "any" if program.choices > 1 else "quarter"
+        family = program.walk.family
+    else:
+        family = "any" if program.choices > 1 else "quarter"
+    return f"{family} · {program.output}" if program.output in st.FIXED_CUTS else family
+
+
+def is_any(row: Row) -> bool:
+    return row.family.split(" · ")[0] == "any"
 
 
 def main() -> None:
@@ -126,9 +143,13 @@ def main() -> None:
     box = lamac.control_box()
     print(box.header(sources.banner(sources.page(rd.PAGE))), flush=True)
     table, names = read_checkpoints(args.checkpoints, box.sha)
+    dropped = sum(len(v) for v in table.dropped.values())
     print(
-        f"programs: {len(table.rows)} straightened, {table.unread} read under {sc.MIN_LETTERS_READ} letters", flush=True
+        f"programs: {len(table.rows)} straightened, {table.unread} read under {sc.MIN_LETTERS_READ} letters, "
+        f"{dropped} dropped by the cheap stage",
+        flush=True,
     )
+    print_dropped(table.dropped, args.dropped_names)
     if not table.rows:
         print("verdict: undecided (no checkpoints of this registration)")
         return
@@ -137,12 +158,12 @@ def main() -> None:
     for row in table.rows:
         row.aliases = aliases.get(row.program, 1)
     print_families(table.rows, names)
-    best = sorted((r for r in table.rows if r.family != "any"), key=lambda r: -r.value)[: args.top]
+    best = sorted((r for r in table.rows if not is_any(r)), key=lambda r: -r.value)[: args.top]
     print_table(best, names)
     print("\nby the old order, gain_order:")
     print_table(sorted(table.rows, key=lambda r: -np.nan_to_num(r.z, nan=-np.inf))[: args.top_words], names)
     print("\ninput any, its own table, inflated numbers (no candidates):")
-    print_table(sorted((r for r in table.rows if r.family == "any"), key=lambda r: -r.value)[: args.top_words], names)
+    print_table(sorted((r for r in table.rows if is_any(r)), key=lambda r: -r.value)[: args.top_words], names)
     across = sorted(table.rows, key=lambda r: -np.nan_to_num(r.z_words, nan=-np.inf))[: args.top_words]
     print("\nby gain_words:")
     print_table(across, names)
@@ -158,6 +179,9 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--top-words", type=int, default=10)
     p.add_argument("--read", type=int, default=60, help="of the top, how many read out on paragraph 1")
     p.add_argument("--gate", action="store_true", help="the gate passed for this registration (gate.py)")
+    p.add_argument(
+        "--dropped-names", action="store_true", help="every program the cheap stage dropped by name, not only the counts"
+    )
     return p.parse_args()
 
 
@@ -209,7 +233,7 @@ def band_z(values: np.ndarray) -> np.ndarray:
 
 def is_candidate(r: Row) -> bool:
     return bool(
-        r.family != "any"
+        not is_any(r)
         and r.z >= HOLDS_Z
         and r.z_words >= HOLDS_Z
         and r.gain_order > 0
@@ -220,13 +244,27 @@ def is_candidate(r: Row) -> bool:
     )
 
 
+def print_dropped(dropped: dict[tuple[str, str], list[str]], by_name: bool) -> None:
+    """The programs the cheap stage stopped (scoring.why_dropped): nobody leaves without a record."""
+    if not dropped:
+        return
+    print("\ndropped by the cheap stage (family | reason | programs):")
+    for (family, reason), programs in sorted(dropped.items()):
+        print(f"  {family:32s} | {reason:16s} | {len(programs)}")
+    if by_name:
+        for (family, reason), programs in sorted(dropped.items()):
+            print(f"\n  {family}, {reason}: " + " ".join(sorted(programs)))
+
+
 def print_families(rows: list[Row], names: list[str]) -> None:
     for family in sorted({r.family for r in rows}):
         members = [r for r in rows if r.family == family]
         gains = np.array([r.gain_order for r in members])
+        top = max(members, key=lambda r: r.value)
         print(
             f"\nfamily {family}: {len(members)} programs; gain_order median {np.median(gains):+.1f}, MAD {MAD * np.median(np.abs(gains - np.median(gains))):.1f}, max {gains.max():+.1f}; "
-            f"candidates {sum(r.candidate for r in members)} (strict rule: {sum(r.candidate and r.strict for r in members)}, strict settings chosen: {sum(r.candidate and r.chosen for r in members)})"
+            f"candidates {sum(r.candidate for r in members)} (strict rule: {sum(r.candidate and r.strict for r in members)}, strict settings chosen: {sum(r.candidate and r.chosen for r in members)}); "
+            f"best by V {top.program} ({top.value:.1f})"
         )
 
 
@@ -242,16 +280,23 @@ def print_table(best: list[Row], names: list[str]) -> None:
 
 
 def print_readings(best: list[Row], count: int) -> None:
-    """The read-out: the same reading the job found, the path's value checked against the record."""
-    wheel = st.Wheel()
-    composer = st.Composer(wheel)
-    universe = rd.Universe.of(wheel)
+    """
+    The read-out: the same reading the job found, the path's value checked against the record. A program with a fixed
+    cut is read on the wheel with the cuts' tables, as its job did (short_programs.has_fixed_cuts).
+    """
     sections = rd.manuscript_sections()
-    page = rd.page_of(universe, sections, lines=rd.manuscript_lines())
+    worlds: dict[bool, tuple] = {}
     latin = models.latin()
     progress = report.Progress(report.job_name(), total=count, part="floor", unit="prog")
     for rank, r in enumerate(best[:count]):
         program = lamac.program_named(r.program)
+        fixed_cuts = lamac.has_fixed_cuts([program])
+        if fixed_cuts not in worlds:
+            wheel = st.Wheel(fixed_cuts=fixed_cuts)
+            universe = rd.Universe.of(wheel)
+            page = rd.page_of(universe, sections, lines=rd.manuscript_lines())
+            worlds[fixed_cuts] = (wheel, st.Composer(wheel), universe, page)
+        wheel, composer, universe, page = worlds[fixed_cuts]
         book = composer.codebook(program)
         mapping = np.array(r.mapping)
         got = sg.read_under(universe, book, page, mapping, latin, "language", rd.reader_of(program))

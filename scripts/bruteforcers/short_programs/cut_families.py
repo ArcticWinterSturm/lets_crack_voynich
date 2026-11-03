@@ -51,7 +51,7 @@ from bruteforcers.short_programs import reading as rd
 from bruteforcers.short_programs import scoring as sc
 from bruteforcers.short_programs import short_programs as lamac
 
-CUT_FILE = "short_programs_w1cut.json"
+CUT_FILE = lamac.CUT_FILE
 COST_FILTER = 10
 COST_SCORE = 1
 COST_SEED = 5

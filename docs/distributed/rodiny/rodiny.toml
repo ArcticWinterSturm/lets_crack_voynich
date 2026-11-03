@@ -1678,13 +1678,46 @@ remotefox = "Program z jeho omezeného prostoru (fáze A bez kroku, B krok, C za
 agent = "Úspěch = vítěz přečte ≥ 0,3 písmen a ≥ 2× náhoda (náhoda = čtení proti textu posunutému o 7 slov), ne pravý program první (controller 27. 10.); prostor hledání = pravý + všichni sousedé o osu + náhodný výběr fáze (A 120, B 60, C 60 programů), ne celá fáze; jednotka písmeno a bez 1|2|3|4 (počátek D2 by hledání znásobil 17×); písař přes box.control.scribe 4 % + F 0,1 (controller); text = latina, kterou latinský model neviděl (agent 27. 10.)."
 
 [[family]]
+id = "short_programs_w1cutpara"
+pattern = '^short_programs_w1cutpara_[a-z0-9]+_\d{4}$'
+title = "short programs · para · fixed cuts"
+description = "wave 1 of the short programs over f58r: one quarter per paragraph (the walk para) over the bases whose output is a fixed cut by the thread or a window (10 rules), read back by VM2, the straightener per page; the rule in the job's name"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs.py run --inputs walk --walks para --rule <rule> (bases of scripts/short_programs_w1cut.json, 903 of them for the 10 rules); jobs data/short_programs_w1cutpara_jobs.txt, names short_programs_w1cutpara_<rule>_NNNN. Verdict short_programs_floor.py."
+remotefox = "„stav = posouváš se po kvadrantech. tzn třeba první písmeno vezmeš z kvadrantu 1. pak pokračuješ na kvadrantu 2.“ (3. 11. 2026); „souhlasím že bysme měli používat pevný řez, akorát nevím který“ (3. 11.); vlna 1 schválená 3. 11.: „jo, pusť. zkusíme“."
+agent = "Jeden kvadrant na odstavec jako nejlevnější stav (agentka 3. 11.); pevný řez = výstup programu, všechna pravidla podle niti a okna jako rodiny, žádné vybrané (agentka 3. 11., 5617b356); pravidla od okraje položky ve vlně 1 nejsou (controller 3. 11.); P-A, mezera `letter`."
+
+[[family]]
+id = "short_programs_w1cut"
+pattern = '^short_programs_w1cut(any)?_[a-z0-9]+_\d{4}$'
+title = "short programs · fixed cuts"
+description = "wave 1 of the short programs over f58r: programs whose output is the item under the thread cut always by one rule (before, after, beforex, afterx, unit, unitbefore, unitafter, wnext2, wprev2, waround3), input in one quarter (w1cut) or in any (w1cutany, its own table), read back by VM2, the straightener per page; the rule in the job's name"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs.py run --inputs quarter|any --rule <rule> (scripts/short_programs_w1cut.json, cut_families.py list); jobs data/short_programs_w1cut_jobs.txt, names short_programs_w1cut_<rule>_NNNN and short_programs_w1cutany_<rule>_NNNN. Verdict short_programs_floor.py."
+remotefox = "„souhlasím že bysme měli používat pevný řez, akorát nevím který“, „nevím jak vezmeš v textu věci jako oil když nemůžeš udělat divné řezy“ (3. 11. 2026); „opiš dva nebo tři znaky pod nití, v podstatě odřízni nití doprava nebo doleva“ (3. 11.); vlna 1 schválená 3. 11.: „jo, pusť. zkusíme“."
+agent = "Pevný řez = výstup programu, jedno pravidlo na celý program; 34 pravidel bez volby vyjmenovala agentka 3. 11. (5617b356), do vlny 1 jdou pravidla podle niti a okna (controller 3. 11.); volné řezy čtou cokoli a nejsou v ní; P-A, mezera `letter`, filtr nesmyslů."
+
+[[family]]
+id = "short_programs_w1walk"
+pattern = '^short_programs_w1(para|step|drive)_\d{4}$'
+title = "short programs · quarter walks · items"
+description = "wave 1 of the short programs over f58r with a state: the quarter of the row moves while the scribe writes; whole items as the output; para (one quarter per paragraph, w1para), +1 / -1 / +2 by letter, word or line (w1step), moves driven by the row's place, the piece's length or a gallows (w1drive); bases of scripts/short_programs_w1.json x walks"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs.py run --inputs walk --walks para|step|driven; jobs data/short_programs_w1para_jobs.txt, data/short_programs_w1step_jobs.txt, data/short_programs_w1drive_jobs.txt. Verdict short_programs_floor.py."
+remotefox = "„ta abeceda se na 2 opakuje 4x z nějakého důvodu … po kvadrantech se skáče i v průběhu textu, jinak by … byla by to jen substituce bez stavu. stav = posouváš se po kvadrantech“ (3. 11. 2026); vlna 1 schválená 3. 11.: „jo, pusť. zkusíme“."
+agent = "Výčet cest (steps.walks) postavila agentka 3. 11. (f556af85); do vlny 1 jdou jen para, +1/−1/+2 a řízené posuny, cykly a posloupnosti kvadrantů ne (controller 3. 11., cena 5 000+ jádro-hodin); písmeno v mezeře stav neposune; P-A, mezera `letter`."
+
+[[family]]
 id = "short_programs"
-pattern = '^short_programs_'
+pattern = '^short_programs_w1(any)?_\d{4}$'
 title = "short programs · f58r · 1-3 steps"
 description = "the decryption of f58r by programs of one to three steps of a scribe over the wheel (input a sign of ring 2, steps by the wheel as arrays by angle, output a piece), read back by VM2 without any alphabet (a flat model of the letters), the straightener finding one substitution sign -> Latin letter for the page, a setting per paragraph and the reading together; gain over the same pieces out of order, z over the family"
 writeup = "wheel_vm"
-status = "control"
-note = "scripts/bruteforcers/short_programs/short_programs.py (list / run / jobs; `--text plant`), gate gate.py (round trip, output data/results/2026-11-02_short_programs/gate_run.txt), verdict short_programs_floor.py; jobs data/short_programs_w1_jobs.txt, names short_programs_w1_NNNN, each a list of programs by position in scripts/short_programs_w1.json. Needs scripts/vm2/, scripts/box/battery, scripts/box/wheel/angle_rings on the pool (deploy)."
+status = "reads"
+note = "scripts/bruteforcers/short_programs/short_programs.py (list / run / jobs; `--text plant`), practical test practical.py (data/results/2026-11-03_short_programs_walks/), verdict short_programs_floor.py; jobs data/short_programs_w1_jobs.txt (one quarter) and data/short_programs_w1any_jobs.txt (any), names short_programs_w1_NNNN, short_programs_w1any_NNNN, each a list of programs by position in scripts/short_programs_w1.json. Needs scripts/vm2/, scripts/box/battery, scripts/box/wheel/angle_rings on the pool (deploy)."
 remotefox = "„zkusit prostě programy délky 1-3 co nejsou úplně retardované. nastav kolo do nějaké pozice … vraž písmeno nebo jednotku někam na kolo. udělej operaci ala najdi znak/část na 1/3/4/2 opiš znak ze 4 pod tím, opiš ho. pokud je pod tím mezera, můžeme to celé zahodit“ (2. 11. 2026); „chci jednu stránku a pustit to na ní“: f58r, klíč po odstavcích, program společný; „prvně bych to zkoušel na definovaných“; každému znaku hledat latinku volně („rozhodně nenapsali abecedu prostě jen tak abcdef“); kola jako pole podle úhlu; brána kulatou cestou."
 agent = "Pravidlo mezery `letter` (nastavení platí při ≥ 12 písmenech) je rozšíření agentky a controlleru 2. 11.; jeho přísné `setting` je příznak u každého programu. Doplněk agentky: „najdi znak“ = nejbližší k niti; niť po pod / nad / naproti drží přímku; `next4` = týž text o kvadrant, `thread` = niť rovnou přes mezeru (controller: „opiš ze 4“); výstup `sign` a `run` vedle `item`; `bench2` = výjimka mezery; 68 míst na zobáček. Rovnák vybírá nastavení a o kolizích kusů rozhoduje jazyk naučený z výstupu (agentka 2. 11., měření v README: plochý model nastavení neurčí a volba pořadím láme cíl řešiče); `--ties order` je přepínač. Nula a zisk: kusy rozdané mezi přečtená slova, vedle atomy odstavce."
 
