@@ -1,0 +1,51 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs
+registered 2026-11-03T12:39:00Z before any measurement; rule sha256 d38092bbc80490784bfd6479589b00644c2e49fdcbab71fb77d66abcf3f32005
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.short_programs.scoring.score_program",
+ "measure sha256": "abab8413706d3a9aa7c4e00ba3a26ee87e4d64a1dbe57927870b32521c3c5b90",
+ "name": "short_programs",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "Plants (gate.py, before this job goes to the pool): the true program first by gain_order, its step switched off and other\n  programs clearly below, the same pieces out of order no gain.\nf58r: gain_order grows with the letters read for any program (the inner order of the manuscript's words, measured\n  beforehand: +548 bits on q1+below+sign, +2 bits over the words dealt whole), so programs that output single signs top\n  that table for that reason alone. No program with z >= 3 on both gains is the expected answer for a first wave of 1 to\n  3 steps; a candidate must then read a second page.",
+  "show": [
+   "gain_order",
+   "gain_words",
+   "gain_c_dealt",
+   "gain_c_atoms",
+   "z"
+  ]
+ },
+ "script": "short_programs.py",
+ "script sha256": "d94584383a8bda9117804f57c2931c5588f36904624dac35acc3e6b48707d180",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants (gate.py, before this job goes to the pool): the true program first by gain_order, its step switched off and other
+    programs clearly below, the same pieces out of order no gain.
+  f58r: gain_order grows with the letters read for any program (the inner order of the manuscript's words, measured
+    beforehand: +548 bits on q1+below+sign, +2 bits over the words dealt whole), so programs that output single signs top
+    that table for that reason alone. No program with z >= 3 on both gains is the expected answer for a first wave of 1 to
+    3 steps; a candidate must then read a second page.
+changes of the tool after an earlier look (known before this run):
+  none
+any+above+item                     letters   145 V -14485.63 C -5.5344 gain_order -245.36 gain_words -763.34 gain_c dealt -0.4604 atoms 0.6722 strict 273 28s
+any+above+sign                     letters  1395 V -8000.9 C -4.6878 gain_order -755.36 gain_words -809.32 gain_c dealt -1.0265 atoms -0.9947 strict 273 28s
+any+below+item                     letters   118 V -13876.52 C -5.0398 gain_order -1117.67 gain_words -296.36 gain_c dealt -1.4016 atoms -0.2823 strict 179 46s
+cheap stage: {} of 3 programs

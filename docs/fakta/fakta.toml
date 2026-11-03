@@ -4002,3 +4002,67 @@ fakt = "[Kolik písmen potřebuje slepé rozpoznání jazyka ve 17 třídách](.
 cisla = "latina, pravý jazyk první a nad dnem K = 10⁴ v ≥ 90 % oken, q 1,0 / 0,8 / 0,6 / 0,4: z bigram 500 / 2 000 / 5 000 / 20 000 písmen, z trigram 200 / 1 000 / 1 000 / 2 000; holý lift nikdy (latina první v 0 až 5 % oken); text: f58r ~450 až 530 písmen, jeho stránky 20 odstavců ~1 350 až 1 620, kniha ~42 000 až 50 000; italorománský shluk se ve 17 třídách mezi sebou nerozliší"
 kontrola = "held-out texty mimo model (rozdíl −0,003 bitu na písmeno), nula = rozdaný text (pravý jazyk vede v 3 až 18 % oken), dno z nezávislé na velikosti korpusu (Spearman +0,02); nahrazená písmena rovnoměrně (optimistické proti VM); `scripts/analysis/lang_power.py`"
 
+[[fakt]]
+kod = "I259"
+stav = "✔"
+sekce = "I"
+fakt = "[Lamač krátkých programů čte stav po kvadrantech](../data/results/2026-11-03_short_programs_walks/README.md): kvadrant řady se posouvá během psaní (jeden na odstavec, +1 / −1 / +2 po písmeni, slově, řádku, cykly, posloupnosti, řízené posuny) a VM2 drží fázi v registru vedle nastavení; jiná cesta pod stejným nastavením přečte z odstavce 70 % slov, pravá 100 %"
+cisla = "1 197 cest do periody 4 (jeden na odstavec 1, +1 / −1 / +2 9, cykly 246, posloupnosti od začátku slova či řádku 936, řízené 5); 327 základů × 1 197 = 391 419 programů; perioda 5: 1 592 163, 8: 96 602 013; všechny cesty celými položkami ~5 370 jádro-hodin, s řezy přes niť ~14 700"
+kontrola = "kulatá cesta (plant dopředu, VM2 pozpátku) pro 17 tvarů rodin cest (`tests/bruteforcers/test_short_programs_walks.py`); vlastnost nástroje, o rukopisu neříká nic; `scripts/bruteforcers/short_programs/steps.py`, `reading.py`"
+
+[[fakt]]
+kod = "I260"
+stav = "⚠"
+sekce = "I"
+fakt = "[Praktický test lamače krátkých programů](../data/results/2026-11-03_short_programs_walks/README.md): zasazený text je na obrazovce čitelně, kde to text dovolí, a pravý program je první v 15 z 15 stavových plantů; test nahrazuje [bránu](../data/results/2026-11-02_short_programs/README.md) „program první podle gain_order“, která po opravě rovnáku neprošla"
+cisla = "čitelně (až na duplikáty ≥ 0,85, přesně ≥ 0,70): pevný kvadrant příznivý 5/5 na 1. místě, platný 2/5, pevný řez jako výstup 3/3, cesty po kvadrantech 6/15 (příznivé 2/5, platné 3/5, `thread4` 1/5); pravý klíč čitelný 5/5, 5/5, 3/3, 12/15; stará brána: slepě 0,927 písmen, program 4. ze 14 (gain_order 610 proti 660)"
+kontrola = "54 plantů, latina mimo modely, tvar f58r, příznivé a platné losy, čistě i s chybami písaře; unittest lamače 15 z 22 stabilních; test nástroje, o rukopisu neříká nic; `scripts/bruteforcers/short_programs/practical.py`"
+
+[[fakt]]
+kod = "I261"
+stav = "✔"
+sekce = "I"
+fakt = "[S chybami písaře lamač zasazený text nepřečte, ani s pravým klíčem](../data/results/2026-11-03_short_programs_walks/README.md): slovo s cizím znakem se přesným čtením nepřečte; [tolerance chyb](../data/results/2026-11-03_ei_wheel/README.md) ve čtení pomůže jen s pravým klíčem, při hledání klíče hledání rozbije"
+cisla = "4 % chyb a F 0,1: čitelně 0 z 30 plantů, pravý klíč 0 z 30 (správně z přečtených slov 0,64 až 0,98); program brány s chybami: pravý klíč přesně 0,75 až 0,76, s tolerancí 0,95; nalezený klíč s tolerancí 0,19 až 0,29 (rezerva pravdy +1 468 až +2 174 bitů)"
+kontrola = "planty `practical.py` (30 s chybami) a `ei_practical.py` (program brány, 2 semena); chyby jen lokální; `reading.SCRIBE_TOLERANCE` je výchozí vypnutá; test nástroje, o rukopisu neříká nic"
+
+[[fakt]]
+kod = "I262"
+stav = "✔"
+sekce = "I"
+fakt = "[Volné řezy přes niť čtou cokoli](../data/results/2026-11-03_short_programs_walks/README.md): když písař smí z položky pod nití opsat libovolný úsek přes niť, najde rovnák falešný klíč s víc bity než pravda a plant se nepřečte ani pod pravým programem"
+cisla = "řezy přes niť čitelně 0/3, pravý klíč 0/3, správně z přečtených slov 0,269; falešný klíč o 14 až 72 bitů nad pravdou; s řezy přes niť se rozloží 100 % slov f58r (4 736 rozkladů, medián 8, nejvýš 168)"
+kontrola = "planty `practical.py` s řezem přes niť; rezerva `reserve.py`; test nástroje, o rukopisu neříká nic"
+
+[[fakt]]
+kod = "I263"
+stav = "⚠"
+sekce = "I"
+fakt = "[Pevné řezy jako rodiny](../data/results/2026-11-03_short_programs_cuts/README.md): položka pod nití se v programu řeže vždy jedním pravidlem (34 pravidel bez volby); pravidla podle niti napíšou většinu slov f58r, ale `oil` vedle `okain` jedním nastavením nenapíše žádné kromě znaku pod nití; řez řízený stavem ano"
+cisla = "slov f58r, pevný kvadrant: `unit` 0,952, `wprev2` 0,925, `wnext2` 0,863, `before` 0,831, celé položky 0,421, znak pod nití 0,981; řez „první kus slova po niť, zbytek znak pod nití“ 0,968 a jedním nastavením `oil`, `okain`, `qokain`, `qokaiin`; seznam 12 029 programů (2 629 základů cest); praktický test čitelně 10 z 12 plantů (`unit` 4/4, `afterx` 4/4, `last2` příznivý 2/2, platný 0/2)"
+kontrola = "celé položky přes všechny kusy 0,614 = kontrolní číslo lamače; praktický test hledá jen v rodině pravidla, kterým se psalo, a je bez chyb písaře; čtení řezů řízených stavem ve VM není; `scripts/bruteforcers/short_programs/cut_families.py`"
+
+[[fakt]]
+kod = "I264"
+stav = "✔"
+sekce = "I"
+fakt = "[Kontrolní čísla f58r pro lamač krátkých programů](../data/results/2026-11-03_short_programs_cuts/README.md): kolik slov složí kusy kola, kolik je slov na `q-` a kolik sousedů se liší jen `e`/`i`"
+cisla = "373 tokenů; celé položky (všechny kusy kola) 61,4 %, jedním programem v pevném kvadrantu 42,1 %, s řezy přes niť 100 %; slov na `q-` 29 z 373 (7,8 %), `q` stojí na kole jen v `qokar`; sousední slova lišící se jen `e`/`i` 2 (`ar` / `air`, `chal` / `cheal`), do vzdálenosti 3 slov 5"
+kontrola = "jeho čtení f58r, `sh` a `ch` znaky kola; `cut_families.py coverage` a `neighbours`"
+
+[[fakt]]
+kod = "I265"
+stav = "⚠"
+sekce = "I"
+fakt = "[Sousední slova lišící se jen počtem `e`/`i` vysvětlí položky naproti jen u `okey`/`okeey`](../data/results/2026-11-03_ei_wheel/README.md): jediná dvojice celých položek kola lišících se jen `e` leží naproti (r1:12, r1:37); kratší kusy dosáhnou naproti i souseda stejně často na rozdaném kole, takže „naproti“ jako obecné vysvětlení žvatlání ne"
+cisla = "kniha 234 sousedních dvojic z 30 918; celé položky naproti: kolo 1 dvojice proti 0,04 (z +4,93, p 0,04), v knize vysvětlí 12 dvojic (nula 0,1, z +12,6); kratší kusy naproti 219 proti 192,4 (z +0,82), vedle 220 proti 219,2 (z +0,08); f58r 2 z 332, f76r 4 z 514, f66r 4 z 255"
+kontrola = "nula = kolo s položkami rozdanými uvnitř prstenců (2 000 losů, totéž měřidlo); celých položek lišících se jen `e`/`i` je na kole 3, test kola silný být nemůže; jeho čtení f49v, f58r, f66r, f85r1, jinde ZL; `scripts/bruteforcers/short_programs/ei_wheel.py`"
+
+[[fakt]]
+kod = "I266"
+stav = "✔"
+sekce = "I"
+fakt = "[Po slově na `-y` začíná slovo na `q` 1,81× častěji než jinde](../data/results/2026-11-03_ei_wheel/README.md); z prvních písmen kvadrantů prstence 1 (`s`, `sh`, `o`, `q`) se tak chová jen `q`; šev `-y` → `qokar` přes `okeey` je jedno místo, které má i rozdané kolo"
+cisla = "po `-y` začíná `q` 3 483 z 12 652 slov (0,275) proti 0,152 v knize; `o` 0,91×, `s` 0,87×, `sh` 0,67×; sousedé w / `q`+w 94 proti 64,1 (z +4,3), `sh` 5 proti 13,7 (z −3,0); P + celá položka nad nulou jen na f76r (z +2,99 / +3,44), f58r a f66r z +0,8; `y` → `okeey` → `qokar`: rozdané kolo totéž v 8,5 % losů, přes posuny k = −3 až +3 nic nad oběma nulami"
+kontrola = "nuly: slova zamíchaná v řádku, posunuté hranice kvadrantů, náhodné položky, rozdané položky a otočený prstenec; jeho čtení, kde je, jinde ZL; `scripts/bruteforcers/short_programs/quarter_prefix.py`, `y_seam.py`"
+

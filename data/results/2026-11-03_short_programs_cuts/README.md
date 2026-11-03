@@ -12,7 +12,7 @@ skript = "scripts/bruteforcers/short_programs/cut_families.py"
 commit = "5617b356"
 verdikt = "platí jako počet; zčásti jako čtení"
 vysledek = "Žádné pevné pravidlo samo nenapíše oil vedle okain/qokain kromě znaku pod nití (sign), který skládá slovo znak po znaku. Pravidla podle niti píšou hodně slov: unit 95 %, wprev2 93 %, before 83 %; celé položky 42 %. Řez řízený stavem 'první kus slova od začátku položky po niť, zbytek znak pod nití' píše 97 % slov a jedním nastavením oil, okain, qokain i qokaiin. Praktický test: čitelně na obrazovce 10 z 12 plantů (unit 4/4, afterx 4/4, last2 příznivý 2/2, platný 0/2 při čitelném pravém klíči). f58r má 2 dvojice sousedních slov lišících se jen e/i (ar/air, chal/cheal), 5 do vzdálenosti 3."
-fakta = []
+fakta = ["I263", "I264"]
 soubory = ["coverage_run.txt", "list_run.txt", "cost_run.txt", "practical_cuts_run.txt", "practical_cuts_rows.jsonl", "ei_neighbours.tsv"]
 data_v_gitu = true
 vyplneno = "ručně (agentka blind_v2, řezy, 3. 11. 2026)"
@@ -60,6 +60,8 @@ U každé rodiny s `sign` je volnost hlavně ve znaku pod nití (slovo skládan�
 **Seznam programů** (`list_run.txt`, `scripts/short_programs_w1cut.json`): 12 029 programů s pevným řezem, knihy různé navzájem i od vlny w1 (celé položky), pevný kvadrant i `any`; 2 629 základů pro cesty. Mezera `letter`, P-A.
 
 **Cena** (`cost_run.txt`, jedno jádro x86, vzorek: levný stupeň na 10 programech rodiny, plné čtení 1 na rodinu, čas plného čtení zprůměrovaný přes rodiny téhož druhu: 48 s pevný kvadrant a `any`, 84 s cesty; hrubé): všechna pravidla s pevným kvadrantem a `any` 86 jádro-hodin, z toho pravidla podle niti a okna 45. Cesty po kvadrantech nad základy s řezem: odstavec 25,5; +1/−1/+2 po písmeni, slově, řádku 173; řízené 221; cykly do periody 4 4 199; posloupnosti od začátku slova či řádku 25 703. Celkem 30 407.
+
+**Vlna 1** (RemoteFox 3. 11.: „jo, pusť. zkusíme“; „opiš dva nebo tři znaky pod nití, v podstatě odřízni nití doprava nebo doleva“): pravidla podle niti a okna (`before`, `after`, `beforex`, `afterx`, `unit`, `unitbefore`, `unitafter`, `wnext2`, `wprev2`, `waround3`) v jednom kvadrantu (2 581 programů) a `any` (1 629), k tomu jeden kvadrant na odstavec nad jejich 903 základy; pravidla od okraje položky (`first`, `last`, `drop…`) ne. Úlohy, cena a změřený čas jsou v [README cest](../2026-11-03_short_programs_walks/README.md), oddíl „Vlna 1“.
 
 **Praktický test** (`practical_cuts_run.txt`; plant = program brány `q1+next2+thread4` s výstupem řezaným pravidlem, lamač prohledává rodinu toho pravidla a nezná program, klíč ani nastavení):
 

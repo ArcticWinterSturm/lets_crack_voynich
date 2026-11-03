@@ -1,0 +1,93 @@
+# run --inputs walk --walks step --first 0 --count 106 (threads 1)
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs
+registered 2026-11-03T11:30:58Z before any measurement; rule sha256 edbc9f4ea05262e61e2869726d2495ce932801c3cef89df92cc2d1dd082c22db
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.short_programs.scoring.score_program",
+ "measure sha256": "abab8413706d3a9aa7c4e00ba3a26ee87e4d64a1dbe57927870b32521c3c5b90",
+ "name": "short_programs",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "Plants (gate.py, before this job goes to the pool): the true program first by gain_order, its step switched off and other\n  programs clearly below, the same pieces out of order no gain.\nf58r: gain_order grows with the letters read for any program (the inner order of the manuscript's words, measured\n  beforehand: +548 bits on q1+below+sign, +2 bits over the words dealt whole), so programs that output single signs top\n  that table for that reason alone. No program with z >= 3 on both gains is the expected answer for a first wave of 1 to\n  3 steps; a candidate must then read a second page.",
+  "show": [
+   "gain_order",
+   "gain_words",
+   "gain_c_dealt",
+   "gain_c_atoms",
+   "z"
+  ]
+ },
+ "script": "short_programs.py",
+ "script sha256": "573857c29fee46f1407f02427405dd3d501a4d521ad87712d2bc780f36446a1c",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants (gate.py, before this job goes to the pool): the true program first by gain_order, its step switched off and other
+    programs clearly below, the same pieces out of order no gain.
+  f58r: gain_order grows with the letters read for any program (the inner order of the manuscript's words, measured
+    beforehand: +548 bits on q1+below+sign, +2 bits over the words dealt whole), so programs that output single signs top
+    that table for that reason alone. No program with z >= 3 on both gains is the expected answer for a first wave of 1 to
+    3 steps; a candidate must then read a second page.
+changes of the tool after an earlier look (known before this run):
+  none
+next.letter+above+item             letters    32 DROPPED reads_too_little shape {'letters': 32, 'h1': 2.762, 'h2': 0.0, 'top2': 0.5312, 'again2': 0.0} 0.0s
+next.word+above+item               letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 3.1019, 'h2': 0.0, 'top2': 0.4118, 'again2': 1.0} 0.0s
+next.line+above+item               letters    14 DROPPED reads_too_little shape {'letters': 14, 'h1': 2.0202, 'h2': 0.0, 'top2': 0.6429, 'again2': 1.0} 0.0s
+prev.letter+above+item             letters    40 DROPPED reads_too_little shape {'letters': 40, 'h1': 2.795, 'h2': 0.5, 'top2': 0.5, 'again2': 0.0} 0.0s
+prev.word+above+item               letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 3.0062, 'h2': 0.0, 'top2': 0.4, 'again2': 0.0} 0.0s
+prev.line+above+item               letters    16 DROPPED reads_too_little shape {'letters': 16, 'h1': 2.3113, 'h2': 0.0, 'top2': 0.5625, 'again2': 1.0} 0.0s
+opp.letter+above+item              letters    34 DROPPED reads_too_little shape {'letters': 34, 'h1': 2.8625, 'h2': 0.0, 'top2': 0.5, 'again2': 0.0} 0.0s
+opp.word+above+item                letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 1.8727, 'h2': 0.0, 'top2': 0.6471, 'again2': 1.0} 0.0s
+opp.line+above+item                letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 1.7472, 'h2': 0.0, 'top2': 0.7222, 'again2': 1.0} 0.0s
+next.letter+above+sign             letters   474 V -9236.15 C -3.5043 gain_order 541.17 gain_words 78.72 gain_c dealt 0.2073 atoms 0.105 strict 273 150s
+next.word+above+sign               letters   178 V -12998.78 C -3.3536 gain_order 169.15 gain_words -200.33 gain_c dealt 0.0365 atoms 0.2208 strict 273 109s
+next.line+above+sign               letters   202 V -12923.4 C -3.2805 gain_order 109.91 gain_words -40.43 gain_c dealt 0.14 atoms 0.3187 strict 273 106s
+prev.letter+above+sign             letters   389 V -9619.49 C -3.5245 gain_order 358.35 gain_words -16.5 gain_c dealt 0.172 atoms 0.06 strict 273 128s
+prev.word+above+sign               letters   181 V -12868.68 C -3.2573 gain_order 98.03 gain_words -85.26 gain_c dealt 0.2145 atoms 0.3785 strict 273 96s
+prev.line+above+sign               letters   180 V -13021.75 C -3.1787 gain_order 13.3 gain_words -154.64 gain_c dealt 0.247 atoms 0.7281 strict 273 97s
+opp.letter+above+sign              letters   352 V -9604.92 C -3.4898 gain_order 379.29 gain_words -39.3 gain_c dealt 0.1546 atoms 0.1909 strict 273 116s
+opp.word+above+sign                letters   182 V -12753.78 C -3.0981 gain_order 228.51 gain_words -55.53 gain_c dealt 0.3313 atoms 0.5298 strict 273 90s
+opp.line+above+sign                letters   209 V -12697.93 C -3.1499 gain_order 367.72 gain_words 153.25 gain_c dealt 0.5631 atoms 0.6539 strict 273 91s
+next.letter+below+item             letters    71 DROPPED degenerate shape {'letters': 71, 'h1': 3.404, 'h2': 0.3571, 'top2': 0.3099, 'again2': 0.0} 1.7s
+next.word+below+item               letters    28 DROPPED reads_too_little shape {'letters': 28, 'h1': 3.2849, 'h2': 0.5, 'top2': 0.3929, 'again2': 0.5} 2.1s
+next.line+below+item               letters    23 DROPPED reads_too_little shape {'letters': 23, 'h1': 3.0338, 'h2': 0.0, 'top2': 0.3478, 'again2': 1.0} 1.9s
+prev.letter+below+item             letters    52 DROPPED degenerate shape {'letters': 52, 'h1': 3.2684, 'h2': 0.0, 'top2': 0.2885, 'again2': 0.0} 1.7s
+prev.word+below+item               letters    25 DROPPED reads_too_little shape {'letters': 25, 'h1': 3.1827, 'h2': 0.3333, 'top2': 0.28, 'again2': 0.0} 2.0s
+prev.line+below+item               letters    21 DROPPED reads_too_little shape {'letters': 21, 'h1': 3.2135, 'h2': 0.0, 'top2': 0.381, 'again2': 0.0} 1.9s
+opp.letter+below+item              letters    40 DROPPED reads_too_little shape {'letters': 40, 'h1': 3.121, 'h2': 0.3333, 'top2': 0.4, 'again2': 0.0} 1.9s
+opp.word+below+item                letters    21 DROPPED reads_too_little shape {'letters': 21, 'h1': 2.9871, 'h2': 0.0, 'top2': 0.4762, 'again2': 0.0} 2.1s
+opp.line+below+item                letters    23 DROPPED reads_too_little shape {'letters': 23, 'h1': 2.7881, 'h2': 0.7925, 'top2': 0.4348, 'again2': 0.6667} 2.0s
+next.letter+below+sign             letters   621 V -8741.54 C -3.4622 gain_order 463.41 gain_words 61.63 gain_c dealt 0.5317 atoms 0.3177 strict 179 250s
+next.word+below+sign               letters   360 V -12131.55 C -3.8106 gain_order 175.85 gain_words -139.82 gain_c dealt -0.0529 atoms 0.1711 strict 179 216s
+next.line+below+sign               letters   458 V -11870.99 C -3.8227 gain_order 336.12 gain_words 355.78 gain_c dealt 0.2048 atoms 0.2875 strict 179 194s
+prev.letter+below+sign             letters   641 V -8694.82 C -3.582 gain_order 451.96 gain_words 108.12 gain_c dealt 0.1974 atoms 0.1875 strict 179 257s
+prev.word+below+sign               letters   391 V -12327.03 C -3.7523 gain_order -88.37 gain_words -108.64 gain_c dealt 0.0728 atoms 0.2349 strict 179 205s
+prev.line+below+sign               letters   427 V -11962.45 C -3.8657 gain_order 307.16 gain_words 2.05 gain_c dealt 0.2712 atoms 0.0591 strict 179 195s
+opp.letter+below+sign              letters   721 V -8559.24 C -3.5086 gain_order 299.43 gain_words -9.82 gain_c dealt 0.3494 atoms 0.3457 strict 179 241s
+opp.word+below+sign                letters   657 V -10540.45 C -3.4504 gain_order 384.66 gain_words -68.59 gain_c dealt 0.6604 atoms 0.584 strict 179 242s
+opp.line+below+sign                letters   631 V -10625.28 C -3.4302 gain_order 73.15 gain_words -167.45 gain_c dealt 0.7809 atoms 0.6425 strict 179 222s
+next.letter+thread4+item           letters    75 V -10753.21 C -3.4196 gain_order 88.37 gain_words 13.0 gain_c dealt -0.0417 atoms 0.1273 strict 209 96s
+next.word+thread4+item             letters    64 V -13705.96 C -3.5008 gain_order -108.09 gain_words 49.38 gain_c dealt -0.051 atoms 0.1503 strict 209 94s
+next.line+thread4+item             letters    63 V -13748.57 C -3.5092 gain_order -66.8 gain_words -111.66 gain_c dealt -0.1262 atoms 0.023 strict 209 89s
+prev.letter+thread4+item           letters    91 V -10625.9 C -3.5834 gain_order 128.51 gain_words 57.4 gain_c dealt -0.1403 atoms -0.1296 strict 209 94s
+prev.word+thread4+item             letters    62 V -13547.91 C -3.5504 gain_order 57.11 gain_words None gain_c dealt -0.1392 atoms -0.0884 strict 209 91s
+prev.line+thread4+item             letters    70 V -13509.99 C -3.5385 gain_order 148.1 gain_words -2.84 gain_c dealt -0.061 atoms 0.128 strict 209 90s
+opp.letter+thread4+item            letters   103 V -10632.02 C -3.3458 gain_order 72.08 gain_words -25.43 gain_c dealt 0.2039 atoms 0.1314 strict 209 95s
+opp.word+thread4+item              letters    82 V -13468.1 C -3.3615 gain_order -93.23 gain_words -294.04 gain_c dealt 0.1126 atoms 0.2636 strict 209 96s
+opp.line+thread4+item              letters    82 V -13357.41 C -3.2987 gain_order -82.31 gain_words -136.82 gain_c dealt 0.1487 atoms 0.4381 strict 209 97s
