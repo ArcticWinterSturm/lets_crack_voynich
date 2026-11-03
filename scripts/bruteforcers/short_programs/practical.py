@@ -1,0 +1,465 @@
+"""
+The practical test of the cracker, the only gate before the pool (RemoteFox 3 Nov 2026: "pokud to nefunguje tak to prostě
+nefunguje. mě nezajímají akademické píčoviny ... musí to fungovat prakticky správně"). It replaces "the program must be
+first": the cracker gets a planted text, knows neither program, key nor settings, and what it shows must have the text
+readably in it. A twin that reads the same text is success, a twin with another text is not.
+
+Question  Is the planted text readable in what the cascade (cascade.py) shows over the space?
+Measure   plant.up_to_duplicates of every straightened program of the screen against the plant's true letters. READABLE
+          below, fixed before the first run and printed at the head. Rank = the place of the first readable program on
+          the screen; programs before it are the false programs a reader has to get through.
+Null      none here (nothing is claimed about a text): gate.py and the reserve mode (the pieces dealt) hold the nulls.
+Control   this is the control: plants without a state, with a walk, cutting, each on favourable and valid draws, clean and
+          with scribe's slips, on the space of fixed quarters, the space of walks and `any` in its own table.
+Merges    nothing beyond the 17 classes of the plain text (latin17); programs with one code book are one in the list.
+
+Run from data/:
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/practical.py --workers 4 > results/2026-11-03_short_programs_walks/practical_run.txt
+"""
+
+from __future__ import annotations
+
+import sys
+import json
+import time
+import argparse
+import multiprocessing
+from pathlib import Path
+from dataclasses import dataclass
+
+import numpy as np
+
+from box import control
+from box import sources
+from box.battery import models
+from box.plaintext import latin17
+from bruteforcers.short_programs import plant as pl
+from bruteforcers.short_programs import steps as st
+from bruteforcers.short_programs import cascade as cs
+from bruteforcers.short_programs import reading as rd
+from bruteforcers.short_programs import scoring as sc
+from bruteforcers.short_programs import straighten as sg
+from bruteforcers.short_programs import short_programs as lamac
+
+READABLE_UP_TO_DUPLICATES = 0.85
+READABLE_EXACT = 0.70
+THRESHOLD = f"""\
+READABLE: up to duplicates >= {READABLE_UP_TO_DUPLICATES} and exactly >= {READABLE_EXACT} of the letters written, words in order.
+Fixed before the first run from readings of old plants set beside the truth, in Latin (first words of paragraph 1):
+  1.00 / 0.93  truth to etple salii depecet popte cod alic ad e hocl   read  to etmpe salii demecet polte cod alic ad e hocl    readable
+  1.00 / 0.78  truth ine coici ecees isticne csecu ricu eomn ie c uo   read  ise coici ecees inticse csecu ricu eoms ie c uo     readable
+  0.92 / 0.76  truth u p p icia nsu a e ri a un e u na u e u a p a     read  u m d icia nsu m e ri d un d u nd u m u m a m       the edge
+  0.74 / 0.63  truth umd c run ttran s rn doi n m ultoc i am mai s     read  usu n dan teden c un dui n s artac i es sti c       not readable
+  0.69 / 0.48  truth i u ng it d i c e n hc i e nc i c u t u o r d     read  c u ni ci c i t e n fa d e nt i t u i u m a t       not readable
+(chance, a random key on the true settings: 0.17 to 0.33 up to duplicates).
+"""
+PREDICTION = """\
+Fixed quarter, whole items: favourable draws readable within the first few of the screen; valid draws as the unit test, some fail
+  on the wheel's collisions; with slips the ceiling itself is under the threshold on many plants.
+Walks: reads as well or better than fixed on what the text allows: a wrong walk cannot write the words at all, so false programs
+  should be fewer; on bases with many gaps a walk loses more letters, and the draw decides.
+Cuts: the reading through thread cuts reads many more words for every program, so more false programs before the truth.
+Any: not recognised (its numbers are inflated)."""
+TEXT_STEP = 531
+TEXT_ROOM = 6000
+ERRORS = 0.04
+FOREIGN = 0.1
+SHOW = 50
+LEADING_ROWS = 4
+CUT_SEEDS = 3
+FAVOURABLE_SEEDS = (1, 2, 3, 4, 5)
+VALID_SEEDS = (11, 12, 13, 14, 15)
+
+_WORKER: dict = {}
+
+
+@dataclass(frozen=True)
+class Case:
+    """One plant and the spaces it goes through."""
+
+    label: str
+    draw: str
+    program: str
+    seed: int
+    slips: bool = False
+    cut: str | None = None
+    reader: str | None = None
+
+    @property
+    def walk(self) -> st.Walk | None:
+        return lamac.program_named(self.program).walk
+
+
+def main() -> None:
+    args = parse_args()
+    box = control.Control(
+        "short_programs_practical",
+        control.Rule(holds="plants_not_readable <= 0", checks=(), power=None, show=(), prediction=PREDICTION),
+        measure_label,
+        seed=lamac.SEED,
+        script=__file__,
+    )
+    print(box.header(sources.banner(sources.page(rd.PAGE))), flush=True)
+    print(THRESHOLD, flush=True)
+    cases = cases_of_the_test(args.kinds.split(","), args.seeds)
+    print(f"plants: {len(cases)}; spaces: fixed, walks, any", flush=True)
+    done = load_done(args.results)
+    todo = [c for c in cases if case_name(c) not in done]
+    rows = list(done.values())
+    with multiprocessing.Pool(args.workers, init_worker, maxtasksperchild=4) as pool, open(args.results, "a") as out:
+        for row in pool.imap_unordered(run_case, todo):
+            rows.append(row)
+            out.write(json.dumps(row) + "\n")
+            out.flush()
+            print_case(row)
+    print_summary(rows)
+
+
+def parse_args() -> argparse.Namespace:
+    p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
+    p.add_argument("--workers", type=int, default=4)
+    p.add_argument("--kinds", default="fixed,walk,cut", help="which plants: fixed, walk, cut, slips of each by --slips")
+    p.add_argument("--seeds", type=int, default=5, help="draws of each kind")
+    p.add_argument(
+        "--results", default="practical_rows.jsonl", help="one line per finished plant: a rerun goes on from it"
+    )
+    return p.parse_args()
+
+
+def measure_label(data, rng):
+    return {"plants_not_readable": 0.0}
+
+
+FIXED_PLANT = "q1+next2+thread4+item"
+WALK_PLANTS = (
+    "next.letter+find4+item",
+    "prev.letter+opposite+next2+thread4+item",
+    "opp.letter+find4+run",
+    "next.word+opposite+next2+below+item",
+    "p13.letter.word+find4+item",
+)
+WALK_THREAD = (
+    "next.letter+thread4+item",
+    "prev.word+thread4+item",
+    "opp.letter+thread4+item",
+    "p12.letter+thread4+item",
+    "next.line+thread4+item",
+)
+
+
+def cases_of_the_test(kinds: list[str], seeds: int) -> list[Case]:
+    """Every kind of plant on favourable and valid draws, clean and with slips, up to `seeds` draws each."""
+    fav, val = FAVOURABLE_SEEDS[:seeds], VALID_SEEDS[:seeds]
+    out: list[Case] = []
+    for slips in (False, True):
+        tag = "+slips" if slips else ""
+        offset = 40 if slips else 0
+        if "fixed" in kinds:
+            out += [Case("fixed fav" + tag, "favourable", FIXED_PLANT, s + offset, slips) for s in fav]
+            out += [Case("fixed val" + tag, "valid", FIXED_PLANT, s + offset, slips) for s in val]
+        if "walk" in kinds:
+            out += [
+                Case("walk fav" + tag, "favourable", WALK_PLANTS[k % 5], s + offset, slips) for k, s in enumerate(fav)
+            ]
+            out += [Case("walk val" + tag, "valid", WALK_PLANTS[k % 5], s + offset, slips) for k, s in enumerate(val)]
+            if not slips:
+                out += [Case("walk thread4", "favourable", WALK_THREAD[k % 5], s, False) for k, s in enumerate(fav)]
+        if "cut" in kinds:
+            cuts = ("before", "after")
+            short = fav[:CUT_SEEDS]
+            out += [
+                Case("cut fixed fav" + tag, "favourable", FIXED_PLANT, s + offset, slips, cuts[k % 2], cuts[k % 2])
+                for k, s in enumerate(short)
+            ]
+            if not slips:
+                out += [
+                    Case("cut thread fav", "favourable", FIXED_PLANT, s, False, cuts[k % 2], "thread")
+                    for k, s in enumerate(short)
+                ]
+    return out
+
+
+def case_name(case: Case) -> str:
+    return f"{case.label}|{case.program}|{case.seed}"
+
+
+def load_done(path: str) -> dict[str, dict]:
+    if not Path(path).exists():
+        return {}
+    rows = [json.loads(line) for line in Path(path).read_text().splitlines() if line]
+    return {row["name"]: row for row in rows}
+
+
+def init_worker() -> None:
+    lines = rd.manuscript_lines()
+    ctx = sc.Context.of(rd.manuscript_sections(), lines=lines, all_cuts=True)
+    _WORKER.update(
+        ctx=ctx,
+        plain=pl.latin_letters(8000),
+        units=pl.UnitsOfPage.of(ctx.sections),
+        latin=models.latin(),
+        fixed=[lamac.program_named(p["name"]) for p in lamac.wave_programs("quarter")],
+        any=[lamac.program_named(p["name"]) for p in lamac.wave_programs("any")],
+        bases=lamac.wave_bases(),
+        lines=lines,
+    )
+
+
+def make_plant(case: Case) -> tuple[np.ndarray, pl.Plant]:
+    """The plant of a case, the text from its own place of the held-out Latin."""
+    ctx = _WORKER["ctx"]
+    program = lamac.program_named(case.program)
+    book = ctx.composer.cut_book(program, case.cut) if case.cut else ctx.composer.codebook(program)
+    text = _WORKER["plain"][(case.seed * TEXT_STEP) % TEXT_ROOM :]
+    choose = pl.favourable_draw if case.draw == "favourable" else pl.valid_draw
+    settings, permutation = choose(book, text, case.seed, case.walk)
+    foreign = FOREIGN if case.slips else 0.0
+    return book, pl.write(
+        ctx.universe,
+        book,
+        settings,
+        pl.lengths_of(ctx.sections, foreign),
+        text,
+        case.seed,
+        ERRORS if case.slips else 0.0,
+        foreign,
+        _WORKER["units"],
+        permutation,
+        case.walk,
+        _WORKER["lines"],
+    )
+
+
+def run_case(case: Case) -> dict:
+    """One plant: the true program given (what the text allows), then blind over each space."""
+    started = time.perf_counter()
+    row: dict = {
+        "name": case_name(case),
+        "label": case.label,
+        "program": case.program,
+        "seed": case.seed,
+        "cut": case.cut,
+    }
+    try:
+        book, made = make_plant(case)
+    except ValueError as e:
+        return row | {"no_draw": str(e)}
+
+    ctx = _WORKER["ctx"].with_page(made.sections, case.reader)
+    program = lamac.program_named(case.program)
+    row |= {
+        "written": made.written,
+        "left": round(made.left_out / max(1, made.left_out + made.written), 3),
+        "pieces": [len(set(book[t].reshape(-1).tolist()) - {-1}) for t in made.settings],
+        "ceiling": ceiling(ctx, program, made),
+        "spaces": {},
+    }
+    bases = _WORKER["bases"] if not case.reader else [b for b in _WORKER["bases"] if not b.endswith("+sign")]
+    walks = walks_of_the_test()
+    row["spaces"]["fixed"] = space_row(cs.show_fixed(ctx, _WORKER["fixed"], case.seed), made, program)
+    if case.reader in (None, "before", "after"):
+        row["spaces"]["walks"] = space_row(
+            cs.show_walks(ctx, bases, walks, case.seed, lamac.walk_program), made, program
+        )
+    else:
+        row["spaces"]["walks"] = empty_space()
+    row["spaces"]["any"] = any_row(ctx, made, case.seed) if case.reader is None else {"up": None, "exact": None}
+    row["seconds"] = round(time.perf_counter() - started)
+    return row
+
+
+def walks_of_the_test() -> list[st.Walk]:
+    """
+    The walks every plant is searched over: all of them with period up to 3 from a free start, resets to period 2. The whole
+    space is far more (st.walks); the test's false programs are scaled up separately (the `false` mode).
+    """
+    full = st.walks(3)
+    return [w for w in full if not (w.reset and w.phases > 2)]
+
+
+def ceiling(ctx: sc.Context, program: st.Program, made: pl.Plant) -> dict:
+    """The program given, the key not: what the straightener gets from this text at best; the true key beside it."""
+    book = ctx.book(program)
+    reader = ctx.reader(program)
+    latin = _WORKER["latin"]
+    tables = sg.Tables.of(ctx.universe, book, ctx.page, reader)
+    key = pl.true_key(made)
+    settings = [setting_kept(tables, k, book, t) for k, t in enumerate(made.settings)]
+    true_read = tables.read(key, settings, latin, "language")
+    true = pl.up_to_duplicates(key, true_read, made)
+    got = sg.straighten(ctx.universe, book, ctx.page, 1, reader=reader)
+    found = pl.up_to_duplicates(got.solution.mapping, got.read, made)
+    tables.reread(key, latin)
+    return {
+        "true_up": round(true["up_to_duplicates"], 3),
+        "true_exact": round(true["exact"], 3),
+        "true_words": round(true_read.words_read, 3),
+        "true_value": round(true_read.value, 1),
+        "up": round(found["up_to_duplicates"], 3),
+        "exact": round(found["exact"], 3),
+        "of_read": round(found["up_to_duplicates_of_read"], 3),
+        "share_read": round(found["share_read"], 3),
+        "value": round(got.value, 1),
+        "latin": " ".join(
+            "-" if w is None else "".join(models.LATIN[got.solution.mapping[x]] for x in w)
+            for w in got.reading.sections[0][:14]
+        ),
+        "truth": " ".join(plain_word(made, word) for word in made.truth[0][:14]),
+    }
+
+
+def setting_kept(tables: sg.Tables, k: int, book: np.ndarray, setting: int) -> int:
+    """The plant's setting as its table's representative among those read; read it when no stage has."""
+    same = next((t for t in tables.flat[k] if (book[t] == book[setting]).all()), None)
+    if same is None:
+        tables.flat[k][setting] = tables.read_one(setting, tables.pages[k])
+        return setting
+    return same
+
+
+def plain_word(made: pl.Plant, places: tuple[int, ...]) -> str:
+    """A word of the plant's truth in Latin: the commonest letter of each class."""
+    inverse = np.argsort(made.permutation)
+    uni = models.latin().uni
+    best: dict[int, int] = {}
+    for k, letter in enumerate(models.LATIN):
+        c = latin17.fold(letter)[0]
+        if c not in best or uni[k] > uni[best[c]]:
+            best[c] = k
+    return "".join(models.LATIN[best[int(inverse[x])]] for x in places)
+
+
+def empty_space() -> dict:
+    """A space this kind of plant does not go through (README, what the cuts cost)."""
+    return {
+        "first_readable": None,
+        "true_rank": None,
+        "asked": {},
+        "seconds": {},
+        "screen": [],
+        "best_up": 0.0,
+        "lost_at": "not run",
+    }
+
+
+def lost_at(result: cs.Result, program: st.Program) -> str:
+    """Where the true program left the cascade: its place at every stage it was ranked in."""
+    base = lamac.base_of(program)
+    places = []
+    for stage, names in result.order.items():
+        wanted = base if stage == "coverage" and result.asked.get("screen") else program.name
+        places.append(f"{stage} {names.index(wanted) + 1 if wanted in names else 'out'}/{len(names)}")
+    return ", ".join(places)
+
+
+def space_row(result: cs.Result, made: pl.Plant, true_program: st.Program) -> dict:
+    """The screen of a space against the plant: the first readable place, the true program's place, the leading rows."""
+    rows = []
+    first_readable = None
+    true_rank = None
+    for rank, shown in enumerate(result.shown[:SHOW]):
+        if shown.program.name == true_program.name:
+            true_rank = rank + 1
+        if shown.got is None:
+            rows.append({"program": shown.program.name, "stage": shown.stage})
+            continue
+        back = cs.readability(shown, made, pl)
+        ok = back["up_to_duplicates"] >= READABLE_UP_TO_DUPLICATES and back["exact"] >= READABLE_EXACT
+        if ok and first_readable is None:
+            first_readable = rank + 1
+        rows.append(
+            {
+                "program": shown.program.name,
+                "stage": shown.stage,
+                "value": round(shown.value, 1),
+                "up": round(back["up_to_duplicates"], 3),
+                "exact": round(back["exact"], 3),
+                "words": round(shown.got.read.words_read, 3),
+                "of_read": round(back["up_to_duplicates_of_read"], 3),
+                "latin": cs.latin_of(shown) if ok or rank < 2 else "",
+            }
+        )
+    return {
+        "first_readable": first_readable,
+        "true_rank": true_rank,
+        "asked": result.asked,
+        "seconds": {k: round(v, 1) for k, v in result.seconds.items()},
+        "screen": rows[: max(LEADING_ROWS, first_readable or 0)],
+        "best_up": max((r.get("up", 0.0) for r in rows), default=0.0),
+        "lost_at": lost_at(result, true_program),
+    }
+
+
+def any_row(ctx: sc.Context, made: pl.Plant, seed: int) -> dict:
+    """`any` in its own table: by words written; its pairs-only key; whether its best reads the text."""
+    coverage = rd.Coverage(ctx.universe, ctx.page)
+    bounds = [
+        (float(coverage.per_setting(ctx.composer.codebook(p)).max(0).sum()), k) for k, p in enumerate(_WORKER["any"])
+    ]
+    leading = [_WORKER["any"][k] for _, k in sorted(bounds, key=lambda r: -r[0])[:3]]
+    best: dict = {"up": 0.0, "exact": 0.0, "program": None}
+    for program in leading:
+        book = ctx.composer.codebook(program)
+        got = sg.straighten(ctx.universe, book, ctx.page, seed, **sg.QUICK)
+        if got is None:
+            continue
+        back = pl.up_to_duplicates(got.solution.mapping, got.read, made)
+        if back["up_to_duplicates"] > best["up"]:
+            best = {"up": round(back["up_to_duplicates"], 3), "exact": round(back["exact"], 3), "program": program.name}
+    return best
+
+
+def print_case(row: dict) -> None:
+    head = f"{row['label']:18s} {row['seed']:3d} {row['program']:30s}"
+    if row.get("no_draw"):
+        print(f"{head} no draw: {row['no_draw']}", flush=True)
+        return
+    c = row["ceiling"]
+    spaces = " | ".join(
+        f"{name}: first readable {row['spaces'][name]['first_readable']}, true at {row['spaces'][name]['true_rank']}"
+        for name in ("fixed", "walks")
+    )
+    print(
+        f"{head} left {row['left']:.3f} pieces {row['pieces']} written {row['written']} | true key {c['true_up']:.3f}/{c['true_exact']:.3f} "
+        f"program given {c['up']:.3f}/{c['exact']:.3f} (of the words read {c['of_read']:.3f}, read {c['share_read']:.2f}) | {spaces} | any {row['spaces']['any']['up']}/{row['spaces']['any']['exact']} | {row['seconds']} s",
+        flush=True,
+    )
+    print(f"    truth {c['truth']}\n    read  {c['latin']}", flush=True)
+    for name in ("fixed", "walks"):
+        for k, r in enumerate(row["spaces"][name]["screen"][:LEADING_ROWS]):
+            if "value" in r:
+                print(
+                    f"      {name} #{k + 1} {r['program']:34s} V {r['value']:9.1f} back {r['up']:.3f}/{r['exact']:.3f} words {r['words']:.2f}",
+                    flush=True,
+                )
+        asked = row["spaces"][name]["asked"]
+        print(
+            f"      {name} asked {asked} seconds {row['spaces'][name]['seconds']}; true program: {row['spaces'][name]['lost_at']}",
+            flush=True,
+        )
+
+
+def print_summary(rows: list[dict]) -> None:
+    print(
+        "\nsummary per kind of plant (plants with a readable text on the screen of its own space / plants drawn; worst first readable place):"
+    )
+    kinds: dict[str, list[dict]] = {}
+    for row in rows:
+        kinds.setdefault(row["label"], []).append(row)
+    for label, group in sorted(kinds.items()):
+        drawn = [r for r in group if not r.get("no_draw")]
+        for name in ("fixed", "walks"):
+            places = [r["spaces"][name]["first_readable"] for r in drawn]
+            hits = [p for p in places if p is not None]
+            print(
+                f"  {label:18s} {name:6s} {len(hits)}/{len(drawn)} (no draw {len(group) - len(drawn)}), places {sorted(hits)}",
+                flush=True,
+            )
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except ValueError as e:
+        print(f"ERROR: {e}")
+        sys.exit(1)

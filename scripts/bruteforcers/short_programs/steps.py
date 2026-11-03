@@ -9,7 +9,8 @@ Setting  per paragraph, the wheel's position (SETTINGS): the cut of the discs (R
          disc at a place of the row (ring 2; box.wheel.geometry_vm.aim, the drawn angles): 1 + 3 x 68 + 1 x 68 = 273.
 Input    the letter's sign on ring 2 (the row of 17, place k of a quarter = letter k: which sign stands for which
          Latin letter is the decryption battery's free substitution, box.battery); in one quarter (`q1` .. `q4`;
-         RemoteFox's example: the first) or in any of the four, the scribe's choice (`any`: four homophones).
+         RemoteFox's example: the first), in any of the four, the scribe's choice (`any`: four homophones), or in the
+         quarter a walk stands on (RemoteFox 3 Nov 2026: "stav = posouváš se po kvadrantech"; Walk, walks()).
 Steps    from the line through the middle of the sign (the thread from the centre):
            below / above   what the thread crosses on the next ring inward / outward ("pod / nad")
            thread1..4      what the thread crosses on that ring, whatever lies between ("opiš znak ze 4 pod tím"
@@ -45,9 +46,10 @@ against asm.py's Program 0 tables of layer 1 for the steps both have.
 
 from __future__ import annotations
 
+import math
 import hashlib
-import itertools
 import functools
+import itertools
 from dataclasses import dataclass
 
 import numpy as np
@@ -66,6 +68,14 @@ QUARTER_JUMPS = {"next2": QUARTER, "prev2": -QUARTER, "opposite2": 2 * QUARTER}
 STEPS = ("below", "above", "opposite", *THREADS, *QUARTER_JUMPS, "next4", "prev4", "find1", "find3", "find4", "bench2")
 OUTPUTS = ("item", "sign", "run")
 INPUTS = ("q1", "q2", "q3", "q4", "any")
+QUARTERS = 4
+CLOCKS = ("letter", "word", "line")
+RESETS = {"letter": ("word", "line"), "word": ("line",)}
+DELTAS = {"next": 1, "prev": 3, "opp": 2}
+DRIVES = ("place", "placeset", "gallowsplace", "len", "gallows")
+PLACE_DRIVES = ("place", "placeset", "gallowsplace")
+MAX_PERIOD = 4
+CUT_RULES = ("thread", "free", "before", "after")
 GALLOWS = ("k", "t", "f", "p")
 MAX_STEPS = 3
 GAPS = ("letter", "setting")
@@ -129,11 +139,15 @@ class Program:
 
     @property
     def cost(self) -> int:
-        return COST[self.input] + sum(COST[s] for s in self.steps) + COST[self.output]
+        return input_cost(self.input) + sum(COST[s] for s in self.steps) + COST[self.output]
 
     @property
     def choices(self) -> int:
-        return 4 if self.input == "any" else 1
+        return 1 if self.input in COST and self.input != "any" else QUARTERS
+
+    @property
+    def walk(self) -> Walk | None:
+        return None if self.input in COST else walk_named(self.input)
 
     def describe(self) -> str:
         words = {
@@ -154,13 +168,166 @@ class Program:
             "find4": "najdi znak na 4",
             "bench2": "když mezera: znak řady do lavice",
         }
-        start = (
-            "znak písmena na 2, kvadrant volí písař"
-            if self.input == "any"
-            else f"znak písmena na 2, kvadrant {self.input[1]}"
-        )
+        if self.walk is not None:
+            start = f"znak písmena na 2, kvadrant po cestě {self.input}"
+        elif self.input == "any":
+            start = "znak písmena na 2, kvadrant volí písař"
+        else:
+            start = f"znak písmena na 2, kvadrant {self.input[1]}"
         end = {"item": "opiš položku", "sign": "opiš znak pod nití", "run": "opiš běh značek"}[self.output]
         return " → ".join([start] + [words[s] for s in self.steps] + [end])
+
+
+@dataclass(frozen=True)
+class Walk:
+    """
+    How the quarter of the row moves while the scribe writes. A register `phase` over the `path` of quarters: `clock`
+    moves it by `step` (after a letter written, after a word, at a new line; None: it stands for the paragraph),
+    `reset` puts it back on the first phase at the start of that unit, otherwise the paragraph starts on any phase (a
+    free state of the reading). `drive`: the move is decided by what is written or by the letter (module `walks`).
+    A letter that falls into a gap is left out and does not move it: the reader cannot see a letter that is not there.
+    """
+
+    name: str
+    path: tuple[int, ...]
+    clock: str | None
+    step: int = 1
+    reset: str | None = None
+    drive: str | None = None
+
+    @property
+    def phases(self) -> int:
+        return len(self.path)
+
+    @property
+    def free_start(self) -> bool:
+        return self.reset is None
+
+    @property
+    def resync_after_slip(self) -> bool:
+        """A word not read hides how many letters it had, so a clock of letters no longer knows its phase."""
+        return self.clock == "letter" and self.reset != "word"
+
+    @property
+    def family(self) -> str:
+        if self.drive:
+            return "driven"
+        if self.reset:
+            return f"pattern from {self.reset} start, by {self.clock}"
+        if self.clock is None:
+            return "free per paragraph"
+        return f"{'walk' if self.name.split('.')[0] in DELTAS else 'pattern'} by {self.clock}"
+
+    def moved(self, phase: int, place: int, piece: tuple[str, ...]) -> int:
+        """The phase after a letter is written (the plant's side of what the reading's program does)."""
+        if self.drive is None:
+            return (phase + self.step) % self.phases if self.clock == "letter" else phase
+        return (phase + drive_of(self.drive, place, piece)) % QUARTERS if self.drive != "placeset" else place % QUARTERS
+
+
+GALLOWS_PLACES = frozenset((6, 8, 10))
+
+
+def drive_of(drive: str, place: int, piece: tuple[str, ...]) -> int:
+    """How far a driven walk moves after a letter: the row's place, the piece's length, a gallows in the piece."""
+    if drive == "place":
+        return place
+    if drive == "gallowsplace":
+        return int(place in GALLOWS_PLACES)
+    if drive == "len":
+        return len(piece)
+    if drive == "gallows":
+        return int(any(x in GALLOWS or x.strip("[]") in GALLOWS for x in piece))
+    raise ValueError(f"no move for the drive {drive!r}")
+
+
+def input_cost(name: str) -> int:
+    """COST of a fixed input; a walk: a point for the register, one more for a reset; a driven walk two."""
+    if name in COST:
+        return COST[name]
+    walk = walk_named(name)
+    if walk.drive:
+        return 2
+    return 1 + (walk.reset is not None)
+
+
+def primitive_paths(length: int) -> list[tuple[int, ...]]:
+    """Every sequence of quarters of that length that is no shorter sequence repeated."""
+    return [
+        path
+        for path in itertools.product(range(QUARTERS), repeat=length)
+        if not any(length % d == 0 and path == path[:d] * (length // d) for d in range(1, length))
+    ]
+
+
+def cyclic_paths(length: int) -> list[tuple[int, ...]]:
+    """primitive_paths up to where the cycle starts (a free start reads them all), the walks by +1, -1, +2 left out."""
+    walks = {(0, 1, 2, 3), (0, 3, 2, 1), (0, 2), (1, 3)}
+    return sorted({min(path[k:] + path[:k] for k in range(length)) for path in primitive_paths(length)} - walks)
+
+
+def path_name(path: tuple[int, ...]) -> str:
+    return "p" + "".join(str(q + 1) for q in path)
+
+
+def walk_named(name: str) -> Walk:
+    """The walk of a name: next.letter, para, p12.word, p1234.letter.word (reset at a word), place.driven."""
+    parts = name.split(".")
+    if name == "para":
+        return Walk(name, (0, 1, 2, 3), None)
+    if parts[1:] == ["driven"]:
+        return Walk(name, (0, 1, 2, 3), "letter", drive=parts[0])
+    if parts[0] in DELTAS:
+        return Walk(name, (0, 1, 2, 3), parts[1], step=DELTAS[parts[0]])
+    path = tuple(int(x) - 1 for x in parts[0][1:])
+    return Walk(name, path, parts[1], reset=parts[2] if len(parts) > 2 else None)
+
+
+def walks(max_period: int = MAX_PERIOD) -> list[Walk]:
+    """
+    Every way the quarter can move that can be listed (README, "Prostor stavů"):
+      para                 any quarter per paragraph, standing still inside it (a clock of paragraphs with a free start)
+      next, prev, opp      +1, -1, +2 by letter, word or line, from a free start per paragraph
+      p..                  every fixed cycle of quarters up to max_period, by letter, word or line, from a free start
+      p...letter.word and  every such sequence read from its first place at every word or line (the +1, -1, +2 walks
+      p...letter.line,     with a counted starting quarter are among them)
+      p...word.line
+      *.driven             the move decided by the row's place, the place's being a gallows, the piece's length or a
+                           gallows in the piece; an arbitrary function sign -> move cannot be listed (4^17, 4^25)
+    """
+    out = [walk_named("para")]
+    out += [walk_named(f"{delta}.{clock}") for delta in DELTAS for clock in CLOCKS]
+    lengths = range(2, max_period + 1)
+    out += [walk_named(f"{path_name(p)}.{clock}") for n in lengths for p in cyclic_paths(n) for clock in CLOCKS]
+    for clock, resets in RESETS.items():
+        for reset in resets:
+            out += [walk_named(f"{path_name(p)}.{clock}.{reset}") for n in lengths for p in primitive_paths(n)]
+    out += [walk_named(f"{drive}.driven") for drive in DRIVES]
+    return out
+
+
+def walk_counts(max_period: int) -> dict[str, int]:
+    """How many walks each family has, without listing them: where the space runs away."""
+    walk_paths = 2 * (max_period >= 2) + 2 * (max_period >= 4)
+    cyclic = sum(primitive_count(n) // n for n in range(2, max_period + 1)) - walk_paths
+    primitive = sum(primitive_count(n) for n in range(2, max_period + 1))
+    return {
+        "free per paragraph": 1,
+        "walk +1, -1, +2": len(DELTAS) * len(CLOCKS),
+        "cycle from a free start": cyclic * len(CLOCKS),
+        "sequence from the start of a word or line": primitive * 3,
+        "driven": len(DRIVES),
+    }
+
+
+def primitive_count(n: int) -> int:
+    """Sequences of quarters of length n that are no shorter sequence repeated (Moebius over the divisors)."""
+    return sum(moebius(d) * QUARTERS ** (n // d) for d in range(1, n + 1) if n % d == 0)
+
+
+def moebius(n: int) -> int:
+    primes = [p for p in range(2, n + 1) if n % p == 0 and all(p % f for f in range(2, math.isqrt(p) + 1))]
+    return 0 if any(n % (p * p) == 0 for p in primes) else (-1) ** len(primes)
 
 
 @functools.cache
@@ -228,6 +395,36 @@ class Wheel:
         self.item_middle = {
             k: np.array([m[len(m) // 2] for m in r.middles], dtype=np.int64) for k, r in self.rings.items()
         }
+        self.cut_tables: dict[str, dict] = {}
+
+    def add_cuts(self, rules: tuple[str, ...] = CUT_RULES) -> None:
+        """Every run of signs of every item and joined run as pieces of the universe; call before Universe.of."""
+        for rule in rules:
+            if rule not in self.cut_tables:
+                self.cut_tables[rule] = {k: self.cuts_of_ring(k, rule) for k in self.rings}
+
+    def cuts_of_ring(self, ring: int, rule: str) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+        """[items, the sign under the thread, cuts] and the same over the joined runs, and where an item starts in its run."""
+        r = self.rings[ring]
+        items = self.table_of_cuts(r.signs, rule)
+        runs = self.table_of_cuts(r.run_signs, rule) if len(r.run_signs) else np.full((0, 1, 1), -1, dtype=np.int64)
+        offset = np.zeros(len(r.signs), dtype=np.int64)
+        for k in range(len(r.run_signs)):
+            at = 0
+            for p in np.flatnonzero(r.run == k).tolist():
+                offset[p] = at
+                at += len(r.signs[p])
+        return items, runs, offset
+
+    def table_of_cuts(self, sequences, rule: str) -> np.ndarray:
+        rows = [[[self.piece(c) for c in cuts_at(seq, s, rule)] for s in range(len(seq))] for seq in sequences]
+        width = max(len(seq) for seq in sequences)
+        cuts = max(len(cell) for row in rows for cell in row)
+        table = np.full((len(rows), width, cuts), -1, dtype=np.int64)
+        for k, row in enumerate(rows):
+            for s, cell in enumerate(row):
+                table[k, s, : len(cell)] = cell
+        return table
 
     def piece(self, letters: tuple[str, ...]) -> int:
         return self.universe.setdefault(tuple(letters), len(self.universe))
@@ -352,6 +549,36 @@ def apply(wheel: Wheel, pos: Position, step: str) -> Position:
     raise ValueError(f"unknown step {step!r}")
 
 
+def cuts_at(signs: tuple[str, ...], at: int, rule: str) -> list[tuple[str, ...]]:
+    """
+    What the scribe may copy of an item with the thread through its sign `at`: `thread` every run of signs through it
+    (whole first), `free` every run of the item, `before` up to and with it, `after` from it on (RemoteFox 3 Nov 2026:
+    "uřízneš nití qo- nebo qok- z qokaru"). Signs are the measured glyphs, so a cut may fall inside the a family.
+    """
+    n = len(signs)
+    if rule == "before":
+        return [signs[: at + 1]]
+    if rule == "after":
+        return [signs[at:]]
+    if rule == "thread":
+        spans = [(a, b) for a in range(at + 1) for b in range(at + 1, n + 1)]
+    elif rule == "free":
+        spans = [(a, b) for a in range(n) for b in range(a + 1, n + 1)]
+    else:
+        raise ValueError(f"cut rule is one of {CUT_RULES}, not {rule!r}")
+    return [signs[a:b] for a, b in sorted(spans, key=lambda ab: (ab[0] - ab[1], ab[0]))]
+
+
+def sign_under_thread(wheel: Wheel, pos: Position, m: np.ndarray, ring: int) -> np.ndarray:
+    """The sign the thread passes through; between two signs of the item the one whose middle is nearer."""
+    signs = pos.sign[m].copy()
+    middles = wheel.rings[ring].middles
+    for k in np.flatnonzero(signs < 0).tolist():
+        options = np.array(middles[pos.item[m][k]], dtype=np.int64)
+        signs[k] = int(np.argmin(circular(options - pos.cell[m][k])))
+    return signs
+
+
 def circular(cells: np.ndarray) -> np.ndarray:
     """The distance of cell differences around the ring."""
     half = angle_rings.CELLS // 2
@@ -393,6 +620,7 @@ class Composer:
         self.cache: dict[tuple, Position] = {}
 
     def position(self, inp: str, steps: tuple[str, ...]) -> Position:
+        inp = inp if inp in COST else "any"
         key = (inp,) + steps
         if key in self.cache:
             return self.cache[key]
@@ -415,9 +643,47 @@ class Composer:
             raise ValueError(f"gap is one of {GAPS}, not {gap!r}")
         ids = finish(self.wheel, self.position(program.input, program.steps), program.output)
         book = ids.reshape(len(self.wheel.settings), NP, program.choices)
-        writable = (book >= 0).any(2).sum(1)
-        book[writable < (NP if gap == "setting" else MIN_LETTERS)] = -1
-        return book
+        return with_gap_rule(book, gap, program.walk is not None)
+
+    def cut_book(self, program: Program, rule: str, gap: str = "letter") -> np.ndarray:
+        """
+        As codebook, with every cut the rule allows of the item hit: [settings, 17, choices x cuts], whole item first,
+        -1 pads. `run`: cuts of the joined run; `item` and `sign` are one such book. A bench stays what it is.
+        """
+        pos = self.position(program.input, program.steps)
+        tables = self.wheel.cut_tables[rule]
+        width = max(max(t[0].shape[2], t[1].shape[2]) for t in tables.values())
+        cells = np.full((len(pos.ring), width), -1, dtype=np.int64)
+        hit = pos.alive & (pos.item >= 0)
+        for ring in np.unique(pos.ring[hit]).tolist():
+            m = np.flatnonzero(hit & (pos.ring == ring))
+            items, runs, offset = tables[ring]
+            at = sign_under_thread(self.wheel, pos, hit & (pos.ring == ring), ring)
+            place = pos.item[m]
+            run = self.wheel.rings[ring].run[place]
+            joined = (program.output == "run") & (run >= 0)
+            cells[m[~joined], : items.shape[2]] = items[place[~joined], at[~joined]]
+            if joined.any():
+                cells[m[joined], : runs.shape[2]] = runs[run[joined], at[joined] + offset[place[joined]]]
+        whole = finish(self.wheel, pos, "item" if program.output == "sign" else program.output)
+        bench = pos.alive & (pos.item < 0) & (whole >= 0)
+        cells[bench, 0] = whole[bench]
+        used = int(np.max(np.count_nonzero(cells >= 0, axis=1), initial=1))
+        book = cells[:, :used].reshape(len(self.wheel.settings), NP, program.choices * used)
+        return with_gap_rule(book, gap, program.walk is not None)
+
+
+def with_gap_rule(book: np.ndarray, gap: str, walking: bool) -> np.ndarray:
+    """
+    The rule of the gap over a code book. Strict and walking, a setting needs every letter in every quarter, because the
+    walk takes each of them there; the choices of `any` need one.
+    """
+    written = book >= 0
+    writable = (
+        written.reshape(*book.shape[:2], QUARTERS, -1).any(3).all(2) if walking and gap == "setting" else written.any(2)
+    ).sum(1)
+    book[writable < (NP if gap == "setting" else MIN_LETTERS)] = -1
+    return book
 
 
 def fingerprint(book: np.ndarray) -> str:

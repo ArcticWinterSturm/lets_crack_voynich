@@ -33,6 +33,8 @@ import json
 import argparse
 from pathlib import Path
 
+import numpy as np
+
 from box import job
 from box import report
 from box import control
@@ -60,8 +62,8 @@ RULE = control.Rule(
     show=("gain_order", "gain_words", "gain_c_dealt", "gain_c_atoms", "z"),
     prediction=PREDICTION,
 )
-SECONDS_X86 = {"quarter": 50.0, "any": 25.0}
-JOB_NAMES = {"quarter": "w1", "any": "w1any"}
+SECONDS_X86 = {"quarter": 50.0, "any": 25.0, "walk": 150.0}
+JOB_NAMES = {"quarter": "w1", "any": "w1any", "walk": "w1walk"}
 PLANT_SEED = 1
 
 
@@ -75,9 +77,9 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("command", choices=("run", "list", "jobs"))
     p.add_argument(
         "--inputs",
-        choices=("quarter", "any", "all"),
+        choices=("quarter", "any", "walk", "all"),
         default="all",
-        help="which programs of the list: one quarter, or any (the gate found no power on any)",
+        help="which programs of the list: one quarter, the quarter walking, or any (its own table, numbers inflated)",
     )
     p.add_argument("--first", type=int, default=0, help="run: the first program of those")
     p.add_argument("--count", type=int, default=0, help="run: how many programs of those")
@@ -109,13 +111,42 @@ def program_named(name: str) -> st.Program:
 
 
 def wave_programs(inputs: str = "all") -> list[dict]:
-    """The bundled list of the wave (`list`), all or the programs of one kind of input."""
+    """The bundled list of the wave (`list`), all or the programs of one kind of input; walks are never listed one by one."""
     programs = json.loads(job.bundle_file(WAVE_FILE).read_text())["programs"]
     return [p for p in programs if inputs == "all" or input_kind(p) == inputs]
 
 
+def wave_bases() -> list[str]:
+    """The steps and output every walk runs over: programs of `any`'s book, different even up to which quarter is first."""
+    return json.loads(job.bundle_file(WAVE_FILE).read_text())["bases"]
+
+
+def walk_program(walk: str, base: str) -> st.Program:
+    return program_named(f"{walk}+{base}")
+
+
+def walk_programs(first: int, count: int, max_period: int = st.MAX_PERIOD) -> list[st.Program]:
+    """A slice of bases x walks, by index: a space of this size is generated, not stored."""
+    bases = wave_bases()
+    walks = st.walks(max_period)
+    size = len(bases) * len(walks)
+    return [
+        walk_program(walks[k % len(walks)].name, bases[k // len(walks)])
+        for k in range(first, min(size, first + count) if count else size)
+    ]
+
+
 def input_kind(program: dict) -> str:
     return "any" if program["choices"] > 1 else "quarter"
+
+
+def base_of(program: st.Program) -> str:
+    return "+".join(program.steps + (program.output,))
+
+
+def rotations_fingerprint(book: np.ndarray) -> str:
+    """The same for a book and its quarters turned: next2 only names another first quarter, and every walk has them all."""
+    return min(st.fingerprint(np.roll(book, k, axis=2)) for k in range(st.QUARTERS))
 
 
 def write_list(args: argparse.Namespace) -> None:
@@ -146,16 +177,34 @@ def write_list(args: argparse.Namespace) -> None:
             "aliases": 1,
         }
     programs = list(seen.values())
-    data = {"gap": args.gap, "angle_rings": st.angle_rings.fingerprint(), "counts": counts, "programs": programs}
+    bases: dict[str, str] = {}
+    for p in programs:
+        program = program_named(p["name"])
+        if program.input == "any":
+            bases.setdefault(rotations_fingerprint(composer.codebook(program, args.gap)), base_of(program))
+    data = {
+        "gap": args.gap,
+        "angle_rings": st.angle_rings.fingerprint(),
+        "counts": counts,
+        "programs": programs,
+        "bases": list(bases.values()),
+    }
     path = Path(__file__).resolve().parents[2] / WAVE_FILE
     path.write_text(json.dumps(data, separators=(",", ":")) + "\n")
     strict = sum(p["strict_settings"] > 0 for p in programs)
     print(f"{path.name}: {len(programs)} programs ({strict} also under the strict rule), left out {counts}")
+    print(f"bases of the walks: {len(bases)}; walks to period {st.MAX_PERIOD}: {len(st.walks())}")
+    for period in (st.MAX_PERIOD, 5, 6, 8):
+        print(
+            f"  period up to {period}: {st.walk_counts(period)}, programs {len(bases) * sum(st.walk_counts(period).values())}"
+        )
 
 
 def chosen_programs(args: argparse.Namespace) -> list[st.Program]:
     if args.programs:
         return [program_named(name) for name in args.programs.split(",")]
+    if args.inputs == "walk":
+        return walk_programs(args.first, args.count)
     wave = wave_programs(args.inputs)
     end = args.first + args.count if args.count else len(wave)
     return [program_named(p["name"]) for p in wave[args.first : end]]
@@ -251,8 +300,11 @@ def jobs(args: argparse.Namespace) -> None:
     if args.inputs == "all":
         raise ValueError("jobs are written per kind of input: --inputs quarter or --inputs any")
 
-    wave = wave_programs(args.inputs)
     per_job = max(1, round(args.hours * 3600 / SECONDS_X86[args.inputs]))
+    if args.inputs == "walk":
+        wave = range(len(wave_bases()) * len(st.walks()))
+    else:
+        wave = wave_programs(args.inputs)
     for number, first in enumerate(range(0, len(wave), per_job)):
         count = min(per_job, len(wave) - first)
         print(

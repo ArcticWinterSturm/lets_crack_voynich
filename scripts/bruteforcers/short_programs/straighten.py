@@ -71,6 +71,8 @@ def straighten(
     steps: int = STEPS,
     attempts: int = ATTEMPTS,
     ties: str = "language",
+    reader: rd.Reader | None = None,
+    tables: Tables | None = None,
 ) -> Straightened | None:
     """
     The stages of the module; None when no setting reads a letter of the page.
@@ -82,7 +84,7 @@ def straighten(
         raise ValueError(f"ties is one of {TIES}, not {ties!r}")
 
     latin = models.latin()
-    tables = Tables.of(universe, book, page)
+    tables = tables or Tables.of(universe, book, page, reader)
     if not tables.letters():
         return None
 
@@ -171,6 +173,7 @@ def anneal_over_settings(
     ladder = np.geomspace(HOT, COLD, ROUNDS + 1)
     for hot, cold in itertools.pairwise(ladder):
         keys, values = pc.anneal(objective.exact, keys, text, steps // ROUNDS, hot, cold, rng)
+        tables.reread(keys[int(np.argmax(values))], latin)
         chosen = tables.choose(objective.exact, keys[int(np.argmax(values))])
         text = tables.streams(chosen)
     values = objective.exact(keys, text)
@@ -179,10 +182,16 @@ def anneal_over_settings(
 
 
 def read_under(
-    universe: rd.Universe, book: np.ndarray, page: rd.Page, mapping: np.ndarray, latin: models.Latin, ties: str
+    universe: rd.Universe,
+    book: np.ndarray,
+    page: rd.Page,
+    mapping: np.ndarray,
+    latin: models.Latin,
+    ties: str,
+    reader: rd.Reader | None = None,
 ) -> rd.Read:
     """The page under a substitution: the settings chosen by the objective, then the reading."""
-    tables = Tables.of(universe, book, page)
+    tables = Tables.of(universe, book, page, reader)
     objective = pc.Objective(latin)
     score = objective.exact if tables.trigrams else objective.pairs
     return tables.read(mapping, tables.choose(score, mapping), latin, ties)
@@ -219,13 +228,18 @@ class Straightened:
 
 
 class Tables:
-    """A book's distinct tables per paragraph: each paragraph's page, its flat readings, the candidates among them."""
+    """
+    A book's distinct tables per paragraph: each paragraph's page, its flat readings, the candidates among them. Every
+    distinct table is read: under a walk the union of the quarters writes nearly every word under most settings, so a
+    bound by coverage would drop the true one (measured on the first walk plant).
+    """
 
-    def __init__(self, universe: rd.Universe, book: np.ndarray, page: rd.Page) -> None:
+    def __init__(self, universe: rd.Universe, book: np.ndarray, page: rd.Page, reader: rd.Reader | None = None) -> None:
         self.universe = universe
         self.book = book
-        self.trigrams = book.shape[2] == 1
-        self.pages = [rd.page_of(universe, [section]) for section in page.words]
+        self.reader = reader or rd.Reader(shares=book.shape[2] > 1)
+        self.trigrams = not self.reader.shares
+        self.pages = [rd.page_of(universe, [section], lines=[lines]) for section, lines in zip(page.words, page.lines)]
         self.flat: list[dict[int, rd.Read]] = []
         self.candidates: list[list[int]] = []
         self.cache: dict[tuple[int, int], pc.Stream] = {}
@@ -234,16 +248,21 @@ class Tables:
             distinct.setdefault(book[setting].tobytes(), setting)
         settings = list(distinct.values())
         for one in self.pages:
-            reads = {setting: rd.read(universe, book[setting : setting + 1], one) for setting in settings}
+            reads = {setting: self.read_one(setting, one) for setting in settings}
             self.flat.append(reads)
             ranked = sorted(
-                settings, key=lambda s: (sum(w is None for w in reads[s].reading.sections[0]), -reads[s].value, s)
+                reads, key=lambda s: (sum(w is None for w in reads[s].reading.sections[0]), -reads[s].value, s)
             )
             self.candidates.append(ranked[:CANDIDATES])
 
     @classmethod
-    def of(cls, universe: rd.Universe, book: np.ndarray, page: rd.Page) -> Tables:
-        return cls(universe, book, page)
+    def of(cls, universe: rd.Universe, book: np.ndarray, page: rd.Page, reader: rd.Reader | None = None) -> Tables:
+        return cls(universe, book, page, reader)
+
+    def read_one(self, setting: int, one: rd.Page) -> rd.Read:
+        return rd.read(
+            self.universe, self.book[setting : setting + 1], one, walk=self.reader.walk, packed=self.reader.cuts
+        )
 
     def letters(self) -> int:
         return sum(reads[leading[0]].letters for reads, leading in zip(self.flat, self.candidates) if leading)
@@ -256,8 +275,16 @@ class Tables:
     def stream(self, paragraph: int, setting: int) -> pc.Stream:
         key = (paragraph, setting)
         if key not in self.cache:
-            words = self.flat[paragraph][setting].pieces[0]
-            self.cache[key] = pc.Stream.of(self.universe, self.book[setting], words, self.trigrams)
+            flat = self.flat[paragraph][setting]
+            self.cache[key] = pc.Stream.of(
+                self.universe,
+                self.book[setting],
+                flat.pieces[0],
+                self.trigrams,
+                flat.turns[0] if flat.turns else None,
+                self.reader.walk,
+                self.reader.shares,
+            )
         return self.cache[key]
 
     def streams(self, chosen: list[int]) -> list[pc.Stream]:
@@ -271,15 +298,43 @@ class Tables:
             out.append(candidates[int(np.argmax(values))])
         return out
 
+    def reread(self, key: np.ndarray, latin: models.Latin) -> None:
+        """
+        Where a word splits into pieces and which quarter a letter stood on, read again under a key: the flat reading
+        only knows the fewest pieces. Nothing to do for whole items in a fixed quarter (one split almost always, and the
+        flat reading is what they were measured on).
+        """
+        if self.reader.walk is None and not self.reader.cuts:
+            return
+        model = model_of(key, latin)
+        self.cache.clear()
+        for k, one in enumerate(self.pages):
+            under = one.under(model)
+            for setting in self.candidates[k]:
+                self.flat[k][setting] = self.read_one(setting, under)
+
     def read(self, key: np.ndarray, chosen: list[int], latin: models.Latin, ties: str) -> rd.Read:
         """The Viterbi reading of every paragraph under its setting; ties "order": the flat reading of the letters."""
         model = model_of(key, latin)
-        sections, settings, values, shown = [], [], [], []
+        sections, settings, values, shown, turns = [], [], [], [], []
         for k, (one, setting) in enumerate(zip(self.pages, chosen)):
-            got = rd.read(self.universe, self.book[setting : setting + 1], one.under(model))
+            got = self.read_one(setting, one.under(model))
             text = self.flat[k][setting] if ties == "order" else got
             sections.append(text.reading.sections[0])
             settings.append(setting if got.settings[0] >= 0 else -1)
             values.append(got.values[0])
             shown.append(text.pieces[0])
-        return rd.Read(decrypt.Reading(sections), settings, values, shown)
+            turns.append(text.turns[0] if text.turns else None)
+        return rd.Read(decrypt.Reading(sections), settings, values, shown, turns)
+
+
+def path_sum(tables: Tables, key: np.ndarray, chosen: list[int], latin: models.Latin) -> float:
+    """
+    log2 P(page | key, settings, program) over EVERY path, splits of words and quarters included, in the bigram model:
+    the machine's forward pass. The number that says how much a key is worth once a word may be read many ways.
+    """
+    model = model_of(key, latin)
+    total = 0.0
+    for setting, one in zip(chosen, tables.pages):
+        total += rd.read_sum(tables.universe, tables.book[setting : setting + 1], one.under(model), tables.reader)
+    return total

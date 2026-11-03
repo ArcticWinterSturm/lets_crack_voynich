@@ -57,36 +57,68 @@ class Context:
     languages: models.Languages17
     restarts: int = sg.RESTARTS
     ties: str = "language"
+    cuts: str | None = None
+    lines: list | None = None
+    pages: list | None = None
 
     @classmethod
     def of(
-        cls, sections: list, wheel: st.Wheel | None = None, restarts: int = sg.RESTARTS, ties: str = "language"
+        cls,
+        sections: list,
+        wheel: st.Wheel | None = None,
+        restarts: int = sg.RESTARTS,
+        ties: str = "language",
+        cuts: str | None = None,
+        lines: list | None = None,
+        all_cuts: bool = False,
     ) -> Context:
         wheel = wheel or st.Wheel()
+        if cuts or all_cuts:
+            wheel.add_cuts()
         universe = rd.Universe.of(wheel)
         return cls(
             wheel,
             st.Composer(wheel),
             universe,
             sections,
-            rd.page_of(universe, sections),
+            rd.page_of(universe, sections, lines=lines),
             models.languages17(),
             restarts,
             ties,
+            cuts,
+            lines,
         )
 
-    def with_page(self, sections: list) -> Context:
-        """The same wheel over other words (a plant)."""
+    def with_page(self, sections: list, cuts: str | None = None) -> Context:
+        """The same wheel over other words (a plant), read whole or through the cuts of a rule."""
         return Context(
             self.wheel,
             self.composer,
             self.universe,
             sections,
-            rd.page_of(self.universe, sections),
+            rd.page_of(self.universe, sections, lines=self.lines),
             self.languages,
             self.restarts,
             self.ties,
+            cuts,
+            self.lines,
         )
+
+    def book(self, program: st.Program) -> np.ndarray:
+        """The code book this context reads a program with."""
+        return self.composer.cut_book(program, self.cuts) if self.cuts else self.composer.codebook(program)
+
+    def reader(self, program: st.Program) -> rd.Reader:
+        return rd.reader_of(program, self.cuts is not None)
+
+    def paragraph_pages(self) -> list[rd.Page]:
+        """One page per paragraph, built once."""
+        if self.pages is None:
+            self.pages = [
+                rd.page_of(self.universe, [words], lines=[lines])
+                for words, lines in zip(self.page.words, self.page.lines)
+            ]
+        return self.pages
 
 
 @dataclass
@@ -137,10 +169,12 @@ def entropy(counts: np.ndarray) -> float:
     return float(-(shares * np.log2(shares)).sum())
 
 
-def score_page(ctx: Context, book: np.ndarray, page: rd.Page, seed: int, seconds: dict) -> Stage:
+def score_page(
+    ctx: Context, book: np.ndarray, page: rd.Page, seed: int, seconds: dict, reader: rd.Reader | None = None
+) -> Stage:
     """Straighten the page, then the stages over its reading."""
     started = time.perf_counter()
-    got = sg.straighten(ctx.universe, book, page, seed, restarts=ctx.restarts, ties=ctx.ties)
+    got = sg.straighten(ctx.universe, book, page, seed, restarts=ctx.restarts, ties=ctx.ties, reader=reader)
     seconds["straighten"] = seconds.get("straighten", 0.0) + time.perf_counter() - started
     if got is None or got.reading.letters() < MIN_LETTERS_READ:
         return Stage(None, {"letters": 0 if got is None else got.reading.letters(), "V": None, "C": None})
@@ -164,21 +198,27 @@ def score_page(ctx: Context, book: np.ndarray, page: rd.Page, seed: int, seconds
 
 def score_program(ctx: Context, program: st.Program, book: np.ndarray | None = None) -> tuple[dict, Stage]:
     """A program over the page and its two nulls: the record of a job, and the Stage of the text (not in the record)."""
-    book = ctx.composer.codebook(program) if book is None else book
+    book = ctx.book(program) if book is None else book
+    reader = ctx.reader(program)
     seconds: dict = {}
     seed = streams.seed_of(SEED, "straighten", program.name)
     rng = streams.rng(SEED, "nulls", program.name)
 
     started = time.perf_counter()
-    shape = output_shape(rd.read(ctx.universe, book, ctx.page).reading)
+    shape = output_shape(flat_reading(ctx, book, program, reader))
     seconds["shape"] = time.perf_counter() - started
     dropped = why_dropped(shape)
     if dropped is not None:
         return dropped_record(program, book, shape, dropped, seconds), Stage(None, {})
 
-    text = score_page(ctx, book, ctx.page, seed, seconds)
+    text = score_page(ctx, book, ctx.page, seed, seconds, reader)
     atoms = score_page(
-        ctx, book, rd.page_of(ctx.universe, [rd.dealt_words(s, rng) for s in ctx.sections]), seed + 1, seconds
+        ctx,
+        book,
+        rd.page_of(ctx.universe, [rd.dealt_words(s, rng) for s in ctx.sections], lines=ctx.lines),
+        seed + 1,
+        seconds,
+        reader,
     )
     record = {
         "program": program.name,
@@ -195,16 +235,29 @@ def score_program(ctx: Context, program: st.Program, book: np.ndarray | None = N
         "seconds": seconds,
     }
     if text.got is not None:
-        dealt_page = rd.page_of(ctx.universe, rd.dealt_pieces(ctx.sections, text.got.read.pieces, rng))
-        dealt = score_page(ctx, book, dealt_page, seed + 2, seconds)
+        dealt_page = rd.page_of(ctx.universe, rd.dealt_pieces(ctx.sections, text.got.read.pieces, rng), lines=ctx.lines)
+        dealt = score_page(ctx, book, dealt_page, seed + 2, seconds, reader)
         record["dealt"] = dealt.numbers
-        words_page = rd.page_of(ctx.universe, rd.dealt_read_words(ctx.sections, text.got.read.pieces, rng))
-        record["words"] = score_page(ctx, book, words_page, seed + 3, seconds).numbers
+        words_page = rd.page_of(
+            ctx.universe, rd.dealt_read_words(ctx.sections, text.got.read.pieces, rng), lines=ctx.lines
+        )
+        record["words"] = score_page(ctx, book, words_page, seed + 3, seconds, reader).numbers
         record["mapping"] = text.got.solution.mapping.tolist()
         record["strict_chosen"] = bool(all(s >= 0 and (book[s] >= 0).any(1).all() for s in text.got.settings))
     record["seconds"] = {k: round(v, 2) for k, v in seconds.items()}
     record |= gains_of(record)
     return record, text
+
+
+def flat_reading(ctx: Context, book: np.ndarray, program: st.Program, reader: rd.Reader) -> rd.decrypt.Reading:
+    """What the cheap stage looks at: the flat reading, per paragraph under the setting that reads the most words."""
+    if reader.walk is None and not reader.cuts:
+        return rd.read(ctx.universe, book, ctx.page).reading
+    tables = sg.Tables.of(ctx.universe, book, ctx.page, reader)
+    sections = [
+        tables.flat[k][leading[0]].reading.sections[0] for k, leading in enumerate(tables.candidates) if leading
+    ]
+    return rd.decrypt.Reading(sections or [[]])
 
 
 def dropped_record(program: st.Program, book: np.ndarray, shape: dict, dropped: str, seconds: dict) -> dict:

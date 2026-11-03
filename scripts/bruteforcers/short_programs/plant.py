@@ -31,13 +31,14 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from vm2 import lattices
 from box import control
 from box import sources
+from vm2 import lattices
 from box.battery import models
 from box.battery import decrypt
 from box.plaintext import latin17
 from box.control import plant as control_plant
+from bruteforcers.short_programs import steps as st
 from bruteforcers.short_programs import reading as rd
 
 SKIP = 2000
@@ -86,6 +87,8 @@ class Plant:
     left_out: int
     written: int
     letters_out: list[list[int]]
+    allowed: list[list[list[frozenset[int]]]] | None = None
+    phases: list[int] | None = None
 
     def truth_reading(self) -> decrypt.Reading:
         return decrypt.Reading([list(s) for s in self.truth])
@@ -117,50 +120,84 @@ def write(
     foreign: float = 0.0,
     units: UnitsOfPage | None = None,
     permutation: np.ndarray | None = None,
+    walk: st.Walk | None = None,
+    lines: list[list[int]] | None = None,
 ) -> Plant:
     """
     The plain letters written through the code book under one setting per paragraph; the permutation class -> place
-    drawn from the seed unless given.
+    drawn from the seed unless given. walk: the book has four quarters, the phase moves as the scribe writes (a slip is
+    local: it changes the word on the page, not the state). `allowed` per letter written: the plain classes that write
+    the same piece under that setting and quarter, so the measure asks nothing of how the text is read.
 
     Raises:
         ValueError: The plain text ran out, or a setting of the book that writes nothing.
     """
     rng = random.Random(seed)
     permutation = np.random.default_rng(seed).permutation(ALPHABET) if permutation is None else permutation
+    inverse = np.argsort(permutation)
     spec = control.PlantSpec(phi=0.0, errors=errors, foreign=foreign)
     source = iter(plain)
-    sections, truth, letters_out = [], [], []
+    sections, truth, letters_out, allowed, phases = [], [], [], [], []
     left_out = written = 0
-    for setting, lengths in zip(settings, shape):
+    lines = lines or [[0] * len(lengths) for lengths in shape]
+    for setting, lengths, word_lines in zip(settings, shape, lines):
         table = book[setting]
         if not (table >= 0).any():
             raise ValueError(f"setting {setting} writes nothing")
-        words, plains = [], []
+        words, plains, allowed_here = [], [], []
         letters_out.append([int(x) for x in np.flatnonzero(~(table >= 0).any(1))])
-        for length in lengths:
+        phase = rng.randrange(walk.phases) if walk is not None and walk.free_start else 0
+        phases.append(phase)
+        line_before = word_lines[0] if word_lines else 0
+        for length, line in zip(lengths, word_lines):
+            if walk is not None and line != line_before:
+                phase = 0 if walk.reset == "line" else phase
+                phase = (phase + walk.step) % walk.phases if walk.clock == "line" and not walk.reset else phase
+            line_before = line
+            phase = 0 if walk is not None and walk.reset == "word" else phase
             pieces: list[str] = []
             places: list[int] = []
+            may: list[frozenset[int]] = []
             while len(pieces) < length:
                 place = int(permutation[next(source)])
-                choices = np.flatnonzero(table[place] >= 0)
+                column = column_of(table, walk, phase)
+                choices = np.flatnonzero(column[place] >= 0)
                 if not len(choices):
                     left_out += 1
                     continue
-                pieces += universe.pieces[table[place, rng.choice(choices.tolist())]]
+                piece_id = int(column[place, rng.choice(choices.tolist())])
+                piece = universe.pieces[piece_id]
+                pieces += piece
                 places.append(place)
+                may.append(frozenset(int(inverse[p]) for p in np.flatnonzero((column == piece_id).any(1))))
                 written += 1
+                phase = walk.moved(phase, place, piece) if walk is not None else phase
+            if walk is not None and walk.clock == "word":
+                phase = (phase + walk.step) % walk.phases
             units_out = tuple(pieces)
             if errors or foreign:
                 units_out = control_plant.scribe((), units_out, units, spec, rng)
             words.append([lattices.chain_of_units(units_out)])
             plains.append(tuple(places))
+            allowed_here.append(may)
         sections.append(words)
         truth.append(plains)
-    return Plant(sections, truth, list(settings), permutation, left_out, written, letters_out)
+        allowed.append(allowed_here)
+    return Plant(sections, truth, list(settings), permutation, left_out, written, letters_out, allowed, phases)
 
 
-def damaged_places(book: np.ndarray, setting: int) -> frozenset[int]:
-    """The places a setting cannot write or writes with the same piece as another place."""
+def column_of(table: np.ndarray, walk: st.Walk | None, phase: int) -> np.ndarray:
+    """What the scribe can write now: [17, cuts] of the quarter the walk stands on."""
+    if walk is None:
+        return table
+    return table.reshape(ALPHABET, st.QUARTERS, -1)[:, walk.path[phase]]
+
+
+def damaged_places(book: np.ndarray, setting: int, walk: st.Walk | None = None) -> frozenset[int]:
+    """The places a setting cannot write or writes with the same piece as another place; a walk: in a quarter it uses."""
+    if walk is not None:
+        shaped = book.reshape(*book.shape[:2], st.QUARTERS, -1)
+        return frozenset().union(*(damaged_places(shaped[:, :, q], setting) for q in set(walk.path)))
     table = book[setting]
     lost = ~(table >= 0).any(1)
     label = collisions(book, setting)
@@ -180,7 +217,9 @@ def table_distance(book: np.ndarray, a: int, b: int) -> int:
     return int((book[a] != book[b]).any(1).sum())
 
 
-def favourable_draw(book: np.ndarray, plain: list[int], seed: int) -> tuple[list[int], np.ndarray]:
+def favourable_draw(
+    book: np.ndarray, plain: list[int], seed: int, walk: st.Walk | None = None
+) -> tuple[list[int], np.ndarray]:
     """
     Three settings of different turns (tables at least MIN_TABLE_DISTANCE places apart) that damage the fewest places
     together, the rarest Latin classes laid on those places, the others at random.
@@ -189,7 +228,7 @@ def favourable_draw(book: np.ndarray, plain: list[int], seed: int) -> tuple[list
         ValueError: The book has no three settings that far apart.
     """
     alive = np.flatnonzero((book >= 0).any((1, 2))).tolist()
-    damaged = {t: damaged_places(book, t) for t in alive}
+    damaged = {t: damaged_places(book, t, walk) for t in alive}
     distinct: list[int] = []
     for t in sorted(alive, key=lambda t: len(damaged[t])):
         if all(table_distance(book, t, other) for other in distinct):
@@ -214,7 +253,17 @@ def favourable_draw(book: np.ndarray, plain: list[int], seed: int) -> tuple[list
     return list(trio), permutation
 
 
-def valid_draw(book: np.ndarray, plain: list[int], seed: int) -> tuple[list[int], np.ndarray]:
+def lost_share(book: np.ndarray, setting: int, shares: np.ndarray, walk: st.Walk | None) -> float:
+    """The share of the text a paragraph under the setting loses to gaps; under a walk over the quarters it stands on."""
+    if walk is None:
+        return float(shares[~(book[setting] >= 0).any(1)].sum())
+    shaped = book[setting].reshape(ALPHABET, st.QUARTERS, -1)
+    return float(np.mean([shares[~(shaped[:, q] >= 0).any(1)].sum() for q in walk.path]))
+
+
+def valid_draw(
+    book: np.ndarray, plain: list[int], seed: int, walk: st.Walk | None = None
+) -> tuple[list[int], np.ndarray]:
     """
     Three settings apart (MIN_TABLE_DISTANCE) and a permutation, both at random, no paragraph losing more than
     LEFT_OUT_MAX of the letters of the text to its gaps.
@@ -232,11 +281,10 @@ def valid_draw(book: np.ndarray, plain: list[int], seed: int) -> tuple[list[int]
         trio = rng.sample(alive, 3)
         if min(table_distance(book, a, b) for a, b in itertools.combinations(trio, 2)) < MIN_TABLE_DISTANCE:
             continue
-        gaps = [np.flatnonzero(~(book[t] >= 0).any(1)) for t in trio]
         for _ in range(PERMUTATION_TRIES):
             permutation = permutations.permutation(ALPHABET)
-            inverse = np.argsort(permutation)
-            if all(shares[inverse[gap]].sum() <= LEFT_OUT_MAX for gap in gaps):
+            by_place = shares[np.argsort(permutation)]
+            if all(lost_share(book, t, by_place, walk) <= LEFT_OUT_MAX for t in trio):
                 return trio, permutation
     raise ValueError(f"no valid draw in {DRAW_TRIES} settings")
 
@@ -294,7 +342,7 @@ def round_trip(read: rd.Read, made: Plant, book: np.ndarray) -> dict:
     }
 
 
-def up_to_duplicates(key: np.ndarray, read: rd.Read, made: Plant, book: np.ndarray) -> dict:
+def up_to_duplicates(key: np.ndarray, read: rd.Read, made: Plant, book: np.ndarray | None = None) -> dict:
     """
     The plain letters given back by the key and the reading, word by word of the plant, in order (longest common
     subsequence, words of the plant cannot run across: they close on a whole piece). `exact`: the letter is the plain
@@ -304,20 +352,24 @@ def up_to_duplicates(key: np.ndarray, read: rd.Read, made: Plant, book: np.ndarr
     """
     inverse = np.argsort(made.permutation)
     fold = [latin17.fold(letter)[0] for letter in models.LATIN]
-    exact = same = total = 0
-    for section, truth, setting in zip(read.reading.sections, made.truth, made.settings):
-        label = collisions(book, setting)
-        writers = {int(c): {int(inverse[p]) for p in np.flatnonzero(label == c)} for c in np.unique(label)}
-        for word, true_places in zip(section, truth):
+    exact = same = total = letters_read = 0
+    for section, truth, allowed in zip(read.reading.sections, made.truth, made.allowed):
+        for word, true_places, may in zip(section, truth, allowed):
             total += len(true_places)
             if word is None:
                 continue
+            letters_read += len(true_places)
             got = [fold[int(key[x])] for x in word]
             true = [int(inverse[x]) for x in true_places]
-            allowed = [writers[int(label[x])] for x in true_places]
             exact += common_subsequence(got, [{t} for t in true])
-            same += common_subsequence(got, allowed)
-    return {"letters": total, "exact": exact / max(1, total), "up_to_duplicates": same / max(1, total)}
+            same += common_subsequence(got, list(may))
+    return {
+        "letters": total,
+        "exact": exact / max(1, total),
+        "up_to_duplicates": same / max(1, total),
+        "up_to_duplicates_of_read": same / max(1, letters_read),
+        "share_read": letters_read / max(1, total),
+    }
 
 
 def common_subsequence(got: list[int], allowed: list[set[int]]) -> int:
