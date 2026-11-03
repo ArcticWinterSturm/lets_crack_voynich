@@ -1,0 +1,36 @@
+short_programs_w1cut.json: 12029 programs, 2629 bases of the walks; walks to period 4: 1197
+rule | fixed quarter | any | bases | no setting, identity, same as another book
+before      |    326 |    191 |   107 | {'no setting': 11768, 'identity': 460, 'same': 4255}
+after       |    326 |    191 |   107 | {'no setting': 11768, 'identity': 460, 'same': 4255}
+beforex     |     67 |     90 |    45 | {'no setting': 15803, 'identity': 0, 'same': 1040}
+afterx      |     71 |     82 |    43 | {'no setting': 15985, 'identity': 0, 'same': 862}
+unit        |    311 |    190 |   106 | {'no setting': 11768, 'identity': 460, 'same': 4271}
+unitbefore  |    180 |    121 |    67 | {'no setting': 11768, 'identity': 460, 'same': 4471}
+unitafter   |    322 |    191 |   107 | {'no setting': 11768, 'identity': 460, 'same': 4259}
+wnext2      |    325 |    191 |   107 | {'no setting': 11768, 'identity': 460, 'same': 4256}
+wprev2      |    326 |    191 |   107 | {'no setting': 11768, 'identity': 460, 'same': 4255}
+waround3    |    327 |    191 |   107 | {'no setting': 11768, 'identity': 460, 'same': 4254}
+first1      |    326 |    191 |   107 | {'no setting': 11768, 'identity': 460, 'same': 4255}
+first2      |    327 |    191 |   107 | {'no setting': 11768, 'identity': 460, 'same': 4254}
+first3      |    328 |    191 |   107 | {'no setting': 11768, 'identity': 460, 'same': 4253}
+first4      |    327 |    191 |   107 | {'no setting': 11768, 'identity': 460, 'same': 4254}
+first5      |    319 |    191 |   107 | {'no setting': 11768, 'identity': 460, 'same': 4262}
+first6      |    296 |    188 |   104 | {'no setting': 11768, 'identity': 460, 'same': 4288}
+last1       |    324 |    191 |   107 | {'no setting': 11768, 'identity': 460, 'same': 4257}
+last2       |    328 |    191 |   107 | {'no setting': 11768, 'identity': 460, 'same': 4253}
+last3       |    328 |    191 |   107 | {'no setting': 11768, 'identity': 460, 'same': 4253}
+last4       |    327 |    191 |   107 | {'no setting': 11768, 'identity': 460, 'same': 4254}
+last5       |    319 |    191 |   107 | {'no setting': 11768, 'identity': 460, 'same': 4262}
+last6       |    296 |    188 |   104 | {'no setting': 11768, 'identity': 460, 'same': 4288}
+dropfirst1  |    141 |    118 |    64 | {'no setting': 14956, 'identity': 0, 'same': 1785}
+dropfirst2  |    116 |     99 |    54 | {'no setting': 15168, 'identity': 0, 'same': 1617}
+dropfirst3  |     91 |     97 |    52 | {'no setting': 15378, 'identity': 0, 'same': 1434}
+dropfirst4  |     35 |     73 |    34 | {'no setting': 16139, 'identity': 0, 'same': 753}
+dropfirst5  |     33 |     32 |    14 | {'no setting': 16348, 'identity': 0, 'same': 587}
+dropfirst6  |      3 |      6 |     6 | {'no setting': 16985, 'identity': 0, 'same': 6}
+droplast1   |    141 |    118 |    64 | {'no setting': 14956, 'identity': 0, 'same': 1785}
+droplast2   |    116 |     99 |    54 | {'no setting': 15168, 'identity': 0, 'same': 1617}
+droplast3   |     91 |     97 |    52 | {'no setting': 15378, 'identity': 0, 'same': 1434}
+droplast4   |     35 |     73 |    34 | {'no setting': 16139, 'identity': 0, 'same': 753}
+droplast5   |     33 |     32 |    14 | {'no setting': 16348, 'identity': 0, 'same': 587}
+droplast6   |      3 |      6 |     6 | {'no setting': 16985, 'identity': 0, 'same': 6}

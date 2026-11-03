@@ -1,0 +1,93 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+# before fixed quarter + any: cheap 10, live 7, full [38]
+# after fixed quarter + any: cheap 10, live 6, full [47]
+# beforex fixed quarter + any: cheap 10, live 2, full [17]
+# afterx fixed quarter + any: cheap 10, live 4, full [17]
+# unit fixed quarter + any: cheap 10, live 10, full [81]
+# unitbefore fixed quarter + any: cheap 10, live 4, full [54]
+# unitafter fixed quarter + any: cheap 10, live 9, full [47]
+# wnext2 fixed quarter + any: cheap 10, live 9, full [36]
+# wprev2 fixed quarter + any: cheap 10, live 9, full [65]
+# waround3 fixed quarter + any: cheap 10, live 10, full [39]
+# first1 fixed quarter + any: cheap 10, live 7, full [36]
+# first2 fixed quarter + any: cheap 10, live 8, full [24]
+# first3 fixed quarter + any: cheap 10, live 3, full [82]
+# first4 fixed quarter + any: cheap 10, live 3, full [28]
+# first5 fixed quarter + any: cheap 10, live 5, full [17]
+# first6 fixed quarter + any: cheap 10, live 3, full [91]
+# last1 fixed quarter + any: cheap 10, live 1, full [90]
+# last2 fixed quarter + any: cheap 10, live 8, full [76]
+# last3 fixed quarter + any: cheap 10, live 4, full [43]
+# last4 fixed quarter + any: cheap 10, live 5, full [48]
+# last5 fixed quarter + any: cheap 10, live 5, full [70]
+# last6 fixed quarter + any: cheap 10, live 5, full [27]
+# dropfirst1 fixed quarter + any: cheap 10, live 0, full []
+# dropfirst2 fixed quarter + any: cheap 10, live 0, full []
+# dropfirst3 fixed quarter + any: cheap 10, live 4, full [40]
+# dropfirst4 fixed quarter + any: cheap 10, live 1, full [39]
+# dropfirst5 fixed quarter + any: cheap 10, live 0, full []
+# dropfirst6 fixed quarter + any: cheap 9, live 0, full []
+# droplast1 fixed quarter + any: cheap 10, live 0, full []
+# droplast2 fixed quarter + any: cheap 10, live 0, full []
+# droplast3 fixed quarter + any: cheap 10, live 0, full []
+# droplast4 fixed quarter + any: cheap 10, live 0, full []
+# droplast5 fixed quarter + any: cheap 10, live 0, full []
+# droplast6 fixed quarter + any: cheap 9, live 0, full []
+# walks: free per paragraph: cheap 10, live 4, full [89]
+# walks: walk by letter: cheap 10, live 3, full [84]
+# walks: walk by word: cheap 10, live 2, full [92]
+# walks: walk by line: cheap 10, live 4, full [74]
+# walks: pattern by letter: cheap 10, live 2, full [59]
+# walks: pattern by word: cheap 10, live 4, full [112]
+# walks: pattern by line: cheap 10, live 2, full [68]
+# walks: pattern from word start, by letter: cheap 10, live 3, full [109]
+# walks: pattern from line start, by letter: cheap 10, live 7, full [70]
+# walks: pattern from line start, by word: cheap 10, live 3, full [73]
+# walks: driven: cheap 10, live 7, full [99]
+full record pooled over the families: fixed quarter + any 48 s, walks 84 s
+before fixed quarter + any                     programs      517 | cheap  0.63 s, passes 0.70 | full     48 s pooled, peak 134 MB |       4.9 core-hours
+after fixed quarter + any                      programs      517 | cheap  0.54 s, passes 0.60 | full     48 s pooled, peak 147 MB |       4.2 core-hours
+beforex fixed quarter + any                    programs      157 | cheap  0.38 s, passes 0.20 | full     48 s pooled, peak 153 MB |       0.4 core-hours
+afterx fixed quarter + any                     programs      153 | cheap  0.43 s, passes 0.40 | full     48 s pooled, peak 157 MB |       0.8 core-hours
+unit fixed quarter + any                       programs      501 | cheap  0.76 s, passes 1.00 | full     48 s pooled, peak 161 MB |       6.8 core-hours
+unitbefore fixed quarter + any                 programs      301 | cheap  0.60 s, passes 0.40 | full     48 s pooled, peak 167 MB |       1.7 core-hours
+unitafter fixed quarter + any                  programs      513 | cheap  0.56 s, passes 0.90 | full     48 s pooled, peak 170 MB |       6.2 core-hours
+wnext2 fixed quarter + any                     programs      516 | cheap  0.64 s, passes 0.90 | full     48 s pooled, peak 172 MB |       6.3 core-hours
+wprev2 fixed quarter + any                     programs      517 | cheap  0.67 s, passes 0.90 | full     48 s pooled, peak 174 MB |       6.3 core-hours
+waround3 fixed quarter + any                   programs      518 | cheap  0.83 s, passes 1.00 | full     48 s pooled, peak 179 MB |       7.0 core-hours
+first1 fixed quarter + any                     programs      517 | cheap  0.52 s, passes 0.70 | full     48 s pooled, peak 179 MB |       4.9 core-hours
+first2 fixed quarter + any                     programs      518 | cheap  0.68 s, passes 0.80 | full     48 s pooled, peak 181 MB |       5.6 core-hours
+first3 fixed quarter + any                     programs      519 | cheap  0.56 s, passes 0.30 | full     48 s pooled, peak 183 MB |       2.2 core-hours
+first4 fixed quarter + any                     programs      518 | cheap  0.40 s, passes 0.30 | full     48 s pooled, peak 183 MB |       2.1 core-hours
+first5 fixed quarter + any                     programs      510 | cheap  0.63 s, passes 0.50 | full     48 s pooled, peak 184 MB |       3.5 core-hours
+first6 fixed quarter + any                     programs      484 | cheap  0.54 s, passes 0.30 | full     48 s pooled, peak 187 MB |       2.0 core-hours
+last1 fixed quarter + any                      programs      515 | cheap  0.63 s, passes 0.10 | full     48 s pooled, peak 187 MB |       0.8 core-hours
+last2 fixed quarter + any                      programs      519 | cheap  0.68 s, passes 0.80 | full     48 s pooled, peak 189 MB |       5.6 core-hours
+last3 fixed quarter + any                      programs      519 | cheap  0.54 s, passes 0.40 | full     48 s pooled, peak 191 MB |       2.8 core-hours
+last4 fixed quarter + any                      programs      518 | cheap  0.62 s, passes 0.50 | full     48 s pooled, peak 193 MB |       3.5 core-hours
+last5 fixed quarter + any                      programs      510 | cheap  0.63 s, passes 0.50 | full     48 s pooled, peak 193 MB |       3.5 core-hours
+last6 fixed quarter + any                      programs      484 | cheap  0.50 s, passes 0.50 | full     48 s pooled, peak 193 MB |       3.3 core-hours
+dropfirst1 fixed quarter + any                 programs      259 | cheap  0.41 s, passes 0.00 | full     48 s pooled, peak 0 MB |       0.0 core-hours
+dropfirst2 fixed quarter + any                 programs      215 | cheap  0.36 s, passes 0.00 | full     48 s pooled, peak 0 MB |       0.0 core-hours
+dropfirst3 fixed quarter + any                 programs      188 | cheap  0.44 s, passes 0.40 | full     48 s pooled, peak 196 MB |       1.0 core-hours
+dropfirst4 fixed quarter + any                 programs      108 | cheap  0.51 s, passes 0.10 | full     48 s pooled, peak 196 MB |       0.2 core-hours
+dropfirst5 fixed quarter + any                 programs       65 | cheap  0.41 s, passes 0.00 | full     48 s pooled, peak 0 MB |       0.0 core-hours
+dropfirst6 fixed quarter + any                 programs        9 | cheap  0.26 s, passes 0.00 | full     48 s pooled, peak 0 MB |       0.0 core-hours
+droplast1 fixed quarter + any                  programs      259 | cheap  0.60 s, passes 0.00 | full     48 s pooled, peak 0 MB |       0.0 core-hours
+droplast2 fixed quarter + any                  programs      215 | cheap  0.66 s, passes 0.00 | full     48 s pooled, peak 0 MB |       0.0 core-hours
+droplast3 fixed quarter + any                  programs      188 | cheap  0.54 s, passes 0.00 | full     48 s pooled, peak 0 MB |       0.0 core-hours
+droplast4 fixed quarter + any                  programs      108 | cheap  0.52 s, passes 0.00 | full     48 s pooled, peak 0 MB |       0.0 core-hours
+droplast5 fixed quarter + any                  programs       65 | cheap  0.29 s, passes 0.00 | full     48 s pooled, peak 0 MB |       0.0 core-hours
+droplast6 fixed quarter + any                  programs        9 | cheap  0.26 s, passes 0.00 | full     48 s pooled, peak 0 MB |       0.0 core-hours
+walks: free per paragraph                      programs     2629 | cheap  1.12 s, passes 0.40 | full     84 s pooled, peak 200 MB |      25.5 core-hours
+walks: walk by letter                          programs     7887 | cheap  0.58 s, passes 0.30 | full     84 s pooled, peak 200 MB |      56.8 core-hours
+walks: walk by word                            programs     7887 | cheap  0.95 s, passes 0.20 | full     84 s pooled, peak 200 MB |      39.1 core-hours
+walks: walk by line                            programs     7887 | cheap  1.47 s, passes 0.40 | full     84 s pooled, peak 200 MB |      77.2 core-hours
+walks: pattern by letter                       programs   215578 | cheap  0.77 s, passes 0.20 | full     84 s pooled, peak 200 MB |    1058.0 core-hours
+walks: pattern by word                         programs   215578 | cheap  1.19 s, passes 0.40 | full     84 s pooled, peak 200 MB |    2094.8 core-hours
+walks: pattern by line                         programs   215578 | cheap  0.58 s, passes 0.20 | full     84 s pooled, peak 200 MB |    1046.6 core-hours
+walks: pattern from word start, by letter      programs   820248 | cheap  1.00 s, passes 0.30 | full     84 s pooled, peak 200 MB |    6001.2 core-hours
+walks: pattern from line start, by letter      programs   820248 | cheap  1.03 s, passes 0.70 | full     84 s pooled, peak 200 MB |   13708.2 core-hours
+walks: pattern from line start, by word        programs   820248 | cheap  0.96 s, passes 0.30 | full     84 s pooled, peak 200 MB |    5992.9 core-hours
+walks: driven                                  programs    13145 | cheap  1.26 s, passes 0.70 | full     84 s pooled, peak 208 MB |     220.5 core-hours
+everything above: 30407 core-hours
