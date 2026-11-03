@@ -1678,6 +1678,39 @@ remotefox = "Program z jeho omezeného prostoru (fáze A bez kroku, B krok, C za
 agent = "Úspěch = vítěz přečte ≥ 0,3 písmen a ≥ 2× náhoda (náhoda = čtení proti textu posunutému o 7 slov), ne pravý program první (controller 27. 10.); prostor hledání = pravý + všichni sousedé o osu + náhodný výběr fáze (A 120, B 60, C 60 programů), ne celá fáze; jednotka písmeno a bez 1|2|3|4 (počátek D2 by hledání znásobil 17×); písař přes box.control.scribe 4 % + F 0,1 (controller); text = latina, kterou latinský model neviděl (agent 27. 10.)."
 
 [[family]]
+id = "short_programs_w2cut"
+pattern = '^short_programs_w2cut_(opp|ip1|im1|ep1|em1)_\d{4}$'
+title = "short programs · e/i step · fixed cuts"
+description = "wave 2 of the short programs over f58r: the fixed cuts by the thread on one quarter (wave 1's w1cut) with the e / i step by paragraph: a paragraph's state, chosen at its start like its setting, writes the copied piece as it is or varied (opposite = the item across the centre, i+1 / i-1 = the run of i after a one longer / shorter); the variation in the job's name"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_ei.py run --kind cuts --variation <v> (scripts/short_programs_w2.json, ei_wave.py); jobs data/short_programs_w2cut_jobs.txt, names short_programs_w2cut_<opp|ip1|im1>_NNNN. Verdict short_programs_ei_floor.py. Its own registration, wave 1 untouched."
+remotefox = "„musíme najít něco co vygeneruje qokeedy i qokedy vedle sebe, protože v textu to definitivně je i za sebou“, „to není chyba … naopak nám to ukazuje něco o tom jak se kolo používá“ (3. 11. 2026); „souhlasím že bysme měli používat pevný řez, akorát nevím který“ (3. 11.)."
+agent = "Krok e/i jako poslední krok programu po opisu, stav po odstavci = nastavení dvakrát (opsané a variované), ei_step.ParaProgram (agentka 3. 11., 0f5b6bc9); vlna 2 jen opposite, i+1, i-1 a stav po odstavci, e+1 / e-1 a ostatní hodiny (písmeno, slovo, řádek, kvadrant) ne (controller 3. 11.); varianta, která knize nic nemění, se nevypisuje (1c02eaf6); P-A, mezera `letter`."
+
+[[family]]
+id = "short_programs_w2walk"
+pattern = '^short_programs_w2(step|drive)_(opp|ip1|im1|ep1|em1)_\d{4}$'
+title = "short programs · e/i step · walks"
+description = "wave 2 of the short programs over f58r: the quarter walks of wave 1 (+1 / -1 / +2 by letter, word or line, w2step; the driven ones, w2drive) over the bases of scripts/short_programs_w1.json, whole items, with the e / i step by paragraph (opposite, i+1, i-1); the variation in the job's name"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_ei.py run --kind walks|driven --variation <v>; jobs data/short_programs_w2step_jobs.txt, data/short_programs_w2drive_jobs.txt, names short_programs_w2step_<v>_NNNN, short_programs_w2drive_<v>_NNNN. Verdict short_programs_ei_floor.py."
+remotefox = "„musíme najít něco co vygeneruje qokeedy i qokedy vedle sebe, protože v textu to definitivně je i za sebou“ (3. 11. 2026); „stav = posouváš se po kvadrantech“ (3. 11.)."
+agent = "Krok e/i po odstavci nad cestami vlny 1 bez `para` (controller 3. 11.: pevný kvadrant, cesty +1/−1/+2, řízené, pevné řezy); ostatní jako short_programs_w2cut."
+
+[[family]]
+id = "short_programs_w2"
+pattern = '^short_programs_w2fix_(opp|ip1|im1|ep1|em1)_\d{4}$'
+title = "short programs · e/i step · one quarter"
+description = "wave 2 of the short programs over f58r: the programs of wave 1 on one quarter, whole items (scripts/short_programs_w1.json, choices 1), with the e / i step by paragraph (opposite, i+1, i-1); the variation in the job's name"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_ei.py run --kind fixed --variation <v>; jobs data/short_programs_w2fix_jobs.txt, names short_programs_w2fix_<v>_NNNN. Verdict short_programs_ei_floor.py; practical test practical.py --wave 2 (data/results/2026-11-03_ei_wave2/)."
+remotefox = "„musíme najít něco co vygeneruje qokeedy i qokedy vedle sebe, protože v textu to definitivně je i za sebou“ (3. 11. 2026); FAKTA I224: opis kusů počet `i` po stránkách nevyrobí."
+agent = "Jako short_programs_w2cut."
+
+[[family]]
 id = "short_programs_w1cutpara"
 pattern = '^short_programs_w1cutpara_[a-z0-9]+_\d{4}$'
 title = "short programs · para · fixed cuts"

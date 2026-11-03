@@ -1,0 +1,5 @@
+short_programs_ei: run --kind fixed --variation opposite --part 0 --parts 2 --job short_programs_w2fix_opp_0000
+short_programs_ei: run --kind fixed --variation opposite --part 1 --parts 2 --job short_programs_w2fix_opp_0001
+short_programs_ei: run --kind fixed --variation i+1 --part 0 --parts 2 --job short_programs_w2fix_ip1_0000
+short_programs_ei: run --kind fixed --variation i+1 --part 1 --parts 2 --job short_programs_w2fix_ip1_0001
+short_programs_ei: run --kind fixed --variation i-1 --part 0 --parts 1 --job short_programs_w2fix_im1_0000

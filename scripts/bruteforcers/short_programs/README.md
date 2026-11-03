@@ -20,6 +20,10 @@ RemoteFox 2. 11. 2026: „zkusit prostě programy délky 1-3 co nejsou úplně r
 | `reserve.py` | rezerva pravdy proti falešnému klíči podle čtení (celé položky, pevný řez, řezy přes niť, volné řezy); falešné programy celého prostoru na vzorku |
 | `wave_cost.py` | cena vlny po rodinách (vzorek, jedno jádro x86) |
 | `cut_families.py` | pevné řezy jako rodiny: kontrolní čísla f58r, řezy řízené stavem, seznam `short_programs_w1cut.json`, cena, praktický test; sousední slova lišící se jen e/i |
+| `ei_step.py` | krok e/i: varianty `e±1`, `i±1`, `opposite` opsaného kusu podle stavu (hodiny odstavec, písmeno, slovo, řádek, kvadrant); `ParaProgram` = stav po odstavci jako nastavení dvakrát (opsané, variované), jméno `<program>~<varianta>@para` |
+| `ei_wave.py` | programy vlny 2: každý program pevného kvadrantu, pevných řezů podle niti a každá báze cest vlny 1 pod každou variantou, která knize opravdu něco mění (`ei_step.varies`) |
+| `short_programs_ei.py` | vstupní bod vlny 2 s vlastní registrací (`short_programs.py` a registrace vlny 1 beze změny): `list` (→ `scripts/short_programs_w2.json`, všech 5 variant), `run --kind fixed\|cuts\|walks\|driven --variation …`, `jobs` (jména `w2fix_`, `w2cut_`, `w2step_`, `w2drive_` + `opp`/`ip1`/`im1`, prokládaně `--part k --parts N`; výchozí varianty `opposite`, `i+1`, `i-1`) |
+| `short_programs_ei_floor.py` | výstup vlny 2 na koukání, jako `short_programs_floor.py` (z něj bere tabulky, z, latinku, shozené, `q-`): rodina = rodina vlny 1 + varianta, u odstavců stav (opsaný / variovaný), checkpoint jiné registrace odmítne |
 
 ## Co měření změnilo proti návrhu
 
