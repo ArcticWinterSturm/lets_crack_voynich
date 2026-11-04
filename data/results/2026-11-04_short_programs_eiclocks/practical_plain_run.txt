@@ -1,0 +1,133 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_eiclock_practical
+registered 2026-11-04T03:00:55Z before any measurement; rule sha256 90a2e127a0a095bd28196409d1cd08baa96e92b43a6b19eeab5bd0cae5cbd6a8
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.short_programs.practical.measure_label",
+ "measure sha256": "86b3e39e95e5e4a52667c8121f7862037799adc0456bc11e88c65136d306bc91",
+ "name": "short_programs_eiclock_practical",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "plants_not_readable <= 0",
+  "power": null,
+  "prediction": "With a clock: the true program first on `after` or a program of its very book, readable, where the program given reads the\n  text (ceiling); on `before` the varied words are not read, so the text is not readable or only on a favourable draw.\nWithout a step: the same first readable place on `after` as on `before`, or a program with a clock reading the same text\n  above it (its copy's book is a part of its own).",
+  "show": []
+ },
+ "script": "ei_clock_practical.py",
+ "script sha256": "9c980ffff5c4c3fcd9ef954a28a72c38a736967fe9d214750d625799fcf96352",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  With a clock: the true program first on `after` or a program of its very book, readable, where the program given reads the
+    text (ceiling); on `before` the varied words are not read, so the text is not readable or only on a favourable draw.
+  Without a step: the same first readable place on `after` as on `before`, or a program with a clock reading the same text
+    above it (its copy's book is a part of its own).
+changes of the tool after an earlier look (known before this run):
+  none
+READABLE: up to duplicates >= 0.85 and exactly >= 0.7 of the letters written, words in order.
+Fixed before the first run from readings of old plants set beside the truth, in Latin (first words of paragraph 1):
+  1.00 / 0.93  truth to etple salii depecet popte cod alic ad e hocl   read  to etmpe salii demecet polte cod alic ad e hocl    readable
+  1.00 / 0.78  truth ine coici ecees isticne csecu ricu eomn ie c uo   read  ise coici ecees inticse csecu ricu eoms ie c uo     readable
+  0.92 / 0.76  truth u p p icia nsu a e ri a un e u na u e u a p a     read  u m d icia nsu m e ri d un d u nd u m u m a m       the edge
+  0.74 / 0.63  truth umd c run ttran s rn doi n m ultoc i am mai s     read  usu n dan teden c un dui n s artac i es sti c       not readable
+  0.69 / 0.48  truth i u ng it d i c e n hc i e nc i c u t u o r d     read  c u ni ci c i t e n fa d e nt i t u i u m a t       not readable
+(chance, a random key on the true settings: 0.17 to 0.33 up to duplicates).
+
+plants: 6; spaces: fixed, walks, cuts (before), clocks fixed, clocks walks (after)
+plain fixed fav      1 q1+next2+thread4+item                                      left 0.170 copy reads [1.0, 1.0, 1.0] | true key 1.000/0.927 program given 1.000/0.927 | before: first readable 1, true at 1 | all: first readable 1, true at 1 | 2258 s
+    truth to etple salii depecet popte cod alic ad e hocl io o loci sd
+    read  to etmpe salii demecet polte cod alic ad e hocl io o poci sd
+      all #1 q2+thread4+item                                            V   -4460.0 back 1.000/0.927 words 1.00
+      all #2 q2+thread4+unit                                            V   -4460.0 back 1.000/0.927 words 1.00
+      all #3 q2+thread4+unitbefore                                      V   -4460.0 back 1.000/0.927 words 1.00
+      all #4 q2+thread4+unitafter                                       V   -4460.0 back 1.000/0.927 words 1.00
+      before #1 q2+thread4+item                                            V   -4460.0 back 1.000/0.927 words 1.00
+      before #2 q2+thread4+unit                                            V   -4460.0 back 1.000/0.927 words 1.00
+      before #3 q2+thread4+unitbefore                                      V   -4460.0 back 1.000/0.927 words 1.00
+      before #4 q2+thread4+unitafter                                       V   -4460.0 back 1.000/0.927 words 1.00
+      clocks fixed: asked {'coverage': 9359, 'screen': 384, 'flat': 20, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 71.6, 'screen': 4.0, 'flat': 18.7, 'quick': 344.4, 'full': 186.1}; true program: coverage out/9359, screen out/384, flat out/20
+      clocks walks: asked {'coverage': 1280, 'screen': 3872, 'flat': 20, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 15.8, 'screen': 69.2, 'flat': 44.4, 'quick': 168.9, 'full': 118.9}; true program: coverage out/1280, screen out/3872, flat out/20
+plain fixed val     11 q1+next2+thread4+item                                      left 0.195 copy reads [1.0, 1.0, 1.0] | true key 1.000/0.735 program given 0.918/0.653 | before: first readable None, true at 2 | all: first readable None, true at 2 | 2032 s
+    truth es o in es s ec u n u rc o p es i
+    read  em f in em p en i n t ic o d es i
+      all #1 q2+thread4+bench2+item                                     V   -2563.3 back 0.891/0.630 words 1.00
+      all #2 q2+thread4+item                                            V   -2609.9 back 0.479/0.326 words 1.00
+      all #3 gallowsplace.driven+thread4+bench2+item                    V   -2657.0 back 0.278/0.181 words 1.00
+      all #4 gallowsplace.driven+thread4+item                           V   -2662.9 back 0.272/0.181 words 1.00
+      before #1 q2+thread4+bench2+item                                     V   -2563.3 back 0.891/0.630 words 1.00
+      before #2 q2+thread4+item                                            V   -2609.9 back 0.479/0.326 words 1.00
+      before #3 gallowsplace.driven+thread4+bench2+item                    V   -2657.0 back 0.278/0.181 words 1.00
+      before #4 gallowsplace.driven+thread4+item                           V   -2662.9 back 0.272/0.181 words 1.00
+      clocks fixed: asked {'coverage': 9359, 'screen': 384, 'flat': 20, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 55.9, 'screen': 4.9, 'flat': 14.3, 'quick': 288.8, 'full': 149.9}; true program: coverage out/9359, screen out/384, flat out/20
+      clocks walks: asked {'coverage': 1280, 'screen': 3872, 'flat': 20, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 12.8, 'screen': 68.9, 'flat': 44.0, 'quick': 195.1, 'full': 120.5}; true program: coverage out/1280, screen out/3872, flat out/20
+plain fixed fav      1 q1+opposite+find4+thread1+item                             left 0.107 copy reads [1.0, 1.0, 1.0] | true key 1.000/1.000 program given 0.967/0.967 | before: first readable 1, true at 3 | all: first readable 1, true at 3 | 1198 s
+    truth t o r etp ur es ai ie p ec er u nt p
+    read  t o r etp ur es ai ie p ed er u nt p
+      all #1 q3+find4+thread1+item                                      V   -1799.9 back 0.965/0.965 words 1.00
+      all #2 q3+find4+thread1+bench2+item                               V   -1799.9 back 0.965/0.965 words 1.00
+      all #3 q1+opposite+find4+thread1+item                             V   -1803.7 back 0.967/0.967 words 1.00
+      all #4 q3+find4+thread1+item~e+1@letter:001                       V   -1821.9 back 0.959/0.959 words 1.00
+      before #1 q3+find4+thread1+item                                      V   -1799.9 back 0.965/0.965 words 1.00
+      before #2 q3+find4+thread1+bench2+item                               V   -1799.9 back 0.965/0.965 words 1.00
+      before #3 q1+opposite+find4+thread1+item                             V   -1803.7 back 0.967/0.967 words 1.00
+      before #4 q1+find4+opposite+thread1+item                             V   -1927.0 back 0.508/0.508 words 1.00
+      clocks fixed: asked {'coverage': 9359, 'screen': 384, 'flat': 20, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 76.9, 'screen': 4.0, 'flat': 11.6, 'quick': 122.5, 'full': 79.5}; true program: coverage 3/9359, screen out/384, flat out/20
+      clocks walks: asked {'coverage': 1280, 'screen': 3872, 'flat': 20, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 15.3, 'screen': 65.6, 'flat': 39.0, 'quick': 112.7, 'full': 67.9}; true program: coverage 4/1280, screen out/3872, flat out/20
+plain fixed val     11 q1+opposite+find4+thread1+item                             left 0.168 copy reads [1.0, 1.0, 1.0] | true key 1.000/0.933 program given 0.998/0.931 | before: first readable 1, true at 1 | all: first readable 1, true at 1 | 1309 s
+    truth es h mi nes s ec u n u rc m p l es
+    read  es h mi nes s ec u i u rc m p l es
+      all #1 q1+opposite+find4+thread1+item                             V   -1671.2 back 0.998/0.931 words 1.00
+      all #2 q1+opposite+find4+thread1+item~e+1@letter:0001             V   -1689.6 back 0.998/0.931 words 1.00
+      all #3 q1+opposite+find4+thread1+item~e-1@letter:0001             V   -1689.6 back 0.998/0.931 words 1.00
+      all #4 q1+opposite+find4+thread1+item~i-1@letter:0001             V   -1689.6 back 0.998/0.931 words 1.00
+      before #1 q1+opposite+find4+thread1+item                             V   -1671.2 back 0.998/0.931 words 1.00
+      before #2 q3+find4+thread1+bench2+item                               V   -2324.3 back 0.820/0.737 words 0.94
+      before #3 q3+find4+thread1+item                                      V   -2472.4 back 0.127/0.094 words 0.94
+      before #4 gallowsplace.driven+opposite+find4+thread1+item            V   -3045.8 back 0.720/0.643 words 0.87
+      clocks fixed: asked {'coverage': 9359, 'screen': 384, 'flat': 20, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 73.3, 'screen': 3.8, 'flat': 11.8, 'quick': 117.3, 'full': 87.0}; true program: coverage 1/9359, screen out/384, flat out/20
+      clocks walks: asked {'coverage': 1280, 'screen': 3872, 'flat': 20, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 20.1, 'screen': 97.8, 'flat': 54.9, 'quick': 152.7, 'full': 96.2}; true program: coverage 5/1280, screen out/3872, flat out/20
+plain walk val      11 next.letter+opposite+find4+thread1+item                    left 0.161 copy reads [1.0, 1.0, 1.0] | true key 1.000/0.973 program given 1.000/0.973 | before: first readable 1, true at 1 | all: first readable 1, true at 1 | 1915 s
+    truth esh om n essec un t u c o m p l esi o
+    read  esh om n essec un t u c o m p l esi o
+      all #1 next.letter+opposite+find4+thread1+item                    V   -2056.7 back 1.000/0.973 words 1.00
+      all #2 next.letter+opposite+find4+thread1+item~e+1@letter:0001    V   -2056.7 back 1.000/0.973 words 1.00
+      all #3 next.letter+opposite+find4+thread1+item~e+1@letter:001     V   -2164.4 back 0.975/0.948 words 0.99
+      all #4 next.letter+opposite+find4+thread1+item~e+1@letter:0010    V   -2164.4 back 0.975/0.948 words 0.99
+      before #1 next.letter+opposite+find4+thread1+item                    V   -2056.7 back 1.000/0.973 words 1.00
+      before #2 next.letter+find4+thread1+item                             V   -2277.6 back 0.965/0.937 words 0.98
+      before #3 next.letter+find4+thread1+bench2+item                      V   -2277.6 back 0.965/0.937 words 0.98
+      before #4 gallows.driven+opposite+find4+thread1+item                 V   -4248.0 back 0.649/0.629 words 0.76
+      clocks fixed: asked {'coverage': 9359, 'screen': 384, 'flat': 20, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 121.5, 'screen': 5.7, 'flat': 16.0, 'quick': 175.8, 'full': 116.5}; true program: coverage 34/9359, screen out/384, flat out/20
+      clocks walks: asked {'coverage': 1280, 'screen': 3872, 'flat': 20, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 22.3, 'screen': 101.0, 'flat': 71.3, 'quick': 220.1, 'full': 139.3}; true program: coverage 1/1280, screen out/3872, flat out/20
+plain cut fav        1 q1+opposite+find4+thread1+unit                             left 0.159 copy reads [1.0, 1.0, 1.0] | true key 1.000/0.980 program given 0.976/0.961 | before: first readable 1, true at 1 | all: first readable 1, true at 1 | 2609 s
+    truth to etlue sali ideece untot ecuo dali cu a deoc li b ouo lo
+    read  to etlue sali ideece untot ecuo dali cu a deoc li o buo lo
+      all #1 q1+opposite+find4+thread1+unit                             V   -4193.1 back 0.976/0.961 words 1.00
+      all #2 q1+opposite+find4+thread1+unit~i-1@letter:0001             V   -4270.8 back 0.963/0.947 words 0.99
+      all #3 q1+opposite+find4+thread1+unit~i-1@letter:0010             V   -4318.8 back 0.963/0.947 words 0.99
+      all #4 q1+opposite+find4+thread1+unit~i-1@letter:001              V   -4343.2 back 0.958/0.942 words 0.98
+      before #1 q1+opposite+find4+thread1+unit                             V   -4193.1 back 0.976/0.961 words 1.00
+      before #2 q3+find4+thread1+unit                                      V   -5008.7 back 0.884/0.869 words 0.92
+      before #3 q3+find4+thread1+bench2+unit                               V   -5008.7 back 0.884/0.869 words 0.92
+      before #4 q1+opposite+find4+thread1+sign                             V   -6662.6 back 0.668/0.667 words 0.80
+      clocks fixed: asked {'coverage': 9359, 'screen': 384, 'flat': 20, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 109.2, 'screen': 6.6, 'flat': 16.7, 'quick': 319.6, 'full': 194.2}; true program: coverage 1/9359, screen out/384, flat out/20
+      clocks walks: asked {'coverage': 1280, 'screen': 3872, 'flat': 20, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 21.4, 'screen': 113.0, 'flat': 62.6, 'quick': 288.1, 'full': 169.4}; true program: coverage out/1280, screen out/3872, flat out/20
+
+summary, readable = practical.py's threshold; places on `before` (wave 1) and `all` (with the clocks):
+  plain cut fav        plants 1 | before: places [1] | after: places [1] | at 1 after 1/1 | program given readable 1/1, true key 1/1 | no draw 0
+  plain fixed fav      plants 2 | before: places [1, 1] | after: places [1, 1] | at 1 after 2/2 | program given readable 2/2, true key 2/2 | no draw 0
+  plain fixed val      plants 2 | before: places [None, 1] | after: places [None, 1] | at 1 after 1/2 | program given readable 1/2, true key 2/2 | no draw 0
+  plain walk val       plants 1 | before: places [1] | after: places [1] | at 1 after 1/1 | program given readable 1/1, true key 1/1 | no draw 0

@@ -1,0 +1,215 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_eiclock
+registered 2026-11-04T06:19:08Z before any measurement; rule sha256 a0e6853bf978529e44f191cb32f5aad79236d61323a4048b30ef532781bc1508
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.short_programs.scoring.score_program",
+ "measure sha256": "abab8413706d3a9aa7c4e00ba3a26ee87e4d64a1dbe57927870b32521c3c5b90",
+ "name": "short_programs_eiclock",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "Plants (ei_clock_practical.py, before this job goes to the pool): the true program with its clock readable at place 1 of the\n  screen over the families of wave 1 and wave 3; plants without a step read as before the clocks were added.\nf58r: as waves 1 and 2, gain_order grows with the letters read whatever the program. No program with z >= 3 on both\n  gains over its family is the expected answer; a candidate must then read a second page.",
+  "show": [
+   "gain_order",
+   "gain_words",
+   "gain_c_dealt",
+   "gain_c_atoms",
+   "z"
+  ]
+ },
+ "script": "short_programs_eiclock.py",
+ "script sha256": "748ed030b616b931e4ce5033f828c31547b1040222460f149c42cd8d0bbedf10",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants (ei_clock_practical.py, before this job goes to the pool): the true program with its clock readable at place 1 of the
+    screen over the families of wave 1 and wave 3; plants without a step read as before the clocks were added.
+  f58r: as waves 1 and 2, gain_order grows with the letters read whatever the program. No program with z >= 3 on both
+    gains over its family is the expected answer; a candidate must then read a second page.
+changes of the tool after an earlier look (known before this run):
+  none
+programs: 4 straightened, 0 read under 50 letters, 0 dropped by the cheap stage
+
+family quarter · i+1@word2: 2 programs; gain_order median +0.3, MAD 129.6, max +87.7; candidates 0 (strict rule: 0, strict settings chosen: 0); best by V q2+thread4+item~i+1@word:01 (-11935.8)
+
+family walk by line · opposite@quarter: 1 programs; gain_order median +192.4, MAD 0.0, max +192.4; candidates 0 (strict rule: 0, strict settings chosen: 0); best by V prev.line+find4+item~opposite@quarter:1000 (-12029.1)
+
+family walk by word · opposite@quarter: 1 programs; gain_order median +13.8, MAD 0.0, max +13.8; candidates 0 (strict rule: 0, strict settings chosen: 0); best by V opp.word+thread4+sign~opposite@quarter:0100 (-10941.0)
+
+rank program                                 z   gain V z words   gain w gC dealt gC atoms letters  read strict chosen merged language z  cand
+   1 opp.word+thread4+sign~opposite@quarter:0100    nan     13.8     nan   -153.3    0.128    0.344     359  0.27   True  False      1 - nan 
+   2 q2+thread4+item~i+1@word:01           nan     87.7     nan     61.1    0.088    0.323      97  0.13  False  False      1 - nan 
+   3 prev.line+find4+item~opposite@quarter:1000    nan    192.4     nan     49.7    0.306    0.832     107  0.12  False  False      1 - nan 
+   4 q1+thread4+item~i+1@word:01           nan    -87.1     nan   -246.9   -0.078    0.020      97  0.13   True  False      1 - nan 
+
+by the old order, gain_order:
+
+rank program                                 z   gain V z words   gain w gC dealt gC atoms letters  read strict chosen merged language z  cand
+   1 q1+thread4+item~i+1@word:01           nan    -87.1     nan   -246.9   -0.078    0.020      97  0.13   True  False      1 - nan 
+   2 q2+thread4+item~i+1@word:01           nan     87.7     nan     61.1    0.088    0.323      97  0.13  False  False      1 - nan 
+   3 opp.word+thread4+sign~opposite@quarter:0100    nan     13.8     nan   -153.3    0.128    0.344     359  0.27   True  False      1 - nan 
+   4 prev.line+find4+item~opposite@quarter:1000    nan    192.4     nan     49.7    0.306    0.832     107  0.12  False  False      1 - nan 
+
+by gain_words:
+
+rank program                                 z   gain V z words   gain w gC dealt gC atoms letters  read strict chosen merged language z  cand
+   1 q1+thread4+item~i+1@word:01           nan    -87.1     nan   -246.9   -0.078    0.020      97  0.13   True  False      1 - nan 
+   2 q2+thread4+item~i+1@word:01           nan     87.7     nan     61.1    0.088    0.323      97  0.13  False  False      1 - nan 
+   3 opp.word+thread4+sign~opposite@quarter:0100    nan     13.8     nan   -153.3    0.128    0.344     359  0.27   True  False      1 - nan 
+   4 prev.line+find4+item~opposite@quarter:1000    nan    192.4     nan     49.7    0.306    0.832     107  0.12  False  False      1 - nan 
+
+#1 opp.word+thread4+sign~opposite@quarter:0100: znak písmena na 2, kvadrant po cestě opp.word → niť rovnou na 4 → opiš znak pod nití; opposite by the quarter 1 to 4: as copied varied as copied as copied
+  paragraph 1: setting 13: cut 2 (12|34), beak v r4:1 on @170; r2:12
+  paragraph 2: setting 22: cut 2 (12|34), beak v r4:1 on v r2:21
+  paragraph 3: setting 22: cut 2 (12|34), beak v r4:1 on v r2:21
+  sign -> letter: o:e l:n d:a r:o v:u x:d k:r m:c f:t @169;v:m t:s s:p @170;:g @171;:q y:i e:b @172;:a
+    -   -      -       -         -        atin     -     qui   - oatqui      
+    kor cholfy shofchy otoralchy chofchol sh.o.l.y otaly d.a.l m d.sh.o.d.a.l
+    st  -    -       -    -   ncui    apat    -        -       -       
+    o.r keey olchear char tal y.t.a.l y.t.a.r olchokal ykechod dalaldam
+    -    -     -     tcuin     -     d -     atius      -    -     
+    ytam choty otchy o.t.a.l.y shoty s dshor sh.o.l.a.r aiin shalom
+    -     -      -     qui   -         -   -        tcus    suat    -   
+    shaly dalchy oteom d.a.l sholalaim qor dchairam o.t.a.r o.t.a.r char
+    at  ui  -    us  ata   ncuius      -    -       -      -    
+    a.r a.l char a.r a.r.y y.t.a.l.a.r cham torchey otaiin chary
+    substa      tcui    -       -     -       -     -        qui   -    -       
+    o.t.e.o.r.y o.t.a.l dalchor ykeey choltam saiin cholkeey d.a.l shom sholteol
+    -       -    -      t -    -         -      quits     -   -       
+    ytalody otey cheoly o tchy toleeshal oleeam d.a.l.o.r chy oteodchy
+    -       -         -    -        -     -         -    -    atata     -    
+    yteochy oteykaldy alam sholaiin cheey yteodaiin qoar aiin a.r.a.r.y sheey
+    -     - -    cui   at  -  -    -        suat    uion   
+    daiin e alam t.a.l a.r am shar chepchey o.t.a.r a.l.d.y
+    -         -       sud   dn  -        -       -       -        -      quits    
+    otalcheam qokaiin o.t.e s.y qopeeody qokalam chairal qoetaiin otalal d.a.l.o.r
+    stat    atus     at  -       -        qui   -      -      -       aus   
+    o.r.a.r sh.o.a.r a.r choldal otalchal d.a.l choldy okalys airaldy sh.a.r
+    apat    -      -       -     -     -      -    -      -  tin  
+    y.t.a.r sheear cheoldy ykeol cheal cheody chal chaiin ol o.l.y
+    -      -     -        -       -       -    -      tin   -    -    
+    sharam okair chekaiin ytchaly dalchal ykal okalal o.l.y chal daiir
+    -    -      -       on  -    
+    shal qopaim cholaly d.y shedy
+  words on q-: {'words': 28, 'read': 0, 'letters': [], 'longest_run_next_to_each_other': 2, 'same_letter_as_previous': 0.0}
+
+#2 q2+thread4+item~i+1@word:01: znak písmena na 2, kvadrant 2 → niť rovnou na 4 → opiš položku; i+1 by the word: as copied varied
+  paragraph 1: setting 1: cut 2 (12|34), beak v r4:1 on o r2:0
+  paragraph 2: setting 66: cut 2 (12|34), beak v r4:1 on y r2:65
+  paragraph 3: setting 66: cut 2 (12|34), beak v r4:1 on y r2:65
+  sign -> letter: o:n l:d d:b r:q v:f x:s k:u m:p f:o @169;v:t t:i s:e @170;:m @171;:a y:l e:c @172;:r
+    nes   -      -       -         -        -     -     -   - -      
+    k.o.r cholfy shofchy otoralchy chofchol sholy otaly dal m dshodal
+    es  -    -       -    -   -    ali    -        -       -       
+    o.r keey olchear char tal ytal y.t.ar olchokal ykechod dalaldam
+    -    -     -     -     -     m -     -      -    -     
+    ytam choty otchy otaly shoty s dshor sholar aiin shalom
+    -     -      -     -   -         -   -        -    eli    -   
+    shaly dalchy oteom dal sholalaim qor dchairam otar o.t.ar char
+    i  -  -    -  ta   -      -    -       -      -    
+    ar al char ar ar.y ytalar cham torchey otaiin chary
+    -      -    -       -     -       -     -        -   -    -       
+    oteory otal dalchor ykeey choltam saiin cholkeey dal shom sholteol
+    -       -    -      e -    -         -      -     -   -       
+    ytalody otey cheoly o tchy toleeshal oleeam dalor chy oteodchy
+    -       -         -    -        -     -         -    -    ita     -    
+    yteochy oteykaldy alam sholaiin cheey yteodaiin qoar aiin ar.ar.y sheey
+    -     - -    -   i  -  -    -        eli    -   
+    daiin e alam tal ar am shar chepchey o.t.ar aldy
+    -         -       -   ma  -        -       -       -        -      -    
+    otalcheam qokaiin ote s.y qopeeody qokalam chairal qoetaiin otalal dalor
+    est    -     t  -       -        -   -      -      -       -   
+    o.r.ar shoar ar choldal otalchal dal choldy okalys airaldy shar
+    ali    -      -       -     -     -      -    -      er  era  
+    y.t.ar sheear cheoldy ykeol cheal cheody chal chaiin o.l o.l.y
+    -      ent     -        -       -       -    -      era   -    -    
+    sharam o.k.air chekaiin ytchaly dalchal ykal okalal o.l.y chal daiir
+    -    -      -       -  -    
+    shal qopaim cholaly dy shedy
+  words on q-: {'words': 28, 'read': 0, 'letters': [], 'longest_run_next_to_each_other': 2, 'same_letter_as_previous': 0.0}
+
+#3 prev.line+find4+item~opposite@quarter:1000: znak písmena na 2, kvadrant po cestě prev.line → najdi znak na 4 → opiš položku; opposite by the quarter 1 to 4: varied as copied as copied as copied
+  paragraph 1: setting 22: cut 2 (12|34), beak v r4:1 on v r2:21
+  paragraph 2: setting 22: cut 2 (12|34), beak v r4:1 on v r2:21
+  paragraph 3: setting 23: cut 2 (12|34), beak v r4:1 on x r2:22
+  sign -> letter: o:e l:r d:l r:s v:g x:g k:a m:a f:f @169;v:m t:n s:u @170;:f @171;:f y:i e:t @172;:o
+    -   -      -       -         -        -     -     -   a -      
+    kor cholfy shofchy otoralchy chofchol sholy otaly dal m dshodal
+    es  tati    -       -    -   -    -    -        -       -       
+    o.r e.k.e.y olchear char tal ytal ytar olchokal ykechod dalaldam
+    -    -     -     -     -     u -     -      -    -     
+    ytam choty otchy otaly shoty s dshor sholar aiin shalom
+    -     -      -     -   -         -   -        ens    ens    -   
+    shaly dalchy oteom dal sholalaim qor dchairam o.t.ar o.t.ar char
+    s  -  -    s  si   -      -    -       -      -    
+    ar al char ar ar.y ytalar cham torchey otaiin chary
+    entesi      -    -       iatti     -       -     -        -   -    -       
+    o.t.e.o.r.y otal dalchor y.k.e.e.y choltam saiin cholkeey dal shom sholteol
+    -       -    -      e -    -         -      -     -   -       
+    ytalody otey cheoly o tchy toleeshal oleeam dalor chy oteodchy
+    -       -         -    -        -     -         -    -    ssi     -    
+    yteochy oteykaldy alam sholaiin cheey yteodaiin qoar aiin ar.ar.y sheey
+    -     - -    -   -  -  -    -        -    -   
+    daiin e alam tal ar am shar chepchey otar aldy
+    -         -       ent   ui  -        -       -       -        -      -    
+    otalcheam qokaiin o.t.e s.y qopeeody qokalam chairal qoetaiin otalal dalor
+    -    -     i  -       -        -   -      -      -       -   
+    orar shoar ar choldal otalchal dal choldy okalys airaldy shar
+    ins    -      -       -     -     -      -    -      er  eri  
+    y.t.ar sheear cheoldy ykeol cheal cheody chal chaiin o.l o.l.y
+    -      -     -        -       -       -    -      eri   -    -    
+    sharam okair chekaiin ytchaly dalchal ykal okalal o.l.y chal daiir
+    -    -      -       -  -    
+    shal qopaim cholaly dy shedy
+  words on q-: {'words': 28, 'read': 0, 'letters': [], 'longest_run_next_to_each_other': 2, 'same_letter_as_previous': 0.0}
+
+#4 q1+thread4+item~i+1@word:01: znak písmena na 2, kvadrant 1 → niť rovnou na 4 → opiš položku; i+1 by the word: as copied varied
+  paragraph 1: setting 51: cut 2 (12|34), beak v r4:1 on @172; r2:50
+  paragraph 2: setting 159: cut 2 (12|34), beak vo r3:20 on x r2:22
+  paragraph 3: setting 159: cut 2 (12|34), beak vo r3:20 on x r2:22
+  sign -> letter: o:g l:r d:m r:c v:e x:b k:l m:s f:m @169;v:i t:o s:a @170;:d @171;:n y:t e:p @172;:u
+    ral   -      -       -         -        -     -     -   - -      
+    k.o.r cholfy shofchy otoralchy chofchol sholy otaly dal m dshodal
+    al  -    -       -    -   -    nti    -        -       -       
+    o.r keey olchear char tal ytal y.t.ar olchokal ykechod dalaldam
+    -    -     -     -     -     d -     -      -    -     
+    ytam choty otchy otaly shoty s dshor sholar aiin shalom
+    -     -      -     -   -         -   -        -    ati    -   
+    shaly dalchy oteom dal sholalaim qor dchairam otar o.t.ar char
+    i  -  -    -  in   -      -    -       -      -    
+    ar al char ar ar.y ytalar cham torchey otaiin chary
+    -      -    -       -     -       -     -        -   -    -       
+    oteory otal dalchor ykeey choltam saiin cholkeey dal shom sholteol
+    -       -    -      a -    -         -      -     -   -       
+    ytalody otey cheoly o tchy toleeshal oleeam dalor chy oteodchy
+    -       -         -    -        -     -         -    -    iin     -    
+    yteochy oteykaldy alam sholaiin cheey yteodaiin qoar aiin ar.ar.y sheey
+    -     - -    -   i  -  -    -        ati    -   
+    daiin e alam tal ar am shar chepchey o.t.ar aldy
+    -         -       -   dn  -        -       -       -        -      -    
+    otalcheam qokaiin ote s.y qopeeody qokalam chairal qoetaiin otalal dalor
+    ali    -     i  -       -        -   -      -      -       -   
+    o.r.ar shoar ar choldal otalchal dal choldy okalys airaldy shar
+    nti    -      -       -     -     -      -    -      ag  agn  
+    y.t.ar sheear cheoldy ykeol cheal cheody chal chaiin o.l o.l.y
+    -      ari     -        -       -       -    -      agn   -    -    
+    sharam o.k.air chekaiin ytchaly dalchal ykal okalal o.l.y chal daiir
+    -    -      -       -  -    
+    shal qopaim cholaly dy shedy
+  words on q-: {'words': 28, 'read': 0, 'letters': [], 'longest_run_next_to_each_other': 2, 'same_letter_as_previous': 0.0}
+verdict: weak (no program of these 4 has z >= 3.0 with a gain over both nulls; the gate has power only on a favourable draw and none on input any, so this is no no)

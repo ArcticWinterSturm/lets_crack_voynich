@@ -1,0 +1,14 @@
+
+summary, readable = practical.py's threshold; places on `before` (wave 1) and `all` (with the clocks):
+  letter fixed fav     plants 1 | before: places [None] | after: places [None] | at 1 after 0/1 | program given readable 0/1, true key 1/1 | no draw 0
+  letter fixed val     plants 1 | before: places [None] | after: places [1] | at 1 after 1/1 | program given readable 1/1, true key 1/1 | no draw 0
+  line fixed val       plants 1 | before: places [None] | after: places [1] | at 1 after 1/1 | program given readable 1/1, true key 1/1 | no draw 0
+  plain cut fav        plants 1 | before: places [1] | after: places [1] | at 1 after 1/1 | program given readable 1/1, true key 1/1 | no draw 0
+  plain fixed fav      plants 2 | before: places [1, 1] | after: places [1, 1] | at 1 after 2/2 | program given readable 2/2, true key 2/2 | no draw 0
+  plain fixed val      plants 2 | before: places [None, 1] | after: places [None, 1] | at 1 after 1/2 | program given readable 1/2, true key 2/2 | no draw 0
+  plain walk val       plants 1 | before: places [1] | after: places [1] | at 1 after 1/1 | program given readable 1/1, true key 1/1 | no draw 0
+  quarter driven val   plants 1 | before: places [None] | after: places [1] | at 1 after 1/1 | program given readable 1/1, true key 1/1 | no draw 0
+  quarter walk val     plants 2 | before: places [None, None] | after: places [1, 1] | at 1 after 2/2 | program given readable 2/2, true key 2/2 | no draw 0
+  register walk val    plants 2 | before: places [None, None] | after: places [1, 1] | at 1 after 2/2 | program given readable 2/2, true key 2/2 | no draw 0
+  word cut fav         plants 1 | before: places [None] | after: places [1] | at 1 after 1/1 | program given readable 1/1, true key 1/1 | no draw 0
+  word fixed fav       plants 3 | before: places [None, None, 1] | after: places [1, 1, 1] | at 1 after 3/3 | program given readable 3/3, true key 3/3 | no draw 0
