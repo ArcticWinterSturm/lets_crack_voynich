@@ -115,4 +115,16 @@ Nula: znaky sloupce rozdané mezi 32 řádků textu (prázdné řádky `o` zůst
 - **Samostatná vlna celých 1 563 programů** (~25 až 30 jádro-hodin) by podle vzorku dala totéž, co vzorek: programy, které f66r nečtou. Nedoporučuji ji, dokud není program, který f66r čte aspoň z poloviny.
 - **Řádky s malým čtením vyloučit nebo vážit:** nastavení řádku započítat, jen když řádek čte aspoň 3 slova, a remízy (víc nastavení se stejnou hodnotou) brát jako „neurčeno“. Jinak míra chytá remízy, jako v kandidátovi výš.
 
+## 6. H2 na dvou natočeních (4. 11. pozdě večer)
+
+Dvě natočení jsou v `main` (`two_turns.py`, I276). Varianta `1|2|34q`: pár 1 = prstenec 1 proti řadě jen 0 nebo ± čtvrtina, pár 2 = vnitřní disk, 204 zobáčků.
+
+**Test** (`~/.cache/kolo_pouziti_save/h2_quarter.py`, lokálně, bez kontroly):
+- **Programy:** 634 programů do dvou kroků přes jiný prstenec, jejichž kniha závisí na páru 1 (`two_turns.angles_of` = `pair 1` nebo `two`).
+- **Míra:** u každého řádku f66r pokrytí (kolik slov jde napsat) při páru 1 = 0 minus nejlepší při čtvrtině, vždy s nejlepším párem 2. Statistika: průměr přes řádky bloků `saly` a `saiin` (12, 13, 25, 26) minus průměr přes ostatní řádky.
+- **Nula:** náhodné čtveřice řádků (5 000).
+- **Předpověď před během:** pod H2 víc než 5 % programů s p ≤ 0,05.
+
+**Vyšlo:** p ≤ 0,05 u 28 z 634 (4,4 %), p ≤ 0,01 u žádného. Ani nejlepší programy nedávají řádkům `saly`/`saiin` nulu konzistentně (`[-0,11; 0; -0,11; 0]`); přebytek nesou ostatní řádky, které mají raději čtvrtinu. **Slabé:** pokrytí je hrubá míra a programy f66r nečtou (medián 18 % slov, oddíl 5). Na čtení zpět s klíčem pod `1|2|34q` čeká deploy prefixu `short_programs_tworot:` (controller, po vlně e/i).
+
 Skripty: `addr.py`, `linequad.py`, `drift.py`, `zeroalign.py`, `vmcol2.py`, `salydemo.py`, `colops.py` (módy `plant`, `controls`, `batch`, `page`; na poolu jako `try_colops.py`) v `/tmp/kolo_pouziti.oqFD/`; výstupy `try` v `data/try/try_try-colops_20261104T19400*` (dočasné, tmpfs); výpisy tamtéž. Kdyby se z něčeho mělo stát měření, patří do `scripts/analysis/f66r/` s registrací a kontrolou.

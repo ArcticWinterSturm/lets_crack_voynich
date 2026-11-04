@@ -1,0 +1,202 @@
+exit code 0 on x86
+box.sources: scripts/box/sources/data/papir_prepis.json 1fe8abc64aaf (remotefox-paper; exact copy of papir_prepis.txt, which is not on this machine; 11 Oct 2026, read into the notation of remotefox/cteni) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: f66r_colops
+registered 2026-11-04T20:37:41Z before any measurement; rule sha256 495663b29a571c95a7d1a72c25630d054b9c28c0f7d7e60616a505ea0f0b1166
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.measure",
+ "measure sha256": "616cbb6935753076a23711c222b4f0896ee064e1fa611cfbdfd926a0bee99467",
+ "name": "f66r_colops",
+ "plant": null,
+ "rule": {
+  "changes": "the first control drew a family of settings whose disc the program does not use (the true table equal under\n71 settings); plants now only in families where the tables differ (DISTINCT_TABLES)",
+  "checks": [
+   {
+    "candidates": [
+     "plant"
+    ],
+    "condition": "p <= 0.05",
+    "name": "plant",
+    "summary": "at least 0.9"
+   },
+   {
+    "candidates": [
+     "negative plant"
+    ],
+    "condition": "p <= 0.05",
+    "name": "negative",
+    "summary": "at most 0.1"
+   }
+  ],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "plants driven by the column: rel+o far over the null (p < 0.01), most settings read back with a fixed cut;\nnegative plants: p about uniform; f66r: about 5 % of the programs at p <= 0.05, the programs do not read the\npage, so weak",
+  "show": [
+   "rel+o",
+   "null mean",
+   "p",
+   "rel",
+   "o",
+   "abs",
+   "right"
+  ]
+ },
+ "script": "try_colops_20261104T203712_9d4e23.py",
+ "script sha256": "2d24eea66cdc340ce1eeccc9aa0fa9f8197bf6e13d382d05fb769e3b7ea850c1",
+ "seed": 1104,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ },
+ "streams": "row"
+}
+END REGISTRATION
+prediction (written before the run):
+  plants driven by the column: rel+o far over the null (p < 0.01), most settings read back with a fixed cut;
+  negative plants: p about uniform; f66r: about 5 % of the programs at p <= 0.05, the programs do not read the
+  page, so weak
+changes of the tool after an earlier look (known before this run):
+  the first control drew a family of settings whose disc the program does not use (the true table equal under
+  71 settings); plants now only in families where the tables differ (DISTINCT_TABLES)
+R q1+below+item V=-9615 words=0.08 rel+o=0 null=0.05 p=1.0000 abs=1 settings=[-1, -1, -1, -1, -1, -1, -1, 135, -1, -1, -1, 13, 21, -1, 121, -1, 17, -1, 135, 120, -1, 29, 178, -1, 13, 178, 13, -1, 11, 2, 13, 98] t=25
+R q1+below+unit V=-6863 words=0.58 rel+o=3 null=1.34 p=0.2889 abs=0 settings=[8, 0, 0, 34, 171, 0, 0, 0, 0, 32, 34, 148, 0, 98, 0, 34, 148, 171, 179, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] t=59
+R q2+thread3+unitbefore V=-8706 words=0.21 rel+o=2 null=0.58 p=0.1074 abs=4 settings=[78, 7, 65, 134, 7, 163, 92, 78, 188, 78, 2, 62, 12, 2, 78, 189, 38, 78, 20, 6, 78, 78, 78, 78, 78, 76, 33, 6, 31, 20, 185, 177] t=34
+R q4+below+unitafter V=-8920 words=0.17 rel+o=0 null=0.09 p=1.0000 abs=0 settings=[-1, 203, -1, 42, -1, 159, 202, 156, 42, 192, 80, 7, 163, 42, 46, 19, 189, 43, 53, 99, 19, 202, 47, -1, 91, 155, 7, 111, 52, 52, 6, 86] t=28
+R q1+next2+below+item V=-9631 words=0.08 rel+o=0 null=0.08 p=1.0000 abs=1 settings=[-1, -1, -1, -1, -1, -1, -1, 199, -1, -1, -1, 32, 39, -1, 14, -1, 20, -1, 199, 5, -1, 100, 199, -1, 32, 199, 32, -1, 94, 19, 32, 53] t=23
+R q1+thread1+thread4+item V=-9294 words=0.14 rel+o=0 null=0.36 p=1.0000 abs=1 settings=[-1, -1, -1, 42, 21, 172, -1, 42, 42, 42, -1, 1, 1, 42, 7, 162, -1, 155, 74, 155, 172, -1, 159, 7, 1, 56, 1, 42, 189, 134, 187, 132] t=25
+R q2+below+opposite+item V=-9613 words=0.08 rel+o=0 null=0.08 p=1.0000 abs=1 settings=[-1, -1, -1, -1, -1, -1, -1, 119, -1, -1, -1, 1, 8, -1, 105, -1, 2, -1, 119, 150, -1, 2, 156, -1, 1, 119, 1, -1, 67, 119, 1, 18] t=22
+R q2+prev2+thread4+item V=-9294 words=0.14 rel+o=0 null=0.35 p=1.0000 abs=1 settings=[-1, -1, -1, 42, 21, 172, -1, 42, 42, 42, -1, 1, 1, 42, 7, 162, -1, 155, 74, 155, 172, -1, 159, 7, 1, 56, 1, 42, 189, 134, 187, 132] t=24
+R q3+below+below+item V=-9199 words=0.15 rel+o=0 null=0.30 p=1.0000 abs=2 settings=[-1, -1, -1, 189, 60, 140, -1, 189, 189, 189, -1, 37, 74, 189, 45, 86, -1, 189, 37, 189, 140, -1, 37, 102, 34, 81, 37, 189, 37, 148, 102, 140] t=26
+R q3+prev2+below+item V=-9631 words=0.08 rel+o=0 null=0.07 p=1.0000 abs=1 settings=[-1, -1, -1, -1, -1, -1, -1, 199, -1, -1, -1, 32, 39, -1, 14, -1, 20, -1, 199, 5, -1, 100, 199, -1, 32, 199, 32, -1, 94, 19, 32, 53] t=23
+R q4+above+thread3+item V=-9645 words=0.08 rel+o=0 null=0.07 p=1.0000 abs=2 settings=[-1, -1, -1, -1, -1, -1, -1, 162, -1, -1, -1, 52, 188, -1, 37, -1, 44, -1, 162, 103, -1, 1, 154, -1, 52, 51, 52, -1, 63, 52, 52, 82] t=25
+R q4+opposite2+thread3+item V=-9631 words=0.08 rel+o=0 null=0.09 p=1.0000 abs=1 settings=[-1, -1, -1, -1, -1, -1, -1, 199, -1, -1, -1, 32, 39, -1, 14, -1, 20, -1, 199, 5, -1, 100, 199, -1, 32, 199, 32, -1, 94, 19, 32, 53] t=23
+R q4+thread4+opposite+item V=-9491 words=0.13 rel+o=0 null=0.27 p=1.0000 abs=2 settings=[-1, -1, -1, 129, 33, 78, -1, 169, 129, 129, -1, 195, 169, 129, 175, 180, -1, 169, 78, 169, 78, -1, 63, -1, 12, 180, 195, 169, 12, 195, 195, 78] t=25
+R q3+find4+unitafter V=-9000 words=0.19 rel+o=0 null=0.62 p=1.0000 abs=4 settings=[22, 37, 22, 6, 37, 37, -1, 6, 6, 51, 6, 51, 0, 60, 14, 51, 51, 37, 0, 0, 37, 51, 22, 14, -1, 22, -1, 0, 14, 22, 6, 37] t=27
+R q1+below+below+unitbefore V=-9051 words=0.18 rel+o=0 null=0.10 p=1.0000 abs=2 settings=[98, -1, -1, 42, 86, 132, -1, 99, 42, 143, 14, 1, 142, 42, 14, 51, 14, 97, 74, 53, 82, 82, 159, 143, 172, 59, 1, 42, 189, 82, 172, 64] t=27
+R q1+find4+thread3+item V=-9616 words=0.08 rel+o=0 null=0.06 p=1.0000 abs=0 settings=[-1, -1, -1, -1, -1, -1, 237, -1, -1, -1, -1, 214, 257, -1, 227, -1, 221, -1, 232, 257, -1, 232, 206, -1, 221, 228, 214, -1, 15, 227, 214, 227] t=12
+R q1+opposite+thread3+after V=-8666 words=0.20 rel+o=1 null=0.13 p=0.1259 abs=1 settings=[-1, 70, -1, 136, 136, 34, 70, 28, 136, 51, 133, 41, 183, 131, 29, 136, 41, 87, 129, 28, 129, 129, 33, 89, 158, 16, 36, 29, 99, 61, 169, 1] t=30
+R q1+opposite2+thread4+unitbefore V=-9102 words=0.17 rel+o=1 null=0.38 p=0.3273 abs=4 settings=[67, -1, -1, 189, 60, 140, -1, 189, 189, 189, -1, 100, 67, 189, 51, 17, 189, 37, 148, 22, 51, 189, 189, 37, 34, 17, 100, 12, 37, 40, 100, 140] t=25
+R q1+thread1+thread4+before V=-8727 words=0.23 rel+o=1 null=0.57 p=0.4443 abs=2 settings=[31, 189, -1, 64, 30, 64, -1, 159, 64, 143, 14, 1, 64, 114, 14, 64, 155, 143, 189, 121, 14, 64, 189, 143, 172, 118, 74, 155, 189, 14, 64, 64] t=31
+R q1+thread4+above+after V=-8691 words=0.21 rel+o=0 null=0.07 p=1.0000 abs=0 settings=[-1, 34, -1, 34, 34, 132, 42, 128, 34, 30, 140, 107, 106, 86, 130, 34, 93, 53, 83, 98, 107, 94, 0, 171, 106, 116, 193, 166, 93, 17, 103, 101] t=30
+R q2+above+thread3+unit V=-7205 words=0.52 rel+o=0 null=0.60 p=1.0000 abs=2 settings=[198, 116, 196, 116, 116, 116, 17, 69, 78, 116, 47, 181, 200, 134, 196, 116, 49, 198, 181, 8, 196, 116, 196, 196, 199, 116, 199, 181, 181, 69, 105, 197] t=42
+R q2+below+thread4+before V=-8948 words=0.20 rel+o=0 null=0.32 p=1.0000 abs=3 settings=[48, 185, -1, 15, 47, 13, -1, 130, 81, 130, 15, 83, 81, 130, 31, 81, 128, 199, 83, 182, 35, 15, 66, 66, 82, 0, 83, 66, 66, 83, 81, 15] t=29
+R q2+next2+thread3+unitafter V=-8881 words=0.18 rel+o=0 null=0.07 p=1.0000 abs=1 settings=[-1, 185, -1, 19, -1, 35, 8, 28, 19, 53, 67, 6, 200, 19, 35, 180, 125, 86, 147, 21, 6, 189, 35, -1, 151, 89, 35, 95, 36, 20, 172, 8] t=27
+R q2+opposite2+below+unit V=-7385 words=0.49 rel+o=2 null=1.83 p=0.5292 abs=6 settings=[112, 48, 48, 15, 48, 48, 162, 48, 15, 126, 193, 25, 48, 31, 48, 15, 199, 48, 33, 109, 48, 48, 48, 48, 165, 162, 162, 48, 162, 162, 126, 48] t=42
+R q2+prev2+thread3+unitbefore V=-8692 words=0.21 rel+o=0 null=0.11 p=1.0000 abs=2 settings=[63, 63, 107, 154, 63, 154, 135, 60, 128, 45, 154, 42, 180, 154, 135, 58, 31, 134, 179, 60, 121, 31, 125, 119, 15, 61, 135, 164, 25, 135, 134, 147] t=32
+R q2+thread3+bench2+unitafter V=-8827 words=0.19 rel+o=0 null=0.02 p=1.0000 abs=1 settings=[-1, 120, 84, 180, -1, 81, 121, 6, 164, 100, 120, 180, 5, 68, 14, 116, 160, 191, 200, 182, 118, 57, 200, -1, 18, 12, 19, 7, 19, 4, 110, 53] t=30
+R q2+thread4+opposite+after V=-9137 words=0.16 rel+o=0 null=0.08 p=1.0000 abs=1 settings=[-1, -1, -1, 13, 71, 67, -1, 25, 187, 15, -1, 182, 50, 13, 97, 16, 74, 95, 3, 148, 182, 3, 25, 31, 50, 98, 50, 73, 166, 50, 50, 115] t=25
+R q3+below+below+unitbefore V=-9102 words=0.17 rel+o=1 null=0.40 p=0.3408 abs=4 settings=[67, -1, -1, 189, 60, 140, -1, 189, 189, 189, -1, 100, 67, 189, 51, 17, 189, 37, 148, 22, 51, 189, 189, 37, 34, 17, 100, 12, 37, 40, 100, 140] t=24
+R q3+find4+thread2+item V=-9657 words=0.09 rel+o=0 null=0.44 p=1.0000 abs=1 settings=[166, -1, 166, -1, -1, 165, -1, 165, 165, -1, -1, -1, 165, -1, 60, 49, -1, -1, 165, 165, 19, -1, 165, 165, -1, 165, -1, 66, 165, 57, -1, 19] t=21
+R q3+opposite+find3+item V=-9674 words=0.07 rel+o=0 null=0.07 p=1.0000 abs=1 settings=[-1, -1, -1, -1, -1, -1, -1, 62, -1, -1, -1, 0, 57, -1, 57, -1, 17, -1, 13, 57, -1, 17, 62, -1, 0, 62, 0, -1, -1, -1, 0, 47] t=13
+R q3+opposite2+thread4+unit V=-8024 words=0.39 rel+o=2 null=1.28 p=0.3408 abs=4 settings=[24, 20, 20, 96, 20, 20, 20, 80, 202, 86, 14, 20, 80, 33, 14, 20, 85, 80, 193, 80, 20, 20, 21, 14, 134, 14, 14, 21, 193, 80, 20, 20] t=35
+R q3+thread1+thread3+unitbefore V=-8837 words=0.20 rel+o=0 null=0.16 p=1.0000 abs=2 settings=[28, 25, 8, 191, 25, 136, 102, 27, 90, 191, 191, 15, 101, 200, 95, 24, 53, 98, 34, 204, 19, 53, 34, 189, 49, 26, 49, 90, 113, 34, 86, 180] t=29
+R q3+thread3+thread4+unitafter V=-9018 words=0.16 rel+o=0 null=0.16 p=1.0000 abs=1 settings=[-1, -1, -1, 67, 63, 59, -1, 189, 171, 130, -1, 57, 140, 67, 81, 120, 119, 189, 37, 189, 57, 62, 148, 37, 140, 81, 146, 189, 37, 94, 37, 140] t=25
+R q4+above+thread3+after V=-8870 words=0.18 rel+o=1 null=0.11 p=0.1054 abs=1 settings=[-1, 86, -1, 42, -1, 159, 86, 155, 42, 110, 80, 52, 189, 42, 48, 81, 181, 146, 180, 99, 19, 189, 47, 107, 52, 146, 61, 156, 189, 68, 6, 82] t=27
+R q4+below+opposite+unitbefore V=-8706 words=0.21 rel+o=0 null=0.18 p=1.0000 abs=2 settings=[-1, 10, 130, 171, 10, 55, 198, 190, 186, 171, 171, 131, 82, 133, 190, 6, 190, 190, 198, 72, 190, 35, 190, 76, 190, 185, 198, 72, 27, 198, 31, 65] t=33
+R q4+next2+thread3+before V=-8637 words=0.23 rel+o=0 null=0.29 p=1.0000 abs=2 settings=[130, 128, 156, 153, 128, 128, 2, 126, 128, 108, 135, 115, 1, 43, 2, 165, 170, 128, 135, 60, 165, 180, 70, 119, 13, 59, 179, 164, 179, 179, 134, 150] t=36
+R q4+opposite2+below+after V=-8679 words=0.21 rel+o=0 null=0.10 p=1.0000 abs=1 settings=[-1, 120, -1, 180, -1, 200, 61, 187, 164, 47, 47, 180, 5, 164, 194, 116, 47, 5, 47, 182, 116, 47, 200, 8, 21, 5, 139, 6, 101, 31, 167, 121] t=25
+R q4+prev2+thread3+unit V=-7317 words=0.51 rel+o=1 null=2.08 p=0.9160 abs=3 settings=[36, 32, 32, 199, 32, 32, 101, 32, 34, 65, 180, 8, 34, 199, 32, 135, 180, 32, 36, 26, 32, 32, 32, 32, 36, 36, 36, 32, 36, 36, 168, 36] t=41
+R q4+thread3+bench2+before V=-8613 words=0.23 rel+o=0 null=0.19 p=1.0000 abs=2 settings=[-1, 107, 88, 144, 150, 200, 118, 109, 131, 92, 92, 138, 51, 26, 109, 107, 163, 109, 163, 150, 36, 163, 109, 109, 109, 106, 10, 101, 163, 162, 10, 29] t=32
+R q4+thread4+find3+item V=-9687 words=0.08 rel+o=0 null=0.06 p=1.0000 abs=0 settings=[-1, -1, -1, -1, -1, -1, -1, 41, -1, -1, -1, 48, 102, -1, 37, -1, 0, -1, 64, 102, -1, 0, 41, -1, 48, 41, 48, -1, -1, 113, 48, 29] t=14
+R q1+below+find4+unitafter V=-9000 words=0.19 rel+o=0 null=0.78 p=1.0000 abs=5 settings=[59, 3, 59, 37, 3, 3, -1, 0, 37, 15, 37, 15, 0, 22, 0, 15, 15, 3, 0, 32, 3, 15, 59, 0, -1, 59, -1, 28, 0, 59, 37, 3] t=27
+R q1+find4+thread1+after V=-9005 words=0.16 rel+o=1 null=0.47 p=0.3913 abs=3 settings=[-1, 154, -1, 132, 107, -1, -1, 0, 23, 196, 178, 132, 132, 132, 203, 196, 196, 27, 132, 78, 0, 154, 140, 27, 196, 12, 157, 78, 157, 157, 132, -1] t=26
+R q1+opposite2+find3+after V=-9270 words=0.13 rel+o=0 null=0.50 p=1.0000 abs=2 settings=[-1, -1, -1, 13, -1, 34, -1, 21, 80, -1, -1, 4, 36, 61, 51, 52, 52, -1, 36, 14, 52, 52, 21, 21, 4, 36, 4, 21, 62, 4, 4, -1] t=23
+R q1+thread3+find3+unitafter V=-9292 words=0.13 rel+o=0 null=0.16 p=1.0000 abs=1 settings=[-1, -1, -1, 19, -1, 2, -1, 60, 47, 16, -1, 0, 2, 24, 39, 25, 16, -1, 0, 47, 16, 16, 60, -1, 2, 62, 0, 56, -1, 39, 0, -1] t=14
+R q2+below+find4+after V=-9093 words=0.18 rel+o=0 null=0.90 p=1.0000 abs=5 settings=[7, 20, 7, 41, 20, 20, -1, 0, 7, -1, -1, 33, 0, 41, 0, 33, 33, 20, 0, 7, 20, 33, 7, 0, -1, 7, -1, 20, 0, 7, 7, 20] t=26
+R q2+find4+find3+item V=-9833 words=0.05 rel+o=0 null=0.10 p=1.0000 abs=3 settings=[-1, -1, -1, -1, -1, -1, -1, 215, 215, -1, -1, -1, 215, -1, 215, -1, 30, -1, 30, 215, -1, 30, 215, -1, -1, 29, -1, -1, -1, -1, -1, 60] t=12
+R q2+opposite+find3+before V=-9320 words=0.12 rel+o=0 null=0.27 p=1.0000 abs=1 settings=[-1, -1, 34, 47, -1, -1, -1, 44, 47, 61, -1, 34, 36, 47, 36, -1, 0, -1, 36, 47, -1, 0, 36, 36, -1, 0, 36, 19, 36, -1, 31, 36] t=15
+R q2+thread1+find3+unitbefore V=-9320 words=0.12 rel+o=0 null=0.37 p=1.0000 abs=2 settings=[-1, -1, 2, 13, -1, -1, -1, 11, 13, 24, -1, 2, 4, 13, 4, -1, 30, -1, 4, 13, -1, 30, 4, 4, -1, 29, 4, 55, 4, -1, 67, 4] t=14
+R q3+above+find4+before V=-8971 words=0.19 rel+o=2 null=0.67 p=0.1229 abs=10 settings=[33, 22, 22, 6, 0, 22, 0, 6, 6, 3, 6, 22, 3, 3, 0, 6, -1, 22, 0, 6, 33, -1, 33, 14, -1, 3, 0, 3, 0, 33, 6, 22] t=26
+R q3+find4+above+unitafter V=-9031 words=0.16 rel+o=0 null=0.11 p=1.0000 abs=2 settings=[-1, 255, -1, 51, -1, 211, 238, -1, 51, 51, 258, 240, 221, 51, 206, 240, 208, -1, 64, 221, 240, 64, 206, 215, 230, 221, 63, 225, 215, -1, 225, 230] t=25
+R q3+next2+find3+unitafter V=-9270 words=0.12 rel+o=0 null=0.17 p=1.0000 abs=0 settings=[-1, -1, -1, 3, -1, 51, -1, 41, 3, 0, -1, 18, 18, 8, 22, 9, 0, -1, 18, 30, 0, 0, 41, -1, 18, 41, 18, 37, -1, 22, 18, -1] t=21
+R q3+prev2+find4+after V=-9093 words=0.18 rel+o=0 null=0.91 p=1.0000 abs=5 settings=[7, 20, 7, 41, 20, 20, -1, 0, 7, -1, -1, 33, 0, 41, 0, 33, 33, 20, 0, 7, 20, 33, 7, 0, -1, 7, -1, 20, 0, 7, 7, 20] t=26
+R q3+thread4+find4+unitafter V=-9000 words=0.19 rel+o=0 null=0.65 p=1.0000 abs=4 settings=[22, 37, 22, 6, 37, 37, -1, 6, 6, 51, 6, 51, 0, 60, 14, 51, 51, 37, 0, 0, 37, 51, 22, 14, -1, 22, -1, 0, 14, 22, 6, 37] t=27
+R q4+find3+thread1+before V=-8899 words=0.18 rel+o=4 null=4.87 p=0.7591 abs=7 settings=[124, 181, 69, 137, 0, -1, -1, 124, 124, 124, 137, 137, 59, 88, 137, 137, 137, 137, 137, 137, 137, 137, 137, 59, 137, 19, 137, 137, 137, 137, 59, -1] t=25
+R q4+find4+thread3+after V=-9105 words=0.15 rel+o=0 null=0.17 p=1.0000 abs=3 settings=[-1, -1, -1, 229, -1, -1, -1, -1, 229, 0, 206, 225, 230, 229, 206, 230, 11, -1, 8, 264, 243, 243, 206, 269, 230, 264, 225, 269, 243, 247, 269, 225] t=23
+R q4+opposite2+find4+before V=-8971 words=0.19 rel+o=2 null=0.53 p=0.0790 abs=10 settings=[16, 7, 7, 58, 43, 7, 51, 58, 58, 54, 58, 7, 0, 54, 51, 58, -1, 7, 0, 58, 16, -1, 16, 0, -1, 55, 51, 55, 21, 16, 58, 7] t=29
+R q4+thread3+find4+unitbefore V=-8971 words=0.19 rel+o=5 null=0.86 p=0.0010 abs=10 settings=[49, 38, 38, 19, 8, 38, 15, 19, 19, 16, 19, 38, 17, 16, 15, 19, -1, 38, 15, 19, 49, -1, 49, 29, -1, 17, 15, 17, 15, 49, 19, 38] t=27
+R q1+find4+find3+before V=-8962 words=0.18 rel+o=1 null=0.75 p=0.5597 abs=6 settings=[-1, 0, 256, 256, 6, 6, -1, 214, 206, 221, -1, 0, 214, 256, 261, -1, 12, 6, 261, 227, -1, 12, 261, 261, 256, 263, 261, 261, 261, 6, 37, 261] t=25
+R q2+find4+find3+unitafter V=-9044 words=0.15 rel+o=0 null=1.24 p=1.0000 abs=0 settings=[-1, -1, -1, 244, 218, 225, -1, 224, 244, 46, -1, 221, 221, 40, 0, 46, 46, -1, 221, 232, 46, 46, 225, -1, 220, 220, 220, 0, 220, 220, 220, -1] t=22
+R q3+find4+find4+after V=-9093 words=0.18 rel+o=0 null=0.71 p=1.0000 abs=4 settings=[22, 37, 22, 60, 37, 37, -1, 6, 22, -1, -1, 51, 0, 60, 0, 51, 51, 37, 0, 22, 37, 51, 22, 0, -1, 22, -1, 37, 0, 22, 22, 37] t=27
+R q4+find4+find4+before V=-8971 words=0.19 rel+o=5 null=0.86 p=0.0020 abs=10 settings=[49, 38, 38, 19, 8, 38, 15, 19, 19, 16, 19, 38, 17, 16, 15, 19, -1, 38, 15, 19, 49, -1, 49, 29, -1, 17, 15, 17, 15, 49, 19, 38] t=27
+
+==============================================================================================================
+CONTROL TABLE (f66r_colops): candidates as median [min max] over their texts; manuscript rows as measured
+  row                          texts                      rel+o                  null mean                          p                        rel                          o                        abs                      right
+  f66r part 0 of 26                1                      2.000                      3.050                          -                     61.000                     0.0000                     0.0000                          -
+  f66r q1+below+item (beside)      1                     0.0000                     0.0485                      1.000                     0.0000                     0.0000                      1.000                          -
+  f66r q1+below+unit (beside)      1                      3.000                      1.337                     0.2889                     0.0000                      3.000                     0.0000                          -
+  f66r q2+thread3+unitbefore (beside)     1                      2.000                     0.5760                     0.1074                      2.000                     0.0000                      4.000                          -
+  f66r q4+below+unitafter (beside)     1                     0.0000                     0.0900                      1.000                     0.0000                     0.0000                     0.0000                          -
+  f66r q1+next2+below+item (beside)     1                     0.0000                     0.0765                      1.000                     0.0000                     0.0000                      1.000                          -
+  f66r q1+thread1+thread4+item (beside)     1                     0.0000                     0.3645                      1.000                     0.0000                     0.0000                      1.000                          -
+  f66r q2+below+opposite+item (beside)     1                     0.0000                     0.0815                      1.000                     0.0000                     0.0000                      1.000                          -
+  f66r q2+prev2+thread4+item (beside)     1                     0.0000                     0.3500                      1.000                     0.0000                     0.0000                      1.000                          -
+  f66r q3+below+below+item (beside)     1                     0.0000                     0.3010                      1.000                     0.0000                     0.0000                      2.000                          -
+  f66r q3+prev2+below+item (beside)     1                     0.0000                     0.0695                      1.000                     0.0000                     0.0000                      1.000                          -
+  f66r q4+above+thread3+item (beside)     1                     0.0000                     0.0675                      1.000                     0.0000                     0.0000                      2.000                          -
+  f66r q4+opposite2+thread3+item (beside)     1                     0.0000                     0.0850                      1.000                     0.0000                     0.0000                      1.000                          -
+  f66r q4+thread4+opposite+item (beside)     1                     0.0000                     0.2685                      1.000                     0.0000                     0.0000                      2.000                          -
+  f66r q3+find4+unitafter (beside)     1                     0.0000                     0.6245                      1.000                     0.0000                     0.0000                      4.000                          -
+  f66r q1+below+below+unitbefore (beside)     1                     0.0000                     0.0965                      1.000                     0.0000                     0.0000                      2.000                          -
+  f66r q1+find4+thread3+item (beside)     1                     0.0000                     0.0550                      1.000                     0.0000                     0.0000                     0.0000                          -
+  f66r q1+opposite+thread3+after (beside)     1                      1.000                     0.1285                     0.1259                     0.0000                      1.000                      1.000                          -
+  f66r q1+opposite2+thread4+unitbefore (beside)     1                      1.000                     0.3780                     0.3273                      1.000                     0.0000                      4.000                          -
+  f66r q1+thread1+thread4+before (beside)     1                      1.000                     0.5715                     0.4443                     0.0000                      1.000                      2.000                          -
+  f66r q1+thread4+above+after (beside)     1                     0.0000                     0.0740                      1.000                     0.0000                     0.0000                     0.0000                          -
+  f66r q2+above+thread3+unit (beside)     1                     0.0000                     0.5960                      1.000                     0.0000                     0.0000                      2.000                          -
+  f66r q2+below+thread4+before (beside)     1                     0.0000                     0.3170                      1.000                     0.0000                     0.0000                      3.000                          -
+  f66r q2+next2+thread3+unitafter (beside)     1                     0.0000                     0.0735                      1.000                     0.0000                     0.0000                      1.000                          -
+  f66r q2+opposite2+below+unit (beside)     1                      2.000                      1.825                     0.5292                      1.000                      1.000                      6.000                          -
+  f66r q2+prev2+thread3+unitbefore (beside)     1                     0.0000                     0.1145                      1.000                     0.0000                     0.0000                      2.000                          -
+  f66r q2+thread3+bench2+unitafter (beside)     1                     0.0000                     0.0230                      1.000                     0.0000                     0.0000                      1.000                          -
+  f66r q2+thread4+opposite+after (beside)     1                     0.0000                     0.0830                      1.000                     0.0000                     0.0000                      1.000                          -
+  f66r q3+below+below+unitbefore (beside)     1                      1.000                     0.3980                     0.3408                      1.000                     0.0000                      4.000                          -
+  f66r q3+find4+thread2+item (beside)     1                     0.0000                     0.4400                      1.000                     0.0000                     0.0000                      1.000                          -
+  f66r q3+opposite+find3+item (beside)     1                     0.0000                     0.0670                      1.000                     0.0000                     0.0000                      1.000                          -
+  f66r q3+opposite2+thread4+unit (beside)     1                      2.000                      1.285                     0.3408                      1.000                      1.000                      4.000                          -
+  f66r q3+thread1+thread3+unitbefore (beside)     1                     0.0000                     0.1570                      1.000                     0.0000                     0.0000                      2.000                          -
+  f66r q3+thread3+thread4+unitafter (beside)     1                     0.0000                     0.1585                      1.000                     0.0000                     0.0000                      1.000                          -
+  f66r q4+above+thread3+after (beside)     1                      1.000                     0.1085                     0.1054                     0.0000                      1.000                      1.000                          -
+  f66r q4+below+opposite+unitbefore (beside)     1                     0.0000                     0.1765                      1.000                     0.0000                     0.0000                      2.000                          -
+  f66r q4+next2+thread3+before (beside)     1                     0.0000                     0.2925                      1.000                     0.0000                     0.0000                      2.000                          -
+  f66r q4+opposite2+below+after (beside)     1                     0.0000                     0.1030                      1.000                     0.0000                     0.0000                      1.000                          -
+  f66r q4+prev2+thread3+unit (beside)     1                      1.000                      2.084                     0.9160                      1.000                     0.0000                      3.000                          -
+  f66r q4+thread3+bench2+before (beside)     1                     0.0000                     0.1910                      1.000                     0.0000                     0.0000                      2.000                          -
+  f66r q4+thread4+find3+item (beside)     1                     0.0000                     0.0645                      1.000                     0.0000                     0.0000                     0.0000                          -
+  f66r q1+below+find4+unitafter (beside)     1                     0.0000                     0.7795                      1.000                     0.0000                     0.0000                      5.000                          -
+  f66r q1+find4+thread1+after (beside)     1                      1.000                     0.4720                     0.3913                      1.000                     0.0000                      3.000                          -
+  f66r q1+opposite2+find3+after (beside)     1                     0.0000                     0.4990                      1.000                     0.0000                     0.0000                      2.000                          -
+  f66r q1+thread3+find3+unitafter (beside)     1                     0.0000                     0.1555                      1.000                     0.0000                     0.0000                      1.000                          -
+  f66r q2+below+find4+after (beside)     1                     0.0000                     0.9020                      1.000                     0.0000                     0.0000                      5.000                          -
+  f66r q2+find4+find3+item (beside)     1                     0.0000                     0.1030                      1.000                     0.0000                     0.0000                      3.000                          -
+  f66r q2+opposite+find3+before (beside)     1                     0.0000                     0.2700                      1.000                     0.0000                     0.0000                      1.000                          -
+  f66r q2+thread1+find3+unitbefore (beside)     1                     0.0000                     0.3680                      1.000                     0.0000                     0.0000                      2.000                          -
+  f66r q3+above+find4+before (beside)     1                      2.000                     0.6695                     0.1229                      1.000                      1.000                     10.000                          -
+  f66r q3+find4+above+unitafter (beside)     1                     0.0000                     0.1115                      1.000                     0.0000                     0.0000                      2.000                          -
+  f66r q3+next2+find3+unitafter (beside)     1                     0.0000                     0.1655                      1.000                     0.0000                     0.0000                     0.0000                          -
+  f66r q3+prev2+find4+after (beside)     1                     0.0000                     0.9050                      1.000                     0.0000                     0.0000                      5.000                          -
+  f66r q3+thread4+find4+unitafter (beside)     1                     0.0000                     0.6450                      1.000                     0.0000                     0.0000                      4.000                          -
+  f66r q4+find3+thread1+before (beside)     1                      4.000                      4.867                     0.7591                      4.000                     0.0000                      7.000                          -
+  f66r q4+find4+thread3+after (beside)     1                     0.0000                     0.1660                      1.000                     0.0000                     0.0000                      3.000                          -
+  f66r q4+opposite2+find4+before (beside)     1                      2.000                     0.5345                     0.0790                      2.000                     0.0000                     10.000                          -
+  f66r q4+thread3+find4+unitbefore (beside)     1                      5.000                     0.8595                     0.0010                      4.000                      1.000                     10.000                          -
+  f66r q1+find4+find3+before (beside)     1                      1.000                     0.7525                     0.5597                      1.000                     0.0000                      6.000                          -
+  f66r q2+find4+find3+unitafter (beside)     1                     0.0000                      1.238                      1.000                     0.0000                     0.0000                     0.0000                          -
+  f66r q3+find4+find4+after (beside)     1                     0.0000                     0.7135                      1.000                     0.0000                     0.0000                      4.000                          -
+  f66r q4+find4+find4+before (beside)     1                      5.000                     0.8580                     0.0020                      4.000                      1.000                     10.000                          -
+
+CHECKS (fixed in the registration)
+  plant      p <= 0.05 over plant (at least 0.9): no rows  -> FAIL
+  negative   p <= 0.05 over negative plant (at most 0.1): no rows  -> FAIL
+
+VERDICT (rule: z >= 3 per unit)
+  f66r part 0 of 26    value -0.6168  power nan, effect seen at power nan = nan of the reference  -> weak (no power declared, so no 'no')
+  VERDICT: control failed (checks failed: plant, negative; the units' words are not a verdict)
+  rule sha256 495663b29a571c95a7d1a72c25630d054b9c28c0f7d7e60616a505ea0f0b1166, registered 2026-11-04T20:37:41Z; 62 rows, 1625 s
