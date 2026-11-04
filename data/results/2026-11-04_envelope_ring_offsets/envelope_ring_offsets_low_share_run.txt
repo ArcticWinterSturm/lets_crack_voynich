@@ -1,0 +1,670 @@
+
+Ring offsets from the envelope: do the pieces of one word stand on the wheel of f57v at angular distances that tell
+which rings turn together? (RemoteFox 4 Nov 2026: "na tom pařezu je kolo 1. a pak se na to připíchnou dvě kola ...
+jeden je staticky na špalku, dva pod ním rotují. zatím jsme zkoušeli jen rotaci dvou"; "nevím jestli by to nešlo
+nějak odvodit, nebo změřit z obálek".)
+
+Question  Which pairs of rings behave as fixed together and which as turning against each other, and so which cut of
+          the wheel into discs (1|2|34, 1|23|4, 12|3|4, 12|34, 123|4) the text supports.
+Text      the envelope (box.wheel.envelope, the wheel mode, the wheel read since 2 Nov): every word with every
+          decomposition into pieces of the wheel and every place each piece stands at. His four read pages by
+          paragraph and the book (his reading where he read, ZL elsewhere, text of paragraphs) by page.
+Weights   over decompositions: `weighted` (every decomposition, weight exp(fewest - pieces)), `cheapest` (the cheapest
+          to a human by the envelope's cost, ties shared), `unique` (only words with a single decomposition); the
+          weight of a piece is shared evenly among the places it stands at.
+Measure   M1 (asked): for every pair of pieces of one decomposition and every pair of their places, the angular
+          difference in the drawn position (the later piece minus the earlier on one ring, the inner ring minus the
+          outer between two), in bins of 5 degrees per pair of rings.
+            book   the largest share of the weight in a 35-degree window anywhere: one offset for the whole text
+                   (rings fixed together, the pieces of a word taken along one thread);
+            gain   the same with a window of its own per unit (page / paragraph), weighted, minus book: one offset per
+                   unit, another in the next (a disc turned per unit);
+            drawn  the share in the window at 0 (the thread as drawn).
+          M2 (added, because M1 is blind when every letter writes from one ring, as the cracker's programs do): per
+          ring the profile of the places used per unit; the units aligned by a shift each to a template built from
+          the aligned units (ALIGN_ROUNDS rounds, leave-one-out); gain = aligned fit minus the fit at shift 0 to the
+          book's profile (cosines of centred profiles). Two turning rings on one disc shift together: the share of
+          units whose shifts differ by the mode +- 15 degrees (agree).
+Nulls     N1 the second piece of every pair dealt among the pairs of its unit (the unit's pieces kept, the word
+          broken); N2 the wheel turned, every ring by a random angle: only `drawn` depends on it, so it is computed
+          exactly (the window at 0 against the windows at every angle); N3 the items of every ring dealt among its
+          places (geometry broken, vocabulary kept). DRAWS draws each, the same code.
+Rule      fixed before the plants were run: a pair of rings is `turning` when gain is z >= Z over N1 and N3, else
+          `fixed` when book is z >= Z over N1 and N3; a ring turns (M2) when its gain is z >= Z over N3; two turning
+          rings share a disc when agree is z >= Z over N3, they are apart when it is z < 1.
+Control   plants in the shape of the same text, measured by the same code:
+            thread   every word one plain letter (Latin, 17 classes onto the places of the row), 1 to 3 pieces taken
+                     along the thread through its sign on the row (any quarter) on distinct rings, a whole item or a
+                     run of 1 to 3 letters around the thread; every disc but ring 1's turned per unit by a random
+                     offset; cuts 1234, 12|34, 123|4, 1|2|34, 1|23|4, 12|3|4; signal share 1.0 and 0.3 (the rest of
+                     the words: the same pieces at independent threads); letters slipped at 4 %;
+            cracker  short_programs/plant.py written in the shape of the text, one setting per unit in cut 12|34 or
+                     123|4, scribe's slips and foreign units as practical.py, with q1+next2+thread4+item (writes ring
+                     4) and q1+thread3+item (ring 3). The cracker has no two turning discs (another agent builds them).
+Merges    nothing beyond the envelope's wheel mode (sh, ch signs of the wheel; the a family one sign that may be cut).
+
+bins 5 degrees, window +-3 bins (35 degrees), draws 20, z 3.0
+pieces of the wheel in the envelope's index: 306
+
+=== book: THREAD PLANT cut 1234 share 0.15 ===
+shape: book by page; 207 pages, 4130 lines, 35048 words; reading remotefox (his pages: f49v, f58r, f66r, f85r1); layers none; units 207
+truth: turning rings none; pairs 1-2 fixed, 1-3 fixed, 1-4 fixed, 2-3 fixed, 2-4 fixed, 3-4 fixed
+
+-- weighted: words 35048, with a decomposition 35048
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1  21514.2  0.125   23.8   -2.1  +0.002   -2.8    0.8  0.123   2.9    15  -
+   1-2  13259.0  0.101    1.9   -0.7  +0.005    0.2   -2.5  0.098   0.6    10  -
+   1-3  29956.0  0.108    8.7    0.1  +0.005   -1.2   -0.4  0.106   2.2   355  -
+   1-4  16783.6  0.106    2.6   -1.4  +0.009   -0.4    0.7  0.101   1.1   345  -
+   2-2   2024.3  0.103    3.1    0.1  +0.012   -3.7    0.4  0.099   0.7   350  -
+   2-3   8956.3  0.103    2.9    0.2  +0.005   -1.6   -3.5  0.100   1.3   100  -
+   2-4   4866.6  0.104   -2.8   -0.9  +0.008   -1.5   -1.4  0.103   1.6    35  -
+   3-3  10220.1  0.143   34.9   -1.3  +0.002   -2.1    0.5  0.141   2.9    15  -
+   3-4  11499.6  0.108    4.3   -1.5  +0.009   -1.5    0.3  0.099   0.3   240  -
+   4-4   3133.3  0.186   26.0   -1.8  +0.005   -1.9    3.7  0.186   2.9    15  -
+M2 ring  weight   gain   z N3  turns
+   1     41087.9  +0.000    0.0  -
+   2     14200.2  +0.000    0.0  -
+   3     27415.4  +0.000    0.0  -
+   4     15504.5  +0.000    0.0  -
+M2 pair  agree  z N3  verdict
+   1-2  1.000   0.0  -
+   1-3  1.000   0.0  -
+   1-4  1.000   0.0  -
+   2-3  1.000   0.0  -
+   2-4  1.000   0.0  -
+   3-4  1.000   0.0  -
+cuts:    support / against
+   1234    0 / 0   
+   12|34   0 / 0   
+   123|4   0 / 0   
+   1|2|34  0 / 0   
+   1|23|4  0 / 0   
+   12|3|4  0 / 0   
+
+-- cheapest: words 35048, with a decomposition 35048
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1   8742.4  0.101    0.7   -2.7  +0.025   -2.8    2.5  0.099   0.8    50  -
+   1-2   7356.6  0.103    3.6   -0.6  +0.012   -3.3   -2.9  0.099   0.9   265  -
+   1-3  14049.4  0.118   17.6    4.5  +0.018  -11.9   -4.4  0.116   3.2   355  fixed
+   1-4   7846.9  0.115   12.8    0.1  +0.029   -9.0   -0.1  0.115   2.6     5  -
+   2-2   1201.9  0.101   -1.5   -1.0  +0.024   -0.8    0.7  0.098   0.7    45  -
+   2-3   5189.7  0.103    2.8   -0.5  +0.014   -3.3   -3.5  0.101   1.4   100  -
+   2-4   2711.3  0.109    4.4   -1.2  +0.015   -4.4   -4.0  0.106   1.8     5  -
+   3-3   4183.1  0.107    0.1   -2.1  +0.023  -11.2    1.8  0.104   1.9    15  -
+   3-4   5631.6  0.119   14.6    0.2  +0.031   -8.5   -1.4  0.118   2.9   355  -
+   4-4   1310.1  0.131   -0.6   -1.7  +0.039   -1.6    2.4  0.128   2.0   345  -
+M2 ring  weight   gain   z N3  turns
+   1     31022.7  +0.000    0.0  -
+   2     11768.9  +0.000    0.0  -
+   3     21565.7  +0.000    0.0  -
+   4     12159.7  +0.000   -0.0  -
+M2 pair  agree  z N3  verdict
+   1-2  1.000   0.0  -
+   1-3  1.000   0.0  -
+   1-4  1.000   0.1  -
+   2-3  1.000   0.0  -
+   2-4  1.000   0.1  -
+   3-4  1.000   0.1  -
+cuts:    support / against
+   1234    1 / 0   
+   12|34   0 / 1   M1 1-3 fixed
+   123|4   1 / 0   
+   1|2|34  0 / 1   M1 1-3 fixed
+   1|23|4  0 / 1   M1 1-3 fixed
+   12|3|4  0 / 1   M1 1-3 fixed
+
+-- unique: words 35048, with a decomposition 9468
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1   1154.9  0.100    0.7   -1.3  +0.012   -1.4    1.4  0.094  -1.8   240  -
+   1-2   1936.8  0.099    0.5   -2.1  +0.008   -1.2   -2.0  0.096  -1.5   320  -
+   1-3   1392.3  0.100    0.7   -1.9  +0.012   -1.0    1.6  0.098   0.6   150  -
+   1-4   1101.9  0.100    0.9   -2.4  +0.014   -1.0    1.8  0.099   0.9    50  -
+   2-2    692.9  0.103   -0.7    0.4  +0.032   -0.9    0.3  0.098   0.4    45  -
+   2-3   1154.0  0.100    1.0   -1.9  +0.013   -1.9   -2.2  0.099   1.4   165  -
+   2-4    866.3  0.101    0.4   -2.0  +0.016   -1.4   -1.2  0.100   1.5   350  -
+   3-3    420.9  0.102   -0.2   -0.9  +0.021   -1.7    0.0  0.100   1.1   345  -
+   3-4    659.0  0.102    1.0   -2.1  +0.018   -1.7    1.1  0.099   1.0    75  -
+   4-4    254.0  0.104   -2.7   -1.7  +0.031    0.9    0.8  0.101   1.2    45  -
+M2 ring  weight   gain   z N3  turns
+   1      6101.3  +0.000    0.5  -
+   2      4810.7  +0.001    0.6  -
+   3      3622.0  +0.000    0.5  -
+   4      2837.0  +0.000   -0.0  -
+M2 pair  agree  z N3  verdict
+   1-2  0.985  -4.4  -
+   1-3  0.989 -11.2  -
+   1-4  0.993  -7.0  -
+   2-3  0.988  -2.9  -
+   2-4  0.993  -1.2  -
+   3-4  0.996  -3.6  -
+cuts:    support / against
+   1234    0 / 0   
+   12|34   0 / 0   
+   123|4   0 / 0   
+   1|2|34  0 / 0   
+   1|23|4  0 / 0   
+   12|3|4  0 / 0   
+
+=== book: THREAD PLANT cut 1234 share 0.1 ===
+shape: book by page; 207 pages, 4130 lines, 35048 words; reading remotefox (his pages: f49v, f58r, f66r, f85r1); layers none; units 207
+truth: turning rings none; pairs 1-2 fixed, 1-3 fixed, 1-4 fixed, 2-3 fixed, 2-4 fixed, 3-4 fixed
+
+-- weighted: words 35048, with a decomposition 35048
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1  21732.2  0.126   24.8   -2.6  +0.002   -2.8    0.6  0.124   3.0    15  -
+   1-2  13350.8  0.100    1.4   -1.3  +0.006    0.8   -2.0  0.097   0.2    20  -
+   1-3  30148.2  0.106    6.7   -0.3  +0.005   -0.7   -0.5  0.104   1.9   355  -
+   1-4  16892.5  0.103   -0.1   -2.3  +0.011    2.5    2.3  0.099   0.5   345  -
+   2-2   2045.1  0.102    1.4   -0.9  +0.014   -2.2    1.4  0.097   0.0   330  -
+   2-3   8962.3  0.101    1.3   -0.7  +0.006   -0.4   -3.0  0.099   0.8   100  -
+   2-4   4859.1  0.104   -2.1   -0.5  +0.008   -1.7   -2.3  0.101   1.3    35  -
+   3-3  10234.3  0.142   34.2   -1.3  +0.002   -2.1    0.5  0.140   2.9    15  -
+   3-4  11437.6  0.109    4.1   -1.1  +0.008   -1.4    0.2  0.095  -0.5   240  -
+   4-4   3147.0  0.186   27.7   -1.6  +0.004   -2.8    2.8  0.186   3.0     0  -
+M2 ring  weight   gain   z N3  turns
+   1     41256.4  +0.000    0.0  -
+   2     14224.5  +0.000   -0.0  -
+   3     27488.0  +0.000    0.0  -
+   4     15539.3  +0.000    0.0  -
+M2 pair  agree  z N3  verdict
+   1-2  1.000   0.0  -
+   1-3  1.000   0.0  -
+   1-4  1.000   0.0  -
+   2-3  1.000   0.0  -
+   2-4  1.000   0.0  -
+   3-4  1.000   0.0  -
+cuts:    support / against
+   1234    0 / 0   
+   12|34   0 / 0   
+   123|4   0 / 0   
+   1|2|34  0 / 0   
+   1|23|4  0 / 0   
+   12|3|4  0 / 0   
+
+-- cheapest: words 35048, with a decomposition 35048
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1   8841.5  0.101    1.0   -2.0  +0.025   -2.8    2.7  0.100   2.2   355  -
+   1-2   7390.7  0.101    1.6   -1.2  +0.015   -0.2   -2.2  0.098   0.7     5  -
+   1-3  14226.3  0.111   10.6    2.4  +0.020   -9.9   -3.0  0.109   3.1     5  -
+   1-4   7937.0  0.108    4.3   -0.6  +0.033   -5.4    0.6  0.108   2.7   355  -
+   2-2   1224.2  0.102   -0.9   -0.8  +0.025   -0.5    0.5  0.096  -0.9    45  -
+   2-3   5188.5  0.102    2.0   -0.6  +0.014   -2.8   -4.0  0.098   0.4   165  -
+   2-4   2707.4  0.105    0.4   -1.0  +0.019   -0.2   -2.3  0.103   1.6     5  -
+   3-3   4271.5  0.108    1.3   -1.6  +0.024  -11.7    1.2  0.104   2.4    15  -
+   3-4   5580.7  0.111    6.5   -0.4  +0.038   -2.3    0.4  0.109   2.8   355  -
+   4-4   1349.1  0.132   -0.8   -1.1  +0.042   -0.6    2.1  0.131   2.1     5  -
+M2 ring  weight   gain   z N3  turns
+   1     31143.4  +0.000    0.0  -
+   2     11784.8  +0.000   -0.0  -
+   3     21640.5  +0.000    0.0  -
+   4     12196.2  +0.000   -0.0  -
+M2 pair  agree  z N3  verdict
+   1-2  1.000   0.2  -
+   1-3  1.000   0.0  -
+   1-4  1.000   0.1  -
+   2-3  1.000   0.2  -
+   2-4  1.000   0.3  -
+   3-4  1.000   0.1  -
+cuts:    support / against
+   1234    0 / 0   
+   12|34   0 / 0   
+   123|4   0 / 0   
+   1|2|34  0 / 0   
+   1|23|4  0 / 0   
+   12|3|4  0 / 0   
+
+-- unique: words 35048, with a decomposition 9436
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1   1145.7  0.100    0.7   -1.5  +0.012   -1.1    1.8  0.095  -1.9   245  -
+   1-2   1930.7  0.099    0.3   -2.1  +0.009   -0.9   -2.7  0.097  -0.5   150  -
+   1-3   1380.2  0.100    0.9   -1.7  +0.012   -0.6    1.9  0.098   0.5   145  -
+   1-4   1096.1  0.101    1.2   -2.2  +0.014   -1.5    1.9  0.098   0.6    50  -
+   2-2    694.7  0.102   -1.4   -0.1  +0.032   -0.9    0.5  0.096  -0.6    45  -
+   2-3   1152.3  0.100    0.4   -1.6  +0.012   -2.5   -2.2  0.099   1.0   165  -
+   2-4    870.5  0.101   -0.6   -2.2  +0.015   -1.3   -1.3  0.098   0.8    40  -
+   3-3    418.5  0.102   -0.3   -1.0  +0.022   -1.1    0.5  0.097  -0.1   235  -
+   3-4    658.5  0.102    1.4   -1.7  +0.018   -2.4    1.3  0.099   0.6    75  -
+   4-4    255.8  0.105   -1.5   -2.1  +0.029   -0.8    1.1  0.098   0.1   165  -
+M2 ring  weight   gain   z N3  turns
+   1      6033.8  +0.000    0.1  -
+   2      4834.4  +0.001    0.5  -
+   3      3595.6  +0.000    0.2  -
+   4      2839.1  +0.000    0.0  -
+M2 pair  agree  z N3  verdict
+   1-2  0.991  -2.0  -
+   1-3  0.996  -3.4  -
+   1-4  0.996  -3.4  -
+   2-3  0.992  -0.9  -
+   2-4  0.994   0.1  -
+   3-4  0.997  -2.0  -
+cuts:    support / against
+   1234    0 / 0   
+   12|34   0 / 0   
+   123|4   0 / 0   
+   1|2|34  0 / 0   
+   1|23|4  0 / 0   
+   12|3|4  0 / 0   
+
+=== book: THREAD PLANT cut 12|34 share 0.15 ===
+shape: book by page; 207 pages, 4130 lines, 35048 words; reading remotefox (his pages: f49v, f58r, f66r, f85r1); layers none; units 207
+truth: turning rings [3, 4]; pairs 1-2 fixed, 1-3 turning, 1-4 turning, 2-3 turning, 2-4 turning, 3-4 fixed
+
+-- weighted: words 35048, with a decomposition 35048
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1  21899.6  0.126   24.1   -1.9  +0.002   -2.7    0.4  0.124   2.9    15  -
+   1-2  13060.2  0.100    1.2   -1.2  +0.006    0.7   -2.0  0.097   0.1    15  -
+   1-3  30360.3  0.103    3.5   -1.6  +0.008    2.8    1.9  0.100   1.0   315  -
+   1-4  16878.7  0.103   -1.3   -2.3  +0.013    4.3    3.1  0.094  -1.1    60  turning
+   2-2   1991.9  0.102    1.3   -1.2  +0.015   -1.3    1.5  0.096  -0.6   330  -
+   2-3   8836.3  0.101    1.3   -0.9  +0.006   -0.0   -3.3  0.098   0.6   100  -
+   2-4   4780.5  0.106   -1.3   -0.1  +0.006   -2.8   -3.1  0.100   0.9    35  -
+   3-3  10315.3  0.143   34.4   -1.6  +0.002   -1.3    1.1  0.141   3.0    15  -
+   3-4  11505.3  0.108    3.1   -1.4  +0.010    0.4    0.4  0.099   0.4   240  -
+   4-4   3133.3  0.187   27.6   -1.7  +0.005   -2.0    3.0  0.187   3.0     0  -
+M2 ring  weight   gain   z N3  turns
+   1     41432.7  +0.000    0.0  -
+   2     13952.6  +0.000    0.0  -
+   3     27677.2  +0.000    0.0  -
+   4     15465.6  +0.000    0.0  -
+M2 pair  agree  z N3  verdict
+   1-2  1.000   0.0  -
+   1-3  1.000   0.0  -
+   1-4  1.000   0.0  -
+   2-3  1.000   0.0  -
+   2-4  1.000   0.0  -
+   3-4  1.000   0.0  -
+cuts:    support / against
+   1234    0 / 1   M1 1-4 turning
+   12|34   1 / 0   
+   123|4   1 / 0   
+   1|2|34  1 / 0   
+   1|23|4  1 / 0   
+   12|3|4  1 / 0   
+
+-- cheapest: words 35048, with a decomposition 35048
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1   8895.4  0.101    0.8   -2.3  +0.025   -3.2    2.7  0.100   1.7    15  -
+   1-2   7164.2  0.100    0.7   -1.5  +0.014   -0.2   -2.1  0.098   0.3    10  -
+   1-3  14239.3  0.102    1.7   -1.3  +0.033    3.2    3.0  0.097  -0.1   190  -
+   1-4   7881.0  0.103    0.2   -2.4  +0.043    0.9    3.6  0.096  -0.5    75  -
+   2-2   1196.9  0.103    0.3    0.8  +0.024   -1.8    0.0  0.094  -1.2    45  -
+   2-3   5098.8  0.101    0.7   -1.2  +0.017   -0.4   -1.7  0.096  -0.6   245  -
+   2-4   2644.1  0.105    0.4   -0.9  +0.018   -0.6   -2.2  0.099   0.6    20  -
+   3-3   4253.2  0.105   -1.7   -2.1  +0.028  -10.1    2.5  0.102   1.8    15  -
+   3-4   5593.0  0.119   12.6    0.2  +0.032   -8.7   -0.8  0.119   3.2   355  -
+   4-4   1318.1  0.133   -0.1   -1.5  +0.035   -2.9    2.3  0.127   2.0    10  -
+M2 ring  weight   gain   z N3  turns
+   1     31226.9  +0.000    0.0  -
+   2     11525.8  +0.000    0.0  -
+   3     21777.5  +0.000    0.0  -
+   4     12083.8  +0.000   -0.0  -
+M2 pair  agree  z N3  verdict
+   1-2  1.000   0.0  -
+   1-3  1.000   0.0  -
+   1-4  1.000   0.1  -
+   2-3  1.000   0.0  -
+   2-4  1.000   0.1  -
+   3-4  1.000   0.1  -
+cuts:    support / against
+   1234    0 / 0   
+   12|34   0 / 0   
+   123|4   0 / 0   
+   1|2|34  0 / 0   
+   1|23|4  0 / 0   
+   12|3|4  0 / 0   
+
+-- unique: words 35048, with a decomposition 9367
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1   1144.6  0.100    1.0   -1.3  +0.013   -0.7    1.4  0.094  -1.9   175  -
+   1-2   1894.1  0.099    0.2   -2.3  +0.009   -1.2   -2.7  0.097  -0.4   155  -
+   1-3   1384.6  0.100    0.5   -2.0  +0.012   -0.7    1.5  0.098   0.4   145  -
+   1-4   1087.2  0.099   -0.1   -3.1  +0.014   -0.9    1.6  0.098   0.9    80  -
+   2-2    699.6  0.103   -1.3   -0.4  +0.033    0.1    0.6  0.094  -1.4    45  -
+   2-3   1141.7  0.100    0.1   -1.8  +0.013   -1.0   -1.9  0.099   1.3   225  -
+   2-4    858.9  0.100   -0.5   -1.8  +0.017   -0.7   -1.4  0.098   0.3    40  -
+   3-3    417.8  0.102   -0.3   -1.7  +0.023   -0.6    0.6  0.099   0.7   225  -
+   3-4    655.1  0.101    0.7   -1.9  +0.019   -1.6    1.0  0.098   0.6   265  -
+   4-4    251.5  0.106   -2.1   -2.1  +0.029    0.1    1.5  0.104   2.1    15  -
+M2 ring  weight   gain   z N3  turns
+   1      6028.9  +0.000    0.4  -
+   2      4776.6  +0.001    0.2  -
+   3      3585.7  +0.000    0.1  -
+   4      2818.9  +0.000   -0.0  -
+M2 pair  agree  z N3  verdict
+   1-2  0.993  -2.8  -
+   1-3  0.991  -9.4  -
+   1-4  0.995  -5.0  -
+   2-3  0.993  -2.0  -
+   2-4  0.997  -0.0  -
+   3-4  0.996  -3.5  -
+cuts:    support / against
+   1234    0 / 0   
+   12|34   0 / 0   
+   123|4   0 / 0   
+   1|2|34  0 / 0   
+   1|23|4  0 / 0   
+   12|3|4  0 / 0   
+
+=== book: THREAD PLANT cut 12|34 share 0.1 ===
+shape: book by page; 207 pages, 4130 lines, 35048 words; reading remotefox (his pages: f49v, f58r, f66r, f85r1); layers none; units 207
+truth: turning rings [3, 4]; pairs 1-2 fixed, 1-3 turning, 1-4 turning, 2-3 turning, 2-4 turning, 3-4 fixed
+
+-- weighted: words 35048, with a decomposition 35048
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1  21498.9  0.125   23.4   -1.8  +0.002   -2.4    0.8  0.123   3.0    15  -
+   1-2  13346.5  0.100    0.8   -1.4  +0.006    1.0   -1.7  0.097   0.1    95  -
+   1-3  30040.2  0.103    3.2   -1.6  +0.008    2.0    1.6  0.100   0.8   315  -
+   1-4  16659.5  0.103    0.4   -1.7  +0.012    2.1    2.0  0.094  -0.9    60  -
+   2-2   2119.1  0.102    2.4   -1.0  +0.013   -2.7    1.2  0.098   0.1   350  -
+   2-3   9128.1  0.101    1.3   -1.2  +0.006    0.1   -2.1  0.098   0.7   100  -
+   2-4   4885.7  0.105   -1.6   -0.3  +0.007   -2.5   -2.4  0.101   1.2    35  -
+   3-3  10333.2  0.144   35.9   -1.5  +0.002   -2.3    0.5  0.142   3.0    15  -
+   3-4  11508.4  0.108    3.7   -1.1  +0.009   -0.4    0.2  0.095  -0.6   240  -
+   4-4   3118.4  0.185   26.7   -1.5  +0.004   -3.1    2.2  0.185   3.0     0  -
+M2 ring  weight   gain   z N3  turns
+   1     41036.8  +0.000    0.0  -
+   2     14454.2  +0.000    0.1  -
+   3     27634.2  +0.000    0.0  -
+   4     15405.0  +0.000    0.0  -
+M2 pair  agree  z N3  verdict
+   1-2  0.999  -0.6  -
+   1-3  1.000   0.0  -
+   1-4  1.000   0.0  -
+   2-3  0.999  -0.6  -
+   2-4  0.999  -0.6  -
+   3-4  1.000   0.0  -
+cuts:    support / against
+   1234    0 / 0   
+   12|34   0 / 0   
+   123|4   0 / 0   
+   1|2|34  0 / 0   
+   1|23|4  0 / 0   
+   12|3|4  0 / 0   
+
+-- cheapest: words 35048, with a decomposition 35048
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1   8738.0  0.102    0.9   -3.0  +0.025   -3.0    3.9  0.100   1.3   330  -
+   1-2   7389.4  0.101    1.7   -0.9  +0.013   -1.4   -3.0  0.098   0.9    95  -
+   1-3  14092.0  0.101    0.5   -2.4  +0.032    2.2    2.9  0.094  -1.9   205  -
+   1-4   7792.5  0.104    0.4   -1.4  +0.038   -1.9    1.4  0.096  -0.2    80  -
+   2-2   1270.3  0.101   -1.3   -0.9  +0.026   -0.2    1.2  0.096  -0.5    45  -
+   2-3   5330.2  0.102    2.3   -0.4  +0.015   -1.7   -2.4  0.097  -0.3   165  -
+   2-4   2719.5  0.104   -0.3   -1.2  +0.018   -0.4   -1.9  0.102   1.3   345  -
+   3-3   4236.9  0.108    0.7   -2.4  +0.027  -10.6    2.9  0.106   2.5    15  -
+   3-4   5636.8  0.109    4.5   -1.8  +0.039   -3.0    1.3  0.106   2.3    10  -
+   4-4   1321.4  0.132   -1.4   -1.3  +0.037   -2.3    2.8  0.131   2.2    10  -
+M2 ring  weight   gain   z N3  turns
+   1     30927.0  +0.000    0.0  -
+   2     11989.1  +0.000   -0.0  -
+   3     21776.8  +0.000    0.0  -
+   4     12062.1  +0.000   -0.0  -
+M2 pair  agree  z N3  verdict
+   1-2  0.999  -0.7  -
+   1-3  1.000   0.0  -
+   1-4  1.000   0.0  -
+   2-3  0.999  -0.7  -
+   2-4  0.999  -0.7  -
+   3-4  1.000   0.0  -
+cuts:    support / against
+   1234    0 / 0   
+   12|34   0 / 0   
+   123|4   0 / 0   
+   1|2|34  0 / 0   
+   1|23|4  0 / 0   
+   12|3|4  0 / 0   
+
+-- unique: words 35048, with a decomposition 9413
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1   1164.9  0.100    0.3   -1.7  +0.012   -0.7    1.2  0.095  -1.9   250  -
+   1-2   1993.0  0.099    0.5   -2.1  +0.009   -0.9   -1.8  0.096  -1.1   320  -
+   1-3   1404.5  0.099   -0.1   -2.0  +0.013    0.2    2.4  0.098   0.6   150  -
+   1-4   1104.6  0.100    0.2   -3.1  +0.014   -0.9    1.4  0.097   0.2    80  -
+   2-2    752.6  0.101   -1.8   -1.2  +0.032   -0.0    0.7  0.097   0.1    45  -
+   2-3   1206.7  0.100    0.2   -2.0  +0.013   -1.2   -1.7  0.098   0.5   165  -
+   2-4    912.2  0.101   -0.2   -1.8  +0.016   -1.3   -1.4  0.098   0.3   205  -
+   3-3    427.2  0.102   -0.9   -0.9  +0.021   -0.9    0.6  0.100   1.0   125  -
+   3-4    669.3  0.102    1.3   -1.9  +0.018   -2.3    0.9  0.097  -0.0   265  -
+   4-4    258.0  0.105   -2.5   -2.1  +0.030    0.6    1.0  0.103   2.0    45  -
+M2 ring  weight   gain   z N3  turns
+   1      6075.3  +0.000    0.3  -
+   2      4982.3  +0.001    0.5  -
+   3      3629.6  +0.000    0.0  -
+   4      2844.8  +0.000    0.2  -
+M2 pair  agree  z N3  verdict
+   1-2  0.995  -1.6  -
+   1-3  0.996  -3.5  -
+   1-4  0.997  -3.0  -
+   2-3  0.996   0.0  -
+   2-4  0.996   0.0  -
+   3-4  0.999  -0.5  -
+cuts:    support / against
+   1234    0 / 0   
+   12|34   0 / 0   
+   123|4   0 / 0   
+   1|2|34  0 / 0   
+   1|23|4  0 / 0   
+   12|3|4  0 / 0   
+
+=== book: THREAD PLANT cut 1|23|4 share 0.15 ===
+shape: book by page; 207 pages, 4130 lines, 35048 words; reading remotefox (his pages: f49v, f58r, f66r, f85r1); layers none; units 207
+truth: turning rings [2, 3, 4]; pairs 1-2 turning, 1-3 turning, 1-4 turning, 2-3 fixed, 2-4 turning, 3-4 turning
+
+-- weighted: words 35048, with a decomposition 35048
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1  21674.6  0.126   24.8   -2.0  +0.002   -2.4    1.1  0.125   3.0    15  -
+   1-2  13198.3  0.100    1.2   -0.8  +0.006    1.2   -2.4  0.096  -0.6    20  -
+   1-3  30076.3  0.104    4.7   -1.3  +0.008    2.3    2.5  0.100   0.8   315  -
+   1-4  16800.4  0.102   -1.3   -2.4  +0.014    4.3    3.0  0.094  -1.2    60  -
+   2-2   2071.8  0.103    2.2   -0.4  +0.013   -2.2    0.4  0.097  -0.1   350  -
+   2-3   8897.9  0.102    2.3    0.2  +0.005   -1.0   -3.5  0.100   1.3   100  -
+   2-4   4848.9  0.105   -2.2   -0.3  +0.007   -1.8   -2.7  0.100   1.0    35  -
+   3-3  10230.8  0.145   36.7   -1.2  +0.002   -2.4    0.3  0.142   3.0    15  -
+   3-4  11511.8  0.109    4.0   -1.3  +0.010    0.4    0.5  0.090  -1.5   240  -
+   4-4   3148.7  0.186   26.7   -1.6  +0.005   -2.2    3.4  0.186   3.0     0  -
+M2 ring  weight   gain   z N3  turns
+   1     41202.4  +0.000    0.0  -
+   2     14239.5  +0.000    0.0  -
+   3     27510.3  +0.000    0.0  -
+   4     15553.3  +0.000    0.0  -
+M2 pair  agree  z N3  verdict
+   1-2  1.000   0.0  -
+   1-3  1.000   0.0  -
+   1-4  1.000   0.0  -
+   2-3  1.000   0.0  -
+   2-4  1.000   0.0  -
+   3-4  1.000   0.0  -
+cuts:    support / against
+   1234    0 / 0   
+   12|34   0 / 0   
+   123|4   0 / 0   
+   1|2|34  0 / 0   
+   1|23|4  0 / 0   
+   12|3|4  0 / 0   
+
+-- cheapest: words 35048, with a decomposition 35048
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1   8807.8  0.101    0.4   -2.4  +0.025   -2.4    2.5  0.100   2.0    15  -
+   1-2   7332.3  0.099    0.3   -2.5  +0.016    0.9   -1.7  0.096  -1.0   215  -
+   1-3  14061.9  0.101    0.7   -1.9  +0.035    5.2    4.8  0.096  -0.6   320  turning
+   1-4   7855.9  0.104    1.0   -2.1  +0.041    0.0    3.3  0.094  -1.2   105  -
+   2-2   1262.7  0.102   -1.0   -0.4  +0.025   -0.5    0.7  0.096  -0.6   345  -
+   2-3   5151.2  0.101    1.2   -1.5  +0.016   -1.2   -3.6  0.101   1.3   100  -
+   2-4   2715.7  0.104   -0.3   -1.7  +0.019   -0.2   -2.6  0.101   1.1   350  -
+   3-3   4229.6  0.111    2.2   -1.7  +0.023   -9.2    1.4  0.106   2.3    15  -
+   3-4   5624.7  0.106    1.0   -1.6  +0.047    3.3    2.3  0.097  -0.1   190  -
+   4-4   1328.3  0.131   -1.4   -1.6  +0.040   -1.3    3.0  0.128   2.1    10  -
+M2 ring  weight   gain   z N3  turns
+   1     31059.9  +0.000    0.0  -
+   2     11816.9  +0.000    0.0  -
+   3     21632.0  +0.000    0.0  -
+   4     12208.2  +0.000    0.0  -
+M2 pair  agree  z N3  verdict
+   1-2  1.000   0.0  -
+   1-3  1.000   0.0  -
+   1-4  1.000   0.0  -
+   2-3  1.000   0.0  -
+   2-4  1.000   0.0  -
+   3-4  1.000   0.0  -
+cuts:    support / against
+   1234    0 / 1   M1 1-3 turning
+   12|34   1 / 0   
+   123|4   0 / 1   M1 1-3 turning
+   1|2|34  1 / 0   
+   1|23|4  1 / 0   
+   12|3|4  1 / 0   
+
+-- unique: words 35048, with a decomposition 9483
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1   1162.7  0.099    0.0   -1.9  +0.013   -0.8    1.9  0.096  -1.4   165  -
+   1-2   1989.9  0.100    0.5   -2.1  +0.008   -1.2   -3.1  0.096  -0.8   155  -
+   1-3   1401.2  0.100    0.7   -2.2  +0.012   -1.1    1.5  0.098   0.3   150  -
+   1-4   1102.9  0.100   -0.0   -2.3  +0.014   -0.6    2.0  0.098   0.9    60  -
+   2-2    744.5  0.104    0.0    0.3  +0.030   -1.6    0.5  0.098   0.3   345  -
+   2-3   1201.6  0.100    0.0   -1.9  +0.013   -0.7   -1.4  0.098   0.6   340  -
+   2-4    904.0  0.100   -0.9   -1.9  +0.017    0.1   -1.1  0.097  -0.0    40  -
+   3-3    426.3  0.102    0.3   -1.6  +0.022   -1.6    0.7  0.098   0.5   235  -
+   3-4    666.2  0.101    0.4   -2.9  +0.019   -1.3    1.5  0.097  -0.0   265  -
+   4-4    255.6  0.104   -2.4   -2.3  +0.031    0.1    0.9  0.101   1.1   155  -
+M2 ring  weight   gain   z N3  turns
+   1      6116.1  +0.000    0.4  -
+   2      4953.7  +0.001    0.3  -
+   3      3666.2  +0.000   -0.0  -
+   4      2853.0  +0.000    0.0  -
+M2 pair  agree  z N3  verdict
+   1-2  0.986  -3.3  -
+   1-3  0.997  -2.7  -
+   1-4  0.997  -2.8  -
+   2-3  0.989  -1.7  -
+   2-4  0.988  -1.7  -
+   3-4  1.000   0.1  -
+cuts:    support / against
+   1234    0 / 0   
+   12|34   0 / 0   
+   123|4   0 / 0   
+   1|2|34  0 / 0   
+   1|23|4  0 / 0   
+   12|3|4  0 / 0   
+
+=== book: THREAD PLANT cut 1|23|4 share 0.1 ===
+shape: book by page; 207 pages, 4130 lines, 35048 words; reading remotefox (his pages: f49v, f58r, f66r, f85r1); layers none; units 207
+truth: turning rings [2, 3, 4]; pairs 1-2 turning, 1-3 turning, 1-4 turning, 2-3 fixed, 2-4 turning, 3-4 turning
+
+-- weighted: words 35048, with a decomposition 35048
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1  21380.6  0.126   24.5   -2.5  +0.003   -2.3    1.0  0.125   3.0   355  -
+   1-2  13145.7  0.100    1.2   -1.0  +0.006    0.8   -2.1  0.096  -0.7    20  -
+   1-3  29695.1  0.103    4.3   -2.3  +0.007    1.4    2.1  0.100   0.9   320  -
+   1-4  16461.9  0.103   -0.5   -2.0  +0.012    2.9    2.2  0.094  -1.2    30  -
+   2-2   2043.2  0.104    3.7   -0.5  +0.014   -2.2    1.2  0.099   0.7   350  -
+   2-3   8840.1  0.102    2.6    0.3  +0.005   -1.1   -3.3  0.100   1.2   100  -
+   2-4   4791.9  0.104   -2.2   -1.0  +0.008   -2.1   -1.3  0.101   1.3    35  -
+   3-3  10085.7  0.142   34.5   -1.6  +0.002   -2.2    0.6  0.140   2.9    15  -
+   3-4  11281.0  0.109    4.8   -1.3  +0.010    0.2    0.6  0.090  -1.5   240  -
+   4-4   3077.3  0.188   28.2   -2.2  +0.005   -2.6    3.3  0.188   3.0     0  -
+M2 ring  weight   gain   z N3  turns
+   1     41003.8  +0.000    0.0  -
+   2     14165.1  +0.000    0.0  -
+   3     27424.6  +0.000    0.0  -
+   4     15352.0  +0.000    0.0  -
+M2 pair  agree  z N3  verdict
+   1-2  1.000   0.0  -
+   1-3  1.000   0.0  -
+   1-4  1.000   0.0  -
+   2-3  1.000   0.0  -
+   2-4  1.000   0.0  -
+   3-4  1.000   0.0  -
+cuts:    support / against
+   1234    0 / 0   
+   12|34   0 / 0   
+   123|4   0 / 0   
+   1|2|34  0 / 0   
+   1|23|4  0 / 0   
+   12|3|4  0 / 0   
+
+-- cheapest: words 35048, with a decomposition 35048
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1   8707.6  0.103    2.4   -2.7  +0.023   -4.9    3.1  0.102   2.9   355  -
+   1-2   7263.8  0.099   -0.2   -1.9  +0.016    1.1   -2.2  0.096  -1.3   150  -
+   1-3  13929.7  0.101    0.3   -1.8  +0.032    1.9    3.5  0.095  -1.5   270  -
+   1-4   7650.1  0.102   -0.1   -2.7  +0.041   -1.7    3.7  0.095  -1.1    50  -
+   2-2   1219.8  0.103    0.2   -0.1  +0.026   -0.0    1.6  0.100   1.1   345  -
+   2-3   5088.5  0.103    2.2   -0.4  +0.015   -2.2   -5.4  0.100   1.1   100  -
+   2-4   2657.6  0.104   -0.3   -1.3  +0.019   -0.6   -2.6  0.102   1.2   350  -
+   3-3   4150.4  0.106   -1.6   -2.0  +0.027  -11.0    2.0  0.102   1.7    15  -
+   3-4   5487.7  0.106    0.7   -1.8  +0.045    1.4    1.7  0.095  -0.7    65  -
+   4-4   1297.8  0.137    2.6   -1.5  +0.038   -2.3    2.3  0.132   2.2    10  -
+M2 ring  weight   gain   z N3  turns
+   1     30935.2  +0.000    0.0  -
+   2     11710.4  +0.000    0.0  -
+   3     21596.4  +0.000    0.0  -
+   4     12031.0  +0.000    0.1  -
+M2 pair  agree  z N3  verdict
+   1-2  1.000   0.0  -
+   1-3  1.000   0.0  -
+   1-4  1.000   0.0  -
+   2-3  1.000   0.0  -
+   2-4  1.000   0.0  -
+   3-4  1.000   0.0  -
+cuts:    support / against
+   1234    0 / 0   
+   12|34   0 / 0   
+   123|4   0 / 0   
+   1|2|34  0 / 0   
+   1|23|4  0 / 0   
+   12|3|4  0 / 0   
+
+-- unique: words 35048, with a decomposition 9408
+M1 pair  weight    book   z N1   z N3    gain   z N1   z N3  drawn  z N2  mode  verdict
+   1-1   1167.8  0.100    0.1   -2.4  +0.013   -0.5    1.8  0.095  -1.9   240  -
+   1-2   1963.6  0.099    0.3   -2.5  +0.009   -1.2   -2.6  0.096  -1.1   320  -
+   1-3   1398.2  0.099   -0.0   -2.5  +0.013   -0.0    2.2  0.097  -0.5   265  -
+   1-4   1095.8  0.100    0.5   -2.4  +0.015   -0.7    1.5  0.098   1.0   285  -
+   2-2    716.4  0.104    0.3    0.0  +0.031   -1.2    0.7  0.102   1.3   345  -
+   2-3   1156.1  0.100    0.7   -1.8  +0.012   -2.0   -3.3  0.099   0.9   165  -
+   2-4    885.1  0.101    0.1   -1.5  +0.016   -0.9   -1.9  0.097  -0.4    40  -
+   3-3    418.3  0.101   -0.5   -1.5  +0.022   -1.2    0.5  0.095  -1.1   255  -
+   3-4    654.9  0.102    1.8   -1.9  +0.018   -2.3    0.8  0.099   0.6   250  -
+   4-4    252.9  0.106   -2.1   -2.4  +0.030    0.3    0.7  0.102   1.3    15  -
+M2 ring  weight   gain   z N3  turns
+   1      6115.2  +0.000    0.3  -
+   2      4863.7  +0.001    0.2  -
+   3      3610.8  +0.000    0.3  -
+   4      2827.2  +0.000   -0.0  -
+M2 pair  agree  z N3  verdict
+   1-2  0.994   0.0  -
+   1-3  0.996  -4.3  -
+   1-4  0.999  -1.0  -
+   2-3  0.995   0.5  -
+   2-4  0.995   0.6  -
+   3-4  0.996  -3.7  -
+cuts:    support / against
+   1234    0 / 0   
+   12|34   0 / 0   
+   123|4   0 / 0   
+   1|2|34  0 / 0   
+   1|23|4  0 / 0   
+   12|3|4  0 / 0   
+
+=== POWER: what the rule recovers on the plants ===
+scope  plant                          weighting  M1 pairs right/wrong/none  M2 turning rings found     cuts with no contradiction, most support
+book   thread 1234 0.15               weighted   0/0/6                       0 of 0, false 0               1234|12|34|123|4|1|2|34|1|23|4|12|3|4
+book   thread 1234 0.15               cheapest   1/0/5                       0 of 0, false 0               1234|123|4
+book   thread 1234 0.15               unique     0/0/6                       0 of 0, false 0               1234|12|34|123|4|1|2|34|1|23|4|12|3|4
+book   thread 1234 0.1                weighted   0/0/6                       0 of 0, false 0               1234|12|34|123|4|1|2|34|1|23|4|12|3|4
+book   thread 1234 0.1                cheapest   0/0/6                       0 of 0, false 0               1234|12|34|123|4|1|2|34|1|23|4|12|3|4
+book   thread 1234 0.1                unique     0/0/6                       0 of 0, false 0               1234|12|34|123|4|1|2|34|1|23|4|12|3|4
+book   thread 12|34 0.15              weighted   1/0/5                       0 of 2, false 0               12|34|123|4|1|2|34|1|23|4|12|3|4
+book   thread 12|34 0.15              cheapest   0/0/6                       0 of 2, false 0               1234|12|34|123|4|1|2|34|1|23|4|12|3|4
+book   thread 12|34 0.15              unique     0/0/6                       0 of 2, false 0               1234|12|34|123|4|1|2|34|1|23|4|12|3|4
+book   thread 12|34 0.1               weighted   0/0/6                       0 of 2, false 0               1234|12|34|123|4|1|2|34|1|23|4|12|3|4
+book   thread 12|34 0.1               cheapest   0/0/6                       0 of 2, false 0               1234|12|34|123|4|1|2|34|1|23|4|12|3|4
+book   thread 12|34 0.1               unique     0/0/6                       0 of 2, false 0               1234|12|34|123|4|1|2|34|1|23|4|12|3|4
+book   thread 1|23|4 0.15             weighted   0/0/6                       0 of 3, false 0               1234|12|34|123|4|1|2|34|1|23|4|12|3|4
+book   thread 1|23|4 0.15             cheapest   1/0/5                       0 of 3, false 0               12|34|1|2|34|1|23|4|12|3|4
+book   thread 1|23|4 0.15             unique     0/0/6                       0 of 3, false 0               1234|12|34|123|4|1|2|34|1|23|4|12|3|4
+book   thread 1|23|4 0.1              weighted   0/0/6                       0 of 3, false 0               1234|12|34|123|4|1|2|34|1|23|4|12|3|4
+book   thread 1|23|4 0.1              cheapest   0/0/6                       0 of 3, false 0               1234|12|34|123|4|1|2|34|1|23|4|12|3|4
+book   thread 1|23|4 0.1              unique     0/0/6                       0 of 3, false 0               1234|12|34|123|4|1|2|34|1|23|4|12|3|4
+
+took 608 s
