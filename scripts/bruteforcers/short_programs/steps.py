@@ -76,6 +76,8 @@ RESETS = {"letter": ("word", "line"), "word": ("line",)}
 DELTAS = {"next": 1, "prev": 3, "opp": 2}
 DRIVES = ("place", "placeset", "gallowsplace", "len", "gallows")
 PLACE_DRIVES = ("place", "placeset", "gallowsplace")
+# A phase that settles: the first letter of a word on the first phase, every letter after it on the last (state_cuts.py).
+TAIL = "tail"
 MAX_PERIOD = 4
 EDGE_N = 6
 BY_THREAD = ("before", "after", "beforex", "afterx", "unit", "unitbefore", "unitafter")
@@ -250,6 +252,8 @@ class Walk:
         """The phase after a letter is written (the plant's side of what the reading's program does)."""
         if self.drive is None:
             return (phase + self.step) % self.phases if self.clock == "letter" else phase
+        if self.drive == TAIL:
+            return self.phases - 1
         return (phase + drive_of(self.drive, place, piece)) % QUARTERS if self.drive != "placeset" else place % QUARTERS
 
 

@@ -81,6 +81,7 @@ def compiled_walk(n_settings: int, choices: int, walk: st.Walk, drive_table: tup
         "gallowsplace": "TAB g, DRV, letter\n  ADD W, W, g, #1, 4",
         "len": "TAB g, DRV, q\n  ADD W, W, g, #1, 4",
         "gallows": "TAB g, DRV, q\n  ADD W, W, g, #1, 4",
+        st.TAIL: f"MOV W, #{walk.phases - 1}",
     }[walk.drive]
     if walk.reset == "word":
         word0 = "MOV W, #0"

@@ -348,6 +348,8 @@ FAMILY_SAMPLES = {
     "wheel_vm_power": ["wheel_vm_power_A_01_0of4", "wheel_vm_power_C_20_7of8"],
     "f58r_blind": ["f58r_blind_w1_0000", "f58r_blind_w1_0211"],
     "short_programs": ["short_programs_w1_0000", "short_programs_w1_0004", "short_programs_w1any_0001"],
+    "short_programs_w3cutfirst": ["short_programs_w3cutfirst_before-sign_0000", "short_programs_w3cutfirst_wprev2-afterx_0003"],
+    "short_programs_w3cutturns": ["short_programs_w3cutturns_after-wprev2_0001", "short_programs_w3cutturns_item-sign_0000"],
     "short_programs_w2": ["short_programs_w2fix_opp_0000", "short_programs_w2fix_ip1_0002"],
     "short_programs_w2walk": ["short_programs_w2step_im1_0011", "short_programs_w2drive_opp_0014"],
     "short_programs_w2cut": ["short_programs_w2cut_ip1_0019", "short_programs_w2cut_opp_0000"],

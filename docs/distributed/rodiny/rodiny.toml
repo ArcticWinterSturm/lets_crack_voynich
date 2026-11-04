@@ -1678,6 +1678,28 @@ remotefox = "Program z jeho omezeného prostoru (fáze A bez kroku, B krok, C za
 agent = "Úspěch = vítěz přečte ≥ 0,3 písmen a ≥ 2× náhoda (náhoda = čtení proti textu posunutému o 7 slov), ne pravý program první (controller 27. 10.); prostor hledání = pravý + všichni sousedé o osu + náhodný výběr fáze (A 120, B 60, C 60 programů), ne celá fáze; jednotka písmeno a bez 1|2|3|4 (počátek D2 by hledání znásobil 17×); písař přes box.control.scribe 4 % + F 0,1 (controller); text = latina, kterou latinský model neviděl (agent 27. 10.)."
 
 [[family]]
+id = "short_programs_w3cutfirst"
+pattern = '^short_programs_w3cutfirst_[a-z0-9]+-[a-z0-9]+_\d{4}$'
+title = "short programs · state cut · A then B"
+description = "wave 3 of the short programs over f58r: programs on one quarter whose copied item is cut by one of two fixed cuts A and B (12 rules: the whole item, the sign under the thread, the 7 cuts by the thread, the windows of 2 and 3 signs across it) and a state says which: the first piece of every word by A, the rest of the word by B; the phase is a register of the VM2 reading beside the setting; the pair A-B in the job's name"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_statecut.py run --family first:<A>:<B> (scripts/short_programs_w3cut.json, state_cuts.py); jobs data/short_programs_w3cutfirst_jobs.txt, names short_programs_w3cutfirst_<A>-<B>_NNNN. Verdict short_programs_statecut_floor.py; practical test statecut_practical.py (data/results/2026-11-04_short_programs_statecuts/). Its own registration, waves 1 and 2 untouched."
+remotefox = "„opiš dva nebo tři znaky pod nití, v podstatě odřízni nití doprava nebo doleva“, „oil a tak je v rukopisu fakt málo“, v textu vedle sebe skoro celá slova i krátké kusy (3. 11. 2026); „udělal bych to pozpátku, ale všechno“ (4. 11.)."
+agent = "Řez řízený stavem = kniha s fází slova jako registr čtení, A a B z 9 hlavních pravidel a oken 2/3 znaků (12), každá dvojice rodina (agentka 3. a 4. 11.); jen pevný kvadrant, `any` ne (agentka 4. 11.: jeho čísla jsou nafouklá); dvojice, kde mají A a B tutéž knihu, se nevypisuje; `sign` skládá skoro cokoli, čte se zvlášť; P-A, mezera `letter`."
+
+[[family]]
+id = "short_programs_w3cutturns"
+pattern = '^short_programs_w3cutturns_[a-z0-9]+-[a-z0-9]+_\d{4}$'
+title = "short programs · state cut · A/B turns"
+description = "wave 3 of the short programs over f58r: as short_programs_w3cutfirst, the two cuts taking turns letter by letter, the phase running on across words from any start of a paragraph (chosen again after a word not read); the unordered pair A-B in the job's name"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_statecut.py run --family turns:<A>:<B>; jobs data/short_programs_w3cutturns_jobs.txt, names short_programs_w3cutturns_<A>-<B>_NNNN. Verdict short_programs_statecut_floor.py."
+remotefox = "Jako short_programs_w3cutfirst."
+agent = "Střídání po písmeni = cesta p12.letter nad dvěma pravidly (agentka 4. 11.); ostatní jako short_programs_w3cutfirst."
+
+[[family]]
 id = "short_programs_w2cut"
 pattern = '^short_programs_w2cut_(opp|ip1|im1|ep1|em1)_\d{4}$'
 title = "short programs · e/i step · fixed cuts"
