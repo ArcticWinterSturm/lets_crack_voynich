@@ -67,10 +67,52 @@ Každá jako postup pro člověka se svíčkou, s tím, co předpovídá na f66r
 
 Nic jsem nezařazovala. Tři návrhy, od nejlevnějšího.
 
-**A. Souhlas sloupce f66r s nastavením, které si zvolí čtení (jazyk nerozhoduje).** Každý program vlny 1 (`scripts/short_programs_w1.json`, 11 498) přečíst na f66r jednou s volným nastavením **po řádku** (řádky jako oddíly, `reading.page_of` je bere), klíč společný stránce (rovnák jako dnes). Ze zvolených nastavení pak bez dalšího počítání: kolik řádků má zvolené místo řady = místo znaku sloupce + k (mod 17) pro nejlepší k, a totéž se sloupcem rozdaným mezi řádky (tisíce nul zadarmo), u `f`/`p` i polovina kola. Pravý program a pravý výklad sloupce dá shodu nad nulou, aniž by se cokoli četlo latinsky; je to druhá nezávislá míra vedle V. Cena: odhad jedno čtení f66r (319 tokenů) ~70 až 110 s, tedy ~250 až 350 jádro-hodin za celou vlnu 1. Před poolem praktický test: plant zašifrovaný se zasazeným sloupcem (posun k, reset na `o`) musí shodu ukázat. Chybí: čtení po řádku místo po odstavci ověřit na kulaté cestě.
+**A. Souhlas sloupce f66r s nastavením, které si zvolí čtení (jazyk nerozhoduje).** Každý program vlny 1 (`scripts/short_programs_w1.json`, 11 498) přečíst na f66r jednou s volným nastavením **po řádku** (řádky jako oddíly, `reading.page_of` je bere), klíč společný stránce (rovnák jako dnes). Ze zvolených nastavení pak bez dalšího počítání: kolik řádků má zvolené místo řady = místo znaku sloupce + k (mod 17) pro nejlepší k, a totéž se sloupcem rozdaným mezi řádky (tisíce nul zadarmo), u `f`/`p` i polovina kola. Pravý program a pravý výklad sloupce dá shodu nad nulou, aniž by se cokoli četlo latinsky; je to druhá nezávislá míra vedle V. Cena: odhad jedno čtení f66r (319 tokenů) ~70 až 110 s, tedy ~250 až 350 jádro-hodin za celou vlnu 1. Před poolem praktický test: plant zašifrovaný se zasazeným sloupcem (posun k, reset na `o`) musí shodu ukázat. Chybí: čtení po řádku místo po odstavci ověřit na kulaté cestě. **Upřesnění večer (oddíl 5):** kulatá cesta po řádcích funguje (plant 20 z 32 nastavení zpět), ale souhlas se sloupcem má malou sílu (p ~0,01 i v příznivém případě) a nastavení po řádku má smysl jen u programu, kde se tabulky mezi místy opravdu liší (do dvou kroků nejvýš 38 z 68 míst). Cena se změnila na 1 563 programů do dvou kroků s pevnými řezy, ~50 až 75 s rychlým rovnákem, ~25 až 30 jádro-hodin.
 
 **B. Vlna dvou natočení s vazbou na f66r** (až agentka dvou natočení dodá `two_turns.py` do `blind_v2`). Rozdělení `1|2|34` a `1|23|4`, natočení prstence 1 proti 2 jako druhý registr; pro ř. 12–13 a 25–26 pevně nula (H2), u ř. 13 i posun o čtvrtinu. Jako omezení je to levné: zúží druhý registr ze 68 na 1 až 2 hodnoty na čtyřech řádcích. Velikost se odvodí z ceny jejich vlny, sama nic nepřidává.
 
 **C. Znaky jako instrukce (příští rodina na stole) s vodítkem z f66r.** Přiřazení {169, 170, 171, 172, `v`} → operace {klik +1, klik −1, další čtvrtina, předchozí čtvrtina, přepni výstupní prstenec, reset}: 6⁵ = 7 776 přiřazení; když se z f66r vezme `o` = reset a 172 ≡ druhá strana švu (taky reset), zbude 6⁴ = 1 296 nad každým programem. Na f66r navíc přečíst sloupec jako posloupnost týchž operací (H3, H4) a ptát se, jestli program se zasazenými operacemi čte f66r líp než se sloupcem zamíchaným.
 
-Skripty: `addr.py`, `linequad.py`, `drift.py`, `zeroalign.py`, `vmcol2.py`, `salydemo.py` v `/tmp/kolo_pouziti.oqFD/` (dočasné, tmpfs); výpisy tamtéž. Kdyby se z něčeho mělo stát měření, patří do `scripts/analysis/f66r/` s registrací a kontrolou.
+## 5. Pokračování 4. 11. večer: sloupec jako posloupnost operací (H3, H4) čtením zpět
+
+Po zápisu výš (na pokyn controllera: hrát dál s H3/H4, `try` smím, na `steps.py`, `geometry_vm` a dvě natočení nesahat).
+
+**Test bez pravidla** (`colops.py`). Řádky f66r jako oddíly rovnáku: každý řádek dostane vlastní nastavení, klíč (záměna místo → písmeno) je společný stránce, rozhoduje `exact` jako ve vlnách. Ze zvolených nastavení se spočítá, nic se nečte latinsky:
+- `rel`: dvojice řádků se stejným znakem sloupce (ne `o`), u kterých je posun zobáčku od předchozího řádku stejný (mod 68; přes prázdný řádek `o` se posun nepočítá);
+- `o`: dvojice řádků se znakem `o` (ř. 2, 7, 29) se stejným nastavením (reset na tutéž polohu);
+- `abs` vedle: dvojice se stejným znakem a stejným místem řady mod 17 (tvar H1 a I245, absolutní poloha).
+Nula: znaky sloupce rozdané mezi 32 řádků textu (prázdné řádky `o` zůstávají), 2 000×, stejná zvolená nastavení. Pravidlo, který znak dělá jaký posun, se nehádá: stačí, že stejný znak dělá pokaždé totéž.
+
+**Kontrola:** plant z latiny zapsaný programem po řádcích f66r, nastavení řízené sloupcem (`o` = výchozí poloha p0, prázdný řádek `o` taky; každý jiný znak = jeden pevný posun, různý pro různé znaky, losovaný tak, aby každý řádek ztratil nejvýš 0,2 písmen); proti tomu plant s náhodným nastavením na řádek. Program brány (`q1+next2+thread4+item`) má v rodině nastavení jen 13 platných míst z 68 a posuny se do nich nevejdou, kontrola proto běží na programech se všemi 68 místy platnými a výstupem na otočném prstenci (`q4+thread3+opposite+item` …).
+
+**Předpověď (zapsaná před čísly):** na plantu řízeném sloupcem `rel` + `o` vysoko nad nulou (p < 0,01), na náhodném plantu kolem nuly. Na f66r: kdyby sloupec byl posloupnost operací a program byl blízko pravého, čekám u několika programů `rel` + `o` nad nulou a `abs` ne; čekám ale spíš nic, protože programy do dvou kroků nejspíš pravý program nejsou a čtení s volným klíčem na 32 krátkých oddílech volí nastavení málo jistě. Výsledek „nic“ bez prošlé kontroly bude slabé.
+
+**Kontrola, co vyšlo** (jeden los, seed 1, plant 32 řádků ve tvaru f66r, nula 2 000 rozdání):
+- **Napřed moje chyba:** první kontrola (`q4+thread3+opposite+item`) losovala rodinu nastavení, ve které se točí disk, který program nepoužívá (pravá tabulka byla totožná u 71 z 273 nastavení). Rovnák pak „netrefil“ ani jedno nastavení (0 z 32), ale nebylo co trefit. Plant teď bere jen rodinu, kde se tabulky mezi platnými místy liší (aspoň 90 %). Pro programy bez `find` to splní nejvýš 38 míst z 68 (`q1+below+bench2+item`, `12|34`, zobáček `v` prstence 3); se všemi 68 platnými a různými není žádný program do dvou kroků.
+- **Plant řízený sloupcem**, `q1+below+bench2+item`: pravá nastavení `rel` 18 (nula 0,93), `o` 3 (0,09), `abs` 3 (2,36, nic, jak má). Přečtená: správně 20 z 32 řádků, `rel` 2 (nula 0,15, p 0,009), `o` 0, `rel+o` 2 (0,20, p 0,015).
+- **Plant s náhodným nastavením na řádek**: přečtená správně 21 z 32, `rel+o` 0 (p 1,0).
+- **Co to znamená:** míra pravý sloupec pozná a falešný ne, ale síla je malá. Posun je správně, jen když vyjdou oba sousední řádky, takže z 21 pravých dvojic zbudou 2, a tři resety `o` se ztratí všechny. I v příznivém případě (program, kterým plant psal, a čisté čtení) je to p ~0,01; s chybami písaře, cizím programem nebo řezy bude míň. Kontrola prošla jen na hraně.
+
+**Kontroly na poolu** (`try` `…_af757a`, losy 1 až 3, dva programy; los 3 se sloupcem nenašel posuny, při kterých by každý řádek zůstal platný):
+- **Plant řízený sloupcem, 4 ze 4 poznané:** `q1+below+bench2+item` `rel+o` p 0,015 a 0,0015 (zpět 20 a 19 z 32 nastavení); s pevným řezem `q1+below+bench2+unit` p 0,0005 a 0,0005 (zpět 29 a 32 z 32, u losu 2 vrácený celý sloupec: `rel` 18, `o` 3).
+- **Náhodný plant, 0 z 6 falešně:** p 1,0 u všech.
+- `abs` (stejný znak → stejné místo) na plantu řízeném posuny nikdy nevyskočí, jak má.
+- **Kontrola prošla.** S řezem je míra silná, protože řez čte víc slov a rovnák pak trefí skoro všechna nastavení.
+
+**f66r, vzorek 121 programů** (`try` `…_7f3c6c` a `…_d3b47b`, díly 0 a 13 z 26 seznamu 1 563 programů do dvou kroků s výstupem položka, znak a pět pevných řezů; rychlý rovnák; jeho čtení z papíru):
+- **Čtou málo:** medián 0,18 slov, nejvýš 0,59. Žádný program nečte f66r tak, aby šlo o čtení.
+- **`rel+o` (sloupec jako operace):** p ≤ 0,05 u 4 ze 121 (3,3 %, čekáno 5 %), p ≤ 0,01 u 3. Ty tři jsou jedno a totéž čtení pod třemi jmény (`q1+prev2+find4+before`, `q4+find4+find4+before`, `q4+thread3+find4+unitbefore`, V −8 971, 0,19 slov), tedy jedno čtení, ne tři. Programů čtoucích aspoň polovinu slov je 8 a žádný nemá p ≤ 0,05.
+- **`abs` (stejný znak → stejné místo, tvar H1 a I245):** p ≤ 0,05 u 8 ze 121, p ≤ 0,01 u 4. Totéž čtení má `abs` 10 proti nule 3,9 (p 0,004): **všechny čtyři řádky se znakem `d` (ř. 6, 12, 18, 32) dostaly totéž nastavení (zobáček na místo 37) a tři ze čtyř řádků s `f` (8, 16, 20) jiné společné (18).** Nastavení 37 má ale 6 řádků z 32 a každý řádek čte 1 až 4 slova z 8 až 11. Pravděpodobnost, že čtyři `d` padnou na tutéž šestici, je 15 ku 35 960 (0,04 %), ale je to nejlepší ze 16 znaků a ~40 různých čtení, vybrané po prohlédnutí: po korekci zhruba čtvrtina.
+- **Stabilita, padá.** Totéž čtení plným rovnákem (ne rychlým), losy 2 a 3: stejné V −8 971, ale jiná nastavení (`d`-řádky 38, 19, 38, 38; `abs` p 0,28, `rel+o` p 0,21). Řádek, který čte 1 až 4 slova, má mezi nastaveními remízu a rovnák volí jedno z rovnocenných. Shoda `d`-řádků byla remíza, ne sloupec.
+
+**Verdikt oddílu 5:**
+- **Míra souhlasu sloupce s nastavením po řádku funguje.** Kontrola prošla (s řezem 2 ze 2 plantů s p 0,0005, náhodné 0 z 6).
+- **Na f66r ve vzorku 121 programů do dvou kroků nic nad náhodu.** Jediný kandidát se rozpadl na remíze.
+- **Slabé, ne ne:** programy čtou f66r z 18 % (medián). Nastavení řádku, který skoro nic nepřečte, není nastavení, takže míra je silná jen u programu, který stránku čte. H3 a H4 zůstávají hypotézy; touhle cestou je otestuje až program, který f66r opravdu přečte.
+
+**Co z toho do poolu (upřesňuje A v oddílu 4):**
+- Míra je hotová a levná, jde jako **sloupec navíc k jakékoli vlně na f66r**, ne jako vlastní vlna. Ze záznamu stačí nastavení po řádku. Řádky jako oddíly mění čtení jen v tom, že se nastavení volí po řádku, ne po odstavci.
+- **Samostatná vlna celých 1 563 programů** (~25 až 30 jádro-hodin) by podle vzorku dala totéž, co vzorek: programy, které f66r nečtou. Nedoporučuji ji, dokud není program, který f66r čte aspoň z poloviny.
+- **Řádky s malým čtením vyloučit nebo vážit:** nastavení řádku započítat, jen když řádek čte aspoň 3 slova, a remízy (víc nastavení se stejnou hodnotou) brát jako „neurčeno“. Jinak míra chytá remízy, jako v kandidátovi výš.
+
+Skripty: `addr.py`, `linequad.py`, `drift.py`, `zeroalign.py`, `vmcol2.py`, `salydemo.py`, `colops.py` (módy `plant`, `controls`, `batch`, `page`; na poolu jako `try_colops.py`) v `/tmp/kolo_pouziti.oqFD/`; výstupy `try` v `data/try/try_try-colops_20261104T19400*` (dočasné, tmpfs); výpisy tamtéž. Kdyby se z něčeho mělo stát měření, patří do `scripts/analysis/f66r/` s registrací a kontrolou.
