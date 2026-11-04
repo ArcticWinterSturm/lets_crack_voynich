@@ -28,6 +28,8 @@ RemoteFox 2. 11. 2026: „zkusit prostě programy délky 1-3 co nejsou úplně r
 | `short_programs_statecut_floor.py` | výstup vlny 3 na koukání, jako floor vlny 1, rodina = druh a dvojice pravidel, u každého kusu řez A / B |
 | `statecut_practical.py` | praktický test (práh `practical.py`) přes všechny rodiny vlny 3, rezerva pravdy (míra `reserve.py`), kontrolní čísla po rodinách |
 | `short_programs_ei_floor.py` | výstup vlny 2 na koukání, jako `short_programs_floor.py` (z něj bere tabulky, z, latinku, shozené, `q-`): rodina = rodina vlny 1 + varianta, u odstavců stav (opsaný / variovaný), checkpoint jiné registrace odmítne |
+| `tolerance.py` | druhý stupeň: klíč a nastavení z přesného čtení, pak `reading.SCRIBE_TOLERANCE` jen u slov, která přesné čtení nepřečetlo, a jen slovo nejvýš 1 úpravu od napsaného (`MAX_EDITS`; volné `loose` vedle); zachráněná slova s úpravami `x>y`, `-x`, `+y`; každý floor ho ukáže s `--tolerant` |
+| `retolerant.py` | druhý stupeň jako krok nad hotovými checkpointy kterékoli vlny, s vlastní registrací (vstupní body ani `score_program` se nemění, registrace vln platí): `run` (nejlepší podle přesného V, kandidáti, `--families`), `practical` (planty `practical.py` čisté i s chybami písaře); výsledky [2026-11-04_short_programs_tolerance](../../../data/results/2026-11-04_short_programs_tolerance/README.md) |
 
 ## Co měření změnilo proti návrhu
 

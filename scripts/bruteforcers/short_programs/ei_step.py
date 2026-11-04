@@ -672,6 +672,9 @@ def write(
     plant.write with the state of the step beside the walk's phase: the column of the quarter, then of the variant the
     state picks. A letter that cannot be written in that column is left out and moves no counter. Also per word the
     variants used (1 varied).
+
+    Raises:
+        ValueError: The plain text ran out (plant.next_letter).
     """
     rng = random.Random(seed)
     permutation = np.random.default_rng(seed).permutation(pl.ALPHABET) if permutation is None else permutation
@@ -706,7 +709,7 @@ def write(
             may: list[frozenset[int]] = []
             used: list[int] = []
             while len(pieces) < length:
-                place = int(permutation[next(source)])
+                place = int(permutation[pl.next_letter(source, written + left_out)])
                 quarter = walk.path[phase] if walk is not None else 0
                 v = step.pattern[quarter if step.clock == "quarter" else state]
                 column = table[:, quarter, v]

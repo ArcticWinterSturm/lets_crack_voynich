@@ -204,19 +204,19 @@ def ei_reserve_of(job: tuple) -> str:
         else:
             choose = pl.favourable_draw if favourable else pl.valid_draw
             settings, permutation = choose(write_book, text, seed, planted.walk)
+        made = pl.write(
+            ctx.universe,
+            write_book,
+            settings,
+            pl.lengths_of(ctx.sections),
+            text,
+            seed,
+            permutation=permutation,
+            walk=planted.walk,
+            lines=_WORKER["lines"],
+        )
     except ValueError as e:
         return f"{name} | {variation} | {seed} | {reader} | no draw: {e}"
-    made = pl.write(
-        ctx.universe,
-        write_book,
-        settings,
-        pl.lengths_of(ctx.sections),
-        text,
-        seed,
-        permutation=permutation,
-        walk=planted.walk,
-        lines=_WORKER["lines"],
-    )
     plant = ctx.with_page(made.sections)
     program = planted.program if isinstance(planted, ei.ParaProgram) else planted
     para = ei.ParaProgram(program, variation)

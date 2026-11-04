@@ -30,6 +30,7 @@ from box.battery import models
 from bruteforcers.short_programs import reading as rd
 from bruteforcers.short_programs import scoring as sc
 from bruteforcers.short_programs import straighten as sg
+from bruteforcers.short_programs import tolerance as tl
 from bruteforcers.short_programs import state_cuts as sx
 from bruteforcers.short_programs import short_programs_floor as floor
 from bruteforcers.short_programs import short_programs_statecut as wave
@@ -64,7 +65,7 @@ def main() -> None:
     floor.print_table(across, names)
     best += [r for r in across if r not in best]
     shown = floor.to_read(best, table.rows, args.read, args.families)
-    print_readings(shown)
+    print_readings(shown, args.tolerant)
     print(floor.verdict(table.rows, args.gate))
 
 
@@ -121,7 +122,7 @@ def read_checkpoints(patterns: list[str], registration: str) -> tuple[Table, lis
     return table, names
 
 
-def print_readings(shown: list[floor.Row]) -> None:
+def print_readings(shown: list[floor.Row], tolerant: bool = False) -> None:
     """The read-out on the wave's context under the job's substitution and settings, the value checked against the record."""
     ctx = sx.context()
     latin = models.latin()
@@ -130,7 +131,8 @@ def print_readings(shown: list[floor.Row]) -> None:
         program = sx.program_named(r.program)
         book = ctx.book(program)
         mapping = np.array(r.mapping)
-        got = sg.read_under(ctx.universe, book, ctx.page, mapping, r.settings, latin, ctx.ties, ctx.reader(program))
+        reader = ctx.reader(program)
+        got = sg.read_under(ctx.universe, book, ctx.page, mapping, r.settings, latin, ctx.ties, reader)
         if abs(got.value - r.value) > floor.VALUE_TOLERANCE:
             raise ValueError(f"{r.program}: the value read here {got.value:.2f} is not the job's {r.value:.2f}")
         print(f"\n#{rank + 1} {r.program} ({r.family}): {program.describe()}")
@@ -140,6 +142,9 @@ def print_readings(shown: list[floor.Row]) -> None:
         floor.print_paragraph(ctx.sections[0], got, mapping)
         print(f"  cut per piece (A / B), paragraph 1: {cut_marks(got)}")
         print(f"  words on q-: {sc.qo_repeats(ctx.sections, got)}")
+        if tolerant:
+            stage = tl.second_stage(ctx.universe, book, ctx.page, mapping, r.settings, latin, ctx.ties, reader, got)
+            tl.print_second(ctx.sections[0], stage, mapping, latin)
         progress.advance(1, r.program)
     progress.finish()
 

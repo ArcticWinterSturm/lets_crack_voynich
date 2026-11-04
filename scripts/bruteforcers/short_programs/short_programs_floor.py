@@ -49,6 +49,7 @@ from bruteforcers.short_programs import steps as st
 from bruteforcers.short_programs import reading as rd
 from bruteforcers.short_programs import scoring as sc
 from bruteforcers.short_programs import straighten as sg
+from bruteforcers.short_programs import tolerance as tl
 from bruteforcers.short_programs import short_programs as lamac
 
 HOLDS_Z = 3.0
@@ -169,7 +170,7 @@ def main() -> None:
     print_table(across, names)
     best += [r for r in across if r not in best]
     shown = to_read(best, table.rows, args.read, args.families)
-    print_readings(shown, len(shown))
+    print_readings(shown, len(shown), args.tolerant)
     print(verdict(table.rows, args.gate))
 
 
@@ -185,6 +186,11 @@ def parse_args() -> argparse.Namespace:
     )
     p.add_argument(
         "--families", action="store_true", help="also read out the best program by V of every family after the top"
+    )
+    p.add_argument(
+        "--tolerant",
+        action="store_true",
+        help="under every read-out also the second stage: the same key and settings with the scribe's slips (tolerance.py)",
     )
     return p.parse_args()
 
@@ -298,11 +304,11 @@ def print_table(best: list[Row], names: list[str]) -> None:
         )
 
 
-def print_readings(best: list[Row], count: int) -> None:
+def print_readings(best: list[Row], count: int, tolerant: bool = False) -> None:
     """
     The read-out: the same reading the job found, under its substitution and the settings it chose, the path's value
     checked against the record. A program with a fixed cut is read on the wheel with the cuts' tables, as its job did
-    (short_programs.has_fixed_cuts).
+    (short_programs.has_fixed_cuts). tolerant: the second stage under it (tolerance.py).
     """
     sections = rd.manuscript_sections()
     worlds: dict[bool, tuple] = {}
@@ -319,7 +325,8 @@ def print_readings(best: list[Row], count: int) -> None:
         wheel, composer, universe, page = worlds[fixed_cuts]
         book = composer.codebook(program)
         mapping = np.array(r.mapping)
-        got = sg.read_under(universe, book, page, mapping, r.settings, latin, "language", rd.reader_of(program))
+        reader = rd.reader_of(program)
+        got = sg.read_under(universe, book, page, mapping, r.settings, latin, "language", reader)
         if abs(got.value - r.value) > VALUE_TOLERANCE:
             raise ValueError(f"{r.program}: the value read here {got.value:.2f} is not the job's {r.value:.2f}")
         print(f"\n#{rank + 1} {r.program}: {program.describe()}")
@@ -328,6 +335,9 @@ def print_readings(best: list[Row], count: int) -> None:
         print("  sign -> letter: " + " ".join(f"{wheel.row[k]}:{models.LATIN[x]}" for k, x in enumerate(mapping)))
         print_paragraph(sections[0], got, mapping)
         print(f"  words on q-: {sc.qo_repeats(sections, got)}")
+        if tolerant:
+            stage = tl.second_stage(universe, book, page, mapping, r.settings, latin, "language", reader, got)
+            tl.print_second(sections[0], stage, mapping, latin)
         progress.advance(1, r.program)
     progress.finish()
 

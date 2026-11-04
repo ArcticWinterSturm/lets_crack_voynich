@@ -34,6 +34,7 @@ from bruteforcers.short_programs import ei_clocks as space
 from bruteforcers.short_programs import reading as rd
 from bruteforcers.short_programs import scoring as sc
 from bruteforcers.short_programs import straighten as sg
+from bruteforcers.short_programs import tolerance as tl
 from bruteforcers.short_programs import short_programs_ei as wave2
 from bruteforcers.short_programs import short_programs_floor as floor
 from bruteforcers.short_programs import short_programs_ei_floor as floor2
@@ -69,7 +70,7 @@ def main() -> None:
     floor.print_table(across, names)
     best += [r for r in across if r not in best]
     shown = floor.to_read(best, table.rows, args.read, args.families)
-    print_readings(shown)
+    print_readings(shown, args.tolerant)
     print(floor.verdict(table.rows, args.gate))
 
 
@@ -116,7 +117,7 @@ def describe(program: ei.ClockProgram) -> str:
     return f"{program.program.describe()}; {step.variation} by the {per}: {states}"
 
 
-def print_readings(shown: list[floor.Row]) -> None:
+def print_readings(shown: list[floor.Row], tolerant: bool = False) -> None:
     """The read-out on the wave's context under the job's substitution and settings, the path's value checked."""
     ctx = wave2.context()
     latin = models.latin()
@@ -125,7 +126,8 @@ def print_readings(shown: list[floor.Row]) -> None:
         program = ei.program_named(r.program)
         book = ctx.book(program)
         mapping = np.array(r.mapping)
-        got = sg.read_under(ctx.universe, book, ctx.page, mapping, r.settings, latin, ctx.ties, ctx.reader(program))
+        reader = ctx.reader(program)
+        got = sg.read_under(ctx.universe, book, ctx.page, mapping, r.settings, latin, ctx.ties, reader)
         if abs(got.value - r.value) > floor.VALUE_TOLERANCE:
             raise ValueError(f"{r.program}: the value read here {got.value:.2f} is not the job's {r.value:.2f}")
 
@@ -136,6 +138,9 @@ def print_readings(shown: list[floor.Row]) -> None:
         print("  sign -> letter: " + " ".join(f"{ctx.wheel.row[k]}:{models.LATIN[x]}" for k, x in enumerate(mapping)))
         floor.print_paragraph(ctx.sections[0], got, mapping)
         print(f"  words on q-: {sc.qo_repeats(ctx.sections, got)}")
+        if tolerant:
+            stage = tl.second_stage(ctx.universe, book, ctx.page, mapping, r.settings, latin, ctx.ties, reader, got)
+            tl.print_second(ctx.sections[0], stage, mapping, latin)
         progress.advance(1, r.program)
     progress.finish()
 

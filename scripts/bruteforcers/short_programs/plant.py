@@ -159,7 +159,7 @@ def write(
             places: list[int] = []
             may: list[frozenset[int]] = []
             while len(pieces) < length:
-                place = int(permutation[next(source)])
+                place = int(permutation[next_letter(source, written + left_out)])
                 column = column_of(table, walk, phase)
                 choices = np.flatnonzero(column[place] >= 0)
                 if not len(choices):
@@ -184,6 +184,17 @@ def write(
         truth.append(plains)
         allowed.append(allowed_here)
     return Plant(sections, truth, list(settings), permutation, left_out, written, letters_out, allowed, phases)
+
+
+def next_letter(source, used: int) -> int:
+    """
+    The next plain letter. Raises ValueError when the text ran out: a StopIteration out of a pool's worker ends
+    multiprocessing's imap silently, the run then exits 0 with rows missing.
+    """
+    try:
+        return next(source)
+    except StopIteration:
+        raise ValueError(f"the plain text ran out after {used} letters: too many fall into the gaps") from None
 
 
 def column_of(table: np.ndarray, walk: st.Walk | None, phase: int) -> np.ndarray:

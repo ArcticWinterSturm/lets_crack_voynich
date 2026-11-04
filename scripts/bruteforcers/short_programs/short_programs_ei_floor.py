@@ -34,6 +34,7 @@ from bruteforcers.short_programs import ei_step as ei
 from bruteforcers.short_programs import reading as rd
 from bruteforcers.short_programs import scoring as sc
 from bruteforcers.short_programs import straighten as sg
+from bruteforcers.short_programs import tolerance as tl
 from bruteforcers.short_programs import short_programs as lamac
 from bruteforcers.short_programs import short_programs_ei as wave
 from bruteforcers.short_programs import short_programs_floor as floor
@@ -71,7 +72,7 @@ def main() -> None:
     floor.print_table(across, names)
     best += [r for r in across if r not in best]
     shown = floor.to_read(best, table.rows, args.read, args.families)
-    print_readings(shown, len(shown))
+    print_readings(shown, len(shown), args.tolerant)
     print(floor.verdict(table.rows, args.gate))
 
 
@@ -143,7 +144,7 @@ def describe(program: st.Program | ei.ParaProgram) -> str:
     return program.describe()
 
 
-def print_readings(best: list[floor.Row], count: int) -> None:
+def print_readings(best: list[floor.Row], count: int, tolerant: bool = False) -> None:
     """
     The read-out on the wave's context under the job's substitution and settings, the path's value checked against the
     record. A setting of the varied half is the copy's setting with its paragraph written varied.
@@ -156,7 +157,8 @@ def print_readings(best: list[floor.Row], count: int) -> None:
         program = ei.program_named(r.program)
         book = ctx.book(program)
         mapping = np.array(r.mapping)
-        got = sg.read_under(ctx.universe, book, ctx.page, mapping, r.settings, latin, ctx.ties, ctx.reader(program))
+        reader = ctx.reader(program)
+        got = sg.read_under(ctx.universe, book, ctx.page, mapping, r.settings, latin, ctx.ties, reader)
         if abs(got.value - r.value) > floor.VALUE_TOLERANCE:
             raise ValueError(f"{r.program}: the value read here {got.value:.2f} is not the job's {r.value:.2f}")
 
@@ -166,6 +168,9 @@ def print_readings(best: list[floor.Row], count: int) -> None:
         print("  sign -> letter: " + " ".join(f"{ctx.wheel.row[k]}:{models.LATIN[x]}" for k, x in enumerate(mapping)))
         floor.print_paragraph(ctx.sections[0], got, mapping)
         print(f"  words on q-: {sc.qo_repeats(ctx.sections, got)}")
+        if tolerant:
+            stage = tl.second_stage(ctx.universe, book, ctx.page, mapping, r.settings, latin, ctx.ties, reader, got)
+            tl.print_second(ctx.sections[0], stage, mapping, latin)
         progress.advance(1, r.program)
     progress.finish()
 

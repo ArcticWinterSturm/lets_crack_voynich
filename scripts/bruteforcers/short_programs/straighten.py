@@ -190,19 +190,22 @@ def read_under(
     latin: models.Latin,
     ties: str,
     reader: rd.Reader | None = None,
+    tolerance: rd.lattices.Errors | None = None,
 ) -> rd.Read:
     """
     The page read again under a substitution and the settings the search chose (Straightened.settings, a record's
     text.settings). The settings are not chosen again under the final key: the search chose them under an earlier one
     (and, for walks and cuts, on streams read again), and the objective under the final key may prefer other tables
     with fewer bits on the path (wave 1, any+next2+below+opposite+wprev2: -6917.27 chosen again, -6596.43 the job's).
+    tolerance: read with the scribe's slips (the second stage, tolerance.py); None reads exactly.
 
     Raises:
         ValueError: A paragraph whose setting read nothing (-1): which table the search chose there is not known.
     """
     if any(s < 0 for s in settings):
         raise ValueError(f"settings {settings}: a paragraph read nothing, its table is not known")
-    return Tables.of(universe, book, page, reader).read(mapping, list(settings), latin, ties)
+    tables = Tables.of(universe, book, page, reader, tolerance, list(settings))
+    return tables.read(mapping, list(settings), latin, ties)
 
 
 def model_of(mapping: np.ndarray, latin: models.Latin) -> rd.FlatModel:
@@ -242,19 +245,34 @@ class Tables:
     bound by coverage would drop the true one (measured on the first walk plant).
     """
 
-    def __init__(self, universe: rd.Universe, book: np.ndarray, page: rd.Page, reader: rd.Reader | None = None) -> None:
+    def __init__(
+        self,
+        universe: rd.Universe,
+        book: np.ndarray,
+        page: rd.Page,
+        reader: rd.Reader | None = None,
+        tolerance: rd.lattices.Errors | None = None,
+        settings: list[int] | None = None,
+    ) -> None:
+        """
+        tolerance: the paragraphs' pages read with the scribe's slips (reading.page_of). settings: only these are read
+        flat (a reading under settings already chosen, read_under), not every distinct table.
+        """
         self.universe = universe
         self.book = book
         self.reader = reader or rd.Reader(shares=book.shape[2] > 1)
         self.trigrams = not self.reader.shares
-        self.pages = [rd.page_of(universe, [section], lines=[lines]) for section, lines in zip(page.words, page.lines)]
+        self.pages = [
+            rd.page_of(universe, [section], lines=[lines], tolerance=tolerance)
+            for section, lines in zip(page.words, page.lines)
+        ]
         self.flat: list[dict[int, rd.Read]] = []
         self.candidates: list[list[int]] = []
         self.cache: dict[tuple[int, int], pc.Stream] = {}
         distinct: dict[bytes, int] = {}
         for setting in np.flatnonzero((book >= 0).any((1, 2))).tolist():
             distinct.setdefault(book[setting].tobytes(), setting)
-        settings = list(distinct.values())
+        settings = list(distinct.values()) if settings is None else sorted(set(settings))
         for one in self.pages:
             reads = {setting: self.read_one(setting, one) for setting in settings}
             self.flat.append(reads)
@@ -264,8 +282,16 @@ class Tables:
             self.candidates.append(ranked[:CANDIDATES])
 
     @classmethod
-    def of(cls, universe: rd.Universe, book: np.ndarray, page: rd.Page, reader: rd.Reader | None = None) -> Tables:
-        return cls(universe, book, page, reader)
+    def of(
+        cls,
+        universe: rd.Universe,
+        book: np.ndarray,
+        page: rd.Page,
+        reader: rd.Reader | None = None,
+        tolerance: rd.lattices.Errors | None = None,
+        settings: list[int] | None = None,
+    ) -> Tables:
+        return cls(universe, book, page, reader, tolerance, settings)
 
     def read_one(self, setting: int, one: rd.Page) -> rd.Read:
         return rd.read(
