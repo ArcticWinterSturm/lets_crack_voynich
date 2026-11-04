@@ -1830,3 +1830,12 @@ status = "control"
 note = "scripts/bruteforcers/f58r_blind/f58r_blind.py (run / cost / jobs; plants `--text plant_latin|plant_enhg|plant_negative --chunk N`), verdict f58r_blind_floor.py; wave 1 = cheapest for a human (cost <= 4, discs 12|34 or 1|2|34, unit letter; wave1 and program0 cost <= 3); jobs data/f58r_blind_w1_jobs.txt, names f58r_blind_w1_NNNN. Needs scripts/vm2/ on the pool (deploy). Controls: data/results/2026-11-02_f58r_blind/controls/."
 remotefox = "„vybral jednu stránku, asi tu co jsem dělal včera s hodně textu. změna klíče po odstavcích. a zbruteforcil jí že nebude vědět jak se jmenuje. prostě komletní pokus o dekódování, prvně první odstavec, všechny možné algoritmy, posuny whatever, langdetect + pool“ (1. 11. 2026); „nebude to úplně crazy kombinace. Musíme brát v úvahu, že to používali lidi“ (1. 11., remotefox_analyza_obalka.md); řez 0 / na dvě / nejvýš tři kotouče, Program 0 (zadání VM2, 1. 11.)."
 agent = "Controller 1. 11.: stránka f58r, nastavení kola platí na odstavec (start abecedy, zobáček, posuny kotoučů), slepě bez cribu, langdetect = každý jazyk z data/period ve 17 třídách, verdikt = zisk nad nulou téhož kódu. Agentka f58r_blind 2. 11.: kurzor na řádku zpět na zobáček odstavce (reset) nebo dál (flow) jako osa; dvoustupňové hledání (společný model 75 jazyků vybere 4 nastavení, ta pod každým jazykem); míra = zisk jazyka nad nulou [S_L - S_pool] textu minus totéž nuly (holý zisk nad nulou je skoro celý shoda slov s kusy kola); nula = atomy (místo slova s alternativami) rozdané mezi slova odstavce; všechna čtení slova jako minimální automat; cena pro člověka = počet voleb nad nejprostší; planty ve tvaru odstavce, latina a ENHG vynechané z modelů, negativ krok +3."
+
+[[family]]
+id = "probe"
+pattern = '^probe_'
+title = "agent probes (one-off)"
+description = "One-off local probes of an agent that reported progress to the store under the name of their checkpoint (e.g. probe_geo); not pool waves"
+writeup = ""
+status = "old"
+note = "Registered 4 Nov 2026 after probe_geo showed as unregistered on the dashboard; no job of this name was ever queued."

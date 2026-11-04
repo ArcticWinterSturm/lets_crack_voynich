@@ -189,6 +189,7 @@ def active_rows(page: str) -> list[str]:
 
 
 FAMILY_SAMPLES = {
+    "probe": ["probe_geo"],
     "hruba_plant_ind": ["hruba_plant_1of75_latin_shbench_open_s2_cap1_ind_k2", "hruba_plant_1of75_latin_shbench_open_s2_cap1_ind_km1_rev"],
     "hruba_plant_prevword": ["hruba_plant_1of75_latin_shbench_open_s2_cap1_prevword_k0"],
     "hruba_s3c_plant": ["hruba_plant_1of75_latin_shbench_open_s3c_cap1_ind_k0_s18_msh", "hruba_plant_1of75_latin_shbench_open_s3c_cap1_s18_msh_ins80_cov20to40"],
