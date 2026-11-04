@@ -1,6 +1,6 @@
 box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
 CONTROL box.control 0.1: short_programs
-registered 2026-11-03T19:10:20Z before any measurement; rule sha256 d38092bbc80490784bfd6479589b00644c2e49fdcbab71fb77d66abcf3f32005
+registered 2026-11-04T00:40:01Z before any measurement; rule sha256 d38092bbc80490784bfd6479589b00644c2e49fdcbab71fb77d66abcf3f32005
 BEGIN REGISTRATION
 {
  "box.control": "0.1",
@@ -570,6 +570,111 @@ rank program                                 z   gain V z words   gain w gC deal
     -      amocm     -        inceri       dercer       iser    userer      umi   cer    -    
     sharam o.k.a.i.r chekaiin y.t.ch.a.l.y d.a.l.ch.a.l y.k.a.l o.k.a.l.a.l o.l.y ch.a.l daiir
     ser    -      cumeri       di  -    
+    sh.a.l qopaim ch.o.l.a.l.y d.y shedy
+  words on q-: {'words': 28, 'read': 0, 'letters': [], 'longest_run_next_to_each_other': 2, 'same_letter_as_previous': 0.0}
+
+#9 q4+thread4+sign: znak písmena na 2, kvadrant 4 → niť rovnou na 4 → opiš znak pod nití
+  paragraph 1: setting 184: cut 2 (12|34), beak vo r3:20 on @171; r2:47
+  paragraph 2: setting 184: cut 2 (12|34), beak vo r3:20 on @171; r2:47
+  paragraph 3: setting 184: cut 2 (12|34), beak vo r3:20 on @171; r2:47
+  sign -> letter: o:p l:r d:c r:a v:m x:q k:e m:t f:n @169;v:l t:d s:o @170;:b @171;:i y:s e:u @172;:k
+    dar   -      -       -         -        latu     ametu     set   - slaset      
+    k.o.r cholfy shofchy otoralchy chofchol sh.o.l.y o.t.a.l.y d.a.l m d.sh.o.d.a.l
+    ar  idiu    -       -    met   umet    umer    -        -       -       
+    o.r e.k.e.y olchear char t.a.l y.t.a.l y.t.a.r olchokal ykechod dalaldam
+    -    -     -     ametu     lamu     - slap     later      -    -     
+    ytam choty otchy o.t.a.l.y sh.o.t.y s d.sh.o.r sh.o.l.a.r aiin shalom
+    letu     -      -     set   -         -   -        amer    amer    -   
+    sh.a.l.y dalchy oteom d.a.l sholalaim qor dchairam o.t.a.r o.t.a.r char
+    er  et  -    er  eru   umeter      -    -       -      -    
+    a.r a.l char a.r a.r.y y.t.a.l.a.r cham torchey otaiin chary
+    amiaru      amet    -       ediiu     -       -     -        set   -    latmiat       
+    o.t.e.o.r.y o.t.a.l dalchor a.k.e.e.y choltam saiin cholkeey d.a.l shom sh.o.l.t.e.o.l
+    umetaqu       amiu    -      a -    matiilet         -      setar     -   -       
+    y.t.a.l.o.d.y o.t.e.y cheoly o tchy t.o.l.e.e.sh.a.l oleeam d.a.l.o.r chy oteodchy
+    -       amiudetqu         -    -        -     -         -    -    ereru     liiu    
+    yteochy o.t.e.y.k.a.l.d.y alam sholaiin cheey yteodaiin qoar aiin a.r.a.r.y sh.e.e.y
+    -     i -    met   er  -  ler    -        amer    etqu   
+    daiin e alam t.a.l a.r am sh.a.r chepchey o.t.a.r a.l.d.y
+    -         -       ami   -  -        -       -       -        ametet      setar    
+    otalcheam qokaiin o.t.e sy qopeeody qokalam chairal qoetaiin o.t.a.l.a.l d.a.l.o.r
+    arep    laer     er  -       -        set   -      -      -       ler   
+    o.r.a.r sh.o.a.r a.r choldal otalchal d.a.l choldy okalys airaldy sh.a.r
+    umep    liier      -       udiat     -     -      -    -      at  atu  
+    y.t.a.r sh.e.e.a.r cheoldy y.k.e.o.l cheal cheody chal chaiin o.l o.l.y
+    -      -     -        -       -       udet    adetet      atu   -    -    
+    sharam okair chekaiin ytchaly dalchal y.k.a.l o.k.a.l.a.l o.l.y chal daiir
+    let    -      -       qu  lisu    
+    sh.a.l qopaim cholaly d.y sh.e.d.y
+  words on q-: {'words': 28, 'read': 0, 'letters': [], 'longest_run_next_to_each_other': 2, 'same_letter_as_previous': 0.0}
+
+#10 q1+below+bench2+sign: znak písmena na 2, kvadrant 1 → pod tím (prstenec dovnitř) → když mezera: znak řady do lavice → opiš znak pod nití
+  paragraph 1: setting 147: cut 2 (12|34), beak vo r3:20 on t r2:10
+  paragraph 2: setting 147: cut 2 (12|34), beak vo r3:20 on t r2:10
+  paragraph 3: setting 147: cut 2 (12|34), beak vo r3:20 on t r2:10
+  sign -> letter: o:o l:m d:l r:r v:a x:y k:f m:t f:e @169;v:n t:y s:u @170;:t @171;:s y:d e:c @172;:i
+    mes   -      -       eresinta         -        dena     erina     tin   - tdetin      
+    k.o.r cholfy shofchy o.t.o.r.a.l.ch.y chofchol sh.o.l.y o.t.a.l.y d.a.l m d.sh.o.d.a.l
+    es  fa    -       tis    rin   arin    aris    entemin        -       -       
+    o.r [k].y olchear ch.a.r t.a.l y.t.a.l y.t.a.r o.l.ch.o.k.a.l ykechod dalaldam
+    -    tera     erta     erina     dera     - tdes     denis      -    -     
+    ytam ch.o.t.y o.t.ch.y o.t.a.l.y sh.o.t.y s d.sh.o.r sh.o.l.a.r aiin shalom
+    dina     tinta      -     tin   -         -   -        eris    eris    tis   
+    sh.a.l.y d.a.l.ch.y oteom d.a.l sholalaim qor dchairam o.t.a.r o.t.a.r ch.a.r
+    is  in  tis    is  isa   arinis      -    -       -      tisa    
+    a.r a.l ch.a.r a.r a.r.y y.t.a.l.a.r cham torchey otaiin ch.a.r.y
+    -      erin    tintes       -     -       -     -        tin   -    -       
+    oteory o.t.a.l d.a.l.ch.o.r ykeey choltam saiin cholkeey d.a.l shom sholteol
+    arineta       -    -      e rta    -         -      tines     ta   -       
+    y.t.a.l.o.d.y otey cheoly o t.ch.y toleeshal oleeam d.a.l.o.r ch.y oteodchy
+    -       -         -    -        -     -         -    -    isisa     -    
+    yteochy oteykaldy alam sholaiin cheey yteodaiin qoar aiin a.r.a.r.y sheey
+    -     - -    rin   is  -  dis    -        eris    inta   
+    daiin e alam t.a.l a.r am sh.a.r chepchey o.t.a.r a.l.d.y
+    -         -       -   -  -        -       -       -        erinin      tines    
+    otalcheam qokaiin ote sy qopeeody qokalam chairal qoetaiin o.t.a.l.a.l d.a.l.o.r
+    esis    deis     is  tentin       erintin        tin   tenta      -      -       dis   
+    o.r.a.r sh.o.a.r a.r ch.o.l.d.a.l o.t.a.l.ch.a.l d.a.l ch.o.l.d.y okalys airaldy sh.a.r
+    aris    -      -       -     -     -      tin    -      en  ena  
+    y.t.a.r sheear cheoldy ykeol cheal cheody ch.a.l chaiin o.l o.l.y
+    -      -     -        artina       tintin       amin    eminin      ena   tin    -    
+    sharam okair chekaiin y.t.ch.a.l.y d.a.l.ch.a.l y.k.a.l o.k.a.l.a.l o.l.y ch.a.l daiir
+    din    -      tenina       ta  -    
+    sh.a.l qopaim ch.o.l.a.l.y d.y shedy
+  words on q-: {'words': 28, 'read': 0, 'letters': [], 'longest_run_next_to_each_other': 2, 'same_letter_as_previous': 0.0}
+
+#11 para+find4+thread1+bench2+sign: znak písmena na 2, kvadrant po cestě para → najdi znak na 4 → niť rovnou na 1 → když mezera: znak řady do lavice → opiš znak pod nití
+  paragraph 1: setting 154: cut 2 (12|34), beak vo r3:20 on o r2:17
+  paragraph 2: setting 18: cut 2 (12|34), beak v r4:1 on o r2:17
+  paragraph 3: setting 18: cut 2 (12|34), beak v r4:1 on o r2:17
+  sign -> letter: o:n l:i d:s r:a v:c x:t k:o m:f f:i @169;v:m t:t s:r @170;:d @171;:p y:e e:l @172;:u
+    -   -      -       didocart         -        ndat     dical     ica   - indica      
+    kor cholfy shofchy o.t.o.r.a.l.ch.y chofchol sh.o.l.y o.t.a.l.y d.a.l m d.sh.o.d.a.l
+    do  -    -       rco    ica   lica    lico    -        -       -       
+    o.r keey olchear ch.a.r t.a.l y.t.a.l y.t.a.r olchokal ykechod dalaldam
+    -    reit     dirt     dicat     ndit     p indo     ndaco      -    -     
+    ytam ch.o.t.y o.t.ch.y o.t.a.l.y sh.o.t.y s d.sh.o.r sh.o.l.a.r aiin shalom
+    ncal     icart      -     ica   -         -   -        dico    dico    rco   
+    sh.a.l.y d.a.l.ch.y oteom d.a.l sholalaim qor dchairam o.t.a.r o.t.a.r ch.a.r
+    co  ca  rco    co  col   licaco      -    -       -      rcol    
+    a.r a.l ch.a.r a.r a.r.y y.t.a.l.a.r cham torchey otaiin ch.a.r.y
+    -      dica    tcareo       -     -       -     -        ica   -    -       
+    oteory o.t.a.l d.a.l.ch.o.r ykeey choltam saiin cholkeey d.a.l shom sholteol
+    licadit       -    -      d irt    -         -      icado     rt   -       
+    y.t.a.l.o.d.y otey cheoly o t.ch.y toleeshal oleeam d.a.l.o.r ch.y oteodchy
+    -       -         -    -        -     -         -    -    cocol     -    
+    yteochy oteykaldy alam sholaiin cheey yteodaiin qoar aiin a.r.a.r.y sheey
+    -     - -    ica   co  -  nco    -        dico    catt   
+    daiin e alam t.a.l a.r am sh.a.r chepchey o.t.a.r a.l.d.y
+    -         -       -   pl  -        -       -       -        dicaca      tcado    
+    otalcheam qokaiin ote s.y qopeeody qokalam chairal qoetaiin o.t.a.l.a.l d.a.l.o.r
+    doco    neco     co  reatca       dicarca        tca   reatt      -      -       nco   
+    o.r.a.r sh.o.a.r a.r ch.o.l.d.a.l o.t.a.l.ch.a.l d.a.l ch.o.l.d.y okalys airaldy sh.a.r
+    lico    -      -       -     -     -      rca    -      da  dat  
+    y.t.a.r sheear cheoldy ykeol cheal cheody ch.a.l chaiin o.l o.l.y
+    -      -     -        tircal       icarca       -    -      eat   rca    -    
+    sharam okair chekaiin y.t.ch.a.l.y d.a.l.ch.a.l ykal okalal o.l.y ch.a.l daiir
+    nca    -      reacal       it  -    
     sh.a.l qopaim ch.o.l.a.l.y d.y shedy
   words on q-: {'words': 28, 'read': 0, 'letters': [], 'longest_run_next_to_each_other': 2, 'same_letter_as_previous': 0.0}
 verdict: undecided (3 candidates, first q4+thread4+sign, q1+below+bench2+sign, para+find4+thread1+bench2+sign: a candidate must read a second page before it holds)
