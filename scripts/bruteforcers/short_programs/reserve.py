@@ -71,7 +71,7 @@ EI_CLOCK_PLANTS = (
     ("q1+opposite+find4+thread1+item~i+1@word:01", 11),
     ("q1+opposite+find4+thread1+item~i+1@word:01", 12),
     ("q2+find4+thread1+item~e+1@line:01", 11),
-    ("q1+find4+thread1+item~opposite@letter:001", 11),
+    ("q2+opposite+opposite2+below+item~opposite@letter:001", 1),
     ("next.letter+opposite+find4+thread1+item~i+1@quarter:0101", 11),
     ("next.word+find4+thread1+item~opposite@line:01", 11),
     ("q1+opposite+find4+thread1+item", 1),
@@ -279,13 +279,14 @@ def eiclock_reserve_of(job: tuple) -> str:
     clocked = planted if isinstance(planted, ei.ClockProgram) else ei.program_named(
         f"{name}~{EI_CLOCK_READER[name.split('+')[0]]}"
     )
-    text = _WORKER["plain"][(seed * TEXT_STEP) % TEXT_ROOM :]
+    at = (seed * TEXT_STEP) % TEXT_ROOM
+    text = _WORKER["plain"][at:] + _WORKER["plain"][:at]
     choose = pl.favourable_draw if seed < 10 else pl.valid_draw
     try:
         settings, permutation = choose(ctx.book(copy), text, seed, copy.walk)
+        made = wave3.write_plant(ctx, planted, settings, text, seed, permutation)
     except ValueError as e:
         return f"{name} | {seed} | {reader} | no draw: {e}"
-    made = wave3.write_plant(ctx, planted, settings, text, seed, permutation)
     plant = ctx.with_page(made.sections)
     program = copy if reader == "copy" else clocked
     book, rd_reader = plant.book(program), plant.reader(program)

@@ -60,7 +60,7 @@ CLOCK_PLANTS = (
     ("letter fixed val", "valid", "q1+opposite+find4+thread1+item~i+1@letter:01", 11),
     ("line fixed val", "valid", "q2+find4+thread1+item~e+1@line:01", 11),
     ("word fixed fav", "favourable", "q2+find4+above+opposite+item~i-1@word:011", 1),
-    ("letter fixed val", "valid", "q1+find4+thread1+item~opposite@letter:001", 11),
+    ("letter fixed fav", "favourable", "q2+opposite+opposite2+below+item~opposite@letter:001", 1),
     ("word fixed fav", "favourable", "q2+find4+thread1+item~e-1@word:0001", 2),
     ("word cut fav", "favourable", "q1+opposite+find4+thread1+unit~i+1@word:01", 1),
     ("quarter walk val", "valid", "next.letter+opposite+find4+thread1+item~i+1@quarter:0101", 11),
@@ -177,10 +177,16 @@ def make_plant(case: Case) -> tuple[ei.ClockProgram | st.Program, pl.Plant]:
     ctx = pr._WORKER["ctx"]
     program = ei.program_named(case.program)
     copy = program.program if isinstance(program, ei.ClockProgram) else program
-    text = pr._WORKER["plain"][(case.seed * pr.TEXT_STEP) % pr.TEXT_ROOM :]
+    text = rotated(pr._WORKER["plain"], case.seed)
     choose = pl.favourable_draw if case.draw == "favourable" else pl.valid_draw
     settings, permutation = choose(ctx.book(copy), text, case.seed, copy.walk)
     return program, wave.write_plant(ctx, program, settings, text, case.seed, permutation)
+
+
+def rotated(plain: list[int], seed: int) -> list[int]:
+    """The held-out Latin from the seed's place on, the beginning after it: the whole text whatever the place."""
+    at = (seed * pr.TEXT_STEP) % pr.TEXT_ROOM
+    return plain[at:] + plain[:at]
 
 
 def run_case(case: Case) -> dict:

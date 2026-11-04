@@ -46,9 +46,22 @@ from bruteforcers.short_programs import short_programs_ei as wave2
 SEED = lamac.SEED
 WAVE_NAME = "w3ei"
 # Seconds a program on one x86 core, one thread, per kind and clock: the cheap stage plus the share passing it times the
-# full record (wave_cost.py --wave 3, results/2026-11-04_short_programs_eiclocks/wave_cost_run.txt, and the measured jobs
-# there, "Úlohy").
-SECONDS_X86: dict[tuple[str, str], float] = {}
+# full record (wave_cost.py --wave 3, results/2026-11-04_short_programs_eiclocks/wave_cost_run.txt, samples of 8 cheap and
+# 3 full); fixed x word and walks x quarter from the wave's own jobs measured there ("Úlohy": 9.9 and 33.7 s, the samples
+# said 13.1 and 35.7).
+SECONDS_X86: dict[tuple[str, str], float] = {
+    ("fixed", "letter"): 23.8,
+    ("fixed", "word"): 9.9,
+    ("fixed", "line"): 13.3,
+    ("cuts", "letter"): 54.9,
+    ("cuts", "word"): 40.3,
+    ("cuts", "line"): 40.7,
+    ("walks", "letter"): 17.5,
+    ("walks", "word"): 19.3,
+    ("walks", "line"): 39.8,
+    ("walks", "quarter"): 33.7,
+    ("driven", "quarter"): 16.5,
+}
 PREDICTION = """\
 Plants (ei_clock_practical.py, before this job goes to the pool): the true program with its clock readable at place 1 of the
   screen over the families of wave 1 and wave 3; plants without a step read as before the clocks were added.
@@ -143,7 +156,20 @@ def plant_sections(ctx: sc.Context, args: argparse.Namespace) -> list:
 
 
 def write_plant(ctx: sc.Context, program, settings: list[int], plain: list[int], seed: int, permutation, **scribe):
-    """A plant of a program with or without a clock: plant.write, or ei_step.write for a register beside a walk."""
+    """
+    A plant of a program with or without a clock: plant.write, or ei_step.write for a register beside a walk.
+
+    Raises:
+        ValueError: The plain text ran out (too many letters fall into the gaps); a StopIteration would end the loop
+            of a pool's imap silently.
+    """
+    try:
+        return written(ctx, program, settings, plain, seed, permutation, **scribe)
+    except StopIteration as e:
+        raise ValueError(f"the plain text ran out writing {program.name}: too many letters fall into gaps") from e
+
+
+def written(ctx: sc.Context, program, settings: list[int], plain: list[int], seed: int, permutation, **scribe):
     book = ctx.book(program)
     if isinstance(program, ei.ClockProgram) and isinstance(program.walk, ei.ClockWalk):
         made, _ = ei.write(
