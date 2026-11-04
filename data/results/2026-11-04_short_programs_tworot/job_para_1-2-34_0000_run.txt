@@ -1,0 +1,79 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_tworot
+registered 2026-11-04T18:11:05Z before any measurement; rule sha256 e361c453e36da0d5e56558890102fba9430a6dd9ebfc04385e4c42d1decf4aac
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.short_programs.scoring.score_program",
+ "measure sha256": "abab8413706d3a9aa7c4e00ba3a26ee87e4d64a1dbe57927870b32521c3c5b90",
+ "name": "short_programs_tworot",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "Plants (tworot_practical.py, before this job goes to the pool): a text written with two turns readable on the screen of\n  programs of one and two turns, on favourable draws at least; plants of one turn not worse than without the two-turn\n  programs beside them.\nf58r: as waves 1 to 3, gain_order grows with the letters read whatever the program, and two turns read more words than\n  one (more tables), so V is higher for that reason alone. No program with z >= 3 on both gains over its family is the\n  expected answer; a candidate must then read a second page.",
+  "show": [
+   "gain_order",
+   "gain_words",
+   "gain_c_dealt",
+   "gain_c_atoms",
+   "z"
+  ]
+ },
+ "script": "short_programs_tworot.py",
+ "script sha256": "f9882d47cbee89fe6de4838bd1963ba1156e8c41fe0f2607ba841c3ad08a66fb",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants (tworot_practical.py, before this job goes to the pool): a text written with two turns readable on the screen of
+    programs of one and two turns, on favourable draws at least; plants of one turn not worse than without the two-turn
+    programs beside them.
+  f58r: as waves 1 to 3, gain_order grows with the letters read whatever the program, and two turns read more words than
+    one (more tables), so V is higher for that reason alone. No program with z >= 3 on both gains over its family is the
+    expected answer; a candidate must then read a second page.
+changes of the tool after an earlier look (known before this run):
+  none
+q1+find1+thread3+item^1.2.34       letters    37 DROPPED reads_too_little shape {'letters': 37, 'h1': 2.829, 'h2': 0.2755, 'top2': 0.4865, 'again2': 0.4} 0.6s
+q2+find1+thread3+sign^1.2.34       letters   624 V -9956.31 C -3.4548 gain_order 219.31 gain_words 155.76 gain_c dealt 0.4191 atoms 0.676 strict 0 151s
+q3+find1+thread4+item^1.2.34       letters   101 V -11846.88 C -3.2833 gain_order -15.55 gain_words -5.29 gain_c dealt 0.2292 atoms 0.4188 strict 0 63s
+q4+find3+thread1+sign^1.2.34       letters   868 V -9077.54 C -3.4458 gain_order 554.74 gain_words 34.87 gain_c dealt 0.748 atoms 0.4905 strict 0 249s
+q2+find1+thread3+run^1.2.34        letters    22 DROPPED reads_too_little shape {'letters': 22, 'h1': 2.1404, 'h2': 0.0, 'top2': 0.6364, 'again2': 0.0} 0.5s
+q3+find4+thread1+run^1.2.34        letters    37 DROPPED reads_too_little shape {'letters': 37, 'h1': 3.2283, 'h2': 0.6887, 'top2': 0.3784, 'again2': 0.0} 20.6s
+q1+find1+opposite+thread4+sign^1.2.34 letters   570 V -10458.6 C -3.5351 gain_order 125.81 gain_words 25.04 gain_c dealt 0.5456 atoms 0.331 strict 0 146s
+q1+find4+opposite+thread1+item^1.2.34 letters    78 V -12058.45 C -3.3448 gain_order -39.93 gain_words -91.53 gain_c dealt 0.2034 atoms 0.2073 strict 0 222s
+q1+opposite+find3+thread1+sign^1.2.34 letters   860 V -8837.23 C -3.5858 gain_order 892.57 gain_words 111.01 gain_c dealt 0.5848 atoms 0.364 strict 0 237s
+q2+find3+thread1+bench2+item^1.2.34 letters   123 V -11992.21 C -3.3143 gain_order 70.5 gain_words 64.58 gain_c dealt 0.4608 atoms 0.2425 strict 0 137s
+q2+opposite+find3+thread1+sign^1.2.34 letters   754 V -9258.01 C -3.4962 gain_order 419.82 gain_words -46.2 gain_c dealt 0.4739 atoms 0.522 strict 0 237s
+q3+find4+opposite+thread1+item^1.2.34 letters    69 V -12031.43 C -3.4195 gain_order -76.73 gain_words 94.19 gain_c dealt 0.0363 atoms -0.0447 strict 0 213s
+q4+find1+opposite+thread3+sign^1.2.34 letters   624 V -9924.62 C -3.415 gain_order 473.3 gain_words 90.42 gain_c dealt 0.5706 atoms 0.5746 strict 0 202s
+q4+find4+thread1+bench2+item^1.2.34 letters    69 V -11954.62 C -3.3436 gain_order 55.05 gain_words 94.1 gain_c dealt 0.0378 atoms 0.1713 strict 0 735s
+q4+opposite+find4+thread1+sign^1.2.34 letters   957 V -8617.55 C -3.4846 gain_order 525.81 gain_words 100.18 gain_c dealt 0.6603 atoms 0.5833 strict 0 853s
+q1+find1+find4+thread1+item^1.2.34 letters    61 DROPPED degenerate shape {'letters': 61, 'h1': 2.5155, 'h2': 0.6106, 'top2': 0.5246, 'again2': 0.375} 0.9s
+q1+find3+thread1+bench2+run^1.2.34 letters    36 DROPPED reads_too_little shape {'letters': 36, 'h1': 2.8525, 'h2': 0.551, 'top2': 0.4167, 'again2': 0.0} 14.2s
+q1+opposite+find1+thread4+run^1.2.34 letters    30 DROPPED reads_too_little shape {'letters': 30, 'h1': 1.4855, 'h2': 0.9793, 'top2': 0.8, 'again2': 0.0} 0.4s
+q2+find1+opposite+thread4+run^1.2.34 letters    30 DROPPED reads_too_little shape {'letters': 30, 'h1': 1.4855, 'h2': 0.9793, 'top2': 0.8, 'again2': 0.0} 0.4s
+q2+find4+find1+thread4+item^1.2.34 letters    68 V -12194.49 C -3.3723 gain_order -58.37 gain_words -78.84 gain_c dealt -0.1191 atoms 0.4657 strict 0 93s
+q2+opposite+find3+thread1+run^1.2.34 letters    36 DROPPED reads_too_little shape {'letters': 36, 'h1': 2.7593, 'h2': 0.551, 'top2': 0.4722, 'again2': 0.0} 11.4s
+q3+find3+thread1+bench2+run^1.2.34 letters    36 DROPPED reads_too_little shape {'letters': 36, 'h1': 3.0437, 'h2': 0.6887, 'top2': 0.4444, 'again2': 0.0} 15.7s
+q3+find4+thread1+bench2+run^1.2.34 letters    37 DROPPED reads_too_little shape {'letters': 37, 'h1': 3.2283, 'h2': 0.6887, 'top2': 0.3784, 'again2': 0.0} 73.7s
+q4+find1+thread3+bench2+run^1.2.34 letters    24 DROPPED reads_too_little shape {'letters': 24, 'h1': 2.6012, 'h2': 0.0, 'top2': 0.5417, 'again2': 0.0} 2.1s
+q4+find4+opposite+find1+item^1.2.34 letters    55 DROPPED degenerate shape {'letters': 55, 'h1': 2.6703, 'h2': 0.922, 'top2': 0.5091, 'again2': 0.4444} 14.4s
+q1+find1+find4+find1+item^1.2.34   letters    65 V -12105.59 C -3.3455 gain_order -14.4 gain_words -17.09 gain_c dealt 0.0814 atoms 0.2735 strict 0 218s
+q1+opposite+find4+find1+run^1.2.34 letters    29 DROPPED reads_too_little shape {'letters': 29, 'h1': 2.1656, 'h2': 0.0, 'top2': 0.6207, 'again2': 0.0} 13.6s
+q2+find4+opposite+find1+run^1.2.34 letters    29 DROPPED reads_too_little shape {'letters': 29, 'h1': 2.1656, 'h2': 0.0, 'top2': 0.6207, 'again2': 0.0} 15.4s
+q3+find4+find1+thread4+run^1.2.34  letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 0.9183, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.4s
+q4+find4+find1+thread3+run^1.2.34  letters    24 DROPPED reads_too_little shape {'letters': 24, 'h1': 2.6531, 'h2': 0.0, 'top2': 0.5417, 'again2': 0.0} 0.7s
+q3+find1+find4+find1+run^1.2.34    letters    29 DROPPED reads_too_little shape {'letters': 29, 'h1': 1.9825, 'h2': 0.0, 'top2': 0.7586, 'again2': 0.0} 20.2s
+cheap stage: {'reads_too_little': 15, 'degenerate': 2} of 31 programs

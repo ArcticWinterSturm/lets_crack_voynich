@@ -1,0 +1,5 @@
+ring 1 covers 0.715 of the circle
+172 at 41.7 deg: arm reaches ring 1 at 65.8 deg (median of 9), spread 48.7..81.8; tilt clockwise 24.1 deg (spread 7.0..40.1); ring 1 there: ['ofol']
+172 at 131.4 deg: arm reaches ring 1 at 141.1 deg (median of 9), spread 139.2..149.5; tilt clockwise 9.7 deg (spread 7.8..18.1); ring 1 there: ['dkals']
+172 at 216.8 deg: arm reaches ring 1 at 231.5 deg (median of 9), spread 223.5..234.9; tilt clockwise 14.7 deg (spread 6.7..18.1); ring 1 there: ['qokar']
+172 at 298.6 deg: arm reaches ring 1 at 312.7 deg (median of 3), spread 305.1..321.1; tilt clockwise 14.1 deg (spread 6.4..22.5); ring 1 there: ['saly']

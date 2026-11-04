@@ -1678,6 +1678,72 @@ remotefox = "Program z jeho omezeného prostoru (fáze A bez kroku, B krok, C za
 agent = "Úspěch = vítěz přečte ≥ 0,3 písmen a ≥ 2× náhoda (náhoda = čtení proti textu posunutému o 7 slov), ne pravý program první (controller 27. 10.); prostor hledání = pravý + všichni sousedé o osu + náhodný výběr fáze (A 120, B 60, C 60 programů), ne celá fáze; jednotka písmeno a bez 1|2|3|4 (počátek D2 by hledání znásobil 17×); písař přes box.control.scribe 4 % + F 0,1 (controller); text = latina, kterou latinský model neviděl (agent 27. 10.)."
 
 [[family]]
+id = "short_programs_w4rotpara"
+pattern = '^short_programs_w4rotpara_(1-2-34q?|1-23-4q?|12-3-4)_\d{4}$'
+title = "short programs · two turns · one quarter"
+description = "wave 4 of the short programs over f58r: wave 1's programs on one quarter (whole item, sign, run) under two turned discs against a static ring 1 (layouts 1|2|34, 1|23|4, 12|3|4), each turn aimed by a beak of its inner disc at the drawn angles, both chosen per paragraph; only programs whose tables follow two angles (a search on a ring on the way, then a ring of another disc); twin settings merged; the layout in the job's name, with q: ring 1 against the row only as drawn or a quarter either way"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_tworot.py run --family para:<layout> (scripts/short_programs_w4rot.json, two_turns.py); jobs data/short_programs_w4rotpara_jobs.txt, names short_programs_w4rotpara_<layout>_NNNN. Practical test tworot_practical.py (data/results/2026-11-04_short_programs_tworot/). Its own registration, waves 1 to 3 untouched."
+remotefox = "„na tom pařezu je kolo 1. a pak se na to připíchnou dvě kola. odtud bereme že kruhy rotují vůči sobě tři. jakože jeden je staticky na špalku, dva pod ním rotují. zatím jsme zkoušeli jen rotaci dvou.“ (4. 11. 2026, spodek f66r)."
+agent = "Rozložení = souvislá se třemi disky z box.wheel.LAYOUTS, nezávislé i nasazené dávají tatáž natočení (agentka 4. 11.); zobáček vnitřního disku páru míří na řadu, kde ji vnější disk nese, jinak na sousední prstenec (prstenec 1 pod disky 2 a 23, prstenec 3 pod diskem 4; controller 4. 11.: „zobáček otočného dílu míří na místo řady / prstence pod ním“); jen položky, ne běhy; oba páry otočené, bez „jak nakresleno“; natočení páru zaokrouhlené jednou, paprsek drží úhel přes prstence; program jen s tabulkami dvou úhlů; dvojčata nastavení sloučená; seznam vlny 1 jako výchozí (aliasy pod 273 nastaveními); P-A, mezera `letter`; varianta `q` = natočení prstence 1 proti řadě jen jak nakresleno nebo o čtvrtinu (posun řady o 17 míst) na obě strany (controller 4. 11. podle čtení f66r jinou agentkou: `saiin` nad 172, `saly` nad `l d`; hypotéza)."
+
+[[family]]
+id = "short_programs_w4rotsum"
+pattern = '^short_programs_w4rotsum_(1-2-34q?|1-23-4q?|12-3-4)_\d{4}$'
+title = "short programs · two turns · one angle"
+description = "wave 4 of the short programs over f58r: wave 1's programs on one quarter whose tables follow one angle, a ring of the inner disc against one of the outer with the two turns added: a program of one turn with the many angles two aims give; the layout in the job's name"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_tworot.py run --family sum:<layout>; jobs data/short_programs_w4rotsum_jobs.txt."
+remotefox = "Jako short_programs_w4rotpara."
+agent = "Jeden úhel = součet natočení obou párů (two_turns.angles_of), tedy program jednoho natočení s hustší sadou úhlů než jeden zobáček (agentka 4. 11.); víc úhlů = víc falešných čtení, proto zvlášť a za dvěma úhly."
+
+[[family]]
+id = "short_programs_w4rotany"
+pattern = '^short_programs_w4rotany_(1-2-34q?|1-23-4q?|12-3-4)_\d{4}$'
+title = "short programs · two turns · any quarter"
+description = "wave 4 of the short programs over f58r: wave 1's programs with the input in any quarter (the scribe's choice) under two turned discs, as short_programs_w4rotpara"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_tworot.py run --family any:<layout>; jobs data/short_programs_w4rotany_jobs.txt."
+remotefox = "Jako short_programs_w4rotpara."
+agent = "Jako short_programs_w4rotpara; `any` má nafouklá čísla (vlna 1), čte se ve vlastní tabulce."
+
+[[family]]
+id = "short_programs_w4rotcut"
+pattern = '^short_programs_w4rotcut_(1-2-34q?|1-23-4q?|12-3-4)_[a-z0-9]+_\d{4}$'
+title = "short programs · two turns · fixed cuts"
+description = "wave 4 of the short programs over f58r: the fixed cuts' programs on one quarter (34 rules) under two turned discs, where their input and steps follow two angles; layout and rule in the job's name"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_tworot.py run --family cut:<layout>:<rule>; jobs data/short_programs_w4rotcut_jobs.txt."
+remotefox = "Jako short_programs_w4rotpara; „souhlasím že bysme měli používat pevný řez, akorát nevím který“ (3. 11. 2026)."
+agent = "Jako short_programs_w4rotpara; dva úhly podle knihy `item` téže hlavy (vstup a kroky) (agentka 4. 11.)."
+
+[[family]]
+id = "short_programs_w4rotvis"
+pattern = '^short_programs_w4rotvis_(1-2-34q?|1-23-4q?|12-3-4)_\d{4}$'
+title = "short programs · two turns · visible"
+description = "wave 4 of the short programs over f58r: one turn per paragraph, the disc aimed at the row stepping its beak to the same place of the next quarter on a mark the reader sees (a new word, a new line, a gallows written; +1, -1, +2), a walk register of the VM2 reading over the turn's quarters"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_tworot.py run --family vis:<layout> (two_turns.VISIBLE, driven_book); jobs data/short_programs_w4rotvis_jobs.txt."
+remotefox = "Jako short_programs_w4rotpara; pomůcka musí být invertibilní a přechod stavu musí být v textu vidět (4. 11. 2026, kolo.md „Co musí pomůcka umět“)."
+agent = "Řízený pohyb = zobáček disku mířícího na řadu skočí na totéž místo dalšího kvadrantu, jako cesta po kvadrantech, jen kvadrant natočení, ne vstupu (agentka 4. 11.); viditelné: slovo, řádek, šibenice v napsaném kusu; jen pevný kvadrant a celé položky / znak / běh."
+
+[[family]]
+id = "short_programs_w4rothid"
+pattern = '^short_programs_w4rothid_(1-2-34q?|1-23-4q?|12-3-4)_\d{4}$'
+title = "short programs · two turns · hidden"
+description = "wave 4 of the short programs over f58r: as short_programs_w4rotvis, the turn's quarter moved by what the reader does not see (a count of letters, the plain letter's place, a piece's length): less likely"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_tworot.py run --family hid:<layout> (two_turns.HIDDEN); jobs data/short_programs_w4rothid_jobs.txt."
+remotefox = "Jako short_programs_w4rotvis; stav, který se mění bez stopy v textu, je podezřelý (4. 11. 2026)."
+agent = "Jako short_programs_w4rotvis; skrytý = hodiny písmen, místo řady, délka kusu (agentka 4. 11.)."
+
+[[family]]
 id = "short_programs_f66rcol"
 pattern = '^short_programs_f66rcol_w1(any|para|step|drive|cut|cutany|cutpara)?(_[a-z0-9]+)?_\d{4}$'
 title = "short programs · f66r by lines · column"

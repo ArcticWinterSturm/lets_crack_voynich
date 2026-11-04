@@ -1,0 +1,106 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_tworot_practical
+registered 2026-11-04T21:57:28Z before any measurement; rule sha256 e57952456bc4e776d6fae8fcd956cb45f271071a48b45982897507996d662599
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.short_programs.practical.measure_label",
+ "measure sha256": "86b3e39e95e5e4a52667c8121f7862037799adc0456bc11e88c65136d306bc91",
+ "name": "short_programs_tworot_practical",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "plants_not_readable <= 0",
+  "power": null,
+  "prediction": "Two turns: favourable draws readable on the screen of both at place 1 or near it, the true program among the first;\n  valid draws as wave 1's valid draws, some lost on the wheel's collisions.\nOne turn beside two: the first readable place no later than on the screen of one turn alone, or one place later where a\n  program of two turns reads the same text (a twin); the reserve of the truth smaller (more tables, more false fits).\nDriven turn: readable on its layout's driven screen; on the screen of programs per paragraph not (they cannot write it).",
+  "show": []
+ },
+ "script": "tworot_practical.py",
+ "script sha256": "05f489ff88ef10b44e02d6d71630345fd0b900277b50c67e51e6d6e77143ba31",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Two turns: favourable draws readable on the screen of both at place 1 or near it, the true program among the first;
+    valid draws as wave 1's valid draws, some lost on the wheel's collisions.
+  One turn beside two: the first readable place no later than on the screen of one turn alone, or one place later where a
+    program of two turns reads the same text (a twin); the reserve of the truth smaller (more tables, more false fits).
+  Driven turn: readable on its layout's driven screen; on the screen of programs per paragraph not (they cannot write it).
+changes of the tool after an earlier look (known before this run):
+  none
+READABLE: up to duplicates >= 0.85 and exactly >= 0.7 of the letters written, words in order.
+Fixed before the first run from readings of old plants set beside the truth, in Latin (first words of paragraph 1):
+  1.00 / 0.93  truth to etple salii depecet popte cod alic ad e hocl   read  to etmpe salii demecet polte cod alic ad e hocl    readable
+  1.00 / 0.78  truth ine coici ecees isticne csecu ricu eomn ie c uo   read  ise coici ecees inticse csecu ricu eoms ie c uo     readable
+  0.92 / 0.76  truth u p p icia nsu a e ri a un e u na u e u a p a     read  u m d icia nsu m e ri d un d u nd u m u m a m       the edge
+  0.74 / 0.63  truth umd c run ttran s rn doi n m ultoc i am mai s     read  usu n dan teden c un dui n s artac i es sti c       not readable
+  0.69 / 0.48  truth i u ng it d i c e n hc i e nc i c u t u o r d     read  c u ni ci c i t e n fa d e nt i t u i u m a t       not readable
+(chance, a random key on the true settings: 0.17 to 0.33 up to duplicates).
+
+plants: 2
+quarter 1|2|34q val         18 q1+find1+thread4+item^1.2.34q                tables 8 left 0.203 | true key 1.000/0.825 V -3154.1 program given 0.930/0.768 V -3148.3 | quarter: first readable 1, true at 1, reserve 4110.2 | all: first readable 1, true at 3, reserve -29.0 | 1282 s
+    truth ian ecaop picia ecelesi asican ecse cul ai a cueo mn ia ecuo li
+    read  ian ecaol licia ecemesi asican ecse cum ai a cueo mn ia ecuo di
+      quarter #1 q1+find1+thread4+item^1.2.34q                V   -3055.9 back 0.869/0.720 words 1.00
+          iad ecaon dicia ecetesi asicad ecse cum ai a cueo md ia ecuo mi
+      quarter #2 q1+find1+thread4+bench2+item^1.2.34q         V   -3148.3 back 0.930/0.768 words 1.00
+          ian ecaol licia ecemesi asican ecse cum ai a cueo mn ia ecuo di
+      quarter #3 q1+opposite+find1+find4+item^1.2.34q         V   -7264.3 back 0.134/0.089 words 0.58
+      quarter #4 q1+find1+find4+item^1.2.34q                  V   -7292.1 back 0.152/0.094 words 0.58
+      quarter asked {'coverage': 321, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 4.5, 'flat': 63.5, 'quick': 149.7, 'full': 155.2}; true program: coverage 1/321, flat 1/60
+      all #1 q1+opposite+find1+thread4+item^1.2.34        V   -3055.9 back 0.869/0.720 words 1.00
+          iad ecaon dicia ecetesi asicad ecse cum ai a cueo md ia ecuo mi
+      all #2 q2+find1+opposite+thread4+item^1.23.4        V   -3055.9 back 0.869/0.720 words 1.00
+          iad ecaon dicia ecetesi asicad ecse cum ai a cueo md ia ecuo mi
+      all #3 q1+find1+thread4+item^1.2.34q                V   -3125.1 back 0.303/0.225 words 1.00
+      all #4 q1+find1+thread4+bench2+item^1.2.34q         V   -3125.1 back 0.303/0.225 words 1.00
+      all asked {'coverage': 1908, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 374.0, 'flat': 66.7, 'quick': 238.1, 'full': 155.9}; true program: coverage 6/1908, flat 6/60
+quarter 1|2|34q fav          8 q1+find1+thread4+item^1.2.34q                tables 8 left 0.319 | true key 1.000/0.791 V -3073.4 program given 0.759/0.671 V -2970.7 | quarter: first readable None, true at 1, reserve -140.9 | all: first readable None, true at 4, reserve -121.0 | 1654 s
+    truth ata ettem etaua lid aeb eatu b ee d ituee d ee tab ea
+    read  sta ettem etasa lin sen esta d ee n itaee n ee tad es
+      quarter #1 q1+find1+thread4+item^1.2.34q                V   -2932.5 back 0.737/0.646 words 1.00
+          sta ettem etasa liu sed esta d ee l itaee d ee tad es
+      quarter #2 q1+find1+thread4+bench2+item^1.2.34q         V   -2970.7 back 0.759/0.671 words 1.00
+          sta ettem etasa lin sen esta d ee n itaee n ee tad es
+      quarter #3 q1+find4+find1+find4+item^1.2.34q            V   -4380.3 back 0.262/0.215 words 0.89
+      quarter #4 q2+find4+find1+find4+item^1.2.34q            V   -4439.9 back 0.232/0.178 words 0.89
+      quarter asked {'coverage': 321, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 5.2, 'flat': 67.5, 'quick': 174.7, 'full': 132.9}; true program: coverage 1/321, flat 1/60
+      all #1 q1+find1+thread4+item^1.23.4                 V   -2952.4 back 0.361/0.277 words 0.99
+          est ussun usete lia tul uest a uu l istuu l uu sta ut
+      all #2 q1+find1+thread4+bench2+item^1.23.4          V   -2952.4 back 0.361/0.277 words 0.99
+          est ussun usete lia tul uest a uu l istuu l uu sta ut
+      all #3 q2+find1+thread4+item^1.2.34                 V   -2988.9 back 0.359/0.227 words 1.00
+      all #4 q1+find1+thread4+item^1.2.34q                V   -2988.9 back 0.359/0.227 words 1.00
+      all asked {'coverage': 1908, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 375.2, 'flat': 489.9, 'quick': 187.2, 'full': 150.8}; true program: coverage 3/1908, flat 3/60
+
+summary, readable = up to duplicates >= 0.85 and exactly >= 0.7:
+  driven gallows 12|3|4 fav|q1+find3+thread4+item^12.3.4%gallows.driven|5: no draw
+  driven gallows 12|3|4 fav  q1+find4+above+opposite+item^12.3.4%gallows.driven program given readable | driven first readable 1 true at 1 reserve 66.7; both first readable None true at None reserve 2027.6
+  driven gallows 1|2|34 fav|q1+find1+thread4+item^1.2.34%gallows.driven|5: no draw
+  driven word 12|3|4 fav|q1+find3+thread4+item^12.3.4%next.word|4: no draw
+  driven word 12|3|4 fav     q1+find4+above+opposite+item^12.3.4%next.word program given not | driven first readable None true at 1 reserve 13.9; both first readable None true at None reserve 2080.9
+  driven word 12|3|4 val|q1+find3+thread4+item^12.3.4%next.word|14: no draw
+  driven word 12|3|4 val     q1+find4+above+opposite+item^12.3.4%next.word program given readable | driven first readable 1 true at 1 reserve 1281.1; both first readable None true at None reserve 2013.9
+  driven word 1|2|34 fav|q1+find1+thread4+item^1.2.34%next.word|4: no draw
+  driven word 1|2|34 val|q1+find1+thread4+item^1.2.34%next.word|14: no draw
+  one fav                    q1+next2+thread4+item                        program given readable | one first readable 1 true at 1 reserve 1119.1; both first readable 1 true at 1 reserve 1119.1
+  one fav                    q1+opposite+find4+thread1+item               program given readable | one first readable 1 true at 3 reserve 1303.1; both first readable 1 true at 5 reserve 198.2
+  one val                    q1+next2+thread4+item                        program given not | one first readable None true at 2 reserve -64.6; both first readable None true at 2 reserve -64.6
+  quarter 1|2|34q fav        q1+find1+thread4+item^1.2.34q                program given not | quarter first readable None true at 1 reserve -140.9; all first readable None true at 4 reserve -121.0
+  quarter 1|2|34q val        q1+find1+thread4+item^1.2.34q                program given readable | quarter first readable 1 true at 1 reserve 4110.2; all first readable 1 true at 3 reserve -29.0
+  two 12|3|4 fav             q1+find3+thread4+item^12.3.4                 program given readable | two first readable 1 true at 1 reserve 987.9; both first readable 1 true at 1 reserve 987.9
+  two 12|3|4 val             q1+find3+thread4+item^12.3.4                 program given readable | two first readable 1 true at 2 reserve 49.2; both first readable 1 true at 2 reserve 49.2
+  two 1|23|4 fav             q1+find1+thread4+item^1.23.4                 program given readable | two first readable 1 true at 3 reserve 1811.7; both first readable 1 true at 3 reserve 1811.7
+  two 1|23|4 val             q1+find1+thread4+item^1.23.4                 program given not | two first readable None true at 1 reserve -55.0; both first readable None true at 1 reserve -55.0
+  two 1|2|34 fav             q1+find1+thread4+item^1.2.34                 program given readable | two first readable 1 true at 1 reserve 974.6; both first readable 1 true at 1 reserve 974.6
+  two 1|2|34 val             q1+find1+thread4+item^1.2.34                 program given readable | two first readable 1 true at 1 reserve 1624.2; both first readable 1 true at 1 reserve 1624.2

@@ -1,0 +1,14 @@
+short_programs_tworot: run --family para:1-2-34 --part 0 --parts 9 --job short_programs_w4rotpara_1-2-34_0000
+short_programs_tworot: run --family para:1-2-34 --part 1 --parts 9 --job short_programs_w4rotpara_1-2-34_0001
+short_programs_tworot: run --family para:1-2-34 --part 2 --parts 9 --job short_programs_w4rotpara_1-2-34_0002
+short_programs_tworot: run --family para:1-2-34 --part 3 --parts 9 --job short_programs_w4rotpara_1-2-34_0003
+short_programs_tworot: run --family para:1-2-34 --part 4 --parts 9 --job short_programs_w4rotpara_1-2-34_0004
+short_programs_tworot: run --family para:1-2-34 --part 5 --parts 9 --job short_programs_w4rotpara_1-2-34_0005
+short_programs_tworot: run --family para:1-2-34 --part 6 --parts 9 --job short_programs_w4rotpara_1-2-34_0006
+short_programs_tworot: run --family para:1-2-34 --part 7 --parts 9 --job short_programs_w4rotpara_1-2-34_0007
+short_programs_tworot: run --family para:1-2-34 --part 8 --parts 9 --job short_programs_w4rotpara_1-2-34_0008
+short_programs_tworot: run --family para:1-23-4 --part 0 --parts 1 --job short_programs_w4rotpara_1-23-4_0000
+short_programs_tworot: run --family para:12-3-4 --part 0 --parts 1 --job short_programs_w4rotpara_12-3-4_0000
+short_programs_tworot: run --family para:1-2-34q --part 0 --parts 2 --job short_programs_w4rotpara_1-2-34q_0000
+short_programs_tworot: run --family para:1-2-34q --part 1 --parts 2 --job short_programs_w4rotpara_1-2-34q_0001
+short_programs_tworot: run --family para:1-23-4q --part 0 --parts 1 --job short_programs_w4rotpara_1-23-4q_0000

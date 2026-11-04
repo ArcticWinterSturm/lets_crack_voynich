@@ -1,0 +1,15 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+family | programs | cheap s, distinct tables, passes | full s (programs), peak MB | core-hours
+para:1-2-34q      208 |   0.30 s,    64, 0.50 |     71 s (2), 204 MB |      2.1
+para:1-23-4q      113 |   0.31 s,    82, 0.50 |     83 s (2), 204 MB |      1.3
+sum:1-2-34q        66 |   0.03 s,     5, 0.17 |    172 s (1), 204 MB |      0.5
+sum:1-23-4q        72 |   0.02 s,     4, 0.17 |     95 s (1), 204 MB |      0.3
+any:1-2-34q       129 |   2.70 s,   456, 0.83 |     67 s (2), 206 MB |      2.1
+any:1-23-4q        85 |   0.82 s,   175, 0.67 |     59 s (2), 206 MB |      1.0
+cut:1-2-34q      1821 |   0.38 s,    73, 0.17 |     97 s (1), 206 MB |      8.4
+cut:1-23-4q      1062 |   0.33 s,    81, 0.67 |    151 s (2), 206 MB |     29.8
+vis:1-2-34q      1456 |   0.70 s,    13, 0.17 |     99 s (1), 206 MB |      7.0
+vis:1-23-4q       791 |   0.78 s,    44, 0.50 |    150 s (2), 206 MB |     16.6
+hid:1-2-34q      1040 |   1.21 s,    82, 0.00 |      0 s (0), 0 MB |      0.3
+hid:1-23-4q       565 |   0.86 s,    51, 0.17 |    208 s (1), 206 MB |      5.6
+everything: 75 core-hours

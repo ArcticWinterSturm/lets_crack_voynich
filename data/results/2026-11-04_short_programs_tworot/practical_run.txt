@@ -1,0 +1,236 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_tworot_practical
+registered 2026-11-04T15:08:02Z before any measurement; rule sha256 ad623916169b13ff03c5ff5b7a455975955ef9f7a91e8cca57becd0c8c730a2c
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.short_programs.practical.measure_label",
+ "measure sha256": "86b3e39e95e5e4a52667c8121f7862037799adc0456bc11e88c65136d306bc91",
+ "name": "short_programs_tworot_practical",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "plants_not_readable <= 0",
+  "power": null,
+  "prediction": "Two turns: favourable draws readable on the screen of both at place 1 or near it, the true program among the first;\n  valid draws as wave 1's valid draws, some lost on the wheel's collisions.\nOne turn beside two: the first readable place no later than on the screen of one turn alone, or one place later where a\n  program of two turns reads the same text (a twin); the reserve of the truth smaller (more tables, more false fits).\nDriven turn: readable on its layout's driven screen; on the screen of programs per paragraph not (they cannot write it).",
+  "show": []
+ },
+ "script": "tworot_practical.py",
+ "script sha256": "01512e17c95e083b890d52a1acc97f06047c15ad4a2145e35cffec21fb60d83d",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Two turns: favourable draws readable on the screen of both at place 1 or near it, the true program among the first;
+    valid draws as wave 1's valid draws, some lost on the wheel's collisions.
+  One turn beside two: the first readable place no later than on the screen of one turn alone, or one place later where a
+    program of two turns reads the same text (a twin); the reserve of the truth smaller (more tables, more false fits).
+  Driven turn: readable on its layout's driven screen; on the screen of programs per paragraph not (they cannot write it).
+changes of the tool after an earlier look (known before this run):
+  none
+READABLE: up to duplicates >= 0.85 and exactly >= 0.7 of the letters written, words in order.
+Fixed before the first run from readings of old plants set beside the truth, in Latin (first words of paragraph 1):
+  1.00 / 0.93  truth to etple salii depecet popte cod alic ad e hocl   read  to etmpe salii demecet polte cod alic ad e hocl    readable
+  1.00 / 0.78  truth ine coici ecees isticne csecu ricu eomn ie c uo   read  ise coici ecees inticse csecu ricu eoms ie c uo     readable
+  0.92 / 0.76  truth u p p icia nsu a e ri a un e u na u e u a p a     read  u m d icia nsu m e ri d un d u nd u m u m a m       the edge
+  0.74 / 0.63  truth umd c run ttran s rn doi n m ultoc i am mai s     read  usu n dan teden c un dui n s artac i es sti c       not readable
+  0.69 / 0.48  truth i u ng it d i c e n hc i e nc i c u t u o r d     read  c u ni ci c i t e n fa d e nt i t u i u m a t       not readable
+(chance, a random key on the true settings: 0.17 to 0.33 up to duplicates).
+
+plants: 13
+two 1|2|34 val              11 q1+find1+thread4+item^1.2.34                 tables 152 left 0.159 | true key 1.000/0.911 V -3125.0 program given 0.932/0.859 V -3072.6 | two: first readable 1, true at 1, reserve 1624.2 | both: first readable 1, true at 1, reserve 1624.2 | 2094 s
+    truth esm iness euntu r mlesin essu asna tu r alite r ut uiemu ss
+    read  esd iness eintu r mdesin essi asna tu r adite r it iuemi ss
+      two #1 q1+find1+thread4+item^1.2.34                 V   -3072.6 back 0.932/0.859 words 1.00
+          esd iness eintu r mdesin essi asna tu r adite r it iuemi ss
+      two #2 q1+find1+thread4+bench2+item^1.2.34          V   -3072.6 back 0.932/0.859 words 1.00
+          esd iness eintu r mdesin essi asna tu r adite r it iuemi ss
+      two #3 q1+find1+opposite+thread4+item^1.2.34        V   -4749.2 back 0.374/0.326 words 0.87
+      two #4 q1+opposite+find1+thread4+item^1.2.34        V   -4858.6 back 0.250/0.215 words 0.84
+      two asked {'coverage': 680, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 355.0, 'flat': 873.6, 'quick': 216.9, 'full': 151.7}; true program: coverage 1/680, flat 1/60
+      both #1 q1+find1+thread4+item^1.2.34                 V   -3072.6 back 0.932/0.859 words 1.00
+          esd iness eintu r mdesin essi asna tu r adite r it iuemi ss
+      both #2 q1+find1+thread4+bench2+item^1.2.34          V   -3072.6 back 0.932/0.859 words 1.00
+          esd iness eintu r mdesin essi asna tu r adite r it iuemi ss
+      both #3 q1+find1+opposite+thread4+item^1.2.34        V   -4749.2 back 0.374/0.326 words 0.87
+      both #4 q1+opposite+find1+thread4+item^1.2.34        V   -4858.6 back 0.250/0.215 words 0.84
+      both asked {'coverage': 1587, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 31.2, 'flat': 59.6, 'quick': 184.0, 'full': 147.6}; true program: coverage 1/1587, flat 1/60
+two 1|2|34 fav               1 q1+find1+thread4+item^1.2.34                 tables 152 left 0.156 | true key 1.000/0.993 V -3864.4 program given 0.973/0.973 V -3804.4 | two: first readable 1, true at 1, reserve 974.6 | both: first readable 1, true at 1, reserve 974.6 | 3304 s
+    truth tor eture sa iieecer untrot ercu oa ic u ae ho ci rouoo cu
+    read  tor eture sa iieecer untrot ercu oa ic u ae do ci rouoo cu
+      two #1 q1+find1+thread4+item^1.2.34                 V   -3804.4 back 0.973/0.973 words 1.00
+          tor eture sa iieecer untrot ercu oa ic u ae do ci rouoo cu
+      two #2 q1+find1+thread4+bench2+item^1.2.34          V   -3804.4 back 0.973/0.973 words 1.00
+          tor eture sa iieecer untrot ercu oa ic u ae do ci rouoo cu
+      two #3 q2+find1+opposite+thread4+item^1.2.34        V   -3949.1 back 0.960/0.960 words 1.00
+          tor eture sa iieecer untrot ercu oa ic u ae do ci rouoo cu
+      two #4 q1+opposite+find1+thread4+item^1.2.34        V   -4182.8 back 0.915/0.915 words 0.97
+          tor eture sa iieecer untrot ercu oa ic u ae do ci rouoo cu
+      two asked {'coverage': 680, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 363.0, 'flat': 2192.2, 'quick': 165.8, 'full': 131.1}; true program: coverage 1/680, flat 1/60
+      both #1 q1+find1+thread4+item^1.2.34                 V   -3804.4 back 0.973/0.973 words 1.00
+          tor eture sa iieecer untrot ercu oa ic u ae do ci rouoo cu
+      both #2 q1+find1+thread4+bench2+item^1.2.34          V   -3804.4 back 0.973/0.973 words 1.00
+          tor eture sa iieecer untrot ercu oa ic u ae do ci rouoo cu
+      both #3 q2+find1+opposite+thread4+item^1.2.34        V   -3949.1 back 0.960/0.960 words 1.00
+          tor eture sa iieecer untrot ercu oa ic u ae do ci rouoo cu
+      both #4 q1+opposite+find1+thread4+item^1.2.34        V   -4182.8 back 0.915/0.915 words 0.97
+          tor eture sa iieecer untrot ercu oa ic u ae do ci rouoo cu
+      both asked {'coverage': 1587, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 33.8, 'flat': 52.1, 'quick': 162.2, 'full': 128.4}; true program: coverage 1/1587, flat 1/60
+two 1|23|4 val              12 q1+find1+thread4+item^1.23.4                 tables 105 left 0.180 | true key 1.000/0.797 V -3211.6 program given 0.586/0.465 V -3176.8 | two: first readable None, true at 1, reserve -55.0 | both: first readable None, true at 1, reserve -55.0 | 1340 s
+    truth u m ep eceu tta s p ee o i m u lto ec
+    read  e n un umue ttd i n uu e s e n cte um
+      two #1 q1+find1+thread4+item^1.23.4                 V   -3156.6 back 0.485/0.357 words 1.00
+          l l ul umun tte s a uu a s a n cta um
+      two #2 q1+find1+thread4+bench2+item^1.23.4          V   -3156.6 back 0.485/0.357 words 1.00
+          l l ul umun tte s a uu a s a n cta um
+      two #3 q1+find1+opposite+thread4+item^1.2.34        V   -3194.7 back 0.311/0.217 words 0.99
+      two #4 q1+opposite+find1+thread4+item^1.2.34        V   -3533.3 back 0.298/0.235 words 0.95
+      two asked {'coverage': 680, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 278.9, 'flat': 143.7, 'quick': 234.0, 'full': 168.6}; true program: coverage 1/680, flat 1/60
+      both #1 q1+find1+thread4+item^1.23.4                 V   -3156.6 back 0.485/0.357 words 1.00
+          l l ul umun tte s a uu a s a n cta um
+      both #2 q1+find1+thread4+bench2+item^1.23.4          V   -3156.6 back 0.485/0.357 words 1.00
+          l l ul umun tte s a uu a s a n cta um
+      both #3 q1+find1+opposite+thread4+item^1.2.34        V   -3194.7 back 0.311/0.217 words 0.99
+      both #4 q1+opposite+find1+thread4+item^1.2.34        V   -3533.3 back 0.298/0.235 words 0.95
+      both asked {'coverage': 1587, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 25.9, 'flat': 55.6, 'quick': 208.1, 'full': 152.5}; true program: coverage 1/1587, flat 1/60
+two 1|23|4 fav               2 q1+find1+thread4+item^1.23.4                 tables 105 left 0.180 | true key 1.000/0.973 V -4161.4 program given 0.972/0.956 V -4123.5 | two: first readable 1, true at 3, reserve 1811.7 | both: first readable 1, true at 3, reserve 1811.7 | 3096 s
+    truth eii ud icat oesd icunt uath eati c i aath es ie di ao
+    read  eii ud icat oesd icunt uatd eati c i aatd es ie di ao
+      two #1 q1+find1+thread4+item^1.2.34                 V   -4123.5 back 0.972/0.956 words 1.00
+          eii ud icat oesd icunt uatd eati c i aatd es ie di ao
+      two #2 q1+find1+thread4+bench2+item^1.2.34          V   -4123.5 back 0.972/0.956 words 1.00
+          eii ud icat oesd icunt uatd eati c i aatd es ie di ao
+      two #3 q1+find1+thread4+item^1.23.4                 V   -4123.5 back 0.972/0.956 words 1.00
+          eii ud icat oesd icunt uatd eati c i aatd es ie di ao
+      two #4 q1+find1+thread4+bench2+item^1.23.4          V   -4123.5 back 0.972/0.956 words 1.00
+          eii ud icat oesd icunt uatd eati c i aatd es ie di ao
+      two asked {'coverage': 680, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 280.0, 'flat': 1841.9, 'quick': 207.3, 'full': 159.7}; true program: coverage 4/680, flat 4/60
+      both #1 q1+find1+thread4+item^1.2.34                 V   -4123.5 back 0.972/0.956 words 1.00
+          eii ud icat oesd icunt uatd eati c i aatd es ie di ao
+      both #2 q1+find1+thread4+bench2+item^1.2.34          V   -4123.5 back 0.972/0.956 words 1.00
+          eii ud icat oesd icunt uatd eati c i aatd es ie di ao
+      both #3 q1+find1+thread4+item^1.23.4                 V   -4123.5 back 0.972/0.956 words 1.00
+          eii ud icat oesd icunt uatd eati c i aatd es ie di ao
+      both #4 q1+find1+thread4+bench2+item^1.23.4          V   -4123.5 back 0.972/0.956 words 1.00
+          eii ud icat oesd icunt uatd eati c i aatd es ie di ao
+      both asked {'coverage': 1587, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 43.7, 'flat': 66.0, 'quick': 247.7, 'full': 177.7}; true program: coverage 4/1587, flat 4/60
+two 12|3|4 val              13 q1+find3+thread4+item^12.3.4                 tables 51 left 0.169 | true key 1.000/0.811 V -2610.0 program given 0.937/0.786 V -2633.3 | two: first readable 1, true at 2, reserve 49.2 | both: first readable 1, true at 2, reserve 49.2 | 3673 s
+    truth me i i se e p i p h ani ai sp utant e
+    read  me d i si d i d i n ani ae si utant e
+      two #1 q2+find3+below+item^12.3.4                   V   -2598.9 back 0.907/0.742 words 1.00
+          me i e si e i e i n adi ae si utant e
+      two #2 q1+find3+below+item^12.3.4                   V   -2633.3 back 0.937/0.786 words 1.00
+          me d i si d i d i n ani ae si utant e
+      two #3 q1+find3+below+bench2+item^12.3.4            V   -2636.3 back 0.940/0.785 words 1.00
+          me d i si d i d i n ani ae si utant e
+      two #4 q3+find3+below+bench2+item^12.3.4            V   -2659.2 back 0.579/0.453 words 1.00
+      two asked {'coverage': 680, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 312.7, 'flat': 2066.3, 'quick': 144.3, 'full': 119.6}; true program: coverage out/680, flat out/60
+      both #1 q2+find3+below+item^12.3.4                   V   -2598.9 back 0.907/0.742 words 1.00
+          me i e si e i e i n adi ae si utant e
+      both #2 q1+find3+below+item^12.3.4                   V   -2633.3 back 0.937/0.786 words 1.00
+          me d i si d i d i n ani ae si utant e
+      both #3 q1+find3+below+bench2+item^12.3.4            V   -2636.3 back 0.940/0.785 words 1.00
+          me d i si d i d i n ani ae si utant e
+      both #4 q3+find3+below+bench2+item^12.3.4            V   -2659.2 back 0.579/0.453 words 1.00
+      both asked {'coverage': 1587, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 37.1, 'flat': 651.3, 'quick': 148.4, 'full': 111.2}; true program: coverage out/1587, flat out/60
+two 12|3|4 fav               3 q1+find3+thread4+item^12.3.4                 tables 51 left 0.223 | true key 1.000/0.993 V -3394.6 program given 0.942/0.940 V -3344.6 | two: first readable 1, true at 1, reserve 987.9 | both: first readable 1, true at 1, reserve 987.9 | 5250 s
+    truth it o sa nt ipat es egen d a sp es ua dent ui
+    read  it o sa nt icat es elen d a sc es ua dent ui
+      two #1 q1+find3+below+item^12.3.4                   V   -3344.6 back 0.942/0.940 words 1.00
+          it o sa nt icat es elen d a sc es ua dent ui
+      two #2 q1+find3+below+bench2+item^12.3.4            V   -3344.6 back 0.942/0.940 words 1.00
+          it o sa nt icat es elen d a sc es ua dent ui
+      two #3 q3+find3+below+bench2+item^12.3.4            V   -4382.5 back 0.812/0.807 words 0.89
+      two #4 q2+find3+below+bench2+item^12.3.4            V   -4683.7 back 0.788/0.783 words 0.86
+      two asked {'coverage': 680, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 320.2, 'flat': 2603.7, 'quick': 151.1, 'full': 102.6}; true program: coverage out/680, flat out/60
+      both #1 q1+find3+below+item^12.3.4                   V   -3344.6 back 0.942/0.940 words 1.00
+          it o sa nt icat es elen d a sc es ua dent ui
+      both #2 q1+find3+below+bench2+item^12.3.4            V   -3344.6 back 0.942/0.940 words 1.00
+          it o sa nt icat es elen d a sc es ua dent ui
+      both #3 q3+find3+below+bench2+item^12.3.4            V   -4382.5 back 0.812/0.807 words 0.89
+      both #4 q2+find3+below+bench2+item^12.3.4            V   -4683.7 back 0.788/0.783 words 0.86
+      both asked {'coverage': 1587, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 40.9, 'flat': 1721.7, 'quick': 144.6, 'full': 93.9}; true program: coverage out/1587, flat out/60
+one fav                      1 q1+next2+thread4+item                        tables 273 left 0.170 | true key 1.000/0.927 V -4460.0 program given 1.000/0.927 V -4460.0 | one: first readable 1, true at 1, reserve 1119.1 | both: first readable 1, true at 1, reserve 1119.1 | 1097 s
+    truth to etple salii depecet popte cod alic ad e hocl io o loci sd
+    read  to etmpe salii demecet polte cod alic ad e hocl io o poci sd
+      one #1 q2+thread4+item                              V   -4460.0 back 1.000/0.927 words 1.00
+          to etmpe salii demecet polte cod alic ad e hocl io o poci sd
+      one #2 q2+thread4+bench2+item                       V   -4473.4 back 0.990/0.924 words 1.00
+          to etmpe salii demecet polte cod alic ad e rocl io o poci sd
+      one #3 q2+opposite+thread4+bench2+item              V   -5579.1 back 0.698/0.665 words 0.88
+      one #4 q1+opposite+thread4+item                     V   -5595.5 back 0.516/0.508 words 0.91
+      one asked {'coverage': 907, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 7.1, 'flat': 32.6, 'quick': 224.1, 'full': 140.6}; true program: coverage out/907, flat out/60
+      both #1 q2+thread4+item                              V   -4460.0 back 1.000/0.927 words 1.00
+          to etmpe salii demecet polte cod alic ad e hocl io o poci sd
+      both #2 q2+thread4+bench2+item                       V   -4473.4 back 0.990/0.924 words 1.00
+          to etmpe salii demecet polte cod alic ad e rocl io o poci sd
+      both #3 q2+opposite+thread4+bench2+item              V   -5579.1 back 0.698/0.665 words 0.88
+      both #4 q1+opposite+thread4+item                     V   -5595.5 back 0.516/0.508 words 0.91
+      both asked {'coverage': 1587, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 220.8, 'flat': 36.6, 'quick': 221.2, 'full': 139.1}; true program: coverage out/1587, flat out/60
+one val                     11 q1+next2+thread4+item                        tables 273 left 0.195 | true key 1.000/0.735 V -2627.9 program given 0.918/0.653 V -2556.5 | one: first readable None, true at 2, reserve -64.6 | both: first readable None, true at 2, reserve -64.6 | 1027 s
+    truth es o in es s ec u n u rc o p es i
+    read  em f in em p en i n t ic o d es i
+      one #1 q2+thread4+bench2+item                       V   -2563.3 back 0.891/0.630 words 1.00
+          es f in es s en i n t ic o d es i
+      one #2 q2+thread4+item                              V   -2609.9 back 0.479/0.326 words 1.00
+          et f is et d es i s c is a t et i
+      one #3 q1+opposite+thread4+bench2+item              V   -2664.0 back 0.426/0.319 words 1.00
+      one #4 q3+opposite+thread4+item                     V   -2696.2 back 0.374/0.235 words 1.00
+      one asked {'coverage': 907, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 4.5, 'flat': 24.9, 'quick': 220.3, 'full': 125.6}; true program: coverage out/907, flat out/60
+      both #1 q2+thread4+bench2+item                       V   -2563.3 back 0.891/0.630 words 1.00
+          es f in es s en i n t ic o d es i
+      both #2 q2+thread4+item                              V   -2609.9 back 0.479/0.326 words 1.00
+          et f is et d es i s c is a t et i
+      both #3 q1+opposite+thread4+bench2+item              V   -2664.0 back 0.426/0.319 words 1.00
+      both #4 q3+opposite+thread4+item                     V   -2696.2 back 0.374/0.235 words 1.00
+      both asked {'coverage': 1587, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 216.7, 'flat': 31.7, 'quick': 204.1, 'full': 131.1}; true program: coverage out/1587, flat out/60
+driven word 1|2|34 fav       4 q1+find1+thread4+item^1.2.34%next.word       no draw: the plain text ran out after 5876 letters: too many fall into the gaps
+driven gallows 1|2|34 fav    5 q1+find1+thread4+item^1.2.34%gallows.driven  no draw: the plain text ran out after 5345 letters: too many fall into the gaps
+driven word 12|3|4 fav       4 q1+find3+thread4+item^12.3.4%next.word       no draw: the plain text ran out after 5876 letters: too many fall into the gaps
+driven gallows 12|3|4 fav    5 q1+find3+thread4+item^12.3.4%gallows.driven  no draw: the plain text ran out after 5345 letters: too many fall into the gaps
+one fav                      2 q1+opposite+find4+thread1+item               tables 273 left 0.114 | true key 1.000/1.000 V -1821.9 program given 0.998/0.998 V -1822.2 | one: first readable 1, true at 3, reserve 1303.1 | both: first readable 1, true at 5, reserve 198.2 | 2880 s
+    truth e ri i ui ca to re s i cu nt u rm a
+    read  e ri i ui ca to re s i cu nt u rm a
+      one #1 q3+find4+thread1+item                        V   -1821.9 back 1.000/1.000 words 1.00
+          e ri i ui ca to re s i cu nt u rm a
+      one #2 q3+find4+thread1+bench2+item                 V   -1821.9 back 1.000/1.000 words 1.00
+          e ri i ui ca to re s i cu nt u rm a
+      one #3 q1+opposite+find4+thread1+item               V   -1822.2 back 0.998/0.998 words 1.00
+          e ri i ui ca to re s i cu nt u rm a
+      one #4 q1+find4+opposite+thread1+item               V   -1906.8 back 0.973/0.973 words 1.00
+          e ri i ui ca to re s i cu nt u rm a
+      one asked {'coverage': 907, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 7.6, 'flat': 30.9, 'quick': 80.3, 'full': 66.8}; true program: coverage 3/907, flat 3/60
+      both #1 q3+find4+thread1+item                        V   -1821.9 back 1.000/1.000 words 1.00
+          e ri i ui ca to re s i cu nt u rm a
+      both #2 q3+find4+thread1+bench2+item                 V   -1821.9 back 1.000/1.000 words 1.00
+          e ri i ui ca to re s i cu nt u rm a
+      both #3 q1+find4+opposite+thread1+item^1.2.34        V   -1821.9 back 1.000/1.000 words 1.00
+          e ri i ui ca to re s i cu nt u rm a
+      both #4 q1+find4+thread1+bench2+item^1.2.34          V   -1821.9 back 1.000/1.000 words 1.00
+          e ri i ui ca to re s i cu nt u rm a
+      both asked {'coverage': 1587, 'flat': 60, 'dropped': 0, 'quick': 16, 'full': 2} seconds {'coverage': 216.5, 'flat': 2203.2, 'quick': 130.0, 'full': 110.3}; true program: coverage 3/1587, flat 3/60
+
+summary, readable = up to duplicates >= 0.85 and exactly >= 0.7:
+  driven gallows 12|3|4 fav|q1+find3+thread4+item^12.3.4%gallows.driven|5: no draw
+  driven gallows 1|2|34 fav|q1+find1+thread4+item^1.2.34%gallows.driven|5: no draw
+  driven word 12|3|4 fav|q1+find3+thread4+item^12.3.4%next.word|4: no draw
+  driven word 1|2|34 fav|q1+find1+thread4+item^1.2.34%next.word|4: no draw
+  one fav                    q1+next2+thread4+item                        program given readable | one first readable 1 true at 1 reserve 1119.1; both first readable 1 true at 1 reserve 1119.1
+  one fav                    q1+opposite+find4+thread1+item               program given readable | one first readable 1 true at 3 reserve 1303.1; both first readable 1 true at 5 reserve 198.2
+  one val                    q1+next2+thread4+item                        program given not | one first readable None true at 2 reserve -64.6; both first readable None true at 2 reserve -64.6
+  two 12|3|4 fav             q1+find3+thread4+item^12.3.4                 program given readable | two first readable 1 true at 1 reserve 987.9; both first readable 1 true at 1 reserve 987.9
+  two 12|3|4 val             q1+find3+thread4+item^12.3.4                 program given readable | two first readable 1 true at 2 reserve 49.2; both first readable 1 true at 2 reserve 49.2
+  two 1|23|4 fav             q1+find1+thread4+item^1.23.4                 program given readable | two first readable 1 true at 3 reserve 1811.7; both first readable 1 true at 3 reserve 1811.7
+  two 1|23|4 val             q1+find1+thread4+item^1.23.4                 program given not | two first readable None true at 1 reserve -55.0; both first readable None true at 1 reserve -55.0
+  two 1|2|34 fav             q1+find1+thread4+item^1.2.34                 program given readable | two first readable 1 true at 1 reserve 974.6; both first readable 1 true at 1 reserve 974.6
+  two 1|2|34 val             q1+find1+thread4+item^1.2.34                 program given readable | two first readable 1 true at 1 reserve 1624.2; both first readable 1 true at 1 reserve 1624.2

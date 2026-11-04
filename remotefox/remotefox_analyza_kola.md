@@ -596,6 +596,17 @@ Pět míst, kde na kole stojí 171: čtyři kopie řady (čtvrtiny 1 až 4, 24°
 
 Skript obrázku `scripts/figures/f57v_sign171_figure.py` (úhly z `box.sources.wheel`).
 
+### Znak 172 jako šipka
+
+> ?? **RemoteFox, hypotéza (4. 11. 2026):** „172 není vidlička. moje teorie je že to je šipka. co mě k tomu vede? kvadrant 2. když se podíváš kam míří zobáček tak jak je nakreslený, tak na oty na 1. jenže někomu došlo že udělal chybu a ten zobáček dalším tahem upravil tak aby směřoval na dkals, tedy slovo v podstatě nad ním.“ A k točení: „i když to rotuješ tak chceš ať ukazuje roughly nad slovo nad tím, ne na slovo napravo od toho.“
+
+Změřené z inkoustu skenu (vrchol znaku, hrot dlouhého ramene, čára protažená do prstence 1):
+
+- **Ve čtvrtinách 2, 3 a 4 je dlouhé rameno skloněné po směru hodin o 10 až 15°** (9,7°, 14,7°, 14,1°), tedy o dvě až tři místa řady dopředu, k `d` další kopie řady. Ve čtvrtině 2 vychází sklon jako jinde; opravu tah nerozliší. Rameno je ve čtvrtinách 2 a 3 tmavé a silné, v 1 a 4 slabé; čtvrtina 1 je na měření moc bledá.
+- Kam čára v prstenci 1 dopadne (`dkals`, `qokar`, `saly`), z toho nic neplyne: prstenec 1 kryje 71,5 % kruhu a nějakou položku čára trefí vždycky.
+
+Bez nuly a bez plantu, pozorování. Výpis a meze: `data/results/2026-11-04_sign172_arm/README.md`, skript `scripts/analysis/kolo/sign172_arm.py`.
+
 ## Slova kola: která jsou jen tady a která i jinde
 
 Na kole je v našem čtení 60 různých slov: položky prstenců 1, 3 a 4, které nejsou značky, slova nápisů středu a `dairal`. Z nich 23 stojí v celé knize jen tady, 11 jinde nejvýš pětkrát a 26 je běžných.

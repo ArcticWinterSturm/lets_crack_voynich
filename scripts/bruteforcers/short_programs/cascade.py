@@ -172,6 +172,9 @@ def straightened(ctx: sc.Context, kept: list[st.Program], coverage: rd.Coverage,
 def flat_of(ctx: sc.Context, program: st.Program, coverage: rd.Coverage) -> Shown:
     """The flat readings under every distinct setting, the best per paragraph, the filter of nonsense on what it wrote."""
     tables = sg.Tables.of(ctx.universe, book_of(ctx, program), ctx.page, ctx.reader(program))
+    # Only the candidates are read on (streams, choose, reread, read): sixty programs of thousands of tables each
+    # (two turns, two_turns.py) would not fit otherwise.
+    tables.flat = [{s: reads[s] for s in leading} for reads, leading in zip(tables.flat, tables.candidates)]
     sections, values = [], []
     for k, leading in enumerate(tables.candidates):
         if leading:

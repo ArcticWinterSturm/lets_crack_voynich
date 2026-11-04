@@ -422,23 +422,19 @@ class Wheel:
     other under every setting (cells), the universe of pieces the programs write (ids). aim: where the scribe lays the
     thread on the row's sign: its `middle` (the first version), `start` or `end`, or `nearest`: the middle, and where
     that falls into a gap the nearest item of the ring instead of giving up (RemoteFox 3 Nov 2026: a human would not
-    drop half the programs for where a thread happens to fall).
+    drop half the programs for where a thread happens to fall). positions: other settings than settings() (anything with
+    `rotation` and `describe`; two_turns.py), the universe of pieces stays the same.
     """
 
-    def __init__(self, aim: str = "middle", fixed_cuts: bool = False) -> None:
+    def __init__(self, aim: str = "middle", fixed_cuts: bool = False, positions: tuple | None = None) -> None:
         if aim not in AIMS:
             raise ValueError(f"aim is one of {AIMS}, not {aim!r}")
         self.aim = aim
-        self.settings = settings()
+        self.settings = settings() if positions is None else positions
         self.rings = angle_rings.load()
         self.row = list(self.rings[ROW_RING].texts[:QUARTER])
         self.universe: dict[tuple[str, ...], int] = {}
-        scale = angle_rings.CELLS / 360
-        turn = np.array(
-            [[round(s.rotation.relative(k, 1) * scale) if k else 0 for k in range(5)] for s in self.settings],
-            dtype=np.int64,
-        )
-        self.shift = turn[:, :, None] - turn[:, None, :]
+        self.shift = shifts_of(self.settings)
         self.item_id = {k: np.array([self.piece(signs) for signs in r.signs]) for k, r in self.rings.items()}
         width = max(len(signs) for r in self.rings.values() for signs in r.signs)
         self.sign_id = {}
@@ -508,6 +504,24 @@ class Wheel:
             ]
             out.append(tuple(np.array([f[j] for f in found], dtype=np.int64) for j in range(3)))
         return out
+
+
+def shifts_of(positions: tuple) -> np.ndarray:
+    """
+    [settings, 5, 5] cells ring k is turned against ring j: the turn of every pair of discs rounded once, a disc's turn
+    the sum of the pairs outside it, so a thread across rings adds up exactly (a thread from ring 2 to 1 and on to 4 lands
+    where one from 2 to 4 does) and a turn moves only the rings it turns. With one turned disc this is the rounding of
+    that one turn, as before.
+    """
+    scale = angle_rings.CELLS / 360
+    out = np.zeros((len(positions), 5, 5), dtype=np.int64)
+    for s, position in enumerate(positions):
+        rotation = position.rotation
+        discs = np.cumsum([0] + [round(turn * scale) for turn in rotation.turns])
+        groups = geo.ring_groups(rotation.layout)
+        turn = np.array([0] + [discs[geo.disc_of(groups, ring)] for ring in range(1, 5)], dtype=np.int64)
+        out[s] = turn[:, None] - turn[None, :]
+    return out
 
 
 @dataclass

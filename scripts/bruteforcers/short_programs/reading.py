@@ -50,6 +50,7 @@ SCRIBE_TOLERANCE = lattices.Errors(substitution=8.0, indels=True, protected=("e"
 TOLERANCE: lattices.Errors | None = None
 PAGE = "f58r"
 BUDGET = 4096
+SETTINGS_AT_ONCE = 2048
 DEAL_TRIES = 50
 
 
@@ -373,6 +374,8 @@ def read(
     """
     if walk is not None:
         return read_walking(universe, book, page, walk)
+    if book.shape[0] > SETTINGS_AT_ONCE:
+        return read_in_batches(universe, book, page, order, packed)
     if order is not None:
         book = book[:, list(order), :]
     book = trimmed(book, 1) if packed else book
@@ -395,6 +398,27 @@ def read(
             shown.append([universe.pieces[book[step[0], x, step[4]]] for x, step in zip(letters, got.path[t])])
         sections.append(row)
         pieces.append(shown)
+    return Read(decrypt.Reading(sections), settings, values, pieces)
+
+
+def read_in_batches(
+    universe: Universe, book: np.ndarray, page: Page, order: tuple[int, ...] | None, packed: bool
+) -> Read:
+    """
+    read() over a book with more settings than the machine's budget holds (two turns, two_turns.py): the setting is
+    chosen once per section, so the best path is the best of the batches' best paths, section by section.
+    """
+    parts = [
+        (start, read(universe, book[start : start + SETTINGS_AT_ONCE], page, order, packed=packed))
+        for start in range(0, book.shape[0], SETTINGS_AT_ONCE)
+    ]
+    sections, settings, values, pieces = [], [], [], []
+    for k in range(len(page.words)):
+        start, best = max(parts, key=lambda part: part[1].values[k])
+        sections.append(best.reading.sections[k])
+        settings.append(best.settings[k] + start if best.settings[k] >= 0 else -1)
+        values.append(best.values[k])
+        pieces.append(best.pieces[k])
     return Read(decrypt.Reading(sections), settings, values, pieces)
 
 
