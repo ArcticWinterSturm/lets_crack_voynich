@@ -1,0 +1,124 @@
+PASS, fixed before the first run:
+  round trip   the true program on a clean plant readable (practical.py: up to duplicates >= 0.85, exactly
+               >= 0.7).
+  column       the true program's p <= 0.001 on a plant whose settings follow the column (clean and with slips).
+  independent  on a plant whose settings do not follow it, the lowest p of the screen is no lower than a dealt column's lowest
+               p in more than 95% of the dealt columns (family_p > 0.05).
+
+Round trip: as on paragraphs where the draw allows (32 settings, more gaps to lose letters in; the straightener sees ~10 words a
+  setting, so fewer lines with the true table than paragraphs). Column: the true program near the maximum of agreement (29 lines,
+  minus the lines that read nothing or whose table several turns share); false programs whose tables follow ring 4 may agree too.
+Independent: nothing above the null.
+screen: ['q2+below+bench2+item', 'q4+below+bench2+run', 'q1+opposite+find4+run', 'q2+find1+opposite+thread4+item', 'q3+opposite+opposite2+find1+item', 'q1+find3+thread1+bench2+run', 'q3+find4+find3+thread1+sign', 'q2+opposite+find3+find4+run']
+tasks 63, done before 0
+fixed column s1              q2+below+bench2+item                     read 16 agree  4 k  2 (plant k 4) p 0.2659 111s
+fixed column s1              q4+below+bench2+run                      DROPPED reads_too_little 1s
+fixed column s1              q1+next2+thread4+item                    read 29 agree 17 k  4 (plant k 4) p 0.0005 | up 0.355 exact 0.29 true table 0.594 307s
+fixed column s1              q1+opposite+find4+run                    read 11 agree  8 k 14 (plant k 4) p 0.1994 105s
+fixed column s1              q3+opposite+opposite2+find1+item         DROPPED reads_too_little 1s
+fixed column s1              q1+find3+thread1+bench2+run              DROPPED reads_too_little 0s
+fixed column s1              q2+find1+opposite+thread4+item           read 16 agree  7 k  5 (plant k 4) p 0.0095 110s
+fixed column s1              q2+opposite+find3+find4+run              read 11 agree  5 k  1 (plant k 4) p 0.9041 78s
+fixed column s1              q3+find4+find3+thread1+sign              read 20 agree  7 k 14 (plant k 4) p 0.0060 104s
+fixed column s2              q2+below+bench2+item                     DROPPED reads_too_little 0s
+fixed column s2              q4+below+bench2+run                      DROPPED reads_too_little 0s
+fixed column s2              q1+opposite+find4+run                    DROPPED degenerate 0s
+fixed column s2              q1+next2+thread4+item                    read 29 agree 16 k  1 (plant k 1) p 0.0005 | up 0.335 exact 0.264 true table 0.594 252s
+fixed column s2              q2+find1+opposite+thread4+item           read 22 agree  9 k  2 (plant k 1) p 0.0075 114s
+fixed column s2              q3+opposite+opposite2+find1+item         DROPPED reads_too_little 0s
+fixed column s2              q1+find3+thread1+bench2+run              DROPPED reads_too_little 0s
+fixed column s2              q2+opposite+find3+find4+run              DROPPED degenerate 0s
+fixed column s2              q3+find4+find3+thread1+sign              read 10 agree  4 k 11 (plant k 1) p 0.0750 77s
+walk column s3               q2+below+bench2+item                     DROPPED reads_too_little 1s
+walk column s3               q4+below+bench2+run                      DROPPED reads_too_little 1s
+walk column s3               q1+opposite+find4+run                    read 22 agree 11 k 11 (plant k 7) p 0.7821 151s
+walk column s3               next.letter+find4+item                   read 29 agree 14 k  7 (plant k 7) p 0.0020 | up 0.997 exact 0.959 true table 0.219 387s
+walk column s3               q3+opposite+opposite2+find1+item         DROPPED reads_too_little 1s
+walk column s3               q2+find1+opposite+thread4+item           read 25 agree  6 k  2 (plant k 7) p 0.4348 81s
+walk column s3               q1+find3+thread1+bench2+run              DROPPED reads_too_little 0s
+walk column s3               q3+find4+find3+thread1+sign              DROPPED reads_too_little 0s
+walk column s3               q2+opposite+find3+find4+run              DROPPED reads_too_little 1s
+Process ForkPoolWorker-5:
+Traceback (most recent call last):
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 432, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 432, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+Process ForkPoolWorker-4:
+Traceback (most recent call last):
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 432, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 432, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe

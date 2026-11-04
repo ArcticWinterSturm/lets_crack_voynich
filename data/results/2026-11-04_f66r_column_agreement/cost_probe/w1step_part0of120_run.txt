@@ -1,0 +1,72 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_f66rcol
+registered 2026-11-04T21:15:46Z before any measurement; rule sha256 28065decb4a43d9d5de2756ffa70abe8670c64180b9cb88700a6ae5f19607682
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.score_program",
+ "measure sha256": "63cbc69d8545c174861a41cbad23efae8ac333aab7a7f14d987cae996bb6a1c8",
+ "name": "short_programs_f66rcol",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "family_p <= 0.01",
+  "power": null,
+  "prediction": "Plants (f66rcol_practical.py, before the pool): a plant whose settings follow a column shows the true program's agreement far\n  above the dealt columns; a plant whose settings do not shows no program above them more than the family-wise null allows.\nf66r: no program agrees with the column beyond the family-wise null (the column is read as instructions as well, the `o` beside\n  empty rows, H3 of the note); a program that does is a candidate for the column as a setting, whatever its Latin.",
+  "show": [
+   "best",
+   "k",
+   "p",
+   "read"
+  ]
+ },
+ "script": "short_programs_f66rcol.py",
+ "script sha256": "dbbb7f9366333a923a5c6873342a5f768f2f1d66c8943d27bcee178c14e6754f",
+ "seed": 6618,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants (f66rcol_practical.py, before the pool): a plant whose settings follow a column shows the true program's agreement far
+    above the dealt columns; a plant whose settings do not shows no program above them more than the family-wise null allows.
+  f66r: no program agrees with the column beyond the family-wise null (the column is read as instructions as well, the `o` beside
+    empty rows, H3 of the note); a program that does is a candidate for the column as a setting, whatever its Latin.
+changes of the tool after an earlier look (known before this run):
+  none
+next.letter+above+item                   letters    16 DROPPED reads_too_little 0.1s
+prev.letter+above+bench2+sign            letters   291 V -7654.87 lines read 27 agree 27 k 0 p 1.0 188s
+opp.letter+find4+run                     letters    14 DROPPED reads_too_little 6.2s
+next.letter+find3+below+item             letters    98 V -8389.33 lines read 21 agree 3 k 16 p 0.96052 112s
+prev.letter+find4+thread2+sign           letters   142 V -8658.25 lines read 21 agree 3 k 12 p 0.97501 137s
+opp.letter+opposite+next2+above+item     letters    21 DROPPED reads_too_little 0.1s
+next.letter+opposite+prev2+below+item    letters    52 DROPPED degenerate 9.7s
+prev.letter+find3+thread1+run            letters    18 DROPPED reads_too_little 7.9s
+opp.letter+find1+below+next2+item        letters    10 DROPPED reads_too_little 0.1s
+next.letter+find3+above+opposite+sign    letters   109 V -8731.98 lines read 20 agree 3 k 0 p 0.93403 131s
+prev.letter+find4+above+bench2+item      letters    54 DROPPED degenerate 12.5s
+opp.letter+find4+thread2+opposite2+item  letters   149 V -8622.54 lines read 22 agree 4 k 12 p 0.58221 188s
+next.letter+opposite+find3+opposite+sign letters   278 V -7947.69 lines read 28 agree 8 k 11 p 0.13243 191s
+prev.letter+opposite+next2+find1+item    letters     3 DROPPED reads_too_little 0.1s
+opp.letter+opposite+prev2+find3+item     letters    36 DROPPED reads_too_little 6.5s
+next.letter+thread4+prev4+thread2+item   letters     2 DROPPED reads_too_little 0.5s
+prev.letter+find1+opposite+find1+item    letters    10 DROPPED reads_too_little 0.1s
+opp.letter+find3+find4+thread2+item      letters    70 V -8853.5 lines read 16 agree 3 k 3 p 0.86507 98s
+next.letter+find4+find1+thread4+sign     letters   318 V -7777.67 lines read 29 agree 5 k 0 p 0.35882 189s
+prev.letter+opposite+find1+find4+item    letters   149 V -8509.26 lines read 23 agree 7 k 11 p 0.70015 126s
+opp.letter+opposite+next2+find1+run      letters     5 DROPPED reads_too_little 0.1s
+next.letter+thread4+next4+find4+item     letters    21 DROPPED reads_too_little 1.6s
+prev.letter+find1+thread4+prev4+run      letters     0 DROPPED reads_too_little 0.2s
+opp.letter+find4+opposite+find1+run      letters    15 DROPPED reads_too_little 8.8s
+next.letter+thread4+prev4+find4+run      letters     3 DROPPED reads_too_little 1.3s
+cheap stage: {'reads_too_little': 14, 'degenerate': 2} of 25 programs
+
+exit 0 wall 1420 s cpu 1002 s maxrss 137 MB

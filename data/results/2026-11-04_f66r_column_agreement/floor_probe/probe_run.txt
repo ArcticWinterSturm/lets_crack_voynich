@@ -1,0 +1,48 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_f66rcol
+registered 2026-11-04T21:53:51Z before any measurement; rule sha256 7a98546a85f2eccb4d7e07cf68727fdeb1de1a2b31b1f9fbe230133fbb393093
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.score_program",
+ "measure sha256": "63cbc69d8545c174861a41cbad23efae8ac333aab7a7f14d987cae996bb6a1c8",
+ "name": "short_programs_f66rcol",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "family_p <= 0.01",
+  "power": null,
+  "prediction": "Plants (f66rcol_practical.py, before the pool): a plant whose settings follow a column shows the true program's agreement far\n  above the dealt columns; a plant whose settings do not shows no program above them more than the family-wise null allows.\nf66r: no program agrees with the column beyond the family-wise null (the column is read as instructions as well, the `o` beside\n  empty rows, H3 of the note); a program that does is a candidate for the column as a setting, whatever its Latin.",
+  "show": [
+   "best",
+   "k",
+   "p",
+   "read"
+  ]
+ },
+ "script": "short_programs_f66rcol.py",
+ "script sha256": "7be9c1ed7292d1ef2e6ee2285efb3f9b754f71969afa102ac005c460b51c72d0",
+ "seed": 6618,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants (f66rcol_practical.py, before the pool): a plant whose settings follow a column shows the true program's agreement far
+    above the dealt columns; a plant whose settings do not shows no program above them more than the family-wise null allows.
+  f66r: no program agrees with the column beyond the family-wise null (the column is read as instructions as well, the `o` beside
+    empty rows, H3 of the note); a program that does is a candidate for the column as a setting, whatever its Latin.
+changes of the tool after an earlier look (known before this run):
+  none
+q2+thread4+sign                          letters   576 V -7501.43 lines read 29 agree 4 k 1 p 0.999 210s
+q1+above+item                            letters    14 DROPPED reads_too_little 0.3s
+q1+next2+thread4+unit                    letters   439 V -7959.74 lines read 29 agree 4 k 0 p 0.92304 157s
+cheap stage: {'reads_too_little': 1} of 3 programs

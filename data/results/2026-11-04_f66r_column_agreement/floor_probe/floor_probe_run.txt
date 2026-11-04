@@ -1,0 +1,139 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_f66rcol
+registered 2026-11-04T22:00:01Z before any measurement; rule sha256 7a98546a85f2eccb4d7e07cf68727fdeb1de1a2b31b1f9fbe230133fbb393093
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.score_program",
+ "measure sha256": "63cbc69d8545c174861a41cbad23efae8ac333aab7a7f14d987cae996bb6a1c8",
+ "name": "short_programs_f66rcol",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "family_p <= 0.01",
+  "power": null,
+  "prediction": "Plants (f66rcol_practical.py, before the pool): a plant whose settings follow a column shows the true program's agreement far\n  above the dealt columns; a plant whose settings do not shows no program above them more than the family-wise null allows.\nf66r: no program agrees with the column beyond the family-wise null (the column is read as instructions as well, the `o` beside\n  empty rows, H3 of the note); a program that does is a candidate for the column as a setting, whatever its Latin.",
+  "show": [
+   "best",
+   "k",
+   "p",
+   "read"
+  ]
+ },
+ "script": "short_programs_f66rcol.py",
+ "script sha256": "7be9c1ed7292d1ef2e6ee2285efb3f9b754f71969afa102ac005c460b51c72d0",
+ "seed": 6618,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants (f66rcol_practical.py, before the pool): a plant whose settings follow a column shows the true program's agreement far
+    above the dealt columns; a plant whose settings do not shows no program above them more than the family-wise null allows.
+  f66r: no program agrees with the column beyond the family-wise null (the column is read as instructions as well, the `o` beside
+    empty rows, H3 of the note); a program that does is a candidate for the column as a setting, whatever its Latin.
+changes of the tool after an earlier look (known before this run):
+  none
+checkpoints refused (another registration): 0 []
+programs per family: {'probe': 3}
+programs read: 2; dropped {'reads_too_little': 1}
+words of f66r read: median 0.43, max 0.47, at least half 0
+distinct patterns of settings over the lines: 2
+
+shift: programs under a p: the column | dealt columns, median [95 %], share >= the column
+  p <= 0.05: 0 | 0 [1], share 1.000 (expected 0)
+  p <= 0.01: 0 | 0 [0], share 1.000 (expected 0)
+  p <= 0.001: 0 | 0 [0], share 1.000 (expected 0)
+  lowest p 0.64168 | 0.64150 [5 % 0.04500]
+  family_p 0.7185
+
+rel: programs under a p: the column | dealt columns, median [95 %], share >= the column
+  p <= 0.05: 0 | 0 [1], share 1.000 (expected 0)
+  p <= 0.01: 0 | 0 [0], share 1.000 (expected 0)
+  p <= 0.001: 0 | 0 [0], share 1.000 (expected 0)
+  lowest p 0.55372 | 0.37450 [5 % 0.02850]
+  family_p 0.6700
+
+o: programs under a p: the column | dealt columns, median [95 %], share >= the column
+  p <= 0.05: 0 | 0 [0], share 1.000 (expected 0)
+  p <= 0.01: 0 | 0 [0], share 1.000 (expected 0)
+  p <= 0.001: 0 | 0 [0], share 1.000 (expected 0)
+  lowest p 0.85207 | 0.39550 [5 % 0.33450]
+  family_p 0.8845
+
+abs: programs under a p: the column | dealt columns, median [95 %], share >= the column
+  p <= 0.05: 0 | 0 [1], share 1.000 (expected 0)
+  p <= 0.01: 0 | 0 [0], share 1.000 (expected 0)
+  p <= 0.001: 0 | 0 [0], share 1.000 (expected 0)
+  lowest p 0.48726 | 0.41400 [5 % 0.04500]
+  family_p 0.6695
+
+rel+o: programs under a p: the column | dealt columns, median [95 %], share >= the column
+  p <= 0.05: 0 | 0 [0], share 1.000 (expected 0)
+  p <= 0.01: 0 | 0 [0], share 1.000 (expected 0)
+  p <= 0.001: 0 | 0 [0], share 1.000 (expected 0)
+  lowest p 0.67516 | 0.49250 [5 % 0.05600]
+  family_p 0.8370
+VERDICT (family_p <= 0.05 / 5 measures = 0.0100): no program above the null in any measure
+
+shift: first 15 by p | family program | value | p | null mean | words read | V
+  probe              q1+next2+thread4+unit                    |   4 | 0.6417 | 3.90 | 0.39 | -7959.74
+  probe              q2+thread4+sign                          |   4 | 0.8841 | 4.15 | 0.47 | -7501.43
+
+rel: first 15 by p | family program | value | p | null mean | words read | V
+  probe              q2+thread4+sign                          |   6 | 0.5537 | 5.99 | 0.47 | -7501.43
+  probe              q1+next2+thread4+unit                    |   0 | 1.0000 | 0.33 | 0.39 | -7959.74
+
+o: first 15 by p | family program | value | p | null mean | words read | V
+  probe              q2+thread4+sign                          |   1 | 0.8521 | 1.64 | 0.47 | -7501.43
+  probe              q1+next2+thread4+unit                    |   0 | 1.0000 | 0.43 | 0.39 | -7959.74
+
+abs: first 15 by p | family program | value | p | null mean | words read | V
+  probe              q1+next2+thread4+unit                    |   4 | 0.4873 | 3.63 | 0.39 | -7959.74
+  probe              q2+thread4+sign                          |  15 | 0.5862 | 15.09 | 0.47 | -7501.43
+
+rel+o: first 15 by p | family program | value | p | null mean | words read | V
+  probe              q2+thread4+sign                          |   7 | 0.6752 | 7.64 | 0.47 | -7501.43
+  probe              q1+next2+thread4+unit                    |   0 | 1.0000 | 0.76 | 0.39 | -7959.74
+
+shift: the lines of q1+next2+thread4+unit (k 13): locus sign place | places of the chosen table | agrees
+  f66r.50 y      14   | [1] | 
+  f66r.51 o      0    | [15] | 
+  f66r.52 s      11   | None | 
+  f66r.53 sh     None | [3] | 
+  f66r.54 y      14   | None | 
+  f66r.55 d      2    | [15] | yes
+  f66r.56 o      0    | None | 
+  f66r.57 f      8    | [13] | 
+  f66r.58 @169;  9    | [12] | 
+  f66r.59 x      5    | [7] | 
+  f66r.60 air    None | None | 
+  f66r.61 d      2    | [1] | 
+  f66r.62 sh     None | [8] | 
+  f66r.63 y      14   | None | 
+  f66r.64 f      8    | [1] | 
+  f66r.65 f      8    | [3] | 
+  f66r.66 y      14   | [1] | 
+  f66r.67 d      2    | [15] | yes
+  f66r.68 s      11   | [11] | 
+  f66r.69 f      8    | [1] | 
+  f66r.70 e      15   | [1] | 
+  f66r.71 @172;  16   | [1] | 
+  f66r.72 x      5    | [1] | yes
+  f66r.73 t      10   | None | 
+  f66r.74 @195;  16   | None | 
+  f66r.75 l      1    | [1] | 
+  f66r.76 r      3    | None | 
+  f66r.77 t      10   | [1] | 
+  f66r.78 o      0    | [11] | 
+  f66r.79 x      5    | [1] | yes
+  f66r.80 p      8    | [1] | 
+  f66r.81 d      2    | None | 

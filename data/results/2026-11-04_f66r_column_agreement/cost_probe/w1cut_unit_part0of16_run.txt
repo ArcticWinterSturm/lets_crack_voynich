@@ -1,0 +1,65 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_f66rcol
+registered 2026-11-04T21:15:46Z before any measurement; rule sha256 28065decb4a43d9d5de2756ffa70abe8670c64180b9cb88700a6ae5f19607682
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.score_program",
+ "measure sha256": "63cbc69d8545c174861a41cbad23efae8ac333aab7a7f14d987cae996bb6a1c8",
+ "name": "short_programs_f66rcol",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "family_p <= 0.01",
+  "power": null,
+  "prediction": "Plants (f66rcol_practical.py, before the pool): a plant whose settings follow a column shows the true program's agreement far\n  above the dealt columns; a plant whose settings do not shows no program above them more than the family-wise null allows.\nf66r: no program agrees with the column beyond the family-wise null (the column is read as instructions as well, the `o` beside\n  empty rows, H3 of the note); a program that does is a candidate for the column as a setting, whatever its Latin.",
+  "show": [
+   "best",
+   "k",
+   "p",
+   "read"
+  ]
+ },
+ "script": "short_programs_f66rcol.py",
+ "script sha256": "dbbb7f9366333a923a5c6873342a5f768f2f1d66c8943d27bcee178c14e6754f",
+ "seed": 6618,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants (f66rcol_practical.py, before the pool): a plant whose settings follow a column shows the true program's agreement far
+    above the dealt columns; a plant whose settings do not shows no program above them more than the family-wise null allows.
+  f66r: no program agrees with the column beyond the family-wise null (the column is read as instructions as well, the `o` beside
+    empty rows, H3 of the note); a program that does is a candidate for the column as a setting, whatever its Latin.
+changes of the tool after an earlier look (known before this run):
+  none
+q1+below+unit                            letters   702 V -6867.17 lines read 29 agree 20 k 3 p 0.98201 235s
+q3+find3+unit                            letters   253 V -8757.79 lines read 26 agree 26 k 0 p 1.0 116s
+q3+above+opposite+unit                   letters   216 V -8826.03 lines read 24 agree 24 k 0 p 1.0 87s
+q4+opposite+find4+unit                   letters   256 V -8747.39 lines read 26 agree 26 k 0 p 1.0 158s
+q1+find3+below+unit                      letters   132 V -9129.15 lines read 21 agree 4 k 2 p 0.7926 109s
+q3+find4+opposite+unit                   letters    51 DROPPED degenerate 0.2s
+q3+below+opposite+bench2+unit            letters   544 V -7400.32 lines read 29 agree 4 k 7 p 0.87406 228s
+q2+opposite+next2+thread4+unit           letters   164 V -8795.89 lines read 26 agree 3 k 0 p 0.9975 163s
+q1+opposite+prev2+above+unit             letters    15 DROPPED reads_too_little 0.6s
+q1+opposite+opposite2+below+unit         letters   364 V -8059.13 lines read 29 agree 9 k 7 p 0.73113 222s
+q3+opposite+opposite2+find4+unit         letters   251 V -8874.25 lines read 26 agree 26 k 11 p 0.30285 148s
+q3+opposite+find3+find4+unit             letters   257 V -8863.16 lines read 26 agree 25 k 13 p 0.27286 105s
+q4+opposite+find4+find1+unit             letters   265 V -8734.82 lines read 27 agree 22 k 2 p 0.90555 105s
+q4+find1+thread3+bench2+unit             letters   141 V -8909.06 lines read 25 agree 4 k 6 p 0.90105 101s
+q4+find3+below+opposite+unit             letters    57 DROPPED degenerate 0.2s
+q1+find3+opposite+bench2+unit            letters    93 V -9469.32 lines read 18 agree 6 k 2 p 0.30635 84s
+q4+find3+find4+find3+unit                letters   253 V -8820.87 lines read 26 agree 26 k 0 p 1.0 123s
+q4+find4+opposite+find1+unit             letters   265 V -8744.84 lines read 27 agree 24 k 6 p 0.73013 120s
+q4+find4+thread1+bench2+unit             letters   439 V -7700.89 lines read 29 agree 4 k 1 p 0.94653 156s
+q2+find4+find3+thread1+unit              letters   114 V -9352.13 lines read 21 agree 4 k 6 p 0.5997 115s
+cheap stage: {'degenerate': 2, 'reads_too_little': 1} of 20 programs
