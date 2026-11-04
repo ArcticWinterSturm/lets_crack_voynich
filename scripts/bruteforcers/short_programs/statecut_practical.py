@@ -370,6 +370,12 @@ def print_family_summary(rows: list[dict]) -> None:
             f"one cut alone {row['words_by_one_rule']} | before it: {', '.join(before) or '-'} | {space['lost_at']}",
             flush=True,
         )
+        for k, r in enumerate(space["screen"][: max(pr.LEADING_ROWS, first)]):
+            if "value" in r:
+                print(
+                    f"      #{k + 1} {r['program']:44s} V {r['value']:9.1f} back {r['up']:.3f}/{r['exact']:.3f} words {r['words']:.2f} {r['latin']}",
+                    flush=True,
+                )
 
 
 def init_reserve_worker() -> None:
