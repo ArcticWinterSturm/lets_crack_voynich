@@ -1,0 +1,172 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_tworot
+registered 2026-11-04T22:41:52Z before any measurement; rule sha256 04b1e2e0fbe673b584222656e79d6670e35e251d864c90e60602287a1e7f47da
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.short_programs.scoring.score_program",
+ "measure sha256": "abab8413706d3a9aa7c4e00ba3a26ee87e4d64a1dbe57927870b32521c3c5b90",
+ "name": "short_programs_tworot",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "Plants (tworot_practical.py, before this job goes to the pool): a text written with two turns readable on the screen of\n  programs of one and two turns, on favourable draws at least; plants of one turn not worse than without the two-turn\n  programs beside them.\nf58r: as waves 1 to 3, gain_order grows with the letters read whatever the program, and two turns read more words than\n  one (more tables), so V is higher for that reason alone. No program with z >= 3 on both gains over its family is the\n  expected answer; a candidate must then read a second page.",
+  "show": [
+   "gain_order",
+   "gain_words",
+   "gain_c_dealt",
+   "gain_c_atoms",
+   "z"
+  ]
+ },
+ "script": "short_programs_tworot.py",
+ "script sha256": "13b70709856ba6e35dd3610e48ce5af5d34257da68ea7de7622144e3d2ef7115",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants (tworot_practical.py, before this job goes to the pool): a text written with two turns readable on the screen of
+    programs of one and two turns, on favourable draws at least; plants of one turn not worse than without the two-turn
+    programs beside them.
+  f58r: as waves 1 to 3, gain_order grows with the letters read whatever the program, and two turns read more words than
+    one (more tables), so V is higher for that reason alone. No program with z >= 3 on both gains over its family is the
+    expected answer; a candidate must then read a second page.
+changes of the tool after an earlier look (known before this run):
+  none
+programs: 1 straightened, 0 read under 50 letters, 9 dropped by the cheap stage
+
+dropped by the cheap stage (family | reason | programs):
+  quarter · para 1|23|4q           | degenerate       | 1
+  quarter · para 1|23|4q           | reads_too_little | 2
+  quarter · two turns 1|23|4q      | reads_too_little | 1
+  quarter · visible 12|3|4         | reads_too_little | 1
+  quarter · visible 1|2|34q        | reads_too_little | 4
+
+  quarter · para 1|23|4q, degenerate: q4+find4+thread1+bench2+item^1.23.4q
+
+  quarter · para 1|23|4q, reads_too_little: q1+find4+thread1+item^1.23.4q q4+opposite+find4+thread1+run^1.23.4q
+
+  quarter · two turns 1|23|4q, reads_too_little: q2+find1+thread4+item^1.23.4q
+
+  quarter · visible 12|3|4, reads_too_little: q1+find4+above+opposite+item^12.3.4%next.word
+
+  quarter · visible 1|2|34q, reads_too_little: q1+find1+thread3+item^1.2.34q%next.word q1+find4+find1+thread3+run^1.2.34q%next.line q1+find4+find1+thread3+sign^1.2.34q%opp.word q1+opposite+find1+thread3+item^1.2.34q%prev.word
+
+family quarter · two turns 1|2|34q: 1 programs; gain_order median +304.4, MAD 0.0, max +304.4; candidates 0 (strict rule: 0, strict settings chosen: 0); best by V q1+find1+thread4+item^1.2.34q (-12109.6)
+
+rank program                                 z   gain V z words   gain w gC dealt gC atoms letters  read strict chosen merged language z  cand
+   1 q1+find1+thread4+item^1.2.34q         nan    304.4     nan      7.0    0.467    0.356      69  0.11  False  False      1 - nan 
+
+by the old order, gain_order:
+
+rank program                                 z   gain V z words   gain w gC dealt gC atoms letters  read strict chosen merged language z  cand
+   1 q1+find1+thread4+item^1.2.34q         nan    304.4     nan      7.0    0.467    0.356      69  0.11  False  False      1 - nan 
+
+by gain_words:
+
+rank program                                 z   gain V z words   gain w gC dealt gC atoms letters  read strict chosen merged language z  cand
+   1 q1+find1+thread4+item^1.2.34q         nan    304.4     nan      7.0    0.467    0.356      69  0.11  False  False      1 - nan 
+
+#1 q1+find1+thread4+item^1.2.34q: znak písmena na 2, kvadrant 1 → najdi znak na 1 → niť rovnou na 4 → opiš položku; two turns 1|2|34q
+  tables of the program: 8
+  paragraph 1: setting 2: discs 1|2|34, pair 2: vo r3:20 at r2:28 s -74.77; ring 1 against the row as drawn
+  paragraph 2: setting 2: discs 1|2|34, pair 2: vo r3:20 at r2:28 s -74.77; ring 1 against the row as drawn
+  paragraph 3: setting 2: discs 1|2|34, pair 2: vo r3:20 at r2:28 s -74.77; ring 1 against the row as drawn
+  sign -> letter: o:r l:a d:s r:f v:n x:d k:p m:t f:f @169;v:u t:f s:f @170;:m @171;:c y:e e:i @172;:o
+    nes   -      -       -         -        -     -     -   - -      
+    k.o.r cholfy shofchy otoralchy chofchol sholy otaly dal m dshodal
+    es  -    -       -    -   -    -    -        -       -       
+    o.r keey olchear char tal ytal ytar olchokal ykechod dalaldam
+    -    -     -     -     -     i -     -      -    -     
+    ytam choty otchy otaly shoty s dshor sholar aiin shalom
+    -     -      -     -   -         -   -        -    -    -   
+    shaly dalchy oteom dal sholalaim qor dchairam otar otar char
+    t  -  -    t  ta   -      -    -       -      -    
+    ar al char ar ar.y ytalar cham torchey otaiin chary
+    -      -    -       -     -       -     -        -   -    -       
+    oteory otal dalchor ykeey choltam saiin cholkeey dal shom sholteol
+    -       -    -      e -    -         -      -     -   -       
+    ytalody otey cheoly o tchy toleeshal oleeam dalor chy oteodchy
+    -       -         -    -        -     -         -    -    tta     -    
+    yteochy oteykaldy alam sholaiin cheey yteodaiin qoar aiin ar.ar.y sheey
+    -     - -    -   t  -  -    -        -    -   
+    daiin e alam tal ar am shar chepchey otar aldy
+    -         -       -   ia  -        -       -       -        -      -    
+    otalcheam qokaiin ote s.y qopeeody qokalam chairal qoetaiin otalal dalor
+    est    -     t  -       -        -   -      -      -       -   
+    o.r.ar shoar ar choldal otalchal dal choldy okalys airaldy shar
+    -    -      -       -     -     -      -    -      er  era  
+    ytar sheear cheoldy ykeol cheal cheody chal chaiin o.l o.l.y
+    -      -     -        -       -       -    -      era   -    -    
+    sharam okair chekaiin ytchaly dalchal ykal okalal o.l.y chal daiir
+    -    -      -       -  -    
+    shal qopaim cholaly dy shedy
+  words on q-: {'words': 28, 'read': 0, 'letters': [], 'longest_run_next_to_each_other': 2, 'same_letter_as_previous': 0.0}
+  second stage (tolerance 8 bits, e i protected, at most 1 edit a word): words read 0.107 -> 0.322 (any edits 0.603), rescued 80 ({'sub': 20, 'out': 0, 'in': 60}; any edits 185), the unrestricted tolerance would change 2 words read exactly; V -12109.6 exact, -9296.6 tolerant; C -3.182 -> -3.587
+    exact  nes   -      -       -         -        -     -     -   - -      
+    second nes   -      -       -         -        ERA   -     -   I -      
+    wheel  k.o.r cholfy shofchy otoralchy chofchol o.l.y otaly dal s dshodal
+    exact  es  - -       -  -   -    -    -        -       -       
+    second es  A -       T  -   -    AT   -        -       -       
+    wheel  o.r y olchear ar tal ytal y.ar olchokal ykechod dalaldam
+    exact  -    -     -     -     -     i -     -      -    -     
+    second -    -     -     -     -     i -     ERT    -    -     
+    wheel  ytam choty otchy otaly shoty s dshor o.l.ar aiin shalom
+    exact  -     -      -     -   -         -   -        -    -    -   
+    second -     -      -     -   -         ES  -        ET   ET   ET  
+    wheel  shaly dalchy oteom dal sholalaim o.r dchairam o.ar o.ar o.ar
+    exact  t  - -  t  ta   -      -    -       -      -   
+    second t  R T  t  ta   -      -    -       -      TA  
+    wheel  ar l ar ar ar.y ytalar cham torchey otaiin ar.y
+    exact  -      -    -       -     -       -     -        -   -    -       
+    second -      -    -       -     -       -     -        -   -    -       
+    wheel  oteory otal dalchor ykeey choltam saiin cholkeey dal shom sholteol
+    exact  -       -    -      e -    -         -      -     - -       
+    second -       -    -      e -    -         -      -     A -       
+    wheel  ytalody otey cheoly o tchy toleeshal oleeam dalor y oteodchy
+    exact  -       -         -    -        -     -         -    -    tta     -    
+    second -       -         -    -        -     -         ET   -    tta     -    
+    wheel  yteochy oteykaldy alam sholaiin cheey yteodaiin o.ar aiin ar.ar.y sheey
+    exact  -     - -    -   t  -  -    -        -    -   
+    second -     - -    -   t  T  ET   -        ET   -   
+    wheel  daiin e alam tal ar ar o.ar chepchey o.ar aldy
+    exact  -         -       -   ia  -        -       -       -        -      -    
+    second -         -       -   ia  -        -       -       -        -      -    
+    wheel  otalcheam qokaiin ote s.y qopeeody qokalam chairal qoetaiin otalal dalor
+    exact  est    -    t  -       -        -   -      -          -       - 
+    second est    ET   t  -       -        -   -      ENTAI      -       T 
+    wheel  o.r.ar o.ar ar choldal otalchal dal choldy o.k.ar.y.s airaldy ar
+    exact  -    -      -       -     -     -      -    -      er  era  
+    second AT   -      -       -     -     -      -    -      er  era  
+    wheel  y.ar sheear cheoldy ykeol cheal cheody chal chaiin o.l o.l.y
+    exact  -      -     -        -       -       -      -      era   -    -    
+    second -      -     -        -       -       ANT    -      era   -    -    
+    wheel  sharam okair chekaiin ytchaly dalchal y.k.ar okalal o.l.y chal daiir
+    exact  -    -      -       -   -    
+    second -    -      -       RA  -    
+    wheel  shal qopaim cholaly l.y shedy
+    rescued p1 w6: page sholy, written o.l.y, edits +sh, Latin era
+    rescued p1 w9: page m, written s, edits s>m, Latin i
+    rescued p1 w12: page [k]y, written y, edits +[k], Latin a
+    rescued p1 w14: page char, written ar, edits +ch, Latin t
+    rescued p1 w17: page ytar, written y.ar, edits +t, Latin at
+    rescued p1 w28: page sholar, written o.l.ar, edits +sh, Latin ert
+    rescued p1 w36: page qor, written o.r, edits +q, Latin es
+    rescued p1 w38: page otar, written o.ar, edits +t, Latin et
+    rescued p1 w39: page otar, written o.ar, edits +t, Latin et
+    rescued p1 w40: page char, written o.ar, edits o>ch, Latin et
+    rescued p1 w42: page al, written l, edits +a, Latin r
+    rescued p1 w43: page char, written ar, edits +ch, Latin t
+verdict: weak (no program of these 1 has z >= 3.0 with a gain over both nulls; the gate has power only on a favourable draw and none on input any, so this is no no)

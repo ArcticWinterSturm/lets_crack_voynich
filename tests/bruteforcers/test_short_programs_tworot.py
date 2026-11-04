@@ -170,3 +170,14 @@ def test_the_driven_book_holds_the_beak_on_every_quarter(ctx):
     base = (other * (two // st.PLACES) + anchor) * st.QUARTER + place
     position = other * two + anchor * st.PLACES + quarter * st.QUARTER + place
     assert np.array_equal(driven[base, :, quarter], full[position, :, 0])
+
+
+def test_the_floor_names_the_family_of_the_job():
+    from bruteforcers.short_programs import short_programs_tworot_floor as floor4
+
+    cut = tt.program_named("q1+find1+thread4+unit^1.2.34q")
+    driven = tt.program_named("q1+find4+above+opposite+item^12.3.4%next.letter")
+    assert floor4.family_of(cut, "cut") == "quarter · unit · cut 1|2|34q"
+    assert floor4.family_of(driven, "hid") == "quarter · hidden 12|3|4"
+    assert floor4.family_of(driven, None) == "quarter · hidden 12|3|4"
+    assert floor4.family_of(tt.program_named("q1+find1+thread4+item^1.23.4"), None) == "quarter · two turns 1|23|4"
