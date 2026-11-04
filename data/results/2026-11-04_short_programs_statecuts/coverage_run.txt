@@ -1,0 +1,201 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+f58r: 373 tokens; families with sign apart (sign composes a word sign by sign)
+kind | A | B | sign | programs | words some program writes under some setting | the best program, one setting a paragraph | programs >= 0.9 | test words | one setting writes oil with
+first | item       | sign       | sign |  338 | 0.700 | 0.284 |    0 | +oil +okain -qokain -qokaiin +daiin -chol +shol | okain
+first | item       | before     |      |  328 | 0.568 | 0.257 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | item       | after      |      |  328 | 0.558 | 0.164 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | item       | beforex    |      |   73 | 0.228 | 0.062 |    0 | -oil -okain -qokain -qokaiin +daiin -chol -shol | none
+first | item       | afterx     |      |   72 | 0.332 | 0.086 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | item       | unit       |      |  328 | 0.670 | 0.273 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | item       | unitbefore |      |  180 | 0.515 | 0.241 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | item       | unitafter  |      |  323 | 0.550 | 0.241 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | item       | wnext2     |      |  328 | 0.622 | 0.164 |    0 | -oil +okain -qokain -qokaiin +daiin -chol +shol | none
+first | item       | wprev2     |      |  328 | 0.649 | 0.257 |    0 | -oil +okain -qokain -qokaiin +daiin -chol +shol | none
+first | item       | waround3   |      |  328 | 0.568 | 0.241 |    0 | -oil +okain -qokain -qokaiin +daiin -chol +shol | none
+first | sign       | item       | sign |  338 | 0.534 | 0.169 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | sign       | before     | sign |  325 | 0.775 | 0.276 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | sign       | after      | sign |  325 | 0.780 | 0.279 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+first | sign       | beforex    | sign |   73 | 0.327 | 0.091 |    0 | -oil -okain -qokain -qokaiin -daiin +chol +shol | none
+first | sign       | afterx     | sign |   72 | 0.539 | 0.198 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | sign       | unit       | sign |  310 | 0.933 | 0.491 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+first | sign       | unitbefore | sign |  179 | 0.686 | 0.225 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | sign       | unitafter  | sign |  321 | 0.756 | 0.236 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+first | sign       | wnext2     | sign |  324 | 0.898 | 0.332 |    0 | -oil +okain +qokain -qokaiin +daiin +chol +shol | none
+first | sign       | wprev2     | sign |  325 | 0.912 | 0.276 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+first | sign       | waround3   | sign |  326 | 0.804 | 0.220 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+first | before     | item       |      |  328 | 0.590 | 0.190 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | before     | sign       | sign |  325 | 0.968 | 0.408 |    0 | +oil +okain +qokain +qokaiin +daiin +chol +shol | okain qokain qokaiin
+first | before     | after      |      |  328 | 0.818 | 0.217 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+first | before     | beforex    |      |   73 | 0.375 | 0.110 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | before     | afterx     |      |   72 | 0.619 | 0.174 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+first | before     | unit       |      |  326 | 0.946 | 0.346 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+first | before     | unitbefore |      |  180 | 0.737 | 0.260 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | before     | unitafter  |      |  323 | 0.815 | 0.241 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+first | before     | wnext2     |      |  327 | 0.912 | 0.231 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+first | before     | wprev2     |      |  326 | 0.917 | 0.290 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+first | before     | waround3   |      |  327 | 0.831 | 0.241 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+first | after      | item       |      |  328 | 0.445 | 0.153 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | after      | sign       | sign |  325 | 0.718 | 0.429 |    0 | +oil +okain -qokain -qokaiin +daiin -chol +shol | okain
+first | after      | before     |      |  328 | 0.598 | 0.257 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | after      | beforex    |      |   73 | 0.282 | 0.094 |    0 | -oil -okain -qokain -qokaiin +daiin -chol -shol | none
+first | after      | afterx     |      |   72 | 0.402 | 0.110 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | after      | unit       |      |  327 | 0.697 | 0.343 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | after      | unitbefore |      |  180 | 0.552 | 0.241 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | after      | unitafter  |      |  322 | 0.571 | 0.220 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | after      | wnext2     |      |  326 | 0.660 | 0.201 |    0 | -oil +okain -qokain -qokaiin +daiin -chol +shol | none
+first | after      | wprev2     |      |  328 | 0.686 | 0.257 |    0 | -oil +okain -qokain -qokaiin +daiin -chol +shol | none
+first | after      | waround3   |      |  328 | 0.595 | 0.220 |    0 | -oil +okain -qokain -qokaiin +daiin -chol +shol | none
+first | beforex    | item       |      |   73 | 0.217 | 0.054 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | beforex    | sign       | sign |   73 | 0.799 | 0.249 |    0 | +oil +okain -qokain -qokaiin +daiin +chol +shol | okain
+first | beforex    | before     |      |   73 | 0.316 | 0.070 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | beforex    | after      |      |   73 | 0.633 | 0.153 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | beforex    | afterx     |      |   61 | 0.501 | 0.107 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | beforex    | unit       |      |   73 | 0.753 | 0.204 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+first | beforex    | unitbefore |      |   73 | 0.306 | 0.062 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | beforex    | unitafter  |      |   72 | 0.582 | 0.121 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | beforex    | wnext2     |      |   73 | 0.689 | 0.161 |    0 | -oil +okain -qokain -qokaiin +daiin +chol +shol | none
+first | beforex    | wprev2     |      |   73 | 0.566 | 0.099 |    0 | -oil +okain +qokain -qokaiin +daiin +chol +shol | none
+first | beforex    | waround3   |      |   73 | 0.507 | 0.094 |    0 | -oil +okain +qokain -qokaiin +daiin +chol +shol | none
+first | afterx     | item       |      |   72 | 0.223 | 0.080 |    0 | -oil -okain -qokain -qokaiin +daiin -chol -shol | none
+first | afterx     | sign       | sign |   72 | 0.512 | 0.139 |    0 | +oil +okain -qokain -qokaiin +daiin -chol -shol | none
+first | afterx     | before     |      |   72 | 0.284 | 0.080 |    0 | -oil -okain -qokain -qokaiin +daiin -chol -shol | none
+first | afterx     | after      |      |   72 | 0.340 | 0.105 |    0 | -oil -okain -qokain -qokaiin +daiin -chol -shol | none
+first | afterx     | beforex    |      |   61 | 0.212 | 0.080 |    0 | -oil -okain -qokain -qokaiin +daiin -chol -shol | none
+first | afterx     | unit       |      |   72 | 0.520 | 0.180 |    0 | -oil -okain -qokain -qokaiin +daiin -chol -shol | none
+first | afterx     | unitbefore |      |   72 | 0.282 | 0.086 |    0 | -oil -okain -qokain -qokaiin +daiin -chol -shol | none
+first | afterx     | unitafter  |      |   71 | 0.338 | 0.110 |    0 | -oil -okain -qokain -qokaiin +daiin -chol -shol | none
+first | afterx     | wnext2     |      |   72 | 0.397 | 0.105 |    0 | -oil -okain -qokain -qokaiin +daiin -chol -shol | none
+first | afterx     | wprev2     |      |   72 | 0.408 | 0.105 |    0 | -oil -okain -qokain -qokaiin +daiin -chol -shol | none
+first | afterx     | waround3   |      |   72 | 0.319 | 0.094 |    0 | -oil -okain -qokain -qokaiin +daiin -chol -shol | none
+first | unit       | item       |      |  328 | 0.552 | 0.190 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | unit       | sign       | sign |  310 | 0.981 | 0.649 |    0 | +oil +okain -qokain -qokaiin +daiin +chol +shol | okain
+first | unit       | before     |      |  326 | 0.791 | 0.265 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | unit       | after      |      |  327 | 0.780 | 0.279 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+first | unit       | beforex    |      |   73 | 0.346 | 0.134 |    0 | -oil -okain -qokain -qokaiin -daiin +chol +shol | none
+first | unit       | afterx     |      |   72 | 0.531 | 0.193 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | unit       | unitbefore |      |  180 | 0.710 | 0.263 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | unit       | unitafter  |      |  322 | 0.772 | 0.263 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+first | unit       | wnext2     |      |  326 | 0.898 | 0.332 |    0 | -oil +okain +qokain -qokaiin +daiin +chol +shol | none
+first | unit       | wprev2     |      |  326 | 0.922 | 0.282 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+first | unit       | waround3   |      |  327 | 0.802 | 0.263 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+first | unitbefore | item       |      |  180 | 0.560 | 0.155 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | unitbefore | sign       | sign |  179 | 0.968 | 0.408 |    0 | +oil +okain +qokain +qokaiin +daiin +chol +shol | okain qokain qokaiin
+first | unitbefore | before     |      |  180 | 0.799 | 0.265 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | unitbefore | after      |      |  180 | 0.802 | 0.190 |    0 | -oil +okain -qokain +qokaiin +daiin +chol +shol | none
+first | unitbefore | beforex    |      |   73 | 0.362 | 0.110 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | unitbefore | afterx     |      |   72 | 0.590 | 0.155 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+first | unitbefore | unit       |      |  180 | 0.928 | 0.346 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+first | unitbefore | unitafter  |      |  175 | 0.791 | 0.228 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+first | unitbefore | wnext2     |      |  180 | 0.906 | 0.209 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+first | unitbefore | wprev2     |      |  180 | 0.906 | 0.271 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+first | unitbefore | waround3   |      |  180 | 0.810 | 0.185 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+first | unitafter  | item       |      |  323 | 0.450 | 0.190 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | unitafter  | sign       | sign |  321 | 0.718 | 0.429 |    0 | +oil +okain -qokain -qokaiin +daiin -chol +shol | okain
+first | unitafter  | before     |      |  323 | 0.603 | 0.257 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | unitafter  | after      |      |  322 | 0.576 | 0.190 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | unitafter  | beforex    |      |   72 | 0.282 | 0.102 |    0 | -oil -okain -qokain -qokaiin +daiin -chol -shol | none
+first | unitafter  | afterx     |      |   71 | 0.399 | 0.121 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | unitafter  | unit       |      |  322 | 0.697 | 0.343 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | unitafter  | unitbefore |      |  175 | 0.560 | 0.241 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | unitafter  | wnext2     |      |  322 | 0.660 | 0.201 |    0 | -oil +okain -qokain -qokaiin +daiin -chol +shol | none
+first | unitafter  | wprev2     |      |  323 | 0.686 | 0.268 |    0 | -oil +okain -qokain -qokaiin +daiin -chol +shol | none
+first | unitafter  | waround3   |      |  323 | 0.598 | 0.257 |    0 | -oil +okain -qokain -qokaiin +daiin -chol +shol | none
+first | wnext2     | item       |      |  328 | 0.504 | 0.153 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | wnext2     | sign       | sign |  324 | 0.912 | 0.493 |    0 | +oil +okain -qokain -qokaiin +daiin +chol +shol | okain
+first | wnext2     | before     |      |  327 | 0.724 | 0.257 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | wnext2     | after      |      |  326 | 0.772 | 0.206 |    0 | -oil +okain -qokain +qokaiin +daiin +chol +shol | none
+first | wnext2     | beforex    |      |   73 | 0.279 | 0.110 |    0 | -oil -okain -qokain -qokaiin -daiin +chol -shol | none
+first | wnext2     | afterx     |      |   72 | 0.539 | 0.147 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | wnext2     | unit       |      |  326 | 0.879 | 0.327 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+first | wnext2     | unitbefore |      |  180 | 0.654 | 0.241 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | wnext2     | unitafter  |      |  322 | 0.743 | 0.220 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+first | wnext2     | wprev2     |      |  327 | 0.863 | 0.257 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+first | wnext2     | waround3   |      |  327 | 0.761 | 0.220 |    0 | -oil +okain +qokain -qokaiin +daiin +chol +shol | none
+first | wprev2     | item       |      |  328 | 0.571 | 0.190 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | wprev2     | sign       | sign |  325 | 0.968 | 0.426 |    0 | +oil +okain -qokain -qokaiin +daiin +chol +shol | okain
+first | wprev2     | before     |      |  326 | 0.820 | 0.276 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | wprev2     | after      |      |  328 | 0.815 | 0.231 |    0 | -oil +okain -qokain +qokaiin +daiin +chol +shol | none
+first | wprev2     | beforex    |      |   73 | 0.346 | 0.113 |    0 | -oil -okain -qokain -qokaiin -daiin -chol +shol | none
+first | wprev2     | afterx     |      |   72 | 0.592 | 0.182 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | wprev2     | unit       |      |  326 | 0.933 | 0.375 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+first | wprev2     | unitbefore |      |  180 | 0.724 | 0.260 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+first | wprev2     | unitafter  |      |  323 | 0.802 | 0.257 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+first | wprev2     | wnext2     |      |  327 | 0.912 | 0.265 |    0 | -oil +okain +qokain -qokaiin +daiin +chol +shol | none
+first | wprev2     | waround3   |      |  327 | 0.842 | 0.257 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+first | waround3   | item       |      |  328 | 0.509 | 0.190 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | waround3   | sign       | sign |  326 | 0.845 | 0.284 |    0 | +oil +okain -qokain -qokaiin +daiin -chol +shol | okain
+first | waround3   | before     |      |  327 | 0.676 | 0.257 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | waround3   | after      |      |  328 | 0.716 | 0.177 |    0 | -oil +okain -qokain +qokaiin +daiin -chol +shol | none
+first | waround3   | beforex    |      |   73 | 0.287 | 0.088 |    0 | -oil -okain -qokain -qokaiin -daiin -chol -shol | none
+first | waround3   | afterx     |      |   72 | 0.488 | 0.145 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | waround3   | unit       |      |  327 | 0.820 | 0.292 |    0 | -oil -okain -qokain +qokaiin +daiin -chol +shol | none
+first | waround3   | unitbefore |      |  180 | 0.622 | 0.241 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+first | waround3   | unitafter  |      |  323 | 0.694 | 0.257 |    0 | -oil -okain -qokain +qokaiin +daiin -chol +shol | none
+first | waround3   | wnext2     |      |  327 | 0.783 | 0.190 |    0 | -oil +okain +qokain +qokaiin +daiin -chol +shol | none
+first | waround3   | wprev2     |      |  327 | 0.807 | 0.268 |    0 | -oil +okain +qokain +qokaiin +daiin -chol +shol | none
+turns | item       | sign       | sign |  338 | 0.751 | 0.284 |    0 | +oil -okain -qokain -qokaiin +daiin +chol +shol | none
+turns | item       | before     |      |  328 | 0.710 | 0.276 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+turns | item       | after      |      |  328 | 0.568 | 0.209 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+turns | item       | beforex    |      |   73 | 0.314 | 0.080 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+turns | item       | afterx     |      |   72 | 0.335 | 0.129 |    0 | -oil -okain -qokain -qokaiin +daiin -chol -shol | none
+turns | item       | unit       |      |  328 | 0.743 | 0.284 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+turns | item       | unitbefore |      |  180 | 0.654 | 0.260 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+turns | item       | unitafter  |      |  323 | 0.568 | 0.244 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+turns | item       | wnext2     |      |  328 | 0.697 | 0.209 |    0 | -oil +okain -qokain -qokaiin +daiin +chol +shol | none
+turns | item       | wprev2     |      |  328 | 0.767 | 0.276 |    0 | -oil +okain -qokain -qokaiin +daiin +chol +shol | none
+turns | item       | waround3   |      |  328 | 0.646 | 0.244 |    0 | -oil +okain +qokain -qokaiin +daiin -chol +shol | none
+turns | sign       | before     | sign |  325 | 0.936 | 0.367 |    0 | +oil +okain -qokain -qokaiin +daiin +chol +shol | none
+turns | sign       | after      | sign |  325 | 0.882 | 0.453 |    0 | +oil +okain -qokain +qokaiin +daiin +chol +shol | okain
+turns | sign       | beforex    | sign |   73 | 0.718 | 0.290 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+turns | sign       | afterx     | sign |   72 | 0.668 | 0.239 |    0 | +oil -okain -qokain -qokaiin +daiin +chol +shol | none
+turns | sign       | unit       | sign |  310 | 0.976 | 0.614 |    0 | +oil -okain -qokain +qokaiin +daiin +chol +shol | none
+turns | sign       | unitbefore | sign |  179 | 0.898 | 0.351 |    0 | +oil -okain -qokain -qokaiin +daiin +chol +shol | none
+turns | sign       | unitafter  | sign |  321 | 0.879 | 0.413 |    0 | +oil -okain -qokain +qokaiin +daiin +chol +shol | none
+turns | sign       | wnext2     | sign |  324 | 0.968 | 0.534 |    0 | +oil +okain +qokain -qokaiin +daiin +chol +shol | okain qokain
+turns | sign       | wprev2     | sign |  325 | 0.965 | 0.445 |    0 | +oil +okain +qokain -qokaiin +daiin +chol +shol | okain
+turns | sign       | waround3   | sign |  326 | 0.917 | 0.308 |    0 | +oil +okain +qokain +qokaiin +daiin +chol +shol | none
+turns | before     | after      |      |  328 | 0.879 | 0.282 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+turns | before     | beforex    |      |   73 | 0.391 | 0.097 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+turns | before     | afterx     |      |   72 | 0.662 | 0.206 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+turns | before     | unit       |      |  326 | 0.933 | 0.351 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+turns | before     | unitbefore |      |  180 | 0.815 | 0.276 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+turns | before     | unitafter  |      |  323 | 0.877 | 0.276 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+turns | before     | wnext2     |      |  327 | 0.920 | 0.319 |    0 | -oil +okain +qokain -qokaiin +daiin +chol +shol | none
+turns | before     | wprev2     |      |  326 | 0.909 | 0.290 |    0 | -oil +okain +qokain -qokaiin +daiin +chol +shol | none
+turns | before     | waround3   |      |  327 | 0.871 | 0.276 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+turns | after      | beforex    |      |   73 | 0.681 | 0.217 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+turns | after      | afterx     |      |   72 | 0.399 | 0.158 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+turns | after      | unit       |      |  327 | 0.871 | 0.418 |    0 | -oil +okain -qokain +qokaiin +daiin +chol +shol | none
+turns | after      | unitbefore |      |  180 | 0.850 | 0.282 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+turns | after      | unitafter  |      |  322 | 0.582 | 0.263 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+turns | after      | wnext2     |      |  326 | 0.834 | 0.233 |    0 | -oil +okain -qokain +qokaiin +daiin +chol +shol | none
+turns | after      | wprev2     |      |  328 | 0.914 | 0.295 |    0 | -oil +okain -qokain +qokaiin +daiin +chol +shol | none
+turns | after      | waround3   |      |  328 | 0.748 | 0.268 |    0 | -oil +okain +qokain +qokaiin +daiin -chol +shol | none
+turns | beforex    | afterx     |      |   61 | 0.496 | 0.166 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+turns | beforex    | unit       |      |   73 | 0.713 | 0.247 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+turns | beforex    | unitbefore |      |   73 | 0.391 | 0.110 |    0 | -oil -okain -qokain -qokaiin +daiin -chol +shol | none
+turns | beforex    | unitafter  |      |   72 | 0.635 | 0.174 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+turns | beforex    | wnext2     |      |   73 | 0.724 | 0.220 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+turns | beforex    | wprev2     |      |   73 | 0.560 | 0.145 |    0 | -oil +okain +qokain -qokaiin +daiin +chol +shol | none
+turns | beforex    | waround3   |      |   73 | 0.536 | 0.139 |    0 | -oil -okain +qokain -qokaiin +daiin +chol +shol | none
+turns | afterx     | unit       |      |   72 | 0.654 | 0.239 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+turns | afterx     | unitbefore |      |   72 | 0.635 | 0.198 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+turns | afterx     | unitafter  |      |   71 | 0.386 | 0.147 |    0 | -oil -okain -qokain -qokaiin +daiin -chol -shol | none
+turns | afterx     | wnext2     |      |   72 | 0.576 | 0.174 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+turns | afterx     | wprev2     |      |   72 | 0.689 | 0.220 |    0 | -oil -okain -qokain -qokaiin +daiin +chol +shol | none
+turns | afterx     | waround3   |      |   72 | 0.493 | 0.169 |    0 | -oil -okain -qokain -qokaiin +daiin -chol -shol | none
+turns | unit       | unitbefore |      |  180 | 0.909 | 0.319 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+turns | unit       | unitafter  |      |  322 | 0.871 | 0.373 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+turns | unit       | wnext2     |      |  326 | 0.968 | 0.477 |    0 | -oil +okain -qokain +qokaiin +daiin +chol +shol | none
+turns | unit       | wprev2     |      |  326 | 0.971 | 0.416 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+turns | unit       | waround3   |      |  327 | 0.909 | 0.316 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+turns | unitbefore | unitafter  |      |  175 | 0.845 | 0.260 |    0 | -oil -okain -qokain +qokaiin +daiin +chol +shol | none
+turns | unitbefore | wnext2     |      |  180 | 0.895 | 0.295 |    0 | -oil +okain -qokain -qokaiin +daiin +chol +shol | none
+turns | unitbefore | wprev2     |      |  180 | 0.898 | 0.282 |    0 | -oil +okain -qokain -qokaiin +daiin +chol +shol | none
+turns | unitbefore | waround3   |      |  180 | 0.831 | 0.260 |    0 | -oil +okain +qokain -qokaiin +daiin +chol +shol | none
+turns | unitafter  | wnext2     |      |  322 | 0.810 | 0.268 |    0 | -oil +okain -qokain -qokaiin +daiin +chol +shol | none
+turns | unitafter  | wprev2     |      |  323 | 0.909 | 0.292 |    0 | -oil +okain -qokain +qokaiin +daiin +chol +shol | none
+turns | unitafter  | waround3   |      |  323 | 0.745 | 0.257 |    0 | -oil +okain +qokain +qokaiin +daiin -chol +shol | none
+turns | wnext2     | wprev2     |      |  327 | 0.949 | 0.327 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+turns | wnext2     | waround3   |      |  327 | 0.826 | 0.268 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none
+turns | wprev2     | waround3   |      |  327 | 0.901 | 0.284 |    0 | -oil +okain +qokain +qokaiin +daiin +chol +shol | none

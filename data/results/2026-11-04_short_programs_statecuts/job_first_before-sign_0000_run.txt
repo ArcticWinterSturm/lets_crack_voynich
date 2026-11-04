@@ -1,0 +1,114 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_statecut
+registered 2026-11-04T02:35:46Z before any measurement; rule sha256 47ca1975dfbbd22b659e9bfff19c64bcb5ce80618ece1aea8fc32db509d8539d
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.short_programs.scoring.score_program",
+ "measure sha256": "abab8413706d3a9aa7c4e00ba3a26ee87e4d64a1dbe57927870b32521c3c5b90",
+ "name": "short_programs_statecut",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "Plants (statecut_practical.py practical, before this job goes to the pool): a text written with a state cut readable on\n  the screen of all families of the wave, on favourable and valid draws, for at least two pairs of rules.\nf58r: as waves 1 and 2, gain_order grows with the letters read whatever the program; the families with `sign` read nearly\n  every word (sign composes any word sign by sign), so their V is high for that reason alone. No program with z >= 3 on\n  both gains over its family is the expected answer; a candidate must then read a second page.",
+  "show": [
+   "gain_order",
+   "gain_words",
+   "gain_c_dealt",
+   "gain_c_atoms",
+   "z"
+  ]
+ },
+ "script": "short_programs_statecut.py",
+ "script sha256": "0ee0cd3bc9f78a80ce1afafefd678edfd08f47e8272283a4e6a387e954e41e29",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants (statecut_practical.py practical, before this job goes to the pool): a text written with a state cut readable on
+    the screen of all families of the wave, on favourable and valid draws, for at least two pairs of rules.
+  f58r: as waves 1 and 2, gain_order grows with the letters read whatever the program; the families with `sign` read nearly
+    every word (sign composes any word sign by sign), so their V is high for that reason alone. No program with z >= 3 on
+    both gains over its family is the expected answer; a candidate must then read a second page.
+changes of the tool after an earlier look (known before this run):
+  none
+q1+below+first:before:sign         letters   290 V -10859.3 C -3.3578 gain_order 253.35 gain_words -76.19 gain_c dealt -0.0441 atoms 0.2921 strict 0 152s
+q4+above+first:before:sign         letters   137 V -12015.11 C -3.1988 gain_order 763.99 gain_words 0.73 gain_c dealt 0.0549 atoms 0.1678 strict 0 61s
+q1+find1+first:before:sign         letters    35 DROPPED reads_too_little shape {'letters': 35, 'h1': 2.422, 'h2': 0.7673, 'top2': 0.5714, 'again2': 0.125} 0.0s
+q2+find3+first:before:sign         letters   114 V -12144.4 C -3.5198 gain_order 161.51 gain_words -9.68 gain_c dealt -0.1446 atoms 0.1249 strict 0 68s
+q3+find4+first:before:sign         letters   174 V -11831.57 C -3.5832 gain_order 281.56 gain_words -36.01 gain_c dealt 0.0676 atoms 0.2063 strict 0 80s
+q4+below+opposite+first:before:sign letters   452 V -10536.3 C -3.6795 gain_order 758.89 gain_words -1.3 gain_c dealt 0.2012 atoms -0.1338 strict 1 153s
+q1+above+opposite+first:before:sign letters   180 V -12135.49 C -3.0529 gain_order 753.86 gain_words 40.14 gain_c dealt 0.2558 atoms 0.5472 strict 0 67s
+q3+above+bench2+first:before:sign  letters    46 DROPPED reads_too_little shape {'letters': 46, 'h1': 2.2823, 'h2': 0.4226, 'top2': 0.6522, 'again2': 0.1111} 0.0s
+q2+opposite+find1+first:before:sign letters    97 V -12468.13 C -3.2874 gain_order None gain_words -59.72 gain_c dealt None atoms None strict 0 40s
+q4+opposite+find3+first:before:sign letters   151 V -12057.95 C -3.4746 gain_order 426.18 gain_words 167.53 gain_c dealt 0.1053 atoms 0.0282 strict 0 67s
+q1+thread4+bench2+first:before:sign letters   439 V -10480.44 C -3.4271 gain_order 838.56 gain_words -16.16 gain_c dealt 0.186 atoms 0.5824 strict 1 136s
+q2+find1+thread3+first:before:sign letters    42 DROPPED reads_too_little shape {'letters': 42, 'h1': 2.3827, 'h2': 0.4056, 'top2': 0.5714, 'again2': 0.5714} 0.0s
+q3+find1+thread4+first:before:sign letters    98 V -12460.76 C -3.1961 gain_order -10.66 gain_words 1.81 gain_c dealt 0.4262 atoms 0.051 strict 0 52s
+q1+find3+below+first:before:sign   letters   196 V -11575.3 C -3.2072 gain_order 473.52 gain_words 8.85 gain_c dealt 0.3247 atoms 0.2993 strict 0 65s
+q3+find3+thread1+first:before:sign letters   264 V -11660.82 C -3.17 gain_order 215.35 gain_words 6.11 gain_c dealt 0.4067 atoms 0.3434 strict 0 93s
+q4+find3+find4+first:before:sign   letters   181 V -11865.48 C -3.5823 gain_order 486.7 gain_words -155.29 gain_c dealt 0.0027 atoms 0.1858 strict 0 68s
+q2+find4+opposite+first:before:sign letters    64 V -12699.02 C -3.0787 gain_order None gain_words 10.44 gain_c dealt None atoms 0.3331 strict 0 46s
+q3+find4+thread1+first:before:sign letters   419 V -10728.83 C -3.2622 gain_order 1319.5 gain_words -25.1 gain_c dealt 0.5262 atoms 0.2907 strict 0 111s
+q4+find4+find1+first:before:sign   letters   163 V -11840.89 C -3.5858 gain_order 603.74 gain_words 17.81 gain_c dealt -0.1209 atoms -0.0791 strict 0 71s
+q1+below+opposite+bench2+first:before:sign letters   300 V -11012.68 C -3.2931 gain_order 258.06 gain_words -19.8 gain_c dealt 0.1087 atoms 0.1122 strict 0 149s
+q4+above+opposite+bench2+first:before:sign letters    45 DROPPED reads_too_little shape {'letters': 45, 'h1': 2.7774, 'h2': 1.199, 'top2': 0.4444, 'again2': 0.0} 0.0s
+q1+opposite+next2+below+first:before:sign letters   272 V -11212.47 C -3.3844 gain_order 486.17 gain_words -4.84 gain_c dealt -0.0336 atoms 0.2891 strict 5 146s
+q2+opposite+next2+above+first:before:sign letters    29 DROPPED reads_too_little shape {'letters': 29, 'h1': 1.6286, 'h2': 0.3333, 'top2': 0.7931, 'again2': 0.0} 0.0s
+q4+opposite+next2+thread4+first:before:sign letters   146 DROPPED degenerate shape {'letters': 146, 'h1': 2.6703, 'h2': 0.9666, 'top2': 0.4315, 'again2': 0.1538} 0.8s
+q1+opposite+next2+find3+first:before:sign letters   162 V -11812.52 C -3.49 gain_order 496.74 gain_words 48.92 gain_c dealt 0.0074 atoms 0.3621 strict 0 71s
+q2+opposite+next2+find4+first:before:sign letters   175 V -11758.86 C -3.458 gain_order 189.07 gain_words -3.07 gain_c dealt 0.2087 atoms 0.4744 strict 0 86s
+q3+opposite+prev2+below+first:before:sign letters   165 V -11585.1 C -3.2805 gain_order 482.22 gain_words 48.9 gain_c dealt 0.5882 atoms 0.2105 strict 5 116s
+q4+opposite+prev2+above+first:before:sign letters    27 DROPPED reads_too_little shape {'letters': 27, 'h1': 1.6619, 'h2': 0.0, 'top2': 0.8148, 'again2': 0.0} 0.0s
+q1+opposite+prev2+find1+first:before:sign letters    80 V -12331.43 C -3.2996 gain_order None gain_words 66.87 gain_c dealt None atoms None strict 0 39s
+q2+opposite+prev2+find3+first:before:sign letters   180 V -11802.99 C -3.4963 gain_order 629.28 gain_words -2.14 gain_c dealt 0.0342 atoms 0.2237 strict 0 64s
+q3+opposite+prev2+find4+first:before:sign letters   175 V -11794.0 C -3.5393 gain_order 363.48 gain_words -38.14 gain_c dealt 0.23 atoms 0.2916 strict 0 84s
+q4+opposite+opposite2+below+first:before:sign letters   145 V -11807.09 C -3.2541 gain_order 489.96 gain_words 1.09 gain_c dealt 0.0875 atoms 0.0411 strict 5 113s
+q1+opposite+opposite2+find1+first:before:sign letters   102 V -12526.58 C -3.5227 gain_order None gain_words 143.25 gain_c dealt None atoms 0.1858 strict 0 44s
+q2+opposite+opposite2+find3+first:before:sign letters   180 V -11802.99 C -3.4963 gain_order 540.85 gain_words -17.64 gain_c dealt 0.1585 atoms 0.3852 strict 0 70s
+q3+opposite+opposite2+find4+first:before:sign letters   175 V -11758.86 C -3.458 gain_order 313.84 gain_words -4.08 gain_c dealt 0.1711 atoms 0.4562 strict 0 78s
+q1+opposite+find1+thread4+first:before:sign letters   146 V -12127.84 C -3.306 gain_order 203.67 gain_words 12.66 gain_c dealt 0.3403 atoms 0.0925 strict 0 63s
+q2+opposite+find3+below+first:before:sign letters    37 DROPPED reads_too_little shape {'letters': 37, 'h1': 2.8681, 'h2': 0.8453, 'top2': 0.4324, 'again2': 0.0} 0.0s
+q4+opposite+find3+thread1+first:before:sign letters   183 V -11731.41 C -3.402 gain_order 424.66 gain_words -42.51 gain_c dealt 0.0886 atoms -0.0112 strict 0 83s
+q1+opposite+find4+above+first:before:sign letters   591 V -10069.25 C -3.4735 gain_order 1308.45 gain_words -70.47 gain_c dealt 0.5072 atoms 0.2188 strict 0 149s
+q3+opposite+find4+opposite+first:before:sign letters    64 V -12700.27 C -3.044 gain_order None gain_words 79.09 gain_c dealt None atoms 0.0181 strict 0 47s
+q4+opposite+find4+thread1+first:before:sign letters   304 V -11041.84 C -3.1668 gain_order 614.09 gain_words 184.02 gain_c dealt 0.2767 atoms 0.4957 strict 0 105s
+q1+opposite+find4+find3+first:before:sign letters   113 V -12126.74 C -3.3855 gain_order 191.67 gain_words 10.04 gain_c dealt -0.0064 atoms 0.2736 strict 0 62s
+q2+find1+opposite+thread3+first:before:sign letters   405 V -10799.65 C -3.2675 gain_order 907.26 gain_words -14.36 gain_c dealt 0.4441 atoms 0.3173 strict 0 119s
+q2+find1+opposite+find1+first:before:sign letters    92 V -12459.13 C -3.3117 gain_order None gain_words 7.56 gain_c dealt None atoms None strict 0 40s
+q3+find1+opposite+find4+first:before:sign letters   174 V -11807.27 C -3.5716 gain_order 286.29 gain_words -12.71 gain_c dealt 0.1794 atoms 0.2536 strict 0 72s
+q1+find1+find4+above+first:before:sign letters    56 V -12863.1 C -3.2183 gain_order None gain_words 1.7 gain_c dealt None atoms 0.033 strict 0 46s
+q4+find1+find4+thread1+first:before:sign letters   180 V -11771.27 C -3.0974 gain_order 976.62 gain_words 91.3 gain_c dealt 0.3783 atoms 0.4468 strict 0 65s
+q1+find3+below+opposite+first:before:sign letters   209 V -11784.85 C -3.2627 gain_order 939.98 gain_words 0.71 gain_c dealt 0.4423 atoms 0.3768 strict 0 59s
+q2+find3+below+bench2+first:before:sign letters   134 V -11985.46 C -3.0136 gain_order 268.94 gain_words 13.39 gain_c dealt 0.469 atoms 0.0724 strict 0 62s
+q4+find3+opposite+thread1+first:before:sign letters   110 V -12183.36 C -3.0503 gain_order 97.44 gain_words -42.73 gain_c dealt 0.3156 atoms 0.4988 strict 0 68s
+q1+find3+opposite+find4+first:before:sign letters   142 V -11949.34 C -3.4955 gain_order 125.2 gain_words 8.72 gain_c dealt 0.1558 atoms 0.4157 strict 0 71s
+q2+find3+opposite+bench2+first:before:sign letters    34 DROPPED reads_too_little shape {'letters': 34, 'h1': 2.4766, 'h2': 1.2893, 'top2': 0.5588, 'again2': 0.0} 0.0s
+q3+find3+thread1+bench2+first:before:sign letters   264 V -11660.82 C -3.17 gain_order 217.43 gain_words 36.04 gain_c dealt 0.2927 atoms 0.4998 strict 0 93s
+q3+find3+find4+thread1+first:before:sign letters   202 V -11676.0 C -3.2951 gain_order 667.62 gain_words -67.31 gain_c dealt 0.349 atoms 0.1738 strict 0 69s
+q4+find3+find4+find3+first:before:sign letters   114 V -12080.84 C -3.5267 gain_order 419.05 gain_words -22.72 gain_c dealt -0.0595 atoms 0.0699 strict 0 62s
+q1+find4+above+bench2+first:before:sign letters   205 V -11461.71 C -3.2939 gain_order 249.66 gain_words -77.95 gain_c dealt 0.2237 atoms 0.392 strict 0 104s
+q2+find4+opposite+thread1+first:before:sign letters   327 V -10817.47 C -3.4847 gain_order 809.05 gain_words -2.02 gain_c dealt 0.203 atoms 0.0696 strict 0 129s
+q3+find4+opposite+find1+first:before:sign letters   162 V -11792.48 C -3.5885 gain_order 620.05 gain_words 1.21 gain_c dealt 0.177 atoms 0.2669 strict 0 70s
+q4+find4+opposite+find3+first:before:sign letters   162 V -11959.7 C -3.45 gain_order 400.13 gain_words 88.01 gain_c dealt 0.0888 atoms 0.3817 strict 0 71s
+q1+find4+opposite+bench2+first:before:sign letters   138 V -12272.13 C -3.2199 gain_order 398.95 gain_words 50.91 gain_c dealt 0.2079 atoms 0.2354 strict 0 77s
+q2+find4+thread1+bench2+first:before:sign letters   397 V -10663.62 C -3.3561 gain_order 935.37 gain_words 156.81 gain_c dealt 0.4637 atoms 0.5705 strict 0 133s
+q2+find4+find1+thread3+first:before:sign letters   174 V -11756.93 C -3.0876 gain_order 654.31 gain_words 0.57 gain_c dealt 0.4869 atoms 0.4746 strict 0 63s
+q1+find4+find1+find4+first:before:sign letters   173 V -11862.13 C -3.5454 gain_order 252.51 gain_words -18.31 gain_c dealt 0.1728 atoms 0.3721 strict 0 72s
+q3+find4+find3+below+first:before:sign letters   217 V -11332.34 C -3.2568 gain_order 878.37 gain_words 195.23 gain_c dealt 0.4214 atoms 0.2328 strict 0 62s
+q4+find4+find3+thread1+first:before:sign letters   181 V -11829.98 C -3.3483 gain_order 440.33 gain_words 79.01 gain_c dealt 0.046 atoms 0.2014 strict 0 65s
+cheap stage: {'reads_too_little': 8, 'degenerate': 1} of 65 programs
+peak MB 135
+exit 0 seconds 4579

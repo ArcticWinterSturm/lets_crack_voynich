@@ -1,0 +1,376 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_statecut
+registered 2026-11-04T03:52:30Z before any measurement; rule sha256 47ca1975dfbbd22b659e9bfff19c64bcb5ce80618ece1aea8fc32db509d8539d
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.short_programs.scoring.score_program",
+ "measure sha256": "abab8413706d3a9aa7c4e00ba3a26ee87e4d64a1dbe57927870b32521c3c5b90",
+ "name": "short_programs_statecut",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "Plants (statecut_practical.py practical, before this job goes to the pool): a text written with a state cut readable on\n  the screen of all families of the wave, on favourable and valid draws, for at least two pairs of rules.\nf58r: as waves 1 and 2, gain_order grows with the letters read whatever the program; the families with `sign` read nearly\n  every word (sign composes any word sign by sign), so their V is high for that reason alone. No program with z >= 3 on\n  both gains over its family is the expected answer; a candidate must then read a second page.",
+  "show": [
+   "gain_order",
+   "gain_words",
+   "gain_c_dealt",
+   "gain_c_atoms",
+   "z"
+  ]
+ },
+ "script": "short_programs_statecut.py",
+ "script sha256": "0ee0cd3bc9f78a80ce1afafefd678edfd08f47e8272283a4e6a387e954e41e29",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants (statecut_practical.py practical, before this job goes to the pool): a text written with a state cut readable on
+    the screen of all families of the wave, on favourable and valid draws, for at least two pairs of rules.
+  f58r: as waves 1 and 2, gain_order grows with the letters read whatever the program; the families with `sign` read nearly
+    every word (sign composes any word sign by sign), so their V is high for that reason alone. No program with z >= 3 on
+    both gains over its family is the expected answer; a candidate must then read a second page.
+changes of the tool after an earlier look (known before this run):
+  none
+programs: 94 straightened, 8 read under 50 letters, 18 dropped by the cheap stage
+
+dropped by the cheap stage (family | reason | programs):
+  first · before > sign            | degenerate       | 1
+  first · before > sign            | reads_too_little | 8
+  turns · after / wprev2           | degenerate       | 2
+  turns · after / wprev2           | reads_too_little | 7
+
+  first · before > sign, degenerate: q4+opposite+next2+thread4+first:before:sign
+
+  first · before > sign, reads_too_little: q1+find1+first:before:sign q2+find1+thread3+first:before:sign q2+find3+opposite+bench2+first:before:sign q2+opposite+find3+below+first:before:sign q2+opposite+next2+above+first:before:sign q3+above+bench2+first:before:sign q4+above+opposite+bench2+first:before:sign q4+opposite+prev2+above+first:before:sign
+
+  turns · after / wprev2, degenerate: q2+find1+find4+above+turns:after:wprev2 q2+find4+find1+opposite+turns:after:wprev2
+
+  turns · after / wprev2, reads_too_little: q2+find3+opposite+bench2+turns:after:wprev2 q2+opposite+opposite2+find1+turns:after:wprev2 q3+find1+turns:after:wprev2 q3+find4+find1+thread4+turns:after:wprev2 q4+opposite+find1+turns:after:wprev2 q4+opposite+next2+find1+turns:after:wprev2 q4+opposite+prev2+find1+turns:after:wprev2
+
+family first · before > sign: 49 programs; gain_order median +473.5, MAD 319.4, max +1319.5; candidates 0 (strict rule: 0, strict settings chosen: 0); best by V q1+opposite+find4+above+first:before:sign (-10069.2)
+
+family turns · after / wprev2: 45 programs; gain_order median +152.9, MAD 101.8, max +471.8; candidates 0 (strict rule: 0, strict settings chosen: 0); best by V q1+opposite+thread4+bench2+turns:after:wprev2 (-9765.2)
+
+rank program                                 z   gain V z words   gain w gC dealt gC atoms letters  read strict chosen merged language z  cand
+   1 q1+opposite+thread4+bench2+turns:after:wprev2   0.75    229.0    0.04      0.9    0.506    0.510     309  0.27  False  False      1 lombard 8.88 
+   2 q1+below+turns:after:wprev2          0.68    222.2   -1.03    -48.7    0.108    0.148     244  0.26  False  False      1 francoitalian 3.05 
+   3 q4+thread4+bench2+turns:after:wprev2   0.88    242.7    2.52    115.1    0.492    0.594     298  0.26   True  False      1 piedmontese 6.11 
+   4 q1+opposite+thread4+turns:after:wprev2   1.30    285.2    0.91     41.1    0.498    0.620     302  0.26  False  False      1 piedmontese 7.90 
+   5 q1+thread4+turns:after:wprev2        0.67    220.9   -0.93    -44.1    0.427    0.506     303  0.26   True  False      1 occitan 9.49 
+   6 q2+find4+above+turns:after:wprev2    0.19    172.7    2.47    113.0   -0.161    0.004     155  0.22  False  False      1 italian 3.85 
+   7 q3+below+opposite+turns:after:wprev2   0.25    178.7    0.84     37.9    0.084   -0.040     169  0.23  False  False      1 lombard 2.69 
+   8 q2+opposite+find4+above+turns:after:wprev2   1.77    332.6    0.54     23.7    0.141   -0.058     174  0.22  False  False      1 friulian 2.53 
+   9 q1+opposite+find4+thread1+turns:after:wprev2   2.33    390.3   -1.45    -68.0    0.350    0.170     180  0.22  False  False      1 lombardapoc 1.91 
+  10 q1+find4+find3+find4+turns:after:wprev2  -0.98     53.4   -3.20   -148.8    0.234    0.322     199  0.23  False  False      1 mdu 3.10 
+  11 q1+below+opposite+bench2+turns:after:wprev2  -0.63     89.0    2.26    103.1    0.301   -0.082     134  0.21  False  False      1 ligurianapoc 3.64 
+  12 q1+opposite+find4+above+first:before:sign   2.61   1308.5   -2.54    -70.5    0.507    0.219     591  0.40  False  False      1 friulian 5.49 
+  13 q2+find3+opposite+thread1+turns:after:wprev2   0.84    238.4   -0.61    -29.5   -0.011   -0.079     151  0.21  False  False      1 lombard 1.32 
+  14 q3+find4+above+opposite+turns:after:wprev2   0.54    207.7   -0.05     -3.5    0.051    0.195     167  0.21  False  False      1 portuguese 2.02 
+  15 q1+find4+opposite+thread1+turns:after:wprev2  -0.96     55.3    0.52     22.9   -0.173   -0.172     138  0.20  False  False      1 navarro 2.58 
+  16 q1+find4+thread1+turns:after:wprev2   1.28    283.3   -0.34    -16.7    0.154    0.133     176  0.21  False  False      1 sicilian 2.47 
+  17 q4+find3+thread1+turns:after:wprev2   1.38    293.0    0.49     21.6    0.229   -0.070     144  0.20  False  False      1 ofr 1.16 
+  18 q4+find3+thread1+bench2+turns:after:wprev2   1.53    308.6   -1.30    -61.3    0.260   -0.049     144  0.20  False  False      1 ligurianapoc 1.50 
+  19 q1+find3+below+turns:after:wprev2    1.43    298.4    0.81     36.3    0.227    0.184     179  0.19  False  False      1 navarro 3.17 
+  20 q1+find1+opposite+thread3+turns:after:wprev2   3.13    471.8    1.08     48.8    0.203   -0.105     158  0.19  False  False      1 romansh 2.01 
+  21 q2+opposite+prev2+find4+turns:after:wprev2  -0.56     96.1    0.42     18.4    0.264    0.453     171  0.19  False  False      1 lombardapoc 2.48 
+  22 q2+opposite+next2+find4+turns:after:wprev2  -0.29    123.5   -0.43    -20.9    0.322    0.537     171  0.19  False  False      1 mnd 2.21 
+  23 q1+find3+find4+find3+turns:after:wprev2  -0.25    127.0   -0.04     -3.1    0.031    0.028     138  0.18  False  False      1 italianmed -0.07 
+  24 q4+opposite+opposite2+find3+turns:after:wprev2  -0.55     96.7    0.09      3.0   -0.108   -0.018      94  0.16  False  False      1 romansh -0.00 
+  25 q1+thread4+bench2+first:before:sign   1.14    838.6   -0.60    -16.2    0.186    0.582     439  0.33   True  False      1 sicilian 2.90 
+  26 q1+find4+opposite+find4+turns:after:wprev2  -0.66     85.2    0.11      4.1   -0.026    0.330     138  0.17  False  False      1 italianmed 1.82 
+  27 q3+find3+below+opposite+turns:after:wprev2   1.05    260.1    0.00     -1.1    0.244    0.471     159  0.17  False  False      1 romansh 1.99 
+  28 q4+opposite+find1+find4+turns:after:wprev2  -0.46    105.9    0.04      0.7    0.184    0.514     110  0.16  False  False      1 italian 1.89 
+  29 q3+opposite+next2+below+turns:after:wprev2  -0.22    130.0   -1.13    -53.5    0.108    0.034      94  0.16   True  False      1 leonese 2.54 
+  30 q3+find1+opposite+find4+turns:after:wprev2   0.00    153.3   -0.79    -37.4    0.279    0.517     110  0.16  False  False      1 francoitalian 0.92 
+  31 q2+opposite+find4+turns:after:wprev2  -0.18    135.1   -1.03    -48.5    0.295    0.457     110  0.16  False  False      1 navarro 2.27 
+  32 q1+find4+turns:after:wprev2         -0.39    113.5   -0.76    -36.0    0.146    0.543     110  0.16  False  False      1 leonese 1.89 
+  33 q4+below+opposite+first:before:sign   0.89    758.9   -0.07     -1.3    0.201   -0.134     452  0.34   True  False      1 italianmed 2.08 
+  34 q3+find4+find1+turns:after:wprev2    1.06    261.1    0.23      9.4    0.086    0.210      84  0.15  False  False      1 mhg 1.08 
+  35 q4+opposite+prev2+below+turns:after:wprev2   0.33    186.6    0.99     44.4    0.035   -0.011     110  0.16   True  False      1 navarro 1.50 
+  36 q4+find3+opposite+find3+turns:after:wprev2   0.00    152.9   -0.90    -42.6   -0.125   -0.144      88  0.15  False  False      1 northitalian 0.56 
+  37 q3+opposite+find4+find1+turns:after:wprev2  -0.02    150.8   -1.45    -67.8    0.221    0.263     107  0.15  False  False      1 romansh 1.62 
+  38 q3+find4+opposite+find1+turns:after:wprev2  -0.88     63.5   -0.21    -11.0    0.293    0.295     107  0.15  False  False      1 romansh 0.78 
+  39 q3+find4+find3+below+turns:after:wprev2  -1.08     42.6    0.17      6.9    0.063    0.038      96  0.15  False  False      1 sardinian 0.86 
+  40 q2+opposite+prev2+thread4+turns:after:wprev2   0.33    186.1    0.44     19.4    0.422    0.401     172  0.17  False  False      1 northitalian 6.20 
+  41 q4+opposite+opposite2+below+turns:after:wprev2  -0.28    124.6    0.62     27.3    0.090    0.123     101  0.15   True  False      1 enhg 1.00 
+  42 q1+find1+find4+find1+turns:after:wprev2  -1.04     47.1   -1.75    -81.9    0.142    0.194      92  0.14  False  False      1 italianmed 1.40 
+  43 q2+find4+thread1+bench2+first:before:sign   1.45    935.4    5.58    156.8    0.464    0.571     397  0.30  False  False      1 navarro 2.89 
+  44 q3+find4+opposite+bench2+turns:after:wprev2  -0.09    144.0   -0.67    -32.3    0.203    0.254     117  0.15  False  False      1 italian 1.48 
+  45 q2+opposite+next2+thread4+turns:after:wprev2  -0.77     74.7    1.30     58.7    0.093    0.491      87  0.14   True  False      1 castilian 1.51 
+  46 q1+above+opposite+turns:after:wprev2  -0.61     91.0   -1.98    -92.7   -0.178   -0.177      67  0.13  False  False      1 leonese 0.44 
+  47 q4+opposite+find3+thread1+turns:after:wprev2  -0.68     84.0    0.59     26.0    0.188    0.288      85  0.14  False  False      1 italian 4.63 
+  48 q3+find4+thread1+first:before:sign   2.65   1319.5   -0.92    -25.1    0.526    0.291     419  0.30  False  False      1 piedmontese 4.77 
+  49 q2+opposite+find1+thread3+turns:after:wprev2   0.67    221.6   -0.50    -24.4   -0.012    0.173      88  0.13  False  False      1 italianmed 1.54 
+  50 q2+find1+opposite+thread3+first:before:sign   1.36    907.3   -0.53    -14.4    0.444    0.317     405  0.29  False  False      1 lombardapoc 6.49 
+
+without sign, by V:
+
+rank program                                 z   gain V z words   gain w gC dealt gC atoms letters  read strict chosen merged language z  cand
+   1 q1+opposite+thread4+bench2+turns:after:wprev2   0.75    229.0    0.04      0.9    0.506    0.510     309  0.27  False  False      1 lombard 8.88 
+   2 q1+below+turns:after:wprev2          0.68    222.2   -1.03    -48.7    0.108    0.148     244  0.26  False  False      1 francoitalian 3.05 
+   3 q4+thread4+bench2+turns:after:wprev2   0.88    242.7    2.52    115.1    0.492    0.594     298  0.26   True  False      1 piedmontese 6.11 
+   4 q1+opposite+thread4+turns:after:wprev2   1.30    285.2    0.91     41.1    0.498    0.620     302  0.26  False  False      1 piedmontese 7.90 
+   5 q1+thread4+turns:after:wprev2        0.67    220.9   -0.93    -44.1    0.427    0.506     303  0.26   True  False      1 occitan 9.49 
+   6 q2+find4+above+turns:after:wprev2    0.19    172.7    2.47    113.0   -0.161    0.004     155  0.22  False  False      1 italian 3.85 
+   7 q3+below+opposite+turns:after:wprev2   0.25    178.7    0.84     37.9    0.084   -0.040     169  0.23  False  False      1 lombard 2.69 
+   8 q2+opposite+find4+above+turns:after:wprev2   1.77    332.6    0.54     23.7    0.141   -0.058     174  0.22  False  False      1 friulian 2.53 
+   9 q1+opposite+find4+thread1+turns:after:wprev2   2.33    390.3   -1.45    -68.0    0.350    0.170     180  0.22  False  False      1 lombardapoc 1.91 
+  10 q1+find4+find3+find4+turns:after:wprev2  -0.98     53.4   -3.20   -148.8    0.234    0.322     199  0.23  False  False      1 mdu 3.10 
+
+by the old order, gain_order:
+
+rank program                                 z   gain V z words   gain w gC dealt gC atoms letters  read strict chosen merged language z  cand
+   1 q1+find1+opposite+thread3+turns:after:wprev2   3.13    471.8    1.08     48.8    0.203   -0.105     158  0.19  False  False      1 romansh 2.01 
+   2 q3+find4+thread1+first:before:sign   2.65   1319.5   -0.92    -25.1    0.526    0.291     419  0.30  False  False      1 piedmontese 4.77 
+   3 q1+opposite+find4+above+first:before:sign   2.61   1308.5   -2.54    -70.5    0.507    0.219     591  0.40  False  False      1 friulian 5.49 
+   4 q1+opposite+find4+thread1+turns:after:wprev2   2.33    390.3   -1.45    -68.0    0.350    0.170     180  0.22  False  False      1 lombardapoc 1.91 
+   5 q2+opposite+find4+above+turns:after:wprev2   1.77    332.6    0.54     23.7    0.141   -0.058     174  0.22  False  False      1 friulian 2.53 
+   6 q4+find1+find4+thread1+first:before:sign   1.57    976.6    3.24     91.3    0.378    0.447     180  0.16  False  False      1 romansh 3.10 
+   7 q4+find3+thread1+bench2+turns:after:wprev2   1.53    308.6   -1.30    -61.3    0.260   -0.049     144  0.20  False  False      1 ligurianapoc 1.50 
+   8 q1+find3+below+opposite+first:before:sign   1.46    940.0    0.01      0.7    0.442    0.377     209  0.16  False  False      1 romansh 2.13 
+   9 q2+find4+thread1+bench2+first:before:sign   1.45    935.4    5.58    156.8    0.464    0.571     397  0.30  False  False      1 navarro 2.89 
+  10 q1+find3+below+turns:after:wprev2    1.43    298.4    0.81     36.3    0.227    0.184     179  0.19  False  False      1 navarro 3.17 
+
+by gain_words:
+
+rank program                                 z   gain V z words   gain w gC dealt gC atoms letters  read strict chosen merged language z  cand
+   1 q3+find4+find3+below+first:before:sign   1.27    878.4    6.95    195.2    0.421    0.233     217  0.21  False  False      1 piedmontese 2.38 
+   2 q4+opposite+find4+thread1+first:before:sign   0.44    614.1    6.55    184.0    0.277    0.496     304  0.25  False  False      1 lombard 3.09 
+   3 q4+opposite+find3+first:before:sign  -0.15    426.2    5.96    167.5    0.105    0.028     151  0.13  False  False      1 friulian 0.36 
+   4 q2+find4+thread1+bench2+first:before:sign   1.45    935.4    5.58    156.8    0.464    0.571     397  0.30  False  False      1 navarro 2.89 
+   5 q4+find1+find4+thread1+first:before:sign   1.57    976.6    3.24     91.3    0.378    0.447     180  0.16  False  False      1 romansh 3.10 
+   6 q4+find4+opposite+find3+first:before:sign  -0.23    400.1    3.12     88.0    0.089    0.382     162  0.15  False  False      1 mdu 1.04 
+   7 q4+find4+find3+thread1+first:before:sign  -0.10    440.3    2.80     79.0    0.046    0.201     181  0.16  False  False      1 sicilian 0.29 
+   8 q4+thread4+bench2+turns:after:wprev2   0.88    242.7    2.52    115.1    0.492    0.594     298  0.26   True  False      1 piedmontese 6.11 
+   9 q2+find4+above+turns:after:wprev2    0.19    172.7    2.47    113.0   -0.161    0.004     155  0.22  False  False      1 italian 3.85 
+  10 q1+below+opposite+bench2+turns:after:wprev2  -0.63     89.0    2.26    103.1    0.301   -0.082     134  0.21  False  False      1 ligurianapoc 3.64 
+
+#1 q1+opposite+thread4+bench2+turns:after:wprev2 (turns · after / wprev2): znak písmena na 2, kvadrant 1 → naproti přes střed → niť rovnou na 4 → když mezera: znak řady do lavice → střídavě po písmeni: od niti do konce položky / předchozí a znak pod nití
+  paragraph 1: setting 74: cut 2 (12|34), beak v r3:30 on x r2:5
+  paragraph 2: setting 74: cut 2 (12|34), beak v r3:30 on x r2:5
+  paragraph 3: setting 74: cut 2 (12|34), beak v r3:30 on x r2:5
+  sign -> letter: o:e l:c d:a r:p v:r x:u k:m m:l f:t @169;v:g t:o s:i @170;:n @171;:s y:x e:d @172;:b
+    -   -      -       -         -        -     ametu     set   - -      
+    kor cholfy shofchy otoralchy chofchol sholy o.t.a.l.y d.a.l m dshodal
+    ac  -    -       -    met   umet    umc    -        -       -       
+    o.r keey olchear char t.a.l y.t.a.l y.t.ar olchokal ykechod dalaldam
+    -    -     -     ametu     -     r -     -      -    -     
+    ytam choty otchy o.t.a.l.y shoty s dshor sholar aiin shalom
+    -     -      -     set   -         -   -        amc    ame    -   
+    shaly dalchy oteom d.a.l sholalaim qor dchairam o.t.ar o.t.ar char
+    e  xt  -    e  cu   umetc      -    -       -      -    
+    ar a.l char ar ar.y y.t.a.l.ar cham torchey otaiin chary
+    -      amet    -       -     -       -     -        set   -    -       
+    oteory o.t.a.l dalchor ykeey choltam saiin cholkeey d.a.l shom sholteol
+    umetasu       abu    -      a -    -         -      setac     -   -       
+    y.t.a.l.o.d.y o.te.y cheoly o tchy toleeshal oleeam d.a.l.o.r chy oteodchy
+    -       -         -    -        -     -         -    -    ecu     -    
+    yteochy oteykaldy alam sholaiin cheey yteodaiin qoar aiin ar.ar.y sheey
+    -     - -    met   c  -  -    -        ame    xtsu   
+    daiin e alam t.a.l ar am shar chepchey o.t.ar a.l.d.y
+    -         -       ab   ru  -        -       -       -        -      setac    
+    otalcheam qokaiin o.te s.y qopeeody qokalam chairal qoetaiin otalal d.a.l.o.r
+    acc    -     e  -       -        set   -      -      -       -   
+    o.r.ar shoar ar choldal otalchal d.a.l choldy okalys airaldy shar
+    ume    -      -       -     -     -      -    -      at  atu  
+    y.t.ar sheear cheoldy ykeol cheal cheody chal chaiin o.l o.l.y
+    -      -     -        -       -       -    -      atu   -    -    
+    sharam okair chekaiin ytchaly dalchal ykal okalal o.l.y chal daiir
+    -    -      -       su  -    
+    shal qopaim cholaly d.y shedy
+  cut per piece (A / B), paragraph 1: - - - - - - BABAB ABA - - BA - - - ABA BABA BAB - - -
+  words on q-: {'words': 28, 'read': 0, 'letters': [], 'longest_run_next_to_each_other': 2, 'same_letter_as_previous': 0.0}
+
+#2 q1+below+turns:after:wprev2 (turns · after / wprev2): znak písmena na 2, kvadrant 1 → pod tím (prstenec dovnitř) → střídavě po písmeni: od niti do konce položky / předchozí a znak pod nití
+  paragraph 1: setting 166: cut 2 (12|34), beak vo r3:20 on @170; r2:29
+  paragraph 2: setting 166: cut 2 (12|34), beak vo r3:20 on @170; r2:29
+  paragraph 3: setting 166: cut 2 (12|34), beak vo r3:20 on @170; r2:29
+  sign -> letter: o:t l:n d:o r:l v:b x:s k:d m:m f:i @169;v:r t:f s:u @170;:p @171;:t y:e e:c @172;:a
+    -   confe      -       -         -        -     -     is   - -      
+    kor ch.o.l.f.y shofchy otoralchy chofchol sholy otaly da.l m dshodal
+    -  -    -       ci    -   -    -    -        -       -       
+    or keey olchear ch.ar tal ytal ytar olchokal ykechod dalaldam
+    -    -     -     -     -     t -     -      a    -     
+    ytam choty otchy otaly shoty s dshor sholar aiin shalom
+    -     isce      -     is   -         -   -        -    -    -   
+    shaly da.l.ch.y oteom da.l sholalaim qor dchairam otar otar char
+    i  us  ci    -  ie   -      -    -       -      cie    
+    ar a.l ch.ar ar ar.y ytalar cham torchey otaiin ch.ar.y
+    -      -    -       -     -       ta     -        in   -    -       
+    oteory otal dalchor ykeey choltam s.aiin cholkeey da.l shom sholteol
+    -       -    -      o -    -         -      -     ce   -       
+    ytalody otey cheoly o tchy toleeshal oleeam dalor ch.y oteodchy
+    -       -         -    -        -     -         -    a    -     -    
+    yteochy oteykaldy alam sholaiin cheey yteodaiin qoar aiin arary sheey
+    da     - -    -   i  -  -    -        -    unde   
+    d.aiin e alam tal ar am shar chepchey otar a.l.d.y
+    -         -       -   te  -        -       -       -        -      -    
+    otalcheam qokaiin ote s.y qopeeody qokalam chairal qoetaiin otalal dalor
+    -    -     i  contus       -        is   conte      -      -       -   
+    orar shoar ar ch.o.l.d.a.l otalchal da.l ch.o.l.d.y okalys airaldy shar
+    -    -      -       emon     -     -      -    ca      s  one  
+    ytar sheear cheoldy y.ke.o.l cheal cheody chal ch.aiin ol o.l.y
+    -      -     -        -       -       -    -      se   -    -    
+    sharam okair chekaiin ytchaly dalchal ykal okalal ol.y chal daiir
+    -    -      -       de  -    
+    shal qopaim cholaly d.y shedy
+  cut per piece (A / B), paragraph 1: - BABAB - - - - - BA - - - - - BA - - - - - -
+  words on q-: {'words': 28, 'read': 0, 'letters': [], 'longest_run_next_to_each_other': 2, 'same_letter_as_previous': 0.0}
+
+#3 q4+thread4+bench2+turns:after:wprev2 (turns · after / wprev2): znak písmena na 2, kvadrant 4 → niť rovnou na 4 → když mezera: znak řady do lavice → střídavě po písmeni: od niti do konce položky / předchozí a znak pod nití
+  paragraph 1: setting 25: cut 2 (12|34), beak v r4:1 on m r2:24
+  paragraph 2: setting 25: cut 2 (12|34), beak v r4:1 on m r2:24
+  paragraph 3: setting 25: cut 2 (12|34), beak v r4:1 on m r2:24
+  sign -> letter: o:i l:s d:t r:e v:q x:d k:a m:u f:r @169;v:n t:k s:b @170;:c @171;:p y:l e:m @172;:o
+    -   -      -       -         -        -     erina     con   - -      
+    kor cholfy shofchy otoralchy chofchol sholy o.t.a.l.y d.a.l m dshodal
+    es  -    -       -    rin   arin    ars    -        -       -       
+    o.r keey olchear char t.a.l y.t.a.l y.t.ar olchokal ykechod dalaldam
+    -    -     -     erina     -     d -     -      -    -     
+    ytam choty otchy o.t.a.l.y shoty s dshor sholar aiin shalom
+    -     -      -     min   -         -   -        ers    eri    -   
+    shaly dalchy oteom d.a.l sholalaim qor dchairam o.t.ar o.t.ar char
+    i  on  -    i  sa   prins      -    -       -      -    
+    ar a.l char ar ar.y y.t.a.l.ar cham torchey otaiin chary
+    -      erin    -       -     -       -     -        min   -    -       
+    oteory o.t.a.l dalchor ykeey choltam saiin cholkeey d.a.l shom sholteol
+    arinemp       -    -      e -    -         -      mines     -   -       
+    y.t.a.l.o.d.y otey cheoly o tchy toleeshal oleeam d.a.l.o.r chy oteodchy
+    -       -         -    -        -     -         -    -    isa     -    
+    yteochy oteykaldy alam sholaiin cheey yteodaiin qoar aiin ar.ar.y sheey
+    -     - -    rin   s  -  -    -        eri    onca   
+    daiin e alam t.a.l ar am shar chepchey o.t.ar a.l.d.y
+    -         -       -   da  -        -       -       -        -      mines    
+    otalcheam qokaiin ote s.y qopeeody qokalam chairal qoetaiin otalal d.a.l.o.r
+    ess    -     s  -       -        min   -      -      -       -   
+    o.r.ar shoar ar choldal otalchal d.a.l choldy okalys airaldy shar
+    ari    -      -       -     -     -      -    -      en  ena  
+    y.t.ar sheear cheoldy ykeol cheal cheody chal chaiin o.l o.l.y
+    -      -     -        -       -       -    -      ena   -    -    
+    sharam okair chekaiin ytchaly dalchal ykal okalal o.l.y chal daiir
+    -    -      -       ma  -    
+    shal qopaim cholaly d.y shedy
+  cut per piece (A / B), paragraph 1: - - - - - - BABAB ABA - - BA - - - ABA BABA BAB - - -
+  words on q-: {'words': 28, 'read': 0, 'letters': [], 'longest_run_next_to_each_other': 2, 'same_letter_as_previous': 0.0}
+
+#4 q1+opposite+thread4+turns:after:wprev2 (turns · after / wprev2): znak písmena na 2, kvadrant 1 → naproti přes střed → niť rovnou na 4 → střídavě po písmeni: od niti do konce položky / předchozí a znak pod nití
+  paragraph 1: setting 78: cut 2 (12|34), beak v r3:30 on @169;v r2:9
+  paragraph 2: setting 78: cut 2 (12|34), beak v r3:30 on @169;v r2:9
+  paragraph 3: setting 78: cut 2 (12|34), beak v r3:30 on @169;v r2:9
+  sign -> letter: o:r l:g d:x r:k v:i x:s k:e m:c f:d @169;v:a t:t s:n @170;:u @171;:l y:m e:p @172;:o
+    -   -      -       -         -        -     etina     min   - -      
+    kor cholfy shofchy otoralchy chofchol sholy o.t.a.l.y d.a.l m dshodal
+    es  -    -       -    tin   atin    ats    -        -       -       
+    o.r keey olchear char t.a.l y.t.a.l y.t.ar olchokal ykechod dalaldam
+    -    -     -     etina     -     d -     -      -    -     
+    ytam choty otchy o.t.a.l.y shoty s dshor sholar aiin shalom
+    -     -      -     min   -         -   -        ets    eti    -   
+    shaly dalchy oteom d.a.l sholalaim qor dchairam o.t.ar o.t.ar char
+    is  in  -    i  sp   atins      -    -       -      -    
+    a.r a.l char ar ar.y y.t.a.l.ar cham torchey otaiin chary
+    -      etin    -       -     -       -     -        min   -    -       
+    oteory o.t.a.l dalchor ykeey choltam saiin cholkeey d.a.l shom sholteol
+    atinemp       -    -      e -    -         -      mines     -   -       
+    y.t.a.l.o.d.y otey cheoly o tchy toleeshal oleeam d.a.l.o.r chy oteodchy
+    -       -         -    -        -     -         -    -    isa     -    
+    yteochy oteykaldy alam sholaiin cheey yteodaiin qoar aiin ar.ar.y sheey
+    -     - -    tin   s  -  -    -        etis    inma   
+    daiin e alam t.a.l ar am shar chepchey o.t.a.r a.l.d.y
+    -         -       -   da  -        -       -       -        -      mines    
+    otalcheam qokaiin ote s.y qopeeody qokalam chairal qoetaiin otalal d.a.l.o.r
+    ess    -     i  -       -        min   -      -      -       -   
+    o.r.ar shoar ar choldal otalchal d.a.l choldy okalys airaldy shar
+    ati    -      -       -     -     -      -    -      en  ena  
+    y.t.ar sheear cheoldy ykeol cheal cheody chal chaiin o.l o.l.y
+    -      -     -        -       -       -    -      ena   -    -    
+    sharam okair chekaiin ytchaly dalchal ykal okalal o.l.y chal daiir
+    -    -      -       ma  -    
+    shal qopaim cholaly d.y shedy
+  cut per piece (A / B), paragraph 1: - - - - - - BABAB ABA - - BA - - - ABA BABA BAB - - -
+  words on q-: {'words': 28, 'read': 0, 'letters': [], 'longest_run_next_to_each_other': 2, 'same_letter_as_previous': 0.0}
+
+#5 q1+thread4+turns:after:wprev2 (turns · after / wprev2): znak písmena na 2, kvadrant 1 → niť rovnou na 4 → střídavě po písmeni: od niti do konce položky / předchozí a znak pod nití
+  paragraph 1: setting 155: cut 2 (12|34), beak vo r3:20 on l r2:18
+  paragraph 2: setting 155: cut 2 (12|34), beak vo r3:20 on l r2:18
+  paragraph 3: setting 155: cut 2 (12|34), beak vo r3:20 on l r2:18
+  sign -> letter: o:n l:z d:z r:u v:s x:e k:p m:d f:o @169;v:r t:m s:t @170;:b @171;:c y:a e:i @172;:n
+    -   -      -       -         -        -     eruma     cum   - -      
+    kor cholfy shofchy otoralchy chofchol sholy o.t.a.l.y d.a.l m dshodal
+    es  -    -       -    rum   orum    ors    -        -       -       
+    o.r keey olchear char t.a.l y.t.a.l y.t.ar olchokal ykechod dalaldam
+    -    -     -     eruma     -     p -     -      -    -     
+    ytam choty otchy o.t.a.l.y shoty s dshor sholar aiin shalom
+    -     -      -     cum   -         -   -        eru    ers    -   
+    shaly dalchy oteom d.a.l sholalaim qor dchairam o.t.ar o.t.ar char
+    us  um  -    u  sa   arums      -    -       -      -    
+    a.r a.l char ar ar.y y.t.a.l.ar cham torchey otaiin chary
+    -      erum    -       -     -       -     -        cum   -    -       
+    oteory o.t.a.l dalchor ykeey choltam saiin cholkeey d.a.l shom sholteol
+    orumeco       -    -      e -    -         -      cumes     -   -       
+    y.t.a.l.o.d.y otey cheoly o tchy toleeshal oleeam d.a.l.o.r chy oteodchy
+    -       -         -    -        -     -         -    -    usa     -    
+    yteochy oteykaldy alam sholaiin cheey yteodaiin qoar aiin ar.ar.y sheey
+    -     - -    rum   s  -  -    -        erus    umca   
+    daiin e alam t.a.l ar am shar chepchey o.t.a.r a.l.d.y
+    -         -       -   po  -        -       -       -        -      cumes    
+    otalcheam qokaiin ote s.y qopeeody qokalam chairal qoetaiin otalal d.a.l.o.r
+    ess    -     u  -       -        cum   -      -      -       -   
+    o.r.ar shoar ar choldal otalchal d.a.l choldy okalys airaldy shar
+    oru    -      -       -     -     -      -    -      em  ema  
+    y.t.ar sheear cheoldy ykeol cheal cheody chal chaiin o.l o.l.y
+    -      -     -        -       -       -    -      ema   -    -    
+    sharam okair chekaiin ytchaly dalchal ykal okalal o.l.y chal daiir
+    -    -      -       co  -    
+    shal qopaim cholaly d.y shedy
+  cut per piece (A / B), paragraph 1: - - - - - - BABAB ABA - - BA - - - ABA BABA BAB - - -
+  words on q-: {'words': 28, 'read': 0, 'letters': [], 'longest_run_next_to_each_other': 2, 'same_letter_as_previous': 0.0}
+
+#6 q1+opposite+find4+above+first:before:sign (first · before > sign): znak písmena na 2, kvadrant 1 → naproti přes střed → najdi znak na 4 → nad tím (prstenec ven) → první kus slova: od začátku položky po niť včetně; zbytek: znak pod nití
+  paragraph 1: setting 206: cut 3 (123|4), beak v r4:1 on l r2:1
+  paragraph 2: setting 206: cut 3 (123|4), beak v r4:1 on l r2:1
+  paragraph 3: setting 206: cut 3 (123|4), beak v r4:1 on l r2:1
+  sign -> letter: o:d l:c d:i r:e v:h x:n k:u m:o f:m @169;v:p t:t s:o @170;:a @171;:l y:x e:r @172;:s
+    -   -      -       atanumde         -        -     atume     um   - -      
+    kor cholfy shofchy o.t.o.r.a.l.ch.y chofchol sholy o.t.a.l.y da.l m dshodal
+    an  -    amocun       dun    tum   etum    etun    -        -       -       
+    o.r keey o.l.ch.e.a.r ch.a.r t.a.l y.t.a.l y.t.a.r olchokal ykechod dalaldam
+    -    date     atde     atume     -     - -     -      -    -     
+    ytam ch.o.t.y o.t.ch.y o.t.a.l.y shoty s dshor sholar aiin shalom
+    -     umde      -     um   -         -   -        atul    atun    dun   
+    shaly da.l.ch.y oteom da.l sholalaim qor dchairam o.t.a.s o.t.a.r ch.a.r
+    -  -  dun    -  -   etumun      -    tanoce       -      dune    
+    ar al ch.a.r ar ary y.t.a.l.a.r cham t.o.r.ch.e.y otaiin ch.a.r.y
+    atcone      atum    umdan       -     -       -     -        um   -    -       
+    o.t.e.o.r.y o.t.a.l da.l.ch.o.r ykeey choltam saiin cholkeey da.l shom sholteol
+    etumare       atce    came      a tde    -         -      uman     de   atcorde       
+    y.t.a.l.o.d.y o.t.e.y che.o.l.y o t.ch.y toleeshal oleeam da.l.o.r ch.y o.t.e.o.d.ch.y
+    etcade       -         -    -        cce     -         -    -    -     -    
+    y.t.e.o.ch.y oteykaldy alam sholaiin che.e.y yteodaiin qoar aiin arary sheey
+    h     - -    tum   -  -  -    -        atun    -   
+    daiin e alam t.a.l ar am shar chepchey o.t.a.r aldy
+    -         -       atc   -  -        -       -       -        atumum      uman    
+    otalcheam qokaiin o.t.e sy qopeeody qokalam chairal qoetaiin o.t.a.l.a.l da.l.o.r
+    anun    -     -  damrum       atumdum        um   damre      -      -       -   
+    o.r.a.r shoar ar ch.o.l.d.a.l o.t.a.l.ch.a.l da.l ch.o.l.d.y okalys airaldy shar
+    etun    -      camre       -     cum     core      dum    -      am  ame  
+    y.t.a.r sheear che.o.l.d.y ykeol che.a.l che.o.d.y ch.a.l chaiin o.l o.l.y
+    -      -     -        etdume       umdum       -    -      ame   dum    -    
+    sharam okair chekaiin y.t.ch.a.l.y da.l.ch.a.l ykal okalal o.l.y ch.a.l daiir
+    -    -      damume       re  -    
+    shal qopaim ch.o.l.a.l.y d.y shedy
+  cut per piece (A / B), paragraph 1: - - - ABBBBBBB - - ABBBB AB - - AB - ABBBBB ABB ABB ABBB ABBB - - -
+  words on q-: {'words': 28, 'read': 0, 'letters': [], 'longest_run_next_to_each_other': 2, 'same_letter_as_previous': 0.0}
+verdict: control failed or not told (--gate): the numbers above say nothing yet

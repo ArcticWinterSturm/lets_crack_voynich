@@ -1,0 +1,19 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+State plants without sign: readable on the screen of all families at place 1 or near it on favourable draws; valid draws as
+  the fixed cuts', some lost on collisions; the free reader (A and B without the state) reads them too, with a smaller reserve.
+State plant with sign: the true program reads it, but programs with sign in another family read nearly anything, so false
+  programs may come before it; its reserve smaller than without sign.
+A fixed-cut plant read by first:A:sign / turns:A:sign: the truth's reserve shrinks against the fixed reader's.
+plant | seed | reader | true key back (up to dup/exact), words, V, sum | found back, words, V, sum | reserve V, sum | gain over dealt | seconds
+first:before:unit    | 1 | state                  | 0.989/0.968, 1.00, V  -3250.7 sum  -3194.0 | 0.989/0.968, 1.00, V  -3250.7 sum  -3194.0 |    +0.0    +0.0 | +4832.9 | 60
+first:before:unit    | 1 | free                   | 0.977/0.958, 1.00, V  -3235.6 sum  -2788.9 | 0.977/0.958, 1.00, V  -3235.6 sum  -2788.9 |    +0.0    +0.0 |  +328.5 | 54
+first:before:unit    | 1 | fixed before           | 0.335/0.326, 0.55, V  -7356.9 sum  -6371.8 | 0.163/0.160, 0.55, V  -7390.9 sum  -6393.5 |   +34.0   +21.8 |    +5.1 | 20
+turns:after:wprev2   | 1 | state                  | 0.999/0.999, 1.00, V  -3140.3 sum  -3132.2 | 0.999/0.999, 1.00, V  -3140.3 sum  -3132.2 |    +0.0    +0.0 | +3382.3 | 50
+turns:after:wprev2   | 1 | free                   | 0.951/0.951, 1.00, V  -3060.0 sum  -2814.6 | 0.941/0.941, 1.00, V  -3060.3 sum  -2808.7 |    +0.3    -6.0 |  +561.7 | 54
+turns:after:wprev2   | 1 | fixed after            | 0.301/0.301, 0.42, V  -9216.5 sum  -8103.7 | 0.060/0.060, 0.42, V  -9109.3 sum  -8034.9 |  -107.2   -68.8 |   -38.4 | 23
+first:before:sign    | 1 | state                  | 0.996/0.975, 1.00, V  -3601.4 sum  -3540.1 | 0.961/0.944, 1.00, V  -3578.6 sum  -3517.6 |   -22.8   -22.6 | +4208.5 | 67
+first:before:sign    | 1 | free                   | 0.985/0.965, 1.00, V  -3584.6 sum  -3065.0 | 0.985/0.965, 1.00, V  -3584.6 sum  -3065.0 |    +0.0    +0.0 |  +444.3 | 65
+first:before:sign    | 1 | fixed before           | 0.295/0.285, 0.53, V  -7814.7 sum  -6639.7 | 0.149/0.144, 0.53, V  -7776.0 sum  -6587.7 |   -38.7   -52.0 |   +28.6 | 19
+unit                 | 1 | fixed unit             | 1.000/0.947, 1.00, V  -4106.4 sum  -4016.4 | 1.000/0.947, 1.00, V  -4106.4 sum  -4016.4 |    +0.0    +0.0 |  +407.7 | 55
+unit                 | 1 | first:unit:sign        | 0.465/0.443, 0.54, V  -8401.8 sum  -7305.3 | 0.370/0.356, 0.59, V  -8103.2 sum  -7041.9 |  -298.5  -263.5 | +1148.4 | 52
+unit                 | 1 | turns:unit:sign        | 0.674/0.638, 0.73, V  -6045.9 sum  -5732.3 | 0.674/0.638, 0.73, V  -6045.9 sum  -5732.3 |    +0.0    +0.0 |  +142.1 | 49
