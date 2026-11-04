@@ -1,0 +1,166 @@
+family	programs	candidates	best_by_V	V	words_read_exact	words_read_tolerant	latin_paragraph1_first_words
+first · after > before	100	0	q1+opposite+thread4+bench2+first:after:before	-10946.2	0.257	0.539	ametu set al bu met umet
+first · after > item	81	0	q1+opposite+thread4+bench2+first:after:item	-11742.2	0.150	0.413	et do ori s
+first · after > sign	248	1	q2+below+first:after:sign	-9919.2	0.424	0.799	eceronta dena econa s er entior
+first · after > unit	253	0	q2+below+bench2+first:after:unit	-10298.6	0.343	0.748	atacude atue m ac etu eti
+first · after > unitafter	184	0	q4+opposite+prev2+find4+first:after:unitafter	-11324.6	0.220	0.598	lam arie ti n am ulue
+first · after > unitbefore	33	0	q1+opposite+thread4+bench2+first:after:unitbefore	-11071.2	0.241	0.574	ametu set met umet ump ametu
+first · after > waround3	93	0	q4+opposite+prev2+find4+first:after:waround3	-11317.7	0.220	0.590	nio iste at d io ncce
+first · after > wnext2	217	0	q2+below+first:after:wnext2	-11232.5	0.201	0.633	meta s er eba metu
+first · after > wprev2	152	0	q1+opposite+thread4+bench2+first:after:wprev2	-10946.2	0.257	0.539	ametu set al bu met umet
+first · afterx > sign	21	0	q1+opposite+thread4+bench2+first:afterx:sign	-11915.9	0.139	0.477	pr enta entu t
+first · afterx > unit	18	0	q2+below+bench2+first:afterx:unit	-11554.0	0.180	0.450	usei n a sse ssc usdi
+first · before > after	165	0	q2+below+bench2+first:before:after	-11141.2	0.217	0.448	rin us tise o
+first · before > afterx	3	0	q1+opposite+next2+below+first:before:afterx	-11825.3	0.142	0.394	ni ee
+first · before > item	87	0	q1+opposite+prev2+find4+first:before:item	-11474.4	0.190	0.606	p icia aru t
+first · before > sign	269	1	q2+find4+above+bench2+first:before:sign	-9926.3	0.405	0.740	eresunta eruma cum es entius tus
+first · before > unit	280	0	q2+find4+above+first:before:unit	-10150.9	0.346	0.783	mi ertuc to ertesi asutem
+first · before > unitafter	185	0	q1+find4+find3+find4+first:before:unitafter	-11000.9	0.241	0.544	arie ti ri eri eru arie
+first · before > unitbefore	77	0	q1+opposite+thread4+bench2+first:before:unitbefore	-10933.3	0.260	0.627	amine tin min emin emo amine
+first · before > waround3	141	0	q1+find4+find3+find4+first:before:waround3	-10971.5	0.241	0.547	enta rt nt ant ani enta
+first · before > wnext2	183	0	q4+find4+thread1+first:before:wnext2	-11059.7	0.228	0.568	t em n
+first · before > wprev2	223	0	q3+below+opposite+bench2+first:before:wprev2	-10589.2	0.289	0.668	ali es coeta u
+first · beforex > after	3	0	q1+below+bench2+first:beforex:after	-11741.5	0.153	0.415	er li ss
+first · beforex > sign	44	0	q1+opposite+next2+below+first:beforex:sign	-11000.3	0.249	0.646	oreu eeu sse ti eeu ortu
+first · beforex > unit	41	0	q3+opposite+find4+above+first:beforex:unit	-11329.0	0.204	0.659	tab et nd osi ort ore
+first · beforex > unitafter	2	0	q1+opposite+next2+below+first:beforex:unitafter	-12271.1	0.094	0.322	ur es
+first · beforex > wnext2	10	0	q1+below+bench2+first:beforex:wnext2	-11702.1	0.161	0.453	mu or eet
+first · item > after	105	0	q1+opposite+thread4+bench2+first:item:after	-11717.3	0.150	0.413	et do ori n
+first · item > before	90	0	q1+opposite+thread4+bench2+first:item:before	-10936.6	0.257	0.539	erumo cum en ho rum orum
+first · item > sign	215	1	q1+opposite+thread4+bench2+first:item:sign	-10933.6	0.284	0.670	ature tur am lor etur etum
+first · item > unit	204	0	q1+find4+find3+find4+first:item:unit	-10845.1	0.274	0.617	inte st acce nt ent enu
+first · item > unitafter	112	0	q1+find4+find3+find4+first:item:unitafter	-11000.9	0.241	0.507	arie ti ri eri eru arie
+first · item > unitbefore	32	0	q1+opposite+thread4+bench2+first:item:unitbefore	-11066.2	0.241	0.574	ametu set met umet umc ametu
+first · item > waround3	88	0	q1+find4+find3+find4+first:item:waround3	-10971.5	0.241	0.533	enta rt nt ant ani enta
+first · item > wnext2	120	0	q4+find4+thread1+bench2+first:item:wnext2	-11640.3	0.155	0.512	t em
+first · item > wprev2	126	0	q1+find4+find3+find4+first:item:wprev2	-10924.1	0.252	0.550	eria ti ri ari aru eria
+first · sign > after	231	0	q2+below+bench2+first:sign:after	-10662.8	0.279	0.574	pos lona ti tlot os cu
+first · sign > afterx	31	0	q3+find4+thread1+first:sign:afterx	-11282.9	0.198	0.520	di nt co s er
+first · sign > before	133	0	q1+opposite+thread4+bench2+first:sign:before	-10816.8	0.276	0.552	ametu set ar gu met umet
+first · sign > item	89	0	q1+opposite+thread4+bench2+first:sign:item	-11614.6	0.169	0.456	ar bu ume s
+first · sign > unit	295	0	q2+below+bench2+first:sign:unit	-8993.4	0.491	0.785	men esenita esia ri rderi en
+first · sign > unitafter	242	0	q1+below+opposite+bench2+first:sign:unitafter	-11024.2	0.236	0.563	ron di dmb on ce dmon
+first · sign > unitbefore	72	0	q1+opposite+thread4+bench2+first:sign:unitbefore	-11270.6	0.225	0.619	ametu set met umet ump ametu
+first · sign > waround3	143	0	q1+find4+find3+find4+first:sign:waround3	-11316.3	0.212	0.547	arie ti ri eri eru arie
+first · sign > wnext2	257	0	q2+below+bench2+first:sign:wnext2	-10231.2	0.332	0.708	den tera ci ctecr em uda
+first · sign > wprev2	239	0	q1+opposite+thread4+bench2+first:sign:wprev2	-10827.5	0.276	0.552	erumo cum es ho rum orum
+first · unit > after	239	0	q2+below+first:unit:after	-10554.4	0.279	0.574	xor pona ti tpot or ce
+first · unit > afterx	34	0	q1+opposite+find4+thread1+first:unit:afterx	-11259.5	0.193	0.528	di re ti s c
+first · unit > before	163	0	q1+opposite+thread4+bench2+first:unit:before	-10923.1	0.263	0.633	aminu tin min umin umc aminu
+first · unit > beforex	1	0	q1+opposite+prev2+below+first:unit:beforex	-12120.9	0.107	0.308	te u
+first · unit > item	91	0	q2+opposite+next2+find4+first:unit:item	-11474.4	0.190	0.609	p icia aru t
+first · unit > sign	287	1	q2+below+first:unit:sign	-8314.5	0.643	0.845	pen ecenorta dera ecora mor mdemor
+first · unit > unitafter	273	0	q1+find4+opposite+thread1+first:unit:unitafter	-10697.1	0.247	0.536	is mp ue on r c
+first · unit > unitbefore	93	0	q3+thread4+bench2+first:unit:unitbefore	-10958.1	0.255	0.531	erumo cum ho rum orum ori
+first · unit > waround3	213	0	q1+find4+find3+find4+first:unit:waround3	-10790.1	0.263	0.571	arie ti ri eri eru arie
+first · unit > wnext2	254	0	q2+below+first:unit:wnext2	-10123.3	0.332	0.702	run cuma si scusm un ora
+first · unit > wprev2	270	0	q2+below+opposite+bench2+first:unit:wprev2	-10560.2	0.276	0.657	ti fa ne di m s
+first · unitafter > after	203	0	q2+below+first:unitafter:after	-11335.1	0.182	0.474	setu r em seti
+first · unitafter > before	108	0	q1+thread4+first:unitafter:before	-10946.6	0.252	0.531	etuma cum en tum atum ati
+first · unitafter > item	85	0	q3+opposite+next2+find4+first:unitafter:item	-11474.4	0.190	0.606	p icia aru t
+first · unitafter > sign	250	1	q2+below+first:unitafter:sign	-9903.2	0.424	0.799	eceronia dena econa t er eniior
+first · unitafter > unit	268	0	q2+below+bench2+first:unitafter:unit	-10303.4	0.343	0.751	enepaci enti r ep int ind
+first · unitafter > unitbefore	36	0	q1+thread4+bench2+first:unitafter:unitbefore	-11088.3	0.239	0.571	ametu set met umet umc ametu
+first · unitafter > waround3	140	0	q1+find4+find3+find4+first:unitafter:waround3	-10811.6	0.257	0.552	enta rt nt ant ani enta
+first · unitafter > wnext2	217	0	q2+below+bench2+first:unitafter:wnext2	-11273.0	0.201	0.625	mina t is iba minu
+first · unitafter > wprev2	210	0	q1+find4+find3+find4+first:unitafter:wprev2	-10738.1	0.268	0.571	enta rt nt ant ani enta
+first · unitbefore > after	93	0	q2+below+bench2+first:unitbefore:after	-11376.3	0.185	0.389	usni am li ur c
+first · unitbefore > before	75	0	q2+opposite+thread4+first:unitbefore:before	-10970.1	0.252	0.533	atume rum al tum etum eti
+first · unitbefore > item	30	0	q2+thread4+bench2+first:unitbefore:item	-11682.9	0.155	0.437	be eru s
+first · unitbefore > sign	149	0	q2+find4+above+first:unitbefore:sign	-9970.6	0.405	0.743	eresumta eruma cum es eltius tus
+first · unitbefore > unit	146	0	q2+find4+above+bench2+first:unitbefore:unit	-10127.3	0.346	0.788	li ertus ts ertemi amuten
+first · unitbefore > unitafter	95	0	q2+find4+above+bench2+first:unitbefore:unitafter	-10986.7	0.228	0.603	te ra
+first · unitbefore > waround3	69	0	q4+find4+opposite+thread1+first:unitbefore:waround3	-11373.9	0.185	0.491	res te res l
+first · unitbefore > wnext2	102	0	q4+find4+thread1+bench2+first:unitbefore:wnext2	-11302.3	0.204	0.550	i ad c
+first · unitbefore > wprev2	115	0	q3+below+opposite+bench2+first:unitbefore:wprev2	-10738.2	0.271	0.649	eri ac suate o
+first · waround3 > after	154	0	q2+below+opposite+bench2+first:waround3:after	-11391.4	0.177	0.442	u s t en
+first · waround3 > before	117	0	q1+thread4+bench2+first:waround3:before	-10926.8	0.252	0.533	etuma cum en tum atum ati
+first · waround3 > item	81	0	q2+opposite+prev2+find4+first:waround3:item	-11474.4	0.190	0.609	p icia aru t
+first · waround3 > sign	243	0	q1+thread4+bench2+first:waround3:sign	-10849.5	0.281	0.665	ametu set ar met umet umer
+first · waround3 > unit	258	0	q1+find4+find3+find4+first:waround3:unit	-10611.3	0.292	0.622	onei re scci ne ine int
+first · waround3 > unitafter	185	0	q1+find4+find3+find4+first:waround3:unitafter	-10842.4	0.257	0.528	entu st nt unt uni entu
+first · waround3 > unitbefore	45	0	q3+thread4+first:waround3:unitbefore	-11123.6	0.231	0.512	ametu set met umet ump ametu
+first · waround3 > wnext2	173	0	q2+below+opposite+bench2+first:waround3:wnext2	-11414.6	0.177	0.474	e n r at
+first · waround3 > wprev2	201	1	q1+find4+find3+find4+first:waround3:wprev2	-10760.9	0.268	0.571	eria ti ri ari aru eria
+first · wnext2 > after	216	0	q1+find4+thread1+first:wnext2:after	-11241.8	0.204	0.485	te me min teetu mu r
+first · wnext2 > afterx	1	0	q1+opposite+next2+below+first:wnext2:afterx	-11825.2	0.137	0.378	si ni
+first · wnext2 > before	114	0	q2+opposite+thread4+bench2+first:wnext2:before	-10943.4	0.255	0.536	ametu set an met umet umd
+first · wnext2 > item	81	0	q3+opposite+thread4+bench2+first:wnext2:item	-11730.8	0.150	0.410	es pa ant i
+first · wnext2 > sign	268	2	q2+below+first:wnext2:sign	-9574.3	0.493	0.831	amadeteu ratu ametu st ab liu
+first · wnext2 > unit	271	0	q2+below+bench2+first:wnext2:unit	-10505.7	0.327	0.759	enemaui enti em sti int ind
+first · wnext2 > unitafter	195	0	q2+find4+opposite+thread1+first:wnext2:unitafter	-11098.6	0.220	0.542	esa is p issip esa l
+first · wnext2 > unitbefore	42	0	q1+opposite+thread4+bench2+first:wnext2:unitbefore	-11058.7	0.241	0.582	eruma tum rum arum ari eruma
+first · wnext2 > waround3	121	0	q4+opposite+next2+find4+first:wnext2:waround3	-11324.6	0.220	0.598	lam arie ti n am ulue
+first · wnext2 > wprev2	189	0	q1+thread4+bench2+first:wnext2:wprev2	-10931.5	0.252	0.533	etuma cum en tum atum ati
+first · wprev2 > after	184	0	q2+below+bench2+first:wprev2:after	-10924.1	0.231	0.474	tali er um si te n
+first · wprev2 > afterx	14	0	q1+opposite+thread4+bench2+first:wprev2:afterx	-11459.0	0.177	0.458	res te os ne res
+first · wprev2 > before	154	0	q1+thread4+bench2+first:wprev2:before	-10769.8	0.271	0.547	etuma cum en tum atum ati
+first · wprev2 > item	89	0	q1+opposite+next2+find4+first:wprev2:item	-11474.4	0.190	0.606	p icia aru t
+first · wprev2 > sign	276	1	q1+opposite+find4+above+first:wprev2:sign	-9850.8	0.418	0.719	atarumpe atume um ar amphur cur
+first · wprev2 > unit	299	0	q4+opposite+find4+above+first:wprev2:unit	-9866.6	0.375	0.794	on l cspi si umi semu
+first · wprev2 > unitafter	232	0	q2+find4+above+first:wprev2:unitafter	-10828.6	0.244	0.606	is ri
+first · wprev2 > unitbefore	74	0	q1+opposite+thread4+bench2+first:wprev2:unitbefore	-10910.0	0.260	0.625	ametu set met umet ump ametu
+first · wprev2 > waround3	190	0	q1+find4+find3+find4+first:wprev2:waround3	-10836.3	0.257	0.576	eria ti ri ari aru eria
+first · wprev2 > wnext2	221	0	q2+below+bench2+first:wprev2:wnext2	-10754.7	0.265	0.563	nsio nsup edo tu mp du
+turns · after / afterx	6	0	q1+opposite+opposite2+below+turns:after:afterx	-10641.3	0.139	0.370	t u s
+turns · after / beforex	24	0	q1+below+bench2+turns:after:beforex	-10171.1	0.204	0.477	qu it i urit c
+turns · after / unit	297	1	q2+below+turns:after:unit	-8944.0	0.373	0.670	lap arapico damo ario n ndan
+turns · after / unitafter	230	0	q3+find4+opposite+thread1+turns:after:unitafter	-10009.6	0.214	0.560	uis et f etth o r
+turns · after / unitbefore	119	0	q1+opposite+thread4+bench2+turns:after:unitbefore	-9782.7	0.274	0.603	ametu set ac met umet umo
+turns · after / waround3	217	0	q1+find4+find3+find4+turns:after:waround3	-10055.2	0.223	0.603	cit mu it nu ent inue
+turns · after / wnext2	234	0	q2+below+bench2+turns:after:wnext2	-9943.6	0.225	0.539	ione c or ode ions
+turns · after / wprev2	269	0	q2+below+bench2+turns:after:wprev2	-9691.8	0.257	0.539	u l am ran cor tcr
+turns · afterx / unit	58	0	q1+opposite+find4+thread1+turns:afterx:unit	-9992.0	0.220	0.587	er a se osi n d
+turns · afterx / unitafter	5	0	q3+opposite+next2+below+turns:afterx:unitafter	-10685.1	0.131	0.341	i q s t
+turns · afterx / unitbefore	17	0	q4+find4+thread1+bench2+turns:afterx:unitbefore	-10314.1	0.180	0.496	re s ne ni i
+turns · afterx / waround3	1	0	q2+thread4+bench2+turns:afterx:waround3	-10562.3	0.153	0.442	u
+turns · afterx / wnext2	23	0	q3+find4+thread1+turns:afterx:wnext2	-10468.8	0.166	0.536	um c o
+turns · afterx / wprev2	42	0	q1+opposite+thread4+bench2+turns:afterx:wprev2	-10142.0	0.204	0.491	ti ha bi abe m
+turns · before / after	213	0	q1+opposite+thread4+bench2+turns:before:after	-9776.0	0.274	0.603	ameti set ad met imet imd
+turns · before / afterx	20	0	q1+opposite+find4+thread1+turns:before:afterx	-10263.9	0.188	0.528	um a su se e
+turns · before / beforex	1	0	q4+opposite+next2+below+turns:before:beforex	-11138.2	0.094	0.247	t
+turns · before / unit	282	0	q4+find4+above+opposite+turns:before:unit	-9384.8	0.300	0.681	ratqu xxat nt ri met umet
+turns · before / unitafter	242	0	q1+opposite+thread4+bench2+turns:before:unitafter	-9805.2	0.268	0.536	ametu set al bu met umet
+turns · before / unitbefore	75	0	q1+opposite+thread4+bench2+turns:before:unitbefore	-9805.2	0.268	0.536	ametu set al bu met umet
+turns · before / waround3	207	0	q1+opposite+thread4+bench2+turns:before:waround3	-9805.2	0.268	0.536	ametu set al bu met umet
+turns · before / wnext2	210	0	q2+below+bench2+turns:before:wnext2	-9533.3	0.300	0.659	uesha ris en da ui aluec
+turns · before / wprev2	237	0	q3+below+opposite+turns:before:wprev2	-9629.5	0.287	0.659	ci am ruatu n
+turns · beforex / afterx	7	0	q1+thread4+bench2+turns:beforex:afterx	-10529.9	0.158	0.472	t us ho ore
+turns · beforex / unit	38	0	q3+opposite+find4+above+turns:beforex:unit	-10052.1	0.214	0.585	uum is um let sst rsp
+turns · beforex / unitafter	18	0	q1+below+bench2+turns:beforex:unitafter	-10557.3	0.155	0.407	um in i mdin e
+turns · beforex / wnext2	31	0	q1+opposite+find4+thread1+turns:beforex:wnext2	-10243.3	0.204	0.601	or et d
+turns · beforex / wprev2	3	0	q2+below+opposite+bench2+turns:beforex:wprev2	-10922.4	0.115	0.357	re
+turns · item / after	134	0	q2+opposite+opposite2+find4+turns:item:after	-10356.7	0.204	0.617	cet p et icia ant s
+turns · item / before	107	1	q2+opposite+thread4+bench2+turns:item:before	-9825.9	0.265	0.528	ametu set al met umet umc
+turns · item / sign	152	0	q2+find4+thread1+bench2+turns:item:sign	-9815.9	0.271	0.550	ametu set d ar met umet
+turns · item / unit	211	0	q2+find4+thread1+bench2+turns:item:unit	-9842.5	0.271	0.552	orine min c os rin erin
+turns · item / unitafter	169	0	q1+find4+find3+find4+turns:item:unitafter	-10019.8	0.228	0.504	ti ri aru eria m
+turns · item / unitbefore	40	0	q1+opposite+thread4+bench2+turns:item:unitbefore	-9922.9	0.255	0.579	ametu set met umet umo ametu
+turns · item / waround3	114	0	q1+find4+find3+find4+turns:item:waround3	-10019.8	0.228	0.528	ti ri aru eria m
+turns · item / wnext2	133	0	q2+opposite+opposite2+find4+turns:item:wnext2	-10347.7	0.204	0.625	net l et unui ist a
+turns · item / wprev2	168	0	q1+opposite+thread4+bench2+turns:item:wprev2	-9805.2	0.268	0.536	ametu set al bu met umet
+turns · sign / after	265	1	q2+below+turns:sign:after	-8770.8	0.400	0.716	des eresica sena eria t tset
+turns · sign / afterx	54	0	q1+opposite+find4+thread1+turns:sign:afterx	-9921.2	0.233	0.566	en t re ori i um
+turns · sign / before	255	2	q2+below+bench2+turns:sign:before	-9266.9	0.354	0.630	res tempa tepten cum es fi
+turns · sign / beforex	36	0	q4+opposite+opposite2+below+turns:sign:beforex	-9952.1	0.252	0.523	aline min ri rin erin eris
+turns · sign / unit	303	2	q2+below+bench2+turns:sign:unit	-8282.1	0.515	0.810	len erensta desa ci en ilia
+turns · sign / unitafter	284	0	q2+below+turns:sign:unitafter	-9078.4	0.346	0.692	den erenisa eria m mcem en
+turns · sign / unitbefore	133	0	q2+find4+above+turns:sign:unitbefore	-9488.0	0.314	0.662	con at anist it ert iare
+turns · sign / waround3	261	0	q2+find4+thread1+turns:sign:waround3	-9730.3	0.281	0.547	arise tis c an ris eris
+turns · sign / wnext2	295	1	q2+below+turns:sign:wnext2	-8283.5	0.477	0.794	cen erenuta desa erua ms mdems
+turns · sign / wprev2	297	1	q1+opposite+find4+above+turns:sign:wprev2	-8962.6	0.389	0.721	ialam arume um at amict it
+turns · unit / unitafter	297	0	q2+below+turns:unit:unitafter	-9158.8	0.335	0.657	lam aramico ario n ndan am
+turns · unit / unitbefore	153	1	q4+find4+above+opposite+turns:unit:unitbefore	-9359.6	0.289	0.662	rumfa rhum ea t ri api
+turns · unit / waround3	279	0	q2+find4+above+bench2+turns:unit:waround3	-9543.7	0.281	0.745	ti esum sueri q
+turns · unit / wnext2	304	0	q2+below+bench2+turns:unit:wnext2	-8715.1	0.402	0.753	ral atalice dame ni al ore
+turns · unit / wprev2	305	0	q1+find4+opposite+thread1+turns:unit:wprev2	-9023.2	0.343	0.689	rant in re os an as
+turns · unitafter / waround3	230	0	q1+find4+find3+find4+turns:unitafter:waround3	-9814.6	0.257	0.544	eria ti ri ari aru eria
+turns · unitafter / wnext2	249	0	q3+find4+opposite+thread1+turns:unitafter:wnext2	-9739.9	0.249	0.590	amd ne q neex c o
+turns · unitafter / wprev2	268	0	q1+find4+find3+find4+turns:unitafter:wprev2	-9738.6	0.268	0.587	arie ti ri eri eru arie
+turns · unitbefore / unitafter	125	0	q1+find4+opposite+thread1+turns:unitbefore:unitafter	-9872.4	0.225	0.501	ti on si sc sh m
+turns · unitbefore / waround3	100	0	q1+opposite+thread4+bench2+turns:unitbefore:waround3	-9922.9	0.255	0.590	ametu set met umet umo ametu
+turns · unitbefore / wnext2	123	2	q2+opposite+thread4+bench2+turns:unitbefore:wnext2	-9739.5	0.276	0.609	aeti set am li cet icet
+turns · unitbefore / wprev2	126	0	q2+below+bench2+turns:unitbefore:wprev2	-9666.2	0.279	0.630	on pa ti s
+turns · wnext2 / waround3	239	0	q4+find4+opposite+thread1+turns:wnext2:waround3	-9954.6	0.220	0.587	uta s c usa r
+turns · wnext2 / wprev2	273	0	q2+below+opposite+bench2+turns:wnext2:wprev2	-9397.6	0.308	0.673	tenfa on es entis ti amted
+turns · wprev2 / waround3	232	0	q1+find4+find3+find4+turns:wprev2:waround3	-9743.5	0.268	0.598	eria ti ri ari aru eria

@@ -10,7 +10,7 @@ nula = "Praktický test žádná (je to kontrola); rezerva: kusy rozdané mezi p
 kontrola = "Kontrolní čísla: first:before:sign 0,968 a first:unit:sign 0,981 slov f58r jako cut_families.py (README pevných řezů). Kulatá cesta (plant dopředu, VM2 pozpátku pod pravým nastavením) přečte každé slovo u 5 tvarů obou druhů (tests/bruteforcers/test_short_programs_statecuts.py)."
 skript = "scripts/bruteforcers/short_programs/statecut_practical.py"
 commit = "4267f3ec"
-verdikt = "platí (kontrola prošla); vlna připravená, nezařazená"
+verdikt = "platí (kontrola prošla); vlna 3 doběhla, na f58r nic čitelného (slabé, I274, 2026-11-04_short_programs_w3cut/)"
 vysledek = "Praktický test: text s řezem řízeným stavem čitelně na 1. místě obrazovky mezi všemi 44 538 programy 198 rodin ve 12 z 12 plantů (first:before:unit, turns:after:wprev2, first:before:sign; příznivý i platný los), pravý program v pokrytí vždy 1. Rezerva pravdy na vlastních plantech 0 (bez sign) a −22,8 bitu se sign (falešný klíč čte 0,961). Bez sign žádná ze 165 rodin nenapíše oil vůbec (se sign 21 z 33); oil spolu s okain jedním nastavením píše 13 rodin, všechny se sign. Vlna: 634 úloh, ~582 jádro-hodin."
 fakta = ["I270"]
 soubory = ["list_run.txt", "coverage_run.txt", "practical_run.txt", "practical_rows.jsonl", "reserve_run.txt", "cost_run.txt", "job_first_before-sign_0000_run.txt", "job_turns_after-wprev2_0000_run.txt", "floor_probe_run.txt"]
@@ -83,6 +83,8 @@ Stav volnost čtení nezvětšuje, zužuje ji: pravý stavový program má rezer
 Rodina stojí 0 až 7,7 jádro-hodin (rodiny s `beforex` / `afterx` mají ~60 programů a skoro všechny shodí filtr).
 
 **Úlohy.** Vstupní bod `short_programs_statecut.py` s vlastní registrací (vlny 1 a 2 beze změny), prefix fronty `short_programs_statecut:` (potřebuje deploy), job soubory `data/short_programs_w3cutfirst_jobs.txt` (428 řádků) a `data/short_programs_w3cutturns_jobs.txt` (206), jméno `short_programs_w3cut<first|turns>_<A>-<B>_NNNN`, úloha bere prokládaně každý N-tý program rodiny (`--part k --parts N`), cíl hodina jádra. Změřené dvě úlohy, jedno vlákno, x86, souběžně s dalším během: `first:before:sign` díl 0/5 65 programů 4 579 s (1,27 h; odhad 1,06 h), 135 MB; `turns:after:wprev2` díl 0/6 55 programů 3 374 s (0,94 h; odhad 1,05 h), 129 MB. Floor `short_programs_statecut_floor.py 'checkpoints/short_programs_w3cut*.json' --dropped-names --families` přečetl obě úlohy (`floor_probe_run.txt`: 94 narovnaných, 8 pod 50 písmen, 18 shozených, hodnota čtení sedí se záznamem, u každého kusu řez A / B); verdikt bez `--gate` neříká.
+
+**Vlna 3 doběhla** (4. 11. ~20:00, 634 úloh): na f58r nic čitelného, slabé; 21 kandidátů podle čísel i nejlepší ze 165 rodin čtou latinsky nesmysl. Výsledek v podsložce [`2026-11-04_short_programs_w3cut/`](2026-11-04_short_programs_w3cut/README.md), FAKTA I274.
 
 **Meze.** Bez chyb písaře. Planty jen nad jedním základem (`q1+find4+thread1`, prstenec 1) a třemi dvojicemi pravidel; na krátkých položkách prstence 4 stav nic nerozlišuje. Kaskáda testu čte plně jen 2 programy; skutečná vlna čte plně každý, který projde filtrem. Pokrytí `turns` je horní mez. Cena má 16 plných čtení přes 198 rodin. Stav jen ve slově a po písmeni; nezkoušené: první kus řádku, střídání po slově a po řádku, řez podle posledního kusu, pravidlo podle kvadrantu cesty, `any`, kombinace s cestou po kvadrantech nebo krokem e/i.
 
