@@ -5,6 +5,7 @@ import pytest
 
 from box import sources
 from box.battery import models
+from box.control import streams
 from box.wheel import angle_rings
 from box.wheel import geometry_vm as geo
 from bruteforcers.short_programs import plant as pl
@@ -14,6 +15,7 @@ from bruteforcers.short_programs import reading as rd
 from bruteforcers.short_programs import scoring as sc
 from bruteforcers.short_programs import straighten as sg
 from bruteforcers.short_programs import unit_test as ut
+from bruteforcers.short_programs import short_programs as lamac
 
 GATE_PROGRAM = st.Program("q1", ("next2", "thread4"), "item")
 
@@ -261,6 +263,59 @@ def test_the_blind_straightener_is_stable_over_seeds_and_starts(ctx, plain, seed
     for start in (1, 2):
         got = sg.straighten(plant.universe, book, plant.page, start)
         assert pl.up_to_duplicates(got.solution.mapping, got.read, made, book)["up_to_duplicates"] >= ut.STABLE
+
+
+REREAD_PROGRAM = "para+opposite+find1+thread4+item"
+
+
+def test_the_floor_reads_under_the_settings_the_job_chose_not_under_new_ones(ctx):
+    """
+    The floors read a record again under its key and its settings: the objective under the final key may prefer other
+    tables (wave 1 and 2 floors stopped on -6917.27 against the job's -6596.43 and -8394.86 against -8265.64).
+    """
+    latin = models.latin()
+    program = lamac.program_named(REREAD_PROGRAM)
+    book = ctx.book(program)
+    reader = ctx.reader(program)
+    tables = sg.Tables.of(ctx.universe, book, ctx.page, reader)
+    key = np.random.default_rng(3).permutation(23)[:17]
+    objective = pc.Objective(latin)
+    chosen = tables.choose(objective.exact if tables.trigrams else objective.pairs, key)
+    ours = tables.read(key, chosen, latin, "language").value
+    other = next(
+        [s] + chosen[1:]
+        for s in tables.candidates[0]
+        if abs(tables.read(key, [s] + chosen[1:], latin, "language").value - ours) > 1
+    )
+
+    got = sg.read_under(ctx.universe, book, ctx.page, key, other, latin, "language", reader)
+    assert got.settings == other
+    assert got.value == pytest.approx(tables.read(key, other, latin, "language").value)
+    assert abs(got.value - ours) > 1
+    with pytest.raises(ValueError, match="read nothing"):
+        sg.read_under(ctx.universe, book, ctx.page, key, [-1] + chosen[1:], latin, "language", reader)
+
+
+@pytest.mark.integration
+@pytest.mark.timeout(300)
+def test_a_record_of_f58r_is_read_back_to_its_value():
+    """The job's straightener on f58r (its seed), read back as the floor does: its V, not the settings chosen anew."""
+    ctx = sc.Context.of(rd.manuscript_sections(), lines=rd.manuscript_lines())
+    latin = models.latin()
+    program = lamac.program_named(REREAD_PROGRAM)
+    book = ctx.book(program)
+    reader = ctx.reader(program)
+    got = sg.straighten(
+        ctx.universe, book, ctx.page, streams.seed_of(sc.SEED, "straighten", program.name), reader=reader
+    )
+    tables = sg.Tables.of(ctx.universe, book, ctx.page, reader)
+    objective = pc.Objective(latin)
+    anew = tables.choose(objective.exact if tables.trigrams else objective.pairs, got.solution.mapping)
+    assert anew != got.settings, "this program no longer shows the case; pick another"
+
+    back = sg.read_under(ctx.universe, book, ctx.page, got.solution.mapping, got.settings, latin, "language", reader)
+    assert back.value == pytest.approx(got.value)
+    assert abs(tables.read(got.solution.mapping, anew, latin, "language").value - got.value) > 1
 
 
 def test_the_cheap_stage_throws_nonsense_and_keeps_the_plant(ctx, plain):

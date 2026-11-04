@@ -14,7 +14,7 @@ Register  short_programs_ei.control_box(): a checkpoint of wave 1 (or of any oth
 Control   practical.py --wave 2 (README data/results/2026-11-03_ei_wave2/); --gate says it passed.
 
 Run from data/:
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/short_programs_ei_floor.py 'checkpoints/short_programs_w2*.json' --dropped-names --gate > results/<date>_short_programs_wave2/floor_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/short_programs_ei_floor.py 'checkpoints/short_programs_w2*.json' --dropped-names --gate --families > results/<date>_short_programs_w2/floor_w2_run.txt
 """
 
 from __future__ import annotations
@@ -70,7 +70,8 @@ def main() -> None:
     print("\nby gain_words:")
     floor.print_table(across, names)
     best += [r for r in across if r not in best]
-    print_readings(best, args.read)
+    shown = floor.to_read(best, table.rows, args.read, args.families)
+    print_readings(shown, len(shown))
     print(floor.verdict(table.rows, args.gate))
 
 
@@ -144,8 +145,8 @@ def describe(program: st.Program | ei.ParaProgram) -> str:
 
 def print_readings(best: list[floor.Row], count: int) -> None:
     """
-    The read-out on the wave's context, the path's value checked against the record. A setting of the varied half is
-    the copy's setting with its paragraph written varied.
+    The read-out on the wave's context under the job's substitution and settings, the path's value checked against the
+    record. A setting of the varied half is the copy's setting with its paragraph written varied.
     """
     ctx = wave.context()
     latin = models.latin()
@@ -155,7 +156,7 @@ def print_readings(best: list[floor.Row], count: int) -> None:
         program = ei.program_named(r.program)
         book = ctx.book(program)
         mapping = np.array(r.mapping)
-        got = sg.read_under(ctx.universe, book, ctx.page, mapping, latin, ctx.ties, ctx.reader(program))
+        got = sg.read_under(ctx.universe, book, ctx.page, mapping, r.settings, latin, ctx.ties, ctx.reader(program))
         if abs(got.value - r.value) > floor.VALUE_TOLERANCE:
             raise ValueError(f"{r.program}: the value read here {got.value:.2f} is not the job's {r.value:.2f}")
 

@@ -168,7 +168,8 @@ def main() -> None:
     print("\nby gain_words:")
     print_table(across, names)
     best += [r for r in across if r not in best]
-    print_readings(best, args.read)
+    shown = to_read(best, table.rows, args.read, args.families)
+    print_readings(shown, len(shown))
     print(verdict(table.rows, args.gate))
 
 
@@ -182,7 +183,21 @@ def parse_args() -> argparse.Namespace:
     p.add_argument(
         "--dropped-names", action="store_true", help="every program the cheap stage dropped by name, not only the counts"
     )
+    p.add_argument(
+        "--families", action="store_true", help="also read out the best program by V of every family after the top"
+    )
     return p.parse_args()
+
+
+def to_read(best: list[Row], rows: list[Row], count: int, families: bool) -> list[Row]:
+    """The first `count` of the top, then (families) the best by V of every family not among them, any's included."""
+    shown = best[:count]
+    if families:
+        for family in sorted({r.family for r in rows}):
+            top = max((r for r in rows if r.family == family), key=lambda r: r.value)
+            if top not in shown:
+                shown.append(top)
+    return shown
 
 
 def read_checkpoints(patterns: list[str], registration: str) -> tuple[Table, list[str]]:
@@ -281,8 +296,9 @@ def print_table(best: list[Row], names: list[str]) -> None:
 
 def print_readings(best: list[Row], count: int) -> None:
     """
-    The read-out: the same reading the job found, the path's value checked against the record. A program with a fixed
-    cut is read on the wheel with the cuts' tables, as its job did (short_programs.has_fixed_cuts).
+    The read-out: the same reading the job found, under its substitution and the settings it chose, the path's value
+    checked against the record. A program with a fixed cut is read on the wheel with the cuts' tables, as its job did
+    (short_programs.has_fixed_cuts).
     """
     sections = rd.manuscript_sections()
     worlds: dict[bool, tuple] = {}
@@ -299,7 +315,7 @@ def print_readings(best: list[Row], count: int) -> None:
         wheel, composer, universe, page = worlds[fixed_cuts]
         book = composer.codebook(program)
         mapping = np.array(r.mapping)
-        got = sg.read_under(universe, book, page, mapping, latin, "language", rd.reader_of(program))
+        got = sg.read_under(universe, book, page, mapping, r.settings, latin, "language", rd.reader_of(program))
         if abs(got.value - r.value) > VALUE_TOLERANCE:
             raise ValueError(f"{r.program}: the value read here {got.value:.2f} is not the job's {r.value:.2f}")
         print(f"\n#{rank + 1} {r.program}: {program.describe()}")

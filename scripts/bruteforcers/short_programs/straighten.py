@@ -186,15 +186,23 @@ def read_under(
     book: np.ndarray,
     page: rd.Page,
     mapping: np.ndarray,
+    settings: list[int],
     latin: models.Latin,
     ties: str,
     reader: rd.Reader | None = None,
 ) -> rd.Read:
-    """The page under a substitution: the settings chosen by the objective, then the reading."""
-    tables = Tables.of(universe, book, page, reader)
-    objective = pc.Objective(latin)
-    score = objective.exact if tables.trigrams else objective.pairs
-    return tables.read(mapping, tables.choose(score, mapping), latin, ties)
+    """
+    The page read again under a substitution and the settings the search chose (Straightened.settings, a record's
+    text.settings). The settings are not chosen again under the final key: the search chose them under an earlier one
+    (and, for walks and cuts, on streams read again), and the objective under the final key may prefer other tables
+    with fewer bits on the path (wave 1, any+next2+below+opposite+wprev2: -6917.27 chosen again, -6596.43 the job's).
+
+    Raises:
+        ValueError: A paragraph whose setting read nothing (-1): which table the search chose there is not known.
+    """
+    if any(s < 0 for s in settings):
+        raise ValueError(f"settings {settings}: a paragraph read nothing, its table is not known")
+    return Tables.of(universe, book, page, reader).read(mapping, list(settings), latin, ties)
 
 
 def model_of(mapping: np.ndarray, latin: models.Latin) -> rd.FlatModel:
