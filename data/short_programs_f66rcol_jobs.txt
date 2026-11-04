@@ -1,0 +1,221 @@
+short_programs_f66rcol: run --inputs quarter --part 0 --parts 6 --job short_programs_f66rcol_w1_0000
+short_programs_f66rcol: run --inputs quarter --part 1 --parts 6 --job short_programs_f66rcol_w1_0001
+short_programs_f66rcol: run --inputs quarter --part 2 --parts 6 --job short_programs_f66rcol_w1_0002
+short_programs_f66rcol: run --inputs quarter --part 3 --parts 6 --job short_programs_f66rcol_w1_0003
+short_programs_f66rcol: run --inputs quarter --part 4 --parts 6 --job short_programs_f66rcol_w1_0004
+short_programs_f66rcol: run --inputs quarter --part 5 --parts 6 --job short_programs_f66rcol_w1_0005
+short_programs_f66rcol: run --inputs any --part 0 --parts 2 --job short_programs_f66rcol_w1any_0000
+short_programs_f66rcol: run --inputs any --part 1 --parts 2 --job short_programs_f66rcol_w1any_0001
+short_programs_f66rcol: run --inputs walk --walks para --part 0 --parts 5 --job short_programs_f66rcol_w1para_0000
+short_programs_f66rcol: run --inputs walk --walks para --part 1 --parts 5 --job short_programs_f66rcol_w1para_0001
+short_programs_f66rcol: run --inputs walk --walks para --part 2 --parts 5 --job short_programs_f66rcol_w1para_0002
+short_programs_f66rcol: run --inputs walk --walks para --part 3 --parts 5 --job short_programs_f66rcol_w1para_0003
+short_programs_f66rcol: run --inputs walk --walks para --part 4 --parts 5 --job short_programs_f66rcol_w1para_0004
+short_programs_f66rcol: run --inputs walk --walks step --part 0 --parts 46 --job short_programs_f66rcol_w1step_0000
+short_programs_f66rcol: run --inputs walk --walks step --part 1 --parts 46 --job short_programs_f66rcol_w1step_0001
+short_programs_f66rcol: run --inputs walk --walks step --part 2 --parts 46 --job short_programs_f66rcol_w1step_0002
+short_programs_f66rcol: run --inputs walk --walks step --part 3 --parts 46 --job short_programs_f66rcol_w1step_0003
+short_programs_f66rcol: run --inputs walk --walks step --part 4 --parts 46 --job short_programs_f66rcol_w1step_0004
+short_programs_f66rcol: run --inputs walk --walks step --part 5 --parts 46 --job short_programs_f66rcol_w1step_0005
+short_programs_f66rcol: run --inputs walk --walks step --part 6 --parts 46 --job short_programs_f66rcol_w1step_0006
+short_programs_f66rcol: run --inputs walk --walks step --part 7 --parts 46 --job short_programs_f66rcol_w1step_0007
+short_programs_f66rcol: run --inputs walk --walks step --part 8 --parts 46 --job short_programs_f66rcol_w1step_0008
+short_programs_f66rcol: run --inputs walk --walks step --part 9 --parts 46 --job short_programs_f66rcol_w1step_0009
+short_programs_f66rcol: run --inputs walk --walks step --part 10 --parts 46 --job short_programs_f66rcol_w1step_0010
+short_programs_f66rcol: run --inputs walk --walks step --part 11 --parts 46 --job short_programs_f66rcol_w1step_0011
+short_programs_f66rcol: run --inputs walk --walks step --part 12 --parts 46 --job short_programs_f66rcol_w1step_0012
+short_programs_f66rcol: run --inputs walk --walks step --part 13 --parts 46 --job short_programs_f66rcol_w1step_0013
+short_programs_f66rcol: run --inputs walk --walks step --part 14 --parts 46 --job short_programs_f66rcol_w1step_0014
+short_programs_f66rcol: run --inputs walk --walks step --part 15 --parts 46 --job short_programs_f66rcol_w1step_0015
+short_programs_f66rcol: run --inputs walk --walks step --part 16 --parts 46 --job short_programs_f66rcol_w1step_0016
+short_programs_f66rcol: run --inputs walk --walks step --part 17 --parts 46 --job short_programs_f66rcol_w1step_0017
+short_programs_f66rcol: run --inputs walk --walks step --part 18 --parts 46 --job short_programs_f66rcol_w1step_0018
+short_programs_f66rcol: run --inputs walk --walks step --part 19 --parts 46 --job short_programs_f66rcol_w1step_0019
+short_programs_f66rcol: run --inputs walk --walks step --part 20 --parts 46 --job short_programs_f66rcol_w1step_0020
+short_programs_f66rcol: run --inputs walk --walks step --part 21 --parts 46 --job short_programs_f66rcol_w1step_0021
+short_programs_f66rcol: run --inputs walk --walks step --part 22 --parts 46 --job short_programs_f66rcol_w1step_0022
+short_programs_f66rcol: run --inputs walk --walks step --part 23 --parts 46 --job short_programs_f66rcol_w1step_0023
+short_programs_f66rcol: run --inputs walk --walks step --part 24 --parts 46 --job short_programs_f66rcol_w1step_0024
+short_programs_f66rcol: run --inputs walk --walks step --part 25 --parts 46 --job short_programs_f66rcol_w1step_0025
+short_programs_f66rcol: run --inputs walk --walks step --part 26 --parts 46 --job short_programs_f66rcol_w1step_0026
+short_programs_f66rcol: run --inputs walk --walks step --part 27 --parts 46 --job short_programs_f66rcol_w1step_0027
+short_programs_f66rcol: run --inputs walk --walks step --part 28 --parts 46 --job short_programs_f66rcol_w1step_0028
+short_programs_f66rcol: run --inputs walk --walks step --part 29 --parts 46 --job short_programs_f66rcol_w1step_0029
+short_programs_f66rcol: run --inputs walk --walks step --part 30 --parts 46 --job short_programs_f66rcol_w1step_0030
+short_programs_f66rcol: run --inputs walk --walks step --part 31 --parts 46 --job short_programs_f66rcol_w1step_0031
+short_programs_f66rcol: run --inputs walk --walks step --part 32 --parts 46 --job short_programs_f66rcol_w1step_0032
+short_programs_f66rcol: run --inputs walk --walks step --part 33 --parts 46 --job short_programs_f66rcol_w1step_0033
+short_programs_f66rcol: run --inputs walk --walks step --part 34 --parts 46 --job short_programs_f66rcol_w1step_0034
+short_programs_f66rcol: run --inputs walk --walks step --part 35 --parts 46 --job short_programs_f66rcol_w1step_0035
+short_programs_f66rcol: run --inputs walk --walks step --part 36 --parts 46 --job short_programs_f66rcol_w1step_0036
+short_programs_f66rcol: run --inputs walk --walks step --part 37 --parts 46 --job short_programs_f66rcol_w1step_0037
+short_programs_f66rcol: run --inputs walk --walks step --part 38 --parts 46 --job short_programs_f66rcol_w1step_0038
+short_programs_f66rcol: run --inputs walk --walks step --part 39 --parts 46 --job short_programs_f66rcol_w1step_0039
+short_programs_f66rcol: run --inputs walk --walks step --part 40 --parts 46 --job short_programs_f66rcol_w1step_0040
+short_programs_f66rcol: run --inputs walk --walks step --part 41 --parts 46 --job short_programs_f66rcol_w1step_0041
+short_programs_f66rcol: run --inputs walk --walks step --part 42 --parts 46 --job short_programs_f66rcol_w1step_0042
+short_programs_f66rcol: run --inputs walk --walks step --part 43 --parts 46 --job short_programs_f66rcol_w1step_0043
+short_programs_f66rcol: run --inputs walk --walks step --part 44 --parts 46 --job short_programs_f66rcol_w1step_0044
+short_programs_f66rcol: run --inputs walk --walks step --part 45 --parts 46 --job short_programs_f66rcol_w1step_0045
+short_programs_f66rcol: run --inputs walk --walks driven --part 0 --parts 31 --job short_programs_f66rcol_w1drive_0000
+short_programs_f66rcol: run --inputs walk --walks driven --part 1 --parts 31 --job short_programs_f66rcol_w1drive_0001
+short_programs_f66rcol: run --inputs walk --walks driven --part 2 --parts 31 --job short_programs_f66rcol_w1drive_0002
+short_programs_f66rcol: run --inputs walk --walks driven --part 3 --parts 31 --job short_programs_f66rcol_w1drive_0003
+short_programs_f66rcol: run --inputs walk --walks driven --part 4 --parts 31 --job short_programs_f66rcol_w1drive_0004
+short_programs_f66rcol: run --inputs walk --walks driven --part 5 --parts 31 --job short_programs_f66rcol_w1drive_0005
+short_programs_f66rcol: run --inputs walk --walks driven --part 6 --parts 31 --job short_programs_f66rcol_w1drive_0006
+short_programs_f66rcol: run --inputs walk --walks driven --part 7 --parts 31 --job short_programs_f66rcol_w1drive_0007
+short_programs_f66rcol: run --inputs walk --walks driven --part 8 --parts 31 --job short_programs_f66rcol_w1drive_0008
+short_programs_f66rcol: run --inputs walk --walks driven --part 9 --parts 31 --job short_programs_f66rcol_w1drive_0009
+short_programs_f66rcol: run --inputs walk --walks driven --part 10 --parts 31 --job short_programs_f66rcol_w1drive_0010
+short_programs_f66rcol: run --inputs walk --walks driven --part 11 --parts 31 --job short_programs_f66rcol_w1drive_0011
+short_programs_f66rcol: run --inputs walk --walks driven --part 12 --parts 31 --job short_programs_f66rcol_w1drive_0012
+short_programs_f66rcol: run --inputs walk --walks driven --part 13 --parts 31 --job short_programs_f66rcol_w1drive_0013
+short_programs_f66rcol: run --inputs walk --walks driven --part 14 --parts 31 --job short_programs_f66rcol_w1drive_0014
+short_programs_f66rcol: run --inputs walk --walks driven --part 15 --parts 31 --job short_programs_f66rcol_w1drive_0015
+short_programs_f66rcol: run --inputs walk --walks driven --part 16 --parts 31 --job short_programs_f66rcol_w1drive_0016
+short_programs_f66rcol: run --inputs walk --walks driven --part 17 --parts 31 --job short_programs_f66rcol_w1drive_0017
+short_programs_f66rcol: run --inputs walk --walks driven --part 18 --parts 31 --job short_programs_f66rcol_w1drive_0018
+short_programs_f66rcol: run --inputs walk --walks driven --part 19 --parts 31 --job short_programs_f66rcol_w1drive_0019
+short_programs_f66rcol: run --inputs walk --walks driven --part 20 --parts 31 --job short_programs_f66rcol_w1drive_0020
+short_programs_f66rcol: run --inputs walk --walks driven --part 21 --parts 31 --job short_programs_f66rcol_w1drive_0021
+short_programs_f66rcol: run --inputs walk --walks driven --part 22 --parts 31 --job short_programs_f66rcol_w1drive_0022
+short_programs_f66rcol: run --inputs walk --walks driven --part 23 --parts 31 --job short_programs_f66rcol_w1drive_0023
+short_programs_f66rcol: run --inputs walk --walks driven --part 24 --parts 31 --job short_programs_f66rcol_w1drive_0024
+short_programs_f66rcol: run --inputs walk --walks driven --part 25 --parts 31 --job short_programs_f66rcol_w1drive_0025
+short_programs_f66rcol: run --inputs walk --walks driven --part 26 --parts 31 --job short_programs_f66rcol_w1drive_0026
+short_programs_f66rcol: run --inputs walk --walks driven --part 27 --parts 31 --job short_programs_f66rcol_w1drive_0027
+short_programs_f66rcol: run --inputs walk --walks driven --part 28 --parts 31 --job short_programs_f66rcol_w1drive_0028
+short_programs_f66rcol: run --inputs walk --walks driven --part 29 --parts 31 --job short_programs_f66rcol_w1drive_0029
+short_programs_f66rcol: run --inputs walk --walks driven --part 30 --parts 31 --job short_programs_f66rcol_w1drive_0030
+short_programs_f66rcol: run --inputs quarter --rule before --part 0 --parts 8 --job short_programs_f66rcol_w1cut_before_0000
+short_programs_f66rcol: run --inputs quarter --rule before --part 1 --parts 8 --job short_programs_f66rcol_w1cut_before_0001
+short_programs_f66rcol: run --inputs quarter --rule before --part 2 --parts 8 --job short_programs_f66rcol_w1cut_before_0002
+short_programs_f66rcol: run --inputs quarter --rule before --part 3 --parts 8 --job short_programs_f66rcol_w1cut_before_0003
+short_programs_f66rcol: run --inputs quarter --rule before --part 4 --parts 8 --job short_programs_f66rcol_w1cut_before_0004
+short_programs_f66rcol: run --inputs quarter --rule before --part 5 --parts 8 --job short_programs_f66rcol_w1cut_before_0005
+short_programs_f66rcol: run --inputs quarter --rule before --part 6 --parts 8 --job short_programs_f66rcol_w1cut_before_0006
+short_programs_f66rcol: run --inputs quarter --rule before --part 7 --parts 8 --job short_programs_f66rcol_w1cut_before_0007
+short_programs_f66rcol: run --inputs quarter --rule after --part 0 --parts 7 --job short_programs_f66rcol_w1cut_after_0000
+short_programs_f66rcol: run --inputs quarter --rule after --part 1 --parts 7 --job short_programs_f66rcol_w1cut_after_0001
+short_programs_f66rcol: run --inputs quarter --rule after --part 2 --parts 7 --job short_programs_f66rcol_w1cut_after_0002
+short_programs_f66rcol: run --inputs quarter --rule after --part 3 --parts 7 --job short_programs_f66rcol_w1cut_after_0003
+short_programs_f66rcol: run --inputs quarter --rule after --part 4 --parts 7 --job short_programs_f66rcol_w1cut_after_0004
+short_programs_f66rcol: run --inputs quarter --rule after --part 5 --parts 7 --job short_programs_f66rcol_w1cut_after_0005
+short_programs_f66rcol: run --inputs quarter --rule after --part 6 --parts 7 --job short_programs_f66rcol_w1cut_after_0006
+short_programs_f66rcol: run --inputs quarter --rule beforex --part 0 --parts 1 --job short_programs_f66rcol_w1cut_beforex_0000
+short_programs_f66rcol: run --inputs quarter --rule afterx --part 0 --parts 1 --job short_programs_f66rcol_w1cut_afterx_0000
+short_programs_f66rcol: run --inputs quarter --rule unit --part 0 --parts 11 --job short_programs_f66rcol_w1cut_unit_0000
+short_programs_f66rcol: run --inputs quarter --rule unit --part 1 --parts 11 --job short_programs_f66rcol_w1cut_unit_0001
+short_programs_f66rcol: run --inputs quarter --rule unit --part 2 --parts 11 --job short_programs_f66rcol_w1cut_unit_0002
+short_programs_f66rcol: run --inputs quarter --rule unit --part 3 --parts 11 --job short_programs_f66rcol_w1cut_unit_0003
+short_programs_f66rcol: run --inputs quarter --rule unit --part 4 --parts 11 --job short_programs_f66rcol_w1cut_unit_0004
+short_programs_f66rcol: run --inputs quarter --rule unit --part 5 --parts 11 --job short_programs_f66rcol_w1cut_unit_0005
+short_programs_f66rcol: run --inputs quarter --rule unit --part 6 --parts 11 --job short_programs_f66rcol_w1cut_unit_0006
+short_programs_f66rcol: run --inputs quarter --rule unit --part 7 --parts 11 --job short_programs_f66rcol_w1cut_unit_0007
+short_programs_f66rcol: run --inputs quarter --rule unit --part 8 --parts 11 --job short_programs_f66rcol_w1cut_unit_0008
+short_programs_f66rcol: run --inputs quarter --rule unit --part 9 --parts 11 --job short_programs_f66rcol_w1cut_unit_0009
+short_programs_f66rcol: run --inputs quarter --rule unit --part 10 --parts 11 --job short_programs_f66rcol_w1cut_unit_0010
+short_programs_f66rcol: run --inputs quarter --rule unitbefore --part 0 --parts 2 --job short_programs_f66rcol_w1cut_unitbefore_0000
+short_programs_f66rcol: run --inputs quarter --rule unitbefore --part 1 --parts 2 --job short_programs_f66rcol_w1cut_unitbefore_0001
+short_programs_f66rcol: run --inputs quarter --rule unitafter --part 0 --parts 10 --job short_programs_f66rcol_w1cut_unitafter_0000
+short_programs_f66rcol: run --inputs quarter --rule unitafter --part 1 --parts 10 --job short_programs_f66rcol_w1cut_unitafter_0001
+short_programs_f66rcol: run --inputs quarter --rule unitafter --part 2 --parts 10 --job short_programs_f66rcol_w1cut_unitafter_0002
+short_programs_f66rcol: run --inputs quarter --rule unitafter --part 3 --parts 10 --job short_programs_f66rcol_w1cut_unitafter_0003
+short_programs_f66rcol: run --inputs quarter --rule unitafter --part 4 --parts 10 --job short_programs_f66rcol_w1cut_unitafter_0004
+short_programs_f66rcol: run --inputs quarter --rule unitafter --part 5 --parts 10 --job short_programs_f66rcol_w1cut_unitafter_0005
+short_programs_f66rcol: run --inputs quarter --rule unitafter --part 6 --parts 10 --job short_programs_f66rcol_w1cut_unitafter_0006
+short_programs_f66rcol: run --inputs quarter --rule unitafter --part 7 --parts 10 --job short_programs_f66rcol_w1cut_unitafter_0007
+short_programs_f66rcol: run --inputs quarter --rule unitafter --part 8 --parts 10 --job short_programs_f66rcol_w1cut_unitafter_0008
+short_programs_f66rcol: run --inputs quarter --rule unitafter --part 9 --parts 10 --job short_programs_f66rcol_w1cut_unitafter_0009
+short_programs_f66rcol: run --inputs quarter --rule wnext2 --part 0 --parts 10 --job short_programs_f66rcol_w1cut_wnext2_0000
+short_programs_f66rcol: run --inputs quarter --rule wnext2 --part 1 --parts 10 --job short_programs_f66rcol_w1cut_wnext2_0001
+short_programs_f66rcol: run --inputs quarter --rule wnext2 --part 2 --parts 10 --job short_programs_f66rcol_w1cut_wnext2_0002
+short_programs_f66rcol: run --inputs quarter --rule wnext2 --part 3 --parts 10 --job short_programs_f66rcol_w1cut_wnext2_0003
+short_programs_f66rcol: run --inputs quarter --rule wnext2 --part 4 --parts 10 --job short_programs_f66rcol_w1cut_wnext2_0004
+short_programs_f66rcol: run --inputs quarter --rule wnext2 --part 5 --parts 10 --job short_programs_f66rcol_w1cut_wnext2_0005
+short_programs_f66rcol: run --inputs quarter --rule wnext2 --part 6 --parts 10 --job short_programs_f66rcol_w1cut_wnext2_0006
+short_programs_f66rcol: run --inputs quarter --rule wnext2 --part 7 --parts 10 --job short_programs_f66rcol_w1cut_wnext2_0007
+short_programs_f66rcol: run --inputs quarter --rule wnext2 --part 8 --parts 10 --job short_programs_f66rcol_w1cut_wnext2_0008
+short_programs_f66rcol: run --inputs quarter --rule wnext2 --part 9 --parts 10 --job short_programs_f66rcol_w1cut_wnext2_0009
+short_programs_f66rcol: run --inputs quarter --rule wprev2 --part 0 --parts 10 --job short_programs_f66rcol_w1cut_wprev2_0000
+short_programs_f66rcol: run --inputs quarter --rule wprev2 --part 1 --parts 10 --job short_programs_f66rcol_w1cut_wprev2_0001
+short_programs_f66rcol: run --inputs quarter --rule wprev2 --part 2 --parts 10 --job short_programs_f66rcol_w1cut_wprev2_0002
+short_programs_f66rcol: run --inputs quarter --rule wprev2 --part 3 --parts 10 --job short_programs_f66rcol_w1cut_wprev2_0003
+short_programs_f66rcol: run --inputs quarter --rule wprev2 --part 4 --parts 10 --job short_programs_f66rcol_w1cut_wprev2_0004
+short_programs_f66rcol: run --inputs quarter --rule wprev2 --part 5 --parts 10 --job short_programs_f66rcol_w1cut_wprev2_0005
+short_programs_f66rcol: run --inputs quarter --rule wprev2 --part 6 --parts 10 --job short_programs_f66rcol_w1cut_wprev2_0006
+short_programs_f66rcol: run --inputs quarter --rule wprev2 --part 7 --parts 10 --job short_programs_f66rcol_w1cut_wprev2_0007
+short_programs_f66rcol: run --inputs quarter --rule wprev2 --part 8 --parts 10 --job short_programs_f66rcol_w1cut_wprev2_0008
+short_programs_f66rcol: run --inputs quarter --rule wprev2 --part 9 --parts 10 --job short_programs_f66rcol_w1cut_wprev2_0009
+short_programs_f66rcol: run --inputs quarter --rule waround3 --part 0 --parts 11 --job short_programs_f66rcol_w1cut_waround3_0000
+short_programs_f66rcol: run --inputs quarter --rule waround3 --part 1 --parts 11 --job short_programs_f66rcol_w1cut_waround3_0001
+short_programs_f66rcol: run --inputs quarter --rule waround3 --part 2 --parts 11 --job short_programs_f66rcol_w1cut_waround3_0002
+short_programs_f66rcol: run --inputs quarter --rule waround3 --part 3 --parts 11 --job short_programs_f66rcol_w1cut_waround3_0003
+short_programs_f66rcol: run --inputs quarter --rule waround3 --part 4 --parts 11 --job short_programs_f66rcol_w1cut_waround3_0004
+short_programs_f66rcol: run --inputs quarter --rule waround3 --part 5 --parts 11 --job short_programs_f66rcol_w1cut_waround3_0005
+short_programs_f66rcol: run --inputs quarter --rule waround3 --part 6 --parts 11 --job short_programs_f66rcol_w1cut_waround3_0006
+short_programs_f66rcol: run --inputs quarter --rule waround3 --part 7 --parts 11 --job short_programs_f66rcol_w1cut_waround3_0007
+short_programs_f66rcol: run --inputs quarter --rule waround3 --part 8 --parts 11 --job short_programs_f66rcol_w1cut_waround3_0008
+short_programs_f66rcol: run --inputs quarter --rule waround3 --part 9 --parts 11 --job short_programs_f66rcol_w1cut_waround3_0009
+short_programs_f66rcol: run --inputs quarter --rule waround3 --part 10 --parts 11 --job short_programs_f66rcol_w1cut_waround3_0010
+short_programs_f66rcol: run --inputs any --rule before --part 0 --parts 5 --job short_programs_f66rcol_w1cutany_before_0000
+short_programs_f66rcol: run --inputs any --rule before --part 1 --parts 5 --job short_programs_f66rcol_w1cutany_before_0001
+short_programs_f66rcol: run --inputs any --rule before --part 2 --parts 5 --job short_programs_f66rcol_w1cutany_before_0002
+short_programs_f66rcol: run --inputs any --rule before --part 3 --parts 5 --job short_programs_f66rcol_w1cutany_before_0003
+short_programs_f66rcol: run --inputs any --rule before --part 4 --parts 5 --job short_programs_f66rcol_w1cutany_before_0004
+short_programs_f66rcol: run --inputs any --rule after --part 0 --parts 4 --job short_programs_f66rcol_w1cutany_after_0000
+short_programs_f66rcol: run --inputs any --rule after --part 1 --parts 4 --job short_programs_f66rcol_w1cutany_after_0001
+short_programs_f66rcol: run --inputs any --rule after --part 2 --parts 4 --job short_programs_f66rcol_w1cutany_after_0002
+short_programs_f66rcol: run --inputs any --rule after --part 3 --parts 4 --job short_programs_f66rcol_w1cutany_after_0003
+short_programs_f66rcol: run --inputs any --rule beforex --part 0 --parts 1 --job short_programs_f66rcol_w1cutany_beforex_0000
+short_programs_f66rcol: run --inputs any --rule afterx --part 0 --parts 1 --job short_programs_f66rcol_w1cutany_afterx_0000
+short_programs_f66rcol: run --inputs any --rule unit --part 0 --parts 6 --job short_programs_f66rcol_w1cutany_unit_0000
+short_programs_f66rcol: run --inputs any --rule unit --part 1 --parts 6 --job short_programs_f66rcol_w1cutany_unit_0001
+short_programs_f66rcol: run --inputs any --rule unit --part 2 --parts 6 --job short_programs_f66rcol_w1cutany_unit_0002
+short_programs_f66rcol: run --inputs any --rule unit --part 3 --parts 6 --job short_programs_f66rcol_w1cutany_unit_0003
+short_programs_f66rcol: run --inputs any --rule unit --part 4 --parts 6 --job short_programs_f66rcol_w1cutany_unit_0004
+short_programs_f66rcol: run --inputs any --rule unit --part 5 --parts 6 --job short_programs_f66rcol_w1cutany_unit_0005
+short_programs_f66rcol: run --inputs any --rule unitbefore --part 0 --parts 2 --job short_programs_f66rcol_w1cutany_unitbefore_0000
+short_programs_f66rcol: run --inputs any --rule unitbefore --part 1 --parts 2 --job short_programs_f66rcol_w1cutany_unitbefore_0001
+short_programs_f66rcol: run --inputs any --rule unitafter --part 0 --parts 6 --job short_programs_f66rcol_w1cutany_unitafter_0000
+short_programs_f66rcol: run --inputs any --rule unitafter --part 1 --parts 6 --job short_programs_f66rcol_w1cutany_unitafter_0001
+short_programs_f66rcol: run --inputs any --rule unitafter --part 2 --parts 6 --job short_programs_f66rcol_w1cutany_unitafter_0002
+short_programs_f66rcol: run --inputs any --rule unitafter --part 3 --parts 6 --job short_programs_f66rcol_w1cutany_unitafter_0003
+short_programs_f66rcol: run --inputs any --rule unitafter --part 4 --parts 6 --job short_programs_f66rcol_w1cutany_unitafter_0004
+short_programs_f66rcol: run --inputs any --rule unitafter --part 5 --parts 6 --job short_programs_f66rcol_w1cutany_unitafter_0005
+short_programs_f66rcol: run --inputs any --rule wnext2 --part 0 --parts 6 --job short_programs_f66rcol_w1cutany_wnext2_0000
+short_programs_f66rcol: run --inputs any --rule wnext2 --part 1 --parts 6 --job short_programs_f66rcol_w1cutany_wnext2_0001
+short_programs_f66rcol: run --inputs any --rule wnext2 --part 2 --parts 6 --job short_programs_f66rcol_w1cutany_wnext2_0002
+short_programs_f66rcol: run --inputs any --rule wnext2 --part 3 --parts 6 --job short_programs_f66rcol_w1cutany_wnext2_0003
+short_programs_f66rcol: run --inputs any --rule wnext2 --part 4 --parts 6 --job short_programs_f66rcol_w1cutany_wnext2_0004
+short_programs_f66rcol: run --inputs any --rule wnext2 --part 5 --parts 6 --job short_programs_f66rcol_w1cutany_wnext2_0005
+short_programs_f66rcol: run --inputs any --rule wprev2 --part 0 --parts 6 --job short_programs_f66rcol_w1cutany_wprev2_0000
+short_programs_f66rcol: run --inputs any --rule wprev2 --part 1 --parts 6 --job short_programs_f66rcol_w1cutany_wprev2_0001
+short_programs_f66rcol: run --inputs any --rule wprev2 --part 2 --parts 6 --job short_programs_f66rcol_w1cutany_wprev2_0002
+short_programs_f66rcol: run --inputs any --rule wprev2 --part 3 --parts 6 --job short_programs_f66rcol_w1cutany_wprev2_0003
+short_programs_f66rcol: run --inputs any --rule wprev2 --part 4 --parts 6 --job short_programs_f66rcol_w1cutany_wprev2_0004
+short_programs_f66rcol: run --inputs any --rule wprev2 --part 5 --parts 6 --job short_programs_f66rcol_w1cutany_wprev2_0005
+short_programs_f66rcol: run --inputs any --rule waround3 --part 0 --parts 6 --job short_programs_f66rcol_w1cutany_waround3_0000
+short_programs_f66rcol: run --inputs any --rule waround3 --part 1 --parts 6 --job short_programs_f66rcol_w1cutany_waround3_0001
+short_programs_f66rcol: run --inputs any --rule waround3 --part 2 --parts 6 --job short_programs_f66rcol_w1cutany_waround3_0002
+short_programs_f66rcol: run --inputs any --rule waround3 --part 3 --parts 6 --job short_programs_f66rcol_w1cutany_waround3_0003
+short_programs_f66rcol: run --inputs any --rule waround3 --part 4 --parts 6 --job short_programs_f66rcol_w1cutany_waround3_0004
+short_programs_f66rcol: run --inputs any --rule waround3 --part 5 --parts 6 --job short_programs_f66rcol_w1cutany_waround3_0005
+short_programs_f66rcol: run --inputs walk --walks para --rule before --part 0 --parts 2 --job short_programs_f66rcol_w1cutpara_before_0000
+short_programs_f66rcol: run --inputs walk --walks para --rule before --part 1 --parts 2 --job short_programs_f66rcol_w1cutpara_before_0001
+short_programs_f66rcol: run --inputs walk --walks para --rule after --part 0 --parts 2 --job short_programs_f66rcol_w1cutpara_after_0000
+short_programs_f66rcol: run --inputs walk --walks para --rule after --part 1 --parts 2 --job short_programs_f66rcol_w1cutpara_after_0001
+short_programs_f66rcol: run --inputs walk --walks para --rule beforex --part 0 --parts 1 --job short_programs_f66rcol_w1cutpara_beforex_0000
+short_programs_f66rcol: run --inputs walk --walks para --rule afterx --part 0 --parts 1 --job short_programs_f66rcol_w1cutpara_afterx_0000
+short_programs_f66rcol: run --inputs walk --walks para --rule unit --part 0 --parts 2 --job short_programs_f66rcol_w1cutpara_unit_0000
+short_programs_f66rcol: run --inputs walk --walks para --rule unit --part 1 --parts 2 --job short_programs_f66rcol_w1cutpara_unit_0001
+short_programs_f66rcol: run --inputs walk --walks para --rule unitbefore --part 0 --parts 1 --job short_programs_f66rcol_w1cutpara_unitbefore_0000
+short_programs_f66rcol: run --inputs walk --walks para --rule unitafter --part 0 --parts 2 --job short_programs_f66rcol_w1cutpara_unitafter_0000
+short_programs_f66rcol: run --inputs walk --walks para --rule unitafter --part 1 --parts 2 --job short_programs_f66rcol_w1cutpara_unitafter_0001
+short_programs_f66rcol: run --inputs walk --walks para --rule wnext2 --part 0 --parts 2 --job short_programs_f66rcol_w1cutpara_wnext2_0000
+short_programs_f66rcol: run --inputs walk --walks para --rule wnext2 --part 1 --parts 2 --job short_programs_f66rcol_w1cutpara_wnext2_0001
+short_programs_f66rcol: run --inputs walk --walks para --rule wprev2 --part 0 --parts 2 --job short_programs_f66rcol_w1cutpara_wprev2_0000
+short_programs_f66rcol: run --inputs walk --walks para --rule wprev2 --part 1 --parts 2 --job short_programs_f66rcol_w1cutpara_wprev2_0001
+short_programs_f66rcol: run --inputs walk --walks para --rule waround3 --part 0 --parts 2 --job short_programs_f66rcol_w1cutpara_waround3_0000
+short_programs_f66rcol: run --inputs walk --walks para --rule waround3 --part 1 --parts 2 --job short_programs_f66rcol_w1cutpara_waround3_0001

@@ -1678,6 +1678,17 @@ remotefox = "Program z jeho omezeného prostoru (fáze A bez kroku, B krok, C za
 agent = "Úspěch = vítěz přečte ≥ 0,3 písmen a ≥ 2× náhoda (náhoda = čtení proti textu posunutému o 7 slov), ne pravý program první (controller 27. 10.); prostor hledání = pravý + všichni sousedé o osu + náhodný výběr fáze (A 120, B 60, C 60 programů), ne celá fáze; jednotka písmeno a bez 1|2|3|4 (počátek D2 by hledání znásobil 17×); písař přes box.control.scribe 4 % + F 0,1 (controller); text = latina, kterou latinský model neviděl (agent 27. 10.)."
 
 [[family]]
+id = "short_programs_f66rcol"
+pattern = '^short_programs_f66rcol_w1(any|para|step|drive|cut|cutany|cutpara)?(_[a-z0-9]+)?_\d{4}$'
+title = "short programs · f66r by lines · column"
+description = "test A of f66r as a manual: every program of wave 1 (whole items, any, the walks para / +1 -1 +2 / driven, the fixed cuts by the thread and the windows) read over f66r with a free setting per line (a section of VM2 per line) and one key for the page; the settings chosen set against the sign of the column beside each line (place = sign + k mod 17), the null the column dealt among its 29 lines; wave 1's family in the job's name"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_f66rcol.py run (the lists of wave 1, interleaved as wave 1), f66r_column.py (lines, column, agreement, null); jobs data/short_programs_f66rcol_jobs.txt, names short_programs_f66rcol_<wave 1 prefix>_NNNN. Verdict short_programs_f66rcol.py floor 'checkpoints/short_programs_f66rcol_*.json'; practical test f66rcol_practical.py (data/results/2026-11-04_f66r_column_agreement/). Its own registration."
+remotefox = "f66r je praktická ukázka použití kola, u každého řádku znak sloupce; 172 a 195 jsou jeden znak (4. 11. 2026)."
+agent = "Návrh A agentky (docs/pozorovani/kolo_pouziti_2026-11-04.md, 4. 11.): znak sloupce = místo, kam míří zobáček nastavení řádku, posunuté o pevné k (mod 17), kvadrant volný; souhlas se počítá nad třídou nastavení se stejnou tabulkou; řádky bez znaku řady (`sh`, `air`) a dvě `o` u prázdných řádků mimo; programy a filtr nesmyslů vlny 1, nastavení po řádku místo po odstavci, bez jazykových nul (nula je sloupec rozdaný mezi řádky); P-A, mezera `letter`."
+
+[[family]]
 id = "short_programs_w3cutfirst"
 pattern = '^short_programs_w3cutfirst_[a-z0-9]+-[a-z0-9]+_\d{4}$'
 title = "short programs · state cut · A then B"

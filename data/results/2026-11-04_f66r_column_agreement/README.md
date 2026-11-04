@@ -1,0 +1,47 @@
+# 2026-11-04 f66r_column_agreement
+
+```toml
+jmeno = "f66r_column_agreement"
+datum = 2026-11-04
+co = "Test A ze zápisu docs/pozorovani/kolo_pouziti_2026-11-04.md: f66r čtená lamačem krátkých programů po řádcích (řádek = oddíl VM2, volné nastavení na řádek, klíč společný stránce) a zvolená nastavení proti znaku sloupce u řádku; kulatá cesta, praktický test se zasazeným sloupcem, cena, úlohy nad celou vlnou 1."
+otazka = "Sedí místo, na které míří zobáček nastavení zvoleného pro řádek, se znakem sloupce f66r u toho řádku (místo = znak + k mod 17 pro jedno k) víc, než když se sloupec rozdá mezi řádky? Jazyk nerozhoduje, jen sloupec proti nastavením."
+mira = "shift: počet řádků, kde místo znaku + k (mod 17) leží mezi místy nastavení se zvolenou tabulkou (nastavení se stejnou tabulkou čtení nerozliší), nejlepší k; vedle párové míry agentky kola (scripts/analysis/f66r/colops.py: rel = stejný znak → stejný krok zobáčku od předchozího řádku, o = řádky u `o` se stejným nastavením, abs = stejný znak → stejné místo, rel+o). Floor: počet programů pod p a nejnižší p proti týmž rozdáním přes všechny programy naráz (rodinová nula), pět měr, práh 0,05 / 5."
+nula = "Sloupec rozdaný mezi řádky, 2 000 permutací, stejné pro všechny programy: shift mezi 29 řádků se znakem řady, párové míry všech 32 znaků mezi 32 řádků (prázdné řádky `o` drží místo). Nic se nečte znovu."
+kontrola = "Praktický test f66rcol_practical.py: plant psaný po řádcích (latina, tvar řádků f66r), nastavení řádku zobáčkem `v` prstence 4 u řezu 12|34 na místo znaku + k (kvadrant s nejmenší ztrátou) proti týmž nastavením losovaným bez sloupce; pravý program a 8 falešných programů vlny 1; kritéria zapsaná před během (výpis, hlavička)."
+skript = "scripts/bruteforcers/short_programs/short_programs_f66rcol.py"
+commit = "117bce0f"
+verdikt = "kontrola zčásti (4 ze 7 plantů podle kritérií předem): sloupec najde 5 z 5 se správným k, nezávislý plant nic 2 z 2; kulatá cesta po řádcích čte jen při ztrátě písmen do ~0,2; vlna nad f66r připravená, nezařazená"
+vysledek = "Plant se zasazeným sloupcem: pravý program vrátí zasazené k v 5 z 5 plantů, p 0,0005 čtyřikrát a 0,002 u cesty (rodinová nula 0,000 až 0,004); falešné programy na nich nejvýš p 0,006. Plant bez sloupce: nic nevyčnívá (family_p 0,70 a 0,94). Kulatá cesta: čitelně 5 z 7 (až na duplikáty 0,92 až 0,998), u pevného kvadrantu se sloupcem ne (0,34 a 0,36 při ztrátě 0,24 písmen). Vlna 1 nad f66r: 221 úloh, ~220 jádro-hodin."
+fakta = ["I275"]
+soubory = ["practical_run.txt", "practical_run_2.txt", "practical_run_3.txt", "practical_rows.jsonl", "cost_probe/w1step_part0of120_run.txt", "cost_probe/w1cut_unit_part0of16_run.txt", "floor_probe/probe_run.txt", "floor_probe/floor_probe_run.txt"]
+data_v_gitu = true
+vyplneno = "ručně (agentka blind_v2, test A f66r, 4. 11. 2026)"
+```
+
+**Co se dělalo.** Zápis [kolo_pouziti_2026-11-04.md](../../../docs/pozorovani/kolo_pouziti_2026-11-04.md), návrh A: u každého řádku f66r stojí znak sloupce (`papir_prepis.txt`, `box.sources.f66r`); jestli říká, jak bylo kolo nastavené pro řádek, musí ho lamač najít v nastaveních, která si sám zvolí. RemoteFox: 172 a 195 jsou jeden znak. Text: jeho čtení f66r (`remotefox/cteni/f66r.txt` přes `box.sources`), 32 řádků, 287 slov.
+
+**Čtení po řádcích** (`f66r_column.py`). Každý řádek je jeden oddíl VM2 (`reading.page_of`): volné nastavení na řádek místo na odstavec, klíč znak → písmeno jeden pro stránku, rovnák beze změny. Znak řádku se bere z řádků papíru (řádek se znakem a textem); mimo zůstávají dva `o` u řádků bez textu a tři znaky, které nejsou v řadě sedmnácti (`sh` dvakrát, `air`), takže 29 řádků má místo řady (`p` = místo 9 jako `f`, 169 = místo 10, 195 = 172 = místo 17). Řádek `f66r.70` má na papíře `c`, jeho čtení sloupce `e`; bere se `e`.
+
+**Míry.** `shift`: nastavení míří zobáčkem na místo prstence 2 (0 až 67); řádek má místa (mod 17) všech nastavení, jejichž tabulka je tabulka zvolená, protože čtení mezi stejnými tabulkami nerozhodne a vezme první. Souhlas pro k = řádky, kde místo znaku + k leží mezi nimi; statistika je nejlepší k. Vedle párové míry agentky kola (`scripts/analysis/f66r/colops.py`, `blind_v2` `5364e91d`): `colops.statistic` je definice, `f66r_column.pair_statistics` ji počítá pro všechna rozdání naráz a test ověřuje rovnost na 30 náhodných losech. Záznam úlohy drží nastavení a počet přečtených slov po řádcích, takže míra se dá přepočítat bez nového čtení. Floor bere řádek s méně než 3 přečtenými slovy jako neurčený (její past: řádek s 1 až 4 slovy má mezi nastaveními remízu).
+
+**Praktický test** (`practical_run*.txt`, řádky `practical_rows.jsonl`; kritéria předem v hlavičce výpisu). Plant: latina psaná programem po řádcích f66r, nastavení řádku z rodiny zobáčku `v` prstence 4 u řezu `12|34`. Se sloupcem míří na místo znaku + k (k losované, kvadrant s nejméně poškozenými místy, protože sloupec kvadrant neříká), bez sloupce na místo losované ze stejné zásoby. Permutace je jako u příznivého losu (nejvzácnější písmena na nejčastěji ztracená místa). Mez ztráty je průměr přes řádky ≤ 0,25: mez `plant.LEFT_OUT_MAX` 0,2 na řádek nesplní s 32 nastaveními ani los bez sloupce (nejlépe 0,27 až 0,37 ve 200 losech). Obrazovka = pravý program a 8 programů vlny 1 rozložených přes seznam (5 až 7 z nich shodí filtr).
+
+| plant | ztráta | čitelně (až na dupl. / přesně) | pravá tabulka | pravý: souhlas, k (zasazené), p | nejnižší p falešného | family_p | kritéria |
+|---|---|---|---|---|---|---|---|
+| pevný kvadrant, sloupec, s1 | 0,245 | ne (0,355 / 0,290) | 0,59 | 17 z 29, k 4 (4), 0,0005 | 0,006 | 0,000 | neprošel (kulatá cesta) |
+| pevný kvadrant, sloupec, s2 | 0,240 | ne (0,335 / 0,264) | 0,59 | 16, k 1 (1), 0,0005 | 0,0075 | 0,000 | neprošel (kulatá cesta) |
+| cesta `next.letter+find4+item`, sloupec | 0,021 | ano (0,997 / 0,959) | 0,22 | 14, k 7 (7), 0,002 | 0,43 | 0,004 | neprošel (p > 0,001) |
+| řez `q1+next2+thread4+unit`, sloupec | 0,215 | ano (0,961 / 0,864) | 0,94 | 28, k 7 (7), 0,0005 | 0,54 | 0,000 | prošel |
+| pevný kvadrant, sloupec, chyby písaře | 0,191 | (0,603 / 0,538) | 0,63 | 19, k 12 (12), 0,0005 | 0,009 | 0,000 | prošel |
+| pevný kvadrant, bez sloupce | 0,187 | ano (0,921 / 0,800) | 0,84 | 4, 0,93 | 0,42 | 0,704 | prošel |
+| cesta, bez sloupce | 0,014 | ano (0,998 / 0,968) | 0,09 | 9, 0,88 | 0,89 | 0,938 | prošel |
+
+Sloupec se najde vždy, i když text čitelný není (pevný kvadrant se ztrátou 0,24) a i když čtení trefí pravou tabulku jen u 0,22 řádků (cesta: tabulky kvadrantů jsou otočení téže, třída stejné tabulky je drží). Falešné programy, které jdou přes prstenec 4 (`q2+find1+opposite+thread4+item`, `q3+find4+find3+thread1+sign`), mají na plantech se sloupcem p 0,006 až 0,009: sloupec zčásti vidí každý program, který čte týž otočný disk. Kulatá cesta po řádcích čte, kde to ztráta dovolí; dva neúspěchy jsou planty se ztrátou 0,24, kde už text sám nestačí (stejná mez jako u odstavců). Model `rel` (znak = krok, `o` = návrat) tenhle test nezasazuje, ten má kontrolu agentka kola (p 0,0005 až 0,015, náhodný plant 0 z 6).
+
+**Cena** (`cost_probe/`; jedno vlákno x86, stroj sdílený s dalšími běhy). Prokládaný výsek úlohy `w1step` (část 0 ze 120): 25 programů, 16 shozeno filtrem, 1 420 s na hodinách a 1 002 s CPU, tedy 57 a 40 s na program proti 49 s v ceně vlny 1; paměť 137 MB. Výsek `w1cut_unit` (část 0 z 16): 20 programů, 3 shozené, 2 376 s, tedy 119 s na program proti 106 s; CPU tu změřené není (obal měření skončil na stropu 30 min, výsek doběhl sám). Úloha čte jeden rovnák na program místo čtyř (bez jazykových nul), ale 32 oddílů místo tří; vyjde to o ~15 % dráž než vlna 1. Odhad: ceny vlny 1 po rodinách × 1,15 = **~220 jádro-hodin**, 221 úloh po ~1 h (`data/short_programs_f66rcol_jobs.txt`, `short_programs_f66rcol.py jobs`), prokládané jako vlna 1, jména `short_programs_f66rcol_<prefix vlny 1>_NNNN`, rodina `short_programs_f66rcol` v `rodiny.toml`, prefix fronty `short_programs_f66rcol:` (potřebuje deploy).
+
+**Floor** (`floor_probe/`): `short_programs_f66rcol.py floor 'checkpoints/short_programs_f66rcol_*.json'`. Checkpoint jiné registrace odmítne, vypíše přečtený podíl slov, pro každou z pěti měr programy pod p 0,05 / 0,01 / 0,001 proti rodinové nule, nejnižší p a family_p, prvních 15 programů a řádky nejlepšího podle `shift`. Zkušební běh tří programů pod konečnou registrací (`q2+thread4+sign`, `q1+above+item` shozený filtrem, `q1+next2+thread4+unit`): čtou 0,47 a 0,43 slov f66r, žádná z pěti měr nic nad nulou; checkpoint předchozí verze skriptu floor odmítl (jiná registrace).
+
+**Meze.** Jedna stránka, programy vlny 1 (1 až 3 kroky, filtr nesmyslů); jen jedna rodina zobáčku v plantu; model sloupce „místo = znak + k“ a párové míry, ne „znak = operace“ s přiřazením (návrh C). Plant bez chyb písaře kromě jednoho, se ztrátou do 0,25. Na f66r čtou programy málo (agentka kola: medián 18 % slov ve vzorku 121 programů), takže řádky bez slov nastavení neurčí; „nic“ na f66r bude slabé. Agentka kola doporučuje samostatnou vlnu nepouštět, dokud žádný program nečte f66r aspoň z poloviny, a míru přidávat jako sloupec k vlnám na f66r. Tahle vlna je vlna 1 přečtená na f66r a míry jsou její sloupce; rozhodnutí o ~220 jádro-hodinách je na controllerovi.
+
+**Soubory.** `practical_run.txt`, `practical_run_2.txt`, `practical_run_3.txt` (tři navazující běhy téhož testu, souhrn na konci posledního), `practical_rows.jsonl`, `cost_probe/*_run.txt` a checkpointy výseků, `floor_probe/` (zkušební běh a floor).

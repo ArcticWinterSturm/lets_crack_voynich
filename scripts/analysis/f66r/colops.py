@@ -18,7 +18,7 @@ settings; p = (1 + deals >= real) / (1 + deals), z = (real - null mean) / null s
 
 Control (box.control, registered before any measurement): plants = Latin (plant.latin_letters) written by a short
 program over the lines of f66r (their lengths in units) with the setting of every line driven by the column
-(o = a start place p0, an empty o row as well; every other sign one fixed step, different signs different steps),
+(o = a start place p0, an empty o row as well; every other sign one fixed step; two signs may share a step),
 drawn only in a family of settings where the tables differ between places (>= 90 %) and every line loses at most
 plant.LEFT_OUT_MAX of its letters; negative plants = the same with a place drawn anew for every line. Plants must
 give p <= 0.05 in >= 90 %, negative plants in <= 10 %. No scribe's slips (the plant of the short programs).
@@ -112,7 +112,8 @@ RULE = control.Rule(
     ),
     changes=(
         "the first control drew a family of settings whose disc the program does not use (the true table equal under\n"
-        "71 settings); plants now only in families where the tables differ (DISTINCT_TABLES)"
+        "71 settings); plants now only in families where the tables differ (DISTINCT_TABLES); the registered control\n"
+        "of 4 Nov 20:37 found no drive with a different step for every sign: two signs may now share a step"
     ),
 )
 
@@ -318,32 +319,45 @@ def valid(book: np.ndarray, setting: int, shares: np.ndarray) -> bool:
 
 
 def drive(good: list[int], rng: random.Random, drawn: bool) -> list[int] | None:
-    """Places per line from the column: o -> p0, a sign's step drawn at its first use among the steps that stay valid."""
-    start = rng.choice(good)
-    steps: dict[str, int] = {}
-    place = start
-    out = []
-    for line, sign in enumerate(COLUMN, 1):
-        if drawn:
-            place = rng.choice(good)
-        elif sign == "o":
-            place = start
-        elif sign in steps:
-            place = (place + steps[sign]) % st.PLACES
-        else:
-            options = [d for d in range(1, st.PLACES) if (place + d) % st.PLACES in good and d not in steps.values()]
-            if not options:
-                return None
+    """
+    Places per line from the column: o -> p0, a sign's step chosen at its first use, searched with backtracking
+    (steps tried in random order) so that every line stays on a valid place; drawn: a valid place per line.
+    """
+    if drawn:
+        return [rng.choice(good) for _ in COLUMN]
 
-            steps[sign] = rng.choice(options)
-            place = (place + steps[sign]) % st.PLACES
-        if place not in good:
-            return None
+    allowed = set(good)
+    for start in rng.sample(good, len(good)):
+        found = steps_from(0, start, start, {}, allowed, rng)
+        if found is not None:
+            return found
+    return None
 
-        out.append(place)
-        if line in EMPTY_AFTER:
-            place = start
-    return out
+
+def steps_from(
+    line: int, place: int, start: int, steps: dict[str, int], allowed: set[int], rng: random.Random
+) -> list[int] | None:
+    """The places of lines line.. given the place before line, or None when no choice of new steps keeps them valid."""
+    if line == len(COLUMN):
+        return []
+
+    sign = COLUMN[line]
+    if sign == "o":
+        choices = [(start, None)]
+    elif sign in steps:
+        choices = [((place + steps[sign]) % st.PLACES, None)]
+    else:
+        choices = [((place + d) % st.PLACES, d) for d in rng.sample(range(1, st.PLACES), st.PLACES - 1)]
+    for here, step in choices:
+        if here not in allowed:
+            continue
+
+        known = steps if step is None else {**steps, sign: step}
+        before_next = start if line + 1 in EMPTY_AFTER else here
+        rest = steps_from(line + 1, before_next, start, known, allowed, rng)
+        if rest is not None:
+            return [here] + rest
+    return None
 
 
 def setting_coordinates(wheel: st.Wheel) -> list[tuple]:
