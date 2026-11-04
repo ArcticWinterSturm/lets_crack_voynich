@@ -190,8 +190,12 @@ def parse_args() -> argparse.Namespace:
 
 
 def to_read(best: list[Row], rows: list[Row], count: int, families: bool) -> list[Row]:
-    """The first `count` of the top, then (families) the best by V of every family not among them, any's included."""
+    """
+    The first `count` of the top, then every candidate not among them, then (families) the best by V of every family
+    not among them, any's included.
+    """
     shown = best[:count]
+    shown += [r for r in rows if r.candidate and r not in shown]
     if families:
         for family in sorted({r.family for r in rows}):
             top = max((r for r in rows if r.family == family), key=lambda r: r.value)
