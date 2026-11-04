@@ -258,6 +258,7 @@ SCRIPTS = {
     "short_programs_ei:": "bruteforcers/short_programs/short_programs_ei.py",
     "short_programs_eiclock:": "bruteforcers/short_programs/short_programs_eiclock.py",
     "short_programs_statecut:": "bruteforcers/short_programs/short_programs_statecut.py",
+    "short_programs_f66rcol:": "bruteforcers/short_programs/short_programs_f66rcol.py",
 }
 PROGRAMS = tuple(prefix.removesuffix(":") for prefix in SCRIPTS)
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))
@@ -1761,7 +1762,7 @@ def job_name(job: list[str]) -> str:
         return "sitostav_" + version + ("control" if "--control" in job else f"{values.get('--shard', '0')}of{values.get('--shards', '600')}") + f"_{values.get('--lang', 'ofr')}"
     if job and (job[0].startswith("kostra_p") or job[0] == "ramstav:"):
         return values["--job"]
-    if job and job[0] in ("solverkolo:", "solvermotion:", "verdict:", "sieve_pool:", "survread:", "survdl:", "geo_readback:", "geo_readback2:", "geo_readback3:", "label_readback:", "wheel_vm_power:", "f58r_blind:", "short_programs:", "short_programs_ei:", "short_programs_eiclock:"):
+    if job and job[0] in ("solverkolo:", "solvermotion:", "verdict:", "sieve_pool:", "survread:", "survdl:", "geo_readback:", "geo_readback2:", "geo_readback3:", "label_readback:", "wheel_vm_power:", "f58r_blind:", "short_programs:", "short_programs_ei:", "short_programs_eiclock:", "short_programs_f66rcol:"):
         return values["--job"]
     if job and job[0] == "short_programs_statecut:":
         return values["--job"]
