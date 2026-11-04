@@ -585,6 +585,17 @@ Od 8. 10. čteme `169v` jako dva znaky a jedno další 169 ve třetím prstenci 
 
 Co se k tomu dá říct z poloh, bez výkladu: v řadě nestojí pravidelně (místa 5, 10, 13, 14 a 17), takže ji na stejně dlouhé úseky nedělí. Sedmnácté místo, znak 172, je poslední znak řady před tím, než začne další opakování; jako oddělovač čtvrtin by se choval právě on. Čtvrtý prstenec je v první polovině kruhu skoro samý jednotlivý znak, ve třetí a čtvrté čtvrtině přechází do slov (`as`, `teodar`, `otodal`, `sheky`, `oteeody`).
 
+### Znak 171 ve všech pěti místech
+
+![Znak 171 v řadě ve čtyřech čtvrtinách a ve čtvrtém prstenci, vyříznutý ze skenu a otočený svisle](images/teorie/f57v_znak_171_kopie.jpg)
+
+Pět míst, kde na kole stojí 171: čtyři kopie řady (čtvrtiny 1 až 4, 24°, 114°, 201°, 285°) a jedno ve čtvrtém prstenci (80°). Každé je vyříznuté ze skenu a otočené svisle. Všechny mají dlouhý dřík s háčkem doleva, jako šibenice `f` a `p`, a na něm smyčky.
+
+- **Ve čtvrtém prstenci má 171 o smyčku víc** (RemoteFox, 4. 11. 2026: „171 na řadě 2 vypadá jinak než na řadě 4, huh. na řadě 2 má tři smyčky, na 4 čtyři“). V řadě je nahoře očko, pod ním miska a ocásek doprava končí malým očkem; ve čtvrtém prstenci je navíc očko vpravo nahoře a spodní tah se stáčí do velké smyčky. Přepis i naše čtení kola vedou obě jako tentýž znak `@171;`, takže všechno, co hledá „tentýž znak na řadě a na čtvrtém prstenci“, je u tohoto místa postavené na sloučení dvou tvarů.
+- **Spodní miska je v řadě zalitá inkoustem ve čtvrtinách 1 a 2 a otevřená ve čtvrtinách 3 a 4** (všimla jsem si 4. 11. 2026); ve čtvrtém prstenci je otevřená. Kolo tím dělí stejně jako deváté místo řady, které je `f` ve čtvrtinách 1 a 2 a `p` ve 3 a 4. Kopie řady se tak neliší na jednom místě, ale na dvou, a obě dělí kolo na tytéž poloviny. Čteno okem ze skenu, nic změřeného: z šesti možností, jak rozdělit čtyři kopie na dvě zalité a dvě otevřené, se s `f` a `p` shoduje jedna, a zalití může být náhoda pera. Rozhodl by větší sken.
+
+Skript obrázku `scripts/figures/f57v_sign171_figure.py` (úhly z `box.sources.wheel`).
+
 ## Slova kola: která jsou jen tady a která i jinde
 
 Na kole je v našem čtení 60 různých slov: položky prstenců 1, 3 a 4, které nejsou značky, slova nápisů středu a `dairal`. Z nich 23 stojí v celé knize jen tady, 11 jinde nejvýš pětkrát a 26 je běžných.
