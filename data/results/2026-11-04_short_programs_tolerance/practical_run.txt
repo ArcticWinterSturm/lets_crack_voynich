@@ -1,0 +1,203 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_retolerant
+registered 2026-11-04T07:05:34Z before any measurement; rule sha256 214addd76c34a564f7d98222a2c6301c8c635612426c56659e4ec10e43f44f49
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.short_programs.tolerance.second_stage",
+ "measure sha256": "1a02cc7becc9f04f3b5825edaac0a1a08aa4b3b3e4500ea4911e7be5c5813d40",
+ "name": "short_programs_retolerant",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "readable_second <= 0",
+  "power": null,
+  "prediction": "Plants (practical): with slips the exact reading reads ~0.70 of the letters (I261) and the second stage, under the key the\n  exact search found, ~0.85 to 0.95 up to duplicates: readable on the screen where the exact screen had the true program\n  first; clean plants unchanged (a word read exactly keeps its reading, so the letters can only rise).\nManuscript (run): the tolerance rescues words under every program; nothing of waves 1 and 2 turns readable.",
+  "show": []
+ },
+ "script": "retolerant.py",
+ "script sha256": "b7a8d79053f93ea5d9249e00f9d9c1c97c150be0550b5dce6d6ee266bda534a4",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants (practical): with slips the exact reading reads ~0.70 of the letters (I261) and the second stage, under the key the
+    exact search found, ~0.85 to 0.95 up to duplicates: readable on the screen where the exact screen had the true program
+    first; clean plants unchanged (a word read exactly keeps its reading, so the letters can only rise).
+  Manuscript (run): the tolerance rescues words under every program; nothing of waves 1 and 2 turns readable.
+changes of the tool after an earlier look (known before this run):
+  none
+READABLE: up to duplicates >= 0.85 and exactly >= 0.7 of the letters written, words in order.
+Fixed before the first run from readings of old plants set beside the truth, in Latin (first words of paragraph 1):
+  1.00 / 0.93  truth to etple salii depecet popte cod alic ad e hocl   read  to etmpe salii demecet polte cod alic ad e hocl    readable
+  1.00 / 0.78  truth ine coici ecees isticne csecu ricu eomn ie c uo   read  ise coici ecees inticse csecu ricu eoms ie c uo     readable
+  0.92 / 0.76  truth u p p icia nsu a e ri a un e u na u e u a p a     read  u m d icia nsu m e ri d un d u nd u m u m a m       the edge
+  0.74 / 0.63  truth umd c run ttran s rn doi n m ultoc i am mai s     read  usu n dan teden c un dui n s artac i es sti c       not readable
+  0.69 / 0.48  truth i u ng it d i c e n hc i e nc i c u t u o r d     read  c u ni ci c i t e n fa d e nt i t u i u m a t       not readable
+(chance, a random key on the true settings: 0.17 to 0.33 up to duplicates).
+
+Plants (practical): with slips the exact reading reads ~0.70 of the letters (I261) and the second stage, under the key the
+  exact search found, ~0.85 to 0.95 up to duplicates: readable on the screen where the exact screen had the true program
+  first; clean plants unchanged (a word read exactly keeps its reading, so the letters can only rise).
+
+TRIAL: the plants `+slips` carry our model of the scribe's slips (4 % of the words one local error, F 0.1), not a measurement of the manuscript. Plants: 20; space: the fixed quarter (50 rows of the screen read).
+fixed fav          3 written 1295 | true key exact 1.000/0.925 second 1.000/0.925 (tolerant 0.995/0.919) | program given exact 0.996/0.921 second 0.996/0.921 (loose 0.996/0.921, tolerant 0.992/0.916), rescued 0 (loose 0) | reserve exact -1.1 tolerant -0.8 | screen first readable exact 1 second 1 loose 1 tolerant 1 | 631 s
+    truth  ito sacti pates leedasp esadet ciae smaa pa t epeea sa pp etits ac
+    second ito sacti mates peedasp esadet ciae spaa ma t emeea sa mp etits ac
+      #1 q2+thread4+item                    (true book) V   -4511.3 exact 0.996/0.921 second 0.996/0.921 loose 0.996/0.921 words 1.00->1.00 (1.00)
+      #2 q2+thread4+bench2+item                         V   -4513.5 exact 0.988/0.914 second 0.988/0.914 loose 0.988/0.914 words 1.00->1.00 (1.00)
+      #3 q2+opposite+thread4+item                       V   -5456.5 exact 0.890/0.807 second 0.945/0.853 loose 0.951/0.856 words 0.92->0.99 (1.00)
+      #4 q2+opposite+thread4+bench2+item                V   -5761.4 exact 0.340/0.316 second 0.385/0.358 loose 0.390/0.363 words 0.92->0.99 (1.00)
+fixed fav          2 written 1294 | true key exact 1.000/0.938 second 1.000/0.938 (tolerant 0.998/0.935) | program given exact 1.000/0.938 second 1.000/0.938 (loose 1.000/0.938, tolerant 0.998/0.935), rescued 0 (loose 0) | reserve exact +0.0 tolerant +0.0 | screen first readable exact 1 second 1 loose 1 tolerant 1 | 635 s
+    truth  eii dicat oesd ictmath ematic iama thes im e diapo dc ta ceeti am
+    second eii dicat oesd ictpath ematic iama thes im e diamo dc ta ceeti am
+      #1 q2+thread4+item                    (true book) V   -4575.2 exact 1.000/0.938 second 1.000/0.938 loose 1.000/0.938 words 1.00->1.00 (1.00)
+      #2 q2+thread4+bench2+item                         V   -4597.1 exact 0.968/0.913 second 0.968/0.913 loose 0.968/0.913 words 1.00->1.00 (1.00)
+      #3 q1+opposite+thread4+bench2+item                V   -5597.1 exact 0.699/0.645 second 0.762/0.704 loose 0.770/0.711 words 0.91->0.99 (1.00)
+      #4 q1+opposite+thread4+item                       V   -5621.1 exact 0.611/0.583 second 0.663/0.634 loose 0.668/0.639 words 0.91->0.99 (1.00)
+fixed fav          1 written 1255 | true key exact 1.000/0.927 second 1.000/0.927 (tolerant 0.995/0.922) | program given exact 1.000/0.927 second 1.000/0.927 (loose 1.000/0.927, tolerant 0.995/0.922), rescued 0 (loose 0) | reserve exact +0.0 tolerant +0.0 | screen first readable exact 1 second 1 loose 1 tolerant 1 | 641 s
+    truth  to etple salii depecet popte cod alic ad e hocl io o loci sd
+    second to etmpe salii demecet polte cod alic ad e hocl io o poci sd
+      #1 q2+thread4+item                    (true book) V   -4460.0 exact 1.000/0.927 second 1.000/0.927 loose 1.000/0.927 words 1.00->1.00 (1.00)
+      #2 q2+thread4+bench2+item                         V   -4473.4 exact 0.990/0.924 second 0.990/0.924 loose 0.990/0.924 words 1.00->1.00 (1.00)
+      #3 q2+opposite+thread4+bench2+item                V   -5579.1 exact 0.698/0.665 second 0.742/0.706 loose 0.756/0.720 words 0.88->0.97 (0.99)
+      #4 q1+opposite+thread4+item                       V   -5595.5 exact 0.516/0.508 second 0.567/0.558 loose 0.571/0.562 words 0.91->0.99 (1.00)
+fixed fav          4 written 1288 | true key exact 1.000/0.932 second 1.000/0.932 (tolerant 0.996/0.928) | program given exact 0.991/0.918 second 0.991/0.918 (loose 0.991/0.918, tolerant 0.987/0.914), rescued 0 (loose 0) | reserve exact -3.2 tolerant -3.6 | screen first readable exact 1 second 1 loose 1 tolerant 1 | 603 s
+    truth  ici disee mathe simetea tisese tsci ptat pa t etesd ic ti ssecd me
+    second ici disee mathe simetea tisese tsci ltat pa t etesd ic ti ssecd pe
+      #1 q2+thread4+item                    (true book) V   -4446.9 exact 0.991/0.918 second 0.991/0.918 loose 0.991/0.918 words 1.00->1.00 (1.00)
+      #2 q2+thread4+bench2+item                         V   -4468.8 exact 0.988/0.916 second 0.988/0.916 loose 0.988/0.916 words 1.00->1.00 (1.00)
+      #3 q1+thread4+bench2+item                         V   -5633.7 exact 0.703/0.672 second 0.749/0.714 loose 0.752/0.717 words 0.92->0.99 (1.00)
+      #4 q2+opposite+thread4+item                       V   -5797.3 exact 0.267/0.246 second 0.296/0.274 loose 0.304/0.283 words 0.88->0.98 (1.00)
+fixed fav          5 written 1312 | true key exact 1.000/0.931 second 1.000/0.931 (tolerant 0.998/0.928) | program given exact 0.971/0.905 second 0.971/0.905 (loose 0.971/0.905, tolerant 0.970/0.903), rescued 0 (loose 0) | reserve exact +52.3 tolerant +52.5 | screen first readable exact 1 second 1 loose 1 tolerant 1 | 600 s
+    truth  ise ltali setpe smtpeho cidica edeo misp ti s etpes et is occl ti
+    second ise mtami setue sutueho cidica edeo misu ti s etues et is occu ti
+      #1 q2+thread4+item                    (true book) V   -4600.0 exact 0.971/0.905 second 0.971/0.905 loose 0.971/0.905 words 1.00->1.00 (1.00)
+      #2 q2+thread4+bench2+item                         V   -4600.9 exact 0.939/0.881 second 0.939/0.881 loose 0.939/0.881 words 1.00->1.00 (1.00)
+      #3 q1+opposite+thread4+item                       V   -5934.0 exact 0.582/0.552 second 0.633/0.602 loose 0.640/0.609 words 0.89->0.99 (1.00)
+      #4 q2+opposite+thread4+item                       V   -5947.6 exact 0.369/0.329 second 0.408/0.365 loose 0.412/0.370 words 0.89->0.99 (1.00)
+fixed val         11 written 816 | true key exact 1.000/0.735 second 1.000/0.735 (tolerant 1.000/0.735) | program given exact 0.918/0.653 second 0.918/0.653 (loose 0.918/0.653, tolerant 0.918/0.653), rescued 0 (loose 0) | reserve exact -71.5 tolerant -71.5 | screen first readable exact None second None loose None tolerant None | 625 s
+    truth  es o in es s ec u n u rc o p es i
+    second em f in em p en i n t ic o d es i
+      #1 q2+thread4+bench2+item                         V   -2563.3 exact 0.891/0.630 second 0.891/0.630 loose 0.891/0.630 words 1.00->1.00 (1.00)
+      #2 q2+thread4+item                    (true book) V   -2609.9 exact 0.479/0.326 second 0.479/0.326 loose 0.479/0.326 words 1.00->1.00 (1.00)
+      #3 q1+opposite+thread4+bench2+item                V   -2664.0 exact 0.426/0.319 second 0.426/0.319 loose 0.426/0.319 words 1.00->1.00 (1.00)
+      #4 q3+opposite+thread4+item                       V   -2696.2 exact 0.374/0.235 second 0.374/0.235 loose 0.374/0.235 words 1.00->1.00 (1.00)
+fixed val         13 written 966 | true key exact 1.000/0.825 second 1.000/0.825 (tolerant 0.997/0.822) | program given exact 0.955/0.792 second 0.955/0.792 (loose 0.955/0.792, tolerant 0.952/0.789), rescued 0 (loose 0) | reserve exact +3.8 tolerant +3.4 | screen first readable exact None second None loose None tolerant None | 633 s
+    truth  me iise epip aniaisp tante taii nec no n pios o pi omne se
+    second me iise rtit aniaist pante taii neo no n tios c ti omne se
+      #1 q3+opposite+thread4+item                       V   -3408.7 exact 0.665/0.559 second 0.665/0.559 loose 0.665/0.559 words 1.00->1.00 (1.00)
+      #2 q4+thread4+bench2+item                         V   -3458.4 exact 0.253/0.203 second 0.253/0.203 loose 0.253/0.203 words 1.00->1.00 (1.00)
+      #3 q4+thread4+item                                V   -3460.9 exact 0.627/0.517 second 0.627/0.517 loose 0.627/0.517 words 1.00->1.00 (1.00)
+      #4 q3+thread4+item                                V   -3473.3 exact 0.424/0.308 second 0.424/0.308 loose 0.424/0.308 words 1.00->1.00 (1.00)
+fixed val         14 written 663 | true key exact 0.991/0.704 second 0.991/0.704 (tolerant 0.994/0.704) | program given exact 0.668/0.460 second 0.668/0.460 (loose 0.668/0.460, tolerant 0.667/0.459), rescued 0 (loose 0) | reserve exact -14.7 tolerant -3.2 | screen first readable exact None second None loose None tolerant None | 616 s
+    truth  i u ng it d i c e n hc i e nc i
+    second t u nt it i o r e n fi t e ns i
+      #1 q2+thread4+bench2+item                         V   -2197.7 exact 0.259/0.172 second 0.259/0.172 loose 0.259/0.172 words 1.00->1.00 (1.00)
+      #2 q2+thread4+item                    (true book) V   -2243.0 exact 0.401/0.232 second 0.401/0.232 loose 0.401/0.232 words 1.00->1.00 (1.00)
+      #3 q1+thread4+bench2+item                         V   -2258.8 exact 0.273/0.154 second 0.273/0.154 loose 0.273/0.154 words 1.00->1.00 (1.00)
+      #4 q4+thread4+bench2+item                         V   -2262.4 exact 0.281/0.179 second 0.281/0.179 loose 0.281/0.179 words 1.00->1.00 (1.00)
+fixed val         12 written 1121 | true key exact 1.000/0.817 second 1.000/0.817 (tolerant 0.991/0.809) | program given exact 0.817/0.690 second 0.817/0.690 (loose 0.817/0.690, tolerant 0.812/0.685), rescued 0 (loose 0) | reserve exact -62.9 tolerant -60.4 | screen first readable exact 3 second 3 loose 3 tolerant 3 | 689 s
+    truth  umd c run ttran s rn doi n m ultoc i am mai s
+    second usa n don teden c an dui n s ultus i es sti c
+      #1 q2+thread4+bench2+item                         V   -3877.1 exact 0.850/0.699 second 0.850/0.699 loose 0.850/0.699 words 1.00->1.00 (1.00)
+      #2 q1+opposite+thread4+item                       V   -3949.7 exact 0.783/0.647 second 0.783/0.647 loose 0.783/0.647 words 1.00->1.00 (1.00)
+      #3 q2+thread4+item                    (true book) V   -4191.6 exact 0.886/0.712 second 0.886/0.712 loose 0.886/0.712 words 1.00->1.00 (1.00)
+      #4 q1+opposite+thread4+bench2+item                V   -4400.3 exact 0.380/0.310 second 0.380/0.310 loose 0.380/0.310 words 1.00->1.00 (1.00)
+fixed fav+slips   41 written 1180 | true key exact 0.753/0.700 second 0.926/0.858 (tolerant 0.936/0.871) | program given exact 0.704/0.656 second 0.869/0.807 (loose 0.880/0.816, tolerant 0.881/0.818), rescued 61 (loose 65) | reserve exact +28.6 tolerant +35.8 | screen first readable exact None second 1 loose 1 tolerant 1 | 529 s
+    truth  isa sets icea citepo sstid icae deal te a cio is co pom ip
+    second isa sets idscea - sstid icae deal te a ciu is cu mum im
+      #1 q2+thread4+item                    (true book) V   -6649.5 exact 0.704/0.656 second 0.869/0.807 loose 0.880/0.816 words 0.78->0.95 (0.96)
+      #2 q2+thread4+bench2+item                         V   -6683.6 exact 0.707/0.657 second 0.871/0.808 loose 0.882/0.817 words 0.78->0.95 (0.96)
+      #3 q2+opposite+thread4+bench2+item                V   -7502.3 exact 0.147/0.112 second 0.210/0.169 loose 0.230/0.186 words 0.69->0.91 (0.95)
+      #4 q2+thread4+sign                                V   -7513.9 exact 0.442/0.403 second 0.548/0.501 loose 0.554/0.507 words 0.77->0.93 (0.94)
+fixed val         15 written 861 | true key exact 1.000/0.818 second 1.000/0.818 (tolerant 0.994/0.811) | program given exact 0.991/0.822 second 0.991/0.822 (loose 0.991/0.822, tolerant 0.985/0.815), rescued 0 (loose 0) | reserve exact -10.6 tolerant -10.6 | screen first readable exact 4 second 4 loose 4 tolerant 4 | 575 s
+    truth  a u ca bu a g r e c a e cu i bu
+    second r a ca bu r e r i c u i cu i bu
+      #1 q4+thread4+item                                V   -2905.3 exact 0.843/0.679 second 0.843/0.679 loose 0.843/0.679 words 1.00->1.00 (1.00)
+      #2 q3+thread4+item                                V   -2937.9 exact 0.822/0.653 second 0.822/0.653 loose 0.822/0.653 words 1.00->1.00 (1.00)
+      #3 q1+thread4+item                                V   -2948.4 exact 0.703/0.534 second 0.703/0.534 loose 0.703/0.534 words 1.00->1.00 (1.00)
+      #4 q4+opposite+thread4+bench2+item                V   -2951.5 exact 0.948/0.767 second 0.950/0.768 loose 0.950/0.768 words 0.99->1.00 (1.00)
+fixed fav+slips   42 written 1169 | true key exact 0.780/0.741 second 0.920/0.867 (tolerant 0.931/0.878) | program given exact 0.772/0.731 second 0.911/0.857 (loose 0.926/0.871, tolerant 0.922/0.867), rescued 51 (loose 57) | reserve exact +8.8 tolerant +11.0 | screen first readable exact None second 2 loose 1 tolerant 1 | 545 s
+    truth  tsi cdea liis miacl isipi itis cepi ts p aata m et cota ea
+    second tsi cdea doiis - isili itis celi ts p aata m et - ea
+      #1 q2+thread4+bench2+item                         V   -6416.3 exact 0.719/0.694 second 0.849/0.810 loose 0.861/0.822 words 0.80->0.93 (0.95)
+      #2 q2+thread4+item                    (true book) V   -6434.2 exact 0.772/0.731 second 0.911/0.857 loose 0.926/0.871 words 0.80->0.93 (0.95)
+      #3 q2+thread4+bench2+sign                         V   -7077.1 exact 0.251/0.222 second 0.300/0.263 loose 0.306/0.269 words 0.80->0.94 (0.95)
+      #4 q1+opposite+thread4+bench2+item                V   -7106.0 exact 0.387/0.368 second 0.471/0.450 loose 0.497/0.473 words 0.74->0.91 (0.95)
+fixed fav+slips   43 written 1171 | true key exact 0.722/0.669 second 0.912/0.850 (tolerant 0.937/0.877) | program given exact 0.717/0.664 second 0.907/0.845 (loose 0.933/0.869, tolerant 0.930/0.872), rescued 66 (loose 75) | reserve exact -2.0 tolerant -6.4 | screen first readable exact None second 1 loose 1 tolerant 1 | 544 s
+    truth  eto ciel acol icsadt rist icia etso li t dies et ta eihi is
+    second etio cieal aclil icisadt cridist icida etsp li t dies et tar eiigi -
+      #1 q2+thread4+item                    (true book) V   -6832.1 exact 0.717/0.664 second 0.907/0.845 loose 0.933/0.869 words 0.75->0.93 (0.95)
+      #2 q2+thread4+bench2+item                         V   -6848.2 exact 0.715/0.662 second 0.903/0.842 loose 0.923/0.861 words 0.75->0.93 (0.95)
+      #3 q2+thread4+bench2+sign                         V   -7467.5 exact 0.399/0.343 second 0.482/0.416 loose 0.497/0.430 words 0.76->0.91 (0.93)
+      #4 q2+thread4+sign                                V   -7633.5 exact 0.508/0.495 second 0.605/0.589 loose 0.620/0.604 words 0.76->0.91 (0.93)
+fixed fav+slips   44 written 1183 | true key exact 0.741/0.683 second 0.888/0.823 (tolerant 0.929/0.861) | program given exact 0.741/0.683 second 0.888/0.823 (loose 0.931/0.862, tolerant 0.929/0.861), rescued 51 (loose 66) | reserve exact +0.0 tolerant +0.0 | screen first readable exact None second 1 loose 1 tolerant 1 | 583 s
+    truth  iea deai mali setali ialor ior por ee t pri se ta liep as
+    second iea deai mali setampi ialor mor por ee t - se ta lisel as
+      #1 q2+thread4+bench2+item                         V   -6698.5 exact 0.741/0.683 second 0.888/0.823 loose 0.931/0.862 words 0.77->0.91 (0.95)
+      #2 q2+thread4+item                    (true book) V   -6698.9 exact 0.741/0.683 second 0.888/0.823 loose 0.931/0.862 words 0.77->0.91 (0.95)
+      #3 q2+thread4+sign                                V   -7198.7 exact 0.538/0.498 second 0.604/0.557 loose 0.630/0.582 words 0.79->0.90 (0.93)
+      #4 q1+opposite+thread4+item                       V   -7252.2 exact 0.513/0.473 second 0.632/0.589 loose 0.680/0.636 words 0.73->0.89 (0.95)
+fixed fav+slips   45 written 1147 | true key exact 0.772/0.716 second 0.943/0.873 (tolerant 0.970/0.903) | program given exact 0.772/0.716 second 0.943/0.873 (loose 0.971/0.900, tolerant 0.970/0.903), rescued 63 (loose 72) | reserve exact -1.1 tolerant +0.0 | screen first readable exact None second 1 loose 1 tolerant 1 | 598 s
+    truth  ic utes posi tuestl icet nonc otul ie u itiu se tt enpo ti
+    second - utes posi tuesto icet tnonc - ie u itiu se tt enol ti
+      #1 q2+thread4+bench2+item                         V   -6395.9 exact 0.716/0.682 second 0.869/0.826 loose 0.895/0.852 words 0.78->0.95 (0.98)
+      #2 q2+thread4+item                    (true book) V   -6411.1 exact 0.772/0.716 second 0.943/0.873 loose 0.971/0.900 words 0.78->0.95 (0.98)
+      #3 q2+opposite+thread4+bench2+item                V   -7071.3 exact 0.589/0.572 second 0.750/0.724 loose 0.791/0.765 words 0.72->0.92 (0.97)
+      #4 q2+opposite+thread4+item                       V   -7072.1 exact 0.589/0.572 second 0.750/0.724 loose 0.791/0.765 words 0.72->0.92 (0.97)
+fixed val+slips   52 written 863 | true key exact 0.691/0.552 second 0.868/0.674 (tolerant 0.891/0.686) | program given exact 0.586/0.479 second 0.735/0.577 (loose 0.764/0.597, tolerant 0.760/0.594), rescued 79 (loose 90) | reserve exact -8.2 tolerant +5.0 | screen first readable exact None second None loose None tolerant None | 591 s
+    truth  b e tp a ls i a te a ti i a p p
+    second s e te a ms i s ti s ti o s i b
+      #1 q4+find4+item                                  V   -7135.0 exact 0.279/0.206 second 0.351/0.244 loose 0.367/0.254 words 0.68->0.87 (0.90)
+      #2 q2+opposite+find4+item                         V   -7135.0 exact 0.279/0.206 second 0.351/0.244 loose 0.367/0.254 words 0.68->0.87 (0.90)
+      #3 q1+find4+item                                  V   -7135.0 exact 0.268/0.205 second 0.315/0.236 loose 0.330/0.247 words 0.68->0.87 (0.90)
+      #4 q1+opposite+find4+item                         V   -7135.0 exact 0.268/0.205 second 0.315/0.236 loose 0.330/0.247 words 0.68->0.87 (0.90)
+fixed val+slips   51 written 712 | true key exact 0.580/0.412 second 0.838/0.590 (tolerant 0.876/0.638) | program given exact 0.468/0.317 second 0.671/0.449 (loose 0.702/0.472, tolerant 0.701/0.493), rescued 104 (loose 115) | reserve exact -23.6 tolerant +44.2 | screen first readable exact None second None loose None tolerant None | 786 s
+    truth  epi spus si d eusuu er i t n ase pe r i ni
+    second epr spum - t eenemun er i t u sme pe r i -
+      #1 q1+thread4+sign                                V   -8731.8 exact 0.537/0.347 second 0.586/0.378 loose 0.586/0.378 words 0.83->0.92 (0.92)
+      #2 q1+thread4+bench2+sign                         V   -8731.8 exact 0.537/0.347 second 0.586/0.378 loose 0.586/0.378 words 0.83->0.92 (0.92)
+      #3 q4+opposite+thread4+bench2+sign                V   -8755.3 exact 0.503/0.364 second 0.548/0.395 loose 0.548/0.395 words 0.85->0.92 (0.94)
+      #4 q1+opposite+thread4+sign                       V   -8783.5 exact 0.588/0.417 second 0.654/0.463 loose 0.654/0.463 words 0.83->0.92 (0.93)
+fixed val+slips   53 written 524 | true key exact 0.565/0.403 second 0.840/0.567 (tolerant 0.876/0.586) | program given exact 0.195/0.122 second 0.296/0.164 (loose 0.307/0.172, tolerant 0.286/0.162), rescued 106 (loose 117) | reserve exact -83.1 tolerant -49.0 | screen first readable exact None second None loose None tolerant None | 734 s
+    truth  t e r i t i s b o n i t t e
+    second t m n e t - m i n a - t u -
+      #1 q2+thread4+sign                                V   -9152.3 exact 0.508/0.401 second 0.574/0.450 loose 0.580/0.454 words 0.83->0.92 (0.93)
+      #2 q4+opposite+thread4+bench2+sign                V   -9512.8 exact 0.490/0.389 second 0.624/0.496 loose 0.637/0.508 words 0.72->0.89 (0.91)
+      #3 q2+opposite+thread4+sign                       V   -9573.5 exact 0.490/0.309 second 0.531/0.336 loose 0.534/0.338 words 0.82->0.89 (0.89)
+      #4 q2+opposite+thread4+bench2+sign                V   -9622.2 exact 0.403/0.261 second 0.471/0.303 loose 0.500/0.313 words 0.72->0.82 (0.91)
+fixed val+slips   54 written 561 | true key exact 0.599/0.390 second 0.870/0.553 (tolerant 0.891/0.563) | program given exact 0.330/0.226 second 0.462/0.301 (loose 0.481/0.314, tolerant 0.474/0.298), rescued 98 (loose 111) | reserve exact -15.5 tolerant +19.2 | screen first readable exact None second None loose None tolerant None | 626 s
+    truth  eru tur rti s ied cuec om pe s ioc or po ris es
+    second era tar - m tem saes om pe m uos ta po rum pem
+      #1 q3+thread4+sign                                V   -8630.8 exact 0.558/0.333 second 0.663/0.398 loose 0.667/0.401 words 0.77->0.92 (0.93)
+      #2 q4+opposite+thread4+sign                       V   -8840.9 exact 0.342/0.214 second 0.362/0.225 loose 0.364/0.226 words 0.73->0.79 (0.79)
+      #3 q2+thread4+bench2+sign                         V   -8888.4 exact 0.446/0.234 second 0.496/0.264 loose 0.496/0.264 words 0.73->0.79 (0.79)
+      #4 q3+thread4+bench2+sign                         V   -8897.1 exact 0.428/0.258 second 0.469/0.275 loose 0.472/0.276 words 0.72->0.78 (0.79)
+fixed val+slips   55 written 742 | true key exact 0.675/0.526 second 0.858/0.656 (tolerant 0.902/0.695) | program given exact 0.465/0.361 second 0.535/0.408 (loose 0.551/0.419, tolerant 0.554/0.420), rescued 78 (loose 94) | reserve exact -25.3 tolerant +114.5 | screen first readable exact None second None loose None tolerant None | 614 s
+    truth  c o g at r i n a l i c o e t
+    second - e - st i s t - n e - s q -
+      #1 q2+thread4+sign                                V   -7924.5 exact 0.415/0.267 second 0.458/0.298 loose 0.458/0.298 words 0.84->0.92 (0.92)
+      #2 q2+thread4+bench2+sign                         V   -7981.2 exact 0.449/0.317 second 0.493/0.346 loose 0.493/0.346 words 0.84->0.91 (0.91)
+      #3 q4+thread4+bench2+sign                         V   -8159.2 exact 0.333/0.230 second 0.360/0.252 loose 0.360/0.252 words 0.83->0.89 (0.89)
+      #4 q2+opposite+thread4+bench2+sign                V   -8243.4 exact 0.372/0.286 second 0.416/0.318 loose 0.419/0.319 words 0.79->0.89 (0.89)
+
+summary, readable = up to duplicates >= 0.85 and exactly >= 0.7 (practical.py, unchanged):
+  fixed fav        exact: screen 5/5 [1, 1, 1, 1, 1], given 5, true key 5 | second: screen 5/5 [1, 1, 1, 1, 1], given 5, true key 5 | loose: screen 5/5 [1, 1, 1, 1, 1], given 5, true key 5 | tolerant: screen 5/5 [1, 1, 1, 1, 1], given 5, true key 5 | no draw 0
+                   program given back exact -> second: 0.996/0.921->0.996/0.921, 1.000/0.938->1.000/0.938, 1.000/0.927->1.000/0.927, 0.991/0.918->0.991/0.918, 0.971/0.905->0.971/0.905; second below exact 0; reserve exact / tolerant [(-1.1, -0.8), (0.0, 0.0), (0.0, 0.0), (-3.2, -3.6), (52.3, 52.5)]
+  fixed fav+slips  exact: screen 0/5 [], given 0, true key 0 | second: screen 5/5 [1, 1, 1, 1, 2], given 5, true key 5 | loose: screen 5/5 [1, 1, 1, 1, 1], given 5, true key 5 | tolerant: screen 5/5 [1, 1, 1, 1, 1], given 5, true key 5 | no draw 0
+                   program given back exact -> second: 0.704/0.656->0.869/0.807, 0.772/0.731->0.911/0.857, 0.717/0.664->0.907/0.845, 0.741/0.683->0.888/0.823, 0.772/0.716->0.943/0.873; second below exact 0; reserve exact / tolerant [(28.6, 35.8), (8.8, 11.0), (-2.0, -6.4), (0.0, 0.0), (-1.1, 0.0)]
+  fixed val        exact: screen 2/5 [3, 4], given 2, true key 5 | second: screen 2/5 [3, 4], given 2, true key 5 | loose: screen 2/5 [3, 4], given 2, true key 5 | tolerant: screen 2/5 [3, 4], given 2, true key 5 | no draw 0
+                   program given back exact -> second: 0.918/0.653->0.918/0.653, 0.955/0.792->0.955/0.792, 0.668/0.460->0.668/0.460, 0.817/0.690->0.817/0.690, 0.991/0.822->0.991/0.822; second below exact 0; reserve exact / tolerant [(-71.5, -71.5), (3.8, 3.4), (-14.7, -3.2), (-62.9, -60.4), (-10.6, -10.6)]
+  fixed val+slips  exact: screen 0/5 [], given 0, true key 0 | second: screen 0/5 [], given 0, true key 0 | loose: screen 0/5 [], given 0, true key 0 | tolerant: screen 0/5 [], given 0, true key 0 | no draw 0
+                   program given back exact -> second: 0.586/0.479->0.735/0.577, 0.468/0.317->0.671/0.449, 0.195/0.122->0.296/0.164, 0.330/0.226->0.462/0.301, 0.465/0.361->0.535/0.408; second below exact 0; reserve exact / tolerant [(-8.2, 5.0), (-23.6, 44.2), (-83.1, -49.0), (-15.5, 19.2), (-25.3, 114.5)]
