@@ -1,0 +1,176 @@
+  w3eifix_letter2_ep1              1754 programs      11.6 core-hours
+  w3eifix_letter3_ep1              5262 programs      34.8 core-hours
+  w3eifix_letter4_ep1             10524 programs      69.6 core-hours
+  w3eifix_letter2_em1              1580 programs      10.4 core-hours
+  w3eifix_letter3_em1              4740 programs      31.3 core-hours
+  w3eifix_letter4_em1              9480 programs      62.7 core-hours
+  w3eifix_letter2_ip1              1284 programs       8.5 core-hours
+  w3eifix_letter3_ip1              3852 programs      25.5 core-hours
+  w3eifix_letter4_ip1              7704 programs      50.9 core-hours
+  w3eifix_letter2_im1               890 programs       5.9 core-hours
+  w3eifix_letter3_im1              2670 programs      17.7 core-hours
+  w3eifix_letter4_im1              5340 programs      35.3 core-hours
+  w3eifix_letter2_opp               844 programs       5.6 core-hours
+  w3eifix_letter3_opp              2532 programs      16.7 core-hours
+  w3eifix_letter4_opp              5064 programs      33.5 core-hours
+  w3eifix_word2_ep1                 877 programs       2.4 core-hours
+  w3eifix_word3_ep1                1754 programs       4.8 core-hours
+  w3eifix_word4_ep1                2631 programs       7.2 core-hours
+  w3eifix_word2_em1                 790 programs       2.2 core-hours
+  w3eifix_word3_em1                1580 programs       4.3 core-hours
+  w3eifix_word4_em1                2370 programs       6.5 core-hours
+  w3eifix_word2_ip1                 642 programs       1.8 core-hours
+  w3eifix_word3_ip1                1284 programs       3.5 core-hours
+  w3eifix_word4_ip1                1926 programs       5.3 core-hours
+  w3eifix_word2_im1                 445 programs       1.2 core-hours
+  w3eifix_word3_im1                 890 programs       2.4 core-hours
+  w3eifix_word4_im1                1335 programs       3.7 core-hours
+  w3eifix_word2_opp                 422 programs       1.2 core-hours
+  w3eifix_word3_opp                 844 programs       2.3 core-hours
+  w3eifix_word4_opp                1266 programs       3.5 core-hours
+  w3eifix_line2_ep1                 877 programs       3.2 core-hours
+  w3eifix_line3_ep1                1754 programs       6.5 core-hours
+  w3eifix_line4_ep1                2631 programs       9.7 core-hours
+  w3eifix_line2_em1                 790 programs       2.9 core-hours
+  w3eifix_line3_em1                1580 programs       5.8 core-hours
+  w3eifix_line4_em1                2370 programs       8.8 core-hours
+  w3eifix_line2_ip1                 642 programs       2.4 core-hours
+  w3eifix_line3_ip1                1284 programs       4.7 core-hours
+  w3eifix_line4_ip1                1926 programs       7.1 core-hours
+  w3eifix_line2_im1                 445 programs       1.6 core-hours
+  w3eifix_line3_im1                 890 programs       3.3 core-hours
+  w3eifix_line4_im1                1335 programs       4.9 core-hours
+  w3eifix_line2_opp                 422 programs       1.6 core-hours
+  w3eifix_line3_opp                 844 programs       3.1 core-hours
+  w3eifix_line4_opp                1266 programs       4.7 core-hours
+  w3eicut_letter2_ep1              3120 programs      47.6 core-hours
+  w3eicut_letter3_ep1              9360 programs     142.7 core-hours
+  w3eicut_letter4_ep1             18720 programs     285.5 core-hours
+  w3eicut_letter2_em1              2840 programs      43.3 core-hours
+  w3eicut_letter3_em1              8520 programs     129.9 core-hours
+  w3eicut_letter4_em1             17040 programs     259.9 core-hours
+  w3eicut_letter2_ip1              3044 programs      46.4 core-hours
+  w3eicut_letter3_ip1              9132 programs     139.3 core-hours
+  w3eicut_letter4_ip1             18264 programs     278.5 core-hours
+  w3eicut_letter2_im1              1968 programs      30.0 core-hours
+  w3eicut_letter3_im1              5904 programs      90.0 core-hours
+  w3eicut_letter4_im1             11808 programs     180.1 core-hours
+  w3eicut_letter2_opp              1394 programs      21.3 core-hours
+  w3eicut_letter3_opp              4182 programs      63.8 core-hours
+  w3eicut_letter4_opp              8364 programs     127.6 core-hours
+  w3eicut_word2_ep1                1560 programs      17.5 core-hours
+  w3eicut_word3_ep1                3120 programs      34.9 core-hours
+  w3eicut_word4_ep1                4680 programs      52.4 core-hours
+  w3eicut_word2_em1                1420 programs      15.9 core-hours
+  w3eicut_word3_em1                2840 programs      31.8 core-hours
+  w3eicut_word4_em1                4260 programs      47.7 core-hours
+  w3eicut_word2_ip1                1522 programs      17.0 core-hours
+  w3eicut_word3_ip1                3044 programs      34.1 core-hours
+  w3eicut_word4_ip1                4566 programs      51.1 core-hours
+  w3eicut_word2_im1                 984 programs      11.0 core-hours
+  w3eicut_word3_im1                1968 programs      22.0 core-hours
+  w3eicut_word4_im1                2952 programs      33.0 core-hours
+  w3eicut_word2_opp                 697 programs       7.8 core-hours
+  w3eicut_word3_opp                1394 programs      15.6 core-hours
+  w3eicut_word4_opp                2091 programs      23.4 core-hours
+  w3eicut_line2_ep1                1560 programs      17.6 core-hours
+  w3eicut_line3_ep1                3120 programs      35.3 core-hours
+  w3eicut_line4_ep1                4680 programs      52.9 core-hours
+  w3eicut_line2_em1                1420 programs      16.1 core-hours
+  w3eicut_line3_em1                2840 programs      32.1 core-hours
+  w3eicut_line4_em1                4260 programs      48.2 core-hours
+  w3eicut_line2_ip1                1522 programs      17.2 core-hours
+  w3eicut_line3_ip1                3044 programs      34.4 core-hours
+  w3eicut_line4_ip1                4566 programs      51.6 core-hours
+  w3eicut_line2_im1                 984 programs      11.1 core-hours
+  w3eicut_line3_im1                1968 programs      22.2 core-hours
+  w3eicut_line4_im1                2952 programs      33.4 core-hours
+  w3eicut_line2_opp                 697 programs       7.9 core-hours
+  w3eicut_line3_opp                1394 programs      15.8 core-hours
+  w3eicut_line4_opp                2091 programs      23.6 core-hours
+  w3eistep_letter2_ep1             5760 programs      28.0 core-hours
+  w3eistep_letter3_ep1            17280 programs      84.0 core-hours
+  w3eistep_letter4_ep1            34560 programs     168.0 core-hours
+  w3eistep_letter2_em1             5652 programs      27.5 core-hours
+  w3eistep_letter3_em1            16956 programs      82.4 core-hours
+  w3eistep_letter4_em1            33912 programs     164.8 core-hours
+  w3eistep_letter2_ip1             3852 programs      18.7 core-hours
+  w3eistep_letter3_ip1            11556 programs      56.2 core-hours
+  w3eistep_letter4_ip1            23112 programs     112.3 core-hours
+  w3eistep_letter2_im1             2988 programs      14.5 core-hours
+  w3eistep_letter3_im1             8964 programs      43.6 core-hours
+  w3eistep_letter4_im1            17928 programs      87.2 core-hours
+  w3eistep_letter2_opp             4788 programs      23.3 core-hours
+  w3eistep_letter3_opp            14364 programs      69.8 core-hours
+  w3eistep_letter4_opp            28728 programs     139.7 core-hours
+  w3eistep_word2_ep1               2880 programs      15.4 core-hours
+  w3eistep_word3_ep1               5760 programs      30.9 core-hours
+  w3eistep_word4_ep1               8640 programs      46.3 core-hours
+  w3eistep_word2_em1               2826 programs      15.2 core-hours
+  w3eistep_word3_em1               5652 programs      30.3 core-hours
+  w3eistep_word4_em1               8478 programs      45.5 core-hours
+  w3eistep_word2_ip1               1926 programs      10.3 core-hours
+  w3eistep_word3_ip1               3852 programs      20.7 core-hours
+  w3eistep_word4_ip1               5778 programs      31.0 core-hours
+  w3eistep_word2_im1               1494 programs       8.0 core-hours
+  w3eistep_word3_im1               2988 programs      16.0 core-hours
+  w3eistep_word4_im1               4482 programs      24.0 core-hours
+  w3eistep_word2_opp               2394 programs      12.8 core-hours
+  w3eistep_word3_opp               4788 programs      25.7 core-hours
+  w3eistep_word4_opp               7182 programs      38.5 core-hours
+  w3eistep_line2_ep1               2880 programs      31.8 core-hours
+  w3eistep_line3_ep1               5760 programs      63.7 core-hours
+  w3eistep_line4_ep1               8640 programs      95.5 core-hours
+  w3eistep_line2_em1               2826 programs      31.2 core-hours
+  w3eistep_line3_em1               5652 programs      62.5 core-hours
+  w3eistep_line4_em1               8478 programs      93.7 core-hours
+  w3eistep_line2_ip1               1926 programs      21.3 core-hours
+  w3eistep_line3_ip1               3852 programs      42.6 core-hours
+  w3eistep_line4_ip1               5778 programs      63.9 core-hours
+  w3eistep_line2_im1               1494 programs      16.5 core-hours
+  w3eistep_line3_im1               2988 programs      33.0 core-hours
+  w3eistep_line4_im1               4482 programs      49.6 core-hours
+  w3eistep_line2_opp               2394 programs      26.5 core-hours
+  w3eistep_line3_opp               4788 programs      52.9 core-hours
+  w3eistep_line4_opp               7182 programs      79.4 core-hours
+  w3eistep_quarter_ep1            37269 programs     348.9 core-hours
+  w3eistep_quarter_em1            36819 programs     344.7 core-hours
+  w3eistep_quarter_ip1            25353 programs     237.3 core-hours
+  w3eistep_quarter_im1            17964 programs     168.2 core-hours
+  w3eistep_quarter_opp            33516 programs     313.7 core-hours
+  w3eidrive_quarter_ep1           20705 programs      94.9 core-hours
+  w3eidrive_quarter_em1           20455 programs      93.8 core-hours
+  w3eidrive_quarter_ip1           14085 programs      64.6 core-hours
+  w3eidrive_quarter_im1            9980 programs      45.7 core-hours
+  w3eidrive_quarter_opp           18620 programs      85.3 core-hours
+per kind x clock x period (all variations chosen):
+  fixed letter2              6352 programs      42.0 core-hours
+  fixed letter3             19056 programs     126.0 core-hours
+  fixed letter4             38112 programs     252.0 core-hours
+  fixed word2                3176 programs       8.7 core-hours
+  fixed word3                6352 programs      17.5 core-hours
+  fixed word4                9528 programs      26.2 core-hours
+  fixed line2                3176 programs      11.7 core-hours
+  fixed line3                6352 programs      23.5 core-hours
+  fixed line4                9528 programs      35.2 core-hours
+  cuts letter2              12366 programs     188.6 core-hours
+  cuts letter3              37098 programs     565.7 core-hours
+  cuts letter4              74196 programs    1131.5 core-hours
+  cuts word2                 6183 programs      69.2 core-hours
+  cuts word3                12366 programs     138.4 core-hours
+  cuts word4                18549 programs     207.6 core-hours
+  cuts line2                 6183 programs      69.9 core-hours
+  cuts line3                12366 programs     139.8 core-hours
+  cuts line4                18549 programs     209.7 core-hours
+  walks letter2             23040 programs     112.0 core-hours
+  walks letter3             69120 programs     336.0 core-hours
+  walks letter4            138240 programs     672.0 core-hours
+  walks word2               11520 programs      61.8 core-hours
+  walks word3               23040 programs     123.5 core-hours
+  walks word4               34560 programs     185.3 core-hours
+  walks line2               11520 programs     127.4 core-hours
+  walks line3               23040 programs     254.7 core-hours
+  walks line4               34560 programs     382.1 core-hours
+  walks quarter            150921 programs    1412.8 core-hours
+  driven quarter            83845 programs     384.3 core-hours
+everything chosen: 7315.1 core-hours

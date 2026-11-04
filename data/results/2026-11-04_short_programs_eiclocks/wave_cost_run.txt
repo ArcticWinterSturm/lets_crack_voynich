@@ -1,0 +1,79 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+# cheap fixed letter e+1             0.65 s, passes 1/8
+# cheap fixed letter e-1             0.56 s, passes 3/8
+# cheap fixed letter i+1             0.56 s, passes 1/8
+# cheap fixed letter i-1             0.43 s, passes 0/8
+# cheap fixed letter opposite        0.74 s, passes 3/8
+# cheap fixed word e+1               0.60 s, passes 2/8
+# cheap fixed word e-1               0.67 s, passes 2/8
+# cheap fixed word i+1               0.28 s, passes 0/8
+# cheap fixed word i-1               0.50 s, passes 0/8
+# cheap fixed word opposite          0.67 s, passes 2/8
+# cheap fixed line e+1               0.57 s, passes 2/8
+# cheap fixed line e-1               0.54 s, passes 1/8
+# cheap fixed line i+1               0.47 s, passes 1/8
+# cheap fixed line i-1               0.67 s, passes 1/8
+# cheap fixed line opposite          0.49 s, passes 3/8
+# cheap cuts letter e+1              0.23 s, passes 4/8
+# cheap cuts letter e-1              0.29 s, passes 5/8
+# cheap cuts letter i+1              0.39 s, passes 6/8
+# cheap cuts letter i-1              0.60 s, passes 6/8
+# cheap cuts letter opposite         0.63 s, passes 5/8
+# cheap cuts word e+1                0.42 s, passes 3/8
+# cheap cuts word e-1                0.44 s, passes 6/8
+# cheap cuts word i+1                0.35 s, passes 6/8
+# cheap cuts word i-1                0.73 s, passes 6/8
+# cheap cuts word opposite           0.77 s, passes 6/8
+# cheap cuts line e+1                0.15 s, passes 6/8
+# cheap cuts line e-1                0.47 s, passes 6/8
+# cheap cuts line i+1                0.36 s, passes 4/8
+# cheap cuts line i-1                0.76 s, passes 6/8
+# cheap cuts line opposite           0.52 s, passes 6/8
+# cheap walks letter e+1             2.15 s, passes 1/8
+# cheap walks letter e-1             2.02 s, passes 2/8
+# cheap walks letter i+1             1.94 s, passes 0/8
+# cheap walks letter i-1             2.33 s, passes 1/8
+# cheap walks letter opposite        1.93 s, passes 2/8
+# cheap walks word e+1               1.33 s, passes 0/8
+# cheap walks word e-1               3.97 s, passes 3/8
+# cheap walks word i+1               2.17 s, passes 0/8
+# cheap walks word i-1               1.35 s, passes 0/8
+# cheap walks word opposite          2.49 s, passes 1/8
+# cheap walks line e+1               2.42 s, passes 3/8
+# cheap walks line e-1               2.47 s, passes 2/8
+# cheap walks line i+1               1.91 s, passes 2/8
+# cheap walks line i-1               2.97 s, passes 1/8
+# cheap walks line opposite          2.24 s, passes 4/8
+# cheap walks quarter e+1            1.29 s, passes 3/8
+# cheap walks quarter e-1            1.04 s, passes 3/8
+# cheap walks quarter i+1            0.97 s, passes 2/8
+# cheap walks quarter i-1            1.08 s, passes 0/8
+# cheap walks quarter opposite       1.06 s, passes 3/8
+# cheap driven quarter e+1           1.08 s, passes 3/8
+# cheap driven quarter e-1           1.28 s, passes 2/8
+# cheap driven quarter i+1           1.22 s, passes 1/8
+# cheap driven quarter i-1           0.94 s, passes 2/8
+# cheap driven quarter opposite      1.07 s, passes 3/8
+# full cuts letter: [115, 63, 73] s
+# full cuts line: [56, 41, 75] s
+# full cuts word: [49, 73, 55] s
+# full driven quarter: [58, 58, 53] s
+# full fixed letter: [155, 137, 57] s
+# full fixed line: [69, 38, 84] s
+# full fixed word: [113, 65, 73] s
+# full walks letter: [133, 90, 85] s
+# full walks line: [134, 147, 93] s
+# full walks quarter: [202, 82, 93] s
+# full walks word: [100, 179, 232] s
+seconds a program per kind x clock (cheap + passing share x full):
+  ('cuts', 'letter'): 54.9,  # cheap 0.43 s, passes 0.65, full 84 s (n=3), peak 187 MB
+  ('cuts', 'line'): 40.7,  # cheap 0.45 s, passes 0.70, full 57 s (n=3), peak 187 MB
+  ('cuts', 'word'): 40.3,  # cheap 0.54 s, passes 0.68, full 59 s (n=3), peak 187 MB
+  ('driven', 'quarter'): 16.5,  # cheap 1.12 s, passes 0.28, full 56 s (n=3), peak 187 MB
+  ('fixed', 'letter'): 23.8,  # cheap 0.59 s, passes 0.20, full 116 s (n=3), peak 187 MB
+  ('fixed', 'line'): 13.3,  # cheap 0.55 s, passes 0.20, full 64 s (n=3), peak 187 MB
+  ('fixed', 'word'): 13.1,  # cheap 0.54 s, passes 0.15, full 84 s (n=3), peak 187 MB
+  ('walks', 'letter'): 17.5,  # cheap 2.07 s, passes 0.15, full 103 s (n=3), peak 187 MB
+  ('walks', 'line'): 39.8,  # cheap 2.40 s, passes 0.30, full 125 s (n=3), peak 187 MB
+  ('walks', 'quarter'): 35.7,  # cheap 1.09 s, passes 0.28, full 126 s (n=3), peak 196 MB
+  ('walks', 'word'): 19.3,  # cheap 2.26 s, passes 0.10, full 170 s (n=3), peak 196 MB

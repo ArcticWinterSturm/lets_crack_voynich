@@ -1,0 +1,368 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: short_programs_eiclock
+registered 2026-11-04T02:55:14Z before any measurement; rule sha256 5c43d4ab4f11de6109a13deb970de5aee9442eb9e3bb2aa09ae5db2b37a26164
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.short_programs.scoring.score_program",
+ "measure sha256": "abab8413706d3a9aa7c4e00ba3a26ee87e4d64a1dbe57927870b32521c3c5b90",
+ "name": "short_programs_eiclock",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "z >= 3",
+  "power": null,
+  "prediction": "Plants (ei_clock_practical.py, before this job goes to the pool): the true program with its clock readable at place 1 of the\n  screen over the families of wave 1 and wave 3; plants without a step read as before the clocks were added.\nf58r: as waves 1 and 2, gain_order grows with the letters read whatever the program. No program with z >= 3 on both\n  gains over its family is the expected answer; a candidate must then read a second page.",
+  "show": [
+   "gain_order",
+   "gain_words",
+   "gain_c_dealt",
+   "gain_c_atoms",
+   "z"
+  ]
+ },
+ "script": "short_programs_eiclock.py",
+ "script sha256": "0c499c72440614cd41bad4e2684e0da6539ac74b4c305c880f3ea652ed232975",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants (ei_clock_practical.py, before this job goes to the pool): the true program with its clock readable at place 1 of the
+    screen over the families of wave 1 and wave 3; plants without a step read as before the clocks were added.
+  f58r: as waves 1 and 2, gain_order grows with the letters read whatever the program. No program with z >= 3 on both
+    gains over its family is the expected answer; a candidate must then read a second page.
+changes of the tool after an earlier look (known before this run):
+  none
+q1+above+item~i+1@word:01          letters    21 DROPPED reads_too_little shape {'letters': 21, 'h1': 1.6909, 'h2': 0.5157, 'top2': 0.7619, 'again2': 1.0} 0.0s
+q1+thread4+item~i+1@word:01        letters    97 V -12091.85 C -3.4915 gain_order -87.1 gain_words -246.91 gain_c dealt -0.0782 atoms 0.0196 strict 1 73s
+q2+thread4+item~i+1@word:01        letters    97 V -11935.83 C -3.3332 gain_order 87.68 gain_words 61.1 gain_c dealt 0.0876 atoms 0.3233 strict 0 70s
+q3+thread4+item~i+1@word:01        letters    92 V -12046.4 C -3.3252 gain_order 99.02 gain_words -120.7 gain_c dealt 0.4312 atoms 0.2592 strict 0 69s
+q4+below+item~i+1@word:01          letters    26 DROPPED reads_too_little shape {'letters': 26, 'h1': 2.3028, 'h2': 0.4, 'top2': 0.5769, 'again2': 1.0} 1.0s
+q1+above+run~i+1@word:01           letters     1 DROPPED reads_too_little shape {'letters': 1, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q1+find1+item~i+1@word:01          letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 1.2772, 'h2': 0.0, 'top2': 0.8824, 'again2': 0.0} 0.0s
+q1+find4+item~i+1@word:01          letters    90 V -11954.52 C -3.2559 gain_order -34.05 gain_words -70.1 gain_c dealt 0.3619 atoms 0.4162 strict 0 78s
+q2+below+run~i+1@word:01           letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 1.8499, 'h2': 0.0, 'top2': 0.7059, 'again2': 0.0} 0.8s
+q2+find3+item~i+1@word:01          letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 2.2921, 'h2': 0.0, 'top2': 0.5789, 'again2': 0.0} 0.4s
+q2+thread4+run~i+1@word:01         letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.7s
+q3+find1+item~i+1@word:01          letters     4 DROPPED reads_too_little shape {'letters': 4, 'h1': 1.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q3+find4+item~i+1@word:01          letters    90 V -11962.91 C -3.2847 gain_order 1.91 gain_words -4.38 gain_c dealt 0.2068 atoms 0.6386 strict 0 77s
+q4+above+run~i+1@word:01           letters     4 DROPPED reads_too_little shape {'letters': 4, 'h1': 1.5, 'h2': 0.0, 'top2': 0.75, 'again2': 0.0} 0.0s
+q4+find1+item~i+1@word:01          letters     5 DROPPED reads_too_little shape {'letters': 5, 'h1': 1.5219, 'h2': 0.0, 'top2': 0.8, 'again2': 0.0} 0.0s
+q4+find4+item~i+1@word:01          letters    90 V -11954.68 C -3.2514 gain_order -24.95 gain_words -24.93 gain_c dealt 0.2818 atoms 0.553 strict 0 78s
+q1+above+opposite+item~i+1@word:01 letters    10 DROPPED reads_too_little shape {'letters': 10, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q1+below+opposite+item~i+1@word:01 letters    27 DROPPED reads_too_little shape {'letters': 27, 'h1': 2.5502, 'h2': 0.4, 'top2': 0.4815, 'again2': 1.0} 1.0s
+q1+thread4+bench2+item~i+1@word:01 letters   100 V -11900.78 C -3.4442 gain_order -5.81 gain_words 9.56 gain_c dealt 0.0813 atoms 0.3776 strict 1 79s
+q2+above+opposite+item~i+1@word:01 letters     4 DROPPED reads_too_little shape {'letters': 4, 'h1': 1.5, 'h2': 0.0, 'top2': 0.75, 'again2': 0.0} 0.0s
+q2+below+opposite+item~i+1@word:01 letters    26 DROPPED reads_too_little shape {'letters': 26, 'h1': 2.6418, 'h2': 0.4, 'top2': 0.4615, 'again2': 1.0} 1.1s
+q2+thread4+bench2+item~i+1@word:01 letters    99 V -11990.4 C -3.412 gain_order -152.46 gain_words -89.8 gain_c dealt -0.0371 atoms 0.2846 strict 0 79s
+q3+above+opposite+item~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q3+below+opposite+item~i+1@word:01 letters    26 DROPPED reads_too_little shape {'letters': 26, 'h1': 2.6418, 'h2': 0.4, 'top2': 0.4615, 'again2': 1.0} 0.9s
+q3+thread4+bench2+item~i+1@word:01 letters    95 V -11943.18 C -3.3934 gain_order 74.0 gain_words 102.08 gain_c dealt 0.0715 atoms 0.2447 strict 0 72s
+q4+below+bench2+item~i+1@word:01   letters    29 DROPPED reads_too_little shape {'letters': 29, 'h1': 2.7759, 'h2': 0.2857, 'top2': 0.4138, 'again2': 0.6667} 1.1s
+q4+opposite+thread4+item~i+1@word:01 letters    92 V -12051.7 C -3.4074 gain_order 111.93 gain_words 107.46 gain_c dealt 0.1142 atoms 0.2282 strict 0 68s
+q1+find1+run~i+1@word:01           letters     1 DROPPED reads_too_little shape {'letters': 1, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q1+find4+run~i+1@word:01           letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.2s
+q2+find3+run~i+1@word:01           letters    16 DROPPED reads_too_little shape {'letters': 16, 'h1': 1.7806, 'h2': 0.0, 'top2': 0.6875, 'again2': 0.0} 0.4s
+q3+find1+run~i+1@word:01           letters    11 DROPPED reads_too_little shape {'letters': 11, 'h1': 0.684, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q3+find4+run~i+1@word:01           letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.2s
+q4+find3+run~i+1@word:01           letters    16 DROPPED reads_too_little shape {'letters': 16, 'h1': 1.7806, 'h2': 0.0, 'top2': 0.6875, 'again2': 0.0} 0.4s
+q1+above+opposite+run~i+1@word:01  letters    10 DROPPED reads_too_little shape {'letters': 10, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q1+below+opposite+run~i+1@word:01  letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 2.1287, 'h2': 0.0, 'top2': 0.5789, 'again2': 0.0} 0.9s
+q1+find1+thread4+item~i+1@word:01  letters    62 V -12209.13 C -3.1448 gain_order 10.46 gain_words 28.78 gain_c dealt 0.3444 atoms 0.4581 strict 0 41s
+q1+find3+thread1+item~i+1@word:01  letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 2.1054, 'h2': 0.9183, 'top2': 0.7222, 'again2': 0.0} 0.1s
+q1+find4+thread1+item~i+1@word:01  letters    25 DROPPED reads_too_little shape {'letters': 25, 'h1': 2.6947, 'h2': 0.551, 'top2': 0.44, 'again2': 0.0} 0.5s
+q1+opposite+find3+item~i+1@word:01 letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 2.2921, 'h2': 0.0, 'top2': 0.5789, 'again2': 0.0} 0.3s
+q1+opposite+thread4+run~i+1@word:01 letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.6s
+q2+above+opposite+run~i+1@word:01  letters     4 DROPPED reads_too_little shape {'letters': 4, 'h1': 1.5, 'h2': 0.0, 'top2': 0.75, 'again2': 0.0} 0.0s
+q2+below+opposite+run~i+1@word:01  letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 1.8366, 'h2': 0.0, 'top2': 0.6471, 'again2': 0.0} 0.9s
+q2+find1+thread4+item~i+1@word:01  letters     8 DROPPED reads_too_little shape {'letters': 8, 'h1': 1.0613, 'h2': 0.0, 'top2': 0.875, 'again2': 0.0} 0.0s
+q2+find3+thread1+item~i+1@word:01  letters    22 DROPPED reads_too_little shape {'letters': 22, 'h1': 2.4233, 'h2': 0.6667, 'top2': 0.5455, 'again2': 0.0} 0.1s
+q2+find4+opposite+item~i+1@word:01 letters    10 DROPPED reads_too_little shape {'letters': 10, 'h1': 1.361, 'h2': 0.0, 'top2': 0.9, 'again2': 1.0} 0.0s
+q2+opposite+find1+item~i+1@word:01 letters     6 DROPPED reads_too_little shape {'letters': 6, 'h1': 1.9183, 'h2': 0.0, 'top2': 0.6667, 'again2': 0.0} 0.0s
+q2+opposite+find4+item~i+1@word:01 letters    90 V -11999.13 C -3.3083 gain_order -119.72 gain_words -15.98 gain_c dealt 0.2015 atoms 0.4047 strict 0 76s
+q2+thread4+bench2+run~i+1@word:01  letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.8s
+q3+above+opposite+run~i+1@word:01  letters     0 DROPPED reads_too_little shape {'letters': 0, 'h1': 0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 1.0} 0.0s
+q3+below+opposite+run~i+1@word:01  letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 2.0636, 'h2': 0.0, 'top2': 0.6471, 'again2': 0.0} 0.8s
+q3+find1+thread4+item~i+1@word:01  letters    27 DROPPED reads_too_little shape {'letters': 27, 'h1': 2.1427, 'h2': 0.4755, 'top2': 0.5185, 'again2': 0.6667} 0.0s
+q3+find3+thread1+item~i+1@word:01  letters    24 DROPPED reads_too_little shape {'letters': 24, 'h1': 2.5172, 'h2': 0.0, 'top2': 0.5, 'again2': 0.0} 0.1s
+q3+find4+opposite+item~i+1@word:01 letters    10 DROPPED reads_too_little shape {'letters': 10, 'h1': 1.361, 'h2': 0.0, 'top2': 0.9, 'again2': 1.0} 0.0s
+q3+opposite+find3+item~i+1@word:01 letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 2.2921, 'h2': 0.0, 'top2': 0.5789, 'again2': 0.0} 0.3s
+q3+opposite+thread4+run~i+1@word:01 letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.6s
+q4+above+opposite+run~i+1@word:01  letters     4 DROPPED reads_too_little shape {'letters': 4, 'h1': 1.5, 'h2': 0.0, 'top2': 0.75, 'again2': 0.0} 0.0s
+q4+below+opposite+run~i+1@word:01  letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 2.2544, 'h2': 0.0, 'top2': 0.5882, 'again2': 0.0} 0.9s
+q4+find3+thread1+item~i+1@word:01  letters    28 DROPPED reads_too_little shape {'letters': 28, 'h1': 2.4087, 'h2': 0.4, 'top2': 0.5357, 'again2': 0.0} 0.2s
+q4+find4+opposite+item~i+1@word:01 letters    10 DROPPED reads_too_little shape {'letters': 10, 'h1': 1.361, 'h2': 0.0, 'top2': 0.9, 'again2': 1.0} 0.0s
+q4+opposite+find3+item~i+1@word:01 letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 2.1868, 'h2': 0.0, 'top2': 0.5789, 'again2': 0.0} 0.4s
+q4+opposite+thread4+run~i+1@word:01 letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.6s
+q1+above+opposite+bench2+item~i+1@word:01 letters    10 DROPPED reads_too_little shape {'letters': 10, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q1+opposite+next2+above+item~i+1@word:01 letters    14 DROPPED reads_too_little shape {'letters': 14, 'h1': 2.2638, 'h2': 0.0, 'top2': 0.6429, 'again2': 1.0} 0.0s
+q1+opposite+next2+thread4+item~i+1@word:01 letters    68 V -12165.22 C -3.5976 gain_order 60.74 gain_words -17.33 gain_c dealt -0.1869 atoms -0.0361 strict 0 65s
+q1+opposite+opposite2+thread4+item~i+1@word:01 letters    61 V -12248.25 C -3.3558 gain_order None gain_words 42.99 gain_c dealt None atoms 0.2679 strict 1 64s
+q1+opposite+prev2+below+item~i+1@word:01 letters    28 DROPPED reads_too_little shape {'letters': 28, 'h1': 2.5465, 'h2': 0.3333, 'top2': 0.5, 'again2': 1.0} 0.9s
+q1+opposite+thread4+bench2+item~i+1@word:01 letters    98 V -11870.52 C -3.265 gain_order 80.57 gain_words 6.18 gain_c dealt 0.2094 atoms 0.4523 strict 0 77s
+q2+opposite+next2+above+item~i+1@word:01 letters    13 DROPPED reads_too_little shape {'letters': 13, 'h1': 0.9913, 'h2': 0.0, 'top2': 0.9231, 'again2': 0.0} 0.0s
+q2+opposite+next2+thread4+item~i+1@word:01 letters    64 DROPPED degenerate shape {'letters': 64, 'h1': 2.6299, 'h2': 0.79, 'top2': 0.5, 'again2': 0.1429} 0.8s
+q2+opposite+opposite2+thread4+item~i+1@word:01 letters    46 DROPPED reads_too_little shape {'letters': 46, 'h1': 2.7998, 'h2': 1.1111, 'top2': 0.4565, 'again2': 0.5} 0.8s
+q2+opposite+prev2+below+item~i+1@word:01 letters    26 DROPPED reads_too_little shape {'letters': 26, 'h1': 2.3028, 'h2': 0.4, 'top2': 0.5769, 'again2': 1.0} 0.8s
+q2+opposite+thread4+bench2+item~i+1@word:01 letters   103 V -11875.18 C -3.2997 gain_order -34.17 gain_words 71.84 gain_c dealt 0.247 atoms 0.4477 strict 0 72s
+q3+opposite+next2+above+item~i+1@word:01 letters     5 DROPPED reads_too_little shape {'letters': 5, 'h1': 1.5219, 'h2': 0.0, 'top2': 0.8, 'again2': 0.0} 0.0s
+q3+opposite+next2+thread4+item~i+1@word:01 letters    70 V -12220.77 C -3.3332 gain_order -95.09 gain_words -23.21 gain_c dealt 0.0885 atoms 0.2888 strict 5 70s
+q3+opposite+opposite2+thread4+item~i+1@word:01 letters    80 V -12074.8 C -3.2557 gain_order 187.51 gain_words 161.47 gain_c dealt 0.2866 atoms 0.143 strict 1 70s
+q3+opposite+prev2+below+item~i+1@word:01 letters    20 DROPPED reads_too_little shape {'letters': 20, 'h1': 2.3842, 'h2': 0.0, 'top2': 0.6, 'again2': 0.0} 0.9s
+q3+opposite+thread4+bench2+item~i+1@word:01 letters   103 V -11869.26 C -3.3835 gain_order 96.34 gain_words 65.62 gain_c dealt 0.2018 atoms 0.4331 strict 0 71s
+q4+below+opposite+bench2+item~i+1@word:01 letters    26 DROPPED reads_too_little shape {'letters': 26, 'h1': 2.3028, 'h2': 0.4, 'top2': 0.5769, 'again2': 1.0} 1.1s
+q4+opposite+next2+thread4+item~i+1@word:01 letters    51 DROPPED degenerate shape {'letters': 51, 'h1': 2.8636, 'h2': 0.7095, 'top2': 0.4706, 'again2': 0.2222} 0.9s
+q4+opposite+opposite2+thread4+item~i+1@word:01 letters    65 V -12280.89 C -3.2175 gain_order -153.91 gain_words -74.97 gain_c dealt 0.1866 atoms 0.2614 strict 4 75s
+q4+opposite+prev2+below+item~i+1@word:01 letters    21 DROPPED reads_too_little shape {'letters': 21, 'h1': 2.5275, 'h2': 0.0, 'top2': 0.5238, 'again2': 0.0} 0.9s
+q4+opposite+thread4+bench2+item~i+1@word:01 letters    95 V -11954.04 C -3.3072 gain_order 257.81 gain_words -3.65 gain_c dealt 0.3308 atoms 0.3013 strict 0 74s
+q1+find1+thread4+run~i+1@word:01   letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q1+find3+find4+item~i+1@word:01    letters    89 V -11997.12 C -3.2276 gain_order 78.83 gain_words -21.59 gain_c dealt 0.1878 atoms 0.8558 strict 0 67s
+q1+find4+above+run~i+1@word:01     letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 2.0636, 'h2': 0.0, 'top2': 0.6471, 'again2': 0.0} 0.2s
+q1+find4+find3+item~i+1@word:01    letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 2.1473, 'h2': 0.0, 'top2': 0.6111, 'again2': 0.0} 0.6s
+q1+opposite+find1+run~i+1@word:01  letters    13 DROPPED reads_too_little shape {'letters': 13, 'h1': 1.1982, 'h2': 0.0, 'top2': 0.8462, 'again2': 0.0} 0.0s
+q1+opposite+find4+run~i+1@word:01  letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.2s
+q2+find1+thread3+run~i+1@word:01   letters    11 DROPPED reads_too_little shape {'letters': 11, 'h1': 1.9808, 'h2': 0.0, 'top2': 0.5455, 'again2': 0.0} 0.0s
+q2+find3+below+run~i+1@word:01     letters    13 DROPPED reads_too_little shape {'letters': 13, 'h1': 0.8905, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.1s
+q2+find3+thread1+run~i+1@word:01   letters    25 DROPPED reads_too_little shape {'letters': 25, 'h1': 2.4178, 'h2': 0.5, 'top2': 0.6, 'again2': 0.0} 0.1s
+q2+find4+find1+item~i+1@word:01    letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 1.6122, 'h2': 0.0, 'top2': 0.8333, 'again2': 0.0} 0.6s
+q2+find4+opposite+run~i+1@word:01  letters     0 DROPPED reads_too_little shape {'letters': 0, 'h1': 0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 1.0} 0.0s
+q2+opposite+find1+run~i+1@word:01  letters     5 DROPPED reads_too_little shape {'letters': 5, 'h1': 1.5219, 'h2': 0.0, 'top2': 0.8, 'again2': 0.0} 0.0s
+q2+opposite+find4+run~i+1@word:01  letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.3s
+q3+find1+thread4+run~i+1@word:01   letters     4 DROPPED reads_too_little shape {'letters': 4, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q3+find3+find4+item~i+1@word:01    letters    89 V -11981.75 C -3.2428 gain_order 15.29 gain_words 71.42 gain_c dealt 0.2826 atoms 0.6574 strict 0 62s
+q3+find4+above+run~i+1@word:01     letters    16 DROPPED reads_too_little shape {'letters': 16, 'h1': 2.2806, 'h2': 0.0, 'top2': 0.625, 'again2': 0.0} 0.2s
+q3+find4+find3+item~i+1@word:01    letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 2.1473, 'h2': 0.0, 'top2': 0.6111, 'again2': 0.0} 0.4s
+q3+find4+thread1+run~i+1@word:01   letters    28 DROPPED reads_too_little shape {'letters': 28, 'h1': 3.006, 'h2': 0.0, 'top2': 0.3571, 'again2': 0.0} 0.5s
+q3+opposite+find4+run~i+1@word:01  letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.3s
+q4+find1+thread3+run~i+1@word:01   letters    11 DROPPED reads_too_little shape {'letters': 11, 'h1': 1.9808, 'h2': 0.0, 'top2': 0.5455, 'again2': 0.0} 0.1s
+q4+find3+thread1+run~i+1@word:01   letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 2.8163, 'h2': 0.0, 'top2': 0.5, 'again2': 0.0} 0.2s
+q4+find4+find1+item~i+1@word:01    letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 2.5941, 'h2': 0.0, 'top2': 0.5, 'again2': 0.0} 0.6s
+q4+find4+opposite+run~i+1@word:01  letters     0 DROPPED reads_too_little shape {'letters': 0, 'h1': 0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 1.0} 0.0s
+q4+opposite+find1+run~i+1@word:01  letters     3 DROPPED reads_too_little shape {'letters': 3, 'h1': 0.9183, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q4+opposite+find4+run~i+1@word:01  letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.2s
+q1+below+opposite+bench2+run~i+1@word:01 letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 2.1287, 'h2': 0.0, 'top2': 0.5789, 'again2': 0.0} 1.1s
+q1+find1+opposite+thread4+item~i+1@word:01 letters    14 DROPPED reads_too_little shape {'letters': 14, 'h1': 1.2638, 'h2': 0.0, 'top2': 0.9286, 'again2': 0.0} 0.0s
+q1+find1+thread4+bench2+item~i+1@word:01 letters    62 V -12209.13 C -3.1448 gain_order 228.7 gain_words -6.88 gain_c dealt 0.5528 atoms 0.4358 strict 0 47s
+q1+find3+below+opposite+item~i+1@word:01 letters     8 DROPPED reads_too_little shape {'letters': 8, 'h1': 1.5488, 'h2': 0.0, 'top2': 0.75, 'again2': 0.0} 0.1s
+q1+find3+opposite+thread1+item~i+1@word:01 letters    52 DROPPED degenerate shape {'letters': 52, 'h1': 2.1097, 'h2': 0.5348, 'top2': 0.7308, 'again2': 0.4545} 0.2s
+q1+find4+above+bench2+item~i+1@word:01 letters    40 DROPPED reads_too_little shape {'letters': 40, 'h1': 2.9828, 'h2': 0.2642, 'top2': 0.4, 'again2': 0.5} 0.5s
+q1+find4+opposite+bench2+item~i+1@word:01 letters    11 DROPPED reads_too_little shape {'letters': 11, 'h1': 1.6858, 'h2': 0.0, 'top2': 0.7273, 'again2': 0.0} 0.2s
+q1+find4+thread1+bench2+item~i+1@word:01 letters    25 DROPPED reads_too_little shape {'letters': 25, 'h1': 2.6947, 'h2': 0.551, 'top2': 0.44, 'again2': 0.0} 0.7s
+q1+opposite+find1+thread4+item~i+1@word:01 letters    27 DROPPED reads_too_little shape {'letters': 27, 'h1': 2.1427, 'h2': 0.4755, 'top2': 0.5185, 'again2': 0.6667} 0.0s
+q1+opposite+find4+above+item~i+1@word:01 letters    21 DROPPED reads_too_little shape {'letters': 21, 'h1': 2.2011, 'h2': 0.0, 'top2': 0.5714, 'again2': 0.0} 0.2s
+q1+opposite+next2+above+run~i+1@word:01 letters     4 DROPPED reads_too_little shape {'letters': 4, 'h1': 1.5, 'h2': 0.0, 'top2': 0.75, 'again2': 0.0} 0.0s
+q1+opposite+next2+find1+item~i+1@word:01 letters     4 DROPPED reads_too_little shape {'letters': 4, 'h1': 1.5, 'h2': 0.0, 'top2': 0.75, 'again2': 0.0} 0.0s
+q1+opposite+next2+find4+item~i+1@word:01 letters   177 V -11641.04 C -3.4633 gain_order -98.54 gain_words -0.83 gain_c dealt 0.1631 atoms 0.4178 strict 0 84s
+q1+opposite+opposite2+below+run~i+1@word:01 letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 2.419, 'h2': 0.0, 'top2': 0.5294, 'again2': 0.0} 1.0s
+q1+opposite+opposite2+find3+item~i+1@word:01 letters    24 DROPPED reads_too_little shape {'letters': 24, 'h1': 2.2347, 'h2': 0.0, 'top2': 0.625, 'again2': 0.0} 0.4s
+q1+opposite+opposite2+thread4+run~i+1@word:01 letters    13 DROPPED reads_too_little shape {'letters': 13, 'h1': 0.8905, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.8s
+q1+opposite+prev2+find1+item~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 2.0131, 'h2': 0.0, 'top2': 0.6667, 'again2': 0.0} 0.0s
+q1+opposite+prev2+find4+item~i+1@word:01 letters   177 V -11669.62 C -3.5007 gain_order -19.2 gain_words 8.49 gain_c dealt 0.2666 atoms 0.364 strict 0 85s
+q1+opposite+thread4+bench2+run~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 0.971, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 1.0s
+q2+find1+opposite+thread3+item~i+1@word:01 letters     3 DROPPED reads_too_little shape {'letters': 3, 'h1': 0.9183, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q2+find3+below+bench2+item~i+1@word:01 letters    39 DROPPED reads_too_little shape {'letters': 39, 'h1': 2.848, 'h2': 0.6722, 'top2': 0.4359, 'again2': 0.0} 0.1s
+q2+find3+opposite+bench2+item~i+1@word:01 letters     1 DROPPED reads_too_little shape {'letters': 1, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q2+find3+thread1+bench2+item~i+1@word:01 letters    23 DROPPED reads_too_little shape {'letters': 23, 'h1': 2.914, 'h2': 0.0, 'top2': 0.4348, 'again2': 0.0} 0.1s
+q2+find4+above+opposite+item~i+1@word:01 letters    23 DROPPED reads_too_little shape {'letters': 23, 'h1': 3.0623, 'h2': 0.0, 'top2': 0.3913, 'again2': 0.0} 0.2s
+q2+find4+opposite+thread1+item~i+1@word:01 letters    35 DROPPED reads_too_little shape {'letters': 35, 'h1': 2.5032, 'h2': 0.4591, 'top2': 0.6, 'again2': 0.0} 0.7s
+q2+opposite+find1+thread3+item~i+1@word:01 letters     7 DROPPED reads_too_little shape {'letters': 7, 'h1': 1.3788, 'h2': 0.0, 'top2': 0.8571, 'again2': 0.0} 0.0s
+q2+opposite+find3+thread1+item~i+1@word:01 letters    29 DROPPED reads_too_little shape {'letters': 29, 'h1': 2.0697, 'h2': 0.3333, 'top2': 0.7241, 'again2': 0.0} 0.2s
+q2+opposite+find4+opposite+item~i+1@word:01 letters    10 DROPPED reads_too_little shape {'letters': 10, 'h1': 1.361, 'h2': 0.0, 'top2': 0.9, 'again2': 1.0} 0.0s
+q2+opposite+next2+above+run~i+1@word:01 letters     1 DROPPED reads_too_little shape {'letters': 1, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q2+opposite+next2+find3+item~i+1@word:01 letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 2.1213, 'h2': 0.0, 'top2': 0.5789, 'again2': 0.0} 0.3s
+q2+opposite+next2+thread4+run~i+1@word:01 letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.8s
+q2+opposite+opposite2+find1+item~i+1@word:01 letters     5 DROPPED reads_too_little shape {'letters': 5, 'h1': 1.5219, 'h2': 0.0, 'top2': 0.8, 'again2': 0.0} 0.0s
+q2+opposite+opposite2+find4+item~i+1@word:01 letters   177 V -11629.64 C -3.4378 gain_order 40.31 gain_words -0.47 gain_c dealt 0.3054 atoms 0.5216 strict 0 94s
+q2+opposite+prev2+below+run~i+1@word:01 letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 2.0636, 'h2': 0.0, 'top2': 0.6471, 'again2': 0.0} 1.1s
+q2+opposite+prev2+find3+item~i+1@word:01 letters    26 DROPPED reads_too_little shape {'letters': 26, 'h1': 2.0109, 'h2': 0.4, 'top2': 0.6538, 'again2': 1.0} 0.4s
+q2+opposite+prev2+thread4+run~i+1@word:01 letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.7s
+q3+below+opposite+bench2+run~i+1@word:01 letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 2.0636, 'h2': 0.0, 'top2': 0.6471, 'again2': 0.0} 1.2s
+q3+find3+below+bench2+item~i+1@word:01 letters    63 DROPPED degenerate shape {'letters': 63, 'h1': 3.0694, 'h2': 0.8, 'top2': 0.4127, 'again2': 0.0} 0.1s
+q3+find3+opposite+bench2+item~i+1@word:01 letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 2.1287, 'h2': 0.0, 'top2': 0.5789, 'again2': 0.0} 0.1s
+q3+find3+thread1+bench2+item~i+1@word:01 letters    24 DROPPED reads_too_little shape {'letters': 24, 'h1': 2.751, 'h2': 0.0, 'top2': 0.5, 'again2': 0.0} 0.2s
+q3+find4+above+opposite+item~i+1@word:01 letters    37 DROPPED reads_too_little shape {'letters': 37, 'h1': 2.4182, 'h2': 0.2504, 'top2': 0.4865, 'again2': 0.4} 0.2s
+q3+find4+opposite+thread1+item~i+1@word:01 letters    30 DROPPED reads_too_little shape {'letters': 30, 'h1': 2.4662, 'h2': 0.0, 'top2': 0.5333, 'again2': 0.0} 0.6s
+q3+opposite+find3+thread1+item~i+1@word:01 letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 1.8638, 'h2': 0.9183, 'top2': 0.7778, 'again2': 0.0} 0.2s
+q3+opposite+find4+opposite+item~i+1@word:01 letters    10 DROPPED reads_too_little shape {'letters': 10, 'h1': 1.361, 'h2': 0.0, 'top2': 0.9, 'again2': 1.0} 0.0s
+q3+opposite+next2+above+run~i+1@word:01 letters     4 DROPPED reads_too_little shape {'letters': 4, 'h1': 1.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q3+opposite+next2+find1+item~i+1@word:01 letters    10 DROPPED reads_too_little shape {'letters': 10, 'h1': 1.571, 'h2': 0.0, 'top2': 0.8, 'again2': 0.0} 0.0s
+q3+opposite+next2+find4+item~i+1@word:01 letters   177 V -11669.62 C -3.5007 gain_order -50.37 gain_words 32.78 gain_c dealt 0.1597 atoms 0.3412 strict 0 81s
+q3+opposite+opposite2+below+run~i+1@word:01 letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 1.8499, 'h2': 0.0, 'top2': 0.7059, 'again2': 0.0} 0.9s
+q3+opposite+opposite2+find3+item~i+1@word:01 letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 2.2921, 'h2': 0.0, 'top2': 0.5789, 'again2': 0.0} 0.4s
+q3+opposite+opposite2+thread4+run~i+1@word:01 letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.8s
+q3+opposite+prev2+below+run~i+1@word:01 letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 2.3243, 'h2': 0.0, 'top2': 0.5882, 'again2': 0.0} 0.9s
+q3+opposite+prev2+find3+item~i+1@word:01 letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 2.2921, 'h2': 0.0, 'top2': 0.5789, 'again2': 0.0} 0.4s
+q3+opposite+prev2+thread4+run~i+1@word:01 letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.9s
+q4+above+opposite+bench2+run~i+1@word:01 letters     4 DROPPED reads_too_little shape {'letters': 4, 'h1': 1.5, 'h2': 0.0, 'top2': 0.75, 'again2': 0.0} 0.0s
+q4+find1+opposite+thread3+item~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 2.1493, 'h2': 1.0, 'top2': 0.6, 'again2': 0.0} 0.0s
+q4+find3+below+opposite+item~i+1@word:01 letters    22 DROPPED reads_too_little shape {'letters': 22, 'h1': 2.1358, 'h2': 0.551, 'top2': 0.6364, 'again2': 0.0} 0.0s
+q4+find3+opposite+thread1+item~i+1@word:01 letters    21 DROPPED reads_too_little shape {'letters': 21, 'h1': 1.7763, 'h2': 0.0, 'top2': 0.7619, 'again2': 0.0} 0.1s
+q4+find4+above+bench2+item~i+1@word:01 letters    21 DROPPED reads_too_little shape {'letters': 21, 'h1': 2.9278, 'h2': 0.0, 'top2': 0.381, 'again2': 0.0} 0.5s
+q4+find4+opposite+bench2+item~i+1@word:01 letters    11 DROPPED reads_too_little shape {'letters': 11, 'h1': 1.6858, 'h2': 0.0, 'top2': 0.7273, 'again2': 0.0} 0.1s
+q4+find4+thread1+bench2+item~i+1@word:01 letters    47 DROPPED reads_too_little shape {'letters': 47, 'h1': 2.9357, 'h2': 0.7, 'top2': 0.4043, 'again2': 0.3333} 0.8s
+q4+opposite+find1+thread4+item~i+1@word:01 letters     3 DROPPED reads_too_little shape {'letters': 3, 'h1': 1.585, 'h2': 0.0, 'top2': 0.6667, 'again2': 0.0} 0.0s
+q4+opposite+find3+thread1+item~i+1@word:01 letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 2.4739, 'h2': 0.0, 'top2': 0.6111, 'again2': 0.0} 0.1s
+q4+opposite+find4+opposite+item~i+1@word:01 letters    10 DROPPED reads_too_little shape {'letters': 10, 'h1': 1.361, 'h2': 0.0, 'top2': 0.9, 'again2': 1.0} 0.0s
+q4+opposite+next2+below+run~i+1@word:01 letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 2.2544, 'h2': 0.0, 'top2': 0.5882, 'again2': 0.0} 0.9s
+q4+opposite+next2+find4+item~i+1@word:01 letters    90 V -11966.53 C -3.3151 gain_order -32.24 gain_words -39.71 gain_c dealt 0.1889 atoms 0.3787 strict 0 76s
+q4+opposite+opposite2+below+run~i+1@word:01 letters    16 DROPPED reads_too_little shape {'letters': 16, 'h1': 1.749, 'h2': 0.0, 'top2': 0.75, 'again2': 0.0} 0.8s
+q4+opposite+opposite2+find3+item~i+1@word:01 letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 1.8129, 'h2': 0.0, 'top2': 0.7368, 'again2': 0.0} 0.4s
+q4+opposite+opposite2+thread4+run~i+1@word:01 letters    13 DROPPED reads_too_little shape {'letters': 13, 'h1': 0.8905, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.7s
+q4+opposite+prev2+below+run~i+1@word:01 letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 1.9689, 'h2': 0.0, 'top2': 0.7059, 'again2': 0.0} 0.9s
+q4+opposite+prev2+find3+item~i+1@word:01 letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 1.9785, 'h2': 0.0, 'top2': 0.5789, 'again2': 0.0} 0.3s
+q4+opposite+prev2+thread4+run~i+1@word:01 letters    13 DROPPED reads_too_little shape {'letters': 13, 'h1': 0.8905, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.8s
+q1+find1+find4+run~i+1@word:01     letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.2s
+q1+find4+find1+run~i+1@word:01     letters     7 DROPPED reads_too_little shape {'letters': 7, 'h1': 2.2359, 'h2': 0.0, 'top2': 0.5714, 'again2': 0.0} 0.7s
+q2+find1+find4+run~i+1@word:01     letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.2s
+q2+find4+find1+run~i+1@word:01     letters     8 DROPPED reads_too_little shape {'letters': 8, 'h1': 2.1556, 'h2': 0.0, 'top2': 0.625, 'again2': 0.0} 0.6s
+q3+find1+find4+run~i+1@word:01     letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.3s
+q3+find4+find1+run~i+1@word:01     letters    24 DROPPED reads_too_little shape {'letters': 24, 'h1': 1.8454, 'h2': 0.0, 'top2': 0.7917, 'again2': 0.0} 0.6s
+q4+find1+find4+run~i+1@word:01     letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.3s
+q4+find4+find1+run~i+1@word:01     letters    24 DROPPED reads_too_little shape {'letters': 24, 'h1': 1.8454, 'h2': 0.0, 'top2': 0.7917, 'again2': 0.0} 0.7s
+q1+find1+find4+above+item~i+1@word:01 letters     4 DROPPED reads_too_little shape {'letters': 4, 'h1': 1.5, 'h2': 0.0, 'top2': 0.75, 'again2': 0.0} 0.0s
+q1+find1+opposite+find1+item~i+1@word:01 letters    12 DROPPED reads_too_little shape {'letters': 12, 'h1': 1.2516, 'h2': 0.0, 'top2': 0.8333, 'again2': 0.0} 0.0s
+q1+find1+opposite+thread4+run~i+1@word:01 letters     4 DROPPED reads_too_little shape {'letters': 4, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q1+find1+thread4+bench2+run~i+1@word:01 letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.1s
+q1+find3+below+opposite+run~i+1@word:01 letters     0 DROPPED reads_too_little shape {'letters': 0, 'h1': 0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 1.0} 0.0s
+q1+find3+opposite+bench2+run~i+1@word:01 letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 2.1287, 'h2': 0.0, 'top2': 0.5789, 'again2': 0.0} 0.0s
+q1+find3+opposite+find4+item~i+1@word:01 letters   111 V -12165.89 C -3.3983 gain_order 49.73 gain_words -73.4 gain_c dealt 0.2133 atoms 0.6329 strict 0 77s
+q1+find3+thread1+bench2+run~i+1@word:01 letters    11 DROPPED reads_too_little shape {'letters': 11, 'h1': 2.0495, 'h2': 0.0, 'top2': 0.6364, 'again2': 0.0} 0.2s
+q1+find4+above+opposite+run~i+1@word:01 letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 1.778, 'h2': 0.0, 'top2': 0.7059, 'again2': 0.0} 0.2s
+q1+find4+find3+thread1+item~i+1@word:01 letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 1.2332, 'h2': 0.0, 'top2': 0.8889, 'again2': 0.0} 0.1s
+q1+find4+opposite+find1+item~i+1@word:01 letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 2.128, 'h2': 0.0, 'top2': 0.6667, 'again2': 0.0} 0.6s
+q1+find4+opposite+find4+item~i+1@word:01 letters   161 V -12089.19 C -3.472 gain_order 107.17 gain_words -8.35 gain_c dealt 0.2256 atoms 0.5458 strict 0 79s
+q1+find4+thread1+bench2+run~i+1@word:01 letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 2.1972, 'h2': 1.0, 'top2': 0.6111, 'again2': 0.0} 0.6s
+q1+opposite+find1+thread4+run~i+1@word:01 letters     4 DROPPED reads_too_little shape {'letters': 4, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q1+opposite+find3+thread1+run~i+1@word:01 letters    14 DROPPED reads_too_little shape {'letters': 14, 'h1': 2.7534, 'h2': 0.0, 'top2': 0.5, 'again2': 0.0} 0.1s
+q1+opposite+find4+find1+item~i+1@word:01 letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 2.2391, 'h2': 0.0, 'top2': 0.6111, 'again2': 0.0} 0.6s
+q1+opposite+find4+thread1+run~i+1@word:01 letters    28 DROPPED reads_too_little shape {'letters': 28, 'h1': 3.006, 'h2': 0.0, 'top2': 0.3571, 'again2': 0.0} 0.5s
+q1+opposite+next2+find3+run~i+1@word:01 letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 1.9987, 'h2': 0.0, 'top2': 0.6471, 'again2': 0.0} 0.4s
+q1+opposite+opposite2+find1+run~i+1@word:01 letters     3 DROPPED reads_too_little shape {'letters': 3, 'h1': 0.9183, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q1+opposite+opposite2+find4+run~i+1@word:01 letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.2s
+q1+opposite+prev2+find3+run~i+1@word:01 letters    17 DROPPED reads_too_little shape {'letters': 17, 'h1': 1.9987, 'h2': 0.0, 'top2': 0.6471, 'again2': 0.0} 0.4s
+q2+find1+find4+above+item~i+1@word:01 letters     6 DROPPED reads_too_little shape {'letters': 6, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q2+find1+opposite+find1+item~i+1@word:01 letters     5 DROPPED reads_too_little shape {'letters': 5, 'h1': 1.5219, 'h2': 0.0, 'top2': 0.8, 'again2': 0.0} 0.0s
+q2+find1+opposite+thread3+run~i+1@word:01 letters     2 DROPPED reads_too_little shape {'letters': 2, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q2+find3+below+bench2+run~i+1@word:01 letters    13 DROPPED reads_too_little shape {'letters': 13, 'h1': 0.8905, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.1s
+q2+find3+find4+thread1+item~i+1@word:01 letters    25 DROPPED reads_too_little shape {'letters': 25, 'h1': 2.6529, 'h2': 0.0, 'top2': 0.48, 'again2': 0.4} 0.0s
+q2+find3+opposite+find3+item~i+1@word:01 letters    28 DROPPED reads_too_little shape {'letters': 28, 'h1': 2.1226, 'h2': 0.4, 'top2': 0.6071, 'again2': 1.0} 0.3s
+q2+find3+opposite+thread1+run~i+1@word:01 letters    14 DROPPED reads_too_little shape {'letters': 14, 'h1': 1.8322, 'h2': 0.0, 'top2': 0.7857, 'again2': 0.0} 0.2s
+q2+find4+above+bench2+run~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 2.0131, 'h2': 0.0, 'top2': 0.6667, 'again2': 0.0} 0.5s
+q2+find4+find1+opposite+item~i+1@word:01 letters     5 DROPPED reads_too_little shape {'letters': 5, 'h1': 1.5219, 'h2': 0.0, 'top2': 0.8, 'again2': 0.0} 0.0s
+q2+find4+find1+thread4+item~i+1@word:01 letters    31 DROPPED reads_too_little shape {'letters': 31, 'h1': 2.3929, 'h2': 0.865, 'top2': 0.5161, 'again2': 0.6667} 0.0s
+q2+find4+find3+thread1+item~i+1@word:01 letters    25 DROPPED reads_too_little shape {'letters': 25, 'h1': 2.2277, 'h2': 0.3936, 'top2': 0.6, 'again2': 0.0} 0.1s
+q2+find4+opposite+find1+item~i+1@word:01 letters    16 DROPPED reads_too_little shape {'letters': 16, 'h1': 2.3994, 'h2': 0.0, 'top2': 0.5625, 'again2': 0.0} 0.8s
+q2+find4+opposite+find4+item~i+1@word:01 letters   161 V -12078.78 C -3.4102 gain_order 41.46 gain_words 37.79 gain_c dealt 0.356 atoms 0.5272 strict 0 84s
+q2+find4+thread1+bench2+run~i+1@word:01 letters    22 DROPPED reads_too_little shape {'letters': 22, 'h1': 1.5618, 'h2': 0.0, 'top2': 0.8636, 'again2': 0.0} 0.6s
+q2+opposite+find1+thread3+run~i+1@word:01 letters     3 DROPPED reads_too_little shape {'letters': 3, 'h1': 0.9183, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q2+opposite+find3+find4+item~i+1@word:01 letters    89 V -11985.77 C -3.2669 gain_order -47.81 gain_words 173.21 gain_c dealt 0.3805 atoms 0.6719 strict 0 66s
+q2+opposite+find4+above+run~i+1@word:01 letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 2.6101, 'h2': 0.0, 'top2': 0.4737, 'again2': 0.0} 0.2s
+q2+opposite+find4+find3+item~i+1@word:01 letters    20 DROPPED reads_too_little shape {'letters': 20, 'h1': 2.1464, 'h2': 0.0, 'top2': 0.6, 'again2': 0.0} 0.6s
+q2+opposite+find4+thread1+run~i+1@word:01 letters    26 DROPPED reads_too_little shape {'letters': 26, 'h1': 1.7947, 'h2': 0.0, 'top2': 0.8077, 'again2': 0.0} 0.6s
+q2+opposite+next2+find3+run~i+1@word:01 letters    16 DROPPED reads_too_little shape {'letters': 16, 'h1': 1.7806, 'h2': 0.0, 'top2': 0.6875, 'again2': 0.0} 0.3s
+q2+opposite+opposite2+find1+run~i+1@word:01 letters     5 DROPPED reads_too_little shape {'letters': 5, 'h1': 1.5219, 'h2': 0.0, 'top2': 0.8, 'again2': 0.0} 0.0s
+q2+opposite+opposite2+find4+run~i+1@word:01 letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.3s
+q2+opposite+prev2+find3+run~i+1@word:01 letters    16 DROPPED reads_too_little shape {'letters': 16, 'h1': 1.7806, 'h2': 0.0, 'top2': 0.6875, 'again2': 0.0} 0.3s
+q3+find1+find4+above+item~i+1@word:01 letters     3 DROPPED reads_too_little shape {'letters': 3, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q3+find1+opposite+find1+item~i+1@word:01 letters    10 DROPPED reads_too_little shape {'letters': 10, 'h1': 0.469, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q3+find3+below+bench2+run~i+1@word:01 letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q3+find3+find4+above+item~i+1@word:01 letters    20 DROPPED reads_too_little shape {'letters': 20, 'h1': 1.5589, 'h2': 0.0, 'top2': 0.75, 'again2': 0.0} 0.0s
+q3+find3+opposite+bench2+run~i+1@word:01 letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 2.1287, 'h2': 0.0, 'top2': 0.5789, 'again2': 0.0} 0.1s
+q3+find3+opposite+find4+item~i+1@word:01 letters    89 V -12026.23 C -3.2822 gain_order -205.66 gain_words -34.13 gain_c dealt 0.1877 atoms 0.545 strict 0 65s
+q3+find3+thread1+bench2+run~i+1@word:01 letters    22 DROPPED reads_too_little shape {'letters': 22, 'h1': 1.5618, 'h2': 0.0, 'top2': 0.8636, 'again2': 0.0} 0.2s
+q3+find4+above+opposite+run~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 2.2062, 'h2': 0.0, 'top2': 0.6667, 'again2': 0.0} 0.2s
+q3+find4+find1+thread4+item~i+1@word:01 letters     6 DROPPED reads_too_little shape {'letters': 6, 'h1': 0.9183, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q3+find4+find3+thread1+item~i+1@word:01 letters     3 DROPPED reads_too_little shape {'letters': 3, 'h1': 0.9183, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q3+find4+opposite+find1+item~i+1@word:01 letters    25 DROPPED reads_too_little shape {'letters': 25, 'h1': 2.1615, 'h2': 0.0, 'top2': 0.68, 'again2': 0.0} 0.6s
+q3+find4+opposite+find4+item~i+1@word:01 letters   161 V -12160.58 C -3.4839 gain_order 4.9 gain_words 10.53 gain_c dealt 0.291 atoms 0.3562 strict 0 80s
+q3+find4+thread1+bench2+run~i+1@word:01 letters    28 DROPPED reads_too_little shape {'letters': 28, 'h1': 3.006, 'h2': 0.0, 'top2': 0.3571, 'again2': 0.0} 0.7s
+q3+opposite+find3+thread1+run~i+1@word:01 letters    11 DROPPED reads_too_little shape {'letters': 11, 'h1': 2.0495, 'h2': 0.0, 'top2': 0.6364, 'again2': 0.0} 0.1s
+q3+opposite+find4+find1+item~i+1@word:01 letters    25 DROPPED reads_too_little shape {'letters': 25, 'h1': 2.1615, 'h2': 0.0, 'top2': 0.68, 'again2': 0.0} 0.6s
+q3+opposite+find4+opposite+run~i+1@word:01 letters     0 DROPPED reads_too_little shape {'letters': 0, 'h1': 0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 1.0} 0.0s
+q3+opposite+next2+find1+run~i+1@word:01 letters     4 DROPPED reads_too_little shape {'letters': 4, 'h1': 1.5, 'h2': 0.0, 'top2': 0.75, 'again2': 0.0} 0.0s
+q3+opposite+next2+find4+run~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.2s
+q3+opposite+opposite2+find3+run~i+1@word:01 letters    16 DROPPED reads_too_little shape {'letters': 16, 'h1': 1.7806, 'h2': 0.0, 'top2': 0.6875, 'again2': 0.0} 0.3s
+q3+opposite+prev2+find1+run~i+1@word:01 letters     5 DROPPED reads_too_little shape {'letters': 5, 'h1': 1.5219, 'h2': 0.0, 'top2': 0.8, 'again2': 0.0} 0.0s
+q3+opposite+prev2+find4+run~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.2s
+q4+find1+opposite+find4+item~i+1@word:01 letters    90 V -11968.66 C -3.2461 gain_order 44.25 gain_words 39.38 gain_c dealt 0.3968 atoms 0.4696 strict 0 56s
+q4+find1+thread3+bench2+run~i+1@word:01 letters    11 DROPPED reads_too_little shape {'letters': 11, 'h1': 2.1867, 'h2': 0.0, 'top2': 0.5455, 'again2': 0.0} 0.1s
+q4+find3+find4+thread1+item~i+1@word:01 letters    30 DROPPED reads_too_little shape {'letters': 30, 'h1': 1.954, 'h2': 0.0, 'top2': 0.7667, 'again2': 0.0} 0.1s
+q4+find3+opposite+find3+item~i+1@word:01 letters    28 DROPPED reads_too_little shape {'letters': 28, 'h1': 2.1226, 'h2': 0.4, 'top2': 0.6071, 'again2': 1.0} 0.3s
+q4+find3+opposite+thread1+run~i+1@word:01 letters    22 DROPPED reads_too_little shape {'letters': 22, 'h1': 1.4329, 'h2': 0.0, 'top2': 0.9091, 'again2': 0.0} 0.1s
+q4+find4+above+bench2+run~i+1@word:01 letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 2.3598, 'h2': 0.0, 'top2': 0.5789, 'again2': 0.0} 0.4s
+q4+find4+find1+thread3+item~i+1@word:01 letters    12 DROPPED reads_too_little shape {'letters': 12, 'h1': 1.5, 'h2': 0.0, 'top2': 0.75, 'again2': 0.0} 0.0s
+q4+find4+find3+thread1+item~i+1@word:01 letters    20 DROPPED reads_too_little shape {'letters': 20, 'h1': 2.561, 'h2': 0.0, 'top2': 0.5, 'again2': 0.0} 0.1s
+q4+find4+opposite+find1+item~i+1@word:01 letters    29 DROPPED reads_too_little shape {'letters': 29, 'h1': 2.5555, 'h2': 0.6122, 'top2': 0.5172, 'again2': 0.5} 0.8s
+q4+find4+opposite+find4+item~i+1@word:01 letters   161 V -12078.78 C -3.4102 gain_order 168.92 gain_words 91.79 gain_c dealt 0.5472 atoms 0.3312 strict 0 82s
+q4+find4+thread1+bench2+run~i+1@word:01 letters    25 DROPPED reads_too_little shape {'letters': 25, 'h1': 2.2791, 'h2': 0.0, 'top2': 0.56, 'again2': 0.0} 0.8s
+q4+opposite+find1+thread3+run~i+1@word:01 letters     1 DROPPED reads_too_little shape {'letters': 1, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q4+opposite+find3+below+run~i+1@word:01 letters    13 DROPPED reads_too_little shape {'letters': 13, 'h1': 0.8905, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q4+opposite+find3+thread1+run~i+1@word:01 letters    23 DROPPED reads_too_little shape {'letters': 23, 'h1': 2.2778, 'h2': 0.0, 'top2': 0.6522, 'again2': 0.0} 0.1s
+q4+opposite+find4+find1+item~i+1@word:01 letters    29 DROPPED reads_too_little shape {'letters': 29, 'h1': 2.5555, 'h2': 0.6122, 'top2': 0.5172, 'again2': 0.5} 0.7s
+q4+opposite+find4+opposite+run~i+1@word:01 letters     0 DROPPED reads_too_little shape {'letters': 0, 'h1': 0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 1.0} 0.0s
+q4+opposite+next2+find1+run~i+1@word:01 letters    11 DROPPED reads_too_little shape {'letters': 11, 'h1': 0.684, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q4+opposite+next2+find4+run~i+1@word:01 letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.3s
+q4+opposite+opposite2+find3+run~i+1@word:01 letters    14 DROPPED reads_too_little shape {'letters': 14, 'h1': 1.6106, 'h2': 0.0, 'top2': 0.7857, 'again2': 0.0} 0.4s
+q4+opposite+prev2+find1+run~i+1@word:01 letters     3 DROPPED reads_too_little shape {'letters': 3, 'h1': 0.9183, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q4+opposite+prev2+find4+run~i+1@word:01 letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.2s
+q1+find1+find4+find1+item~i+1@word:01 letters    19 DROPPED reads_too_little shape {'letters': 19, 'h1': 2.144, 'h2': 0.0, 'top2': 0.6842, 'again2': 0.0} 0.7s
+q1+find1+opposite+find1+run~i+1@word:01 letters    21 DROPPED reads_too_little shape {'letters': 21, 'h1': 1.3567, 'h2': 0.0, 'top2': 0.9048, 'again2': 0.0} 0.0s
+q1+find3+find4+find3+item~i+1@word:01 letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 2.1473, 'h2': 0.0, 'top2': 0.6111, 'again2': 0.0} 0.6s
+q1+find3+opposite+find3+run~i+1@word:01 letters    16 DROPPED reads_too_little shape {'letters': 16, 'h1': 1.7806, 'h2': 0.0, 'top2': 0.6875, 'again2': 0.0} 0.3s
+q1+find4+find1+find4+item~i+1@word:01 letters   177 V -11661.69 C -3.5055 gain_order -17.24 gain_words 78.47 gain_c dealt 0.3362 atoms 0.4844 strict 0 69s
+q1+find4+find3+find4+item~i+1@word:01 letters   119 V -12023.56 C -3.4673 gain_order -42.84 gain_words -23.85 gain_c dealt 0.1323 atoms 0.393 strict 0 68s
+q1+find4+opposite+find1+run~i+1@word:01 letters    24 DROPPED reads_too_little shape {'letters': 24, 'h1': 1.8454, 'h2': 0.0, 'top2': 0.7917, 'again2': 0.0} 0.7s
+q1+find4+opposite+find4+run~i+1@word:01 letters     1 DROPPED reads_too_little shape {'letters': 1, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.2s
+q1+opposite+find3+find4+run~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.4s
+q1+opposite+find4+find3+run~i+1@word:01 letters    13 DROPPED reads_too_little shape {'letters': 13, 'h1': 1.3347, 'h2': 0.0, 'top2': 0.8462, 'again2': 0.0} 0.5s
+q2+find1+find4+find1+item~i+1@word:01 letters    22 DROPPED reads_too_little shape {'letters': 22, 'h1': 2.1785, 'h2': 0.6887, 'top2': 0.7273, 'again2': 0.0} 0.7s
+q2+find1+opposite+find4+run~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.2s
+q2+find3+find4+thread1+run~i+1@word:01 letters    11 DROPPED reads_too_little shape {'letters': 11, 'h1': 1.4911, 'h2': 0.0, 'top2': 0.8182, 'again2': 0.0} 0.0s
+q2+find3+opposite+find4+run~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.4s
+q2+find4+find1+opposite+run~i+1@word:01 letters    13 DROPPED reads_too_little shape {'letters': 13, 'h1': 1.352, 'h2': 0.0, 'top2': 0.8462, 'again2': 0.0} 0.0s
+q2+find4+find1+thread4+run~i+1@word:01 letters    10 DROPPED reads_too_little shape {'letters': 10, 'h1': 0.971, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q2+find4+find3+find4+item~i+1@word:01 letters    89 V -11996.26 C -3.2475 gain_order -57.99 gain_words -73.84 gain_c dealt 0.1862 atoms 0.6471 strict 0 65s
+q2+find4+opposite+find1+run~i+1@word:01 letters    14 DROPPED reads_too_little shape {'letters': 14, 'h1': 2.3788, 'h2': 0.0, 'top2': 0.5714, 'again2': 0.0} 0.9s
+q2+find4+opposite+find4+run~i+1@word:01 letters     1 DROPPED reads_too_little shape {'letters': 1, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.2s
+q2+opposite+find3+find4+run~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.6s
+q2+opposite+find4+find3+run~i+1@word:01 letters    16 DROPPED reads_too_little shape {'letters': 16, 'h1': 1.7806, 'h2': 0.0, 'top2': 0.6875, 'again2': 0.0} 0.8s
+q3+find1+find4+thread1+run~i+1@word:01 letters    24 DROPPED reads_too_little shape {'letters': 24, 'h1': 1.8454, 'h2': 0.0, 'top2': 0.7917, 'again2': 0.0} 0.0s
+q3+find1+opposite+find4+run~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.3s
+q3+find3+find4+find3+item~i+1@word:01 letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 2.1473, 'h2': 0.0, 'top2': 0.6111, 'again2': 0.0} 0.6s
+q3+find3+opposite+find3+run~i+1@word:01 letters    16 DROPPED reads_too_little shape {'letters': 16, 'h1': 1.7806, 'h2': 0.0, 'top2': 0.6875, 'again2': 0.0} 0.3s
+q3+find4+find1+find4+item~i+1@word:01 letters    90 V -11965.42 C -3.2957 gain_order 243.7 gain_words 59.69 gain_c dealt 0.2485 atoms 0.6422 strict 0 67s
+q3+find4+find1+thread4+run~i+1@word:01 letters     4 DROPPED reads_too_little shape {'letters': 4, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q3+find4+find3+find4+item~i+1@word:01 letters    89 V -11997.12 C -3.2276 gain_order -28.88 gain_words 42.69 gain_c dealt 0.3739 atoms 0.6911 strict 0 65s
+q3+find4+opposite+find1+run~i+1@word:01 letters     6 DROPPED reads_too_little shape {'letters': 6, 'h1': 1.9183, 'h2': 0.0, 'top2': 0.6667, 'again2': 0.0} 0.6s
+q3+find4+opposite+find4+run~i+1@word:01 letters     1 DROPPED reads_too_little shape {'letters': 1, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.2s
+q3+opposite+find4+find1+run~i+1@word:01 letters     6 DROPPED reads_too_little shape {'letters': 6, 'h1': 2.2516, 'h2': 0.0, 'top2': 0.5, 'again2': 0.0} 0.6s
+q4+find1+find4+find1+item~i+1@word:01 letters    16 DROPPED reads_too_little shape {'letters': 16, 'h1': 2.2718, 'h2': 0.0, 'top2': 0.5625, 'again2': 0.0} 0.7s
+q4+find1+opposite+find1+run~i+1@word:01 letters     3 DROPPED reads_too_little shape {'letters': 3, 'h1': 0.9183, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q4+find3+find4+find3+item~i+1@word:01 letters    21 DROPPED reads_too_little shape {'letters': 21, 'h1': 2.2011, 'h2': 0.0, 'top2': 0.5714, 'again2': 0.0} 0.6s
+q4+find3+opposite+find3+run~i+1@word:01 letters    16 DROPPED reads_too_little shape {'letters': 16, 'h1': 1.7806, 'h2': 0.0, 'top2': 0.6875, 'again2': 0.0} 0.4s
+q4+find4+find1+find4+item~i+1@word:01 letters   126 V -11978.49 C -3.5198 gain_order 24.48 gain_words 38.3 gain_c dealt 0.1868 atoms 0.21 strict 0 68s
+q4+find4+find3+below+run~i+1@word:01 letters     4 DROPPED reads_too_little shape {'letters': 4, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.0s
+q4+find4+find3+thread1+run~i+1@word:01 letters    24 DROPPED reads_too_little shape {'letters': 24, 'h1': 2.1991, 'h2': 0.0, 'top2': 0.625, 'again2': 0.0} 0.1s
+q4+find4+opposite+find3+run~i+1@word:01 letters    13 DROPPED reads_too_little shape {'letters': 13, 'h1': 1.3347, 'h2': 0.0, 'top2': 0.8462, 'again2': 0.0} 0.6s
+q4+opposite+find1+find4+run~i+1@word:01 letters     9 DROPPED reads_too_little shape {'letters': 9, 'h1': -0.0, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.2s
+q4+opposite+find4+find1+run~i+1@word:01 letters     8 DROPPED reads_too_little shape {'letters': 8, 'h1': 2.5, 'h2': 0.0, 'top2': 0.5, 'again2': 0.0} 0.7s
+q1+find1+find4+find1+run~i+1@word:01 letters     6 DROPPED reads_too_little shape {'letters': 6, 'h1': 1.7925, 'h2': 0.0, 'top2': 0.6667, 'again2': 0.0} 0.7s
+q1+find4+find1+find4+run~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.3s
+q2+find1+find4+find1+run~i+1@word:01 letters    11 DROPPED reads_too_little shape {'letters': 11, 'h1': 0.8659, 'h2': 0.0, 'top2': 0.9091, 'again2': 0.0} 0.6s
+q2+find4+find1+find4+run~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.3s
+q3+find1+find4+find1+run~i+1@word:01 letters    24 DROPPED reads_too_little shape {'letters': 24, 'h1': 1.8454, 'h2': 0.0, 'top2': 0.7917, 'again2': 0.0} 0.6s
+q3+find4+find1+find4+run~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.4s
+q4+find1+find4+find1+run~i+1@word:01 letters    18 DROPPED reads_too_little shape {'letters': 18, 'h1': 2.3696, 'h2': 0.0, 'top2': 0.6111, 'again2': 0.0} 0.7s
+q4+find4+find1+find4+run~i+1@word:01 letters    15 DROPPED reads_too_little shape {'letters': 15, 'h1': 0.7219, 'h2': 0.0, 'top2': 1.0, 'again2': 0.0} 0.3s
+cheap stage: {'reads_too_little': 274, 'degenerate': 4} of 321 programs
+MEASURE wall 3182 s, peak 143 MB
