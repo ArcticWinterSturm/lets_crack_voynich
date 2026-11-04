@@ -1,0 +1,54 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+layout | aims pair 1 (beaks -> target ring) | aims pair 2 | positions | distinct turn vectors (0.1 degree)
+1|2|34   | 204 (4 beaks r2:21 r2:38 r2:4 r2:55 -> ring 1) | 204 (3 beaks r3:20 r3:30 r4:1 -> ring 2) | 41616 | 40198
+1|23|4   | 306 (6 beaks r2:21 r2:38 r2:4 r2:55 r3:20 r3:30 -> ring 1) | 68 (1 beaks r4:1 -> ring 2) | 20808 | 20196
+12|3|4   | 136 (2 beaks r3:20 r3:30 -> ring 2) | 31 (1 beaks r4:1 -> ring 3) | 4216 | 4216
+1|2|34q  | 3 (ring 1 against the row: as drawn +0.00, a quarter on -97.85, a quarter back +88.58) | 204 (3 beaks r3:20 r3:30 r4:1 -> ring 2) | 612 | 606
+1|23|4q  | 3 (ring 1 against the row: as drawn +0.00, a quarter on -97.85, a quarter back +88.58) | 68 (1 beaks r4:1 -> ring 2) | 204 | 204
+1|234 (one turn, not in steps.settings): 357 aims (every beak of 2, 3, 4 at the items of ring 1)
+
+layout | programs of wave 1 by what their tables follow | aliases merged (two angles, sum)
+1|2|34  | {'two': 419, 'sum': 0, 'pair 1': 195, 'pair 2': 791, 'none': 75} | {'two': 0, 'sum': 0}
+  two angles:
+    fixed quarter: 274 programs, distinct tables median 610, 90 % 7002, max 15469, sum 683655
+    any: 145 programs, distinct tables median 25410, 90 % 34078, max 37888, sum 3068826
+    driven turn (base settings x 4 quarters): median 2238, max 9145
+  one angle, the sum of the two turns:
+1|23|4  | {'two': 300, 'sum': 0, 'pair 1': 319, 'pair 2': 561, 'none': 300} | {'two': 0, 'sum': 0}
+  two angles:
+    fixed quarter: 198 programs, distinct tables median 402, 90 % 5250, max 8362, sum 373141
+    any: 102 programs, distinct tables median 10445, 90 % 17886, max 19275, sum 985763
+    driven turn (base settings x 4 quarters): median 1074, max 4474
+  one angle, the sum of the two turns:
+12|3|4  | {'two': 310, 'sum': 576, 'pair 1': 389, 'pair 2': 0, 'none': 205} | {'two': 0, 'sum': 0}
+  two angles:
+    fixed quarter: 208 programs, distinct tables median 288, 90 % 745, max 1273, sum 71141
+    any: 102 programs, distinct tables median 2269, 90 % 2489, max 3399, sum 187900
+    driven turn (base settings x 4 quarters): median 530, max 944
+  one angle, the sum of the two turns:
+    fixed quarter: 351 programs, distinct tables median 128, 90 % 597, max 1332, sum 89010
+    any: 225 programs, distinct tables median 717, 90 % 2040, max 2242, sum 216732
+1|2|34q | {'two': 337, 'sum': 82, 'pair 1': 195, 'pair 2': 791, 'none': 75} | {'two': 0, 'sum': 0}
+  two angles:
+    fixed quarter: 208 programs, distinct tables median 82, 90 % 281, max 313, sum 25875
+    any: 129 programs, distinct tables median 440, 90 % 557, max 584, sum 52230
+    driven turn (base settings x 4 quarters): median 100, max 152
+  one angle, the sum of the two turns:
+    fixed quarter: 66 programs, distinct tables median 6, 90 % 11, max 48, sum 543
+    any: 16 programs, distinct tables median 26, 90 % 40, max 42, sum 311
+1|23|4q | {'two': 198, 'sum': 89, 'pair 1': 264, 'pair 2': 561, 'none': 368} | {'two': 0, 'sum': 0}
+  two angles:
+    fixed quarter: 113 programs, distinct tables median 81, 90 % 180, max 185, sum 11741
+    any: 85 programs, distinct tables median 176, 90 % 203, max 204, sum 12897
+    driven turn (base settings x 4 quarters): median 46, max 51
+  one angle, the sum of the two turns:
+    fixed quarter: 72 programs, distinct tables median 3, 90 % 5, max 10, sum 229
+    any: 17 programs, distinct tables median 10, 90 % 60, max 63, sum 356
+
+fixed cuts of two angles (programs of the cut list whose input and steps have two angles with `item`):
+  1|2|34  2257
+  1|23|4  1643
+  12|3|4  1651
+  1|2|34q 1821
+  1|23|4q 1062
+short_programs_w4rot.json: written

@@ -1,0 +1,12 @@
+short_programs_tworot: run --family sum:12-3-4 --part 0 --parts 10 --job short_programs_w4rotsum_12-3-4_0000
+short_programs_tworot: run --family sum:12-3-4 --part 1 --parts 10 --job short_programs_w4rotsum_12-3-4_0001
+short_programs_tworot: run --family sum:12-3-4 --part 2 --parts 10 --job short_programs_w4rotsum_12-3-4_0002
+short_programs_tworot: run --family sum:12-3-4 --part 3 --parts 10 --job short_programs_w4rotsum_12-3-4_0003
+short_programs_tworot: run --family sum:12-3-4 --part 4 --parts 10 --job short_programs_w4rotsum_12-3-4_0004
+short_programs_tworot: run --family sum:12-3-4 --part 5 --parts 10 --job short_programs_w4rotsum_12-3-4_0005
+short_programs_tworot: run --family sum:12-3-4 --part 6 --parts 10 --job short_programs_w4rotsum_12-3-4_0006
+short_programs_tworot: run --family sum:12-3-4 --part 7 --parts 10 --job short_programs_w4rotsum_12-3-4_0007
+short_programs_tworot: run --family sum:12-3-4 --part 8 --parts 10 --job short_programs_w4rotsum_12-3-4_0008
+short_programs_tworot: run --family sum:12-3-4 --part 9 --parts 10 --job short_programs_w4rotsum_12-3-4_0009
+short_programs_tworot: run --family sum:1-2-34q --part 0 --parts 1 --job short_programs_w4rotsum_1-2-34q_0000
+short_programs_tworot: run --family sum:1-23-4q --part 0 --parts 1 --job short_programs_w4rotsum_1-23-4q_0000
