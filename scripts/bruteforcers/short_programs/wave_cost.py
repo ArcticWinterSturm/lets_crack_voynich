@@ -10,10 +10,14 @@ Wave 2    (--wave 2) the e / i step by paragraph (ei_wave.py): a family = a vari
           +2, driven walks, fixed cuts by the thread); the cheap stage on WAVE2_FILTER_SAMPLE per family, the full record on
           WAVE2_SCORE_SAMPLE per family, its time pooled over the variations of a kind (the variation does not change what
           reading costs, the doubled settings do).
+Wave 3    (--wave 3) the e / i step by a clock of the reading (ei_clocks.py): the cheap stage on WAVE3_FILTER_SAMPLE per kind x
+          clock x variation (the periods drawn together), the full record on WAVE3_SCORE_SAMPLE per kind x clock; seconds a
+          program per kind x clock, what short_programs_eiclock.SECONDS_X86 holds.
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/wave_cost.py > results/2026-11-03_short_programs_walks/wave_cost_run.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/wave_cost.py --wave 2 --workers 3 > results/2026-11-03_ei_wave2/wave_cost_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/wave_cost.py --wave 3 --workers 3 > results/2026-11-04_short_programs_eiclocks/wave_cost_run.txt
 """
 
 from __future__ import annotations
@@ -29,6 +33,7 @@ from box import sources
 from bruteforcers.short_programs import steps as st
 from bruteforcers.short_programs import ei_step as ei
 from bruteforcers.short_programs import ei_wave
+from bruteforcers.short_programs import ei_clocks
 from bruteforcers.short_programs import reading as rd
 from bruteforcers.short_programs import scoring as sc
 from bruteforcers.short_programs import short_programs as lamac
@@ -39,6 +44,8 @@ SEED = 5
 READERS = (None, "thread")
 WAVE2_FILTER_SAMPLE = 10
 WAVE2_SCORE_SAMPLE = 1
+WAVE3_FILTER_SAMPLE = 8
+WAVE3_SCORE_SAMPLE = 3
 
 _WORKER: dict = {}
 
@@ -48,6 +55,9 @@ def main() -> None:
     print(sources.banner(sources.page(rd.PAGE)), flush=True)
     if args.wave == 2:
         wave2(args.workers)
+        return
+    if args.wave == 3:
+        wave3(args.workers)
         return
     families = families_of_the_space(args.max_period)
     with multiprocessing.Pool(args.workers, init_worker) as pool:
@@ -74,7 +84,7 @@ def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     p.add_argument("--workers", type=int, default=4)
     p.add_argument("--max-period", type=int, default=st.MAX_PERIOD)
-    p.add_argument("--wave", type=int, choices=(1, 2), default=1)
+    p.add_argument("--wave", type=int, choices=(1, 2, 3), default=1)
     return p.parse_args()
 
 
@@ -110,6 +120,46 @@ def wave2(workers: int) -> None:
         )
     print("per variation: " + ", ".join(f"{k} {v:.0f}" for k, v in by_variation.items()) + " core-hours", flush=True)
     print(f"everything above: {total:.0f} core-hours", flush=True)
+
+
+def wave3(workers: int) -> None:
+    """The families of wave 3 (module): the cheap stage per kind x clock x variation, the full record per kind x clock."""
+    rng = random.Random(SEED)
+    groups: dict[tuple[str, str, str], list[str]] = {}
+    for family in ei_clocks.families():
+        groups.setdefault((family.kind, family.clock, family.variation), []).append(family.tag)
+    with multiprocessing.Pool(workers, init_worker, (True,)) as pool:
+        cheap: dict[tuple[str, str, str], list] = {}
+        for key, tags in groups.items():
+            names = [sample_of(rng.choice(tags), rng) for _ in range(WAVE3_FILTER_SAMPLE)]
+            cheap[key] = pool.map(cheap_of, [(name, None) for name in names])
+            live = sum(c[2] is None for c in cheap[key])
+            seconds = sum(c[1] for c in cheap[key]) / len(cheap[key])
+            print(f"# cheap {' '.join(key):26s} {seconds:6.2f} s, passes {live}/{len(cheap[key])}", flush=True)
+        full: dict[tuple[str, str], list] = {}
+        for kind, clock in sorted({(k, c) for k, c, _ in groups}):
+            live = [c[0] for (k, cl, _), rows in cheap.items() if (k, cl) == (kind, clock) for c in rows if c[2] is None]
+            rng.shuffle(live)
+            full[(kind, clock)] = pool.map(score_of, [(name, None) for name in live[:WAVE3_SCORE_SAMPLE]])
+            print(f"# full {kind} {clock}: {[round(s[0]) for s in full[(kind, clock)]]} s", flush=True)
+    print("seconds a program per kind x clock (cheap + passing share x full):")
+    for (kind, clock), scored in full.items():
+        rows = [c for (k, cl, _), got in cheap.items() if (k, cl) == (kind, clock) for c in got]
+        share = sum(c[2] is None for c in rows) / len(rows)
+        seconds = sum(c[1] for c in rows) / len(rows)
+        mean = sum(s[0] for s in scored) / max(1, len(scored))
+        memory = max((s[1] for s in scored), default=0)
+        print(
+            f"  ({kind!r}, {clock!r}): {seconds + share * mean:.1f},  # cheap {seconds:.2f} s, passes {share:.2f}, "
+            f"full {mean:.0f} s (n={len(scored)}), peak {memory} MB",
+            flush=True,
+        )
+
+
+def sample_of(tag: str, rng: random.Random) -> str:
+    family = ei_clocks.family_named(tag)
+    k = rng.randrange(ei_clocks.size(family))
+    return ei_clocks.programs(family, range(k, k + 1))[0].name
 
 
 def families_of_wave2() -> list[tuple[str, str, int, list[str]]]:

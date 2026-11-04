@@ -143,7 +143,7 @@ def emission_of(
         emission = np.array(rows).reshape(len(ids), NP)
         return emission, np.zeros(len(ids), dtype=np.int64), cover, token
 
-    shaped = table.reshape(NP, st.QUARTERS, -1)
+    shaped = table.reshape(NP, rd.walk_blocks(walk), -1)
     cover = (shaped >= 0).any(2).T.astype(float)
     ids = {piece: k for k, piece in enumerate(universe.pieces)}
     driven = walk.drive in st.PLACE_DRIVES

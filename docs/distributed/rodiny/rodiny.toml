@@ -1700,6 +1700,50 @@ remotefox = "Jako short_programs_w3cutfirst."
 agent = "Střídání po písmeni = cesta p12.letter nad dvěma pravidly (agentka 4. 11.); ostatní jako short_programs_w3cutfirst."
 
 [[family]]
+id = "short_programs_w3eifix"
+pattern = '^short_programs_w3eifix_(letter|word|line)[2-4]_(opp|ip1|im1|ep1|em1)_\d{4}$'
+title = "short programs · e/i clock · one quarter"
+description = "wave 3 of the short programs over f58r: the programs of wave 2's list on one quarter, whole items, with the e / i step by a clock of the reading (the letter of the word, the word or the line, period 2 to 4): the state, a register beside the setting, writes the copied piece as it is or varied; clock, period and variation in the job's name"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_eiclock.py run --family w3eifix_<clock><period>_<v> (scripts/short_programs_w2.json, ei_clocks.py); jobs data/short_programs_w3eifix_jobs.txt, names short_programs_w3eifix_<clock><period>_<v>_NNNN. Verdict short_programs_eiclock_floor.py; practical test ei_clock_practical.py (data/results/2026-11-04_short_programs_eiclocks/). Its own registration, waves 1 and 2 untouched."
+remotefox = "„musíme najít něco co vygeneruje qokeedy i qokedy vedle sebe, protože v textu to definitivně je i za sebou“, „to není chyba … naopak nám to ukazuje něco o tom jak se kolo používá“ (3. 11. 2026); „udělal bych to pozpátku, ale všechno“ (4. 11.)."
+agent = "Krok e/i podle hodiny čtení, ne volná volba: stav je registr VM2 vedle nastavení (ei_step.ClockProgram), nastavení odstavce zůstává jedno, prostor tabulek rovnáku se nezdvojuje jako u `para` (agentka 4. 11.); hodiny písmeno slova (od začátku slova), slovo a řádek (volný začátek odstavce) s periodou 2 až 4, vzory bez konstantních a bez opakovaného kratšího, slovo a řádek do rotace; kvadrant cesty = vzor nad čtyřmi kvadranty, jen vzory, které knize báze něco mění; všech pět variant (opposite, i±1, e±1) nad seznamem vlny 2 (controller 4. 11.); P-A, mezera `letter`."
+
+[[family]]
+id = "short_programs_w3eicut"
+pattern = '^short_programs_w3eicut_(letter|word|line)[2-4]_(opp|ip1|im1|ep1|em1)_\d{4}$'
+title = "short programs · e/i clock · fixed cuts"
+description = "wave 3 of the short programs over f58r: the fixed cuts by the thread on one quarter (wave 2's list) with the e / i step by a clock of the reading (letter, word or line, period 2 to 4); clock, period and variation in the job's name"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_eiclock.py run --family w3eicut_<clock><period>_<v>; jobs data/short_programs_w3eicut_jobs.txt, names short_programs_w3eicut_<clock><period>_<v>_NNNN. Verdict short_programs_eiclock_floor.py."
+remotefox = "„musíme najít něco co vygeneruje qokeedy i qokedy vedle sebe, protože v textu to definitivně je i za sebou“, „to není chyba … naopak nám to ukazuje něco o tom jak se kolo používá“ (3. 11. 2026); „udělal bych to pozpátku, ale všechno“ (4. 11.)."
+agent = "Jako short_programs_w3eifix."
+
+[[family]]
+id = "short_programs_w3eistep"
+pattern = '^short_programs_w3eistep_(quarter|(letter|word|line)[2-4])_(opp|ip1|im1|ep1|em1)_\d{4}$'
+title = "short programs · e/i clock · walks"
+description = "wave 3 of the short programs over f58r: the walks +1 / -1 / +2 by letter, word or line over the bases of wave 2's list with the e / i step by the quarter the walk stands on (a pattern over the four quarters) or by a clock of its own beside the walk (letter, word or line, period 2 to 4; two registers); clock and variation in the job's name"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_eiclock.py run --family w3eistep_<clock>_<v>; jobs data/short_programs_w3eistep_jobs.txt, names short_programs_w3eistep_<clock>_<v>_NNNN; the patterns of `quarter` kept per base in scripts/short_programs_w3ei.json. Verdict short_programs_eiclock_floor.py."
+remotefox = "„musíme najít něco co vygeneruje qokeedy i qokedy vedle sebe, protože v textu to definitivně je i za sebou“, „to není chyba … naopak nám to ukazuje něco o tom jak se kolo používá“ (3. 11. 2026); „udělal bych to pozpátku, ale všechno“ (4. 11.)."
+agent = "Jako short_programs_w3eifix; hodina vedle cesty = druhý registr E (ei_step.ClockWalk, kniha s 8 bloky), čtenář cest přes háček reading.walk_blocks (agentka 4. 11.)."
+
+[[family]]
+id = "short_programs_w3eidrive"
+pattern = '^short_programs_w3eidrive_quarter_(opp|ip1|im1|ep1|em1)_\d{4}$'
+title = "short programs · e/i clock · driven"
+description = "wave 3 of the short programs over f58r: the five driven walks over the bases of wave 2's list with the e / i step by the quarter the walk stands on (a pattern over the four quarters); the variation in the job's name"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_eiclock.py run --family w3eidrive_quarter_<v>; jobs data/short_programs_w3eidrive_jobs.txt, names short_programs_w3eidrive_quarter_<v>_NNNN. Verdict short_programs_eiclock_floor.py."
+remotefox = "„musíme najít něco co vygeneruje qokeedy i qokedy vedle sebe, protože v textu to definitivně je i za sebou“, „to není chyba … naopak nám to ukazuje něco o tom jak se kolo používá“ (3. 11. 2026); „udělal bych to pozpátku, ale všechno“ (4. 11.)."
+agent = "Jako short_programs_w3eifix; řízená cesta jen s hodinou kvadrantu, druhý registr vedle tahu podle kusu postavený není (agentka 4. 11.)."
+
+[[family]]
 id = "short_programs_w2cut"
 pattern = '^short_programs_w2cut_(opp|ip1|im1|ep1|em1)_\d{4}$'
 title = "short programs · e/i step · fixed cuts"

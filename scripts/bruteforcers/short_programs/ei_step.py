@@ -34,6 +34,11 @@ By paragraph ParaProgram (wave 2): the clock `para` only, wired into the search.
              like its setting, so the book is the program's settings twice, as copied and then varied (para_book), and
              every reader, the straightener, the cascade and plant.write take it as an ordinary book: the reading of
              compiled() for `para` without a machine of its own (tests: the same value). Name `<program>~<variation>@para`.
+By clock     ClockProgram (wave 3): letter, word, line, quarter wired into the search as a register of the reading, the
+             settings untouched. Fixed quarter: the walk reader over two blocks, copy and varied (clock_walk, clock_book);
+             a walk's quarter: some quarters of the book varied; a clock beside a walk: two registers (ClockWalk, the
+             reader's hook reading.walk_blocks). Each reads as compiled() does (tests: the same value). Name
+             `<program>~<variation>@<clock>:<pattern>`.
 
 Run from data/ (the space and its size): PYTHONPATH=../scripts python3 ../scripts/bruteforcers/short_programs/ei_step.py
 """
@@ -138,17 +143,158 @@ class ParaProgram:
         return self.program.cost + self.step.cost
 
 
-def program_named(name: str) -> st.Program | ParaProgram:
-    """A program of the list, with or without its e / i variation by paragraph (`...~i+1@para`)."""
+def clock_walk(step: EiStep) -> st.Walk:
+    """
+    The state of an e / i clock on a fixed quarter as the phase of a walk over two blocks of the book, 0 as copied and 1
+    varied (clock_book): the reading's register W counts the letters of the word (reset at its start), the words or the
+    lines (a free start per paragraph), exactly as ei_step.compiled's E does (test: the same bits).
+    """
+    reset = "word" if step.clock == "letter" else None
+    name = f"ei{''.join(map(str, step.pattern))}.{step.clock}" + (".word" if reset else "")
+    return st.Walk(name, step.pattern, step.clock, reset=reset)
+
+
+@dataclass(frozen=True)
+class ClockWalk:
+    """
+    A walk of the quarters and an e / i clock of its own beside it (two registers, W and E): the book has per quarter the
+    copy's columns, then the varied ones (book_of), and a letter is read in the block quarter x 2 + variant. What the
+    reader (reading.read_walking) asks of a walk: blocks, compiled_reader, column.
+    """
+
+    walk: st.Walk
+    step: EiStep
+
+    def __post_init__(self) -> None:
+        if self.walk.drive is not None:
+            raise ValueError(f"a driven walk ({self.walk.name}) takes the e / i clock `quarter` only")
+        if self.step.clock in ("para", "quarter"):
+            raise ValueError(f"the clock {self.step.clock!r} needs no register of its own")
+
+    @property
+    def name(self) -> str:
+        return f"{self.walk.name}{PARA_MARK}{self.step.name}"
+
+    @property
+    def blocks(self) -> int:
+        return st.QUARTERS * V
+
+    @property
+    def drive(self) -> None:
+        return None
+
+    @property
+    def family(self) -> str:
+        return self.walk.family
+
+    def compiled_reader(self, n_settings: int, choices: int) -> asm.Compiled:
+        return compiled(n_settings, choices, self.walk, self.step)
+
+    def column(self, state: dict) -> int:
+        return self.walk.path[state["W"]] * V + self.step.pattern[state["E"]]
+
+
+@dataclass(frozen=True)
+class ClockProgram:
+    """
+    A program whose copied piece is written as it is or varied by a clock's state (EiStep, not `para`): on a fixed quarter
+    a walk of two blocks (clock_walk), on a walk by the quarter it stands on (a book with some quarters varied) or with a
+    register of its own (ClockWalk). Name `<program>~<variation>@<clock>:<pattern>`.
+    """
+
+    program: st.Program
+    step: EiStep
+
+    def __post_init__(self) -> None:
+        if self.step.variation not in VARIATIONS:
+            raise ValueError(f"variation is one of {VARIATIONS}, not {self.step.variation!r}")
+        if self.step.clock not in CLOCKS[1:]:
+            raise ValueError(f"clock is one of {CLOCKS[1:]}, not {self.step.clock!r}")
+        walk = self.program.walk
+        if self.step.clock == "quarter" and (walk is None or len(self.step.pattern) != st.QUARTERS):
+            raise ValueError(f"the clock `quarter` needs a walk and {st.QUARTERS} values, not {self.name}")
+        if self.step.clock != "quarter" and walk is not None and walk.drive is not None:
+            raise ValueError(f"a driven walk takes the e / i clock `quarter` only, not {self.name}")
+
+    @property
+    def name(self) -> str:
+        return f"{self.program.name}{PARA_MARK}{self.step.name}"
+
+    @property
+    def variation(self) -> str:
+        return self.step.variation
+
+    @property
+    def input(self) -> str:
+        return self.program.input
+
+    @property
+    def steps(self) -> tuple[str, ...]:
+        return self.program.steps
+
+    @property
+    def output(self) -> str:
+        return self.program.output
+
+    @property
+    def choices(self) -> int:
+        return self.program.choices
+
+    @property
+    def cost(self) -> int:
+        return self.program.cost + self.step.cost
+
+    @property
+    def walk(self) -> st.Walk | ClockWalk:
+        if self.step.clock == "quarter":
+            return self.program.walk
+        if self.program.walk is None:
+            return clock_walk(self.step)
+        return ClockWalk(self.program.walk, self.step)
+
+
+def program_named(name: str) -> st.Program | ParaProgram | ClockProgram:
+    """A program of the list, with or without its e / i step (`...~i+1@para`, `...~e-1@word:011`)."""
     head, mark, rest = name.partition(PARA_MARK)
     parts = head.split("+")
     program = st.Program(parts[0], tuple(parts[1:-1]), parts[-1])
     if not mark:
         return program
-    variation, clock = rest.split("@")
-    if clock != "para":
-        raise ValueError(f"only the clock `para` is wired into the search, not {clock!r}")
-    return ParaProgram(program, variation)
+    if rest.endswith("@para"):
+        return ParaProgram(program, rest.split("@")[0])
+    return ClockProgram(program, step_named(rest))
+
+
+def clock_book(wheel: st.Wheel, program: ClockProgram, base: np.ndarray, opposite: np.ndarray | None) -> np.ndarray:
+    """
+    The book of a ClockProgram from the program's own book (and, for `opposite`, the book with `opposite` after its
+    steps); a varied cell only where the copy writes. Fixed quarter: [settings, 17, 4 x choices], the blocks copy, varied
+    and two empty (the walk machinery's four, clock_walk's path never stands on them). Clock `quarter`: the program's
+    four quarters, quarter q varied where the pattern says 1. ClockWalk: per quarter the copy, then the varied (book_of).
+    """
+    other = opposite.copy() if program.variation == "opposite" else mapped(wheel, base, program.variation)
+    other[base < 0] = -1
+    s, n, c = base.shape
+    if program.program.walk is None:
+        pad = np.full_like(base, -1)
+        return np.ascontiguousarray(np.concatenate([base, other, pad, pad], axis=2))
+    shaped = (base.reshape(s, n, st.QUARTERS, -1), other.reshape(s, n, st.QUARTERS, -1))
+    if program.step.clock == "quarter":
+        out = np.where(np.array(program.step.pattern, dtype=bool)[None, None, :, None], shaped[1], shaped[0])
+        return np.ascontiguousarray(out.reshape(s, n, c))
+    return np.ascontiguousarray(np.stack(shaped, axis=3).reshape(s, n, st.QUARTERS * V * (c // st.QUARTERS)))
+
+
+def clock_varies(program: ClockProgram, book: np.ndarray, base: np.ndarray) -> bool:
+    """Whether the clock's book writes something other than the program's own; else it is that program."""
+    if program.step.clock != "quarter":
+        s, n, _ = base.shape
+        quarters = 1 if program.program.walk is None else st.QUARTERS
+        blocks = book.reshape(s, n, -1, base.shape[2] // quarters)
+        varied = blocks[:, :, 1] if quarters == 1 else blocks[:, :, 1::2]
+        copied = blocks[:, :, 0] if quarters == 1 else blocks[:, :, 0::2]
+        return bool((varied != copied).any())
+    return bool((book != base).any())
 
 
 def with_opposite(program: st.Program) -> st.Program:

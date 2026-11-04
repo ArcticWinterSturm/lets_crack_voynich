@@ -109,11 +109,16 @@ class Context:
             self.lines,
         )
 
-    def book(self, program: st.Program | ei_step.ParaProgram) -> np.ndarray:
-        """The code book this context reads a program with; an e / i step by paragraph doubles its settings."""
-        if isinstance(program, ei_step.ParaProgram):
+    def book(self, program: st.Program | ei_step.ParaProgram | ei_step.ClockProgram) -> np.ndarray:
+        """
+        The code book this context reads a program with; an e / i step by paragraph doubles its settings, one by another
+        clock lays the varied columns beside the copy's (ei_step.clock_book).
+        """
+        if isinstance(program, (ei_step.ParaProgram, ei_step.ClockProgram)):
             base = self.book(program.program)
             opposite = self.book(ei_step.with_opposite(program.program)) if program.variation == "opposite" else None
+            if isinstance(program, ei_step.ClockProgram):
+                return ei_step.clock_book(self.wheel, program, base, opposite)
             return ei_step.para_book(self.wheel, program, base, opposite)
         return self.composer.cut_book(program, self.cuts) if self.cuts else self.composer.codebook(program)
 

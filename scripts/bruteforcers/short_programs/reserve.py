@@ -17,11 +17,15 @@ ei        the same reserve for the e / i step by paragraph (ei_step.ParaProgram)
           before), `free` the variants as free choices of a place in every cell (a book of cuts, ei_practical.py), `para`
           the state by paragraph wired into the search (the settings twice). The true key is read under the plant's
           settings as each reader can hold them (`copy` and `free`: the copy's setting).
+eiclock   the same reserve for the e / i step by a clock of the reading (ei_step.ClockProgram, wave 3), by two readers:
+          `copy` the program without the step, `clock` the program with the plant's clock (on plants without a step: with
+          the clock EI_CLOCK_READER of the same program). The settings are the copy's under both readers.
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/reserve.py reserve > results/2026-11-03_short_programs_walks/reserve_run.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/reserve.py false > results/2026-11-03_short_programs_walks/false_programs_run.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/reserve.py ei --workers 3 > results/2026-11-03_ei_wave2/reserve_ei_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/reserve.py eiclock --workers 3 > results/2026-11-04_short_programs_eiclocks/reserve_eiclock_run.txt
 """
 
 from __future__ import annotations
@@ -41,6 +45,7 @@ from bruteforcers.short_programs import reading as rd
 from bruteforcers.short_programs import scoring as sc
 from bruteforcers.short_programs import straighten as sg
 from bruteforcers.short_programs import short_programs as lamac
+from bruteforcers.short_programs import short_programs_eiclock as wave3
 
 PROGRAM = "q1+next2+thread4+item"
 READERS = (None, "before", "after", "thread", "free")
@@ -62,6 +67,19 @@ EI_PLANTS = tuple((f"{program}~{v}@para", v, seed) for v, program in EI_PROGRAMS
     (program, v, seed) for v, program in EI_PROGRAMS.items() for seed in (1, 11)
 )
 EI_READERS = ("copy", "free", "para")
+EI_CLOCK_PLANTS = (
+    ("q1+opposite+find4+thread1+item~i+1@word:01", 11),
+    ("q1+opposite+find4+thread1+item~i+1@word:01", 12),
+    ("q2+find4+thread1+item~e+1@line:01", 11),
+    ("q1+find4+thread1+item~opposite@letter:001", 11),
+    ("next.letter+opposite+find4+thread1+item~i+1@quarter:0101", 11),
+    ("next.word+find4+thread1+item~opposite@line:01", 11),
+    ("q1+opposite+find4+thread1+item", 1),
+    ("q1+opposite+find4+thread1+item", 11),
+    ("next.letter+opposite+find4+thread1+item", 11),
+)
+EI_CLOCK_READER = {"q1": "i+1@word:01", "next.letter": "i+1@quarter:0101"}
+EI_CLOCK_READERS = ("copy", "clock")
 
 _WORKER: dict = {}
 
@@ -73,13 +91,15 @@ def main() -> None:
         run_reserve(args.workers)
     elif args.command == "ei":
         run_ei(args.workers)
+    elif args.command == "eiclock":
+        run_eiclock(args.workers)
     else:
         run_false(args.workers)
 
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    p.add_argument("command", choices=("reserve", "false", "ei"))
+    p.add_argument("command", choices=("reserve", "false", "ei", "eiclock"))
     p.add_argument("--workers", type=int, default=4)
     return p.parse_args()
 
@@ -234,6 +254,67 @@ def ei_reserve_of(job: tuple) -> str:
     step = "step" if isinstance(planted, ei.ParaProgram) else "no step"
     return (
         f"{step:7s} | {variation:8s} | {seed:2d} | {reader:4s} | {true_back['up_to_duplicates']:.3f}/{true_back['exact']:.3f}, {true_read.words_read:.2f}, V {true_read.value:8.1f} sum {true_sum:8.1f} | "
+        f"{found_back['up_to_duplicates']:.3f}/{found_back['exact']:.3f}, {got.read.words_read:.2f}, V {got.value:8.1f} sum {found_sum:8.1f} | "
+        f"{true_read.value - got.value:+7.1f} {true_sum - found_sum:+7.1f} | {gain:+7.1f} | {seconds:.0f}"
+    )
+
+
+def run_eiclock(workers: int) -> None:
+    jobs = [(name, seed, reader) for name, seed in EI_CLOCK_PLANTS for reader in EI_CLOCK_READERS]
+    print(
+        "plant | seed | reader | true key back (up to dup/exact), words, V, sum | found back, words, V, sum | reserve V, sum | gain over dealt | seconds",
+        flush=True,
+    )
+    with multiprocessing.Pool(workers, init_ei_worker) as pool:
+        for row in pool.imap(eiclock_reserve_of, jobs):
+            print(row, flush=True)
+
+
+def eiclock_reserve_of(job: tuple) -> str:
+    name, seed, reader = job
+    ctx = _WORKER["ctx"]
+    latin = _WORKER["latin"]
+    planted = ei.program_named(name)
+    copy = planted.program if isinstance(planted, ei.ClockProgram) else planted
+    clocked = planted if isinstance(planted, ei.ClockProgram) else ei.program_named(
+        f"{name}~{EI_CLOCK_READER[name.split('+')[0]]}"
+    )
+    text = _WORKER["plain"][(seed * TEXT_STEP) % TEXT_ROOM :]
+    choose = pl.favourable_draw if seed < 10 else pl.valid_draw
+    try:
+        settings, permutation = choose(ctx.book(copy), text, seed, copy.walk)
+    except ValueError as e:
+        return f"{name} | {seed} | {reader} | no draw: {e}"
+    made = wave3.write_plant(ctx, planted, settings, text, seed, permutation)
+    plant = ctx.with_page(made.sections)
+    program = copy if reader == "copy" else clocked
+    book, rd_reader = plant.book(program), plant.reader(program)
+    tables = sg.Tables.of(plant.universe, book, plant.page, rd_reader)
+    key = pl.true_key(made)
+    chosen = []
+    for k, s in enumerate(settings):
+        same = next((t for t in tables.flat[k] if (book[t] == book[s]).all()), None)
+        if same is None:
+            tables.flat[k][s] = tables.read_one(s, tables.pages[k])
+            same = s
+        chosen.append(same)
+    true_read = tables.read(key, chosen, latin, "language")
+    true_back = pl.up_to_duplicates(key, true_read, made)
+    true_sum = sg.path_sum(tables, key, chosen, latin)
+
+    started = time.perf_counter()
+    got = sg.straighten(plant.universe, book, plant.page, seed, reader=rd_reader)
+    seconds = time.perf_counter() - started
+    found_back = pl.up_to_duplicates(got.solution.mapping, got.read, made)
+    found_sum = sg.path_sum(tables, got.solution.mapping, got.settings, latin)
+    dealt = rd.page_of(
+        plant.universe, rd.dealt_pieces(plant.sections, got.read.pieces, random.Random(seed)), lines=_WORKER["lines"]
+    )
+    null = sg.straighten(plant.universe, book, dealt, seed + 1, reader=rd_reader, **sg.QUICK)
+    gain = got.value - null.value
+    label = name if reader == "copy" or planted is clocked else f"{name} read ~{clocked.step.name}"
+    return (
+        f"{label} | {seed:2d} | {reader:5s} | {true_back['up_to_duplicates']:.3f}/{true_back['exact']:.3f}, {true_read.words_read:.2f}, V {true_read.value:8.1f} sum {true_sum:8.1f} | "
         f"{found_back['up_to_duplicates']:.3f}/{found_back['exact']:.3f}, {got.read.words_read:.2f}, V {got.value:8.1f} sum {found_sum:8.1f} | "
         f"{true_read.value - got.value:+7.1f} {true_sum - found_sum:+7.1f} | {gain:+7.1f} | {seconds:.0f}"
     )

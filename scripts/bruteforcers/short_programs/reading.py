@@ -421,10 +421,25 @@ def drive_table_of(universe: Universe, book: np.ndarray, walk: st.Walk) -> tuple
     )
 
 
+def walk_blocks(walk) -> int:
+    """The blocks of columns a walk's book has: the four quarters, or what a walk with a register of its own lays out."""
+    return getattr(walk, "blocks", st.QUARTERS)
+
+
+def walk_reader(universe: Universe, book: np.ndarray, walk) -> asm.Compiled:
+    """The reading program of a trimmed walk's book; a walk with a register of its own (ei_step.ClockWalk) brings it."""
+    choices = book.shape[2] // walk_blocks(walk)
+    if hasattr(walk, "compiled_reader"):
+        return walk.compiled_reader(book.shape[0], choices)
+    return compiled_walk(book.shape[0], choices, walk, drive_table_of(universe, book, walk))
+
+
 def read_walking(universe: Universe, book: np.ndarray, page: Page, walk: st.Walk) -> Read:
-    book = trimmed(book, st.QUARTERS)
-    choices = book.shape[2] // st.QUARTERS
-    program = compiled_walk(book.shape[0], choices, walk, drive_table_of(universe, book, walk))
+    blocks = walk_blocks(walk)
+    book = trimmed(book, blocks)
+    choices = book.shape[2] // blocks
+    program = walk_reader(universe, book, walk)
+    column = getattr(walk, "column", None)
     machine = core.Machine(program, universe.world(book))
     got = core.sections(machine, page.built.lattice, page.text, "best")
     states: dict[int, dict] = {}
@@ -450,9 +465,9 @@ def read_walking(universe: Universe, book: np.ndarray, page: Page, walk: st.Walk
             word_pieces, word_turns = [], []
             for x, step in zip(letters, got.path[t]):
                 before, after = decoded(step[0]), decoded(step[1])
-                quarter = walk.path[before["W"]]
+                quarter = column(before) if column else walk.path[before["W"]]
                 word_pieces.append(universe.pieces[book[before["T"], x, quarter * choices + step[4]]])
-                word_turns.append((quarter, walk.path[after["W"]]))
+                word_turns.append((quarter, column(after) if column else walk.path[after["W"]]))
             row.append(letters)
             shown.append(word_pieces)
             moved.append(word_turns)
@@ -465,10 +480,8 @@ def read_walking(universe: Universe, book: np.ndarray, page: Page, walk: st.Walk
 def read_sum(universe: Universe, book: np.ndarray, page: Page, reader: Reader) -> float:
     """log2 of the sum over every path of a section (book of one setting): the same machine in its "sum" mode."""
     if reader.walk is not None:
-        book = trimmed(book, st.QUARTERS)
-        program = compiled_walk(
-            book.shape[0], book.shape[2] // st.QUARTERS, reader.walk, drive_table_of(universe, book, reader.walk)
-        )
+        book = trimmed(book, walk_blocks(reader.walk))
+        program = walk_reader(universe, book, reader.walk)
     else:
         book = trimmed(book, 1) if reader.cuts else book
         program = compiled(book.shape[0], book.shape[2])
