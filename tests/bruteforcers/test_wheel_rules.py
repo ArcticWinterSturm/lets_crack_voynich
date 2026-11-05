@@ -1,0 +1,154 @@
+import random
+
+import numpy as np
+import pytest
+
+from bruteforcers.short_programs import plant as pl
+from bruteforcers.short_programs import steps as st
+from bruteforcers.short_programs import reading as rd
+from bruteforcers.short_programs import wheel_rules as wr
+from bruteforcers.short_programs import f66r_column as fc
+
+PROGRAM = st.Program("q1", ("below", "bench2"), "item")
+FAMILY = 1
+
+
+@pytest.fixture(scope="module")
+def world():
+    wheel = st.Wheel()
+    composer = st.Composer(wheel)
+    universe = rd.Universe.of(wheel)
+    return wheel, composer, universe
+
+
+@pytest.fixture(scope="module")
+def f58r():
+    return rd.manuscript_sections("f58r"), rd.manuscript_lines("f58r")
+
+
+@pytest.mark.parametrize("program", ["q1+next2+thread4+item", "any+below+thread4+item", "q3+below+bench2+sign"])
+def test_every_rule_off_reads_as_reading_does(world, f58r, program):
+    wheel, composer, universe = world
+    sections, lines = f58r
+    parts = program.split("+")
+    prog = st.Program(parts[0], tuple(parts[1:-1]), parts[-1])
+    book = composer.codebook(prog)
+    bound = wr.bind(composer, universe, prog)
+    page = rd.page_of(universe, sections, lines=lines)
+    ctx = wr.Context.of(universe, sections, lines)
+    for family in wr.FAMILIES:
+        old = rd.read(universe, rd.trimmed(np.ascontiguousarray(book[wr.family_slice(family)]), prog.choices), page)
+        values, got, _ = wr.read_family(ctx, bound, wr.Rules(), family)
+        assert values == old.values
+        words = [None if got.letters[t] is None or got.way[t] == -2 else got.letters[t] for t in range(len(got.letters))]
+        assert words == [w for s in old.reading.sections for w in s]
+
+
+def test_rules_off_program_is_reading_compiled(world):
+    _, composer, universe = world
+    bound = wr.bind(composer, universe, PROGRAM)
+    ours = wr.compiled(wr.Rules(), bound, FAMILY, "read")
+    theirs = rd.compiled(wr.FAMILY, bound.choices)
+    assert ours.S == theirs.S
+    assert [r.tolist() for r in ours.code] == [r.tolist() for r in theirs.code]
+
+
+@pytest.mark.parametrize(
+    "rules",
+    [
+        wr.Rules(),
+        wr.Rules(turn="line", turn_step=5),
+        wr.Rules(autokey="letter", moves=tuple(range(17))),
+        wr.Rules(q_prefix="qok", q_aim=True),
+        wr.Rules(sign_ops=(0, 1, 2, 3, 5)),
+        wr.Rules(column="step", column_steps=tuple(range(17)), turn="word"),
+    ],
+)
+def test_rules_name_round_trip(rules):
+    assert wr.rules_named(rules.name) == rules
+
+
+def write_plant(world, bound, rules, sections, lines, columns=None, seed=3):
+    _, _, universe = world
+    rng = random.Random(seed)
+    perm = np.random.default_rng(seed).permutation(pl.ALPHABET)
+    plain = [int(perm[x]) for x in pl.latin_letters(5000)]
+    alive = np.flatnonzero(bound.alive(FAMILY))
+    _, _, cut = wr.strip_q(sections, rules.q_prefix)
+    shape = [[max(1, len(w[0]) - len(c)) for w, c in zip(s, cs)] for s, cs in zip(sections, cut)]
+    for _ in range(40):
+        starts = [int(rng.choice(alive)) for _ in sections]
+        try:
+            return wr.write(universe, bound, FAMILY, rules, shape, lines, plain, starts, rng, columns, cut)
+        except wr.DeadTurn:
+            continue
+    raise AssertionError("no plant")
+
+
+@pytest.mark.parametrize(
+    "kind",
+    ["turn word", "turn line", "autokey letter", "autokey piece", "q aim", "ops"],
+)
+def test_a_plant_written_under_a_rule_reads_back_under_it(world, f58r, kind):
+    _, composer, universe = world
+    sections, lines = f58r
+    bound = wr.bind(composer, universe, PROGRAM)
+    quarters = (0, 17, 34, 51)
+    rng = random.Random(7)
+    rules = {
+        "turn word": wr.Rules(turn="word", turn_step=17),
+        "turn line": wr.Rules(turn="line", turn_step=34),
+        "autokey letter": wr.Rules(autokey="letter", moves=tuple(rng.choice(quarters) for _ in range(17))),
+        "autokey piece": wr.Rules(autokey="piece", moves=tuple(rng.choice(quarters) for _ in bound.key_names("piece"))),
+        "q aim": wr.Rules(q_prefix="qok", q_aim=True),
+        "ops": wr.Rules(sign_ops=(1, 2, 3, 4, 5)),
+    }[kind]
+    made = write_plant(world, bound, rules, sections, lines)
+    ctx = wr.Context.of(universe, made.sections, lines, prefix=rules.q_prefix)
+    on = wr.read(ctx, bound, rules)
+    off = wr.read(ctx, bound, wr.Rules(q_prefix=rules.q_prefix))
+    assert on.words_read == 1.0
+    assert on.value >= off.value
+
+
+def test_the_column_aims_the_beak_and_reads_back(world):
+    _, composer, universe = world
+    sections, lines = rd.manuscript_sections(fc.PAGE), rd.manuscript_lines(fc.PAGE)
+    columns = [wr.column_code(line.sign, line.place) for line in fc.lines()]
+    bound = wr.bind(composer, universe, PROGRAM)
+    made = write_plant(world, bound, wr.Rules(column="aim"), sections, lines, columns)
+    ctx = wr.Context.of(universe, made.sections, lines, columns)
+    on = wr.read(ctx, bound, wr.Rules(column="aim"))
+    assert on.words_read == 1.0
+    keyed = sorted({(k, line) for k, row in enumerate(lines) for line in row})
+    place, _ = wr.column_tables()
+    checked = 0
+    for k, (row, turns) in enumerate(zip(lines, on.turns)):
+        for line, word in zip(row, turns):
+            code = columns[keyed.index((k, line))]
+            if code != wr.NO_SIGN and word:
+                assert {t % wr.QUARTER for t in word} == {place[code]}
+                checked += 1
+    assert checked > 200
+
+
+def test_qokar_stands_over_l_d_r_of_quarter_4():
+    assert wr.qokar_places() == (52, 53, 54)
+
+
+def test_the_q_prefix():
+    chain = lambda units: tuple((((u,), False),) for u in units)
+    assert wr.q_prefix_length(chain(["q", "o", "k", "e", "e", "dy"]), "qok") == 3
+    assert wr.q_prefix_length(chain(["q", "o", "e", "dy"]), "qok") == 2
+    assert wr.q_prefix_length(chain(["q", "o", "k"]), "qo") == 2
+    assert wr.q_prefix_length(chain(["q", "o", "k"]), "qok") == 0
+    assert wr.q_prefix_length(chain(["o", "k"]), "q") == 0
+
+
+def test_search_table_finds_a_separable_table():
+    target = (3, 0, 2, 1, 3, 3)
+    score = lambda table: -sum(abs(a - b) for a, b in zip(table, target))
+    table, got, sweeps = wr.search_table(score, (0,) * 6, 4, 200, random.Random(1))
+    assert table == target and got == 0 and sweeps >= 1
+    fixed, _, _ = wr.search_table(score, (0,) * 6, 4, 200, random.Random(1), entries=(0, 2))
+    assert fixed == (3, 0, 2, 0, 0, 0)
