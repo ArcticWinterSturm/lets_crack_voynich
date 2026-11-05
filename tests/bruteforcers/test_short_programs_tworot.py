@@ -181,3 +181,15 @@ def test_the_floor_names_the_family_of_the_job():
     assert floor4.family_of(driven, "hid") == "quarter · hidden 12|3|4"
     assert floor4.family_of(driven, None) == "quarter · hidden 12|3|4"
     assert floor4.family_of(tt.program_named("q1+find1+thread4+item^1.23.4"), None) == "quarter · two turns 1|23|4"
+
+
+def test_a_program_that_writes_nothing_under_its_turns_drops_at_the_cheap_stage(ctx):
+    """A fixed cut can empty every item hit under two turns (cut:1-23-4q:beforex): one dead setting, no VM error."""
+    from bruteforcers.short_programs import scoring as sc
+
+    dead = np.full((len(tt.positions(LAYOUT)), st.NP, 1), -1, dtype=np.int64)
+    distinct = tt.Distinct.of(dead)
+    assert distinct.book.shape == (1, st.NP, 1) and (distinct.book < 0).all()
+    record, _ = sc.score_program(ctx, tt.program_named("q2+find4+thread1+beforex^1.2.34"), book=distinct.book)
+    assert record["dropped"] == "reads_too_little"
+    assert record["shape"]["letters"] == 0
