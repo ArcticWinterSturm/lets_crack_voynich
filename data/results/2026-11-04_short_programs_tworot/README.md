@@ -10,7 +10,7 @@ nula = "Praktický test žádná (je to kontrola); vlna: scoring.py (dealt, word
 kontrola = "Kulatá cesta: plant psaný plnou knihou pod pozicemi obou natočení, VM2 čte sloučenou knihu pod dvojčetem a přečte každé slovo (3 rozložení, řízené natočení slovem, řádkem, šibenicí, písmenem); paprsek steps.Composer proti geometry_vm.thread přes obě natočení ≥ 98 % buněk; dnešních 273 nastavení má posuny bit po bitu stejné; čtení po dávkách nastavení = čtení naráz (tests/bruteforcers/test_short_programs_tworot.py, 28 testů)."
 skript = "scripts/bruteforcers/short_programs/tworot_practical.py"
 commit = "f07449eb"
-verdikt = "platí (kontrola prošla zčásti); vlna připravená, nezařazená"
+verdikt = "platí (kontrola prošla zčásti); vlna doběhla 5. 11., na f58r nic čitelného, dvě natočení nic nepřidají nad volnost (slabé, I280, 2026-11-05_short_programs_w4rot/)"
 vysledek = "Dva úhly po odstavci: text čitelně na 1. místě obrazovky 1 587 programů (907 s jedním natočením, 680 se dvěma úhly) v 5 ze 6 plantů, šestý nečte ani s daným programem; varianta q 1 ze 2 (druhý los ztratil 32 % textu). Planty s jedním natočením: místo prvního čitelného beze změny ve 3 ze 3, rezerva u jednoho spadla z 1 303 na 198 bitů. Natočení řízené značkou čitelně 2 ze 3 na vlastní obrazovce, na obrazovce programů po odstavci 0 ze 3. Vlna: 531 úloh, ~491 jádro-hodin, z toho po odstavci 14 úloh ~14 h."
 fakta = ["I276"]
 soubory = ["list_run.txt", "practical_run.txt", "practical_driven_run.txt", "practical_quarter_run.txt", "practical_rows.jsonl", "cost_run.txt", "cost_quarter_run.txt", "job_para_1-2-34_0000_run.txt", "job_vis_1-23-4_0000_run.txt", "floor_probe_run.txt"]

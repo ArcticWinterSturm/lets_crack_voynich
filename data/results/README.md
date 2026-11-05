@@ -2,14 +2,16 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-731 běhů, 45 obalů rodin; výsledek zapsaný u 423, „nezapsáno“ u 308.
+733 běhů, 45 obalů rodin; výsledek zapsaný u 425, „nezapsáno“ u 308.
 
 ## 2026-11-05
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
 | [short_programs_w3ei](2026-11-04_short_programs_eiclocks/2026-11-05_short_programs_w3ei/README.md) | — | slabé | I279 | `scripts/bruteforcers/short_programs/short_programs_eiclock.py` |
+| [short_programs_w4rot](2026-11-04_short_programs_tworot/2026-11-05_short_programs_w4rot/README.md) | — | slabé | I280 | `scripts/bruteforcers/short_programs/short_programs_tworot.py` |
 | [h2_tworot](2026-11-05_h2_tworot/README.md) | — | nic (kontrola prošla); slabé, čtení f66r stojí na volnosti | — | `scripts/analysis/f66r/h2_tworot.py` |
+| [rules_fingerprints](2026-11-05_rules_fingerprints/README.md) | — | nerozlišitelné (kontrola neprošla: planty s pravidlem a bez se překrývají) | — | `scripts/analysis/kolo/rules_doublets.py, scripts/analysis/kolo/rules_qtail.py, scripts/analysis/kolo/rules_qtail_pages.py` |
 
 ## 2026-11-04
 
@@ -22,7 +24,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [short_programs_statecuts](2026-11-04_short_programs_statecuts/README.md) | — | platí (kontrola prošla); vlna 3 doběhla, na f58r nic čitelného (slabé, I274, 2026-11-04_short_programs_w3cut/) | I270 | `scripts/bruteforcers/short_programs/statecut_practical.py` |
 | [short_programs_w3cut](2026-11-04_short_programs_statecuts/2026-11-04_short_programs_w3cut/README.md) | — | slabé | I274 | `scripts/bruteforcers/short_programs/short_programs_statecut.py` |
 | [short_programs_tolerance](2026-11-04_short_programs_tolerance/README.md) | — | platí pro příznivé planty s chybami (zkouška); na vlnách 1 a 2 nic čitelného (slabé) | I272 | `scripts/bruteforcers/short_programs/retolerant.py` |
-| [short_programs_tworot](2026-11-04_short_programs_tworot/README.md) | — | platí (kontrola prošla zčásti); vlna připravená, nezařazená | I276 | `scripts/bruteforcers/short_programs/tworot_practical.py` |
+| [short_programs_tworot](2026-11-04_short_programs_tworot/README.md) | — | platí (kontrola prošla zčásti); vlna doběhla 5. 11., na f58r nic čitelného, dvě natočení nic nepřidají nad volnost (slabé, I280, 2026-11-05_short_programs_w4rot/) | I276 | `scripts/bruteforcers/short_programs/tworot_practical.py` |
 | [short_programs_w2](2026-11-04_short_programs_w2/README.md) | — | slabé | I269 | `scripts/bruteforcers/short_programs/short_programs_ei.py` |
 | [sign172_arm](2026-11-04_sign172_arm/README.md) | — | pozorování: rameno skloněné po směru hodin o 10 až 15° ve čtvrtinách 2 až 4; čtvrtina 1 bledá | — | `scripts/analysis/kolo/sign172_arm.py` |
 | [wheel_rules](2026-11-04_wheel_rules/README.md) | — | kontrola prošla (16 ze 16 plantů, words nula 3 ze 3); rukopis f58r a f66r na dvou programech nic nad nulou (slabé) | I278 | `scripts/bruteforcers/short_programs/wheel_rules_probe.py` |
