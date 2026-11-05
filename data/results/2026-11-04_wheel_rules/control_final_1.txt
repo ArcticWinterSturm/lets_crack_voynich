@@ -1,0 +1,54 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: wheel_rules
+registered 2026-11-04T23:33:11Z before any measurement; rule sha256 07ca28d0973c907d8303ad3dae6711dfdf2de82b5693c2c5e34cdaa35cf8d827
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.search",
+ "measure sha256": "d028a9eb5be6914ec2c0feda213fc40d0e8742513dabdaba5cceceaea711578c",
+ "name": "wheel_rules",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "margin > 50",
+  "power": null,
+  "prediction": "Plants written with a rule: the rule's search gains hundreds of bits over the rule off (the turn fixed per paragraph\n  reads 40 to 80 % of the words of such a plant, the rule 100 % before slips); the search on the same plant's words\n  dealt and on a plant written without the rule gains far less (a few dozen bits at most: freedom fitting noise).\n  Autokey: the moves found need not equal the drawn ones (keys a page never meets are free; some moves are twins), but\n  their value must reach the drawn table's within a few percent. A plant passes when its gain exceeds both the dealt\n  plant's and the plant without the rule's by more than MARGIN = 50 bits.\nManuscript (f58r, f66r for the column): no rule above its null expected; programs of up to two steps hardly read f58r\n  (wave 1, I268), so a rule cannot add much to readings that are mostly slips; anything above the null is a candidate,\n  not a result.",
+  "show": [
+   "gain",
+   "null_gain",
+   "negative_gain",
+   "words_on",
+   "words_off"
+  ]
+ },
+ "script": "wheel_rules_probe.py",
+ "script sha256": "7dfb8fc3c6cca7a48b0a27dfd8acd0ee607c9b5b4f2a278523e1390094dd8e5c",
+ "seed": 4114,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants written with a rule: the rule's search gains hundreds of bits over the rule off (the turn fixed per paragraph
+    reads 40 to 80 % of the words of such a plant, the rule 100 % before slips); the search on the same plant's words
+    dealt and on a plant written without the rule gains far less (a few dozen bits at most: freedom fitting noise).
+    Autokey: the moves found need not equal the drawn ones (keys a page never meets are free; some moves are twins), but
+    their value must reach the drawn table's within a few percent. A plant passes when its gain exceeds both the dealt
+    plant's and the plant without the rule's by more than MARGIN = 50 bits.
+  Manuscript (f58r, f66r for the column): no rule above its null expected; programs of up to two steps hardly read f58r
+    (wave 1, I268), so a rule cannot add much to readings that are mostly slips; anything above the null is a candidate,
+    not a result.
+changes of the tool after an earlier look (known before this run):
+  none
+{"kind": "key:letter", "seed": 4115, "program": "q1+below+bench2+item", "family": 1, "true": "key:letter:17.0.34.34.51.34.0.51.17.34.17.51.51.51.34.34.34", "lost": 0.221, "letters": 465, "found": "key:letter:17.34.0.34.51.34.0.51.17.34.51.17.51.51.34.51.34", "gain": 6038.2, "true_gain": 6270.0, "null_gain": 133.7, "negative_gain": 60.0, "words_off": 0.391, "words_on": 0.93, "evals": 314, "sweeps": 5, "passed": true, "seconds": 557.1}
+{"kind": "key:letter", "seed": 4116, "program": "q1+below+bench2+item", "family": 1, "true": "key:letter:17.17.0.0.34.0.0.51.51.51.0.51.51.34.34.51.34", "lost": 0.182, "letters": 458, "found": "key:letter:0.34.0.17.51.0.0.51.0.51.51.34.34.0.34.17.34", "gain": 5125.9, "true_gain": 6625.9, "null_gain": 201.8, "negative_gain": 30.0, "words_off": 0.365, "words_on": 0.823, "evals": 411, "sweeps": 4, "passed": true, "seconds": 621.9}
+{"kind": "key:piece", "seed": 4115, "program": "q1+below+bench2+item", "family": 1, "true": "key:piece:17.0.34.34.51.34.0.51.17.34.17.51.51.51.34.34.34.17.17.34.17.34.17.51.34.34.34.34.17.0.34.0", "lost": 0.229, "letters": 450, "found": "key:piece:17.0.34.34.51.34.0.51.17.34.17.51.51.51.0.34.34.17.17.34.17.34.17.51.34.34.34.34.17.0.34.0", "gain": 5815.9, "true_gain": 5815.9, "null_gain": 171.8, "negative_gain": 0.0, "words_off": 0.445, "words_on": 0.965, "evals": 546, "sweeps": 2, "passed": true, "seconds": 662.0}
+{"kind": "key:piece", "seed": 4116, "program": "q1+below+bench2+item", "family": 1, "true": "key:piece:0.0.34.0.51.0.51.0.34.34.51.0.34.51.51.34.17.0.34.34.51.51.34.0.51.17.51.51.17.0.17.0", "lost": 0.191, "letters": 465, "found": "key:piece:0.0.34.0.51.0.51.0.34.34.51.0.34.51.51.34.17.0.34.34.51.51.34.0.51.17.51.51.17.0.17.0", "gain": 6595.9, "true_gain": 6595.9, "null_gain": 120.0, "negative_gain": 0.0, "words_off": 0.367, "words_on": 0.957, "evals": 444, "sweeps": 2, "passed": true, "seconds": 578.8}

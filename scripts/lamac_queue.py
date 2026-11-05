@@ -36,20 +36,26 @@ Stop       every machine runs exactly one runner, the unit voynich-lamac-queue, 
            (SIGTERM to the runner) is a drain: every job is asked to stop (SIGTERM: it saves its checkpoint, exit
            STOPPED), a job still alive after DRAIN_SECONDS gets SIGKILL (its store checkpoint is from its last
            save), the messages go back into the queue and the runner ends. `lamac_queue.py --drain` (SIGUSR1)
-           does the same by hand. Kill a single job by its own PID: its message is put back when the runner sees
-           it end.
+           does the same by hand. Neither leaves a mark in the store: systemd sends SIGTERM at every shutdown,
+           `systemctl restart` and every ssh deploy (lamac_deploy: stop, copy, start), and the owner's
+           voynich-start.sh promises the jobs go on; the network is often gone by then too. Only the order `drain`
+           keeps the machine out after the runner's next start (Orders). Kill a single job by its own PID: its
+           message is put back when the runner sees it end.
 Failure    a round that fails on the store (API_ERRORS; Api.request turns http.client's errors into ConnectionError)
            is logged and retried next round. Anything else is logged with its traceback and the runner re-executes
            itself, so its jobs go on as its children: the runner's own end would let systemd (KillMode=mixed) SIGKILL
            every job (24 Oct 2026: most likely a broken exchange with the store ended the runners of all machines). A taken
            message whose start fails before its in-flight record goes back at once. Before every re-exec the log's
-           tail goes to the store and the new process starts from it.
+           tail goes to the store and the new process starts from it. A start whose store does not answer waits
+           for it (wait_for_pause_flag) before it adopts or takes anything; the pause flag, the cap and the slots
+           are read before the first round, and a store that fails between them fails the start into a re-exec,
+           so no runner takes a job on --slots without having read what the store holds.
 Orders     every round the runner reads `voynich/command/<host>` in the store (`lamac_api.py command <host>|all …`)
            and answers in `voynich/command_ack/<host>`:
              pause          the jobs stopped as in a drain, then the runner idles: it beats (state "paused"),
                             obeys orders, reaps, takes no job. `voynich/paused/<host>` keeps it paused across
-                            a re-exec.
-             resume         takes jobs again.
+                            a re-exec and a restart.
+             resume         takes jobs again (clears the flag, set by `pause` or `drain`).
              restart        re-executes the runner with the same arguments and the code on its disk; running
                             jobs go on and are adopted.
              deploy <ver>   installs the bundle <ver> from the store (install_bundle: sha256 of every file
@@ -69,7 +75,10 @@ Orders     every round the runner reads `voynich/command/<host>` in the store (`
                             the first round after a longer gap, before it reads its order (check_code). A tree in a git
                             working copy is left alone; a store that does not answer leaves the old code running.
              stop <job>     SIGTERM to one job here; its message returns, not taken here for an hour.
-             drain          as `systemctl stop`, the runner ends (maintenance).
+             drain          as `systemctl stop`, the runner ends (maintenance), but it first sets the pause flag
+                            (`by` "drain"): whatever starts the runner next (a reboot, a unit start, a re-exec)
+                            finds the machine paused until `resume` (5 Nov 2026: t14, drained at 9:19, booted at
+                            13:08, read its stored cap and slots and took eleven jobs).
              nice <n>       niceness 0..19 for the runner (os.setpriority) and every running job; new jobs
                             inherit the runner's. Lowering it is refused by the kernel for an unprivileged
                             runner (units with Nice=19): the answer says so and gives the value in effect.
@@ -332,12 +341,17 @@ def main() -> None:
 
 def serve(runner: Runner, args: argparse.Namespace) -> None:
     """The runner from its start's settings and adoptions through its rounds, until a drain or an `exit`."""
-    runner.paused = runner.api.is_paused()
-    runner.version, runner.release = running_version(CODE_DIR)
-    log(f"queue {runner.api.url}, machine {runner.api.host}, code {runner.release or '?'} ({runner.version}), slots {args.slots}, tables {', '.join(runner.tables) or 'none'}, memory now {memory.available_mb()} MB, floor {args.mem_floor} MB" + (", PAUSED (resume with `lamac_api.py command <host> resume`)" if runner.paused else ""))
     draining = []
     signal.signal(signal.SIGUSR1, lambda signum, frame: draining.append(signum))
     signal.signal(signal.SIGTERM, lambda signum, frame: draining.append(signum))
+    paused = wait_for_pause_flag(runner.api, draining)
+    if paused is None:
+        log(f"{signal.Signals(draining[0]).name} before the store answered: leaving, no job taken")
+        return
+
+    runner.paused = paused
+    runner.version, runner.release = running_version(CODE_DIR)
+    log(f"queue {runner.api.url}, machine {runner.api.host}, code {runner.release or '?'} ({runner.version}), slots {args.slots}, tables {', '.join(runner.tables) or 'none'}, memory now {memory.available_mb()} MB, floor {args.mem_floor} MB" + (", PAUSED (resume with `lamac_api.py command <host> resume`)" if runner.paused else ""))
     runner.adopt_running()
     runner.restore_settings()
     runner.start_heartbeats(Api.from_config())
@@ -356,6 +370,33 @@ def serve(runner: Runner, args: argparse.Namespace) -> None:
             runner.round()
         except API_ERRORS as error:
             log(f"round failed, retrying shortly: {type(error).__name__}: {str(error)[:120]}")
+        time.sleep(POLL_SECONDS)
+
+
+def wait_for_pause_flag(api: Api, draining: list[int]) -> bool | None:
+    """
+    The pause flag, the first thing a start reads from the store, asked again every POLL_SECONDS until the store
+    answers; said once when it does not, once when it does. Nothing is adopted or taken before it, and the stored
+    slots and cap are read right after, so no start runs on --slots alone (5 Nov 2026: t14 started without
+    network, re-executed on the failed read every round, traceback included).
+
+    Returns:
+        The flag, or None when a drain signal came while the store was silent.
+    """
+    silent = False
+    while True:
+        try:
+            paused = api.is_paused()
+            if silent:
+                log("the store answers, starting")
+            return paused
+        except API_ERRORS as error:
+            if not silent:
+                log(f"the store does not answer at start, taking no job until it does: {type(error).__name__}: {str(error)[:120]}")
+            silent = True
+
+        if draining:
+            return None
         time.sleep(POLL_SECONDS)
 
 
@@ -686,7 +727,9 @@ class Runner:
             log(text)
             return "exec"
         if command == "drain":
-            self.api.ack_command(order, f"draining {len(self.running)} jobs, leaving the pool")
+            self.api.set_paused(True, by="drain")
+            self.paused = True
+            self.api.ack_command(order, f"draining {len(self.running)} jobs, leaving the pool; paused until resume")
             self.drain()
             return "exit"
         if command == "restart":

@@ -141,9 +141,9 @@ class FakeApi:
     def is_paused(self):
         return f"voynich/paused/{self.host}" in self.kv
 
-    def set_paused(self, paused):
+    def set_paused(self, paused, by="pause"):
         if paused:
-            self.kv[f"voynich/paused/{self.host}"] = {"time": "t"}
+            self.kv[f"voynich/paused/{self.host}"] = {"time": "t", "by": by}
         else:
             self.kv.pop(f"voynich/paused/{self.host}", None)
 
@@ -1265,6 +1265,80 @@ def test_a_restarted_runner_stays_paused(data_dir, monkeypatch):
     assert seen == [True]
 
 
+@pytest.mark.parametrize("reexec", [True, False])
+def test_a_drained_runner_started_again_takes_no_job(data_dir, monkeypatch, reexec):
+    """
+    5 Nov 2026, t14: drained at 9:19, started again at 13:08 and took eleven jobs on the cap and slots in the store.
+    The order leaves the pause flag, so the next runner, re-executed or started by systemd, idles until resume.
+    """
+    import argparse
+    monkeypatch.setattr(queue, "DRAIN_SECONDS", 0)
+    monkeypatch.setattr(queue.os, "cpu_count", lambda: 14)
+    api = FakeApi()
+    api.add("jadro: --unit letter --lang ofr")
+    api.set_runner_setting("cores", "all")
+    api.set_runner_setting("slots", 11)
+    drained, _ = runner(api, slots=1)
+    drained.kill, drained.processes = (lambda pid, sig: None), dict
+    drained.round()
+    api.send_command("here", "drain")
+    assert drained.obey() == "exit" and api.kv["voynich/paused/here"]["by"] == "drain"
+    api.add("jadro: --unit syllable --lang ofr")
+
+    launched, rounds = [], []
+    real_round = Runner.round
+
+    def one_round_then_stop(self):
+        real_round(self)
+        rounds.append(self.slots)
+        os.kill(os.getpid(), queue.signal.SIGTERM)
+
+    previous = {s: queue.signal.getsignal(s) for s in (queue.signal.SIGTERM, queue.signal.SIGUSR1)}
+    if reexec:
+        monkeypatch.setenv(queue.REEXEC_ENV, "1")
+    monkeypatch.setattr(queue, "parse_args", lambda: argparse.Namespace(drain=False, slots=14, all_cores=True, mem_floor=0, python="python3"))
+    monkeypatch.setattr(queue.Api, "from_config", staticmethod(lambda: api))
+    monkeypatch.setattr(queue, "launch", lambda job, python: launched.append(job.name) or FakeProc(2000))
+    monkeypatch.setattr(queue, "table_topics", list)
+    monkeypatch.setattr(queue, "catch_up_code", lambda api, scripts: None)
+    monkeypatch.setattr(memory, "available_mb", lambda: 5000)
+    monkeypatch.setattr(queue, "POLL_SECONDS", 0)
+    monkeypatch.setattr(queue, "stop_orphans", lambda *a, **k: [])
+    monkeypatch.setattr(Runner, "start_heartbeats", lambda self, api: None)
+    monkeypatch.setattr(Runner, "start_pressure_watch", lambda self: None)
+    monkeypatch.setattr(Runner, "round", one_round_then_stop)
+    try:
+        queue.main()
+    finally:
+        for s, handler in previous.items():
+            queue.signal.signal(s, handler)
+    assert rounds == [11] and launched == []
+    assert api.kv["voynich/machine/here"]["state"] == "paused" and api.kv["voynich/paused/here"]["by"] == "drain"
+    assert len(api.visible) == 2
+
+
+def test_a_start_without_the_store_waits_for_it_and_says_so_once(monkeypatch):
+    """5 Nov 2026, t14 booted without network: the start re-executed every round with a traceback."""
+    monkeypatch.setattr(queue, "POLL_SECONDS", 0)
+    api = FakeApi()
+    api.set_paused(True, by="drain")
+    failures = [OSError("Name or service not known"), urllib.error.URLError("down")]
+    answer = api.is_paused
+
+    def flaky() -> bool:
+        if failures:
+            raise failures.pop(0)
+        return answer()
+
+    api.is_paused = flaky
+    queue.LOG_TAIL.clear()
+    assert queue.wait_for_pause_flag(api, []) is True
+    assert sum("does not answer at start" in line for line in queue.LOG_TAIL) == 1
+    assert sum("the store answers, starting" in line for line in queue.LOG_TAIL) == 1
+    failures[:] = [OSError("down")] * 3
+    assert queue.wait_for_pause_flag(api, [queue.signal.SIGTERM]) is None
+
+
 def test_skipped_jobs_are_parked_and_released_when_the_skip_list_changes(data_dir):
     api = FakeApi()
     api.add("hruba: --shard 0 --shards 4 --lang latin")
@@ -1820,6 +1894,7 @@ def test_a_drain_sends_the_log_tail_before_the_runner_ends(data_dir, monkeypatch
     queue.serve(r, type("Args", (), {"slots": 2, "mem_floor": 1200})())
     sent = api.runner_log("here")
     assert sent is not None and "leaving the pool" in sent and sent.endswith("left the pool")
+    assert api.is_paused() == (how == "order")
 
 
 class Recorded(lamac_api.Api):

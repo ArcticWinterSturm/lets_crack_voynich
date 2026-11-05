@@ -10,7 +10,7 @@ nula = "Rezerva: kusy rozdané mezi slova stejným čtenářem. Vlna sama: nuly 
 kontrola = "Toto je kontrola nástroje: 18 plantů ei_clock_practical.py (12 s hodinou, 6 bez kroku) ve tvaru f58r, latina vynechaná z modelů, bez chyb písaře; obrazovka vlny 1 (před) a s prostory hodin (po) z téhož běhu. O rukopisu neříká nic."
 skript = "scripts/bruteforcers/short_programs/short_programs_eiclock.py"
 commit = "8b6f12ab"
-verdikt = "platí"
+verdikt = "platí; podmnožina slovo a řádek s periodou 2 doběhla, na f58r nic čitelného (slabé, I279, 2026-11-05_short_programs_w3ei/)"
 vysledek = "S hodinami je zasazený program čitelně na 1. místě 11 z 12, bez nich 1 z 12; dvanáctý (`opposite` po písmenu) je na hraně textu: pravý klíč přečte přesně 0,702, nalezený 0,696. Planty bez kroku před i po stejně (5 z 6 na 1. místě, šestý nečitelný i s daným programem). Rezerva: s hodinou nalezený klíč čitelný 5 z 6 (rezerva V −17,8 až +5,9), čtenář bez kroku 0 z 6. Vlna 3: 145 rodin, 902 894 programů, 7 315 úloh, ~7 315 jádro-hodin celá; podmnožiny od 349 jádro-hodin; připravená, nezařazená."
 fakta = ["I271"]
 soubory = ["practical_run.txt", "practical_rows.jsonl", "practical_plain_run.txt", "practical_plain_rows.jsonl", "practical_summary.txt", "reserve_eiclock_run.txt", "wave_cost_run.txt", "cost_run.txt", "trial/w3eifix_word2_ip1_0000.log", "trial/w3eistep_quarter_opp_0000.log", "trial/floor_trial_job.log", "trial/floor_trial_run.txt"]
@@ -84,6 +84,8 @@ Job soubory (úloha ≈ 1 jádro-hodina): `data/short_programs_w3eifix_jobs.txt`
 Vzorek ceny pevný × slovo nadsadil (13,1 s), cesty × kvadrant sedí (35,7 s); ostatní druhy jsou ze vzorku a jejich úlohy můžou trvat o třetinu kratší nebo delší.
 
 **Floor** (`short_programs_eiclock_floor.py`): jako floor vlny 2, rodina = rodina vlny 1 + varianta@hodina (`quarter · i+1@word2`, `walk by line · opposite@quarter`), u čtení popis vzoru (`i+1 by the word: as copied varied`). Checkpoint jiné registrace odmítne. Ověřený na zkušebním běhu 4 programů z měřených úloh (`trial/floor_trial_run.txt`): hodnota cesty přečtená floorem sedí se záznamem úlohy. Spuštění po doběhu: `short_programs_eiclock_floor.py 'checkpoints/short_programs_w3ei*.json' --dropped-names --gate --families`.
+
+**Podmnožina slovo a řádek s periodou 2 doběhla** (5. 11. ~7:00, 347 úloh): na f58r nic čitelného, slabé; 19 kandidátů podle čísel i nejlepší ze 100 rodin čtou latinsky nesmysl, nejlepší V (−8 478,5) pod vlnami 1 až 3. Výsledek v podsložce [`2026-11-05_short_programs_w3ei/`](2026-11-05_short_programs_w3ei/README.md), FAKTA I279. Zbytek vlny (~6 966 jádro-hodin) neběžel.
 
 **Meze.** Test nástroje, o rukopisu neříká nic. Planty bez chyb písaře (tolerance v lamači není, I261). Obrazovka testu je kaskáda (pokrytí, síto na 30 slovech pod 8 nastaveními nejvíc pokrývajícími, 20 programů rovnáku); ostrá vlna čte celý každý program, který projde filtrem, takže výsledek testu je dolní mez. Jeden plant na hodinu a druh, dva planty kvadrantu cesty a dva registru. Řízená cesta jen s hodinou kvadrantu. Ceny mimo dvě měřené rodiny jsou ze vzorku 8 + 3.
 
