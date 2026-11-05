@@ -1,0 +1,53 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: wheel_rules
+registered 2026-11-05T00:59:27Z before any measurement; rule sha256 07ca28d0973c907d8303ad3dae6711dfdf2de82b5693c2c5e34cdaa35cf8d827
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.search",
+ "measure sha256": "d028a9eb5be6914ec2c0feda213fc40d0e8742513dabdaba5cceceaea711578c",
+ "name": "wheel_rules",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "margin > 50",
+  "power": null,
+  "prediction": "Plants written with a rule: the rule's search gains hundreds of bits over the rule off (the turn fixed per paragraph\n  reads 40 to 80 % of the words of such a plant, the rule 100 % before slips); the search on the same plant's words\n  dealt and on a plant written without the rule gains far less (a few dozen bits at most: freedom fitting noise).\n  Autokey: the moves found need not equal the drawn ones (keys a page never meets are free; some moves are twins), but\n  their value must reach the drawn table's within a few percent. A plant passes when its gain exceeds both the dealt\n  plant's and the plant without the rule's by more than MARGIN = 50 bits.\nManuscript (f58r, f66r for the column): no rule above its null expected; programs of up to two steps hardly read f58r\n  (wave 1, I268), so a rule cannot add much to readings that are mostly slips; anything above the null is a candidate,\n  not a result.",
+  "show": [
+   "gain",
+   "null_gain",
+   "negative_gain",
+   "words_on",
+   "words_off"
+  ]
+ },
+ "script": "wheel_rules_probe.py",
+ "script sha256": "7dfb8fc3c6cca7a48b0a27dfd8acd0ee607c9b5b4f2a278523e1390094dd8e5c",
+ "seed": 4114,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "4d68a45d2b1f33998e9485cdc0a629bc756708b293ded5945ad2138b97f95956"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Plants written with a rule: the rule's search gains hundreds of bits over the rule off (the turn fixed per paragraph
+    reads 40 to 80 % of the words of such a plant, the rule 100 % before slips); the search on the same plant's words
+    dealt and on a plant written without the rule gains far less (a few dozen bits at most: freedom fitting noise).
+    Autokey: the moves found need not equal the drawn ones (keys a page never meets are free; some moves are twins), but
+    their value must reach the drawn table's within a few percent. A plant passes when its gain exceeds both the dealt
+    plant's and the plant without the rule's by more than MARGIN = 50 bits.
+  Manuscript (f58r, f66r for the column): no rule above its null expected; programs of up to two steps hardly read f58r
+    (wave 1, I268), so a rule cannot add much to readings that are mostly slips; anything above the null is a candidate,
+    not a result.
+changes of the tool after an earlier look (known before this run):
+  none
+{"page": "f66r", "program": "q1+below+bench2+item", "kind": "col:aim", "found": "col:aim", "gain": -30.0, "null_gain": [-154.1, -115.9], "column_null_gain": [-30.0, -30.0], "words_off": 0.073, "words_on": 0.07, "evals": 1, "seconds": 6.7}
+{"page": "f58r", "program": "q1+below+bench2+item", "kind": "key:disc4", "found": "key:disc4:51.0.34.34.0.51.0.0.17.51.0.34.0.34.0.34.0.17.0.0.51.0.0", "gain": 715.9, "null_gain": [325.9, 325.9], "column_null_gain": [], "words_off": 0.067, "words_on": 0.131, "evals": 267, "seconds": 826.0}
+{"page": "f66r", "program": "q1+below+bench2+item", "kind": "col:step", "found": "col:step:0.0.7.0.0.0.0.0.0.0.0.0.0.0.0.0.0", "gain": 4.1, "null_gain": [124.1, 120.0], "column_null_gain": [34.1, 60.0], "words_off": 0.073, "words_on": 0.073, "evals": 301, "seconds": 741.5}
