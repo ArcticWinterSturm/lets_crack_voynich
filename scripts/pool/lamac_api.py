@@ -50,15 +50,18 @@ Control the control plane is the only way to operate the pool; ssh is for debugg
        15 Oct: "systemd service zůstane běžet, akorát při stopu prostě nic nedělá"). `command all <order>`
        writes the order for every known host (lamac_api_setup.HOSTS plus the machines registered in the store). Orders:
          pause          stop every job cleanly (SIGTERM: checkpoint saved, message back into the queue), then
-                        idle: beat, obey orders, take no job. The flag `voynich/paused/<host>` (no TTL) keeps
-                        it paused across a restart or a deploy.
-         resume         take jobs again.
+                        idle: beat, obey orders, take no job. The flag `voynich/paused/<host>` = {"time", "by":
+                        "pause"} (no TTL) keeps it paused across a restart or a deploy.
+         resume         take jobs again (clears the flag, whichever order set it).
          restart        the runner re-executes itself with the same arguments and the code on its disk; its
                         jobs go on and are adopted.
          deploy <ver>   install the code bundle <ver> from the store and re-execute (below).
          stop <job>     SIGTERM to that one job: checkpoint saved, message back, not taken there for an hour.
          drain          stop every job cleanly and leave: the runner ends (maintenance; systemd restarts it
-                        only when told to).
+                        only when told to). It sets the pause flag first ("by": "drain"), so whatever starts the
+                        runner again (a reboot, a unit start, a re-exec) brings it back paused until `resume`
+                        (5 Nov 2026: t14, drained in the morning, booted at noon and took eleven jobs on its
+                        stored slots). `systemctl stop` drains too but sets no flag.
          nice <n>       niceness 0..19 for the runner and every running job; new jobs inherit it. Lowering it
                         below the current value is refused by the kernel for an unprivileged runner (the units
                         with Nice=19): the answer says so and gives the value in effect.
@@ -1275,12 +1278,12 @@ class Api:
         self.kv_put(f"voynich/machine/{self.host}", {"time": time.time(), "slots": slots, "running": running, "available_mb": available_mb, "all_cores": all_cores, "state": state, "nice": nice, "metric_at": metric_at, "metric_cores": metric_cores, "cores": cores, "version": version, "release": release, "mem_skipped": mem_skipped}, ttl=MACHINE_TTL)
 
     def is_paused(self) -> bool:
-        """The order `pause` stands for this machine; kept without a TTL so it survives a restart and a deploy."""
+        """The order `pause` or `drain` stands for this machine; kept without a TTL so it survives a restart and a deploy."""
         return self.kv_get(f"voynich/paused/{self.host}") is not None
 
-    def set_paused(self, paused: bool) -> None:
+    def set_paused(self, paused: bool, by: str = "pause") -> None:
         if paused:
-            self.kv_put(f"voynich/paused/{self.host}", {"time": time.strftime("%Y-%m-%dT%H:%M:%S")})
+            self.kv_put(f"voynich/paused/{self.host}", {"time": time.strftime("%Y-%m-%dT%H:%M:%S"), "by": by})
         else:
             self.kv_delete(f"voynich/paused/{self.host}")
 
