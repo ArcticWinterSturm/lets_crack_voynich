@@ -3205,8 +3205,8 @@ kontrola = "`box.sources` (kolo jeho čtení, text jeho čtení / ZL); popis bez
 kod = "I236"
 stav = "✔"
 sekce = "I"
-fakt = "Žádný prstenec kola nemá všech 17 znaků řady: prstenci 1 chybí `x 169v 170 171 172`, 3 `m 169v 170 171`, 4 `169v 172`; `169v 170 171` jsou jen v řadě, `172` v řadě a jednou na prstenci 3. Tah „najdi tentýž znak na prstenci“ proto při žádném natočení nezapíše 2 až 5 písmen ze 17."
-cisla = "prstenec 4: místa 10 a 17 řady bez protějšku"
+fakt = "Žádný prstenec kola nemá všech 17 znaků řady: prstenci 1 chybí `x 169v 170 171 172`, 3 `m 169v 170 171`, 4 `169v 171 172`; `169v` a `171` jsou jen v řadě (prstenec 4 má vlastní tvar `171'`), `170` v řadě a jednou na prstenci 4, `172` v řadě a jednou na prstenci 3. Tah „najdi tentýž znak na prstenci“ proto při žádném natočení nezapíše 3 až 5 písmen ze 17."
+cisla = "prstenec 4: místa 10, 14 a 17 řady bez protějšku (od 5. 11. 2026, kdy se 171 prstence 4 čte jako vlastní znak `171'`, `@1171;`, RemoteFox: čtyři smyčky proti třem v řadě; do té doby místa 10 a 17)"
 kontrola = "`box.sources.wheel` (jeho čtení kola); inventář, bez nuly"
 
 [[fakt]]

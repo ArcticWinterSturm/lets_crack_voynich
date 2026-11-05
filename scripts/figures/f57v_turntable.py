@@ -559,7 +559,7 @@ def drawn_ring(name: str, items: list[tuple[str, float, float]]) -> str:
         numbered = text.startswith("@")
         marked = is_mark(name, text)
         colour = reading.NUMBERED if numbered else reading.MARKED if marked else "#111111"
-        shown = text.replace("@", "").replace(";", "")
+        shown = reading.named(text).replace("@", "").replace(";", "")
         size = 14 if numbered else 21 if marked else 19
         shapes.append(f'<text font-family="monospace" font-size="{size}" fill="{colour}"><textPath href="#a{number}" startOffset="50%" text-anchor="middle">{shown}</textPath></text>')
     if name == "prstenec1":
@@ -611,7 +611,7 @@ def label_shapes(key: str, text: str, start: float, end: float, radius: float, m
     (x1, y1), (x2, y2) = at(radius, start - 8), at(radius, start + span + 8)
     numbered = "@" in text
     colour = reading.NUMBERED if numbered else MARKED_INK if marked else WORD_INK
-    shown = text.replace("@", "").replace(";", "")
+    shown = reading.named(text).replace("@", "").replace(";", "")
     room = math.radians(span) * radius + ROOM
     size = min(LETTER * 0.72 if numbered else LETTER, room / (WIDE * len(shown)))
     path = f'<path id="{key}" d="M {x1:.1f} {y1:.1f} A {radius} {radius} 0 0 1 {x2:.1f} {y2:.1f}" fill="none"/>'

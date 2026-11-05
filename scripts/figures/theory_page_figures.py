@@ -61,6 +61,7 @@ from f57v_reading import RED
 from f57v_reading import Item
 from collections import Counter
 from f57v_reading import CENTRE
+from f57v_reading import named
 from f57v_reading import joined
 from f57v_reading import DOUBT
 from f57v_reading import doubted
@@ -213,7 +214,7 @@ def pictured(text: str) -> str:
     """
     The item as it is written in the tables, a sign written by a number with its picture beside it.
     """
-    number = re.match(r"@(\d+);", text)
+    number = re.match(r"@(\d+);", named(text))
     return f"{code(text)} ![znak {number[1]}](images/teorie/znak_{number[1]}.jpg)" if number else code(text)
 
 
@@ -562,7 +563,7 @@ def single(text: str) -> bool:
 
 
 def code(text: str) -> str:
-    return "`" + text.replace("@", "").replace(";", "") + "`"
+    return "`" + named(text).replace("@", "").replace(";", "") + "`"
 
 
 if __name__ == "__main__":

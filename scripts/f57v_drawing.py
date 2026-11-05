@@ -57,9 +57,9 @@ def main() -> None:
                 end += 360
             middle = ((start + end) / 2) % 360
             radius = (inner + outer) / 2 * SCALE
-            label = re.sub(r"@(\d+);", r"‹\1›", written)
+            label = re.sub(r"@([\d']+);", r"‹\1›", reading.named(written))
             marked = (f"prstenec{ring}", written) in reading.RED
-            single = len(re.sub(r"‹\d+›", "X", label)) == 1 or label in ("sh", "ch") or marked
+            single = len(re.sub(r"‹[\d']+›", "X", label)) == 1 or label in ("sh", "ch") or marked
             ink = reading.NUMBERED if "@" in written else reading.MARKED if marked else INK
             x, y = polar(CENTRE, CENTRE + 20, radius, middle)
             turn = middle if not 90 < middle < 270 else middle + 180

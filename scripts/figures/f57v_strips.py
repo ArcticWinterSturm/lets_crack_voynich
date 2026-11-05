@@ -29,6 +29,7 @@ from PIL import ImageDraw
 
 from box.sources import paths
 from box.sources import wheel
+from f57v_reading import named
 
 SCALE = 0.6
 ANGLE_STEP = 0.08
@@ -118,7 +119,7 @@ def draw_places(out: Image.Image, start: float, stop: float, step: float) -> Non
 
 def item_tags() -> dict[str, list[tuple[float, str]]]:
     rings = wheel.rings()
-    tags = {str(r): [(item.start, item.text + ("?" if item.doubted else "")) for item in rings[r]] for r in (1, 2, 3, 4)}
+    tags = {str(r): [(item.start, named(item.text) + ("?" if item.doubted else "")) for item in rings[r]] for r in (1, 2, 3, 4)}
     tags["outside"] = [(glyph.start, glyph.text) for glyph in wheel.glyphs(wheel.OUTSIDE_RING)]
     return tags
 

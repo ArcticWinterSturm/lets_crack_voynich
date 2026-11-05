@@ -225,7 +225,7 @@ def test_bench_mode_reproduces_the_catalogue_of_1_november() -> None:
     pieces = envelope.index("bench")
     words = [word for page in envelope.PAGES for word in envelope.catalog(page, "bench").words()]
 
-    assert (len(pieces), sum(map(len, pieces.values()))) == (598, 1480)
+    assert (len(pieces), sum(map(len, pieces.values()))) == (599, 1480)  # 598 before ring 4's 171 read @1171; (5 Nov)
     assert len(words) == 1135
     assert sum(len(word.variants) for word in words) == 4286  # 4300 before his `_` in braces read as "defined" (2 Nov)
     assert sum(word.count() for word in words) == 408258
