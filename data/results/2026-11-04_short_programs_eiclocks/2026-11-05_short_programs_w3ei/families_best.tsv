@@ -1,0 +1,101 @@
+family	programs	candidates	best_by_V	V	words_read_exact	words_read_tolerant	latin_paragraph1_first_words
+quarter · after · e+1@line2	207	0	q2+below+after~e+1@line:01	-11284.1	0.182	0.474	rumi n us rume rti n
+quarter · after · e+1@word2	204	0	q2+find4+find1+thread3+after~e+1@word:01	-11294.2	0.185	0.477	rat is a ta rat n
+quarter · after · e-1@line2	217	0	q2+opposite+find4+thread1+after~e-1@line:01	-11101.9	0.217	0.507	it ul ittis n icul cuma
+quarter · after · e-1@word2	217	0	q2+opposite+find4+thread1+after~e-1@word:01	-11051.9	0.217	0.499	et ecuet us etten p ecus
+quarter · after · i+1@line2	193	0	q2+find4+find1+thread3+after~i+1@line:01	-11498.2	0.166	0.442	rat is a ta rat is
+quarter · after · i+1@word2	187	0	q2+below+bench2+after~i+1@word:01	-11508.5	0.161	0.456	setu m er scu m i
+quarter · after · i-1@line2	134	0	q2+below+bench2+after~i-1@line:01	-11341.6	0.177	0.467	setu m er seti scu m
+quarter · after · i-1@word2	135	0	q2+below+bench2+after~i-1@word:01	-11345.0	0.177	0.456	rine t ic rinu rae t
+quarter · after · opposite@line2	73	0	q1+find4+above+after~opposite@line:01	-11592.6	0.155	0.464	er a u r u um
+quarter · after · opposite@word2	57	0	q1+find4+above+after~opposite@word:01	-11546.9	0.161	0.472	ti ti s i u ti
+quarter · afterx · e+1@line2	7	0	q2+find4+thread1+bench2+afterx~e+1@line:01	-11816.3	0.131	0.480	pi s e s si a
+quarter · afterx · e+1@word2	9	0	q2+find4+thread1+bench2+afterx~e+1@word:01	-11819.2	0.131	0.480	pe s u s se a
+quarter · afterx · e-1@line2	9	0	q2+find4+thread1+bench2+afterx~e-1@line:01	-11815.3	0.131	0.480	pe s u s se a
+quarter · afterx · e-1@word2	7	0	q2+below+bench2+afterx~e-1@word:01	-11984.1	0.118	0.413	e s e i i in
+quarter · afterx · i+1@line2	3	0	q2+find4+thread1+bench2+afterx~i+1@line:01	-11921.9	0.121	0.450	pi s e s si a
+quarter · afterx · i+1@word2	2	0	q2+find4+thread1+bench2+afterx~i+1@word:01	-11950.0	0.118	0.458	pi s e si a ec
+quarter · afterx · i-1@line2	5	0	q2+find4+thread1+bench2+afterx~i-1@line:01	-11798.7	0.131	0.480	pe t i t te a
+quarter · afterx · i-1@word2	7	0	q2+find4+thread1+bench2+afterx~i-1@word:01	-11865.6	0.131	0.480	di s t s si o
+quarter · before · e+1@line2	150	0	q1+opposite+thread4+bench2+before~e+1@line:01	-10722.6	0.276	0.552	erumo cum ed ho rum orum
+quarter · before · e+1@word2	149	0	q1+thread4+before~e+1@word:01	-10755.7	0.271	0.547	erumo cum es rum orum ort
+quarter · before · e-1@line2	154	0	q1+opposite+thread4+bench2+before~e-1@line:01	-10717.4	0.276	0.552	erumo cum en ho rum orum
+quarter · before · e-1@word2	150	0	q1+opposite+thread4+bench2+before~e-1@word:01	-10722.6	0.276	0.552	erumo cum ed ho rum orum
+quarter · before · i+1@line2	137	0	q1+opposite+thread4+bench2+before~i+1@line:01	-10644.5	0.289	0.571	erumo cum es ho rum orum
+quarter · before · i+1@word2	139	0	q1+opposite+thread4+bench2+before~i+1@word:01	-10575.5	0.289	0.566	erina tin es ga rin arin
+quarter · before · i-1@line2	82	0	q1+opposite+thread4+before~i-1@line:01	-10759.0	0.271	0.547	erumo cum en rum orum ori
+quarter · before · i-1@word2	85	0	q1+thread4+before~i-1@word:01	-10710.3	0.271	0.547	etuma cum en tum atum ati
+quarter · before · opposite@line2	64	0	q1+thread4+bench2+before~opposite@line:01	-11416.6	0.190	0.453	orine sin orine c pre oric
+quarter · before · opposite@word2	62	0	q1+thread4+bench2+before~opposite@word:01	-11473.7	0.190	0.448	cum o orum erumo t pro
+quarter · beforex · e-1@line2	1	0	q4+opposite+opposite2+below+beforex~e-1@line:01	-12350.4	0.088	0.322	se e e et set u
+quarter · beforex · e-1@word2	1	0	q4+opposite+opposite2+below+beforex~e-1@word:01	-12330.7	0.080	0.324	re re e e et ret
+quarter · e+1@line2	258	4	q2+below+sign~e+1@line:01	-8623.9	0.601	0.796	cem etemorpa dera etura tur tdetur
+quarter · e+1@word2	258	2	q2+below+sign~e+1@word:01	-8689.2	0.590	0.775	cem etemorpa dera etura tur tdetur
+quarter · e-1@line2	199	5	q2+below+bench2+sign~e-1@line:01	-8606.0	0.585	0.761	pen ecenorta dera ecora mor mdemor
+quarter · e-1@word2	202	2	q2+below+sign~e-1@word:01	-8758.6	0.579	0.791	cem etemorpa dera etura tur tdetur
+quarter · i+1@line2	82	0	q3+opposite+next2+find4+item~i+1@line:01	-11686.7	0.164	0.550	d icia t eried eru eru
+quarter · i+1@word2	78	0	q2+opposite+opposite2+find4+item~i+1@word:01	-11632.3	0.169	0.550	p icia aru t eriep eru
+quarter · i-1@line2	28	0	q1+opposite+thread4+bench2+item~i-1@line:01	-11651.8	0.150	0.407	es pi int c ent ent
+quarter · i-1@word2	29	0	q3+opposite+thread4+bench2+item~i-1@word:01	-11670.5	0.150	0.415	es pi int c ent ent
+quarter · opposite@line2	134	0	q2+below+bench2+sign~opposite@line:01	-10062.7	0.386	0.711	str dradus am be ascium cum
+quarter · opposite@word2	136	0	q2+below+bench2+sign~opposite@word:01	-10061.7	0.381	0.748	meta dit dmedit as ha amerus
+quarter · unit · e+1@line2	283	0	q2+below+bench2+unit~e+1@line:01	-9020.7	0.477	0.735	lam anamose ante rt rcart am
+quarter · unit · e+1@word2	283	0	q2+below+unit~e+1@word:01	-9062.0	0.472	0.735	lum usumeta uspa re rdure um
+quarter · unit · e-1@line2	150	0	q2+below+unit~e-1@line:01	-9085.8	0.464	0.716	sad amaderu ampu te tlate ad
+quarter · unit · e-1@word2	150	0	q1+find4+opposite+thread1+unit~e-1@word:01	-9207.5	0.434	0.692	atadise atie ri ad su ti
+quarter · unit · i+1@line2	289	0	q2+below+bench2+unit~i+1@line:01	-9249.9	0.467	0.794	dac atacure atue mp mlamp ac
+quarter · unit · i+1@word2	291	0	q2+below+bench2+unit~i+1@word:01	-9137.2	0.467	0.791	men esenita esia ri rderi en
+quarter · unit · i-1@line2	168	0	q2+below+bench2+unit~i-1@line:01	-9143.8	0.512	0.796	lum urumica uria st stust um
+quarter · unit · i-1@word2	167	0	q2+below+unit~i-1@word:01	-8950.5	0.512	0.796	mul usuleti uspi re rdure ul
+quarter · unit · opposite@line2	145	0	q2+below+opposite+bench2+unit~opposite@line:01	-10069.6	0.327	0.601	atue mu ruore ms ne sate
+quarter · unit · opposite@word2	138	0	q4+below+opposite+bench2+unit~opposite@word:01	-10085.0	0.335	0.625	umen ti be me eli amc
+quarter · unitafter · e+1@line2	225	0	q1+find4+find3+find4+unitafter~e+1@line:01	-10751.1	0.257	0.523	enta rt nt ant ani enta
+quarter · unitafter · e+1@word2	229	0	q1+find4+find3+find4+unitafter~e+1@word:01	-10751.1	0.257	0.523	enta rt nt ant ani enta
+quarter · unitafter · e-1@line2	226	1	q1+find4+find3+find4+unitafter~e-1@line:01	-10751.1	0.257	0.523	enta rt nt ant ani enta
+quarter · unitafter · e-1@word2	228	1	q1+find4+find3+find4+unitafter~e-1@word:01	-10780.0	0.257	0.523	eria ti ri ari aru eria
+quarter · unitafter · i+1@line2	208	0	q1+find4+find3+find4+unitafter~i+1@line:01	-11042.6	0.231	0.512	arie ti ri eri arie c
+quarter · unitafter · i+1@word2	202	0	q1+find4+find3+find4+unitafter~i+1@word:01	-11011.8	0.233	0.507	arie ti ri eri eru arie
+quarter · unitafter · i-1@line2	158	0	q3+find4+opposite+thread1+unitafter~i-1@line:01	-10984.0	0.220	0.558	nta is q issp r ntu
+quarter · unitafter · i-1@word2	155	0	q3+find4+opposite+thread1+unitafter~i-1@word:01	-10959.5	0.217	0.555	rat us q ussp n rae
+quarter · unitafter · opposite@line2	72	0	q3+find4+opposite+thread1+unitafter~opposite@line:01	-11410.6	0.172	0.485	ste ra d raal i i
+quarter · unitafter · opposite@word2	75	0	q4+find4+opposite+thread1+unitafter~opposite@word:01	-11431.3	0.174	0.448	et t ioet u c o
+quarter · unitbefore · e+1@line2	75	0	q1+opposite+thread4+bench2+unitbefore~e+1@line:01	-10846.1	0.260	0.598	ametu set met umet umc ametu
+quarter · unitbefore · e+1@word2	74	0	q1+opposite+thread4+bench2+unitbefore~e+1@word:01	-10839.9	0.260	0.606	ametu set met umet umc ametu
+quarter · unitbefore · e-1@line2	73	1	q1+opposite+thread4+bench2+unitbefore~e-1@line:01	-10863.6	0.257	0.547	ametu set met umet umi ametu
+quarter · unitbefore · e-1@word2	74	0	q1+thread4+bench2+unitbefore~e-1@word:01	-10867.8	0.255	0.544	ametu set met umet umo ametu
+quarter · unitbefore · i+1@line2	64	0	q1+opposite+thread4+bench2+unitbefore~i+1@line:01	-11090.0	0.236	0.609	ameti set met imet ameti r
+quarter · unitbefore · i+1@word2	63	0	q1+opposite+thread4+bench2+unitbefore~i+1@word:01	-11066.4	0.236	0.601	ametu set met umet ump ametu
+quarter · unitbefore · i-1@line2	75	0	q1+opposite+thread4+bench2+unitbefore~i-1@line:01	-10846.1	0.260	0.625	ametu set met umet umc ametu
+quarter · unitbefore · i-1@word2	75	0	q1+opposite+thread4+bench2+unitbefore~i-1@word:01	-10846.1	0.260	0.625	ametu set met umet umc ametu
+quarter · unitbefore · opposite@line2	33	0	q1+opposite+thread4+bench2+unitbefore~opposite@line:01	-11616.3	0.172	0.405	ametu set ametu r e amc
+quarter · unitbefore · opposite@word2	35	0	q1+opposite+thread4+bench2+unitbefore~opposite@word:01	-11663.7	0.174	0.405	set i li imet ameti d
+walk by letter · e+1@line2	316	0	next.letter+find4+opposite+thread1+sign~e+1@line:01	-8535.2	0.461	0.627	tus tempa cupta cuma con a
+walk by letter · e+1@word2	319	0	prev.letter+find4+opposite+thread1+sign~e+1@word:01	-8506.0	0.467	0.643	mes eresindo tura tic a us
+walk by letter · e-1@line2	309	0	opp.letter+below+sign~e-1@line:01	-8478.5	0.493	0.657	bem etemusco lesi atero ler lleius
+walk by letter · e-1@word2	307	0	opp.letter+find4+opposite+thread1+sign~e-1@word:01	-8531.9	0.453	0.635	les eresintu erico mic u es
+walk by letter · i+1@line2	80	0	opp.letter+opposite+opposite2+find4+item~i+1@line:01	-10635.0	0.174	0.560	p icia s eniep ent ent
+walk by letter · i+1@word2	87	0	next.letter+opposite+opposite2+find4+item~i+1@word:01	-10528.3	0.177	0.560	net l et uuni ist c
+walk by letter · i-1@line2	44	0	prev.letter+thread4+bench2+item~i-1@line:01	-10674.6	0.142	0.341	l in do i uer r
+walk by letter · i-1@word2	45	0	prev.letter+opposite+thread4+bench2+item~i-1@word:01	-10668.8	0.142	0.359	d on e est t t
+walk by letter · opposite@line2	242	0	opp.letter+below+bench2+sign~opposite@line:01	-8971.2	0.418	0.729	car patu ec odol sin asin
+walk by letter · opposite@word2	238	0	opp.letter+below+bench2+sign~opposite@word:01	-9145.7	0.410	0.713	moc citaa iommetua gitl set oc
+walk by line · e+1@line2	251	0	opp.line+below+bench2+sign~e+1@line:01	-9705.9	0.429	0.646	aenu esinu min umauer at do
+walk by line · e+1@word2	247	0	opp.line+below+sign~e+1@word:01	-9742.9	0.424	0.641	ietu eratu mat umiuen is des
+walk by line · e-1@line2	245	0	opp.line+below+sign~e-1@line:01	-9767.4	0.424	0.643	aenu edinu min umauer at cet
+walk by line · e-1@word2	244	0	opp.line+below+bench2+sign~e-1@word:01	-9777.8	0.429	0.641	ontu nditu lit ulouer os ca
+walk by line · i+1@line2	67	0	opp.line+opposite+next2+find4+item~i+1@line:01	-11702.6	0.161	0.536	d et s enied ent ent
+walk by line · i+1@word2	61	0	opp.line+opposite+next2+find4+item~i+1@word:01	-11674.1	0.164	0.520	p icis stu m etiep etu
+walk by line · i-1@line2	30	0	opp.line+thread4+bench2+item~i-1@line:01	-12070.2	0.113	0.314	d sp aro i ic m
+walk by line · i-1@word2	26	0	opp.line+find3+below+bench2+item~i-1@word:01	-12049.4	0.107	0.279	a i ent ent t t
+walk by line · opposite@line2	227	1	opp.line+below+sign~opposite@line:01	-9863.8	0.432	0.735	uturemca utema lem mpomen os oncies
+walk by line · opposite@word2	209	0	opp.line+opposite+find4+thread1+sign~opposite@word:01	-10867.3	0.284	0.582	aseti r uisunt an runt iser
+walk by word · e+1@line2	241	2	opp.word+below+sign~e+1@line:01	-9698.6	0.437	0.651	lor oetu omeni dat doedat or
+walk by word · e+1@word2	239	0	opp.word+below+sign~e+1@word:01	-9632.6	0.437	0.646	ban aesu ameto ris raeris an
+walk by word · e-1@line2	230	0	opp.word+below+sign~e-1@line:01	-9657.8	0.437	0.657	pon oesu omera tis toetis on
+walk by word · e-1@word2	234	0	opp.word+below+bench2+sign~e-1@word:01	-9636.8	0.440	0.659	pon oesu omera tis toetis on
+walk by word · i+1@line2	56	0	opp.word+opposite+prev2+find4+item~i+1@line:01	-11732.2	0.158	0.485	m idit s ariam are are
+walk by word · i+1@word2	58	0	opp.word+opposite+prev2+find4+item~i+1@word:01	-11699.9	0.164	0.491	m edet tri s oreom ori
+walk by word · i-1@line2	17	0	opp.word+thread4+item~i-1@line:01	-12103.3	0.110	0.279	per er ant e ent t
+walk by word · i-1@word2	19	0	opp.word+thread4+bench2+item~i-1@word:01	-12042.0	0.115	0.300	hab ab eri a ari i
+walk by word · opposite@line2	202	0	opp.word+opposite+find4+thread1+sign~opposite@line:01	-10852.1	0.281	0.587	ariue m serstu si atu matu
+walk by word · opposite@word2	223	0	opp.word+below+bench2+sign~opposite@word:01	-9849.6	0.424	0.713	acero res riures an arthen ten

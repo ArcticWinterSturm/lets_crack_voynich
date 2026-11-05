@@ -2,7 +2,13 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-729 běhů, 45 obalů rodin; výsledek zapsaný u 421, „nezapsáno“ u 308.
+730 běhů, 45 obalů rodin; výsledek zapsaný u 422, „nezapsáno“ u 308.
+
+## 2026-11-05
+
+| běh | rodina | verdikt | FAKTA | skript |
+|---|---|---|---|---|
+| [short_programs_w3ei](2026-11-04_short_programs_eiclocks/2026-11-05_short_programs_w3ei/README.md) | — | slabé | I279 | `scripts/bruteforcers/short_programs/short_programs_eiclock.py` |
 
 ## 2026-11-04
 
@@ -11,7 +17,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [envelope_ring_offsets](2026-11-04_envelope_ring_offsets/README.md) | — | ne pro kusy slova po jedné niti napříč prstenci (od ~30 % slov); pro programy lamače (kus na písmeno) bez síly; rozdělení disků nezúženo | I273 | `scripts/analysis/kolo/envelope_ring_offsets.py` |
 | [f66r_colops](2026-11-04_f66r_colops/README.md) | — | slabé (kontrola prošla; f66r nic nad náhodu, programy stránku nečtou) | I277 | `scripts/analysis/f66r/colops.py` |
 | [f66r_column_agreement](2026-11-04_f66r_column_agreement/README.md) | — | kontrola zčásti (4 ze 7 plantů podle kritérií předem): sloupec najde 5 z 5 se správným k, nezávislý plant nic 2 z 2; kulatá cesta po řádcích čte jen při ztrátě písmen do ~0,2; vlna nad f66r připravená, nezařazená | I275 | `scripts/bruteforcers/short_programs/short_programs_f66rcol.py` |
-| [short_programs_eiclocks](2026-11-04_short_programs_eiclocks/README.md) | — | platí | I271 | `scripts/bruteforcers/short_programs/short_programs_eiclock.py` |
+| [short_programs_eiclocks](2026-11-04_short_programs_eiclocks/README.md) | — | platí; podmnožina slovo a řádek s periodou 2 doběhla, na f58r nic čitelného (slabé, I279, 2026-11-05_short_programs_w3ei/) | I271 | `scripts/bruteforcers/short_programs/short_programs_eiclock.py` |
 | [short_programs_statecuts](2026-11-04_short_programs_statecuts/README.md) | — | platí (kontrola prošla); vlna 3 doběhla, na f58r nic čitelného (slabé, I274, 2026-11-04_short_programs_w3cut/) | I270 | `scripts/bruteforcers/short_programs/statecut_practical.py` |
 | [short_programs_w3cut](2026-11-04_short_programs_statecuts/2026-11-04_short_programs_w3cut/README.md) | — | slabé | I274 | `scripts/bruteforcers/short_programs/short_programs_statecut.py` |
 | [short_programs_tolerance](2026-11-04_short_programs_tolerance/README.md) | — | platí pro příznivé planty s chybami (zkouška); na vlnách 1 a 2 nic čitelného (slabé) | I272 | `scripts/bruteforcers/short_programs/retolerant.py` |
