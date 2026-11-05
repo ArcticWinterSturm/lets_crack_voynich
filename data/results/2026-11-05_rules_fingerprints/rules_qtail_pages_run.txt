@@ -1,0 +1,6 @@
+hand 2: 46 pages, 44 with at least 5 q-words
+manuscript: S first -12.44, second -37.31
+q1+below+bench2+unit seed 1: jump S -0.35 / -4.41 (44 pages), prefix only S -2.26 / -6.40 (44 pages)
+q1+below+bench2+unit seed 2: jump S -0.53 / -12.11 (44 pages), prefix only S -3.29 / -9.26 (44 pages)
+q1+thread3+unit seed 1: jump S -2.49 / -3.41 (44 pages), prefix only S -0.18 / -4.48 (44 pages)
+q1+thread3+unit seed 2: jump S -0.74 / -2.10 (10 pages), prefix only S -2.00 / -4.09 (44 pages)

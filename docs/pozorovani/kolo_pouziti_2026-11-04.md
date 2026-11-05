@@ -143,4 +143,6 @@ Sonda pravidel (I278) nevidí nic nad nulou se stejnou volností. Proto dvě úz
 
 **Verdikt:** na jedné stránce jsou obě stopy pod rozlišením, „ne“ z toho neplyne.
 
+**Po stránkách ruky 2** (44 stránek; na pokyn controllera): kontrola neprošla, protože předpověď byla chybná, ne pro malou sílu. Skok pod `qokar` je pevná záměna, takže ocasy nezúží (plant se skokem vyšel spíš rozmanitější). V rukopisu jsou ocasy po `qok` skoro stejné jako ocasy po `ok` u slov bez `q` (−0,1 / −0,2 bitu na stránku): `q` vypadá jako předpona na obyčejném ok-slově.
+
 Skripty: `addr.py`, `linequad.py`, `drift.py`, `zeroalign.py`, `vmcol2.py`, `salydemo.py`, `colops.py` (módy `plant`, `controls`, `batch`, `page`; na poolu jako `try_colops.py`) v `/tmp/kolo_pouziti.oqFD/`; výstupy `try` v `data/try/try_try-colops_20261104T19400*` (dočasné, tmpfs); výpisy tamtéž. Kdyby se z něčeho mělo stát měření, patří do `scripts/analysis/f66r/` s registrací a kontrolou.
