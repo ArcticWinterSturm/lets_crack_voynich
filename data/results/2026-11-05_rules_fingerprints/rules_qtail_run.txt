@@ -1,0 +1,7 @@
+f58r: q-words 28; entropy ratio q/other, first tail unit 0.907, second 0.828
+q1+below+bench2+unit jump: (first, second) [(0.872, 0.848), (0.748, 0.718), (0.954, 0.953), (0.882, 0.881)]
+q1+below+bench2+unit prefix only: (first, second) [(0.932, 0.752), (1.117, 0.855), (0.954, 0.953), (0.842, 0.896)]
+q1+thread3+unit jump: (first, second) [(0.83, 0.753), (0.954, 0.953), (0.992, 0.716)]
+q1+thread3+unit prefix only: (first, second) [(0.846, 0.95), (0.788, 0.862), (0.954, 0.953), (0.984, 0.952)]
+q1+below+bench2+sign jump: (first, second) [(0.885, 0.825), (0.822, 0.923), (0.967, 1.021), (0.822, 0.809)]
+q1+below+bench2+sign prefix only: (first, second) [(0.952, 0.81), (0.965, 0.801), (0.967, 1.021), (0.934, 0.761)]

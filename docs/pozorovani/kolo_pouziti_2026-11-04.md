@@ -134,4 +134,13 @@ Dvě natočení jsou v `main` (`two_turns.py`, I276). Varianta `1|2|34q`: pár 1
 - **Nula se stejnou volností:** program, který f66r čte z 53 %, čte stejně i text s jednotkami rozházenými uvnitř slov (0,52 až 0,55). Těch 53 % je tedy víc tabulek, ne čtení. Slova na svých řádcích dají o 0,05 víc než rozdaná mezi řádky, to je žvatlání.
 - **Verdikt:** H2 slabé, nic.
 
+## 7. Dvě ostré stopy pravidel kola (5. 11.)
+
+Sonda pravidel (I278) nevidí nic nad nulou se stejnou volností. Proto dvě úzké předpovědi, každá s plantem psaným týmž strojem s pravidlem a bez (`data/results/2026-11-05_rules_fingerprints/`):
+
+1. **Zdvojená slova při otáčení o čtvrtinu po slově** (jeho anti-písmena). f58r má 0,6 % stejných sousedních slov (2 z ~330). Planty s pravidlem i bez skáčou podle losu mezi 0 a 5,7 %. Nerozlišitelné.
+2. **Ocasy `q`-slov při skoku pod `qokar`** mají být méně rozmanité než ocasy ostatních slov. Na f58r je 28 `q`-slov, poměr entropií 0,91 / 0,83. Plant se skokem dá 0,75 až 0,99, plant jen s odříznutou předponou 0,79 až 1,12, takže se překrývají. Kontrola neprošla; entropie z 28 výskytů je navíc posunutá dolů.
+
+**Verdikt:** na jedné stránce jsou obě stopy pod rozlišením, „ne“ z toho neplyne.
+
 Skripty: `addr.py`, `linequad.py`, `drift.py`, `zeroalign.py`, `vmcol2.py`, `salydemo.py`, `colops.py` (módy `plant`, `controls`, `batch`, `page`; na poolu jako `try_colops.py`) v `/tmp/kolo_pouziti.oqFD/`; výstupy `try` v `data/try/try_try-colops_20261104T19400*` (dočasné, tmpfs); výpisy tamtéž. Kdyby se z něčeho mělo stát měření, patří do `scripts/analysis/f66r/` s registrací a kontrolou.
