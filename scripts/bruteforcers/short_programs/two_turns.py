@@ -288,10 +288,17 @@ class Distinct:
 
     @classmethod
     def of(cls, book: np.ndarray) -> Distinct:
+        """
+        A book where no setting writes anything (a fixed cut that empties every item hit under these turns; the cut
+        list was filtered under one turn) keeps one setting that writes nothing: the reading needs at least one
+        setting, and the program goes out at the cheap stage, read nothing.
+        """
         flat = book.reshape(book.shape[0], -1)
         _, first = np.unique(flat, axis=0, return_index=True)
         first = np.sort(first)
         live = first[(book[first] >= 0).any((1, 2))]
+        if not len(live):
+            live = first[:1]
         return cls(np.ascontiguousarray(book[live]), live)
 
 
