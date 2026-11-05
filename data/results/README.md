@@ -2,7 +2,7 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-728 běhů, 45 obalů rodin; výsledek zapsaný u 420, „nezapsáno“ u 308.
+729 běhů, 45 obalů rodin; výsledek zapsaný u 421, „nezapsáno“ u 308.
 
 ## 2026-11-04
 
@@ -18,6 +18,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [short_programs_tworot](2026-11-04_short_programs_tworot/README.md) | — | platí (kontrola prošla zčásti); vlna připravená, nezařazená | I276 | `scripts/bruteforcers/short_programs/tworot_practical.py` |
 | [short_programs_w2](2026-11-04_short_programs_w2/README.md) | — | slabé | I269 | `scripts/bruteforcers/short_programs/short_programs_ei.py` |
 | [sign172_arm](2026-11-04_sign172_arm/README.md) | — | pozorování: rameno skloněné po směru hodin o 10 až 15° ve čtvrtinách 2 až 4; čtvrtina 1 bledá | — | `scripts/analysis/kolo/sign172_arm.py` |
+| [wheel_rules](2026-11-04_wheel_rules/README.md) | — | kontrola prošla (16 ze 16 plantů, words nula 3 ze 3); rukopis f58r a f66r na dvou programech nic nad nulou (slabé) | I278 | `scripts/bruteforcers/short_programs/wheel_rules_probe.py` |
 
 ## 2026-11-03
 
