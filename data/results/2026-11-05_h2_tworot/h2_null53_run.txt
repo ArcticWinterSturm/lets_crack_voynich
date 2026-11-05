@@ -1,0 +1,2 @@
+two turns: f66r 0.526; words dealt among lines [0.47, 0.467, 0.474]; units dealt among words [0.551, 0.533, 0.523]
+one turn: f66r 0.429; words dealt among lines [0.463, 0.411, 0.443]; units dealt among words [0.488, 0.505, 0.505]

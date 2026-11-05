@@ -127,4 +127,11 @@ Dvě natočení jsou v `main` (`two_turns.py`, I276). Varianta `1|2|34q`: pár 1
 
 **Vyšlo:** p ≤ 0,05 u 28 z 634 (4,4 %), p ≤ 0,01 u žádného. Ani nejlepší programy nedávají řádkům `saly`/`saiin` nulu konzistentně (`[-0,11; 0; -0,11; 0]`); přebytek nesou ostatní řádky, které mají raději čtvrtinu. **Slabé:** pokrytí je hrubá míra a programy f66r nečtou (medián 18 % slov, oddíl 5). Na čtení zpět s klíčem pod `1|2|34q` čeká deploy prefixu `short_programs_tworot:` (controller, po vlně e/i).
 
+**Čtení zpět, 5. 11.** (`scripts/analysis/f66r/h2_tworot.py`, výpis `data/results/2026-11-05_h2_tworot/`):
+- **Nastavení:** f66r po řádcích pod `1|2|34q`, 24 programů s nejvyšším pokrytím, řádky pod 3 přečtenými slovy neurčené.
+- **Kontrola prošla:** plant H2 4 ze 4, p 0,0002; pár 1 losovaný nic.
+- **f66r:** H2 nic. Nejlepší program 2 ze 4 (p 0,046), ale jedno takové p ze 24 je náhodou čekané.
+- **Nula se stejnou volností:** program, který f66r čte z 53 %, čte stejně i text s jednotkami rozházenými uvnitř slov (0,52 až 0,55). Těch 53 % je tedy víc tabulek, ne čtení. Slova na svých řádcích dají o 0,05 víc než rozdaná mezi řádky, to je žvatlání.
+- **Verdikt:** H2 slabé, nic.
+
 Skripty: `addr.py`, `linequad.py`, `drift.py`, `zeroalign.py`, `vmcol2.py`, `salydemo.py`, `colops.py` (módy `plant`, `controls`, `batch`, `page`; na poolu jako `try_colops.py`) v `/tmp/kolo_pouziti.oqFD/`; výstupy `try` v `data/try/try_try-colops_20261104T19400*` (dočasné, tmpfs); výpisy tamtéž. Kdyby se z něčeho mělo stát měření, patří do `scripts/analysis/f66r/` s registrací a kontrolou.
