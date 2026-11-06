@@ -47,8 +47,8 @@ nazev = "Plán kola 4: číslovaný znak pod nití jako pokyn"
 remotefox = true
 co = "(RemoteFox 6. 11.: „něco ti říká otoč … lavice … změň kvadrant … změň prstenec“.) Znaky `169v`, `170`, `171`, `172` stojí jen v řadě a kniha je nepíše; pod nití jsou pokyn. I278 zkusil jen otočení a čtvrtinu; nezkoušené: přepni výstupní prstenec, napiš lavici se znakem řady. Rozšíření `sign_ops` ve `wheel_rules`, spolu s T146. Postup jako u každé položky plánu: operace VM v `scripts/bruteforcers/short_programs/` (jedna implementace), plant bez výplně touž operací, kontrola dV/dW proti nulám `atoms` a `words` (I281), pak f58r a f66r lokálně, vlna do poolu, floor s dV/dW, zápis."
 pohled = "6. 11."
-stav = "ve frontě plánu po T142 až T144; nikdo zatím nezačal."
-fakta = ["I278", "I281"]
+stav = "spočítáno 6. 11.: ne (I287), krok 0: přepnutí prstence u pokynu (pro písmeno i jako stav) a lavice u pokynu napíšou nanejvýš 0,815 / 0,735 slov f58r / f66r, pravý program i se šumem čtenáře ≥ 0,90; pool nebyl potřeba."
+fakta = ["I278", "I281", "I287"]
 
 [[ukol]]
 id = "T146"
@@ -58,8 +58,8 @@ nazev = "Plán kola 5: lavice s vysokým znakem jako pokyn"
 remotefox = true
 co = "(RemoteFox 6. 11.: „něco ti říká otoč … lavice … změň kvadrant … změň prstenec“.) Při lavici (`ckh`, `cth`, `cph`, `cfh`, na kole není) přejde výstup na jiný prstenec, nebo se do lavice opíše znak řady (`bench2`). Spojit s T145; otevřené z T003: proč lavice na začátku slova. Postup jako u každé položky plánu: operace VM v `scripts/bruteforcers/short_programs/` (jedna implementace), plant bez výplně touž operací, kontrola dV/dW proti nulám `atoms` a `words` (I281), pak f58r a f66r lokálně, vlna do poolu, floor s dV/dW, zápis."
 pohled = "6. 11."
-stav = "ve frontě plánu spolu s T145; nikdo zatím nezačal."
-fakta = ["I215", "I218", "I241", "I281"]
+stav = "spočítáno 6. 11.: ne (I287), lavice jako opsaný znak řady přidá nanejvýš +0,035 pokrytí, lavice jako přepínač prstence (stav) jen strop holé rodiny 0,65; otevřené zůstává T003 (proč lavice na začátku slova)."
+fakta = ["I215", "I218", "I241", "I281", "I287"]
 
 [[ukol]]
 id = "T147"
