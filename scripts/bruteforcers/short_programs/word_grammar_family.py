@@ -3,7 +3,7 @@ Does any grammar A:B:Z of a family read a page better than the best grammar of t
 were dealt among its words? (The family null asked for by the wheel's analyst 6 Nov 2026: the nearest false grammar is
 only ~0.1 dW from the truth, so a grammar's own atoms are not enough.)
 
-Question  over a sample of the wave's grammars (short_programs_wordgrammar.grammar_list), is the best grammar's fit to the
+Question  over a sample of the wave's grammars (word_grammar.grammar_list), is the best grammar's fit to the
           page's words above what the best grammar of the same sample finds on texts with the units dealt among words?
 Measure   flat dW: the words the flat reading reads (reading under the best setting per paragraph, no key, the cheap
           stage of scoring.py) on the text minus on the text's own atoms dealt among its words (reading.dealt_words, a
@@ -46,7 +46,6 @@ from bruteforcers.short_programs import scoring as sc
 from bruteforcers.short_programs import reading as rd
 from bruteforcers.short_programs import word_grammar as wg
 from bruteforcers.short_programs import word_grammar_control as wc
-from bruteforcers.short_programs import short_programs_wordgrammar as wave
 
 SEED = 5806
 NULLS = 4
@@ -114,7 +113,7 @@ def parse_args() -> argparse.Namespace:
 
 def sample_of(n: int, with_plant: bool) -> list[str]:
     """n grammars of the wave's list drawn by a fixed seed; on a plant the true grammar replaces the first."""
-    names, _ = wave.grammar_list()
+    names, _ = wg.grammar_list()
     chosen = random.Random(SEED).sample(names, min(n, len(names)))
     if with_plant and PLANT not in chosen:
         chosen[0] = PLANT
@@ -150,7 +149,7 @@ def positional_dealt(section: list, rng: random.Random) -> list:
     for _ in range(rd.DEAL_TRIES):
         pools = {
             kind: [a for word in atoms for i, a in enumerate(word) if place_of(i, len(word)) == kind]
-            for kind in set(slots)
+            for kind in sorted(set(slots))
         }
         for pool in pools.values():
             rng.shuffle(pool)

@@ -1678,6 +1678,17 @@ remotefox = "Program z jeho omezeného prostoru (fáze A bez kroku, B krok, C za
 agent = "Úspěch = vítěz přečte ≥ 0,3 písmen a ≥ 2× náhoda (náhoda = čtení proti textu posunutému o 7 slov), ne pravý program první (controller 27. 10.); prostor hledání = pravý + všichni sousedé o osu + náhodný výběr fáze (A 120, B 60, C 60 programů), ne celá fáze; jednotka písmeno a bez 1|2|3|4 (počátek D2 by hledání znásobil 17×); písař přes box.control.scribe 4 % + F 0,1 (controller); text = latina, kterou latinský model neviděl (agent 27. 10.)."
 
 [[family]]
+id = "short_programs_w5abz"
+pattern = '^short_programs_w5abz_(f58r|f66r)_\d{4}$'
+title = "short programs · word grammar A:B:Z"
+description = "wave 5 of the short programs over f58r and f66r: grammars whose first letter of a word is copied by one cut of the item under the thread (A), the middle letters by another (B), the last by a third (Z), each on its own output ring (1, 3, 4); the role is a register of the VM2 reading, a word not closed by Z does not exist; measured by flat dW against the units dealt within their place in the word, and the family null over the whole list; page in the job's name"
+writeup = "wheel_vm"
+status = "reads"
+note = "short_programs_wordgrammar.py run --page <page> --part k --parts N (list word_grammar.grammar_list, 4 962 grammars; measure word_grammar_family.flat_row, positional null); jobs data/short_programs_w5abz_jobs.txt, names short_programs_w5abz_<page>_NNNN. Verdict short_programs_wordgrammar.py floor; control word_grammar_control.py, word_grammar_family.py --text plant (data/results/2026-11-06_word_grammar/). Its own registration."
+remotefox = "„první znak, co tvoří první část bucketu slova ciphertextu, třeba opisuješ jen jedno písmeno ze začátku. druhej třeba opisuješ písmeno pod nití. třetí půlku slova … tyhle hypotézy potřebuju, abys formovala ty a ověřila je“ (6. 11. 2026); šifra bez výplně (6. 11.)."
+agent = "Gramatika podle pozice písmena ve slově (první / prostřední / poslední; jednopísmenné slovo jako A nebo Z), role = niť na vlastní prstenec a řez item, sign, first1, first2, before, after; A a Z zúžené inventářem začátků a konců slov, B ze všech; vstup q1–q4, společný krok žádný, opposite, find1/3/4 (agentka a agentka kola 6. 11.); míra plochá dW s poziční nulou a rodinová nula (agentka kola 6. 11.: volná nula `atoms` odměňuje konce slov)."
+
+[[family]]
 id = "short_programs_w4rotpara"
 pattern = '^short_programs_w4rotpara_(1-2-34q?|1-23-4q?|12-3-4)_\d{4}$'
 title = "short programs · two turns · one quarter"

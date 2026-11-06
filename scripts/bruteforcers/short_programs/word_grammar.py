@@ -49,6 +49,9 @@ RULES = ("item", "sign", "first1", "first2", "before", "after")
 RINGS = (1, 3, 4)
 KINDS = {"abz": "A", "abz1z": "Z"}
 QUARTER_INPUTS = ("q1", "q2", "q3", "q4")
+PREFIXES = ((), ("opposite",), ("find1",), ("find3",), ("find4",))
+A_ROLES = ("first1.r3", "before.r3", "first1.r1", "sign.r1")
+Z_ROLES = ("item.r4", "after.r4", "sign.r4", "first1.r1")
 ROLES = 4
 ROLE_A, ROLE_ONE, ROLE_B, ROLE_Z = range(ROLES)
 CLOSED = ROLES
@@ -395,3 +398,31 @@ def grammars(
         GrammarProgram(inp, steps, role_named(a), role_named(b), role_named(z), kind)
         for inp, a, b, z, kind in itertools.product(inputs, a_roles, b_roles, z_roles, kinds)
     ]
+
+
+def grammar_list(composer: st.Composer | None = None) -> tuple[list[str], int]:
+    """The names of the wave, the grammars with the same four role books dropped; and how many were dropped."""
+    composer = composer or st.Composer(st.Wheel(fixed_cuts=True))
+    role_prints: dict[str, str | None] = {}
+    seen: set[tuple] = set()
+    names: list[str] = []
+    dropped = 0
+    for steps in PREFIXES:
+        for program in grammars(steps, a_roles=A_ROLES, z_roles=Z_ROLES):
+            prints = tuple(role_print(composer, program, role, role_prints) for role in program.roles)
+            key = prints + (prints[0] if program.kind == "abz" else prints[2],)
+            if key in seen or None in prints:
+                dropped += 1
+                continue
+            seen.add(key)
+            names.append(program.name)
+    return names, dropped
+
+
+def role_print(composer: st.Composer, program: GrammarProgram, role: Role, cache: dict) -> str | None:
+    """The fingerprint of a role's book (None: it writes nothing under any setting)."""
+    part = program.part(role)
+    if part.name not in cache:
+        book = single_book(composer, part)
+        cache[part.name] = st.fingerprint(np.ascontiguousarray(book)) if (book >= 0).any() else None
+    return cache[part.name]
