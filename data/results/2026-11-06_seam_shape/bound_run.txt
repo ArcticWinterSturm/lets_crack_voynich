@@ -1,0 +1,20 @@
+{"latin_classes": [0.123, 0.119, 0.09, 0.086, 0.078, 0.076, 0.065, 0.061, 0.061, 0.055, 0.049, 0.037, 0.035, 0.033, 0.013, 0.011, 0.008]}
+{"ceiling_at_least": 0.81, "books": 126, "loss_bound_min": 0.032, "loss_bound_ok": 96}
+{"ceiling_at_least": 0.85, "books": 124, "loss_bound_min": 0.032, "loss_bound_ok": 96}
+{"ceiling_at_least": 0.9, "books": 124, "loss_bound_min": 0.032, "loss_bound_ok": 96}
+{"ceiling_at_least": 0.95, "books": 115, "loss_bound_min": 0.032, "loss_bound_ok": 95}
+{"loss_bound_ok_books": 11895, "their_best_ceiling": 0.993}
+  {"program": "q1+below+find4+thread1+sign", "loss_bound": 0.032, "most": 14, "ceiling": 0.993, "bare_f58r": 0.3056}
+  {"program": "q1+next2+find4+thread1+sign", "loss_bound": 0.032, "most": 14, "ceiling": 0.993, "bare_f58r": 0.429}
+  {"program": "q2+opposite+find4+thread1+sign", "loss_bound": 0.032, "most": 14, "ceiling": 0.993, "bare_f58r": 0.3271}
+  {"program": "q3+find4+opposite+thread1+sign", "loss_bound": 0.032, "most": 14, "ceiling": 0.993, "bare_f58r": 0.2627}
+  {"program": "q3+find4+thread1+bench2+sign", "loss_bound": 0.032, "most": 14, "ceiling": 0.993, "bare_f58r": 0.3807}
+  {"program": "q4+above+find4+thread1+sign", "loss_bound": 0.032, "most": 14, "ceiling": 0.993, "bare_f58r": 0.4504}
+  {"program": "q4+opposite+find4+thread1+sign", "loss_bound": 0.032, "most": 14, "ceiling": 0.993, "bare_f58r": 0.5228}
+  {"program": "q1+find4+opposite+thread1+sign", "loss_bound": 0.032, "most": 14, "ceiling": 0.993, "bare_f58r": 0.3914}
+{"program": "q4+opposite+find4+thread1+sign", "bare": 0.635, "table": 0.665, "ceiling": 0.993, "ascents": 1, "entries": {"a": 68, "ch": 68, "d": 68, "e": 68, "f": 68, "i": 12, "k": 68, "l": 68, "m": 25, "n": 10, "o": 68, "p": 68, "q": 2, "r": 68, "s": 68, "sh": 68, "t": 66, "v": 68, "y": 25}}
+{"program": "q1+find3+opposite+thread1+sign", "bare": 0.641, "table": 0.673, "ceiling": 0.993, "ascents": 1, "entries": {"a": 68, "ch": 68, "d": 68, "e": 68, "f": 38, "i": 0, "k": 7, "l": 68, "m": 7, "n": 38, "o": 68, "p": 68, "q": 68, "r": 68, "s": 68, "sh": 68, "t": 68, "v": 68, "y": 68}}
+{"program": "q3+find4+find3+thread1+sign", "bare": 0.558, "table": 0.617, "ceiling": 0.993, "ascents": 1, "entries": {"a": 25, "ch": 68, "d": 68, "e": 68, "f": 68, "i": 68, "k": 25, "l": 68, "m": 68, "n": 68, "o": 68, "p": 25, "q": 3, "r": 68, "s": 68, "sh": 25, "t": 25, "v": 68, "y": 68}}
+{"program": "q1+find4+opposite+thread1+unit", "bare": 0.63, "table": 0.66, "ceiling": 0.9571, "ascents": 1, "entries": {"a": 10, "ch": 68, "d": 68, "e": 26, "f": 26, "k": 26, "l": 68, "m": 26, "n": 68, "o": 68, "p": 68, "q": 68, "r": 68, "s": 68, "sh": 68, "t": 68, "v": 68, "y": 68}}
+{"program": "q3+find4+find3+thread1+unit", "bare": 0.552, "table": 0.59, "ceiling": 0.9357, "ascents": 1, "entries": {"a": 25, "ch": 68, "d": 68, "e": 68, "f": 68, "k": 25, "l": 68, "m": 68, "n": 68, "o": 25, "p": 25, "q": 68, "r": 68, "s": 68, "sh": 25, "t": 68, "v": 68, "y": 68}}
+{"program": "q4+above+find4+thread1+sign", "bare": 0.579, "table": 0.654, "ceiling": 0.993, "ascents": 1, "entries": {"a": 68, "ch": 68, "d": 68, "e": 68, "f": 10, "i": 68, "k": 68, "l": 68, "m": 13, "n": 17, "o": 68, "p": 17, "q": 17, "r": 68, "s": 68, "sh": 17, "t": 17, "v": 68, "y": 68}}
