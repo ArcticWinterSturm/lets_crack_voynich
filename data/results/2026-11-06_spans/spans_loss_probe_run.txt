@@ -1,0 +1,45 @@
+# letter loss per axis: the logic of spans_check.py --loss (anneal 1500, 3 tables a program, five best drawn on f58r's word lengths), run as a probe before it was moved there
+## clockwise only (span_*), before the doubled-letter rule
+span_next: family 119 programs (30s)
+  estimated pair loss: min 0.471, p10 0.532, median 0.719
+  q1+opposite+thread4+span_next            est 0.471  no favourable draw within 0.2: best worst paragraph 0.477
+  q3+opposite+thread4+span_next            est 0.475  no favourable draw within 0.2: best worst paragraph 0.468
+  q4+thread4+span_next                     est 0.478  no favourable draw within 0.2: best worst paragraph 0.460
+  q4+opposite+thread4+span_next            est 0.484  no favourable draw within 0.2: best worst paragraph 0.476
+  q3+thread4+span_next                     est 0.487  no favourable draw within 0.2: best worst paragraph 0.473
+span_one: family 285 programs (32s)
+  estimated pair loss: min 0.474, p10 0.623, median 0.768
+  q3+opposite+thread4+span_one             est 0.474  no favourable draw within 0.2: best worst paragraph 0.336
+  q1+opposite+thread4+span_one             est 0.477  no favourable draw within 0.2: best worst paragraph 0.344
+  q4+thread4+span_one                      est 0.478  no favourable draw within 0.2: best worst paragraph 0.333
+  q4+opposite+thread4+span_one             est 0.484  no favourable draw within 0.2: best worst paragraph 0.345
+  q2+opposite+thread4+span_one             est 0.486  no favourable draw within 0.2: best worst paragraph 0.334
+span_item: family 285 programs (34s)
+  estimated pair loss: min 0.474, p10 0.616, median 0.770
+  q3+opposite+thread4+span_item            est 0.474  no favourable draw within 0.2: best worst paragraph 0.289
+  q1+opposite+thread4+span_item            est 0.477  no favourable draw within 0.2: best worst paragraph 0.271
+  q4+thread4+span_item                     est 0.478  no favourable draw within 0.2: best worst paragraph 0.284
+  q4+opposite+thread4+span_item            est 0.484  no favourable draw within 0.2: best worst paragraph 0.244
+  q2+opposite+thread4+span_item            est 0.486  no favourable draw within 0.2: best worst paragraph 0.225
+## the shorter way (arc_*), before the doubled-letter rule
+arc_one: family 285 programs (45s)
+  estimated pair loss: min 0.034, p10 0.298, median 0.563
+  q4+opposite+thread4+arc_one              est 0.034  draw ok, worst paragraph 0.103
+  q3+opposite+thread4+arc_one              est 0.036  draw ok, worst paragraph 0.057
+  q1+opposite+thread4+arc_one              est 0.038  draw ok, worst paragraph 0.043
+  q4+thread4+arc_one                       est 0.048  draw ok, worst paragraph 0.053
+  q3+thread4+arc_one                       est 0.068  draw ok, worst paragraph 0.028
+arc_item: family 285 programs (44s)
+  estimated pair loss: min 0.034, p10 0.300, median 0.560
+  q4+opposite+thread4+arc_item             est 0.034  draw ok, worst paragraph 0.079
+  q3+opposite+thread4+arc_item             est 0.036  draw ok, worst paragraph 0.025
+  q1+opposite+thread4+arc_item             est 0.038  draw ok, worst paragraph 0.038
+  q4+thread4+arc_item                      est 0.048  draw ok, worst paragraph 0.038
+  q3+thread4+arc_item                      est 0.068  draw ok, worst paragraph 0.033
+arc_next: family 256 programs (46s)
+  estimated pair loss: min 0.035, p10 0.280, median 0.567
+  q4+opposite+thread4+arc_next             est 0.035  draw ok, worst paragraph 0.142
+  q3+opposite+thread4+arc_next             est 0.035  draw ok, worst paragraph 0.064
+  q1+opposite+thread4+arc_next             est 0.037  draw ok, worst paragraph 0.077
+  q4+thread4+arc_next                      est 0.048  draw ok, worst paragraph 0.085
+  q2+opposite+thread4+arc_next             est 0.056  draw ok, worst paragraph 0.059
