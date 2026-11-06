@@ -2,15 +2,17 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-736 běhů, 45 obalů rodin; výsledek zapsaný u 428, „nezapsáno“ u 308.
+738 běhů, 45 obalů rodin; výsledek zapsaný u 430, „nezapsáno“ u 308.
 
 ## 2026-11-06
 
 | běh | rodina | verdikt | FAKTA | skript |
 |---|---|---|---|---|
 | [null_power](2026-11-06_null_power/README.md) | — | platí: v modelu bez výplně (F = 0) jsou programy vln 1–4 vyloučené, kandidáti floor byli šum; pravidlo floor je slepé vždy | I281 | `scripts/bruteforcers/short_programs/null_power.py, atoms_fit_scan.py` |
-| [ring1_splice](2026-11-06_ring1_splice/README.md) | — | ne pro F1 a F2 jako celé skládání slova (bez výplně); ne pro slovo z 1–3 kusů jedné čáry při natočení vnitřního disku společném řádku (kontrola prošla) | — | `scripts/analysis/kolo/ring1_splice.py` |
+| [ring1_splice](2026-11-06_ring1_splice/README.md) | — | ne pro F1 a F2 jako celé skládání slova (bez výplně); ne pro slovo z 1–3 kusů jedné čáry při natočení vnitřního disku společném řádku (kontrola prošla) | I282 | `scripts/analysis/kolo/ring1_splice.py` |
+| [spans](2026-11-06_spans/README.md) | — | ne v prostoru: kratší cestou i jen po směru hodin, vstup q1–q4, 0–2 kroky, výstup prstenec 1/3/4 | I283 | `scripts/bruteforcers/short_programs/spans.py, spans_check.py, spans_page.py; operace steps.py (span_book), čtení reading.py (read_walking)` |
 | [todo_uklid](2026-11-06_todo_uklid/README.md) | — | — | — | nezapsáno |
+| [word_grammar](2026-11-06_word_grammar/README.md) | — | slabé: ne pro vzorek 96 z 4 962 gramatik s q1–q4 a 0–1 krokem; kandidát volné nuly je struktura začátků a konců slov, poziční nula ho shodí | I284 | `scripts/bruteforcers/short_programs/word_grammar.py, word_grammar_control.py, word_grammar_family.py` |
 
 ## 2026-11-05
 
