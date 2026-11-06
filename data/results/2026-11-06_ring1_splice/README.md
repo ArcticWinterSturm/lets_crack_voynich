@@ -11,6 +11,7 @@ kontrola = "plant 200 slov psaných tvarem F1 z kusů pravého kola"
 skript = "scripts/analysis/kolo/ring1_splice.py"
 verdikt = "ne pro F1 a F2 jako celé skládání slova (bez výplně); ne pro slovo z 1–3 kusů jedné čáry při natočení vnitřního disku společném řádku (kontrola prošla)"
 vysledek = "F1 složí 24 % slov f58r, F2 39 %, F3 88 %; přeházené kolo dá totéž (0,244 / 0,381 / 0,879) a plant F1 se složí celý na pravém i přeházeném kole: s natočením volným pro každé slovo je pokrytí vlastnost zásoby kusů, ne geometrie. Bez výplně F1 a F2 nemůžou být celé skládání slova (61 až 76 % slov nevysvětlí); slova na `ch-` (68 z 226 nesložených) prstenec 1 levou částí nezačne, žádná jeho položka na `ch` nezačíná."
+fakta = ["I282"]
 data_v_gitu = true
 ```
 
