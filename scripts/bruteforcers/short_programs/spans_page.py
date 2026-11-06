@@ -11,7 +11,10 @@ Measure   stage 1, every program: the strict flat reading (straighten.Tables, pe
           and against the family null: the same stage 1 with a second deal of the atoms as the text (null dW), the
           best of the family on the null beside the best on the page, the same number of programs.
           Beside it the babble of the page (neighbouring words the same, one unit apart; spans_check.babble_of).
-Null      the atoms null (the same code and freedom) inside every number; the family as the spread.
+Null      the atoms null (the same code and freedom) inside every number, `--null positional` the atoms dealt only
+          within their place in the word (first, middle, last, only; reading.positional_dealt): a span's last letter
+          writes a tail, so what a free deal does to the words' ends must not count; the family as the spread.
+          `--plant` reads the control's plant (valid draw, 4 % slips) instead of the page: the null's check.
 Control   spans_check.py (arc_one: the true program dW +0.34 over atoms, the false ones near 0).
 Merges    nothing beyond the wheel's units; a word with several spellings is read in all of them.
 
@@ -32,6 +35,7 @@ import numpy as np
 from box import report
 from box import sources
 from box.battery import models
+from bruteforcers.short_programs import plant as pl
 from bruteforcers.short_programs import spans as sp
 from bruteforcers.short_programs import steps as st
 from bruteforcers.short_programs import reading as rd
@@ -43,6 +47,8 @@ TOP = 6
 RANDOM = 3
 LATIN_WORDS = 40
 SEED = 5807
+PLANT_SEED = 11
+NULLS = {"atoms": rd.dealt_words, "positional": rd.positional_dealt}
 
 _WORKER: dict = {}
 
@@ -50,20 +56,30 @@ _WORKER: dict = {}
 def main() -> None:
     args = parse_args()
     print(sources.banner(sources.page(args.page)), flush=True)
-    init_worker(args.page, args.output)
+    config = (args.page, args.output, args.null, args.plant)
+    init_worker(config)
     if args.latin:
         for name in args.latin.split(","):
             print_latin(name)
         return
 
     family = _WORKER["family"]
+    if args.sample:
+        others = [name for name in family if name != args.plant]
+        family = ([args.plant] if args.plant else []) + random.Random(SEED).sample(others, args.sample)
     ctx = _WORKER["ctx"]
-    print(f"page {args.page}, axis {args.output}, family {len(family)} programs", flush=True)
+    print(
+        f"page {args.page}{' as a plant of ' + args.plant if args.plant else ''}, axis {args.output}, null {args.null}, "
+        f"{len(family)} programs of the family's {len(_WORKER['family'])}",
+        flush=True,
+    )
+    if args.plant:
+        print(f"plant: lost per paragraph {_WORKER['lost']}, F 0, slips {chk.ERRORS}", flush=True)
     print(f"babble of the page: {json.dumps(chk.babble_of(ctx.sections))}\n", flush=True)
 
     progress = report.Progress(report.job_name(), total=len(family), part="flat", unit="program")
     flat = []
-    with multiprocessing.Pool(args.workers, initializer=init_worker, initargs=(args.page, args.output)) as pool:
+    with multiprocessing.Pool(args.workers, initializer=init_worker, initargs=(config,)) as pool:
         for row in pool.imap_unordered(flat_row, family):
             flat.append(row)
             print(json.dumps(row), flush=True)
@@ -88,6 +104,9 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--random", type=int, default=RANDOM)
     p.add_argument("--workers", type=int, default=2)
     p.add_argument("--latin", default="", help="only these programs: their numbers and paragraph 1 in Latin")
+    p.add_argument("--null", choices=NULLS, default="atoms", help="atoms dealt among the words, or within their place")
+    p.add_argument("--plant", default="", help="a true program: read its plant (valid draw, slips) instead of the page")
+    p.add_argument("--sample", type=int, default=0, help="only this many programs of the family (and the plant's)")
     return p.parse_args()
 
 
@@ -116,23 +135,41 @@ def print_latin(name: str) -> None:
     print("  wheel: " + " ".join(wheel) + "\n", flush=True)
 
 
-def init_worker(page: str, output: str) -> None:
-    if _WORKER.get("key") == (page, output):
+def init_worker(config: tuple[str, str, str, str]) -> None:
+    """config: page, axis, null (NULLS), the true program of a plant read instead of the page ('' none)."""
+    if _WORKER.get("key") == config:
         return
+    page, output, null, plant = config
     wheel = st.Wheel()
     wheel.add_spans()
     lines = rd.manuscript_lines(page)
     ctx = sc.Context.of(rd.manuscript_sections(page), wheel=wheel, lines=lines)
+    if plant:
+        made = plant_of(ctx, output, plant)
+        ctx = ctx.with_page(made.plant.sections)
+        _WORKER["lost"] = [round(x, 3) for x in made.lost]
+    deal = NULLS[null]
     rng = random.Random(SEED)
-    atoms = rd.page_of(ctx.universe, [rd.dealt_words(s, rng) for s in ctx.sections], lines=lines)
-    second = rd.page_of(ctx.universe, [rd.dealt_words(s, rng) for s in ctx.sections], lines=lines)
+    atoms = rd.page_of(ctx.universe, [deal(s, rng) for s in ctx.sections], lines=lines)
+    second = rd.page_of(ctx.universe, [deal(s, rng) for s in ctx.sections], lines=lines)
     _WORKER.update(
-        key=(page, output),
+        key=config,
         ctx=ctx,
         atoms=atoms,
         second=second,
         family=[p.name for p in sp.family(ctx.composer, output)],
     )
+
+
+def plant_of(ctx: sc.Context, output: str, name: str) -> sp.SpanPlant:
+    """The control's realistic plant: the valid draw PLANT_SEED, the scribe's slips, no filler (spans_check.py)."""
+    program = chk.program_named(name)
+    book = ctx.composer.span_book(program)
+    shape = pl.lengths_of(ctx.sections)
+    text = pl.latin_letters(8000)[(PLANT_SEED * chk.TEXT_STEP) % chk.TEXT_ROOM :]
+    settings, permutation, _ = sp.draw(ctx.universe, book, output, text, shape, PLANT_SEED, False)
+    units = pl.UnitsOfPage.of(ctx.sections)
+    return sp.write(ctx.universe, book, output, settings, shape, text, PLANT_SEED, permutation, chk.ERRORS, units)
 
 
 def flat_row(name: str) -> dict:

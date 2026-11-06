@@ -296,6 +296,38 @@ def dealt_words(section: list[list[lattices.Chain]], rng: random.Random) -> list
     raise ValueError(f"no deal of {len(pool)} atoms fits {core.MAXNODE} nodes a word in {DEAL_TRIES} tries")
 
 
+def positional_dealt(section: list, rng: random.Random) -> list:
+    """
+    The atoms of a paragraph dealt among its words within their place in the word: first atoms among first places,
+    last among last, middle among middle, the words of one atom among themselves. Every word keeps its number of
+    atoms and the paragraph its inventory of starts and ends; what goes is which start, middle and end make one word.
+    (From word_grammar_family.py, skladba 959b495a: the null for anything that depends on the place in the word.)
+
+    Raises:
+        ValueError: No deal in DEAL_TRIES whose words all fit the core.
+    """
+    atoms = [atoms_of(word) for word in section]
+    slots = [place_of(i, len(word)) for word in atoms for i in range(len(word))]
+    for _ in range(DEAL_TRIES):
+        pools = {
+            kind: [a for word in atoms for i, a in enumerate(word) if place_of(i, len(word)) == kind]
+            for kind in set(slots)
+        }
+        for pool in pools.values():
+            rng.shuffle(pool)
+        taken = {kind: iter(pool) for kind, pool in pools.items()}
+        out = [[tuple(next(taken[place_of(i, len(word))]) for i in range(len(word)))] for word in atoms]
+        if all(lattices.Graph.of((word[0],)).end <= core.MAXNODE for word in out):
+            return out
+    raise ValueError(f"no positional deal fits {core.MAXNODE} nodes a word in {DEAL_TRIES} tries")
+
+
+def place_of(i: int, length: int) -> str:
+    if length == 1:
+        return "only"
+    return "first" if i == 0 else "last" if i == length - 1 else "middle"
+
+
 def dealt_pieces(
     sections: list[list[list[lattices.Chain]]], pieces: list[list[list[tuple[str, ...]] | None]], rng: random.Random
 ) -> list[list[list[lattices.Chain]]]:
