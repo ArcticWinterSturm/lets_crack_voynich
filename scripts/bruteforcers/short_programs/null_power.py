@@ -66,10 +66,13 @@ def main() -> None:
         for seed in seeds
         for slips in ((True,) if args.slips_only else (False, True))
     ]
-    print(f"{len(cases)} cases, {args.workers} workers, foreign share with slips {args.foreign}\n", flush=True)
-    with multiprocessing.Pool(args.workers, initializer=init_worker, initargs=(args.foreign,)) as pool:
+    print(
+        f"{len(cases)} cases, {args.workers} workers, foreign share with slips {args.foreign}, cuts {args.cuts}\n",
+        flush=True,
+    )
+    with multiprocessing.Pool(args.workers, initializer=init_worker, initargs=(args.foreign, args.cuts)) as pool:
         for row in pool.imap_unordered(run_case, cases):
-            print(json.dumps(row | {"foreign": args.foreign if row["slips"] else 0.0}), flush=True)
+            print(json.dumps(row | {"foreign": args.foreign if row["slips"] else 0.0, "cuts": args.cuts}), flush=True)
 
 
 def parse_args() -> argparse.Namespace:
@@ -78,29 +81,39 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--foreign", type=float, default=pr.FOREIGN, help="share of foreign pieces in the plants with slips")
     p.add_argument("--programs", default=",".join(PROGRAMS), help="the true programs of the plants, comma separated")
     p.add_argument("--slips-only", action="store_true", help="only the plants with slips, no manuscript")
+    p.add_argument(
+        "--cuts",
+        choices=("thread", "free"),
+        default=None,
+        help="the plant writes a letter as a segment of the item drawn at every occurrence, read through the same cuts",
+    )
     return p.parse_args()
 
 
-def init_worker(foreign: float) -> None:
+def init_worker(foreign: float, cuts: str | None = None) -> None:
     pr.init_worker()
     pr.FOREIGN = foreign
     _WORKER.update(pr._WORKER)
+    _WORKER["cuts"] = cuts
 
 
 def run_case(case: Case) -> dict:
     """The record of score_program for one plant (or the manuscript), cut to the numbers that decide."""
     started = time.perf_counter()
     ctx = _WORKER["ctx"]
+    cuts = _WORKER["cuts"]
     program = lamac.program_named(case.program)
     row: dict = {"program": case.program, "draw": case.draw, "seed": case.seed, "slips": case.slips}
     if case.draw != "manuscript":
         try:
-            _, made = pr.make_plant(pr.Case("power", case.draw, case.program, case.seed, case.slips))
+            _, made = pr.make_plant(pr.Case("power", case.draw, case.program, case.seed, case.slips, cuts, cuts))
         except ValueError as e:
             return row | {"no_draw": str(e)}
 
-        ctx = ctx.with_page(made.sections)
+        ctx = ctx.with_page(made.sections, cuts)
         row["written"] = made.written
+    elif cuts:
+        ctx = ctx.with_page(ctx.sections, cuts)
     record, _ = sc.score_program(ctx, program)
     return row | numbers_of(record) | {"seconds": round(time.perf_counter() - started)}
 
