@@ -105,3 +105,20 @@ def test_one_unit_apart():
     assert wf.one_unit_apart(("d", "aiin"), ("s", "aiin"))
     assert not wf.one_unit_apart(("d", "aiin"), ("d", "aiin"))
     assert not wf.one_unit_apart(("o", "k"), ("o", "k", "e", "e"))
+
+
+def test_positional_deal_keeps_starts_and_ends(ctx):
+    import random
+
+    from bruteforcers.short_programs import word_grammar_family as wf
+
+    section = ctx.sections[0]
+    dealt = wf.positional_dealt(section, random.Random(3))
+    assert [len(w[0]) for w in dealt] == [len(rd.atoms_of(w)) for w in section]
+
+    def ends(words, at):
+        return sorted(str(w[0][at]) for w in words if len(w[0]) > 1)
+
+    original = [[tuple(rd.atoms_of(w))] for w in section]
+    assert ends(dealt, 0) == ends(original, 0)
+    assert ends(dealt, -1) == ends(original, -1)

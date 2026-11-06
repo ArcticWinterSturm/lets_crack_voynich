@@ -11,7 +11,9 @@ Measure   flat dW: the words the flat reading reads (reading under the best sett
           is its control on a grammar plant with the true grammar put into the sample.
 Null      the family null: NULLS texts, each the page's atoms dealt among its words (the same units, freedom and
           lengths), every one through the same sample, its own atoms drawn the same way; the statistic is the family's
-          best flat dW per text. Verdict: the page's best above every null's best (and the z over them).
+          best flat dW per text. Verdict: the page's best above every null's best (and the z over them). `--atoms
+          positional`: the units dealt only within their place in the word (first, middle, last, a word's only unit),
+          for the null texts and for every text's own atoms: the starts and ends of words stay, only their joining goes.
 Then      the best TOP grammars of the page through scoring.score_program (dW, dV against the atoms, I281) and their
           straightened reading in Latin (the first paragraph); a grammar in the band of one role (ROLE_BAND) also its
           roles alone as programs without a grammar (which step of the word carries the fit). Beside it the page's
@@ -33,8 +35,10 @@ import multiprocessing
 
 import numpy as np
 
+from vm2 import core
 from box import report
 from box import sources
+from vm2 import lattices
 from box.control import streams
 from box.battery import models
 from bruteforcers.short_programs import plant as pl
@@ -72,11 +76,13 @@ def main() -> None:
     print(sources.banner(sources.page(args.page)), flush=True)
     names = sample_of(args.sample, args.text == "plant")
     print(
-        f"text {args.text}, page {args.page}, {len(names)} grammars of the wave's list, {NULLS} null texts", flush=True
+        f"text {args.text}, page {args.page}, {len(names)} grammars of the wave's list, {NULLS} null texts,"
+        f" atoms dealt {args.atoms}",
+        flush=True,
     )
     print(PREDICTION, flush=True)
     progress = report.Progress(report.job_name(), total=len(names) * 2, part="family", unit="prog")
-    with multiprocessing.Pool(args.workers, init_worker, (args.page, args.text)) as pool:
+    with multiprocessing.Pool(args.workers, init_worker, (args.page, args.text, args.atoms)) as pool:
         rows = []
         for row in pool.imap_unordered(flat_row, names):
             rows.append(row)
@@ -97,6 +103,12 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--text", choices=("manuscript", "plant"), default="manuscript")
     p.add_argument("--sample", type=int, default=96, help="grammars drawn from the wave's list")
     p.add_argument("--workers", type=int, default=2)
+    p.add_argument(
+        "--atoms",
+        choices=("free", "positional"),
+        default="free",
+        help="units dealt among words anywhere or within place",
+    )
     return p.parse_args()
 
 
@@ -109,18 +121,50 @@ def sample_of(n: int, with_plant: bool) -> list[str]:
     return chosen
 
 
-def init_worker(page: str, text: str) -> None:
+def init_worker(page: str, text: str, atoms: str = "free") -> None:
     """The texts (the page or the plant, and the NULLS dealt texts) and each one's own atoms, built once."""
     ctx = wg.context(page)
     if text == "plant":
         ctx = ctx.with_page(plant_sections(ctx))
-    rng = streams.rng(SEED, "family", page, text)
-    texts = [ctx.sections] + [[rd.dealt_words(s, rng) for s in ctx.sections] for _ in range(NULLS)]
+    deal = rd.dealt_words if atoms == "free" else positional_dealt
+    rng = streams.rng(SEED, "family", page, text, atoms)
+    texts = [ctx.sections] + [[deal(s, rng) for s in ctx.sections] for _ in range(NULLS)]
     pairs = []
     for sections in texts:
-        atoms = [rd.dealt_words(s, rng) for s in sections]
-        pairs.append((ctx.with_page(sections), ctx.with_page(atoms)))
+        dealt = [deal(s, rng) for s in sections]
+        pairs.append((ctx.with_page(sections), ctx.with_page(dealt)))
     _WORKER.update(ctx=ctx, pairs=pairs)
+
+
+def positional_dealt(section: list, rng: random.Random) -> list:
+    """
+    The atoms of a paragraph dealt among its words within their place in the word: first atoms among first places,
+    last among last, middle among middle, the words of one atom among themselves. Every word keeps its number of
+    atoms and the paragraph its inventory of starts and ends; what goes is which start, middle and end make one word.
+
+    Raises:
+        ValueError: No deal in rd.DEAL_TRIES whose words all fit the core.
+    """
+    atoms = [rd.atoms_of(word) for word in section]
+    slots = [place_of(i, len(word)) for word in atoms for i in range(len(word))]
+    for _ in range(rd.DEAL_TRIES):
+        pools = {
+            kind: [a for word in atoms for i, a in enumerate(word) if place_of(i, len(word)) == kind]
+            for kind in set(slots)
+        }
+        for pool in pools.values():
+            rng.shuffle(pool)
+        taken = {kind: iter(pool) for kind, pool in pools.items()}
+        out = [[tuple(next(taken[place_of(i, len(word))]) for i in range(len(word)))] for word in atoms]
+        if all(lattices.Graph.of((word[0],)).end <= core.MAXNODE for word in out):
+            return out
+    raise ValueError(f"no positional deal fits {core.MAXNODE} nodes a word in {rd.DEAL_TRIES} tries")
+
+
+def place_of(i: int, length: int) -> str:
+    if length == 1:
+        return "only"
+    return "first" if i == 0 else "last" if i == length - 1 else "middle"
 
 
 def plant_sections(ctx: wg.Context) -> list:
