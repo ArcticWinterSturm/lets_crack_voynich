@@ -25,8 +25,8 @@ nazev = "Plán kola 2: kus do zobáčku"
 remotefox = true
 co = "(RemoteFox 4. 11.: „chci prostě opisovat kam míří který zobáček, protože u toho nemusím myslet a dělat chyby. prostě to vidím opticky.“) Výstup = běh od niti po nejbližší `v` téhož prstence po směru hodin; totéž jako T142, jiné ukončení. Postup jako u každé položky plánu: operace VM v `scripts/bruteforcers/short_programs/` (jedna implementace), plant bez výplně touž operací, kontrola dV/dW proti nulám `atoms` a `words` (I281), pak f58r a f66r lokálně, vlna do poolu, floor s dV/dW, zápis."
 pohled = "6. 11."
-stav = "zadání hotové; spustí se, až T142 postaví výstup „běh prstence“ (vezme jeho kód, změní ukončení)."
-fakta = ["I281"]
+stav = "spočítáno 6. 11.: ne (I285), programy napíšou nanejvýš 4,8 % slov f58r a f66r, plant ani pool nebyly potřeba; ke smazání."
+fakta = ["I281", "I285"]
 
 [[ukol]]
 id = "T144"
