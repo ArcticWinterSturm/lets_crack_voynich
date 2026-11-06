@@ -62,24 +62,25 @@ def test_rules_off_program_is_reading_compiled(world):
         wr.Rules(q_prefix="qok", q_aim=True),
         wr.Rules(sign_ops=(0, 1, 2, 3, 5)),
         wr.Rules(column="step", column_steps=tuple(range(17)), turn="word"),
+        wr.Rules(aim="lastrow.near", turn="line", turn_step=17),
     ],
 )
 def test_rules_name_round_trip(rules):
     assert wr.rules_named(rules.name) == rules
 
 
-def write_plant(world, bound, rules, sections, lines, columns=None, seed=3):
+def write_plant(world, bound, rules, sections, lines, columns=None, seed=3, family=FAMILY):
     _, _, universe = world
     rng = random.Random(seed)
     perm = np.random.default_rng(seed).permutation(pl.ALPHABET)
     plain = [int(perm[x]) for x in pl.latin_letters(5000)]
-    alive = np.flatnonzero(bound.alive(FAMILY))
+    alive = np.flatnonzero(bound.alive(family))
     _, _, cut = wr.strip_q(sections, rules.q_prefix)
     shape = [[max(1, len(w[0]) - len(c)) for w, c in zip(s, cs)] for s, cs in zip(sections, cut)]
     for _ in range(40):
         starts = [int(rng.choice(alive)) for _ in sections]
         try:
-            return wr.write(universe, bound, FAMILY, rules, shape, lines, plain, starts, rng, columns, cut)
+            return wr.write(universe, bound, family, rules, shape, lines, plain, starts, rng, columns, cut)
         except wr.DeadTurn:
             continue
     raise AssertionError("no plant")
@@ -87,7 +88,7 @@ def write_plant(world, bound, rules, sections, lines, columns=None, seed=3):
 
 @pytest.mark.parametrize(
     "kind",
-    ["turn word", "turn line", "autokey letter", "autokey piece", "q aim", "ops"],
+    ["turn word", "turn line", "autokey letter", "autokey piece", "q aim", "ops", "aim ahead", "aim same"],
 )
 def test_a_plant_written_under_a_rule_reads_back_under_it(world, f58r, kind):
     _, composer, universe = world
@@ -102,11 +103,16 @@ def test_a_plant_written_under_a_rule_reads_back_under_it(world, f58r, kind):
         "autokey piece": wr.Rules(autokey="piece", moves=tuple(rng.choice(quarters) for _ in bound.key_names("piece"))),
         "q aim": wr.Rules(q_prefix="qok", q_aim=True),
         "ops": wr.Rules(sign_ops=(1, 2, 3, 4, 5)),
+        "aim ahead": wr.Rules(aim="last.ahead"),
+        "aim same": wr.Rules(aim="lastrow.same"),
     }[kind]
-    made = write_plant(world, bound, rules, sections, lines)
+    family = 3 if rules.aim else FAMILY
+    made = write_plant(world, bound, rules, sections, lines, family=family)
     ctx = wr.Context.of(universe, made.sections, lines, prefix=rules.q_prefix)
     on = wr.read(ctx, bound, rules)
     off = wr.read(ctx, bound, wr.Rules(q_prefix=rules.q_prefix))
+    if rules.aim:
+        assert set(on.families) == {family}
     assert on.words_read == 1.0
     assert on.value >= off.value
 
@@ -130,6 +136,32 @@ def test_the_column_aims_the_beak_and_reads_back(world):
                 assert {t % wr.QUARTER for t in word} == {place[code]}
                 checked += 1
     assert checked > 200
+
+
+def test_the_row_holds_every_sign_four_times_and_f_p_twice():
+    places = wr.row_places()
+    assert places["o"] == (0, 17, 34, 51)
+    assert places["f"] == (8, 25) and places["p"] == (42, 59)
+    assert places["e"] == (15, 32, 49, 66)
+
+
+def test_the_beak_turns_to_the_sign_just_written():
+    o = wr.row_places()["o"]
+    assert wr.aim_target(5, o, "ahead") == 17
+    assert wr.aim_target(5, o, "back") == 0
+    assert wr.aim_target(5, o, "near") == 0
+    assert wr.aim_target(10, o, "near") == 17
+    assert wr.aim_target(60, o, "ahead") == 0
+    assert wr.aim_target(40, o, "same") == 34
+    assert wr.aim_target(40, wr.row_places()["f"], "same") == 25
+    assert wr.aim_sign(("o", "k", "e", "e", "a", "l"), "last") == "l"
+    assert wr.aim_sign(("d", "a", "i", "i", "n"), "last") is None
+    assert wr.aim_sign(("d", "a", "i", "i", "n"), "lastrow") == "d"
+    assert wr.aim_sign(("[k]",), "last") == "k"
+    pieces = (("a",), ("o", "d"))
+    targets = wr.aim_targets(pieces, "last.ahead")
+    assert targets[0].tolist() == list(range(68))
+    assert targets[1, 3] == 19 and targets[1, 2] == 2
 
 
 def test_qokar_stands_over_l_d_r_of_quarter_4():
