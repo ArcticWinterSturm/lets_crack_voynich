@@ -9,7 +9,7 @@ mira = "Krok 0: podíl slov stránky, která program napíše se stavem: rodina 
 nula = "Krok 0 žádná: bez výplně je pokrytí nutná podmínka (I283, I285). Krok 1: plant téhož programu bez kroku a s náhodným krokem (`aim:random`: poloha po kusu losovaná jednou na buňku knihy mezi živými polohami, stejně otáčení, slepé k napsanému znaku); rozdání slov v řádku."
 kontrola = "Plant psaný VM pod krokem nejlepším programem (tvar stránky, latina v 17 třídách, bez výplně) pokryje touž mírou 1,000 čistě a 0,96–0,99 se 4 % chyb písaře, u obou čtení a obou stránek; VM plant pod krokem přečte celý; holý program = `reading.Coverage` (testy)."
 skript = "scripts/bruteforcers/short_programs/seam_autokey.py; operace scripts/bruteforcers/short_programs/wheel_rules.py (Rules.aim, aim_targets, piece_places)"
-commit = ""
+commit = "0226a1c1"
 verdikt = "ne v prostoru: q1–q4, 1–3 kroky (P-A), výstupy `item`, `sign` a 34 pevných řezů, zobáček na tentýž znak řady (8 variant) i na místo kusu na kole"
 vysledek = "Krok nenapíše f58r ani f66r: nejlíp 0,45–0,48 / 0,55 slov (znak řady) a 0,58 / 0,58 (místo kusu), méně než tentýž program bez kroku (0,65 / 0,65), plant 1,00. Druhý důvod: i plant ztratí 21–29 % písmen latiny, protože zobáček skočí do polohy, kde písmeno nemá kus; písař bez výplně takový mechanismus nepoužije. Šev krok vyrobí (+0,11 až +0,21 bitu nad nulou, bez kroku −0,03 až −0,01, náhodný krok +0,03 až +0,04; kniha +0,17), ale tvar rukopisu ne: korelace liftu s knihou −0,21 až +0,01, silné švy knihy nedrží líp než bez kroku."
 fakta = ["I288"]
