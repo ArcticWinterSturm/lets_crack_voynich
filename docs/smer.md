@@ -1,6 +1,6 @@
 # Kam míříme
 
-Stav 29. 10. 2026, srovnáno s [tvou teorií](../remotefox/remotefox_teorie.md) (přepsaná 26. 10. jako jeden dokument). Z téhle stránky vychází každé další zadání: co o šifře víme, co je slepé, kam jdeme a co čeká na tebe. Kódy v závorkách jsou řádky [tabulek měření](FAKTA.md). Sílu říká slovo (platí / slabé / nerozhodnuto), hypotéza je označená jako hypotéza.
+Stav 29. 10. 2026 (oddíl Kam míříme 6. 11.), srovnáno s [tvou teorií](../remotefox/remotefox_teorie.md) (přepsaná 26. 10. jako jeden dokument). Z téhle stránky vychází každé další zadání: co o šifře víme, co je slepé, kam jdeme a co čeká na tebe. Kódy v závorkách jsou řádky [tabulek měření](FAKTA.md). Sílu říká slovo (platí / slabé / nerozhodnuto), hypotéza je označená jako hypotéza.
 
 ## Kde jsme
 
@@ -25,7 +25,7 @@ Podle [stránky](../remotefox/remotefox_teorie.md#co-data-opravdu-vylucuji-a-co-
 - **Kolo jako materiál v pevném vztahu: čtyřikrát ne** (platí; jiný tvar než postup, v něm je vztah kusů rozdíl písmen plus krok). Kusy rukopisu sedí na přeházeném kole stejně jako na pravém (I182). Delší kusy než jeden znak nedává kolo líp než náhodná slova knihy (I188). Slova nesdílejí žádné pravidlo skládání z položek kola (I197). Kódová slova z rámů kola vyjdou stejně jako z náhodné gramatiky (I206).
 - **Pevná záměna po písmenech bez stavu** (latina znak za znak, i s pěti úpravami; jiný tvar) nedá naráz délku slova, velikost slovníku a to, jak málo informace nese slovo uvnitř (I203, I204; platí).
 - **Kolo otočené po každém písmenu** text se stavbou slov rukopisu nenapíše (I189; platí pro výstup jedné jednotky, latinu a jeden klíč; kus na písmeno s otáčením je jiný tvar, nezkoušený).
-- **Hrubá síla po programech kola na částečnou šifru nestačí.** Když program napíše jen část kusů a zbytek jsou cizí kusy (ty, které program nenapsal), zasazený program hledání nenajde už od 40 % cizích kusů; rukopis jich podle I140 má 82 až 89 % (I199; platí). Starší „ne“ z hrubé síly (I143, I148, I184) jsou proto jen nerozhodnuto. Hrubá síla s volným klíčem je navíc slepá: přeházené kolo vyrovná jiný klíč (I140, I199).
+- **Hrubá síla po programech kola na částečnou šifru nestačí.** Když program napíše jen část kusů a zbytek jsou cizí kusy (ty, které program nenapsal), zasazený program hledání nenajde už od 40 % cizích kusů; rukopis jich podle I140 má 82 až 89 % (I199; platí). Starší „ne“ z hrubé síly (I143, I148, I184) jsou proto jen nerozhodnuto. Od 6. 11. platí šifra bez výplně (cizí kusy nejsou), takže tenhle odstavec popisuje model, který jsme opustili. Hrubá síla s volným klíčem je navíc slepá: přeházené kolo vyrovná jiný klíč (I140, I199).
 - **Síto strojů** (podmínky, které musí splnit stroj píšící jako rukopis): kontrola neprošla. Podmínky se vybraly podle toho, co splní model písaře, a ne podle toho, co odliší mechanismus, takže síto řezalo písaře, ne stroj (I205; nerozhodnuto).
 - **Přeházení slov samo** návaznost smaže, ale nevysvětlí, jak málo informace je uvnitř slova, ani barvu stránky (I200; zčásti).
 - **Další jiný tvar (vyloučeno):** kód s pevným tvarem slova (I207); graf postav jako jediný stav bez otáčení disku (`wheel_ring_state`); dvojlist jako jednotka nastavení (I209); pevný stav s pár homofony (I208).
@@ -44,11 +44,18 @@ Podle [stránky](../remotefox/remotefox_teorie.md#co-data-opravdu-vylucuji-a-co-
 
 ## Kam míříme
 
-Obrat 29. 10. (tvoje předávka, [zadání](distributed/vm/wheel_vm2_zadani_2026-10-29.md)): dopředný chod (latina → „vypadá to jako Voynich?“) se zkouší měsíc a moc nikam nevede; dál se loupe **pozpátku**: z duplikátů a vzorů v rukopisu hypotéza, z ní program s dírami, ten pozpátku přes text a díváme se, co vypadne. Nese to nová VM kola se zpětným chodem (tvoje, od pátku 30. 10., TODO T129): hypotéza je program s dírami (řezy prstenců, posun o ? při `e`, směr abecedy jako stupně volnosti mimo stav) zkompilovaný do konečného převodníku, Viterbi pozpátku, dopředu jen spuštění; obecná instrukční sada, ze které jdou dnešní `FIND` / `MARK` složit jako makra; skórování mimo VM, trace jako data.
+Od 6. 11. (tvoje zadání): **jak se kolo prakticky používá.** Z toho, co text píše a kde to na kole leží, vymyslet postup písaře se svíčkou, napsat ho jako program VM, ověřit na zasazeném textu a pustit na rukopis. Platí **šifra bez výplně**: každý znak textu vysvětlí kolo, písmeno se opíše kusem o 1 až 10 znacích. V tomhle modelu jsou programy dosavadních vln krátkých programů vyloučené a míra, která pravý program vidí, je zisk čtení nad textem s jednotkami rozdanými mezi slova ([I281](../data/results/2026-11-06_null_power/README.md)). Slovo se neskládá podél jedné čáry kola, ale písmeno po písmenu, každé vlastní nití ([I282](../data/results/2026-11-06_ring1_splice/README.md)). List f66r čteme jako návod: sloupec u řádků jsou pokyny, ne nastavení řádku ([zápis](pozorovani/kolo_pouziti_2026-11-04.md)).
 
-Vedle toho dobíhá, co už běží. Geometrické hledání se vstupem na prstenci 4 má obě vlny hotové a f66r nepřečetlo (slabé, I246, I247; T120); rozhodl by stroj nad svou podlahou + 50 bitů a nad všemi nulami, který vysvětlí aspoň 0,15 slov f66r, a „ne“ platí jen pro třídy se silou ≥ 0,8 a skoro úplnou šifru (postup tvůj, osy agentky). Na f66r je otevřené, jestli slovo sloupce nastavuje blok a který disk nese klíč řádku a který stránky (tvoje, tvar testu agentky; T122); rozhodla by míra bez artefaktu `oteeody` pod `qokar`, registrovaná předem, a disk stránky chce víc stránek téže ruky. Dvojčata patra 1 interpretu odliší jen další text téhož nastavení, aspoň 4 stránky na los: ruka 5 (f57r na rubu listu s kolem, f66v) a popisky (T017, T011). Vnější kotva (roh f66r ve vyšším rozlišení, nápis `u en mue clef` čtený latinkou od někoho, kdo neví, co má vyjít, paleograf na číslice f49v; tvoje z 12. 10., T035) skoro nic nestojí, čeká se dny.
+Postupy, které se teď staví a zkoušejí (každý jako operace VM se zasazeným textem bez výplně, pak f58r a f66r):
 
-Stojí, nikdo na nich nedělá: kotvy `q` přepojit na interpret (T004), počet `i` a koncovka `n` / `r` jako instrukce u strojů, které píšou `q` (T006), obrácený test, tedy nastavení kola z počtu `e` a `i` (T005), kódová slova s přiřazením jinak než podle délky (T030) a tahy, které atlas kola nemá (T031). Hrubá síla po programech, síto a kostra se nepouštějí (I199, I205; opis kusů kola nemůže měnit počet `i`, I224). Všechny úkoly s pohledem a stavem: [TODO](../TODO.md).
+- **kus mezi dvěma nitěmi:** opíše se, co leží na výstupním prstenci mezi nití písmena a nití dalšího písmena; délka kusu je dána vzdáleností písmen na řadě;
+- **kus do zobáčku:** opisuje se od niti po nejbližší `v`;
+- **skladba slova po krocích:** první, prostřední a poslední písmeno slova opíše každé jiná operace (první znak položky, znak pod nití, půlka položky, celá položka); začátky slov nejlíp pokryje první znak položky prstence 3, konce celá položka prstence 4;
+- **rám a šev pod otočením:** dvě skupiny značek, které na kole oblékají slovo, a skupiny, které jsou příklady švu (I68, I90, I193); nesedící skupiny možná sjednotí otočení;
+- **znaky jako pokyny:** číslovaný znak nebo lavice znamená „přepni prstenec“, „napiš lavici“; střed kola jako disk operací;
+- **šev jako otisk kroku**, který řídí napsaný znak.
+
+Všechny úkoly s pohledem a stavem: [TODO](../TODO.md).
 
 ## Co čeká na tebe
 
