@@ -1,0 +1,134 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+CONTROL box.control 0.1: word_grammar_control
+registered 2026-11-06T02:19:59Z before any measurement; rule sha256 f17acbabc3e2a81a35991582fed58d395af143e62fa1cc9516707467441d5f4c
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "__main__.main.<locals>.<lambda>",
+ "measure sha256": "1dfca04965edde35d219f8ef7a05df1ad31a3d386aed07d11043ce292476e1e6",
+ "name": "word_grammar_control",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "plants_failed <= 0",
+  "power": null,
+  "prediction": "Prediction (written before the run):\n- grammar plants, clean and with 4% scribe's slips, favourable and valid draws: the true grammar dW against\n  the atoms >= +0.15 (I281's truth was +0.25 to +0.60) and dV > 0; it reads more words than every false grammar\n  over the same steps and has the highest V among the readers of its plant.\n- null plants (written by a plain program, no grammar): no grammar reaches dW >= +0.15 unless it writes the same\n  book as the plain program (a grammar of three equal roles is the plain program itself and must read it).\nPasses when every grammar plant holds and no null plant's grammar other than the equal-roles one does.",
+  "show": []
+ },
+ "script": "word_grammar_control.py",
+ "script sha256": "7101a44870becb9cc617fba0ba150ca1c92b01249b893ed182e5594dee48e457",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "c080dcfd6eb6776e686b157e90d771d147b2fd3970761409d7b88858258eddd4"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Prediction (written before the run):
+  - grammar plants, clean and with 4% scribe's slips, favourable and valid draws: the true grammar dW against
+    the atoms >= +0.15 (I281's truth was +0.25 to +0.60) and dV > 0; it reads more words than every false grammar
+    over the same steps and has the highest V among the readers of its plant.
+  - null plants (written by a plain program, no grammar): no grammar reaches dW >= +0.15 unless it writes the same
+    book as the plain program (a grammar of three equal roles is the plain program itself and must read it).
+  Passes when every grammar plant holds and no null plant's grammar other than the equal-roles one does.
+changes of the tool after an earlier look (known before this run):
+  none
+Prediction (written before the run):
+- grammar plants, clean and with 4% scribe's slips, favourable and valid draws: the true grammar dW against
+  the atoms >= +0.15 (I281's truth was +0.25 to +0.60) and dV > 0; it reads more words than every false grammar
+  over the same steps and has the highest V among the readers of its plant.
+- null plants (written by a plain program, no grammar): no grammar reaches dW >= +0.15 unless it writes the same
+  book as the plain program (a grammar of three equal roles is the plain program itself and must read it).
+Passes when every grammar plant holds and no null plant's grammar other than the equal-roles one does.
+
+{"plant": "q1+abz:first1.r3:sign.r1:item.r4", "draw": "favourable", "seed": 1, "slips": false, "readers": {"q1+abz:first1.r3:sign.r1:item.r4": {"dropped": null, "V": -3733.61, "words": 1.0, "dW_atoms": 0.7962, "dV_atoms": 6782.73, "dW_words": 0.0, "dV_words": 38.32}, "q1+abz:item.r4:sign.r1:first1.r3": {"dropped": null, "V": -10709.42, "words": 0.1555, "dW_atoms": -0.1287, "dV_atoms": -744.44, "dW_words": 0.0, "dV_words": 15.35}, "q1+abz:first1.r3:item.r4:sign.r1": {"dropped": null, "V": -9977.37, "words": 0.2252, "dW_atoms": 0.0375, "dV_atoms": 455.47, "dW_words": 0.0, "dV_words": 18.44}, "q1+abz:first1.r1:sign.r1:item.r4": {"dropped": null, "V": -9668.23, "words": 0.2976, "dW_atoms": 0.1287, "dV_atoms": 1088.07, "dW_words": 0.0, "dV_words": 36.87}, "q1+abz1z:first1.r3:sign.r1:item.r4": {"dropped": null, "V": -4490.2, "words": 0.9303, "dW_atoms": 0.7239, "dV_atoms": 6002.71, "dW_words": 0.0, "dV_words": 13.57}, "q1+thread4+item": {"dropped": null, "V": -10794.79, "words": 0.2761, "dW_atoms": 0.1045, "dV_atoms": 2348.65, "dW_words": 0.0, "dV_words": -6.09}}, "written": 1117, "left_out": 207, "letters_per_word": [0, 34, 130, 97, 64, 23, 15, 9, 1], "seconds": 1448}
+  q1+abz:first1.r3:sign.r1:item.r4  favourable clean  letters/word [0, 34, 130, 97, 64, 23, 15, 9, 1]  left out 207
+    q1+abz:first1.r3:sign.r1:item.r4                     V   -3733.6  words  1.000  dW   0.796  dV   6783  | words null dW   0.000 dV     38
+    q1+abz:item.r4:sign.r1:first1.r3                     V  -10709.4  words  0.155  dW  -0.129  dV   -744  | words null dW   0.000 dV     15
+    q1+abz:first1.r3:item.r4:sign.r1                     V   -9977.4  words  0.225  dW   0.037  dV    455  | words null dW   0.000 dV     18
+    q1+abz:first1.r1:sign.r1:item.r4                     V   -9668.2  words  0.298  dW   0.129  dV   1088  | words null dW   0.000 dV     37
+    q1+abz1z:first1.r3:sign.r1:item.r4                   V   -4490.2  words  0.930  dW   0.724  dV   6003  | words null dW   0.000 dV     14
+    q1+thread4+item                                      V  -10794.8  words  0.276  dW   0.104  dV   2349  | words null dW   0.000 dV     -6
+
+{"plant": "q1+abz:first1.r3:sign.r1:item.r4", "draw": "valid", "seed": 11, "slips": false, "readers": {"q1+abz:first1.r3:sign.r1:item.r4": {"dropped": null, "V": -4655.77, "words": 0.9946, "dW_atoms": 0.6005, "dV_atoms": 4608.82, "dW_words": 0.0, "dV_words": 114.35}, "q1+abz:item.r4:sign.r1:first1.r3": {"dropped": null, "V": -9455.05, "words": 0.3566, "dW_atoms": -0.0402, "dV_atoms": -290.32, "dW_words": 0.0, "dV_words": 29.76}, "q1+abz:first1.r3:item.r4:sign.r1": {"dropped": null, "V": -8735.19, "words": 0.4182, "dW_atoms": 0.0429, "dV_atoms": 461.63, "dW_words": 0.0027, "dV_words": 83.28}, "q1+abz:first1.r1:sign.r1:item.r4": {"dropped": null, "V": -7891.74, "words": 0.5871, "dW_atoms": 0.2225, "dV_atoms": 1425.93, "dW_words": 0.0, "dV_words": -45.9}, "q1+abz1z:first1.r3:sign.r1:item.r4": {"dropped": null, "V": -5078.27, "words": 0.9571, "dW_atoms": 0.5469, "dV_atoms": 4009.74, "dW_words": -0.0027, "dV_words": 50.83}, "q1+thread4+item": {"dropped": null, "V": -9858.32, "words": 0.4477, "dW_atoms": 0.0053, "dV_atoms": 216.67, "dW_words": 0.0, "dV_words": 36.65}}, "written": 1465, "left_out": 146, "letters_per_word": [0, 34, 52, 74, 81, 50, 56, 15, 9, 2], "seconds": 2188}
+  q1+abz:first1.r3:sign.r1:item.r4  valid clean  letters/word [0, 34, 52, 74, 81, 50, 56, 15, 9, 2]  left out 146
+    q1+abz:first1.r3:sign.r1:item.r4                     V   -4655.8  words  0.995  dW   0.601  dV   4609  | words null dW   0.000 dV    114
+    q1+abz:item.r4:sign.r1:first1.r3                     V   -9455.0  words  0.357  dW  -0.040  dV   -290  | words null dW   0.000 dV     30
+    q1+abz:first1.r3:item.r4:sign.r1                     V   -8735.2  words  0.418  dW   0.043  dV    462  | words null dW   0.003 dV     83
+    q1+abz:first1.r1:sign.r1:item.r4                     V   -7891.7  words  0.587  dW   0.223  dV   1426  | words null dW   0.000 dV    -46
+    q1+abz1z:first1.r3:sign.r1:item.r4                   V   -5078.3  words  0.957  dW   0.547  dV   4010  | words null dW  -0.003 dV     51
+    q1+thread4+item                                      V   -9858.3  words  0.448  dW   0.005  dV    217  | words null dW   0.000 dV     37
+
+{"plant": "q2+opposite+abz:before.r3:first2.r4:after.r4", "draw": "favourable", "seed": 1, "slips": false, "readers": {"q2+opposite+abz:before.r3:first2.r4:after.r4": {"dropped": null, "V": -3445.42, "words": 1.0, "dW_atoms": 0.7641, "dV_atoms": 7115.09, "dW_words": 0.0, "dV_words": 201.32}, "q2+opposite+abz:after.r4:first2.r4:before.r3": {"dropped": null, "V": -10757.96, "words": 0.1555, "dW_atoms": -0.1019, "dV_atoms": -475.06, "dW_words": 0.0, "dV_words": -5.71}, "q2+opposite+abz:before.r3:after.r4:first2.r4": {"dropped": null, "V": -3858.59, "words": 0.9437, "dW_atoms": 0.7292, "dV_atoms": 6754.5, "dW_words": 0.0027, "dV_words": 254.88}, "q2+opposite+abz:before.r4:first2.r4:after.r4": {"dropped": null, "V": -8770.73, "words": 0.4424, "dW_atoms": -0.0321, "dV_atoms": 386.08, "dW_words": -0.0026, "dV_words": 57.1}, "q2+opposite+abz1z:before.r3:first2.r4:after.r4": {"dropped": null, "V": -6057.2, "words": 0.8043, "dW_atoms": 0.563, "dV_atoms": 4399.05, "dW_words": 0.0081, "dV_words": 160.97}, "q2+opposite+thread4+after": {"dropped": null, "V": -9685.66, "words": 0.4343, "dW_atoms": 0.0134, "dV_atoms": 1179.49, "dW_words": 0.0, "dV_words": -133.25}}, "written": 964, "left_out": 231, "letters_per_word": [0, 139, 59, 75, 48, 29, 17, 5, 1], "seconds": 1149}
+  q2+opposite+abz:before.r3:first2.r4:after.r4  favourable clean  letters/word [0, 139, 59, 75, 48, 29, 17, 5, 1]  left out 231
+    q2+opposite+abz:before.r3:first2.r4:after.r4         V   -3445.4  words  1.000  dW   0.764  dV   7115  | words null dW   0.000 dV    201
+    q2+opposite+abz:after.r4:first2.r4:before.r3         V  -10758.0  words  0.155  dW  -0.102  dV   -475  | words null dW   0.000 dV     -6
+    q2+opposite+abz:before.r3:after.r4:first2.r4         V   -3858.6  words  0.944  dW   0.729  dV   6754  | words null dW   0.003 dV    255
+    q2+opposite+abz:before.r4:first2.r4:after.r4         V   -8770.7  words  0.442  dW  -0.032  dV    386  | words null dW  -0.003 dV     57
+    q2+opposite+abz1z:before.r3:first2.r4:after.r4       V   -6057.2  words  0.804  dW   0.563  dV   4399  | words null dW   0.008 dV    161
+    q2+opposite+thread4+after                            V   -9685.7  words  0.434  dW   0.013  dV   1179  | words null dW   0.000 dV   -133
+
+{"plant": "q2+opposite+abz:before.r3:first2.r4:after.r4", "draw": "valid", "seed": 11, "slips": false, "readers": {"q2+opposite+abz:before.r3:first2.r4:after.r4": {"dropped": null, "V": -3125.86, "words": 1.0, "dW_atoms": 0.8311, "dV_atoms": 7777.0, "dW_words": 0.0, "dV_words": 355.82}, "q2+opposite+abz:after.r4:first2.r4:before.r3": {"dropped": null, "V": -10555.56, "words": 0.1689, "dW_atoms": -0.0349, "dV_atoms": 69.71, "dW_words": 0.0, "dV_words": 14.98}, "q2+opposite+abz:before.r3:after.r4:first2.r4": {"dropped": null, "V": -4582.59, "words": 0.8365, "dW_atoms": 0.6676, "dV_atoms": 6346.83, "dW_words": 0.0, "dV_words": 241.58}, "q2+opposite+abz:before.r4:first2.r4:after.r4": {"dropped": null, "V": -9408.67, "words": 0.3673, "dW_atoms": 0.0349, "dV_atoms": 366.64, "dW_words": 0.0134, "dV_words": 7.85}, "q2+opposite+abz1z:before.r3:first2.r4:after.r4": {"dropped": null, "V": -6353.15, "words": 0.7346, "dW_atoms": 0.5416, "dV_atoms": 4346.69, "dW_words": 0.0081, "dV_words": -8.1}, "q2+opposite+thread4+after": {"dropped": null, "V": -10065.47, "words": 0.3566, "dW_atoms": 0.0456, "dV_atoms": 1806.54, "dW_words": 0.0081, "dV_words": 141.46}}, "written": 883, "left_out": 247, "letters_per_word": [0, 149, 85, 61, 37, 17, 20, 4], "seconds": 1146}
+  q2+opposite+abz:before.r3:first2.r4:after.r4  valid clean  letters/word [0, 149, 85, 61, 37, 17, 20, 4]  left out 247
+    q2+opposite+abz:before.r3:first2.r4:after.r4         V   -3125.9  words  1.000  dW   0.831  dV   7777  | words null dW   0.000 dV    356
+    q2+opposite+abz:after.r4:first2.r4:before.r3         V  -10555.6  words  0.169  dW  -0.035  dV     70  | words null dW   0.000 dV     15
+    q2+opposite+abz:before.r3:after.r4:first2.r4         V   -4582.6  words  0.837  dW   0.668  dV   6347  | words null dW   0.000 dV    242
+    q2+opposite+abz:before.r4:first2.r4:after.r4         V   -9408.7  words  0.367  dW   0.035  dV    367  | words null dW   0.013 dV      8
+    q2+opposite+abz1z:before.r3:first2.r4:after.r4       V   -6353.1  words  0.735  dW   0.542  dV   4347  | words null dW   0.008 dV     -8
+    q2+opposite+thread4+after                            V  -10065.5  words  0.357  dW   0.046  dV   1807  | words null dW   0.008 dV    141
+
+{"plant": "q1+thread4+item", "draw": "valid", "seed": 11, "slips": false, "readers": {"q1+thread4+item": {"dropped": null, "V": -2568.45, "words": 1.0, "dW_atoms": 0.681, "dV_atoms": 9314.14, "dW_words": 0.0, "dV_words": 176.24}, "q1+abz:first1.r3:sign.r1:item.r4": {"dropped": null, "V": -11121.53, "words": 0.1126, "dW_atoms": 0.0027, "dV_atoms": 50.27, "dW_words": 0.0, "dV_words": 0.95}, "q1+abz:item.r4:item.r4:item.r4": {"dropped": null, "V": -2577.86, "words": 0.9973, "dW_atoms": 0.6783, "dV_atoms": 7415.09, "dW_words": -0.0027, "dV_words": 30.73}}, "written": 777, "left_out": 159, "letters_per_word": [0, 197, 69, 39, 37, 15, 12, 2, 2], "seconds": 751}
+  q1+thread4+item  valid clean  letters/word [0, 197, 69, 39, 37, 15, 12, 2, 2]  left out 159
+    q1+thread4+item                                      V   -2568.4  words  1.000  dW   0.681  dV   9314  | words null dW   0.000 dV    176
+    q1+abz:first1.r3:sign.r1:item.r4                     V  -11121.5  words  0.113  dW   0.003  dV     50  | words null dW   0.000 dV      1
+    q1+abz:item.r4:item.r4:item.r4                       V   -2577.9  words  0.997  dW   0.678  dV   7415  | words null dW  -0.003 dV     31
+
+Process ForkPoolWorker-2:
+Traceback (most recent call last):
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/pool.py", line 131, in worker
+    put((job, i, result))
+    ~~~^^^^^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 432, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/pool.py", line 136, in worker
+    put((job, i, (False, wrapped)))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/queues.py", line 397, in put
+    self._writer.send_bytes(obj)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 205, in send_bytes
+    self._send_bytes(m[offset:offset + size])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 432, in _send_bytes
+    self._send(header + buf)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/bystrousak/.local/share/uv/python/cpython-3.13.17-linux-x86_64-gnu/lib/python3.13/multiprocessing/connection.py", line 389, in _send
+    n = write(self._handle, buf)
+BrokenPipeError: [Errno 32] Broken pipe
