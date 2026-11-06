@@ -55,5 +55,5 @@ Stojí, nikdo na nich nedělá: kotvy `q` přepojit na interpret (T004), počet 
 Co bez tebe nejde dál (položky [TODO](../TODO.md)):
 
 ```{todo}
-id = ["T013", "T133", "T134"]
+id = ["T133", "T134"]
 ```
