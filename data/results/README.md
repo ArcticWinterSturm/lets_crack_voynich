@@ -17,7 +17,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [seam_shape](2026-11-06_seam_shape/README.md) | — | ne v prostoru (mez pro 19 097 knih, hledání pro 6 ze 124 knih z prstence 1): q1–q4, 1–3 kroky, výstupy `item`, `sign` a pevné řezy | I289 | `scripts/bruteforcers/short_programs/seam_shape.py (`bound`); operace scripts/bruteforcers/short_programs/wheel_rules.py (Rules.aim_table, table_keys, aim_targets)` |
 | [spans](2026-11-06_spans/README.md) | — | ne v prostoru: kratší cestou i jen po směru hodin, vstup q1–q4, 0–2 kroky, výstup prstenec 1/3/4 | I283 | `scripts/bruteforcers/short_programs/spans.py, spans_check.py, spans_page.py; operace steps.py (span_book), čtení reading.py (read_walking)` |
 | [todo_uklid](2026-11-06_todo_uklid/README.md) | — | — | — | nezapsáno |
-| [word_grammar](2026-11-06_word_grammar/README.md) | — | slabé: ne pro vzorek 96 z 4 962 gramatik s q1–q4 a 0–1 krokem; kandidát volné nuly je struktura začátků a konců slov, poziční nula ho shodí | I284 | `scripts/bruteforcers/short_programs/word_grammar.py, word_grammar_control.py, word_grammar_family.py` |
+| [word_grammar](2026-11-06_word_grammar/README.md) | — | ne v prostoru: všech 4 962 gramatik `A:B:Z` s q1–q4 a 0–1 krokem, role `first1`/`first2`/`sign`/`item`/`before`/`after` na prstencích 1, 3, 4; pásmo „nic“ na obou stránkách, nad rodinovou nulou na obou 0 gramatik, nejlepší gramatika přečte jen 0,24–0,31 slov | I284 | `scripts/bruteforcers/short_programs/word_grammar.py, word_grammar_control.py, word_grammar_family.py` |
 
 ## 2026-11-05
 
