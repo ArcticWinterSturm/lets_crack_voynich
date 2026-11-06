@@ -25,6 +25,21 @@ Rules (who said what: RemoteFox = his words; agent = an axis the agent added):
            letter the disc turns by moves[key]: key = `piece` (what was written: his words), `letter` (the plain
            letter: agent, the README's unlisted 4^17), `disc3` / `disc4` (agent, his "třetí disk není disk abecedy ale
            operací": what stands on ring 3 / 4 under the letter's thread at this turn). The table is the search's.
+  aim      RemoteFox 4 Nov: "otoč kolo po každém znaku co zapíšeš", "chci prostě opisovat kam míří který zobáček ...
+           opticky" (item 7 of the wheel thread's plan, brief 6 Nov): after every piece the beak is aimed at the sign
+           just written, on the row: no table, no counting, the turn is the text's. `pick` which unit is that sign
+           (agent): `last` the piece's last unit, `lastrow` its last unit that stands on the row; a bench [X] is its
+           gallows X; a unit off the row (a, i, n, ch, sh, q, 171') keeps the turn. `way` which of the sign's copies
+           on the row (agent: the row holds every sign four times, f and p twice): `ahead` the first one turning
+           forward from the beak, `back` turning backward, `near` the nearer of the two (ahead on a tie), `same` the
+           one in the beak's quarter (else `near`). aim_targets() is the one table, the VM's AIM and any coverage.
+           `place` (the wheel agent, 6 Nov: his "opisuju, kam míří zobáček, opticky" read literally): the beak is
+           aimed where the piece just copied lies on the wheel, the cell where the thread met it on the output ring
+           at this turn, seen from the row (the place of the row nearest to it; piece_places()). On a static ring
+           (1 in 12|34, 1 and 3 in 123|4) that is an absolute aim, on the turning disc a turn by the piece's
+           distance from the beak.
+           `random` (agent, the null of the seam): after every piece a turn drawn once per cell of the book among the
+           family's live turns, as much turning as the aim and blind to the sign written.
   q        RemoteFox 28 Oct (I242): "q = skok na qokar"; his 2-4 letters a word, so `qok` is no letter. q_prefix: the
            prefix of a word that is not letters (`q`, `qo`, `qok` = qo + a gallows when there is one; agent's axis);
            q_aim: at such a word the beak is aimed under `qokar` (r1, 222 deg): one of the row's places under it
@@ -58,6 +73,7 @@ from vm2 import core
 from vm2 import lattices
 from vm2 import program0 as p0
 from box import control
+from box.wheel import angle_rings
 from box.control import plant as control_plant
 from bruteforcers.short_programs import plant as pl
 from bruteforcers.short_programs import steps as st
@@ -69,6 +85,12 @@ FAMILIES = tuple(range(4))
 COLUMNS = ("aim", "step")
 TURNS = ("word", "line")
 AUTOKEYS = ("piece", "letter", "disc3", "disc4")
+AIM_PICKS = ("last", "lastrow")
+AIM_WAYS = ("ahead", "back", "near", "same")
+AIMS = tuple(f"{pick}.{way}" for pick in AIM_PICKS for way in AIM_WAYS)
+AIM_RANDOM = "random"
+AIM_PLACE = "place"
+AIM_RANDOM_SEED = 7007
 Q_PREFIXES = ("q", "qo", "qok")
 OPS = ("none", "next", "prev", "opposite", "plus1", "minus1")
 OP_TURN = (0, QUARTER, 3 * QUARTER, 2 * QUARTER, 1, FAMILY - 1)
@@ -97,6 +119,7 @@ class Rules:
     turn_step: int = QUARTER
     autokey: str | None = None
     moves: tuple[int, ...] = ()
+    aim: str | None = None
     q_prefix: str | None = None
     q_aim: bool = False
     sign_ops: tuple[int, ...] = ()
@@ -114,6 +137,10 @@ class Rules:
             raise ValueError(f"autokey is None or one of {AUTOKEYS}, not {self.autokey!r}")
         if bool(self.autokey) != bool(self.moves) or any(not 0 <= m < FAMILY for m in self.moves):
             raise ValueError("an autokey takes its moves (0..67 per key), no moves without an autokey")
+        if self.aim not in (None, AIM_RANDOM, AIM_PLACE, *AIMS):
+            raise ValueError(f"aim is None, {AIM_RANDOM}, {AIM_PLACE} or one of {AIMS}, not {self.aim!r}")
+        if self.aim and self.autokey:
+            raise ValueError("aim and an autokey both turn the disc after the letter: one of them")
         if self.q_prefix not in (None, *Q_PREFIXES):
             raise ValueError(f"q_prefix is None or one of {Q_PREFIXES}, not {self.q_prefix!r}")
         if self.q_aim and not self.q_prefix:
@@ -135,6 +162,8 @@ class Rules:
             parts.append(f"turn:{self.turn}:{self.turn_step}")
         if self.autokey:
             parts.append(f"key:{self.autokey}:{'.'.join(map(str, self.moves))}")
+        if self.aim:
+            parts.append(f"aim:{self.aim}")
         if self.q_prefix:
             parts.append(f"q:{self.q_prefix}" + ("@" if self.q_aim else ""))
         if self.sign_ops:
@@ -162,6 +191,8 @@ def rules_named(name: str) -> Rules:
         elif kind == "key":
             key, moves = rest.split(":")
             out |= {"autokey": key, "moves": tuple(int(x) for x in moves.split("."))}
+        elif kind == "aim":
+            out |= {"aim": rest}
         elif kind == "q":
             out |= {"q_prefix": rest.rstrip("@"), "q_aim": rest.endswith("@")}
         elif kind == "ops":
@@ -211,6 +242,8 @@ class Bound:
     choices: int
     opcell: list[np.ndarray]
     keys: dict[str, tuple[tuple, list[np.ndarray]]]
+    pieces: tuple[tuple[str, ...], ...] = ()
+    places: list[np.ndarray] | None = None
 
     def key_names(self, kind: str) -> tuple:
         return tuple(range(QUARTER)) if kind == "letter" else self.keys[kind][0]
@@ -248,7 +281,97 @@ def bind(composer: st.Composer, universe: rd.Universe, program: st.Program, gap:
             texts = hit[:, :, q]
             per.append(np.array([index[t] for t in texts.reshape(-1).tolist()], dtype=np.int64))
         keys[f"disc{ring}"] = (names, per)
-    return Bound(program.name, books, quarters, choices, opcell, keys)
+    places = piece_places(composer, program)
+    return Bound(program.name, books, quarters, choices, opcell, keys, tuple(universe.pieces), places)
+
+
+def piece_places(composer: st.Composer, program: st.Program) -> list[np.ndarray]:
+    """
+    Per family [68, 17, quarters] the place of the row nearest to where the letter's thread meets the output ring at
+    each turn (the rule aim `place`), -1 where the program writes nothing.
+    """
+    wheel = composer.wheel
+    pos = composer.position(program.input if program.input in st.COST else "any", program.steps)
+    seen = (pos.cell - wheel.shift[pos.setting, st.ROW_RING, pos.ring]) % angle_rings.CELLS
+    target = np.argmin(st.circular(wheel.row_cells[None, :] - seen[:, None]), axis=1)
+    target[~pos.alive] = -1
+    target = target.reshape(len(wheel.settings), st.NP, -1)
+    return [np.ascontiguousarray(target[family_slice(family)]) for family in FAMILIES]
+
+
+def choice_places(bound: Bound, family: int) -> np.ndarray:
+    """[68, 17, choices] piece_places spread over the book's choices (a choice's quarter as bind cuts them)."""
+    cuts = bound.choices // bound.quarters
+    return bound.places[family][:, :, np.arange(bound.choices) // cuts]
+
+
+@functools.cache
+def row_places() -> dict[str, tuple[int, ...]]:
+    """Every sign of the row and its places 0..67 (f on place 8 of quarters 1, 2, p of quarters 3, 4)."""
+    row = st.Wheel().row
+    out: dict[str, list[int]] = {}
+    for place in range(FAMILY):
+        sign = row[place % QUARTER]
+        if place % QUARTER == 8 and place >= 2 * QUARTER:
+            sign = "p"
+        out.setdefault(sign, []).append(place)
+    return {sign: tuple(places) for sign, places in out.items()}
+
+
+def aim_sign(piece: tuple[str, ...], pick: str) -> str | None:
+    """The sign of the row the beak is aimed at after the piece (module, aim), None: the turn stays."""
+    places = row_places()
+    signs = [u[1:-1] if u.startswith("[") else u for u in piece]
+    if pick == "last":
+        return signs[-1] if signs and signs[-1] in places else None
+    return next((s for s in reversed(signs) if s in places), None)
+
+
+def aim_target(turn: int, places: tuple[int, ...], way: str) -> int:
+    """The copy of a sign (its places) the beak turns to from `turn` (module, aim)."""
+    ahead = min(places, key=lambda p: (p - turn) % FAMILY)
+    back = min(places, key=lambda p: (turn - p) % FAMILY)
+    if way == "ahead":
+        return ahead
+    if way == "back":
+        return back
+    if way == "same":
+        mine = [p for p in places if p // QUARTER == turn // QUARTER]
+        if mine:
+            return mine[0]
+    return ahead if (ahead - turn) % FAMILY <= (turn - back) % FAMILY else back
+
+
+@functools.cache
+def aim_targets(pieces: tuple[tuple[str, ...], ...], aim: str) -> np.ndarray:
+    """[pieces, 68] the turn after a piece written at each turn under the rule `aim` (module)."""
+    pick, way = aim.split(".")
+    places = row_places()
+    out = np.tile(np.arange(FAMILY, dtype=np.int64), (len(pieces), 1))
+    for k, piece in enumerate(pieces):
+        sign = aim_sign(piece, pick)
+        if sign is not None:
+            out[k] = [aim_target(turn, places[sign], way) for turn in range(FAMILY)]
+    return out
+
+
+def aim_moves(bound: Bound, family: int, aim: str) -> np.ndarray:
+    """Per cell of the family's book (turn x letter x choice) the move of the turn under the rule `aim`."""
+    book = bound.books[family]
+    turn = np.broadcast_to(np.arange(FAMILY)[:, None, None], book.shape)
+    if aim == AIM_RANDOM:
+        alive = np.flatnonzero(bound.alive(family))
+        rng = np.random.default_rng(AIM_RANDOM_SEED + family)
+        drawn = alive[rng.integers(len(alive), size=book.shape)] if len(alive) else turn
+        target = np.where(book >= 0, drawn, turn)
+        return ((target - turn) % FAMILY).reshape(-1)
+    if aim == AIM_PLACE:
+        target = choice_places(bound, family)
+        target = np.where((book >= 0) & (target >= 0), target, turn)
+        return ((target - turn) % FAMILY).reshape(-1)
+    targets = aim_targets(bound.pieces, aim)
+    target = np.where(book >= 0, targets[np.maximum(book, 0), turn], turn)
+    return ((target - turn) % FAMILY).reshape(-1)
 
 
 def finish_disc(composer: st.Composer, inp: str, ring: int) -> np.ndarray:
@@ -336,6 +459,8 @@ def program_text(rules: Rules, choices: int, mode: str) -> str:
         lines += ["  TAB g, MOVE, letter", f"  ADD T, T, g, #1, {FAMILY}"]
     elif rules.autokey:
         lines += [f"  ADD i, x, T, #{cells}, 0", "  TAB k, KEY, i", "  TAB g, MOVE, k", f"  ADD T, T, g, #1, {FAMILY}"]
+    elif rules.aim:
+        lines += [f"  ADD i, x, T, #{cells}, 0", "  TAB g, AIM, i", f"  ADD T, T, g, #1, {FAMILY}"]
     if rules.turn == "word":
         lines += ["word:", f"  ADD T, T, ONE, #{rules.turn_step}, {FAMILY}"]
     return "\n".join(lines) + "\n"
@@ -362,6 +487,8 @@ def compiled(rules: Rules, bound: Bound, family: int, mode: str) -> asm.Compiled
         program.table("MOVE", list(rules.moves))
         if rules.autokey != "letter":
             program.table("KEY", bound.keys[rules.autokey][1][family].tolist())
+    if rules.aim:
+        program.table("AIM", aim_moves(bound, family, rules.aim).tolist())
     return asm.compile_program(program, budget=rd.BUDGET)
 
 
