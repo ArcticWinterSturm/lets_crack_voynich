@@ -1,0 +1,40 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 17db0a3f0fd3 (remotefox), remotefox/cteni/f58r.txt 470f1744f345 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 7ed4e348782d (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+script frame_seam_turn.py sha256 d612220ef8c6c79d; read layer c080dcfd6eb6776e
+grid 68 settings per turn (5.29 deg), tolerance 2.65 deg, fit >= 0.5, seed 1
+seam table: 27383 pairs of words, 17 strong seams (-s>aiin 8.8, -ar>a 5.5, -air>al 5.4, -ar>am 4.5, -ar>ain 4.5, -r>aiin 4.4, -ar>al 4.1, -ar>ar 3.6, -o>l 3.3, -ar>aiin 3.2, -s>al 3.2, -s>ar 3.1, -o>k 3.0, -o>r 2.9, -o>t 2.2, -ain>ar 2.0, -d>y 2.0)
+I90 at the drawn wheel (groups of rings 1 and 3, the word after them): 13 of 14
+prediction (written before the real wheel was scanned): no setting of 12|34 or 1|2|34 above both nulls (p > 0.05)
+
+=== control: (4, 6, 8, 12) planted words at one setting on 5 dealt wheels per split; deal null 100 draws, turn null of each planted wheel 40
+
+-- 12|34: deal null best frame mean 2.00, 95% 3.00, max 4; seam mean 21.21, 95% 23.00, max 24; strong mean 4.01, 95% 5.00, max 6
+   unplanted bases, best: frame [2, 1, 2, 2, 2]; seam [21, 21, 20, 20, 22]; strong [4, 4, 3, 3, 4]
+   frame   4 planted: 4 of 5 pass | (9,) 4 r1 t0 turn 3.0 pass | (2,) 4 r1 t0 turn 3.0 pass | (5,) 4 r1 t0 turn 3.0 pass | (26,) 4 r1 t0 turn 3.0 pass | (3,) 4 r1 t0 turn 4.0 FAIL
+   frame   6 planted: 5 of 5 pass | (9,) 6 r1 t0 turn 3.0 pass | (2,) 6 r1 t0 turn 4.0 pass | (5,) 6 r1 t0 turn 3.0 pass | (26,) 6 r1 t0 turn 4.0 pass | (3,) 6 r1 t0 turn 5.0 pass
+   frame   8 planted: 5 of 5 pass | (9,) 8 r1 t0 turn 6.0 pass | (2,) 8 r1 t0 turn 6.0 pass | (5,) 8 r1 t0 turn 4.0 pass | (26,) 8 r1 t0 turn 5.0 pass | (3,) 8 r1 t0 turn 4.0 pass
+   frame  12 planted: 5 of 5 pass | (9,) 12 r1 t0 turn 5.0 pass | (2,) 12 r1 t0 turn 8.0 pass | (5,) 12 r1 t0 turn 7.0 pass | (26,) 12 r1 t0 turn 7.0 pass | (3,) 12 r1 t0 turn 5.0 pass
+   seam    4 planted: 0 of 5 pass | (9,) 15 r27 t3 turn 24.0 FAIL | (2,) 16 r15 t10 turn 23.0 FAIL | (5,) 16 r8 t6 turn 23.0 FAIL | (26,) 18 r6 t10 turn 25.0 FAIL | (3,) 20 r6 t0 turn 26.0 FAIL
+   seam    6 planted: 0 of 5 pass | (9,) 17 r9 t11 turn 24.0 FAIL | (2,) 16 r16 t7 turn 23.0 FAIL | (5,) 20 r2 t3 turn 23.0 FAIL | (26,) 20 r2 t2 turn 24.0 FAIL | (3,) 20 r4 t2 turn 24.0 FAIL
+   seam    8 planted: 0 of 5 pass | (9,) 18 r9 t3 turn 24.0 FAIL | (2,) 19 r6 t3 turn 24.0 FAIL | (5,) 20 r2 t3 turn 26.0 FAIL | (26,) 23 r1 t0 turn 27.0 FAIL | (3,) 21 r2 t2 turn 25.0 FAIL
+   seam   12 planted: 0 of 5 pass | (9,) 23 r2 t2 turn 27.0 FAIL | (2,) 20 r2 t2 turn 23.0 FAIL | (5,) 26 r1 t0 turn 27.0 FAIL | (26,) 22 r1 t0 turn 25.0 FAIL | (3,) 23 r1 t0 turn 24.0 FAIL
+   strong  4 planted: 1 of 5 pass | (9,) 4 r3 t2 turn 5.0 FAIL | (2,) 4 r1 t3 turn 7.0 FAIL | (5,) 5 r1 t0 turn 6.0 FAIL | (26,) 4 r1 t2 turn 6.0 FAIL | (3,) 7 r1 t0 turn 6.0 pass
+   strong  6 planted: 2 of 5 pass | (9,) 6 r1 t0 turn 6.0 FAIL | (2,) 6 r1 t0 turn 6.0 FAIL | (5,) 9 r1 t0 turn 8.0 pass | (26,) 6 r1 t0 turn 6.0 FAIL | (3,) 10 r1 t0 turn 7.0 pass
+   strong  8 planted: 5 of 5 pass | (9,) 8 r1 t0 turn 7.0 pass | (2,) 8 r1 t0 turn 7.0 pass | (5,) 9 r1 t0 turn 7.0 pass | (26,) 8 r1 t0 turn 7.0 pass | (3,) 11 r1 t0 turn 8.0 pass
+   strong 12 planted: 5 of 5 pass | (9,) 12 r1 t0 turn 8.0 pass | (2,) 12 r1 t0 turn 8.0 pass | (5,) 14 r1 t0 turn 11.0 pass | (26,) 12 r1 t0 turn 8.0 pass | (3,) 15 r1 t0 turn 9.0 pass
+
+-- 1|2|34: deal null best frame mean 3.84, 95% 5.00, max 6; seam mean 29.89, 95% 32.00, max 35; strong mean 6.17, 95% 7.00, max 8
+   unplanted bases, best: frame [3, 5, 4, 4, 5]; seam [30, 29, 31, 31, 30]; strong [6, 5, 5, 6, 7]
+   frame   4 planted: 1 of 5 pass | (1, 42) 6 r1 t0 turn 5.0 pass | (16, 48) 5 r1 t7 turn 5.0 FAIL | (51, 21) 4 r2 t10 turn 5.0 FAIL | (25, 48) 4 r2 t6 turn 5.0 FAIL | (31, 64) 5 r5 t14 turn 6.0 FAIL
+   frame   6 planted: 4 of 5 pass | (1, 42) 7 r1 t0 turn 6.0 pass | (16, 48) 7 r1 t0 turn 6.0 pass | (51, 21) 6 r1 t0 turn 5.0 pass | (25, 48) 6 r1 t8 turn 6.0 FAIL | (31, 64) 8 r1 t0 turn 6.0 pass
+   frame   8 planted: 4 of 5 pass | (1, 42) 9 r1 t0 turn 6.0 pass | (16, 48) 9 r1 t0 turn 6.0 pass | (51, 21) 8 r1 t0 turn 7.0 pass | (25, 48) 8 r1 t1 turn 8.0 FAIL | (31, 64) 9 r1 t0 turn 6.0 pass
+   frame  12 planted: 5 of 5 pass | (1, 42) 13 r1 t0 turn 7.0 pass | (16, 48) 12 r1 t0 turn 9.0 pass | (51, 21) 12 r1 t0 turn 9.0 pass | (25, 48) 12 r1 t0 turn 9.0 pass | (31, 64) 12 r1 t0 turn 9.0 pass
+   seam    4 planted: 0 of 5 pass | (1, 42) 22 r1373 t508 turn 36.0 FAIL | (16, 48) 20 r1185 t401 turn 32.0 FAIL | (51, 21) 27 r22 t21 turn 32.0 FAIL | (25, 48) 20 r2217 t542 turn 35.0 FAIL | (31, 64) 21 r1453 t453 turn 37.0 FAIL
+   seam    6 planted: 0 of 5 pass | (1, 42) 23 r861 t410 turn 36.0 FAIL | (16, 48) 25 r286 t178 turn 34.0 FAIL | (51, 21) 27 r156 t132 turn 35.0 FAIL | (25, 48) 22 r1130 t444 turn 35.0 FAIL | (31, 64) 19 r2714 t490 turn 38.0 FAIL
+   seam    8 planted: 0 of 5 pass | (1, 42) 23 r436 t296 turn 34.0 FAIL | (16, 48) 25 r271 t178 turn 35.0 FAIL | (51, 21) 32 r4 t6 turn 35.0 FAIL | (25, 48) 26 r702 t362 turn 37.0 FAIL | (31, 64) 21 r979 t489 turn 34.0 FAIL
+   seam   12 planted: 0 of 5 pass | (1, 42) 27 r155 t102 turn 37.0 FAIL | (16, 48) 27 r123 t74 turn 36.0 FAIL | (51, 21) 30 r7 t8 turn 34.0 FAIL | (25, 48) 28 r93 t104 turn 38.0 FAIL | (31, 64) 25 r1255 t450 turn 39.0 FAIL
+   strong  4 planted: 0 of 5 pass | (1, 42) 5 r34 t123 turn 8.0 FAIL | (16, 48) 7 r2 t3 turn 9.0 FAIL | (51, 21) 5 r3 t40 turn 8.0 FAIL | (25, 48) 5 r34 t115 turn 9.0 FAIL | (31, 64) 6 r34 t71 turn 9.0 FAIL
+   strong  6 planted: 1 of 5 pass | (1, 42) 7 r1 t2 turn 8.0 FAIL | (16, 48) 10 r1 t0 turn 9.0 pass | (51, 21) 7 r1 t5 turn 9.0 FAIL | (25, 48) 7 r18 t48 turn 10.0 FAIL | (31, 64) 8 r8 t11 turn 10.0 FAIL
+   strong  8 planted: 1 of 5 pass | (1, 42) 9 r1 t3 turn 9.0 FAIL | (16, 48) 11 r1 t0 turn 11.0 FAIL | (51, 21) 10 r1 t0 turn 10.0 FAIL | (25, 48) 9 r4 t15 turn 12.0 FAIL | (31, 64) 11 r1 t0 turn 10.0 pass
+   strong 12 planted: 4 of 5 pass | (1, 42) 12 r1 t0 turn 10.0 pass | (16, 48) 14 r1 t0 turn 11.0 pass | (51, 21) 13 r1 t0 turn 11.0 pass | (25, 48) 13 r1 t0 turn 13.0 FAIL | (31, 64) 15 r1 t0 turn 13.0 pass
+
+control, smallest planted size that passes on every base: 12|34 frame 6; 12|34 seam none; 12|34 strong 8; 1|2|34 frame 12; 1|2|34 seam none; 1|2|34 strong none
