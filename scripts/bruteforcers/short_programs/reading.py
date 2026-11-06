@@ -459,11 +459,16 @@ def walk_reader(universe: Universe, book: np.ndarray, walk) -> asm.Compiled:
 
 
 def read_walking(universe: Universe, book: np.ndarray, page: Page, walk: st.Walk) -> Read:
+    """
+    read() under a walk. A walk with `column_after` (spans.SpanWalk) writes a letter in the column its own block
+    chose and kept in the state (the next letter it promised), so the piece's column is the state after the letter.
+    """
     blocks = walk_blocks(walk)
     book = trimmed(book, blocks)
     choices = book.shape[2] // blocks
     program = walk_reader(universe, book, walk)
     column = getattr(walk, "column", None)
+    promised = getattr(walk, "column_after", False)
     machine = core.Machine(program, universe.world(book))
     got = core.sections(machine, page.built.lattice, page.text, "best")
     states: dict[int, dict] = {}
@@ -489,8 +494,13 @@ def read_walking(universe: Universe, book: np.ndarray, page: Page, walk: st.Walk
             word_pieces, word_turns = [], []
             for x, step in zip(letters, got.path[t]):
                 before, after = decoded(step[0]), decoded(step[1])
-                quarter = column(before) if column else walk.path[before["W"]]
-                word_pieces.append(universe.pieces[book[before["T"], x, quarter * choices + step[4]]])
+                if promised:
+                    quarter = column(after)
+                    cell = quarter * choices
+                else:
+                    quarter = column(before) if column else walk.path[before["W"]]
+                    cell = quarter * choices + step[4]
+                word_pieces.append(universe.pieces[book[before["T"], x, cell]])
                 word_turns.append((quarter, column(after) if column else walk.path[after["W"]]))
             row.append(letters)
             shown.append(word_pieces)
