@@ -1,0 +1,62 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+page f58r: 373 words, babble {"same": 0.0054, "one_unit": 0.0486}
+{"beak": "beak_v", "ring": 1, "pieces": 29, "words_written": 0.0483, "most_common": [["aiin", 6], ["s", 5], ["dy", 2], ["saiin", 1], ["sy", 1], ["y", 1], ["r", 1], ["omy", 1]]}
+{"beak": "beak_v", "ring": 3, "pieces": 20, "words_written": 0.0483, "most_common": [["dal", 8], ["al", 3], ["ol", 2], ["o", 1], ["dalal", 1], ["alol", 1], ["dalol", 1], ["olol", 1]]}
+{"beak": "beak_v", "ring": 4, "pieces": 10, "words_written": 0.0027, "most_common": [["o", 1]]}
+{"beak": "beak_v", "ring": "all", "pieces": 58, "words_written": 0.1314, "most_common": [["dal", 8], ["aiin", 6], ["s", 5], ["al", 3], ["ol", 2], ["oly", 2], ["dy", 2], ["saiin", 1]]}
+{"beak": "beak_v", "ring": "control_every_run", "pieces": 2562, "words_written": 1.0, "most_common": [["ar", 12], ["dal", 8], ["aiin", 6], ["s", 5], ["chal", 5], ["chol", 5], ["otar", 4], ["or", 3]]}
+{"beak": "beak_v", "programs": 12864, "books": 582, "gap_none": {"median": 0.0027, "max": 0.0402}, "gap_letter": {"books": 8, "median": 0.0027, "max": 0.0214}}
+  {"program": "q4+find4+thread1+beak_v", "max_letters": 8, "words_written": 0.0402, "words_written_letter_rule": 0.0}
+  {"program": "q2+find4+opposite+thread1+beak_v", "max_letters": 7, "words_written": 0.0402, "words_written_letter_rule": 0.0}
+  {"program": "q2+opposite+find4+thread1+beak_v", "max_letters": 7, "words_written": 0.0402, "words_written_letter_rule": 0.0}
+  {"program": "q4+find3+thread1+beak_v", "max_letters": 6, "words_written": 0.0375, "words_written_letter_rule": 0.0}
+  {"program": "q3+find4+find3+thread1+beak_v", "max_letters": 5, "words_written": 0.0375, "words_written_letter_rule": 0.0}
+  {"program": "q4+find3+find4+thread1+beak_v", "max_letters": 7, "words_written": 0.0375, "words_written_letter_rule": 0.0}
+  {"program": "q1+find3+thread1+beak_v", "max_letters": 6, "words_written": 0.0349, "words_written_letter_rule": 0.0}
+  {"program": "q1+find4+thread1+beak_v", "max_letters": 6, "words_written": 0.0349, "words_written_letter_rule": 0.0}
+{"beak": "beak_sign", "ring": 1, "pieces": 29, "words_written": 0.0483, "most_common": [["aiin", 6], ["s", 5], ["dy", 2], ["saiin", 1], ["sy", 1], ["y", 1], ["r", 1], ["omy", 1]]}
+{"beak": "beak_sign", "ring": 3, "pieces": 27, "words_written": 0.0483, "most_common": [["dal", 8], ["al", 3], ["ol", 2], ["o", 1], ["dalal", 1], ["alol", 1], ["dalol", 1], ["olol", 1]]}
+{"beak": "beak_sign", "ring": 4, "pieces": 27, "words_written": 0.0188, "most_common": [["or", 3], ["o", 1], ["s", 1], ["r", 1], ["d", 1]]}
+{"beak": "beak_sign", "ring": "all", "pieces": 82, "words_written": 0.1582, "most_common": [["dal", 8], ["aiin", 6], ["s", 5], ["or", 3], ["al", 3], ["daiin", 3], ["dalor", 2], ["ol", 2]]}
+{"beak": "beak_sign", "ring": "control_every_run", "pieces": 2562, "words_written": 1.0, "most_common": [["ar", 12], ["dal", 8], ["aiin", 6], ["s", 5], ["chal", 5], ["chol", 5], ["otar", 4], ["or", 3]]}
+{"beak": "beak_sign", "programs": 12864, "books": 583, "gap_none": {"median": 0.0188, "max": 0.0483}, "gap_letter": {"books": 71, "median": 0.0107, "max": 0.0349}}
+  {"program": "q4+below+beak_sign", "max_letters": 14, "words_written": 0.0483, "words_written_letter_rule": 0.0349}
+  {"program": "q3+find3+find1+thread3+beak_sign", "max_letters": 9, "words_written": 0.0483, "words_written_letter_rule": 0.0}
+  {"program": "q4+find4+thread1+beak_sign", "max_letters": 8, "words_written": 0.0402, "words_written_letter_rule": 0.0}
+  {"program": "q2+find4+opposite+thread1+beak_sign", "max_letters": 7, "words_written": 0.0402, "words_written_letter_rule": 0.0}
+  {"program": "q2+opposite+find4+thread1+beak_sign", "max_letters": 7, "words_written": 0.0402, "words_written_letter_rule": 0.0}
+  {"program": "q4+find3+thread1+beak_sign", "max_letters": 6, "words_written": 0.0375, "words_written_letter_rule": 0.0}
+  {"program": "q4+opposite+opposite2+below+beak_sign", "max_letters": 12, "words_written": 0.0375, "words_written_letter_rule": 0.0322}
+  {"program": "q2+find4+above+opposite+beak_sign", "max_letters": 9, "words_written": 0.0375, "words_written_letter_rule": 0.0}
+
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+page f66r: 287 words, babble {"same": 0.0106, "one_unit": 0.0355}
+{"beak": "beak_v", "ring": 1, "pieces": 29, "words_written": 0.007, "most_common": [["y", 1], ["aiin", 1]]}
+{"beak": "beak_v", "ring": 3, "pieces": 20, "words_written": 0.0453, "most_common": [["ol", 5], ["dal", 3], ["dalal", 1], ["l", 1], ["al", 1], ["rol", 1], ["dalol", 1]]}
+{"beak": "beak_v", "ring": 4, "pieces": 10, "words_written": 0.0, "most_common": []}
+{"beak": "beak_v", "ring": "all", "pieces": 58, "words_written": 0.0732, "most_common": [["ol", 5], ["daly", 3], ["dal", 3], ["dalal", 1], ["y", 1], ["l", 1], ["aly", 1], ["al", 1]]}
+{"beak": "beak_v", "ring": "control_every_run", "pieces": 2562, "words_written": 1.0, "most_common": [["shedy", 7], ["daiin", 7], ["qoky", 5], ["ol", 5], ["okedy", 4], ["chedy", 4], ["qokeody", 4], ["sheol", 4]]}
+{"beak": "beak_v", "programs": 12864, "books": 582, "gap_none": {"median": 0.0, "max": 0.0383}, "gap_letter": {"books": 8, "median": 0.0, "max": 0.0139}}
+  {"program": "q1+find4+next4+find3+beak_v", "max_letters": 6, "words_written": 0.0383, "words_written_letter_rule": 0.0}
+  {"program": "q2+find4+next4+find3+beak_v", "max_letters": 6, "words_written": 0.0383, "words_written_letter_rule": 0.0}
+  {"program": "q3+find4+next4+find3+beak_v", "max_letters": 6, "words_written": 0.0383, "words_written_letter_rule": 0.0}
+  {"program": "q4+find4+next4+find3+beak_v", "max_letters": 6, "words_written": 0.0383, "words_written_letter_rule": 0.0}
+  {"program": "q3+find1+thread3+beak_v", "max_letters": 6, "words_written": 0.0279, "words_written_letter_rule": 0.0}
+  {"program": "q1+opposite+opposite2+below+beak_v", "max_letters": 11, "words_written": 0.0244, "words_written_letter_rule": 0.0}
+  {"program": "q4+opposite+opposite2+below+beak_v", "max_letters": 11, "words_written": 0.0244, "words_written_letter_rule": 0.0}
+  {"program": "q1+find4+above+opposite+beak_v", "max_letters": 7, "words_written": 0.0244, "words_written_letter_rule": 0.0}
+{"beak": "beak_sign", "ring": 1, "pieces": 29, "words_written": 0.007, "most_common": [["y", 1], ["aiin", 1]]}
+{"beak": "beak_sign", "ring": 3, "pieces": 27, "words_written": 0.0453, "most_common": [["ol", 5], ["dal", 3], ["dalal", 1], ["l", 1], ["al", 1], ["rol", 1], ["dalol", 1]]}
+{"beak": "beak_sign", "ring": 4, "pieces": 27, "words_written": 0.0105, "most_common": [["dor", 2], ["lor", 1]]}
+{"beak": "beak_sign", "ring": "all", "pieces": 82, "words_written": 0.1359, "most_common": [["daiin", 7], ["ol", 5], ["daly", 3], ["dal", 3], ["dol", 2], ["dor", 2], ["dalal", 1], ["y", 1]]}
+{"beak": "beak_sign", "ring": "control_every_run", "pieces": 2562, "words_written": 1.0, "most_common": [["shedy", 7], ["daiin", 7], ["qoky", 5], ["ol", 5], ["okedy", 4], ["chedy", 4], ["qokeody", 4], ["sheol", 4]]}
+{"beak": "beak_sign", "programs": 12864, "books": 583, "gap_none": {"median": 0.007, "max": 0.0453}, "gap_letter": {"books": 71, "median": 0.0, "max": 0.0383}}
+  {"program": "q4+below+beak_sign", "max_letters": 14, "words_written": 0.0453, "words_written_letter_rule": 0.0383}
+  {"program": "q3+below+beak_sign", "max_letters": 13, "words_written": 0.0418, "words_written_letter_rule": 0.0209}
+  {"program": "q4+below+opposite+beak_sign", "max_letters": 14, "words_written": 0.0418, "words_written_letter_rule": 0.0209}
+  {"program": "q3+find3+find1+thread3+beak_sign", "max_letters": 9, "words_written": 0.0418, "words_written_letter_rule": 0.0}
+  {"program": "q1+below+beak_sign", "max_letters": 13, "words_written": 0.0383, "words_written_letter_rule": 0.0244}
+  {"program": "q2+below+beak_sign", "max_letters": 13, "words_written": 0.0383, "words_written_letter_rule": 0.0244}
+  {"program": "q1+below+opposite+beak_sign", "max_letters": 13, "words_written": 0.0383, "words_written_letter_rule": 0.0244}
+  {"program": "q1+find1+thread3+beak_sign", "max_letters": 9, "words_written": 0.0383, "words_written_letter_rule": 0.0}
+

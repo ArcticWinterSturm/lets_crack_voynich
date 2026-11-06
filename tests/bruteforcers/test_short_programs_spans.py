@@ -117,7 +117,7 @@ def test_a_word_the_strict_reading_cannot_read_is_skipped_not_the_section(world)
 def test_the_plant_reads_back_whole_under_its_setting(world, output):
     _, composer, universe = world
     program = st.Program("q3", ("thread4",), output)
-    book = composer.span_book(program)
+    book = composer.span_book(program, gap="none" if output in st.BEAKS else "letter")
     plain = pl.latin_letters(1500)
     shape = [[5, 3, 6, 4, 7, 2, 5, 6, 4, 3] * 3]
     setting = int(np.flatnonzero((book >= 0).any((1, 2)))[7])
@@ -128,3 +128,23 @@ def test_the_plant_reads_back_whole_under_its_setting(world, output):
     got = rd.read(universe, st.packed_cells(book)[setting : setting + 1], page, packed=True)
     assert got.words_read == 1.0
     assert all(len(letters) >= 1 for letters in made.plant.truth[0])
+
+
+@pytest.mark.parametrize("beak", st.BEAKS)
+def test_a_piece_up_to_the_beak_runs_from_the_thread_to_the_stopper(world, beak):
+    wheel, composer, universe = world
+    book = composer.span_book(st.Program("q2", ("thread3",), beak), gap="none")
+    one = composer.span_book(PROGRAM)
+    assert (book == book[:, :, :1]).all()
+    signs = wheel.spans[3].signs
+    ring = signs + signs[: st.SPAN_MAX + 1]
+    stops = ("v",) if beak == "beak_v" else ("v", "@172;")
+    written = 0
+    for s, x in zip(*np.nonzero(book[:, :, 0] >= 0)):
+        piece = universe.pieces[book[s, x, 0]]
+        assert not set(piece) & set(stops)
+        assert piece[0] == universe.pieces[one[s, x, st.SPAN_TAIL]][0]
+        n = len(piece)
+        assert any(ring[i : i + n] == piece and ring[i + n] in stops for i in range(len(signs)))
+        written += 1
+    assert written > 10

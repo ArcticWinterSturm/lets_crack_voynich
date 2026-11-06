@@ -49,6 +49,10 @@ Output   the hit copied: the whole item (`item`), the sign the thread passes thr
          a span to an earlier letter ends on the letter's own thread instead of starting there; a doubled letter (both
          threads one) copies the one sign after its thread instead of being lost (the same agent: "zdvojené písmeno
          neztrácej").
+         `beak_*` ends the run at a beak instead (item 2 of the wheel thread's plan, from his "opisovat kam míří který
+         zobáček ... opticky"): from the letter's thread clockwise up to the nearest `v` of the same ring, the `v` not
+         written (`beak_v`), or the nearest `v` or numbered sign (`beak_sign`); 1 to SPAN_MAX signs or the letter
+         cannot be written there. It does not depend on the next letter: every column, the tail too, is the same run.
          The book is [settings, 17, 17 + 1]: the column is the next letter, the last one the tail.
 
 The wheel is box.wheel.angle_rings: per ring an array by angle (0.1 degree), built once from the scan; a setting
@@ -98,7 +102,8 @@ BY_EDGE = tuple(f"{kind}{n}" for kind in ("first", "last", "dropfirst", "droplas
 FIXED_CUTS = BY_THREAD + tuple(f"w{w}" for w in WINDOWS) + BY_EDGE
 CUT_RULES = ("thread", "free") + FIXED_CUTS
 SPAN_TAILS = ("next", "one", "item")
-SPANS = tuple(f"{way}_{tail}" for way in ("span", "arc") for tail in SPAN_TAILS)
+BEAKS = ("beak_v", "beak_sign")
+SPANS = tuple(f"{way}_{tail}" for way in ("span", "arc") for tail in SPAN_TAILS) + BEAKS
 SPAN_RINGS = (1, 3, 4)
 SPAN_MAX = 10
 SPAN_TAIL = NP
@@ -106,7 +111,7 @@ A_FAMILY_TAILS = frozenset(("n", "r", "l", "m"))
 AIMS = ("middle", "start", "end", "nearest")
 GALLOWS = ("k", "t", "f", "p")
 MAX_STEPS = 3
-GAPS = ("letter", "setting")
+GAPS = ("letter", "setting", "none")
 MIN_LETTERS = 12
 COST = {
     "below": 1,
@@ -157,6 +162,8 @@ CUT_WORDS = {
     "arc_next": "oblouk mezi nití písmena a nití dalšího kratší cestou, poslední po niť prvního písmene dalšího slova",
     "arc_one": "oblouk mezi nití písmena a nití dalšího kratší cestou, poslední jeden znak za nití",
     "arc_item": "oblouk mezi nití písmena a nití dalšího kratší cestou, poslední od niti do konce položky",
+    "beak_v": "běh od niti po směru hodin po nejbližší zobáček v téhož prstence (bez něj)",
+    "beak_sign": "běh od niti po směru hodin po nejbližší v nebo číslovaný znak téhož prstence (bez něj)",
 }
 
 
@@ -542,13 +549,14 @@ class SpanRing:
     """
     A ring's signs in clockwise order (by their drawn middles, across items and gaps) and the piece id of the run of
     every length 1..SPAN_MAX from every sign (ids[i, n], column 0 unused); `item_rest[i]` how many signs from i to the
-    end of its item.
+    end of its item; `stop[beak][i]` how many signs from i clockwise before the nearest stopper of the ring (BEAKS).
     """
 
     middles: np.ndarray
     signs: tuple[str, ...]
     ids: np.ndarray
     item_rest: np.ndarray
+    stop: dict[str, np.ndarray]
 
     @classmethod
     def of(cls, wheel: Wheel, ring: int) -> SpanRing:
@@ -562,7 +570,9 @@ class SpanRing:
             for length in range(1, SPAN_MAX + 1):
                 ids[i, length] = wheel.piece(tuple(signs[(i + j) % n] for j in range(length)))
         item_rest = np.array([len(r.signs[p]) - i for _, p, i in order], dtype=np.int64)
-        return cls(middles, signs, ids, item_rest)
+        stoppers = {"beak_v": lambda s: s == "v", "beak_sign": lambda s: s == "v" or s.startswith("@")}
+        stop = {beak: signs_before_stop(signs, stoppers[beak]) for beak in BEAKS}
+        return cls(middles, signs, ids, item_rest, stop)
 
     def rank(self, cells: np.ndarray) -> np.ndarray:
         """Per thread cell the index of the first sign at or after it clockwise (its middle not before the cell)."""
@@ -571,6 +581,15 @@ class SpanRing:
     def lengths(self, ranks_from: np.ndarray, ranks_to: np.ndarray) -> np.ndarray:
         """The signs whose middle lies in [thread from, thread to) clockwise; 0 when the two threads coincide."""
         return (ranks_to - ranks_from) % len(self.signs)
+
+
+def signs_before_stop(signs: tuple[str, ...], is_stop) -> np.ndarray:
+    """Per sign of a ring how many signs from it clockwise come before the nearest stopper (0 on a stopper itself)."""
+    n = len(signs)
+    stops = [i for i, s in enumerate(signs) if is_stop(s)]
+    if not stops:
+        raise ValueError("a ring without a stopper")
+    return np.array([min((j - i) % n for j in stops) for i in range(n)], dtype=np.int64)
 
 
 def shifts_of(positions: tuple) -> np.ndarray:
@@ -859,7 +878,8 @@ class Composer:
         """
         [settings, 17, choices] piece ids, -1 where nothing is written. gap "setting" (his rule read strictly): a
         setting where some letter has no piece in any choice is no setting (all -1); "letter" (the extension): only
-        that letter cannot be written under that setting, a setting with fewer than MIN_LETTERS letters is no setting.
+        that letter cannot be written under that setting, a setting with fewer than MIN_LETTERS letters is no setting;
+        "none": a setting stands while it writes any letter (what a program can write at all, beak_coverage.py).
 
         Raises:
             ValueError: An unknown gap rule.
@@ -911,8 +931,8 @@ class Composer:
         [settings, 17, 17 + 1] piece ids of a span program (SPANS): column y the run from the thread of the letter to the
         thread of y on the ring the steps end on (`arc_*`: from whichever of the two threads is first on the shorter
         arc), column SPAN_TAIL the last letter's tail (`*_one`, `*_item`; `*_next` has none, its last letter takes the
-        column of the next word's first letter). -1 where the run is empty, longer than SPAN_MAX, or a thread is dead
-        or still on the row.
+        column of the next word's first letter; `beak_*`: every column the run from the letter's thread to the nearest
+        stopper). -1 where the run is empty, longer than SPAN_MAX, or a thread is dead or still on the row.
 
         Raises:
             ValueError: Not a span program, a choice of quarters (`any`, a walk), or a wheel without add_spans.
@@ -935,6 +955,11 @@ class Composer:
             here = alive & (ring == k)
             rank = span.rank(cell)
             first = rank % len(span.signs)
+            if program.output in BEAKS:
+                ahead = span.stop[program.output][first]
+                ok = here & (ahead >= 1) & (ahead <= SPAN_MAX)
+                book[ok] = span.ids[first[ok], ahead[ok]][:, None]
+                continue
             length = span.lengths(rank[:, :, None], rank[:, None, :])
             start = np.broadcast_to(first[:, :, None], length.shape).copy()
             if program.output.startswith("arc_"):
@@ -973,7 +998,7 @@ def with_gap_rule(book: np.ndarray, gap: str, walking: bool) -> np.ndarray:
     writable = (
         written.reshape(*book.shape[:2], QUARTERS, -1).any(3).all(2) if walking and gap == "setting" else written.any(2)
     ).sum(1)
-    book[writable < (NP if gap == "setting" else MIN_LETTERS)] = -1
+    book[writable < {"setting": NP, "letter": MIN_LETTERS, "none": 1}[gap]] = -1
     return book
 
 
