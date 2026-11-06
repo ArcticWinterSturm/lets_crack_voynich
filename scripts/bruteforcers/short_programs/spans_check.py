@@ -47,6 +47,9 @@ ERRORS = 0.04
 TEXT_STEP = 531
 TEXT_ROOM = 6000
 DRAWS = (("favourable", 1), ("valid", 11))
+SEED_LOSS = 0
+LOSS_TRIOS = 3
+LOSS_ANNEAL = 1500
 PREDICTION = """\
 Prediction (written before the run):
   The true program reads clearly more words than the atoms (dW +0.25 or more, the band of I281) and is first by dW and
@@ -69,6 +72,9 @@ _WORKER: dict = {}
 def main() -> None:
     args = parse_args()
     print(sources.banner(sources.page(rd.PAGE)), flush=True)
+    if args.loss:
+        print_losses(args.loss.split(","))
+        return
     print(PREDICTION + "\n", flush=True)
     init_worker(args.output)
     programs = args.programs.split(",") if args.programs else default_programs(args.output)
@@ -99,7 +105,49 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--seeds", type=int, default=1, help="seeds per kind of draw")
     p.add_argument("--false", type=int, default=8, help="false programs of the family read on every plant")
     p.add_argument("--workers", type=int, default=2)
+    p.add_argument("--loss", default="", help="only the letters lost: per axis (comma separated) the best draws")
     return p.parse_args()
+
+
+def print_losses(outputs: list[str]) -> None:
+    """
+    Before any plant: per axis the bigrams of the plain text whose span cannot be written, the substitution annealed
+    on three random tables of every program of the family (an upper bound, a word's last letter takes its tail), and
+    for the five best programs the worst paragraph's loss of a favourable draw written on f58r's word lengths.
+    """
+    rng = np.random.default_rng(SEED_LOSS)
+    for output in outputs:
+        init_worker(output)
+        ctx = _WORKER["ctx"]
+        shares = sp.pair_shares(_WORKER["plain"])
+        shape = pl.lengths_of(ctx.sections)
+        rows = []
+        for k, name in enumerate(_WORKER["family"]):
+            book = ctx.composer.span_book(program_named(name))
+            alive = np.flatnonzero((book >= 0).any((1, 2))).tolist()
+            tables = list({book[s].tobytes(): s for s in alive}.values())
+            best = 1.0
+            for _ in range(LOSS_TRIOS):
+                trio = random.Random(k).sample(tables, 3)
+                misses = [(book[s, :, : st.NP] < 0).astype(float) for s in trio]
+                permutation = sp.anneal_permutation(misses, shares, rng, LOSS_ANNEAL)
+                best = min(best, float(np.mean([sp.estimated_loss(m, shares, permutation) for m in misses])))
+            rows.append((best, name))
+        rows.sort()
+        estimates = np.array([r[0] for r in rows])
+        print(
+            f"{output}: family {len(rows)}, bigrams not writable (estimate) min {estimates.min():.3f}, "
+            f"p10 {np.percentile(estimates, 10):.3f}, median {np.median(estimates):.3f}",
+            flush=True,
+        )
+        for estimate, name in rows[:5]:
+            book = ctx.composer.span_book(program_named(name))
+            try:
+                _, _, worst = sp.draw(ctx.universe, book, output, _WORKER["plain"], shape, 1, True)
+                got = f"favourable draw, worst paragraph {worst:.3f}"
+            except ValueError as e:
+                got = str(e)
+            print(f"  {name:40} estimate {estimate:.3f}  {got}", flush=True)
 
 
 def default_programs(output: str) -> list[str]:
@@ -175,9 +223,14 @@ def program_named(name: str) -> st.Program:
 def numbers_of(ctx: sc.Context, program: st.Program) -> dict:
     """The numbers of a score_program record that decide: dV, dW over atoms, gain_words, and what was read."""
     record, _ = sc.score_program(ctx, sp.SpanProgram(program), ctx.composer.span_book(program))
+    return numbers_of_record(record)
+
+
+def numbers_of_record(record: dict) -> dict:
+    """numbers_of from a score_program record already made."""
     text, atoms = record["text"], record["atoms"]
     out = {
-        "program": program.name,
+        "program": record["program"],
         "dropped": record["dropped"],
         "gain_words": record["gain_words"],
         "atoms_letters": atoms.get("letters"),

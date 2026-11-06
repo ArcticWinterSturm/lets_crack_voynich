@@ -322,7 +322,9 @@ def draw(
     raise ValueError(f"no {kind} draw within {max_lost}: best worst paragraph {found}")
 
 
-def anneal_permutation(misses: list[np.ndarray], shares: np.ndarray, rng: np.random.Generator) -> np.ndarray:
+def anneal_permutation(
+    misses: list[np.ndarray], shares: np.ndarray, rng: np.random.Generator, steps: int = ANNEAL_STEPS
+) -> np.ndarray:
     """A permutation that loses the fewest bigrams over the settings, by annealing swaps."""
     permutation = rng.permutation(pl.ALPHABET)
 
@@ -331,8 +333,8 @@ def anneal_permutation(misses: list[np.ndarray], shares: np.ndarray, rng: np.ran
 
     current = loss(permutation)
     best = (current, permutation.copy())
-    for step in range(ANNEAL_STEPS):
-        hot = 0.05 * (1 - step / ANNEAL_STEPS) + 1e-4
+    for step in range(steps):
+        hot = 0.05 * (1 - step / steps) + 1e-4
         i, j = rng.choice(pl.ALPHABET, 2, replace=False)
         permutation[[i, j]] = permutation[[j, i]]
         new = loss(permutation)
