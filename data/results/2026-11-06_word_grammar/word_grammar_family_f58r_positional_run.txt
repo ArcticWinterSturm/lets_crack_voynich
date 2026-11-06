@@ -1,0 +1,51 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+text manuscript, page f58r, 96 grammars of the wave's list, 4 null texts, atoms dealt positional
+Prediction and bands (written before the run; the wheel's analyst 6 Nov 2026, from word_grammar_control.py: the true
+grammar +0.6 to +0.9 over its atoms, a grammar sharing one role with the writing program +0.2 to +0.45):
+- dW >= +0.6 over the atoms (full record) and the family's flat best above the family null: a candidate for a whole
+  grammar; the best three in Latin.
+- +0.2 to +0.45 (to below +0.6): one role may fit; a trace, not a finding. Its roles alone are scored; a role that alone
+  gives nearly the same dW is the step of the word that fits.
+- below +0.2: nothing.
+Plant (--text plant): the true grammar is the family's best, above every null text's best, dW >= +0.6.
+Manuscript: as I281, nothing in the band of a whole grammar is the expected answer.
+
+flat dW per grammar (text, then the null texts):
+  q3+opposite+abz1z:sign.r1:sign.r3:after.r4               text +0.040 (words 0.410)  nulls +0.013 +0.003 +0.003 -0.005
+  q1+abz:before.r3:first2.r1:item.r4                       text +0.035 (words 0.188)  nulls +0.003 -0.011 -0.003 -0.040
+  q1+abz:before.r3:item.r3:first1.r1                       text +0.035 (words 0.105)  nulls +0.000 -0.003 +0.005 +0.000
+  q4+opposite+abz1z:first1.r1:first1.r4:item.r4            text +0.032 (words 0.289)  nulls -0.016 -0.027 -0.016 -0.035
+  q3+opposite+abz1z:before.r3:sign.r4:first1.r1            text +0.032 (words 0.139)  nulls -0.003 +0.003 -0.003 +0.003
+  q3+opposite+abz:before.r3:item.r4:sign.r4                text +0.027 (words 0.182)  nulls -0.011 -0.003 -0.029 -0.005
+  q4+opposite+abz1z:sign.r1:first1.r4:after.r4             text +0.024 (words 0.279)  nulls -0.019 -0.027 -0.019 -0.027
+  q1+opposite+abz1z:before.r3:first2.r4:after.r4           text +0.024 (words 0.198)  nulls +0.016 -0.016 -0.003 +0.000
+  q1+opposite+abz:before.r3:first2.r4:after.r4             text +0.021 (words 0.193)  nulls +0.016 -0.011 +0.000 -0.005
+  q4+abz1z:first1.r3:first1.r3:first1.r1                   text +0.021 (words 0.126)  nulls -0.011 -0.027 +0.003 +0.003
+  q2+opposite+abz1z:sign.r1:first1.r3:first1.r1            text +0.021 (words 0.102)  nulls +0.008 +0.000 +0.013 +0.008
+  q2+opposite+abz1z:first1.r1:sign.r4:after.r4             text +0.019 (words 0.378)  nulls +0.003 -0.011 +0.000 -0.005
+
+family of 96: text best +0.040 (q3+opposite+abz1z:sign.r1:sign.r3:after.r4), median +0.000
+null texts' best +0.019 +0.032 +0.024 +0.013; text best - max null +0.008, z +2.6
+verdict: above the family null
+
+babble of the text: 373 words, neighbours the same 2, one unit apart 18
+
+q3+opposite+abz1z:sign.r1:sign.r3:after.r4
+  znak písmena na 2, kvadrant 3 → naproti přes střed → první písmeno: znak pod nití na 1; prostřední: znak pod nití na 3; poslední: od niti do konce položky na 4; jednopísmenné slovo jako poslední
+  V -9322.7  words 0.405  dW 0.062  dV 293
+  babble read (both words): {'same': '1 of 2', 'one unit': '6 of 18'}
+  Latin, paragraph 1: uus - - idusenta - - idera e - tpue is sica intios - - adem ades intucom acituo - - - idta idera - - mpus - - -
+
+q1+abz:before.r3:first2.r1:item.r4
+  znak písmena na 2, kvadrant 1 → první písmeno: od začátku položky po niť na 3; prostřední: první dva znaky položky na 1; poslední: celá položka na 4; jednopísmenné slovo jako první
+  V -10425.8  words 0.188  dW 0.075  dV 564
+  babble read (both words): {'same': '2 of 2', 'one unit': '1 of 18'}
+  Latin, paragraph 1: - - - - - esue - in - - mp - - - - - - - - - - - - - - - - esus - -
+
+q1+abz:before.r3:item.r3:first1.r1
+  znak písmena na 2, kvadrant 1 → první písmeno: od začátku položky po niť na 3; prostřední: celá položka na 3; poslední: první znak položky na 1; jednopísmenné slovo jako první
+  V -  words -  dW -  dV -  dropped degenerate
+  babble read (both words): -
+  Latin, paragraph 1: -
+
+590 s

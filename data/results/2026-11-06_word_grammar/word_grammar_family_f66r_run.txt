@@ -1,0 +1,54 @@
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+text manuscript, page f66r, 96 grammars of the wave's list, 4 null texts
+Prediction and bands (written before the run; the wheel's analyst 6 Nov 2026, from word_grammar_control.py: the true
+grammar +0.6 to +0.9 over its atoms, a grammar sharing one role with the writing program +0.2 to +0.45):
+- dW >= +0.6 over the atoms (full record) and the family's flat best above the family null: a candidate for a whole
+  grammar; the best three in Latin.
+- +0.2 to +0.45 (to below +0.6): one role may fit; a trace, not a finding. Its roles alone are scored; a role that alone
+  gives nearly the same dW is the step of the word that fits.
+- below +0.2: nothing.
+Plant (--text plant): the true grammar is the family's best, above every null text's best, dW >= +0.6.
+Manuscript: as I281, nothing in the band of a whole grammar is the expected answer.
+
+flat dW per grammar (text, then the null texts):
+  q2+opposite+abz1z:first1.r1:sign.r4:after.r4             text +0.296 (words 0.495)  nulls -0.021 -0.004 -0.024 +0.004
+  q4+abz:first1.r1:before.r3:after.r4                      text +0.101 (words 0.199)  nulls -0.049 +0.004 +0.021 +0.004
+  q1+abz:before.r3:first2.r1:item.r4                       text +0.094 (words 0.192)  nulls -0.028 +0.000 +0.000 +0.021
+  q2+opposite+abz:before.r3:sign.r3:after.r4               text +0.094 (words 0.289)  nulls +0.007 -0.007 +0.024 +0.000
+  q4+abz1z:before.r3:first1.r1:after.r4                    text +0.094 (words 0.199)  nulls -0.011 -0.004 +0.017 +0.000
+  q2+opposite+abz:sign.r1:before.r4:after.r4               text +0.094 (words 0.293)  nulls -0.021 -0.004 -0.017 +0.017
+  q4+opposite+abz:first1.r1:sign.r1:sign.r4                text +0.091 (words 0.265)  nulls -0.011 -0.007 -0.031 -0.017
+  q2+opposite+abz1z:first1.r1:first2.r1:after.r4           text +0.080 (words 0.164)  nulls -0.014 -0.004 -0.004 -0.004
+  q4+opposite+abz1z:first1.r1:first1.r4:item.r4            text +0.066 (words 0.220)  nulls -0.004 +0.004 -0.011 -0.011
+  q4+abz1z:before.r3:first2.r1:item.r4                     text +0.063 (words 0.136)  nulls -0.011 +0.004 +0.007 +0.007
+  q4+abz1z:first1.r3:before.r4:sign.r4                     text +0.056 (words 0.209)  nulls -0.011 -0.021 +0.028 +0.011
+  q1+opposite+abz1z:before.r3:first2.r3:item.r4            text +0.052 (words 0.153)  nulls -0.021 -0.011 +0.007 +0.007
+
+family of 96: text best +0.296 (q2+opposite+abz1z:first1.r1:sign.r4:after.r4), median +0.000
+null texts' best +0.035 +0.038 +0.045 +0.038; text best - max null +0.251, z +67.4
+verdict: above the family null
+
+babble of the text: 287 words, neighbours the same 3, one unit apart 10
+
+q2+opposite+abz1z:first1.r1:sign.r4:after.r4
+  znak písmena na 2, kvadrant 2 → naproti přes střed → první písmeno: první znak položky na 1; prostřední: znak pod nití na 4; poslední: od niti do konce položky na 4; jednopísmenné slovo jako poslední
+  V -6931.4  words 0.491  dW 0.310  dV 1246
+  babble read (both words): {'same': '2 of 3', 'one unit': '3 of 10'}
+  Latin, paragraph 1: - ibiide - - - umde - - - - uilie taliim ilon ilide taliide talon ilide - - - - - - - - - - ume tabide -
+  role alone A q2+opposite+thread1+first1                 words -  dW -  dV -  dropped reads_too_little
+  role alone B q2+opposite+thread4+sign                   words 0.460  dW -0.038  dV 314
+  role alone Z q2+opposite+thread4+after                  words 0.112  dW -0.042  dV 357
+
+q4+abz:first1.r1:before.r3:after.r4
+  znak písmena na 2, kvadrant 4 → první písmeno: první znak položky na 1; prostřední: od začátku položky po niť na 3; poslední: od niti do konce položky na 4; jednopísmenné slovo jako první
+  V -8039.1  words 0.195  dW 0.112  dV 745
+  babble read (both words): {'same': '2 of 3', 'one unit': '2 of 10'}
+  Latin, paragraph 1: - - - - - - - - - dic - - - oru - - oru - - - - - - - - - - mu - -
+
+q1+abz:before.r3:first2.r1:item.r4
+  znak písmena na 2, kvadrant 1 → první písmeno: od začátku položky po niť na 3; prostřední: první dva znaky položky na 1; poslední: celá položka na 4; jednopísmenné slovo jako první
+  V -7963.3  words 0.192  dW 0.104  dV 720
+  babble read (both words): {'same': '1 of 3', 'one unit': '2 of 10'}
+  Latin, paragraph 1: - - - - - - - - - - - - - - - - - - - - - - - - - ol - - - -
+
+802 s

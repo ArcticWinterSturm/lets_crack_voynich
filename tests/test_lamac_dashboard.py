@@ -349,6 +349,7 @@ FAMILY_SAMPLES = {
     "wheel_vm_power": ["wheel_vm_power_A_01_0of4", "wheel_vm_power_C_20_7of8"],
     "f58r_blind": ["f58r_blind_w1_0000", "f58r_blind_w1_0211"],
     "short_programs": ["short_programs_w1_0000", "short_programs_w1_0004", "short_programs_w1any_0001"],
+    "short_programs_w5abz": ["short_programs_w5abz_f58r_0000", "short_programs_w5abz_f66r_0017"],
     "short_programs_w4rotpara": ["short_programs_w4rotpara_1-2-34_0000", "short_programs_w4rotpara_12-3-4_0011", "short_programs_w4rotpara_1-23-4q_0002"],
     "short_programs_w4rotsum": ["short_programs_w4rotsum_12-3-4_0001"],
     "short_programs_w4rotany": ["short_programs_w4rotany_1-23-4_0002"],

@@ -1,0 +1,37 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+text plant, page f58r, 96 grammars of the wave's list, 4 null texts
+
+flat dW per grammar (text, then the null texts):
+  q1+abz:first1.r3:sign.r1:item.r4                         text +0.823 (words 0.957)  nulls -0.005 +0.013 -0.027 -0.021
+  q2+opposite+abz1z:first1.r1:sign.r4:after.r4             text +0.501 (words 0.676)  nulls -0.013 +0.037 +0.013 -0.024
+  q1+abz:first1.r3:after.r1:item.r4                        text +0.491 (words 0.587)  nulls -0.005 +0.013 -0.027 -0.005
+  q2+opposite+abz:sign.r1:before.r4:after.r4               text +0.483 (words 0.670)  nulls -0.046 +0.000 +0.024 -0.016
+  q4+opposite+abz1z:first1.r1:first1.r4:item.r4            text +0.413 (words 0.542)  nulls -0.008 +0.035 -0.005 +0.011
+  q1+opposite+abz:before.r3:first2.r4:after.r4             text +0.359 (words 0.453)  nulls -0.011 +0.016 -0.027 -0.005
+  q4+abz:first1.r1:before.r3:after.r4                      text +0.354 (words 0.453)  nulls -0.019 +0.037 -0.011 -0.035
+  q3+abz:before.r3:first2.r4:item.r4                       text +0.351 (words 0.448)  nulls +0.003 +0.005 -0.021 -0.021
+  q4+opposite+abz:before.r3:after.r4:after.r4              text +0.346 (words 0.442)  nulls +0.003 +0.003 -0.029 -0.019
+  q2+opposite+abz:before.r3:sign.r3:after.r4               text +0.324 (words 0.474)  nulls -0.016 +0.024 -0.024 -0.029
+  q4+abz1z:first1.r3:before.r4:sign.r4                     text +0.322 (words 0.491)  nulls -0.005 +0.019 -0.011 +0.005
+  q4+opposite+abz1z:sign.r1:first1.r4:after.r4             text +0.322 (words 0.515)  nulls -0.019 -0.011 +0.005 +0.005
+
+family of 96: text best +0.823 (q1+abz:first1.r3:sign.r1:item.r4), median +0.114
+null texts' best +0.021 +0.062 +0.037 +0.027; text best - max null +0.761, z +50.8
+verdict: above the family null
+
+q1+abz:first1.r3:sign.r1:item.r4
+  znak písmena na 2, kvadrant 1 → první písmeno: první znak položky na 3; prostřední: znak pod nití na 1; poslední: celá položka na 4; jednopísmenné slovo jako první
+  V -4029.1  words 0.960  dW 0.845  dV 7043
+  Latin, paragraph 1: ta ta co tq useca to ruei en a nt is ti nqusi ni ta tit asd icunt - inet iseu io ruei tund icua n tuid int i bili
+
+q2+opposite+abz1z:first1.r1:sign.r4:after.r4
+  znak písmena na 2, kvadrant 2 → naproti přes střed → první písmeno: první znak položky na 1; prostřední: znak pod nití na 4; poslední: od niti do konce položky na 4; jednopísmenné slovo jako poslední
+  V -6714.9  words 0.662  dW 0.488  dV 4091
+  Latin, paragraph 1: at at qu at aecst au isce - - nt at ae nesee ne ct aet - assit cart atct aec au isce - asst - - cit - -
+
+q1+abz:first1.r3:after.r1:item.r4
+  znak písmena na 2, kvadrant 1 → první písmeno: první znak položky na 3; prostřední: od niti do konce položky na 1; poslední: celá položka na 4; jednopísmenné slovo jako první
+  V -6566.2  words 0.587  dW 0.499  dV 4644
+  Latin, paragraph 1: st ue ra de - ia - in e re st ui - ri st uet etd - - - - ia - - - n - int i beri
+
+881 s
