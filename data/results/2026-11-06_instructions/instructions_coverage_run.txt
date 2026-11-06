@@ -1,0 +1,562 @@
+{"group": "cut", "op": "none", "programs": 151189, "books": 18333, "f58r": {"median": 0.0536, "p99": 0.2976, "max": 0.5121, "letter_rule_max": 0.5121, "gain_median": 0.0, "gain_max": 0.0}, "f66r": {"median": 0.0418, "p99": 0.2404, "max": 0.5505, "letter_rule_max": 0.5505, "gain_median": 0.0, "gain_max": 0.0}}
+{"group": "cut", "op": "sign_ring1", "programs": 160573, "books": 21547, "f58r": {"median": 0.059, "p99": 0.429, "max": 0.5201, "letter_rule_max": 0.5201, "gain_median": 0.0, "gain_max": 0.3003}, "f66r": {"median": 0.0418, "p99": 0.3728, "max": 0.5645, "letter_rule_max": 0.5645, "gain_median": 0.0, "gain_max": 0.3589}}
+{"group": "cut", "op": "sign_ring3", "programs": 164623, "books": 22346, "f58r": {"median": 0.059, "p99": 0.3646, "max": 0.6702, "letter_rule_max": 0.6702, "gain_median": 0.0, "gain_max": 0.5308}, "f66r": {"median": 0.0453, "p99": 0.3659, "max": 0.5714, "letter_rule_max": 0.5714, "gain_median": 0.0, "gain_max": 0.4738}}
+{"group": "cut", "op": "sign_ring4", "programs": 164399, "books": 21796, "f58r": {"median": 0.0617, "p99": 0.3056, "max": 0.5121, "letter_rule_max": 0.5121, "gain_median": 0.0, "gain_max": 0.2841}, "f66r": {"median": 0.0453, "p99": 0.2857, "max": 0.5505, "letter_rule_max": 0.5505, "gain_median": 0.0, "gain_max": 0.2544}}
+{"group": "cut", "op": "sign_ring", "programs": 164625, "books": 22440, "f58r": {"median": 0.0724, "p99": 0.444, "max": 0.7373, "letter_rule_max": 0.7373, "gain_median": 0.0134, "gain_max": 0.6649}, "f66r": {"median": 0.0557, "p99": 0.446, "max": 0.6864, "letter_rule_max": 0.676, "gain_median": 0.0105, "gain_max": 0.6376}}
+{"group": "cut", "op": "sign_switch1", "programs": 166931, "books": 18328, "f58r": {"median": 0.0751, "p99": 0.378, "max": 0.5255, "letter_rule_max": 0.5255, "gain_median": 0.0107, "gain_max": 0.2869}, "f66r": {"median": 0.0557, "p99": 0.3519, "max": 0.5679, "letter_rule_max": 0.5679, "gain_median": 0.0035, "gain_max": 0.3554}}
+{"group": "cut", "op": "sign_switch3", "programs": 169605, "books": 18328, "f58r": {"median": 0.0751, "p99": 0.3727, "max": 0.5255, "letter_rule_max": 0.5255, "gain_median": 0.0107, "gain_max": 0.378}, "f66r": {"median": 0.0627, "p99": 0.3449, "max": 0.5854, "letter_rule_max": 0.5854, "gain_median": 0.0105, "gain_max": 0.4808}}
+{"group": "cut", "op": "sign_switch4", "programs": 165347, "books": 18328, "f58r": {"median": 0.0992, "p99": 0.3432, "max": 0.5174, "letter_rule_max": 0.5174, "gain_median": 0.0027, "gain_max": 0.303}, "f66r": {"median": 0.0732, "p99": 0.3101, "max": 0.5819, "letter_rule_max": 0.5819, "gain_median": 0.0034, "gain_max": 0.3136}}
+{"group": "cut", "op": "sign_bench", "programs": 151109, "books": 18343, "f58r": {"median": 0.0536, "p99": 0.2976, "max": 0.5121, "letter_rule_max": 0.5121, "gain_median": 0.0, "gain_max": 0.0107}, "f66r": {"median": 0.0418, "p99": 0.2404, "max": 0.554, "letter_rule_max": 0.554, "gain_median": 0.0, "gain_max": 0.0174}}
+{"group": "cut", "op": "sign_bench_any", "programs": 164627, "books": 18454, "f58r": {"median": 0.0563, "p99": 0.2976, "max": 0.5121, "letter_rule_max": 0.5121, "gain_median": 0.0, "gain_max": 0.0161}, "f66r": {"median": 0.0418, "p99": 0.2439, "max": 0.5575, "letter_rule_max": 0.5575, "gain_median": 0.0, "gain_max": 0.0348}}
+{"group": "cut", "op": "bench_row", "programs": 168179, "books": 18635, "f58r": {"median": 0.0563, "p99": 0.2976, "max": 0.5121, "letter_rule_max": 0.5121, "gain_median": 0.0, "gain_max": 0.0161}, "f66r": {"median": 0.0418, "p99": 0.2474, "max": 0.5575, "letter_rule_max": 0.5575, "gain_median": 0.0, "gain_max": 0.0348}}
+{"group": "cut", "op": "bench_ring1", "programs": 168995, "books": 18334, "f58r": {"median": 0.0777, "p99": 0.3673, "max": 0.5282, "letter_rule_max": 0.5282, "gain_median": 0.0107, "gain_max": 0.2895}, "f66r": {"median": 0.0557, "p99": 0.3449, "max": 0.5784, "letter_rule_max": 0.5784, "gain_median": 0.0069, "gain_max": 0.3659}}
+{"group": "cut", "op": "bench_ring3", "programs": 169605, "books": 18334, "f58r": {"median": 0.0777, "p99": 0.3646, "max": 0.5282, "letter_rule_max": 0.5282, "gain_median": 0.0107, "gain_max": 0.3807}, "f66r": {"median": 0.0627, "p99": 0.3345, "max": 0.5923, "letter_rule_max": 0.5923, "gain_median": 0.0105, "gain_max": 0.4878}}
+{"group": "cut", "op": "bench_ring4", "programs": 169605, "books": 18334, "f58r": {"median": 0.0992, "p99": 0.3298, "max": 0.5174, "letter_rule_max": 0.5174, "gain_median": 0.0054, "gain_max": 0.3003}, "f66r": {"median": 0.0732, "p99": 0.2997, "max": 0.5923, "letter_rule_max": 0.5923, "gain_median": 0.0035, "gain_max": 0.3275}}
+{"group": "cut", "op": "loose_rings", "programs": 169605, "books": 25046, "f58r": {"median": 0.1823, "p99": 0.8499, "max": 0.9571, "letter_rule_max": 0.9571, "gain_median": 0.126, "gain_max": 0.8981}, "f66r": {"median": 0.1638, "p99": 0.8432, "max": 0.9686, "letter_rule_max": 0.9686, "gain_median": 0.122, "gain_max": 0.9059}}
+{"group": "cut", "op": "ceiling", "programs": 169605, "books": 25046, "f58r": {"median": 0.185, "p99": 0.8525, "max": 0.9571, "letter_rule_max": 0.9571, "gain_median": 0.1287, "gain_max": 0.8981}, "f66r": {"median": 0.1707, "p99": 0.8502, "max": 0.9686, "letter_rule_max": 0.9686, "gain_median": 0.1289, "gain_max": 0.9059}}
+{"group": "item", "op": "none", "programs": 4784, "books": 678, "f58r": {"median": 0.059, "p99": 0.1903, "max": 0.1903, "letter_rule_max": 0.1903, "gain_median": 0.0, "gain_max": 0.0}, "f66r": {"median": 0.0488, "p99": 0.1951, "max": 0.1986, "letter_rule_max": 0.1986, "gain_median": 0.0, "gain_max": 0.0}}
+{"group": "item", "op": "sign_ring1", "programs": 4784, "books": 686, "f58r": {"median": 0.067, "p99": 0.334, "max": 0.429, "letter_rule_max": 0.429, "gain_median": 0.0027, "gain_max": 0.3003}, "f66r": {"median": 0.0523, "p99": 0.3104, "max": 0.3798, "letter_rule_max": 0.3798, "gain_median": 0.0035, "gain_max": 0.1881}}
+{"group": "item", "op": "sign_ring3", "programs": 4784, "books": 686, "f58r": {"median": 0.0643, "p99": 0.2038, "max": 0.2359, "letter_rule_max": 0.2359, "gain_median": 0.0, "gain_max": 0.0885}, "f66r": {"median": 0.0592, "p99": 0.3519, "max": 0.3519, "letter_rule_max": 0.3519, "gain_median": 0.0069, "gain_max": 0.1881}}
+{"group": "item", "op": "sign_ring4", "programs": 4784, "books": 686, "f58r": {"median": 0.0697, "p99": 0.1903, "max": 0.193, "letter_rule_max": 0.1903, "gain_median": 0.0, "gain_max": 0.1421}, "f66r": {"median": 0.0557, "p99": 0.1951, "max": 0.2334, "letter_rule_max": 0.1986, "gain_median": 0.0035, "gain_max": 0.1254}}
+{"group": "item", "op": "sign_ring", "programs": 4784, "books": 686, "f58r": {"median": 0.0804, "p99": 0.3452, "max": 0.4424, "letter_rule_max": 0.4424, "gain_median": 0.0161, "gain_max": 0.3137}, "f66r": {"median": 0.0697, "p99": 0.3912, "max": 0.4251, "letter_rule_max": 0.4251, "gain_median": 0.0174, "gain_max": 0.2926}}
+{"group": "item", "op": "sign_switch1", "programs": 4784, "books": 673, "f58r": {"median": 0.0858, "p99": 0.2194, "max": 0.2386, "letter_rule_max": 0.2386, "gain_median": 0.0188, "gain_max": 0.0965}, "f66r": {"median": 0.0697, "p99": 0.2125, "max": 0.223, "letter_rule_max": 0.223, "gain_median": 0.0105, "gain_max": 0.0871}}
+{"group": "item", "op": "sign_switch3", "programs": 4784, "books": 673, "f58r": {"median": 0.0804, "p99": 0.2033, "max": 0.252, "letter_rule_max": 0.252, "gain_median": 0.0214, "gain_max": 0.0751}, "f66r": {"median": 0.0732, "p99": 0.2439, "max": 0.2578, "letter_rule_max": 0.2578, "gain_median": 0.0244, "gain_max": 0.1185}}
+{"group": "item", "op": "sign_switch4", "programs": 4784, "books": 673, "f58r": {"median": 0.1206, "p99": 0.1992, "max": 0.2386, "letter_rule_max": 0.2386, "gain_median": 0.0536, "gain_max": 0.1582}, "f66r": {"median": 0.101, "p99": 0.224, "max": 0.2544, "letter_rule_max": 0.2544, "gain_median": 0.0418, "gain_max": 0.1987}}
+{"group": "item", "op": "sign_bench", "programs": 4780, "books": 672, "f58r": {"median": 0.059, "p99": 0.1903, "max": 0.193, "letter_rule_max": 0.193, "gain_median": 0.0, "gain_max": 0.0054}, "f66r": {"median": 0.0488, "p99": 0.1986, "max": 0.2021, "letter_rule_max": 0.2021, "gain_median": 0.0, "gain_max": 0.007}}
+{"group": "item", "op": "sign_bench_any", "programs": 4784, "books": 678, "f58r": {"median": 0.0617, "p99": 0.193, "max": 0.193, "letter_rule_max": 0.193, "gain_median": 0.0, "gain_max": 0.0081}, "f66r": {"median": 0.0488, "p99": 0.2021, "max": 0.2056, "letter_rule_max": 0.2056, "gain_median": 0.0034, "gain_max": 0.0105}}
+{"group": "item", "op": "bench_row", "programs": 4784, "books": 714, "f58r": {"median": 0.059, "p99": 0.1926, "max": 0.193, "letter_rule_max": 0.193, "gain_median": 0.0, "gain_max": 0.0081}, "f66r": {"median": 0.0523, "p99": 0.2021, "max": 0.2021, "letter_rule_max": 0.2021, "gain_median": 0.0, "gain_max": 0.0139}}
+{"group": "item", "op": "bench_ring1", "programs": 4784, "books": 678, "f58r": {"median": 0.0831, "p99": 0.1996, "max": 0.2198, "letter_rule_max": 0.2198, "gain_median": 0.0188, "gain_max": 0.0751}, "f66r": {"median": 0.0697, "p99": 0.2125, "max": 0.2265, "letter_rule_max": 0.2265, "gain_median": 0.0105, "gain_max": 0.0906}}
+{"group": "item", "op": "bench_ring3", "programs": 4784, "books": 678, "f58r": {"median": 0.0777, "p99": 0.199, "max": 0.2306, "letter_rule_max": 0.2306, "gain_median": 0.0188, "gain_max": 0.0751}, "f66r": {"median": 0.0732, "p99": 0.2203, "max": 0.2369, "letter_rule_max": 0.2369, "gain_median": 0.0209, "gain_max": 0.0906}}
+{"group": "item", "op": "bench_ring4", "programs": 4784, "books": 678, "f58r": {"median": 0.1206, "p99": 0.193, "max": 0.193, "letter_rule_max": 0.193, "gain_median": 0.0536, "gain_max": 0.1475}, "f66r": {"median": 0.0976, "p99": 0.2029, "max": 0.2091, "letter_rule_max": 0.2091, "gain_median": 0.0418, "gain_max": 0.1499}}
+{"group": "item", "op": "loose_rings", "programs": 4784, "books": 723, "f58r": {"median": 0.2011, "p99": 0.555, "max": 0.5925, "letter_rule_max": 0.5925, "gain_median": 0.1501, "gain_max": 0.5041}, "f66r": {"median": 0.2091, "p99": 0.5436, "max": 0.5645, "letter_rule_max": 0.5645, "gain_median": 0.1603, "gain_max": 0.4913}}
+{"group": "item", "op": "ceiling", "programs": 4784, "books": 723, "f58r": {"median": 0.2064, "p99": 0.5576, "max": 0.5952, "letter_rule_max": 0.5952, "gain_median": 0.1528, "gain_max": 0.5067}, "f66r": {"median": 0.2125, "p99": 0.5505, "max": 0.5714, "letter_rule_max": 0.5714, "gain_median": 0.1672, "gain_max": 0.5017}}
+{"group": "sign", "op": "none", "programs": 2956, "books": 449, "f58r": {"median": 0.1877, "p99": 0.5177, "max": 0.6488, "letter_rule_max": 0.6488, "gain_median": 0.0, "gain_max": 0.0}, "f66r": {"median": 0.1498, "p99": 0.5473, "max": 0.6516, "letter_rule_max": 0.6516, "gain_median": 0.0, "gain_max": 0.0}}
+{"group": "sign", "op": "sign_ring1", "programs": 2956, "books": 457, "f58r": {"median": 0.2118, "p99": 0.5168, "max": 0.6488, "letter_rule_max": 0.6488, "gain_median": 0.0, "gain_max": 0.26}, "f66r": {"median": 0.1847, "p99": 0.5392, "max": 0.6516, "letter_rule_max": 0.6516, "gain_median": 0.0, "gain_max": 0.2648}}
+{"group": "sign", "op": "sign_ring3", "programs": 2956, "books": 457, "f58r": {"median": 0.2172, "p99": 0.5263, "max": 0.6488, "letter_rule_max": 0.6488, "gain_median": 0.0, "gain_max": 0.5013}, "f66r": {"median": 0.1847, "p99": 0.5958, "max": 0.6516, "letter_rule_max": 0.6516, "gain_median": 0.0, "gain_max": 0.554}}
+{"group": "sign", "op": "sign_ring4", "programs": 2956, "books": 457, "f58r": {"median": 0.1984, "p99": 0.5263, "max": 0.6488, "letter_rule_max": 0.6488, "gain_median": 0.0, "gain_max": 0.2601}, "f66r": {"median": 0.1603, "p99": 0.5392, "max": 0.6516, "letter_rule_max": 0.6516, "gain_median": 0.0, "gain_max": 0.223}}
+{"group": "sign", "op": "sign_ring", "programs": 2956, "books": 457, "f58r": {"median": 0.2842, "p99": 0.7167, "max": 0.815, "letter_rule_max": 0.815, "gain_median": 0.0187, "gain_max": 0.7426}, "f66r": {"median": 0.2544, "p99": 0.6984, "max": 0.7352, "letter_rule_max": 0.7352, "gain_median": 0.0175, "gain_max": 0.6411}}
+{"group": "sign", "op": "sign_switch1", "programs": 2956, "books": 444, "f58r": {"median": 0.2949, "p99": 0.5297, "max": 0.6515, "letter_rule_max": 0.6515, "gain_median": 0.0509, "gain_max": 0.4558}, "f66r": {"median": 0.2718, "p99": 0.6107, "max": 0.6516, "letter_rule_max": 0.6516, "gain_median": 0.0488, "gain_max": 0.5575}}
+{"group": "sign", "op": "sign_switch3", "programs": 2956, "books": 444, "f58r": {"median": 0.2949, "p99": 0.6488, "max": 0.6515, "letter_rule_max": 0.6515, "gain_median": 0.059, "gain_max": 0.5791}, "f66r": {"median": 0.2701, "p99": 0.6516, "max": 0.6585, "letter_rule_max": 0.6585, "gain_median": 0.0557, "gain_max": 0.561}}
+{"group": "sign", "op": "sign_switch4", "programs": 2956, "books": 444, "f58r": {"median": 0.252, "p99": 0.5323, "max": 0.6515, "letter_rule_max": 0.6515, "gain_median": 0.0322, "gain_max": 0.4263}, "f66r": {"median": 0.2248, "p99": 0.5698, "max": 0.6551, "letter_rule_max": 0.6551, "gain_median": 0.0314, "gain_max": 0.4599}}
+{"group": "sign", "op": "sign_bench", "programs": 2952, "books": 443, "f58r": {"median": 0.1903, "p99": 0.5183, "max": 0.6488, "letter_rule_max": 0.6488, "gain_median": 0.0, "gain_max": 0.0107}, "f66r": {"median": 0.1498, "p99": 0.5595, "max": 0.6516, "letter_rule_max": 0.6516, "gain_median": 0.0, "gain_max": 0.0105}}
+{"group": "sign", "op": "sign_bench_any", "programs": 2956, "books": 449, "f58r": {"median": 0.1877, "p99": 0.5177, "max": 0.6488, "letter_rule_max": 0.6488, "gain_median": 0.0, "gain_max": 0.0161}, "f66r": {"median": 0.1498, "p99": 0.563, "max": 0.6516, "letter_rule_max": 0.6516, "gain_median": 0.0, "gain_max": 0.0348}}
+{"group": "sign", "op": "bench_row", "programs": 2956, "books": 485, "f58r": {"median": 0.1662, "p99": 0.516, "max": 0.6515, "letter_rule_max": 0.6515, "gain_median": 0.0026, "gain_max": 0.0161}, "f66r": {"median": 0.1289, "p99": 0.5243, "max": 0.6551, "letter_rule_max": 0.6551, "gain_median": 0.0035, "gain_max": 0.0314}}
+{"group": "sign", "op": "bench_ring1", "programs": 2956, "books": 449, "f58r": {"median": 0.2895, "p99": 0.5335, "max": 0.6542, "letter_rule_max": 0.6542, "gain_median": 0.0482, "gain_max": 0.4558}, "f66r": {"median": 0.2683, "p99": 0.6117, "max": 0.6551, "letter_rule_max": 0.6551, "gain_median": 0.0487, "gain_max": 0.5575}}
+{"group": "sign", "op": "bench_ring3", "programs": 2956, "books": 449, "f58r": {"median": 0.2869, "p99": 0.6488, "max": 0.6542, "letter_rule_max": 0.6542, "gain_median": 0.051, "gain_max": 0.5818}, "f66r": {"median": 0.2648, "p99": 0.6551, "max": 0.6551, "letter_rule_max": 0.6551, "gain_median": 0.0557, "gain_max": 0.5645}}
+{"group": "sign", "op": "bench_ring4", "programs": 2956, "books": 449, "f58r": {"median": 0.2493, "p99": 0.5308, "max": 0.6542, "letter_rule_max": 0.6542, "gain_median": 0.0348, "gain_max": 0.429}, "f66r": {"median": 0.223, "p99": 0.5647, "max": 0.6551, "letter_rule_max": 0.6551, "gain_median": 0.0314, "gain_max": 0.4634}}
+{"group": "sign", "op": "loose_rings", "programs": 2956, "books": 494, "f58r": {"median": 0.8579, "p99": 1.0, "max": 1.0, "letter_rule_max": 1.0, "gain_median": 0.5885, "gain_max": 0.941}, "f66r": {"median": 0.7979, "p99": 1.0, "max": 1.0, "letter_rule_max": 1.0, "gain_median": 0.5645, "gain_max": 0.9233}}
+{"group": "sign", "op": "ceiling", "programs": 2956, "books": 494, "f58r": {"median": 0.8606, "p99": 1.0, "max": 1.0, "letter_rule_max": 1.0, "gain_median": 0.5898, "gain_max": 0.941}, "f66r": {"median": 0.8084, "p99": 1.0, "max": 1.0, "letter_rule_max": 1.0, "gain_median": 0.5714, "gain_max": 0.9233}}
+
+  {"group": "cut", "op": "none", "page": "f58r", "program": "q1+next2+above+thread3+unit", "words_written": 0.5121, "letter_rule": 0.5121, "bare": 0.5121}
+  {"group": "cut", "op": "none", "page": "f58r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5121, "letter_rule": 0.5121, "bare": 0.5121}
+  {"group": "cut", "op": "none", "page": "f58r", "program": "q1+next2+below+opposite+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.4906}
+  {"group": "cut", "op": "none", "page": "f58r", "program": "q2+below+opposite+bench2+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.4906}
+  {"group": "cut", "op": "none", "page": "f58r", "program": "q1+find4+opposite+thread1+unit", "words_written": 0.4692, "letter_rule": 0.4692, "bare": 0.4692}
+  {"group": "cut", "op": "none", "page": "f66r", "program": "q1+above+below+below+unit", "words_written": 0.5505, "letter_rule": 0.5505, "bare": 0.5505}
+  {"group": "cut", "op": "none", "page": "f66r", "program": "q1+above+thread3+bench2+unit", "words_written": 0.5505, "letter_rule": 0.5505, "bare": 0.5505}
+  {"group": "cut", "op": "none", "page": "f66r", "program": "q4+opposite+find4+thread1+unit", "words_written": 0.5331, "letter_rule": 0.5331, "bare": 0.5331}
+  {"group": "cut", "op": "none", "page": "f66r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5226, "letter_rule": 0.5226, "bare": 0.5226}
+  {"group": "cut", "op": "none", "page": "f66r", "program": "q1+next2+above+thread3+unit", "words_written": 0.5087, "letter_rule": 0.5087, "bare": 0.5087}
+  {"group": "cut", "op": "sign_ring1", "page": "f58r", "program": "q1+next2+opposite+find4+unit", "words_written": 0.5201, "letter_rule": 0.5201, "bare": 0.3056}
+  {"group": "cut", "op": "sign_ring1", "page": "f58r", "program": "q1+next2+above+thread3+unit", "words_written": 0.5121, "letter_rule": 0.5121, "bare": 0.5121}
+  {"group": "cut", "op": "sign_ring1", "page": "f58r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5121, "letter_rule": 0.5121, "bare": 0.5121}
+  {"group": "cut", "op": "sign_ring1", "page": "f58r", "program": "q1+above+below+find3+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.2976}
+  {"group": "cut", "op": "sign_ring1", "page": "f58r", "program": "q1+next2+below+opposite+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.4906}
+  {"group": "cut", "op": "sign_ring1", "page": "f66r", "program": "q1+next2+opposite2+find4+unit", "words_written": 0.5645, "letter_rule": 0.5645, "bare": 0.2125}
+  {"group": "cut", "op": "sign_ring1", "page": "f66r", "program": "q2+find4+opposite+find4+unit", "words_written": 0.5645, "letter_rule": 0.5645, "bare": 0.2125}
+  {"group": "cut", "op": "sign_ring1", "page": "f66r", "program": "q4+opposite+prev2+find4+unit", "words_written": 0.5645, "letter_rule": 0.5645, "bare": 0.2056}
+  {"group": "cut", "op": "sign_ring1", "page": "f66r", "program": "q1+opposite+prev2+find4+unit", "words_written": 0.5645, "letter_rule": 0.5645, "bare": 0.2125}
+  {"group": "cut", "op": "sign_ring1", "page": "f66r", "program": "q3+opposite+prev2+find4+unit", "words_written": 0.5645, "letter_rule": 0.5645, "bare": 0.2125}
+  {"group": "cut", "op": "sign_ring3", "page": "f58r", "program": "q1+find4+opposite+find4+first1", "words_written": 0.6702, "letter_rule": 0.6702, "bare": 0.1394}
+  {"group": "cut", "op": "sign_ring3", "page": "f58r", "program": "q1+next2+next2+find4+first1", "words_written": 0.6702, "letter_rule": 0.6702, "bare": 0.2279}
+  {"group": "cut", "op": "sign_ring3", "page": "f58r", "program": "q1+opposite+find4+first1", "words_written": 0.6702, "letter_rule": 0.6702, "bare": 0.2279}
+  {"group": "cut", "op": "sign_ring3", "page": "f58r", "program": "q2+opposite+prev2+find4+first1", "words_written": 0.6702, "letter_rule": 0.6702, "bare": 0.2869}
+  {"group": "cut", "op": "sign_ring3", "page": "f58r", "program": "q4+opposite+next2+find4+first1", "words_written": 0.6702, "letter_rule": 0.6702, "bare": 0.2413}
+  {"group": "cut", "op": "sign_ring3", "page": "f66r", "program": "q3+find4+thread2+prev2+unit", "words_written": 0.5714, "letter_rule": 0.5714, "bare": 0.0976}
+  {"group": "cut", "op": "sign_ring3", "page": "f66r", "program": "q1+above+below+below+unit", "words_written": 0.5505, "letter_rule": 0.5505, "bare": 0.5505}
+  {"group": "cut", "op": "sign_ring3", "page": "f66r", "program": "q1+above+thread3+bench2+unit", "words_written": 0.5505, "letter_rule": 0.5505, "bare": 0.5505}
+  {"group": "cut", "op": "sign_ring3", "page": "f66r", "program": "q4+opposite+find4+thread1+unit", "words_written": 0.5331, "letter_rule": 0.5331, "bare": 0.5331}
+  {"group": "cut", "op": "sign_ring3", "page": "f66r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5226, "letter_rule": 0.5226, "bare": 0.5226}
+  {"group": "cut", "op": "sign_ring4", "page": "f58r", "program": "q1+next2+above+thread3+unit", "words_written": 0.5121, "letter_rule": 0.5121, "bare": 0.5121}
+  {"group": "cut", "op": "sign_ring4", "page": "f58r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5121, "letter_rule": 0.5121, "bare": 0.5121}
+  {"group": "cut", "op": "sign_ring4", "page": "f58r", "program": "q1+next2+below+opposite+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.4906}
+  {"group": "cut", "op": "sign_ring4", "page": "f58r", "program": "q2+below+opposite+bench2+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.4906}
+  {"group": "cut", "op": "sign_ring4", "page": "f58r", "program": "q1+find4+opposite+thread1+unit", "words_written": 0.4692, "letter_rule": 0.4692, "bare": 0.4692}
+  {"group": "cut", "op": "sign_ring4", "page": "f66r", "program": "q1+above+below+below+unit", "words_written": 0.5505, "letter_rule": 0.5505, "bare": 0.5505}
+  {"group": "cut", "op": "sign_ring4", "page": "f66r", "program": "q1+above+thread3+bench2+unit", "words_written": 0.5505, "letter_rule": 0.5505, "bare": 0.5505}
+  {"group": "cut", "op": "sign_ring4", "page": "f66r", "program": "q4+opposite+find4+thread1+unit", "words_written": 0.5331, "letter_rule": 0.5331, "bare": 0.5331}
+  {"group": "cut", "op": "sign_ring4", "page": "f66r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5226, "letter_rule": 0.5226, "bare": 0.5226}
+  {"group": "cut", "op": "sign_ring4", "page": "f66r", "program": "q1+next2+above+thread3+unit", "words_written": 0.5087, "letter_rule": 0.5087, "bare": 0.5087}
+  {"group": "cut", "op": "sign_ring", "page": "f58r", "program": "q2+find4+thread2+opposite2+first1", "words_written": 0.7373, "letter_rule": 0.7373, "bare": 0.0724}
+  {"group": "cut", "op": "sign_ring", "page": "f58r", "program": "q2+opposite+find4+thread2+first1", "words_written": 0.7212, "letter_rule": 0.3807, "bare": 0.0643}
+  {"group": "cut", "op": "sign_ring", "page": "f58r", "program": "q1+opposite+prev2+find4+first1", "words_written": 0.6917, "letter_rule": 0.6917, "bare": 0.2976}
+  {"group": "cut", "op": "sign_ring", "page": "f58r", "program": "q4+find4+find3+above+first1", "words_written": 0.6836, "letter_rule": 0.0643, "bare": 0.0617}
+  {"group": "cut", "op": "sign_ring", "page": "f58r", "program": "q1+find4+thread2+opposite2+unit", "words_written": 0.6756, "letter_rule": 0.6756, "bare": 0.0509}
+  {"group": "cut", "op": "sign_ring", "page": "f66r", "program": "q2+opposite+find4+thread2+first1", "words_written": 0.6864, "letter_rule": 0.3868, "bare": 0.0488}
+  {"group": "cut", "op": "sign_ring", "page": "f66r", "program": "q2+opposite+find4+thread2+unit", "words_written": 0.6829, "letter_rule": 0.4669, "bare": 0.0488}
+  {"group": "cut", "op": "sign_ring", "page": "f66r", "program": "q2+find4+thread2+opposite2+first1", "words_written": 0.676, "letter_rule": 0.676, "bare": 0.1463}
+  {"group": "cut", "op": "sign_ring", "page": "f66r", "program": "q1+find4+thread2+opposite2+unit", "words_written": 0.6725, "letter_rule": 0.6725, "bare": 0.108}
+  {"group": "cut", "op": "sign_ring", "page": "f66r", "program": "q2+find4+thread2+next2+unit", "words_written": 0.6481, "letter_rule": 0.6481, "bare": 0.1463}
+  {"group": "cut", "op": "sign_switch1", "page": "f58r", "program": "q1+next2+above+thread3+unit", "words_written": 0.5255, "letter_rule": 0.5255, "bare": 0.5121}
+  {"group": "cut", "op": "sign_switch1", "page": "f58r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5255, "letter_rule": 0.5255, "bare": 0.5121}
+  {"group": "cut", "op": "sign_switch1", "page": "f58r", "program": "q1+next2+below+opposite+unit", "words_written": 0.5255, "letter_rule": 0.5255, "bare": 0.4906}
+  {"group": "cut", "op": "sign_switch1", "page": "f58r", "program": "q2+below+opposite+bench2+unit", "words_written": 0.5255, "letter_rule": 0.5255, "bare": 0.4906}
+  {"group": "cut", "op": "sign_switch1", "page": "f58r", "program": "q1+find4+opposite+find4+unit", "words_written": 0.5174, "letter_rule": 0.5174, "bare": 0.3056}
+  {"group": "cut", "op": "sign_switch1", "page": "f66r", "program": "q1+opposite+prev2+find4+unit", "words_written": 0.5679, "letter_rule": 0.5679, "bare": 0.2125}
+  {"group": "cut", "op": "sign_switch1", "page": "f66r", "program": "q3+opposite+prev2+find4+unit", "words_written": 0.5679, "letter_rule": 0.5679, "bare": 0.2125}
+  {"group": "cut", "op": "sign_switch1", "page": "f66r", "program": "q1+above+below+below+unit", "words_written": 0.5575, "letter_rule": 0.5575, "bare": 0.5505}
+  {"group": "cut", "op": "sign_switch1", "page": "f66r", "program": "q1+above+thread3+bench2+unit", "words_written": 0.5575, "letter_rule": 0.5575, "bare": 0.5505}
+  {"group": "cut", "op": "sign_switch1", "page": "f66r", "program": "q1+prev2+opposite+find4+unit", "words_written": 0.5575, "letter_rule": 0.5575, "bare": 0.2125}
+  {"group": "cut", "op": "sign_switch3", "page": "f58r", "program": "q1+next2+above+unit", "words_written": 0.5255, "letter_rule": 0.5255, "bare": 0.1475}
+  {"group": "cut", "op": "sign_switch3", "page": "f58r", "program": "q2+above+opposite+bench2+unit", "words_written": 0.5255, "letter_rule": 0.5255, "bare": 0.2172}
+  {"group": "cut", "op": "sign_switch3", "page": "f58r", "program": "q1+next2+above+bench2+unit", "words_written": 0.5255, "letter_rule": 0.5255, "bare": 0.1501}
+  {"group": "cut", "op": "sign_switch3", "page": "f58r", "program": "q1+next2+thread4+bench2+unit", "words_written": 0.5174, "letter_rule": 0.5174, "bare": 0.3405}
+  {"group": "cut", "op": "sign_switch3", "page": "f58r", "program": "q1+next2+above+thread4+unit", "words_written": 0.5174, "letter_rule": 0.5174, "bare": 0.3405}
+  {"group": "cut", "op": "sign_switch3", "page": "f66r", "program": "q1+above+thread4+bench2+unit", "words_written": 0.5854, "letter_rule": 0.5854, "bare": 0.3589}
+  {"group": "cut", "op": "sign_switch3", "page": "f66r", "program": "q1+above+below+thread4+unit", "words_written": 0.5819, "letter_rule": 0.5819, "bare": 0.3554}
+  {"group": "cut", "op": "sign_switch3", "page": "f66r", "program": "q1+above+unit", "words_written": 0.5575, "letter_rule": 0.5575, "bare": 0.0767}
+  {"group": "cut", "op": "sign_switch3", "page": "f66r", "program": "q1+above+below+below+unit", "words_written": 0.5505, "letter_rule": 0.5505, "bare": 0.5505}
+  {"group": "cut", "op": "sign_switch3", "page": "f66r", "program": "q1+above+thread3+bench2+unit", "words_written": 0.5505, "letter_rule": 0.5505, "bare": 0.5505}
+  {"group": "cut", "op": "sign_switch4", "page": "f58r", "program": "q1+next2+above+thread3+unit", "words_written": 0.5174, "letter_rule": 0.5174, "bare": 0.5121}
+  {"group": "cut", "op": "sign_switch4", "page": "f58r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5174, "letter_rule": 0.5174, "bare": 0.5121}
+  {"group": "cut", "op": "sign_switch4", "page": "f58r", "program": "q1+next2+below+opposite+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.4906}
+  {"group": "cut", "op": "sign_switch4", "page": "f58r", "program": "q2+below+opposite+bench2+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.4906}
+  {"group": "cut", "op": "sign_switch4", "page": "f58r", "program": "q1+find4+opposite+thread1+unit", "words_written": 0.4692, "letter_rule": 0.4692, "bare": 0.4692}
+  {"group": "cut", "op": "sign_switch4", "page": "f66r", "program": "q1+above+below+below+unit", "words_written": 0.5819, "letter_rule": 0.5819, "bare": 0.5505}
+  {"group": "cut", "op": "sign_switch4", "page": "f66r", "program": "q1+above+thread3+bench2+unit", "words_written": 0.5819, "letter_rule": 0.5819, "bare": 0.5505}
+  {"group": "cut", "op": "sign_switch4", "page": "f66r", "program": "q4+opposite+find4+thread1+unit", "words_written": 0.5575, "letter_rule": 0.5575, "bare": 0.5331}
+  {"group": "cut", "op": "sign_switch4", "page": "f66r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5296, "letter_rule": 0.5296, "bare": 0.5226}
+  {"group": "cut", "op": "sign_switch4", "page": "f66r", "program": "q3+opposite+find4+thread1+unit", "words_written": 0.5157, "letter_rule": 0.5157, "bare": 0.4704}
+  {"group": "cut", "op": "sign_bench", "page": "f58r", "program": "q1+next2+above+thread3+unit", "words_written": 0.5121, "letter_rule": 0.5121, "bare": 0.5121}
+  {"group": "cut", "op": "sign_bench", "page": "f58r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5121, "letter_rule": 0.5121, "bare": 0.5121}
+  {"group": "cut", "op": "sign_bench", "page": "f58r", "program": "q1+next2+below+opposite+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.4906}
+  {"group": "cut", "op": "sign_bench", "page": "f58r", "program": "q2+below+opposite+bench2+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.4906}
+  {"group": "cut", "op": "sign_bench", "page": "f58r", "program": "q1+find4+opposite+thread1+unit", "words_written": 0.4692, "letter_rule": 0.4692, "bare": 0.4692}
+  {"group": "cut", "op": "sign_bench", "page": "f66r", "program": "q1+above+below+below+unit", "words_written": 0.554, "letter_rule": 0.5505, "bare": 0.5505}
+  {"group": "cut", "op": "sign_bench", "page": "f66r", "program": "q1+above+thread3+bench2+unit", "words_written": 0.554, "letter_rule": 0.554, "bare": 0.5505}
+  {"group": "cut", "op": "sign_bench", "page": "f66r", "program": "q4+opposite+find4+thread1+unit", "words_written": 0.5331, "letter_rule": 0.5331, "bare": 0.5331}
+  {"group": "cut", "op": "sign_bench", "page": "f66r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5226, "letter_rule": 0.5226, "bare": 0.5226}
+  {"group": "cut", "op": "sign_bench", "page": "f66r", "program": "q1+next2+above+thread3+unit", "words_written": 0.5087, "letter_rule": 0.5087, "bare": 0.5087}
+  {"group": "cut", "op": "sign_bench_any", "page": "f58r", "program": "q1+next2+above+thread3+unit", "words_written": 0.5121, "letter_rule": 0.5121, "bare": 0.5121}
+  {"group": "cut", "op": "sign_bench_any", "page": "f58r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5121, "letter_rule": 0.5121, "bare": 0.5121}
+  {"group": "cut", "op": "sign_bench_any", "page": "f58r", "program": "q1+next2+below+opposite+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.4906}
+  {"group": "cut", "op": "sign_bench_any", "page": "f58r", "program": "q2+below+opposite+bench2+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.4906}
+  {"group": "cut", "op": "sign_bench_any", "page": "f58r", "program": "q1+find4+opposite+thread1+unit", "words_written": 0.4692, "letter_rule": 0.4692, "bare": 0.4692}
+  {"group": "cut", "op": "sign_bench_any", "page": "f66r", "program": "q1+above+below+below+unit", "words_written": 0.5575, "letter_rule": 0.5505, "bare": 0.5505}
+  {"group": "cut", "op": "sign_bench_any", "page": "f66r", "program": "q1+above+thread3+bench2+unit", "words_written": 0.5575, "letter_rule": 0.5575, "bare": 0.5505}
+  {"group": "cut", "op": "sign_bench_any", "page": "f66r", "program": "q4+opposite+find4+thread1+unit", "words_written": 0.5331, "letter_rule": 0.5331, "bare": 0.5331}
+  {"group": "cut", "op": "sign_bench_any", "page": "f66r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5226, "letter_rule": 0.5226, "bare": 0.5226}
+  {"group": "cut", "op": "sign_bench_any", "page": "f66r", "program": "q1+next2+above+thread3+unit", "words_written": 0.5087, "letter_rule": 0.5087, "bare": 0.5087}
+  {"group": "cut", "op": "bench_row", "page": "f58r", "program": "q1+next2+above+thread3+unit", "words_written": 0.5121, "letter_rule": 0.5121, "bare": 0.5121}
+  {"group": "cut", "op": "bench_row", "page": "f58r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5121, "letter_rule": 0.5121, "bare": 0.5121}
+  {"group": "cut", "op": "bench_row", "page": "f58r", "program": "q1+next2+below+opposite+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.4906}
+  {"group": "cut", "op": "bench_row", "page": "f58r", "program": "q2+below+opposite+bench2+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.4906}
+  {"group": "cut", "op": "bench_row", "page": "f58r", "program": "q1+find4+opposite+thread1+unit", "words_written": 0.4745, "letter_rule": 0.4745, "bare": 0.4692}
+  {"group": "cut", "op": "bench_row", "page": "f66r", "program": "q1+above+below+below+unit", "words_written": 0.5575, "letter_rule": 0.5575, "bare": 0.5505}
+  {"group": "cut", "op": "bench_row", "page": "f66r", "program": "q1+above+thread3+bench2+unit", "words_written": 0.5575, "letter_rule": 0.5575, "bare": 0.5505}
+  {"group": "cut", "op": "bench_row", "page": "f66r", "program": "q4+opposite+find4+thread1+unit", "words_written": 0.5331, "letter_rule": 0.5331, "bare": 0.5331}
+  {"group": "cut", "op": "bench_row", "page": "f66r", "program": "q1+next2+above+thread3+unit", "words_written": 0.5226, "letter_rule": 0.5226, "bare": 0.5087}
+  {"group": "cut", "op": "bench_row", "page": "f66r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5226, "letter_rule": 0.5226, "bare": 0.5226}
+  {"group": "cut", "op": "bench_ring1", "page": "f58r", "program": "q1+next2+above+thread3+unit", "words_written": 0.5282, "letter_rule": 0.5282, "bare": 0.5121}
+  {"group": "cut", "op": "bench_ring1", "page": "f58r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5282, "letter_rule": 0.5282, "bare": 0.5121}
+  {"group": "cut", "op": "bench_ring1", "page": "f58r", "program": "q1+next2+below+opposite+unit", "words_written": 0.5282, "letter_rule": 0.5282, "bare": 0.4906}
+  {"group": "cut", "op": "bench_ring1", "page": "f58r", "program": "q2+below+opposite+bench2+unit", "words_written": 0.5282, "letter_rule": 0.5282, "bare": 0.4906}
+  {"group": "cut", "op": "bench_ring1", "page": "f58r", "program": "q1+find4+above+opposite+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.3887}
+  {"group": "cut", "op": "bench_ring1", "page": "f66r", "program": "q1+opposite+prev2+find4+unit", "words_written": 0.5784, "letter_rule": 0.5784, "bare": 0.2125}
+  {"group": "cut", "op": "bench_ring1", "page": "f66r", "program": "q3+opposite+prev2+find4+unit", "words_written": 0.5679, "letter_rule": 0.5679, "bare": 0.2125}
+  {"group": "cut", "op": "bench_ring1", "page": "f66r", "program": "q1+above+below+below+unit", "words_written": 0.5645, "letter_rule": 0.5645, "bare": 0.5505}
+  {"group": "cut", "op": "bench_ring1", "page": "f66r", "program": "q1+above+thread3+bench2+unit", "words_written": 0.5645, "letter_rule": 0.5645, "bare": 0.5505}
+  {"group": "cut", "op": "bench_ring1", "page": "f66r", "program": "q1+prev2+opposite+find4+unit", "words_written": 0.547, "letter_rule": 0.547, "bare": 0.2125}
+  {"group": "cut", "op": "bench_ring3", "page": "f58r", "program": "q1+next2+above+unit", "words_written": 0.5282, "letter_rule": 0.5282, "bare": 0.1475}
+  {"group": "cut", "op": "bench_ring3", "page": "f58r", "program": "q2+above+opposite+bench2+unit", "words_written": 0.5282, "letter_rule": 0.5282, "bare": 0.2172}
+  {"group": "cut", "op": "bench_ring3", "page": "f58r", "program": "q1+next2+above+bench2+unit", "words_written": 0.5282, "letter_rule": 0.5282, "bare": 0.1501}
+  {"group": "cut", "op": "bench_ring3", "page": "f58r", "program": "q1+next2+thread4+bench2+unit", "words_written": 0.5174, "letter_rule": 0.5174, "bare": 0.3405}
+  {"group": "cut", "op": "bench_ring3", "page": "f58r", "program": "q1+next2+above+thread4+unit", "words_written": 0.5174, "letter_rule": 0.5174, "bare": 0.3405}
+  {"group": "cut", "op": "bench_ring3", "page": "f66r", "program": "q1+above+below+thread4+unit", "words_written": 0.5923, "letter_rule": 0.5923, "bare": 0.3554}
+  {"group": "cut", "op": "bench_ring3", "page": "f66r", "program": "q1+above+thread4+bench2+unit", "words_written": 0.5923, "letter_rule": 0.5923, "bare": 0.3589}
+  {"group": "cut", "op": "bench_ring3", "page": "f66r", "program": "q1+above+unit", "words_written": 0.5645, "letter_rule": 0.5645, "bare": 0.0767}
+  {"group": "cut", "op": "bench_ring3", "page": "f66r", "program": "q1+above+below+below+unit", "words_written": 0.554, "letter_rule": 0.554, "bare": 0.5505}
+  {"group": "cut", "op": "bench_ring3", "page": "f66r", "program": "q1+above+thread3+bench2+unit", "words_written": 0.554, "letter_rule": 0.554, "bare": 0.5505}
+  {"group": "cut", "op": "bench_ring4", "page": "f58r", "program": "q1+next2+above+thread3+unit", "words_written": 0.5174, "letter_rule": 0.5174, "bare": 0.5121}
+  {"group": "cut", "op": "bench_ring4", "page": "f58r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5174, "letter_rule": 0.5174, "bare": 0.5121}
+  {"group": "cut", "op": "bench_ring4", "page": "f58r", "program": "q1+next2+below+opposite+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.4906}
+  {"group": "cut", "op": "bench_ring4", "page": "f58r", "program": "q2+below+opposite+bench2+unit", "words_written": 0.4906, "letter_rule": 0.4906, "bare": 0.4906}
+  {"group": "cut", "op": "bench_ring4", "page": "f58r", "program": "q1+find4+opposite+thread1+unit", "words_written": 0.4718, "letter_rule": 0.4718, "bare": 0.4692}
+  {"group": "cut", "op": "bench_ring4", "page": "f66r", "program": "q1+above+below+below+unit", "words_written": 0.5923, "letter_rule": 0.5923, "bare": 0.5505}
+  {"group": "cut", "op": "bench_ring4", "page": "f66r", "program": "q1+above+thread3+bench2+unit", "words_written": 0.5923, "letter_rule": 0.5923, "bare": 0.5505}
+  {"group": "cut", "op": "bench_ring4", "page": "f66r", "program": "q4+opposite+find4+thread1+unit", "words_written": 0.547, "letter_rule": 0.547, "bare": 0.5331}
+  {"group": "cut", "op": "bench_ring4", "page": "f66r", "program": "q1+next2+below+bench2+unit", "words_written": 0.5331, "letter_rule": 0.5331, "bare": 0.5226}
+  {"group": "cut", "op": "bench_ring4", "page": "f66r", "program": "q1+next2+above+thread3+unit", "words_written": 0.5261, "letter_rule": 0.5261, "bare": 0.5087}
+  {"group": "cut", "op": "loose_rings", "page": "f58r", "program": "q3+find1+find4+thread2+unit", "words_written": 0.9571, "letter_rule": 0.9571, "bare": 0.059}
+  {"group": "cut", "op": "loose_rings", "page": "f58r", "program": "q1+prev2+find4+thread2+unit", "words_written": 0.9491, "letter_rule": 0.9491, "bare": 0.0724}
+  {"group": "cut", "op": "loose_rings", "page": "f58r", "program": "q2+find4+opposite+find4+unit", "words_written": 0.9491, "letter_rule": 0.9491, "bare": 0.3056}
+  {"group": "cut", "op": "loose_rings", "page": "f58r", "program": "q1+opposite+prev2+find4+unit", "words_written": 0.9491, "letter_rule": 0.9491, "bare": 0.3056}
+  {"group": "cut", "op": "loose_rings", "page": "f58r", "program": "q2+opposite+find4+thread2+unit", "words_written": 0.9491, "letter_rule": 0.9491, "bare": 0.0643}
+  {"group": "cut", "op": "loose_rings", "page": "f66r", "program": "q3+find1+find4+thread2+unit", "words_written": 0.9686, "letter_rule": 0.9686, "bare": 0.0836}
+  {"group": "cut", "op": "loose_rings", "page": "f66r", "program": "q3+opposite+prev2+find4+unit", "words_written": 0.9582, "letter_rule": 0.9582, "bare": 0.2125}
+  {"group": "cut", "op": "loose_rings", "page": "f66r", "program": "q1+prev2+find4+thread2+unit", "words_written": 0.9547, "letter_rule": 0.9547, "bare": 0.0801}
+  {"group": "cut", "op": "loose_rings", "page": "f66r", "program": "q2+find4+opposite+find4+unit", "words_written": 0.9547, "letter_rule": 0.9547, "bare": 0.2125}
+  {"group": "cut", "op": "loose_rings", "page": "f66r", "program": "q3+find1+find3+find4+unit", "words_written": 0.9547, "letter_rule": 0.0, "bare": 0.2125}
+  {"group": "cut", "op": "ceiling", "page": "f58r", "program": "q3+find1+find4+thread2+unit", "words_written": 0.9571, "letter_rule": 0.9571, "bare": 0.059}
+  {"group": "cut", "op": "ceiling", "page": "f58r", "program": "q1+prev2+find4+thread2+unit", "words_written": 0.9491, "letter_rule": 0.9491, "bare": 0.0724}
+  {"group": "cut", "op": "ceiling", "page": "f58r", "program": "q2+find4+opposite+find4+unit", "words_written": 0.9491, "letter_rule": 0.9491, "bare": 0.3056}
+  {"group": "cut", "op": "ceiling", "page": "f58r", "program": "q1+opposite+prev2+find4+unit", "words_written": 0.9491, "letter_rule": 0.9491, "bare": 0.3056}
+  {"group": "cut", "op": "ceiling", "page": "f58r", "program": "q2+opposite+find4+thread2+unit", "words_written": 0.9491, "letter_rule": 0.9491, "bare": 0.0643}
+  {"group": "cut", "op": "ceiling", "page": "f66r", "program": "q3+find1+find4+thread2+unit", "words_written": 0.9686, "letter_rule": 0.9686, "bare": 0.0836}
+  {"group": "cut", "op": "ceiling", "page": "f66r", "program": "q3+opposite+prev2+find4+unit", "words_written": 0.9617, "letter_rule": 0.9617, "bare": 0.2125}
+  {"group": "cut", "op": "ceiling", "page": "f66r", "program": "q1+prev2+find4+thread2+unit", "words_written": 0.9547, "letter_rule": 0.9547, "bare": 0.0801}
+  {"group": "cut", "op": "ceiling", "page": "f66r", "program": "q2+find4+opposite+find4+unit", "words_written": 0.9547, "letter_rule": 0.9547, "bare": 0.2125}
+  {"group": "cut", "op": "ceiling", "page": "f66r", "program": "q3+find1+find3+find4+unit", "words_written": 0.9547, "letter_rule": 0.0, "bare": 0.2125}
+  {"group": "item", "op": "none", "page": "f58r", "program": "q2+opposite+next2+find4+item", "words_written": 0.1903, "letter_rule": 0.1903, "bare": 0.1903}
+  {"group": "item", "op": "none", "page": "f58r", "program": "q2+opposite+opposite2+find4+item", "words_written": 0.1903, "letter_rule": 0.1903, "bare": 0.1903}
+  {"group": "item", "op": "none", "page": "f58r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.1903, "letter_rule": 0.1903, "bare": 0.1903}
+  {"group": "item", "op": "none", "page": "f58r", "program": "q1+find4+find1+find4+item", "words_written": 0.1903, "letter_rule": 0.1903, "bare": 0.1903}
+  {"group": "item", "op": "none", "page": "f58r", "program": "q1+opposite+next2+find4+item", "words_written": 0.1903, "letter_rule": 0.1903, "bare": 0.1903}
+  {"group": "item", "op": "none", "page": "f66r", "program": "q3+opposite+opposite2+find4+item", "words_written": 0.1986, "letter_rule": 0.1986, "bare": 0.1986}
+  {"group": "item", "op": "none", "page": "f66r", "program": "q2+opposite+next2+find4+item", "words_written": 0.1951, "letter_rule": 0.1951, "bare": 0.1951}
+  {"group": "item", "op": "none", "page": "f66r", "program": "q2+opposite+opposite2+find4+item", "words_written": 0.1951, "letter_rule": 0.1951, "bare": 0.1951}
+  {"group": "item", "op": "none", "page": "f66r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.1951, "letter_rule": 0.1951, "bare": 0.1951}
+  {"group": "item", "op": "none", "page": "f66r", "program": "q3+find3+find1+find4+item", "words_written": 0.1951, "letter_rule": 0.0, "bare": 0.1951}
+  {"group": "item", "op": "sign_ring1", "page": "f58r", "program": "q1+next2+opposite+find4+item", "words_written": 0.429, "letter_rule": 0.429, "bare": 0.1421}
+  {"group": "item", "op": "sign_ring1", "page": "f58r", "program": "q1+next2+opposite2+find4+item", "words_written": 0.429, "letter_rule": 0.429, "bare": 0.1421}
+  {"group": "item", "op": "sign_ring1", "page": "f58r", "program": "q2+find4+opposite+find4+item", "words_written": 0.429, "letter_rule": 0.429, "bare": 0.1287}
+  {"group": "item", "op": "sign_ring1", "page": "f58r", "program": "q4+opposite+opposite2+find4+item", "words_written": 0.429, "letter_rule": 0.429, "bare": 0.1421}
+  {"group": "item", "op": "sign_ring1", "page": "f58r", "program": "q2+find1+opposite+find4+item", "words_written": 0.429, "letter_rule": 0.429, "bare": 0.1421}
+  {"group": "item", "op": "sign_ring1", "page": "f66r", "program": "q3+opposite+opposite2+find4+item", "words_written": 0.3798, "letter_rule": 0.3798, "bare": 0.1986}
+  {"group": "item", "op": "sign_ring1", "page": "f66r", "program": "q1+find4+opposite+find4+item", "words_written": 0.3519, "letter_rule": 0.3519, "bare": 0.1638}
+  {"group": "item", "op": "sign_ring1", "page": "f66r", "program": "q1+next2+above+find4+item", "words_written": 0.3519, "letter_rule": 0.3519, "bare": 0.1742}
+  {"group": "item", "op": "sign_ring1", "page": "f66r", "program": "q2+opposite+opposite2+find4+item", "words_written": 0.3519, "letter_rule": 0.3519, "bare": 0.1951}
+  {"group": "item", "op": "sign_ring1", "page": "f66r", "program": "q4+find4+opposite+find4+item", "words_written": 0.3519, "letter_rule": 0.3519, "bare": 0.1638}
+  {"group": "item", "op": "sign_ring3", "page": "f58r", "program": "q2+opposite+next2+find4+item", "words_written": 0.2359, "letter_rule": 0.2359, "bare": 0.1903}
+  {"group": "item", "op": "sign_ring3", "page": "f58r", "program": "q1+opposite+next2+find4+item", "words_written": 0.2359, "letter_rule": 0.2359, "bare": 0.1903}
+  {"group": "item", "op": "sign_ring3", "page": "f58r", "program": "q3+opposite+next2+find4+item", "words_written": 0.2359, "letter_rule": 0.2359, "bare": 0.1903}
+  {"group": "item", "op": "sign_ring3", "page": "f58r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.2064, "letter_rule": 0.2064, "bare": 0.1903}
+  {"group": "item", "op": "sign_ring3", "page": "f58r", "program": "q3+opposite+prev2+find4+item", "words_written": 0.2064, "letter_rule": 0.2064, "bare": 0.1903}
+  {"group": "item", "op": "sign_ring3", "page": "f66r", "program": "q1+next2+opposite+find4+item", "words_written": 0.3519, "letter_rule": 0.3519, "bare": 0.1742}
+  {"group": "item", "op": "sign_ring3", "page": "f66r", "program": "q1+next2+opposite2+find4+item", "words_written": 0.3519, "letter_rule": 0.3519, "bare": 0.1742}
+  {"group": "item", "op": "sign_ring3", "page": "f66r", "program": "q2+find3+opposite+find4+item", "words_written": 0.3519, "letter_rule": 0.3519, "bare": 0.1742}
+  {"group": "item", "op": "sign_ring3", "page": "f66r", "program": "q2+find4+opposite+find4+item", "words_written": 0.3519, "letter_rule": 0.3519, "bare": 0.1638}
+  {"group": "item", "op": "sign_ring3", "page": "f66r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.3519, "letter_rule": 0.3519, "bare": 0.1951}
+  {"group": "item", "op": "sign_ring4", "page": "f58r", "program": "q1+find4+thread2+next2+item", "words_written": 0.193, "letter_rule": 0.126, "bare": 0.0509}
+  {"group": "item", "op": "sign_ring4", "page": "f58r", "program": "q2+opposite+next2+find4+item", "words_written": 0.1903, "letter_rule": 0.1903, "bare": 0.1903}
+  {"group": "item", "op": "sign_ring4", "page": "f58r", "program": "q2+opposite+opposite2+find4+item", "words_written": 0.1903, "letter_rule": 0.1903, "bare": 0.1903}
+  {"group": "item", "op": "sign_ring4", "page": "f58r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.1903, "letter_rule": 0.1903, "bare": 0.1903}
+  {"group": "item", "op": "sign_ring4", "page": "f58r", "program": "q1+find4+find1+find4+item", "words_written": 0.1903, "letter_rule": 0.0, "bare": 0.1903}
+  {"group": "item", "op": "sign_ring4", "page": "f66r", "program": "q1+find4+thread2+next2+item", "words_written": 0.2334, "letter_rule": 0.1498, "bare": 0.108}
+  {"group": "item", "op": "sign_ring4", "page": "f66r", "program": "q3+opposite+opposite2+find4+item", "words_written": 0.1986, "letter_rule": 0.1986, "bare": 0.1986}
+  {"group": "item", "op": "sign_ring4", "page": "f66r", "program": "q2+opposite+next2+find4+item", "words_written": 0.1951, "letter_rule": 0.1951, "bare": 0.1951}
+  {"group": "item", "op": "sign_ring4", "page": "f66r", "program": "q2+opposite+opposite2+find4+item", "words_written": 0.1951, "letter_rule": 0.1951, "bare": 0.1951}
+  {"group": "item", "op": "sign_ring4", "page": "f66r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.1951, "letter_rule": 0.1951, "bare": 0.1951}
+  {"group": "item", "op": "sign_ring", "page": "f58r", "program": "q1+next2+opposite+find4+item", "words_written": 0.4424, "letter_rule": 0.4424, "bare": 0.1421}
+  {"group": "item", "op": "sign_ring", "page": "f58r", "program": "q1+next2+opposite2+find4+item", "words_written": 0.4424, "letter_rule": 0.4424, "bare": 0.1421}
+  {"group": "item", "op": "sign_ring", "page": "f58r", "program": "q2+find4+opposite+find4+item", "words_written": 0.4424, "letter_rule": 0.4424, "bare": 0.1287}
+  {"group": "item", "op": "sign_ring", "page": "f58r", "program": "q4+opposite+opposite2+find4+item", "words_written": 0.4424, "letter_rule": 0.4424, "bare": 0.1421}
+  {"group": "item", "op": "sign_ring", "page": "f58r", "program": "q2+find1+opposite+find4+item", "words_written": 0.4424, "letter_rule": 0.4424, "bare": 0.1421}
+  {"group": "item", "op": "sign_ring", "page": "f66r", "program": "q3+opposite+opposite2+find4+item", "words_written": 0.4251, "letter_rule": 0.4251, "bare": 0.1986}
+  {"group": "item", "op": "sign_ring", "page": "f66r", "program": "q1+find4+opposite+find4+item", "words_written": 0.3972, "letter_rule": 0.3972, "bare": 0.1638}
+  {"group": "item", "op": "sign_ring", "page": "f66r", "program": "q1+next2+above+find4+item", "words_written": 0.3972, "letter_rule": 0.3972, "bare": 0.1742}
+  {"group": "item", "op": "sign_ring", "page": "f66r", "program": "q2+opposite+opposite2+find4+item", "words_written": 0.3972, "letter_rule": 0.3972, "bare": 0.1951}
+  {"group": "item", "op": "sign_ring", "page": "f66r", "program": "q4+find4+opposite+find4+item", "words_written": 0.3972, "letter_rule": 0.3972, "bare": 0.1638}
+  {"group": "item", "op": "sign_switch1", "page": "f58r", "program": "q1+prev2+opposite+find4+item", "words_written": 0.2386, "letter_rule": 0.2386, "bare": 0.1421}
+  {"group": "item", "op": "sign_switch1", "page": "f58r", "program": "q1+next2+find1+find4+item", "words_written": 0.2306, "letter_rule": 0.2306, "bare": 0.1421}
+  {"group": "item", "op": "sign_switch1", "page": "f58r", "program": "q4+opposite+find1+find4+item", "words_written": 0.2306, "letter_rule": 0.2306, "bare": 0.1421}
+  {"group": "item", "op": "sign_switch1", "page": "f58r", "program": "q2+find4+find3+find4+item", "words_written": 0.2252, "letter_rule": 0.2252, "bare": 0.1394}
+  {"group": "item", "op": "sign_switch1", "page": "f58r", "program": "q2+find1+find3+find4+item", "words_written": 0.2252, "letter_rule": 0.0, "bare": 0.1394}
+  {"group": "item", "op": "sign_switch1", "page": "f66r", "program": "q1+prev2+opposite+find4+item", "words_written": 0.223, "letter_rule": 0.223, "bare": 0.1742}
+  {"group": "item", "op": "sign_switch1", "page": "f66r", "program": "q1+next2+find1+find4+item", "words_written": 0.216, "letter_rule": 0.216, "bare": 0.1742}
+  {"group": "item", "op": "sign_switch1", "page": "f66r", "program": "q2+find4+find3+find4+item", "words_written": 0.216, "letter_rule": 0.216, "bare": 0.1742}
+  {"group": "item", "op": "sign_switch1", "page": "f66r", "program": "q3+find3+find1+find4+item", "words_written": 0.216, "letter_rule": 0.0, "bare": 0.1951}
+  {"group": "item", "op": "sign_switch1", "page": "f66r", "program": "q2+find3+find1+find4+item", "words_written": 0.216, "letter_rule": 0.0, "bare": 0.1707}
+  {"group": "item", "op": "sign_switch3", "page": "f58r", "program": "q1+opposite+next2+find4+item", "words_written": 0.252, "letter_rule": 0.252, "bare": 0.1903}
+  {"group": "item", "op": "sign_switch3", "page": "f58r", "program": "q3+opposite+prev2+find4+item", "words_written": 0.2386, "letter_rule": 0.2386, "bare": 0.1903}
+  {"group": "item", "op": "sign_switch3", "page": "f58r", "program": "q2+opposite+next2+find4+item", "words_written": 0.2279, "letter_rule": 0.2279, "bare": 0.1903}
+  {"group": "item", "op": "sign_switch3", "page": "f58r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.2279, "letter_rule": 0.2279, "bare": 0.1903}
+  {"group": "item", "op": "sign_switch3", "page": "f58r", "program": "q3+opposite+next2+find4+item", "words_written": 0.2279, "letter_rule": 0.2279, "bare": 0.1903}
+  {"group": "item", "op": "sign_switch3", "page": "f66r", "program": "q1+opposite+next2+find4+item", "words_written": 0.2578, "letter_rule": 0.2578, "bare": 0.1951}
+  {"group": "item", "op": "sign_switch3", "page": "f66r", "program": "q1+next2+opposite+find4+item", "words_written": 0.2544, "letter_rule": 0.2544, "bare": 0.1742}
+  {"group": "item", "op": "sign_switch3", "page": "f66r", "program": "q4+find3+above+prev2+item", "words_written": 0.2474, "letter_rule": 0.2474, "bare": 0.1289}
+  {"group": "item", "op": "sign_switch3", "page": "f66r", "program": "q1+find4+find1+find4+item", "words_written": 0.2474, "letter_rule": 0.2474, "bare": 0.1951}
+  {"group": "item", "op": "sign_switch3", "page": "f66r", "program": "q2+opposite+next2+find4+item", "words_written": 0.2439, "letter_rule": 0.2439, "bare": 0.1951}
+  {"group": "item", "op": "sign_switch4", "page": "f58r", "program": "q4+opposite+find4+thread1+item", "words_written": 0.2386, "letter_rule": 0.2386, "bare": 0.0831}
+  {"group": "item", "op": "sign_switch4", "page": "f58r", "program": "q2+find1+find4+thread1+item", "words_written": 0.2306, "letter_rule": 0.2306, "bare": 0.0724}
+  {"group": "item", "op": "sign_switch4", "page": "f58r", "program": "q1+next2+find4+thread1+item", "words_written": 0.2118, "letter_rule": 0.2118, "bare": 0.0965}
+  {"group": "item", "op": "sign_switch4", "page": "f58r", "program": "q2+find4+thread1+bench2+item", "words_written": 0.2118, "letter_rule": 0.2118, "bare": 0.0965}
+  {"group": "item", "op": "sign_switch4", "page": "f58r", "program": "q1+below+find4+thread1+item", "words_written": 0.2011, "letter_rule": 0.2011, "bare": 0.0724}
+  {"group": "item", "op": "sign_switch4", "page": "f66r", "program": "q2+opposite+find4+above+item", "words_written": 0.2544, "letter_rule": 0.2544, "bare": 0.0557}
+  {"group": "item", "op": "sign_switch4", "page": "f66r", "program": "q1+find1+find4+above+item", "words_written": 0.2334, "letter_rule": 0.2334, "bare": 0.0697}
+  {"group": "item", "op": "sign_switch4", "page": "f66r", "program": "q1+below+find4+above+item", "words_written": 0.23, "letter_rule": 0.23, "bare": 0.0697}
+  {"group": "item", "op": "sign_switch4", "page": "f66r", "program": "q1+find4+above+bench2+item", "words_written": 0.23, "letter_rule": 0.23, "bare": 0.0697}
+  {"group": "item", "op": "sign_switch4", "page": "f66r", "program": "q3+opposite+find4+above+item", "words_written": 0.23, "letter_rule": 0.23, "bare": 0.0697}
+  {"group": "item", "op": "sign_bench", "page": "f58r", "program": "q2+opposite+next2+find4+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.1903}
+  {"group": "item", "op": "sign_bench", "page": "f58r", "program": "q1+find4+find1+find4+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.1903}
+  {"group": "item", "op": "sign_bench", "page": "f58r", "program": "q3+opposite+next2+find4+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.1903}
+  {"group": "item", "op": "sign_bench", "page": "f58r", "program": "q2+opposite+opposite2+find4+item", "words_written": 0.1903, "letter_rule": 0.1903, "bare": 0.1903}
+  {"group": "item", "op": "sign_bench", "page": "f58r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.1903, "letter_rule": 0.1903, "bare": 0.1903}
+  {"group": "item", "op": "sign_bench", "page": "f66r", "program": "q2+opposite+next2+find4+item", "words_written": 0.2021, "letter_rule": 0.2021, "bare": 0.1951}
+  {"group": "item", "op": "sign_bench", "page": "f66r", "program": "q1+find4+find1+find4+item", "words_written": 0.2021, "letter_rule": 0.2021, "bare": 0.1951}
+  {"group": "item", "op": "sign_bench", "page": "f66r", "program": "q3+opposite+next2+find4+item", "words_written": 0.2021, "letter_rule": 0.2021, "bare": 0.1951}
+  {"group": "item", "op": "sign_bench", "page": "f66r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.1986, "letter_rule": 0.1986, "bare": 0.1951}
+  {"group": "item", "op": "sign_bench", "page": "f66r", "program": "q4+find4+find3+find4+item", "words_written": 0.1986, "letter_rule": 0.1777, "bare": 0.1951}
+  {"group": "item", "op": "sign_bench_any", "page": "f58r", "program": "q2+opposite+next2+find4+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.1903}
+  {"group": "item", "op": "sign_bench_any", "page": "f58r", "program": "q2+opposite+opposite2+find4+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.1903}
+  {"group": "item", "op": "sign_bench_any", "page": "f58r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.1903}
+  {"group": "item", "op": "sign_bench_any", "page": "f58r", "program": "q1+find4+find1+find4+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.1903}
+  {"group": "item", "op": "sign_bench_any", "page": "f58r", "program": "q1+opposite+next2+find4+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.1903}
+  {"group": "item", "op": "sign_bench_any", "page": "f66r", "program": "q3+opposite+opposite2+find4+item", "words_written": 0.2056, "letter_rule": 0.2056, "bare": 0.1986}
+  {"group": "item", "op": "sign_bench_any", "page": "f66r", "program": "q2+opposite+next2+find4+item", "words_written": 0.2021, "letter_rule": 0.2021, "bare": 0.1951}
+  {"group": "item", "op": "sign_bench_any", "page": "f66r", "program": "q2+opposite+opposite2+find4+item", "words_written": 0.2021, "letter_rule": 0.2021, "bare": 0.1951}
+  {"group": "item", "op": "sign_bench_any", "page": "f66r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.2021, "letter_rule": 0.2021, "bare": 0.1951}
+  {"group": "item", "op": "sign_bench_any", "page": "f66r", "program": "q3+find3+find1+find4+item", "words_written": 0.2021, "letter_rule": 0.0, "bare": 0.1951}
+  {"group": "item", "op": "bench_row", "page": "f58r", "program": "q2+opposite+next2+find4+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.1903}
+  {"group": "item", "op": "bench_row", "page": "f58r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.1903}
+  {"group": "item", "op": "bench_row", "page": "f58r", "program": "q1+find4+find1+find4+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.1903}
+  {"group": "item", "op": "bench_row", "page": "f58r", "program": "q1+opposite+next2+find4+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.1903}
+  {"group": "item", "op": "bench_row", "page": "f58r", "program": "q1+opposite+prev2+find4+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.1903}
+  {"group": "item", "op": "bench_row", "page": "f66r", "program": "q2+opposite+next2+find4+item", "words_written": 0.2021, "letter_rule": 0.2021, "bare": 0.1951}
+  {"group": "item", "op": "bench_row", "page": "f66r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.2021, "letter_rule": 0.2021, "bare": 0.1951}
+  {"group": "item", "op": "bench_row", "page": "f66r", "program": "q3+find3+find1+find4+item", "words_written": 0.2021, "letter_rule": 0.0, "bare": 0.1951}
+  {"group": "item", "op": "bench_row", "page": "f66r", "program": "q1+find3+find1+find4+item", "words_written": 0.2021, "letter_rule": 0.0, "bare": 0.1951}
+  {"group": "item", "op": "bench_row", "page": "f66r", "program": "q1+find4+find1+find4+item", "words_written": 0.2021, "letter_rule": 0.2021, "bare": 0.1951}
+  {"group": "item", "op": "bench_ring1", "page": "f58r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.2198, "letter_rule": 0.2198, "bare": 0.1903}
+  {"group": "item", "op": "bench_ring1", "page": "f58r", "program": "q3+opposite+prev2+find4+item", "words_written": 0.2198, "letter_rule": 0.2198, "bare": 0.1903}
+  {"group": "item", "op": "bench_ring1", "page": "f58r", "program": "q1+opposite+prev2+find4+item", "words_written": 0.2172, "letter_rule": 0.2172, "bare": 0.1903}
+  {"group": "item", "op": "bench_ring1", "page": "f58r", "program": "q1+opposite+next2+find4+item", "words_written": 0.2145, "letter_rule": 0.2145, "bare": 0.1903}
+  {"group": "item", "op": "bench_ring1", "page": "f58r", "program": "q3+opposite+opposite2+find4+item", "words_written": 0.2145, "letter_rule": 0.2145, "bare": 0.1903}
+  {"group": "item", "op": "bench_ring1", "page": "f66r", "program": "q1+opposite+prev2+find4+item", "words_written": 0.2265, "letter_rule": 0.2265, "bare": 0.1951}
+  {"group": "item", "op": "bench_ring1", "page": "f66r", "program": "q3+opposite+opposite2+find4+item", "words_written": 0.223, "letter_rule": 0.223, "bare": 0.1986}
+  {"group": "item", "op": "bench_ring1", "page": "f66r", "program": "q2+opposite+opposite2+find4+item", "words_written": 0.216, "letter_rule": 0.216, "bare": 0.1951}
+  {"group": "item", "op": "bench_ring1", "page": "f66r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.216, "letter_rule": 0.216, "bare": 0.1951}
+  {"group": "item", "op": "bench_ring1", "page": "f66r", "program": "q1+opposite+next2+find4+item", "words_written": 0.216, "letter_rule": 0.216, "bare": 0.1951}
+  {"group": "item", "op": "bench_ring3", "page": "f58r", "program": "q1+opposite+next2+find4+item", "words_written": 0.2306, "letter_rule": 0.2306, "bare": 0.1903}
+  {"group": "item", "op": "bench_ring3", "page": "f58r", "program": "q3+opposite+prev2+find4+item", "words_written": 0.2279, "letter_rule": 0.2279, "bare": 0.1903}
+  {"group": "item", "op": "bench_ring3", "page": "f58r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.2225, "letter_rule": 0.2225, "bare": 0.1903}
+  {"group": "item", "op": "bench_ring3", "page": "f58r", "program": "q1+opposite+prev2+find4+item", "words_written": 0.2145, "letter_rule": 0.2145, "bare": 0.1903}
+  {"group": "item", "op": "bench_ring3", "page": "f58r", "program": "q1+opposite+opposite2+find4+item", "words_written": 0.2064, "letter_rule": 0.2064, "bare": 0.1903}
+  {"group": "item", "op": "bench_ring3", "page": "f66r", "program": "q3+opposite+prev2+find4+item", "words_written": 0.2369, "letter_rule": 0.2369, "bare": 0.1951}
+  {"group": "item", "op": "bench_ring3", "page": "f66r", "program": "q1+opposite+prev2+find4+item", "words_written": 0.23, "letter_rule": 0.23, "bare": 0.1951}
+  {"group": "item", "op": "bench_ring3", "page": "f66r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.2265, "letter_rule": 0.2265, "bare": 0.1951}
+  {"group": "item", "op": "bench_ring3", "page": "f66r", "program": "q4+find4+find3+find4+item", "words_written": 0.2265, "letter_rule": 0.2265, "bare": 0.1951}
+  {"group": "item", "op": "bench_ring3", "page": "f66r", "program": "q1+opposite+next2+find4+item", "words_written": 0.2265, "letter_rule": 0.2265, "bare": 0.1951}
+  {"group": "item", "op": "bench_ring4", "page": "f58r", "program": "q1+next2+below+opposite+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.0617}
+  {"group": "item", "op": "bench_ring4", "page": "f58r", "program": "q2+below+opposite+bench2+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.0643}
+  {"group": "item", "op": "bench_ring4", "page": "f58r", "program": "q2+opposite+next2+find4+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.1903}
+  {"group": "item", "op": "bench_ring4", "page": "f58r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.1903}
+  {"group": "item", "op": "bench_ring4", "page": "f58r", "program": "q1+find4+find1+find4+item", "words_written": 0.193, "letter_rule": 0.193, "bare": 0.1903}
+  {"group": "item", "op": "bench_ring4", "page": "f66r", "program": "q3+find4+above+bench2+item", "words_written": 0.2091, "letter_rule": 0.2091, "bare": 0.0592}
+  {"group": "item", "op": "bench_ring4", "page": "f66r", "program": "q1+opposite2+find4+above+item", "words_written": 0.2091, "letter_rule": 0.2091, "bare": 0.0592}
+  {"group": "item", "op": "bench_ring4", "page": "f66r", "program": "q4+find3+find4+above+item", "words_written": 0.2091, "letter_rule": 0.2091, "bare": 0.0627}
+  {"group": "item", "op": "bench_ring4", "page": "f66r", "program": "q2+opposite+find4+above+item", "words_written": 0.2056, "letter_rule": 0.2056, "bare": 0.0557}
+  {"group": "item", "op": "bench_ring4", "page": "f66r", "program": "q4+above+find4+above+item", "words_written": 0.2056, "letter_rule": 0.2056, "bare": 0.0557}
+  {"group": "item", "op": "loose_rings", "page": "f58r", "program": "q4+opposite+opposite2+find4+item", "words_written": 0.5925, "letter_rule": 0.5925, "bare": 0.1421}
+  {"group": "item", "op": "loose_rings", "page": "f58r", "program": "q3+opposite+prev2+find4+item", "words_written": 0.5925, "letter_rule": 0.5925, "bare": 0.1903}
+  {"group": "item", "op": "loose_rings", "page": "f58r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.5898, "letter_rule": 0.5898, "bare": 0.1903}
+  {"group": "item", "op": "loose_rings", "page": "f58r", "program": "q2+find4+opposite+find4+item", "words_written": 0.5603, "letter_rule": 0.5603, "bare": 0.1287}
+  {"group": "item", "op": "loose_rings", "page": "f58r", "program": "q4+opposite+next2+find4+item", "words_written": 0.5603, "letter_rule": 0.5603, "bare": 0.1421}
+  {"group": "item", "op": "loose_rings", "page": "f66r", "program": "q4+opposite+opposite2+find4+item", "words_written": 0.5645, "letter_rule": 0.5645, "bare": 0.1707}
+  {"group": "item", "op": "loose_rings", "page": "f66r", "program": "q3+opposite+prev2+find4+item", "words_written": 0.5645, "letter_rule": 0.5645, "bare": 0.1951}
+  {"group": "item", "op": "loose_rings", "page": "f66r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.561, "letter_rule": 0.561, "bare": 0.1951}
+  {"group": "item", "op": "loose_rings", "page": "f66r", "program": "q4+opposite+next2+find4+item", "words_written": 0.554, "letter_rule": 0.554, "bare": 0.1707}
+  {"group": "item", "op": "loose_rings", "page": "f66r", "program": "q2+find4+opposite+find4+item", "words_written": 0.5505, "letter_rule": 0.5505, "bare": 0.1638}
+  {"group": "item", "op": "ceiling", "page": "f58r", "program": "q4+opposite+opposite2+find4+item", "words_written": 0.5952, "letter_rule": 0.5952, "bare": 0.1421}
+  {"group": "item", "op": "ceiling", "page": "f58r", "program": "q3+opposite+prev2+find4+item", "words_written": 0.5952, "letter_rule": 0.5952, "bare": 0.1903}
+  {"group": "item", "op": "ceiling", "page": "f58r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.5925, "letter_rule": 0.5925, "bare": 0.1903}
+  {"group": "item", "op": "ceiling", "page": "f58r", "program": "q2+find4+opposite+find4+item", "words_written": 0.563, "letter_rule": 0.563, "bare": 0.1287}
+  {"group": "item", "op": "ceiling", "page": "f58r", "program": "q4+opposite+next2+find4+item", "words_written": 0.5603, "letter_rule": 0.5603, "bare": 0.1421}
+  {"group": "item", "op": "ceiling", "page": "f66r", "program": "q4+opposite+opposite2+find4+item", "words_written": 0.5714, "letter_rule": 0.5714, "bare": 0.1707}
+  {"group": "item", "op": "ceiling", "page": "f66r", "program": "q3+opposite+prev2+find4+item", "words_written": 0.5714, "letter_rule": 0.5714, "bare": 0.1951}
+  {"group": "item", "op": "ceiling", "page": "f66r", "program": "q2+opposite+prev2+find4+item", "words_written": 0.5679, "letter_rule": 0.5679, "bare": 0.1951}
+  {"group": "item", "op": "ceiling", "page": "f66r", "program": "q2+find4+opposite+find4+item", "words_written": 0.5575, "letter_rule": 0.5575, "bare": 0.1638}
+  {"group": "item", "op": "ceiling", "page": "f66r", "program": "q4+opposite+next2+find4+item", "words_written": 0.554, "letter_rule": 0.554, "bare": 0.1707}
+  {"group": "sign", "op": "none", "page": "f58r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6488, "letter_rule": 0.6488, "bare": 0.6488}
+  {"group": "sign", "op": "none", "page": "f58r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6488, "letter_rule": 0.6488, "bare": 0.6488}
+  {"group": "sign", "op": "none", "page": "f58r", "program": "q1+prev2+below+opposite+sign", "words_written": 0.5308, "letter_rule": 0.5308, "bare": 0.5308}
+  {"group": "sign", "op": "none", "page": "f58r", "program": "q4+below+opposite+bench2+sign", "words_written": 0.5308, "letter_rule": 0.5308, "bare": 0.5308}
+  {"group": "sign", "op": "none", "page": "f58r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.5228, "letter_rule": 0.5228, "bare": 0.5228}
+  {"group": "sign", "op": "none", "page": "f66r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.6516}
+  {"group": "sign", "op": "none", "page": "f66r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.6516}
+  {"group": "sign", "op": "none", "page": "f66r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.6167, "letter_rule": 0.6167, "bare": 0.6167}
+  {"group": "sign", "op": "none", "page": "f66r", "program": "q1+above+below+below+sign", "words_written": 0.5958, "letter_rule": 0.5645, "bare": 0.5958}
+  {"group": "sign", "op": "none", "page": "f66r", "program": "q1+above+thread3+bench2+sign", "words_written": 0.5958, "letter_rule": 0.5958, "bare": 0.5958}
+  {"group": "sign", "op": "sign_ring1", "page": "f58r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6488, "letter_rule": 0.6488, "bare": 0.6488}
+  {"group": "sign", "op": "sign_ring1", "page": "f58r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6488, "letter_rule": 0.6488, "bare": 0.6488}
+  {"group": "sign", "op": "sign_ring1", "page": "f58r", "program": "q1+prev2+below+opposite+sign", "words_written": 0.5308, "letter_rule": 0.5308, "bare": 0.5308}
+  {"group": "sign", "op": "sign_ring1", "page": "f58r", "program": "q4+below+opposite+bench2+sign", "words_written": 0.5308, "letter_rule": 0.5308, "bare": 0.5308}
+  {"group": "sign", "op": "sign_ring1", "page": "f58r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.5228, "letter_rule": 0.5228, "bare": 0.5228}
+  {"group": "sign", "op": "sign_ring1", "page": "f66r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.6516}
+  {"group": "sign", "op": "sign_ring1", "page": "f66r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.6516}
+  {"group": "sign", "op": "sign_ring1", "page": "f66r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.6167, "letter_rule": 0.6167, "bare": 0.6167}
+  {"group": "sign", "op": "sign_ring1", "page": "f66r", "program": "q1+above+below+below+sign", "words_written": 0.5958, "letter_rule": 0.5645, "bare": 0.5958}
+  {"group": "sign", "op": "sign_ring1", "page": "f66r", "program": "q1+above+thread3+bench2+sign", "words_written": 0.5958, "letter_rule": 0.5958, "bare": 0.5958}
+  {"group": "sign", "op": "sign_ring3", "page": "f58r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6488, "letter_rule": 0.6488, "bare": 0.6488}
+  {"group": "sign", "op": "sign_ring3", "page": "f58r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6488, "letter_rule": 0.6488, "bare": 0.6488}
+  {"group": "sign", "op": "sign_ring3", "page": "f58r", "program": "q3+find4+thread2+prev2+sign", "words_written": 0.5737, "letter_rule": 0.5737, "bare": 0.0724}
+  {"group": "sign", "op": "sign_ring3", "page": "f58r", "program": "q1+prev2+below+opposite+sign", "words_written": 0.5308, "letter_rule": 0.5308, "bare": 0.5308}
+  {"group": "sign", "op": "sign_ring3", "page": "f58r", "program": "q4+below+opposite+bench2+sign", "words_written": 0.5308, "letter_rule": 0.5308, "bare": 0.5308}
+  {"group": "sign", "op": "sign_ring3", "page": "f66r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.6516}
+  {"group": "sign", "op": "sign_ring3", "page": "f66r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.6516}
+  {"group": "sign", "op": "sign_ring3", "page": "f66r", "program": "q3+find4+thread2+prev2+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.0976}
+  {"group": "sign", "op": "sign_ring3", "page": "f66r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.6167, "letter_rule": 0.6167, "bare": 0.6167}
+  {"group": "sign", "op": "sign_ring3", "page": "f66r", "program": "q1+above+below+below+sign", "words_written": 0.5958, "letter_rule": 0.5645, "bare": 0.5958}
+  {"group": "sign", "op": "sign_ring4", "page": "f58r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6488, "letter_rule": 0.6488, "bare": 0.6488}
+  {"group": "sign", "op": "sign_ring4", "page": "f58r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6488, "letter_rule": 0.6488, "bare": 0.6488}
+  {"group": "sign", "op": "sign_ring4", "page": "f58r", "program": "q1+find4+above+opposite+sign", "words_written": 0.5657, "letter_rule": 0.5657, "bare": 0.4799}
+  {"group": "sign", "op": "sign_ring4", "page": "f58r", "program": "q1+prev2+below+opposite+sign", "words_written": 0.5308, "letter_rule": 0.5308, "bare": 0.5308}
+  {"group": "sign", "op": "sign_ring4", "page": "f58r", "program": "q4+below+opposite+bench2+sign", "words_written": 0.5308, "letter_rule": 0.5308, "bare": 0.5308}
+  {"group": "sign", "op": "sign_ring4", "page": "f66r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.6516}
+  {"group": "sign", "op": "sign_ring4", "page": "f66r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.6516}
+  {"group": "sign", "op": "sign_ring4", "page": "f66r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.6167, "letter_rule": 0.6167, "bare": 0.6167}
+  {"group": "sign", "op": "sign_ring4", "page": "f66r", "program": "q1+above+below+below+sign", "words_written": 0.5958, "letter_rule": 0.5645, "bare": 0.5958}
+  {"group": "sign", "op": "sign_ring4", "page": "f66r", "program": "q1+above+thread3+bench2+sign", "words_written": 0.5958, "letter_rule": 0.5645, "bare": 0.5958}
+  {"group": "sign", "op": "sign_ring", "page": "f58r", "program": "q2+find4+thread2+next2+sign", "words_written": 0.815, "letter_rule": 0.815, "bare": 0.0724}
+  {"group": "sign", "op": "sign_ring", "page": "f58r", "program": "q3+find3+above+next2+sign", "words_written": 0.7909, "letter_rule": 0.7909, "bare": 0.067}
+  {"group": "sign", "op": "sign_ring", "page": "f58r", "program": "q3+find4+thread2+prev2+sign", "words_written": 0.7775, "letter_rule": 0.7775, "bare": 0.0724}
+  {"group": "sign", "op": "sign_ring", "page": "f58r", "program": "q3+find4+thread2+opposite2+sign", "words_written": 0.7346, "letter_rule": 0.7346, "bare": 0.0724}
+  {"group": "sign", "op": "sign_ring", "page": "f58r", "program": "q1+find4+thread2+opposite2+sign", "words_written": 0.7212, "letter_rule": 0.7212, "bare": 0.0509}
+  {"group": "sign", "op": "sign_ring", "page": "f66r", "program": "q2+find4+thread2+next2+sign", "words_written": 0.7352, "letter_rule": 0.7352, "bare": 0.1463}
+  {"group": "sign", "op": "sign_ring", "page": "f66r", "program": "q3+find4+thread2+opposite2+sign", "words_written": 0.7143, "letter_rule": 0.7143, "bare": 0.0976}
+  {"group": "sign", "op": "sign_ring", "page": "f66r", "program": "q3+find4+thread2+prev2+sign", "words_written": 0.7108, "letter_rule": 0.7108, "bare": 0.0976}
+  {"group": "sign", "op": "sign_ring", "page": "f66r", "program": "q4+find4+thread2+prev2+sign", "words_written": 0.7108, "letter_rule": 0.7108, "bare": 0.0801}
+  {"group": "sign", "op": "sign_ring", "page": "f66r", "program": "q3+find3+above+next2+sign", "words_written": 0.7003, "letter_rule": 0.7003, "bare": 0.0592}
+  {"group": "sign", "op": "sign_switch1", "page": "f58r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6515, "letter_rule": 0.6515, "bare": 0.6488}
+  {"group": "sign", "op": "sign_switch1", "page": "f58r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6515, "letter_rule": 0.6515, "bare": 0.6488}
+  {"group": "sign", "op": "sign_switch1", "page": "f58r", "program": "q1+prev2+below+opposite+sign", "words_written": 0.5362, "letter_rule": 0.5362, "bare": 0.5308}
+  {"group": "sign", "op": "sign_switch1", "page": "f58r", "program": "q4+below+opposite+bench2+sign", "words_written": 0.5362, "letter_rule": 0.5362, "bare": 0.5308}
+  {"group": "sign", "op": "sign_switch1", "page": "f58r", "program": "q2+below+opposite+bench2+sign", "words_written": 0.5308, "letter_rule": 0.5308, "bare": 0.5094}
+  {"group": "sign", "op": "sign_switch1", "page": "f66r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.6516}
+  {"group": "sign", "op": "sign_switch1", "page": "f66r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.6516}
+  {"group": "sign", "op": "sign_switch1", "page": "f66r", "program": "q4+opposite+find4+above+sign", "words_written": 0.6167, "letter_rule": 0.6167, "bare": 0.3902}
+  {"group": "sign", "op": "sign_switch1", "page": "f66r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.6167, "letter_rule": 0.6167, "bare": 0.6167}
+  {"group": "sign", "op": "sign_switch1", "page": "f66r", "program": "q4+opposite+find4+thread2+sign", "words_written": 0.6167, "letter_rule": 0.6167, "bare": 0.0592}
+  {"group": "sign", "op": "sign_switch3", "page": "f58r", "program": "q1+next2+above+sign", "words_written": 0.6515, "letter_rule": 0.6515, "bare": 0.0724}
+  {"group": "sign", "op": "sign_switch3", "page": "f58r", "program": "q1+next2+thread4+bench2+sign", "words_written": 0.6515, "letter_rule": 0.6515, "bare": 0.437}
+  {"group": "sign", "op": "sign_switch3", "page": "f58r", "program": "q1+next2+above+bench2+sign", "words_written": 0.6515, "letter_rule": 0.6515, "bare": 0.0777}
+  {"group": "sign", "op": "sign_switch3", "page": "f58r", "program": "q1+next2+above+thread4+sign", "words_written": 0.6515, "letter_rule": 0.6515, "bare": 0.437}
+  {"group": "sign", "op": "sign_switch3", "page": "f58r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6488, "letter_rule": 0.6488, "bare": 0.6488}
+  {"group": "sign", "op": "sign_switch3", "page": "f66r", "program": "q1+next2+thread4+bench2+sign", "words_written": 0.6585, "letter_rule": 0.6585, "bare": 0.4669}
+  {"group": "sign", "op": "sign_switch3", "page": "f66r", "program": "q1+next2+above+thread4+sign", "words_written": 0.6551, "letter_rule": 0.6551, "bare": 0.4634}
+  {"group": "sign", "op": "sign_switch3", "page": "f66r", "program": "q1+next2+above+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.0906}
+  {"group": "sign", "op": "sign_switch3", "page": "f66r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.6516}
+  {"group": "sign", "op": "sign_switch3", "page": "f66r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.6516}
+  {"group": "sign", "op": "sign_switch4", "page": "f58r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6515, "letter_rule": 0.6515, "bare": 0.6488}
+  {"group": "sign", "op": "sign_switch4", "page": "f58r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6515, "letter_rule": 0.6515, "bare": 0.6488}
+  {"group": "sign", "op": "sign_switch4", "page": "f58r", "program": "q1+above+below+below+sign", "words_written": 0.5389, "letter_rule": 0.5389, "bare": 0.5013}
+  {"group": "sign", "op": "sign_switch4", "page": "f58r", "program": "q1+above+thread3+bench2+sign", "words_written": 0.5389, "letter_rule": 0.5389, "bare": 0.504}
+  {"group": "sign", "op": "sign_switch4", "page": "f58r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.5335, "letter_rule": 0.5335, "bare": 0.5228}
+  {"group": "sign", "op": "sign_switch4", "page": "f66r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6551, "letter_rule": 0.6551, "bare": 0.6516}
+  {"group": "sign", "op": "sign_switch4", "page": "f66r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6551, "letter_rule": 0.6551, "bare": 0.6516}
+  {"group": "sign", "op": "sign_switch4", "page": "f66r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.6202, "letter_rule": 0.6202, "bare": 0.6167}
+  {"group": "sign", "op": "sign_switch4", "page": "f66r", "program": "q1+above+below+below+sign", "words_written": 0.6132, "letter_rule": 0.6132, "bare": 0.5958}
+  {"group": "sign", "op": "sign_switch4", "page": "f66r", "program": "q1+above+thread3+bench2+sign", "words_written": 0.6132, "letter_rule": 0.6132, "bare": 0.5958}
+  {"group": "sign", "op": "sign_bench", "page": "f58r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6488, "letter_rule": 0.6488, "bare": 0.6488}
+  {"group": "sign", "op": "sign_bench", "page": "f58r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6488, "letter_rule": 0.6488, "bare": 0.6488}
+  {"group": "sign", "op": "sign_bench", "page": "f58r", "program": "q1+prev2+below+opposite+sign", "words_written": 0.5308, "letter_rule": 0.5308, "bare": 0.5308}
+  {"group": "sign", "op": "sign_bench", "page": "f58r", "program": "q4+below+opposite+bench2+sign", "words_written": 0.5308, "letter_rule": 0.5308, "bare": 0.5308}
+  {"group": "sign", "op": "sign_bench", "page": "f58r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.5228, "letter_rule": 0.5228, "bare": 0.5228}
+  {"group": "sign", "op": "sign_bench", "page": "f66r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.6516}
+  {"group": "sign", "op": "sign_bench", "page": "f66r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.6516}
+  {"group": "sign", "op": "sign_bench", "page": "f66r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.6167, "letter_rule": 0.6167, "bare": 0.6167}
+  {"group": "sign", "op": "sign_bench", "page": "f66r", "program": "q1+above+below+below+sign", "words_written": 0.6063, "letter_rule": 0.5645, "bare": 0.5958}
+  {"group": "sign", "op": "sign_bench", "page": "f66r", "program": "q1+above+thread3+bench2+sign", "words_written": 0.6063, "letter_rule": 0.6063, "bare": 0.5958}
+  {"group": "sign", "op": "sign_bench_any", "page": "f58r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6488, "letter_rule": 0.6488, "bare": 0.6488}
+  {"group": "sign", "op": "sign_bench_any", "page": "f58r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6488, "letter_rule": 0.6488, "bare": 0.6488}
+  {"group": "sign", "op": "sign_bench_any", "page": "f58r", "program": "q1+prev2+below+opposite+sign", "words_written": 0.5335, "letter_rule": 0.5335, "bare": 0.5308}
+  {"group": "sign", "op": "sign_bench_any", "page": "f58r", "program": "q4+below+opposite+bench2+sign", "words_written": 0.5335, "letter_rule": 0.5335, "bare": 0.5308}
+  {"group": "sign", "op": "sign_bench_any", "page": "f58r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.5228, "letter_rule": 0.5228, "bare": 0.5228}
+  {"group": "sign", "op": "sign_bench_any", "page": "f66r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.6516}
+  {"group": "sign", "op": "sign_bench_any", "page": "f66r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6516, "letter_rule": 0.6516, "bare": 0.6516}
+  {"group": "sign", "op": "sign_bench_any", "page": "f66r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.6167, "letter_rule": 0.6167, "bare": 0.6167}
+  {"group": "sign", "op": "sign_bench_any", "page": "f66r", "program": "q1+above+below+below+sign", "words_written": 0.6098, "letter_rule": 0.5645, "bare": 0.5958}
+  {"group": "sign", "op": "sign_bench_any", "page": "f66r", "program": "q1+above+thread3+bench2+sign", "words_written": 0.6098, "letter_rule": 0.6098, "bare": 0.5958}
+  {"group": "sign", "op": "bench_row", "page": "f58r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6515, "letter_rule": 0.6515, "bare": 0.6488}
+  {"group": "sign", "op": "bench_row", "page": "f58r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6515, "letter_rule": 0.6515, "bare": 0.6488}
+  {"group": "sign", "op": "bench_row", "page": "f58r", "program": "q1+prev2+below+opposite+sign", "words_written": 0.5335, "letter_rule": 0.5335, "bare": 0.5308}
+  {"group": "sign", "op": "bench_row", "page": "f58r", "program": "q4+below+opposite+bench2+sign", "words_written": 0.5335, "letter_rule": 0.5335, "bare": 0.5308}
+  {"group": "sign", "op": "bench_row", "page": "f58r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.5228, "letter_rule": 0.5228, "bare": 0.5228}
+  {"group": "sign", "op": "bench_row", "page": "f66r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6551, "letter_rule": 0.6551, "bare": 0.6516}
+  {"group": "sign", "op": "bench_row", "page": "f66r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6551, "letter_rule": 0.6551, "bare": 0.6516}
+  {"group": "sign", "op": "bench_row", "page": "f66r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.6167, "letter_rule": 0.6167, "bare": 0.6167}
+  {"group": "sign", "op": "bench_row", "page": "f66r", "program": "q1+above+below+below+sign", "words_written": 0.6063, "letter_rule": 0.6063, "bare": 0.5958}
+  {"group": "sign", "op": "bench_row", "page": "f66r", "program": "q1+above+thread3+bench2+sign", "words_written": 0.6063, "letter_rule": 0.6063, "bare": 0.5958}
+  {"group": "sign", "op": "bench_ring1", "page": "f58r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6542, "letter_rule": 0.6542, "bare": 0.6488}
+  {"group": "sign", "op": "bench_ring1", "page": "f58r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6542, "letter_rule": 0.6542, "bare": 0.6488}
+  {"group": "sign", "op": "bench_ring1", "page": "f58r", "program": "q1+prev2+below+opposite+sign", "words_written": 0.5362, "letter_rule": 0.5362, "bare": 0.5308}
+  {"group": "sign", "op": "bench_ring1", "page": "f58r", "program": "q4+below+opposite+bench2+sign", "words_written": 0.5362, "letter_rule": 0.5362, "bare": 0.5308}
+  {"group": "sign", "op": "bench_ring1", "page": "f58r", "program": "q1+above+below+below+sign", "words_written": 0.5335, "letter_rule": 0.5335, "bare": 0.5013}
+  {"group": "sign", "op": "bench_ring1", "page": "f66r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6551, "letter_rule": 0.6551, "bare": 0.6516}
+  {"group": "sign", "op": "bench_ring1", "page": "f66r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6551, "letter_rule": 0.6551, "bare": 0.6516}
+  {"group": "sign", "op": "bench_ring1", "page": "f66r", "program": "q4+opposite+find4+above+sign", "words_written": 0.6167, "letter_rule": 0.6167, "bare": 0.3902}
+  {"group": "sign", "op": "bench_ring1", "page": "f66r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.6167, "letter_rule": 0.6167, "bare": 0.6167}
+  {"group": "sign", "op": "bench_ring1", "page": "f66r", "program": "q4+opposite+find4+thread2+sign", "words_written": 0.6167, "letter_rule": 0.6167, "bare": 0.0592}
+  {"group": "sign", "op": "bench_ring3", "page": "f58r", "program": "q1+next2+above+sign", "words_written": 0.6542, "letter_rule": 0.6542, "bare": 0.0724}
+  {"group": "sign", "op": "bench_ring3", "page": "f58r", "program": "q1+next2+thread4+bench2+sign", "words_written": 0.6542, "letter_rule": 0.6542, "bare": 0.437}
+  {"group": "sign", "op": "bench_ring3", "page": "f58r", "program": "q1+next2+above+bench2+sign", "words_written": 0.6542, "letter_rule": 0.6542, "bare": 0.0777}
+  {"group": "sign", "op": "bench_ring3", "page": "f58r", "program": "q1+next2+above+thread4+sign", "words_written": 0.6542, "letter_rule": 0.6542, "bare": 0.437}
+  {"group": "sign", "op": "bench_ring3", "page": "f58r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6488, "letter_rule": 0.6488, "bare": 0.6488}
+  {"group": "sign", "op": "bench_ring3", "page": "f66r", "program": "q1+next2+above+sign", "words_written": 0.6551, "letter_rule": 0.6551, "bare": 0.0906}
+  {"group": "sign", "op": "bench_ring3", "page": "f66r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6551, "letter_rule": 0.6551, "bare": 0.6516}
+  {"group": "sign", "op": "bench_ring3", "page": "f66r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6551, "letter_rule": 0.6551, "bare": 0.6516}
+  {"group": "sign", "op": "bench_ring3", "page": "f66r", "program": "q1+next2+thread4+bench2+sign", "words_written": 0.6551, "letter_rule": 0.6551, "bare": 0.4669}
+  {"group": "sign", "op": "bench_ring3", "page": "f66r", "program": "q1+next2+above+bench2+sign", "words_written": 0.6551, "letter_rule": 0.6551, "bare": 0.1045}
+  {"group": "sign", "op": "bench_ring4", "page": "f58r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6542, "letter_rule": 0.6542, "bare": 0.6488}
+  {"group": "sign", "op": "bench_ring4", "page": "f58r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6542, "letter_rule": 0.6542, "bare": 0.6488}
+  {"group": "sign", "op": "bench_ring4", "page": "f58r", "program": "q1+above+below+below+sign", "words_written": 0.5442, "letter_rule": 0.5442, "bare": 0.5013}
+  {"group": "sign", "op": "bench_ring4", "page": "f58r", "program": "q1+above+thread3+bench2+sign", "words_written": 0.5442, "letter_rule": 0.5442, "bare": 0.504}
+  {"group": "sign", "op": "bench_ring4", "page": "f58r", "program": "q1+prev2+below+opposite+sign", "words_written": 0.5308, "letter_rule": 0.5308, "bare": 0.5308}
+  {"group": "sign", "op": "bench_ring4", "page": "f66r", "program": "q1+next2+above+thread3+sign", "words_written": 0.6551, "letter_rule": 0.6551, "bare": 0.6516}
+  {"group": "sign", "op": "bench_ring4", "page": "f66r", "program": "q1+next2+below+bench2+sign", "words_written": 0.6551, "letter_rule": 0.6551, "bare": 0.6516}
+  {"group": "sign", "op": "bench_ring4", "page": "f66r", "program": "q4+opposite+find4+thread1+sign", "words_written": 0.6202, "letter_rule": 0.6202, "bare": 0.6167}
+  {"group": "sign", "op": "bench_ring4", "page": "f66r", "program": "q1+above+below+below+sign", "words_written": 0.6132, "letter_rule": 0.6132, "bare": 0.5958}
+  {"group": "sign", "op": "bench_ring4", "page": "f66r", "program": "q1+above+thread3+bench2+sign", "words_written": 0.6132, "letter_rule": 0.6132, "bare": 0.5958}
+  {"group": "sign", "op": "loose_rings", "page": "f58r", "program": "q1+opposite+find4+thread2+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.0751}
+  {"group": "sign", "op": "loose_rings", "page": "f58r", "program": "q1+opposite2+find4+thread2+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.0751}
+  {"group": "sign", "op": "loose_rings", "page": "f58r", "program": "q1+prev2+find4+thread2+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.0724}
+  {"group": "sign", "op": "loose_rings", "page": "f58r", "program": "q2+find3+above+opposite+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.067}
+  {"group": "sign", "op": "loose_rings", "page": "f58r", "program": "q3+find1+find4+thread2+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.059}
+  {"group": "sign", "op": "loose_rings", "page": "f66r", "program": "q1+opposite+find4+thread2+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.0906}
+  {"group": "sign", "op": "loose_rings", "page": "f66r", "program": "q1+opposite2+find4+thread2+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.0976}
+  {"group": "sign", "op": "loose_rings", "page": "f66r", "program": "q1+prev2+find4+thread2+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.0767}
+  {"group": "sign", "op": "loose_rings", "page": "f66r", "program": "q2+find3+above+opposite+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.0767}
+  {"group": "sign", "op": "loose_rings", "page": "f66r", "program": "q3+find1+find4+thread2+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.0836}
+  {"group": "sign", "op": "ceiling", "page": "f58r", "program": "q1+opposite+find4+thread2+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.0751}
+  {"group": "sign", "op": "ceiling", "page": "f58r", "program": "q1+opposite2+find4+thread2+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.0751}
+  {"group": "sign", "op": "ceiling", "page": "f58r", "program": "q1+prev2+find4+thread2+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.0724}
+  {"group": "sign", "op": "ceiling", "page": "f58r", "program": "q2+find3+above+opposite+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.067}
+  {"group": "sign", "op": "ceiling", "page": "f58r", "program": "q3+find1+find4+thread2+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.059}
+  {"group": "sign", "op": "ceiling", "page": "f66r", "program": "q1+opposite+find4+thread2+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.0906}
+  {"group": "sign", "op": "ceiling", "page": "f66r", "program": "q1+opposite2+find4+thread2+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.0976}
+  {"group": "sign", "op": "ceiling", "page": "f66r", "program": "q1+prev2+find4+thread2+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.0767}
+  {"group": "sign", "op": "ceiling", "page": "f66r", "program": "q2+find3+above+opposite+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.0767}
+  {"group": "sign", "op": "ceiling", "page": "f66r", "program": "q3+find1+find4+thread2+sign", "words_written": 1.0, "letter_rule": 1.0, "bare": 0.0836}
+
+{"op": "none", "page": "f58r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6488, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 258, "switches_clean": 0, "plant_slips": 0.9839, "left_out_slips": 258, "switches_slips": 0, "plant_babble": {"same": 0.0027, "one_unit": 0.0351}}
+{"op": "none", "page": "f66r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6516, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 334, "switches_clean": 0, "plant_slips": 0.9965, "left_out_slips": 334, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0106}}
+{"op": "sign_ring1", "page": "f58r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6488, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 231, "switches_clean": 0, "plant_slips": 0.9893, "left_out_slips": 231, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0135}}
+{"op": "sign_ring1", "page": "f66r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6516, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 153, "switches_clean": 0, "plant_slips": 0.993, "left_out_slips": 153, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0177}}
+{"op": "sign_ring3", "page": "f58r", "program": "q1+find4+opposite+find4+first1", "manuscript": 0.6702, "draw": "random", "plant_clean": 1.0, "left_out_clean": 324, "switches_clean": 0, "plant_slips": 0.9866, "left_out_slips": 324, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0324}}
+{"op": "sign_ring3", "page": "f66r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6516, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 153, "switches_clean": 0, "plant_slips": 0.993, "left_out_slips": 153, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0177}}
+{"op": "sign_ring4", "page": "f58r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6488, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 231, "switches_clean": 0, "plant_slips": 0.9893, "left_out_slips": 231, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0135}}
+{"op": "sign_ring4", "page": "f66r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6516, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 153, "switches_clean": 0, "plant_slips": 0.993, "left_out_slips": 153, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0177}}
+{"op": "sign_ring", "page": "f58r", "program": "q2+find4+thread2+next2+sign", "manuscript": 0.815, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 337, "switches_clean": 0, "plant_slips": 0.9812, "left_out_slips": 337, "switches_slips": 0, "plant_babble": {"same": 0.0027, "one_unit": 0.0135}}
+{"op": "sign_ring", "page": "f66r", "program": "q2+find4+thread2+next2+sign", "manuscript": 0.7352, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 294, "switches_clean": 0, "plant_slips": 0.9895, "left_out_slips": 294, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0106}}
+{"op": "sign_switch1", "page": "f58r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6515, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 918, "switches_clean": 2, "plant_slips": 0.9866, "left_out_slips": 918, "switches_slips": 2, "plant_babble": {"same": 0.0, "one_unit": 0.0324}}
+{"op": "sign_switch1", "page": "f66r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6516, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 798, "switches_clean": 3, "plant_slips": 0.993, "left_out_slips": 798, "switches_slips": 3, "plant_babble": {"same": 0.0, "one_unit": 0.0106}}
+{"op": "sign_switch3", "page": "f58r", "program": "q1+next2+above+sign", "manuscript": 0.6515, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 799, "switches_clean": 0, "plant_slips": 0.9812, "left_out_slips": 799, "switches_slips": 0, "plant_babble": {"same": 0.0027, "one_unit": 0.0351}}
+{"op": "sign_switch3", "page": "f66r", "program": "q1+next2+thread4+bench2+sign", "manuscript": 0.6585, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 559, "switches_clean": 3, "plant_slips": 0.9895, "left_out_slips": 559, "switches_slips": 3, "plant_babble": {"same": 0.0, "one_unit": 0.0071}}
+{"op": "sign_switch4", "page": "f58r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6515, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 890, "switches_clean": 0, "plant_slips": 0.992, "left_out_slips": 890, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0243}}
+{"op": "sign_switch4", "page": "f66r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6551, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 693, "switches_clean": 0, "plant_slips": 0.993, "left_out_slips": 693, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0177}}
+{"op": "sign_bench", "page": "f58r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6488, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 323, "switches_clean": 0, "plant_slips": 0.9866, "left_out_slips": 323, "switches_slips": 0, "plant_babble": {"same": 0.0027, "one_unit": 0.0243}}
+{"op": "sign_bench", "page": "f66r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6516, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 282, "switches_clean": 0, "plant_slips": 0.9965, "left_out_slips": 282, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0177}}
+{"op": "sign_bench_any", "page": "f58r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6488, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 258, "switches_clean": 0, "plant_slips": 0.9839, "left_out_slips": 258, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0351}}
+{"op": "sign_bench_any", "page": "f66r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6516, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 334, "switches_clean": 0, "plant_slips": 0.9861, "left_out_slips": 334, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0035}}
+{"op": "bench_row", "page": "f58r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6515, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 188, "switches_clean": 0, "plant_slips": 0.9812, "left_out_slips": 188, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0243}}
+{"op": "bench_row", "page": "f66r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6551, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 89, "switches_clean": 0, "plant_slips": 0.9895, "left_out_slips": 89, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0106}}
+{"op": "bench_ring1", "page": "f58r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6542, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 542, "switches_clean": 344, "plant_slips": 0.9946, "left_out_slips": 549, "switches_slips": 347, "plant_babble": {"same": 0.0027, "one_unit": 0.0216}}
+{"op": "bench_ring1", "page": "f66r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6551, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 496, "switches_clean": 303, "plant_slips": 0.9895, "left_out_slips": 511, "switches_slips": 305, "plant_babble": {"same": 0.0, "one_unit": 0.0106}}
+{"op": "bench_ring3", "page": "f58r", "program": "q1+next2+above+sign", "manuscript": 0.6542, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 542, "switches_clean": 340, "plant_slips": 0.992, "left_out_slips": 549, "switches_slips": 348, "plant_babble": {"same": 0.0, "one_unit": 0.0243}}
+{"op": "bench_ring3", "page": "f66r", "program": "q1+next2+above+sign", "manuscript": 0.6551, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 496, "switches_clean": 303, "plant_slips": 0.993, "left_out_slips": 511, "switches_slips": 303, "plant_babble": {"same": 0.0, "one_unit": 0.0035}}
+{"op": "bench_ring4", "page": "f58r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6542, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 645, "switches_clean": 442, "plant_slips": 0.9786, "left_out_slips": 606, "switches_slips": 419, "plant_babble": {"same": 0.0027, "one_unit": 0.027}}
+{"op": "bench_ring4", "page": "f66r", "program": "q1+next2+above+thread3+sign", "manuscript": 0.6551, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 516, "switches_clean": 385, "plant_slips": 0.9861, "left_out_slips": 463, "switches_slips": 384, "plant_babble": {"same": 0.0, "one_unit": 0.0142}}
+{"op": "loose_rings", "page": "f58r", "program": "q1+opposite+find4+thread2+sign", "manuscript": 1.0, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 469, "switches_clean": 0, "plant_slips": 0.9973, "left_out_slips": 469, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0297}}
+{"op": "loose_rings", "page": "f66r", "program": "q1+opposite+find4+thread2+sign", "manuscript": 1.0, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 409, "switches_clean": 0, "plant_slips": 0.9965, "left_out_slips": 409, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0106}}
+{"op": "ceiling", "page": "f58r", "program": "q1+opposite+find4+thread2+sign", "manuscript": 1.0, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 552, "switches_clean": 0, "plant_slips": 1.0, "left_out_slips": 552, "switches_slips": 0, "plant_babble": {"same": 0.0027, "one_unit": 0.0162}}
+{"op": "ceiling", "page": "f66r", "program": "q1+opposite+find4+thread2+sign", "manuscript": 1.0, "draw": "favourable", "plant_clean": 1.0, "left_out_clean": 487, "switches_clean": 0, "plant_slips": 1.0, "left_out_slips": 487, "switches_slips": 0, "plant_babble": {"same": 0.0, "one_unit": 0.0177}}

@@ -1,0 +1,6 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+{"page": "f58r", "words": 373, "babble": {"same": 0.0054, "one_unit": 0.0486}, "every_piece": 1.0}
+box.sources: remotefox/cteni/f66r.txt e8faa65debd1 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+{"page": "f66r", "words": 287, "babble": {"same": 0.0106, "one_unit": 0.0355}, "every_piece": 1.0}
+{"positions": 1176, "part": 0, "parts": 2, "positions_here": 588}
+{"dropped_plain_text_programs": 6841}

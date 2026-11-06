@@ -1,0 +1,22 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+Prediction and bands (written before the run):
+- plant: the true program the sample's best, dW over its positional deal >= +0.2, above every null text's best;
+  otherwise the measure cannot see the operation and the manuscript's numbers say nothing.
+- manuscript: dW >= +0.2 and above every null text's best: a candidate (pool, full record); +0.1 to +0.2 above the
+  nulls: a trace; below +0.1 or not above the nulls: nothing. Expected: nothing (I281: the bare `sign` family dW <= +0.16
+  over the free atoms, the positional null is stricter).
+
+{"plant": "q2+find4+thread2+next2+sign", "draw": "valid", "left_out": 187}
+{"program": "q2+find4+thread2+next2+sign", "dW": [0.0, 0.0, 0.0, 0.0, 0.0], "words": [0.9946, 0.9946, 0.9946, 0.9946, 0.9946]}
+{"program": "q3+find3+above+next2+sign", "dW": [-0.008, 0.0134, -0.0054, 0.0027, -0.0054], "words": [0.882, 0.8981, 0.882, 0.8874, 0.882]}
+{"program": "q3+find4+thread2+prev2+sign", "dW": [0.0, 0.0, 0.0, 0.0, 0.0], "words": [0.9812, 0.9812, 0.9812, 0.9812, 0.9812]}
+{"program": "q3+find4+thread2+opposite2+sign", "dW": [0.0027, 0.0027, -0.0027, -0.0027, 0.0], "words": [0.9383, 0.9437, 0.9357, 0.9357, 0.9357]}
+{"program": "q1+find4+thread2+opposite2+sign", "dW": [0.0027, 0.0027, -0.0027, -0.0027, 0.0], "words": [0.9464, 0.9517, 0.9437, 0.9437, 0.9437]}
+{"program": "q4+find4+thread2+prev2+sign", "dW": [0.0, 0.0, 0.0, 0.0, 0.0], "words": [0.9786, 0.9786, 0.9786, 0.9786, 0.9786]}
+{"program": "q3+find1+find4+thread2+sign", "dW": [-0.0027, 0.0107, -0.0241, -0.008, -0.0054], "words": [0.8365, 0.8499, 0.8284, 0.8311, 0.8311]}
+{"program": "q4+find4+find3+above+sign", "dW": [-0.0107, 0.0134, -0.008, 0.0027, -0.0054], "words": [0.8794, 0.8954, 0.8794, 0.8847, 0.8794]}
+{"program": "q1+find4+thread2+prev2+sign", "dW": [-0.0134, 0.0107, -0.0134, 0.0054, -0.008], "words": [0.8579, 0.874, 0.8606, 0.866, 0.8579]}
+{"program": "q1+opposite2+find4+thread2+sign", "dW": [-0.0054, 0.0, -0.0161, -0.0027, -0.0027], "words": [0.8633, 0.8713, 0.866, 0.8633, 0.8606]}
+{"program": "q1+find3+above+next2+sign", "dW": [-0.0134, 0.008, -0.0188, 0.0, 0.0], "words": [0.8231, 0.8338, 0.8204, 0.8284, 0.8257]}
+{"program": "q3+find4+thread2+next2+sign", "dW": [0.0027, 0.0027, -0.0027, -0.0027, 0.0], "words": [0.9437, 0.9491, 0.941, 0.941, 0.941]}
+{"page": "f58r", "text": "plant", "best": "q3+find4+thread2+opposite2+sign", "best_dW": 0.0027, "best_words": 0.9383, "null_texts_best_dW": [0.0134, 0.0, 0.0054, 0.0], "above_every_null": false}

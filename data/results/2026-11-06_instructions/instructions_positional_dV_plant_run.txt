@@ -1,0 +1,23 @@
+box.sources: remotefox/cteni/f58r.txt 470f1744f345 (remotefox) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+Prediction and bands for dV (written before the run; flat dW is blind to `sign` programs: a letter is one sign, so any
+deal of the units is written as well, the plant gave the true program dW 0.000):
+- dV: the straightened reading's value in bits (the 17-class language through the key) on the text minus on its
+  positional deal; I281's band of the truth over the free atoms +3 092 to +8 685.
+- plant: the true program first, dV >= +1 500 and above every null text's best; otherwise the measure is blind here.
+- manuscript: dV >= +1 500 and above every null text's best: a candidate; +500 to +1 500 above the nulls: a trace;
+  otherwise nothing. Expected: nothing.
+
+{"plant": "q2+find4+thread2+next2+sign", "draw": "valid", "left_out": 187}
+{"program": "q2+find4+thread2+next2+sign", "dV": [-261.35, -18.09, -535.37], "text": [-8057.32, -7521.46, -8686.55]}
+{"program": "q3+find3+above+next2+sign", "dV": [127.2, 679.17, -1077.73], "text": [-9315.32, -8822.95, -9933.1]}
+{"program": "q3+find4+thread2+prev2+sign", "dV": [36.21, -34.03, 1094.62], "text": [-9950.13, -9232.11, -8910.43]}
+{"program": "q3+find4+thread2+opposite2+sign", "dV": [2657.42, 919.76, -656.11], "text": [-8182.22, -7985.63, -10128.72]}
+{"program": "q1+find4+thread2+opposite2+sign", "dV": [-1919.37, 530.46, -589.42], "text": [-9225.01, -9685.85, -8756.6]}
+{"program": "q4+find4+thread2+prev2+sign", "dV": [-522.64, -575.85, -1135.77], "text": [-10142.49, -11205.94, -10960.27]}
+{"program": "q3+find1+find4+thread2+sign", "dV": [1032.02, 598.9, 2684.81], "text": [-10636.51, -11155.11, -9898.44]}
+{"program": "q4+find4+find3+above+sign", "dV": [-944.56, 69.13, 596.0], "text": [-12262.44, -12094.78, -12220.5]}
+{"program": "q1+find4+thread2+prev2+sign", "dV": [-406.88, -2143.26, 13.84], "text": [-9778.1, -11768.59, -9847.46]}
+{"program": "q1+opposite2+find4+thread2+sign", "dV": [59.42, 772.35, 370.27], "text": [-11043.09, -10290.54, -10570.27]}
+{"program": "q1+find3+above+next2+sign", "dV": [-280.25, 510.74, -560.46], "text": [-9812.51, -8781.49, -9286.46]}
+{"program": "q3+find4+thread2+next2+sign", "dV": [1149.59, 1272.45, -986.32], "text": [-7154.11, -7783.74, -8420.0]}
+{"page": "f58r", "text": "plant", "measure": "dV", "best": "q3+find4+thread2+opposite2+sign", "best_dV": 2657.42, "null_texts_best": [1272.45, 2684.81], "above_every_null": false}
