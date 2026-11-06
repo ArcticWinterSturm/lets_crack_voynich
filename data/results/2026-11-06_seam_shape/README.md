@@ -10,8 +10,8 @@ nula = "žádná: bez výplně je pokrytí nutná podmínka (I283, I287); strop 
 kontrola = "plant psaný VM pod tabulkou (latina v 17 třídách, bez výplně) touž mírou pokrytí 1,000 a VM ho přečte celý (test); tabulka „nech polohu“ všude = program bez kroku; kontrola hledání tvaru švu (zasazená tabulka, nula z rozdaných slov) je napsaná, ale neběžela: pod podmínkou pokrytí nemá hledání přípustný bod"
 skript = "scripts/bruteforcers/short_programs/seam_shape.py (`bound`); operace scripts/bruteforcers/short_programs/wheel_rules.py (Rules.aim_table, table_keys, aim_targets)"
 commit = "728a29a0"
-verdikt = "ne v prostoru: q1–q4, 1–3 kroky, výstupy `item`, `sign` a pevné řezy; krok nerozhoduje"
-vysledek = "Tabulka kroku nenapíše f58r nad 0,90: strop ≥ 0,90 má jen 124 z 19 221 knih (všechny `…+thread1+sign` nebo `unit`, výstup z prstence 1) a u 6 nejlepších našlo hledání tabulku s pokrytím nejvýš 0,59–0,67, bez kroku 0,55–0,64. U ostatních knih je strop pod 0,90 pro jakoukoli funkci kroku. Hledání tvaru švu se proto nepustilo."
+verdikt = "ne v prostoru (mez pro 19 097 knih, hledání pro 6 ze 124 knih z prstence 1): q1–q4, 1–3 kroky, výstupy `item`, `sign` a pevné řezy"
+vysledek = "V prostoru krátkých programů tabulka kroku f58r nad 0,90 nenapsala: 19 097 z 19 221 knih má strop pokrytí pod 0,90 pro jakýkoli krok; zbylých 124 (všechny `…+thread1+sign` nebo `unit`, výstup z prstence 1) meze nevylučují, u 6 s nejvyšším holým pokrytím našlo hledání tabulku nejvýš 0,59–0,67 (bez kroku 0,55–0,64), 118 nehledáno. Hledání tvaru švu se proto nepustilo."
 fakta = ["I289"]
 soubory = ["bound_run.txt"]
 data_v_gitu = true
@@ -42,7 +42,7 @@ Krok přidá 3–8 bodů. Nalezené tabulky u většiny jednotek polohu necháva
 
 **Ztráta písmen (pozorování).** Programy z prstence 1 se stropem ≥ 0,90 píšou v jedné poloze nejvýš 14 ze 17 písmen (mez ztráty přes jakýkoli krok a klíč je pak 0,032). Na plantech tvaru f58r s náhodným klíčem ztratí 0,23–0,33 (nejlepší z 10 klíčů) až 0,42–0,49 (medián) písmen bez kroku a 0,31–0,47 / 0,38–0,53 se čtyřmi náhodnými tabulkami (sonda na `q4+opposite+find4+thread1+sign`, čtyři rodiny, mimo výpis). Programy `sign` z prstenců 2–4 mají strop 0,81 a pod krokem ztrácejí 0,21–0,29 (I288). Že se pokrytí a ztráta vylučují pro každý klíč, z toho neplyne.
 
-**Co zůstává otevřené.** Krok řízený textem vyrobí šev o síle knihy (I288). Tvar švu se dá hledat až v prostoru programů, který f58r napíše (≥ 0,95), a takový zatím nemáme. Kód hledání (fitness = vážená korelace log2 liftu tabulky švu plantů s cílem, kontrola se zasazenou tabulkou a nulou z rozdaných slov) je ve skriptu jako `control`, pro takový prostor.
+**Co zůstává otevřené.** Krok řízený textem vyrobí šev o síle knihy (I288). Tvar švu se dá hledat až v prostoru programů, který f58r napíše (≥ 0,95). Takový zatím nemáme. Ze 124 knih z prstence 1, které meze nevylučují (95 z nich má strop ≥ 0,95 a dolní mez ztráty ≤ 0,2), se tabulka hledala jen u 6, a to nedokonvergovaně; zbylých 118 se nehledalo. Kód hledání (fitness = vážená korelace log2 liftu tabulky švu plantů s cílem, kontrola se zasazenou tabulkou a nulou z rozdaných slov) je ve skriptu jako `control`, pro takový prostor.
 
 **Meze:** jen q1–q4, 1–3 kroky, výstupy `item`, `sign` a pevné řezy (bez `any`, rozpětí a delších programů); tabulka míří absolutně na místo řady podle poslední jednotky kusu (ne posun, ne celý kus, ne místo na kole: volba agentky); pokrytí pod tabulkou je výsledek hledání u 6 knih, ne horní mez; jeho čtení f58r, čtení podle kódu před T139. Že strop pokrytí ≥ 0,90 má jen 124 knih z prstence 1, se dalo zjistit z dat položky 7 předem, ještě před zadáním hledání.
 
