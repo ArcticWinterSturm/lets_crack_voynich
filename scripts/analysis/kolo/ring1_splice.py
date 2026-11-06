@@ -109,15 +109,15 @@ def plant_words(available: list[compose.Piece], count: int, seed: int) -> list[t
     return [(rng.choice(firsts).readings[0] + rng.choice(seconds).readings[0],) for _ in range(count)]
 
 
-def dealt_wheel(rng: random.Random) -> disc.Wheel:
+def dealt_wheel(rng: random.Random, layout: str = LAYOUT) -> disc.Wheel:
     """The wheel with the items of every ring dealt among its places, each laid over the arc of its new place."""
     dealt = {}
     for ring in RINGS:
-        items = disc.Wheel(discs=LAYOUT).items(ring)
+        items = disc.Wheel(discs=layout).items(ring)
         order = list(range(len(items)))
         rng.shuffle(order)
         dealt[ring] = tuple(moved(items[source], items[place]) for place, source in enumerate(order))
-    return DealtWheel(discs=LAYOUT, dealt=tuple(sorted(dealt.items())))
+    return DealtWheel(discs=layout, dealt=tuple(sorted(dealt.items())))
 
 
 def moved(item, place):
