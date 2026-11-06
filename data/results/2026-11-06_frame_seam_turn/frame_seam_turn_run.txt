@@ -1,0 +1,157 @@
+box.sources: data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py), remotefox/cteni/f49v.txt 17db0a3f0fd3 (remotefox), remotefox/cteni/f58r.txt 470f1744f345 (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f76r.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f80r.txt not filled yet (= ZL)), remotefox/cteni/f85r1.txt 7ed4e348782d (remotefox), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f85r2.txt not filled yet (= ZL)), data/corpus/tokens.tsv 1dc178227db7 (zl; built from data/ZL3b-n.txt by corpus.py; remotefox/cteni/f111r.txt not filled yet (= ZL)) | alphabet: units, bench orders tee/ete/eet, sh bench s|r|d|y
+script frame_seam_turn.py sha256 99672d45fc69125f; read layer c080dcfd6eb6776e
+grid 68 settings per turn (5.29 deg), tolerance 2.65 deg, fit >= 0.5, seed 1
+seam table: 27383 pairs of words, 17 strong seams (-s>aiin 8.8, -ar>a 5.5, -air>al 5.4, -ar>am 4.5, -ar>ain 4.5, -r>aiin 4.4, -ar>al 4.1, -ar>ar 3.6, -o>l 3.3, -ar>aiin 3.2, -s>al 3.2, -s>ar 3.1, -o>k 3.0, -o>r 2.9, -o>t 2.2, -ain>ar 2.0, -d>y 2.0)
+drawn wheel, inside one ring: I68 frames (group of two marks or more, the word after starts with the first and ends with the last two) 2 of 16; I90 seams (the word after the group) 13 of 14
+prediction (written before the real wheel was scanned): no setting of 12|34 or 1|2|34 above both nulls (p > 0.05)
+
+=== every pair at the drawn wheel (d = 0; pairs inside a disc never turn)
+   words of ring 1, marks of ring 2: frames 0, seams 4 of 12, strong 1
+   words of ring 1, marks of ring 3: frames 0, seams 0 of 6, strong 0
+   words of ring 1, marks of ring 4: frames 0, seams 4 of 13, strong 0
+   words of ring 3, marks of ring 1: frames 0, seams 0 of 3, strong 0
+   words of ring 3, marks of ring 2: frames 0, seams 4 of 8, strong 0
+   words of ring 3, marks of ring 4: frames 0, seams 4 of 8, strong 0
+   words of ring 4, marks of ring 1: frames 0, seams 1 of 1, strong 0
+   words of ring 4, marks of ring 2: frames 0, seams 2 of 2, strong 0
+   words of ring 4, marks of ring 3: frames 0, seams 2 of 2, strong 1
+
+=== 12|34: 68 settings, pairs across discs [(1, 3), (1, 4), (3, 1), (3, 2), (4, 1), (4, 2)]
+-- frame: best 2 at [(7,), (46,), (54,), (57,), (64,), (67,)] (6 settings); drawn wheel 0; deal null best mean 2.00 [1 4] p 0.880; turn null mean 2.14 [1 4] p 0.935 -> within the nulls
+   frame at (7,) (2; turns in degrees (37.06,)):
+      ring 3 okeeod (first sign 9.1, last 18.9 deg as drawn) under ring 2 o at 46.2 ... d at 55.9 deg as drawn on ring 2
+      ring 3 otal (first sign 268.9, last 276.8 deg as drawn) under ring 2 o at 306.0 ... l at 313.9 deg as drawn on ring 2
+   frame at (46,) (2; turns in degrees (243.53,)):
+      ring 1 okees (first sign 344.2, last 349.2 deg as drawn) under ring 4 o at 100.7 ... s at 105.7 deg as drawn on ring 4
+      ring 1 sos (first sign 17.1, last 19.6 deg as drawn) under ring 4 s at 133.5 ... s at 136.1 deg as drawn on ring 4
+   frame at (54,) (2; turns in degrees (285.88,)):
+      ring 1 sos (first sign 17.1, last 19.6 deg as drawn) under ring 3 s at 91.2 ... s at 93.7 deg as drawn on ring 3
+      ring 1 saly (first sign 312.6, last 319.8 deg as drawn) under ring 4 s at 26.8 ... y at 33.9 deg as drawn on ring 4
+   frame at (57,) (2; turns in degrees (301.76,)):
+      ring 1 soeos (first sign 324.7, last 329.9 deg as drawn) under ring 4 s at 22.9 ... s at 28.1 deg as drawn on ring 4
+      ring 3 okeeod (first sign 9.1, last 18.9 deg as drawn) under ring 2 o at 310.9 ... d at 320.6 deg as drawn on ring 2
+   frame at (64,) (2; turns in degrees (338.82,)):
+      ring 1 yty (first sign 90.2, last 94.1 deg as drawn) under ring 4 y at 111.4 ... y at 115.3 deg as drawn on ring 4
+      ring 1 dshdy (first sign 124.0, last 129.2 deg as drawn) under ring 4 d at 145.1 ... y at 150.4 deg as drawn on ring 4
+-- seam: best 23 at [(27,)] (1 settings), judged 38; drawn wheel 11; deal null best mean 20.99 [18 25] p 0.145; turn null mean 21.14 [19 25] p 0.165 -> within the nulls
+-- strong: best 3 at [(16,), (19,), (35,)] (3 settings), judged 32; drawn wheel 0; deal null best mean 3.88 [3 6] p 1.000; turn null mean 3.87 [3 7] p 1.000 -> within the nulls
+   strong at (16,) (3; turns in degrees (84.71,)):
+      ring 1 yty (first sign 90.2, last 94.1 deg as drawn) after ring 3 d at 5.5 deg as drawn on ring 3: -d > y 2.02x
+      ring 1 karody (first sign 183.4, last 191.5 deg as drawn) after ring 4 o at 98.7 deg as drawn on ring 4: -o > k 2.97x
+      ring 3 aiin (first sign 257.4, last 262.6 deg as drawn) after ring 1 r at 342.1 deg as drawn on ring 1: -r > aiin 4.43x
+   strong at (19,) (3; turns in degrees (100.59,)):
+      ring 3 tchor (first sign 183.1, last 193.6 deg as drawn) after ring 1 o at 283.7 deg as drawn on ring 1: -o > t 2.22x
+      ring 3 lkeeol (first sign 33.7, last 44.5 deg as drawn) after ring 2 o at 134.3 deg as drawn on ring 2: -o > l 3.34x
+      ring 3 kedar (first sign 208.1, last 218.9 deg as drawn) after ring 2 o at 308.7 deg as drawn on ring 2: -o > k 2.97x
+   strong at (35,) (3; turns in degrees (185.29,)):
+      ring 1 karody (first sign 183.4, last 191.5 deg as drawn) after ring 3 o at 358.1 deg as drawn on ring 3: -o > k 2.97x
+      ring 4 aiin (first sign 338.9, last 345.8 deg as drawn) after ring 1 r at 164.1 deg as drawn on ring 1: -r > aiin 4.43x
+      ring 4 ar (first sign 87.6, last 91.3 deg as drawn) after ring 2 s at 272.9 deg as drawn on ring 2: -s > ar 3.10x
+   strong at (2,) (2; turns in degrees (10.59,)):
+      ring 4 ar (first sign 87.6, last 91.3 deg as drawn) after ring 1 s at 98.2 deg as drawn on ring 1: -s > ar 3.10x
+      ring 4 ar (first sign 87.6, last 91.3 deg as drawn) after ring 2 s at 98.2 deg as drawn on ring 2: -s > ar 3.10x
+   strong at (3,) (2; turns in degrees (15.88,)):
+      ring 1 rkedam (first sign 44.9, last 51.8 deg as drawn) after ring 3 o at 29.0 deg as drawn on ring 3: -o > r 2.89x
+      ring 3 aiin (first sign 257.4, last 262.6 deg as drawn) after ring 2 s at 273.3 deg as drawn on ring 2: -s > aiin 8.85x
+-- per pair (secondary, 6 pairs, best turn of each pair alone against the deal null of that pair)
+   (1,3) frame best 1 at d [1, 14, 26]; deal null mean 1.00, p 0.965
+   (1,3) seam  best 5 at d [47]; deal null mean 4.29, p 0.295
+   (1,3) strong best 1 at d [25, 33, 39, 51, 52, 59]; deal null mean 1.19, p 1.000
+   (1,4) frame best 2 at d [4, 22]; deal null mean 1.50, p 0.465
+   (1,4) seam  best 8 at d [35, 40]; deal null mean 7.99, p 0.740
+   (1,4) strong best 2 at d [10]; deal null mean 1.29, p 0.290
+   (3,1) frame best 0 at d [0, 1, 2, 3, 4, 5]; deal null mean 0.28, p 1.000
+   (3,1) seam  best 4 at d [13, 16, 50]; deal null mean 4.50, p 0.975
+   (3,1) strong best 1 at d [13, 14, 15, 16, 19, 27]; deal null mean 1.65, p 1.000
+   (3,2) frame best 2 at d [7]; deal null mean 1.02, p 0.020
+   (3,2) seam  best 7 at d [19, 31, 49]; deal null mean 7.59, p 0.965
+   (3,2) strong best 2 at d [19, 21]; deal null mean 2.02, p 0.910
+   (4,1) frame best 1 at d [28]; deal null mean 0.39, p 0.380
+   (4,1) seam  best 4 at d [32]; deal null mean 2.99, p 0.155
+   (4,1) strong best 1 at d [2, 14, 20, 22, 33, 35]; deal null mean 1.24, p 1.000
+   (4,2) frame best 0 at d [0, 1, 2, 3, 4, 5]; deal null mean 0.00, p 1.000
+   (4,2) seam  best 5 at d [48, 60]; deal null mean 4.54, p 0.480
+   (4,2) strong best 1 at d [2, 6, 8, 23, 25, 35]; deal null mean 1.60, p 1.000
+
+=== 1|2|34: 4624 settings, pairs across discs [(1, 2), (1, 3), (1, 4), (3, 1), (3, 2), (4, 1), (4, 2)]
+-- frame: best 5 at [(60, 67)] (1 settings); drawn wheel 0; deal null best mean 3.92 [3 6] p 0.150; turn null mean 4.17 [3 5] p 0.215 -> within the nulls
+   frame at (60, 67) (5; turns in degrees (317.65, 354.71)):
+      ring 1 daiir (first sign 105.6, last 110.4 deg as drawn) under ring 2 d at 148.0 ... r at 152.8 deg as drawn on ring 2
+      ring 1 yty (first sign 90.2, last 94.1 deg as drawn) under ring 3 y at 95.5 ... y at 99.4 deg as drawn on ring 3
+      ring 1 sos (first sign 17.1, last 19.6 deg as drawn) under ring 4 s at 22.4 ... s at 24.9 deg as drawn on ring 4
+      ring 3 okeeod (first sign 9.1, last 18.9 deg as drawn) under ring 2 o at 46.2 ... d at 55.9 deg as drawn on ring 2
+      ring 3 otal (first sign 268.9, last 276.8 deg as drawn) under ring 2 o at 306.0 ... l at 313.9 deg as drawn on ring 2
+   frame at (9, 16) (4; turns in degrees (47.65, 84.71)):
+      ring 1 daiir (first sign 105.6, last 110.4 deg as drawn) under ring 2 d at 58.0 ... r at 62.8 deg as drawn on ring 2
+      ring 1 rkedam (first sign 44.9, last 51.8 deg as drawn) under ring 4 r at 320.2 ... m at 327.0 deg as drawn on ring 4
+      ring 3 okeeod (first sign 9.1, last 18.9 deg as drawn) under ring 2 o at 46.2 ... d at 55.9 deg as drawn on ring 2
+      ring 3 otal (first sign 268.9, last 276.8 deg as drawn) under ring 2 o at 306.0 ... l at 313.9 deg as drawn on ring 2
+   frame at (20, 27) (4; turns in degrees (105.88, 142.94)):
+      ring 1 sos (first sign 17.1, last 19.6 deg as drawn) under ring 2 s at 271.2 ... s at 273.7 deg as drawn on ring 2
+      ring 1 okal (first sign 241.1, last 246.0 deg as drawn) under ring 2 o at 135.2 ... l at 140.1 deg as drawn on ring 2
+      ring 3 okeeod (first sign 9.1, last 18.9 deg as drawn) under ring 2 o at 46.2 ... d at 55.9 deg as drawn on ring 2
+      ring 3 otal (first sign 268.9, last 276.8 deg as drawn) under ring 2 o at 306.0 ... l at 313.9 deg as drawn on ring 2
+   frame at (20, 46) (4; turns in degrees (105.88, 243.53)):
+      ring 1 sos (first sign 17.1, last 19.6 deg as drawn) under ring 2 s at 271.2 ... s at 273.7 deg as drawn on ring 2
+      ring 1 okal (first sign 241.1, last 246.0 deg as drawn) under ring 2 o at 135.2 ... l at 140.1 deg as drawn on ring 2
+      ring 1 okees (first sign 344.2, last 349.2 deg as drawn) under ring 4 o at 100.7 ... s at 105.7 deg as drawn on ring 4
+      ring 1 sos (first sign 17.1, last 19.6 deg as drawn) under ring 4 s at 133.5 ... s at 136.1 deg as drawn on ring 4
+   frame at (20, 54) (4; turns in degrees (105.88, 285.88)):
+      ring 1 sos (first sign 17.1, last 19.6 deg as drawn) under ring 2 s at 271.2 ... s at 273.7 deg as drawn on ring 2
+      ring 1 okal (first sign 241.1, last 246.0 deg as drawn) under ring 2 o at 135.2 ... l at 140.1 deg as drawn on ring 2
+      ring 1 sos (first sign 17.1, last 19.6 deg as drawn) under ring 3 s at 91.2 ... s at 93.7 deg as drawn on ring 3
+      ring 1 saly (first sign 312.6, last 319.8 deg as drawn) under ring 4 s at 26.8 ... y at 33.9 deg as drawn on ring 4
+-- seam: best 28 at [(49, 29), (61, 29), (63, 27), (66, 29)] (4 settings), judged 48; drawn wheel 15; deal null best mean 30.05 [27 36] p 0.980; turn null mean 29.50 [27 34] p 0.945 -> within the nulls
+-- strong: best 5 at [(9, 16), (9, 57), (25, 16), (26, 47), (36, 16), (42, 16), (44, 16), (61, 14), (61, 16), (63, 16), (65, 16)] (11 settings), judged 46; drawn wheel 1; deal null best mean 5.99 [4 9] p 0.995; turn null mean 5.66 [4 7] p 0.990 -> within the nulls
+   strong at (9, 16) (5; turns in degrees (47.65, 84.71)):
+      ring 1 karody (first sign 183.4, last 191.5 deg as drawn) after ring 2 o at 135.8 deg as drawn on ring 2: -o > k 2.97x
+      ring 1 yty (first sign 90.2, last 94.1 deg as drawn) after ring 3 d at 5.5 deg as drawn on ring 3: -d > y 2.02x
+      ring 1 karody (first sign 183.4, last 191.5 deg as drawn) after ring 4 o at 98.7 deg as drawn on ring 4: -o > k 2.97x
+      ring 3 aiin (first sign 257.4, last 262.6 deg as drawn) after ring 1 r at 342.1 deg as drawn on ring 1: -r > aiin 4.43x
+      ring 3 tchor (first sign 183.1, last 193.6 deg as drawn) after ring 2 o at 220.2 deg as drawn on ring 2: -o > t 2.22x
+   strong at (9, 57) (5; turns in degrees (47.65, 301.76)):
+      ring 1 karody (first sign 183.4, last 191.5 deg as drawn) after ring 2 o at 135.8 deg as drawn on ring 2: -o > k 2.97x
+      ring 1 yty (first sign 90.2, last 94.1 deg as drawn) after ring 4 d at 148.5 deg as drawn on ring 4: -d > y 2.02x
+      ring 3 aiin (first sign 257.4, last 262.6 deg as drawn) after ring 1 r at 199.1 deg as drawn on ring 1: -r > aiin 4.43x
+      ring 3 aiin (first sign 257.4, last 262.6 deg as drawn) after ring 2 r at 151.5 deg as drawn on ring 2: -r > aiin 4.43x
+      ring 4 aiin (first sign 338.9, last 345.8 deg as drawn) after ring 2 r at 233.0 deg as drawn on ring 2: -r > aiin 4.43x
+   strong at (25, 16) (5; turns in degrees (132.35, 84.71)):
+      ring 1 yty (first sign 90.2, last 94.1 deg as drawn) after ring 2 d at 317.9 deg as drawn on ring 2: -d > y 2.02x
+      ring 1 yty (first sign 90.2, last 94.1 deg as drawn) after ring 3 d at 5.5 deg as drawn on ring 3: -d > y 2.02x
+      ring 1 karody (first sign 183.4, last 191.5 deg as drawn) after ring 4 o at 98.7 deg as drawn on ring 4: -o > k 2.97x
+      ring 3 aiin (first sign 257.4, last 262.6 deg as drawn) after ring 1 r at 342.1 deg as drawn on ring 1: -r > aiin 4.43x
+      ring 3 tchor (first sign 183.1, last 193.6 deg as drawn) after ring 2 o at 135.5 deg as drawn on ring 2: -o > t 2.22x
+   strong at (26, 47) (5; turns in degrees (137.65, 248.82)):
+      ring 1 karody (first sign 183.4, last 191.5 deg as drawn) after ring 2 o at 45.8 deg as drawn on ring 2: -o > k 2.97x
+      ring 3 lkeeol (first sign 33.7, last 44.5 deg as drawn) after ring 1 o at 282.5 deg as drawn on ring 1: -o > l 3.34x
+      ring 3 aros (first sign 78.8, last 86.5 deg as drawn) after ring 2 s at 190.0 deg as drawn on ring 2: -s > ar 3.10x
+      ring 3 aiin (first sign 257.4, last 262.6 deg as drawn) after ring 2 s at 8.6 deg as drawn on ring 2: -s > aiin 8.85x
+      ring 4 ar (first sign 87.6, last 91.3 deg as drawn) after ring 1 s at 336.4 deg as drawn on ring 1: -s > ar 3.10x
+   strong at (36, 16) (5; turns in degrees (190.59, 84.71)):
+      ring 1 yty (first sign 90.2, last 94.1 deg as drawn) after ring 3 d at 5.5 deg as drawn on ring 3: -d > y 2.02x
+      ring 1 karody (first sign 183.4, last 191.5 deg as drawn) after ring 4 o at 98.7 deg as drawn on ring 4: -o > k 2.97x
+      ring 3 aiin (first sign 257.4, last 262.6 deg as drawn) after ring 1 r at 342.1 deg as drawn on ring 1: -r > aiin 4.43x
+      ring 3 aiin (first sign 257.4, last 262.6 deg as drawn) after ring 2 r at 151.5 deg as drawn on ring 2: -r > aiin 4.43x
+      ring 4 aiin (first sign 338.9, last 345.8 deg as drawn) after ring 2 r at 233.0 deg as drawn on ring 2: -r > aiin 4.43x
+-- per pair (secondary, 7 pairs, best turn of each pair alone against the deal null of that pair)
+   (1,2) frame best 2 at d [14, 48]; deal null mean 1.67, p 0.635
+   (1,2) seam  best 7 at d [1, 5, 65]; deal null mean 7.94, p 0.990
+   (1,2) strong best 1 at d [0, 7, 17, 24, 26, 33]; deal null mean 1.35, p 1.000
+   (1,3) frame best 1 at d [1, 14, 26]; deal null mean 1.00, p 0.965
+   (1,3) seam  best 5 at d [47]; deal null mean 4.29, p 0.295
+   (1,3) strong best 1 at d [25, 33, 39, 51, 52, 59]; deal null mean 1.19, p 1.000
+   (1,4) frame best 2 at d [4, 22]; deal null mean 1.50, p 0.465
+   (1,4) seam  best 8 at d [35, 40]; deal null mean 7.99, p 0.740
+   (1,4) strong best 2 at d [10]; deal null mean 1.29, p 0.290
+   (3,1) frame best 0 at d [0, 1, 2, 3, 4, 5]; deal null mean 0.28, p 1.000
+   (3,1) seam  best 4 at d [13, 16, 50]; deal null mean 4.50, p 0.975
+   (3,1) strong best 1 at d [13, 14, 15, 16, 19, 27]; deal null mean 1.65, p 1.000
+   (3,2) frame best 2 at d [7]; deal null mean 1.02, p 0.020
+   (3,2) seam  best 7 at d [19, 31, 49]; deal null mean 7.59, p 0.965
+   (3,2) strong best 2 at d [19, 21]; deal null mean 2.02, p 0.910
+   (4,1) frame best 1 at d [28]; deal null mean 0.39, p 0.380
+   (4,1) seam  best 4 at d [32]; deal null mean 2.99, p 0.155
+   (4,1) strong best 1 at d [2, 14, 20, 22, 33, 35]; deal null mean 1.24, p 1.000
+   (4,2) frame best 0 at d [0, 1, 2, 3, 4, 5]; deal null mean 0.00, p 1.000
+   (4,2) seam  best 5 at d [48, 60]; deal null mean 4.54, p 0.480
+   (4,2) strong best 1 at d [2, 6, 8, 23, 25, 35]; deal null mean 1.60, p 1.000
