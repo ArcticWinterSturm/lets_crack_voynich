@@ -241,10 +241,11 @@ class PageWords:
         books: list[list[np.ndarray]],
         rules: tuple[str, ...] = RULES,
         places: list[list[np.ndarray]] | None = None,
+        table: tuple[int, ...] = (),
     ) -> dict[str, np.ndarray]:
         """
         Per rule the share of the page's words each book writes (module). places: per book and family [68, 17] the
-        place of the row the rule `place` aims at (wheel_rules.piece_places).
+        place of the row the rule `place` aims at (wheel_rules.piece_places); table: the rule `table`'s entries.
         """
         needed = sorted({piece for _, spans in self.types for _, _, piece in spans})
         has, alive = presence(books, needed, len(universe.pieces))
@@ -256,9 +257,9 @@ class PageWords:
             elif rule == wr.AIM_PLACE:
                 moves = transitions(books, places, needed, len(universe.pieces))
             else:
-                moves = moves_of(universe, needed, rule)
+                moves = moves_of(universe, needed, rule, table)
             per = self.written(has, alive, index, rule, moves)
-            per = per.reshape(len(books), len(wr.FAMILIES), -1).max(1)
+            per = per.reshape(len(books), len(books[0]), -1).max(1)
             out[rule] = per.sum(1) / self.words
         return out
 
@@ -312,7 +313,7 @@ class PageWords:
 
 def presence(books: list[list[np.ndarray]], needed: list[int], size: int) -> tuple[np.ndarray, np.ndarray]:
     """[needed pieces, rows, 68] the piece is written at the turn; [rows, 68] the turn writes anything."""
-    rows = len(books) * len(wr.FAMILIES)
+    rows = sum(len(families) for families in books)
     lut = np.full(size + 1, -1, dtype=np.int64)
     lut[needed] = np.arange(len(needed))
     has = np.zeros((len(needed), rows, wr.FAMILY), dtype=bool)
@@ -327,7 +328,7 @@ def presence(books: list[list[np.ndarray]], needed: list[int], size: int) -> tup
 
 def transitions(books: list[list[np.ndarray]], places: list[list[np.ndarray]], needed: list[int], size: int) -> dict:
     """Per needed piece (its index) the rows, turns and the turns after it under the rule `place`, each move once."""
-    rows = len(books) * len(wr.FAMILIES)
+    rows = sum(len(families) for families in books)
     lut = np.full(size + 1, -1, dtype=np.int64)
     lut[needed] = np.arange(len(needed))
     keys = []
@@ -348,9 +349,9 @@ def transitions(books: list[list[np.ndarray]], places: list[list[np.ndarray]], n
     return {k: (row[a:b], turn[a:b], after[a:b]) for k, (a, b) in enumerate(itertools.pairwise(bounds))}
 
 
-def moves_of(universe: rd.Universe, needed: list[int], aim: str) -> list:
+def moves_of(universe: rd.Universe, needed: list[int], aim: str, table: tuple[int, ...] = ()) -> list:
     """Per needed piece: None (the turn stays) or [(target turn, mask of the turns that go there)]."""
-    targets = wr.aim_targets(tuple(universe.pieces), aim)
+    targets = wr.aim_targets(tuple(universe.pieces), aim, table)
     out = []
     for piece in needed:
         row = targets[piece]

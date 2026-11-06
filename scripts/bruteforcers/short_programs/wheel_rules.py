@@ -40,6 +40,10 @@ Rules (who said what: RemoteFox = his words; agent = an axis the agent added):
            distance from the beak.
            `random` (agent, the null of the seam): after every piece a turn drawn once per cell of the book among the
            family's live turns, as much turning as the aim and blind to the sign written.
+           `table` (item 9, brief 6 Nov: "napasovat tvar švu"; RemoteFox 20 Oct: the seam table is the wheel's table of
+           transitions a program with a state has to repeat): the beak is aimed by a table, one entry per unit a piece
+           can end on (table_keys: every unit, the a family's a, i, n and ch, sh, q, 171' alike), the entry one of
+           the 68 places of the row or KEEP (the turn stays). The table is the search's (seam_shape.py).
   q        RemoteFox 28 Oct (I242): "q = skok na qokar"; his 2-4 letters a word, so `qok` is no letter. q_prefix: the
            prefix of a word that is not letters (`q`, `qo`, `qok` = qo + a gallows when there is one; agent's axis);
            q_aim: at such a word the beak is aimed under `qokar` (r1, 222 deg): one of the row's places under it
@@ -90,6 +94,8 @@ AIM_WAYS = ("ahead", "back", "near", "same")
 AIMS = tuple(f"{pick}.{way}" for pick in AIM_PICKS for way in AIM_WAYS)
 AIM_RANDOM = "random"
 AIM_PLACE = "place"
+AIM_TABLE = "table"
+KEEP = FAMILY
 AIM_RANDOM_SEED = 7007
 Q_PREFIXES = ("q", "qo", "qok")
 OPS = ("none", "next", "prev", "opposite", "plus1", "minus1")
@@ -120,6 +126,7 @@ class Rules:
     autokey: str | None = None
     moves: tuple[int, ...] = ()
     aim: str | None = None
+    aim_table: tuple[int, ...] = ()
     q_prefix: str | None = None
     q_aim: bool = False
     sign_ops: tuple[int, ...] = ()
@@ -137,8 +144,10 @@ class Rules:
             raise ValueError(f"autokey is None or one of {AUTOKEYS}, not {self.autokey!r}")
         if bool(self.autokey) != bool(self.moves) or any(not 0 <= m < FAMILY for m in self.moves):
             raise ValueError("an autokey takes its moves (0..67 per key), no moves without an autokey")
-        if self.aim not in (None, AIM_RANDOM, AIM_PLACE, *AIMS):
-            raise ValueError(f"aim is None, {AIM_RANDOM}, {AIM_PLACE} or one of {AIMS}, not {self.aim!r}")
+        if self.aim not in (None, AIM_RANDOM, AIM_PLACE, AIM_TABLE, *AIMS):
+            raise ValueError(f"aim is None, {AIM_RANDOM}, {AIM_PLACE}, {AIM_TABLE} or one of {AIMS}, not {self.aim!r}")
+        if (self.aim == AIM_TABLE) != bool(self.aim_table) or any(not 0 <= v <= KEEP for v in self.aim_table):
+            raise ValueError(f"aim `table` takes its table (0..{KEEP} per key, {KEEP} keeps the turn), no other aim")
         if self.aim and self.autokey:
             raise ValueError("aim and an autokey both turn the disc after the letter: one of them")
         if self.q_prefix not in (None, *Q_PREFIXES):
@@ -163,7 +172,7 @@ class Rules:
         if self.autokey:
             parts.append(f"key:{self.autokey}:{'.'.join(map(str, self.moves))}")
         if self.aim:
-            parts.append(f"aim:{self.aim}")
+            parts.append(f"aim:{self.aim}" + (":" + ".".join(map(str, self.aim_table)) if self.aim_table else ""))
         if self.q_prefix:
             parts.append(f"q:{self.q_prefix}" + ("@" if self.q_aim else ""))
         if self.sign_ops:
@@ -192,7 +201,8 @@ def rules_named(name: str) -> Rules:
             key, moves = rest.split(":")
             out |= {"autokey": key, "moves": tuple(int(x) for x in moves.split("."))}
         elif kind == "aim":
-            out |= {"aim": rest}
+            aim, _, table = rest.partition(":")
+            out |= {"aim": aim, "aim_table": tuple(int(x) for x in table.split(".")) if table else ()}
         elif kind == "q":
             out |= {"q_prefix": rest.rstrip("@"), "q_aim": rest.endswith("@")}
         elif kind == "ops":
@@ -343,11 +353,26 @@ def aim_target(turn: int, places: tuple[int, ...], way: str) -> int:
 
 
 @functools.cache
-def aim_targets(pieces: tuple[tuple[str, ...], ...], aim: str) -> np.ndarray:
+def table_keys(pieces: tuple[tuple[str, ...], ...]) -> tuple[str, ...]:
+    """The keys of the aim `table`: every unit a piece of the universe ends on."""
+    return tuple(sorted({piece[-1] for piece in pieces}))
+
+
+@functools.lru_cache(maxsize=64)
+def aim_targets(pieces: tuple[tuple[str, ...], ...], aim: str, table: tuple[int, ...] = ()) -> np.ndarray:
     """[pieces, 68] the turn after a piece written at each turn under the rule `aim` (module)."""
+    out = np.tile(np.arange(FAMILY, dtype=np.int64), (len(pieces), 1))
+    if aim == AIM_TABLE:
+        keys = table_keys(pieces)
+        if len(table) != len(keys):
+            raise ValueError(f"aim table: {len(keys)} keys, {len(table)} entries")
+        entry = {key: value for key, value in zip(keys, table)}
+        for k, piece in enumerate(pieces):
+            if entry[piece[-1]] != KEEP:
+                out[k] = entry[piece[-1]]
+        return out
     pick, way = aim.split(".")
     places = row_places()
-    out = np.tile(np.arange(FAMILY, dtype=np.int64), (len(pieces), 1))
     for k, piece in enumerate(pieces):
         sign = aim_sign(piece, pick)
         if sign is not None:
@@ -355,7 +380,7 @@ def aim_targets(pieces: tuple[tuple[str, ...], ...], aim: str) -> np.ndarray:
     return out
 
 
-def aim_moves(bound: Bound, family: int, aim: str) -> np.ndarray:
+def aim_moves(bound: Bound, family: int, aim: str, table: tuple[int, ...] = ()) -> np.ndarray:
     """Per cell of the family's book (turn x letter x choice) the move of the turn under the rule `aim`."""
     book = bound.books[family]
     turn = np.broadcast_to(np.arange(FAMILY)[:, None, None], book.shape)
@@ -369,7 +394,7 @@ def aim_moves(bound: Bound, family: int, aim: str) -> np.ndarray:
         target = choice_places(bound, family)
         target = np.where((book >= 0) & (target >= 0), target, turn)
         return ((target - turn) % FAMILY).reshape(-1)
-    targets = aim_targets(bound.pieces, aim)
+    targets = aim_targets(bound.pieces, aim, table)
     target = np.where(book >= 0, targets[np.maximum(book, 0), turn], turn)
     return ((target - turn) % FAMILY).reshape(-1)
 
@@ -488,7 +513,7 @@ def compiled(rules: Rules, bound: Bound, family: int, mode: str) -> asm.Compiled
         if rules.autokey != "letter":
             program.table("KEY", bound.keys[rules.autokey][1][family].tolist())
     if rules.aim:
-        program.table("AIM", aim_moves(bound, family, rules.aim).tolist())
+        program.table("AIM", aim_moves(bound, family, rules.aim, rules.aim_table).tolist())
     return asm.compile_program(program, budget=rd.BUDGET)
 
 
