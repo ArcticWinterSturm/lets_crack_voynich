@@ -874,10 +874,10 @@ text = "Tah „najdi tentýž znak na prstenci N“ (`find`) není stroj: žádn
 kdo = "agent"
 stav = "zkouseno"
 verdikt = "platí (data kola)"
-fakta = "I230, I236"
+fakta = "I230, I236, I278, I287"
 osa = "A, I"
 remotefox = "26. 10. ~22:15: „rovnou to asi škrtá tuhle rodinu ‚hledej znak na 4‘; můžeš ho pořád najít na 3, nebo nějak jinak, zobáček, písmeno pod“; „169v tam není no“."
-agent = "Data (`box.sources.wheel`, čtení RemoteFoxe): prstenec 1 chybí `x 169v 170 171 172`, 3 chybí `m 169v 170 171`, 4 chybí `169v 172`; `169v 170 171` jsou jen v řadě, `172` v řadě a jednou na prstenci 3. Hypotéza (Fable): znak řady bez protějšku na výstupních prstencích nemůže být opsané písmeno → spíš pokyn (sedí na RemoteFoxovo 17:45 „x je třeba skok o řadu nahoru“); netestováno."
+agent = "Data (`box.sources.wheel`, čtení RemoteFoxe): prstenec 1 chybí `x 169v 170 171 172`, 3 chybí `m 169v 170 171`, 4 chybí `169v 172`; od 5. 11. prstenci 4 chybí i `171` (`171'` je vlastní znak, I236). Hypotéza (Fable): znak řady bez protějšku na výstupních prstencích nemůže být opsané písmeno → spíš pokyn (sedí na RemoteFoxovo 17:45 „x je třeba skok o řadu nahoru“). Zkoušeno: jako otočení a čtvrtina na dvou programech nic (I278); jako přepnutí výstupního prstence, napsání lavice nebo opis z vybraného prstence (`sign_ring`) bez výplně ne, pokrytí slov f58r nejvýš 0,815 pod hranicí 0,95 (I287, 6. 11.)."
 poznamka = "Našla diagnóza `wheel_vm` (26. 10. večer): šifrování na díře tiše psalo předchozí kus, čtení to zakazovalo → plant 20 % vadný, interpret C proto „selhával“ na známé odpovědi (I230). Ven 132 192 z 347 004 živých programů patra 1 `wheel_vm` (38,1 %, vstup z prstence 4). Katalog oddíl 4, P-B. Geometrický protiznak (naproti, stejný paprsek, zobáček) zůstává."
 
 [[teorie]]
