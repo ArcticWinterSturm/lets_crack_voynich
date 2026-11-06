@@ -296,6 +296,38 @@ def dealt_words(section: list[list[lattices.Chain]], rng: random.Random) -> list
     raise ValueError(f"no deal of {len(pool)} atoms fits {core.MAXNODE} nodes a word in {DEAL_TRIES} tries")
 
 
+def positional_dealt(section: list, rng: random.Random) -> list:
+    """
+    The atoms of a paragraph dealt among its words within their place in the word: first atoms among first places,
+    last among last, middle among middle, the words of one atom among themselves. Every word keeps its number of
+    atoms and the paragraph its inventory of starts and ends; what goes is which start, middle and end make one word.
+    (From word_grammar_family.py, skladba 959b495a: the null for anything that depends on the place in the word.)
+
+    Raises:
+        ValueError: No deal in DEAL_TRIES whose words all fit the core.
+    """
+    atoms = [atoms_of(word) for word in section]
+    slots = [place_of(i, len(word)) for word in atoms for i in range(len(word))]
+    for _ in range(DEAL_TRIES):
+        pools = {
+            kind: [a for word in atoms for i, a in enumerate(word) if place_of(i, len(word)) == kind]
+            for kind in set(slots)
+        }
+        for pool in pools.values():
+            rng.shuffle(pool)
+        taken = {kind: iter(pool) for kind, pool in pools.items()}
+        out = [[tuple(next(taken[place_of(i, len(word))]) for i in range(len(word)))] for word in atoms]
+        if all(lattices.Graph.of((word[0],)).end <= core.MAXNODE for word in out):
+            return out
+    raise ValueError(f"no positional deal fits {core.MAXNODE} nodes a word in {DEAL_TRIES} tries")
+
+
+def place_of(i: int, length: int) -> str:
+    if length == 1:
+        return "only"
+    return "first" if i == 0 else "last" if i == length - 1 else "middle"
+
+
 def dealt_pieces(
     sections: list[list[list[lattices.Chain]]], pieces: list[list[list[tuple[str, ...]] | None]], rng: random.Random
 ) -> list[list[list[lattices.Chain]]]:
@@ -459,11 +491,16 @@ def walk_reader(universe: Universe, book: np.ndarray, walk) -> asm.Compiled:
 
 
 def read_walking(universe: Universe, book: np.ndarray, page: Page, walk: st.Walk) -> Read:
+    """
+    read() under a walk. A walk with `column_after` (spans.SpanWalk) writes a letter in the column its own block
+    chose and kept in the state (the next letter it promised), so the piece's column is the state after the letter.
+    """
     blocks = walk_blocks(walk)
     book = trimmed(book, blocks)
     choices = book.shape[2] // blocks
     program = walk_reader(universe, book, walk)
     column = getattr(walk, "column", None)
+    promised = getattr(walk, "column_after", False)
     machine = core.Machine(program, universe.world(book))
     got = core.sections(machine, page.built.lattice, page.text, "best")
     states: dict[int, dict] = {}
@@ -489,8 +526,13 @@ def read_walking(universe: Universe, book: np.ndarray, page: Page, walk: st.Walk
             word_pieces, word_turns = [], []
             for x, step in zip(letters, got.path[t]):
                 before, after = decoded(step[0]), decoded(step[1])
-                quarter = column(before) if column else walk.path[before["W"]]
-                word_pieces.append(universe.pieces[book[before["T"], x, quarter * choices + step[4]]])
+                if promised:
+                    quarter = column(after)
+                    cell = quarter * choices
+                else:
+                    quarter = column(before) if column else walk.path[before["W"]]
+                    cell = quarter * choices + step[4]
+                word_pieces.append(universe.pieces[book[before["T"], x, cell]])
                 word_turns.append((quarter, column(after) if column else walk.path[after["W"]]))
             row.append(letters)
             shown.append(word_pieces)

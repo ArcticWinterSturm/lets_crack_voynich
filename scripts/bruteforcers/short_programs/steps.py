@@ -38,6 +38,18 @@ Output   the hit copied: the whole item (`item`), the sign the thread passes thr
          output is the input sign itself is dropped (it writes the plain text). A fixed cut (FIXED_CUTS, fixed_cut) is
          an output too: the item hit always cut by one rule (by where the thread falls, a window around it, a length
          from the item's edge), a family of its own; the wheel needs its table (Wheel(fixed_cuts=True)).
+         A span (SPANS, Composer.span_book; RemoteFox 5-6 Nov 2026: "jezdíš po kole ... nití ... a podle toho kam ti
+         padne odřízneš", "písmeno expanduje na 1-10 písmen", no filler) is an output that depends on the next letter
+         too: the run of signs of the output ring clockwise from the thread of letter i to the thread of letter i + 1,
+         across the items and the gaps between them, 1 to SPAN_MAX signs (further or nothing between: the letter cannot
+         be written there). The last letter of a word, an axis: `span_next` up to the thread of the next word's first
+         letter, `span_one` the one sign after its thread, `span_item` from its thread to the end of that sign's item.
+         `arc_*` the same tails, the span the shorter way (the agent of the wheel 6 Nov 2026: "kratší cestou"): the arc
+         between the two threads that is at most half the circle, read clockwise from the thread that comes first, so
+         a span to an earlier letter ends on the letter's own thread instead of starting there; a doubled letter (both
+         threads one) copies the one sign after its thread instead of being lost (the same agent: "zdvojené písmeno
+         neztrácej").
+         The book is [settings, 17, 17 + 1]: the column is the next letter, the last one the tail.
 
 The wheel is box.wheel.angle_rings: per ring an array by angle (0.1 degree), built once from the scan; a setting
 is one shift per disc (cells). A program's table is the composition of the steps over every (setting, letter,
@@ -85,6 +97,11 @@ WINDOWS = ("next2", "prev2", "around3")
 BY_EDGE = tuple(f"{kind}{n}" for kind in ("first", "last", "dropfirst", "droplast") for n in range(1, EDGE_N + 1))
 FIXED_CUTS = BY_THREAD + tuple(f"w{w}" for w in WINDOWS) + BY_EDGE
 CUT_RULES = ("thread", "free") + FIXED_CUTS
+SPAN_TAILS = ("next", "one", "item")
+SPANS = tuple(f"{way}_{tail}" for way in ("span", "arc") for tail in SPAN_TAILS)
+SPAN_RINGS = (1, 3, 4)
+SPAN_MAX = 10
+SPAN_TAIL = NP
 A_FAMILY_TAILS = frozenset(("n", "r", "l", "m"))
 AIMS = ("middle", "start", "end", "nearest")
 GALLOWS = ("k", "t", "f", "p")
@@ -117,6 +134,7 @@ COST = {
     "q4": 0,
     "any": 1,
     **{rule: 1 for rule in FIXED_CUTS},
+    **{span: 1 for span in SPANS},
 }
 CUT_WORDS = {
     "before": "od začátku položky po niť včetně",
@@ -133,6 +151,12 @@ CUT_WORDS = {
     **{f"last{n}": f"posledních {n} znaků" for n in range(1, EDGE_N + 1)},
     **{f"dropfirst{n}": f"bez prvních {n} znaků" for n in range(1, EDGE_N + 1)},
     **{f"droplast{n}": f"bez posledních {n} znaků" for n in range(1, EDGE_N + 1)},
+    "span_next": "běh mezi nití písmena a nití dalšího, poslední po niť prvního písmene dalšího slova",
+    "span_one": "běh mezi nití písmena a nití dalšího, poslední jeden znak za nití",
+    "span_item": "běh mezi nití písmena a nití dalšího, poslední od niti do konce položky",
+    "arc_next": "oblouk mezi nití písmena a nití dalšího kratší cestou, poslední po niť prvního písmene dalšího slova",
+    "arc_one": "oblouk mezi nití písmena a nití dalšího kratší cestou, poslední jeden znak za nití",
+    "arc_item": "oblouk mezi nití písmena a nití dalšího kratší cestou, poslední od niti do konce položky",
 }
 
 
@@ -459,8 +483,15 @@ class Wheel:
             k: np.array([m[len(m) // 2] for m in r.middles], dtype=np.int64) for k, r in self.rings.items()
         }
         self.cut_tables: dict[str, dict] = {}
+        self.spans: dict[int, SpanRing] = {}
         if fixed_cuts:
             self.add_cuts(FIXED_CUTS)
+
+    def add_spans(self) -> None:
+        """Every run of 1 to SPAN_MAX signs of rings 1, 3, 4 clockwise as pieces of the universe; before Universe.of."""
+        for k in SPAN_RINGS:
+            if k not in self.spans:
+                self.spans[k] = SpanRing.of(self, k)
 
     def add_cuts(self, rules: tuple[str, ...] = CUT_RULES) -> None:
         """Every run of signs of every item and joined run as pieces of the universe; call before Universe.of."""
@@ -504,6 +535,42 @@ class Wheel:
             ]
             out.append(tuple(np.array([f[j] for f in found], dtype=np.int64) for j in range(3)))
         return out
+
+
+@dataclass(frozen=True)
+class SpanRing:
+    """
+    A ring's signs in clockwise order (by their drawn middles, across items and gaps) and the piece id of the run of
+    every length 1..SPAN_MAX from every sign (ids[i, n], column 0 unused); `item_rest[i]` how many signs from i to the
+    end of its item.
+    """
+
+    middles: np.ndarray
+    signs: tuple[str, ...]
+    ids: np.ndarray
+    item_rest: np.ndarray
+
+    @classmethod
+    def of(cls, wheel: Wheel, ring: int) -> SpanRing:
+        r = wheel.rings[ring]
+        order = sorted((m, p, i) for p, mids in enumerate(r.middles) for i, m in enumerate(mids))
+        middles = np.array([m for m, _, _ in order], dtype=np.int64)
+        signs = tuple(r.signs[p][i] for _, p, i in order)
+        n = len(signs)
+        ids = np.full((n, SPAN_MAX + 1), -1, dtype=np.int64)
+        for i in range(n):
+            for length in range(1, SPAN_MAX + 1):
+                ids[i, length] = wheel.piece(tuple(signs[(i + j) % n] for j in range(length)))
+        item_rest = np.array([len(r.signs[p]) - i for _, p, i in order], dtype=np.int64)
+        return cls(middles, signs, ids, item_rest)
+
+    def rank(self, cells: np.ndarray) -> np.ndarray:
+        """Per thread cell the index of the first sign at or after it clockwise (its middle not before the cell)."""
+        return np.searchsorted(self.middles, np.asarray(cells) % angle_rings.CELLS, side="left")
+
+    def lengths(self, ranks_from: np.ndarray, ranks_to: np.ndarray) -> np.ndarray:
+        """The signs whose middle lies in [thread from, thread to) clockwise; 0 when the two threads coincide."""
+        return (ranks_to - ranks_from) % len(self.signs)
 
 
 def shifts_of(positions: tuple) -> np.ndarray:
@@ -838,6 +905,63 @@ class Composer:
         used = int(np.max(np.count_nonzero(cells >= 0, axis=1), initial=1))
         book = cells[:, :used].reshape(len(self.wheel.settings), NP, program.choices * used)
         return with_gap_rule(book, gap, program.walk is not None)
+
+    def span_book(self, program: Program, gap: str = "letter") -> np.ndarray:
+        """
+        [settings, 17, 17 + 1] piece ids of a span program (SPANS): column y the run from the thread of the letter to the
+        thread of y on the ring the steps end on (`arc_*`: from whichever of the two threads is first on the shorter
+        arc), column SPAN_TAIL the last letter's tail (`*_one`, `*_item`; `*_next` has none, its last letter takes the
+        column of the next word's first letter). -1 where the run is empty, longer than SPAN_MAX, or a thread is dead
+        or still on the row.
+
+        Raises:
+            ValueError: Not a span program, a choice of quarters (`any`, a walk), or a wheel without add_spans.
+        """
+        if program.output not in SPANS:
+            raise ValueError(f"{program.name}: the output is not one of {SPANS}")
+        if program.choices != 1 or program.walk is not None:
+            raise ValueError(f"{program.name}: a span book is for one fixed quarter (q1..q4) only")
+        if not self.wheel.spans:
+            raise ValueError("the wheel has no spans: Wheel.add_spans before Universe.of")
+
+        pos = self.position(program.input, program.steps)
+        shape = (len(self.wheel.settings), NP)
+        ring, cell, alive = (getattr(pos, f).reshape(shape) for f in ("ring", "cell", "alive"))
+        book = np.full((*shape, NP + 1), -1, dtype=np.int64)
+        for k in np.unique(ring[alive]).tolist():
+            if k not in self.wheel.spans:
+                continue
+            span = self.wheel.spans[k]
+            here = alive & (ring == k)
+            rank = span.rank(cell)
+            first = rank % len(span.signs)
+            length = span.lengths(rank[:, :, None], rank[:, None, :])
+            start = np.broadcast_to(first[:, :, None], length.shape).copy()
+            if program.output.startswith("arc_"):
+                back = (cell[:, None, :] - cell[:, :, None]) % angle_rings.CELLS > angle_rings.CELLS // 2
+                length = np.where(back, span.lengths(rank[:, None, :], rank[:, :, None]), length)
+                start = np.where(back, np.broadcast_to(first[:, None, :], length.shape), start)
+                length[:, np.arange(NP), np.arange(NP)] = 1
+            ok = here[:, :, None] & here[:, None, :] & (length >= 1) & (length <= SPAN_MAX)
+            book[:, :, :NP][ok] = span.ids[start[ok], length[ok]]
+            if program.output.endswith("_next"):
+                continue
+            tail = np.ones_like(first) if program.output.endswith("_one") else span.item_rest[first]
+            book[:, :, SPAN_TAIL][here] = span.ids[first[here], np.minimum(tail[here], SPAN_MAX)]
+        return with_gap_rule(book, gap, False)
+
+
+def packed_cells(book: np.ndarray) -> np.ndarray:
+    """
+    A book whose columns mean something (a span book's next letter) as a book of cuts for the reading machine: per cell
+    its different pieces packed to the left, -1 after them (reading.read(..., packed=True)).
+    """
+    width = max(1, int(max((len(set(row.tolist()) - {-1}) for row in book.reshape(-1, book.shape[2])), default=1)))
+    out = np.full((*book.shape[:2], width), -1, dtype=np.int64)
+    for s, letter in zip(*np.nonzero((book >= 0).any(2))):
+        pieces = sorted(set(book[s, letter].tolist()) - {-1})
+        out[s, letter, : len(pieces)] = pieces
+    return out
 
 
 def with_gap_rule(book: np.ndarray, gap: str, walking: bool) -> np.ndarray:
