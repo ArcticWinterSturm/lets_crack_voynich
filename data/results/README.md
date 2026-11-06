@@ -2,7 +2,7 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-740 běhů, 45 obalů rodin; výsledek zapsaný u 432, „nezapsáno“ u 308.
+741 běhů, 45 obalů rodin; výsledek zapsaný u 433, „nezapsáno“ u 308.
 
 ## 2026-11-06
 
@@ -10,6 +10,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 |---|---|---|---|---|
 | [beak](2026-11-06_beak/README.md) | — | ne v prostoru: q1–q4 i `any`, 1–3 kroky, výstup prstenec 1/3/4, zarážka `v` nebo `v` + číslovaný znak | I285 | `scripts/bruteforcers/short_programs/beak_coverage.py; operace steps.py (span_book, BEAKS, SpanRing.stop, gap none)` |
 | [frame_seam_turn](2026-11-06_frame_seam_turn/README.md) | — | ne pro 12|34 (efekt ≥ 6 rámů / ≥ 8 silných švů); slabé pro 1|2|34 a pro menší efekt | I286 | `scripts/analysis/kolo/frame_seam_turn.py` |
+| [instructions](2026-11-06_instructions/README.md) | — | ne v prostoru: q1–q4, 1–3 kroky, výstupy `item`, `sign` a 34 pevných řezů, přepnutí na prstenec 1/3/4 (pro písmeno, nebo stav mezi vlastním a jedním dalším prstencem), lavice se znakem řady | I287 | `scripts/bruteforcers/short_programs/instructions_coverage.py, instructions_check.py; operace scripts/bruteforcers/short_programs/instructions.py` |
 | [null_power](2026-11-06_null_power/README.md) | — | platí: v modelu bez výplně (F = 0) jsou programy vln 1–4 vyloučené, kandidáti floor byli šum; pravidlo floor je slepé vždy | I281 | `scripts/bruteforcers/short_programs/null_power.py, atoms_fit_scan.py` |
 | [ring1_splice](2026-11-06_ring1_splice/README.md) | — | ne pro F1 a F2 jako celé skládání slova (bez výplně); ne pro slovo z 1–3 kusů jedné čáry při natočení vnitřního disku společném řádku (kontrola prošla) | I282 | `scripts/analysis/kolo/ring1_splice.py` |
 | [spans](2026-11-06_spans/README.md) | — | ne v prostoru: kratší cestou i jen po směru hodin, vstup q1–q4, 0–2 kroky, výstup prstenec 1/3/4 | I283 | `scripts/bruteforcers/short_programs/spans.py, spans_check.py, spans_page.py; operace steps.py (span_book), čtení reading.py (read_walking)` |
