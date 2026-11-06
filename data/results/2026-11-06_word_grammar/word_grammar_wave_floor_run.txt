@@ -1,0 +1,109 @@
+CONTROL box.control 0.1: short_programs_wordgrammar
+registered 2026-11-06T07:23:08Z before any measurement; rule sha256 644a54c6d1d2043c4c0de879d81d16a7796b55efba951ceb032125202f57e33e
+BEGIN REGISTRATION
+{
+ "box.control": "0.1",
+ "measure": "bruteforcers.short_programs.word_grammar_family.flat_row",
+ "measure sha256": "3eba45f679e9072f03919c7d9a3ea48b3f5e4a6f99d0505ecedba17f9f3ff5c8",
+ "name": "short_programs_wordgrammar",
+ "plant": null,
+ "rule": {
+  "changes": "none",
+  "checks": [],
+  "holds": "dW >= 0.6",
+  "power": null,
+  "prediction": "Bands (the wheel's analyst 6 Nov 2026, from the control: a true grammar +0.6 to +0.9 over its atoms, a grammar sharing\none role with the writing program +0.2 to +0.45), on a page's best grammar against the family null:\n- dW >= +0.6 and above the best of every null text: a candidate for a whole grammar;\n- +0.2 to below +0.6: one role may fit, a trace; its roles alone are scored;\n- below +0.2: nothing.\nA grammar above the family null on f58r and on f66r weighs more than the best of one page.\nExpected (the sample of 96, README): nothing above +0.2 on either page.",
+  "show": [
+   "dW"
+  ]
+ },
+ "script": "short_programs_wordgrammar.py",
+ "script sha256": "a454fca4cc3852b5bbec74aa1abf49414e0b78dd927b99100d24f092f16557ea",
+ "seed": 5802,
+ "sources": {
+  "alphabet": "units, bench orders tee/ete/eet, sh bench s|r|d|y",
+  "files": 22,
+  "profile": {
+   "name": "canon",
+   "sha": "61acb5910ca052af678191d28839510e7581ac5980785889519131c942c9b98b"
+  },
+  "sha256": "c080dcfd6eb6776e686b157e90d771d147b2fd3970761409d7b88858258eddd4"
+ }
+}
+END REGISTRATION
+prediction (written before the run):
+  Bands (the wheel's analyst 6 Nov 2026, from the control: a true grammar +0.6 to +0.9 over its atoms, a grammar sharing
+  one role with the writing program +0.2 to +0.45), on a page's best grammar against the family null:
+  - dW >= +0.6 and above the best of every null text: a candidate for a whole grammar;
+  - +0.2 to below +0.6: one role may fit, a trace; its roles alone are scored;
+  - below +0.2: nothing.
+  A grammar above the family null on f58r and on f66r weighs more than the best of one page.
+  Expected (the sample of 96, README): nothing above +0.2 on either page.
+changes of the tool after an earlier look (known before this run):
+  none
+
+f58r: 4962 grammars, best +0.056 q1+abz:before.r3:sign.r4:item.r4, median -0.008; null texts' best +0.037 +0.037 +0.075 +0.029; best - max null -0.019, z +0.6; band: nothing
+  q1+abz:before.r3:sign.r4:item.r4                         +0.056 (words 0.295)
+  q1+abz:before.r3:before.r4:after.r4                      +0.056 (words 0.295)
+  q1+abz:before.r3:before.r4:item.r4                       +0.054 (words 0.292)
+  q1+abz:before.r3:before.r4:sign.r4                       +0.054 (words 0.292)
+  q1+abz1z:before.r3:before.r4:sign.r4                     +0.054 (words 0.298)
+  q1+abz:before.r3:first1.r4:after.r4                      +0.054 (words 0.292)
+  q1+abz1z:before.r3:sign.r4:item.r4                       +0.048 (words 0.308)
+  q1+abz1z:before.r3:before.r4:after.r4                    +0.048 (words 0.308)
+  q1+abz:before.r3:sign.r1:sign.r4                         +0.048 (words 0.314)
+  q1+abz:before.r3:first1.r4:item.r4                       +0.048 (words 0.289)
+
+f66r: 4962 grammars, best +0.115 q1+abz:before.r3:first2.r3:item.r4, median +0.000; null texts' best +0.049 +0.045 +0.031 +0.066; best - max null +0.049, z +5.4; band: nothing
+  q1+abz:before.r3:first2.r3:item.r4                       +0.115 (words 0.265)
+  q1+abz:before.r3:first2.r3:after.r4                      +0.115 (words 0.272)
+  q1+abz1z:before.r3:first2.r3:item.r4                     +0.112 (words 0.265)
+  q1+abz:before.r3:first2.r3:sign.r4                       +0.112 (words 0.258)
+  q1+abz:before.r3:before.r3:after.r4                      +0.112 (words 0.282)
+  q1+abz1z:before.r3:before.r3:after.r4                    +0.112 (words 0.279)
+  q1+abz1z:before.r3:first2.r3:after.r4                    +0.108 (words 0.268)
+  q1+abz:before.r3:after.r1:after.r4                       +0.108 (words 0.237)
+  q1+abz:before.r3:item.r1:after.r4                        +0.104 (words 0.237)
+  q1+abz:before.r3:first2.r1:after.r4                      +0.104 (words 0.237)
+
+above the family null on both pages: 0 []
+
+## f58r: the best 3 (both pages first) through scoring.score_program and in Latin (its dW / dV against the free atoms of I281, not the positional null)
+
+q1+abz:before.r3:sign.r4:item.r4
+  znak písmena na 2, kvadrant 1 → první písmeno: od začátku položky po niť na 3; prostřední: znak pod nití na 4; poslední: celá položka na 4; jednopísmenné slovo jako první
+  V -9744.0  words 0.292  dW 0.134  dV 933
+  babble read (both words): {'same': '2 of 2', 'one unit': '3 of 18'}
+  Latin, paragraph 1: - - - - - - retu et - - as - - - - - - - - - - - - retu - - - - - -
+
+q1+abz:before.r3:before.r4:after.r4
+  znak písmena na 2, kvadrant 1 → první písmeno: od začátku položky po niť na 3; prostřední: od začátku položky po niť na 4; poslední: od niti do konce položky na 4; jednopísmenné slovo jako první
+  V -9742.4  words 0.281  dW 0.078  dV 597
+  babble read (both words): {'same': '2 of 2', 'one unit': '3 of 18'}
+  Latin, paragraph 1: fie - - - - - - s - asin de - - - tp - - - - - - - - - mfa - asme - o -
+
+q1+abz:before.r3:before.r4:item.r4
+  znak písmena na 2, kvadrant 1 → první písmeno: od začátku položky po niť na 3; prostřední: od začátku položky po niť na 4; poslední: celá položka na 4; jednopísmenné slovo jako první
+  V -9722.4  words 0.289  dW 0.086  dV 660
+  babble read (both words): {'same': '2 of 2', 'one unit': '3 of 18'}
+  Latin, paragraph 1: - - - - - - metu et - - as - - - - - - - - - - - - metu - - - - - -
+
+## f66r: the best 3 (both pages first) through scoring.score_program and in Latin (its dW / dV against the free atoms of I281, not the positional null)
+
+q1+abz:before.r3:first2.r3:item.r4
+  znak písmena na 2, kvadrant 1 → první písmeno: od začátku položky po niť na 3; prostřední: první dva znaky položky na 3; poslední: celá položka na 4; jednopísmenné slovo jako první
+  V -7515.3  words 0.261  dW 0.153  dV 981
+  babble read (both words): {'same': '2 of 3', 'one unit': '2 of 10'}
+  Latin, paragraph 1: - - - - - neet - - - - - - - - - - - - - - - - - - - - - net - -
+
+q1+abz:before.r3:first2.r3:after.r4
+  znak písmena na 2, kvadrant 1 → první písmeno: od začátku položky po niť na 3; prostřední: první dva znaky položky na 3; poslední: od niti do konce položky na 4; jednopísmenné slovo jako první
+  V -7501.7  words 0.268  dW 0.167  dV 1071
+  babble read (both words): {'same': '2 of 3', 'one unit': '2 of 10'}
+  Latin, paragraph 1: - - - - - tsi - - - - - - - - - - - - - - - - - - - - - ti - -
+
+q1+abz1z:before.r3:first2.r3:item.r4
+  znak písmena na 2, kvadrant 1 → první písmeno: od začátku položky po niť na 3; prostřední: první dva znaky položky na 3; poslední: celá položka na 4; jednopísmenné slovo jako poslední
+  V -7530.5  words 0.261  dW 0.160  dV 1067
+  babble read (both words): {'same': '2 of 3', 'one unit': '2 of 10'}
+  Latin, paragraph 1: - - - - - ntte - - - - - - - - - - - - - - - - - - - - - nte - -

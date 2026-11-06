@@ -4203,6 +4203,14 @@ cisla = "kratší cestou (`arc_one`, `arc_item`, `arc_next`, po 285 programech) 
 kontrola = "plant bez výplně (F = 0) psaný touž knihou, tvar f58r, latina v 17 třídách, losy příznivý a platný, čistě i se 4 % chyb písaře, přísné čtení (registr slibu dalšího písmene, FAIL), nula `atoms` a falešné programy rodiny; pokrytí je bez výplně nutná podmínka, nulu nepotřebuje; meze: jedno nastavení na odstavec, `any` kratší cestou nezkoušené, `arc_item` a `arc_next` jen f58r levným stupněm; `scripts/bruteforcers/short_programs/spans.py`, `spans_check.py`, `spans_page.py`"
 
 [[fakt]]
+kod = "I284"
+stav = "✔"
+sekce = "I"
+fakt = "[Skladba slova po krocích (první, prostřední a poslední písmeno slova každé jinou operací kola) rukopis nečte](../data/results/2026-11-06_word_grammar/README.md): pravá gramatika na plantu bez výplně dá +0,60 až +0,89 nad svými atomy a v rodině je první; na rukopisu je nejlepší ze 4 962 gramatik na f58r +0,056 a na f66r +0,115, pod pásmem stopy +0,2, nad rodinovou nulou na obou stránkách žádná, a přečte jen 0,24–0,31 slov. Kandidát volné nuly (+0,18 / +0,31) byl struktura začátků a konců voynichských slov, poziční nula ho shodí. Ne v prostoru: q1–q4, 0–1 krok, role `first1`, `first2`, `sign`, `item`, `before`, `after` na prstencích 1, 3, 4, jednopísmenné slovo jako první nebo poslední"
+cisla = "kontrola: planty G1, G2 (příznivý a platný los, čistě a 4 % chyb) pravda dW +0,601 až +0,885 proti `atoms`, falešné téhož základu do +0,76; gramatika se sdílenou rolí +0,2 až +0,45; rodina 96 na plantu pravda +0,823 (volná) / +0,649 (poziční) proti nulám +0,062 / +0,043; vzorek 96 na rukopisu, poziční nula: f58r +0,040 (nuly do +0,032), f66r +0,070 (do +0,038); vlna 4 962, poziční nula: f58r nejlepší +0,056, medián −0,008, nuly +0,037 / +0,037 / +0,075 / +0,029, best − max nula −0,019; f66r +0,115, medián 0,000, nuly +0,049 / +0,045 / +0,031 / +0,066, best − max nula +0,049 (z +5,4); nad rodinovou nulou na obou 0; přečtená slova nejlepších f58r 0,29–0,31, f66r 0,24–0,28"
+kontrola = "plant bez výplně psaný touž operací VM (`word_grammar.py`, Viterbi čte, plant píše); pásma zapsaná předem v registraci `box.control` (≥ +0,6 kandidát, +0,2 až +0,45 jedna role, pod +0,2 nic); nula poziční (jednotky rozdané v rámci pozice ve slově), protože volná rozbije začátky a konce slov; latinka pravdy s chybami písaře nečitelná (I272), proto jen ukazuje; čtení kódu před T139; `scripts/bruteforcers/short_programs/word_grammar.py`, `word_grammar_family.py`, `short_programs_wordgrammar.py`"
+
+[[fakt]]
 kod = "I285"
 stav = "✔"
 sekce = "I"
