@@ -13,8 +13,8 @@ bound     Can a step of any kind meet the hard conditions in the short programs 
           every rule and every key at once). Beside it the book's coverage ceiling of item 7 (any turn for every piece).
   Table   for the best books by coverage the coverage of f58r under the step table found by search_table with the
           coverage itself as the fitness (an upper bound of what a fitted table could keep).
-fit       The search for the table: wheel_rules.search_table over the entries of the units the program's pieces end
-          on (values 0..67 and KEEP, from all KEEP = the program without a step), EVALS trial tables.
+Search    of the table (the control's): wheel_rules.search_table over the entries of the units the program's
+          pieces end on (values 0..67 and KEEP, from all KEEP = the program without a step), EVALS trial tables.
   Fitness no language, no key: PLANTS plants of f58r's shape written by the VM under the table (wheel_rules.write,
           core.forward; Latin in 17 classes, per plant a key, a plain slice and paragraph starts drawn from a fixed
           seed, the same draws for every table; 4 % slips; no filler; written paragraph by paragraph); their seam
@@ -24,9 +24,8 @@ fit       The search for the table: wheel_rules.search_table over the entries of
           conditions first, a table failing one scoring below every table that passes: coverage of the page's words
           (seam_autokey.PageWords under the table, family free per paragraph) >= --cover-min, the plants' letters lost
           <= --lost-max.
-  Target  `book`: the seam of hands 1 to 3 (I145's population, his reading where there is one).
   Null    the same search with the same budget against the target's words dealt inside each line: its best fitness
-          is the bar.
+          is the bar. The search on the book was not run: no table meets the coverage (bound; I289).
 control   A table drawn (the control's seed) over the program's entries writes a target of TARGET_PLANTS plants and a
           page of f58r's shape (the stand-in for the manuscript in the coverage); the search from all KEEP must reach
           the true table's fitness (or a twin's: another table with the same fitness) and stand above the bar of the
@@ -35,12 +34,11 @@ control   A table drawn (the control's seed) over the program's entries writes a
           target's best stays at least 0.3 below.
 
 Merges    nothing beyond the wheel's units and the a family's run in the seam (as seam_autokey, I145).
-Text      his reading where there is one (box.sources), f58r; the book hands 1 to 3; reading as the code before T139.
+Text      his reading where there is one (box.sources), f58r; reading as the code before T139.
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/seam_shape.py bound
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/seam_shape.py control --program q4+opposite+find4+thread1+sign
-  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/seam_shape.py fit --program q4+opposite+find4+thread1+sign
 """
 
 from __future__ import annotations
@@ -101,46 +99,22 @@ def main() -> None:
     family = args.family if args.family is not None else best_family(bound)
     plain = [int(x) for x in pl.latin_letters(PLANT_LETTERS * (TARGET_PLANTS + PLANTS + 2))]
     conditions = Conditions(args.cover_min, args.lost_max)
-    if args.command == "control":
-        control(universe, bound, family, page, plain, conditions, args.evals, args.seed)
-    elif args.command == "fit":
-        fit_book(universe, bound, family, page, plain, conditions, args.evals)
+    control(universe, bound, family, page, plain, conditions, args.evals, args.seed)
 
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     sub = p.add_subparsers(dest="command", required=True)
     bnd = sub.add_parser("bound")
-    bnd.add_argument(
-        "--tables",
-        type=int,
-        default=BOUND_TABLES,
-        help="books searched for the coverage under a table",
-    )
+    bnd.add_argument("--tables", type=int, default=BOUND_TABLES, help="books searched for the coverage under a table")
     bnd.add_argument("--evals", type=int, default=EVALS)
-    for name in ("control", "fit"):
-        q = sub.add_parser(name)
-        q.add_argument("--program", required=True)
-        q.add_argument(
-            "--family",
-            type=int,
-            default=None,
-            help="the plants' family (default the one writing most)",
-        )
-        q.add_argument("--evals", type=int, default=EVALS)
-        q.add_argument(
-            "--cover-min",
-            type=float,
-            default=COVER_MIN,
-            help="0 switches the condition off",
-        )
-        q.add_argument(
-            "--lost-max",
-            type=float,
-            default=LOST_MAX,
-            help="1 switches the condition off",
-        )
-        q.add_argument("--seed", type=int, default=TRUE_SEED, help="the control's true table")
+    ctl = sub.add_parser("control")
+    ctl.add_argument("--program", required=True)
+    ctl.add_argument("--family", type=int, default=None, help="the plants' family (default the one writing most)")
+    ctl.add_argument("--evals", type=int, default=EVALS)
+    ctl.add_argument("--cover-min", type=float, default=COVER_MIN, help="0 switches the condition off")
+    ctl.add_argument("--lost-max", type=float, default=LOST_MAX, help="1 switches the condition off")
+    ctl.add_argument("--seed", type=int, default=TRUE_SEED, help="the control's true table")
     return p.parse_args()
 
 
@@ -154,20 +128,11 @@ def best_family(bound: wr.Bound) -> int:
     return max(wr.FAMILIES, key=lambda f: int((bound.books[f] >= 0).any(2).sum()))
 
 
-def bound_report(
-    composer: st.Composer,
-    universe: rd.Universe,
-    page: sa.PageWords,
-    tables: int,
-    evals: int,
-) -> None:
+def bound_report(composer: st.Composer, universe: rd.Universe, page: sa.PageWords, tables: int, evals: int) -> None:
     """Command bound (module)."""
     freq = np.bincount([int(x) for x in pl.latin_letters(LATIN_SAMPLE)], minlength=pl.ALPHABET) / LATIN_SAMPLE
     rarest = np.concatenate([[0.0], np.cumsum(np.sort(freq))])
-    print(
-        json.dumps({"latin_classes": np.round(np.sort(freq)[::-1], 3).tolist()}),
-        flush=True,
-    )
+    print(json.dumps({"latin_classes": np.round(np.sort(freq)[::-1], 3).tolist()}), flush=True)
     rows = item7_books()
     progress = report.Progress(report.job_name(), total=len(rows) + tables, unit="book")
     books = []
@@ -202,10 +167,7 @@ def bound_report(
     low = [b for b in books if b["loss_bound"] <= LOST_MAX]
     print(
         json.dumps(
-            {
-                "loss_bound_ok_books": len(low),
-                "their_best_ceiling": max((b["ceiling"] for b in low), default=None),
-            }
+            {"loss_bound_ok_books": len(low), "their_best_ceiling": max((b["ceiling"] for b in low), default=None)}
         )
     )
     for b in sorted(books, key=lambda b: (-b["ceiling"], b["loss_bound"]))[:BOUND_SHOWN]:
@@ -264,10 +226,7 @@ def named(universe: rd.Universe, table: tuple[int, ...], entries: tuple[int, ...
 
 
 def coverage_of(
-    universe: rd.Universe,
-    page: sa.PageWords,
-    books: list[list[np.ndarray]],
-    table: tuple[int, ...],
+    universe: rd.Universe, page: sa.PageWords, books: list[list[np.ndarray]], table: tuple[int, ...]
 ) -> float:
     """The share of the page's words the program writes under the table, family free per paragraph."""
     return float(page.coverage(universe, books, (wr.AIM_TABLE,), table=table)[wr.AIM_TABLE][0])
@@ -305,17 +264,7 @@ class Plants:
         self.units = pl.UnitsOfPage.of(self.page.sections)
 
     @classmethod
-    def drawn(
-        cls,
-        universe,
-        bound,
-        family,
-        page,
-        plain: list[int],
-        count: int,
-        seed: int,
-        at: int,
-    ) -> Plants:
+    def drawn(cls, universe, bound, family, page, plain: list[int], count: int, seed: int, at: int) -> Plants:
         """count draws: plain slices from `at` (PLANT_LETTERS each), a key and starts per draw from `seed`."""
         rng = random.Random(seed)
         alive = np.flatnonzero(bound.alive(family))
@@ -403,11 +352,7 @@ class Fitness:
             lines, lost, _ = self.plants.write(table)
             counts = collections.Counter(sa.seam_pairs(lines))
             shape = weighted_shape(counts, self.target)
-            out |= {
-                "lost": round(lost, 3),
-                "pairs": sum(counts.values()),
-                "shape": shape,
-            }
+            out |= {"lost": round(lost, 3), "pairs": sum(counts.values()), "shape": shape}
             if lost > self.conditions.lost_max:
                 out |= {"fitness": FAILED / 2 - lost, "failed": "lost"}
             else:
@@ -507,10 +452,7 @@ def control(
         ),
         flush=True,
     )
-    print(
-        "Prediction: " + __doc__.split("Prediction (written before the run): ")[1].split("\n\n")[0],
-        flush=True,
-    )
+    print("Prediction: " + __doc__.split("Prediction (written before the run): ")[1].split("\n\n")[0], flush=True)
     for label, goal in (("planted", target), ("dealt", dealt(target_lines, DEAL_SEED))):
         fitness = Fitness(universe, fit_plants, stand_page, goal, conditions)
         true_score = fitness.details(truth)
@@ -531,12 +473,7 @@ def control(
 
 
 def stand_in_page(
-    universe: rd.Universe,
-    bound: wr.Bound,
-    family: int,
-    page: sa.PageWords,
-    plain: list[int],
-    truth: tuple[int, ...],
+    universe: rd.Universe, bound: wr.Bound, family: int, page: sa.PageWords, plain: list[int], truth: tuple[int, ...]
 ) -> sa.PageWords:
     """A plant of the page's shape written by the true table, every paragraph written (the manuscript's stand-in)."""
     for k in range(PLANTS):
@@ -545,50 +482,6 @@ def stand_in_page(
         if sections is not None:
             return sa.PageWords.of_sections(universe, page.name, sections, page.lines)
     raise ValueError("the true table leaves a paragraph without a letter in every stand-in draw")
-
-
-def fit_book(
-    universe: rd.Universe,
-    bound: wr.Bound,
-    family: int,
-    page: sa.PageWords,
-    plain: list[int],
-    conditions: Conditions,
-    evals: int,
-) -> None:
-    """Command fit (module): the book's seam and its dealt null."""
-    entries = table_entries(universe, bound)
-    lines = sa.book_lines()
-    fit_plants = Plants.drawn(universe, bound, family, page, plain, PLANTS, FIT_SEED, TARGET_PLANTS + 1)
-    print(
-        json.dumps(
-            {
-                "program": bound.program,
-                "family": family,
-                "entries": len(entries),
-                "evals": evals,
-                "conditions": conditions.__dict__,
-            }
-        ),
-        flush=True,
-    )
-    for label, goal in (
-        ("book", collections.Counter(sa.seam_pairs(lines))),
-        ("dealt", dealt(lines, DEAL_SEED)),
-    ):
-        fitness = Fitness(universe, fit_plants, page, goal, conditions)
-        found, got = search(fitness, entries, evals, FIT_SEED, label)
-        print(
-            json.dumps(
-                {
-                    "target": label,
-                    "bare": fitness.details(keep_table(universe)),
-                    "found": got,
-                    "found_table": named(universe, found, entries),
-                }
-            ),
-            flush=True,
-        )
 
 
 if __name__ == "__main__":
