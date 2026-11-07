@@ -18,7 +18,7 @@ from box.language import word_order
 from box.sources.alphabet import Alphabet
 from box.sources.alphabet import SH_BEFORE_26OCT
 
-OLD_ALPHABET = Alphabet(sh_letters=SH_BEFORE_26OCT)
+OLD_ALPHABET = Alphabet(sh_bench=True, ch_bench=True, sh_letters=SH_BEFORE_26OCT)
 
 
 def old_manuscript_docs(rs_hook: bool) -> dict[str, cus.Doc]:

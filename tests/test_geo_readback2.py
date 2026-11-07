@@ -207,7 +207,7 @@ def test_the_floor_refuses_checkpoints_of_phases_b_c_read_under_other_sources(tm
     floor.index_files([phase_a, write_run(tmp_path / "b.json", "y", sources.fingerprint())])
     with pytest.raises(ValueError, match="other sources \\(none recorded\\)"):
         floor.index_files([phase_a, write_run(tmp_path / "c.json", "y", None)])
-    nine = sources.fingerprint(sources.Alphabet(sh_letters=sources.alphabet.SH_BEFORE_26OCT))
+    nine = sources.fingerprint(sources.Alphabet(sh_bench=True, ch_bench=True, sh_letters=sources.alphabet.SH_BEFORE_26OCT))
     with pytest.raises(ValueError, match="sh bench s\\|r\\|d, "):
         floor.index_files([phase_a, write_run(tmp_path / "d.json", "y", nine)])
     (tmp_path / "geo_readback2c_2aq_power_00.json").write_text(json.dumps({"mode": "power", "space": "2aq", "registration": "51951d0b", "finished": True, "plants": []}))

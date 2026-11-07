@@ -54,8 +54,10 @@ def test_the_units_alphabet_keeps_the_a_family_whole_and_reads_a_bare_c_as_a_beg
     assert canon.unit_readings("cthfo", ("tee",)) == [(("t", "e", "e"),), (("f",),), (("o",),)]
     assert canon.unit_readings("cthfo", ("tee",), merge_pf=True)[1] == (("p",),)
     assert canon.unit_readings("cfh", ("tee",), merge_pf=True) == [(("p", "e", "e"),)]
-    assert canon.unit_readings("shu", ("tee",)) == [(("s", "e", "e"), ("r", "e", "e"), ("d", "e", "e")), (("an",),)]
-    assert canon.unit_readings("sh", sh_bench=False) == [(("sh",),)]
+    assert canon.unit_readings("shu", ("tee",), sh_bench=True) == [(("s", "e", "e"), ("r", "e", "e"), ("d", "e", "e")), (("an",),)]
+    assert canon.unit_readings("shu") == [(("sh",),), (("an",),)]
+    assert canon.unit_readings("chu") == [(("ch",),), (("an",),)]
+    assert canon.unit_readings("chu", ch_bench=True) == [(("e", "e"),), (("an",),)]
     assert canon.unit_readings("@170;k") == [((chr(canon.PRIVATE_USE + 170),),), (("k",),)]
 
 
@@ -65,8 +67,11 @@ def test_rs_hook_reads_a_bare_r_or_s_as_either_and_leaves_the_a_family_alone():
     assert canon.unit_readings("sor") == [(("s",),), (("o",),), (("r",),)]
 
 
-def test_bench_e_offers_the_bare_bench_as_one_e_and_the_default_is_unchanged():
-    assert canon.unit_readings("chey", bench_e=True)[0] == (("e", "e"), ("e",))
-    assert canon.unit_readings("chey") == [(("e", "e"),), (("e",),), (("y",),)]
-    assert canon.unit_readings("cthy", bench_e=True) == canon.unit_readings("cthy")
-    assert canon.unit_readings("shey", bench_e=True) == canon.unit_readings("shey")
+def test_bench_e_offers_the_bare_bench_as_one_e_and_only_with_the_bench_of_ch():
+    assert canon.unit_readings("chey", ch_bench=True, bench_e=True)[0] == (("e", "e"), ("e",))
+    assert canon.unit_readings("chey", ch_bench=True) == [(("e", "e"),), (("e",),), (("y",),)]
+    assert canon.unit_readings("chey") == [(("ch",),), (("e",),), (("y",),)]
+    assert canon.unit_readings("cthy", ch_bench=True, bench_e=True) == canon.unit_readings("cthy")
+    assert canon.unit_readings("shey", ch_bench=True, bench_e=True) == canon.unit_readings("shey")
+    with pytest.raises(ValueError, match="ch_bench"):
+        canon.unit_readings("chey", bench_e=True)

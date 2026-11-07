@@ -54,7 +54,7 @@ PYTHONPATH=scripts ~/voynich_venv/bin/python3 -m box.sources wheel ruler 202.3  
 
 Zadání `docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md`, „Požadavky 1. 11. 2026“. Písař vezme znak řady, jedním geometrickým tahem přejde na výstupní prstenec a opíše položku, řez nebo znak; kolo se natáčí zobáčky (RemoteFox 1. 11.: „vezmeš zobáček na 2 a nasměruješ ho na další písmeno na 3. Není to tabulka, nikdy to nebyla tabulka. Je to kolo.“).
 
-- **Data:** položky prstenců 1–4 a změřené oblouky jejich glyfů z `box.sources.wheel.glyphs`. **Znak kola** = glyf, jen `ch`, `sh` a `169v` jsou jeden znak (`pchchy` = `p ch ch y`); čtení `units` se pro řez nepoužívá (nese ještě `ch` = `e e`).
+- **Data:** položky prstenců 1–4 a změřené oblouky jejich glyfů z `box.sources.wheel.glyphs`. **Znak kola** = glyf, jen `ch`, `sh` a `169v` jsou jeden znak (`pchchy` = `p ch ch y`); čtení `units` se pro řez nepoužívá.
 - **Ukazatel** (RemoteFox 1. 11.: „dva druhy pointerů … pravítko a nit. a krokování pravítka a nitě jako program counter“, „krokovalo by se po řadě 2“): stojí na místě řady (prstenec 2, místa 0–67) a jde středem; **nit** protíná prstence na své straně (`front`), **pravítko** i naproti (`back`, +180°). Točí se s kotoučem prstence 2.
 - **Bod položky**, kterým čára prochází: `point` = zlomek oblouku, výchozí 0,5 = **střed** (RemoteFox 1. 11.: „defaultně bych šel na střed znaku. jakože ne začátek ani konec.“), 0 začátek, 1 konec. Platí pro ukazatel (nit / pravítko jde středem znaku řady) i pro zamíření (pod hrot zobáčku se postaví střed cíle); volba v Pythonu, v příkazové řádce (`--point`) i ve stavbě tabulek, `meta.point` nese použitý bod. Pásy `images/teorie/f57v_strips_q*.jpg` kreslí sloupce na začátcích znaků řady (bod 0): tam je nad 169v ve čtvrtinách 2 a 4 mezera, ve středu `yty` (`y|ty`) a `shkeal` (`sh|keal`); ve čtvrtině 3 padne střed 0,025° za konec `dal` do mezery `dal` | `karody` (pod přesností oblouků).
 - **Natočení**: rozvržení kotoučů z `disc.LAYOUTS` (výchozí `12|34`, nejvýš tři kotouče podle zadání; čtyři kód umí taky). Mezi každými dvěma sousedními kotouči je **pár**; jeho natočení je volba: 0 = kresba, jinak **zamíření** kotvy jednoho kotouče na položku druhého (`aim`). Otočení vnitřního kotouče páru proti vnějšímu = úhel hrotu kotvy − úhel bodu cíle (cíl se postaví pod hrot), v rozsahu (−180, 180]. **Hrot kotvy** = střed jejího glyfu `v` (změřený). Žádná mřížka 68 kroků. `Rotation.zero(layout)` = kolo, jak je nakreslené; `Rotation.of(layout, *aims)` = nejvýš jedno zamíření na pár; `Rotation.wheel()` dá touž polohu jako `disc.Wheel`.
@@ -116,7 +116,7 @@ Režim `separate` má volby bez běhů (`12|34` 820, `12|3|4` 456 × 102 = 46 51
 ## Co tu zatím není
 
 - nula pro skládání (otočené prstence, položky přeházené mezi místy, slova řádku v jiném pořadí; návrh na konci `data/results/2026-10-26_f76r_ruler_line/f76r_ruler_line_run.txt`);
-- řez uvnitř jednotky (lavice `ch` = `e e` rozříznutá napůl): dnes jde jednotka na čáře celá do jedné půlky;
+- řez uvnitř jednotky (lavice `cth` = `t e e` rozříznutá): dnes jde jednotka na čáře celá do jedné půlky;
 - pool: jako `box.sources` zatím jen lokálně.
 
 ## Soubory

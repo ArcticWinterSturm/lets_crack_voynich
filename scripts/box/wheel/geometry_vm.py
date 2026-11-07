@@ -784,7 +784,7 @@ class Rotation:
         return sign * sum((self.turns[index - 1] for index in pairs_between(groups, ring, other)), 0.0)
 
     def wheel(self) -> disc.Wheel:
-        """The same position as a box.wheel.disc.Wheel (its rulers cut units the old way, ch = e e)."""
+        """The same position as a box.wheel.disc.Wheel (its rulers cut the canon's units, not the signs of the wheel)."""
         return disc.Wheel(self.layout, False, tuple(self.disc_turn(index) for index in range(len(self.turns) + 1)))
 
     def describe(self) -> str:

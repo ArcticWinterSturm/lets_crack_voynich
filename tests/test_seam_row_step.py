@@ -17,7 +17,7 @@ from box.sources.provenance import Source  # noqa: E402
 from box.sources.alphabet import SH_BEFORE_26OCT  # noqa: E402
 from analysis.sev import seam_row_step as srs  # noqa: E402
 
-OLD = sources.using("zl", Alphabet(sh_letters=SH_BEFORE_26OCT))
+OLD = sources.using("zl", Alphabet(sh_bench=True, ch_bench=True, sh_letters=SH_BEFORE_26OCT))
 
 
 def word_of(written: str, setting: sources.Sources = OLD) -> sources.Word:
@@ -44,9 +44,10 @@ def test_q_strip_reads_the_unit_after_q():
     assert table.firsts[qokeey] == ((0, 1.0),)
 
 
-def test_the_canon_reads_sh_with_y_on_the_row():
-    table = srs.Table(srs.Reading(False, False, False), sources.using("zl"))
-    weights = dict(table.firsts[table.word(word_of("sheey", sources.using("zl")))])
+def test_the_bench_of_sh_before_7_nov_reads_sh_with_y_on_the_row():
+    bench = sources.using("zl", sources.BENCH_BEFORE_7NOV)
+    table = srs.Table(srs.Reading(False, False, False), bench)
+    weights = dict(table.firsts[table.word(word_of("sheey", bench))])
     assert abs(weights[15] - 8 / 12) < 1e-9 and abs(weights[14] - 1 / 12) < 1e-9
 
 

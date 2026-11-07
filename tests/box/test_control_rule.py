@@ -89,9 +89,11 @@ def test_header_carries_the_hash_and_an_edit_is_caught():
 def test_the_registration_carries_the_sources_and_a_new_alphabet_is_a_new_registration():
     run = control.Control("test", RULE, echo, seed=1)
     assert run.registration["sources"] == sources.fingerprint() and run.registration["sources"]["alphabet"] == sources.CANON.describe()
-    before = sources.Alphabet(sh_letters=sources.alphabet.SH_BEFORE_26OCT)
+    before = sources.Alphabet(sh_bench=True, ch_bench=True, sh_letters=sources.alphabet.SH_BEFORE_26OCT)
     old = control.Control("test", RULE, echo, seed=1, alphabet=before)
-    assert old.registration["sources"]["alphabet"].endswith("sh bench s|r|d") and old.sha != run.sha
+    assert old.registration["sources"]["alphabet"].endswith("sh bench s|r|d, ch e e") and old.sha != run.sha
+    bench = control.Control("test", RULE, echo, seed=1, alphabet=sources.BENCH_BEFORE_7NOV)
+    assert bench.sha not in (run.sha, old.sha)
     assert control.Control("test", RULE, echo, seed=1, alphabet=sources.RS_HOOK).sha != run.sha
 
 

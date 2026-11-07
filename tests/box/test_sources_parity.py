@@ -51,10 +51,27 @@ def test_the_canon_units_are_canon_alphabet_with_sh_canon():
         assert word.units == tuple(unit_readings(word.written, sh_letters=SH_CANON))
 
 
+def test_the_canon_of_7nov_reads_ch_and_sh_as_signs_and_changes_nothing_else():
+    """T139 on the whole book: ch and sh one unit each as written where the reading before read e e and a bench; every other unit the same."""
+    old, new = sources.pages("zl", alphabet=sources.BENCH_BEFORE_7NOV).words(), sources.pages("zl").words()
+    assert [w.written for w in old] == [w.written for w in new]
+    for o, n in zip(old, new):
+        for spelling, old_units, new_units in zip(n.variants, o.alternatives, n.alternatives, strict=True):
+            written = [unit for unit in unit_readings(spelling, sh_letters=SH_CANON)]
+            assert len(old_units) == len(new_units) == len(written)
+            for old_unit, new_unit in zip(old_units, new_units, strict=True):
+                if new_unit in ((("ch",),), (("sh",),)):
+                    assert old_unit in (((("e", "e"),)), SH_NINE + bench_with("y"))
+                else:
+                    assert new_unit == old_unit
+        if "ch" not in n.written and "sh" not in n.written:
+            assert n.readings() == o.readings()
+
+
 def test_the_canon_adds_the_bench_with_y_to_sh_and_changes_nothing_else():
     """The canon of 26 Oct against the reading before it, on the whole book: a word without sh reads the same, sh gains the three benches with y after its nine."""
-    before = sources.Alphabet(sh_letters=sources.alphabet.SH_BEFORE_26OCT)
-    old, new = sources.pages("zl", alphabet=before).words(), sources.pages("zl").words()
+    before = sources.Alphabet(sh_bench=True, ch_bench=True, sh_letters=sources.alphabet.SH_BEFORE_26OCT)
+    old, new = sources.pages("zl", alphabet=before).words(), sources.pages("zl", alphabet=sources.BENCH_BEFORE_7NOV).words()
     assert [w.written for w in old] == [w.written for w in new]
     for o, n in zip(old, new):
         for old_units, new_units in zip(o.alternatives, n.alternatives, strict=True):

@@ -123,4 +123,5 @@ def test_hybrid_int_end_follows_the_core():
     doc = slots.machine_doc("hint", "hybrid-int", "seam unit", 0.5, shape, frames, plaintext, wheel, [("o", "l")], rng)
     cut = slots.cu.segment(slots.cu.Text("hint", doc.lines))
     result = slots.measure(doc, cut, 8, rng)
-    assert result["mi|units1|core-end"].value > 0.2
+    # 0.217 while the wheel read ch as e e and sh as a bench; 0.191 with them one unit each (T139, 7 Nov 2026)
+    assert result["mi|units1|core-end"].value > 0.15 and result["mi|units1|core-end"].z > 10

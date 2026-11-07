@@ -4,7 +4,7 @@ from box import sources
 from box.language import seam_table
 from box.sources.alphabet import SH_BEFORE_26OCT
 
-NINE = sources.Alphabet(sh_letters=SH_BEFORE_26OCT)
+NINE = sources.Alphabet(sh_bench=True, ch_bench=True, sh_letters=SH_BEFORE_26OCT)
 
 
 def test_a_family_is_one_ending_and_one_last_unit():
@@ -14,8 +14,14 @@ def test_a_family_is_one_ending_and_one_last_unit():
     assert features["shape"] == {("d", "aiin"): 1.0}
 
 
-def test_bench_is_e_e_and_sh_shares_one_count():
+def test_ch_and_sh_are_signs_of_the_wheel():
     reader = seam_table.Reader(sources.CANON)
+    assert reader.features("chedy")["first"] == {"ch": 1.0}
+    assert reader.features("shey")["first"] == {"sh": 1.0}
+
+
+def test_bench_is_e_e_and_sh_shares_one_count_before_7_nov():
+    reader = seam_table.Reader(sources.BENCH_BEFORE_7NOV)
     assert reader.features("chedy")["first"] == {"e": 1.0}
     first = reader.features("shey")["first"]
     assert sum(first.values()) == pytest.approx(1.0)

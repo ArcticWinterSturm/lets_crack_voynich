@@ -651,13 +651,14 @@ def word_stream(plain: list[str], rng: random.Random):
 def spell(units: Units) -> str:
     """
     Units written as the manuscript writes them, the inverse of the reader's first reading (X e e with X a gallows
-    -> cXh, s e e -> sh, every other unit as it is), so that the same reader reads the machine and the book alike.
+    -> cXh, every other unit as it is: ch and sh are signs of the wheel since T139, so s e e stays s e e), so that
+    the same reader reads the machine and the book alike.
     """
     out = []
     i = 0
     while i < len(units):
-        if i + 2 < len(units) and units[i + 1] == "e" and units[i + 2] == "e" and (units[i] in GALLOWS or units[i] == "s"):
-            out.append(f"c{units[i]}h" if units[i] in GALLOWS else "sh")
+        if i + 2 < len(units) and units[i + 1] == "e" and units[i + 2] == "e" and units[i] in GALLOWS:
+            out.append(f"c{units[i]}h")
             i += 3
             continue
 

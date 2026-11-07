@@ -13,6 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 from box import wheel
 from box.sources import wheel as data
 from box.wheel import compose
+from box.sources.alphabet import BENCH_BEFORE_7NOV
 
 
 def test_glyphs_rise_inside_every_item_and_fill_it():
@@ -37,7 +38,9 @@ def test_glyphs_keep_the_items_and_ends_of_the_rings():
 def test_units_cover_their_glyphs_in_order():
     item = next(item for item in data.glyphs(3) if item.text == "chedaiin")
     assert [unit.eva for unit in item.units] == ["ch", "e", "d", "aiin"]
-    assert [unit.readings[0] for unit in item.units] == [("e", "e"), ("e",), ("d",), ("aiin",)]
+    assert [unit.readings[0] for unit in item.units] == [("ch",), ("e",), ("d",), ("aiin",)]
+    old = next(item for item in data.glyphs(3, BENCH_BEFORE_7NOV) if item.text == "chedaiin")
+    assert old.units[0].readings == (("e", "e"),)
     assert item.units[0].start == item.start and item.units[-1].end == item.end
 
 

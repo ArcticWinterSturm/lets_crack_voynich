@@ -53,7 +53,7 @@ def test_chedy_from_the_start_of_chedaiin_and_y(index):
     found = atlas.atlas_of(word("chedy"), index).runs[atlas.FORWARD]
     assert found.best == (0, 2)
     cuts = {tuple(render(p) for p in path.pieces) for path in found.kept if len(path.pieces) == 2}
-    assert ("eeed", "y") in cuts
+    assert ("ched", "y") in cuts
 
 
 def test_backwards_only_in_its_own_run(index):
@@ -68,13 +68,13 @@ def test_a_sign_the_wheel_lacks_is_a_gap(index):
     assert path.gaps >= 1 and None in path.chosen
 
 
-def test_sh_takes_the_reading_the_wheel_composes(index):
+def test_sh_is_one_sign_and_reads_as_the_wheel_writes_it(index):
     path = first("shes", index)
     assert len(path.pieces) == 1 and path.chosen[0].item.text == "shes"
     place = path.chosen[0]
-    assert path.reading.notes[0].startswith("sh→")
+    assert not any(note.startswith("sh→") for note in path.reading.notes)
     assert render(path.reading.units) == render(place.item.readings[place.reading][0])
-    assert atlas.atlas_of(word("shes"), index).runs[atlas.FORWARD].exact == 9
+    assert atlas.atlas_of(word("shes"), index).runs[atlas.FORWARD].exact == 1
 
 
 def test_relation_of_neighbours_and_same_ray(wheel):

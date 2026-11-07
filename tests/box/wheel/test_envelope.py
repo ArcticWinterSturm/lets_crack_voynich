@@ -164,6 +164,21 @@ def test_wheel_mode_takes_sh_and_ch_as_signs_of_the_wheel() -> None:
     assert ch_items == {"pchchy", "ofchey", "soefchees", "chedaiin", "chety", "tchor"}
 
 
+@pytest.mark.parametrize("page", envelope.PAGES)
+def test_the_canon_of_box_sources_is_the_wheel_mode_word_for_word(page: str) -> None:
+    """T139: per unit of every spelling, the wheel mode's canon readings (no opener, no ligature) are box.sources'."""
+    for word in PAGES_IN[page]():
+        for spelling, units in zip(word.variants, word.alternatives, strict=True):
+            options = envelope.unit_options(spelling, "wheel")
+            canon = tuple(
+                tuple(option.signs for option in unit if envelope.reading_class(option.reading) in ("", envelope.CANON_READING))
+                for unit in options
+            )
+            assert canon == units, (page, word.locus, spelling)
+    assert envelope.unit_options("chedy", "wheel")[0] == (envelope.Option(("ch",)),)
+    assert envelope.unit_options("chedy", "bench")[0] == (envelope.Option(("e", "e")),)
+
+
 def test_a_cth_token_has_a_ligature_decomposition_through_tchor_or_oteeody() -> None:
     tokens = [word for page in envelope.PAGES for word in bench_tokens(page, "t")]
 

@@ -72,7 +72,7 @@ def test_writer_is_the_inverse_of_the_first_reading():
         again = wlt.read_word(wlt.spell(word.units))
         assert again.units == word.units
         assert (again.core_start, again.core_end) == (word.core_start, word.core_end)
-    assert wlt.read_word(wlt.spell(("s", "e", "e"))).slots[0] == frozenset("srde")
+    assert wlt.spell(("s", "e", "e")) == "see" and wlt.spell(("sh", "e")) == "she"
 
 
 def test_core_cut_of_a_word():
@@ -136,7 +136,7 @@ def test_cuts_of_the_core():
     for cut in ("span", "one", "oneafter", "counter"):
         assert wlt.cut_of(plain, cut)[2] == 0
     chedy = wlt.read_word("chedy")
-    assert wlt.cut_of(chedy, "one") == ((), ("e", "e", "d", "y"), 1)
+    assert wlt.cut_of(chedy, "one") == (("ch",), ("d", "y"), 1)
     assert wlt.cut_of(chedy, "counter")[2] == 0
 
 

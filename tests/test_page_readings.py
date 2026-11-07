@@ -130,8 +130,9 @@ def test_separators_of_a_line():
 
 @pytest.mark.skipif("bench_e" not in inspect.signature(unit_readings).parameters, reason="the canon has no bench switch")
 def test_the_bench_switch_of_the_canon_passes_through():
-    assert pr.parse_word("{ee}o").units(bench_e=True)[0] == (("e", "e"), ("e",))
-    assert pr.parse_word("eeo").units(bench_e=True)[0] == (("e",),)
+    assert pr.parse_word("{ee}o").units(ch_bench=True, bench_e=True)[0] == (("e", "e"), ("e",))
+    assert pr.parse_word("eeo").units(ch_bench=True, bench_e=True)[0] == (("e",),)
+    assert pr.parse_word("{ee}o").units()[0] == (("ch",),)
 
 
 def test_corpus_takes_his_pages_and_keeps_every_other_row(zl_reading):
