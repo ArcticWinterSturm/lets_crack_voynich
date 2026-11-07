@@ -757,7 +757,10 @@ class Coverage:
         for a, b, piece in sorted(spans):
             if not reach[a] or piece not in letters or len(reach[b]) > cap:
                 continue
-            reach[b] |= {t + (x,) for t in reach[a] for x in letters[piece]}
+            for t in reach[a]:
+                reach[b].update(t + (x,) for x in letters[piece])
+                if len(reach[b]) > cap:
+                    break
         return min(len(reach[end]), cap + 1)
 
 

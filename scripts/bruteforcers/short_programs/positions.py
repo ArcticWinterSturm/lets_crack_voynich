@@ -122,6 +122,7 @@ import numpy as np
 from vm2 import core
 from box import sources
 from vm2 import lattices
+from box.wheel import envelope
 from box.wheel import angle_rings
 from bruteforcers.short_programs import spans as sp
 from bruteforcers.short_programs import steps as st
@@ -222,6 +223,13 @@ def main() -> None:
         "--family", choices=tuple(RULE_CONFIGS), required=True
     )
     rules_greedy_parser.add_argument("--draws", type=int, default=GREEDY_DRAWS)
+    rules_uncovered_parser = commands.add_parser(
+        "rules-uncovered", help="what the rules leave, by the envelope"
+    )
+    rules_uncovered_parser.add_argument("--text", choices=TEXTS, required=True)
+    rules_uncovered_parser.add_argument(
+        "--family", choices=tuple(RULE_CONFIGS), required=True
+    )
     rules_demo = commands.add_parser(
         "rules-demo", help="a text read under a rule, word by word"
     )
@@ -249,6 +257,9 @@ def main() -> None:
         return
     if args.command == "rules-greedy":
         rules_greedy(args.text, args.family, args.draws, args.draws)
+        return
+    if args.command == "rules-uncovered":
+        rules_uncovered(args.text, args.family)
         return
     if args.command == "rules-demo":
         rules_demo_rows(config_named(args.config), rule_named(args.rule))
@@ -338,6 +349,7 @@ class Text:
     sections: list[list[list[lattices.Chain]]]
     lines: list[list[int]]
     written: list[list[str]]
+    words: list[list] | None = None
 
 
 def manuscript_text(name: str) -> Text:
@@ -345,19 +357,19 @@ def manuscript_text(name: str) -> Text:
     page, by = name.split(":")
     sections = rd.manuscript_sections(page)
     lines = rd.manuscript_lines(page)
-    written = [
-        [w.written for w in paragraph] for paragraph in rd.manuscript_words(page)
-    ]
+    found = rd.manuscript_words(page)
+    written = [[w.written for w in paragraph] for paragraph in found]
     if by == "paragraph":
-        return Text(name, sections, lines, written)
-    out_sections, out_lines, out_written = [], [], []
-    for words, numbers, strings in zip(sections, lines, written):
+        return Text(name, sections, lines, written, found)
+    out_sections, out_lines, out_written, out_words = [], [], [], []
+    for words, numbers, strings, sources_words in zip(sections, lines, written, found):
         for line in sorted(set(numbers)):
             keep = [k for k, n in enumerate(numbers) if n == line]
             out_sections.append([words[k] for k in keep])
             out_lines.append([0] * len(keep))
             out_written.append([strings[k] for k in keep])
-    return Text(name, out_sections, out_lines, out_written)
+            out_words.append([sources_words[k] for k in keep])
+    return Text(name, out_sections, out_lines, out_written, out_words)
 
 
 class Lab:
@@ -2138,6 +2150,152 @@ def f66r_column_by_line() -> dict[int, str]:
     for sign in sources.f66r.column():
         out[sign.line - 1] = (out.get(sign.line - 1, "") + " " + sign.table).strip()
     return out
+
+
+UNCOVERED_EXAMPLES = 12
+
+
+def rules_uncovered(name: str, family: str) -> None:
+    """
+    The family's first and second rule (greedy, no nulls) on the running text; the labels of the page apart (each its
+    own section: a label has no order); the words neither rule writes, as the envelope decomposes them (rings, items,
+    whole or cut) against the words the rules write.
+    """
+    lab = Lab()
+    text = manuscript_text(name)
+    rules = all_rules()
+    sections_of = {
+        config: rule_sections(lab, config, text) for config in RULE_CONFIGS[family]
+    }
+    found = greedy(sections_of, rules)
+    emit(
+        {
+            "text": name,
+            "family": family,
+            "running_text": {
+                "first": [
+                    found.first[1].name,
+                    found.first[2].name,
+                    round(found.first[0], 3),
+                ],
+                "second": [
+                    found.second[1].name,
+                    found.second[2].name,
+                    round(found.second[0], 3),
+                ],
+                "total": round(found.total, 3),
+            },
+        }
+    )
+    labels = labels_text(name.split(":")[0])
+    if labels is not None:
+        static = Rule(None, 0)
+        for config in (found.first[1], found.second[1]):
+            scan = scan_rules(config, rule_sections(lab, config, labels), [static])
+            emit(
+                {
+                    "text": name,
+                    "labels": len(labels.sections),
+                    "config": config.name,
+                    "written": round(scan.coverage[static], 3),
+                }
+            )
+    groups: dict[str, list] = {"first": [], "second": [], "none": []}
+    for k, (mask, second) in enumerate(zip(found.masks, found.seconds)):
+        for w, word in enumerate(text.words[k]):
+            groups["first" if mask[w] else "second" if second[w] else "none"].append(
+                word
+            )
+    for group, words in groups.items():
+        emit(
+            {"text": name, "family": family, "group": group, **envelope_summary(words)}
+        )
+    for word in groups["none"][:UNCOVERED_EXAMPLES]:
+        emit(
+            {
+                "text": name,
+                "family": family,
+                "uncovered": word.written,
+                "cheapest": cheapest_decompositions(word),
+            }
+        )
+
+
+def labels_text(page: str) -> Text | None:
+    """The labels of a page (box.sources kind L), each its own section; None when the page has none."""
+    try:
+        found = sources.page(page, kind="L")[0]
+    except ValueError:
+        return None
+    words = [w for paragraph in found.paragraphs for line in paragraph for w in line]
+    if not words:
+        return None
+    return Text(
+        f"{page}:labels",
+        [[lattices.chains_of(w, bench_units=True)] for w in words],
+        [[0] for _ in words],
+        [[w.written] for w in words],
+        [[w] for w in words],
+    )
+
+
+def envelope_summary(words: list) -> dict:
+    """Of words: the share the envelope decomposes, the fewest pieces, of the cheapest decomposition's pieces the share
+    whole and the rings they stand on, and the share of words with q, ch / sh at the start, a bench.
+    """
+    fewest, whole, pieces, rings = [], 0, 0, collections.Counter()
+    for word in words:
+        env = envelope.decompose(word)
+        least = env.fewest()
+        if least is None:
+            continue
+        fewest.append(least)
+        best = min(
+            (v.decompositions()[0] for v in env.variants if v.fewest() is not None),
+            key=lambda d: (d.size, d.cost),
+        )
+        for piece in best.pieces:
+            pieces += 1
+            whole += piece.whole
+            rings.update({location.ring for location in piece.locations})
+    n = max(1, len(words))
+    return {
+        "words": len(words),
+        "decomposable": round(len(fewest) / n, 3),
+        "fewest_pieces_mean": round(float(np.mean(fewest)), 2) if fewest else None,
+        "pieces_whole": round(whole / max(1, pieces), 3),
+        "pieces_on_ring": {
+            f"r{k}": round(v / max(1, pieces), 3) for k, v in sorted(rings.items())
+        },
+        "q_start": round(sum(w.written.startswith("q") for w in words) / n, 3),
+        "ch_sh_start": round(
+            sum(w.written.startswith(("ch", "sh")) for w in words) / n, 3
+        ),
+        "bench": round(
+            sum(
+                any(b in w.written for b in ("ckh", "cth", "cph", "cfh")) for w in words
+            )
+            / n,
+            3,
+        ),
+    }
+
+
+def cheapest_decompositions(word, most: int = 2) -> list[str]:
+    """The cheapest decompositions of a word by the envelope: pieces with where they stand (first three places each)."""
+    env = envelope.decompose(word)
+    out = []
+    for variant in env.variants:
+        if variant.fewest() is None:
+            continue
+        for decomposition in variant.decompositions()[:most]:
+            out.append(
+                " + ".join(
+                    f"{piece.text} [{'; '.join(location.shown() for location in piece.locations[:3])}]"
+                    for piece in decomposition.pieces
+                )
+            )
+    return out[:most] or ["no decomposition"]
 
 
 def rules_control(only_family: str | None = None) -> None:
