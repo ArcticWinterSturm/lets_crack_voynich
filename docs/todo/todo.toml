@@ -168,7 +168,7 @@ nazev = "Kanon: `sh` a `ch` jako znaky kola i v kódu (s VM2)"
 remotefox = true
 co = "(RemoteFox 1. 11.: „bral bych to teď chvíli jakože na kole jsou tak je řešit nebudeme a nebudou to ee a tak“; „ne jen tady ale i pro bruteforce a tak“.) `canon_alphabet` a `box.sources` čtou `ch` = `ee` a `sh` jako lavici (12 čtení); přepnout výchozí čtení na `sh` a `ch` jako znaky (staré jako mód), u VM2 rovnou takhle. Dosavadní výsledky platí jako „při starém čtení“; co z baterie přepočítat, rozhodnout s ním. Jeho stránka abecedy `remotefox/remotefox_abeceda.md` to zatím neříká."
 pohled = "1. 11."
-stav = "VM2 to umí jako profil `wheel` (2. 11., vrstva 3); katalog obálky jako mód; `canon_alphabet` a `box.sources` čtou zatím postaru, přepnutí výchozího čtení nikdo nedělá."
+stav = "hotovo 7. 11. (`bd04dc89`): `box.sources` a `canon_alphabet` čtou `ch` a `sh` jako jeden znak kola, totéž jako mód `wheel` obálky a profil `wheel` VM2 (test slovo po slovu na f49v, f58r, f85r1, f66r); staré čtení je profil `sources.BENCH_BEFORE_7NOV`; otisk čtecí vrstvy `924b366a`. Krátké programy a 10a četly `wheel` už předtím, pokrytí se nemění. Jeho stránka abecedy `remotefox/remotefox_abeceda.md` to zatím neříká."
 fakta = []
 
 [[ukol]]
