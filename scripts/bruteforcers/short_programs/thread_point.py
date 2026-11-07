@@ -74,6 +74,20 @@ def main() -> None:
     measure.add_argument("--draws", type=int, default=DRAWS)
     null = commands.add_parser("null", help="the dealt wheel alone, both point modes")
     null.add_argument("--draws", type=int, default=DRAWS)
+    null.add_argument(
+        "--first",
+        type=int,
+        default=0,
+        help="the first draw (more draws after earlier ones)",
+    )
+    null.add_argument(
+        "--points", choices=tuple(POINT_MODES), default=None, help="one point mode only"
+    )
+    null.add_argument(
+        "--rings-only",
+        action="store_true",
+        help="only the ring chosen per piece, `any`, rule free",
+    )
     commands.add_parser(
         "structure",
         help="per paragraph the points the words are written with; f66r line 4 word by word",
@@ -90,7 +104,8 @@ def main() -> None:
         return
     if args.command == "null":
         for mode, points in POINT_MODES.items():
-            null_rows(mode, points, args.draws)
+            if args.points in (None, mode):
+                null_rows(mode, points, args.draws, args.first, args.rings_only)
         return
     if args.command == "structure":
         structure()
@@ -233,7 +248,26 @@ class Lab:
                     yield program.name, row
                 for rule in sp.RING_RULES:
                     row = self.rings_row(page, inp, tail, rule)
-                    row.pop("_settings")
+                    settings = row.pop("_settings")
+                    if rule == "free":
+                        programs = tuple(
+                            st.Program(inp, (f"thread{k}",), tail) for k in SPAN_RINGS
+                        )
+                        book = self.composer.ring_span_book(programs, "none")
+                        copies = self.wheel.choices(programs[0])
+                        row["shape"] = sv.mean_shape(
+                            lambda seed: sv.span_plant(
+                                self.universe,
+                                book,
+                                tail,
+                                copies,
+                                settings,
+                                page.lengths,
+                                plain,
+                                seed,
+                            ),
+                            reference,
+                        )
                     yield f"{inp}+thread1|3|4+{tail}", {"rule": rule, **row}
 
     def codebook_row(
@@ -313,26 +347,42 @@ def summary(page: Page, paths: np.ndarray, readings_of) -> dict:
     return out
 
 
-def null_rows(mode: str, points: tuple[str, ...] | None, draws: int) -> None:
-    """The dealt wheel: coverage of every program over the draws."""
+def null_rows(
+    mode: str,
+    points: tuple[str, ...] | None,
+    draws: int,
+    first: int = 0,
+    rings_only: bool = False,
+) -> None:
+    """
+    The dealt wheel: coverage of every program over the draws first .. first + draws - 1 (the values listed, so runs
+    of more draws add up); rings_only: only the ring chosen per piece with `any` under the rule free.
+    """
     shares: dict[tuple[str, str, str], list[float]] = {}
-    for draw in range(draws):
+    for draw in range(first, first + draws):
         lab = Lab(points, angle_rings.dealt(angle_rings.load(), NULL_SEED + draw))
         for name in PAGES:
             page = lab.page(name)
-            for spec in CODEBOOKS:
-                shares.setdefault((name, spec, ""), []).append(
-                    lab.codebook_row(page, program_named(spec), readings=False)[
+            if rings_only:
+                for tail in SPAN_TAILS:
+                    got = lab.rings_row(page, "any", tail, "free", readings=False)[
                         "coverage"
                     ]
-                )
+                    shares.setdefault(
+                        (name, f"any+thread1|3|4+{tail}", "free"), []
+                    ).append(got)
+                continue
+            for spec in CODEBOOKS:
+                got = lab.codebook_row(page, program_named(spec), readings=False)[
+                    "coverage"
+                ]
+                shares.setdefault((name, spec, ""), []).append(got)
             for inp in SPAN_INPUTS:
                 for tail in SPAN_TAILS:
                     for k in SPAN_RINGS:
                         program = st.Program(inp, (f"thread{k}",), tail)
-                        shares.setdefault((name, program.name, ""), []).append(
-                            lab.span_row(page, program, readings=False)["coverage"]
-                        )
+                        got = lab.span_row(page, program, readings=False)["coverage"]
+                        shares.setdefault((name, program.name, ""), []).append(got)
                     for rule in sp.RING_RULES:
                         got = lab.rings_row(page, inp, tail, rule, readings=False)[
                             "coverage"
@@ -363,6 +413,7 @@ def null_rows(mode: str, points: tuple[str, ...] | None, draws: int) -> None:
                 "mean": round(float(np.mean(values)), 3),
                 "sd": round(float(np.std(values)), 3),
                 "max": round(max(values), 3),
+                "values": values,
             }
         )
 

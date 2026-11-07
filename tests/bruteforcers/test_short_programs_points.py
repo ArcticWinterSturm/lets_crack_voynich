@@ -357,3 +357,39 @@ def test_code_that_reads_choices_as_quarters_refuses_the_points(wheels):
     with pytest.raises(ValueError, match="points"):
         ei_step.book_of(three, composer, program, ei_step.ei_steps()[0])
     middle.require_one_point("wheel_rules")
+
+
+def test_a_plant_through_the_ring_per_piece_book_has_its_plain_among_the_readings(
+    wheels,
+):
+    _, _, three = wheels
+    composer = st.Composer(three)
+    universe = rd.Universe.of(three)
+    programs = tuple(st.Program("any", (f"thread{k}",), "arc_item") for k in (1, 3, 4))
+    book = composer.ring_span_book(programs, "none")
+    copies = three.choices(programs[0])
+    setting = 40
+    permutation = np.random.default_rng(3).permutation(pl.ALPHABET)
+    shape = [[5, 3, 6, 4, 7, 2, 5, 6, 4, 3] * 2]
+    made = sp.write(
+        universe,
+        book,
+        "arc_item",
+        [setting],
+        shape,
+        pl.latin_letters(1500),
+        3,
+        permutation,
+        copies=copies,
+    )
+    assert made.plant.written > 0
+    coverage = rd.Coverage(universe, rd.page_of(universe, made.plant.sections))
+    found = [
+        tuple(letters)
+        in sp.readings_of_chain(
+            coverage, book[setting], int(coverage.word_type[w]), copies, 10**6
+        )
+        for w, letters in enumerate(made.plant.truth[0])
+        if letters
+    ]
+    assert sum(found) / len(found) >= 0.9

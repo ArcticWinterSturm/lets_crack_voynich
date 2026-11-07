@@ -238,14 +238,14 @@ def write(
     The plain letters (17 classes) written through a span book under one setting per paragraph (module). `allowed` per
     letter written: the classes that write the same piece in the same column under that setting. copies > 1 (a book
     of `any` or of the thread's points): the scribe lays each thread on a copy of his choice at random among those
-    that write (write_copies).
+    that write (write_copies); so does a book of several rings (ring_span_book), the ring of every piece his choice.
 
     Raises:
         ValueError: The plain text ran out, or an output that is no span.
     """
     if output not in st.SPANS:
         raise ValueError(f"{output!r} is not one of {st.SPANS}")
-    if copies > 1:
+    if copies > 1 or book.shape[2] != book.shape[1] + 1:
         return write_copies(universe, book, output, settings, shape, plain, seed, permutation, errors, units, copies)
 
     rng = random.Random(seed)
@@ -357,8 +357,9 @@ def write_copies(
                 letters.append(x)
                 may.append(frozenset(int(inverse[r // copies]) for r in np.flatnonzero(table[:, column] == piece)))
                 written_here += 1
-                row = None if column == rows else column
-                if column == rows:
+                target = column % (rows + 1)
+                row = None if target == rows else target
+                if target == rows:
                     break
             units_out = tuple(pieces)
             if errors:
@@ -378,10 +379,20 @@ def write_copies(
 
 def free_row(table: np.ndarray, x: int, y: int, copies: int, rng: random.Random) -> int | None:
     """A copy of letter x the scribe may start from: one with a span to some copy of y or a tail, at random."""
-    rows = st.NP * copies
-    targets = [y * copies + c for c in range(copies)] + [rows]
+    targets = copy_columns(table, y, copies) + tail_columns(table, copies)
     options = [x * copies + c for c in range(copies) if (table[x * copies + c, targets] >= 0).any()]
     return rng.choice(options) if options else None
+
+
+def copy_columns(table: np.ndarray, y: int, copies: int) -> list[int]:
+    """The columns of the copies of letter y, in every block of rings (Composer.ring_span_book)."""
+    block = st.NP * copies + 1
+    return [r * block + y * copies + c for r in range(table.shape[1] // block) for c in range(copies)]
+
+
+def tail_columns(table: np.ndarray, copies: int) -> list[int]:
+    block = st.NP * copies + 1
+    return [r * block + block - 1 for r in range(table.shape[1] // block)]
 
 
 def copy_column(
@@ -398,22 +409,26 @@ def copy_column(
 ) -> int | None:
     """
     column_of over a row of copies: the next thread's copy at random among those that write (those from which z, the
-    letter after y, or a tail can be written first), then the same rule.
+    letter after y, or a tail can be written first), then the same rule. A table of several rings (ring_span_book):
+    the copy in any ring's block, and the tail of any ring, at random among those that write.
     """
     rows = st.NP * copies
-    spans = [y * copies + c for c in range(copies) if table[row, y * copies + c] >= 0]
+    spans = [c for c in copy_columns(table, y, copies) if table[row, c] >= 0]
     if z is not None:
-        onward = [c for c in spans if (table[c, [z * copies + k for k in range(copies)] + [rows]] >= 0).any()]
+        onward_columns = copy_columns(table, z, copies) + tail_columns(table, copies)
+        onward = [c for c in spans if (table[c % (rows + 1), onward_columns] >= 0).any()]
         spans = onward or spans
     column = rng.choice(spans) if spans else None
     if output.endswith("_next"):
         return column
-    tail = int(table[row, rows])
+    tails = [c for c in tail_columns(table, copies) if table[row, c] >= 0]
+    tail_column = (rng.choice(tails) if len(tails) > 1 else tails[0]) if tails else None
+    tail = int(table[row, tail_column]) if tail_column is not None else -1
     span = int(table[row, column]) if column is not None else -1
     closes = so_far + len(universe.pieces[tail]) >= length if tail >= 0 else False
     closes |= span >= 0 and so_far + len(universe.pieces[span]) >= length
     if closes and tail >= 0:
-        return rows
+        return tail_column
     return column
 
 
