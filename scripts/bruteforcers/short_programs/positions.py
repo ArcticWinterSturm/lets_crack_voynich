@@ -63,6 +63,34 @@ Control   (predictions written before the run; the plant in the shape of f58r: 3
             random  every letter's quarter, point and block at random among those that write it.
           Prediction: held over random and over the nulls of the held plant in (a), (b) entropy lower and (c) lower;
           random at the level of its nulls. The ties dilute held: what survives them is the power of the measure.
+          Result (7 Nov 2026, control_run.txt): not passed in any family. The free reading leaves 52 to 81 % of the
+          positions to a tie and 249 to 266 of 273 settings write a whole paragraph of the plant; held and random read
+          back alike, at the level of the nulls. The free reading does not determine the positions, so the manuscript
+          is not measured this way.
+
+Rules     (the agent of the wheel, 7 Nov 2026, on the control: the rule given to the reader as a program, not looked for
+          by a statistic.) The scribe lays the thread of letter x on the place (x + O) mod 68 of the row (O = 17 q is
+          the copy q of the free reading; +1 the neighbouring sign), the point P held through the section; O is held
+          for k words, then moved by a step: k = 1..8 or a line (RULE_KS), step +1, -1 (a sign), +17, -17 (a quarter),
+          +34 (across) (RULE_STEPS), and `static` (never moved): 46 rules. O, P and the setting are the section's start,
+          free (CHOOSE). The VM readers: reading.offset_reader (code books), spans.offset_span_reader (span books), the
+          step a hole, its moments WORD0's input. The families apart (RULE_CONFIGS): R1 one block each, among them
+          the I290 block (one thread, ring 1 up to it and ring 4 from it, one piece); R2 the blocks by `word`,
+          `section`, `first_rest`, and `first_rest` over the I290 pair alone (ring 1 before the thread, ring 4 after);
+          R3 the spans, one ring or the ring by `word`, `section`.
+Measure   coverage under the rule (the words written, the best start per section; Coverage.written over the offset
+          tables, the same as the VM's reading: checked), the family's best (configuration, rule); then the VM's
+          reading of it: the reader's readings per word, the ties (another block writes the same piece), the starts
+          tied per section. Against the free reading (the same configuration with every choice per letter): the
+          readings per word and the ties must fall.
+Nulls     the family's best coverage (over its configurations and the 46 rules, chosen again) on the dealt wheel,
+          RULE_DRAWS draws, and on the words shuffled inside every section, RULE_SHUFFLES draws (a rule depends on
+          the order); p = (1 + draws at least as high) / (1 + draws).
+Control   (written before the run) the plants of the shape of f58r through RULE_CONTROL (the I290 block, the I290 pair
+          by first_rest, the spans by word): held = TRUE_RULE (k = 4, step +17, the point kept, the block kept), the
+          count of words starting again every paragraph; random = no rule. Prediction: held: TRUE_RULE first within
+          its configuration and the family's best above both nulls; random: the best rule within the nulls' range.
+          If not, the manuscript is not read and the instrument is mended.
 Merges    the wheel's units (sh, ch signs of the wheel; the a family by glyphs); r and s apart, k and t apart.
 
 Run from data/ (cost: R3 and R2 first_rest about 15 s a configuration and text, the nulls of a representative about
@@ -71,6 +99,9 @@ Run from data/ (cost: R3 and R2 first_rest about 15 s a configuration and text, 
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/positions.py measure --text f58r:paragraph --positions results/2026-11-07_positions/positions_f58r_paragraph.jsonl > results/2026-11-07_positions/measure_f58r_paragraph.txt
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/positions.py null --text f58r:paragraph --config '<representative>' > ...
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/positions.py demo --config '<representative>' > ...
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/positions.py rules-control > results/2026-11-07_positions/rules_control_run.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/positions.py rules --text f58r:paragraph --family R2 > results/2026-11-07_positions/rules_f58r_paragraph_R2.txt
+  PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/bruteforcers/short_programs/positions.py rules-demo --config '<best>' --rule '<best rule>' > ...
 """
 
 from __future__ import annotations
@@ -82,12 +113,14 @@ import random
 import argparse
 import itertools
 import collections
+import dataclasses
 from dataclasses import field
 from dataclasses import dataclass
 
 import numpy as np
 
 from vm2 import core
+from box import sources
 from vm2 import lattices
 from box.wheel import angle_rings
 from bruteforcers.short_programs import spans as sp
@@ -120,6 +153,10 @@ BOOK_BLOCKS = tuple(
     (f"thread{k}", out) for k in (1, 3, 4, 0) for out in ("item", "before", "after")
 ) + (("ray0", "item"),)
 SPAN_BLOCKS = tuple((f"thread{k}", "arc_item") for k in (1, 3, 4))
+COMPOUND_BLOCKS = (("thread1&thread4", "before&after"),)
+I290_BLOCK = COMPOUND_BLOCKS[0]
+I290_PAIR = (("thread1", "before"), ("thread4", "after"))
+I290_SETTINGS = (63, 64, 129, 130, 173, 174)
 EXAMPLE = (
     "qokeeody",
     "qokeody",
@@ -156,9 +193,65 @@ def main() -> None:
         "demo", help="f66r line 4 and the first paragraphs of f58r word by word"
     )
     demo.add_argument("--config", required=True)
+    demo.add_argument("--i290", action="store_true", help="only the settings of I290")
+    commands.add_parser(
+        "i290",
+        help="the families that write I290, under its settings: (a), (b) against the nulls",
+    )
+    rules_control_parser = commands.add_parser(
+        "rules-control", help="the rules on the plants held and random"
+    )
+    rules_control_parser.add_argument("--family", choices=tuple(RULE_CONFIGS))
+    rules = commands.add_parser("rules", help="the rules of a family on a text")
+    rules.add_argument("--text", choices=TEXTS, required=True)
+    rules.add_argument("--family", choices=tuple(RULE_CONFIGS), required=True)
+    rules.add_argument("--draws", type=int, default=RULE_DRAWS)
+    rules.add_argument("--shuffles", type=int, default=RULE_SHUFFLES)
+    rules_read = commands.add_parser(
+        "rules-read", help="a text under a rule against the free reading, positions"
+    )
+    rules_read.add_argument("--text", choices=TEXTS, required=True)
+    rules_read.add_argument("--config", required=True)
+    rules_read.add_argument("--rule", required=True, help="static, or k,step")
+    rules_read.add_argument("--positions", help="JSONL of the positions")
+    rules_greedy_parser = commands.add_parser(
+        "rules-greedy", help="first and second rule of a family, 50 draws"
+    )
+    rules_greedy_parser.add_argument("--text", choices=TEXTS, required=True)
+    rules_greedy_parser.add_argument(
+        "--family", choices=tuple(RULE_CONFIGS), required=True
+    )
+    rules_greedy_parser.add_argument("--draws", type=int, default=GREEDY_DRAWS)
+    rules_demo = commands.add_parser(
+        "rules-demo", help="a text read under a rule, word by word"
+    )
+    rules_demo.add_argument("--config", required=True)
+    rules_demo.add_argument(
+        "--rule", required=True, help="static, or k,step (k a number or line)"
+    )
     args = parser.parse_args()
     if args.command == "control":
         control()
+        return
+    if args.command == "i290":
+        i290_rows()
+        return
+    if args.command == "rules-control":
+        rules_control(args.family)
+        return
+    if args.command == "rules":
+        rules_measure(args.text, args.family, args.draws, args.shuffles)
+        return
+    if args.command == "rules-read":
+        rules_read_rows(
+            args.text, config_named(args.config), rule_named(args.rule), args.positions
+        )
+        return
+    if args.command == "rules-greedy":
+        rules_greedy(args.text, args.family, args.draws, args.draws)
+        return
+    if args.command == "rules-demo":
+        rules_demo_rows(config_named(args.config), rule_named(args.rule))
         return
     if args.command == "measure":
         measure_text(args.text, args.families.split(","), args.positions)
@@ -166,7 +259,7 @@ def main() -> None:
     if args.command == "null":
         null_rows(args.text, config_named(args.config), args.draws, args.shuffles)
         return
-    demo_rows(config_named(args.config))
+    demo_rows(config_named(args.config), I290_SETTINGS if args.i290 else None)
 
 
 @dataclass(frozen=True)
@@ -274,8 +367,10 @@ class Lab:
         self.wheel = st.Wheel(fixed_cuts=True, points=POINTS, rings=rings, centre=True)
         self.wheel.add_spans()
         self.composer = st.Composer(self.wheel)
-        self.universe = rd.Universe.of(self.wheel)
         self.books: dict[tuple, np.ndarray] = {}
+        for block in COMPOUND_BLOCKS:
+            self.books[("compound", block)] = self.compound(block)
+        self.universe = rd.Universe.of(self.wheel)
         self.pages: dict[tuple, rd.Page] = {}
 
     def book(self, config: Config) -> np.ndarray:
@@ -285,7 +380,7 @@ class Lab:
             return self.books[key]
         if config.kind == "book":
             built = np.concatenate(
-                [self.composer.codebook(p, "none") for p in config.programs()], axis=2
+                [self.block_book(block) for block in config.blocks], axis=2
             )
         else:
             whole = self.span_rings()
@@ -296,6 +391,29 @@ class Lab:
             )
         self.books[key] = built
         return built
+
+    def block_book(self, block: tuple[str, str]) -> np.ndarray:
+        if block in COMPOUND_BLOCKS:
+            return self.books[("compound", block)]
+        return self.composer.codebook(st.Program("any", (block[0],), block[1]), "none")
+
+    def compound(self, block: tuple[str, str]) -> np.ndarray:
+        """
+        One thread, two pieces written one after the other (I290: f66r line 4 from one position, qok from ring 1 up to
+        the thread and eeody from ring 4 from it on): [settings, 17, 12] the joined piece, -1 where either part is.
+        """
+        books = [
+            self.composer.codebook(st.Program("any", (step,), out), "none")
+            for step, out in zip(block[0].split("&"), block[1].split("&"))
+        ]
+        names = {v: k for k, v in self.wheel.universe.items()}
+        out = np.full(books[0].shape, -1, dtype=np.int64)
+        alive = np.all([b >= 0 for b in books], axis=0)
+        for at in zip(*np.nonzero(alive)):
+            out[at] = self.wheel.piece(
+                tuple(u for b in books for u in names[int(b[at])])
+            )
+        return out
 
     def span_rings(self) -> np.ndarray:
         key = ("span", SPAN_BLOCKS)
@@ -353,9 +471,17 @@ class Read:
 
 
 def read_text(
-    lab: Lab, config: Config, text: Text, seed: int = TIE_SEED, readings: bool = True
+    lab: Lab,
+    config: Config,
+    text: Text,
+    seed: int = TIE_SEED,
+    readings: bool = True,
+    only: tuple[int, ...] | None = None,
 ) -> Read:
-    """Every section of the text read by the configuration's VM2 reader, the ties drawn by the seeded lottery."""
+    """
+    Every section of the text read by the configuration's VM2 reader, the ties drawn by the seeded lottery. only: the
+    settings the reader may take (I290_SETTINGS), the best of them by coverage as for all.
+    """
     book = lab.book(config)
     rings = len(config.blocks)
     full = lab.page(text)
@@ -377,7 +503,7 @@ def read_text(
     rng = random.Random(seed)
     settings, words, counts = [], [], []
     for section in range(len(text.sections)):
-        top = [int(s) for s in np.argsort(-written[:, section], kind="stable")[:k]]
+        top = top_settings(written[:, section], k, only)
         sub = book[top]
         page = lab.page(text, section)
         machine = core.Machine(reader_of(config, len(top)), lab.universe.world(sub))
@@ -406,6 +532,15 @@ def read_text(
         settings.append(chosen)
         words.append(row)
     return Read(config, text, settings, words, counts)
+
+
+def top_settings(
+    written: np.ndarray, k: int, only: tuple[int, ...] | None = None
+) -> list[int]:
+    """The k settings that write most words of a section (among `only` when given), the first on a tie."""
+    allowed = np.arange(len(written)) if only is None else np.array(only)
+    order = np.argsort(-written[allowed], kind="stable")[:k]
+    return [int(allowed[i]) for i in order]
 
 
 def reader_of(config: Config, n_settings: int):
@@ -784,7 +919,9 @@ def measure_text(name: str, families: list[str], positions_path: str | None) -> 
         )
         if positions_path:
             with open(positions_path, "a") as out:
-                out.writelines(json.dumps(row) + "\n" for row in position_rows(lab, best[1]))
+                out.writelines(
+                    json.dumps(row) + "\n" for row in position_rows(lab, best[1])
+                )
 
 
 def position_rows(lab: Lab, read: Read) -> list[dict]:
@@ -832,9 +969,8 @@ def position_rows(lab: Lab, read: Read) -> list[dict]:
 
 
 def ring_name(step: str) -> str:
-    return {"thread0": "centre arcs", "ray0": "centre rays"}.get(
-        step, f"ring {step[-1]}"
-    )
+    names = {"thread0": "centre arcs", "ray0": "centre rays"}
+    return " and ".join(names.get(part, f"ring {part[-1]}") for part in step.split("&"))
 
 
 def null_rows(name: str, config: Config, draws: int, shuffles: int) -> None:
@@ -1078,6 +1214,7 @@ class Scribe:
         return self.plain[self.at]
 
     def start_section(self) -> None:
+        self.count = 0
         self.section = {key: self.rng.randrange(self.blocks) for key in ("B", "A", "Z")}
         if self.policy == "held":
             self.section["B"] = self.section["A"] = self.kept[2]
@@ -1224,23 +1361,969 @@ class Scribe:
             copy = step[1]
 
 
-def demo_rows(config: Config) -> None:
+RULE_KS = (1, 2, 3, 4, 5, 6, 7, 8, "line")
+RULE_STEPS = (1, -1, 17, -17, 34)
+RULE_DRAWS = 20
+RULE_SHUFFLES = 20
+TRUE_RULE = (HOLD_WORDS, 17)
+RULE_CONFIGS = {
+    "R1": [
+        Config("R1", (block,), "one", "rule", "rule")
+        for block in BOOK_BLOCKS + (I290_BLOCK,)
+    ],
+    "R2": [
+        Config("R2", BOOK_BLOCKS, rule, "rule", "rule") for rule in ("word", "section")
+    ]
+    + [Config("R2", I290_PAIR, "first_rest", "rule", "rule")],
+    "R3": [Config("R3", (block,), "one", "rule", "rule") for block in SPAN_BLOCKS]
+    + [Config("R3", SPAN_BLOCKS, rule, "rule", "rule") for rule in ("word", "section")],
+}
+RULE_CONTROL = (
+    Config("R1", (I290_BLOCK,), "one", "rule", "rule"),
+    Config("R2", I290_PAIR, "first_rest", "rule", "rule"),
+    Config("R3", SPAN_BLOCKS, "word", "rule", "rule"),
+)
+
+
+@dataclass(frozen=True)
+class Rule:
+    """
+    The scribe's rule of the offset: O held for k words (or a line) and moved by `step` places; k None: never moved.
+    """
+
+    k: int | str | None
+    step: int
+
+    @property
+    def name(self) -> str:
+        return "static" if self.k is None else f"k={self.k} step={self.step:+d}"
+
+    def blocks(self, lines: list[int]) -> np.ndarray:
+        """Per word of a section the number of moves before it (its words' lines given)."""
+        n = len(lines)
+        if self.k is None:
+            return np.zeros(n, dtype=np.int64)
+        if self.k == "line":
+            return np.unique(np.asarray(lines), return_inverse=True)[1].astype(np.int64)
+        return np.arange(n, dtype=np.int64) // int(self.k)
+
+    def go(self, lines: list[int]) -> np.ndarray:
+        """Per word whether the offset moves before it (WORD0's input)."""
+        b = self.blocks(lines)
+        return np.concatenate([[0], (np.diff(b) > 0).astype(np.int64)])
+
+
+def all_rules() -> list[Rule]:
+    return [Rule(None, 0)] + [Rule(k, s) for k in RULE_KS for s in RULE_STEPS]
+
+
+def offset_tables(config: Config, sub: np.ndarray) -> np.ndarray:
+    """
+    Code books: [K, 68 offsets, points, 17 letters, blocks] the piece of letter x at offset O (its thread on the place
+    (x + O) mod 68) with point P; span books: [K, 68, points, 17, rings, 18] the run from that thread to the next
+    letter's (column 17 the tail).
+    """
+    npt = len(POINTS)
+    place = (np.arange(st.NP)[None, :] + np.arange(st.PLACES)[:, None]) % st.PLACES
+    sign, quarter = place % st.NP, place // st.NP
+    points = np.arange(npt)
+    nb = len(config.blocks)
+    if config.kind == "book":
+        cols = (
+            np.arange(nb)[None, None, None, :] * QUARTERS + quarter[:, None, :, None]
+        ) * npt + points[None, :, None, None]
+        return sub[:, sign[:, None, :, None], cols]
+    copies = QUARTERS * npt
+    rows = st.NP * copies
+    width = rows + 1
+    row = (sign * copies + quarter * npt)[:, None, :] + points[None, :, None]
+    target = np.concatenate([row, np.full((st.PLACES, npt, 1), rows)], axis=2)
+    cols = (
+        np.arange(nb)[None, None, None, :, None] * width + target[:, :, None, None, :]
+    )
+    return sub[:, row[:, :, :, None, None], cols]
+
+
+def writable(
+    config: Config, coverage: rd.Coverage, table: np.ndarray, types: np.ndarray
+) -> np.ndarray:
+    """
+    [K, X, 68, points, types] whether the word types (letters free) can be written at an offset and point: X = 1, or
+    the blocks of a rule `section`, or the pairs (A, Z) of `first_rest`.
+    """
+    k, n_off, npt = table.shape[:3]
+    nb = len(config.blocks)
+    flat = table.reshape(k * n_off * npt, *table.shape[3:])
+    if config.kind == "book":
+        if config.rule in ("one", "free"):
+            got = coverage.written(flat)[:, types][None]
+        elif config.rule == "word":
+            got = np.any(
+                [coverage.written(flat[:, :, [b]])[:, types] for b in range(nb)], axis=0
+            )[None]
+        elif config.rule == "section":
+            got = np.stack(
+                [coverage.written(flat[:, :, [b]])[:, types] for b in range(nb)]
+            )
+        else:
+            got = first_rest_written(coverage, flat, types)
+        x = got.shape[0]
+        return got.reshape(x, k, n_off, npt, len(types)).transpose(1, 0, 2, 3, 4)
+    spans = flat.reshape(flat.shape[0], st.NP, nb * (st.NP + 1))
+    rule = {"one": "free"}.get(config.rule, config.rule)
+    paths = sp.chain_paths(coverage, spans, nb, rule)[:, types] > 0
+    x = nb if rule == "section" else 1
+    return paths.reshape(x, k, n_off, npt, len(types)).transpose(1, 0, 2, 3, 4)
+
+
+def first_rest_written(
+    coverage: rd.Coverage, flat: np.ndarray, types: np.ndarray
+) -> np.ndarray:
+    """[A x Z, settings, types]: the first piece of the word from block A, every later one from block Z."""
+    settings, _, nb = flat.shape
+    has = np.zeros((settings, nb, coverage.size), dtype=bool)
+    s, x, b = np.nonzero(flat >= 0)
+    has[s, b, flat[s, x, b]] = True
+    out = np.zeros((nb, nb, settings, len(types)), dtype=bool)
+    for j, ty in enumerate(types.tolist()):
+        end, spans = coverage.types[ty]
+        reach = np.zeros((settings, nb, nb, end + 1), dtype=bool)
+        for a, b2, piece in sorted(spans):
+            if a == 0:
+                reach[:, :, :, b2] |= has[:, :, None, piece]
+            elif reach[:, :, :, a].any():
+                reach[:, :, :, b2] |= reach[:, :, :, a] & has[:, None, :, piece]
+        out[:, :, :, j] = reach[:, :, :, end].transpose(1, 2, 0)
+    return out.reshape(nb * nb, settings, len(types))
+
+
+@dataclass
+class Scan:
+    """Per rule the words written (best start per section), the best starts of every section and their ties."""
+
+    coverage: dict[Rule, float]
+    best: dict[Rule, list[tuple]]
+    tied: dict[Rule, list[int]]
+    at: dict[Rule, list[tuple]] = field(default_factory=dict)
+
+
+def scan_rules(
+    config: Config,
+    sections: list[tuple[np.ndarray, list[int], list[int]]],
+    rules: list[Rule],
+) -> Scan:
+    """
+    The rules over the sections; sections: per section W [K, X, 68, points, words] (writable per word in its order),
+    the words' lines and the K settings. The best start (setting, X, O, P) per section by words written.
+    """
+    total = sum(w.shape[-1] for w, _, _ in sections)
+    coverage, best, tied, where = {}, {}, {}, {}
+    for rule in rules:
+        written, starts, ties, index = 0, [], [], []
+        for w, lines, top in sections:
+            shift = (rule.step * rule.blocks(lines)) % st.PLACES
+            acc = np.zeros(w.shape[:-1])
+            for d in np.unique(shift).tolist():
+                acc += np.roll(w[..., shift == d].sum(-1), -d, axis=2)
+            peak = acc.max()
+            written += peak
+            at = np.unravel_index(int(np.argmax(acc)), acc.shape)
+            starts.append((top[at[0]], *(int(v) for v in at[1:])))
+            index.append(tuple(int(v) for v in at))
+            ties.append(int((acc == peak).sum()))
+        coverage[rule] = written / max(1, total)
+        best[rule] = starts
+        tied[rule] = ties
+        where[rule] = index
+    return Scan(coverage, best, tied, where)
+
+
+def rule_sections(
+    lab: Lab, config: Config, text: Text, only=None
+) -> list[tuple[np.ndarray, list[int], list[int]]]:
+    """Per section of the text: W of writable() for its words, their lines, the K settings (by the free ceiling)."""
+    book = lab.book(config)
+    coverage = rd.Coverage(lab.universe, lab.page(text))
+    if config.kind == "book":
+        free = coverage.per_setting(book)
+    else:
+        paths = sp.chain_paths(coverage, book, len(config.blocks), "free") > 0
+        by_word = paths[:, coverage.word_type]
+        free = np.stack(
+            [by_word[:, a:b].sum(1) for a, b in itertools.pairwise(coverage.bounds)],
+            axis=1,
+        )
+    out = []
+    for k in range(len(text.sections)):
+        top = top_settings(
+            free[:, k], K_BOOK if config.kind == "book" else K_SPAN, only
+        )
+        words = coverage.word_type[coverage.bounds[k] : coverage.bounds[k + 1]]
+        types, inverse = np.unique(words, return_inverse=True)
+        w = writable(config, coverage, offset_tables(config, book[top]), types)
+        out.append((w[..., inverse], text.lines[k], top))
+    return out
+
+
+def family_scan(
+    lab: Lab, family: list[Config], text: Text, rules: list[Rule]
+) -> dict[Config, Scan]:
+    return {
+        config: scan_rules(config, rule_sections(lab, config, text), rules)
+        for config in family
+    }
+
+
+def shuffled_sections(sections, rng: random.Random):
+    """The words of every section in another order (the null of the order: the rule depends on it)."""
+    out = []
+    for w, lines, top in sections:
+        order = list(range(w.shape[-1]))
+        rng.shuffle(order)
+        out.append((w[..., order], [lines[i] for i in order], top))
+    return out
+
+
+def ranked(scans: dict[Config, Scan]) -> list[tuple[float, Config, Rule]]:
+    return sorted(
+        (
+            (scan.coverage[rule], config, rule)
+            for config, scan in scans.items()
+            for rule in scan.coverage
+        ),
+        key=lambda x: -x[0],
+    )
+
+
+def rule_rows(
+    lab: Lab,
+    name: str,
+    text: Text,
+    family: str,
+    configs_of: list[Config],
+    truth: tuple[Config, Rule] | None = None,
+    draws: int = RULE_DRAWS,
+    shuffles: int = RULE_SHUFFLES,
+) -> None:
+    """
+    The rules of one family on a text: per configuration the rules by coverage; the family's best (configuration, rule)
+    against the dealt wheel (the best of the same family on every draw) and the shuffled words (the best of the same
+    family on every shuffle); truth (a plant): the rank of the true rule.
+    """
+    rules = all_rules()
+    sections = {config: rule_sections(lab, config, text) for config in configs_of}
+    scans = {
+        config: scan_rules(config, secs, rules) for config, secs in sections.items()
+    }
+    order = ranked(scans)
+    best_cov, best_config, best_rule = order[0]
+    for config, scan in scans.items():
+        listed = sorted(scan.coverage.items(), key=lambda x: -x[1])
+        emit(
+            {
+                "text": name,
+                "family": family,
+                "config": config.name,
+                "static": round(scan.coverage[Rule(None, 0)], 3),
+                "top": [[rule.name, round(c, 3)] for rule, c in listed[:6]],
+            }
+        )
+    row = {
+        "text": name,
+        "family": family,
+        "best": [best_config.name, best_rule.name, round(best_cov, 3)],
+        "static_of_best_config": round(scans[best_config].coverage[Rule(None, 0)], 3),
+        "section_ties_of_best": scans[best_config].tied[best_rule],
+    }
+    if truth is not None:
+        config, rule = truth
+        within = sorted(scans[config].coverage.items(), key=lambda x: -x[1])
+        cov = scans[config].coverage[rule]
+        row["truth"] = [config.name, rule.name, round(cov, 3)]
+        row["truth_rank_in_config"] = 1 + sum(c > cov for _, c in within)
+        row["truth_tied_in_config"] = sum(c == cov for _, c in within)
+        row["truth_rank_in_family"] = 1 + sum(c > cov for c, _, _ in order)
+        row["static_of_truth_config"] = round(scans[config].coverage[Rule(None, 0)], 3)
+    emit(row)
+    shuffled = []
+    for draw in range(shuffles):
+        rng = random.Random(SHUFFLE_SEED + draw)
+        mixed = {
+            config: scan_rules(config, shuffled_sections(secs, rng), rules)
+            for config, secs in sections.items()
+        }
+        shuffled.append(ranked(mixed)[0][0])
+    dealt = []
+    for draw in range(draws):
+        null_lab = Lab(angle_rings.dealt(angle_rings.load(), NULL_SEED + draw))
+        scans_null = {
+            config: scan_rules(config, rule_sections(null_lab, config, text), rules)
+            for config in configs_of
+        }
+        dealt.append(ranked(scans_null)[0][0])
+        print(
+            json.dumps({"family": family, "dealt draw": draw, "done": True}),
+            file=sys.stderr,
+            flush=True,
+        )
+    emit(
+        {
+            "text": name,
+            "family": family,
+            "best_coverage": round(best_cov, 3),
+            "dealt": summary_of(best_cov, dealt),
+            "shuffled": summary_of(best_cov, shuffled),
+        }
+    )
+
+
+def summary_of(x: float, values: list[float]) -> dict:
+    return {
+        "mean": round(float(np.mean(values)), 3),
+        "max": round(max(values), 3),
+        "p": round((1 + sum(v >= x for v in values)) / (1 + len(values)), 3),
+        "draws": len(values),
+    }
+
+
+@dataclass(frozen=True)
+class Placed:
+    """A letter read under a rule: the letter, the offset and point of its thread, the block, the piece, a tie."""
+
+    letter: int
+    offset: int
+    point: int
+    block: int
+    piece: int
+    tie: bool
+
+    @property
+    def place(self) -> int:
+        return (self.letter + self.offset) % st.PLACES
+
+
+@dataclass
+class RuleRead:
+    """A text read under a rule: per section the setting, the words (None a slip), the readings per word read."""
+
+    config: Config
+    rule: Rule
+    text: Text
+    settings: list[int]
+    words: list[list[list[Placed] | None]]
+    readings: list[int]
+
+
+def read_rule(lab: Lab, config: Config, rule: Rule, text: Text, only=None) -> RuleRead:
+    """
+    The text read by the configuration's VM2 reader under the rule (reading.offset_reader, spans.offset_span_reader):
+    every (setting, point) of a section as holes, the best section value kept (the first on a tie); the step a hole,
+    its moments WORD0's input; per letter its offset, point, block and piece out of the best path; the reader's
+    readings of every word read under its state (Coverage.readings, spans.chain_readings over the offset tables); a tie
+    where another block allowed writes the same piece.
+    """
+    book = lab.book(config)
+    coverage = rd.Coverage(lab.universe, lab.page(text))
+    nb, npt = len(config.blocks), len(POINTS)
+    sections = rule_sections(lab, config, text, only)
+    settings, words, counts = [], [], []
+    for k, (_, lines, top) in enumerate(sections):
+        sub = book[top]
+        table = offset_tables(config, sub)
+        if config.kind == "book":
+            program = rd.offset_reader(len(top), nb, npt, config.rule)
+        else:
+            program = sp.offset_span_reader(len(top), npt, nb, config.rule)
+        page = lab.page(text, k)
+        machine = core.Machine(program, lab.universe.world(sub))
+        best = None
+        for t, p in itertools.product(range(len(top)), range(npt)):
+            core_text = dataclasses.replace(
+                page.text,
+                holes=np.tile(
+                    np.array([[t, p, rule.step % st.PLACES]], dtype=np.int32),
+                    (len(page.text.holes), 1),
+                ),
+                w0_inputs=rule.go(lines)[:, None].astype(np.int32),
+            )
+            got = core.sections(machine, page.built.lattice, core_text, "best")
+            if best is None or got.section_value[0] > best[0].section_value[0]:
+                best = (got, t, p)
+        got, t, p = best
+        row = []
+        for w in range(len(got.letters)):
+            if got.letters[w] is None or got.way[w] == -2:
+                row.append(None)
+                continue
+            word = []
+            for x, step in zip(got.letters[w], got.path[w]):
+                state = program.decode_state(step[0])
+                here = table[t, state["O"], p, x]
+                if config.kind == "book":
+                    b = vm_block(config, state, step[4])
+                    piece = int(here[b])
+                    allowed = (
+                        [b]
+                        if config.rule in ("one", "section", "first_rest")
+                        else range(nb)
+                    )
+                    tie = sum(int(here[c]) == piece for c in allowed) > 1
+                else:
+                    m, b = step[4] % (st.NP + 1), step[4] // (st.NP + 1)
+                    b = {"one": 0, "free": b}.get(config.rule, state.get("B", 0))
+                    piece = int(here[b, m])
+                    allowed = range(nb) if config.rule in ("free", "word") else [b]
+                    tie = sum(int(here[c, m]) == piece for c in allowed) > 1
+                word.append(Placed(int(x), state["O"], p, b, piece, tie))
+            row.append(word)
+            ty = int(coverage.word_type[coverage.bounds[k] + w])
+            counts.append(
+                rule_readings(config, coverage, table[t, word[0].offset, p], ty, word)
+            )
+        settings.append(top[t] if any(x is not None for x in row) else -1)
+        words.append(row)
+    return RuleRead(config, rule, text, settings, words, counts)
+
+
+def rule_readings(
+    config: Config,
+    coverage: rd.Coverage,
+    table: np.ndarray,
+    ty: int,
+    word: list[Placed],
+) -> int:
+    """The reader's letter sequences of a word type at its offset and point (blocks as the rule lets them)."""
+    blocks = sorted({x.block for x in word})
+    if config.kind == "book":
+        if config.rule in ("free", "word"):
+            return coverage.readings(table, ty)
+        if config.rule == "first_rest":
+            return coverage.readings(table[:, blocks], ty)
+        return coverage.readings(table[:, blocks[:1]], ty)
+    nb = len(config.blocks)
+    spans = table.reshape(st.NP, nb * (st.NP + 1))
+    if config.rule in ("free", "word"):
+        return sp.chain_readings(coverage, spans, ty, 1, nb, config.rule)
+    b = blocks[0]
+    return sp.chain_readings(
+        coverage, spans[:, b * (st.NP + 1) : (b + 1) * (st.NP + 1)], ty, 1
+    )
+
+
+def rule_statistics(read: RuleRead) -> dict:
+    """Coverage, readings per word, ties, and the share of neighbouring words read on one offset (the rule's (a))."""
+    letters = [x for s in read.words for w in s if w is not None for x in w]
+    words = sum(len(s) for s in read.words)
+    done = sum(w is not None for s in read.words for w in s)
+    pairs = shared = 0
+    for section in read.words:
+        for a, b in itertools.pairwise(section):
+            if a is None or b is None:
+                continue
+            pairs += 1
+            shared += bool(
+                {(x.place, x.point) for x in a} & {(x.place, x.point) for x in b}
+            )
+    return {
+        "coverage": round(done / max(1, words), 3),
+        "readings_median": float(np.median(read.readings)) if read.readings else None,
+        "readings_one": (
+            round(sum(r == 1 for r in read.readings) / len(read.readings), 3)
+            if read.readings
+            else None
+        ),
+        "ties": (
+            round(sum(x.tie for x in letters) / len(letters), 3) if letters else None
+        ),
+        "a_shared": round(shared / pairs, 3) if pairs else None,
+    }
+
+
+def rules_read_rows(
+    name: str, config: Config, rule: Rule, positions_path: str | None
+) -> None:
+    """
+    The text read by the VM under the rule against the same configuration read freely (every choice per letter): the
+    coverage, the readings per word, the ties; the positions of the rule's reading as JSONL (one row per letter).
+    """
+    lab = Lab()
+    text = manuscript_text(name)
+    ruled = read_rule(lab, config, rule, text)
+    free = Config(config.family, config.blocks, config.rule, "letter", "letter")
+    loose = statistics(read_text(lab, free, text), lab.wheel)
+    emit(
+        {
+            "text": name,
+            "config": config.name,
+            "rule": rule.name,
+            "under_rule": rule_statistics(ruled),
+            "free": {
+                "coverage": loose["d_coverage"],
+                "readings_median": loose["d_readings_median"],
+                "readings_one": loose["d_readings_one"],
+                "ties": loose["d_ties"],
+                "a_shared": loose["a_shared"],
+            },
+        }
+    )
+    emit(
+        {
+            "text": name,
+            "config": config.name,
+            "rule": rule.name,
+            "classes": word_classes(ruled),
+        }
+    )
+    if positions_path:
+        with open(positions_path, "a") as out:
+            out.writelines(json.dumps(row) + "\n" for row in placed_rows(lab, ruled))
+
+
+WORD_CLASSES = {
+    "qo-": lambda w, first, last: w.startswith("qo"),
+    "ch-/sh-": lambda w, first, last: w.startswith(("ch", "sh")),
+    "bench": lambda w, first, last: any(b in w for b in ("ckh", "cth", "cph", "cfh")),
+    "line start": lambda w, first, last: first,
+    "line end": lambda w, first, last: last,
+    "short (<= 3 glyphs)": lambda w, first, last: len(sv.glyphs_of(w)) <= 3,
+    "long (>= 7 glyphs)": lambda w, first, last: len(sv.glyphs_of(w)) >= 7,
+}
+
+
+def word_classes(read: RuleRead) -> dict:
+    """Which words the rule writes: per class (WORD_CLASSES) the words and the share written; the words both ways."""
+    rows = []
+    for k, words in enumerate(read.words):
+        lines = read.text.lines[k]
+        for w, (word, written) in enumerate(zip(words, read.text.written[k])):
+            first = w == 0 or lines[w] != lines[w - 1]
+            last = w == len(words) - 1 or lines[w] != lines[w + 1]
+            rows.append((written, word is not None, first, last))
+    out = {
+        "all": {
+            "words": len(rows),
+            "written": round(sum(r[1] for r in rows) / max(1, len(rows)), 3),
+        }
+    }
+    for name, test in WORD_CLASSES.items():
+        mine = [r for r in rows if test(r[0], r[2], r[3])]
+        if mine:
+            out[name] = {
+                "words": len(mine),
+                "written": round(sum(r[1] for r in mine) / len(mine), 3),
+            }
+    written = collections.Counter(r[0] for r in rows if r[1])
+    missed = collections.Counter(r[0] for r in rows if not r[1])
+    out["written_words"] = [w for w, _ in written.most_common(40)]
+    out["missed_words"] = [w for w, _ in missed.most_common(40)]
+    return out
+
+
+def placed_rows(lab: Lab, read: RuleRead) -> list[dict]:
+    """The positions of a reading under a rule as data, one row per letter (the brief: the sequence of positions)."""
+    out = []
+    for k, (setting, words) in enumerate(zip(read.settings, read.words)):
+        for w, (word, written) in enumerate(zip(words, read.text.written[k])):
+            base = {
+                "text": read.text.name,
+                "config": read.config.name,
+                "rule": read.rule.name,
+                "section": k,
+                "word": w,
+                "written": written,
+            }
+            if word is None:
+                out.append(base | {"read": False})
+                continue
+            for i, x in enumerate(word):
+                step, output = read.config.blocks[x.block]
+                out.append(
+                    base
+                    | {
+                        "read": True,
+                        "letter_index": i,
+                        "setting": setting,
+                        "setting_text": lab.wheel.settings[setting].describe(),
+                        "letter": lab.wheel.row[x.letter],
+                        "offset": x.offset,
+                        "row_sign": lab.wheel.row[x.place % st.NP],
+                        "place": x.place,
+                        "quarter": x.place // st.NP + 1,
+                        "point": POINTS[x.point],
+                        "ring": ring_name(step),
+                        "output": output,
+                        "piece": "".join(lab.universe.pieces[x.piece]),
+                        "tie": x.tie,
+                    }
+                )
+    return out
+
+
+GREEDY_DRAWS = 50
+
+
+def covered(w: np.ndarray, lines: list[int], rule: Rule, at: tuple) -> np.ndarray:
+    """Per word of a section whether the rule writes it from the start `at` (indices of W: setting, X, O, point)."""
+    shift = (rule.step * rule.blocks(lines)) % st.PLACES
+    t, x, offset, point = at
+    return w[t, x, (offset + shift) % st.PLACES, point, np.arange(w.shape[-1])]
+
+
+@dataclass
+class Greedy:
+    """The family's best (configuration, rule), then the best one over the words it leaves, and what each writes."""
+
+    first: tuple[float, Config, Rule]
+    static: float
+    second: tuple[float, Config, Rule]
+    masks: list[np.ndarray]
+    seconds: list[np.ndarray]
+
+    @property
+    def total(self) -> float:
+        return self.first[0] + self.second[0]
+
+
+def greedy(sections_of: dict[Config, list], rules: list[Rule]) -> Greedy:
+    """
+    The first rule: the family's best by coverage; the second: the family's best over the words the first leaves (its
+    coverage counted over all words, so first + second is the share the two write).
+    """
+    scans = {
+        config: scan_rules(config, secs, rules) for config, secs in sections_of.items()
+    }
+    cov1, config1, rule1 = ranked(scans)[0]
+    masks = [
+        covered(w, lines, rule1, at)
+        for (w, lines, _), at in zip(sections_of[config1], scans[config1].at[rule1])
+    ]
+    best2, seconds = None, None
+    for config, secs in sections_of.items():
+        left = [(w & ~mask, lines, top) for (w, lines, top), mask in zip(secs, masks)]
+        scan = scan_rules(config, left, rules)
+        for rule, cov in scan.coverage.items():
+            if best2 is None or cov > best2[0]:
+                best2 = (cov, config, rule)
+                seconds = [
+                    covered(w, lines, rule, at)
+                    for (w, lines, _), at in zip(left, scan.at[rule])
+                ]
+    return Greedy(
+        (cov1, config1, rule1),
+        scans[config1].coverage[Rule(None, 0)],
+        best2,
+        masks,
+        seconds,
+    )
+
+
+def shuffled_family(
+    sections_of: dict[Config, list], rng: random.Random
+) -> dict[Config, list]:
+    """The words of every section in one other order, the same for every configuration."""
+    first = next(iter(sections_of.values()))
+    orders = []
+    for w, _, _ in first:
+        order = list(range(w.shape[-1]))
+        rng.shuffle(order)
+        orders.append(order)
+    return {
+        config: [
+            (w[..., o], [lines[i] for i in o], top)
+            for (w, lines, top), o in zip(secs, orders)
+        ]
+        for config, secs in sections_of.items()
+    }
+
+
+def rules_greedy(
+    name: str, family: str, draws: int = GREEDY_DRAWS, shuffles: int = GREEDY_DRAWS
+) -> None:
+    """
+    The family's first and second rule on the text (greedy), against the dealt wheel and the shuffled words (draws
+    each, the same greedy on every draw); which words each writes, by class, and what stands beside the switch.
+    """
+    lab = Lab()
+    text = manuscript_text(name)
+    rules = all_rules()
+    configs = RULE_CONFIGS[family]
+    sections_of = {config: rule_sections(lab, config, text) for config in configs}
+    found = greedy(sections_of, rules)
+    emit(
+        {
+            "text": name,
+            "family": family,
+            "first": [
+                found.first[1].name,
+                found.first[2].name,
+                round(found.first[0], 3),
+            ],
+            "static_of_first_config": round(found.static, 3),
+            "second": [
+                found.second[1].name,
+                found.second[2].name,
+                round(found.second[0], 3),
+            ],
+            "total": round(found.total, 3),
+        }
+    )
+    emit({"text": name, "family": family, "switch": switch_rows(text, found)})
+    mixed = [
+        greedy(shuffled_family(sections_of, random.Random(SHUFFLE_SEED + d)), rules)
+        for d in range(shuffles)
+    ]
+    dealt = []
+    for draw in range(draws):
+        null_lab = Lab(angle_rings.dealt(angle_rings.load(), NULL_SEED + draw))
+        dealt.append(
+            greedy(
+                {config: rule_sections(null_lab, config, text) for config in configs},
+                rules,
+            )
+        )
+        print(
+            json.dumps({"family": family, "greedy dealt draw": draw, "done": True}),
+            file=sys.stderr,
+            flush=True,
+        )
+    for label, nulls in (("dealt wheel", dealt), ("shuffled words", mixed)):
+        emit(
+            {
+                "text": name,
+                "family": family,
+                "null": label,
+                "first": summary_of(found.first[0], [g.first[0] for g in nulls]),
+                "first_over_static": summary_of(
+                    found.first[0] - found.static,
+                    [g.first[0] - g.static for g in nulls],
+                ),
+                "second": summary_of(found.second[0], [g.second[0] for g in nulls]),
+                "total": summary_of(found.total, [g.total for g in nulls]),
+            }
+        )
+
+
+def switch_rows(text: Text, found: Greedy) -> dict:
+    """
+    Per word which rule writes it (first, second, none) and what stands beside it: its class (WORD_CLASSES), the last
+    glyph of the word before it (the seam), the sign of the f66r column at its line (f66r by line); counts only.
+    """
+    columns = f66r_column_by_line() if text.name == "f66r:line" else {}
+    table: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
+    for k, (mask, second) in enumerate(zip(found.masks, found.seconds)):
+        lines = text.lines[k]
+        strings = text.written[k]
+        for w, written in enumerate(strings):
+            which = "first" if mask[w] else "second" if second[w] else "none"
+            first = w == 0 or lines[w] != lines[w - 1]
+            last = w == len(strings) - 1 or lines[w] != lines[w + 1]
+            table["all"][which] += 1
+            for name, test in WORD_CLASSES.items():
+                if test(written, first, last):
+                    table[name][which] += 1
+            if w:
+                glyphs = sv.glyphs_of(strings[w - 1])
+                table[f"after -{glyphs[-1] if glyphs else ''}"][which] += 1
+            if columns:
+                table[f"column {columns.get(k, '-')}"][which] += 1
+    return {
+        key: dict(counter)
+        for key, counter in sorted(table.items(), key=lambda kv: -sum(kv[1].values()))
+    }
+
+
+def f66r_column_by_line() -> dict[int, str]:
+    """The signs of the f66r column by the line of text nearest them (lines of f66r counted from 0)."""
+    out: dict[int, str] = {}
+    for sign in sources.f66r.column():
+        out[sign.line - 1] = (out.get(sign.line - 1, "") + " " + sign.table).strip()
+    return out
+
+
+def rules_control(only_family: str | None = None) -> None:
+    """The plants held (k = 4, a quarter step: TRUE_RULE) and random through RULE_CONTROL, scanned with their family."""
+    lab = Lab()
+    lengths = sv.page_lengths("f58r")
+    plain = sv.latin()
+    truth_rule = Rule(*TRUE_RULE)
+    for config in RULE_CONTROL:
+        if only_family not in (None, config.family):
+            continue
+        family = RULE_CONFIGS[config.family]
+        free = Config(config.family, config.blocks, config.rule, "letter", "letter")
+        for policy in ("held", "random"):
+            plant = write_plant(lab, free, lengths, plain, policy, PLANT_SEED)
+            emit(
+                {
+                    "rules control": config.name,
+                    "policy": policy,
+                    "left_out": plant.left_out,
+                }
+            )
+            rule_rows(
+                lab,
+                plant.text.name,
+                plant.text,
+                config.family,
+                family,
+                (config, truth_rule),
+            )
+
+
+def rules_measure(
+    name: str, family: str, draws: int = RULE_DRAWS, shuffles: int = RULE_SHUFFLES
+) -> None:
+    text = manuscript_text(name)
+    rule_rows(Lab(), name, text, family, RULE_CONFIGS[family], None, draws, shuffles)
+
+
+def demo_rows(config: Config, only: tuple[int, ...] | None = None) -> None:
     """f66r line 4 and the first DEMO_PARAGRAPHS paragraphs of f58r, word by word, as the scribe would be told."""
     lab = Lab()
     for name in ("f66r:line", "f58r:paragraph"):
         text = manuscript_text(name)
-        got = read_text(lab, config, text, readings=False)
-        for k, (setting, words) in enumerate(zip(got.settings, got.words)):
-            strings = text.written[k]
-            if name == "f66r:line" and tuple(strings[: len(EXAMPLE)]) != EXAMPLE:
-                continue
-            if name == "f58r:paragraph" and k >= DEMO_PARAGRAPHS:
-                continue
-            print(
-                f"== {name} section {k}: {lab.wheel.settings[setting].describe() if setting >= 0 else 'nothing read'}"
+        got = read_text(lab, config, text, readings=False, only=only)
+        print_demo(
+            lab,
+            name,
+            text,
+            got.settings,
+            got.words,
+            lambda word: describe_word(lab, config, word),
+        )
+
+
+def print_demo(
+    lab: Lab, name: str, text: Text, settings: list[int], words, describe
+) -> None:
+    for k, (setting, row) in enumerate(zip(settings, words)):
+        strings = text.written[k]
+        if name == "f66r:line" and tuple(strings[: len(EXAMPLE)]) != EXAMPLE:
+            continue
+        if name == "f58r:paragraph" and k >= DEMO_PARAGRAPHS:
+            continue
+        print(
+            f"== {name} section {k}: {lab.wheel.settings[setting].describe() if setting >= 0 else 'nothing read'}"
+        )
+        for written, word in zip(strings, row):
+            print(f"{written:>12}  {describe(word)}")
+
+
+I290_CONFIGS = tuple(
+    Config(family, blocks, rule, quarter, point)
+    for family, blocks, rule in (
+        ("R1", (I290_BLOCK,), "one"),
+        ("R2", I290_PAIR, "first_rest"),
+    )
+    for quarter, point in OPTIONS
+) + (Config("NEG", (("thread4", "sign"),), "one", "letter", "letter"),)
+I290_KEYS = (
+    "a_shared",
+    "b_letter_entropy",
+    "b_letter_mode",
+    "b_word_entropy",
+    "b_word_mode",
+)
+
+
+def i290_rows() -> None:
+    """
+    The families that write f66r line 4 in the position of I290 (the I290 block, the I290 pair by first_rest) and the
+    negative control sign, read under the settings of I290 (I290_SETTINGS): (a) to (d), (a) and (b) against the dealt
+    wheel (DRAWS, the same settings) and the shuffled words (SHUFFLES).
+    """
+    lab = Lab()
+    nulls = [
+        Lab(angle_rings.dealt(angle_rings.load(), NULL_SEED + draw))
+        for draw in range(DRAWS)
+    ]
+    for name in TEXTS:
+        text = manuscript_text(name)
+        for config in I290_CONFIGS:
+            observed = statistics(
+                read_text(lab, config, text, only=I290_SETTINGS), lab.wheel
             )
-            for written, word in zip(strings, words):
-                print(f"{written:>12}  {describe_word(lab, config, word)}")
+            dealt = [
+                statistics(
+                    read_text(null, config, text, readings=False, only=I290_SETTINGS),
+                    null.wheel,
+                )
+                for null in nulls
+            ]
+            shuffled = [
+                statistics(
+                    read_text(
+                        lab,
+                        config,
+                        shuffled_text(text, random.Random(SHUFFLE_SEED + d)),
+                        readings=False,
+                        only=I290_SETTINGS,
+                    ),
+                    lab.wheel,
+                )
+                for d in range(SHUFFLES)
+            ]
+            emit(
+                {
+                    "text": name,
+                    "config": config.name,
+                    "settings": "I290",
+                    "observed": observed,
+                    "dealt": against(
+                        observed, dealt, I290_KEYS + ("d_coverage", "d_ties")
+                    ),
+                    "shuffled": against(observed, shuffled, I290_KEYS),
+                }
+            )
+
+
+def rule_named(name: str) -> Rule:
+    if name == "static":
+        return Rule(None, 0)
+    k, step = name.split(",")
+    return Rule(k if k == "line" else int(k), int(step))
+
+
+def rules_demo_rows(config: Config, rule: Rule) -> None:
+    """f66r line 4 and the first paragraphs of f58r read under the rule, word by word."""
+    lab = Lab()
+    for name in ("f66r:line", "f58r:paragraph"):
+        text = manuscript_text(name)
+        got = read_rule(lab, config, rule, text)
+        print(
+            json.dumps(
+                {
+                    "text": name,
+                    "config": config.name,
+                    "rule": rule.name,
+                    **rule_statistics(got),
+                }
+            )
+        )
+        print_demo(
+            lab,
+            name,
+            text,
+            got.settings,
+            got.words,
+            lambda word: describe_placed(lab, config, word),
+        )
+
+
+def describe_placed(lab: Lab, config: Config, word: list[Placed] | None) -> str:
+    if word is None:
+        return "not written under this rule (a slip)"
+    parts = []
+    for x in word:
+        step, output = config.blocks[x.block]
+        piece = "".join(lab.universe.pieces[x.piece])
+        tie = " (tie)" if x.tie else ""
+        sign = lab.wheel.row[x.place % st.NP]
+        parts.append(
+            f"[letter {lab.wheel.row[x.letter]} +{x.offset} -> {sign} place {x.place} q{x.place // st.NP + 1} "
+            f"{POINTS[x.point]} -> {ring_name(step)} {output}: {piece}{tie}]"
+        )
+    return " ".join(parts)
 
 
 def describe_word(lab: Lab, config: Config, word: list[Letter] | None) -> str:
@@ -1258,7 +2341,7 @@ def describe_word(lab: Lab, config: Config, word: list[Letter] | None) -> str:
 
 
 def emit(row: dict) -> None:
-    print(json.dumps(row), flush=True)
+    print(json.dumps(row, default=lambda x: x.item()), flush=True)
 
 
 if __name__ == "__main__":

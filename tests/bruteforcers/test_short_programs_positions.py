@@ -164,3 +164,37 @@ def test_shared_position_and_steps_on_a_small_reading():
     assert stats["b_letter_entropy"] == 0.0
     assert stats["b_word_mode"] == 0.333
     assert stats["d_coverage"] == 0.8
+
+
+def test_a_rule_moves_the_offset_every_k_words_or_line():
+    rule = ps.Rule(3, 17)
+    assert rule.blocks([0] * 7).tolist() == [0, 0, 0, 1, 1, 1, 2]
+    assert rule.go([0] * 7).tolist() == [0, 0, 0, 1, 0, 0, 1]
+    assert ps.Rule("line", 1).go([0, 0, 1, 1, 2]).tolist() == [0, 0, 1, 0, 1]
+    assert ps.Rule(None, 0).go([0, 1, 2]).tolist() == [0, 0, 0]
+    assert ps.rule_named("4,-17") == ps.Rule(4, -17)
+    assert len(ps.all_rules()) == 46
+
+
+@pytest.mark.parametrize(
+    "config",
+    [
+        ps.Config("R1", (ps.I290_BLOCK,), "one", "rule", "rule"),
+        ps.Config("R2", ps.I290_PAIR, "first_rest", "rule", "rule"),
+        ps.Config("R2", ps.BOOK_BLOCKS[:4], "word", "rule", "rule"),
+        ps.Config("R3", ps.SPAN_BLOCKS, "word", "rule", "rule"),
+    ],
+)
+def test_the_vm_reads_under_a_rule_as_many_words_as_the_scan_counts(lab, config):
+    free = ps.Config(config.family, config.blocks, config.rule, "letter", "letter")
+    lengths = [sv.page_lengths("f58r")[0][:14]]
+    plant = ps.write_plant(lab, free, lengths, sv.latin(3000), "held", 3)
+    sections = ps.rule_sections(lab, config, plant.text)
+    for rule in (ps.Rule(None, 0), ps.Rule(4, 17), ps.Rule(2, -1)):
+        scan = ps.scan_rules(config, sections, [rule])
+        got = ps.read_rule(lab, config, rule, plant.text)
+        read = sum(w is not None for w in got.words[0])
+        assert read == round(scan.coverage[rule] * 14)
+        for word in got.words[0]:
+            for x in word or []:
+                assert x.offset % st.PLACES == x.offset
