@@ -10,9 +10,11 @@ from vm2 import check
 from vm2 import views
 from vm2 import program0 as p0
 from box.wheel import geometry_vm
+from bruteforcers.short_programs import ei_step
 from bruteforcers.short_programs import plant as pl
 from bruteforcers.short_programs import spans as sp
 from bruteforcers.short_programs import steps as st
+from bruteforcers.short_programs import wheel_rules
 from bruteforcers.short_programs import sieves as sv
 from bruteforcers.short_programs import reading as rd
 
@@ -336,3 +338,22 @@ def test_the_shape_sieve_on_words_of_its_own_reference():
     assert sv.near(("a", "b", "c"), ("a", "c")) and not sv.near(("a", "b"), ("c", "d"))
     kllmt, lost = sv.kllmt_plant(reference, [[3, 2]], list(range(10)), 1)
     assert [len(w) for w in kllmt] == [3, 2] and lost == 0.0
+
+
+def test_code_that_reads_choices_as_quarters_refuses_the_points(wheels):
+    _, middle, three = wheels
+    composer = st.Composer(three)
+    universe = rd.Universe.of(three)
+    program = st.Program("q1", ("thread3",), "item")
+    with pytest.raises(ValueError, match="points"):
+        wheel_rules.bind(composer, universe, program)
+    with pytest.raises(ValueError, match="points"):
+        wheel_rules.piece_places(composer, program)
+    with pytest.raises(ValueError, match="points"):
+        wheel_rules.finish_disc(composer, "q1", 3)
+    base = composer.codebook(program)
+    with pytest.raises(ValueError, match="points"):
+        ei_step.other_book(three, composer, program, base, "opposite")
+    with pytest.raises(ValueError, match="points"):
+        ei_step.book_of(three, composer, program, ei_step.ei_steps()[0])
+    middle.require_one_point("wheel_rules")

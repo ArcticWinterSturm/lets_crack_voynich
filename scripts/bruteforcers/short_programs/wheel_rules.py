@@ -265,9 +265,10 @@ class Bound:
 
 def bind(composer: st.Composer, universe: rd.Universe, program: st.Program, gap: str = "letter") -> Bound:
     """The program's book cut into families, and the cell tables of the rules (module)."""
+    wheel = composer.wheel
+    wheel.require_one_point("wheel_rules")
     full = composer.codebook(program, gap)
     quarters = program.choices
-    wheel = composer.wheel
     numbered = {(text,): k + 1 for k, text in enumerate(numbered_texts())}
     opcode = np.array([numbered.get(p, 0) for p in universe.pieces] + [0], dtype=np.int64)
     books, opcell = [], []
@@ -301,6 +302,7 @@ def piece_places(composer: st.Composer, program: st.Program) -> list[np.ndarray]
     each turn (the rule aim `place`), -1 where the program writes nothing.
     """
     wheel = composer.wheel
+    wheel.require_one_point("wheel_rules")
     pos = composer.position(program.input if program.input in st.COST else "any", program.steps)
     seen = (pos.cell - wheel.shift[pos.setting, st.ROW_RING, pos.ring]) % angle_rings.CELLS
     target = np.argmin(st.circular(wheel.row_cells[None, :] - seen[:, None]), axis=1)
@@ -402,6 +404,7 @@ def aim_moves(bound: Bound, family: int, aim: str, table: tuple[int, ...] = ()) 
 def finish_disc(composer: st.Composer, inp: str, ring: int) -> np.ndarray:
     """[settings, 17, quarters] the text of the item the letter's thread meets on `ring` (GAP_KEY a gap)."""
     wheel = composer.wheel
+    wheel.require_one_point("wheel_rules")
     pos = composer.position(inp, (f"thread{ring}",))
     texts = wheel.rings[ring].texts
     out = np.array([texts[i] if alive and i >= 0 else GAP_KEY for i, alive in zip(pos.item.tolist(), pos.alive.tolist())])

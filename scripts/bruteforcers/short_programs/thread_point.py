@@ -72,6 +72,12 @@ def main() -> None:
         "measure", help="the three sieves with and without the points, the dealt null"
     )
     measure.add_argument("--draws", type=int, default=DRAWS)
+    null = commands.add_parser("null", help="the dealt wheel alone, both point modes")
+    null.add_argument("--draws", type=int, default=DRAWS)
+    commands.add_parser(
+        "structure",
+        help="per paragraph the points the words are written with; f66r line 4 word by word",
+    )
     args = parser.parse_args()
     print(
         __doc__.split("Prediction (written before the run).")[1]
@@ -81,6 +87,13 @@ def main() -> None:
     )
     if args.command == "known":
         known()
+        return
+    if args.command == "null":
+        for mode, points in POINT_MODES.items():
+            null_rows(mode, points, args.draws)
+        return
+    if args.command == "structure":
+        structure()
         return
     measure_all(args.draws)
 
@@ -352,6 +365,213 @@ def null_rows(mode: str, points: tuple[str, ...] | None, draws: int) -> None:
                 "max": round(max(values), 3),
             }
         )
+
+
+STRUCTURE_SPANS = (("any", "arc_item", (3,)), ("any", "arc_item", SPAN_RINGS))
+EXAMPLE = ("qokeeody", "qokeody", "qokeody", "qokar")
+EXAMPLE_PAGE = "f66r"
+EXAMPLE_PATHS = 3
+
+
+def structure() -> None:
+    """
+    With the three points: per paragraph the best setting and how many of its words one point alone writes (start,
+    middle, end), how many only a mix of points within the word, and the best single point for the whole paragraph;
+    then f66r line 4 word by word (setting, places, points, pieces of the first paths).
+    """
+    lab = Lab(st.POINTS)
+    for name in PAGES:
+        page = lab.page(name)
+        for spec in CODEBOOKS:
+            program = program_named(spec)
+            book = lab.composer.codebook(program, "none")
+            per = book.shape[2] // lab.wheel.choices(program)
+            point_of = (np.arange(book.shape[2]) // per) % lab.wheel.n_points
+            books = [
+                np.where(point_of[None, None, :] == k, book, -1)
+                for k in range(lab.wheel.n_points)
+            ]
+            paths = page.coverage.paths(book)
+            alone = [page.coverage.paths(b) for b in books]
+            for row in paragraph_points(lab, page, paths, alone):
+                emit({"page": name, "program": spec, **row})
+            example(
+                lab,
+                page,
+                spec,
+                lambda s, ty: codebook_paths(
+                    page.coverage, book[s], ty, lab.wheel.choices(program), per
+                ),
+                paths,
+            )
+        for inp, tail, rings in STRUCTURE_SPANS:
+            programs = tuple(st.Program(inp, (f"thread{k}",), tail) for k in rings)
+            book = lab.composer.ring_span_book(programs, "none")
+            copies = lab.wheel.choices(programs[0])
+            rows = book.shape[1]
+            point_of_row = (np.arange(rows) % copies) % lab.wheel.n_points
+            point_of_col = np.where(
+                np.arange(book.shape[2]) % (rows + 1) == rows,
+                -1,
+                point_of_row[
+                    np.minimum(np.arange(book.shape[2]) % (rows + 1), rows - 1)
+                ],
+            )
+            books = []
+            for k in range(lab.wheel.n_points):
+                keep = (point_of_row[:, None] == k) & (
+                    (point_of_col[None, :] == k) | (point_of_col[None, :] == -1)
+                )
+                books.append(np.where(keep[None], book, -1))
+            spec = f"{inp}+thread{'|'.join(map(str, rings))}+{tail}"
+            paths = sp.chain_paths(page.coverage, book, len(rings))
+            alone = [sp.chain_paths(page.coverage, b, len(rings)) for b in books]
+            for row in paragraph_points(lab, page, paths, alone):
+                emit({"page": name, "program": spec, **row})
+            example(
+                lab,
+                page,
+                spec,
+                lambda s, ty: chain_paths_of(page.coverage, book[s], ty, copies),
+                paths,
+            )
+
+
+def paragraph_points(
+    lab: Lab, page: Page, paths: np.ndarray, alone: list[np.ndarray]
+) -> list[dict]:
+    coverage = page.coverage
+    written = paths[:, coverage.word_type] > 0
+    out = []
+    for k, (a, b) in enumerate(zip(coverage.bounds, coverage.bounds[1:])):
+        best = int(written[:, a:b].sum(1).argmax())
+        types = coverage.word_type[a:b]
+        here = paths[best, types] > 0
+        by_point = [(x[best, types] > 0) for x in alone]
+        single = np.any(by_point, axis=0)
+        whole = [
+            int(x[:, coverage.word_type[a:b]].__gt__(0).sum(1).max()) for x in alone
+        ]
+        out.append(
+            {
+                "paragraph": k,
+                "words": int(b - a),
+                "setting": lab.wheel.settings[best].describe(),
+                "written": int(here.sum()),
+                "by_one_point": {
+                    point: int(x.sum()) for point, x in zip(st.POINTS, by_point)
+                },
+                "only_a_mix": int((here & ~single).sum()),
+                "one_point_for_the_paragraph": {
+                    point: n for point, n in zip(st.POINTS, whole)
+                },
+            }
+        )
+    return out
+
+
+def example(lab: Lab, page: Page, spec: str, paths_of, paths: np.ndarray) -> None:
+    """f66r line 4 under its paragraph's best setting: per word the first paths (place, point, piece, ring)."""
+    if page.name != EXAMPLE_PAGE:
+        return
+    coverage = page.coverage
+    at = next(
+        i
+        for i in range(len(page.written))
+        if tuple(page.written[i : i + len(EXAMPLE)]) == EXAMPLE
+    )
+    k = next(
+        k
+        for k, (a, b) in enumerate(zip(coverage.bounds, coverage.bounds[1:]))
+        if a <= at < b
+    )
+    a, b = coverage.bounds[k], coverage.bounds[k + 1]
+    best = int((paths[:, coverage.word_type[a:b]] > 0).sum(1).argmax())
+    for w in range(at, at + len(EXAMPLE)):
+        found = paths_of(best, int(coverage.word_type[w]))
+        emit(
+            {
+                "example": f"{EXAMPLE_PAGE} line 4",
+                "program": spec,
+                "word": page.written[w],
+                "setting": lab.wheel.settings[best].describe(),
+                "paths": float(paths[best, coverage.word_type[w]]),
+                "first": [" ".join(step) for step in found],
+            }
+        )
+
+
+def codebook_paths(
+    coverage: rd.Coverage, table: np.ndarray, ty: int, choices: int, per: int
+) -> list[tuple[str, ...]]:
+    """The first EXAMPLE_PATHS paths of a word type through a code book table [17, columns]: place, point, piece."""
+    end, spans = coverage.types[ty]
+    quarters = choices // len(st.POINTS)
+    found: list[tuple[str, ...]] = []
+
+    def walk(node: int, steps: tuple[str, ...]) -> None:
+        if len(found) >= EXAMPLE_PATHS:
+            return
+        if node == end:
+            found.append(steps)
+            return
+        for a, b, piece in sorted(spans):
+            if a != node:
+                continue
+            for letter, column in zip(*np.nonzero(table == piece)):
+                choice = column // per
+                quarter, point = divmod(int(choice), len(st.POINTS))
+                place = (
+                    int(letter) + st.QUARTER * quarter if quarters > 1 else int(letter)
+                )
+                walk(
+                    b,
+                    steps
+                    + (
+                        f"{place}:{st.POINTS[point]}:{''.join(coverage_piece(coverage, piece))}",
+                    ),
+                )
+
+    walk(0, ())
+    return found
+
+
+def chain_paths_of(
+    coverage: rd.Coverage, table: np.ndarray, ty: int, copies: int
+) -> list[tuple[str, ...]]:
+    """The first EXAMPLE_PATHS paths of a word type through a span table [R, rings x (R + 1)]: place, point, ring, piece."""
+    rows = table.shape[0]
+    end, spans = coverage.types[ty]
+    found: list[tuple[str, ...]] = []
+
+    def label(row: int, column: int, piece: int) -> str:
+        letter, copy = divmod(row, copies)
+        quarter, point = divmod(copy, len(st.POINTS))
+        ring = SPAN_RINGS[column // (rows + 1)] if table.shape[1] > rows + 1 else "-"
+        return f"{letter + st.QUARTER * quarter}:{st.POINTS[point]}:r{ring}:{''.join(coverage_piece(coverage, piece))}"
+
+    def walk(node: int, row: int | None, steps: tuple[str, ...]) -> None:
+        if len(found) >= EXAMPLE_PATHS:
+            return
+        for a, b, piece in sorted(spans):
+            if a != node:
+                continue
+            for r, c in zip(*np.nonzero(table == piece)):
+                if row is not None and r != row:
+                    continue
+                target = c % (rows + 1)
+                if target == rows:
+                    if b == end:
+                        found.append(steps + (label(int(r), int(c), piece),))
+                    continue
+                walk(b, int(target), steps + (label(int(r), int(c), piece),))
+
+    walk(0, None, ())
+    return found
+
+
+def coverage_piece(coverage: rd.Coverage, piece: int) -> tuple[str, ...]:
+    return coverage.pieces[piece]
 
 
 def program_named(spec: str) -> st.Program:

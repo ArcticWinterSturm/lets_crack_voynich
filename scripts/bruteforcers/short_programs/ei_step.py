@@ -480,6 +480,7 @@ def other_book(
     wheel: st.Wheel, composer: st.Composer, program: st.Program, base: np.ndarray, variation: str
 ) -> np.ndarray:
     """The varied cells of a book, [settings, 17, choices] beside `base` (-1 where the copy writes nothing)."""
+    wheel.require_one_point("ei_step")
     if variation == "opposite":
         if program.output not in st.OUTPUTS:
             raise ValueError(f"opposite of a fixed cut ({program.output}) is not built")
@@ -502,6 +503,7 @@ def book_of(
     wheel: st.Wheel, composer: st.Composer, program: st.Program, step: EiStep, gap: str = "letter"
 ) -> np.ndarray:
     """[settings, 17, quarters x 2 x choices]: per quarter the copy's columns, then the varied ones."""
+    wheel.require_one_point("ei_step")
     base = composer.codebook(program, gap)
     other = other_book(wheel, composer, program, base, step.variation)
     quarters = st.QUARTERS if program.walk is not None else 1

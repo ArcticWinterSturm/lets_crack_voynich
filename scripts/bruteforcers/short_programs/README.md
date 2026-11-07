@@ -31,6 +31,9 @@ RemoteFox 2. 11. 2026: „zkusit prostě programy délky 1-3 co nejsou úplně r
 | `tolerance.py` | druhý stupeň: klíč a nastavení z přesného čtení, pak `reading.SCRIBE_TOLERANCE` jen u slov, která přesné čtení nepřečetlo, a jen slovo nejvýš 1 úpravu od napsaného (`MAX_EDITS`; volné `loose` vedle); zachráněná slova s úpravami `x>y`, `-x`, `+y`; každý floor ho ukáže s `--tolerant` |
 | `spans.py` | kus mezi dvěma nitěmi (6. 11., bez výplně): kniha `steps.Composer.span_book` [nastavení, 17, 18] (sloupec = další písmeno, poslední = ocas; `span_*` jen po směru hodin, `arc_*` kratší cestou; ocas `next` / `one` / `item`), zápis plantu touž knihou, los se ztrátou ≤ 0,2, rodina q1–q4; přísné čtení `SpanWalk` (registr slibu N, FAIL, `reading.read_walking` bere sloupec ze stavu po písmeni) |
 | `spans_check.py` | kontrola kusu mezi nitěmi: pravý a falešné programy rodiny na plantu přes `score_program`, dV a dW proti `atoms` (I281), žvatlání plantu |
+| `sieves.py` | třetí síto položky 10 (tvar plantu proti rukopisu a nule `kllmt`), z Fableho `plant_shape.py` |
+| `thread_point.py` | bod niti ve znaku řady jako volba písaře: krok 0 na f66r a f58r, tři síta se středem a se třemi body, nula rozdaného kola, `known` = známá odpověď |
+| `thread_point_gate.py` | brána bodu niti: otisky knih, tabulek vrstvy 1, světů VM2 a Programu 0 proti kódu před bodem |
 | `retolerant.py` | druhý stupeň jako krok nad hotovými checkpointy kterékoli vlny, s vlastní registrací (vstupní body ani `score_program` se nemění, registrace vln platí): `run` (nejlepší podle přesného V, kandidáti, `--families`), `practical` (planty `practical.py` čisté i s chybami písaře); výsledky [2026-11-04_short_programs_tolerance](../../../data/results/2026-11-04_short_programs_tolerance/README.md) |
 
 ## Co měření změnilo proti návrhu
@@ -137,6 +140,14 @@ RemoteFox: „dostaneš z obálky různé varianty a počítáš to pro všechny
 ## Praktický test (3. 11., nahrazuje „program musí být první“)
 
 `practical.py`: lamač dostane plant, nezná program, klíč ani nastavení; čitelně = až na duplikáty ≥ 0,85 a přesně ≥ 0,70 písmen (práh v hlavičce výpisu před během, s příklady latinkou). Pořadí na obrazovce podle V. Test běží kaskádou (`cascade.py`: plné čtení jen na 2 nejlepších podle rychlého), aby se vešel do stroje; skutečná vlna (`short_programs run`) dává plné čtení každému programu, který projde filtrem nesmyslů. Souhrn proto ukazuje vedle obrazovky i „plné čtení pravého programu“. Výpis `data/results/2026-11-03_short_programs_walks/`.
+
+## Bod niti ve znaku řady (7. 11.)
+
+RemoteFox 7. 11. přes Fable: „souhlasím, že to není žádná nepřesnost“, „jo, má se rozšířit VM“. `steps.Wheel(points=POINTS)` dělá z bodu niti volbu písaře na každé písmeno: první buňka oblouku znaku řady, jeho střed, poslední buňka (znaky řady 1,5–6,9°, medián 2,6°). Volby knihy jsou čtvrtiny × body, čtvrtina nejpomalejší, takže kniha chůze drží čtyři bloky; skok do jiné čtvrtiny bod drží. Bez bodů (`None`) je jeden bod míření jako dosud; `points=("middle",)` píše tytéž knihy bit po bitu (`thread_point_gate.py`, 7. 11.: 24 z 24 otisků; tabulky vrstvy 1 s `row_points=(0.5,)` mají tatáž pole, meta navíc klíč `row_points`). Kód, který čte volby knihy jako čtvrtiny (`wheel_rules`, `ei_step`), s body odmítne (`Wheel.require_one_point`).
+
+Kus mezi nitěmi: `span_book` bere i `any` a body, kniha [nastavení, 17 × C, 17 × C + 1] (C = kopie niti písmene: čtvrtiny × body; řádek = písmeno × C + kopie, sloupec = další písmeno × C + jeho kopie, poslední ocas); pro jednu čtvrtinu bez bodů je to kniha [nastavení, 17, 18] jako dosud. Stav čtenáře je kopie (`spans.SpanWalk(output, copies)`, slíbený řádek), písař kopii volí (`spans.write(..., copies=)`, s výhledem o písmeno). `ring_span_book` = prstenec volený na kus, pravidla výběru `spans.RING_RULES` (`free` na kus, `word` jeden na slovo, `section` jeden na odstavec). Cesty písaře a čtení čtenáře: `spans.chain_paths` / `chain_readings`, u kódové knihy `reading.Coverage.paths` / `readings`.
+
+**Rozdíl proti Fableho `any_spans_rings.py`:** dvě různé nitě, mezi kterými na výstupním prstenci neleží střed žádného znaku, `span_book` nenapíše nic (jeden znak opíše jen zdvojené písmeno na téže niti, 6. 11.); Fable v tom případě opíše jeden znak za nití. Jeden prstenec dává totéž (r1 0,077 / 0,131, r3 0,108 / 0,174, r4 0,049 / 0,131 na f66r / f58r), prstenec na kus 0,502 / 0,517 proti 0,509 / 0,528; s Fableho pravidlem vyjde přesně 0,509 / 0,528 (ověřeno 7. 11.). Jako osa `span_book` teď ne (agentka kola 7. 11.); důvod: zdvojené písmeno je pravidlo dohodnuté 6. 11., dvě různé nitě bez znaku mezi nimi jsou jiný případ a výchozí knihy drží bránu.
 
 ## Míření niti a P-A (3. 11.)
 

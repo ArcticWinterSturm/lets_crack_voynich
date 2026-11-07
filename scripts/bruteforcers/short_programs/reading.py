@@ -561,6 +561,7 @@ class Coverage:
 
     def __init__(self, universe: Universe, page: Page) -> None:
         self.size = len(universe.pieces)
+        self.pieces = universe.pieces
         ids = {piece: k for k, piece in enumerate(universe.pieces)}
         lattice = page.built.lattice
         rows = [ids[row] for row in page.built.rows]

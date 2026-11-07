@@ -536,6 +536,19 @@ class Wheel:
         """The choices of a letter in the program's code book: its quarters times the points."""
         return program.choices * self.n_points
 
+    def require_one_point(self, user: str) -> None:
+        """
+        For code that reads the choices of a book as quarters (wheel_rules, ei_step): the thread on one point only.
+
+        Raises:
+            ValueError: A wheel with the point as a choice.
+        """
+        if self.n_points != 1:
+            raise ValueError(
+                f"{user} reads the choices of a book as quarters; a wheel with {self.n_points} points of the thread "
+                f"({', '.join(self.points)}) would make it count the points as quarters: build it without points"
+            )
+
     def add_spans(self) -> None:
         """Every run of 1 to SPAN_MAX signs of rings 1, 3, 4 clockwise as pieces of the universe; before Universe.of."""
         for k in SPAN_RINGS:
