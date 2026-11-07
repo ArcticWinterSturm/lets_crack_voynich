@@ -24,7 +24,7 @@ SPAN = re.compile(r"(fw|bw)([123x])(stop|run|fit)?")
 SYLLABLE = re.compile(r"[^aeiou]*[aeiou]+(?:[^aeiou]+$)?")
 Word = tuple[str, ...]
 _UNITS: dict[str, Word] = {}
-BENCH = "ee"
+BENCH = "sign"
 
 
 def units_of(text: str) -> Word:

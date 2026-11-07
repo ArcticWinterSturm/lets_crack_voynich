@@ -16,8 +16,9 @@ Pieces    every contiguous run of letters of every reading of every item of the 
           ring are what does not change under a turn. A numbered sign (@169;) is one glyph as it is and its item is
           flagged sign; the book never writes one, so it only ever matches itself.
 Modes     word and item go through the same function (unit_options), in one of MODES:
-          wheel  (the default; RemoteFox 1 Nov 2026: "na kole jsou tak je řešit nebudeme a nebudou to ee") sh and
-                 ch are signs of the wheel, one letter each, matched as they stand on the wheel (sh: r1:17, r3:22,
+          wheel  (the default; RemoteFox 1 Nov 2026: "na kole jsou tak je řešit nebudeme a nebudou to ee") the
+                 canon of box.sources (CANON.units: sh and ch signs of the wheel, T139) with the bench readings below;
+                 sh and ch one letter each, matched as they stand on the wheel (sh: r1:17, r3:22,
                  inside shes, sher, shkeal, sheky, dshdy; ch inside pchchy, ofchey, soefchees, chedaiin, chety,
                  tchor). A bench gallows (ckh, cth, cph, cfh) has three readings, each flagged on the variant:
                    canon     e + X + e in the orders tee / ete / eet, as the canon;
@@ -32,8 +33,9 @@ Modes     word and item go through the same function (unit_options), in one of M
                              inside one piece, which may be a cut and may run on into the word.
                  A bare c of the book (I111, a started bench) reads as the canon or as the opener; before a gallows
                  c X, as the canon (e X and the bench orders) or OPENER + X.
-          bench  the canon (remotefox/remotefox_abeceda.md) as before 1 Nov: Alphabet.units, ch = e e, a bench
-                 gallows = e + X + e in the orders, sh = the bench with s, r, d or y (twelve readings).
+          bench  the reading before 7 Nov (box.sources.BENCH_BEFORE_7NOV, the words and the wheel's items both):
+                 ch = e e, a bench gallows = e + X + e in the orders, sh = the bench with s, r, d or y (twelve
+                 readings).
           In both, the a family (aiin, ain, air, ar, al, am ...) is one sign spelled by its glyphs so that a piece
           may end inside it (RemoteFox: "řez to určitě může být, to pravidlo vzniklo předtím než jsem zjistil že
           je tam třeba "il". to se někde vzít musí."); a boundary inside an a-family sign, on the side of the word
@@ -72,13 +74,16 @@ from box.sources.wheel import Unit
 from box.sources.alphabet import CANON
 from box.sources.manuscript import Word
 from box.sources.wheel import GlyphItem
+from box.sources.alphabet import Alphabet
 from box.sources.provenance import Source
+from box.sources.alphabet import BENCH_BEFORE_7NOV
 
 RINGS = (1, 2, 3, 4)
 PAGES = ("f49v", "f58r", "f85r1", "f66r")
 PAPER_PAGE = "f66r"
 MODES = ("wheel", "bench")
 MODE = "wheel"
+ALPHABETS: dict[str, Alphabet] = {"wheel": CANON, "bench": BENCH_BEFORE_7NOV}
 WHEEL_SIGNS = ("sh", "ch")
 OPENER = "c"
 OPENER_ROW_PLACE = 16
@@ -115,7 +120,7 @@ def unit_options(eva: str, mode: str = MODE) -> tuple[tuple[Option, ...], ...]:
     if mode not in MODES:
         raise ValueError(f"mode is one of {MODES}, not {mode!r}")
 
-    canon = CANON.units(eva)
+    canon = ALPHABETS[mode].units(eva)
     if mode == "bench":
         return tuple(tuple(Option(reading) for reading in unit) for unit in canon)
 
@@ -133,8 +138,6 @@ def unit_options(eva: str, mode: str = MODE) -> tuple[tuple[Option, ...], ...]:
             out.append(
                 canon_options(readings, sign) + (Option((OPENER, sign), OPENER_READING),) + ligature_options(sign)
             )
-        elif unit in WHEEL_SIGNS:
-            out.append((Option((unit,)),))
         elif unit == "c":
             out.append(tuple(Option(reading) for reading in readings) + (Option((OPENER,), OPENER_READING),))
         else:
@@ -184,7 +187,7 @@ def index(mode: str = MODE, rings: tuple[int, ...] = RINGS) -> Index:
     quarters = wheel.geometry().quarters
     found: dict[tuple[str, ...], dict[tuple[int, int, int, int], Location]] = {}
     for ring in sorted(rings):
-        for item in wheel.glyphs(ring):
+        for item in wheel.glyphs(ring, ALPHABETS[mode]):
             for reading in item_readings(item, mode):
                 add_runs(found, item, reading, quarters)
     if mode == "wheel":
@@ -218,7 +221,8 @@ def item_readings(item: GlyphItem, mode: str = MODE) -> list[ItemReading]:
 
 def unit_readings(unit: Unit, mode: str) -> tuple[tuple[str, ...], ...]:
     """
-    The readings of one unit of an item: the canon's as box.sources has them, or the wheel mode's.
+    The readings of one unit of an item: as box.sources has them in the bench mode (the item read in
+    BENCH_BEFORE_7NOV), or the wheel mode's.
 
     Raises:
         ValueError: A unit the wheel mode cuts into more units than one.

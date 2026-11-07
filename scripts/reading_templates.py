@@ -6,8 +6,10 @@ correcting the whole ZL transcription. One file per page, remotefox/cteni/<page>
 
 Question: none; this writes a starting point for a human reading, not a measure. No null, no check.
 
-The reading of every word goes through canon_alphabet.unit_readings (the canon, remotefox_abeceda.md), the
-alternatives kept per unit and written compactly:
+The reading of every word goes through canon_alphabet.unit_readings with the benches of the reading before 7 Nov
+2026 (sh_bench, ch_bench: the notation of his files, which page_readings turns back into EVA, so a template stays
+what it was; the canon of today reads {ee} as the sign ch and {e[s|r|d]e} as the sign sh), the alternatives kept
+per unit and written compactly:
 
     ch -> {ee} (a bench, one unit; a bare ee is two e); bench gallows (ckh, cth, cph, cfh) -> {kee|eke|eek} etc.; sh -> {e[s|r|d]e} (nine readings: s, r or d,
     any order in the bench); bare c before a gallows -> {et|tee|ete|eet}; the a family (aiin, ain, air, ar, al, am)
@@ -179,7 +181,7 @@ def render_word(written: str) -> tuple[str, list[str]]:
         variant = pattern
         for choice in picked:
             variant = variant.replace("\0", choice, 1)
-        variants.append([render_unit(unit) for unit in unit_readings(variant)])
+        variants.append([render_unit(unit) for unit in unit_readings(variant, sh_bench=True, ch_bench=True)])
     reading = join_variants(variants)
     if len({"".join(v) for v in variants}) > 1:
         notes.append("ZL váhá")

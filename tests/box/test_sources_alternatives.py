@@ -37,6 +37,6 @@ def test_the_canonical_reading_comes_first():
 
 
 def test_a_word_with_two_benches_has_their_product_cut_as_fingerprints_cuts_it():
-    word = next(w for w in sources.pages("zl", hands="1").words() if w.written.count("sh") == 2)
-    assert len(word.readings()) == 144 == sources.CANON.most_readings
+    word = next(w for w in sources.pages("zl", hands="1", alphabet=sources.BENCH_BEFORE_7NOV).words() if w.written.count("sh") == 2)
+    assert len(word.readings()) == 144 == sources.BENCH_BEFORE_7NOV.most_readings
     assert len(word.readings(limit=5)) == 5

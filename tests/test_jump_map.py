@@ -28,7 +28,7 @@ def test_distance_to_an_arc_across_zero():
 
 def test_targets_are_the_ring_1_items_of_the_rays():
     assert jm.target_units("q") == ("q", "o", "k", "ar")
-    assert jm.target_units("sh") == ("s", "e", "e")
+    assert jm.target_units("sh") == ("sh",)
     lo, hi, mid = jm.target_arc(39)
     assert (lo, hi) == (222.3, 231.45) and abs(mid - 226.875) < 1e-9
 

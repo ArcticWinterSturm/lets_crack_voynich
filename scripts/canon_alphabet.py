@@ -29,11 +29,13 @@ reading an alternative per word, as fingerprints.readings(alphabet="units") hand
 
     a word is cut into units (UNIT, as wheel_part_gate): the a family (ain, aiin, air, ar, al, am ...) is one
                        unit kept as written; any other run of i -> i
-    ch -> e e (with bench_e also e: the two readings of the bare bench, 23 Oct 2026); ckh cth cph cfh -> the bench
-                       with k, t, p, f in every order of `orders`; sh -> the bench with one of `sh_letters` (or one
-                       glyph when not sh_bench): SH_CANON s, r, d, y (RemoteFox 26 Oct 2026, the canon, box.sources
-                       reads it so) or SH_LETTERS s, r, d (the reading before 26 Oct, still this module's default so
-                       that the scripts calling it directly keep their results)
+    ch, sh             signs of the wheel, one unit each as written (RemoteFox 1 Nov 2026, T139: "na kole jsou tak je
+                       řešit nebudeme a nebudou to ee a tak", "ne jen tady ale i pro bruteforce a tak"; 7 Nov: "ch se
+                       nemá číst jako ee"): the default. The reading before 7 Nov as switches: ch_bench reads ch as
+                       e e (with bench_e also e: the two readings of the bare bench, 23 Oct 2026); sh_bench reads sh
+                       as the bench with one of `sh_letters`: SH_CANON s, r, d, y (RemoteFox 26 Oct 2026) or
+                       SH_LETTERS s, r, d (the reading before 26 Oct, this module's default for sh_letters)
+    ckh cth cph cfh    the bench with k, t, p, f in every order of `orders` (a bench gallows is not on the wheel)
     bare c             e, and before a bare gallows also the begun bench with it: c t -> e t | t e e | e t e | e e t
                        (I111: a bare c is a bench begun, its profile nearest cth)
     t k p f            apart, k and t always; f -> p only with merge_pf (RemoteFox: disputable, ring 2 alternates them)
@@ -105,10 +107,13 @@ def text_to_wheel(text: Text, order: str = DEFAULT_ORDER, sh: str | None = None)
     return [[[to_wheel(w, order, sh) for w in line] for line in paragraph] for paragraph in text]
 
 
-def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool = True, merge_pf: bool = False, rs_hook: bool = False, bench_e: bool = False, sh_letters: tuple[str, ...] = SH_LETTERS) -> list[tuple[Word, ...]]:
+def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool = False, merge_pf: bool = False, rs_hook: bool = False, bench_e: bool = False, sh_letters: tuple[str, ...] = SH_LETTERS, ch_bench: bool = False) -> list[tuple[Word, ...]]:
     """
     A word as written (EVA) in the units alphabet (see the module): for every unit in order, or a bare c with the
     gallows after it, its readings, the canonical first (the bench with the letter in front).
+
+    sh_bench, ch_bench: sh as a bench with a sign of sh_letters, ch as e e (the reading before 7 Nov 2026); off, each
+    is one sign of the wheel.
 
     rs_hook: a bare r or s is read as either, the written one first (RemoteFox 21 Oct 2026: the transcription mixes
     up r and s often; on f66r 9 of the 14 words his reading from paper differs in are this hook, and the wheel's
@@ -122,10 +127,12 @@ def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool =
     of SH_LETTERS stay first and in their order).
 
     Raises:
-        ValueError: When sh_letters holds a sign that is not one of SH_CANON.
+        ValueError: When sh_letters holds a sign that is not one of SH_CANON, or bench_e without ch_bench.
     """
     if not sh_letters or not set(sh_letters) <= set(SH_CANON):
         raise ValueError(f"sh reads as a bench with some of {SH_CANON}, not {sh_letters!r}")
+    if bench_e and not ch_bench:
+        raise ValueError("bench_e reads a bare ch as e e or e, so it needs ch_bench (ch is otherwise a sign of the wheel)")
     orders = tuple(orders)
     letter = (lambda g: "p" if g == "f" else g) if merge_pf else (lambda g: g)
     units = UNIT.findall(written)
@@ -148,6 +155,8 @@ def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool =
             out.append(((unit,),))
         elif unit.startswith("i") and unit.strip("i") == "":
             out.append((("i",),))
+        elif unit == "ch" and not ch_bench:
+            out.append((("ch",),))
         elif bench_e and unit == "ch":
             out.append((("e", "e"), ("e",)))
         elif rs_hook and unit in ("r", "s"):

@@ -625,7 +625,7 @@ def planted(rings: dict[str, list[str]], reader: seam_table.Reader, starts: dict
 def seam_cover(rings_full: dict, hook: bool) -> list[str]:
     rings = {ring: [item[0] for item in rings_full[ring]] for ring in RINGS_Q2}
     angle = {(ring, k): item[1] for ring in RINGS_Q2 for k, item in enumerate(rings_full[ring])}
-    reader = seam_table.Reader(Alphabet(rs_hook=hook, sh_letters=SH_BEFORE_26OCT))
+    reader = seam_table.Reader(Alphabet(rs_hook=hook, sh_bench=True, ch_bench=True, sh_letters=SH_BEFORE_26OCT))
     text = seam_table.Text(seam_table.corpus_lines(corpus.paragraphs(metrics.LAYERS["bucket"], hands="123")), reader)
     seams = SeamTable(text)
     starts = text.starts()
