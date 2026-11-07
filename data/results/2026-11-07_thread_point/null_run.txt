@@ -1,0 +1,112 @@
+The point adds choices, not a new kind of piece: coverage rises a little (fixed
+quarter 0.65 to about 0.75, `any` sign already 0.94 / 0.97 to about 0.97, one-ring spans 0.05-0.17 to 0.1-0.3, ring per
+piece 0.5 to 0.6-0.7), the readings per word grow (any: median above 24, fixed quarter from 1-2 to 2-4), the dealt
+wheel with the same three points rises as much, and the shape stays where it was (kllmt for sign outputs).
+{"page": "f66r", "points": "middle", "program": "any+find3+opposite+thread1+sign", "null": "dealt wheel", "draws": 10, "mean": 0.795, "sd": 0.035, "max": 0.885}
+{"page": "f66r", "points": "middle", "program": "any+find3+opposite+thread1+unit", "null": "dealt wheel", "draws": 10, "mean": 0.78, "sd": 0.047, "max": 0.892}
+{"page": "f66r", "points": "middle", "program": "q1+next2+above+thread3+sign", "null": "dealt wheel", "draws": 10, "mean": 0.398, "sd": 0.078, "max": 0.491}
+{"page": "f66r", "points": "middle", "program": "q1+thread1+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.018, "sd": 0.007, "max": 0.031}
+{"page": "f66r", "points": "middle", "program": "q1+thread3+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.076, "sd": 0.008, "max": 0.094}
+{"page": "f66r", "points": "middle", "program": "q1+thread4+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.039, "sd": 0.004, "max": 0.045}
+{"page": "f66r", "points": "middle", "program": "q1+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "free", "mean": 0.266, "sd": 0.038, "max": 0.334}
+{"page": "f66r", "points": "middle", "program": "q1+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "word", "mean": 0.095, "sd": 0.011, "max": 0.111}
+{"page": "f66r", "points": "middle", "program": "q1+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "section", "mean": 0.078, "sd": 0.009, "max": 0.098}
+{"page": "f66r", "points": "middle", "program": "q1+thread1+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.01, "sd": 0.004, "max": 0.014}
+{"page": "f66r", "points": "middle", "program": "q1+thread3+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.067, "sd": 0.009, "max": 0.084}
+{"page": "f66r", "points": "middle", "program": "q1+thread4+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.029, "sd": 0.004, "max": 0.035}
+{"page": "f66r", "points": "middle", "program": "q1+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "free", "mean": 0.249, "sd": 0.039, "max": 0.317}
+{"page": "f66r", "points": "middle", "program": "q1+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "word", "mean": 0.078, "sd": 0.009, "max": 0.091}
+{"page": "f66r", "points": "middle", "program": "q1+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "section", "mean": 0.067, "sd": 0.009, "max": 0.084}
+{"page": "f66r", "points": "middle", "program": "any+thread1+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.056, "sd": 0.014, "max": 0.08}
+{"page": "f66r", "points": "middle", "program": "any+thread3+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.108, "sd": 0.005, "max": 0.122}
+{"page": "f66r", "points": "middle", "program": "any+thread4+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.048, "sd": 0.004, "max": 0.059}
+{"page": "f66r", "points": "middle", "program": "any+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "free", "mean": 0.453, "sd": 0.03, "max": 0.505}
+{"page": "f66r", "points": "middle", "program": "any+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "word", "mean": 0.137, "sd": 0.01, "max": 0.15}
+{"page": "f66r", "points": "middle", "program": "any+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "section", "mean": 0.112, "sd": 0.006, "max": 0.129}
+{"page": "f66r", "points": "middle", "program": "any+thread1+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.025, "sd": 0.01, "max": 0.042}
+{"page": "f66r", "points": "middle", "program": "any+thread3+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.096, "sd": 0.013, "max": 0.122}
+{"page": "f66r", "points": "middle", "program": "any+thread4+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.039, "sd": 0.007, "max": 0.052}
+{"page": "f66r", "points": "middle", "program": "any+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "free", "mean": 0.436, "sd": 0.032, "max": 0.488}
+{"page": "f66r", "points": "middle", "program": "any+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "word", "mean": 0.111, "sd": 0.015, "max": 0.136}
+{"page": "f66r", "points": "middle", "program": "any+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "section", "mean": 0.097, "sd": 0.013, "max": 0.122}
+{"page": "f58r", "points": "middle", "program": "any+find3+opposite+thread1+sign", "null": "dealt wheel", "draws": 10, "mean": 0.811, "sd": 0.027, "max": 0.871}
+{"page": "f58r", "points": "middle", "program": "any+find3+opposite+thread1+unit", "null": "dealt wheel", "draws": 10, "mean": 0.794, "sd": 0.039, "max": 0.863}
+{"page": "f58r", "points": "middle", "program": "q1+next2+above+thread3+sign", "null": "dealt wheel", "draws": 10, "mean": 0.39, "sd": 0.054, "max": 0.458}
+{"page": "f58r", "points": "middle", "program": "q1+thread1+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.049, "sd": 0.021, "max": 0.083}
+{"page": "f58r", "points": "middle", "program": "q1+thread3+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.099, "sd": 0.009, "max": 0.11}
+{"page": "f58r", "points": "middle", "program": "q1+thread4+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.095, "sd": 0.009, "max": 0.107}
+{"page": "f58r", "points": "middle", "program": "q1+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "free", "mean": 0.277, "sd": 0.03, "max": 0.33}
+{"page": "f58r", "points": "middle", "program": "q1+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "word", "mean": 0.143, "sd": 0.009, "max": 0.158}
+{"page": "f58r", "points": "middle", "program": "q1+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "section", "mean": 0.104, "sd": 0.005, "max": 0.113}
+{"page": "f58r", "points": "middle", "program": "q1+thread1+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.03, "sd": 0.006, "max": 0.043}
+{"page": "f58r", "points": "middle", "program": "q1+thread3+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.082, "sd": 0.012, "max": 0.102}
+{"page": "f58r", "points": "middle", "program": "q1+thread4+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.069, "sd": 0.009, "max": 0.078}
+{"page": "f58r", "points": "middle", "program": "q1+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "free", "mean": 0.248, "sd": 0.024, "max": 0.292}
+{"page": "f58r", "points": "middle", "program": "q1+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "word", "mean": 0.106, "sd": 0.009, "max": 0.123}
+{"page": "f58r", "points": "middle", "program": "q1+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "section", "mean": 0.085, "sd": 0.009, "max": 0.102}
+{"page": "f58r", "points": "middle", "program": "any+thread1+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.121, "sd": 0.016, "max": 0.145}
+{"page": "f58r", "points": "middle", "program": "any+thread3+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.16, "sd": 0.005, "max": 0.166}
+{"page": "f58r", "points": "middle", "program": "any+thread4+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.122, "sd": 0.004, "max": 0.129}
+{"page": "f58r", "points": "middle", "program": "any+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "free", "mean": 0.45, "sd": 0.025, "max": 0.501}
+{"page": "f58r", "points": "middle", "program": "any+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "word", "mean": 0.208, "sd": 0.008, "max": 0.22}
+{"page": "f58r", "points": "middle", "program": "any+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "section", "mean": 0.16, "sd": 0.005, "max": 0.166}
+{"page": "f58r", "points": "middle", "program": "any+thread1+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.057, "sd": 0.021, "max": 0.091}
+{"page": "f58r", "points": "middle", "program": "any+thread3+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.14, "sd": 0.014, "max": 0.155}
+{"page": "f58r", "points": "middle", "program": "any+thread4+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.097, "sd": 0.005, "max": 0.107}
+{"page": "f58r", "points": "middle", "program": "any+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "free", "mean": 0.418, "sd": 0.024, "max": 0.466}
+{"page": "f58r", "points": "middle", "program": "any+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "word", "mean": 0.167, "sd": 0.012, "max": 0.18}
+{"page": "f58r", "points": "middle", "program": "any+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "section", "mean": 0.14, "sd": 0.014, "max": 0.155}
+{"page": "f66r", "points": "three", "program": "any+find3+opposite+thread1+sign", "null": "dealt wheel", "draws": 10, "mean": 0.819, "sd": 0.047, "max": 0.885}
+{"page": "f66r", "points": "three", "program": "any+find3+opposite+thread1+unit", "null": "dealt wheel", "draws": 10, "mean": 0.798, "sd": 0.055, "max": 0.892}
+{"page": "f66r", "points": "three", "program": "q1+next2+above+thread3+sign", "null": "dealt wheel", "draws": 10, "mean": 0.686, "sd": 0.058, "max": 0.774}
+{"page": "f66r", "points": "three", "program": "q1+thread1+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.031, "sd": 0.015, "max": 0.073}
+{"page": "f66r", "points": "three", "program": "q1+thread3+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.088, "sd": 0.007, "max": 0.101}
+{"page": "f66r", "points": "three", "program": "q1+thread4+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.045, "sd": 0.004, "max": 0.049}
+{"page": "f66r", "points": "three", "program": "q1+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "free", "mean": 0.425, "sd": 0.05, "max": 0.491}
+{"page": "f66r", "points": "three", "program": "q1+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "word", "mean": 0.113, "sd": 0.012, "max": 0.139}
+{"page": "f66r", "points": "three", "program": "q1+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "section", "mean": 0.091, "sd": 0.008, "max": 0.105}
+{"page": "f66r", "points": "three", "program": "q1+thread1+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.027, "sd": 0.013, "max": 0.052}
+{"page": "f66r", "points": "three", "program": "q1+thread3+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.091, "sd": 0.01, "max": 0.105}
+{"page": "f66r", "points": "three", "program": "q1+thread4+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.047, "sd": 0.004, "max": 0.052}
+{"page": "f66r", "points": "three", "program": "q1+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "free", "mean": 0.444, "sd": 0.05, "max": 0.512}
+{"page": "f66r", "points": "three", "program": "q1+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "word", "mean": 0.113, "sd": 0.017, "max": 0.136}
+{"page": "f66r", "points": "three", "program": "q1+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "section", "mean": 0.093, "sd": 0.01, "max": 0.108}
+{"page": "f66r", "points": "three", "program": "any+thread1+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.083, "sd": 0.011, "max": 0.101}
+{"page": "f66r", "points": "three", "program": "any+thread3+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.112, "sd": 0.005, "max": 0.125}
+{"page": "f66r", "points": "three", "program": "any+thread4+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.053, "sd": 0.004, "max": 0.063}
+{"page": "f66r", "points": "three", "program": "any+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "free", "mean": 0.683, "sd": 0.029, "max": 0.742}
+{"page": "f66r", "points": "three", "program": "any+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "word", "mean": 0.156, "sd": 0.009, "max": 0.171}
+{"page": "f66r", "points": "three", "program": "any+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "section", "mean": 0.121, "sd": 0.008, "max": 0.132}
+{"page": "f66r", "points": "three", "program": "any+thread1+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.079, "sd": 0.013, "max": 0.101}
+{"page": "f66r", "points": "three", "program": "any+thread3+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.117, "sd": 0.008, "max": 0.132}
+{"page": "f66r", "points": "three", "program": "any+thread4+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.058, "sd": 0.005, "max": 0.07}
+{"page": "f66r", "points": "three", "program": "any+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "free", "mean": 0.699, "sd": 0.031, "max": 0.756}
+{"page": "f66r", "points": "three", "program": "any+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "word", "mean": 0.154, "sd": 0.014, "max": 0.174}
+{"page": "f66r", "points": "three", "program": "any+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "section", "mean": 0.125, "sd": 0.009, "max": 0.139}
+{"page": "f58r", "points": "three", "program": "any+find3+opposite+thread1+sign", "null": "dealt wheel", "draws": 10, "mean": 0.824, "sd": 0.031, "max": 0.877}
+{"page": "f58r", "points": "three", "program": "any+find3+opposite+thread1+unit", "null": "dealt wheel", "draws": 10, "mean": 0.81, "sd": 0.052, "max": 0.903}
+{"page": "f58r", "points": "three", "program": "q1+next2+above+thread3+sign", "null": "dealt wheel", "draws": 10, "mean": 0.693, "sd": 0.049, "max": 0.799}
+{"page": "f58r", "points": "three", "program": "q1+thread1+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.072, "sd": 0.025, "max": 0.126}
+{"page": "f58r", "points": "three", "program": "q1+thread3+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.12, "sd": 0.011, "max": 0.131}
+{"page": "f58r", "points": "three", "program": "q1+thread4+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.107, "sd": 0.009, "max": 0.121}
+{"page": "f58r", "points": "three", "program": "q1+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "free", "mean": 0.415, "sd": 0.033, "max": 0.461}
+{"page": "f58r", "points": "three", "program": "q1+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "word", "mean": 0.173, "sd": 0.01, "max": 0.193}
+{"page": "f58r", "points": "three", "program": "q1+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "section", "mean": 0.124, "sd": 0.008, "max": 0.139}
+{"page": "f58r", "points": "three", "program": "q1+thread1+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.065, "sd": 0.024, "max": 0.099}
+{"page": "f58r", "points": "three", "program": "q1+thread3+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.129, "sd": 0.007, "max": 0.139}
+{"page": "f58r", "points": "three", "program": "q1+thread4+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.102, "sd": 0.01, "max": 0.115}
+{"page": "f58r", "points": "three", "program": "q1+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "free", "mean": 0.418, "sd": 0.032, "max": 0.469}
+{"page": "f58r", "points": "three", "program": "q1+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "word", "mean": 0.164, "sd": 0.011, "max": 0.188}
+{"page": "f58r", "points": "three", "program": "q1+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "section", "mean": 0.129, "sd": 0.007, "max": 0.139}
+{"page": "f58r", "points": "three", "program": "any+thread1+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.167, "sd": 0.01, "max": 0.177}
+{"page": "f58r", "points": "three", "program": "any+thread3+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.174, "sd": 0.003, "max": 0.177}
+{"page": "f58r", "points": "three", "program": "any+thread4+arc_item", "null": "dealt wheel", "draws": 10, "mean": 0.132, "sd": 0.004, "max": 0.139}
+{"page": "f58r", "points": "three", "program": "any+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "free", "mean": 0.658, "sd": 0.026, "max": 0.702}
+{"page": "f58r", "points": "three", "program": "any+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "word", "mean": 0.241, "sd": 0.006, "max": 0.252}
+{"page": "f58r", "points": "three", "program": "any+thread1|3|4+arc_item", "null": "dealt wheel", "draws": 10, "rule": "section", "mean": 0.176, "sd": 0.005, "max": 0.185}
+{"page": "f58r", "points": "three", "program": "any+thread1+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.151, "sd": 0.012, "max": 0.169}
+{"page": "f58r", "points": "three", "program": "any+thread3+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.178, "sd": 0.006, "max": 0.185}
+{"page": "f58r", "points": "three", "program": "any+thread4+arc_one", "null": "dealt wheel", "draws": 10, "mean": 0.13, "sd": 0.007, "max": 0.142}
+{"page": "f58r", "points": "three", "program": "any+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "free", "mean": 0.67, "sd": 0.028, "max": 0.705}
+{"page": "f58r", "points": "three", "program": "any+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "word", "mean": 0.235, "sd": 0.011, "max": 0.249}
+{"page": "f58r", "points": "three", "program": "any+thread1|3|4+arc_one", "null": "dealt wheel", "draws": 10, "rule": "section", "mean": 0.178, "sd": 0.007, "max": 0.19}

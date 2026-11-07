@@ -1,0 +1,14 @@
+The point adds choices, not a new kind of piece: coverage rises a little (fixed
+quarter 0.65 to about 0.75, `any` sign already 0.94 / 0.97 to about 0.97, one-ring spans 0.05-0.17 to 0.1-0.3, ring per
+piece 0.5 to 0.6-0.7), the readings per word grow (any: median above 24, fixed quarter from 1-2 to 2-4), the dealt
+wheel with the same three points rises as much, and the shape stays where it was (kllmt for sign outputs).
+{"page": "f66r", "program": "any+thread1+arc_item", "coverage": 0.077, "paths_median": 2.0}
+{"page": "f66r", "program": "any+thread3+arc_item", "coverage": 0.108, "paths_median": 2.0}
+{"page": "f66r", "program": "any+thread4+arc_item", "coverage": 0.049, "paths_median": 4.0}
+{"page": "f66r", "program": "any+thread1|3|4+arc_item", "rule": "free", "coverage": 0.502, "paths_median": 4.0}
+{"page": "f66r", "program": "any+find3+opposite+thread1+sign", "coverage": 0.969, "paths_median": 80.0}
+{"page": "f58r", "program": "any+thread1+arc_item", "coverage": 0.131, "paths_median": 2.0}
+{"page": "f58r", "program": "any+thread3+arc_item", "coverage": 0.174, "paths_median": 2.0}
+{"page": "f58r", "program": "any+thread4+arc_item", "coverage": 0.131, "paths_median": 4.0}
+{"page": "f58r", "program": "any+thread1|3|4+arc_item", "rule": "free", "coverage": 0.517, "paths_median": 4.0}
+{"page": "f58r", "program": "any+find3+opposite+thread1+sign", "coverage": 0.938, "paths_median": 90.0}
