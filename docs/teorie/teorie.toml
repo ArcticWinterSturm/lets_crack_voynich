@@ -592,6 +592,18 @@ fakta = "I185, I187"
 osa = "C, H"
 poznamka = "RemoteFox 24. 10. schválil osu: klíč s 19 písmeny na kole s méně buňkami vyřadí řadu sedmnácti a vstupy podle znaku z předpokladu, ne z rukopisu. Konkrétní sloučení (pořadí po Albertim) a vynechání nejvzácnějších doplnil agent: osa, ne pevná volba. Merge měření 2 nedojel celý."
 
+[[teorie]]
+id = "cesta_niti"
+text = "Slovo je jedna cesta po kole: po vnějším prstenci od začátku položky k niti, skok dolů, po vnitřním prstenci od niti do konce položky; nit je místo, kde se přeskakuje prstenec, glyf pod nití patří nahoru nebo dolů (žvatlání), jedna nit, žádná změna znaku uprostřed."
+kdo = "oba"
+stav = "nezkouseno"
+verdikt = ""
+fakta = "I290"
+osa = "který prstenec nahoře/dole, glyf pod nití nahoru či dolů, celá položka"
+remotefox = "7. 11.: „žádná druhá nit, to je sračka na použití a zamotá se ti to. jsou to kroky“; „co ti způsobí že uřízneš jednou levou část a podruhé pravou?“"
+agent = "Tvar (nahoře k niti, dole od niti) našla Fable 7. 11. ve VM na f66r, odstavec 1, řádek 4: `qok` z `qokar` + `eeody` z `oteeody`, jedna poloha kola pro čtyři slova; hypotéza k ověření `qot-` ↔ nit na `l`, `qok-` ↔ `d`, `qoka-` ↔ `r` čtvrté čtvrtiny pod `qokar`."
+poznamka = "7. 11. 2026, pozorování na jednom řádku a pár slovech, bez nuly přeházeným kolem: `data/results/2026-11-07_thread_path/README.md`. 7. 11. zrcadlo na stránce stejně, viz README."
+
 # --- zkoušené: verdikt na prošlé kontrole a čtení podle kanonu ---
 
 [[teorie]]

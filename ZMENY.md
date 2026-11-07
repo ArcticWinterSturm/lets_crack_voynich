@@ -4,6 +4,10 @@ Výsledky a změny v pořadí, v jakém přibývaly, nejnovější nahoře. Kaž
 
 Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`), u odrážek do 12. 10. je to čas commitu, který řádek naposled změnil (s datem, když se liší od dne v nadpisu). Tvar: ``- 14:05 · **Co vyšlo, jednou větou.** Čísla a meze. → `scripts/x.py`, `data/x_run.txt`, `docs/FAKTA.md` D18``. Drží jen čerstvé dny; starší pokračují stejným tvarem v [archivu](docs/archiv/ZMENY_do_2026-10-10.md).
 
+## 7. 11. 2026
+
+- 04:00 · **Cesta niti: f66r odst. 1 ř. 4 `qokeeody qokeody qokeody qokar` složí jedna poloha kola** (nit 224,6–231,4° = `d` čtvrté čtvrtiny, vnitřní disk −32,7 až −24,6°): nahoře `qokar` od začátku k niti, dole `oteeody` od niti do konce, glyf pod nití nahoru nebo dolů dělá pár e/i. Na tom řádku vidět, jako pravidlo stránky ne: zrcadlový tvar složí f66r 0,436 / f58r 0,362 proti 0,467 / 0,327 při otočení na slovo; při jednom otočení na odstavec pravidlo 0,216 / 0,161, zrcadlo 0,178 / 0,166. Mez: `box.wheel` compose čte `ch` = `ee`, bez přeházeného kola. Zvýrazněno v jeho zjištěních (RemoteFox: „to je důležité pozorování“). → `scripts/analysis/kolo/thread_path.py`, [výsledek](data/results/2026-11-07_thread_path/README.md), [zjištění](remotefox/remotefox_sifra_zjisteni.md), FAKTA I290
+
 ## 6. 11. 2026
 
 - 09:20 · **Skladba slova `A:B:Z` (první, prostřední a poslední písmeno každé jinou operací kola): ne, vlna přes všech 4 962 gramatik.** Proti poziční nule (jednotky rozdané jen v rámci pozice ve slově; volná nula `atoms` dávala falešného kandidáta) a rodinové nule: f58r nejlepší +0,056 proti nulám do +0,075; f66r +0,115 proti +0,066 (z +5,4, ale pod pásmem +0,2 stanoveným předem); nad nulou na obou stránkách 0; latinka nečitelná. Kontrola prošla (pravá gramatika první z 96, +0,649 proti +0,043). → `scripts/bruteforcers/short_programs/word_grammar.py`, `word_grammar_family.py`, `short_programs_wordgrammar.py`, [výsledek](data/results/2026-11-06_word_grammar/README.md), FAKTA I284

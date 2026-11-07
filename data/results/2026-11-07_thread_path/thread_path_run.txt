@@ -1,0 +1,52 @@
+== f58r 0/4: otar otar char ar al char ar ary ytalar
+  words 1-2 (otar otar) at ONE position: thread 0.0..360.0, inner disc psi 270.2..292.4 (disc free)
+      otar       = centre front otardaly before 'otar'  [theta - turn1 270.18..292.39]
+      otar       = centre front otardaly before 'otar'  [theta - turn1 270.18..292.39]
+  words 3-8 (char ar al char ar ary) at ONE position: thread 127.4..127.7, inner disc psi 216.8..218.0 (disc turn -90.6..-89.1)
+      char       = 2 front e + centre front okear after 'ear'  [theta 125.10..127.70; theta - turn1 216.84..217.98]
+      ar         = 3 front kedar after 'ar'  [theta - turn1 210.35..220.35]
+      al         = 4 front otodal after 'al'  [theta - turn1 213.25..224.05]
+      char       = 2 front e + centre front okear after 'ear'  [theta 125.10..127.70; theta - turn1 216.84..217.98]
+      ar         = 3 front kedar after 'ar'  [theta - turn1 210.35..220.35]
+      ary        = 3 front kedar after 'ar' + 1 front dshdy after 'y'  [theta 127.40..130.30; theta - turn1 210.35..220.35]
+  words 9-9 (ytalar) at ONE position: thread 90.9..94.3, inner disc psi 213.2..220.3 (disc turn -129.4..-118.9)
+      ytalar     = 1 front yty before 'yt' + 4 front otodal after 'al' + 3 front kedar after 'ar'  [theta 90.90..94.35; theta - turn1 213.25..220.35]
+== f66r 0/4: qokeeody qokeody qokeody qokar sheky qokeeody okedy
+  words 1-4 (qokeeody qokeody qokeody qokar) at ONE position: thread 224.6..231.4, inner disc psi 256.1..257.2 (disc turn -32.7..-24.6)
+      qokeeody   = 1 front qokar before 'qok' + 4 front oteeody after 'eeody'  [theta 224.60..231.45; theta - turn1 251.30..257.25]
+      qokeody    = 1 front qokar before 'qok' + 4 front oteeody after 'eody'  [theta 224.60..231.45; theta - turn1 256.05..259.80]
+      qokeody    = 1 front qokar before 'qok' + 4 front oteeody after 'eody'  [theta 224.60..231.45; theta - turn1 256.05..259.80]
+      qokar      = 1 front qokar  [theta 222.30..231.45]
+  words 5-5 (sheky) at ONE position: thread 0.0..360.0, inner disc psi 228.8..243.8 (disc free)
+      sheky      = 4 front sheky  [theta - turn1 228.85..243.85]
+  words 6-6 (qokeeody) at ONE position: thread 224.6..231.4, inner disc psi 251.3..257.2 (disc turn -32.7..-19.9)
+      qokeeody   = 1 front qokar before 'qok' + 4 front oteeody after 'eeody'  [theta 224.60..231.45; theta - turn1 251.30..257.25]
+  words 7-7 (okedy) at ONE position: thread 346.4..348.2, inner disc psi 259.8..266.9 (disc turn +79.6..+88.4)
+      okedy      = 1 front okees before 'oke' + 4 front oteeody after 'dy'  [theta 346.45..348.25; theta - turn1 259.80..266.85]
+== f66r 3/0: psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+  words 1-1 (psheody) at ONE position: thread 150.4..151.9, inner disc psi 256.1..259.8 (disc turn -109.4..-104.1)
+      psheody    = 1 front pchchy before 'pch' + 2 front r + 4 front oteeody after 'eody'  [theta 150.40..151.95; theta - turn1 256.05..259.80]
+  words 2-3 (cfhol shofol) at ONE position: thread 61.8..62.2, inner disc psi 102.4..107.0 (disc turn -45.2..-40.2)
+      cfhol      = 3 front chedaiin before 'ch' + 1 front ofol after 'fol'  [theta 61.80..64.20; theta - turn1 102.40..107.05]
+      shofol     = 3 front chedaiin before 'ch' + 2 front r + 1 front ofol  [theta 61.80..62.20; theta - turn1 102.40..107.05]
+  words 4-4 (okeody) at ONE position: thread 234.8..239.1, inner disc psi 256.1..259.8 (disc turn -25.1..-17.0)
+      okeody     = 1 front okal before 'ok' + 4 front oteeody after 'eody'  [theta 234.75..239.10; theta - turn1 256.05..259.80]
+  words 5-5 (qokaldy) at ONE position: thread 224.2..226.2, inner disc psi 317.1..320.1 (disc turn -96.0..-90.8)
+      qokaldy    = 1 front qokar before 'qo' + centre front arkaldy after 'kaldy'  [theta 224.15..226.25; theta - turn1 317.08..320.15]
+  words 6-6 (ytarody) at ONE position: thread 184.2..187.1, inner disc psi 135.7..141.6 (disc turn +42.7..+51.4)
+      ytarody    = 3 front chety after 'y' + 2 front t + 1 front karody after 'arody'  [theta 184.25..187.10; theta - turn1 135.65..141.60]
+  words 7-8 (shedy shedy) at ONE position: thread 292.0..295.9, inner disc psi 259.8..266.9 (disc turn +25.1..+36.1)
+      shedy      = 1 front sher before 'she' + 4 front oteeody after 'dy'  [theta 292.00..295.85; theta - turn1 259.80..266.85]
+      shedy      = 1 front sher before 'she' + 4 front oteeody after 'dy'  [theta 292.00..295.85; theta - turn1 259.80..266.85]
+  words 9-9 (dair) at ONE position: thread 310.8..316.6, inner disc psi 0.0..360.0 (disc free)
+      dair       = outside front dairal before 'dair'  [theta 310.75..316.63]
+== f66r: 287 words, 5 paragraphs; two pieces of one thread, 12|34
+   rule           turn free per word  134 (0.467)   one turn per paragraph   62 (0.216)
+   mirror         turn free per word  125 (0.436)   one turn per paragraph   51 (0.178)
+   before+before  turn free per word   87 (0.303)   one turn per paragraph   30 (0.105)
+   after+after    turn free per word   78 (0.272)   one turn per paragraph   38 (0.132)
+== f58r: 373 words, 3 paragraphs; two pieces of one thread, 12|34
+   rule           turn free per word  122 (0.327)   one turn per paragraph   60 (0.161)
+   mirror         turn free per word  135 (0.362)   one turn per paragraph   62 (0.166)
+   before+before  turn free per word   65 (0.174)   one turn per paragraph   23 (0.062)
+   after+after    turn free per word  109 (0.292)   one turn per paragraph   46 (0.123)
