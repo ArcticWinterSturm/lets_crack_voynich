@@ -2,7 +2,7 @@
 
 Katalog složek `data/results/`, generovaný z hlaviček jejich README (první blok `toml`) nástrojem `scripts/tools/refaktor/results_readme.py catalog`; ručně se nepíše. Složka = jeden běh: `YYYY-MM-DD_jméno/`, víc běhů jedné rodiny v obalu `YYYY-MM-DD_rodina/YYYY-MM-DD_jméno/`.
 
-747 běhů, 45 obalů rodin; výsledek zapsaný u 439, „nezapsáno“ u 308.
+748 běhů, 45 obalů rodin; výsledek zapsaný u 440, „nezapsáno“ u 308.
 
 ## 2026-11-07
 
@@ -12,6 +12,7 @@ Katalog složek `data/results/`, generovaný z hlaviček jejich README (první b
 | [ring1_cut_angles](2026-11-07_ring1_cut_angles/README.md) | — | platí | I293 | `scripts/analysis/kolo/ring1_cut_angles.py` |
 | [thread_path](2026-11-07_thread_path/README.md) | — | pozorování | I290 | `scripts/analysis/kolo/thread_path.py` |
 | [thread_point](2026-11-07_thread_point/README.md) | — | ne | I291 | `scripts/bruteforcers/short_programs/thread_point.py (`known`, `measure`, `null`, `structure`); brána scripts/bruteforcers/short_programs/thread_point_gate.py; komponenty steps.py, spans.py, reading.py, sieves.py, box/wheel/angle_rings.py (dealt), box/wheel/geometry_vm.py, vm2/views.py, vm2/program0.py` |
+| [thread_walk](2026-11-07_thread_walk/README.md) | — | ne | I294, I295 | `scripts/bruteforcers/short_programs/thread_walk.py (`control`, `calibrate`, `measure`, `best`, `demo`); čtenář VM2 reading.py (`thread_walk_reader`, `thread_walk_model`)` |
 
 ## 2026-11-06
 
