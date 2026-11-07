@@ -271,6 +271,130 @@ def offset_reader(n_settings: int, blocks: int, points: int, rule: str) -> asm.C
     return asm.compile_program(asm.parse(text), budget=1 << 22)
 
 
+MOVE_CENTRE = 8
+WALK_PAIRS = ("double", "item")
+WALK_LINES = ("free", "carry")
+WALK_SLIPS = ("free", "stay")
+
+
+def thread_walk_model() -> FlatModel:
+    """
+    The letters of a thread walk (thread_walk_reader): letter l moves the thread by l - MOVE_CENTRE places of the row, its
+    value is minus the move's length. The best path is then the shortest walk among those that write the most words
+    (a slip costs more than any walk): a cost of the scribe's hand, not a language.
+    """
+    cost = -np.abs(np.arange(LETTERS) - MOVE_CENTRE).astype(float)
+    return FlatModel(cost, np.tile(cost, (LETTERS, 1)))
+
+
+@functools.cache
+def thread_walk_reader(
+    n_settings: int,
+    step: int,
+    kinds: tuple[tuple[int, str], ...],
+    points: int,
+    pieces: tuple[int, int] | None,
+    pair: str,
+    line: str,
+    slip: str,
+) -> asm.Compiled:
+    """
+    The reading program of a thread walking along the row (the brief of the walk, 7 Nov 2026; RemoteFox: "půjde po
+    čtvrtkách a půlkách, nebo po znacích nadtím a podtím", "krokovalo se po znacích"): a book [settings, 68, blocks x
+    points], the column (block x points + point) of place N. The thread stands on a place N of the row (state, 68);
+    every piece moves it by the letter (l - MOVE_CENTRE, at most `step` places either way, across the seams of the
+    quarters) and the scribe copies what lies under it: a block (kinds: per block its ring's index and its output
+    `item`, `before`, `after` or `sign`) at a point of the sign (a choice per piece). The setting T is a hole (the
+    discs held by the section; a table of SEGMENT is states x choices, so choosing T there would multiply it: the
+    caller reads the candidate settings one by one and keeps the best), the thread is free at a section's start. pieces (lo, hi): a word has lo to hi pieces (a counter K, WORD fails
+    below lo); None: any number. pair `item`: `before` and then `after` of one ring under one thread (move 0, the same
+    point) is the item and no pair, so the reader may not take it as two pieces (L remembers the last `before`, within
+    the word); `double`: the pair writes the sign under the thread twice. line `free`: the thread is free again at a
+    new line inside a section; `carry`: it goes on. slip `free`: after a word the scribe slipped the thread is free;
+    `stay`: it stays. The letters' values are thread_walk_model's.
+
+    Raises:
+        ValueError: A step over MOVE_CENTRE (a letter moves at most that far), or an unknown pair, line or slip.
+    """
+    if not 0 <= step <= MOVE_CENTRE:
+        raise ValueError(f"a letter moves the thread at most {MOVE_CENTRE} places, not {step}")
+    if pair not in WALK_PAIRS or line not in WALK_LINES or slip not in WALK_SLIPS:
+        raise ValueError(f"pair {WALK_PAIRS}, line {WALK_LINES}, slip {WALK_SLIPS}: {pair!r} {line!r} {slip!r}")
+
+    blocks = len(kinds)
+    regs = [f"reg T hole {n_settings}", f"reg N state {st.PLACES}"]
+    word0, word, slipped, guard, after = [], [], [], [], []
+    if pieces is not None:
+        lo, hi = pieces
+        regs.append(f"reg K state {hi + 1}")
+        word0.append("MOV K, #0")
+        word += [f"BR K >= #{lo}, enough", "FAIL", "enough:"]
+        slipped.append(f"MOV K, #{lo}")
+        guard.append(f"BR K >= #{hi}, dead")
+        after.append("ADD K, K, ONE, #1, 0")
+    if pair == "item":
+        regs.append(f"reg L state {1 + 3 * points}")
+        regs += [
+            f"table KIND {' '.join(str(('item', 'before', 'after', 'sign').index(out)) for _, out in kinds)}",
+            f"table RING {' '.join(str(ring) for ring, _ in kinds)}",
+            "reg o aux",
+            "reg r aux",
+            "reg z aux",
+        ]
+        word0.append("MOV L, #0")
+        guard += [
+            f"BR letter != #{MOVE_CENTRE}, apart",
+            "TAB o, KIND, b",
+            "BR o != #2, apart",
+            "TAB r, RING, b",
+            f"ADD z, ONE, r, #{points}, 0",
+            "ADD z, z, p, #1, 0",
+            "BR z == L, dead",
+            "apart:",
+        ]
+        after += [
+            "MOV L, #0",
+            "TAB o, KIND, b",
+            "BR o != #1, remembered",
+            "TAB r, RING, b",
+            f"ADD L, ONE, r, #{points}, 0",
+            "ADD L, L, p, #1, 0",
+            "remembered:",
+        ]
+    if slip == "free":
+        slipped.append(f"CHOOSE N, {st.PLACES}")
+    regs += ["reg p aux", "reg b aux", "reg y aux"]
+    slipped = slipped or ["MOV y, #0"]
+    letter = [
+        f"BR letter < #{MOVE_CENTRE - step}, dead",
+        f"BR letter >= #{MOVE_CENTRE + step + 1}, dead",
+        f"CHOOSE p, {points}",
+        f"CHOOSE b, {blocks}",
+        *guard,
+        "ADD N, N, letter, #1, 68",
+        f"ADD N, N, ONE, #{st.PLACES - MOVE_CENTRE}, 68",
+        *after,
+        f"ADD y, b, N, #{blocks}, 0",
+        f"ADD y, p, y, #{points}, 0",
+        "READ ZERO, T, y",
+        "BR ZERO == #0, done",
+        "dead:",
+        "FAIL",
+        "done:",
+    ]
+    code = [
+        ("segment", [f"CHOOSE N, {st.PLACES}"]),
+        ("line", [f"CHOOSE N, {st.PLACES}"] if line == "free" else []),
+        ("word0", word0),
+        ("letter", letter),
+        ("word", word),
+        ("slip", slipped),
+    ]
+    text = "slip block\n" + "\n".join(regs) + "\n"
+    text += "\n".join(f"{name}:\n" + "\n".join(f"  {x}" for x in lines) for name, lines in code if lines)
+    return asm.compile_program(asm.parse(text), budget=1 << 22)
+
+
 
 @dataclass(frozen=True)
 class Reader:
