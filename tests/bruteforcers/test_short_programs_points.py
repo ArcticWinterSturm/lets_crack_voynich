@@ -13,6 +13,7 @@ from box.wheel import geometry_vm
 from bruteforcers.short_programs import plant as pl
 from bruteforcers.short_programs import spans as sp
 from bruteforcers.short_programs import steps as st
+from bruteforcers.short_programs import sieves as sv
 from bruteforcers.short_programs import reading as rd
 
 SAMPLE = (
@@ -323,3 +324,15 @@ def test_program_0_on_the_middle_is_program_0():
 def pieces_of(wheel: st.Wheel, book: np.ndarray) -> np.ndarray:
     names = np.array(["|".join(p) for p in wheel.universe] + [""], dtype=object)
     return names[np.where(book >= 0, book, len(names) - 1)]
+
+
+def test_the_shape_sieve_on_words_of_its_own_reference():
+    reference = sv.Reference.of(["qokeedy", "qokedy", "daiin", "chol"] * 5)
+    words = [sv.glyphs_of(w) for w in ("qokeedy", "qokedy", "daiin", "xx")]
+    got = sv.shape(words, reference, 0.0)
+    assert got["real_words"] == 0.75
+    assert got["q_initial"] == 1.0
+    assert got["babble"] == round(1 / 3, 3)
+    assert sv.near(("a", "b", "c"), ("a", "c")) and not sv.near(("a", "b"), ("c", "d"))
+    kllmt, lost = sv.kllmt_plant(reference, [[3, 2]], list(range(10)), 1)
+    assert [len(w) for w in kllmt] == [3, 2] and lost == 0.0
