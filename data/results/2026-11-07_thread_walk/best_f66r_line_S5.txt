@@ -1,0 +1,40 @@
+{"text": "f66r:line", "walk": "S=5 pieces=2-4 pair=double line=free slip=free kind=cut points=3", "coverage": 0.8258, "walked per word": 4.781, "moves 0/1/2+": [0.286, 0.24, 0.474], "VM value = scan": true}
+{"settings tied per section": "1 .. 1.469 .. 4", "settings": ["setting 9: cut 2 (12|34), beak v r4:1 on f r2:8, disc turned +42.95 deg = +8.1 signs of the row", "setting 65: cut 2 (12|34), beak v r4:1 on @171; r2:64, disc turned -22.57 deg = -4.3 signs of the row", "setting 82: cut 2 (12|34), beak v r3:30 on @171; r2:13, disc turned +89.67 deg = +16.9 signs of the row", "setting 14: cut 2 (12|34), beak v r4:1 on @171; r2:13, disc turned +76.52 deg = +14.5 signs of the row", "setting 64: cut 2 (12|34), beak v r4:1 on @170; r2:63, disc turned -28.57 deg = -5.4 signs of the row", "setting 196: cut 2 (12|34), beak vo r3:20 on p r2:59, disc turned +80.00 deg = +15.1 signs of the row"]}
+{"reader": "per word written, under its section's setting", "words": 237, "readings median": 108.0, "readings one": 0.008, "free readings median": 63770.0, "free readings one": 0.0, "ties (more than one shortest between entry and exit)": 0.831}
+# pins section 0: pdaiin:p@r q3(+0) opchedy:p@m q3(+0) opchedy:ch@p q3(+1) chap:ch@p q3(+2) chap:p@r q3(+5) shddy:sh@d q2(+0) ypches:p@r q3(+18) ypches:ch@r q3(+0)
+# pins section 1: shekey:sh@172 q3(+9) qokeedar:q@l q4(+6) qokeedy:q@l q4(+10) qokal:q@d q4(+9) qokshd:q@d q4(+10) qokshd:sh@e q3(+4)
+# pins section 2: ykshedy:sh@e q4(+4) qokees:q@l q4(+14) okchody:ch@170 q3(+6) chekeey:ch@170 q3(+2) chedy:ch@171 q3(+1) chckhy:ch@170 q3(+1)
+# pins section 3: shdy:sh@170 q4(+0) chdy:ch@e q3(+1) chedy:ch@e q3(+2) qotedal:q@l q4(+3) qotey:q@l q4(+20)
+# pins section 4: qokeeody:q@d q4(+0) qokeody:q@d q4(+0) qokeody:q@d q4(+2) qokar:q@d q4(+2) sheky:sh@e q3(+4) qokeeody:q@d q4(+4)
+# pins section 5: qokeey:q@l q4(+0)
+# pins section 6: dsheol:sh@v q4(+1) sheodaiin:sh@v q4(+2)
+# pins section 7: qokeody:q@l q4(+12) qokshy:q@l q4(+10) qokshy:sh@171 q3(+5)
+# pins section 8: shky:sh@d q4(+25) qoky:q@d q4(+2) shekair:sh@r q4(+1) shdy:sh@s q3(+12)
+# pins section 9: shcthy:sh@e q4(+0) shedy:sh@e q4(+10) chetar:ch@p q4(+7) sheod:sh@e q4(+7) chckhey:ch@o q4(+3)
+# pins section 10: shor:sh@171 q2(+0) sheodal:sh@171 q2(+0) sholdy:sh@171 q2(+0) qopchy:q@l q4(+2) qoty:q@l q4(+4) chees:ch@f q1(+6)
+# pins section 11: qokchey:q@l q4(+0) qokchey:ch@169v q4(+8) cheky:ch@y q4(+1) dalshedy:sh@e q4(+15) chedy:ch@t q4(+5)
+# pins section 12: chky:ch@171 q2(+1)
+# pins section 13: pchof:p@r q3(+0) pchof:ch@e q2(+5) qotar:q@l q4(+5) chedy:ch@e q2(+4)
+# pins section 14: sheol:sh@171 q2(+0) shed:sh@171 q2(+4) ykesho:sh@f q2(+5) sheor:sh@r q4(+2) cheal:ch@172 q3(+6)
+# pins section 15: dorshedy:sh@e q4(+6) shedy:sh@e q4(+20) kcheody:ch@p q4(+9) chxar:ch@p q4(+6) cheor:ch@p q4(+11)
+# pins section 16: shor:sh@y q4(+0) shckheody:sh@e q4(+3) shedy:sh@k q4(+13) qokor:q@d q4(+6) shes:sh@k q4(+4)
+# pins section 17: psheody:p@r q3(+0) psheody:sh@e q2(+5) shofol:sh@r q4(+4) shedy:sh@e q2(+14) shedy:sh@e q2(+0)
+# pins section 18: cheody:ch@e q1(+38)
+# pins section 19: tosheo:sh@170 q4(+10) qokaldy:q@d q4(+10) qoky:q@d q4(+10)
+# pins section 20: chdy:ch@d q2(+25) shedy:sh@x q3(+22) chdy:ch@y q1(+1) shol:sh@e q2(+1)
+# pins section 21: sheody:sh@e q4(+5) shol:sh@169v q4(+5) qokeody:q@l q4(+8) chody:ch@170 q3(+8)
+# pins section 22: sshedy:sh@r q3(+2) sheocthy:sh@r q3(+12) lshedy:sh@e q4(+29) chokeey:ch@170 q1(+14) chekey:ch@o q2(+13) chey:ch@o q2(+8)
+# pins section 23: ysheeod:sh@y q4(+1) qotol:q@l q4(+4) qoky:q@d q4(+7) shey:sh@l q3(+4) dcheol:ch@k q2(+12) cheky:ch@k q2(+4) cheo:ch@o q2(+6)
+# pins section 24: shedy:sh@171 q3(+0) oteochey:ch@e q4(+2) lsheody:sh@171 q3(+2) qoky:q@d q4(+6)
+# pins section 25: sheor:sh@170 q2(+0) lpchees:p@r q3(+8) shecthy:sh@170 q2(+30)
+# pins section 26: sheol:sh@m q2(+0) qokedy:q@l q4(+1) lchey:ch@d q4(+11) qokaly:q@d q4(+2) shcthy:sh@169v q4(+7) qotal:q@l q4(+12)
+# pins section 27: qokey:q@l q4(+0) qokal:q@d q4(+5) cheoky:ch@k q4(+4) ykchdy:ch@k q4(+4) chody:ch@k q4(+10) sheody:sh@e q4(+9) qoky:q@d q4(+13)
+# pins section 28: sheeol:sh@169v q4(+6) lshedy:sh@e q4(+6) lchedy:ch@171 q1(+15) shekol:sh@v q3(+0)
+# pins section 29: sheol:sh@172 q2(+0) pchedy:p@r q3(+8) cphedy:p@r q3(+7)
+# pins section 30: shey:sh@p q3(+0) sheedy:sh@169v q3(+6) qokol:q@d q4(+4)
+# pins section 31: lchey:ch@169v q2(+1) chety:ch@p q4(+0) shekaly:sh@e q4(+7) shckhar:sh@e q4(+10)
+{"walk": "S=5 pieces=2-4 pair=double line=free slip=free kind=cut points=3", "coverage": 0.8258, "walked per word": 4.781, "dealt coverage": "0.6899 .. 0.808 .. 0.8711", "dealt p": 0.451, "dealt walked": "3.379 .. 4.372 .. 5.339", "dealt p walked": 0.882, "dealt z": 0.43, "dealt z walked": 1.02, "shuffled coverage": "0.8049 .. 0.826 .. 0.8432", "shuffled p": 0.619, "shuffled walked": "4.228 .. 4.729 .. 5.126", "shuffled p walked": 0.476, "shuffled z": 0.0, "shuffled z walked": 0.2}
+{"axis": "S=5 pieces=2-4 pair=item line=free slip=free kind=cut points=3", "coverage": 0.8258, "walked per word": 4.789, "dealt coverage": "0.7213 .. 0.793 .. 0.8467", "dealt p": 0.364, "dealt walked": "3.568 .. 4.204 .. 4.723", "dealt p walked": 1.0, "dealt z": 0.74, "dealt z walked": 1.78}
+{"axis": "S=5 pieces=2-4 pair=double line=free slip=stay kind=cut points=3", "coverage": 0.8118, "walked per word": 5.747, "dealt coverage": "0.662 .. 0.792 .. 0.8571", "dealt p": 0.429, "dealt walked": "4.448 .. 5.11 .. 6.314", "dealt p walked": 0.952, "dealt z": 0.39, "dealt z walked": 1.65}
+{"axis": "S=5 pieces=2-4 pair=double line=free slip=free kind=cut points=1", "coverage": 0.6864, "walked per word": 4.614, "dealt coverage": "0.5714 .. 0.627 .. 0.662", "dealt p": 0.048, "dealt walked": "3.817 .. 4.494 .. 5.189", "dealt p walked": 0.714, "dealt z": 2.11, "dealt z walked": 0.34}
+{"axis": "S=5 pieces=any pair=double line=free slip=free kind=cut points=3", "coverage": 0.878, "walked per word": 5.333, "dealt coverage": "0.7387 .. 0.873 .. 0.9443", "dealt p": 0.619, "dealt walked": "3.613 .. 4.937 .. 6.317", "dealt p walked": 0.81, "dealt z": 0.1, "dealt z walked": 0.62}

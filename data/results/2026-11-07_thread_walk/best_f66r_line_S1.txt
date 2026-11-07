@@ -1,0 +1,37 @@
+{"text": "f66r:line", "walk": "S=1 pieces=2-4 pair=double line=free slip=free kind=cut points=3", "coverage": 0.5679, "walked per word": 0.785, "moves 0/1/2+": [0.59, 0.41, 0.0], "VM value = scan": true}
+{"settings tied per section": "1 .. 1.938 .. 9", "settings": ["setting 8: cut 2 (12|34), beak v r4:1 on m r2:7, disc turned +37.88 deg = +7.2 signs of the row", "setting 4: cut 2 (12|34), beak v r4:1 on r r2:3, disc turned +17.65 deg = +3.3 signs of the row", "setting 82: cut 2 (12|34), beak v r3:30 on @171; r2:13, disc turned +89.67 deg = +16.9 signs of the row", "setting 138: cut 2 (12|34), beak vo r3:20 on l r2:1, disc turned +138.93 deg = +26.2 signs of the row", "setting 130: cut 2 (12|34), beak v r3:30 on t r2:61, disc turned -27.15 deg = -5.1 signs of the row", "setting 16: cut 2 (12|34), beak v r4:1 on e r2:15, disc turned +88.25 deg = +16.7 signs of the row"]}
+{"reader": "per word written, under its section's setting", "words": 163, "readings median": 9.0, "readings one": 0.117, "free readings median": 60429.0, "free readings one": 0.0, "ties (more than one shortest between entry and exit)": 0.718}
+# pins section 0: pdaiin:p@r q3(+0) opchedy:p@m q3(+1) opchedy:ch@p q3(+1) shddy:sh@y q4(+0)
+# pins section 1: qokeedar:q@l q4(+0)
+# pins section 2: okchody:ch@170 q3(+1) chekeey:ch@170 q3(+2) chedy:ch@171 q3(+1) chckhy:ch@170 q3(+1)
+# pins section 3: shdy:sh@e q2(+0) chdy:ch@s q4(+0) chedy:ch@s q4(+0)
+# pins section 4: qokeeody:q@d q4(+0) qokeody:q@d q4(+2) qokeody:q@d q4(+2) qokar:q@d q4(+2) qokeeody:q@d q4(+0)
+# pins section 6: dsheol:sh@v q4(+1) sheodaiin:sh@v q4(+2)
+# pins section 8: shky:sh@d q4(+2) qoky:q@d q4(+2)
+# pins section 9: shedy:sh@y q2(+1) sheod:sh@v q4(+1) shokaiir:sh@v q4(+2)
+# pins section 10: shor:sh@170 q2(+0) qokchedy:q@d q4(+1) qokchedy:ch@d q4(+0) chedaiir:ch@r q4(+1)
+# pins section 11: cheky:ch@169v q3(+0) chedy:ch@t q3(+2)
+# pins section 12: chky:ch@170 q2(+2)
+# pins section 13: pchof:p@r q3(+0) chedy:ch@e q4(+2)
+# pins section 14: sheol:sh@x q4(+0) chekchy:ch@171 q1(+0) chekchy:ch@171 q1(+2) ykesho:sh@t q2(+1) cheal:ch@171 q1(+0)
+# pins section 15: shedy:sh@k q1(+1)
+# pins section 16: shor:sh@171 q2(+0) shedy:sh@t q1(+1) shes:sh@e q4(+1)
+# pins section 17: shofol:sh@v q2(+0) shedy:sh@170 q2(+0) shedy:sh@170 q2(+0)
+# pins section 19: tosheo:sh@e q4(+0) qoky:q@d q4(+2)
+# pins section 20: chdy:ch@s q4(+0) shedy:sh@172 q1(+0) chdy:ch@s q4(+1) shol:sh@s q1(+0)
+# pins section 21: shol:sh@171 q2(+0) chody:ch@f q1(+0)
+# pins section 22: sheocthy:sh@y q2(+1) lshedy:sh@y q2(+2) chekey:ch@171 q1(+1) chey:ch@171 q1(+0)
+# pins section 23: qoteeod:q@l q4(+0) qotol:q@l q4(+0) qoky:q@d q4(+3) shey:sh@s q3(+0) cheky:ch@169v q2(+0)
+# pins section 24: shedy:sh@x q3(+1) oteochey:ch@169v q4(+3) lsheody:sh@s q4(+1)
+# pins section 25: tcheo:ch@171 q2(+1)
+# pins section 26: sheol:sh@169v q4(+1) lchey:ch@m q4(+2) shcthy:sh@171 q2(+0)
+# pins section 27: qokey:q@d q4(+0) cheoky:ch@171 q1(+1) chody:ch@f q1(+0) qoky:q@d q4(+1)
+# pins section 28: lchedy:ch@e q2(+3) shekol:sh@r q4(+0)
+# pins section 29: cphedy:p@r q3(+2)
+# pins section 30: shey:sh@m q3(+1) qokol:q@d q4(+1)
+# pins section 31: lchey:ch@r q2(+1) chety:ch@172 q3(+0) shckhar:sh@e q4(+0)
+{"walk": "S=1 pieces=2-4 pair=double line=free slip=free kind=cut points=3", "coverage": 0.5679, "walked per word": 0.785, "dealt coverage": "0.4913 .. 0.541 .. 0.5854", "dealt p": 0.118, "dealt walked": "0.582 .. 0.795 .. 1.019", "dealt p walked": 0.51, "dealt z": 1.23, "dealt z walked": -0.1, "shuffled coverage": "0.547 .. 0.564 .. 0.5784", "shuffled p": 0.476, "shuffled walked": "0.616 .. 0.773 .. 0.902", "shuffled p walked": 0.429, "shuffled z": 0.39, "shuffled z walked": 0.16}
+{"axis": "S=1 pieces=2-4 pair=item line=free slip=free kind=cut points=3", "coverage": 0.5645, "walked per word": 0.784, "dealt coverage": "0.4948 .. 0.545 .. 0.5784", "dealt p": 0.364, "dealt walked": "0.647 .. 0.791 .. 0.962", "dealt p walked": 0.545, "dealt z": 0.85, "dealt z walked": -0.07}
+{"axis": "S=1 pieces=2-4 pair=double line=free slip=stay kind=cut points=3", "coverage": 0.453, "walked per word": 1.154, "dealt coverage": "0.3972 .. 0.446 .. 0.4808", "dealt p": 0.524, "dealt walked": "0.858 .. 1.132 .. 1.376", "dealt p walked": 0.524, "dealt z": 0.27, "dealt z walked": 0.14}
+{"axis": "S=1 pieces=2-4 pair=double line=free slip=free kind=cut points=1", "coverage": 0.3833, "walked per word": 0.755, "dealt coverage": "0.338 .. 0.371 .. 0.3902", "dealt p": 0.333, "dealt walked": "0.515 .. 0.77 .. 0.982", "dealt p walked": 0.476, "dealt z": 0.88, "dealt z walked": -0.14}
+{"axis": "S=1 pieces=any pair=double line=free slip=free kind=cut points=3", "coverage": 0.6063, "walked per word": 0.874, "dealt coverage": "0.5401 .. 0.577 .. 0.6132", "dealt p": 0.143, "dealt walked": "0.615 .. 0.87 .. 1.042", "dealt p walked": 0.571, "dealt z": 1.48, "dealt z walked": 0.04}
