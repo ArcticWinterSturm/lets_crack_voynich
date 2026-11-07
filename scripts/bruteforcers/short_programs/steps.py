@@ -90,6 +90,8 @@ NP = 17
 CUTS = (("1234", 0), ("12|34", 2), ("123|4", 3))
 TURNING = {"12|34": (3, 4), "123|4": (4,)}
 THREADS = ("thread1", "thread2", "thread3", "thread4")
+CENTRE_STEPS = {"thread0": angle_rings.CENTRE_ARCS, "ray0": angle_rings.CENTRE_RAYS}
+CENTRE_TURN_AS = (4, 1, 2, 3, 4, 1, 4)
 QUARTER_JUMPS = {"next2": QUARTER, "prev2": -QUARTER, "opposite2": 2 * QUARTER}
 STEPS = ("below", "above", "opposite", *THREADS, *QUARTER_JUMPS, "next4", "prev4", "find1", "find3", "find4", "bench2")
 OUTPUTS = ("item", "sign", "run")
@@ -131,6 +133,8 @@ COST = {
     "thread2": 1,
     "thread3": 1,
     "thread4": 1,
+    "thread0": 1,
+    "ray0": 1,
     "next2": 1,
     "prev2": 1,
     "opposite2": 1,
@@ -227,6 +231,8 @@ class Program:
             "thread2": "niť rovnou na 2",
             "thread3": "niť rovnou na 3",
             "thread4": "niť rovnou na 4",
+            "thread0": "niť rovnou na nápis středu podél oblouku",
+            "ray0": "niť podél paprsku středu, nápis od středu ven",
             "next2": "týž znak na 2 v dalším kvadrantu",
             "prev2": "týž znak na 2 v předchozím kvadrantu",
             "opposite2": "týž znak na 2 v protějším kvadrantu",
@@ -423,7 +429,7 @@ def goes_through_another_ring(steps: tuple[str, ...]) -> bool:
     """
     ring = ROW_RING
     for step in steps:
-        if step in THREADS or step.startswith("find"):
+        if step in THREADS or step in CENTRE_STEPS or step.startswith("find"):
             ring = int(step[-1])
         elif step == "below":
             ring += 1
@@ -467,6 +473,9 @@ class Wheel:
     `rotation` and `describe`; two_turns.py), the universe of pieces stays the same. points: the point of the thread
     inside the row's sign as the scribe's choice at every letter (POINTS, the module's "Point"); None the aim's one.
     rings: another wheel by angle than the drawn one (angle_rings.dealt, the null of a dealt wheel); None the drawn.
+    centre: the inscriptions of the centre as two more rings (angle_rings.centre: the arcs, ring 0, and the rays, ring
+    6), the outputs of the steps thread0 and ray0; they turn with the innermost disc (CENTRE_TURN_AS). Without it the
+    wheel, its universe and its books are what they were.
 
     Raises:
         ValueError: An unknown aim or point, a point given twice, or points with the aim start or end (the aim then
@@ -480,6 +489,7 @@ class Wheel:
         positions: tuple | None = None,
         points: tuple[str, ...] | None = None,
         rings: dict[int, angle_rings.Ring] | None = None,
+        centre: bool = False,
     ) -> None:
         if aim not in AIMS:
             raise ValueError(f"aim is one of {AIMS}, not {aim!r}")
@@ -492,9 +502,14 @@ class Wheel:
         self.points = points
         self.settings = settings() if positions is None else positions
         self.rings = angle_rings.load() if rings is None else rings
+        self.centre = centre
+        if centre:
+            self.rings = {**self.rings, **angle_rings.centre()}
         self.row = list(self.rings[ROW_RING].texts[:QUARTER])
         self.universe: dict[tuple[str, ...], int] = {}
         self.shift = shifts_of(self.settings)
+        if centre:
+            self.shift = self.shift[:, CENTRE_TURN_AS][:, :, CENTRE_TURN_AS]
         self.item_id = {k: np.array([self.piece(signs) for signs in r.signs]) for k, r in self.rings.items()}
         width = max(len(signs) for r in self.rings.values() for signs in r.signs)
         self.sign_id = {}
@@ -721,6 +736,15 @@ def apply(wheel: Wheel, pos: Position, step: str) -> Position:
         return out
     if step in THREADS:
         target = int(step[-1])
+        out.alive &= pos.ring != target
+        for ring in np.unique(pos.ring[out.alive]).tolist():
+            m = out.alive & (pos.ring == ring)
+            cross(wheel, out, m, target, pos.cell[m] - wheel.shift[pos.setting[m], target, ring])
+        return out
+    if step in CENTRE_STEPS:
+        if not wheel.centre:
+            raise ValueError(f"{step}: a wheel without the centre (Wheel(centre=True))")
+        target = CENTRE_STEPS[step]
         out.alive &= pos.ring != target
         for ring in np.unique(pos.ring[out.alive]).tolist():
             m = out.alive & (pos.ring == ring)

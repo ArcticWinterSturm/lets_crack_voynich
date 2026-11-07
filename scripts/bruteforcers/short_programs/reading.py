@@ -143,6 +143,135 @@ def compiled(n_settings: int, choices: int) -> asm.Compiled:
     return asm.compile_program(asm.parse(text), budget=BUDGET)
 
 
+SCOPES = ("letter", "word")
+BLOCK_RULES = ("one", "free", "word", "section", "first_rest")
+
+
+@functools.cache
+def blocks_reader(
+    n_settings: int, blocks: int, quarters: int, points: int, rule: str, quarter_scope: str, point_scope: str
+) -> asm.Compiled:
+    """
+    The reading program of a code book of blocks, [settings, 17, blocks x quarters x points], the column of a cell
+    ((b x quarters + q) x points + p): a block is one program's book (an output ring and a cut, side by side), q the
+    quarter of the letter's sign on the row, p the point of the thread in it. The setting is chosen at a section's
+    start. q and p are chosen per letter (scope `letter`) or once a word and held by the state through the word (scope
+    `word`, chosen in WORD0; the next word chooses again). The block by the rule (BLOCK_RULES): `one` the only block,
+    `free` per letter, `word` one a word, `section` one a section, `first_rest` the first letter of a word from block A
+    and the others from block Z, A and Z held by the section (f66r 1/4, I290: qok from ring 1 cut before the thread,
+    eeody from ring 4 after it). The letter block's choices decode with the first CHOOSE fastest: q (scope letter), p
+    (scope letter), b (rule free).
+
+    Raises:
+        ValueError: An unknown rule or scope.
+    """
+    if rule not in BLOCK_RULES or quarter_scope not in SCOPES or point_scope not in SCOPES:
+        raise ValueError(f"rule one of {BLOCK_RULES}, scopes one of {SCOPES}: {rule!r} {quarter_scope!r} {point_scope!r}")
+
+    cols = blocks * quarters * points
+    regs = [f"reg T state {n_settings}"]
+    segment = [f"CHOOSE T, {n_settings}"]
+    word0, letter = [], []
+    if quarter_scope == "word":
+        regs.append(f"reg Q state {quarters}")
+        word0.append(f"CHOOSE Q, {quarters}")
+        letter.append("MOV q, Q")
+    else:
+        letter.append(f"CHOOSE q, {quarters}")
+    if point_scope == "word":
+        regs.append(f"reg P state {points}")
+        word0.append(f"CHOOSE P, {points}")
+        letter.append("MOV p, P")
+    else:
+        letter.append(f"CHOOSE p, {points}")
+    more_regs, more_segment, more_word0, more_letter = block_code(rule, blocks)
+    regs += more_regs
+    segment += more_segment
+    word0 += more_word0
+    letter += more_letter
+    regs += ["reg q aux", "reg p aux", "reg b aux", "reg x aux"]
+    letter += [
+        f"ADD x, q, b, #{quarters}, 0",
+        f"ADD x, p, x, #{points}, 0",
+        f"ADD x, x, letter, #{cols}, 0",
+        "READ ZERO, T, x",
+    ]
+    blocks_text = [("segment", segment), ("word0", word0), ("letter", letter)]
+    text = "\n".join(regs) + "\n" + "\n".join(f"{name}:\n" + "\n".join(f"  {x}" for x in code) for name, code in blocks_text if code)
+    return asm.compile_program(asm.parse(text), budget=1 << 20)
+
+
+def block_code(rule: str, blocks: int) -> tuple[list[str], list[str], list[str], list[str]]:
+    """Registers, SEGMENT, WORD0 and LETTER lines that put the block of a letter into b (blocks_reader's rules)."""
+    if rule == "one":
+        return [], [], [], ["MOV b, #0"]
+    if rule == "free":
+        return [], [], [], [f"CHOOSE b, {blocks}"]
+    if rule in ("word", "section"):
+        choose = [f"CHOOSE B, {blocks}"]
+        return [f"reg B state {blocks}"], choose if rule == "section" else [], choose if rule == "word" else [], ["MOV b, B"]
+    return (
+        [f"reg A state {blocks}", f"reg Z state {blocks}", "reg F state 2"],
+        [f"CHOOSE A, {blocks}", f"CHOOSE Z, {blocks}"],
+        ["MOV F, #1"],
+        ["BR F == #0, rest", "MOV b, A", "BR ZERO == #0, chosen", "rest:", "MOV b, Z", "chosen:", "MOV F, #0"],
+    )
+
+
+def offset_word0() -> list[str]:
+    """WORD0 of a reader with a rule of the offset: the input `go` (the rule says step before this word) moves O by STEP."""
+    return ["BR go == #0, kept", "ADD O, O, STEP, #1, 68", "kept:", "MOV x, #0"]
+
+
+@functools.cache
+def offset_reader(n_settings: int, blocks: int, points: int, rule: str) -> asm.Compiled:
+    """
+    The reading program of a code book of blocks [settings, 17, blocks x 4 x points] (blocks_reader's layout) under a
+    rule of the offset (the brief of positions, 7 Nov 2026, RemoteFox: "půjde po čtvrtkách a půlkách, nebo po znacích
+    nadtím a podtím"): the scribe lays the thread of letter x on the place (x + O) mod 68 of the row, the place p
+    standing for the sign p mod 17 in the quarter p // 17 (O = 17 q is the copy q of blocks_reader); the point P and
+    the setting T are holes, held by the section (a table of SEGMENT is states x choices of it, so choosing them there
+    would square it: the caller reads every (T, P) and keeps the best). O is chosen at a section's start; before a word
+    whose WORD0 input `go` is 1 (the rule's step falls there: every k words, or a new line) O moves by the hole STEP
+    (mod 68: 1, 67, 17, 51, 34). Holes in this order: T, P, STEP.
+    The block by the rule (BLOCK_RULES). No choice is left to a letter but the block under `free`.
+
+    Raises:
+        ValueError: An unknown rule.
+    """
+    if rule not in BLOCK_RULES:
+        raise ValueError(f"rule one of {BLOCK_RULES}, not {rule!r}")
+
+    cols = blocks * st.QUARTERS * points
+    regs, segment, word0, letter = block_code(rule, blocks)
+    regs = [f"reg T hole {n_settings}", f"reg P hole {points}", "reg STEP hole 68", "reg O state 68", "input go 1", *regs]
+    regs += [
+        "reg b aux",
+        "reg x aux",
+        "reg s aux",
+        "reg q aux",
+        "reg y aux",
+        f"table SIGN {' '.join(str(p % 17) for p in range(68))}",
+        f"table QUARTER {' '.join(str(p // 17) for p in range(68))}",
+    ]
+    segment = ["CHOOSE O, 68", *segment]
+    word0 = offset_word0() + word0
+    letter = [
+        *letter,
+        "ADD x, letter, O, #1, 68",
+        "TAB s, SIGN, x",
+        "TAB q, QUARTER, x",
+        f"ADD y, q, b, #{st.QUARTERS}, 0",
+        f"ADD y, P, y, #{points}, 0",
+        f"ADD y, y, s, #{cols}, 0",
+        "READ ZERO, T, y",
+    ]
+    code = [("segment", segment), ("word0", word0), ("letter", letter)]
+    text = "\n".join(regs) + "\n" + "\n".join(f"{name}:\n" + "\n".join(f"  {x}" for x in lines) for name, lines in code)
+    return asm.compile_program(asm.parse(text), budget=1 << 22)
+
+
+
 @dataclass(frozen=True)
 class Reader:
     """How a book is read: under a walk, or with `any`'s choices each with a share, or as a book of cuts."""
@@ -575,18 +704,26 @@ class Coverage:
 
     def per_setting(self, book: np.ndarray) -> np.ndarray:
         """[settings, sections]: the words every setting can write, the state and the order of the letters aside."""
+        by_word = self.written(book)[:, self.word_type]
+        return np.stack([by_word[:, a:b].sum(1) for a, b in zip(self.bounds, self.bounds[1:])], axis=1)
+
+    def written(self, book: np.ndarray) -> np.ndarray:
+        """[settings, word types]: whether a setting can write the type at all, with any letters and choices."""
         has = np.zeros((book.shape[0], self.size), dtype=bool)
         s, letter, choice = np.nonzero(book >= 0)
         has[s, book[s, letter, choice]] = True
-        written = np.zeros((book.shape[0], len(self.types)), dtype=bool)
+        return self.written_by(has)
+
+    def written_by(self, has: np.ndarray) -> np.ndarray:
+        """[settings, word types] from has [settings, pieces]: the pieces every setting can write."""
+        written = np.zeros((has.shape[0], len(self.types)), dtype=bool)
         for ty, (end, spans) in enumerate(self.types):
-            reach = np.zeros((book.shape[0], end + 1), dtype=bool)
+            reach = np.zeros((has.shape[0], end + 1), dtype=bool)
             reach[:, 0] = True
             for a, b, piece in spans:
                 reach[:, b] |= reach[:, a] & has[:, piece]
             written[:, ty] = reach[:, end]
-        by_word = written[:, self.word_type]
-        return np.stack([by_word[:, a:b].sum(1) for a, b in zip(self.bounds, self.bounds[1:])], axis=1)
+        return written
 
     def paths(self, book: np.ndarray) -> np.ndarray:
         """
@@ -620,7 +757,10 @@ class Coverage:
         for a, b, piece in sorted(spans):
             if not reach[a] or piece not in letters or len(reach[b]) > cap:
                 continue
-            reach[b] |= {t + (x,) for t in reach[a] for x in letters[piece]}
+            for t in reach[a]:
+                reach[b].update(t + (x,) for x in letters[piece])
+                if len(reach[b]) > cap:
+                    break
         return min(len(reach[end]), cap + 1)
 
 

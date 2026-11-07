@@ -1,0 +1,242 @@
+{"text": "f66r:line", "config": "R2/thread1+item|thread1+before|thread1+after|thread3+item|thread3+before|thread3+after|thread4+item|thread4+before|thread4+after|thread0+item|thread0+before|thread0+after|ray0+item/word/q:rule/p:rule", "rule": "k=6 step=+34", "coverage": 0.411, "readings_median": 9.0, "readings_one": 0.076, "ties": 0.383, "a_shared": 0.341}
+== f66r:line section 4: cut 2 (12|34), beak v r4:1 on l r2:1
+    qokeeody  not written under this rule (a slip)
+     qokeody  [letter k +46 -> l place 52 q4 start -> ring 1 before: q] [letter d +46 -> y place 48 q3 start -> ring 1 before: oke] [letter @169;v +46 -> v place 55 q4 start -> ring 1 before: o] [letter @172; +46 -> s place 62 q4 start -> ring 1 before: dy (tie)]
+     qokeody  [letter k +46 -> l place 52 q4 start -> ring 1 before: q] [letter d +46 -> y place 48 q3 start -> ring 1 before: oke] [letter @169;v +46 -> v place 55 q4 start -> ring 1 before: o] [letter @172; +46 -> s place 62 q4 start -> ring 1 before: dy (tie)]
+       qokar  [letter k +46 -> l place 52 q4 start -> ring 1 item: qokar (tie)]
+       sheky  [letter t +46 -> x place 56 q4 start -> ring 4 item: sheky (tie)]
+    qokeeody  not written under this rule (a slip)
+       okedy  [letter l +12 -> @171; place 13 q1 start -> ring 3 before: oke] [letter m +12 -> d place 19 q2 start -> ring 3 before: d] [letter s +12 -> k place 23 q2 start -> ring 3 before: y]
+      kodary  not written under this rule (a slip)
+{"text": "f58r:paragraph", "config": "R2/thread1+item|thread1+before|thread1+after|thread3+item|thread3+before|thread3+after|thread4+item|thread4+before|thread4+after|thread0+item|thread0+before|thread0+after|ray0+item/word/q:rule/p:rule", "rule": "k=6 step=+34", "coverage": 0.303, "readings_median": 16.0, "readings_one": 0.071, "ties": 0.512, "a_shared": 0.326}
+== f58r:paragraph section 0: cut 2 (12|34), beak v r4:1 on o r2:0
+         kor  not written under this rule (a slip)
+      cholfy  not written under this rule (a slip)
+     shofchy  not written under this rule (a slip)
+   otoralchy  not written under this rule (a slip)
+    chofchol  not written under this rule (a slip)
+       sholy  not written under this rule (a slip)
+       otaly  [letter @171; +15 -> s place 28 q2 middle -> ring 4 before: o (tie)] [letter @172; +15 -> y place 31 q2 middle -> ring 4 before: t (tie)] [letter s +15 -> @169;v place 26 q2 middle -> ring 4 before: a] [letter l +15 -> @172; place 16 q1 middle -> ring 4 before: l (tie)] [letter o +15 -> e place 15 q1 middle -> ring 4 before: y (tie)]
+         dal  not written under this rule (a slip)
+           m  [letter r +15 -> l place 18 q2 middle -> ring 1 after: m]
+     dshodal  not written under this rule (a slip)
+          or  [letter @171; +15 -> s place 28 q2 middle -> ring 4 item: o (tie)] [letter m +15 -> x place 22 q2 middle -> ring 4 item: r (tie)]
+        ckhy  not written under this rule (a slip)
+     olchear  not written under this rule (a slip)
+        char  not written under this rule (a slip)
+         tal  [letter @171; +49 -> s place 62 q4 middle -> ring 3 after: tal]
+        ytal  not written under this rule (a slip)
+        ytar  not written under this rule (a slip)
+    olchokal  not written under this rule (a slip)
+     ykechod  not written under this rule (a slip)
+    dalaldam  not written under this rule (a slip)
+        ytam  not written under this rule (a slip)
+       choty  not written under this rule (a slip)
+       otchy  not written under this rule (a slip)
+       otaly  [letter @171; +15 -> s place 28 q2 middle -> ring 4 before: o (tie)] [letter @172; +15 -> y place 31 q2 middle -> ring 4 before: t (tie)] [letter s +15 -> @169;v place 26 q2 middle -> ring 4 before: a] [letter l +15 -> @172; place 16 q1 middle -> ring 4 before: l (tie)] [letter o +15 -> e place 15 q1 middle -> ring 4 before: y (tie)]
+       shoty  not written under this rule (a slip)
+           s  [letter y +49 -> @170; place 63 q4 middle -> ring 1 after: s]
+       dshor  not written under this rule (a slip)
+      sholar  not written under this rule (a slip)
+        aiin  [letter @169;v +49 -> m place 58 q4 middle -> ring 3 after: aiin]
+      shalom  not written under this rule (a slip)
+       shaly  not written under this rule (a slip)
+      dalchy  not written under this rule (a slip)
+       oteom  not written under this rule (a slip)
+         dal  not written under this rule (a slip)
+   sholalaim  not written under this rule (a slip)
+         qor  not written under this rule (a slip)
+    dchairam  not written under this rule (a slip)
+        otar  [letter y +49 -> @170; place 63 q4 middle -> centre arcs before: otar]
+        otar  [letter y +49 -> @170; place 63 q4 middle -> centre arcs before: otar]
+        char  not written under this rule (a slip)
+          ar  [letter l +49 -> @172; place 50 q3 middle -> ring 3 after: ar]
+          al  [letter d +49 -> o place 51 q4 middle -> ring 4 after: al (tie)]
+        char  [letter y +15 -> @170; place 29 q2 middle -> ring 3 before: ch] [letter t +15 -> f place 25 q2 middle -> ring 3 before: ar]
+          ar  [letter x +15 -> r place 20 q2 middle -> ring 3 after: ar]
+         ary  [letter s +15 -> @169;v place 26 q2 middle -> ring 4 item: ar (tie)] [letter o +15 -> e place 15 q1 middle -> ring 4 item: y (tie)]
+      ytalar  [letter o +15 -> e place 15 q1 middle -> ring 4 before: y (tie)] [letter @172; +15 -> y place 31 q2 middle -> ring 4 before: t (tie)] [letter s +15 -> @169;v place 26 q2 middle -> ring 4 before: a] [letter l +15 -> @172; place 16 q1 middle -> ring 4 before: l (tie)] [letter @170; +15 -> t place 27 q2 middle -> ring 4 before: ar (tie)]
+        cham  not written under this rule (a slip)
+     torchey  not written under this rule (a slip)
+      otaiin  [letter @171; +49 -> s place 62 q4 middle -> ring 3 before: ot] [letter @170; +49 -> t place 61 q4 middle -> ring 3 before: aiin (tie)]
+       chary  not written under this rule (a slip)
+      oteory  not written under this rule (a slip)
+        otal  [letter @171; +49 -> s place 62 q4 middle -> ring 3 item: otal]
+     dalchor  not written under this rule (a slip)
+       ykeey  not written under this rule (a slip)
+     choltam  not written under this rule (a slip)
+       saiin  [letter @170; +15 -> t place 27 q2 middle -> ring 3 after: s (tie)] [letter e +15 -> @171; place 30 q2 middle -> ring 3 after: aiin]
+    cholkeey  not written under this rule (a slip)
+         dal  not written under this rule (a slip)
+        shom  [letter v +15 -> d place 19 q2 middle -> ring 1 after: sh (tie)] [letter l +15 -> @172; place 16 q1 middle -> ring 1 after: o (tie)] [letter r +15 -> l place 18 q2 middle -> ring 1 after: m]
+    sholteol  not written under this rule (a slip)
+     ytalody  not written under this rule (a slip)
+        otey  not written under this rule (a slip)
+      cheoly  not written under this rule (a slip)
+           o  [letter s +49 -> @169;v place 60 q4 middle -> centre arcs before: o]
+        tchy  not written under this rule (a slip)
+   toleeshal  not written under this rule (a slip)
+      oleeam  not written under this rule (a slip)
+       dalor  not written under this rule (a slip)
+         chy  [letter y +15 -> @170; place 29 q2 middle -> ring 3 before: ch] [letter m +15 -> x place 22 q2 middle -> ring 3 before: y]
+    oteodchy  not written under this rule (a slip)
+     yteochy  not written under this rule (a slip)
+   oteykaldy  not written under this rule (a slip)
+        alam  [letter f +49 -> k place 57 q4 middle -> ring 1 after: al] [letter l +49 -> @172; place 50 q3 middle -> ring 1 after: am]
+    sholaiin  not written under this rule (a slip)
+       cheey  not written under this rule (a slip)
+   yteodaiin  not written under this rule (a slip)
+        qoar  not written under this rule (a slip)
+        aiin  [letter @169;v +49 -> m place 58 q4 middle -> ring 3 after: aiin]
+       arary  [letter s +15 -> @169;v place 26 q2 middle -> ring 4 item: ar (tie)] [letter s +15 -> @169;v place 26 q2 middle -> ring 4 item: ar (tie)] [letter o +15 -> e place 15 q1 middle -> ring 4 item: y (tie)]
+       sheey  not written under this rule (a slip)
+       daiin  not written under this rule (a slip)
+           e  not written under this rule (a slip)
+        alam  not written under this rule (a slip)
+         tal  [letter @172; +15 -> y place 31 q2 middle -> ring 4 before: t (tie)] [letter s +15 -> @169;v place 26 q2 middle -> ring 4 before: a] [letter l +15 -> @172; place 16 q1 middle -> ring 4 before: l (tie)]
+          ar  [letter l +49 -> @172; place 50 q3 middle -> ring 3 after: ar]
+          am  [letter l +49 -> @172; place 50 q3 middle -> ring 1 after: am]
+        shar  not written under this rule (a slip)
+    chepchey  not written under this rule (a slip)
+        otar  [letter y +49 -> @170; place 63 q4 middle -> centre arcs before: otar]
+        aldy  [letter d +49 -> o place 51 q4 middle -> ring 4 after: al (tie)] [letter @170; +49 -> t place 61 q4 middle -> ring 4 after: dy]
+   otalcheam  not written under this rule (a slip)
+     qokaiin  not written under this rule (a slip)
+         ote  not written under this rule (a slip)
+          sy  [letter y +15 -> @170; place 29 q2 middle -> ring 4 item: s (tie)] [letter o +15 -> e place 15 q1 middle -> ring 4 item: y (tie)]
+    qocphody  not written under this rule (a slip)
+     qokalam  not written under this rule (a slip)
+     chairal  not written under this rule (a slip)
+    qoetaiin  not written under this rule (a slip)
+      otalal  not written under this rule (a slip)
+       dalor  [letter v +49 -> d place 53 q4 middle -> ring 3 after: dal (tie)] [letter @172; +49 -> y place 65 q4 middle -> ring 3 after: o] [letter d +49 -> o place 51 q4 middle -> ring 3 after: r]
+        orar  [letter @172; +49 -> y place 65 q4 middle -> ring 3 after: o] [letter d +49 -> o place 51 q4 middle -> ring 3 after: r] [letter l +49 -> @172; place 50 q3 middle -> ring 3 after: ar]
+       shoar  not written under this rule (a slip)
+          ar  [letter x +15 -> r place 20 q2 middle -> ring 3 after: ar]
+     choldal  not written under this rule (a slip)
+    otalchal  not written under this rule (a slip)
+         dal  not written under this rule (a slip)
+      choldy  not written under this rule (a slip)
+      okalys  [letter @171; +15 -> s place 28 q2 middle -> ring 4 before: o (tie)] [letter d +15 -> o place 17 q2 middle -> ring 4 before: k (tie)] [letter s +15 -> @169;v place 26 q2 middle -> ring 4 before: a] [letter l +15 -> @172; place 16 q1 middle -> ring 4 before: l (tie)] [letter o +15 -> e place 15 q1 middle -> ring 4 before: y (tie)] [letter y +15 -> @170; place 29 q2 middle -> ring 4 before: s (tie)]
+     airaldy  not written under this rule (a slip)
+        shar  not written under this rule (a slip)
+        ytar  not written under this rule (a slip)
+      sheear  not written under this rule (a slip)
+     cheoldy  not written under this rule (a slip)
+       ykeol  not written under this rule (a slip)
+       cheal  not written under this rule (a slip)
+      cheody  not written under this rule (a slip)
+        chal  not written under this rule (a slip)
+      chaiin  not written under this rule (a slip)
+          ol  [letter k +15 -> v place 21 q2 middle -> ring 1 after: ol]
+         oly  [letter @171; +15 -> s place 28 q2 middle -> ring 4 item: o (tie)] [letter l +15 -> @172; place 16 q1 middle -> ring 4 item: l (tie)] [letter o +15 -> e place 15 q1 middle -> ring 4 item: y (tie)]
+      sharam  not written under this rule (a slip)
+       okair  not written under this rule (a slip)
+    chekaiin  not written under this rule (a slip)
+     ytchaly  not written under this rule (a slip)
+     dalchal  not written under this rule (a slip)
+        ykal  not written under this rule (a slip)
+      okalal  [letter @171; +15 -> s place 28 q2 middle -> ring 4 before: o (tie)] [letter d +15 -> o place 17 q2 middle -> ring 4 before: k (tie)] [letter s +15 -> @169;v place 26 q2 middle -> ring 4 before: a] [letter l +15 -> @172; place 16 q1 middle -> ring 4 before: l (tie)] [letter s +15 -> @169;v place 26 q2 middle -> ring 4 before: a] [letter l +15 -> @172; place 16 q1 middle -> ring 4 before: l (tie)]
+         oly  [letter @171; +15 -> s place 28 q2 middle -> ring 4 item: o (tie)] [letter l +15 -> @172; place 16 q1 middle -> ring 4 item: l (tie)] [letter o +15 -> e place 15 q1 middle -> ring 4 item: y (tie)]
+        chal  not written under this rule (a slip)
+       daiir  [letter y +15 -> @170; place 29 q2 middle -> ring 1 item: daiir (tie)]
+        shal  not written under this rule (a slip)
+      qopaim  not written under this rule (a slip)
+     cholaly  not written under this rule (a slip)
+          dy  [letter @170; +49 -> t place 61 q4 middle -> ring 4 after: dy]
+       shedy  not written under this rule (a slip)
+== f58r:paragraph section 1: cut 2 (12|34), beak v r4:1 on l r2:1
+     typchey  not written under this rule (a slip)
+          ar  [letter x +16 -> v place 21 q2 middle -> ring 3 after: ar]
+         air  not written under this rule (a slip)
+      ytashy  not written under this rule (a slip)
+    qotyshey  not written under this rule (a slip)
+       pchdy  not written under this rule (a slip)
+      dshaly  not written under this rule (a slip)
+      pydaly  not written under this rule (a slip)
+       choky  not written under this rule (a slip)
+         opy  not written under this rule (a slip)
+           y  [letter f +50 -> m place 58 q4 middle -> ring 4 after: y]
+     sholshy  not written under this rule (a slip)
+      qotoly  not written under this rule (a slip)
+       daiin  [letter y +16 -> @171; place 30 q2 middle -> ring 3 after: daiin]
+        ykal  [letter e +16 -> y place 31 q2 middle -> ring 4 before: y (tie)] [letter d +16 -> l place 18 q2 middle -> ring 4 before: k (tie)] [letter s +16 -> t place 27 q2 middle -> ring 4 before: a] [letter l +16 -> o place 17 q2 middle -> ring 4 before: l (tie)]
+     dalchdy  not written under this rule (a slip)
+        qoky  not written under this rule (a slip)
+         dal  [letter r +16 -> d place 19 q2 middle -> ring 3 before: d] [letter @169;v +16 -> f place 25 q2 middle -> ring 3 before: a] [letter o +16 -> @172; place 16 q1 middle -> ring 3 before: l]
+     ytchody  not written under this rule (a slip)
+           s  [letter @171; +50 -> @170; place 63 q4 middle -> ring 1 after: s]
+     olaraly  not written under this rule (a slip)
+       darar  [letter f +50 -> m place 58 q4 middle -> ring 1 after: d (tie)] [letter r +50 -> d place 53 q4 middle -> ring 1 after: ar] [letter r +50 -> d place 53 q4 middle -> ring 1 after: ar]
+        shol  not written under this rule (a slip)
+    cholraly  not written under this rule (a slip)
+    cholaiin  not written under this rule (a slip)
+      odaiin  not written under this rule (a slip)
+       chaly  not written under this rule (a slip)
+       dalar  not written under this rule (a slip)
+        aiin  not written under this rule (a slip)
+        okal  [letter @171; +16 -> @170; place 29 q2 middle -> ring 4 before: o (tie)] [letter d +16 -> l place 18 q2 middle -> ring 4 before: k (tie)] [letter s +16 -> t place 27 q2 middle -> ring 4 before: a] [letter l +16 -> o place 17 q2 middle -> ring 4 before: l (tie)]
+        otal  [letter @171; +50 -> @170; place 63 q4 middle -> ring 3 item: otal]
+       todal  [letter o +50 -> @172; place 50 q3 middle -> ring 4 after: todal]
+       qotey  not written under this rule (a slip)
+       chaly  not written under this rule (a slip)
+         dal  [letter l +50 -> o place 51 q4 middle -> ring 4 after: dal (tie)]
+     qokaldy  [letter r +50 -> d place 53 q4 middle -> ring 1 before: qoka] [letter @169;v +50 -> f place 59 q4 middle -> ring 1 before: l (tie)] [letter @170; +50 -> s place 62 q4 middle -> ring 1 before: dy (tie)]
+       otary  [letter @171; +16 -> @170; place 29 q2 middle -> ring 4 item: o (tie)] [letter @172; +16 -> e place 32 q2 middle -> ring 4 item: t (tie)] [letter s +16 -> t place 27 q2 middle -> ring 4 item: ar (tie)] [letter e +16 -> y place 31 q2 middle -> ring 4 item: y (tie)]
+      okalal  [letter @171; +16 -> @170; place 29 q2 middle -> ring 4 before: o (tie)] [letter d +16 -> l place 18 q2 middle -> ring 4 before: k (tie)] [letter s +16 -> t place 27 q2 middle -> ring 4 before: a] [letter l +16 -> o place 17 q2 middle -> ring 4 before: l (tie)] [letter s +16 -> t place 27 q2 middle -> ring 4 before: a] [letter l +16 -> o place 17 q2 middle -> ring 4 before: l (tie)]
+       shees  not written under this rule (a slip)
+        chal  not written under this rule (a slip)
+      ochaly  not written under this rule (a slip)
+   ysheockhy  not written under this rule (a slip)
+      olchey  not written under this rule (a slip)
+     oleesey  not written under this rule (a slip)
+      alaiin  not written under this rule (a slip)
+      olkeal  not written under this rule (a slip)
+       daldy  [letter l +50 -> o place 51 q4 middle -> ring 4 after: dal (tie)] [letter @170; +50 -> s place 62 q4 middle -> ring 4 after: dy (tie)]
+      otalar  [letter @172; +50 -> e place 66 q4 middle -> ring 3 after: o] [letter @171; +50 -> @170; place 63 q4 middle -> ring 3 after: tal] [letter l +50 -> o place 51 q4 middle -> ring 3 after: ar]
+          ar  [letter x +16 -> v place 21 q2 middle -> ring 3 after: ar]
+     arodaom  not written under this rule (a slip)
+      tcheos  not written under this rule (a slip)
+      ycheor  not written under this rule (a slip)
+      sheain  not written under this rule (a slip)
+        okey  not written under this rule (a slip)
+     qotaily  not written under this rule (a slip)
+       daiin  [letter @169;v +50 -> f place 59 q4 middle -> ring 3 item: daiin]
+         chy  not written under this rule (a slip)
+     cholkor  not written under this rule (a slip)
+      olkeol  not written under this rule (a slip)
+         oty  not written under this rule (a slip)
+      dcholy  not written under this rule (a slip)
+        ytar  [letter e +16 -> y place 31 q2 middle -> ring 4 item: y (tie)] [letter @172; +16 -> e place 32 q2 middle -> ring 4 item: t (tie)] [letter s +16 -> t place 27 q2 middle -> ring 4 item: ar (tie)]
+        chol  not written under this rule (a slip)
+         dal  [letter r +16 -> d place 19 q2 middle -> ring 3 before: d] [letter @169;v +16 -> f place 25 q2 middle -> ring 3 before: a] [letter o +16 -> @172; place 16 q1 middle -> ring 3 before: l]
+      qoaiir  not written under this rule (a slip)
+    chalolky  not written under this rule (a slip)
+        osal  not written under this rule (a slip)
+      chotam  not written under this rule (a slip)
+        chal  not written under this rule (a slip)
+      olseem  not written under this rule (a slip)
+        shol  not written under this rule (a slip)
+      aleedy  not written under this rule (a slip)
+      chotar  not written under this rule (a slip)
+       okeal  not written under this rule (a slip)
+      sheody  not written under this rule (a slip)
+   qokalchar  not written under this rule (a slip)
+        otal  [letter @171; +16 -> @170; place 29 q2 middle -> ring 4 before: o (tie)] [letter @172; +16 -> e place 32 q2 middle -> ring 4 before: t (tie)] [letter s +16 -> t place 27 q2 middle -> ring 4 before: a] [letter l +16 -> o place 17 q2 middle -> ring 4 before: l (tie)]
+       choky  not written under this rule (a slip)
+         sar  [letter @171; +50 -> @170; place 63 q4 middle -> ring 1 after: s] [letter r +50 -> d place 53 q4 middle -> ring 1 after: ar]
+      takain  not written under this rule (a slip)
+      oteeos  not written under this rule (a slip)
+       okeal  not written under this rule (a slip)
+          ar  [letter l +50 -> o place 51 q4 middle -> ring 3 after: ar]
+      otalor  [letter @172; +50 -> e place 66 q4 middle -> ring 3 after: o] [letter @171; +50 -> @170; place 63 q4 middle -> ring 3 after: tal] [letter @172; +50 -> e place 66 q4 middle -> ring 3 after: o] [letter r +50 -> d place 53 q4 middle -> ring 3 after: r]
+    cheoekar  not written under this rule (a slip)
+       cheky  not written under this rule (a slip)
+      otakar  [letter @171; +16 -> @170; place 29 q2 middle -> ring 4 before: o (tie)] [letter @172; +16 -> e place 32 q2 middle -> ring 4 before: t (tie)] [letter s +16 -> t place 27 q2 middle -> ring 4 before: a] [letter d +16 -> l place 18 q2 middle -> ring 4 before: k (tie)] [letter s +16 -> t place 27 q2 middle -> ring 4 before: a] [letter m +16 -> k place 23 q2 middle -> ring 4 before: r (tie)]
+         oar  [letter @171; +16 -> @170; place 29 q2 middle -> ring 4 item: o (tie)] [letter s +16 -> t place 27 q2 middle -> ring 4 item: ar (tie)]
+     cheekey  not written under this rule (a slip)
+    oteeoaly  not written under this rule (a slip)
+        otar  [letter y +50 -> @171; place 64 q4 middle -> centre arcs before: otar]
+       alkar  not written under this rule (a slip)
+          or  [letter @172; +50 -> e place 66 q4 middle -> ring 3 after: o] [letter r +50 -> d place 53 q4 middle -> ring 3 after: r]
+       aldar  [letter m +50 -> k place 57 q4 middle -> ring 1 after: al] [letter f +50 -> m place 58 q4 middle -> ring 1 after: d (tie)] [letter r +50 -> d place 53 q4 middle -> ring 1 after: ar]
