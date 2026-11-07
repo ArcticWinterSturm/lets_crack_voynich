@@ -10,7 +10,9 @@ Question  For a line of f66r or f58r: which runs of consecutive words have place
           (the rule) spell more words than its mirror "outer ring after + inner ring before", or than the other
           two-piece shapes?
 Data      Wheel 12|34 (rings 1 + 2 fixed, 3 + 4 one turning disc), front side, a thread (no ruler), placements over
-          every canon reading of the word (box.wheel.compose.placements; ch read as ee, the old reading before T139).
+          every reading of the word (box.wheel.compose.placements) in the alphabet WheelSigns: ch and sh are one sign
+          of the wheel on both sides, items and words, never ee (RemoteFox 1 Nov 2026, again 7 Nov: "ch is not to be
+          read as ee"); a bench with a tall sign stays the canon (tee / ete / eet).
           First listing: words of three lines as RemoteFox reads them (f58r paragraph 0 line 4 without `qor dchairam`
           and `cham` at its ends, f66r paragraph 0 line 4 without the last word `kodary`, f66r paragraph 3 line 0
           whole), up to three pieces. Second listing: every word of f66r and f58r in his reading (box.sources.page),
@@ -26,6 +28,7 @@ Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/anal
 """
 
 import re
+import itertools
 import collections
 import numpy as np
 from box import wheel
@@ -33,9 +36,28 @@ from box import sources
 from box.wheel import FRONT
 from box.wheel import pieces
 from box.wheel import placements
-from box.wheel.__main__ import word_readings
+from box.sources.alphabet import Units
+from box.sources.alphabet import Alphabet
 
-state = wheel.Wheel("12|34", False)
+
+class WheelSigns(Alphabet):
+    """The canon with ch and sh as one sign of the wheel on both sides (RemoteFox 1 Nov 2026), benches as the canon."""
+
+    __slots__ = ()
+
+    def units(self, eva: str) -> Units:
+        return tuple(
+            (("ch",),) if readings and all(r == ("e", "e") for r in readings) and "ch" in eva else readings
+            for readings in super().units(eva)
+        )
+
+
+def readings_of(eva: str, alphabet: Alphabet) -> tuple[tuple[str, ...], ...]:
+    return tuple(tuple(itertools.chain.from_iterable(choice)) for choice in itertools.product(*alphabet.units(eva)))
+
+
+alphabet = WheelSigns(sh_bench=False)
+state = wheel.Wheel("12|34", False, alphabet=alphabet)
 available = pieces(state, (FRONT,))
 FULL = (0.0, 360.0)
 
@@ -70,7 +92,7 @@ lines = {
 }
 for name, words in lines.items():
     print(f"== {name}: {' '.join(words)}")
-    found = {w: placements(word_readings(w), available, 3) for w in set(words)}
+    found = {w: placements(readings_of(w, alphabet), available, 3) for w in set(words)}
     k = 0
     while k < len(words):
         if not found[words[k]]:
@@ -154,7 +176,7 @@ for page in ("f66r", "f58r"):
         for w in par:
             if w not in cache:
                 per = {k: np.zeros(len(T), dtype=bool) for k in KINDS}
-                for p in placements(word_readings(w), available, 2):
+                for p in placements(readings_of(w, alphabet), available, 2):
                     k = kind_of(p)
                     if k:
                         per[k] |= turns_of(p)

@@ -6,7 +6,7 @@ Lineární log: nejnovější nahoře, odrážka začíná časem (`date +%H:%M`
 
 ## 7. 11. 2026
 
-- 04:00 · **Cesta niti: f66r odst. 1 ř. 4 `qokeeody qokeody qokeody qokar` složí jedna poloha kola** (nit 224,6–231,4° = `d` čtvrté čtvrtiny, vnitřní disk −32,7 až −24,6°): nahoře `qokar` od začátku k niti, dole `oteeody` od niti do konce, glyf pod nití nahoru nebo dolů dělá pár e/i. Na tom řádku vidět, jako pravidlo stránky ne: zrcadlový tvar složí f66r 0,436 / f58r 0,362 proti 0,467 / 0,327 při otočení na slovo; při jednom otočení na odstavec pravidlo 0,216 / 0,161, zrcadlo 0,178 / 0,166. Mez: `box.wheel` compose čte `ch` = `ee`, bez přeházeného kola. Zvýrazněno v jeho zjištěních (RemoteFox: „to je důležité pozorování“). → `scripts/analysis/kolo/thread_path.py`, [výsledek](data/results/2026-11-07_thread_path/README.md), [zjištění](remotefox/remotefox_sifra_zjisteni.md), FAKTA I290
+- 04:00 · **Cesta niti: f66r odst. 1 ř. 4 `qokeeody qokeody qokeody qokar` složí jedna poloha kola** (nit 224,6–231,4° = `d` čtvrté čtvrtiny, vnitřní disk −32,7 až −24,6°): nahoře `qokar` od začátku k niti, dole `oteeody` od niti do konce, glyf pod nití nahoru nebo dolů dělá pár e/i. Na tom řádku vidět, jako pravidlo stránky ne: při otočení na slovo pravidlo proti zrcadlovému tvaru f66r 0,439 / 0,390, f58r 0,303 / 0,349; při jednom otočení na odstavec f66r 0,199 / 0,157, f58r 0,145 / 0,155. Čteno s `ch` a `sh` jako znaky kola (oprava téhož dne; první verze četla `ch` = `ee`); mez: bez přeházeného kola. Zvýrazněno v jeho zjištěních (RemoteFox: „to je důležité pozorování“). → `scripts/analysis/kolo/thread_path.py`, [výsledek](data/results/2026-11-07_thread_path/README.md), [zjištění](remotefox/remotefox_sifra_zjisteni.md), FAKTA I290
 
 ## 6. 11. 2026
 
