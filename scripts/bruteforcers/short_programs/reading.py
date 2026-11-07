@@ -143,6 +143,72 @@ def compiled(n_settings: int, choices: int) -> asm.Compiled:
     return asm.compile_program(asm.parse(text), budget=BUDGET)
 
 
+SCOPES = ("letter", "word")
+BLOCK_RULES = ("one", "free", "word", "section", "first_rest")
+
+
+@functools.cache
+def blocks_reader(
+    n_settings: int, blocks: int, quarters: int, points: int, rule: str, quarter_scope: str, point_scope: str
+) -> asm.Compiled:
+    """
+    The reading program of a code book of blocks, [settings, 17, blocks x quarters x points], the column of a cell
+    ((b x quarters + q) x points + p): a block is one program's book (an output ring and a cut, side by side), q the
+    quarter of the letter's sign on the row, p the point of the thread in it. The setting is chosen at a section's
+    start. q and p are chosen per letter (scope `letter`) or once a word and held by the state through the word (scope
+    `word`, chosen in WORD0; the next word chooses again). The block by the rule (BLOCK_RULES): `one` the only block,
+    `free` per letter, `word` one a word, `section` one a section, `first_rest` the first letter of a word from block A
+    and the others from block Z, A and Z held by the section (f66r 1/4, I290: qok from ring 1 cut before the thread,
+    eeody from ring 4 after it). The letter block's choices decode with the first CHOOSE fastest: q (scope letter), p
+    (scope letter), b (rule free).
+
+    Raises:
+        ValueError: An unknown rule or scope.
+    """
+    if rule not in BLOCK_RULES or quarter_scope not in SCOPES or point_scope not in SCOPES:
+        raise ValueError(f"rule one of {BLOCK_RULES}, scopes one of {SCOPES}: {rule!r} {quarter_scope!r} {point_scope!r}")
+
+    cols = blocks * quarters * points
+    regs = [f"reg T state {n_settings}"]
+    segment = [f"CHOOSE T, {n_settings}"]
+    word0, letter = [], []
+    if quarter_scope == "word":
+        regs.append(f"reg Q state {quarters}")
+        word0.append(f"CHOOSE Q, {quarters}")
+        letter.append("MOV q, Q")
+    else:
+        letter.append(f"CHOOSE q, {quarters}")
+    if point_scope == "word":
+        regs.append(f"reg P state {points}")
+        word0.append(f"CHOOSE P, {points}")
+        letter.append("MOV p, P")
+    else:
+        letter.append(f"CHOOSE p, {points}")
+    if rule == "one":
+        letter.append("MOV b, #0")
+    elif rule == "free":
+        letter.append(f"CHOOSE b, {blocks}")
+    elif rule in ("word", "section"):
+        regs.append(f"reg B state {blocks}")
+        (word0 if rule == "word" else segment).append(f"CHOOSE B, {blocks}")
+        letter.append("MOV b, B")
+    else:
+        regs += [f"reg A state {blocks}", f"reg Z state {blocks}", "reg F state 2"]
+        segment += [f"CHOOSE A, {blocks}", f"CHOOSE Z, {blocks}"]
+        word0.append("MOV F, #1")
+        letter += ["BR F == #0, rest", "MOV b, A", "BR ZERO == #0, chosen", "rest:", "MOV b, Z", "chosen:", "MOV F, #0"]
+    regs += ["reg q aux", "reg p aux", "reg b aux", "reg x aux"]
+    letter += [
+        f"ADD x, q, b, #{quarters}, 0",
+        f"ADD x, p, x, #{points}, 0",
+        f"ADD x, x, letter, #{cols}, 0",
+        "READ ZERO, T, x",
+    ]
+    blocks_text = [("segment", segment), ("word0", word0), ("letter", letter)]
+    text = "\n".join(regs) + "\n" + "\n".join(f"{name}:\n" + "\n".join(f"  {x}" for x in code) for name, code in blocks_text if code)
+    return asm.compile_program(asm.parse(text), budget=1 << 20)
+
+
 @dataclass(frozen=True)
 class Reader:
     """How a book is read: under a walk, or with `any`'s choices each with a share, or as a book of cuts."""

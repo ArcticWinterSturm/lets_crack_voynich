@@ -155,6 +155,75 @@ def copies_reader(n_settings: int, runs_on: bool, copies: int) -> asm.Compiled:
     return asm.compile_program(asm.parse(text), budget=rd.BUDGET)
 
 
+SPAN_BLOCK_RULES = ("one", "free", "word", "section")
+
+
+@functools.cache
+def ring_copies_reader(
+    n_settings: int, quarters: int, points: int, rings: int, rule: str, quarter_scope: str, point_scope: str
+) -> asm.Compiled:
+    """
+    The reading program of a span book of copies over several output rings (Composer.ring_span_book; rings = 1 a plain
+    span_book): [settings, R, rings x (R + 1)], R = 17 x copies, copies = quarters x points (copy = q x points + p), so
+    the VM reads the ring chosen per piece that chain_paths only counted (the brief of positions, 7 Nov 2026). N the
+    promised row (as copies_reader); the ring of a piece by the rule: `one` (one ring), `free` per piece, `word` one a
+    word (chosen in WORD0), `section` one a section. The quarter and the point of the next thread are the scribe's
+    choice per letter (scope `letter`) or the same as the row's through the word (scope `word`: a word stays on one
+    quarter or one point; the tail ends the word and the next word's first thread is free). With one ring and both
+    scopes `letter` this is copies_reader. The letter block's choices decode with the first CHOOSE fastest: the
+    column M (target row, R the tail), then the ring b (rule free).
+
+    Raises:
+        ValueError: An unknown rule or scope.
+    """
+    if rule not in SPAN_BLOCK_RULES or quarter_scope not in rd.SCOPES or point_scope not in rd.SCOPES:
+        raise ValueError(f"rule one of {SPAN_BLOCK_RULES}, scopes one of {rd.SCOPES}: {rule!r} {quarter_scope!r} {point_scope!r}")
+
+    copies = quarters * points
+    rows = st.NP * copies
+    width = rows + 1
+    letter_of = [r // copies for r in range(rows)] + [-1]
+    quarter_of = [(r % copies) // points for r in range(rows)] + [-1]
+    point_of = [r % points for r in range(rows)] + [-1]
+    regs = [
+        f"reg T state {n_settings}",
+        f"reg N state {width}",
+        "reg M aux",
+        "reg b aux",
+        "reg x aux",
+        "reg y aux",
+        "reg a aux",
+        "reg c aux",
+        f"table LETTEROF {' '.join(map(str, letter_of))}",
+        f"table QOF {' '.join(map(str, quarter_of))}",
+        f"table POF {' '.join(map(str, point_of))}",
+    ]
+    segment = [f"CHOOSE T, {n_settings}", f"CHOOSE N, {rows}"]
+    word0: list[str] = []
+    letter = ["TAB x, LETTEROF, N", "BR x == letter, open", "FAIL", "open:", f"CHOOSE M, {width}"]
+    if rule == "one":
+        letter.append("MOV b, #0")
+    elif rule == "free":
+        letter.append(f"CHOOSE b, {rings}")
+    else:
+        regs.append(f"reg B state {rings}")
+        (word0 if rule == "word" else segment).append(f"CHOOSE B, {rings}")
+        letter.append("MOV b, B")
+    for scope, table, label in ((quarter_scope, "QOF", "sameq"), (point_scope, "POF", "samep")):
+        if scope == "word":
+            letter += [f"BR M == #{rows}, {label}", f"TAB a, {table}, N", f"TAB c, {table}, M", f"BR a == c, {label}", "FAIL", f"{label}:"]
+    letter += [
+        f"ADD y, M, b, #{width}, 0",
+        f"ADD y, y, N, #{rings * width}, 0",
+        "READ ZERO, T, y",
+        "MOV N, M",
+    ]
+    word = [f"BR N == #{rows}, closed", "FAIL", "closed:", f"CHOOSE N, {rows}"]
+    code = [("segment", segment), ("word0", word0), ("letter", letter), ("word", word)]
+    text = "\n".join(regs) + "\n" + "\n".join(f"{name}:\n" + "\n".join(f"  {x}" for x in lines) for name, lines in code if lines)
+    return asm.compile_program(asm.parse(text), budget=1 << 20)
+
+
 @dataclass(frozen=True)
 class SpanProgram:
     """A span program read strictly: what scoring.score_program asks of a program (name, cost, steps, input, walk)."""

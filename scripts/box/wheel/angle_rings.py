@@ -30,6 +30,7 @@ from dataclasses import dataclass
 import numpy as np
 
 from box import job
+from box.sources import wheel as data
 from box.wheel import geometry_vm as geo
 
 CELLS = 3600
@@ -167,6 +168,57 @@ def dealt(rings: dict[int, Ring], seed: int, which: tuple[int, ...] = (1, 3, 4))
             tuple(ring.signs[i] for i in order),
             tuple(middles),
             np.full(len(ring.texts), -1, dtype=np.int64),
+            (),
+        )
+    return out
+
+
+CENTRE_ARCS = 0
+CENTRE_RAYS = 6
+
+
+@functools.cache
+def centre() -> dict[int, Ring]:
+    """
+    The inscriptions of the centre as two more rings by angle (the brief of positions, 7 Nov 2026: the centre "jako
+    další výstupní zdroj vedle prstenců 1, 3, 4, i nápisy po paprsku čtené od středu ven"), from the measured glyphs
+    (box.sources.wheel.glyphs(0)), signs joined as on the rings (geometry_vm.signs_of). CENTRE_ARCS: the four words
+    along an arc, a ring like the others (the sign under the thread, gaps between the words). CENTRE_RAYS: the words
+    along a ray, read from the centre out; a thread from the centre runs along the ray, so it lies on the whole word
+    (sign -1: no sign under it, the word is the piece); where two words of one ray overlap in angle (ocfhor, okear) the
+    cell takes the word whose extent is narrowest, the one whose axis the thread is nearest. No runs. The centre turns
+    with the innermost disc (box.wheel README, the layouts).
+    """
+    out = {}
+    for key, layout in ((CENTRE_ARCS, "along"), (CENTRE_RAYS, "ray")):
+        items = [it for it in data.glyphs(0) if it.layout == layout]
+        item = np.full(CELLS, -1, dtype=np.int64)
+        sign = np.full(CELLS, -1, dtype=np.int64)
+        width = np.full(CELLS, np.inf)
+        texts, signs, middles = [], [], []
+        for place, it in enumerate(items):
+            found = geo.signs_of(it)
+            texts.append(it.text)
+            signs.append(tuple(s.text for s in found))
+            middles.append(tuple(int(to_cell(middle(s))) for s in found))
+            extent = (it.end - it.start) % 360
+            cells = (to_cell(it.start) + np.arange(int(round(extent * CELLS / 360)) + 1)) % CELLS
+            narrower = cells[extent < width[cells]]
+            item[narrower] = place
+            width[narrower] = extent
+            if layout == "ray":
+                continue
+            for index, s in enumerate(found):
+                span = (s.end - s.start) % 360
+                inside = (to_cell(s.start) + np.arange(max(1, int(round(span * CELLS / 360))))) % CELLS
+                sign[inside] = index
+        out[key] = Ring(
+            item,
+            sign,
+            tuple(texts),
+            tuple(signs),
+            tuple(middles),
+            np.full(len(texts), -1, dtype=np.int64),
             (),
         )
     return out
