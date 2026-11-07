@@ -55,6 +55,14 @@ Output   the hit copied: the whole item (`item`), the sign the thread passes thr
          cannot be written there. It does not depend on the next letter: every column, the tail too, is the same run.
          The book is [settings, 17, 17 + 1]: the column is the next letter, the last one the tail.
 
+Point    where inside the letter's sign of the row the scribe lays the thread (RemoteFox 7 Nov 2026 through Fable: "souhlasím,
+         že to není žádná nepřesnost", the point carries text; 1 Nov: "defaultně bych šel na střed znaku"): Wheel(points=...)
+         makes it his choice at every letter among POINTS (the first and last cell of the sign's arc, its middle;
+         the signs of the row are 1.5 to 6.9 degrees wide, median 2.6, the places 5.3 apart). The choice multiplies the
+         choices of a code book: [settings, 17, quarters x points (x cuts)], the quarter slowest, so a walk's book keeps
+         its four blocks. A jump to another quarter keeps the point. Without points (None) the one point is the aim's,
+         as before; points=("middle",) writes the same books bit for bit (thread_point_gate.py).
+
 The wheel is box.wheel.angle_rings: per ring an array by angle (0.1 degree), built once from the scan; a setting
 is one shift per disc (cells). A program's table is the composition of the steps over every (setting, letter,
 choice), a handful of lookups: the code book [settings, 17, choices] of pieces (ids into the universe of every piece
@@ -107,8 +115,10 @@ SPANS = tuple(f"{way}_{tail}" for way in ("span", "arc") for tail in SPAN_TAILS)
 SPAN_RINGS = (1, 3, 4)
 SPAN_MAX = 10
 SPAN_TAIL = NP
+SPAN_CELLS_AT_ONCE = 4_000_000
 A_FAMILY_TAILS = frozenset(("n", "r", "l", "m"))
 AIMS = ("middle", "start", "end", "nearest")
+POINTS = ("start", "middle", "end")
 GALLOWS = ("k", "t", "f", "p")
 MAX_STEPS = 3
 GAPS = ("letter", "setting", "none")
@@ -454,15 +464,34 @@ class Wheel:
     thread on the row's sign: its `middle` (the first version), `start` or `end`, or `nearest`: the middle, and where
     that falls into a gap the nearest item of the ring instead of giving up (RemoteFox 3 Nov 2026: a human would not
     drop half the programs for where a thread happens to fall). positions: other settings than settings() (anything with
-    `rotation` and `describe`; two_turns.py), the universe of pieces stays the same.
+    `rotation` and `describe`; two_turns.py), the universe of pieces stays the same. points: the point of the thread
+    inside the row's sign as the scribe's choice at every letter (POINTS, the module's "Point"); None the aim's one.
+    rings: another wheel by angle than the drawn one (angle_rings.dealt, the null of a dealt wheel); None the drawn.
+
+    Raises:
+        ValueError: An unknown aim or point, a point given twice, or points with the aim start or end (the aim then
+            is the point).
     """
 
-    def __init__(self, aim: str = "middle", fixed_cuts: bool = False, positions: tuple | None = None) -> None:
+    def __init__(
+        self,
+        aim: str = "middle",
+        fixed_cuts: bool = False,
+        positions: tuple | None = None,
+        points: tuple[str, ...] | None = None,
+        rings: dict[int, angle_rings.Ring] | None = None,
+    ) -> None:
         if aim not in AIMS:
             raise ValueError(f"aim is one of {AIMS}, not {aim!r}")
+        if points is not None:
+            if not points or any(p not in POINTS for p in points) or len(set(points)) < len(points):
+                raise ValueError(f"points are distinct ones of {POINTS}, not {points!r}")
+            if aim in ("start", "end"):
+                raise ValueError(f"with points the aim is middle or nearest, not {aim!r}: the point is chosen per letter")
         self.aim = aim
+        self.points = points
         self.settings = settings() if positions is None else positions
-        self.rings = angle_rings.load()
+        self.rings = angle_rings.load() if rings is None else rings
         self.row = list(self.rings[ROW_RING].texts[:QUARTER])
         self.universe: dict[tuple[str, ...], int] = {}
         self.shift = shifts_of(self.settings)
@@ -484,6 +513,11 @@ class Wheel:
             self.run_id[k] = ids
         self.bench_id = {x: self.piece((f"[{x}]",)) for x in GALLOWS}
         self.row_cells = row_cells_of(self.rings[ROW_RING], aim)
+        self.point_cells = (
+            self.row_cells[None, :]
+            if points is None
+            else np.stack([row_cells_of(self.rings[ROW_RING], p) for p in points])
+        )
         self.nearest = {k: nearest_by_cell(r) for k, r in self.rings.items()} if aim == "nearest" else None
         self.occurrences = {k: self.sign_places(k) for k in (1, 3, 4)}
         self.item_middle = {
@@ -493,6 +527,14 @@ class Wheel:
         self.spans: dict[int, SpanRing] = {}
         if fixed_cuts:
             self.add_cuts(FIXED_CUTS)
+
+    @property
+    def n_points(self) -> int:
+        return len(self.point_cells)
+
+    def choices(self, program: Program) -> int:
+        """The choices of a letter in the program's code book: its quarters times the points."""
+        return program.choices * self.n_points
 
     def add_spans(self) -> None:
         """Every run of 1 to SPAN_MAX signs of rings 1, 3, 4 clockwise as pieces of the universe; before Universe.of."""
@@ -612,7 +654,10 @@ def shifts_of(positions: tuple) -> np.ndarray:
 
 @dataclass
 class Position:
-    """Every (setting, letter, choice) at once: ring, cell on it, item hit (-1 gap), sign index (-1 none), bench, alive."""
+    """
+    Every (setting, letter, choice) at once: ring, cell on it, item hit (-1 gap), sign index (-1 none), bench, alive,
+    and the point of the thread in the row's sign (an index of Wheel.point_cells).
+    """
 
     setting: np.ndarray
     letter: np.ndarray
@@ -622,26 +667,29 @@ class Position:
     sign: np.ndarray
     bench: np.ndarray
     alive: np.ndarray
+    point: np.ndarray
 
     def copy(self) -> Position:
         return Position(*(getattr(self, f).copy() for f in self.__dataclass_fields__))
 
 
 def start(wheel: Wheel, inp: str) -> Position:
+    """The thread on the letter's sign of the row: per (setting, letter, quarter, point), the point fastest."""
     quarters = np.arange(4) if inp == "any" else np.array([int(inp[1]) - 1])
-    s, letter, q = np.meshgrid(np.arange(len(wheel.settings)), np.arange(NP), quarters, indexing="ij")
-    s, letter, q = (x.reshape(-1) for x in (s, letter, q))
+    grid = np.meshgrid(np.arange(len(wheel.settings)), np.arange(NP), quarters, np.arange(wheel.n_points), indexing="ij")
+    s, letter, q, point = (x.reshape(-1) for x in grid)
     place = letter + QUARTER * q
     n = len(s)
     return Position(
         s,
         letter,
         np.full(n, ROW_RING),
-        wheel.row_cells[place],
+        wheel.point_cells[point, place],
         place,
         np.zeros(n, np.int64),
         np.full(n, -1),
         np.ones(n, dtype=bool),
+        point,
     )
 
 
@@ -671,7 +719,7 @@ def apply(wheel: Wheel, pos: Position, step: str) -> Position:
         place = (pos.item[m] + QUARTER_JUMPS[step]) % PLACES
         out.item[m] = place
         out.sign[m] = 0
-        out.cell[m] = wheel.row_cells[place]
+        out.cell[m] = wheel.point_cells[pos.point[m], place]
         return out
     if step in ("next4", "prev4"):
         out.alive &= (pos.ring == 4) & (pos.item >= 0)
@@ -893,7 +941,7 @@ class Composer:
                 )
             return self.cut_book(Program(program.input, program.steps, "item"), program.output, gap)
         ids = finish(self.wheel, self.position(program.input, program.steps), program.output)
-        book = ids.reshape(len(self.wheel.settings), NP, program.choices)
+        book = ids.reshape(len(self.wheel.settings), NP, self.wheel.choices(program))
         return with_gap_rule(book, gap, program.walk is not None)
 
     def cut_book(self, program: Program, rule: str, gap: str = "letter") -> np.ndarray:
@@ -923,57 +971,90 @@ class Composer:
         bench = pos.alive & (pos.item < 0) & (whole >= 0)
         cells[bench, 0] = whole[bench]
         used = int(np.max(np.count_nonzero(cells >= 0, axis=1), initial=1))
-        book = cells[:, :used].reshape(len(self.wheel.settings), NP, program.choices * used)
+        book = cells[:, :used].reshape(len(self.wheel.settings), NP, self.wheel.choices(program) * used)
         return with_gap_rule(book, gap, program.walk is not None)
 
     def span_book(self, program: Program, gap: str = "letter") -> np.ndarray:
         """
-        [settings, 17, 17 + 1] piece ids of a span program (SPANS): column y the run from the thread of the letter to the
-        thread of y on the ring the steps end on (`arc_*`: from whichever of the two threads is first on the shorter
-        arc), column SPAN_TAIL the last letter's tail (`*_one`, `*_item`; `*_next` has none, its last letter takes the
-        column of the next word's first letter; `beak_*`: every column the run from the letter's thread to the nearest
-        stopper). -1 where the run is empty, longer than SPAN_MAX, or a thread is dead or still on the row.
+        [settings, 17 x C, 17 x C + 1] piece ids of a span program (SPANS), C = Wheel.choices(program) the copies of a
+        letter's thread (its quarters with `any`, times the points of the thread): row x x C + c the thread of letter x
+        laid on its copy c, column y x C + c' the run from that thread to the thread of y on its copy c' on the ring the
+        steps end on (`arc_*`: from whichever of the two threads is first on the shorter arc; the same thread twice, a
+        doubled letter on the same copy, copies the one sign after it), the last column the last letter's tail
+        (`*_one`, `*_item`; `*_next` has none, its last letter takes the column of the next word's first letter;
+        `beak_*`: every column the run from the letter's thread to the nearest stopper). -1 where the run is empty,
+        longer than SPAN_MAX, or a thread is dead or still on the row. One fixed quarter without points is C = 1: the
+        book [settings, 17, 17 + 1] with the tail in column SPAN_TAIL. The copy the next letter is written from is the
+        reader's state (spans.chain_paths). A walk is no span program.
 
         Raises:
-            ValueError: Not a span program, a choice of quarters (`any`, a walk), or a wheel without add_spans.
+            ValueError: Not a span program, a walk, or a wheel without add_spans.
         """
         if program.output not in SPANS:
             raise ValueError(f"{program.name}: the output is not one of {SPANS}")
-        if program.choices != 1 or program.walk is not None:
-            raise ValueError(f"{program.name}: a span book is for one fixed quarter (q1..q4) only")
+        if program.walk is not None:
+            raise ValueError(f"{program.name}: a span book has no walk; its copies are its state")
         if not self.wheel.spans:
             raise ValueError("the wheel has no spans: Wheel.add_spans before Universe.of")
 
         pos = self.position(program.input, program.steps)
-        shape = (len(self.wheel.settings), NP)
+        rows = NP * self.wheel.choices(program)
+        shape = (len(self.wheel.settings), rows)
         ring, cell, alive = (getattr(pos, f).reshape(shape) for f in ("ring", "cell", "alive"))
-        book = np.full((*shape, NP + 1), -1, dtype=np.int64)
-        for k in np.unique(ring[alive]).tolist():
-            if k not in self.wheel.spans:
-                continue
-            span = self.wheel.spans[k]
-            here = alive & (ring == k)
-            rank = span.rank(cell)
-            first = rank % len(span.signs)
-            if program.output in BEAKS:
-                ahead = span.stop[program.output][first]
-                ok = here & (ahead >= 1) & (ahead <= SPAN_MAX)
-                book[ok] = span.ids[first[ok], ahead[ok]][:, None]
-                continue
-            length = span.lengths(rank[:, :, None], rank[:, None, :])
-            start = np.broadcast_to(first[:, :, None], length.shape).copy()
-            if program.output.startswith("arc_"):
-                back = (cell[:, None, :] - cell[:, :, None]) % angle_rings.CELLS > angle_rings.CELLS // 2
-                length = np.where(back, span.lengths(rank[:, None, :], rank[:, :, None]), length)
-                start = np.where(back, np.broadcast_to(first[:, None, :], length.shape), start)
-                length[:, np.arange(NP), np.arange(NP)] = 1
-            ok = here[:, :, None] & here[:, None, :] & (length >= 1) & (length <= SPAN_MAX)
-            book[:, :, :NP][ok] = span.ids[start[ok], length[ok]]
-            if program.output.endswith("_next"):
-                continue
-            tail = np.ones_like(first) if program.output.endswith("_one") else span.item_rest[first]
-            book[:, :, SPAN_TAIL][here] = span.ids[first[here], np.minimum(tail[here], SPAN_MAX)]
-        return with_gap_rule(book, gap, False)
+        book = np.full((*shape, rows + 1), -1, dtype=np.int64)
+        chunk = max(1, SPAN_CELLS_AT_ONCE // (rows * rows))
+        for a in range(0, shape[0], chunk):
+            b = a + chunk
+            fill_spans(self.wheel, program.output, book[a:b], ring[a:b], cell[a:b], alive[a:b])
+        with_gap_rule(book.reshape(shape[0], NP, -1), gap, False)
+        return book
+
+    def ring_span_book(self, programs: tuple[Program, ...], gap: str = "letter") -> np.ndarray:
+        """
+        The output ring chosen per piece (Fable 7 Nov 2026; f66r 1/4: `qok` from ring 1, `eeody` from ring 4): the span
+        books of programs that differ in the ring their steps end on, side by side, [settings, R, len(programs) x (R +
+        1)] with R the rows of one book; block r is programs[r]'s book. The rule of the gap holds over all rings. Which
+        ring a piece may take is the reader's rule (spans.RING_RULES).
+
+        Raises:
+            ValueError: Programs whose books have not the same rows (another input or another wheel).
+        """
+        books = [self.span_book(program, "none") for program in programs]
+        if len({b.shape for b in books}) != 1:
+            raise ValueError(f"{[p.name for p in programs]}: span books of different shapes {[b.shape for b in books]}")
+        book = np.concatenate(books, axis=2)
+        with_gap_rule(book.reshape(book.shape[0], NP, -1), gap, False)
+        return book
+
+
+def fill_spans(wheel: Wheel, output: str, book: np.ndarray, ring: np.ndarray, cell: np.ndarray, alive: np.ndarray) -> None:
+    """Composer.span_book over a slice of the settings: book [settings, R, R + 1], ring / cell / alive [settings, R]."""
+    rows = ring.shape[1]
+    for k in np.unique(ring[alive]).tolist():
+        if k not in wheel.spans:
+            continue
+        span = wheel.spans[k]
+        here = alive & (ring == k)
+        rank = span.rank(cell)
+        first = rank % len(span.signs)
+        if output in BEAKS:
+            ahead = span.stop[output][first]
+            ok = here & (ahead >= 1) & (ahead <= SPAN_MAX)
+            book[ok] = span.ids[first[ok], ahead[ok]][:, None]
+            continue
+        length = span.lengths(rank[:, :, None], rank[:, None, :])
+        start = np.broadcast_to(first[:, :, None], length.shape).copy()
+        if output.startswith("arc_"):
+            back = (cell[:, None, :] - cell[:, :, None]) % angle_rings.CELLS > angle_rings.CELLS // 2
+            length = np.where(back, span.lengths(rank[:, None, :], rank[:, :, None]), length)
+            start = np.where(back, np.broadcast_to(first[:, None, :], length.shape), start)
+            length[:, np.arange(rows), np.arange(rows)] = 1
+        ok = here[:, :, None] & here[:, None, :] & (length >= 1) & (length <= SPAN_MAX)
+        book[:, :, :rows][ok] = span.ids[start[ok], length[ok]]
+        if output.endswith("_next"):
+            continue
+        tail = np.ones_like(first) if output.endswith("_one") else span.item_rest[first]
+        book[:, :, rows][here] = span.ids[first[here], np.minimum(tail[here], SPAN_MAX)]
 
 
 def packed_cells(book: np.ndarray) -> np.ndarray:

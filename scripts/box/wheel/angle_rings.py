@@ -135,6 +135,53 @@ def load() -> dict[int, Ring]:
     return out
 
 
+def dealt(rings: dict[int, Ring], seed: int, which: tuple[int, ...] = (1, 3, 4)) -> dict[int, Ring]:
+    """
+    The null of a dealt wheel (the brief of the thread's point, 7 Nov 2026: "rozdané kolo (položky rozdané mezi
+    místa)"): on the rings `which` the items dealt among the arcs of the items at random, every item's signs spread
+    evenly over the arc it lands on (its middles there, no ink gaps between them), no runs of marks. The gaps, the
+    arcs and the other rings (the row) stay; so do the stock of items and their signs. Only where an item stands goes.
+
+    Raises:
+        ValueError: An item whose arc has fewer cells than it has signs.
+    """
+    rng = np.random.default_rng(seed)
+    out = dict(rings)
+    for k in which:
+        ring = rings[k]
+        order = rng.permutation(len(ring.texts))
+        sign = np.full(CELLS, -1, dtype=np.int64)
+        middles = []
+        for slot, item in enumerate(order.tolist()):
+            cells = arc_cells(ring.item, slot)
+            count = len(ring.signs[item])
+            if len(cells) < count:
+                raise ValueError(f"ring {k}: the arc of place {slot} has {len(cells)} cells for {count} signs")
+            parts = np.arange(len(cells)) * count // len(cells)
+            sign[cells] = parts
+            middles.append(tuple(int(cells[(2 * i + 1) * len(cells) // (2 * count)]) for i in range(count)))
+        out[k] = Ring(
+            ring.item.copy(),
+            sign,
+            tuple(ring.texts[i] for i in order),
+            tuple(ring.signs[i] for i in order),
+            tuple(middles),
+            np.full(len(ring.texts), -1, dtype=np.int64),
+            (),
+        )
+    return out
+
+
+def arc_cells(item: np.ndarray, place: int) -> np.ndarray:
+    """The cells of an item's arc clockwise from its first cell (an arc may run across the zero)."""
+    cells = np.flatnonzero(item == place)
+    inside = np.zeros(CELLS, dtype=bool)
+    inside[cells] = True
+    starts = cells[~inside[(cells - 1) % CELLS]]
+    first = int(starts[0]) if len(starts) else int(cells[0])
+    return (np.sort((cells - first) % CELLS) + first) % CELLS
+
+
 if __name__ == "__main__":
     try:
         main()

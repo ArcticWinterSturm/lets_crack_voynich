@@ -421,19 +421,29 @@ def build_tables(
     tolerance: float = DEFAULT_TOLERANCE,
     mode: str = DEFAULT_MODE,
     rule: RunRule = DEFAULT_RUN_RULE,
+    row_points: tuple[float, ...] | None = None,
 ) -> Tables:
     """
     For every output ring, every combination of the choices of the pairs that move it against ring 2, every place
     of the row and both sides: what the pointer crosses (the format in README.md, "Tabulky pro VM2"); unless the
     mode is separate, also the joined reading and the runs of every ring.
 
+    row_points: the points of the pointer inside its sign of the row as an axis (RemoteFox 7 Nov 2026: the point of
+    the thread carries text; ROW_POINTS start, middle, end), the place axis then 68 x len(row_points), the point
+    slowest (index point x 68 + place); `point` stays the point an aim puts under the beak. None: the pointer goes
+    through `point`, 68 places, the tables as before.
+
     Raises:
-        ValueError: An unknown layout or mode.
+        ValueError: An unknown layout or mode, or a row point outside 0..1.
     """
+    if row_points is not None and (not row_points or any(not 0 <= p <= 1 for p in row_points)):
+        raise ValueError(f"row points are fractions of the sign's arc from 0 to 1, not {row_points!r}")
+
     pairs = pair_choices(layout, anchors, target_rings, point, mode, rule)
     groups = ring_groups(layout)
     row = wheel_items()[POINTER_RING]
-    row_angles = np.array([point_of(item, point) for item in row])
+    pointer_points = (point,) if row_points is None else row_points
+    row_angles = np.array([point_of(item, at) for at in pointer_points for item in row])
     with_runs = mode != SEPARATE
     fields = tuple(zip(TABLE_FIELDS, TABLE_TYPES, strict=True)) + (tuple(zip(RUN_FIELDS, RUN_TYPES, strict=True)) if with_runs else ())
     arrays: dict[str, np.ndarray] = {}
@@ -442,7 +452,7 @@ def build_tables(
     for ring in rings:
         between = pairs_between(groups, POINTER_RING, ring)
         turns = turns_against_row(pairs, groups, ring)
-        shape = (len(turns), len(row), len(SIDES_INDEX))
+        shape = (len(turns), len(row_angles), len(SIDES_INDEX))
         for name, dtype in fields:
             arrays[f"ring{ring}_{name}"] = np.empty(shape, dtype=dtype)
         for first in range(0, len(turns), TURNS_PER_CHUNK):
@@ -480,6 +490,8 @@ def build_tables(
         "rings": ring_meta,
         "source": wheel_source(),
     }
+    if row_points is not None:
+        meta["row_points"] = list(row_points)
     return Tables(meta, arrays)
 
 

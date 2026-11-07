@@ -7,8 +7,12 @@ ring 2's disc and ring k's), 68 the place of the pointer on row 2, 2 the side (0
 the ruler); `item` (the item crossed, -1 a gap) and `cut` (signs of the wheel left of the line) among them. Every
 ring and kind of piece (whole, before the line, after it) is one grid view: READ v, rho, q with rho = the rotation's
 index in ring k's table and q = 2 x place + side; a gap or an empty piece fails the path. The same fields go into
-tables for TAB (`ITEM3`, `CUT3`, `THROUGH3`: index rho x 136 + q), so a program can test for a gap before it reads
+tables for TAB (`ITEM3`, `CUT3`, `THROUGH3`: index rho x 136 + q, with row points rho x 136 x points + q), so a program can test for a gap before it reads
 and take another way there (the bench as the wheel's failure signal) instead of failing.
+
+Tables built with row points (geometry_vm.build_tables(row_points=...), the point of the thread inside its sign of
+the row as an axis) have 68 x points pointer places, the point slowest: q = 2 x (point x 68 + place) + side, and the
+shift views move the place within its point.
 """
 
 from __future__ import annotations
@@ -68,7 +72,7 @@ def geometry_world(
         ring = tables.meta["rings"][str(k)]
         item = tables.arrays[f"ring{k}_item"].astype(np.int64).reshape(-1)
         cut = tables.arrays[f"ring{k}_cut"].astype(np.int64).reshape(-1)
-        rotations = tables.arrays[f"ring{k}_item"].shape[0]
+        rotations, places = tables.arrays[f"ring{k}_item"].shape[:2]
         for field in ("item", "cut", "through", "run", "run_cut", "run_through"):
             if f"ring{k}_{field}" in tables.arrays:
                 tabs[f"{field.replace('_', '').upper()}{k}"] = (
@@ -89,7 +93,7 @@ def geometry_world(
                 names.append(f"r{k}.{piece}{suffix}")
                 kinds.append(1)
                 a.append(rotations)
-                b.append(PLACES * SIDES)
+                b.append(places * SIDES)
                 cols.append(lookup)
                 picks.append(np.maximum(lookup, 0))
                 offs.append(offs[-1] + len(lookup))
@@ -124,8 +128,9 @@ def geometry_world(
             row = [it["text"] for it in tables.meta["rings"][str(geometry_vm.POINTER_RING)]["items"]] if str(geometry_vm.POINTER_RING) in tables.meta["rings"] else None
             rotations, places, sides = item.shape
             for label, offset in SHIFT_PLACES:
-                moved = (np.arange(places) + offset) % places
-                marks = [label if label != "f" else row_sign(row, int(target)) for target in moved]
+                at = np.arange(places)
+                moved = at - at % PLACES + (at % PLACES + offset) % PLACES
+                marks = [label if label != "f" else row_sign(row, int(target) % PLACES) for target in moved]
                 mark_id = np.array([0 if x == label else 1 for x in marks])
                 there = item[:, moved, :]
                 key = np.where(there >= 0, there * 2 + mark_id[None, :, None], -1)
@@ -140,12 +145,13 @@ def geometry_world(
                     table[value] = core_id
                 lookup = np.where(key >= 0, table[np.maximum(key, 0)], -1).astype(np.int32)
                 extra.append((f"r{k}.shift.{label}", lookup.reshape(-1)))
+    places = pointer_places(tables)
     for name, lookup in extra:
-        rotations = int(len(lookup) // (PLACES * SIDES))
+        rotations = int(len(lookup) // (places * SIDES))
         names.append(name)
         kinds.append(1)
         a.append(rotations)
-        b.append(PLACES * SIDES)
+        b.append(places * SIDES)
         cols.append(lookup)
         picks.append(np.maximum(lookup, 0))
         offs.append(offs[-1] + len(lookup))
@@ -179,6 +185,11 @@ def geometry_world(
         unit_feat=np.zeros((1, max(1, len(units)))),
     )
     return world, tabs
+
+
+def pointer_places(tables: geometry_vm.Tables) -> int:
+    """The pointer's places of the tables: the 68 of the row, times the row points where they are an axis."""
+    return PLACES * len(tables.meta.get("row_points", (None,)))
 
 
 def pieces_of(

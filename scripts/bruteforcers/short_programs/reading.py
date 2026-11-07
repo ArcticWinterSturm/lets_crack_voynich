@@ -532,7 +532,8 @@ def read_walking(universe: Universe, book: np.ndarray, page: Page, walk: st.Walk
                 else:
                     quarter = column(before) if column else walk.path[before["W"]]
                     cell = quarter * choices + step[4]
-                word_pieces.append(universe.pieces[book[before["T"], x, cell]])
+                book_row = walk.row(before, x) if hasattr(walk, "row") else x
+                word_pieces.append(universe.pieces[book[before["T"], book_row, cell]])
                 word_turns.append((quarter, column(after) if column else walk.path[after["W"]]))
             row.append(letters)
             shown.append(word_pieces)
@@ -585,6 +586,41 @@ class Coverage:
             written[:, ty] = reach[:, end]
         by_word = written[:, self.word_type]
         return np.stack([by_word[:, a:b].sum(1) for a, b in zip(self.bounds, self.bounds[1:])], axis=1)
+
+    def paths(self, book: np.ndarray) -> np.ndarray:
+        """
+        [settings, word types] the scribe's paths: the segmentations of the word into pieces times, per piece, the
+        cells (letter, choice) of the book that write it under the setting (a piece written by three choices counts
+        three). Floats, exact up to 2^53.
+        """
+        count = np.zeros((book.shape[0], self.size))
+        s, letter, choice = np.nonzero(book >= 0)
+        np.add.at(count, (s, book[s, letter, choice]), 1.0)
+        out = np.zeros((book.shape[0], len(self.types)))
+        for ty, (end, spans) in enumerate(self.types):
+            ways = np.zeros((book.shape[0], end + 1))
+            ways[:, 0] = 1.0
+            for a, b, piece in sorted(spans):
+                ways[:, b] += ways[:, a] * count[:, piece]
+            out[:, ty] = ways[:, end]
+        return out
+
+    def readings(self, table: np.ndarray, ty: int, cap: int = 1000) -> int:
+        """
+        The reader's readings of a word type under one setting (table = book[setting], [17, choices]): the different
+        letter sequences that write it, whatever the segmentation or the choice; at most cap + 1.
+        """
+        letters: dict[int, set[int]] = {}
+        for letter, choice in zip(*np.nonzero(table >= 0)):
+            letters.setdefault(int(table[letter, choice]), set()).add(int(letter))
+        end, spans = self.types[ty]
+        reach: list[set[tuple[int, ...]]] = [set() for _ in range(end + 1)]
+        reach[0] = {()}
+        for a, b, piece in sorted(spans):
+            if not reach[a] or piece not in letters or len(reach[b]) > cap:
+                continue
+            reach[b] |= {t + (x,) for t in reach[a] for x in letters[piece]}
+        return min(len(reach[end]), cap + 1)
 
 
 def ties(universe: Universe, book: np.ndarray, page: Page, first: Read | None = None) -> dict:

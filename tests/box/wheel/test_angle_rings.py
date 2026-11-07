@@ -35,3 +35,20 @@ def test_the_arrays_agree_with_the_exact_crossing_away_from_the_edges():
         assert (rings[k].item[cells][far] == exact[far]).all()
         inside = far & (clearance >= 0)
         assert (rings[k].sign[cells][inside] == through[inside]).mean() > 0.97
+
+
+def test_a_dealt_wheel_keeps_the_items_and_the_arcs_and_moves_where_they_stand():
+    rings = angle_rings.load()
+    dealt = angle_rings.dealt(rings, 5)
+    assert dealt[2] is rings[2]
+    for k in (1, 3, 4):
+        a, b = rings[k], dealt[k]
+        assert np.array_equal(a.item, b.item)
+        assert sorted(a.signs) == sorted(b.signs)
+        assert a.signs != b.signs
+        assert (b.run == -1).all() and b.run_signs == ()
+        for place, middles in enumerate(b.middles):
+            assert len(middles) == len(b.signs[place])
+            assert all(b.item[m] == place and b.sign[m] == i for i, m in enumerate(middles))
+    assert angle_rings.dealt(rings, 5)[3].texts == dealt[3].texts
+    assert angle_rings.dealt(rings, 6)[3].texts != dealt[3].texts

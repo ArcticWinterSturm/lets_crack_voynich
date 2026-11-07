@@ -60,12 +60,13 @@ def test_a_span_starts_with_the_tail_of_one_sign(world):
         assert universe.pieces[book[s, x, y]][0] == universe.pieces[book[s, x, st.SPAN_TAIL]][0]
 
 
-def test_a_span_book_wants_one_fixed_quarter(world):
+def test_a_span_book_wants_a_span_and_no_walk(world):
     _, composer, _ = world
     with pytest.raises(ValueError):
-        composer.span_book(st.Program("any", ("thread3",), "span_one"))
+        composer.span_book(st.Program("next.letter", ("thread3",), "span_one"))
     with pytest.raises(ValueError):
         composer.span_book(st.Program("q1", ("thread3",), "item"))
+    assert composer.span_book(st.Program("any", ("thread3",), "span_one")).shape[1:] == (4 * st.NP, 4 * st.NP + 1)
 
 
 def test_packed_cells_keep_every_piece_once():

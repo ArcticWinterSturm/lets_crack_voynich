@@ -39,6 +39,12 @@ Off, the program is PROGRAM0, the text of examples/program0.vm2 (a test keeps th
            quarter
   piece    hole: V says the piece (whole / before / after the line); choose: the scribe chooses the piece of V's
            ring for every letter (CHOOSE 3), the lattice weighs it by the human cost (cut dear, whole cheap)
+  point    where inside the letter's sign of the row the pointer goes (RemoteFox 7 Nov 2026 through Fable: "souhlasím,
+           že to není žádná nepřesnost", the point carries text; 1 Nov: "defaultně bych šel na střed znaku"): middle
+           (the tables' one point, Program 0 as before); choose (the scribe's choice at every letter, CHOOSE among
+           ROW_POINTS: start, middle, end of the sign's arc); word (a state PT chosen at the start of every word and
+           kept through it); section (a state PT chosen at the start of a section). The world then needs layer 1's
+           tables with ROW_POINTS (world(options) builds them): q = 2 x (point x 68 + place) + side
 """
 
 from __future__ import annotations
@@ -79,6 +85,8 @@ letter:
 GAPS = ("fail", "next", "bench", "shift")
 BENCH_SIGNS = ("any", "gallows")
 PIECE_MODES = ("hole", "choose")
+POINT_MODES = ("middle", "choose", "word", "section")
+ROW_POINTS = (0.0, 0.5, 1.0)
 OPS = ("none", "above", "below", "opposite", "right", "above_right", "joined", "cut")
 OP_SIGNS = (("v", 4), ("169v", 9), ("170", 12), ("171", 13), ("172", 16))
 HIS_OPS = {"v": "above", "169v": "above_right", "170": "joined", "171": "opposite", "172": "none"}
@@ -102,6 +110,7 @@ class Options:
     piece: str = "hole"
     bench_signs: str = "any"
     jump: str = "next"
+    point: str = "middle"
 
     def __post_init__(self) -> None:
         chain = self.chain
@@ -115,6 +124,8 @@ class Options:
             raise ValueError(f"piece is one of {PIECE_MODES}, not {self.piece!r}")
         if self.bench_signs not in BENCH_SIGNS:
             raise ValueError(f"bench_signs is one of {BENCH_SIGNS}, not {self.bench_signs!r}")
+        if self.point not in POINT_MODES:
+            raise ValueError(f"point is one of {POINT_MODES}, not {self.point!r}")
 
     @property
     def chain(self) -> tuple[str, ...]:
@@ -130,6 +141,8 @@ class Options:
             out["bench_signs"] = self.bench_signs
         if self.jump != "next":
             out["jump"] = self.jump
+        if self.point != "middle":
+            out["point"] = self.point
         return out
 
     def worldly(self) -> dict:
@@ -143,9 +156,16 @@ class Options:
 
 
 def world(options: Options = Options(), tables: geometry_vm.Tables | None = None) -> tuple[core.World, dict]:
-    """The world of layer 1 (12|34, as drawn) with the views the switches need."""
-    tables = tables or geometry_vm.build_tables("12|34")
+    """The world of layer 1 (12|34, as drawn; with ROW_POINTS when the point is not the middle) with the views the switches need."""
+    tables = tables or layer_one(options)
     return views.geometry_world(tables, **options.worldly())
+
+
+def layer_one(options: Options = Options()) -> geometry_vm.Tables:
+    """Layer 1's tables for the switches: 12|34, the row points as an axis unless the point is the middle."""
+    if options.point == "middle":
+        return geometry_vm.build_tables("12|34")
+    return geometry_vm.build_tables("12|34", row_points=ROW_POINTS)
 
 
 def program(world_: core.World, tabs: dict, options: Options = Options(), tables: geometry_vm.Tables | None = None) -> asm.Program:
@@ -177,6 +197,10 @@ class Builder:
         if need["twins"] and "r3.whole.err" not in self.ids or need["neighbours"] and "r3.right" not in self.ids:
             raise ValueError("the world lacks the twin or neighbour views (program0.world(options) builds them)")
         self.n_views = len(names)
+        points = len(ROW_POINTS) if self.options.point != "middle" else 1
+        if self.world.view_b[0] != ROW * points:
+            raise ValueError(f"the world has {self.world.view_b[0]} cells a rotation, the point {self.options.point} needs {ROW * points} (program0.world(options) builds it)")
+        self.row = ROW * points
 
     def build(self) -> asm.Program:
         o = self.options
@@ -196,8 +220,13 @@ class Builder:
                 p.reg(op_hole(sign), "hole", len(OPS))
         if o.hit:
             p.reg("HITOP", "hole", 2)
+        if o.point in ("word", "section"):
+            p.reg("PT", "state", len(ROW_POINTS))
+            p["word0" if o.point == "word" else "segment"].choose("PT", len(ROW_POINTS))
         self.tables_()
         b = p["letter"]
+        if o.point == "choose":
+            b.choose(b.aux("pt"), len(ROW_POINTS))
         b.add(b.aux("pl"), "ORIGIN", "letter", 1, QUARTER)
         b.add("Q", "Q", "ONE", JUMPS[o.jump], 4)
         view = "V"
@@ -282,7 +311,14 @@ class Builder:
             b.add(b.aux("at"), "at0", "off", 1, PLACES)
         else:
             b.add(b.aux("at"), "pl", quarter, QUARTER, PLACES)
-        b.add(b.aux("q"), "SIDE", "at", 2, 0)
+        self.q(b, b.aux("q"), "SIDE", "at")
+
+    def q(self, b: asm.Block, out: str, side: str, at: str) -> None:
+        """out = 2 x at + side, and the point's block of the pointer's places when the point is chosen."""
+        b.add(out, side, at, 2, 0)
+        point = {"choose": "pt", "word": "PT", "section": "PT"}.get(self.options.point)
+        if point is not None:
+            b.add(out, out, point, ROW, 0)
 
     def rho(self, b: asm.Block, view: str) -> str:
         """The rotation for a view: T, or 0 on ring 1 (it turns with ring 2)."""
@@ -304,7 +340,7 @@ class Builder:
         """out = the item the line (rho of view, q) meets on the view's ring, -1 a gap."""
         r, idx, end = b.aux("ring"), b.aux("idx"), b.fresh("item")
         rho = self.rho(b, view)
-        b.add(idx, q, rho, ROW, 0)
+        b.add(idx, q, rho, self.row, 0)
         for k in RINGS:
             other = b.fresh("ring")
             b.br(r, "!=", k, other)
@@ -348,7 +384,7 @@ class Builder:
             b.tab(bv, "BENCHVIEW", ri)
             b.tab(off, "BENCHOFF", ri)
             rho = self.rho(b, bv)
-            b.add(idx, "q", rho, ROW, 0)
+            b.add(idx, "q", rho, self.row, 0)
             b.add(idx, idx, off, 1, 0)
             b.tab(cell, "BENCHCELL", idx)
             b.br(cell, "<", 0, other)
@@ -364,7 +400,7 @@ class Builder:
         b.tab(ri, "RINGINDEX", r)
         b.add(sv, x, ri, len(views.SHIFT_PLACES), 0)
         b.tab(sv, "SHIFTVIEW", sv)
-        b.add(b.aux("q0"), "SIDE", "at0", 2, 0)
+        self.q(b, b.aux("q0"), "SIDE", "at0")
         b.add("OFF", x, "ONE", 1, 0)
         b.read(sv, self.rho(b, sv), "q0")
         b.jump(done)
@@ -379,12 +415,12 @@ class Builder:
         plus = b.fresh("plus")
         b.br(e, "==", 1, plus)
         b.add(b.aux("ae"), "at", "ONE", -1, PLACES)
-        b.add(qe, "SIDE", "ae", 2, 0)
+        self.q(b, qe, "SIDE", "ae")
         b.read(tv, self.rho(b, tv), qe)
         b.jump(done)
         b.label(plus)
         b.add(b.aux("ae"), "at", "ONE", 1, PLACES)
-        b.add(qe, "SIDE", "ae", 2, 0)
+        self.q(b, qe, "SIDE", "ae")
         b.read(tv, self.rho(b, tv), qe)
         b.jump(done)
         b.label(ok)
@@ -409,7 +445,7 @@ class Builder:
             if name == "opposite":
                 s1, q2 = b.aux("s1"), b.aux("q2")
                 b.add(s1, "ONE", "SIDE", -1, 0)
-                b.add(q2, s1, "at", 2, 0)
+                self.q(b, q2, s1, "at")
                 b.read(view, self.rho(b, view), q2)
             else:
                 ov = b.aux("ov")

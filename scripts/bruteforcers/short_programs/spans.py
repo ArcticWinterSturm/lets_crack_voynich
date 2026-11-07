@@ -36,6 +36,8 @@ from bruteforcers.short_programs import reading as rd
 TRIOS = 40
 ANNEAL_STEPS = 4000
 VALID_TRIES = 400
+RING_RULES = ("free", "word", "section")
+READINGS_CAP = 1000
 
 
 FREE = st.NP + 1
@@ -50,17 +52,25 @@ class SpanWalk:
     letters through the letter block, VM2's `slip exact`: `slip block` left a section with such a word no path). A letter other
     than the promised one fails; a word whose last letter promised more fails (the tails), or the promise runs into the
     next word (`*_next`). A letter left out by the writer breaks the promise: the word with it is not read.
+    copies > 1 (a span book of `any` or of the thread's points, Composer.span_book): N is the promised row (letter x
+    copies + copy, the copy of the next thread), chosen freely where nothing is promised, so the row a letter was
+    written from is always the state before it (row()).
     """
 
     output: str
+    copies: int = 1
 
     @property
     def name(self) -> str:
-        return f"strict:{self.output}"
+        return f"strict:{self.output}" + (f":{self.copies}" if self.copies > 1 else "")
 
     @property
     def blocks(self) -> int:
-        return st.NP + 1
+        return st.NP * self.copies + 1
+
+    def row(self, state: dict, letter: int) -> int:
+        """The book's row the letter was written from: the letter itself, or the row promised before it."""
+        return letter if self.copies == 1 else state["N"]
 
     @property
     def drive(self) -> None:
@@ -74,6 +84,8 @@ class SpanWalk:
         return state["N"]
 
     def compiled_reader(self, n_settings: int, choices: int) -> asm.Compiled:
+        if self.copies > 1:
+            return copies_reader(n_settings, self.output.endswith("_next"), self.copies)
         return span_reader(n_settings, self.output.endswith("_next"))
 
 
@@ -107,11 +119,48 @@ def span_reader(n_settings: int, runs_on: bool) -> asm.Compiled:
     return asm.compile_program(asm.parse(text), budget=rd.BUDGET)
 
 
+@functools.cache
+def copies_reader(n_settings: int, runs_on: bool, copies: int) -> asm.Compiled:
+    """
+    The reading program of SpanWalk with copies: N the promised row (rows = 17 x copies, TAIL = rows) chosen at a
+    section's start and after a word closed by its tail; the letter must be the promised row's letter. State T x (rows
+    + 1): a book of many copies is read one setting (or a few) at a time.
+    """
+    rows = st.NP * copies
+    columns = rows if runs_on else rows + 1
+    letter_of = [r // copies for r in range(rows)] + [-1]
+    word = "" if runs_on else f"BR N == #{rows}, closed\n  FAIL\nclosed:\n  CHOOSE N, {rows}"
+    text = f"""
+    reg T state {n_settings}
+    reg N state {rows + 1}
+    reg M aux
+    reg x aux
+    reg q aux
+    table LETTEROF {" ".join(map(str, letter_of))}
+    segment:
+      CHOOSE T, {n_settings}
+      CHOOSE N, {rows}
+    letter:
+      TAB x, LETTEROF, N
+      BR x == letter, open
+      FAIL
+    open:
+      CHOOSE M, {columns}
+      ADD q, M, N, #{rows + 1}, 0
+      READ ZERO, T, q
+      MOV N, M
+    word:
+      {word}
+    """
+    return asm.compile_program(asm.parse(text), budget=rd.BUDGET)
+
+
 @dataclass(frozen=True)
 class SpanProgram:
     """A span program read strictly: what scoring.score_program asks of a program (name, cost, steps, input, walk)."""
 
     program: st.Program
+    copies: int = 1
 
     @property
     def name(self) -> str:
@@ -135,7 +184,7 @@ class SpanProgram:
 
     @property
     def walk(self) -> SpanWalk:
-        return SpanWalk(self.program.output)
+        return SpanWalk(self.program.output, self.copies)
 
 
 def family(composer: st.Composer, output: str) -> list[st.Program]:
@@ -183,16 +232,21 @@ def write(
     permutation: np.ndarray,
     errors: float = 0.0,
     units: pl.UnitsOfPage | None = None,
+    copies: int = 1,
 ) -> SpanPlant:
     """
     The plain letters (17 classes) written through a span book under one setting per paragraph (module). `allowed` per
-    letter written: the classes that write the same piece in the same column under that setting.
+    letter written: the classes that write the same piece in the same column under that setting. copies > 1 (a book
+    of `any` or of the thread's points): the scribe lays each thread on a copy of his choice at random among those
+    that write (write_copies).
 
     Raises:
         ValueError: The plain text ran out, or an output that is no span.
     """
     if output not in st.SPANS:
         raise ValueError(f"{output!r} is not one of {st.SPANS}")
+    if copies > 1:
+        return write_copies(universe, book, output, settings, shape, plain, seed, permutation, errors, units, copies)
 
     rng = random.Random(seed)
     inverse = np.argsort(permutation)
@@ -239,6 +293,237 @@ def write(
         written += written_here
     made = pl.Plant(sections, truth, list(settings), permutation, left_out, written, [], allowed)
     return SpanPlant(made, lost)
+
+
+def write_copies(
+    universe: rd.Universe,
+    book: np.ndarray,
+    output: str,
+    settings: list[int],
+    shape: list[list[int]],
+    plain: list[int],
+    seed: int,
+    permutation: np.ndarray,
+    errors: float,
+    units: pl.UnitsOfPage | None,
+    copies: int,
+) -> SpanPlant:
+    """
+    write() over a book of copies: the thread of a letter lies on the copy the previous letter's span went to; where
+    nothing was promised (a paragraph's or a tailed word's start, after a letter left out) the scribe takes any copy
+    of the letter that can write; the copy of the next thread at random among those whose span exists, preferring
+    one from which the letter after it can be written (a scribe who looks one letter ahead; a promise he cannot keep
+    leaves a letter out, and the reader then loses that word).
+
+    Raises:
+        ValueError: The plain text ran out.
+    """
+    rng = random.Random(seed)
+    inverse = np.argsort(permutation)
+    spec = control.PlantSpec(phi=0.0, errors=errors, foreign=0.0)
+    places = [int(permutation[x]) for x in plain]
+    rows = st.NP * copies
+    at = 0
+    sections, truth, allowed, lost = [], [], [], []
+    left_out = written = 0
+    for setting, lengths in zip(settings, shape):
+        table = book[setting]
+        row = None
+        words, plains, allowed_here = [], [], []
+        lost_here = written_here = 0
+        for length in lengths:
+            pieces: list[str] = []
+            letters: list[int] = []
+            may: list[frozenset[int]] = []
+            while len(pieces) < length:
+                if at + 1 >= len(places):
+                    raise ValueError(f"the plain text ran out after {at} letters")
+                x, y = places[at], places[at + 1]
+                at += 1
+                if row is None or row // copies != x:
+                    row = free_row(table, x, y, copies, rng)
+                z = places[at + 1] if at + 1 < len(places) else None
+                column = (
+                    None
+                    if row is None
+                    else copy_column(table, output, row, y, len(pieces), length, universe, copies, rng, z)
+                )
+                if column is None:
+                    lost_here += 1
+                    row = None
+                    continue
+                piece = int(table[row, column])
+                pieces += universe.pieces[piece]
+                letters.append(x)
+                may.append(frozenset(int(inverse[r // copies]) for r in np.flatnonzero(table[:, column] == piece)))
+                written_here += 1
+                row = None if column == rows else column
+                if column == rows:
+                    break
+            units_out = tuple(pieces)
+            if errors:
+                units_out = control_plant.scribe((), units_out, units, spec, rng)
+            words.append([lattices.chain_of_units(units_out)])
+            plains.append(tuple(letters))
+            allowed_here.append(may)
+        sections.append(words)
+        truth.append(plains)
+        allowed.append(allowed_here)
+        lost.append(lost_here / max(1, lost_here + written_here))
+        left_out += lost_here
+        written += written_here
+    made = pl.Plant(sections, truth, list(settings), permutation, left_out, written, [], allowed)
+    return SpanPlant(made, lost)
+
+
+def free_row(table: np.ndarray, x: int, y: int, copies: int, rng: random.Random) -> int | None:
+    """A copy of letter x the scribe may start from: one with a span to some copy of y or a tail, at random."""
+    rows = st.NP * copies
+    targets = [y * copies + c for c in range(copies)] + [rows]
+    options = [x * copies + c for c in range(copies) if (table[x * copies + c, targets] >= 0).any()]
+    return rng.choice(options) if options else None
+
+
+def copy_column(
+    table: np.ndarray,
+    output: str,
+    row: int,
+    y: int,
+    so_far: int,
+    length: int,
+    universe: rd.Universe,
+    copies: int,
+    rng: random.Random,
+    z: int | None = None,
+) -> int | None:
+    """
+    column_of over a row of copies: the next thread's copy at random among those that write (those from which z, the
+    letter after y, or a tail can be written first), then the same rule.
+    """
+    rows = st.NP * copies
+    spans = [y * copies + c for c in range(copies) if table[row, y * copies + c] >= 0]
+    if z is not None:
+        onward = [c for c in spans if (table[c, [z * copies + k for k in range(copies)] + [rows]] >= 0).any()]
+        spans = onward or spans
+    column = rng.choice(spans) if spans else None
+    if output.endswith("_next"):
+        return column
+    tail = int(table[row, rows])
+    span = int(table[row, column]) if column is not None else -1
+    closes = so_far + len(universe.pieces[tail]) >= length if tail >= 0 else False
+    closes |= span >= 0 and so_far + len(universe.pieces[span]) >= length
+    if closes and tail >= 0:
+        return rows
+    return column
+
+
+def chain_paths(coverage: rd.Coverage, book: np.ndarray, rings: int = 1, rule: str = "free") -> np.ndarray:
+    """
+    [settings, word types] the scribe's paths through a span book (Composer.span_book, or ring_span_book with `rings`
+    blocks of columns): sequences of rows (a letter's thread on a copy) whose pieces spell the word, the piece of a
+    letter running to the next letter's row (the chain) and the last one a tail (a book of `*_next` has no tails: the
+    word may end on any promised row). Every row may start a word. rule: which ring a piece may take, `free` per
+    piece, `word` one ring for the whole word (the paths of each ring summed), `section` one ring per paragraph (the
+    result then has settings x rings rows, ring slowest: one setting of ring r is row r x settings + s). Counts as
+    floats (exact up to 2^53).
+
+    Raises:
+        ValueError: An unknown rule, or columns that are not rings blocks.
+    """
+    if rule not in RING_RULES:
+        raise ValueError(f"rule is one of {RING_RULES}, not {rule!r}")
+    n_settings, rows, width = book.shape
+    if width % rings or width // rings != rows + 1:
+        raise ValueError(f"a book of {width} columns is not {rings} blocks of {rows + 1}")
+    if rule == "section":
+        stacked = np.concatenate([book[:, :, r * (rows + 1) : (r + 1) * (rows + 1)] for r in range(rings)], axis=0)
+        return chain_paths(coverage, stacked)
+    if rule == "word":
+        return sum(chain_paths(coverage, book[:, :, r * (rows + 1) : (r + 1) * (rows + 1)]) for r in range(rings))
+
+    groups = piece_entries(coverage, book, rows + 1)
+    runs_on = not (book[:, :, rows :: rows + 1] >= 0).any()
+    out = np.zeros((n_settings, len(coverage.types)))
+    for ty, (end, spans) in enumerate(coverage.types):
+        ways = np.zeros((end + 1, n_settings, rows))
+        ways[0] = 1.0
+        total = np.zeros(n_settings)
+        for a, b, piece in sorted(spans):
+            if piece not in groups or not ways[a].any():
+                continue
+            s, r, target = groups[piece]
+            values = ways[a][s, r]
+            tail = target == rows
+            if b == end:
+                total += np.bincount(s[tail], values[tail], minlength=n_settings)
+            on = ~tail
+            np.add.at(ways[b], (s[on], target[on]), values[on])
+        out[:, ty] = ways[end].sum(1) if runs_on else total
+    return out
+
+
+def piece_entries(coverage: rd.Coverage, book: np.ndarray, block: int) -> dict[int, tuple[np.ndarray, ...]]:
+    """Per piece the page's words use: the (setting, row, target row or tail) of every cell of the book that writes it."""
+    used = np.array(sorted({piece for _, spans in coverage.types for _, _, piece in spans}), dtype=np.int64)
+    s, r, c = np.nonzero(np.isin(book, used))
+    pieces = book[s, r, c]
+    order = np.argsort(pieces, kind="stable")
+    s, r, c, pieces = s[order], r[order], c[order] % block, pieces[order]
+    cuts = np.flatnonzero(np.diff(pieces)) + 1
+    starts = np.concatenate([[0], cuts])
+    ends = np.concatenate([cuts, [len(pieces)]])
+    return {int(pieces[a]): (s[a:b], r[a:b], c[a:b]) for a, b in zip(starts, ends) if b > a}
+
+
+def chain_readings(
+    coverage: rd.Coverage, table: np.ndarray, ty: int, copies: int, rings: int = 1, rule: str = "free", cap: int = READINGS_CAP
+) -> int:
+    """
+    The reader's readings of a word type under one setting (table = book[setting]): the different sequences of
+    letters (row // copies) of the scribe's paths (chain_paths), at most cap + 1 (more is reported as cap + 1). rule
+    `word` the union over the rings taken one at a time; `section` wants the table of the paragraph's ring.
+
+    Raises:
+        ValueError: An unknown rule.
+    """
+    if rule not in RING_RULES:
+        raise ValueError(f"rule is one of {RING_RULES}, not {rule!r}")
+    rows = table.shape[0]
+    if rule == "word" and rings > 1:
+        found: set[tuple[int, ...]] = set()
+        for r in range(rings):
+            found |= readings_of_chain(coverage, table[:, r * (rows + 1) : (r + 1) * (rows + 1)], ty, copies, cap)
+        return min(len(found), cap + 1)
+    return min(len(readings_of_chain(coverage, table, ty, copies, cap)), cap + 1)
+
+
+def readings_of_chain(coverage: rd.Coverage, table: np.ndarray, ty: int, copies: int, cap: int) -> set[tuple[int, ...]]:
+    rows = table.shape[0]
+    end, spans = coverage.types[ty]
+    entries: dict[int, list[tuple[int, int]]] = {}
+    for _, _, piece in spans:
+        if piece not in entries:
+            r, c = np.nonzero(table == piece)
+            entries[piece] = list(zip(r.tolist(), (c % (rows + 1)).tolist()))
+    runs_on = not (table[:, rows :: rows + 1] >= 0).any()
+    reach: list[dict[int, set]] = [{} for _ in range(end + 1)]
+    reach[0] = {row: {()} for row in range(rows)}
+    final: set[tuple[int, ...]] = set()
+    for a, b, piece in sorted(spans):
+        for row, target in entries[piece]:
+            if row not in reach[a]:
+                continue
+            grown = {t + (row // copies,) for t in reach[a][row]}
+            if target == rows:
+                if b == end:
+                    final |= grown
+                continue
+            here = reach[b].setdefault(target, set())
+            if len(here) <= cap:
+                here |= grown
+    if runs_on:
+        final = set().union(*reach[end].values()) if reach[end] else set()
+    return final
 
 
 def column_of(
