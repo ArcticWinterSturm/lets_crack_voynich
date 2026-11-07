@@ -56,8 +56,25 @@ Nulls     counted by the same code, the setting chosen again:
   shuffle the words shuffled inside every line (the path and the positions), 20 draws;
   sign    negative control: one glyph under the thread (`sign` of rings 1, 3, 4), any number of pieces a word;
   S inf   the thread free per piece.
-          p = (1 + draws at least as good) / (1 + draws). The rule holds only above both the dealt wheel and the
-          shuffled words; the drawn wheel should win mainly by the length of the path at the same coverage.
+  foreign (added after the control: the drawn wheel read a plant of a dealt wheel better than 20 other dealt wheels,
+          S = 1 0.812 against 0.764-0.804, and an evened drawn wheel the same, so not the glyphs' widths) the dealt
+          null's bias: FOREIGN_PLANTS plants written by the walk (S = 1) on dealt wheels outside the null's draws, in
+          the shape of the measured text, read by the drawn wheel against the same 20 dealt wheels (`calibrate`).
+Criterion (written before the manuscript ran; the agent of the wheel, 7 Nov): five foreign plants are too few for a
+          spread in sd, so the rule has no distribution: the manuscript counts only where the drawn wheel's z against
+          the dealt wheels (coverage up, walk per word down) lies beyond the z of every one of the five foreign
+          plants at the same S, and above the shuffled words; even then the verdict is at most "weak". Every value is
+          listed, not a mean. S = 1 and S = 5 are reported side by side (I290 is written whole at S = 5, in places of
+          the row, a unit other than Fable's clicks). The disc's turn is told in signs of the row (the beak aimed at a
+          sign); settings within one sign write the same.
+          p = (1 + draws at least as good) / (1 + draws), z = (drawn - mean) / sd of the draws. The rule holds only above both the dealt wheel and the
+          shuffled words; the drawn wheel should win mainly by the length of the path at the same coverage. The axes
+          of `best` against 20 dealt draws, the pair `item` against 10 (its scan is ten times slower).
+Manuscript (prediction written before the nulls ran; the drawn wheel's coverage was seen once while timing the scan,
+          2-4 pieces: f66r by line 0.40 / 0.57 / 0.66 / 0.98 at S = 0 / 1 / 2 / inf, f58r 0.29 / 0.46 / 0.56 / 0.94)
+          no S <= 5 reaches 0.95, so the walk alone is no rule of the outer layer; at finite S the dealt wheel writes
+          about as many words (as in step 2); at S inf the drawn wheel walks shorter than the dealt wheels on f66r by
+          line (p <= 0.1, the lines like I290), on f58r not clearly.
 Control   (predictions written before the runs; control_run.txt)
   plant   written by the walk (S = 1, the disc held by the line, f58r's lines and word lengths, 2-4 pieces, the point
           a choice, no pair, 4 % of the words with a local slip of the scribe, no filler): coverage at S = 1 >= 0.9,
@@ -119,6 +136,8 @@ SHUFFLE_SEED = 8200
 PLANT_SEED = 8300
 PLANT_ERRORS = 0.04
 PLANT_TRIES = 40
+FOREIGN_SEED = 8400
+FOREIGN_PLANTS = 3
 I290_LINE = 4
 I290_SETTINGS = (63, 64, 129, 130, 173, 174)
 DEMO_LINES = (0, 1, 4)
@@ -129,6 +148,15 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.strip().split("\n")[0])
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("control", help="the plants and the known answer of I290")
+    calibrate = commands.add_parser(
+        "calibrate", help="the drawn wheel on plants of dealt wheels in a text's shape"
+    )
+    calibrate.add_argument("--text", choices=TEXTS, required=True)
+    calibrate.add_argument("--plants", type=int, default=FOREIGN_PLANTS)
+    calibrate.add_argument(
+        "--start", type=int, default=0, help="the first plant's index"
+    )
+    calibrate.add_argument("--draws", type=int, default=DRAWS)
     measure = commands.add_parser(
         "measure", help="coverage and path over S on a text against the nulls"
     )
@@ -151,6 +179,9 @@ def main() -> None:
     args = parser.parse_args()
     if args.command == "control":
         control()
+        return
+    if args.command == "calibrate":
+        calibrate_text(args.text, args.plants, args.draws, args.start)
         return
     if args.command == "measure":
         measure_text(args.text, args.draws, args.shuffles)
@@ -384,7 +415,8 @@ def measure_text(name: str, draws: int, shuffles: int) -> None:
     for draw in range(shuffles):
         mixed = universe.text(shuffled_lines(text, rng, f"{name}:shuffled{draw}"))
         for key, walk in walks.items():
-            shuffled[key].append(score(drawn, mixed, walk))
+            if key[0] == "cut 2-4":
+                shuffled[key].append(score(drawn, mixed, walk))
         print(f"# shuffle {draw + 1}/{shuffles}", file=sys.stderr, flush=True)
 
     emit(
@@ -426,7 +458,50 @@ def compared(real: Score, dealt: list[Score], shuffled: list[Score]) -> dict:
         out[f"{name} p"] = p_high(real.coverage, coverage)
         out[f"{name} walked"] = spread(per_word)
         out[f"{name} p walked"] = p_low(real.per_word, per_word)
+        out[f"{name} z"] = zscore(real.coverage, coverage)
+        out[f"{name} z walked"] = zscore(real.per_word, per_word)
     return out
+
+
+def calibrate_text(name: str, plants: int, draws: int, start: int = 0) -> None:
+    """
+    The bias of the dealt null (control, plant on a dealt wheel): plants written by the walk (S = 1) on dealt wheels
+    that are not among the null's draws, in the shape of the text, read by the drawn wheel and by the null's dealt
+    wheels at every S. Their z (and rank) is what the drawn wheel gains on a text it did not write; the manuscript
+    counts only beyond it.
+    """
+    universe = Universe()
+    drawn = Board(universe)
+    shape = ps.manuscript_text(name)
+    boards = [
+        Board(universe, angle_rings.dealt(angle_rings.load(), NULL_SEED + draw))
+        for draw in range(draws)
+    ]
+    emit({"calibrate": name, "plants": plants, "draws": draws})
+    for k in range(start, start + plants):
+        writer = Board(
+            universe, angle_rings.dealt(angle_rings.load(), FOREIGN_SEED + k)
+        )
+        plant = write_plant(writer, shape, 1, PLANT_SEED + 10 + k, f"{name}:foreign{k}")
+        words = universe.text(plant.text)
+        for step in STEPS:
+            walk = Walk(step=step)
+            row = {"plant": k, "S": "inf" if step is None else step}
+            row.update(
+                compared(
+                    score(drawn, words, walk),
+                    [score(b, words, walk) for b in boards],
+                    [],
+                )
+            )
+            emit(
+                {
+                    key: value
+                    for key, value in row.items()
+                    if not key.startswith("shuffled")
+                }
+            )
+        print(f"# foreign plant {k + 1}/{start + plants}", file=sys.stderr, flush=True)
 
 
 def shuffled_lines(text: ps.Text, rng: random.Random, name: str) -> ps.Text:
@@ -584,41 +659,59 @@ def pins_rows(universe: Universe, words: WalkText, read: WalkRead) -> None:
 
 
 def demo_rows(step: int, draws: int) -> None:
-    """f66r lines 1, 2, 4 and the first paragraph of f58r word by word, on the drawn wheel and on the best dealt one."""
+    """
+    f66r lines 1, 2, 4 and the first paragraph of f58r word by word, and f66r lines 1 and 2 as one section with the
+    thread carried across the line (the pins `p` -> `qok`), on the drawn wheel and on the best dealt one.
+    """
     universe = Universe()
     drawn = Board(universe)
-    texts = []
-    lines = ps.manuscript_text("f66r:line")
-    texts.append(
-        ps.Text(
-            "demo:f66r",
-            [lines.sections[k] for k in DEMO_LINES],
-            [lines.lines[k] for k in DEMO_LINES],
-            [lines.written[k] for k in DEMO_LINES],
-        )
-    )
-    para = ps.manuscript_text("f58r:paragraph")
-    texts.append(
-        ps.Text("demo:f58r", para.sections[:1], para.lines[:1], para.written[:1])
-    )
     walk = Walk(step=step)
+    lines = ps.manuscript_text("f66r:line")
+    para = ps.manuscript_text("f58r:paragraph")
+    first = ps.manuscript_text("f66r:paragraph")
+    keep = [k for k, line in enumerate(first.lines[0]) if line < 2]
+    texts = [
+        (
+            ps.Text(
+                "demo:f66r",
+                [lines.sections[k] for k in DEMO_LINES],
+                [lines.lines[k] for k in DEMO_LINES],
+                [lines.written[k] for k in DEMO_LINES],
+            ),
+            walk,
+        ),
+        (
+            ps.Text("demo:f58r", para.sections[:1], para.lines[:1], para.written[:1]),
+            walk,
+        ),
+        (
+            ps.Text(
+                "demo:f66r lines 1-2 carried",
+                [[first.sections[0][k] for k in keep]],
+                [[first.lines[0][k] for k in keep]],
+                [[first.written[0][k] for k in keep]],
+            ),
+            dataclasses.replace(walk, line="carry"),
+        ),
+    ]
     dealt = [
         Board(universe, angle_rings.dealt(angle_rings.load(), NULL_SEED + k))
         for k in range(draws)
     ]
-    for text in texts:
+    for text, rule in texts:
         words = universe.text(text)
         ranked = sorted(
-            range(draws), key=lambda k: sum(score(dealt[k], words, walk).costs)
+            range(draws), key=lambda k: sum(score(dealt[k], words, rule).costs)
         )
         for title, board in (
             ("drawn wheel", drawn),
             (f"best of {draws} dealt wheels (draw {ranked[0]})", dealt[ranked[0]]),
         ):
-            found = score(board, words, walk)
-            read = read_walk(universe, board, words, walk, found.settings)
+            found = score(board, words, rule)
+            read = read_walk(universe, board, words, rule, found.settings)
             print(
-                f"\n## {text.name}, {title}, {walk.name}: written {found.words - found.slips}/{found.words}, walked {found.walked} places"
+                f"\n## {text.name}, {title}, {rule.name}: written {found.words - found.slips}/{found.words}, "
+                f"walked {found.walked} places"
             )
             for s, row in enumerate(read.words):
                 print(
@@ -626,6 +719,7 @@ def demo_rows(step: int, draws: int) -> None:
                 )
                 for word, pieces in zip(text.written[s], row):
                     print("  " + describe_word(universe, board, word, pieces))
+            pins_rows(universe, words, read)
 
 
 def move_shares(read: WalkRead) -> list[float]:
@@ -709,7 +803,8 @@ def describe_word(
 def describe_setting(board: Board, setting: int) -> str:
     index = int(board.settings[setting])
     found = board.wheel.settings[index]
-    return f"setting {index}: {found.describe()}, disc turned {found.rotation.turns[0]:+.2f} deg"
+    turn = found.rotation.turns[0]
+    return f"setting {index}: {found.describe()}, disc turned {turn:+.2f} deg = {turn / (360 / st.PLACES):+.1f} signs of the row"
 
 
 def place_name(universe: Universe, place: int) -> str:
@@ -726,6 +821,13 @@ def spread(values: list) -> str | None:
     if not values:
         return None
     return f"{min(values)} .. {round(statistics.mean(values), 3)} .. {max(values)}"
+
+
+def zscore(real: float | None, null: list) -> float | None:
+    values = [v for v in null if v is not None]
+    if real is None or len(values) < 2 or statistics.pstdev(values) == 0:
+        return None
+    return round((real - statistics.mean(values)) / statistics.pstdev(values), 2)
 
 
 def p_high(real: float | None, null: list) -> float | None:

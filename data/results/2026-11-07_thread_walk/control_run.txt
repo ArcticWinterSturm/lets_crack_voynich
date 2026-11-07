@@ -1,0 +1,37 @@
+{"control": "predictions", "text": "plant S=1 on the drawn wheel: coverage at S=1 >= 0.9, S=0 clearly lower, S=1..5 within 0.05; S=1 coverage above every dealt draw, walk at S inf shorter than every dealt draw (p <= 0.05); true setting >= 0.5 of the lines, true place >= 0.5 of the pieces. Plant on a dealt wheel: the drawn wheel p > 0.05 in both. I290 at the settings near -30: 8 of 8 words at S <= 3, walk 6-16 places, threads on places 40-56."}
+{"control": "plant on the drawn wheel", "sections": 41, "words": 373}
+{"walk": "S=0 pieces=2-4 pair=double line=free slip=free kind=cut points=3", "coverage": 0.6649, "walked_per_word": 0.0}
+{"walk": "S=1 pieces=2-4 pair=double line=free slip=free kind=cut points=3", "coverage": 0.9893, "walked_per_word": 0.924}
+{"walk": "S=2 pieces=2-4 pair=double line=free slip=free kind=cut points=3", "coverage": 0.9893, "walked_per_word": 0.878}
+{"walk": "S=3 pieces=2-4 pair=double line=free slip=free kind=cut points=3", "coverage": 0.992, "walked_per_word": 0.886}
+{"walk": "S=5 pieces=2-4 pair=double line=free slip=free kind=cut points=3", "coverage": 0.992, "walked_per_word": 0.886}
+{"walk": "S=inf pieces=2-4 pair=double line=free slip=free kind=cut points=3", "coverage": 0.9946, "walked_per_word": 1.005}
+{"null": "dealt wheels reading the plant of the drawn wheel", "draws": 20, "S=1 coverage": 0.9893, "dealt": "0.7024 .. 0.725 .. 0.7587", "p": 0.048, "S=inf coverage": 0.9946, "dealt S=inf coverage": "0.9544 .. 0.979 .. 0.9946", "S=inf walked per word": 1.005, "dealt walked": "3.875 .. 4.39 .. 4.887", "p walked": 0.048}
+{"recovered": "plant of the drawn wheel read by the VM at S=1", "lines": 41, "true setting": 0.415, "setting within 2 degrees": 0.683, "pieces compared (words of the true count)": 870, "true place": 0.625, "place within 1": 0.878, "VM value = scan": true}
+{"control": "plant on a dealt wheel: the drawn wheel against other dealt wheels"}
+{"null": "dealt wheels reading the plant of a dealt wheel", "draws": 20, "S=1 coverage": 0.8123, "dealt": "0.7641 .. 0.79 .. 0.8043", "p": 0.048, "S=inf coverage": 0.9893, "dealt S=inf coverage": "0.9732 .. 0.983 .. 0.9893", "S=inf walked per word": 2.875, "dealt walked": "2.902 .. 3.36 .. 4.027", "p walked": 0.048}
+{"control": "I290", "line": "qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary", "settings": [63, 64, 129, 130, 173, 174]}
+{"walk": "S=1 pieces=2-4 pair=double line=free slip=free kind=cut points=3", "written": "6/8", "walked": 9, "setting": "setting 130: cut 2 (12|34), beak v r3:30 on t r2:61, disc turned -27.15 deg", "places": "43..54", "window": "169v q3 .. r q4"}
+{"walk": "S=2 pieces=2-4 pair=double line=free slip=free kind=cut points=3", "written": "6/8", "walked": 8, "setting": "setting 63: cut 2 (12|34), beak v r4:1 on s r2:62, disc turned -33.75 deg", "places": "41..53", "window": "m q3 .. d q4"}
+{"walk": "S=3 pieces=2-4 pair=double line=free slip=free kind=cut points=3", "written": "7/8", "walked": 19, "setting": "setting 174: cut 2 (12|34), beak vo r3:20 on r r2:37, disc turned -24.10 deg", "places": "43..55", "window": "169v q3 .. v q4"}
+{"walk": "S=5 pieces=2-4 pair=double line=free slip=free kind=cut points=3", "written": "8/8", "walked": 26, "setting": "setting 64: cut 2 (12|34), beak v r4:1 on @170; r2:63, disc turned -28.57 deg", "places": "42..54", "window": "p q3 .. r q4"}
+{"walk": "S=inf pieces=2-4 pair=double line=free slip=free kind=cut points=3", "written": "8/8", "walked": 26}
+{"walk": "S=1 pieces=1-4 pair=double line=free slip=free kind=cut points=3", "written": "6/8", "walked": 8, "setting": "setting 130: cut 2 (12|34), beak v r3:30 on t r2:61, disc turned -27.15 deg", "places": "43..54", "window": "169v q3 .. r q4"}
+{"walk": "S=2 pieces=1-4 pair=double line=free slip=free kind=cut points=3", "written": "7/8", "walked": 15, "setting": "setting 130: cut 2 (12|34), beak v r3:30 on t r2:61, disc turned -27.15 deg", "places": "43..54", "window": "169v q3 .. r q4"}
+{"walk": "S=3 pieces=1-4 pair=double line=free slip=free kind=cut points=3", "written": "7/8", "walked": 14, "setting": "setting 64: cut 2 (12|34), beak v r4:1 on @170; r2:63, disc turned -28.57 deg", "places": "42..54", "window": "p q3 .. r q4"}
+{"walk": "S=5 pieces=1-4 pair=double line=free slip=free kind=cut points=3", "written": "8/8", "walked": 24, "setting": "setting 64: cut 2 (12|34), beak v r4:1 on @170; r2:63, disc turned -28.57 deg", "places": "42..54", "window": "p q3 .. r q4"}
+{"walk": "S=inf pieces=1-4 pair=double line=free slip=free kind=cut points=3", "written": "8/8", "walked": 24}
+{"walk": "S=1 pieces=any pair=double line=free slip=free kind=cut points=3", "written": "6/8", "walked": 8, "setting": "setting 130: cut 2 (12|34), beak v r3:30 on t r2:61, disc turned -27.15 deg", "places": "43..54", "window": "169v q3 .. r q4"}
+{"walk": "S=2 pieces=any pair=double line=free slip=free kind=cut points=3", "written": "7/8", "walked": 15, "setting": "setting 130: cut 2 (12|34), beak v r3:30 on t r2:61, disc turned -27.15 deg", "places": "43..54", "window": "169v q3 .. r q4"}
+{"walk": "S=3 pieces=any pair=double line=free slip=free kind=cut points=3", "written": "7/8", "walked": 14, "setting": "setting 64: cut 2 (12|34), beak v r4:1 on @170; r2:63, disc turned -28.57 deg", "places": "42..54", "window": "p q3 .. r q4"}
+{"walk": "S=5 pieces=any pair=double line=free slip=free kind=cut points=3", "written": "8/8", "walked": 24, "setting": "setting 64: cut 2 (12|34), beak v r4:1 on @170; r2:63, disc turned -28.57 deg", "places": "42..54", "window": "p q3 .. r q4"}
+{"walk": "S=inf pieces=any pair=double line=free slip=free kind=cut points=3", "written": "8/8", "walked": 24}
+# I290 line, S=3 pieces=2-4 pair=double line=free slip=free kind=cut points=3, setting 174: cut 2 (12|34), beak vo r3:20 on r r2:37, disc turned -24.10 deg
+    qokeeody  qok = r1 before under d q4 (start, place 53, move free) + eeody = r4 after under r q4 (end, place 54, move +1)
+     qokeody  qok = r1 before under d q4 (start, place 53, move -1) + eody = r4 after under v q4 (start, place 55, move +2)
+     qokeody  qok = r1 before under d q4 (start, place 53, move -2) + eody = r4 after under v q4 (start, place 55, move +2)
+       qokar  qok = r1 before under d q4 (start, place 53, move -2) + ar = r1 after under d q4 (middle, place 53, move +0)
+       sheky  shek = r4 before under 172 q3 (start, place 50, move -3) + y = r4 after under 172 q3 (middle, place 50, move +0)
+    qokeeody  slip (no walk writes it)
+       okedy  o = r4 before under 169v q3 (middle, place 43, move free) + ked = r3 before under t q3 (middle, place 44, move +1) + y = r1 after under s q3 (end, place 45, move +1)
+      kodary  k = r3 before under t q3 (start, place 44, move -1) + o = r4 before under 169v q3 (middle, place 43, move -1) + dar = r3 after under t q3 (middle, place 44, move +1) + y = r1 after under s q3 (end, place 45, move +1)
