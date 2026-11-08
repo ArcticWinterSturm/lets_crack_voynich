@@ -243,8 +243,7 @@ def ring_name(ring: int) -> str:
 def show_line(line: Line, cuts: frozenset[str], name: str, rows, best: list[float], sets, detailed: bool) -> None:
     runs = runs_of(best)
     longest = max(runs, key=lambda r: r[1] - r[0])
-    delta = (longest[0] + longest[1]) / 2
-    delta = float(round(delta))
+    delta = float((round((longest[0] + longest[1]) / 2) + 180) % 360 - 180)
     positions = next(p for d, p, _ in rows if d == delta)
     skipped = next(s for d, _, s in rows if d == delta)
     walk = thread.line_walk(line.variants, GROUPING, (delta,), cuts, keep_path=True)
@@ -515,7 +514,7 @@ def column_check(lines: list[Line], result: dict) -> None:
         rows, best = result["solved"][line.number]
         runs = runs_of(best)
         longest = max(runs, key=lambda r: r[1] - r[0])
-        delta = float(round((longest[0] + longest[1]) / 2))
+        delta = float((round((longest[0] + longest[1]) / 2) + 180) % 360 - 180)
         walk = thread.line_walk(line.variants, GROUPING, (delta,), thread.PROTOTYPE_CUTS, keep_path=True)
         first = thread.positions(walk.path, GROUPING, (delta,))
         print(f"   line {line.number:2d}: column {signs[line.number]!r}; beak at {delta:+.0f} on {thread.beak(delta)}; first thread on {'/'.join(first[0]['row']) if first else '-'}")
