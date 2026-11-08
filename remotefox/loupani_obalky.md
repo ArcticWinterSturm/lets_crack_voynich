@@ -2,29 +2,13 @@
 
 Stránka je vygenerovaná z [`loupani_obalky_teorie.toml`](loupani_obalky_teorie.toml) a [`loupani_obalky_todo.toml`](loupani_obalky_todo.toml) skriptem `scripts/tools/loupani_obalky.py` (pouští ho i build webu); obrázky kreslí `scripts/figures/thread_word_figure.py` z bloků `kolo` v těch souborech. Ručně se mění jen toml.
 
-Přehled o loupání vnější vrstvy šifry: co tvrdíme, na konkrétním slově a kole, a co budeme ověřovat. Stav k 8. 11. 2026 dopoledne. Jeho slova jsou v rámečcích doslova s časem a místem; všechno ostatní je shrnutí a výklad agentek (Opus, Fable) a je tak označené. Slova a položky v abecedě kola, prstence r1 až r4 zvenku dovnitř, r2 = řada sedmnácti, střed = osm nápisů uprostřed.
+Přehled o loupání vnější vrstvy šifry: co tvrdíme, na konkrétním slově a kole, a co budeme ověřovat. Stav k 8. 11. 2026 dopoledne. Oddíl Co děláme shrnuje jeho zadání vlastními slovy; u teorií jsou jeho slova v rámečcích doslova s časem a místem; všechno ostatní je shrnutí a výklad agentek (Opus, Fable) a je tak označené. Slova a položky v abecedě kola, prstence r1 až r4 zvenku dovnitř, r2 = řada sedmnácti, střed = osm nápisů uprostřed.
 
 ## Co děláme
 
-Luštíme text a jdeme po krocích zpátky. Teď se loupe jen vrchní level: co písař udělá s kolem před opisem a při něm, tedy jak je natočený disk, kde stojí nit, z kterého prstence opisuje a jaký kus (levá část položky po nit, pravá od niti, jeden znak, celá položka). Hypotéza z jednoho místa se beze změny zkouší o řádek níž. Písmeno, klíč a kopie řady jsou spodní vrstva a nepředpokládají se. Jeho slova:
+*Shrnutí jeho zadání ze 7. a 8. 11., ne citát.*
 
-> !! (RemoteFox, 7. 11., skill voynich, Pointa) „to co se v podstate snazime udelat je reverse engineering toho algoritmu / postupu. a ted matchujeme ciphertext na mista kola a hledame v tom pattern, posledni krok algoritmu, nebo dva. a pak pujdeme dal na dalsi predchozi kroky, az casem dorazime na cleartext“
-
-> !! (RemoteFox, 8. 11. 02:22:53, chat controllera, přepis fdd0c927) „jakoze dokud neodloupneme tu obalku, tak doslova nemuzeme jit o level niz“
-
-> !! (RemoteFox, 8. 11. 02:24:25, chat controllera, přepis fdd0c927) „chceme najit vrchni level algoritmu, to co se stane pred tim a ve chvili kdy pisar opisuje z kola neco“
-
-> !! (RemoteFox, 8. 11. 02:24:45, chat controllera, přepis fdd0c927) „proc tady urizne levou cast, proc tady pravou, proc tady jen jeden znak, nemusime odpovedet na vsechno, ale idealne na co nejvic“
-
-> !! (RemoteFox, 8. 11. 02:26:02, chat controllera, přepis fdd0c927) „kdyz navrhnes algoritmus ze to nejak otocis, nekam das nit, tak proste to samy musi platit i o radek niz; neni to cely algoritmus, je to posledni layer“
-
-> !! (RemoteFox, 8. 11. 10:22:45, chat controllera, přepis fdd0c927) „no ja zas nechapu kde se tady nechapeme; jsem rikal ze hledame .. idk jak to popsat. algoritmus posledniho layeru, ze? tzn krok nebo dva nebo tak neco co dela pisar pred tim nez to opise a behem toho co to opise“
-
-> !! (RemoteFox, 8. 11. 10:32:27, chat controllera, přepis fdd0c927) „… anomalie chceme, ptze se na ne dobre formuji hypotezy; znamena to ze na tomhle jednom miste, a jinde ne dela sifra neco divnyho … staci se jen ptat proc se to stalo a formovat hypotezy jak se to stane a pak to zkouset merit jestli to plati i na jinych kusech textu. neni spatne kdyz vyvracite hypotezy, ale jen vyvraceni samo o sobe nestaci. musite taky formovat nejaky novy“
-
-> !! (RemoteFox, 8. 11. 10:34:16, chat controllera, přepis fdd0c927) „jo, tohle znamena ze proste jen nemame dostatecne komplexni model. coz je jasny ze, zatim ho zakladame na jedny veci s niti. jde o to dovymyslet si jak to teda funguje vic do detailu. to kolo je komplikovana vec, necekam ze pouzivaj jeden jedinej krok jak opsat vystup, bude jich urcite vic“
-
-> !! (RemoteFox, 8. 11. dopoledne, chat controllera, zadání téhle stránky) „chci do remotefox/ novy .md ktery bude nazvany "loupani obalky", tam dump vseho, ktery zjistis tak ze se poptas fable a opusu a cely to vysyntetizujes. co delame. jaky mame teorie, kde si stojime, co bude dalsi. vytvor na to loupani_obalky_teorie.toml a loupani_obalky_todo.toml, ze kterych budou generovany veci v tom .md. dal; chci tam vizualizace. toho na co teorie mame, toho co budeme overovat. chci script co bude kreslit maly kola a na nich cervene zvyraznovat ty operace. detaily necham na tobe, ale chci to videt graficky; natoceni prstence, zobacky, nit, nejaky sipky co se kde opisuje. ne cely radky, ale treba slovo konkretni, jak se vlastne opisuje, jak je kolo nastaveny a tak“
+Luštíme text a děláme reverse engineering postupu po krocích zpátky. Šifrový text matchujeme na místa kola a hledáme v tom vzor posledního kroku nebo dvou. K dřívějším krokům a nakonec k otevřenému textu se dostaneme až potom: dokud neodloupneme obálku, o level níž jít nejde. Písmeno, klíč a kopie řady jsou spodní vrstva a nepředpokládají se. Hledáme algoritmus posledního layeru, tedy krok nebo dva, které písař udělá s kolem před opisem a během něj. Jde o to, jak je natočený disk, kde stojí nit, z kterého prstence opisuje a jaký kus (levá část položky po nit, pravá od niti, jeden znak, celá položka). Ideálně odpovědět na co nejvíc z otázek, proč tady uřízne levou část, proč pravou a proč jen jeden znak; na všechno odpovědět nemusíme. Navržený krok (nějak otočit, někam dát nit) musí beze změny platit i o řádek níž. Není to celý algoritmus, jen poslední layer. Anomálie chceme: místo, kde šifra dělá něco divného jen tam a jinde ne, prozrazuje informaci. Ptáme se proto, proč se to stalo, tvoříme hypotézu, jak se to stane, a měříme, jestli platí i na jiných kusech textu. Vyvracet hypotézy je v pořádku, ale samo to nestačí, pokaždé musí přijít nová. Že něco nesedí, znamená hlavně, že model ještě není dost podrobný. Kolo je komplikovaná věc a kroků opisu bude určitě víc. Stránka je souhrn od Fable a Opusu: co děláme, jaké máme teorie, kde stojíme a co bude dál. U teorií a ověřování jsou malá kola, na kterých je červeně vidět operace na konkrétním slově: natočení, zobáčky, nit a co se odkud opisuje.
 
 ## Kde stojíme
 
