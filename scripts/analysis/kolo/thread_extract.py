@@ -665,17 +665,27 @@ def inner_wildcard(lines: list[Line], rows: dict, cuts: frozenset[str]) -> None:
                     kind = "inside, off the edges"
                 where[kind] += 1
                 by_size[min(size, 5)][kind] += 1
-                if kind != "anywhere in the piece":
-                    expected[min(size, 5)] += (size - 2) / size
+                expected[min(size, 5)] += inside_chance(item, spot, common)
                 if len(examples[kind]) < 8:
                     examples[kind].append(f"{line.written[word]}:{envelope.render(spot.letters)} (r{ring_name(spot.ring)} {spot.item}, glyphs {hit} of {size})")
     print(f"   {total} inner pieces; alone at their position (the thread anywhere in their span) {alone}")
     for kind, n in where.most_common():
         print(f"   {kind}: {n}; e.g. {'; '.join(examples[kind])}")
-    print("   by glyphs in the piece (5 = 5 or more); 'inside' expected if the thread fell on a glyph of the piece at random, over the pieces where it does not cover the whole piece ((size - 2) / size a piece)")
+    print("   by glyphs in the piece (5 = 5 or more); 'inside' expected if the common arc of the position (its width w) fell anywhere it meets the piece: max(0, b[n-1] - b[1] - w) / (b[n] - b[0] + w) a piece, b the glyph boundaries of the piece")
     for size in sorted(by_size):
         found = by_size[size]
         print(f"     {size} glyphs: {sum(found.values())} pieces: " + ", ".join(f"{kind} {n}" for kind, n in found.most_common()) + f"; inside expected {expected[size]:.1f}")
+
+
+def inside_chance(item, spot, common) -> float:
+    """The chance that an arc of the common arc's width, laid anywhere it meets the piece, misses both edge glyphs."""
+    g = item.glyphs[spot.glyph_start : spot.glyph_end]
+    if len(g) < 3:
+        return 0.0
+    width = common[1] - common[0]
+    span = (g[-1].end - g[0].start) % 360
+    middle = (g[-1].start - g[0].end) % 360
+    return max(0.0, middle - width) / (span + width)
 
 
 def single_pieces(lines: list[Line], rows: dict, cuts: frozenset[str]) -> None:

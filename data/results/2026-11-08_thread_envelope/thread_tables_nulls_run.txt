@@ -10,6 +10,9 @@
 
 ## 2. nulls, cuts wlr
    H2: one-thread words at the line's best turn 23420 (0.668); every word's turns rotated at random 23228.0 (0.663), sd 32.8, max 23317
+   H2 f58r: 240 against words dealt among its lines 239.1 (sd 2.7)
+   H2 f66r: 181 against words dealt among its lines 178.9 (sd 2.4)
+   H2: against the words of every page dealt among its lines (line lengths kept) 23269.9 (sd 28.7, max 23344); pages above their null mean 142 of 207
    f58r: lines whose best turns hold -30 / +84: 2 / 5 of 41; most lines at one degree 8 (dealt words 7.3); carried to the next line with rank <= 16: 10 of 40 (dealt 8.5), to the line after next 5 (dealt 8.4)
    f66r: lines whose best turns hold -30 / +84: 2 / 4 of 32; most lines at one degree 7 (dealt words 7.0); carried to the next line with rank <= 16: 7 of 31 (dealt 7.0), to the line after next 3 (dealt 6.7)
    manuscript recurrence: 1242 against words dealt among the lines of their page 1276.6 (sd 17.5, share of draws >= observed 0.97)
@@ -23,6 +26,9 @@
 
 ## 2. nulls, cuts wlri
    H2: one-thread words at the line's best turn 25957 (0.741); every word's turns rotated at random 25734.2 (0.734), sd 33.9, max 25850
+   H2 f58r: 267 against words dealt among its lines 263.1 (sd 3.1)
+   H2 f66r: 199 against words dealt among its lines 197.7 (sd 2.4)
+   H2: against the words of every page dealt among its lines (line lengths kept) 25767.7 (sd 29.9, max 25832); pages above their null mean 139 of 207
    f58r: lines whose best turns hold -30 / +84: 2 / 3 of 41; most lines at one degree 8 (dealt words 7.5); carried to the next line with rank <= 16: 7 of 40 (dealt 8.4), to the line after next 8 (dealt 8.1)
    f66r: lines whose best turns hold -30 / +84: 3 / 3 of 32; most lines at one degree 8 (dealt words 6.2); carried to the next line with rank <= 16: 6 of 31 (dealt 6.6), to the line after next 2 (dealt 6.1)
    manuscript recurrence: 1214 against words dealt among the lines of their page 1274.0 (sd 15.0, share of draws >= observed 1.00)
