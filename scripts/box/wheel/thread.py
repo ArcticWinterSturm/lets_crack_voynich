@@ -28,7 +28,9 @@ Interval  (Fable's convention, 8 Nov 2026, so that the numbers agree with ~/.cac
           okear, arkaldy) the thread runs along the inscription and crosses every glyph whose arc holds it: the
           crossed run is a piece, and so is what stands before and after it (box.wheel.compose, "on the line"); its
           interval is every angle that gives exactly that run.
-Discs     a grouping (GROUPINGS: 12|34, 1|2|34, 1|23|4, 12|3|4) splits the rings into discs, dairal with ring 1, the
+Discs     a grouping (GROUPINGS: 12|34, the three of three discs TWO_TURN_GROUPINGS 1|2|34, 1|23|4, 12|3|4, and the four
+          discs 1|2|3|4, RemoteFox 8 Nov 2026: "no, tak holt budeme muset predpokladat ze se toci vsechny 4. nebo
+          tri.") splits the rings into discs, dairal with ring 1, the
           centre with ring 4's disc (box.wheel.disc). Disc 0 stands; disc d is turned by delta_d (clockwise
           positive; a piece of disc d at turn delta lies under the thread theta when theta - delta is in its
           interval). delta as in the prototype: the middle of a place of the row minus ROW_ZERO (308.55); -24.0 is
@@ -69,12 +71,13 @@ PROTOTYPE_CUTS = frozenset({WHOLE, LEFT, RIGHT})
 INNER_CUTS = frozenset({WHOLE, LEFT, RIGHT, INNER})
 ALL_CUTS = frozenset(CUTS)
 VARIANTS = {"wlr": PROTOTYPE_CUTS, "wlri": INNER_CUTS, "all": ALL_CUTS}
-GROUPINGS = ("12|34", "1|2|34", "1|23|4", "12|3|4")
+BASIC = "1|2|3|4"
+TWO_TURN_GROUPINGS = ("1|2|34", "1|23|4", "12|3|4")
+GROUPINGS = ("12|34", *TWO_TURN_GROUPINGS, BASIC)
 SKIP, SANDWICH, REVERSED, DEGENERATE = "skip", "sandwich", "reversed", "degenerate"
 SAME_ITEM = (SKIP, SANDWICH, REVERSED, DEGENERATE)
 CLEAN = frozenset()
 ANY_SAME = frozenset(SAME_ITEM)
-BASIC = "1|2|3|4"
 ROW_ZERO = data.row()[0].start
 CLICK = data.CLICK
 EPSILON = 1e-9

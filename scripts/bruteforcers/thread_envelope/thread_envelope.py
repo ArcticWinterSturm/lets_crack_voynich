@@ -54,7 +54,7 @@ PAPER_PAGE = "f66r"
 LINE_VARIANTS = ("wlr", "wlri")
 TYPE_VARIANTS = ("wlr", "wlri", "all")
 STEP_TURNS = tuple(float(d) for d in range(-180, 180))
-TWO_TURNS = thread.GROUPINGS[1:]
+TWO_TURNS = thread.TWO_TURN_GROUPINGS
 JOB = "thread_envelope"
 FORMAT = "thread_envelope/1"
 
@@ -137,7 +137,7 @@ class Types:
     def build(self, key: str, word: sources.Word) -> None:
         found = envelope.decompose(word)
         variants = found.variants
-        comps = [c for v in variants for c in thread.compositions(v, thread.ALL_CUTS)]
+        comps = [c for v in variants for c in thread.compositions(v, thread.ALL_CUTS, groupings=("12|34", *TWO_TURNS))]
         record: dict = {"written": word.written, "variants": list(word.variants), "fewest": {}, "one12": {}, "n12": {}, "steps12": {}, "two": {}}
         pairs = {}
         for name in TYPE_VARIANTS:

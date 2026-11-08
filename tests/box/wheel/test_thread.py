@@ -184,3 +184,16 @@ def test_clean_keeps_one_piece_of_an_item() -> None:
     variants = envelope.decompose_spellings(("qokar",))
     clean = [c for v in variants for c in thread.compositions(v, thread.PROTOTYPE_CUTS, groupings=("12|34",))]
     assert clean and all(len({(s.ring, s.place) for s in c.spots}) == c.size for c in clean)
+
+
+def test_four_discs_are_a_default_grouping_and_nothing_is_cut_silently() -> None:
+    def count(word: str, groupings: tuple[str, ...]) -> int:
+        variants = envelope.decompose_spellings((word,), rings=thread.RINGS)
+        return sum(len(thread.compositions(v, thread.PROTOTYPE_CUTS, groupings=groupings)) for v in variants)
+
+    assert thread.BASIC in thread.GROUPINGS
+    assert count("okal", (thread.BASIC,)) == count("okal", thread.GROUPINGS) == 13838
+    assert count("ltsholy", thread.GROUPINGS) == 1003
+    assert count("ykchdy", ("12|34", *thread.TWO_TURN_GROUPINGS)) == 0
+    assert count("ykchdy", thread.GROUPINGS) == 656
+    assert count("sholfosdaiin", thread.GROUPINGS) == 0

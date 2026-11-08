@@ -1,0 +1,114 @@
+import numpy as np
+import pytest
+from box.sources import f66r
+from box.wheel import moves
+from box.wheel import thread
+from box.wheel import envelope
+
+BASIC = thread.BASIC
+NOTHING = moves.Step("nothing between words", lambda k: (0.0,) * 4)
+
+
+def round_robin(angle: float, shift: int = 0):
+    def turns(k: int) -> tuple[float, ...]:
+        out = [0.0] * 4
+        out[(k + shift) % 4] = angle
+        return tuple(out)
+
+    return turns
+
+
+RIGHT = moves.Step("round robin +90", round_robin(90.0))
+WRONG_DISC = moves.Step("round robin +90 shifted", round_robin(90.0, 1))
+WRONG_ANGLE = moves.Step("round robin +45", round_robin(45.0))
+FREELY = moves.Step("free", lambda k: (None,) * 4)
+
+
+@pytest.fixture(scope="module")
+def paper() -> list:
+    return f66r.lines("paper")
+
+
+def slots_of(words: list[str]) -> list[moves.Slot]:
+    return [moves.Slot(w, moves.shapes_of(envelope.decompose_spellings((w,), rings=thread.RINGS), BASIC)) for w in words]
+
+
+def planted_turn_matches(solution: moves.FreeSolution) -> tuple[int, int]:
+    """Turns of the free solution, and how many are the round robin's: its disc turned since the last use, the quarters inside the arc."""
+    found = matched = 0
+    last_use: dict[int, int] = {}
+    for k in range(len(solution.slots)):
+        shape = solution.shape(k)
+        for d in solution.turned_before(k):
+            part = solution.turn_of(k, d)
+            if part is None:
+                continue
+            quarters = sum(1 for j in range(last_use.get(d, 0) + 1, k + 1) if j % 4 == d)
+            found += 1
+            matched += quarters > 0 and (90.0 * quarters - part[0]) % 360 <= part[1] - part[0]
+        for d, entry in enumerate(shape.entry if shape else ()):
+            if entry is not None:
+                last_use[d] = k
+    return found, matched
+
+
+def test_disc_arcs_meet_across_zero_and_keep_one_id_per_arc() -> None:
+    table = moves.DiscArcs()
+    a, b, c = table.intern(np.array([350.0, 5.0, 100.0]), np.array([20.0, 10.0, 5.0]))
+
+    assert table.meet(a, b) == table.intern(np.array([5.0]), np.array([5.0]))[0]
+    assert table.meet(a, c) == -1
+    assert table.meet(0, c) == c
+    assert table.intern(np.array([710.0]), np.array([20.0]))[0] == a
+
+
+def test_i290_first_four_words_of_f66r_line_5_without_a_move(paper) -> None:
+    words = paper[4][:4]
+    assert [w.written for w in words] == ["qokeeody", "qokeody", "qokeody", "qokar"]
+    slots = [moves.Slot(w.written, moves.shapes_of(envelope.decompose(w).variants, BASIC)) for w in words]
+
+    assert moves.solve_free(slots, BASIC).moves == 0
+    assert sorted(moves.solve_step(slots, BASIC, NOTHING).written) == [0, 1, 2, 3]
+
+
+def test_the_right_step_writes_a_clean_plant_at_the_planted_positions() -> None:
+    rng = np.random.default_rng(5)
+    words, at = moves.plant_line(rng, [6, 7, 5, 6, 7, 6], BASIC, RIGHT, slip=0.0)
+    slots = slots_of(words)
+    right = moves.solve_step(slots, BASIC, RIGHT)
+
+    assert len(right.written) == len(words)
+    for k in right.written:
+        for d in range(4):
+            here = right.position(k, d)
+            assert here is None or (at[k][d] - here[0]) % 360 <= here[1] - here[0] + 1e-6
+
+
+@pytest.mark.integration
+def test_plant_in_the_layout_of_f66r(paper) -> None:
+    rng = np.random.default_rng(811)
+    share: dict[str, dict[str, float]] = {}
+    turns: dict[str, tuple[int, int]] = {}
+    for writer in (RIGHT, FREELY):
+        written = {step.name: 0 for step in (RIGHT, WRONG_DISC, WRONG_ANGLE)}
+        total = found = matched = 0
+        for number in (5, 15) if writer is RIGHT else (5,):
+            words, _ = moves.plant_line(rng, [len(w.written) for w in paper[number - 1]], BASIC, writer)
+            slots = slots_of(words)
+            for step in (RIGHT, WRONG_DISC, WRONG_ANGLE):
+                written[step.name] += len(moves.solve_step(slots, BASIC, step).written)
+            f, m = planted_turn_matches(moves.solve_free(slots, BASIC))
+            found, matched, total = found + f, matched + m, total + len(words)
+        share[writer.name] = {name: count / total for name, count in written.items()}
+        turns[writer.name] = (found, matched)
+
+    by_step, by_free = share[RIGHT.name], share[FREELY.name]
+    assert by_step[RIGHT.name] >= 0.9
+    assert by_step[WRONG_DISC.name] <= by_step[RIGHT.name] - 0.15
+    assert by_step[WRONG_ANGLE.name] <= by_step[RIGHT.name] - 0.15
+    assert by_free[RIGHT.name] <= max(by_free[WRONG_DISC.name], by_free[WRONG_ANGLE.name]) + 0.1
+    assert by_free[RIGHT.name] <= by_step[RIGHT.name] - 0.15
+    found, matched = turns[RIGHT.name]
+    assert found and matched / found >= 0.5
+    found, matched = turns[FREELY.name]
+    assert matched <= 0.3 * max(1, found)

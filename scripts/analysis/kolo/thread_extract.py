@@ -61,6 +61,7 @@ from box.wheel import thread
 from box.wheel import envelope
 
 GROUPING = "12|34"
+TWO_DISC_GROUPINGS = (GROUPING, *thread.TWO_TURN_GROUPINGS)
 TURNS = tuple(float(d) for d in range(-180, 180))
 SHUFFLES = 2000
 SLIP = 0.04
@@ -788,19 +789,19 @@ def two_discs(lines: list[Line]) -> None:
     count = 180
     totals = collections.Counter()
     for line in lines:
-        grids = {g: [] for g in thread.GROUPINGS}
+        grids = {g: [] for g in TWO_DISC_GROUPINGS}
         for variants in line.variants:
-            comps = [c for v in variants for c in thread.compositions(v, thread.PROTOTYPE_CUTS)]
+            comps = [c for v in variants for c in thread.compositions(v, thread.PROTOTYPE_CUTS, groupings=TWO_DISC_GROUPINGS)]
             arcs = thread.turn_arcs(thread.disc_pairs(comps, thread.PROTOTYPE_CUTS))
             grids["12|34"].append(np.array([thread.holds_at(arcs, -180 + 2 * k) for k in range(count)]))
-            for g in thread.GROUPINGS[1:]:
+            for g in thread.TWO_TURN_GROUPINGS:
                 regions = {d for c in comps if (d := c.discs(g)) is not None}
                 grids[g].append(thread.two_turn_raster(sorted(regions, key=repr)))
         totals["words"] += len(line.written)
         for g, found in grids.items():
             totals[g] += int(sum(x.astype(int) for x in found).max()) if found else 0
     print("\n## two turning discs against 12|34 on the same 2-degree grid: one-thread words, the most per line, summed")
-    for g in thread.GROUPINGS:
+    for g in TWO_DISC_GROUPINGS:
         print(f"   {g:7s} {totals[g]} of {totals['words']} ({totals[g] / totals['words']:.3f})" + ("" if g == "12|34" else f", +{totals[g] - totals['12|34']} against 12|34"))
 
 
