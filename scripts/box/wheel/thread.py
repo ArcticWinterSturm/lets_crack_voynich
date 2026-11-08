@@ -1,0 +1,786 @@
+"""
+The envelope under a thread: every piece of a word as the thread cuts it out of an item of the wheel of f57v, with the
+kind of the cut and the interval of the thread, words spelled from ONE thread with the exact turns of the discs that
+allow it, and the fewest positions of the thread a word or a line needs (RemoteFox 8 Nov 2026: "chceme najit vrchni
+level algoritmu, to co se stane pred tim a ve chvili kdy pisar opisuje z kola neco"; "kdyz navrhnes algoritmus ze to
+nejak otocis, nekam das nit, tak proste to samy musi platit i o radek niz; neni to cely algoritmus, je to posledni
+layer"). The last layer only: no letter, no key, no copy of the row.
+
+Pieces    box.wheel.envelope (index over ALL_RINGS: rings 1, 2 = the row, 3, 4, the centre 0 and dairal 5), every
+          location of a piece turned into a Spot: ring, item, the glyphs it takes, the kind of the cut and the
+          interval of the thread in the drawn frame of the ring (turn 0). The kinds (cut):
+            whole   the whole item; an item of one letter (a mark of ring 1, a sign of ring 4, a place of the row) is
+                    whole and nothing else;
+            left    from the start of the item to the thread;
+            right   from the thread to the end of the item;
+            sign    one letter strictly inside the item (an axis, counted);
+            inner   more letters strictly inside the item (two cuts; an axis, and the second main variant).
+          A cut that falls inside a unit whose letters are not its glyphs one to one (a bench gallows read e t e,
+          a numbered sign) has no spot: the thread cuts glyphs, not readings.
+Interval  (Fable's convention, 8 Nov 2026, so that the numbers agree with ~/.cache/fable_kola/page_walk.py) along a
+          ring or an arc: left [0:b] from the start of glyph b-1 (the last copied) to the end of glyph b (the first
+          not copied): the glyph under the thread is copied or not; right [a:n] mirrored, from the start of glyph
+          a-1 to the end of glyph a; whole from the start of the first glyph to the end of the last; sign the span
+          of its glyph(s). inner [a:b] has two cut intervals (Spot.cuts: the left one around glyphs a-1, a and the
+          right one around b-1, b), which never meet, so with them an inner piece is never under one thread; its
+          interval (Spot.arc) is therefore taken as its span, from the start of glyph a to the end of glyph b-1: the
+          thread passes through the piece, as for a sign. Along a ray of the centre (aralarar, okeely, ocfhor,
+          okear, arkaldy) the thread runs along the inscription and crosses every glyph whose arc holds it: the
+          crossed run is a piece, and so is what stands before and after it (box.wheel.compose, "on the line"); its
+          interval is every angle that gives exactly that run.
+Discs     a grouping (GROUPINGS: 12|34, 1|2|34, 1|23|4, 12|3|4) splits the rings into discs, dairal with ring 1, the
+          centre with ring 4's disc (box.wheel.disc). Disc 0 stands; disc d is turned by delta_d (clockwise
+          positive; a piece of disc d at turn delta lies under the thread theta when theta - delta is in its
+          interval). delta as in the prototype: the middle of a place of the row minus ROW_ZERO (308.55); -24.0 is
+          the middle of 171 in quarter 4.
+One thread (I290: qokeeody = qok, left of r1 qokar + eeody, right of r4 oteeody): every piece of the decomposition
+          lies under one thread; two pieces of one item only where their glyphs do not overlap. Per disc the intersection of the intervals of its
+          pieces (A on disc 0, B_d on disc d), exact, no grid: the word is spelled at the turn delta iff
+          (B + delta) meets A, i.e. delta in [A.lo - B.hi, A.hi - B.lo] on the circle; with two turning discs the
+          region is the three such constraints (A - B1, A - B2, B1 - B2; one dimension, so pairwise is enough). A
+          composition from one disc only is free of the turn. Computed once per word type, not per line.
+Positions at fixed turns the fewest positions of the thread that spell a word, or a run of words: consecutive pieces
+          share a position while their intervals (turned) have a common angle and no item repeats inside the
+          position (pieces of one item do not overlap); across a word boundary the thread may stay (I290: four words at one position). Exact: a state
+          (positions so far, the arc still common, the items used) with fewer positions dominates every state with
+          more, so only the fewest are kept, and of those the ones whose arc is not inside another's.
+
+Nothing is capped. The prototype's least-movement walk (sum of the circular gaps between consecutive intervals) is
+here only to check this module against it (movement_walk).
+"""
+
+from __future__ import annotations
+
+import math
+import functools
+import itertools
+from dataclasses import dataclass
+
+from box.wheel import envelope
+from box.wheel.disc import disc_rings
+from box.sources import wheel as data
+from box.sources.manuscript import Word
+
+RINGS = envelope.ALL_RINGS
+WHOLE, LEFT, RIGHT, SIGN, INNER = "whole", "left", "right", "sign", "inner"
+CUTS = (WHOLE, LEFT, RIGHT, SIGN, INNER)
+PROTOTYPE_CUTS = frozenset({WHOLE, LEFT, RIGHT})
+INNER_CUTS = frozenset({WHOLE, LEFT, RIGHT, INNER})
+ALL_CUTS = frozenset(CUTS)
+VARIANTS = {"wlr": PROTOTYPE_CUTS, "wlri": INNER_CUTS, "all": ALL_CUTS}
+GROUPINGS = ("12|34", "1|2|34", "1|23|4", "12|3|4")
+BASIC = "1|2|3|4"
+ROW_ZERO = data.row()[0].start
+CLICK = data.CLICK
+EPSILON = 1e-9
+
+Arc = tuple[float, float]
+
+
+def arc(lo: float, hi: float) -> Arc:
+    """An arc from lo clockwise to hi, lo brought to [0, 360), hi > lo."""
+    width = (hi - lo) % 360
+    if width < EPSILON and hi - lo > EPSILON:
+        width = 360.0
+    start = lo % 360
+    return (start, start + width)
+
+
+def meet(a: Arc | None, b: Arc | None) -> Arc | None:
+    """
+    The common part of two arcs (None = the whole circle); None when they do not meet. Arcs here are shorter than
+    180 degrees, so two of them meet in one arc at most.
+    """
+    if a is None:
+        return b
+    if b is None:
+        return a
+    for shift in (-360.0, 0.0, 360.0):
+        lo, hi = max(a[0], b[0] + shift), min(a[1], b[1] + shift)
+        if hi - lo > EPSILON:
+            return arc(lo, hi)
+    return None
+
+
+def shifted(a: Arc, delta: float) -> Arc:
+    return arc(a[0] + delta, a[1] + delta)
+
+
+def gap(a: Arc, b: Arc) -> float:
+    """The circular gap in degrees between two arcs, 0 when they meet (page_walk.gap)."""
+    if meet(a, b) is not None or math.isclose(a[1] % 360, b[0] % 360) or math.isclose(b[1] % 360, a[0] % 360):
+        return 0.0
+    return min((b[0] - a[1]) % 360, (a[0] - b[1]) % 360)
+
+
+def turn_of(place: int) -> float:
+    """delta that aims the beak at the middle of a place of the row (0..67), in (-180, 180] (page_walk.turn_grid)."""
+    item = data.row()[place]
+    middle = (item.start + ((item.end - item.start) % 360) / 2) % 360
+    return signed((middle - ROW_ZERO) % 360)
+
+
+def signed(angle: float) -> float:
+    angle %= 360
+    return angle - 360 if angle > 180 else angle
+
+
+ROW_NAMES = ("o", "l", "d", "r", "v", "x", "k", "m", "f/p", "169v", "t", "s", "170", "171", "y", "e", "172")
+
+
+def row_place(place: int) -> str:
+    """A place of the row (0..67) as his reading names it: the sign and the quarter, 171 q4."""
+    return f"{ROW_NAMES[place % 17]} q{place // 17 + 1}"
+
+
+def row_under(a: Arc) -> tuple[int, ...]:
+    """The places of the row (in the drawn register, ring 2 standing with disc 0 in 12|34) an arc of theta meets."""
+    return tuple(p for p, item in enumerate(data.row()) if meet(a, arc(item.start, item.end)) is not None)
+
+
+def beak(delta: float) -> str:
+    """The place of the row the beak points at when the disc is turned by delta (page_walk.aim)."""
+    theta = (ROW_ZERO + delta) % 360
+    for p, item in enumerate(data.row()):
+        if (theta - item.start) % 360 < (item.end - item.start) % 360:
+            return row_place(p)
+    return "gap"
+
+
+@dataclass(frozen=True, slots=True)
+class Spot:
+    """
+    One piece where the thread cuts it out: its letters, ring, the ring's place, the item, glyphs [glyph_start:
+    glyph_end] of the item's glyphs, the kind of the cut (CUTS), the interval of the thread in the ring's drawn
+    frame (arc), the two cut intervals of an inner piece (cuts), an a-family cut, the opener flag.
+    """
+
+    letters: tuple[str, ...]
+    ring: int
+    place: int
+    item: str
+    glyph_start: int
+    glyph_end: int
+    cut: str
+    arc: Arc
+    cuts: tuple[Arc, ...] = ()
+    a_cut: bool = False
+    opener: str = ""
+
+    @property
+    def key(self) -> tuple[int, int, int, int]:
+        return (self.ring, self.place, self.glyph_start, self.glyph_end)
+
+    def label(self) -> str:
+        ring = {data.CENTRE_RING: "c", data.OUTSIDE_RING: "o"}.get(self.ring, str(self.ring))
+        return f"r{ring} {self.item} {self.cut}"
+
+
+def cut_kind(letters: int, size: int, glyphs: int, glyph_start: int, glyph_end: int) -> str:
+    """The kind of a cut: by glyphs where it lies in the item, by letters whether one sign or more."""
+    if size == 1 or (glyph_start == 0 and glyph_end == glyphs):
+        return WHOLE
+    if glyph_start == 0:
+        return LEFT
+    if glyph_end == glyphs:
+        return RIGHT
+    return SIGN if letters == 1 else INNER
+
+
+def intervals(item: data.GlyphItem, glyph_start: int, glyph_end: int, cut: str) -> tuple[Arc, tuple[Arc, ...]]:
+    """The interval of the thread of a cut along a ring or an arc (the module, Interval) and the two cut intervals."""
+    g = item.glyphs
+    if cut == WHOLE:
+        return arc(g[0].start, g[-1].end), ()
+    if cut == LEFT:
+        return arc(g[glyph_end - 1].start, g[glyph_end].end), ()
+    if cut == RIGHT:
+        return arc(g[glyph_start - 1].start, g[glyph_start].end), ()
+    span = arc(g[glyph_start].start, g[glyph_end - 1].end)
+    if cut == SIGN:
+        return span, ()
+    return span, (arc(g[glyph_start - 1].start, g[glyph_start].end), arc(g[glyph_end - 1].start, g[glyph_end].end))
+
+
+@functools.cache
+def glyph_item(ring: int, place: int, mode: str | None = None) -> data.GlyphItem:
+    """An item with its glyphs (cached; box.sources.wheel.glyphs builds every ring on each call)."""
+    return glyph_items(ring, mode)[place]
+
+
+@functools.cache
+def glyph_items(ring: int, mode: str | None = None) -> tuple[data.GlyphItem, ...]:
+    return tuple(data.glyphs(ring) if mode is None else data.glyphs(ring, envelope.ALPHABETS[mode]))
+
+
+@functools.cache
+def ray_arcs(ring: int, place: int) -> dict[tuple[int, int], tuple[Arc, ...]]:
+    """
+    Along a ray: for every run of glyphs [a:b] the arcs of the thread that give it, as the crossed run, the run
+    before it or the run after it (the module, Interval).
+    """
+    item = glyph_item(ring, place)
+    g = item.glyphs
+    n = len(g)
+    edges = sorted({edge % 360 for glyph in g for edge in (glyph.start, glyph.end)})
+    found: dict[tuple[int, int], list[Arc]] = {}
+    for lo, hi in zip(edges, edges[1:] + [edges[0] + 360]):
+        middle = ((lo + hi) / 2) % 360
+        crossed = [k for k, glyph in enumerate(g) if (middle - glyph.start) % 360 < (glyph.end - glyph.start) % 360]
+        if not crossed or crossed != list(range(crossed[0], crossed[-1] + 1)):
+            continue
+        a, b = crossed[0], crossed[-1] + 1
+        runs = [(a, b)] + ([(0, a)] if a > 0 else []) + ([(b, n)] if b < n else [])
+        for run in runs:
+            found.setdefault(run, []).append(arc(lo, hi))
+    return {run: merged(arcs) for run, arcs in found.items()}
+
+
+def merged(arcs: list[Arc]) -> tuple[Arc, ...]:
+    arcs = sorted(arcs)
+    out = [list(arcs[0])]
+    for lo, hi in arcs[1:]:
+        if abs(lo - out[-1][1]) < 1e-6:
+            out[-1][1] = hi
+        else:
+            out.append([lo, hi])
+    if len(out) > 1 and abs(out[-1][1] - 360 - out[0][0]) < 1e-6:
+        out[0][0] = out[-1][0] - 360
+        out.pop()
+    return tuple(arc(lo, hi) for lo, hi in out)
+
+
+@functools.cache
+def letter_glyphs(ring: int, place: int, mode: str, letters: tuple[str, ...]) -> tuple[tuple[int, int], ...]:
+    """The glyphs (first, last + 1) of every letter of one reading of an item."""
+    item = glyph_item(ring, place, mode)
+    for reading in envelope.item_readings(item, mode):
+        if reading.letters == letters:
+            return tuple((first, last) for _, _, first, last in reading.arcs)
+    raise ValueError(f"r{ring}:{place} {item.text} has no reading {letters}")
+
+
+def clean_cut(location: envelope.Location, mode: str) -> bool:
+    """The piece's letters take whole glyphs: no letter before or after it shares a glyph with it."""
+    if location.opener:
+        return True
+    glyphs = letter_glyphs(location.ring, location.place, mode, location.item_letters)
+    start, end = location.start, location.end
+    if start > 0 and glyphs[start - 1][1] > glyphs[start][0]:
+        return False
+    return not (end < len(glyphs) and glyphs[end][0] < glyphs[end - 1][1])
+
+
+def spots_of(letters: tuple[str, ...], location: envelope.Location, mode: str) -> tuple[Spot, ...]:
+    if not clean_cut(location, mode):
+        return ()
+    item = glyph_item(location.ring, location.place)
+    size = len(location.item_letters)
+    count = location.end - location.start
+    a, b = location.glyph_start, location.glyph_end
+    cut = cut_kind(count, size, len(item.glyphs), a, b)
+    common = dict(
+        letters=letters, ring=location.ring, place=location.place, item=item.text, glyph_start=a, glyph_end=b,
+        cut=cut, a_cut=location.a_cut, opener=location.opener,
+    )
+    if item.layout == "ray":
+        return tuple(Spot(arc=found, **common) for found in ray_arcs(location.ring, location.place).get((a, b), ()))
+    found, cuts = intervals(item, a, b, cut)
+    return (Spot(arc=found, cuts=cuts, **common),)
+
+
+@functools.cache
+def spot_index(mode: str = envelope.MODE, rings: tuple[int, ...] = RINGS) -> dict[tuple[str, ...], tuple[Spot, ...]]:
+    """Every piece of the wheel to its spots (cached)."""
+    out: dict[tuple[str, ...], tuple[Spot, ...]] = {}
+    for letters, locations in envelope.index(mode, rings).items():
+        found = tuple(spot for location in locations for spot in spots_of(letters, location, mode))
+        if found:
+            out[letters] = found
+    return out
+
+
+def spots(letters: tuple[str, ...], cuts: frozenset[str] = ALL_CUTS, mode: str = envelope.MODE, rings: tuple[int, ...] = RINGS) -> tuple[Spot, ...]:
+    return tuple(spot for spot in spot_index(mode, rings).get(letters, ()) if spot.cut in cuts)
+
+
+@functools.cache
+def ring_disc(grouping: str) -> dict[int, int]:
+    """Ring to its disc in a grouping (dairal with the outermost, the centre with the innermost)."""
+    return {ring: disc for disc, rings in enumerate(disc_rings(grouping)) for ring in rings}
+
+
+BASIC_DISC = ring_disc(BASIC)
+
+
+@dataclass(frozen=True, slots=True)
+class Composition:
+    """
+    A variant of a word spelled from one thread: the variant's number, its bounds, the spot of every piece, and the
+    intersection of the intervals per disc of the finest grouping 1|2|3|4 (ring 1 + dairal, ring 2, ring 3, ring 4 +
+    the centre; None where the disc gives nothing).
+    """
+
+    variant: int
+    bounds: tuple[int, ...]
+    spots: tuple[Spot, ...]
+    basic: tuple[Arc | None, ...]
+
+    @property
+    def size(self) -> int:
+        return len(self.spots)
+
+    @property
+    def cuts(self) -> frozenset[str]:
+        return frozenset(spot.cut for spot in self.spots)
+
+    def discs(self, grouping: str) -> tuple[Arc | None, ...] | None:
+        """The common interval per disc of a grouping (None per disc it does not use); None if a disc has none."""
+        return grouped(self.basic, grouping)
+
+    def turns(self, grouping: str) -> Arc | None | bool:
+        """
+        One turning disc (12|34): the arc of delta that spells the word, True when any delta does, False when none.
+        """
+        discs = self.discs(grouping)
+        if discs is None:
+            return False
+        if len(discs) != 2:
+            raise ValueError(f"{grouping} has {len(discs)} discs; use region()")
+        a, b = discs
+        if a is None or b is None:
+            return True
+        return arc(a[0] - b[1], a[1] - b[0])
+
+    def region(self, grouping: str) -> Region | None:
+        """The exact region of the turns (any grouping), None when the grouping cannot spell the word at all."""
+        discs = self.discs(grouping)
+        return None if discs is None else Region(grouping, discs)
+
+    def describe(self, letters: tuple[str, ...]) -> str:
+        parts = [
+            f"{envelope.render(letters[start:end])}({spot.label()})"
+            for (start, end), spot in zip(zip(self.bounds, self.bounds[1:]), self.spots)
+        ]
+        return " + ".join(parts)
+
+
+@dataclass(frozen=True, slots=True)
+class Region:
+    """
+    The turns that spell a composition from one thread under a grouping: the common interval per disc (disc 0
+    stands). Turns delta_d (d >= 1) work iff the arcs disc_d + delta_d (disc 0 unturned) have a common angle; on a
+    line, pairwise is enough.
+    """
+
+    grouping: str
+    discs: tuple[Arc | None, ...]
+
+    def holds(self, turns: tuple[float, ...]) -> bool:
+        """turns: one delta per turning disc (len = discs - 1)."""
+        common: Arc | None = None
+        for disc, part in enumerate(self.discs):
+            if part is None:
+                continue
+            common = meet(common, part if disc == 0 else shifted(part, turns[disc - 1]))
+            if common is None:
+                return False
+        return True
+
+    def constraints(self) -> list[tuple[str, Arc]]:
+        """The constraints as arcs: delta_d in A - B_d, delta_e - delta_d in B_d - B_e (every used pair)."""
+        out = []
+        used = [(disc, part) for disc, part in enumerate(self.discs) if part is not None]
+        for (d, p), (e, q) in itertools.combinations(used, 2):
+            name = f"delta{e}" if d == 0 else f"delta{e}-delta{d}"
+            out.append((name, arc(p[0] - q[1], p[1] - q[0])))
+        return out
+
+
+def compositions(variant: envelope.Variant, cuts: frozenset[str] = ALL_CUTS, mode: str = envelope.MODE, rings: tuple[int, ...] = RINGS) -> list[Composition]:
+    """
+    Every decomposition of a variant whose pieces can lie under one thread in some grouping of GROUPINGS: one item
+    once, per disc of 1|2|3|4 a common interval (necessary for every grouping; Composition.discs says which).
+    """
+    letters = variant.letters
+    size = len(letters)
+    options = [[(end, spot) for end in variant.edges[start] for spot in spots(letters[start:end], cuts, mode, rings)] for start in range(size)]
+    out: list[Composition] = []
+
+    def walk(start: int, bounds: tuple[int, ...], chosen: tuple[Spot, ...], basic: tuple[Arc | None, ...]) -> None:
+        if start == size:
+            out.append(Composition(variant.number, bounds, chosen, basic))
+            return
+        used = frozenset(spot.key for spot in chosen)
+        for end, spot in options[start]:
+            if clashes(spot, used):
+                continue
+            disc = BASIC_DISC[spot.ring]
+            common = meet(basic[disc], spot.arc)
+            if common is None:
+                continue
+            narrowed = basic[:disc] + (common,) + basic[disc + 1 :]
+            if not any(grouped(narrowed, grouping) for grouping in GROUPINGS):
+                continue
+            walk(end, bounds + (end,), chosen + (spot,), narrowed)
+
+    walk(0, (0,), (), (None, None, None, None))
+    return out
+
+
+def clashes(spot: Spot, used: frozenset[tuple[int, int, int, int]]) -> bool:
+    """A piece of an item already used at this position takes one of the same glyphs (two pieces of one item that
+    do not overlap may share the thread: okey cut into oke | y around a piece of the disc)."""
+    return any(
+        ring == spot.ring and place == spot.place and start < spot.glyph_end and spot.glyph_start < end
+        for ring, place, start, end in used
+    )
+
+
+@functools.cache
+def basic_groups(grouping: str) -> tuple[tuple[int, ...], ...]:
+    """The discs of 1|2|3|4 that make each disc of a grouping."""
+    return tuple(tuple(sorted({BASIC_DISC[ring] for ring in rings})) for rings in disc_rings(grouping))
+
+
+def grouped(basic: tuple[Arc | None, ...], grouping: str) -> tuple[Arc | None, ...] | None:
+    """The common interval per disc of a grouping from the intervals per disc of 1|2|3|4; None if a disc has none."""
+    out: list[Arc | None] = []
+    for discs in basic_groups(grouping):
+        common: Arc | None = None
+        for disc in discs:
+            part = basic[disc]
+            if part is None:
+                continue
+            common = part if common is None else meet(common, part)
+            if common is None:
+                return None
+        out.append(common)
+    return tuple(out)
+
+
+def word_compositions(word: Word, cuts: frozenset[str] = ALL_CUTS, mode: str = envelope.MODE, rings: tuple[int, ...] = RINGS) -> list[tuple[envelope.Variant, Composition]]:
+    found = envelope.decompose(word, mode, rings)
+    return [(variant, composition) for variant in found.variants for composition in compositions(variant, cuts, mode, rings)]
+
+
+def one_thread_turns(found: list[Composition], grouping: str = "12|34", least: int = 1, most: int | None = None, cuts: frozenset[str] = ALL_CUTS) -> tuple[Arc, ...] | bool:
+    """
+    The turns (12|34 or another grouping with one turning disc) at which some composition of `least` to `most`
+    pieces and cuts within `cuts` spells the word: True for every turn, () for none, else the merged arcs.
+    """
+    arcs = []
+    for composition in found:
+        if composition.size < least or (most is not None and composition.size > most) or not composition.cuts <= cuts:
+            continue
+        got = composition.turns(grouping)
+        if got is True:
+            return True
+        if got:
+            arcs.append(got)
+    return merged(arcs) if arcs else ()
+
+
+@dataclass(frozen=True, slots=True)
+class State:
+    """A state of the walk over pieces: the arc still common to the current position of the thread, its items, the path."""
+
+    common: Arc | None
+    items: frozenset[tuple[int, int, int, int]]
+    path: tuple = ()
+
+
+@dataclass(slots=True)
+class States:
+    """The fewest positions so far and the states that reach it, none inside another."""
+
+    count: int
+    states: list[State]
+
+    def add(self, count: int, state: State) -> None:
+        if count > self.count:
+            return
+        if count < self.count:
+            self.count, self.states = count, []
+        for other in self.states:
+            if covers(other, state):
+                return
+        self.states = [other for other in self.states if not covers(state, other)]
+        self.states.append(state)
+
+
+def covers(a: State, b: State) -> bool:
+    """a dominates b: its common arc holds b's and it has used no item b has not."""
+    if not a.items <= b.items:
+        return False
+    if a.common is None:
+        return True
+    return b.common is not None and inside(b.common, a.common)
+
+
+def inside(small: Arc, big: Arc) -> bool:
+    lo = (small[0] - big[0]) % 360
+    return lo + (small[1] - small[0]) <= (big[1] - big[0]) + 1e-6
+
+
+INFINITE = 10**9
+
+
+def start_states() -> States:
+    return States(0, [State(None, frozenset())])
+
+
+def placed_arc(spot: Spot, grouping: str, turns: tuple[float, ...]) -> Arc:
+    disc = ring_disc(grouping)[spot.ring]
+    return spot.arc if disc == 0 else shifted(spot.arc, turns[disc - 1])
+
+
+def advance(before: States, variants: tuple[envelope.Variant, ...], grouping: str, turns: tuple[float, ...], cuts: frozenset[str], word: int = 0, keep_path: bool = False, only=None, rings: tuple[int, ...] = RINGS) -> States:
+    """
+    The states after one more word: over every variant and decomposition, every spot of every piece; the thread may
+    stay from the word before (items reset at the word boundary). only(variant, bounds_so_far, piece_index, spot)
+    restricts the word's pieces (for conditioning).
+    """
+    entering = [State(state.common, frozenset(), state.path) for state in before.states]
+    after = States(INFINITE, [])
+    for variant in variants:
+        size = len(variant.letters)
+        at: dict[int, States] = {0: States(before.count, entering)}
+        for start in range(size):
+            here = at.get(start)
+            if here is None or not here.states:
+                continue
+            for end in variant.edges[start]:
+                for spot in spots(variant.letters[start:end], cuts, rings=rings):
+                    if only is not None and not only(variant, start, end, spot):
+                        continue
+                    placed = placed_arc(spot, grouping, turns)
+                    there = at.setdefault(end, States(INFINITE, []))
+                    for state in here.states:
+                        step = (word, variant.number, start, end, spot) if keep_path else None
+                        common = None if clashes(spot, state.items) else meet(state.common, placed)
+                        if state.common is not None and common is not None:
+                            path = state.path + ((step, False),) if keep_path else ()
+                            there.add(here.count, State(common, state.items | {spot.key}, path))
+                        else:
+                            path = state.path + ((step, True),) if keep_path else ()
+                            there.add(here.count + 1, State(placed, frozenset({spot.key}), path))
+        done = at.get(size)
+        if done is not None:
+            for state in done.states:
+                after.add(done.count, state)
+    return after
+
+
+def fewest_positions(variants: tuple[envelope.Variant, ...], grouping: str = "12|34", turns: tuple[float, ...] = (0.0,), cuts: frozenset[str] = PROTOTYPE_CUTS, rings: tuple[int, ...] = RINGS) -> int | None:
+    """The fewest positions of the thread that spell one word at fixed turns; None when no decomposition exists."""
+    got = advance(start_states(), variants, grouping, turns, cuts, rings=rings)
+    return None if not got.states else got.count
+
+
+@dataclass(frozen=True, slots=True)
+class LineWalk:
+    """The fewest positions over a line at fixed turns: positions, the words skipped (no decomposition), one path."""
+
+    positions: int
+    skipped: tuple[int, ...]
+    path: tuple
+
+
+def line_walk(line: list[tuple[envelope.Variant, ...]], grouping: str = "12|34", turns: tuple[float, ...] = (0.0,), cuts: frozenset[str] = PROTOTYPE_CUTS, keep_path: bool = False, rings: tuple[int, ...] = RINGS) -> LineWalk:
+    """
+    The fewest positions of the thread for the words of a line in order (the thread may stay across words); a word
+    without any decomposition is skipped and the state passes it unchanged.
+    """
+    states = start_states()
+    skipped = []
+    for k, variants in enumerate(line):
+        after = advance(states, variants, grouping, turns, cuts, k, keep_path, rings=rings)
+        if not after.states:
+            skipped.append(k)
+            continue
+        states = after
+    best = states.states[0]
+    return LineWalk(states.count, tuple(skipped), best.path)
+
+
+def movement_walk(line: list[tuple[envelope.Variant, ...]], delta: float, cuts: frozenset[str] = PROTOTYPE_CUTS, least: int = 2, most: int = 4, grouping: str = "12|34", rings: tuple[int, ...] = RINGS) -> tuple[float, tuple[int, ...], list]:
+    """
+    The prototype's walk (page_walk.walk), exact: over the line the chain of pieces with the least movement of the
+    thread between consecutive intervals (gap), plus 0.001 a piece (ties toward fewer pieces); decompositions of
+    `least` to `most` pieces. Returns the cost in degrees (with the 0.001s), the skipped words, the path.
+    """
+    turns = (delta,)
+    states: dict = {None: (0.0, [])}
+    skipped = []
+    for w, variants in enumerate(line):
+        new: dict = {}
+        for variant in variants:
+            for bounds in variant.walk(0, (0,)):
+                if not least <= len(bounds) - 1 <= most:
+                    continue
+                options = [spots(variant.letters[a:b], cuts, rings=rings) for a, b in zip(bounds, bounds[1:])]
+                if any(not found for found in options):
+                    continue
+                layer = dict(states)
+                for k, found in enumerate(options):
+                    nxt: dict = {}
+                    for key, (cost, path) in layer.items():
+                        for spot in found:
+                            placed = placed_arc(spot, grouping, turns)
+                            c = cost + (0.0 if key is None else gap(key[1], placed)) + 0.001
+                            nk = ((w, variant.number, bounds, k, spot), placed)
+                            if nk not in nxt or nxt[nk][0] > c:
+                                nxt[nk] = (c, path + [(w, spot, placed)])
+                    layer = nxt
+                for nk, value in layer.items():
+                    last = (None, nk[1])
+                    if last not in new or new[last][0] > value[0]:
+                        new[last] = value
+        if not new:
+            skipped.append(w)
+            continue
+        states = new
+    cost, path = min(states.values(), key=lambda value: value[0])
+    return cost, tuple(skipped), path
+
+
+Pair = tuple[Arc | None, Arc | None]
+
+
+def disc_pairs(found: list[Composition], cuts: frozenset[str] = INNER_CUTS, least: int = 1, grouping: str = "12|34") -> list[Pair]:
+    """
+    The common intervals (disc 0, disc 1) of every composition of a word under a grouping with one turning disc, of
+    `least` or more pieces and cuts within `cuts`; a pair whose two arcs both lie inside another's is left out (it
+    spells the word at fewer turns and threads, never at more).
+    """
+    pairs = {
+        discs
+        for composition in found
+        if composition.size >= least and composition.cuts <= cuts and (discs := composition.discs(grouping)) is not None
+    }
+    return pruned(pairs)
+
+
+def pruned(regions) -> list:
+    """Regions (a tuple of arcs per disc, None = free) without those that lie inside another, disc by disc."""
+    ordered = sorted(regions, key=lambda region: -sum(360.0 if part is None else part[1] - part[0] for part in region))
+    kept: list = []
+    for region in ordered:
+        if not any(all(part_inside(mine, theirs) for mine, theirs in zip(region, other)) for other in kept):
+            kept.append(region)
+    return kept
+
+
+def part_inside(small: Arc | None, big: Arc | None) -> bool:
+    if big is None:
+        return True
+    return small is not None and inside(small, big)
+
+
+def turn_arcs(pairs: list[Pair]) -> tuple[Arc, ...] | bool:
+    """The turns delta (one turning disc) at which some pair spells the word: True = every turn, () = none."""
+    arcs = []
+    for a, b in pairs:
+        if a is None or b is None:
+            return True
+        arcs.append(arc(a[0] - b[1], a[1] - b[0]))
+    return merged(arcs) if arcs else ()
+
+
+def thread_arcs(pairs: list[Pair], delta: float) -> tuple[Arc, ...]:
+    """The angles theta of the thread that spell the word from one thread at the turn delta (merged arcs)."""
+    found = []
+    for a, b in pairs:
+        if b is None:
+            found.append(a)
+        elif a is None:
+            found.append(shifted(b, delta))
+        elif (common := meet(a, shifted(b, delta))) is not None:
+            found.append(common)
+    return merged(found) if found else ()
+
+
+def arcs_meet(first: tuple[Arc, ...], second: tuple[Arc, ...]) -> tuple[Arc, ...]:
+    found = [common for x in first for y in second if (common := meet(x, y)) is not None]
+    return merged(found) if found else ()
+
+
+def holds_at(turns: tuple[Arc, ...] | bool, delta: float) -> bool:
+    if turns is True:
+        return True
+    return any((delta - lo) % 360 <= hi - lo + 1e-9 for lo, hi in turns or ())
+
+
+def count_profile(sets: list[tuple[Arc, ...] | bool]) -> list[tuple[float, float, int]]:
+    """
+    The number of words spelled from one thread as a function of the turn, exact: the arcs between consecutive
+    boundaries of the words' turn arcs, as (from, to, count) in degrees of delta in [-180, 180).
+    """
+    always = sum(found is True for found in sets)
+    arcs = [part for found in sets if found not in (True, False) for part in found]
+    edges = sorted({signed(edge) for part in arcs for edge in part} | {-180.0})
+    out = []
+    for lo, hi in zip(edges, edges[1:] + [180.0]):
+        if hi - lo < 1e-9:
+            continue
+        middle = (lo + hi) / 2
+        count = always + sum(holds_at(found, middle) for found in sets if found not in (True, False))
+        if out and out[-1][2] == count:
+            out[-1] = (out[-1][0], hi, count)
+        else:
+            out.append((lo, hi, count))
+    return out
+
+
+def longest_run(theta: list[tuple[Arc, ...]]) -> tuple[int, int]:
+    """The longest run of consecutive words with one common angle of the thread: (length, first word)."""
+    best = (0, -1)
+    for first in range(len(theta)):
+        common = theta[first]
+        length = 0
+        while common and first + length < len(theta):
+            length += 1
+            if first + length < len(theta):
+                common = arcs_meet(common, theta[first + length])
+        if length > best[0]:
+            best = (length, first)
+    return best
+
+
+GRID_STEP = 2.0
+
+
+def grid_indices(lo: float, hi: float, step: float = GRID_STEP) -> list[int]:
+    """The points -180 + k * step of a grid of turns that lie on the arc [lo, hi]."""
+    count = round(360 / step)
+    first = math.ceil((lo + 180) / step - 1e-9)
+    last = math.floor((hi + 180) / step + 1e-9)
+    return [k % count for k in range(first, last + 1)][:count]
+
+
+def two_turn_raster(regions: list[tuple[Arc | None, Arc | None, Arc | None]], step: float = GRID_STEP):
+    """
+    A grouping with two turning discs: the points (delta1, delta2) of a grid of `step` degrees at which some region
+    (common arcs of discs 0, 1, 2) spells the word, as a boolean array [delta1, delta2] (index k = -180 + k * step).
+    Exact at every point: per value of delta1, the arc of delta2 (the module, One thread).
+    """
+    import numpy as np
+
+    count = round(360 / step)
+    out = np.zeros((count, count), dtype=bool)
+    for d0, d1, d2 in regions:
+        rows = grid_indices(*arc(d0[0] - d1[1], d0[1] - d1[0]), step) if d0 is not None and d1 is not None else range(count)
+        for k in rows:
+            delta1 = -180 + k * step
+            if d1 is None:
+                common = d0
+            elif d0 is None:
+                common = shifted(d1, delta1)
+            elif (common := meet(d0, shifted(d1, delta1))) is None:
+                continue
+            if d2 is None or common is None:
+                out[k, :] = True
+            else:
+                out[k, grid_indices(common[0] - d2[1], common[1] - d2[0], step)] = True
+    return out

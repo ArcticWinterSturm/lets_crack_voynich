@@ -79,6 +79,7 @@ from box.sources.provenance import Source
 from box.sources.alphabet import BENCH_BEFORE_7NOV
 
 RINGS = (1, 2, 3, 4)
+ALL_RINGS = (1, 2, 3, 4, wheel.CENTRE_RING, wheel.OUTSIDE_RING)
 PAGES = ("f49v", "f58r", "f85r1", "f66r")
 PAPER_PAGE = "f66r"
 MODES = ("wheel", "bench")
@@ -174,15 +175,17 @@ def reading_class(reading: str) -> str:
 @functools.cache
 def index(mode: str = MODE, rings: tuple[int, ...] = RINGS) -> Index:
     """
-    Every piece of the output rings to the places it stands at (cached); in the wheel mode also the opener.
+    Every piece of the output rings to the places it stands at (cached); in the wheel mode also the opener. The
+    centre (wheel.CENTRE_RING) and dairal (wheel.OUTSIDE_RING) may be asked for too (ALL_RINGS; the thread used them
+    in I290: arkaldy, dair), the catalogue leaves them out.
 
     Raises:
         ValueError: An unknown mode or ring.
     """
     if mode not in MODES:
         raise ValueError(f"mode is one of {MODES}, not {mode!r}")
-    if not set(rings) <= set(RINGS):
-        raise ValueError(f"rings are some of {RINGS}, not {rings}")
+    if not set(rings) <= set(ALL_RINGS):
+        raise ValueError(f"rings are some of {ALL_RINGS}, not {rings}")
 
     quarters = wheel.geometry().quarters
     found: dict[tuple[str, ...], dict[tuple[int, int, int, int], Location]] = {}
