@@ -1,5 +1,22 @@
 # 2026-11-08 four_discs
 
+```toml
+jmeno = "four_discs"
+datum = 2026-11-08
+co = "Čtyři otočné disky (`1|2|3|4`) a tři po třech (`1|2|34`, `1|23|4`, `12|3|4`): které slovo jde z jedné polohy čtení na každém disku, řešič tahů disků mezi slovy (volný režim a režim krok, `box.wheel.moves`), f66r ř. 5 a 13 slovo po slovu, dělení nenapsatelných slov na slova knihy, brána `ch|` na plantech"
+otazka = "Jak se disky mezi slovy točí, aby text napsal tentýž krok i o řádek níž? Pozná řešič z volby `chedaiin`/`chety` u slov `ch-`, že se r3 otočil?"
+mira = "Slovo z jedné polohy (každý disk jedna poloha čtení, řezy wlr, jeden kus z položky na polohu); tahy disků na řádek; v bráně podíl párů `ch-` slov bez tahu r3 a změněná volba položky"
+nula = "Slova rozdaná mezi řádky stránky a oblouky pootočené po typech slov (ř. 5 jen jeden dokončený los, proto horní mez bez nuly); plant psaný volně"
+kontrola = "Plant v rozložení f66r (~4 % chyb, počty kusů jako rukopis): pravý krok 53/53, jiný disk 35, jiný úhel 32; plant psaný volně 12 / 11 / 12 z 27. Volný režim pravé tahy nerekonstruuje (17 tahů na 47 hranicích, pravých 9)"
+skript = "scripts/analysis/kolo/four_discs.py (data, walk, plant, gate, breaks, probe), modul scripts/box/wheel/moves.py"
+commit = "d77bb7b6"
+verdikt = "ne"
+vysledek = "Pod 1|2|3|4 jde z jedné polohy f66r 283/287 a f58r 367/373 slov; z 10 nenapsatelných se 5 rozpadne na slova knihy (chckhedy, ykechod, yshealkair, yroleeey, dolarshydor), zbývá sholfosdaiin, shekeefy, toleeshal, olseem, ytaipom. f66r ř. 5: šest slov z jednoho nastavení, jediný tah disk 3 před okedy (horní mez, bez nuly); ř. 13 na úrovni nul. Brána ch| ne: na 32 řádcích P2 (zasazená volba se mění u 42 % párů) řešič změní u 1 %, P3 u 2 %; text volbu chedaiin/chety nenese"
+fakta = []
+data_v_gitu = true
+vyplneno = "ručně (controller, 8. 11. 2026, z hlášení subagentky čtyř disků; zápis do FAKTA až po smyčce)"
+```
+
 Čtyři otočné disky (`1|2|3|4`, RemoteFox 8. 11.: „no, tak holt budeme muset predpokladat ze se toci vsechny 4. nebo tri.“), nástroj `box.wheel.moves` a skript `scripts/analysis/kolo/four_discs.py`. Text: f66r jeho papírový přepis (`papir_prepis.txt`), f58r `remotefox/cteni/f58r.txt`, přes `box.sources`, kanon se všemi variantami, řezy `wlr`.
 
 **Mez volného režimu.** Volný režim pravé tahy nerekonstruuje: na plantu, který točil diskem na každé hranici slov (round robin o čtvrtku), našel 17 tahů na 47 hranicích a pravých z nich bylo 9. Jeho tahy jsou dolní mez, ne popis procesu; proces se zkouší jen režimem krok (`f66r_plant_tool_run.txt`: pravý krok 53/53, jiný disk 35, jiný úhel 32; plant psaný volně 12 / 11 / 12 z 27).
