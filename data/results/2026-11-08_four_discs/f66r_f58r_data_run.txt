@@ -13,6 +13,8 @@
       dolarshydor    f66r.68   needs a second position inside the word, e.g. d(r2 d whole [0:1]) + o(rc otodaram left [0:1]) + l(ro dairal right [5:6]) + ar(rc aralarar left [0:2]) + ^sh(r4 sheky left [0:2]) + y(r1 saly right [3:4]) + d(r3 dal left [0:1]) + ^or(rc ocfhor right [4:6]) (^ = after the turn); no cut into two book words
       shekeefy       f66r.70   needs a second position inside the word, e.g. she(r1 sher left [0:3]) + ke(r3 kedar left [0:2]) + e(r2 e whole [0:1]) + ^f(r3 yf right [1:2]) + y(rc otardaly right [7:8]) (^ = after the turn); no cut into two book words
       chckhedy       f66r.73   needs a second position inside the word, e.g. che(r3 chety left [0:3]) + e(r2 e whole [0:1]) + ^ked(r3 kedar left [0:3]) + y(rc otardaly right [7:8]) (^ = after the turn); cut ch|ckhedy: both 1|2|3|4
+         as book words ch | ckhedy: ch = ch(r3 chety left [0:2]); ckhedy = c(r2 e whole [0:1]) + ked(r3 kedar left [0:3]) + y(rc otardaly right [7:8])
+         as book words chckh | e | dy: chckh = che(r3 chety left [0:3]) + k(r4 k whole [0:1]) + e(r2 e whole [0:1]); e = e(r4 e whole [0:1]); dy = dy(r4 oteeody right [5:7])
    cracks of the text (a word the book has nowhere else, no cut in two book words; 8):
       glued 2 in front + book word: kechody(f66r.71) lpchees(f66r.75)
       other: ykady(f66r.53) sholfosdaiin(f66r.63) dalcheeeky(f66r.64) ykesho(f66r.64) dolarshydor(f66r.68) shekeefy(f66r.70)
@@ -60,14 +62,23 @@
    only under 1|2|3|4 (10): sholalaim(f58r.4) dchairam(f58r.5) oleeam(f58r.8) chairal(f58r.11) qopaim(f58r.15) qotyshey(f58r.16) chalolky(f58r.22) opcheear(f58r.26) ofadain(f58r.26) schocthey(f58r.33)
    not from one position under 1|2|3|4 as written (6):
       ykechod        f58r.3    needs a second position inside the word, e.g. y(r4 oteeody right [6:7]) + ke(r3 kedar left [0:2]) + ^ch(r3 chety left [0:2]) + o(rc otardaly left [0:1]) + d(r1 dydas left [0:1]) (^ = after the turn); no cut into two book words
+         as book words yk | e | chod: yk = y(rc otardaly right [7:8]) + k(r3 k whole [0:1]); e = e(r4 e whole [0:1]); chod = ch(r3 chety left [0:2]) + o(rc otardaly left [0:1]) + d(r1 dydas left [0:1])
       toleeshal      f58r.8    needs a second position inside the word, e.g. t(r3 tchor left [0:1]) + o(rc okear left [0:1]) + l(rc olkeedal right [7:8]) + e(r2 e whole [0:1]) + ^e(r2 e whole [0:1]) + sh(r1 sh whole [0:2]) + al(r4 otodal right [4:6]) (^ = after the turn); no cut into two book words
       olseem         f58r.22   needs a second position inside the word, e.g. o(r3 vo right [1:2]) + ls(r1 dkals right [3:5]) + e(r2 e whole [0:1]) + ^e(r2 e whole [0:1]) + m(r4 m whole [0:1]) (^ = after the turn); no cut into two book words
       yshealkair     f58r.28   needs a second position inside the word, e.g. y(r2 y whole [0:1]) + she(r3 shes left [0:3]) + al(rc olkeedal right [6:8]) + ka(r1 karody left [0:2]) + ^ir(r1 daiir right [3:5]) (^ = after the turn); cut yshe|alkair: both 1|2|3|4
+         as book words y | she | alkair: y = y(rc otardaly right [7:8]); she = she(r4 sheky left [0:3]); alkair = al(r3 otal right [2:4]) + k(r4 k whole [0:1]) + a(rc aralarar left [0:1]) + ir(r1 daiir right [3:5])
+         as book words y | shea | lkair: y = y(rc otardaly right [7:8]); shea = she(r3 shes left [0:3]) + a(r4 ar left [0:1]); lkair = lk(r3 lkeeol left [0:2]) + a(r4 ar left [0:1]) + ir(r1 daiir right [3:5])
+         as book words y | sheal | kair: y = y(rc otardaly right [7:8]); sheal = she(r3 shes left [0:3]) + al(rc olkeedal right [6:8]); kair = k(r4 k whole [0:1]) + a(rc aralarar left [0:1]) + ir(r1 daiir right [3:5])
+         as book words yshe | a | lkair: yshe = y(rc otardaly right [7:8]) + she(r3 shes left [0:3]); a = a(r4 ar left [0:1]); lkair = lk(r3 lkeeol left [0:2]) + a(r4 ar left [0:1]) + ir(r1 daiir right [3:5])
+         as book words yshe | al | kair: yshe = y(rc otardaly right [7:8]) + she(r3 shes left [0:3]); al = al(rc olkeedal right [6:8]); kair = k(r4 k whole [0:1]) + a(rc aralarar left [0:1]) + ir(r1 daiir right [3:5])
+         as book words yshe | alkair: yshe = y(rc otardaly right [7:8]) + she(r3 shes left [0:3]); alkair = al(r3 otal right [2:4]) + k(r4 k whole [0:1]) + a(rc aralarar left [0:1]) + ir(r1 daiir right [3:5])
       ytaipom        f58r.34   needs a second position inside the word, e.g. yt(r1 yty left [0:2]) + ai(r3 aiin left [0:2]) + p(r2 p whole [0:1]) + o(rc otardaly left [0:1]) + ^m(r1 daram right [4:5]) (^ = after the turn); no cut into two book words
       yroleeey       f58r.40   needs a second position inside the word, e.g. y(r1 saly right [3:4]) + ro(r3 daro right [2:4]) + l(ro dairal right [5:6]) + e(r4 e whole [0:1]) + ^eey(r1 okeey right [2:5]) (^ = after the turn); no cut into two book words
+         as book words y | r | oleeey: y = y(rc otardaly right [7:8]); r = r(r3 kedar right [4:5]); oleeey = ol(rc olkeedal left [0:2]) + e(r2 e whole [0:1]) + eey(r1 okeey right [2:5])
+         as book words y | rol | eeey: y = y(rc otardaly right [7:8]); rol = ro(r3 daro right [2:4]) + l(rc olkeedal right [7:8]); eeey = e(r4 e whole [0:1]) + eey(r1 okeey right [2:5])
    cracks of the text (a word the book has nowhere else, no cut in two book words; 15):
       book word + glued 2 behind: ytashy(f58r.16)
       glued 2 in front + book word: yroleeey(f58r.40)
       other: ykechod(f58r.3) sholalaim(f58r.4) dchairam(f58r.5) toleeshal(f58r.8) oleeam(f58r.8) oleesey(f58r.20) arodaom(f58r.20) olseem(f58r.22) ofadain(f58r.26) opsheolaiin(f58r.26) sheeetchy(f58r.27) odshchol(f58r.31) ytaipom(f58r.34)
 
-# time 266 s (one process)
+# time 230 s (one process), peak memory 153 MB
