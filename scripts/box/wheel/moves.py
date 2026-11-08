@@ -967,13 +967,15 @@ def plant_spots(cuts: frozenset[str] = thread.PROTOTYPE_CUTS) -> tuple:
     return tuple(found), lo, width
 
 
-def plant_word(rng: np.random.Generator, positions: tuple[float, ...], grouping: str, length: int, cuts: frozenset[str] = thread.PROTOTYPE_CUTS, slip: float = SLIP) -> tuple[str, tuple[thread.Spot, ...]]:
+def plant_word(rng: np.random.Generator, positions: tuple[float, ...], grouping: str, length: int, cuts: frozenset[str] = thread.PROTOTYPE_CUTS, slip: float = SLIP) -> tuple[str, tuple[thread.Spot, ...]] | None:
     """
     A word written at one position per disc, without filler: the number of pieces drawn first as on f66r
     (PLANT_PIECES) and kept, pieces of different items under the thread, from different discs while there are any;
-    the first piece a left cut or whole, the last a right cut or whole; of 40 draws of that many pieces the one
-    nearest `length` letters (fewer pieces when no draw of that many exists). With probability `slip` one piece is
-    replaced by a piece from elsewhere or dropped (a slip of the scribe, local).
+    the first piece a left cut or whole, the last a right cut or whole; only a word that reads back into the same
+    units (a cut inside a unit, chedaii of chedaiin before s, reads back as a + i + s and could never be found);
+    of 40 draws of that many pieces the one nearest `length` letters (fewer pieces when no draw of that many exists). With probability `slip` one piece is
+    replaced by a piece from elsewhere or dropped (a slip of the scribe, local). None when nothing that reads back
+    lies under the thread (every disc in a gap between items).
     """
     spots, lo, width = plant_spots(cuts)
     of = thread.ring_disc(grouping)
@@ -984,15 +986,17 @@ def plant_word(rng: np.random.Generator, positions: tuple[float, ...], grouping:
     sizes, weights = zip(*PLANT_PIECES.items())
     best = None
     k = int(rng.choice(sizes, p=np.array(weights) / sum(weights)))
-    while best is None:
+    while best is None and k > 0:
         for _ in range(40):
             chosen = draw(rng, [spots[i] for i in under], k, of)
-            if not chosen:
+            if not chosen or not reads_back(chosen):
                 continue
             text = "".join(envelope.render(s.letters) for s in chosen)
             if best is None or abs(len(text) - length) < abs(len(best[0]) - length):
                 best = (text, chosen)
         k -= 1
+    if best is None:
+        return None
     text, chosen = best
     if rng.random() < slip:
         chosen = list(chosen)
@@ -1004,6 +1008,13 @@ def plant_word(rng: np.random.Generator, positions: tuple[float, ...], grouping:
         chosen = tuple(chosen)
         text = "".join(envelope.render(s.letters) for s in chosen)
     return text, chosen
+
+
+def reads_back(chosen: tuple[thread.Spot, ...]) -> bool:
+    """The written word reads back into the units of its pieces (some variant of the canon)."""
+    letters = tuple(x for spot in chosen for x in spot.letters)
+    text = "".join(envelope.render(spot.letters) for spot in chosen)
+    return any(variant.letters == letters for variant in envelope.decompose_spellings((text,), rings=thread.RINGS))
 
 
 def draw(rng: np.random.Generator, under: list[thread.Spot], k: int, of: dict[int, int]) -> tuple[thread.Spot, ...] | None:
@@ -1023,8 +1034,14 @@ def draw(rng: np.random.Generator, under: list[thread.Spot], k: int, of: dict[in
 
 
 def plant_line(rng: np.random.Generator, lengths: list[int], grouping: str, step: Step, start: tuple[float, ...] | None = None, slip: float = SLIP) -> tuple[list[str], list[tuple[float, ...]]]:
-    """A line written by a step: the positions at the start drawn (or given), the step's turns before every word
-    (a free turn draws the disc's position afresh); the words and the positions they were written at."""
+    """
+    A line written by a step: the positions at the start drawn (or given), the step's turns before every word (a free
+    turn draws the disc's position afresh); the words and the positions they were written at. Where nothing lies
+    under the thread, the discs the step leaves free (all at a drawn start) are drawn again.
+
+    Raises:
+        ValueError: When nothing lies under the thread and the step fixes every disc there.
+    """
     n = disc_count(grouping)
     positions = list(rng.uniform(0, 360, n) if start is None else start)
     words, at = [], []
@@ -1032,6 +1049,14 @@ def plant_line(rng: np.random.Generator, lengths: list[int], grouping: str, step
         if k:
             for d, turn in enumerate(step.turns(k)):
                 positions[d] = rng.uniform(0, 360) if turn is None else (positions[d] - turn) % 360
-        words.append(plant_word(rng, tuple(positions), grouping, length, slip=slip)[0])
+        free = [d for d, turn in enumerate(step.turns(k)) if turn is None] if k else (list(range(n)) if start is None else [])
+        word = plant_word(rng, tuple(positions), grouping, length, slip=slip)
+        while word is None:
+            if not free:
+                raise ValueError(f"nothing under the thread at {positions} before word {k} and the step fixes every disc")
+            for d in free:
+                positions[d] = rng.uniform(0, 360)
+            word = plant_word(rng, tuple(positions), grouping, length, slip=slip)
+        words.append(word[0])
         at.append(tuple(positions))
     return words, at

@@ -84,7 +84,20 @@ def test_the_right_step_writes_a_clean_plant_at_the_planted_positions() -> None:
             assert here is None or (at[k][d] - here[0]) % 360 <= here[1] - here[0] + 1e-6
 
 
+def test_a_plant_word_reads_back_into_its_pieces() -> None:
+    spots, _, _ = moves.plant_spots()
+    cut_inside = next(spot for spot in spots if "".join(spot.letters) == "chedaii" or envelope.render(spot.letters) == "chedaii")
+    tail = next(spot for spot in spots if envelope.render(spot.letters) == "s" and spot.cut == thread.WHOLE)
+
+    assert not moves.reads_back((cut_inside, tail))
+    rng = np.random.default_rng(3)
+    for _ in range(20):
+        _, chosen = moves.plant_word(rng, tuple(rng.uniform(0, 360, 4)), BASIC, 7, slip=0.0)
+        assert moves.reads_back(chosen)
+
+
 @pytest.mark.integration
+@pytest.mark.timeout(540)
 def test_plant_in_the_layout_of_f66r(paper) -> None:
     rng = np.random.default_rng(811)
     share: dict[str, dict[str, float]] = {}

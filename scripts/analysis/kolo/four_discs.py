@@ -219,11 +219,21 @@ def skeleton(word: str, book: collections.Counter) -> str:
 
 
 def glued_against_column(book: collections.Counter) -> None:
-    signs = {sign.line: sign.word.written for sign in f66r.column() if sign.kind == "sign"}
-    print("   f66r: the sign of the column at a line against words of the line made of one glyph + a book word (the word itself rarer in the book than the rest):")
+    signs: dict[int, list[str]] = {}
+    for sign in f66r.column():
+        if sign.kind == "sign":
+            signs.setdefault(sign.line, []).append(sign.word.written)
+    print("   f66r: the signs of the column nearest a line against words of the line made of one or two glyphs + a book word (the word itself rarer in the book than the rest):")
     for number, line in enumerate(page_lines("f66r"), start=1):
-        glued = [f"{w.written[0]}+{w.written[1:]}" for w in line if len(w.written) > 2 and book[w.written[1:]] > book[w.written]]
-        print(f"      line {number:2d} sign {signs.get(number, '-'):5s} {' '.join(glued)}")
+        glued = [g for w in line if (g := glued_front(w.written, book))]
+        print(f"      line {number:2d} signs {' '.join(signs.get(number, ['-'])):10s} {' '.join(glued)}")
+
+
+def glued_front(word: str, book: collections.Counter) -> str:
+    for glued in (1, 2):
+        if len(word) > glued + 1 and book[word[glued:]] > book[word]:
+            return f"{word[:glued]}+{word[glued:]}"
+    return ""
 
 
 def spelled_by(variants: tuple, groupings: tuple[str, ...]) -> set[str]:
