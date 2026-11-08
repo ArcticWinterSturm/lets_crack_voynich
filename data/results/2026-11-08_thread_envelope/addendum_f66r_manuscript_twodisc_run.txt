@@ -1,0 +1,7 @@
+# f66r, 32 lines, 287 words; text papir_prepis.txt; alphabet: units, bench orders tee/ete/eet, sh a sign of the wheel, ch a sign of the wheel; grouping 12|34, delta = middle of a row place - 308.55
+
+## two turning discs against 12|34 on the same 2-degree grid: one-thread words, the most per line, summed
+   12|34   181 of 287 (0.631)
+   1|2|34  209 of 287 (0.728), +28 against 12|34
+   1|23|4  223 of 287 (0.777), +42 against 12|34
+   12|3|4  228 of 287 (0.794), +47 against 12|34

@@ -1,0 +1,8 @@
+# f58r, 41 lines, 373 words; text remotefox/cteni/f58r.txt; alphabet: units, bench orders tee/ete/eet, sh a sign of the wheel, ch a sign of the wheel; grouping 12|34, delta = middle of a row place - 308.55
+
+## inner pieces (wlri) in one simplest solution per line at the line's best turn: where the thread falls in the piece
+   149 inner pieces; alone at their position (the thread anywhere in their span) 7
+   at its last glyph: 62; e.g. cholfy:cho (r3 tchor, glyphs [1, 2] of 3); dal:al (r1 saly, glyphs [1] of 2); olchear:ar (rc oparairdly, glyphs [1] of 2); char:ar (rc oparairdly, glyphs [1] of 2); ykechod:od (r4 otodal, glyphs [1] of 2); dalaldam:da (r3 kedar, glyphs [1] of 2); choty:cho (r3 tchor, glyphs [1, 2] of 3); sholar:ar (r3 daro, glyphs [1] of 2)
+   at its first glyph: 49; e.g. ytam:ta (rc otardaly, glyphs [0] of 2); sholalaim:ai (ro dairal, glyphs [0] of 2); torchey:che (r1 soefchees, glyphs [0, 1] of 3); oleeam:ee (r1 okees, glyphs [0] of 2); dalor:da (r4 teodar, glyphs [0] of 2); qoetaiin:et (r3 chety, glyphs [0] of 2); airaldy:al (r1 saly, glyphs [0] of 2); ytar:ta (rc otardaly, glyphs [0] of 2)
+   anywhere in the piece: 35; e.g. ytar:ar (r1 karody, glyphs [0, 1] of 2); ykechod:ke (r1 okees, glyphs [0, 1] of 2); dchairam:ai (rc oparairdly, glyphs [0, 1] of 2); otar:ar (r1 daram, glyphs [0, 1] of 2); otar:ar (r1 daram, glyphs [0, 1] of 2); char:ar (rc oparairdly, glyphs [0, 1] of 2); ar:ar (rc oparairdly, glyphs [0, 1] of 2); al:al (r1 dkals, glyphs [0, 1] of 2)
+   inside, off the edges: 3; e.g. ckhy:kee (rc olkeedal, glyphs [1] of 3); oteeos:teeo (r4 oteeody, glyphs [2] of 4); chol:cho (r3 tchor, glyphs [1] of 3)

@@ -1,0 +1,44 @@
+# f58r, 41 lines, 373 words; text remotefox/cteni/f58r.txt; alphabet: units, bench orders tee/ete/eet, sh a sign of the wheel, ch a sign of the wheel; grouping 12|34, delta = middle of a row place - 308.55
+
+## I290 carried unchanged: the disc at -30 (beak on 170 q4) on every line; rank = 1 + degrees with fewer positions (fewer skipped first)
+   line  1 (f58r.1): 12 positions for 9 words at -30 (best 9), rank 165 of 360 (172 degrees tie), from one thread 4: kor otaly dal m
+   line  2 (f58r.2): 11 positions for 9 words at -30 (best 8), rank 79 of 360 (143 degrees tie), from one thread 6: dshodal or ckhy tal ytal ytar
+   line  3 (f58r.3): 13 positions for 8 words at -30 (best 10), rank 204 of 360 (128 degrees tie), from one thread 3: otaly shoty s
+   line  4 (f58r.4): 13 positions for 9 words at -30 (best 9), rank 139 of 360 (134 degrees tie), from one thread 3: aiin shaly dal
+   line  5 (f58r.5): 13 positions for 12 words at -30 (best 10), rank 150 of 360 (139 degrees tie), from one thread 6: otar otar ar al ar ary
+   line  6 (f58r.6): 13 positions for 8 words at -30 (best 10), rank 147 of 360 (140 degrees tie), from one thread 2: otaiin otal
+   line  7 (f58r.7): 11 positions for 10 words at -30 (best 10), rank 4 of 360 (31 degrees tie), from one thread 6: saiin dal shom otey o tchy
+   line  8 (f58r.8): 14 positions for 8 words at -30 (best 11), rank 9 of 360 (31 degrees tie), from one thread 3: dalor chy alam
+   line  9 (f58r.9): 9 positions for 10 words at -30 (best 8), rank 4 of 360 (23 degrees tie), from one thread 6: sholaiin aiin sheey daiin e alam
+   line 10 (f58r.10): 11 positions for 11 words at -30 (best 10), rank 6 of 360 (70 degrees tie), from one thread 9: tal ar am shar otar aldy qokaiin ote sy
+   line 11 (f58r.11): 13 positions for 7 words at -30 (best 10), rank 174 of 360 (142 degrees tie), from one thread 3: otalal dalor orar
+   line 12 (f58r.12): 11 positions for 9 words at -30 (best 8), rank 9 of 360 (42 degrees tie), from one thread 3: ar dal shar
+   line 13 (f58r.13): 14 positions for 10 words at -30 (best 9), rank 128 of 360 (92 degrees tie), from one thread 3: ytar ol oly
+   line 14 (f58r.14): 12 positions for 9 words at -30 (best 10), rank 21 of 360 (96 degrees tie), from one thread 3: ykal okalal oly
+   line 15 (f58r.15): 7 positions for 6 words at -30 (best 6), rank 8 of 360 (121 degrees tie), from one thread 3: daiir dy shedy
+   line 16 (f58r.16): 16 positions for 10 words at -30 (best 14), rank 59 of 360 (71 degrees tie), from one thread 3: ar air opy
+   line 17 (f58r.17): 14 positions for 11 words at -30 (best 11), rank 149 of 360 (133 degrees tie), from one thread 5: y daiin ykal dal s
+   line 18 (f58r.18): 11 positions for 10 words at -30 (best 9), rank 148 of 360 (138 degrees tie), from one thread 7: darar shol odaiin dalar aiin okal otal
+   line 19 (f58r.19): 14 positions for 10 words at -30 (best 10), rank 164 of 360 (166 degrees tie), from one thread 4: todal dal otary okalal
+   line 20 (f58r.20): 10 positions for 9 words at -30 (best 9), rank 9 of 360 (49 degrees tie), from one thread 5: ysheockhy alaiin daldy otalar ar
+   line 21 (f58r.21): 14 positions for 10 words at -30 (best 11), rank 61 of 360 (83 degrees tie), from one thread 4: okey daiin chy oty
+   line 22 (f58r.22): 16 positions for 10 words at -30 (best 15), rank 20 of 360 (50 degrees tie), from one thread 3: ytar dal osal
+   line 23 (f58r.23): 13 positions for 9 words at -30 (best 11), rank 84 of 360 (158 degrees tie), from one thread 4: shol okeal otal sar
+   line 24 (f58r.24): 12 positions for 8 words at -30 (best 9), rank 130 of 360 (136 degrees tie), from one thread 4: okeal ar otalor otakar
+   line 25 (f58r.25): 7 positions for 7 words at -30 (best 6), rank 2 of 360 (75 degrees tie), from one thread 5: oar otar alkar or aldar
+   line 26 (f58r.26): 14 positions for 7 words at -30 (best 10), rank 145 of 360 (109 degrees tie), from one thread 1: shoky
+   line 27 (f58r.27): 13 positions for 11 words at -30 (best 9), rank 101 of 360 (174 degrees tie), from one thread 6: oty ar tal al chor aram
+   line 28 (f58r.28): 10 positions for 9 words at -30 (best 8), rank 20 of 360 (64 degrees tie), from one thread 5: dalal chy s ais okalody
+   line 29 (f58r.29): 13 positions for 13 words at -30 (best 8), rank 171 of 360 (105 degrees tie), from one thread 8: odalar sar alol daly chor ar r omy
+   line 30 (f58r.30): 13 positions for 10 words at -30 (best 11), rank 42 of 360 (142 degrees tie), from one thread 2: ar otaldy
+   line 31 (f58r.31): 14 positions for 11 words at -30 (best 11), rank 53 of 360 (76 degrees tie), from one thread 4: okal or ol ekar
+   line 32 (f58r.32): 12 positions for 9 words at -30 (best 8), rank 36 of 360 (61 degrees tie), from one thread 4: qokaiin dar al taly
+   line 33 (f58r.33): 11 positions for 8 words at -30 (best 9), rank 26 of 360 (32 degrees tie), from one thread 2: qokar dy
+   line 34 (f58r.34): 14 positions for 7 words at -30 (best 10), rank 239 of 360 (83 degrees tie), from one thread 2: dalol kaldy
+   line 35 (f58r.35): 10 positions for 9 words at -30 (best 9), rank 15 of 360 (111 degrees tie), from one thread 4: ckhol shol ar aiin
+   line 36 (f58r.36): 11 positions for 7 words at -30 (best 9), rank 41 of 360 (65 degrees tie), from one thread 1: skaiin
+   line 37 (f58r.37): 15 positions for 7 words at -30 (best 12), rank 56 of 360 (86 degrees tie), from one thread 0: -
+   line 38 (f58r.38): 11 positions for 10 words at -30 (best 7), rank 263 of 360 (88 degrees tie), from one thread 6: s okaly otey ls aiin okaiin
+   line 39 (f58r.39): 12 positions for 9 words at -30 (best 10), rank 219 of 360 (131 degrees tie), from one thread 2: dytal okar
+   line 40 (f58r.40): 12 positions for 9 words at -30 (best 10), rank 38 of 360 (140 degrees tie), from one thread 4: ar alols kar aram
+   line 41 (f58r.41): 7 positions for 8 words at -30 (best 5), rank 44 of 360 (126 degrees tie), from one thread 5: d s aiin dal okals

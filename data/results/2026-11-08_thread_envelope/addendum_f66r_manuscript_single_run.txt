@@ -1,0 +1,53 @@
+# f66r, 32 lines, 287 words; text papir_prepis.txt; alphabet: units, bench orders tee/ete/eet, sh a sign of the wheel, ch a sign of the wheel; grouping 12|34, delta = middle of a row place - 308.55
+
+## one-letter pieces (wlr) in one simplest solution per line at the line's best turn
+   449 one-letter pieces of 806 pieces
+   r2 (the row: the sign the thread points at)  whole        91
+   r3                                           left         59
+   r1                                           left         54
+   r4                                           whole        45
+   rc                                           left         41
+   r1                                           right        27
+   rc                                           right        21
+   r1                                           whole        19
+   r3                                           right        15
+   r1                                           a-family cut 15
+   rc                                           a-family cut 15
+   r3                                           whole        12
+   r4                                           left         10
+   r3                                           a-family cut 9
+   r4                                           right        9
+   r4                                           a-family cut 4
+   ro                                           a-family cut 2
+   ro                                           left         1
+   by glyph, ring, cut and place in the word (most common):
+     e   r2  whole        middle      30  e.g. opchedy (line 1), qokeedar (line 2), ykshedy (line 3), chcpheor (line 4)
+     o   rc  left         middle      29  e.g. cholpchd (line 1), kodary (line 5), okeody (line 6), dsheol (line 7)
+     ch  r3  left         first       18  e.g. chap (line 1), cholpchd (line 1), chady (line 3), chckhy (line 3)
+     y   r1  right        last        18  e.g. qotedy (line 4), chdy (line 4), chedy (line 4), ykeeody (line 6)
+     d   r2  whole        middle      16  e.g. shddy (line 1), qokeedy (line 2), qotedy (line 4), chdy (line 4)
+     y   rc  right        last        13  e.g. shddy (line 1), qotey (line 4), kodary (line 5), qokshy (line 8)
+     y   r3  right        last        11  e.g. shekey (line 2), okedy (line 2), qokeedy (line 2), okedy (line 2)
+     d   r1  left         middle      10  e.g. pdaiin (line 1), chcthedy (line 22), sshedy (line 23), oteedy (line 23)
+     y   r4  whole        last        10  e.g. daly (line 12), chedy (line 12), chedy (line 14), okeody (line 18)
+     o   rc  left         first        9  e.g. okedy (line 2), okedy (line 2), odair (line 14), ofaram (line 14)
+     q   r1  left         first        9  e.g. qokeedy (line 2), qokees (line 3), qokeey (line 6), qopaiin (line 8)
+     d   r3  left         first        9  e.g. dar (line 4), dsheol (line 7), dalky (line 9), dard (line 10)
+     d   r2  whole        first        8  e.g. dyky (line 6), dair (line 8), dalal (line 10), daiin (line 13)
+     d   r3  left         middle       7  e.g. shddy (line 1), ykady (line 4), kodary (line 5), qokaldy (line 18)
+     ch  r3  left         middle       6  e.g. opchedy (line 1), cholpchd (line 1), okchody (line 3), fchdar (line 16)
+     f   r1  whole        middle       6  e.g. chefchy (line 1), sholfosdaiin (line 14), ofaram (line 14), cfhol (line 18)
+     y   rc  right        first        6  e.g. ypches (line 1), ykady (line 4), ykeeody (line 23), ysheeod (line 24)
+     k   r2  whole        middle       6  e.g. ykady (line 4), chekeody (line 6), dalky (line 9), ykesho (line 15)
+     y   r4  right        last         6  e.g. dalky (line 9), shky (line 9), qoky (line 9), shey (line 31)
+     l   r4  whole        last         6  e.g. ol (line 19), dal (line 19), dol (line 19), ol (line 20)
+     r   r3  a-family cut last         5  e.g. sair (line 2), sheor (line 15), cheor (line 16), shor (line 17)
+     sh  r1  left         middle       5  e.g. ykshedy (line 3), qokshy (line 8), ykesho (line 15), ysheeod (line 24)
+     l   rc  a-family cut last         5  e.g. dsheol (line 7), lkarol (line 12), cheol (line 22), ol (line 23)
+     r   r1  a-family cut last         5  e.g. dair (line 8), shekair (line 9), qotar (line 14), dar (line 14)
+     sh  r3  whole        first        5  e.g. sholfosdaiin (line 14), shofol (line 18), shol (line 21), shol (line 22)
+     l   rc  a-family cut first        5  e.g. lor (line 15), ld (line 23), lshedy (line 23), lchey (line 27)
+     d   r4  whole        middle       4  e.g. okedals (line 1), shedy (line 10), dolarshydor (line 19), ldaiin (line 30)
+     o   r4  left         middle       4  e.g. chcpheor (line 4), choekeey (line 6), keody (line 21), keody (line 21)
+     l   r4  whole        middle       4  e.g. kolar (line 4), dsholdaiir (line 9), aly (line 16), qokaldy (line 18)
+     d   r1  left         first        4  e.g. dol (line 8), daiin (line 12), dorshedy (line 16), daly (line 16)

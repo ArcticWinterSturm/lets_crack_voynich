@@ -1,0 +1,99 @@
+# f66r, 32 lines, 287 words; text papir_prepis.txt; alphabet: units, bench orders tee/ete/eet, sh a sign of the wheel, ch a sign of the wheel; grouping 12|34, delta = middle of a row place - 308.55
+
+## I290 carried unchanged: the disc at -30 (beak on 170 q4) on every line; rank = 1 + degrees with fewer positions (fewer skipped first)
+   line  1 (f66r.50): 18 positions for 9 words at -30 (best 13), rank 300 of 360 (48 degrees tie), from one thread 0: -
+   line  2 (f66r.51): 12 positions for 9 words at -30 (best 10), rank 11 of 360 (67 degrees tie), from one thread 4: shekey okal okedy okedy
+   line  3 (f66r.52): 16 positions for 9 words at -30 (best 12), rank 119 of 360 (129 degrees tie), from one thread 1: chedy
+   line  4 (f66r.53): 16 positions for 10 words at -30 (best 12), rank 153 of 360 (90 degrees tie), from one thread 4: shdy chedy dar kolar
+   line  5 (f66r.54): 6 positions for 8 words at -30 (best 6), rank 1 of 360 (6 degrees tie), from one thread 7: qokeeody qokeody qokeody qokar sheky qokeeody okedy
+   line  6 (f66r.55): 14 positions for 8 words at -30 (best 11), rank 84 of 360 (153 degrees tie), from one thread 2: okeody rotaiin
+   line  7 (f66r.56): 4 positions for 3 words at -30 (best 3), rank 21 of 360 (233 degrees tie), from one thread 1: okaiin
+   line  8 (f66r.57): 13 positions for 10 words at -30 (best 12), rank 2 of 360 (7 degrees tie), from one thread 5: dol qokeody yko das okyd
+   line  9 (f66r.58): 12 positions for 10 words at -30 (best 10), rank 56 of 360 (119 degrees tie), from one thread 4: shky dar okeey shdy
+   line 10 (f66r.59): 13 positions for 9 words at -30 (best 11), rank 45 of 360 (164 degrees tie), from one thread 4: shcthy dalal shedy dard
+   line 11 (f66r.60): 13 positions for 9 words at -30 (best 8), rank 142 of 360 (117 degrees tie), from one thread 3: shor chedaiir chees
+   line 12 (f66r.61): 9 positions for 9 words at -30 (best 9), rank 1 of 360 (4 degrees tie), from one thread 5: daly daiin chedy lkarol okedy
+   line 13 (f66r.62): 8 positions for 9 words at -30 (best 8), rank 1 of 360 (7 degrees tie), from one thread 7: ol daiir axor akar sh y daiin
+   line 14 (f66r.63): 13 positions for 9 words at -30 (best 10), rank 108 of 360 (121 degrees tie), from one thread 3: otalor chedy dar
+   line 15 (f66r.64): 14 positions for 10 words at -30 (best 11), rank 70 of 360 (85 degrees tie), from one thread 4: shed l lor sheor
+   line 16 (f66r.65): 15 positions for 10 words at -30 (best 11), rank 180 of 360 (129 degrees tie), from one thread 5: okar shedy daly aly ry
+   line 17 (f66r.66): 7 positions for 7 words at -30 (best 5), rank 34 of 360 (222 degrees tie), from one thread 5: shor dal shedy al shes
+   line 18 (f66r.67): 11 positions for 9 words at -30 (best 8), rank 26 of 360 (70 degrees tie), from one thread 4: cfhol okeody shedy shedy
+   line 19 (f66r.68): 12 positions for 10 words at -30 (best 8), rank 216 of 360 (126 degrees tie), from one thread 5: ol daiin daiin dal dol
+   line 20 (f66r.69): 10 positions for 9 words at -30 (best 8), rank 30 of 360 (115 degrees tie), from one thread 5: oky ol dary okees oly
+   line 21 (f66r.70): 16 positions for 11 words at -30 (best 12), rank 147 of 360 (76 degrees tie), from one thread 3: shedy shol daly
+   line 22 (f66r.71): 14 positions for 10 words at -30 (best 13), rank 10 of 360 (51 degrees tie), from one thread 5: raiir kal dal shol qokeody
+   line 23 (f66r.72): 14 positions for 10 words at -30 (best 9), rank 260 of 360 (78 degrees tie), from one thread 3: ol ld chey
+   line 24 (f66r.73): 16 positions for 10 words at -30 (best 12), rank 104 of 360 (129 degrees tie), from one thread 2: shey dor
+   line 25 (f66r.74): 12 positions for 9 words at -30 (best 9), rank 51 of 360 (90 degrees tie), from one thread 4: ydaiin shedy daiin otam
+   line 26 (f66r.75): 13 positions for 11 words at -30 (best 10), rank 103 of 360 (142 degrees tie), from one thread 5: sheor ol ar otey rol
+   line 27 (f66r.76): 15 positions for 9 words at -30 (best 12), rank 101 of 360 (142 degrees tie), from one thread 2: daiin shcthy
+   line 28 (f66r.77): 14 positions for 10 words at -30 (best 10), rank 187 of 360 (93 degrees tie), from one thread 2: ar ldy
+   line 29 (f66r.78): 9 positions for 9 words at -30 (best 7), rank 17 of 360 (80 degrees tie), from one thread 5: dor aiin lchedy dalol lodaiin
+   line 30 (f66r.79): 14 positions for 8 words at -30 (best 10), rank 224 of 360 (106 degrees tie), from one thread 1: ldaiin
+   line 31 (f66r.80): 13 positions for 9 words at -30 (best 8), rank 230 of 360 (75 degrees tie), from one thread 5: daiin shey raiin shcthy dkar
+   line 32 (f66r.81): 7 positions for 5 words at -30 (best 5), rank 41 of 360 (128 degrees tie), from one thread 1: chety
+
+== line 5 (f66r.54, paragraph 1), wlr: qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   fewest positions 6 for 8 words (0.75 a word) at delta -32..-27; shown at -30 (beak on 170 q4)
+   from one thread at -30: 7 (qokeeody qokeody qokeody qokar sheky qokeeody okedy)
+       qokeeody = qok(r1 qokar left) + eeody(r4 oteeody right)   thread #1 d q4
+                  [splits in every simplest solution: qok+eeody; pieces r1 left ; r4 right; line start]
+        qokeody = qok(r1 qokar left) + eody(r4 oteeody right)   thread #1 d q4
+                  [splits in every simplest solution: qok+eody; pieces r1 left ; r4 right; always shares the thread with the word before]
+        qokeody = qok(r1 qokar left) + eody(r4 oteeody right)   thread #1 d q4
+                  [splits in every simplest solution: qok+eody; pieces r1 left ; r4 right; always shares the thread with the word before]
+          qokar = qokar(r1 qokar whole)   thread #1 d q4
+                  [splits in every simplest solution: qok+a+r | qoka+r | qokar; always shares the thread with the word before]
+          sheky = sheky(r4 sheky whole)   thread #2 171 q3/y q3/e q3
+                  [splits in every simplest solution: shek+y | sheky; never shares]
+       qokeeody = qok(r1 qokar left) + eeody(r4 oteeody right)   thread #3 d q4
+                  [splits in every simplest solution: qok+eeody; pieces r1 left ; r4 right; never shares]
+          okedy = oke(rc okear left) + dy(r1 karody right)   thread #4 t q3
+                  [splits in every simplest solution: o+ke+d+y | o+ked+y | oke+d+y | oke+dy; sharing free]
+         kodary = k(r4 k whole) + o(rc otodaram left) + d(r3 dkedar left) + ar(rc aralarar left) + y(rc oparairdly right)   thread #5 ~170 q1 -> #6 y q2/e q2
+                  [splits in every simplest solution: k+o+d+ar+y | k+o+da+r+y | k+o+dar+y | k+odar+y; never shares]
+
+== line 12 (f66r.61, paragraph 2), wlr: qokchey qokaiir cheky daly daiin dalshedy chedy lkarol okedy
+   fewest positions 9 for 9 words (1.00 a word) at delta -31..-30, -1..+0; shown at -30 (beak on 170 q4)
+   from one thread at -30: 5 (daly daiin chedy lkarol okedy)
+        qokchey = qok(r1 qokar left) + chey(r3 ofchey right)   thread #1 d q4 -> #2 ~172 q4
+                  [splits in every simplest solution: qok+che+y | qok+chey; line start]
+        qokaiir = qok(r1 qokar left) + aiir(r1 daiir right)   thread #3 d q4 -> #4 170 q2
+                  [splits in every simplest solution: qok+a+iir | qok+ai+ir | qok+aii+r | qok+aiir | qoka+iir; never shares]
+          cheky = ch(r3 chety left) + eky(r4 sheky right)   thread #4 170 q2 -> #5 171 q3/y q3
+                  [splits in every simplest solution: ch+e+k+y | ch+e+ky | ch+eky | che+k+y | che+ky; sharing free]
+           daly = dal(r1 ddal right) + y(r4 y whole)   thread #6 m q2
+                  [splits in every simplest solution: dal+y; pieces r1 right ; r4 whole; never shares]
+          daiin = d(r1 ddal left) + aiin(r3 chedaiin right)   thread #6 m q2
+                  [splits in every simplest solution: d+aiin; pieces r1 left ; r3 right; always shares the thread with the word before]
+       dalshedy = dal(r1 ddal right) + she(r3 shes left) + d(r2 d whole) + y(r1 saly right)   thread #6 m q2 -> #7 d q1
+                  [splits in every simplest solution: dal+sh+e+d+y | dal+she+d+y; always shares the thread with the word before]
+          chedy = ched(r3 chedaiin left) + y(r4 y whole)   thread #8 f/p q2
+                  [splits in every simplest solution: che+d+y | che+dy | ched+y; never shares]
+         lkarol = l(r1 ddal right) + karo(r1 karody left) + l(rc olkeedal right)   thread #8 f/p q2 -> #9 t q3
+                  [splits in every simplest solution: l+karo+l; pieces rc/r1/r4 right ; r1 left ; rc/r4 right; sharing free]
+          okedy = oke(rc okear left) + dy(r1 karody right)   thread #9 t q3
+                  [splits in every simplest solution: oke+dy; pieces rc left ; r1 right; always shares the thread with the word before]
+
+== line 13 (f66r.62, paragraph 2), wlr: ol cheeky daiir chky axor akar sh y daiin
+   fewest positions 8 for 9 words (0.89 a word) at delta -77..-75, -30..-27; shown at -30 (beak on 170 q4)
+   from one thread at -30: 7 (ol daiir axor akar sh y daiin)
+             ol = ol(rc olkeedal left)   thread #1 m q3/f/p q3
+                  [splits in every simplest solution: o+l | ol; line start]
+         cheeky = che(r3 chedaiin left) + eky(r4 sheky right)   thread #2 k q2/m q2 -> #3 171 q3/y q3
+                  [splits in every simplest solution: che+e+ky | che+eky; never shares]
+          daiir = daiir(r1 daiir whole)   thread #4 170 q2
+                  [splits in every simplest solution: daiir; pieces r1 whole; never shares]
+           chky = ch(r3 chety left) + ky(r4 sheky right)   thread #4 170 q2 -> #5 y q3/e q3
+                  [splits in every simplest solution: ch+k+y | ch+ky; always shares the thread with the word before]
+           axor = a(r1 a whole) + x(r2 x whole) + or(r3 tchor right)   thread #6 x q3
+                  [splits in every simplest solution: a+x+o+r | a+x+or; never shares]
+           akar = a(r1 a whole) + kar(r1 karody left)   thread #6 x q3 -> #7 t q3
+                  [splits in every simplest solution: a+k+ar | a+ka+r | a+kar; sharing free]
+             sh = sh(r3 shes left)   thread #8 d q1
+                  [splits in every simplest solution: sh; pieces r3 left; never shares]
+              y = y(r1 saly right)   thread #8 d q1
+                  [splits in every simplest solution: y; pieces r1 right; always shares the thread with the word before]
+          daiin = d(r2 d whole) + aiin(r4 aiin whole)   thread #8 d q1
+                  [splits in every simplest solution: d+aiin; pieces r2 whole ; r4 whole; always shares the thread with the word before]

@@ -1,0 +1,4 @@
+# plant truth: turn per paragraph: 0: +8, 1: -125, 2: -43, 3: -118, 4: +117
+# f66r, 32 lines, 287 words; text plant (two thread positions a word, a turn per paragraph) in the layout of f66r, seed 8112026; alphabet: units, bench orders tee/ete/eet, sh a sign of the wheel, ch a sign of the wheel; grouping 12|34, delta = middle of a row place - 308.55
+   H1 by one-thread words: neighbouring lines whose best turns meet 3 of 31, lines in shuffled order 2.86 (share >= observed 0.582); the true turn among a line's best: 2 of 32
+   H1 by fewest positions: neighbouring lines whose best turns meet 5 of 31, lines in shuffled order 4.44 (share >= observed 0.474); the true turn among a line's best: 5 of 32

@@ -596,13 +596,13 @@ poznamka = "RemoteFox 24. 10. schválil osu: klíč s 19 písmeny na kole s mén
 id = "cesta_niti"
 text = "Slovo je jedna cesta po kole: po vnějším prstenci od začátku položky k niti, skok dolů, po vnitřním prstenci od niti do konce položky; nit je místo, kde se přeskakuje prstenec, glyf pod nití patří nahoru nebo dolů (žvatlání), jedna nit, žádná změna znaku uprostřed."
 kdo = "oba"
-stav = "nezkouseno"
-verdikt = ""
-fakta = "I290"
+stav = "zkouseno"
+verdikt = "ne jako pravidlo posledního layeru pro jednu nit na slovo (I296): tvar I290 a první hypotéza Fable (z vnějšího prstence levý řez, z vnitřního pravý) beze změny o řádek níž nedrží, natočení se nepřenáší; slova o dvou polohách niti otevřená"
+fakta = "I290, I296, I297"
 osa = "který prstenec nahoře/dole, glyf pod nití nahoru či dolů, celá položka"
 remotefox = "7. 11.: „žádná druhá nit, to je sračka na použití a zamotá se ti to. jsou to kroky“; „co ti způsobí že uřízneš jednou levou část a podruhé pravou?“"
 agent = "Tvar (nahoře k niti, dole od niti) našla Fable 7. 11. ve VM na f66r, odstavec 1, řádek 4: `qok` z `qokar` + `eeody` z `oteeody`, jedna poloha kola pro čtyři slova; hypotéza k ověření `qot-` ↔ nit na `l`, `qok-` ↔ `d`, `qoka-` ↔ `r` čtvrté čtvrtiny pod `qokar`."
-poznamka = "7. 11. 2026, pozorování na jednom řádku a pár slovech, bez nuly přeházeným kolem: `data/results/2026-11-07_thread_path/README.md`. 7. 11. zrcadlo na stránce stejně, viz README. Přepočítáno 7. 11. s ch/sh jako znaky kola: jedno otočení na odstavec pravidlo / zrcadlo f66r 0,199 / 0,157, f58r 0,145 / 0,155."
+poznamka = "7. 11. 2026, pozorování na jednom řádku a pár slovech, bez nuly přeházeným kolem: `data/results/2026-11-07_thread_path/README.md`. 7. 11. zrcadlo na stránce stejně, viz README. Přepočítáno 7. 11. s ch/sh jako znaky kola: jedno otočení na odstavec pravidlo / zrcadlo f66r 0,199 / 0,157, f58r 0,145 / 0,155. 8. 11. obálka s nití nad celým rukopisem: `data/results/2026-11-08_thread_envelope/README.md`."
 
 # --- zkoušené: verdikt na prošlé kontrole a čtení podle kanonu ---
 

@@ -1,0 +1,7 @@
+# f58r, 41 lines, 373 words; text remotefox/cteni/f58r.txt; alphabet: units, bench orders tee/ete/eet, sh a sign of the wheel, ch a sign of the wheel; grouping 12|34, delta = middle of a row place - 308.55
+
+## two turning discs against 12|34 on the same 2-degree grid: one-thread words, the most per line, summed
+   12|34   238 of 373 (0.638)
+   1|2|34  271 of 373 (0.727), +33 against 12|34
+   1|23|4  298 of 373 (0.799), +60 against 12|34
+   12|3|4  303 of 373 (0.812), +65 against 12|34

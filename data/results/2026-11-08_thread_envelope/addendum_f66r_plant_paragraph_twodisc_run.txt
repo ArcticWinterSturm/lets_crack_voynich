@@ -1,0 +1,8 @@
+# plant truth: turn per paragraph: 0: +8, 1: -101, 2: -177, 3: -124, 4: +142
+# f66r, 32 lines, 287 words; text plant (plant_paragraph) in the layout of f66r, seed 8112026; alphabet: units, bench orders tee/ete/eet, sh a sign of the wheel, ch a sign of the wheel; grouping 12|34, delta = middle of a row place - 308.55
+
+## two turning discs against 12|34 on the same 2-degree grid: one-thread words, the most per line, summed
+   12|34   279 of 287 (0.972)
+   1|2|34  285 of 287 (0.993), +6 against 12|34
+   1|23|4  286 of 287 (0.997), +7 against 12|34
+   12|3|4  285 of 287 (0.993), +6 against 12|34

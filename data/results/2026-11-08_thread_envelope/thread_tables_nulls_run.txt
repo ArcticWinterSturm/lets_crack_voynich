@@ -1,0 +1,45 @@
+# 207 pages of paragraphs, 35048 words, 8342 types (clean, one piece of an item at a thread; grid of whole degrees)
+
+## 1. one-thread words at the line's best turn (sum over lines of the line's most), clean and the axes
+   wlr           23420 of 35048 (0.668); f66r 181 of 287
+   wlr+skip      23911 of 35048 (0.682); f66r 190 of 287
+   wlr+sandwich  23932 of 35048 (0.683); f66r 186 of 287
+   wlri          25957 of 35048 (0.741); f66r 199 of 287
+   wlr+skip: 148 types come from one thread at some turn only with the axis, e.g. adairy alkain cheoal cheyky choal choees choeey chool choy coain daindl dainod
+   wlr+sandwich: 235 types come from one thread at some turn only with the axis, e.g. akair chdodaiin chdyty chearaiin cheeaiin cheety cheocthy cheodaiin cheokaiin cheotaiin cheyky chldaiin
+
+## 2. nulls, cuts wlr
+   H2: one-thread words at the line's best turn 23420 (0.668); every word's turns rotated at random 23228.0 (0.663), sd 32.8, max 23317
+   f58r: lines whose best turns hold -30 / +84: 2 / 5 of 41; most lines at one degree 8 (dealt words 7.3); carried to the next line with rank <= 16: 10 of 40 (dealt 8.5), to the line after next 5 (dealt 8.4)
+   f66r: lines whose best turns hold -30 / +84: 2 / 4 of 32; most lines at one degree 7 (dealt words 7.0); carried to the next line with rank <= 16: 7 of 31 (dealt 7.0), to the line after next 3 (dealt 6.7)
+   manuscript recurrence: 1242 against words dealt among the lines of their page 1276.6 (sd 17.5, share of draws >= observed 0.97)
+   manuscript carried 1: 1121 against words dealt among the lines of their page 1091.6 (sd 23.5, share of draws >= observed 0.12)
+   manuscript carried 2: 1041 against words dealt among the lines of their page 1039.3 (sd 25.5, share of draws >= observed 0.47)
+   pages' best held turn (5-degree bins, of 207 pages): -115..-111 51, -75..-71 19, -45..-41 14, +25..+29 13, -110..-106 12, -65..-61 8; the largest bin with every type's turns rotated at random: mean 20.6, max 48
+     mode -115..-111 (51 pages, at -113): chedy 255x = ched(r3 chedaiin left) + y(r4 y whole); shedy 245x = she(r4 sheky left) + dy(r1 dshdy right); ol 240x = ol(r1 ofol right); daiin 222x = daiin(r3 chedaiin right); qokain 218x = qoka(r1 qokar left) + in(r4 aiin right); chey 145x = chey(r3 ofchey right); shey 145x = she(r4 sheky left) + y(r1 dshdy right); aiin 126x = aiin(r1 opaiin right)
+     mode -75..-71 (19 pages, at -73): daiin 78x = daiin(r3 chedaiin right); chol 77x = ch(r3 chety left) + ol(r1 ofol right); s 41x = s(r1 dkals right); or 39x = or(r3 tchor right); ol 35x = ol(r1 ofol right); aiin 32x = aiin(r1 opaiin right); dy 31x = dy(r1 dshdy right); chey 29x = chey(r3 ofchey right)
+     mode -45..-41 (14 pages, at -43): daiin 72x = daiin(r3 chedaiin right); chol 53x = ch(r3 chedaiin left) + ol(r1 ofol right); chor 34x = chor(r3 tchor right); sho 21x = sh(r1 sh whole) + o(r4 o whole); s 16x = s(r1 dkals right); chy 14x = chy(r1 pchchy right); dy 13x = dy(r1 dshdy right); dain 13x = da(r1 daram left) + in(r3 aiin right)
+     mode +25..+29 (13 pages, at +27): daiin 53x = daiin(r3 chedaiin right); aiin 45x = aiin(r1 opaiin right); s 35x = s(r1 dkals right); ol 31x = ol(r1 ofol right); or 30x = or(r3 tchor right); ar 24x = ar(r1 ar whole); dal 22x = dal(r1 dal whole); dol 19x = d(r2 d whole) + ol(rc olkeedal left)
+
+## 2. nulls, cuts wlri
+   H2: one-thread words at the line's best turn 25957 (0.741); every word's turns rotated at random 25734.2 (0.734), sd 33.9, max 25850
+   f58r: lines whose best turns hold -30 / +84: 2 / 3 of 41; most lines at one degree 8 (dealt words 7.5); carried to the next line with rank <= 16: 7 of 40 (dealt 8.4), to the line after next 8 (dealt 8.1)
+   f66r: lines whose best turns hold -30 / +84: 3 / 3 of 32; most lines at one degree 8 (dealt words 6.2); carried to the next line with rank <= 16: 6 of 31 (dealt 6.6), to the line after next 2 (dealt 6.1)
+   manuscript recurrence: 1214 against words dealt among the lines of their page 1274.0 (sd 15.0, share of draws >= observed 1.00)
+   manuscript carried 1: 1101 against words dealt among the lines of their page 1055.5 (sd 26.4, share of draws >= observed 0.02)
+   manuscript carried 2: 966 against words dealt among the lines of their page 1005.9 (sd 26.1, share of draws >= observed 0.95)
+   pages' best held turn (5-degree bins, of 207 pages): -110..-106 29, -115..-111 27, -45..-41 16, +80..+84 14, +100..+104 10, -75..-71 8; the largest bin with every type's turns rotated at random: mean 18.4, max 67
+     mode -110..-106 (29 pages, at -108): ol 140x = ol(r1 ofol right); aiin 136x = aiin(r1 opaiin right); chedy 131x = ched(r3 chedaiin left) + y(r4 y whole); shedy 117x = she(r4 sheky left) + dy(r1 dshdy right); ar 107x = ar(r1 ar whole); qokaiin 105x = qok(r1 qokar left) + aiin(r4 aiin whole); daiin 100x = daiin(r3 chedaiin right); or 89x = or(r3 tchor right)
+     mode -115..-111 (27 pages, at -113): ol 173x = ol(r1 ofol right); chedy 145x = ched(r3 chedaiin left) + y(r4 y whole); qokain 136x = qoka(r1 qokar left) + in(r4 aiin right); shedy 133x = she(r4 sheky left) + dy(r1 dshdy right); daiin 129x = daiin(r3 chedaiin right); aiin 81x = aiin(r1 opaiin right); chey 79x = chey(r3 ofchey right); or 77x = or(r3 tchor right)
+     mode -45..-41 (16 pages, at -43): daiin 92x = daiin(r3 chedaiin right); chol 46x = ch(r3 chedaiin left) + ol(r1 ofol right); chor 34x = chor(r3 tchor right); s 24x = s(r1 dkals right); dar 21x = dar(r1 daram left); chey 20x = chey(r3 ofchey right); chy 18x = chy(r1 pchchy right); or 17x = or(r3 tchor right)
+     mode +80..+84 (14 pages, at +82): qokeey 81x = q(r1 qokar left) + okee(rc okeely left) + y(r3 chety right); chedy 70x = che(r3 chedaiin left) + dy(r1 karody right); daiin 68x = daiin(r3 chedaiin right); aiin 60x = aiin(r1 opaiin right); shedy 59x = she(r4 sheky left) + d(r2 d whole) + y(r1 saly right); ar 53x = ar(r1 ar whole); or 52x = or(r3 tchor right); chol 47x = -
+
+## H5 (wlr): neighbours sharing one thread at the line's best turn against pairs of the same kind from different lines of the page at the same turn
+   repeated neighbours : 223 of 287 share (0.777)
+   repeated other lines: 52658 of 65410 share (0.805)
+   near     neighbours : 552 of 1109 share (0.498)
+   near     other lines: 106602 of 248426 share (0.429)
+   other    neighbours : 2585 of 29522 share (0.088)
+
+## skip (word level): word types equal to an item of the wheel with one inner glyph left out (as written, EVA glyphs)
+   real wheel: 57 types (ain chdaiin cheaiin chedain chey chty dain dair dairl dal dals daral dl dshy kaody kardy lkeol oaiin oal ochey ochor oear oeeody oees oeey ofchy okar okeed okeedal okeey); the same number of glyphs left out at random places, edges too: 70.8 (max 79); items with their glyphs shuffled: 14.2 (max 29)

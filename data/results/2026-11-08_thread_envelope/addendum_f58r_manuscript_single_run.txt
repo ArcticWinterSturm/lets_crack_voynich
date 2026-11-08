@@ -1,0 +1,51 @@
+# f58r, 41 lines, 373 words; text remotefox/cteni/f58r.txt; alphabet: units, bench orders tee/ete/eet, sh a sign of the wheel, ch a sign of the wheel; grouping 12|34, delta = middle of a row place - 308.55
+
+## one-letter pieces (wlr) in one simplest solution per line at the line's best turn
+   564 one-letter pieces of 1037 pieces
+   r2 (the row: the sign the thread points at)  whole        108
+   r3                                           left         90
+   r1                                           left         71
+   r4                                           whole        49
+   rc                                           left         41
+   r1                                           right        31
+   rc                                           right        30
+   r1                                           a-family cut 27
+   r3                                           a-family cut 21
+   rc                                           a-family cut 18
+   r3                                           whole        17
+   r3                                           right        17
+   r1                                           whole        16
+   r4                                           left         15
+   r4                                           right        12
+   r4                                           a-family cut 1
+   by glyph, ring, cut and place in the word (most common):
+     ch  r3  left         first       47  e.g. cholfy (line 1), chofchol (line 1), char (line 2), choty (line 3)
+     o   rc  left         middle      28  e.g. ykechod (line 3), dshor (line 4), sholar (line 4), shalom (line 4)
+     y   r1  right        last        19  e.g. cholfy (line 1), shofchy (line 1), otoralchy (line 1), oteory (line 6)
+     ch  r3  left         middle      18  e.g. otoralchy (line 1), olchokal (line 2), ykechod (line 3), dchairam (line 5)
+     e   r2  whole        middle      17  e.g. oleeam (line 8), cheey (line 9), qoetaiin (line 11), sheear (line 13)
+     y   rc  right        last        16  e.g. torchey (line 6), ytalody (line 7), cheey (line 9), pydaly (line 16)
+     o   r1  left         middle      15  e.g. oteory (line 6), ytalody (line 7), tcheos (line 21), ycheor (line 21)
+     o   rc  left         first       13  e.g. olchear (line 2), olchokal (line 2), ol (line 13), oly (line 13)
+     y   rc  right        first       13  e.g. ytal (line 2), ytar (line 2), ytalody (line 7), yteodaiin (line 9)
+     l   r1  a-family cut middle      12  e.g. choltam (line 6), toleeshal (line 8), oleeam (line 8), choldy (line 12)
+     l   r4  whole        middle      11  e.g. cholfy (line 1), olchear (line 2), sholar (line 4), dalchor (line 6)
+     l   r2  whole        middle      11  e.g. sholteol (line 7), qokalam (line 11), dalchal (line 14), oleesey (line 20)
+     y   r2  whole        last        10  e.g. sholy (line 1), shoty (line 3), oteodchy (line 8), chaly (line 18)
+     t   r2  whole        middle      10  e.g. ytal (line 2), ytar (line 2), choltam (line 6), ytalody (line 7)
+     sh  r1  left         first        9  e.g. sholy (line 1), shoty (line 3), shom (line 7), sholteol (line 7)
+     y   r4  right        last         9  e.g. choty (line 3), otaly (line 3), ary (line 5), arary (line 9)
+     sh  r3  whole        first        9  e.g. shalom (line 4), shaly (line 4), sholalaim (line 4), sholaiin (line 9)
+     m   r2  whole        last         8  e.g. shalom (line 4), oteom (line 4), oleeam (line 8), qopaim (line 15)
+     o   r1  left         first        8  e.g. oly (line 14), opy (line 16), ochaly (line 19), olchey (line 20)
+     t   r2  whole        first        7  e.g. tal (line 2), toleeshal (line 8), tal (line 10), takain (line 24)
+     e   r4  whole        middle       7  e.g. oteom (line 4), toleeshal (line 8), toleeshal (line 8), oleeam (line 8)
+     y   r3  right        last         7  e.g. chary (line 6), dshaly (line 16), ytchody (line 17), qotaily (line 21)
+     r   r3  a-family cut last         7  e.g. dalor (line 11), ar (line 16), otar (line 25), or (line 25)
+     s   r1  left         last         7  e.g. okalys (line 12), oteeos (line 24), ais (line 28), dalols (line 33)
+     o   r3  left         middle       6  e.g. oteom (line 4), shom (line 7), sholteol (line 7), toleeshal (line 8)
+     d   r1  left         middle       6  e.g. oteodchy (line 8), dalchdy (line 17), ytchody (line 17), aldam (line 29)
+     a   rc  a-family cut first        6  e.g. alam (line 9), ar (line 16), air (line 16), ar (line 27)
+     k   r2  whole        middle       6  e.g. chekaiin (line 14), chalolky (line 22), cheky (line 24), yshealkair (line 28)
+     o   r4  left         first        6  e.g. olkeol (line 21), okeal (line 24), opsheolaiin (line 26), okolchy (line 30)
+     r   r3  a-family cut middle       5  e.g. otoralchy (line 1), orar (line 11), airaldy (line 12), cholraly (line 18)

@@ -1,0 +1,894 @@
+# plant truth: turn per paragraph: 0: +8, 1: -101, 2: -177, 3: -124, 4: +142
+# f66r, 32 lines, 287 words; text plant (plant_paragraph) in the layout of f66r, seed 8112026; alphabet: units, bench orders tee/ete/eet, sh a sign of the wheel, ch a sign of the wheel; grouping 12|34, delta = middle of a row place - 308.55
+
+######## cuts wlr (left, right, whole)
+
+## H2: words from one thread on the page: 122 to 205 of 287 over delta; most at +140.8..+140.9 (169v q2), +141.2..+141.5 (169v q2); at -24: 142, at -30: 149
+
+## per line: one-thread words (most, at which delta), fewest thread positions (solver, at which delta)
+   line  1 (f66r.50, par 1)  9 words: one thread up to 9 at +4.0..+10.1 (gap); fewest positions 8 (0.89 a word) at +5..+7
+   line  2 (f66r.51, par 1)  9 words: one thread up to 9 at +5.5..+10.0 (gap); fewest positions 8 (0.89 a word) at -105..-104, -29..-27, +5..+8
+   line  3 (f66r.52, par 1)  9 words: one thread up to 9 at -180.0..-179.4 (gap), -175.6..-165.2 (gap), -159.3..-135.7 (x q3) and 10 more; fewest positions 5 (0.56 a word) at +61..+62
+   line  4 (f66r.53, par 1) 10 words: one thread up to 10 at +7.5..+11.6 (gap); fewest positions 8 (0.80 a word) at +81..+83
+   line  5 (f66r.54, par 1)  8 words: one thread up to 7 at +6.2..+7.0 (gap); fewest positions 8 (1.00 a word) at -179..-178, -62..-60, -31..-28, -19..-18
+   line  6 (f66r.55, par 1)  8 words: one thread up to 8 at +2.1..+9.5 (l q1); fewest positions 7 (0.88 a word) at +5..+9
+   line  7 (f66r.56, par 1)  3 words: one thread up to 3 at +4.9..+9.6 (gap), +160.2..+162.6 (gap); fewest positions 2 (0.67 a word) at +161..+162
+   line  8 (f66r.57, par 2) 10 words: one thread up to 10 at -103.1..-99.9 (y q3); fewest positions 9 (0.90 a word) at -120..-117, -113..-113, -103..-100, +160..+160
+   line  9 (f66r.58, par 2) 10 words: one thread up to 10 at -101.3..-97.9 (gap); fewest positions 8 (0.80 a word) at -101..-95, -34..-33, -20..-15, +113..+114
+   line 10 (f66r.59, par 2)  9 words: one thread up to 9 at -104.0..-100.4 (y q3); fewest positions 9 (1.00 a word) at -103..-101
+   line 11 (f66r.60, par 2)  9 words: one thread up to 9 at -104.4..-102.4 (gap); fewest positions 9 (1.00 a word) at -105..-103, -101..-98
+   line 12 (f66r.61, par 2)  9 words: one thread up to 9 at -103.2..-100.6 (y q3); fewest positions 7 (0.78 a word) at -170..-170, -103..-102
+   line 13 (f66r.62, par 2)  9 words: one thread up to 9 at -104.0..-98.7 (y q3), -96.7..-95.9 (e q3); fewest positions 6 (0.67 a word) at -107..-107, +142..+144
+   line 14 (f66r.63, par 3)  9 words: one thread up to 9 at -179.9..-179.6 (gap), -178.9..-175.9 (172 q2); fewest positions 9 (1.00 a word) at -183..-180, -178..-176
+   line 15 (f66r.64, par 3) 10 words: one thread up to 9 at -180.0..-175.1 (172 q2), +178.8..+180.0 (gap); fewest positions 9 (0.90 a word) at -176..-176
+   line 16 (f66r.65, par 3) 10 words: one thread up to 9 at -180.0..-176.4 (172 q2), -63.8..-62.7 (k q4), +176.7..+177.2 (e q2) and 1 more; fewest positions 7 (0.70 a word) at -178..-177, -63..-63
+   line 17 (f66r.66, par 3)  7 words: one thread up to 7 at -179.8..-175.2 (172 q2); fewest positions 5 (0.71 a word) at +102..+103
+   line 18 (f66r.67, par 4)  9 words: one thread up to 9 at -128.0..-123.8 (169v q3); fewest positions 9 (1.00 a word) at -172..-172, -129..-124, +155..+157
+   line 19 (f66r.68, par 4) 10 words: one thread up to 10 at -124.2..-118.6 (t q3); fewest positions 7 (0.70 a word) at -121..-119
+   line 20 (f66r.69, par 4)  9 words: one thread up to 9 at -125.5..-122.9 (t q3); fewest positions 7 (0.78 a word) at -123..-122, +156..+156
+   line 21 (f66r.70, par 5) 11 words: one thread up to 11 at +139.8..+144.7 (169v q2); fewest positions 10 (0.91 a word) at +141..+144
+   line 22 (f66r.71, par 5) 10 words: one thread up to 9 at +137.7..+139.8 (f/p q2); fewest positions 10 (1.00 a word) at -83..-81, +54..+54, +75..+77, +86..+87
+   line 23 (f66r.72, par 5) 10 words: one thread up to 10 at +140.3..+144.1 (169v q2); fewest positions 8 (0.80 a word) at +141..+143
+   line 24 (f66r.73, par 5) 10 words: one thread up to 9 at +139.8..+143.4 (169v q2); fewest positions 8 (0.80 a word) at +140..+143
+   line 25 (f66r.74, par 5)  9 words: one thread up to 9 at +136.8..+141.9 (gap); fewest positions 8 (0.89 a word) at +22..+24, +29..+33, +137..+143
+   line 26 (f66r.75, par 5) 11 words: one thread up to 11 at +139.6..+143.9 (169v q2); fewest positions 7 (0.64 a word) at +143..+143
+   line 27 (f66r.76, par 5)  9 words: one thread up to 9 at +140.1..+140.7 (169v q2); fewest positions 9 (1.00 a word) at +140..+140, +143..+145
+   line 28 (f66r.77, par 5) 10 words: one thread up to 9 at +138.9..+143.9 (169v q2); fewest positions 7 (0.70 a word) at +63..+63
+   line 29 (f66r.78, par 5)  9 words: one thread up to 9 at +141.1..+143.4 (169v q2); fewest positions 9 (1.00 a word) at -59..-58, +142..+143, +155..+155
+   line 30 (f66r.79, par 5)  8 words: one thread up to 8 at +138.7..+144.1 (169v q2); fewest positions 8 (1.00 a word) at +41..+41, +88..+88, +138..+144, +153..+153
+   line 31 (f66r.80, par 5)  9 words: one thread up to 9 at +140.7..+145.4 (169v q2); fewest positions 9 (1.00 a word) at -113..-111, -40..-38, -21..-20, +141..+145
+   line 32 (f66r.81, par 5)  5 words: one thread up to 5 at +140.7..+143.4 (169v q2); fewest positions 4 (0.80 a word) at +141..+143
+
+## the solver line by line at its best turn: word = pieces (ring, item, cut), thread = position number and the row place under it (drawn register); [what holds in every simplest solution]
+
+== line 1 (f66r.50, paragraph 1), wlr: okee saaiin sokeeod saln kaeodar odar soetey shkeaiin soeotey
+   fewest positions 8 for 9 words (0.89 a word) at delta +5..+7; shown at +6 (beak on l q1)
+   from one thread at +6: 9 (okee saaiin sokeeod saln kaeodar odar soetey shkeaiin soeotey)
+           okee = okee(r1 okees left)   thread #1 ~f/p q1
+                  [not analysed (not a demo line)]
+         saaiin = s(r1 okees right) + a(r4 aiin left) + aiin(r3 daiin right)   thread #1 ~f/p q1 -> #2 l q1
+                  [not analysed (not a demo line)]
+        sokeeod = s(r1 saly left) + okeeod(r3 okeeod whole)   thread #2 l q1 -> #3 170 q1
+                  [not analysed (not a demo line)]
+           saln = s(r1 sos left) + al(r3 deeodal right) + n(r1 opaiin right)   thread #3 170 q1 -> #4 m q3
+                  [not analysed (not a demo line)]
+        kaeodar = ka(r1 karody left) + eodar(r4 teodar right)   thread #5 t q3
+                  [not analysed (not a demo line)]
+           odar = odar(r4 teodar right)   thread #5 t q3
+                  [not analysed (not a demo line)]
+         soetey = soe(r1 soeos left) + tey(r3 otey right)   thread #6 ~v q1
+                  [not analysed (not a demo line)]
+       shkeaiin = shke(r1 shkeal left) + aiin(r3 aiin whole)   thread #7 169v q4/t q4
+                  [not analysed (not a demo line)]
+        soeotey = soe(r1 soeos left) + otey(r3 otey whole)   thread #8 v q1
+                  [not analysed (not a demo line)]
+
+== line 2 (f66r.51, paragraph 1), wlr: oker afchey karoddar dshn okaky karodar sal oaiin soetey
+   fewest positions 8 for 9 words (0.89 a word) at delta -105..-104, -29..-27, +5..+8; shown at +6 (beak on l q1)
+   from one thread at +6: 9 (oker afchey karoddar dshn okaky karodar sal oaiin soetey)
+           oker = o(r4 otodal left) + ke(r3 kedar left) + r(rc ocfhor right)   thread #1 172 q3
+                  [not analysed (not a demo line)]
+         afchey = a(r1 ar left) + fchey(r3 ofchey right)   thread #2 k q1
+                  [not analysed (not a demo line)]
+       karoddar = k(r2 k whole) + ar(r1 ar whole) + o(r3 ofchey left) + d(r3 dkedar left) + d(r2 d whole) + ar(rc aralarar left)   thread #2 k q1 -> #3 d q2
+                  [not analysed (not a demo line)]
+           dshn = d(r2 d whole) + sh(r1 sh whole) + n(r1 opaiin right)   thread #3 d q2 -> #4 m q3/f/p q3
+                  [not analysed (not a demo line)]
+          okaky = oka(r1 okal left) + ky(r4 sheky right)   thread #5 k q4
+                  [not analysed (not a demo line)]
+        karodar = karo(r1 karody left) + dar(r4 teodar right)   thread #6 s q3
+                  [not analysed (not a demo line)]
+            sal = s(r2 s whole) + al(r3 deeodal right)   thread #6 s q3 -> #7 m q3
+                  [not analysed (not a demo line)]
+          oaiin = o(r1 opaiin left) + aiin(r1 opaiin right)   thread #7 m q3
+                  [not analysed (not a demo line)]
+         soetey = soe(r1 soeos left) + tey(r3 otey right)   thread #8 ~v q1
+                  [not analysed (not a demo line)]
+
+== line 3 (f66r.52, paragraph 1), wlr: otdaiin saaiin oeeod saaiin a darodal dartodal okiin odaiin
+   fewest positions 5 for 9 words (0.56 a word) at delta +61..+62; shown at +62 (beak on s q1)
+   from one thread at +62: 9 (otdaiin saaiin oeeod saaiin a darodal dartodal okiin odaiin)
+        otdaiin = ot(r4 oteeody left) + d(r2 d whole) + aiin(r3 aiin whole)   thread #1 d q1
+                  [not analysed (not a demo line)]
+         saaiin = sa(r1 saly left) + aiin(r3 aiin whole)   thread #1 d q1
+                  [not analysed (not a demo line)]
+          oeeod = o(rc otardaly left) + eeod(r3 okeeod right)   thread #1 d q1 -> #2 x q2
+                  [not analysed (not a demo line)]
+         saaiin = sa(r1 sar left) + aiin(r3 aiin whole)   thread #2 x q2 -> #3 d q1
+                  [not analysed (not a demo line)]
+              a = a(r3 aiin left)   thread #3 d q1
+                  [not analysed (not a demo line)]
+        darodal = dar(r3 kedar right) + odal(r4 otodal right)   thread #4 s q4
+                  [not analysed (not a demo line)]
+       dartodal = dar(r3 kedar right) + todal(r4 otodal right)   thread #4 s q4
+                  [not analysed (not a demo line)]
+          okiin = o(r4 otodal left) + k(r3 kedar left) + in(r3 daiin right)   thread #4 s q4 -> #5 o q1
+                  [not analysed (not a demo line)]
+         odaiin = o(r2 o whole) + daiin(r3 daiin whole)   thread #5 o q1
+                  [not analysed (not a demo line)]
+
+== line 4 (f66r.53, paragraph 1), wlr: okal soeoey ddaf ytros dydatal shkea shero oked oodal sharo
+   fewest positions 8 for 10 words (0.80 a word) at delta +81..+83; shown at +82 (beak on y q1)
+   from one thread at +82: 7 (okal ddaf shkea shero oked oodal sharo)
+           okal = okal(r1 okal whole)   thread #1 v q4/x q4
+                  [not analysed (not a demo line)]
+         soeoey = soeo(r1 soeos left) + ey(r1 okey right)   thread #2 v q1 -> #3 171 q1
+                  [not analysed (not a demo line)]
+           ddaf = dda(r1 ddal left) + f(r2 f whole)   thread #4 f/p q2
+                  [not analysed (not a demo line)]
+          ytros = yt(r1 yty left) + r(r4 teodar right) + o(rc olkeedal left) + s(r1 dydas right)   thread #5 169v q2/t q2 -> #6 170 q4
+                  [not analysed (not a demo line)]
+        dydatal = dyda(r1 dydas left) + t(r2 t whole) + al(r1 shkeal right)   thread #6 170 q4 -> #7 t q4
+                  [not analysed (not a demo line)]
+          shkea = shkea(r1 shkeal left)   thread #7 t q4
+                  [not analysed (not a demo line)]
+          shero = sher(r1 sher whole) + o(r4 otodal left)   thread #8 ~e q4
+                  [not analysed (not a demo line)]
+           oked = o(r4 otodal left) + ked(r3 kedar left)   thread #8 ~e q4
+                  [not analysed (not a demo line)]
+          oodal = o(r4 otodal left) + odal(r4 otodal right)   thread #8 ~e q4
+                  [not analysed (not a demo line)]
+          sharo = sh(r1 sher left) + ar(r3 kedar right) + o(r4 otodal left)   thread #8 ~e q4
+                  [not analysed (not a demo line)]
+
+== line 5 (f66r.54, paragraph 1), wlr: sheeody rkedaol sokeeod ofor oodal dkeeod ofdar opaiis
+   fewest positions 8 for 8 words (1.00 a word) at delta -179..-178, -62..-60, -31..-28, -19..-18, +3..+3, +7..+7, +63..+64, +66..+66 ...; shown at -30 (beak on 170 q4)
+   from one thread at -30: 3 (rkedaol sokeeod oodal)
+        sheeody = she(r4 sheky left) + e(r2 e whole) + ody(r1 karody right)   thread #1 e q3 -> #2 t q3
+                  [splits in every simplest solution: she+e+ody; pieces r1/r4 left ; r2 whole ; r1 right; line start]
+        rkedaol = r(r3 kedar right) + keda(r3 kedar left) + o(rc okear left) + l(rc olkeedal right)   thread #2 t q3
+                  [splits in every simplest solution: r+ked+a+o+l | r+ked+a+ol | r+keda+o+l | r+keda+ol; always shares the thread with the word before]
+        sokeeod = s(r1 okees right) + okeeod(r3 okeeod whole)   thread #3 f/p q1
+                  [splits in every simplest solution: s+o+k+eeod | s+ok+eeod | s+oke+eod | s+okee+o+d | s+okee+od | s+okeeo+d | s+okeeod | so+k+eeod; never shares]
+           ofor = of(r1 ofol left) + or(rc ocfhor right)   thread #4 v q2 -> #5 169v q3
+                  [splits in every simplest solution: o+f+or | of+or; never shares]
+          oodal = o(r4 otodal left) + odal(r4 otodal right)   thread #5 169v q3
+                  [splits in every simplest solution: o+odal; pieces r4 left ; r4 right; always shares the thread with the word before]
+         dkeeod = d(r1 dal left) + ke(r3 kedar left) + eod(r3 okeeod right)   thread #5 169v q3 -> #6 m q1
+                  [splits in every simplest solution: d+k+eeod | d+ke+eod; always shares the thread with the word before]
+          ofdar = o(r1 okees left) + f(r4 f whole) + dar(r3 daro left)   thread #6 m q1 -> #7 f/p q4
+                  [splits in every simplest solution: o+f+dar; pieces r1 left ; r4 whole ; r3 left; always shares the thread with the word before]
+         opaiis = o(r3 daro right) + p(r2 p whole) + ai(r4 aiin left) + s(r1 saly left)   thread #7 f/p q4 -> #8 l q1
+                  [splits in every simplest solution: o+p+ai+s; pieces r3 right ; r2 whole ; r4 left ; r1 left; always shares the thread with the word before]
+
+== line 6 (f66r.55, paragraph 1), wlr: dkalety rkedaol oeodal karoodar dtodal qokl rkedal keodar
+   fewest positions 7 for 8 words (0.88 a word) at delta +5..+9; shown at +7 (beak on gap)
+   from one thread at +7: 8 (dkalety rkedaol oeodal karoodar dtodal qokl rkedal keodar)
+        dkalety = dkal(r1 dkals left) + ety(r3 chety right)   thread #1 l q3
+                  [not analysed (not a demo line)]
+        rkedaol = rkeda(r1 rkedam left) + o(rc otodaram left) + l(r3 lkeeol right)   thread #2 l q2
+                  [not analysed (not a demo line)]
+         oeodal = o(rc otodaram left) + eodal(r3 deeodal right)   thread #2 l q2 -> #3 k q3
+                  [not analysed (not a demo line)]
+       karoodar = karo(r1 karody left) + odar(r4 teodar right)   thread #4 t q3/s q3
+                  [not analysed (not a demo line)]
+         dtodal = d(r1 daram left) + todal(r4 otodal right)   thread #5 e q3
+                  [not analysed (not a demo line)]
+           qokl = q(r1 qokar left) + ok(rc okear left) + l(rc olkeedal right)   thread #6 l q4
+                  [not analysed (not a demo line)]
+         rkedal = r(r3 kedar right) + ked(r3 kedar left) + al(rc olkeedal right)   thread #6 l q4
+                  [not analysed (not a demo line)]
+         keodar = k(r1 karody left) + eodar(r4 teodar right)   thread #7 169v q3/t q3
+                  [not analysed (not a demo line)]
+
+== line 7 (f66r.56, paragraph 1), wlr: okeein keodar karoeodar
+   fewest positions 2 for 3 words (0.67 a word) at delta +161..+162; shown at +162 (beak on gap)
+   from one thread at +162: 3 (okeein keodar karoeodar)
+         okeein = okee(rc okeely left) + in(r1 saiin right)   thread #1 ~172 q4
+                  [not analysed (not a demo line)]
+         keodar = k(r2 k whole) + eodar(r4 teodar right)   thread #2 k q1
+                  [not analysed (not a demo line)]
+      karoeodar = k(r2 k whole) + ar(r1 ar whole) + o(r3 vo right) + eodar(r4 teodar right)   thread #2 k q1
+                  [not analysed (not a demo line)]
+
+== line 8 (f66r.57, paragraph 2), wlr: daitodal aos saiil otaiin dkeeod peeody dshl kro okr deky
+   fewest positions 9 for 10 words (0.90 a word) at delta -120..-117, -113..-113, -103..-100, +160..+160; shown at -118 (beak on s q3)
+   from one thread at -118: 5 (aos saiil otaiin kro okr)
+       daitodal = dai(r1 daiir left) + todal(r4 otodal right)   thread #1 170 q2 -> #2 f/p q2/169v q2
+                  [not analysed (not a demo line)]
+            aos = a(r3 aiin left) + o(rc otardaly left) + s(r1 dkals right)   thread #3 l q3
+                  [not analysed (not a demo line)]
+          saiil = s(r1 dkals right) + ai(r3 aiin left) + l(r2 l whole)   thread #3 l q3
+                  [not analysed (not a demo line)]
+         otaiin = ot(r1 oty left) + aiin(r3 aiin whole)   thread #4 d q3
+                  [not analysed (not a demo line)]
+         dkeeod = d(r2 d whole) + keeod(r3 okeeod right)   thread #4 d q3 -> #5 f/p q4
+                  [not analysed (not a demo line)]
+         peeody = p(r2 p whole) + e(r4 e whole) + e(r2 e whole) + o(rc ocfhor left) + dy(r1 dshdy right)   thread #5 f/p q4 -> #6 e q2
+                  [not analysed (not a demo line)]
+           dshl = dsh(r1 dshdy left) + l(r4 l whole)   thread #6 e q2 -> #7 k q3
+                  [not analysed (not a demo line)]
+            kro = k(r2 k whole) + ro(r3 daro right)   thread #7 k q3
+                  [not analysed (not a demo line)]
+            okr = o(r1 opaiin left) + k(r2 k whole) + r(r4 teodar right)   thread #7 k q3 -> #8 m q2
+                  [not analysed (not a demo line)]
+           deky = d(r1 ddal left) + eky(r4 sheky right)   thread #8 m q2 -> #9 171 q2
+                  [not analysed (not a demo line)]
+
+== line 9 (f66r.58, paragraph 2), wlr: dydeeod dydad oiin qoky daratey salar sao deeod dy ofos
+   fewest positions 8 for 10 words (0.80 a word) at delta -101..-95, -34..-33, -20..-15, +113..+114, +131..+131, +155..+157; shown at -98 (beak on e q3)
+   from one thread at -98: 10 (dydeeod dydad oiin qoky daratey salar sao deeod dy ofos)
+        dydeeod = dyd(r1 dydas left) + eeod(r3 okeeod right)   thread #1 ~170 q4
+                  [not analysed (not a demo line)]
+          dydad = dyda(r1 dydas left) + d(r3 dkedar left)   thread #1 ~170 q4 -> #2 ~o q1
+                  [not analysed (not a demo line)]
+           oiin = o(rc otodaram left) + in(r1 opaiin right)   thread #2 ~o q1 -> #3 m q3
+                  [not analysed (not a demo line)]
+           qoky = qok(r1 qokar left) + y(r3 otey right)   thread #4 d q4
+                  [not analysed (not a demo line)]
+        daratey = dara(r1 daram left) + tey(r3 otey right)   thread #5 o q4
+                  [not analysed (not a demo line)]
+          salar = sa(r1 saly left) + l(ro dairal right) + ar(rc aralarar right)   thread #6 ~l q1
+                  [not analysed (not a demo line)]
+            sao = sa(r1 saly left) + o(r3 okeeod left)   thread #6 ~l q1 -> #7 s q4
+                  [not analysed (not a demo line)]
+          deeod = d(r1 dydas left) + eeod(r3 okeeod right)   thread #7 s q4
+                  [not analysed (not a demo line)]
+             dy = dy(r1 dydas left)   thread #7 s q4
+                  [not analysed (not a demo line)]
+           ofos = o(r3 okeeod left) + f(r3 yf right) + os(r1 soeos right)   thread #7 s q4 -> #8 v q1
+                  [not analysed (not a demo line)]
+
+== line 10 (f66r.59, paragraph 2), wlr: ddaodar okaiin daaro dydad opaiil okeer pchcheody daratey dkky
+   fewest positions 9 for 9 words (1.00 a word) at delta -103..-101; shown at -102 (beak on y q3)
+   from one thread at -102: 9 (ddaodar okaiin daaro dydad opaiil okeer pchcheody daratey dkky)
+        ddaodar = dda(r1 ddal left) + odar(r4 teodar right)   thread #1 f/p q2
+                  [not analysed (not a demo line)]
+         okaiin = ok(r1 okeey left) + aiin(r3 daiin right)   thread #2 y q3
+                  [not analysed (not a demo line)]
+          daaro = da(r3 daiin left) + aro(r3 daro right)   thread #2 y q3 -> #3 169v q3
+                  [not analysed (not a demo line)]
+          dydad = d(r1 dal left) + y(r1 oty right) + da(r3 daiin left) + d(r2 d whole)   thread #3 169v q3 -> #4 d q3
+                  [not analysed (not a demo line)]
+         opaiil = opai(r1 opaiin left) + l(r3 otal right)   thread #5 m q3
+                  [not analysed (not a demo line)]
+          okeer = okee(r1 okees left) + r(r4 ar right)   thread #6 f/p q1
+                  [not analysed (not a demo line)]
+      pchcheody = pchch(r1 pchchy left) + eody(r4 oteeody right)   thread #7 v q3
+                  [not analysed (not a demo line)]
+        daratey = dara(r1 daram left) + tey(r3 otey right)   thread #8 172 q3/o q4
+                  [not analysed (not a demo line)]
+           dkky = dk(r1 dkals left) + ky(r4 sheky right)   thread #9 o q3
+                  [not analysed (not a demo line)]
+
+== line 11 (f66r.60, paragraph 2), wlr: okay opaiial okaiin pchchiin daedar karo pcheeody deety oaiin
+   fewest positions 9 for 9 words (1.00 a word) at delta -105..-103, -101..-98; shown at -100 (beak on gap)
+   from one thread at -100: 8 (okay opaiial okaiin daedar karo pcheeody deety oaiin)
+           okay = oka(r1 okal left) + y(rc arkaldy right)   thread #1 x q4
+                  [not analysed (not a demo line)]
+        opaiial = opai(r1 opaiin left) + al(r3 otal right)   thread #2 m q3
+                  [not analysed (not a demo line)]
+         okaiin = o(r3 otal left) + k(r2 k whole) + aiin(r1 opaiin right)   thread #2 m q3 -> #3 k q3
+                  [not analysed (not a demo line)]
+       pchchiin = pchch(r1 pchchy left) + in(r3 daiin right)   thread #4 v q3 -> #5 e q3
+                  [not analysed (not a demo line)]
+         daedar = da(r3 daiin left) + e(r2 e whole) + dar(r3 daro left)   thread #5 e q3 -> #6 t q3
+                  [not analysed (not a demo line)]
+           karo = karo(r1 karody left)   thread #6 t q3
+                  [not analysed (not a demo line)]
+       pcheeody = pch(r1 pchchy left) + eeody(r4 oteeody right)   thread #7 r q3/v q3
+                  [not analysed (not a demo line)]
+          deety = de(r1 defo left) + ety(r3 chety right)   thread #8 e q1
+                  [not analysed (not a demo line)]
+          oaiin = o(r1 defo right) + aiin(r1 opaiin right)   thread #8 e q1 -> #9 k q3/m q3
+                  [not analysed (not a demo line)]
+
+== line 12 (f66r.61, paragraph 2), wlr: daiedar opaiial salar dshl daaro daiiodal ddaar dartey datey
+   fewest positions 7 for 9 words (0.78 a word) at delta -170..-170, -103..-102; shown at -102 (beak on y q3)
+   from one thread at -102: 9 (daiedar opaiial salar dshl daaro daiiodal ddaar dartey datey)
+        daiedar = dai(ro dairal left) + edar(r3 dkedar right)   thread #1 l q1
+                  [not analysed (not a demo line)]
+        opaiial = opai(r1 opaiin left) + al(r3 otal right)   thread #2 m q3
+                  [not analysed (not a demo line)]
+          salar = sal(r1 saly left) + ar(rc aralarar left)   thread #3 ~d q1
+                  [not analysed (not a demo line)]
+           dshl = dsh(r1 dshdy left) + l(r3 dal right)   thread #4 e q2
+                  [not analysed (not a demo line)]
+          daaro = da(r3 dal left) + ar(r3 kedar right) + o(r4 otodal left)   thread #4 e q2 -> #5 170 q2
+                  [not analysed (not a demo line)]
+       daiiodal = dai(r1 daiir left) + odal(r4 otodal right)   thread #5 170 q2
+                  [not analysed (not a demo line)]
+          ddaar = dda(r1 ddal left) + ar(r4 teodar right)   thread #6 f/p q2
+                  [not analysed (not a demo line)]
+         dartey = dar(r4 teodar right) + tey(r3 otey right)   thread #6 f/p q2 -> #7 172 q3
+                  [not analysed (not a demo line)]
+          datey = da(r1 daram left) + tey(r3 otey right)   thread #7 172 q3
+                  [not analysed (not a demo line)]
+
+== line 13 (f66r.62, paragraph 2), wlr: oy deodar okiin sof ofal deky os ss soeof
+   fewest positions 6 for 9 words (0.67 a word) at delta -107..-107, +142..+144; shown at +143 (beak on 169v q2)
+   from one thread at +143: 7 (oy deodar okiin sof ofal os ss)
+             oy = o(r3 vo right) + y(r1 saly right)   thread #1 d q1
+                  [not analysed (not a demo line)]
+         deodar = d(r2 d whole) + eodar(r4 teodar right)   thread #1 d q1
+                  [not analysed (not a demo line)]
+          okiin = ok(rc okeely left) + in(r3 chedaiin right)   thread #2 f/p q4/169v q4
+                  [not analysed (not a demo line)]
+            sof = s(r4 s whole) + of(r1 ofol left)   thread #3 v q2
+                  [not analysed (not a demo line)]
+           ofal = of(r1 ofol left) + al(r1 ddal right)   thread #3 v q2 -> #4 m q2
+                  [not analysed (not a demo line)]
+           deky = d(r1 ddal left) + eky(r4 sheky right)   thread #4 m q2 -> #5 ~170 q1
+                  [not analysed (not a demo line)]
+             os = os(r1 sos right)   thread #5 ~170 q1
+                  [not analysed (not a demo line)]
+             ss = s(r1 sos right) + s(r1 sos left)   thread #5 ~170 q1
+                  [not analysed (not a demo line)]
+          soeof = so(r1 sos left) + e(r2 e whole) + o(r4 oteeody left) + f(r1 f whole)   thread #5 ~170 q1 -> #6 e q1
+                  [not analysed (not a demo line)]
+
+== line 14 (f66r.63, paragraph 3), wlr: sain karodkeeod salty sheaiin aeeodal yttal qol shiin daiiro
+   fewest positions 9 for 9 words (1.00 a word) at delta -183..-180, -178..-176; shown at +178 (beak on e q2)
+   from one thread at +178: 8 (sain karodkeeod salty sheaiin yttal qol shiin daiiro)
+           sain = sa(r1 saiin left) + in(r1 saiin right)   thread #1 ~172 q4
+                  [not analysed (not a demo line)]
+     karodkeeod = karod(r1 karody left) + keeod(r3 okeeod right)   thread #2 s q3
+                  [not analysed (not a demo line)]
+          salty = s(r2 s whole) + al(r3 otal right) + ty(r1 yty right)   thread #2 s q3 -> #3 169v q2/t q2
+                  [not analysed (not a demo line)]
+        sheaiin = she(r3 shes left) + aiin(r1 opaiin right)   thread #4 m q3
+                  [not analysed (not a demo line)]
+        aeeodal = a(rc arkaldy left) + eeodal(r3 deeodal right)   thread #4 m q3 -> #5 x q1
+                  [not analysed (not a demo line)]
+          yttal = yt(r1 yty left) + t(r2 t whole) + al(r3 otal right)   thread #6 t q2
+                  [not analysed (not a demo line)]
+            qol = q(r1 qokar left) + o(rc otodaram left) + l(r2 l whole)   thread #7 l q4
+                  [not analysed (not a demo line)]
+          shiin = sh(r1 sher left) + in(r3 chedaiin right)   thread #8 y q4/e q4
+                  [not analysed (not a demo line)]
+         daiiro = daiir(r1 daiir whole) + o(r3 daro right)   thread #9 170 q2
+                  [not analysed (not a demo line)]
+
+== line 15 (f66r.64, paragraph 3), wlr: darakeeol ytaro ofoaiin soeodar opes daiiro oy opn daiio saety
+   fewest positions 9 for 10 words (0.90 a word) at delta -176..-176; shown at -176 (beak on 172 q2)
+   from one thread at -176: 9 (darakeeol ofoaiin soeodar opes daiiro oy opn daiio saety)
+      darakeeol = dara(r1 daram left) + keeol(r3 lkeeol right)   thread #1 172 q3
+                  [not analysed (not a demo line)]
+          ytaro = y(r4 y whole) + t(r2 t whole) + aro(r3 aros left)   thread #1 172 q3 -> #2 t q4
+                  [not analysed (not a demo line)]
+        ofoaiin = ofo(r1 ofol left) + aiin(r3 daiin right)   thread #3 v q2
+                  [not analysed (not a demo line)]
+        soeodar = so(r1 soefchees left) + eodar(r4 teodar right)   thread #4 169v q1
+                  [not analysed (not a demo line)]
+           opes = op(r1 opaiin left) + es(r3 shes right)   thread #5 m q3
+                  [not analysed (not a demo line)]
+         daiiro = daii(r1 daiir left) + ro(r3 daro right)   thread #6 171 q2
+                  [not analysed (not a demo line)]
+             oy = o(r3 daro right) + y(r1 saly right)   thread #6 171 q2 -> #7 ~d q1
+                  [not analysed (not a demo line)]
+            opn = op(rc oparairdly left) + n(r3 daiin right)   thread #7 ~d q1 -> #8 ~x q2
+                  [not analysed (not a demo line)]
+          daiio = dai(r3 daiin left) + o(r4 oteeody left)   thread #8 ~x q2
+                  [not analysed (not a demo line)]
+          saety = sa(r1 sar left) + ety(r3 chety right)   thread #8 ~x q2 -> #9 d q1
+                  [not analysed (not a demo line)]
+
+== line 16 (f66r.65, paragraph 3), wlr: oketodal odal dedar defodal qokol ytal sheiin rkedl vsr okr
+   fewest positions 7 for 10 words (0.70 a word) at delta -178..-177, -63..-63; shown at -178 (beak on 172 q2)
+   from one thread at -178: 9 (oketodal odal dedar defodal qokol ytal sheiin rkedl okr)
+       oketodal = o(r4 otodal left) + ke(r3 kedar left) + todal(r4 otodal right)   thread #1 ~e q1
+                  [not analysed (not a demo line)]
+           odal = odal(r4 otodal right)   thread #1 ~e q1
+                  [not analysed (not a demo line)]
+          dedar = de(r1 defo left) + dar(r3 kedar right)   thread #1 ~e q1
+                  [not analysed (not a demo line)]
+        defodal = def(r1 defo left) + odal(r4 otodal right)   thread #1 ~e q1
+                  [not analysed (not a demo line)]
+          qokol = qok(r1 qokar left) + ol(r3 lkeeol right)   thread #2 ~d q4
+                  [not analysed (not a demo line)]
+           ytal = y(r1 yty left) + tal(r3 otal right)   thread #3 169v q2/t q2
+                  [not analysed (not a demo line)]
+         sheiin = she(r3 shes left) + in(r1 opaiin right)   thread #4 m q3
+                  [not analysed (not a demo line)]
+          rkedl = rked(r1 rkedam left) + l(rc olkeedal right)   thread #5 o q2
+                  [not analysed (not a demo line)]
+            vsr = vs(r1 vs whole) + r(rc aralarar right)   thread #6 x q1 -> #7 v q4
+                  [not analysed (not a demo line)]
+            okr = ok(r1 okal left) + r(rc aralarar right)   thread #7 v q4
+                  [not analysed (not a demo line)]
+
+== line 17 (f66r.66, paragraph 3), wlr: dydr pchfchey oty shros daiio sr okal
+   fewest positions 5 for 7 words (0.71 a word) at delta +102..+103; shown at +102 (beak on l q2)
+   from one thread at +102: 4 (oty daiio sr okal)
+           dydr = dyd(r1 dydas left) + r(r2 r whole)   thread #1 s q4/170 q4 -> #2 r q3
+                  [not analysed (not a demo line)]
+       pchfchey = pch(r1 pchchy left) + fchey(r3 ofchey right)   thread #2 r q3 -> #3 x q2/k q2
+                  [not analysed (not a demo line)]
+            oty = o(r3 ofchey left) + ty(r1 yty right)   thread #3 x q2/k q2 -> #4 169v q2
+                  [not analysed (not a demo line)]
+          shros = sh(r3 shes left) + r(rc ocfhor right) + o(r4 otodal left) + s(r1 saly left)   thread #4 169v q2 -> #5 ~l q1
+                  [not analysed (not a demo line)]
+          daiio = dai(ro dairal left) + o(r4 otodal left)   thread #5 ~l q1
+                  [not analysed (not a demo line)]
+             sr = s(r1 saly left) + r(rc ocfhor right)   thread #5 ~l q1
+                  [not analysed (not a demo line)]
+           okal = o(r4 otodal left) + k(r3 kedar left) + al(ro dairal right)   thread #5 ~l q1
+                  [not analysed (not a demo line)]
+
+== line 18 (f66r.67, paragraph 4), wlr: deeodal saiif dtodal dydaol deeodal daiieky dkody dydal dkan
+   fewest positions 9 for 9 words (1.00 a word) at delta -172..-172, -129..-124, +155..+157; shown at -126 (beak on 169v q3)
+   from one thread at -126: 9 (deeodal saiif dtodal dydaol deeodal daiieky dkody dydal dkan)
+        deeodal = deeodal(r3 deeodal whole)   thread #1 y q1/e q1/172 q1
+                  [not analysed (not a demo line)]
+          saiif = sai(r1 saiin left) + f(r3 yf right)   thread #2 ~172 q4
+                  [not analysed (not a demo line)]
+         dtodal = d(r1 ddal left) + todal(r4 otodal right)   thread #3 m q2
+                  [not analysed (not a demo line)]
+         dydaol = dyda(r1 dydas left) + ol(r3 lkeeol right)   thread #4 170 q4
+                  [not analysed (not a demo line)]
+        deeodal = deeodal(r3 deeodal whole)   thread #5 y q1/e q1/172 q1
+                  [not analysed (not a demo line)]
+        daiieky = dai(r1 daiir left) + eky(r4 sheky right)   thread #6 170 q2
+                  [not analysed (not a demo line)]
+          dkody = dk(r1 dkals left) + o(rc otardaly left) + dy(r4 oteeody right)   thread #7 o q3
+                  [not analysed (not a demo line)]
+          dydal = dy(r4 oteeody right) + dal(r1 ddal right)   thread #7 o q3 -> #8 m q2
+                  [not analysed (not a demo line)]
+           dkan = d(r1 ddal left) + ka(r1 karody left) + n(r3 daiin right)   thread #8 m q2 -> #9 t q3
+                  [not analysed (not a demo line)]
+
+== line 19 (f66r.68, paragraph 4), wlr: sher sr ofoar saros din day rkedao deeodal dchey ddatodal
+   fewest positions 7 for 10 words (0.70 a word) at delta -121..-119; shown at -120 (beak on gap)
+   from one thread at -120: 10 (sher sr ofoar saros din day rkedao deeodal dchey ddatodal)
+           sher = she(r3 shes left) + r(r1 qokar right)   thread #1 r q4
+                  [not analysed (not a demo line)]
+             sr = s(r3 shes right) + r(r1 qokar right)   thread #1 r q4
+                  [not analysed (not a demo line)]
+          ofoar = ofo(r1 ofol left) + ar(r4 teodar right)   thread #2 v q2
+                  [not analysed (not a demo line)]
+          saros = sa(r1 saly left) + ros(r3 aros right)   thread #3 d q1
+                  [not analysed (not a demo line)]
+            din = d(r2 d whole) + in(r3 daiin right)   thread #3 d q1 -> #4 e q2
+                  [not analysed (not a demo line)]
+            day = da(r3 daiin left) + y(r1 dshdy right)   thread #4 e q2
+                  [not analysed (not a demo line)]
+         rkedao = rked(r1 rkedam left) + a(r4 as left) + o(r2 o whole)   thread #5 o q2
+                  [not analysed (not a demo line)]
+        deeodal = deeodal(r3 deeodal whole)   thread #5 o q2
+                  [not analysed (not a demo line)]
+          dchey = d(r1 daram left) + chey(r3 ofchey right)   thread #6 e q3
+                  [not analysed (not a demo line)]
+       ddatodal = dda(r1 ddal left) + todal(r4 otodal right)   thread #7 f/p q2
+                  [not analysed (not a demo line)]
+
+== line 20 (f66r.69, paragraph 4), wlr: dydaol oteaiin qos sr okeeiin dshn oiin qokes oty
+   fewest positions 7 for 9 words (0.78 a word) at delta -123..-122, +156..+156; shown at -122 (beak on t q3)
+   from one thread at -122: 7 (dydaol oteaiin sr dshn oiin qokes oty)
+         dydaol = dyda(r1 dydas left) + ol(r3 lkeeol right)   thread #1 170 q4
+                  [not analysed (not a demo line)]
+        oteaiin = ote(r4 oteeody left) + aiin(r3 aiin whole)   thread #2 o q3
+                  [not analysed (not a demo line)]
+            qos = qo(r1 qokar left) + s(r1 s whole)   thread #3 d q4 -> #4 t q2
+                  [not analysed (not a demo line)]
+             sr = s(r1 s whole) + r(r3 kedar right)   thread #4 t q2
+                  [not analysed (not a demo line)]
+        okeeiin = oke(rc okear left) + e(r2 e whole) + in(r3 daiin right)   thread #4 t q2 -> #5 e q2
+                  [not analysed (not a demo line)]
+           dshn = dsh(r1 dshdy left) + n(r3 daiin right)   thread #5 e q2
+                  [not analysed (not a demo line)]
+           oiin = o(r4 oteeody left) + in(r3 daiin right)   thread #5 e q2
+                  [not analysed (not a demo line)]
+          qokes = qok(r1 qokar left) + es(r3 shes right)   thread #6 d q4
+                  [not analysed (not a demo line)]
+            oty = oty(r1 oty whole)   thread #7 d q3
+                  [not analysed (not a demo line)]
+
+== line 21 (f66r.70, paragraph 5), wlr: dydaety qokas darf ytiin dshdn pchkeeod sdal qokos okey qokos sdar
+   fewest positions 10 for 11 words (0.91 a word) at delta +141..+144; shown at +142 (beak on 169v q2)
+   from one thread at +142: 11 (dydaety qokas darf ytiin dshdn pchkeeod sdal qokos okey qokos sdar)
+        dydaety = dyda(r1 dydas left) + ety(r3 chety right)   thread #1 170 q4
+                  [not analysed (not a demo line)]
+          qokas = qoka(r1 qokar left) + s(r3 aros right)   thread #2 d q4
+                  [not analysed (not a demo line)]
+           darf = d(r2 d whole) + ar(r1 qokar right) + f(r1 f whole)   thread #2 d q4 -> #3 e q1
+                  [not analysed (not a demo line)]
+          ytiin = yt(r1 yty left) + in(r3 daiin right)   thread #4 169v q2
+                  [not analysed (not a demo line)]
+          dshdn = dshd(r1 dshdy left) + n(r4 aiin right)   thread #5 e q2/172 q2
+                  [not analysed (not a demo line)]
+       pchkeeod = pch(r1 pchchy left) + keeod(r3 okeeod right)   thread #6 r q3/v q3
+                  [not analysed (not a demo line)]
+           sdal = s(r1 soefchees right) + dal(r3 dal whole)   thread #7 ~t q1
+                  [not analysed (not a demo line)]
+          qokos = qok(r1 qokar left) + os(r3 aros right)   thread #8 d q4
+                  [not analysed (not a demo line)]
+           okey = okey(r1 okey whole)   thread #9 171 q1
+                  [not analysed (not a demo line)]
+          qokos = qok(r1 qokar left) + os(r3 aros right)   thread #10 d q4
+                  [not analysed (not a demo line)]
+           sdar = s(r3 aros right) + d(r2 d whole) + ar(r1 qokar right)   thread #10 d q4
+                  [not analysed (not a demo line)]
+
+== line 22 (f66r.71, paragraph 5), wlr: qokar dyday din okaety saiidal sao kaol dteeody saiil okeaiin
+   fewest positions 10 for 10 words (1.00 a word) at delta -83..-81, +54..+54, +75..+77, +86..+87, +91..+91, +101..+101, +138..+139, +142..+142; shown at -82 (beak on d q4)
+   from one thread at -82: 5 (qokar din sao saiil okeaiin)
+          qokar = qokar(r1 qokar whole)   thread #1 d q4
+                  [not analysed (not a demo line)]
+          dyday = d(r2 d whole) + y(rc otardaly right) + da(r3 daiin left) + y(r4 y whole)   thread #1 d q4 -> #2 ~y q1
+                  [not analysed (not a demo line)]
+            din = d(r1 defo left) + in(r3 chedaiin right)   thread #2 ~y q1
+                  [not analysed (not a demo line)]
+         okaety = oka(r1 okal left) + ety(r3 chety right)   thread #3 v q4/x q4 -> #4 ~l q2
+                  [not analysed (not a demo line)]
+        saiidal = s(r4 s whole) + ai(r3 aiin left) + dal(r1 dal whole)   thread #4 ~l q2 -> #5 f/p q3/169v q3
+                  [not analysed (not a demo line)]
+            sao = s(r1 soeos left) + a(rc aralarar left) + o(rc otodaram left)   thread #6 r q1
+                  [not analysed (not a demo line)]
+           kaol = k(r4 k whole) + a(rc aralarar left) + o(rc otodaram left) + l(r3 deeodal right)   thread #6 r q1 -> #7 m q2
+                  [not analysed (not a demo line)]
+        dteeody = d(r1 ddal left) + teeody(r4 oteeody right)   thread #7 m q2 -> #8 k q3/m q3/f/p q3
+                  [not analysed (not a demo line)]
+          saiil = sai(r1 saiin left) + l(r3 l whole)   thread #9 ~172 q4
+                  [not analysed (not a demo line)]
+        okeaiin = oke(r1 okey left) + aiin(r3 chedaiin right)   thread #10 171 q1
+                  [not analysed (not a demo line)]
+
+== line 23 (f66r.72, paragraph 5), wlr: saodal seodal pch saeodal vr dn dshdes dakeeol saodal sdar
+   fewest positions 8 for 10 words (0.80 a word) at delta +141..+143; shown at +142 (beak on 169v q2)
+   from one thread at +142: 10 (saodal seodal pch saeodal vr dn dshdes dakeeol saodal sdar)
+         saodal = sa(r1 saiin left) + odal(r3 deeodal right)   thread #1 172 q4
+                  [not analysed (not a demo line)]
+         seodal = s(r1 saiin left) + eodal(r3 deeodal right)   thread #1 172 q4
+                  [not analysed (not a demo line)]
+            pch = pch(r1 pchchy left)   thread #2 r q3/v q3
+                  [not analysed (not a demo line)]
+        saeodal = sa(r1 saiin left) + eodal(r3 deeodal right)   thread #3 172 q4
+                  [not analysed (not a demo line)]
+             vr = v(r2 @169;v right) + r(rc ocfhor right)   thread #4 169v q1
+                  [not analysed (not a demo line)]
+             dn = d(r1 d whole) + n(r4 aiin right)   thread #4 169v q1 -> #5 172 q2
+                  [not analysed (not a demo line)]
+         dshdes = dshd(r1 dshdy left) + es(r3 shes right)   thread #5 172 q2
+                  [not analysed (not a demo line)]
+        dakeeol = da(r1 dal left) + keeol(r3 lkeeol right)   thread #6 169v q3
+                  [not analysed (not a demo line)]
+         saodal = sa(r1 saiin left) + odal(r3 deeodal right)   thread #7 172 q4
+                  [not analysed (not a demo line)]
+           sdar = s(r1 saiin left) + dar(r1 daram left)   thread #7 172 q4 -> #8 172 q3
+                  [not analysed (not a demo line)]
+
+== line 24 (f66r.73, paragraph 5), wlr: pkeeod dararos qokar sdal oketodal oaro dydav qokas ytin ytn
+   fewest positions 8 for 10 words (0.80 a word) at delta +140..+143; shown at +142 (beak on 169v q2)
+   from one thread at +142: 9 (pkeeod dararos qokar sdal oketodal oaro qokas ytin ytn)
+         pkeeod = p(r1 pchchy left) + keeod(r3 okeeod right)   thread #1 r q3
+                  [not analysed (not a demo line)]
+        dararos = d(r2 d whole) + ar(r1 qokar right) + aros(r3 aros whole)   thread #2 d q4
+                  [not analysed (not a demo line)]
+          qokar = qokar(r1 qokar whole)   thread #2 d q4
+                  [not analysed (not a demo line)]
+           sdal = s(r3 aros right) + d(r2 d whole) + al(rc olkeedal right)   thread #2 d q4 -> #3 ~169v q1
+                  [not analysed (not a demo line)]
+       oketodal = oke(rc okear left) + todal(r4 otodal right)   thread #3 ~169v q1 -> #4 ~f/p q1
+                  [not analysed (not a demo line)]
+           oaro = o(r4 otodal left) + ar(r3 kedar right) + o(r1 o whole)   thread #4 ~f/p q1
+                  [not analysed (not a demo line)]
+          dydav = dyda(r1 dydas left) + v(r1 v whole)   thread #5 170 q4 -> #6 o q1
+                  [not analysed (not a demo line)]
+          qokas = qoka(r1 qokar left) + s(r3 aros right)   thread #7 d q4
+                  [not analysed (not a demo line)]
+           ytin = yt(r1 yty left) + in(r3 daiin right)   thread #8 ~t q2
+                  [not analysed (not a demo line)]
+            ytn = yt(r1 yty left) + n(r3 daiin right)   thread #8 ~t q2
+                  [not analysed (not a demo line)]
+
+== line 25 (f66r.74, paragraph 5), wlr: ofchey soefl saeodar soefcheal rkedatal otyaiin oaro qokas okey
+   fewest positions 8 for 9 words (0.89 a word) at delta +22..+24, +29..+33, +137..+143; shown at +140 (beak on 169v q2)
+   from one thread at +140: 9 (ofchey soefl saeodar soefcheal rkedatal otyaiin oaro qokas okey)
+         ofchey = ofchey(r3 ofchey whole)   thread #1 171 q2/y q2
+                  [not analysed (not a demo line)]
+          soefl = soef(r1 soefchees left) + l(rc olkeedal right)   thread #2 t q1
+                  [not analysed (not a demo line)]
+        saeodar = sa(r1 saly left) + eodar(r4 teodar right)   thread #3 d q1
+                  [not analysed (not a demo line)]
+      soefcheal = soefche(r1 soefchees left) + al(r3 dal right)   thread #4 t q1
+                  [not analysed (not a demo line)]
+       rkedatal = rkeda(r1 rkedam left) + tal(r3 otal right)   thread #5 l q2
+                  [not analysed (not a demo line)]
+        otyaiin = ot(rc otardaly left) + y(r4 oteeody right) + aiin(r3 aiin whole)   thread #5 l q2 -> #6 ~172 q1
+                  [not analysed (not a demo line)]
+           oaro = o(rc otardaly left) + aro(r3 aros left)   thread #6 ~172 q1 -> #7 d q4
+                  [not analysed (not a demo line)]
+          qokas = qoka(r1 qokar left) + s(r3 aros right)   thread #7 d q4
+                  [not analysed (not a demo line)]
+           okey = okey(r1 okey whole)   thread #8 171 q1
+                  [not analysed (not a demo line)]
+
+== line 26 (f66r.75, paragraph 5), wlr: daeeol oforo pcheeod pchkeeod so so rkedy qoks dararos seeodal sao
+   fewest positions 7 for 11 words (0.64 a word) at delta +143..+143; shown at +143 (beak on 169v q2)
+   from one thread at +143: 11 (daeeol oforo pcheeod pchkeeod so so rkedy qoks dararos seeodal sao)
+         daeeol = da(r1 dal left) + eeol(r3 lkeeol right)   thread #1 169v q3
+                  [not analysed (not a demo line)]
+          oforo = ofo(r1 ofol left) + ro(r3 daro right)   thread #2 v q2
+                  [not analysed (not a demo line)]
+        pcheeod = pch(r1 pchchy left) + eeod(r3 okeeod right)   thread #3 v q3
+                  [not analysed (not a demo line)]
+       pchkeeod = pch(r1 pchchy left) + keeod(r3 okeeod right)   thread #3 v q3
+                  [not analysed (not a demo line)]
+             so = so(r1 soeos left)   thread #4 ~r q1
+                  [not analysed (not a demo line)]
+             so = so(r1 soeos left)   thread #4 ~r q1
+                  [not analysed (not a demo line)]
+          rkedy = rke(r1 rkedam left) + dy(r4 oteeody right)   thread #5 o q2
+                  [not analysed (not a demo line)]
+           qoks = qok(r1 qokar left) + s(r3 aros right)   thread #6 d q4
+                  [not analysed (not a demo line)]
+        dararos = d(r2 d whole) + ar(r1 qokar right) + aros(r3 aros whole)   thread #6 d q4
+                  [not analysed (not a demo line)]
+        seeodal = s(r3 aros right) + eeodal(r3 deeodal right)   thread #6 d q4 -> #7 172 q4
+                  [not analysed (not a demo line)]
+            sao = sa(r1 saiin left) + o(rc okeely left)   thread #7 172 q4
+                  [not analysed (not a demo line)]
+
+== line 27 (f66r.76, paragraph 5), wlr: dshdn qokar pchkeeod dkeeol dyday saiial soodar qokas ofoaro
+   fewest positions 9 for 9 words (1.00 a word) at delta +140..+140, +143..+145; shown at +144 (beak on gap)
+   from one thread at +144: 8 (dshdn qokar pchkeeod dkeeol dyday soodar qokas ofoaro)
+          dshdn = dshd(r1 dshdy left) + n(r4 aiin right)   thread #1 e q2/172 q2
+                  [not analysed (not a demo line)]
+          qokar = qokar(r1 qokar whole)   thread #2 l q4/d q4/r q4
+                  [not analysed (not a demo line)]
+       pchkeeod = pch(r1 pchchy left) + keeod(r3 okeeod right)   thread #3 v q3
+                  [not analysed (not a demo line)]
+         dkeeol = d(r1 dal left) + keeol(r3 lkeeol right)   thread #4 f/p q3
+                  [not analysed (not a demo line)]
+          dyday = d(r1 dal left) + y(r4 y whole) + da(r3 daiin left) + y(rc otardaly right)   thread #4 f/p q3 -> #5 169v q2
+                  [not analysed (not a demo line)]
+         saiial = sai(r1 saiin left) + al(rc olkeedal right)   thread #6 ~172 q4 -> #7 ~169v q1
+                  [not analysed (not a demo line)]
+         soodar = so(r1 soefchees left) + o(rc okear left) + d(r2 d whole) + ar(r1 qokar right)   thread #7 ~169v q1 -> #8 d q4
+                  [not analysed (not a demo line)]
+          qokas = qoka(r1 qokar left) + s(r3 aros right)   thread #8 d q4
+                  [not analysed (not a demo line)]
+         ofoaro = ofo(r1 ofol left) + aro(r3 daro right)   thread #9 v q2
+                  [not analysed (not a demo line)]
+
+== line 28 (f66r.77, paragraph 5), wlr: salo so otodal ofaro dydash rkeeod rkedy otodal qros sal
+   fewest positions 7 for 10 words (0.70 a word) at delta +63..+63; shown at +63 (beak on s q1)
+   from one thread at +63: 7 (salo so otodal rkeeod rkedy otodal sal)
+           salo = s(r1 dydas right) + al(rc olkeedal right) + o(rc okear left)   thread #1 170 q4
+                  [not analysed (not a demo line)]
+             so = s(r1 dydas right) + o(rc okear left)   thread #1 170 q4
+                  [not analysed (not a demo line)]
+         otodal = otodal(r4 otodal whole)   thread #1 170 q4
+                  [not analysed (not a demo line)]
+          ofaro = o(rc okear left) + f(r2 f whole) + aro(r3 daro right)   thread #1 170 q4 -> #2 f/p q1
+                  [not analysed (not a demo line)]
+         dydash = d(r3 daro left) + y(r2 y whole) + da(r3 dal left) + sh(r1 sher left)   thread #2 f/p q1 -> #3 y q4
+                  [not analysed (not a demo line)]
+         rkeeod = r(r1 sar right) + keeod(r3 okeeod right)   thread #4 x q2
+                  [not analysed (not a demo line)]
+          rkedy = r(r1 sar right) + ke(r3 kedar left) + dy(r1 dydas left)   thread #4 x q2 -> #5 s q4
+                  [not analysed (not a demo line)]
+         otodal = otodal(r4 otodal whole)   thread #5 s q4
+                  [not analysed (not a demo line)]
+           qros = q(r1 qokar left) + r(r3 kedar right) + o(rc okear left) + s(r1 dydas right)   thread #6 l q4 -> #7 170 q4
+                  [not analysed (not a demo line)]
+            sal = s(r1 dydas right) + al(rc olkeedal right)   thread #7 170 q4
+                  [not analysed (not a demo line)]
+
+== line 29 (f66r.78, paragraph 5), wlr: qos sdal pkeeod sodar qokaos dydaty ofoaro oteey saeodal
+   fewest positions 9 for 9 words (1.00 a word) at delta -59..-58, +142..+143, +155..+155; shown at -58 (beak on gap)
+   from one thread at -58: 3 (qos sdal saeodal)
+            qos = qo(r1 qokar left) + s(r4 s whole)   thread #1 d q4
+                  [not analysed (not a demo line)]
+           sdal = s(r4 s whole) + dal(r1 dal whole)   thread #1 d q4 -> #2 f/p q3
+                  [not analysed (not a demo line)]
+         pkeeod = p(r2 p whole) + keeod(r3 okeeod right)   thread #2 f/p q3 -> #3 ~l q1
+                  [not analysed (not a demo line)]
+          sodar = s(r1 saly left) + o(r3 okeeod left) + da(ro dairal left) + r(r1 qokar right)   thread #3 ~l q1 -> #4 d q4/r q4
+                  [not analysed (not a demo line)]
+         qokaos = qoka(r1 qokar left) + o(r3 daro right) + s(r1 dydas right)   thread #4 d q4/r q4 -> #5 170 q4
+                  [not analysed (not a demo line)]
+         dydaty = dyda(r1 dydas left) + ty(r1 oty right)   thread #5 170 q4 -> #6 d q3
+                  [not analysed (not a demo line)]
+         ofoaro = o(rc olkeedal left) + f(r2 f whole) + o(r1 o whole) + ar(rc aralarar left) + o(rc otodaram left)   thread #6 d q3 -> #7 f/p q1
+                  [not analysed (not a demo line)]
+          oteey = ot(rc otodaram left) + eey(r1 okeey right)   thread #7 f/p q1 -> #8 171 q3/y q3
+                  [not analysed (not a demo line)]
+        saeodal = sa(r1 saly left) + eod(r3 okeeod right) + al(ro dairal right)   thread #9 ~l q1
+                  [not analysed (not a demo line)]
+
+== line 30 (f66r.79, paragraph 5), wlr: rkedy oteey soeoar okeaiin seodal seky deteeody otodal
+   fewest positions 8 for 8 words (1.00 a word) at delta +41..+41, +88..+88, +138..+144, +153..+153; shown at +141 (beak on 169v q2)
+   from one thread at +141: 8 (rkedy oteey soeoar okeaiin seodal seky deteeody otodal)
+          rkedy = rke(r1 rkedam left) + dy(r4 oteeody right)   thread #1 o q2
+                  [not analysed (not a demo line)]
+          oteey = ot(rc otardaly left) + eey(r1 okeey right)   thread #1 o q2 -> #2 171 q3/y q3
+                  [not analysed (not a demo line)]
+         soeoar = soeo(r1 soeos left) + ar(r4 teodar right)   thread #3 v q1
+                  [not analysed (not a demo line)]
+        okeaiin = oke(r1 okey left) + aiin(r3 daiin right)   thread #4 171 q1
+                  [not analysed (not a demo line)]
+         seodal = s(r1 saiin left) + eodal(r3 deeodal right)   thread #5 172 q4
+                  [not analysed (not a demo line)]
+           seky = s(r1 saiin left) + eky(r4 sheky right)   thread #5 172 q4 -> #6 170 q1
+                  [not analysed (not a demo line)]
+       deteeody = de(r1 defo left) + teeody(r4 oteeody right)   thread #7 e q1
+                  [not analysed (not a demo line)]
+         otodal = otodal(r4 otodal whole)   thread #8 m q1/f/p q1/169v q1/t q1
+                  [not analysed (not a demo line)]
+
+== line 31 (f66r.80, paragraph 5), wlr: yiin otey dydaety ochey daeeol soeoar yaiin qoros dshn
+   fewest positions 9 for 9 words (1.00 a word) at delta -113..-111, -40..-38, -21..-20, +141..+145; shown at +143 (beak on 169v q2)
+   from one thread at +143: 9 (yiin otey dydaety ochey daeeol soeoar yaiin qoros dshn)
+           yiin = y(r1 yty left) + in(r3 daiin right)   thread #1 t q2
+                  [not analysed (not a demo line)]
+           otey = otey(r1 otey whole)   thread #2 171 q2
+                  [not analysed (not a demo line)]
+        dydaety = dyda(r1 dydas left) + ety(r3 chety right)   thread #3 170 q4
+                  [not analysed (not a demo line)]
+          ochey = o(r1 otey left) + chey(r3 ofchey right)   thread #4 171 q2
+                  [not analysed (not a demo line)]
+         daeeol = da(r1 dal left) + eeol(r3 lkeeol right)   thread #5 169v q3
+                  [not analysed (not a demo line)]
+         soeoar = soeo(r1 soeos left) + ar(r4 teodar right)   thread #6 v q1
+                  [not analysed (not a demo line)]
+          yaiin = y(rc oparairdly right) + aiin(r1 saiin right)   thread #7 172 q4
+                  [not analysed (not a demo line)]
+          qoros = qo(r1 qokar left) + ros(r3 aros right)   thread #8 d q4
+                  [not analysed (not a demo line)]
+           dshn = d(r2 d whole) + sh(r1 shkeal left) + n(r3 chedaiin right)   thread #8 d q4 -> #9 169v q4
+                  [not analysed (not a demo line)]
+
+== line 32 (f66r.81, paragraph 5), wlr: soeky pkeeod rkedy soeochor s
+   fewest positions 4 for 5 words (0.80 a word) at delta +141..+143; shown at +142 (beak on 169v q2)
+   from one thread at +142: 5 (soeky pkeeod rkedy soeochor s)
+          soeky = so(r1 sos left) + eky(r4 sheky right)   thread #1 ~170 q1
+                  [not analysed (not a demo line)]
+         pkeeod = p(r1 pchchy left) + keeod(r3 okeeod right)   thread #2 r q3
+                  [not analysed (not a demo line)]
+          rkedy = rke(r1 rkedam left) + dy(r4 oteeody right)   thread #3 o q2
+                  [not analysed (not a demo line)]
+       soeochor = soeo(r1 soeos left) + chor(r3 tchor right)   thread #4 v q1
+                  [not analysed (not a demo line)]
+              s = s(r1 soeos right)   thread #4 v q1
+                  [not analysed (not a demo line)]
+
+## H1: the turn of a line carried unchanged to the next line (one-thread words); and the paragraph's turn
+   line  1 ->  2: carried 9 of own best 9 (holds), rank of the carried turn 1 of 360 degrees
+   line  2 ->  3: carried 9 of own best 9 (holds), rank of the carried turn 1 of 360 degrees
+   line  3 ->  4: carried 7 of own best 10 (not), rank of the carried turn 17 of 360 degrees
+   line  4 ->  5: carried 6 of own best 7 (not), rank of the carried turn 2 of 360 degrees
+   line  5 ->  6: carried 8 of own best 8 (holds), rank of the carried turn 1 of 360 degrees
+   line  6 ->  7: carried 3 of own best 3 (holds), rank of the carried turn 1 of 360 degrees
+   line  7 ->  8: carried 6 of own best 10 (not), rank of the carried turn 50 of 360 degrees
+   line  8 ->  9: carried 8 of own best 10 (not), rank of the carried turn 8 of 360 degrees
+   line  9 -> 10: carried 7 of own best 9 (not), rank of the carried turn 6 of 360 degrees
+   line 10 -> 11: carried 8 of own best 9 (not), rank of the carried turn 3 of 360 degrees
+   line 11 -> 12: carried 8 of own best 9 (not), rank of the carried turn 4 of 360 degrees
+   line 12 -> 13: carried 9 of own best 9 (holds), rank of the carried turn 1 of 360 degrees
+   line 13 -> 14: carried 3 of own best 9 (not), rank of the carried turn 128 of 360 degrees
+   line 14 -> 15: carried 9 of own best 9 (holds), rank of the carried turn 1 of 360 degrees
+   line 15 -> 16: carried 9 of own best 9 (holds), rank of the carried turn 1 of 360 degrees
+   line 16 -> 17: carried 7 of own best 7 (holds), rank of the carried turn 1 of 360 degrees
+   line 17 -> 18: carried 4 of own best 9 (not), rank of the carried turn 82 of 360 degrees
+   line 18 -> 19: carried 9 of own best 10 (not), rank of the carried turn 7 of 360 degrees
+   line 19 -> 20: carried 7 of own best 9 (not), rank of the carried turn 6 of 360 degrees
+   line 20 -> 21: carried 6 of own best 11 (not), rank of the carried turn 10 of 360 degrees
+   line 21 -> 22: carried 8 of own best 9 (not), rank of the carried turn 3 of 360 degrees
+   line 22 -> 23: carried 8 of own best 10 (not), rank of the carried turn 8 of 360 degrees
+   line 23 -> 24: carried 9 of own best 9 (holds), rank of the carried turn 1 of 360 degrees
+   line 24 -> 25: carried 9 of own best 9 (holds), rank of the carried turn 1 of 360 degrees
+   line 25 -> 26: carried 10 of own best 11 (not), rank of the carried turn 5 of 360 degrees
+   line 26 -> 27: carried 8 of own best 9 (not), rank of the carried turn 1 of 360 degrees
+   line 27 -> 28: carried 9 of own best 9 (holds), rank of the carried turn 1 of 360 degrees
+   line 28 -> 29: carried 9 of own best 9 (holds), rank of the carried turn 1 of 360 degrees
+   line 29 -> 30: carried 8 of own best 8 (holds), rank of the carried turn 1 of 360 degrees
+   line 30 -> 31: carried 9 of own best 9 (holds), rank of the carried turn 1 of 360 degrees
+   line 31 -> 32: carried 5 of own best 5 (holds), rank of the carried turn 1 of 360 degrees
+   neighbouring lines whose best arcs meet: 25 of 31; lines in shuffled order 6.78 (share of shuffles >= observed 0.000); the next line at its own best under the carried turn: 15 of 31
+   paragraph 1: held turn +6.2..+7.0 (gap), +7.5..+9.5 (gap) gives 54 one-thread words; lines at their own best there: [1, 2, 3, 5, 6, 7] of [1, 2, 3, 4, 5, 6, 7]
+   paragraph 2: held turn -101.3..-100.6 (y q3) gives 55 one-thread words; lines at their own best there: [8, 9, 10, 12, 13] of [8, 9, 10, 11, 12, 13]
+   paragraph 3: held turn -179.8..-179.6 (gap), -178.9..-176.4 (172 q2) gives 34 one-thread words; lines at their own best there: [14, 15, 16, 17] of [14, 15, 16, 17]
+   paragraph 4: held turn -124.2..-123.8 (t q3) gives 28 one-thread words; lines at their own best there: [18, 19, 20] of [18, 19, 20]
+   paragraph 5: held turn +141.1..+141.9 (169v q2) gives 106 one-thread words; lines at their own best there: [21, 23, 24, 25, 26, 28, 29, 30, 31, 32] of [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
+
+## H2: neighbouring pairs from one thread at the line's best one-thread turn
+   line  1 at +7.0: pairs 1 (kaeodar odar), longest run 2 from kaeodar
+   line  2 at +7.8: pairs 0 (-), longest run 1
+   line  3 at -179.7: pairs 3 (saaiin a; a darodal; darodal dartodal), longest run 2 from saaiin
+   line  4 at +9.5: pairs 1 (oked oodal), longest run 2 from oked
+   line  5 at +6.6: pairs 0 (-), longest run 1
+   line  6 at +5.8: pairs 1 (qokl rkedal), longest run 2 from qokl
+   line  7 at +7.2: pairs 0 (-), longest run 1
+   line  8 at -101.5: pairs 1 (kro okr), longest run 2 from kro
+   line  9 at -99.6: pairs 1 (deeod dy), longest run 2 from deeod
+   line 10 at -102.2: pairs 0 (-), longest run 1
+   line 11 at -103.4: pairs 0 (-), longest run 1
+   line 12 at -101.9: pairs 1 (dartey datey), longest run 2 from dartey
+   line 13 at -101.4: pairs 2 (sof ofal; os ss), longest run 2 from sof
+   line 14 at -179.8: pairs 0 (-), longest run 1
+   line 15 at -177.5: pairs 0 (-), longest run 1
+   line 16 at -178.2: pairs 3 (oketodal odal; odal dedar; dedar defodal), longest run 3 from oketodal
+   line 17 at -177.5: pairs 0 (-), longest run 1
+   line 18 at -125.9: pairs 0 (-), longest run 1
+   line 19 at -121.4: pairs 2 (sher sr; rkedao deeodal), longest run 2 from sher
+   line 20 at -124.2: pairs 0 (-), longest run 1
+   line 21 at +142.3: pairs 1 (qokos sdar), longest run 2 from qokos
+   line 22 at +138.8: pairs 0 (-), longest run 1
+   line 23 at +142.2: pairs 1 (saodal seodal), longest run 2 from saodal
+   line 24 at +141.6: pairs 3 (dararos qokar; oketodal oaro; ytin ytn), longest run 2 from dararos
+   line 25 at +139.3: pairs 0 (-), longest run 1
+   line 26 at +141.7: pairs 3 (pcheeod pchkeeod; so so; qoks dararos), longest run 2 from pcheeod
+   line 27 at +140.4: pairs 0 (-), longest run 1
+   line 28 at +141.4: pairs 3 (salo so; so otodal; otodal ofaro), longest run 3 from salo
+   line 29 at +142.3: pairs 0 (-), longest run 1
+   line 30 at +141.4: pairs 0 (-), longest run 1
+   line 31 at +143.1: pairs 0 (-), longest run 1
+   line 32 at +142.0: pairs 1 (soeochor s), longest run 2 from soeochor
+
+## H3: families and the most one-thread words over delta
+   qo-: at most 14 of 19 at +141.1..+144.4 (169v q2): qokaos qokar qokas qokos qoks qoros qos; never from one thread: 0 types ()
+   ch-/sh-: at most 8 of 10 at -180.0..-179.6 (gap), -178.9..-177.9 (172 q2), +11.1..+11.3 (d q1) and 2 more: sharo sheaiin sheiin sher shero shiin shkea shros; never from one thread: 0 types ()
+   rest: at most 186 of 258 at +140.7..+140.7 (169v q2): a aos daaro daeeol daiio daiiro dakeeol dararos darf darodal dartodal day ddaf dedar deeod deeodal deodar deteeody din dkeeol dkody dn dshdes dshdn dshl dshn dteeody dy dydaety dydal dydaty dyday kaol karo karodar karoddar karoodar keodar kro oaiin oaro ochey odaiin odal odar oeeod ofal ofaro ofchey ofdar ofoar ofoaro ofor oforo ofos oiin okaiin okal okay okeaiin oked okee okeer oker oketodal okey okiin okr oodal opn os otaiin otdaiin oteaiin oteey otey otodal oty otyaiin oy pch pchcheody pcheeod pchkeeod pkeeod qros rkedal rkedao rkedaol rkedatal rkedl rkedy rkeeod s saeodal saeodar saiial saiidal sain sal salar saln salo salty sao saodal sdal sdar seeodal seky seodal so sodar soefcheal soefl soeky soeoar soeochor soeodar sof soodar sr ss vr vsr yaiin yiin ytal ytiin ytin ytn; never from one thread: 0 types ()
+
+## H4: qo- words at the paragraph's turn: the piece from the disc and the row place of the thread
+   paragraph 1 at +6.6 (gap): qokl = qokar[:1] + ok rc okear left @ l q4; qokl = qokar[:1] + ok rc okear left + l r4 otodal right @ ~l q4; qokl = qokar[:1] + ok rc okear left + l rc olkeedal right @ l q4; qokl = qokar[:3] + l r4 otodal right @ d q4; qokl = qokar[:3] + l rc olkeedal right @ d q4
+   paragraph 2 at -101.0 (y q3): qoky = qokar[:3] + y r3 otey right @ ~d q4
+   paragraph 3 at -179.7 (gap): qokol = qokar[:2] + k r4 k whole + o rc otodaram left + l r3 lkeeol right @ d q4; qokol = qokar[:3] + o rc otodaram left + l r3 lkeeol right @ d q4; qol = qokar[:1] + o rc otodaram left @ l q4; qol = qokar[:1] + o rc otodaram left + l r3 lkeeol right @ l q4; qol = qokar[:1] + ol r3 lkeeol right @ l q4; qol = qokar[:2] + l r3 lkeeol right @ d q4
+   paragraph 4 at -124.0 (t q3): qokes = qokar[:3] + es r3 shes right @ d q4; qos = qokar[:2] + s r3 shes right @ d q4
+   paragraph 5 at +141.5 (169v q2): qokaos = qokar[:3] + a r3 aros left + os r3 aros right @ ~d q4; qokaos = qokar[:4] + os r3 aros right @ d q4; qokar = qokar[:3] + a r4 ar left @ d q4; qokar = qokar[:3] + a r4 ar left + r r4 ar right @ d q4; qokar = qokar[:3] + ar r3 aros left @ d q4; qokar = qokar[:3] + ar r4 ar whole @ d q4; qokar = qokar[:4] + r r4 ar right @ d q4/r q4; qokas = qokar[:3] + a r4 ar left + s r3 aros right @ d q4; qokas = qokar[:4] + s r3 aros right @ d q4; qokos = qokar[:3] + os r3 aros right @ d q4; qoks = qokar[:3] + s r3 aros right @ d q4; qoros = qokar[:2] + ros r3 aros right @ ~l q4; qos = qokar[:1] + os r3 aros right @ l q4; qos = qokar[:2] + s r3 aros right @ d q4
+
+## H5: repeated and nearly repeated neighbours against other neighbours: from one thread at a common angle at the line's best turn
+   near: 7 of 7 share a thread
+   other: 21 of 248 share a thread
+   near and shared: darodal dartodal (line 3); dartey datey (line 12); os ss (line 13); saodal seodal (line 23); ytin ytn (line 24); pcheeod pchkeeod (line 26); so so (line 26)
+   near, not shared: -
+
+## why left, why right, why one sign: the cut fixed in every one-thread composition of the word at its line's best turn
+   fewest pieces:
+     line start: first word: left 28 right 26 whole 6; later: left 224 right 213 whole 29
+     pieces: 1: whole 18 left 10 right 3; 2: left 232 right 229 whole 14; 3: left 10 right 7 whole 3
+     pin: not a pin: right 169 left 134 whole 13; pin: left 118 right 70 whole 22
+     position: first: left 244 whole 26 right 8; last: right 230 whole 8 left 3; middle: left 5 whole 1 right 1
+     previous word ends: -: left 28 right 26 whole 6; a: right 4 left 1 whole 1; ch: left 1 right 1; d: right 20 left 18; e: left 1 right 1; f: left 4 right 4; l: left 56 right 55 whole 4; n: left 34 right 32 whole 6; o: left 20 right 10 whole 3; r: left 31 right 30 whole 3; s: left 13 right 13 whole 6; sh: whole 1 right 1; v: left 1 right 1; y: left 44 right 41 whole 5
+     ring: r1: left 219 whole 15 right 6; r1/r3: left 5 right 3 whole 1; r1/r3/r4: right 2; r1/r3/ro: left 3; r1/r4: left 1; r1/ro: left 2; r2: whole 3; r3: right 148 whole 11 left 3; r3/r4: right 5; r4: right 66 whole 5 left 2; rc: left 6; rc/r1: left 5; rc/r1/r3: left 2 right 1; rc/r1/r3/r4: left 2 right 1
+     word length: 2: right 3 left 3; 3: left 20 right 17 whole 4; 4: left 38 right 35 whole 7; 5: left 71 right 65 whole 5; 6: left 52 right 52 whole 9; 7: left 45 right 43 whole 9; 8: right 19 left 18 whole 1; 9: left 5 right 5
+   fewest + 1:
+     line start: first word: left 58 right 50 whole 7; later: left 437 right 364 whole 59
+     pieces: 1: whole 18 left 10 right 3; 2: left 308 right 289 whole 16; 3: left 174 right 119 whole 32; 4: right 3 left 3
+     position: first: left 392 whole 35 right 15; last: right 374 whole 14 left 14; middle: left 89 right 25 whole 17
+     word length: 2: right 3 left 3; 3: left 38 right 26 whole 9; 4: left 79 right 65 whole 13; 5: left 138 right 108 whole 14; 6: left 108 right 90 whole 11; 7: left 99 right 90 whole 18; 8: right 25 left 24 whole 1; 9: right 7 left 6
+   examples (word:piece) by cut and position:
+     left   first  okee:okee saaiin:sa sokeeod:so saln:sal kaeodar:ka soetey:soe
+     left   last   oked:ked sof:of kaol:ol
+     left   middle saaiin:a saaiin:a rkedaol:o kaol:a kaol:o
+     right  first  odar:odar saaiin:s saaiin:s darodal:dar dartodal:dar sof:s
+     right  last   saaiin:aiin sokeeod:keeod saln:n kaeodar:eodar soetey:tey shkeaiin:iin
+     right  middle otyaiin:y
+     whole  first  okal:okal shero:sher daiiro:daiir daiiro:daiir defodal:defo oty:oty
+     whole  last   sokeeod:okeeod shkeaiin:aiin soeotey:otey otdaiin:daiin odaiin:daiin sokeeod:okeeod
+     whole  middle oeodal:e
+
+## plant check (turn per paragraph): the true turn against the best one-thread arcs
+   line  1: true +8 gives 9 of 9; best 9 at +4.0..+10.1 (gap); found
+   line  2: true +8 gives 9 of 9; best 9 at +5.5..+10.0 (gap); found
+   line  3: true +8 gives 9 of 9; best 9 at -180.0..-179.4 (gap), -175.6..-165.2 (gap), -159.3..-135.7 (x q3) and 10 more; found
+   line  4: true +8 gives 10 of 10; best 10 at +7.5..+11.6 (gap); found
+   line  5: true +8 gives 6 of 8; best 7 at +6.2..+7.0 (gap); not found
+   line  6: true +8 gives 8 of 8; best 8 at +2.1..+9.5 (l q1); found
+   line  7: true +8 gives 3 of 3; best 3 at +4.9..+9.6 (gap), +160.2..+162.6 (gap); found
+   line  8: true -101 gives 10 of 10; best 10 at -103.1..-99.9 (y q3); found
+   line  9: true -101 gives 10 of 10; best 10 at -101.3..-97.9 (gap); found
+   line 10: true -101 gives 9 of 9; best 9 at -104.0..-100.4 (y q3); found
+   line 11: true -101 gives 8 of 9; best 9 at -104.4..-102.4 (gap); not found
+   line 12: true -101 gives 9 of 9; best 9 at -103.2..-100.6 (y q3); found
+   line 13: true -101 gives 9 of 9; best 9 at -104.0..-98.7 (y q3), -96.7..-95.9 (e q3); found
+   line 14: true -177 gives 9 of 9; best 9 at -179.9..-179.6 (gap), -178.9..-175.9 (172 q2); found
+   line 15: true -177 gives 9 of 10; best 9 at -180.0..-175.1 (172 q2), +178.8..+180.0 (gap); found
+   line 16: true -177 gives 9 of 10; best 9 at -180.0..-176.4 (172 q2), -63.8..-62.7 (k q4), +176.7..+177.2 (e q2) and 1 more; found
+   line 17: true -177 gives 7 of 7; best 7 at -179.8..-175.2 (172 q2); found
+   line 18: true -124 gives 9 of 9; best 9 at -128.0..-123.8 (169v q3); found
+   line 19: true -124 gives 10 of 10; best 10 at -124.2..-118.6 (t q3); found
+   line 20: true -124 gives 9 of 9; best 9 at -125.5..-122.9 (t q3); found
+   line 21: true +142 gives 11 of 11; best 11 at +139.8..+144.7 (169v q2); found
+   line 22: true +142 gives 8 of 10; best 9 at +137.7..+139.8 (f/p q2); not found
+   line 23: true +142 gives 10 of 10; best 10 at +140.3..+144.1 (169v q2); found
+   line 24: true +142 gives 9 of 10; best 9 at +139.8..+143.4 (169v q2); found
+   line 25: true +142 gives 8 of 9; best 9 at +136.8..+141.9 (gap); not found
+   line 26: true +142 gives 11 of 11; best 11 at +139.6..+143.9 (169v q2); found
+   line 27: true +142 gives 8 of 9; best 9 at +140.1..+140.7 (169v q2); not found
+   line 28: true +142 gives 9 of 10; best 9 at +138.9..+143.9 (169v q2); found
+   line 29: true +142 gives 9 of 9; best 9 at +141.1..+143.4 (169v q2); found
+   line 30: true +142 gives 8 of 8; best 8 at +138.7..+144.1 (169v q2); found
+   line 31: true +142 gives 9 of 9; best 9 at +140.7..+145.4 (169v q2); found
+   line 32: true +142 gives 5 of 5; best 5 at +140.7..+143.4 (169v q2); found
