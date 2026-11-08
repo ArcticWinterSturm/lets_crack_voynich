@@ -1037,11 +1037,21 @@ def plant_line(rng: np.random.Generator, lengths: list[int], grouping: str, step
     """
     A line written by a step: the positions at the start drawn (or given), the step's turns before every word (a free
     turn draws the disc's position afresh); the words and the positions they were written at. Where nothing lies
-    under the thread, the discs the step leaves free (all at a drawn start) are drawn again.
+    under the thread, the discs the step leaves free are drawn again; where the step fixes every disc, the line is
+    written again from a new drawn start (a scribe would not set the wheel so).
 
     Raises:
-        ValueError: When nothing lies under the thread and the step fixes every disc there.
+        ValueError: When nothing lies under the thread, the step fixes every disc and the start was given.
     """
+    while True:
+        written = write_line(rng, lengths, grouping, step, start, slip)
+        if written is not None:
+            return written
+        if start is not None:
+            raise ValueError(f"nothing under the thread on the line from the start {start}, and the step fixes every disc there")
+
+
+def write_line(rng: np.random.Generator, lengths: list[int], grouping: str, step: Step, start: tuple[float, ...] | None, slip: float) -> tuple[list[str], list[tuple[float, ...]]] | None:
     n = disc_count(grouping)
     positions = list(rng.uniform(0, 360, n) if start is None else start)
     words, at = [], []
@@ -1053,7 +1063,7 @@ def plant_line(rng: np.random.Generator, lengths: list[int], grouping: str, step
         word = plant_word(rng, tuple(positions), grouping, length, slip=slip)
         while word is None:
             if not free:
-                raise ValueError(f"nothing under the thread at {positions} before word {k} and the step fixes every disc")
+                return None
             for d in free:
                 positions[d] = rng.uniform(0, 360)
             word = plant_word(rng, tuple(positions), grouping, length, slip=slip)
