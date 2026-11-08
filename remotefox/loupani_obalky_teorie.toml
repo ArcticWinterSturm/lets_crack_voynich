@@ -339,10 +339,10 @@ popisek = "Protipříklad: čtyři slova f66r ř. 5 s mezerami na jedné niti d 
 
 [[teorie]]
 id = "L18"
-nazev = "Praskliny: přilepený glyf + obyčejné slovo (`ltsholy`)"
+nazev = "Praskliny: přilepený glyf + obyčejný tvar slova (`ltsholy`)"
 kdo = "jeho (výklady) + Fable (kostra)"
 stav = "navržená"
-tvrdi = "Anomálie f66r (`ltsholy`, `lpchees`, `ykshedy`, `lsheody`, `tosheo`) mají jednu kostru: glyf navíc (`l`, `y`, `t`, znaky řady) + obyčejné slovo; pod `12|34` nejdou z jedné niti při žádném natočení, pod `1|2|3|4` ano."
+tvrdi = "Anomálie f66r (`ltsholy`, `lpchees`, `ykshedy`, `lsheody`, `tosheo`) mají jednu kostru: glyf navíc (`l`, `y`, `t`, znaky řady) + obyčejný tvar slova; zbytek je doložené slovo knihy jen u dvou z pěti (`sheody` 45×, `kshedy` 5×; `tsholy`, `pchees`, `osheo` 0×); pod `12|34` nejdou z jedné niti při žádném natočení, pod `1|2|3|4` ano."
 stoji_na = ["data/results/2026-11-08_thread_envelope/thread_extract_f66r_run.txt", "~/.cache/kolo_pouziti_save/four_discs_examples_run.txt"]
 jeho = [
   { cas = "8. 11. 10:15:47", kde = "chat Fable, přepis 55f65e9a", text = "anomalie nejsou spatny, anomalie jsou .. praskliny v sifre pres kterou se da lamat." },
@@ -351,7 +351,7 @@ jeho = [
   { cas = "8. 11. 10:28:32", kde = "chat Fable, přepis 55f65e9a", text = "alternativni teorie; … mozna voynichstina mixuje to ze obcas udelas nejaky algoritmus ve stylu \"najdi pismeno na 2 pri nejaky rotaci disku, najdi protipismeno na 4. udelej nejakou operaci na 4. pokud jsi na nejakym specifickym znaku / glyphu, tak neopisuj slovo z prstence, misto toho se stane ze opises jen znak." },
   { cas = "8. 11. 10:32:27", kde = "chat controllera, přepis fdd0c927", text = "ale kdyz proste vidis v textu ltsholy, tak je to krasny, je to prasklina v sifre, anomalie." },
 ]
-vyklad.Fable = "Po odloupnutí prvního glyfu zbyde obyčejné slovo (`l`+`tsholy`, `l`+`pchees`, `y`+`kshedy`, `l`+`sheody`, `t`+`osheo`). Na f66r.75 je ve sloupci `l` a v řádku `l`+`pchees` a `l`+`tsholy`. Samostatná jednoglyfová slova f66r jsou `sh`, `y`, `l`, tytéž glyfy jako přilepené. Z jeho tří výkladů sedí nejlíp první (nastavení), druhý odporuje (shluky `lt-`, `lp-`, `yk-` kniha má), třetí je v obálce neodlišitelný; první a třetí rozliší směr závislosti (poloha následujících, nebo předchozího slova). `ltsholy` je hapax, `lt-` začíná v ZL 33 slov."
+vyklad.Fable = "Po odloupnutí prvního glyfu zbyde obyčejný tvar slova (`l`+`tsholy`, `l`+`pchees`, `y`+`kshedy`, `l`+`sheody`, `t`+`osheo`); doložené slovo knihy je zbytek jen u dvou z pěti (celý rukopis, 35 048 tokenů: `sheody` 45×, `kshedy` 5×; `tsholy`, `pchees`, `osheo` 0×, tvarově blízko `tshol` 6×, `tsho` 5×, `sholy` 3×, `pcheos` 3×, `oshey` 5×; celá slova `ltsholy` 1×, `lpchees` 1×, `tosheo` 2×, `ykshedy` 2×, `lsheody` 3×). Na f66r.75 je ve sloupci `l` a v řádku `l`+`pchees` a `l`+`tsholy`. Samostatná jednoglyfová slova f66r jsou `sh`, `y`, `l`, tytéž glyfy jako přilepené. Z jeho tří výkladů sedí nejlíp první (nastavení), druhý odporuje (shluky `lt-`, `lp-`, `yk-` kniha má), třetí je v obálce neodlišitelný; první a třetí rozliší směr závislosti (poloha následujících, nebo předchozího slova). `ltsholy` je hapax, `lt-` začíná v ZL 33 slov."
 vyklad.Opus = "Pod `1|2|3|4` jde všech pět z jedné polohy. Pod `12|34` potřebuje `ltsholy` tři polohy niti. Fable a Opus mají pro `ltsholy` pod čtyřmi disky každá jinou skladbu (obě jdou)."
 kolo = '''
 ```kolo
