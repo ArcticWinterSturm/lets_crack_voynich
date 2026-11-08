@@ -54,9 +54,11 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 | L20 | Dělení slov a přepis | jeho | drží |
 | L21 | „Nenapsatelná“ slova f66r | Fable | padla |
 | L22 | `p`/`f` na začátku odstavce jako polovina kola | Fable (z jeho první teorie) | navržená |
-| L23 | Sloupec f66r proti přilepenému glyfu | Fable | navržená |
+| L23 | Sloupec f66r proti přilepenému glyfu | Fable | padla |
 | L24 | Starší pokusy o vnější vrstvu (7. 11.) a kolo v registru | Opus + Fable | Opus: pokusy padly (I291, I292, I294; I295 ⚠); kresba v registru drží jako fakt (I293 ⚠) |
 | L25 | O řádek níž se opisují doplňky položek řádku nad ním | Opus | padla |
+| L26 | Vynucené řezy: dvojice písmen, které kolo nemá | Fable (nápad výpisu) + Opus (výpočet) | drží |
+| L27 | Vynucené první písmeno na začátku řádku a odstavce | jeho (výklad) + Fable (míra) + Opus (výpočet) | drží |
 
 ### L01 · Obálka s nití: databáze, ne cesta
 
@@ -170,7 +172,7 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 
 **Stojí na:** `I297`
 
-**Výklad (Opus):** f66r 120 ze 170 a 104 ze 149. Prstenec, místo niti, předchozí slovo ani začátek řádku řez nepředpovídají (I297 ⚠). Drží jako vlastnost položek.
+**Výklad (Opus):** f66r 120 ze 170 a 104 ze 149. Prstenec, místo niti, předchozí slovo ani začátek řádku řez nepředpovídají (I297 ⚠). Drží jako vlastnost položek. 8. 11. odpoledne: tentýž vzorec vychází pod chamtivým rozkladem zleva, zprava i pod nejméně kusy (první kus levý 0,65 až 0,74, poslední pravý 0,70 až 0,80 na f66r a f58r; `~/.cache/kolo_pouziti_save/step_rules_greedy_run.txt`), takže pochází z položek, ne z pravidla rozkladu.
 
 ### L09 · Proč jen jeden znak
 
@@ -180,7 +182,7 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 
 **Stojí na:** `I297`, `data/results/2026-11-08_thread_envelope/addendum_f66r_manuscript_single_run.txt`
 
-**Výklad (Opus):** f66r 449 z 806, f58r 564 z 1 037 (`e`, `d` uprostřed slova). Řešič šetří polohy niti, proto je to popis, ne pravidlo.
+**Výklad (Opus):** f66r 449 z 806, f58r 564 z 1 037 (`e`, `d` uprostřed slova). Řešič šetří polohy niti, proto je to popis, ne pravidlo. Strukturní odpověď bez pravidla rozkladu je L26: jeden znak tam, kde kolo dvojici sousedních písmen nemá.
 
 **Výklad (Fable):** Jednotlivé znaky jako kusy jsou většinou znak řady pod nití (prstenec 2).
 
@@ -406,13 +408,13 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 
 ### L23 · Sloupec f66r proti přilepenému glyfu
 
-**Čí:** Fable · **stav:** navržená
+**Čí:** Fable · **stav:** padla
 
 **Tvrdí:** Na f66r se přilepený glyf uprostřed řádku rovná znaku sloupce toho řádku častěji než náhodou (f66r.75: sloupec `l`, v řádku `l`+`pchees` a `l`+`tsholy`).
 
 **Stojí na:** `~/.cache/fable_kola/loupani_dump_fable.md (A16)`
 
-**Výklad (Fable):** Všech 34 znaků sloupce, malý počet případů, jen výpis.
+**Výklad (Fable):** Padla, na úrovni náhody (8. 11. odpoledne, 32 řádků f66r, nula přes všechna přiřazení sloupce k řádkům): vynucené první písmeno některého slova v řádku se rovná znaku sloupce u 2 řádků (ř. 1 `ypches` ~ `y`, ř. 26 `lpchees` a `ltsholy` ~ `l`) proti očekávaným 2,84; kterékoli písmeno vynucené samostatně v řádku 3 proti 4,34; první písmeno prvního slova řádku 2 proti 2,38 (ř. 4 `shdy` ~ `sh`, ř. 19 `sair` ~ `s`), u řádků s vynuceným prvním písmenem žádná shoda. f66r.75 byl jeden ze dvou náhodných zásahů, tedy výběr po prohlédnutí. Sloupec jako míření zobáčku (poloha, ne glyf) tím dotčený není.
 
 ### L24 · Starší pokusy o vnější vrstvu (7. 11.) a kolo v registru
 
@@ -446,6 +448,32 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 
 *okedy z ř. 5 (červeně) a okeody z ř. 6 (modře) se zobáčkem na 170 q4 (−30°): tytéž položky okear a karody, řez na karody o glyf jinde (pozorování Opus 11:16).*
 
+### L26 · Vynucené řezy: dvojice písmen, které kolo nemá
+
+**Čí:** Fable (nápad výpisu) + Opus (výpočet) · **stav:** drží
+
+**Tvrdí:** Na kole stojí 77 dvojic sousedních písmen (všechny prstence se středem a `dairal`). Kde slovo má dvojici, kterou kolo nemá, písař mezi těmi písmeny řízl v každém rozkladu. Písmeno s takovým řezem z obou stran (nebo s řezem a krajem slova) je kus o jednom znaku. To je odpověď na „proč jen jeden znak“ bez pravidla rozkladu.
+
+**Stojí na:** `~/.cache/kolo_pouziti_save/forced_cuts.py`, `~/.cache/kolo_pouziti_save/forced_cuts_run.txt`
+
+> !! (RemoteFox, 8. 11. 02:24:45, chat controllera, přepis fdd0c927) „proc tady urizne levou cast, proc tady pravou, proc tady jen jeden znak, nemusime odpovedet na vsechno, ale idealne na co nejvic“
+
+**Výklad (Opus):** Jeho osm stránek, první varianta tokenu, `?` vynechané: 805 z 2 864 slov má aspoň jeden vynucený řez, 1 014 z 10 603 dvojic uvnitř slov na kole není. Nejčastější: `l|ch` 92 (`lchedy`, `lchey`), `l|o` 72 (`lor`, `lodaiin`), `ch|d` 67 (`chdy`), `sh|o` 55 (`shor`), `k|ch` 44, `ch|a` 43 (`chap`, `chady`), `ch|k` 42, `y|k` 35 (`ykshedy`, `ykady`), `l|sh` 30 (`lshedy`). Po `ch` stojí v textu `e` 415×, `o` 139×, `d` 67×, `y` 54×, `a` 43×, `k` 42×. Na kole je `ch` skoro vždy před `e` a `o` jen uvnitř `tchor`, takže pod řezy celá, levá a pravá je i `ch|o` řez. Samo musí stát 713 písmen: `ch` 158, `l` 103, `sh` 99, `y` 96, dál `o`, `p`, `d`, `k`, `m`. Na začátku slova je jich 456, uprostřed 141, na konci 116.
+
+**Výklad (Fable):** Nejlepší dnešní výsledek: `l|ch`, `l|o`, `l|sh` je jeho přilepené `l` strukturně (po `l` má kolo jen `y`, `k`, `s` a konec slova). Dvojice po `ch` jsou totéž pro `ch`.
+
+### L27 · Vynucené první písmeno na začátku řádku a odstavce
+
+**Čí:** jeho (výklad) + Fable (míra) + Opus (výpočet) · **stav:** drží
+
+**Tvrdí:** Slovo, jehož první písmeno kolo vynutí samotné (první dvojice písmen na kole není), stojí na začátku odstavce u 0,51 slov a na začátku řádku u 0,26, uvnitř řádku jen u 0,14 a na konci řádku u 0,19.
+
+**Stojí na:** `~/.cache/kolo_pouziti_save/forced_cuts.py`, `~/.cache/kolo_pouziti_save/forced_cuts_run.txt`, `L26`, `L18`
+
+> !! (RemoteFox, 8. 11. 10:28:32, chat Fable, přepis 55f65e9a) „voynichstina insertuje _nekdy_ na zacatky radku a odstavcu pismena navic. moje teorie uplne od zacatku od doby co jsem tohle zacal videt statistikou byla ze je to nastaveni sifrovaci pomucky. … mozna to dela i uprostred vety tak ze proste ke slovu prilepi pismeno.“
+
+**Výklad (Opus):** Jeho osm stránek (slova o dvou a více písmenech): začátek odstavce 20 z 39, začátek řádku 65 z 253, uvnitř řádku 317 z 2 206, konec řádku 54 z 289. Hrubě je to proti podílu uvnitř řádku asi 5 a 6,5 směrodatné odchylky. Drží i po stránkách: f66r 0,33 proti 0,20, f58r 0,46 proti 0,17. Na f66r jsou to začátky řádků P1 `pdaiin` (`p|d`), 3 `ykshedy` a 6 `ykeeody` (`y|k`), 11 a 17 `shor` (`sh|o`), 16 `dorshedy` a 29 `dor` (`d|o`), P18 `psheody` (`p|sh`), 23 `sshedy`, 24 `ysheeod`, 32 `lchey` (`l|ch`). Písmena řady jsou mezi vynucenými samostatnými prvními písmeny 0,55, mezi prvními písmeny všech slov 0,48, takže to nedělají ona. Jeho čtení „nastavení“ tím sílí: koncentruje se to na začátcích. Se znakem sloupce f66r to vazbu nemá (L23).
+
 ## Co je další
 
 *Úkoly a pořadí jsou z dumpů agentek (Opus (c), Fable B), ne jeho slova.*
@@ -457,7 +485,7 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 - **LU5 · Inventář prasklin na jeho osmi stránkách: token, který žádné přerozdělení mezer nesloží ze slov knihy, a token, který pod `1|2|3|4` nejde z jedné polohy v žádném dělení; třídy podle kostry** · k L18, L19, L20 · kdo: Fable (v zadání LU1, oddíl 1) · stav: navržený.
 - **LU6 · Směr závislosti přilepeného glyfu: patří do poloh následujícího slova (nastavení), nebo předchozího (podmíněný opis); případ po případu z obálky** · k L18 · kdo: Fable · stav: navržený. Výpis slov, ne verdikt.
 - **LU7 · `p`/`f` na začátku odstavce proti čtvrtině kola (odstavce na `p` ve čtvrtinách 3–4, na `f` v 1–2)** · k L22 · kdo: Fable · stav: navržený. Výpis, ne verdikt.
-- **LU8 · Sloupec f66r proti přilepenému glyfu: rovná se přilepený glyf uprostřed řádku znaku sloupce toho řádku?** · k L23 · kdo: Fable · stav: navržený. Všech 34 znaků sloupce, jen výpis.
+- **LU8 · Sloupec f66r proti přilepenému glyfu: rovná se přilepený glyf uprostřed řádku znaku sloupce toho řádku?** · k L23 · kdo: Fable · stav: hotovo, padla. Na úrovni náhody: 2 z 32 řádků f66r proti očekávaným 2,84, f66r.75 byl výběr po prohlédnutí (L23).
 - **LU9 · `dolarshydor` jako `dolar,<sh>y,do{r|s}` do jeho čtení f66r** · k L20 · kdo: controller · stav: čeká.
 - **LU10 · Slova, která nejdou ani se čtyřmi disky: co by je napsalo, až bude krok A** · k L19 · kdo: Opus s Fable · stav: čeká na LU2.
 - **LU11 · Osy na později: posun niti jako jeden tah (všechny polohy čtení naráz), disky naskládané na sobě (`stacked`)** · k L14 · kdo: — · stav: parkuje.
