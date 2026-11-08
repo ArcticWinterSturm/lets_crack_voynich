@@ -36,7 +36,7 @@ Vlevo kolo shora. Prstence jsou oblouky jejich glyfů v natočení svého disku,
 
 Vpravo pro každou polohu niti pás: prstence rozvinuté kolem niti (±13°) tak, jak stojí po otočení, položky jako obdélníky, nit svisle. Opsané glyfy barevně, glyf, přes který nit vede, v čárkovaném rámečku (i když se neopisuje). Pod pásy slovo rozložené na kusy, šipka z každého kusu na kole do slova, pod kusem prstenec, položka a řez (celá, levá část po nit, pravá část od niti, jeden znak, vnitřek).
 
-Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° je zobáček na středu 171 ve čtvrtině 4. Kde je natočení „auto“, nástroj natočil každý disk tak, aby střed intervalu jeho kusu ležel pod nití; je to jedna z mnoha poloh, které slovo připustí, ne nalezené nastavení.
+Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titulek a legenda říkají, na které místo řady míří zobáček každého otočného disku („zobáček na 170 q4“ = na znak 170 ve čtvrtině 4) a který glyf r1 stojí nad ním; disk, který nese řadu, se nastavuje začátkem řady (o q1) na glyf r1. U pásů má otočený prstenec ▲ a znak, na který míří zobáček jeho disku (≈ = ne na středu znaku). Nad pásem je, přes co nit vede: místo řady a glyf každého prstence pod ní. Kde zobáček nebo nit nestojí na středu znaku, je to řečeno ve zlomcích místa: „čtvrt místa k 171 q4“ (o čtvrtinu kroku od středu znaku k sousednímu), „u kraje k …“ (ještě na znaku, u jeho okraje), „mezi … a …“ (v mezeře mezi dvěma znaky). Úhel ve stupních (pootočení disku proti r1 po směru hodin) je jen drobně v závorce v legendě. Kde je natočení „auto“, zvolil ho nástroj: natočil každý disk tak, aby střed intervalu jeho kusu ležel pod nití, proto zobáček nemusí stát na středu znaku. Je to jedna z mnoha poloh, které slovo připustí, ne nalezené nastavení.
 """
 dal = """
 *Úkoly a pořadí jsou z dumpů agentek (Opus (c), Fable B), ne jeho slova.*
@@ -67,7 +67,7 @@ kolo = '''
 slovo = "qokeeody"
 lokus = "f66r ř. 5, 1. slovo"
 natoceni = [-30]
-popisek = "I290: qokeeody = qok (r1 qokar, levá část) + eeody (r4 oteeody, pravá část), nit na d q4, r3 a r4 otočené o −30°."
+popisek = "I290: qokeeody = qok (r1 qokar, levá část) + eeody (r4 oteeody, pravá část), nit na d q4, zobáček r3 a r4 na 170 q4 (−30°)."
 ```
 '''
 
@@ -79,7 +79,7 @@ stav = "padla"
 tvrdi = "Nit protne naráz r1 a r3/r4, z vnějšího se opíše levá část, z vnitřního pravá; jako pravidlo stránky padla, zůstává jako zrcadlo rodin, které je vlastností položek: `qo-` = levá r1 + pravá r3/r4, `ch-` = levá r3 + pravá r1."
 stoji_na = ["I296", "I297", "docs/teorie/teorie.toml (nit_prvni_hypoteza)"]
 vyklad.Fable = "f66r: r1 levý 58 / pravý 51, r3 levý 52 / pravý 29; plant 219 z 240. Jen jako r1 levý + r3/r4 pravý jde 53 typů (rodina `qo-`, `q` je jen na r1), jen obráceně (r3 levý + r1 pravý) 54 typů (rodina `ch-`)."
-vyklad.Opus = "Zrcadlo rodin drží jako vlastnost položek (I297). Při módu −43° dělá zrcadlo `chol` = `ch` (r3 `chedaiin`, levá) + `ol` (r1 `ofol`, pravá)."
+vyklad.Opus = "Zrcadlo rodin drží jako vlastnost položek (I297). Při módu −43° (zobáček u t q4) dělá zrcadlo `chol` = `ch` (r3 `chedaiin`, levá) + `ol` (r1 `ofol`, pravá)."
 kolo = '''
 ```kolo
 slovo = "chedy"
@@ -92,7 +92,7 @@ popisek = "Zrcadlo k I290: chedy = che (r3 chedaiin, levá část) + dy (r1 dshd
 slovo = "chol"
 natoceni = [-41.6]
 kusy = ["ch = r3 chedaiin left", "ol = r1 ofol right"]
-popisek = "chol při −41,6° (Opus K5): ch (r3 chedaiin, levá) + ol (r1 ofol, pravá)."
+popisek = "chol se zobáčkem na t q4 (−41,6°, Opus K5): ch (r3 chedaiin, levá) + ol (r1 ofol, pravá)."
 ```
 '''
 
@@ -140,7 +140,7 @@ vyklad.Fable = "H2: 23 420 proti rozdaným slovům 23 269,9 (sd 28,7) a pootoče
 
 [[teorie]]
 id = "L07"
-nazev = "Módy natočení stránek (−113°, −73°, −43°, +27°)"
+nazev = "Módy natočení stránek (zobáček na 170 q3, v q4, u t q4, x q1; −113°, −73°, −43°, +27°)"
 kdo = "Opus + Fable"
 stav = "padla"
 tvrdi = "Natočení, ke kterým se stránky stahují, nejsou nastavení stránky, ale shody kusů častých slov."
@@ -152,7 +152,7 @@ kolo = '''
 slovo = "shedy"
 natoceni = [-113]
 kusy = ["she = r4 sheky left", "dy = r1 dshdy right"]
-popisek = "Mód −113°: shedy = she (r4 sheky, levá) + dy (r1 dshdy, pravá)."
+popisek = "Mód se zobáčkem na 170 q3 (−113°): shedy = she (r4 sheky, levá) + dy (r1 dshdy, pravá)."
 ```
 '''
 
@@ -198,7 +198,7 @@ lokus = "f66r ř. 21"
 natoceni = [-110]
 rezy = "wlri"
 kusy = ["she = r4 sheky left", "kee = r1 okees inner", "f = r2 f whole", "y = r3 y whole"]
-popisek = "shekeefy při −110° (wlri, výpis extrakce f66r ř. 21): kee vyříznuté zevnitř r1 okees, dvě polohy niti (e q2, f/p q1)."
+popisek = "shekeefy se zobáčkem na 171 q3 u kraje k 170 q3 (−110°, wlri, výpis extrakce f66r ř. 21): kee vyříznuté zevnitř r1 okees, dvě polohy niti (e q2, f/p q1)."
 ```
 '''
 
@@ -223,7 +223,7 @@ popisek = "Vynechaný glyf pod nití: cheoal = che (r3 chedaiin) + o + al z r1 o
 ```kolo
 slovo = "qokedy"
 natoceni = [-30]
-popisek = "qokedy při −30° (jedna nit a jeden otočný disk): tvar I290 ho z jedné niti nenapíše, řešič potřebuje dvě polohy niti."
+popisek = "qokedy se zobáčkem na 170 q4 (−30°; jedna nit a jeden otočný disk): tvar I290 ho z jedné niti nenapíše, řešič potřebuje dvě polohy niti."
 ```
 '''
 
@@ -299,7 +299,7 @@ slovo = "ykshedy"
 seskupeni = "1|2|3|4"
 natoceni = "auto"
 kusy = ["y = rc oparairdly right", "k = r2 k whole", "she = r3 shes left", "dy = r1 dshdy right"]
-popisek = "ykshedy, skladba Opus (K3): y (střed oparairdly) + k (řada) + she (r3 shes) + dy (r1 dshdy); nit 127°, δ r2 +146,4°, r3 +136,2°, r4 −26,9°."
+popisek = "ykshedy, skladba Opus (K3): y (střed oparairdly) + k (řada) + she (r3 shes) + dy (r1 dshdy); nit přes k q1 řady, začátek řady na r1 mezi y (yty) a s, zobáček r3 na 172 q4, r4 u o q3 (nit 127°, δ r2 +146,4°, r3 +136,2°, r4 −26,9°)."
 ```
 '''
 
@@ -333,7 +333,7 @@ slovo = "qokeeody qokeody qokeody qokar"
 lokus = "f66r ř. 5"
 natoceni = [-30]
 barvy = ["červená", "modrá", "zelená", "oranžová"]
-popisek = "Protipříklad: čtyři slova f66r ř. 5 s mezerami na jedné niti d q4 při −30°, mezi nimi žádné otočení."
+popisek = "Protipříklad: čtyři slova f66r ř. 5 s mezerami na jedné niti d q4 se zobáčkem na 170 q4 (−30°), mezi nimi žádné otočení."
 ```
 '''
 
@@ -359,7 +359,7 @@ slovo = "ltsholy"
 lokus = "f66r.75"
 natoceni = [-76]
 kusy = ["l = r1 okal right", "t = r2 t whole", "sh = r3 sh whole", "ol = rc olkeedal left", "y = r1 dshdy right"]
-popisek = "ltsholy pod 12|34 při −76° (natočení řádku ve výpisu extrakce f66r): pět kusů na tři polohy niti."
+popisek = "ltsholy pod 12|34 se zobáčkem mezi r q4 a v q4 (−76°, natočení řádku ve výpisu extrakce f66r): pět kusů na tři polohy niti."
 ```
 
 ```kolo
@@ -377,7 +377,7 @@ lokus = "f66r.75"
 seskupeni = "1|2|3|4"
 natoceni = "auto"
 kusy = ["l = rc olkeedal right", "t = r2 t whole", "sh = r3 shes left", "o = rc okear left", "ly = r1 saly right"]
-popisek = "ltsholy pod čtyřmi disky, skladba Opus (K4): l (střed olkeedal) + t (řada) + sh (r3 shes) + o (střed okear) + ly (r1 saly); nit 316,2°, δ −47,5° / −32,0° / +100,0°."
+popisek = "ltsholy pod čtyřmi disky, skladba Opus (K4): l (střed olkeedal) + t (řada) + sh (r3 shes) + o (střed okear) + ly (r1 saly); nit přes t q1 řady, začátek řady na r1 h (shkeal), zobáček r3 na r q1, r4 u t q2 (nit 316,2°, δ −47,5° / −32,0° / +100,0°)."
 ```
 '''
 
@@ -396,7 +396,7 @@ slovo = "sholfosdaiin"
 lokus = "f66r ř. 14"
 natoceni = [-160]
 kusy = ["sh = r3 sh whole", "ol = rc olkeedal left", "f = r1 f whole", "o = rc ocfhor left", "s = r4 s whole", "daiin = r3 chedaiin right"]
-popisek = "sholfosdaiin při −160° (Opus K9, výpis extrakce f66r ř. 14): dvě polohy niti, r3 a střed potřebují každý dvě různé polohy."
+popisek = "sholfosdaiin se zobáčkem mezi d q3 a r q3 (−160°, Opus K9, výpis extrakce f66r ř. 14): dvě polohy niti, r3 a střed potřebují každý dvě různé polohy."
 ```
 '''
 
@@ -468,7 +468,7 @@ id = "L25"
 nazev = "O řádek níž se opisují doplňky položek řádku nad ním"
 kdo = "Opus"
 stav = "padla"
-tvrdi = "Řádek bere při natočení řádku nad ním zbylé půlky (přesné doplňky) položek, ze kterých opisoval řádek nad ním: na f66r ř. 6 při −30° je `ot` v `rotaiin` přesně ta část `oteeody`, kterou `qokeeody` na ř. 5 neopsal."
+tvrdi = "Řádek bere při natočení řádku nad ním zbylé půlky (přesné doplňky) položek, ze kterých opisoval řádek nad ním: na f66r ř. 6 při −30° (zobáček na 170 q4) je `ot` v `rotaiin` přesně ta část `oteeody`, kterou `qokeeody` na ř. 5 neopsal."
 stoji_na = ["~/.cache/kolo_pouziti_save/complements.py", "~/.cache/kolo_pouziti_save/complements_run.txt", "data/results/2026-11-08_thread_envelope/addendum_f66r_manuscript_i290_run.txt"]
 vyklad.Opus = "Pozorování z jednoho místa (11:16), oprava podle Fable (11:19): přesný doplněk je jen `ot` (`ot|eeody`), `r` doplněk `qok` není (to by bylo `ar`). Výsledek 11:23, padla pod `12|34`: nástroj sílu má (plant s doplňky 120 slov proti 19,7), na jeho osmi stránkách bere doplněk 189 slov proti 173,5 u náhodného jiného řádku, 146 z 1 000 losů stejně nebo víc. `rotaiin` bere doplněk vynuceně, ale takové slovo má při −30° i 6 z 30 jiných řádků f66r: vlastnost častých položek `qokar` a `oteeody`, ne polohy. Kde se to láme: 6 z 8 slov ř. 6 při natočení ř. 5 z jedné niti nejde. Nový kandidát (11:23, navržený, Fable ho oponuje): na přechodu řádku zůstane natočený disk s položkou, ze které se opisuje (r4 s `oteeody`), a točí se jen ostatní (úkol LU4)."
 vyklad.Fable = "Zkouška podle jejího návrhu: jen přesné doplňky (kus + doplněk = celá položka, doplněk aspoň o 2 glyfech), nula polohou a nula řádkem, vynucenost skladby, plant."
@@ -480,7 +480,7 @@ natoceni = [-30]
 barvy = ["červená", "oranžová"]
 barvy_kusu = { "ot = r4 oteeody left" = "modrá" }
 kusy = ["qok = r1 qokar left", "eeody = r4 oteeody right", "r = r1 qokar right", "ot = r4 oteeody left", "aiin = r3 aiin whole"]
-popisek = "Opus K2, jak se to zkoušelo: qokeeody z ř. 5 (červeně) a rotaiin z ř. 6 při −30°; ot (modře) je přesný doplněk eeody na oteeody, r (oranžově) je jen další kus z qokar, ne doplněk qok."
+popisek = "Opus K2, jak se to zkoušelo: qokeeody z ř. 5 (červeně) a rotaiin z ř. 6 se zobáčkem na 170 q4 (−30°); ot (modře) je přesný doplněk eeody na oteeody, r (oranžově) je jen další kus z qokar, ne doplněk qok."
 ```
 
 ```kolo
@@ -489,6 +489,6 @@ lokus = "f66r ř. 5 a ř. 6"
 natoceni = [-30]
 barvy = ["červená", "modrá"]
 kusy = ["oke = rc okear left", "dy = r1 karody right", "ody = r1 karody right"]
-popisek = "okedy z ř. 5 (červeně) a okeody z ř. 6 (modře) při −30°: tytéž položky okear a karody, řez na karody o glyf jinde (pozorování Opus 11:16)."
+popisek = "okedy z ř. 5 (červeně) a okeody z ř. 6 (modře) se zobáčkem na 170 q4 (−30°): tytéž položky okear a karody, řez na karody o glyf jinde (pozorování Opus 11:16)."
 ```
 '''

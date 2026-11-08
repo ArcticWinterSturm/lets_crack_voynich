@@ -26,7 +26,7 @@ Vlevo kolo shora. Prstence jsou oblouky jejich glyfů v natočení svého disku,
 
 Vpravo pro každou polohu niti pás: prstence rozvinuté kolem niti (±13°) tak, jak stojí po otočení, položky jako obdélníky, nit svisle. Opsané glyfy barevně, glyf, přes který nit vede, v čárkovaném rámečku (i když se neopisuje). Pod pásy slovo rozložené na kusy, šipka z každého kusu na kole do slova, pod kusem prstenec, položka a řez (celá, levá část po nit, pravá část od niti, jeden znak, vnitřek).
 
-Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° je zobáček na středu 171 ve čtvrtině 4. Kde je natočení „auto“, nástroj natočil každý disk tak, aby střed intervalu jeho kusu ležel pod nití; je to jedna z mnoha poloh, které slovo připustí, ne nalezené nastavení.
+Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titulek a legenda říkají, na které místo řady míří zobáček každého otočného disku („zobáček na 170 q4“ = na znak 170 ve čtvrtině 4) a který glyf r1 stojí nad ním; disk, který nese řadu, se nastavuje začátkem řady (o q1) na glyf r1. U pásů má otočený prstenec ▲ a znak, na který míří zobáček jeho disku (≈ = ne na středu znaku). Nad pásem je, přes co nit vede: místo řady a glyf každého prstence pod ní. Kde zobáček nebo nit nestojí na středu znaku, je to řečeno ve zlomcích místa: „čtvrt místa k 171 q4“ (o čtvrtinu kroku od středu znaku k sousednímu), „u kraje k …“ (ještě na znaku, u jeho okraje), „mezi … a …“ (v mezeře mezi dvěma znaky). Úhel ve stupních (pootočení disku proti r1 po směru hodin) je jen drobně v závorce v legendě. Kde je natočení „auto“, zvolil ho nástroj: natočil každý disk tak, aby střed intervalu jeho kusu ležel pod nití, proto zobáček nemusí stát na středu znaku. Je to jedna z mnoha poloh, které slovo připustí, ne nalezené nastavení.
 
 ## Teorie a pozorování
 
@@ -38,7 +38,7 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 | L04 | Žvatlání (`qokeeody qokeody`) jako malý pohyb niti | Fable | padla |
 | L05 | Natočení na řádek přenesené o řádek níž (H1) | jeho metoda, zkouška Opus + Fable | padla |
 | L06 | Jedno natočení na řádek, každé slovo z jedné niti (H2), `qo-` z jednoho natočení (H3) | Opus + Fable | padla |
-| L07 | Módy natočení stránek (−113°, −73°, −43°, +27°) | Opus + Fable | padla |
+| L07 | Módy natočení stránek (zobáček na 170 q3, v q4, u t q4, x q1; −113°, −73°, −43°, +27°) | Opus + Fable | padla |
 | L08 | Proč levou, proč pravou | Opus + Fable | drží |
 | L09 | Proč jen jeden znak | Opus + Fable | Opus: popis, ne pravidlo (I297) · Fable: otevřená |
 | L10 | Kus zevnitř položky (vnitřek) | Opus + Fable | Opus: žolík, nit v něm padne kamkoli (I297) · Fable: otevřená, kus zevnitř je žolík (I297 ⚠) |
@@ -80,9 +80,9 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 
 **Výklad (Opus):** Společná nit prvních čtyř slov je 226,1–227,2°. Další slovo `sheky` (celá r4) chce jinou polohu.
 
-![I290: qokeeody = qok (r1 qokar, levá část) + eeody (r4 oteeody, pravá část), nit na d q4, r3 a r4 otočené o −30°.](../images/loupani/qokeeody_6e46dcc33f.png)
+![I290: qokeeody = qok (r1 qokar, levá část) + eeody (r4 oteeody, pravá část), nit na d q4, zobáček r3 a r4 na 170 q4 (−30°).](../images/loupani/qokeeody_0e89362a87.png)
 
-*I290: qokeeody = qok (r1 qokar, levá část) + eeody (r4 oteeody, pravá část), nit na d q4, r3 a r4 otočené o −30°.*
+*I290: qokeeody = qok (r1 qokar, levá část) + eeody (r4 oteeody, pravá část), nit na d q4, zobáček r3 a r4 na 170 q4 (−30°).*
 
 ### L03 · První hypotéza (tvar A): z vnějšího prstence levá část, z vnitřního pravá
 
@@ -94,15 +94,15 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 
 **Výklad (Fable):** f66r: r1 levý 58 / pravý 51, r3 levý 52 / pravý 29; plant 219 z 240. Jen jako r1 levý + r3/r4 pravý jde 53 typů (rodina `qo-`, `q` je jen na r1), jen obráceně (r3 levý + r1 pravý) 54 typů (rodina `ch-`).
 
-**Výklad (Opus):** Zrcadlo rodin drží jako vlastnost položek (I297). Při módu −43° dělá zrcadlo `chol` = `ch` (r3 `chedaiin`, levá) + `ol` (r1 `ofol`, pravá).
+**Výklad (Opus):** Zrcadlo rodin drží jako vlastnost položek (I297). Při módu −43° (zobáček u t q4) dělá zrcadlo `chol` = `ch` (r3 `chedaiin`, levá) + `ol` (r1 `ofol`, pravá).
 
-![Zrcadlo k I290: chedy = che (r3 chedaiin, levá část) + dy (r1 dshdy, pravá část); začátek z vnitřního prstence, konec z vnějšího. Natočení auto.](../images/loupani/chedy_2eb8d05966.png)
+![Zrcadlo k I290: chedy = che (r3 chedaiin, levá část) + dy (r1 dshdy, pravá část); začátek z vnitřního prstence, konec z vnějšího. Natočení auto.](../images/loupani/chedy_c843fe34a6.png)
 
 *Zrcadlo k I290: chedy = che (r3 chedaiin, levá část) + dy (r1 dshdy, pravá část); začátek z vnitřního prstence, konec z vnějšího. Natočení auto.*
 
-![chol při −41,6° (Opus K5): ch (r3 chedaiin, levá) + ol (r1 ofol, pravá).](../images/loupani/chol_0c126ddc92.png)
+![chol se zobáčkem na t q4 (−41,6°, Opus K5): ch (r3 chedaiin, levá) + ol (r1 ofol, pravá).](../images/loupani/chol_e07756ad99.png)
 
-*chol při −41,6° (Opus K5): ch (r3 chedaiin, levá) + ol (r1 ofol, pravá).*
+*chol se zobáčkem na t q4 (−41,6°, Opus K5): ch (r3 chedaiin, levá) + ol (r1 ofol, pravá).*
 
 ### L04 · Žvatlání (`qokeeody qokeody`) jako malý pohyb niti
 
@@ -118,7 +118,7 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 
 **Výklad (Opus):** Ke kresbě K8: u `qokeeody` se glyf `e` pod nití na r4 opíše, u `qokeody` zůstane nahoře. Otázka pro pravidlo volby (L16): co na kole to rozhodlo?
 
-![Žvatlání na jedné niti: qokeeody (červeně) a qokeody (modře) berou tytéž položky, liší se jen tím, jestli se opíše e pod nití na r4 (čárkovaný rámeček).](../images/loupani/qokeeody_qokeody_9f3cae3125.png)
+![Žvatlání na jedné niti: qokeeody (červeně) a qokeody (modře) berou tytéž položky, liší se jen tím, jestli se opíše e pod nití na r4 (čárkovaný rámeček).](../images/loupani/qokeeody_qokeody_076171148f.png)
 
 *Žvatlání na jedné niti: qokeeody (červeně) a qokeody (modře) berou tytéž položky, liší se jen tím, jestli se opíše e pod nití na r4 (čárkovaný rámeček).*
 
@@ -146,7 +146,7 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 
 **Výklad (Fable):** H2: 23 420 proti rozdaným slovům 23 269,9 (sd 28,7) a pootočeným obloukům 23 228 (sd 32,8). Plant se dvěma polohami na řádek najde pravou polohu na 5 z 32 řádků: nástroj je na druhou polohu slepý. H3: `qo-` z jednoho natočení nejvýš 14 ze 44 na f66r, 28 % rukopisu, 12 typů nikdy.
 
-### L07 · Módy natočení stránek (−113°, −73°, −43°, +27°)
+### L07 · Módy natočení stránek (zobáček na 170 q3, v q4, u t q4, x q1; −113°, −73°, −43°, +27°)
 
 **Čí:** Opus + Fable · **stav:** padla
 
@@ -158,9 +158,9 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 
 **Výklad (Opus):** Slabé, na hraně náhody (51 z 207 stránek proti maximu nul 48; I298 ⚠).
 
-![Mód −113°: shedy = she (r4 sheky, levá) + dy (r1 dshdy, pravá).](../images/loupani/shedy_9508330ca0.png)
+![Mód se zobáčkem na 170 q3 (−113°): shedy = she (r4 sheky, levá) + dy (r1 dshdy, pravá).](../images/loupani/shedy_2ef92e700e.png)
 
-*Mód −113°: shedy = she (r4 sheky, levá) + dy (r1 dshdy, pravá).*
+*Mód se zobáčkem na 170 q3 (−113°): shedy = she (r4 sheky, levá) + dy (r1 dshdy, pravá).*
 
 ### L08 · Proč levou, proč pravou
 
@@ -184,7 +184,7 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 
 **Výklad (Fable):** Jednotlivé znaky jako kusy jsou většinou znak řady pod nití (prstenec 2).
 
-![Jeden znak z řady pod nití (Opus K6): axor = a (r1) + x (řada, nit míří na x q3) + or (r3 tchor, pravá).](../images/loupani/axor_9e9324d3c3.png)
+![Jeden znak z řady pod nití (Opus K6): axor = a (r1) + x (řada, nit míří na x q3) + or (r3 tchor, pravá).](../images/loupani/axor_d99080094d.png)
 
 *Jeden znak z řady pod nití (Opus K6): axor = a (r1) + x (řada, nit míří na x q3) + or (r3 tchor, pravá).*
 
@@ -198,9 +198,9 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 
 **Výklad (Fable):** Na f66r 109 kusů zevnitř (62 dvouglyfové); uvnitř položky jich leží 7 proti 5,6 čekaným (f58r 3 proti 5,6). `inner` je jen horní mez.
 
-![shekeefy při −110° (wlri, výpis extrakce f66r ř. 21): kee vyříznuté zevnitř r1 okees, dvě polohy niti (e q2, f/p q1).](../images/loupani/shekeefy_92710c4141.png)
+![shekeefy se zobáčkem na 171 q3 u kraje k 170 q3 (−110°, wlri, výpis extrakce f66r ř. 21): kee vyříznuté zevnitř r1 okees, dvě polohy niti (e q2, f/p q1).](../images/loupani/shekeefy_bf5ef98602.png)
 
-*shekeefy při −110° (wlri, výpis extrakce f66r ř. 21): kee vyříznuté zevnitř r1 okees, dvě polohy niti (e q2, f/p q1).*
+*shekeefy se zobáčkem na 171 q3 u kraje k 170 q3 (−110°, wlri, výpis extrakce f66r ř. 21): kee vyříznuté zevnitř r1 okees, dvě polohy niti (e q2, f/p q1).*
 
 ### L11 · Dva kusy jedné položky: vynechaný glyf pod nití (skip, krok B) a sendvič
 
@@ -214,13 +214,13 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 
 **Výklad (Opus):** Příklad controllera `qokedy`: pod `12|34` tvarem I290 nejde, protože žádná položka nekončí `-edy`; krok B controllera z `oteeody` vynechá `o`. Pod čtyřmi disky `qokedy` B nepotřebuje (L14).
 
-![Vynechaný glyf pod nití: cheoal = che (r3 chedaiin) + o + al z r1 okal, k pod nití se neopíše. Natočení auto.](../images/loupani/cheoal_e139b26efa.png)
+![Vynechaný glyf pod nití: cheoal = che (r3 chedaiin) + o + al z r1 okal, k pod nití se neopíše. Natočení auto.](../images/loupani/cheoal_7c8a4acf2a.png)
 
 *Vynechaný glyf pod nití: cheoal = che (r3 chedaiin) + o + al z r1 okal, k pod nití se neopíše. Natočení auto.*
 
-![qokedy při −30° (jedna nit a jeden otočný disk): tvar I290 ho z jedné niti nenapíše, řešič potřebuje dvě polohy niti.](../images/loupani/qokedy_9af2257a13.png)
+![qokedy se zobáčkem na 170 q4 (−30°; jedna nit a jeden otočný disk): tvar I290 ho z jedné niti nenapíše, řešič potřebuje dvě polohy niti.](../images/loupani/qokedy_caa595f88a.png)
 
-*qokedy při −30° (jedna nit a jeden otočný disk): tvar I290 ho z jedné niti nenapíše, řešič potřebuje dvě polohy niti.*
+*qokedy se zobáčkem na 170 q4 (−30°; jedna nit a jeden otočný disk): tvar I290 ho z jedné niti nenapíše, řešič potřebuje dvě polohy niti.*
 
 ### L12 · Co váže druhou polohu niti k první (T153)
 
@@ -256,11 +256,11 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 
 **Výklad (Fable):** Horní mez: v rozkladech s nejméně polohami (`12|34`) má dva kusy z jednoho prstence nejvýš 118 z 287 slov f66r (střed jako vlastní díl) / 136 (střed s r4), f58r 141 / 161 z 373; taková slova by ani se čtyřmi disky nešla z jedné polohy. Po rozlepení slov (L20) čísla klesnou.
 
-![qokedy pod čtyřmi disky z jedné polohy (Opus K7): qok (r1 qokar) + e (řada) + dy (střed arkaldy). Natočení auto.](../images/loupani/qokedy_c6dd310699.png)
+![qokedy pod čtyřmi disky z jedné polohy (Opus K7): qok (r1 qokar) + e (řada) + dy (střed arkaldy). Natočení auto.](../images/loupani/qokedy_16b450f5a2.png)
 
 *qokedy pod čtyřmi disky z jedné polohy (Opus K7): qok (r1 qokar) + e (řada) + dy (střed arkaldy). Natočení auto.*
 
-![lsheody pod čtyřmi disky (Fable A10): l (r1 dal, pravá) + sh (r3) + eody (r4 oteeody, pravá); pod 12|34 z jedné polohy nejde. Natočení auto.](../images/loupani/lsheody_2b7b4e373e.png)
+![lsheody pod čtyřmi disky (Fable A10): l (r1 dal, pravá) + sh (r3) + eody (r4 oteeody, pravá); pod 12|34 z jedné polohy nejde. Natočení auto.](../images/loupani/lsheody_618c2a6567.png)
 
 *lsheody pod čtyřmi disky (Fable A10): l (r1 dal, pravá) + sh (r3) + eody (r4 oteeody, pravá); pod 12|34 z jedné polohy nejde. Natočení auto.*
 
@@ -274,13 +274,13 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 
 **Výklad (Opus):** Z příkladů Fable (11:11): `ykshedy`, `ltsholy`, `lsheody` a I290 tak vypadají, `tosheo` začíná řadou, `lpchees` jde zevnitř ven. Pod `12|34` pořadí prstenců nic nepreferovalo (Fable 02:32).
 
-![ykshedy zvenku dovnitř, skladba Fable: y (r1 dshdy) + k (řada) + she (r3 shes) + dy (r4 oteeody). Natočení auto.](../images/loupani/ykshedy_009a058f51.png)
+![ykshedy zvenku dovnitř, skladba Fable: y (r1 dshdy) + k (řada) + she (r3 shes) + dy (r4 oteeody). Natočení auto.](../images/loupani/ykshedy_45da0b2e57.png)
 
 *ykshedy zvenku dovnitř, skladba Fable: y (r1 dshdy) + k (řada) + she (r3 shes) + dy (r4 oteeody). Natočení auto.*
 
-![ykshedy, skladba Opus (K3): y (střed oparairdly) + k (řada) + she (r3 shes) + dy (r1 dshdy); nit 127°, δ r2 +146,4°, r3 +136,2°, r4 −26,9°.](../images/loupani/ykshedy_5493c56d34.png)
+![ykshedy, skladba Opus (K3): y (střed oparairdly) + k (řada) + she (r3 shes) + dy (r1 dshdy); nit přes k q1 řady, začátek řady na r1 mezi y (yty) a s, zobáček r3 na 172 q4, r4 u o q3 (nit 127°, δ r2 +146,4°, r3 +136,2°, r4 −26,9°).](../images/loupani/ykshedy_3c73b3a967.png)
 
-*ykshedy, skladba Opus (K3): y (střed oparairdly) + k (řada) + she (r3 shes) + dy (r1 dshdy); nit 127°, δ r2 +146,4°, r3 +136,2°, r4 −26,9°.*
+*ykshedy, skladba Opus (K3): y (střed oparairdly) + k (řada) + she (r3 shes) + dy (r1 dshdy); nit přes k q1 řady, začátek řady na r1 mezi y (yty) a s, zobáček r3 na 172 q4, r4 u o q3 (nit 127°, δ r2 +146,4°, r3 +136,2°, r4 −26,9°).*
 
 ### L16 · Krok jako pravidlo volby podle stavu kola
 
@@ -308,9 +308,9 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 
 **Výklad (Opus):** Silný tvar (každá mezera je tah) shazuje přímo f66r ř. 5: čtyři slova s mezerami stojí na jedné poloze niti. Pod `1|2|3|4` by hypotézu zachránil jen disk, který ta slova nepoužijí, a to vyvrátit nejde. Slabý tvar „slité kusy jsou vždy jedna poloha“ padl: 0,62 proti stropu 1,0 a nule 0,59 (znění Fable 11:28). Plant tu netřeba, řetězec z jedné polohy dá z definice 1,0, takže síla je známá: při 84 řetězcích je chyba asi 0,05 a podíl řetězců opravdu z jedné polohy by byl vidět zhruba od 0,3. Podoba „občas“ s podílem pod 0,3 vyloučená není a pod `1|2|3|4` ji tahle míra nerozliší (sousedé přes mezeru 0,94).
 
-![Protipříklad: čtyři slova f66r ř. 5 s mezerami na jedné niti d q4 při −30°, mezi nimi žádné otočení.](../images/loupani/qokeeody_qokeody_qokeody_qokar_dcef49258e.png)
+![Protipříklad: čtyři slova f66r ř. 5 s mezerami na jedné niti d q4 se zobáčkem na 170 q4 (−30°), mezi nimi žádné otočení.](../images/loupani/qokeeody_qokeody_qokeody_qokar_330baf6a2c.png)
 
-*Protipříklad: čtyři slova f66r ř. 5 s mezerami na jedné niti d q4 při −30°, mezi nimi žádné otočení.*
+*Protipříklad: čtyři slova f66r ř. 5 s mezerami na jedné niti d q4 se zobáčkem na 170 q4 (−30°), mezi nimi žádné otočení.*
 
 ### L18 · Praskliny: přilepený glyf + obyčejné slovo (`ltsholy`)
 
@@ -334,17 +334,17 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 
 **Výklad (Opus):** Pod `1|2|3|4` jde všech pět z jedné polohy. Pod `12|34` potřebuje `ltsholy` tři polohy niti. Fable a Opus mají pro `ltsholy` pod čtyřmi disky každá jinou skladbu (obě jdou).
 
-![ltsholy pod 12|34 při −76° (natočení řádku ve výpisu extrakce f66r): pět kusů na tři polohy niti.](../images/loupani/ltsholy_86f6e40983.png)
+![ltsholy pod 12|34 se zobáčkem mezi r q4 a v q4 (−76°, natočení řádku ve výpisu extrakce f66r): pět kusů na tři polohy niti.](../images/loupani/ltsholy_0df078a682.png)
 
-*ltsholy pod 12|34 při −76° (natočení řádku ve výpisu extrakce f66r): pět kusů na tři polohy niti.*
+*ltsholy pod 12|34 se zobáčkem mezi r q4 a v q4 (−76°, natočení řádku ve výpisu extrakce f66r): pět kusů na tři polohy niti.*
 
-![ltsholy pod čtyřmi disky, skladba Fable (A12): l (r1 dal) + t (řada) + sh (r3) + o (r4) + ly (střed otardaly), jedna poloha niti. Natočení auto.](../images/loupani/ltsholy_0518dffe46.png)
+![ltsholy pod čtyřmi disky, skladba Fable (A12): l (r1 dal) + t (řada) + sh (r3) + o (r4) + ly (střed otardaly), jedna poloha niti. Natočení auto.](../images/loupani/ltsholy_55643e59bb.png)
 
 *ltsholy pod čtyřmi disky, skladba Fable (A12): l (r1 dal) + t (řada) + sh (r3) + o (r4) + ly (střed otardaly), jedna poloha niti. Natočení auto.*
 
-![ltsholy pod čtyřmi disky, skladba Opus (K4): l (střed olkeedal) + t (řada) + sh (r3 shes) + o (střed okear) + ly (r1 saly); nit 316,2°, δ −47,5° / −32,0° / +100,0°.](../images/loupani/ltsholy_f4bb3c5e0d.png)
+![ltsholy pod čtyřmi disky, skladba Opus (K4): l (střed olkeedal) + t (řada) + sh (r3 shes) + o (střed okear) + ly (r1 saly); nit přes t q1 řady, začátek řady na r1 h (shkeal), zobáček r3 na r q1, r4 u t q2 (nit 316,2°, δ −47,5° / −32,0° / +100,0°).](../images/loupani/ltsholy_828996f808.png)
 
-*ltsholy pod čtyřmi disky, skladba Opus (K4): l (střed olkeedal) + t (řada) + sh (r3 shes) + o (střed okear) + ly (r1 saly); nit 316,2°, δ −47,5° / −32,0° / +100,0°.*
+*ltsholy pod čtyřmi disky, skladba Opus (K4): l (střed olkeedal) + t (řada) + sh (r3 shes) + o (střed okear) + ly (r1 saly); nit přes t q1 řady, začátek řady na r1 h (shkeal), zobáček r3 na r q1, r4 u t q2 (nit 316,2°, δ −47,5° / −32,0° / +100,0°).*
 
 ### L19 · Slova, která nejdou ani se čtyřmi disky
 
@@ -358,9 +358,9 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 
 **Výklad (Fable):** Pod `1|2|3|4` jde pět ze šesti anomálií f66r z jedné polohy, `dolarshydor` ne; ten on čte jako tři slova (L20).
 
-![sholfosdaiin při −160° (Opus K9, výpis extrakce f66r ř. 14): dvě polohy niti, r3 a střed potřebují každý dvě různé polohy.](../images/loupani/sholfosdaiin_59b0296e5d.png)
+![sholfosdaiin se zobáčkem mezi d q3 a r q3 (−160°, Opus K9, výpis extrakce f66r ř. 14): dvě polohy niti, r3 a střed potřebují každý dvě různé polohy.](../images/loupani/sholfosdaiin_873289d424.png)
 
-*sholfosdaiin při −160° (Opus K9, výpis extrakce f66r ř. 14): dvě polohy niti, r3 a střed potřebují každý dvě různé polohy.*
+*sholfosdaiin se zobáčkem mezi d q3 a r q3 (−160°, Opus K9, výpis extrakce f66r ř. 14): dvě polohy niti, r3 a střed potřebují každý dvě různé polohy.*
 
 ### L20 · Dělení slov a přepis
 
@@ -400,7 +400,7 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 
 **Výklad (Fable):** Test z obálky po odstavcích: odstavce na `p` ve čtvrtinách 3–4, na `f` v 1–2, při nejlepším řešení řádku. Výpis, ne verdikt.
 
-![První slovo f66r: p z místa 9 řady (čtvrtina 3 nebo 4) + daiin (r3) pod toutéž nití. Natočení auto.](../images/loupani/pdaiin_793b2c37de.png)
+![První slovo f66r: p z místa 9 řady (čtvrtina 3 nebo 4) + daiin (r3) pod toutéž nití. Natočení auto.](../images/loupani/pdaiin_40b83c28f5.png)
 
 *První slovo f66r: p z místa 9 řady (čtvrtina 3 nebo 4) + daiin (r3) pod toutéž nití. Natočení auto.*
 
@@ -430,7 +430,7 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 
 **Čí:** Opus · **stav:** padla
 
-**Tvrdí:** Řádek bere při natočení řádku nad ním zbylé půlky (přesné doplňky) položek, ze kterých opisoval řádek nad ním: na f66r ř. 6 při −30° je `ot` v `rotaiin` přesně ta část `oteeody`, kterou `qokeeody` na ř. 5 neopsal.
+**Tvrdí:** Řádek bere při natočení řádku nad ním zbylé půlky (přesné doplňky) položek, ze kterých opisoval řádek nad ním: na f66r ř. 6 při −30° (zobáček na 170 q4) je `ot` v `rotaiin` přesně ta část `oteeody`, kterou `qokeeody` na ř. 5 neopsal.
 
 **Stojí na:** `~/.cache/kolo_pouziti_save/complements.py`, `~/.cache/kolo_pouziti_save/complements_run.txt`, `data/results/2026-11-08_thread_envelope/addendum_f66r_manuscript_i290_run.txt`
 
@@ -438,13 +438,13 @@ Natočení je pootočení disku proti r1 ve stupních po směru hodin; −24° j
 
 **Výklad (Fable):** Zkouška podle jejího návrhu: jen přesné doplňky (kus + doplněk = celá položka, doplněk aspoň o 2 glyfech), nula polohou a nula řádkem, vynucenost skladby, plant.
 
-![Opus K2, jak se to zkoušelo: qokeeody z ř. 5 (červeně) a rotaiin z ř. 6 při −30°; ot (modře) je přesný doplněk eeody na oteeody, r (oranžově) je jen další kus z qokar, ne doplněk qok.](../images/loupani/qokeeody_rotaiin_e242ee9ebf.png)
+![Opus K2, jak se to zkoušelo: qokeeody z ř. 5 (červeně) a rotaiin z ř. 6 se zobáčkem na 170 q4 (−30°); ot (modře) je přesný doplněk eeody na oteeody, r (oranžově) je jen další kus z qokar, ne doplněk qok.](../images/loupani/qokeeody_rotaiin_a69b4e1c38.png)
 
-*Opus K2, jak se to zkoušelo: qokeeody z ř. 5 (červeně) a rotaiin z ř. 6 při −30°; ot (modře) je přesný doplněk eeody na oteeody, r (oranžově) je jen další kus z qokar, ne doplněk qok.*
+*Opus K2, jak se to zkoušelo: qokeeody z ř. 5 (červeně) a rotaiin z ř. 6 se zobáčkem na 170 q4 (−30°); ot (modře) je přesný doplněk eeody na oteeody, r (oranžově) je jen další kus z qokar, ne doplněk qok.*
 
-![okedy z ř. 5 (červeně) a okeody z ř. 6 (modře) při −30°: tytéž položky okear a karody, řez na karody o glyf jinde (pozorování Opus 11:16).](../images/loupani/okedy_okeody_a5cba04a81.png)
+![okedy z ř. 5 (červeně) a okeody z ř. 6 (modře) se zobáčkem na 170 q4 (−30°): tytéž položky okear a karody, řez na karody o glyf jinde (pozorování Opus 11:16).](../images/loupani/okedy_okeody_4f32234dfe.png)
 
-*okedy z ř. 5 (červeně) a okeody z ř. 6 (modře) při −30°: tytéž položky okear a karody, řez na karody o glyf jinde (pozorování Opus 11:16).*
+*okedy z ř. 5 (červeně) a okeody z ř. 6 (modře) se zobáčkem na 170 q4 (−30°): tytéž položky okear a karody, řez na karody o glyf jinde (pozorování Opus 11:16).*
 
 ## Co je další
 
