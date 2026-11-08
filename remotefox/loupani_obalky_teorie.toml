@@ -370,7 +370,7 @@ jeho = [
   { cas = "8. 11. 10:51:11", kde = "chat Fable, přepis 55f65e9a", text = "hele, zadny zvyky nejsou. je to sifra." },
 ]
 vyklad.Fable = "Padla, nic nad nulou (11:23). Přísný běh (první kus jen krátká slova z A17, 84 slitých řetězců, 252 dvojic přes mezeru, jeho osm stránek): z jedné polohy pod `12|34` slité 0,619, přes mezeru 0,536, rozdané 0,591; sdílené natočení disku slité 0,893 proti nule 0,893; pod `1|2|3|4` je míra tupá (1,000 / 0,944 / 0,996), jak bylo předpovězeno. Plant nejel: výsledek rovný nule ho nepotřebuje."
-vyklad.Opus = "Silný tvar (každá mezera je tah) shazuje přímo f66r ř. 5: čtyři slova s mezerami stojí na jedné poloze niti. Pod `1|2|3|4` by hypotézu zachránil jen disk, který ta slova nepoužijí, a to vyvrátit nejde. Slabý tvar (slité kusy jsou jedna poloha) je na úrovni nuly; bez plantu je to podle pravidel měření slabé ne."
+vyklad.Opus = "Silný tvar (každá mezera je tah) shazuje přímo f66r ř. 5: čtyři slova s mezerami stojí na jedné poloze niti. Pod `1|2|3|4` by hypotézu zachránil jen disk, který ta slova nepoužijí, a to vyvrátit nejde. Slabý tvar „slité kusy jsou vždy jedna poloha“ padl: 0,62 proti stropu 1,0 a nule 0,59 (znění Fable 11:28). Plant tu netřeba, řetězec z jedné polohy dá z definice 1,0, takže síla je známá: při 84 řetězcích je chyba asi 0,05 a podíl řetězců opravdu z jedné polohy by byl vidět zhruba od 0,3. Podoba „občas“ s podílem pod 0,3 vyloučená není a pod `1|2|3|4` ji tahle míra nerozliší (sousedé přes mezeru 0,94)."
 kolo = '''
 ```kolo
 slovo = "qokeeody qokeody qokeody qokar"
