@@ -23,6 +23,12 @@ Placement Every word knows where it stands (30 Oct 2026, data, not a reading): p
           that locus (his first word may not begin with it). locus_type is the type of the locus in ZL (P0, Pb,
           Lz, Lf, Cc, R1 ...: the kind and the letter after it; the labels' subtypes Lz Ln figure, Lt water, Ls
           star, Lf Lp plant, Lc vessel, L0 La Lx other). A Page carries its picture ($I of the page: H, A, Z, B ...).
+Separators Every word carries the separator in front of it (8 Nov 2026, SEPARATORS): the edge of the line "|", a
+          space " ", an uncertain space "," (his , and ZL's ,), a break by a drawing "/" (his / and ZL's <->, <~>).
+          Where the source gives none it says so: "+" when a layer of corpus.py cut the word out of a written word
+          or left out or moved a word before it, "?" on a Word built without one. divisions() gives a line in
+          every division at its uncertain spaces (RemoteFox 8 Nov 2026: "ty mezery jsou ve voynichu dost ..
+          ambigious"); cutting a word where nothing is written is an analysis, not a source.
 Wraps     corpus (the table, the paragraphs, the layers), page_readings (his readings; on the pool the bundle
           scripts/page_readings.json), canon_alphabet (through box.sources.alphabet). Nothing in them changes.
 """
@@ -40,6 +46,7 @@ from q_marker import LOCUS
 from dataclasses import field
 from dataclasses import dataclass
 from collections.abc import Iterator
+from collections.abc import Sequence
 
 from box.sources import paths
 from box.sources.alphabet import CANON
@@ -53,6 +60,21 @@ Reading = Literal["remotefox", "zl"]
 READINGS = ("remotefox", "zl")
 DROPPING = frozenset({"unreadable", "noise"})
 ZL_NOTE = "built from data/ZL3b-n.txt by corpus.py"
+EDGE = "|"
+SPACE = " "
+UNSURE_SPACE = ","
+DRAWING = "/"
+BY_LAYER = "+"
+NOT_GIVEN = "?"
+SEPARATORS = {
+    EDGE: "the edge of the line",
+    SPACE: "a space",
+    UNSURE_SPACE: "an uncertain space",
+    DRAWING: "a break by a drawing",
+    BY_LAYER: "none in the source: a layer cut the word out of a written word, or left out or moved a word before it",
+    NOT_GIVEN: "not given by whoever built the Word",
+}
+ZL_SEPARATORS = {"|": EDGE, ".": SPACE, ",": UNSURE_SPACE, "/": DRAWING}
 
 
 def pages(reading: Reading = "remotefox", *, hands: str | None = None, language: str | None = None, kind: str = "P", alphabet: Alphabet = CANON, layers: tuple[str, ...] = (), only: frozenset[str] | None = None, broken: bool | None = None, pictures: str | None = None, unsure: str = "defined") -> Text:
@@ -130,6 +152,44 @@ def words(reading: Reading = "remotefox", *, page: str | None = None, hand: str 
     """The words of pages(reading, ...) in order; page and hand narrow it to one page or to hands."""
     only = frozenset({page}) if page else filters.pop("only", None)
     return pages(reading, hands=hand or filters.pop("hands", None), only=only, **filters).words()
+
+
+def divisions(line: Sequence[Word]) -> Iterator[list[Word]]:
+    """
+    Every division of a line at its uncertain spaces: each "," read as a space or as no space, the words on both
+    sides of it then one word (joined). 2**n divisions for n uncertain spaces, the written one first (every ","
+    a space), the one with every "," closed last; no other separator is ever closed.
+    """
+    places = [k for k, word in enumerate(line) if word.before == UNSURE_SPACE]
+    for closed in itertools.product((False, True), repeat=len(places)):
+        glued = {k for k, close in zip(places, closed) if close}
+        groups: list[list[Word]] = []
+        for k, word in enumerate(line):
+            if k in glued:
+                groups[-1].append(word)
+            else:
+                groups.append([word])
+        yield [joined(group) if len(group) > 1 else group[0] for group in groups]
+
+
+def joined(words: Sequence[Word]) -> Word:
+    """
+    Neighbouring words of a line split by uncertain spaces read as the one word written without them: every
+    spelling is the spellings of the words joined in turn (the main ones first), the units are the alphabet's units
+    of that EVA, as a word written so would be read. Place, separator in front, source and the marks of the line
+    are the first word's; uncertain when any word is.
+
+    Raises:
+        ValueError: When the words are not neighbours of one locus with an uncertain space between each two.
+    """
+    first = words[0]
+    for k, word in enumerate(words[1:], 1):
+        if word.locus != first.locus or word.source != first.source or word.index != first.index + k or word.before != UNSURE_SPACE:
+            raise ValueError(f"{word.written!r} ({word.locus}, {word.index}, before {word.before!r}) is not joined to {first.written!r} by an uncertain space")
+
+    variants = tuple(dict.fromkeys("".join(spelling) for spelling in itertools.product(*(word.variants for word in words))))
+    uncertain = any(word.uncertain for word in words)
+    return Word(variants[0], variants, first.page, first.locus, first.kind, first.hand, first.language, first.index, uncertain, first.source, first.alphabet, first.part, first.sign, first.sign_kind, first.locus_type, first.before)
 
 
 def locus_notes(page: str) -> dict[str, str]:
@@ -217,12 +277,16 @@ def zl_words(tokens: list[corpus.Token], source: Source, alphabet: Alphabet, lay
     out: list[Word] = []
     locus = f"{tokens[0].page}.{tokens[0].locus}"
     locus_type = locus_types().get(locus, "")
+    gave = True
     for token in tokens:
         sign, kind = line_sign(token)
-        for k, glyphs in enumerate(corpus.words_of(token, layers)):
+        pieces = corpus.words_of(token, layers)
+        for k, glyphs in enumerate(pieces):
             written = "".join(glyphs)
             marked = k == 0 and sign
-            out.append(Word(written, (written,), token.page, locus, token.kind, token.hand, token.language, len(out), False, source, alphabet, token.part, sign if marked else "", kind if marked else "", locus_type))
+            before = ZL_SEPARATORS[token.before] if k == 0 and gave else BY_LAYER
+            out.append(Word(written, (written,), token.page, locus, token.kind, token.hand, token.language, len(out), False, source, alphabet, token.part, sign if marked else "", kind if marked else "", locus_type, before))
+        gave = bool(pieces)
     return out
 
 
@@ -231,13 +295,17 @@ def his_words(line: page_readings.ReadLine, first: corpus.Token, source: Source,
     locus_type = locus_types().get(line.locus, "")
     sign, kind = line_sign(first)
     part = 1
+    gave = True
     for k, word in enumerate(line.words):
-        part += line.spaces[k] == "/"
+        part += line.spaces[k] == DRAWING
         noise = corpus.noise_of(word.eva)
         if ("noise" in layers and noise != "-") or ("unreadable" in layers and noise == "unreadable"):
+            gave = False
             continue
         marked = k == 0 and sign
-        out.append(Word(word.eva, word.variants, first.page, line.locus, line.kind, first.hand, first.language, len(out), word.uncertain, source, alphabet, part, sign if marked else "", kind if marked else "", locus_type))
+        before = line.spaces[k] if gave else BY_LAYER
+        out.append(Word(word.eva, word.variants, first.page, line.locus, line.kind, first.hand, first.language, len(out), word.uncertain, source, alphabet, part, sign if marked else "", kind if marked else "", locus_type, before))
+        gave = True
     return out
 
 
@@ -256,7 +324,8 @@ class Word:
     page_readings does it), variants every EVA spelling of it, the main first (his {a|b}; one for ZL). units are
     the units of the main spelling with all their readings (the alphabet), alternatives the units of every
     spelling. index is the place in the line from 0; uncertain is his ? after the word. part, sign, sign_kind
-    and locus_type say where it stands (the module, Placement).
+    and locus_type say where it stands (the module, Placement); before is the separator in front of it
+    (SEPARATORS; the module, Separators).
     """
 
     written: str
@@ -274,6 +343,7 @@ class Word:
     sign: str = ""
     sign_kind: str = ""
     locus_type: str = ""
+    before: str = NOT_GIVEN
     alternatives: tuple[Units, ...] = field(init=False, repr=False)
 
     def __post_init__(self) -> None:

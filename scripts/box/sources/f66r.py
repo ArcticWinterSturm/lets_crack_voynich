@@ -60,7 +60,8 @@ def lines(reading: Form = "remotefox", alphabet: Alphabet = CANON) -> list[list[
 
 def paper_lines(alphabet: Alphabet = CANON) -> list[list[Word]]:
     """
-    The lines of papir_prepis.txt as Words, paired in order with the loci of the text of paragraphs of ZL.
+    The lines of papir_prepis.txt as Words, paired in order with the loci of the text of paragraphs of ZL. The paper
+    writes a space and an uncertain space (",") but no break by a drawing: its "/" is the bar of {a/b}.
 
     Raises:
         ValueError: When the paper file has another number of lines than ZL.
@@ -75,8 +76,8 @@ def paper_lines(alphabet: Alphabet = CANON) -> list[list[Word]]:
 
     out = []
     for locus, row in zip(loci, text):
-        words, _ = page_readings.parse_line(as_cteni(row.text))
-        out.append([Word(w.eva, w.variants, PAGE, locus, "P", "", "", k, w.uncertain, source, alphabet) for k, w in enumerate(words)])
+        words, spaces = page_readings.parse_line(as_cteni(row.text))
+        out.append([Word(w.eva, w.variants, PAGE, locus, "P", "", "", k, w.uncertain, source, alphabet, before=spaces[k]) for k, w in enumerate(words)])
     return out
 
 

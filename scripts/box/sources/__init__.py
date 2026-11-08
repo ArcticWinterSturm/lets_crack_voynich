@@ -8,6 +8,8 @@ Box 1: the one door to the data (README.md beside this file: where every piece o
     sources.page("f66r", reading="zl")        # ZL only when asked for by name
     sources.wheel.rings()                     # the wheel of f57v as he reads it
     sources.f66r.blocks()                     # the leaf f66r: a word of the column with its signs and lines
+    word.before                               # the separator in front of a word: | edge, space, , uncertain, / drawing
+    sources.divisions(line)                   # a line in every division at its uncertain spaces, as written first
     sources.corpora.words("latin")            # the period corpora
 
 A facade over corpus, page_readings, canon_alphabet, f57v_reading, metrics and language_model (step 3 of the
@@ -29,10 +31,13 @@ from box.sources.manuscript import lines
 from box.sources.manuscript import pages
 from box.sources.manuscript import words
 from box.sources.alphabet import Alphabet
+from box.sources.manuscript import joined
 from box.sources.provenance import Source
 from box.sources.provenance import banner
 from box.sources.provenance import fingerprint
 from box.sources.manuscript import Reading
+from box.sources.manuscript import divisions
+from box.sources.manuscript import SEPARATORS
 from box.sources.manuscript import read_pages
 from box.sources.setting import using
 from box.sources.setting import Sources
@@ -40,4 +45,4 @@ from box.sources.setting import TRANSCRIPTIONS
 from box.sources.manuscript import locus_notes
 from box.sources.alphabet import BENCH_BEFORE_7NOV
 
-__all__ = ["BENCH_BEFORE_7NOV", "CANON", "RS_HOOK", "Alphabet", "Page", "Reading", "Source", "Sources", "TRANSCRIPTIONS", "Text", "Word", "alphabet", "banner", "corpora", "diff", "f66r", "fingerprint", "lines", "locus_notes", "page", "pages", "read_pages", "using", "wheel", "words"]
+__all__ = ["BENCH_BEFORE_7NOV", "CANON", "RS_HOOK", "SEPARATORS", "Alphabet", "Page", "Reading", "Source", "Sources", "TRANSCRIPTIONS", "Text", "Word", "alphabet", "banner", "corpora", "diff", "divisions", "f66r", "fingerprint", "joined", "lines", "locus_notes", "page", "pages", "read_pages", "using", "wheel", "words"]
