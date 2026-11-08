@@ -184,3 +184,25 @@ def test_clean_keeps_one_piece_of_an_item() -> None:
     variants = envelope.decompose_spellings(("qokar",))
     clean = [c for v in variants for c in thread.compositions(v, thread.PROTOTYPE_CUTS, groupings=("12|34",))]
     assert clean and all(len({(s.ring, s.place) for s in c.spots}) == c.size for c in clean)
+
+
+def test_a_place_of_the_row_is_found_by_its_name() -> None:
+    assert thread.row_place_named("170 q4") == 63
+    assert all(thread.row_place_named(thread.row_place(p)) == p for p in range(data.ROW_ITEMS))
+    with pytest.raises(ValueError):
+        thread.row_place_named("170 q5")
+
+
+def test_point_at_says_the_glyph_its_quarter_its_edge_or_the_gap() -> None:
+    on = thread.point_at(2, thread.ROW_ZERO - 30)
+    assert thread.row_place(on.place) == "170 q4" and on.centred and on.within == (on.place, 0)
+
+    gap = thread.point_at(2, thread.ROW_ZERO - 160)
+    assert gap.within is None and abs(gap.quarters) == 2
+
+    edge = thread.point_at(2, thread.ROW_ZERO - 110)
+    assert thread.row_place(edge.place) == "171 q3" and edge.within == (edge.place, 0) and abs(edge.quarters) == 2
+
+    item = thread.glyph_item(3, 26)
+    a = item.glyphs[0]
+    assert thread.point_at(3, (a.start + ((a.end - a.start) % 360) / 2)).centred

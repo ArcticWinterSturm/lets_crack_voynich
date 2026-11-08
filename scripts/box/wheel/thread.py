@@ -152,6 +152,72 @@ def beak(delta: float) -> str:
     return "gap"
 
 
+def row_place_named(name: str) -> int:
+    """The place of the row (0..67) a name of row_place stands for: '170 q4' -> 63."""
+    sign, _, quarter = name.strip().partition(" q")
+    if sign not in ROW_NAMES or quarter not in ("1", "2", "3", "4"):
+        raise ValueError(f"{name!r} is not a place of the row as row_place names it ('170 q4'; signs {', '.join(ROW_NAMES)})")
+    return ROW_NAMES.index(sign) + 17 * (int(quarter) - 1)
+
+
+@dataclass(frozen=True, slots=True)
+class Pointed:
+    """
+    Where an angle falls on a ring the way a person sets it, by glyphs and not by degrees: the glyph whose middle is
+    nearest (ring, place of its item, glyph of the item), its neighbour on the side of the angle (place, glyph), how
+    far towards the neighbour in quarters of the step between their two middles (0 on the glyph, 1 a quarter of the
+    way, 2 halfway; the sign is the direction, + clockwise), the degrees off the nearest middle, and which of the two
+    glyphs the angle lies within (place, glyph; None in the gap between them).
+    """
+
+    ring: int
+    place: int
+    glyph: int
+    neighbour: tuple[int, int]
+    quarters: int
+    off: float
+    within: tuple[int, int] | None
+
+    @property
+    def centred(self) -> bool:
+        return self.quarters == 0
+
+
+@functools.cache
+def glyph_middles(ring: int) -> tuple[tuple[float, int, int], ...]:
+    """The middles of every glyph of a ring in its drawn frame, clockwise from 0, as (angle, place, glyph)."""
+    found = []
+    for place, item in enumerate(glyph_items(ring)):
+        for k, g in enumerate(item.glyphs):
+            found.append(((g.start + ((g.end - g.start) % 360) / 2) % 360, place, k))
+    return tuple(sorted(found))
+
+
+def point_at(ring: int, angle: float) -> Pointed:
+    """
+    Where an angle in a ring's drawn frame falls on it (Pointed). Ring 2 gives the places of the row (one glyph
+    each). The centre is laid along rays and its inscriptions overlap in angle, so it has no order to point into.
+
+    Raises:
+        ValueError: The centre.
+    """
+    if ring == data.CENTRE_RING:
+        raise ValueError("the centre has no clockwise order of glyphs to point into")
+
+    middles = glyph_middles(ring)
+    nearest = min(range(len(middles)), key=lambda k: abs(signed(angle - middles[k][0])))
+    off = signed(angle - middles[nearest][0])
+    other = middles[(nearest + (1 if off >= 0 else -1)) % len(middles)]
+    step = abs(signed(other[0] - middles[nearest][0]))
+    _, place, glyph = middles[nearest]
+    within = next((key for key in ((place, glyph), (other[1], other[2])) if holds(glyph_item(ring, key[0]).glyphs[key[1]], angle)), None)
+    return Pointed(ring, place, glyph, (other[1], other[2]), round(4 * off / step), off, within)
+
+
+def holds(glyph: data.Glyph, angle: float) -> bool:
+    return (angle - glyph.start) % 360 < (glyph.end - glyph.start) % 360
+
+
 @dataclass(frozen=True, slots=True)
 class Spot:
     """

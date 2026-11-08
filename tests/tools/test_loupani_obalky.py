@@ -59,11 +59,40 @@ def test_auto_turns_put_every_disc_under_one_thread() -> None:
     assert [p.letters for p in solution.pieces] == ["l", "t", "sh", "o", "ly"]
 
 
+def test_the_beak_on_a_place_turns_the_disc_as_its_degrees() -> None:
+    by_beak = figure.Setting.parse(tomllib.loads('slovo = "qokeeody"\nzobacek = "170 q4"\n'))
+    by_degrees = figure.Setting.parse(tomllib.loads(I290))
+    assert by_beak.turns == by_degrees.turns == (-30.0,)
+
+    two = figure.Setting.parse(tomllib.loads('slovo = "qokar"\nseskupeni = "12|3|4"\nzobacek = ["170 q4", "171 q4"]\n'))
+    assert two.turns == (-30.0, -24.0)
+
+
+def test_axor_is_said_by_beak_and_thread_not_degrees() -> None:
+    solution = figure.solve(figure.Setting.parse(tomllib.loads('slovo = "axor"\nnatoceni = [-30]\n')))
+
+    [beak] = figure.beaks(solution.setting)
+    assert beak.legend().startswith("▲ r3, r4, střed: zobáček na 170 q4, nad ním r1 „s“ (dydas)")
+    assert "zobáček: r3, r4, střed na 170 q4" in figure.title(solution.setting, solution)
+    assert figure.thread_text(solution.setting, figure.arc_middle(solution.threads[0])).startswith("přes: řada x q3")
+
+
+def test_a_turned_row_is_read_in_its_own_frame() -> None:
+    setting = figure.Setting.parse(tomllib.loads('slovo = "qokar"\nseskupeni = "1|2|34"\nnatoceni = [-30, -30]\n'))
+    row, inner = figure.beaks(setting)
+    assert row.above is None and row.aims.ring == 1
+    assert figure.pointed_text(inner.aims) == "o q1"
+    assert figure.thread_text(setting, 159.45 - 30).startswith("přes: řada x q3")
+
+
 @pytest.mark.parametrize("block", [
     'slovo = "qokar"\nbarva = "modrá"\n',
     'slovo = "qokar"\nnatoceni = [-30, 10]\n',
     'slovo = "qokar"\nrezy = "lr"\n',
     'natoceni = [-30]\n',
+    'slovo = "qokar"\nnatoceni = [-30]\nzobacek = "170 q4"\n',
+    'slovo = "qokar"\nzobacek = "170 q5"\n',
+    'slovo = "qokar"\nseskupeni = "1|2|34"\nzobacek = ["170 q4", "171 q4"]\n',
 ])
 def test_a_wrong_block_fails_loud(block: str) -> None:
     with pytest.raises(ValueError):
