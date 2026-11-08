@@ -2,7 +2,7 @@
 A paragraph of a page as the reading back sees it, and its null.
 
 The text is box.sources' (his reading of f58r, read by him from the scan: READ_BY_REMOTEFOX), every
-word with every reading (word.readings(): the alternatives he wrote, `{e[s|r|d]e}`, `{r|s}`, `{a|o}` ..., and the
+word with every reading (word.readings(): the alternatives he wrote, `{r|s}`, `{a|o}` ..., and the
 canon's: `sh` a bench of s, r, d or y in three orders, `ch` = `e e`), on its lines.
 
 An atom is one place of a word with its alternatives (word.units: `ch` -> (e e), `sh` -> 12 readings, `{r|s}` -> 2);

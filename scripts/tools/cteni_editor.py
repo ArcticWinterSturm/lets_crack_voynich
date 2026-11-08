@@ -1,13 +1,13 @@
 """
 An editor of RemoteFox's readings in the browser: the scan of the page with the text of every line over the line,
-written in EVA, edited in place and saved back into his reading file in the notation of the file.
+in the notation of the file (EVA, the benches as ch, sh, ckh ...), edited in place and saved back into his reading file.
 
 Run from the root of the repo with any Python 3 (standard library only, no venv needed):
 
     python3 scripts/tools/cteni_editor.py [page]
 
 It listens on 127.0.0.1 and opens the browser. The files are the ones of page_readings.READINGS_DIR; the text is
-shown and taken back through tools.cteni_notation (the bench forms as EVA in braces), every line is checked by
+shown and taken back as written (tools.cteni_notation keeps the file as lines), every line is checked by
 page_readings.parse_line and the page by page_readings.parse_page before anything is written, and a file is
 written (atomically) only when its text changes. The lines stand where scripts/line_boxes.py found them on the
 scan (data/line_boxes), as in the gallery; a locus without a place on the scan is edited in the list beside it.
@@ -38,8 +38,6 @@ if str(SCRIPTS) not in sys.path:
 
 import page_readings
 from tools.cteni_notation import sha256
-from tools.cteni_notation import to_file
-from tools.cteni_notation import to_display
 from tools.cteni_notation import ReadingFile
 
 PAGE_HTML = Path(__file__).with_name("cteni_editor.html")
@@ -121,9 +119,9 @@ class Editor:
                 {
                     "locus": part.locus,
                     "kind": kinds.get(part.locus, "?"),
-                    "text": to_display(part.body),
+                    "text": part.body,
                     "note": part.note,
-                    "zl": to_display(zl[part.locus].body) if part.locus in zl else "",
+                    "zl": zl[part.locus].body if part.locus in zl else "",
                     "polygons": polygons.get(part.locus, []),
                     "paragraph": after_blank,
                 }
@@ -170,7 +168,7 @@ class Editor:
             errors = {}
             for locus, fields in edited.items():
                 line = reading.line(locus)
-                body = to_file(fields["text"].strip())
+                body = fields["text"].strip()
                 note = fields["note"].strip()
                 try:
                     page_readings.parse_line(body)
@@ -187,7 +185,7 @@ class Editor:
             if text == current:
                 return 200, {"hash": base_hash, "written": False}
 
-            page_readings.parse_page(page, text, page_readings.zl_kinds(page))
+            page_readings.parse_page(page, text, page_readings.zl_kinds(page), "wildcard")
             write_atomically(path, text)
             return 200, {"hash": sha256(text), "written": True}
 

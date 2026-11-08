@@ -1,53 +1,15 @@
 """
-The notation of RemoteFox's reading files shown in EVA and back, and the files as lines that can be edited.
+RemoteFox's reading files as lines that can be edited.
 
-The files write the bench forms of the wheel's alphabet ({ee} for ZL ch, {e[s|r|d]e} for sh, {kee|eke|eek} for
-ckh and alike for t, p, f). The editor shows them as EVA in braces ({ch}, {sh}, {ckh}, {cth}, {cph}, {cfh}) and
-writes them back as they were; everything else (benches written out, ee without braces, other alternatives, ?,
-notes) stays as written. A bare EVA digraph typed in the editor (ch, sh, ckh ...) is written as its bench form,
-since a bare c or h is no letter of the notation. The two directions are inverse on every file body without a
-bare c or h and without a brace EVA form; to_display refuses any other body, so a round trip never changes a file.
-
-The loader (page_readings) stays as it is: a file written here is what he would have written by hand.
+The editor shows and takes back the text of a line in the notation of the file as it is (the benches written as
+EVA, ch, sh, ckh ..., ct ..., since 8 Nov 2026), so a file comes back byte for byte; page_readings checks what is
+typed.
 """
 
 from __future__ import annotations
 
-import re
 import hashlib
 from dataclasses import dataclass
-
-BENCH_FORMS = {
-    "ee": "ch",
-    "e[s|r|d]e": "sh",
-    "kee|eke|eek": "ckh",
-    "tee|ete|eet": "cth",
-    "pee|epe|eep": "cph",
-    "fee|efe|eef": "cfh",
-}
-EVA_FORMS = {eva: bench for bench, eva in BENCH_FORMS.items()}
-INNERMOST_BRACE = re.compile(r"\{([^{}]*)\}")
-BRACED_EVA = re.compile(r"\{(" + "|".join(sorted(EVA_FORMS, key=len, reverse=True)) + r")\}")
-BARE_EVA = re.compile("|".join(sorted(EVA_FORMS, key=len, reverse=True)))
-
-
-def to_display(body: str) -> str:
-    """
-    A line of the file in the editor's EVA: every brace that holds exactly a bench form becomes its EVA in braces.
-
-    Raises:
-        ValueError: When the body already holds a c, an h or a brace EVA form; it could not be written back.
-    """
-    if "c" in body or "h" in body:
-        raise ValueError(f"a bare c or h in {body!r}: not of the notation, the editor would write it back changed")
-
-    return INNERMOST_BRACE.sub(lambda m: "{" + BENCH_FORMS[m[1]] + "}" if m[1] in BENCH_FORMS else m[0], body)
-
-
-def to_file(display: str) -> str:
-    """A line as typed in the editor in the notation of the file: {ch} and a bare ch alike become {ee}, and so on."""
-    braced = BRACED_EVA.sub(lambda m: "{" + EVA_FORMS[m[1]] + "}", display)
-    return BARE_EVA.sub(lambda m: "{" + EVA_FORMS[m[0]] + "}", braced)
 
 
 def sha256(text: str) -> str:
@@ -123,7 +85,7 @@ class ReadingFile:
     def text_box(self) -> tuple[str, str]:
         """
         The file as the editor's plain text view shows it: the header (everything above the first locus) as found,
-        and the body as one text, a line per line of the file, locus<TAB>EVA[<TAB># note], blank lines in place.
+        and the body as one text, a line per line of the file, locus<TAB>text[<TAB># note], blank lines in place.
         """
         start = self.body_start()
         header = "".join(self.parts[:start])
@@ -173,4 +135,4 @@ def line_in_text_box(part: str | ReadingLine) -> str:
         return part.rstrip("\r\n")
 
     note = f"\t# {part.note}" if part.note else ""
-    return f"{part.locus}\t{to_display(part.body)}{note}"
+    return f"{part.locus}\t{part.body}{note}"

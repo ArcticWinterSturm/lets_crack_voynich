@@ -9,12 +9,15 @@ template equal to a fresh one from ZL, so a page he fills fails loud until it is
 
 The notation (header of every file, docstring of reading_templates.py), and what it is loaded as:
 
-    {ee}                 a bare bench (ZL ch), one unit; read through the canon as ch is, so the switch
-                         canon_alphabet.unit_readings(bench_e=...) applies to it when the canon has it
+    ch sh                the signs ch and sh, one unit each, read through the canon as EVA ch and sh are (signs of
+                         the wheel by default, e e and the bench with s, r or d under BENCH_BEFORE_7NOV)
     ee                   two e (two units)
-    {e[s|r|d]e}          the bench with s, r or d (ZL sh), the nine readings of the canon
-    {kee|eke|eek}        the bench with k in its three orders (ZL ckh); t, p, f alike
-    {et|tee|ete|eet}     a bare c before a gallows (ZL ct), the canon's begun bench
+    ckh cth cph cfh      a bench with a gallows, read by the canon as the gallows in the bench in its three orders
+    ck ct cp cf          a bare c before a gallows, the canon's begun bench
+                         A bare c or h is no letter of the notation. The benches were written as their readings in
+                         braces until 8 Nov 2026 ({ee}, {e[s|r|d]e}, {kee|eke|eek}, {et|tee|ete|eet}), the hypothesis
+                         of October; those forms are refused (RemoteFox 8 Nov 2026: "hele ten stary prepis {e[s|r|d]e}
+                         bych dal do pryc a nahradil ho za sh, to samy ch a cth a tak dal").
     {a|b} {sa|so|a}      alternatives (his doubt or ZL's): every alternative kept, the first is the main one
                          ("nic" = nothing); an alternative may hold braces of its own
     {i|_} {_|k|el}       on a page he read, every `_` inside an alternative of braces is his "?" (RemoteFox 2 Nov
@@ -75,11 +78,11 @@ ZL = Path("ZL3b-n.txt")
 BUNDLE = "page_readings.json"
 REGENERATE = "PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/page_readings.py bundle (from data/)"
 GALLOWS = "ktpf"
-SH_BRACE = "e[s|r|d]e"
 DRAWING = "<->"
 NOTHING = "nic"
 UNSURE = ("defined", "wildcard")
 PLAIN = re.compile(r"[a-z]")
+BENCH = re.compile(r"c[ktpf]h|c[ktpf]|ch|sh")
 NOT_PLAIN = set("chgjbu")
 
 Word = tuple[str, ...]
@@ -271,6 +274,7 @@ def parse_word(written: str, unsure: str = "zl") -> ReadWord:
     core = written[:-1] if uncertain else written
     if not core:
         raise ValueError(f"an empty word {written!r}")
+    refuse_old_benches(core)
     variants = tuple(dict.fromkeys(eva_variants(core, unsure)))
     return ReadWord(written, variants, uncertain)
 
@@ -295,11 +299,14 @@ def eva_variants(text: str, unsure: str = "zl", braced: bool = False) -> list[st
         elif c == "_":
             parts.append(["?", "", "??"] if braced and unsure == "wildcard" else ["?"])
             k += 1
+        elif bench := BENCH.match(text, k):
+            parts.append([bench.group()])
+            k = bench.end()
         elif PLAIN.fullmatch(c) and c not in NOT_PLAIN:
             parts.append([c])
             k += 1
         else:
-            raise ValueError(f"{c!r} in {text!r} is not of the notation")
+            raise ValueError(f"{c!r} in {text!r} is not of the notation (a c or h stands only in ch, sh, ckh ..., ck ...)")
     return ["".join(p) for p in itertools.product(*parts)]
 
 
@@ -312,21 +319,24 @@ def closing(text: str, start: int) -> int:
     raise ValueError(f"an unclosed brace in {text!r}")
 
 
+def refuse_old_benches(text: str) -> None:
+    """
+    Every brace of a word, nested ones too, checked whatever `unsure` later drops.
+
+    Raises:
+        ValueError: When a brace holds a bench form of the notation before 8 Nov 2026 (old_bench).
+    """
+    for start in (k for k, c in enumerate(text) if c == "{"):
+        inside = text[start + 1 : closing(text, start)]
+        if old := old_bench(inside, split_top(inside)):
+            raise ValueError(f"{{{inside}}} is the bench notation before 8 Nov 2026; write {old}")
+
+
 def brace(inside: str, unsure: str = "zl") -> list[str]:
-    """A braced unit as EVA: the bench forms of the canon, otherwise alternatives (each parsed again)."""
-    if inside == "ee":
-        return ["ch"]
-    if inside == SH_BRACE:
-        return ["sh"]
+    """Braced alternatives as EVA, each parsed again."""
     alternatives = split_top(inside)
     if unsure == "defined":
         alternatives = [a for a in alternatives if "_" not in a] or alternatives
-    found = set(alternatives)
-    for g in GALLOWS:
-        if found == {g + "ee", "e" + g + "e", "ee" + g}:
-            return [f"c{g}h"]
-        if found == {"e" + g, g + "ee", "e" + g + "e", "ee" + g}:
-            return [f"c{g}"]
     out: list[str] = []
     for alternative in alternatives:
         if alternative == NOTHING:
@@ -336,10 +346,26 @@ def brace(inside: str, unsure: str = "zl") -> list[str]:
     return out
 
 
+def old_bench(inside: str, alternatives: list[str]) -> str:
+    """The EVA a braced bench form of the old notation stood for ({ee}, {e[s|r|d]e}, {kee|eke|eek} ...), or ""."""
+    if inside == "ee":
+        return "ch"
+    if inside == "e[s|r|d]e":
+        return "sh"
+
+    for found in (set(alternatives), {a for a in alternatives if "_" not in a}):
+        for g in GALLOWS:
+            if found == {g + "ee", "e" + g + "e", "ee" + g}:
+                return f"c{g}h"
+            if found == {"e" + g, g + "ee", "e" + g + "e", "ee" + g}:
+                return f"c{g}"
+    return ""
+
+
 def split_top(inside: str) -> list[str]:
     parts, depth, current = [], 0, ""
     for c in inside:
-        depth += {"{": 1, "}": -1, "[": 1, "]": -1}.get(c, 0)
+        depth += {"{": 1, "}": -1}.get(c, 0)
         if c == "|" and depth == 0:
             parts.append(current)
             current = ""

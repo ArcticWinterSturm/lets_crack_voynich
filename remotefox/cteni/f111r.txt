@@ -1,66 +1,66 @@
 # Čtení f111r ze skenu: tvoje čtení, zlatý standard. Výchozí text je strojový převod přepisu ZL do abecedy kola, ne pravda. Nic se odsud nepřepisuje automaticky; soubor se načte, až to řekneš.
 # Sken: http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f111r.jpg.html
-# Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {kee|eke|eek} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
-# Zápis: {ee} = v ZL ch, čteno jako lavice ee (HYPOTÉZA: ch = ee, ne jisté); ee bez závorek = dvě samostatná e; {e[s|r|d]e} = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {kee|eke|eek} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
+# Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {a|o} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
+# Zápis: ch a sh = znaky kola, každý jeden znak; ee = dvě samostatná e; ckh, cth, cph, cfh = lavice s vysokým znakem; ck, ct, cp, cf = holé c před vysokým znakem (načatá lavice); holé c ani h se nepíše; a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
 # Dál: běh čárek mimo rodinu a = i; m místo g, d místo j, in místo b, an místo u, e místo holého h a c; r a s, f a p drženo zvlášť, jak píše ZL (r/s ověř podle skenu).
 # Mezera = mezera mezi slovy, čárka = nejistá mezera (jako v ZL), / = přerušení kresbou, _ = znak, který ZL nepřečetl, (169) = očíslovaný znak jako na kole.
 
-f111r.1	k{ee}ol{ee}dar {e[s|r|d]e}ar aip {ee}ep{ee}edy {ee}etal{e[s|r|d]e}y {e[s|r|d]e}eek {e[s|r|d]e}ear {e[s|r|d]e}ey ror am {e[s|r|d]e}ey
-f111r.2	daiin,{e[s|r|d]e}eeky okeey okeey qaal {e[s|r|d]e}edy okeey oteey {e[s|r|d]e}edy {ee}{tee|ete|eet}y l{ee}eol oteeam
-f111r.3	d{e[s|r|d]e}eedy lkeedy {ee}{kee|eke|eek}y l{ee}edy qokeey qokear {ee}al qokeear {ee}eokedy sal lokam
-f111r.4	saiin oteedy qokeey daiin okedal {ee}edy qokedy l,{e[s|r|d]e}edy {ee}{et|tee|ete|eet}{ee}y okeey lor ar am	# slovo 10: v ZL spojené tahy
-f111r.5	saiin {e[s|r|d]e}eek{e[s|r|d]e}y ol,{e[s|r|d]e}edy {ee}ok{ee}ey lkey otain
+f111r.1	kcholchdar shar aip chepchedy chetalshy sheek shear shey ror am shey
+f111r.2	daiin,sheeky okeey okeey qaal shedy okeey oteey shedy chcthy lcheol oteeam
+f111r.3	dsheedy lkeedy chckhy lchedy qokeey qokear chal qokeear cheokedy sal lokam
+f111r.4	saiin oteedy qokeey daiin okedal chedy qokedy l,shedy chctchy okeey lor ar am	# slovo 10: v ZL spojené tahy
+f111r.5	saiin sheekshy ol,shedy chokchey lkey otain
 
-f111r.6	dain {e[s|r|d]e}edy qoky {ee}edy qok {e[s|r|d]e}ed ol{ee}edy qokeedy teedy {ee}dy keedy qot{ee}edy dary
-f111r.7	s{e[s|r|d]e}edy qokeey {ee}e{tee|ete|eet}ey oteedy l{ee}edy {ee}ol {e[s|r|d]e}eeol qokeody raiin,otedy otar,aiin,om
-f111r.8	daiin o {ee}edain daiin {ee}eedy qokeey qokedy {ee}{kee|eke|eek}ey ot{e[s|r|d]e}edy lkeeol lkeey qot{ee}dy	# slovo 8: v ZL spojené tahy
-f111r.9	y{ee}eeodain okeeo ol{ee}edy l{ee}edy qokeey okeeedy okain {ee}edy {ee}edyteey dal lam
-f111r.10	ykeedaiin {e[s|r|d]e}ekain {e[s|r|d]e}edy qokear o{ee}ey reeey qokeey olaiiin {ee}edy lkeeody oraiin oty
-f111r.11	d{e[s|r|d]e}ey lkeedy lkeedy {ee}eedy oteedaiin {e[s|r|d]e}eedy ar aikey {e[s|r|d]e}kaiin {ee}ey daiin daram	# slovo 8: v ZL spojené tahy
-f111r.12	d{e[s|r|d]e}eeo qokeedy ot{ee}edey l{e[s|r|d]e}ey lkeedy oteey qokeedy oteolair ar {e[s|r|d]e}edam {ee}eam
-f111r.13	qo{e[s|r|d]e}eo l{ee}dy l{e[s|r|d]e}edy olkeeedy lr al {ee}r or,dain {e[s|r|d]e}ey arain {ee}ey teey {ee}eodaiin
-f111r.14	d{ee}edar oteey l{ee}ey ykeeeos aiin {e[s|r|d]e}ear oteedy tedam oteey p{ee}edey {ee}edy l{ee}edy
-f111r.15	{e[s|r|d]e}eeodar aiin {e[s|r|d]e}eey {e[s|r|d]e}ey oteody oteedy {ee}ey daiin oteol otedar tar p{ee}dam
-f111r.16	d{ee}ed{e[s|r|d]e}ey qokeedy okeodain {e[s|r|d]e}et {e[s|r|d]e}eota{_|im} oteal,tey lkeey {e[s|r|d]e}eedy {e[s|r|d]e}tar keedy	# slovo 5: ZL váhá
-f111r.17	otes l{ee}ey l{e[s|r|d]e}edy qoteedy ol{ee}eody qokeey {ee}ey kal {ee}ekeedy oteed keedy otam
-f111r.18	daiin {e[s|r|d]e}e{tee|ete|eet}ey oteody qo{ee}ey qokeey {ee}ey teey qokeedy qokeedy {ee}eol lokeedy l{ee}ed
-f111r.19	saiin okeeol qokeedy l{ee}ey l{ee}eoekam oaiin {ee}eky qokeeodar {ee}e{tee|ete|eet}dy qoted,l loty
-f111r.20	qokeey qokeey l{{ee}|a}edy {ee}e{tee|ete|eet}y {ee}edey {ee}eol teedy okeedy qokeedy okeey {ee}o,ol l,kai(175)	# slovo 3: ZL váhá
-f111r.21	daiin okar ain teey oteey ox,o,r,{e[s|r|d]e}ey {ee}ey,ky,deedy {ee}eo dain {e[s|r|d]e}eet ar al,l {ee}eotydy
-f111r.22	s{e[s|r|d]e}eo,l,keedy dal t{ee}ed {ee}e{kee|eke|eek}ey okey qo,ain qo,{ee}edy qokeor okeey keo,{tee|ete|eet}edy qokey
-f111r.23	d{e[s|r|d]e}ey {e[s|r|d]e}ee{kee|eke|eek}y qoke{e[s|r|d]e}ey kee{e[s|r|d]e}ody qokeey qokedy okain {e[s|r|d]e}ekal oke{ee}edy qoke{ee}edy
-f111r.24	sain {ee}{kee|eke|eek}ey {ee}eos l{ee}al lke{ee}ey okeey lke{ee}edy oteodain {ee}ar lky l{ee}r ainai(175)
-f111r.25	so,{e[s|r|d]e}eor okeedy oteeey qokeey qokeeo,s {ee}edar alal oikey oxar aiin odaiin {ee}ody	# slovo 10: v ZL spojené tahy
-f111r.26	soaiin {e[s|r|d]e}e{tee|ete|eet}y oteodaiin {ee}edy otedar air,ykeey {e[s|r|d]e}edain l {ee}edy qokeedy qoteedaiin
-f111r.27	dar {e[s|r|d]e}eod qokeey qokeody otey lkeedy {ee}l lkeey daiin {ee}edar {ee}edyteedain olkal
-f111r.28	qokeeol {e[s|r|d]e}edy qokeod {ee}eokeey {e[s|r|d]e}eokar {e[s|r|d]e}ekeey qotees al,dain {ee}edy qotain alam
-f111r.29	salkeedy lkeedy {ee}{kee|eke|eek}y rky {ee}ey okeeo {ee}r al ar qokeedy qokedy qoteedy qod
-f111r.30	qo{kee|eke|eek}edy qokee{ee}y qot{ee}ey {ee}tar ar {ee}keey lkar aiin {ee}edy qokeey q{o|_}irain	# slovo 11: ZL váhá
-f111r.31	{e[s|r|d]e}eot{ee}edy {e[s|r|d]e}edain {e[s|r|d]e}keyqokeaiin {e[s|r|d]e}keody qokeey qokeedy {ee}kal {ee}e{tee|ete|eet}y
-f111r.32	d{e[s|r|d]e}eeoteey qokeeo l,keey tear qoteey qotain {ee}o,lkeeedy l{ee}e{ee}dy qoke{ee}y
-f111r.33	qoeeeo {s|d} ain ar ol,keey lkair {ee}eda {ee}kal keeodal eees {ee}ody qokeedy,dl	# slovo 2: ZL váhá
+f111r.6	dain shedy qoky chedy qok shed olchedy qokeedy teedy chdy keedy qotchedy dary
+f111r.7	sshedy qokeey checthey oteedy lchedy chol sheeol qokeody raiin,otedy otar,aiin,om
+f111r.8	daiin o chedain daiin cheedy qokeey qokedy chckhey otshedy lkeeol lkeey qotchdy	# slovo 8: v ZL spojené tahy
+f111r.9	ycheeodain okeeo olchedy lchedy qokeey okeeedy okain chedy chedyteey dal lam
+f111r.10	ykeedaiin shekain shedy qokear ochey reeey qokeey olaiiin chedy lkeeody oraiin oty
+f111r.11	dshey lkeedy lkeedy cheedy oteedaiin sheedy ar aikey shkaiin chey daiin daram	# slovo 8: v ZL spojené tahy
+f111r.12	dsheeo qokeedy otchedey lshey lkeedy oteey qokeedy oteolair ar shedam cheam
+f111r.13	qosheo lchdy lshedy olkeeedy lr al chr or,dain shey arain chey teey cheodaiin
+f111r.14	dchedar oteey lchey ykeeeos aiin shear oteedy tedam oteey pchedey chedy lchedy
+f111r.15	sheeodar aiin sheey shey oteody oteedy chey daiin oteol otedar tar pchdam
+f111r.16	dchedshey qokeedy okeodain shet sheota{_|im} oteal,tey lkeey sheedy shtar keedy	# slovo 5: ZL váhá
+f111r.17	otes lchey lshedy qoteedy olcheody qokeey chey kal chekeedy oteed keedy otam
+f111r.18	daiin shecthey oteody qochey qokeey chey teey qokeedy qokeedy cheol lokeedy lched
+f111r.19	saiin okeeol qokeedy lchey lcheoekam oaiin cheky qokeeodar checthdy qoted,l loty
+f111r.20	qokeey qokeey l{ch|a}edy checthy chedey cheol teedy okeedy qokeedy okeey cho,ol l,kai(175)	# slovo 3: ZL váhá
+f111r.21	daiin okar ain teey oteey ox,o,r,shey chey,ky,deedy cheo dain sheet ar al,l cheotydy
+f111r.22	ssheo,l,keedy dal tched checkhey okey qo,ain qo,chedy qokeor okeey keo,cthedy qokey
+f111r.23	dshey sheeckhy qokeshey keeshody qokeey qokedy okain shekal okechedy qokechedy
+f111r.24	sain chckhey cheos lchal lkechey okeey lkechedy oteodain char lky lchr ainai(175)
+f111r.25	so,sheor okeedy oteeey qokeey qokeeo,s chedar alal oikey oxar aiin odaiin chody	# slovo 10: v ZL spojené tahy
+f111r.26	soaiin shecthy oteodaiin chedy otedar air,ykeey shedain l chedy qokeedy qoteedaiin
+f111r.27	dar sheod qokeey qokeody otey lkeedy chl lkeey daiin chedar chedyteedain olkal
+f111r.28	qokeeol shedy qokeod cheokeey sheokar shekeey qotees al,dain chedy qotain alam
+f111r.29	salkeedy lkeedy chckhy rky chey okeeo chr al ar qokeedy qokedy qoteedy qod
+f111r.30	qockhedy qokeechy qotchey chtar ar chkeey lkar aiin chedy qokeey q{o|_}irain	# slovo 11: ZL váhá
+f111r.31	sheotchedy shedain shkeyqokeaiin shkeody qokeey qokeedy chkal checthy
+f111r.32	dsheeoteey qokeeo l,keey tear qoteey qotain cho,lkeeedy lchechdy qokechy
+f111r.33	qoeeeo {s|d} ain ar ol,keey lkair cheda chkal keeodal eees chody qokeedy,dl	# slovo 2: ZL váhá
 f111r.34	teo olkeeo al lkeeey olain ar akeom qokain al qokeeod lkedlkey teedar
-f111r.35	y,{ee}edl ar,aiin aiy dam
+f111r.35	y,chedl ar,aiin aiy dam
 
-f111r.36	polal {e[s|r|d]e}edal p{ee}edy qof{ee}edy pykeor {ee}eefy qop{ee}ey op{ee}edal lf{ee}edy,p{ee}al
-f111r.37	dain {ee}ol l,{ee}eeol,keeol lkeeedy qokeey l keedy l,kedy okeal kain {ee}{kee|eke|eek}y ltedy
-f111r.38	d{ee}ed daiin al okeey ke{ee}edy {ee}{tee|ete|eet}edy {ee}edain otedy qokeedy,key l ltain
-f111r.39	saiin {ee}{kee|eke|eek}edy okain oteain {e[s|r|d]e}ok qoke{ee}dy oke{ee}edy {ee}edy qokeey {ee}eamar
+f111r.36	polal shedal pchedy qofchedy pykeor cheefy qopchey opchedal lfchedy,pchal
+f111r.37	dain chol l,cheeol,keeol lkeeedy qokeey l keedy l,kedy okeal kain chckhy ltedy
+f111r.38	dched daiin al okeey kechedy chcthedy chedain otedy qokeedy,key l ltain
+f111r.39	saiin chckhedy okain oteain shok qokechdy okechedy chedy qokeey cheamar
 f111r.40	saiin al,keey okedain otedy qokeokedy qokeedy oteeolkeey okeeo,l,lainal
-f111r.41	y{ee}eey raiin {ee}eody qoke{ee}y qokeey okedy l{ee}edy qokeeal daiin otaral
-f111r.42	qokeol qok{al|eel} qokeeol {ee}o,lkedy l {ee}edy {ee}edy {ee}edyteokain {ee}edy l,kam,am	# slovo 2: ZL váhá
-f111r.43	okeedy lkeedy lkedar okeedy {ee}edy
+f111r.41	ycheey raiin cheody qokechy qokeey okedy lchedy qokeeal daiin otaral
+f111r.42	qokeol qok{al|eel} qokeeol cho,lkedy l chedy chedy chedyteokain chedy l,kam,am	# slovo 2: ZL váhá
+f111r.43	okeedy lkeedy lkedar okeedy chedy
 
-f111r.44	p{ee}edar oteeol lkeedain okeam {e[s|r|d]e}eo teolkedain {e[s|r|d]e}al keey lteeal {ee}eal oty
-f111r.45	oain ain keeey teed {ee}e{kee|eke|eek}ed ir okeey lkeeey okeeo,lkeey lkeey lkeedy qoky
-f111r.46	y {ee}eeo lkeey oteed lkeedy okee{e[s|r|d]e}ey {ee}ey lkar al ol{ee}al or aiin {ee}e{o|_}m	# slovo 13: ZL váhá
-f111r.47	{e[s|r|d]e}eedy qokeey {e[s|r|d]e}eey qoteedy qeear al {ee}edy okeey {ee}edy
+f111r.44	pchedar oteeol lkeedain okeam sheo teolkedain shal keey lteeal cheal oty
+f111r.45	oain ain keeey teed checkhed ir okeey lkeeey okeeo,lkeey lkeey lkeedy qoky
+f111r.46	y cheeo lkeey oteed lkeedy okeeshey chey lkar al olchal or aiin che{o|_}m	# slovo 13: ZL váhá
+f111r.47	sheedy qokeey sheey qoteedy qeear al chedy okeey chedy
 
-f111r.48	poeokeey lkeedy tedain {e[s|r|d]e}e{tee|ete|eet}y qokeedy {ee}{kee|eke|eek}y lf{ee}y {ee}eal {ee}ep{ee}am daim
-f111r.49	d{ee}eey keeey qo{kee|eke|eek}ey qokeey l{ee}edy,keeor okeey lkeedy lkeey qokaiin ol
-f111r.50	okeey l {ee}edy {ee}eekain qokeeokain {ee}{kee|eke|eek}y {ee}eal,ke{e|i}l qokain {ee}{kee|eke|eek}al lkal	# slovo 8: ZL váhá
+f111r.48	poeokeey lkeedy tedain shecthy qokeedy chckhy lfchy cheal chepcham daim
+f111r.49	dcheey keeey qockhey qokeey lchedy,keeor okeey lkeedy lkeey qokaiin ol
+f111r.50	okeey l chedy cheekain qokeeokain chckhy cheal,ke{e|i}l qokain chckhal lkal	# slovo 8: ZL váhá
 
-f111r.51	polkeeo,{e[s|r|d]e}ey {ee}eokeain {ee}l,kar r aiin {ee}ar _ain al lkeedy qokal ok{ee}y
-f111r.52	dair,al qokeey qokaiin {e[s|r|d]e}eal qokeain {e[s|r|d]e}{kee|eke|eek}y sain {ee}{kee|eke|eek}y {ee}ar aiin alom
-f111r.53	y{e[s|r|d]e}e aiin ok{e[s|r|d]e}dy {e[s|r|d]e}keey,kain {ee}aiin alol{e[s|r|d]e}ey qokaiin {ee}{tee|ete|eet}ydain
-f111r.54	tair {ee}{kee|eke|eek}aiin dair qokal otain okal
+f111r.51	polkeeo,shey cheokeain chl,kar r aiin char _ain al lkeedy qokal okchy
+f111r.52	dair,al qokeey qokaiin sheal qokeain shckhy sain chckhy char aiin alom
+f111r.53	yshe aiin okshdy shkeey,kain chaiin alolshey qokaiin chcthydain
+f111r.54	tair chckhaiin dair qokal otain okal

@@ -119,10 +119,9 @@ def write_paper_copy() -> Path:
 
 
 def as_cteni(paper: str) -> str:
-    """A stretch of the paper notation in the notation of remotefox/cteni ((ch) -> {ee}, (sh) -> {e[s|r|d]e} ...)."""
-    text = paper.replace("|p|", "p")
-    text = BENCH_GALLOWS.sub(lambda m: "{" + "|".join(order.replace("t", m.group(1)) for order in ("tee", "ete", "eet")) + "}", text)
-    text = text.replace("(ch)", "{ee}").replace("(sh)", "{" + page_readings.SH_BRACE + "}").replace("/", "|")
+    """A stretch of the paper notation in the notation of remotefox/cteni ((ch) -> ch, (sh) -> sh, (cth) -> cth ...)."""
+    text = BENCH_GALLOWS.sub(r"c\1h", paper.replace("|p|", "p"))
+    text = text.replace("(ch)", "ch").replace("(sh)", "sh").replace("/", "|")
     return NUMBER.sub(r"(\1)", text)
 
 
@@ -193,7 +192,7 @@ def forms() -> list[Difference]:
     """
     The three forms of his reading word by word (step 0 of the design): the paper file against the cteni file,
     line by line of the text, word by word of the two columns and the label at the foot; and the page .md
-    against the paper file, line by line. Spellings compare as the EVA they load to, so (ch) and {ee} are one.
+    against the paper file, line by line. Spellings compare as the EVA they load to, so (ch) and ch are one.
     """
     out: list[Difference] = []
     his, paper = lines("remotefox"), paper_lines()
