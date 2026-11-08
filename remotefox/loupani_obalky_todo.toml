@@ -63,8 +63,8 @@ id = "LU8"
 co = "Sloupec f66r proti přilepenému glyfu: rovná se přilepený glyf uprostřed řádku znaku sloupce toho řádku?"
 teorie = ["L23"]
 kdo = "Fable"
-stav = "navržený"
-pozn = "Všech 34 znaků sloupce, jen výpis."
+stav = "hotovo, padla"
+pozn = "Na úrovni náhody: 2 z 32 řádků f66r proti očekávaným 2,84, f66r.75 byl výběr po prohlédnutí (L23)."
 
 [[ukol]]
 id = "LU9"
