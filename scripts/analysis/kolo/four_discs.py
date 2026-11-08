@@ -15,7 +15,12 @@ walk   one line word by word in the free mode (the fewest moves between words, t
        "pieces under the thread, nothing between words" (box.wheel.moves.solve_step with every turn 0): the words it
        writes at its best setting, and for every other word where it breaks (the disc that would have to turn and by
        how much). Beside it per word which orders of rings its shapes allow at the free solution's positions
-       (candidate A: outside in, one piece a disc).
+       (candidate A: outside in, one piece a disc). Beside the moves of the free mode and the words the plain step
+       writes, the same two numbers on two nulls (--draws draws each, the same code): the words of the line dealt from
+       all words of the page (a random line of the page's words), and the line itself with the arcs of every word type
+       turned by a random angle per disc (a type repeated in the line turned alike). With four discs a word nearly
+       always has some shape, so these say what the line gives beyond the freedom of the discs. A draw the exact
+       solvers do not finish in NULL_SECONDS (lines where nothing holds together take many moves) is counted apart.
 data   section 1 of the brief on his pages (f66r his paper transcription, f58r his reading): per word whether it is
        spelled from one position (every disc one reading position; 12|34 one turning disc, its turn free per word)
        under 1|2|3|4, the three groupings of three discs and 12|34, as written and cut in two words that stand alone
@@ -41,7 +46,9 @@ Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/anal
 from __future__ import annotations
 
 import time
+import signal
 import argparse
+import resource
 import collections
 
 import numpy as np
@@ -55,6 +62,9 @@ from box.wheel import envelope
 from box.sources import wheel as data
 
 GROUPINGS = (thread.BASIC, *thread.TWO_TURN_GROUPINGS)
+NULL_DRAWS = 10
+NULL_SEED = 813
+NULL_SECONDS = 30.0
 PLANT_LINES = (5, 10, 15, 20, 25, 30)
 FREE_PLANT_LINES = (5, 15, 25)
 PLANT_SEED = 811
@@ -69,7 +79,7 @@ def main() -> None:
         data_pages(args)
     else:
         plant(args)
-    print(f"\n# time {time.time() - started:.0f} s (one process)")
+    print(f"\n# time {time.time() - started:.0f} s (one process), peak memory {resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024:.0f} MB")
 
 
 def parse_args() -> argparse.Namespace:
@@ -80,6 +90,7 @@ def parse_args() -> argparse.Namespace:
     walk_parser.add_argument("--line", type=int, action="append", required=True, help="line of the page from 1 (repeatable)")
     walk_parser.add_argument("--grouping", action="append", help=f"default {', '.join(GROUPINGS)}")
     walk_parser.add_argument("--holds", action="store_true", help="what holds in every solution with the fewest moves (slow)")
+    walk_parser.add_argument("--draws", type=int, default=NULL_DRAWS, help="draws of each null (0: none)")
     data_parser = commands.add_parser("data", help="per word: one position under each grouping, in which division")
     data_parser.add_argument("--page", action="append", help="default f66r, f58r")
     plant_parser = commands.add_parser("plant", help="the check of the tool on lines written by a known step")
@@ -103,11 +114,74 @@ def walk(args: argparse.Namespace) -> None:
     lines = page_lines(args.page)
     groupings = tuple(args.grouping or GROUPINGS)
     print(f"# {args.page}, text {lines[0][0].source.name} ({lines[0][0].source.reading}); cuts wlr, every variant of the canon; free mode = the fewest moves between words, then pieces")
+    page = [w for line in lines for w in line]
     for number in args.line:
         words = lines[number - 1]
         print(f"\n# line {number} ({words[0].locus}): {' '.join(w.written for w in words)}")
         for grouping in groupings:
             walk_line(words, number, grouping, args.holds)
+            if args.draws:
+                print_nulls(page, words, grouping, args.draws)
+
+
+def print_nulls(page: list[sources.Word], words: list[sources.Word], grouping: str, draws: int) -> None:
+    started = time.time()
+    rng = np.random.default_rng(NULL_SEED)
+    cache: dict[tuple[str, ...], list[moves.Shape]] = {}
+    real = line_numbers([moves.Slot(w.written, cached_shapes(w, grouping, cache)) for w in words], grouping)
+    dealt, turned = [], []
+    for _ in range(draws):
+        chosen = [page[i] for i in rng.choice(len(page), len(words), replace=False)]
+        dealt.append(numbers_within([moves.Slot(w.written, cached_shapes(w, grouping, cache)) for w in chosen], grouping))
+        turns: dict[str, tuple[float, ...]] = {}
+        slots = []
+        for w in words:
+            turn = turns.setdefault(w.written, tuple(rng.uniform(0, 360, moves.disc_count(grouping))))
+            slots.append(moves.Slot(w.written, moves.turned_shapes(cached_shapes(w, grouping, cache), turn)))
+        turned.append(numbers_within(slots, grouping))
+    print(f"   NULLS ({grouping}, {draws} draws each, {time.time() - started:.0f} s): the line: {real[0]} moves, plain step writes {real[1]} of {len(words)}")
+    for name, drawn in (("words dealt from the page", dealt), ("arcs turned by word type", turned)):
+        found = [x for x in drawn if x is not None]
+        slow = len(drawn) - len(found)
+        if not found:
+            print(f"      {name:26s} every draw slower than {NULL_SECONDS:.0f} s")
+            continue
+        moves_, written = zip(*found)
+        draws = len(found)
+        print(f"      {name:26s} {slow} draws slower than {NULL_SECONDS:.0f} s apart; moves median {np.median(moves_):.1f} ({min(moves_)}..{max(moves_)}), as few as the line {sum(m <= real[0] for m in moves_)} of {draws}; plain step writes median {np.median(written):.1f} ({min(written)}..{max(written)}), as many as the line {sum(w >= real[1] for w in written)} of {draws}")
+
+
+class TooSlow(Exception):
+    pass
+
+
+def too_slow(signum, frame) -> None:
+    raise TooSlow
+
+
+def numbers_within(slots: list[moves.Slot], grouping: str) -> tuple[int, int] | None:
+    """line_numbers, or None when the solvers take more than NULL_SECONDS."""
+    signal.signal(signal.SIGALRM, too_slow)
+    signal.setitimer(signal.ITIMER_REAL, NULL_SECONDS)
+    try:
+        found = line_numbers(slots, grouping)
+        signal.setitimer(signal.ITIMER_REAL, 0)
+        return found
+    except TooSlow:
+        return None
+
+
+def cached_shapes(word: sources.Word, grouping: str, cache: dict) -> list[moves.Shape]:
+    key = tuple(word.variants)
+    if key not in cache:
+        cache[key] = moves.shapes_of(envelope.decompose(word).variants, grouping)
+    return cache[key]
+
+
+def line_numbers(slots: list[moves.Slot], grouping: str) -> tuple[int, int]:
+    """The moves of the free mode and the words the plain step writes."""
+    plain = moves.solve_step(slots, grouping, moves.Step("nothing between words", lambda k: (0.0,) * moves.disc_count(grouping)))
+    return moves.solve_free(slots, grouping).moves, len(plain.written)
 
 
 def walk_line(words: list[sources.Word], number: int, grouping: str, holds: bool) -> None:

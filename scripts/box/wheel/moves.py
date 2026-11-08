@@ -48,6 +48,7 @@ from __future__ import annotations
 
 import functools
 import itertools
+from dataclasses import replace
 from dataclasses import dataclass
 from collections.abc import Callable
 
@@ -67,6 +68,7 @@ STEP_BEAM = 1024
 FULL_PRUNE = 1024
 CHUNK = 1 << 20
 HOLDING_IDS = 8192
+MERGE = 1 << 21
 QUANTUM = 1e-6
 TURN_STEPS = round(360 / QUANTUM)
 FULL_KEY = -1
@@ -142,6 +144,15 @@ def shapes_of(variants: tuple[envelope.Variant, ...], grouping: str, cuts: froze
             if box is not None:
                 found.append(Shape(variant, composition.bounds, composition.spots, box, box))
     return prune(found, disc_count(grouping))
+
+
+def turned_shapes(shapes: list[Shape], turns: tuple[float, ...]) -> list[Shape]:
+    """The shapes with the arcs of every disc d turned by turns[d], pieces kept (a null: the word moved on the wheel)."""
+    return [replace(shape, entry=turned_box(shape.entry, turns), exit=turned_box(shape.exit, turns)) for shape in shapes]
+
+
+def turned_box(box: Box, turns: tuple[float, ...]) -> Box:
+    return tuple(None if part is None else thread.shifted(part, turn) for part, turn in zip(box, turns))
 
 
 def inner_shapes(variants: tuple[envelope.Variant, ...], grouping: str, cuts: frozenset[str] = thread.PROTOTYPE_CUTS, same: frozenset[str] = thread.CLEAN, rings: tuple[int, ...] = thread.RINGS, most: int = 2) -> list[Shape]:
@@ -401,8 +412,10 @@ def intern_boxes(tables: list[DiscArcs], lo: np.ndarray, width: np.ndarray) -> n
 
 def best_per_state(ids: np.ndarray, *rank: np.ndarray) -> np.ndarray:
     """The row of every distinct state (row of ids) that is first by `rank` (lexicographic, the first array first)."""
+    if not len(ids):
+        return np.zeros(0, dtype=np.int64)
     bits = 63 // ids.shape[1]
-    if len(ids) and ids.max() >= 1 << bits:
+    if ids.max() >= 1 << bits:
         raise ValueError(f"more than {1 << bits} arcs on one disc, the state key does not fit")
     key = np.zeros(len(ids), dtype=np.int64)
     for d in range(ids.shape[1]):
@@ -495,18 +508,26 @@ def step_layer(before: Layer, engine: Engine, k: int, bound: int | None, beam: i
         if not len(si):
             continue
         bits = (turn[si, oi] * (1 << np.arange(n))).sum(axis=1)
-        parts.append((new[si, oi], moves[si, oi], before.pieces[first + si] + word["pieces"][choice[oi]], si + first, choice[oi], bits))
+        found = Layer(new[si, oi], moves[si, oi], before.pieces[first + si] + word["pieces"][choice[oi]], si + first, choice[oi], bits)
+        parts = merged_free([*parts, found.take(best_per_state(found.ids, found.moves, found.pieces))], n, MERGE)
     if not parts:
         return Layer(np.zeros((0, n), dtype=np.int64), *(np.zeros(0, dtype=np.int64) for _ in range(5)))
-    layer = Layer(*(np.concatenate(x) for x in zip(*parts)))
-    layer = layer.take(np.flatnonzero(layer.moves <= layer.moves.min() + n))
-    layer = layer.take(best_per_state(layer.ids, layer.moves, layer.pieces))
+    layer = merged_free(parts, n, 0)[0]
     _, width = gather(engine.tables, layer.ids)
     order = np.lexsort((-width.sum(axis=1), layer.pieces, layer.moves))
     if beam is not None:
         order = order[: beam * 8]
     layer = layer.take(order)
     return layer.take(undominated(Holding(engine.tables, layer.ids), layer.moves, layer.pieces, beam))
+
+
+def merged_free(parts: list[Layer], n: int, most: int) -> list[Layer]:
+    """The parts as one layer of distinct states (the fewest moves, then pieces; no more than n moves above the least) once they hold more than `most` rows."""
+    if sum(len(part) for part in parts) <= most:
+        return parts
+    layer = Layer(*(np.concatenate(x) for x in zip(*((p.ids, p.moves, p.pieces, p.prev, p.shape, p.turned) for p in parts))))
+    layer = layer.take(np.flatnonzero(layer.moves <= layer.moves.min() + n))
+    return [layer.take(best_per_state(layer.ids, layer.moves, layer.pieces))]
 
 
 def undominated(holding: Holding, moves: np.ndarray, pieces: np.ndarray, beam: int | None = None) -> np.ndarray:
@@ -849,7 +870,7 @@ def step_layers(words: list[tuple[np.ndarray, np.ndarray]], unknowns: list[tuple
         state = before.ids.copy()
         if k:
             state[:, [d for d in range(n) if unknowns[k][d] != unknowns[k - 1][d]]] = 0
-        parts = [(state, before.count, np.arange(len(before)), np.full(len(before), -1))]
+        parts = [StepLayer(state, before.count, np.arange(len(before)), np.full(len(before), -1))]
         plans = [table.meet_plan(state[:, d], options[:, d]) for d, table in enumerate(tables)]
         per = max(1, CHUNK // max(1, len(options) * n))
         unused = options == 0
@@ -860,11 +881,13 @@ def step_layers(words: list[tuple[np.ndarray, np.ndarray]], unknowns: list[tuple
             si, oi = np.nonzero(met)
             si += first
             new = np.stack([np.where(unused[oi, d], state[si, d], plans[d].pairs(si, oi)) for d in range(n)], axis=1)
-            parts.append((new, before.count[si] + 1, si, oi))
-        layer = StepLayer(*(np.concatenate(x) for x in zip(*parts)))
+            found = StepLayer(new, before.count[si] + 1, si, oi)
+            if lower is not None:
+                found = found.take(np.flatnonzero(found.count + (size - k - 1) >= lower))
+            parts = merged_steps([*parts, found.take(best_per_state(found.ids, -found.count))], MERGE)
+        layer = merged_steps(parts, 0)[0]
         if lower is not None:
             layer = layer.take(np.flatnonzero(layer.count + (size - k - 1) >= lower))
-        layer = layer.take(best_per_state(layer.ids, -layer.count))
         _, width = gather(tables, layer.ids)
         order = np.lexsort((-width.sum(axis=1), -layer.count))
         if beam is not None:
@@ -872,6 +895,14 @@ def step_layers(words: list[tuple[np.ndarray, np.ndarray]], unknowns: list[tuple
         layer = layer.take(order)
         layers.append(layer.take(most_written(Holding(tables, layer.ids), layer.count, beam)))
     return layers
+
+
+def merged_steps(parts: list[StepLayer], most: int) -> list[StepLayer]:
+    """The parts as one layer of distinct states (the most words) once they hold more than `most` rows."""
+    if sum(len(part) for part in parts) <= most:
+        return parts
+    layer = StepLayer(*(np.concatenate(x) for x in zip(*((p.ids, p.count, p.prev, p.option) for p in parts))))
+    return [layer.take(best_per_state(layer.ids, -layer.count))]
 
 
 def most_written(holding: Holding, count: np.ndarray, beam: int | None = None) -> np.ndarray:

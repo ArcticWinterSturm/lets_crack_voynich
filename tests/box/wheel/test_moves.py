@@ -62,6 +62,17 @@ def test_disc_arcs_meet_across_zero_and_keep_one_id_per_arc() -> None:
     assert table.intern(np.array([710.0]), np.array([20.0]))[0] == a
 
 
+def test_turned_shapes_move_every_disc_by_its_own_turn() -> None:
+    shape = slots_of(["qokar"])[0].shapes[0]
+    turned = moves.turned_shapes([shape], (10.0, 20.0, 30.0, 40.0))[0]
+
+    assert turned.spots == shape.spots
+    for d, (before, after) in enumerate(zip(shape.entry, turned.entry)):
+        assert (before is None) == (after is None)
+        if before is not None:
+            assert (after[0] - before[0]) % 360 == pytest.approx(10.0 * (d + 1))
+
+
 def test_i290_first_four_words_of_f66r_line_5_without_a_move(paper) -> None:
     words = paper[4][:4]
     assert [w.written for w in words] == ["qokeeody", "qokeody", "qokeody", "qokar"]
