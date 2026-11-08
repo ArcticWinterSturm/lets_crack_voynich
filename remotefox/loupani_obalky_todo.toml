@@ -1,0 +1,96 @@
+# loupani_obalky_todo.toml: co se při loupání obálky ověřuje dál, zdroj oddílu „Co je další“ stránky
+# remotefox/loupani_obalky.md (píše ji scripts/tools/loupani_obalky.py).
+#
+# [[ukol]]: id (stabilní, LU1…), co (co se ověří, jednou větou), teorie (id z loupani_obalky_teorie.toml), kdo,
+# stav (běží / čeká / navržený / parkuje / nedělá se …), pozn (volitelně, odkud to je; slova agentek, ne jeho).
+# Pořadí položek = pořadí na stránce. Zdroje: dump Opus (c), dump Fable B, 8. 11. 2026 dopoledne.
+
+[[ukol]]
+id = "LU1"
+co = "Zadání čtyři disky: `1|2|3|4` do výchozích seskupení, řešič tahů (volný režim a krok), u každého slova stav kola (pod nití, u zobáčku), test nástroje na dvou plantech, ukázka f66r ř. 5 a 13 slovo po slovu"
+teorie = ["L14", "L16"]
+kdo = "subagentka (worktree ctyri_disky), zadání Opus"
+stav = "běží od 11:14"
+pozn = "Zadání `voynich-provoz/predavky/zadani_ctyri_disky_2026-11-08.md`."
+
+[[ukol]]
+id = "LU2"
+co = "Krok A z jednoho místa: kandidát „kusy po niti zvenku dovnitř, z každého disku nejvýš jeden“, nebo co ukázka z LU1 ukáže"
+teorie = ["L15", "L16"]
+kdo = "Opus s Fable"
+stav = "čeká na LU1"
+
+[[ukol]]
+id = "LU3"
+co = "Smyčka: krok A beze změny po řádcích f66r, f58r a jeho dalších stránkách; slova napsaná a nenapsaná, kde se láme, krok B s důvodem, A + B o řádek níž"
+teorie = ["L16"]
+kdo = "Opus s Fable"
+stav = "čeká na LU2"
+
+[[ukol]]
+id = "LU4"
+co = "Na přechodu řádku zůstane natočený disk s položkou, ze které se opisuje (r4 s `oteeody`), a točí se jen ostatní: ř. 6 f66r s δ r4 z ř. 5 a volnými δ r2, δ r3 proti slovům rozdaným mezi řádky"
+teorie = ["L25", "L14"]
+kdo = "Opus (návrh 11:23), Fable oponuje"
+stav = "navržený"
+pozn = "Zkouška nástrojem čtyř disků z LU1."
+
+[[ukol]]
+id = "LU5"
+co = "Inventář prasklin na jeho osmi stránkách: token, který žádné přerozdělení mezer nesloží ze slov knihy, a token, který pod `1|2|3|4` nejde z jedné polohy v žádném dělení; třídy podle kostry"
+teorie = ["L18", "L19", "L20"]
+kdo = "Fable (v zadání LU1, oddíl 1)"
+stav = "navržený"
+
+[[ukol]]
+id = "LU6"
+co = "Směr závislosti přilepeného glyfu: patří do poloh následujícího slova (nastavení), nebo předchozího (podmíněný opis); případ po případu z obálky"
+teorie = ["L18"]
+kdo = "Fable"
+stav = "navržený"
+pozn = "Výpis slov, ne verdikt."
+
+[[ukol]]
+id = "LU7"
+co = "`p`/`f` na začátku odstavce proti čtvrtině kola (odstavce na `p` ve čtvrtinách 3–4, na `f` v 1–2)"
+teorie = ["L22"]
+kdo = "Fable"
+stav = "navržený"
+pozn = "Výpis, ne verdikt."
+
+[[ukol]]
+id = "LU8"
+co = "Sloupec f66r proti přilepenému glyfu: rovná se přilepený glyf uprostřed řádku znaku sloupce toho řádku?"
+teorie = ["L23"]
+kdo = "Fable"
+stav = "navržený"
+pozn = "Všech 34 znaků sloupce, jen výpis."
+
+[[ukol]]
+id = "LU9"
+co = "`dolarshydor` jako `dolar,<sh>y,do{r|s}` do jeho čtení f66r"
+teorie = ["L20"]
+kdo = "controller"
+stav = "čeká"
+
+[[ukol]]
+id = "LU10"
+co = "Slova, která nejdou ani se čtyřmi disky: co by je napsalo, až bude krok A"
+teorie = ["L19"]
+kdo = "Opus s Fable"
+stav = "čeká na LU2"
+
+[[ukol]]
+id = "LU11"
+co = "Osy na později: posun niti jako jeden tah (všechny polohy čtení naráz), disky naskládané na sobě (`stacked`)"
+teorie = ["L14"]
+kdo = "—"
+stav = "parkuje"
+
+[[ukol]]
+id = "LU12"
+co = "Celá kniha a mapa důvěry v ZL po přepisovatelích"
+teorie = ["L20"]
+kdo = "—"
+stav = "nedělá se"
+pozn = "Jeho 10:58:59 (chat Fable, přepis 55f65e9a) podle dumpu Fable: „na to prcam ted“."

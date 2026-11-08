@@ -1,6 +1,6 @@
 """
 What the site is made of: where it is written, the folders of the menu and which documents lead it and the home page,
-which documents carry the codes of the project, and who writes which pictures. Tests change `ROOT`, `IMAGE_ORIGINS`,
+which documents carry the codes of the project, who writes which pictures and which pages are generated. Tests change `ROOT`, `IMAGE_ORIGINS`, `GENERATED_PAGES`,
 `FOLDER_TITLES`, `MENU_ROOTS` and the order of the menu, so the rest of the package reads them through `config`.
 """
 
@@ -44,6 +44,9 @@ GITHUB_FILE = "https://github.com/Bystroushaak/lets_crack_voynich/blob/main/"
 GITHUB_FOLDER = "https://github.com/Bystroushaak/lets_crack_voynich/tree/main/"
 # Files in git but not on the site: no page, and a link to one leads to GitHub the way a link to data does.
 GIT_ONLY_FILES = {"docs/teorie/README.md"}
+# Pages written from registers before every build: page -> the module whose generate(root) writes it and its pictures
+# (scripts/tools/loupani_obalky.py: remotefox/loupani_obalky.md and images/loupani/ from its two toml registers).
+GENERATED_PAGES = {"remotefox/loupani_obalky.md": "tools.loupani_obalky"}
 
 
 # The menu is a tree of the folders that hold documents, each folder inside the nearest folder above it that is in
@@ -203,6 +206,7 @@ IMAGE_ORIGINS = [
     ("data/plants/rating/sheet_*", "", ["scripts/plants/rating_sheets.py"]),
     ("docs/distributed/korpusy/system.svg", "", ["scripts/figures/system_diagram.py"]),
     ("images/lamac/*", "", ["scripts/figures/lamac_system_figures.py"]),
+    ("images/loupani/*", "", ["scripts/tools/loupani_obalky.py", "scripts/figures/thread_word_figure.py"]),
     ("images/popisky/*", "", ["scripts/figures/label_images.py"]),
     ("images/popisky_opakovane/*", "", ["scripts/figures/label_crops.py"]),
     ("images/cisla/f57v_pasy.jpg", "", ["scripts/figures/ring_strips.py"]),

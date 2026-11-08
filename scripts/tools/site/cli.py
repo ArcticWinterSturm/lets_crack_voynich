@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import logging
 import argparse
+import importlib
 
 from PIL import Image
 
@@ -70,6 +71,13 @@ def main() -> None:
         )
 
 
+def generate_pages() -> None:
+    """Write the pages of config.GENERATED_PAGES (and their pictures) from their registers before the build reads them."""
+    for page, module in config.GENERATED_PAGES.items():
+        done = importlib.import_module(module).generate(config.ROOT)
+        log.info("%s: %s, pictures %d (drawn now %d, stale deleted %d)", page, "written" if done.written else "unchanged", len(done.pictures), done.drawn, len(done.removed))
+
+
 def build(jobs: int = DEFAULT_JOBS, full: bool = False) -> Site:
     """
     Build the whole site and check its links.
@@ -81,6 +89,7 @@ def build(jobs: int = DEFAULT_JOBS, full: bool = False) -> Site:
     Returns:
         The site with its counters and the list of broken references in `broken`.
     """
+    generate_pages()
     cache = BuildCache() if full else BuildCache.load(config.ROOT / CACHE_FILE)
     site = Site(cache=cache, jobs=jobs)
     site.discover_sources()
