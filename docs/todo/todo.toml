@@ -463,3 +463,14 @@ co = "(26. 10.): po 2 až 3 dnech projít jeho stránky proti stolu, FAKTA a rej
 pohled = "6. 11."
 stav = "kdy běžel naposled, není zapsané; nikdo na tom nedělá."
 fakta = []
+
+[[ukol]]
+id = "T153"
+priorita = "P2"
+oddil = "Od RemoteFoxe"
+nazev = "Slova o dvou polohách niti: jaké pravidlo pohybu niti zkoušet"
+remotefox = "8. 11.: „kdyz navrhnes algoritmus ze to nejak otocis, nekam das nit, tak proste to samy musi platit i o radek niz; neni to cely algoritmus, je to posledni layer“"
+co = "(8. 11., I296): u slov o dvou polohách niti (`qo-` = `qo` nebo `qok` z `qokar` + zbytek jinde) nejde natočení disku z dat vyčíst, dokud druhou polohu neváže na první nějaké pravidlo (plant s natočením na odstavec a dvěma polohami na slovo: pravé natočení na 5 z 32 řádků). Jaké pravidlo pohybu niti zkoušet, je otázka pro RemoteFoxe, ne náš nový směr."
+stav = "čeká na RemoteFoxe."
+pohled = "8. 11."
+fakta = ["I296"]

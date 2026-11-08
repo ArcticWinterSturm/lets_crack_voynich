@@ -1,0 +1,11 @@
+# one turn held on every line; one-thread words (clean wlr, whole degrees), null: words dealt among the lines of the page, 1000 draws
+   f66r -30: lines whose best one-thread turns hold it 2 of 32; dealt words 2.87 (share of draws >= observed 0.85)
+   f66r +84: lines whose best one-thread turns hold it 4 of 32; dealt words 4.29 (share of draws >= observed 0.68)
+   f58r -30: lines whose best one-thread turns hold it 2 of 41; dealt words 2.71 (share of draws >= observed 0.80)
+   f58r +84: lines whose best one-thread turns hold it 5 of 41; dealt words 3.67 (share of draws >= observed 0.27)
+
+# the solver (fewest thread positions, clean wlr): lines where the turn is best, against the expectation from the widths of the best ties (sum of width / 360; a random turn)
+   f66r -30 without line 5 (where the turn comes from): best on lines [12, 13] (2), expected 0.34; widths of the best ties 1 to 20 degrees, median 3
+   f66r +84 without line 5 (where the turn comes from): best on lines [2, 6] (2), expected 0.34; widths of the best ties 1 to 20 degrees, median 3
+   f58r -30: best on lines - (0), expected 0.72; widths of the best ties 1 to 46 degrees, median 3
+   f58r +84: best on lines - (0), expected 0.72; widths of the best ties 1 to 46 degrees, median 3

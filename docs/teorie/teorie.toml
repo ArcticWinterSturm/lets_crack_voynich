@@ -607,6 +607,17 @@ poznamka = "7. 11. 2026, pozorování na jednom řádku a pár slovech, bez nuly
 # --- zkoušené: verdikt na prošlé kontrole a čtení podle kanonu ---
 
 [[teorie]]
+id = "nit_prvni_hypoteza"
+text = "První hypotéza o posledním layeru (Fable 8. 11., ne jeho): nit protne naráz prstenec 1 a vnitřní prstenec 3 nebo 4, z vnějšího prstence se opíše levý řez, z vnitřního pravý; žvatlání (`qokeeody qokeody`) je vedlejší účinek malého pohybu niti; slova `ch-` a `sh-` vznikají jinou operací."
+kdo = "agent"
+stav = "zkouseno"
+verdikt = "po částech: levý řez z vnějšího a pravý z vnitřního prstence jako pravidlo stránky ne (I296; f66r r1 levý 58 / pravý 51, r3 52 / 29, plant 219 z 240), zrcadlo po rodinách (`qo-` = r1 levý + r3/r4 pravý, `ch-` obráceně) zůstává jako vlastnost položek; žvatlání jako malý pohyb niti ne (f66r 10 dvojic nic; zdvojená sousední slova sdílejí nit 0,777 proti 0,805 u týchž dvojic z jiných řádků); `ch-`/`sh-` jako jiná operace netestované, na úrovni slov ji Fable stáhla 8. 11. 02:46"
+fakta = "I296, I297"
+osa = "který prstenec levý / pravý řez, pohyb niti mezi slovy, rodina slova"
+agent = "Fable 8. 11. (stůl `kde_jsme.md`, Teď), ukázka f66r při −24°; zkoušeno nad obálkou s nití celého rukopisu (`data/results/2026-11-08_thread_envelope/README.md`)."
+poznamka = "8. 11. 2026, zápis podle zadání agentky kola s oponenturou Fable."
+
+[[teorie]]
 id = "stavebni_kameny"
 text = "Šifrový text se skládá z kusů, které na f57v stojí jako souvislé úseky prstence, celé položky nebo chůze po řadě."
 kdo = "RemoteFox"

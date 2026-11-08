@@ -634,6 +634,8 @@ def inner_wildcard(lines: list[Line], rows: dict, cuts: frozenset[str]) -> None:
     of its position meets, how far from the edge, and whether the piece is alone at its position."""
     print("\n## inner pieces (wlri) in one simplest solution per line at the line's best turn: where the thread falls in the piece")
     where = collections.Counter()
+    by_size = collections.defaultdict(collections.Counter)
+    expected = collections.Counter()
     alone = 0
     total = 0
     examples = collections.defaultdict(list)
@@ -662,11 +664,18 @@ def inner_wildcard(lines: list[Line], rows: dict, cuts: frozenset[str]) -> None:
                 else:
                     kind = "inside, off the edges"
                 where[kind] += 1
+                by_size[min(size, 5)][kind] += 1
+                if kind != "anywhere in the piece":
+                    expected[min(size, 5)] += (size - 2) / size
                 if len(examples[kind]) < 8:
                     examples[kind].append(f"{line.written[word]}:{envelope.render(spot.letters)} (r{ring_name(spot.ring)} {spot.item}, glyphs {hit} of {size})")
     print(f"   {total} inner pieces; alone at their position (the thread anywhere in their span) {alone}")
     for kind, n in where.most_common():
         print(f"   {kind}: {n}; e.g. {'; '.join(examples[kind])}")
+    print("   by glyphs in the piece (5 = 5 or more); 'inside' expected if the thread fell on a glyph of the piece at random, over the pieces where it does not cover the whole piece ((size - 2) / size a piece)")
+    for size in sorted(by_size):
+        found = by_size[size]
+        print(f"     {size} glyphs: {sum(found.values())} pieces: " + ", ".join(f"{kind} {n}" for kind, n in found.most_common()) + f"; inside expected {expected[size]:.1f}")
 
 
 def single_pieces(lines: list[Line], rows: dict, cuts: frozenset[str]) -> None:

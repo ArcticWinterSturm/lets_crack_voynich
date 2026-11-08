@@ -30,6 +30,8 @@ lines of the checkpoints, 100 draws each:
            kind from different lines of the page at the same turn;
   skip     word types equal to an item with one inner glyph left out, against the glyph left out at random and
            against a wheel whose items have their glyphs shuffled.
+`window` holds one turn on every line of f66r and f58r (I290's -30, and +84): one-thread words against words dealt
+among the lines (1000 draws), the solver's best turns against the widths of their ties.
 
 Run from data/:
   PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/thread_tables.py pool thread_envelope_pool
@@ -332,7 +334,7 @@ def page_modes(types: dict, pages: list[dict], name: str, rng) -> None:
     """
     The pages' best held turns (5-degree bins) against the same with every word type's turns rotated by its own
     random angle (one angle for all occurrences of the type); at the top modes the words that come from one thread
-    there most and their pieces.
+    there most and their pieces, only words whose turns are an arc (a word from one disc does not see the turn).
     """
     import numpy as np
 
@@ -353,7 +355,7 @@ def page_modes(types: dict, pages: list[dict], name: str, rng) -> None:
     for low, n in real.most_common(4):
         chosen = [page for page in pages if int(np.argmax(sum(vec[k] for line in page["lines"] for k in line))) // 5 * 5 - 180 == low]
         delta = low + 2
-        counts = collections.Counter(k for page in chosen for line in page["lines"] for k in line if vec[k][delta + 180])
+        counts = collections.Counter(k for page in chosen for line in page["lines"] for k in line if vec[k][delta + 180] and not vec[k].all())
         shown = []
         for key, count in counts.most_common(8):
             shown.append(f"{types[key]['written']} {count}x = {pieces_at(key, float(delta))}")
@@ -447,21 +449,80 @@ def skip_null(types: dict) -> None:
     print(f"   real wheel: {len(real)} types ({' '.join(sorted(real)[:30])}); the same number of glyphs left out at random places, edges too: {np.mean(random_place):.1f} (max {max(random_place)}); items with their glyphs shuffled: {np.mean(shuffled):.1f} (max {max(shuffled)})")
 
 
+def window(args) -> None:
+    """
+    One turn on every line of a page (I290: -30 from f66r line 5; +84): on the measure of one-thread words, the lines
+    whose best turns hold it against the words of the page dealt among its lines (line lengths kept, args.draws
+    draws); on the solver's measure (fewest thread positions, the rows kept by thread_extract.py) the lines where it is
+    best against the expectation from the widths of the lines' best ties (a random turn; no fair null there).
+    """
+    import numpy as np
+    from pathlib import Path
+
+    types = load_types(args.types)
+    pages = {page["page"]: page for page in page_lines(args.paths)}
+    rng = np.random.default_rng(SEED)
+    print(f"# one turn held on every line; one-thread words (clean wlr, whole degrees), null: words dealt among the lines of the page, {args.draws} draws")
+    for name in args.pages:
+        lines = pages[name]["lines"]
+        vec = {k: types[k]["vec"]["wlr"].astype(int) for line in lines for k in line}
+        flat = [k for line in lines for k in line]
+        sizes = [len(line) for line in lines]
+        for delta in args.deltas:
+            at = int(delta) + 180
+            observed = sum(at in best_set(sum(vec[k] for k in line)) for line in lines)
+            null = []
+            for _ in range(args.draws):
+                order = rng.permutation(len(flat))
+                count, start = 0, 0
+                for size in sizes:
+                    count += at in best_set(sum(vec[flat[i]] for i in order[start : start + size]))
+                    start += size
+                null.append(count)
+            null = np.array(null)
+            print(f"   {name} {delta:+.0f}: lines whose best one-thread turns hold it {observed} of {len(lines)}; dealt words {null.mean():.2f} (share of draws >= observed {(null >= observed).mean():.2f})")
+    print("\n# the solver (fewest thread positions, clean wlr): lines where the turn is best, against the expectation from the widths of the best ties (sum of width / 360; a random turn)")
+    for name in args.pages:
+        path = Path(args.solver) / f"{name}_manuscript_wlr.json"
+        rows = json.loads(path.read_text())
+        for delta in args.deltas:
+            best_lines, expected, widths = [], 0.0, []
+            for number, found in sorted(rows.items(), key=lambda kv: int(kv[0])):
+                least = min((skipped, positions) for _, positions, skipped in found)
+                best = [d for d, positions, skipped in found if (skipped, positions) == least]
+                widths.append(len(best))
+                if int(number) == args.source_line and name == args.source_page:
+                    continue
+                expected += len(best) / 360
+                if delta in best:
+                    best_lines.append(int(number))
+            source = f" without line {args.source_line} (where the turn comes from)" if name == args.source_page else ""
+            print(f"   {name} {delta:+.0f}{source}: best on lines {best_lines or '-'} ({len(best_lines)}), expected {expected:.2f}; widths of the best ties {min(widths)} to {max(widths)} degrees, median {int(np.median(widths))}")
+
+
 def main() -> None:
     import argparse
 
     p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    p.add_argument("command", choices=("pool", "types", "nulls"))
+    p.add_argument("command", choices=("pool", "types", "nulls", "window"))
     p.add_argument("paths", nargs="+")
     p.add_argument("--out")
     p.add_argument("--part", type=int, default=0)
     p.add_argument("--parts", type=int, default=1)
     p.add_argument("--types", nargs="*", default=[])
+    p.add_argument("--pages", nargs="*", default=["f66r", "f58r"])
+    p.add_argument("--deltas", nargs="*", type=float, default=[-30.0, 84.0])
+    p.add_argument("--draws", type=int, default=1000)
+    p.add_argument("--solver", default="results/2026-11-08_thread_envelope/solver")
+    p.add_argument("--source-page", default="f66r")
+    p.add_argument("--source-line", type=int, default=5)
     args = p.parse_args()
     if args.command == "pool":
         pool_report(args.paths)
     elif args.command == "types":
         clean_types(args)
+    elif args.command == "window":
+        window(args)
     else:
         nulls(args)
 
