@@ -308,7 +308,7 @@ def run(args: argparse.Namespace) -> None:
     def checkpoint() -> None:
         if path is None:
             return
-        data = gzip.compress(json.dumps(record, separators=(",", ":")).encode())
+        data = json.dumps(record, separators=(",", ":")).encode()
         path.write_bytes(data)
         if args.job is not None:
             job.push_checkpoint_bytes(report.job_name(path), data, force=True)
