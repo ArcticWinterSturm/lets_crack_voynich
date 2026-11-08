@@ -6,14 +6,12 @@ correcting the whole ZL transcription. One file per page, remotefox/cteni/<page>
 
 Question: none; this writes a starting point for a human reading, not a measure. No null, no check.
 
-The reading of every word goes through canon_alphabet.unit_readings with the benches of the reading before 7 Nov
-2026 (sh_bench, ch_bench: the notation of his files, which page_readings turns back into EVA, so a template stays
-what it was; the canon of today reads {ee} as the sign ch and {e[s|r|d]e} as the sign sh), the alternatives kept
-per unit and written compactly:
+The reading of every word goes through canon_alphabet.unit_readings (ch and sh signs of the wheel, the canon of
+today), the alternatives kept per unit and written compactly; page_readings turns the notation back into EVA:
 
-    ch -> {ee} (a bench, one unit; a bare ee is two e); bench gallows (ckh, cth, cph, cfh) -> {kee|eke|eek} etc.; sh -> {e[s|r|d]e} (nine readings: s, r or d,
-    any order in the bench); bare c before a gallows -> {et|tee|ete|eet}; the a family (aiin, ain, air, ar, al, am)
-    as written, one sign; runs of i -> i; g -> m, j -> d, b -> in, u -> an, bare h and c -> e
+    ch, sh as written (one unit each; a bare ee is two e); bench gallows ckh, cth, cph, cfh and a bare c before a
+    gallows (ck, ct, cp, cf, the begun bench) as written; the a family (aiin, ain, air, ar, al, am) as written, one
+    sign; runs of i -> i; g -> m, j -> d, b -> in, u -> an, bare h and c -> e
 
 ZL markup: [a:b] -> {a|b} on the units where the variants differ; ch' -> sh (the wheel's transcription writes ch'
 where the scan has sh, remotefox_abeceda.md); ligature braces and apostrophes dropped, noted; ? (a glyph ZL could
@@ -39,8 +37,8 @@ from q_marker import LOCUS
 from q_marker import tokenize
 from q_marker import PAGE_HEADER
 from canon_alphabet import ORDERS
+from canon_alphabet import GALLOWS
 from canon_alphabet import bench_with
-from canon_alphabet import SH_LETTERS
 from canon_alphabet import PRIVATE_USE
 from canon_alphabet import unit_readings
 
@@ -48,7 +46,6 @@ SOURCE = Path("ZL3b-n.txt")
 OUT = Path("../remotefox/cteni")
 PIECE = re.compile(r"<![^>]*>|<[-~]>|<[^>]*>|[.,]|[^.,<]+")
 ZL_ALTERNATIVE = re.compile(r"\[([^\]]*)\]")
-SH_SET = frozenset(r for x in SH_LETTERS for r in bench_with(x, ORDERS))
 DRAWING = " / "
 COMMENTS = {"N": "sever růžice", "E": "východ růžice", "S": "jih růžice", "W": "západ růžice", "raised": "ZL: zvednuté nad řádek", "corr?": "ZL: možná opravené", "rare 'ed' in A language": "ZL: e+d je v jazyce A vzácné", "cf f57v seq.": "ZL: srovnej s řadou na f57v", "cf f57v?": "ZL: srovnej s f57v?"}
 CLOCK = re.compile(r"\d\d:\d\d")
@@ -69,8 +66,8 @@ SCANS = {
 
 HEADER = """\
 # Čtení {page} ze skenu: tvoje čtení, zlatý standard. Výchozí text je strojový převod přepisu ZL do abecedy kola, ne pravda. Nic se odsud nepřepisuje automaticky; soubor se načte, až to řekneš.
-{scan}# Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {{kee|eke|eek}} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
-# Zápis: {{ee}} = v ZL ch, čteno jako lavice ee (HYPOTÉZA: ch = ee, ne jisté); ee bez závorek = dvě samostatná e; {{e[s|r|d]e}} = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {{kee|eke|eek}} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
+{scan}# Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {{a|o}} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
+# Zápis: ch a sh = znaky kola, každý jeden znak; ee = dvě samostatná e; ckh, cth, cph, cfh = lavice s vysokým znakem; ck, ct, cp, cf = holé c před vysokým znakem (načatá lavice); holé c ani h se nepíše; a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
 # Dál: běh čárek mimo rodinu a = i; m místo g, d místo j, in místo b, an místo u, e místo holého h a c; r a s, f a p drženo zvlášť, jak píše ZL (r/s ověř podle skenu).
 # Mezera = mezera mezi slovy, čárka = nejistá mezera (jako v ZL), / = přerušení kresbou, _ = znak, který ZL nepřečetl, (169) = očíslovaný znak jako na kole.
 """
@@ -170,7 +167,7 @@ def render_word(written: str) -> tuple[str, list[str]]:
     if "{" in written:
         notes.append("v ZL spojené tahy")
     if "ch'" in written:
-        notes.append("v ZL lavice s čárkou, čteno jako {e[s|r|d]e}")
+        notes.append("v ZL lavice s čárkou, čteno jako sh")
     elif "'" in written:
         notes.append("v ZL čárka nad znakem, vynechána")
     written = written.replace("ch'", "sh")
@@ -181,7 +178,7 @@ def render_word(written: str) -> tuple[str, list[str]]:
         variant = pattern
         for choice in picked:
             variant = variant.replace("\0", choice, 1)
-        variants.append([render_unit(unit) for unit in unit_readings(variant, sh_bench=True, ch_bench=True)])
+        variants.append([render_unit(unit) for unit in unit_readings(variant)])
     reading = join_variants(variants)
     if len({"".join(v) for v in variants}) > 1:
         notes.append("ZL váhá")
@@ -204,10 +201,11 @@ def join_variants(variants: list[list[str]]) -> str:
 
 
 def render_unit(readings: tuple[tuple[str, ...], ...]) -> str:
-    if frozenset(readings) == SH_SET:
-        return "{e[s|r|d]e}"
-    if readings == (("e", "e"),):
-        return "{ee}"
+    for g in GALLOWS:
+        if readings == bench_with(g, ORDERS):
+            return f"c{g}h"
+        if readings == (("e", g), *bench_with(g, ORDERS)):
+            return f"c{g}"
     shown = ["".join(render_glyph(g) for g in reading) for reading in readings]
     return shown[0] if len(shown) == 1 else "{" + "|".join(shown) + "}"
 

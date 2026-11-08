@@ -173,7 +173,7 @@ def code(symbol: str) -> str:
 
 
 def render(written: str, hook: bool) -> str:
-    """A written word in the wheel's alphabet, alternatives in braces as in remotefox/cteni (sh as {e[s|r|d]e})."""
+    """A written word in the wheel's alphabet, alternatives in braces (sh as {e[s|r|d]e}, the notation of remotefox/cteni before 8 Nov 2026)."""
     nine = set(r for x in canon.SH_LETTERS for r in canon.bench_with(x))
     out = []
     for slot in canon.unit_readings(written, rs_hook=hook):

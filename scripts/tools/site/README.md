@@ -14,7 +14,7 @@ Build je přírůstkový. Odkaz na neexistující cíl (markdown odkaz, obrázek
 
 | modul | co dělá |
 |---|---|
-| `cli.py` | `main()` (argumenty, souhrn, chyba buildu) a `build()` (pořadí kroků) |
+| `cli.py` | `main()` (argumenty, souhrn, chyba buildu) a `build()` (pořadí kroků; jako první napíše stránky `config.GENERATED_PAGES` z jejich rejstříků, dnes `remotefox/loupani_obalky.md` skriptem `scripts/tools/loupani_obalky.py`) |
 | `site.py` | `Site`: stav celého webu a nalezení souborů projektu; skládá se z tříd modulů níž |
 | `config.py` | co web tvoří: kam se píše, menu, dlaždice domovské stránky, dokumenty s kódy projektu, kdo kreslí které obrázky |
 | `paths.py` | cesty projektu a webu, slugy, velikosti a časy |

@@ -76,22 +76,43 @@ def test_f49v_his_reading_against_zl():
 
 def test_the_notation():
     word = pr.parse_word
-    assert word("{ee}").variants == ("ch",)
+    assert word("ch").variants == ("ch",)
     assert word("ee").units() == [(("e",),), (("e",),)]
-    assert word("k{e[s|r|d]e}o").eva == "ksho"
-    assert word("{kee|eke|eek}y").eva == "ckhy"
-    assert word("{tee|ete|eet}").eva == "cth"
-    assert word("{et|tee|ete|eet}").eva == "ct"
+    assert word("ksho").eva == "ksho"
+    assert word("ckhy").eva == "ckhy"
+    assert word("cth").eva == "cth"
+    assert word("ctchy").eva == "ctchy"
+    assert word("schoctsh").eva == "schoctsh"
     assert word("q{sa|so|a}k").variants == ("qsak", "qsok", "qak")
-    assert word("k{a|{ee}}ody").variants == ("kaody", "kchody")
+    assert word("k{a|ch}ody").variants == ("kaody", "kchody")
+    assert word("{sh|ch}{ckh|cth}").variants == ("shckh", "shcth", "chckh", "chcth")
     assert word("x{a|nic}").variants == ("xa", "x")
     assert word("(243)").eva == "@243;"
     assert word("_o").eva == "?o"
     assert word("dain?").uncertain and word("dain?").eva == "dain"
-    with pytest.raises(ValueError):
-        word("cho")
-    with pytest.raises(ValueError):
-        word("{ee")
+    for wrong in ("co", "ho", "kh", "c{h|o}", "{ee"):
+        with pytest.raises(ValueError):
+            word(wrong)
+
+
+@pytest.mark.parametrize("old, new", [("{ee}", "ch"), ("{e[s|r|d]e}", "sh"), ("{kee|eke|eek}", "ckh"), ("{eet|tee|ete}", "cth"), ("{et|tee|ete|eet}", "ct"), ("{fee|efe|eef|_}", "cfh")])
+def test_the_bench_forms_before_8_nov_are_refused(old, new):
+    """RemoteFox 8 Nov 2026: the benches are written as the signs (ch, sh, cth ...), the braced forms were October's hypothesis."""
+    for unsure in ("zl", *pr.UNSURE):
+        with pytest.raises(ValueError, match=f"write {new}$"):
+            pr.parse_word(f"o{old}y", unsure)
+        with pytest.raises(ValueError, match=f"write {new}$"):
+            pr.parse_word(f"o{{a|{old}}}y", unsure)
+
+
+def test_a_file_with_an_old_bench_form_is_refused():
+    page = pr.READ_BY_REMOTEFOX[0]
+    text = (pr.READINGS_DIR / f"{page}.txt").read_text(encoding="utf-8")
+    first = next(line for line in text.splitlines() if "\t" in line and not line.startswith("#"))
+    locus, body = first.split("\t")[:2]
+    old = text.replace(first, f"{locus}\t{{ee}}{body}", 1)
+    with pytest.raises(ValueError, match=f"^{re.escape(locus)}: .*write ch$"):
+        pr.parse_page(page, old, pr.zl_kinds(page), "defined")
 
 
 def test_an_underscore_in_braces_on_his_page_defined_or_wildcard():
@@ -122,7 +143,7 @@ def test_an_underscore_in_braces_on_his_page_defined_or_wildcard():
 
 
 def test_separators_of_a_line():
-    words, spaces = pr.parse_line("qokeol,{ee}okeeody otol / dy")
+    words, spaces = pr.parse_line("qokeol,chokeeody otol / dy")
     assert [w.eva for w in words] == ["qokeol", "chokeeody", "otol", "dy"]
     assert spaces == ("|", ",", " ", "/", "|")
     assert pr.ReadLine("f.1", "P", words, spaces, "").zl_text() == "qokeol,chokeeody.otol<->dy"
@@ -130,9 +151,9 @@ def test_separators_of_a_line():
 
 @pytest.mark.skipif("bench_e" not in inspect.signature(unit_readings).parameters, reason="the canon has no bench switch")
 def test_the_bench_switch_of_the_canon_passes_through():
-    assert pr.parse_word("{ee}o").units(ch_bench=True, bench_e=True)[0] == (("e", "e"), ("e",))
+    assert pr.parse_word("cho").units(ch_bench=True, bench_e=True)[0] == (("e", "e"), ("e",))
     assert pr.parse_word("eeo").units(ch_bench=True, bench_e=True)[0] == (("e",),)
-    assert pr.parse_word("{ee}o").units()[0] == (("ch",),)
+    assert pr.parse_word("cho").units()[0] == (("ch",),)
 
 
 def test_corpus_takes_his_pages_and_keeps_every_other_row(zl_reading):

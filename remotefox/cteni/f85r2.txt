@@ -1,36 +1,36 @@
 # Čtení f85r2 ze skenu: tvoje čtení, zlatý standard. Výchozí text je strojový převod přepisu ZL do abecedy kola, ne pravda. Nic se odsud nepřepisuje automaticky; soubor se načte, až to řekneš.
 # Sken: http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/c_85r_part_86v_part_part_of_85_86_foldout.jpg.html
-# Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {kee|eke|eek} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
-# Zápis: {ee} = v ZL ch, čteno jako lavice ee (HYPOTÉZA: ch = ee, ne jisté); ee bez závorek = dvě samostatná e; {e[s|r|d]e} = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {kee|eke|eek} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
+# Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {a|o} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
+# Zápis: ch a sh = znaky kola, každý jeden znak; ee = dvě samostatná e; ckh, cth, cph, cfh = lavice s vysokým znakem; ck, ct, cp, cf = holé c před vysokým znakem (načatá lavice); holé c ani h se nepíše; a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
 # Dál: běh čárek mimo rodinu a = i; m místo g, d místo j, in místo b, an místo u, e místo holého h a c; r a s, f a p drženo zvlášť, jak píše ZL (r/s ověř podle skenu).
 # Mezera = mezera mezi slovy, čárka = nejistá mezera (jako v ZL), / = přerušení kresbou, _ = znak, který ZL nepřečetl, (169) = očíslovaný znak jako na kole.
 
-f85r2.1	odeedy otedy opaees ar {ee}{tee|ete|eet}y ot{ee}dy otody otar {ee}epaiin otodar otodaiin opaiin otaiin qop{ee}as ot{ee}edy olkaiin odar aloees ot{ee}edy qotedaiin odar o{tee|ete|eet}ody {e[s|r|d]e}edaiin olaiin olfor daiin ol lke{ee}{{ee}|_} os aiin oteedy dar otees opaiin {ee}{pee|epe|eep}dar	# text v kruhu; kruh začíná na 09:00; slovo 28: ZL váhá
+f85r2.1	odeedy otedy opaees ar chcthy otchdy otody otar chepaiin otodar otodaiin opaiin otaiin qopchas otchedy olkaiin odar aloees otchedy qotedaiin odar octhody shedaiin olaiin olfor daiin ol lkech{ch|_} os aiin oteedy dar otees opaiin chcphdar	# text v kruhu; kruh začíná na 09:00; slovo 28: ZL váhá
 
-f85r2.2	sain or or,aiin op{ee}dy	# sever růžice
-f85r2.3	qotor {e[s|r|d]e}eedy {e[s|r|d]e}odaiin olfar,ary	# sever růžice
-f85r2.4	dair {e[s|r|d]e}eo oraiin {ee}ol,daiin	# sever růžice
-f85r2.5	o{kee|eke|eek}dar olkar {e[s|r|d]e}oral	# sever růžice
+f85r2.2	sain or or,aiin opchdy	# sever růžice
+f85r2.3	qotor sheedy shodaiin olfar,ary	# sever růžice
+f85r2.4	dair sheo oraiin chol,daiin	# sever růžice
+f85r2.5	ockhdar olkar shoral	# sever růžice
 f85r2.6	roseer	# sever růžice
 
-f85r2.7	p{ee}edeey olkey qokedy {e[s|r|d]e}eos f{ee}eey	# východ růžice
-f85r2.8	ot{ee}edy {ee}otey qo{tee|ete|eet}ey oteey ol oloqorain	# východ růžice
-f85r2.9	daiin qotaiin t{ee}edy otedy qot{ee}dy {ee}{kee|eke|eek}ey	# východ růžice
-f85r2.10	yt{ee}edy,qodar qotedar qokar qot{ee}d qotom	# východ růžice
-f85r2.11	sois,aiin {e[s|r|d]e}edaiin {ee}okeom	# východ růžice; slovo 4: v ZL spojené tahy
+f85r2.7	pchedeey olkey qokedy sheos fcheey	# východ růžice
+f85r2.8	otchedy chotey qocthey oteey ol oloqorain	# východ růžice
+f85r2.9	daiin qotaiin tchedy otedy qotchdy chckhey	# východ růžice
+f85r2.10	ytchedy,qodar qotedar qokar qotchd qotom	# východ růžice
+f85r2.11	sois,aiin shedaiin chokeom	# východ růžice; slovo 4: v ZL spojené tahy
 
-f85r2.12	ot{ee}s {e[s|r|d]e}edor {ee}ey,sorain	# jih růžice
-f85r2.13	or {e[s|r|d]e}edy tedy sodaiiin {ee}y	# jih růžice
-f85r2.14	ytedar {ee}z{s|r} aiin arody	# jih růžice; slovo 2: ZL váhá
-f85r2.15	yp{e[s|r|d]e}edy dar {ee}edy or,am	# jih růžice
-f85r2.16	oteey qodaiin odain an {ee}ey	# jih růžice
+f85r2.12	otchs shedor chey,sorain	# jih růžice
+f85r2.13	or shedy tedy sodaiiin chy	# jih růžice
+f85r2.14	ytedar chz{s|r} aiin arody	# jih růžice; slovo 2: ZL váhá
+f85r2.15	ypshedy dar chedy or,am	# jih růžice
+f85r2.16	oteey qodaiin odain an chey	# jih růžice
 f85r2.17	orar oldar ain	# jih růžice
 
-f85r2.18	okees olaiin qokal {ee}dy sary	# západ růžice
-f85r2.19	qok{e[s|r|d]e}edy qodain {ee}{kee|eke|eek}y ykeedy {ee}edy	# západ růžice
-f85r2.20	or,aiin {kee|eke|eek}ed{a|y} or ain ol{ee}ey qokal {e[s|r|d]e}edy	# západ růžice; slovo 3: ZL váhá
-f85r2.21	qokeody qoekedy dody {e[s|r|d]e}edy qodaiin	# západ růžice
-f85r2.22	los,ar {e[s|r|d]e}edy qok{e[s|r|d]e}ey qose_y or aiin,om	# západ růžice
-f85r2.23	ol l{ee}eol {ee}ol ol {e[s|r|d]e}eoly	# západ růžice
+f85r2.18	okees olaiin qokal chdy sary	# západ růžice
+f85r2.19	qokshedy qodain chckhy ykeedy chedy	# západ růžice
+f85r2.20	or,aiin ckhed{a|y} or ain olchey qokal shedy	# západ růžice; slovo 3: ZL váhá
+f85r2.21	qokeody qoekedy dody shedy qodaiin	# západ růžice
+f85r2.22	los,ar shedy qokshey qose_y or aiin,om	# západ růžice
+f85r2.23	ol lcheol chol ol sheoly	# západ růžice
 
-f85r2.24	okees o{ee}ar oted{or|ar} o{ee}edy otody ol{ee}edy oteedo ar or airol otees ar aram	# text v kruhu; kruh začíná na 09:30; slovo 3: ZL váhá
+f85r2.24	okees ochar oted{or|ar} ochedy otody olchedy oteedo ar or airol otees ar aram	# text v kruhu; kruh začíná na 09:30; slovo 3: ZL váhá
