@@ -270,6 +270,7 @@ SCRIPTS = {
     "short_programs_f66rcol:": "bruteforcers/short_programs/short_programs_f66rcol.py",
     "short_programs_tworot:": "bruteforcers/short_programs/short_programs_tworot.py",
     "short_programs_wordgrammar:": "bruteforcers/short_programs/short_programs_wordgrammar.py",
+    "thread_envelope:": "bruteforcers/thread_envelope/thread_envelope.py",
 }
 PROGRAMS = tuple(prefix.removesuffix(":") for prefix in SCRIPTS)
 PROGRAMS_FILE = Path(os.environ.get("VOYNICH_PROGRAMS", "wheel_programs_list.jsonl"))

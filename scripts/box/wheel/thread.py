@@ -397,10 +397,11 @@ class Region:
         return out
 
 
-def compositions(variant: envelope.Variant, cuts: frozenset[str] = ALL_CUTS, mode: str = envelope.MODE, rings: tuple[int, ...] = RINGS) -> list[Composition]:
+def compositions(variant: envelope.Variant, cuts: frozenset[str] = ALL_CUTS, mode: str = envelope.MODE, rings: tuple[int, ...] = RINGS, groupings: tuple[str, ...] = GROUPINGS) -> list[Composition]:
     """
-    Every decomposition of a variant whose pieces can lie under one thread in some grouping of GROUPINGS: one item
-    once, per disc of 1|2|3|4 a common interval (necessary for every grouping; Composition.discs says which).
+    Every decomposition of a variant whose pieces can lie under one thread in some grouping of `groupings` (default
+    all of GROUPINGS): pieces of one item only without common glyphs, per disc a common interval (Composition.discs
+    says which grouping).
     """
     letters = variant.letters
     size = len(letters)
@@ -420,7 +421,7 @@ def compositions(variant: envelope.Variant, cuts: frozenset[str] = ALL_CUTS, mod
             if common is None:
                 continue
             narrowed = basic[:disc] + (common,) + basic[disc + 1 :]
-            if not any(grouped(narrowed, grouping) for grouping in GROUPINGS):
+            if not any(grouped(narrowed, grouping) for grouping in groupings):
                 continue
             walk(end, bounds + (end,), chosen + (spot,), narrowed)
 
@@ -535,41 +536,52 @@ def placed_arc(spot: Spot, grouping: str, turns: tuple[float, ...]) -> Arc:
     return spot.arc if disc == 0 else shifted(spot.arc, turns[disc - 1])
 
 
-def advance(before: States, variants: tuple[envelope.Variant, ...], grouping: str, turns: tuple[float, ...], cuts: frozenset[str], word: int = 0, keep_path: bool = False, only=None, rings: tuple[int, ...] = RINGS) -> States:
+def advance(before: States, variants: tuple[envelope.Variant, ...], grouping: str, turns: tuple[float, ...], cuts: frozenset[str], word: int = 0, keep_path: bool = False, only=None, rings: tuple[int, ...] = RINGS, stay: bool | None = None) -> States:
     """
     The states after one more word: over every variant and decomposition, every spot of every piece; the thread may
     stay from the word before (items reset at the word boundary). only(variant, bounds_so_far, piece_index, spot)
-    restricts the word's pieces (for conditioning).
+    restricts the word's pieces (for conditioning); stay True: the thread must stay from the word before for the
+    first piece, False: the word starts at a new position.
     """
-    entering = [State(state.common, frozenset(), state.path) for state in before.states]
+    entering = [State(None if stay is False else state.common, frozenset(), state.path) for state in before.states]
     after = States(INFINITE, [])
     for variant in variants:
         size = len(variant.letters)
+        options = variant_options(variant.letters, variant.edges, cuts, rings, grouping, turns)
         at: dict[int, States] = {0: States(before.count, entering)}
         for start in range(size):
             here = at.get(start)
             if here is None or not here.states:
                 continue
-            for end in variant.edges[start]:
-                for spot in spots(variant.letters[start:end], cuts, rings=rings):
-                    if only is not None and not only(variant, start, end, spot):
+            for end, spot, placed in options[start]:
+                if only is not None and not only(variant, start, end, spot):
+                    continue
+                there = at.setdefault(end, States(INFINITE, []))
+                for state in here.states:
+                    step = (word, variant.number, start, end, spot) if keep_path else None
+                    common = None if clashes(spot, state.items) else meet(state.common, placed)
+                    if stay and start == 0 and (state.common is None or common is None):
                         continue
-                    placed = placed_arc(spot, grouping, turns)
-                    there = at.setdefault(end, States(INFINITE, []))
-                    for state in here.states:
-                        step = (word, variant.number, start, end, spot) if keep_path else None
-                        common = None if clashes(spot, state.items) else meet(state.common, placed)
-                        if state.common is not None and common is not None:
-                            path = state.path + ((step, False),) if keep_path else ()
-                            there.add(here.count, State(common, state.items | {spot.key}, path))
-                        else:
-                            path = state.path + ((step, True),) if keep_path else ()
-                            there.add(here.count + 1, State(placed, frozenset({spot.key}), path))
+                    if state.common is not None and common is not None:
+                        path = state.path + ((step, False),) if keep_path else ()
+                        there.add(here.count, State(common, state.items | {spot.key}, path))
+                    else:
+                        path = state.path + ((step, True),) if keep_path else ()
+                        there.add(here.count + 1, State(placed, frozenset({spot.key}), path))
         done = at.get(size)
         if done is not None:
             for state in done.states:
                 after.add(done.count, state)
     return after
+
+
+@functools.lru_cache(maxsize=4096)
+def variant_options(letters: tuple[str, ...], edges: tuple[tuple[int, ...], ...], cuts: frozenset[str], rings: tuple[int, ...], grouping: str, turns: tuple[float, ...]) -> tuple[tuple[tuple[int, Spot, Arc], ...], ...]:
+    """Per position of a variant: every (end, spot, interval placed at the turns) its pieces offer."""
+    return tuple(
+        tuple((end, spot, placed_arc(spot, grouping, turns)) for end in edges[start] for spot in spots(letters[start:end], cuts, rings=rings))
+        for start in range(len(letters))
+    )
 
 
 def fewest_positions(variants: tuple[envelope.Variant, ...], grouping: str = "12|34", turns: tuple[float, ...] = (0.0,), cuts: frozenset[str] = PROTOTYPE_CUTS, rings: tuple[int, ...] = RINGS) -> int | None:
@@ -784,3 +796,53 @@ def two_turn_raster(regions: list[tuple[Arc | None, Arc | None, Arc | None]], st
             else:
                 out[k, grid_indices(common[0] - d2[1], common[1] - d2[0], step)] = True
     return out
+
+
+def forward(line: list[tuple[envelope.Variant, ...]], grouping: str = "12|34", turns: tuple[float, ...] = (0.0,), cuts: frozenset[str] = PROTOTYPE_CUTS, rings: tuple[int, ...] = RINGS) -> list[States]:
+    """The states before every word of a line and after the last (len + 1); a word without decomposition passes them."""
+    out = [start_states()]
+    for k, variants in enumerate(line):
+        after = advance(out[-1], variants, grouping, turns, cuts, k, rings=rings)
+        out.append(after if after.states else out[-1])
+    return out
+
+
+def optimum_with(line: list[tuple[envelope.Variant, ...]], states: list[States], at: int, grouping: str, turns: tuple[float, ...], cuts: frozenset[str], only=None, stay: bool | None = None, rings: tuple[int, ...] = RINGS) -> int | None:
+    """The fewest positions of the line when word `at` is restricted (only, stay); None when it cannot be spelled so."""
+    current = advance(states[at], line[at], grouping, turns, cuts, at, only=only, rings=rings, stay=stay)
+    if not current.states:
+        return None
+    for k in range(at + 1, len(line)):
+        after = advance(current, line[k], grouping, turns, cuts, k, rings=rings)
+        if after.states:
+            current = after
+    return current.count
+
+
+def positions(path: tuple, grouping: str = "12|34", turns: tuple[float, ...] = (0.0,)) -> list[dict]:
+    """
+    The positions of the thread along a path of line_walk(keep_path=True): per position the common arc of theta, the
+    places of the row under it (drawn register) and its pieces (word, letters span, spot).
+    """
+    out: list[dict] = []
+    for step, new in path:
+        word, variant, start, end, spot = step
+        placed = placed_arc(spot, grouping, turns)
+        if new or not out:
+            out.append({"theta": placed, "pieces": []})
+        else:
+            out[-1]["theta"] = meet(out[-1]["theta"], placed)
+        out[-1]["pieces"].append((word, variant, start, end, spot))
+    for position in out:
+        position["row"] = row_names(position["theta"])
+    return out
+
+
+def row_names(theta: Arc) -> list[str]:
+    """The places of the row under an arc of theta; in a gap between places the nearest, marked ~."""
+    under = row_under(theta)
+    if under:
+        return [row_place(p) for p in under]
+    middle = (theta[0] + (theta[1] - theta[0]) / 2) % 360
+    nearest = min(range(data.ROW_ITEMS), key=lambda p: min(abs(signed(middle - edge)) for edge in (data.row()[p].start, data.row()[p].end)))
+    return [f"~{row_place(nearest)}"]
