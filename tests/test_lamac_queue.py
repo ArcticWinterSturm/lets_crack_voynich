@@ -54,6 +54,7 @@ def test_a_line_without_a_known_prefix_goes_to_the_dlq_and_is_never_launched(dat
 def test_job_name_families():
     assert queue.job_name(["teorie:", "--open", "2", "--out", "13", "--state", "pageline", "--lang", "ofr", "--sample", "6"]) == "teorie_o2_v13_pageline_s6_ofr"
     assert queue.job_name(["hruba:", "--shard", "3", "--shards", "8", "--lang", "italianmed"]) == "hruba_3of8_italianmed"
+    assert queue.job_name(["thread_envelope:", "run", "--part", "7", "--parts", "40", "--job", "thread_envelope_0007"]) == "thread_envelope_0007"
     assert queue.job_name(["jadro:", "--unit", "syllable", "--lang", "ofr"]) == "jadro_syllable_ofr"
     assert queue.job_name(["verdict:", "--test", "read", "--program", "k3 prev whole + next next proj_above", "--job", "verdict_A_page_latin_00", "--lang", "latin"]) == "verdict_A_page_latin_00"
     assert "verdict:" not in queue.SCRIPTS
