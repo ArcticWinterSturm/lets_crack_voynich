@@ -35,6 +35,14 @@ Plant     --text plant_paragraph | plant_line: the f66r layout (lines, paragraph
           from elsewhere, a piece dropped), no filler. On the first the turn of the paragraph, the cut rule and the
           carry-over to the next line must come out; on the second the carry-over must not.
 
+Addendum (8 Nov 05:31, --task): one piece of an item at a thread (clean); i290 = the turn -30 of f66r line 5
+carried unchanged to every line (positions, rank among 360 degrees, one-thread words; the lines where it is best word
+by word); inner = where the thread falls inside an inner piece of a simplest solution (wlri; anywhere = a wildcard);
+single = the one-letter pieces of the simplest solutions (glyph, ring, cut, place in the word; ring 2 = the sign the
+thread points at; a-family cuts apart); plant_h1 = H1 twice on a plant (--text plant_two: two positions a word), by
+one-thread words and by the solver's fewest positions; twodisc = 12|34 against two turning discs on one 2-degree
+grid. The solver's rows are kept in --cache.
+
 No verdict, no coverage threshold: a reading of the data.
 
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/thread_extract.py --page f66r [--text manuscript|plant_paragraph|plant_line] [--variants wlr,wlri] > results/2026-11-08_thread_envelope/thread_extract_f66r_run.txt
@@ -62,7 +70,9 @@ SEED = 8_11_2026
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
     p.add_argument("--page", default="f66r")
-    p.add_argument("--text", choices=("manuscript", "plant_paragraph", "plant_line"), default="manuscript")
+    p.add_argument("--text", choices=("manuscript", "plant_paragraph", "plant_line", "plant_two"), default="manuscript")
+    p.add_argument("--task", choices=("report", "i290", "inner", "single", "plant_h1", "twodisc"), default="report")
+    p.add_argument("--cache", default="results/2026-11-08_thread_envelope/solver", help="folder of the solver's rows per page, text and cuts")
     p.add_argument("--variants", default="wlr,wlri")
     p.add_argument("--lines", default="", help="the demo lines (1-based, comma separated): what holds in every simplest solution")
     p.add_argument("--paragraph", type=int, default=0, help="the demo lines are the lines of this paragraph (1-based)")
@@ -240,10 +250,10 @@ def ring_name(ring: int) -> str:
     return {data.CENTRE_RING: "c", data.OUTSIDE_RING: "o"}.get(ring, str(ring))
 
 
-def show_line(line: Line, cuts: frozenset[str], name: str, rows, best: list[float], sets, detailed: bool) -> None:
+def show_line(line: Line, cuts: frozenset[str], name: str, rows, best: list[float], sets, detailed: bool, at: float | None = None) -> None:
     runs = runs_of(best)
     longest = max(runs, key=lambda r: r[1] - r[0])
-    delta = float((round((longest[0] + longest[1]) / 2) + 180) % 360 - 180)
+    delta = float((round((longest[0] + longest[1]) / 2) + 180) % 360 - 180) if at is None else at
     positions = next(p for d, p, _ in rows if d == delta)
     skipped = next(s for d, _, s in rows if d == delta)
     walk = thread.line_walk(line.variants, GROUPING, (delta,), cuts, keep_path=True)
@@ -524,12 +534,19 @@ def main() -> None:
     args = parse_args()
     lines, source = manuscript_lines(args.page)
     truth = None
-    if args.text != "manuscript":
+    if args.text == "plant_two":
+        lines, truth = plant_two_lines(lines, random.Random(SEED))
+        source = f"plant (two thread positions a word, a turn per paragraph) in the layout of {args.page}, seed {SEED}"
+        print(f"# plant truth: turn per {truth['per']}: " + ", ".join(f"{k}: {v:+.0f}" for k, v in truth["turns"].items()))
+    elif args.text != "manuscript":
         lines, truth = plant_lines(lines, args.text.removeprefix("plant_"), random.Random(SEED))
         source = f"plant ({args.text}) in the layout of {args.page}, seed {SEED}"
         print(f"# plant truth: turn per {truth['per']}: " + ", ".join(f"{k}: {v:+.0f}" for k, v in truth["turns"].items()))
     print(f"# {args.page}, {len(lines)} lines, {sum(len(l.written) for l in lines)} words; text {source}; {sources.banner(sources.page('f58r')).split('|')[1].strip()}; grouping {GROUPING}, delta = middle of a row place - {thread.ROW_ZERO:.2f}")
     detail = {int(x) for x in args.lines.split(",") if x} | {line.number for line in lines if line.paragraph + 1 == args.paragraph}
+    if args.task != "report":
+        run_task(args, lines, truth)
+        return
     cache: dict = {}
     result = None
     for name in args.variants.split(","):
@@ -537,6 +554,235 @@ def main() -> None:
         result = result or got
     if args.page == "f66r" and args.text == "manuscript":
         column_check(lines, result)
+
+
+def run_task(args, lines: list[Line], truth: dict | None) -> None:
+    """The tasks of the addendum of 8 Nov 05:31 (module docstring, Addendum)."""
+    cuts = thread.VARIANTS["wlri" if args.task == "inner" else "wlr"]
+    name = "wlri" if args.task == "inner" else "wlr"
+    rows = solver_cache(args, lines, name, cuts)
+    if args.task == "i290":
+        i290_carried(lines, rows, cuts)
+    elif args.task == "inner":
+        inner_wildcard(lines, rows, cuts)
+    elif args.task == "single":
+        single_pieces(lines, rows, cuts)
+    elif args.task == "plant_h1":
+        plant_h1(lines, rows, cuts, truth)
+    elif args.task == "twodisc":
+        two_discs(lines)
+
+
+def solver_cache(args, lines: list[Line], name: str, cuts: frozenset[str]) -> dict[int, list]:
+    """The solver's rows (delta, positions, skipped) at every whole degree per line, kept in a json file."""
+    import json
+    from pathlib import Path
+
+    path = Path(args.cache) / f"{args.page}_{args.text}_{name}.json"
+    rows = {int(k): v for k, v in json.loads(path.read_text()).items()} if path.exists() else {}
+    changed = False
+    for line in lines:
+        if line.number not in rows:
+            rows[line.number] = [list(row) for row in solve(line, cuts)[0]]
+            changed = True
+    if changed:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({str(k): v for k, v in rows.items()}))
+    return rows
+
+
+def best_of(rows: list) -> list[float]:
+    least = min((skipped, positions) for _, positions, skipped in rows)
+    return [delta for delta, positions, skipped in rows if (skipped, positions) == least]
+
+
+def i290_carried(lines: list[Line], rows: dict, cuts: frozenset[str]) -> None:
+    """The turn of I290 (-30, f66r line 5) carried unchanged to every line: positions, rank, one-thread words."""
+    delta = -30.0
+    cache: dict = {}
+    print(f"\n## I290 carried unchanged: the disc at {delta:+.0f} (beak on {thread.beak(delta)}) on every line; rank = 1 + degrees with fewer positions (fewer skipped first)")
+    shown = []
+    for line in lines:
+        here = rows[line.number]
+        at = next(r for r in here if r[0] == delta)
+        rank = 1 + sum((s, p) < (at[2], at[1]) for _, p, s in here)
+        ties = sum((s, p) == (at[2], at[1]) for _, p, s in here)
+        sets = one_thread_sets(line, cuts, cache)
+        one = [w for w, (_, _, arcs) in zip(line.written, sets) if thread.holds_at(arcs, delta)]
+        best = min(p for _, p, s in here if s == min(s2 for _, _, s2 in here))
+        print(f"   line {line.number:2d} ({line.locus}): {at[1]} positions for {len(line.written) - at[2]} words at {delta:+.0f} (best {best}), rank {rank} of 360 ({ties} degrees tie), from one thread {len(one)}: {' '.join(one) or '-'}")
+        if rank == 1:
+            shown.append(line)
+    for line in shown:
+        show_line(line, cuts, "wlr", rows[line.number], best_of(rows[line.number]), one_thread_sets(line, cuts, cache), True, at=delta)
+
+
+def best_delta(rows: list) -> float:
+    runs = runs_of(best_of(rows))
+    longest = max(runs, key=lambda r: r[1] - r[0])
+    return float((round((longest[0] + longest[1]) / 2) + 180) % 360 - 180)
+
+
+def walked(line: Line, rows: list, cuts: frozenset[str]):
+    delta = best_delta(rows)
+    walk = thread.line_walk(line.variants, GROUPING, (delta,), cuts, keep_path=True)
+    return delta, thread.positions(walk.path, GROUPING, (delta,))
+
+
+def inner_wildcard(lines: list[Line], rows: dict, cuts: frozenset[str]) -> None:
+    """Where the thread falls inside an inner piece of a simplest solution: which glyphs of the piece the common arc
+    of its position meets, how far from the edge, and whether the piece is alone at its position."""
+    print("\n## inner pieces (wlri) in one simplest solution per line at the line's best turn: where the thread falls in the piece")
+    where = collections.Counter()
+    alone = 0
+    total = 0
+    examples = collections.defaultdict(list)
+    for line in lines:
+        delta, found = walked(line, rows[line.number], cuts)
+        for position in found:
+            for word, _, start, end, spot in position["pieces"]:
+                if spot.cut != thread.INNER:
+                    continue
+                total += 1
+                if len(position["pieces"]) == 1:
+                    alone += 1
+                turn = delta if thread.ring_disc(GROUPING)[spot.ring] == 1 else 0.0
+                common = thread.shifted(position["theta"], -turn)
+                item = thread.glyph_item(spot.ring, spot.place)
+                hit = [g - spot.glyph_start for g in range(spot.glyph_start, spot.glyph_end) if thread.meet(common, thread.arc(item.glyphs[g].start, item.glyphs[g].end)) is not None]
+                size = spot.glyph_end - spot.glyph_start
+                if not hit:
+                    kind = "between glyphs"
+                elif len(hit) == size:
+                    kind = "anywhere in the piece"
+                elif min(hit) == 0 and max(hit) < size - 1:
+                    kind = "at its first glyph"
+                elif max(hit) == size - 1 and min(hit) > 0:
+                    kind = "at its last glyph"
+                else:
+                    kind = "inside, off the edges"
+                where[kind] += 1
+                if len(examples[kind]) < 8:
+                    examples[kind].append(f"{line.written[word]}:{envelope.render(spot.letters)} (r{ring_name(spot.ring)} {spot.item}, glyphs {hit} of {size})")
+    print(f"   {total} inner pieces; alone at their position (the thread anywhere in their span) {alone}")
+    for kind, n in where.most_common():
+        print(f"   {kind}: {n}; e.g. {'; '.join(examples[kind])}")
+
+
+def single_pieces(lines: list[Line], rows: dict, cuts: frozenset[str]) -> None:
+    """One-letter pieces of one simplest solution per line at its best turn: glyph, ring, cut, place in the word; a
+    piece of the row (ring 2) is the sign of the place the thread points at; a-family cuts apart."""
+    print("\n## one-letter pieces (wlr) in one simplest solution per line at the line's best turn")
+    table = collections.Counter()
+    examples = collections.defaultdict(list)
+    total = pieces = 0
+    for line in lines:
+        delta, found = walked(line, rows[line.number], cuts)
+        for position in found:
+            for word, variant, start, end, spot in position["pieces"]:
+                pieces += 1
+                if len(spot.letters) != 1:
+                    continue
+                total += 1
+                size = len(next(v.letters for v in line.variants[word] if v.number == variant))
+                place = "whole word" if size == 1 else "first" if start == 0 else "last" if end == size else "middle"
+                ring = "r2 (the row: the sign the thread points at)" if spot.ring == 2 else f"r{ring_name(spot.ring)}"
+                family = "a-family cut" if spot.a_cut else spot.cut
+                key = (envelope.render(spot.letters), ring, family, place)
+                table[key] += 1
+                if len(examples[key]) < 4:
+                    examples[key].append(f"{line.written[word]} (line {line.number})")
+    print(f"   {total} one-letter pieces of {pieces} pieces")
+    by_ring = collections.Counter()
+    for (glyph, ring, family, place), n in table.items():
+        by_ring[(ring, family)] += n
+    for (ring, family), n in by_ring.most_common():
+        print(f"   {ring:44s} {family:12s} {n}")
+    print("   by glyph, ring, cut and place in the word (most common):")
+    for key, n in table.most_common(30):
+        glyph, ring, family, place = key
+        print(f"     {glyph:3s} {ring[:2]:3s} {family:12s} {place:10s} {n:3d}  e.g. {', '.join(examples[key])}")
+
+
+def plant_h1(lines: list[Line], rows: dict, cuts: frozenset[str], truth: dict | None) -> None:
+    """H1 on a plant twice: the best arcs of one-thread words and the turns where the solver needs fewest positions."""
+    rng = random.Random(SEED)
+    cache: dict = {}
+    sets_by_line = [one_thread_sets(line, cuts, cache) for line in lines]
+    profiles = [thread.count_profile([arcs for _, _, arcs in sets]) for sets in sets_by_line]
+    one = [best_arcs(p)[1] for p in profiles]
+    solver = [[(d - 0.5, d + 0.5) for d in best_of(rows[line.number])] for line in lines]
+    for title, best in (("one-thread words", one), ("fewest positions", solver)):
+        observed = meeting(best, list(range(len(lines))))
+        null = []
+        for _ in range(SHUFFLES // 4):
+            order = list(range(len(lines)))
+            rng.shuffle(order)
+            null.append(meeting(best, order))
+        found = 0
+        if truth is not None:
+            for line, arcs in zip(lines, best):
+                key = line.paragraph if truth["per"] == "paragraph" else line.number
+                delta = truth["turns"][key]
+                found += any(lo - 0.5 <= delta <= hi + 0.5 for lo, hi in arcs)
+        print(f"   H1 by {title}: neighbouring lines whose best turns meet {observed} of {len(lines) - 1}, lines in shuffled order {sum(null) / len(null):.2f} (share >= observed {sum(n >= observed for n in null) / len(null):.3f}); the true turn among a line's best: {found} of {len(lines)}")
+
+
+def meeting(best: list, order: list[int]) -> int:
+    return sum(any(thread.meet(thread.arc(a0, a1), thread.arc(b0, b1)) is not None for a0, a1 in best[a] for b0, b1 in best[b]) for a, b in zip(order, order[1:]))
+
+
+def plant_two_lines(layout: list[Line], rng: random.Random) -> tuple[list[Line], dict]:
+    """The H3 shape: a turn per paragraph, a word from two positions of the thread: the left part of a ring-1 item at
+    one thread, then the I290 shape (left of ring 1 + right of ring 3/4) at another; about 4 % slips; lengths as the
+    manuscript's."""
+    truth: dict = {"per": "paragraph", "turns": {}}
+    out = []
+    for line in layout:
+        turn = truth["turns"].setdefault(line.paragraph, float(rng.randrange(-180, 180)))
+        written = []
+        for variants in line.variants:
+            target = len("".join(variants[0].letters))
+            best = None
+            for _ in range(20):
+                head = left_piece(rng)
+                rest = plant_word(rng, turn, max(2, target - len(head)))
+                word = head + rest
+                if best is None or abs(len(word) - target) < abs(len(best) - target):
+                    best = word
+            written.append(best)
+        out.append(Line(line.number, line.locus, line.paragraph, written, [envelope.decompose_spellings((w,)) for w in written]))
+    return out, truth
+
+
+def left_piece(rng: random.Random) -> str:
+    item = rng.choice([i for i in thread.glyph_items(1) if len(i.glyphs) > 1 and "@" not in i.text])
+    cut = rng.choice(cuts_between_signs(item))
+    return "".join(g.text for g in item.glyphs[:cut])
+
+
+def two_discs(lines: list[Line]) -> None:
+    """One-thread words per line, the most over a 2-degree grid: 12|34 against the groupings with two turning discs,
+    both on the same grid (clean wlr)."""
+    import numpy as np
+
+    count = 180
+    totals = collections.Counter()
+    for line in lines:
+        grids = {g: [] for g in thread.GROUPINGS}
+        for variants in line.variants:
+            comps = [c for v in variants for c in thread.compositions(v, thread.PROTOTYPE_CUTS)]
+            arcs = thread.turn_arcs(thread.disc_pairs(comps, thread.PROTOTYPE_CUTS))
+            grids["12|34"].append(np.array([thread.holds_at(arcs, -180 + 2 * k) for k in range(count)]))
+            for g in thread.GROUPINGS[1:]:
+                regions = {d for c in comps if (d := c.discs(g)) is not None}
+                grids[g].append(thread.two_turn_raster(sorted(regions, key=repr)))
+        totals["words"] += len(line.written)
+        for g, found in grids.items():
+            totals[g] += int(sum(x.astype(int) for x in found).max()) if found else 0
+    print("\n## two turning discs against 12|34 on the same 2-degree grid: one-thread words, the most per line, summed")
+    for g in thread.GROUPINGS:
+        print(f"   {g:7s} {totals[g]} of {totals['words']} ({totals[g] / totals['words']:.3f})" + ("" if g == "12|34" else f", +{totals[g] - totals['12|34']} against 12|34"))
 
 
 if __name__ == "__main__":

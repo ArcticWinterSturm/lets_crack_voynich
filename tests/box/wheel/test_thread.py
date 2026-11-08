@@ -24,8 +24,8 @@ def spot_of(letters: str, ring: int, text: str, cut: str) -> thread.Spot:
     )
 
 
-def compositions(word, cuts=thread.PROTOTYPE_CUTS, rings=thread.RINGS) -> list[thread.Composition]:
-    return [c for v in envelope.decompose(word, rings=rings).variants for c in thread.compositions(v, cuts, rings=rings)]
+def compositions(word, cuts=thread.PROTOTYPE_CUTS, rings=thread.RINGS, same=thread.CLEAN) -> list[thread.Composition]:
+    return [c for v in envelope.decompose(word, rings=rings).variants for c in thread.compositions(v, cuts, rings=rings, same=same)]
 
 
 def test_left_right_whole_intervals_follow_the_glyph_convention() -> None:
@@ -106,7 +106,7 @@ def test_agrees_with_the_prototype_at_minus_24(paper, line, clicks, one) -> None
 
     found = []
     for w in words:
-        sized = [c for c in compositions(w, rings=PROTOTYPE_RINGS) if 2 <= c.size <= 4]
+        sized = [c for c in compositions(w, rings=PROTOTYPE_RINGS, same=thread.ANY_SAME) if 2 <= c.size <= 4]
         if thread.holds_at(thread.turn_arcs(thread.disc_pairs(sized, thread.PROTOTYPE_CUTS)), -24.0):
             found.append(w.written)
     assert found == one
@@ -162,3 +162,25 @@ def test_small_plant_finds_its_turn() -> None:
     best = max(count for _, _, count in total)
     winners = [(lo, hi) for lo, hi, count in total if count == best]
     assert best == 18 and len(winners) == 1 and winners[0][0] <= delta <= winners[0][1]
+
+
+def kinds_of(written: str) -> set[frozenset[str]]:
+    variants = envelope.decompose_spellings((written,))
+    return {c.same for v in variants for c in thread.compositions(v, thread.PROTOTYPE_CUTS, same=thread.ANY_SAME, groupings=("12|34",)) if c.same}
+
+
+def test_two_pieces_of_one_item_are_named() -> None:
+    assert thread.same_item_kind((0, 4), (5, 7), True) == thread.SKIP
+    assert thread.same_item_kind((0, 3), (3, 4), False) == thread.SANDWICH
+    assert thread.same_item_kind((0, 1), (1, 5), True) == thread.DEGENERATE
+    assert thread.same_item_kind((3, 4), (0, 3), True) == thread.REVERSED
+    assert thread.same_item_kind((0, 3), (2, 4), True) is None
+    assert frozenset({thread.SKIP}) in kinds_of("oteedy")
+    assert frozenset({thread.SANDWICH}) in kinds_of("okedy")
+    assert frozenset({thread.DEGENERATE}) in kinds_of("qokar")
+
+
+def test_clean_keeps_one_piece_of_an_item() -> None:
+    variants = envelope.decompose_spellings(("qokar",))
+    clean = [c for v in variants for c in thread.compositions(v, thread.PROTOTYPE_CUTS, groupings=("12|34",))]
+    assert clean and all(len({(s.ring, s.place) for s in c.spots}) == c.size for c in clean)

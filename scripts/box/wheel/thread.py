@@ -34,14 +34,15 @@ Discs     a grouping (GROUPINGS: 12|34, 1|2|34, 1|23|4, 12|3|4) splits the rings
           interval). delta as in the prototype: the middle of a place of the row minus ROW_ZERO (308.55); -24.0 is
           the middle of 171 in quarter 4.
 One thread (I290: qokeeody = qok, left of r1 qokar + eeody, right of r4 oteeody): every piece of the decomposition
-          lies under one thread; two pieces of one item only where their glyphs do not overlap. Per disc the intersection of the intervals of its
+          lies under one thread; one piece of an item (two pieces of one item are kinds of their own, same_item_kind: skip,
+          sandwich as axes; reversed and degenerate only to reproduce the prototype). Per disc the intersection of the intervals of its
           pieces (A on disc 0, B_d on disc d), exact, no grid: the word is spelled at the turn delta iff
           (B + delta) meets A, i.e. delta in [A.lo - B.hi, A.hi - B.lo] on the circle; with two turning discs the
           region is the three such constraints (A - B1, A - B2, B1 - B2; one dimension, so pairwise is enough). A
           composition from one disc only is free of the turn. Computed once per word type, not per line.
 Positions at fixed turns the fewest positions of the thread that spell a word, or a run of words: consecutive pieces
           share a position while their intervals (turned) have a common angle and no item repeats inside the
-          position (pieces of one item do not overlap); across a word boundary the thread may stay (I290: four words at one position). Exact: a state
+          position (one piece of an item unless a kind of two is allowed); across a word boundary the thread may stay (I290: four words at one position). Exact: a state
           (positions so far, the arc still common, the items used) with fewer positions dominates every state with
           more, so only the fewest are kept, and of those the ones whose arc is not inside another's.
 
@@ -69,6 +70,10 @@ INNER_CUTS = frozenset({WHOLE, LEFT, RIGHT, INNER})
 ALL_CUTS = frozenset(CUTS)
 VARIANTS = {"wlr": PROTOTYPE_CUTS, "wlri": INNER_CUTS, "all": ALL_CUTS}
 GROUPINGS = ("12|34", "1|2|34", "1|23|4", "12|3|4")
+SKIP, SANDWICH, REVERSED, DEGENERATE = "skip", "sandwich", "reversed", "degenerate"
+SAME_ITEM = (SKIP, SANDWICH, REVERSED, DEGENERATE)
+CLEAN = frozenset()
+ANY_SAME = frozenset(SAME_ITEM)
 BASIC = "1|2|3|4"
 ROW_ZERO = data.row()[0].start
 CLICK = data.CLICK
@@ -325,6 +330,7 @@ class Composition:
     bounds: tuple[int, ...]
     spots: tuple[Spot, ...]
     basic: tuple[Arc | None, ...]
+    same: frozenset[str] = CLEAN
 
     @property
     def size(self) -> int:
@@ -397,24 +403,25 @@ class Region:
         return out
 
 
-def compositions(variant: envelope.Variant, cuts: frozenset[str] = ALL_CUTS, mode: str = envelope.MODE, rings: tuple[int, ...] = RINGS, groupings: tuple[str, ...] = GROUPINGS) -> list[Composition]:
+def compositions(variant: envelope.Variant, cuts: frozenset[str] = ALL_CUTS, mode: str = envelope.MODE, rings: tuple[int, ...] = RINGS, groupings: tuple[str, ...] = GROUPINGS, same: frozenset[str] = CLEAN) -> list[Composition]:
     """
     Every decomposition of a variant whose pieces can lie under one thread in some grouping of `groupings` (default
-    all of GROUPINGS): pieces of one item only without common glyphs, per disc a common interval (Composition.discs
-    says which grouping).
+    all of GROUPINGS), per disc a common interval (Composition.discs says which grouping). One piece of an item at
+    most, unless `same` allows two of a kind (same_item_kind); Composition.same lists the kinds it uses.
     """
     letters = variant.letters
     size = len(letters)
     options = [[(end, spot) for end in variant.edges[start] for spot in spots(letters[start:end], cuts, mode, rings)] for start in range(size)]
     out: list[Composition] = []
 
-    def walk(start: int, bounds: tuple[int, ...], chosen: tuple[Spot, ...], basic: tuple[Arc | None, ...]) -> None:
+    def walk(start: int, bounds: tuple[int, ...], chosen: tuple[Spot, ...], basic: tuple[Arc | None, ...], kinds: frozenset[str]) -> None:
         if start == size:
-            out.append(Composition(variant.number, bounds, chosen, basic))
+            out.append(Composition(variant.number, bounds, chosen, basic, kinds))
             return
-        used = frozenset(spot.key for spot in chosen)
+        used = tuple(spot.key for spot in chosen)
         for end, spot in options[start]:
-            if clashes(spot, used):
+            kind = admitted(spot, used, same)
+            if kind is None:
                 continue
             disc = BASIC_DISC[spot.ring]
             common = meet(basic[disc], spot.arc)
@@ -423,19 +430,49 @@ def compositions(variant: envelope.Variant, cuts: frozenset[str] = ALL_CUTS, mod
             narrowed = basic[:disc] + (common,) + basic[disc + 1 :]
             if not any(grouped(narrowed, grouping) for grouping in groupings):
                 continue
-            walk(end, bounds + (end,), chosen + (spot,), narrowed)
+            walk(end, bounds + (end,), chosen + (spot,), narrowed, kinds | ({kind} if kind else set()))
 
-    walk(0, (0,), (), (None, None, None, None))
+    walk(0, (0,), (), (None, None, None, None), CLEAN)
     return out
 
 
-def clashes(spot: Spot, used: frozenset[tuple[int, int, int, int]]) -> bool:
-    """A piece of an item already used at this position takes one of the same glyphs (two pieces of one item that
-    do not overlap may share the thread: okey cut into oke | y around a piece of the disc)."""
-    return any(
-        ring == spot.ring and place == spot.place and start < spot.glyph_end and spot.glyph_start < end
-        for ring, place, start, end in used
-    )
+def same_item_kind(first: tuple[int, int], second: tuple[int, int], consecutive: bool) -> str | None:
+    """
+    Two pieces of one item at one position of the thread, `first` before `second` in the word, by glyphs (start,
+    end): None when they share a glyph or leave more than one glyph out (no thread holds both); REVERSED when the
+    second stands before the first in the item; else by the glyphs between them and whether a piece of another item
+    stands between them in the word:
+      DEGENERATE  [0:b] + [b:n] one after the other: the item cut where the thread is and written whole again;
+      SKIP        [0:b] + [b+1:n] one after the other: the glyph under the thread left out (oteedy = oteeody - o);
+      SANDWICH    a piece of another item between the two (okedy = oke | d | y around okey; the glyph under the
+                  thread may be left out too).
+    """
+    (s1, e1), (s2, e2) = first, second
+    if s1 < e2 and s2 < e1:
+        return None
+    if s1 > s2:
+        return REVERSED
+    gap = s2 - e1
+    if gap > 1:
+        return None
+    if not consecutive:
+        return SANDWICH
+    return DEGENERATE if gap == 0 else SKIP
+
+
+def admitted(spot: Spot, used: tuple[tuple[int, int, int, int], ...], same: frozenset[str]) -> str | None:
+    """
+    Whether a piece may join the pieces at this position: "" when its item is not among them, the kind when `same`
+    allows a second piece of the item (same_item_kind), None when not.
+    """
+    found = [key for key in used if key[0] == spot.ring and key[1] == spot.place]
+    if not found:
+        return ""
+    if len(found) > 1 or not same:
+        return None
+    previous = found[0]
+    kind = same_item_kind((previous[2], previous[3]), (spot.glyph_start, spot.glyph_end), used[-1] == previous)
+    return kind if kind in same else None
 
 
 @functools.cache
@@ -484,19 +521,22 @@ def one_thread_turns(found: list[Composition], grouping: str = "12|34", least: i
 
 @dataclass(frozen=True, slots=True)
 class State:
-    """A state of the walk over pieces: the arc still common to the current position of the thread, its items, the path."""
+    """A state of the walk over pieces: the arc still common to the current position of the thread, its pieces in
+    order (ring, place, first glyph, last glyph + 1), the path."""
 
     common: Arc | None
-    items: frozenset[tuple[int, int, int, int]]
+    items: tuple[tuple[int, int, int, int], ...]
     path: tuple = ()
 
 
 @dataclass(slots=True)
 class States:
-    """The fewest positions so far and the states that reach it, none inside another."""
+    """The fewest positions so far and the states that reach it, none inside another; strict: a state dominates
+    only one with the same pieces (when two pieces of one item may share the thread, a piece used can open a pair)."""
 
     count: int
     states: list[State]
+    strict: bool = False
 
     def add(self, count: int, state: State) -> None:
         if count > self.count:
@@ -504,15 +544,17 @@ class States:
         if count < self.count:
             self.count, self.states = count, []
         for other in self.states:
-            if covers(other, state):
+            if covers(other, state, self.strict):
                 return
-        self.states = [other for other in self.states if not covers(state, other)]
+        self.states = [other for other in self.states if not covers(state, other, self.strict)]
         self.states.append(state)
 
 
-def covers(a: State, b: State) -> bool:
-    """a dominates b: its common arc holds b's and it has used no item b has not."""
-    if not a.items <= b.items:
+def covers(a: State, b: State, strict: bool = False) -> bool:
+    """a dominates b: its common arc holds b's and it has used no item b has not (strict: the same pieces)."""
+    if strict and a.items != b.items:
+        return False
+    if not set(a.items) <= set(b.items):
         return False
     if a.common is None:
         return True
@@ -528,7 +570,7 @@ INFINITE = 10**9
 
 
 def start_states() -> States:
-    return States(0, [State(None, frozenset())])
+    return States(0, [State(None, ())])
 
 
 def placed_arc(spot: Spot, grouping: str, turns: tuple[float, ...]) -> Arc:
@@ -536,19 +578,21 @@ def placed_arc(spot: Spot, grouping: str, turns: tuple[float, ...]) -> Arc:
     return spot.arc if disc == 0 else shifted(spot.arc, turns[disc - 1])
 
 
-def advance(before: States, variants: tuple[envelope.Variant, ...], grouping: str, turns: tuple[float, ...], cuts: frozenset[str], word: int = 0, keep_path: bool = False, only=None, rings: tuple[int, ...] = RINGS, stay: bool | None = None) -> States:
+def advance(before: States, variants: tuple[envelope.Variant, ...], grouping: str, turns: tuple[float, ...], cuts: frozenset[str], word: int = 0, keep_path: bool = False, only=None, rings: tuple[int, ...] = RINGS, stay: bool | None = None, same: frozenset[str] = CLEAN) -> States:
     """
     The states after one more word: over every variant and decomposition, every spot of every piece; the thread may
     stay from the word before (items reset at the word boundary). only(variant, bounds_so_far, piece_index, spot)
     restricts the word's pieces (for conditioning); stay True: the thread must stay from the word before for the
-    first piece, False: the word starts at a new position.
+    first piece, False: the word starts at a new position. same: the kinds of two pieces of one item allowed at one
+    position (same_item_kind; CLEAN = one piece of an item).
     """
-    entering = [State(None if stay is False else state.common, frozenset(), state.path) for state in before.states]
-    after = States(INFINITE, [])
+    strict = bool(same)
+    entering = [State(None if stay is False else state.common, (), state.path) for state in before.states]
+    after = States(INFINITE, [], strict)
     for variant in variants:
         size = len(variant.letters)
         options = variant_options(variant.letters, variant.edges, cuts, rings, grouping, turns)
-        at: dict[int, States] = {0: States(before.count, entering)}
+        at: dict[int, States] = {0: States(before.count, entering, strict)}
         for start in range(size):
             here = at.get(start)
             if here is None or not here.states:
@@ -556,18 +600,18 @@ def advance(before: States, variants: tuple[envelope.Variant, ...], grouping: st
             for end, spot, placed in options[start]:
                 if only is not None and not only(variant, start, end, spot):
                     continue
-                there = at.setdefault(end, States(INFINITE, []))
+                there = at.setdefault(end, States(INFINITE, [], strict))
                 for state in here.states:
                     step = (word, variant.number, start, end, spot) if keep_path else None
-                    common = None if clashes(spot, state.items) else meet(state.common, placed)
+                    common = None if admitted(spot, state.items, same) is None else meet(state.common, placed)
                     if stay and start == 0 and (state.common is None or common is None):
                         continue
                     if state.common is not None and common is not None:
                         path = state.path + ((step, False),) if keep_path else ()
-                        there.add(here.count, State(common, state.items | {spot.key}, path))
+                        there.add(here.count, State(common, state.items + (spot.key,), path))
                     else:
                         path = state.path + ((step, True),) if keep_path else ()
-                        there.add(here.count + 1, State(placed, frozenset({spot.key}), path))
+                        there.add(here.count + 1, State(placed, (spot.key,), path))
         done = at.get(size)
         if done is not None:
             for state in done.states:
@@ -584,9 +628,9 @@ def variant_options(letters: tuple[str, ...], edges: tuple[tuple[int, ...], ...]
     )
 
 
-def fewest_positions(variants: tuple[envelope.Variant, ...], grouping: str = "12|34", turns: tuple[float, ...] = (0.0,), cuts: frozenset[str] = PROTOTYPE_CUTS, rings: tuple[int, ...] = RINGS) -> int | None:
+def fewest_positions(variants: tuple[envelope.Variant, ...], grouping: str = "12|34", turns: tuple[float, ...] = (0.0,), cuts: frozenset[str] = PROTOTYPE_CUTS, rings: tuple[int, ...] = RINGS, same: frozenset[str] = CLEAN) -> int | None:
     """The fewest positions of the thread that spell one word at fixed turns; None when no decomposition exists."""
-    got = advance(start_states(), variants, grouping, turns, cuts, rings=rings)
+    got = advance(start_states(), variants, grouping, turns, cuts, rings=rings, same=same)
     return None if not got.states else got.count
 
 
@@ -599,7 +643,7 @@ class LineWalk:
     path: tuple
 
 
-def line_walk(line: list[tuple[envelope.Variant, ...]], grouping: str = "12|34", turns: tuple[float, ...] = (0.0,), cuts: frozenset[str] = PROTOTYPE_CUTS, keep_path: bool = False, rings: tuple[int, ...] = RINGS) -> LineWalk:
+def line_walk(line: list[tuple[envelope.Variant, ...]], grouping: str = "12|34", turns: tuple[float, ...] = (0.0,), cuts: frozenset[str] = PROTOTYPE_CUTS, keep_path: bool = False, rings: tuple[int, ...] = RINGS, same: frozenset[str] = CLEAN) -> LineWalk:
     """
     The fewest positions of the thread for the words of a line in order (the thread may stay across words); a word
     without any decomposition is skipped and the state passes it unchanged.
@@ -607,7 +651,7 @@ def line_walk(line: list[tuple[envelope.Variant, ...]], grouping: str = "12|34",
     states = start_states()
     skipped = []
     for k, variants in enumerate(line):
-        after = advance(states, variants, grouping, turns, cuts, k, keep_path, rings=rings)
+        after = advance(states, variants, grouping, turns, cuts, k, keep_path, rings=rings, same=same)
         if not after.states:
             skipped.append(k)
             continue
@@ -798,22 +842,22 @@ def two_turn_raster(regions: list[tuple[Arc | None, Arc | None, Arc | None]], st
     return out
 
 
-def forward(line: list[tuple[envelope.Variant, ...]], grouping: str = "12|34", turns: tuple[float, ...] = (0.0,), cuts: frozenset[str] = PROTOTYPE_CUTS, rings: tuple[int, ...] = RINGS) -> list[States]:
+def forward(line: list[tuple[envelope.Variant, ...]], grouping: str = "12|34", turns: tuple[float, ...] = (0.0,), cuts: frozenset[str] = PROTOTYPE_CUTS, rings: tuple[int, ...] = RINGS, same: frozenset[str] = CLEAN) -> list[States]:
     """The states before every word of a line and after the last (len + 1); a word without decomposition passes them."""
     out = [start_states()]
     for k, variants in enumerate(line):
-        after = advance(out[-1], variants, grouping, turns, cuts, k, rings=rings)
+        after = advance(out[-1], variants, grouping, turns, cuts, k, rings=rings, same=same)
         out.append(after if after.states else out[-1])
     return out
 
 
-def optimum_with(line: list[tuple[envelope.Variant, ...]], states: list[States], at: int, grouping: str, turns: tuple[float, ...], cuts: frozenset[str], only=None, stay: bool | None = None, rings: tuple[int, ...] = RINGS) -> int | None:
+def optimum_with(line: list[tuple[envelope.Variant, ...]], states: list[States], at: int, grouping: str, turns: tuple[float, ...], cuts: frozenset[str], only=None, stay: bool | None = None, rings: tuple[int, ...] = RINGS, same: frozenset[str] = CLEAN) -> int | None:
     """The fewest positions of the line when word `at` is restricted (only, stay); None when it cannot be spelled so."""
-    current = advance(states[at], line[at], grouping, turns, cuts, at, only=only, rings=rings, stay=stay)
+    current = advance(states[at], line[at], grouping, turns, cuts, at, only=only, rings=rings, stay=stay, same=same)
     if not current.states:
         return None
     for k in range(at + 1, len(line)):
-        after = advance(current, line[k], grouping, turns, cuts, k, rings=rings)
+        after = advance(current, line[k], grouping, turns, cuts, k, rings=rings, same=same)
         if after.states:
             current = after
     return current.count
