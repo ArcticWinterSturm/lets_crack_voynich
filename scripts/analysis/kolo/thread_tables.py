@@ -20,7 +20,8 @@ between the left and the right part of one item), and wlri (+ inner) only as an 
 most one of an inner piece's two cuts). Per type: the turns delta from one thread (arcs), the same on a grid of
 whole degrees, and for wlr the pairs (disc 0, disc 1) that give the thread angles. `nulls` reads them with the
 lines of the checkpoints, 100 draws each:
-  H2       one-thread words at the line's best turn against every word's turns rotated by a random angle;
+  H2       one-thread words at the line's best turn against every word's turns rotated by a random angle, and
+           against the words of every page dealt among its lines (line lengths kept);
   windows  how many lines of a page share a best turn (the most at one degree), against the words of the page dealt
            among its lines (line lengths kept: a line against its page); the same null for the rank of the turn
            carried to the next line and to the line after next (an observation: a line's profile has a few values
@@ -292,6 +293,27 @@ def nulls(args) -> None:
             draws.append(sum(int(sum(np.roll(types[k]["vec"][name], shift[k]).astype(int) for k in line).max()) for page in pages for line in page["lines"]))
         words = sum(len(l) for p in pages for l in p["lines"])
         print(f"   H2: one-thread words at the line's best turn {real} ({real / words:.3f}); every word's turns rotated at random {np.mean(draws):.1f} ({np.mean(draws) / words:.3f}), sd {np.std(draws):.1f}, max {max(draws)}")
+        dealt_rng = np.random.default_rng(SEED + 1 + len(name))
+        dealt_totals = np.zeros(DRAWS)
+        above = 0
+        for page in pages:
+            lines = page["lines"]
+            vec = {k: types[k]["vec"][name].astype(int) for line in lines for k in line}
+            here = sum(int(sum(vec[k] for k in line).max()) for line in lines)
+            flat = [k for line in lines for k in line]
+            sizes = [len(line) for line in lines]
+            null = np.zeros(DRAWS)
+            for d in range(DRAWS):
+                order = dealt_rng.permutation(len(flat))
+                at = 0
+                for size in sizes:
+                    null[d] += int(sum(vec[flat[i]] for i in order[at : at + size]).max())
+                    at += size
+            dealt_totals += null
+            above += here > null.mean()
+            if page["page"] in ("f66r", "f58r"):
+                print(f"   H2 {page['page']}: {here} against words dealt among its lines {null.mean():.1f} (sd {null.std():.1f})")
+        print(f"   H2: against the words of every page dealt among its lines (line lengths kept) {dealt_totals.mean():.1f} (sd {dealt_totals.std():.1f}, max {dealt_totals.max():.0f}); pages above their null mean {above} of {len(pages)}")
 
         stats = {"recurrence": [0, []], "carried 1": [0, []], "carried 2": [0, []]}
         f66r_rows = None
@@ -491,12 +513,12 @@ def window(args) -> None:
                 least = min((skipped, positions) for _, positions, skipped in found)
                 best = [d for d, positions, skipped in found if (skipped, positions) == least]
                 widths.append(len(best))
-                if int(number) == args.source_line and name == args.source_page:
+                if int(number) == args.source_line and name == args.source_page and delta == args.source_turn:
                     continue
                 expected += len(best) / 360
                 if delta in best:
                     best_lines.append(int(number))
-            source = f" without line {args.source_line} (where the turn comes from)" if name == args.source_page else ""
+            source = f" without line {args.source_line} (where the turn comes from)" if name == args.source_page and delta == args.source_turn else ""
             print(f"   {name} {delta:+.0f}{source}: best on lines {best_lines or '-'} ({len(best_lines)}), expected {expected:.2f}; widths of the best ties {min(widths)} to {max(widths)} degrees, median {int(np.median(widths))}")
 
 
@@ -516,6 +538,7 @@ def main() -> None:
     p.add_argument("--solver", default="results/2026-11-08_thread_envelope/solver")
     p.add_argument("--source-page", default="f66r")
     p.add_argument("--source-line", type=int, default=5)
+    p.add_argument("--source-turn", type=float, default=-30.0)
     args = p.parse_args()
     if args.command == "pool":
         pool_report(args.paths)

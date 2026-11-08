@@ -6,6 +6,6 @@
 
 # the solver (fewest thread positions, clean wlr): lines where the turn is best, against the expectation from the widths of the best ties (sum of width / 360; a random turn)
    f66r -30 without line 5 (where the turn comes from): best on lines [12, 13] (2), expected 0.34; widths of the best ties 1 to 20 degrees, median 3
-   f66r +84 without line 5 (where the turn comes from): best on lines [2, 6] (2), expected 0.34; widths of the best ties 1 to 20 degrees, median 3
+   f66r +84: best on lines [2, 6] (2), expected 0.36; widths of the best ties 1 to 20 degrees, median 3
    f58r -30: best on lines - (0), expected 0.72; widths of the best ties 1 to 46 degrees, median 3
    f58r +84: best on lines - (0), expected 0.72; widths of the best ties 1 to 46 degrees, median 3

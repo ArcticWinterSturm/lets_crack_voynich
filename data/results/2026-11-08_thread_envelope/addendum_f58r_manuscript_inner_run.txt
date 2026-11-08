@@ -6,7 +6,7 @@
    at its first glyph: 49; e.g. ytam:ta (rc otardaly, glyphs [0] of 2); sholalaim:ai (ro dairal, glyphs [0] of 2); torchey:che (r1 soefchees, glyphs [0, 1] of 3); oleeam:ee (r1 okees, glyphs [0] of 2); dalor:da (r4 teodar, glyphs [0] of 2); qoetaiin:et (r3 chety, glyphs [0] of 2); airaldy:al (r1 saly, glyphs [0] of 2); ytar:ta (rc otardaly, glyphs [0] of 2)
    anywhere in the piece: 35; e.g. ytar:ar (r1 karody, glyphs [0, 1] of 2); ykechod:ke (r1 okees, glyphs [0, 1] of 2); dchairam:ai (rc oparairdly, glyphs [0, 1] of 2); otar:ar (r1 daram, glyphs [0, 1] of 2); otar:ar (r1 daram, glyphs [0, 1] of 2); char:ar (rc oparairdly, glyphs [0, 1] of 2); ar:ar (rc oparairdly, glyphs [0, 1] of 2); al:al (r1 dkals, glyphs [0, 1] of 2)
    inside, off the edges: 3; e.g. ckhy:kee (rc olkeedal, glyphs [1] of 3); oteeos:teeo (r4 oteeody, glyphs [2] of 4); chol:cho (r3 tchor, glyphs [1] of 3)
-   by glyphs in the piece (5 = 5 or more); 'inside' expected if the thread fell on a glyph of the piece at random, over the pieces where it does not cover the whole piece ((size - 2) / size a piece)
+   by glyphs in the piece (5 = 5 or more); 'inside' expected if the common arc of the position (its width w) fell anywhere it meets the piece: max(0, b[n-1] - b[1] - w) / (b[n] - b[0] + w) a piece, b the glyph boundaries of the piece
      2 glyphs: 101 pieces: at its last glyph 41, at its first glyph 33, anywhere in the piece 27; inside expected 0.0
-     3 glyphs: 45 pieces: at its last glyph 20, at its first glyph 15, anywhere in the piece 8, inside, off the edges 2; inside expected 12.3
-     4 glyphs: 3 pieces: at its last glyph 1, inside, off the edges 1, at its first glyph 1; inside expected 1.5
+     3 glyphs: 45 pieces: at its last glyph 20, at its first glyph 15, anywhere in the piece 8, inside, off the edges 2; inside expected 4.8
+     4 glyphs: 3 pieces: at its last glyph 1, inside, off the edges 1, at its first glyph 1; inside expected 0.8
