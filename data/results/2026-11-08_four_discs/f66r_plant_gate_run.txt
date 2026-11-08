@@ -1,0 +1,200 @@
+# gate of ch|: plants in the layout of f66r (papir_prepis.txt) lines [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32], 1|2|3|4, cuts wlr, ch-word share 0.4, seed 811
+# ch| on r3: chedaiin 104.5..107.0, chety 132.4..135.7
+# predictions (written before the run): Opus, the state of r3 alone does not part the plants, the chedaiin / chety choice does;
+#   Fable, P1 and P2 part only on lines where a ch|-word pins a second disc too; weak parting, not none
+   P1 line 1: achety achety achety aety chrkaldy achety achety ch chrkaldy
+      moves 0; r3 turns 0 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chrkaldy:chety, ch:chety, chrkaldy:chety
+   P1 line 2: daly salydm chdairad* saly chdly* chmsaly* chmdal* chmld chmlyd
+      moves 0; r3 turns 0 (forced 0); ch pairs 3: no r3 turn 3, choice changed 0 (planted 0); chosen chdairad:chety, chdly:chety, chmsaly:chety, chmdal:chety, chmld:chety, chmlyd:chety
+   P1 line 3: dydatys dydas dydas chdyds chsas* dydety chetyas styas chdyds*
+      moves 0; r3 turns 0 (forced 0); ch pairs 1: no r3 turn 1, choice changed 0 (planted 0); chosen chdyds:chety, chsas:chety, chdyds:chety
+   P1 line 4: chmar* chdarm charm teodm chteodm* teodetym chdar mar chmar* chmar*
+      moves 0; r3 turns 0 (forced 0); ch pairs 3: no r3 turn 3, choice changed 0 (planted 0); chosen chmar:chety, chdarm:chety, charm:chety, chteodm:chety, chdar:chety, chmar:chety, chmar:chety
+   P1 line 5: chalyokd achdly chaly chlya chd* dedaiina a chadly*
+      moves 0; r3 turns 0 (forced 0); ch pairs 1: no r3 turn 1, choice changed 0 (planted 0); chosen chalyokd:chedaiin, chaly:chedaiin, chlya:chedaiin, chd:chedaiin, chadly:chedaiin
+   P1 line 6: chvofol* ofochety oetyol ofochetyv cheolv ochlv ocheol choofol*
+      moves 0; r3 turns 0 (forced 0); ch pairs 1: no r3 turn 1, choice changed 0 (planted 0); chosen chvofol:chety, choofol:chety
+   P1 line 7: chkeal shoety chetyokeal
+      moves 0; r3 turns 0 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chkeal:chety
+   P1 line 8: chetyydy oyty chydy* oteeoty ychety chytydy* chyty* yty chyy* chyy*
+      moves 0; r3 turns 0 (forced 0); ch pairs 4: no r3 turn 4, choice changed 0 (planted 0); chosen chydy:chety, chytydy:chety, chyty:chety, chyy:chety, chyy:chety
+   P1 line 9: chokeely* okeelycht chtokeely cht* tchokeely tchety cht* cht* cht* cht*
+      moves 0; r3 turns 0 (forced 0); ch pairs 5: no r3 turn 5, choice changed 0 (planted 0); chosen chokeely:chety, chtokeely:chety, cht:chety, cht:chety, cht:chety, cht:chety, cht:chety
+   P1 line 10: sedaiin chdaram* darams daras chdars chdaram* chdarams* chdaras* chs*
+      moves 0; r3 turns 0 (forced 0); ch pairs 4: no r3 turn 4, choice changed 0 (planted 0); chosen chdaram:chedaiin, chdars:chedaiin, chdaram:chedaiin, chdarams:chedaiin, chdaras:chedaiin, chs:chedaiin
+   P1 line 11: chlm* chdydam* chlsm* chetylrsm dydasm rety dydaetyl dydam chlsm*
+      moves 0; r3 turns 0 (forced 0); ch pairs 3: no r3 turn 3, choice changed 0 (planted 0); chosen chlm:chety, chdydam:chety, chlsm:chety, chlsm:chety
+   P1 line 12: aedaiin aedaiin char char char aredaiin char char* char
+      moves 0; r3 turns 0 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen char:chedaiin, char:chedaiin, char:chedaiin, char:chedaiin, char:chedaiin, char:chedaiin
+   P1 line 13: chork chorkk* chrkk* chok* chrk* rchotk chrk* rktyk ochrkk
+      moves 0; r3 turns 0 (forced 0); ch pairs 4: no r3 turn 4, choice changed 0 (planted 0); chosen chork:chety, chorkk:chety, chrkk:chety, chok:chety, chrk:chety, chrk:chety
+   P1 line 14: chetym chetym chem chetym chetym chety mty chetyy chetym
+      moves 0; r3 turns 0 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen 
+   P1 line 15: aiinchety achey aiinety achetyy chaiin* chaiiny aty chaiin* chaiin* chaiin*
+      moves 0; r3 turns 0 (forced 0); ch pairs 3: no r3 turn 3, choice changed 0 (planted 0); chosen chaiin:chety, chaiiny:chety, chaiin:chety, chaiin:chety, chaiin:chety
+   P1 line 16: otardchr char otarr chotarar* otarr chraly chalyr chaly chrdaly chr
+      moves 0; r3 turns 0 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen char:chety, chotarar:chety, chraly:chety, chalyr:chety, chaly:chety, chrdaly:chety, chr:chety
+   P1 line 17: chnaldy arkchaiin arkchn chn arkchn chn arkchn
+      moves 0; r3 turns 0 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chnaldy:chety, chn:chety, chn:chety
+   P1 line 18: chdkall* ldkad ldkals chopls* opsetyd dkaoety ld dkall otys
+      moves 0; r3 turns 0 (forced 0); ch pairs 1: no r3 turn 1, choice changed 0 (planted 0); chosen chdkall:chety, chopls:chety
+   P1 line 19: otar xtyr chety xetyr chr chxr* chotar* chrdaly chotar* otardalyety
+      moves 0; r3 turns 0 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 0); chosen chr:chety, chxr:chety, chotar:chety, chrdaly:chety, chotar:chety
+   P1 line 20: chrkedam* chokedam* o cho* chkedam redaiino chro* chro cho*
+      moves 0; r3 turns 0 (forced 0); ch pairs 4: no r3 turn 4, choice changed 0 (planted 0); chosen chrkedam:chedaiin, chokedam:chedaiin, cho:chedaiin, chkedam:chedaiin, chro:chedaiin, chro:chedaiin, cho:chedaiin
+   P1 line 21: ocheesp opsoefchp lcheesp chosoep* soeopp chlchees* chsoel* opsoep chochees* chlsoefp* chlp*
+      moves 0; r3 turns 0 (forced 0); ch pairs 5: no r3 turn 5, choice changed 0 (planted 0); chosen chosoep:chety, chlchees:chety, chsoel:chety, chochees:chety, chlsoefp:chety, chlp:chety
+   P1 line 22: chir daiir chir chdaiir* chdaiir* chdaiir* chdaiir* chdaiir chdaiir* chdaiir*
+      moves 0; r3 turns 0 (forced 0); ch pairs 5: no r3 turn 5, choice changed 0 (planted 0); chosen chir:chety, chir:chety, chdaiir:chety, chdaiir:chety, chdaiir:chety, chdaiir:chety, chdaiir:chety, chdaiir:chety, chdaiir:chety
+   P1 line 23: chety chety chety chety chety chety chety chety chety chety
+      moves 0; r3 turns 0 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen 
+   P1 line 24: chshexy* chokeky* xokey chxkyy* chshekyy* shchyx chshex* chshy* chkyyx chxky*
+      moves 0; r3 turns 0 (forced 0); ch pairs 6: no r3 turn 6, choice changed 0 (planted 0); chosen chshexy:chety, chokeky:chety, chxkyy:chety, chshekyy:chety, chshex:chety, chshy:chety, chkyyx:chety, chxky:chety
+   P1 line 25: chvram chram chotodv* chetyram otodachv cheramv chvaralararram chety aralararvtyram
+      moves 0; r3 turns 0 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chvram:chety, chram:chety, chotodv:chety, chvaralararram:chety
+   P1 line 26: chesar chsar soetyar chsoeos* teochs soeos chsoeos* chosar chteoos* chsoeos* chears
+      moves 0; r3 turns 0 (forced 0); ch pairs 3: no r3 turn 3, choice changed 0 (planted 0); chosen chsar:chety, chsoeos:chety, chsoeos:chety, chosar:chety, chteoos:chety, chsoeos:chety
+   P1 line 27: char* chesr chetyar chety chars* chetyr chesar chars* chety
+      moves 0; r3 turns 0 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 0); chosen char:chety, chars:chety, chars:chety
+   P1 line 28: fofol chlf ofochf chefl chetyl chetyl chofol* chofol* chlf chl
+      moves 0; r3 turns 0 (forced 0); ch pairs 1: no r3 turn 1, choice changed 0 (planted 0); chosen chlf:chety, chofol:chety, chofol:chety, chlf:chety, chl:chety
+   P1 line 29: echs ches* chs* eedaiin sedaiine eedaiins chse che* eedaiins
+      moves 0; r3 turns 0 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 0); chosen ches:chedaiin, chs:chedaiin, chse:chedaiin, che:chedaiin
+   P1 line 30: chy arkaldy charkaldy* charkaldyy arkaldyky chyarkaldy yarkaldy yedaiin
+      moves 0; r3 turns 0 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chy:chedaiin, charkaldy:chedaiin, charkaldyy:chedaiin, chyarkaldy:chedaiin
+   P1 line 31: aralchyv otyv charaly* chokeey* chyvotoarar otchy chotyv* otychv chey
+      moves 0; r3 turns 0 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 0); chosen charaly:chety, chokeey:chety, chyvotoarar:chety, chotyv:chety
+   P1 line 32: chpdy* chpody* opety eetyody choteee*
+      moves 0; r3 turns 0 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 0); chosen chpdy:chety, chpody:chety, choteee:chety
+## P1 every disc holds the line: per line r3 turns 0.00, forced 0.00; ch pairs 67: without an r3 turn 1.00, choice changed 0.00 (planted 0.00); ch-words 94, not spelled under the rule 0
+   P2 line 1: chsaly chsaly* sachety chly chetyly chsaly* chsaly* salchety chetyly
+      moves 0; r3 turns 0 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 2); chosen chsaly:chety, chsaly:chety, chly:chety, chsaly:chety, chsaly:chety
+   P2 line 2: chaiin* chddan* chelaldy chln chelkeely chddaln* def cheln chddan*
+      moves 4; r3 turns 0 (forced 0); ch pairs 3: no r3 turn 3, choice changed 0 (planted 2); chosen chaiin:chety, chddan:chety, chln:chety, chddaln:chety, chddan:chety
+   P2 line 3: chedaiin ochocforl chocfor* ochforchol chedall chocfor* otodchal chocfor* oeeforchl
+      moves 0; r3 turns 0 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 2); chosen chocfor:chedaiin, chocfor:chedaiin, chocfor:chedaiin
+   P2 line 4: chxm* chmdyx* xdym chmdy* chdyrar chotomdy* otmdy chmx* chrar chxmdy*
+      moves 0; r3 turns 0 (forced 0); ch pairs 5: no r3 turn 5, choice changed 0 (planted 2); chosen chxm:chety, chmdyx:chety, chmdy:chety, chdyrar:chety, chotomdy:chety, chmx:chety, chrar:chety, chxmdy:chety
+   P2 line 5: chetyesy ysedaiin chesy chees yety ychetyes chedaiin chy*
+      moves 0; r3 turns 0 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chy:chedaiin
+   P2 line 6: chotody* chotodty* charam chytaram* chyty* yramcharalarar charamy chyramaralarar
+      moves 0; r3 turns 0 (forced 0); ch pairs 3: no r3 turn 3, choice changed 0 (planted 3); chosen chotody:chety, chotodty:chety, charam:chety, chytaram:chety, chyty:chety, charamy:chety, chyramaralarar:chety
+   P2 line 7: redaiin chr* otodaram
+      moves 0; r3 turns 0 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chr:chedaiin
+   P2 line 8: chdkalss* chss chdkals* chedaiin dkachs chdkals* chss* dkals chss* chety
+      moves 0; r3 turns 0 (forced 0); ch pairs 4: no r3 turn 4, choice changed 0 (planted 2); chosen chdkalss:chedaiin, chss:chedaiin, chdkals:chedaiin, chdkals:chedaiin, chss:chedaiin, chss:chedaiin
+   P2 line 9: dchedaiinl chlal* dtyl ddlv chedaiin dchvl chlalv* ddalv ldal lalv
+      moves 1; r3 turns 0 (forced 0); ch pairs 1: no r3 turn 1, choice changed 0 (planted 1); chosen chlal:chedaiin, chlalv:chedaiin
+   P2 line 10: dedaiin dchaly chaly sddaly otards sotardty chdshdy dalychs chsdaly*
+      moves 1; r3 turns 1 (forced 1); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chaly:chedaiin, chdshdy:chety, chsdaly:chety
+   P2 line 11: chdy dyedaiin chaiin aiindchy chaiin* aiin chadaram* chday* chday*
+      moves 0; r3 turns 0 (forced 0); ch pairs 3: no r3 turn 3, choice changed 0 (planted 0); chosen chdy:chedaiin, chaiin:chedaiin, chaiin:chedaiin, chadaram:chedaiin, chday:chedaiin, chday:chedaiin
+   P2 line 12: oedaiinf chetyof cho* chof* cho* chetyo fedaiin ochetyf chf*
+      moves 0; r3 turns 0 (forced 0); ch pairs 3: no r3 turn 3, choice changed 0 (planted 0); chosen cho:chedaiin, chof:chedaiin, cho:chedaiin, chf:chedaiin
+   P2 line 13: chdr* chpdal* dchrp chrp dety pdal drp chp* chdalr
+      moves 0; r3 turns 0 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 0); chosen chdr:chety, chpdal:chety, chrp:chety, chp:chety, chdalr:chety
+   P2 line 14: dshdf dshdyfchety dshdf dshdff chdshdy* dshdf ffy chfyf* chdshdy*
+      moves 0; r3 turns 0 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 1); chosen chdshdy:chety, chfyf:chety, chdshdy:chety
+   P2 line 15: cherkarody chkodyr* karodyr chkrody* chety arrody kark chark* kaark chkar*
+      moves 0; r3 turns 0 (forced 0); ch pairs 3: no r3 turn 3, choice changed 0 (planted 0); chosen chkodyr:chety, chkrody:chety, chark:chety, chkar:chety
+   P2 line 16: chrkedaf chm chety rkedam rkedaf fchm chetymf chmf chf* fm
+      moves 0; r3 turns 0 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chrkedaf:chety, chm:chety, chmf:chety, chf:chety
+   P2 line 17: chm* chetyaiir dchmy chmly* chdom* my chom*
+      moves 0; r3 turns 0 (forced 0); ch pairs 3: no r3 turn 3, choice changed 0 (planted 0); chosen chm:chety, chmly:chety, chdom:chety, chom:chety
+   P2 line 18: chrdaly otachld chokad chotad* otaokal detyotal chotadl* ddalyl chrdalyld
+      moves 0; r3 turns 0 (forced 0); ch pairs 1: no r3 turn 1, choice changed 0 (planted 0); chosen chrdaly:chety, chokad:chety, chotad:chety, chotadl:chety, chrdalyld:chety
+   P2 line 19: chochchy* ochchyty ochchyty opety ochpchchy chpcfor* chpchchy* chfeeor oedaiinpfeeor pedaiineefor
+      moves 1; r3 turns 1 (forced 1); ch pairs 2: no r3 turn 2, choice changed 0 (planted 0); chosen chochchy:chety, chpcfor:chety, chpchchy:chety, chfeeor:chety
+   P2 line 20: dcharkaldy defoety chdefo* defo chdarkaldy dtyarkaldy defo chefo chdarkaldy
+      moves 0; r3 turns 0 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chdefo:chety, chdarkaldy:chety, chefo:chety, chdarkaldy:chety
+   P2 line 21: oteeety ochdy otydy choteeody* choteeody* choteeody* choteeody* choteeody* choteeody* ochdy choteeody*
+      moves 0; r3 turns 0 (forced 0); ch pairs 6: no r3 turn 6, choice changed 0 (planted 0); chosen choteeody:chety, choteeody:chety, choteeody:chety, choteeody:chety, choteeody:chety, choteeody:chety, choteeody:chety
+   P2 line 22: cheyr ycharkaldyr ychr redaiiny yedaiinr arkaldytyyr chry* charkaldy* chr charkaldy*
+      moves 0; r3 turns 0 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 1); chosen chry:chedaiin, charkaldy:chedaiin, chr:chedaiin, charkaldy:chedaiin
+   P2 line 23: choteye* chotey chotey* choteye* oe eotey choteye* eootey echety chooe*
+      moves 0; r3 turns 0 (forced 0); ch pairs 4: no r3 turn 4, choice changed 0 (planted 0); chosen choteye:chety, chotey:chety, chotey:chety, choteye:chety, choteye:chety, chooe:chety
+   P2 line 24: qokar chedaiin chyar* chqoy* qoedaiin ykar qokary chy* chy* chary
+      moves 0; r3 turns 0 (forced 0); ch pairs 3: no r3 turn 3, choice changed 0 (planted 2); chosen chyar:chedaiin, chqoy:chedaiin, chy:chedaiin, chy:chedaiin, chary:chedaiin
+   P2 line 25: chx* chx* otarety xchedaiin otachety otarchx otatyx chx* otachx
+      moves 0; r3 turns 0 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 1); chosen chx:chety, chx:chety, chx:chety
+   P2 line 26: chely cheny chnly y on chlynykeely chny chon* chetyly chyopaiin* chy*
+      moves 0; r3 turns 0 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 0); chosen chnly:chety, chlynykeely:chety, chny:chety, chon:chety, chyopaiin:chety, chy:chety
+   P2 line 27: chrsy* chrsy* chotaryr* chotay* chety chotay* rchety otardaly otachr
+      moves 0; r3 turns 0 (forced 0); ch pairs 4: no r3 turn 4, choice changed 0 (planted 3); chosen chrsy:chety, chrsy:chety, chotaryr:chety, chotay:chety, chotay:chety
+   P2 line 28: chark* archk karety arety cheark chark* chark* cheark chark* chark*
+      moves 0; r3 turns 0 (forced 0); ch pairs 4: no r3 turn 4, choice changed 0 (planted 3); chosen chark:chety, chark:chety, chark:chety, chark:chety, chark:chety
+   P2 line 29: chyt* yety tchety tdaiiny ychtokeely chokeelyyt chokeely* chy* tchetyy
+      moves 1; r3 turns 1 (forced 1); ch pairs 2: no r3 turn 1, choice changed 1 (planted 2); chosen chyt:chety, chokeelyyt:chedaiin, chokeely:chedaiin, chy:chedaiin
+   P2 line 30: otal otchl chotal* chlardaly chrdaly chrdalyl chrdalyl chetyl
+      moves 0; r3 turns 0 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chotal:chety, chlardaly:chety, chrdaly:chety, chrdalyl:chety, chrdalyl:chety
+   P2 line 31: chofol* chf* ofolety ofolf chffol* odaiin chfol chofol* ofty
+      moves 1; r3 turns 0 (forced 0); ch pairs 3: no r3 turn 3, choice changed 0 (planted 2); chosen chofol:chety, chf:chety, chffol:chety, chfol:chety, chofol:chety
+   P2 line 32: rodar chnter chter chopaiin* chrodar*
+      moves 0; r3 turns 0 (forced 0); ch pairs 1: no r3 turn 1, choice changed 0 (planted 1); chosen chnter:chety, chter:chety, chopaiin:chety, chrodar:chety
+## P2 r3 turns at random, the rest holds: per line r3 turns 0.09, forced 0.09; ch pairs 72: without an r3 turn 0.99, choice changed 0.01 (planted 0.42); ch-words 104, not spelled under the rule 0
+   P3 line 1: dadaiin chetyk chdalst chtkeey chaiir chply* tteodm dmtyarkaldy chosoev*
+      moves 12; r3 turns 1 (forced 1); ch pairs 1: no r3 turn 1, choice changed 0 (planted 1); chosen chdalst:chety, chtkeey:chety, chaiir:chety, chply:chety, chosoev:chety
+   P3 line 2: oety chesk chdaramy* chvf* chdly* chdaram dchf qokar chpdal*
+      moves 6; r3 turns 0 (forced 0); ch pairs 3: no r3 turn 3, choice changed 0 (planted 2); chosen chesk:chety, chdaramy:chety, chvf:chety, chdly:chety, chdaram:chety, chpdal:chety
+   P3 line 3: teodar chsheky* choplm* chldas* chdkaocfor esalety chokalp* chm* chodyp
+      moves 7; r3 turns 0 (forced 0); ch pairs 4: no r3 turn 4, choice changed 0 (planted 2); chosen chsheky:chety, choplm:chety, chldas:chety, chdkaocfor:chety, chokalp:chety, chm:chety, chodyp:chety
+   P3 line 4: chady* chpely* char ketyl chedaly vchedaiin xetyos chotardaly* chvol* ochdy
+      moves 8; r3 turns 2 (forced 0); ch pairs 3: no r3 turn 2, choice changed 0 (planted 0); chosen chady:chety, chpely:chety, char:chety, chotardaly:chety, chvol:chety
+   P3 line 5: aedaiinv medaiin chteodn chalo chedaiin otardety chdaiir* chotyo
+      moves 6; r3 turns 1 (forced 1); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chteodn:chedaiin, chalo:chedaiin, chdaiir:chety, chotyo:chety
+   P3 line 6: sedaiiny soeoaiin chyty* aedaiiny dntyldy chyl samodar otdkals
+      moves 5; r3 turns 1 (forced 1); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chyty:chedaiin, chyl:chedaiin
+   P3 line 7: chchys okeesf chpaiinly
+      moves 2; r3 turns 1 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chpaiinly:chety
+   P3 line 8: aschety chotal choty chetyv chosld chddalr* llty chotard ychn chsoeos*
+      moves 7; r3 turns 0 (forced 0); ch pairs 1: no r3 turn 1, choice changed 0 (planted 0); chosen chotal:chety, choty:chety, chosld:chety, chddalr:chety, chotard:chety, chsoeos:chety
+   P3 line 9: ch chsoff* cher artyl rkedam chv p okey chramotal chos*
+      moves 6; r3 turns 0 (forced 0); ch pairs 1: no r3 turn 1, choice changed 0 (planted 1); chosen ch:chety, chsoff:chety, chv:chety, chramotal:chety, chos:chety
+   P3 line 10: chaiind cherl chdark chyky* chokal* okal chetytey chokeyr* chl
+      moves 4; r3 turns 0 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 0); chosen chaiind:chety, chdark:chety, chyky:chety, chokal:chety, chokeyr:chety, chl:chety
+   P3 line 11: chym chshr* chkotars* mtardaly chetymy chly choteeom* xdyes aedaiin
+      moves 7; r3 turns 2 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 1); chosen chshr:chety, chkotars:chety, chly:chety, choteeom:chety
+   P3 line 12: otodchr aedaiiny chsdal* cheesv chm chochfos schkeal pchchy rtyar
+      moves 8; r3 turns 2 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chsdal:chedaiin, chm:chety, chochfos:chety
+   P3 line 13: chos chocfory otety chas* chqokay chk chety chotaes* otalv
+      moves 5; r3 turns 1 (forced 0); ch pairs 1: no r3 turn 1, choice changed 0 (planted 1); chosen chos:chety, chocfory:chety, chas:chety, chqokay:chety, chk:chety, chotaes:chety
+   P3 line 14: f sholkeedalty mxchotoaralarar rkedar chdaram chas* ochd chety mchety
+      moves 5; r3 turns 0 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chdaram:chety, chas:chety
+   P3 line 15: slower than 30 s
+   P3 line 16: rdaiinty chr chety chddalm chsheky* xchy chteos detyy choal* chokear*
+      moves 7; r3 turns 1 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 1); chosen chr:chedaiin, chddalm:chety, chsheky:chety, chteos:chety, choal:chety, chokear:chety
+   P3 line 17: chocforpo* chldairal* chlxy* opaar opam f chmrkees*
+      moves 5; r3 turns 0 (forced 0); ch pairs 3: no r3 turn 3, choice changed 0 (planted 2); chosen chocforpo:chety, chldairal:chety, chlxy:chety, chmrkees:chety
+   P3 line 18: chocfor* chdal schetyy chetyl frkaldy rkchety chdaram* pyoty chddar
+      moves 7; r3 turns 0 (forced 0); ch pairs 1: no r3 turn 1, choice changed 0 (planted 1); chosen chocfor:chety, chdal:chety, chdaram:chety, chddar:chety
+   P3 line 19: slower than 30 s
+   P3 line 20: choteeody* chokals* pty chse daletyf chod* chotk* chddal* cht*
+      moves 5; r3 turns 0 (forced 0); ch pairs 5: no r3 turn 5, choice changed 0 (planted 1); chosen choteeody:chety, chokals:chety, chse:chety, chod:chety, chotk:chety, chddal:chety, cht:chety
+   P3 line 21: chdaram chedaiin dalr chmas chokeelyt dydshekr cheodarn chofol* chsher* ocht chst
+      moves 9; r3 turns 0 (forced 0); ch pairs 1: no r3 turn 1, choice changed 0 (planted 0); chosen chdaram:chedaiin, chmas:chedaiin, chokeelyt:chedaiin, cheodarn:chedaiin, chofol:chedaiin, chsher:chedaiin, chst:chedaiin
+   P3 line 22: chas* fkals chvs* dshdyv chetyldy tchokeely chrs karodyk chy* okearam
+      moves 9; r3 turns 0 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 2); chosen chas:chety, chvs:chety, chrs:chety, chy:chety
+   P3 line 23: chofol* chedaiin olkchyodal chxdkals* choy* chs okeymy chsoeos* chmaly* rkedam
+      moves 8; r3 turns 0 (forced 0); ch pairs 4: no r3 turn 4, choice changed 0 (planted 2); chosen chofol:chedaiin, chxdkals:chedaiin, choy:chedaiin, chs:chedaiin, chsoeos:chedaiin, chmaly:chedaiin
+   P3 line 24: chokaly* chxrdly* chedaiin mtyk oedaiine chak* chetyy opchd chdam* chety
+      moves 8; r3 turns 1 (forced 0); ch pairs 3: no r3 turn 2, choice changed 1 (planted 0); chosen chokaly:chedaiin, chxrdly:chedaiin, chak:chedaiin, chdam:chety
+   P3 line 25: mokeey chty ookeely chetyek chdfeeor* chdydas* chety char* chfo
+      moves 6; r3 turns 0 (forced 0); ch pairs 2: no r3 turn 2, choice changed 0 (planted 1); chosen chty:chety, chdfeeor:chety, chdydas:chety, char:chety, chfo:chety
+   P3 line 26: ftyas chety cheees chdalyv chr* chs setyr chsl* sarched chodkals* chko*
+      moves 5; r3 turns 0 (forced 0); ch pairs 3: no r3 turn 3, choice changed 0 (planted 2); chosen chdalyv:chety, chr:chety, chs:chety, chsl:chety, chodkals:chety, chko:chety
+   P3 line 27: slower than 30 s
+   P3 line 28: dytyf cht* cholkm cheir choees* chddax* vdaiinoshert ovchety chvarkaldy ok
+      moves 11; r3 turns 1 (forced 1); ch pairs 2: no r3 turn 2, choice changed 0 (planted 2); chosen cht:chedaiin, cholkm:chedaiin, choees:chedaiin, chddax:chedaiin, chvarkaldy:chedaiin
+   P3 line 29: oetyefopal chart chety chokev akedaiin chety chokal otodtyeyaralarar chsoeft*
+      moves 10; r3 turns 2 (forced 1); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chart:chety, chokev:chety, chokal:chety, chsoeft:chety
+   P3 line 30: charm* chl* ochvt cheoeedal chr otety chchfor ddalyty
+      moves 4; r3 turns 0 (forced 0); ch pairs 1: no r3 turn 1, choice changed 0 (planted 1); chosen charm:chety, chl:chety, chr:chety, chchfor:chety
+   P3 line 31: chees xdox opaiin choke* ochokeelyl chokar* chsar chety chm*
+      moves 6; r3 turns 1 (forced 1); ch pairs 2: no r3 turn 2, choice changed 0 (planted 0); chosen choke:chety, chokar:chety, chsar:chety, chm:chety
+   P3 line 32: chopaiin* olchodal vdaiin oedaiinly chetyal
+      moves 1; r3 turns 0 (forced 0); ch pairs 0: no r3 turn 0, choice changed 0 (planted 0); chosen chopaiin:chedaiin
+## P3 every disc anew before every word: per line r3 turns 0.53, forced 0.19; ch pairs 49: without an r3 turn 0.96, choice changed 0.02 (planted 0.47); ch-words 77, not spelled under the rule 0
+
+# time 437 s
+
+# time 437 s (one process), peak memory 616 MB
