@@ -49,7 +49,7 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 | L15 | Kusy po niti zvenku dovnitř, z každého disku nejvýš jeden (kandidát na krok A) | Opus | navržená |
 | L16 | Krok jako pravidlo volby podle stavu kola | jeho | navržená |
 | L17 | Mezera jako otisk pootočení disku | Fable | padla |
-| L18 | Praskliny: přilepený glyf + obyčejné slovo (`ltsholy`) | jeho (výklady) + Fable (kostra) | navržená |
+| L18 | Praskliny: přilepený glyf + obyčejný tvar slova (`ltsholy`) | jeho (výklady) + Fable (kostra) | navržená |
 | L19 | Slova, která nejdou ani se čtyřmi disky | Opus | otevřená |
 | L20 | Dělení slov a přepis | jeho | drží |
 | L21 | „Nenapsatelná“ slova f66r | Fable | padla |
@@ -312,11 +312,11 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 
 *Protipříklad: čtyři slova f66r ř. 5 s mezerami na jedné niti d q4 se zobáčkem na 170 q4 (−30°), mezi nimi žádné otočení.*
 
-### L18 · Praskliny: přilepený glyf + obyčejné slovo (`ltsholy`)
+### L18 · Praskliny: přilepený glyf + obyčejný tvar slova (`ltsholy`)
 
 **Čí:** jeho (výklady) + Fable (kostra) · **stav:** navržená
 
-**Tvrdí:** Anomálie f66r (`ltsholy`, `lpchees`, `ykshedy`, `lsheody`, `tosheo`) mají jednu kostru: glyf navíc (`l`, `y`, `t`, znaky řady) + obyčejné slovo; pod `12|34` nejdou z jedné niti při žádném natočení, pod `1|2|3|4` ano.
+**Tvrdí:** Anomálie f66r (`ltsholy`, `lpchees`, `ykshedy`, `lsheody`, `tosheo`) mají jednu kostru: glyf navíc (`l`, `y`, `t`, znaky řady) + obyčejný tvar slova; zbytek je doložené slovo knihy jen u dvou z pěti (`sheody` 45×, `kshedy` 5×; `tsholy`, `pchees`, `osheo` 0×); pod `12|34` nejdou z jedné niti při žádném natočení, pod `1|2|3|4` ano.
 
 **Stojí na:** `data/results/2026-11-08_thread_envelope/thread_extract_f66r_run.txt`, `~/.cache/kolo_pouziti_save/four_discs_examples_run.txt`
 
@@ -330,7 +330,7 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 
 > !! (RemoteFox, 8. 11. 10:32:27, chat controllera, přepis fdd0c927) „ale kdyz proste vidis v textu ltsholy, tak je to krasny, je to prasklina v sifre, anomalie.“
 
-**Výklad (Fable):** Po odloupnutí prvního glyfu zbyde obyčejné slovo (`l`+`tsholy`, `l`+`pchees`, `y`+`kshedy`, `l`+`sheody`, `t`+`osheo`). Na f66r.75 je ve sloupci `l` a v řádku `l`+`pchees` a `l`+`tsholy`. Samostatná jednoglyfová slova f66r jsou `sh`, `y`, `l`, tytéž glyfy jako přilepené. Z jeho tří výkladů sedí nejlíp první (nastavení), druhý odporuje (shluky `lt-`, `lp-`, `yk-` kniha má), třetí je v obálce neodlišitelný; první a třetí rozliší směr závislosti (poloha následujících, nebo předchozího slova). `ltsholy` je hapax, `lt-` začíná v ZL 33 slov.
+**Výklad (Fable):** Po odloupnutí prvního glyfu zbyde obyčejný tvar slova (`l`+`tsholy`, `l`+`pchees`, `y`+`kshedy`, `l`+`sheody`, `t`+`osheo`); doložené slovo knihy je zbytek jen u dvou z pěti (celý rukopis, 35 048 tokenů: `sheody` 45×, `kshedy` 5×; `tsholy`, `pchees`, `osheo` 0×, tvarově blízko `tshol` 6×, `tsho` 5×, `sholy` 3×, `pcheos` 3×, `oshey` 5×; celá slova `ltsholy` 1×, `lpchees` 1×, `tosheo` 2×, `ykshedy` 2×, `lsheody` 3×). Na f66r.75 je ve sloupci `l` a v řádku `l`+`pchees` a `l`+`tsholy`. Samostatná jednoglyfová slova f66r jsou `sh`, `y`, `l`, tytéž glyfy jako přilepené. Z jeho tří výkladů sedí nejlíp první (nastavení), druhý odporuje (shluky `lt-`, `lp-`, `yk-` kniha má), třetí je v obálce neodlišitelný; první a třetí rozliší směr závislosti (poloha následujících, nebo předchozího slova). `ltsholy` je hapax, `lt-` začíná v ZL 33 slov.
 
 **Výklad (Opus):** Pod `1|2|3|4` jde všech pět z jedné polohy. Pod `12|34` potřebuje `ltsholy` tři polohy niti. Fable a Opus mají pro `ltsholy` pod čtyřmi disky každá jinou skladbu (obě jdou).
 
@@ -434,7 +434,7 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 
 **Stojí na:** `~/.cache/kolo_pouziti_save/complements.py`, `~/.cache/kolo_pouziti_save/complements_run.txt`, `data/results/2026-11-08_thread_envelope/addendum_f66r_manuscript_i290_run.txt`
 
-**Výklad (Opus):** Pozorování z jednoho místa (11:16), oprava podle Fable (11:19): přesný doplněk je jen `ot` (`ot|eeody`), `r` doplněk `qok` není (to by bylo `ar`). Výsledek 11:23, padla pod `12|34`: nástroj sílu má (plant s doplňky 120 slov proti 19,7), na jeho osmi stránkách bere doplněk 189 slov proti 173,5 u náhodného jiného řádku, 146 z 1 000 losů stejně nebo víc. `rotaiin` bere doplněk vynuceně, ale takové slovo má při −30° i 6 z 30 jiných řádků f66r: vlastnost častých položek `qokar` a `oteeody`, ne polohy. Kde se to láme: 6 z 8 slov ř. 6 při natočení ř. 5 z jedné niti nejde. Nový kandidát (11:23, navržený, Fable ho oponuje): na přechodu řádku zůstane natočený disk s položkou, ze které se opisuje (r4 s `oteeody`), a točí se jen ostatní (úkol LU4).
+**Výklad (Opus):** Pozorování z jednoho místa (11:16), oprava podle Fable (11:19): přesný doplněk je jen `ot` (`ot|eeody`), `r` doplněk `qok` není (to by bylo `ar`). Výsledek 11:23, padla pod `12|34`: nástroj sílu má (plant s doplňky 120 slov proti 19,7), na jeho osmi stránkách bere doplněk 189 slov proti 173,5 u náhodného jiného řádku, 146 z 1 000 losů stejně nebo víc. `rotaiin` bere doplněk vynuceně, ale takové slovo má při −30° i 6 z 30 jiných řádků f66r: vlastnost častých položek `qokar` a `oteeody`, ne polohy. Kde se to láme: 6 z 8 slov ř. 6 při natočení ř. 5 z jedné niti nejde. Nový kandidát (11:23, navržený, Fable ho oponuje): na přechodu řádku zůstane natočený disk s položkou, ze které se opisuje (r4 s `oteeody`), a točí se jen ostatní (úkol LU4). Baseline (13:01, Fable souhlasí): jestli disk drží přes zlom, se nad volnou obálkou změřit nedá. Slovo s volnou skladbou připustí skoro každé natočení disku a pravidla bez stavu (zvenku dovnitř, nejméně kusů) ho sevřou jen u 2 až 8 % slov. Sevřou se jen slova s jedinou skladbou přes vzácné položky: `qokeody` a `qokeeody` = `qok` z `qokar` + `eody` / `eeody` z `oteeody`, zobáček r4 na `s` až 171 čtvrtiny 4, na ř. 5, 8 i 22 f66r, ale vždy jako tentýž typ slova. LU4 čeká na pravidlo volby podle stavu kola (u zobáčku, pod nití).
 
 **Výklad (Fable):** Zkouška podle jejího návrhu: jen přesné doplňky (kus + doplněk = celá položka, doplněk aspoň o 2 glyfech), nula polohou a nula řádkem, vynucenost skladby, plant.
 
@@ -453,7 +453,7 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 - **LU1 · Zadání čtyři disky: `1|2|3|4` do výchozích seskupení, řešič tahů (volný režim a krok), u každého slova stav kola (pod nití, u zobáčku), test nástroje na dvou plantech, ukázka f66r ř. 5 a 13 slovo po slovu** · k L14, L16 · kdo: subagentka (worktree ctyri_disky), zadání Opus · stav: běží od 11:14. Zadání `voynich-provoz/predavky/zadani_ctyri_disky_2026-11-08.md`.
 - **LU2 · Krok A z jednoho místa: kandidát „kusy po niti zvenku dovnitř, z každého disku nejvýš jeden“, nebo co ukázka z LU1 ukáže** · k L15, L16 · kdo: Opus s Fable · stav: čeká na LU1.
 - **LU3 · Smyčka: krok A beze změny po řádcích f66r, f58r a jeho dalších stránkách; slova napsaná a nenapsaná, kde se láme, krok B s důvodem, A + B o řádek níž** · k L16 · kdo: Opus s Fable · stav: čeká na LU2.
-- **LU4 · Na přechodu řádku zůstane natočený disk s položkou, ze které se opisuje (r4 s `oteeody`), a točí se jen ostatní: ř. 6 f66r s δ r4 z ř. 5 a volnými δ r2, δ r3 proti slovům rozdaným mezi řádky** · k L25, L14 · kdo: Opus (návrh 11:23), Fable oponuje · stav: navržený. Zkouška nástrojem čtyř disků z LU1.
+- **LU4 · Na přechodu řádku zůstane natočený disk s položkou, ze které se opisuje (r4 s `oteeody`), a točí se jen ostatní: ř. 6 f66r s δ r4 z ř. 5 a volnými δ r2, δ r3 proti slovům rozdaným mezi řádky** · k L25, L14 · kdo: Opus (návrh 11:23), Fable oponuje · stav: čeká na krok s pravidlem. Zkouška nástrojem čtyř disků z LU1. Baseline 13:01 (Opus, Fable souhlasí): nad volnou obálkou pod `1|2|3|4` nemá „drží disk“ sílu. Poloha čtení na disku ukazuje jen, jaký vzácný glyf slovo chce (sdílené páry r1 jsou slova `qo-` s `q` z `qokar`), a natočení slovo s volnou skladbou neurčí (náhodné dvojice slov se shodnou v 75 až 97 %). Pravidla bez stavu (zvenku dovnitř, nejméně kusů) sevřou natočení jen u 2 až 8 % slov f66r a f58r. Měří se až pod pravidlem volby podle stavu kola, v režimu krok nástroje.
 - **LU5 · Inventář prasklin na jeho osmi stránkách: token, který žádné přerozdělení mezer nesloží ze slov knihy, a token, který pod `1|2|3|4` nejde z jedné polohy v žádném dělení; třídy podle kostry** · k L18, L19, L20 · kdo: Fable (v zadání LU1, oddíl 1) · stav: navržený.
 - **LU6 · Směr závislosti přilepeného glyfu: patří do poloh následujícího slova (nastavení), nebo předchozího (podmíněný opis); případ po případu z obálky** · k L18 · kdo: Fable · stav: navržený. Výpis slov, ne verdikt.
 - **LU7 · `p`/`f` na začátku odstavce proti čtvrtině kola (odstavce na `p` ve čtvrtinách 3–4, na `f` v 1–2)** · k L22 · kdo: Fable · stav: navržený. Výpis, ne verdikt.
