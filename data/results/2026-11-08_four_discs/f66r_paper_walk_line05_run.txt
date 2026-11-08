@@ -1,0 +1,172 @@
+# f66r, text papir_prepis.txt (remotefox-paper); cuts wlr, every variant of the canon; free mode = the fewest moves between words, then pieces
+
+# line 5 (f66r.54): qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+
+## 1|2|3|4 (discs dairal+r1, r2, r3, r4+centre): 1 moves between words, 21 pieces, 0 turns inside words; 5.7 s
+ 1 qokeeody       qok(r1 qokar left [0:3]) + eeod(r3 okeeod right [2:6]) + y(r4 sheky right [4:5])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [k]; r3 ok[e]eod; r4 shek[y]; centre [o]cfhor; beaks: v r1 (disc 1) -> row gap, v r4 (disc 4) -> row o q1, r1 [sh]er, v r3 (disc 3) -> row k q3, r1 ot[y]
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 2.0, disc 4 2.5; orders its shapes allow here: outside in, 1 a disc 2
+     in every solution with 1 moves: discs stands, -, stands, stands; composition free, split free, rings free
+ 2 qokeody        qok(r1 qokar left [0:3]) + eod(r3 okeeod right [3:6]) + y(r4 sheky right [4:5])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [k]; r3 ok[e]eod; r4 shek[y]; centre [o]cfhor; beaks: v r1 (disc 1) -> row gap, v r4 (disc 4) -> row o q1, r1 [sh]er, v r3 (disc 3) -> row k q3, r1 ot[y]
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 2.0, disc 4 2.5; orders its shapes allow here: outside in, 1 a disc 2
+     in every solution with 1 moves: discs stands, -, stands, stands; composition free, split free, rings free
+ 3 qokeody        qok(r1 qokar left [0:3]) + eod(r3 okeeod right [3:6]) + y(r4 sheky right [4:5])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [k]; r3 ok[e]eod; r4 shek[y]; centre [o]cfhor; beaks: v r1 (disc 1) -> row gap, v r4 (disc 4) -> row o q1, r1 [sh]er, v r3 (disc 3) -> row k q3, r1 ot[y]
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 2.0, disc 4 2.5; orders its shapes allow here: outside in, 1 a disc 2
+     in every solution with 1 moves: discs stands, -, stands, stands; composition free, split free, rings free
+ 4 qokar          qokar(r1 qokar whole [0:5])  [one ring, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [k]; r3 ok[e]eod; r4 shek[y]; centre [o]cfhor; beaks: v r1 (disc 1) -> row gap, v r4 (disc 4) -> row o q1, r1 [sh]er, v r3 (disc 3) -> row k q3, r1 ot[y]
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 2.0, disc 4 2.5; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 1 moves: discs stands, -, -, -; composition forced, split forced, rings forced
+ 5 sheky          sheky(r4 sheky whole [0:5])  [one ring, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [k]; r3 ok[e]eod; r4 shek[y]; centre [o]cfhor; beaks: v r1 (disc 1) -> row gap, v r4 (disc 4) -> row o q1, r1 [sh]er, v r3 (disc 3) -> row k q3, r1 ot[y]
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 2.0, disc 4 2.5; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 1 moves: discs -, -, -, stands; composition forced, split forced, rings forced
+ 6 qokeeody       qok(r1 qokar left [0:3]) + eeod(r3 okeeod right [2:6]) + y(r4 sheky right [4:5])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [k]; r3 ok[e]eod; r4 shek[y]; centre [o]cfhor; beaks: v r1 (disc 1) -> row gap, v r4 (disc 4) -> row o q1, r1 [sh]er, v r3 (disc 3) -> row k q3, r1 ot[y]
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 2.0, disc 4 2.5; orders its shapes allow here: outside in, 1 a disc 2
+     in every solution with 1 moves: discs stands, -, stands, stands; composition free, split free, rings free
+   -- disc 3 turns +160.7..+164.6 deg (+30.7 places, +1.81 quarter)
+ 7 okedy          o(rc ocfhor left [0:1]) + ked(r3 kedar left [0:3]) + y(r4 sheky right [4:5])  [mixed]
+     under the thread: r1 qok[ar]; r2 [k]; r3 ke[d]ar; r4 shek[y]; centre [o]cfhor; beaks: v r1 (disc 1) -> row gap, v r4 (disc 4) -> row o q1, r1 [sh]er, v r3 (disc 3) -> row gap, r1 [v]
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 1.9, disc 4 2.5; orders its shapes allow here: mixed 1
+     in every solution with 1 moves: discs -, -, either, stands; composition free, split free, rings free
+ 8 kodary         k(r2 k whole [0:1]) + o(rc ocfhor left [0:1]) + dar(r3 kedar right [2:5]) + y(r4 sheky right [4:5])  [mixed]
+     under the thread: r1 qok[ar]; r2 [k]; r3 ke[d]ar; r4 shek[y]; centre [o]cfhor; beaks: v r1 (disc 1) -> row gap, v r4 (disc 4) -> row o q1, r1 [sh]er, v r3 (disc 3) -> row gap, r1 [v]
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 1.9, disc 4 2.5; orders its shapes allow here: mixed 1
+     in every solution with 1 moves: discs -, stands, either, stands; composition free, split free, rings free
+   plain step (pieces under the thread, nothing between words): writes 7 of 8: qokeeody qokeody qokeody qokar sheky qokeeody okedy
+     kodary: breaks, mended by turning 1 disc(s): disc 3 -115.4..-109.2 deg (-21.2 places, -1.25 quarter); e.g. k(r3 k whole [0:1]) + o(rc ocfhor left [0:1]) + d(r2 d whole [0:1]) + ar(r1 qokar right [3:5]) + y(r4 sheky right [4:5])
+   NULLS (1|2|3|4, 10 draws each, 432 s): the line: 1 moves, plain step writes 7 of 8
+      words dealt from the page  9 draws slower than 30 s apart; moves median 4.0 (4..4), as few as the line 0 of 1; plain step writes median 5.0 (5..5), as many as the line 0 of 1
+      arcs turned by word type   1 draws slower than 30 s apart; moves median 6.0 (5..6), as few as the line 0 of 9; plain step writes median 4.0 (3..4), as many as the line 0 of 9
+
+## 1|2|34 (discs dairal+r1, r2, r3+r4+centre): 4 moves between words, 17 pieces, 0 turns inside words; 0.5 s
+ 1 qokeeody       qok(r1 qokar left [0:3]) + eeody(r4 oteeody right [2:7])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [k]; r3 [aiin]; r4 ot[e]eody; centre [o]tardaly; beaks: v r1 (disc 1) -> row gap, v r4 (disc 3) -> row e q4, r1 dyda[s], v r3 (disc 3) -> row 171 q4, r1 shk[e]al
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 1.2; orders its shapes allow here: outside in, 1 a disc 2
+     in every solution with 4 moves: discs stands, -, stands; composition free, split free, rings free
+ 2 qokeody        qok(r1 qokar left [0:3]) + eody(r4 oteeody right [3:7])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [k]; r3 [aiin]; r4 ot[e]eody; centre [o]tardaly; beaks: v r1 (disc 1) -> row gap, v r4 (disc 3) -> row e q4, r1 dyda[s], v r3 (disc 3) -> row 171 q4, r1 shk[e]al
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 1.2; orders its shapes allow here: outside in, 1 a disc 2
+     in every solution with 4 moves: discs stands, -, either; composition free, split free, rings free
+ 3 qokeody        qok(r1 qokar left [0:3]) + eody(r4 oteeody right [3:7])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [k]; r3 [aiin]; r4 ot[e]eody; centre [o]tardaly; beaks: v r1 (disc 1) -> row gap, v r4 (disc 3) -> row e q4, r1 dyda[s], v r3 (disc 3) -> row 171 q4, r1 shk[e]al
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 1.2; orders its shapes allow here: outside in, 1 a disc 2
+     in every solution with 4 moves: discs stands, -, either; composition free, split free, rings free
+ 4 qokar          qokar(r1 qokar whole [0:5])  [one ring, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [k]; r3 [aiin]; r4 ot[e]eody; centre [o]tardaly; beaks: v r1 (disc 1) -> row gap, v r4 (disc 3) -> row e q4, r1 dyda[s], v r3 (disc 3) -> row 171 q4, r1 shk[e]al
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 1.2; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 4 moves: discs stands, -, -; composition forced, split forced, rings forced
+   -- disc 3 turns +12.2..+28.4 deg (+3.8 places, +0.23 quarter)
+ 5 sheky          sheky(r4 sheky whole [0:5])  [one ring, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [k]; r3 [@172;]; r4 sh[e]ky; centre [ocfh]or; beaks: v r1 (disc 1) -> row gap, v r4 (disc 3) -> row gap, r1 [s]aiin, v r3 (disc 3) -> row gap, r1 gap o|k
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 15.0; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 4 moves: discs -, -, turns; composition forced, split forced, rings forced
+   -- disc 3 turns -28.4..-7.4 deg (-3.4 places, -0.20 quarter)
+ 6 qokeeody       qok(r1 qokar left [0:3]) + eeody(r4 oteeody right [2:7])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [k]; r3 gap daiin|aiin; r4 o[t]eeody; beaks: v r1 (disc 1) -> row gap, v r4 (disc 3) -> row gap, r1 gap dydas|o, v r3 (disc 3) -> row 171 q4, r1 shke[al]
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 5.9; orders its shapes allow here: outside in, 1 a disc 2
+     in every solution with 4 moves: discs stands, -, turns; composition free, split free, rings free
+   -- disc 1 turns -96.4..-87.1 deg (-17.3 places, -1.02 quarter)
+   -- disc 3 turns +40.5..+46.9 deg (+8.3 places, +0.49 quarter)
+ 7 okedy          o(r4 otodal left [0:1]) + ked(r3 kedar left [0:3]) + y(r1 saly right [3:4])  [inside out]
+     under the thread: r1 sal[y]; r2 [k]; r3 ke[d]ar; r4 o[t]odal; centre olk[e]edal [ocfho]r; beaks: v r1 (disc 1) -> row v q4, v r4 (disc 3) -> row k q1, r1 gap rkedam|sh, v r3 (disc 3) -> row gap, r1 gap o|rkedam
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 0.5; orders its shapes allow here: inside out 1
+     in every solution with 4 moves: discs either, -, either; composition free, split free, rings free
+ 8 kodary         k(r2 k whole [0:1]) + o(r4 otodal left [0:1]) + dar(r3 kedar right [2:5]) + y(r1 saly right [3:4])  [mixed]
+     under the thread: r1 sal[y]; r2 [k]; r3 ke[d]ar; r4 o[t]odal; centre olk[e]edal [ocfho]r; beaks: v r1 (disc 1) -> row v q4, v r4 (disc 3) -> row k q1, r1 gap rkedam|sh, v r3 (disc 3) -> row gap, r1 gap o|rkedam
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 0.5; orders its shapes allow here: mixed 1
+     in every solution with 4 moves: discs either, stands, either; composition free, split free, rings free
+   plain step (pieces under the thread, nothing between words): writes 5 of 8: qokeeody qokeody qokeody qokar qokeeody
+     sheky: breaks, mended by turning 1 disc(s): disc 3 +12.2..+28.4 deg (+3.8 places, +0.23 quarter); e.g. sheky(r4 sheky whole [0:5])
+     okedy: breaks, mended by turning 1 disc(s): disc 3 +39.2..+41.7 deg (+7.6 places, +0.45 quarter); e.g. o(rc okear left [0:1]) + ked(r3 kedar left [0:3]) + y(r2 y whole [0:1])
+     kodary: breaks, mended by turning 1 disc(s): disc 3 +12.2..+15.0 deg (+2.6 places, +0.15 quarter); e.g. k(r2 k whole [0:1]) + o(rc ocfhor left [0:1]) + d(r3 daiin left [0:1]) + ar(r1 qokar right [3:5]) + y(r4 sheky right [4:5])
+   NULLS (1|2|34, 10 draws each, 23 s): the line: 4 moves, plain step writes 5 of 8
+      words dealt from the page  0 draws slower than 30 s apart; moves median 7.0 (4..10), as few as the line 2 of 10; plain step writes median 3.0 (3..4), as many as the line 0 of 10
+      arcs turned by word type   0 draws slower than 30 s apart; moves median 7.5 (6..8), as few as the line 0 of 10; plain step writes median 3.0 (2..4), as many as the line 0 of 10
+
+## 1|23|4 (discs dairal+r1, r2+r3, r4+centre): 2 moves between words, 21 pieces, 0 turns inside words; 0.5 s
+ 1 qokeeody       qok(r1 qokar left [0:3]) + eeod(r3 okeeod right [2:6]) + y(r4 sheky right [4:5])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 gap s|@170;; r3 ok[e]eod; r4 she[k]y; centre [ocfh]or; beaks: v r1 (disc 1) -> row t q2, v r4 (disc 3) -> row m q2, r1 sh[e]r, v r3 (disc 2) -> r1 ot[y]
+     position widths (deg): disc 1 4.6, disc 2 2.0, disc 3 6.4; orders its shapes allow here: outside in, 1 a disc 1
+     in every solution with 2 moves: discs stands, stands, stands; composition forced, split forced, rings forced
+ 2 qokeody        qok(r1 qokar left [0:3]) + eod(r3 okeeod right [3:6]) + y(r4 sheky right [4:5])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 gap s|@170;; r3 ok[e]eod; r4 she[k]y; centre [ocfh]or; beaks: v r1 (disc 1) -> row t q2, v r4 (disc 3) -> row m q2, r1 sh[e]r, v r3 (disc 2) -> r1 ot[y]
+     position widths (deg): disc 1 4.6, disc 2 2.0, disc 3 6.4; orders its shapes allow here: outside in, 1 a disc 1
+     in every solution with 2 moves: discs stands, stands, stands; composition forced, split forced, rings forced
+ 3 qokeody        qok(r1 qokar left [0:3]) + eod(r3 okeeod right [3:6]) + y(r4 sheky right [4:5])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 gap s|@170;; r3 ok[e]eod; r4 she[k]y; centre [ocfh]or; beaks: v r1 (disc 1) -> row t q2, v r4 (disc 3) -> row m q2, r1 sh[e]r, v r3 (disc 2) -> r1 ot[y]
+     position widths (deg): disc 1 4.6, disc 2 2.0, disc 3 6.4; orders its shapes allow here: outside in, 1 a disc 1
+     in every solution with 2 moves: discs stands, stands, stands; composition forced, split forced, rings forced
+ 4 qokar          qokar(r1 qokar whole [0:5])  [one ring, 1 a disc]
+     under the thread: r1 qok[ar]; r2 gap s|@170;; r3 ok[e]eod; r4 she[k]y; centre [ocfh]or; beaks: v r1 (disc 1) -> row t q2, v r4 (disc 3) -> row m q2, r1 sh[e]r, v r3 (disc 2) -> r1 ot[y]
+     position widths (deg): disc 1 4.6, disc 2 2.0, disc 3 6.4; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 2 moves: discs stands, -, -; composition forced, split forced, rings forced
+ 5 sheky          sheky(r4 sheky whole [0:5])  [one ring, 1 a disc]
+     under the thread: r1 qok[ar]; r2 gap s|@170;; r3 ok[e]eod; r4 she[k]y; centre [ocfh]or; beaks: v r1 (disc 1) -> row t q2, v r4 (disc 3) -> row m q2, r1 sh[e]r, v r3 (disc 2) -> r1 ot[y]
+     position widths (deg): disc 1 4.6, disc 2 2.0, disc 3 6.4; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 2 moves: discs -, -, stands; composition forced, split forced, rings forced
+ 6 qokeeody       qok(r1 qokar left [0:3]) + eeod(r3 okeeod right [2:6]) + y(r4 sheky right [4:5])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 gap s|@170;; r3 ok[e]eod; r4 she[k]y; centre [ocfh]or; beaks: v r1 (disc 1) -> row t q2, v r4 (disc 3) -> row m q2, r1 sh[e]r, v r3 (disc 2) -> r1 ot[y]
+     position widths (deg): disc 1 4.6, disc 2 2.0, disc 3 6.4; orders its shapes allow here: outside in, 1 a disc 1
+     in every solution with 2 moves: discs stands, stands, either; composition free, split forced, rings forced
+   -- disc 3 turns -29.4..-19.6 deg (-4.6 places, -0.27 quarter)
+ 7 okedy          oke(r3 okeeod left [0:3]) + dy(r4 oteeody right [5:7])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 gap s|@170;; r3 ok[e]eod; r4 oteeo[d]y; centre [o]tardaly; beaks: v r1 (disc 1) -> row t q2, v r4 (disc 3) -> row d q2, r1 gap shkeal|dydas, v r3 (disc 2) -> r1 ot[y]
+     position widths (deg): disc 1 4.6, disc 2 2.0, disc 3 3.4; orders its shapes allow here: outside in, 1 a disc 1
+     in every solution with 2 moves: discs -, either, either; composition free, split free, rings free
+   -- disc 2 turns +126.9..+132.2 deg (+24.5 places, +1.44 quarter)
+ 8 kodary         k(r2 k whole [0:1]) + o(rc otardaly left [0:1]) + d(r3 daiin left [0:1]) + ar(r1 qokar right [3:5]) + y(r4 oteeody right [6:7])  [mixed]
+     under the thread: r1 qok[ar]; r2 [k]; r3 [d]aiin; r4 oteeo[d]y; centre [o]tardaly; beaks: v r1 (disc 1) -> row gap, v r4 (disc 3) -> row 171 q4, r1 gap shkeal|dydas, v r3 (disc 2) -> r1 dyd[a]s
+     position widths (deg): disc 1 4.6, disc 2 3.3, disc 3 3.4; orders its shapes allow here: mixed 2
+     in every solution with 2 moves: discs either, either, stands; composition free, split free, rings free
+   plain step (pieces under the thread, nothing between words): writes 6 of 8: qokeeody qokeody qokeody qokar sheky qokeeody
+     okedy: breaks, mended by turning 1 disc(s): disc 1 +9.8..+17.6 deg (+2.6 places, +0.15 quarter); e.g. oke(r3 okeeod left [0:3]) + d(r1 daram left [0:1]) + y(r4 sheky right [4:5])
+     kodary: breaks, mended by turning 1 disc(s): disc 2 +126.9..+132.2 deg (+24.5 places, +1.44 quarter); e.g. k(r2 k whole [0:1]) + o(rc ocfhor left [0:1]) + d(r3 daiin left [0:1]) + ar(r1 qokar right [3:5]) + y(r4 sheky right [4:5])
+   NULLS (1|23|4, 10 draws each, 32 s): the line: 2 moves, plain step writes 6 of 8
+      words dealt from the page  0 draws slower than 30 s apart; moves median 6.0 (3..9), as few as the line 0 of 10; plain step writes median 4.0 (3..5), as many as the line 0 of 10
+      arcs turned by word type   0 draws slower than 30 s apart; moves median 7.0 (6..8), as few as the line 0 of 10; plain step writes median 3.0 (3..4), as many as the line 0 of 10
+
+## 12|3|4 (discs dairal+r1+r2, r3, r4+centre): 1 moves between words, 22 pieces, 0 turns inside words; 0.4 s
+ 1 qokeeody       qok(r1 qokar left [0:3]) + eeod(r3 okeeod right [2:6]) + y(r4 sheky right [4:5])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [d]; r3 ok[e]eod; r4 shek[y]; centre [o]cfhor; beaks: v r4 (disc 3) -> row y q4, r1 [sh]er, v r3 (disc 2) -> row d q3, r1 o[t]y
+     position widths (deg): disc 1 2.7, disc 2 2.0, disc 3 2.5; orders its shapes allow here: outside in, 1 a disc 1
+     in every solution with 1 moves: discs stands, stands, stands; composition forced, split forced, rings forced
+ 2 qokeody        qok(r1 qokar left [0:3]) + eod(r3 okeeod right [3:6]) + y(r4 sheky right [4:5])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [d]; r3 ok[e]eod; r4 shek[y]; centre [o]cfhor; beaks: v r4 (disc 3) -> row y q4, r1 [sh]er, v r3 (disc 2) -> row d q3, r1 o[t]y
+     position widths (deg): disc 1 2.7, disc 2 2.0, disc 3 2.5; orders its shapes allow here: outside in, 1 a disc 1
+     in every solution with 1 moves: discs stands, stands, stands; composition forced, split forced, rings forced
+ 3 qokeody        qok(r1 qokar left [0:3]) + eod(r3 okeeod right [3:6]) + y(r4 sheky right [4:5])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [d]; r3 ok[e]eod; r4 shek[y]; centre [o]cfhor; beaks: v r4 (disc 3) -> row y q4, r1 [sh]er, v r3 (disc 2) -> row d q3, r1 o[t]y
+     position widths (deg): disc 1 2.7, disc 2 2.0, disc 3 2.5; orders its shapes allow here: outside in, 1 a disc 1
+     in every solution with 1 moves: discs stands, stands, stands; composition forced, split forced, rings forced
+ 4 qokar          qokar(r1 qokar whole [0:5])  [one ring, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [d]; r3 ok[e]eod; r4 shek[y]; centre [o]cfhor; beaks: v r4 (disc 3) -> row y q4, r1 [sh]er, v r3 (disc 2) -> row d q3, r1 o[t]y
+     position widths (deg): disc 1 2.7, disc 2 2.0, disc 3 2.5; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 1 moves: discs stands, -, -; composition forced, split forced, rings forced
+ 5 sheky          sheky(r4 sheky whole [0:5])  [one ring, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [d]; r3 ok[e]eod; r4 shek[y]; centre [o]cfhor; beaks: v r4 (disc 3) -> row y q4, r1 [sh]er, v r3 (disc 2) -> row d q3, r1 o[t]y
+     position widths (deg): disc 1 2.7, disc 2 2.0, disc 3 2.5; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 1 moves: discs -, -, stands; composition forced, split forced, rings forced
+ 6 qokeeody       qok(r1 qokar left [0:3]) + eeod(r3 okeeod right [2:6]) + y(r4 sheky right [4:5])  [outside in, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [d]; r3 ok[e]eod; r4 shek[y]; centre [o]cfhor; beaks: v r4 (disc 3) -> row y q4, r1 [sh]er, v r3 (disc 2) -> row d q3, r1 o[t]y
+     position widths (deg): disc 1 2.7, disc 2 2.0, disc 3 2.5; orders its shapes allow here: outside in, 1 a disc 1
+     in every solution with 1 moves: discs stands, stands, stands; composition forced, split forced, rings forced
+ 7 okedy          oke(r3 okeeod left [0:3]) + d(r2 d whole [0:1]) + y(r4 sheky right [4:5])  [mixed, 1 a disc]
+     under the thread: r1 qok[ar]; r2 [d]; r3 ok[e]eod; r4 shek[y]; centre [o]cfhor; beaks: v r4 (disc 3) -> row y q4, r1 [sh]er, v r3 (disc 2) -> row d q3, r1 o[t]y
+     position widths (deg): disc 1 2.7, disc 2 2.0, disc 3 2.5; orders its shapes allow here: mixed, 1 a disc 1
+     in every solution with 1 moves: discs stands, either, stands; composition free, split free, rings free
+   -- disc 2 turns -115.4..-109.2 deg (-21.2 places, -1.25 quarter)
+ 8 kodary         k(r3 k whole [0:1]) + o(rc ocfhor left [0:1]) + d(r2 d whole [0:1]) + ar(r1 qokar right [3:5]) + y(r4 sheky right [4:5])  [mixed]
+     under the thread: r1 qok[ar]; r2 [d]; r3 [k]; r4 shek[y]; centre [o]cfhor; beaks: v r4 (disc 3) -> row y q4, r1 [sh]er, v r3 (disc 2) -> row e q1, r1 de[f]o
+     position widths (deg): disc 1 2.7, disc 2 4.2, disc 3 2.5; orders its shapes allow here: mixed 1
+     in every solution with 1 moves: discs stands, turns, stands; composition free, split forced, rings forced
+   plain step (pieces under the thread, nothing between words): writes 7 of 8: qokeeody qokeody qokeody qokar sheky qokeeody okedy
+     kodary: breaks, mended by turning 1 disc(s): disc 2 -115.4..-109.2 deg (-21.2 places, -1.25 quarter); e.g. k(r3 k whole [0:1]) + o(rc ocfhor left [0:1]) + d(r2 d whole [0:1]) + ar(r1 qokar right [3:5]) + y(r4 sheky right [4:5])
+   NULLS (12|3|4, 10 draws each, 29 s): the line: 1 moves, plain step writes 7 of 8
+      words dealt from the page  0 draws slower than 30 s apart; moves median 5.5 (3..8), as few as the line 0 of 10; plain step writes median 3.5 (3..6), as many as the line 0 of 10
+      arcs turned by word type   0 draws slower than 30 s apart; moves median 7.0 (5..8), as few as the line 0 of 10; plain step writes median 3.0 (3..4), as many as the line 0 of 10
+
+# time 549 s (one process), peak memory 700 MB

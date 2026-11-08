@@ -1,0 +1,73 @@
+# section 1: one reading position per disc; cuts wlr, every variant of the canon; book words for the cuts: 7218 distinct words of the whole manuscript (box.sources, his reading where he read the page, ZL elsewhere)
+
+## f66r: 32 lines, 287 words; text papir_prepis.txt (remotefox-paper)
+   spelled from one position, as written / as written or cut in two book words:
+      12|34    235 / 236 of 287
+      1|2|34   268 / 269 of 287
+      1|23|4   275 / 276 of 287
+      12|3|4   273 / 274 of 287
+      1|2|3|4  283 / 284 of 287
+   only under 1|2|3|4 (6): cholpchd(f66r.50) chcpheor(f66r.53) tocpheey(f66r.57) dalcheeeky(f66r.64) qocthedy(f66r.76) ykchdy(f66r.77)
+   not from one position under 1|2|3|4 as written (4):
+      sholfosdaiin   f66r.63   needs a second position inside the word, e.g. sh(r1 sh whole [0:2]) + ol(rc olkeedal left [0:2]) + f(r2 f whole [0:1]) + ^os(r1 sos right [1:3]) + daiin(r3 daiin whole [0:5]) (^ = after the turn); no cut into two book words
+      dolarshydor    f66r.68   needs a second position inside the word, e.g. d(r2 d whole [0:1]) + o(rc otodaram left [0:1]) + l(ro dairal right [5:6]) + ar(rc aralarar left [0:2]) + ^sh(r4 sheky left [0:2]) + y(r1 saly right [3:4]) + d(r3 dal left [0:1]) + ^or(rc ocfhor right [4:6]) (^ = after the turn); no cut into two book words
+      shekeefy       f66r.70   needs a second position inside the word, e.g. she(r1 sher left [0:3]) + ke(r3 kedar left [0:2]) + e(r2 e whole [0:1]) + ^f(r3 yf right [1:2]) + y(rc otardaly right [7:8]) (^ = after the turn); no cut into two book words
+      chckhedy       f66r.73   needs a second position inside the word, e.g. che(r3 chety left [0:3]) + e(r2 e whole [0:1]) + ^ked(r3 kedar left [0:3]) + y(rc otardaly right [7:8]) (^ = after the turn); cut ch|ckhedy: both 1|2|3|4
+   cracks of the text (a word the book has nowhere else, no cut in two book words; 8):
+      glued 2 in front + book word: kechody(f66r.71) lpchees(f66r.75)
+      other: ykady(f66r.53) sholfosdaiin(f66r.63) dalcheeeky(f66r.64) ykesho(f66r.64) dolarshydor(f66r.68) shekeefy(f66r.70)
+   f66r: the signs of the column nearest a line against words of the line made of one or two glyphs + a book word (the word itself rarer in the book than the rest):
+      line  1 signs y          p+daiin op+chedy sh+ddy yp+ches
+      line  2 signs o          s+air ok+al
+      line  3 signs s          y+kshedy q+okees ok+chody
+      line  4 signs sh         sh+dy q+otedy ch+dy ch+cpheor d+ar q+otey k+olar
+      line  5 signs y          ko+dary
+      line  6 signs d          y+keeody d+yky ch+ctho r+otaiin
+      line  7 signs o          d+sheol ok+aiin
+      line  8 signs f          d+ol ka+ody q+opaiin y+ko d+as ok+yd
+      line  9 signs @169;      d+alky sh+ky ch+oty d+ar sh+dy y+kol
+      line 10 signs x          qo+cheky sh+cthy da+lal sh+okaiir
+      line 11 signs air        sh+or sh+oldy q+oty
+      line 12 signs d          q+okchey q+okaiir da+lshedy lk+arol
+      line 13 signs sh         d+aiir ch+ky ax+or a+kar
+      line 14 signs y          p+chof q+otar ot+alor d+ar o+dair of+aram
+      line 15 signs f          l+or
+      line 16 signs f          do+rshedy ok+ar k+cheody f+chdar
+      line 17 signs y          sh+or sh+ckheody d+al
+      line 18 signs o d        p+sheody yt+arody
+      line 19 signs s          s+air d+al d+ol
+      line 20 signs f          to+sheo k+cheeky d+ary
+      line 21 signs e          t+odeeey ke+ody ch+dy ke+ody ch+dy sh+ol ke+dy
+      line 22 signs @172;      r+aiir k+al ch+cthedy d+al sh+ol ke+chody
+      line 23 signs x          s+shedy y+keeody l+shedy ch+okeey
+      line 24 signs t o        y+sheeod q+oteeod q+otol d+cheol d+or
+      line 25 signs @195;      y+daiin o+tchedy t+olchedy l+sheody ot+am
+      line 26 signs l r        t+cheo lp+chees a+lkey lt+sholy r+ol
+      line 27 signs t          qo+cthedy l+chey sh+cthy q+otal ot+chdy
+      line 28 signs -          ol+keol y+kchdy l+dy
+      line 29 signs o x        d+or l+shedy l+chedy d+alol l+odaiin
+      line 30 signs -          l+daiin ok+alchedy p+chedy k+ody q+otchedy
+      line 31 signs p          r+aiin sh+cthy l+keol d+kar
+      line 32 signs d          l+chey l+keedy sh+ckhar
+
+## f58r: 41 lines, 373 words; text remotefox/cteni/f58r.txt (remotefox)
+   spelled from one position, as written / as written or cut in two book words:
+      12|34    290 / 290 of 373
+      1|2|34   316 / 317 of 373
+      1|23|4   347 / 348 of 373
+      12|3|4   351 / 352 of 373
+      1|2|3|4  367 / 368 of 373
+   only under 1|2|3|4 (10): sholalaim(f58r.4) dchairam(f58r.5) oleeam(f58r.8) chairal(f58r.11) qopaim(f58r.15) qotyshey(f58r.16) chalolky(f58r.22) opcheear(f58r.26) ofadain(f58r.26) schocthey(f58r.33)
+   not from one position under 1|2|3|4 as written (6):
+      ykechod        f58r.3    needs a second position inside the word, e.g. y(r4 oteeody right [6:7]) + ke(r3 kedar left [0:2]) + ^ch(r3 chety left [0:2]) + o(rc otardaly left [0:1]) + d(r1 dydas left [0:1]) (^ = after the turn); no cut into two book words
+      toleeshal      f58r.8    needs a second position inside the word, e.g. t(r3 tchor left [0:1]) + o(rc okear left [0:1]) + l(rc olkeedal right [7:8]) + e(r2 e whole [0:1]) + ^e(r2 e whole [0:1]) + sh(r1 sh whole [0:2]) + al(r4 otodal right [4:6]) (^ = after the turn); no cut into two book words
+      olseem         f58r.22   needs a second position inside the word, e.g. o(r3 vo right [1:2]) + ls(r1 dkals right [3:5]) + e(r2 e whole [0:1]) + ^e(r2 e whole [0:1]) + m(r4 m whole [0:1]) (^ = after the turn); no cut into two book words
+      yshealkair     f58r.28   needs a second position inside the word, e.g. y(r2 y whole [0:1]) + she(r3 shes left [0:3]) + al(rc olkeedal right [6:8]) + ka(r1 karody left [0:2]) + ^ir(r1 daiir right [3:5]) (^ = after the turn); cut yshe|alkair: both 1|2|3|4
+      ytaipom        f58r.34   needs a second position inside the word, e.g. yt(r1 yty left [0:2]) + ai(r3 aiin left [0:2]) + p(r2 p whole [0:1]) + o(rc otardaly left [0:1]) + ^m(r1 daram right [4:5]) (^ = after the turn); no cut into two book words
+      yroleeey       f58r.40   needs a second position inside the word, e.g. y(r1 saly right [3:4]) + ro(r3 daro right [2:4]) + l(ro dairal right [5:6]) + e(r4 e whole [0:1]) + ^eey(r1 okeey right [2:5]) (^ = after the turn); no cut into two book words
+   cracks of the text (a word the book has nowhere else, no cut in two book words; 15):
+      book word + glued 2 behind: ytashy(f58r.16)
+      glued 2 in front + book word: yroleeey(f58r.40)
+      other: ykechod(f58r.3) sholalaim(f58r.4) dchairam(f58r.5) toleeshal(f58r.8) oleeam(f58r.8) oleesey(f58r.20) arodaom(f58r.20) olseem(f58r.22) ofadain(f58r.26) opsheolaiin(f58r.26) sheeetchy(f58r.27) odshchol(f58r.31) ytaipom(f58r.34)
+
+# time 266 s (one process)

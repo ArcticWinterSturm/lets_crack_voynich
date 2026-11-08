@@ -1,0 +1,214 @@
+# f66r, text papir_prepis.txt (remotefox-paper); cuts wlr, every variant of the canon; free mode = the fewest moves between words, then pieces
+
+# line 13 (f66r.62): ol cheeky daiir chky axor akar sh y daiin
+
+## 1|2|3|4 (discs dairal+r1, r2, r3, r4+centre): 5 moves between words, 14 pieces, 0 turns inside words; 4.9 s
+ 1 ol             ol(r1 ofol right [2:4])  [one ring, 1 a disc]
+     under the thread: r1 o[f]ol; r2 [x]; r3 ch[e]ty; r4 sh[e]ky; centre [ocfh]or; beaks: v r1 (disc 1) -> row gap, v r4 (disc 4) -> row r q4, r1 [d]kals, v r3 (disc 3) -> row d q1, r1 [q]okar
+     position widths (deg): disc 1 3.1, disc 2 3.5, disc 3 2.1, disc 4 0.8; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 5 moves: discs stands, -, -, -; composition free, split free, rings free
+ 2 cheeky         che(r3 chety left [0:3]) + eky(r4 sheky right [2:5])  [outside in, 1 a disc]
+     under the thread: r1 o[f]ol; r2 [x]; r3 ch[e]ty; r4 sh[e]ky; centre [ocfh]or; beaks: v r1 (disc 1) -> row gap, v r4 (disc 4) -> row r q4, r1 [d]kals, v r3 (disc 3) -> row d q1, r1 [q]okar
+     position widths (deg): disc 1 3.1, disc 2 3.5, disc 3 2.1, disc 4 0.8; orders its shapes allow here: outside in, 1 a disc 1
+     in every solution with 5 moves: discs -, -, either, either; composition free, split free, rings free
+   -- disc 1 turns -49.0..-38.8 deg (-8.3 places, -0.49 quarter)
+ 3 daiir          daiir(r1 daiir whole [0:5])  [one ring, 1 a disc]
+     under the thread: r1 d[aiir]; r2 [x]; r3 ch[e]ty; r4 sh[e]ky; centre [ocfh]or; beaks: v r1 (disc 1) -> row gap, v r4 (disc 4) -> row r q4, r1 d[al], v r3 (disc 3) -> row d q1, r1 shke[al]
+     position widths (deg): disc 1 7.0, disc 2 3.5, disc 3 2.1, disc 4 0.8; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 5 moves: discs either, -, -, -; composition forced, split forced, rings forced
+ 4 chky           ch(r3 chety left [0:2]) + ky(r4 sheky right [3:5])  [outside in, 1 a disc]
+     under the thread: r1 d[aiir]; r2 [x]; r3 ch[e]ty; r4 sh[e]ky; centre [ocfh]or; beaks: v r1 (disc 1) -> row gap, v r4 (disc 4) -> row r q4, r1 d[al], v r3 (disc 3) -> row d q1, r1 shke[al]
+     position widths (deg): disc 1 7.0, disc 2 3.5, disc 3 2.1, disc 4 0.8; orders its shapes allow here: outside in, 1 a disc 1
+     in every solution with 5 moves: discs -, -, stands, either; composition free, split free, rings free
+   -- disc 3 turns +50.1..+58.2 deg (+10.2 places, +0.60 quarter)
+ 5 axor           a(r3 aros left [0:1]) + x(r2 x whole [0:1]) + or(rc ocfhor right [4:6])  [mixed, 1 a disc]
+     under the thread: r1 d[aiir]; r2 [x]; r3 [ar]os; r4 sh[e]ky; centre [ocfh]or; beaks: v r1 (disc 1) -> row gap, v r4 (disc 4) -> row r q4, r1 d[al], v r3 (disc 3) -> row gap, r1 gap saly|soeos
+     position widths (deg): disc 1 7.0, disc 2 3.5, disc 3 6.0, disc 4 0.8; orders its shapes allow here: mixed, 1 a disc 1
+     in every solution with 5 moves: discs -, stands, either, either; composition free, split free, rings free
+   -- disc 1 turns -84.4..-74.3 deg (-15.0 places, -0.88 quarter)
+ 6 akar           a(r3 aros left [0:1]) + kar(r1 karody left [0:3])  [inside out, 1 a disc]
+     under the thread: r1 kar[o]dy; r2 [x]; r3 [ar]os; r4 sh[e]ky; centre [ocfh]or; beaks: v r1 (disc 1) -> row 171 q4, v r4 (disc 4) -> row r q4, r1 [sh]keal, v r3 (disc 3) -> row gap, r1 [o]
+     position widths (deg): disc 1 3.1, disc 2 3.5, disc 3 6.0, disc 4 0.8; orders its shapes allow here: inside out, 1 a disc 1
+     in every solution with 5 moves: discs either, -, either, -; composition free, split free, rings free
+ 7 sh             sh(r4 sheky left [0:2])  [one ring, 1 a disc]
+     under the thread: r1 kar[o]dy; r2 [x]; r3 [ar]os; r4 sh[e]ky; centre [ocfh]or; beaks: v r1 (disc 1) -> row 171 q4, v r4 (disc 4) -> row r q4, r1 [sh]keal, v r3 (disc 3) -> row gap, r1 [o]
+     position widths (deg): disc 1 3.1, disc 2 3.5, disc 3 6.0, disc 4 0.8; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 5 moves: discs -, -, -, either; composition free, split forced, rings free
+   -- disc 4 turns -73.2..-57.4 deg (-12.3 places, -0.73 quarter)
+ 8 y              y(rc otardaly right [7:8])  [one ring, 1 a disc]
+     under the thread: r1 kar[o]dy; r2 [x]; r3 [ar]os; r4 [o]; centre otardal[y]; beaks: v r1 (disc 1) -> row 171 q4, v r4 (disc 4) -> row k q3, r1 gap karody|v, v r3 (disc 3) -> row gap, r1 [o]
+     position widths (deg): disc 1 3.1, disc 2 3.5, disc 3 6.0, disc 4 15.0; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 5 moves: discs -, -, -, either; composition free, split forced, rings free
+   -- disc 3 turns -175.8..-158.8 deg (-31.6 places, -1.86 quarter)
+ 9 daiin          daiin(r3 daiin whole [0:5])  [one ring, 1 a disc]
+     under the thread: r1 kar[o]dy; r2 [x]; r3 d[aiin]; r4 [o]; centre otardal[y]; beaks: v r1 (disc 1) -> row 171 q4, v r4 (disc 4) -> row k q3, r1 gap karody|v, v r3 (disc 3) -> row y q3, r1 [o]kal
+     position widths (deg): disc 1 3.1, disc 2 3.5, disc 3 11.1, disc 4 15.0; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 5 moves: discs -, -, either, -; composition free, split free, rings free
+   plain step (pieces under the thread, nothing between words): writes 6 of 9: cheeky daiir chky sh y daiin
+     ol: breaks, mended by turning 1 disc(s): disc 4 +18.1..+21.9 deg (+3.8 places, +0.22 quarter); e.g. o(rc okear left [0:1]) + l(rc olkeedal right [7:8])
+     axor: breaks, mended by turning 2 disc(s): disc 2 -43.9..-39.0 deg (-7.8 places, -0.46 quarter); disc 3 +23.3..+29.5 deg (+5.0 places, +0.29 quarter); e.g. a(r3 aros left [0:1]) + x(r2 x whole [0:1]) + or(rc ocfhor right [4:6])
+     akar: breaks, mended by turning 2 disc(s): disc 1 -82.6..-72.6 deg (-14.6 places, -0.86 quarter); disc 3 +23.3..+29.5 deg (+5.0 places, +0.29 quarter); e.g. a(r3 aros left [0:1]) + ka(r1 karody left [0:2]) + r(rc ocfhor right [5:6])
+   NULLS (1|2|3|4, 10 draws each, 494 s): the line: 5 moves, plain step writes 6 of 9
+      words dealt from the page  8 draws slower than 30 s apart; moves median 9.0 (7..11), as few as the line 0 of 2; plain step writes median 4.0 (3..5), as many as the line 0 of 2
+      arcs turned by word type   1 draws slower than 30 s apart; moves median 5.0 (4..7), as few as the line 5 of 9; plain step writes median 5.0 (5..6), as many as the line 3 of 9
+
+## 1|2|34 (discs dairal+r1, r2, r3+r4+centre): 10 moves between words, 18 pieces, 0 turns inside words; 0.2 s
+ 1 ol             ol(rc olkeedal left [0:2])  [one ring, 1 a disc]
+     under the thread: r1 k[ar]ody; r2 [e]; r3 gap sh|kedar; r4 [o]todal; centre ol[k]eedal [ocfh]or; beaks: v r1 (disc 1) -> row x q3, v r4 (disc 3) -> row gap, r1 gap k|sher, v r3 (disc 3) -> row e q2, r1 dy[d]as
+     position widths (deg): disc 1 3.2, disc 2 3.5, disc 3 7.9; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 10 moves: discs -, -, stands; composition free, split free, rings free
+   -- disc 3 turns +60.2..+70.9 deg (+12.4 places, +0.73 quarter)
+ 2 cheeky         che(r3 chety left [0:3]) + e(r2 e whole [0:1]) + k(r1 karody left [0:1]) + y(rc okeely right [5:6])  [mixed]
+     under the thread: r1 k[ar]ody; r2 [e]; r3 che[t]y; r4 [s]; centre opar[air]dly [okeel]y; beaks: v r1 (disc 1) -> row x q3, v r4 (disc 3) -> row 171 q3, r1 gap o|d, v r3 (disc 3) -> row s q3, r1 [ar]
+     position widths (deg): disc 1 3.2, disc 2 3.5, disc 3 2.8; orders its shapes allow here: mixed 1
+     in every solution with 10 moves: discs either, stands, either; composition free, split forced, rings forced
+   -- disc 1 turns +71.1..+81.4 deg (+14.4 places, +0.85 quarter)
+ 3 daiir          daiir(r1 daiir whole [0:5])  [one ring, 1 a disc]
+     under the thread: r1 d[aiir]; r2 [e]; r3 che[t]y; r4 [s]; centre opar[air]dly [okeel]y; beaks: v r1 (disc 1) -> row v q4, v r4 (disc 3) -> row 171 q3, r1 dyd[a]s, v r3 (disc 3) -> row s q3, r1 shk[e]al
+     position widths (deg): disc 1 7.0, disc 2 3.5, disc 3 2.8; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 10 moves: discs either, -, -; composition free, split free, rings free
+   -- disc 1 turns -42.1..-33.5 deg (-7.1 places, -0.42 quarter)
+   -- disc 2 turns +147.7..+154.4 deg (+28.5 places, +1.68 quarter)
+   -- disc 3 turns +1.3..+7.3 deg (+0.8 places, +0.05 quarter)
+ 4 chky           ch(r3 chety left [0:2]) + k(r2 k whole [0:1]) + y(r1 oty right [2:3])  [inside out, 1 a disc]
+     under the thread: r1 o[t]y; r2 [k]; r3 ch[e]ty; r4 gap l|s; centre op[ar]airdly [okeely]; beaks: v r1 (disc 1) -> row o q2, v r4 (disc 3) -> row d q2, r1 sal[y], v r3 (disc 3) -> row gap, r1 s[aiin]
+     position widths (deg): disc 1 1.6, disc 2 3.3, disc 3 3.2; orders its shapes allow here: inside out, 1 a disc 1
+     in every solution with 10 moves: discs either, turns, turns; composition free, split forced, rings free
+   -- disc 2 turns +80.6..+87.4 deg (+15.9 places, +0.93 quarter)
+   -- disc 3 turns +68.6..+72.1 deg (+13.3 places, +0.78 quarter)
+ 5 axor           a(rc aralarar left [0:1]) + x(r2 x whole [0:1]) + o(r1 oty left [0:1]) + r(r3 dkedar right [5:6])  [mixed]
+     under the thread: r1 o[t]y; r2 [x]; r3 dked[ar]; r4 [l]; centre otod[ar]am [ar]alarar; beaks: v r1 (disc 1) -> row gap, v r4 (disc 3) -> row gap, r1 gap okey|defo, v r3 (disc 3) -> row y q1, r1 [s]os
+     position widths (deg): disc 1 1.6, disc 2 3.5, disc 3 0.3; orders its shapes allow here: mixed 1
+     in every solution with 10 moves: discs either, turns, turns; composition free, split forced, rings free
+   -- disc 1 turns -43.9..-39.2 deg (-7.9 places, -0.46 quarter)
+ 6 akar           a(rc aralarar left [0:1]) + kar(r1 karody left [0:3])  [inside out, 1 a disc]
+     under the thread: r1 kar[o]dy; r2 [x]; r3 dked[ar]; r4 [l]; centre otod[ar]am [ar]alarar; beaks: v r1 (disc 1) -> row 171 q4, v r4 (disc 3) -> row gap, r1 [s]ar, v r3 (disc 3) -> row y q1, r1 [sh]
+     position widths (deg): disc 1 3.1, disc 2 3.5, disc 3 0.3; orders its shapes allow here: inside out, 1 a disc 1, mixed 1
+     in every solution with 10 moves: discs either, -, stands; composition free, split free, rings free
+   -- disc 3 turns -173.9..-168.3 deg (-32.3 places, -1.90 quarter)
+ 7 sh             sh(r4 sheky left [0:2])  [one ring, 1 a disc]
+     under the thread: r1 kar[o]dy; r2 [x]; r3 [@172;]; r4 [sh]eky; centre [ocfho]r; beaks: v r1 (disc 1) -> row 171 q4, v r4 (disc 3) -> row gap, r1 [sh]keal, v r3 (disc 3) -> row gap, r1 ok[al]
+     position widths (deg): disc 1 3.1, disc 2 3.5, disc 3 5.3; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 10 moves: discs -, -, either; composition free, split forced, rings free
+   -- disc 3 turns -76.4..-68.2 deg (-13.7 places, -0.80 quarter)
+ 8 y              y(rc otardaly right [7:8])  [one ring, 1 a disc]
+     under the thread: r1 kar[o]dy; r2 [x]; r3 [d]aiin; r4 [v]; centre otardal[y]; beaks: v r1 (disc 1) -> row 171 q4, v r4 (disc 3) -> row x q3, r1 kar[o]dy, v r3 (disc 3) -> row gap, r1 op[aiin]
+     position widths (deg): disc 1 3.1, disc 2 3.5, disc 3 2.9; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 10 moves: discs -, -, turns; composition free, split forced, rings free
+ 9 daiin          daiin(r3 daiin whole [0:5])  [one ring, 1 a disc]
+     under the thread: r1 kar[o]dy; r2 [x]; r3 [d]aiin; r4 [v]; centre otardal[y]; beaks: v r1 (disc 1) -> row 171 q4, v r4 (disc 3) -> row x q3, r1 kar[o]dy, v r3 (disc 3) -> row gap, r1 op[aiin]
+     position widths (deg): disc 1 3.1, disc 2 3.5, disc 3 2.9; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 10 moves: discs -, -, stands; composition free, split forced, rings forced
+   plain step (pieces under the thread, nothing between words): writes 4 of 9: ol daiir sh y
+     cheeky: breaks, mended by turning 3 disc(s): disc 1 -81.4..-71.1 deg (-14.4 places, -0.85 quarter); disc 2 -8.6..-2.9 deg (-1.1 places, -0.06 quarter); disc 3 +60.2..+66.5 deg (+12.0 places, +0.70 quarter); e.g. che(r3 chety left [0:3]) + e(r2 e whole [0:1]) + k(r1 karody left [0:1]) + y(rc okeely right [5:6])
+     chky: breaks, mended by turning 2 disc(s): disc 1 -81.4..-71.1 deg (-14.4 places, -0.85 quarter); disc 3 +64.3..+71.0 deg (+12.8 places, +0.75 quarter); e.g. ch(r3 chety left [0:2]) + k(r1 karody left [0:1]) + y(r2 y whole [0:1])
+     axor: breaks, mended by turning 2 disc(s): disc 2 -43.9..-39.0 deg (-7.8 places, -0.46 quarter); disc 3 -59.8..-53.2 deg (-10.7 places, -0.63 quarter); e.g. a(r3 aiin left [0:1]) + x(r2 x whole [0:1]) + o(rc otardaly left [0:1]) + r(r1 daiir right [4:5])
+     akar: breaks, mended by turning 2 disc(s): disc 1 -84.4..-74.3 deg (-15.0 places, -0.88 quarter); disc 3 +27.5..+38.3 deg (+6.2 places, +0.37 quarter); e.g. a(r4 as left [0:1]) + kar(r1 karody left [0:3])
+     daiin: breaks, mended by turning 1 disc(s): disc 3 -53.4..-38.8 deg (-8.7 places, -0.51 quarter); e.g. daiin(r3 daiin whole [0:5])
+   NULLS (1|2|34, 10 draws each, 19 s): the line: 10 moves, plain step writes 4 of 9
+      words dealt from the page  0 draws slower than 30 s apart; moves median 8.0 (5..16), as few as the line 7 of 10; plain step writes median 4.0 (2..5), as many as the line 6 of 10
+      arcs turned by word type   0 draws slower than 30 s apart; moves median 8.5 (7..10), as few as the line 10 of 10; plain step writes median 4.5 (4..6), as many as the line 10 of 10
+
+## 1|23|4 (discs dairal+r1, r2+r3, r4+centre): 6 moves between words, 15 pieces, 0 turns inside words; 0.3 s
+ 1 ol             ol(r1 ofol right [2:4])  [one ring, 1 a disc]
+     under the thread: r1 o[f]ol; r2 gap @172;|o; r3 ch[e]ty; r4 sh[e]ky; centre [ocfh]or; beaks: v r1 (disc 1) -> row gap, v r4 (disc 3) -> row gap, r1 [d]kals, v r3 (disc 2) -> r1 [q]okar
+     position widths (deg): disc 1 3.1, disc 2 2.1, disc 3 0.8; orders its shapes allow here: one ring, 1 a disc 1, inside out, 1 a disc 1
+     in every solution with 6 moves: discs stands, -, -; composition free, split free, rings free
+ 2 cheeky         che(r3 chety left [0:3]) + eky(r4 sheky right [2:5])  [outside in, 1 a disc]
+     under the thread: r1 o[f]ol; r2 gap @172;|o; r3 ch[e]ty; r4 sh[e]ky; centre [ocfh]or; beaks: v r1 (disc 1) -> row gap, v r4 (disc 3) -> row gap, r1 [d]kals, v r3 (disc 2) -> r1 [q]okar
+     position widths (deg): disc 1 3.1, disc 2 2.1, disc 3 0.8; orders its shapes allow here: outside in, 1 a disc 1
+     in every solution with 6 moves: discs -, either, either; composition free, split forced, rings forced
+   -- disc 1 turns -49.0..-38.8 deg (-8.3 places, -0.49 quarter)
+ 3 daiir          daiir(r1 daiir whole [0:5])  [one ring, 1 a disc]
+     under the thread: r1 d[aiir]; r2 gap @172;|o; r3 ch[e]ty; r4 sh[e]ky; centre [ocfh]or; beaks: v r1 (disc 1) -> row x q1, v r4 (disc 3) -> row gap, r1 d[al], v r3 (disc 2) -> r1 shke[al]
+     position widths (deg): disc 1 7.0, disc 2 2.1, disc 3 0.8; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 6 moves: discs turns, -, -; composition forced, split forced, rings forced
+ 4 chky           ch(r3 chety left [0:2]) + ky(r4 sheky right [3:5])  [outside in, 1 a disc]
+     under the thread: r1 d[aiir]; r2 gap @172;|o; r3 ch[e]ty; r4 sh[e]ky; centre [ocfh]or; beaks: v r1 (disc 1) -> row x q1, v r4 (disc 3) -> row gap, r1 d[al], v r3 (disc 2) -> r1 shke[al]
+     position widths (deg): disc 1 7.0, disc 2 2.1, disc 3 0.8; orders its shapes allow here: outside in, 1 a disc 1
+     in every solution with 6 moves: discs -, stands, stands; composition free, split forced, rings forced
+   -- disc 1 turns +123.4..+133.6 deg (+24.3 places, +1.43 quarter)
+   -- disc 2 turns +61.3..+66.0 deg (+12.0 places, +0.71 quarter)
+ 5 axor           a(r1 ar left [0:1]) + x(r2 x whole [0:1]) + or(rc ocfhor right [4:6])  [outside in, 1 a disc]
+     under the thread: r1 [ar]; r2 [x]; r3 y[f]; r4 sh[e]ky; centre [ocfh]or; beaks: v r1 (disc 1) -> row 172 q1, v r4 (disc 3) -> row gap, r1 rked[am], v r3 (disc 2) -> r1 [o]keey
+     position widths (deg): disc 1 3.1, disc 2 2.6, disc 3 0.8; orders its shapes allow here: outside in, 1 a disc 1
+     in every solution with 6 moves: discs either, either, either; composition free, split free, rings free
+   -- disc 3 turns -173.3..-170.7 deg (-32.5 places, -1.91 quarter)
+ 6 akar           a(rc aralarar left [0:1]) + k(r4 k whole [0:1]) + ar(r1 ar whole [0:2])  [inside out]
+     under the thread: r1 [ar]; r2 [x]; r3 y[f]; r4 [k]; centre o[t]odaram [ar]alarar; beaks: v r1 (disc 1) -> row 172 q1, v r4 (disc 3) -> row v q1, r1 ok[al], v r3 (disc 2) -> r1 [o]keey
+     position widths (deg): disc 1 3.1, disc 2 2.6, disc 3 1.8; orders its shapes allow here: inside out 1
+     in every solution with 6 moves: discs either, -, either; composition free, split free, rings free
+   -- disc 3 turns +169.4..+176.5 deg (+32.7 places, +1.92 quarter)
+ 7 sh             sh(r4 sheky left [0:2])  [one ring, 1 a disc]
+     under the thread: r1 [ar]; r2 [x]; r3 y[f]; r4 [sh]eky; centre [ocfho]r; beaks: v r1 (disc 1) -> row 172 q1, v r4 (disc 3) -> row gap, r1 rked[am], v r3 (disc 2) -> r1 [o]keey
+     position widths (deg): disc 1 3.1, disc 2 2.6, disc 3 5.3; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 6 moves: discs -, -, either; composition free, split forced, rings free
+ 8 y              y(r3 yf left [0:1])  [one ring, 1 a disc]
+     under the thread: r1 [ar]; r2 [x]; r3 y[f]; r4 [sh]eky; centre [ocfho]r; beaks: v r1 (disc 1) -> row 172 q1, v r4 (disc 3) -> row gap, r1 rked[am], v r3 (disc 2) -> r1 [o]keey
+     position widths (deg): disc 1 3.1, disc 2 2.6, disc 3 5.3; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 6 moves: discs -, either, -; composition free, split forced, rings free
+   -- disc 2 turns +176.3..+190.1 deg (+34.6 places, +2.04 quarter)
+ 9 daiin          daiin(r3 daiin whole [0:5])  [one ring, 1 a disc]
+     under the thread: r1 [ar]; r2 [m]; r3 d[aiin]; r4 [sh]eky; centre [ocfho]r; beaks: v r1 (disc 1) -> row 172 q3, v r4 (disc 3) -> row d q1, r1 rked[am], v r3 (disc 2) -> r1 oke[y]
+     position widths (deg): disc 1 3.1, disc 2 11.1, disc 3 5.3; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 6 moves: discs -, either, -; composition free, split free, rings free
+   plain step (pieces under the thread, nothing between words): writes 5 of 9: cheeky daiir chky sh daiin
+     ol: breaks, mended by turning 1 disc(s): disc 3 +18.1..+21.9 deg (+3.8 places, +0.22 quarter); e.g. o(rc okear left [0:1]) + l(rc olkeedal right [7:8])
+     axor: breaks, mended by turning 2 disc(s): disc 1 -55.8..-47.0 deg (-9.7 places, -0.57 quarter); disc 2 +34.5..+37.4 deg (+6.8 places, +0.40 quarter); e.g. a(r1 a whole [0:1]) + x(r2 x whole [0:1]) + or(rc ocfhor right [4:6])
+     akar: breaks, mended by turning 2 disc(s): disc 1 -82.6..-72.6 deg (-14.6 places, -0.86 quarter); disc 2 +23.3..+29.5 deg (+5.0 places, +0.29 quarter); e.g. a(r3 aros left [0:1]) + ka(r1 karody left [0:2]) + r(rc ocfhor right [5:6])
+     y: breaks, mended by turning 1 disc(s): disc 3 -8.9..+0.0 deg (-0.8 places, -0.05 quarter); e.g. y(r4 sheky right [4:5])
+   NULLS (1|23|4, 10 draws each, 34 s): the line: 6 moves, plain step writes 5 of 9
+      words dealt from the page  0 draws slower than 30 s apart; moves median 7.0 (4..13), as few as the line 4 of 10; plain step writes median 4.0 (3..5), as many as the line 2 of 10
+      arcs turned by word type   0 draws slower than 30 s apart; moves median 6.0 (5..7), as few as the line 6 of 10; plain step writes median 5.0 (5..5), as many as the line 10 of 10
+
+## 12|3|4 (discs dairal+r1+r2, r3, r4+centre): 4 moves between words, 15 pieces, 0 turns inside words; 0.2 s
+ 1 ol             ol(r1 ofol right [2:4])  [one ring, 1 a disc]
+     under the thread: r1 o[f]ol; r2 [v]; r3 ch[e]daiin; r4 sh[e]ky; centre [ocfh]or; beaks: v r4 (disc 3) -> row o q3, r1 [d]kals, v r3 (disc 2) -> row gap, r1 gap d|o
+     position widths (deg): disc 1 3.1, disc 2 0.3, disc 3 0.8; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 4 moves: discs stands, -, -; composition free, split free, rings free
+ 2 cheeky         che(r3 chedaiin left [0:3]) + eky(r4 sheky right [2:5])  [outside in, 1 a disc]
+     under the thread: r1 o[f]ol; r2 [v]; r3 ch[e]daiin; r4 sh[e]ky; centre [ocfh]or; beaks: v r4 (disc 3) -> row o q3, r1 [d]kals, v r3 (disc 2) -> row gap, r1 gap d|o
+     position widths (deg): disc 1 3.1, disc 2 0.3, disc 3 0.8; orders its shapes allow here: outside in, 1 a disc 1
+     in every solution with 4 moves: discs -, either, either; composition forced, split forced, rings forced
+   -- disc 1 turns -49.0..-38.8 deg (-8.3 places, -0.49 quarter)
+ 3 daiir          daiir(r1 daiir whole [0:5])  [one ring, 1 a disc]
+     under the thread: r1 d[aiir]; r2 [@170;]; r3 ch[e]daiin; r4 sh[e]ky; centre [ocfh]or; beaks: v r4 (disc 3) -> row 169v q3, r1 d[al], v r3 (disc 2) -> row e q4, r1 she[r]
+     position widths (deg): disc 1 7.0, disc 2 0.3, disc 3 0.8; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 4 moves: discs turns, -, -; composition forced, split forced, rings forced
+ 4 chky           ch(r3 chedaiin left [0:2]) + ky(r4 sheky right [3:5])  [outside in, 1 a disc]
+     under the thread: r1 d[aiir]; r2 [@170;]; r3 ch[e]daiin; r4 sh[e]ky; centre [ocfh]or; beaks: v r4 (disc 3) -> row 169v q3, r1 d[al], v r3 (disc 2) -> row e q4, r1 she[r]
+     position widths (deg): disc 1 7.0, disc 2 0.3, disc 3 0.8; orders its shapes allow here: outside in, 1 a disc 1
+     in every solution with 4 moves: discs -, stands, stands; composition forced, split forced, rings forced
+   -- disc 1 turns -55.8..-47.0 deg (-9.7 places, -0.57 quarter)
+ 5 axor           a(r1 a whole [0:1]) + x(r2 x whole [0:1]) + or(rc ocfhor right [4:6])  [outside in]
+     under the thread: r1 [a]; r2 [x]; r3 ch[e]daiin; r4 sh[e]ky; centre [ocfh]or; beaks: v r4 (disc 3) -> row r q4, r1 qok[ar], v r3 (disc 2) -> row m q1, r1 ok[e]es
+     position widths (deg): disc 1 1.8, disc 2 0.3, disc 3 0.8; orders its shapes allow here: outside in 1
+     in every solution with 4 moves: discs turns, -, either; composition free, split free, rings free
+   -- disc 3 turns -173.9..-172.5 deg (-32.7 places, -1.92 quarter)
+ 6 akar           a(r1 a whole [0:1]) + k(r4 k whole [0:1]) + ar(rc aralarar left [0:2])  [outside in]
+     under the thread: r1 [a]; r2 [x]; r3 ch[e]daiin; r4 [k]; centre o[t]odaram [ar]alarar; beaks: v r4 (disc 3) -> row d q2, r1 [sh], v r3 (disc 2) -> row m q1, r1 ok[e]es
+     position widths (deg): disc 1 1.8, disc 2 0.3, disc 3 0.6; orders its shapes allow here: outside in 1
+     in every solution with 4 moves: discs stands, -, either; composition free, split forced, rings free
+   -- disc 1 turns -133.3..-131.0 deg (-25.0 places, -1.47 quarter)
+ 7 sh             sh(r1 sher left [0:2])  [one ring, 1 a disc]
+     under the thread: r1 [sh]er; r2 [y]; r3 ch[e]daiin; r4 [k]; centre o[t]odaram [ar]alarar; beaks: v r4 (disc 3) -> row s q3, r1 karo[d]y, v r3 (disc 2) -> row gap, r1 ot[e]y
+     position widths (deg): disc 1 0.6, disc 2 0.3, disc 3 0.6; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 4 moves: discs turns, -, -; composition forced, split forced, rings forced
+ 8 y              y(r2 y whole [0:1])  [one ring, 1 a disc]
+     under the thread: r1 [sh]er; r2 [y]; r3 ch[e]daiin; r4 [k]; centre o[t]odaram [ar]alarar; beaks: v r4 (disc 3) -> row s q3, r1 karo[d]y, v r3 (disc 2) -> row gap, r1 ot[e]y
+     position widths (deg): disc 1 0.6, disc 2 0.3, disc 3 0.6; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 4 moves: discs stands, -, -; composition forced, split forced, rings forced
+ 9 daiin          daiin(r3 chedaiin right [3:8])  [one ring, 1 a disc]
+     under the thread: r1 [sh]er; r2 [y]; r3 ch[e]daiin; r4 [k]; centre o[t]odaram [ar]alarar; beaks: v r4 (disc 3) -> row s q3, r1 karo[d]y, v r3 (disc 2) -> row gap, r1 ot[e]y
+     position widths (deg): disc 1 0.6, disc 2 0.3, disc 3 0.6; orders its shapes allow here: one ring, 1 a disc 1
+     in every solution with 4 moves: discs -, stands, -; composition forced, split forced, rings forced
+   plain step (pieces under the thread, nothing between words): writes 5 of 9: cheeky daiir chky sh daiin
+     ol: breaks, mended by turning 1 disc(s): disc 3 +18.1..+21.9 deg (+3.8 places, +0.22 quarter); e.g. o(rc okear left [0:1]) + l(rc olkeedal right [7:8])
+     axor: breaks, mended by turning 1 disc(s): disc 1 -55.8..-47.0 deg (-9.7 places, -0.57 quarter); e.g. a(r1 a whole [0:1]) + x(r2 x whole [0:1]) + or(rc ocfhor right [4:6])
+     akar: breaks, mended by turning 2 disc(s): disc 1 -82.6..-72.6 deg (-14.6 places, -0.86 quarter); disc 2 +23.3..+29.5 deg (+5.0 places, +0.29 quarter); e.g. a(r3 aros left [0:1]) + ka(r1 karody left [0:2]) + r(rc ocfhor right [5:6])
+     y: breaks, mended by turning 1 disc(s): disc 3 -8.9..+0.0 deg (-0.8 places, -0.05 quarter); e.g. y(r4 sheky right [4:5])
+   NULLS (12|3|4, 10 draws each, 26 s): the line: 4 moves, plain step writes 5 of 9
+      words dealt from the page  0 draws slower than 30 s apart; moves median 6.0 (3..14), as few as the line 4 of 10; plain step writes median 4.0 (3..5), as many as the line 2 of 10
+      arcs turned by word type   0 draws slower than 30 s apart; moves median 6.0 (5..7), as few as the line 0 of 10; plain step writes median 5.0 (5..5), as many as the line 10 of 10
+
+# time 650 s (one process), peak memory 377 MB

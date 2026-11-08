@@ -1,0 +1,32 @@
+# plant in the layout of f66r (papir_prepis.txt), lines [5, 10, 15, 20, 25, 30] by the step, [5, 15, 25] freely, seed 811; 1|2|3|4, cuts wlr; pieces per word drawn as on f66r {1: 22, 2: 100, 3: 103, 4: 36, 5: 26}, slips 0.04
+# prediction (before the run): on lines written by the right step it writes every word but slips (>= 90 %), a wrong disc or angle clearly fewer;
+#   on lines written freely the right step writes no more than the wrong ones; the free mode's turns match the planted ones mostly
+#   (disc and +90) on the step's lines and not on the free lines. Four discs are loose, so the wrong steps will still write a good part.
+
+## lines written by: round robin +90 (the plant's own)
+line  5: a adkedar orkaldy ofody ofcheydy otardaly oaiindy daiin
+   written: round robin +90 (the plant's own) 8/8, round robin +90, shifted a disc 6/8, round robin +45 6/8; 42 s; free mode 2 moves, turns matching the planted step 2 of 2: 3:d3 +74..+92 ok, 4:d4 +87..+96 ok
+line 10: otaraiin ddalym otarrm ormeefor odaiar daorlkeedal daieefor daiirk sosk
+   written: round robin +90 (the plant's own) 9/9, round robin +90, shifted a disc 5/9, round robin +45 4/9; 80 s; free mode 4 moves, turns matching the planted step 2 of 4: 3:d3 +25..+35, 4:d4 +71..+96 ok, 8:d4 +147..+157, 9:d1 +87..+92 ok
+line 15: arkaldym arkaldym arkaldym osheky oy pcfory oy plyooy peesy okees
+   written: round robin +90 (the plant's own) 10/10, round robin +90, shifted a disc 8/10, round robin +45 6/10; 20 s; free mode 2 moves, turns matching the planted step 2 of 2: 4:d4 +82..+93 ok, 8:d4 +87..+92 ok
+line 20: soefarkaldy soefarkaldy soefoarkaldy ochees oteydas odye le dydas kyde
+   written: round robin +90 (the plant's own) 9/9, round robin +90, shifted a disc 6/9, round robin +45 6/9; 26 s; free mode 3 moves, turns matching the planted step 1 of 3: 5:d1 +88..+92 ok, 7:d3 +148..+159, 9:d4 +80..+102
+line 25: kedars sedar chedaiins fchedaiin okeesnf okeese oofe leese ealy
+   written: round robin +90 (the plant's own) 9/9, round robin +90, shifted a disc 5/9, round robin +45 4/9; 35 s; free mode 4 moves, turns matching the planted step 1 of 4: 3:d3 +87..+96 ok, 6:d2 +45..+54, 7:d3 +138..+148, 8:d4 -123..-115
+line 30: otr otl ldaiin cheteodar taiiny cheyl tlokeeod oterod
+   written: round robin +90 (the plant's own) 8/8, round robin +90, shifted a disc 5/8, round robin +45 6/8; 128 s; free mode 2 moves, turns matching the planted step 1 of 2: 7:d3 +90..+94 ok, 8:d1 -164..-160
+   total: round robin +90 (the plant's own) 53/53 (1.00), round robin +90, shifted a disc 35/53 (0.66), round robin +45 32/53 (0.60)
+   free mode: 17 turns at 47 word boundaries, 9 match the planted step (disc and +90 in the arc)
+
+## lines written by: free (every disc a new position before every word)
+line  5: dkedarst otdaram ofchey oaiinl shekv dtardaly qinm moksh
+   written: round robin +90 (the plant's own) 3/8, round robin +90, shifted a disc 3/8, round robin +45 3/8; 114 s; free mode 8 moves, turns matching the planted step 0 of 8: 2:d3 +74..+94, 4:d3 +69..+76, 4:d4 +166..+176, 5:d1 +4..+7, 6:d4 -29..-13, 7:d1 +85..+88, 7:d2 +92..+102, 8:d4 +24..+37
+line 15: kededalral kedar olkeeol d m kdkals arkaldyn o qokax otays
+   written: round robin +90 (the plant's own) 5/10, round robin +90, shifted a disc 5/10, round robin +45 6/10; 265 s; free mode 8 moves, turns matching the planted step 0 of 8: 3:d3 +31..+44, 5:d4 -124..-114, 6:d1 +36..+46, 7:d1 -173..-160, 9:d1 +70..+80, 9:d4 +48..+62, 10:d1 -90..-80, 10:d3 +98..+113
+line 25: odarol oairal olknodal ofy oparairv ttodaram ftey aocforsokear saly
+   written: round robin +90 (the plant's own) 4/9, round robin +90, shifted a disc 3/9, round robin +45 3/9; 262 s; free mode 9 moves, turns matching the planted step 0 of 9: 3:d3 +165..+175, 4:d3 +39..+53, 5:d4 +56..+66, 6:d3 -121..-107, 6:d4 +92..+107, 7:d1 -168..-164, 8:d1 +158..+165, 8:d3 +98..+110, 8:d4 +170..+190
+   total: round robin +90 (the plant's own) 12/27 (0.44), round robin +90, shifted a disc 11/27 (0.41), round robin +45 12/27 (0.44)
+   free mode: 25 turns at 24 word boundaries, 0 match the planted step (disc and +90 in the arc)
+
+# time 972 s (one process)
