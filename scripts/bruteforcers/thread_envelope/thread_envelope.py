@@ -34,6 +34,8 @@ from __future__ import annotations
 
 import sys
 import gzip
+import time
+import resource
 import json
 import hashlib
 import argparse
@@ -316,6 +318,7 @@ def run(args: argparse.Namespace) -> None:
     done = sum(len(w) for e in chosen if e in done_keys for w in by_key[e][0])
     progress = report.Progress(report.job_name(path) if path else report.job_name(), total=total, part="pages", unit="word", done=done, checkpoint=checkpoint)
     types = Types()
+    started = time.time()
     for page, kind in chosen:
         if (page, kind) in done_keys:
             continue
@@ -325,7 +328,7 @@ def run(args: argparse.Namespace) -> None:
         for key in {k for line in entry["lines"] for k in line["words"]}:
             record["types"].setdefault(key, types.records[key])
         progress.put(f"{page} {kind} done", force=True)
-        print(f"{page} {kind}: {len(lines)} lines, {sum(len(l) for l in lines)} words, types so far {len(types.records)}", flush=True)
+        print(f"{page} {kind}: {len(lines)} lines, {sum(len(l) for l in lines)} words, types so far {len(types.records)}, {time.time() - started:.0f} s, peak {resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024} MB", flush=True)
     record["finished"] = True
     progress.finish()
     checkpoint()
