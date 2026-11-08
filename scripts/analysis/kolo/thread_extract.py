@@ -756,7 +756,7 @@ def plant_two_lines(layout: list[Line], rng: random.Random) -> tuple[list[Line],
 
 
 def left_piece(rng: random.Random) -> str:
-    item = rng.choice([i for i in thread.glyph_items(1) if len(i.glyphs) > 1 and "@" not in i.text])
+    item = rng.choice([i for i in thread.glyph_items(1) if cuts_between_signs(i) and "@" not in i.text])
     cut = rng.choice(cuts_between_signs(item))
     return "".join(g.text for g in item.glyphs[:cut])
 
