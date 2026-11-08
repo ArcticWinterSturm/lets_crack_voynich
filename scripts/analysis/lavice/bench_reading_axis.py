@@ -49,8 +49,8 @@ Part 5  DOES THE CHOICE OF SHAPE CARRY STATE (E; method of FAKTA B2, kt_rule.py:
         random half, followed at FOLLOW; (s2) a periodic turn: bench iff the word's place in the line is a
         multiple of 3, at FOLLOW; (s3) a page state: a page's rate 0.2 or 0.8 at FOLLOW. Each must be found by
         its factor (z > 3).
-Text      ONLY f66r, f49v, f58r, f85r1, f85r2 in RemoteFox's readings (remotefox/cteni/*.txt: {ee} = ZL ch,
-          {e[s|r|d]e} = sh, {kee|eke|eek} = cth etc.; another {a|b} takes its first; a word with _ dropped; loci
+Text      ONLY f66r, f49v, f58r, f85r1, f85r2 in RemoteFox's readings (remotefox/cteni/*.txt: ch, sh, ckh, cth etc.
+          and the begun bench ct ... as written; an {a|b} takes its first; a word with _ dropped; loci
           that are labels or the column signs of f49v left out). The book (ZL paragraph text) only in parts 4 and
           5 as context.
 What merges: k and t, f and p kept apart; r and s kept apart (rs_hook off); runs of i one unit; the a family one unit.
@@ -107,6 +107,7 @@ SH_LETTERS = ("s", "r", "d")
 GALLOWS = ("k", "t", "p", "f")
 UNIT_EVA = re.compile(r"@\d+;|ai*[nr]|a[lm]|c[ktpf]h|ch|sh|i+|.")
 A_FAMILY = re.compile(r"ai*[nr]|a[lm]")
+BENCH_SIGN = re.compile(r"c[ktpf]h?|ch|sh")
 SINGLE_EVA = {"c": ("e",), "g": ("m",), "h": ("e",), "I": ("e",), "j": ("d",), "b": ("i", "n"), "u": ("an",)}
 RING3_ROWS = (("ofchey", "shes", "okeeod", "lkeeol", "dkedar", "aros"), ("chedaiin", "chety", "deeodal", "tchor", "kedar", "dal"))
 EDITS = ("whole", "first2", "last2", "half1", "half2")
@@ -149,7 +150,7 @@ def main() -> None:
     print(f"Five pages, RemoteFox's readings: {n_words} words in {sum(len(v) for v in pages.values())} lines; hands {', '.join(f'{p} {hands.get(p, "?")}' for p in PAGES)}")
     bench_count = sum(t == "B" for lines in pages.values() for line in lines for w in line for t in w)
     units_A = sum(len(realize(w, main_readings[0])[0]) for lines in pages.values() for line in lines for w in line)
-    print(f"bench {{ee}} on the five pages: {bench_count} (in A units: {units_A} units)\n")
+    print(f"bench ch on the five pages: {bench_count} (in A units: {units_A} units)\n")
 
     print("=== Part 3: CHECK of the wheel measure (predicted: the true reading has the highest gain in units/piece in >= 80 % of plants)")
     check_ok = plant_check(pages, main_readings, page_seed.rng(SEED, "five", "check"))
@@ -228,6 +229,11 @@ def reading_tokens(word: str) -> Tokens:
             out.append("#" + word[i + 1 : j])
             i = j + 1
             continue
+        m = BENCH_SIGN.match(word, i)
+        if m:
+            out.append(bench_token(m.group()))
+            i = m.end()
+            continue
         m = A_FAMILY.match(word, i)
         if m:
             out.append(m.group())
@@ -238,11 +244,12 @@ def reading_tokens(word: str) -> Tokens:
     return tuple(out)
 
 
+def bench_token(sign: str) -> str:
+    """The token of a bench sign as the reading files write it: ch B, sh S, a bench gallows or a begun bench G:x."""
+    return {"ch": "B", "sh": "S"}.get(sign, "G:" + sign[1:2])
+
+
 def brace_tokens(inside: str) -> list[str]:
-    if inside == "ee":
-        return ["B"]
-    if inside == "e[s|r|d]e":
-        return ["S"]
     alts = top_level_split(inside)
     benches = [a for a in alts if len(a) == 3 and a.count("e") == 2 and a.replace("e", "") in GALLOWS]
     if benches and len(benches) == len([a for a in alts if len(a) == 3]):
@@ -571,7 +578,7 @@ def show_examples(lines: list[list[Tokens]], readings: list[Reading]) -> None:
                 seen.append(w)
     tables = {r.name: piece_table(wheel_items(r)) for r in readings}
     for w in seen:
-        print(f"  {''.join({'B': '{ee}', 'S': '{e[s|r|d]e}'}.get(t, t) for t in w)}")
+        print(f"  {''.join({'B': 'ch', 'S': 'sh'}.get(t, t) for t in w)}")
         for r in readings:
             table, longest = tables[r.name]
             form = realize(w, r)[0]

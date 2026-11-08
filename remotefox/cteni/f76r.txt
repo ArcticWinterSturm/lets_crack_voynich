@@ -1,66 +1,66 @@
 # Čtení f76r ze skenu: tvoje čtení, zlatý standard. Výchozí text je strojový převod přepisu ZL do abecedy kola, ne pravda. Nic se odsud nepřepisuje automaticky; soubor se načte, až to řekneš.
 # Sken: http://kitakitsune.org/sync/tmp/voynich/site/g/i/data/scans/f76r.jpg.html
-# Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {kee|eke|eek} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
-# Zápis: {ee} = v ZL ch, čteno jako lavice ee (HYPOTÉZA: ch = ee, ne jisté); ee bez závorek = dvě samostatná e; {e[s|r|d]e} = lavice se s, r nebo d v libovolném pořadí (see, ese, ees, ree … 9 čtení); {kee|eke|eek} = lavice s k ve třech pořadích (stejně t, p, f); a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
+# Oprava = přepiš text řádku za tabulátorem (lokátor vlevo nech). {a|o} = víc čtení: nech jedno, nebo napiš vlastní. ? za slovem = nejisté. Prázdné řádky (hranice odstavců) nemaž. # na konci řádku = poznámka, smíš ji smazat nebo připsat svoji.
+# Zápis: ch a sh = znaky kola, každý jeden znak; ee = dvě samostatná e; ckh, cth, cph, cfh = lavice s vysokým znakem; ck, ct, cp, cf = holé c před vysokým znakem (načatá lavice); holé c ani h se nepíše; a s čárkami a koncem (aiin, ain, air, ar, al, am) je jeden znak.
 # Dál: běh čárek mimo rodinu a = i; m místo g, d místo j, in místo b, an místo u, e místo holého h a c; r a s, f a p drženo zvlášť, jak píše ZL (r/s ověř podle skenu).
 # Mezera = mezera mezi slovy, čárka = nejistá mezera (jako v ZL), / = přerušení kresbou, _ = znak, který ZL nepřečetl, (169) = očíslovaný znak jako na kole.
 
-f76r.1	pot{ee}okor {ee}{fee|efe|eef}dy op{e[s|r|d]e}dy qolp {ee}{pee|epe|eep}y {ee}{pee|epe|eep}dy op{e[s|r|d]e}ey qof{e[s|r|d]e}y op{ee}dy sain as,y
-f76r.2	d{e[s|r|d]e}edy qotddyar {tee|ete|eet}ar {ee}ep dain okain qokeor {e[s|r|d]e}edy qol ain {e[s|r|d]e}eals,qokeey
-f76r.3	y{e[s|r|d]e}ey qokeey qokey qokeed okedy {e[s|r|d]e}ky qotedy otedy {e[s|r|d]e}ol,qoty ol,{ee}edy aiiny
+f76r.1	potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as,y
+f76r.2	dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals,qokeey
+f76r.3	yshey qokeey qokey qokeed okedy shky qotedy otedy shol,qoty ol,chedy aiiny
 f76r.4	s	# popisek (v ZL mimo odstavec)
-f76r.5	qokedy qokeey or,or or {ee}korol otey qokedy lkedy {ee}dy qok{ee}dy qokal {ee}dam
-f76r.6	sol{ee}edy qokeedy qop{ee}edy qokeeo rol {e[s|r|d]e}edy qokedy {e[s|r|d]e}eey okees al al {ee}edain dar
+f76r.5	qokedy qokeey or,or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam
+f76r.6	solchedy qokeedy qopchedy qokeeo rol shedy qokedy sheey okees al al chedain dar
 f76r.7	d	# popisek (v ZL mimo odstavec)
-f76r.8	qoaiin {ee}es okeedal qoked qokeey {e[s|r|d]e}edy {ee}ey lkeedy okey dar aiin {ee}ekain oldy
-f76r.9	{e[s|r|d]e}ed al,{e[s|r|d]e}{kee|eke|eek}y {r|s},ain {ee}{pee|epe|eep}edy ain olkeey lkar ain ot{ee}y lkain {ee}edy dar daly	# slovo 4: ZL váhá
+f76r.8	qoaiin ches okeedal qoked qokeey shedy chey lkeedy okey dar aiin chekain oldy
+f76r.9	shed al,shckhy {r|s},ain chcphedy ain olkeey lkar ain otchy lkain chedy dar daly	# slovo 4: ZL váhá
 f76r.10	q	# popisek (v ZL mimo odstavec)
-f76r.11	qoted{e[s|r|d]e}edy qorain oteedy {ee}edy ol {ee}dy raiiin {ee}ekain dain {ee}{kee|eke|eek}y,sal oty
-f76r.12	sol{e[s|r|d]e}edy qool q{tee|ete|eet}eed {e[s|r|d]e}dy qa ol keey dain saiin s ar {e[s|r|d]e}edy qokeor,okeedy
-f76r.13	qokeedy {ee}e{tee|ete|eet}y {ee}{kee|eke|eek}ey okal okaiin {e[s|r|d]e}e{kee|eke|eek}ey okeedy otey dal y,kal {ee}edy,sar
+f76r.11	qotedshedy qorain oteedy chedy ol chdy raiiin chekain dain chckhy,sal oty
+f76r.12	solshedy qool qctheed shdy qa ol keey dain saiin s ar shedy qokeor,okeedy
+f76r.13	qokeedy checthy chckhey okal okaiin sheckhey okeedy otey dal y,kal chedy,sar
 f76r.14	s	# popisek (v ZL mimo odstavec)
-f76r.15	{ee}or{e[s|r|d]e}edy qoked okees,al ar aiin ar,ain {ee}{kee|eke|eek}eed,l{ee}edy {e[s|r|d]e}edy qolair {ee}edy
-f76r.16	qotes {ee}edy {e[s|r|d]e}{kee|eke|eek}y qokeey okeey kain {ee}e{kee|eke|eek}y qokeedy qotey qotain {ee}ekair
-f76r.17	{ee}ey {ee}{kee|eke|eek} {e[s|r|d]e}ey qeeey {ee}ol lkain {e[s|r|d]e}edy qokeedy okain {ee}edy okeed qokaloro
+f76r.15	chorshedy qoked okees,al ar aiin ar,ain chckheed,lchedy shedy qolair chedy
+f76r.16	qotes chedy shckhy qokeey okeey kain checkhy qokeedy qotey qotain chekair
+f76r.17	chey chckh shey qeeey chol lkain shedy qokeedy okain chedy okeed qokaloro
 f76r.18	o	# popisek (v ZL mimo odstavec)
-f76r.19	d{ee}eedy qol{ee}ey qokeey qokeey {ee}edy qokar {e[s|r|d]e}edy {e[s|r|d]e}edy l{e[s|r|d]e}edy qol{ee}edy otedyl
-f76r.20	d{e[s|r|d]e}edy qo {ee}edy l{ee}edy qokey qol{ee}ey qotain {ee}{kee|eke|eek}y {e[s|r|d]e}{kee|eke|eek}y l{ee}ar okar al{ee}dy
-f76r.21	qok{ee}{s|_}dy okeey,l{ee}edy qo olain ot {e[s|r|d]e}edy qotaly dar sain {e[s|r|d]e}edy oleeed	# slovo 1: ZL váhá
+f76r.19	dcheedy qolchey qokeey qokeey chedy qokar shedy shedy lshedy qolchedy otedyl
+f76r.20	dshedy qo chedy lchedy qokey qolchey qotain chckhy shckhy lchar okar alchdy
+f76r.21	qokch{s|_}dy okeey,lchedy qo olain ot shedy qotaly dar sain shedy oleeed	# slovo 1: ZL váhá
 f76r.22	l	# popisek (v ZL mimo odstavec)
-f76r.23	{e[s|r|d]e}eedy qokedy {ee}edy {ee}edy qokain {ee}{kee|eke|eek}y ol{ee}y l,ain {e[s|r|d]e}edy olaiin {ee}edy,qokey
-f76r.24	dal{e[s|r|d]e}edy qol,{e[s|r|d]e}eedy qokaldy {ee}epy dain alolor olain {ee}edy {e[s|r|d]e}e{tee|ete|eet}y qokey lor
-f76r.25	qoloin {ee}ey qokeey l{ee}edy {ee}{kee|eke|eek}y {ee}ey,ky {ee}ey qolal lkl{ee}ey l{ee}edy {ee}ey llaiir,y
-f76r.26	{e[s|r|d]e}edal {e[s|r|d]e}ey qokey qol{ee}edy qolain ain {ee}ey qokaiin okain {ee}eedy l{ee}ey,l,oly dy
+f76r.23	sheedy qokedy chedy chedy qokain chckhy olchy l,ain shedy olaiin chedy,qokey
+f76r.24	dalshedy qol,sheedy qokaldy chepy dain alolor olain chedy shecthy qokey lor
+f76r.25	qoloin chey qokeey lchedy chckhy chey,ky chey qolal lklchey lchedy chey llaiir,y
+f76r.26	shedal shey qokey qolchedy qolain ain chey qokaiin okain cheedy lchey,l,oly dy
 f76r.27	k	# popisek (v ZL mimo odstavec)
-f76r.28	soin {e[s|r|d]e}eey {ee}ear ol,aiin {ee}odaiin qokaiin {ee}ey qokal{ee}ey dal,{ee}dy dal ytal
-f76r.29	qokar {e[s|r|d]e}edy {e[s|r|d]e}edy qokar {e[s|r|d]e}edy qokain dar {e[s|r|d]e}ey l{e[s|r|d]e}{tee|ete|eet}y okar okain y,laiin,y
-f76r.30	dar{ee}ey {ee}eol{ee}ey {e[s|r|d]e}{tee|ete|eet}y {ee}edy qo qokey dalaiin {e[s|r|d]e}eeky qokain olky sain {ee}y
+f76r.28	soin sheey chear ol,aiin chodaiin qokaiin chey qokalchey dal,chdy dal ytal
+f76r.29	qokar shedy shedy qokar shedy qokain dar shey lshcthy okar okain y,laiin,y
+f76r.30	darchey cheolchey shcthy chedy qo qokey dalaiin sheeky qokain olky sain chy
 f76r.31	r	# popisek (v ZL mimo odstavec)
-f76r.32	{ee}e{o|a},r ain okaiin dain {ee}ey dal{e[s|r|d]e}edy qokaiin {ee}e{ol|al} {e[s|r|d]e}y {ee}edy rain {ee}edy {e[s|r|d]e}y	# slovo 1: ZL váhá; slovo 9: ZL váhá
-f76r.33	qokedy lkey kal {e[s|r|d]e}edy qop{ee}ey qo,l,p{ee}edy ok{ee}y {ee}{kee|eke|eek}y {e[s|r|d]e}ey lol r,ol {e[s|r|d]e}eey dar
-f76r.34	{ee}eor {e[s|r|d]e}ey qoolkal,{e[s|r|d]e}edy {e[s|r|d]e}edy {e[s|r|d]e}ey {e[s|r|d]e}edy oll{ee}y {e[s|r|d]e}l{ee}es {e[s|r|d]e}{tee|ete|eet}y sain oly
-f76r.35	sain {e[s|r|d]e}edy l{e[s|r|d]e}ey qokal {ee}{tee|ete|eet}y okeolor {ee}eol otar {ee}edy qol {ee}{tee|ete|eet}y {ee}{kee|eke|eek}y
-f76r.36	qok{al|ol} {e[s|r|d]e}edy {e[s|r|d]e}eol {ee}eol al{e[s|r|d]e}y {ee}ol,{ee}dy talor ol,alor {ee}ol okeor,ar,o oly	# slovo 1: ZL váhá
+f76r.32	che{o|a},r ain okaiin dain chey dalshedy qokaiin che{ol|al} shy chedy rain chedy shy	# slovo 1: ZL váhá; slovo 9: ZL váhá
+f76r.33	qokedy lkey kal shedy qopchey qo,l,pchedy okchy chckhy shey lol r,ol sheey dar
+f76r.34	cheor shey qoolkal,shedy shedy shey shedy ollchy shlches shcthy sain oly
+f76r.35	sain shedy lshey qokal chcthy okeolor cheol otar chedy qol chcthy chckhy
+f76r.36	qok{al|ol} shedy sheol cheol alshy chol,chdy talor ol,alor chol okeor,ar,o oly	# slovo 1: ZL váhá
 f76r.37	s	# popisek (v ZL mimo odstavec)
-f76r.38	oteey l{ee}ey {ee}ey ol{e[s|r|d]e}eol qokal {ee}al
+f76r.38	oteey lchey chey olsheol qokal chal
 
-f76r.39	polal{ee}dy p{e[s|r|d]e}edy op{ee}edy qokas yk{e[s|r|d]e}eol qokeedy oty,l{e[s|r|d]e}ed {ee}p{e[s|r|d]e}eedy ytal
-f76r.40	qol{ee}ey {e[s|r|d]e}{kee|eke|eek}y qokey l{ee}y op{ee}ey dain {e[s|r|d]e}dy qokedar ol{ee}dy sor oty dy l{ee}edy
-f76r.41	sain ar okedy l{ee}eey qokey {e[s|r|d]e}{kee|eke|eek}y otedy qokal {e[s|r|d]e}ey,qoky dain {ee}edy qok{ee}d{yl|al}	# slovo 13: ZL váhá
-f76r.42	dain {ee}ey l{e[s|r|d]e} daiin {ee}ey l{ee}edy qol{ain|oin} qotal {e[s|r|d]e}edy dy {e[s|r|d]e}e{tee|ete|eet}y otalam	# slovo 7: ZL váhá
-f76r.43	sor {e[s|r|d]e}ey qokey qokar {e[s|r|d]e}eeoldy {ee}ol oly {ee}aly lol {ee}dy
+f76r.39	polalchdy pshedy opchedy qokas yksheol qokeedy oty,lshed chpsheedy ytal
+f76r.40	qolchey shckhy qokey lchy opchey dain shdy qokedar olchdy sor oty dy lchedy
+f76r.41	sain ar okedy lcheey qokey shckhy otedy qokal shey,qoky dain chedy qokchd{yl|al}	# slovo 13: ZL váhá
+f76r.42	dain chey lsh daiin chey lchedy qol{ain|oin} qotal shedy dy shecthy otalam	# slovo 7: ZL váhá
+f76r.43	sor shey qokey qokar sheeoldy chol oly chaly lol chdy
 
-f76r.44	poleedaran {e[s|r|d]e}{kee|eke|eek}y qoty ykar alol lkaiin ol,{e[s|r|d]e}edy otain okar opar kolpy
-f76r.45	y,{e[s|r|d]e}edy qo or okain {e[s|r|d]e}ey qokaiin okeedy qo{ee}y as {oin|ain} {e[s|r|d]e}eey {ee}{kee|eke|eek}y	# slovo 11: ZL váhá
-f76r.46	dain {e[s|r|d]e}ear okedy otedy okedy l{ee}edy {ee}edy okar {ee}edy otarain
-f76r.47	dain {ee}{kee|eke|eek}y {or|ar},aiin {e[s|r|d]e}eey qo{kee|eke|eek}ey ol{ee}dar {e[s|r|d]e}eey otedy olain oky	# slovo 3: ZL váhá
-f76r.48	saiin {e[s|r|d]e}{kee|eke|eek}y lkeedy qoky okain ytain oteedy okedor {e[s|r|d]e}edy qokal
-f76r.49	saiin olaiin oky {e[s|r|d]e}ol sain oky l,kar {ee}edy lkar al loral
-f76r.50	{p|f}{ee}edy (174) sal dol {e[s|r|d]e}dy olkedy qokaiin otal rory	# slovo 1: ZL váhá
+f76r.44	poleedaran shckhy qoty ykar alol lkaiin ol,shedy otain okar opar kolpy
+f76r.45	y,shedy qo or okain shey qokaiin okeedy qochy as {oin|ain} sheey chckhy	# slovo 11: ZL váhá
+f76r.46	dain shear okedy otedy okedy lchedy chedy okar chedy otarain
+f76r.47	dain chckhy {or|ar},aiin sheey qockhey olchdar sheey otedy olain oky	# slovo 3: ZL váhá
+f76r.48	saiin shckhy lkeedy qoky okain ytain oteedy okedor shedy qokal
+f76r.49	saiin olaiin oky shol sain oky l,kar chedy lkar al loral
+f76r.50	{p|f}chedy (174) sal dol shdy olkedy qokaiin otal rory	# slovo 1: ZL váhá
 
-f76r.51	qkor {e[s|r|d]e}edy {e[s|r|d]e}ey keedy sal raiin op{ee}dy dar,{ee}edy qop{ee}edy ro{r|s}ol	# slovo 11: ZL váhá
-f76r.52	ol{e[s|r|d]e}eed qokedy qokeedy qokedy lkedy l{e[s|r|d]e}eedy okar {e[s|r|d]e}edy otain
-f76r.53	saiin qol {e[s|r|d]e}edy ol {ee}edor {ee}al {e[s|r|d]e}ed qoteedy d{e[s|r|d]e}dy okal {ee}edyl
-f76r.54	dal,or,{ee}edy qolaiin okedal ol{ee}edy {ee}dol ol{ee}edy {ee}oly aiin,y
-f76r.55	sain {e[s|r|d]e}eey or ar al sol{e[s|r|d]e}ey okeedy ldaiin {ee}e{kee|eke|eek}ey okedalor
-f76r.56	qokaiin ol {e[s|r|d]e}edy qokeey or {e[s|r|d]e}dy
+f76r.51	qkor shedy shey keedy sal raiin opchdy dar,chedy qopchedy ro{r|s}ol	# slovo 11: ZL váhá
+f76r.52	olsheed qokedy qokeedy qokedy lkedy lsheedy okar shedy otain
+f76r.53	saiin qol shedy ol chedor chal shed qoteedy dshdy okal chedyl
+f76r.54	dal,or,chedy qolaiin okedal olchedy chdol olchedy choly aiin,y
+f76r.55	sain sheey or ar al solshey okeedy ldaiin checkhey okedalor
+f76r.56	qokaiin ol shedy qokeey or shdy

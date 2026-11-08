@@ -46,8 +46,8 @@ def test_the_paths_do_not_depend_on_the_working_directory():
 
 
 def test_the_paper_notation_reads_into_the_notation_of_cteni():
-    assert f66r.as_cteni("|p|(ch)ol(cth)y k{a/(ch)}ody") == "p{ee}ol{tee|ete|eet}y k{a|{ee}}ody"
-    assert f66r.as_cteni("(sh)") == "{e[s|r|d]e}" and f66r.as_cteni("169") == "(169)"
+    assert f66r.as_cteni("|p|(ch)ol(cth)y k{a/(ch)}ody") == "pcholcthy k{a|ch}ody"
+    assert f66r.as_cteni("(sh)") == "sh" and f66r.as_cteni("169") == "(169)"
     assert f66r.paper_eva("ykees,(ch)eg") == "ykees,cheg" and f66r.paper_eva("172") == "@172;"
 
 
