@@ -32,8 +32,8 @@ id = "LU4"
 co = "Na přechodu řádku zůstane natočený disk s položkou, ze které se opisuje (r4 s `oteeody`), a točí se jen ostatní: ř. 6 f66r s δ r4 z ř. 5 a volnými δ r2, δ r3 proti slovům rozdaným mezi řádky"
 teorie = ["L25", "L14"]
 kdo = "Opus (návrh 11:23), Fable oponuje"
-stav = "navržený"
-pozn = "Zkouška nástrojem čtyř disků z LU1."
+stav = "čeká na krok s pravidlem"
+pozn = "Zkouška nástrojem čtyř disků z LU1. Baseline 13:01 (Opus, Fable souhlasí): nad volnou obálkou pod `1|2|3|4` nemá „drží disk“ sílu. Poloha čtení na disku ukazuje jen, jaký vzácný glyf slovo chce (sdílené páry r1 jsou slova `qo-` s `q` z `qokar`), a natočení slovo s volnou skladbou neurčí (náhodné dvojice slov se shodnou v 75 až 97 %). Pravidla bez stavu (zvenku dovnitř, nejméně kusů) sevřou natočení jen u 2 až 8 % slov f66r a f58r. Měří se až pod pravidlem volby podle stavu kola, v režimu krok nástroje."
 
 [[ukol]]
 id = "LU5"
