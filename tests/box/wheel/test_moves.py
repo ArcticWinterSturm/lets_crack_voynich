@@ -272,3 +272,58 @@ def test_a_planted_line_by_the_round_robin_turns_one_disc_a_quarter_between_word
         moved = [d for d in range(3) if abs((at[k - 1][d] - at[k][d]) % 360) > 1e-9]
         assert moved == [k % 3]
         assert (at[k - 1][k % 3] - at[k][k % 3]) % 360 == pytest.approx(90.0)
+def beak_difference(pointer: moves.Pointer, positions: tuple[float, ...]) -> float:
+    if pointer.beak is None:
+        return positions[pointer.discs[0]]
+    b, e = pointer.discs
+    return positions[e] - positions[b]
+
+
+def holds_angle(part: tuple[float, float], angle: float) -> bool:
+    return (angle - part[0]) % 360 <= part[1] - part[0]
+
+
+@pytest.mark.parametrize("k", [0, 2])
+def test_drawn_wheel_aims_pointers_1_and_3_at_the_cell_of_o_in_quarter_1(k) -> None:
+    pointer = moves.POINTERS[k]
+
+    assert holds_angle(pointer.allowed(moves.cell(2, 0)), beak_difference(pointer, (0.0,) * 4))
+
+
+def test_the_beak_of_r4_on_the_drawn_wheel_misses_the_glyph_of_o_but_not_its_cell() -> None:
+    o = thread.glyph_items(2)[0].glyphs[0]
+
+    assert not holds_angle(thread.arc(o.start, o.end), moves.beak_tip(4))
+    assert holds_angle(moves.cell(2, 0), moves.beak_tip(4))
+
+
+@pytest.mark.parametrize("k", [0, 1])
+@pytest.mark.parametrize("place", [0, 13, 40, 61])
+def test_the_beak_agrees_with_geometry_vm_aim(k, place) -> None:
+    from box.wheel import geometry_vm
+
+    pointer = moves.POINTERS[k]
+    anchor = next(a for a in moves.BEAK_ANCHORS if a.ring == pointer.beak)
+    rotation = geometry_vm.Rotation.of(BASIC, geometry_vm.aim(BASIC, anchor, (2, place)))
+    positions = tuple(-rotation.disc_turn(d) for d in range(4))
+    item = thread.glyph_items(2)[place]
+    middle = thread.arc(item.glyphs[0].start, item.glyphs[0].end)
+    middle = thread.arc(sum(middle) / 2 - 0.01, sum(middle) / 2 + 0.01)
+
+    assert holds_angle(pointer.allowed(middle), beak_difference(pointer, positions))
+
+
+def test_cells_of_the_row_tile_the_ring() -> None:
+    cells = [moves.cell(2, p) for p in range(68)]
+
+    assert sum(hi - lo for lo, hi in cells) == pytest.approx(360.0)
+    assert all(holds_angle(c, thread.glyph_items(2)[p].glyphs[0].start + 1e-3) for p, c in enumerate(cells))
+    assert all(thread.meet(a, b) is None for a, b in zip(cells, cells[1:]))
+
+
+def test_bind_is_the_first_word_that_takes_a_bound_disc(paper) -> None:
+    words = greedy_line(paper[4])
+
+    held = moves.hold(words, moves.POINTERS[5], thread.arc(0.0, 359.0))
+
+    assert held.bind == 0

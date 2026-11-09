@@ -1,0 +1,162 @@
+# two processes: pointers 1-3 seed 909 (four_discs.py column plant --pointer 1 --pointer 2 --pointer 3), pointers 4-6 seed 910 (--pointer 4 --pointer 5 --pointer 6 --seed 910); 1000 draws of the null; the peak memory below is from before the reader cached only cuts (281 MB after, same draws)
+# plant of the column of f66r (point 4 of the task of 9 Nov and its addendum 18:24): word lengths of his lines with a target (remotefox/cteni/f66r.txt), 1|2|3|4, cuts wlr, pieces per word as on f66r {1: 22, 2: 100, 3: 103, 4: 36, 5: 26}, slips 0.04, no filler; seed 909, 1000 draws of the null
+# P-hold: at the start of every line the pointer aims at the cell of the line's first sign (a copy or mark drawn), the reference disc drawn, the bound discs stand the line, every other disc drawn anew before every word;
+#   a word is kept only when the greedy reader from the left under the rule of ties returns its planted cuts (rejection; the slip after it; under 'row' the planted single letters come from the row).
+#   P-free: the bound discs drawn with no relation to the column, otherwise as P-hold. P-hold, no reader: as P-hold, every composition the setting allows (informative, not a gate).
+# criterion (before the run): P-hold p < 0.01 from the left, the mirror the same way, and the reader returns the planted cuts for >= 0.9 of the words; P-free p > 0.05. A pointer and rule whose P-hold fails is 'without power' on the manuscript.
+# prediction (Opus 9 Nov 18:08, before the run): P-hold on the pointers at the row (1-4) passes weakly or not at all, since a word seldom forces the row; on the beaks at ring 1 (5, 6) it passes. On the manuscript the column beats the shuffled column on no pointer (p > 0.1). If anything comes out, most likely the beak of r4 at ring 1 (I290). Fable (18:24): pointers 1-4 under the lazy rule hold the whole line for >= 0.7 of (line, target) pairs in P-free and on the manuscript, so P-hold fails, no power; with single letters from the row they pass P-hold and give p > 0.1 on the manuscript. Pointers 5, 6: P-hold passes; on the manuscript the mean rank of the column 0.4-0.6, p > 0.1 under both decompositions; the longest holds per line mostly o and d of ring 1 whatever the column. Greedy from the left and from the right both give I297 and I290; a tie of sources stays for >= 0.6 of words.
+
+## beak r1 -> row, ties lazy: 27 lines with a target
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r1 -> row   lazy  left      27  0.413  0.491  0.0010    9.00   9.0   15.0/18       0.84   1.00/0.98 no resolution (whole > 0.7)  [P-hold]
+beak r1 -> row   lazy  right     27  0.447  0.488  0.0280    7.81   8.1   15.6/18       0.72   1.00/0.98 no resolution (whole > 0.7)  [P-hold]
+   [P-hold] 243 words, the reader kept 8022 of 9484 drawn words (0.85), returns the planted cuts for 0.97 of the written words (slips included); 86 s
+beak r1 -> row   lazy  left      27  0.489  0.501  0.3397    8.07   9.0   16.7/18       0.83   1.00/1.00 no resolution (whole > 0.7)  [P-free]
+beak r1 -> row   lazy  right     27  0.493  0.497  0.4915    6.89   7.7   16.9/18       0.63   0.96/0.97  [P-free]
+   [P-free] 243 words, the reader kept 7980 of 9375 drawn words (0.85), returns the planted cuts for 0.97 of the written words (slips included); 148 s
+beak r1 -> row   lazy  left      27  0.347  0.501  0.0010    7.70   7.8   12.4/18       0.49   1.00/0.95  [P-hold, no reader]
+beak r1 -> row   lazy  right     27  0.403  0.500  0.0010    7.52   7.7   14.2/18       0.53   1.00/0.95  [P-hold, no reader]
+   [P-hold, no reader] 243 words, no reader; the rule writes 1.00 of the words; 29 s
+
+## beak r1 -> row, ties row: 27 lines with a target
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r1 -> row   row   left      27  0.435  0.492  0.0350    8.37   9.0   15.3/18       0.79   1.00/0.95 no resolution (whole > 0.7)  [P-hold]
+beak r1 -> row   row   right     27  0.465  0.488  0.2468    6.89   7.3   15.7/18       0.55   0.96/0.90  [P-hold]
+   [P-hold] 243 words, the reader kept 5061 of 12728 drawn words (0.40), returns the planted cuts for 0.97 of the written words (slips included); 77 s
+beak r1 -> row   row   left      27  0.521  0.497  0.9051    7.30   9.0   17.5/18       0.80   0.93/0.94 no resolution (whole > 0.7)  [P-free]
+beak r1 -> row   row   right     27  0.496  0.505  0.3207    6.74   8.1   16.9/18       0.66   0.93/0.94  [P-free]
+   [P-free] 243 words, the reader kept 5120 of 11847 drawn words (0.43), returns the planted cuts for 0.96 of the written words (slips included); 86 s
+beak r1 -> row   row   left      27  0.501  0.502  0.5485    4.30   5.2   16.6/18       0.20   0.89/0.92  [P-hold, no reader]
+beak r1 -> row   row   right     27  0.504  0.503  0.5884    4.48   5.5   16.6/18       0.25   0.89/0.93  [P-hold, no reader]
+   [P-hold, no reader] 243 words, no reader; the rule writes 0.70 of the words; 10 s
+
+## beak r3 -> row, ties lazy: 27 lines with a target
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r3 -> row   lazy  left      27  0.455  0.505  0.0070    9.00   9.0   16.5/18       0.92   1.00/1.00 no resolution (whole > 0.7)  [P-hold]
+beak r3 -> row   lazy  right     27  0.491  0.502  0.4885    7.89   7.9   17.5/18       0.67   1.00/1.00  [P-hold]
+   [P-hold] 243 words, the reader kept 7870 of 9416 drawn words (0.84), returns the planted cuts for 0.97 of the written words (slips included); 73 s
+beak r3 -> row   lazy  left      27  0.510  0.503  0.7812    8.11   8.7   17.6/18       0.87   1.00/1.00 no resolution (whole > 0.7)  [P-free]
+beak r3 -> row   lazy  right     27  0.499  0.503  0.6124    7.63   8.1   17.2/18       0.76   1.00/1.00 no resolution (whole > 0.7)  [P-free]
+   [P-free] 243 words, the reader kept 7913 of 9315 drawn words (0.85), returns the planted cuts for 0.94 of the written words (slips included); 63 s
+beak r3 -> row   lazy  left      27  0.505  0.501  0.7483    7.59   7.8   17.4/18       0.68   0.96/0.98  [P-hold, no reader]
+beak r3 -> row   lazy  right     27  0.438  0.498  0.0270    7.59   7.8   15.3/18       0.57   1.00/1.00  [P-hold, no reader]
+   [P-hold, no reader] 243 words, no reader; the rule writes 1.00 of the words; 18 s
+
+## beak r3 -> row, ties row: 27 lines with a target
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r3 -> row   row   left      27  0.392  0.498  0.0010    8.63   8.6   14.3/18       0.75   1.00/0.91 no resolution (whole > 0.7)  [P-hold]
+beak r3 -> row   row   right     27  0.446  0.501  0.0310    7.52   8.2   15.2/18       0.67   1.00/0.91  [P-hold]
+   [P-hold] 243 words, the reader kept 4738 of 12378 drawn words (0.38), returns the planted cuts for 0.98 of the written words (slips included); 47 s
+beak r3 -> row   row   left      27  0.473  0.502  0.1159    7.96   8.8   16.0/18       0.71   0.96/0.90 no resolution (whole > 0.7)  [P-free]
+beak r3 -> row   row   right     27  0.476  0.503  0.1528    6.33   7.4   16.0/18       0.47   0.96/0.90  [P-free]
+   [P-free] 243 words, the reader kept 4741 of 11489 drawn words (0.41), returns the planted cuts for 0.97 of the written words (slips included); 51 s
+beak r3 -> row   row   left      27  0.511  0.508  0.6074    3.00   3.7   16.5/18       0.11   0.78/0.81  [P-hold, no reader]
+beak r3 -> row   row   right     27  0.519  0.509  0.7572    3.52   4.1   16.9/18       0.12   0.89/0.89  [P-hold, no reader]
+   [P-hold, no reader] 243 words, no reader; the rule writes 0.77 of the words; 4 s
+
+## beak r4 -> row, ties lazy: 27 lines with a target
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r4 -> row   lazy  left      27  0.448  0.495  0.0250    8.59   8.6   16.2/18       0.82   1.00/0.99 no resolution (whole > 0.7)  [P-hold]
+beak r4 -> row   lazy  right     27  0.453  0.494  0.0519    7.59   8.0   16.0/18       0.66   1.00/0.99  [P-hold]
+   [P-hold] 243 words, the reader kept 7966 of 9394 drawn words (0.85), returns the planted cuts for 0.95 of the written words (slips included); 59 s
+beak r4 -> row   lazy  left      27  0.501  0.504  0.5694    8.37   9.0   17.5/18       0.89   1.00/1.00 no resolution (whole > 0.7)  [P-free]
+beak r4 -> row   lazy  right     27  0.533  0.509  0.8561    7.52   8.6   17.6/18       0.69   0.96/0.98  [P-free]
+   [P-free] 243 words, the reader kept 7976 of 9427 drawn words (0.85), returns the planted cuts for 0.97 of the written words (slips included); 55 s
+beak r4 -> row   lazy  left      27  0.483  0.510  0.2138    6.89   7.4   16.0/18       0.58   0.96/0.94  [P-hold, no reader]
+beak r4 -> row   lazy  right     27  0.466  0.493  0.1618    6.56   6.8   16.3/18       0.50   0.96/0.95  [P-hold, no reader]
+   [P-hold, no reader] 243 words, no reader; the rule writes 1.00 of the words; 26 s
+
+## beak r4 -> row, ties row: 27 lines with a target
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r4 -> row   row   left      27  0.394  0.489  0.0030    8.48   8.5   14.4/18       0.75   1.00/0.87 no resolution (whole > 0.7)  [P-hold]
+beak r4 -> row   row   right     27  0.387  0.487  0.0030    8.07   8.1   14.0/18       0.67   1.00/0.87  [P-hold]
+   [P-hold] 243 words, the reader kept 5217 of 11530 drawn words (0.45), returns the planted cuts for 0.95 of the written words (slips included); 32 s
+beak r4 -> row   row   left      27  0.483  0.509  0.1149    8.41   9.0   16.9/18       0.91   0.96/0.93 no resolution (whole > 0.7)  [P-free]
+beak r4 -> row   row   right     27  0.495  0.505  0.2817    6.67   7.1   17.0/18       0.60   0.96/0.95  [P-free]
+   [P-free] 243 words, the reader kept 4739 of 14360 drawn words (0.33), returns the planted cuts for 0.98 of the written words (slips included); 52 s
+beak r4 -> row   row   left      27  0.477  0.513  0.1279    4.33   5.3   15.3/18       0.27   0.89/0.85  [P-hold, no reader]
+beak r4 -> row   row   right     27  0.473  0.508  0.1668    4.41   5.6   15.1/18       0.24   0.89/0.87  [P-hold, no reader]
+   [P-hold, no reader] 243 words, no reader; the rule writes 0.78 of the words; 8 s
+
+# time 925 s (one process), peak memory 1967 MB
+
+# plant of the column of f66r (point 4 of the task of 9 Nov and its addendum 18:24): word lengths of his lines with a target (remotefox/cteni/f66r.txt), 1|2|3|4, cuts wlr, pieces per word as on f66r {1: 22, 2: 100, 3: 103, 4: 36, 5: 26}, slips 0.04, no filler; seed 910, 1000 draws of the null
+# P-hold: at the start of every line the pointer aims at the cell of the line's first sign (a copy or mark drawn), the reference disc drawn, the bound discs stand the line, every other disc drawn anew before every word;
+#   a word is kept only when the greedy reader from the left under the rule of ties returns its planted cuts (rejection; the slip after it; under 'row' the planted single letters come from the row).
+#   P-free: the bound discs drawn with no relation to the column, otherwise as P-hold. P-hold, no reader: as P-hold, every composition the setting allows (informative, not a gate).
+# criterion (before the run): P-hold p < 0.01 from the left, the mirror the same way, and the reader returns the planted cuts for >= 0.9 of the words; P-free p > 0.05. A pointer and rule whose P-hold fails is 'without power' on the manuscript.
+# prediction (Opus 9 Nov 18:08, before the run): P-hold on the pointers at the row (1-4) passes weakly or not at all, since a word seldom forces the row; on the beaks at ring 1 (5, 6) it passes. On the manuscript the column beats the shuffled column on no pointer (p > 0.1). If anything comes out, most likely the beak of r4 at ring 1 (I290). Fable (18:24): pointers 1-4 under the lazy rule hold the whole line for >= 0.7 of (line, target) pairs in P-free and on the manuscript, so P-hold fails, no power; with single letters from the row they pass P-hold and give p > 0.1 on the manuscript. Pointers 5, 6: P-hold passes; on the manuscript the mean rank of the column 0.4-0.6, p > 0.1 under both decompositions; the longest holds per line mostly o and d of ring 1 whatever the column. Greedy from the left and from the right both give I297 and I290; a tie of sources stays for >= 0.6 of words.
+
+## thread on row, ties lazy: 27 lines with a target
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+thread on row    lazy  left      27  0.373  0.488  0.0010    8.70   9.0   13.6/18       0.72   0.96/0.73 no resolution (whole > 0.7)  [P-hold]
+thread on row    lazy  right     27  0.358  0.488  0.0010    7.93   9.0   13.0/18       0.58   0.85/0.59  [P-hold]
+   [P-hold] 243 words, the reader kept 7862 of 9469 drawn words (0.83), returns the planted cuts for 0.97 of the written words (slips included); 86 s
+thread on row    lazy  left      27  0.502  0.498  0.7473    7.19   9.0   17.4/18       0.67   0.67/0.67  [P-free]
+thread on row    lazy  right     27  0.486  0.496  0.3746    7.26   9.0   16.9/18       0.63   0.67/0.64  [P-free]
+   [P-free] 243 words, the reader kept 7756 of 9475 drawn words (0.82), returns the planted cuts for 0.97 of the written words (slips included); 68 s
+thread on row    lazy  left      27  0.505  0.499  1.0000    8.19   9.0   18.0/18       0.90   0.89/0.90 no resolution (whole > 0.7)  [P-hold, no reader]
+thread on row    lazy  right     27  0.469  0.496  0.1139    8.33   9.0   16.9/18       0.87   0.93/0.87 no resolution (whole > 0.7)  [P-hold, no reader]
+   [P-hold, no reader] 243 words, no reader; the rule writes 1.00 of the words; 13 s
+
+## thread on row, ties row: 27 lines with a target
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+thread on row    row   left      27  0.225  0.492  0.0010    8.67   9.0    8.6/18       0.41   0.93/0.41  [P-hold]
+thread on row    row   right     27  0.225  0.491  0.0010    8.00   8.3    8.6/18       0.40   0.93/0.41  [P-hold]
+   [P-hold] 243 words, the reader kept 4954 of 12022 drawn words (0.41), returns the planted cuts for 0.98 of the written words (slips included); 109 s
+thread on row    row   left      27  0.495  0.500  0.5225    5.89   8.9   17.4/18       0.62   0.63/0.62  [P-free]
+thread on row    row   right     27  0.498  0.502  0.5544    5.00   8.8   17.4/18       0.51   0.52/0.51  [P-free]
+   [P-free] 243 words, the reader kept 4799 of 12803 drawn words (0.37), returns the planted cuts for 0.95 of the written words (slips included); 100 s
+thread on row    row   left      27  0.317  0.484  0.0010    3.41   4.9   11.1/18       0.01   0.41/0.06  [P-hold, no reader]
+thread on row    row   right     27  0.336  0.480  0.0010    3.48   5.4   11.7/18       0.02   0.37/0.06  [P-hold, no reader]
+   [P-hold, no reader] 243 words, no reader; the rule writes 0.64 of the words; 14 s
+
+## beak r3 -> r1, ties lazy: 18 lines with a target
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r3 -> r1    lazy  left      18  0.352  0.480  0.0020    8.22   8.4    7.2/10       0.64   1.00/1.00  [P-hold]
+beak r3 -> r1    lazy  right     18  0.426  0.489  0.0759    5.33   5.4    8.4/10       0.41   0.89/0.85  [P-hold]
+   [P-hold] 156 words, the reader kept 5118 of 6113 drawn words (0.84), returns the planted cuts for 0.97 of the written words (slips included); 56 s
+beak r3 -> r1    lazy  left      18  0.454  0.505  0.0799    5.94   6.6    8.7/10       0.40   1.00/1.00  [P-free]
+beak r3 -> r1    lazy  right     18  0.478  0.508  0.2537    3.94   4.7    9.2/10       0.22   0.89/0.89  [P-free]
+   [P-free] 156 words, the reader kept 4994 of 6042 drawn words (0.83), returns the planted cuts for 0.96 of the written words (slips included); 40 s
+beak r3 -> r1    lazy  left      18  0.364  0.472  0.0020    6.00   6.1    7.3/10       0.33   0.94/0.91  [P-hold, no reader]
+beak r3 -> r1    lazy  right     18  0.340  0.469  0.0010    6.22   6.3    6.9/10       0.37   0.94/0.86  [P-hold, no reader]
+   [P-hold, no reader] 156 words, no reader; the rule writes 1.00 of the words; 5 s
+
+## beak r3 -> r1, ties row: 18 lines with a target
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r3 -> r1    row   left      18  0.336  0.469  0.0010    8.56   8.6    7.0/10       0.59   1.00/0.80  [P-hold]
+beak r3 -> r1    row   right     18  0.336  0.476  0.0030    7.22   7.3    7.0/10       0.37   0.94/0.74  [P-hold]
+   [P-hold] 156 words, the reader kept 2900 of 8493 drawn words (0.34), returns the planted cuts for 0.94 of the written words (slips included); 46 s
+beak r3 -> r1    row   left      18  0.525  0.493  1.0000    5.67   7.2   10.0/10       0.63   0.89/0.91  [P-free]
+beak r3 -> r1    row   right     18  0.534  0.492  1.0000    5.11   6.4   10.0/10       0.47   0.89/0.91  [P-free]
+   [P-free] 156 words, the reader kept 2575 of 8133 drawn words (0.32), returns the planted cuts for 0.96 of the written words (slips included); 27 s
+beak r3 -> r1    row   left      18  0.327  0.444  0.0060    6.44   6.9    6.5/10       0.36   1.00/0.96  [P-hold, no reader]
+beak r3 -> r1    row   right     18  0.343  0.454  0.0060    5.89   6.2    6.9/10       0.35   1.00/0.96  [P-hold, no reader]
+   [P-hold, no reader] 156 words, no reader; the rule writes 0.73 of the words; 6 s
+
+## beak r4 -> r1, ties lazy: 18 lines with a target
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r4 -> r1    lazy  left      18  0.346  0.463  0.0030    8.67   8.7    7.2/10       0.72   1.00/0.92 no resolution (whole > 0.7)  [P-hold]
+beak r4 -> r1    lazy  right     18  0.370  0.459  0.0270    6.22   6.9    7.4/10       0.46   0.94/0.86  [P-hold]
+   [P-hold] 156 words, the reader kept 5237 of 6217 drawn words (0.84), returns the planted cuts for 0.98 of the written words (slips included); 27 s
+beak r4 -> r1    lazy  left      18  0.506  0.473  0.7662    4.17   6.9    8.7/10       0.43   0.89/0.86  [P-free]
+beak r4 -> r1    lazy  right     18  0.506  0.487  0.7113    3.33   5.1    8.8/10       0.25   0.94/0.88  [P-free]
+   [P-free] 156 words, the reader kept 4951 of 6053 drawn words (0.82), returns the planted cuts for 0.99 of the written words (slips included); 32 s
+beak r4 -> r1    lazy  left      18  0.333  0.445  0.0060    5.00   5.2    6.8/10       0.28   0.94/0.87  [P-hold, no reader]
+beak r4 -> r1    lazy  right     18  0.336  0.437  0.0140    4.94   5.0    6.9/10       0.31   0.94/0.92  [P-hold, no reader]
+   [P-hold, no reader] 156 words, no reader; the rule writes 1.00 of the words; 3 s
+
+## beak r4 -> r1, ties row: 18 lines with a target
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r4 -> r1    row   left      18  0.299  0.455  0.0010    8.50   8.5    6.4/10       0.58   1.00/0.91  [P-hold]
+beak r4 -> r1    row   right     18  0.324  0.462  0.0010    6.89   6.9    6.8/10       0.38   1.00/0.96  [P-hold]
+   [P-hold] 156 words, the reader kept 3393 of 7315 drawn words (0.46), returns the planted cuts for 0.94 of the written words (slips included); 62 s
+beak r4 -> r1    row   left      18  0.522  0.518  1.0000    5.94   6.6   10.0/10       0.73   0.78/0.81 no resolution (whole > 0.7)  [P-free]
+beak r4 -> r1    row   right     18  0.525  0.523  1.0000    5.72   6.5   10.0/10       0.62   0.83/0.87  [P-free]
+   [P-free] 156 words, the reader kept 3514 of 7734 drawn words (0.45), returns the planted cuts for 0.97 of the written words (slips included); 62 s
+beak r4 -> r1    row   left      18  0.407  0.477  0.0569    6.83   7.0    8.2/10       0.47   0.94/0.86  [P-hold, no reader]
+beak r4 -> r1    row   right     18  0.407  0.483  0.0210    7.17   7.2    8.2/10       0.58   0.94/0.86  [P-hold, no reader]
+   [P-hold, no reader] 156 words, no reader; the rule writes 0.62 of the words; 2 s
+
+# time 759 s (one process), peak memory 1771 MB
