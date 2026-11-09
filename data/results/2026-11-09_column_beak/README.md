@@ -111,6 +111,10 @@ anything, it is a relation that survives turning, not standing positions. That i
 mutual angle of the pair is held. On lines 21 and 26 the column's letter is the row letter at which the line takes its
 single letters while the row stands. Whether that recurs where the row stands is a separate test, not run here.
 
+Review by Opus and Fable (9 Nov 2026): this is the identity test of L23 (the column's sign = the single letter of the row
+in its line), which came out at the level of chance; lines 26 and 21 were picked after looking and under different rules
+(under `row`, where line 26 holds, line 21 holds the whole line with `y`, not `e`), so the hypothesis is not carried on.
+
 Rules of the measure that bear on the numbers:
 - Every verdict here holds under the cuts `wlr` only (whole, left, right). Inner cuts are not covered.
 - A crack (a word with no composition under the rule of ties) is not counted in the hold. The plant has no cracks
