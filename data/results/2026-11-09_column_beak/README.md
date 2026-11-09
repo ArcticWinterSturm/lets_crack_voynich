@@ -9,9 +9,9 @@ mira = "Pořadí sloupce mezi cíli téže úrovně (18 písmen řady, 10 znače
 nula = "Cíle sloupce zamíchané mezi řádky, kterých se ukazatel týká (1 000 losů, síla 10 000)"
 kontrola = "Plant P-drž prošel u 10 z 12 kombinací (ne 1:row, 3:lazy), s rozlišením 5: 4:lazy, 4:row, 5:lazy, 5:row, 6:lazy; síla přes 10 semínek 1,00 / 1,00 / 1,00 / 0,90 / 0,90"
 skript = "scripts/analysis/kolo/four_discs.py column (plant, power, f66r), moduly scripts/box/wheel/thread.py a moves.py"
-commit = "f2f5b642"
+commit = "378bb464"
 verdikt = "ne"
-vysledek = "Sloupec nastavení zobáčku nenese: u všech pěti kombinací s verdiktem p zleva 0,36 / 0,83 / 0,50 / 0,58 / 0,36 při síle ≥ 0,8. Dvojice r1 + r3/r4 na rukopisu nevydrží u žádného cíle víc než 2–3 slova (plant 8+): disky se mezi slovy točí. Anomálie ř. 21 a 26. Varianta nit se hýbe (bod 7) běží"
+vysledek = "Pod wlr sloupec nastavení zobáčku nenese: u pěti kombinací s verdiktem p zleva 0,36 / 0,83 / 0,50 / 0,58 / 0,36 při síle ≥ 0,8; ani jako vzájemný úhel dvojice při niti, která se hýbe (bod 7: 2:row 0,29, 5:lazy 1,00, 6:row 0,91 při síle ≥ 0,9; 3:row bez rozlišení; (i) bez síly, úhel váže jen 0,06–0,18 slov). Podlaha: pod lazy se poloha r1 s r3/r4 mění každé slovo, pod row na podlaze (převis jen z prasklin). Anomálie ř. 21 a 26"
 fakta = []
 data_v_gitu = true
 vyplneno = "ručně (subagentka (a), 9. 11. 2026; zápis do FAKTA až po smyčce)"
@@ -111,5 +111,54 @@ anything, it is a relation that survives turning, not standing positions. That i
 mutual angle of the pair is held. On lines 21 and 26 the column's letter is the row letter at which the line takes its
 single letters while the row stands. Whether that recurs where the row stands is a separate test, not run here.
 
+Rules of the measure that bear on the numbers:
+- Every verdict here holds under the cuts `wlr` only (whole, left, right). Inner cuts are not covered.
+- A crack (a word with no composition under the rule of ties) is not counted in the hold. The plant has no cracks
+  (its reader rejected them), so after the subtraction the comparison is the same on both sides.
+- Thread on the row under `row`: the manuscript (best target 5.0 words) does not differ from the plant without a
+  reader (4.9), where the composition is random among those the setting allows.
+
 Tests: 5 combinations with a verdict, each from the left, with the mirror, the plant and the power. 10 combinations
 printed without a verdict, 2 without power.
+
+## The floor of the hold (`floor_column_run.txt`)
+
+Plant P-every-word: every disc, the bound pair included, takes a new position before every word and nothing is
+pinned. It is read the same way, 10 seeds, beaks of r3 and r4 on ring 1.
+
+| | floor, best target (10 seeds) | manuscript | reading |
+|---|---|---|---|
+| `5:lazy` | 1.94..3.06 | 2.06 | inside: the position of the pair changes every word |
+| `6:lazy` | 2.06..2.72 | 2.56 | inside: the position of the pair changes every word |
+| `5:row` | 1.33..2.06 | 3.06, without cracks 2.17 | on the floor, indistinguishable with 10 seeds |
+| `6:row` | 1.11..2.17 | 3.28, without cracks 2.33 | on the floor, indistinguishable with 10 seeds |
+
+Whole lines: floor 0.00..0.06, manuscript 0.00. Under `row` the excess is cracks (0.9 of a word). Without them the
+manuscript passes the maximum of ten seeds by chance with probability about 1/11.
+
+So under `wlr` the position of r1 together with r3 or r4 changes with every word of f66r. The runs of words held
+together under `row` are listed in the file.
+
+## Point 7: the thread moves (`plant_moving_run.txt`, `power_moving_run.txt`, `f66r_moving_run.txt`)
+
+When the bound pair turns together, the beak stays on its target and only the thread moves. The variant therefore
+holds only the mutual angle of the pair (`moves.hold_moving`). A word binds it only when every composition it keeps
+takes both discs.
+
+- **(i) without the column** is without power. Does a line's binding words share one mutual angle?
+  - On the manuscript only 0.06-0.18 of the words bind it, on the plants 0.03-0.32. So nearly every line holds one
+    angle whatever happens, and the nulls cannot tell anything apart.
+  - That the angle of r1 against r3/r4 (and of the row against r1/r3/r4) binds so few words is itself a result: a
+    property of the text under `wlr`.
+- **Gate:** P-hold-moving passes under the variant and fails under the strict measure, P-hold passes under both,
+  P-free-moving p > 0.05 with whole lines <= 0.7. It passes for `2:row`, `3:row`, `5:lazy`, `6:row`.
+  - Power over ten seeds: 1.00, 1.00, 0.90, 1.00.
+  - The gate fails for:
+    - `1:lazy`, `2:lazy`, `3:lazy`: the variant misses P-hold-moving.
+    - `1:row`, `6:lazy`: P-hold under the strict measure gives 0.020 and 0.012.
+    - `5:row`: the strict measure catches P-hold-moving as well and does not tell the variant apart.
+- **(ii) with the column on the manuscript:** p from the left 0.29 (`2:row`), 1.00 (`5:lazy`), 0.91 (`6:row`). These
+  are **no**. `3:row` has no resolution on the manuscript (whole lines 0.77).
+- **Verdict on the joint hypothesis** "the column sets the mutual angle of the pair, and the angle holds": no, under
+  `wlr`. That the angle holds at all, (i), could not be checked.
+
