@@ -75,9 +75,11 @@ import signal
 import argparse
 import resource
 import collections
+from dataclasses import dataclass
 
 import numpy as np
 
+from box import report
 from box import sources
 from box.sources import f66r
 from box.wheel import disc
@@ -108,6 +110,8 @@ def main() -> None:
         breaks(args)
     elif args.command == "data":
         data_pages(args)
+    elif args.command == "lazy":
+        lazy(args)
     else:
         plant(args)
     print(f"\n# time {time.time() - started:.0f} s (one process), peak memory {resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024:.0f} MB")
@@ -138,6 +142,13 @@ def parse_args() -> argparse.Namespace:
     plant_parser.add_argument("--lines", default=",".join(map(str, PLANT_LINES)), help="lines of f66r whose word lengths the plant by the step takes")
     plant_parser.add_argument("--free-lines", default=",".join(map(str, FREE_PLANT_LINES)), help="the same for the plant written freely (fewer: a step solves them slowly)")
     plant_parser.add_argument("--seed", type=int, default=PLANT_SEED)
+    lazy_parser = commands.add_parser("lazy", help="the lazy reader under fewer turning discs: can the state be read from the text")
+    lazy_parser.add_argument("--page", action="append", help="default f66r, f58r")
+    lazy_parser.add_argument("--plant", choices=("step", "free", "both"), help="the plants instead of pages")
+    lazy_parser.add_argument("--rule", default=thread.LAZY, choices=thread.TIE_RULES, help="rule of ties of the greedy reader")
+    lazy_parser.add_argument("--draws", type=int, default=LAZY_DRAWS)
+    lazy_parser.add_argument("--line", type=int, action="append", help=f"lines read word by word, default {LAZY_LINES}")
+    lazy_parser.add_argument("--seed", type=int, default=LAZY_SEED)
     return parser.parse_args()
 
 
@@ -767,6 +778,400 @@ def planted_turns(solution: moves.FreeSolution) -> tuple[list[str], int]:
 
 def inside_turn(part: tuple[float, float], angle: float) -> bool:
     return (angle - part[0]) % 360 <= part[1] - part[0]
+
+
+LAZY_GROUPINGS = (*thread.TWO_TURN_GROUPINGS, thread.BASIC, "12|34")
+REFERENCES = (thread.BASIC, "12|34")
+PLANTED = "12|3|4"
+LAZY_DRAWS = 200
+LAZY_SEED = 909
+LAZY_LINES = (5, 13)
+GAP_KINDS = ("space", "line", "paragraph")
+STRENGTH = {"start": 3, "space": 0, "line": 1, "paragraph": 2}
+NULLS = ("within", "lines", "dealt", "turned")
+NULL_NAMES = {"within": "words shuffled in the line", "lines": "lines shuffled on the page", "dealt": "words dealt over the page", "turned": "arcs turned by word type"}
+FREE_SECONDS = 30.0
+
+
+@dataclass
+class Text:
+    """A page (or a plant) for the lazy reader: per line its words as (written, spellings), and which lines open a paragraph."""
+
+    lines: list[list[tuple[str, tuple[str, ...]]]]
+    opens: list[bool]
+
+    def boundaries(self) -> list[str]:
+        out = []
+        for k, (line, opens) in enumerate(zip(self.lines, self.opens)):
+            for i, _ in enumerate(line):
+                out.append("space" if i else "start" if k == 0 else "paragraph" if opens else "line")
+        return out
+
+    def words(self) -> list[tuple[str, tuple[str, ...]]]:
+        return [w for line in self.lines for w in line]
+
+
+class TieBook:
+    """The ties of every word type under a grouping, a side and a rule of ties, computed once (thread.greedy, then moves.readings)."""
+
+    def __init__(self, rule: str) -> None:
+        self.rule = rule
+        self.raw: dict[tuple, list[thread.Composition]] = {}
+        self.ties: dict[tuple, moves.Ties] = {}
+
+    def variants(self, spellings: tuple[str, ...]) -> tuple[envelope.Variant, ...]:
+        return envelope.decompose_spellings(spellings, rings=thread.RINGS)
+
+    def found(self, spellings: tuple[str, ...], grouping: str, side: str, rule: str | None = None) -> list[thread.Composition]:
+        key = (spellings, grouping, side, rule or self.rule)
+        if key not in self.raw:
+            self.raw[key] = thread.greedy(self.variants(spellings), side, grouping=grouping, ties=rule or self.rule)
+        return self.raw[key]
+
+    def of(self, spellings: tuple[str, ...], grouping: str, side: str) -> moves.Ties:
+        key = (spellings, grouping, side)
+        if key not in self.ties:
+            self.ties[key] = moves.ties_of(moves.readings(self.found(spellings, grouping, side), grouping), moves.disc_count(grouping))
+        return self.ties[key]
+
+
+def lazy(args: argparse.Namespace) -> None:
+    book = TieBook(args.rule)
+    if args.plant:
+        lazy_plants(args, book)
+        return
+    for page in args.page or ("f66r", "f58r"):
+        lazy_page(page, args, book)
+
+
+def page_text(page: str) -> tuple[Text, list[list[sources.Word]]]:
+    his = sources.page(page)[0]
+    lines = his.lines()
+    starts = {paragraph[0][0].locus for paragraph in his.paragraphs if paragraph and paragraph[0]}
+    text = Text([[(w.written, tuple(w.variants)) for w in line] for line in lines], [line[0].locus in starts for line in lines])
+    return text, lines
+
+
+def lazy_header(args: argparse.Namespace) -> None:
+    print(f"# lazy reader (zadani_mene_disku 9 Nov 2026): ties of the greedy reader (box.wheel.thread.greedy, cuts wlr, one piece of an item, the decomposition under the grouping read), rule of ties {args.rule!r}")
+    print("#   (lazy: every tie, the state breaks it; row: only ties whose one-letter pieces are signs of the row, after the greedy key, A3);")
+    print("#   the state carried over the whole page: per disc the interval of its position since its last turn; a word is HELD when a tie fits the state,")
+    print("#   else the fewest discs turn, then the least turn; readable = held and every fitting tie within one place of the row of each other on every disc it uses.")
+    print("#   Per gap (the strongest boundary since the last word read: space, line break, paragraph break) without the reader's choice: whether no turn reads the next word")
+    print("#   ('need' = it does not), and per disc whether a turn of that disc alone reads it by: none (0), neighbour (1 +- 0.5 places), quarter (17 +- 1), half (34 +- 1).")
+    print(f"#   Nulls ({args.draws} draws each, the same code): {'; '.join(f'{k} = {v}' for k, v in NULL_NAMES.items())}. p>= = (1 + draws >= real) / (1 + draws).")
+    print(f"#   Compared among the three groupings of three discs {', '.join(thread.TWO_TURN_GROUPINGS)}; {', '.join(REFERENCES)} are references (more and fewer degrees of freedom).")
+
+
+def lazy_page(page: str, args: argparse.Namespace, book: TieBook) -> None:
+    text, lines = page_text(page)
+    started = time.time()
+    lazy_header(args)
+    print(f"\n# {page}: text {lines[0][0].source.name} ({lines[0][0].source.reading}), {len(lines)} lines, {len(text.words())} words, {sum(text.opens)} paragraphs")
+    rng = np.random.default_rng(args.seed)
+    sides = thread.GREEDY_SIDES
+    results = {}
+    progress = report.Progress(report.job_name(), total=len(LAZY_GROUPINGS) * len(sides), unit="grouping")
+    for grouping in LAZY_GROUPINGS:
+        for side in sides:
+            results[grouping, side] = measured(text, book, grouping, side, rng, args.draws)
+            progress.advance(1, f"{page} {grouping} {side}")
+    progress.finish()
+    print_summary(results)
+    for (grouping, side), (real, nulls, _) in results.items():
+        print_detail(grouping, side, real, nulls)
+    print_free_bound(text, book, results)
+    for number in args.line or LAZY_LINES:
+        print_line(text, book, number, PLANTED, thread.LEFT)
+    print_cracks(text, book)
+    print(f"\n# {page}: {time.time() - started:.0f} s")
+
+
+def measured(text: Text, book: TieBook, grouping: str, side: str, rng: np.random.Generator, draws: int, kinds: list[str] | None = None) -> tuple[dict, dict, list[moves.LazyWord]]:
+    """The measures on the text and on every null, and the reading of the text."""
+    n = moves.disc_count(grouping)
+    words = text.words()
+    bounds = text.boundaries()
+    ties = [book.of(s, grouping, side) for _, s in words]
+    read = moves.lazy_read(ties, n)
+    real = lazy_measures(read, bounds, n)
+    nulls = {name: [] for name in NULLS}
+    lengths = [len(line) for line in text.lines]
+    starts = np.cumsum([0] + lengths)
+    types = sorted({s for _, s in words})
+    for _ in range(draws):
+        within = np.concatenate([starts[k] + rng.permutation(lengths[k]) for k in range(len(lengths))]).astype(int)
+        order = rng.permutation(len(lengths))
+        lined = np.concatenate([np.arange(starts[k], starts[k + 1]) for k in order]).astype(int)
+        lined_bounds = Text([text.lines[k] for k in order], text.opens).boundaries()
+        dealt = rng.permutation(len(words))
+        turns = {s: rng.uniform(0, 360, n) for s in types}
+        for name, seq, b in (("within", within, bounds), ("lines", lined, lined_bounds), ("dealt", dealt, bounds)):
+            nulls[name].append(lazy_measures(moves.lazy_read([ties[i] for i in seq], n), b, n))
+        nulls["turned"].append(lazy_measures(moves.lazy_read([t.turned(turns[s]) for t, (_, s) in zip(ties, words)], n), bounds, n))
+    return real, nulls, read
+
+
+def lazy_measures(read: list[moves.LazyWord], bounds: list[str], n: int) -> dict[str, float]:
+    total = len(read)
+    out = {
+        "readable": sum(w.kind == moves.HELD and not w.ambiguous for w in read) / total,
+        "held": sum(w.kind == moves.HELD for w in read) / total,
+        "crack": sum(w.kind == moves.CRACK for w in read) / total,
+    }
+    gaps = {kind: [] for kind in GAP_KINDS}
+    strongest = None
+    for word, bound in zip(read, bounds):
+        strongest = bound if strongest is None or STRENGTH[bound] > STRENGTH[strongest] else strongest
+        if word.kind == moves.CRACK:
+            continue
+        if strongest != "start":
+            gaps[strongest].append(word)
+        strongest = None
+    for kind, found in gaps.items():
+        size = max(1, len(found))
+        out[f"gaps {kind}"] = len(found)
+        out[f"need {kind}"] = sum(not w.held for w in found) / size
+        for d in range(n):
+            out[f"turns {kind} d{d + 1}"] = sum(d in w.turned() for w in found) / size
+            for i, (window, _, _) in enumerate(moves.TURN_WINDOWS):
+                out[f"{kind} d{d + 1} {window}"] = sum(w.alone[d][i] for w in found) / size
+    return out
+
+
+def p_at_least(real: float, drawn: list[float]) -> float:
+    return (1 + sum(x >= real - 1e-12 for x in drawn)) / (1 + len(drawn))
+
+
+def p_at_most(real: float, drawn: list[float]) -> float:
+    return (1 + sum(x <= real + 1e-12 for x in drawn)) / (1 + len(drawn))
+
+
+def against(key: str, real: dict, nulls: dict) -> str:
+    parts = []
+    for name in NULLS:
+        drawn = [x[key] for x in nulls[name]]
+        if drawn:
+            parts.append(f"{name} {np.median(drawn):.3f} p>={p_at_least(real[key], drawn):.3f} p<={p_at_most(real[key], drawn):.3f}")
+    return f"{real[key]:.3f}" + (" | " + "; ".join(parts) if parts else "")
+
+
+def print_summary(results: dict) -> None:
+    print("\n## summary (left = the greedy reader from the left, right = its mirror); value | null median and p per null")
+    for key in ("readable", "held", "crack", *(f"need {kind}" for kind in GAP_KINDS)):
+        print(f"\n### {key}")
+        for (grouping, side), (real, nulls, _) in results.items():
+            mark = " (reference)" if grouping in REFERENCES else ""
+            print(f"   {grouping:8s} {side:5s} {against(key, real, nulls)}{mark}")
+    print("\n### gaps per kind (left): " + "; ".join(f"{g} " + ", ".join(f"{k} {int(real[f'gaps {k}'])}" for k in GAP_KINDS) for (g, s), (real, _, _) in results.items() if s == thread.LEFT))
+
+
+def print_detail(grouping: str, side: str, real: dict, nulls: dict) -> None:
+    n = moves.disc_count(grouping)
+    print(f"\n## {grouping} {side}: per gap kind and disc (discs {', '.join('+'.join(ring_name(r) for r in d) for d in disc.disc_rings(grouping))})")
+    for kind in GAP_KINDS:
+        print(f"   {kind} ({int(real[f'gaps {kind}'])} gaps): need {against(f'need {kind}', real, nulls)}")
+        for d in range(n):
+            print(f"      d{d + 1} the reader turns it: {against(f'turns {kind} d{d + 1}', real, nulls)}")
+            for window, _, _ in moves.TURN_WINDOWS:
+                print(f"      d{d + 1} alone, {window:9s} possible: {against(f'{kind} d{d + 1} {window}', real, nulls)}")
+
+
+def shapes_from(book: TieBook, spellings: tuple[str, ...], grouping: str, side: str) -> list[moves.Shape]:
+    variants = {v.number: v for v in book.variants(spellings)}
+    found = []
+    for c in book.found(spellings, grouping, side):
+        box = c.discs(grouping)
+        if box is not None:
+            found.append(moves.Shape(variants[c.variant], c.bounds, c.spots, box, box))
+    return moves.prune(found, moves.disc_count(grouping))
+
+
+def free_within(slots: list[moves.Slot], grouping: str) -> int | None:
+    """The fewest moves of a line (solve_free), None when it takes more than FREE_SECONDS."""
+    signal.signal(signal.SIGALRM, too_slow)
+    signal.setitimer(signal.ITIMER_REAL, FREE_SECONDS)
+    try:
+        found = moves.solve_free(slots, grouping).moves
+        signal.setitimer(signal.ITIMER_REAL, 0)
+        return found
+    except TooSlow:
+        return None
+
+
+def print_free_bound(text: Text, book: TieBook, results: dict) -> None:
+    print(f"\n## per line (left): the lazy reader's turns at the spaces of the line against the lower bound, the fewest moves of the line (solve_free over the same ties, the setting at the line's start free; None = over {FREE_SECONDS:.0f} s)")
+    for grouping in LAZY_GROUPINGS:
+        read = results[grouping, thread.LEFT][2]
+        at, rows, lazy_total, bound_total = 0, [], 0, 0
+        for number, line in enumerate(text.lines, 1):
+            here = read[at : at + len(line)]
+            at += len(line)
+            turns = sum(len(w.turns) for w in here[1:])
+            slots = [moves.Slot(written, shapes_from(book, s, grouping, thread.LEFT), number) for written, s in line]
+            bound = free_within(slots, grouping)
+            rows.append(f"{number}:{turns}/{'-' if bound is None else bound}")
+            if bound is not None:
+                lazy_total += turns
+                bound_total += bound
+        print(f"   {grouping:8s} lazy/bound per line: {' '.join(rows)}; total over lines with a bound {lazy_total} / {bound_total}")
+
+
+def print_line(text: Text, book: TieBook, number: int, grouping: str, side: str) -> None:
+    n = moves.disc_count(grouping)
+    words = text.words()
+    first = sum(len(line) for line in text.lines[: number - 1])
+    read = moves.lazy_read([book.of(s, grouping, side) for _, s in words[: first + len(text.lines[number - 1])]], n, detail=True)
+    print(f"\n## line {number} word by word under {grouping} ({side}), the state carried from the start of the page; positions as what lies under the thread")
+    for k in range(first, first + len(text.lines[number - 1])):
+        written, _ = words[k]
+        word = read[k]
+        if word.kind == moves.CRACK:
+            print(f"{k - first + 1:2d} {written:14s} CRACK: {crack_reason(book, words[k][1], grouping, side)}")
+            continue
+        for d, arcs in word.turns:
+            print(f"   -- disc {d + 1} turns {', '.join(moves.turn_text(a) for a in arcs)}")
+        label = "held" if word.kind == moves.HELD else "turned"
+        label += ", AMBIGUOUS" if word.ambiguous else ""
+        print(f"{k - first + 1:2d} {written:14s} {label} ({word.candidates} candidates): {described(book, words[k][1], word.reading.composition)}")
+        alone = "; ".join(f"d{d + 1} " + (", ".join(f"{thread.signed(a[0]) / thread.CLICK:+.1f}..{(thread.signed(a[0]) + a[1] - a[0]) / thread.CLICK:+.1f}" for a in arcs) or "-") for d, arcs in enumerate(word.arcs))
+        print(f"     one disc alone reads it by (places of the row): {alone}")
+        middles = tuple(moves.middle(part) for part in word.states[0])
+        print(f"     under the thread: {moves.wheel_state(middles, grouping).describe()}")
+
+
+def crack_reason(book: TieBook, spellings: tuple[str, ...], grouping: str, side: str) -> str:
+    if not book.variants(spellings):
+        return "no variant of the canon is made of pieces of the wheel"
+    lazy_ties = book.found(spellings, grouping, side, thread.LAZY)
+    if not lazy_ties:
+        return f"no composition from one position under {grouping}"
+    singles = sorted({f"{sp.letters[0]} r{sp.ring}" for c in lazy_ties for sp in c.spots if len(sp.letters) == 1 and sp.ring != 2})
+    return f"A3: every greedy tie takes a single letter off a ring other than the row ({', '.join(singles)}); e.g. {described(book, spellings, lazy_ties[0])}"
+
+
+def print_cracks(text: Text, book: TieBook) -> None:
+    print(f"\n## cracks (left; no tie under the grouping), word: reason")
+    for grouping in LAZY_GROUPINGS:
+        found = collections.Counter(w for w, s in text.words() if not book.found(s, grouping, thread.LEFT))
+        print(f"   {grouping:8s} {sum(found.values())} words: {', '.join(f'{w}' + (f' x{c}' if c > 1 else '') for w, c in found.most_common())}")
+    print(f"   reasons under {PLANTED}:")
+    seen = set()
+    for written, s in text.words():
+        if s in seen or book.found(s, PLANTED, thread.LEFT):
+            continue
+        seen.add(s)
+        print(f"      {written}: {crack_reason(book, s, PLANTED, thread.LEFT)}")
+
+
+def described(book: TieBook, spellings: tuple[str, ...], composition: thread.Composition) -> str:
+    variant = next(v for v in book.variants(spellings) if v.number == composition.variant)
+    return composition.describe(variant.letters)
+
+
+def round_robin_three(k: int) -> tuple[float, ...]:
+    return tuple(90.0 if d == k % 3 else 0.0 for d in range(3))
+
+
+P_STEP = moves.Step("P-step: before word k disc k mod 3 turns a quarter (+90), the others stand", round_robin_three)
+P_FREE = moves.Step("P-free: every disc a new position before every word", lambda k: (None,) * 3)
+RECOVERY_GATE = 0.8
+FREE_P = 0.01
+
+
+def lazy_plants(args: argparse.Namespace, book: TieBook) -> None:
+    layout, _ = page_text("f66r")
+    lazy_header(args)
+    plants = {"step": P_STEP, "free": P_FREE}
+    chosen = [args.plant] if args.plant != "both" else list(plants)
+    print(f"\n# plants in the layout of f66r (his reading: word lengths of its {len(layout.lines)} lines, its paragraphs), written under {PLANTED}, every line from a drawn start;")
+    print(f"#   pieces per word as on f66r {moves.PLANT_PIECES}, slips {moves.SLIP}, no filler; the scribe writes for the reader: a word is taken only when the greedy reader")
+    print(f"#   from the left under {PLANTED} with the rule {args.rule!r} returns its planted pieces among its ties (rejection, before the slip); seed {args.seed}")
+    print("# criteria (before the run):")
+    print(f"#   gate, P-step under {PLANTED} left: on every word that uses disc d (not its first use in a line) the reader's turn of d holds the sum of the planted turns of d")
+    print(f"#     since its last use (no turn of d when that sum is 0) on >= {RECOVERY_GATE} of these uses; apart: the disc turned and the reader moved nothing, the reader moved another disc;")
+    print(f"#   tool check (not a gate): {PLANTED} reads more words held than 1|23|4 and 1|2|34 on P-step;")
+    print(f"#   P-free: readable below P-step, and no 'alone' window (neighbour, quarter, half; any disc, spaces) above the nulls dealt and turned at p>= < {FREE_P}.")
+    print("# prediction Opus 18:24: recovery about 0.6, the loss mostly 'the disc turned, the reader moved nothing'. Fable: below 0.5 of the gaps.")
+    readable = {}
+    for name in chosen:
+        step = plants[name]
+        rng = np.random.default_rng(args.seed + (0 if name == "step" else 1))
+        tally = collections.Counter()
+
+        def accept(text: str, pieces: tuple) -> bool:
+            ok = any(c.spots == pieces for c in book.found((text,), PLANTED, thread.LEFT))
+            tally[ok] += 1
+            return ok
+
+        started = time.time()
+        lines, at, pieces = [], [], []
+        for line in layout.lines:
+            w, a, p = moves.planted_line(rng, [len(x) for x, _ in line], PLANTED, step, accept=accept)
+            lines.append(w)
+            at += a
+            pieces += p
+        text = Text([[(x, (x,)) for x in line] for line in lines], layout.opens)
+        print(f"\n# {step.name}: written in {time.time() - started:.0f} s; the reader accepted {tally[True]} of {tally[True] + tally[False]} drawn words ({tally[True] / max(1, tally[True] + tally[False]):.2f})")
+        for number, line in enumerate(lines, 1):
+            print(f"   {number:2d} {' '.join(line)}")
+        results = {}
+        progress = report.Progress(report.job_name(), total=len(LAZY_GROUPINGS), unit="grouping")
+        for grouping in LAZY_GROUPINGS:
+            results[grouping, thread.LEFT] = measured(text, book, grouping, thread.LEFT, np.random.default_rng(args.seed + 7), args.draws)
+            progress.advance(1, f"{name} {grouping}")
+        progress.finish()
+        print_summary(results)
+        for (grouping, side), (real, nulls, _) in results.items():
+            print_detail(grouping, side, real, nulls)
+        held = {g: results[g, thread.LEFT][0]["held"] for g in LAZY_GROUPINGS}
+        readable[name] = results[PLANTED, thread.LEFT][0]["readable"]
+        print(f"\n## tool check: held {', '.join(f'{g} {held[g]:.3f}' for g in LAZY_GROUPINGS)}; {PLANTED} above 1|23|4 and 1|2|34: {held[PLANTED] > held['1|23|4'] and held[PLANTED] > held['1|2|34']}")
+        detail = moves.lazy_read([book.of(sp, PLANTED, thread.LEFT) for _, sp in text.words()], moves.disc_count(PLANTED), detail=True)
+        print_recovery(detail, pieces, at, [len(line) for line in lines])
+        if name == "free":
+            real, nulls, _ = results[PLANTED, thread.LEFT]
+            sticking = [f"{key} {null} p>={p_at_least(real[key], [x[key] for x in nulls[null]]):.3f}" for key in real if key.startswith("space d") and not key.endswith("none") for null in ("dealt", "turned") if p_at_least(real[key], [x[key] for x in nulls[null]]) < FREE_P]
+            print(f"## P-free: windows above the nulls at p>= < {FREE_P}: {', '.join(sticking) or 'none'}")
+        for number in LAZY_LINES:
+            print_line(text, book, number, PLANTED, thread.LEFT)
+    if len(readable) == 2:
+        print(f"\n## P-free readable {readable['free']:.3f} against P-step {readable['step']:.3f}: falls {readable['free'] < readable['step']}")
+
+
+def print_recovery(read: list[moves.LazyWord], pieces: list[tuple], at: list[tuple[float, ...]], lengths: list[int]) -> None:
+    """The gate: per use of a disc (not its first in a line), does the reader's turn hold the planted sum since the last use."""
+    of = thread.ring_disc(PLANTED)
+    tally = collections.Counter()
+    k = 0
+    for length in lengths:
+        last: dict[int, int] = {}
+        for _ in range(length):
+            word = read[k]
+            turned = dict(word.turns)
+            for d in sorted({of[spot.ring] for spot in pieces[k]}):
+                if d in last:
+                    planted = (at[last[d]][d] - at[k][d]) % 360
+                    moved = 1e-6 < planted < 360 - 1e-6
+                    if d in turned:
+                        hit = any(moves.window_hits(np.array([a[0]]), np.array([a[1] - a[0]]), planted, planted)[0] for a in turned[d])
+                        tally["recovered" if moved and hit else "turned d, wrong size" if moved else "stood, the reader turned d"] += 1
+                    elif not moved:
+                        tally["recovered"] += 1
+                    else:
+                        tally["turned, the reader moved nothing" if not word.turns else "turned, the reader moved another disc"] += 1
+                    tally["uses"] += 1
+                    tally["turned uses"] += moved
+                    if moved:
+                        inside = any(moves.window_hits(np.array([a[0]]), np.array([a[1] - a[0]]), planted, planted)[0] for a in word.arcs[d]) if word.arcs else False
+                        tally["free: " + ("the planted turn in the set, no turn does not read" if inside and not word.held else "the planted turn in the set, no turn reads too" if inside else "the planted turn not in the set")] += 1
+                last[d] = k
+            k += 1
+    uses = max(1, tally["uses"])
+    parts = ", ".join(f"{key} {tally[key]} ({tally[key] / uses:.2f})" for key in ("recovered", "turned, the reader moved nothing", "turned, the reader moved another disc", "turned d, wrong size", "stood, the reader turned d"))
+    print(f"\n## gate (recovery by uses of a disc, {PLANTED} left): {tally['uses']} uses ({tally['turned uses']} after a planted turn): {parts}; passes (>= {RECOVERY_GATE}): {tally['recovered'] / uses >= RECOVERY_GATE}")
+    free = ", ".join(f"{key[6:]} {value} ({value / max(1, tally['turned uses']):.2f})" for key, value in sorted(tally.items()) if key.startswith("free: "))
+    print(f"   without the reader's choice (diagnostic, the reader's state before the word): of the {tally['turned uses']} uses after a planted turn, the turns of that disc alone that read the word: {free}")
 
 
 if __name__ == "__main__":

@@ -198,3 +198,77 @@ def test_a_held_plant_keeps_the_bound_discs_and_its_reader() -> None:
 
     assert len(words) == 4 and read
     assert {tuple(p[d] for d in pointer.discs) for p in at} == {tuple(start[d] for d in pointer.discs)}
+
+
+def ties(*boxes) -> moves.Ties:
+    return moves.ties_of([moves.Reading(box, None) for box in boxes], len(boxes[0]) if boxes else 1)
+
+
+def test_the_lazy_reader_holds_where_it_can_and_turns_the_fewest_discs_by_the_least_turn() -> None:
+    first = ties(((10.0, 20.0), (100.0, 110.0)))
+    turn = ties(((50.0, 60.0), (100.0, 110.0)), ((15.0, 18.0), (200.0, 210.0)))
+    hold = ties(((52.0, 58.0), None))
+
+    read = moves.lazy_read([first, turn, hold], 2)
+
+    assert [w.kind for w in read] == [moves.HELD, moves.TURNED, moves.HELD]
+    assert read[1].turns == ((0, ((310.0, 330.0),)),)
+    assert read[2].states == (((52.0, 58.0), (100.0, 110.0)),)
+    assert not read[1].held and read[2].held
+
+
+def test_two_fitting_ties_far_apart_make_a_word_ambiguous_and_near_ones_do_not() -> None:
+    start = ties(((0.0, 100.0),))
+
+    far = moves.lazy_read([start, ties(((10.0, 12.0),), ((80.0, 82.0),))], 1)[1]
+    near = moves.lazy_read([start, ties(((10.0, 12.0),), ((13.0, 14.0),))], 1)[1]
+
+    assert far.kind == near.kind == moves.HELD
+    assert far.ambiguous and not near.ambiguous
+
+
+def test_a_word_with_no_tie_is_a_crack_and_the_state_passes() -> None:
+    read = moves.lazy_read([ties(((10.0, 20.0),)), moves.ties_of([], 1), ties(((15.0, 30.0),))], 1)
+
+    assert [w.kind for w in read] == [moves.HELD, moves.CRACK, moves.HELD]
+    assert read[2].states == (((15.0, 20.0),),)
+
+
+def test_one_disc_alone_sees_a_quarter() -> None:
+    quarter = 17 * thread.CLICK
+    read = moves.lazy_read([ties(((100.0, 101.0), (0.0, 1.0))), ties(((100.0 - quarter, 101.0 - quarter), (0.0, 1.0)))], 2)[1]
+
+    assert read.alone[0] == (False, False, True, False)
+    assert read.alone[1] == (False, False, False, False)
+
+
+def test_a_line_written_with_no_turn_is_read_without_a_turn() -> None:
+    grouping = "12|3|4"
+    rng = np.random.default_rng(3)
+    found = {}
+
+    def greedy(text: str) -> list:
+        if text not in found:
+            found[text] = thread.greedy(envelope.decompose_spellings((text,), rings=thread.RINGS), grouping=grouping)
+        return found[text]
+
+    still = moves.Step("nothing", lambda k: (0.0, 0.0, 0.0))
+    words, at, pieces = moves.planted_line(rng, [5, 6, 5, 7, 6], grouping, still, slip=0.0, accept=lambda text, chosen: any(c.spots == chosen for c in greedy(text)))
+
+    read = moves.lazy_read([moves.ties_of(moves.readings(greedy(w), grouping), 3) for w in words], 3)
+
+    assert len(set(at)) == 1 and len(pieces) == 5
+    assert [w.kind for w in read] == [moves.HELD] * 5
+
+
+def test_a_planted_line_by_the_round_robin_turns_one_disc_a_quarter_between_words() -> None:
+    rng = np.random.default_rng(4)
+    step = moves.Step("round robin of three", lambda k: tuple(90.0 if d == k % 3 else 0.0 for d in range(3)))
+
+    words, at, pieces = moves.planted_line(rng, [5, 6, 5, 7], "12|3|4", step, slip=0.0)
+
+    assert len(words) == len(at) == len(pieces) == 4
+    for k in range(1, 4):
+        moved = [d for d in range(3) if abs((at[k - 1][d] - at[k][d]) % 360) > 1e-9]
+        assert moved == [k % 3]
+        assert (at[k - 1][k % 3] - at[k][k % 3]) % 360 == pytest.approx(90.0)

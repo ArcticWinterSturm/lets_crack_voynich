@@ -1247,3 +1247,244 @@ def write_line(rng: np.random.Generator, lengths: list[int], grouping: str, step
         words.append(word[0])
         at.append(tuple(positions))
     return words, at
+
+
+HELD, TURNED, CRACK = "held", "turned", "crack"
+TURN_WINDOWS = (("none", 0.0, 0.0), ("neighbour", 0.5, 1.5), ("quarter", 16.0, 18.0), ("half", 33.0, 35.0))
+
+
+@dataclass(frozen=True)
+class Reading:
+    """One tie of a word for the lazy reader: the box it needs under a grouping and one composition that gives it."""
+
+    box: Box
+    composition: thread.Composition
+
+
+def readings(found: list[thread.Composition], grouping: str) -> list[Reading]:
+    """
+    The ties of a word (thread.greedy) as the boxes they need under a grouping, one composition kept per box; a box
+    inside another's is dropped (whatever it reads, the wider reads too, and the position it gives lies inside).
+    """
+    boxes: dict[Box, thread.Composition] = {}
+    for composition in found:
+        box = composition.discs(grouping)
+        if box is not None and box not in boxes:
+            boxes[box] = composition
+    keys = list(boxes)
+    return [Reading(keys[i], boxes[keys[i]]) for i in outermost(keys, disc_count(grouping))]
+
+
+def outermost(boxes: list[Box], n: int) -> list[int]:
+    """The boxes no other box holds (every arc inside the other's, None the whole circle); of equal ones the first (widest, vectorised)."""
+    lo, width = box_arrays(boxes, n)
+    out = []
+    for start in range(0, len(boxes), 256):
+        a_lo, a_w = lo[start : start + 256, None, :], width[start : start + 256, None, :]
+        b_lo, b_w = lo[None, :, :], width[None, :, :]
+        inside = (((a_lo - b_lo) % 360 + a_w <= b_w + INSIDE) | (b_w >= FULL - INSIDE)).all(axis=2)
+        rows = np.arange(start, min(start + 256, len(boxes)))
+        back = (((b_lo - a_lo) % 360 + b_w <= a_w + INSIDE) | (a_w >= FULL - INSIDE)).all(axis=2)
+        later = np.arange(len(boxes))[None, :] < rows[:, None]
+        held = inside & (~back | later)
+        held[np.arange(len(rows)), rows] = False
+        out.extend(rows[~held.any(axis=1)].tolist())
+    return out
+
+
+@dataclass(frozen=True)
+class LazyWord:
+    """
+    A word as the lazy reader reads it (lazy_read): HELD (a tie fits the state), TURNED (the fewest discs turned, then
+    the least turn), CRACK (no tie at all; the state passes on). turns: per turned disc the arcs of its turn (old
+    position minus new, clockwise degrees) over the chosen candidates; ambiguous: two chosen candidates put a disc both
+    use more than one place of the row apart; reading: one of them; candidates: how many states x ties were chosen.
+    held: some tie reads the word with no turn; alone: per disc whether a turn of that disc alone (the others standing)
+    reads it, by TURN_WINDOWS (the reader's choice plays no part in it); arcs: per disc those turns as arcs (only with
+    detail=True).
+    """
+
+    kind: str
+    ambiguous: bool = False
+    turns: tuple[tuple[int, tuple[Arc, ...]], ...] = ()
+    reading: Reading | None = None
+    candidates: int = 0
+    held: bool = False
+    alone: tuple[tuple[bool, ...], ...] = ()
+    arcs: tuple[tuple[Arc, ...], ...] = ()
+    states: tuple[Box, ...] = ()
+
+    def turned(self) -> tuple[int, ...]:
+        return tuple(d for d, _ in self.turns)
+
+
+def box_arrays(boxes: list[Box], n: int) -> tuple[np.ndarray, np.ndarray]:
+    """Per box and disc the start and the width of its arc; a disc with no arc is the whole circle (width 360)."""
+    lo = np.zeros((len(boxes), n))
+    width = np.full((len(boxes), n), FULL)
+    for i, box in enumerate(boxes):
+        for d, part in enumerate(box):
+            if part is not None:
+                lo[i, d], width[i, d] = part[0] % 360, part[1] - part[0]
+    return lo, width
+
+
+def window_hits(lo: np.ndarray, width: np.ndarray, a: float, b: float) -> np.ndarray:
+    """Whether arcs (lo, width) of turns meet the turns from a to b degrees (lo of the window in the arc, or the arc's start in the window)."""
+    return ((a - lo) % 360 <= width + INSIDE) | ((lo - a) % 360 <= b - a + INSIDE)
+
+
+def turn_hits(lo: np.ndarray, width: np.ndarray, window: tuple[str, float, float]) -> np.ndarray:
+    """Whether turn arcs meet a window of TURN_WINDOWS (places of the row, either sign)."""
+    _, a, b = window
+    a, b = a * thread.CLICK, b * thread.CLICK
+    return window_hits(lo, width, a, b) | window_hits(lo, width, -b, -a)
+
+
+@dataclass(frozen=True, eq=False)
+class Ties:
+    """The readings of a word as arrays for lazy_read: per reading and disc the start and width of its arc, and whether the reading uses the disc."""
+
+    readings: tuple[Reading, ...]
+    lo: np.ndarray
+    width: np.ndarray
+    used: np.ndarray
+
+    def turned(self, turns: np.ndarray) -> Ties:
+        """Every arc of disc d turned by turns[d] (a null: the word moved on the wheel)."""
+        return replace(self, lo=np.where(self.used, (self.lo + turns[None, :]) % 360, self.lo))
+
+    def arc(self, j: int, d: int) -> Arc | None:
+        return thread.arc(float(self.lo[j, d]), float(self.lo[j, d] + self.width[j, d])) if self.used[j, d] else None
+
+
+def ties_of(found: list[Reading], n: int) -> Ties:
+    lo, width = box_arrays([r.box for r in found], n)
+    used = np.array([[part is not None for part in r.box] for r in found], dtype=bool).reshape(len(found), n)
+    return Ties(tuple(found), lo, width, used)
+
+
+WINDOW_EDGES = np.array([(sign * a, sign * b) if sign > 0 else (-b, -a) for _, a, b in TURN_WINDOWS for sign in (1, -1)]) * thread.CLICK
+
+
+def windows_met(lo: np.ndarray, width: np.ndarray) -> tuple[bool, ...]:
+    """Per window of TURN_WINDOWS whether any of the turn arcs (lo, width) meets it (turn_hits, all windows at once)."""
+    if not len(lo):
+        return (False,) * len(TURN_WINDOWS)
+    a, b = WINDOW_EDGES[:, 0][None, :], WINDOW_EDGES[:, 1][None, :]
+    hit = (((a - lo[:, None]) % 360 <= width[:, None] + INSIDE) | ((lo[:, None] - a) % 360 <= b - a + INSIDE)).any(axis=0)
+    return tuple(bool(x) for x in hit.reshape(-1, 2).any(axis=1))
+
+
+def lazy_read(words: list[Ties], n: int, detail: bool = False, start: tuple[Box, ...] | None = None) -> list[LazyWord]:
+    """
+    The lazy reader over a run of words (zadani_mene_disku 9 Nov 2026, point 1): the state is a set of boxes, per
+    disc the interval of its position since its last turn (None before its first use: the setting at the start is
+    free). A word is read with no turn when a tie fits a state (every disc it uses meets the state's interval, which
+    narrows to the common part). Else the fewest discs turn, of as many the least sum of the gaps in degrees; a turned
+    disc's interval starts afresh from the word. Every candidate (state, tie) of the least cost is kept: the states
+    after the word are their boxes, a box inside another's dropped. Exact on intervals, nothing capped. A word with
+    no tie is a CRACK and the state passes on.
+    """
+    states: list[Box] = list(start) if start is not None else [(None,) * n]
+    out: list[LazyWord] = []
+    for options in words:
+        if not len(options.readings):
+            out.append(LazyWord(CRACK, states=tuple(states)))
+            continue
+        word, states = lazy_word(states, options, n, detail)
+        out.append(word)
+    return out
+
+
+def lazy_word(states: list[Box], options: Ties, n: int, detail: bool) -> tuple[LazyWord, list[Box]]:
+    slo, sw = box_arrays(states, n)
+    s_set = np.array([[part is not None for part in s] for s in states], dtype=bool)
+    a_lo, a_w = slo[:, None, :], sw[:, None, :]
+    b_lo, b_w = options.lo[None, :, :], options.width[None, :, :]
+    met = ((b_lo - a_lo) % 360 < a_w + INSIDE) | ((a_lo - b_lo) % 360 < b_w + INSIDE)
+    both = s_set[:, None, :] & options.used[None, :, :]
+    miss = both & ~met
+    gaps = np.where(miss, np.minimum((b_lo - (a_lo + a_w)) % 360, (a_lo - (b_lo + b_w)) % 360), 0.0)
+    count = miss.sum(axis=2)
+    total = gaps.sum(axis=2)
+    turn_lo = (a_lo - (b_lo + b_w)) % 360
+    turn_w = a_w + b_w
+    alone, arcs = [], []
+    others = count[:, :, None] - miss
+    for d in range(n):
+        can = both[:, :, d] & (others[:, :, d] == 0)
+        lo, w = turn_lo[:, :, d][can], turn_w[:, :, d][can]
+        alone.append(windows_met(lo, w))
+        if detail:
+            arcs.append(thread.merged([thread.arc(x, x + y) for x, y in zip(lo.tolist(), w.tolist())]) if len(lo) else ())
+    least = int(count.min())
+    cheapest = count == least
+    best = total[cheapest].min()
+    chosen = np.argwhere(cheapest & (total <= best + EPSILON))
+    after: list[Box] = []
+    turns: dict[int, list[Arc]] = {}
+    used: dict[int, list[Arc]] = {}
+    for i, j in chosen.tolist():
+        state = states[i]
+        new = list(state)
+        for d in range(n):
+            need = options.arc(j, d)
+            if need is None:
+                continue
+            have = state[d]
+            common = need if have is None else thread.meet(have, need)
+            if common is None:
+                turns.setdefault(d, []).append(thread.arc(have[0] - need[1], have[1] - need[0]))
+                common = need
+            new[d] = common
+            used.setdefault(d, []).append(common)
+        after.append(tuple(new))
+    kept = widest(after)
+    word = LazyWord(
+        HELD if least == 0 else TURNED,
+        any(apart(parts) for parts in used.values()),
+        tuple((d, thread.merged(parts)) for d, parts in sorted(turns.items())),
+        options.readings[int(chosen[0][1])],
+        len(chosen),
+        bool((count == 0).any()),
+        tuple(alone),
+        tuple(arcs),
+        tuple(kept),
+    )
+    return word, kept
+
+
+def apart(parts: list[Arc]) -> bool:
+    """Whether two of the arcs lie more than one place of the row apart."""
+    distinct = list(dict.fromkeys(parts))
+    return any(thread.gap(a, b) > thread.CLICK for a, b in itertools.combinations(distinct, 2))
+
+
+def planted_line(rng: np.random.Generator, lengths: list[int], grouping: str, step: Step, slip: float = SLIP, accept: Callable[[str, tuple[thread.Spot, ...]], bool] | None = None) -> tuple[list[str], list[tuple[float, ...]], list[tuple[thread.Spot, ...]]]:
+    """
+    A line written by a step from a drawn start, as plant_line, with the pieces of every word kept (after the slip):
+    the words, the positions they were written at and their pieces. Where nothing lies under the thread the discs
+    the step leaves free are drawn again; where the step fixes every disc the line is written again.
+    """
+    n = disc_count(grouping)
+    while True:
+        positions = [float(x) for x in rng.uniform(0, 360, n)]
+        words, at, pieces = [], [], []
+        for k, length in enumerate(lengths):
+            if k:
+                for d, turn in enumerate(step.turns(k)):
+                    positions[d] = float(rng.uniform(0, 360)) if turn is None else (positions[d] - turn) % 360
+            free = [d for d, turn in enumerate(step.turns(k)) if turn is None] if k else list(range(n))
+            word = plant_word(rng, tuple(positions), grouping, length, slip=slip, accept=accept)
+            while word is None and free:
+                for d in free:
+                    positions[d] = float(rng.uniform(0, 360))
+                word = plant_word(rng, tuple(positions), grouping, length, slip=slip, accept=accept)
+            if word is None:
+                break
+            words.append(word[0])
+            at.append(tuple(positions))
+            pieces.append(word[1])
+        else:
+            return words, at, pieces
