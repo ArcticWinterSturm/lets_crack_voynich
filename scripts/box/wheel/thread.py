@@ -505,6 +505,81 @@ def compositions(variant: envelope.Variant, cuts: frozenset[str] = ALL_CUTS, mod
     return out
 
 
+GREEDY_SIDES = (LEFT, RIGHT)
+
+
+def greedy_key(composition: Composition, side: str) -> tuple[int, ...]:
+    """The lengths of the pieces in units, from the left (side LEFT) or from the right (RIGHT); the greatest wins."""
+    lengths = tuple(len(spot.letters) for spot in composition.spots)
+    return lengths if side == LEFT else lengths[::-1]
+
+
+def greedy(variants: tuple[envelope.Variant, ...], side: str = LEFT, cuts: frozenset[str] = PROTOTYPE_CUTS, mode: str = envelope.MODE, rings: tuple[int, ...] = RINGS, grouping: str = BASIC) -> list[Composition]:
+    """
+    The greedy reader (zadani_sloupec_zobacek 9 Nov 2026, point 1): of every composition of a word's variants from one
+    position under `grouping` (compositions, one piece of an item) the ones whose greedy_key is the greatest: from the
+    left the longest first piece, then the longest second...; from the right the mirror. Every tie is kept (the same
+    lengths from other items, discs or variants); the state of the wheel breaks it, not this rule. The same as
+    filtering compositions() of every variant by greedy_key, walked longest piece first and cut where a branch can no
+    longer reach the best key found.
+    """
+    if side not in GREEDY_SIDES:
+        raise ValueError(f"side {side!r} is neither {LEFT!r} nor {RIGHT!r}")
+    best: tuple[int, ...] | None = None
+    out: list[Composition] = []
+    for variant in variants:
+        key, found = greedy_variant(variant, side, cuts, mode, rings, grouping)
+        if key is None:
+            continue
+        if best is None or key > best:
+            best, out = key, found
+        elif key == best:
+            out.extend(found)
+    return out
+
+
+def greedy_variant(variant: envelope.Variant, side: str, cuts: frozenset[str], mode: str, rings: tuple[int, ...], grouping: str) -> tuple[tuple[int, ...] | None, list[Composition]]:
+    letters = variant.letters
+    size = len(letters)
+    pieces = [(start, end, spot) for start in range(size) for end in variant.edges[start] for spot in spots(letters[start:end], cuts, mode, rings)]
+    options: dict[int, list[tuple[int, int, Spot]]] = {}
+    for start, end, spot in pieces:
+        options.setdefault(start if side == LEFT else end, []).append((start, end, spot))
+    for found in options.values():
+        found.sort(key=lambda piece: piece[0] - piece[1])
+    begin, finish = (0, size) if side == LEFT else (size, 0)
+    best: tuple[int, ...] | None = None
+    out: list[Composition] = []
+
+    def walk(at: int, chosen: tuple[tuple[int, int, Spot], ...], basic: tuple[Arc | None, ...], lengths: tuple[int, ...]) -> None:
+        nonlocal best, out
+        if best is not None and lengths < best[: len(lengths)]:
+            return
+        if at == finish:
+            ordered = chosen if side == LEFT else chosen[::-1]
+            composition = Composition(variant.number, (0,) + tuple(end for _, end, _ in ordered), tuple(spot for _, _, spot in ordered), basic)
+            if best is None or lengths > best:
+                best, out = lengths, [composition]
+            elif lengths == best:
+                out.append(composition)
+            return
+        used = tuple(spot.key for _, _, spot in chosen)
+        for start, end, spot in options.get(at, ()):
+            if admitted(spot, used, CLEAN) is None:
+                continue
+            disc = BASIC_DISC[spot.ring]
+            common = meet(basic[disc], spot.arc)
+            if common is None:
+                continue
+            narrowed = basic[:disc] + (common,) + basic[disc + 1 :]
+            if grouped(narrowed, grouping) is None:
+                continue
+            walk(end if side == LEFT else start, chosen + ((start, end, spot),), narrowed, lengths + (end - start,))
+
+    walk(begin, (), (None, None, None, None), ())
+    return best, out
+
+
 def same_item_kind(first: tuple[int, int], second: tuple[int, int], consecutive: bool) -> str | None:
     """
     Two pieces of one item at one position of the thread, `first` before `second` in the word, by glyphs (start,
