@@ -1237,6 +1237,18 @@ COLUMN_PREDICTION = (
     "Greedy from the left and from the right both give I297 and I290; a tie of sources stays for >= 0.6 of words."
 )
 
+MANUSCRIPT_PREDICTION = (
+    "prediction of Fable on the manuscript (19:05, before the run): 4:row holds 0 on the lines whose first word begins "
+    "with a forced single letter of the row (1, 3, 6, 16, 18, 23, 24, 29, 32), none equal to the sign; of the 18 lines "
+    "with a forced single letter 17 break at it at the latest, only line 26 holds 3 words or more; the best target of a "
+    "line is its first forced single letter. 4:lazy p > 0.1. 5:lazy, 5:row, 6:lazy p > 0.1, breaking by the third word "
+    "on a second item of the same disc, the best target the geometry of the first items. The variant: binding words "
+    "< 0.2 under lazy, (i) not above its nulls, (ii) p > 0.1. Opus: the same on the variant. 4:row under the strict "
+    "measure asks whether the sign is the first forced single letter of the row, the test of identity of 8 Nov (L23, "
+    "2 of 32 against 2.84): a no is not a new finding."
+)
+POWER_FOUND = "4:lazy 1.00, 4:row 1.00, 5:lazy 1.00, 5:row 0.90, 6:lazy 0.90 (a negative result is 'no' at >= 0.8)"
+
 
 def row_copies(letter: str) -> tuple[int, ...]:
     """The places of the row of a target letter: four copies, f quarters 1-2 and p 3-4 of place 9."""
@@ -1566,6 +1578,8 @@ def column_manuscript(args: argparse.Namespace) -> None:
         print("# point 7, the thread moves: the bound pair may turn together between words (the beak stays on its target), only the mutual angle binds (box.wheel.moves.hold_moving)")
     print(f"# the column of f66r as the setting of the beak at the start of a line (point 5 of the task of 9 Nov and its addenda 18:24 and 19:01), his reading through box.sources.page('f66r') ({lines[0][0].source.name}; f66r.68 dolar,shy,do{{r|s}}), {len(lines)} lines, 1|2|3|4, cuts wlr, the greedy reader, two rules of ties (lazy; row = single letters from the row, A3); {args.draws} draws of the null (the column's targets shuffled among the lines a pointer concerns)")
     print(f"# {COLUMN_PREDICTION}")
+    print(f"# {MANUSCRIPT_PREDICTION}")
+    print(f"# power of P-hold over ten seeds (power_column_run.txt, before this run): {POWER_FOUND}")
     print("# fixed before the run: a target is a cell (halfway across the gaps); the level of a pointer at the row is 18 letters (16 by four copies, f quarters 1-2 and p 3-4 by two), at ring 1 10 marks (o d l r m f s y a k); a letter holds as its best copy. c = e (line 21), @169; = 169v (line 9), @172; = 172 (line 22), @195; = 172 (line 25); sh (lines 4, 13) and air (line 11) are not on the row; on ring 1 only the marks of the sign (p, f not merged; air is not a); lines 28 and 30 have no sign. Two signs (lines 18, 24, 26, 29): the first by order primary, the union apart.")
     print(f"# with a verdict (P-hold passed, resolution in P-free): {', '.join(sorted(':'.join(x) for x in powered)) or 'none given'}; positive only at p < 0.01 from the left with the mirror the same way and whole <= 0.7 here; negative 'no' / 'weak' / 'without power' by the power of power_column_run.txt (>= 0.8 / 0.5-0.8 / < 0.5)")
     print(f"# no resolution, not interpreted (P-hold passed, P-free held whole lines > 0.7): {', '.join(sorted(':'.join(x) for x in unresolved)) or 'none given'}; every other pointer and rule is without power (P-hold failed), not a no")
