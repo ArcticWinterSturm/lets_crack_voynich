@@ -506,6 +506,8 @@ def compositions(variant: envelope.Variant, cuts: frozenset[str] = ALL_CUTS, mod
 
 
 GREEDY_SIDES = (LEFT, RIGHT)
+LAZY, ROW_SINGLES = "lazy", "row"
+TIE_RULES = (LAZY, ROW_SINGLES)
 
 
 def greedy_key(composition: Composition, side: str) -> tuple[int, ...]:
@@ -514,7 +516,16 @@ def greedy_key(composition: Composition, side: str) -> tuple[int, ...]:
     return lengths if side == LEFT else lengths[::-1]
 
 
-def greedy(variants: tuple[envelope.Variant, ...], side: str = LEFT, cuts: frozenset[str] = PROTOTYPE_CUTS, mode: str = envelope.MODE, rings: tuple[int, ...] = RINGS, grouping: str = BASIC) -> list[Composition]:
+def singles_from_row(composition: Composition) -> bool:
+    """
+    A3 (Fable 8 Nov 13:1x, step_rules.py row-glyphs): every one-letter piece is the sign of the row under the thread
+    (ring 2), every longer piece comes from ring 1, 3, 4, the centre or dairal. His words behind it, 8 Nov 10:42:51:
+    "pokud je tady v tomhle kruhu u zobacku neco, tak beres jednotlivy znaky".
+    """
+    return all((len(spot.letters) == 1) == (spot.ring == 2) for spot in composition.spots)
+
+
+def greedy(variants: tuple[envelope.Variant, ...], side: str = LEFT, cuts: frozenset[str] = PROTOTYPE_CUTS, mode: str = envelope.MODE, rings: tuple[int, ...] = RINGS, grouping: str = BASIC, ties: str = LAZY) -> list[Composition]:
     """
     The greedy reader (zadani_sloupec_zobacek 9 Nov 2026, point 1): of every composition of a word's variants from one
     position under `grouping` (compositions, one piece of an item) the ones whose greedy_key is the greatest: from the
@@ -522,9 +533,21 @@ def greedy(variants: tuple[envelope.Variant, ...], side: str = LEFT, cuts: froze
     lengths from other items, discs or variants); the state of the wheel breaks it, not this rule. The same as
     filtering compositions() of every variant by greedy_key, walked longest piece first and cut where a branch can no
     longer reach the best key found.
+
+    ties (zadani_sloupec_zobacek, addendum 9 Nov 18:24): LAZY keeps every tie for the state of the wheel to break
+    ("hold where you stand"); ROW_SINGLES keeps of the ties only those whose one-letter pieces are signs of the row
+    (singles_from_row), after the greedy key: the lengths stay the greedy ones, and a word none of whose ties takes
+    its single letters from the row has no composition under the rule (a crack).
     """
     if side not in GREEDY_SIDES:
         raise ValueError(f"side {side!r} is neither {LEFT!r} nor {RIGHT!r}")
+    if ties not in TIE_RULES:
+        raise ValueError(f"ties {ties!r} is none of {TIE_RULES}")
+    found = greedy_lazy(variants, side, cuts, mode, rings, grouping)
+    return found if ties == LAZY else [c for c in found if singles_from_row(c)]
+
+
+def greedy_lazy(variants: tuple[envelope.Variant, ...], side: str, cuts: frozenset[str], mode: str, rings: tuple[int, ...], grouping: str) -> list[Composition]:
     best: tuple[int, ...] | None = None
     out: list[Composition] = []
     for variant in variants:
