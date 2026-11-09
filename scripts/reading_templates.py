@@ -6,8 +6,8 @@ correcting the whole ZL transcription. One file per page, remotefox/cteni/<page>
 
 Question: none; this writes a starting point for a human reading, not a measure. No null, no check.
 
-The reading of every word goes through canon_alphabet.unit_readings (ch and sh signs of the wheel, the canon of
-today), the alternatives kept per unit and written compactly; page_readings turns the notation back into EVA:
+The reading of every word goes through canon_alphabet.unit_readings (ch, sh and the bench gallows signs as
+written, the canon of today), the alternatives kept per unit and written compactly; page_readings turns the notation back into EVA:
 
     ch, sh as written (one unit each; a bare ee is two e); bench gallows ckh, cth, cph, cfh and a bare c before a
     gallows (ck, ct, cp, cf, the begun bench) as written; the a family (aiin, ain, air, ar, al, am) as written, one
@@ -36,9 +36,6 @@ from pathlib import Path
 from q_marker import LOCUS
 from q_marker import tokenize
 from q_marker import PAGE_HEADER
-from canon_alphabet import ORDERS
-from canon_alphabet import GALLOWS
-from canon_alphabet import bench_with
 from canon_alphabet import PRIVATE_USE
 from canon_alphabet import unit_readings
 
@@ -201,11 +198,6 @@ def join_variants(variants: list[list[str]]) -> str:
 
 
 def render_unit(readings: tuple[tuple[str, ...], ...]) -> str:
-    for g in GALLOWS:
-        if readings == bench_with(g, ORDERS):
-            return f"c{g}h"
-        if readings == (("e", g), *bench_with(g, ORDERS)):
-            return f"c{g}"
     shown = ["".join(render_glyph(g) for g in reading) for reading in readings]
     return shown[0] if len(shown) == 1 else "{" + "|".join(shown) + "}"
 

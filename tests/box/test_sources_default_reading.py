@@ -65,8 +65,8 @@ def test_sh_and_ch_are_signs_of_the_wheel_by_default_and_their_benches_only_by_n
     assert "sh a sign of the wheel, ch a sign of the wheel" in sources.CANON.describe()
     assert sources.alphabet.units("sh")[0] == (("sh",),) and sources.alphabet.units("ch")[0] == (("ch",),)
     assert sources.BENCH_BEFORE_7NOV.sh_letters == ("s", "r", "d", "y") and sources.BENCH_BEFORE_7NOV.most_readings == 144
-    before = sources.Alphabet(sh_bench=True, ch_bench=True, sh_letters=sources.alphabet.SH_BEFORE_26OCT)
-    assert before.most_readings == 81 and before.describe() == "units, bench orders tee/ete/eet, sh bench s|r|d, ch e e"
+    before = sources.Alphabet(sh_bench=True, ch_bench=True, sh_letters=sources.alphabet.SH_BEFORE_26OCT, bench="split")
+    assert before.most_readings == 81 and before.describe() == "units, bench gallows split tee/ete/eet, sh bench s|r|d, ch e e"
     assert len(sources.BENCH_BEFORE_7NOV.units("sh")[0]) == 12 and len(before.units("sh")[0]) == 9
 
 

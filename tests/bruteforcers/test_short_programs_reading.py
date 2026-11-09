@@ -39,10 +39,11 @@ def page(universe, sections):
 
 
 def test_the_words_are_in_the_wheels_units_never_eva(sections):
-    """cth is no unit of the wheel: a bench reads as its canon, opener or ligature, or as the unit [t]."""
+    """A bench gallows is one unit as written (cth, a sign no piece of the wheel holds) or the bench view's [t]; the a family is spelled."""
     units = {letter for section in sections for word in section for chain in word for unit in chain for letters, _ in unit for letter in letters}
-    assert "[t]" in units or "[k]" in units
-    assert not {"cth", "ckh", "cph", "cfh", "aiin", "ain"} & units
+    assert {"cth", "[t]", "ckh", "[k]"} <= units
+    assert not {"aiin", "ain"} & units
+    assert not any(len(letters) == 3 and letters.count("e") == 2 and set(letters) - {"e"} <= set("ktpf") for section in sections for word in section for chain in word for unit in chain for letters, _ in unit)
 
 
 def test_there_is_no_alphabet_inside_the_search(universe, composer, page):

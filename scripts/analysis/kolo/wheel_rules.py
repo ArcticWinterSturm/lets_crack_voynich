@@ -54,7 +54,8 @@ Control   in the shape of the manuscript (its words, lines, pages, lengths), ~SL
           4 "spread": every p/f (beyond the first words) dealt to a random unit place of its page; "first lines":
             the spread text with p/f pulled into the first lines to a ratio PLANT_RATIO.
           Checks: the planted mechanism seen in >= 90 % of its texts, the others not seen in >= 90 %.
-Merged    the wheel alphabet (envelope.unit_options, wheel mode): sh and ch one letter each, a bench gallows a unit of
+Merged    the wheel alphabet (envelope.unit_options in wheel_before_9nov, the wheel mode of its runs, the decompositions
+          too): sh and ch one letter each, a bench gallows a unit of
           its own (^k ^t ^p ^f), the a family spelled into its glyphs (aiin = a i i n), k t p f apart, r s apart; the
           first reading of every unit (his {a|b} and the ZL alternatives not taken).
 Text      the text of paragraphs as box.sources reads it (his reading where he read the page: f49v, f58r, f66r,
@@ -210,7 +211,7 @@ def load(text: sources.manuscript.Text) -> list[Page]:
 def word_letters(written: str) -> tuple[str, ...]:
     """A word in the wheel alphabet: a bench gallows one unit ^X, every other unit its first reading spelled (sh, ch one letter)."""
     out: list[str] = []
-    for options in envelope.unit_options(written, "wheel"):
+    for options in envelope.unit_options(written, envelope.SPLIT_MODE):
         if any(option.reading == envelope.LIGATURE_FIRST for option in options):
             out.append(BENCH + options[-1].signs[1])
             continue
@@ -1364,7 +1365,7 @@ def cheapest_pieces(written: str) -> dict[tuple[int, int], float]:
     optimal variant counts the same, a piece's weight split over the places it stands at (rings 1, 3, 4).
     """
     best, paths_of = None, []
-    for variant in envelope.decompose_spellings((written,), "wheel", OUTPUT_RINGS):
+    for variant in envelope.decompose_spellings((written,), envelope.SPLIT_MODE, OUTPUT_RINGS):
         found = optimal_edges(variant)
         if found is None:
             continue
