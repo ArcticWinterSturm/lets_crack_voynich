@@ -162,6 +162,11 @@ no turn are as many as when the words of a line are shuffled. Two anomalies poin
    and on the manuscript alpha is above the shuffled words only weakly (f58r p 0.07 to 0.11, f66r p 0.25). Where the babbling
    is, the state may be read; elsewhere the text breaks it word by word.
 
+Review by Opus and Fable (9 Nov 2026): on the manuscript neither repetition (p 0.07 to 0.54) nor shared pieces (p 0.48 to
+0.88) are above the words shuffled in the line, and that null does not test babbling at all, since it keeps the vocabulary
+of the line; the home setting with an excursion is one example from line 5, where the single copy of `eeody` on r4 forces
+the return, and is not carried on as a task.
+
 ## Files (round 2)
 
 - `plant_column_12_3_4_run.txt`, `plant_column_1_23_4_run.txt`, `plant_column_1_2_34_run.txt`: plants and gates (19, 24, 21 min).
