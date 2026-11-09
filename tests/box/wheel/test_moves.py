@@ -255,3 +255,37 @@ def test_bind_is_the_first_word_that_takes_a_bound_disc(paper) -> None:
     held = moves.hold(words, moves.POINTERS[5], thread.arc(0.0, 359.0))
 
     assert held.bind == 0
+
+
+def test_the_thread_moving_holds_at_least_as_long_as_the_pair_standing(paper) -> None:
+    words = greedy_line(paper[4])
+    for place in range(0, 51, 5):
+        target = moves.cell(1, place)
+
+        assert moves.hold_moving(words, moves.POINTERS[5], target).words >= moves.hold(words, moves.POINTERS[5], target).words
+
+
+def test_the_thread_moving_has_nothing_to_hold_on_one_disc() -> None:
+    with pytest.raises(ValueError):
+        moves.hold_moving([], moves.POINTERS[3], thread.arc(0.0, 5.0))
+
+
+def test_a_moving_plant_keeps_the_beak_and_moves_the_pair() -> None:
+    rng = np.random.default_rng(13)
+    pointer = moves.POINTERS[5]
+    target = moves.cell(1, 47)
+    start = moves.pinned_start(rng, pointer, target)
+
+    words, at = moves.plant_line(rng, [6, 7, 5, 8], BASIC, moves.moving_step(pointer, rng), start)
+
+    b, e = pointer.discs
+    assert all(holds_angle(pointer.allowed(target), (p[e] - p[b]) % 360) for p in at)
+    assert len({round(p[b], 6) for p in at}) == 4
+
+
+def test_widest_keeps_the_first_of_states_inside_each_other() -> None:
+    a, b = ((10.0, 20.0),), ((10.0, 20.0 + 1e-10),)
+
+    assert moves.widest([a, b]) == [a]
+    assert moves.widest([b, a, ((12.0, 15.0),)]) == [b]
+    assert moves.widest([((0.0, 5.0),), ((1.0, 2.0),), ((30.0, 40.0),)]) == [((0.0, 5.0),), ((30.0, 40.0),)]
