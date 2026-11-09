@@ -52,19 +52,24 @@ def test_his_places_with_a_comma(f66r_lines):
     assert line_of(f66r_lines, "f66r.62") == (["ol", "cheeky", "daiir", "chky", "axor", "akar", "sh", "y", "daiin"], "|" + " " * 5 + ",, ")
 
 
-def test_dolarshydor_is_one_word_in_his_reading(f66r_lines):
+def test_dolarshydor_is_three_words_in_his_reading(f66r_lines):
     words, separators = line_of(f66r_lines, "f66r.68")
-    assert words[-1] == "dolarshydor"
-    assert separators[-1] == " "
-    assert "," not in separators[2:]
+    assert words[-3:] == ["dolar", "shy", "dor"]
+    assert separators[-3:] == " ,,"
 
 
 def test_the_paper_has_the_commas_of_his_reading_and_no_drawing():
+    """
+    His reading splits dolarshydor of f66r.68 into dolar,shy,dor (9 Nov 2026); the paper keeps one word there.
+    """
     paper = sources.f66r.lines("paper")
     his = sources.f66r.lines()
-    assert [[w.before for w in line] for line in paper] == [[w.before for w in line] for line in his]
+    assert len(paper) == len(his)
+    differ = [i for i, (a, b) in enumerate(zip(paper, his)) if [w.before for w in a] != [w.before for w in b]]
+    assert [his[i][0].locus for i in differ] == ["f66r.68"]
     befores = Counter(word.before for line in paper for word in line)
     assert befores[","] == 10
+    assert Counter(word.before for line in his for word in line)[","] == 12
     assert "/" not in befores
 
 
