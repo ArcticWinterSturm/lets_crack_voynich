@@ -217,8 +217,8 @@ def manuscript_texts(setting: sources.Sources) -> dict[str, Text]:
 
 
 def word_key(glyphs: tuple[str, ...], rs_hook: bool) -> Key:
-    """The key of a word as the loader before box.sources read it (ch e e, sh the bench with s, r or d)."""
-    return tuple(canon.unit_readings("".join(glyphs), rs_hook=rs_hook, sh_bench=True, ch_bench=True))
+    """The key of a word as the loader before box.sources read it (ch e e, sh the bench with s, r or d, a bench gallows e X e)."""
+    return tuple(canon.unit_readings("".join(glyphs), rs_hook=rs_hook, sh_bench=True, ch_bench=True, bench_split=True))
 
 
 def readings_of(key: Key) -> list[Units]:

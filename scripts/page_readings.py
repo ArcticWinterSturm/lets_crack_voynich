@@ -12,8 +12,9 @@ The notation (header of every file, docstring of reading_templates.py), and what
     ch sh                the signs ch and sh, one unit each, read through the canon as EVA ch and sh are (signs of
                          the wheel by default, e e and the bench with s, r or d under BENCH_BEFORE_7NOV)
     ee                   two e (two units)
-    ckh cth cph cfh      a bench with a gallows, read by the canon as the gallows in the bench in its three orders
-    ck ct cp cf          a bare c before a gallows, the canon's begun bench
+    ckh cth cph cfh      a bench with a gallows, one unit as written (a sign the wheel has no item for; the bench
+                         in its three orders under BENCH_BEFORE_9NOV)
+    ck ct cp cf          a bare c before a gallows, one unit as written (the begun bench under BENCH_BEFORE_9NOV)
                          A bare c or h is no letter of the notation. The benches were written as their readings in
                          braces until 8 Nov 2026 ({ee}, {e[s|r|d]e}, {kee|eke|eek}, {et|tee|ete|eet}), the hypothesis
                          of October; those forms are refused (RemoteFox 8 Nov 2026: "hele ten stary prepis {e[s|r|d]e}
@@ -39,8 +40,8 @@ paragraphs, a label for the code that reads labels). Every ZL locus of the page 
 
 Every word is translated back to the EVA it stands for (the inverse of reading_templates, exact on the templates:
 tests/test_page_readings.py), and its units are canon_alphabet.unit_readings of that EVA, so a word of his
-reading goes through the canon exactly as a ZL word does (orders, sh_bench, merge_pf, rs_hook and any later
-switch pass through). corpus.py puts the read pages into its table this way (corpus.use_reading).
+reading goes through the canon exactly as a ZL word does (orders, sh_bench, merge_pf, rs_hook, bench_split and any
+later switch pass through). corpus.py puts the read pages into its table this way (corpus.use_reading).
 
 The pool gets only scripts/*.py and scripts/*.json, not remotefox/: the read pages travel as
 scripts/page_readings.json (the text of every read file and its sha256), read through lamac.bundle_file where

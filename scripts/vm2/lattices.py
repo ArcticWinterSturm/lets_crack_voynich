@@ -13,11 +13,14 @@ Envelope  RemoteFox 1 Nov 2026: "tohle by měl být další mód vstupu" (the en
           on the program's output rings and the runs of neighbouring marks of layer 1 (`r{k}.*.joined`; the
           envelope keeps pieces inside one item, RemoteFox 1 Nov: "chce to umět obě možnosti 'dol' i tři
           samostatné znaky"); no boundary falls inside a ligature (an option of the envelope that is joined).
-Profile   `wheel` (T139, RemoteFox 1 Nov 2026: "na kole jsou tak je řešit nebudeme a nebudou to ee a tak"): sh and ch
-          are signs of the wheel, one letter each, as layer 1 cuts the wheel; a bench gallows reads as the canon, the
-          opener or a ligature (the envelope's wheel mode); the a family is spelled by its glyphs (a piece may end
-          inside it); r / s, k / t, p / f apart. `bench` (the canon before 1 Nov: ch = e e, sh the bench with s r d
-          y) is the envelope's other mode, kept as the negative control; the legacy profile stays legacy.py's.
+Profile   `wheel` (T139, RemoteFox 1 Nov 2026: "na kole jsou tak je řešit nebudeme a nebudou to ee a tak"; 9 Nov:
+          "nechci cth nadále rozkládat na ete a tak podobně"): sh and ch are signs of the wheel, one letter each, as
+          layer 1 cuts the wheel; a bench gallows (cth ...) is one letter as written, which no piece of the wheel
+          holds, so its word is read only by a slip (bench_units adds what a bench view writes, see
+          chains_of_spellings); the a family is spelled by its glyphs (a piece may end inside it); r / s, k / t, p / f
+          apart. `wheel_before_9nov` (a bench gallows the canon e X e, the opener or a ligature) and `bench` (the
+          canon before 1 Nov: ch = e e, sh the bench with s r d y) are the envelope's other modes, kept to reproduce
+          their runs and `bench` as the negative control; the legacy profile stays legacy.py's.
 Weights   W is log2: 0 for an exact piece, minus the human cost of the view (HumanCost, layer 4, off by default),
           minus the error's cost for a piece one letter off or read in an error twin view (Errors, layer 4); the
           letters' start and bigram from box.plaintext.latin17 (Latin, the plant text held out); a slip (the word
@@ -45,10 +48,10 @@ Unit = tuple[Option, ...]
 Chain = tuple[Unit, ...]
 Form = tuple[Letters, frozenset]
 RINGS = (1, 3, 4)
-PROFILES = ("wheel", "bench")
+PROFILES = envelope.MODES
 PROFILE_SWITCHES = {
     "sh ch": "signs of the wheel, one letter each (T139)",
-    "bench gallows": "canon (tee ete eet), opener, ligature (box.wheel.envelope wheel mode)",
+    "bench gallows": "one letter as written, off the wheel (box.wheel.envelope wheel mode, 9 Nov)",
     "a family": "spelled by its glyphs, a cut inside it allowed",
     "apart": "r s, k t, p f",
     "runs": "layer 1's runs of neighbouring marks read joined and separate",
@@ -142,7 +145,8 @@ def chains_of(word: Word, profile: str = "wheel", bench_units: bool = False) -> 
 def chains_of_spellings(spellings: tuple[str, ...], profile: str = "wheel", bench_units: bool = False) -> list[Chain]:
     """
     Every spelling (EVA) as a chain of its units, every unit with its readings in the profile (the envelope's
-    unit_options); bench_units adds to a bench gallows its reading as one unit `[X]` (what the bench views write).
+    unit_options); bench_units adds to a bench gallows (cth, or ct) its reading `[X]` (what the bench views of
+    vm2.views write: the hypothesis that a bench is written by a view of its own, off by default).
 
     Raises:
         ValueError: An unknown profile.
@@ -162,6 +166,8 @@ def chains_of_spellings(spellings: tuple[str, ...], profile: str = "wheel", benc
                     if o.reading.startswith(envelope.CANON_READING):
                         gallows = next(x for x in o.signs if x != "e")
                         unit[((f"[{gallows}]",), False)] = None
+                    elif len(o.signs) == 1 and envelope.BENCH_UNIT.fullmatch(o.signs[0]):
+                        unit[((f"[{o.signs[0][1]}]",), False)] = None
             chain.append(tuple(unit))
         out.append(tuple(chain))
     return list(dict.fromkeys(out))

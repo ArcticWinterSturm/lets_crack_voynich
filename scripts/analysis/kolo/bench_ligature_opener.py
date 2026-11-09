@@ -9,7 +9,8 @@ Question  RemoteFox (1 Nov 2026): "musíme nějak vysvětlit že na kole nejsou 
           right next to ch or e e inside one item (okees okeey okeeod lkeeol: k e e; oteeody: t e e; tchor: t ch;
           pchchy: p ch; soefchees ofchey: f ch; X always first) and the bench is that run written over each other,
           taken as a piece that may run on into the word. (0) canon: e + X + e from wherever.
-Measure   per bench token of the text, in the wheel alphabet of box.wheel.envelope (sh, ch one letter each; the
+Measure   per bench token of the text, in the wheel alphabet of box.wheel.envelope in wheel_before_9nov (the mode
+          that holds the opener and the ligature; sh, ch one letter each; the
           context is the unit before and after the bench in the word, its letter next to the bench):
           J2  (ligature) the bench read X e e or X ch (or e e X, ch X) together with the letter before it or the
               letter after it is one run of an item of the wheel (the ligature runs on into the word);
@@ -425,7 +426,7 @@ def manuscript_word(written: str) -> Word:
     unit (BENCH, X); any other unit its first reading spelled into letters (sh, ch one letter each).
     """
     out = []
-    for options in envelope.unit_options(written, "wheel"):
+    for options in envelope.unit_options(written, envelope.SPLIT_MODE):
         if any(option.reading == envelope.LIGATURE_FIRST for option in options):
             out.append((BENCH, options[-1].signs[1]))
             continue
@@ -467,7 +468,7 @@ def wheel_items(rings: tuple[int, ...]) -> dict[int, list[Word]]:
         for item in wheel.glyphs(ring):
             units = []
             for unit in item.units:
-                readings = envelope.unit_readings(unit, "wheel")
+                readings = envelope.unit_readings(unit, envelope.SPLIT_MODE)
                 if len(readings) != 1:
                     raise ValueError(
                         f"ring {ring} place {item.place}: the unit {unit.eva!r} has {len(readings)} readings"
@@ -646,7 +647,7 @@ def print_examples() -> None:
     """Every bench word of the four pages: its cheapest decomposition read as the opener and as the ligature."""
     print("\nBENCH WORDS OF THE FOUR PAGES, CHEAPEST AS THE OPENER AND AS THE LIGATURE (wheel mode, rings 1-4)")
     for page in envelope.PAGES:
-        for word in envelope.catalog(page).words():
+        for word in envelope.catalog(page, envelope.SPLIT_MODE).words():
             if not any(variant.readings for variant in word.variants):
                 continue
             print(f"  {word.locus} {word.written}")

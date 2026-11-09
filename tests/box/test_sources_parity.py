@@ -3,6 +3,8 @@ box.sources is a facade over the old loaders (step 3 of the design): with readin
 row for row. These hold as long as the old modules are the implementation.
 """
 
+import re
+
 import pytest
 
 import corpus
@@ -53,7 +55,7 @@ def test_the_canon_units_are_canon_alphabet_with_sh_canon():
 
 def test_the_canon_of_7nov_reads_ch_and_sh_as_signs_and_changes_nothing_else():
     """T139 on the whole book: ch and sh one unit each as written where the reading before read e e and a bench; every other unit the same."""
-    old, new = sources.pages("zl", alphabet=sources.BENCH_BEFORE_7NOV).words(), sources.pages("zl").words()
+    old, new = sources.pages("zl", alphabet=sources.BENCH_BEFORE_7NOV).words(), sources.pages("zl", alphabet=sources.BENCH_BEFORE_9NOV).words()
     assert [w.written for w in old] == [w.written for w in new]
     for o, n in zip(old, new):
         for spelling, old_units, new_units in zip(n.variants, o.alternatives, n.alternatives, strict=True):
@@ -68,9 +70,30 @@ def test_the_canon_of_7nov_reads_ch_and_sh_as_signs_and_changes_nothing_else():
             assert n.readings() == o.readings()
 
 
+@pytest.mark.parametrize("reading", ["zl", "remotefox"])
+def test_the_canon_of_9nov_reads_a_bench_gallows_as_one_unit_and_changes_nothing_else(reading):
+    """On the whole book: a bench gallows (ckh ...) and a bare c before a gallows (ct ...) one unit as written where BENCH_BEFORE_9NOV reads the bench in its orders; every other unit the same."""
+    old, new = sources.pages(reading, alphabet=sources.BENCH_BEFORE_9NOV).words(), sources.pages(reading).words()
+    assert [w.written for w in old] == [w.written for w in new]
+    benches = 0
+    for o, n in zip(old, new):
+        for spelling, old_units, new_units in zip(n.variants, o.alternatives, n.alternatives, strict=True):
+            assert len(old_units) == len(new_units)
+            for old_unit, new_unit in zip(old_units, new_units, strict=True):
+                if len(new_unit) == 1 and re.fullmatch(r"c[ktpf]h?", new_unit[0][0]):
+                    sign = new_unit[0][0][1]
+                    assert old_unit == (bench_with(sign) if new_unit[0][0].endswith("h") else (("e", sign), *bench_with(sign)))
+                    benches += 1
+                else:
+                    assert new_unit == old_unit
+        if not re.search(r"c[ktpf]", n.written):
+            assert n.readings() == o.readings()
+    assert benches > 1000
+
+
 def test_the_canon_adds_the_bench_with_y_to_sh_and_changes_nothing_else():
     """The canon of 26 Oct against the reading before it, on the whole book: a word without sh reads the same, sh gains the three benches with y after its nine."""
-    before = sources.Alphabet(sh_bench=True, ch_bench=True, sh_letters=sources.alphabet.SH_BEFORE_26OCT)
+    before = sources.Alphabet(sh_bench=True, ch_bench=True, sh_letters=sources.alphabet.SH_BEFORE_26OCT, bench="split")
     old, new = sources.pages("zl", alphabet=before).words(), sources.pages("zl", alphabet=sources.BENCH_BEFORE_7NOV).words()
     assert [w.written for w in old] == [w.written for w in new]
     for o, n in zip(old, new):

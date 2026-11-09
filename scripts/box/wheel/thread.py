@@ -15,7 +15,7 @@ Pieces    box.wheel.envelope (index over ALL_RINGS: rings 1, 2 = the row, 3, 4, 
             right   from the thread to the end of the item;
             sign    one letter strictly inside the item (an axis, counted);
             inner   more letters strictly inside the item (two cuts; an axis, and the second main variant).
-          A cut that falls inside a unit whose letters are not its glyphs one to one (a bench gallows read e t e,
+          A cut that falls inside a unit whose letters are not its glyphs one to one (a bench gallows,
           a numbered sign) has no spot: the thread cuts glyphs, not readings.
 Interval  (Fable's convention, 8 Nov 2026, so that the numbers agree with ~/.cache/fable_kola/page_walk.py) along a
           ring or an arc: left [0:b] from the start of glyph b-1 (the last copied) to the end of glyph b (the first
@@ -803,11 +803,15 @@ def fewest_positions(variants: tuple[envelope.Variant, ...], grouping: str = "12
 
 @dataclass(frozen=True, slots=True)
 class LineWalk:
-    """The fewest positions over a line at fixed turns: positions, the words skipped (no decomposition), one path."""
+    """
+    The fewest positions over a line at fixed turns: positions, the words skipped (no decomposition), one path, and of
+    the skipped those that hold a sign off the wheel (a bench gallows ...; envelope.off_wheel) with its signs.
+    """
 
     positions: int
     skipped: tuple[int, ...]
     path: tuple
+    off_wheel: tuple[tuple[int, tuple[str, ...]], ...] = ()
 
 
 def line_walk(line: list[tuple[envelope.Variant, ...]], grouping: str = "12|34", turns: tuple[float, ...] = (0.0,), cuts: frozenset[str] = PROTOTYPE_CUTS, keep_path: bool = False, rings: tuple[int, ...] = RINGS, same: frozenset[str] = CLEAN) -> LineWalk:
@@ -824,7 +828,8 @@ def line_walk(line: list[tuple[envelope.Variant, ...]], grouping: str = "12|34",
             continue
         states = after
     best = states.states[0]
-    return LineWalk(states.count, tuple(skipped), best.path)
+    off = tuple((k, signs) for k in skipped if (signs := envelope.off_wheel(line[k])))
+    return LineWalk(states.count, tuple(skipped), best.path, off)
 
 
 def movement_walk(line: list[tuple[envelope.Variant, ...]], delta: float, cuts: frozenset[str] = PROTOTYPE_CUTS, least: int = 2, most: int = 4, grouping: str = "12|34", rings: tuple[int, ...] = RINGS) -> tuple[float, tuple[int, ...], list]:

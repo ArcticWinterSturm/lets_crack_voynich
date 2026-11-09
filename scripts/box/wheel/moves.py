@@ -308,13 +308,15 @@ class Slot:
     """
     One word of a line for the solvers: its text, the line it stands on (from 1), the division it is spelled in
     ("as written", "split a|b", "joined a,b") and its shapes ([] = the word is not spelled; inner shapes when no
-    division spells it from one position).
+    division spells it from one position); off_wheel: the signs no output ring holds that keep it from being spelled
+    (envelope.off_wheel, a bench gallows ...), () otherwise.
     """
 
     written: str
     shapes: list[Shape]
     line: int = 0
     division: str = "as written"
+    off_wheel: tuple[str, ...] = ()
 
 
 class DiscArcs:

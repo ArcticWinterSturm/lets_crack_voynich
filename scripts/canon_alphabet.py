@@ -1,9 +1,9 @@
 """
-The alphabet of the wheel of f57v (canon: remotefox/remotefox_abeceda.md), one conversion for every text that is
-held against another one: the manuscript, the cipher a wheel program writes and its null all go through
-to_wheel before any measure, so that no measure compares two alphabets.
+The alphabet of the wheel of f57v (canon: remotefox/remotefox_abeceda.md). The canon of today is the units
+alphabet (unit_readings, below); to_wheel is the fixed conversion of the archived runs before 19 Oct 2026, kept to
+reproduce them.
 
-What changes, glyph by glyph (a word is a tuple of glyphs as lines.GLYPHS cuts it):
+What to_wheel changes, glyph by glyph (a word is a tuple of glyphs as lines.GLYPHS cuts it):
 
     ch                 -> e e         a bench is two e joined by a stroke
     ckh cth cph cfh    -> k e e, p e e by default (order "tee"; "ete" and "eet" on request): a bench gallows is
@@ -35,9 +35,11 @@ reading an alternative per word, as fingerprints.readings(alphabet="units") hand
                        e e (with bench_e also e: the two readings of the bare bench, 23 Oct 2026); sh_bench reads sh
                        as the bench with one of `sh_letters`: SH_CANON s, r, d, y (RemoteFox 26 Oct 2026) or
                        SH_LETTERS s, r, d (the reading before 26 Oct, this module's default for sh_letters)
-    ckh cth cph cfh    the bench with k, t, p, f in every order of `orders` (a bench gallows is not on the wheel)
-    bare c             e, and before a bare gallows also the begun bench with it: c t -> e t | t e e | e t e | e e t
-                       (I111: a bare c is a bench begun, its profile nearest cth)
+    ckh cth cph cfh    one unit each as written (RemoteFox 9 Nov 2026: "nechci cth nadále rozkládat na ete a tak
+                       podobně"): a sign of its own, which the wheel has no item for. bench_split reads it as the
+                       bench with k, t, p, f in every order of `orders`, the reading before 9 Nov
+    bare c             e; before a bare gallows c and the gallows are one unit as written (ct), under bench_split
+                       e t | t e e | e t e | e e t (I111: a bare c is a bench begun, its profile nearest cth)
     t k p f            apart, k and t always; f -> p only with merge_pf (RemoteFox: disputable, ring 2 alternates them)
     g -> m, bare h, I -> e, j -> d, b -> i n, u -> an, a numbered sign one character as in to_wheel
 
@@ -107,10 +109,14 @@ def text_to_wheel(text: Text, order: str = DEFAULT_ORDER, sh: str | None = None)
     return [[[to_wheel(w, order, sh) for w in line] for line in paragraph] for paragraph in text]
 
 
-def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool = False, merge_pf: bool = False, rs_hook: bool = False, bench_e: bool = False, sh_letters: tuple[str, ...] = SH_LETTERS, ch_bench: bool = False) -> list[tuple[Word, ...]]:
+def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool = False, merge_pf: bool = False, rs_hook: bool = False, bench_e: bool = False, sh_letters: tuple[str, ...] = SH_LETTERS, ch_bench: bool = False, bench_split: bool = False) -> list[tuple[Word, ...]]:
     """
     A word as written (EVA) in the units alphabet (see the module): for every unit in order, or a bare c with the
-    gallows after it, its readings, the canonical first (the bench with the letter in front).
+    gallows after it, its readings, the canonical first.
+
+    bench_split: a bench gallows (ckh ...) and a bare c before a gallows (ct ...) read as e + the gallows + e in
+    `orders` (the bench with the letter in front first; ct also e t), the reading before 9 Nov 2026; off, each is one
+    unit as written (merge_pf does not touch it).
 
     sh_bench, ch_bench: sh as a bench with a sign of sh_letters, ch as e e (the reading before 7 Nov 2026); off, each
     is one sign of the wheel.
@@ -142,13 +148,13 @@ def unit_readings(written: str, orders: Iterable[str] = ORDERS, sh_bench: bool =
         unit = units[i]
         if unit == "c" and i + 1 < len(units) and units[i + 1] in GALLOWS:
             x = letter(units[i + 1])
-            out.append((("e", x), *bench_with(x, orders)))
+            out.append((("e", x), *bench_with(x, orders)) if bench_split else ((unit + units[i + 1],),))
             i += 2
             continue
         if numbered := NUMBERED.fullmatch(unit):
             out.append(((chr(PRIVATE_USE + int(numbered.group(1))),),))
         elif unit in BENCH_GALLOWS:
-            out.append(bench_with(letter(unit[1]), orders))
+            out.append(bench_with(letter(unit[1]), orders) if bench_split else ((unit,),))
         elif unit == "sh":
             out.append(tuple(r for x in sh_letters for r in bench_with(x, orders)) if sh_bench else (("sh",),))
         elif A_FAMILY.fullmatch(unit):

@@ -124,9 +124,10 @@ def test_all_is_the_book_weighted_mean_of_the_readings_and_moves_per_end_class(w
         assert np.allclose(2.0**every, each, rtol=1e-4), (name, step)
 
 
-def test_a_drawn_word_holds_what_was_written_and_the_canons_readings_of_its_bench():
+def test_a_drawn_word_is_what_was_written_since_a_bench_gallows_is_a_sign_of_its_own():
     rng = random.Random(3)
-    assert readback.drawn(("o", "e", "t", "e", "y"), rng, share=1.0) == frozenset({("o", "t", "e", "e", "y"), ("o", "e", "t", "e", "y"), ("o", "e", "e", "t", "y")})
+    assert readback.BENCH_SIGNS == frozenset()
+    assert readback.drawn(("o", "e", "t", "e", "y"), rng, share=1.0) == frozenset({("o", "e", "t", "e", "y")})
     assert readback.drawn(("y", "e", "e", "d"), rng, share=1.0) == frozenset({("y", "e", "e", "d")})
     assert readback.drawn(("y", "e", "e", "d"), rng, share=0.0) == frozenset({("y", "e", "e", "d")})
     for _ in range(200):
@@ -139,10 +140,10 @@ def test_a_plant_under_all_carries_words_with_readings_and_its_written_text_is_l
     every, truth_all = g2.make_text("plantA1", "2aq", page, world, "all")
     assert truth.plain == truth_all.plain
     assert all(next(iter(a)) in b for a, b in zip(legacy.words, every.words))
-    # 13 and 8 (over 20 and 50 before) since sh is a sign of the wheel and only a bench gallows is drawn (T139, 7 Nov 2026)
-    assert sum(len(w) > 1 for w in every.words) > 5
+    # none since 9 Nov 2026: sh (T139) and a bench gallows are signs of the wheel, nothing is drawn as a bench
+    assert all(len(w) == 1 for w in every.words)
     timm, _ = g2.make_text("timm", "2aq", page, world, "all")
-    assert sum(len(w) > 1 for w in timm.words) > 5
+    assert all(len(w) == 1 for w in timm.words)
 
 
 def test_new_runs_read_every_reading_under_a_registration_of_their_own(monkeypatch):

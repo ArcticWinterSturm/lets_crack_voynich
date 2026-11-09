@@ -1,5 +1,22 @@
 # Fewer turning discs: can the state of the wheel be read from the text? (9 Nov 2026)
 
+```toml
+jmeno = "fewer_discs"
+datum = 2026-11-09
+co = "Méně otočných disků (`12|3|4`, `1|23|4`, `1|2|34`, srovnání `1|2|3|4` a `12|34`): líný čtenář nad chamtivým rozkladem (drž, toč nejméně disků nejmenším tahem), `box.wheel.moves.lazy_read`; plant P-krok (mezi slovy jeden disk o čtvrtku) a P-volný"
+otazka = "Jde stav kola (který disk se mezi slovy otočil a o kolik) číst ze samotného textu, když se točí méně disků?"
+mira = "Obnova zasazeného tahu po použitích disku (brána ≥ 0,8), čitelnost řádku, tahy na mezerách proti zlomům, velikosti tahů"
+nula = "Slova zamíchaná v řádku, řádky zamíchané po stránce, slova rozdaná po stránce, oblouky pootočené po typech slov (200 losů)"
+kontrola = "Plant P-krok pod 12|3|4 neprošel: obnova po zasazeném tahu 29/178 (lazy) a 64/157 (row, A3); P-volný prošel (čitelnost 0,048 / 0,024)"
+skript = "scripts/analysis/kolo/four_discs.py lazy, modul scripts/box/wheel/moves.py"
+commit = "b2bf1044"
+verdikt = "kontrola neprošla"
+vysledek = "Líný čtenář tahy nevrátí ani na zasazeném textu: jiná kopie téhož kusu na tomtéž disku je skoro vždy blíž než zasazená (ztráta ve velikosti tahu, ne v nehnutém disku). Rukopis neměřen. Bod 5 (sloupec pod třemi díly) běží dál"
+fakta = []
+data_v_gitu = true
+vyplneno = "ručně (controller, 9. 11. 2026, z hlášení subagentky (b); zápis do FAKTA až po smyčce)"
+```
+
 Task: `zadani_mene_disku_2026-11-09`, path (b) of his answer "nevím. asi oboje?" (9 Nov ~18:05, controller's chat), with the
 addendum after Fable's review (18:24) and its refinement (the gate counted by uses of a disc). Script:
 `scripts/analysis/kolo/four_discs.py lazy`; reader: `box.wheel.moves.lazy_read`; ties: `box.wheel.thread.greedy`

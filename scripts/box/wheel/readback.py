@@ -52,7 +52,7 @@ READ_TOP = 20
 UNITS_IN = ("letter", "verbose")
 READINGS = ("legacy", "all")
 BENCH_SHARE = 0.5
-BENCH_SIGNS = frozenset("ktpf") | (frozenset(sources.CANON.sh_letters) if sources.CANON.sh_bench else frozenset())
+BENCH_SIGNS = (frozenset("ktpf") if sources.CANON.bench == "split" else frozenset()) | (frozenset(sources.CANON.sh_letters) if sources.CANON.sh_bench else frozenset())
 SHAPES = ("thread", "ruler", "beak")
 PIECES = ("whole", "before", "after", "glyph")
 STEPS = (
@@ -1541,10 +1541,11 @@ def drawn(
 ) -> frozenset:
     """
     The readings of a word written as `units` as the manuscript shows it (T135, the agent's model of the scribe,
-    the canon read backwards): wherever e + X + e stand together in some order, X a bench gallows (k t p f), or a
-    sign of sh (s r d y) when the canon reads sh as a bench (sh_bench; since 7 Nov 2026, T139, sh is a sign of the
-    wheel and no bench), the scribe draws them as one bench (cXh, sh) with probability `share`, and a bench reads
-    as the canon reads it, every order (sh: every one of its signs in every order); elsewhere a unit is itself. On
+    the canon read backwards): wherever e + X + e stand together in some order, X a bench gallows (k t p f) when the
+    canon reads a bench gallows as e X e (bench split), or a sign of sh (s r d y) when the canon reads sh as a bench
+    (sh_bench), the scribe draws them as one bench (cXh, sh) with probability `share`, and a bench reads as the
+    canon reads it, every order (sh: every one of its signs in every order); elsewhere a unit is itself. Since 7 Nov
+    2026 (T139) sh and since 9 Nov a bench gallows is a sign of its own, so under the canon every unit is itself. On
     f66r about half of such runs are benches (his reading: 134 inside words with readings, 106 written out).
     """
     pieces: list[tuple[tuple[str, ...], ...]] = []
