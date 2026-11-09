@@ -40,6 +40,15 @@ Step      solve_step: a step prescribes, before every word but the first, per di
           One setting of the most words is returned; others with as many are not listed.
 State     wheel_state: what lies under the thread on every ring at a setting, and where the beak of every disc points
           (the row place on ring 2 and the glyph of ring 1 at its tip).
+Hold      (zadani_sloupec_zobacek 9 Nov 2026, point 2) a setting at the start of a line read from the column of f66r:
+          a Pointer binds two discs of 1|2|3|4, the bare v of disc b aimed at a target X in the drawn frame of ring e
+          (pos_e - pos_b in X - tip_b, BEAK_ANCHORS), or the thread on the row alone (pos_row in X). hold(): how many
+          words from the start of the line can be written while the bound discs stand and the others turn freely
+          (their moves are not counted). Exact on intervals: the state is the interval of each bound disc so far
+          (None before a word uses it); every composition a word keeps (thread.greedy, ties included) narrows it,
+          after every word the beak's arc J_e - J_b must meet X - tip_b; a state whose intervals lie inside
+          another's is dropped. A word with no composition (a crack) passes and binds nothing. Where it breaks: the
+          word, the disc whose interval it misses (or the beak) and the least turn in places of the row.
 
 Nothing is capped.
 """
@@ -980,6 +989,138 @@ def turn_text(part: Arc) -> str:
     return f"{lo:+.1f}..{hi:+.1f} deg ({mid / thread.CLICK:+.1f} places, {mid / QUARTER:+.2f} quarter)"
 
 
+@functools.cache
+def beak_tip(ring: int) -> float:
+    """The angle of the tip of the bare v of a ring (1, 3, 4) in its drawn frame (geometry_vm.anchor_tip)."""
+    anchor = next(found for found in BEAK_ANCHORS if found.ring == ring)
+    return geometry_vm.anchor_tip(geometry_vm.wheel_items()[anchor.ring][anchor.place])
+
+
+@dataclass(frozen=True)
+class Pointer:
+    """What the column sets at the start of a line: the beak of ring `beak` aimed at ring `target`, or (beak None) the thread on ring `target` (the module, Hold)."""
+
+    name: str
+    beak: int | None
+    target: int
+
+    @property
+    def discs(self) -> tuple[int, ...]:
+        """The bound discs of 1|2|3|4: (b, e) for a beak, (e,) for the thread."""
+        e = thread.BASIC_DISC[self.target]
+        return (e,) if self.beak is None else (thread.BASIC_DISC[self.beak], e)
+
+    def allowed(self, target: Arc) -> Arc:
+        """The arc of pos_e - pos_b (of pos_e for the thread) that aims at a target arc of ring `target`."""
+        return target if self.beak is None else thread.shifted(target, -beak_tip(self.beak))
+
+
+POINTERS = (
+    Pointer("beak r1 -> row", 1, 2),
+    Pointer("beak r3 -> row", 3, 2),
+    Pointer("beak r4 -> row", 4, 2),
+    Pointer("thread on row", None, 2),
+    Pointer("beak r3 -> r1", 3, 1),
+    Pointer("beak r4 -> r1", 4, 1),
+)
+RING_NAMES = ("r1", "r2", "r3", "r4")
+
+
+@dataclass(frozen=True)
+class Hold:
+    """How far a setting holds: words written before the break (all of them when it holds), the breaking word, the disc that would have to turn ('beak' when both intervals hold but the beak leaves the target) and the least turn in places of the row."""
+
+    words: int
+    breaker: int | None = None
+    disc: str | None = None
+    places: float | None = None
+
+
+def hold(words: list[list[thread.Composition]], pointer: Pointer, target: Arc) -> Hold:
+    """How many words of a line, from its start, the setting `pointer` at `target` writes (the module, Hold)."""
+    discs = pointer.discs
+    allowed = pointer.allowed(target)
+    states: list[tuple[Arc | None, ...]] = [(None,) * len(discs)]
+    for k, found in enumerate(words):
+        if not found:
+            continue
+        parts = {tuple(c.basic[d] for d in discs) for c in found}
+        after, least = [], None
+        for state in states:
+            for part in parts:
+                new, miss = narrowed(state, part, discs, allowed)
+                if new is not None:
+                    after.append(new)
+                elif least is None or miss[0] < least[0]:
+                    least = miss
+        if not after:
+            return Hold(k, k, least[1], least[0] / thread.CLICK)
+        states = widest(after)
+    return Hold(len(words))
+
+
+def narrowed(state: tuple[Arc | None, ...], part: tuple[Arc | None, ...], discs: tuple[int, ...], allowed: Arc) -> tuple[tuple[Arc | None, ...] | None, tuple[float, str] | None]:
+    """The state after a composition, or None with the least turn (degrees, which disc) that would let it write."""
+    new, misses = [], []
+    for d, have, need in zip(discs, state, part):
+        if need is None:
+            new.append(have)
+            continue
+        common = thread.meet(have, need)
+        if common is None:
+            misses.append((thread.gap(have, need), RING_NAMES[d]))
+        new.append(common)
+    if misses:
+        return None, (sum(g for g, _ in misses), "+".join(name for _, name in misses))
+    if len(discs) == 1:
+        beak = new[0]
+    elif new[0] is None or new[1] is None:
+        beak = None
+    else:
+        beak = thread.arc(new[1][0] - new[0][1], new[1][1] - new[0][0])
+    if beak is not None and thread.meet(beak, allowed) is None:
+        return None, (thread.gap(beak, allowed), "beak" if len(discs) == 2 else RING_NAMES[discs[0]])
+    return tuple(new), None
+
+
+def widest(states: list[tuple[Arc | None, ...]]) -> list[tuple[Arc | None, ...]]:
+    """The states no other holds: a state whose every interval lies inside another state's is dropped."""
+    unique = list(dict.fromkeys(states))
+    return [s for s in unique if not any(t != s and all(thread.part_inside(a, b) for a, b in zip(s, t)) for t in unique)]
+
+
+def pinned_start(rng: np.random.Generator, pointer: Pointer, target: Arc | None, n: int = 4) -> tuple[float | None, ...]:
+    """
+    The start of a planted line with the bound discs set (the others None, drawn by plant_line): the beak of the
+    pointer on a point of `target` drawn uniformly, the reference disc drawn (b or e, by a coin), or the thread on the
+    row in `target`; with `target` None both bound discs drawn freely (a start with no relation to the column).
+    """
+    positions: list[float | None] = [None] * n
+    if target is None:
+        for d in pointer.discs:
+            positions[d] = float(rng.uniform(0, 360))
+        return tuple(positions)
+    x = float(rng.uniform(target[0], target[1])) % 360
+    if pointer.beak is None:
+        positions[pointer.discs[0]] = x
+        return tuple(positions)
+    b, e = pointer.discs
+    tip = beak_tip(pointer.beak)
+    if rng.random() < 0.5:
+        positions[b] = float(rng.uniform(0, 360))
+        positions[e] = (positions[b] + x - tip) % 360
+    else:
+        positions[e] = float(rng.uniform(0, 360))
+        positions[b] = (positions[e] - x + tip) % 360
+    return tuple(positions)
+
+
+def held_step(pointer: Pointer, n: int = 4) -> Step:
+    """The bound discs stand the whole line, every other disc takes a new position before every word."""
+    bound = set(pointer.discs)
+    return Step(f"{pointer.name} held", lambda k: tuple(0.0 if d in bound else None for d in range(n)))
+
+
 PLANT_PIECES = {1: 22, 2: 100, 3: 103, 4: 36, 5: 26}
 SLIP = 0.04
 
@@ -998,12 +1139,13 @@ def plant_spots(cuts: frozenset[str] = thread.PROTOTYPE_CUTS) -> tuple:
     return tuple(found), lo, width
 
 
-def plant_word(rng: np.random.Generator, positions: tuple[float, ...], grouping: str, length: int, cuts: frozenset[str] = thread.PROTOTYPE_CUTS, slip: float = SLIP) -> tuple[str, tuple[thread.Spot, ...]] | None:
+def plant_word(rng: np.random.Generator, positions: tuple[float, ...], grouping: str, length: int, cuts: frozenset[str] = thread.PROTOTYPE_CUTS, slip: float = SLIP, accept: Callable[[str, tuple[thread.Spot, ...]], bool] | None = None) -> tuple[str, tuple[thread.Spot, ...]] | None:
     """
     A word written at one position per disc, without filler: the number of pieces drawn first as on f66r
     (PLANT_PIECES) and kept, pieces of different items under the thread, from different discs while there are any;
     the first piece a left cut or whole, the last a right cut or whole; only a word that reads back into the same
     units (a cut inside a unit, chedaii of chedaiin before s, reads back as a + i + s and could never be found);
+    with `accept`, only a word its reader reads back into the drawn pieces (rejection, before the slip);
     of 40 draws of that many pieces the one nearest `length` letters (fewer pieces when no draw of that many exists). With probability `slip` one piece is
     replaced by a piece from elsewhere or dropped (a slip of the scribe, local). None when nothing that reads back
     lies under the thread (every disc in a gap between items).
@@ -1023,6 +1165,8 @@ def plant_word(rng: np.random.Generator, positions: tuple[float, ...], grouping:
             if not chosen or not reads_back(chosen):
                 continue
             text = "".join(envelope.render(s.letters) for s in chosen)
+            if accept is not None and not accept(text, chosen):
+                continue
             if best is None or abs(len(text) - length) < abs(len(best[0]) - length):
                 best = (text, chosen)
         k -= 1
@@ -1064,40 +1208,42 @@ def draw(rng: np.random.Generator, under: list[thread.Spot], k: int, of: dict[in
     return tuple(chosen)
 
 
-def plant_line(rng: np.random.Generator, lengths: list[int], grouping: str, step: Step, start: tuple[float, ...] | None = None, slip: float = SLIP) -> tuple[list[str], list[tuple[float, ...]]]:
+def plant_line(rng: np.random.Generator, lengths: list[int], grouping: str, step: Step, start: tuple[float | None, ...] | None = None, slip: float = SLIP, accept: Callable[[str, tuple[thread.Spot, ...]], bool] | None = None) -> tuple[list[str], list[tuple[float, ...]]]:
     """
-    A line written by a step: the positions at the start drawn (or given), the step's turns before every word (a free
-    turn draws the disc's position afresh); the words and the positions they were written at. Where nothing lies
-    under the thread, the discs the step leaves free are drawn again; where the step fixes every disc, the line is
-    written again from a new drawn start (a scribe would not set the wheel so).
+    A line written by a step: the positions at the start drawn (or given; a None in `start` is drawn, pinned_start),
+    the step's turns before every word (a free turn draws the disc's position afresh); the words and the positions
+    they were written at; with `accept`, every word passes its reader (plant_word). Where nothing lies under the
+    thread, the discs the step leaves free are drawn again; where the step fixes every disc, the line is written again
+    from a new drawn start (a scribe would not set the wheel so).
 
     Raises:
         ValueError: When nothing lies under the thread, the step fixes every disc and the start was given.
     """
     while True:
-        written = write_line(rng, lengths, grouping, step, start, slip)
+        written = write_line(rng, lengths, grouping, step, start, slip, accept)
         if written is not None:
             return written
-        if start is not None:
+        if start is not None and None not in start:
             raise ValueError(f"nothing under the thread on the line from the start {start}, and the step fixes every disc there")
 
 
-def write_line(rng: np.random.Generator, lengths: list[int], grouping: str, step: Step, start: tuple[float, ...] | None, slip: float) -> tuple[list[str], list[tuple[float, ...]]] | None:
+def write_line(rng: np.random.Generator, lengths: list[int], grouping: str, step: Step, start: tuple[float | None, ...] | None, slip: float, accept=None) -> tuple[list[str], list[tuple[float, ...]]] | None:
     n = disc_count(grouping)
-    positions = list(rng.uniform(0, 360, n) if start is None else start)
+    start = (None,) * n if start is None else start
+    positions = [float(rng.uniform(0, 360)) if p is None else p for p in start]
     words, at = [], []
     for k, length in enumerate(lengths):
         if k:
             for d, turn in enumerate(step.turns(k)):
                 positions[d] = rng.uniform(0, 360) if turn is None else (positions[d] - turn) % 360
-        free = [d for d, turn in enumerate(step.turns(k)) if turn is None] if k else (list(range(n)) if start is None else [])
-        word = plant_word(rng, tuple(positions), grouping, length, slip=slip)
+        free = [d for d, turn in enumerate(step.turns(k)) if turn is None] if k else [d for d in range(n) if start[d] is None]
+        word = plant_word(rng, tuple(positions), grouping, length, slip=slip, accept=accept)
         while word is None:
             if not free:
                 return None
             for d in free:
                 positions[d] = rng.uniform(0, 360)
-            word = plant_word(rng, tuple(positions), grouping, length, slip=slip)
+            word = plant_word(rng, tuple(positions), grouping, length, slip=slip, accept=accept)
         words.append(word[0])
         at.append(tuple(positions))
     return words, at
