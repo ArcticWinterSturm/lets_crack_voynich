@@ -1083,6 +1083,56 @@ def hold(words: list[list[thread.Composition]], pointer: Pointer, target: Arc) -
     return Hold(len(words), bind=bind)
 
 
+def hold_moving(words: list[list[thread.Composition]], pointer: Pointer, target: Arc | None) -> Hold:
+    """
+    The thread moves (second addendum 9 Nov 19:01, point 7; RemoteFox 8 Nov 02:22:06 "lita v tom nit"): the bound pair
+    may turn together between words, which keeps the beak on its target and moves only the thread, so the setting is
+    the mutual angle pos_e - pos_b alone. A word binds it only when every composition it keeps takes both bound discs:
+    the angle must lie in J_e - J_b of one of them, and in X - tip_b, for every such word from the start. A word with
+    one or none of the two discs passes. Where it breaks: the word and the least turn of the beak in places of the row.
+    target None: no column, only whether the words that take both discs share one mutual angle (Fable 19:05, (i)).
+
+    Raises:
+        ValueError: A pointer with one disc (the thread on the row has no mutual angle).
+    """
+    if pointer.beak is None:
+        raise ValueError(f"{pointer.name} binds one disc; the thread moving leaves it nothing to hold")
+    b, e = pointer.discs
+    states: list[Arc | None] = [None if target is None else pointer.allowed(target)]
+    bind = None
+    for k, found in enumerate(words):
+        if not found or any(c.basic[b] is None or c.basic[e] is None for c in found):
+            continue
+        if bind is None:
+            bind = k
+        angles = {thread.arc(c.basic[e][0] - c.basic[b][1], c.basic[e][1] - c.basic[b][0]) for c in found}
+        after, least = [], None
+        for state in states:
+            for angle in angles:
+                common = thread.meet(state, angle)
+                if common is not None:
+                    after.append(common)
+                elif least is None or thread.gap(state, angle) < least:
+                    least = thread.gap(state, angle)
+        if not after:
+            return Hold(k, k, "beak", least / thread.CLICK, bind)
+        states = [s[0] for s in widest([(a,) for a in after])]
+    return Hold(len(words), bind=bind)
+
+
+def moving_step(pointer: Pointer, rng: np.random.Generator, n: int = 4) -> Step:
+    """The bound pair turns together by one angle drawn before every word (the beak stays, the thread moves), every other disc anew."""
+    bound = set(pointer.discs)
+    angles: dict[int, float] = {}
+
+    def turns(k: int) -> tuple[float | None, ...]:
+        if k not in angles:
+            angles[k] = float(rng.uniform(0, 360))
+        return tuple(angles[k] if d in bound else None for d in range(n))
+
+    return Step(f"{pointer.name}, the pair turning together", turns)
+
+
 def narrowed(state: tuple[Arc | None, ...], part: tuple[Arc | None, ...], discs: tuple[int, ...], allowed: Arc) -> tuple[tuple[Arc | None, ...] | None, tuple[float, str] | None]:
     """The state after a composition, or None with the least turn (degrees, which disc) that would let it write."""
     new, misses = [], []
@@ -1108,9 +1158,12 @@ def narrowed(state: tuple[Arc | None, ...], part: tuple[Arc | None, ...], discs:
 
 
 def widest(states: list[tuple[Arc | None, ...]]) -> list[tuple[Arc | None, ...]]:
-    """The states no other holds: a state whose every interval lies inside another state's is dropped."""
+    """
+    The states no other holds: a state whose every interval lies inside another state's is dropped; of states inside
+    each other (equal within the tolerance of thread.inside) the first is kept.
+    """
     unique = list(dict.fromkeys(states))
-    return [s for s in unique if not any(t != s and all(thread.part_inside(a, b) for a, b in zip(s, t)) for t in unique)]
+    return [unique[i] for i in outermost(unique, len(unique[0]))] if unique else []
 
 
 def pinned_start(rng: np.random.Generator, pointer: Pointer, target: Arc | None, n: int = 4) -> tuple[float | None, ...]:
@@ -1464,7 +1517,7 @@ def lazy_word(states: list[Box], options: Ties, n: int, detail: bool) -> tuple[L
             new[d] = common
             used.setdefault(d, []).append(common)
         after.append(tuple(new))
-    kept = [after[i] for i in outermost(after, n)]
+    kept = widest(after)
     word = LazyWord(
         HELD if least == 0 else TURNED,
         any(apart(parts) for parts in used.values()),
