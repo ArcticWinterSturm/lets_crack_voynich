@@ -77,7 +77,7 @@ f66r.65	dorshedy okar shedy kcheody chxar daly fchdar cheor,aly ry	# slovo 11: Z
 f66r.66	shor shckheody dal,shedy qokor al shes
 
 f66r.67	psheody cfhol shofol okeody qokaldy ytarody shedy shedy dai{r|s}	# |p| = vysoký znak na začátku odstavce, čteno p
-f66r.68	sair,ol daiin daiin dal dol cheody dairaly dairal dolarshydor
+f66r.68	sair,ol daiin daiin dal dol cheody dairaly dairal dolar,shy,do{r|s}
 f66r.69	tosheo qokaldy oky ol kcheeky qoky dary okees oly
 
 f66r.70	todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly

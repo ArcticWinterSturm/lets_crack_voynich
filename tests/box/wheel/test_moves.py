@@ -136,3 +136,122 @@ def test_plant_in_the_layout_of_f66r(paper) -> None:
     assert found and matched / found >= 0.5
     found, matched = turns[FREELY.name]
     assert matched <= 0.3 * max(1, found)
+
+
+def greedy_line(line) -> list[list[thread.Composition]]:
+    return [thread.greedy(envelope.decompose(word).variants, thread.LEFT) for word in line]
+
+
+def test_the_i290_setting_holds_line_5_at_least_four_words(paper) -> None:
+    words = greedy_line(paper[4])
+    r1 = r4 = None
+    for found in words[:4]:
+        [composition] = found if len(found) == 1 else [c for c in found if c.basic[3] is None]
+        r1 = thread.meet(r1, composition.basic[0])
+        r4 = thread.meet(r4, composition.basic[3]) if composition.basic[3] else r4
+    aim = (moves.beak_tip(4) - moves.middle(r4) + moves.middle(r1)) % 360
+
+    held = moves.hold(words, moves.POINTERS[5], thread.arc(aim - 0.1, aim + 0.1))
+
+    assert held.words >= 4
+
+
+def test_a_target_the_first_word_cannot_reach_breaks_on_the_beak(paper) -> None:
+    words = greedy_line(paper[4])
+
+    held = moves.hold(words, moves.POINTERS[5], thread.arc(100.25, 101.9))
+
+    assert (held.words, held.breaker, held.disc) == (0, 0, "beak")
+    assert held.places > 1
+
+
+def test_a_crack_passes_and_binds_nothing() -> None:
+    assert moves.hold([[], []], moves.POINTERS[0], thread.arc(0.0, 5.0)) == moves.Hold(2)
+
+
+@pytest.mark.parametrize("pointer", moves.POINTERS)
+def test_a_pinned_start_aims_the_beak_at_its_target(pointer) -> None:
+    rng = np.random.default_rng(7)
+    target = thread.arc(100.25, 101.9)
+    for _ in range(20):
+        start = moves.pinned_start(rng, pointer, target)
+        if pointer.beak is None:
+            at = start[pointer.discs[0]]
+        else:
+            b, e = pointer.discs
+            at = moves.beak_tip(pointer.beak) - start[b] + start[e]
+        assert thread.meet(thread.arc(at - 1e-6, at + 1e-6), target) is not None
+        assert [d for d, p in enumerate(start) if p is not None] == sorted(pointer.discs)
+
+
+def test_a_held_plant_keeps_the_bound_discs_and_its_reader() -> None:
+    rng = np.random.default_rng(11)
+    pointer = moves.POINTERS[5]
+    read = []
+
+    def accept(text: str, chosen: tuple) -> bool:
+        read.append(text)
+        return True
+
+    start = moves.pinned_start(rng, pointer, thread.arc(281.6, 283.05))
+    words, at = moves.plant_line(rng, [6, 7, 5, 8], BASIC, moves.held_step(pointer), start, accept=accept)
+
+    assert len(words) == 4 and read
+    assert {tuple(p[d] for d in pointer.discs) for p in at} == {tuple(start[d] for d in pointer.discs)}
+
+
+def beak_difference(pointer: moves.Pointer, positions: tuple[float, ...]) -> float:
+    if pointer.beak is None:
+        return positions[pointer.discs[0]]
+    b, e = pointer.discs
+    return positions[e] - positions[b]
+
+
+def holds_angle(part: tuple[float, float], angle: float) -> bool:
+    return (angle - part[0]) % 360 <= part[1] - part[0]
+
+
+@pytest.mark.parametrize("k", [0, 2])
+def test_drawn_wheel_aims_pointers_1_and_3_at_the_cell_of_o_in_quarter_1(k) -> None:
+    pointer = moves.POINTERS[k]
+
+    assert holds_angle(pointer.allowed(moves.cell(2, 0)), beak_difference(pointer, (0.0,) * 4))
+
+
+def test_the_beak_of_r4_on_the_drawn_wheel_misses_the_glyph_of_o_but_not_its_cell() -> None:
+    o = thread.glyph_items(2)[0].glyphs[0]
+
+    assert not holds_angle(thread.arc(o.start, o.end), moves.beak_tip(4))
+    assert holds_angle(moves.cell(2, 0), moves.beak_tip(4))
+
+
+@pytest.mark.parametrize("k", [0, 1])
+@pytest.mark.parametrize("place", [0, 13, 40, 61])
+def test_the_beak_agrees_with_geometry_vm_aim(k, place) -> None:
+    from box.wheel import geometry_vm
+
+    pointer = moves.POINTERS[k]
+    anchor = next(a for a in moves.BEAK_ANCHORS if a.ring == pointer.beak)
+    rotation = geometry_vm.Rotation.of(BASIC, geometry_vm.aim(BASIC, anchor, (2, place)))
+    positions = tuple(-rotation.disc_turn(d) for d in range(4))
+    item = thread.glyph_items(2)[place]
+    middle = thread.arc(item.glyphs[0].start, item.glyphs[0].end)
+    middle = thread.arc(sum(middle) / 2 - 0.01, sum(middle) / 2 + 0.01)
+
+    assert holds_angle(pointer.allowed(middle), beak_difference(pointer, positions))
+
+
+def test_cells_of_the_row_tile_the_ring() -> None:
+    cells = [moves.cell(2, p) for p in range(68)]
+
+    assert sum(hi - lo for lo, hi in cells) == pytest.approx(360.0)
+    assert all(holds_angle(c, thread.glyph_items(2)[p].glyphs[0].start + 1e-3) for p, c in enumerate(cells))
+    assert all(thread.meet(a, b) is None for a, b in zip(cells, cells[1:]))
+
+
+def test_bind_is_the_first_word_that_takes_a_bound_disc(paper) -> None:
+    words = greedy_line(paper[4])
+
+    held = moves.hold(words, moves.POINTERS[5], thread.arc(0.0, 359.0))
+
+    assert held.bind == 0

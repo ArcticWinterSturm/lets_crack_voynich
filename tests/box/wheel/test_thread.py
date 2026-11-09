@@ -219,3 +219,52 @@ def test_point_at_says_the_glyph_its_quarter_its_edge_or_the_gap() -> None:
     item = thread.glyph_item(3, 26)
     a = item.glyphs[0]
     assert thread.point_at(3, (a.start + ((a.end - a.start) % 360) / 2)).centred
+
+
+def signature(composition: thread.Composition) -> tuple:
+    return (composition.variant, composition.bounds, tuple(spot.key for spot in composition.spots))
+
+
+@pytest.mark.parametrize("side", thread.GREEDY_SIDES)
+@pytest.mark.parametrize("word", ["qokeeody", "kodary", "okedy", "sheky"])
+def test_greedy_keeps_exactly_the_compositions_of_the_greatest_key(paper, word, side) -> None:
+    found = next(w for line in paper for w in line if w.written == word)
+    variants = envelope.decompose(found).variants
+    every = [c for v in variants for c in thread.compositions(v, thread.PROTOTYPE_CUTS, groupings=(thread.BASIC,))]
+    best = max(thread.greedy_key(c, side) for c in every)
+
+    kept = thread.greedy(variants, side)
+
+    assert {signature(c) for c in kept} == {signature(c) for c in every if thread.greedy_key(c, side) == best}
+
+
+def test_greedy_from_the_left_gives_i290(paper) -> None:
+    qokeeody = next(w for w in paper[4] if w.written == "qokeeody")
+    variants = envelope.decompose(qokeeody).variants
+
+    [kept] = thread.greedy(variants, thread.LEFT)
+
+    assert [spot.label() for spot in kept.spots] == ["r1 qokar left", "r4 oteeody right"]
+    assert [envelope.render(spot.letters) for spot in kept.spots] == ["qok", "eeody"]
+
+
+@pytest.mark.parametrize("word", ["kodary", "okedy", "qokeeody"])
+def test_row_singles_keep_the_greedy_ties_whose_single_letters_are_row_signs(paper, word) -> None:
+    found = next(w for line in paper for w in line if w.written == word)
+    variants = envelope.decompose(found).variants
+    lazy = thread.greedy(variants, thread.LEFT)
+
+    kept = thread.greedy(variants, thread.LEFT, ties=thread.ROW_SINGLES)
+
+    assert {signature(c) for c in kept} == {signature(c) for c in lazy if thread.singles_from_row(c)}
+    assert all(spot.ring == 2 for c in kept for spot in c.spots if len(spot.letters) == 1)
+    assert all(spot.ring != 2 for c in kept for spot in c.spots if len(spot.letters) > 1)
+
+
+def test_row_singles_pin_the_row_in_qokeedy_and_crack_kodary(paper) -> None:
+    def kept(word: str) -> list[thread.Composition]:
+        found = next(w for line in paper for w in line if w.written == word)
+        return thread.greedy(envelope.decompose(found).variants, thread.LEFT, ties=thread.ROW_SINGLES)
+
+    assert kept("qokeedy") and all(c.basic[1] is not None for c in kept("qokeedy"))
+    assert kept("kodary") == []
