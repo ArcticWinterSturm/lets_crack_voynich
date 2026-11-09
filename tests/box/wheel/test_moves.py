@@ -136,3 +136,65 @@ def test_plant_in_the_layout_of_f66r(paper) -> None:
     assert found and matched / found >= 0.5
     found, matched = turns[FREELY.name]
     assert matched <= 0.3 * max(1, found)
+
+
+def greedy_line(line) -> list[list[thread.Composition]]:
+    return [thread.greedy(envelope.decompose(word).variants, thread.LEFT) for word in line]
+
+
+def test_the_i290_setting_holds_line_5_at_least_four_words(paper) -> None:
+    words = greedy_line(paper[4])
+    r1 = r4 = None
+    for found in words[:4]:
+        [composition] = found if len(found) == 1 else [c for c in found if c.basic[3] is None]
+        r1 = thread.meet(r1, composition.basic[0])
+        r4 = thread.meet(r4, composition.basic[3]) if composition.basic[3] else r4
+    aim = (moves.beak_tip(4) - moves.middle(r4) + moves.middle(r1)) % 360
+
+    held = moves.hold(words, moves.POINTERS[5], thread.arc(aim - 0.1, aim + 0.1))
+
+    assert held.words >= 4
+
+
+def test_a_target_the_first_word_cannot_reach_breaks_on_the_beak(paper) -> None:
+    words = greedy_line(paper[4])
+
+    held = moves.hold(words, moves.POINTERS[5], thread.arc(100.25, 101.9))
+
+    assert (held.words, held.breaker, held.disc) == (0, 0, "beak")
+    assert held.places > 1
+
+
+def test_a_crack_passes_and_binds_nothing() -> None:
+    assert moves.hold([[], []], moves.POINTERS[0], thread.arc(0.0, 5.0)) == moves.Hold(2)
+
+
+@pytest.mark.parametrize("pointer", moves.POINTERS)
+def test_a_pinned_start_aims_the_beak_at_its_target(pointer) -> None:
+    rng = np.random.default_rng(7)
+    target = thread.arc(100.25, 101.9)
+    for _ in range(20):
+        start = moves.pinned_start(rng, pointer, target)
+        if pointer.beak is None:
+            at = start[pointer.discs[0]]
+        else:
+            b, e = pointer.discs
+            at = moves.beak_tip(pointer.beak) - start[b] + start[e]
+        assert thread.meet(thread.arc(at - 1e-6, at + 1e-6), target) is not None
+        assert [d for d, p in enumerate(start) if p is not None] == sorted(pointer.discs)
+
+
+def test_a_held_plant_keeps_the_bound_discs_and_its_reader() -> None:
+    rng = np.random.default_rng(11)
+    pointer = moves.POINTERS[5]
+    read = []
+
+    def accept(text: str, chosen: tuple) -> bool:
+        read.append(text)
+        return True
+
+    start = moves.pinned_start(rng, pointer, thread.arc(281.6, 283.05))
+    words, at = moves.plant_line(rng, [6, 7, 5, 8], BASIC, moves.held_step(pointer), start, accept=accept)
+
+    assert len(words) == 4 and read
+    assert {tuple(p[d] for d in pointer.discs) for p in at} == {tuple(start[d] for d in pointer.discs)}
