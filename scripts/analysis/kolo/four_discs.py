@@ -76,11 +76,16 @@ column the column of f66r as the setting of the beak at the start of a line (tas
        whole line (> 0.7: no resolution) and the share of lines whose setting writes the first binding word.
        `column plant`: P-hold (the pointer on the sign's cell, the bound discs stand, words kept only when the reader
        returns their cuts), P-free (no relation to the column), P-hold with no reader (informative). `column f66r`:
-       his reading, the numbers for every pointer, rule and side (--powered names those whose P-hold passed), the
-       cracks with their reasons, I290 as an example and every line in words.
+       his reading, the numbers for every pointer, rule and side (--powered: those with a verdict, --unresolved: P-hold
+       passed without resolution, printed apart; the rest without power), the cracks with their reasons, I290 as an
+       example and every line in words. `column power` (second addendum 19:01): P-hold of the combinations with a
+       verdict over POWER_SEEDS seeds and POWER_DRAWS draws, the share of seeds that pass and the median p. --moving
+       (point 7): the bound pair may turn together between words, only the mutual angle binds (moves.hold_moving), and
+       its own plant (moves.moving_step); pointers 1, 2, 3, 5, 6.
 
 Run from data/: PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/four_discs.py walk --page f66r --line 5 > results/2026-11-08_four_discs/f66r_paper_walk_run.txt
                 PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/four_discs.py column plant > results/2026-11-09_column_beak/plant_column_run.txt
+                PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/four_discs.py column power --draws 10000 > results/2026-11-09_column_beak/power_column_run.txt
 """
 
 from __future__ import annotations
@@ -158,11 +163,16 @@ def parse_args() -> argparse.Namespace:
     plant_parser.add_argument("--free-lines", default=",".join(map(str, FREE_PLANT_LINES)), help="the same for the plant written freely (fewer: a step solves them slowly)")
     plant_parser.add_argument("--seed", type=int, default=PLANT_SEED)
     column_parser = commands.add_parser("column", help="the column of f66r as the setting of the beak at the start of a line")
-    column_parser.add_argument("what", choices=("plant", "f66r"))
+    column_parser.add_argument("what", choices=("plant", "power", "f66r"))
     column_parser.add_argument("--pointer", type=int, action="append", choices=range(1, len(moves.POINTERS) + 1), help="plant only: pointers 1-6 (repeatable; default all)")
-    column_parser.add_argument("--draws", type=int, default=COLUMN_DRAWS)
+    column_parser.add_argument("--draws", type=int, default=COLUMN_DRAWS, help=f"draws of the null (power: use {POWER_DRAWS})")
+    column_parser.add_argument("--combo", action="append", help=f"power only: pointer:ties (repeatable; default {', '.join(POWER_COMBOS)})")
+    column_parser.add_argument("--first-seed", type=int, default=0, help="power only: the first seed of the plant (added to POWER_SEED)")
+    column_parser.add_argument("--seeds", type=int, default=POWER_SEEDS, help="power only: how many seeds of the plant")
+    column_parser.add_argument("--moving", action="store_true", help="point 7: the thread moves, the pair may turn together between words (pointers 1, 2, 3, 5, 6)")
     column_parser.add_argument("--seed", type=int, default=COLUMN_SEED)
-    column_parser.add_argument("--powered", default="", help="f66r only: the pointers and rules whose P-hold passed the plant, as 5:lazy,6:row")
+    column_parser.add_argument("--powered", default="", help="f66r only: the pointers and rules with a verdict (P-hold passed, resolution), as 5:lazy,6:lazy")
+    column_parser.add_argument("--unresolved", default="", help="f66r only: P-hold passed but no resolution in P-free, printed apart and not interpreted")
     return parser.parse_args()
 
 
@@ -800,6 +810,7 @@ ROW_LETTERS = ("o", "l", "d", "r", "v", "x", "k", "m", "f", "p", "169v", "t", "s
 MARK_LETTERS = ("o", "d", "l", "r", "m", "f", "s", "y", "a", "k")
 SIGN_ON_ROW = {"@169;": "169v", "@172;": "172", "@195;": "172", "c": "e"}
 MODES = ("P-hold", "P-free", "P-hold, no reader")
+MOVING_MODES = ("P-hold", "P-hold, thread moves", "P-free, thread moves")
 COLUMN_PREDICTION = (
     "prediction (Opus 9 Nov 18:08, before the run): P-hold on the pointers at the row (1-4) passes weakly or not at all, "
     "since a word seldom forces the row; on the beaks at ring 1 (5, 6) it passes. On the manuscript the column beats the "
@@ -907,10 +918,11 @@ class LineHolds:
         return np.array([h.words for h in self.best])
 
 
-def line_holds(compositions: list[list[thread.Composition]], pointer: moves.Pointer) -> LineHolds:
+def line_holds(compositions: list[list[thread.Composition]], pointer: moves.Pointer, moving: bool = False) -> LineHolds:
+    holder = moves.hold_moving if moving else moves.hold
     best, first = [], []
     for copies in level(pointer)[1]:
-        found = [moves.hold(compositions, pointer, moves.cell(ring, place)) for ring, place in copies]
+        found = [holder(compositions, pointer, moves.cell(ring, place)) for ring, place in copies]
         best.append(max(found, key=lambda h: h.words))
         first.append(any(h.bind is None or h.words > h.bind for h in found))
     return LineHolds(len(compositions), best, np.array(first))
@@ -962,6 +974,8 @@ def test_row(pointer: moves.Pointer, ties: str, side: str, r: dict, note: str = 
 def column(args: argparse.Namespace) -> None:
     if args.what == "plant":
         column_plant(args)
+    elif args.what == "power":
+        column_power(args)
     else:
         column_manuscript(args)
 
@@ -970,7 +984,9 @@ def column_plant(args: argparse.Namespace) -> None:
     lines = his_lines()
     signs = column_signs()
     rng = np.random.default_rng(args.seed)
-    pointers = [moves.POINTERS[k - 1] for k in args.pointer] if args.pointer else list(moves.POINTERS)
+    pointers = [moves.POINTERS[k - 1] for k in args.pointer] if args.pointer else [p for p in moves.POINTERS if not (args.moving and p.beak is None)]
+    if args.moving:
+        print("# point 7, the thread moves: the bound pair turns together by one drawn angle before every word (the beak stays on its target), and the hold binds only the mutual angle (box.wheel.moves.hold_moving); P-free and no reader likewise")
     print(f"# plant of the column of f66r (point 4 of the task of 9 Nov and its addendum 18:24): word lengths of his lines with a target ({lines[0][0].source.name}), 1|2|3|4, cuts wlr, pieces per word as on f66r {moves.PLANT_PIECES}, slips {moves.SLIP}, no filler; seed {args.seed}, {args.draws} draws of the null")
     print("# P-hold: at the start of every line the pointer aims at the cell of the line's first sign (a copy or mark drawn), the reference disc drawn, the bound discs stand the line, every other disc drawn anew before every word;")
     print("#   a word is kept only when the greedy reader from the left under the rule of ties returns its planted cuts (rejection; the slip after it; under 'row' the planted single letters come from the row).")
@@ -981,53 +997,147 @@ def column_plant(args: argparse.Namespace) -> None:
         reader = Reader()
         targets = column_targets(pointer, signs, len(lines), union=False)
         concerned = [line for line, own in targets.items() if own]
-        cells = level(pointer)[1]
         for ties in thread.TIE_RULES:
             print(f"\n## {pointer.name}, ties {ties}: {len(concerned)} lines with a target")
             print(HEADER)
-            for mode in MODES:
+            for mode in MOVING_MODES if args.moving else MODES:
                 started = time.time()
-                tries = {"all": 0, "kept": 0}
-                kept_texts: set[str] = set()
-
-                def accept(text: str, chosen: tuple) -> bool:
-                    tries["all"] += 1
-                    split = tuple(envelope.render(spot.letters) for spot in chosen)
-                    ok = reader.splits(text, ties) == {split}
-                    if ties == thread.ROW_SINGLES:
-                        ok = ok and all((len(s.letters) == 1) == (s.ring == 2) for s in chosen)
-                    tries["kept"] += ok
-                    if ok:
-                        kept_texts.add(text)
-                    return ok
-
-                planted: dict[int, list[str]] = {}
-                progress = report.Progress(report.job_name(), total=len(concerned), part="column_plant", unit="line")
-                for line in concerned:
-                    if mode == "P-free":
-                        target = None
-                    else:
-                        ring, place = cells[targets[line][0]][int(rng.integers(len(cells[targets[line][0]])))]
-                        target = moves.cell(ring, place)
-                    start = moves.pinned_start(rng, pointer, target)
-                    lengths = [len(w.written) for w in lines[line - 1]]
-                    reading = None if mode == "P-hold, no reader" else accept
-                    planted[line], _ = moves.plant_line(rng, lengths, thread.BASIC, moves.held_step(pointer), start, accept=reading)
-                    progress.advance()
-                progress.finish()
+                planted, said = write_plant(pointer, ties, mode, lines, targets, concerned, rng, reader)
                 words = sum(len(w) for w in planted.values())
-                if mode == "P-hold, no reader":
-                    read = sum(bool(reader.of_text(w, thread.LEFT, ties)) for ws in planted.values() for w in ws)
-                    said = f"no reader; the rule writes {read / words:.2f} of the words"
-                else:
-                    read = sum(w in kept_texts for ws in planted.values() for w in ws)
-                    said = f"the reader kept {tries['kept']} of {tries['all']} drawn words ({tries['kept'] / max(tries['all'], 1):.2f}), returns the planted cuts for {read / words:.2f} of the written words (slips included)"
-                    if tries["kept"] < 0.1 * tries["all"]:
-                        said += " !! under 10 %: the reader fails, not the wheel"
-                for side in thread.GREEDY_SIDES:
-                    table = {line: line_holds([reader.of_text(w, side, ties) for w in planted[line]], pointer) for line in concerned}
-                    print(test_row(pointer, ties, side, column_test(table, targets, args.draws, rng), f"  [{mode}]"))
+                for moving in (False, True) if args.moving else (False,):
+                    measure = f"; {'variant, thread moves' if moving else 'strict, the pair stands'}" if args.moving else ""
+                    for side in thread.GREEDY_SIDES:
+                        table = {line: line_holds([reader.of_text(w, side, ties) for w in planted[line]], pointer, moving) for line in concerned}
+                        print(test_row(pointer, ties, side, column_test(table, targets, args.draws, rng), f"  [{mode}{measure}]"))
+                if args.moving:
+                    print(common_angle([[reader.of_text(w, thread.LEFT, ties) for w in planted[line]] for line in concerned], pointer, args.draws, rng, f"[{mode}]"))
                 print(f"   [{mode}] {words} words, {said}; {time.time() - started:.0f} s", flush=True)
+
+
+def write_plant(pointer: moves.Pointer, ties: str, mode: str, lines: list[list[sources.Word]], targets: dict[int, tuple[int, ...]], concerned: list[int], rng: np.random.Generator, reader: Reader) -> tuple[dict[int, list[str]], str]:
+    """The lines of one plant (MODES, MOVING_MODES) in the word lengths of his lines, and a sentence on its reader; 'thread moves': the bound pair turns together by a drawn angle before every word (point 7)."""
+    moving = "thread moves" in mode
+    cells = level(pointer)[1]
+    tries = {"all": 0, "kept": 0}
+    kept_texts: set[str] = set()
+
+    def accept(text: str, chosen: tuple) -> bool:
+        tries["all"] += 1
+        split = tuple(envelope.render(spot.letters) for spot in chosen)
+        ok = reader.splits(text, ties) == {split}
+        if ties == thread.ROW_SINGLES:
+            ok = ok and all((len(s.letters) == 1) == (s.ring == 2) for s in chosen)
+        tries["kept"] += ok
+        if ok:
+            kept_texts.add(text)
+        return ok
+
+    planted: dict[int, list[str]] = {}
+    progress = report.Progress(report.job_name(), total=len(concerned), part="column_plant", unit="line")
+    for line in concerned:
+        if mode.startswith("P-free"):
+            target = None
+        else:
+            ring, place = cells[targets[line][0]][int(rng.integers(len(cells[targets[line][0]])))]
+            target = moves.cell(ring, place)
+        start = moves.pinned_start(rng, pointer, target)
+        lengths = [len(w.written) for w in lines[line - 1]]
+        reading = None if mode == "P-hold, no reader" else accept
+        step = moves.moving_step(pointer, rng) if moving else moves.held_step(pointer)
+        planted[line], _ = moves.plant_line(rng, lengths, thread.BASIC, step, start, accept=reading)
+        progress.advance()
+    progress.finish()
+    words = sum(len(w) for w in planted.values())
+    if mode == "P-hold, no reader":
+        read = sum(bool(reader.of_text(w, thread.LEFT, ties)) for ws in planted.values() for w in ws)
+        return planted, f"no reader; the rule writes {read / words:.2f} of the words"
+    read = sum(w in kept_texts for ws in planted.values() for w in ws)
+    said = f"the reader kept {tries['kept']} of {tries['all']} drawn words ({tries['kept'] / max(tries['all'], 1):.2f}), returns the planted cuts for {read / words:.2f} of the written words (slips included)"
+    if tries["kept"] < 0.1 * tries["all"]:
+        said += " !! under 10 %: the reader fails, not the wheel"
+    return planted, said
+
+
+def common_angle(line_words: list[list[list[thread.Composition]]], pointer: moves.Pointer, draws: int, rng: np.random.Generator, tag: str) -> str:
+    """
+    (i) of the variant, without the column (Fable 19:05): do the words of a line that take both bound discs share one
+    mutual angle from its start? The share of binding words (every composition takes both discs), and the mean share
+    of a line held (moves.hold_moving with no target) against two nulls of the same code: the words shuffled inside
+    their line, and the words of the page dealt into lines of the same lengths.
+    """
+    def held(lines_: list[list[list[thread.Composition]]]) -> float:
+        return float(np.mean([moves.hold_moving(words, pointer, None).words / len(words) for words in lines_ if words]))
+
+    b, e = pointer.discs
+    every = [found for words in line_words for found in words if found]
+    binding = np.mean([all(c.basic[b] is not None and c.basic[e] is not None for c in found) for found in every])
+    score = held(line_words)
+    inside = np.array([held([[words[k] for k in rng.permutation(len(words))] for words in line_words]) for _ in range(draws)])
+    pool = [found for words in line_words for found in words]
+    sizes = np.cumsum([0] + [len(words) for words in line_words])
+    across = []
+    for _ in range(draws):
+        dealt = [pool[k] for k in rng.permutation(len(pool))]
+        across.append(held([dealt[sizes[i]:sizes[i + 1]] for i in range(len(line_words))]))
+    across = np.array(across)
+    p_inside = (1 + (inside >= score).sum()) / (1 + draws)
+    p_across = (1 + (across >= score).sum()) / (1 + draws)
+    return (
+        f"   (i) {tag} {pointer.name}: binding words {binding:.2f}; the common mutual angle holds {score:.3f} of a line on mean, "
+        f"words shuffled in the line {inside.mean():.3f} (p {p_inside:.4f}), dealt across the page {across.mean():.3f} (p {p_across:.4f})"
+    )
+
+
+POWER_COMBOS = ("4:lazy", "4:row", "5:lazy", "5:row", "6:lazy")
+POWER_SEEDS = 10
+POWER_DRAWS = 10_000
+POWER_SEED = 2000
+
+
+def column_power(args: argparse.Namespace) -> None:
+    """
+    The power of P-hold before the manuscript (second addendum, 19:01): per combination with a verdict, P-hold with
+    POWER_SEEDS seeds of the plant and POWER_DRAWS draws of the null; the share of seeds with p < 0.01 from the left
+    (the mirror the same way), and the median p. A negative result on the manuscript is 'no' at power >= 0.8, 'weak'
+    at 0.5-0.8 and 'without power' below 0.5.
+    """
+    lines = his_lines()
+    signs = column_signs()
+    combos = args.combo or list(POWER_COMBOS)
+    seeds = range(args.first_seed, args.first_seed + args.seeds)
+    if args.moving:
+        print("# point 7, the thread moves (the pair turns together between words, only the mutual angle binds)")
+    print(f"# power of P-hold (second addendum 19:01): {', '.join(combos)}; plant seeds {POWER_SEED + seeds.start}..{POWER_SEED + seeds.stop - 1}, {args.draws} draws of the null each; word lengths of his lines ({lines[0][0].source.name}); the rest as `column plant`")
+    print("# fixed before the run: power = share of seeds with p < 0.01 from the left and the mirror the same way (score below its null); a negative result on the manuscript is 'no' at >= 0.8, 'weak' at 0.5-0.8, 'without power' below 0.5")
+    for combo in combos:
+        number, ties = combo.split(":")
+        pointer = moves.POINTERS[int(number) - 1]
+        targets = column_targets(pointer, signs, len(lines), union=False)
+        concerned = [line for line, own in targets.items() if own]
+        found = []
+        print(f"\n## {combo} {pointer.name}, ties {ties}: {len(concerned)} lines with a target")
+        print(HEADER)
+        for seed in seeds:
+            started = time.time()
+            reader = Reader()
+            rng = np.random.default_rng(POWER_SEED + seed)
+            planted, said = write_plant(pointer, ties, "P-hold, thread moves" if args.moving else "P-hold", lines, targets, concerned, rng, reader)
+            tests = {}
+            for side in thread.GREEDY_SIDES:
+                table = {line: line_holds([reader.of_text(w, side, ties) for w in planted[line]], pointer, args.moving) for line in concerned}
+                tests[side] = column_test(table, targets, args.draws, rng)
+                print(test_row(pointer, ties, side, tests[side], f"  [seed {POWER_SEED + seed}]"))
+            left, right = tests[thread.LEFT], tests[thread.RIGHT]
+            passed = left["p"] < 0.01 and right["score"] < right["null"]
+            found.append((left["p"], passed))
+            print(f"   [seed {POWER_SEED + seed}] {said}; {'passes' if passed else 'fails'}; {time.time() - started:.0f} s", flush=True)
+        power = float(np.mean([ok for _, ok in found]))
+        median = float(np.median([p for p, _ in found]))
+        print(f"   power {combo}: {power:.2f} of {len(found)} seeds pass, median p from the left {median:.4f}")
+
+
+def combos(text: str) -> set[tuple[str, str]]:
+    return {tuple(x.split(":")) for x in text.split(",")} if text else set()
 
 
 def column_manuscript(args: argparse.Namespace) -> None:
@@ -1035,33 +1145,50 @@ def column_manuscript(args: argparse.Namespace) -> None:
     signs = column_signs()
     reader = Reader()
     rng = np.random.default_rng(args.seed)
-    powered = {tuple(x.split(":")) for x in args.powered.split(",")} if args.powered else set()
-    print(f"# the column of f66r as the setting of the beak at the start of a line (point 5 of the task of 9 Nov and its addendum 18:24), his reading ({lines[0][0].source.name}), {len(lines)} lines, 1|2|3|4, cuts wlr, the greedy reader, two rules of ties (lazy; row = single letters from the row, A3); {args.draws} draws of the null (the column's targets shuffled among the lines a pointer concerns)")
+    powered, unresolved = combos(args.powered), combos(args.unresolved)
+    pointers = [p for p in moves.POINTERS if not (args.moving and p.beak is None)]
+    if args.moving:
+        print("# point 7, the thread moves: the bound pair may turn together between words (the beak stays on its target), only the mutual angle binds (box.wheel.moves.hold_moving)")
+    print(f"# the column of f66r as the setting of the beak at the start of a line (point 5 of the task of 9 Nov and its addenda 18:24 and 19:01), his reading through box.sources.page('f66r') ({lines[0][0].source.name}; f66r.68 dolar,shy,do{{r|s}}), {len(lines)} lines, 1|2|3|4, cuts wlr, the greedy reader, two rules of ties (lazy; row = single letters from the row, A3); {args.draws} draws of the null (the column's targets shuffled among the lines a pointer concerns)")
     print(f"# {COLUMN_PREDICTION}")
     print("# fixed before the run: a target is a cell (halfway across the gaps); the level of a pointer at the row is 18 letters (16 by four copies, f quarters 1-2 and p 3-4 by two), at ring 1 10 marks (o d l r m f s y a k); a letter holds as its best copy. c = e (line 21), @169; = 169v (line 9), @172; = 172 (line 22), @195; = 172 (line 25); sh (lines 4, 13) and air (line 11) are not on the row; on ring 1 only the marks of the sign (p, f not merged; air is not a); lines 28 and 30 have no sign. Two signs (lines 18, 24, 26, 29): the first by order primary, the union apart.")
-    print(f"# powered by the plant (P-hold passed): {', '.join(sorted(':'.join(x) for x in powered)) or 'none given'}; every other pointer and rule is listed 'without power', not as a no.")
+    print(f"# with a verdict (P-hold passed, resolution in P-free): {', '.join(sorted(':'.join(x) for x in powered)) or 'none given'}; positive only at p < 0.01 from the left with the mirror the same way and whole <= 0.7 here; negative 'no' / 'weak' / 'without power' by the power of power_column_run.txt (>= 0.8 / 0.5-0.8 / < 0.5)")
+    print(f"# no resolution, not interpreted (P-hold passed, P-free held whole lines > 0.7): {', '.join(sorted(':'.join(x) for x in unresolved)) or 'none given'}; every other pointer and rule is without power (P-hold failed), not a no")
     greedy_check(lines, reader)
     i290_example(lines, reader)
+    if args.moving:
+        print("\n## (i) without the column, first (Fable 19:05): the share of words that bind the mutual angle, and whether the words of a line that take both discs share one angle; when (i) fails, (ii) below is not interpreted")
+        for pointer in pointers:
+            for ties in thread.TIE_RULES:
+                print(common_angle([[reader.of_word(w, thread.LEFT, ties) for w in line] for line in lines], pointer, args.draws, rng, f"[f66r, ties {ties}]"))
     tables = {}
-    progress = report.Progress(report.job_name(), total=len(moves.POINTERS) * len(thread.TIE_RULES) * len(thread.GREEDY_SIDES), part="column", unit="pointer")
-    for pointer in moves.POINTERS:
+    progress = report.Progress(report.job_name(), total=len(pointers) * len(thread.TIE_RULES) * len(thread.GREEDY_SIDES), part="column", unit="pointer")
+    for pointer in pointers:
         for ties in thread.TIE_RULES:
             for side in thread.GREEDY_SIDES:
-                tables[(pointer.name, ties, side)] = {k + 1: line_holds([reader.of_word(w, side, ties) for w in line], pointer) for k, line in enumerate(lines)}
+                tables[(pointer.name, ties, side)] = {k + 1: line_holds([reader.of_word(w, side, ties) for w in line], pointer, args.moving) for k, line in enumerate(lines)}
                 progress.advance()
     progress.finish()
+    blocks = (
+        ("with a verdict", lambda c: c in powered),
+        ("no resolution, not interpreted (p printed, no verdict)", lambda c: c in unresolved),
+        ("without power (P-hold failed), not interpreted", lambda c: c not in powered and c not in unresolved),
+    )
     for union in (False, True):
-        print(f"\n## {'the union of both signs on lines 18, 24, 26, 29 (secondary)' if union else 'the twelve numbers per rule of ties (primary: the first sign)'}: score = mean rank share of the column among the targets of its level (0 best), null its mean under the shuffle, p one-sided; column = mean words the column holds, best = of the best target, reach = targets holding as long as the column; whole = share of (line, target) holding the whole line (> 0.7: no resolution); first = share of lines whose column setting writes the first binding word, against any target")
-        print(HEADER)
-        for pointer in moves.POINTERS:
-            targets = column_targets(pointer, signs, len(lines), union)
-            for ties in thread.TIE_RULES:
-                note = "" if (str(moves.POINTERS.index(pointer) + 1), ties) in powered else "  [without power]"
+        print(f"\n## {'the union of both signs on lines 18, 24, 26, 29 (secondary)' if union else 'primary: the first sign of a line'}: score = mean rank share of the column among the targets of its level (0 best), null its mean under the shuffle, p one-sided; column = mean words the column holds, best = of the best target, reach = targets holding as long as the column; whole = share of (line, target) holding the whole line (> 0.7: no resolution); first = share of lines whose column setting writes the first binding word, against any target")
+        for title, belongs in blocks:
+            chosen = [(pointer, ties) for pointer in pointers for ties in thread.TIE_RULES if belongs((str(moves.POINTERS.index(pointer) + 1), ties))]
+            if not chosen:
+                continue
+            print(f"\n### {title}")
+            print(HEADER)
+            for pointer, ties in chosen:
+                targets = column_targets(pointer, signs, len(lines), union)
                 for side in thread.GREEDY_SIDES:
-                    print(test_row(pointer, ties, side, column_test(tables[(pointer.name, ties, side)], targets, args.draws, rng), note))
+                    print(test_row(pointer, ties, side, column_test(tables[(pointer.name, ties, side)], targets, args.draws, rng)))
     print("\n## line by line (greedy from the left; per pointer and rule: where the column aims, how many words it holds and what breaks it, the longest target beside it)")
     for k, line in enumerate(lines):
-        print_line(k + 1, line, signs.get(k + 1, []), tables, reader)
+        print_line(k + 1, line, signs.get(k + 1, []), tables, reader, pointers)
 
 
 def greedy_check(lines: list[list[sources.Word]], reader: Reader) -> None:
@@ -1134,9 +1261,11 @@ def target_name(pointer: moves.Pointer, t: int) -> str:
     return f"r1 {names[t]} (row under it in the drawing {'/'.join(unders) or 'gap'})"
 
 
-def print_line(number: int, line: list[sources.Word], signs: list[str], tables: dict, reader: Reader) -> None:
+def print_line(number: int, line: list[sources.Word], signs: list[str], tables: dict, reader: Reader, pointers: list[moves.Pointer]) -> None:
+    cracks = [w.written for w in line if not reader.of_word(w, thread.LEFT, thread.ROW_SINGLES)]
     print(f"\nline {number:2d} [{line[0].locus}] sign {'+'.join(signs) or '-'}: {' '.join(w.written for w in line)}")
-    for pointer in moves.POINTERS:
+    print(f"   cracks under row from the left: {len(cracks)} {' '.join(cracks)}")
+    for pointer in pointers:
         for ties in thread.TIE_RULES:
             holds = tables[(pointer.name, ties, thread.LEFT)][number]
             held = holds.held
