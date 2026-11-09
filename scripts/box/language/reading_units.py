@@ -13,8 +13,11 @@ BENCH_SIGNS = frozenset("srd")
 
 
 def unit_kind(readings: tuple[tuple[str, ...], ...]) -> str:
-    """high (a gallows in some reading), bench (a bench with s, r or d written into it), e (only e), other."""
-    if any(g in HIGH for r in readings for g in r):
+    """
+    high (a gallows in some reading, or a unit written with one: cth, ct), bench (a bench with s, r or d written into
+    it), e (only e), other.
+    """
+    if any(g in HIGH or (len(g) > 1 and g[0] == "c" and g[1] in HIGH) for r in readings for g in r):
         return "high"
     if all(set(r) == {"e"} for r in readings):
         return "e"

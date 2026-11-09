@@ -13,18 +13,21 @@ Measure   None: counts of variants and decompositions, the distribution of the f
 Null      None by design: a catalogue to read, no verdict.
 Control   tests/box/wheel/test_envelope.py on real items of the wheel (ytaipom = yt of yty ring 1 place 21 + ...,
           daiin a whole item of ring 3 and d + aiin, ain not a whole item, f only in quarters 1-2 and p in 3-4,
-          sh + sh + dar three whole items in the wheel mode, cthor the whole item tchor read as a ligature, the
-          opener on row place 16, the bench mode reproducing the catalogue of 1 Nov exactly, every decomposition
-          spells its variant, every word of the four pages decomposed or listed).
+          sh + sh + dar three whole items in the wheel mode, a word with cth not decomposed with cth off the wheel,
+          cthor the whole item tchor read as a ligature and the opener on row place 16 in wheel_before_9nov, the
+          bench mode reproducing the catalogue of 1 Nov exactly, every decomposition spells its variant, every word
+          of the four pages decomposed or listed).
 Merged    word and item through the same function (box.wheel.envelope.unit_options) in one of its modes: wheel (the
-          default: sh and ch signs of the wheel; a bench gallows read as the canon, the opener or a ligature,
-          flagged) and bench (the canon: ch = e e, a bench = e + sign + e, sh = the bench with s, r, d or y). A run
+          default: sh, ch and a bench gallows signs as written, a bench gallows off the wheel), wheel_before_9nov
+          (a bench gallows read as the canon, the opener or a ligature, flagged) and bench (the canon before 7 Nov:
+          ch = e e, a bench = e + sign + e, sh = the bench with s, r, d or y). A run
           of i outside the a family is one i; the a family is one sign but a piece may end inside it (flagged).
           k/t, f/p and r/s are never merged. No grouping of rings into discs.
 Text      f49v, f58r, f85r1: his reading, the text of paragraphs (box.sources.page); f66r: the 32 lines of text from
           his reading on paper of 11 Oct (box.sources.f66r.lines("paper")), without the columns.
 
-Output    in data/results/2026-11-01_envelope_catalog/ the wheel mode, in its bench/ the bench mode:
+Output    in data/results/2026-11-01_envelope_catalog/ the wheel mode, in its bench/ and wheel_before_9nov/ the other
+          modes (the readings of benches compared in wheel_before_9nov, where a bench has readings):
           <page>_envelope.tsv   one row per decomposition (the source of truth; joins to the locations by piece)
           <page>_envelope.txt   readable: the lines of the page, under every word its cheapest decompositions,
                                 pieces of two letters and more with their places inline, single letters in a legend
@@ -59,6 +62,7 @@ from box.wheel.envelope import Decomposition
 
 OUT = Path("results/2026-11-01_envelope_catalog")
 BENCH_FOLDER = "bench"
+FOLDERS = {"bench": BENCH_FOLDER, envelope.SPLIT_MODE: envelope.SPLIT_MODE}
 SHOWN = 12
 LARGEST = 10
 INPUT_RINGS = tuple(ring for ring in envelope.RINGS if ring != wheel.ROW_RING)
@@ -112,7 +116,7 @@ def main() -> None:
     totals = {}
     summaries = {}
     for mode in (envelope.MODE, *(mode for mode in envelope.MODES if mode != envelope.MODE)):
-        out = args.out if mode == envelope.MODE else args.out / BENCH_FOLDER
+        out = args.out if mode == envelope.MODE else args.out / FOLDERS[mode]
         print(f"\nMODE {mode} -> {out}")
         summaries[mode] = write_mode(mode, args.pages, out)
         totals[mode] = summaries[mode]["total"]
@@ -124,7 +128,7 @@ def main() -> None:
     write_summary(args.out, summary)
     print_comparison(summary)
     print("files:")
-    for folder in (args.out, args.out / BENCH_FOLDER):
+    for folder in (args.out, *(args.out / folder for folder in FOLDERS.values())):
         for path in sorted(folder.glob("*_envelope.*")) + [
             folder / "envelope_locations.tsv",
             folder / "envelope_summary.json",
@@ -471,7 +475,7 @@ def wheel_summary(mode: str) -> dict:
             for sign, items in sorted(signs.items())
         ],
     }
-    if mode == "wheel":
+    if mode == envelope.SPLIT_MODE:
         out["openers"] = [location.shown() for location in pieces.locations((envelope.OPENER,))]
     return out
 
@@ -564,7 +568,7 @@ def mean_of(values: list[int | None]) -> float | None:
 
 def bench_summary(pages: list[str]) -> dict:
     """
-    Words with a bench gallows in the wheel mode: per reading (canon, opener, ligature X-first, X-last) how many
+    Words with a bench gallows in wheel_before_9nov (the wheel mode has no reading of a bench): per reading (canon, opener, ligature X-first, X-last) how many
     decompose with every bench of the word in that reading and with how few pieces, which reading reaches the
     word's fewest pieces; with ring 2 an output and an input only.
     """
@@ -573,7 +577,7 @@ def bench_summary(pages: list[str]) -> dict:
         words = [
             word
             for page in pages
-            for word in envelope.catalog(page, envelope.MODE, rings).words()
+            for word in envelope.catalog(page, envelope.SPLIT_MODE, rings).words()
             if any(variant.readings for variant in word.variants)
         ]
         rows = []

@@ -46,14 +46,20 @@ def test_sh_none_keeps_the_glyph_and_another_sign_fails_loud():
         canon.to_wheel(word, sh="k")
 
 
-def test_the_units_alphabet_keeps_the_a_family_whole_and_reads_a_bare_c_as_a_begun_bench():
+def test_the_units_alphabet_keeps_the_a_family_whole_and_a_bench_gallows_one_unit_as_written():
     assert canon.unit_readings("daiin") == [(("d",),), (("aiin",),)]
     assert canon.unit_readings("oiiry") == [(("o",),), (("i",),), (("r",),), (("y",),)]
-    assert canon.unit_readings("ctol")[0] == (("e", "t"), ("t", "e", "e"), ("e", "t", "e"), ("e", "e", "t"))
+    assert canon.unit_readings("ctol")[0] == (("ct",),)
+    assert canon.unit_readings("chcthy") == [(("ch",),), (("cth",),), (("y",),)]
+    assert canon.unit_readings("cfh", merge_pf=True) == [(("cfh",),)]
     assert canon.unit_readings("col")[0] == (("e",),)
-    assert canon.unit_readings("cthfo", ("tee",)) == [(("t", "e", "e"),), (("f",),), (("o",),)]
-    assert canon.unit_readings("cthfo", ("tee",), merge_pf=True)[1] == (("p",),)
-    assert canon.unit_readings("cfh", ("tee",), merge_pf=True) == [(("p", "e", "e"),)]
+
+
+def test_bench_split_reads_a_bench_gallows_as_e_the_gallows_e_and_a_bare_c_before_one_as_a_begun_bench():
+    assert canon.unit_readings("ctol", bench_split=True)[0] == (("e", "t"), ("t", "e", "e"), ("e", "t", "e"), ("e", "e", "t"))
+    assert canon.unit_readings("cthfo", ("tee",), bench_split=True) == [(("t", "e", "e"),), (("f",),), (("o",),)]
+    assert canon.unit_readings("cthfo", ("tee",), merge_pf=True, bench_split=True)[1] == (("p",),)
+    assert canon.unit_readings("cfh", ("tee",), merge_pf=True, bench_split=True) == [(("p", "e", "e"),)]
     assert canon.unit_readings("shu", ("tee",), sh_bench=True) == [(("s", "e", "e"), ("r", "e", "e"), ("d", "e", "e")), (("an",),)]
     assert canon.unit_readings("shu") == [(("sh",),), (("an",),)]
     assert canon.unit_readings("chu") == [(("ch",),), (("an",),)]

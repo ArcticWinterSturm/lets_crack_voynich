@@ -49,7 +49,8 @@ Scribe    4 % of the letters a LOCAL error: letter machine half a copy error (a 
           gallows, half a run of e one too long or short. Never a slipped turn or a lost step.
 Writer    a machine's units go back through the same reader as the manuscript: the inverse of the reader's first
           reading (X e e with X a gallows -> cXh, s e e -> sh, every other unit as it is), then
-          canon_alphabet.unit_readings with all readings of a bench.
+          canon_alphabet.unit_readings with all readings of a bench. The reader is the one of its runs, a bench
+          gallows split into e X e (bench_split, the reading before 9 Nov 2026): the experiment stands on it.
 
 What RemoteFox said vs what the agent added: RemoteFox said (theory otoceni_po_pismenu) the wheel turns after every
 letter written, not after a word; the key cell is a sign with its occurrences tied (20 Oct); the scribe is a human
@@ -679,7 +680,7 @@ def read_word(written: str) -> Word:
     if written not in _WORDS:
         if len(_WORDS) > WORD_CACHE:
             _WORDS.clear()
-        blocks = canon.unit_readings(written)
+        blocks = canon.unit_readings(written, bench_split=True)
         slots: list[frozenset[str]] = []
         units: list[str] = []
         block_start = []

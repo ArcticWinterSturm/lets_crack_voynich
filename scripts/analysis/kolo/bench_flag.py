@@ -14,7 +14,8 @@ Question  RemoteFox (chat, 1 Nov 2026, after I250): "hm. možná je to prostě .
           next quarter of ring 2 at the bench (a shift of 17 places of the row). (1) and (2) differ only in where X
           comes from, which no letter of the text shows: they are not told apart here.
 Measure   the quarter profile of a stretch of text: every word fragment is decomposed into pieces that stand on the
-          output rings (box.wheel.envelope.index, the wheel mode: sh and ch signs of the wheel), every decomposition
+          output rings (box.wheel.envelope.index in wheel_before_9nov, the wheel mode of its runs: sh and ch signs of
+          the wheel, a bench gallows with its readings; the bench reading of 9 Nov has none), every decomposition
           weighted by its cost to a human (a piece PIECE_COST, a piece that stands only as a cut CUT_COST, a boundary
           inside an a-family sign or a piece only as an a-family cut A_CUT_COST, all as factors e^-cost: the
           catalogue's order fewest pieces, fewest cuts, fewest a-family cuts made soft), summed over all of them by
@@ -222,7 +223,7 @@ def word_units(written: str) -> list[Unit]:
     BENCH (its X); any other unit its first reading spelled into letters (sh, ch one letter each).
     """
     out = []
-    for options in envelope.unit_options(written, "wheel"):
+    for options in envelope.unit_options(written, envelope.SPLIT_MODE):
         if any(option.reading == envelope.LIGATURE_FIRST for option in options):
             out.append(Unit((options[-1].signs[1],), frozenset(), BENCH))
             continue
@@ -483,7 +484,7 @@ TEXTS: dict = {}
 
 def profiler_of(rings: tuple[int, ...]) -> Profiler:
     if rings not in PROFILERS:
-        PROFILERS[rings] = Profiler(envelope.index("wheel", rings))
+        PROFILERS[rings] = Profiler(envelope.index(envelope.SPLIT_MODE, rings))
     return PROFILERS[rings]
 
 
@@ -796,7 +797,7 @@ def item_of(item) -> PlantItem:
     """
     units = []
     for unit in item.units:
-        readings = envelope.unit_readings(unit, "wheel")
+        readings = envelope.unit_readings(unit, envelope.SPLIT_MODE)
         if len(readings) != 1:
             raise ValueError(f"ring {item.ring} place {item.place}: the unit {unit.eva!r} has {len(readings)} readings")
         letters, inner = envelope.spell(readings[0])

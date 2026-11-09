@@ -12,7 +12,7 @@ def test_named_is_the_inverse_of_the_profile_name():
         sources.RS_HOOK,
         sources.Alphabet(bench="mark", merge_pf=True),
         sources.BENCH_BEFORE_7NOV,
-        sources.Alphabet(sh_bench=True, ch_bench=True, sh_letters=SH_BEFORE_26OCT),
+        sources.Alphabet(sh_bench=True, ch_bench=True, sh_letters=SH_BEFORE_26OCT, bench="split"),
     ):
         assert named(alphabet.profile()["name"]) == alphabet
 

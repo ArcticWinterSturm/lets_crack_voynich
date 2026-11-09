@@ -16,12 +16,16 @@ Pieces    every contiguous run of letters of every reading of every item of the 
           ring are what does not change under a turn. A numbered sign (@169;) is one glyph as it is and its item is
           flagged sign; the book never writes one, so it only ever matches itself.
 Modes     word and item go through the same function (unit_options), in one of MODES:
-          wheel  (the default; RemoteFox 1 Nov 2026: "na kole jsou tak je řešit nebudeme a nebudou to ee") the
-                 canon of box.sources (CANON.units: sh and ch signs of the wheel, T139) with the bench readings below;
-                 sh and ch one letter each, matched as they stand on the wheel (sh: r1:17, r3:22,
-                 inside shes, sher, shkeal, sheky, dshdy; ch inside pchchy, ofchey, soefchees, chedaiin, chety,
-                 tchor). A bench gallows (ckh, cth, cph, cfh) has three readings, each flagged on the variant:
-                   canon     e + X + e in the orders tee / ete / eet, as the canon;
+          wheel  (the default; RemoteFox 1 Nov 2026: "na kole jsou tak je řešit nebudeme a nebudou to ee"; 9 Nov:
+                 "nechci cth nadále rozkládat na ete a tak podobně") the canon of box.sources (CANON.units): sh and ch
+                 one letter each, matched as they stand on the wheel (sh: r1:17, r3:22, inside shes, sher, shkeal,
+                 sheky, dshdy; ch inside pchchy, ofchey, soefchees, chedaiin, chety, tchor); a bench gallows (ckh,
+                 cth, cph, cfh) and a bare c before a gallows (ct ...) one letter each as written. No output ring
+                 holds one (the centre's ocfhor holds cfh), so a word with one is not decomposed: off_wheel() names
+                 the sign, nothing stands in for it.
+          wheel_before_9nov  the wheel mode before 9 Nov (box.sources.BENCH_BEFORE_9NOV), kept to reproduce its
+                 runs: a bench gallows has three readings, each flagged on the variant:
+                   canon     e + X + e in the orders tee / ete / eet, as the canon read it before 9 Nov;
                    opener    OPENER + X: the c of the bench is the sign of row place 16 (the data read it e; on
                              images/teorie/f57v_strips_q1.jpg at 34 degrees an open c with a stroke, a started
                              bench), X from anywhere, the closing half of the bench no piece of the wheel. Ring 4
@@ -36,7 +40,7 @@ Modes     word and item go through the same function (unit_options), in one of M
           bench  the reading before 7 Nov (box.sources.BENCH_BEFORE_7NOV, the words and the wheel's items both):
                  ch = e e, a bench gallows = e + X + e in the orders, sh = the bench with s, r, d or y (twelve
                  readings).
-          In both, the a family (aiin, ain, air, ar, al, am ...) is one sign spelled by its glyphs so that a piece
+          In all, the a family (aiin, ain, air, ar, al, am ...) is one sign spelled by its glyphs so that a piece
           may end inside it (RemoteFox: "řez to určitě může být, to pravidlo vzniklo předtím než jsem zjistil že
           je tam třeba "il". to se někde vzít musí."); a boundary inside an a-family sign, on the side of the word
           or of the item, is an a-family cut and is counted. k and t, f and p, r and s stay apart: f stands on the
@@ -44,7 +48,8 @@ Modes     word and item go through the same function (unit_options), in one of M
           the rest of the canon.
 Variants  every EVA spelling of a word (his {a|b}, {r|s} ...) times every reading of its units; the same letters with
           the same a-family signs and the same joined spans once, under the first spelling that gives them. A glyph
-          ZL could not read (his _, EVA ?) is a letter the wheel has not, so such a variant has no decomposition.
+          ZL could not read (his _, EVA ?) or a bench gallows is a letter the wheel has not, so such a variant has no
+          decomposition; Variant.off_wheel() and Envelope.off_wheel name such letters.
 Costs     what a decomposition costs a human (RemoteFox: "musíme brát v úvahu že to používali lidi"): pieces;
           cuts = pieces that stand on the wheel only as a cut of an item, never whole; a-family cuts = boundaries of
           the decomposition inside an a-family sign of the word plus pieces that stand only as an a-family cut of an
@@ -56,6 +61,7 @@ Nothing is capped: count() says how many decompositions a variant has before dec
 
 from __future__ import annotations
 
+import re
 import functools
 import itertools
 from dataclasses import field
@@ -77,15 +83,18 @@ from box.sources.wheel import GlyphItem
 from box.sources.alphabet import Alphabet
 from box.sources.provenance import Source
 from box.sources.alphabet import BENCH_BEFORE_7NOV
+from box.sources.alphabet import BENCH_BEFORE_9NOV
 
 RINGS = (1, 2, 3, 4)
 ALL_RINGS = (1, 2, 3, 4, wheel.CENTRE_RING, wheel.OUTSIDE_RING)
 PAGES = ("f49v", "f58r", "f85r1", "f66r")
 PAPER_PAGE = "f66r"
-MODES = ("wheel", "bench")
+MODES = ("wheel", "wheel_before_9nov", "bench")
 MODE = "wheel"
-ALPHABETS: dict[str, Alphabet] = {"wheel": CANON, "bench": BENCH_BEFORE_7NOV}
+SPLIT_MODE = "wheel_before_9nov"
+ALPHABETS: dict[str, Alphabet] = {"wheel": CANON, SPLIT_MODE: BENCH_BEFORE_9NOV, "bench": BENCH_BEFORE_7NOV}
 WHEEL_SIGNS = ("sh", "ch")
+BENCH_UNIT = re.compile(r"c[ktpf]h?")
 OPENER = "c"
 OPENER_ROW_PLACE = 16
 OPENER_RING_4 = (4, 8)
@@ -122,7 +131,7 @@ def unit_options(eva: str, mode: str = MODE) -> tuple[tuple[Option, ...], ...]:
         raise ValueError(f"mode is one of {MODES}, not {mode!r}")
 
     canon = ALPHABETS[mode].units(eva)
-    if mode == "bench":
+    if mode != SPLIT_MODE:
         return tuple(tuple(Option(reading) for reading in unit) for unit in canon)
 
     units = UNIT.findall(eva)
@@ -175,7 +184,7 @@ def reading_class(reading: str) -> str:
 @functools.cache
 def index(mode: str = MODE, rings: tuple[int, ...] = RINGS) -> Index:
     """
-    Every piece of the output rings to the places it stands at (cached); in the wheel mode also the opener. The
+    Every piece of the output rings to the places it stands at (cached); in SPLIT_MODE also the opener. The
     centre (wheel.CENTRE_RING) and dairal (wheel.OUTSIDE_RING) may be asked for too (ALL_RINGS; the thread used them
     in I290: arkaldy, dair), the catalogue leaves them out.
 
@@ -193,7 +202,7 @@ def index(mode: str = MODE, rings: tuple[int, ...] = RINGS) -> Index:
         for item in wheel.glyphs(ring, ALPHABETS[mode]):
             for reading in item_readings(item, mode):
                 add_runs(found, item, reading, quarters)
-    if mode == "wheel":
+    if mode == SPLIT_MODE:
         add_openers(found, rings, quarters)
 
     return Index({piece: tuple(sorted(places.values(), key=Location.order)) for piece, places in found.items()})
@@ -241,8 +250,8 @@ def unit_readings(unit: Unit, mode: str) -> tuple[tuple[str, ...], ...]:
 
 def spell(alternative: tuple[str, ...]) -> tuple[list[str], set[int]]:
     """
-    One reading of one unit as letters and the boundaries inside it that cut an a-family sign; sh and ch are one
-    letter each.
+    One reading of one unit as letters and the boundaries inside it that cut an a-family sign; sh, ch and a bench
+    gallows read as a unit (cth, ct) are one letter each.
 
     Raises:
         ValueError: A unit of more than one character that is not an a-family sign or a sign of the wheel.
@@ -250,7 +259,7 @@ def spell(alternative: tuple[str, ...]) -> tuple[list[str], set[int]]:
     letters: list[str] = []
     inner: set[int] = set()
     for sign in alternative:
-        if sign in WHEEL_SIGNS:
+        if sign in WHEEL_SIGNS or BENCH_UNIT.fullmatch(sign):
             letters.append(sign)
             continue
         if len(sign) > 1:
@@ -265,8 +274,8 @@ def spell(alternative: tuple[str, ...]) -> tuple[list[str], set[int]]:
 def letter_arcs(item: GlyphItem, unit: Unit, letters: list[str]) -> list[tuple[float, float, int, int]]:
     """
     The arc and the glyphs (first, last + 1) of every letter of a unit: a glyph each where the letters are the
-    glyphs one to one (ch as e e, an a-family sign, a plain letter), else the arc of the whole unit (a bench gallows
-    read k e e, sh, ch as one letter, a run of i, a numbered sign).
+    glyphs one to one (ch as e e, an a-family sign, a plain letter), else the arc of the whole unit (a bench gallows,
+    read k e e or as one letter, sh, ch as one letter, a run of i, a numbered sign).
     """
     first, last = unit.glyphs
     covered = item.glyphs[first:last]
@@ -452,6 +461,17 @@ def catalog(page: str, mode: str = MODE, rings: tuple[int, ...] = RINGS) -> Page
     return PageEnvelope(page, lines[0][0].source, found, mode, rings)
 
 
+def off_wheel(variants: tuple[Variant, ...]) -> tuple[str, ...]:
+    """
+    The letters no output ring holds when every variant holds one, the variants' in turn (the word is not written
+    because of them: a sign off the wheel); () when some variant has none (it is written, or not for another reason).
+    """
+    found = [variant.off_wheel() for variant in variants]
+    if not found or not all(found):
+        return ()
+    return tuple(dict.fromkeys(letter for letters in found for letter in letters))
+
+
 def render(letters: tuple[str, ...] | str) -> str:
     """Letters as text, a numbered sign as (169) the way his readings write it."""
     return "".join(
@@ -635,6 +655,11 @@ class Variant:
         """The bench readings of the variant joined by ', ' ("" without a bench)."""
         return ", ".join(self.readings)
 
+    def off_wheel(self) -> tuple[str, ...]:
+        """The letters of the variant no output ring holds (a bench gallows, an unread glyph): no decomposition then."""
+        pieces = index(self.mode, self.rings)
+        return tuple(dict.fromkeys(letter for letter in self.letters if not pieces.locations((letter,))))
+
     def count(self) -> int:
         """The number of decompositions, without listing them."""
         size = len(self.letters)
@@ -696,6 +721,11 @@ class Envelope:
     @property
     def decomposable(self) -> bool:
         return any(variant.fewest() is not None for variant in self.variants)
+
+    @property
+    def off_wheel(self) -> tuple[str, ...]:
+        """The letters off the wheel that keep the word from being written (off_wheel of its variants)."""
+        return off_wheel(self.variants)
 
     def fewest(self) -> int | None:
         found = [least for variant in self.variants if (least := variant.fewest()) is not None]

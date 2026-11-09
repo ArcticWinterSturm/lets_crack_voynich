@@ -4,7 +4,7 @@ from box import sources
 from box.language import seam_table
 from box.sources.alphabet import SH_BEFORE_26OCT
 
-NINE = sources.Alphabet(sh_bench=True, ch_bench=True, sh_letters=SH_BEFORE_26OCT)
+NINE = sources.Alphabet(sh_bench=True, ch_bench=True, sh_letters=SH_BEFORE_26OCT, bench="split")
 
 
 def test_a_family_is_one_ending_and_one_last_unit():
@@ -46,9 +46,10 @@ def test_rs_hook_splits_bare_r_but_not_the_a_family():
     assert hooked.features("qokar")["last"] == {"ar": 1.0}
 
 
-def test_k_and_t_stay_apart():
-    first = seam_table.Reader(sources.CANON).features("cthy")["first"]
+def test_k_and_t_stay_apart_and_a_bench_gallows_is_one_sign():
+    first = seam_table.Reader(sources.BENCH_BEFORE_9NOV).features("cthy")["first"]
     assert "t" in first and "k" not in first
+    assert set(seam_table.Reader(sources.CANON).features("cthy")["first"]) == {"cth"}
 
 
 def test_groups_are_runs_of_marks_read_round_the_ring():

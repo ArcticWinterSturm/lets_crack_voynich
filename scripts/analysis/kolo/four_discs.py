@@ -148,7 +148,11 @@ def page_lines(page: str) -> list[list[sources.Word]]:
 
 
 def slots_of(words: list[sources.Word], grouping: str, line: int, cuts: frozenset[str] = thread.PROTOTYPE_CUTS) -> list[moves.Slot]:
-    return [moves.Slot(w.written, moves.shapes_of(envelope.decompose(w).variants, grouping, cuts), line) for w in words]
+    out = []
+    for w in words:
+        variants = envelope.decompose(w).variants
+        out.append(moves.Slot(w.written, moves.shapes_of(variants, grouping, cuts), line, off_wheel=envelope.off_wheel(variants)))
+    return out
 
 
 def walk(args: argparse.Namespace) -> None:
@@ -238,7 +242,7 @@ def walk_line(words: list[sources.Word], number: int, grouping: str, holds: bool
             for d in solution.turned_before(k):
                 print(f"   -- disc {d + 1} turns {moves.turn_text(solution.turn_of(k, d))}")
         if shape is None:
-            print(f"{k + 1:2d} {slot.written:14s} NOT SPELLED from one position (no shape)")
+            print(f"{k + 1:2d} {slot.written:14s} NOT SPELLED: " + (f"a sign off the wheel ({', '.join(slot.off_wheel)})" if slot.off_wheel else "from one position (no shape)"))
             continue
         print(f"{k + 1:2d} {slot.written:14s} {shape.describe()}  [{shape.order(grouping)}]")
         state = moves.wheel_state(tuple(moves.middle(part) for part in segments[k]), grouping)

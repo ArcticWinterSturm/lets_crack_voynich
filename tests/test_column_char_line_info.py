@@ -5,6 +5,7 @@ import numpy as np
 
 from box.sources.alphabet import CANON
 from box.sources.alphabet import BENCH_BEFORE_7NOV
+from box.sources.alphabet import BENCH_BEFORE_9NOV
 from analysis.f66r import column_char_line_info as cc
 
 
@@ -25,13 +26,14 @@ def test_a_unit_is_one_value_whatever_reading_of_it():
     assert cc.key_of(BENCH_BEFORE_7NOV.units("sh")[0]) == "dee|eer|ees|eey"  # 26 Oct: sh is also the bench with y
     assert cc.key_of(BENCH_BEFORE_7NOV.units("ch")[0]) == "ee"
     assert cc.key_of(CANON.units("sh")[0]) == "sh" and cc.key_of(CANON.units("ch")[0]) == "ch"
-    assert cc.key_of(CANON.units("cth")[0]) == "eet"
+    assert cc.key_of(CANON.units("cth")[0]) == "cth"
+    assert cc.key_of(BENCH_BEFORE_9NOV.units("cth")[0]) == "eet"
 
 
 def test_core_and_frames_of_a_word():
     assert cc.features_of(CANON.units("qokeedy")) == {"front": "q o", "back": "d y", "core": "k2"}
     assert cc.features_of(CANON.units("daiin"))["core"] == "none"
-    assert cc.features_of(CANON.units("cthy"))["core"] == "tb2"
+    assert cc.features_of(BENCH_BEFORE_9NOV.units("cthy"))["core"] == "tb2"
 
 
 def test_null_draws_permute_glyphs_only_inside_their_page():
