@@ -852,17 +852,14 @@ class TieBook:
 
     def __init__(self, rule: str) -> None:
         self.rule = rule
-        self.raw: dict[tuple, list[thread.Composition]] = {}
         self.ties: dict[tuple, moves.Ties] = {}
 
     def variants(self, spellings: tuple[str, ...]) -> tuple[envelope.Variant, ...]:
         return envelope.decompose_spellings(spellings, rings=thread.RINGS)
 
     def found(self, spellings: tuple[str, ...], grouping: str, side: str, rule: str | None = None) -> list[thread.Composition]:
-        key = (spellings, grouping, side, rule or self.rule)
-        if key not in self.raw:
-            self.raw[key] = thread.greedy(self.variants(spellings), side, grouping=grouping, ties=rule or self.rule)
-        return self.raw[key]
+        """Computed afresh every time: the compositions of thousands of drawn plant words do not stay in memory."""
+        return thread.greedy(self.variants(spellings), side, grouping=grouping, ties=rule or self.rule)
 
     def of(self, spellings: tuple[str, ...], grouping: str, side: str) -> moves.Ties:
         key = (spellings, grouping, side)
@@ -1089,12 +1086,12 @@ def lazy_crack_reason(book: TieBook, spellings: tuple[str, ...], grouping: str, 
 def print_cracks(text: Text, book: TieBook) -> None:
     print(f"\n## cracks (left; no tie under the grouping), word: reason")
     for grouping in LAZY_GROUPINGS:
-        found = collections.Counter(w for w, s in text.words() if not book.found(s, grouping, thread.LEFT))
+        found = collections.Counter(w for w, s in text.words() if not book.of(s, grouping, thread.LEFT).readings)
         print(f"   {grouping:8s} {sum(found.values())} words: {', '.join(f'{w}' + (f' x{c}' if c > 1 else '') for w, c in found.most_common())}")
     print(f"   reasons under {PLANTED}:")
     seen = set()
     for written, s in text.words():
-        if s in seen or book.found(s, PLANTED, thread.LEFT):
+        if s in seen or book.of(s, PLANTED, thread.LEFT).readings:
             continue
         seen.add(s)
         print(f"      {written}: {lazy_crack_reason(book, s, PLANTED, thread.LEFT)}")
