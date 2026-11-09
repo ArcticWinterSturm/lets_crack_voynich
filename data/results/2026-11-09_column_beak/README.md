@@ -1,5 +1,22 @@
 # The column of f66r as the setting of the beak (9 Nov 2026)
 
+```toml
+jmeno = "column_beak"
+datum = 2026-11-09
+co = "Sloupec f66r jako nastavení zobáčku na začátku řádku: šest ukazatelů (zobáčky r1, r3, r4 na řadu, nit na řadě, zobáčky r3, r4 na prstenec 1), chamtivý čtenář (`thread.greedy`, remízy lazy / row = A3), vydržení se dvěma svázanými stojícími disky (`moves.hold`), cíl = buňka; plant P-drž / P-volný a síla přes 10 semínek"
+otazka = "Říká znak sloupce vedle řádku, kam míří zobáček na začátku řádku, a vydrží to nastavení do řádku dál než nastavení na jiné písmeno?"
+mira = "Pořadí sloupce mezi cíli téže úrovně (18 písmen řady, 10 značek prstence 1) podle počtu slov, která nastavení od začátku řádku napíše; průměr přes řádky"
+nula = "Cíle sloupce zamíchané mezi řádky, kterých se ukazatel týká (1 000 losů, síla 10 000)"
+kontrola = "Plant P-drž prošel u 10 z 12 kombinací (ne 1:row, 3:lazy), s rozlišením 5: 4:lazy, 4:row, 5:lazy, 5:row, 6:lazy; síla přes 10 semínek 1,00 / 1,00 / 1,00 / 0,90 / 0,90"
+skript = "scripts/analysis/kolo/four_discs.py column (plant, power, f66r), moduly scripts/box/wheel/thread.py a moves.py"
+commit = "f2f5b642"
+verdikt = "ne"
+vysledek = "Sloupec nastavení zobáčku nenese: u všech pěti kombinací s verdiktem p zleva 0,36 / 0,83 / 0,50 / 0,58 / 0,36 při síle ≥ 0,8. Dvojice r1 + r3/r4 na rukopisu nevydrží u žádného cíle víc než 2–3 slova (plant 8+): disky se mezi slovy točí. Anomálie ř. 21 a 26. Varianta nit se hýbe (bod 7) běží"
+fakta = []
+data_v_gitu = true
+vyplneno = "ručně (subagentka (a), 9. 11. 2026; zápis do FAKTA až po smyčce)"
+```
+
 Task `zadani_sloupec_zobacek` of 9 Nov 2026 (path (a) after his "nevím. asi oboje?") with its addenda of 18:24 and 19:01
 and Fable's clarification of 19:05. The question: does the sign of the column beside a line of f66r tell where the
 beak points at the start of the line? The reader knows the decomposition (greedy) and reads the setting from the
