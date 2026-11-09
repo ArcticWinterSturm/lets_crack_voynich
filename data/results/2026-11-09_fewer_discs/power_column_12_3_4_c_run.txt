@@ -1,0 +1,107 @@
+# power of the plant under 12|3|4 (point 5; the mapping of (a)'s second addendum): 6:row:moving, 2:lazy:strict, 3:lazy:strict; seeds 3000..3009, 10000 draws of the null each; word lengths of his lines (remotefox/cteni/f66r.txt)
+# fixed before the run: a seed passes at p < 0.01 from the left with the mirror the same way; strict on P-hold, the variant on P-hold thread; power = share of seeds that pass; a negative result on the manuscript is 'no' at >= 0.8, 'weak' at 0.5-0.8, 'without power' below 0.5
+
+## 6:row:moving beak r4 -> r1 under 12|3|4, ties row, P-hold thread: 18 lines with a target
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r4 -> r1    row   left      18  0.074  0.433  0.0001    8.67   8.7    2.3/10       0.23   1.00/0.36  [seed 3000]
+beak r4 -> r1    row   right     18  0.093  0.430  0.0001    8.33   8.3    2.7/10       0.23   1.00/0.36  [seed 3000]
+   [seed 3000] 156 words; the reader kept 3450 of 7793 drawn words (0.44), returns the planted cuts for 0.98 of the written words (slips included); passes; 18 s
+beak r4 -> r1    row   left      18  0.096  0.447  0.0001    8.67   8.7    2.7/10       0.27   1.00/0.32  [seed 3001]
+beak r4 -> r1    row   right     18  0.127  0.462  0.0001    8.00   8.0    3.3/10       0.29   1.00/0.38  [seed 3001]
+   [seed 3001] 156 words; the reader kept 3150 of 8190 drawn words (0.38), returns the planted cuts for 0.97 of the written words (slips included); passes; 15 s
+beak r4 -> r1    row   left      18  0.059  0.423  0.0001    8.56   8.6    2.1/10       0.20   1.00/0.24  [seed 3002]
+beak r4 -> r1    row   right     18  0.086  0.428  0.0001    8.06   8.1    2.6/10       0.19   0.94/0.22  [seed 3002]
+   [seed 3002] 156 words; the reader kept 3120 of 7869 drawn words (0.40), returns the planted cuts for 0.96 of the written words (slips included); passes; 19 s
+beak r4 -> r1    row   left      18  0.090  0.422  0.0001    8.67   8.7    2.6/10       0.26   1.00/0.46  [seed 3003]
+beak r4 -> r1    row   right     18  0.127  0.434  0.0001    7.89   8.1    3.2/10       0.22   0.94/0.43  [seed 3003]
+   [seed 3003] 156 words; the reader kept 3359 of 7900 drawn words (0.43), returns the planted cuts for 0.97 of the written words (slips included); passes; 14 s
+beak r4 -> r1    row   left      18  0.052  0.420  0.0001    8.67   8.7    1.9/10       0.19   1.00/0.32  [seed 3004]
+beak r4 -> r1    row   right     18  0.052  0.421  0.0001    8.11   8.1    1.9/10       0.17   1.00/0.32  [seed 3004]
+   [seed 3004] 156 words; the reader kept 3275 of 7614 drawn words (0.43), returns the planted cuts for 0.97 of the written words (slips included); passes; 20 s
+beak r4 -> r1    row   left      18  0.049  0.421  0.0001    8.67   8.7    1.9/10       0.19   1.00/0.39  [seed 3005]
+beak r4 -> r1    row   right     18  0.080  0.444  0.0001    7.39   7.8    2.4/10       0.16   0.94/0.33  [seed 3005]
+   [seed 3005] 156 words; the reader kept 2909 of 8049 drawn words (0.36), returns the planted cuts for 0.97 of the written words (slips included); passes; 23 s
+beak r4 -> r1    row   left      18  0.040  0.428  0.0001    8.67   8.7    1.7/10       0.17   1.00/0.29  [seed 3006]
+beak r4 -> r1    row   right     18  0.046  0.428  0.0001    8.00   8.0    1.8/10       0.16   1.00/0.29  [seed 3006]
+   [seed 3006] 156 words; the reader kept 3061 of 7500 drawn words (0.41), returns the planted cuts for 0.96 of the written words (slips included); passes; 19 s
+beak r4 -> r1    row   left      18  0.068  0.418  0.0001    8.67   8.7    2.2/10       0.22   1.00/0.37  [seed 3007]
+beak r4 -> r1    row   right     18  0.086  0.419  0.0001    8.06   8.1    2.6/10       0.21   1.00/0.37  [seed 3007]
+   [seed 3007] 156 words; the reader kept 3282 of 8165 drawn words (0.40), returns the planted cuts for 0.97 of the written words (slips included); passes; 17 s
+beak r4 -> r1    row   left      18  0.096  0.438  0.0001    8.67   8.7    2.7/10       0.27   1.00/0.38  [seed 3008]
+beak r4 -> r1    row   right     18  0.102  0.436  0.0001    8.22   8.2    2.8/10       0.27   1.00/0.38  [seed 3008]
+   [seed 3008] 156 words; the reader kept 3355 of 7816 drawn words (0.43), returns the planted cuts for 0.94 of the written words (slips included); passes; 13 s
+beak r4 -> r1    row   left      18  0.123  0.437  0.0001    7.78   7.8    3.2/10       0.26   0.94/0.46  [seed 3009]
+beak r4 -> r1    row   right     18  0.099  0.441  0.0001    8.39   8.4    2.8/10       0.26   1.00/0.46  [seed 3009]
+   [seed 3009] 156 words; the reader kept 3278 of 8339 drawn words (0.39), returns the planted cuts for 0.95 of the written words (slips included); passes; 18 s
+   power 6:row:moving: 1.00 of 10 seeds pass, median p from the left 0.0001
+
+## 2:lazy:strict beak r3 -> row under 12|3|4, ties lazy, P-hold: 27 lines with a target
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r3 -> row   lazy  left      27  0.330  0.502  0.0001    8.11   8.4   12.0/18       0.58   1.00/0.94  [seed 3000]
+beak r3 -> row   lazy  right     27  0.363  0.500  0.0001    6.48   6.9   12.4/18       0.36   0.96/0.91  [seed 3000]
+   [seed 3000] 243 words; the reader kept 7929 of 9425 drawn words (0.84), returns the planted cuts for 0.95 of the written words (slips included); passes; 52 s
+beak r3 -> row   lazy  left      27  0.246  0.492  0.0001    8.56   8.6    9.4/18       0.45   1.00/0.97  [seed 3001]
+beak r3 -> row   lazy  right     27  0.317  0.497  0.0001    6.33   6.4   11.7/18       0.35   1.00/0.96  [seed 3001]
+   [seed 3001] 243 words; the reader kept 8001 of 9406 drawn words (0.85), returns the planted cuts for 0.96 of the written words (slips included); passes; 39 s
+beak r3 -> row   lazy  left      27  0.242  0.512  0.0001    8.59   8.6    9.2/18       0.45   1.00/0.91  [seed 3002]
+beak r3 -> row   lazy  right     27  0.353  0.506  0.0001    5.74   6.5   11.8/18       0.25   0.96/0.88  [seed 3002]
+   [seed 3002] 243 words; the reader kept 8085 of 9662 drawn words (0.84), returns the planted cuts for 0.94 of the written words (slips included); passes; 31 s
+beak r3 -> row   lazy  left      27  0.312  0.499  0.0001    8.74   8.7   11.6/18       0.61   1.00/0.92  [seed 3003]
+beak r3 -> row   lazy  right     27  0.347  0.502  0.0001    6.48   6.9   12.3/18       0.34   0.96/0.90  [seed 3003]
+   [seed 3003] 243 words; the reader kept 7721 of 9317 drawn words (0.83), returns the planted cuts for 0.94 of the written words (slips included); passes; 38 s
+beak r3 -> row   lazy  left      27  0.260  0.490  0.0001    8.70   9.0    9.8/18       0.51   1.00/0.86  [seed 3004]
+beak r3 -> row   lazy  right     27  0.260  0.483  0.0001    6.78   7.2    9.6/18       0.40   1.00/0.84  [seed 3004]
+   [seed 3004] 243 words; the reader kept 8135 of 9444 drawn words (0.86), returns the planted cuts for 0.99 of the written words (slips included); passes; 29 s
+beak r3 -> row   lazy  left      27  0.325  0.496  0.0001    8.67   8.7   12.0/18       0.66   1.00/0.92  [seed 3005]
+beak r3 -> row   lazy  right     27  0.339  0.486  0.0001    7.30   7.5   11.9/18       0.48   1.00/0.92  [seed 3005]
+   [seed 3005] 243 words; the reader kept 7801 of 9260 drawn words (0.84), returns the planted cuts for 0.97 of the written words (slips included); passes; 51 s
+beak r3 -> row   lazy  left      27  0.297  0.505  0.0001    8.07   9.0   10.7/18       0.50   0.96/0.92  [seed 3006]
+beak r3 -> row   lazy  right     27  0.361  0.513  0.0001    5.78   7.7   12.3/18       0.33   0.93/0.89  [seed 3006]
+   [seed 3006] 243 words; the reader kept 8011 of 9390 drawn words (0.85), returns the planted cuts for 0.96 of the written words (slips included); passes; 39 s
+beak r3 -> row   lazy  left      27  0.264  0.499  0.0001    8.56   8.6    9.9/18       0.51   0.96/0.90  [seed 3007]
+beak r3 -> row   lazy  right     27  0.249  0.502  0.0001    7.41   7.5    9.4/18       0.38   1.00/0.93  [seed 3007]
+   [seed 3007] 243 words; the reader kept 7942 of 9354 drawn words (0.85), returns the planted cuts for 0.96 of the written words (slips included); passes; 39 s
+beak r3 -> row   lazy  left      27  0.375  0.485  0.0007    8.15   8.6   13.0/18       0.63   1.00/0.94  [seed 3008]
+beak r3 -> row   lazy  right     27  0.400  0.490  0.0066    5.44   6.2   12.9/18       0.31   0.93/0.90  [seed 3008]
+   [seed 3008] 243 words; the reader kept 8065 of 9538 drawn words (0.85), returns the planted cuts for 0.96 of the written words (slips included); passes; 39 s
+beak r3 -> row   lazy  left      27  0.312  0.506  0.0001    8.89   8.9   11.6/18       0.63   1.00/0.94  [seed 3009]
+beak r3 -> row   lazy  right     27  0.318  0.501  0.0001    7.26   7.4   11.7/18       0.48   1.00/0.93  [seed 3009]
+   [seed 3009] 243 words; the reader kept 8280 of 9383 drawn words (0.88), returns the planted cuts for 0.99 of the written words (slips included); passes; 45 s
+   power 2:lazy:strict: 1.00 of 10 seeds pass, median p from the left 0.0001
+
+## 3:lazy:strict beak r4 -> row under 12|3|4, ties lazy, P-hold: 27 lines with a target
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r4 -> row   lazy  left      27  0.302  0.505  0.0001    7.78   8.1   10.4/18       0.48   1.00/0.92  [seed 3000]
+beak r4 -> row   lazy  right     27  0.324  0.505  0.0001    5.26   5.7   11.0/18       0.25   0.93/0.81  [seed 3000]
+   [seed 3000] 243 words; the reader kept 8217 of 9553 drawn words (0.86), returns the planted cuts for 0.94 of the written words (slips included); passes; 34 s
+beak r4 -> row   lazy  left      27  0.290  0.499  0.0001    7.67   7.9   10.7/18       0.44   0.96/0.82  [seed 3001]
+beak r4 -> row   lazy  right     27  0.315  0.505  0.0001    5.78   6.7   11.1/18       0.20   0.96/0.84  [seed 3001]
+   [seed 3001] 243 words; the reader kept 7889 of 9489 drawn words (0.83), returns the planted cuts for 0.96 of the written words (slips included); passes; 33 s
+beak r4 -> row   lazy  left      27  0.257  0.502  0.0001    8.33   8.3    9.7/18       0.41   1.00/0.92  [seed 3002]
+beak r4 -> row   lazy  right     27  0.291  0.508  0.0001    6.19   6.4   10.6/18       0.21   1.00/0.88  [seed 3002]
+   [seed 3002] 243 words; the reader kept 7917 of 9528 drawn words (0.83), returns the planted cuts for 0.97 of the written words (slips included); passes; 60 s
+beak r4 -> row   lazy  left      27  0.191  0.494  0.0001    8.48   8.5    7.5/18       0.39   1.00/0.83  [seed 3003]
+beak r4 -> row   lazy  right     27  0.225  0.503  0.0001    6.19   6.3    8.5/18       0.19   1.00/0.81  [seed 3003]
+   [seed 3003] 243 words; the reader kept 7905 of 9387 drawn words (0.84), returns the planted cuts for 0.95 of the written words (slips included); passes; 43 s
+beak r4 -> row   lazy  left      27  0.154  0.481  0.0001    8.26   8.3    6.2/18       0.31   1.00/0.90  [seed 3004]
+beak r4 -> row   lazy  right     27  0.195  0.481  0.0001    7.04   7.2    7.5/18       0.25   1.00/0.90  [seed 3004]
+   [seed 3004] 243 words; the reader kept 7676 of 9491 drawn words (0.81), returns the planted cuts for 0.97 of the written words (slips included); passes; 66 s
+beak r4 -> row   lazy  left      27  0.263  0.497  0.0001    7.67   7.7    9.9/18       0.42   1.00/0.88  [seed 3005]
+beak r4 -> row   lazy  right     27  0.297  0.491  0.0001    5.78   5.9   10.6/18       0.25   1.00/0.86  [seed 3005]
+   [seed 3005] 243 words; the reader kept 7900 of 9432 drawn words (0.84), returns the planted cuts for 0.95 of the written words (slips included); passes; 37 s
+beak r4 -> row   lazy  left      27  0.361  0.503  0.0001    8.56   8.6   12.6/18       0.65   1.00/0.92  [seed 3006]
+beak r4 -> row   lazy  right     27  0.408  0.500  0.0034    6.26   6.7   13.9/18       0.40   0.96/0.88  [seed 3006]
+   [seed 3006] 243 words; the reader kept 8155 of 9550 drawn words (0.85), returns the planted cuts for 0.98 of the written words (slips included); passes; 43 s
+beak r4 -> row   lazy  left      27  0.291  0.492  0.0001    8.41   8.4   10.9/18       0.54   1.00/0.98  [seed 3007]
+beak r4 -> row   lazy  right     27  0.374  0.492  0.0012    6.41   7.1   12.6/18       0.33   0.93/0.95  [seed 3007]
+   [seed 3007] 243 words; the reader kept 8102 of 9494 drawn words (0.85), returns the planted cuts for 0.96 of the written words (slips included); passes; 43 s
+beak r4 -> row   lazy  left      27  0.236  0.489  0.0001    8.41   9.0    8.8/18       0.43   1.00/0.81  [seed 3008]
+beak r4 -> row   lazy  right     27  0.261  0.486  0.0001    5.44   6.0    9.4/18       0.19   0.96/0.77  [seed 3008]
+   [seed 3008] 243 words; the reader kept 8032 of 9313 drawn words (0.86), returns the planted cuts for 0.96 of the written words (slips included); passes; 38 s
+beak r4 -> row   lazy  left      27  0.353  0.504  0.0001    8.44   8.9   12.4/18       0.61   1.00/0.94  [seed 3009]
+beak r4 -> row   lazy  right     27  0.358  0.502  0.0002    6.41   7.0   12.8/18       0.37   1.00/0.94  [seed 3009]
+   [seed 3009] 243 words; the reader kept 8168 of 9640 drawn words (0.85), returns the planted cuts for 0.96 of the written words (slips included); passes; 33 s
+   power 3:lazy:strict: 1.00 of 10 seeds pass, median p from the left 0.0001
+
+# time 1010 s (one process), peak memory 112 MB
+exit 0

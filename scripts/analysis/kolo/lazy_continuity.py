@@ -325,6 +325,9 @@ def pages(args: argparse.Namespace, book: fd.TieBook) -> None:
             if grouping == PLANTED:
                 found, _ = measures(moves.lazy_read([info.of(s)[0] for _, s in free.words()], moves.disc_count(PLANTED)), free.words(), free.boundaries(), info)
                 print(f"   P-free in the layout of {page} ({said}): " + ", ".join(f"{key} {found[key]:.3f}" for key in KEYS))
+        if page == "f66r":
+            for number in fd.LAZY_LINES:
+                fd.print_lazy_line(text, book, number, PLANTED, thread.LEFT)
         print(f"\n# {page}: {time.time() - started:.0f} s", flush=True)
 
 

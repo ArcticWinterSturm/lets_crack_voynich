@@ -3,18 +3,18 @@
 ```toml
 jmeno = "fewer_discs"
 datum = 2026-11-09
-co = "Méně otočných disků (`12|3|4`, `1|23|4`, `1|2|34`, srovnání `1|2|3|4` a `12|34`): líný čtenář nad chamtivým rozkladem (drž, toč nejméně disků nejmenším tahem), `box.wheel.moves.lazy_read`; plant P-krok (mezi slovy jeden disk o čtvrtku) a P-volný"
-otazka = "Jde stav kola (který disk se mezi slovy otočil a o kolik) číst ze samotného textu, když se točí méně disků?"
-mira = "Obnova zasazeného tahu po použitích disku (brána ≥ 0,8), čitelnost řádku, tahy na mezerách proti zlomům, velikosti tahů"
-nula = "Slova zamíchaná v řádku, řádky zamíchané po stránce, slova rozdaná po stránce, oblouky pootočené po typech slov (200 losů)"
-kontrola = "Plant P-krok pod 12|3|4 neprošel: obnova po zasazeném tahu 29/178 (lazy) a 64/157 (row, A3); P-volný prošel (čitelnost 0,048 / 0,024)"
-skript = "scripts/analysis/kolo/four_discs.py lazy, modul scripts/box/wheel/moves.py"
-commit = "b2bf1044"
-verdikt = "kontrola neprošla"
-vysledek = "Líný čtenář tahy nevrátí ani na zasazeném textu: jiná kopie téhož kusu na tomtéž disku je skoro vždy blíž než zasazená (ztráta ve velikosti tahu, ne v nehnutém disku). Rukopis neměřen. Bod 5 (sloupec pod třemi díly) běží dál"
+co = "Méně otočných disků (`12|3|4`, `1|23|4`, `1|2|34`): kolo 1 líný čtenář nad chamtivým rozkladem a brána obnovy tahů; kolo 2 (19:52) sloupec f66r jako nastavení zobáčku pod třemi díly (přísně i „nit se hýbe“) a souvislost řádku a zlomy pro líného čtenáře na f66r a f58r"
+otazka = "Jde stav kola číst ze samotného textu, když se točí méně disků; a nastaví sloupec f66r zobáček na začátku řádku pod třemi díly?"
+mira = "Kolo 1: obnova zasazeného tahu. Kolo 2: vydržení nastavení ze sloupce (pořadí cíle sloupce mezi cíli úrovně, přísně a varianta (i)/(ii)); slova bez tahu rozložená na opakování / sdílený kus / ostatní (γ); kontrast zlom řádku a odstavce proti mezeře"
+nula = "Sloupec zamíchaný mezi řádky (1 000 / 10 000 losů); slova zamíchaná v řádku, řádky zamíchané po stránce, druhy mezer permutované (200 / 2 000 losů); pro (i) slova rozdaná po stránce"
+kontrola = "Kolo 2: plant sloupce pod 12|3|4 prošel u 12 ze 13 kombinací, síla 1,0 (10 semínek); souvislost na P-krok síla 1,0, ale γ bez síly (0,1 / 0,0); zlom řádku proti mezeře síla 0,7 (lazy) / 1,0 (row)"
+skript = "scripts/analysis/kolo/column_three_discs.py, scripts/analysis/kolo/lazy_continuity.py, modul scripts/box/wheel/moves.py (kolo 1 four_discs.py lazy)"
+commit = "c2121e8b"
+verdikt = "ne"
+vysledek = "Pod 12|3|4 sloupec f66r zobáček nenastavuje: u všech ukazatelů a měr ne při síle 1,0, nastavení drží 1,4 až 1,9 slova. Souvislost řádku a zlomy na f66r i f58r na úrovni zamíchaných slov (bez tahu 0,076 proti 0,087). Na plantu se stav ukazuje hlavně jako opakování a sdílený kus (α, β), takže γ stav nevidí"
 fakta = []
 data_v_gitu = true
-vyplneno = "ručně (controller, 9. 11. 2026, z hlášení subagentky (b); zápis do FAKTA až po smyčce)"
+vyplneno = "ručně (controller, 9. 11. 2026, z hlášení subagentky (b); kolo 2 doplnila subagentka mene_disku2; zápis do FAKTA až po smyčce)"
 ```
 
 Task: `zadani_mene_disku_2026-11-09`, path (b) of his answer "nevím. asi oboje?" (9 Nov ~18:05, controller's chat), with the
@@ -22,8 +22,160 @@ addendum after Fable's review (18:24) and its refinement (the gate counted by us
 `scripts/analysis/kolo/four_discs.py lazy`; reader: `box.wheel.moves.lazy_read`; ties: `box.wheel.thread.greedy`
 (`ties=lazy` every tie, `ties=row` A3: single letters only from the row, after the greedy key).
 
-**Status: the plant gate failed under both rules of ties. The manuscript (f66r, f58r) is not run: the brief says the measure
-is rebuilt first, and the manuscript also waits for `lavice_znak`.**
+**Status: round 2 (Opus 19:52, Fable 19:55) is done: point 5 (the column of f66r under three discs) and the manuscript
+(continuity of the line, breaks). Round 1 (points 1-3, the recovery gate failed) stands below it unchanged.**
+
+# Round 2 (19:52): the column under three discs, and the manuscript
+
+Text: his reading through `box.sources.page` (`remotefox/cteni/f66r.txt`, `f58r.txt`) on `main` with `lavice_znak` merged
+(`19d19829`): a bench gallows (`cth`, `ckh`, `cph`) is one sign, no ring holds it, so a word with one is a crack ("a sign off
+the wheel") and binds nothing. Profile `BENCH_BEFORE_9NOV` not used. Code: `c2121e8b` (+ the merge of `main`).
+
+## Point 5: does the column of f66r set the beak under three discs?
+
+`scripts/analysis/kolo/column_three_discs.py`, `box.wheel.moves.hold` / `hold_moving` under a grouping (`Pointer.discs_in`).
+The pointers whose two discs differ: under `12|3|4` 2, 3 (beaks of r3, r4 at the row), 4 (thread on the row), 5, 6 (beaks of
+r3, r4 at the marks of ring 1); pointer 1 drops (r1 and the row are one disc). Under `12|3|4` every pointer binds the stock
+(r1 + row), so, fixed before the run (Fable 19:55), the variant "the thread moves" (point 7: the pair turns together, only the
+mutual angle binds) is primary and the strict measure (the pair stands) runs under `lazy` only, beside it.
+
+**Plants** (`plant_column_*_run.txt`, seed 909, 1 000 draws; gates fixed before the run, in the file head). Under `12|3|4`
+12 of 13 combinations pass; `6:lazy:moving` fails because the strict measure does not fall on the thread plant (p 0.007).
+Resolution is better than in (a): whole lines in P-free 0.27 to 0.65 (strict), 0.16 to 0.55 (variant), against 0.83 to 0.89
+for the pointers at the row in (a). Power (`power_column_12_3_4_*_run.txt`, 10 seeds, 10 000 draws): 1.0 for all 12, median
+p 0.0001. `1|23|4`: 13 of 18 pass, power 1.0 for all 13; `1|2|34`: 12 of 22 pass (every combination of pointer 1 fails on
+resolution), power in `power_column_1_2_34_*_run.txt` (2 000 draws for the two secondary groupings, 10 seeds).
+
+**The manuscript under `12|3|4`** (`f66r_column_12_3_4_run.txt`, 10 000 draws):
+
+| pointer | measure | ties | score / null | p (left) | column holds / best | verdict |
+|---|---|---|---|---|---|---|
+| 2 beak r3 -> row | strict | lazy | 0.596 / 0.519 | 0.985 | 1.4 / 2.6 | no (power 1.0) |
+| 2 beak r3 -> row | moving | lazy | 0.517 / 0.523 | 0.45 | 4.2 / 6.5 | no |
+| 2 beak r3 -> row | moving | row | 0.505 / 0.508 | 0.48 | 5.1 / 7.6 | no |
+| 3 beak r4 -> row | strict | lazy | 0.468 / 0.514 | 0.10 | 1.9 / 2.6 | no |
+| 3 beak r4 -> row | moving | lazy | 0.521 / 0.527 | 0.42 | 4.0 / 6.9 | no |
+| 3 beak r4 -> row | moving | row | 0.519 / 0.519 | 0.51 | 5.1 / 7.5 | no |
+| 4 thread on row | strict | lazy | 0.522 / 0.500 | 0.72 | 1.4 / 4.3 | no |
+| 5 beak r3 -> r1 | strict | lazy | 0.528 / 0.495 | 0.87 | 1.6 / 2.2 | no |
+| 5 beak r3 -> r1 | moving | lazy | 0.509 / 0.502 | 0.58 | 3.3 / 5.2 | no |
+| 5 beak r3 -> r1 | moving | row | 0.469 / 0.502 | 0.32 | 4.8 / 6.0 | no |
+| 6 beak r4 -> r1 | strict | lazy | 0.494 / 0.492 | 0.67 | 1.9 / 2.4 | no |
+| 6 beak r4 -> r1 | moving | lazy | 0.509 / 0.514 | 0.63 | 3.3 / 4.9 | no verdict (plant gate failed) |
+| 6 beak r4 -> r1 | moving | row | 0.500 / 0.504 | 0.52 | 5.2 / 6.1 | no |
+
+(i) of the variant, without the column: the words that take both discs (0.24 to 0.31 of the words) do not share one mutual
+angle along a line more than words dealt across the page (p 0.34 to 0.99). So (ii) is not interpreted beyond the table. The
+shuffle inside the line has no power for (i) by construction (a common intersection does not depend on the order); only the
+dealt null tests it. Pointers 2 and 5 (and 3 and 6) bind the same two discs under `12|3|4`, so their (i) is the same number.
+
+**The manuscript under `1|23|4` and `1|2|34`** (`f66r_column_1_23_4_run.txt`, `f66r_column_1_2_34_run.txt`): every
+combination with a passed gate is "no" at power 1.0 (13 under `1|23|4`, 12 under `1|2|34`); the smallest p are 0.057
+(`1|23|4`, beak of r4 at the row, strict, lazy) and 0.077 (`1|2|34`, the same); (i) is above the dealt null nowhere (p 0.54
+to 0.99 and 0.69 to 0.99). The combinations whose gate failed (pointer 1 under `1|2|34`, the variant under `row` mostly:
+the strict measure did not fall on the thread plant) are printed without a verdict.
+
+**Where it breaks, in words** (line by line in `f66r_column_12_3_4_run.txt`; positions as letters of the row):
+- The strict setting of the column breaks by the second or third word on nearly every line: line 1 (sign `y`), beak of r4 at
+  the row on `y` holds `pdaiin` and breaks at `oteedy` = `otee` (r4 `oteeody`, left) + `dy` (r1 `dshdy`, right): r1+r2 would
+  have to turn 1.8 places.
+- Line 5 (I290, sign `y`): under the beak of r4 at the row only `s` and `170` of quarter 4 hold the whole line (the variant;
+  4 words strict), `171` holds one word, the column's `y` breaks on the first word `qokeeody` = `qok` (r1 `qokar`, left) +
+  `eeody` (r4 `oteeody`, right), the beak 19 places off. Fable's prediction (s to 171, beside `y`) holds: the setting of I290
+  is two to three places before the column's `y`, not on it. The beak of r3 does not tell targets apart on line 5 (every target
+  holds 6 of 8 words strict, all 8 in the variant): r3 is hardly used in the line.
+- Line 14 (sign `y`): the variant holds the whole line only on `171`, a place before `y`; the column holds 7 of 9.
+- Over all lines no constant offset between the sign and the best target (offsets -8 to +8 places); the best target of the
+  beak of r4 at the row is among `s` / `170` / `171` on 10 of 32 lines (lazy) whatever the sign: a property of the frequent pairs of an r1
+  piece and an r4 piece (`qok` + `eeody`), not a setting.
+
+## The manuscript: continuity of the line and its breaks (round 2, point 2)
+
+`scripts/analysis/kolo/lazy_continuity.py`, the lazy reader under `12|3|4` (verdict) and `1|23|4`, `1|2|34` (beside, no
+verdict), from the left, the state carried over the page. A word read with no turn ("held") is (Fable 19:55) alpha: the
+previous word again or one glyph off; beta: a piece text of its ties is a piece text of the previous word's ties on the same
+disc; gamma: the rest. The verdict on the state is gamma against the nulls, fixed before the run.
+
+**Power first** (`power_continuity_lazy_run.txt`, `power_continuity_row_run.txt`: P-step under `12|3|4` in the layout of f66r,
+10 seeds, 200 draws; power = share of seeds with p < 0.01):
+
+| measure | lazy: within / lines / labels | row: within / lines / labels |
+|---|---|---|
+| held | 1.0 / 0.0 / - | 1.0 / 0.0 / - |
+| held alpha | 1.0 / 0.1 / - | 1.0 / 0.1 / - |
+| held beta | 1.0 / 0.0 / - | 1.0 / 0.0 / - |
+| held gamma | **0.1** / 0.0 / - | **0.0** / 0.0 / - |
+| line - space | 0.9 / 0.0 / 0.7 | 1.0 / 0.0 / 1.0 |
+| paragraph - space | 0.9 / 0.0 / 0.6 | 0.8 / 0.0 / 0.8 |
+
+On a plant that does carry the state (one disc a quarter between words), the excess of held words is alpha and beta (lazy,
+medians: alpha 0.061, beta 0.099 against the shuffled 0.017 and 0.038), gamma stays at the null (0.059 against 0.055). The state shows as
+repetition and a shared piece, so gamma has no power and the verdict on the state from gamma is "without power", fixed rule.
+The lines-shuffled null has no power for anything: P-step draws a new setting at every line start, so a line break is a break
+in the plant and in its null alike. The break against the space is tested by permuting the gap kinds over the gaps.
+
+**The manuscript** (`pages_continuity_lazy_run.txt`, `pages_continuity_row_run.txt`), `12|3|4`, value | null median, p:
+
+| page, ties | held | alpha | beta | gamma | line - space (labels) | P-free held |
+|---|---|---|---|---|---|---|
+| f66r lazy | 0.076 / 0.087, p 0.87 | 0.024 / 0.017, p 0.25 | 0.007 / 0.010, p 0.88 | 0.045 / 0.055, p 0.95 | -0.033, p 0.78 | 0.045 |
+| f66r row | 0.066 / 0.062, p 0.46 | 0.014 / 0.014, p 0.54 | 0.007 / 0.007, p 0.59 | 0.045 / 0.045, p 0.55 | -0.012, p 0.65 | 0.048 |
+| f58r lazy | 0.091 / 0.088, p 0.37 | 0.019 / 0.011, p 0.11 | 0.024 / 0.021, p 0.48 | 0.048 / 0.054, p 0.73 | -0.010, p 0.67 | 0.035 |
+| f58r row | 0.067 / 0.062, p 0.34 | 0.013 / 0.005, p 0.07 | 0.005 / 0.005, p 0.76 | 0.048 / 0.051, p 0.61 | +0.069, p 0.16 | 0.032 |
+
+Verdicts (`12|3|4`, the mapping of (a)): held against the words shuffled in the line: **no** (power 1.0, both rules, both
+pages). Gamma: without power. Line break against the space: **weak** under `lazy` (power 0.7), **no** under `row` (power 1.0);
+paragraph start: weak (0.6 lazy), no (0.8 row). Unique pieces (one item of their disc carries the text, f66r lazy): singles
+0.10, pieces of >= 2 letters 0.69; over the words all of whose pieces are unique (67 of 289) held 0.075 against 0.075. Under
+`1|23|4` and `1|2|34` the same picture (smallest p 0.15 under lazy, 0.050 under row: f58r `1|2|34` alpha), no verdict. Turn sizes: not measured for want of power (round 1).
+
+A look before the measure: the previous subagent saw 13 to 25 of 289 words of f66r held (before the bench merge) in a speed
+probe; nothing in the measures here was changed after it (they are Opus' 19:52 and Fable's 19:55, written before this run).
+
+**Line 5 word by word** (`pages_continuity_lazy_run.txt`, the end of f66r): `qokeeody` sets r1 on `qokar` and r4 on
+`oteeody` (the beak of r4 at `170` of quarter 4); `qokeody qokeody qokar` are held; for `sheky` (r4 `sheky`, whole) r4 turns
++3.8 places; for the next `qokeeody` it turns back -3.4 places to `oteeody`; `okedy` then needs two discs. The line has a home
+setting and one excursion of r4 that returns.
+
+## Predictions against the result (round 2)
+
+- Opus 19:52: continuity of f66r at the level of the shuffled words: yes (0.076 against 0.087). The break does not differ from
+  the space: yes (p 0.65 to 0.78). Point 5 under `12|3|4`: the plant passes for 2, 3, 5, 6 with resolution: yes (and 4); on the
+  manuscript p > 0.1: yes, except `3:lazy:strict` at p 0.10.
+- Fable 19:55: P-hold passes for 2, 3, 5, 6: yes; whole lines in P-free < 0.6: 4, 5, 6 yes, 2 and 3 no (0.63, 0.65). Strict
+  under lazy p > 0.1 and breaking by the third word: yes (the column holds 1.4 to 1.9 words). Variant (i) not above the null,
+  (ii) p > 0.1: yes. Line 5 under r4 -> row gives `s` to `171` of quarter 4 beside `y`: yes (`s`, `170`). Held 0.045 to 0.09
+  on the manuscript and the shuffled words: yes. P-free within 0.03 of the manuscript: f66r 0.031 (lazy), 0.018 (row) yes;
+  f58r 0.056, 0.035 no. Unique singles < 0.3: yes (0.10, 0.05); longer > 0.7: no (0.69, 0.60). Breaks p > 0.05: yes.
+
+## A new hypothesis
+
+Under three discs neither the column nor the line carries a state the reader could hold on f66r or f58r: the words read with
+no turn are as many as when the words of a line are shuffled. Two anomalies point elsewhere:
+1. Line 5 has a home setting (r1 on `qokar`, r4 on `oteeody`, the beak of r4 at `170` of quarter 4) and one excursion of r4
+   for `sheky` that turns back. Hypothesis: a line is written from a home setting, a word that does not fit it is written by a
+   temporary turn of one disc, and the disc returns. Test: count turns followed in the line by the opposite turn of the same
+   disc back into the home interval, against the words shuffled in the line, after a plant (home setting with excursions)
+   shows that the count sees it. On the plant of this round such returns are absent by construction (P-step never returns).
+2. On the plant that carries the state, the state is visible as repetition and shared pieces (alpha, beta), not apart from
+   them. So the babbling of neighbouring words (`qokeeody qokeody qokeody`) is what a carried state looks like to this reader,
+   and on the manuscript alpha is above the shuffled words only weakly (f58r p 0.07 to 0.11, f66r p 0.25). Where the babbling
+   is, the state may be read; elsewhere the text breaks it word by word.
+
+## Files (round 2)
+
+- `plant_column_12_3_4_run.txt`, `plant_column_1_23_4_run.txt`, `plant_column_1_2_34_run.txt`: plants and gates (19, 24, 21 min).
+- `power_column_12_3_4_{a,b,c,d}_run.txt`, `power_column_1_23_4_{a,b}_run.txt`, `power_column_1_2_34_{a,b}_run.txt`: power.
+- `f66r_column_12_3_4_run.txt`, `f66r_column_1_23_4_run.txt`, `f66r_column_1_2_34_run.txt`: the manuscript, line by line.
+- `power_continuity_lazy_run.txt`, `power_continuity_row_run.txt`: power of the continuity measures on P-step.
+- `pages_continuity_lazy_run.txt`, `pages_continuity_row_run.txt`: f66r and f58r, all three groupings, P-free beside, line 5 and 13 word by word.
+
+Run from data/ (x86, one process each, peak memory under 0.5 GB):
+`PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/column_three_discs.py plant --grouping '12|3|4' > results/2026-11-09_fewer_discs/plant_column_12_3_4_run.txt`;
+`... column_three_discs.py power --grouping '12|3|4' --combo 5:lazy:moving ...`; `... column_three_discs.py f66r --grouping '12|3|4' --verdict ...`;
+`... lazy_continuity.py power --rule lazy`; `... lazy_continuity.py page --rule lazy`.
+
+# Round 1 (points 1-3)
 
 ## What was tested
 

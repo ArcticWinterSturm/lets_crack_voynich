@@ -1,0 +1,182 @@
+# the column of f66r under three discs (zadani_mene_disku 9 Nov 19:52, point 5; Fable 19:55): grouping 12|3|4 (discs r1+r2, r3, r4), pointers 2 beak r3 -> row, 3 beak r4 -> row, 4 thread on row, 5 beak r3 -> r1, 6 beak r4 -> r1
+# plants in the word lengths of his lines with a target (remotefox/cteni/f66r.txt, box.sources.page), cuts wlr, pieces per word {1: 22, 2: 100, 3: 103, 4: 36, 5: 26}, slips 0.04, no filler; the greedy reader under 12|3|4; seed 909, 1000 draws of the null, 200 for (i)
+# measures per pointer (fixed before the run): 2 beak r3 -> row: strict lazy, moving lazy/row; 3 beak r4 -> row: strict lazy, moving lazy/row; 4 thread on row: strict lazy; 5 beak r3 -> r1: strict lazy, moving lazy/row; 6 beak r4 -> r1: strict lazy, moving lazy/row
+# gates (fixed before the run): strict: P-hold p < 0.01 from the left, mirror the same way, reader >= 0.9, whole lines in P-free <= 0.7; P-free p > 0.05 as a check of the null.
+#   variant: P-hold thread passes the variant and fails the strict measure, P-hold passes the variant, whole lines in P-free thread under the variant <= 0.7, reader >= 0.9.
+# predictions (before the run): Opus 19:52: under 12|3|4 the plant passes for pointers 2, 3, 5 and 6 with resolution, on the manuscript p > 0.1. Fable 19:55: P-hold passes for the beaks of r3 and r4 at the row and the beaks at the marks of ring 1, with better resolution than in (a) (whole lines in P-free < 0.6); on the manuscript the strict measure under lazy p > 0.1, breaking by the third word; the variant (i) not above the null, (ii) p > 0.1; line 5 under r4 -> row gives s to 171 of quarter 4, a place beside y. Opus 19:55: agrees.
+# columns: score = mean rank share of the column among the targets of its level (0 best), null = its mean under the shuffle, p one-sided; column/best = mean words held by the column / the best target; reach = targets holding as long; whole = share of (line, target) holding the whole line; first = lines whose column setting writes the first binding word / any target
+
+## 2 beak r3 -> row under 12|3|4, ties lazy: 27 lines with a target; measures strict, moving
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r3 -> row   lazy  left      27  0.243  0.503  0.0010    8.59   8.7    9.2/18       0.42   1.00/0.92  [P-hold; strict]
+beak r3 -> row   lazy  right     27  0.350  0.503  0.0010    5.56   6.3   12.0/18       0.28   1.00/0.92  [P-hold; strict]
+beak r3 -> row   lazy  left      27  0.351  0.497  0.0010    8.70   9.0   12.4/18       0.63   0.96/0.82  [P-hold; moving]
+beak r3 -> row   lazy  right     27  0.415  0.513  0.0040    6.81   8.8   12.8/18       0.49   0.81/0.75  [P-hold; moving]
+   (i) [P-hold] binding words 0.22; the common mutual angle holds 1.000 of a line, shuffled in the line 1.000 (p 1.0000), dealt across the page 0.913 (p 0.0050)
+   [P-hold] 243 words; the reader kept 7649 of 9302 drawn words (0.82), returns the planted cuts for 0.96 of the written words (slips included); 132 s
+beak r3 -> row   lazy  left      27  0.511  0.509  0.5285    6.33   8.9   16.1/18       0.63   0.96/0.97  [P-free; strict]
+beak r3 -> row   lazy  right     27  0.542  0.509  0.8402    5.48   7.6   16.8/18       0.46   0.96/0.97  [P-free; strict]
+   [P-free] 243 words; the reader kept 8100 of 9466 drawn words (0.86), returns the planted cuts for 0.95 of the written words (slips included); 43 s
+beak r3 -> row   lazy  left      27  0.428  0.486  0.0539    1.93   2.4   14.2/18       0.00   1.00/0.88  [P-hold thread; strict]
+beak r3 -> row   lazy  right     27  0.474  0.487  0.3666    1.89   2.5   15.5/18       0.00   1.00/0.91  [P-hold thread; strict]
+beak r3 -> row   lazy  left      27  0.347  0.496  0.0010    8.85   9.0   12.5/18       0.67   0.96/0.80  [P-hold thread; moving]
+beak r3 -> row   lazy  right     27  0.326  0.497  0.0010    8.48   8.8   11.9/18       0.58   0.96/0.78  [P-hold thread; moving]
+   (i) [P-hold thread] binding words 0.14; the common mutual angle holds 1.000 of a line, shuffled in the line 1.000 (p 1.0000), dealt across the page 0.965 (p 0.0597)
+   [P-hold thread] 243 words; the reader kept 8108 of 9494 drawn words (0.85), returns the planted cuts for 0.98 of the written words (slips included); 67 s
+beak r3 -> row   lazy  left      27  0.428  0.499  0.0290    6.96   9.0   13.8/18       0.55   0.85/0.76  [P-free thread; moving]
+beak r3 -> row   lazy  right     27  0.454  0.504  0.0999    6.19   8.4   14.3/18       0.48   0.81/0.74  [P-free thread; moving]
+   (i) [P-free thread] binding words 0.20; the common mutual angle holds 1.000 of a line, shuffled in the line 1.000 (p 1.0000), dealt across the page 0.932 (p 0.0050)
+   [P-free thread] 243 words; the reader kept 7950 of 9366 drawn words (0.85), returns the planted cuts for 0.97 of the written words (slips included); 51 s
+   gate 2:lazy:strict: PASSES (P-hold passes (p 0.0010), reader 0.96, whole in P-free 0.63, P-free p 0.5285)
+   gate 2:lazy:moving: PASSES (P-hold thread passes (p 0.0010), strict on it p 0.0539, P-hold under the variant passes, reader 0.98, whole in P-free thread 0.55, P-free thread p 0.0290)
+
+## 2 beak r3 -> row under 12|3|4, ties row: 27 lines with a target; measures moving
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r3 -> row   row   left      27  0.339  0.504  0.0010    8.67   9.0   12.1/18       0.65   0.96/0.69  [P-hold; moving]
+beak r3 -> row   row   right     27  0.355  0.505  0.0010    7.93   8.6   12.6/18       0.63   0.93/0.69  [P-hold; moving]
+   (i) [P-hold] binding words 0.31; the common mutual angle holds 1.000 of a line, shuffled in the line 1.000 (p 1.0000), dealt across the page 0.685 (p 0.0050)
+   [P-hold] 243 words; the reader kept 5607 of 13166 drawn words (0.43), returns the planted cuts for 0.95 of the written words (slips included); 28 s
+beak r3 -> row   row   left      27  0.090  0.489  0.0010    9.00   9.0    4.1/18       0.23   1.00/0.41  [P-hold thread; moving]
+beak r3 -> row   row   right     27  0.121  0.485  0.0010    8.04   8.2    4.9/18       0.21   0.96/0.40  [P-hold thread; moving]
+   (i) [P-hold thread] binding words 0.30; the common mutual angle holds 1.000 of a line, shuffled in the line 1.000 (p 1.0000), dealt across the page 0.710 (p 0.0050)
+   [P-hold thread] 243 words; the reader kept 5105 of 12865 drawn words (0.40), returns the planted cuts for 0.96 of the written words (slips included); 23 s
+beak r3 -> row   row   left      27  0.481  0.511  0.2507    3.85   9.0   13.8/18       0.27   0.48/0.44  [P-free thread; moving]
+beak r3 -> row   row   right     27  0.490  0.510  0.3167    3.81   9.0   13.8/18       0.24   0.44/0.42  [P-free thread; moving]
+   (i) [P-free thread] binding words 0.26; the common mutual angle holds 1.000 of a line, shuffled in the line 1.000 (p 1.0000), dealt across the page 0.730 (p 0.0050)
+   [P-free thread] 243 words; the reader kept 4920 of 12483 drawn words (0.39), returns the planted cuts for 0.95 of the written words (slips included); 31 s
+   gate 2:row:moving: PASSES (P-hold thread passes (p 0.0010), strict on it not run, P-hold under the variant passes, reader 0.96, whole in P-free thread 0.27, P-free thread p 0.2507)
+
+## 3 beak r4 -> row under 12|3|4, ties lazy: 27 lines with a target; measures strict, moving
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r4 -> row   lazy  left      27  0.345  0.500  0.0010    8.00   8.6   12.6/18       0.63   1.00/0.94  [P-hold; strict]
+beak r4 -> row   lazy  right     27  0.350  0.501  0.0010    6.22   7.0   12.1/18       0.40   0.96/0.90  [P-hold; strict]
+beak r4 -> row   lazy  left      27  0.405  0.501  0.0010    8.30   8.6   14.3/18       0.74   0.96/0.86 no resolution (whole > 0.7)  [P-hold; moving]
+beak r4 -> row   lazy  right     27  0.431  0.504  0.0170    7.59   8.2   14.3/18       0.67   0.89/0.79  [P-hold; moving]
+   (i) [P-hold] binding words 0.20; the common mutual angle holds 0.961 of a line, shuffled in the line 0.967 (p 0.6866), dealt across the page 0.897 (p 0.0249)
+   [P-hold] 243 words; the reader kept 8132 of 9390 drawn words (0.87), returns the planted cuts for 0.95 of the written words (slips included); 34 s
+beak r4 -> row   lazy  left      27  0.577  0.515  0.9530    6.15   8.7   17.1/18       0.65   0.89/0.94  [P-free; strict]
+beak r4 -> row   lazy  right     27  0.532  0.511  0.7373    5.74   7.4   16.4/18       0.51   0.89/0.90  [P-free; strict]
+   [P-free] 243 words; the reader kept 8083 of 9442 drawn words (0.86), returns the planted cuts for 0.99 of the written words (slips included); 43 s
+beak r4 -> row   lazy  left      27  0.474  0.515  0.1169    1.67   2.4   15.2/18       0.02   1.00/0.91  [P-hold thread; strict]
+beak r4 -> row   lazy  right     27  0.473  0.512  0.1089    1.63   2.4   15.2/18       0.02   1.00/0.91  [P-hold thread; strict]
+beak r4 -> row   lazy  left      27  0.245  0.503  0.0010    9.00   9.0    9.3/18       0.52   1.00/0.75  [P-hold thread; moving]
+beak r4 -> row   lazy  right     27  0.314  0.500  0.0010    8.04   8.8   10.5/18       0.46   0.93/0.73  [P-hold thread; moving]
+   (i) [P-hold thread] binding words 0.21; the common mutual angle holds 1.000 of a line, shuffled in the line 1.000 (p 1.0000), dealt across the page 0.935 (p 0.0050)
+   [P-hold thread] 243 words; the reader kept 8087 of 9449 drawn words (0.86), returns the planted cuts for 0.98 of the written words (slips included); 62 s
+beak r4 -> row   lazy  left      27  0.526  0.500  0.7003    5.67   8.6   15.0/18       0.43   0.67/0.69  [P-free thread; moving]
+beak r4 -> row   lazy  right     27  0.531  0.495  0.7652    5.04   8.3   14.8/18       0.29   0.67/0.63  [P-free thread; moving]
+   (i) [P-free thread] binding words 0.23; the common mutual angle holds 0.962 of a line, shuffled in the line 0.972 (p 0.8209), dealt across the page 0.900 (p 0.0199)
+   [P-free thread] 243 words; the reader kept 7893 of 9378 drawn words (0.84), returns the planted cuts for 0.97 of the written words (slips included); 43 s
+   gate 3:lazy:strict: PASSES (P-hold passes (p 0.0010), reader 0.95, whole in P-free 0.65, P-free p 0.9530)
+   gate 3:lazy:moving: PASSES (P-hold thread passes (p 0.0010), strict on it p 0.1169, P-hold under the variant passes, reader 0.98, whole in P-free thread 0.43, P-free thread p 0.7003)
+
+## 3 beak r4 -> row under 12|3|4, ties row: 27 lines with a target; measures moving
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r4 -> row   row   left      27  0.214  0.491  0.0010    8.89   8.9    8.3/18       0.45   1.00/0.55  [P-hold; moving]
+beak r4 -> row   row   right     27  0.248  0.492  0.0010    8.37   8.4    9.3/18       0.45   0.96/0.57  [P-hold; moving]
+   (i) [P-hold] binding words 0.42; the common mutual angle holds 0.989 of a line, shuffled in the line 0.980 (p 0.3234), dealt across the page 0.555 (p 0.0050)
+   [P-hold] 243 words; the reader kept 5079 of 11963 drawn words (0.42), returns the planted cuts for 0.93 of the written words (slips included); 37 s
+beak r4 -> row   row   left      27  0.077  0.489  0.0010    8.37   8.6    3.6/18       0.16   1.00/0.42  [P-hold thread; moving]
+beak r4 -> row   row   right     27  0.096  0.490  0.0010    7.30   7.6    4.2/18       0.14   0.96/0.41  [P-hold thread; moving]
+   (i) [P-hold thread] binding words 0.37; the common mutual angle holds 0.961 of a line, shuffled in the line 0.934 (p 0.0498), dealt across the page 0.611 (p 0.0050)
+   [P-hold thread] 243 words; the reader kept 5181 of 13137 drawn words (0.39), returns the planted cuts for 0.95 of the written words (slips included); 35 s
+beak r4 -> row   row   left      27  0.516  0.494  0.6723    3.48   8.8   14.3/18       0.17   0.37/0.39  [P-free thread; moving]
+beak r4 -> row   row   right     27  0.542  0.491  0.8641    3.33   8.1   15.0/18       0.15   0.30/0.38  [P-free thread; moving]
+   (i) [P-free thread] binding words 0.38; the common mutual angle holds 0.975 of a line, shuffled in the line 0.983 (p 0.8458), dealt across the page 0.593 (p 0.0050)
+   [P-free thread] 243 words; the reader kept 4876 of 11956 drawn words (0.41), returns the planted cuts for 0.97 of the written words (slips included); 33 s
+   gate 3:row:moving: PASSES (P-hold thread passes (p 0.0010), strict on it not run, P-hold under the variant passes, reader 0.95, whole in P-free thread 0.17, P-free thread p 0.6723)
+
+## 4 thread on row under 12|3|4, ties lazy: 27 lines with a target; measures strict
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+thread on row    lazy  left      27  0.141  0.480  0.0010    8.81   8.8    5.8/18       0.30   1.00/0.53  [P-hold; strict]
+thread on row    lazy  right     27  0.220  0.496  0.0010    6.56   7.4    7.5/18       0.16   0.81/0.46  [P-hold; strict]
+   [P-hold] 243 words; the reader kept 8125 of 9430 drawn words (0.86), returns the planted cuts for 0.98 of the written words (slips included); 40 s
+thread on row    lazy  left      27  0.556  0.513  0.8791    2.85   9.0   16.9/18       0.27   0.30/0.39  [P-free; strict]
+thread on row    lazy  right     27  0.556  0.511  0.9061    2.26   7.9   16.7/18       0.15   0.19/0.30  [P-free; strict]
+   [P-free] 243 words; the reader kept 7977 of 9438 drawn words (0.85), returns the planted cuts for 0.98 of the written words (slips included); 35 s
+   gate 4:lazy:strict: PASSES (P-hold passes (p 0.0010), reader 0.98, whole in P-free 0.27, P-free p 0.8791)
+
+## 5 beak r3 -> r1 under 12|3|4, ties lazy: 18 lines with a target; measures strict, moving
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r3 -> r1    lazy  left      18  0.293  0.457  0.0010    8.22   8.2    6.3/10       0.59   1.00/0.89  [P-hold; strict]
+beak r3 -> r1    lazy  right     18  0.321  0.463  0.0010    6.22   6.2    6.8/10       0.43   1.00/0.89  [P-hold; strict]
+beak r3 -> r1    lazy  left      18  0.349  0.472  0.0010    8.22   8.2    7.3/10       0.69   1.00/0.78  [P-hold; moving]
+beak r3 -> r1    lazy  right     18  0.377  0.466  0.0200    7.00   7.7    7.5/10       0.57   0.89/0.68  [P-hold; moving]
+   (i) [P-hold] binding words 0.19; the common mutual angle holds 0.963 of a line, shuffled in the line 0.979 (p 0.9602), dealt across the page 0.915 (p 0.0647)
+   [P-hold] 156 words; the reader kept 5224 of 6186 drawn words (0.84), returns the planted cuts for 0.96 of the written words (slips included); 32 s
+beak r3 -> r1    lazy  left      18  0.435  0.470  0.2707    5.94   7.1    8.2/10       0.51   0.94/0.91  [P-free; strict]
+beak r3 -> r1    lazy  right     18  0.472  0.469  0.4805    4.61   6.1    8.6/10       0.37   0.94/0.91  [P-free; strict]
+   [P-free] 156 words; the reader kept 5309 of 6124 drawn words (0.87), returns the planted cuts for 0.98 of the written words (slips included); 17 s
+beak r3 -> r1    lazy  left      18  0.380  0.477  0.0110    1.44   1.7    7.5/10       0.00   1.00/0.79  [P-hold thread; strict]
+beak r3 -> r1    lazy  right     18  0.414  0.482  0.0859    1.50   1.6    8.1/10       0.00   0.94/0.80  [P-hold thread; strict]
+beak r3 -> r1    lazy  left      18  0.127  0.421  0.0010    8.22   8.5    3.2/10       0.27   0.94/0.47  [P-hold thread; moving]
+beak r3 -> r1    lazy  right     18  0.256  0.451  0.0020    6.56   6.9    5.3/10       0.27   0.78/0.43  [P-hold thread; moving]
+   (i) [P-hold thread] binding words 0.26; the common mutual angle holds 0.985 of a line, shuffled in the line 0.980 (p 0.5025), dealt across the page 0.912 (p 0.0100)
+   [P-hold thread] 156 words; the reader kept 5070 of 6050 drawn words (0.84), returns the planted cuts for 0.96 of the written words (slips included); 37 s
+beak r3 -> r1    lazy  left      18  0.466  0.495  0.1888    4.67   5.8    8.9/10       0.40   0.50/0.44  [P-free thread; moving]
+beak r3 -> r1    lazy  right     18  0.481  0.511  0.2028    4.11   5.4    9.1/10       0.32   0.39/0.38  [P-free thread; moving]
+   (i) [P-free thread] binding words 0.17; the common mutual angle holds 1.000 of a line, shuffled in the line 1.000 (p 1.0000), dealt across the page 0.941 (p 0.0149)
+   [P-free thread] 156 words; the reader kept 5103 of 6023 drawn words (0.85), returns the planted cuts for 0.96 of the written words (slips included); 22 s
+   gate 5:lazy:strict: PASSES (P-hold passes (p 0.0010), reader 0.96, whole in P-free 0.51, P-free p 0.2707)
+   gate 5:lazy:moving: PASSES (P-hold thread passes (p 0.0010), strict on it p 0.0110, P-hold under the variant passes, reader 0.96, whole in P-free thread 0.40, P-free thread p 0.1888)
+
+## 5 beak r3 -> r1 under 12|3|4, ties row: 18 lines with a target; measures moving
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r3 -> r1    row   left      18  0.262  0.441  0.0010    8.44   8.4    5.7/10       0.56   1.00/0.59  [P-hold; moving]
+beak r3 -> r1    row   right     18  0.272  0.448  0.0010    8.11   8.4    5.8/10       0.52   0.94/0.55  [P-hold; moving]
+   (i) [P-hold] binding words 0.28; the common mutual angle holds 1.000 of a line, shuffled in the line 1.000 (p 1.0000), dealt across the page 0.786 (p 0.0050)
+   [P-hold] 156 words; the reader kept 3469 of 7519 drawn words (0.46), returns the planted cuts for 0.96 of the written words (slips included); 17 s
+beak r3 -> r1    row   left      18  0.062  0.433  0.0010    8.67   8.7    2.1/10       0.21   1.00/0.40  [P-hold thread; moving]
+beak r3 -> r1    row   right     18  0.071  0.433  0.0010    7.83   7.9    2.2/10       0.17   1.00/0.40  [P-hold thread; moving]
+   (i) [P-hold thread] binding words 0.38; the common mutual angle holds 1.000 of a line, shuffled in the line 1.000 (p 1.0000), dealt across the page 0.697 (p 0.0050)
+   [P-hold thread] 156 words; the reader kept 3127 of 8166 drawn words (0.38), returns the planted cuts for 0.97 of the written words (slips included); 23 s
+beak r3 -> r1    row   left      18  0.509  0.503  0.5894    3.17   6.2    9.1/10       0.20   0.28/0.29  [P-free thread; moving]
+beak r3 -> r1    row   right     18  0.531  0.504  0.8382    3.11   5.3    9.5/10       0.20   0.22/0.28  [P-free thread; moving]
+   (i) [P-free thread] binding words 0.29; the common mutual angle holds 1.000 of a line, shuffled in the line 1.000 (p 1.0000), dealt across the page 0.709 (p 0.0050)
+   [P-free thread] 156 words; the reader kept 3424 of 7486 drawn words (0.46), returns the planted cuts for 0.96 of the written words (slips included); 15 s
+   gate 5:row:moving: PASSES (P-hold thread passes (p 0.0010), strict on it not run, P-hold under the variant passes, reader 0.97, whole in P-free thread 0.20, P-free thread p 0.5894)
+
+## 6 beak r4 -> r1 under 12|3|4, ties lazy: 18 lines with a target; measures strict, moving
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r4 -> r1    lazy  left      18  0.222  0.456  0.0010    8.56   8.6    5.0/10       0.49   1.00/0.94  [P-hold; strict]
+beak r4 -> r1    lazy  right     18  0.343  0.474  0.0020    6.11   6.2    6.9/10       0.38   0.94/0.94  [P-hold; strict]
+beak r4 -> r1    lazy  left      18  0.262  0.462  0.0010    8.67   8.7    5.7/10       0.57   1.00/0.77  [P-hold; moving]
+beak r4 -> r1    lazy  right     18  0.380  0.484  0.0070    6.56   6.7    7.6/10       0.48   0.78/0.68  [P-hold; moving]
+   (i) [P-hold] binding words 0.36; the common mutual angle holds 1.000 of a line, shuffled in the line 1.000 (p 1.0000), dealt across the page 0.871 (p 0.0050)
+   [P-hold] 156 words; the reader kept 5089 of 5907 drawn words (0.86), returns the planted cuts for 0.99 of the written words (slips included); 61 s
+beak r4 -> r1    lazy  left      18  0.429  0.488  0.0729    4.83   6.4    8.0/10       0.31   0.89/0.84  [P-free; strict]
+beak r4 -> r1    lazy  right     18  0.429  0.484  0.1149    3.56   4.2    8.4/10       0.22   0.83/0.79  [P-free; strict]
+   [P-free] 156 words; the reader kept 5169 of 6166 drawn words (0.84), returns the planted cuts for 0.97 of the written words (slips included); 31 s
+beak r4 -> r1    lazy  left      18  0.361  0.467  0.0070    1.44   1.8    7.2/10       0.00   1.00/0.81  [P-hold thread; strict]
+beak r4 -> r1    lazy  right     18  0.398  0.475  0.0220    1.33   1.7    7.8/10       0.00   0.94/0.78  [P-hold thread; strict]
+beak r4 -> r1    lazy  left      18  0.160  0.441  0.0010    8.67   8.7    3.9/10       0.39   1.00/0.62  [P-hold thread; moving]
+beak r4 -> r1    lazy  right     18  0.182  0.444  0.0010    8.00   8.5    4.2/10       0.36   0.94/0.59  [P-hold thread; moving]
+   (i) [P-hold thread] binding words 0.28; the common mutual angle holds 1.000 of a line, shuffled in the line 1.000 (p 1.0000), dealt across the page 0.850 (p 0.0050)
+   [P-hold thread] 156 words; the reader kept 5149 of 6082 drawn words (0.85), returns the planted cuts for 0.97 of the written words (slips included); 39 s
+beak r4 -> r1    lazy  left      18  0.506  0.473  0.7802    4.33   6.3    8.9/10       0.28   0.56/0.47  [P-free thread; moving]
+beak r4 -> r1    lazy  right     18  0.540  0.476  0.9211    3.17   4.9    9.2/10       0.16   0.39/0.39  [P-free thread; moving]
+   (i) [P-free thread] binding words 0.20; the common mutual angle holds 1.000 of a line, shuffled in the line 1.000 (p 1.0000), dealt across the page 0.920 (p 0.0050)
+   [P-free thread] 156 words; the reader kept 5052 of 6025 drawn words (0.84), returns the planted cuts for 0.97 of the written words (slips included); 32 s
+   gate 6:lazy:strict: PASSES (P-hold passes (p 0.0010), reader 0.99, whole in P-free 0.31, P-free p 0.0729)
+   gate 6:lazy:moving: fails (P-hold thread passes (p 0.0010), strict on it p 0.0070, P-hold under the variant passes, reader 0.97, whole in P-free thread 0.28, P-free thread p 0.7802)
+
+## 6 beak r4 -> r1 under 12|3|4, ties row: 18 lines with a target; measures moving
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r4 -> r1    row   left      18  0.228  0.454  0.0010    8.50   8.5    5.1/10       0.50   1.00/0.56  [P-hold; moving]
+beak r4 -> r1    row   right     18  0.228  0.458  0.0010    8.11   8.1    5.1/10       0.49   1.00/0.56  [P-hold; moving]
+   (i) [P-hold] binding words 0.42; the common mutual angle holds 0.981 of a line, shuffled in the line 0.971 (p 0.3234), dealt across the page 0.574 (p 0.0050)
+   [P-hold] 156 words; the reader kept 2757 of 9387 drawn words (0.29), returns the planted cuts for 0.92 of the written words (slips included); 22 s
+beak r4 -> r1    row   left      18  0.123  0.431  0.0010    8.17   8.2    3.2/10       0.27   0.94/0.37  [P-hold thread; moving]
+beak r4 -> r1    row   right     18  0.139  0.430  0.0010    7.33   7.3    3.5/10       0.23   0.94/0.39  [P-hold thread; moving]
+   (i) [P-hold thread] binding words 0.31; the common mutual angle holds 0.951 of a line, shuffled in the line 0.975 (p 1.0000), dealt across the page 0.725 (p 0.0050)
+   [P-hold thread] 156 words; the reader kept 3079 of 7732 drawn words (0.40), returns the planted cuts for 0.97 of the written words (slips included); 22 s
+beak r4 -> r1    row   left      18  0.488  0.493  0.4635    3.50   5.1    8.6/10       0.16   0.39/0.39  [P-free thread; moving]
+beak r4 -> r1    row   right     18  0.485  0.491  0.4056    3.67   5.1    8.6/10       0.18   0.44/0.42  [P-free thread; moving]
+   (i) [P-free thread] binding words 0.33; the common mutual angle holds 1.000 of a line, shuffled in the line 1.000 (p 1.0000), dealt across the page 0.716 (p 0.0050)
+   [P-free thread] 156 words; the reader kept 3404 of 8403 drawn words (0.41), returns the planted cuts for 0.95 of the written words (slips included); 24 s
+   gate 6:row:moving: PASSES (P-hold thread passes (p 0.0010), strict on it not run, P-hold under the variant passes, reader 0.97, whole in P-free thread 0.16, P-free thread p 0.4635)
+
+## gates under 12|3|4: 2:lazy:strict PASSES (P-hold passes (p 0.0010), reader 0.96, whole in P-free 0.63, P-free p 0.5285); 2:lazy:moving PASSES (P-hold thread passes (p 0.0010), strict on it p 0.0539, P-hold under the variant passes, reader 0.98, whole in P-free thread 0.55, P-free thread p 0.0290); 2:row:moving PASSES (P-hold thread passes (p 0.0010), strict on it not run, P-hold under the variant passes, reader 0.96, whole in P-free thread 0.27, P-free thread p 0.2507); 3:lazy:strict PASSES (P-hold passes (p 0.0010), reader 0.95, whole in P-free 0.65, P-free p 0.9530); 3:lazy:moving PASSES (P-hold thread passes (p 0.0010), strict on it p 0.1169, P-hold under the variant passes, reader 0.98, whole in P-free thread 0.43, P-free thread p 0.7003); 3:row:moving PASSES (P-hold thread passes (p 0.0010), strict on it not run, P-hold under the variant passes, reader 0.95, whole in P-free thread 0.17, P-free thread p 0.6723); 4:lazy:strict PASSES (P-hold passes (p 0.0010), reader 0.98, whole in P-free 0.27, P-free p 0.8791); 5:lazy:strict PASSES (P-hold passes (p 0.0010), reader 0.96, whole in P-free 0.51, P-free p 0.2707); 5:lazy:moving PASSES (P-hold thread passes (p 0.0010), strict on it p 0.0110, P-hold under the variant passes, reader 0.96, whole in P-free thread 0.40, P-free thread p 0.1888); 5:row:moving PASSES (P-hold thread passes (p 0.0010), strict on it not run, P-hold under the variant passes, reader 0.97, whole in P-free thread 0.20, P-free thread p 0.5894); 6:lazy:strict PASSES (P-hold passes (p 0.0010), reader 0.99, whole in P-free 0.31, P-free p 0.0729); 6:lazy:moving fails (P-hold thread passes (p 0.0010), strict on it p 0.0070, P-hold under the variant passes, reader 0.97, whole in P-free thread 0.28, P-free thread p 0.7802); 6:row:moving PASSES (P-hold thread passes (p 0.0010), strict on it not run, P-hold under the variant passes, reader 0.97, whole in P-free thread 0.16, P-free thread p 0.4635)
+
+# time 1129 s (one process), peak memory 163 MB
+exit 0

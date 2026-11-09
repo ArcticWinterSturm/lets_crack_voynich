@@ -1,0 +1,151 @@
+# continuity of the line and its breaks for the lazy reader (zadani_mene_disku 9 Nov 19:52, point 2; Fable 19:55): the greedy reader's ties (cuts wlr, one piece of an item), rule of ties 'lazy', from the left, the state carried over the page (moves.lazy_read)
+# held = no turn; readable = held and the fitting ties within one place of the row; held alpha/beta/gamma: the previous word again or one glyph off / a piece text shared with the previous word on the same disc / the rest; u = only words all of whose pieces are unique on their disc
+# breaks: per gap the strongest boundary since the last word read; need = the next word needs a turn; contrasts need(line) - need(space), need(paragraph) - need(space); p one-sided (the value at or above the null), 200 draws per null, 2000 for the gap kinds permuted
+# predictions (before the run): Opus 19:52: continuity of f66r under 12|3|4 at the level of the words shuffled in the line; the break does not differ from the space. Fable 19:55: held 0.045-0.09 on the manuscript and on the shuffled words, p > 0.05 without alpha (with alpha p may fall below 0.05, then it is the repetition of neighbouring words, not the state); P-free within 0.03 of the manuscript; unique pieces: singles < 0.3, pieces of >= 2 letters > 0.7; line and paragraph breaks p > 0.05. Opus 19:55 agrees.
+# power: P-step plants under 12|3|4 in the layout of f66r (32 lines, 5 paragraphs), P-step: before word k disc k mod 3 turns a quarter (+90), the others stand; seeds 4000..4009
+# fixed before the run: per measure and null the share of seeds with p < 0.01 is the power; on the manuscript a negative is 'no' at >= 0.8, 'weak' at 0.5-0.8, 'without power' below 0.5
+
+## seed 4000: the reader accepted 10165 of 11999 drawn words (0.85); unique pieces (one item of their disc carries the text; ties weighted): singles 0.07 of 346, pieces of >= 2 letters 0.74 of 339; words all of whose pieces are unique 31 of 289
+   held               +0.228 | within 0.119 p 0.005; lines 0.225 p 0.448
+   readable           +0.211 | within 0.111 p 0.005; lines 0.218 p 0.846
+   held alpha         +0.100 | within 0.031 p 0.005; lines 0.104 p 0.886
+   held beta          +0.076 | within 0.031 p 0.005; lines 0.076 p 0.697
+   held gamma         +0.052 | within 0.055 p 0.706; lines 0.045 p 0.199
+   u held             +0.323 | within 0.161 p 0.015; lines 0.290 p 0.338
+   u held gamma       +0.032 | within 0.097 p 0.975; lines 0.000 p 0.303
+   line - space       +0.171 | within 0.103 p 0.005; lines 0.208 p 0.891; labels 0.003 p 0.016
+   paragraph - space  +0.245 | within 0.125 p 0.005; lines 0.245 p 0.522; labels -0.020 p 0.013
+   u line - space     +0.083 | within 0.185 p 0.889; lines 0.333 p 0.900; labels 0.000 p 0.478
+   [seed 4000] 76 s
+
+## seed 4001: the reader accepted 9593 of 11366 drawn words (0.84); unique pieces (one item of their disc carries the text; ties weighted): singles 0.08 of 332, pieces of >= 2 letters 0.72 of 374; words all of whose pieces are unique 46 of 289
+   held               +0.232 | within 0.104 p 0.005; lines 0.228 p 0.373
+   readable           +0.225 | within 0.100 p 0.005; lines 0.221 p 0.388
+   held alpha         +0.066 | within 0.017 p 0.005; lines 0.059 p 0.040
+   held beta          +0.104 | within 0.035 p 0.005; lines 0.104 p 0.791
+   held gamma         +0.062 | within 0.052 p 0.194; lines 0.062 p 0.577
+   u held             +0.326 | within 0.152 p 0.005; lines 0.283 p 0.060
+   u held gamma       +0.152 | within 0.087 p 0.075; lines 0.130 p 0.209
+   line - space       +0.216 | within 0.089 p 0.005; lines 0.241 p 0.687; labels 0.007 p 0.004
+   paragraph - space  +0.253 | within 0.105 p 0.005; lines 0.249 p 0.433; labels -0.020 p 0.004
+   u line - space     +0.333 | within 0.135 p 0.005; lines 0.310 p 0.179; labels 0.013 p 0.162
+   [seed 4001] 102 s
+
+## seed 4002: the reader accepted 9657 of 11371 drawn words (0.85); unique pieces (one item of their disc carries the text; ties weighted): singles 0.07 of 356, pieces of >= 2 letters 0.73 of 356; words all of whose pieces are unique 33 of 289
+   held               +0.239 | within 0.118 p 0.005; lines 0.246 p 0.856
+   readable           +0.232 | within 0.111 p 0.005; lines 0.239 p 0.861
+   held alpha         +0.062 | within 0.014 p 0.005; lines 0.059 p 0.244
+   held beta          +0.118 | within 0.042 p 0.005; lines 0.121 p 0.781
+   held gamma         +0.059 | within 0.062 p 0.657; lines 0.066 p 0.970
+   u held             +0.394 | within 0.152 p 0.005; lines 0.333 p 0.100
+   u held gamma       +0.242 | within 0.121 p 0.040; lines 0.212 p 0.299
+   line - space       +0.220 | within 0.094 p 0.005; lines 0.231 p 0.642; labels 0.011 p 0.004
+   paragraph - space  +0.007 | within 0.113 p 0.677; lines 0.267 p 0.985; labels -0.013 p 0.347
+   u line - space     +0.143 | within 0.152 p 0.550; lines 0.393 p 0.955; labels 0.004 p 0.345
+   [seed 4002] 86 s
+
+## seed 4003: the reader accepted 10043 of 12198 drawn words (0.82); unique pieces (one item of their disc carries the text; ties weighted): singles 0.08 of 350, pieces of >= 2 letters 0.71 of 331; words all of whose pieces are unique 35 of 289
+   held               +0.204 | within 0.125 p 0.005; lines 0.218 p 0.920
+   readable           +0.197 | within 0.118 p 0.005; lines 0.208 p 0.881
+   held alpha         +0.059 | within 0.017 p 0.005; lines 0.062 p 0.910
+   held beta          +0.107 | within 0.045 p 0.005; lines 0.104 p 0.438
+   held gamma         +0.038 | within 0.059 p 0.980; lines 0.052 p 1.000
+   u held             +0.371 | within 0.171 p 0.010; lines 0.371 p 0.856
+   u held gamma       +0.114 | within 0.114 p 0.602; lines 0.143 p 1.000
+   line - space       +0.144 | within 0.103 p 0.095; lines 0.169 p 0.781; labels 0.013 p 0.036
+   paragraph - space  +0.218 | within 0.126 p 0.005; lines 0.230 p 0.697; labels -0.044 p 0.027
+   u line - space     +0.137 | within 0.172 p 0.675; lines 0.419 p 0.915; labels 0.033 p 0.364
+   [seed 4003] 124 s
+
+## seed 4004: the reader accepted 9558 of 11412 drawn words (0.84); unique pieces (one item of their disc carries the text; ties weighted): singles 0.08 of 385, pieces of >= 2 letters 0.74 of 339; words all of whose pieces are unique 43 of 289
+   held               +0.163 | within 0.083 p 0.005; lines 0.176 p 0.975
+   readable           +0.156 | within 0.080 p 0.005; lines 0.170 p 0.965
+   held alpha         +0.031 | within 0.010 p 0.005; lines 0.035 p 1.000
+   held beta          +0.083 | within 0.035 p 0.005; lines 0.090 p 0.856
+   held gamma         +0.048 | within 0.042 p 0.318; lines 0.052 p 0.846
+   u held             +0.186 | within 0.116 p 0.139; lines 0.233 p 0.955
+   u held gamma       +0.093 | within 0.093 p 0.542; lines 0.140 p 0.955
+   line - space       +0.139 | within 0.074 p 0.005; lines 0.152 p 0.677; labels 0.012 p 0.028
+   paragraph - space  +0.176 | within 0.086 p 0.005; lines 0.188 p 0.816; labels 0.148 p 0.024
+   u line - space     +0.211 | within 0.103 p 0.056; lines 0.237 p 0.746; labels 0.023 p 0.141
+   [seed 4004] 113 s
+
+## seed 4005: the reader accepted 9760 of 11435 drawn words (0.85); unique pieces (one item of their disc carries the text; ties weighted): singles 0.06 of 369, pieces of >= 2 letters 0.75 of 353; words all of whose pieces are unique 37 of 289
+   held               +0.211 | within 0.107 p 0.005; lines 0.221 p 0.856
+   readable           +0.208 | within 0.100 p 0.005; lines 0.215 p 0.791
+   held alpha         +0.076 | within 0.017 p 0.005; lines 0.066 p 0.075
+   held beta          +0.083 | within 0.042 p 0.005; lines 0.090 p 0.881
+   held gamma         +0.052 | within 0.048 p 0.428; lines 0.066 p 0.985
+   u held             +0.270 | within 0.135 p 0.015; lines 0.297 p 1.000
+   u held gamma       +0.135 | within 0.081 p 0.239; lines 0.162 p 1.000
+   line - space       +0.233 | within 0.088 p 0.005; lines 0.232 p 0.502; labels 0.017 p 0.001
+   paragraph - space  +0.233 | within 0.113 p 0.005; lines 0.241 p 0.801; labels -0.036 p 0.001
+   u line - space     +0.303 | within 0.125 p 0.010; lines 0.303 p 0.945; labels 0.023 p 0.107
+   [seed 4005] 117 s
+
+## seed 4006: the reader accepted 9557 of 11298 drawn words (0.85); unique pieces (one item of their disc carries the text; ties weighted): singles 0.06 of 362, pieces of >= 2 letters 0.70 of 351; words all of whose pieces are unique 32 of 289
+   held               +0.215 | within 0.100 p 0.005; lines 0.225 p 0.925
+   readable           +0.211 | within 0.093 p 0.005; lines 0.218 p 0.831
+   held alpha         +0.042 | within 0.014 p 0.005; lines 0.042 p 0.920
+   held beta          +0.104 | within 0.035 p 0.005; lines 0.104 p 0.617
+   held gamma         +0.069 | within 0.055 p 0.134; lines 0.078 p 0.955
+   u held             +0.375 | within 0.188 p 0.005; lines 0.406 p 0.985
+   u held gamma       +0.188 | within 0.125 p 0.189; lines 0.219 p 0.985
+   line - space       +0.237 | within 0.093 p 0.005; lines 0.206 p 0.249; labels -0.008 p 0.000
+   paragraph - space  +0.237 | within 0.105 p 0.005; lines 0.241 p 0.687; labels -0.036 p 0.000
+   u line - space     +0.414 | within 0.167 p 0.005; lines 0.414 p 0.761; labels 0.046 p 0.106
+   [seed 4006] 175 s
+
+## seed 4007: the reader accepted 9608 of 11203 drawn words (0.86); unique pieces (one item of their disc carries the text; ties weighted): singles 0.08 of 344, pieces of >= 2 letters 0.73 of 338; words all of whose pieces are unique 45 of 289
+   held               +0.235 | within 0.107 p 0.005; lines 0.232 p 0.398
+   readable           +0.225 | within 0.100 p 0.005; lines 0.221 p 0.453
+   held alpha         +0.076 | within 0.017 p 0.005; lines 0.066 p 0.010
+   held beta          +0.100 | within 0.031 p 0.005; lines 0.097 p 0.313
+   held gamma         +0.059 | within 0.059 p 0.507; lines 0.073 p 0.970
+   u held             +0.400 | within 0.156 p 0.005; lines 0.400 p 0.741
+   u held gamma       +0.200 | within 0.111 p 0.065; lines 0.222 p 0.925
+   line - space       +0.179 | within 0.087 p 0.005; lines 0.220 p 0.881; labels 0.007 p 0.010
+   paragraph - space  +0.253 | within 0.109 p 0.005; lines 0.249 p 0.493; labels -0.017 p 0.007
+   u line - space     +0.236 | within 0.171 p 0.162; lines 0.436 p 0.960; labels 0.000 p 0.192
+   [seed 4007] 79 s
+
+## seed 4008: the reader accepted 10076 of 12087 drawn words (0.83); unique pieces (one item of their disc carries the text; ties weighted): singles 0.07 of 369, pieces of >= 2 letters 0.77 of 339; words all of whose pieces are unique 30 of 289
+   held               +0.218 | within 0.107 p 0.005; lines 0.228 p 0.915
+   readable           +0.211 | within 0.100 p 0.005; lines 0.221 p 0.945
+   held alpha         +0.045 | within 0.014 p 0.005; lines 0.045 p 0.711
+   held beta          +0.097 | within 0.042 p 0.005; lines 0.111 p 0.995
+   held gamma         +0.076 | within 0.055 p 0.065; lines 0.073 p 0.478
+   u held             +0.433 | within 0.200 p 0.005; lines 0.367 p 0.164
+   u held gamma       +0.300 | within 0.133 p 0.020; lines 0.233 p 0.164
+   line - space       +0.201 | within 0.092 p 0.005; lines 0.242 p 0.891; labels -0.003 p 0.003
+   paragraph - space  +0.238 | within 0.109 p 0.005; lines 0.250 p 0.896; labels -0.031 p 0.003
+   u line - space     +0.448 | within 0.185 p 0.005; lines 0.379 p 0.149; labels -0.056 p 0.202
+   [seed 4008] 95 s
+
+## seed 4009: the reader accepted 9760 of 11526 drawn words (0.85); unique pieces (one item of their disc carries the text; ties weighted): singles 0.07 of 370, pieces of >= 2 letters 0.75 of 347; words all of whose pieces are unique 41 of 289
+   held               +0.204 | within 0.093 p 0.005; lines 0.218 p 0.965
+   readable           +0.201 | within 0.090 p 0.005; lines 0.211 p 0.900
+   held alpha         +0.035 | within 0.010 p 0.005; lines 0.035 p 0.900
+   held beta          +0.090 | within 0.038 p 0.005; lines 0.100 p 0.985
+   held gamma         +0.080 | within 0.045 p 0.010; lines 0.080 p 0.731
+   u held             +0.293 | within 0.146 p 0.005; lines 0.293 p 0.567
+   u held gamma       +0.122 | within 0.098 p 0.328; lines 0.122 p 0.567
+   line - space       +0.227 | within 0.084 p 0.005; lines 0.205 p 0.358; labels 0.014 p 0.000
+   paragraph - space  +0.227 | within 0.098 p 0.005; lines 0.238 p 0.806; labels -0.043 p 0.000
+   u line - space     +0.333 | within 0.128 p 0.005; lines 0.306 p 0.299; labels 0.008 p 0.050
+   [seed 4009] 88 s
+
+## power over 10 seeds (share with p < 0.01; median value; median p)
+   held               median +0.216: within 1.0 (median p 0.005); lines 0.0 (median p 0.886)
+   readable           median +0.211: within 1.0 (median p 0.005); lines 0.0 (median p 0.853)
+   held alpha         median +0.061: within 1.0 (median p 0.005); lines 0.1 (median p 0.799)
+   held beta          median +0.099: within 1.0 (median p 0.005); lines 0.0 (median p 0.786)
+   held gamma         median +0.059: within 0.1 (median p 0.373); lines 0.0 (median p 0.900)
+   u held             median +0.349: within 0.7 (median p 0.005); lines 0.0 (median p 0.654)
+   u held gamma       median +0.144: within 0.0 (median p 0.214); lines 0.0 (median p 0.746)
+   line - space       median +0.209: within 0.9 (median p 0.005); lines 0.0 (median p 0.682); labels 0.7 (median p 0.004)
+   paragraph - space  median +0.235: within 0.9 (median p 0.005); lines 0.0 (median p 0.749); labels 0.6 (median p 0.005)
+   u line - space     median +0.269: within 0.4 (median p 0.033); lines 0.0 (median p 0.831); labels 0.0 (median p 0.177)
+
+# time 1055 s (one process), peak memory 491 MB
+exit 0

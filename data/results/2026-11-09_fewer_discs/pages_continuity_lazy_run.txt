@@ -1,0 +1,174 @@
+# continuity of the line and its breaks for the lazy reader (zadani_mene_disku 9 Nov 19:52, point 2; Fable 19:55): the greedy reader's ties (cuts wlr, one piece of an item), rule of ties 'lazy', from the left, the state carried over the page (moves.lazy_read)
+# held = no turn; readable = held and the fitting ties within one place of the row; held alpha/beta/gamma: the previous word again or one glyph off / a piece text shared with the previous word on the same disc / the rest; u = only words all of whose pieces are unique on their disc
+# breaks: per gap the strongest boundary since the last word read; need = the next word needs a turn; contrasts need(line) - need(space), need(paragraph) - need(space); p one-sided (the value at or above the null), 200 draws per null, 2000 for the gap kinds permuted
+# predictions (before the run): Opus 19:52: continuity of f66r under 12|3|4 at the level of the words shuffled in the line; the break does not differ from the space. Fable 19:55: held 0.045-0.09 on the manuscript and on the shuffled words, p > 0.05 without alpha (with alpha p may fall below 0.05, then it is the repetition of neighbouring words, not the state); P-free within 0.03 of the manuscript; unique pieces: singles < 0.3, pieces of >= 2 letters > 0.7; line and paragraph breaks p > 0.05. Opus 19:55 agrees.
+
+# f66r: his reading through box.sources.page (remotefox/cteni/f66r.txt, remotefox), 32 lines, 289 words, 5 paragraphs; a verdict only under 12|3|4, the others beside it
+
+## f66r under 1|2|34  (no verdict): unique pieces (one item of their disc carries the text; ties weighted): singles 0.02 of 196, pieces of >= 2 letters 0.56 of 369; words all of whose pieces are unique 47 of 289
+   held               +0.045 | within 0.054 p 0.871; lines 0.048 p 0.905
+   readable           +0.042 | within 0.048 p 0.866; lines 0.045 p 0.915
+   held alpha         +0.021 | within 0.016 p 0.254; lines 0.021 p 0.925
+   held beta          +0.003 | within 0.010 p 0.935; lines 0.003 p 1.000
+   held gamma         +0.021 | within 0.028 p 0.915; lines 0.021 p 0.846
+   u held             +0.085 | within 0.085 p 0.507; lines 0.085 p 0.945
+   u held gamma       +0.021 | within 0.021 p 0.836; lines 0.021 p 1.000
+   line - space       +0.053 | within 0.007 p 0.154; lines 0.020 p 0.343; labels 0.012 p 0.201
+   paragraph - space  +0.053 | within 0.053 p 0.612; lines 0.053 p 0.612; labels 0.049 p 0.201
+   u line - space     +0.098 | within 0.075 p 0.290; lines 0.098 p 0.881; labels 0.091 p 0.251
+   need space 0.947, line 1.000, paragraph 1.000
+   cracks (31): shcthy (a sign off the wheel: cth) x3, cholpchd (no composition from one position under 1|2|34), chady (no composition from one position under 1|2|34), cthdy (a sign off the wheel: cth), okchody (no composition from one position under 1|2|34), chckhy (a sign off the wheel: ckh), chcpheor (a sign off the wheel: cph), choekeey (no composition from one position under 1|2|34), chekeody (no composition from one position under 1|2|34), chctho (a sign off the wheel: cth), tocpheey (a sign off the wheel: cph), chckhey (a sign off the wheel: ckh), sholfosdaiin (no composition from one position under 1|2|34), dalcheeeky (no composition from one position under 1|2|34), shckheody (a sign off the wheel: ckh), cfhol (no composition from one position under 1|2|34), kcheeky (no composition from one position under 1|2|34), todeeey (no composition from one position under 1|2|34), shekeefy (no composition from one position under 1|2|34), chcthedy (a sign off the wheel: cth), kechody (no composition from one position under 1|2|34), sheocthy (a sign off the wheel: cth), chckhedy (a sign off the wheel: ckh), shecthy (a sign off the wheel: cth), qocthedy (a sign off the wheel: cth), ykchdy (no composition from one position under 1|2|34), cphedy (a sign off the wheel: cph), qoteoly (no composition from one position under 1|2|34), shckhar (a sign off the wheel: ckh)
+
+## f66r under 1|23|4  (no verdict): unique pieces (one item of their disc carries the text; ties weighted): singles 0.11 of 179, pieces of >= 2 letters 0.69 of 397; words all of whose pieces are unique 67 of 289
+   held               +0.076 | within 0.083 p 0.761; lines 0.073 p 0.418
+   readable           +0.069 | within 0.080 p 0.826; lines 0.069 p 0.542
+   held alpha         +0.024 | within 0.017 p 0.229; lines 0.024 p 1.000
+   held beta          +0.007 | within 0.010 p 0.866; lines 0.003 p 0.493
+   held gamma         +0.045 | within 0.052 p 0.831; lines 0.042 p 0.463
+   u held             +0.075 | within 0.075 p 0.731; lines 0.075 p 0.786
+   u held gamma       +0.030 | within 0.030 p 0.761; lines 0.030 p 0.677
+   line - space       -0.034 | within 0.020 p 0.836; lines 0.036 p 0.920; labels 0.007 p 0.780
+   paragraph - space  +0.077 | within 0.086 p 0.672; lines 0.077 p 0.562; labels 0.077 p 0.592
+   u line - space     -0.075 | within 0.066 p 0.825; lines 0.068 p 0.915; labels 0.079 p 0.766
+   need space 0.923, line 0.889, paragraph 1.000
+   cracks (24): shcthy (a sign off the wheel: cth) x3, cholpchd (no composition from one position under 1|23|4), cthdy (a sign off the wheel: cth), chckhy (a sign off the wheel: ckh), chcpheor (a sign off the wheel: cph), chctho (a sign off the wheel: cth), tocpheey (a sign off the wheel: cph), chckhey (a sign off the wheel: ckh), sholfosdaiin (no composition from one position under 1|23|4), dalcheeeky (no composition from one position under 1|23|4), shckheody (a sign off the wheel: ckh), cfhol (no composition from one position under 1|23|4), shekeefy (no composition from one position under 1|23|4), chcthedy (a sign off the wheel: cth), kechody (no composition from one position under 1|23|4), sheocthy (a sign off the wheel: cth), chckhedy (a sign off the wheel: ckh), shecthy (a sign off the wheel: cth), qocthedy (a sign off the wheel: cth), ykchdy (no composition from one position under 1|23|4), cphedy (a sign off the wheel: cph), shckhar (a sign off the wheel: ckh)
+
+## f66r under 12|3|4: unique pieces (one item of their disc carries the text; ties weighted): singles 0.10 of 178, pieces of >= 2 letters 0.69 of 392; words all of whose pieces are unique 67 of 289
+   held               +0.076 | within 0.087 p 0.866; lines 0.073 p 0.398
+   readable           +0.073 | within 0.083 p 0.861; lines 0.069 p 0.378
+   held alpha         +0.024 | within 0.017 p 0.249; lines 0.024 p 0.851
+   held beta          +0.007 | within 0.010 p 0.881; lines 0.003 p 0.294
+   held gamma         +0.045 | within 0.055 p 0.950; lines 0.042 p 0.498
+   u held             +0.075 | within 0.075 p 0.706; lines 0.075 p 0.756
+   u held gamma       +0.030 | within 0.030 p 0.746; lines 0.030 p 0.726
+   line - space       -0.033 | within 0.013 p 0.876; lines 0.037 p 0.960; labels 0.008 p 0.780
+   paragraph - space  +0.078 | within 0.087 p 0.711; lines 0.078 p 0.572; labels 0.078 p 0.595
+   u line - space     -0.075 | within 0.051 p 0.816; lines 0.068 p 0.950; labels 0.079 p 0.771
+   need space 0.922, line 0.889, paragraph 1.000
+   cracks (26): shcthy (a sign off the wheel: cth) x3, cholpchd (no composition from one position under 12|3|4), ykshedy (no composition from one position under 12|3|4), cthdy (a sign off the wheel: cth), chckhy (a sign off the wheel: ckh), chcpheor (a sign off the wheel: cph), choekeey (no composition from one position under 12|3|4), chctho (a sign off the wheel: cth), tocpheey (a sign off the wheel: cph), chckhey (a sign off the wheel: ckh), sholfosdaiin (no composition from one position under 12|3|4), dalcheeeky (no composition from one position under 12|3|4), shckheody (a sign off the wheel: ckh), cfhol (no composition from one position under 12|3|4), shekeefy (no composition from one position under 12|3|4), chcthedy (a sign off the wheel: cth), sheocthy (a sign off the wheel: cth), chckhedy (a sign off the wheel: ckh), lpchees (no composition from one position under 12|3|4), shecthy (a sign off the wheel: cth), qocthedy (a sign off the wheel: cth), ykchdy (no composition from one position under 12|3|4), cphedy (a sign off the wheel: cph), shckhar (a sign off the wheel: ckh)
+   P-free in the layout of f66r (the reader accepted 9618 of 11265 drawn words (0.85)): held 0.045, readable 0.045, held alpha 0.007, held beta 0.007, held gamma 0.031, u held 0.093, u held gamma 0.070
+
+## line 5 word by word under 12|3|4 (left), the state carried from the start of the page; positions as what lies under the thread
+   -- disc 1 turns +4.2..+11.5 deg (+1.5 places, +0.09 quarter)
+   -- disc 3 turns -39.3..-32.3 deg (-6.8 places, -0.40 quarter)
+ 1 qokeeody       turned (1 candidates): qok(r1 qokar left) + eeody(r4 oteeody right)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 qok[ar]; r2 [d]; r3 o[t]ey; r4 o[t]eeody; beaks: v r4 (disc 3) -> row 170 q4, r1 gap dydas|o, v r3 (disc 2) -> row 171 q3, r1 gap r|okeey
+ 2 qokeody        held (1 candidates): qok(r1 qokar left) + eody(r4 oteeody right)
+     one disc alone reads it by (places of the row): d1 -0.9..+0.9; d2 -; d3 -1.6..+0.2
+     under the thread: r1 qok[ar]; r2 [d]; r3 o[t]ey; r4 ot[e]eody; centre [o]tardaly; beaks: v r4 (disc 3) -> row 170 q4, r1 dyda[s], v r3 (disc 2) -> row 171 q3, r1 gap r|okeey
+ 3 qokeody        held (1 candidates): qok(r1 qokar left) + eody(r4 oteeody right)
+     one disc alone reads it by (places of the row): d1 -0.9..+0.9; d2 -; d3 -0.7..+0.2
+     under the thread: r1 qok[ar]; r2 [d]; r3 o[t]ey; r4 ot[e]eody; centre [o]tardaly; beaks: v r4 (disc 3) -> row 170 q4, r1 dyda[s], v r3 (disc 2) -> row 171 q3, r1 gap r|okeey
+ 4 qokar          held (1 candidates): qokar(r1 qokar whole)
+     one disc alone reads it by (places of the row): d1 -1.3..+1.3; d2 -; d3 -
+     under the thread: r1 qok[ar]; r2 [d]; r3 o[t]ey; r4 ot[e]eody; centre [o]tardaly; beaks: v r4 (disc 3) -> row 170 q4, r1 dyda[s], v r3 (disc 2) -> row 171 q3, r1 gap r|okeey
+   -- disc 3 turns +12.2..+28.4 deg (+3.8 places, +0.23 quarter)
+ 5 sheky          turned (1 candidates): sheky(r4 sheky whole)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 +2.3..+5.4
+     under the thread: r1 qok[ar]; r2 [d]; r3 o[t]ey; r4 sh[e]ky; centre [ocfh]or; beaks: v r4 (disc 3) -> row 172 q4, r1 [s]aiin, v r3 (disc 2) -> row 171 q3, r1 gap r|okeey
+   -- disc 3 turns -28.4..-7.4 deg (-3.4 places, -0.20 quarter)
+ 6 qokeeody       turned (1 candidates): qok(r1 qokar left) + eeody(r4 oteeody right)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -5.4..-1.4
+     under the thread: r1 qok[ar]; r2 [d]; r3 o[t]ey; r4 o[t]eeody; beaks: v r4 (disc 3) -> row 170 q4, r1 gap dydas|o, v r3 (disc 2) -> row 171 q3, r1 gap r|okeey
+   -- disc 1 turns +16.9..+24.3 deg (+3.9 places, +0.23 quarter)
+   -- disc 3 turns -15.6..-2.6 deg (-1.7 places, -0.10 quarter)
+ 7 okedy          turned (1 candidates): oke(r1 okeey left) + dy(r4 oteeody right)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 ok[e]ey; r2 [y]; r3 o[t]ey; r4 otee[o]dy; centre [o]tardaly; beaks: v r4 (disc 3) -> row gap, r1 gap d|o, v r3 (disc 2) -> row 169v q3, r1 gap dal|karody
+   -- disc 1 turns +18.9..+25.0 deg (+4.1 places, +0.24 quarter)
+   -- disc 2 turns -9.3..+0.0 deg (-0.9 places, -0.05 quarter)
+   -- disc 3 turns +74.1..+87.4 deg (+15.2 places, +0.90 quarter)
+ 8 kodary         turned (1 candidates): k(r1 karody left) + odar(r4 teodar right) + y(r3 otey right)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 k[ar]ody; r2 [t]; r3 ote[y]; r4 te[o]dar; beaks: v r4 (disc 3) -> row o q1, r1 [v], v r3 (disc 2) -> row v q3, r1 pch[ch]y
+
+## line 13 word by word under 12|3|4 (left), the state carried from the start of the page; positions as what lies under the thread
+   -- disc 2 turns -8.0..+0.0 deg (-0.8 places, -0.04 quarter)
+ 1 ol             held (1 candidates): ol(r3 lkeeol right)
+     one disc alone reads it by (places of the row): d1 +22.9..+24.2; d2 -1.5..+0.0; d3 +1.9..+3.6
+     under the thread: r1 kar[o]dy; r2 gap t|s; r3 lkee[o]l; r4 otod[al]; centre olkeed[al] [oke]ar [ocfhor]; beaks: v r4 (disc 3) -> row 170 q4, r1 dyda[s], v r3 (disc 2) -> row gap, r1 dd[al]
+   -- disc 2 turns -69.9..-63.5 deg (-12.6 places, -0.74 quarter)
+   -- disc 3 turns -19.5..-13.1 deg (-3.1 places, -0.18 quarter)
+ 2 cheeky         turned (1 candidates): che(r3 chedaiin left) + eky(r4 sheky right)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 kar[o]dy; r2 gap t|s; r3 che[d]aiin; r4 [sh]eky; centre [ocfho]r; beaks: v r4 (disc 3) -> row 169v q4, r1 [sh]keal, v r3 (disc 2) -> row gap, r1 gap m|sos
+   -- disc 1 turns +75.5..+86.3 deg (+15.3 places, +0.90 quarter)
+ 3 daiir          turned (1 candidates): daiir(r1 daiir whole)
+     one disc alone reads it by (places of the row): d1 +14.3..+16.3; d2 -; d3 -
+     under the thread: r1 d[aiir]; r2 [@170;]; r3 che[d]aiin; r4 [sh]eky; centre [ocfho]r; beaks: v r4 (disc 3) -> row 169v q3, r1 d[al], v r3 (disc 2) -> row e q4, r1 she[r]
+ 4 chky           held (1 candidates): ch(r3 chedaiin left) + ky(r4 sheky right)
+     one disc alone reads it by (places of the row): d1 -; d2 -5.5..-4.4, -0.1..+0.8; d3 -1.7..+0.5
+     under the thread: r1 d[aiir]; r2 [@170;]; r3 ch[e]daiin; r4 sh[e]ky; centre [ocfh]or; beaks: v r4 (disc 3) -> row 169v q3, r1 d[al], v r3 (disc 2) -> row e q4, r1 she[r]
+   -- disc 1 turns -55.8..-47.0 deg (-9.7 places, -0.57 quarter)
+ 5 axor           turned (1 candidates): a(r1 a whole) + x(r2 x whole) + or(rc ocfhor right)
+     one disc alone reads it by (places of the row): d1 -10.5..-8.9; d2 -; d3 -
+     under the thread: r1 [a]; r2 [x]; r3 ch[e]daiin; r4 sh[e]ky; centre [ocfh]or; beaks: v r4 (disc 3) -> row r q4, r1 qok[ar], v r3 (disc 2) -> row m q1, r1 ok[e]es
+   -- disc 1 turns -30.4..-25.6 deg (-5.3 places, -0.31 quarter)
+   -- disc 2 turns +23.3..+29.5 deg (+5.0 places, +0.29 quarter)
+ 6 akar           turned (1 candidates): a(r3 aros left) + kar(r1 karody left)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 kar[o]dy; r2 [t]; r3 [ar]os; r4 sh[e]ky; centre [ocfh]or; beaks: v r4 (disc 3) -> row 169v q4, r1 [sh]keal, v r3 (disc 2) -> row 172 q1, r1 [o]
+ 7 sh             held (1 candidates): sh(r4 sheky left)
+     one disc alone reads it by (places of the row): d1 +24.1..+25.2, -20.3..-19.3, -14.6..-13.4; d2 +16.5..+18.4, -23.8..-21.8; d3 -0.4..+0.8
+     under the thread: r1 kar[o]dy; r2 [t]; r3 [ar]os; r4 sh[e]ky; centre [ocfh]or; beaks: v r4 (disc 3) -> row 169v q4, r1 [sh]keal, v r3 (disc 2) -> row 172 q1, r1 [o]
+   -- disc 1 turns -6.2..+0.0 deg (-0.6 places, -0.03 quarter)
+ 8 y              held (1 candidates): y(r1 karody right)
+     one disc alone reads it by (places of the row): d1 +5.6..+6.6, +7.2..+8.3, +10.5..+11.6, +12.1..+13.1, +12.5..+13.6, +15.9..+16.8, +17.3..+18.5, +17.4..+18.8, +29.3..+30.3, +30.1..+31.2, -25.5..-24.1, -20.0..-19.1, -4.4..-3.4, -4.2..-3.3, -1.2..+0.0; d2 +0.5..+3.2, +18.1..+20.0, +21.1..+22.9, -12.1..-9.9, -4.1..-2.4; d3 +14.7..+16.2, +17.9..+18.7, +22.8..+23.6, -29.8..-29.1, -19.7..-19.1, -13.8..-10.8, -6.4..-5.2, -1.6..-0.2
+     under the thread: r1 karo[d]y; r2 [s]; r3 [ar]os; r4 sh[e]ky; centre [ocfh]or; beaks: v r4 (disc 3) -> row 169v q4, r1 sh[k]eal, v r3 (disc 2) -> row gap, r1 [r]kedam
+   -- disc 2 turns -31.4..-23.3 deg (-5.2 places, -0.30 quarter)
+ 9 daiin          turned (1 candidates): daiin(r3 chedaiin right)
+     one disc alone reads it by (places of the row): d1 -; d2 +23.2..+26.0, -33.2..-30.0, -5.9..-4.4; d3 -
+     under the thread: r1 karo[d]y; r2 [s]; r3 che[d]aiin; r4 sh[e]ky; centre [ocfh]or; beaks: v r4 (disc 3) -> row 169v q4, r1 sh[k]eal, v r3 (disc 2) -> row 170 q1, r1 [s]os
+
+# f66r: 129 s
+
+# f58r: his reading through box.sources.page (remotefox/cteni/f58r.txt, remotefox), 41 lines, 373 words, 3 paragraphs; a verdict only under 12|3|4, the others beside it
+
+## f58r under 1|2|34  (no verdict): unique pieces (one item of their disc carries the text; ties weighted): singles 0.00 of 200, pieces of >= 2 letters 0.46 of 420; words all of whose pieces are unique 49 of 373
+   held               +0.075 | within 0.072 p 0.493; lines 0.072 p 0.333
+   readable           +0.072 | within 0.067 p 0.388; lines 0.068 p 0.303
+   held alpha         +0.016 | within 0.011 p 0.179; lines 0.016 p 1.000
+   held beta          +0.019 | within 0.013 p 0.308; lines 0.016 p 0.269
+   held gamma         +0.040 | within 0.046 p 0.831; lines 0.038 p 0.423
+   u held             +0.061 | within 0.041 p 0.423; lines 0.061 p 0.537
+   u held gamma       +0.041 | within 0.041 p 0.607; lines 0.041 p 0.532
+   line - space       -0.050 | within 0.011 p 0.891; lines 0.021 p 0.970; labels 0.010 p 0.884
+   paragraph - space  +0.082 | within 0.086 p 0.632; lines 0.086 p 0.692; labels 0.086 p 0.747
+   u line - space     -0.120 | within 0.043 p 0.826; lines 0.047 p 0.866; labels 0.067 p 0.873
+   need space 0.918, line 0.868, paragraph 1.000
+   cracks (63): cholfy (no composition from one position under 1|2|34), chofchol (no composition from one position under 1|2|34), ckhy (a sign off the wheel: ckh), olchear (no composition from one position under 1|2|34), olchokal (no composition from one position under 1|2|34), ykechod (no composition from one position under 1|2|34), sholalaim (no composition from one position under 1|2|34), dchairam (no composition from one position under 1|2|34), torchey (no composition from one position under 1|2|34), choltam (no composition from one position under 1|2|34), cholkeey (no composition from one position under 1|2|34), sholteol (no composition from one position under 1|2|34), toleeshal (no composition from one position under 1|2|34), oleeam (no composition from one position under 1|2|34), otalcheam (no composition from one position under 1|2|34), qocphody (a sign off the wheel: cph), qoetaiin (no composition from one position under 1|2|34), choldal (no composition from one position under 1|2|34), otalchal (no composition from one position under 1|2|34), choldy (no composition from one position under 1|2|34), dalchal (no composition from one position under 1|2|34), qopaim (no composition from one position under 1|2|34), qotyshey (no composition from one position under 1|2|34), dalchdy (no composition from one position under 1|2|34), cholraly (no composition from one position under 1|2|34), cholaiin (no composition from one position under 1|2|34), ysheockhy (a sign off the wheel: ckh), oleesey (no composition from one position under 1|2|34), arodaom (no composition from one position under 1|2|34), qotaily (no composition from one position under 1|2|34), cholkor (no composition from one position under 1|2|34), dcholy (no composition from one position under 1|2|34), chalolky (no composition from one position under 1|2|34), chotam (no composition from one position under 1|2|34), olseem (no composition from one position under 1|2|34), aleedy (no composition from one position under 1|2|34), chotar (no composition from one position under 1|2|34), qokalchar (no composition from one position under 1|2|34), takain (no composition from one position under 1|2|34), cheoekar (no composition from one position under 1|2|34), opcheear (no composition from one position under 1|2|34), ofadain (no composition from one position under 1|2|34), opsheolaiin (no composition from one position under 1|2|34), chaltar (no composition from one position under 1|2|34), sheeetchy (no composition from one position under 1|2|34), yshealkair (no composition from one position under 1|2|34), odshchol (no composition from one position under 1|2|34), otarchol (no composition from one position under 1|2|34), chtaldy (no composition from one position under 1|2|34), schocthey (a sign off the wheel: cth), yssheol (no composition from one position under 1|2|34), ytaipom (no composition from one position under 1|2|34), ckhol (a sign off the wheel: ckh), sheoctham (a sign off the wheel: cth), chockhy (a sign off the wheel: ckh), chcthy (a sign off the wheel: cth), ykeeshy (no composition from one position under 1|2|34), olchocfhy (no composition from one position under 1|2|34), cphol (a sign off the wheel: cph), cholols (no composition from one position under 1|2|34), olfcham (no composition from one position under 1|2|34), qockhy (a sign off the wheel: ckh), yroleeey (no composition from one position under 1|2|34)
+
+## f58r under 1|23|4  (no verdict): unique pieces (one item of their disc carries the text; ties weighted): singles 0.05 of 231, pieces of >= 2 letters 0.60 of 488; words all of whose pieces are unique 69 of 373
+   held               +0.083 | within 0.086 p 0.687; lines 0.091 p 0.970
+   readable           +0.080 | within 0.083 p 0.657; lines 0.088 p 0.945
+   held alpha         +0.016 | within 0.011 p 0.274; lines 0.019 p 0.905
+   held beta          +0.021 | within 0.021 p 0.572; lines 0.021 p 0.572
+   held gamma         +0.046 | within 0.054 p 0.841; lines 0.054 p 0.975
+   u held             +0.087 | within 0.058 p 0.194; lines 0.072 p 0.209
+   u held gamma       +0.058 | within 0.043 p 0.259; lines 0.043 p 0.184
+   line - space       -0.018 | within -0.005 p 0.597; lines 0.018 p 0.781; labels 0.011 p 0.737
+   paragraph - space  +0.087 | within 0.094 p 0.697; lines 0.097 p 0.761; labels 0.087 p 0.627
+   u line - space     -0.113 | within 0.016 p 0.816; lines 0.052 p 0.945; labels 0.012 p 0.830
+   need space 0.913, line 0.895, paragraph 1.000
+   cracks (33): chofchol (no composition from one position under 1|23|4), ckhy (a sign off the wheel: ckh), ykechod (no composition from one position under 1|23|4), sholalaim (no composition from one position under 1|23|4), dchairam (no composition from one position under 1|23|4), choltam (no composition from one position under 1|23|4), sholteol (no composition from one position under 1|23|4), toleeshal (no composition from one position under 1|23|4), oleeam (no composition from one position under 1|23|4), chepchey (no composition from one position under 1|23|4), qocphody (a sign off the wheel: cph), qopaim (no composition from one position under 1|23|4), typchey (no composition from one position under 1|23|4), qotyshey (no composition from one position under 1|23|4), ysheockhy (a sign off the wheel: ckh), chalolky (no composition from one position under 1|23|4), olseem (no composition from one position under 1|23|4), aleedy (no composition from one position under 1|23|4), takain (no composition from one position under 1|23|4), ofadain (no composition from one position under 1|23|4), chaltar (no composition from one position under 1|23|4), sheeetchy (no composition from one position under 1|23|4), yshealkair (no composition from one position under 1|23|4), chtaldy (no composition from one position under 1|23|4), schocthey (a sign off the wheel: cth), ytaipom (no composition from one position under 1|23|4), ckhol (a sign off the wheel: ckh), sheoctham (a sign off the wheel: cth), chockhy (a sign off the wheel: ckh), chcthy (a sign off the wheel: cth), cphol (a sign off the wheel: cph), qockhy (a sign off the wheel: ckh), yroleeey (no composition from one position under 1|23|4)
+
+## f58r under 12|3|4: unique pieces (one item of their disc carries the text; ties weighted): singles 0.05 of 244, pieces of >= 2 letters 0.60 of 496; words all of whose pieces are unique 70 of 373
+   held               +0.091 | within 0.088 p 0.373; lines 0.091 p 0.652
+   readable           +0.088 | within 0.083 p 0.353; lines 0.088 p 0.567
+   held alpha         +0.019 | within 0.011 p 0.114; lines 0.017 p 0.502
+   held beta          +0.024 | within 0.021 p 0.478; lines 0.024 p 0.682
+   held gamma         +0.048 | within 0.054 p 0.726; lines 0.051 p 0.716
+   u held             +0.071 | within 0.057 p 0.338; lines 0.071 p 0.692
+   u held gamma       +0.043 | within 0.029 p 0.498; lines 0.043 p 0.682
+   line - space       -0.010 | within -0.005 p 0.572; lines 0.020 p 0.811; labels -0.010 p 0.674
+   paragraph - space  +0.095 | within 0.092 p 0.438; lines 0.099 p 0.687; labels 0.095 p 0.587
+   u line - space     -0.014 | within 0.020 p 0.602; lines 0.069 p 0.791; labels 0.076 p 0.564
+   need space 0.905, line 0.895, paragraph 1.000
+   cracks (28): chofchol (no composition from one position under 12|3|4), ckhy (a sign off the wheel: ckh), ykechod (no composition from one position under 12|3|4), sholalaim (no composition from one position under 12|3|4), dchairam (no composition from one position under 12|3|4), toleeshal (no composition from one position under 12|3|4), oleeam (no composition from one position under 12|3|4), chepchey (no composition from one position under 12|3|4), qocphody (a sign off the wheel: cph), qoetaiin (no composition from one position under 12|3|4), qopaim (no composition from one position under 12|3|4), typchey (no composition from one position under 12|3|4), qotyshey (no composition from one position under 12|3|4), ysheockhy (a sign off the wheel: ckh), chalolky (no composition from one position under 12|3|4), olseem (no composition from one position under 12|3|4), ofadain (no composition from one position under 12|3|4), opsheolaiin (no composition from one position under 12|3|4), yshealkair (no composition from one position under 12|3|4), schocthey (a sign off the wheel: cth), ytaipom (no composition from one position under 12|3|4), ckhol (a sign off the wheel: ckh), sheoctham (a sign off the wheel: cth), chockhy (a sign off the wheel: ckh), chcthy (a sign off the wheel: cth), cphol (a sign off the wheel: cph), qockhy (a sign off the wheel: ckh), yroleeey (no composition from one position under 12|3|4)
+   P-free in the layout of f58r (the reader accepted 12417 of 14516 drawn words (0.86)): held 0.035, readable 0.035, held alpha 0.003, held beta 0.005, held gamma 0.027, u held 0.017, u held gamma 0.017
+
+# f58r: 159 s
+
+# time 289 s (one process), peak memory 190 MB
+exit 0
