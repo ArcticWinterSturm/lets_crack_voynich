@@ -48,7 +48,9 @@ Hold      (zadani_sloupec_zobacek 9 Nov 2026, point 2) a setting at the start of
           (None before a word uses it); every composition a word keeps (thread.greedy, ties included) narrows it,
           after every word the beak's arc J_e - J_b must meet X - tip_b; a state whose intervals lie inside
           another's is dropped. A word with no composition (a crack) passes and binds nothing. Where it breaks: the
-          word, the disc whose interval it misses (or the beak) and the least turn in places of the row.
+          word, the disc whose interval it misses (or the beak) and the least turn in places of the row; bind, the
+          first word that takes a bound disc in every composition. A target is a cell (cell(): halfway across the
+          gaps to the neighbouring glyphs), any pair of discs (the sign checked against geometry_vm.aim).
 
 Nothing is capped.
 """
@@ -1026,14 +1028,33 @@ POINTERS = (
 RING_NAMES = ("r1", "r2", "r3", "r4")
 
 
+@functools.cache
+def cell(ring: int, place: int) -> Arc:
+    """
+    The window of an item (a place of the row, a mark of ring 1) as a person aims at it: from halfway across the gap
+    to the glyph before its first glyph to halfway across the gap to the glyph after its last (addendum 9 Nov 18:24; his
+    "nastavit zobacek na pismeno easy": the beak is set on the nearest sign, not into the 1.5-3 degrees of its glyph).
+    """
+    items = thread.glyph_items(ring)
+    own = items[place]
+    first, last = own.glyphs[0].start, own.glyphs[-1].end
+    others = [g for k, found in enumerate(items) if k != place for g in found.glyphs]
+    before = min(others, key=lambda g: (first - g.end) % 360)
+    after = min(others, key=lambda g: (g.start - last) % 360)
+    lo = before.end + thread.signed(first - before.end) / 2
+    hi = last + thread.signed(after.start - last) / 2
+    return thread.arc(lo, hi)
+
+
 @dataclass(frozen=True)
 class Hold:
-    """How far a setting holds: words written before the break (all of them when it holds), the breaking word, the disc that would have to turn ('beak' when both intervals hold but the beak leaves the target) and the least turn in places of the row."""
+    """How far a setting holds: words written before the break (all of them when it holds), the breaking word, the disc that would have to turn ('beak' when both intervals hold but the beak leaves the target), the least turn in places of the row, and the first word every composition of which takes a bound disc (None: no such word)."""
 
     words: int
     breaker: int | None = None
     disc: str | None = None
     places: float | None = None
+    bind: int | None = None
 
 
 def hold(words: list[list[thread.Composition]], pointer: Pointer, target: Arc) -> Hold:
@@ -1041,10 +1062,13 @@ def hold(words: list[list[thread.Composition]], pointer: Pointer, target: Arc) -
     discs = pointer.discs
     allowed = pointer.allowed(target)
     states: list[tuple[Arc | None, ...]] = [(None,) * len(discs)]
+    bind = None
     for k, found in enumerate(words):
         if not found:
             continue
         parts = {tuple(c.basic[d] for d in discs) for c in found}
+        if bind is None and all(any(a is not None for a in part) for part in parts):
+            bind = k
         after, least = [], None
         for state in states:
             for part in parts:
@@ -1054,9 +1078,9 @@ def hold(words: list[list[thread.Composition]], pointer: Pointer, target: Arc) -
                 elif least is None or miss[0] < least[0]:
                     least = miss
         if not after:
-            return Hold(k, k, least[1], least[0] / thread.CLICK)
+            return Hold(k, k, least[1], least[0] / thread.CLICK, bind)
         states = widest(after)
-    return Hold(len(words))
+    return Hold(len(words), bind=bind)
 
 
 def narrowed(state: tuple[Arc | None, ...], part: tuple[Arc | None, ...], discs: tuple[int, ...], allowed: Arc) -> tuple[tuple[Arc | None, ...] | None, tuple[float, str] | None]:
