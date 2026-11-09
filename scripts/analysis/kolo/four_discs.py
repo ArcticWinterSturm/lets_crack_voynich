@@ -185,7 +185,7 @@ def parse_args() -> argparse.Namespace:
     lazy_parser.add_argument("--line", type=int, action="append", help=f"lines read word by word, default {LAZY_LINES}")
     lazy_parser.add_argument("--seed", type=int, default=LAZY_SEED)
     column_parser = commands.add_parser("column", help="the column of f66r as the setting of the beak at the start of a line")
-    column_parser.add_argument("what", choices=("plant", "power", "f66r"))
+    column_parser.add_argument("what", choices=("plant", "power", "floor", "f66r"))
     column_parser.add_argument("--pointer", type=int, action="append", choices=range(1, len(moves.POINTERS) + 1), help="plant only: pointers 1-6 (repeatable; default all)")
     column_parser.add_argument("--draws", type=int, default=COLUMN_DRAWS, help=f"draws of the null (power: use {POWER_DRAWS})")
     column_parser.add_argument("--combo", action="append", help=f"power only: pointer:ties (repeatable; default {', '.join(POWER_COMBOS)})")
@@ -1226,6 +1226,9 @@ MARK_LETTERS = ("o", "d", "l", "r", "m", "f", "s", "y", "a", "k")
 SIGN_ON_ROW = {"@169;": "169v", "@172;": "172", "@195;": "172", "c": "e"}
 MODES = ("P-hold", "P-free", "P-hold, no reader")
 MOVING_MODES = ("P-hold", "P-hold, thread moves", "P-free, thread moves")
+FLOOR_MODE = "P-every word"
+EVERY_WORD = moves.Step("every disc anew before every word", lambda k: (None,) * 4)
+FLOOR_POINTERS = (5, 6)
 COLUMN_PREDICTION = (
     "prediction (Opus 9 Nov 18:08, before the run): P-hold on the pointers at the row (1-4) passes weakly or not at all, "
     "since a word seldom forces the row; on the beaks at ring 1 (5, 6) it passes. On the manuscript the column beats the "
@@ -1401,6 +1404,8 @@ def test_row(pointer: moves.Pointer, ties: str, side: str, r: dict, note: str = 
 def column(args: argparse.Namespace) -> None:
     if args.what == "plant":
         column_plant(args)
+    elif args.what == "floor":
+        column_floor(args)
     elif args.what == "power":
         column_power(args)
     else:
@@ -1462,7 +1467,7 @@ def write_plant(pointer: moves.Pointer, ties: str, mode: str, lines: list[list[s
     planted: dict[int, list[str]] = {}
     progress = report.Progress(report.job_name(), total=len(concerned), part="column_plant", unit="line")
     for line in concerned:
-        if mode.startswith("P-free"):
+        if mode.startswith("P-free") or mode == FLOOR_MODE:
             target = None
         else:
             ring, place = cells[targets[line][0]][int(rng.integers(len(cells[targets[line][0]])))]
@@ -1470,7 +1475,7 @@ def write_plant(pointer: moves.Pointer, ties: str, mode: str, lines: list[list[s
         start = moves.pinned_start(rng, pointer, target)
         lengths = [len(w.written) for w in lines[line - 1]]
         reading = None if mode == "P-hold, no reader" else accept
-        step = moves.moving_step(pointer, rng) if moving else moves.held_step(pointer)
+        step = EVERY_WORD if mode == FLOOR_MODE else moves.moving_step(pointer, rng) if moving else moves.held_step(pointer)
         planted[line], _ = moves.plant_line(rng, lengths, thread.BASIC, step, start, accept=reading)
         progress.advance()
     progress.finish()
@@ -1565,6 +1570,47 @@ def column_power(args: argparse.Namespace) -> None:
 
 def combos(text: str) -> set[tuple[str, str]]:
     return {tuple(x.split(":")) for x in text.split(",")} if text else set()
+
+
+def column_floor(args: argparse.Namespace) -> None:
+    """
+    The floor of the hold (Fable, addendum 19:01, run once): plants where every disc, the bound pair included, takes a
+    new position before every word and nothing is pinned, read as every other plant, POWER_SEEDS seeds, pointers 5 and
+    6 under both rules of ties. Per seed the mean words the best target holds and the share of (line, target) holding
+    the whole line, beside the manuscript's. A manuscript inside the seeds' range: the state changes every word; above
+    it: it holds two or three words, and which words hold together is printed (the trace).
+    """
+    lines = his_lines()
+    signs = column_signs()
+    seeds = range(args.first_seed, args.first_seed + args.seeds)
+    print(f"# floor of the hold (Fable, addendum 19:01): plant {FLOOR_MODE} (every disc anew before every word, nothing pinned), the greedy reader as in every plant; seeds {POWER_SEED + seeds.start}..{POWER_SEED + seeds.stop - 1}; his reading ({lines[0][0].source.name}); the strict hold (the pair stands); cuts wlr only (inner cuts not covered)")
+    print("# fixed before the run: the manuscript inside the range of the seeds' best-target hold = the state changes every word; above it = it holds two or three words, and the runs of words held together are the trace")
+    for number in FLOOR_POINTERS:
+        pointer = moves.POINTERS[number - 1]
+        targets = column_targets(pointer, signs, len(lines), union=False)
+        concerned = [line for line, own in targets.items() if own]
+        for ties in thread.TIE_RULES:
+            best, whole = [], []
+            for seed in seeds:
+                reader = Reader()
+                rng = np.random.default_rng(POWER_SEED + seed)
+                planted, _ = write_plant(pointer, ties, FLOOR_MODE, lines, targets, concerned, rng, reader)
+                table = {line: line_holds([reader.of_text(w, thread.LEFT, ties) for w in planted[line]], pointer) for line in concerned}
+                best.append(float(np.mean([t.held.max() for t in table.values()])))
+                whole.append(float(np.mean([(t.held == t.words).mean() for t in table.values()])))
+            reader = Reader()
+            found = {line: line_holds([reader.of_word(w, thread.LEFT, ties) for w in lines[line - 1]], pointer) for line in concerned}
+            here = float(np.mean([t.held.max() for t in found.values()]))
+            here_whole = float(np.mean([(t.held == t.words).mean() for t in found.values()]))
+            where = "inside the floor: the state changes every word" if min(best) <= here <= max(best) else ("above the floor: it holds two or three words" if here > max(best) else "below the floor")
+            print(f"\n## {number}:{ties} {pointer.name}, {len(concerned)} lines: floor best-target hold {min(best):.2f}..{max(best):.2f} (median {np.median(best):.2f}), whole lines {min(whole):.2f}..{max(whole):.2f}; manuscript {here:.2f}, whole {here_whole:.2f}: {where}", flush=True)
+            print("   per seed best-target hold: " + " ".join(f"{b:.2f}" for b in best))
+            if here > max(best):
+                names = level(pointer)[0]
+                for line in concerned:
+                    t = int(found[line].held.argmax())
+                    held = found[line].held[t]
+                    print(f"   line {line:2d} best {names[t]} holds {held}: {' '.join(w.written for w in lines[line - 1][:held])} | {' '.join(w.written for w in lines[line - 1][held:held + 1])}")
 
 
 def column_manuscript(args: argparse.Namespace) -> None:
