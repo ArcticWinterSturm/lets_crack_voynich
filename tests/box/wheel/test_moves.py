@@ -327,3 +327,13 @@ def test_bind_is_the_first_word_that_takes_a_bound_disc(paper) -> None:
     held = moves.hold(words, moves.POINTERS[5], thread.arc(0.0, 359.0))
 
     assert held.bind == 0
+
+
+def test_two_states_equal_but_for_rounding_leave_one_state() -> None:
+    start = ties(((0.0, 100.0),))
+    near = ties(((10.0, 20.0),), ((10.0, 20.0 + 1e-10),))
+
+    read = moves.lazy_read([start, near, ties(((15.0, 16.0),))], 1)
+
+    assert len(read[1].states) == 1
+    assert read[2].kind == moves.HELD

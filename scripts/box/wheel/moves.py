@@ -1423,7 +1423,7 @@ def lazy_read(words: list[Ties], n: int, detail: bool = False, start: tuple[Box,
 
 def lazy_word(states: list[Box], options: Ties, n: int, detail: bool) -> tuple[LazyWord, list[Box]]:
     slo, sw = box_arrays(states, n)
-    s_set = np.array([[part is not None for part in s] for s in states], dtype=bool)
+    s_set = np.array([[part is not None for part in s] for s in states], dtype=bool).reshape(len(states), n)
     a_lo, a_w = slo[:, None, :], sw[:, None, :]
     b_lo, b_w = options.lo[None, :, :], options.width[None, :, :]
     met = ((b_lo - a_lo) % 360 < a_w + INSIDE) | ((a_lo - b_lo) % 360 < b_w + INSIDE)
@@ -1464,7 +1464,7 @@ def lazy_word(states: list[Box], options: Ties, n: int, detail: bool) -> tuple[L
             new[d] = common
             used.setdefault(d, []).append(common)
         after.append(tuple(new))
-    kept = widest(after)
+    kept = [after[i] for i in outermost(after, n)]
     word = LazyWord(
         HELD if least == 0 else TURNED,
         any(apart(parts) for parts in used.values()),
