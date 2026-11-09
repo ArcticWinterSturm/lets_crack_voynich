@@ -1,0 +1,844 @@
+# lazy reader (zadani_mene_disku 9 Nov 2026): ties of the greedy reader (box.wheel.thread.greedy, cuts wlr, one piece of an item, the decomposition under the grouping read), rule of ties 'lazy'
+#   (lazy: every tie, the state breaks it; row: only ties whose one-letter pieces are signs of the row, after the greedy key, A3);
+#   the state carried over the whole page: per disc the interval of its position since its last turn; a word is HELD when a tie fits the state,
+#   else the fewest discs turn, then the least turn; readable = held and every fitting tie within one place of the row of each other on every disc it uses.
+#   Per gap (the strongest boundary since the last word read: space, line break, paragraph break) without the reader's choice: whether no turn reads the next word
+#   ('need' = it does not), and per disc whether a turn of that disc alone reads it by: none (0), neighbour (1 +- 0.5 places), quarter (17 +- 1), half (34 +- 1).
+#   Nulls (200 draws each, the same code): within = words shuffled in the line; lines = lines shuffled on the page; dealt = words dealt over the page; turned = arcs turned by word type. p>= = (1 + draws >= real) / (1 + draws).
+#   Compared among the three groupings of three discs 1|2|34, 1|23|4, 12|3|4; 1|2|3|4, 12|34 are references (more and fewer degrees of freedom).
+
+# plants in the layout of f66r (his reading: word lengths of its 32 lines, its paragraphs), written under 12|3|4, every line from a drawn start;
+#   pieces per word as on f66r {1: 22, 2: 100, 3: 103, 4: 36, 5: 26}, slips 0.04, no filler; the scribe writes for the reader: a word is taken only when the greedy reader
+#   from the left under 12|3|4 with the rule 'lazy' returns its planted pieces among its ties (rejection, before the slip); seed 909
+# criteria (before the run):
+#   gate, P-step under 12|3|4 left: on every word that uses disc d (not its first use in a line) the reader's turn of d holds the sum of the planted turns of d
+#     since its last use (no turn of d when that sum is 0) on >= 0.8 of these uses; apart: the disc turned and the reader moved nothing, the reader moved another disc;
+#   tool check (not a gate): 12|3|4 reads more words held than 1|23|4 and 1|2|34 on P-step;
+#   P-free: readable below P-step, and no 'alone' window (neighbour, quarter, half; any disc, spaces) above the nulls dealt and turned at p>= < 0.01.
+# prediction Opus 18:24: recovery about 0.6, the loss mostly 'the disc turned, the reader moved nothing'. Fable: below 0.5 of the gaps.
+
+# P-step: before word k disc k mod 3 turns a quarter (+90), the others stand: written in 28 s; the reader accepted 10125 of 11870 drawn words (0.85)
+    1 cheddlykal okokal otodkal xrchy otodaram rmchy arkaldyr arkaldyr shekyshe
+    2 lker defoin daiinefo sin skedar kedaiin otre otae teodare
+    3 sotares aaiin aolsfeeor aiinoe olle deeodaaiin deeoday aotey oteros
+    4 daiy deeodal okeed dotey yrkaldy oteeodyf oteeof y ofchy saiin
+    5 oteyeely okly aralararram aralararlramv otodl arkaldylmv ytymv dkedvm
+    6 aiinvy otardalv oklal ochforallear adalal lros oaokeelyl oshokeelyl
+    7 dkedlk ofchey okaldyoin
+    8 oparairr okdr otodl dalaram ootoday arkaldyyom oarkaldyym omarkaldy otyy sheky
+    9 otodaramey leyam mkey meer eedarmr eedar oedarkeey oteyy ooyly oteyy
+   10 dkedar ar oteyo oeyly dakeyyo dakeyoor olklerotor yotodal sher
+   11 vram daramoefeo olkeedr ochfordrl doeeforchl lshdy leedaiin ldefo okeee
+   12 saiin saiinyy saymr emy eamn daiiiine aoten oteydal deeoy
+   13 tdr ardefo defo saiin saiin otsay oe oe otale
+   14 opaiin okeeodopaiin oeeod oaleeod oaroddyf daro dm m arkaldyr
+   15 oefeorveky aroeky ssdly shkaros okeo shkexo oxnar pxn rpn ddarf
+   16 dydass ss dyday otarday shydy oysh stodal otodal oks chedoks
+   17 tom mnteodar onrm pnar par po r
+   18 dshdyoy dshdyy okyly okf oparairdf otodafl lairal dramn dnmo
+   19 oksl oksly dydramaralarar d kashramaralarart mtsh shsm arkaldyt taiiny chedesky shees loks
+   20 rkedam rkedam otarrx xl otaal aaly aarl lteos qshel
+   21 ofcheyy dokey oked eaiin a deeodaly okeeyddy okedy tokeey ttey toteyey
+   22 tramx araxl smx armk arkaldyr oasheky oy ootsheky ootly xlyotal
+   23 otkeey ookeeyk okeeyl l l ofchorokear ochfor dofeeorookear doairdlyokeelys dsor
+   24 otardaly daiirao aolkeer olkesosaiinotr oeefosos sos tlsher taros yros ayr
+   25 oootal oootey teodaro voteodar teodary okeyar arre sherr shee
+   26 ar ar shd sh chedrd oaiinr otchedl dkalyotl dkalstl teodarm tml
+   27 shekyk kreky kedadlyk kkedar kdly otodaram otodox otolokm mmlees
+   28 daram daram otdaray otdyy dshdyy ar tdkef toteyf arfy ar
+   29 sheky dalky dal oklyal okyeey vyram oaramty otramaralarar arkaldy
+   30 otark otark k olkeedalm ookees mees l kedarp
+   31 teody dteoday oykedar doy oteyoy oteye steye eaiin dalotass
+   32 dydayo dydaly olks otodaly olyedar
+
+## summary (left = the greedy reader from the left, right = its mirror); value | null median and p per null
+
+### readable
+   1|2|34   left  0.235 | within 0.111 p>=0.005 p<=1.000; lines 0.221 p>=0.129 p<=0.950; dealt 0.045 p>=0.005 p<=1.000; turned 0.055 p>=0.005 p<=1.000
+   1|23|4   left  0.239 | within 0.118 p>=0.005 p<=1.000; lines 0.225 p>=0.055 p<=0.980; dealt 0.052 p>=0.005 p<=1.000; turned 0.062 p>=0.005 p<=1.000
+   12|3|4   left  0.239 | within 0.121 p>=0.005 p<=1.000; lines 0.225 p>=0.174 p<=0.915; dealt 0.048 p>=0.005 p<=1.000; turned 0.059 p>=0.005 p<=1.000
+   1|2|3|4  left  0.221 | within 0.131 p>=0.005 p<=1.000; lines 0.225 p>=0.682 p<=0.448; dealt 0.055 p>=0.005 p<=1.000; turned 0.062 p>=0.005 p<=1.000 (reference)
+   12|34    left  0.204 | within 0.095 p>=0.005 p<=1.000; lines 0.204 p>=0.677 p<=0.507; dealt 0.042 p>=0.005 p<=1.000; turned 0.059 p>=0.005 p<=1.000 (reference)
+
+### held
+   1|2|34   left  0.242 | within 0.118 p>=0.005 p<=1.000; lines 0.235 p>=0.219 p<=0.900; dealt 0.050 p>=0.005 p<=1.000; turned 0.059 p>=0.005 p<=1.000
+   1|23|4   left  0.239 | within 0.121 p>=0.005 p<=1.000; lines 0.232 p>=0.333 p<=0.786; dealt 0.055 p>=0.005 p<=1.000; turned 0.062 p>=0.005 p<=1.000
+   12|3|4   left  0.239 | within 0.125 p>=0.005 p<=1.000; lines 0.235 p>=0.398 p<=0.731; dealt 0.055 p>=0.005 p<=1.000; turned 0.061 p>=0.005 p<=1.000
+   1|2|3|4  left  0.225 | within 0.138 p>=0.005 p<=1.000; lines 0.235 p>=0.896 p<=0.169; dealt 0.059 p>=0.005 p<=1.000; turned 0.062 p>=0.005 p<=1.000 (reference)
+   12|34    left  0.211 | within 0.100 p>=0.005 p<=1.000; lines 0.215 p>=0.761 p<=0.438; dealt 0.048 p>=0.005 p<=1.000; turned 0.062 p>=0.005 p<=1.000 (reference)
+
+### crack
+   1|2|34   left  0.024 | within 0.024 p>=1.000 p<=1.000; lines 0.024 p>=1.000 p<=1.000; dealt 0.024 p>=1.000 p<=1.000; turned 0.024 p>=1.000 p<=1.000
+   1|23|4   left  0.003 | within 0.003 p>=1.000 p<=1.000; lines 0.003 p>=1.000 p<=1.000; dealt 0.003 p>=1.000 p<=1.000; turned 0.003 p>=1.000 p<=1.000
+   12|3|4   left  0.000 | within 0.000 p>=1.000 p<=1.000; lines 0.000 p>=1.000 p<=1.000; dealt 0.000 p>=1.000 p<=1.000; turned 0.000 p>=1.000 p<=1.000
+   1|2|3|4  left  0.000 | within 0.000 p>=1.000 p<=1.000; lines 0.000 p>=1.000 p<=1.000; dealt 0.000 p>=1.000 p<=1.000; turned 0.000 p>=1.000 p<=1.000 (reference)
+   12|34    left  0.104 | within 0.104 p>=1.000 p<=1.000; lines 0.104 p>=1.000 p<=1.000; dealt 0.104 p>=1.000 p<=1.000; turned 0.104 p>=1.000 p<=1.000 (reference)
+
+### need space
+   1|2|34   left  0.728 | within 0.872 p>=1.000 p<=0.005; lines 0.740 p>=0.920 p<=0.174; dealt 0.952 p>=1.000 p<=0.005; turned 0.936 p>=1.000 p<=0.005
+   1|23|4   left  0.738 | within 0.871 p>=1.000 p<=0.005; lines 0.746 p>=0.836 p<=0.328; dealt 0.945 p>=1.000 p<=0.005; turned 0.938 p>=1.000 p<=0.005
+   12|3|4   left  0.739 | within 0.872 p>=1.000 p<=0.005; lines 0.747 p>=0.766 p<=0.368; dealt 0.946 p>=1.000 p<=0.005; turned 0.942 p>=1.000 p<=0.005
+   1|2|3|4  left  0.755 | within 0.856 p>=1.000 p<=0.005; lines 0.743 p>=0.184 p<=0.876; dealt 0.942 p>=1.000 p<=0.005; turned 0.938 p>=1.000 p<=0.005 (reference)
+   12|34    left  0.740 | within 0.881 p>=1.000 p<=0.005; lines 0.736 p>=0.378 p<=0.816; dealt 0.952 p>=1.000 p<=0.005; turned 0.930 p>=1.000 p<=0.005 (reference)
+
+### need line
+   1|2|34   left  0.963 | within 0.963 p>=0.587 p<=0.781; lines 0.963 p>=0.766 p<=0.697; dealt 0.963 p>=0.672 p<=0.706; turned 0.963 p>=0.816 p<=0.582
+   1|23|4   left  0.963 | within 0.963 p>=0.517 p<=0.836; lines 0.963 p>=0.761 p<=0.627; dealt 0.963 p>=0.607 p<=0.786; turned 0.963 p>=0.796 p<=0.617
+   12|3|4   left  0.963 | within 0.926 p>=0.498 p<=0.846; lines 0.963 p>=0.746 p<=0.692; dealt 0.963 p>=0.612 p<=0.736; turned 0.963 p>=0.741 p<=0.632
+   1|2|3|4  left  0.963 | within 0.926 p>=0.428 p<=0.900; lines 0.963 p>=0.672 p<=0.667; dealt 0.963 p>=0.532 p<=0.831; turned 0.963 p>=0.801 p<=0.652 (reference)
+   12|34    left  0.963 | within 0.963 p>=0.567 p<=0.806; lines 0.963 p>=0.846 p<=0.592; dealt 0.963 p>=0.622 p<=0.781; turned 0.963 p>=0.861 p<=0.532 (reference)
+
+### need paragraph
+   1|2|34   left  1.000 | within 1.000 p>=0.891 p<=1.000; lines 1.000 p>=0.881 p<=1.000; dealt 1.000 p>=0.796 p<=1.000; turned 1.000 p>=0.945 p<=1.000
+   1|23|4   left  1.000 | within 1.000 p>=0.925 p<=1.000; lines 1.000 p>=0.896 p<=1.000; dealt 1.000 p>=0.771 p<=1.000; turned 1.000 p>=0.960 p<=1.000
+   12|3|4   left  1.000 | within 1.000 p>=0.881 p<=1.000; lines 1.000 p>=0.866 p<=1.000; dealt 1.000 p>=0.776 p<=1.000; turned 1.000 p>=0.970 p<=1.000
+   1|2|3|4  left  1.000 | within 1.000 p>=0.920 p<=1.000; lines 1.000 p>=0.836 p<=1.000; dealt 1.000 p>=0.836 p<=1.000; turned 1.000 p>=0.930 p<=1.000 (reference)
+   12|34    left  1.000 | within 1.000 p>=0.886 p<=1.000; lines 1.000 p>=0.905 p<=1.000; dealt 1.000 p>=0.811 p<=1.000; turned 1.000 p>=0.945 p<=1.000 (reference)
+
+### gaps per kind (left): 1|2|34 space 250, line 27, paragraph 4; 1|23|4 space 256, line 27, paragraph 4; 12|3|4 space 257, line 27, paragraph 4; 1|2|3|4 space 257, line 27, paragraph 4; 12|34 space 227, line 27, paragraph 4
+
+## 1|2|34 left: per gap kind and disc (discs dairal+r1, r2, r3+r4+centre)
+   space (250 gaps): need 0.728 | within 0.872 p>=1.000 p<=0.005; lines 0.740 p>=0.920 p<=0.174; dealt 0.952 p>=1.000 p<=0.005; turned 0.936 p>=1.000 p<=0.005
+      d1 the reader turns it: 0.384 | within 0.476 p>=1.000 p<=0.005; lines 0.384 p>=0.637 p<=0.507; dealt 0.588 p>=1.000 p<=0.005; turned 0.576 p>=1.000 p<=0.005
+      d1 alone, none      possible: 0.144 | within 0.060 p>=0.005 p<=1.000; lines 0.136 p>=0.234 p<=0.851; dealt 0.016 p>=0.005 p<=1.000; turned 0.028 p>=0.005 p<=1.000
+      d1 alone, neighbour possible: 0.168 | within 0.088 p>=0.005 p<=1.000; lines 0.160 p>=0.289 p<=0.821; dealt 0.046 p>=0.005 p<=1.000; turned 0.056 p>=0.005 p<=1.000
+      d1 alone, quarter   possible: 0.188 | within 0.112 p>=0.005 p<=1.000; lines 0.180 p>=0.333 p<=0.751; dealt 0.060 p>=0.005 p<=1.000; turned 0.052 p>=0.005 p<=1.000
+      d1 alone, half      possible: 0.120 | within 0.068 p>=0.005 p<=1.000; lines 0.124 p>=0.731 p<=0.408; dealt 0.036 p>=0.005 p<=1.000; turned 0.036 p>=0.005 p<=1.000
+      d2 the reader turns it: 0.220 | within 0.288 p>=1.000 p<=0.005; lines 0.232 p>=0.896 p<=0.159; dealt 0.336 p>=1.000 p<=0.005; turned 0.344 p>=1.000 p<=0.005
+      d2 alone, none      possible: 0.104 | within 0.040 p>=0.005 p<=1.000; lines 0.088 p>=0.085 p<=0.965; dealt 0.008 p>=0.005 p<=1.000; turned 0.012 p>=0.005 p<=1.000
+      d2 alone, neighbour possible: 0.092 | within 0.056 p>=0.005 p<=1.000; lines 0.100 p>=0.756 p<=0.388; dealt 0.020 p>=0.005 p<=1.000; turned 0.024 p>=0.005 p<=1.000
+      d2 alone, quarter   possible: 0.148 | within 0.076 p>=0.005 p<=1.000; lines 0.132 p>=0.114 p<=0.925; dealt 0.024 p>=0.005 p<=1.000; turned 0.028 p>=0.005 p<=1.000
+      d2 alone, half      possible: 0.084 | within 0.046 p>=0.025 p<=0.985; lines 0.080 p>=0.458 p<=0.637; dealt 0.016 p>=0.005 p<=1.000; turned 0.020 p>=0.005 p<=1.000
+      d3 the reader turns it: 0.504 | within 0.664 p>=1.000 p<=0.005; lines 0.488 p>=0.134 p<=0.940; dealt 0.744 p>=1.000 p<=0.005; turned 0.750 p>=1.000 p<=0.005
+      d3 alone, none      possible: 0.216 | within 0.104 p>=0.005 p<=1.000; lines 0.208 p>=0.259 p<=0.861; dealt 0.040 p>=0.005 p<=1.000; turned 0.044 p>=0.005 p<=1.000
+      d3 alone, neighbour possible: 0.236 | within 0.140 p>=0.005 p<=1.000; lines 0.224 p>=0.199 p<=0.891; dealt 0.072 p>=0.005 p<=1.000; turned 0.072 p>=0.005 p<=1.000
+      d3 alone, quarter   possible: 0.180 | within 0.172 p>=0.388 p<=0.697; lines 0.184 p>=0.766 p<=0.373; dealt 0.092 p>=0.005 p<=1.000; turned 0.082 p>=0.005 p<=1.000
+      d3 alone, half      possible: 0.080 | within 0.088 p>=0.756 p<=0.358; lines 0.088 p>=0.841 p<=0.284; dealt 0.052 p>=0.020 p<=0.985; turned 0.044 p>=0.005 p<=1.000
+   line (27 gaps): need 0.963 | within 0.963 p>=0.587 p<=0.781; lines 0.963 p>=0.766 p<=0.697; dealt 0.963 p>=0.672 p<=0.706; turned 0.963 p>=0.816 p<=0.582
+      d1 the reader turns it: 0.630 | within 0.593 p>=0.433 p<=0.711; lines 0.630 p>=0.627 p<=0.642; dealt 0.593 p>=0.433 p<=0.726; turned 0.556 p>=0.249 p<=0.886
+      d1 alone, none      possible: 0.000 | within 0.037 p>=1.000 p<=0.458; lines 0.000 p>=1.000 p<=0.697; dealt 0.000 p>=1.000 p<=0.587; turned 0.000 p>=1.000 p<=0.741
+      d1 alone, neighbour possible: 0.037 | within 0.037 p>=0.751 p<=0.637; lines 0.037 p>=0.731 p<=0.786; dealt 0.037 p>=0.716 p<=0.632; turned 0.037 p>=0.602 p<=0.806
+      d1 alone, quarter   possible: 0.037 | within 0.074 p>=0.831 p<=0.463; lines 0.037 p>=0.801 p<=0.627; dealt 0.037 p>=0.811 p<=0.532; turned 0.037 p>=0.751 p<=0.697
+      d1 alone, half      possible: 0.000 | within 0.037 p>=1.000 p<=0.323; lines 0.000 p>=1.000 p<=0.522; dealt 0.037 p>=1.000 p<=0.438; turned 0.000 p>=1.000 p<=0.562
+      d2 the reader turns it: 0.296 | within 0.370 p>=0.786 p<=0.343; lines 0.296 p>=0.507 p<=0.756; dealt 0.333 p>=0.721 p<=0.428; turned 0.315 p>=0.726 p<=0.502
+      d2 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.786; lines 0.000 p>=1.000 p<=0.930; dealt 0.000 p>=1.000 p<=0.806; turned 0.000 p>=1.000 p<=0.945
+      d2 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.602; lines 0.000 p>=1.000 p<=0.751; dealt 0.000 p>=1.000 p<=0.587; turned 0.000 p>=1.000 p<=0.816
+      d2 alone, quarter   possible: 0.000 | within 0.037 p>=1.000 p<=0.493; lines 0.000 p>=1.000 p<=0.761; dealt 0.037 p>=1.000 p<=0.488; turned 0.000 p>=1.000 p<=0.786
+      d2 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.592; lines 0.000 p>=1.000 p<=0.831; dealt 0.000 p>=1.000 p<=0.642; turned 0.000 p>=1.000 p<=0.796
+      d3 the reader turns it: 0.704 | within 0.778 p>=0.836 p<=0.284; lines 0.704 p>=0.662 p<=0.612; dealt 0.778 p>=0.821 p<=0.284; turned 0.741 p>=0.786 p<=0.423
+      d3 alone, none      possible: 0.037 | within 0.037 p>=0.667 p<=0.716; lines 0.037 p>=0.592 p<=0.856; dealt 0.037 p>=0.587 p<=0.746; turned 0.037 p>=0.512 p<=0.886
+      d3 alone, neighbour possible: 0.037 | within 0.074 p>=0.876 p<=0.438; lines 0.037 p>=0.736 p<=0.637; dealt 0.074 p>=0.821 p<=0.468; turned 0.037 p>=0.811 p<=0.597
+      d3 alone, quarter   possible: 0.074 | within 0.074 p>=0.687 p<=0.612; lines 0.074 p>=0.557 p<=0.756; dealt 0.074 p>=0.736 p<=0.602; turned 0.074 p>=0.736 p<=0.612
+      d3 alone, half      possible: 0.074 | within 0.037 p>=0.473 p<=0.806; lines 0.037 p>=0.199 p<=0.960; dealt 0.037 p>=0.388 p<=0.876; turned 0.037 p>=0.289 p<=0.940
+   paragraph (4 gaps): need 1.000 | within 1.000 p>=0.891 p<=1.000; lines 1.000 p>=0.881 p<=1.000; dealt 1.000 p>=0.796 p<=1.000; turned 1.000 p>=0.945 p<=1.000
+      d1 the reader turns it: 0.750 | within 0.500 p>=0.353 p<=0.930; lines 0.500 p>=0.468 p<=0.861; dealt 0.500 p>=0.443 p<=0.910; turned 0.750 p>=0.542 p<=1.000
+      d1 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.940; lines 0.000 p>=1.000 p<=0.960; dealt 0.000 p>=1.000 p<=0.915; turned 0.000 p>=1.000 p<=0.960
+      d1 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.935; lines 0.000 p>=1.000 p<=0.886; dealt 0.000 p>=1.000 p<=0.781; turned 0.000 p>=1.000 p<=0.910
+      d1 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.781; lines 0.000 p>=1.000 p<=0.786; dealt 0.000 p>=1.000 p<=0.711; turned 0.000 p>=1.000 p<=0.801
+      d1 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.886; lines 0.000 p>=1.000 p<=0.910; dealt 0.000 p>=1.000 p<=0.841; turned 0.000 p>=1.000 p<=0.896
+      d2 the reader turns it: 0.000 | within 0.500 p>=1.000 p<=0.119; lines 0.250 p>=1.000 p<=0.289; dealt 0.250 p>=1.000 p<=0.184; turned 0.000 p>=1.000 p<=0.637
+      d2 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.995; lines 0.000 p>=1.000 p<=0.990; dealt 0.000 p>=1.000 p<=0.975; turned 0.000 p>=1.000 p<=1.000
+      d2 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.960; lines 0.000 p>=1.000 p<=0.945; dealt 0.000 p>=1.000 p<=0.915; turned 0.000 p>=1.000 p<=0.995
+      d2 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.955; lines 0.000 p>=1.000 p<=0.955; dealt 0.000 p>=1.000 p<=0.896; turned 0.000 p>=1.000 p<=0.990
+      d2 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.945; lines 0.000 p>=1.000 p<=0.975; dealt 0.000 p>=1.000 p<=0.930; turned 0.000 p>=1.000 p<=0.990
+      d3 the reader turns it: 0.750 | within 0.750 p>=0.806 p<=0.627; lines 0.750 p>=0.662 p<=0.781; dealt 0.750 p>=0.697 p<=0.741; turned 0.750 p>=0.627 p<=1.000
+      d3 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.891; lines 0.000 p>=1.000 p<=0.915; dealt 0.000 p>=1.000 p<=0.821; turned 0.000 p>=1.000 p<=0.970
+      d3 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.746; lines 0.000 p>=1.000 p<=0.826; dealt 0.000 p>=1.000 p<=0.711; turned 0.000 p>=1.000 p<=0.925
+      d3 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.736; lines 0.000 p>=1.000 p<=0.796; dealt 0.000 p>=1.000 p<=0.642; turned 0.000 p>=1.000 p<=0.821
+      d3 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.831; lines 0.000 p>=1.000 p<=0.861; dealt 0.000 p>=1.000 p<=0.756; turned 0.000 p>=1.000 p<=0.935
+
+## 1|23|4 left: per gap kind and disc (discs dairal+r1, r2+r3, r4+centre)
+   space (256 gaps): need 0.738 | within 0.871 p>=1.000 p<=0.005; lines 0.746 p>=0.836 p<=0.328; dealt 0.945 p>=1.000 p<=0.005; turned 0.938 p>=1.000 p<=0.005
+      d1 the reader turns it: 0.375 | within 0.428 p>=0.990 p<=0.015; lines 0.352 p>=0.050 p<=0.980; dealt 0.531 p>=1.000 p<=0.005; turned 0.508 p>=1.000 p<=0.005
+      d1 alone, none      possible: 0.148 | within 0.066 p>=0.005 p<=1.000; lines 0.133 p>=0.100 p<=0.945; dealt 0.020 p>=0.005 p<=1.000; turned 0.027 p>=0.005 p<=1.000
+      d1 alone, neighbour possible: 0.164 | within 0.094 p>=0.005 p<=1.000; lines 0.172 p>=0.731 p<=0.383; dealt 0.051 p>=0.005 p<=1.000; turned 0.051 p>=0.005 p<=1.000
+      d1 alone, quarter   possible: 0.160 | within 0.121 p>=0.010 p<=1.000; lines 0.176 p>=0.950 p<=0.114; dealt 0.066 p>=0.005 p<=1.000; turned 0.055 p>=0.005 p<=1.000
+      d1 alone, half      possible: 0.105 | within 0.078 p>=0.040 p<=0.970; lines 0.125 p>=0.965 p<=0.085; dealt 0.039 p>=0.005 p<=1.000; turned 0.035 p>=0.005 p<=1.000
+      d2 the reader turns it: 0.340 | within 0.451 p>=1.000 p<=0.005; lines 0.336 p>=0.398 p<=0.716; dealt 0.531 p>=1.000 p<=0.005; turned 0.543 p>=1.000 p<=0.005
+      d2 alone, none      possible: 0.137 | within 0.062 p>=0.005 p<=1.000; lines 0.133 p>=0.453 p<=0.667; dealt 0.023 p>=0.005 p<=1.000; turned 0.023 p>=0.005 p<=1.000
+      d2 alone, neighbour possible: 0.168 | within 0.090 p>=0.005 p<=1.000; lines 0.152 p>=0.144 p<=0.915; dealt 0.047 p>=0.005 p<=1.000; turned 0.047 p>=0.005 p<=1.000
+      d2 alone, quarter   possible: 0.184 | within 0.109 p>=0.005 p<=1.000; lines 0.176 p>=0.368 p<=0.706; dealt 0.066 p>=0.005 p<=1.000; turned 0.062 p>=0.005 p<=1.000
+      d2 alone, half      possible: 0.082 | within 0.066 p>=0.154 p<=0.891; lines 0.105 p>=0.955 p<=0.075; dealt 0.039 p>=0.005 p<=1.000; turned 0.035 p>=0.005 p<=1.000
+      d3 the reader turns it: 0.391 | within 0.531 p>=1.000 p<=0.005; lines 0.404 p>=0.915 p<=0.169; dealt 0.607 p>=1.000 p<=0.005; turned 0.609 p>=1.000 p<=0.005
+      d3 alone, none      possible: 0.176 | within 0.090 p>=0.005 p<=1.000; lines 0.176 p>=0.607 p<=0.522; dealt 0.035 p>=0.005 p<=1.000; turned 0.035 p>=0.005 p<=1.000
+      d3 alone, neighbour possible: 0.199 | within 0.115 p>=0.005 p<=1.000; lines 0.195 p>=0.473 p<=0.642; dealt 0.059 p>=0.005 p<=1.000; turned 0.059 p>=0.005 p<=1.000
+      d3 alone, quarter   possible: 0.219 | within 0.152 p>=0.005 p<=1.000; lines 0.207 p>=0.254 p<=0.811; dealt 0.078 p>=0.005 p<=1.000; turned 0.066 p>=0.005 p<=1.000
+      d3 alone, half      possible: 0.078 | within 0.074 p>=0.488 p<=0.642; lines 0.078 p>=0.522 p<=0.617; dealt 0.043 p>=0.005 p<=1.000; turned 0.035 p>=0.005 p<=1.000
+   line (27 gaps): need 0.963 | within 0.963 p>=0.517 p<=0.836; lines 0.963 p>=0.761 p<=0.627; dealt 0.963 p>=0.607 p<=0.786; turned 0.963 p>=0.796 p<=0.617
+      d1 the reader turns it: 0.481 | within 0.556 p>=0.826 p<=0.294; lines 0.556 p>=0.871 p<=0.249; dealt 0.519 p>=0.721 p<=0.418; turned 0.481 p>=0.597 p<=0.637
+      d1 alone, none      possible: 0.000 | within 0.037 p>=1.000 p<=0.403; lines 0.000 p>=1.000 p<=0.741; dealt 0.000 p>=1.000 p<=0.617; turned 0.000 p>=1.000 p<=0.771
+      d1 alone, neighbour possible: 0.000 | within 0.037 p>=1.000 p<=0.239; lines 0.037 p>=1.000 p<=0.363; dealt 0.037 p>=1.000 p<=0.308; turned 0.037 p>=1.000 p<=0.458
+      d1 alone, quarter   possible: 0.000 | within 0.074 p>=1.000 p<=0.164; lines 0.037 p>=1.000 p<=0.269; dealt 0.074 p>=1.000 p<=0.179; turned 0.037 p>=1.000 p<=0.284
+      d1 alone, half      possible: 0.000 | within 0.037 p>=1.000 p<=0.343; lines 0.037 p>=1.000 p<=0.493; dealt 0.037 p>=1.000 p<=0.338; turned 0.000 p>=1.000 p<=0.562
+      d2 the reader turns it: 0.556 | within 0.556 p>=0.522 p<=0.612; lines 0.481 p>=0.289 p<=0.841; dealt 0.556 p>=0.522 p<=0.642; turned 0.481 p>=0.229 p<=0.925
+      d2 alone, none      possible: 0.037 | within 0.037 p>=0.507 p<=0.786; lines 0.000 p>=0.254 p<=0.985; dealt 0.000 p>=0.463 p<=0.886; turned 0.000 p>=0.244 p<=0.975
+      d2 alone, neighbour possible: 0.037 | within 0.037 p>=0.776 p<=0.582; lines 0.037 p>=0.512 p<=0.876; dealt 0.037 p>=0.741 p<=0.637; turned 0.037 p>=0.572 p<=0.846
+      d2 alone, quarter   possible: 0.000 | within 0.074 p>=1.000 p<=0.189; lines 0.037 p>=1.000 p<=0.363; dealt 0.074 p>=1.000 p<=0.154; turned 0.037 p>=1.000 p<=0.358
+      d2 alone, half      possible: 0.000 | within 0.037 p>=1.000 p<=0.413; lines 0.000 p>=1.000 p<=0.632; dealt 0.037 p>=1.000 p<=0.383; turned 0.019 p>=1.000 p<=0.502
+      d3 the reader turns it: 0.556 | within 0.593 p>=0.751 p<=0.403; lines 0.593 p>=0.821 p<=0.368; dealt 0.630 p>=0.826 p<=0.299; turned 0.593 p>=0.791 p<=0.393
+      d3 alone, none      possible: 0.037 | within 0.037 p>=0.557 p<=0.836; lines 0.000 p>=0.438 p<=0.925; dealt 0.037 p>=0.667 p<=0.761; turned 0.000 p>=0.453 p<=0.876
+      d3 alone, neighbour possible: 0.111 | within 0.037 p>=0.189 p<=0.940; lines 0.037 p>=0.025 p<=1.000; dealt 0.037 p>=0.199 p<=0.925; turned 0.037 p>=0.114 p<=0.995
+      d3 alone, quarter   possible: 0.000 | within 0.037 p>=1.000 p<=0.169; lines 0.074 p>=1.000 p<=0.174; dealt 0.074 p>=1.000 p<=0.100; turned 0.056 p>=1.000 p<=0.100
+      d3 alone, half      possible: 0.074 | within 0.037 p>=0.313 p<=0.891; lines 0.037 p>=0.189 p<=0.970; dealt 0.037 p>=0.284 p<=0.900; turned 0.037 p>=0.224 p<=0.935
+   paragraph (4 gaps): need 1.000 | within 1.000 p>=0.925 p<=1.000; lines 1.000 p>=0.896 p<=1.000; dealt 1.000 p>=0.771 p<=1.000; turned 1.000 p>=0.960 p<=1.000
+      d1 the reader turns it: 0.500 | within 0.500 p>=0.761 p<=0.657; lines 0.500 p>=0.766 p<=0.622; dealt 0.500 p>=0.731 p<=0.592; turned 0.750 p>=0.980 p<=0.403
+      d1 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.965; lines 0.000 p>=1.000 p<=0.980; dealt 0.000 p>=1.000 p<=0.910; turned 0.000 p>=1.000 p<=0.975
+      d1 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.955; lines 0.000 p>=1.000 p<=0.900; dealt 0.000 p>=1.000 p<=0.806; turned 0.000 p>=1.000 p<=0.915
+      d1 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.891; lines 0.000 p>=1.000 p<=0.811; dealt 0.000 p>=1.000 p<=0.761; turned 0.000 p>=1.000 p<=0.786
+      d1 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.925; lines 0.000 p>=1.000 p<=0.905; dealt 0.000 p>=1.000 p<=0.821; turned 0.000 p>=1.000 p<=0.910
+      d2 the reader turns it: 0.500 | within 0.500 p>=0.776 p<=0.607; lines 0.500 p>=0.726 p<=0.697; dealt 0.500 p>=0.697 p<=0.672; turned 0.250 p>=0.478 p<=0.896
+      d2 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.935; lines 0.000 p>=1.000 p<=0.980; dealt 0.000 p>=1.000 p<=0.896; turned 0.000 p>=1.000 p<=0.985
+      d2 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.866; lines 0.000 p>=1.000 p<=0.955; dealt 0.000 p>=1.000 p<=0.841; turned 0.000 p>=1.000 p<=0.945
+      d2 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.910; lines 0.000 p>=1.000 p<=0.876; dealt 0.000 p>=1.000 p<=0.751; turned 0.000 p>=1.000 p<=0.935
+      d2 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.955; lines 0.000 p>=1.000 p<=0.950; dealt 0.000 p>=1.000 p<=0.861; turned 0.000 p>=1.000 p<=0.970
+      d3 the reader turns it: 0.250 | within 0.750 p>=0.980 p<=0.114; lines 0.500 p>=0.985 p<=0.229; dealt 0.500 p>=0.975 p<=0.199; turned 0.500 p>=1.000 p<=0.343
+      d3 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.990; lines 0.000 p>=1.000 p<=0.930; dealt 0.000 p>=1.000 p<=0.866; turned 0.000 p>=1.000 p<=0.980
+      d3 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.821; lines 0.000 p>=1.000 p<=0.896; dealt 0.000 p>=1.000 p<=0.761; turned 0.000 p>=1.000 p<=0.950
+      d3 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.821; lines 0.000 p>=1.000 p<=0.771; dealt 0.000 p>=1.000 p<=0.721; turned 0.000 p>=1.000 p<=0.925
+      d3 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.836; lines 0.000 p>=1.000 p<=0.876; dealt 0.000 p>=1.000 p<=0.766; turned 0.000 p>=1.000 p<=0.960
+
+## 12|3|4 left: per gap kind and disc (discs dairal+r1+r2, r3, r4+centre)
+   space (257 gaps): need 0.739 | within 0.872 p>=1.000 p<=0.005; lines 0.747 p>=0.766 p<=0.368; dealt 0.946 p>=1.000 p<=0.005; turned 0.942 p>=1.000 p<=0.005
+      d1 the reader turns it: 0.385 | within 0.519 p>=1.000 p<=0.005; lines 0.377 p>=0.313 p<=0.761; dealt 0.646 p>=1.000 p<=0.005; turned 0.642 p>=1.000 p<=0.005
+      d1 alone, none      possible: 0.171 | within 0.078 p>=0.005 p<=1.000; lines 0.179 p>=0.786 p<=0.303; dealt 0.023 p>=0.005 p<=1.000; turned 0.035 p>=0.005 p<=1.000
+      d1 alone, neighbour possible: 0.230 | within 0.132 p>=0.005 p<=1.000; lines 0.214 p>=0.204 p<=0.891; dealt 0.058 p>=0.005 p<=1.000; turned 0.062 p>=0.005 p<=1.000
+      d1 alone, quarter   possible: 0.241 | within 0.160 p>=0.005 p<=1.000; lines 0.218 p>=0.070 p<=0.965; dealt 0.078 p>=0.005 p<=1.000; turned 0.066 p>=0.005 p<=1.000
+      d1 alone, half      possible: 0.148 | within 0.101 p>=0.010 p<=1.000; lines 0.125 p>=0.040 p<=0.985; dealt 0.047 p>=0.005 p<=1.000; turned 0.043 p>=0.005 p<=1.000
+      d2 the reader turns it: 0.307 | within 0.342 p>=0.955 p<=0.060; lines 0.288 p>=0.129 p<=0.930; dealt 0.409 p>=1.000 p<=0.005; turned 0.397 p>=1.000 p<=0.005
+      d2 alone, none      possible: 0.074 | within 0.054 p>=0.114 p<=0.940; lines 0.074 p>=0.577 p<=0.532; dealt 0.019 p>=0.005 p<=1.000; turned 0.016 p>=0.005 p<=1.000
+      d2 alone, neighbour possible: 0.109 | within 0.074 p>=0.030 p<=0.985; lines 0.105 p>=0.483 p<=0.612; dealt 0.035 p>=0.005 p<=1.000; turned 0.031 p>=0.005 p<=1.000
+      d2 alone, quarter   possible: 0.171 | within 0.101 p>=0.005 p<=1.000; lines 0.171 p>=0.537 p<=0.577; dealt 0.051 p>=0.005 p<=1.000; turned 0.047 p>=0.005 p<=1.000
+      d2 alone, half      possible: 0.078 | within 0.047 p>=0.010 p<=1.000; lines 0.082 p>=0.672 p<=0.418; dealt 0.027 p>=0.005 p<=1.000; turned 0.023 p>=0.005 p<=1.000
+      d3 the reader turns it: 0.366 | within 0.521 p>=1.000 p<=0.005; lines 0.381 p>=0.900 p<=0.179; dealt 0.605 p>=1.000 p<=0.005; turned 0.617 p>=1.000 p<=0.005
+      d3 alone, none      possible: 0.187 | within 0.089 p>=0.005 p<=1.000; lines 0.179 p>=0.338 p<=0.746; dealt 0.035 p>=0.005 p<=1.000; turned 0.031 p>=0.005 p<=1.000
+      d3 alone, neighbour possible: 0.198 | within 0.121 p>=0.005 p<=1.000; lines 0.202 p>=0.706 p<=0.408; dealt 0.058 p>=0.005 p<=1.000; turned 0.054 p>=0.005 p<=1.000
+      d3 alone, quarter   possible: 0.175 | within 0.156 p>=0.219 p<=0.831; lines 0.214 p>=0.995 p<=0.010; dealt 0.082 p>=0.005 p<=1.000; turned 0.066 p>=0.005 p<=1.000
+      d3 alone, half      possible: 0.039 | within 0.078 p>=1.000 p<=0.005; lines 0.082 p>=1.000 p<=0.005; dealt 0.047 p>=0.746 p<=0.343; turned 0.039 p>=0.567 p<=0.622
+   line (27 gaps): need 0.963 | within 0.926 p>=0.498 p<=0.846; lines 0.963 p>=0.746 p<=0.692; dealt 0.963 p>=0.612 p<=0.736; turned 0.963 p>=0.741 p<=0.632
+      d1 the reader turns it: 0.481 | within 0.667 p>=1.000 p<=0.045; lines 0.667 p>=0.995 p<=0.010; dealt 0.630 p>=0.990 p<=0.040; turned 0.593 p>=0.950 p<=0.119
+      d1 alone, none      possible: 0.000 | within 0.037 p>=1.000 p<=0.433; lines 0.000 p>=1.000 p<=0.776; dealt 0.000 p>=1.000 p<=0.577; turned 0.000 p>=1.000 p<=0.741
+      d1 alone, neighbour possible: 0.000 | within 0.074 p>=1.000 p<=0.184; lines 0.037 p>=1.000 p<=0.353; dealt 0.074 p>=1.000 p<=0.204; turned 0.037 p>=1.000 p<=0.403
+      d1 alone, quarter   possible: 0.037 | within 0.074 p>=0.886 p<=0.363; lines 0.037 p>=0.776 p<=0.552; dealt 0.074 p>=0.910 p<=0.378; turned 0.037 p>=0.761 p<=0.662
+      d1 alone, half      possible: 0.000 | within 0.037 p>=1.000 p<=0.353; lines 0.037 p>=1.000 p<=0.408; dealt 0.037 p>=1.000 p<=0.294; turned 0.037 p>=1.000 p<=0.458
+      d2 the reader turns it: 0.481 | within 0.407 p>=0.303 p<=0.856; lines 0.370 p>=0.085 p<=0.970; dealt 0.407 p>=0.284 p<=0.871; turned 0.333 p>=0.045 p<=0.985
+      d2 alone, none      possible: 0.000 | within 0.037 p>=1.000 p<=0.483; lines 0.000 p>=1.000 p<=0.692; dealt 0.000 p>=1.000 p<=0.637; turned 0.000 p>=1.000 p<=0.756
+      d2 alone, neighbour possible: 0.000 | within 0.037 p>=1.000 p<=0.313; lines 0.000 p>=1.000 p<=0.567; dealt 0.037 p>=1.000 p<=0.413; turned 0.000 p>=1.000 p<=0.572
+      d2 alone, quarter   possible: 0.074 | within 0.037 p>=0.408 p<=0.846; lines 0.037 p>=0.219 p<=0.960; dealt 0.037 p>=0.383 p<=0.851; turned 0.037 p>=0.209 p<=0.955
+      d2 alone, half      possible: 0.074 | within 0.037 p>=0.174 p<=0.945; lines 0.000 p>=0.040 p<=1.000; dealt 0.037 p>=0.154 p<=0.960; turned 0.000 p>=0.090 p<=0.995
+      d3 the reader turns it: 0.519 | within 0.630 p>=0.891 p<=0.209; lines 0.593 p>=0.871 p<=0.249; dealt 0.630 p>=0.910 p<=0.169; turned 0.593 p>=0.871 p<=0.264
+      d3 alone, none      possible: 0.037 | within 0.037 p>=0.507 p<=0.821; lines 0.037 p>=0.507 p<=0.871; dealt 0.037 p>=0.602 p<=0.796; turned 0.000 p>=0.478 p<=0.846
+      d3 alone, neighbour possible: 0.074 | within 0.037 p>=0.438 p<=0.816; lines 0.037 p>=0.234 p<=0.925; dealt 0.037 p>=0.423 p<=0.811; turned 0.037 p>=0.318 p<=0.925
+      d3 alone, quarter   possible: 0.037 | within 0.074 p>=0.831 p<=0.423; lines 0.037 p>=0.846 p<=0.517; dealt 0.074 p>=0.891 p<=0.388; turned 0.074 p>=0.876 p<=0.498
+      d3 alone, half      possible: 0.037 | within 0.037 p>=0.706 p<=0.726; lines 0.037 p>=0.562 p<=0.856; dealt 0.037 p>=0.652 p<=0.706; turned 0.037 p>=0.657 p<=0.716
+   paragraph (4 gaps): need 1.000 | within 1.000 p>=0.881 p<=1.000; lines 1.000 p>=0.866 p<=1.000; dealt 1.000 p>=0.776 p<=1.000; turned 1.000 p>=0.970 p<=1.000
+      d1 the reader turns it: 0.750 | within 0.500 p>=0.468 p<=0.871; lines 0.750 p>=0.542 p<=0.791; dealt 0.750 p>=0.542 p<=0.881; turned 0.750 p>=0.667 p<=0.786
+      d1 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.995; lines 0.000 p>=1.000 p<=0.985; dealt 0.000 p>=1.000 p<=0.930; turned 0.000 p>=1.000 p<=0.980
+      d1 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.960; lines 0.000 p>=1.000 p<=0.886; dealt 0.000 p>=1.000 p<=0.761; turned 0.000 p>=1.000 p<=0.905
+      d1 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.920; lines 0.000 p>=1.000 p<=0.806; dealt 0.000 p>=1.000 p<=0.706; turned 0.000 p>=1.000 p<=0.856
+      d1 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.886; lines 0.000 p>=1.000 p<=0.925; dealt 0.000 p>=1.000 p<=0.826; turned 0.000 p>=1.000 p<=0.930
+      d2 the reader turns it: 0.250 | within 0.500 p>=0.970 p<=0.303; lines 0.500 p>=0.900 p<=0.428; dealt 0.500 p>=0.891 p<=0.498; turned 0.250 p>=0.975 p<=0.776
+      d2 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.891; lines 0.000 p>=1.000 p<=0.980; dealt 0.000 p>=1.000 p<=0.886; turned 0.000 p>=1.000 p<=0.990
+      d2 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.811; lines 0.000 p>=1.000 p<=0.950; dealt 0.000 p>=1.000 p<=0.851; turned 0.000 p>=1.000 p<=0.970
+      d2 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.851; lines 0.000 p>=1.000 p<=0.891; dealt 0.000 p>=1.000 p<=0.786; turned 0.000 p>=1.000 p<=0.935
+      d2 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.925; lines 0.000 p>=1.000 p<=0.945; dealt 0.000 p>=1.000 p<=0.920; turned 0.000 p>=1.000 p<=0.970
+      d3 the reader turns it: 0.500 | within 0.500 p>=0.861 p<=0.512; lines 0.500 p>=0.736 p<=0.632; dealt 0.500 p>=0.856 p<=0.512; turned 0.500 p>=0.851 p<=0.791
+      d3 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.985; lines 0.000 p>=1.000 p<=0.886; dealt 0.000 p>=1.000 p<=0.866; turned 0.000 p>=1.000 p<=0.990
+      d3 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.905; lines 0.000 p>=1.000 p<=0.861; dealt 0.000 p>=1.000 p<=0.756; turned 0.000 p>=1.000 p<=0.950
+      d3 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.876; lines 0.000 p>=1.000 p<=0.771; dealt 0.000 p>=1.000 p<=0.706; turned 0.000 p>=1.000 p<=0.900
+      d3 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.920; lines 0.000 p>=1.000 p<=0.915; dealt 0.000 p>=1.000 p<=0.761; turned 0.000 p>=1.000 p<=0.965
+
+## 1|2|3|4 left: per gap kind and disc (discs dairal+r1, r2, r3, r4+centre)
+   space (257 gaps): need 0.755 | within 0.856 p>=1.000 p<=0.005; lines 0.743 p>=0.184 p<=0.876; dealt 0.942 p>=1.000 p<=0.005; turned 0.938 p>=1.000 p<=0.005
+      d1 the reader turns it: 0.327 | within 0.393 p>=0.995 p<=0.015; lines 0.307 p>=0.124 p<=0.950; dealt 0.518 p>=1.000 p<=0.005; turned 0.502 p>=1.000 p<=0.005
+      d1 alone, none      possible: 0.121 | within 0.066 p>=0.005 p<=1.000; lines 0.136 p>=0.960 p<=0.090; dealt 0.019 p>=0.005 p<=1.000; turned 0.027 p>=0.005 p<=1.000
+      d1 alone, neighbour possible: 0.175 | within 0.101 p>=0.005 p<=1.000; lines 0.163 p>=0.254 p<=0.821; dealt 0.054 p>=0.005 p<=1.000; turned 0.054 p>=0.005 p<=1.000
+      d1 alone, quarter   possible: 0.195 | within 0.140 p>=0.005 p<=1.000; lines 0.195 p>=0.542 p<=0.572; dealt 0.070 p>=0.005 p<=1.000; turned 0.054 p>=0.005 p<=1.000
+      d1 alone, half      possible: 0.125 | within 0.086 p>=0.015 p<=0.995; lines 0.125 p>=0.637 p<=0.507; dealt 0.043 p>=0.005 p<=1.000; turned 0.031 p>=0.005 p<=1.000
+      d2 the reader turns it: 0.163 | within 0.206 p>=0.980 p<=0.035; lines 0.163 p>=0.547 p<=0.632; dealt 0.272 p>=1.000 p<=0.005; turned 0.280 p>=1.000 p<=0.005
+      d2 alone, none      possible: 0.047 | within 0.035 p>=0.134 p<=0.950; lines 0.070 p>=0.985 p<=0.055; dealt 0.008 p>=0.005 p<=1.000; turned 0.012 p>=0.005 p<=1.000
+      d2 alone, neighbour possible: 0.089 | within 0.062 p>=0.050 p<=0.990; lines 0.089 p>=0.577 p<=0.532; dealt 0.019 p>=0.005 p<=1.000; turned 0.023 p>=0.005 p<=1.000
+      d2 alone, quarter   possible: 0.105 | within 0.078 p>=0.025 p<=0.985; lines 0.113 p>=0.771 p<=0.323; dealt 0.023 p>=0.005 p<=1.000; turned 0.027 p>=0.005 p<=1.000
+      d2 alone, half      possible: 0.086 | within 0.049 p>=0.005 p<=1.000; lines 0.070 p>=0.274 p<=0.821; dealt 0.019 p>=0.005 p<=1.000; turned 0.019 p>=0.005 p<=1.000
+      d3 the reader turns it: 0.261 | within 0.319 p>=1.000 p<=0.010; lines 0.272 p>=0.806 p<=0.284; dealt 0.381 p>=1.000 p<=0.005; turned 0.377 p>=1.000 p<=0.005
+      d3 alone, none      possible: 0.093 | within 0.062 p>=0.040 p<=0.970; lines 0.086 p>=0.303 p<=0.801; dealt 0.019 p>=0.005 p<=1.000; turned 0.018 p>=0.005 p<=1.000
+      d3 alone, neighbour possible: 0.121 | within 0.086 p>=0.055 p<=0.965; lines 0.121 p>=0.532 p<=0.562; dealt 0.043 p>=0.005 p<=1.000; turned 0.035 p>=0.005 p<=1.000
+      d3 alone, quarter   possible: 0.179 | within 0.109 p>=0.005 p<=1.000; lines 0.175 p>=0.438 p<=0.647; dealt 0.054 p>=0.005 p<=1.000; turned 0.051 p>=0.005 p<=1.000
+      d3 alone, half      possible: 0.078 | within 0.051 p>=0.025 p<=0.985; lines 0.086 p>=0.746 p<=0.368; dealt 0.031 p>=0.005 p<=1.000; turned 0.023 p>=0.005 p<=1.000
+      d4 the reader turns it: 0.358 | within 0.475 p>=1.000 p<=0.005; lines 0.350 p>=0.328 p<=0.786; dealt 0.556 p>=1.000 p<=0.005; turned 0.574 p>=1.000 p<=0.005
+      d4 alone, none      possible: 0.156 | within 0.101 p>=0.005 p<=1.000; lines 0.171 p>=0.905 p<=0.139; dealt 0.039 p>=0.005 p<=1.000; turned 0.031 p>=0.005 p<=1.000
+      d4 alone, neighbour possible: 0.163 | within 0.125 p>=0.020 p<=0.990; lines 0.191 p>=0.955 p<=0.075; dealt 0.062 p>=0.005 p<=1.000; turned 0.058 p>=0.005 p<=1.000
+      d4 alone, quarter   possible: 0.167 | within 0.171 p>=0.602 p<=0.458; lines 0.198 p>=0.990 p<=0.040; dealt 0.082 p>=0.005 p<=1.000; turned 0.066 p>=0.005 p<=1.000
+      d4 alone, half      possible: 0.043 | within 0.086 p>=1.000 p<=0.005; lines 0.074 p>=1.000 p<=0.005; dealt 0.047 p>=0.716 p<=0.398; turned 0.039 p>=0.418 p<=0.726
+   line (27 gaps): need 0.963 | within 0.926 p>=0.428 p<=0.900; lines 0.963 p>=0.672 p<=0.667; dealt 0.963 p>=0.532 p<=0.831; turned 0.963 p>=0.801 p<=0.652
+      d1 the reader turns it: 0.444 | within 0.481 p>=0.776 p<=0.333; lines 0.556 p>=0.920 p<=0.139; dealt 0.519 p>=0.801 p<=0.289; turned 0.481 p>=0.751 p<=0.428
+      d1 alone, none      possible: 0.000 | within 0.037 p>=1.000 p<=0.358; lines 0.000 p>=1.000 p<=0.716; dealt 0.000 p>=1.000 p<=0.572; turned 0.000 p>=1.000 p<=0.736
+      d1 alone, neighbour possible: 0.000 | within 0.037 p>=1.000 p<=0.259; lines 0.037 p>=1.000 p<=0.343; dealt 0.037 p>=1.000 p<=0.194; turned 0.037 p>=1.000 p<=0.438
+      d1 alone, quarter   possible: 0.000 | within 0.074 p>=1.000 p<=0.109; lines 0.037 p>=1.000 p<=0.179; dealt 0.074 p>=1.000 p<=0.169; turned 0.037 p>=1.000 p<=0.279
+      d1 alone, half      possible: 0.000 | within 0.037 p>=1.000 p<=0.328; lines 0.000 p>=1.000 p<=0.527; dealt 0.037 p>=1.000 p<=0.358; turned 0.000 p>=1.000 p<=0.517
+      d2 the reader turns it: 0.185 | within 0.296 p>=0.940 p<=0.154; lines 0.259 p>=0.920 p<=0.234; dealt 0.259 p>=0.876 p<=0.229; turned 0.296 p>=0.960 p<=0.104
+      d2 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.726; lines 0.000 p>=1.000 p<=0.975; dealt 0.000 p>=1.000 p<=0.806; turned 0.000 p>=1.000 p<=0.915
+      d2 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.577; lines 0.000 p>=1.000 p<=0.736; dealt 0.000 p>=1.000 p<=0.517; turned 0.000 p>=1.000 p<=0.786
+      d2 alone, quarter   possible: 0.000 | within 0.037 p>=1.000 p<=0.473; lines 0.000 p>=1.000 p<=0.721; dealt 0.037 p>=1.000 p<=0.453; turned 0.000 p>=1.000 p<=0.736
+      d2 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.552; lines 0.000 p>=1.000 p<=0.746; dealt 0.000 p>=1.000 p<=0.562; turned 0.000 p>=1.000 p<=0.796
+      d3 the reader turns it: 0.444 | within 0.444 p>=0.552 p<=0.632; lines 0.333 p>=0.134 p<=0.935; dealt 0.370 p>=0.368 p<=0.751; turned 0.296 p>=0.035 p<=1.000
+      d3 alone, none      possible: 0.000 | within 0.037 p>=1.000 p<=0.363; lines 0.000 p>=1.000 p<=0.667; dealt 0.000 p>=1.000 p<=0.552; turned 0.000 p>=1.000 p<=0.751
+      d3 alone, neighbour possible: 0.000 | within 0.037 p>=1.000 p<=0.234; lines 0.000 p>=1.000 p<=0.547; dealt 0.037 p>=1.000 p<=0.333; turned 0.000 p>=1.000 p<=0.557
+      d3 alone, quarter   possible: 0.037 | within 0.037 p>=0.781 p<=0.607; lines 0.037 p>=0.587 p<=0.831; dealt 0.037 p>=0.726 p<=0.582; turned 0.037 p>=0.662 p<=0.766
+      d3 alone, half      possible: 0.037 | within 0.000 p>=0.498 p<=0.866; lines 0.000 p>=0.378 p<=0.940; dealt 0.037 p>=0.532 p<=0.861; turned 0.000 p>=0.408 p<=0.930
+      d4 the reader turns it: 0.519 | within 0.593 p>=0.746 p<=0.393; lines 0.556 p>=0.791 p<=0.398; dealt 0.556 p>=0.741 p<=0.398; turned 0.556 p>=0.831 p<=0.388
+      d4 alone, none      possible: 0.037 | within 0.037 p>=0.637 p<=0.776; lines 0.000 p>=0.483 p<=0.851; dealt 0.037 p>=0.667 p<=0.716; turned 0.000 p>=0.443 p<=0.935
+      d4 alone, neighbour possible: 0.074 | within 0.037 p>=0.498 p<=0.761; lines 0.037 p>=0.274 p<=0.925; dealt 0.074 p>=0.517 p<=0.786; turned 0.037 p>=0.284 p<=0.955
+      d4 alone, quarter   possible: 0.074 | within 0.074 p>=0.572 p<=0.731; lines 0.037 p>=0.483 p<=0.806; dealt 0.074 p>=0.637 p<=0.632; turned 0.074 p>=0.517 p<=0.776
+      d4 alone, half      possible: 0.000 | within 0.037 p>=1.000 p<=0.313; lines 0.037 p>=1.000 p<=0.413; dealt 0.037 p>=1.000 p<=0.279; turned 0.037 p>=1.000 p<=0.368
+   paragraph (4 gaps): need 1.000 | within 1.000 p>=0.920 p<=1.000; lines 1.000 p>=0.836 p<=1.000; dealt 1.000 p>=0.836 p<=1.000; turned 1.000 p>=0.930 p<=1.000
+      d1 the reader turns it: 0.750 | within 0.500 p>=0.294 p<=0.945; lines 0.500 p>=0.378 p<=0.905; dealt 0.500 p>=0.368 p<=0.905; turned 0.750 p>=0.587 p<=0.905
+      d1 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.985; lines 0.000 p>=1.000 p<=0.975; dealt 0.000 p>=1.000 p<=0.940; turned 0.000 p>=1.000 p<=0.940
+      d1 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.950; lines 0.000 p>=1.000 p<=0.861; dealt 0.000 p>=1.000 p<=0.826; turned 0.000 p>=1.000 p<=0.871
+      d1 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.891; lines 0.000 p>=1.000 p<=0.821; dealt 0.000 p>=1.000 p<=0.806; turned 0.000 p>=1.000 p<=0.826
+      d1 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.910; lines 0.000 p>=1.000 p<=0.910; dealt 0.000 p>=1.000 p<=0.876; turned 0.000 p>=1.000 p<=0.886
+      d2 the reader turns it: 0.000 | within 0.250 p>=1.000 p<=0.468; lines 0.250 p>=1.000 p<=0.274; dealt 0.250 p>=1.000 p<=0.289; turned 0.000 p>=1.000 p<=0.687
+      d2 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.995; lines 0.000 p>=1.000 p<=0.990; dealt 0.000 p>=1.000 p<=0.965; turned 0.000 p>=1.000 p<=0.985
+      d2 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.995; lines 0.000 p>=1.000 p<=0.960; dealt 0.000 p>=1.000 p<=0.930; turned 0.000 p>=1.000 p<=0.965
+      d2 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.990; lines 0.000 p>=1.000 p<=0.945; dealt 0.000 p>=1.000 p<=0.905; turned 0.000 p>=1.000 p<=0.965
+      d2 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.980; lines 0.000 p>=1.000 p<=0.965; dealt 0.000 p>=1.000 p<=0.935; turned 0.000 p>=1.000 p<=0.980
+      d3 the reader turns it: 0.500 | within 0.500 p>=0.607 p<=0.716; lines 0.500 p>=0.507 p<=0.841; dealt 0.250 p>=0.448 p<=0.846; turned 0.250 p>=0.174 p<=0.995
+      d3 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.940; lines 0.000 p>=1.000 p<=0.925; dealt 0.000 p>=1.000 p<=0.945; turned 0.000 p>=1.000 p<=0.975
+      d3 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.826; lines 0.000 p>=1.000 p<=0.886; dealt 0.000 p>=1.000 p<=0.861; turned 0.000 p>=1.000 p<=0.940
+      d3 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.866; lines 0.000 p>=1.000 p<=0.876; dealt 0.000 p>=1.000 p<=0.801; turned 0.000 p>=1.000 p<=0.935
+      d3 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.960; lines 0.000 p>=1.000 p<=0.940; dealt 0.000 p>=1.000 p<=0.891; turned 0.000 p>=1.000 p<=0.970
+      d4 the reader turns it: 0.250 | within 0.750 p>=0.990 p<=0.154; lines 0.500 p>=0.960 p<=0.269; dealt 0.500 p>=0.975 p<=0.239; turned 0.500 p>=0.985 p<=0.284
+      d4 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.985; lines 0.000 p>=1.000 p<=0.891; dealt 0.000 p>=1.000 p<=0.905; turned 0.000 p>=1.000 p<=0.980
+      d4 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.886; lines 0.000 p>=1.000 p<=0.871; dealt 0.000 p>=1.000 p<=0.806; turned 0.000 p>=1.000 p<=0.950
+      d4 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.831; lines 0.000 p>=1.000 p<=0.746; dealt 0.000 p>=1.000 p<=0.701; turned 0.000 p>=1.000 p<=0.935
+      d4 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.935; lines 0.000 p>=1.000 p<=0.896; dealt 0.000 p>=1.000 p<=0.796; turned 0.000 p>=1.000 p<=0.940
+
+## 12|34 left: per gap kind and disc (discs dairal+r1+r2, r3+r4+centre)
+   space (227 gaps): need 0.740 | within 0.881 p>=1.000 p<=0.005; lines 0.736 p>=0.378 p<=0.816; dealt 0.952 p>=1.000 p<=0.005; turned 0.930 p>=1.000 p<=0.005
+      d1 the reader turns it: 0.476 | within 0.630 p>=1.000 p<=0.005; lines 0.471 p>=0.498 p<=0.692; dealt 0.722 p>=1.000 p<=0.005; turned 0.709 p>=1.000 p<=0.005
+      d1 alone, none      possible: 0.181 | within 0.079 p>=0.005 p<=1.000; lines 0.176 p>=0.423 p<=0.736; dealt 0.022 p>=0.005 p<=1.000; turned 0.040 p>=0.005 p<=1.000
+      d1 alone, neighbour possible: 0.185 | within 0.128 p>=0.005 p<=1.000; lines 0.194 p>=0.876 p<=0.303; dealt 0.062 p>=0.005 p<=1.000; turned 0.070 p>=0.005 p<=1.000
+      d1 alone, quarter   possible: 0.225 | within 0.145 p>=0.005 p<=1.000; lines 0.220 p>=0.483 p<=0.647; dealt 0.077 p>=0.005 p<=1.000; turned 0.070 p>=0.005 p<=1.000
+      d1 alone, half      possible: 0.132 | within 0.079 p>=0.005 p<=1.000; lines 0.132 p>=0.637 p<=0.567; dealt 0.048 p>=0.005 p<=1.000; turned 0.044 p>=0.005 p<=1.000
+      d2 the reader turns it: 0.546 | within 0.705 p>=1.000 p<=0.005; lines 0.533 p>=0.060 p<=0.970; dealt 0.784 p>=1.000 p<=0.005; turned 0.780 p>=1.000 p<=0.005
+      d2 alone, none      possible: 0.207 | within 0.093 p>=0.005 p<=1.000; lines 0.211 p>=0.831 p<=0.333; dealt 0.040 p>=0.005 p<=1.000; turned 0.048 p>=0.005 p<=1.000
+      d2 alone, neighbour possible: 0.225 | within 0.128 p>=0.005 p<=1.000; lines 0.238 p>=0.896 p<=0.184; dealt 0.075 p>=0.005 p<=1.000; turned 0.075 p>=0.005 p<=1.000
+      d2 alone, quarter   possible: 0.203 | within 0.172 p>=0.075 p<=0.955; lines 0.207 p>=0.831 p<=0.403; dealt 0.097 p>=0.005 p<=1.000; turned 0.088 p>=0.005 p<=1.000
+      d2 alone, half      possible: 0.079 | within 0.088 p>=0.791 p<=0.313; lines 0.079 p>=0.692 p<=0.522; dealt 0.053 p>=0.055 p<=0.955; turned 0.053 p>=0.050 p<=0.995
+   line (27 gaps): need 0.963 | within 0.963 p>=0.567 p<=0.806; lines 0.963 p>=0.846 p<=0.592; dealt 0.963 p>=0.622 p<=0.781; turned 0.963 p>=0.861 p<=0.532
+      d1 the reader turns it: 0.741 | within 0.741 p>=0.642 p<=0.567; lines 0.741 p>=0.741 p<=0.517; dealt 0.741 p>=0.552 p<=0.642; turned 0.741 p>=0.567 p<=0.726
+      d1 alone, none      possible: 0.000 | within 0.037 p>=1.000 p<=0.433; lines 0.000 p>=1.000 p<=0.791; dealt 0.000 p>=1.000 p<=0.507; turned 0.000 p>=1.000 p<=0.766
+      d1 alone, neighbour possible: 0.000 | within 0.074 p>=1.000 p<=0.154; lines 0.037 p>=1.000 p<=0.353; dealt 0.056 p>=1.000 p<=0.194; turned 0.037 p>=1.000 p<=0.433
+      d1 alone, quarter   possible: 0.074 | within 0.074 p>=0.761 p<=0.537; lines 0.037 p>=0.373 p<=0.871; dealt 0.074 p>=0.602 p<=0.706; turned 0.037 p>=0.418 p<=0.856
+      d1 alone, half      possible: 0.000 | within 0.037 p>=1.000 p<=0.209; lines 0.037 p>=1.000 p<=0.453; dealt 0.037 p>=1.000 p<=0.328; turned 0.037 p>=1.000 p<=0.428
+      d2 the reader turns it: 0.778 | within 0.778 p>=0.622 p<=0.582; lines 0.778 p>=0.597 p<=0.682; dealt 0.778 p>=0.711 p<=0.517; turned 0.778 p>=0.622 p<=0.692
+      d2 alone, none      possible: 0.037 | within 0.037 p>=0.706 p<=0.706; lines 0.037 p>=0.522 p<=0.891; dealt 0.037 p>=0.716 p<=0.697; turned 0.000 p>=0.448 p<=0.930
+      d2 alone, neighbour possible: 0.074 | within 0.074 p>=0.542 p<=0.736; lines 0.037 p>=0.353 p<=0.876; dealt 0.074 p>=0.602 p<=0.677; turned 0.037 p>=0.338 p<=0.900
+      d2 alone, quarter   possible: 0.111 | within 0.074 p>=0.388 p<=0.806; lines 0.074 p>=0.323 p<=0.881; dealt 0.074 p>=0.448 p<=0.751; turned 0.074 p>=0.338 p<=0.886
+      d2 alone, half      possible: 0.000 | within 0.037 p>=1.000 p<=0.308; lines 0.037 p>=1.000 p<=0.388; dealt 0.037 p>=1.000 p<=0.294; turned 0.037 p>=1.000 p<=0.284
+   paragraph (4 gaps): need 1.000 | within 1.000 p>=0.886 p<=1.000; lines 1.000 p>=0.905 p<=1.000; dealt 1.000 p>=0.811 p<=1.000; turned 1.000 p>=0.945 p<=1.000
+      d1 the reader turns it: 0.750 | within 0.750 p>=0.667 p<=0.731; lines 0.750 p>=0.771 p<=0.672; dealt 0.750 p>=0.736 p<=0.687; turned 0.750 p>=0.662 p<=0.990
+      d1 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.910; lines 0.000 p>=1.000 p<=0.980; dealt 0.000 p>=1.000 p<=0.915; turned 0.000 p>=1.000 p<=0.950
+      d1 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.891; lines 0.000 p>=1.000 p<=0.891; dealt 0.000 p>=1.000 p<=0.801; turned 0.000 p>=1.000 p<=0.871
+      d1 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.841; lines 0.000 p>=1.000 p<=0.796; dealt 0.000 p>=1.000 p<=0.831; turned 0.000 p>=1.000 p<=0.811
+      d1 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.831; lines 0.000 p>=1.000 p<=0.905; dealt 0.000 p>=1.000 p<=0.856; turned 0.000 p>=1.000 p<=0.900
+      d2 the reader turns it: 0.750 | within 0.750 p>=0.841 p<=0.602; lines 0.750 p>=0.776 p<=0.687; dealt 0.750 p>=0.821 p<=0.607; turned 0.750 p>=0.841 p<=1.000
+      d2 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.915; lines 0.000 p>=1.000 p<=0.920; dealt 0.000 p>=1.000 p<=0.841; turned 0.000 p>=1.000 p<=0.970
+      d2 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.881; lines 0.000 p>=1.000 p<=0.856; dealt 0.000 p>=1.000 p<=0.781; turned 0.000 p>=1.000 p<=0.900
+      d2 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.771; lines 0.000 p>=1.000 p<=0.771; dealt 0.000 p>=1.000 p<=0.706; turned 0.000 p>=1.000 p<=0.871
+      d2 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.756; lines 0.000 p>=1.000 p<=0.871; dealt 0.000 p>=1.000 p<=0.831; turned 0.000 p>=1.000 p<=0.940
+
+## tool check: held 1|2|34 0.242, 1|23|4 0.239, 12|3|4 0.239, 1|2|3|4 0.225, 12|34 0.211; 12|3|4 above 1|23|4 and 1|2|34: False
+
+## gate (recovery by uses of a disc, 12|3|4 left): 520 uses (178 after a planted turn): recovered 277 (0.53), turned, the reader moved nothing 17 (0.03), turned, the reader moved another disc 34 (0.07), turned d, wrong size 98 (0.19), stood, the reader turned d 94 (0.18); passes (>= 0.8): False
+   without the reader's choice (diagnostic, the reader's state before the word): of the 178 uses after a planted turn, the turns of that disc alone that read the word: the planted turn in the set, no turn does not read 44 (0.25), the planted turn in the set, no turn reads too 10 (0.06), the planted turn not in the set 124 (0.70)
+
+## line 5 word by word under 12|3|4 (left), the state carried from the start of the page; positions as what lies under the thread
+   -- disc 2 turns +9.9..+22.9 deg (+3.1 places, +0.18 quarter)
+   -- disc 3 turns +112.2..+120.5 deg (+22.0 places, +1.29 quarter)
+ 1 oteyeely       turned (1 candidates): otey(r3 otey whole) + eely(rc okeely right)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 s[aiin]; r2 gap @172;|o; r3 o[t]ey; r4 gap d|y; centre oparair[d]ly [ok]eely; beaks: v r4 (disc 3) -> row s q2, r1 gap s|y, v r3 (disc 2) -> row gap, r1 dy[d]as
+ 2 okly           held (1 candidates): ok(rc okeely left) + ly(rc oparairdly right)
+     one disc alone reads it by (places of the row): d1 +9.9..+12.1, +11.3..+13.5, +17.2..+19.3, -16.6..-14.6, -9.4..-7.3, -4.0..-1.4; d2 -11.0..-8.4; d3 -0.9..+0.9
+     under the thread: r1 s[aiin]; r2 gap @172;|o; r3 o[t]ey; r4 gap d|y; centre oparair[d]ly [ok]eely; beaks: v r4 (disc 3) -> row s q2, r1 gap s|y, v r3 (disc 2) -> row gap, r1 dy[d]as
+   -- disc 3 turns +84.4..+93.9 deg (+16.8 places, +0.99 quarter)
+ 3 aralararram    turned (1 candidates): aralarar(rc aralarar whole) + ram(rc otodaram right)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 +15.9..+17.7
+     under the thread: r1 s[aiin]; r2 gap @172;|o; r3 o[t]ey; r4 gap x|l; centre otod[ar]am [aralarar]; beaks: v r4 (disc 3) -> row gap, r1 karo[d]y, v r3 (disc 2) -> row gap, r1 dy[d]as
+   -- disc 1 turns -12.5..-2.1 deg (-1.4 places, -0.08 quarter)
+ 4 aralararlramv  turned (1 candidates): aralarar(rc aralarar whole) + l(r4 l whole) + ram(rc otodaram right) + v(r1 v whole)
+     one disc alone reads it by (places of the row): d1 +6.5..+9.0, +11.5..+13.2, +11.5..+13.6, +19.0..+20.9, +21.6..+24.1, +22.1..+24.1, +26.7..+28.8, -29.2..-26.9, -24.3..-22.3, -24.3..-22.3, -11.7..-9.1, -7.3..-5.0, -6.3..-4.2, -2.4..-0.4; d2 +4.0..+6.3, +25.9..+28.8; d3 -
+     under the thread: r1 [v]; r2 [o]; r3 o[t]ey; r4 [l]; centre otod[ar]am [aralarar]; beaks: v r4 (disc 3) -> row 170 q3, r1 gap karody|v, v r3 (disc 2) -> row 171 q4, r1 [o]
+ 5 otodl          held (1 candidates): otod(rc otodaram left) + l(r4 l whole)
+     one disc alone reads it by (places of the row): d1 +7.6..+8.6, +9.8..+10.5, +11.6..+12.6, +13.1..+14.0, +15.9..+16.6, +24.1..+25.0, +31.4..+32.3, -25.8..-24.9, -22.5..-21.6, -19.7..-19.0, -11.9..-11.2, -1.6..-0.7, -1.2..-0.5; d2 +7.3..+10.1, +16.2..+18.8, +27.9..+30.8, -16.9..-14.1, -15.3..-12.5, -13.0..-10.5; d3 -30.0..-28.9, -0.0..+0.3
+     under the thread: r1 [v]; r2 [o]; r3 o[t]ey; r4 [l]; centre otod[ar]am [aralarar]; beaks: v r4 (disc 3) -> row 170 q3, r1 [v], v r3 (disc 2) -> row 171 q4, r1 [o]
+   -- disc 2 turns +38.6..+53.2 deg (+8.7 places, +0.51 quarter)
+   -- disc 3 turns +85.8..+94.6 deg (+17.0 places, +1.00 quarter)
+ 6 arkaldylmv     turned (1 candidates): arkaldy(rc arkaldy whole) + l(r3 otal right) + m(r4 m whole) + v(r1 v whole)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 [v]; r2 [o]; r3 ot[al]; r4 [m]; centre [arkaldy]; beaks: v r4 (disc 3) -> row 171 q4, r1 [k], v r3 (disc 2) -> row gap, r1 soe[o]s
+   -- disc 1 turns -144.2..-139.5 deg (-26.8 places, -1.58 quarter)
+ 7 ytymv          turned (1 candidates): yty(r1 yty whole) + m(r4 m whole) + v(r2 @169;v right)
+     one disc alone reads it by (places of the row): d1 -27.2..-26.4; d2 -; d3 -
+     under the thread: r1 y[t]y; r2 [@169;]v; r3 ot[al]; r4 [m]; centre [arkaldy]; beaks: v r4 (disc 3) -> row gap, r1 gap ofol|sar, v r3 (disc 2) -> row gap, r1 d[aiir]
+   -- disc 2 turns -147.4..-137.2 deg (-26.9 places, -1.58 quarter)
+ 8 dkedvm         turned (1 candidates): dked(r3 dkedar left) + v(r2 @169;v right) + m(r4 m whole)
+     one disc alone reads it by (places of the row): d1 -; d2 -27.8..-25.9; d3 -
+     under the thread: r1 y[t]y; r2 [@169;]v; r3 dked[ar]; r4 [m]; centre [arkaldy]; beaks: v r4 (disc 3) -> row gap, r1 gap ofol|sar, v r3 (disc 2) -> row gap, r1 soe[o]s
+
+## line 13 word by word under 12|3|4 (left), the state carried from the start of the page; positions as what lies under the thread
+   -- disc 1 turns -108.1..-104.2 deg (-20.1 places, -1.18 quarter)
+   -- disc 2 turns -28.1..-18.9 deg (-4.4 places, -0.26 quarter)
+ 1 tdr            turned (1 candidates): t(r3 tchor left) + d(r2 d whole) + r(r1 qokar right)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 qok[ar]; r2 [d]; r3 t[ch]or; r4 [aiin]; centre [arkald]y; beaks: v r4 (disc 3) -> row 170 q3, r1 gap karody|v, v r3 (disc 2) -> row x q1, r1 v[s]
+   -- disc 1 turns -168.9..-162.2 deg (-31.3 places, -1.84 quarter)
+   -- disc 3 turns -13.5..-5.4 deg (-1.8 places, -0.10 quarter)
+ 2 ardefo         turned (1 candidates): ar(rc arkaldy left) + defo(r1 defo whole)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 de[f]o; r2 gap y|e; r3 t[ch]or; r4 gap aiin|d; centre [ar]kaldy; beaks: v r4 (disc 3) -> row f/p q1, r1 gap okees|o, v r3 (disc 2) -> row l q3, r1 dkal[s]
+ 3 defo           held (1 candidates): defo(r1 defo whole)
+     one disc alone reads it by (places of the row): d1 -0.9..+0.9; d2 -; d3 -
+     under the thread: r1 de[f]o; r2 gap y|e; r3 t[ch]or; r4 gap aiin|d; centre [ar]kaldy; beaks: v r4 (disc 3) -> row f/p q1, r1 gap okees|o, v r3 (disc 2) -> row l q3, r1 dkal[s]
+   -- disc 1 turns +84.1..+97.6 deg (+17.2 places, +1.01 quarter)
+ 4 saiin          turned (1 candidates): saiin(r1 saiin whole)
+     one disc alone reads it by (places of the row): d1 +15.9..+18.4; d2 -; d3 -
+     under the thread: r1 s[aiin]; r2 gap @172;|o; r3 t[ch]or; r4 gap aiin|d; centre [ar]kaldy; beaks: v r4 (disc 3) -> row 169v q4, r1 [sh]keal, v r3 (disc 2) -> row l q2, r1 rked[am]
+ 5 saiin          held (1 candidates): saiin(r1 saiin whole)
+     one disc alone reads it by (places of the row): d1 -1.6..+1.6; d2 -; d3 -
+     under the thread: r1 s[aiin]; r2 gap @172;|o; r3 t[ch]or; r4 gap aiin|d; centre [ar]kaldy; beaks: v r4 (disc 3) -> row 169v q4, r1 [sh]keal, v r3 (disc 2) -> row l q2, r1 rked[am]
+   -- disc 3 turns +78.1..+85.3 deg (+15.4 places, +0.91 quarter)
+ 6 otsay          turned (1 candidates): ot(rc otardaly left) + sa(r1 saiin left) + y(r4 oteeody right)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 +14.8..+16.1
+     under the thread: r1 s[aiin]; r2 gap @172;|o; r3 t[ch]or; r4 oteeod[y]; centre o[t]ardaly; beaks: v r4 (disc 3) -> row k q1, r1 [ar], v r3 (disc 2) -> row gap, r1 rked[am]
+   -- disc 1 turns +3.6..+8.8 deg (+1.2 places, +0.07 quarter)
+ 7 oe             turned (1 candidates): o(rc otardaly left) + e(r2 e whole)
+     one disc alone reads it by (places of the row): d1 +0.7..+1.7, +16.5..+17.4, +32.5..+33.4, -18.4..-17.3, -18.0..-17.3; d2 -; d3 -
+     under the thread: r1 she[r]; r2 [e]; r3 t[ch]or; r4 oteeod[y]; centre o[t]ardaly; beaks: v r4 (disc 3) -> row x q1, r1 v[s], v r3 (disc 2) -> row gap, r1 gap o|rkedam
+ 8 oe             held (1 candidates): o(rc otardaly left) + e(r2 e whole)
+     one disc alone reads it by (places of the row): d1 +15.2..+16.3, +31.2..+32.3, -19.7..-18.4, -19.3..-18.4, -0.6..+0.6; d2 +0.5..+2.7, +28.9..+30.5, +31.9..+33.9, -33.3..-31.7, -28.9..-26.7, -26.5..-24.3, -20.2..-18.4, -17.1..-15.1; d3 +1.7..+3.8, +3.8..+5.2, +6.1..+6.8, +9.1..+10.1, +10.3..+12.5, +11.6..+13.8, +20.5..+22.2, +25.2..+27.5, +28.4..+29.7, +31.0..+32.4, -27.3..-25.3, -7.0..-5.6, -0.9..+2.3
+     under the thread: r1 she[r]; r2 [e]; r3 t[ch]or; r4 oteeod[y]; centre o[t]ardaly; beaks: v r4 (disc 3) -> row x q1, r1 v[s], v r3 (disc 2) -> row gap, r1 gap o|rkedam
+   -- disc 2 turns -96.1..-79.9 deg (-16.6 places, -0.98 quarter)
+ 9 otale          turned (1 candidates): otal(r3 otal whole) + e(r2 e whole)
+     one disc alone reads it by (places of the row): d1 -; d2 -18.1..-15.1; d3 -
+     under the thread: r1 she[r]; r2 [e]; r3 ot[al]; r4 oteeod[y]; centre o[t]ardaly; beaks: v r4 (disc 3) -> row x q1, r1 v[s], v r3 (disc 2) -> row gap, r1 s[al]y
+
+# P-free: every disc a new position before every word: written in 18 s; the reader accepted 9690 of 11300 drawn words (0.86)
+    1 s okalyk otal aady salydal asher oopaiin otdaramy efchory
+    2 oekyyofeeor chetrm rokeeod sheky karoy oaiinyeedal xvd okearsl dairdy
+    3 aralararrram xdarm redar oteyal ard yfelye dkedar tookear dkefms
+    4 karr vnkaldy okeem daeky dkedar okeeodefoo o pyx aaiin tly
+    5 lkeeoly okeelyy ofchey olokm daiin opydaiir lkeeol saochor
+    6 daiindp fsh vsx oteyrf arsos oody otallt ovteeody
+    7 dkalsl otardyn okeeeedal
+    8 vdarolol shes aamchedady shere oteyf aiin oken okd dkals daotty
+    9 olkekyotr arkaldykr ldaleky dkedaosos ydairal oyfn sos arkas dr defolcher
+   10 ooparairdly otodsy lkkly dydtr otadal adalyl otarday teodarn tar
+   11 oketr yfoyk ofchrr earkaldysh olkeedalrr oplm anrkedam vsary rparo
+   12 dydasy kdairal shesf teop taiir dkalsly lkeemo oefeorrtl olksh
+   13 d y eopal dashdy yolvey arro rs oy todar
+   14 oofoly otardalyeyys lkeeol sokkly daiinv kredar dotarr dsarx olkarv
+   15 okeykedar daalt adkadar oofchor oey doofol kr cheo mrosx saiind
+   16 karody dydan olkyf dadkals dairy pedar saiinf dals oml pn
+   17 dkall ofotchorv lkeeol defoe oker dkedae lotal
+   18 aroerry laiin desdar olnodal teodary d dydas tkedary arin
+   19 dairkoaly f okeely mkees otardaly dkals vdsaryx ofeeorld daramd oparv y chedotlarar
+   20 fyoefeorokear tchoryv dolly ml krkedam o olktdas chedam chedaiin
+   21 arosloy otarv soal otram defo otodalrr oams oinx otrr lalf otary
+   22 oyy okall tf oeeforv otodaran vlm dkey okeelyt shkeet xo
+   23 tchorm ookeeyt daiir okeelysl oaly opadeol shkeal osoeostal yfchey shs
+   24 fl pdaiin dydsh ftardalyldy oefeordr sre oteeor soefcheee otarirl otl
+   25 dar aryaiin otalr ar qokarl t chety okrly lklf
+   26 otody dshye ekeelyy soeosly vro okall vydas defe chedaiin daramky tll
+   27 achor dochey qokarnal sheky okeeyy arqokar otolar yy pfchor
+   28 dram sv okeeon ychor aiin tchorl voss daady deeodal f
+   29 dokly se soeoex pchchy saeold teoees aros otal tokeary
+   30 olrdly lkeeol daiinm pl prdaly oaro otodalal kotart
+   31 chetys krt o shey seodary mshes otaolos aiino oyo
+   32 tlxokeely trodyt shkeas opaiinf o
+
+## summary (left = the greedy reader from the left, right = its mirror); value | null median and p per null
+
+### readable
+   1|2|34   left  0.031 | within 0.045 p>=0.950 p<=0.090; lines 0.048 p>=1.000 p<=0.005; dealt 0.048 p>=0.960 p<=0.095; turned 0.038 p>=0.856 p<=0.269
+   1|23|4   left  0.035 | within 0.052 p>=0.975 p<=0.060; lines 0.052 p>=0.995 p<=0.010; dealt 0.052 p>=0.965 p<=0.070; turned 0.038 p>=0.801 p<=0.368
+   12|3|4   left  0.048 | within 0.052 p>=0.766 p<=0.363; lines 0.055 p>=0.811 p<=0.299; dealt 0.048 p>=0.617 p<=0.507; turned 0.042 p>=0.313 p<=0.786
+   1|2|3|4  left  0.042 | within 0.059 p>=0.930 p<=0.114; lines 0.052 p>=0.950 p<=0.114; dealt 0.055 p>=0.876 p<=0.204; turned 0.042 p>=0.512 p<=0.667 (reference)
+   12|34    left  0.035 | within 0.048 p>=0.905 p<=0.169; lines 0.045 p>=0.990 p<=0.030; dealt 0.042 p>=0.896 p<=0.239; turned 0.038 p>=0.746 p<=0.373 (reference)
+
+### held
+   1|2|34   left  0.038 | within 0.052 p>=0.940 p<=0.095; lines 0.052 p>=1.000 p<=0.025; dealt 0.052 p>=0.960 p<=0.090; turned 0.045 p>=0.881 p<=0.249
+   1|23|4   left  0.042 | within 0.059 p>=0.955 p<=0.090; lines 0.055 p>=0.995 p<=0.035; dealt 0.059 p>=0.960 p<=0.104; turned 0.048 p>=0.816 p<=0.333
+   12|3|4   left  0.055 | within 0.059 p>=0.687 p<=0.453; lines 0.059 p>=0.721 p<=0.383; dealt 0.055 p>=0.582 p<=0.572; turned 0.048 p>=0.353 p<=0.771
+   1|2|3|4  left  0.048 | within 0.066 p>=0.920 p<=0.134; lines 0.059 p>=0.925 p<=0.164; dealt 0.062 p>=0.856 p<=0.219; turned 0.048 p>=0.547 p<=0.642 (reference)
+   12|34    left  0.038 | within 0.052 p>=0.915 p<=0.149; lines 0.048 p>=0.990 p<=0.030; dealt 0.048 p>=0.910 p<=0.204; turned 0.048 p>=0.886 p<=0.249 (reference)
+
+### crack
+   1|2|34   left  0.028 | within 0.028 p>=1.000 p<=1.000; lines 0.028 p>=1.000 p<=1.000; dealt 0.028 p>=1.000 p<=1.000; turned 0.028 p>=1.000 p<=1.000
+   1|23|4   left  0.010 | within 0.010 p>=1.000 p<=1.000; lines 0.010 p>=1.000 p<=1.000; dealt 0.010 p>=1.000 p<=1.000; turned 0.010 p>=1.000 p<=1.000
+   12|3|4   left  0.000 | within 0.000 p>=1.000 p<=1.000; lines 0.000 p>=1.000 p<=1.000; dealt 0.000 p>=1.000 p<=1.000; turned 0.000 p>=1.000 p<=1.000
+   1|2|3|4  left  0.000 | within 0.000 p>=1.000 p<=1.000; lines 0.000 p>=1.000 p<=1.000; dealt 0.000 p>=1.000 p<=1.000; turned 0.000 p>=1.000 p<=1.000 (reference)
+   12|34    left  0.100 | within 0.100 p>=1.000 p<=1.000; lines 0.100 p>=1.000 p<=1.000; dealt 0.100 p>=1.000 p<=1.000; turned 0.100 p>=1.000 p<=1.000 (reference)
+
+### need space
+   1|2|34   left  0.960 | within 0.952 p>=0.234 p<=0.881; lines 0.952 p>=0.075 p<=0.985; dealt 0.950 p>=0.264 p<=0.861; turned 0.956 p>=0.373 p<=0.751
+   1|23|4   left  0.961 | within 0.945 p>=0.109 p<=0.945; lines 0.949 p>=0.015 p<=0.995; dealt 0.945 p>=0.134 p<=0.910; turned 0.953 p>=0.323 p<=0.801
+   12|3|4   left  0.942 | within 0.942 p>=0.607 p<=0.522; lines 0.946 p>=0.766 p<=0.453; dealt 0.946 p>=0.716 p<=0.393; turned 0.953 p>=0.881 p<=0.209
+   1|2|3|4  left  0.953 | within 0.938 p>=0.184 p<=0.891; lines 0.946 p>=0.249 p<=0.866; dealt 0.942 p>=0.239 p<=0.846; turned 0.953 p>=0.652 p<=0.547 (reference)
+   12|34    left  0.961 | within 0.947 p>=0.154 p<=0.915; lines 0.952 p>=0.045 p<=0.995; dealt 0.952 p>=0.259 p<=0.866; turned 0.952 p>=0.214 p<=0.900 (reference)
+
+### need line
+   1|2|34   left  1.000 | within 0.963 p>=0.239 p<=1.000; lines 0.963 p>=0.209 p<=1.000; dealt 0.963 p>=0.209 p<=1.000; turned 0.963 p>=0.259 p<=1.000
+   1|23|4   left  0.963 | within 0.963 p>=0.672 p<=0.716; lines 0.963 p>=0.562 p<=0.826; dealt 0.963 p>=0.572 p<=0.816; turned 0.963 p>=0.726 p<=0.736
+   12|3|4   left  1.000 | within 0.963 p>=0.244 p<=1.000; lines 0.944 p>=0.174 p<=1.000; dealt 0.963 p>=0.229 p<=1.000; turned 0.963 p>=0.294 p<=1.000
+   1|2|3|4  left  0.963 | within 0.963 p>=0.622 p<=0.761; lines 0.926 p>=0.453 p<=0.891; dealt 0.963 p>=0.562 p<=0.751; turned 0.963 p>=0.766 p<=0.716 (reference)
+   12|34    left  0.963 | within 0.963 p>=0.597 p<=0.791; lines 0.963 p>=0.557 p<=0.796; dealt 0.963 p>=0.577 p<=0.751; turned 0.963 p>=0.726 p<=0.741 (reference)
+
+### need paragraph
+   1|2|34   left  1.000 | within 1.000 p>=0.861 p<=1.000; lines 1.000 p>=0.741 p<=1.000; dealt 1.000 p>=0.771 p<=1.000; turned 1.000 p>=1.000 p<=1.000
+   1|23|4   left  1.000 | within 1.000 p>=0.771 p<=1.000; lines 1.000 p>=0.771 p<=1.000; dealt 1.000 p>=0.801 p<=1.000; turned 1.000 p>=0.985 p<=1.000
+   12|3|4   left  1.000 | within 1.000 p>=0.846 p<=1.000; lines 1.000 p>=0.816 p<=1.000; dealt 1.000 p>=0.811 p<=1.000; turned 1.000 p>=0.990 p<=1.000
+   1|2|3|4  left  1.000 | within 1.000 p>=0.791 p<=1.000; lines 1.000 p>=0.786 p<=1.000; dealt 1.000 p>=0.766 p<=1.000; turned 1.000 p>=0.990 p<=1.000 (reference)
+   12|34    left  1.000 | within 1.000 p>=0.891 p<=1.000; lines 1.000 p>=0.836 p<=1.000; dealt 1.000 p>=0.806 p<=1.000; turned 1.000 p>=0.975 p<=1.000 (reference)
+
+### gaps per kind (left): 1|2|34 space 249, line 27, paragraph 4; 1|23|4 space 254, line 27, paragraph 4; 12|3|4 space 257, line 27, paragraph 4; 1|2|3|4 space 257, line 27, paragraph 4; 12|34 space 228, line 27, paragraph 4
+
+## 1|2|34 left: per gap kind and disc (discs dairal+r1, r2, r3+r4+centre)
+   space (249 gaps): need 0.960 | within 0.952 p>=0.234 p<=0.881; lines 0.952 p>=0.075 p<=0.985; dealt 0.950 p>=0.264 p<=0.861; turned 0.956 p>=0.373 p<=0.751
+      d1 the reader turns it: 0.610 | within 0.586 p>=0.134 p<=0.886; lines 0.614 p>=0.716 p<=0.378; dealt 0.578 p>=0.109 p<=0.910; turned 0.562 p>=0.010 p<=0.995
+      d1 alone, none      possible: 0.016 | within 0.020 p>=0.866 p<=0.318; lines 0.024 p>=0.975 p<=0.194; dealt 0.020 p>=0.766 p<=0.388; turned 0.016 p>=0.632 p<=0.607
+      d1 alone, neighbour possible: 0.048 | within 0.052 p>=0.741 p<=0.403; lines 0.060 p>=1.000 p<=0.030; dealt 0.052 p>=0.701 p<=0.433; turned 0.044 p>=0.493 p<=0.706
+      d1 alone, quarter   possible: 0.064 | within 0.064 p>=0.537 p<=0.567; lines 0.068 p>=0.920 p<=0.294; dealt 0.064 p>=0.592 p<=0.552; turned 0.056 p>=0.348 p<=0.781
+      d1 alone, half      possible: 0.052 | within 0.044 p>=0.323 p<=0.766; lines 0.052 p>=0.582 p<=0.771; dealt 0.044 p>=0.274 p<=0.841; turned 0.040 p>=0.129 p<=0.920
+      d2 the reader turns it: 0.365 | within 0.369 p>=0.652 p<=0.478; lines 0.357 p>=0.393 p<=0.746; dealt 0.365 p>=0.507 p<=0.572; turned 0.373 p>=0.711 p<=0.348
+      d2 alone, none      possible: 0.008 | within 0.008 p>=0.597 p<=0.692; lines 0.008 p>=1.000 p<=0.711; dealt 0.008 p>=0.627 p<=0.667; turned 0.006 p>=0.502 p<=0.771
+      d2 alone, neighbour possible: 0.016 | within 0.024 p>=0.851 p<=0.264; lines 0.020 p>=0.871 p<=0.363; dealt 0.020 p>=0.791 p<=0.348; turned 0.024 p>=0.871 p<=0.279
+      d2 alone, quarter   possible: 0.020 | within 0.028 p>=0.891 p<=0.234; lines 0.028 p>=0.955 p<=0.169; dealt 0.028 p>=0.866 p<=0.313; turned 0.028 p>=0.846 p<=0.328
+      d2 alone, half      possible: 0.016 | within 0.020 p>=0.706 p<=0.483; lines 0.024 p>=0.950 p<=0.159; dealt 0.020 p>=0.781 p<=0.428; turned 0.020 p>=0.736 p<=0.478
+      d3 the reader turns it: 0.739 | within 0.729 p>=0.393 p<=0.682; lines 0.723 p>=0.085 p<=0.965; dealt 0.739 p>=0.572 p<=0.517; turned 0.745 p>=0.627 p<=0.443
+      d3 alone, none      possible: 0.036 | within 0.040 p>=0.736 p<=0.423; lines 0.044 p>=0.990 p<=0.090; dealt 0.040 p>=0.657 p<=0.478; turned 0.040 p>=0.706 p<=0.483
+      d3 alone, neighbour possible: 0.064 | within 0.072 p>=0.786 p<=0.338; lines 0.068 p>=0.866 p<=0.353; dealt 0.072 p>=0.761 p<=0.343; turned 0.072 p>=0.801 p<=0.274
+      d3 alone, quarter   possible: 0.112 | within 0.100 p>=0.264 p<=0.821; lines 0.100 p>=0.035 p<=0.985; dealt 0.096 p>=0.239 p<=0.841; turned 0.096 p>=0.224 p<=0.866
+      d3 alone, half      possible: 0.088 | within 0.068 p>=0.065 p<=0.960; lines 0.084 p>=0.438 p<=0.910; dealt 0.064 p>=0.045 p<=0.980; turned 0.064 p>=0.035 p<=0.980
+   line (27 gaps): need 1.000 | within 0.963 p>=0.239 p<=1.000; lines 0.963 p>=0.209 p<=1.000; dealt 0.963 p>=0.209 p<=1.000; turned 0.963 p>=0.259 p<=1.000
+      d1 the reader turns it: 0.519 | within 0.593 p>=0.826 p<=0.318; lines 0.630 p>=0.970 p<=0.085; dealt 0.593 p>=0.791 p<=0.318; turned 0.556 p>=0.806 p<=0.433
+      d1 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.522; lines 0.037 p>=1.000 p<=0.458; dealt 0.000 p>=1.000 p<=0.542; turned 0.000 p>=1.000 p<=0.547
+      d1 alone, neighbour possible: 0.000 | within 0.037 p>=1.000 p<=0.209; lines 0.074 p>=1.000 p<=0.129; dealt 0.037 p>=1.000 p<=0.229; turned 0.037 p>=1.000 p<=0.154
+      d1 alone, quarter   possible: 0.074 | within 0.037 p>=0.488 p<=0.781; lines 0.074 p>=0.736 p<=0.592; dealt 0.074 p>=0.522 p<=0.731; turned 0.074 p>=0.652 p<=0.741
+      d1 alone, half      possible: 0.037 | within 0.037 p>=0.672 p<=0.716; lines 0.037 p>=0.871 p<=0.537; dealt 0.037 p>=0.687 p<=0.682; turned 0.037 p>=0.776 p<=0.677
+      d2 the reader turns it: 0.185 | within 0.370 p>=0.995 p<=0.025; lines 0.296 p>=0.985 p<=0.050; dealt 0.370 p>=0.985 p<=0.050; turned 0.259 p>=0.930 p<=0.189
+      d2 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.851; lines 0.000 p>=1.000 p<=0.726; dealt 0.000 p>=1.000 p<=0.776; turned 0.000 p>=1.000 p<=0.871
+      d2 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.602; lines 0.000 p>=1.000 p<=0.517; dealt 0.000 p>=1.000 p<=0.527; turned 0.019 p>=1.000 p<=0.502
+      d2 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.542; lines 0.037 p>=1.000 p<=0.378; dealt 0.037 p>=1.000 p<=0.458; turned 0.037 p>=1.000 p<=0.463
+      d2 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.642; lines 0.037 p>=1.000 p<=0.453; dealt 0.000 p>=1.000 p<=0.517; turned 0.000 p>=1.000 p<=0.612
+      d3 the reader turns it: 0.815 | within 0.741 p>=0.294 p<=0.816; lines 0.741 p>=0.219 p<=0.896; dealt 0.741 p>=0.234 p<=0.866; turned 0.741 p>=0.239 p<=0.950
+      d3 alone, none      possible: 0.000 | within 0.037 p>=1.000 p<=0.303; lines 0.037 p>=1.000 p<=0.348; dealt 0.037 p>=1.000 p<=0.294; turned 0.037 p>=1.000 p<=0.353
+      d3 alone, neighbour possible: 0.111 | within 0.074 p>=0.234 p<=0.915; lines 0.074 p>=0.284 p<=0.930; dealt 0.074 p>=0.308 p<=0.866; turned 0.074 p>=0.289 p<=0.925
+      d3 alone, quarter   possible: 0.148 | within 0.111 p>=0.289 p<=0.856; lines 0.111 p>=0.249 p<=0.950; dealt 0.074 p>=0.254 p<=0.886; turned 0.074 p>=0.244 p<=0.900
+      d3 alone, half      possible: 0.074 | within 0.074 p>=0.547 p<=0.701; lines 0.037 p>=0.478 p<=0.836; dealt 0.037 p>=0.478 p<=0.771; turned 0.037 p>=0.468 p<=0.876
+   paragraph (4 gaps): need 1.000 | within 1.000 p>=0.861 p<=1.000; lines 1.000 p>=0.741 p<=1.000; dealt 1.000 p>=0.771 p<=1.000; turned 1.000 p>=1.000 p<=1.000
+      d1 the reader turns it: 1.000 | within 0.500 p>=0.080 p<=1.000; lines 0.750 p>=0.184 p<=1.000; dealt 0.500 p>=0.095 p<=1.000; turned 1.000 p>=0.960 p<=1.000
+      d1 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.876; lines 0.000 p>=1.000 p<=0.871; dealt 0.000 p>=1.000 p<=0.915; turned 0.000 p>=1.000 p<=1.000
+      d1 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.751; lines 0.000 p>=1.000 p<=0.716; dealt 0.000 p>=1.000 p<=0.776; turned 0.000 p>=1.000 p<=1.000
+      d1 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.796; lines 0.000 p>=1.000 p<=0.677; dealt 0.000 p>=1.000 p<=0.771; turned 0.000 p>=1.000 p<=0.980
+      d1 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.846; lines 0.000 p>=1.000 p<=0.786; dealt 0.000 p>=1.000 p<=0.836; turned 0.000 p>=1.000 p<=0.995
+      d2 the reader turns it: 0.750 | within 0.500 p>=0.199 p<=0.985; lines 0.250 p>=0.095 p<=1.000; dealt 0.250 p>=0.109 p<=0.995; turned 0.750 p>=0.836 p<=0.796
+      d2 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=1.000; lines 0.000 p>=1.000 p<=0.940; dealt 0.000 p>=1.000 p<=0.970; turned 0.000 p>=1.000 p<=1.000
+      d2 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.935; lines 0.000 p>=1.000 p<=0.910; dealt 0.000 p>=1.000 p<=0.950; turned 0.000 p>=1.000 p<=0.995
+      d2 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.935; lines 0.000 p>=1.000 p<=0.900; dealt 0.000 p>=1.000 p<=0.920; turned 0.000 p>=1.000 p<=0.995
+      d2 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.940; lines 0.000 p>=1.000 p<=0.915; dealt 0.000 p>=1.000 p<=0.950; turned 0.000 p>=1.000 p<=0.995
+      d3 the reader turns it: 1.000 | within 0.750 p>=0.209 p<=1.000; lines 0.750 p>=0.264 p<=1.000; dealt 0.750 p>=0.299 p<=1.000; turned 1.000 p>=0.582 p<=1.000
+      d3 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.935; lines 0.000 p>=1.000 p<=0.791; dealt 0.000 p>=1.000 p<=0.791; turned 0.000 p>=1.000 p<=1.000
+      d3 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.811; lines 0.000 p>=1.000 p<=0.677; dealt 0.000 p>=1.000 p<=0.711; turned 0.000 p>=1.000 p<=0.995
+      d3 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.627; lines 0.000 p>=1.000 p<=0.592; dealt 0.000 p>=1.000 p<=0.617; turned 0.000 p>=1.000 p<=0.985
+      d3 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.716; lines 0.000 p>=1.000 p<=0.796; dealt 0.000 p>=1.000 p<=0.716; turned 0.000 p>=1.000 p<=1.000
+
+## 1|23|4 left: per gap kind and disc (discs dairal+r1, r2+r3, r4+centre)
+   space (254 gaps): need 0.961 | within 0.945 p>=0.109 p<=0.945; lines 0.949 p>=0.015 p<=0.995; dealt 0.945 p>=0.134 p<=0.910; turned 0.953 p>=0.323 p<=0.801
+      d1 the reader turns it: 0.563 | within 0.537 p>=0.149 p<=0.891; lines 0.551 p>=0.164 p<=0.905; dealt 0.539 p>=0.134 p<=0.910; turned 0.512 p>=0.015 p<=0.990
+      d1 alone, none      possible: 0.012 | within 0.024 p>=0.955 p<=0.114; lines 0.016 p>=1.000 p<=0.393; dealt 0.024 p>=0.965 p<=0.119; turned 0.016 p>=0.871 p<=0.308
+      d1 alone, neighbour possible: 0.067 | within 0.059 p>=0.363 p<=0.796; lines 0.071 p>=0.821 p<=0.378; dealt 0.059 p>=0.274 p<=0.806; turned 0.047 p>=0.055 p<=0.975
+      d1 alone, quarter   possible: 0.063 | within 0.071 p>=0.731 p<=0.413; lines 0.063 p>=0.507 p<=0.667; dealt 0.071 p>=0.766 p<=0.333; turned 0.059 p>=0.448 p<=0.706
+      d1 alone, half      possible: 0.039 | within 0.051 p>=0.920 p<=0.154; lines 0.043 p>=0.881 p<=0.398; dealt 0.047 p>=0.761 p<=0.368; turned 0.039 p>=0.522 p<=0.642
+      d2 the reader turns it: 0.626 | within 0.598 p>=0.149 p<=0.915; lines 0.622 p>=0.423 p<=0.711; dealt 0.602 p>=0.189 p<=0.861; turned 0.614 p>=0.373 p<=0.711
+      d2 alone, none      possible: 0.024 | within 0.031 p>=0.796 p<=0.373; lines 0.031 p>=0.985 p<=0.134; dealt 0.028 p>=0.766 p<=0.423; turned 0.028 p>=0.766 p<=0.398
+      d2 alone, neighbour possible: 0.059 | within 0.063 p>=0.617 p<=0.468; lines 0.071 p>=0.995 p<=0.080; dealt 0.063 p>=0.662 p<=0.498; turned 0.063 p>=0.637 p<=0.478
+      d2 alone, quarter   possible: 0.091 | within 0.094 p>=0.647 p<=0.498; lines 0.083 p>=0.194 p<=0.881; dealt 0.087 p>=0.418 p<=0.662; turned 0.079 p>=0.294 p<=0.801
+      d2 alone, half      possible: 0.071 | within 0.059 p>=0.194 p<=0.866; lines 0.071 p>=0.577 p<=0.662; dealt 0.055 p>=0.075 p<=0.950; turned 0.051 p>=0.065 p<=0.980
+      d3 the reader turns it: 0.480 | within 0.508 p>=0.900 p<=0.139; lines 0.488 p>=0.786 p<=0.299; dealt 0.512 p>=0.900 p<=0.139; turned 0.520 p>=0.955 p<=0.065
+      d3 alone, none      possible: 0.031 | within 0.035 p>=0.667 p<=0.488; lines 0.039 p>=0.925 p<=0.249; dealt 0.031 p>=0.587 p<=0.577; turned 0.024 p>=0.279 p<=0.851
+      d3 alone, neighbour possible: 0.047 | within 0.051 p>=0.697 p<=0.458; lines 0.053 p>=0.866 p<=0.294; dealt 0.055 p>=0.771 p<=0.328; turned 0.047 p>=0.557 p<=0.602
+      d3 alone, quarter   possible: 0.055 | within 0.067 p>=0.846 p<=0.274; lines 0.051 p>=0.463 p<=0.721; dealt 0.071 p>=0.905 p<=0.159; turned 0.067 p>=0.866 p<=0.204
+      d3 alone, half      possible: 0.047 | within 0.039 p>=0.323 p<=0.836; lines 0.039 p>=0.174 p<=0.935; dealt 0.039 p>=0.244 p<=0.831; turned 0.039 p>=0.284 p<=0.826
+   line (27 gaps): need 0.963 | within 0.963 p>=0.672 p<=0.716; lines 0.963 p>=0.562 p<=0.826; dealt 0.963 p>=0.572 p<=0.816; turned 0.963 p>=0.726 p<=0.736
+      d1 the reader turns it: 0.630 | within 0.519 p>=0.174 p<=0.920; lines 0.556 p>=0.284 p<=0.861; dealt 0.519 p>=0.209 p<=0.881; turned 0.519 p>=0.169 p<=0.945
+      d1 alone, none      possible: 0.037 | within 0.000 p>=0.358 p<=0.925; lines 0.037 p>=0.637 p<=0.791; dealt 0.000 p>=0.498 p<=0.896; turned 0.000 p>=0.418 p<=0.920
+      d1 alone, neighbour possible: 0.074 | within 0.037 p>=0.353 p<=0.866; lines 0.074 p>=0.592 p<=0.771; dealt 0.037 p>=0.453 p<=0.801; turned 0.037 p>=0.478 p<=0.841
+      d1 alone, quarter   possible: 0.074 | within 0.037 p>=0.473 p<=0.811; lines 0.074 p>=0.756 p<=0.627; dealt 0.074 p>=0.532 p<=0.726; turned 0.074 p>=0.527 p<=0.821
+      d1 alone, half      possible: 0.037 | within 0.037 p>=0.662 p<=0.731; lines 0.037 p>=0.811 p<=0.582; dealt 0.037 p>=0.701 p<=0.652; turned 0.037 p>=0.731 p<=0.701
+      d2 the reader turns it: 0.593 | within 0.630 p>=0.771 p<=0.398; lines 0.519 p>=0.323 p<=0.811; dealt 0.630 p>=0.692 p<=0.488; turned 0.519 p>=0.239 p<=0.876
+      d2 alone, none      possible: 0.037 | within 0.000 p>=0.498 p<=0.871; lines 0.037 p>=0.537 p<=0.861; dealt 0.037 p>=0.537 p<=0.816; turned 0.000 p>=0.463 p<=0.915
+      d2 alone, neighbour possible: 0.037 | within 0.037 p>=0.761 p<=0.617; lines 0.074 p>=0.846 p<=0.498; dealt 0.074 p>=0.821 p<=0.493; turned 0.037 p>=0.871 p<=0.577
+      d2 alone, quarter   possible: 0.074 | within 0.074 p>=0.726 p<=0.542; lines 0.111 p>=0.801 p<=0.448; dealt 0.074 p>=0.652 p<=0.597; turned 0.074 p>=0.637 p<=0.751
+      d2 alone, half      possible: 0.000 | within 0.037 p>=1.000 p<=0.264; lines 0.037 p>=1.000 p<=0.269; dealt 0.037 p>=1.000 p<=0.249; turned 0.037 p>=1.000 p<=0.323
+      d3 the reader turns it: 0.519 | within 0.519 p>=0.517 p<=0.627; lines 0.556 p>=0.662 p<=0.468; dealt 0.519 p>=0.552 p<=0.632; turned 0.556 p>=0.771 p<=0.453
+      d3 alone, none      possible: 0.037 | within 0.037 p>=0.517 p<=0.891; lines 0.000 p>=0.373 p<=0.935; dealt 0.037 p>=0.582 p<=0.821; turned 0.000 p>=0.418 p<=0.915
+      d3 alone, neighbour possible: 0.074 | within 0.037 p>=0.398 p<=0.891; lines 0.037 p>=0.274 p<=0.935; dealt 0.037 p>=0.428 p<=0.856; turned 0.037 p>=0.289 p<=0.910
+      d3 alone, quarter   possible: 0.074 | within 0.074 p>=0.582 p<=0.677; lines 0.074 p>=0.632 p<=0.701; dealt 0.074 p>=0.547 p<=0.741; turned 0.037 p>=0.448 p<=0.776
+      d3 alone, half      possible: 0.111 | within 0.037 p>=0.085 p<=0.990; lines 0.037 p>=0.045 p<=1.000; dealt 0.037 p>=0.065 p<=0.995; turned 0.037 p>=0.040 p<=0.990
+   paragraph (4 gaps): need 1.000 | within 1.000 p>=0.771 p<=1.000; lines 1.000 p>=0.771 p<=1.000; dealt 1.000 p>=0.801 p<=1.000; turned 1.000 p>=0.985 p<=1.000
+      d1 the reader turns it: 0.750 | within 0.500 p>=0.473 p<=0.896; lines 0.500 p>=0.413 p<=0.905; dealt 0.500 p>=0.353 p<=0.935; turned 0.750 p>=0.746 p<=1.000
+      d1 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.831; lines 0.000 p>=1.000 p<=0.876; dealt 0.000 p>=1.000 p<=0.930; turned 0.000 p>=1.000 p<=1.000
+      d1 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.721; lines 0.000 p>=1.000 p<=0.736; dealt 0.000 p>=1.000 p<=0.816; turned 0.000 p>=1.000 p<=0.995
+      d1 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.861; lines 0.000 p>=1.000 p<=0.687; dealt 0.000 p>=1.000 p<=0.801; turned 0.000 p>=1.000 p<=0.975
+      d1 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.811; lines 0.000 p>=1.000 p<=0.811; dealt 0.000 p>=1.000 p<=0.851; turned 0.000 p>=1.000 p<=0.990
+      d2 the reader turns it: 0.750 | within 0.500 p>=0.468 p<=0.886; lines 0.500 p>=0.413 p<=0.900; dealt 0.500 p>=0.478 p<=0.856; turned 0.750 p>=0.925 p<=0.731
+      d2 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.876; lines 0.000 p>=1.000 p<=0.896; dealt 0.000 p>=1.000 p<=0.896; turned 0.000 p>=1.000 p<=0.985
+      d2 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.697; lines 0.000 p>=1.000 p<=0.756; dealt 0.000 p>=1.000 p<=0.766; turned 0.000 p>=1.000 p<=0.920
+      d2 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.746; lines 0.000 p>=1.000 p<=0.607; dealt 0.000 p>=1.000 p<=0.692; turned 0.000 p>=1.000 p<=0.861
+      d2 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.866; lines 0.000 p>=1.000 p<=0.791; dealt 0.000 p>=1.000 p<=0.826; turned 0.000 p>=1.000 p<=0.925
+      d3 the reader turns it: 0.750 | within 0.500 p>=0.468 p<=0.930; lines 0.500 p>=0.308 p<=0.925; dealt 0.500 p>=0.348 p<=0.915; turned 0.500 p>=0.338 p<=1.000
+      d3 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.930; lines 0.000 p>=1.000 p<=0.896; dealt 0.000 p>=1.000 p<=0.881; turned 0.000 p>=1.000 p<=1.000
+      d3 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.881; lines 0.000 p>=1.000 p<=0.806; dealt 0.000 p>=1.000 p<=0.796; turned 0.000 p>=1.000 p<=1.000
+      d3 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.900; lines 0.000 p>=1.000 p<=0.672; dealt 0.000 p>=1.000 p<=0.716; turned 0.000 p>=1.000 p<=0.985
+      d3 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.920; lines 0.000 p>=1.000 p<=0.851; dealt 0.000 p>=1.000 p<=0.841; turned 0.000 p>=1.000 p<=0.980
+
+## 12|3|4 left: per gap kind and disc (discs dairal+r1+r2, r3, r4+centre)
+   space (257 gaps): need 0.942 | within 0.942 p>=0.607 p<=0.522; lines 0.946 p>=0.766 p<=0.453; dealt 0.946 p>=0.716 p<=0.393; turned 0.953 p>=0.881 p<=0.209
+      d1 the reader turns it: 0.708 | within 0.661 p>=0.015 p<=0.990; lines 0.685 p>=0.030 p<=0.990; dealt 0.661 p>=0.030 p<=0.985; turned 0.658 p>=0.010 p<=1.000
+      d1 alone, none      possible: 0.023 | within 0.027 p>=0.796 p<=0.343; lines 0.023 p>=0.721 p<=0.627; dealt 0.027 p>=0.677 p<=0.478; turned 0.019 p>=0.488 p<=0.697
+      d1 alone, neighbour possible: 0.062 | within 0.070 p>=0.811 p<=0.299; lines 0.066 p>=0.836 p<=0.358; dealt 0.068 p>=0.751 p<=0.383; turned 0.054 p>=0.363 p<=0.736
+      d1 alone, quarter   possible: 0.074 | within 0.078 p>=0.637 p<=0.448; lines 0.074 p>=0.602 p<=0.607; dealt 0.086 p>=0.806 p<=0.274; turned 0.070 p>=0.498 p<=0.622
+      d1 alone, half      possible: 0.043 | within 0.058 p>=0.900 p<=0.184; lines 0.043 p>=0.607 p<=0.662; dealt 0.054 p>=0.886 p<=0.174; turned 0.047 p>=0.776 p<=0.373
+      d2 the reader turns it: 0.451 | within 0.463 p>=0.786 p<=0.294; lines 0.467 p>=0.940 p<=0.129; dealt 0.471 p>=0.846 p<=0.229; turned 0.459 p>=0.701 p<=0.368
+      d2 alone, none      possible: 0.019 | within 0.023 p>=0.741 p<=0.418; lines 0.027 p>=0.940 p<=0.204; dealt 0.023 p>=0.746 p<=0.413; turned 0.023 p>=0.711 p<=0.458
+      d2 alone, neighbour possible: 0.051 | within 0.043 p>=0.348 p<=0.751; lines 0.047 p>=0.413 p<=0.756; dealt 0.047 p>=0.463 p<=0.687; turned 0.047 p>=0.368 p<=0.741
+      d2 alone, quarter   possible: 0.062 | within 0.074 p>=0.886 p<=0.209; lines 0.058 p>=0.428 p<=0.751; dealt 0.070 p>=0.751 p<=0.358; turned 0.070 p>=0.751 p<=0.348
+      d2 alone, half      possible: 0.039 | within 0.047 p>=0.856 p<=0.259; lines 0.043 p>=0.861 p<=0.348; dealt 0.039 p>=0.512 p<=0.632; turned 0.035 p>=0.498 p<=0.647
+      d3 the reader turns it: 0.459 | within 0.490 p>=0.935 p<=0.095; lines 0.467 p>=0.726 p<=0.378; dealt 0.506 p>=0.975 p<=0.045; turned 0.506 p>=0.980 p<=0.040
+      d3 alone, none      possible: 0.039 | within 0.035 p>=0.418 p<=0.756; lines 0.035 p>=0.498 p<=0.751; dealt 0.031 p>=0.269 p<=0.836; turned 0.023 p>=0.080 p<=0.965
+      d3 alone, neighbour possible: 0.043 | within 0.054 p>=0.900 p<=0.179; lines 0.047 p>=0.706 p<=0.478; dealt 0.051 p>=0.831 p<=0.284; turned 0.047 p>=0.741 p<=0.418
+      d3 alone, quarter   possible: 0.051 | within 0.066 p>=0.930 p<=0.104; lines 0.047 p>=0.443 p<=0.721; dealt 0.070 p>=0.945 p<=0.090; turned 0.066 p>=0.940 p<=0.124
+      d3 alone, half      possible: 0.051 | within 0.039 p>=0.169 p<=0.905; lines 0.047 p>=0.358 p<=0.831; dealt 0.039 p>=0.194 p<=0.910; turned 0.039 p>=0.214 p<=0.891
+   line (27 gaps): need 1.000 | within 0.963 p>=0.244 p<=1.000; lines 0.944 p>=0.174 p<=1.000; dealt 0.963 p>=0.229 p<=1.000; turned 0.963 p>=0.294 p<=1.000
+      d1 the reader turns it: 0.704 | within 0.667 p>=0.363 p<=0.811; lines 0.630 p>=0.274 p<=0.851; dealt 0.667 p>=0.423 p<=0.741; turned 0.630 p>=0.184 p<=0.910
+      d1 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.537; lines 0.037 p>=1.000 p<=0.383; dealt 0.019 p>=1.000 p<=0.502; turned 0.000 p>=1.000 p<=0.517
+      d1 alone, neighbour possible: 0.037 | within 0.037 p>=0.831 p<=0.547; lines 0.074 p>=0.975 p<=0.308; dealt 0.037 p>=0.761 p<=0.517; turned 0.074 p>=0.950 p<=0.393
+      d1 alone, quarter   possible: 0.074 | within 0.074 p>=0.602 p<=0.716; lines 0.093 p>=0.801 p<=0.502; dealt 0.074 p>=0.647 p<=0.627; turned 0.074 p>=0.726 p<=0.627
+      d1 alone, half      possible: 0.000 | within 0.037 p>=1.000 p<=0.149; lines 0.074 p>=1.000 p<=0.095; dealt 0.037 p>=1.000 p<=0.224; turned 0.037 p>=1.000 p<=0.169
+      d2 the reader turns it: 0.519 | within 0.481 p>=0.413 p<=0.706; lines 0.481 p>=0.433 p<=0.761; dealt 0.481 p>=0.393 p<=0.731; turned 0.407 p>=0.070 p<=0.980
+      d2 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.597; lines 0.037 p>=1.000 p<=0.453; dealt 0.000 p>=1.000 p<=0.552; turned 0.000 p>=1.000 p<=0.607
+      d2 alone, neighbour possible: 0.000 | within 0.037 p>=1.000 p<=0.348; lines 0.037 p>=1.000 p<=0.199; dealt 0.037 p>=1.000 p<=0.259; turned 0.037 p>=1.000 p<=0.244
+      d2 alone, quarter   possible: 0.037 | within 0.074 p>=0.891 p<=0.403; lines 0.074 p>=0.876 p<=0.498; dealt 0.074 p>=0.841 p<=0.488; turned 0.074 p>=0.905 p<=0.398
+      d2 alone, half      possible: 0.000 | within 0.037 p>=1.000 p<=0.408; lines 0.037 p>=1.000 p<=0.353; dealt 0.037 p>=1.000 p<=0.358; turned 0.037 p>=1.000 p<=0.338
+      d3 the reader turns it: 0.444 | within 0.481 p>=0.796 p<=0.383; lines 0.519 p>=0.900 p<=0.189; dealt 0.519 p>=0.766 p<=0.328; turned 0.519 p>=0.935 p<=0.229
+      d3 alone, none      possible: 0.000 | within 0.037 p>=1.000 p<=0.473; lines 0.000 p>=1.000 p<=0.512; dealt 0.037 p>=1.000 p<=0.468; turned 0.000 p>=1.000 p<=0.637
+      d3 alone, neighbour possible: 0.037 | within 0.037 p>=0.731 p<=0.652; lines 0.037 p>=0.741 p<=0.731; dealt 0.037 p>=0.751 p<=0.622; turned 0.037 p>=0.632 p<=0.711
+      d3 alone, quarter   possible: 0.074 | within 0.074 p>=0.637 p<=0.687; lines 0.074 p>=0.517 p<=0.796; dealt 0.074 p>=0.577 p<=0.731; turned 0.074 p>=0.557 p<=0.751
+      d3 alone, half      possible: 0.037 | within 0.037 p>=0.642 p<=0.781; lines 0.037 p>=0.587 p<=0.806; dealt 0.037 p>=0.602 p<=0.766; turned 0.037 p>=0.612 p<=0.776
+   paragraph (4 gaps): need 1.000 | within 1.000 p>=0.846 p<=1.000; lines 1.000 p>=0.816 p<=1.000; dealt 1.000 p>=0.811 p<=1.000; turned 1.000 p>=0.990 p<=1.000
+      d1 the reader turns it: 1.000 | within 0.750 p>=0.194 p<=1.000; lines 0.750 p>=0.179 p<=1.000; dealt 0.500 p>=0.154 p<=1.000; turned 1.000 p>=0.587 p<=1.000
+      d1 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.881; lines 0.000 p>=1.000 p<=0.910; dealt 0.000 p>=1.000 p<=0.896; turned 0.000 p>=1.000 p<=0.990
+      d1 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.721; lines 0.000 p>=1.000 p<=0.736; dealt 0.000 p>=1.000 p<=0.761; turned 0.000 p>=1.000 p<=0.985
+      d1 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.736; lines 0.000 p>=1.000 p<=0.657; dealt 0.000 p>=1.000 p<=0.731; turned 0.000 p>=1.000 p<=0.965
+      d1 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.786; lines 0.000 p>=1.000 p<=0.731; dealt 0.000 p>=1.000 p<=0.826; turned 0.000 p>=1.000 p<=0.985
+      d2 the reader turns it: 0.750 | within 0.500 p>=0.403 p<=0.920; lines 0.500 p>=0.244 p<=0.950; dealt 0.500 p>=0.318 p<=0.940; turned 0.750 p>=0.871 p<=0.896
+      d2 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.910; lines 0.000 p>=1.000 p<=0.876; dealt 0.000 p>=1.000 p<=0.900; turned 0.000 p>=1.000 p<=0.990
+      d2 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.716; lines 0.000 p>=1.000 p<=0.826; dealt 0.000 p>=1.000 p<=0.811; turned 0.000 p>=1.000 p<=0.990
+      d2 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.612; lines 0.000 p>=1.000 p<=0.786; dealt 0.000 p>=1.000 p<=0.701; turned 0.000 p>=1.000 p<=0.985
+      d2 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.876; lines 0.000 p>=1.000 p<=0.876; dealt 0.000 p>=1.000 p<=0.876; turned 0.000 p>=1.000 p<=1.000
+      d3 the reader turns it: 0.500 | within 0.500 p>=0.632 p<=0.761; lines 0.500 p>=0.716 p<=0.632; dealt 0.500 p>=0.657 p<=0.667; turned 0.750 p>=0.955 p<=0.199
+      d3 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.985; lines 0.000 p>=1.000 p<=0.905; dealt 0.000 p>=1.000 p<=0.930; turned 0.000 p>=1.000 p<=0.990
+      d3 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.915; lines 0.000 p>=1.000 p<=0.831; dealt 0.000 p>=1.000 p<=0.831; turned 0.000 p>=1.000 p<=0.975
+      d3 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.886; lines 0.000 p>=1.000 p<=0.721; dealt 0.000 p>=1.000 p<=0.697; turned 0.000 p>=1.000 p<=0.965
+      d3 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.940; lines 0.000 p>=1.000 p<=0.856; dealt 0.000 p>=1.000 p<=0.821; turned 0.000 p>=1.000 p<=0.975
+
+## 1|2|3|4 left: per gap kind and disc (discs dairal+r1, r2, r3, r4+centre)
+   space (257 gaps): need 0.953 | within 0.938 p>=0.184 p<=0.891; lines 0.946 p>=0.249 p<=0.866; dealt 0.942 p>=0.239 p<=0.846; turned 0.953 p>=0.652 p<=0.547
+      d1 the reader turns it: 0.541 | within 0.514 p>=0.114 p<=0.915; lines 0.537 p>=0.438 p<=0.657; dealt 0.518 p>=0.204 p<=0.851; turned 0.506 p>=0.109 p<=0.925
+      d1 alone, none      possible: 0.019 | within 0.023 p>=0.801 p<=0.318; lines 0.019 p>=0.846 p<=0.512; dealt 0.023 p>=0.761 p<=0.408; turned 0.016 p>=0.458 p<=0.716
+      d1 alone, neighbour possible: 0.074 | within 0.058 p>=0.224 p<=0.851; lines 0.074 p>=0.627 p<=0.592; dealt 0.058 p>=0.169 p<=0.881; turned 0.043 p>=0.010 p<=1.000
+      d1 alone, quarter   possible: 0.047 | within 0.070 p>=0.985 p<=0.035; lines 0.066 p>=1.000 p<=0.015; dealt 0.074 p>=0.990 p<=0.025; turned 0.058 p>=0.881 p<=0.239
+      d1 alone, half      possible: 0.047 | within 0.051 p>=0.801 p<=0.368; lines 0.051 p>=0.831 p<=0.343; dealt 0.047 p>=0.517 p<=0.582; turned 0.035 p>=0.194 p<=0.910
+      d2 the reader turns it: 0.304 | within 0.300 p>=0.473 p<=0.602; lines 0.298 p>=0.428 p<=0.647; dealt 0.300 p>=0.428 p<=0.647; turned 0.307 p>=0.597 p<=0.488
+      d2 alone, none      possible: 0.004 | within 0.008 p>=0.950 p<=0.254; lines 0.008 p>=0.970 p<=0.393; dealt 0.008 p>=0.851 p<=0.418; turned 0.008 p>=0.836 p<=0.453
+      d2 alone, neighbour possible: 0.019 | within 0.023 p>=0.736 p<=0.408; lines 0.027 p>=0.965 p<=0.144; dealt 0.023 p>=0.781 p<=0.433; turned 0.023 p>=0.776 p<=0.388
+      d2 alone, quarter   possible: 0.019 | within 0.031 p>=0.940 p<=0.134; lines 0.031 p>=0.980 p<=0.055; dealt 0.031 p>=0.886 p<=0.209; turned 0.027 p>=0.826 p<=0.303
+      d2 alone, half      possible: 0.019 | within 0.019 p>=0.637 p<=0.542; lines 0.023 p>=0.771 p<=0.383; dealt 0.023 p>=0.716 p<=0.453; turned 0.019 p>=0.542 p<=0.647
+      d3 the reader turns it: 0.440 | within 0.428 p>=0.373 p<=0.701; lines 0.436 p>=0.383 p<=0.736; dealt 0.440 p>=0.507 p<=0.562; turned 0.436 p>=0.443 p<=0.612
+      d3 alone, none      possible: 0.016 | within 0.027 p>=0.940 p<=0.154; lines 0.027 p>=0.995 p<=0.100; dealt 0.023 p>=0.886 p<=0.214; turned 0.019 p>=0.791 p<=0.383
+      d3 alone, neighbour possible: 0.047 | within 0.047 p>=0.612 p<=0.517; lines 0.051 p>=0.776 p<=0.383; dealt 0.051 p>=0.697 p<=0.458; turned 0.043 p>=0.443 p<=0.642
+      d3 alone, quarter   possible: 0.086 | within 0.078 p>=0.313 p<=0.751; lines 0.078 p>=0.214 p<=0.905; dealt 0.078 p>=0.264 p<=0.801; turned 0.066 p>=0.124 p<=0.930
+      d3 alone, half      possible: 0.039 | within 0.047 p>=0.776 p<=0.333; lines 0.043 p>=0.726 p<=0.423; dealt 0.039 p>=0.642 p<=0.532; turned 0.035 p>=0.478 p<=0.627
+      d4 the reader turns it: 0.463 | within 0.484 p>=0.866 p<=0.179; lines 0.463 p>=0.552 p<=0.552; dealt 0.486 p>=0.851 p<=0.189; turned 0.500 p>=0.965 p<=0.050
+      d4 alone, none      possible: 0.031 | within 0.035 p>=0.756 p<=0.368; lines 0.035 p>=0.821 p<=0.383; dealt 0.035 p>=0.642 p<=0.493; turned 0.023 p>=0.194 p<=0.910
+      d4 alone, neighbour possible: 0.039 | within 0.058 p>=0.940 p<=0.100; lines 0.047 p>=0.920 p<=0.194; dealt 0.054 p>=0.955 p<=0.109; turned 0.045 p>=0.781 p<=0.338
+      d4 alone, quarter   possible: 0.054 | within 0.070 p>=0.905 p<=0.174; lines 0.054 p>=0.552 p<=0.612; dealt 0.072 p>=0.940 p<=0.119; turned 0.062 p>=0.756 p<=0.348
+      d4 alone, half      possible: 0.058 | within 0.039 p>=0.065 p<=0.980; lines 0.047 p>=0.035 p<=0.995; dealt 0.039 p>=0.040 p<=0.985; turned 0.039 p>=0.050 p<=0.980
+   line (27 gaps): need 0.963 | within 0.963 p>=0.622 p<=0.761; lines 0.926 p>=0.453 p<=0.891; dealt 0.963 p>=0.562 p<=0.751; turned 0.963 p>=0.766 p<=0.716
+      d1 the reader turns it: 0.481 | within 0.519 p>=0.751 p<=0.373; lines 0.556 p>=0.930 p<=0.249; dealt 0.519 p>=0.751 p<=0.393; turned 0.519 p>=0.692 p<=0.493
+      d1 alone, none      possible: 0.037 | within 0.000 p>=0.378 p<=0.900; lines 0.037 p>=0.701 p<=0.761; dealt 0.000 p>=0.473 p<=0.866; turned 0.000 p>=0.378 p<=0.930
+      d1 alone, neighbour possible: 0.037 | within 0.037 p>=0.741 p<=0.657; lines 0.074 p>=0.915 p<=0.358; dealt 0.037 p>=0.771 p<=0.552; turned 0.037 p>=0.801 p<=0.597
+      d1 alone, quarter   possible: 0.074 | within 0.074 p>=0.567 p<=0.711; lines 0.074 p>=0.761 p<=0.547; dealt 0.074 p>=0.597 p<=0.751; turned 0.074 p>=0.557 p<=0.766
+      d1 alone, half      possible: 0.037 | within 0.037 p>=0.692 p<=0.652; lines 0.037 p>=0.886 p<=0.537; dealt 0.037 p>=0.697 p<=0.692; turned 0.037 p>=0.796 p<=0.632
+      d2 the reader turns it: 0.333 | within 0.296 p>=0.433 p<=0.726; lines 0.259 p>=0.194 p<=0.970; dealt 0.296 p>=0.453 p<=0.687; turned 0.259 p>=0.179 p<=0.915
+      d2 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.816; lines 0.000 p>=1.000 p<=0.736; dealt 0.000 p>=1.000 p<=0.796; turned 0.000 p>=1.000 p<=0.861
+      d2 alone, neighbour possible: 0.037 | within 0.000 p>=0.428 p<=0.915; lines 0.037 p>=0.522 p<=0.866; dealt 0.000 p>=0.498 p<=0.841; turned 0.000 p>=0.468 p<=0.915
+      d2 alone, quarter   possible: 0.000 | within 0.037 p>=1.000 p<=0.488; lines 0.037 p>=1.000 p<=0.413; dealt 0.037 p>=1.000 p<=0.468; turned 0.037 p>=1.000 p<=0.493
+      d2 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.547; lines 0.000 p>=1.000 p<=0.537; dealt 0.000 p>=1.000 p<=0.552; turned 0.000 p>=1.000 p<=0.617
+      d3 the reader turns it: 0.407 | within 0.407 p>=0.647 p<=0.527; lines 0.407 p>=0.677 p<=0.522; dealt 0.444 p>=0.746 p<=0.383; turned 0.370 p>=0.478 p<=0.771
+      d3 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.532; lines 0.037 p>=1.000 p<=0.458; dealt 0.000 p>=1.000 p<=0.512; turned 0.000 p>=1.000 p<=0.592
+      d3 alone, neighbour possible: 0.037 | within 0.037 p>=0.721 p<=0.741; lines 0.037 p>=0.756 p<=0.677; dealt 0.037 p>=0.716 p<=0.642; turned 0.037 p>=0.771 p<=0.692
+      d3 alone, quarter   possible: 0.111 | within 0.074 p>=0.303 p<=0.866; lines 0.074 p>=0.328 p<=0.891; dealt 0.074 p>=0.318 p<=0.856; turned 0.074 p>=0.224 p<=0.955
+      d3 alone, half      possible: 0.000 | within 0.037 p>=1.000 p<=0.383; lines 0.037 p>=1.000 p<=0.313; dealt 0.037 p>=1.000 p<=0.348; turned 0.037 p>=1.000 p<=0.274
+      d4 the reader turns it: 0.444 | within 0.481 p>=0.766 p<=0.413; lines 0.481 p>=0.841 p<=0.308; dealt 0.481 p>=0.751 p<=0.418; turned 0.519 p>=0.871 p<=0.259
+      d4 alone, none      possible: 0.000 | within 0.037 p>=1.000 p<=0.458; lines 0.000 p>=1.000 p<=0.577; dealt 0.037 p>=1.000 p<=0.418; turned 0.000 p>=1.000 p<=0.592
+      d4 alone, neighbour possible: 0.037 | within 0.037 p>=0.771 p<=0.617; lines 0.037 p>=0.731 p<=0.657; dealt 0.037 p>=0.806 p<=0.562; turned 0.037 p>=0.652 p<=0.731
+      d4 alone, quarter   possible: 0.074 | within 0.074 p>=0.687 p<=0.597; lines 0.074 p>=0.612 p<=0.751; dealt 0.074 p>=0.522 p<=0.766; turned 0.037 p>=0.478 p<=0.821
+      d4 alone, half      possible: 0.037 | within 0.037 p>=0.657 p<=0.716; lines 0.037 p>=0.612 p<=0.801; dealt 0.037 p>=0.627 p<=0.791; turned 0.037 p>=0.617 p<=0.816
+   paragraph (4 gaps): need 1.000 | within 1.000 p>=0.791 p<=1.000; lines 1.000 p>=0.786 p<=1.000; dealt 1.000 p>=0.766 p<=1.000; turned 1.000 p>=0.990 p<=1.000
+      d1 the reader turns it: 1.000 | within 0.500 p>=0.075 p<=1.000; lines 0.500 p>=0.124 p<=1.000; dealt 0.500 p>=0.085 p<=1.000; turned 0.750 p>=0.383 p<=1.000
+      d1 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.841; lines 0.000 p>=1.000 p<=0.881; dealt 0.000 p>=1.000 p<=0.891; turned 0.000 p>=1.000 p<=0.990
+      d1 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.736; lines 0.000 p>=1.000 p<=0.761; dealt 0.000 p>=1.000 p<=0.741; turned 0.000 p>=1.000 p<=0.970
+      d1 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.766; lines 0.000 p>=1.000 p<=0.687; dealt 0.000 p>=1.000 p<=0.731; turned 0.000 p>=1.000 p<=0.975
+      d1 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.851; lines 0.000 p>=1.000 p<=0.736; dealt 0.000 p>=1.000 p<=0.846; turned 0.000 p>=1.000 p<=0.980
+      d2 the reader turns it: 0.500 | within 0.250 p>=0.413 p<=0.881; lines 0.250 p>=0.289 p<=0.960; dealt 0.250 p>=0.323 p<=0.910; turned 0.500 p>=0.841 p<=0.756
+      d2 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.985; lines 0.000 p>=1.000 p<=0.965; dealt 0.000 p>=1.000 p<=0.965; turned 0.000 p>=1.000 p<=1.000
+      d2 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.920; lines 0.000 p>=1.000 p<=0.886; dealt 0.000 p>=1.000 p<=0.886; turned 0.000 p>=1.000 p<=0.995
+      d2 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.915; lines 0.000 p>=1.000 p<=0.886; dealt 0.000 p>=1.000 p<=0.856; turned 0.000 p>=1.000 p<=0.995
+      d2 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.950; lines 0.000 p>=1.000 p<=0.925; dealt 0.000 p>=1.000 p<=0.891; turned 0.000 p>=1.000 p<=1.000
+      d3 the reader turns it: 0.750 | within 0.500 p>=0.398 p<=0.930; lines 0.500 p>=0.239 p<=0.970; dealt 0.500 p>=0.209 p<=0.965; turned 0.750 p>=0.831 p<=0.930
+      d3 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.871; lines 0.000 p>=1.000 p<=0.900; dealt 0.000 p>=1.000 p<=0.910; turned 0.000 p>=1.000 p<=1.000
+      d3 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.667; lines 0.000 p>=1.000 p<=0.816; dealt 0.000 p>=1.000 p<=0.791; turned 0.000 p>=1.000 p<=0.995
+      d3 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.657; lines 0.000 p>=1.000 p<=0.736; dealt 0.000 p>=1.000 p<=0.716; turned 0.000 p>=1.000 p<=0.985
+      d3 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.856; lines 0.000 p>=1.000 p<=0.856; dealt 0.000 p>=1.000 p<=0.826; turned 0.000 p>=1.000 p<=0.985
+      d4 the reader turns it: 0.250 | within 0.500 p>=0.935 p<=0.363; lines 0.500 p>=0.935 p<=0.323; dealt 0.500 p>=0.905 p<=0.303; turned 0.750 p>=0.975 p<=0.144
+      d4 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.915; lines 0.000 p>=1.000 p<=0.940; dealt 0.000 p>=1.000 p<=0.866; turned 0.000 p>=1.000 p<=0.990
+      d4 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.856; lines 0.000 p>=1.000 p<=0.876; dealt 0.000 p>=1.000 p<=0.776; turned 0.000 p>=1.000 p<=0.980
+      d4 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.866; lines 0.000 p>=1.000 p<=0.736; dealt 0.000 p>=1.000 p<=0.687; turned 0.000 p>=1.000 p<=0.975
+      d4 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.960; lines 0.000 p>=1.000 p<=0.891; dealt 0.000 p>=1.000 p<=0.876; turned 0.000 p>=1.000 p<=0.990
+
+## 12|34 left: per gap kind and disc (discs dairal+r1+r2, r3+r4+centre)
+   space (228 gaps): need 0.961 | within 0.947 p>=0.154 p<=0.915; lines 0.952 p>=0.045 p<=0.995; dealt 0.952 p>=0.259 p<=0.866; turned 0.952 p>=0.214 p<=0.900
+      d1 the reader turns it: 0.724 | within 0.711 p>=0.209 p<=0.856; lines 0.715 p>=0.204 p<=0.925; dealt 0.706 p>=0.269 p<=0.816; turned 0.697 p>=0.104 p<=0.920
+      d1 alone, none      possible: 0.009 | within 0.026 p>=0.980 p<=0.080; lines 0.018 p>=1.000 p<=0.055; dealt 0.022 p>=0.985 p<=0.055; turned 0.022 p>=0.965 p<=0.109
+      d1 alone, neighbour possible: 0.053 | within 0.064 p>=0.871 p<=0.219; lines 0.057 p>=0.871 p<=0.323; dealt 0.066 p>=0.826 p<=0.234; turned 0.061 p>=0.796 p<=0.323
+      d1 alone, quarter   possible: 0.070 | within 0.083 p>=0.821 p<=0.303; lines 0.075 p>=0.786 p<=0.438; dealt 0.083 p>=0.876 p<=0.234; turned 0.075 p>=0.697 p<=0.398
+      d1 alone, half      possible: 0.053 | within 0.048 p>=0.488 p<=0.642; lines 0.044 p>=0.090 p<=0.980; dealt 0.057 p>=0.682 p<=0.433; turned 0.048 p>=0.458 p<=0.687
+      d2 the reader turns it: 0.741 | within 0.741 p>=0.527 p<=0.547; lines 0.746 p>=0.796 p<=0.433; dealt 0.763 p>=0.826 p<=0.244; turned 0.763 p>=0.881 p<=0.169
+      d2 alone, none      possible: 0.035 | within 0.044 p>=0.836 p<=0.279; lines 0.039 p>=0.990 p<=0.139; dealt 0.039 p>=0.731 p<=0.383; turned 0.044 p>=0.831 p<=0.313
+      d2 alone, neighbour possible: 0.061 | within 0.079 p>=0.905 p<=0.154; lines 0.066 p>=0.886 p<=0.363; dealt 0.075 p>=0.831 p<=0.244; turned 0.075 p>=0.886 p<=0.169
+      d2 alone, quarter   possible: 0.123 | within 0.118 p>=0.398 p<=0.711; lines 0.114 p>=0.204 p<=0.935; dealt 0.101 p>=0.124 p<=0.915; turned 0.105 p>=0.129 p<=0.935
+      d2 alone, half      possible: 0.096 | within 0.070 p>=0.020 p<=0.985; lines 0.088 p>=0.035 p<=1.000; dealt 0.061 p>=0.025 p<=1.000; turned 0.066 p>=0.020 p<=1.000
+   line (27 gaps): need 0.963 | within 0.963 p>=0.597 p<=0.791; lines 0.963 p>=0.557 p<=0.796; dealt 0.963 p>=0.577 p<=0.751; turned 0.963 p>=0.726 p<=0.741
+      d1 the reader turns it: 0.630 | within 0.704 p>=0.866 p<=0.269; lines 0.704 p>=0.915 p<=0.164; dealt 0.704 p>=0.866 p<=0.279; turned 0.704 p>=0.910 p<=0.209
+      d1 alone, none      possible: 0.000 | within 0.037 p>=1.000 p<=0.443; lines 0.000 p>=1.000 p<=0.542; dealt 0.037 p>=1.000 p<=0.483; turned 0.000 p>=1.000 p<=0.537
+      d1 alone, neighbour possible: 0.037 | within 0.074 p>=0.856 p<=0.483; lines 0.074 p>=0.970 p<=0.264; dealt 0.074 p>=0.856 p<=0.448; turned 0.074 p>=0.920 p<=0.368
+      d1 alone, quarter   possible: 0.148 | within 0.074 p>=0.144 p<=0.950; lines 0.111 p>=0.289 p<=0.905; dealt 0.074 p>=0.224 p<=0.910; turned 0.074 p>=0.164 p<=0.955
+      d1 alone, half      possible: 0.037 | within 0.037 p>=0.791 p<=0.562; lines 0.074 p>=0.915 p<=0.368; dealt 0.037 p>=0.806 p<=0.567; turned 0.037 p>=0.846 p<=0.517
+      d2 the reader turns it: 0.741 | within 0.741 p>=0.682 p<=0.507; lines 0.741 p>=0.562 p<=0.677; dealt 0.741 p>=0.677 p<=0.512; turned 0.741 p>=0.542 p<=0.721
+      d2 alone, none      possible: 0.037 | within 0.037 p>=0.692 p<=0.721; lines 0.037 p>=0.711 p<=0.662; dealt 0.037 p>=0.687 p<=0.632; turned 0.037 p>=0.637 p<=0.776
+      d2 alone, neighbour possible: 0.111 | within 0.074 p>=0.284 p<=0.866; lines 0.074 p>=0.388 p<=0.866; dealt 0.074 p>=0.363 p<=0.806; turned 0.074 p>=0.249 p<=0.905
+      d2 alone, quarter   possible: 0.148 | within 0.111 p>=0.259 p<=0.881; lines 0.111 p>=0.313 p<=0.896; dealt 0.074 p>=0.279 p<=0.861; turned 0.111 p>=0.214 p<=0.950
+      d2 alone, half      possible: 0.074 | within 0.074 p>=0.692 p<=0.642; lines 0.037 p>=0.478 p<=0.846; dealt 0.074 p>=0.552 p<=0.721; turned 0.037 p>=0.428 p<=0.866
+   paragraph (4 gaps): need 1.000 | within 1.000 p>=0.891 p<=1.000; lines 1.000 p>=0.836 p<=1.000; dealt 1.000 p>=0.806 p<=1.000; turned 1.000 p>=0.975 p<=1.000
+      d1 the reader turns it: 1.000 | within 0.750 p>=0.294 p<=1.000; lines 0.750 p>=0.224 p<=1.000; dealt 0.750 p>=0.259 p<=1.000; turned 1.000 p>=0.726 p<=1.000
+      d1 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.905; lines 0.000 p>=1.000 p<=0.900; dealt 0.000 p>=1.000 p<=0.910; turned 0.000 p>=1.000 p<=0.975
+      d1 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.791; lines 0.000 p>=1.000 p<=0.711; dealt 0.000 p>=1.000 p<=0.721; turned 0.000 p>=1.000 p<=0.920
+      d1 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.711; lines 0.000 p>=1.000 p<=0.642; dealt 0.000 p>=1.000 p<=0.706; turned 0.000 p>=1.000 p<=0.930
+      d1 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.851; lines 0.000 p>=1.000 p<=0.771; dealt 0.000 p>=1.000 p<=0.801; turned 0.000 p>=1.000 p<=0.925
+      d2 the reader turns it: 1.000 | within 0.750 p>=0.338 p<=1.000; lines 0.750 p>=0.279 p<=1.000; dealt 0.750 p>=0.289 p<=1.000; turned 1.000 p>=0.736 p<=1.000
+      d2 alone, none      possible: 0.000 | within 0.000 p>=1.000 p<=0.945; lines 0.000 p>=1.000 p<=0.871; dealt 0.000 p>=1.000 p<=0.841; turned 0.000 p>=1.000 p<=0.975
+      d2 alone, neighbour possible: 0.000 | within 0.000 p>=1.000 p<=0.831; lines 0.000 p>=1.000 p<=0.726; dealt 0.000 p>=1.000 p<=0.751; turned 0.000 p>=1.000 p<=0.960
+      d2 alone, quarter   possible: 0.000 | within 0.000 p>=1.000 p<=0.547; lines 0.000 p>=1.000 p<=0.682; dealt 0.000 p>=1.000 p<=0.602; turned 0.000 p>=1.000 p<=0.915
+      d2 alone, half      possible: 0.000 | within 0.000 p>=1.000 p<=0.876; lines 0.000 p>=1.000 p<=0.841; dealt 0.000 p>=1.000 p<=0.776; turned 0.000 p>=1.000 p<=0.960
+
+## tool check: held 1|2|34 0.038, 1|23|4 0.042, 12|3|4 0.055, 1|2|3|4 0.048, 12|34 0.038; 12|3|4 above 1|23|4 and 1|2|34: True
+
+## gate (recovery by uses of a disc, 12|3|4 left): 506 uses (506 after a planted turn): recovered 91 (0.18), turned, the reader moved nothing 16 (0.03), turned, the reader moved another disc 134 (0.26), turned d, wrong size 265 (0.52), stood, the reader turned d 0 (0.00); passes (>= 0.8): False
+   without the reader's choice (diagnostic, the reader's state before the word): of the 506 uses after a planted turn, the turns of that disc alone that read the word: the planted turn in the set, no turn does not read 41 (0.08), the planted turn in the set, no turn reads too 7 (0.01), the planted turn not in the set 458 (0.91)
+## P-free: windows above the nulls at p>= < 0.01: none
+
+## line 5 word by word under 12|3|4 (left), the state carried from the start of the page; positions as what lies under the thread
+   -- disc 1 turns +2.3..+6.3 deg (+0.8 places, +0.05 quarter)
+   -- disc 2 turns -100.2..-82.5 deg (-17.3 places, -1.02 quarter)
+ 1 lkeeoly        turned (1 candidates): lkeeol(r3 lkeeol whole) + y(r1 pchchy right)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 pch[ch]y; r2 [v]; r3 lk[e]eol; r4 [t]; centre [okee]ly; beaks: v r4 (disc 3) -> row m q1, r1 [o]kees, v r3 (disc 2) -> row gap, r1 rked[am]
+   -- disc 3 turns -19.3..-0.1 deg (-1.8 places, -0.11 quarter)
+ 2 okeelyy        turned (1 candidates): okeely(rc okeely whole) + y(r1 pchchy right)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -3.7..-0.0
+     under the thread: r1 pch[ch]y; r2 [v]; r3 lk[e]eol; r4 [l]; centre o[p]arairdly [okeely]; beaks: v r4 (disc 3) -> row x q1, r1 v[s], v r3 (disc 2) -> row gap, r1 rked[am]
+   -- disc 2 turns +50.2..+76.6 deg (+12.0 places, +0.70 quarter)
+ 3 ofchey         turned (1 candidates): ofchey(r3 ofchey whole)
+     one disc alone reads it by (places of the row): d1 -; d2 +9.5..+14.5; d3 -
+     under the thread: r1 pch[ch]y; r2 [v]; r3 of[ch]ey; r4 [l]; centre o[p]arairdly [okeely]; beaks: v r4 (disc 3) -> row x q1, r1 v[s], v r3 (disc 2) -> row 171 q2, r1 gap daiir|otey
+   -- disc 1 turns +167.0..+171.4 deg (+32.0 places, +1.88 quarter)
+   -- disc 2 turns -73.9..-57.2 deg (-12.4 places, -0.73 quarter)
+ 4 olokm          turned (1 candidates): ol(r3 lkeeol right) + ok(r1 okees left) + m(r2 m whole)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 o[k]ees; r2 [m]; r3 lkee[o]l; r4 [l]; centre o[p]arairdly [okeely]; beaks: v r4 (disc 3) -> row k q3, r1 gap r|opaiin, v r3 (disc 2) -> row x q4, r1 ok[al]
+   -- disc 2 turns -69.9..-63.5 deg (-12.6 places, -0.74 quarter)
+ 5 daiin          turned (1 candidates): daiin(r3 chedaiin right)
+     one disc alone reads it by (places of the row): d1 -; d2 +15.9..+18.4, +27.5..+30.4, -13.2..-12.0; d3 -
+     under the thread: r1 o[k]ees; r2 [m]; r3 che[d]aiin; r4 [l]; centre o[p]arairdly [okeely]; beaks: v r4 (disc 3) -> row k q3, r1 gap r|opaiin, v r3 (disc 2) -> row gap, r1 op[aiin]
+   -- disc 1 turns -126.7..-117.5 deg (-23.1 places, -1.36 quarter)
+   -- disc 2 turns +7.8..+12.6 deg (+1.9 places, +0.11 quarter)
+ 6 opydaiir       turned (1 candidates): op(rc oparairdly left) + y(r3 y whole) + daiir(r1 daiir whole)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 d[aiir]; r2 [@170;]; r3 [y]; r4 [l]; centre o[p]arairdly [okeely]; beaks: v r4 (disc 3) -> row 171 q4, r1 [k], v r3 (disc 2) -> row gap, r1 s[aiin]
+   -- disc 2 turns +50.5..+66.8 deg (+11.1 places, +0.65 quarter)
+ 7 lkeeol         turned (1 candidates): lkeeol(r3 lkeeol whole)
+     one disc alone reads it by (places of the row): d1 -; d2 +9.5..+12.6; d3 -
+     under the thread: r1 d[aiir]; r2 [@170;]; r3 lk[e]eol; r4 [l]; centre o[p]arairdly [okeely]; beaks: v r4 (disc 3) -> row 171 q4, r1 [k], v r3 (disc 2) -> row t q1, r1 soe[f]chees
+   -- disc 1 turns +29.8..+39.8 deg (+6.6 places, +0.39 quarter)
+   -- disc 2 turns -155.7..-136.1 deg (-27.6 places, -1.62 quarter)
+ 8 saochor        turned (1 candidates): sa(r1 sar left) + o(rc oparairdly left) + chor(r3 tchor right)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 s[ar]; r2 gap x|k; r3 t[ch]or; r4 [l]; centre o[p]arairdly [okeely]; beaks: v r4 (disc 3) -> row gap, r1 gap d|o, v r3 (disc 2) -> row 169v q3, r1 gap dal|karody
+
+## line 13 word by word under 12|3|4 (left), the state carried from the start of the page; positions as what lies under the thread
+   -- disc 1 turns +4.7..+11.8 deg (+1.6 places, +0.09 quarter)
+ 1 d              turned (1 candidates): d(r1 dal left)
+     one disc alone reads it by (places of the row): d1 +0.9..+2.2, +7.0..+8.2, +9.0..+10.4, +11.0..+12.4, +14.5..+15.8, +19.4..+20.8, +23.9..+25.0, +28.6..+29.9, -32.3..-31.3, -25.7..-24.5, -24.1..-22.9, -16.9..-15.4, -12.4..-11.3, -8.3..-7.0, -5.8..-4.4; d2 +6.9..+8.4, +11.5..+13.2, +18.7..+20.4, +22.2..+24.0, -32.5..-31.0, -12.7..-11.1, -6.4..-4.8, -3.4..-2.1; d3 +7.5..+9.5, +10.5..+12.6, -28.9..-26.8
+     under the thread: r1 d[al]; r2 gap p|@169;v; r3 [sh]es; r4 o[t]odal; centre ol[k]eedal [ocfh]or; beaks: v r4 (disc 3) -> row 170 q4, r1 dyda[s], v r3 (disc 2) -> row gap, r1 [d]shdy
+   -- disc 2 turns +4.2..+12.4 deg (+1.6 places, +0.09 quarter)
+ 2 y              turned (1 candidates): y(r3 ofchey right)
+     one disc alone reads it by (places of the row): d1 +3.8..+4.8, +5.5..+6.5, +8.7..+9.9, +10.3..+11.3, +10.7..+11.8, +14.1..+15.0, +15.5..+16.7, +15.6..+17.0, +27.6..+28.5, +28.3..+29.4, -27.3..-25.8, -21.8..-20.9, -6.2..-5.1, -5.9..-5.0, -2.9..-1.8; d2 +0.8..+2.4, +3.8..+5.3, -29.4..-27.5, -21.3..-20.1, -16.8..-14.5; d3 +8.7..+11.5, +12.0..+13.9, +16.8..+18.8, +32.2..+34.1, -25.7..-23.9, -19.8..-15.6, -12.4..-9.9, -7.6..-5.0
+     under the thread: r1 d[al]; r2 gap p|@169;v; r3 ofche[y]; r4 o[t]odal; centre ol[k]eedal [ocfh]or; beaks: v r4 (disc 3) -> row 170 q4, r1 dyda[s], v r3 (disc 2) -> row 172 q2, r1 gap dshdy|dkals
+   -- disc 1 turns -35.8..-30.0 deg (-6.2 places, -0.37 quarter)
+   -- disc 2 turns -47.6..-39.8 deg (-8.3 places, -0.49 quarter)
+   -- disc 3 turns +65.8..+78.7 deg (+13.6 places, +0.80 quarter)
+ 3 eopal          turned (1 candidates): e(r2 e whole) + opa(rc oparairdly left) + l(r3 l whole)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 gap okeey|daram; r2 [e]; r3 [l]; r4 gap l|s; centre op[ar]airdly [okeely]; beaks: v r4 (disc 3) -> row 171 q1, r1 [o]key, v r3 (disc 2) -> row y q2, r1 gap otey|dshdy
+   -- disc 1 turns +83.8..+89.4 deg (+16.4 places, +0.96 quarter)
+   -- disc 2 turns +70.8..+78.1 deg (+14.1 places, +0.83 quarter)
+ 4 dashdy         turned (1 candidates): da(r3 daiin left) + shdy(r1 dshdy right)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 [d]shdy; r2 gap y|e; r3 d[aiin]; r4 gap l|s; centre op[ar]airdly [okeely]; beaks: v r4 (disc 3) -> row gap, r1 gap sher|saiin, v r3 (disc 2) -> row gap, r1 d[aiir]
+   -- disc 1 turns +57.2..+61.8 deg (+11.2 places, +0.66 quarter)
+   -- disc 2 turns -16.4..-8.2 deg (-2.3 places, -0.14 quarter)
+ 5 yolvey         turned (1 candidates): y(rc okeely right) + ol(r1 ofol right) + v(r2 v whole) + ey(r3 otey right)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 of[o]l; r2 [v]; r3 o[t]ey; r4 [s]; centre op[ar]airdly [okeel]y; beaks: v r4 (disc 3) -> row v q4, r1 [o]kal, v r3 (disc 2) -> row gap, r1 [f]
+   -- disc 1 turns -9.1..-3.8 deg (-1.2 places, -0.07 quarter)
+   -- disc 2 turns +31.4..+41.6 deg (+6.9 places, +0.41 quarter)
+ 6 arro           turned (1 candidates): ar(r1 sar right) + ro(r3 daro right)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 [s]ar; r2 [x]; r3 d[ar]o; r4 [s]; centre op[ar]airdly [okeel]y; beaks: v r4 (disc 3) -> row x q4, r1 [o]kal, v r3 (disc 2) -> row m q2, r1 d[d]al
+ 7 rs             held (1 candidates): r(r1 sar right) + s(r4 s whole)
+     one disc alone reads it by (places of the row): d1 +1.4..+2.5, +4.2..+5.5, +16.7..+18.0, +19.6..+20.6, +25.3..+26.7, -30.8..-29.6, -30.6..-28.9, -24.7..-23.7, -17.9..-16.9, -15.6..-14.5, -7.9..-6.7, -1.0..+0.3; d2 +11.7..+14.3, +11.7..+14.3, +16.2..+18.4, +16.2..+18.4, -32.5..-30.8, -31.3..-29.4, -26.8..-24.3, -26.8..-24.3, -13.4..-11.5; d3 +5.4..+6.4, +8.2..+9.8, +12.3..+13.3, +15.5..+15.8, +21.0..+21.8, +32.4..+33.4, -27.7..-26.9, -18.6..-18.2, -15.7..-15.3, -14.2..-13.6, -11.5..-9.9, -6.7..-5.2, -0.5..+0.5
+     under the thread: r1 s[ar]; r2 gap x|k; r3 d[ar]o; r4 [s]; centre op[ar]airdly [okeel]y; beaks: v r4 (disc 3) -> row gap, r1 o[k]al, v r3 (disc 2) -> row m q2, r1 d[d]al
+ 8 oy             held (1 candidates): o(r3 daro right) + y(rc okeely right)
+     one disc alone reads it by (places of the row): d1 +1.4..+2.1, +4.5..+5.1, +5.7..+6.2, +6.9..+7.6, +7.8..+8.4, +8.5..+9.3, +9.0..+9.7, +15.0..+15.5, +16.1..+16.9, +20.9..+22.1, +23.0..+23.5, +26.4..+27.0, +28.1..+28.6, +33.7..+34.3, -32.4..-31.6, -31.0..-30.3, -28.3..-27.7, -26.0..-25.2, -25.7..-25.2, -25.1..-24.4, -22.8..-21.9, -18.4..-17.6, -16.0..-15.3, -14.3..-13.6, -14.2..-13.4, -12.4..-11.7, -11.1..-10.3, -9.5..-8.8, -9.1..-8.3, -8.6..-7.7, -5.7..-5.1, -4.3..-3.4, -4.2..-3.1; d2 +1.8..+3.8, +19.4..+21.6, -20.2..-18.6, -17.2..-15.2, -14.4..-12.8, -10.0..-7.8, -7.6..-5.4, -1.3..+0.5; d3 +4.2..+4.9, +4.2..+5.0, +19.6..+20.3, +29.7..+30.4, -32.4..-29.4, -31.2..-30.4, -24.9..-23.7, -20.2..-19.5, -20.2..-18.8, -3.9..-2.3, -3.7..-2.5, -0.6..+0.2
+     under the thread: r1 s[ar]; r2 gap x|k; r3 d[ar]o; r4 [s]; centre op[ar]airdly [okeel]y; beaks: v r4 (disc 3) -> row gap, r1 o[k]al, v r3 (disc 2) -> row m q2, r1 [d]dal
+   -- disc 1 turns -25.3..-20.4 deg (-4.3 places, -0.25 quarter)
+   -- disc 3 turns -48.8..-41.7 deg (-8.5 places, -0.50 quarter)
+ 9 todar          turned (1 candidates): t(r2 t whole) + odar(r4 teodar right)
+     one disc alone reads it by (places of the row): d1 -; d2 -; d3 -
+     under the thread: r1 gap yty|s; r2 [t]; r3 d[ar]o; r4 te[o]dar; beaks: v r4 (disc 3) -> row gap, r1 dar[am], v r3 (disc 2) -> row gap, r1 gap y|daiir
+
+## P-free readable 0.048 against P-step 0.239: falls True
+
+# time 2094 s (one process), peak memory 3282 MB
