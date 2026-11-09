@@ -50,7 +50,9 @@ Hold      (zadani_sloupec_zobacek 9 Nov 2026, point 2) a setting at the start of
           another's is dropped. A word with no composition (a crack) passes and binds nothing. Where it breaks: the
           word, the disc whose interval it misses (or the beak) and the least turn in places of the row; bind, the
           first word that takes a bound disc in every composition. A target is a cell (cell(): halfway across the
-          gaps to the neighbouring glyphs), any pair of discs (the sign checked against geometry_vm.aim).
+          gaps to the neighbouring glyphs), any pair of discs (the sign checked against geometry_vm.aim). Under a
+          grouping of three discs (zadani_mene_disku 9 Nov 19:52, point 5) the bound discs are the grouping's
+          (Pointer.discs_in; a beak on its own disc binds nothing) and a word's boxes are Composition.discs.
 
 Nothing is capped.
 """
@@ -1016,6 +1018,35 @@ class Pointer:
         """The arc of pos_e - pos_b (of pos_e for the thread) that aims at a target arc of ring `target`."""
         return target if self.beak is None else thread.shifted(target, -beak_tip(self.beak))
 
+    def binds(self, grouping: str) -> bool:
+        """Whether the pointer binds anything under a grouping: a beak on its own disc points at its own drawing (pointer 1 under 12|3|4)."""
+        of = thread.ring_disc(grouping)
+        return self.beak is None or of[self.beak] != of[self.target]
+
+    def discs_in(self, grouping: str) -> tuple[int, ...]:
+        """
+        The bound discs under a grouping (zadani_mene_disku 9 Nov 19:52, point 5): (b, e) for a beak, (e,) for the
+        thread; a disc of grouped rings has one frame, the drawing's, so the beak condition is the same.
+
+        Raises:
+            ValueError: The beak and its target ring are one disc under the grouping.
+        """
+        if not self.binds(grouping):
+            raise ValueError(f"{self.name}: r{self.beak} and r{self.target} are one disc under {grouping}")
+        of = thread.ring_disc(grouping)
+        e = of[self.target]
+        return (e,) if self.beak is None else (of[self.beak], e)
+
+
+def disc_names(grouping: str) -> tuple[str, ...]:
+    """The discs of a grouping by their rings 1-4 (dairal and the centre left out): r1+r2, r3, r4 for 12|3|4."""
+    return tuple("+".join(f"r{r}" for r in sorted(rings) if 1 <= r <= 4) for rings in disc.disc_rings(grouping))
+
+
+def bound_boxes(found: list[thread.Composition], grouping: str) -> list[Box]:
+    """The boxes of a word's compositions under a grouping (Composition.discs), those the grouping cannot spell left out."""
+    return [box for box in (c.discs(grouping) for c in found) if box is not None]
+
 
 POINTERS = (
     Pointer("beak r1 -> row", 1, 2),
@@ -1057,22 +1088,24 @@ class Hold:
     bind: int | None = None
 
 
-def hold(words: list[list[thread.Composition]], pointer: Pointer, target: Arc) -> Hold:
-    """How many words of a line, from its start, the setting `pointer` at `target` writes (the module, Hold)."""
-    discs = pointer.discs
+def hold(words: list[list[thread.Composition]], pointer: Pointer, target: Arc, grouping: str = thread.BASIC) -> Hold:
+    """How many words of a line, from its start, the setting `pointer` at `target` writes (the module, Hold); under `grouping` the bound discs are the grouping's (Pointer.discs_in)."""
+    discs = pointer.discs_in(grouping)
+    names = disc_names(grouping)
     allowed = pointer.allowed(target)
     states: list[tuple[Arc | None, ...]] = [(None,) * len(discs)]
     bind = None
     for k, found in enumerate(words):
-        if not found:
+        boxes = bound_boxes(found, grouping)
+        if not boxes:
             continue
-        parts = {tuple(c.basic[d] for d in discs) for c in found}
+        parts = {tuple(box[d] for d in discs) for box in boxes}
         if bind is None and all(any(a is not None for a in part) for part in parts):
             bind = k
         after, least = [], None
         for state in states:
             for part in parts:
-                new, miss = narrowed(state, part, discs, allowed)
+                new, miss = narrowed(state, part, discs, allowed, names)
                 if new is not None:
                     after.append(new)
                 elif least is None or miss[0] < least[0]:
@@ -1083,7 +1116,7 @@ def hold(words: list[list[thread.Composition]], pointer: Pointer, target: Arc) -
     return Hold(len(words), bind=bind)
 
 
-def hold_moving(words: list[list[thread.Composition]], pointer: Pointer, target: Arc | None) -> Hold:
+def hold_moving(words: list[list[thread.Composition]], pointer: Pointer, target: Arc | None, grouping: str = thread.BASIC) -> Hold:
     """
     The thread moves (second addendum 9 Nov 19:01, point 7; RemoteFox 8 Nov 02:22:06 "lita v tom nit"): the bound pair
     may turn together between words, which keeps the beak on its target and moves only the thread, so the setting is
@@ -1091,21 +1124,23 @@ def hold_moving(words: list[list[thread.Composition]], pointer: Pointer, target:
     the angle must lie in J_e - J_b of one of them, and in X - tip_b, for every such word from the start. A word with
     one or none of the two discs passes. Where it breaks: the word and the least turn of the beak in places of the row.
     target None: no column, only whether the words that take both discs share one mutual angle (Fable 19:05, (i)).
+    Under `grouping` the pair is the grouping's discs (Pointer.discs_in).
 
     Raises:
-        ValueError: A pointer with one disc (the thread on the row has no mutual angle).
+        ValueError: A pointer with one disc (the thread on the row has no mutual angle), or a beak on its own disc.
     """
     if pointer.beak is None:
         raise ValueError(f"{pointer.name} binds one disc; the thread moving leaves it nothing to hold")
-    b, e = pointer.discs
+    b, e = pointer.discs_in(grouping)
     states: list[Arc | None] = [None if target is None else pointer.allowed(target)]
     bind = None
     for k, found in enumerate(words):
-        if not found or any(c.basic[b] is None or c.basic[e] is None for c in found):
+        boxes = bound_boxes(found, grouping)
+        if not boxes or any(x[b] is None or x[e] is None for x in boxes):
             continue
         if bind is None:
             bind = k
-        angles = {thread.arc(c.basic[e][0] - c.basic[b][1], c.basic[e][1] - c.basic[b][0]) for c in found}
+        angles = {thread.arc(x[e][0] - x[b][1], x[e][1] - x[b][0]) for x in boxes}
         after, least = [], None
         for state in states:
             for angle in angles:
@@ -1120,9 +1155,10 @@ def hold_moving(words: list[list[thread.Composition]], pointer: Pointer, target:
     return Hold(len(words), bind=bind)
 
 
-def moving_step(pointer: Pointer, rng: np.random.Generator, n: int = 4) -> Step:
+def moving_step(pointer: Pointer, rng: np.random.Generator, n: int | None = None, grouping: str = thread.BASIC) -> Step:
     """The bound pair turns together by one angle drawn before every word (the beak stays, the thread moves), every other disc anew."""
-    bound = set(pointer.discs)
+    bound = set(pointer.discs_in(grouping))
+    n = disc_count(grouping) if n is None else n
     angles: dict[int, float] = {}
 
     def turns(k: int) -> tuple[float | None, ...]:
@@ -1133,7 +1169,7 @@ def moving_step(pointer: Pointer, rng: np.random.Generator, n: int = 4) -> Step:
     return Step(f"{pointer.name}, the pair turning together", turns)
 
 
-def narrowed(state: tuple[Arc | None, ...], part: tuple[Arc | None, ...], discs: tuple[int, ...], allowed: Arc) -> tuple[tuple[Arc | None, ...] | None, tuple[float, str] | None]:
+def narrowed(state: tuple[Arc | None, ...], part: tuple[Arc | None, ...], discs: tuple[int, ...], allowed: Arc, names: tuple[str, ...] = RING_NAMES) -> tuple[tuple[Arc | None, ...] | None, tuple[float, str] | None]:
     """The state after a composition, or None with the least turn (degrees, which disc) that would let it write."""
     new, misses = [], []
     for d, have, need in zip(discs, state, part):
@@ -1142,7 +1178,7 @@ def narrowed(state: tuple[Arc | None, ...], part: tuple[Arc | None, ...], discs:
             continue
         common = thread.meet(have, need)
         if common is None:
-            misses.append((thread.gap(have, need), RING_NAMES[d]))
+            misses.append((thread.gap(have, need), names[d]))
         new.append(common)
     if misses:
         return None, (sum(g for g, _ in misses), "+".join(name for _, name in misses))
@@ -1153,7 +1189,7 @@ def narrowed(state: tuple[Arc | None, ...], part: tuple[Arc | None, ...], discs:
     else:
         beak = thread.arc(new[1][0] - new[0][1], new[1][1] - new[0][0])
     if beak is not None and thread.meet(beak, allowed) is None:
-        return None, (thread.gap(beak, allowed), "beak" if len(discs) == 2 else RING_NAMES[discs[0]])
+        return None, (thread.gap(beak, allowed), "beak" if len(discs) == 2 else names[discs[0]])
     return tuple(new), None
 
 
@@ -1166,22 +1202,24 @@ def widest(states: list[tuple[Arc | None, ...]]) -> list[tuple[Arc | None, ...]]
     return [unique[i] for i in outermost(unique, len(unique[0]))] if unique else []
 
 
-def pinned_start(rng: np.random.Generator, pointer: Pointer, target: Arc | None, n: int = 4) -> tuple[float | None, ...]:
+def pinned_start(rng: np.random.Generator, pointer: Pointer, target: Arc | None, n: int | None = None, grouping: str = thread.BASIC) -> tuple[float | None, ...]:
     """
     The start of a planted line with the bound discs set (the others None, drawn by plant_line): the beak of the
     pointer on a point of `target` drawn uniformly, the reference disc drawn (b or e, by a coin), or the thread on the
-    row in `target`; with `target` None both bound discs drawn freely (a start with no relation to the column).
+    row in `target`; with `target` None both bound discs drawn freely (a start with no relation to the column). The
+    discs are the grouping's (Pointer.discs_in).
     """
-    positions: list[float | None] = [None] * n
+    discs = pointer.discs_in(grouping)
+    positions: list[float | None] = [None] * (disc_count(grouping) if n is None else n)
     if target is None:
-        for d in pointer.discs:
+        for d in discs:
             positions[d] = float(rng.uniform(0, 360))
         return tuple(positions)
     x = float(rng.uniform(target[0], target[1])) % 360
     if pointer.beak is None:
-        positions[pointer.discs[0]] = x
+        positions[discs[0]] = x
         return tuple(positions)
-    b, e = pointer.discs
+    b, e = discs
     tip = beak_tip(pointer.beak)
     if rng.random() < 0.5:
         positions[b] = float(rng.uniform(0, 360))
@@ -1192,9 +1230,10 @@ def pinned_start(rng: np.random.Generator, pointer: Pointer, target: Arc | None,
     return tuple(positions)
 
 
-def held_step(pointer: Pointer, n: int = 4) -> Step:
+def held_step(pointer: Pointer, n: int | None = None, grouping: str = thread.BASIC) -> Step:
     """The bound discs stand the whole line, every other disc takes a new position before every word."""
-    bound = set(pointer.discs)
+    bound = set(pointer.discs_in(grouping))
+    n = disc_count(grouping) if n is None else n
     return Step(f"{pointer.name} held", lambda k: tuple(0.0 if d in bound else None for d in range(n)))
 
 

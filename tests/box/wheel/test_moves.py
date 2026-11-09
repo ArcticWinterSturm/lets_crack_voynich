@@ -369,3 +369,36 @@ def test_widest_keeps_the_first_of_states_inside_each_other() -> None:
     assert moves.widest([a, b]) == [a]
     assert moves.widest([b, a, ((12.0, 15.0),)]) == [b]
     assert moves.widest([((0.0, 5.0),), ((1.0, 2.0),), ((30.0, 40.0),)]) == [((0.0, 5.0),), ((30.0, 40.0),)]
+
+
+def test_pointers_under_three_discs_bind_the_groupings_discs() -> None:
+    p = moves.POINTERS
+
+    assert [x.discs_in(BASIC) for x in p] == [x.discs for x in p]
+    assert not p[0].binds("12|3|4") and not p[1].binds("1|23|4") and p[1].binds("12|3|4")
+    assert [x.discs_in("12|3|4") for x in p[1:]] == [(1, 0), (2, 0), (0,), (1, 0), (2, 0)]
+    assert moves.disc_names("12|3|4") == ("r1+r2", "r3", "r4")
+    with pytest.raises(ValueError):
+        p[0].discs_in("12|3|4")
+
+
+def all_compositions(words: list[str], grouping: str) -> list[list[thread.Composition]]:
+    variants = [envelope.decompose_spellings((w,), rings=thread.RINGS) for w in words]
+    return [[c for v in found for c in thread.compositions(v, thread.PROTOTYPE_CUTS, groupings=(grouping,))] for found in variants]
+
+
+@pytest.mark.parametrize("grouping, k", [("12|3|4", 2), ("12|3|4", 5), ("1|23|4", 0), ("1|2|34", 4)])
+def test_a_planted_setting_under_three_discs_holds_its_line(grouping, k) -> None:
+    rng = np.random.default_rng(17 + k)
+    pointer = moves.POINTERS[k]
+    target = moves.cell(pointer.target, 3)
+    start = moves.pinned_start(rng, pointer, target, grouping=grouping)
+
+    held, _ = moves.plant_line(rng, [5, 6, 5, 6], grouping, moves.held_step(pointer, grouping=grouping), start, slip=0.0)
+    moving, at = moves.plant_line(rng, [5, 6, 5, 6], grouping, moves.moving_step(pointer, rng, grouping=grouping), start, slip=0.0)
+
+    assert len(start) == 3
+    assert moves.hold(all_compositions(held, grouping), pointer, target, grouping).words == 4
+    assert moves.hold_moving(all_compositions(moving, grouping), pointer, target, grouping).words == 4
+    b, e = pointer.discs_in(grouping)
+    assert all(holds_angle(pointer.allowed(target), (p[e] - p[b]) % 360) for p in at)
