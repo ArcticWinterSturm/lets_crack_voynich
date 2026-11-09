@@ -219,3 +219,30 @@ def test_point_at_says_the_glyph_its_quarter_its_edge_or_the_gap() -> None:
     item = thread.glyph_item(3, 26)
     a = item.glyphs[0]
     assert thread.point_at(3, (a.start + ((a.end - a.start) % 360) / 2)).centred
+
+
+def signature(composition: thread.Composition) -> tuple:
+    return (composition.variant, composition.bounds, tuple(spot.key for spot in composition.spots))
+
+
+@pytest.mark.parametrize("side", thread.GREEDY_SIDES)
+@pytest.mark.parametrize("word", ["qokeeody", "kodary", "okedy", "sheky"])
+def test_greedy_keeps_exactly_the_compositions_of_the_greatest_key(paper, word, side) -> None:
+    found = next(w for line in paper for w in line if w.written == word)
+    variants = envelope.decompose(found).variants
+    every = [c for v in variants for c in thread.compositions(v, thread.PROTOTYPE_CUTS, groupings=(thread.BASIC,))]
+    best = max(thread.greedy_key(c, side) for c in every)
+
+    kept = thread.greedy(variants, side)
+
+    assert {signature(c) for c in kept} == {signature(c) for c in every if thread.greedy_key(c, side) == best}
+
+
+def test_greedy_from_the_left_gives_i290(paper) -> None:
+    qokeeody = next(w for w in paper[4] if w.written == "qokeeody")
+    variants = envelope.decompose(qokeeody).variants
+
+    [kept] = thread.greedy(variants, thread.LEFT)
+
+    assert [spot.label() for spot in kept.spots] == ["r1 qokar left", "r4 oteeody right"]
+    assert [envelope.render(spot.letters) for spot in kept.spots] == ["qok", "eeody"]
