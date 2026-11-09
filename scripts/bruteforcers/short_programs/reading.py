@@ -6,8 +6,8 @@ letters' model is flat, every letter log2(1/17), so a reading is decided by the 
 fewest pieces, never by a language or by an order of the alphabet.
 
 Text      box.sources (his reading where there is one), the words as chains of the wheel's units in the profile
-          `wheel` (vm2.lattices.chains_of: sh and ch signs of the wheel, a bench gallows its canon, opener, ligature or
-          the bench unit [X]), every spelling he wrote; pieces "world": a span of a word is any piece of the universe.
+          `wheel` (vm2.lattices.chains_of: sh, ch and a bench gallows signs as written, a bench gallows also the bench
+          view's unit [X]), every spelling he wrote; pieces "world": a span of a word is any piece of the universe.
 Null      the same paragraph's atoms dealt among its words (dealt_words; the idea of f58r_blind.paragraph.null_page):
           an atom is one unit of a word with its readings, a word with several spellings is one atom of all its
           readings; every word keeps its number of atoms, so the units, their freedom and the lengths stay and what the

@@ -147,8 +147,8 @@ def test_no_grouping_of_rings_into_discs() -> None:
     ]
 
 
-def bench_tokens(page: str, gallows: str) -> list[envelope.Envelope]:
-    return [word for word in envelope.catalog(page).words() if f"c{gallows}h" in word.written]
+def bench_tokens(page: str, gallows: str, mode: str = envelope.MODE) -> list[envelope.Envelope]:
+    return [word for word in envelope.catalog(page, mode).words() if f"c{gallows}h" in word.written]
 
 
 def test_wheel_mode_takes_sh_and_ch_as_signs_of_the_wheel() -> None:
@@ -179,8 +179,27 @@ def test_the_canon_of_box_sources_is_the_wheel_mode_word_for_word(page: str) -> 
     assert envelope.unit_options("chedy", "bench")[0] == (envelope.Option(("e", "e")),)
 
 
-def test_a_cth_token_has_a_ligature_decomposition_through_tchor_or_oteeody() -> None:
+def test_a_bench_gallows_is_a_sign_off_the_wheel_and_its_word_is_not_written() -> None:
+    """RemoteFox 9 Nov 2026: "nechci cth nadále rozkládat na ete a tak podobně"; nothing on the wheel stands in for cth."""
+    (chcthy,) = envelope.decompose_spellings(("chcthy",))
+    (chedy,) = envelope.decompose_spellings(("chedy",))
+
+    assert chcthy.letters == ("ch", "cth", "y") and chcthy.readings == ()
+    assert chcthy.fewest() is None and chcthy.off_wheel() == ("cth",)
+    assert all(not location.opener for found in envelope.index().values() for location in found)
+    assert chedy.fewest() is not None and chedy.off_wheel() == ()
+    assert envelope.off_wheel((chcthy,)) == ("cth",) and envelope.off_wheel((chcthy, chedy)) == ()
+    assert [variant.letters for variant in envelope.decompose_spellings(("ctaiin",))] == [("ct", "a", "i", "i", "n")]
+
     tokens = [word for page in envelope.PAGES for word in bench_tokens(page, "t")]
+    assert len(tokens) == 23
+    assert all(not word.decomposable and "cth" in word.off_wheel for word in tokens)
+    chedy_word = next(word for page in envelope.PAGES for word in envelope.catalog(page).words() if word.written == "chedy")
+    assert chedy_word.decomposable and chedy_word.off_wheel == ()
+
+
+def test_a_cth_token_has_a_ligature_decomposition_through_tchor_or_oteeody() -> None:
+    tokens = [word for page in envelope.PAGES for word in bench_tokens(page, "t", envelope.SPLIT_MODE)]
 
     assert len(tokens) == 23
     for word in tokens:
@@ -194,14 +213,14 @@ def test_a_cth_token_has_a_ligature_decomposition_through_tchor_or_oteeody() -> 
             ((start, end),) = variant.joined
             holder = next(piece for piece in decomposition.pieces if piece.start <= start and end <= piece.end)
             assert {location.item for location in holder.locations} <= {"tchor", "oteeody"}
-    cthor = envelope.decompose_spellings(("cthor",))
+    cthor = envelope.decompose_spellings(("cthor",), envelope.SPLIT_MODE)
     whole = [variant for variant in cthor if variant.readings == (envelope.LIGATURE_FIRST,) and variant.fewest() == 1]
     assert [variant.text for variant in whole] == ["tchor"]
     assert places(whole[0].decompositions()[0].pieces[0].locations) == {(3, 21)}
 
 
 def test_the_opener_is_row_place_16_and_ring_4_place_8_a_variant() -> None:
-    variant = next(variant for variant in envelope.decompose_spellings(("ckhy",)) if variant.readings == ("opener",))
+    variant = next(variant for variant in envelope.decompose_spellings(("ckhy",), envelope.SPLIT_MODE) if variant.readings == ("opener",))
 
     opener = variant.decompositions()[0].pieces[0]
 
@@ -218,7 +237,7 @@ def test_the_opener_is_row_place_16_and_ring_4_place_8_a_variant() -> None:
 
 
 def test_without_ring_2_ring_4_place_8_is_the_opener_and_p_stands_whole_nowhere() -> None:
-    pieces = envelope.index(envelope.MODE, (1, 3, 4))
+    pieces = envelope.index(envelope.SPLIT_MODE, (1, 3, 4))
 
     assert all(location.ring != 2 for found in pieces.values() for location in found)
     assert [(location.ring, location.place, location.opener) for location in pieces.locations(("c",))] == [

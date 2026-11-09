@@ -17,7 +17,7 @@ from box.sources.provenance import Source  # noqa: E402
 from box.sources.alphabet import SH_BEFORE_26OCT  # noqa: E402
 from analysis.sev import seam_row_step as srs  # noqa: E402
 
-OLD = sources.using("zl", Alphabet(sh_bench=True, ch_bench=True, sh_letters=SH_BEFORE_26OCT))
+OLD = sources.using("zl", Alphabet(sh_bench=True, ch_bench=True, sh_letters=SH_BEFORE_26OCT, bench="split"))
 
 
 def word_of(written: str, setting: sources.Sources = OLD) -> sources.Word:

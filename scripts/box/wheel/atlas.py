@@ -64,7 +64,7 @@ def word_readings(variants: tuple[str, ...], rs_hook: bool) -> list[Reading]:
 def expand(written: str, rs_hook: bool = False) -> list[tuple[Units, tuple[str, ...]]]:
     """
     The readings of a word as written (EVA) as flat runs of units, each with a note per unit of the written word
-    that had alternatives ("sh→ese", "ckh→kee", "r→s").
+    that had alternatives ("r→s" under rs_hook; under the canon ch, sh and a bench gallows have one reading).
     """
     positions = canon.unit_readings(written, rs_hook=rs_hook)
     labels = written_units(written)

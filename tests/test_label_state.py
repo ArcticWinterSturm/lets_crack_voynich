@@ -15,11 +15,11 @@ from box.sources.alphabet import Alphabet
 from box.sources.alphabet import SH_BEFORE_26OCT
 from analysis.popisky import label_state as ls
 
-OLD = sources.using("zl", Alphabet(sh_bench=True, ch_bench=True, sh_letters=SH_BEFORE_26OCT))
+OLD = sources.using("zl", Alphabet(sh_bench=True, ch_bench=True, sh_letters=SH_BEFORE_26OCT, bench="split"))
 
 
 def old_key(written: str, rs_hook: bool) -> tuple:
-    readings = unit_readings(written, rs_hook=rs_hook, sh_bench=True, ch_bench=True)
+    readings = unit_readings(written, rs_hook=rs_hook, sh_bench=True, ch_bench=True, bench_split=True)
     return tuple(frozenset(unit) for unit in readings), "".join("".join(unit[0]) for unit in readings)
 
 

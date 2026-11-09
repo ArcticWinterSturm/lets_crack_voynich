@@ -203,7 +203,7 @@ def test_f66r_without_its_sh_words_reads_bit_for_bit_as_under_the_nine_readings(
     from box import sources
 
     lines = f66r.lines
-    before = sources.Alphabet(sh_bench=True, ch_bench=True, sh_letters=sources.alphabet.SH_BEFORE_26OCT)
+    before = sources.Alphabet(sh_bench=True, ch_bench=True, sh_letters=sources.alphabet.SH_BEFORE_26OCT, bench="split")
     monkeypatch.setattr(f66r, "lines", lambda reading="remotefox", alphabet=None: lines(reading, before))
     nine = readback.Page.of_f66r()
     monkeypatch.setattr(f66r, "lines", lambda reading="remotefox", alphabet=None: lines(reading, sources.BENCH_BEFORE_7NOV))

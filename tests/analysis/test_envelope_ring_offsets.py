@@ -35,6 +35,9 @@ def enumerated(variants: tuple) -> dict[str, tuple[Counter, Counter]]:
 def test_the_lattice_sums_equal_the_listed_decompositions() -> None:
     for word in manuscript.page("f58r").words()[:60]:
         variants = tuple(envelope.decompose_spellings(word.variants))
+        if all(variant.fewest() is None for variant in variants):
+            assert all(record is None for record in ero.records_of(variants).values())
+            continue
         listed = enumerated(variants)
         found = ero.records_of(variants)
         for name in ("weighted", "cheapest"):

@@ -63,7 +63,7 @@ def world():
 
 @pytest.fixture(scope="module")
 def lines():
-    return paragraph.words("f58r", 0)[:3]
+    return paragraph.words("f58r", 0)[:5]
 
 
 def program_text(pick: dict) -> str:
