@@ -1,0 +1,506 @@
+# point 7, the thread moves: the bound pair may turn together between words (the beak stays on its target), only the mutual angle binds (box.wheel.moves.hold_moving)
+# the column of f66r as the setting of the beak at the start of a line (point 5 of the task of 9 Nov and its addenda 18:24 and 19:01), his reading through box.sources.page('f66r') (remotefox/cteni/f66r.txt; f66r.68 dolar,shy,do{r|s}), 32 lines, 1|2|3|4, cuts wlr, the greedy reader, two rules of ties (lazy; row = single letters from the row, A3); 1000 draws of the null (the column's targets shuffled among the lines a pointer concerns)
+# prediction (Opus 9 Nov 18:08, before the run): P-hold on the pointers at the row (1-4) passes weakly or not at all, since a word seldom forces the row; on the beaks at ring 1 (5, 6) it passes. On the manuscript the column beats the shuffled column on no pointer (p > 0.1). If anything comes out, most likely the beak of r4 at ring 1 (I290). Fable (18:24): pointers 1-4 under the lazy rule hold the whole line for >= 0.7 of (line, target) pairs in P-free and on the manuscript, so P-hold fails, no power; with single letters from the row they pass P-hold and give p > 0.1 on the manuscript. Pointers 5, 6: P-hold passes; on the manuscript the mean rank of the column 0.4-0.6, p > 0.1 under both decompositions; the longest holds per line mostly o and d of ring 1 whatever the column. Greedy from the left and from the right both give I297 and I290; a tie of sources stays for >= 0.6 of words.
+# prediction of Fable on the manuscript (19:05, before the run): 4:row holds 0 on the lines whose first word begins with a forced single letter of the row (1, 3, 6, 16, 18, 23, 24, 29, 32), none equal to the sign; of the 18 lines with a forced single letter 17 break at it at the latest, only line 26 holds 3 words or more; the best target of a line is its first forced single letter. 4:lazy p > 0.1. 5:lazy, 5:row, 6:lazy p > 0.1, breaking by the third word on a second item of the same disc, the best target the geometry of the first items. The variant: binding words < 0.2 under lazy, (i) not above its nulls, (ii) p > 0.1. Opus: the same on the variant. 4:row under the strict measure asks whether the sign is the first forced single letter of the row, the test of identity of 8 Nov (L23, 2 of 32 against 2.84): a no is not a new finding.
+# power of P-hold over ten seeds (power_column_run.txt, before this run): 4:lazy 1.00, 4:row 1.00, 5:lazy 1.00, 5:row 0.90, 6:lazy 0.90 (a negative result is 'no' at >= 0.8)
+# fixed before the run: a target is a cell (halfway across the gaps); the level of a pointer at the row is 18 letters (16 by four copies, f quarters 1-2 and p 3-4 by two), at ring 1 10 marks (o d l r m f s y a k); a letter holds as its best copy. c = e (line 21), @169; = 169v (line 9), @172; = 172 (line 22), @195; = 172 (line 25); sh (lines 4, 13) and air (line 11) are not on the row; on ring 1 only the marks of the sign (p, f not merged; air is not a); lines 28 and 30 have no sign. Two signs (lines 18, 24, 26, 29): the first by order primary, the union apart.
+# with a verdict (P-hold passed, resolution in P-free): 2:row, 3:row, 5:lazy, 6:row; positive only at p < 0.01 from the left with the mirror the same way and whole <= 0.7 here; negative 'no' / 'weak' / 'without power' by the power of power_column_run.txt (>= 0.8 / 0.5-0.8 / < 0.5)
+# no resolution, not interpreted (P-hold passed, P-free held whole lines > 0.7): none given; every other pointer and rule is without power (P-hold failed), not a no
+# greedy from the left, ties lazy: first piece left 0.72, right 0.12, whole 0.15; last piece left 0.12, right 0.72, whole 0.17 (words of two or more pieces, ties weighted); a tie of sources left in 240 of 269 written words
+#   cracks (20, no composition, bind nothing): 3:cthdy (a sign off the wheel cth), 3:chckhy (a sign off the wheel ckh), 4:chcpheor (a sign off the wheel cph), 6:chctho (a sign off the wheel cth), 8:tocpheey (a sign off the wheel cph), 10:shcthy (a sign off the wheel cth), 10:chckhey (a sign off the wheel ckh), 14:sholfosdaiin (no composition from one position), 17:shckheody (a sign off the wheel ckh), 18:cfhol (a sign off the wheel cfh), 21:shekeefy (no composition from one position), 22:chcthedy (a sign off the wheel cth), 23:sheocthy (a sign off the wheel cth), 24:chckhedy (a sign off the wheel ckh), 26:shecthy (a sign off the wheel cth), 27:qocthedy (a sign off the wheel cth), 27:shcthy (a sign off the wheel cth), 30:cphedy (a sign off the wheel cph), 31:shcthy (a sign off the wheel cth), 32:shckhar (a sign off the wheel ckh)
+# greedy from the right, ties lazy: first piece left 0.67, right 0.11, whole 0.22; last piece left 0.12, right 0.79, whole 0.09 (words of two or more pieces, ties weighted); a tie of sources left in 234 of 269 written words
+#   cracks (20, no composition, bind nothing): 3:cthdy (a sign off the wheel cth), 3:chckhy (a sign off the wheel ckh), 4:chcpheor (a sign off the wheel cph), 6:chctho (a sign off the wheel cth), 8:tocpheey (a sign off the wheel cph), 10:shcthy (a sign off the wheel cth), 10:chckhey (a sign off the wheel ckh), 14:sholfosdaiin (no composition from one position), 17:shckheody (a sign off the wheel ckh), 18:cfhol (a sign off the wheel cfh), 21:shekeefy (no composition from one position), 22:chcthedy (a sign off the wheel cth), 23:sheocthy (a sign off the wheel cth), 24:chckhedy (a sign off the wheel ckh), 26:shecthy (a sign off the wheel cth), 27:qocthedy (a sign off the wheel cth), 27:shcthy (a sign off the wheel cth), 30:cphedy (a sign off the wheel cph), 31:shcthy (a sign off the wheel cth), 32:shckhar (a sign off the wheel ckh)
+# greedy from the left, ties row: first piece left 0.73, right 0.08, whole 0.19; last piece left 0.07, right 0.64, whole 0.28 (words of two or more pieces, ties weighted); a tie of sources left in 186 of 215 written words
+#   cracks (74, no composition, bind nothing): 1:chap (3 single letters ch+a+p, the row has one position), 1:shddy (2 single letters sh+y, the row has one position), 1:cholpchd (2 single letters ch+d, the row has one position), 2:qokshd (2 single letters sh+d, the row has one position), 3:ykshedy (2 single letters y+k, the row has one position), 3:chady (2 single letters ch+a, the row has one position), 3:cthdy (a sign off the wheel cth), 3:cheeo (2 single letters e+o, the row has one position), 3:okchody (single letter ch is no sign of the row), 3:chckhy (a sign off the wheel ckh), 4:qotedy (2 single letters d+y, the row has one position), 4:chdy (single letter ch is no sign of the row), 4:chcpheor (a sign off the wheel cph), 5:kodary (2 single letters k+y, the row has one position), 6:ykeeody (2 single letters y+y, the row has one position), 6:choekeey (3 single letters ch+o+e, the row has one position), 6:chctho (a sign off the wheel cth), 8:tocpheey (a sign off the wheel cph), 8:qokshy (2 single letters sh+y, the row has one position), 8:yko (3 single letters y+k+o, the row has one position), 8:okyd (2 single letters y+d, the row has one position), 9:choty (single letter ch is no sign of the row), 9:ykol (2 single letters y+k, the row has one position), 10:shcthy (a sign off the wheel cth), 10:shokaiir (single letter sh is no sign of the row), 10:chckhey (a sign off the wheel ckh), 11:shor (single letter sh is no sign of the row), 11:sholdy (single letter sh is no sign of the row), 11:qopchy (3 single letters p+ch+y, the row has one position), 13:chky (single letter ch is no sign of the row), 13:axor (2 single letters a+x, the row has one position), 13:akar (single letter a is no sign of the row), 13:sh (single letter sh is no sign of the row), 14:sholfosdaiin (no composition from one position), 14:fchedys (3 single letters f+y+s, the row has one position), 15:ykesho (3 single letters y+sh+o, the row has one position), 16:chxar (2 single letters ch+x, the row has one position), 16:fchdar (2 single letters f+ch, the row has one position), 16:ry (2 single letters r+y, the row has one position), 17:shor (single letter sh is no sign of the row), 17:shckheody (a sign off the wheel ckh), 18:cfhol (a sign off the wheel cfh), 18:shofol (single letter sh is no sign of the row), 19:shy (2 single letters sh+y, the row has one position), 20:tosheo (3 single letters t+o+o, the row has one position), 21:todeeey (2 single letters t+e, the row has one position), 21:chdy (single letter ch is no sign of the row), 21:shekeefy (no composition from one position), 21:chdy (single letter ch is no sign of the row), 21:shol (single letter sh is no sign of the row), 22:chcthedy (a sign off the wheel cth), 22:shol (single letter sh is no sign of the row), 22:chody (single letter ch is no sign of the row), 22:kechody (3 single letters k+e+ch, the row has one position), 23:ykeeody (2 single letters y+y, the row has one position), 23:sheocthy (a sign off the wheel cth), 23:ld (2 single letters l+d, the row has one position), 23:chokeey (single letter ch is no sign of the row), 24:chckhedy (a sign off the wheel ckh), 25:tolchedy (2 single letters t+y, the row has one position), 26:tcheo (2 single letters e+o, the row has one position), 26:lpchees (2 single letters l+e, the row has one position), 26:ltsholy (4 single letters l+t+sh+y, the row has one position), 26:shecthy (a sign off the wheel cth), 27:qocthedy (a sign off the wheel cth), 27:shcthy (a sign off the wheel cth), 27:otchdy (single letter ch is no sign of the row), 28:ykchdy (3 single letters y+k+ch, the row has one position), 28:chody (single letter ch is no sign of the row), 29:lchedy (2 single letters l+y, the row has one position), 30:cphedy (a sign off the wheel cph), 31:qoteoly (2 single letters l+y, the row has one position), 31:shcthy (a sign off the wheel cth), 32:shckhar (a sign off the wheel ckh)
+# greedy from the right, ties row: first piece left 0.61, right 0.06, whole 0.34; last piece left 0.09, right 0.83, whole 0.08 (words of two or more pieces, ties weighted); a tie of sources left in 146 of 178 written words
+#   cracks (111, no composition, bind nothing): 1:chap (3 single letters ch+a+p, the row has one position), 1:shddy (2 single letters sh+d, the row has one position), 1:cholpchd (2 single letters ch+d, the row has one position), 2:sair (2 single letters s+a, the row has one position), 2:qokeedar (single letter q is no sign of the row), 2:qokeedy (single letter q is no sign of the row), 2:qokshd (2 single letters sh+d, the row has one position), 3:ykshedy (2 single letters y+k, the row has one position), 3:chady (2 single letters ch+a, the row has one position), 3:cthdy (a sign off the wheel cth), 3:qokees (single letter q is no sign of the row), 3:cheeo (2 single letters e+o, the row has one position), 3:okchody (single letter ch is no sign of the row), 3:chckhy (a sign off the wheel ckh), 4:qotedy (single letter q is no sign of the row), 4:chdy (single letter ch is no sign of the row), 4:qotedal (single letter q is no sign of the row), 4:chcpheor (a sign off the wheel cph), 4:qotey (single letter q is no sign of the row), 5:kodary (2 single letters k+y, the row has one position), 6:ykeeody (2 single letters y+k, the row has one position), 6:choekeey (3 single letters ch+o+e, the row has one position), 6:qokeey (single letter q is no sign of the row), 6:chctho (a sign off the wheel cth), 8:tocpheey (a sign off the wheel cph), 8:qokshy (2 single letters sh+y, the row has one position), 8:qopaiin (single letter q is no sign of the row), 8:yko (3 single letters y+k+o, the row has one position), 8:okyd (2 single letters o+d, the row has one position), 9:shky (single letter sh is no sign of the row), 9:shekair (single letter a is no sign of the row), 9:choty (single letter ch is no sign of the row), 9:ykol (2 single letters y+k, the row has one position), 10:qocheky (single letter ch is no sign of the row), 10:shcthy (a sign off the wheel cth), 10:sheod (single letter sh is no sign of the row), 10:shokaiir (single letter sh is no sign of the row), 10:chckhey (a sign off the wheel ckh), 11:shor (single letter sh is no sign of the row), 11:sheodal (single letter sh is no sign of the row), 11:sholdy (single letter sh is no sign of the row), 11:qopchy (2 single letters q+y, the row has one position), 12:cheky (single letter ch is no sign of the row), 13:chky (single letter ch is no sign of the row), 13:axor (2 single letters a+x, the row has one position), 13:akar (single letter a is no sign of the row), 13:sh (single letter sh is no sign of the row), 14:sholfosdaiin (no composition from one position), 14:qotar (single letter q is no sign of the row), 14:fchedys (2 single letters f+s, the row has one position), 15:sheol (single letter sh is no sign of the row), 15:ykesho (3 single letters y+sh+o, the row has one position), 15:cheal (single letter ch is no sign of the row), 16:kcheody (2 single letters k+ch, the row has one position), 16:chxar (2 single letters ch+x, the row has one position), 16:fchdar (2 single letters f+ch, the row has one position), 16:ry (2 single letters r+y, the row has one position), 17:shor (single letter sh is no sign of the row), 17:shckheody (a sign off the wheel ckh), 18:psheody (2 single letters p+sh, the row has one position), 18:cfhol (a sign off the wheel cfh), 18:shofol (single letter sh is no sign of the row), 18:ytarody (2 single letters y+t, the row has one position), 19:sair (2 single letters s+a, the row has one position), 19:cheody (single letter ch is no sign of the row), 19:shy (2 single letters sh+y, the row has one position), 20:tosheo (3 single letters t+o+o, the row has one position), 21:todeeey (2 single letters t+o, the row has one position), 21:chdy (single letter ch is no sign of the row), 21:shekeefy (no composition from one position), 21:chdy (single letter ch is no sign of the row), 21:sheol (single letter sh is no sign of the row), 21:shol (single letter sh is no sign of the row), 22:sheody (single letter sh is no sign of the row), 22:chcthedy (a sign off the wheel cth), 22:shol (single letter sh is no sign of the row), 22:chody (single letter ch is no sign of the row), 22:kechody (3 single letters k+e+ch, the row has one position), 23:ykeeody (2 single letters y+k, the row has one position), 23:sheocthy (a sign off the wheel cth), 23:ld (2 single letters l+d, the row has one position), 23:chokeey (single letter ch is no sign of the row), 24:ysheeod (2 single letters y+sh, the row has one position), 24:qoteeod (single letter q is no sign of the row), 24:qotol (single letter q is no sign of the row), 24:chckhedy (a sign off the wheel ckh), 24:shey (single letter sh is no sign of the row), 24:cheky (single letter ch is no sign of the row), 25:lsheody (2 single letters l+sh, the row has one position), 26:tcheo (2 single letters t+o, the row has one position), 26:lpchees (2 single letters l+p, the row has one position), 26:ltsholy (4 single letters l+t+sh+o, the row has one position), 26:shecthy (a sign off the wheel cth), 27:sheol (single letter sh is no sign of the row), 27:qocthedy (a sign off the wheel cth), 27:qokedy (single letter q is no sign of the row), 27:shcthy (a sign off the wheel cth), 27:qotal (single letter q is no sign of the row), 28:ykchdy (3 single letters y+k+ch, the row has one position), 28:chody (single letter ch is no sign of the row), 28:sheody (single letter sh is no sign of the row), 29:sheeol (single letter sh is no sign of the row), 29:lodaiin (2 single letters l+o, the row has one position), 30:sheol (single letter sh is no sign of the row), 30:qotchedy (single letter q is no sign of the row), 30:cphedy (a sign off the wheel cph), 31:shey (single letter sh is no sign of the row), 31:qoteoly (2 single letters q+o, the row has one position), 31:shcthy (a sign off the wheel cth), 31:lkeol (2 single letters l+k, the row has one position), 32:shckhar (a sign off the wheel ckh)
+# I290: line 5 qokeeody from the left = qok(r1 qokar left) + eeody(r4 oteeody right)
+# I290 example (line 5, words 1-4 at one setting, r1 224.60..229.20, r4 256.05..257.25): the beak of r4 points at 274.48..280.27 on ring 1, in the cells of dydas@46; the column has y
+
+## (i) without the column, first (Fable 19:05): the share of words that bind the mutual angle, and whether the words of a line that take both discs share one angle; when (i) fails, (ii) below is not interpreted
+   (i) [f66r, ties lazy] beak r1 -> row: binding words 0.07; the common mutual angle holds 0.992 of a line on mean, words shuffled in the line 0.988 (p 0.4725), dealt across the page 0.985 (p 0.3786)
+   (i) [f66r, ties row] beak r1 -> row: binding words 0.15; the common mutual angle holds 0.872 of a line on mean, words shuffled in the line 0.896 (p 0.9051), dealt across the page 0.908 (p 0.9121)
+   (i) [f66r, ties lazy] beak r3 -> row: binding words 0.06; the common mutual angle holds 1.000 of a line on mean, words shuffled in the line 1.000 (p 1.0000), dealt across the page 0.998 (p 0.8162)
+   (i) [f66r, ties row] beak r3 -> row: binding words 0.18; the common mutual angle holds 0.913 of a line on mean, words shuffled in the line 0.881 (p 0.0649), dealt across the page 0.913 (p 0.5145)
+   (i) [f66r, ties lazy] beak r4 -> row: binding words 0.06; the common mutual angle holds 1.000 of a line on mean, words shuffled in the line 1.000 (p 1.0000), dealt across the page 0.999 (p 0.8971)
+   (i) [f66r, ties row] beak r4 -> row: binding words 0.07; the common mutual angle holds 0.983 of a line on mean, words shuffled in the line 0.989 (p 0.8382), dealt across the page 0.987 (p 0.6933)
+   (i) [f66r, ties lazy] beak r3 -> r1: binding words 0.17; the common mutual angle holds 0.824 of a line on mean, words shuffled in the line 0.839 (p 0.7253), dealt across the page 0.851 (p 0.8402)
+   (i) [f66r, ties row] beak r3 -> r1: binding words 0.14; the common mutual angle holds 0.887 of a line on mean, words shuffled in the line 0.893 (p 0.6234), dealt across the page 0.913 (p 0.8372)
+   (i) [f66r, ties lazy] beak r4 -> r1: binding words 0.17; the common mutual angle holds 0.928 of a line on mean, words shuffled in the line 0.928 (p 0.5175), dealt across the page 0.879 (p 0.0400)
+   (i) [f66r, ties row] beak r4 -> r1: binding words 0.14; the common mutual angle holds 0.938 of a line on mean, words shuffled in the line 0.954 (p 0.8661), dealt across the page 0.928 (p 0.3696)
+
+## primary: the first sign of a line: score = mean rank share of the column among the targets of its level (0 best), null its mean under the shuffle, p one-sided; column = mean words the column holds, best = of the best target, reach = targets holding as long as the column; whole = share of (line, target) holding the whole line (> 0.7: no resolution); first = share of lines whose column setting writes the first binding word, against any target
+
+### with a verdict
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r3 -> row   row   left      27  0.468  0.487  0.2947    6.67   8.3   14.9/18       0.48   0.70/0.65
+beak r3 -> row   row   right     27  0.476  0.497  0.1958    7.67   8.8   16.0/18       0.71   0.89/0.84 no resolution (whole > 0.7)
+beak r4 -> row   row   left      27  0.519  0.503  0.8352    7.22   8.8   17.0/18       0.77   0.74/0.78 no resolution (whole > 0.7)
+beak r4 -> row   row   right     27  0.519  0.505  0.8871    7.59   8.6   17.5/18       0.83   0.81/0.85 no resolution (whole > 0.7)
+beak r3 -> r1    lazy  left      18  0.506  0.489  1.0000    4.89   5.4    9.9/10       0.45   0.50/0.51
+beak r3 -> r1    lazy  right     18  0.451  0.478  0.3337    4.78   5.4    8.8/10       0.36   0.56/0.47
+beak r4 -> r1    row   left      18  0.543  0.517  0.9101    4.78   6.9    9.6/10       0.43   0.39/0.47
+beak r4 -> r1    row   right     18  0.559  0.511  1.0000    4.72   6.4   10.0/10       0.48   0.39/0.49
+
+### without power (P-hold failed), not interpreted
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r1 -> row   lazy  left      27  0.527  0.503  0.8242    7.78   9.0   17.1/18       0.78   0.74/0.79 no resolution (whole > 0.7)
+beak r1 -> row   lazy  right     27  0.502  0.505  0.6154    8.59   9.0   17.3/18       0.89   0.89/0.89 no resolution (whole > 0.7)
+beak r1 -> row   row   left      27  0.490  0.501  0.4725    5.59   7.7   15.6/18       0.47   0.56/0.54
+beak r1 -> row   row   right     27  0.464  0.504  0.0779    8.41   8.6   16.4/18       0.82   0.93/0.86 no resolution (whole > 0.7)
+beak r3 -> row   lazy  left      27  0.473  0.494  0.2857    8.56   9.0   16.6/18       0.87   0.93/0.87 no resolution (whole > 0.7)
+beak r3 -> row   lazy  right     27  0.508  0.501  0.7982    8.63   9.0   17.3/18       0.94   0.93/0.94 no resolution (whole > 0.7)
+beak r4 -> row   lazy  left      27  0.501  0.509  0.5385    8.30   9.0   17.0/18       0.85   0.89/0.87 no resolution (whole > 0.7)
+beak r4 -> row   lazy  right     27  0.500  0.505  0.6204    8.56   9.0   17.6/18       0.93   0.93/0.93 no resolution (whole > 0.7)
+beak r3 -> r1    row   left      18  0.506  0.498  1.0000    5.50   5.9   10.0/10       0.51   0.50/0.51
+beak r3 -> r1    row   right     18  0.454  0.487  0.1768    5.78   6.6    8.9/10       0.48   0.61/0.53
+beak r4 -> r1    lazy  left      18  0.543  0.498  0.9361    4.11   6.8    9.3/10       0.34   0.39/0.43
+beak r4 -> r1    lazy  right     18  0.531  0.499  0.9590    3.56   5.2    9.6/10       0.29   0.33/0.39
+
+## the union of both signs on lines 18, 24, 26, 29 (secondary): score = mean rank share of the column among the targets of its level (0 best), null its mean under the shuffle, p one-sided; column = mean words the column holds, best = of the best target, reach = targets holding as long as the column; whole = share of (line, target) holding the whole line (> 0.7: no resolution); first = share of lines whose column setting writes the first binding word, against any target
+
+### with a verdict
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r3 -> row   row   left      27  0.426  0.482  0.0689    7.00   8.3   13.7/18       0.48   0.78/0.65
+beak r3 -> row   row   right     27  0.458  0.492  0.0929    7.74   8.8   15.7/18       0.71   0.93/0.84 no resolution (whole > 0.7)
+beak r4 -> row   row   left      27  0.519  0.500  0.8571    7.22   8.8   17.0/18       0.77   0.74/0.78 no resolution (whole > 0.7)
+beak r4 -> row   row   right     27  0.519  0.504  0.9131    7.59   8.6   17.5/18       0.83   0.81/0.85 no resolution (whole > 0.7)
+beak r3 -> r1    lazy  left      19  0.506  0.491  1.0000    4.68   5.2    9.9/10       0.43   0.47/0.48
+beak r3 -> r1    lazy  right     19  0.453  0.477  0.3646    5.05   5.7    8.9/10       0.39   0.58/0.49
+beak r4 -> r1    row   left      19  0.518  0.498  0.8282    5.05   7.1    9.2/10       0.42   0.42/0.45
+beak r4 -> r1    row   right     19  0.556  0.507  1.0000    4.63   6.2   10.0/10       0.46   0.37/0.47
+
+### without power (P-hold failed), not interpreted
+pointer          ties  side   lines  score  null   p       column  best  reach/targets  whole  first col/any
+beak r1 -> row   lazy  left      27  0.527  0.498  0.8691    7.78   9.0   17.1/18       0.78   0.74/0.79 no resolution (whole > 0.7)
+beak r1 -> row   lazy  right     27  0.502  0.501  0.7013    8.59   9.0   17.3/18       0.89   0.89/0.89 no resolution (whole > 0.7)
+beak r1 -> row   row   left      27  0.490  0.490  0.5914    5.59   7.7   15.6/18       0.47   0.56/0.54
+beak r1 -> row   row   right     27  0.464  0.497  0.1638    8.41   8.6   16.4/18       0.82   0.93/0.86 no resolution (whole > 0.7)
+beak r3 -> row   lazy  left      27  0.473  0.492  0.3477    8.56   9.0   16.6/18       0.87   0.93/0.87 no resolution (whole > 0.7)
+beak r3 -> row   lazy  right     27  0.508  0.498  0.8362    8.63   9.0   17.3/18       0.94   0.93/0.94 no resolution (whole > 0.7)
+beak r4 -> row   lazy  left      27  0.501  0.504  0.6234    8.30   9.0   17.0/18       0.85   0.89/0.87 no resolution (whole > 0.7)
+beak r4 -> row   lazy  right     27  0.500  0.502  0.6823    8.56   9.0   17.6/18       0.93   0.93/0.93 no resolution (whole > 0.7)
+beak r3 -> r1    row   left      19  0.506  0.498  1.0000    5.26   5.7   10.0/10       0.48   0.47/0.48
+beak r3 -> r1    row   right     19  0.456  0.486  0.2098    6.00   6.8    8.9/10       0.51   0.63/0.55
+beak r4 -> r1    lazy  left      19  0.518  0.479  0.8811    4.42   6.9    8.9/10       0.33   0.42/0.42
+beak r4 -> r1    lazy  right     19  0.529  0.494  0.9670    3.42   4.9    9.6/10       0.27   0.32/0.37
+
+## line by line (greedy from the left; per pointer and rule: where the column aims, how many words it holds and what breaks it, the longest target beside it)
+
+line  1 [f66r.50] sign y: pdaiin oteedy opchedy chap chefchy shddy ypches cholpchd okedals
+   cracks under row from the left: 3 chap shddy cholpchd
+   beak r1 -> row   lazy aims y; holds 7/9, breaks at cholpchd = ch(r3 chedaiin left) + ol(rc olkeedal left) + pch(r1 pchchy left) + d(r2 d whole) (+7 ties): beak 0.3 places of the row; longest o 9
+   beak r1 -> row   row  aims y; holds 4/9, breaks at chefchy = che(r3 chedaiin left) + f(r2 f whole) + chy(r1 pchchy right) (+3 ties): beak 21.0 places of the row; longest l 6
+   beak r3 -> row   lazy aims y; holds 9/9 (the whole line); longest o 9
+   beak r3 -> row   row  aims y; holds 0/9, breaks at pdaiin = p(r2 p whole) + daiin(r3 daiin whole) (+5 ties): beak 4.2 places of the row; longest o 4
+   beak r4 -> row   lazy aims y; holds 7/9, breaks at cholpchd = ch(r3 chedaiin left) + ol(rc olkeedal left) + pch(r1 pchchy left) + d(r2 d whole) (+7 ties): beak 4.8 places of the row; longest d 9
+   beak r4 -> row   row  aims y; holds 9/9 (the whole line); longest o 9
+   beak r3 -> r1    lazy aims r1 y (row under it in the drawing s q2); holds 4/9, breaks at chefchy = che(r3 chedaiin left) + f(r2 f whole) + chy(r1 pchchy right) (+5 ties): beak 22.3 places of the row; longest r1 o 4
+   beak r3 -> r1    row  aims r1 y (row under it in the drawing s q2); holds 4/9, breaks at chefchy = che(r3 chedaiin left) + f(r2 f whole) + chy(r1 pchchy right) (+3 ties): beak 22.3 places of the row; longest r1 o 4
+   beak r4 -> r1    lazy aims r1 y (row under it in the drawing s q2); holds 1/9, breaks at oteedy = otee(r4 oteeody left) + dy(r1 dshdy right) (+2 ties): beak 12.5 places of the row; longest r1 o 1
+   beak r4 -> r1    row  aims r1 y (row under it in the drawing s q2); holds 1/9, breaks at oteedy = otee(r4 oteeody left) + dy(r1 dshdy right) (+2 ties): beak 12.5 places of the row; longest r1 o 1
+
+line  2 [f66r.51] sign o: sair shekey qokeedar okal okedy qokeedy qokal okedy qokshd
+   cracks under row from the left: 1 qokshd
+   beak r1 -> row   lazy aims o; holds 5/9, breaks at qokeedy = qo(r1 qokar left) + ke(r3 kedar left) + e(r2 e whole) + dy(rc arkaldy right) (+7 ties): beak 1.3 places of the row; longest 170 9
+   beak r1 -> row   row  aims o; holds 0/9, breaks at sair = sai(r1 saiin left) + r(r2 r whole) (+3 ties): beak 3.5 places of the row; longest v 2
+   beak r3 -> row   lazy aims o; holds 5/9, breaks at qokeedy = qo(r1 qokar left) + ke(r3 kedar left) + e(r2 e whole) + dy(rc arkaldy right) (+7 ties): beak 1.3 places of the row; longest 170 9
+   beak r3 -> row   row  aims o; holds 2/9, breaks at qokeedar = qok(r1 qokar left) + e(r2 e whole) + edar(r3 dkedar right) (+7 ties): beak 1.0 places of the row; longest 170 9
+   beak r4 -> row   lazy aims o; holds 5/9, breaks at qokeedy = qo(r1 qokar left) + ke(r3 kedar left) + e(r2 e whole) + dy(rc arkaldy right) (+7 ties): beak 4.1 places of the row; longest x 9
+   beak r4 -> row   row  aims o; holds 5/9, breaks at qokeedy = qo(r1 qokar left) + ke(r3 kedar left) + e(r2 e whole) + dy(rc arkaldy right) (+7 ties): beak 4.1 places of the row; longest x 9
+   beak r3 -> r1    lazy aims r1 o (row under it in the drawing 171 q4/172 q1/f/p q1/f/p q4); holds 2/9, breaks at qokeedar = qok(r1 qokar left) + e(r2 e whole) + edar(r3 dkedar right) (+9 ties): beak 6.6 places of the row; longest r1 o 2
+   beak r3 -> r1    row  aims r1 o (row under it in the drawing 171 q4/172 q1/f/p q1/f/p q4); holds 2/9, breaks at qokeedar = qok(r1 qokar left) + e(r2 e whole) + edar(r3 dkedar right) (+7 ties): beak 6.6 places of the row; longest r1 o 2
+   beak r4 -> r1    lazy aims r1 o (row under it in the drawing 171 q4/172 q1/f/p q1/f/p q4); holds 5/9, breaks at qokeedy = qo(r1 qokar left) + ke(r3 kedar left) + e(r2 e whole) + dy(rc arkaldy right) (+7 ties): beak 14.6 places of the row; longest r1 o 5
+   beak r4 -> r1    row  aims r1 o (row under it in the drawing 171 q4/172 q1/f/p q1/f/p q4); holds 5/9, breaks at qokeedy = qo(r1 qokar left) + ke(r3 kedar left) + e(r2 e whole) + dy(rc arkaldy right) (+7 ties): beak 14.6 places of the row; longest r1 o 5
+
+line  3 [f66r.52] sign s: ykshedy chady cthdy qokees cheeo okchody chekeey chedy chckhy
+   cracks under row from the left: 6 ykshedy chady cthdy cheeo okchody chckhy
+   beak r1 -> row   lazy aims s; holds 9/9 (the whole line); longest o 9
+   beak r1 -> row   row  aims s; holds 9/9 (the whole line); longest s 9
+   beak r3 -> row   lazy aims s; holds 9/9 (the whole line); longest o 9
+   beak r3 -> row   row  aims s; holds 3/9, breaks at qokees = qok(r1 qokar left) + e(r2 e whole) + es(r3 shes right) (+3 ties): beak 4.2 places of the row; longest v 7
+   beak r4 -> row   lazy aims s; holds 9/9 (the whole line); longest o 9
+   beak r4 -> row   row  aims s; holds 9/9 (the whole line); longest o 9
+   beak r3 -> r1    lazy aims r1 s (row under it in the drawing s q2/t q2); holds 3/9, breaks at qokees = qok(r1 qokar left) + e(r2 e whole) + es(r3 shes right) (+4 ties): beak 13.0 places of the row; longest r1 o 3
+   beak r3 -> r1    row  aims r1 s (row under it in the drawing s q2/t q2); holds 3/9, breaks at qokees = qok(r1 qokar left) + e(r2 e whole) + es(r3 shes right) (+3 ties): beak 13.0 places of the row; longest r1 o 3
+   beak r4 -> r1    lazy aims r1 s (row under it in the drawing s q2/t q2); holds 5/9, breaks at okchody = ok(rc okeely left) + ch(r3 chedaiin left) + ody(r1 karody right) (+17 ties): beak 3.8 places of the row; longest r1 o 9
+   beak r4 -> r1    row  aims r1 s (row under it in the drawing s q2/t q2); holds 9/9 (the whole line); longest r1 o 9
+
+line  4 [f66r.53] sign sh: shdy qotedy chdy chedy qotedal chcpheor ykady dar qotey kolar
+   cracks under row from the left: 3 qotedy chdy chcpheor
+   beak r1 -> row   lazy no target (sh); longest o 10
+   beak r1 -> row   row  no target (sh); longest l 10
+   beak r3 -> row   lazy no target (sh); longest o 10
+   beak r3 -> row   row  no target (sh); longest o 10
+   beak r4 -> row   lazy no target (sh); longest l 10
+   beak r4 -> row   row  no target (sh); longest v 10
+   beak r3 -> r1    lazy no target (sh); longest r1 r 4
+   beak r3 -> r1    row  no target (sh); longest r1 d 8
+   beak r4 -> r1    lazy no target (sh); longest r1 o 6
+   beak r4 -> r1    row  no target (sh); longest r1 o 6
+
+line  5 [f66r.54] sign y: qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary
+   cracks under row from the left: 1 kodary
+   beak r1 -> row   lazy aims y; holds 8/8 (the whole line); longest o 8
+   beak r1 -> row   row  aims y; holds 8/8 (the whole line); longest o 8
+   beak r3 -> row   lazy aims y; holds 8/8 (the whole line); longest o 8
+   beak r3 -> row   row  aims y; holds 8/8 (the whole line); longest o 8
+   beak r4 -> row   lazy aims y; holds 8/8 (the whole line); longest o 8
+   beak r4 -> row   row  aims y; holds 8/8 (the whole line); longest o 8
+   beak r3 -> r1    lazy aims r1 y (row under it in the drawing s q2); holds 8/8 (the whole line); longest r1 o 8
+   beak r3 -> r1    row  aims r1 y (row under it in the drawing s q2); holds 8/8 (the whole line); longest r1 o 8
+   beak r4 -> r1    lazy aims r1 y (row under it in the drawing s q2); holds 0/8, breaks at qokeeody = qok(r1 qokar left) + eeody(r4 oteeody right): beak 32.3 places of the row; longest r1 o 1
+   beak r4 -> r1    row  aims r1 y (row under it in the drawing s q2); holds 0/8, breaks at qokeeody = qok(r1 qokar left) + eeody(r4 oteeody right): beak 32.3 places of the row; longest r1 o 1
+
+line  6 [f66r.55] sign d: ykeeody choekeey okeody chekeody qokeey dyky chctho rotaiin
+   cracks under row from the left: 3 ykeeody choekeey chctho
+   beak r1 -> row   lazy aims d; holds 8/8 (the whole line); longest o 8
+   beak r1 -> row   row  aims d; holds 4/8, breaks at qokeey = qok(r1 qokar left) + e(r2 e whole) + ey(r3 otey right) (+7 ties): beak 3.7 places of the row; longest s 8
+   beak r3 -> row   lazy aims d; holds 8/8 (the whole line); longest o 8
+   beak r3 -> row   row  aims d; holds 4/8, breaks at qokeey = qok(r1 qokar left) + e(r2 e whole) + ey(r3 otey right) (+7 ties): beak 4.9 places of the row; longest k 7
+   beak r4 -> row   lazy aims d; holds 8/8 (the whole line); longest o 8
+   beak r4 -> row   row  aims d; holds 3/8, breaks at chekeody = che(r3 chedaiin left) + k(r2 k whole) + eody(r4 oteeody right) (+7 ties): beak 3.7 places of the row; longest 171 8
+   beak r3 -> r1    lazy aims r1 d (row under it in the drawing 169v q1/m q4); holds 1/8, breaks at choekeey = ch(r3 chedaiin left) + o(rc otodaram left) + e(r2 e whole) + keey(r1 okeey right) (+119 ties): beak 0.8 places of the row; longest r1 o 1
+   beak r3 -> r1    row  aims r1 d (row under it in the drawing 169v q1/m q4); holds 4/8, breaks at qokeey = qok(r1 qokar left) + e(r2 e whole) + ey(r3 otey right) (+7 ties): beak 28.2 places of the row; longest r1 r 8
+   beak r4 -> r1    lazy aims r1 d (row under it in the drawing 169v q1/m q4); holds 5/8, breaks at dyky = dy(r1 dshdy right) + ky(r4 sheky right) (+2 ties): beak 1.0 places of the row; longest r1 o 8
+   beak r4 -> r1    row  aims r1 d (row under it in the drawing 169v q1/m q4); holds 5/8, breaks at dyky = dy(r1 dshdy right) + ky(r4 sheky right) (+2 ties): beak 1.0 places of the row; longest r1 o 8
+
+line  7 [f66r.56] sign o: dsheol okaiin sheodaiin
+   cracks under row from the left: 0 
+   beak r1 -> row   lazy aims o; holds 3/3 (the whole line); longest o 3
+   beak r1 -> row   row  aims o; holds 3/3 (the whole line); longest o 3
+   beak r3 -> row   lazy aims o; holds 3/3 (the whole line); longest o 3
+   beak r3 -> row   row  aims o; holds 3/3 (the whole line); longest o 3
+   beak r4 -> row   lazy aims o; holds 3/3 (the whole line); longest o 3
+   beak r4 -> row   row  aims o; holds 3/3 (the whole line); longest o 3
+   beak r3 -> r1    lazy aims r1 o (row under it in the drawing 171 q4/172 q1/f/p q1/f/p q4); holds 0/3, breaks at dsheol = dsh(r1 dshdy left) + eol(r3 lkeeol right): beak 4.9 places of the row; longest r1 o 0
+   beak r3 -> r1    row  aims r1 o (row under it in the drawing 171 q4/172 q1/f/p q1/f/p q4); holds 0/3, breaks at dsheol = dsh(r1 dshdy left) + eol(r3 lkeeol right): beak 4.9 places of the row; longest r1 o 0
+   beak r4 -> r1    lazy aims r1 o (row under it in the drawing 171 q4/172 q1/f/p q1/f/p q4); holds 3/3 (the whole line); longest r1 o 3
+   beak r4 -> r1    row  aims r1 o (row under it in the drawing 171 q4/172 q1/f/p q1/f/p q4); holds 3/3 (the whole line); longest r1 o 3
+
+line  8 [f66r.57] sign f: tocpheey dol kaody qokeody qokshy qopaiin dair yko das okyd
+   cracks under row from the left: 4 tocpheey qokshy yko okyd
+   beak r1 -> row   lazy aims f; holds 5/10, breaks at qopaiin = qo(r1 qokar left) + p(r2 p whole) + aiin(r3 daiin right) (+9 ties): beak 0.9 places of the row; longest x 10
+   beak r1 -> row   row  aims f; holds 5/10, breaks at qopaiin = qo(r1 qokar left) + p(r2 p whole) + aiin(r3 daiin right) (+9 ties): beak 0.9 places of the row; longest x 10
+   beak r3 -> row   lazy aims f; holds 10/10 (the whole line); longest o 10
+   beak r3 -> row   row  aims f; holds 10/10 (the whole line); longest o 10
+   beak r4 -> row   lazy aims f; holds 10/10 (the whole line); longest o 10
+   beak r4 -> row   row  aims f; holds 10/10 (the whole line); longest o 10
+   beak r3 -> r1    lazy aims r1 f (row under it in the drawing 172 q1/e q1); holds 10/10 (the whole line); longest r1 o 10
+   beak r3 -> r1    row  aims r1 f (row under it in the drawing 172 q1/e q1); holds 10/10 (the whole line); longest r1 o 10
+   beak r4 -> r1    lazy aims r1 f (row under it in the drawing 172 q1/e q1); holds 2/10, breaks at kaody = ka(r1 karody left) + ody(r4 oteeody right): beak 30.1 places of the row; longest r1 o 2
+   beak r4 -> r1    row  aims r1 f (row under it in the drawing 172 q1/e q1); holds 2/10, breaks at kaody = ka(r1 karody left) + ody(r4 oteeody right): beak 30.1 places of the row; longest r1 o 2
+
+line  9 [f66r.58] sign @169;: dsholdaiir dalky shky qoky shekair choty dar okeey shdy ykol
+   cracks under row from the left: 2 choty ykol
+   beak r1 -> row   lazy aims 169v; holds 10/10 (the whole line); longest o 10
+   beak r1 -> row   row  aims 169v; holds 2/10, breaks at shky = shk(r1 shkeal left) + y(r2 y whole) (+3 ties): beak 2.6 places of the row; longest x 3
+   beak r3 -> row   lazy aims 169v; holds 10/10 (the whole line); longest o 10
+   beak r3 -> row   row  aims 169v; holds 10/10 (the whole line); longest 169v 10
+   beak r4 -> row   lazy aims 169v; holds 10/10 (the whole line); longest o 10
+   beak r4 -> row   row  aims 169v; holds 4/10, breaks at shekair = shek(r4 sheky left) + ai(r3 aiin left) + r(r2 r whole) (+3 ties): beak 5.0 places of the row; longest o 10
+   beak r3 -> r1    lazy no target (@169;); longest r1 o 0
+   beak r3 -> r1    row  no target (@169;); longest r1 o 0
+   beak r4 -> r1    lazy no target (@169;); longest r1 o 0
+   beak r4 -> r1    row  no target (@169;); longest r1 o 0
+
+line 10 [f66r.59] sign x: qocheky shcthy dalal shedy chetar sheod shokaiir chckhey dard
+   cracks under row from the left: 3 shcthy shokaiir chckhey
+   beak r1 -> row   lazy aims x; holds 9/9 (the whole line); longest o 9
+   beak r1 -> row   row  aims x; holds 9/9 (the whole line); longest o 9
+   beak r3 -> row   lazy aims x; holds 9/9 (the whole line); longest o 9
+   beak r3 -> row   row  aims x; holds 9/9 (the whole line); longest o 9
+   beak r4 -> row   lazy aims x; holds 9/9 (the whole line); longest o 9
+   beak r4 -> row   row  aims x; holds 9/9 (the whole line); longest o 9
+   beak r3 -> r1    lazy no target (x); longest r1 o 0
+   beak r3 -> r1    row  no target (x); longest r1 o 0
+   beak r4 -> r1    lazy no target (x); longest r1 o 0
+   beak r4 -> r1    row  no target (x); longest r1 o 0
+
+line 11 [f66r.60] sign air: shor sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
+   cracks under row from the left: 3 shor sholdy qopchy
+   beak r1 -> row   lazy no target (air); longest x 9
+   beak r1 -> row   row  no target (air); longest s 9
+   beak r3 -> row   lazy no target (air); longest o 9
+   beak r3 -> row   row  no target (air); longest o 6
+   beak r4 -> row   lazy no target (air); longest o 9
+   beak r4 -> row   row  no target (air); longest o 9
+   beak r3 -> r1    lazy no target (air); longest r1 o 3
+   beak r3 -> r1    row  no target (air); longest r1 o 3
+   beak r4 -> r1    lazy no target (air); longest r1 m 8
+   beak r4 -> r1    row  no target (air); longest r1 o 8
+
+line 12 [f66r.61] sign d: qokchey qokaiir cheky daly daiin dalshedy chedy lkarol okedy
+   cracks under row from the left: 0 
+   beak r1 -> row   lazy aims d; holds 9/9 (the whole line); longest o 9
+   beak r1 -> row   row  aims d; holds 9/9 (the whole line); longest o 9
+   beak r3 -> row   lazy aims d; holds 9/9 (the whole line); longest o 9
+   beak r3 -> row   row  aims d; holds 6/9, breaks at chedy = ched(r3 chedaiin left) + y(r2 y whole) (+3 ties): beak 1.4 places of the row; longest o 9
+   beak r4 -> row   lazy aims d; holds 9/9 (the whole line); longest o 9
+   beak r4 -> row   row  aims d; holds 9/9 (the whole line); longest o 9
+   beak r3 -> r1    lazy aims r1 d (row under it in the drawing 169v q1/m q4); holds 0/9, breaks at qokchey = qok(r1 qokar left) + chey(r3 ofchey right): beak 30.5 places of the row; longest r1 o 0
+   beak r3 -> r1    row  aims r1 d (row under it in the drawing 169v q1/m q4); holds 0/9, breaks at qokchey = qok(r1 qokar left) + chey(r3 ofchey right): beak 30.5 places of the row; longest r1 o 0
+   beak r4 -> r1    lazy aims r1 d (row under it in the drawing 169v q1/m q4); holds 5/9, breaks at dalshedy = dal(rc olkeedal right) + she(r3 shes left) + dy(r1 dshdy right) (+19 ties): beak 0.9 places of the row; longest r1 o 9
+   beak r4 -> r1    row  aims r1 d (row under it in the drawing 169v q1/m q4); holds 5/9, breaks at dalshedy = dal(rc olkeedal right) + she(r3 shes left) + dy(r1 dshdy right) (+19 ties): beak 0.9 places of the row; longest r1 o 9
+
+line 13 [f66r.62] sign sh: ol cheeky daiir chky axor akar sh y daiin
+   cracks under row from the left: 4 chky axor akar sh
+   beak r1 -> row   lazy no target (sh); longest o 9
+   beak r1 -> row   row  no target (sh); longest o 9
+   beak r3 -> row   lazy no target (sh); longest o 9
+   beak r3 -> row   row  no target (sh); longest o 9
+   beak r4 -> row   lazy no target (sh); longest o 9
+   beak r4 -> row   row  no target (sh); longest o 9
+   beak r3 -> r1    lazy no target (sh); longest r1 o 9
+   beak r3 -> r1    row  no target (sh); longest r1 o 9
+   beak r4 -> r1    lazy no target (sh); longest r1 o 9
+   beak r4 -> r1    row  no target (sh); longest r1 o 9
+
+line 14 [f66r.63] sign y: pchof sholfosdaiin qotar otalor fchedys chedy dar odair ofaram
+   cracks under row from the left: 2 sholfosdaiin fchedys
+   beak r1 -> row   lazy aims y; holds 9/9 (the whole line); longest o 9
+   beak r1 -> row   row  aims y; holds 2/9, breaks at qotar = qo(r1 qokar left) + t(r2 t whole) + ar(rc aralarar left) (+43 ties): beak 6.3 places of the row; longest m 9
+   beak r3 -> row   lazy aims y; holds 9/9 (the whole line); longest o 9
+   beak r3 -> row   row  aims y; holds 7/9, breaks at odair = od(r3 okeeod right) + ai(r4 aiin left) + r(r2 r whole) (+3 ties): beak 6.4 places of the row; longest o 7
+   beak r4 -> row   lazy aims y; holds 9/9 (the whole line); longest o 9
+   beak r4 -> row   row  aims y; holds 9/9 (the whole line); longest 170 9
+   beak r3 -> r1    lazy aims r1 y (row under it in the drawing s q2); holds 0/9, breaks at pchof = pch(r1 pchchy left) + of(r3 ofchey left): beak 1.2 places of the row; longest r1 o 0
+   beak r3 -> r1    row  aims r1 y (row under it in the drawing s q2); holds 0/9, breaks at pchof = pch(r1 pchchy left) + of(r3 ofchey left): beak 1.2 places of the row; longest r1 o 0
+   beak r4 -> r1    lazy aims r1 y (row under it in the drawing s q2); holds 9/9 (the whole line); longest r1 o 9
+   beak r4 -> r1    row  aims r1 y (row under it in the drawing s q2); holds 9/9 (the whole line); longest r1 o 9
+
+line 15 [f66r.64] sign f: dalcheeeky sheol dairody chekchy shed ykesho l lor sheor cheal
+   cracks under row from the left: 1 ykesho
+   beak r1 -> row   lazy aims f; holds 10/10 (the whole line); longest r 10
+   beak r1 -> row   row  aims f; holds 3/10, breaks at chekchy = che(r3 chedaiin left) + k(r2 k whole) + chy(r1 pchchy right) (+7 ties): beak 5.2 places of the row; longest r 3
+   beak r3 -> row   lazy aims f; holds 10/10 (the whole line); longest o 10
+   beak r3 -> row   row  aims f; holds 3/10, breaks at chekchy = che(r3 chedaiin left) + k(r2 k whole) + chy(r1 pchchy right) (+7 ties): beak 2.6 places of the row; longest e 9
+   beak r4 -> row   lazy aims f; holds 0/10, breaks at dalcheeeky = dal(r1 ddal right) + che(r3 chedaiin left) + e(r2 e whole) + eky(r4 sheky right) (+15 ties): beak 1.8 places of the row; longest t 10
+   beak r4 -> row   row  aims f; holds 0/10, breaks at dalcheeeky = dal(r1 ddal right) + che(r3 chedaiin left) + e(r2 e whole) + eky(r4 sheky right) (+15 ties): beak 1.8 places of the row; longest t 10
+   beak r3 -> r1    lazy aims r1 f (row under it in the drawing 172 q1/e q1); holds 0/10, breaks at dalcheeeky = dal(r1 ddal right) + che(r3 chedaiin left) + e(r2 e whole) + eky(r4 sheky right) (+15 ties): beak 5.3 places of the row; longest r1 o 0
+   beak r3 -> r1    row  aims r1 f (row under it in the drawing 172 q1/e q1); holds 0/10, breaks at dalcheeeky = dal(r1 ddal right) + che(r3 chedaiin left) + e(r2 e whole) + eky(r4 sheky right) (+15 ties): beak 5.3 places of the row; longest r1 o 0
+   beak r4 -> r1    lazy aims r1 f (row under it in the drawing 172 q1/e q1); holds 0/10, breaks at dalcheeeky = dal(r1 ddal right) + che(r3 chedaiin left) + e(r2 e whole) + eky(r4 sheky right) (+15 ties): beak 20.3 places of the row; longest r1 o 10
+   beak r4 -> r1    row  aims r1 f (row under it in the drawing 172 q1/e q1); holds 0/10, breaks at dalcheeeky = dal(r1 ddal right) + che(r3 chedaiin left) + e(r2 e whole) + eky(r4 sheky right) (+15 ties): beak 20.3 places of the row; longest r1 o 10
+
+line 16 [f66r.65] sign f: dorshedy okar shedy kcheody chxar daly fchdar cheor aly ry
+   cracks under row from the left: 3 chxar fchdar ry
+   beak r1 -> row   lazy aims f; holds 10/10 (the whole line); longest o 10
+   beak r1 -> row   row  aims f; holds 10/10 (the whole line); longest o 10
+   beak r3 -> row   lazy aims f; holds 10/10 (the whole line); longest o 10
+   beak r3 -> row   row  aims f; holds 10/10 (the whole line); longest o 10
+   beak r4 -> row   lazy aims f; holds 10/10 (the whole line); longest o 10
+   beak r4 -> row   row  aims f; holds 0/10, breaks at dorshedy = d(r2 d whole) + or(rc ocfhor right) + she(r3 shes left) + dy(r1 dshdy right) (+55 ties): beak 1.0 places of the row; longest o 10
+   beak r3 -> r1    lazy aims r1 f (row under it in the drawing 172 q1/e q1); holds 10/10 (the whole line); longest r1 o 10
+   beak r3 -> r1    row  aims r1 f (row under it in the drawing 172 q1/e q1); holds 10/10 (the whole line); longest r1 o 10
+   beak r4 -> r1    lazy aims r1 f (row under it in the drawing 172 q1/e q1); holds 0/10, breaks at dorshedy = d(r2 d whole) + or(rc ocfhor right) + she(r3 shes left) + dy(r1 dshdy right) (+79 ties): beak 4.1 places of the row; longest r1 o 10
+   beak r4 -> r1    row  aims r1 f (row under it in the drawing 172 q1/e q1); holds 0/10, breaks at dorshedy = d(r2 d whole) + or(rc ocfhor right) + she(r3 shes left) + dy(r1 dshdy right) (+55 ties): beak 4.1 places of the row; longest r1 o 10
+
+line 17 [f66r.66] sign y: shor shckheody dal shedy qokor al shes
+   cracks under row from the left: 2 shor shckheody
+   beak r1 -> row   lazy aims y; holds 7/7 (the whole line); longest o 7
+   beak r1 -> row   row  aims y; holds 7/7 (the whole line); longest o 7
+   beak r3 -> row   lazy aims y; holds 7/7 (the whole line); longest o 7
+   beak r3 -> row   row  aims y; holds 7/7 (the whole line); longest o 7
+   beak r4 -> row   lazy aims y; holds 7/7 (the whole line); longest o 7
+   beak r4 -> row   row  aims y; holds 7/7 (the whole line); longest o 7
+   beak r3 -> r1    lazy aims r1 y (row under it in the drawing s q2); holds 7/7 (the whole line); longest r1 o 7
+   beak r3 -> r1    row  aims r1 y (row under it in the drawing s q2); holds 7/7 (the whole line); longest r1 o 7
+   beak r4 -> r1    lazy aims r1 y (row under it in the drawing s q2); holds 7/7 (the whole line); longest r1 o 7
+   beak r4 -> r1    row  aims r1 y (row under it in the drawing s q2); holds 7/7 (the whole line); longest r1 o 7
+
+line 18 [f66r.67] sign o+d: psheody cfhol shofol okeody qokaldy ytarody shedy shedy dair
+   cracks under row from the left: 2 cfhol shofol
+   beak r1 -> row   lazy aims o; holds 9/9 (the whole line); longest o 9
+   beak r1 -> row   row  aims o; holds 9/9 (the whole line); longest o 9
+   beak r3 -> row   lazy aims o; holds 9/9 (the whole line); longest o 9
+   beak r3 -> row   row  aims o; holds 9/9 (the whole line); longest o 9
+   beak r4 -> row   lazy aims o; holds 9/9 (the whole line); longest o 9
+   beak r4 -> row   row  aims o; holds 4/9, breaks at qokaldy = qoka(r1 qokar left) + l(r2 l whole) + dy(rc arkaldy right) (+7 ties): beak 4.1 places of the row; longest 169v 9
+   beak r3 -> r1    lazy aims r1 o (row under it in the drawing 171 q4/172 q1/f/p q1/f/p q4); holds 5/9, breaks at ytarody = yt(r1 yty left) + aro(r3 aros left) + dy(rc arkaldy right) (+3 ties): beak 8.7 places of the row; longest r1 y 9
+   beak r3 -> r1    row  aims r1 o (row under it in the drawing 171 q4/172 q1/f/p q1/f/p q4); holds 5/9, breaks at ytarody = yt(r1 yty left) + aro(r3 aros left) + dy(rc arkaldy right) (+3 ties): beak 8.7 places of the row; longest r1 y 9
+   beak r4 -> r1    lazy aims r1 o (row under it in the drawing 171 q4/172 q1/f/p q1/f/p q4); holds 4/9, breaks at qokaldy = qoka(r1 qokar left) + l(r2 l whole) + dy(rc arkaldy right) (+19 ties): beak 13.6 places of the row; longest r1 r 5
+   beak r4 -> r1    row  aims r1 o (row under it in the drawing 171 q4/172 q1/f/p q1/f/p q4); holds 4/9, breaks at qokaldy = qoka(r1 qokar left) + l(r2 l whole) + dy(rc arkaldy right) (+7 ties): beak 13.6 places of the row; longest r1 r 5
+
+line 19 [f66r.68] sign s: sair ol daiin daiin dal dol cheody dairaly dairal dolar shy dor
+   cracks under row from the left: 1 shy
+   beak r1 -> row   lazy aims s; holds 12/12 (the whole line); longest o 12
+   beak r1 -> row   row  aims s; holds 0/12, breaks at sair = sai(r1 saiin left) + r(r2 r whole) (+3 ties): beak 6.4 places of the row; longest v 12
+   beak r3 -> row   lazy aims s; holds 12/12 (the whole line); longest o 12
+   beak r3 -> row   row  aims s; holds 12/12 (the whole line); longest o 12
+   beak r4 -> row   lazy aims s; holds 12/12 (the whole line); longest o 12
+   beak r4 -> row   row  aims s; holds 12/12 (the whole line); longest o 12
+   beak r3 -> r1    lazy aims r1 s (row under it in the drawing s q2/t q2); holds 12/12 (the whole line); longest r1 o 12
+   beak r3 -> r1    row  aims r1 s (row under it in the drawing s q2/t q2); holds 12/12 (the whole line); longest r1 o 12
+   beak r4 -> r1    lazy aims r1 s (row under it in the drawing s q2/t q2); holds 12/12 (the whole line); longest r1 o 12
+   beak r4 -> r1    row  aims r1 s (row under it in the drawing s q2/t q2); holds 12/12 (the whole line); longest r1 o 12
+
+line 20 [f66r.69] sign f: tosheo qokaldy oky ol kcheeky qoky dary okees oly
+   cracks under row from the left: 1 tosheo
+   beak r1 -> row   lazy aims f; holds 9/9 (the whole line); longest o 9
+   beak r1 -> row   row  aims f; holds 1/9, breaks at qokaldy = qoka(r1 qokar left) + l(r2 l whole) + dy(rc arkaldy right) (+7 ties): beak 7.1 places of the row; longest o 5
+   beak r3 -> row   lazy aims f; holds 9/9 (the whole line); longest o 9
+   beak r3 -> row   row  aims f; holds 9/9 (the whole line); longest o 9
+   beak r4 -> row   lazy aims f; holds 9/9 (the whole line); longest o 9
+   beak r4 -> row   row  aims f; holds 1/9, breaks at qokaldy = qoka(r1 qokar left) + l(r2 l whole) + dy(rc arkaldy right) (+7 ties): beak 0.0 places of the row; longest 169v 4
+   beak r3 -> r1    lazy aims r1 f (row under it in the drawing 172 q1/e q1); holds 9/9 (the whole line); longest r1 o 9
+   beak r3 -> r1    row  aims r1 f (row under it in the drawing 172 q1/e q1); holds 9/9 (the whole line); longest r1 o 9
+   beak r4 -> r1    lazy aims r1 f (row under it in the drawing 172 q1/e q1); holds 1/9, breaks at qokaldy = qoka(r1 qokar left) + l(r2 l whole) + dy(rc arkaldy right) (+19 ties): beak 22.2 places of the row; longest r1 r 9
+   beak r4 -> r1    row  aims r1 f (row under it in the drawing 172 q1/e q1); holds 1/9, breaks at qokaldy = qoka(r1 qokar left) + l(r2 l whole) + dy(rc arkaldy right) (+7 ties): beak 22.2 places of the row; longest r1 r 9
+
+line 21 [f66r.70] sign c: todeeey keody chdy keody shedy shekeefy chdy sheol shol kedy daly
+   cracks under row from the left: 5 todeeey chdy shekeefy chdy shol
+   beak r1 -> row   lazy aims e; holds 11/11 (the whole line); longest o 11
+   beak r1 -> row   row  aims e; holds 11/11 (the whole line); longest o 11
+   beak r3 -> row   lazy aims e; holds 11/11 (the whole line); longest o 11
+   beak r3 -> row   row  aims e; holds 9/11, breaks at kedy = ked(r3 kedar left) + y(r2 y whole) (+3 ties): beak 3.1 places of the row; longest t 11
+   beak r4 -> row   lazy aims e; holds 11/11 (the whole line); longest o 11
+   beak r4 -> row   row  aims e; holds 11/11 (the whole line); longest o 11
+   beak r3 -> r1    lazy no target (c); longest r1 o 0
+   beak r3 -> r1    row  no target (c); longest r1 o 11
+   beak r4 -> r1    lazy no target (c); longest r1 f 11
+   beak r4 -> r1    row  no target (c); longest r1 o 11
+
+line 22 [f66r.71] sign @172;: raiir cheol kal sheody chcthedy dal shol qokeody chody kechody
+   cracks under row from the left: 4 chcthedy shol chody kechody
+   beak r1 -> row   lazy aims 172; holds 9/10, breaks at kechody = k(r1 karody left) + e(r2 e whole) + ch(r3 chedaiin left) + ody(r4 oteeody right) (+31 ties): beak 1.6 places of the row; longest l 10
+   beak r1 -> row   row  aims 172; holds 0/10, breaks at raiir = saii(r1 saiin left) + r(r2 r whole) (+3 ties): beak 3.5 places of the row; longest r 10
+   beak r3 -> row   lazy aims 172; holds 10/10 (the whole line); longest o 10
+   beak r3 -> row   row  aims 172; holds 10/10 (the whole line); longest o 10
+   beak r4 -> row   lazy aims 172; holds 10/10 (the whole line); longest x 10
+   beak r4 -> row   row  aims 172; holds 10/10 (the whole line); longest o 10
+   beak r3 -> r1    lazy no target (@172;); longest r1 l 10
+   beak r3 -> r1    row  no target (@172;); longest r1 o 10
+   beak r4 -> r1    lazy no target (@172;); longest r1 o 7
+   beak r4 -> r1    row  no target (@172;); longest r1 o 7
+
+line 23 [f66r.72] sign x: sshedy oteedy ykeeody sheocthy ol ld lshedy chokeey chekey chey
+   cracks under row from the left: 4 ykeeody sheocthy ld chokeey
+   beak r1 -> row   lazy aims x; holds 10/10 (the whole line); longest o 10
+   beak r1 -> row   row  aims x; holds 10/10 (the whole line); longest o 10
+   beak r3 -> row   lazy aims x; holds 10/10 (the whole line); longest o 10
+   beak r3 -> row   row  aims x; holds 10/10 (the whole line); longest o 10
+   beak r4 -> row   lazy aims x; holds 10/10 (the whole line); longest o 10
+   beak r4 -> row   row  aims x; holds 10/10 (the whole line); longest o 10
+   beak r3 -> r1    lazy no target (x); longest r1 l 8
+   beak r3 -> r1    row  no target (x); longest r1 o 8
+   beak r4 -> r1    lazy no target (x); longest r1 o 1
+   beak r4 -> r1    row  no target (x); longest r1 o 1
+
+line 24 [f66r.73] sign t+o: ysheeod qoteeod qotol qoky chckhedy shey dcheol cheky cheo dor
+   cracks under row from the left: 1 chckhedy
+   beak r1 -> row   lazy aims t; holds 10/10 (the whole line); longest o 10
+   beak r1 -> row   row  aims t; holds 3/10, breaks at qoky = qok(r1 qokar left) + y(r2 y whole) (+3 ties): beak 2.9 places of the row; longest m 3
+   beak r3 -> row   lazy aims t; holds 10/10 (the whole line); longest o 10
+   beak r3 -> row   row  aims t; holds 0/10, breaks at ysheeod = y(r2 y whole) + she(r1 sher left) + eod(r3 okeeod right) (+7 ties): beak 5.9 places of the row; longest o 8
+   beak r4 -> row   lazy aims t; holds 10/10 (the whole line); longest o 10
+   beak r4 -> row   row  aims t; holds 10/10 (the whole line); longest o 10
+   beak r3 -> r1    lazy no target (t+o); longest r1 o 1
+   beak r3 -> r1    row  no target (t+o); longest r1 o 1
+   beak r4 -> r1    lazy no target (t+o); longest r1 o 10
+   beak r4 -> r1    row  no target (t+o); longest r1 o 10
+
+line 25 [f66r.74] sign @195;: ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam
+   cracks under row from the left: 1 tolchedy
+   beak r1 -> row   lazy aims 172; holds 9/9 (the whole line); longest o 9
+   beak r1 -> row   row  aims 172; holds 6/9, breaks at qoky = qok(r1 qokar left) + y(r2 y whole) (+3 ties): beak 4.2 places of the row; longest s 9
+   beak r3 -> row   lazy aims 172; holds 9/9 (the whole line); longest o 9
+   beak r3 -> row   row  aims 172; holds 3/9, breaks at oteochey = ote(r1 otey left) + o(r2 o whole) + chey(r3 ofchey right) (+7 ties): beak 5.6 places of the row; longest o 3
+   beak r4 -> row   lazy aims 172; holds 9/9 (the whole line); longest o 9
+   beak r4 -> row   row  aims 172; holds 9/9 (the whole line); longest o 9
+   beak r3 -> r1    lazy no target (@195;); longest r1 o 9
+   beak r3 -> r1    row  no target (@195;); longest r1 o 9
+   beak r4 -> r1    lazy no target (@195;); longest r1 o 9
+   beak r4 -> r1    row  no target (@195;); longest r1 o 9
+
+line 26 [f66r.75] sign l+r: tcheo sheor oteody lpchees ol ar alkey otey ltsholy shecthy rol
+   cracks under row from the left: 4 tcheo lpchees ltsholy shecthy
+   beak r1 -> row   lazy aims l; holds 3/11, breaks at lpchees = l(rc olkeedal right) + pch(r1 pchchy left) + e(r2 e whole) + es(r3 shes right) (+31 ties): beak 2.3 places of the row; longest 169v 11
+   beak r1 -> row   row  aims l; holds 11/11 (the whole line); longest o 11
+   beak r3 -> row   lazy aims l; holds 3/11, breaks at lpchees = l(rc olkeedal right) + pch(r1 pchchy left) + e(r2 e whole) + es(r3 shes right) (+31 ties): beak 4.0 places of the row; longest v 11
+   beak r3 -> row   row  aims l; holds 10/11, breaks at rol = ro(r3 daro right) + l(r2 l whole) (+3 ties): beak 0.5 places of the row; longest d 11
+   beak r4 -> row   lazy aims l; holds 8/11, breaks at ltsholy = l(ro dairal right) + t(r2 t whole) + sh(r3 shes left) + ol(rc olkeedal left) + y(r1 saly right) (+11 ties): beak 3.0 places of the row; longest x 11
+   beak r4 -> row   row  aims l; holds 11/11 (the whole line); longest o 11
+   beak r3 -> r1    lazy aims r1 l (row under it in the drawing f/p q4/s q1); holds 3/11, breaks at lpchees = l(rc olkeedal right) + pch(r1 pchchy left) + e(r2 e whole) + es(r3 shes right) (+31 ties): beak 15.9 places of the row; longest r1 s 8
+   beak r3 -> r1    row  aims r1 l (row under it in the drawing f/p q4/s q1); holds 11/11 (the whole line); longest r1 o 11
+   beak r4 -> r1    lazy aims r1 l (row under it in the drawing f/p q4/s q1); holds 3/11, breaks at lpchees = l(rc olkeedal right) + pch(r1 pchchy left) + e(r2 e whole) + es(r3 shes right) (+31 ties): beak 4.4 places of the row; longest r1 o 8
+   beak r4 -> r1    row  aims r1 l (row under it in the drawing f/p q4/s q1); holds 11/11 (the whole line); longest r1 o 11
+
+line 27 [f66r.76] sign t: daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
+   cracks under row from the left: 3 qocthedy shcthy otchdy
+   beak r1 -> row   lazy aims t; holds 3/9, breaks at qokedy = qok(r1 qokar left) + e(r2 e whole) + dy(rc arkaldy right) (+7 ties): beak 1.1 places of the row; longest s 9
+   beak r1 -> row   row  aims t; holds 3/9, breaks at qokedy = qok(r1 qokar left) + e(r2 e whole) + dy(rc arkaldy right) (+7 ties): beak 1.1 places of the row; longest s 9
+   beak r3 -> row   lazy aims t; holds 9/9 (the whole line); longest o 9
+   beak r3 -> row   row  aims t; holds 9/9 (the whole line); longest 169v 9
+   beak r4 -> row   lazy aims t; holds 9/9 (the whole line); longest x 9
+   beak r4 -> row   row  aims t; holds 9/9 (the whole line); longest x 9
+   beak r3 -> r1    lazy no target (t); longest r1 o 9
+   beak r3 -> r1    row  no target (t); longest r1 o 9
+   beak r4 -> r1    lazy no target (t); longest r1 o 3
+   beak r4 -> r1    row  no target (t); longest r1 o 3
+
+line 28 [f66r.77] sign -: qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
+   cracks under row from the left: 2 ykchdy chody
+   beak r1 -> row   lazy no target (no sign); longest o 10
+   beak r1 -> row   row  no target (no sign); longest o 8
+   beak r3 -> row   lazy no target (no sign); longest o 10
+   beak r3 -> row   row  no target (no sign); longest o 10
+   beak r4 -> row   lazy no target (no sign); longest o 10
+   beak r4 -> row   row  no target (no sign); longest o 10
+   beak r3 -> r1    lazy no target (no sign); longest r1 r 2
+   beak r3 -> r1    row  no target (no sign); longest r1 r 2
+   beak r4 -> r1    lazy no target (no sign); longest r1 r 10
+   beak r4 -> r1    row  no target (no sign); longest r1 r 10
+
+line 29 [f66r.78] sign o+x: dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
+   cracks under row from the left: 1 lchedy
+   beak r1 -> row   lazy aims o; holds 9/9 (the whole line); longest o 9
+   beak r1 -> row   row  aims o; holds 9/9 (the whole line); longest o 9
+   beak r3 -> row   lazy aims o; holds 9/9 (the whole line); longest o 9
+   beak r3 -> row   row  aims o; holds 8/9, breaks at lodaiin = l(r2 l whole) + od(r3 okeeod right) + aiin(r1 opaiin right) (+11 ties): beak 2.9 places of the row; longest o 8
+   beak r4 -> row   lazy aims o; holds 9/9 (the whole line); longest o 9
+   beak r4 -> row   row  aims o; holds 9/9 (the whole line); longest o 9
+   beak r3 -> r1    lazy aims r1 o (row under it in the drawing 171 q4/172 q1/f/p q1/f/p q4); holds 9/9 (the whole line); longest r1 o 9
+   beak r3 -> r1    row  aims r1 o (row under it in the drawing 171 q4/172 q1/f/p q1/f/p q4); holds 9/9 (the whole line); longest r1 o 9
+   beak r4 -> r1    lazy aims r1 o (row under it in the drawing 171 q4/172 q1/f/p q1/f/p q4); holds 9/9 (the whole line); longest r1 o 9
+   beak r4 -> r1    row  aims r1 o (row under it in the drawing 171 q4/172 q1/f/p q1/f/p q4); holds 9/9 (the whole line); longest r1 o 9
+
+line 30 [f66r.79] sign -: sheol oteey ldaiin okalchedy pchedy kody qotchedy cphedy
+   cracks under row from the left: 1 cphedy
+   beak r1 -> row   lazy no target (no sign); longest 169v 6
+   beak r1 -> row   row  no target (no sign); longest 169v 6
+   beak r3 -> row   lazy no target (no sign); longest o 8
+   beak r3 -> row   row  no target (no sign); longest 171 6
+   beak r4 -> row   lazy no target (no sign); longest x 8
+   beak r4 -> row   row  no target (no sign); longest x 8
+   beak r3 -> r1    lazy no target (no sign); longest r1 o 3
+   beak r3 -> r1    row  no target (no sign); longest r1 o 3
+   beak r4 -> r1    lazy no target (no sign); longest r1 r 6
+   beak r4 -> r1    row  no target (no sign); longest r1 r 6
+
+line 31 [f66r.80] sign p: daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
+   cracks under row from the left: 2 qoteoly shcthy
+   beak r1 -> row   lazy aims p; holds 2/9, breaks at qoteoly = qo(r1 qokar left) + teo(r4 teodar left) + l(r2 l whole) + y(r3 otey right) (+43 ties): beak 4.7 places of the row; longest o 9
+   beak r1 -> row   row  aims p; holds 8/9, breaks at dkar = dka(r1 dkals left) + r(r2 r whole) (+3 ties): beak 6.4 places of the row; longest o 9
+   beak r3 -> row   lazy aims p; holds 9/9 (the whole line); longest o 9
+   beak r3 -> row   row  aims p; holds 9/9 (the whole line); longest o 9
+   beak r4 -> row   lazy aims p; holds 9/9 (the whole line); longest o 9
+   beak r4 -> row   row  aims p; holds 9/9 (the whole line); longest o 9
+   beak r3 -> r1    lazy no target (p); longest r1 o 9
+   beak r3 -> r1    row  no target (p); longest r1 o 9
+   beak r4 -> r1    lazy no target (p); longest r1 o 9
+   beak r4 -> r1    row  no target (p); longest r1 o 9
+
+line 32 [f66r.81] sign d: lchey lkeedy chety shekaly shckhar
+   cracks under row from the left: 1 shckhar
+   beak r1 -> row   lazy aims d; holds 5/5 (the whole line); longest o 5
+   beak r1 -> row   row  aims d; holds 5/5 (the whole line); longest o 5
+   beak r3 -> row   lazy aims d; holds 5/5 (the whole line); longest o 5
+   beak r3 -> row   row  aims d; holds 0/5, breaks at lchey = l(r2 l whole) + chey(r3 ofchey right) (+3 ties): beak 7.4 places of the row; longest 169v 5
+   beak r4 -> row   lazy aims d; holds 5/5 (the whole line); longest o 5
+   beak r4 -> row   row  aims d; holds 5/5 (the whole line); longest o 5
+   beak r3 -> r1    lazy aims r1 d (row under it in the drawing 169v q1/m q4); holds 5/5 (the whole line); longest r1 o 5
+   beak r3 -> r1    row  aims r1 d (row under it in the drawing 169v q1/m q4); holds 5/5 (the whole line); longest r1 o 5
+   beak r4 -> r1    lazy aims r1 d (row under it in the drawing 169v q1/m q4); holds 3/5, breaks at shekaly = shek(r4 sheky left) + aly(r1 saly right): beak 3.5 places of the row; longest r1 m 5
+   beak r4 -> r1    row  aims r1 d (row under it in the drawing 169v q1/m q4); holds 3/5, breaks at shekaly = shek(r4 sheky left) + aly(r1 saly right): beak 3.5 places of the row; longest r1 m 5
+
+# time 105 s (one process), peak memory 104 MB
