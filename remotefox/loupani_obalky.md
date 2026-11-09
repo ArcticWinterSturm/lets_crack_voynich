@@ -20,6 +20,7 @@ Luštíme text a děláme reverse engineering postupu po krocích zpátky. Šifr
 - Se čtyřmi disky jde z jedné polohy skoro každé slovo, i jeho anomálie `ltsholy`. Slovo přitom skoro určí, kde stála nit na každém disku. Algoritmus posledního layeru je tedy v tom, jak se disky mezi slovy točí a podle čeho písař bere řez. To se teď hledá (zadání čtyři disky).
 - Metoda od 10:32 (jeho slova): anomálie je vodítko, výstup testu jsou slova, která krok napíše a která ne, kde se láme a nová hypotéza. Mezery jsou nejisté a dlouhá slova bývají dvě slitá (10:38, 10:44); měří se jen na jeho stránkách (10:58).
 - 9. 11. (Opus): lavice (`cth`, `ckh`, `cph`, `ct`, `ck`) je od teď jeden znak, který kolo nemá, a slova s ní jsou praskliny (na jeho osmi stránkách 157, L26). `cfh` stojí ve středu `ocfhor`. Čísla z obálky a niti do 9. 11. (L01, L05 až L09, I296 až I298, čtyři disky) počítala slova s lavicí jako napsatelná. L26 a L27 jsou přepočítané.
+- 9. 11. (Opus): sloupec f66r nenastavuje zobáček na začátku řádku (L28). Natočení prstence 1 proti r3 a r4 se na f66r mění každé slovo (L29). Obojí platí pro řezy `wlr`.
 
 ## Jak číst obrázky
 
@@ -60,6 +61,8 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 | L25 | O řádek níž se opisují doplňky položek řádku nad ním | Opus | padla |
 | L26 | Vynucené řezy: dvojice písmen, které kolo nemá | Fable (nápad výpisu) + Opus (výpočet) | drží |
 | L27 | Vynucené první písmeno na začátku řádku a odstavce | jeho (výklad) + Fable (míra) + Opus (výpočet) | drží |
+| L28 | Sloupec f66r jako nastavení zobáčku na začátku řádku | Opus + Fable | padla |
+| L29 | Natočení prstence 1 proti r3 a r4 se mění každé slovo | Opus + Fable | drží |
 
 ### L01 · Obálka s nití: databáze, ne cesta
 
@@ -474,6 +477,34 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 > !! (RemoteFox, 8. 11. 10:28:32, chat Fable, přepis 55f65e9a) „voynichstina insertuje _nekdy_ na zacatky radku a odstavcu pismena navic. moje teorie uplne od zacatku od doby co jsem tohle zacal videt statistikou byla ze je to nastaveni sifrovaci pomucky. … mozna to dela i uprostred vety tak ze proste ke slovu prilepi pismeno.“
 
 **Výklad (Opus):** Jeho osm stránek, slova o dvou a více písmenech bez lavice (čtení od 9. 11.): začátek odstavce 20 z 38, začátek řádku 65 z 248, uvnitř řádku 254 z 2 067, konec řádku 48 z 277. Hrubě je to proti podílu uvnitř řádku asi 7,6 a 6,7 směrodatné odchylky. Drží i po stránkách: f66r 11 z 31 začátků (0,35) proti 0,17 uvnitř řádku, f58r 16 z 35 (0,46) proti 0,17. Na f66r jsou to začátky řádků P1 `pdaiin` (`p|d`), 3 `ykshedy` a 6 `ykeeody` (`y|k`), 11 a 17 `shor` (`sh|o`), 16 `dorshedy` a 29 `dor` (`d|o`), P18 `psheody` (`p|sh`), 23 `sshedy`, 24 `ysheeod`, 32 `lchey` (`l|ch`). Na začátku odstavce začíná písmenem řady skoro každé slovo (36 z 38, galgeny `p`, `t`, `k`, `f`). Hromadění ale drží i jen mezi slovy na písmeno řady: začátek odstavce 19 z 36 (0,53), začátek řádku 55 z 180 (0,31), uvnitř řádku 140 z 936 (0,15), asi 6,4 a 5,9 směrodatné odchylky. U slov na jiné písmeno je slabé: začátek řádku 10 z 68 (0,15) proti 0,10 uvnitř. Jeho čtení „nastavení“ tím sílí a nese ho hlavně první písmeno z řady. Se znakem sloupce f66r to vazbu nemá (L23).
+
+### L28 · Sloupec f66r jako nastavení zobáčku na začátku řádku
+
+**Čí:** Opus + Fable · **stav:** padla
+
+**Tvrdí:** Znak sloupce u řádku f66r říká, kam míří zobáček otočného disku na začátku řádku (na písmeno řady nebo na značku prstence 1), a čtenář s chamtivým rozkladem z toho nastavení napíše začátek řádku.
+
+**Stojí na:** `data/results/2026-11-09_column_beak/README.md`, `data/results/2026-11-09_column_beak/f66r_column_run.txt`, `data/results/2026-11-09_column_beak/f66r_moving_run.txt`, `L23`
+
+> !! (RemoteFox, 9. 11. ~18:05, chat controllera) „nevím. asi oboje?“
+
+> !! (RemoteFox, 8. 11., přeposláno ve 12:04, chat controllera) „nastavit pro me presny uhel je tezky, nastavit zobacek na pismeno easy“
+
+**Výklad (Opus):** Test dopředu pod `1|2|3|4` a řezy `wlr`. Šest ukazatelů: zobáček r1, r3 a r4 na řadu, nit na řadě, zobáček r3 a r4 na značku prstence 1. Dvě pravidla remíz: líně, nebo jednoznaky z řady. Chamtivý rozklad zleva, zrcadlo zprava. Plant se zasazeným nastavením prošel u 10 z 12 kombinací. Verdikt mají jen ty s rozlišením a silou (0,9 až 1,0). Na rukopisu ne u všech pěti (p 0,36 / 0,83 / 0,50 / 0,58 / 0,36) a sloupec nevybírá ani první slovo řádku líp než náhodný cíl. Ne ani jako vzájemný úhel dvojice, když se nit mezi slovy hýbe (p 0,29 / 1,00 / 0,91 při síle 0,90 až 1,00). Na ř. 5 (I290) míjí zobáček r4 na `y` slovo `qokeeody` o 32 míst. Ř. 26 (`l`) a 21 (`e`) drží celý řádek, jsou to ale shody z testu totožnosti L23 vybrané po prohlédnutí, a to pod různými pravidly. Verdikt platí pro spojenou hypotézu s chamtivým rozkladem, vnitřní řezy nepokrývá.
+
+**Výklad (Fable):** Navrhla test dopředu, okno buňky, rozlišení napřed a třetí plant bez odmítání. Sloupec zůstává prasklina: trojice končící švem řady, `x` vždy za 169, 172 nebo `o` a `f`/`p` jako půlky kola jsou dál nevysvětlené. „Ne“ platí jen pro nastavení připíchnuté dvojice na začátku řádku, ne pro sloupec jako takový.
+
+### L29 · Natočení prstence 1 proti r3 a r4 se mění každé slovo
+
+**Čí:** Opus + Fable · **stav:** drží
+
+**Tvrdí:** Na f66r nevydrží žádné nastavení dvojice prstence 1 s r3 nebo r4 déle než 2 až 3 slova, ani nejlepší možné, a rukopis leží v rozsahu textu, ve kterém se dvojice nastavuje znovu před každým slovem.
+
+**Stojí na:** `data/results/2026-11-09_column_beak/floor_column_run.txt`, `data/results/2026-11-09_column_beak/plant_column_run.txt`, `data/results/2026-11-09_column_beak/README.md`
+
+**Výklad (Opus):** Pod `1|2|3|4`, řezy `wlr`, líně. Nejlepší cíl drží na rukopisu 2,06 slova (r3 proti r1) a 2,56 (r4 proti r1). Podlaha, tedy dvojice nastavená znovu před každým slovem, dává přes 10 semínek 1,94 až 3,06 a 2,06 až 2,72. Text psaný s drženou dvojicí drží 8 a víc slov, a i s písařem, který řeže jinak než chamtivý čtenář, 5 až 7. Celý řádek nedrží na rukopisu žádná dvojice. S jednoznaky z řady je rukopis po odečtu prasklin na podlaze, s 10 semínky neodlišitelný. Vzájemný úhel dvojice váže na rukopisu jen 6 až 18 % slov, takže jestli drží aspoň on, se ověřit nedá. I to je vlastnost textu pod `wlr`. Dvě čtení (s Fable): podle směru je posloupnost poloh šifrovým textem dalšího levelu a mění se, protože nese písmena. Nebo ji mění pravidlo točení, které čtenář zná (jeho autoklíč), a to je spodní vrstva. Volba je jeho. Vnitřní řezy nepokryté.
+
+**Výklad (Fable):** Navrhla podlahu, bez ní by „po pár slovech“ bylo jen slovo. Autoklíč patří do spodní vrstvy. Jemu patří obě čtení i volba.
 
 ## Co je další
 
