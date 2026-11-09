@@ -19,6 +19,7 @@ Luštíme text a děláme reverse engineering postupu po krocích zpátky. Šifr
 - Slepé místo bylo slovo ze dvou poloh niti, protože druhou polohu nic neváže. Rozhodl to on (10:09 a 10:10): dvě niti jsou totéž co pootočení prstence, točí se všechny čtyři disky, nebo tři.
 - Se čtyřmi disky jde z jedné polohy skoro každé slovo, i jeho anomálie `ltsholy`. Slovo přitom skoro určí, kde stála nit na každém disku. Algoritmus posledního layeru je tedy v tom, jak se disky mezi slovy točí a podle čeho písař bere řez. To se teď hledá (zadání čtyři disky).
 - Metoda od 10:32 (jeho slova): anomálie je vodítko, výstup testu jsou slova, která krok napíše a která ne, kde se láme a nová hypotéza. Mezery jsou nejisté a dlouhá slova bývají dvě slitá (10:38, 10:44); měří se jen na jeho stránkách (10:58).
+- 9. 11. (Opus): lavice (`cth`, `ckh`, `cph`, `ct`, `ck`) je od teď jeden znak, který kolo nemá, a slova s ní jsou praskliny (na jeho osmi stránkách 157, L26). `cfh` stojí ve středu `ocfhor`. Čísla z obálky a niti do 9. 11. (L01, L05 až L09, I296 až I298, čtyři disky) počítala slova s lavicí jako napsatelná. L26 a L27 jsou přepočítané.
 
 ## Jak číst obrázky
 
@@ -356,7 +357,7 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 
 **Stojí na:** `~/.cache/kolo_pouziti_save/four_discs_probe_f66r_run.txt`
 
-**Výklad (Opus):** Otevřené anomálie pro další krok. `sholfosdaiin` chce na r3 i ve středu dvě různé polohy.
+**Výklad (Opus):** Otevřené anomálie pro další krok. `sholfosdaiin` chce na r3 i ve středu dvě různé polohy. Od 9. 11. (lavice jako znak) je `chckhedy` nenapsatelné už proto, že kolo lavici `ckh` nemá.
 
 **Výklad (Fable):** Pod `1|2|3|4` jde pět ze šesti anomálií f66r z jedné polohy, `dolarshydor` ne; ten on čte jako tři slova (L20).
 
@@ -452,13 +453,13 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 
 **Čí:** Fable (nápad výpisu) + Opus (výpočet) · **stav:** drží
 
-**Tvrdí:** Na kole stojí 77 dvojic sousedních písmen (všechny prstence se středem a `dairal`). Kde slovo má dvojici, kterou kolo nemá, písař mezi těmi písmeny řízl v každém rozkladu. Písmeno s takovým řezem z obou stran (nebo s řezem a krajem slova) je kus o jednom znaku. To je odpověď na „proč jen jeden znak“ bez pravidla rozkladu.
+**Tvrdí:** Na kole stojí 74 dvojic sousedních písmen (všechny prstence se středem a `dairal`, lavice jako znak od 9. 11.). Kde slovo má dvojici, kterou kolo nemá, písař mezi těmi písmeny řízl v každém rozkladu. Písmeno s takovým řezem z obou stran (nebo s řezem a krajem slova) je kus o jednom znaku. To je odpověď na „proč jen jeden znak“ bez pravidla rozkladu.
 
-**Stojí na:** `~/.cache/kolo_pouziti_save/forced_cuts.py`, `~/.cache/kolo_pouziti_save/forced_cuts_run.txt`
+**Stojí na:** `~/.cache/kolo_pouziti_save/forced_cuts.py`, `~/.cache/kolo_pouziti_save/forced_cuts_lavice_run.txt`
 
 > !! (RemoteFox, 8. 11. 02:24:45, chat controllera, přepis fdd0c927) „proc tady urizne levou cast, proc tady pravou, proc tady jen jeden znak, nemusime odpovedet na vsechno, ale idealne na co nejvic“
 
-**Výklad (Opus):** Jeho osm stránek, první varianta tokenu, `?` vynechané: 805 z 2 864 slov má aspoň jeden vynucený řez, 1 014 z 10 603 dvojic uvnitř slov na kole není. Nejčastější: `l|ch` 92 (`lchedy`, `lchey`), `l|o` 72 (`lor`, `lodaiin`), `ch|d` 67 (`chdy`), `sh|o` 55 (`shor`), `k|ch` 44, `ch|a` 43 (`chap`, `chady`), `ch|k` 42, `y|k` 35 (`ykshedy`, `ykady`), `l|sh` 30 (`lshedy`). Po `ch` stojí v textu `e` 415×, `o` 139×, `d` 67×, `y` 54×, `a` 43×, `k` 42×. Na kole je `ch` skoro vždy před `e` a `o` jen uvnitř `tchor`, takže pod řezy celá, levá a pravá je i `ch|o` řez. Samo musí stát 713 písmen: `ch` 158, `l` 103, `sh` 99, `y` 96, dál `o`, `p`, `d`, `k`, `m`. Na začátku slova je jich 456, uprostřed 141, na konci 116.
+**Výklad (Opus):** Jeho osm stránek, první varianta tokenu, `?` vynechané, lavice jako znak (`main` `19d19829`). 157 slov má znak, který kolo nemá vůbec (lavice `cth`, `ckh`, `cph`, `ct`, `ck`): na začátku odstavce 1, na začátku řádku 5, uvnitř řádku 139, na konci 12. Jsou to praskliny a do počtů nejdou. Ze zbylých 2 707 slov má 736 (0,27) aspoň jeden vynucený řez, 937 z 9 823 dvojic uvnitř slov na kole není. Nejčastější: `l|ch` 92 (`lchedy`, `lchey`), `l|o` 72 (`lor`, `lodaiin`), `ch|d` 67 (`chdy`), `sh|o` 55 (`shor`), `ch|a` 43 (`chap`, `chady`), `k|ch` 43, `y|k` 35 (`ykshedy`, `ykady`), `l|sh` 29 (`lshedy`). Po `ch` stojí v textu `e` 394×, `o` 135×, `d` 67×, `y` 52×, `a` 43×, `k` 8×. Na kole je `ch` skoro vždy před `e` a `o` jen uvnitř `tchor`, takže pod řezy celá, levá a pravá je i `ch|o` řez. Samo musí stát 637 písmen: `ch` 103, `l` 102, `y` 95, `sh` 89, dál `o`, `d`, `k`, `m`, `p`. Na začátku slova je jich 387, uprostřed 134, na konci 116. Do 9. 11. se lavice rozkládala a na kole bylo 77 dvojic. Pět z nich stálo jen na rozkladu `cfh` ve středu `ocfhor` a na otvíráku (`c f`, `ch f`, `f e`, `o c`, `o ch`), nově přibyly `o|cfh` a `cfh|o`. Proto je `o|ch` nový vynucený řez (`ochor`, `shocho`) a `ch|k` klesl ze 42 na 8 (`chky`, `chkal`). Starý výpis: `forced_cuts_run.txt`.
 
 **Výklad (Fable):** Nejlepší dnešní výsledek: `l|ch`, `l|o`, `l|sh` je jeho přilepené `l` strukturně (po `l` má kolo jen `y`, `k`, `s` a konec slova). Dvojice po `ch` jsou totéž pro `ch`.
 
@@ -466,13 +467,13 @@ Nastavení se čte jako s kolem v ruce: zobáček na znak, nit přes znak. Titul
 
 **Čí:** jeho (výklad) + Fable (míra) + Opus (výpočet) · **stav:** drží
 
-**Tvrdí:** Slovo, jehož první písmeno kolo vynutí samotné (první dvojice písmen na kole není), stojí na začátku odstavce u 0,51 slov a na začátku řádku u 0,26, uvnitř řádku jen u 0,14 a na konci řádku u 0,19.
+**Tvrdí:** Slovo, jehož první písmeno kolo vynutí samotné (první dvojice písmen na kole není), stojí na začátku odstavce u 0,53 slov a na začátku řádku u 0,26, uvnitř řádku jen u 0,12 a na konci řádku u 0,17.
 
-**Stojí na:** `~/.cache/kolo_pouziti_save/forced_cuts.py`, `~/.cache/kolo_pouziti_save/forced_cuts_run.txt`, `L26`, `L18`
+**Stojí na:** `~/.cache/kolo_pouziti_save/forced_cuts.py`, `~/.cache/kolo_pouziti_save/forced_cuts_lavice_run.txt`, `L26`, `L18`
 
 > !! (RemoteFox, 8. 11. 10:28:32, chat Fable, přepis 55f65e9a) „voynichstina insertuje _nekdy_ na zacatky radku a odstavcu pismena navic. moje teorie uplne od zacatku od doby co jsem tohle zacal videt statistikou byla ze je to nastaveni sifrovaci pomucky. … mozna to dela i uprostred vety tak ze proste ke slovu prilepi pismeno.“
 
-**Výklad (Opus):** Jeho osm stránek (slova o dvou a více písmenech): začátek odstavce 20 z 39, začátek řádku 65 z 253, uvnitř řádku 317 z 2 206, konec řádku 54 z 289. Hrubě je to proti podílu uvnitř řádku asi 5 a 6,5 směrodatné odchylky. Drží i po stránkách: f66r 0,33 proti 0,20, f58r 0,46 proti 0,17. Na f66r jsou to začátky řádků P1 `pdaiin` (`p|d`), 3 `ykshedy` a 6 `ykeeody` (`y|k`), 11 a 17 `shor` (`sh|o`), 16 `dorshedy` a 29 `dor` (`d|o`), P18 `psheody` (`p|sh`), 23 `sshedy`, 24 `ysheeod`, 32 `lchey` (`l|ch`). Písmena řady jsou mezi vynucenými samostatnými prvními písmeny 0,55, mezi prvními písmeny všech slov 0,48, takže to nedělají ona. Jeho čtení „nastavení“ tím sílí: koncentruje se to na začátcích. Se znakem sloupce f66r to vazbu nemá (L23).
+**Výklad (Opus):** Jeho osm stránek, slova o dvou a více písmenech bez lavice (čtení od 9. 11.): začátek odstavce 20 z 38, začátek řádku 65 z 248, uvnitř řádku 254 z 2 067, konec řádku 48 z 277. Hrubě je to proti podílu uvnitř řádku asi 7,6 a 6,7 směrodatné odchylky. Drží i po stránkách: f66r 11 z 31 začátků (0,35) proti 0,17 uvnitř řádku, f58r 16 z 35 (0,46) proti 0,17. Na f66r jsou to začátky řádků P1 `pdaiin` (`p|d`), 3 `ykshedy` a 6 `ykeeody` (`y|k`), 11 a 17 `shor` (`sh|o`), 16 `dorshedy` a 29 `dor` (`d|o`), P18 `psheody` (`p|sh`), 23 `sshedy`, 24 `ysheeod`, 32 `lchey` (`l|ch`). Na začátku odstavce začíná písmenem řady skoro každé slovo (36 z 38, galgeny `p`, `t`, `k`, `f`). Hromadění ale drží i jen mezi slovy na písmeno řady: začátek odstavce 19 z 36 (0,53), začátek řádku 55 z 180 (0,31), uvnitř řádku 140 z 936 (0,15), asi 6,4 a 5,9 směrodatné odchylky. U slov na jiné písmeno je slabé: začátek řádku 10 z 68 (0,15) proti 0,10 uvnitř. Jeho čtení „nastavení“ tím sílí a nese ho hlavně první písmeno z řady. Se znakem sloupce f66r to vazbu nemá (L23).
 
 ## Co je další
 
