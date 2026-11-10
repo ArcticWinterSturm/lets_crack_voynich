@@ -637,7 +637,7 @@ def print_tokens(words: list[Word]) -> None:
     pieces = pieces_of(wheel_items(envelope.RINGS))
     print("\nBENCH TOKENS OF THE FOUR PAGES (letters of the wheel alphabet; J on the real wheel, rings 1-4)")
     for token in tokens_of(words):
-        values = measure(([token], pieces), random.Random(0))
+        values = measure(([token], pieces), control.streams.rng(SEED, "count, no draw"))
         print(
             f"  c{token.gallows}h  before {token.left or '-':3} after {token.right or '-':3}  J2 {int(values['J2'])} (left {int(values['J2 left'])}, right {int(values['J2 right'])})  J1 {int(values['J1'])}  J1x {int(values['J1x'])}"
         )
