@@ -2,6 +2,31 @@
 
 Základ, na kterém se zkoušejí hypotézy o kole f57v (RemoteFox 26. 10. 2026: „position-aware buffery v paměti … rotovat ty buffery posunama, akorát ne po buňkách, ale po úhlech“; „nit do středu kola, nebo pravítko, a opisovat, co je na druhé straně, a půlku z toho slova“). Prstenec je buffer položek a každá jednotka v nich nese změřený oblouk (`box.sources.wheel.glyphs`, měření `scripts/f57v_glyph_angles.py`). Disk je souvislá skupina prstenců, která se točí jako jeden kus.
 
+## Co importovat na co
+
+| chci | import | poznámka |
+|---|---|---|
+| co leží pod čarou na jednom prstenci (položka nebo mezera, znak pod čarou) | `cut.cross(ring, úhel, atom)` | úhel v nakresleném rámu prstence; z otočeného kola ho dá `Wheel.frame(ring, theta, side)` |
+| co čára z položky vyřízne | `cut.pieces(crossing, rule)`, `cut.split(crossing, rule)` | pravidlo `cut.Rule(atom, under)` se vždy jmenuje, výchozí není |
+| kde musí čára stát, aby vyřízla daný kus | `cut.where(ring, rule)` | odvozené z `cross` a `pieces`, žádný vlastní vzorec |
+| kolo s otočenými disky, nit, pravítko | `disc.Wheel(discs).rotate(d, stupně)`, `.thread(theta)`, `.ruler(theta)` | řezy po jednotkách kanonu |
+| slovo z kusů jedné čáry a při jakém otočení | `compose.pieces(wheel, sides, rule)`, `compose.placements(...)` | |
+| zobáčky, zamíření, běhy značek, tabulky pro C jádro VM2 | `geometry_vm` (`aim`, `Rotation`, `pointer`, `build_tables(..., under=…)`) | tabulka = `cut` předpočítaný pro všechna otočení; test hlídá shodu |
+| průnik, posun a slití oblouků | `arcs` | jediné místo |
+| úhel jako lidské nastavení („zobáček na `170 q4`“) | `thread.point_at`, `thread.row_place`, `thread.row_place_named` | |
+
+## Řez: jedno místo (`cut`, 10. 11. 2026)
+
+Co čára protne a co vyřízne, říká jen `box.wheel.cut`; `disc`, `compose`, `geometry_vm` i `thread` stojí na něm (do 10. 11. to každý počítal po svém a s jiným pravidlem pro znak pod čarou).
+
+- **Fakt** (`cross`): položka pod čarou nebo mezera mezi dvěma, atomy položky, atom, kterým čára prochází, kolik středů atomů už minula. Žádná volba písaře.
+- **Atom** = co čára nedělí: `GLYPH` (glyf, jak je změřený na skenu), `SIGN` (znak kola: `ch`, `sh`, `169v` jeden znak), `UNIT` (jednotka kanonu: `aiin` vcelku).
+- **Pravidlo pro atom pod čarou** (`under`): `BEFORE` jde ke kusu před čarou, `AFTER` ke kusu za čarou, `NEARER` na stranu, kde ho leží víc, `BOTH` obě možnosti jako alternativy, `SKIP` vynechá se z obou kusů (RemoteFox 8. 11.: „pokud jo, tak vynecháš znak“).
+- **Před čarou / za čarou** je ve směru čtení položky, ne vlevo / vpravo, takže to znamená totéž na obou stranách pravítka.
+- **Čára:** nit (`THREAD`) jde od středu ven, pravítko (`RULER`) přes celé kolo; zadní strana pravítka je táž čára o 180° dál (`cut.frame(theta, turn, BACK)`).
+- **Příklad** (f66r ř. 5, I290): nit středem `d` čtvrté čtvrtiny řady prochází na prstenci 1 glyfem `a` slova `qokar`. Pod `AFTER` a `NEARER` řeže `qok` | `ar`, pod `BEFORE` `qoka` | `r`, pod `SKIP` `qok` + `r`.
+- Testy `tests/box/wheel/test_cut.py`: vymyšlené úseky s kulatými čísly, fakta přečtená očima ze skenu (pásy `images/teorie/f57v_strips_q*.jpg`), vlastnosti přes každý glyf, mezeru a pravidlo, otočené disky, zobáček na znak řady, pravítko, shoda tabulek pro VM s jádrem.
+
 ## Jak to zavolat
 
 `scripts/` na `sys.path` jako u každého skriptu projektu (z kořene `PYTHONPATH=scripts`, z `data/` `PYTHONPATH=../scripts`).
@@ -62,7 +87,7 @@ Zadání `docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md`, „Požadavky 1. 
 - **Režim** `separate` / `joined` / `both` (výchozí `both`): `separate` každá položka zvlášť, `joined` běh jako jedna položka (text spojený, řez uvnitř po znacích kola jako u slova, mezera mezi dvěma položkami běhu je uvnitř běhu), `both` obě čtení jako alternativy. Každý průsečík nese obě: `Crossing.joined` (`RunCrossing` s během, `cut`, `through`, `clearance`, `margin`; `None` mimo běh) a `Crossing.readings(mode)`. Na běhu je čára, když samostatné čtení padne na jeho položku (i vzatou tolerancí) nebo do mezery mezi dvěma jeho položkami; slovo vedle běhu se za běh nikdy nevezme. Zamíření v `joined` cílí na položky mimo běhy a na běhy, v `both` na všechny položky a běhy (`targets`); `step(crossing, k, joined=True)` počítá běh jako jednu položku. Kotva zůstává položkou (`v` r1:35 míří hrotem svého `v`, `vr` je zároveň běh).
 - **Kotvy** `ANCHORS` (konfigurace, výchozí podle zadání): holé `v` u nuly r1:0 (308°), r4:1 (305°), r3:30 (292°); `vs` r1:3 (332°), `v` vedle `r` r1:35 (195°), `vo` r3:20 (173°); `v` řady r2:4, 21, 38, 55. Kotva míří jen na sousední kotouč; cíle = položky a běhy prstenců `target_rings` druhého kotouče podle režimu (`targets`; výchozí prstence 1–4, režim `both`).
 - **Průsečík** (`Crossing`): položka (místo na prstenci od 0) nebo **mezera** (`GAP` = −1, s položkami vlevo a vpravo od čáry); `clearance` ve stupních: kladná uvnitř položky (k bližšímu konci), záporná v mezeře (k bližší položce). `tolerance` (výchozí 0) dovolí mezeru užší než tolik vzít jako bližší položku; průsečík si ale nechá zápornou `clearance` (`is_gap`), takže mezera zůstává rozpoznatelná (podmínka selhání pro lavici), nikdy tiše nejbližší položka.
-- **Řez** (RemoteFox 1. 11.: „krokování po pozicích znaku nití by ti dávalo dobrý plán co nad/pod řadou za slovo rozseknout jak“): `cut` = počet znaků kola vlevo od čáry (před ní po směru hodin); znak, kterým čára prochází, jde na stranu, kde ho je víc. `through` = index znaku, kterým čára prochází (−1 = v mezeře inkoustu mezi znaky, čistý řez), `margin` = stupně k nejbližšímu středu znaku, kde by se řez překlopil (přesnost řezů ±0,1 až 0,35°, oddíl Přesnost). `Crossing.halves()` dá obě půlky.
+- **Řez** (RemoteFox 1. 11.: „krokování po pozicích znaku nití by ti dávalo dobrý plán co nad/pod řadou za slovo rozseknout jak“): `cut` = počet znaků kola vlevo od čáry (před ní po směru hodin); kam jde znak, kterým čára prochází, říká parametr `under` (výchozí `nearer` = na stranu, kde ho je víc; `before`, `after`; `meta.under` v tabulkách). `through` = index znaku, kterým čára prochází (−1 = v mezeře inkoustu mezi znaky, čistý řez), `margin` = stupně k nejbližšímu středu znaku, kde by se řez překlopil (přesnost řezů ±0,1 až 0,35°, oddíl Přesnost). `Crossing.halves()` dá obě půlky.
 - **Tahy** z libovolné položky (prstenec, místo): `thread` (týž úhel na prstenci k, `side=BACK` naproti přes střed), `above` / `below` (sousední prstenec ven / dovnitř, na pásech nad / pod), `opposite`, `step(crossing, k, joined)` (k-tá položka vpravo, k < 0 vlevo; z mezery +1 = položka vpravo od čáry, −1 vlevo; `joined` běh jako jedna položka, zastupuje ho jeho první místo), `find_sign(text, ring, fold)` (položky téhož znaku, `fold` např. `{"p": "f"}`, výchozí bez sloučení). Krok po vstupním prstenci není (RemoteFox: „žádné rot1“).
 - **Střed**: úhly jsou polární kolem `SCAN_CENTRE`; osm kružnic napasovaných na sken má střed 0,6 až 4 body vedle, což posune úhel nejvýš o 0,25° (prstenec 4), méně než přesnost řezů. Čára jde rovně přes `SCAN_CENTRE`.
 - **Hrany**: úhly se zaokrouhlují na 1e-9°, aby čára přesně na začátku položky (zamíření cíl pod hrot, ukazatel na vlastní položce) padla deterministicky dovnitř.
@@ -123,7 +148,9 @@ Režim `separate` má volby bez běhů (`12|34` 820, `12|3|4` 456 × 102 = 46 51
 
 | soubor | co dělá |
 |---|---|
-| `disc.py` | `Wheel` (rozvržení, `stacked`, `rotate`, `turn`, `at`, `ruler`, `thread`), `Cut`, `Ruler`, `LAYOUTS` |
+| `cut.py` | jádro řezu: `cross`, `Rule`, `split`, `pieces`, `where`, `frame`; vektorově `cross_many` nad `Layout` (pro tabulky) |
+| `arcs.py` | oblouky: `arc`, `holds`, `meet`, `shifted`, `gap`, `merged` |
+| `disc.py` | `Wheel` (rozvržení, `stacked`, `rotate`, `turn`, `frame`, `at`, `ruler`, `thread`), `Cut`, `Ruler`, `LAYOUTS` |
 | `compose.py` | `pieces`, `placements`, `step_between`; `Piece`, `Placement` |
 | `envelope.py` | obálka (RemoteFox 1. 11.): `index(mode, rings)` každý souvislý běh písmen každého čtení každé položky výstupních prstenců (výchozí 1–4; bez prstence 2 = řada jen vstup) → `Location` (prstenec, místo prstence od 0, položka, písmena a glyfy v položce, celá / řez, řez rodiny `a`, číslovaný znak, úhel a čtvrtina jen jako pomůcka, otvírák); `decompose(word, mode, rings)`, `decompose_spellings(...)` → `Envelope` s `Variant` (svaz kusů, čtení lavic, spojené úseky ligatur, `count()`, `fewest()`, `decompositions()` od nejlevnější pro člověka); `catalog(page, mode, rings)` pro f49v, f58r, f85r1, f66r (papír). Slovo i položka touž funkcí `unit_options` v módu `wheel` (výchozí: `sh`, `ch` a lavice s vysokým znakem znaky, jak jsou psané; lavici žádný výstupní prstenec nemá, slovo s ní se nerozloží a `Variant.off_wheel()` / `Envelope.off_wheel` ten znak jmenují), `wheel_before_9nov` (`SPLIT_MODE`, pro reprodukci: lavice jako kanon `e` X `e`, otvírák `c` = místo 16 řady + X, ligatura X `ee` / X `ch` v jednom kusu; holé `c` i jako otvírák) nebo `bench` (kanon do 1. 11.: `ch` = `ee`, `sh` = lavice); rodina `a` jeden znak, ale řez uvnitř dovolený a počítaný; žádné kotouče ani otočení. Testy `tests/box/wheel/test_envelope.py` |
 | `geometry_vm.py` | geometrie kola jako data pro VM2, vrstva 1 (oddíly „Geometrie pro VM2“ a „Tabulky pro VM2“ níž): kotvy `ANCHORS`, `aim`, `Rotation`, `pair_choices`, `rotation_count`; tahy `thread`, `above`, `below`, `opposite`, `step`, `find_sign`, `pointer` (nit / pravítko na místě řady, výchozí bod střed); `Crossing` (položka nebo mezera, řez po znacích kola, `joined` čtení běhu, `readings(mode)`); běhy `RunRule`, `runs`, `Run`, `RunCrossing`, `targets`; `build_tables` → `Tables` (`save`, `load`, `lookup`, `dense`). Příkazová řádka `python -m box.wheel.geometry_vm pointer 2 --point 0`, `runs`, `count --layout 1\|2\|34 --mode joined`, `tables out.npz --layout 12\|34 --run-gap 1.2`. Testy `tests/box/wheel/test_geometry_vm.py` |

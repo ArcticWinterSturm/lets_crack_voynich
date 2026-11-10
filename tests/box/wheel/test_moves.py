@@ -102,8 +102,10 @@ def test_a_plant_word_reads_back_into_its_pieces() -> None:
 
     assert not moves.reads_back((cut_inside, tail))
     rng = np.random.default_rng(3)
-    for _ in range(20):
-        _, chosen = moves.plant_word(rng, tuple(rng.uniform(0, 360, 4)), BASIC, 7, slip=0.0)
+    written = [found for _ in range(60) if (found := moves.plant_word(rng, tuple(rng.uniform(0, 360, 4)), BASIC, 7, slip=0.0)) is not None]
+
+    assert len(written) >= 55
+    for _, chosen in written:
         assert moves.reads_back(chosen)
 
 

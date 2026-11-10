@@ -408,3 +408,43 @@ def test_line_5_of_f66r_the_thread_through_d_of_quarter_4_and_the_rule():
     assert ("before", "qok") in texts(cut.pieces(crossing, cut.Rule(cut.GLYPH, cut.AFTER)))
     assert ("before", "qoka") in texts(cut.pieces(crossing, cut.Rule(cut.GLYPH, cut.BEFORE)))
     assert texts(cut.pieces(crossing, cut.Rule(cut.GLYPH, cut.SKIP))) == [("whole", "qokar"), ("before", "qok"), ("after", "r")]
+
+
+@pytest.mark.parametrize("under", (cut.NEARER, cut.BEFORE, cut.AFTER))
+def test_the_tables_for_the_vm_say_what_cut_says(under):
+    """
+    Every turn of the inner disc of 12|34, every place of the row, both sides of the ruler: the item, the sign under
+    the line and the number of signs before it in the tables are those of cut.cross and cut.split.
+    """
+    from box.wheel import geometry_vm
+
+    tables = geometry_vm.build_tables("12|34", mode=geometry_vm.SEPARATE, under=under)
+    rule = cut.Rule(cut.SIGN, under)
+    row = [row_middle(place) for place in range(data.ROW_ITEMS)]
+
+    assert tables.meta["under"] == under
+    for ring in (3, 4):
+        turns = tables.arrays[f"ring{ring}_turn"]
+        shape = (len(turns), data.ROW_ITEMS, 2)
+        angles = (np.array(row)[None, :, None] - turns[:, None, None] + 180.0 * np.arange(2)[None, None, :]).ravel()
+        expected = cut.crossings(ring, angles, cut.SIGN)
+        item = tables.arrays[f"ring{ring}_item"].reshape(-1)
+        through = tables.arrays[f"ring{ring}_through"].reshape(-1)
+        before = tables.arrays[f"ring{ring}_cut"].reshape(-1)
+
+        assert tables.arrays[f"ring{ring}_item"].shape == shape
+        for index, crossing in enumerate(expected):
+            assert item[index] == crossing.place
+            if crossing.item is None:
+                continue
+            (way,) = cut.split(crossing, rule)
+            assert before[index] == way.before, f"ring {ring} entry {index}"
+            assert through[index] == (crossing.on[0] if crossing.on[0] != crossing.on[1] else -1)
+
+
+def test_the_tables_refuse_a_rule_that_gives_two_cuts_or_drops_a_sign():
+    from box.wheel import geometry_vm
+
+    for under in (cut.BOTH, cut.SKIP):
+        with pytest.raises(ValueError):
+            geometry_vm.crossing_at(1, 226.0, under=under)

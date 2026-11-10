@@ -74,6 +74,7 @@ import numpy as np
 from pathlib import Path
 from dataclasses import dataclass
 
+from box.wheel import cut
 from box.wheel import disc
 from box.sources import wheel as data
 
@@ -90,6 +91,7 @@ NO_RUN = -1
 MARK = "mark"
 DEFAULT_POINT = 0.5
 DEFAULT_TOLERANCE = 0.0
+DEFAULT_UNDER = cut.NEARER
 DEFAULT_RUN_GAP = 1.2
 RUN_RINGS = (1, 3, 4)
 SEPARATE = "separate"
@@ -98,7 +100,6 @@ BOTH = "both"
 MODES = (SEPARATE, JOINED, BOTH)
 DEFAULT_MODE = BOTH
 FORMAT = "vm2_geometry/2"
-MERGED = (("c", "h"), ("s", "h"), ("@169;", "v"))
 OVERLAP_SLACK = 1e-6
 TURNS_PER_CHUNK = 2048
 ANGLE_DECIMALS = 9
@@ -275,11 +276,12 @@ def thread(
     point: float = DEFAULT_POINT,
     tolerance: float = DEFAULT_TOLERANCE,
     rule: RunRule = DEFAULT_RUN_RULE,
+    under: str = DEFAULT_UNDER,
 ) -> Crossing:
     """A line from the centre through the item `source` (ring, place) and what it crosses on `ring` (back: across the centre)."""
     item = wheel_items()[source[0]][source[1]]
     angle = point_of(item, point) - rotation.relative(ring, source[0]) + 180 * side
-    return crossing_at(ring, angle, side, tolerance, rule)
+    return crossing_at(ring, angle, side, tolerance, rule, under)
 
 
 def above(rotation: Rotation, source: tuple[int, int], point: float = DEFAULT_POINT, tolerance: float = DEFAULT_TOLERANCE, rule: RunRule = DEFAULT_RUN_RULE) -> Crossing:
@@ -308,9 +310,10 @@ def pointer(
     point: float = DEFAULT_POINT,
     tolerance: float = DEFAULT_TOLERANCE,
     rule: RunRule = DEFAULT_RUN_RULE,
+    under: str = DEFAULT_UNDER,
 ) -> tuple[Crossing, ...]:
     """What a thread or a ruler standing on a place of the row crosses: every side of the kind, every ring."""
-    return tuple(thread(rotation, (POINTER_RING, place), ring, side, point, tolerance, rule) for side in POINTERS[kind] for ring in rings)
+    return tuple(thread(rotation, (POINTER_RING, place), ring, side, point, tolerance, rule, under) for side in POINTERS[kind] for ring in rings)
 
 
 def step(crossing: Crossing, k: int, joined: bool = False, rule: RunRule = DEFAULT_RUN_RULE) -> int:
@@ -336,29 +339,29 @@ def find_sign(text: str, ring: int, fold: dict[str, str] | None = None) -> tuple
     return tuple(item.place for item in wheel_items()[ring] if fold.get(item.text, item.text) == fold.get(text, text))
 
 
-def cross(rotation: Rotation, ring: int, world: float, side: int = FRONT, tolerance: float = DEFAULT_TOLERANCE, rule: RunRule = DEFAULT_RUN_RULE) -> Crossing:
+def cross(rotation: Rotation, ring: int, world: float, side: int = FRONT, tolerance: float = DEFAULT_TOLERANCE, rule: RunRule = DEFAULT_RUN_RULE, under: str = DEFAULT_UNDER) -> Crossing:
     """What a line at the angle `world` (as the wheel stands) crosses on a ring."""
-    return crossing_at(ring, (world - rotation.turn(ring)) % 360, side, tolerance, rule)
+    return crossing_at(ring, (world - rotation.turn(ring)) % 360, side, tolerance, rule, under)
 
 
-def crossing_at(ring: int, angle: float, side: int = FRONT, tolerance: float = DEFAULT_TOLERANCE, rule: RunRule = DEFAULT_RUN_RULE) -> Crossing:
+def crossing_at(ring: int, angle: float, side: int = FRONT, tolerance: float = DEFAULT_TOLERANCE, rule: RunRule = DEFAULT_RUN_RULE, under: str = DEFAULT_UNDER) -> Crossing:
     """What a line at a drawn angle of a ring crosses on it, with the joined reading when it is on a run."""
     angles = np.array([angle])
-    separate = cross_angles(ring, angles, tolerance)
-    run, cut, through, clearance, margin = (value.item() for value in cross_runs(ring, angles, separate, tolerance, rule))
-    joined = None if run == NO_RUN else RunCrossing(runs(ring, rule)[run], side, angle % 360, cut, through, clearance, margin)
+    separate = cross_angles(ring, angles, tolerance, under)
+    run, signs_left, through, clearance, margin = (value.item() for value in cross_runs(ring, angles, separate, tolerance, rule, under))
+    joined = None if run == NO_RUN else RunCrossing(runs(ring, rule)[run], side, angle % 360, signs_left, through, clearance, margin)
     return Crossing(ring, side, angle % 360, *(value.item() for value in separate), joined)
 
 
-def cross_angles(ring: int, angles: np.ndarray, tolerance: float = DEFAULT_TOLERANCE) -> tuple[np.ndarray, ...]:
+def cross_angles(ring: int, angles: np.ndarray, tolerance: float = DEFAULT_TOLERANCE, under: str = DEFAULT_UNDER) -> tuple[np.ndarray, ...]:
     """
     Crossings of a ring at drawn angles, vectorised: item (GAP in a gap beyond tolerance), cut, through, clearance,
     margin, left, right (left and right are the item itself inside it).
     """
-    return cross_layout(ring_layout(ring), angles, tolerance)
+    return cross_layout(ring_layout(ring), angles, tolerance, under)
 
 
-def cross_runs(ring: int, angles: np.ndarray, separate: tuple[np.ndarray, ...], tolerance: float = DEFAULT_TOLERANCE, rule: RunRule = DEFAULT_RUN_RULE) -> tuple[np.ndarray, ...]:
+def cross_runs(ring: int, angles: np.ndarray, separate: tuple[np.ndarray, ...], tolerance: float = DEFAULT_TOLERANCE, rule: RunRule = DEFAULT_RUN_RULE, under: str = DEFAULT_UNDER) -> tuple[np.ndarray, ...]:
     """
     The joined reading of the crossings `separate` (cross_angles at the same angles): run (NO_RUN where the line is
     not on a run), cut, through, clearance and margin by the signs of the run. A line is on a run when the separate
@@ -368,48 +371,34 @@ def cross_runs(ring: int, angles: np.ndarray, separate: tuple[np.ndarray, ...], 
     if not found:
         return np.full(len(angles), NO_RUN), np.zeros(len(angles), dtype=np.int64), np.full(len(angles), -1), np.full(len(angles), np.nan), np.full(len(angles), np.nan)
 
-    run, cut, through, clearance, margin, _, _ = cross_layout(run_layout(ring, rule), angles, tolerance)
+    run, signs_left, through, clearance, margin, _, _ = cross_layout(run_layout(ring, rule), angles, tolerance, under)
     item, _, _, _, _, left, right = separate
     of_item = item_runs(ring, rule)
     on_item = (item != GAP) & (of_item[np.maximum(item, 0)] == run)
     in_gap = (item == GAP) & (of_item[left] == run) & (of_item[right] == run)
     valid = (run != GAP) & (on_item | in_gap)
-    return np.where(valid, run, NO_RUN), np.where(valid, cut, 0), np.where(valid, through, -1), np.where(valid, clearance, np.nan), np.where(valid, margin, np.nan)
+    return np.where(valid, run, NO_RUN), np.where(valid, signs_left, 0), np.where(valid, through, -1), np.where(valid, clearance, np.nan), np.where(valid, margin, np.nan)
 
 
-def cross_layout(layout: RingLayout, angles: np.ndarray, tolerance: float) -> tuple[np.ndarray, ...]:
-    """cross_angles over any layout: the items of a ring, or its runs (run_layout)."""
-    offset = np.round((angles - layout.origin) % 360, ANGLE_DECIMALS) % 360
-    index = np.searchsorted(layout.starts, offset, side="right") - 1
-    inside = offset - layout.starts[index] < layout.lengths[index]
-    after_left = offset - layout.ends[index]
-    right = (index + 1) % len(layout.starts)
-    before_right = (layout.starts[right] - offset) % 360
+def cross_layout(layout: cut.Layout, angles: np.ndarray, tolerance: float, under: str = DEFAULT_UNDER) -> tuple[np.ndarray, ...]:
+    """
+    cross_angles over any layout: the items of a ring, or its runs (run_layout). What the line crosses is
+    box.wheel.cut.cross_many; `under` says to which side the sign under the line goes (a table holds one cut per
+    line, so only the rules that give one).
 
-    item = np.where(inside, index, GAP)
-    clearance = np.where(inside, np.minimum(offset - layout.starts[index], layout.ends[index] - offset), -np.minimum(after_left, before_right))
-    right_out = np.where(inside, index, right)
-    cut = np.zeros(len(angles), dtype=np.int64)
-    through = np.full(len(angles), -1, dtype=np.int64)
-    margin = np.full(len(angles), np.nan)
-
-    for place in np.unique(index[inside]):
-        mask = inside & (index == place)
-        signs = layout.signs[place]
-        at = offset[mask] - layout.starts[place]
-        middles = (signs[:, 0] + signs[:, 1]) / 2
-        cut[mask] = np.searchsorted(middles, at, side="left")
-        holder = np.searchsorted(signs[:, 0], at, side="right") - 1
-        held = (holder >= 0) & (at < signs[np.maximum(holder, 0), 1])
-        through[mask] = np.where(held, holder, -1)
-        margin[mask] = np.min(np.abs(at[:, None] - middles[None, :]), axis=1)
-
-    near = ~inside & (-clearance <= tolerance)
-    take_left = near & (after_left <= before_right)
-    take_right = near & ~take_left
-    item = np.where(take_left, index, np.where(take_right, right, item))
-    cut = np.where(take_left, layout.sign_counts[index], cut)
-    return item, cut, through, clearance, margin, index, right_out
+    Raises:
+        ValueError: A rule for the sign under the line that does not give one cut.
+    """
+    crossed = cut.cross_many(layout, angles, tolerance)
+    if under == cut.NEARER:
+        signs_left = crossed.nearer
+    elif under == cut.BEFORE:
+        signs_left = crossed.before + (crossed.through >= 0)
+    elif under == cut.AFTER:
+        signs_left = crossed.before
+    else:
+        raise ValueError(f"the tables hold one cut per line: the sign under it goes {cut.NEARER}, {cut.BEFORE} or {cut.AFTER}, not {under!r}")
+    return crossed.item, signs_left, crossed.through, crossed.clearance, crossed.margin, crossed.left, crossed.right
 
 
 def build_tables(
@@ -422,6 +411,7 @@ def build_tables(
     mode: str = DEFAULT_MODE,
     rule: RunRule = DEFAULT_RUN_RULE,
     row_points: tuple[float, ...] | None = None,
+    under: str = DEFAULT_UNDER,
 ) -> Tables:
     """
     For every output ring, every combination of the choices of the pairs that move it against ring 2, every place
@@ -432,6 +422,9 @@ def build_tables(
     the thread carries text; ROW_POINTS start, middle, end), the place axis then 68 x len(row_points), the point
     slowest (index point x 68 + place); `point` stays the point an aim puts under the beak. None: the pointer goes
     through `point`, 68 places, the tables as before.
+
+    under: to which side the sign under the line goes in the field `cut` (box.wheel.cut: nearer, before or after);
+    written into meta["under"].
 
     Raises:
         ValueError: An unknown layout or mode, or a row point outside 0..1.
@@ -458,9 +451,9 @@ def build_tables(
         for first in range(0, len(turns), TURNS_PER_CHUNK):
             chunk = turns[first : first + TURNS_PER_CHUNK]
             angles = (row_angles[None, :, None] - chunk[:, None, None] + 180 * np.array(SIDES_INDEX)[None, None, :]).ravel()
-            found = cross_angles(ring, angles, tolerance)
+            found = cross_angles(ring, angles, tolerance, under)
             if with_runs:
-                found += cross_runs(ring, angles, found, tolerance, rule)
+                found += cross_runs(ring, angles, found, tolerance, rule, under)
             for (name, _), values in zip(fields, found, strict=True):
                 arrays[f"ring{ring}_{name}"][first : first + len(chunk)] = values.reshape(len(chunk), *shape[1:])
         arrays[f"ring{ring}_turn"] = turns
@@ -482,6 +475,7 @@ def build_tables(
         "pointers": {kind: list(sides) for kind, sides in POINTERS.items()},
         "point": point,
         "tolerance": tolerance,
+        "under": under,
         "runs": {"mode": mode, "gap": rule.gap, "gap_unit": "glyph heights of the ring", "rings": list(rule.rings), "fields": list(RUN_FIELDS) if with_runs else [], "no_run": NO_RUN},
         "gap": GAP,
         "anchors": [anchor_meta(anchor) for anchor in anchors],
@@ -614,7 +608,7 @@ def units(ring: int, rule: RunRule = DEFAULT_RUN_RULE) -> tuple[tuple[int, ...],
 
 
 @functools.cache
-def run_layout(ring: int, rule: RunRule = DEFAULT_RUN_RULE) -> RingLayout:
+def run_layout(ring: int, rule: RunRule = DEFAULT_RUN_RULE) -> cut.Layout:
     return ring_layout_of(runs(ring, rule))
 
 
@@ -673,19 +667,11 @@ def wheel_items() -> dict[int, tuple[RingItem, ...]]:
 
 
 def signs_of(item: data.GlyphItem) -> tuple[Sign, ...]:
-    """The glyphs of an item joined into signs of the wheel: ch, sh and 169v one sign each."""
-    glyphs = list(item.glyphs)
+    """The glyphs of an item joined into signs of the wheel (box.wheel.cut, SIGN atoms: ch, sh and 169v one sign each)."""
     out = []
-    index = 0
-    while index < len(glyphs):
-        glyph = glyphs[index]
-        if index + 1 < len(glyphs) and (glyph.text, glyphs[index + 1].text) in MERGED:
-            following = glyphs[index + 1]
-            out.append(Sign(glyph.text + following.text, glyph.start, following.end, worse(glyph.quality, following.quality)))
-            index += 2
-            continue
-        out.append(Sign(glyph.text, glyph.start, glyph.end, glyph.quality))
-        index += 1
+    for atom in cut.atoms_of(item, cut.SIGN):
+        first, last = atom.glyphs
+        out.append(Sign(atom.text, atom.start, atom.end, functools.reduce(worse, (glyph.quality for glyph in item.glyphs[first:last]))))
     return tuple(out)
 
 
@@ -694,20 +680,18 @@ def worse(quality: str, other: str) -> str:
 
 
 @functools.cache
-def ring_layout(ring: int) -> RingLayout:
+def ring_layout(ring: int) -> cut.Layout:
     return ring_layout_of(wheel_items()[ring])
 
 
-def ring_layout_of(items: tuple[RingItem, ...] | tuple[Run, ...]) -> RingLayout:
-    origin = items[0].start
-    starts = np.round([(item.start - origin) % 360 for item in items], ANGLE_DECIMALS)
-    lengths = np.round([item.length for item in items], ANGLE_DECIMALS)
-    ends = starts + lengths
-    if np.any(np.diff(starts) <= 0) or np.any(ends[:-1] > starts[1:] + OVERLAP_SLACK) or ends[-1] > 360 + OVERLAP_SLACK:
-        raise ValueError(f"ring {items[0].ring}: the items do not follow one another clockwise without overlap")
+def ring_layout_of(items: tuple[RingItem, ...] | tuple[Run, ...]) -> cut.Layout:
+    """
+    The items of a ring, or its runs, as a layout of box.wheel.cut over their signs.
 
-    signs = tuple(np.array([((sign.start - item.start) % 360, (sign.start - item.start) % 360 + (sign.end - sign.start) % 360) for sign in item.signs]) for item in items)
-    return RingLayout(origin, starts, lengths, ends, signs, np.array([len(item.signs) for item in items]))
+    Raises:
+        ValueError: Items or signs that do not follow one another clockwise or overlap.
+    """
+    return cut.layout_of(tuple(tuple(cut.Atom(sign.text, (index, index + 1), sign.start, sign.end) for index, sign in enumerate(item.signs)) for item in items))
 
 
 def wheel_source() -> dict:
@@ -970,18 +954,6 @@ class RingItem:
             "end": self.end,
             "signs": [[sign.text, sign.start, sign.end, sign.quality] for sign in self.signs],
         }
-
-
-@dataclass(frozen=True, eq=False)
-class RingLayout:
-    """A ring in degrees from the start of its place 0: starts, lengths and ends of its items, the arcs of their signs."""
-
-    origin: float
-    starts: np.ndarray
-    lengths: np.ndarray
-    ends: np.ndarray
-    signs: tuple[np.ndarray, ...]
-    sign_counts: np.ndarray
 
 
 @dataclass(frozen=True)

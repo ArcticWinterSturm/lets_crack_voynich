@@ -17,17 +17,16 @@ Pieces    box.wheel.envelope (index over ALL_RINGS: rings 1, 2 = the row, 3, 4, 
             inner   more letters strictly inside the item (two cuts; an axis, and the second main variant).
           A cut that falls inside a unit whose letters are not its glyphs one to one (a bench gallows,
           a numbered sign) has no spot: the thread cuts glyphs, not readings.
-Interval  (Fable's convention, 8 Nov 2026, so that the numbers agree with ~/.cache/fable_kola/page_walk.py) along a
-          ring or an arc: left [0:b] from the start of glyph b-1 (the last copied) to the end of glyph b (the first
-          not copied): the glyph under the thread is copied or not; right [a:n] mirrored, from the start of glyph
-          a-1 to the end of glyph a; whole from the start of the first glyph to the end of the last; sign the span
-          of its glyph(s). inner [a:b] has two cut intervals (Spot.cuts: the left one around glyphs a-1, a and the
-          right one around b-1, b), which never meet, so with them an inner piece is never under one thread; its
-          interval (Spot.arc) is therefore taken as its span, from the start of glyph a to the end of glyph b-1: the
-          thread passes through the piece, as for a sign. Along a ray of the centre (aralarar, okeely, ocfhor,
-          okear, arkaldy) the thread runs along the inscription and crosses every glyph whose arc holds it: the
-          crossed run is a piece, and so is what stands before and after it (box.wheel.compose, "on the line"); its
-          interval is every angle that gives exactly that run.
+Interval  whole, left and right come from box.wheel.cut.where under CUT_RULE (cut by glyphs, the glyph under the
+          thread copied or not, both ways): left [0:b] from the start of glyph b-1 (the last copied) to the end of
+          glyph b (the first not copied), right [a:n] mirrored, whole the arc of the item. sign: the span of its
+          glyph(s). inner [a:b] has two cut intervals (Spot.cuts: the left one around glyphs a-1, a and the right
+          one around b-1, b), which never meet, so with them an inner piece is never under one thread; its interval
+          (Spot.arc) is therefore taken as its span, from the start of glyph a to the end of glyph b-1: the thread
+          passes through the piece, as for a sign. Along a ray of the centre (aralarar, okeely, ocfhor, okear,
+          arkaldy) the thread runs along the inscription and crosses every glyph whose arc holds it: the crossed
+          run is a piece, and so is what stands before and after it; its interval is every angle that gives
+          exactly that run.
 Discs     a grouping (GROUPINGS: 12|34, the three of three discs TWO_TURN_GROUPINGS 1|2|34, 1|23|4, 12|3|4, and the four
           discs 1|2|3|4, RemoteFox 8 Nov 2026: "no, tak holt budeme muset predpokladat ze se toci vsechny 4. nebo
           tri.") splits the rings into discs, dairal with ring 1, the
@@ -60,8 +59,15 @@ import itertools
 from dataclasses import dataclass
 
 from box.wheel import envelope
+from box.wheel.arcs import Arc
+from box.wheel.arcs import arc
+from box.wheel.arcs import gap
+from box.wheel.arcs import meet
+from box.wheel.arcs import merged
+from box.wheel.arcs import shifted
 from box.wheel.disc import disc_rings
 from box.sources import wheel as data
+from box.wheel import cut as line_cut
 from box.sources.manuscript import Word
 
 RINGS = envelope.ALL_RINGS
@@ -79,47 +85,9 @@ SAME_ITEM = (SKIP, SANDWICH, REVERSED, DEGENERATE)
 CLEAN = frozenset()
 ANY_SAME = frozenset(SAME_ITEM)
 ROW_ZERO = data.row()[0].start
+CUT_RULE = line_cut.Rule(line_cut.GLYPH, line_cut.BOTH)
 CLICK = data.CLICK
 EPSILON = 1e-9
-
-Arc = tuple[float, float]
-
-
-def arc(lo: float, hi: float) -> Arc:
-    """An arc from lo clockwise to hi, lo brought to [0, 360), hi > lo."""
-    width = (hi - lo) % 360
-    if width < EPSILON and hi - lo > EPSILON:
-        width = 360.0
-    start = lo % 360
-    return (start, start + width)
-
-
-def meet(a: Arc | None, b: Arc | None) -> Arc | None:
-    """
-    The common part of two arcs (None = the whole circle); None when they do not meet. Arcs here are shorter than
-    180 degrees, so two of them meet in one arc at most.
-    """
-    if a is None:
-        return b
-    if b is None:
-        return a
-    for shift in (-360.0, 0.0, 360.0):
-        lo, hi = max(a[0], b[0] + shift), min(a[1], b[1] + shift)
-        if hi - lo > EPSILON:
-            return arc(lo, hi)
-    return None
-
-
-def shifted(a: Arc, delta: float) -> Arc:
-    return arc(a[0] + delta, a[1] + delta)
-
-
-def gap(a: Arc, b: Arc) -> float:
-    """The circular gap in degrees between two arcs, 0 when they meet (page_walk.gap)."""
-    if meet(a, b) is not None or math.isclose(a[1] % 360, b[0] % 360) or math.isclose(b[1] % 360, a[0] % 360):
-        return 0.0
-    return min((b[0] - a[1]) % 360, (a[0] - b[1]) % 360)
-
 
 def turn_of(place: int) -> float:
     """delta that aims the beak at the middle of a place of the row (0..67), in (-180, 180] (page_walk.turn_grid)."""
@@ -261,19 +229,9 @@ def cut_kind(letters: int, size: int, glyphs: int, glyph_start: int, glyph_end: 
     return SIGN if letters == 1 else INNER
 
 
-def intervals(item: data.GlyphItem, glyph_start: int, glyph_end: int, cut: str) -> tuple[Arc, tuple[Arc, ...]]:
-    """The interval of the thread of a cut along a ring or an arc (the module, Interval) and the two cut intervals."""
-    g = item.glyphs
-    if cut == WHOLE:
-        return arc(g[0].start, g[-1].end), ()
-    if cut == LEFT:
-        return arc(g[glyph_end - 1].start, g[glyph_end].end), ()
-    if cut == RIGHT:
-        return arc(g[glyph_start - 1].start, g[glyph_start].end), ()
-    span = arc(g[glyph_start].start, g[glyph_end - 1].end)
-    if cut == SIGN:
-        return span, ()
-    return span, (arc(g[glyph_start - 1].start, g[glyph_start].end), arc(g[glyph_end - 1].start, g[glyph_end].end))
+def span(item: data.GlyphItem, glyph_start: int, glyph_end: int) -> Arc:
+    """The arc the glyphs [glyph_start:glyph_end] of an item take: where a thread passes through them."""
+    return arc(item.glyphs[glyph_start].start, item.glyphs[glyph_end - 1].end)
 
 
 @functools.cache
@@ -285,43 +243,6 @@ def glyph_item(ring: int, place: int, mode: str | None = None) -> data.GlyphItem
 @functools.cache
 def glyph_items(ring: int, mode: str | None = None) -> tuple[data.GlyphItem, ...]:
     return tuple(data.glyphs(ring) if mode is None else data.glyphs(ring, envelope.ALPHABETS[mode]))
-
-
-@functools.cache
-def ray_arcs(ring: int, place: int) -> dict[tuple[int, int], tuple[Arc, ...]]:
-    """
-    Along a ray: for every run of glyphs [a:b] the arcs of the thread that give it, as the crossed run, the run
-    before it or the run after it (the module, Interval).
-    """
-    item = glyph_item(ring, place)
-    g = item.glyphs
-    n = len(g)
-    edges = sorted({edge % 360 for glyph in g for edge in (glyph.start, glyph.end)})
-    found: dict[tuple[int, int], list[Arc]] = {}
-    for lo, hi in zip(edges, edges[1:] + [edges[0] + 360]):
-        middle = ((lo + hi) / 2) % 360
-        crossed = [k for k, glyph in enumerate(g) if (middle - glyph.start) % 360 < (glyph.end - glyph.start) % 360]
-        if not crossed or crossed != list(range(crossed[0], crossed[-1] + 1)):
-            continue
-        a, b = crossed[0], crossed[-1] + 1
-        runs = [(a, b)] + ([(0, a)] if a > 0 else []) + ([(b, n)] if b < n else [])
-        for run in runs:
-            found.setdefault(run, []).append(arc(lo, hi))
-    return {run: merged(arcs) for run, arcs in found.items()}
-
-
-def merged(arcs: list[Arc]) -> tuple[Arc, ...]:
-    arcs = sorted(arcs)
-    out = [list(arcs[0])]
-    for lo, hi in arcs[1:]:
-        if abs(lo - out[-1][1]) < 1e-6:
-            out[-1][1] = hi
-        else:
-            out.append([lo, hi])
-    if len(out) > 1 and abs(out[-1][1] - 360 - out[0][0]) < 1e-6:
-        out[0][0] = out[-1][0] - 360
-        out.pop()
-    return tuple(arc(lo, hi) for lo, hi in out)
 
 
 @functools.cache
@@ -357,10 +278,12 @@ def spots_of(letters: tuple[str, ...], location: envelope.Location, mode: str) -
         letters=letters, ring=location.ring, place=location.place, item=item.text, glyph_start=a, glyph_end=b,
         cut=cut, a_cut=location.a_cut, opener=location.opener,
     )
-    if item.layout == "ray":
-        return tuple(Spot(arc=found, **common) for found in ray_arcs(location.ring, location.place).get((a, b), ()))
-    found, cuts = intervals(item, a, b, cut)
-    return (Spot(arc=found, cuts=cuts, **common),)
+    lines = line_cut.where(location.ring, CUT_RULE)
+    if item.layout == "ray" or cut in PROTOTYPE_CUTS:
+        return tuple(Spot(arc=found, **common) for found in lines.get((location.place, a, b), ()))
+
+    around = () if cut == SIGN else (*lines[(location.place, 0, a)], *lines[(location.place, 0, b)])
+    return (Spot(arc=span(item, a, b), cuts=around, **common),)
 
 
 @functools.cache
