@@ -1,0 +1,147 @@
+# Loupání obálky: způsoby a škrtání
+
+Stav k 10. 11. 2026 večer. Navazuje na [Loupání obálky](loupani_obalky.md). Slova a položky v abecedě kola, f66r v jeho čtení z papíru. Jeho slova jsou v rámečcích doslova s časem (chat agentky kola, 10. 11. 2026); všechno ostatní je shrnutí a čtení agentky kola (Fable 5.2), které on nepotvrdil. Nic z toho není verdikt proti nule: je to čtení toho, co kolo dovolí.
+
+![Kolo na f57v, sken s latinkou nad každým slovem](../images/teorie/f57v_kolo_sken_s_prepisem.jpg)
+
+## O co jde
+
+> !! (RemoteFox, ~18:40) „samozřejmě že pokud si u každého slova otočíš všechny disky jak chceš, tak ti vždycky vyjde něco že. moje představa je něco ve stylu po každém slově otočím tenhle disk o písmeno a tenhle o dva, nebo tak něco (jasný pattern, co se bude opakovat na celou řádku), ne po každém slově otočím všechny disky náhodně.“
+
+> !! (RemoteFox, ~18:50) „ty patterny můžou být asi složitější, speciálně pokud se tam používá nějaký autokey ala nastavím disk na poslední písmeno předchozího slova, nebo tak něco. ale nemá smysl testovat úplně volné; nejde mi ani tak o to otestovat všechny možné patterny, ideálně bych chtěl nějaký constrain solver nebo nápady jak eliminovat možnosti až ti zbydou jen ty co je vidět že se v textu používají.“
+
+Z toho postup, který nepotřebuje předem vědět, jak se kolo mezi slovy točí:
+
+1. **Každé slovo dostane všechny způsoby**, jak ho kolo napíše: z jednoho až tří kusů prstenců, všechny uříznuté při jedné poloze kola.
+2. **Slovo s jediným způsobem je kotva**: říká, kde kolo v tu chvíli stálo.
+3. **Mezi sousedy se škrtá.** Mezi dvěma slovy se smí otočit nejvýš jeden disk, ostatní stojí. Způsob, ke kterému se od sousedů takhle nedá dojít, vypadává.
+4. **Co zbyde, je stopa nastavení**, slovo za slovem. Teprve na té má smysl hledat pevný krok, autoklíč nebo otevřený text.
+
+## Jaké kolo
+
+- **Tři díly:** prstence 1 a 2 jsou základ a stojí, prstenec 3 je jeden disk, prstenec 4 druhý (`12|3|4`).
+
+> !! (RemoteFox, ~16:41) „s dvema diskama to das asi jen tezko, ta ilustrace dole na 66 naznacuje ze disky jsou 3; jeden staticky, a dva na tom. je to jen teorie, takze je ok pocitat s dvouma, ale teoreticky taky muzou byt 4 ze“
+
+> !! (RemoteFox, ~18:30) „jo, určitě se nenastavují na uhel, ale na znak.“
+
+- **Řez:** značka jednoho disku leží na znaku položky jiného disku a dělí ji na kus před značkou a kus za ní; znak pod značkou se vynechá. Bere se kus před, kus za, nebo celá položka.
+- **Nit není potřeba.**
+
+> !! (RemoteFox, ~16:27) „no, tohle je teorie. mozna zadna nit neni. ja nevim; jen pro poradek, neznam reseni. … mozna jak rotujes tak mas na necem zobacek a uriznes nejakou cast podle toho kde je zobacek? idk“
+
+> !! (RemoteFox, ~16:30) „hele a znova rikam ze to nemusi byt zobacek. treba je to pismeno co oznacujeme jako "x", nebo 169v; zadani neni jestli tam sedi zobacek, ale jestli tam sedi neco.“
+
+- **Která značka řeže, na třech discích nerozhoduje.** Když dvě části slova řežou značky mezi různými dvojicemi disků, posun značky po jejím disku jen otočí celý obraz: napíše se totéž, jen se nastavení jinak jmenuje. Proto se „sedí tam něco“ takhle testovat nedá a proto se tu neříká, která značka to je. Volí se jen **zapojení**: který disk nese značku řezající který prstenec (šestnáct možností; čísla níž jsou pro zapojení 1,2,2,0, tedy prstenec 1 řeže značka prstence 3, prstence 2 a 3 značka prstence 4, prstenec 4 značka základu).
+
+## Ř. 5 na f66r je pevný bod
+
+`qokeeody qokeody qokeody qokar sheky qokeeody okedy kodary`
+
+| slovo | způsobů | po škrtání | co zbylo |
+|---|---|---|---|
+| `qokeeody` | 1 | 1 | `qok` z `qokar` (prstenec 1, značka na `a`) + `eeody` z `oteeody` (prstenec 4, značka na `t`) |
+| `qokeody` | 1 | 1 | `qok` z `qokar` (značka na `a`) + `eody` z `oteeody` (značka na první `e`) |
+| `qokeody` | 1 | 1 | totéž |
+| `qokar` | 22 | 7 | mezi nimi `qok` z `qokar` + `ar` z `teodar` (prstenec 4, značka na `d`) |
+| `sheky` | 23 | 1 | celá položka `sheky` prstence 4 |
+| `qokeeody` | 1 | 1 | jako první slovo |
+| `okedy` | 23 | 16 | řada se před ním trhá |
+| `kodary` | 7 | 7 | |
+
+- `qokeeody` a `qokeody` mají na celém kole jediný způsob. Nikdo ho nevybral, jiný není.
+- Z nich škrtání určí `sheky`: z 23 způsobů zbyde ten, kde se bere celá položka `sheky`. Ta stojí na prstenci 4 mezi `teodar` a `oteeody`.
+- Značka na prstenci 1 se šest slov nehne (stojí na `a` v `qokar`; na témž paprsku je `d` čtvrté čtvrtiny řady). Pod druhou značkou chodí prstenec 4 po sousedních položkách `oteeody`, `teodar`, `sheky`.
+- Znaky pod druhou značkou jdou po slovech `t`, `e`, `e`, `d`, (`sheky` celé), `t`. Pevný krok to není.
+
+> !! (RemoteFox, ~18:50) „ř 5 nebude náhoda, je to specifické chování … naopak to chce najít nastavení rotací takové, kdy ti to bude vycházet i u dalších řádků.“
+
+> !! (RemoteFox, ~18:50) „bacha na to že je rozdíl mezi loupáním poslední vrstvy slupky (kde se to píše na kole a jak) a celým během. to kolo se musí nějak používat pro šifrování; to co popisuješ mi trochu odpovídá na to že nastavuješ zobáček třeba na kole 3 na znak kola 2 co chceš zašifrovat, nebo tak něco. tzn možná detekuješ že do toho leze ten cleartext, což způsobuje rotace kola a pak z něj leze ciphertext s těmahle skokama? jen teorie.“
+
+## Celé stránky
+
+Zapojení 1,2,2,0, slovo nejvýš ze tří kusů, lavice jako pokyn (níž).
+
+| stránka | slov a úseků | bez způsobu | řada se uvnitř řádků trhá | s jediným způsobem, před → po škrtání | nejdelší řada bez přetržení |
+|---|---|---|---|---|---|
+| f66r | 287 | 65 | na 128 z 255 míst | 26 → 58 | 7 |
+| f80r | 473 | 63 | na 173 z 430 míst | 32 → 80 | 11 |
+| f85r1 | 355 | 70 | na 146 z 320 míst | 36 → 64 | 11 |
+| f85r2 | 112 | 23 | na 39 z 90 míst | 8 → 13 | 6 |
+
+(f66r v tabulce běžela ještě se slovy s lavicí jako nenapsatelnými.)
+
+- Škrtání ubere zhruba polovinu způsobů (f66r: 4 324 na 1 991).
+- Ř. 5 f66r je jediné místo, kde je šest slov za sebou určených na jediný způsob. Jinde jsou takové úseky nejvýš čtyři slova, třeba `shedy qol shedy qokain` na f80r ř. 35; tam ale žádné slovo nemá jediný způsob samo od sebe, určí je až sousedé.
+- Čtvrtinu až pětinu slov nenapíše žádný způsob a řada se trhá na 40 až 50 % míst. Tvar „až tři kusy při jedné poloze, mezi slovy jeden disk“ tedy stránku nepíše.
+- Stejná místa kola se vracejí na všech stránkách: `qokar` prstence 1 dává `q`, `qo`, `qok`, `qoka` podle toho, jestli značka stojí na `o`, `k`, `a` nebo `r`; `she` jde ze `shes` prstence 3, `dy` z `dshdy` prstence 1, `ch` a `che` z `chety` a `chedaiin` prstence 3.
+
+## Lavice jako pokyn
+
+> !! (RemoteFox, ~20:40) „o lavici mame nekolik teorii; mozna je to oznaceni skoku na jiny kvadrant v prstenci 2, mozna je to skok na jiny prstence, mozna je to nastaveni prstencu nekam jinam, idk“
+
+Lavice s vysokým znakem (`ckh`, `cth`, `cph`, `cfh`) na kole není. Čtení ji proto nebere jako kus, ale jako pokyn: slovo se píše z úseku před lavicí a z úseku za ní (`chckhy` = `ch` · lavice · `y`) a kolo se u lavice nastavuje znovu.
+
+Na čtyřech stránkách (f66r, f58r, f49v, f85r1) je 53 lavic: `cth` 18, `ckh` 13, `cph` 10, `cfh` 3.
+
+| před lavicí | kolikrát | odkud to kolo má |
+|---|---|---|
+| `ch` | 16 | jediný způsob: prstenec 3, značka na `e` hned za `ch` (`chety`, kde za tím `e` následuje `t`; stejná písmena dává i `chedaiin`) |
+| `sh` | 7 | víc způsobů |
+| `qo` | 6 | jediný způsob: `qokar` prstence 1, značka na `k` |
+| konec předchozího slova nebo začátek řádku | 11 | |
+
+- Za lavicí stojí `y` (18×), pak `dy`, `ey`, `edy`. To jsou konce se spoustou způsobů, takže poloha kola za lavicí určená není a jeho tři teorie se z těchhle stránek rozlišit nedají.
+- Lavice přichází po kmeni, který jde na kole jen z jednoho místa, a u značky tam stojí vysoký znak (u `qokar` pod ní, u `chety` hned za ní).
+- Dvě slova s lavicí jsou přesně položky kola, když se lavice přečte jako `e` + vysoký znak: `ch cth y` = `chety` (třikrát) a `sh ckh y` = `sheky` (jednou). `sh cth y` (třikrát) tak nevyjde.
+
+## Okraj f66r popisuje místo na kole
+
+Změřeno v nakreslené poloze kola:
+
+| slovo z okraje | kde je na prstenci 1 | znak řady pod ním | znaky jeho bloku |
+|---|---|---|---|
+| `saiin` | poslední položka před nulovým zobáčkem | 172 čtvrté čtvrtiny (2,4 z 2,7°) | 195 (= 172), `l` |
+| `saly` | první položka za nulovým zobáčkem | `l` a `d` první čtvrtiny | `d`, `sh` |
+
+- U obou slov, která jsou na kole celá, má blok znak řady, který leží pod slovem. `l` z bloku `saiin` je znak pod sousedním `saly`.
+- `qokal` takhle nevyjde: `okal` leží nad `v x k`, blok má `r t`.
+- `rary`, `dary`, `fary` jdou číst z jednoho výseku prstenců 3 a 4 (zhruba 50 až 100°): na trojce `dkedar yf aros s y`, pod tím na čtyřce `l r 171' ar o s y`. Mezi `ar` a `y` ale stojí `o s`. Vybráno po prohlédnutí.
+
+> !! (RemoteFox, ~20:00) „ten druhej text ma mozna pointu ze to slovo tam muze byt slozeny z dvou veci, jako fary f+ary“
+
+> !! (RemoteFox, ~20:05) „ja nevim jak bys nastavovala ten disk podle slov, ale chtelo by to zkusit“
+
+Zkouška (slovo říká, co na disku; znak říká, kam na řadě; nastavit znamená dát je nad sebe) na `dary`, `fary`, `rary` nic neukázala. Měřila ale dvoukusovými programy, které z řádku napíšou nejvýš dvě až tři slova, takže z ní „ne“ neplyne.
+
+Test sloupce z 9. 11. (L28) přiřadil znaky sloupce řádkům podle výšky na skenu, ne podle jeho papírového přepisu: pět řádků (f66r.75 až 79) má jiný znak a dvě `o` od prázdných řádků jsou přilepená k sousedům.
+
+## Co předtím padlo (tentýž den)
+
+Dva tuhé tvary, oba proti kolu s přeházenými značkami nebo položkami, oba „ne“:
+
+- **Dvě pevné značky, jeden otočný disk** ([výsledek](../data/results/2026-11-10_knife_sieve/README.md)): nejlepší dvojice zvláštních znaků napíše 90 až 114 slov z 1 135, nejlepší dvojice značek na náhodných úhlech 77 až 116.
+- **Tři disky, dva nastavené jednou na řádek, třetí nese slova** ([výsledek](../data/results/2026-11-10_knife_hold/README.md)): nejlepší program drží na jednom nastavení řádku 236 až 241 slov z 1 135, kolo s přeházenými položkami 231 až 260.
+
+## Co to neříká
+
+- Není tu žádná nula. Že se vracejí `qokar` a `shes`, může být jen tím, že `qok-` a `she-` jsou nejčastější začátky slov a kolo je má každý na jednom místě.
+- Počty závisí na pravidle pro znak pod značkou (vynechat), na nejvyšším počtu kusů (tři) a na tom, že kratší složení nemá přednost.
+- „Mezi slovy jeden disk“ je volba. Přísnější (disk se nehne celý řádek) i volnější podoba jdou pustit stejným nástrojem.
+- Kolik nastavení nese slovo, se neví.
+
+> !! (RemoteFox, ~19:45) „me se zda jeden znak hrozne malo, to by byl cely voynich realne par stranek textu. cekal bych spis 2-4“
+
+## Co dál
+
+- Slova bez způsobu jedno po druhém: co jim chybí k nejbližšímu způsobu (přilepený znak jako `y` v `ykeeody`, vložený kus jako v `qotedy`, přehozený jako v `kodary`) a jestli se to chybějící opakuje.
+- Poloha kola za lavicí: bez ní se jeho tři teorie rozlišit nedají.
+- Jeho představa k vyzkoušení na určené stopě:
+
+> !! (RemoteFox, ~19:00) „co když prostě nastavíš něco (budu říkat zobáček, ale třeba to není zobáček, já si myslím že je, protože se nevyskytuje v textu, jen na kole, myslím písmeno "v") na písmeno co chceš zašifrovat. ala zobáček na 3 nastavíš na "o" ve 2. pak nějaké další zobáčky a rotace dalších disků říkají co máš uříznout z kterého slova, prostě to jen opíšeš z těch prstenců a tak.“
+
+## Kde to je
+
+- Nástroje: `scripts/box/wheel/knife.py` (značka jako nůž, polohy kola o třech discích), `scripts/box/wheel/ways.py` (způsoby a škrtání), `scripts/analysis/kolo/line_ways.py` (čtení řádků, lavice), `scripts/analysis/kolo/knife_sieve.py` (obě síta).
+- Výsledky s výpisy celých stránek: [způsoby a škrtání](../data/results/2026-11-10_line_ways/README.md), [dvě značky](../data/results/2026-11-10_knife_sieve/README.md), [tři disky](../data/results/2026-11-10_knife_hold/README.md).
+- Pustit na jiný řádek: `PYTHONPATH=../scripts ~/voynich_venv/bin/python3 ../scripts/analysis/kolo/line_ways.py read --pages f66r --wiring 1,2,2,0 --lines f66r.54,f66r.55` (z `data/`).
