@@ -32,11 +32,21 @@ STATUS_AT: dict[str, float] = {}
 
 def install_stop() -> None:
     """SIGTERM asks the job to stop cleanly: the move loop saves its checkpoint at the next move and exits with
-    STOPPED, so a machine can be taken out of the pool (the notebook) without losing anything."""
+    STOPPED, so a machine can be taken out of the pool (the notebook) without losing anything.
+
+    Only the process that installed it stops this way. A forked child (a worker of multiprocessing.Pool) inherits the
+    handler; there SIGTERM kills as it does by default, or Pool.terminate() would wait for the worker for ever."""
     import signal
+
+    owner = os.getpid()
 
     def request(signum, frame):
         global STOP_REQUESTED
+        if os.getpid() != owner:
+            signal.signal(signal.SIGTERM, signal.SIG_DFL)
+            os.kill(os.getpid(), signal.SIGTERM)
+            return
+
         STOP_REQUESTED = True
 
     signal.signal(signal.SIGTERM, request)

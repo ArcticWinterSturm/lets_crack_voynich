@@ -1,6 +1,6 @@
 # Život úlohy v poolu: `box.job`
 
-Co úloha poolu (nebo `try`) potřebuje, aby přežila přesun mezi stroji, stop a souběh: stop na SIGTERM, store, checkpoint, stav, data balíku kódu, jméno dílu. Těla doslova z `lamac.py` (lamač z 13. 10., archivovaný ve fázi 1b refaktoringu); jediná změna: `bundle_file` hledá od kořene `scripts/` (`parents[2]`), ne od složky modulu.
+Co úloha poolu (nebo `try`) potřebuje, aby přežila přesun mezi stroji, stop a souběh: stop na SIGTERM, store, checkpoint, stav, data balíku kódu, jméno dílu. Těla doslova z `lamac.py` (lamač z 13. 10., archivovaný ve fázi 1b refaktoringu); změny: `bundle_file` hledá od kořene `scripts/` (`parents[2]`), ne od složky modulu; od 10. 11. 2026 platí čistý stop na SIGTERM jen pro proces, který `install_stop` zavolal, forknutého potomka (worker `multiprocessing.Pool`) SIGTERM ukončí jako obvykle, jinak `Pool.terminate()` na workera čeká věčně (`tests/box/test_job_stop.py`).
 
 Průběh se hlásí přes `box.report` (ten píše přes `box.job.put_status`), ne přímo.
 
