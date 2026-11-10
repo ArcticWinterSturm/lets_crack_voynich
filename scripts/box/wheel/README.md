@@ -101,14 +101,15 @@ Zadání `docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md`, „Požadavky 1. 
 | pole v `.npz` | tvar | typ | co |
 |---|---|---|---|
 | `ring{k}_item` | [T_k, 68, 2] | int16 | místo položky na prstenci k (od 0), −1 mezera |
-| `ring{k}_cut` | [T_k, 68, 2] | int8 | znaků kola vlevo od čáry (u položky vzaté tolerancí 0 nebo všechny) |
+| `ring{k}_cut` | [T_k, 68, 2] | int8 | znaků kola vlevo od čáry pod pravidlem `meta.under` (`nearer`, `before` nebo `after`; u položky vzaté tolerancí 0 nebo všechny) |
 | `ring{k}_through` | [T_k, 68, 2] | int8 | znak, kterým čára prochází, −1 mezi znaky nebo mimo položku |
+| `ring{k}_first`, `ring{k}_last` | [T_k, 68, 2] | int8 | fakta řezu bez pravidla: `first` = kolik znaků leží celých před čarou, `last` = totéž i se znakem pod čarou (`first` = `last` mezi znaky). Každé pravidlo `box.wheel.cut` je volba mezi nimi: `before` řeže na `last`, `after` na `first`, `skip` bere kus před čarou po `first` a kus za čarou od `last`, `both` jsou obě možnosti |
 | `ring{k}_clearance` | [T_k, 68, 2] | float32 | stupně: + uvnitř položky, − v mezeře |
 | `ring{k}_margin` | [T_k, 68, 2] | float32 | stupně k nejbližšímu středu znaku, NaN mimo položku |
 | `ring{k}_left`, `ring{k}_right` | [T_k, 68, 2] | int16 | položka vlevo a vpravo od čáry (uvnitř položky ona sama) |
 | `ring{k}_turn` | [T_k] | float64 | otočení kotouče prstence k proti kotouči prstence 2 |
 | `ring{k}_run` | [T_k, 68, 2] | int16 | běh, na kterém čára je (index běhu prstence k), −1 mimo běh |
-| `ring{k}_run_cut`, `ring{k}_run_through` | [T_k, 68, 2] | int8 | totéž co `cut` a `through`, po znacích běhu (0 a −1 mimo běh) |
+| `ring{k}_run_cut`, `ring{k}_run_through`, `ring{k}_run_first`, `ring{k}_run_last` | [T_k, 68, 2] | int8 | totéž co `cut`, `through`, `first` a `last`, po znacích běhu (0 a −1 mimo běh) |
 | `ring{k}_run_clearance`, `ring{k}_run_margin` | [T_k, 68, 2] | float32 | totéž co `clearance` a `margin`, k okrajům běhu a středům jeho znaků (NaN mimo běh) |
 | `ring{k}_item_run` | [N_k] | int16 | pro každé místo prstence k jeho běh, −1 mimo běh |
 | `ring{k}_runs` | [R_k, 2] | int16 | každý běh: první místo a počet položek (běh přes místo 0 pokračuje od 0) |
@@ -117,7 +118,7 @@ Zadání `docs/distributed/vm/wheel_vm2_zadani_2026-10-29.md`, „Požadavky 1. 
 
 Pole `ring{k}_run*`, `ring{k}_item_run` a `ring{k}_runs` jsou v tabulce jen v režimu `joined` a `both`; v `separate` chybí (`meta.runs.fields` prázdné). Prstenec bez běhů (výchozí prstenec 2) má `ring{k}_run` celé −1 a `ring{k}_runs` tvaru [0, 2].
 
-Osy: T_k = kombinace voleb párů prstence k, 68 = místo řady, na kterém stojí ukazatel, 2 = strana (0 `front` = nit, 0 a 1 = pravítko), N_k = položky prstence k, R_k = jeho běhy. `meta`: `format` (`vm2_geometry/2`), `layout`, `discs`, `pointer_ring`, `sides`, `pointers` (`thread` [0], `ruler` [0, 1]), `point` (použitý bod, výchozí 0,5), `tolerance`, `runs` (`mode`, `gap` a `gap_unit` výšky glyfu, `rings`, `fields` pole běhů, `no_run` −1), `gap`, `anchors`, `target_rings`, `pairs` (každá volba: kotva, cíl s místem, textem a `run` = index běhu nebo −1, otočení; volba 0 `null`), `rings` (pro každý prstenec `pairs`, `shape`, položky s místem, textem, druhem, obloukem, znaky kola s oblouky a kvalitou měření a `run`, a `runs`: index, místa, text, oblouk, mezery ve výškách glyfu, znaky), `source` (sha tabulky prstenců a úhlů glyfů).
+Osy: T_k = kombinace voleb párů prstence k, 68 = místo řady, na kterém stojí ukazatel, 2 = strana (0 `front` = nit, 0 a 1 = pravítko), N_k = položky prstence k, R_k = jeho běhy. `meta`: `format` (`vm2_geometry/3`, od 10. 11. 2026 s poli `first` a `last`), `layout`, `discs`, `pointer_ring`, `sides`, `pointers` (`thread` [0], `ruler` [0, 1]), `point` (použitý bod, výchozí 0,5), `tolerance`, `under` (pravidlo pole `cut`), `runs` (`mode`, `gap` a `gap_unit` výšky glyfu, `rings`, `fields` pole běhů, `no_run` −1), `gap`, `anchors`, `target_rings`, `pairs` (každá volba: kotva, cíl s místem, textem a `run` = index běhu nebo −1, otočení; volba 0 `null`), `rings` (pro každý prstenec `pairs`, `shape`, položky s místem, textem, druhem, obloukem, znaky kola s oblouky a kvalitou měření a `run`, a `runs`: index, místa, text, oblouk, mezery ve výškách glyfu, znaky), `source` (sha tabulky prstenců a úhlů glyfů).
 
 **Jak VM čte obě čtení:** `separate` bere jen `ring{k}_item` a spol.; `joined` tam, kde `ring{k}_run` ≥ 0, bere běh (`meta.rings[k].runs[run].text`, řez `run_cut`), jinde položku; `both` tam, kde `ring{k}_run` ≥ 0, má dvě alternativy (položka nebo mezera, a běh). Krok po položkách v `joined` z `ring{k}_item_run` a `ring{k}_runs` (běh = jedna položka).
 

@@ -431,6 +431,8 @@ def test_the_tables_for_the_vm_say_what_cut_says(under):
         item = tables.arrays[f"ring{ring}_item"].reshape(-1)
         through = tables.arrays[f"ring{ring}_through"].reshape(-1)
         before = tables.arrays[f"ring{ring}_cut"].reshape(-1)
+        first = tables.arrays[f"ring{ring}_first"].reshape(-1)
+        last = tables.arrays[f"ring{ring}_last"].reshape(-1)
 
         assert tables.arrays[f"ring{ring}_item"].shape == shape
         for index, crossing in enumerate(expected):
@@ -440,11 +442,44 @@ def test_the_tables_for_the_vm_say_what_cut_says(under):
             (way,) = cut.split(crossing, rule)
             assert before[index] == way.before, f"ring {ring} entry {index}"
             assert through[index] == (crossing.on[0] if crossing.on[0] != crossing.on[1] else -1)
+            assert (first[index], last[index]) == crossing.on, f"ring {ring} entry {index}"
 
 
-def test_the_tables_refuse_a_rule_that_gives_two_cuts_or_drops_a_sign():
+def test_the_field_cut_of_the_tables_refuses_a_rule_that_gives_two_cuts_or_drops_a_sign():
     from box.wheel import geometry_vm
 
     for under in (cut.BOTH, cut.SKIP):
         with pytest.raises(ValueError):
             geometry_vm.crossing_at(1, 226.0, under=under)
+
+
+@pytest.mark.parametrize("ring", cut.ROUND_RINGS)
+@pytest.mark.parametrize("under", cut.UNDERS)
+def test_a_crossing_for_the_vm_splits_as_cut_does_under_every_rule(ring, under):
+    """Lines every 0.37 degrees round a ring: the pieces before and after the line by signs, under each rule."""
+    from box.wheel import geometry_vm
+
+    rule = cut.Rule(cut.SIGN, under)
+    for angle in np.arange(0.0, 360.0, 0.37):
+        (crossing,) = cut.cross(ring, float(angle), cut.SIGN)
+        found = geometry_vm.crossing_at(ring, float(angle))
+        if crossing.item is None:
+            assert found.item == geometry_vm.GAP
+            continue
+
+        expected = {("".join(one.text for one in crossing.atoms[: way.before]), "".join(one.text for one in crossing.atoms[way.after :])) for way in cut.split(crossing, rule)}
+        assert set(found.splits(under)) == expected, f"ring {ring} at {angle:.2f}"
+
+
+def test_line_5_of_f66r_for_the_vm_under_every_rule():
+    """The thread of I290 as the VM sees it: the a of qokar goes where the rule says."""
+    from box.wheel import geometry_vm
+
+    found = geometry_vm.crossing_at(1, row_middle(53))
+
+    assert found.text() == "qokar" and (found.first, found.last) == (3, 4)
+    assert found.splits(cut.AFTER) == (("qok", "ar"),)
+    assert found.splits(cut.BEFORE) == (("qoka", "r"),)
+    assert found.splits(cut.SKIP) == (("qok", "r"),)
+    assert found.splits(cut.BOTH) == (("qok", "ar"), ("qoka", "r"))
+    assert found.splits(cut.NEARER) in ((("qok", "ar"),), (("qoka", "r"),))

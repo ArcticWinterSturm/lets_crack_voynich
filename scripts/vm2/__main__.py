@@ -13,6 +13,9 @@ VM2 from the command line (README.md beside this file).
            [--first-sign] [--search] [--trace FILE] [--no-ops]
                                 Program 0 (layers 3 and 4) on his reading: every section's best path and sum, the
                                 null of the same code on the words shuffled inside every section, the reading
+  outer --file P --holes NAME=value,... [--pages f66r] [--lines f66r.54,...] [--layout 12|34] [--sections SPEC]
+                                a program of steps without a letter (vm2.outer, the outer layer): which words it
+                                writes from which pieces at which places of the wheel, and where it breaks
 
 --human K is the K-th combination of wheel_vm.HUMAN_AXES (wheel_vm.human_space order), --wave1 K the K-th machine of
 geo_readback's wave 1 (readback.MACHINES). The trace is JSONL, one step a line (trace.py).
@@ -46,6 +49,11 @@ def main() -> None:
 
         run0.main(args)
         return
+    if args.command == "outer":
+        from vm2 import outer
+
+        outer.main(args)
+        return
     if args.command == "show" and args.file:
         from vm2 import asm
 
@@ -59,11 +67,11 @@ def main() -> None:
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    p.add_argument("command", choices=("build", "show", "decode", "forward", "program0"))
+    p.add_argument("command", choices=("build", "show", "decode", "forward", "program0", "outer"))
     which = p.add_mutually_exclusive_group()
     which.add_argument("--human", type=int, help="the K-th combination of the bounded space")
     which.add_argument("--wave1", type=int, help="the K-th machine of wave 1")
-    which.add_argument("--file", help="show: a program in VM2's text form")
+    which.add_argument("--file", help="show, outer: a program in VM2's text form")
     p.add_argument("--origin", type=int, default=None, help="start of the alphabet (default: drawn; program0: 0)")
     p.add_argument("--seed", type=int, default=1101, help="draws the start, B per line, D2 and the markers")
     p.add_argument("--trace", help="write the trace (JSONL) here")
@@ -84,6 +92,10 @@ def parse_args() -> argparse.Namespace:
     zero.add_argument("--cost", action="store_true", help="the human cost as a weight (cut dear, sign cheap)")
     zero.add_argument("--first-sign", action="store_true", help="every section's first sign aims the beak (the rotation)")
     zero.add_argument("--search", action="store_true", help="the start of the alphabet x output view x side at the rotation, by the sum, against the null")
+    steps = p.add_argument_group("outer (steps without a letter)")
+    steps.add_argument("--holes", default=None, help="the program's holes, NAME=value,...; a value is a number or the name of a view")
+    steps.add_argument("--lines", default=None, help="only these lines (loci, comma-separated); default every line of the pages")
+    steps.add_argument("--layout", default="12|34", help="the discs (box.wheel.disc.LAYOUTS)")
     return p.parse_args()
 
 

@@ -163,7 +163,26 @@ Výsledek: [data/results/2026-11-01_vm2_gate](../../data/results/2026-11-01_vm2_
 | první znak úseku | `setting_choices`: znak X → natočení, které namíří zobáček (výchozí `v` řady, čtvrtina 1) na položku prstence 4 začínající X (geometrie vrstvy 1, ne volná tabulka); X se ze slova vyjme (`run0 --first-sign`, `check.with_first_signs`) | RemoteFox („první znak odstavce je ve skutečnosti nastavení kola“), „posuň zobáček na X“ doplněk |
 | slovo = krok | `word_step`: předpona (A4 `qo o q d y s`, vstup WORD0, odečte ji ovladač) = kvadrant (díry `PQ_k`), jádro = jeden kus = písmeno, koncovka = písař volí, o kolik se ukazatel P posune (WORD: `CHOOSE`, `PUT` jejích jednotek, P += e); stav P 68 × Q 4 | RemoteFox („předpona, prostředek, konec“), význam slotů doplněk (hypotéza) |
 
+**Znak pod čarou jako volba programu (10. 11. 2026):** vedle kusů `before` a `after` (řez podle pravidla, se kterým se stavěly tabulky) má `views.geometry_world(tables, pieces=…)` kusy, které samy říkají, co se znakem pod čarou: `before.with`, `before.without`, `after.with`, `after.without` (pohledy `r{k}.before.with` atd.). Pravidlo `box.wheel.cut` je pak výběr pohledů, `views.pieces_under("skip")` je vyjmenuje, a program ho smí volit podle stavu (RemoteFox 8. 11.: „pokud jo, tak vynechas znak“): pole `FIRST{k}`, `LAST{k}`, `THROUGH{k}` jsou tabulky pro `TAB`. Příklad na kole: nit středem `d` čtvrté čtvrtiny prochází `a` slova `qokar`; `r1.before.without` čte `qok`, `r1.before.with` `qoka`, `r1.after.without` `r`, `r1.after.with` `ar`. Test `tests/vm2/test_views.py` (pohledy proti `cut.split` pro každé pravidlo).
+
 Pohledy pro přepínače staví `views.geometry_world(..., neighbours, bench, shift, twins)`; výchozí vypnuté, svět je pak pohled po pohledu svět vrstvy 2 (test). Řádek W nese masku pohledů v 64 bitech: 18 hlavních + 18 navíc + 18 dvojčat.
+
+## Krok bez písmene: VM pro vnější vrstvu (10. 11. 2026)
+
+[outer.py](outer.py), testy [tests/vm2/test_outer.py](../../tests/vm2/test_outer.py). **Takhle jsem to pochopila:** poslední krok písaře opisuje kusy z kola; které písmeno otevřeného textu za kusem stálo, je otázka kroků před ním. Program posledního kroku proto písmeno nemá: blok `letter` znamená „vezmi další kus“ a řídí ho jen stav kola (a `CHOOSE`, kde má písař volbu). V jádře se nic nemění, abeceda je jeho parametr: tady má jeden symbol s nulovou cenou, takže cesta existuje právě tehdy, když program slovo z kola napíše. Program je jeden a čte se beze změny přes všechny řádky (RemoteFox 10. 11.: „ty postupy sifrovani budou porad stejny. muzou mit nejaky if podminky“); větve jsou `BR` nad stavem a nad tabulkami kola (`ITEM{k}`, `THROUGH{k}`, `FIRST{k}`, `LAST{k}`, index rho × 136 + q), které `outer.machine` programu podá.
+
+**Kde se to zlomí:** `outer.read` čte úsek, dokud má program cestu, slovo, které nenapíše, označí a za ním začne znovu jako na začátku úseku (stav 0). O stavu kola po nevysvětleném slově se nic nepředpokládá. Skluz jádra je vypnutý: pod programem se stavem většinou projít nemůže a pak shodí celý úsek.
+
+**Příklad na skutečném kole** ([examples/two_pieces.vm2](examples/two_pieces.vm2), ukázka zápisu, ne tvrzení o písaři):
+
+```
+cd data
+PYTHONPATH=../scripts ~/voynich_venv/bin/python3 -m vm2 outer --file ../scripts/vm2/examples/two_pieces.vm2 --pages f66r --lines f66r.54 --holes P=53,T=228,A=r1.before.without,B=r4.after.with,C=r4.after.without
+```
+
+Nit na `d` čtvrté čtvrtiny (místo 53), vnitřní disk otočený tak, že nit leží na prvním `e` z `ee` v `oteeody`. Pátý řádek f66r: `qokeeody` = `qok` + `eeody` (znak pod nití vzatý), `qokeody` = `qok` + `eody` (znak pod nití vynechaný), dvakrát, pak zlom na `qokar` a `sheky`, znovu `qokeeody`, zlom na `okedy` a `kodary`; 4 slova z 8. Test hlídá, že VM napíše slovo právě při těch natočeních, kde ty dva kusy vyřízne `box.wheel.cut`.
+
+Z Pythonu: `m = outer.machine(text, world, tabs)`, `built = outer.lattice(words, world)`, `reads = outer.read(m, built, text_)` (na slovo: napsané nebo ne, kusy s pohledem, místem řady, stranou a indexem natočení, stav před a po), `outer.describe(reads, …)` pro lidi. Svět se všemi druhy kusu: `views.geometry_world(tables, pieces=outer.EVERY_PIECE)`.
 
 ## Kontrola (planty)
 
@@ -252,9 +271,11 @@ Nejlepší cesta úseku je 1,6× až 3,6× pomalejší než slovo po slovu: drž
 | `program0.py` | Program 0 a přepínače vrstvy 4, slovo = krok, první znak → natočení |
 | `check.py` | planty s lokálními chybami písaře, čtení zpět, nula |
 | `run0.py` | Program 0 nad rukopisem (`python -m vm2 program0`) |
+| `outer.py` | krok bez písmene: program vnější vrstvy nad rukopisem (`python -m vm2 outer`), čtení se zlomy, výpis v polohách kola |
 | `trace.py` | JSONL |
 | `gate.py`, `oracle_vm1.c` | brána |
 | `examples/program0.vm2` | Program 0 ze zadání (bez přepínačů) |
+| `examples/two_pieces.vm2` | ukázka programu bez písmene: dva kusy na slovo při jedné poloze niti |
 
 Testy: `tests/vm2/` (`timeout -s KILL 300 ~/voynich_venv/bin/python3 -m pytest tests/vm2 -q`, asi 50 s): `test_sections.py` (vrstva 3 proti výčtu všech cest), `test_layer34.py` (planty každé funkce, negativní kontrola, nula, úseky z jeho čtení).
 

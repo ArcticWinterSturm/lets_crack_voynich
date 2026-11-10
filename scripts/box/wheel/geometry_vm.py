@@ -99,15 +99,15 @@ JOINED = "joined"
 BOTH = "both"
 MODES = (SEPARATE, JOINED, BOTH)
 DEFAULT_MODE = BOTH
-FORMAT = "vm2_geometry/2"
+FORMAT = "vm2_geometry/3"
 OVERLAP_SLACK = 1e-6
 TURNS_PER_CHUNK = 2048
 ANGLE_DECIMALS = 9
 SIDES_INDEX = (FRONT, BACK)
-TABLE_FIELDS = ("item", "cut", "through", "clearance", "margin", "left", "right")
-TABLE_TYPES = (np.int16, np.int8, np.int8, np.float32, np.float32, np.int16, np.int16)
-RUN_FIELDS = ("run", "run_cut", "run_through", "run_clearance", "run_margin")
-RUN_TYPES = (np.int16, np.int8, np.int8, np.float32, np.float32)
+TABLE_FIELDS = ("item", "cut", "through", "clearance", "margin", "left", "right", "first", "last")
+TABLE_TYPES = (np.int16, np.int8, np.int8, np.float32, np.float32, np.int16, np.int16, np.int8, np.int8)
+RUN_FIELDS = ("run", "run_cut", "run_through", "run_clearance", "run_margin", "run_first", "run_last")
+RUN_TYPES = (np.int16, np.int8, np.int8, np.float32, np.float32, np.int8, np.int8)
 
 
 def main(argv: list[str] | None = None) -> None:
@@ -348,15 +348,17 @@ def crossing_at(ring: int, angle: float, side: int = FRONT, tolerance: float = D
     """What a line at a drawn angle of a ring crosses on it, with the joined reading when it is on a run."""
     angles = np.array([angle])
     separate = cross_angles(ring, angles, tolerance, under)
-    run, signs_left, through, clearance, margin = (value.item() for value in cross_runs(ring, angles, separate, tolerance, rule, under))
-    joined = None if run == NO_RUN else RunCrossing(runs(ring, rule)[run], side, angle % 360, signs_left, through, clearance, margin)
-    return Crossing(ring, side, angle % 360, *(value.item() for value in separate), joined)
+    nearer = separate if under == cut.NEARER else cross_angles(ring, angles, tolerance, cut.NEARER)
+    run, *of_run = (value.item() for value in cross_runs(ring, angles, separate, tolerance, rule, under))
+    run_nearer = cross_runs(ring, angles, nearer, tolerance, rule, cut.NEARER)[1].item()
+    joined = None if run == NO_RUN else RunCrossing(runs(ring, rule)[run], side, angle % 360, *of_run, run_nearer)
+    return Crossing(ring, side, angle % 360, *(value.item() for value in separate), nearer[1].item(), joined)
 
 
 def cross_angles(ring: int, angles: np.ndarray, tolerance: float = DEFAULT_TOLERANCE, under: str = DEFAULT_UNDER) -> tuple[np.ndarray, ...]:
     """
     Crossings of a ring at drawn angles, vectorised: item (GAP in a gap beyond tolerance), cut, through, clearance,
-    margin, left, right (left and right are the item itself inside it).
+    margin, left, right (left and right are the item itself inside it), first, last (TABLE_FIELDS).
     """
     return cross_layout(ring_layout(ring), angles, tolerance, under)
 
@@ -364,30 +366,40 @@ def cross_angles(ring: int, angles: np.ndarray, tolerance: float = DEFAULT_TOLER
 def cross_runs(ring: int, angles: np.ndarray, separate: tuple[np.ndarray, ...], tolerance: float = DEFAULT_TOLERANCE, rule: RunRule = DEFAULT_RUN_RULE, under: str = DEFAULT_UNDER) -> tuple[np.ndarray, ...]:
     """
     The joined reading of the crossings `separate` (cross_angles at the same angles): run (NO_RUN where the line is
-    not on a run), cut, through, clearance and margin by the signs of the run. A line is on a run when the separate
+    not on a run), cut, through, clearance, margin, first and last by the signs of the run (RUN_FIELDS). A line is on a run when the separate
     reading is one of its items (also taken by tolerance) or a gap between two of them.
     """
     found = runs(ring, rule)
     if not found:
-        return np.full(len(angles), NO_RUN), np.zeros(len(angles), dtype=np.int64), np.full(len(angles), -1), np.full(len(angles), np.nan), np.full(len(angles), np.nan)
+        nothing = np.zeros(len(angles), dtype=np.int64)
+        return np.full(len(angles), NO_RUN), nothing, np.full(len(angles), -1), np.full(len(angles), np.nan), np.full(len(angles), np.nan), nothing, nothing
 
-    run, signs_left, through, clearance, margin, _, _ = cross_layout(run_layout(ring, rule), angles, tolerance, under)
-    item, _, _, _, _, left, right = separate
+    run, signs_left, through, clearance, margin, _, _, first, last = cross_layout(run_layout(ring, rule), angles, tolerance, under)
+    item, _, _, _, _, left, right, _, _ = separate
     of_item = item_runs(ring, rule)
     on_item = (item != GAP) & (of_item[np.maximum(item, 0)] == run)
     in_gap = (item == GAP) & (of_item[left] == run) & (of_item[right] == run)
     valid = (run != GAP) & (on_item | in_gap)
-    return np.where(valid, run, NO_RUN), np.where(valid, signs_left, 0), np.where(valid, through, -1), np.where(valid, clearance, np.nan), np.where(valid, margin, np.nan)
+    return (
+        np.where(valid, run, NO_RUN),
+        np.where(valid, signs_left, 0),
+        np.where(valid, through, -1),
+        np.where(valid, clearance, np.nan),
+        np.where(valid, margin, np.nan),
+        np.where(valid, first, 0),
+        np.where(valid, last, 0),
+    )
 
 
 def cross_layout(layout: cut.Layout, angles: np.ndarray, tolerance: float, under: str = DEFAULT_UNDER) -> tuple[np.ndarray, ...]:
     """
     cross_angles over any layout: the items of a ring, or its runs (run_layout). What the line crosses is
-    box.wheel.cut.cross_many; `under` says to which side the sign under the line goes (a table holds one cut per
-    line, so only the rules that give one).
+    box.wheel.cut.cross_many. Two facts need no rule: `first`, the signs that lie whole before the line, and `last`,
+    those and the sign under it (first == last between two signs); every rule of box.wheel.cut is a choice between
+    them (Crossing.splits). `cut` is the one cut of the rule `under`, so only of a rule that gives one.
 
     Raises:
-        ValueError: A rule for the sign under the line that does not give one cut.
+        ValueError: A rule for the sign under the line that does not give one cut (take first and last).
     """
     crossed = cut.cross_many(layout, angles, tolerance)
     if under == cut.NEARER:
@@ -397,8 +409,9 @@ def cross_layout(layout: cut.Layout, angles: np.ndarray, tolerance: float, under
     elif under == cut.AFTER:
         signs_left = crossed.before
     else:
-        raise ValueError(f"the tables hold one cut per line: the sign under it goes {cut.NEARER}, {cut.BEFORE} or {cut.AFTER}, not {under!r}")
-    return crossed.item, signs_left, crossed.through, crossed.clearance, crossed.margin, crossed.left, crossed.right
+        raise ValueError(f"the field `cut` is one cut per line: the sign under it goes {cut.NEARER}, {cut.BEFORE} or {cut.AFTER}, not {under!r}; `first` and `last` hold every rule")
+    last = crossed.before + (crossed.through >= 0)
+    return crossed.item, signs_left, crossed.through, crossed.clearance, crossed.margin, crossed.left, crossed.right, crossed.before, last
 
 
 def build_tables(
@@ -424,7 +437,7 @@ def build_tables(
     through `point`, 68 places, the tables as before.
 
     under: to which side the sign under the line goes in the field `cut` (box.wheel.cut: nearer, before or after);
-    written into meta["under"].
+    written into meta["under"]. The fields `first` and `last` hold the cut under every rule, also both and skip.
 
     Raises:
         ValueError: An unknown layout or mode, or a row point outside 0..1.
@@ -795,8 +808,10 @@ class Crossing:
     """
     Where a line crosses a ring: the drawn angle on the ring, the item (its place, GAP in a gap), the cut (signs
     left of the line), the sign it passes through (-1 between signs), clearance (degrees: + inside, - in a gap),
-    margin (degrees to the nearest middle of a sign, NaN outside an item), the items left and right of the line, and
-    the joined reading when the line is on a run (None otherwise).
+    margin (degrees to the nearest middle of a sign, NaN outside an item), the items left and right of the line,
+    first and last (the signs whole before the line, and those with the sign under it), nearer (the one of the two
+    on the side that holds less of the sign: the cut under any rule, splits), and the joined reading when the line
+    is on a run (None otherwise).
     """
 
     ring: int
@@ -809,6 +824,9 @@ class Crossing:
     margin: float
     left: int
     right: int
+    first: int
+    last: int
+    nearer: int
     joined: RunCrossing | None = None
 
     @property
@@ -841,6 +859,18 @@ class Crossing:
         signs = [sign.text for sign in wheel_items()[self.ring][self.item].signs]
         return "".join(signs[: self.cut]), "".join(signs[self.cut :])
 
+    def splits(self, under: str) -> tuple[tuple[str, str], ...]:
+        """
+        The item cut by the line under a rule of box.wheel.cut for the sign under it: the piece before the line and
+        the piece after it, one pair but two under `both`; `skip` leaves the sign out of both pieces.
+
+        Raises:
+            ValueError: A gap, or an unknown rule.
+        """
+        if self.item == GAP:
+            raise ValueError("a gap has no pieces")
+        return splits_of(tuple(sign.text for sign in wheel_items()[self.ring][self.item].signs), self.first, self.last, self.nearer, under)
+
     def describe(self) -> str:
         items = wheel_items()[self.ring]
         where = f"ring {self.ring} {SIDES[self.side]:<5} {self.angle:7.2f}"
@@ -862,6 +892,9 @@ class RunCrossing:
     through: int
     clearance: float
     margin: float
+    first: int
+    last: int
+    nearer: int
 
     @property
     def is_gap(self) -> bool:
@@ -875,11 +908,29 @@ class RunCrossing:
         signs = [sign.text for sign in self.run.signs]
         return "".join(signs[: self.cut]), "".join(signs[self.cut :])
 
+    def splits(self, under: str) -> tuple[tuple[str, str], ...]:
+        """The run cut by the line under a rule of box.wheel.cut (Crossing.splits)."""
+        return splits_of(tuple(sign.text for sign in self.run.signs), self.first, self.last, self.nearer, under)
+
     def describe(self) -> str:
         left, right = self.halves()
         places = f"r{self.run.ring}:{self.run.places[0]}-{self.run.places[-1]}"
         near = f"  near: in a gap {-self.clearance:.2f} from it" if self.is_gap else f"  margin {self.margin:.2f}"
         return f"ring {self.run.ring} {SIDES[self.side]:<5} {self.angle:7.2f}  {places} run {self.run.index} {self.run.text:<6} {left}|{right}" + near
+
+
+def splits_of(signs: tuple[str, ...], first: int, last: int, nearer: int, under: str) -> tuple[tuple[str, str], ...]:
+    """
+    The pieces before and after a line that leaves `first` signs whole before it and passes through the sign up to
+    `last`, under a rule of box.wheel.cut (the same choice as cut.split, by signs).
+
+    Raises:
+        ValueError: An unknown rule.
+    """
+    if under not in cut.UNDERS:
+        raise ValueError(f"unknown rule {under!r} for the sign under the line: one of {', '.join(cut.UNDERS)}")
+    ends = {cut.BEFORE: ((last, last),), cut.AFTER: ((first, first),), cut.NEARER: ((nearer, nearer),), cut.SKIP: ((first, last),), cut.BOTH: ((first, first), (last, last))}[under]
+    return tuple(dict.fromkeys(("".join(signs[:before]), "".join(signs[after:])) for before, after in ends))
 
 
 @dataclass(frozen=True)

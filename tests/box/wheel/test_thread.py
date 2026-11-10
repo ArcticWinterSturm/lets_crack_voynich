@@ -269,3 +269,26 @@ def test_row_singles_pin_the_row_in_qokeedy_and_crack_kodary(paper) -> None:
 
     assert kept("qokeedy") and all(c.basic[1] is not None for c in kept("qokeedy"))
     assert kept("kodary") == []
+
+
+def test_a_thread_through_the_middle_of_the_arc_of_any_piece_cuts_that_piece() -> None:
+    """
+    Every piece the module offers on rings 1 to 4 as whole, left or right, against the core of the cut: a thread
+    laid in the middle of the piece's arc crosses its item and, under the module's rule (a glyph under the thread
+    goes either way), cuts out exactly its glyphs.
+    """
+    from box.wheel import arcs
+    from box.wheel import cut
+
+    checked = 0
+    for spots in thread.spot_index(envelope.MODE, thread.RINGS).values():
+        for spot in spots:
+            if spot.ring not in cut.ROUND_RINGS or spot.cut not in thread.PROTOTYPE_CUTS:
+                continue
+
+            (crossing,) = cut.cross(spot.ring, arcs.middle(spot.arc), cut.GLYPH)
+            wanted = "".join(one.text for one in crossing.atoms[spot.glyph_start : spot.glyph_end])
+            assert crossing.place == spot.place, spot.label()
+            assert wanted in {piece.text for piece in cut.pieces(crossing, thread.CUT_RULE)}, spot.label()
+            checked += 1
+    assert checked > 500

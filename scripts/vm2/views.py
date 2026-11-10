@@ -1,5 +1,5 @@
 """
-Views for VM2 from layer 1's tables (box.wheel.geometry_vm, format vm2_geometry/2; README.md beside this file,
+Views for VM2 from layer 1's tables (box.wheel.geometry_vm, format vm2_geometry/3; README.md beside this file,
 "Formát tabulek pro vrstvu 1").
 
 Layer 1 gives, for every output ring k, arrays [T_k, 68, 2]: T_k the rotations (the choices of the pairs between
@@ -9,6 +9,12 @@ ring and kind of piece (whole, before the line, after it) is one grid view: READ
 index in ring k's table and q = 2 x place + side; a gap or an empty piece fails the path. The same fields go into
 tables for TAB (`ITEM3`, `CUT3`, `THROUGH3`: index rho x 136 + q, with row points rho x 136 x points + q), so a program can test for a gap before it reads
 and take another way there (the bench as the wheel's failure signal) instead of failing.
+
+The sign under the line (box.wheel.cut): the pieces `before` and `after` are cut at the tables' `cut`, one rule
+for the whole table (meta["under"]). The pieces `before.with`, `before.without`, `after.with` and `after.without`
+are cut at the tables' facts `first` and `last` and say themselves whether they hold the sign under the line, so
+a program picks the rule by the view it reads, also by its state (RemoteFox 8 Nov 2026: "pokud jo, tak vynechas
+znak"): pieces_under(rule) names the views of a rule, and FIRST{k}, LAST{k} and THROUGH{k} are tables for TAB.
 
 Tables built with row points (geometry_vm.build_tables(row_points=...), the point of the thread inside its sign of
 the row as an axis) have 68 x points pointer places, the point slowest: q = 2 x (point x 68 + place) + side, and the
@@ -20,9 +26,25 @@ from __future__ import annotations
 import numpy as np
 
 from vm2 import core
+from box.wheel import cut
 from box.wheel import geometry_vm
 
-PIECES = ("whole", "before", "after")
+WHOLE = "whole"
+PIECES = (WHOLE, "before", "after")
+PIECE_CUTS = {
+    "before": ("before", "cut"),
+    "after": ("after", "cut"),
+    "before.with": ("before", "last"),
+    "before.without": ("before", "first"),
+    "after.with": ("after", "first"),
+    "after.without": ("after", "last"),
+}
+RULE_PIECES = {
+    cut.BEFORE: ("before.with", "after.without"),
+    cut.AFTER: ("before.without", "after.with"),
+    cut.SKIP: ("before.without", "after.without"),
+    cut.BOTH: ("before.with", "before.without", "after.with", "after.without"),
+}
 SIDES = 2
 PLACES = 68
 GALLOWS = ("k", "t", "f", "p")
@@ -42,7 +64,8 @@ def geometry_world(
     """
     The world of the views `r{k}.{piece}` (every item on its own) and, where the tables carry runs (mode joined or
     both), `r{k}.{piece}.joined` (a line on a run of neighbouring marks reads the run, cut at `run_cut`; elsewhere
-    the item); the TAB tables of their fields (ITEM, CUT, THROUGH, and RUN, RUNCUT, RUNTHROUGH where there are runs).
+    the item); the TAB tables of their fields (ITEM, CUT, THROUGH, FIRST, LAST, and RUN, RUNCUT, RUNTHROUGH,
+    RUNFIRST, RUNLAST where there are runs). pieces: any of PIECES and PIECE_CUTS (pieces_under for a rule).
 
     Layer 4, every family off by default (the world is then the one above, view for view):
       neighbours  `r{k}.right`, `r{k}.left`: the whole item right (clockwise) or left of the line; from a gap the
@@ -57,10 +80,14 @@ def geometry_world(
                   scribe's error (a row's views are a 64-bit mask: 18 main + 18 extra + 18 twins)
 
     Raises:
-        ValueError: Tables of another format.
+        ValueError: Tables of another format, or an unknown piece.
     """
     if tables.meta.get("format") != geometry_vm.FORMAT:
         raise ValueError(f"tables of format {tables.meta.get('format')!r}, expected {geometry_vm.FORMAT!r}")
+
+    unknown = [piece for piece in pieces if piece != WHOLE and piece not in PIECE_CUTS]
+    if unknown:
+        raise ValueError(f"unknown pieces {unknown}: {WHOLE} or one of {', '.join(PIECE_CUTS)}")
 
     units: dict[str, int] = {}
     cores: dict[tuple[int, ...], int] = {}
@@ -71,25 +98,26 @@ def geometry_world(
             continue
         ring = tables.meta["rings"][str(k)]
         item = tables.arrays[f"ring{k}_item"].astype(np.int64).reshape(-1)
-        cut = tables.arrays[f"ring{k}_cut"].astype(np.int64).reshape(-1)
+        cuts = {field: tables.arrays[f"ring{k}_{field}"].astype(np.int64).reshape(-1) for field in ("cut", "first", "last")}
         rotations, places = tables.arrays[f"ring{k}_item"].shape[:2]
-        for field in ("item", "cut", "through", "run", "run_cut", "run_through"):
+        for field in ("item", "cut", "through", "first", "last", "run", "run_cut", "run_through", "run_first", "run_last"):
             if f"ring{k}_{field}" in tables.arrays:
                 tabs[f"{field.replace('_', '').upper()}{k}"] = (
                     tables.arrays[f"ring{k}_{field}"].astype(np.int32).reshape(-1)
                 )
         separate = [tuple(s[0] for s in it["signs"]) for it in ring["items"]]
-        readings = [("", item, cut, separate, None)]
+        readings = [("", item, cuts, separate, None)]
         if f"ring{k}_run" in tables.arrays and ring.get("runs"):
             run = tables.arrays[f"ring{k}_run"].astype(np.int64).reshape(-1)
-            run_cut = tables.arrays[f"ring{k}_run_cut"].astype(np.int64).reshape(-1)
+            run_cuts = {field: tables.arrays[f"ring{k}_run_{field}"].astype(np.int64).reshape(-1) for field in ("cut", "first", "last")}
             joined = [tuple(s[0] for s in r["signs"]) for r in ring["runs"]]
-            readings.append((".joined", run, run_cut, joined, (item, cut, separate)))
+            readings.append((".joined", run, run_cuts, joined, (item, cuts, separate)))
         for suffix, which, at, signs, fallback in readings:
             for piece in pieces:
-                lookup = pieces_of(which, at, signs, piece, units, cores)
+                side, field = (WHOLE, "cut") if piece == WHOLE else PIECE_CUTS[piece]
+                lookup = pieces_of(which, at[field], signs, side, units, cores)
                 if fallback is not None:
-                    lookup = np.where(which >= 0, lookup, pieces_of(*fallback[:2], fallback[2], piece, units, cores))
+                    lookup = np.where(which >= 0, lookup, pieces_of(fallback[0], fallback[1][field], fallback[2], side, units, cores))
                 names.append(f"r{k}.{piece}{suffix}")
                 kinds.append(1)
                 a.append(rotations)
@@ -185,6 +213,24 @@ def geometry_world(
         unit_feat=np.zeros((1, max(1, len(units)))),
     )
     return world, tabs
+
+
+def pieces_under(under: str, tables: geometry_vm.Tables | None = None) -> tuple[str, ...]:
+    """
+    The pieces of geometry_world that read a rule of box.wheel.cut for the sign under the line: the whole item and
+    the pieces before and after the line (two of each under `both`, the alternatives of the rule). `nearer` is
+    not a choice between the facts of a table but its field `cut`: it needs `tables` built with it.
+
+    Raises:
+        ValueError: An unknown rule, or `nearer` without tables built under it.
+    """
+    if under == cut.NEARER:
+        if tables is None or tables.meta.get("under") != cut.NEARER:
+            raise ValueError(f"the rule {cut.NEARER} is the field `cut` of tables built with under={cut.NEARER!r}; pass those tables")
+        return PIECES
+    if under not in RULE_PIECES:
+        raise ValueError(f"unknown rule {under!r} for the sign under the line: one of {', '.join(cut.UNDERS)}")
+    return (WHOLE, *RULE_PIECES[under])
 
 
 def pointer_places(tables: geometry_vm.Tables) -> int:

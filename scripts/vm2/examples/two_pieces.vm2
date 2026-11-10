@@ -1,0 +1,46 @@
+; A step without a letter (vm2.outer): every word is two pieces copied off the wheel at one standing of the thread.
+; An example of how such a program is written, not a claim about the scribe. The thread stands on place P of the
+; row; the first piece is read by the view A on the disc of the row (rings 1 and 2 of 12|34: rotation index 0), the
+; second by the view B or, the scribe's choice, the view C, on the inner disc turned to T. The state K counts the
+; pieces of the word; a word of another number of pieces is not written.
+;
+; python -m vm2 outer --file two_pieces.vm2 --pages f66r --lines f66r.54
+;        --holes P=53,T=228,A=r1.before.without,B=r4.after.with,C=r4.after.without
+; reads line 5 of f66r: the thread through d of quarter 4 passes through a of qokar (ring 1) and, at that turn,
+; through the first e of ee in oteeody (ring 4). qok + eeody with the e under the thread taken, qok + eody with it
+; left out.
+program two_pieces
+reg K state 3
+reg P hole 68
+reg T hole 896
+reg A hole 64
+reg B hole 64
+reg C hole 64
+reg q aux
+reg c aux
+letter:
+  ADD q, ZERO, P, #2, 0
+  BR K == #1, second
+  BR K >= #2, dead
+  READ A, ZERO, q
+  MOV K, #1
+  BR ZERO == #0, done
+second:
+  MOV K, #2
+  CHOOSE c, 2
+  BR c == #1, other
+  READ B, T, q
+  BR ZERO == #0, done
+other:
+  READ C, T, q
+  BR ZERO == #0, done
+dead:
+  FAIL
+done:
+word:
+  BR K != #2, bad
+  MOV K, #0
+  BR ZERO == #0, end
+bad:
+  FAIL
+end:
