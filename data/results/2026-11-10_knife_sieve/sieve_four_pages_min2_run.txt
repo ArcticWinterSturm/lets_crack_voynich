@@ -1,0 +1,510 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox), remotefox/cteni/f58r.txt bee3d4660041 (remotefox), remotefox/cteni/f49v.txt 9cfb1370e2b4 (remotefox), remotefox/cteni/f85r1.txt 4e70fac62e6a (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+1135 words in 134 lines on f66r, f58r, f49v, f85r1; 685 word types, 1 with a sign off the wheel
+pieces of at least 2 sign(s); grid 0.05 degrees; null: 20 draws of the marks' angles
+
+== discs 1|234, the sign under the mark: before; 126 parts, 15876 programs
+   words written by a program: median 0, 99th percentile 15, best 47 of 1135
+   null (marks anywhere): best program of a draw 47 to 47, median 47; 20 of 20 draws reach the real best
+     47  before v r1:0 on ring 3  +  after v r1:0 on ring 3
+     47  before v r1:35 on ring 3  +  after v r1:35 on ring 3
+     47  before v r1:3 (of vs) on ring 3  +  after v r1:3 (of vs) on ring 3
+     44  before @169;v r2:26 on ring 1  +  after @171; r2:64 on ring 1
+     42  before @170; r4:7 on ring 1  +  after @169;v r2:26 on ring 1
+     41  before v r1:0 on ring 3  +  after x r4:33 on ring 1
+     40  before x r2:39 on ring 1  +  after v r1:35 on ring 3
+     40  before @170; r2:29 on ring 1  +  after @172; r2:67 on ring 1
+
+-- before v r1:0 on ring 3  +  after v r1:0 on ring 3   (discs 1|234, before, pieces of at least 2)
+   f66r.61   ~qokchey ~qokaiir ~cheky ~daly daiin(61.9) ~dalshedy ~chedy ~lkarol ~okedy
+   f66r.62   ~ol ~cheeky ~daiir ~chky ~axor ~akar ~sh ~y daiin(61.9)
+   f66r.68   ~sair ~ol daiin(61.9) =daiin(61.9) ~dal ~dol ~cheody ~dairaly ~dairal ~dolarshydor
+   f66r.74   ~ydaiin ~shedy ~otchedy ~oteochey ~tolchedy ~lsheody ~qoky daiin(61.9) ~otam
+   f66r.75   ~tcheo ~sheor ~oteody ~lpchees ~ol ~ar ~alkey otey(348.4) ~ltsholy ~shecthy ~rol
+   f66r.76   daiin(61.9) ~sheol ~qocthedy ~qokedy ~lchey ~qokaly ~shcthy ~qotal ~otchdy
+   f66r.78   ~dor aiin(49.9) ~sheeol ~lshedy ~lchedy ~cheedy ~shekol ~dalol ~lodaiin
+   f66r.80   daiin(61.9) ~shey ~qoteoly ~raiin ~sheedy ~shcthy ~lkeol ~qokol ~dkar
+   f66r.81   ~lchey ~lkeedy chety(174.5) ~shekaly ~shckhar
+   f58r.4    ~dshor ~sholar aiin(49.9) ~shalom ~shaly ~dalchy ~oteom ~dal ~sholalaim
+   f58r.6    ~torchey ~otaiin ~chary ~oteory otal(37.8) ~dalchor ~ykeey ~choltam
+   f58r.7    ~saiin ~cholkeey ~dal ~shom ~sholteol ~ytalody otey(348.4) ~cheoly ~o ~tchy
+   f58r.9    ~sholaiin ~cheey ~yteodaiin ~qoar aiin(49.9) ~arary ~sheey daiin(61.9) ~e ~alam
+   f58r.17   ~y ~sholshy ~qotoly daiin(61.9) ~ykal ~dalchdy ~qoky ~dal ~ytchody ~s ~olaraly
+   f58r.18   ~darar ~shol ~cholraly ~cholaiin ~odaiin ~chaly ~dalar aiin(49.9) ~okal otal(37.8)
+   f58r.21   ~tcheos ~ycheor ~sheain ~okey ~qotaily daiin(61.9) ~chy ~cholkor ~olkeol ~oty
+   f58r.23   ~shol ~aleedy ~chotar ~okeal ~sheody ~qokalchar otal(37.8) ~choky ~sar
+   f58r.35   ~dtos ~sheol ~qokor ~sharal ~ckhol ~shol ~ar aiin(49.9) ~sheoctham
+   f58r.38   ~s ~ysheos ~okaly ~cheos otey(348.4) ~ykar ~ls aiin(49.9) ~okaiin ~ytolkal
+   f58r.41   ~d ~chol ~chokal ~s aiin(49.9) ~dal ~okals ~alchey
+   f49v.16   ~qoteees ~cheo daiin(61.9) ~dol
+   f49v.22   ~dchol ~cthol daiin(61.9) ~choky
+   f49v.24   ~ochokeey ~ckhey daiin(61.9) ~dain ~chokam
+   f49v.26   ~qokeol ~chokeeody ~otol ~kchos ~chol daiin(61.9)
+   f49v.38   ~chokeo ~sho ~cheor ~cheokchet ~chor daiin(61.9) ~dy daiin(61.9) ~qokm
+   f49v.40   ~oaiin ~chy daiin(61.9) ~chol ~chaiin ~kshardy ~chokchy
+   f49v.44   ~chokaiin ~cho ~dls ~chariin daiin(61.9) ~chain ~dy ~chetcho ~dy
+   f49v.52   ~ykchokeo ~r ~cheey daiin(61.9)
+   f85r1.2   ~yoiin ~cheey ~qocthdy ~otedy ~dol ~ar aiin(49.9) ~okshd ~okchedy ~otedy ~chckhdy ~otam
+   f85r1.4   ~odeedaiin ~qokechy daiin(61.9) ~chekchy ~olshedy ~qokeedy ~doltshdy ~otar ~otchdy ~ols
+   f85r1.8   daiin(61.9) ~chckhdy ~qotchdy ~opchsd ~qokchdy ~otchy ~qodal daiin(61.9) ~dal ~shdar ~oram
+   f85r1.11  ~pdar ~ol ~shdair ~qopcheedy ~dal ~chdal ~chor ~shefshoro ~raiin ~dolor aiin(49.9) ~opakam
+   f85r1.12  ~tdain ~okeody ~lchdy ~lkor ~oeeseary ~dar ~shedaiin ~oto daiin(61.9) ~dlar ~aim
+   f85r1.13  ~rsheodar ~qocthy ~kar ~okaiin ~ykeeeody ~qotal ~ol ~s aiin(49.9) ~ol ~daldy ~shody
+   f85r1.14  ~darar ~sheedy ~keody ~oteody ~s ~ar aiin(49.9) ~cheedy ~otaiin ~dar ~al ~odaiiin
+   f85r1.21  daiin(61.9) ~cheody ~oraiin ~ol ~okaiin ~cheocthey ~olor ~otedy ~qotaiin ~chor ~chedy
+   f85r1.23  ~pchdaiin ~shodaiin ~shofshedy ~yteody ~ypar ~ches aiin(49.9) ~chol ~dy ~qopar ~shetam
+   f85r1.26  ~pchdair ~or ~shshdar ~qopchedy ~opchdy ~qofchdy ~dar ~s ~ain ~chcphdy ~dar ~or daiin(61.9)
+   f85r1.29  ~oees aiin(49.9) ~ol ~keeody ~or ~s ~cheey ~qokchdy ~qotol ~okar ~otar ~otchy ~okam
+   f85r1.30  ~dorchdy ~oraiin ~okeder ~chcthy ~okedy ~chdy ~chdy otal(37.8) ~otchdy ~otalom
+   f85r1.33  ~raraiiin ~shey ~osaiin ~otar ~ytar ~otedy ~or aiin(49.9) ~otar ~olar ~olkeedy
+   written 47 of 1135 words; longest run in a line 2; of 1 neighbouring written pairs 1 share a turn
+
+== discs 1|234, the sign under the mark: after; 126 parts, 15876 programs
+   words written by a program: median 0, 99th percentile 14, best 47 of 1135
+   null (marks anywhere): best program of a draw 47 to 47, median 47; 20 of 20 draws reach the real best
+     47  before v r1:35 on ring 3  +  after v r1:35 on ring 3
+     47  before v r1:0 on ring 3  +  after v r1:0 on ring 3
+     47  before v r1:3 (of vs) on ring 3  +  after v r1:3 (of vs) on ring 3
+     45  before @169;v r2:26 on ring 1  +  after @171; r2:64 on ring 1
+     43  before @172; r2:16 on ring 1  +  after @169;v r2:9 on ring 1
+     42  before v r1:3 (of vs) on ring 3  +  after @172; r2:50 on ring 1
+     41  before v r1:0 on ring 3  +  after @170; r2:63 on ring 1
+     40  before @172; r2:16 on ring 1  +  after v r2:55 on ring 1
+
+-- before v r1:35 on ring 3  +  after v r1:35 on ring 3   (discs 1|234, after, pieces of at least 2)
+   f66r.61   ~qokchey ~qokaiir ~cheky ~daly daiin(246.0) ~dalshedy ~chedy ~lkarol ~okedy
+   f66r.62   ~ol ~cheeky ~daiir ~chky ~axor ~akar ~sh ~y daiin(246.0)
+   f66r.68   ~sair ~ol daiin(246.0) =daiin(246.0) ~dal ~dol ~cheody ~dairaly ~dairal ~dolarshydor
+   f66r.74   ~ydaiin ~shedy ~otchedy ~oteochey ~tolchedy ~lsheody ~qoky daiin(246.0) ~otam
+   f66r.75   ~tcheo ~sheor ~oteody ~lpchees ~ol ~ar ~alkey otey(233.3) ~ltsholy ~shecthy ~rol
+   f66r.76   daiin(246.0) ~sheol ~qocthedy ~qokedy ~lchey ~qokaly ~shcthy ~qotal ~otchdy
+   f66r.78   ~dor aiin(296.2) ~sheeol ~lshedy ~lchedy ~cheedy ~shekol ~dalol ~lodaiin
+   f66r.80   daiin(246.0) ~shey ~qoteoly ~raiin ~sheedy ~shcthy ~lkeol ~qokol ~dkar
+   f66r.81   ~lchey ~lkeedy chety(58.6) ~shekaly ~shckhar
+   f58r.4    ~dshor ~sholar aiin(296.2) ~shalom ~shaly ~dalchy ~oteom ~dal ~sholalaim
+   f58r.6    ~torchey ~otaiin ~chary ~oteory otal(282.2) ~dalchor ~ykeey ~choltam
+   f58r.7    ~saiin ~cholkeey ~dal ~shom ~sholteol ~ytalody otey(233.3) ~cheoly ~o ~tchy
+   f58r.9    ~sholaiin ~cheey ~yteodaiin ~qoar aiin(296.2) ~arary ~sheey daiin(246.0) ~e ~alam
+   f58r.17   ~y ~sholshy ~qotoly daiin(246.0) ~ykal ~dalchdy ~qoky ~dal ~ytchody ~s ~olaraly
+   f58r.18   ~darar ~shol ~cholraly ~cholaiin ~odaiin ~chaly ~dalar aiin(296.2) ~okal otal(282.2)
+   f58r.21   ~tcheos ~ycheor ~sheain ~okey ~qotaily daiin(246.0) ~chy ~cholkor ~olkeol ~oty
+   f58r.23   ~shol ~aleedy ~chotar ~okeal ~sheody ~qokalchar otal(282.2) ~choky ~sar
+   f58r.35   ~dtos ~sheol ~qokor ~sharal ~ckhol ~shol ~ar aiin(296.2) ~sheoctham
+   f58r.38   ~s ~ysheos ~okaly ~cheos otey(233.3) ~ykar ~ls aiin(296.2) ~okaiin ~ytolkal
+   f58r.41   ~d ~chol ~chokal ~s aiin(296.2) ~dal ~okals ~alchey
+   f49v.16   ~qoteees ~cheo daiin(246.0) ~dol
+   f49v.22   ~dchol ~cthol daiin(246.0) ~choky
+   f49v.24   ~ochokeey ~ckhey daiin(246.0) ~dain ~chokam
+   f49v.26   ~qokeol ~chokeeody ~otol ~kchos ~chol daiin(246.0)
+   f49v.38   ~chokeo ~sho ~cheor ~cheokchet ~chor daiin(246.0) ~dy daiin(246.0) ~qokm
+   f49v.40   ~oaiin ~chy daiin(246.0) ~chol ~chaiin ~kshardy ~chokchy
+   f49v.44   ~chokaiin ~cho ~dls ~chariin daiin(246.0) ~chain ~dy ~chetcho ~dy
+   f49v.52   ~ykchokeo ~r ~cheey daiin(246.0)
+   f85r1.2   ~yoiin ~cheey ~qocthdy ~otedy ~dol ~ar aiin(296.2) ~okshd ~okchedy ~otedy ~chckhdy ~otam
+   f85r1.4   ~odeedaiin ~qokechy daiin(246.0) ~chekchy ~olshedy ~qokeedy ~doltshdy ~otar ~otchdy ~ols
+   f85r1.8   daiin(246.0) ~chckhdy ~qotchdy ~opchsd ~qokchdy ~otchy ~qodal daiin(246.0) ~dal ~shdar ~oram
+   f85r1.11  ~pdar ~ol ~shdair ~qopcheedy ~dal ~chdal ~chor ~shefshoro ~raiin ~dolor aiin(296.2) ~opakam
+   f85r1.12  ~tdain ~okeody ~lchdy ~lkor ~oeeseary ~dar ~shedaiin ~oto daiin(246.0) ~dlar ~aim
+   f85r1.13  ~rsheodar ~qocthy ~kar ~okaiin ~ykeeeody ~qotal ~ol ~s aiin(296.2) ~ol ~daldy ~shody
+   f85r1.14  ~darar ~sheedy ~keody ~oteody ~s ~ar aiin(296.2) ~cheedy ~otaiin ~dar ~al ~odaiiin
+   f85r1.21  daiin(246.0) ~cheody ~oraiin ~ol ~okaiin ~cheocthey ~olor ~otedy ~qotaiin ~chor ~chedy
+   f85r1.23  ~pchdaiin ~shodaiin ~shofshedy ~yteody ~ypar ~ches aiin(296.2) ~chol ~dy ~qopar ~shetam
+   f85r1.26  ~pchdair ~or ~shshdar ~qopchedy ~opchdy ~qofchdy ~dar ~s ~ain ~chcphdy ~dar ~or daiin(246.0)
+   f85r1.29  ~oees aiin(296.2) ~ol ~keeody ~or ~s ~cheey ~qokchdy ~qotol ~okar ~otar ~otchy ~okam
+   f85r1.30  ~dorchdy ~oraiin ~okeder ~chcthy ~okedy ~chdy ~chdy otal(282.2) ~otchdy ~otalom
+   f85r1.33  ~raraiiin ~shey ~osaiin ~otar ~ytar ~otedy ~or aiin(296.2) ~otar ~olar ~olkeedy
+   written 47 of 1135 words; longest run in a line 2; of 1 neighbouring written pairs 1 share a turn
+
+== discs 1|234, the sign under the mark: skip; 126 parts, 15876 programs
+   words written by a program: median 0, 99th percentile 14, best 47 of 1135
+   null (marks anywhere): best program of a draw 41 to 47, median 47; 17 of 20 draws reach the real best
+     47  before @172; r2:16 on ring 1  +  after @172; r3:25 on ring 1
+     47  before @172; r2:16 on ring 1  +  after v r2:55 on ring 1
+     46  before @170; r4:7 on ring 1  +  after @170; r2:46 on ring 1
+     42  before @171; r2:13 on ring 1  +  after @172; r2:50 on ring 1
+     42  before @172; r2:67 on ring 1  +  after @172; r2:33 on ring 1
+     42  before @171; r2:30 on ring 1  +  after v r4:1 on ring 1
+     41  before @170; r2:29 on ring 1  +  after @172; r2:67 on ring 1
+     40  before x r4:33 on ring 1  +  after @170; r2:29 on ring 1
+
+-- before @172; r2:16 on ring 1  +  after @172; r3:25 on ring 1   (discs 1|234, skip, pieces of at least 2)
+   f66r.59   ~qocheky ~shcthy ~dalal shedy(252.0) ~chetar ~sheod ~shokaiir ~chckhey ~dard
+   f66r.61   ~qokchey ~qokaiir ~cheky ~daly daiin(66.2) ~dalshedy ~chedy ~lkarol ~okedy
+   f66r.62   ~ol ~cheeky ~daiir ~chky ~axor ~akar ~sh ~y daiin(66.2)
+   f66r.65   ~dorshedy okar(195.2) shedy(252.0) ~kcheody ~chxar ~daly ~fchdar ~cheor ~aly ~ry
+   f66r.66   ~shor ~shckheody ~dal shedy(252.0) ~qokor ~al ~shes
+   f66r.67   ~psheody ~cfhol ~shofol ~okeody ~qokaldy ~ytarody shedy(252.0) =shedy(252.0) ~dair
+   f66r.68   ~sair ~ol daiin(66.2) =daiin(66.2) ~dal ~dol ~cheody ~dairaly ~dairal ~dolarshydor
+   f66r.70   ~todeeey ~keody ~chdy ~keody shedy(252.0) ~shekeefy ~chdy ~sheol ~shol ~kedy ~daly
+   f66r.74   ~ydaiin shedy(252.0) ~otchedy ~oteochey ~tolchedy ~lsheody ~qoky daiin(66.2) ~otam
+   f66r.76   daiin(66.2) ~sheol ~qocthedy ~qokedy ~lchey ~qokaly ~shcthy ~qotal ~otchdy
+   f66r.80   daiin(66.2) ~shey ~qoteoly ~raiin ~sheedy ~shcthy ~lkeol qokol(187.5) ~dkar
+   f58r.1    ~kor ~cholfy ~shofchy ~otoralchy ~chofchol ~sholy otaly(76.9) ~dal ~m
+   f58r.3    ~ykechod ~dalaldam ~ytam ~choty ~otchy otaly(76.9) ~shoty ~s
+   f58r.9    ~sholaiin ~cheey ~yteodaiin ~qoar ~aiin ~arary ~sheey daiin(66.2) ~e ~alam
+   f58r.15   ~daiir ~shal ~qopaim ~cholaly ~dy shedy(252.0)
+   f58r.17   ~y ~sholshy ~qotoly daiin(66.2) ~ykal ~dalchdy ~qoky ~dal ~ytchody ~s ~olaraly
+   f58r.21   ~tcheos ~ycheor ~sheain ~okey ~qotaily daiin(66.2) ~chy ~cholkor ~olkeol ~oty
+   f58r.39   ~dtshol ~dytal okar(195.2) ~olol ~sheol ~qockhy ~qokaly ~salol ~dalam
+   f49v.16   ~qoteees ~cheo daiin(66.2) ~dol
+   f49v.22   ~dchol ~cthol daiin(66.2) ~choky
+   f49v.24   ~ochokeey ~ckhey daiin(66.2) dain(66.5) ~chokam
+   f49v.26   ~qokeol ~chokeeody ~otol ~kchos ~chol daiin(66.2)
+   f49v.38   ~chokeo ~sho ~cheor ~cheokchet ~chor daiin(66.2) ~dy daiin(66.2) ~qokm
+   f49v.40   ~oaiin ~chy daiin(66.2) ~chol ~chaiin ~kshardy ~chokchy
+   f49v.42   ~qokeaiin ~cheochor ~choteey ~kcheol dain(66.5) ~cho ~dairin
+   f49v.44   ~chokaiin ~cho ~dls ~chariin daiin(66.2) ~chain ~dy ~chetcho ~dy
+   f49v.52   ~ykchokeo ~r ~cheey daiin(66.2)
+   f85r1.1   ~pdsheody ~shdol ~shey ~otchdy ~dshedy ~soeeedy ~dchefoey ~sair shedy(252.0) ~sodair ~shey
+   f85r1.4   ~odeedaiin ~qokechy daiin(66.2) ~chekchy ~olshedy ~qokeedy ~doltshdy ~otar ~otchdy ~ols
+   f85r1.6   ~roraiin ~shey ~pchey ~qokeey ~chor ~ol shedy(252.0)
+   f85r1.8   daiin(66.2) ~chckhdy ~qotchdy ~opchsd ~qokchdy ~otchy ~qodal daiin(66.2) ~dal ~shdar ~oram
+   f85r1.9   ~tsheed ~lchey ~qokeshy dair(66.5) ~shedar ~sheol ~qo ~ar ~chofchdy ~qotdety ~ofar
+   f85r1.12  ~tdain ~okeody ~lchdy ~lkor ~oeeseary ~dar ~shedaiin ~oto daiin(66.2) ~dlar ~aim
+   f85r1.16  ~shoiin ~qokar okar(195.2) ~y ~cheey
+   f85r1.21  daiin(66.2) ~cheody ~oraiin ~ol ~okaiin ~cheocthey ~olor ~otedy ~qotaiin ~chor ~chedy
+   f85r1.24  ~tedair ~ykeedy dain(66.5) ~cheedy ~qokar ~chedy okar(195.2) ~sheekeey ~qokedy ~olchedy
+   f85r1.26  ~pchdair ~or ~shshdar ~qopchedy ~opchdy ~qofchdy ~dar ~s ~ain ~chcphdy ~dar ~or daiin(66.2)
+   f85r1.29  ~oees ~aiin ~ol ~keeody ~or ~s ~cheey ~qokchdy ~qotol okar(195.2) ~otar ~otchy ~okam
+   written 47 of 1135 words; longest run in a line 2; of 4 neighbouring written pairs 2 share a turn
+
+== discs 12|34, the sign under the mark: before; 216 parts, 46656 programs
+   words written by a program: median 0, 99th percentile 12, best 52 of 1135
+   null (marks anywhere): best program of a draw 47 to 52, median 52; 18 of 20 draws reach the real best
+     52  before @170; r2:46 on ring 3  +  after v r1:35 on ring 3
+     51  before @170; r2:46 on ring 3  +  after @170; r2:46 on ring 3
+     49  before v r1:35 on ring 3  +  after @170; r2:46 on ring 3
+     47  before @172; r2:16 on ring 3  +  after @172; r2:16 on ring 3
+     47  before @172; r2:50 on ring 3  +  after @172; r2:50 on ring 3
+     47  before @169;v r2:60 on ring 3  +  after @169;v r2:60 on ring 3
+     47  before v r1:3 (of vs) on ring 3  +  after v r1:3 (of vs) on ring 3
+     47  before v r2:4 on ring 3  +  after v r2:4 on ring 3
+
+-- before @170; r2:46 on ring 3  +  after v r1:35 on ring 3   (discs 12|34, before, pieces of at least 2)
+   f66r.61   ~qokchey ~qokaiir ~cheky ~daly daiin(245.6) ~dalshedy ~chedy ~lkarol ~okedy
+   f66r.62   ~ol ~cheeky ~daiir ~chky ~axor ~akar ~sh ~y daiin(245.6)
+   f66r.68   ~sair ~ol daiin(245.6) =daiin(245.6) ~dal ~dol ~cheody ~dairaly ~dairal ~dolarshydor
+   f66r.74   ~ydaiin ~shedy ~otchedy ~oteochey ~tolchedy ~lsheody ~qoky daiin(245.6) ~otam
+   f66r.75   ~tcheo ~sheor ~oteody ~lpchees ~ol ~ar ~alkey otey(235.2) ~ltsholy ~shecthy ~rol
+   f66r.76   daiin(245.6) ~sheol ~qocthedy ~qokedy ~lchey ~qokaly ~shcthy ~qotal ~otchdy
+   f66r.78   ~dor aiin(296.6) ~sheeol ~lshedy ~lchedy ~cheedy ~shekol ~dalol ~lodaiin
+   f66r.80   daiin(245.6) ~shey ~qoteoly ~raiin ~sheedy ~shcthy lkeol(156.8) ~qokol ~dkar
+   f66r.81   ~lchey ~lkeedy chety(61.2) ~shekaly ~shckhar
+   f58r.4    ~dshor ~sholar aiin(296.6) ~shalom ~shaly ~dalchy ~oteom ~dal ~sholalaim
+   f58r.6    ~torchey ~otaiin ~chary ~oteory otal(284.5) ~dalchor ~ykeey ~choltam
+   f58r.7    ~saiin ~cholkeey ~dal ~shom ~sholteol ~ytalody otey(235.2) ~cheoly ~o ~tchy
+   f58r.9    ~sholaiin ~cheey ~yteodaiin ~qoar aiin(296.6) ~arary ~sheey daiin(245.6) ~e ~alam
+   f58r.17   ~y ~sholshy ~qotoly daiin(245.6) ~ykal ~dalchdy ~qoky ~dal ~ytchody ~s ~olaraly
+   f58r.18   ~darar ~shol ~cholraly ~cholaiin ~odaiin ~chaly ~dalar aiin(296.6) ~okal otal(284.5)
+   f58r.21   ~tcheos ~ycheor ~sheain ~okey ~qotaily daiin(245.6) ~chy ~cholkor ~olkeol ~oty
+   f58r.23   ~shol ~aleedy ~chotar ~okeal ~sheody ~qokalchar otal(284.5) ~choky ~sar
+   f58r.35   ~dtos ~sheol ~qokor ~sharal ~ckhol ~shol ~ar aiin(296.6) ~sheoctham
+   f58r.38   ~s ~ysheos ~okaly ~cheos otey(235.2) ~ykar ~ls aiin(296.6) ~okaiin ~ytolkal
+   f58r.41   ~d ~chol ~chokal ~s aiin(296.6) ~dal ~okals ~alchey
+   f49v.16   ~qoteees ~cheo daiin(245.6) ~dol
+   f49v.22   ~dchol ~cthol daiin(245.6) ~choky
+   f49v.24   ~ochokeey ~ckhey daiin(245.6) dain(246.2) ~chokam
+   f49v.26   ~qokeol ~chokeeody ~otol ~kchos ~chol daiin(245.6)
+   f49v.38   ~chokeo ~sho ~cheor ~cheokchet ~chor daiin(245.6) ~dy daiin(245.6) ~qokm
+   f49v.40   ~oaiin ~chy daiin(245.6) ~chol ~chaiin ~kshardy ~chokchy
+   f49v.42   ~qokeaiin ~cheochor ~choteey ~kcheol dain(246.2) ~cho ~dairin
+   f49v.44   ~chokaiin ~cho ~dls ~chariin daiin(245.6) ~chain ~dy ~chetcho ~dy
+   f49v.52   ~ykchokeo ~r ~cheey daiin(245.6)
+   f85r1.2   ~yoiin ~cheey ~qocthdy ~otedy ~dol ~ar aiin(296.6) ~okshd ~okchedy ~otedy ~chckhdy ~otam
+   f85r1.4   ~odeedaiin ~qokechy daiin(245.6) ~chekchy ~olshedy ~qokeedy ~doltshdy ~otar ~otchdy ~ols
+   f85r1.8   daiin(245.6) ~chckhdy ~qotchdy ~opchsd ~qokchdy ~otchy ~qodal daiin(245.6) ~dal ~shdar ~oram
+   f85r1.9   ~tsheed ~lchey ~qokeshy dair(246.2) ~shedar ~sheol ~qo ~ar ~chofchdy ~qotdety ~ofar
+   f85r1.11  ~pdar ~ol ~shdair ~qopcheedy ~dal ~chdal ~chor ~shefshoro ~raiin ~dolor aiin(296.6) ~opakam
+   f85r1.12  ~tdain ~okeody ~lchdy ~lkor ~oeeseary ~dar ~shedaiin ~oto daiin(245.6) ~dlar ~aim
+   f85r1.13  ~rsheodar ~qocthy ~kar ~okaiin ~ykeeeody ~qotal ~ol ~s aiin(296.6) ~ol ~daldy ~shody
+   f85r1.14  ~darar ~sheedy ~keody ~oteody ~s ~ar aiin(296.6) ~cheedy ~otaiin ~dar ~al ~odaiiin
+   f85r1.21  daiin(245.6) ~cheody ~oraiin ~ol ~okaiin ~cheocthey ~olor ~otedy ~qotaiin ~chor ~chedy
+   f85r1.23  ~pchdaiin ~shodaiin ~shofshedy ~yteody ~ypar ~ches aiin(296.6) ~chol ~dy ~qopar ~shetam
+   f85r1.24  ~tedair ~ykeedy dain(246.2) ~cheedy ~qokar ~chedy ~okar ~sheekeey ~qokedy ~olchedy
+   f85r1.26  ~pchdair ~or ~shshdar ~qopchedy ~opchdy ~qofchdy ~dar ~s ~ain ~chcphdy ~dar ~or daiin(245.6)
+   f85r1.29  ~oees aiin(296.6) ~ol ~keeody ~or ~s ~cheey ~qokchdy ~qotol ~okar ~otar ~otchy ~okam
+   f85r1.30  ~dorchdy ~oraiin ~okeder ~chcthy ~okedy ~chdy ~chdy otal(284.5) ~otchdy ~otalom
+   f85r1.33  ~raraiiin ~shey ~osaiin ~otar ~ytar ~otedy ~or aiin(296.6) ~otar ~olar ~olkeedy
+   written 52 of 1135 words; longest run in a line 2; of 2 neighbouring written pairs 1 share a turn
+
+== discs 12|34, the sign under the mark: after; 216 parts, 46656 programs
+   words written by a program: median 0, 99th percentile 10, best 51 of 1135
+   null (marks anywhere): best program of a draw 47 to 52, median 52; 14 of 20 draws reach the real best
+     51  before @169;v r2:43 on ring 3  +  after @169;v r2:43 on ring 3
+     47  before v r1:3 (of vs) on ring 3  +  after v r1:3 (of vs) on ring 3
+     47  before @170; r2:63 on ring 3  +  after @170; r2:63 on ring 3
+     47  before v r1:35 on ring 3  +  after v r1:35 on ring 3
+     47  before x r2:5 on ring 3  +  after x r2:5 on ring 3
+     47  before x r2:56 on ring 3  +  after x r2:56 on ring 3
+     47  before v r2:55 on ring 3  +  after v r2:55 on ring 3
+     47  before @172; r2:50 on ring 3  +  after @172; r2:50 on ring 3
+
+-- before @169;v r2:43 on ring 3  +  after @169;v r2:43 on ring 3   (discs 12|34, after, pieces of at least 2)
+   f66r.61   ~qokchey ~qokaiir ~cheky ~daly daiin(230.4) ~dalshedy ~chedy ~lkarol ~okedy
+   f66r.62   ~ol ~cheeky ~daiir ~chky ~axor ~akar ~sh ~y daiin(230.4)
+   f66r.68   ~sair ~ol daiin(230.4) =daiin(230.4) ~dal ~dol ~cheody ~dairaly ~dairal ~dolarshydor
+   f66r.74   ~ydaiin ~shedy ~otchedy ~oteochey ~tolchedy ~lsheody ~qoky daiin(230.4) ~otam
+   f66r.75   ~tcheo ~sheor ~oteody ~lpchees ~ol ~ar ~alkey otey(217.8) ~ltsholy ~shecthy ~rol
+   f66r.76   daiin(230.4) ~sheol ~qocthedy ~qokedy ~lchey ~qokaly ~shcthy ~qotal ~otchdy
+   f66r.78   ~dor aiin(280.6) ~sheeol ~lshedy ~lchedy ~cheedy ~shekol ~dalol ~lodaiin
+   f66r.80   daiin(230.4) ~shey ~qoteoly ~raiin ~sheedy ~shcthy ~lkeol ~qokol ~dkar
+   f66r.81   ~lchey ~lkeedy chety(43.0) ~shekaly ~shckhar
+   f58r.4    ~dshor ~sholar aiin(280.6) ~shalom ~shaly ~dalchy ~oteom ~dal ~sholalaim
+   f58r.6    ~torchey ~otaiin ~chary ~oteory otal(266.6) ~dalchor ~ykeey ~choltam
+   f58r.7    ~saiin ~cholkeey ~dal ~shom ~sholteol ~ytalody otey(217.8) ~cheoly ~o ~tchy
+   f58r.9    ~sholaiin ~cheey ~yteodaiin ~qoar aiin(280.6) ~arary ~sheey daiin(230.4) ~e ~alam
+   f58r.17   ~y ~sholshy ~qotoly daiin(230.4) ~ykal ~dalchdy ~qoky ~dal ~ytchody ~s ~olaraly
+   f58r.18   ~darar ~shol ~cholraly ~cholaiin ~odaiin ~chaly ~dalar aiin(280.6) ~okal otal(266.6)
+   f58r.21   ~tcheos ~ycheor ~sheain ~okey ~qotaily daiin(230.4) ~chy ~cholkor ~olkeol ~oty
+   f58r.23   ~shol ~aleedy ~chotar ~okeal ~sheody ~qokalchar otal(266.6) ~choky ~sar
+   f58r.35   ~dtos ~sheol ~qokor ~sharal ~ckhol ~shol ~ar aiin(280.6) ~sheoctham
+   f58r.38   ~s ~ysheos ~okaly ~cheos otey(217.8) ~ykar ~ls aiin(280.6) ~okaiin ~ytolkal
+   f58r.41   ~d ~chol ~chokal ~s aiin(280.6) ~dal ~okals ~alchey
+   f49v.16   ~qoteees ~cheo daiin(230.4) ~dol
+   f49v.22   ~dchol ~cthol daiin(230.4) ~choky
+   f49v.24   ~ochokeey ~ckhey daiin(230.4) ~dain ~chokam
+   f49v.26   ~qokeol ~chokeeody ~otol ~kchos ~chol daiin(230.4)
+   f49v.38   ~chokeo ~sho ~cheor ~cheokchet ~chor daiin(230.4) ~dy daiin(230.4) ~qokm
+   f49v.40   ~oaiin ~chy daiin(230.4) ~chol ~chaiin ~kshardy ~chokchy
+   f49v.44   ~chokaiin ~cho ~dls ~chariin daiin(230.4) ~chain ~dy ~chetcho ~dy
+   f49v.52   ~ykchokeo ~r ~cheey daiin(230.4)
+   f85r1.2   ~yoiin ~cheey ~qocthdy ~otedy ~dol ~ar aiin(280.6) ~okshd ~okchedy ~otedy ~chckhdy ~otam
+   f85r1.4   ~odeedaiin ~qokechy daiin(230.4) ~chekchy ~olshedy ~qokeedy ~doltshdy ~otar ~otchdy ~ols
+   f85r1.8   daiin(230.4) ~chckhdy ~qotchdy ~opchsd ~qokchdy ~otchy ~qodal daiin(230.4) ~dal ~shdar ~oram
+   f85r1.11  ~pdar ~ol ~shdair ~qopcheedy ~dal ~chdal ~chor ~shefshoro ~raiin ~dolor aiin(280.6) ~opakam
+   f85r1.12  ~tdain ~okeody ~lchdy ~lkor ~oeeseary ~dar ~shedaiin ~oto daiin(230.4) ~dlar ~aim
+   f85r1.13  ~rsheodar ~qocthy ~kar ~okaiin ~ykeeeody ~qotal ~ol ~s aiin(280.6) ~ol ~daldy ~shody
+   f85r1.14  ~darar ~sheedy ~keody ~oteody ~s ~ar aiin(280.6) ~cheedy ~otaiin ~dar ~al ~odaiiin
+   f85r1.21  daiin(230.4) ~cheody ~oraiin ~ol ~okaiin ~cheocthey ~olor ~otedy ~qotaiin ~chor ~chedy
+   f85r1.23  ~pchdaiin ~shodaiin ~shofshedy ~yteody ~ypar ~ches aiin(280.6) ~chol ~dy ~qopar ~shetam
+   f85r1.26  ~pchdair ~or ~shshdar ~qopchedy ~opchdy ~qofchdy ~dar ~s ~ain ~chcphdy ~dar ~or daiin(230.4)
+   f85r1.29  ~oees aiin(280.6) ~ol ~keeody ~or ~s ~cheey ~qokchdy ~qotol ~okar ~otar ~otchy ~okam
+   f85r1.30  ~dorchdy ~oraiin ~okeder ~chcthy ~okedy ~chdy ~chdy otal(266.6) ~otchdy ~otalom
+   f85r1.33  ~raraiiin ~shey ~osaiin ~otar ~ytar ~otedy ~or aiin(280.6) ~otar ~olar ~olkeedy
+   written 47 of 1135 words; longest run in a line 2; of 1 neighbouring written pairs 1 share a turn
+
+== discs 12|34, the sign under the mark: skip; 216 parts, 46656 programs
+   words written by a program: median 0, 99th percentile 10, best 52 of 1135
+   null (marks anywhere): best program of a draw 49 to 52, median 52; 18 of 20 draws reach the real best
+     52  before v r1:35 on ring 3  +  after @170; r2:46 on ring 3
+     41  before x r3:18 on ring 1  +  after @169;v r2:43 on ring 3
+     39  before v r2:21 on ring 3  +  after x r4:14 on ring 1
+     38  before @172; r2:16 on ring 3  +  after x r3:18 on ring 1
+     38  before v r3:30 on ring 1  +  after @170; r2:46 on ring 3
+     38  before x r3:18 on ring 1  +  after @172; r3:25 on ring 1
+     38  before x r4:33 on ring 1  +  after @170; r2:63 on ring 4
+     38  before v r4:1 on ring 1  +  after @172; r2:33 on ring 3
+
+-- before v r1:35 on ring 3  +  after @170; r2:46 on ring 3   (discs 12|34, skip, pieces of at least 2)
+   f66r.61   ~qokchey ~qokaiir ~cheky ~daly daiin(245.3) ~dalshedy ~chedy ~lkarol ~okedy
+   f66r.62   ~ol ~cheeky ~daiir ~chky ~axor ~akar ~sh ~y daiin(245.3)
+   f66r.68   ~sair ~ol daiin(245.3) =daiin(245.3) ~dal ~dol ~cheody ~dairaly ~dairal ~dolarshydor
+   f66r.74   ~ydaiin ~shedy ~otchedy ~oteochey ~tolchedy ~lsheody ~qoky daiin(245.3) ~otam
+   f66r.75   ~tcheo ~sheor ~oteody ~lpchees ~ol ~ar ~alkey otey(233.6) ~ltsholy ~shecthy ~rol
+   f66r.76   daiin(245.3) ~sheol ~qocthedy ~qokedy ~lchey ~qokaly ~shcthy ~qotal ~otchdy
+   f66r.78   ~dor aiin(296.2) ~sheeol ~lshedy ~lchedy ~cheedy ~shekol ~dalol ~lodaiin
+   f66r.80   daiin(245.3) ~shey ~qoteoly ~raiin ~sheedy ~shcthy lkeol(155.9) ~qokol ~dkar
+   f66r.81   ~lchey ~lkeedy chety(60.2) ~shekaly ~shckhar
+   f58r.4    ~dshor ~sholar aiin(296.2) ~shalom ~shaly ~dalchy ~oteom ~dal ~sholalaim
+   f58r.6    ~torchey ~otaiin ~chary ~oteory otal(283.2) ~dalchor ~ykeey ~choltam
+   f58r.7    ~saiin ~cholkeey ~dal ~shom ~sholteol ~ytalody otey(233.6) ~cheoly ~o ~tchy
+   f58r.9    ~sholaiin ~cheey ~yteodaiin ~qoar aiin(296.2) ~arary ~sheey daiin(245.3) ~e ~alam
+   f58r.17   ~y ~sholshy ~qotoly daiin(245.3) ~ykal ~dalchdy ~qoky ~dal ~ytchody ~s ~olaraly
+   f58r.18   ~darar ~shol ~cholraly ~cholaiin ~odaiin ~chaly ~dalar aiin(296.2) ~okal otal(283.2)
+   f58r.21   ~tcheos ~ycheor ~sheain ~okey ~qotaily daiin(245.3) ~chy ~cholkor ~olkeol ~oty
+   f58r.23   ~shol ~aleedy ~chotar ~okeal ~sheody ~qokalchar otal(283.2) ~choky ~sar
+   f58r.35   ~dtos ~sheol ~qokor ~sharal ~ckhol ~shol ~ar aiin(296.2) ~sheoctham
+   f58r.38   ~s ~ysheos ~okaly ~cheos otey(233.6) ~ykar ~ls aiin(296.2) ~okaiin ~ytolkal
+   f58r.41   ~d ~chol ~chokal ~s aiin(296.2) ~dal ~okals ~alchey
+   f49v.16   ~qoteees ~cheo daiin(245.3) ~dol
+   f49v.22   ~dchol ~cthol daiin(245.3) ~choky
+   f49v.24   ~ochokeey ~ckhey daiin(245.3) dain(245.6) ~chokam
+   f49v.26   ~qokeol ~chokeeody ~otol ~kchos ~chol daiin(245.3)
+   f49v.38   ~chokeo ~sho ~cheor ~cheokchet ~chor daiin(245.3) ~dy daiin(245.3) ~qokm
+   f49v.40   ~oaiin ~chy daiin(245.3) ~chol ~chaiin ~kshardy ~chokchy
+   f49v.42   ~qokeaiin ~cheochor ~choteey ~kcheol dain(245.6) ~cho ~dairin
+   f49v.44   ~chokaiin ~cho ~dls ~chariin daiin(245.3) ~chain ~dy ~chetcho ~dy
+   f49v.52   ~ykchokeo ~r ~cheey daiin(245.3)
+   f85r1.2   ~yoiin ~cheey ~qocthdy ~otedy ~dol ~ar aiin(296.2) ~okshd ~okchedy ~otedy ~chckhdy ~otam
+   f85r1.4   ~odeedaiin ~qokechy daiin(245.3) ~chekchy ~olshedy ~qokeedy ~doltshdy ~otar ~otchdy ~ols
+   f85r1.8   daiin(245.3) ~chckhdy ~qotchdy ~opchsd ~qokchdy ~otchy ~qodal daiin(245.3) ~dal ~shdar ~oram
+   f85r1.9   ~tsheed ~lchey ~qokeshy dair(245.6) ~shedar ~sheol ~qo ~ar ~chofchdy ~qotdety ~ofar
+   f85r1.11  ~pdar ~ol ~shdair ~qopcheedy ~dal ~chdal ~chor ~shefshoro ~raiin ~dolor aiin(296.2) ~opakam
+   f85r1.12  ~tdain ~okeody ~lchdy ~lkor ~oeeseary ~dar ~shedaiin ~oto daiin(245.3) ~dlar ~aim
+   f85r1.13  ~rsheodar ~qocthy ~kar ~okaiin ~ykeeeody ~qotal ~ol ~s aiin(296.2) ~ol ~daldy ~shody
+   f85r1.14  ~darar ~sheedy ~keody ~oteody ~s ~ar aiin(296.2) ~cheedy ~otaiin ~dar ~al ~odaiiin
+   f85r1.21  daiin(245.3) ~cheody ~oraiin ~ol ~okaiin ~cheocthey ~olor ~otedy ~qotaiin ~chor ~chedy
+   f85r1.23  ~pchdaiin ~shodaiin ~shofshedy ~yteody ~ypar ~ches aiin(296.2) ~chol ~dy ~qopar ~shetam
+   f85r1.24  ~tedair ~ykeedy dain(245.6) ~cheedy ~qokar ~chedy ~okar ~sheekeey ~qokedy ~olchedy
+   f85r1.26  ~pchdair ~or ~shshdar ~qopchedy ~opchdy ~qofchdy ~dar ~s ~ain ~chcphdy ~dar ~or daiin(245.3)
+   f85r1.29  ~oees aiin(296.2) ~ol ~keeody ~or ~s ~cheey ~qokchdy ~qotol ~okar ~otar ~otchy ~okam
+   f85r1.30  ~dorchdy ~oraiin ~okeder ~chcthy ~okedy ~chdy ~chdy otal(283.2) ~otchdy ~otalom
+   f85r1.33  ~raraiiin ~shey ~osaiin ~otar ~ytar ~otedy ~or aiin(296.2) ~otar ~olar ~olkeedy
+   written 52 of 1135 words; longest run in a line 2; of 2 neighbouring written pairs 1 share a turn
+
+== discs 123|4, the sign under the mark: before; 138 parts, 19044 programs
+   words written by a program: median 0, 99th percentile 9, best 47 of 1135
+   null (marks anywhere): best program of a draw 47 to 52, median 47; 20 of 20 draws reach the real best
+     47  before v r4:1 on ring 3  +  after v r4:1 on ring 3
+     47  before @170; r4:7 on ring 3  +  after @170; r4:7 on ring 3
+     47  before x r4:33 on ring 3  +  after x r4:33 on ring 3
+     47  before x r4:14 on ring 3  +  after x r4:14 on ring 3
+     47  before @1171; r4:17 on ring 3  +  after @1171; r4:17 on ring 3
+     39  before x r4:33 on ring 1  +  after @170; r2:63 on ring 4
+     39  before @1171; r4:17 on ring 1  +  after @171; r2:30 on ring 4
+     37  before v r4:1 on ring 3  +  after @170; r4:7 on ring 1
+
+-- before v r4:1 on ring 3  +  after v r4:1 on ring 3   (discs 123|4, before, pieces of at least 2)
+   f66r.61   ~qokchey ~qokaiir ~cheky ~daly daiin(2.0) ~dalshedy ~chedy ~lkarol ~okedy
+   f66r.62   ~ol ~cheeky ~daiir ~chky ~axor ~akar ~sh ~y daiin(2.0)
+   f66r.68   ~sair ~ol daiin(2.0) =daiin(2.0) ~dal ~dol ~cheody ~dairaly ~dairal ~dolarshydor
+   f66r.74   ~ydaiin ~shedy ~otchedy ~oteochey ~tolchedy ~lsheody ~qoky daiin(2.0) ~otam
+   f66r.75   ~tcheo ~sheor ~oteody ~lpchees ~ol ~ar ~alkey otey(13.6) ~ltsholy ~shecthy ~rol
+   f66r.76   daiin(2.0) ~sheol ~qocthedy ~qokedy ~lchey ~qokaly ~shcthy ~qotal ~otchdy
+   f66r.78   ~dor aiin(312.1) ~sheeol ~lshedy ~lchedy ~cheedy ~shekol ~dalol ~lodaiin
+   f66r.80   daiin(2.0) ~shey ~qoteoly ~raiin ~sheedy ~shcthy ~lkeol ~qokol ~dkar
+   f66r.81   ~lchey ~lkeedy chety(187.5) ~shekaly ~shckhar
+   f58r.4    ~dshor ~sholar aiin(312.1) ~shalom ~shaly ~dalchy ~oteom ~dal ~sholalaim
+   f58r.6    ~torchey ~otaiin ~chary ~oteory otal(324.2) ~dalchor ~ykeey ~choltam
+   f58r.7    ~saiin ~cholkeey ~dal ~shom ~sholteol ~ytalody otey(13.6) ~cheoly ~o ~tchy
+   f58r.9    ~sholaiin ~cheey ~yteodaiin ~qoar aiin(312.1) ~arary ~sheey daiin(2.0) ~e ~alam
+   f58r.17   ~y ~sholshy ~qotoly daiin(2.0) ~ykal ~dalchdy ~qoky ~dal ~ytchody ~s ~olaraly
+   f58r.18   ~darar ~shol ~cholraly ~cholaiin ~odaiin ~chaly ~dalar aiin(312.1) ~okal otal(324.2)
+   f58r.21   ~tcheos ~ycheor ~sheain ~okey ~qotaily daiin(2.0) ~chy ~cholkor ~olkeol ~oty
+   f58r.23   ~shol ~aleedy ~chotar ~okeal ~sheody ~qokalchar otal(324.2) ~choky ~sar
+   f58r.35   ~dtos ~sheol ~qokor ~sharal ~ckhol ~shol ~ar aiin(312.1) ~sheoctham
+   f58r.38   ~s ~ysheos ~okaly ~cheos otey(13.6) ~ykar ~ls aiin(312.1) ~okaiin ~ytolkal
+   f58r.41   ~d ~chol ~chokal ~s aiin(312.1) ~dal ~okals ~alchey
+   f49v.16   ~qoteees ~cheo daiin(2.0) ~dol
+   f49v.22   ~dchol ~cthol daiin(2.0) ~choky
+   f49v.24   ~ochokeey ~ckhey daiin(2.0) ~dain ~chokam
+   f49v.26   ~qokeol ~chokeeody ~otol ~kchos ~chol daiin(2.0)
+   f49v.38   ~chokeo ~sho ~cheor ~cheokchet ~chor daiin(2.0) ~dy daiin(2.0) ~qokm
+   f49v.40   ~oaiin ~chy daiin(2.0) ~chol ~chaiin ~kshardy ~chokchy
+   f49v.44   ~chokaiin ~cho ~dls ~chariin daiin(2.0) ~chain ~dy ~chetcho ~dy
+   f49v.52   ~ykchokeo ~r ~cheey daiin(2.0)
+   f85r1.2   ~yoiin ~cheey ~qocthdy ~otedy ~dol ~ar aiin(312.1) ~okshd ~okchedy ~otedy ~chckhdy ~otam
+   f85r1.4   ~odeedaiin ~qokechy daiin(2.0) ~chekchy ~olshedy ~qokeedy ~doltshdy ~otar ~otchdy ~ols
+   f85r1.8   daiin(2.0) ~chckhdy ~qotchdy ~opchsd ~qokchdy ~otchy ~qodal daiin(2.0) ~dal ~shdar ~oram
+   f85r1.11  ~pdar ~ol ~shdair ~qopcheedy ~dal ~chdal ~chor ~shefshoro ~raiin ~dolor aiin(312.1) ~opakam
+   f85r1.12  ~tdain ~okeody ~lchdy ~lkor ~oeeseary ~dar ~shedaiin ~oto daiin(2.0) ~dlar ~aim
+   f85r1.13  ~rsheodar ~qocthy ~kar ~okaiin ~ykeeeody ~qotal ~ol ~s aiin(312.1) ~ol ~daldy ~shody
+   f85r1.14  ~darar ~sheedy ~keody ~oteody ~s ~ar aiin(312.1) ~cheedy ~otaiin ~dar ~al ~odaiiin
+   f85r1.21  daiin(2.0) ~cheody ~oraiin ~ol ~okaiin ~cheocthey ~olor ~otedy ~qotaiin ~chor ~chedy
+   f85r1.23  ~pchdaiin ~shodaiin ~shofshedy ~yteody ~ypar ~ches aiin(312.1) ~chol ~dy ~qopar ~shetam
+   f85r1.26  ~pchdair ~or ~shshdar ~qopchedy ~opchdy ~qofchdy ~dar ~s ~ain ~chcphdy ~dar ~or daiin(2.0)
+   f85r1.29  ~oees aiin(312.1) ~ol ~keeody ~or ~s ~cheey ~qokchdy ~qotol ~okar ~otar ~otchy ~okam
+   f85r1.30  ~dorchdy ~oraiin ~okeder ~chcthy ~okedy ~chdy ~chdy otal(324.2) ~otchdy ~otalom
+   f85r1.33  ~raraiiin ~shey ~osaiin ~otar ~ytar ~otedy ~or aiin(312.1) ~otar ~olar ~olkeedy
+   written 47 of 1135 words; longest run in a line 2; of 1 neighbouring written pairs 1 share a turn
+
+== discs 123|4, the sign under the mark: after; 138 parts, 19044 programs
+   words written by a program: median 0, 99th percentile 9, best 47 of 1135
+   null (marks anywhere): best program of a draw 47 to 47, median 47; 20 of 20 draws reach the real best
+     47  before v r4:1 on ring 3  +  after v r4:1 on ring 3
+     47  before @170; r4:7 on ring 3  +  after @170; r4:7 on ring 3
+     47  before x r4:14 on ring 3  +  after x r4:14 on ring 3
+     47  before x r4:33 on ring 3  +  after x r4:33 on ring 3
+     47  before @1171; r4:17 on ring 3  +  after @1171; r4:17 on ring 3
+     42  before @170; r4:7 on ring 1  +  after @170; r2:46 on ring 4
+     40  before v r4:1 on ring 3  +  after @171; r2:64 on ring 4
+     36  before @170; r4:7 on ring 3  +  after x r4:14 on ring 1
+
+-- before v r4:1 on ring 3  +  after v r4:1 on ring 3   (discs 123|4, after, pieces of at least 2)
+   f66r.61   ~qokchey ~qokaiir ~cheky ~daly daiin(3.2) ~dalshedy ~chedy ~lkarol ~okedy
+   f66r.62   ~ol ~cheeky ~daiir ~chky ~axor ~akar ~sh ~y daiin(3.2)
+   f66r.68   ~sair ~ol daiin(3.2) =daiin(3.2) ~dal ~dol ~cheody ~dairaly ~dairal ~dolarshydor
+   f66r.74   ~ydaiin ~shedy ~otchedy ~oteochey ~tolchedy ~lsheody ~qoky daiin(3.2) ~otam
+   f66r.75   ~tcheo ~sheor ~oteody ~lpchees ~ol ~ar ~alkey otey(15.8) ~ltsholy ~shecthy ~rol
+   f66r.76   daiin(3.2) ~sheol ~qocthedy ~qokedy ~lchey ~qokaly ~shcthy ~qotal ~otchdy
+   f66r.78   ~dor aiin(313.0) ~sheeol ~lshedy ~lchedy ~cheedy ~shekol ~dalol ~lodaiin
+   f66r.80   daiin(3.2) ~shey ~qoteoly ~raiin ~sheedy ~shcthy ~lkeol ~qokol ~dkar
+   f66r.81   ~lchey ~lkeedy chety(190.6) ~shekaly ~shckhar
+   f58r.4    ~dshor ~sholar aiin(313.0) ~shalom ~shaly ~dalchy ~oteom ~dal ~sholalaim
+   f58r.6    ~torchey ~otaiin ~chary ~oteory otal(327.0) ~dalchor ~ykeey ~choltam
+   f58r.7    ~saiin ~cholkeey ~dal ~shom ~sholteol ~ytalody otey(15.8) ~cheoly ~o ~tchy
+   f58r.9    ~sholaiin ~cheey ~yteodaiin ~qoar aiin(313.0) ~arary ~sheey daiin(3.2) ~e ~alam
+   f58r.17   ~y ~sholshy ~qotoly daiin(3.2) ~ykal ~dalchdy ~qoky ~dal ~ytchody ~s ~olaraly
+   f58r.18   ~darar ~shol ~cholraly ~cholaiin ~odaiin ~chaly ~dalar aiin(313.0) ~okal otal(327.0)
+   f58r.21   ~tcheos ~ycheor ~sheain ~okey ~qotaily daiin(3.2) ~chy ~cholkor ~olkeol ~oty
+   f58r.23   ~shol ~aleedy ~chotar ~okeal ~sheody ~qokalchar otal(327.0) ~choky ~sar
+   f58r.35   ~dtos ~sheol ~qokor ~sharal ~ckhol ~shol ~ar aiin(313.0) ~sheoctham
+   f58r.38   ~s ~ysheos ~okaly ~cheos otey(15.8) ~ykar ~ls aiin(313.0) ~okaiin ~ytolkal
+   f58r.41   ~d ~chol ~chokal ~s aiin(313.0) ~dal ~okals ~alchey
+   f49v.16   ~qoteees ~cheo daiin(3.2) ~dol
+   f49v.22   ~dchol ~cthol daiin(3.2) ~choky
+   f49v.24   ~ochokeey ~ckhey daiin(3.2) ~dain ~chokam
+   f49v.26   ~qokeol ~chokeeody ~otol ~kchos ~chol daiin(3.2)
+   f49v.38   ~chokeo ~sho ~cheor ~cheokchet ~chor daiin(3.2) ~dy daiin(3.2) ~qokm
+   f49v.40   ~oaiin ~chy daiin(3.2) ~chol ~chaiin ~kshardy ~chokchy
+   f49v.44   ~chokaiin ~cho ~dls ~chariin daiin(3.2) ~chain ~dy ~chetcho ~dy
+   f49v.52   ~ykchokeo ~r ~cheey daiin(3.2)
+   f85r1.2   ~yoiin ~cheey ~qocthdy ~otedy ~dol ~ar aiin(313.0) ~okshd ~okchedy ~otedy ~chckhdy ~otam
+   f85r1.4   ~odeedaiin ~qokechy daiin(3.2) ~chekchy ~olshedy ~qokeedy ~doltshdy ~otar ~otchdy ~ols
+   f85r1.8   daiin(3.2) ~chckhdy ~qotchdy ~opchsd ~qokchdy ~otchy ~qodal daiin(3.2) ~dal ~shdar ~oram
+   f85r1.11  ~pdar ~ol ~shdair ~qopcheedy ~dal ~chdal ~chor ~shefshoro ~raiin ~dolor aiin(313.0) ~opakam
+   f85r1.12  ~tdain ~okeody ~lchdy ~lkor ~oeeseary ~dar ~shedaiin ~oto daiin(3.2) ~dlar ~aim
+   f85r1.13  ~rsheodar ~qocthy ~kar ~okaiin ~ykeeeody ~qotal ~ol ~s aiin(313.0) ~ol ~daldy ~shody
+   f85r1.14  ~darar ~sheedy ~keody ~oteody ~s ~ar aiin(313.0) ~cheedy ~otaiin ~dar ~al ~odaiiin
+   f85r1.21  daiin(3.2) ~cheody ~oraiin ~ol ~okaiin ~cheocthey ~olor ~otedy ~qotaiin ~chor ~chedy
+   f85r1.23  ~pchdaiin ~shodaiin ~shofshedy ~yteody ~ypar ~ches aiin(313.0) ~chol ~dy ~qopar ~shetam
+   f85r1.26  ~pchdair ~or ~shshdar ~qopchedy ~opchdy ~qofchdy ~dar ~s ~ain ~chcphdy ~dar ~or daiin(3.2)
+   f85r1.29  ~oees aiin(313.0) ~ol ~keeody ~or ~s ~cheey ~qokchdy ~qotol ~okar ~otar ~otchy ~okam
+   f85r1.30  ~dorchdy ~oraiin ~okeder ~chcthy ~okedy ~chdy ~chdy otal(327.0) ~otchdy ~otalom
+   f85r1.33  ~raraiiin ~shey ~osaiin ~otar ~ytar ~otedy ~or aiin(313.0) ~otar ~olar ~olkeedy
+   written 47 of 1135 words; longest run in a line 2; of 1 neighbouring written pairs 1 share a turn
+
+== discs 123|4, the sign under the mark: skip; 138 parts, 19044 programs
+   words written by a program: median 0, 99th percentile 9, best 43 of 1135
+   null (marks anywhere): best program of a draw 37 to 52, median 42; 9 of 20 draws reach the real best
+     43  before x r4:14 on ring 3  +  after x r4:33 on ring 1
+     42  before @1171; r4:17 on ring 3  +  after x r3:18 on ring 4
+     38  before @1171; r4:17 on ring 1  +  after @171; r2:30 on ring 4
+     38  before x r4:33 on ring 1  +  after @170; r2:63 on ring 4
+     36  before x r4:14 on ring 3  +  after v r3:20 (of vo) on ring 4
+     35  before x r4:14 on ring 3  +  after @170; r4:7 on ring 3
+     35  before x r4:33 on ring 1  +  after v r4:1 on ring 3
+     34  before x r4:33 on ring 1  +  after v r3:20 (of vo) on ring 4
+
+-- before x r4:14 on ring 3  +  after x r4:33 on ring 1   (discs 123|4, skip, pieces of at least 2)
+   f66r.51   ~sair ~shekey ~qokeedar okal(319.9) ~okedy ~qokeedy ~qokal ~okedy ~qokshd
+   f66r.57   ~tocpheey ~dol ~kaody ~qokeody ~qokshy ~qopaiin dair(193.0) ~yko ~das ~okyd
+   f66r.61   ~qokchey ~qokaiir ~cheky ~daly daiin(255.4) ~dalshedy ~chedy ~lkarol ~okedy
+   f66r.62   ~ol ~cheeky daiir(192.6) ~chky ~axor ~akar ~sh ~y daiin(255.4)
+   f66r.67   ~psheody ~cfhol ~shofol ~okeody ~qokaldy ~ytarody ~shedy ~shedy dair(193.0)
+   f66r.68   ~sair ~ol daiin(255.4) =daiin(255.4) ~dal ~dol ~cheody ~dairaly ~dairal ~dolarshydor
+   f66r.74   ~ydaiin ~shedy ~otchedy ~oteochey ~tolchedy ~lsheody ~qoky daiin(255.4) ~otam
+   f66r.75   ~tcheo ~sheor oteody(271.0) ~lpchees ~ol ~ar ~alkey ~otey ~ltsholy ~shecthy ~rol
+   f66r.76   daiin(255.4) ~sheol ~qocthedy ~qokedy ~lchey ~qokaly ~shcthy ~qotal ~otchdy
+   f66r.80   daiin(255.4) ~shey ~qoteoly ~raiin ~sheedy ~shcthy ~lkeol ~qokol ~dkar
+   f58r.9    ~sholaiin ~cheey ~yteodaiin ~qoar ~aiin ~arary ~sheey daiin(255.4) ~e ~alam
+   f58r.15   daiir(192.6) ~shal ~qopaim ~cholaly ~dy ~shedy
+   f58r.17   ~y ~sholshy ~qotoly daiin(255.4) ~ykal ~dalchdy ~qoky ~dal ~ytchody ~s ~olaraly
+   f58r.18   ~darar ~shol ~cholraly ~cholaiin ~odaiin ~chaly ~dalar ~aiin okal(319.9) ~otal
+   f58r.21   ~tcheos ~ycheor ~sheain ~okey ~qotaily daiin(255.4) ~chy ~cholkor ~olkeol ~oty
+   f58r.23   ~shol ~aleedy ~chotar okeal(320.4) ~sheody ~qokalchar ~otal ~choky ~sar
+   f58r.24   ~takain ~oteeos okeal(320.4) ~ar ~otalor ~cheoekar ~cheky ~otakar
+   f58r.30   ~ytor ~ar ~alom ~qokalor ~chdy dair(193.0) ~chody ~cheol ~okolchy ~otaldy
+   f58r.31   ~odshchol ~taiin okal(319.9) ~or ~chol ~ol ~ekar ~otarchol ~chol ~kam ~qokal
+   f58r.38   ~s ~ysheos ~okaly cheos(52.3) ~otey ~ykar ~ls ~aiin ~okaiin ~ytolkal
+   f49v.16   ~qoteees ~cheo daiin(255.4) ~dol
+   f49v.22   ~dchol ~cthol daiin(255.4) ~choky
+   f49v.24   ~ochokeey ~ckhey daiin(255.4) ~dain ~chokam
+   f49v.26   ~qokeol ~chokeeody ~otol ~kchos ~chol daiin(255.4)
+   f49v.38   ~chokeo ~sho ~cheor ~cheokchet ~chor daiin(255.4) ~dy daiin(255.4) ~qokm
+   f49v.40   ~oaiin ~chy daiin(255.4) ~chol ~chaiin ~kshardy ~chokchy
+   f49v.44   ~chokaiin ~cho ~dls ~chariin daiin(255.4) ~chain ~dy ~chetcho ~dy
+   f49v.52   ~ykchokeo ~r ~cheey daiin(255.4)
+   f85r1.4   ~odeedaiin ~qokechy daiin(255.4) ~chekchy ~olshedy ~qokeedy ~doltshdy ~otar ~otchdy ~ols
+   f85r1.8   daiin(255.4) ~chckhdy ~qotchdy ~opchsd ~qokchdy ~otchy ~qodal daiin(255.4) ~dal ~shdar ~oram
+   f85r1.9   ~tsheed ~lchey ~qokeshy dair(193.0) ~shedar ~sheol ~qo ~ar ~chofchdy ~qotdety ~ofar
+   f85r1.10  dair(193.0) ~chotaiin ~cheod ~cheolkeedy
+   f85r1.12  ~tdain ~okeody ~lchdy ~lkor ~oeeseary ~dar ~shedaiin ~oto daiin(255.4) ~dlar ~aim
+   f85r1.14  ~darar ~sheedy ~keody oteody(271.0) ~s ~ar ~aiin ~cheedy ~otaiin ~dar ~al ~odaiiin
+   f85r1.15  ~qokeeodain ~chey ~okaiin okal(319.9) ~al ~dl ~sheokey ~cheokaiin ~ol ~keeo ~dal ~olky
+   f85r1.17  ~polky ~shey ~olkedaiin ~shor ~cphedy dair(193.0) ~shcphey ~opchey ~shtor ~aiinsham
+   f85r1.21  daiin(255.4) ~cheody ~oraiin ~ol ~okaiin ~cheocthey ~olor ~otedy ~qotaiin ~chor ~chedy
+   f85r1.25  ~schedaiir oteody(271.0) ~chcthdy ~qokaiin ~ykchedy
+   f85r1.26  ~pchdair ~or ~shshdar ~qopchedy ~opchdy ~qofchdy ~dar ~s ~ain ~chcphdy ~dar ~or daiin(255.4)
+   written 43 of 1135 words; longest run in a line 2; of 1 neighbouring written pairs 1 share a turn
+
+44 s
