@@ -1,0 +1,18 @@
+box.sources: remotefox/cteni/f66r.txt 8810033428b4 (remotefox) | alphabet: units, bench gallows unit, sh a sign of the wheel, ch a sign of the wheel
+discs 12|3|4, the sign under the mark: skip; a word of at most 2 pieces of at least 1 sign(s); discs that turn: 1, 2; 32 lines
+wiring 1,1,0,0: 287 words, 128 no way writes; ways 1163 -> 787; words with one way 24 -> 42; breaks inside lines 186
+wiring 1,1,0,1: 287 words, 128 no way writes; ways 1163 -> 879; words with one way 24 -> 39; breaks inside lines 184
+wiring 1,1,2,0: 287 words, 112 no way writes; ways 2025 -> 1351; words with one way 24 -> 44; breaks inside lines 172
+wiring 1,1,2,1: 287 words, 116 no way writes; ways 1589 -> 1200; words with one way 28 -> 47; breaks inside lines 177
+wiring 1,2,0,0: 287 words, 128 no way writes; ways 1348 -> 899; words with one way 23 -> 37; breaks inside lines 187
+wiring 1,2,0,1: 287 words, 128 no way writes; ways 1404 -> 1067; words with one way 23 -> 34; breaks inside lines 184
+wiring 1,2,2,0: 287 words, 112 no way writes; ways 2088 -> 1342; words with one way 24 -> 45; breaks inside lines 170
+wiring 1,2,2,1: 287 words, 116 no way writes; ways 1708 -> 1238; words with one way 28 -> 45; breaks inside lines 175
+wiring 2,1,0,0: 287 words, 121 no way writes; ways 1586 -> 966; words with one way 22 -> 33; breaks inside lines 184
+wiring 2,1,0,1: 287 words, 112 no way writes; ways 2022 -> 1212; words with one way 24 -> 43; breaks inside lines 168
+wiring 2,1,2,0: 287 words, 121 no way writes; ways 1708 -> 1219; words with one way 22 -> 36; breaks inside lines 177
+wiring 2,1,2,1: 287 words, 116 no way writes; ways 1708 -> 1257; words with one way 28 -> 44; breaks inside lines 176
+wiring 2,2,0,0: 287 words, 121 no way writes; ways 1533 -> 962; words with one way 24 -> 38; breaks inside lines 187
+wiring 2,2,0,1: 287 words, 112 no way writes; ways 2025 -> 1244; words with one way 24 -> 42; breaks inside lines 171
+wiring 2,2,2,0: 287 words, 121 no way writes; ways 1533 -> 1105; words with one way 24 -> 32; breaks inside lines 179
+wiring 2,2,2,1: 287 words, 116 no way writes; ways 1589 -> 1172; words with one way 28 -> 42; breaks inside lines 176

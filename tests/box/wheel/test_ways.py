@@ -1,0 +1,88 @@
+"""
+box.wheel.ways against the wheel: at a standing of every way the pieces lie under their marks; what left() keeps is
+what a search over every choice of ways keeps (knife.chains over one way a word); line 5 of f66r, where the three
+qok- words have one way each and pin sheky to the whole item of ring 4.
+"""
+
+import random
+import itertools
+
+import pytest
+
+from box.wheel import cut
+from box.wheel import disc
+from box.wheel import ways
+from box.wheel import knife
+
+LAYOUT = "12|3|4"
+RULE = cut.Rule(cut.SIGN, cut.SKIP)
+LINE_5 = ("qokeeody", "qokeody", "qokeody", "qokar", "sheky", "qokeeody", "okedy", "kodary")
+
+
+def spelled(word: str) -> tuple[str, ...]:
+    return ("sh", *word[2:]) if word.startswith("sh") else tuple(word)
+
+
+@pytest.fixture(scope="module")
+def wired() -> ways.Wired:
+    return ways.Wired(LAYOUT, (1, 2, 2, 0), RULE)
+
+
+def test_sixteen_wirings_and_no_ring_cut_by_its_own_disc():
+    found = ways.wirings(LAYOUT)
+    of = knife.disc_of(LAYOUT)
+
+    assert len(found) == 16 and len(set(found)) == 16
+    assert all(marked != of[ring] for wiring in found for ring, marked in zip(cut.ROUND_RINGS, wiring))
+
+
+@pytest.mark.parametrize("wiring", ways.wirings(LAYOUT)[::3])
+def test_at_a_standing_of_a_way_its_pieces_lie_under_their_marks(wiring):
+    wheel = ways.Wired(LAYOUT, wiring, RULE)
+    checked = 0
+    for word in ("qokeeody", "qokar", "sheky", "okedy", "dar", "chedy", "kolar"):
+        for way in random.Random(1018).sample(found := wheel.ways(spelled(word)), min(len(found), 12)):
+            stood = disc.Wheel(LAYOUT, turns=knife.standing(way.stand))
+            for index, letters in zip(way.parts, way.pieces):
+                part = wheel.parts[index]
+                cut_here = {piece.text for piece in cut.pieces(knife.under(stood, part.knife, cut.SIGN), RULE) if piece.kind == part.kind}
+                assert "".join(letters) in cut_here, f"{word}: {wheel.describe(way)}"
+            assert "".join(sign for letters in way.pieces for sign in letters) == "".join(spelled(word))
+            checked += 1
+    assert checked > 20
+
+
+def test_a_wiring_with_both_knives_between_one_pair_of_discs_does_not_write_the_anchors():
+    """Ring 1 cut by a mark of disc 2 and ring 4 by a mark of disc 0: qok and eeody would hang on one lead."""
+    assert ways.Wired(LAYOUT, (2, 1, 0, 0), RULE).ways(spelled("qokeeody"), 2) == []
+    assert len(ways.Wired(LAYOUT, (1, 2, 2, 0), RULE).ways(spelled("qokeeody"), 2)) == 1
+
+
+@pytest.mark.parametrize("turning", ((1, 2), (2,)))
+def test_left_keeps_what_a_search_over_every_choice_of_ways_keeps(wired, turning):
+    """Rows of three words of line 5: a way is left exactly when it stands in some row of three ways that chains."""
+    for row in (LINE_5[2:5], LINE_5[3:6], ("dar", "qotey", "kolar")):
+        rows = [wired.ways(spelled(word), 2) for word in row]
+        kept, breaks = ways.left(rows, turning)
+        chained = [set(), set(), set()]
+        for choice in itertools.product(*[range(len(found)) for found in rows]):
+            if knife.chains([(rows[at][index].stand,) for at, index in enumerate(choice)], turning)[0] == 3:
+                for at, index in enumerate(choice):
+                    chained[at].add(index)
+        if any(breaks[1:]):
+            assert not chained[0]
+            continue
+        assert [{index for index, stand in enumerate(found) if stand is not None} for found in kept] == chained
+
+
+def test_line_5_three_words_of_one_way_pin_sheky_to_the_whole_item_of_ring_4(wired):
+    rows = [wired.ways(spelled(word)) for word in LINE_5]
+    kept, breaks = ways.left(rows)
+    alive = [[(way, stand) for way, stand in zip(found, here) if stand is not None] for found, here in zip(rows, kept)]
+
+    assert [len(found) for found in rows[:3]] == [1, 1, 1] and len(rows[4]) > 20
+    assert [len(found) for found in alive[:6]] == [1, 1, 1, 7, 1, 1]
+    assert breaks == [True, False, False, False, False, False, True, False]
+    assert wired.describe(*alive[4][0]) == "sheky = whole r4 sheky[e]"
+    assert wired.describe(*alive[0][0]) == "qok = before r1 qokar[a]  +  eeody = after r4 oteeody[t]"
+    assert any(wired.describe(way, stand) == "qok = before r1 qokar[a]  +  ar = after r4 teodar[d]" for way, stand in alive[3])

@@ -1,0 +1,148 @@
+"""
+Every way a wheel of three discs writes a word, and what is left of the ways once neighbouring words must be written
+with at most one disc turned between them. No program is chosen beforehand: a word has a list of ways, a word with a
+single way says where the wheel stood, and the ways of its neighbours that cannot be come to from there are struck.
+
+RemoteFox 10 Nov 2026: "nejde mi ani tak o to otestovat vsechny mozne patterny, idealne bych chtel nejaky constrain
+solver nebo napady jak eliminovat moznosti az ti zbydou jen ty co je videt ze se v textu pouzivaji"; "samozrejme ze
+pokud si u kazdeho slova otocis vsechny disky jak chces, tak ti vzdycky vyjde neco".
+
+Wiring    which disc carries the mark that cuts each ring (a ring is cut by a mark of one of the two other discs):
+          sixteen wirings of four rings. Where the mark stands on its disc does not matter (box.wheel.knife, Markers),
+          so one mark stands for every mark of its disc.
+Way       a word as one to `most` pieces in a row, each a kind of piece (whole, before the mark, after it) of one
+          ring, all cut at one standing of the wheel; with the standings (knife.Stand) at which it is.
+Left      a row of words, each with its ways. A way is left when some standing of it can be come to from a way of
+          the word before and can go on to a way of the word after, one of the `turning` discs turned at most
+          between two words (the others stand). Exact, by arcs: the standings come to from the left and from the
+          right are followed with knife.turned and met in the way.
+Limits    the rule for the sign under the mark, the most pieces a word may have and the discs that may turn are
+          choices of who calls; a word no way writes breaks the row.
+"""
+
+from __future__ import annotations
+
+import itertools
+import collections
+from dataclasses import dataclass
+
+from box.wheel import cut
+from box.wheel import arcs
+from box.wheel import disc
+from box.wheel import knife
+from box.wheel.knife import Held
+from box.wheel.knife import Stand
+from box.wheel.knife import Letters
+
+Wiring = tuple[int, int, int, int]
+
+
+def wirings(layout: str) -> list[Wiring]:
+    """Every wiring of a layout of three discs: for rings 1 to 4 the disc whose mark cuts the ring."""
+    of = knife.disc_of(layout)
+    others = [[marked for marked in range(knife.DISCS) if marked != of[ring]] for ring in cut.ROUND_RINGS]
+    return list(itertools.product(*others))
+
+
+class Wired:
+    """
+    A wheel of three discs with a wiring under a rule: the pieces each ring gives with the standings that cut them.
+
+    Raises:
+        ValueError: A layout of another number of discs, or a ring wired to its own disc.
+    """
+
+    def __init__(self, layout: str, wiring: Wiring, rule: cut.Rule, least: int = 1) -> None:
+        self.layout = layout
+        self.wiring = wiring
+        self.rule = rule
+        of = knife.disc_of(layout)
+        marks = {of[mark.ring]: mark for mark in reversed(knife.markers())}
+        self.parts = [knife.Part(knife.Knife(marks[marked], ring), kind) for ring, marked in zip(cut.ROUND_RINGS, wiring) for kind in knife.KINDS]
+        self.holders: dict[Letters, list[tuple[int, Stand]]] = collections.defaultdict(list)
+        for index, part in enumerate(self.parts):
+            for letters, kind in knife.reach(part.knife, rule):
+                if kind == part.kind and len(letters) >= least:
+                    self.holders[letters].append((index, knife.stand_of(layout, part, letters, rule)))
+
+    def ways(self, word: Letters, most: int = 3) -> list[Way]:
+        """Every way of writing the word as one to `most` pieces cut at one standing of the wheel."""
+        out = []
+        for count in range(1, most + 1):
+            for pieces in knife.split(word, count):
+                out += self.joined(pieces, (), knife.ANYWHERE)
+        return out
+
+    def joined(self, pieces: tuple[Letters, ...], taken: tuple[int, ...], stand: Stand) -> list[Way]:
+        if len(taken) == len(pieces):
+            return [Way(taken, pieces, stand)]
+
+        out = []
+        for index, here in self.holders.get(pieces[len(taken)], ()):
+            both = knife.met(stand, here)
+            if knife.shadow(both, 0):
+                out += self.joined(pieces, (*taken, index), both)
+        return out
+
+    def describe(self, way: Way, stand: Stand | None = None) -> str:
+        """The way as its pieces with what lies under each cut at one standing of it (of `stand` when given)."""
+        stood = disc.Wheel(self.layout, turns=knife.standing(stand or way.stand))
+        said = []
+        for index, letters in zip(way.parts, way.pieces):
+            part = self.parts[index]
+            crossing = knife.under(stood, part.knife, cut.SIGN)
+            on = "".join(atom.text for atom in crossing.through) or "-"
+            said.append(f"{''.join(letters)} = {part.kind} r{part.knife.ring} {crossing.item.text if crossing.item else 'gap'}[{on}]")
+        return "  +  ".join(said)
+
+
+def left(rows: list[list[Way]], turning: tuple[int, ...] = knife.TURNING) -> tuple[list[list[Stand | None]], list[bool]]:
+    """
+    For every way of every word of a row what is left of its standings (None when the way is struck): those the
+    wheel can have come to from the words before and can go on from to the words after, with at most one of the
+    `turning` discs turned between two neighbours. Also, per word, whether the row breaks in front of it: the word
+    before has no way, or no way of this word can be come to; behind a break the row starts anew and the words on
+    its two sides do not bind one another.
+    """
+    stands = [tuple(way.stand for way in ways) for ways in rows]
+    forward: list[Held] = []
+    breaks = []
+    for index, found in enumerate(stands):
+        came = knife.turned(forward[index - 1], found) if index and any(forward[index - 1].values()) else {}
+        breaks.append(not any(came.values()))
+        forward.append(came if any(came.values()) else knife.held(found, turning))
+    backward: list[Held] = [{} for _ in stands]
+    for index in range(len(stands) - 1, -1, -1):
+        last = index + 1 == len(stands) or breaks[index + 1]
+        backward[index] = knife.held(stands[index], turning) if last else knife.turned(backward[index + 1], stands[index])
+
+    out = []
+    for index, found in enumerate(stands):
+        before = None if breaks[index] else forward[index - 1]
+        after = None if index + 1 == len(stands) or breaks[index + 1] else backward[index + 1]
+        out.append([narrowed(stand, before, after) for stand in found])
+    return out, breaks
+
+
+def narrowed(stand: Stand, before: Held | None, after: Held | None) -> Stand | None:
+    """
+    Some standings of a Stand that share a kept lead with what is held before it and with what is held after it
+    (None for a side that does not bind); None when there are none. What is given back is a part of what is left,
+    enough to say that something is and to show one standing of it.
+    """
+    for first, came in (before or {None: None}).items():
+        here = stand if first is None else (*stand[:first], arcs.common(stand[first], came), *stand[first + 1 :])
+        for second, goes in (after or {None: None}).items():
+            both = here if second is None else (*here[:second], arcs.common(here[second], goes), *here[second + 1 :])
+            if knife.shadow(both, 0):
+                return both
+    return None
+
+
+@dataclass(frozen=True)
+class Way:
+    """A word as pieces: the parts of the wired wheel that give them (indices), the pieces, the standings that cut them all."""
+
+    parts: tuple[int, ...]
+    pieces: tuple[Letters, ...]
+    stand: Stand

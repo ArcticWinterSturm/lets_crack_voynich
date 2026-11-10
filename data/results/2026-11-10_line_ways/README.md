@@ -1,0 +1,64 @@
+# Řádek jako řada způsobů: co kolo o třech discích napíše a co zbyde po škrtání (10. 11. 2026)
+
+```toml
+jmeno = "line_ways"
+datum = 2026-11-10
+co = "Bez programu: každé slovo dostane všechny způsoby, jak ho kolo `12|3|4` napíše z jednoho až tří kusů prstenců při jedné poloze (kus celý / před značkou / za ní, znak pod značkou se vynechá). Mezi sousedními slovy se smí otočit nejvýš jeden disk; způsob, ke kterému se od sousedů nedá dojít, se škrtá."
+otazka = "Která slova mají jediný způsob (říkají, kde kolo stálo), co po škrtání zbyde a kde se řada přetrhne?"
+mira = "Na zapojení (disk, jehož značka řeže každý z prstenců 1 až 4; šestnáct možností): způsoby před a po, slova bez způsobu, slova s jediným způsobem, přetržení uvnitř řádků. Jedno zapojení čtené řádek po řádku se znakem pod každým řezem."
+nula = "Žádná: je to čtení, ne verdikt."
+kontrola = "`tests/box/wheel/test_ways.py`: způsob proti skutečnému kolu, škrtání proti hledání přes všechny volby způsobů, ř. 5."
+skript = "scripts/analysis/kolo/line_ways.py, modul scripts/box/wheel/ways.py"
+commit = ""
+verdikt = "nerozhodnuto"
+vysledek = "f66r, 287 slov: se třemi kusy 64 až 93 slov nenapíše žádný způsob, škrtání ubere zhruba polovinu způsobů (zapojení 1,2,2,0: 4 324 na 1 991), slov s jediným způsobem je 26 a po škrtání 58. Řada se uvnitř řádků trhá na 128 až 167 z 255 míst. Ř. 5 je jediný řádek, kde je šest slov za sebou přišpendlených na jediný způsob."
+fakta = []
+data_v_gitu = true
+vyplneno = "ručně (agentka kola, 10. 11. 2026; do FAKTA nezapsáno)"
+```
+
+## Co se zkoušelo
+
+RemoteFox 10. 11. 2026: „ideálně bych chtěl nějaký constrain solver nebo nápady jak eliminovat možnosti až ti zbydou jen ty co je vidět že se v textu používají“; „ř 5 nebude náhoda, je to specifické chování … naopak to chce najít nastavení rotací takové, kdy ti to bude vycházet i u dalších řádků“.
+
+Nevybírá se žádný program. Kolo `12|3|4` (prstence 1 a 2 základ, prstenec 3 a prstenec 4 dva disky), každý prstenec řeže značka jednoho ze dvou cizích disků (zapojení). Na místě značky na jejím disku nezáleží.
+
+## Ř. 5 (zapojení 1,2,2,0)
+
+```
+f66r.54  qokeeody 1>1  qokeody 1>1  qokeody 1>1  qokar 22>7  sheky 23>1  qokeeody 1>1  // okedy 23>16  kodary 7>7
+      qokeeody   qok = before r1 qokar[a]  +  eeody = after r4 oteeody[t]
+      qokeody    qok = before r1 qokar[a]  +  eody = after r4 oteeody[e]
+      qokeody    qok = before r1 qokar[a]  +  eody = after r4 oteeody[e]
+      sheky      sheky = whole r4 sheky[e]
+      qokeeody   qok = before r1 qokar[a]  +  eeody = after r4 oteeody[t]
+```
+
+- `qokeeody` a `qokeody` mají na celém kole jediný způsob; nikdo ho nevybral.
+- `sheky` má 23 způsobů a po škrtání jediný: celá položka `sheky` prstence 4, která na kole stojí mezi `teodar` a `oteeody`.
+- `qokar` zbyde sedm způsobů, mezi nimi `qok` z `qokar` + `ar` z `teodar`.
+- Značka na prstenci 1 se šest slov nehne (stojí na `a` v `qokar`); pod druhou značkou se točí prstenec 4 přes sousední položky `oteeody`, `teodar`, `sheky`.
+- Před `okedy` se řada trhá.
+
+## Celá stránka
+
+| | tři kusy | dva kusy |
+|---|---|---|
+| slov bez způsobu (z 287) | 64 až 93 | 112 až 128 |
+| způsoby před a po škrtání (zapojení 1,2,2,0) | 4 324 → 1 991 | 2 088 → 1 342 |
+| slov s jediným způsobem před a po | 26 → 58 | 24 → 45 |
+| přetržení uvnitř řádků (z 255 míst) | 128 až 167 | 168 až 187 |
+
+Řady bez přetržení při zapojení 1,2,2,0 a třech kusech: 39 o jednom slově, 17 o dvou, 19 o třech, 11 o čtyřech, 7 o pěti, jedna o šesti (ř. 5) a jedna o sedmi (ř. 19, `sair ol daiin daiin dal dol cheody`, tam ale skoro nic přišpendlené není).
+
+## Co to říká a neříká
+
+- Ř. 5 je na stránce výjimka: jediné místo, kde kotvy a škrtání určí polohu kola šest slov za sebou.
+- Jinde se řada trhá zhruba na každém druhém místě a čtvrtinu až třetinu slov nenapíše žádný způsob. Tvar „slovo = až tři kusy při jedné poloze, mezi slovy jeden disk“ tedy stránku nepíše.
+- Počty závisí na pravidle pro znak pod značkou (tady vynechat), na nejvyšším počtu kusů a na tom, že kratší složení nemá přednost.
+- Žádná nula: není to tvrzení, že kolo píše víc než jiné kolo.
+
+## Soubory
+
+- `wirings_f66r_run.txt`, `wirings_f66r_most2_run.txt`: šestnáct zapojení, tři a dva kusy.
+- `read_f66r_wiring_1220_run.txt`: celá stránka řádek po řádku.
